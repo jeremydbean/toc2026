@@ -56667,3 +56667,32 @@
 1795899430	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
 1795899432	quest	Alaric	57	2497	dresden.are	ordinary	recover	25040	The Crown of Eclipse	59	arac.are	10
 1795899432	cmd	Alaric	57	2497	dresden.are	standing	100	14	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'Bandits have made off with The Crown of Eclipse!'	-	+
+1795899445	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1795899446	cmd	Alaric	57	2438	dresden.are	standing	100	0	-	run	w 7	Western Oak Tree Square. // [Exits: north east south west] // Temple Boulevard.	-	+
+1795899447	cmd	Alaric	57	2438	dresden.are	standing	100	0	-	open	gate	Ok.	-	-
+1795899447	area	Alaric	57	6000	haon.are	dresden.are	haon.are	57	run
+1795899447	cmd	Alaric	57	6103	haon.are	standing	100	0	-	run	w 10	Outside the Western Gates of Dresden. // [Exits: north east west] // The edge of the forest	-	+
+1795899447	cmd	Alaric	57	6108	haon.are	standing	100	0	-	south		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way between huge, ancient trees standing // close on all sides.  The trail leads north and west and to the south, a frail	-	+
+1795899447	cmd	Alaric	57	6110	haon.are	standing	100	0	-	run	w 2	A narrow trail through the deep, dark forest // [Exits: east west] // A narrow trail through the deep, dark forest	-	+
+1795899448	cmd	Alaric	57	6144	haon.are	standing	100	0	-	north		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Ancient, // grey trees loom everywhere.  The tree trunks here seem to be covered in	-	+
+1795899448	cmd	Alaric	57	6130	haon.are	standing	100	0	-	west		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way westwards just below huge sticky // wires suspended like ropes between the trees. To the west the path seems	-	+
+1795899448	area	Alaric	57	60	connect.are	haon.are	connect.are	1	run
+1795899448	area	Alaric	57	6301	arac.are	connect.are	arac.are	0	run
+1795899448	achieved	Alaric	57	6301	arac.are	visit-arachnos	15	2255	run
+1795899448	cmd	Alaric	57	6301	arac.are	standing	100	0	-	run	u 3	Up in the tree // [Exits: west up down] // Silver Strand	-	+
+1795899452	cmd	Alaric	57	6302	arac.are	standing	100	0	-	north		Webby Passage //   You find that footing here is very good, almost too good.  The // limbs are coated with cobwebs and seem unusually strong for tree	-	+
+1795899455	cmd	Alaric	57	6303	arac.are	standing	100	0	-	west		Wasp Hive //   Drones scuttle about in this room.  The cells on the walls // are honeycomb in shape and many of the maggots and wasps you see	-	+
+1795899456	cmd	Alaric	57	6302	arac.are	standing	100	0	-	east		Webby Passage //   You find that footing here is very good, almost too good.  The // limbs are coated with cobwebs and seem unusually strong for tree	-	+
+1795899457	cmd	Alaric	57	6305	arac.are	standing	100	0	-	east		Beneath the Busy Path //   You hear the sounds of crawling arachnids above.  The rhythms of // the footsteps suggest a primitive order in there movement.  The light	-	+
+1795899458	cmd	Alaric	57	6302	arac.are	standing	100	0	-	west		Webby Passage //   You find that footing here is very good, almost too good.  The // limbs are coated with cobwebs and seem unusually strong for tree	-	+
+1795899458	cmd	Alaric	57	6304	arac.are	standing	100	0	-	north		Webby Passage //   Another webby passage, all sticky and wet.  Tiny ballooning // spiders fill the air.  It seems that these young ones are newborns.	-	+
+1795899460	got	Alaric	57	6304	arac.are	25040	The Crown of Eclipse	trash	59	0	get	the floor
+1795899460	cmd	Alaric	57	6304	arac.are	standing	100	0	-	get	all	You get The Crown of Eclipse.	-	-
+1795899461	area	Alaric	57	2497	dresden.are	arac.are	dresden.are	13	recall
+1795899461	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1795899462	coin	Alaric	57	2497	dresden.are	+46238742	quests	aquest	-	30483388859
+1795899462	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=2771->2771 offered=31 daily=4->4 coin=+46238742 kill=15412914 streak=0 level=57 target=0
+1795899462	cmd	Alaric	57	2497	dresden.are	standing	100	24	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Crown of Eclipse to Questor Thews. // Questor Thews says 'Well done! I knew you were right for the job.'	success:-	+
+1795899463	cmd	Alaric	57	2497	dresden.are	standing	100	6	-	aquest	ga no	You safely collect 31 quest points.	-	-
+1795899464	state	Alaric	57	2497	dresden.are	lvl=57 hp=1544/1544 mana=2875/2875 mv=207/983 align=1000 exp=252749 coin=716721930 bank=29766666929 qp=2802 prac=36 train=76 stash=93/350 remorts=3
+1795899464	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   314 hours | Sex:           Male | Guild:     Monk | // | Age:       32 years | Race:         Dwarf | Castle:    None |	-	+
