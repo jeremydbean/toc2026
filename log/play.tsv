@@ -56720,3 +56720,20 @@
 1795899909	census	-	0	0	-	herbs=60/150 components=36/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=16 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=0 secs=900
 1795899915	quest	Alaric	57	2497	dresden.are	ordinary	kill	2430	the vagabond	5	dresden.are	12
 1795899915	cmd	Alaric	57	2497	dresden.are	standing	100	14	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'A bounty has been posted on the vagabond.'	-	+
+1795899923	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1795899923	cmd	Alaric	57	2402	dresden.are	standing	100	0	-	north		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1795899923	cmd	Alaric	57	2415	dresden.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1795899923	cmd	Alaric	57	2496	dresden.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1795899924	spotted	Alaric	57	2416	dresden.are	1063	component	64	a manticore's spine	10251	1	moved	arrive
+1795899924	cmd	Alaric	57	2416	dresden.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1795899924	passed	Alaric	57	2478	dresden.are	1063	component	64	a manticore's spine	10251	0	1	moved	2416	left
+1795899924	cmd	Alaric	57	2478	dresden.are	standing	100	0	-	west		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1795899924	cmd	Alaric	57	2476	dresden.are	standing	100	0	-	west		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1795899924	cmd	Alaric	57	2477	dresden.are	standing	100	0	-	north		Maliki's Wands and Things. //   This very small shop has almost nothing at all in it.  There are 2 cabinets in // the room and a small closet.  Inside one of the glass cabinets you see an	-	+
+1795899925	laid	-	0	0	-	1126	component	57	a trolls fingernail	2152	hood.are	scatter
+1795899927	cmd	Alaric	57	2477	dresden.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1795899928	cmd	Alaric	57	2476	dresden.are	standing	100	0	-	south		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1795899930	cmd	Alaric	57	2476	dresden.are	standing	100	0	-	scan		Maliki                             -to the North. // a citizen of Dresden               -to the far East.	-	-
+1795899931	cmd	Alaric	57	2478	dresden.are	standing	100	0	-	east		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1795899931	cmd	Alaric	57	2478	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1795899933	cmd	Alaric	57	2416	dresden.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
