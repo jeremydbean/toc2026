@@ -8,6 +8,14 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-11-28 -- auto-AFK and the idle turkey
+
+- Ten minutes without a new command marks a player AFK; a client
+  re-sending the same few commands does not count as play. The next new
+  command clears it; an AFK the player set stays theirs.
+- The giant turkey passes over idle players, and gives a visit back when
+  it leaves unfought before its prey answered.
+
 ### 2026-11-27 -- stability, player logs, accessibility
 
 - QUIT saves before anything about leaving happens; a save that fails keeps

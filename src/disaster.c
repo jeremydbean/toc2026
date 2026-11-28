@@ -38,7 +38,11 @@
  * average -- and never again that year (pcdata->turkey_year, saved). One
  * turkey at a time, TURKEY_GAP seconds apart. It will take you from
  * indoors too (it does not knock), but not from shelter, a fight, a jail,
- * a place you cannot recall from, or while you are AFK. It is the dragon
+ * a place you cannot recall from, or while you are AFK or have not typed
+ * a new command for TURKEY_IDLE seconds (owner, 2026-11-28: it carried off a
+ * player who had stepped away, and their visit was spent unseen). If it
+ * takes off unfought before its prey has typed a thing, the visit is
+ * given back (turkey_refund_unseen). It is the dragon
  * in every other way -- scaled to you, waiting to be fought, leaving if
  * you walk off -- with two times a mobile's hit points instead of three,
  * a sense of humour in the fight (spec_giant_turkey), and a feast for a
@@ -77,6 +81,7 @@ extern AREA_DATA *area_first;
 #define TURKEY_ODDS          150     /* one in this, each cycle, each waiting player */
 #define TURKEY_GAP           90      /* seconds between one turkey and the next */
 #define TURKEY_SECOND_PIECE  25      /* percent: a second piece of its gear */
+#define TURKEY_IDLE          180     /* seconds since a typed command: idlers are passed over */
 
 const char *const disaster_name[DISASTER_COUNT] =
 {
@@ -135,6 +140,10 @@ static bool dragon_by_staff = false;
 static bool dragon_is_turkey = false;
 static bool turkey_timer_popped = false;
 static time_t turkey_next = 0;          /* no turkey before this */
+/* When it took its prey, and the prey's turkey_year before: a visit that
+   goes unseen is given back (turkey_refund_unseen). */
+static time_t dragon_snatched_at = 0;
+static int turkey_year_before = 0;
 
 /* Pilgrim's Bounty, when the dragon is the giant turkey. */
 static bool turkey_season( void )
@@ -530,7 +539,9 @@ static bool dragon_can_snatch( CHAR_DATA *vch )
 }
 
 /* Whether the turkey may carry this character off: a mortal of level 40
-   or more, out of a fight and awake enough, not sheltered, not AFK, and
+   or more, out of a fight and awake enough, not sheltered, not AFK, at the
+   keyboard (a new command, not an anti-idle repeat, in the last
+   TURKEY_IDLE seconds: afk_playing_within), and
    somewhere they may be carried from. Indoors too: it does not knock. */
 static bool turkey_can_snatch( CHAR_DATA *vch )
 {
@@ -542,6 +553,7 @@ static bool turkey_can_snatch( CHAR_DATA *vch )
         && vch->fighting == NULL
         && vch->position >= POS_RESTING
         && !IS_SET(vch->act, PLR_AFK)
+        && afk_playing_within( vch, turkey_number( "TOC_TURKEY_IDLE", TURKEY_IDLE ) )
         && room->area != NULL && !disaster_spares_area( room->area )
         && !IS_SET(room->room_flags, ROOM_NO_RECALL)
         && !IS_SET(room->room_flags, ROOM_JAIL);
@@ -815,7 +827,8 @@ static bool dragon_snatch( AREA_DATA *area, CHAR_DATA *named, CHAR_DATA *staff )
         if ( staff != NULL )
             send_to_char( turkey
                 ? "The turkey cannot reach them: they must be a mortal of level 40 or more, "
-                  "out of a fight, not AFK, somewhere they may be carried from.\n\r"
+                  "out of a fight, not AFK, typing in the last few minutes, somewhere they "
+                  "may be carried from.\n\r"
                 : "The dragon cannot reach them: they must be a mortal of level 10 or "
                   "more, outdoors and out of a fight, somewhere they may be carried "
                   "from.\n\r", staff );
@@ -880,6 +893,8 @@ static bool dragon_snatch( AREA_DATA *area, CHAR_DATA *named, CHAR_DATA *staff )
     dragon_leaves = current_time + dragon_wait();
     dragon_prey_struck = false;
     dragon_prey_deaths = prey->pcdata != NULL ? prey->pcdata->achievement_deaths : 0;
+    dragon_snatched_at = current_time;
+    turkey_year_before = prey->pcdata != NULL ? prey->pcdata->turkey_year : 0;
     dragon_by_staff = staff != NULL || ( area != NULL && area->disaster_by_staff );
     if ( turkey )
     {
@@ -937,6 +952,34 @@ static bool dragon_snatch( AREA_DATA *area, CHAR_DATA *named, CHAR_DATA *staff )
     return true;
 }
 
+/* A turkey that takes off unfought, with the one it carried off still
+   standing where it dropped them and no new command from them since (a
+   client's anti-idle repeats do not count), was not seen: the visit is
+   given back, so it may come again while they are at the keyboard (owner,
+   2026-11-28). Walking off is an answer; so is any blow. */
+static void turkey_refund_unseen( void )
+{
+    CHAR_DATA *prey = dragon_prey;
+    char buf[MAX_STRING_LENGTH];
+
+    if ( !dragon_is_turkey || dragon_by_staff || prey == NULL || prey->pcdata == NULL
+    ||   dragon_prey_struck || prey->in_room != dragon->in_room
+    ||   prey->pcdata->played_at >= dragon_snatched_at )
+        return;
+    prey->pcdata->turkey_year = turkey_year_before;
+    send_to_char( "{0BWhile you were away, a giant turkey carried you off, waited, and "
+                  "left in a huff. It may be back.{00\n\r", prey );
+    snprintf( buf, sizeof(buf), "Giant turkey: %s never typed a thing while it waited; "
+              "their visit is given back.", prey->name );
+    log_string( buf );
+    if ( !save_char_obj( prey ) )
+    {
+        snprintf( buf, sizeof(buf), "Giant turkey: %s's returned visit could not be saved yet; "
+                  "the next save records it.", prey->name );
+        log_string( buf );
+    }
+}
+
 /* The dragon's own clock, each disaster cycle: it waits to be fought,
    and takes off once nobody does. */
 static void dragon_update( void )
@@ -974,7 +1017,10 @@ static void dragon_update( void )
               dragon->hit < dragon->max_hit ? " (wounded)" : "" );
     log_string( buf );
     if ( dragon_is_turkey )
+    {
+        turkey_refund_unseen( );
         turkey_next = current_time + turkey_number( "TOC_TURKEY_GAP", TURKEY_GAP );
+    }
     extract_char( dragon, true );       /* forgets it */
 }
 

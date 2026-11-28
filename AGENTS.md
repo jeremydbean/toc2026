@@ -8463,3 +8463,10 @@ A task is complete only when the requested behavior or documentation is
 implemented, relevant tests pass, the diff is reviewed, and any limitation or
 unrun test is reported. Do not leave required long-running test/server sessions
 unattended at final response.
+
+## Auto-AFK and the idle turkey (Nov 28, 2026)
+- `src/act_comm.c` `afk_note_command` (called from the comm.c dispatch for every line a playing descriptor types) hashes the line, case and spacing aside, against the player's last `AFK_RECENT` (6) different lines. A line unlike them all sets `pcdata->played_at`; repeats do not, so an anti-idle trigger cycling a few commands never counts as play.
+- `afk_auto_check` (update.c tick, mortals with a link) sets PLR_AFK with `pcdata->auto_afk` after `AUTO_AFK_SECS` (600; `TOC_AUTOAFK_SECS` in tests) without play, never mid-fight. The next new line clears an auto AFK; a player's own AFK is unchanged (AFK or a tell clears it). Nothing is saved; PLR_AFK was already session-only.
+- `afk_playing_within(ch, secs)` is the shared "really at the keyboard" test. The giant turkey uses it (`TURKEY_IDLE` 180 s, `TOC_TURKEY_IDLE`), and `turkey_refund_unseen` gives back `turkey_year` when it takes off unfought with its prey still where it dropped them and no new line since the snatch.
+- Owner request after a level 57 was carried off while idle on 2026-11-27; that player's marker was cleared on the host by hand at the owner's request (backup copy in /tmp on the host).
+- Tests: `tests/test_auto_afk.py`, `tests/test_giant_turkey.py` (idler and refund). Test with varied commands: repeats are deliberately not play.

@@ -65,6 +65,8 @@ class TurkeySourceTests(unittest.TestCase):
         self.assertIn("#define TURKEY_MIN_LEVEL     40", SOURCE)
         self.assertIn("vch->level >= TURKEY_MIN_LEVEL", self.body("static bool turkey_can_snatch("))
         self.assertIn("!IS_SET(vch->act, PLR_AFK)", self.body("static bool turkey_can_snatch("))
+        self.assertIn("afk_playing_within( vch,", self.body("static bool turkey_can_snatch("))
+        self.assertIn("turkey_refund_unseen( );", self.body("static void dragon_update("))
         self.assertIn("!( type == DISASTER_DRAGON && turkey_season( ) )",
                       self.body("void disaster_update( void )"))
         save = (ROOT / "src" / "save.c").read_text(encoding="latin-1")
@@ -176,6 +178,55 @@ class TurkeyLiveTests(unittest.TestCase):
                 login(prey, "Zgobble", PW)
                 prey.drain(25.0)
                 self.assertNotIn("GOBBLE GOBBLE GOBBLE", prey.transcript, "no second visit")
+
+    def test_it_passes_over_an_idler_and_gives_an_unseen_visit_back(self) -> None:
+        """Owner, 2026-11-28: it carried off a player who had stopped
+        typing, waited, and left; the visit was spent unseen. It passes over
+        anyone who has not typed a new command for TOC_TURKEY_IDLE seconds,
+        and a visit that ends unfought before its prey types anything new is
+        given back -- once they type, it may come again. One they answer
+        counts."""
+        env = dict(self.ENV, TOC_TURKEY_GRACE="12", TOC_TURKEY_IDLE="6", TOC_DRAGON_WAIT="10")
+        with LiveMud(extra_env=env) as mud:
+            make(mud, "Zgobble", Levl=45, Room=SQUARE)
+            with mud.connect(timeout=120) as prey:
+                login(prey, "Zgobble", PW)
+                # Past the grace and well idle: never taken.
+                prey.drain(30.0)
+                self.assertNotIn("GOBBLE GOBBLE GOBBLE", prey.transcript)
+
+                said = iter(range(1000))
+
+                def type_until_taken() -> bool:
+                    # New commands each time: repeats are an anti-idle
+                    # client's, not play (afk_playing_within).
+                    deadline = time.time() + 40
+                    mark = len(prey.transcript)
+                    while time.time() < deadline:
+                        prey.send(f"say gobble {next(said)}")
+                        prey.drain(2.0)
+                        if "GOBBLE GOBBLE GOBBLE" in prey.transcript[mark:]:
+                            return True
+                    return False
+
+                # At the keyboard: it comes. Then nothing typed until it leaves.
+                self.assertTrue(type_until_taken(), prey.transcript[-1500:])
+                self.assertTrue(wait_for(prey, "left in a huff", 40), prey.transcript[-1500:])
+
+                # The visit was given back: typing again brings it again.
+                self.assertTrue(type_until_taken(), prey.transcript[-1500:])
+                # This time it is seen: one command, then let it go.
+                prey.send("look")
+                mark = len(prey.transcript)
+                prey.drain(25.0)
+                self.assertNotIn("left in a huff", prey.transcript[mark:])
+                prey.send("quit")
+                self.assertTrue(prey.wait_closed())
+            saved = (mud.player_dir / "Zgobble").read_text(encoding="latin-1")
+            log = (mud.root / "log" / "toc.log").read_text(encoding="latin-1")
+        self.assertEqual(log.count("Giant turkey: snatched Zgobble"), 2, log[-3000:])
+        self.assertEqual(log.count("their visit is given back"), 1, log[-3000:])
+        self.assertRegex(saved, r"\nTurkey 20\d\d\n")
 
     def test_a_staff_turkey_is_a_show_with_no_feast(self) -> None:
         """Review, 2026-11-24: DISASTER DRAGON <player> does not use up the

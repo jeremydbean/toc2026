@@ -2148,6 +2148,7 @@ void char_update( void )
             else if ( ch->level < LEVEL_IMMORTAL )
             {
                 ch->timer++;
+                afk_auto_check( ch );
 
                 if ( ch->timer >= idle_purge_ticks( ch )
                 &&   ch->was_in_room == NULL

@@ -1067,9 +1067,9 @@ See also: DISASTERS, 'GIANT TURKEY'
 In Pilgrim's Bounty (Thanksgiving week) a turkey the size of a barn comes
 for every hero of level 40 or more -- once that holiday, some time after
 you have been playing a while.  It does not knock: it can find you indoors
-too, though not in a safe room, a fight, a jail, while you are AFK, or
-somewhere you cannot recall from.  It carries you off (badly) to another
-part of the area and lands beside you.
+too, though not in a safe room, a fight, a jail, while you are AFK or
+idle, or somewhere you cannot recall from.  It carries you off (badly)
+to another part of the area and lands beside you.
 
   - KILL TURKEY to fight it: two levels above you, with twice the hit
     points of a usual foe of your level.  It fights dirty and it fights
@@ -1079,8 +1079,9 @@ part of the area and lands beside you.
     gravy-boat helm, a cloak of turkey feathers, the Wishbone of Second
     Helpings or the Golden Wattle.  Sometimes two.  Nothing else has them.
   - Or walk away: it leaves a few minutes after landing, or soon after you
-    go, never during a fight.  Either way it will not come for you again
-    until next year.
+    go, never during a fight.  Either way it will not come for you
+    again until next year -- unless you never typed a thing while it
+    waited; then it may come back.
 
 See also: 'BLACK DRAGON', HOLIDAYS
 ~
@@ -1159,6 +1160,10 @@ Marks you away from the keyboard: [*AFK*] shows beside your name in WHO
 and before your prompt.  Anyone who sends you a TELL or REPLY is told you
 are AFK, with your message if you gave one.  Typing AFK again, or sending
 a TELL or REPLY yourself, clears it.  It lasts only for this session.
+
+After ten minutes without a new command you are marked AFK for you; a
+client re-sending the same few commands does not count.  Your next new
+command clears that one.
 
 AFK does not protect you from anything; see SHADOWMELD.
 

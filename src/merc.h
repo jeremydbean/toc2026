@@ -299,6 +299,8 @@ typedef enum
 #define MAX_VNUM               1000000
 #define MAX_SOCIALS             512
 #define MAX_SKILL               234
+#define AFK_RECENT 6            /* commands remembered; repeats of these are not play */
+#define AUTO_AFK_SECS 600        /* no new command this long: marked AFK */
 #define TRAIL_LEN               10
 #define MAX_GROUP               58
 #define OBJ_UPDATE_EXTRACT_MAX  4096
@@ -2675,6 +2677,13 @@ struct  pc_data
     long                dcount;
     char * ignore;              /* IGNORE: capitalised names, one space apart */
     char * afk_msg;             /* optional message shown to tellers while AFK */
+    /* Auto-AFK (act_comm.c): when the player last typed a command unlike
+       their last AFK_RECENT ones -- a client re-sending the same few
+       commands to stay connected does not count -- the hashes of those,
+       and whether the game, not the player, set PLR_AFK. */
+    time_t played_at;
+    unsigned long afk_recent[AFK_RECENT];
+    bool auto_afk;
     long                pkills_given;
     long                pkills_received;
     time_t              achievement_earned[MAX_ACHIEVEMENTS];
@@ -3606,6 +3615,9 @@ bool toc_path_join(char *dst, size_t size, const char *dir, const char *sep,
 
 /* Function Prototypes */
 /* act_comm.c */
+void    afk_note_command  ( CHAR_DATA *ch, const char *line );
+void    afk_auto_check    ( CHAR_DATA *ch );
+bool    afk_playing_within( const CHAR_DATA *ch, int seconds );
 bool    is_note_to      ( CHAR_DATA *ch, NOTE_DATA *pnote );
 int     unread_note_count ( CHAR_DATA *ch );
 int     report_line_count ( int kind );

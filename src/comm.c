@@ -1204,6 +1204,8 @@ void game_loop_unix( int control )
                 continue;
 
             d->fcommand = TRUE;
+            if ( d->connected == CON_PLAYING && d->character != NULL )
+                afk_note_command( d->character, d->incomm );
 
             if ( d->connected != CON_PLAYING )
             {
@@ -4368,6 +4370,7 @@ case CON_DEFAULT_CHOICE:
 	if (!IS_NPC(ch))
 	{
 	    ch->pcdata->session_logon       = current_time;
+	    ch->pcdata->played_at           = current_time;
 	    ch->pcdata->session_start_exp   = ch->exp;
 	    ch->pcdata->session_start_level = (int)ch->level;
 	    ch->pcdata->session_kills       = 0;

@@ -5,6 +5,13 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261128autoafk 2026-11-28
+After ten minutes without a new command you are marked AFK for you -- a
+client re-sending the same few commands does not count -- and your next
+new command brings you back.  The giant turkey passes over anyone idle,
+and if it carried you off while you were away and you never answered, it
+may come back for you.  HELP AFK.
+
 @ 20261127qol 2026-11-27
 New: ADVENTURE RETURN shows what you left under way when you come back, and
 TUTORIAL <topic> repeats a hint you have had.  SCREENREADER COMBAT FULL,

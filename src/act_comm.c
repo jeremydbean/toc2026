@@ -38,6 +38,7 @@
 #include "interp.h"
 #include "db.h" // For resolving declarations
 #include "dstring.h"
+#include "numparse.h"
 
 static void safe_strcat( char *dest, size_t dest_size, const char *src );
 
@@ -473,6 +474,103 @@ void do_quiet ( CHAR_DATA *ch, char * argument)
 
 /* afk command */
 
+/*
+ * Auto-AFK (owner, 2026-11-28: "can the afk marker be auto-enabled and
+ * smarter based on if a player clearly isn't playing, but maybe their MUD
+ * client is typing repeated commands to keep them from idling out ... and
+ * then un-afk them automatically when they begin typing different
+ * commands"). Each command line a player types is compared, case and
+ * spacing aside, with their last AFK_RECENT different ones: one unlike
+ * them all is play (pcdata->played_at); a repeat is not -- an anti-idle
+ * trigger cycling a few commands never counts. AUTO_AFK_SECS without
+ * play, out of a fight, and the game marks them AFK (pcdata->auto_afk);
+ * the next new command takes it off. An AFK the player set stays theirs,
+ * cleared by AFK or a tell as before. TOC_AUTOAFK_SECS, for the tests.
+ */
+static unsigned long afk_line_hash( const char *line )
+{
+    unsigned long h = 5381;
+    bool space = false, any = false;
+
+    for ( ; *line != '\0'; line++ )
+    {
+        unsigned char c = (unsigned char) *line;
+
+        if ( isspace( c ) )
+        {
+            space = any;
+            continue;
+        }
+        if ( space )
+            h = h * 33 + ' ';
+        h = h * 33 + (unsigned long) tolower( c );
+        space = false;
+        any = true;
+    }
+    return any ? h : 0;
+}
+
+static void afk_clear( CHAR_DATA *ch )
+{
+    REMOVE_BIT( ch->act, PLR_AFK );
+    ch->pcdata->auto_afk = false;
+    if ( ch->pcdata->afk_msg != NULL )
+    {
+        free_string( ch->pcdata->afk_msg );
+        ch->pcdata->afk_msg = NULL;
+    }
+}
+
+void afk_note_command( CHAR_DATA *ch, const char *line )
+{
+    PC_DATA *pc;
+    unsigned long h;
+    int i;
+
+    if ( ch == NULL || IS_NPC(ch) || ( pc = ch->pcdata ) == NULL || line == NULL )
+        return;
+    if ( !IS_SET(ch->act, PLR_AFK) )
+        pc->auto_afk = false;
+    if ( ( h = afk_line_hash( line ) ) == 0 )
+        return;                             /* a bare Enter is not play */
+    for ( i = 0; i < AFK_RECENT; i++ )
+        if ( pc->afk_recent[i] == h )
+            return;                         /* a repeat */
+    memmove( pc->afk_recent + 1, pc->afk_recent, sizeof(pc->afk_recent[0]) * ( AFK_RECENT - 1 ) );
+    pc->afk_recent[0] = h;
+    pc->played_at = current_time;
+    if ( pc->auto_afk && IS_SET(ch->act, PLR_AFK) )
+    {
+        afk_clear( ch );
+        send_to_char( "Welcome back: you are no longer marked AFK.\n\r", ch );
+    }
+}
+
+bool afk_playing_within( const CHAR_DATA *ch, int seconds )
+{
+    return ch != NULL && !IS_NPC(ch) && ch->pcdata != NULL
+        && ch->pcdata->played_at > 0 && current_time - ch->pcdata->played_at < seconds;
+}
+
+/* Each tick, for a mortal with a connection. */
+void afk_auto_check( CHAR_DATA *ch )
+{
+    const char *env;
+    int secs = AUTO_AFK_SECS;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || ch->desc == NULL
+    ||   IS_SET(ch->act, PLR_AFK) || ch->fighting != NULL || ch->pcdata->played_at <= 0 )
+        return;
+    if ( ( env = getenv( "TOC_AUTOAFK_SECS" ) ) != NULL && env[0] != '\0' )
+        (void) parse_int( env, 1, 86400, &secs );
+    if ( afk_playing_within( ch, secs ) )
+        return;
+    SET_BIT( ch->act, PLR_AFK );
+    ch->pcdata->auto_afk = true;
+    send_to_char( "You have not typed anything new for a while, so you are marked AFK. "
+                  "Type any new command to come back.\n\r", ch );
+}
+
 void do_afk ( CHAR_DATA *ch, char * argument)
 {
     char buf[MAX_STRING_LENGTH];
@@ -511,6 +609,7 @@ void do_afk ( CHAR_DATA *ch, char * argument)
             send_to_char("You are now in AFK mode.\n\r",ch);
         }
         SET_BIT(ch->act,PLR_AFK);
+        ch->pcdata->auto_afk = false;
     }
 }
 
