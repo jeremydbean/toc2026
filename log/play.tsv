@@ -56737,3 +56737,27 @@
 1795899931	cmd	Alaric	57	2478	dresden.are	standing	100	0	-	east		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
 1795899931	cmd	Alaric	57	2478	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
 1795899933	cmd	Alaric	57	2416	dresden.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1795899937	picked	Alaric	57	2416	dresden.are	1063	component	64	a manticore's spine	10264	13	1	moved	get
+1795899937	got	Alaric	57	2416	dresden.are	64	a manticore's spine	spell component	0	0	get	the floor
+1795899937	cmd	Alaric	57	2416	dresden.are	standing	100	0	-	get	all	You get a manticore's spine.	-	-
+1795899938	cmd	Alaric	57	2479	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899939	cmd	Alaric	57	2482	dresden.are	standing	100	0	-	south		Nomads Tent. //   You enter a large tent where many nomads are selling goods fashioned from the // desert peoples.	-	+
+1795899940	cmd	Alaric	57	2479	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899942	cmd	Alaric	57	2488	dresden.are	standing	100	0	-	north		Bakery. //   The smell of baking bread assails your senses as you enter this shop.  Your // mouth begins to water as you look over the selections.	-	+
+1795899943	cmd	Alaric	57	2488	dresden.are	standing	100	0	-	exits		Obvious exits: // South - Market Plaza.	-	-
+1795899944	cmd	Alaric	57	2488	dresden.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1795899945	cmd	Alaric	57	2479	dresden.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899945	cmd	Alaric	57	2479	dresden.are	standing	100	0	-	exits		Obvious exits: // North - Bakery. // East  - Market Plaza.	-	+
+1795899946	cmd	Alaric	57	2480	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899946	cmd	Alaric	57	2480	dresden.are	standing	100	0	-	exits		Obvious exits: // North - Trinket Shop. // East  - Market Plaza.	-	+
+1795899948	cmd	Alaric	57	2481	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899948	cmd	Alaric	57	2481	dresden.are	standing	100	0	-	exits		Obvious exits: // North - Dark Alley. // East  - Smithy.	-	+
+1795899951	cmd	Alaric	57	2490	dresden.are	standing	100	0	-	east		Smithy. //   You enter a short stone structure that has more than one chimney coming out // of the room.  Inside you see 3 large hearths where apprentices are learning	-	+
+1795899952	cmd	Alaric	57	2490	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 5     1p 50g] a small wooden shield. // [10     5p 75g] a large metal shield.	-	+
+1795899954	cmd	Alaric	57	2481	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899955	cmd	Alaric	57	2484	dresden.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899957	cmd	Alaric	57	2487	dresden.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899959	cmd	Alaric	57	2487	dresden.are	standing	100	0	-	exits		Obvious exits: // North - Market Plaza. // East  - Dark Alley.	-	+
+1795899960	cmd	Alaric	57	2487	dresden.are	standing	100	0	-	scan		the Pit Boss                       -to the South. // the Slot Attendant                 -to the far South. // Stehnrik                           -to the West.	-	+
+1795899964	cmd	Alaric	57	2509	dresden.are	standing	100	0	-	east		Dark Alley. //   When you enter the alleyway you are submerged in darkness until your eyes // adjust to the faint light that penetrates from behind and up above.  As you	-	+
+1795899965	cmd	Alaric	57	2509	dresden.are	standing	100	0	-	scan		Stehnrik                           -to the far West.	-	-
