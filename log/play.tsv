@@ -56782,3 +56782,25 @@
 1795899980	cmd	Alaric	57	2485	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1795899980	cmd	Alaric	57	2494	dresden.are	standing	100	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
 1795899981	cmd	Alaric	57	2494	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1795899981	cmd	Alaric	57	2485	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1795899982	cmd	Alaric	57	2415	dresden.are	standing	100	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1795899982	cmd	Alaric	57	2402	dresden.are	standing	100	0	-	south		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1795899983	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	south		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1795899984	cmd	Alaric	57	2403	dresden.are	standing	100	0	-	east		Eastern Oak Tree Square. //   This is the eastern side of Oak Tree Square.  To the east you see Battle Road // which leads to the Citadel of War and the east gate of Dresden.	-	+
+1795899984	cmd	Alaric	57	2420	dresden.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north east you see a large citadel.	-	+
+1795899985	cmd	Alaric	57	2420	dresden.are	standing	100	0	-	exits		Obvious exits: // East  - Battle Road // West  - Eastern Oak Tree Square.	-	-
+1795899986	cmd	Alaric	57	2421	dresden.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the south you see River Road.  To the northeast you see a	-	+
+1795899986	cmd	Alaric	57	2421	dresden.are	standing	100	0	-	exits		Obvious exits: // East  - Battle Road // South - River Road.	-	+
+1795899988	cmd	Alaric	57	2441	dresden.are	standing	100	0	-	south		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1795899988	cmd	Alaric	57	2441	dresden.are	standing	100	0	-	scan		the janitor                        -to the North. // Shevian                            -to the East. // the janitor                        -to the East.	-	+
+1795899990	cmd	Alaric	57	2442	dresden.are	standing	100	0	-	east		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1795899990	cmd	Alaric	57	2442	dresden.are	standing	100	0	-	scan		the vagabond                       -to the North. // the vagabond                       -to the North. // an alley cat                       -to the North.	-	+
+1795899993	cmd	Alaric	57	2452	dresden.are	standing	100	0	-	north		Leather Worker Shop. //   This shop is loaded with all sorts of leather armors.  There are racks of // jackets and shelves filled with caps and boots.  As you enter you see a small	-	+
+1795899994	coin	Alaric	57	2452	dresden.are	+1	loot	autogold	corpse of an alley cat	30483388860
+1795899994	cmd	Alaric	57	2452	dresden.are	standing	100	2	-	kill	ca	Your punch <<< ERADICATES >>> an alley cat! [-190] // An alley cat is DEAD!! // You receive 0 experience points.	-	+
+1795899999	cmd	Alaric	57	2452	dresden.are	standing	100	9	-	kill	va	Your punch <<< ERADICATES >>> the vagabond! [-152] // The vagabond is DEAD!! // You have almost finished your QUEST!	-	+
+1795900004	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1795900004	coin	Alaric	57	2497	dresden.are	+61651656	quests	aquest	-	30545040516
+1795900004	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=2802->2802 offered=17 daily=4->4 coin=+61651656 kill=15412914 streak=1 level=57 target=-1
+1795900004	cmd	Alaric	57	2497	dresden.are	standing	100	24	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 2 in a row! A +10% bonus has been added!'	success:-	+
+1795900004	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	aquest	ga no	You safely collect 17 quest points.	-	-
