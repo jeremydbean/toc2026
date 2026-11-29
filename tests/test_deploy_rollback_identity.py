@@ -178,6 +178,7 @@ class RollbackIdentityTests(unittest.TestCase):
                             f"printf '#!/bin/sh\\n# REBUILT\\nexit 0\\n' > {rbuild}/merc\n"
                             f"chmod +x {rbuild}/merc")
         stub(rbin / "nproc", "echo 1")
+        stub(rbin / "toc-game-probe", "echo unknown")             # never answers
         env = dict(os.environ, PATH=f"{rbin}:{os.environ['PATH']}",
                    TOC_SERVICE="test-game.service", TOC_LIVE_ROOT=str(live),
                    TOC_BUILD_ROOT=str(rbuild), TOC_STATE_DIR=str(live.parent / (live.name + "-st")),
@@ -189,7 +190,8 @@ class RollbackIdentityTests(unittest.TestCase):
                    TOC_REBUILD_COOLDOWN_SEC="0", TOC_MIN_FREE_MB="0",
                    # A running game that never answers is acted on at its
                    # first miss here: the decision under test is what to build.
-                   TOC_PROBE_MISSES="1", TOC_PROBE_RETRY_SEC="0")
+                   TOC_PROBE_MISSES="1", TOC_PROBE_RETRY_SEC="0",
+                   TOC_GAME_PROBE=str(rbin / "toc-game-probe"))
         r = subprocess.run(["bash", str(RECOVERY)], env=env, capture_output=True, text=True,
                            timeout=120)
         resets = [line.split()[-1] for line in
