@@ -57606,3 +57606,8 @@
 1795920600	cmd	Ravagger	10	17	connect.are	standing	97	0	-	west		An odd sight //   Standing before you is one of the most incredible things you have EVER seen. // A giant berry the likes you have never seen before sits in the middle of this	-	+
 1795920603	area	Ravagger	10	3700	school.are	connect.are	school.are	3	east
 1795920603	cmd	Ravagger	10	3700	school.are	standing	97	0	-	east		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795920611	cmd	Ravagger	10	3757	school.are	standing	97	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1795920612	cmd	Ravagger	10	3758	school.are	standing	97	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1795920618	state	Ravagger	10	3758	school.are	lvl=10 hp=138/142 mana=344/344 mv=60/154 align=94 exp=22375 coin=9445613 bank=0 qp=0 prac=13 train=1 stash=0/50 remorts=0
+1795920618	cmd	Ravagger	10	3758	school.are	standing	97	0	-	score		| Name:     Ravagger | Level:          10 | Class:      Monk | // | Played:    4 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1795920619	laid	-	0	0	-	1010	component	87	a vial of grey ooze	29213	korzath2.are	scatter
