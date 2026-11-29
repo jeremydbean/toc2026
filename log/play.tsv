@@ -57082,3 +57082,12 @@
 1795918678	cmd	Ravagger	9	9406	mobfact.are	standing	100	0	-	south		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
 1795918682	cmd	Ravagger	9	9406	mobfact.are	standing	100	0	-	commands	ci	put          run          speedwalk    buy          cast         cc            // -            castle       cgos         channels     donate       exits         // exchange     get          inventory    ignore       kill         look      	-	+
 1795918687	cmd	Ravagger	9	9406	mobfact.are	standing	100	0	-	consider	cit	The Cityguard head is about your level. // The Cityguard head has about half your hit points. // Blow for blow, you would need about 7 rounds to bring The Cityguard head down; it would need about 18 rounds for you.	-	+
+1795918709	cmd	Ravagger	9	9406	mobfact.are	standing	100	0	-	kill	ci	Your punch misses The Cityguard head. // The Cityguard head parries your attack.	-	-
+1795918712	cmd	Ravagger	9	9406	mobfact.are	fighting	89	0	fight	kick		Your kick misses The Cityguard head.	-	-
+1795918715	cmd	Ravagger	9	9406	mobfact.are	fighting	78	0	fight	kick		Your kick scratches The Cityguard head.	-	-
+1795918718	cmd	Ravagger	9	9406	mobfact.are	fighting	78	0	fight	kick		Your kick grazes The Cityguard head.	-	-
+1795918720	cmd	Ravagger	9	9406	mobfact.are	fighting	68	0	fight	kick		Your kick misses The Cityguard head.	-	-
+1795918724	cmd	Ravagger	9	9406	mobfact.are	fighting	56	0	fight	kick		Your kick scratches The Cityguard head.	-	-
+1795918727	coin	Ravagger	9	9406	mobfact.are	+18	loot	(violence)	-	9439762
+1795918730	cmd	Ravagger	9	9406	mobfact.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1795918735	cmd	Ravagger	9	9406	mobfact.are	standing	56	0	-	look	in gu	You do not see that here.	-	-
