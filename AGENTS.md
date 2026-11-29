@@ -8464,31 +8464,36 @@ implemented, relevant tests pass, the diff is reviewed, and any limitation or
 unrun test is reported. Do not leave required long-running test/server sessions
 unattended at final response.
 
-## Auto-AFK and the idle turkey (Nov 28, 2026)
-- `src/act_comm.c` `afk_note_command` (called from the comm.c dispatch for every line a playing descriptor types) hashes the line, case and spacing aside, against the player's last `AFK_RECENT` (6) different lines. A line unlike them all sets `pcdata->played_at`; repeats do not, so an anti-idle trigger cycling a few commands never counts as play.
-- `afk_auto_check` (update.c tick, mortals with a link) sets PLR_AFK with `pcdata->auto_afk` after `AUTO_AFK_SECS` (600; `TOC_AUTOAFK_SECS` in tests) without play, never mid-fight. The next new line clears an auto AFK; a player's own AFK is unchanged (AFK or a tell clears it). Nothing is saved; PLR_AFK was already session-only.
-- `afk_playing_within(ch, secs)` is the shared "really at the keyboard" test. The giant turkey uses it (`TURKEY_IDLE` 180 s, `TOC_TURKEY_IDLE`), and `turkey_refund_unseen` gives back `turkey_year` when it takes off unfought with its prey still where it dropped them and no new line since the snatch.
-- Owner request after a level 57 was carried off while idle on 2026-11-27; that player's marker was cleared on the host by hand at the owner's request (backup copy in /tmp on the host).
-- Tests: `tests/test_auto_afk.py`, `tests/test_giant_turkey.py` (idler and refund). Test with varied commands: repeats are deliberately not play.
+## AFK, idle players and pickpockets (Nov 28-29, 2026)
+- **What counts as play:** `src/act_comm.c` `afk_note_command` is called from the comm.c dispatch for every line a playing descriptor types. It hashes the line (case and spacing aside) against the player's last `AFK_RECENT` (6) different lines. A line unlike them all is play and sets `pcdata->played_at`; repeats are not, so an anti-idle trigger cycling a few commands never counts. `afk_playing_within(ch, secs)` is the shared "really at the keyboard" test.
+- **Auto-AFK:** `afk_auto_check` (update.c tick, mortals with a link) sets PLR_AFK with `pcdata->auto_afk` after `AUTO_AFK_SECS` (600; `TOC_AUTOAFK_SECS` in tests) without play, never mid-fight. The next new line clears it ("Welcome back").
+- **A player's own AFK** lifts on a new line, on a typed movement (a direction, `ne`/`nw`/`se`/`sw`, WALKTO; being led by a group does not count), or on a tell. AFK itself still toggles. PLR_AFK is session-only, as before.
+- **Pickpockets** (`spec_thief`) skip anyone with PLR_AFK. With the rule above, AFK protects only someone really away.
+- **The giant turkey** skips anyone without play in `TURKEY_IDLE` (180 s, `TOC_TURKEY_IDLE`). `turkey_refund_unseen` gives back `turkey_year` when it takes off unfought, with its prey still where it dropped them and no new line since the snatch.
+- **Tests:** `tests/test_auto_afk.py`, `tests/test_thief_afk.py` (25 thieves beside an AFK player, then the same player back) and `tests/test_giant_turkey.py`. Test with varied commands: repeats are deliberately not play.
+- A level 57 was carried off while idle on 2026-11-27 and 11-28; the owner had their turkey marker cleared on the host both times (backups in /tmp on the host).
 
-## Oracle stop and Pilgrim's Bounty extension (Nov 29, 2026)
-- The Oracle trial promotion ended 2026-11-29 08:42 UTC; Oracle's system stopped the instance at 09:11 (audit: SYSTEM- grouping, no user). Starts were refused with "Too many requests for the tenant" until the owner submitted the Pay As You Go upgrade; the host came back about 17:08 UTC and every unit, the game and the site recovered on their own. The UptimeRobot backup/mirror monitors read `/api/ops-summary?only=...`, which is 503 for the first heartbeat after a boot (game still starting) and 200 from the next one.
-- "database_preprod" in the tenancy's audit log is Oracle's own service principal (another tenancy, auth type service), not a user here.
-- `src/holiday.c` `holiday_extensions[]` adds days to one year's window (by the year it starts): Pilgrim's Bounty 2026 runs to Dec 2. Remove or add rows the same way for later outages; `tests/test_holidays.py` pins the 2026 and 2027 dates.
+## GAIN, and Pilgrim's Bounty 2026 (Nov 29, 2026)
+- GAIN refused for want of training sessions says the cost, what you have, and GAIN CONVERT. It used to say "You are not yet ready for that skill", which a level 10 monk read as a level gate and reported as a bug. GAIN LIST ends with sessions and practices; GAIN CONVERT short of practices says how many you have. `tests/test_gain_trains.py`.
+- `src/holiday.c` `holiday_extensions[]` adds days to one year's window, by the year the window starts. Pilgrim's Bounty 2026 runs to Dec 2 for the outage (below). Add or remove rows the same way for later outages; `tests/test_holidays.py` and `tests/test_holiday_lifecycle.py` (`EXTENSIONS`) pin the dates.
 
-- GAIN refused for want of training sessions now says the cost and what you have, and how to get more (GAIN CONVERT); it used to say "You are not yet ready", which a player read as a level gate (BUG, 2026-11-29). GAIN LIST ends with sessions and practices. `tests/test_gain_trains.py`.
-- Pickpockets (`spec_thief`) skip anyone with PLR_AFK, set by the player or by auto-AFK (owner, 2026-11-29). `tests/test_thief_afk.py` puts 25 thieves beside an AFK player, then the same player back.
-
-## Answering player reports (Nov 29, 2026) -- the workflow
+## Answering player reports -- the workflow (Nov 29, 2026)
 When the owner asks about bug reports, typos or ideas:
-1. `python3 tools/reports.py list` (unanswered, last 30 days; `--all` for every one) and `tools/reports.py show <id>` for the character, room, last commands and what the game said back (from the synced `log/play.tsv`). `backlog` shows the older report files.
-2. Reproduce with synthetic characters, fix, test.
-3. `tools/reports.py reply <id> "short answer"` appends to `area/bug_replies.dat`; commit it with the fix and it is posted as a note from the Immortals when that deploy boots (`src/bugreply.c`). `--now` also sends it on the live game through the admin queue (`reply|<id>|<player>|<text>`), under the same id, so the boot posts nothing twice. Staff can answer in game with `REPORTS REPLY <player> <text>`.
-4. Owner's rule: replies are short and simple -- what was wrong, what changed, what to do now. A few sentences (the tool refuses over 400 characters without `--long`).
-- A player-set AFK now also lifts on a new command or a typed movement (not when led by a group), AFK itself excepted (owner, 2026-11-29); thieves skip AFK, so AFK is for being away, not a shield.
+1. **Read:** `python3 tools/reports.py list` shows unanswered reports from the last 30 days (`--all` for every one). `tools/reports.py show <id>` shows the character, the room, the last commands and what the game said back, from the synced `log/play.tsv`. `backlog` shows the older report files. Ids are `<yyyymmdd>-<hhmmss>-<player>-<kind>` (UTC).
+2. **Fix:** reproduce with synthetic characters, fix, test.
+3. **Reply:** `tools/reports.py reply <id> "short answer"` appends to `area/bug_replies.dat`. Commit it with the fix, and it is posted as a note from the Immortals when that deploy boots (`src/bugreply.c`). `--now` also sends it to the live game at once through the admin queue (`reply|<id>|<player>|<text>`, comm.c), under the same id, so the boot posts nothing twice. Staff can answer in game with `REPORTS REPLY <player> <text>` (`bug_reply_now`).
+4. **Owner's rule:** replies are short and simple -- what was wrong, what changed, what to do now, in a few sentences. The tool refuses over 400 characters without `--long`. Mention any compensation the owner grants (e.g. trains added to the player file on the host, with the player offline).
+- `tests/test_reports_tool.py` runs the tool on a throwaway repo; `tests/test_bug_replies.py` covers REPORTS REPLY, the queue and boot-time posting.
 
-## Protections against the host being stopped (Nov 29, 2026)
-- **Crash-safe sync:** `toc-state-sync` sets `core.fsync committed,index` and `core.fsyncMethod fsync` on its clone every run. Oracle's power cut on 2026-11-29 left that clone's objects broken; it recloned itself at the boot after (the `state-repo.broken-auto-*` copy).
-- **Journal:** `deploy/windows-vm/journald-toc.conf` is installed by `toc-install-units` as `/etc/systemd/journald.conf.d/toc.conf` (written every 10 s, kept on disk). The power cut had lost the journal's last minute.
-- **Auto-start:** considered and dropped (owner, 2026-11-29): it needed a separate Oracle user with its own email and API key. A stopped instance is noticed by UptimeRobot and started by hand in the console.
-- **Owner-side:** the account is Pay As You Go (no more trial or idle stops) with a $1 budget alert. Weekly boot-volume backups (a `toc-weekly` policy, 3 kept, plus one manual) are in the free 5. UptimeRobot alerts should go to the owner's phone.
+## The Oracle stop of Nov 29, 2026, and the protections since
+- **What happened:** the free-trial promotion ended at 08:42 UTC, and Oracle's system stopped the instance at 09:11 (Audit: an `InstanceAction` stop with every identity field null and a `SYSTEM-` grouping id). It was a hard power-off: the journal simply ends at 09:10, with no shutdown. Starts were refused with "Too many requests for the tenant" (429) until the owner upgraded the account to Pay As You Go. The host came back about 17:08 UTC, and every unit, the game and the site recovered on their own.
+- **Not a breach:** "database_preprod" in the tenancy's audit log is Oracle's own service principal (another tenancy, auth type service, read-only ListCompartments).
+- **Monitors after a boot:** UptimeRobot's backup and mirror monitors read `/api/ops-summary?only=...`. That is 503 for the first heartbeat after a boot (the game still starting) and 200 from the next one.
+- **Crash-safe sync:** `toc-state-sync` sets `core.fsync committed,index` and `core.fsyncMethod fsync` on its clone every run. The power cut had left the clone's objects broken; it recloned itself at the next boot (the `state-repo.broken-auto-*` copy).
+- **Journal:** `deploy/windows-vm/journald-toc.conf` is installed by `toc-install-units` as `/etc/systemd/journald.conf.d/toc.conf` (kept on disk, written every 10 s; journald restarted when it changes). The power cut had lost the journal's last minute.
+- **Account and backups (owner, in the console):** Pay As You Go, so no more end-of-trial or idle stops; a `monthly-1-dollar-cap` budget alert at $1. The boot volume has a `toc-weekly` backup policy (incremental, Sundays 10:00 UTC, 20 days kept) plus a manual full backup `toc-boot-2026-11-29`, at most 4 of the 5 free. The reserved public IP `toc-server-ip` stays attached across stops.
+- **Auto-start:** considered and dropped (owner): it needed a separate Oracle user with an email of its own. UptimeRobot notices a stopped instance, and it is started by hand.
+- **Build lesson:** CI's gcc refuses things a Mac's clang allows (`-Werror=format-truncation`, `-Werror=arith-conversion`). For C changes, a strict build in a scratch directory on the host (gcc 13, flags from `scripts/validate.sh` with `TOC_STRICT_CONVERSION=1`) catches them before CI. Copy only sources, never `*.o`.
+
+## The GitHub Wiki (Nov 29, 2026)
+- github.com/jeremydbean/toc2026/wiki is a separate repository (`toc2026.wiki.git`). It was last rewritten in April 2026, so most of its pages are older than `wiki/` here. `In-Game-Building` and `area-building-guide` there mirror `wiki/building-guide.md` and `wiki/area-building-guide.md`. Each starts with a note naming the repository copy as current, and links to other repository pages point at github.com/.../blob/main/wiki/. When either guide changes here, re-copy it: clone the wiki repo, regenerate the two pages, and push to `master`.

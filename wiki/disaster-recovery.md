@@ -3,7 +3,7 @@
 One page, in the order you will actually need it. Everything on it has
 been run at least once rather than only written down.
 
-The game runs on an Oracle Cloud instance (Always Free ARM, Ubuntu
+The game runs on an Oracle Cloud instance (Always Free ARM on a Pay As You Go account since 2026-11-29, Ubuntu
 24.04) reached at `129.159.105.156`, which `timesofchaos.com` (and
 `www.timesofchaos.com`, and the older `toc.jeremybean.com`) points to.
 It moved there on 2026-10-01. Two earlier hosts are gone and not coming
@@ -68,7 +68,19 @@ have actually caused it:
 
 Soft-reboot or start it from the OCI console (Compute -> Instances ->
 the instance -> Reboot / Start), or `sudo reboot` over SSH if you can
-still reach it. The enabled units bring the game, dashboard, sync and
+still reach it.
+
+If it shows **Stopped** and nobody stopped it, look in Governance ->
+Audit for an `InstanceAction` stop. One with every identity field empty
+and a `SYSTEM-` grouping id was Oracle's doing. On 2026-11-29 that was
+the free trial ending: a hard power-off at 09:11 UTC, with no shutdown,
+and seven hours down. The account has been Pay As You Go since then, so
+Oracle no longer stops it for a trial ending or for being idle. A
+`monthly-1-dollar-cap` budget alert reports any charge. While the
+account was still free, every Start was refused with "Too many requests
+for the tenant" (429). Audit entries from "database_preprod" are
+Oracle's own service, not a user. The reserved IP (`toc-server-ip`)
+stays attached across a stop, so DNS never needs changing. The enabled units bring the game, dashboard, sync and
 recovery back on their own; a full reboot has been tested end to end. If
 the instance will not start with "out of host capacity", that is the ARM
 free-tier capacity limit -- retry later, or restore onto another shape
@@ -332,7 +344,16 @@ five more. It starts no CI run and no deploy.
   git calls broken is moved to `state-repo.broken-auto-<stamp>` and
   cloned afresh -- at most once an hour; broken again sooner, it waits
   for **Repair the state sync**. A network or GitHub failure is only
-  reported.
+  reported. Since 2026-11-29 its git flushes every write to disk
+  (`core.fsync`), so a power cut should leave the last whole commit rather
+  than a broken clone; that day's cut needed the reclone.
+- The journal is written to disk every ten seconds
+  (`/etc/systemd/journald.conf.d/toc.conf`, from
+  `deploy/windows-vm/journald-toc.conf`), so the run-up to a power cut is
+  kept.
+- After a boot, UptimeRobot's backup and mirror monitors (they read
+  `/api/ops-summary?only=...`) stay red for one heartbeat, about five
+  minutes, while the game starts. They turn green on their own.
 - Every two minutes `toc-game-recovery` starts any enabled toc timer (and
   the helper's path unit, and caddy) found stopped, starts `toc-web` if it
   is down, and restarts it after two missed health checks in a row. A
@@ -347,6 +368,17 @@ five more. It starts no CI run and no deploy.
   filled with 43 GB of loose git objects and the sync failed for a day.
 
 ## The machine is gone
+
+**First choice, if the account still exists:** restore the boot volume
+from a backup. Its `toc-weekly` policy keeps an incremental backup each
+Sunday at 10:00 UTC for 20 days, alongside the manual full backup
+`toc-boot-2026-11-29`: at most 4, all within the free 5. In the OCI
+console, go to Storage -> Boot volume backups -> the newest -> Create
+boot volume, then create an instance from that volume (A1.Flex, 4 OCPU /
+24 GB), and move the reserved IP `toc-server-ip` to it. Everything on
+the machine comes back as it was at the backup, setup included. Then
+bring player state up to the minute from GitHub, as below. A backup is
+up to a week old, while the state sync is at most a minute behind.
 
 This is the one that matters, and it is rehearsed rather than
 theoretical. On any fresh Debian-family box:

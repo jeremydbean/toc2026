@@ -104,6 +104,26 @@ python3 tools/consider_audit.py                    # CONSIDER against real fight
 python3 tools/audit_players.py                     # player files against the tables
 ```
 
+### Players' reports, and answering them
+
+`tools/reports.py` reads BUG, TYPO and IDEA reports from the synced journal
+and writes the replies:
+
+```bash
+python3 tools/reports.py list                 # unanswered, last 30 days (--all: every one)
+python3 tools/reports.py show <id>            # who, where, last commands, the game's replies
+python3 tools/reports.py reply <id> "short answer"         # ships with the next deploy
+python3 tools/reports.py reply <id> "short answer" --now   # and sends it live now
+```
+
+A reply goes into `area/bug_replies.dat`. Commit it with the fix, and it is
+posted to the player as a note from the Immortals when that deploy boots.
+`--now` sends it to the live game at once as well (over `ssh toc-oracle`),
+under the same id, so it is never posted twice. In game, staff can answer
+with `REPORTS REPLY <player> <short answer>`: the player is told at once
+if online, or at login. Keep replies to a few plain sentences: what was
+wrong, what changed, what to do now.
+
 Recounted on 2026-11-15, the checked-in parser inventory is 102 listed area
 files, 7,766 rooms, 2,508 mobiles, and 3,762 objects (the native validator
 said `areas=95 mobs=2508 objects=3762 rooms=7766`); recount with the tools

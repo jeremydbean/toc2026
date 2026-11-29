@@ -15,7 +15,7 @@ play, player killing, permanent achievements, advanced equipment comparison,
 and a large collection of hand-built areas.
 
 > **Where the live game runs:** the public server is an Oracle Cloud
-> instance (Always Free ARM, Ubuntu 24.04) that `timesofchaos.com`
+> instance (Always Free ARM on a Pay As You Go account, Ubuntu 24.04) that `timesofchaos.com`
 > resolves to (the older `toc.jeremybean.com` points there too). Operators and automated sessions should read
 > [Disaster Recovery](wiki/disaster-recovery.md) for the deploy command,
 > backups, and rebuild procedure.

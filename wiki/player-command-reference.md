@@ -213,7 +213,7 @@ remort thresholds and class/race restrictions.
 | `quiet`, `deaf` | `quiet`: only says and emotes; `deaf`: no tells. `shout` alone toggles hearing shouts |
 | `ignore` | Ignore a named player |
 | `beep` | Staff-level or context-limited alert command |
-| `afk [message]` | Mark yourself away; tellers see your message; sending a tell or reply clears it |
+| `afk [message]` | Mark yourself away; tellers see your message; a new command, a step elsewhere, or a tell clears it. Ten minutes without a new command marks you AFK anyway. Pickpockets leave AFK players alone |
 
 Some channel commands are level-gated or may be disabled by local rules.
 
@@ -241,7 +241,7 @@ an irreversible action.
 | `prompt` | Configure the command prompt |
 | `alias` | Manage server-side aliases; one may run up to ten commands separated by `;` |
 | `description`, `title` | Customize character presentation; a title you set stays through levels until `title default` |
-| `afk [message]` | Toggle away status |
+| `afk [message]` | Toggle away status (lifts when you play again) |
 
 `AUTOGOLD` takes currency directly from a defeated mobile's corpse when
 `AUTOLOOT` is off. `AUTOSAC` sacrifices only empty corpses; anything that was

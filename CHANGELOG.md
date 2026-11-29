@@ -8,11 +8,32 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-11-29 -- reports, AFK, GAIN, and the Oracle stop
+
+- **Reports:** `tools/reports.py` lists players' BUG, TYPO and IDEA
+  reports with whether each is answered, and shows one with its context
+  (the character, the room, the commands before it and the game's
+  replies). It writes a short reply that ships with the fix, or goes out
+  at once through the admin queue (`reply|<id>|<player>|<text>`). Staff
+  can answer in game with REPORTS REPLY.
+- **AFK and thieves:** pickpockets leave AFK players alone. A player's own
+  AFK lifts on a new command or a step to another room, so AFK is for
+  being away.
+- **GAIN:** short of training sessions, it says the cost and what you
+  have, not "not yet ready". GAIN LIST ends with sessions and practices.
+- **Pilgrim's Bounty 2026** runs to December 2, making up for the outage
+  (`holiday_extensions` in `src/holiday.c`).
+- **Ops:** Oracle stopped the instance at the end of its free trial (a
+  hard power-off). The state sync's git now flushes every write
+  (`core.fsync`), and journald writes to disk every ten seconds
+  (`journald-toc.conf`). The account is Pay As You Go, with a budget alert
+  and weekly boot-volume backups.
+
 ### 2026-11-28 -- auto-AFK and the idle turkey
 
 - Ten minutes without a new command marks a player AFK; a client
   re-sending the same few commands does not count as play. The next new
-  command clears it; an AFK the player set stays theirs.
+  command clears it.
 - The giant turkey passes over idle players, and gives a visit back when
   it leaves unfought before its prey answered.
 
