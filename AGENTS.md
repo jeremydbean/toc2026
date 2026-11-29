@@ -8497,3 +8497,6 @@ When the owner asks about bug reports, typos or ideas:
 
 ## The GitHub Wiki (Nov 29, 2026)
 - github.com/jeremydbean/toc2026/wiki is a separate repository (`toc2026.wiki.git`). It was last rewritten in April 2026, so most of its pages are older than `wiki/` here. `In-Game-Building` and `area-building-guide` there mirror `wiki/building-guide.md` and `wiki/area-building-guide.md`. Each starts with a note naming the repository copy as current, and links to other repository pages point at github.com/.../blob/main/wiki/. When either guide changes here, re-copy it: clone the wiki repo, regenerate the two pages, and push to `master`.
+
+## Deploys do not wait for staff (Nov 29, 2026)
+- The game's MSSP reply sends MORTALS (players who are not staff, `telnet_count_mortals`, through a switch) as well as PLAYERS (every playing descriptor, unchanged for listings). `toc-auto-deploy` asks `toc-game-probe --mortals`, so the owner or other staff online no longer hold an automatic deploy; toc-deploy's own announce and save still reach them. A game too old to send MORTALS is answered with PLAYERS, never taken for empty. `tests/test_probe_mortals.py`.

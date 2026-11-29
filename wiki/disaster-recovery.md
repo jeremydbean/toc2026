@@ -211,10 +211,14 @@ job has passed for it on a push to `main` (CI takes about fifteen
 minutes), pinned to that commit and rolling the code -- never player
 state -- back if the game does not come back healthy; `[deploy now]` on a line of its own in the message of the commit
 carrying the code skips the CI wait for that code (not for code pushed
-after it). It never restarts the game while anybody is playing, or while the game
-cannot say who is: the status reads `holding <sha>: N player(s) online`
-(or `the game did not say who is online`) and it looks again every ten
-minutes until the game is empty (owner, 2026-10-20). A game that is not
+after it). It never restarts the game while a player who is not staff is
+on, or while the game cannot say who is: the status reads `holding <sha>:
+N player(s) online` (or `the game did not say who is online`) and it looks
+again every ten minutes until no player is on (owner, 2026-10-20). Staff
+online do not hold it (2026-11-29: MSSP's MORTALS count, read with
+`toc-game-probe --mortals`); they get the deploy's warning and save like
+anyone. `[deploy with players]` on a line of its own, in any commit
+waiting to ship, lifts the hold after a minute's warning. A game that is not
 running at all is deployed. A deploy
 by hand is the override; from a session that can only push, so is
 `[deploy with players]` on a line of its own in any waiting commit (owner, 2026-10-24), which

@@ -356,6 +356,22 @@ int telnet_count_players( void )
     return players;
 }
 
+/* Players who are not staff (is_staff, through a switch): the count an
+   automatic deploy waits on (owner, 2026-11-29: "skip staff" -- the deploy
+   held for the owner alone). Sent as MSSP's MORTALS; PLAYERS stays every
+   playing descriptor, as listings expect. */
+int telnet_count_mortals( void )
+{
+    DESCRIPTOR_DATA *d;
+    int mortals = 0;
+
+    for ( d = descriptor_list; d != NULL; d = d->next )
+        if ( d->connected == CON_PLAYING && d->character != NULL
+        &&   !is_staff( d->original != NULL ? d->original : d->character ) )
+            mortals++;
+    return mortals;
+}
+
 static void mssp_pair( char *buf, size_t size, size_t *len,
                        const char *name, const char *value )
 {
@@ -400,6 +416,9 @@ static void telnet_send_mssp( DESCRIPTOR_DATA *d )
 
     snprintf( value, sizeof(value), "%d", telnet_count_players() );
     mssp_pair( buf, sizeof(buf), &len, "PLAYERS", value );
+
+    snprintf( value, sizeof(value), "%d", telnet_count_mortals() );
+    mssp_pair( buf, sizeof(buf), &len, "MORTALS", value );
 
     snprintf( value, sizeof(value), "%ld", (long)boot_time_stamp );
     mssp_pair( buf, sizeof(buf), &len, "UPTIME", value );

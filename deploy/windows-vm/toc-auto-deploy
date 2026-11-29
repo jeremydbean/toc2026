@@ -35,9 +35,10 @@
 #     so its success means the same thing it always did;
 #   * this exact commit has not already been tried and failed, so a bad
 #     push restarts the game once, not every ten minutes;
-#   * nobody is playing (owner, 2026-10-20: do not reboot while players
-#     are on). The game's own count of playing descriptors is read over
-#     MSSP (toc-game-probe); while it is above zero the commit is held,
+#   * nobody but staff is playing (owner, 2026-10-20: do not reboot while players
+#     are on; 2026-11-29: "skip staff"). The game's own count of playing
+#     descriptors that are not staff is read over MSSP (toc-game-probe
+#     --mortals, MORTALS); while it is above zero the commit is held,
 #     not tried, and the next tick looks again. A count nobody can read
 #     -- a hung game, a half-started one -- is not zero, and holds the
 #     commit the same way; only a game that is not running at all
@@ -231,7 +232,8 @@ hand_over_git_requests() {
 # listens, or "unknown". Anything else the probe says -- or a probe that
 # is missing or fails -- is "unknown".
 players_online() {
-    answer=$("$PLAYERS_PROBE" "$GAME_HOST" "$GAME_PORT" 2>/dev/null) || answer=unknown
+    # Staff are not waited for (owner, 2026-11-29: "skip staff"): --mortals.
+    answer=$("$PLAYERS_PROBE" --mortals "$GAME_HOST" "$GAME_PORT" 2>/dev/null) || answer=unknown
     case "$answer" in
         down) echo down ;;
         ''|*[!0-9]*) echo unknown ;;

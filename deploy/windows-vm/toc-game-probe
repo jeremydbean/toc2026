@@ -19,6 +19,9 @@ decide whether a deploy would interrupt anybody, and toc-deploy reads it
 to decide whether a game it just started is healthy. "unknown" is never
 zero -- it holds an automatic deploy and fails a health check.
 
+--mortals counts only players who are not staff (MSSP's MORTALS, owner
+2026-11-29: an automatic deploy need not wait for staff). A game too old
+to send MORTALS is answered with PLAYERS, so it is never taken for empty.
 The question is the one webadmin's probe_game asks (IAC DO MSSP). It
 exits 0 whatever it prints; the word is the answer.
 """
@@ -29,7 +32,7 @@ import time
 IAC, SB, SE, DO, MSSP = 255, 250, 240, 253, 70
 
 
-def probe(host: str, port: int, wait: float = 3.0) -> str:
+def probe(host: str, port: int, wait: float = 3.0, field: bytes = b"PLAYERS") -> str:
     try:
         sock = socket.create_connection((host, port), timeout=wait)
     except ConnectionRefusedError:
@@ -54,10 +57,13 @@ def probe(host: str, port: int, wait: float = 3.0) -> str:
                 if b < 0:
                     continue
                 # MSSP: VAR(1) name VAL(2) value, repeated.
+                fields = {}
                 for part in buf[a + 3:b].split(b"\x01")[1:]:
                     name, _, val = part.partition(b"\x02")
-                    val = val.strip()
-                    if name == b"PLAYERS" and val.lstrip(b"-").isdigit():
+                    fields[name] = val.strip()
+                for name in (field, b"PLAYERS"):
+                    val = fields.get(name, b"")
+                    if val.lstrip(b"-").isdigit():
                         return str(max(0, int(val)))
                 break
         except OSError:
@@ -66,10 +72,15 @@ def probe(host: str, port: int, wait: float = 3.0) -> str:
 
 
 if __name__ == "__main__":
-    host = sys.argv[1] if len(sys.argv) > 1 else "127.0.0.1"
+    args = sys.argv[1:]
+    field = b"PLAYERS"
+    if args and args[0] == "--mortals":
+        field = b"MORTALS"
+        args = args[1:]
+    host = args[0] if len(args) > 0 else "127.0.0.1"
     try:
-        port = int(sys.argv[2]) if len(sys.argv) > 2 else 9000
+        port = int(args[1]) if len(args) > 1 else 9000
     except ValueError:
         print("unknown")
         sys.exit(0)
-    print(probe(host, port))
+    print(probe(host, port, field=field))

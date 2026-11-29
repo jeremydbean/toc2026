@@ -3938,6 +3938,7 @@ void    component_scatter ( bool always );
 int     forage_relocate_stale ( int *herbs, int *comps );
 void    forage_announce ( int moved_herbs, int moved_comps, int laid_herbs, int laid_comps );
 int     telnet_count_players ( void );
+int     telnet_count_mortals ( void );
 
 /* Defined in update.c, beside the scatterer that enforces them: how many
    may lie on the ground at once (owner, 2026-11-13: more common, and
