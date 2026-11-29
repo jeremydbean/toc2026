@@ -47,6 +47,8 @@ bool write_to_descriptor( DESCRIPTOR_DATA *d, const char *txt, int length )
     return write_raw_to_descriptor( d, txt, length );
 }
 
+/* MSSP's MORTALS count leaves staff out (handler.c); nobody here is staff. */
+bool is_staff( const CHAR_DATA *ch ) { (void) ch; return false; }
 void gmcp_on_enabled( DESCRIPTOR_DATA *d ) { (void) d; }
 void gmcp_on_disabled( DESCRIPTOR_DATA *d ) { (void) d; }
 void gmcp_handle_message( DESCRIPTOR_DATA *d, const char *m ) { (void) d; (void) m; }

@@ -4077,13 +4077,14 @@ non-blocking, after its own) and leaves the game alone while a deploy
 holds it: a deploy stops the game on purpose and builds in the tree
 recovery would reset.
 
-**It is a free-tier box, and that is the one soft spot.** The Oracle
-account is still on the 30-day trial; upgrading it to Pay As You Go --
-which keeps it $0 -- is what exempts an idle Always Free instance from
-being reclaimed. A reclamation would lose nothing anyway: the state sync
-(above) and `toc-restore` rebuild the game on a fresh box -- Oracle,
-Linode, anything Debian-family -- in minutes, so a host loss here is an
-outage, not a data loss. That is the whole point of the backup design.
+**It runs on Always Free resources in a Pay As You Go account** (since
+2026-11-29, when the trial's end stopped the instance -- see "The Oracle
+stop of Nov 29, 2026" below). Pay As You Go is what exempts an idle Always
+Free instance from being reclaimed; within the free allowances it costs
+$0. A host loss would lose nothing anyway: the state sync (above) and
+`toc-restore` rebuild the game on a fresh box -- Oracle, Linode, anything
+Debian-family -- in minutes, so a host loss here is an outage, not a data
+loss. That is the whole point of the backup design.
 
 **The old deploy appliances are gone** (removed 2026-11-11, with
 `zStartup/`, `archive/`, the Pi and Hyper-V wiki pages and the dashboard's
@@ -8489,9 +8490,9 @@ When the owner asks about bug reports, typos or ideas:
 - **What happened:** the free-trial promotion ended at 08:42 UTC, and Oracle's system stopped the instance at 09:11 (Audit: an `InstanceAction` stop with every identity field null and a `SYSTEM-` grouping id). It was a hard power-off: the journal simply ends at 09:10, with no shutdown. Starts were refused with "Too many requests for the tenant" (429) until the owner upgraded the account to Pay As You Go. The host came back about 17:08 UTC, and every unit, the game and the site recovered on their own.
 - **Not a breach:** "database_preprod" in the tenancy's audit log is Oracle's own service principal (another tenancy, auth type service, read-only ListCompartments).
 - **Monitors after a boot:** UptimeRobot's backup and mirror monitors read `/api/ops-summary?only=...`. That is 503 for the first heartbeat after a boot (the game still starting) and 200 from the next one.
-- **Crash-safe sync:** `toc-state-sync` sets `core.fsync committed,index` and `core.fsyncMethod fsync` on its clone every run. The power cut had left the clone's objects broken; it recloned itself at the next boot (the `state-repo.broken-auto-*` copy).
-- **Journal:** `deploy/windows-vm/journald-toc.conf` is installed by `toc-install-units` as `/etc/systemd/journald.conf.d/toc.conf` (kept on disk, written every 10 s; journald restarted when it changes). The power cut had lost the journal's last minute.
-- **Account and backups (owner, in the console):** Pay As You Go, so no more end-of-trial or idle stops; a `monthly-1-dollar-cap` budget alert at $1. The boot volume has a `toc-weekly` backup policy (incremental, Sundays 10:00 UTC, 20 days kept) plus a manual full backup `toc-boot-2026-11-29`, at most 4 of the 5 free. The reserved public IP `toc-server-ip` stays attached across stops.
+- **Crash-safe sync (code):** `toc-state-sync`'s `harden_clone` sets `core.fsync=all` and `core.fsyncMethod=fsync` on its clone, after every clone and reclone and at each run, and reads them back. A failure goes to the journal and to the receipt's `partial`, which the operations summary reports. `all` because, per git-config(1) for git 2.43, `committed` is only `objects`; `reference` (the branch a push moves) and `index` are separate components. The power cut had left the clone's objects broken; it recloned itself at the next boot (the `state-repo.broken-auto-*` copy).
+- **Journal (code):** `deploy/windows-vm/journald-toc.conf` is installed by `toc-install-units` as `/etc/systemd/journald.conf.d/toc.conf` (kept on disk, written every 10 s; journald restarted when it changes). The power cut had lost the journal's last minute.
+- **Account and backups (owner, in the OCI console -- not code in this repository):** Pay As You Go, so no more end-of-trial or idle stops. A budget named `monthly-1-dollar-cap` emails the owner when actual spend reaches $1 in a month. Despite its name it is not a cap: Oracle Budgets are alerts only and stop nothing. The boot volume has a `toc-weekly` backup policy (incremental, Sundays 10:00 UTC, 20 days kept) plus a manual full backup `toc-boot-2026-11-29`, at most 4 of the 5 free. The reserved public IP `toc-server-ip` stays attached across stops.
 - **Auto-start:** considered and dropped (owner): it needed a separate Oracle user with an email of its own. UptimeRobot notices a stopped instance, and it is started by hand.
 - **Build lesson:** CI's gcc refuses things a Mac's clang allows (`-Werror=format-truncation`, `-Werror=arith-conversion`). For C changes, a strict build in a scratch directory on the host (gcc 13, flags from `scripts/validate.sh` with `TOC_STRICT_CONVERSION=1`) catches them before CI. Copy only sources, never `*.o`.
 
@@ -8500,3 +8501,15 @@ When the owner asks about bug reports, typos or ideas:
 
 ## Deploys do not wait for staff (Nov 29, 2026)
 - The game's MSSP reply sends MORTALS (players who are not staff, `telnet_count_mortals`, through a switch) as well as PLAYERS (every playing descriptor, unchanged for listings). `toc-auto-deploy` asks `toc-game-probe --mortals`, so the owner or other staff online no longer hold an automatic deploy; toc-deploy's own announce and save still reach them. A game too old to send MORTALS is answered with PLAYERS, never taken for empty. `tests/test_probe_mortals.py`.
+
+## Review fixes (Nov 29, 2026, evening)
+- **A tilde in a note could stop the boot.** A mortal's `note + a~b`, or a `~` in a subject, REPORTS REPLY or a queued reply, saved a notes.txt field that read as ended early, and `load_notes` exited. Now:
+  - `save_notes` writes every field through `note_put_field` (a `~` becomes `-`), and every input path smashes tildes.
+  - `load_notes` reads the board a line at a time. A malformed board keeps every note: a text's tail cut short by an early `~` is put back, and a missing field is left empty. The file as it was is kept as `notes.txt.malformed-<seconds>`, and a clean board is written.
+  - `tests/test_note_tilde.py` covers these across real restarts of a disposable world.
+- **Archives:** `toc-ops-summary`'s `verify_archive` reads the whole gzip stream, so its CRC and length are checked as `gzip -t` does, then every member to its end. The cached verdict is keyed by name, size, mtime and SHA-256, and expires after `TOC_ARCHIVE_REVERIFY_MIN` (360).
+- **Mirror:** healthy only when its receipt's commit equals the full `remote_commit` of `last-success`. There is a `TOC_MIRROR_GRACE_SEC` (180) window after a public push, while the mirror catches up.
+- **`tools/reports.py --now`:** each remote command is a single `shlex.join` string, because ssh hands its words to the remote shell unquoted. The queue path is an argument, and the reply goes on stdin.
+- **`toc-game-recovery`:** healthy means `toc-game-probe` got an MSSP answer, not just an open port.
+  - A running game that misses is probed again after `TOC_PROBE_RETRY_SEC` (5), then counted in `probe-misses`.
+  - It is restarted only after `TOC_PROBE_MISSES` (2) runs in a row, with `systemctl restart`, since `start` does nothing to an active unit.

@@ -76,7 +76,9 @@ and a `SYSTEM-` grouping id was Oracle's doing. On 2026-11-29 that was
 the free trial ending: a hard power-off at 09:11 UTC, with no shutdown,
 and seven hours down. The account has been Pay As You Go since then, so
 Oracle no longer stops it for a trial ending or for being idle. A
-`monthly-1-dollar-cap` budget alert reports any charge. While the
+`monthly-1-dollar-cap` budget emails the owner if a month's spend reaches
+$1. Despite its name it is an alert, not a limit: Oracle Budgets stop
+nothing. While the
 account was still free, every Start was refused with "Too many requests
 for the tenant" (429). Audit entries from "database_preprod" are
 Oracle's own service, not a user. The reserved IP (`toc-server-ip`)
