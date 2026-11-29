@@ -57341,3 +57341,25 @@
 1795919934	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	look		Day Care Center //   You are in the north-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a kitchen to the east.	-	+
 1795919937	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	scan		an old doll                        -to the South. // a raggedy anne doll                -to the South. // the dwarven youth                  -to the South.	-	+
 1795919942	cmd	Ravagger	10	6604	daycare.are	standing	100	0	-	south		Day Care Center //   You are in the south-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a playground to the east.	-	+
+1795919946	coin	Ravagger	10	6604	daycare.are	+2	loot	autoloot	corpse of an old doll	9440624
+1795919946	coin	Ravagger	10	6604	daycare.are	+2	loot	kill	corpse of an old doll	9440626
+1795919946	cmd	Ravagger	10	6604	daycare.are	standing	100	2	-	kill	do	Your punch hits an old doll. // An old doll is DEAD!! // You receive 24 experience points (12 of them rested).	-	+
+1795919954	cmd	Ravagger	10	6604	daycare.are	standing	100	0	-	kill	do	Your punch injures a raggedy anne doll. // Your punch grazes a raggedy anne doll.	-	-
+1795919955	coin	Ravagger	10	6604	daycare.are	+2	loot	autoloot	corpse of a raggedy anne doll	9440628
+1795919955	coin	Ravagger	10	6604	daycare.are	+4	loot	(violence)	corpse of a raggedy anne doll	9440632
+1795919960	cmd	Ravagger	10	6604	daycare.are	standing	100	0	-	look		Day Care Center //   You are in the south-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a playground to the east.	-	+
+1795919965	cmd	Ravagger	10	6604	daycare.are	standing	100	0	-	scan		an old doll                        -to the West. // a raggedy anne doll                -to the West. // the dwarven youth                  -to the West.	-	-
+1795919968	cmd	Ravagger	10	6605	daycare.are	standing	100	0	-	west		Day Care Center //   You are in the south-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a staircase to the west.	-	+
+1795919971	cmd	Ravagger	10	6605	daycare.are	standing	100	0	-	kill	do	Your punch misses an old doll. // Your punch misses an old doll.	-	-
+1795919976	got	Ravagger	10	6605	daycare.are	6601	a pink ice ring	treasure	3	1400	autoloot	corpse of an old doll
+1795919976	coin	Ravagger	10	6605	daycare.are	+2	loot	autoloot	corpse of an old doll	9440634
+1795919976	coin	Ravagger	10	6605	daycare.are	+2	loot	(violence)	corpse of an old doll	9440636
+1795919981	cmd	Ravagger	10	6605	daycare.are	standing	100	0	-	wear	rin	You wear a pink ice ring on your left finger.	-	-
+1795919993	cmd	Ravagger	10	6605	daycare.are	standing	97	0	-	consider	do	A raggedy anne doll is well below your level. // A raggedy anne doll has a fraction of your hit points. // Blow for blow, you would need about 3 rounds to bring a raggedy anne doll down; she would need over a hundred rounds for you.	-	+
+1795919995	cmd	Ravagger	10	6605	daycare.are	standing	97	0	-	kill	do	Your punch injures a raggedy anne doll. // Your punch misses a raggedy anne doll.	-	-
+1795919998	laid	-	0	0	-	961	herb	44	a sprig of aconite	9933	valhalla.are	scatter
+1795919998	laid	-	0	0	-	962	component	61	a mummy's wrapping	20114	prison.are	scatter
+1795919999	cmd	Ravagger	10	6605	daycare.are	fighting	100	0	fight	kill	do	You do the best you can!	-	-
+1795920000	got	Ravagger	10	6605	daycare.are	6645	a rotten steak	food	0	140000	autoloot	corpse of a raggedy anne doll
+1795920000	coin	Ravagger	10	6605	daycare.are	+2	loot	autoloot	corpse of a raggedy anne doll	9440638
+1795920000	coin	Ravagger	10	6605	daycare.are	+4	loot	(violence)	corpse of a raggedy anne doll	9440642
