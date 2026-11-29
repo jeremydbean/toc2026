@@ -186,13 +186,15 @@ class TurkeyLiveTests(unittest.TestCase):
         and a visit that ends unfought before its prey types anything new is
         given back -- once they type, it may come again. One they answer
         counts."""
-        env = dict(self.ENV, TOC_TURKEY_GRACE="12", TOC_TURKEY_IDLE="6", TOC_DRAGON_WAIT="10")
+        # Roomy windows: CI runs several worlds at once on one runner, and a
+        # loaded game's disaster cycle comes round late (CI, 2026-11-29).
+        env = dict(self.ENV, TOC_TURKEY_GRACE="12", TOC_TURKEY_IDLE="12", TOC_DRAGON_WAIT="10")
         with LiveMud(extra_env=env) as mud:
             make(mud, "Zgobble", Levl=45, Room=SQUARE)
             with mud.connect(timeout=120) as prey:
                 login(prey, "Zgobble", PW)
                 # Past the grace and well idle: never taken.
-                prey.drain(30.0)
+                prey.drain(40.0)
                 self.assertNotIn("GOBBLE GOBBLE GOBBLE", prey.transcript)
 
                 said = iter(range(1000))
@@ -200,7 +202,7 @@ class TurkeyLiveTests(unittest.TestCase):
                 def type_until_taken() -> bool:
                     # New commands each time: repeats are an anti-idle
                     # client's, not play (afk_playing_within).
-                    deadline = time.time() + 40
+                    deadline = time.time() + 90
                     mark = len(prey.transcript)
                     while time.time() < deadline:
                         prey.send(f"say gobble {next(said)}")
@@ -211,7 +213,7 @@ class TurkeyLiveTests(unittest.TestCase):
 
                 # At the keyboard: it comes. Then nothing typed until it leaves.
                 self.assertTrue(type_until_taken(), prey.transcript[-1500:])
-                self.assertTrue(wait_for(prey, "left in a huff", 40), prey.transcript[-1500:])
+                self.assertTrue(wait_for(prey, "left in a huff", 90), prey.transcript[-1500:])
 
                 # The visit was given back: typing again brings it again.
                 self.assertTrue(type_until_taken(), prey.transcript[-1500:])

@@ -186,7 +186,10 @@ class RollbackIdentityTests(unittest.TestCase):
                    TOC_DEPLOY_LOCK=str(live.parent / (live.name + "-dlock")),
                    TOC_MAINTENANCE_MARKER=str(live.parent / "no-maintenance"),
                    TOC_START_GRACE_SEC="0", TOC_MAX_PLAIN_ATTEMPTS="1",
-                   TOC_REBUILD_COOLDOWN_SEC="0", TOC_MIN_FREE_MB="0")
+                   TOC_REBUILD_COOLDOWN_SEC="0", TOC_MIN_FREE_MB="0",
+                   # A running game that never answers is acted on at its
+                   # first miss here: the decision under test is what to build.
+                   TOC_PROBE_MISSES="1", TOC_PROBE_RETRY_SEC="0")
         r = subprocess.run(["bash", str(RECOVERY)], env=env, capture_output=True, text=True,
                            timeout=120)
         resets = [line.split()[-1] for line in
