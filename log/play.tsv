@@ -58062,3 +58062,9 @@
 1795923465	cmd	Ravagger	10	2106	hood.are	standing	92	1	-	kill	br	Your punch hits a bruiser. // A bruiser is DEAD!! // You receive 384 experience points (192 of them rested).	-	+
 1795923474	cmd	Ravagger	10	2106	hood.are	standing	92	0	-	compare	gl	A) comfortable leather gloves (level 8) // B) a pair of sub issue gloves (level 0), worn // Slot: hands.  Your damage comes from weapons.	-	+
 1795923485	cmd	Ravagger	10	2106	hood.are	standing	92	0	-	wear	glove	You stop using a pair of sub issue gloves. // You wear comfortable leather gloves on your hands.	-	-
+1795923489	cmd	Ravagger	10	2106	hood.are	standing	92	0	-	drop	glo	You drop a pair of sub issue gloves. // A pair of sub issue gloves burst into flames as it hits the ground.	-	-
+1795923491	cmd	Ravagger	10	2107	hood.are	standing	92	0	-	east		White Dragon Boulevard //   A once majestic inn with a white marble facade lies to the south. // Unfortunately, it has fallen into disrepair and decay.  You can continue	-	+
+1795923493	cmd	Ravagger	10	2108	hood.are	standing	92	0	-	east		Corner of Bronze and White Dragon //   This is the north-east corner of the neighborhood. White Dragon // boulevard heads west and Bronze Dragon street heads south.	-	+
+1795923500	laid	-	0	0	-	1112	component	81	a vial of squid ink	7038	sewer.are	scatter
+1795923501	coin	Ravagger	10	2108	hood.are	+20	loot	sacrifice	-	9445707
+1795923501	cmd	Ravagger	10	2108	hood.are	standing	100	9	-	sacrifice	cor	The Gods give you 20 copper coins for your sacrifice.	-	-
