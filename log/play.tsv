@@ -57943,3 +57943,17 @@
 1795923102	cmd	Ravagger	10	3700	school.are	standing	100	0	-	west		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
 1795923110	cmd	Ravagger	10	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
 1795923111	cmd	Ravagger	10	3773	school.are	standing	100	0	-	east		Newbie Train Still In The Station //   This is the Newbie Train.  The first stop will be the mob factory. // Please find a seat if you can.  If you must stand, please hold on to the	-	+
+1795923123	area	Ravagger	10	2101	hood.are	school.are	hood.are	32	east
+1795923123	achieved	Ravagger	10	2101	hood.are	visit-gangland	5	155	east
+1795923123	cmd	Ravagger	10	2101	hood.are	standing	100	0	-	east		                    ACHIEVEMENT EARNED // Wrong Side of Town  +5 points // Find the dark alleyway into Gangland.	-	+
+1795923125	cmd	Ravagger	10	2102	hood.are	standing	100	0	-	east		Beginning of White Dragon Boulevard //   This section of town has been overrun by the Troll gang.  Even the // police stay out of here for fear of being brutalized.  This was once	-	+
+1795923130	cmd	Ravagger	10	2102	hood.are	standing	100	0	-	consider	og	A gang member is well below your level. // A gang member has about half your hit points. // Blow for blow, you would need about 5 rounds to bring a gang member down; he would need about 80 rounds for you.	-	+
+1795923138	cmd	Ravagger	10	2102	hood.are	standing	100	0	-	kill	van	Your punch scratches a vandal. // Your punch grazes a vandal.	-	-
+1795923141	cmd	Ravagger	10	2102	hood.are	fighting	100	0	fight	kick		Your kick misses a vandal.	-	-
+1795923150	cmd	Ravagger	10	2102	hood.are	fighting	96	0	fight	kick		Your kick scratches a vandal.	-	-
+1795923153	cmd	Ravagger	10	2102	hood.are	fighting	92	0	fight	trip		Your trip misses a vandal.	-	-
+1795923154	laid	-	0	0	-	1088	herb	37	a sprig of catnip	4211	dresden.are	scatter
+1795923154	laid	-	0	0	-	1089	herb	48	an alfalfa sprout	4464	dresden.are	scatter
+1795923154	laid	-	0	0	-	1090	component	59	a patch of lycanthrope fur	7678	ultima.are	scatter
+1795923157	cmd	Ravagger	10	2102	hood.are	fighting	88	0	fight	kill		Kill whom?	-	-
+1795923158	cmd	Ravagger	10	2102	hood.are	fighting	88	0	fight	kick		Your kick misses a vandal.	-	-
