@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1795919851
+LogO 1795919926
 Vers 4
 Prom ~
 Race human~
@@ -17,19 +17,19 @@ ChangesSeen ~
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit~
 Cast none
 Levl 10
-Plyd 16867
+Plyd 16942
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
-SkillDamage 14 46 9
-MeleeRatio 1135 46
+SkillDamage 13 48 10
+MeleeRatio 1012 48
 Scro 22
 Room 6602
 HMV  134 134 339 339 154 154
 NewGold 43
 NewPlat 9
-NewCopp 104
-NewSilv 104
+NewCopp 122
+NewSilv 105
 BankCP 0
 IntTime 1795836164
 IntTotal 0
@@ -37,7 +37,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 65
+AchKills 67
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -64,8 +64,8 @@ Achv explored-1 1795150077
 AchSet areas 125046133 477615788 618042065 675805239 816483883 1028131563 1103516333 1255184829 1643837571 1674073230 1879269688 ~
 AchSet rooms 17 101-129 800-801 805-807 809 814-817 2401-2402 2404-2406 2409 2415-2419 2427-2438 2470-2472 2479-2481 2484-2485 2487-2489 2495-2496 2500 2505-2509 2514 3241 3505 3507 3510 3585 3700-3705 3709 3711-3727 3729-3732 3734 3736-3737 3739 3741-3744 3746 3748-3750 3752-3762 3771-3784 3792-3795 4201-4211 4216 4601 4649 4700 4800-4809 6602 7010 7016-7018 7021 7029-7031 9400-9402 9405-9407 9410-9412 9415-9424 24300-24307 24312-24316 24331-24332 24347 24376 24379 24381-24388 ~
 AchSet explored-areas 477615788 ~
-LastOut  1795919851
-Rested 2688 0
+LastOut  1795919926
+Rested 2621 0
 Daily 0 0 0 0 0
 SesLogin 1795399806
 SesDur   30
@@ -75,7 +75,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  21539
+Exp  21673
 Act  65788
 Comm 24608
 Mounted 0
@@ -119,7 +119,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 134 339 154
-Cond 0 39 24
+Cond 0 38 23
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -138,9 +138,9 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'   0  41  -7  24          0          0
-AffD 'bless'   0  41   7  18          0          0
-AffD 'armor'   0   5 -20  17          0          0
+AffD 'bless'   0  40  -7  24          0          0
+AffD 'bless'   0  40   7  18          0          0
+AffD 'armor'   0   4 -20  17          0          0
 End
 
 #O
@@ -253,7 +253,7 @@ Wear 0
 Cost 48
 Cond 100
 Repd 0
-Val  0 0 204 0 0
+Val  0 0 203 0 0
 End
 
 #O
@@ -304,6 +304,36 @@ Cost 100
 Cond 100
 Repd 0
 Val  92 7001 1 0 0
+End
+
+#O
+Vnum 6646
+Nest 0
+Wear -1
+Cost 1500000
+Cond 90
+Repd 0
+Spell 1 'cure light'
+Spell 2 'armor'
+End
+
+#O
+Vnum 6644
+Nest 0
+Wear -1
+Cost 500000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 6621
+Nest 0
+Wear -1
+Lev  3
+Cost 2400
+Cond 90
+Repd 0
 End
 
 #END

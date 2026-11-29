@@ -57330,3 +57330,11 @@
 1795919874	got	Ravagger	10	6602	daycare.are	6600	a toy axe	weapon	0	300000	autoloot	corpse of the dwarven youth
 1795919874	coin	Ravagger	10	6602	daycare.are	+6	loot	(violence)	corpse of the dwarven youth	9440621
 1795919885	cmd	Ravagger	10	6602	daycare.are	standing	97	0	-	drop	axe	You drop a toy axe.	-	-
+1795919887	coin	Ravagger	10	6602	daycare.are	+1	loot	sacrifice	-	9440622
+1795919887	cmd	Ravagger	10	6602	daycare.are	standing	97	0	-	sacrifice	axe	The Gods give you one copper coin for your sacrifice.	-	-
+1795919890	cmd	Ravagger	10	6602	daycare.are	standing	97	0	-	inventory		You are carrying: //      a linen robe //      a juicy steak	-	+
+1795919907	cmd	Ravagger	10	6602	daycare.are	standing	97	0	-	compare	robe	A) a linen robe (level 3) // B) a sub issue cape (level 0), worn // Slot: about body.  Your damage comes from weapons.	-	+
+1795919926	laid	-	0	0	-	947	herb	46	a juniper berry	8731	kerofk.are	scatter
+1795919926	laid	-	0	0	-	948	component	86	an inert gelatinous cube	29470	world.are	scatter
+1795919927	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	wear	rob	You stop using a sub issue cape. // You wear a linen robe about your body.	-	-
+1795919931	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	drop	ca	You drop a sub issue cape. // A sub issue cape burst into flames as it hits the ground.	-	-
