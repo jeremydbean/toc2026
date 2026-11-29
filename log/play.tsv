@@ -57121,3 +57121,7 @@
 1795918857	cmd	Ravagger	9	9419	mobfact.are	standing	87	0	-	kill	wo	Your punch grazes The factory worker. // Your punch injures The factory worker.	-	-
 1795918864	cmd	Ravagger	9	9419	mobfact.are	standing	87	0	-	kick		You aren't fighting anyone.	-	-
 1795918865	cmd	Ravagger	9	9418	mobfact.are	standing	87	0	-	north		Primary Assembly Line //   This is the primary assembly line of the mob factory. Here, all the // mobs seen roaming around the city of Midgaard are manufactured from	-	+
+1795918866	cmd	Ravagger	9	9418	mobfact.are	standing	87	0	-	kill	wo	Your punch scratches The factory worker. // The factory worker walks off to the south. // The factory worker has fled!	-	-
+1795918872	cmd	Ravagger	9	9419	mobfact.are	standing	87	0	-	south		Primary Assembly Line //   This is the primary assembly line of the mob factory. Here, all the // mobs seen roaming around the city of Midgaard are manufactured from	-	+
+1795918874	coin	Ravagger	9	9419	mobfact.are	+6	loot	kill	-	9439774
+1795918874	cmd	Ravagger	9	9419	mobfact.are	standing	99	1	-	kill	wo	Your punch injures The factory worker. // The factory worker is DEAD!! // You receive 72 experience points (36 of them rested).	-	+
