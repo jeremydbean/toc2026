@@ -57196,3 +57196,15 @@
 1795919119	laid	-	0	0	-	906	herb	42	a marjoram plant	4625	dresden.are	scatter
 1795919120	cmd	Ravagger	9	7018	sewer.are	standing	100	0	-	east		The ordinary junction //   This looks like an ordinary junction, actually it seems very quiet // here. The pipelines lead west, east and north.	-	+
 1795919121	cmd	Ravagger	9	7031	sewer.are	standing	100	0	-	east		A triple junction //   You stand in a junction with pipes leading west, north and east. // [Exits: north east west]	-	+
+1795919125	cmd	Ravagger	9	7031	sewer.are	fighting	100	0	fight	consider	rat	The great sewer rat is a little below your level. // The great sewer rat has about half your hit points. // Blow for blow, you would need about 4 rounds to bring the great sewer rat down; he would need about 66 rounds for you.	-	+
+1795919129	cmd	Ravagger	9	7031	sewer.are	fighting	99	0	fight	kick		Your kick scratches the great sewer rat.	-	-
+1795919134	cmd	Ravagger	9	7031	sewer.are	fighting	94	0	fight	kick		Your kick grazes the great sewer rat.	-	-
+1795919137	cmd	Ravagger	9	7031	sewer.are	fighting	94	0	fight	kick		Your kick misses the great sewer rat.	-	-
+1795919139	achieved	Ravagger	10	7031	sewer.are	level-10	5	125	kick
+1795919139	level	Ravagger	10	7031	sewer.are	9	10	Monk 	0	21519	-1	kick
+1795919139	got	Ravagger	10	7031	sewer.are	96	a map of Sewer	map	0	100	autoloot	corpse of the great sewer rat
+1795919139	got	Ravagger	10	7031	sewer.are	29829	a slice of pumpkin pie	pill	0	200	autoloot	corpse of the great sewer rat
+1795919139	coin	Ravagger	10	7031	sewer.are	+700	loot	autoloot	corpse of the great sewer rat	9440478
+1795919139	coin	Ravagger	10	7031	sewer.are	+12	loot	autoloot	corpse of the great sewer rat	9440490
+1795919139	coin	Ravagger	10	7031	sewer.are	+10	loot	kick	corpse of the great sewer rat	9440500
+1795919139	cmd	Ravagger	10	7031	sewer.are	fighting	89	22	fight	kick		Your kick scratches the great sewer rat. // The great sewer rat is DEAD!! // You receive 146 experience points (73 of them rested).	-	+
