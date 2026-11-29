@@ -77,5 +77,38 @@ class ReportsToolTests(unittest.TestCase):
         self.assertIn("no report", self.run_tool("show", "nope").stderr)
 
 
+    def test_reply_now_survives_ssh_joining_its_words_for_a_remote_shell(self) -> None:
+        """Review, 2026-11-29: ssh joins its command words with spaces and
+        hands them to the remote shell unquoted, so the multi-line script
+        passed as separate arguments was a shell syntax error. A stand-in
+        ssh does exactly that join; a stand-in sudo drops "-u toc"."""
+        bin_dir = self.root / "bin"
+        bin_dir.mkdir()
+        (bin_dir / "ssh").write_text('#!/bin/sh\nshift\nexec /bin/sh -c "$*"\n')
+        (bin_dir / "sudo").write_text('#!/bin/sh\n[ "$1" = -u ] && shift 2\nexec "$@"\n')
+        for tool in ("ssh", "sudo"):
+            (bin_dir / tool).chmod(0o755)
+        queue = self.root / "webadmin.queue"
+        queue.write_text("")
+        log = self.root / "toc.log"
+        log.write_text(f"Sun Nov 29 18:00:00 2026 :: Bug replies: staff answered Zmonk ('{RID}').\n")
+        text = "It's fixed; $(touch pwned) `id` \"quoted\" | piped & done."
+        env = dict(os.environ, TOC_REPORTS_ROOT=str(self.root), TOC_REPORTS_SSH=str(bin_dir / "ssh"),
+                   TOC_REPORTS_QUEUE=str(queue), TOC_REPORTS_LIVE_LOG=str(log),
+                   TOC_REPORTS_POLLS="1", PATH=f"{bin_dir}:{os.environ['PATH']}")
+        done = subprocess.run([sys.executable, str(TOOL), "--ref", "HEAD", "reply", RID, text, "--now"],
+                              capture_output=True, text=True, env=env, cwd=str(self.root), timeout=60)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual(queue.read_text(), f"reply|{RID}|Zmonk|{text}\n", "the text arrives whole")
+        self.assertFalse((self.root / "pwned").exists(), "nothing in the reply ran")
+        self.assertIn(f"live game: Bug replies: staff answered Zmonk ('{RID}').", done.stdout)
+        self.assertRegex((self.root / "area" / "bug_replies.dat").read_text(), rf"@ {RID} ")
+        # The ordinary path is unchanged: a second report gets a file-only reply.
+        log.write_text("")
+        quiet = subprocess.run([sys.executable, str(TOOL), "--ref", "HEAD", "reply", RID, "again"],
+                               capture_output=True, text=True, env=env, timeout=60)
+        self.assertIn("already has a reply", quiet.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()

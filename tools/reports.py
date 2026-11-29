@@ -33,6 +33,8 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import re
+import shlex
+import time
 import subprocess
 import sys
 import textwrap
@@ -43,9 +45,12 @@ import os
 
 ROOT = Path(os.environ.get("TOC_REPORTS_ROOT") or Path(__file__).resolve().parents[1])
 REPLIES = ROOT / "area" / "bug_replies.dat"
-QUEUE = "/srv/toc/current/area/webadmin.queue"
-LIVE_LOG = "/srv/toc/current/log/toc.log"
-HOST = "toc-oracle"
+# The live host, and the tests' stand-ins for it.
+SSH = os.environ.get("TOC_REPORTS_SSH", "ssh")
+HOST = os.environ.get("TOC_REPORTS_HOST", "toc-oracle")
+QUEUE = os.environ.get("TOC_REPORTS_QUEUE", "/srv/toc/current/area/webadmin.queue")
+LIVE_LOG = os.environ.get("TOC_REPORTS_LIVE_LOG", "/srv/toc/current/log/toc.log")
+POLLS = int(os.environ.get("TOC_REPORTS_POLLS", "10"))
 SHORT = 400          # characters: past this, --long is needed
 CLASSES = ["mage", "cleric", "thief", "warrior", "monk", "necromancer"]
 
@@ -199,23 +204,37 @@ def wrap_reply(text: str) -> str:
     return "\n".join(textwrap.fill(p.strip(), 72) for p in text.split("\n\n") if p.strip())
 
 
+# Appends stdin to the queue file named by its one argument, under the lock
+# the game reads it with.
+QUEUE_SCRIPT = ("import fcntl,sys\n"
+                "f=open(sys.argv[1],'a',encoding='latin-1')\n"
+                "fcntl.lockf(f.fileno(),fcntl.LOCK_EX)\n"
+                "f.write(sys.stdin.read())\n")
+
+
+def remote(*argv: str) -> list[str]:
+    """ssh runs its command through the remote user's shell, joined with
+    spaces and never quoted: separate arguments were split again there, and
+    the multi-line script broke the shell's syntax (review, 2026-11-29).
+    One string, each word quoted for that shell."""
+    return [SSH, HOST, shlex.join(argv)]
+
+
 def queue_now(rid: str, player: str, text: str) -> None:
+    # The reply goes on stdin, never on a command line.
     line = f"reply|{rid}|{player}|{' '.join(text.split())}\n"
-    script = ("import fcntl,sys\n"
-              f"f=open({QUEUE!r},'a',encoding='latin-1')\n"
-              "fcntl.lockf(f.fileno(),fcntl.LOCK_EX)\n"
-              "f.write(sys.stdin.read())\n")
-    done = subprocess.run(["ssh", HOST, "sudo", "-u", "toc", "python3", "-c", script],
+    done = subprocess.run(remote("sudo", "-u", "toc", "python3", "-c", QUEUE_SCRIPT, QUEUE),
                           input=line, text=True, capture_output=True)
     if done.returncode != 0:
         sys.exit("could not reach the live game's queue: " + done.stderr.strip()[-200:])
-    for _ in range(10):
-        out = subprocess.run(["ssh", HOST, "sudo", "grep", "-F", f"'{rid}'", LIVE_LOG],
+    for attempt in range(POLLS):
+        out = subprocess.run(remote("sudo", "grep", "-F", "--", f"'{rid}'", LIVE_LOG),
                              capture_output=True, text=True).stdout.strip().splitlines()
         if out:
             print("live game:", out[-1].split(" :: ", 1)[-1])
             return
-        subprocess.run(["sleep", "2"])
+        if attempt + 1 < POLLS:
+            time.sleep(2)
     print("queued; the game has not logged it yet (is it running?)")
 
 
