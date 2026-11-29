@@ -57932,3 +57932,14 @@
 1795923035	laid	-	0	0	-	1084	herb	45	a sarsaparilla vine	2434	dresden.are	scatter
 1795923035	laid	-	0	0	-	1085	component	87	a vial of grey ooze	25034	mountain.are	scatter
 1795923036	cleared	-	0	0	-	1084	herb	45	a sarsaparilla vine	1	0	scatter	mob 2435	(mobile_update)	0	-
+1795923087	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1795923090	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1795923091	area	Ravagger	10	3700	school.are	dresden.are	school.are	359	up
+1795923091	spotted	Ravagger	10	3700	school.are	1026	herb	37	a sprig of catnip	2235	1	scatter	arrive
+1795923091	cmd	Ravagger	10	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795923097	cmd	Ravagger	10	3700	school.are	standing	100	0	-	scan		The Watcher                        -right below you.	-	-
+1795923099	passed	Ravagger	10	3783	school.are	1026	herb	37	a sprig of catnip	2243	8	1	scatter	3700	left
+1795923099	cmd	Ravagger	10	3783	school.are	standing	100	0	-	east		A Gigantic Clown Head //   Before you is the largest clowns head you have ever seen, with all the // makeup intact, to include the big red painted on mouth.  This appears	-	+
+1795923102	cmd	Ravagger	10	3700	school.are	standing	100	0	-	west		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795923110	cmd	Ravagger	10	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795923111	cmd	Ravagger	10	3773	school.are	standing	100	0	-	east		Newbie Train Still In The Station //   This is the Newbie Train.  The first stop will be the mob factory. // Please find a seat if you can.  If you must stand, please hold on to the	-	+
