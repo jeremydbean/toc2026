@@ -57575,3 +57575,34 @@
 1795920543	laid	-	0	0	-	1006	herb	50	a head of cabbage	9672	newthalo.are	scatter
 1795920543	laid	-	0	0	-	1007	herb	37	a sprig of catnip	9533	newthalo.are	scatter
 1795920545	cmd	Ravagger	10	6605	daycare.are	standing	100	0	-	wear	ring	You wear a pink ice ring on your right finger.	-	-
+1795920552	area	Ravagger	10	4207	dresden.are	daycare.are	dresden.are	124	recall
+1795920552	cmd	Ravagger	10	4207	dresden.are	standing	97	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1795920554	area	Ravagger	10	3700	school.are	dresden.are	school.are	2	up
+1795920554	cmd	Ravagger	10	3700	school.are	standing	97	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795920555	cmd	Ravagger	10	3772	school.are	standing	97	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795920557	cmd	Ravagger	10	3241	school.are	standing	97	0	-	north		The Train Cafe. //   It has a nice relaxing atmosphere.  Candles burn on the tables and the // bar giving the Cafe its only light.  The tables are spaced moderately	-	+
+1795920559	cmd	Ravagger	10	3772	school.are	standing	97	0	-	south		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795920565	cmd	Ravagger	10	3241	school.are	standing	97	0	-	north		The Train Cafe. //   It has a nice relaxing atmosphere.  Candles burn on the tables and the // bar giving the Cafe its only light.  The tables are spaced moderately	-	+
+1795920568	cmd	Ravagger	10	3241	school.are	standing	97	0	-	list		[Lv Price] Item // [ 1         2c] a slice of cheesecake. // [ 5        16c] a bowl of grits.	-	+
+1795920571	coin	Ravagger	10	3241	school.are	-1	spent	buy	a waitress	9445616
+1795920571	got	Ravagger	10	3241	school.are	3718	a pipeweed bread	food	1	1	buy	a waitress
+1795920571	cmd	Ravagger	10	3241	school.are	standing	97	0	-	buy	br	You buy a pipeweed bread.	-	-
+1795920572	coin	Ravagger	10	3241	school.are	-1	spent	buy	a waitress	9445615
+1795920572	got	Ravagger	10	3241	school.are	3718	a pipeweed bread	food	1	1	buy	a waitress
+1795920572	cmd	Ravagger	10	3241	school.are	standing	97	0	-	buy	br	You buy a pipeweed bread.	-	-
+1795920572	coin	Ravagger	10	3241	school.are	-1	spent	buy	a waitress	9445614
+1795920572	got	Ravagger	10	3241	school.are	3718	a pipeweed bread	food	1	1	buy	a waitress
+1795920572	cmd	Ravagger	10	3241	school.are	standing	97	0	-	buy	br	You buy a pipeweed bread. // (Tip: BUY <number> <item> buys several at once.)	-	-
+1795920576	coin	Ravagger	10	3241	school.are	-1	spent	buy	a waitress	9445613
+1795920576	got	Ravagger	10	3241	school.are	3718	a pipeweed bread	food	1	1	buy	a waitress
+1795920576	cmd	Ravagger	10	3241	school.are	standing	97	0	-	buy	br	You buy a pipeweed bread.	-	-
+1795920578	cmd	Ravagger	10	3241	school.are	standing	97	0	-	look		The Train Cafe. //   It has a nice relaxing atmosphere.  Candles burn on the tables and the // bar giving the Cafe its only light.  The tables are spaced moderately	-	+
+1795920579	cmd	Ravagger	10	3772	school.are	standing	97	0	-	south		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795920583	cmd	Ravagger	10	3795	school.are	standing	97	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1795920587	cmd	Ravagger	10	3795	school.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1795920589	cmd	Ravagger	10	3772	school.are	standing	97	0	-	down		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795920597	cmd	Ravagger	10	3700	school.are	standing	97	0	-	down		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795920600	area	Ravagger	10	17	connect.are	school.are	connect.are	46	west
+1795920600	cmd	Ravagger	10	17	connect.are	standing	97	0	-	west		An odd sight //   Standing before you is one of the most incredible things you have EVER seen. // A giant berry the likes you have never seen before sits in the middle of this	-	+
+1795920603	area	Ravagger	10	3700	school.are	connect.are	school.are	3	east
+1795920603	cmd	Ravagger	10	3700	school.are	standing	97	0	-	east		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
