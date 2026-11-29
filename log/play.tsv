@@ -58147,3 +58147,13 @@
 1795923736	laid	-	0	0	-	1132	herb	53	a huckleberry	637	ofcol.are	scatter
 1795923736	laid	-	0	0	-	1133	herb	39	a chervil leaf	616	ofcol.are	scatter
 1795923736	laid	-	0	0	-	1134	component	77	a vial of medusa eye fluid	29477	world.are	scatter
+1795923744	cmd	Ravagger	10	2450	dresden.are	standing	98	0	-	kill	vag	Your punch grazes the vagabond. // Your punch hits the vagabond.	-	-
+1795923748	cmd	Ravagger	10	2450	dresden.are	fighting	98	0	fight	kick		Your kick misses the vagabond.	-	-
+1795923751	cmd	Ravagger	10	2450	dresden.are	fighting	98	0	fight	trip		Your trip misses the vagabond.	-	-
+1795923755	cmd	Ravagger	10	2450	dresden.are	fighting	98	0	fight	trip		You trip the vagabond and the vagabond goes down! // Your trip scratches the vagabond.	-	-
+1795923757	got	Ravagger	10	2450	dresden.are	3021	a small sword	weapon	5	41000	autoloot	corpse of the vagabond
+1795923757	got	Ravagger	10	2450	dresden.are	3066	a hard leather jerkin	armor	5	100000	autoloot	corpse of the vagabond
+1795923757	got	Ravagger	10	2450	dresden.are	3052	a leather bracer	armor	5	5100	autoloot	corpse of the vagabond
+1795923757	coin	Ravagger	10	2450	dresden.are	+10	loot	(violence)	corpse of the vagabond	9445757
+1795923760	census	-	0	0	-	herbs=63/150 components=46/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=17 spotted=1 picked=0 passed=1 cleared=1 rare=0 mobs_seen=27 mobs_fought=4 secs=900
+1795923761	cmd	Ravagger	10	2450	dresden.are	standing	98	0	-	trip		But you aren't fighting anyone!	-	-
