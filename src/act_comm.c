@@ -484,8 +484,9 @@ void do_quiet ( CHAR_DATA *ch, char * argument)
  * them all is play (pcdata->played_at); a repeat is not -- an anti-idle
  * trigger cycling a few commands never counts. AUTO_AFK_SECS without
  * play, out of a fight, and the game marks them AFK (pcdata->auto_afk);
- * the next new command takes it off. An AFK the player set stays theirs,
- * cleared by AFK or a tell as before. TOC_AUTOAFK_SECS, for the tests.
+ * the next new command takes it off. An AFK the player set lifts on a new
+ * command or a step to another room (AFK itself excepted), and on a tell,
+ * so AFK is no hiding place from pickpockets. TOC_AUTOAFK_SECS, for tests.
  */
 static unsigned long afk_line_hash( const char *line )
 {
@@ -521,10 +522,46 @@ static void afk_clear( CHAR_DATA *ch )
     }
 }
 
+/* The first word of a typed line, lower case, in buf. */
+static void afk_first_word( const char *line, char *buf, size_t size )
+{
+    size_t n = 0;
+
+    while ( *line != '\0' && isspace( (unsigned char) *line ) )
+        line++;
+    while ( *line != '\0' && !isspace( (unsigned char) *line ) && *line != ';'
+         && n + 1 < size )
+        buf[n++] = (char) tolower( (unsigned char) *line++ );
+    buf[n] = '\0';
+}
+
+/* Whether a typed line walks the player somewhere: a direction, as the
+   interpreter takes it (any prefix of the name, or ne/nw/se/sw), or
+   WALKTO. Being led by a group leader is not typed, and does not count. */
+static bool afk_line_moves( const char *word )
+{
+    static const char *const ways[] = { "north", "east", "south", "west", "up", "down",
+                                        "northeast", "northwest", "southeast", "southwest",
+                                        NULL };
+    int i;
+
+    if ( word[0] == '\0' )
+        return false;
+    if ( !str_cmp( word, "ne" ) || !str_cmp( word, "nw" ) || !str_cmp( word, "se" )
+    ||   !str_cmp( word, "sw" ) || !str_cmp( word, "walkto" ) || !str_cmp( word, "walk" ) )
+        return true;
+    for ( i = 0; ways[i] != NULL; i++ )
+        if ( !str_prefix( word, ways[i] ) )
+            return true;
+    return false;
+}
+
 void afk_note_command( CHAR_DATA *ch, const char *line )
 {
     PC_DATA *pc;
     unsigned long h;
+    char word[32];
+    bool fresh = true, afk_word, moves;
     int i;
 
     if ( ch == NULL || IS_NPC(ch) || ( pc = ch->pcdata ) == NULL || line == NULL )
@@ -535,14 +572,31 @@ void afk_note_command( CHAR_DATA *ch, const char *line )
         return;                             /* a bare Enter is not play */
     for ( i = 0; i < AFK_RECENT; i++ )
         if ( pc->afk_recent[i] == h )
-            return;                         /* a repeat */
-    memmove( pc->afk_recent + 1, pc->afk_recent, sizeof(pc->afk_recent[0]) * ( AFK_RECENT - 1 ) );
-    pc->afk_recent[0] = h;
-    pc->played_at = current_time;
-    if ( pc->auto_afk && IS_SET(ch->act, PLR_AFK) )
+            fresh = false;                  /* a repeat */
+    if ( fresh )
     {
+        memmove( pc->afk_recent + 1, pc->afk_recent,
+                 sizeof(pc->afk_recent[0]) * ( AFK_RECENT - 1 ) );
+        pc->afk_recent[0] = h;
+        pc->played_at = current_time;
+    }
+    if ( !IS_SET(ch->act, PLR_AFK) )
+        return;
+    afk_first_word( line, word, sizeof(word) );
+    afk_word = word[0] != '\0' && !str_prefix( word, "afk" );   /* AFK itself toggles */
+    moves = afk_line_moves( word );
+    if ( afk_word )
+        return;
+    /* The game's AFK lifts on a new command. One the player set lifts on a
+       new command too, or on walking off (owner, 2026-11-29: "so they can't
+       avoid thieves and such by just sitting AFK by choice"). */
+    if ( pc->auto_afk ? fresh : ( fresh || moves ) )
+    {
+        bool was_auto = pc->auto_afk;
+
         afk_clear( ch );
-        send_to_char( "Welcome back: you are no longer marked AFK.\n\r", ch );
+        send_to_char( was_auto ? "Welcome back: you are no longer marked AFK.\n\r"
+                               : "You are back: AFK mode removed.\n\r", ch );
     }
 }
 
@@ -3909,6 +3963,23 @@ void do_reports( CHAR_DATA *ch, char *argument )
 	return;
 
     argument = one_argument( argument, arg1 );
+
+    /* REPORTS REPLY <player> <text>: a note to them, now (bugreply.c). */
+    if ( arg1[0] != '\0' && !str_prefix( arg1, "reply" ) )
+    {
+	char why[MAX_STRING_LENGTH];
+
+	argument = one_argument( argument, arg2 );
+	if ( arg2[0] == '\0' || argument[0] == '\0' )
+	{
+	    send_to_char( "Syntax: reports reply <player> <short answer>\n\r", ch );
+	    return;
+	}
+	bug_reply_now( ch, NULL, arg2, argument, why, sizeof(why) );
+	send_to_char( why, ch );
+	send_to_char( "\n\r", ch );
+	return;
+    }
     one_argument( argument, arg2 );
 
     if ( arg1[0] != '\0' && !str_prefix( arg1, "clear" ) )
@@ -3981,7 +4052,8 @@ void do_reports( CHAR_DATA *ch, char *argument )
     {
 	/* A summary, and what is new since this character last looked. */
 	send_to_char( "Syntax: reports <bugs|typos|ideas> [count]\n\r"
-		      "        reports clear <bugs|typos|ideas>\n\r\n\r", ch );
+		      "        reports clear <bugs|typos|ideas>\n\r"
+		      "        reports reply <player> <short answer>\n\r\n\r", ch );
 
 	for ( i = 0; i < REPORT_KINDS; i++ )
 	{

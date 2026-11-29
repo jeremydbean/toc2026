@@ -8478,3 +8478,11 @@ unattended at final response.
 
 - GAIN refused for want of training sessions now says the cost and what you have, and how to get more (GAIN CONVERT); it used to say "You are not yet ready", which a player read as a level gate (BUG, 2026-11-29). GAIN LIST ends with sessions and practices. `tests/test_gain_trains.py`.
 - Pickpockets (`spec_thief`) skip anyone with PLR_AFK, set by the player or by auto-AFK (owner, 2026-11-29). `tests/test_thief_afk.py` puts 25 thieves beside an AFK player, then the same player back.
+
+## Answering player reports (Nov 29, 2026) -- the workflow
+When the owner asks about bug reports, typos or ideas:
+1. `python3 tools/reports.py list` (unanswered, last 30 days; `--all` for every one) and `tools/reports.py show <id>` for the character, room, last commands and what the game said back (from the synced `log/play.tsv`). `backlog` shows the older report files.
+2. Reproduce with synthetic characters, fix, test.
+3. `tools/reports.py reply <id> "short answer"` appends to `area/bug_replies.dat`; commit it with the fix and it is posted as a note from the Immortals when that deploy boots (`src/bugreply.c`). `--now` also sends it on the live game through the admin queue (`reply|<id>|<player>|<text>`), under the same id, so the boot posts nothing twice. Staff can answer in game with `REPORTS REPLY <player> <text>`.
+4. Owner's rule: replies are short and simple -- what was wrong, what changed, what to do now. A few sentences (the tool refuses over 400 characters without `--long`).
+- A player-set AFK now also lifts on a new command or a typed movement (not when led by a group), AFK itself excepted (owner, 2026-11-29); thieves skip AFK, so AFK is for being away, not a shield.

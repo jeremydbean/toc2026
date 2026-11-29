@@ -118,5 +118,66 @@ class SourceTests(unittest.TestCase):
         self.assertTrue(all(ord(c) < 128 for c in text), "ASCII only")
 
 
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class ReplyNowTests(unittest.TestCase):
+    """Owner, 2026-11-29: "the game needs a built-in reply system for bug
+    reports". REPORTS REPLY answers from inside the game at once, and the
+    admin queue's reply|<id>|<player>|<text> (tools/reports.py --now)
+    answers under a bug_replies.dat entry's id, so its boot posts nothing
+    twice."""
+
+    def test_reports_reply_and_the_queue_post_a_note_at_once(self) -> None:
+        import time
+        with LiveMud() as mud:
+            make(mud, "Zstaffer", Levl=70, Room=TEMPLE)
+            make(mud, "Zreporter", Levl=10, Room=TEMPLE)
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as hero:
+                login(staff, "Zstaffer", PW)
+                login(hero, "Zreporter", PW)
+                staff.sync("scroll 0")
+                hero.sync("scroll 0")
+                self.assertIn("reports reply <player>", staff.sync("reports"))
+                self.assertIn("Syntax: reports reply", staff.sync("reports reply zreporter"))
+                self.assertIn("There is no character named Znobodyhere",
+                              staff.sync("reports reply znobodyhere Thanks."))
+                mark = len(hero.transcript)
+                self.assertIn("Sent to Zreporter as a note.",
+                              staff.sync("reports reply zreporter Thanks, that is fixed now."))
+                hero.drain(1.0)
+                self.assertIn("The Immortals have answered your report", hero.transcript[mark:])
+                listed = hero.sync("note list")
+                self.assertRegex(listed, r"Re: your report \[\d{8}-\d{6}-Zstaffer\]")
+                self.assertIn("Thanks, that is fixed now.", hero.sync("note read"))
+
+                queue = mud.root / "area" / "webadmin.queue"
+                line = "reply|20261129-000001-zreporter-bug|Zreporter|Short and plain. | Really.\n"
+                mark = len(hero.transcript)
+                with queue.open("a", encoding="latin-1") as f:
+                    f.write(line)
+                deadline = time.time() + 15
+                while time.time() < deadline and "answered your report" not in hero.transcript[mark:]:
+                    hero.drain(1.0)
+                self.assertIn("answered your report", hero.transcript[mark:])
+                self.assertIn("Re: your report [20261129-000001-zreporter-bug]", hero.sync("note list"))
+                self.assertIn("Short and plain. | Really.", hero.sync("note read"))
+                with queue.open("a", encoding="latin-1") as f:
+                    f.write(line)
+                hero.drain(3.0)
+                hero.send("quit")
+                self.assertTrue(hero.wait_closed())
+            # The same id from bug_replies.dat at the next boot: already posted.
+            import datetime
+            (mud.root / "area" / "bug_replies.dat").write_text(
+                f"@ 20261129-000001-zreporter-bug {datetime.date.today().isoformat()} Zreporter\n"
+                "Short and plain.\n", encoding="latin-1")
+            mud.restart()
+            notes = (mud.root / "area" / "notes.txt").read_text(encoding="latin-1")
+            log = (mud.root / "log" / "toc.log").read_text(encoding="latin-1", errors="replace")
+        self.assertEqual(notes.count("[20261129-000001-zreporter-bug]"), 1)
+        self.assertIn("Bug replies: Zstaffer answered Zreporter", log)
+        self.assertIn("not sent: Zreporter already has that reply.", log)
+
+
 if __name__ == "__main__":
     unittest.main()

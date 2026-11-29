@@ -5508,6 +5508,28 @@ static void process_web_admin_action(char *line)
         if (game_cmd != NULL)
             run_web_command(game_cmd);
     }
+    else if (!strcmp(cmd, "reply"))
+    {
+        /* reply|<id>|<player>|<text>: answer a report with a note now
+           (tools/reports.py reply --now; bugreply.c). */
+        char *id = strtok(NULL, "|");
+        char *who = strtok(NULL, "|");
+        char *text = strtok(NULL, "");
+        char why[MAX_STRING_LENGTH];
+        char said[MAX_STRING_LENGTH];
+
+        if (id == NULL || who == NULL || text == NULL)
+        {
+            bug("process_web_admin_action: reply needs id, player and text.", 0);
+            return;
+        }
+        if (!bug_reply_now(NULL, id, who, text, why, sizeof(why)))
+        {
+            snprintf(said, sizeof(said), "Bug replies: queued reply '%s' to %s not sent: %s",
+                     id, who, why);
+            log_string(said);
+        }
+    }
     else if (!strcmp(cmd, "backup"))
     {
         do_backup();

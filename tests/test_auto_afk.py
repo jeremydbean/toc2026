@@ -69,7 +69,10 @@ class AutoAfkTests(unittest.TestCase):
                 self.assertIn(MARKED, pc.transcript[mark:])
                 self.assertIn(BACK, pc.sync("equipment"))
 
-    def test_an_afk_the_player_set_stays_theirs(self) -> None:
+    def test_an_afk_the_player_set_lifts_when_they_play_or_walk(self) -> None:
+        """Owner, 2026-11-29: "if players flag themselves as AFK, when they
+        move or begin to play, remove the AFK tag automatically so they
+        can't avoid thieves and such by just sitting AFK by choice"."""
         with LiveMud(extra_env=self.ENV) as mud:
             with mud.connect(timeout=120) as setup:
                 create_character(setup, "Zaway", PW)
@@ -77,11 +80,22 @@ class AutoAfkTests(unittest.TestCase):
                 self.assertTrue(setup.wait_closed())
             with mud.connect(timeout=120) as pc:
                 login(pc, "Zaway", PW)
+                pc.sync("look")
                 self.assertIn("You are now AFK: brb", pc.sync("afk brb"))
-                reply = pc.sync("equipment") + pc.sync("say still here")
-                self.assertNotIn(BACK, reply)
-                self.assertIn("[*AFK*]", pc.sync("who"))
+                # Repeats (LOOK, and SYNC's own TIME) are no sign of play.
+                self.assertIn("[*AFK*]", pc.sync("look"))
+                # A new command is.
+                self.assertIn("You are back: AFK mode removed.", pc.sync("equipment"))
+                self.assertNotIn("[*AFK*]", pc.sync("look"))
+                # AFK itself still turns it on and off.
+                self.assertIn("You are now in AFK mode", pc.sync("afk"))
                 self.assertIn("AFK mode removed", pc.sync("afk"))
+                self.assertNotIn("[*AFK*]", pc.sync("look"))
+                # Walking off lifts it, even by a direction typed before.
+                pc.sync("north")
+                pc.sync("south")
+                pc.sync("afk")
+                self.assertIn("You are back: AFK mode removed.", pc.sync("north"))
 
 
 if __name__ == "__main__":

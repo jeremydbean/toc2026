@@ -37,3 +37,10 @@ had become most of your income.
 Quest coin is now about half that: two to six kills' worth for a hunt,
 three to six for a recovery, still doubled on a rush.  Quest points and
 your streak bonus are unchanged.
+
+@ 20261129-032826-ravagger-bug 2026-11-29 Ravagger
+Thanks for the report! You weren't locked out: parry and second attack
+cost 3 training sessions each, and you had none left. The trainer's 'not
+yet ready' was misleading; it now tells you the cost. As thanks, we've
+given you 3 training sessions: enough for GAIN PARRY or GAIN SECOND
+ATTACK now. GAIN CONVERT turns 10 practices into one more.

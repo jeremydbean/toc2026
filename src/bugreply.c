@@ -250,3 +250,93 @@ void bug_replies_post( void )
     if ( posted > 0 )
         save_notes( );
 }
+
+/* REPORTS REPLY <player> <text>: staff answer a report from inside the
+   game, at once (owner, 2026-11-29: "the game needs a built-in reply
+   system for bug reports"). The same note as a bug_replies.dat entry --
+   from the Immortals, "Re: your report [<id>]" -- with an id made of the
+   time and the staff member's name, so it never meets a file entry's.
+   A player online is told now; one offline sees it at login, like any
+   unread note. False, and a reason in why, when nothing was posted. */
+bool bug_reply_now( CHAR_DATA *staff, const char *given_id, const char *player,
+                    const char *text, char *why, size_t why_size )
+{
+    char name[16];
+    char now[16];
+    char id[64];
+    char stamp[32];
+    char body[BUG_REPLY_TEXT];
+    char buf[MAX_STRING_LENGTH];
+    struct tm *tm_now = gmtime( &current_time );
+    DESCRIPTOR_DATA *d;
+    size_t i, n;
+
+    why[0] = '\0';
+    if ( !bug_reply_name_ok( player ) )
+    {
+        snprintf( why, why_size, "That is not a character's name." );
+        return false;
+    }
+    while ( *text == ' ' )
+        text++;
+    if ( text[0] == '\0' )
+    {
+        snprintf( why, why_size, "Say what to tell them." );
+        return false;
+    }
+    toc_strlcpy( name, player, sizeof(name) );
+    for ( i = 0; name[i] != '\0'; i++ )
+        name[i] = (char) ( i == 0 ? UPPER( name[i] ) : LOWER( name[i] ) );
+    if ( rename_current_name( name, now, sizeof(now) ) )
+        toc_strlcpy( name, now, sizeof(name) );
+    if ( player_file_presence( name ) == PLAYER_FILE_ABSENT )
+    {
+        snprintf( why, why_size, "There is no character named %s.", name );
+        return false;
+    }
+    if ( given_id != NULL && given_id[0] != '\0' )
+    {
+        /* tools/reports.py --now: the id of the bug_replies.dat entry it
+           wrote, so the boot after the fix finds it posted and skips it. */
+        if ( !bug_reply_id_ok( given_id ) )
+        {
+            snprintf( why, why_size, "That reply id is not letters, digits, - or _." );
+            return false;
+        }
+        toc_strlcpy( id, given_id, sizeof(id) );
+        if ( bug_reply_posted( id, name ) )
+        {
+            snprintf( why, why_size, "%s already has that reply.", name );
+            return false;
+        }
+    }
+    else
+    {
+        if ( tm_now == NULL
+        ||   strftime( stamp, sizeof(stamp), "%Y%m%d-%H%M%S", tm_now ) == 0 )
+            toc_strlcpy( stamp, "now", sizeof(stamp) );
+        snprintf( id, sizeof(id), "%s-%s", stamp,
+                  staff != NULL && !IS_NPC(staff) ? staff->name : "staff" );
+        for ( i = 0; id[i] != '\0'; i++ )
+            if ( !isalnum( (unsigned char) id[i] ) && id[i] != '-' )
+                id[i] = '_';
+    }
+    /* Lines end \n\r on the board, as NOTE + writes them. */
+    n = (size_t) snprintf( body, sizeof(body) - 3, "%s", text );
+    if ( n > sizeof(body) - 3 )
+        n = strlen( body );
+    toc_strlcpy( body + n, "\n\r", sizeof(body) - n );
+
+    bug_reply_post( id, name, body );
+    save_notes( );
+    snprintf( buf, sizeof(buf), "Bug replies: %s answered %s ('%s').",
+              staff != NULL ? staff->name : "staff", name, id );
+    log_string( buf );
+    for ( d = descriptor_list; d != NULL; d = d->next )
+        if ( d->connected == CON_PLAYING && d->character != NULL
+        &&   !IS_NPC(d->character) && !str_cmp( d->character->name, name ) )
+            send_to_char( "{0BThe Immortals have answered your report. NOTE READ to see "
+                          "it.{00\n\r", d->character );
+    snprintf( why, why_size, "Sent to %s as a note.", name );
+    return true;
+}

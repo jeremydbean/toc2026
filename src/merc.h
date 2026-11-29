@@ -4819,6 +4819,8 @@ void    jail_term_text   ( const CHAR_DATA *ch, char *buf, size_t size );
 void    walkto_load      ( void );
 void    changes_load     ( void );
 void    bug_replies_post ( void );   /* bugreply.c: notes answering reports */
+bool    bug_reply_now ( CHAR_DATA *staff, const char *given_id, const char *player,
+                        const char *text, char *why, size_t why_size );
 void    walkto_update    ( void );
 void    fight_lag_update ( void );
 void    fight_ledger_observe ( CHAR_DATA *ch );

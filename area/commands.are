@@ -605,6 +605,7 @@ See also: PASSWORD, DELETE, WHO
 Syntax: reports
         reports <bugs|typos|ideas> [count]
         reports clear <bugs|typos|ideas>
+        reports reply <player> <short answer>
 
 Reads what players filed with BUG, TYPO and IDEA.  Staff only (trust 62).
 
@@ -613,6 +614,9 @@ Naming a kind shows the newest, twenty unless you give a count, and marks
 them read; you are told at login when more arrive.
 
 REPORTS CLEAR sets that file aside under a dated name; nothing is deleted.
+
+REPORTS REPLY sends the player a note from the Immortals at once; they
+are told now if online, or at login.  Keep it short and plain.
 
 Many lines are not reports: BUG typed with the next command on one line
 files the command ("wear all").
@@ -1158,8 +1162,9 @@ Syntax: afk
 
 Marks you away from the keyboard: [*AFK*] shows beside your name in WHO
 and before your prompt.  Anyone who sends you a TELL or REPLY is told you
-are AFK, with your message if you gave one.  Typing AFK again, or sending
-a TELL or REPLY yourself, clears it.  It lasts only for this session.
+are AFK, with your message if you gave one.  Typing AFK again, a new
+command, walking somewhere, or sending a TELL or REPLY clears it.  It
+lasts only for this session.
 
 After ten minutes without a new command you are marked AFK for you; a
 client re-sending the same few commands does not count.  Your next new

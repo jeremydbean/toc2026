@@ -3,7 +3,8 @@
 Owner, 2026-11-29 ("Yes, skip AFK"): a player left idle where the giant
 turkey dropped them was picked clean four times over by a citizen of
 Dresden. A pickpocket now skips anyone marked AFK -- by themselves or by
-the game's auto-AFK -- and goes back to work when they return. Synthetic
+the game's auto-AFK -- and goes back to work when they return (a new
+command or a step lifts AFK, so it is no place to hide). Synthetic
 characters only.
 """
 from __future__ import annotations
@@ -45,11 +46,15 @@ class ThiefAfkTests(unittest.TestCase):
                 login(mark, "Zmark", PW)
                 staff.sync("scroll 0")
                 mark.sync("scroll 0")
-                mark.must("afk", "AFK")
                 for _ in range(25):
                     staff.sync(f"load mob {THIEF}")
                 staff.sync("goto 2401")
-                start = gold_of(mark)  # an AFK the player set stays through commands
+                # WORTH, TIME and LOOK first: once AFK, repeats of them do
+                # not lift it, as a new command would.
+                gold_of(mark)
+                mark.sync("look")
+                mark.must("afk", "AFK")
+                start = gold_of(mark)
                 self.assertIn("[*AFK*]", mark.sync("look"))
                 # 25 thieves, a one-in-32 try each every four seconds: a few
                 # dozen chances in 45 seconds.
