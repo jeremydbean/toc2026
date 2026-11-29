@@ -58404,3 +58404,11 @@
 1795995681	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1795995702	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // steel fist         3     stunning blow      3     fast healing       4     	-	+
 1795995720	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain	parry	The Silent Master trains you in the art of parry.	-	-
+1795995749	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain	convert 10 practices	The Silent Master helps you apply your practice to training	-	-
+1795995757	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain	convert	The Silent Master tells you 'That takes 10 practices, and you have 1.'	-	-
+1795995764	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	practice		hand to hand        79%  kick                64%  dodge               61%   // parry                1%  trip                36%   // You have 1 practice sessions left.	-	-
+1795995767	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1795995768	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1795995770	cmd	Ravagger	10	4804	dresden.are	standing	100	0	-	west		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
+1795995775	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1795995781	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	practice		axe                  8%  dagger              33%  flail                6%   // sword                3%  whip                15%  dodge               61%   // hand to hand        79%  kick                64%  parry                1%  	-	+
