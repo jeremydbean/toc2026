@@ -57178,3 +57178,14 @@
 1795919055	laid	-	0	0	-	905	component	81	a vial of squid ink	24555	abyss.are	scatter
 1795919056	cmd	Ravagger	9	2514	dresden.are	standing	100	0	-	open	down	I see no door down here.	-	-
 1795919059	cmd	Ravagger	9	2505	dresden.are	standing	100	0	-	east		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1795919065	cmd	Ravagger	9	2506	dresden.are	standing	100	0	-	north		Dead End. //   As you proceed this way down the alley you suddenly come to a dead end! // Scanning your surroundings you see the buildings on all the sides rise at	-	+
+1795919070	cmd	Ravagger	9	2506	dresden.are	standing	100	0	-	open	d	Ok.	-	-
+1795919074	cmd	Ravagger	9	2506	dresden.are	standing	100	0	-	consider	gu	The regular guard is far above your level. // The regular guard has several times your hit points. // Blow for blow, you would need over a hundred rounds to bring the regular guard down; he would need about 3 rounds for you.	-	+
+1795919078	area	Ravagger	9	7030	sewer.are	dresden.are	sewer.are	131	down
+1795919078	achieved	Ravagger	9	7030	sewer.are	areas-10	10	120	down
+1795919078	cmd	Ravagger	9	7030	sewer.are	standing	100	0	-	down		                    ACHIEVEMENT EARNED // Off the Beaten Path I  +10 points // Set foot in 10 different areas of the world.	-	+
+1795919095	cmd	Ravagger	9	7030	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1795919097	cmd	Ravagger	9	7029	sewer.are	standing	100	0	-	north		The Triple Junction //   You stand in the middle of a huge junction of concrete sewer pipes. The  // pipes lead into three different directions : east, south and west.	-	+
+1795919100	cmd	Ravagger	9	7029	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1795919102	cmd	Ravagger	9	7021	sewer.are	standing	100	0	-	west		A quiet pipe junction //   This is the kind of place to rest, though the smell could be a LOT better // than this. The sewer goes east, north and west from here.	-	+
+1795919105	cmd	Ravagger	9	7016	sewer.are	standing	100	0	-	west		The ordinary bend //   You are in the middle of a bend in the pipe system of the sewer system,  // WHAT a place!!! The pipe leads to the south and the east.	-	+
