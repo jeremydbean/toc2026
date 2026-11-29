@@ -2,7 +2,7 @@
 Name Alaric~
 Id   22012
 Serial 1251902
-LogO 1795903959
+LogO 1795993331
 Vers 4
 Prom ~
 Race dwarf~
@@ -18,7 +18,7 @@ ChangesSeen 20261127qol:1 20261124ganonshare:1 20261124giantturkey:1 20261124sil
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit~
 Cast none
 Levl 57
-Plyd 1136093
+Plyd 1136116
 ListRemorts 3  3  5  2  2 ~
 NumRemorts 3
 Note 1790386686
@@ -26,15 +26,15 @@ StashMax 350
 SkillDamage 592 7 57
 MeleeRatio 797 5
 Scro 22
-Room 2452
-HMV  1544 1544 2875 2875 983 983
+Room 2497
+HMV  1544 1544 2875 2875 548 983
 NewGold 38
 NewPlat 686
 NewCopp 47
 NewSilv 66
-BankCP 29766666929
-IntTime 1795827484
-IntTotal 2124666929
+BankCP 29841083596
+IntTime 1795913884
+IntTotal 2199083596
 Dcount 0
 SavedOnce 1
 PkRec 0
@@ -185,7 +185,7 @@ AchSet rooms 2 4 10-16 18 21-25 28-43 45-47 51-64 66 70 300 305-306 309-316 318-
 AchSet daily-kinds 1 ~
 AchSet psi-disciplines 1-2 ~
 AchSet explored-areas 197071549 1819706833 ~
-LastOut  1795903959
+LastOut  1795993331
 Rested 46163 0
 Daily 4 20751 3 1 20751
 SesLogin 1795801349
@@ -875,8 +875,8 @@ Lev  52
 Cost 0
 Cond 100
 Repd 0
-Affect -1 52 -1 1 17 0 0
 Affect -1 52 -1 4 22 0 0
+Affect -1 52 -1 1 17 0 0
 End
 
 #O
@@ -898,8 +898,8 @@ Lev  54
 Cost 25000000
 Cond 100
 Repd 0
-Affect -1 54 -1 -13 14 0 0
 Affect -1 54 -1 17 12 0 0
+Affect -1 54 -1 -13 14 0 0
 End
 
 #O
@@ -1034,8 +1034,8 @@ Lev  51
 Cost 50000000
 Cond 99
 Repd 0
-Affect -1 51 -1 20 14 0 0
 Affect -1 51 -1 4 23 0 0
+Affect -1 51 -1 20 14 0 0
 End
 
 #O
@@ -1089,9 +1089,9 @@ Lev  29
 Cost 30000000
 Cond 100
 Repd 0
-Affect -1 29 -1 -4 1 0 0
-Affect -1 29 -1 -1 1 0 0
 Affect -1 29 -1 -4 2 0 0
+Affect -1 29 -1 -1 1 0 0
+Affect -1 29 -1 -4 1 0 0
 End
 
 #O
@@ -1103,8 +1103,8 @@ Lev  52
 Cost 50000000
 Cond 100
 Repd 0
-Affect -1 52 -1 2 24 0 0
 Affect -1 52 -1 5 17 0 0
+Affect -1 52 -1 2 24 0 0
 End
 
 #O
@@ -1176,8 +1176,8 @@ Lev  52
 Cost 23680000
 Cond 100
 Repd 0
-Affect -1 52 -1 2 24 0 0
 Affect -1 52 -1 3 22 0 0
+Affect -1 52 -1 2 24 0 0
 End
 
 #O
@@ -1188,9 +1188,9 @@ Lev  23
 Cost 13000000
 Cond 100
 Repd 0
-Affect -1 23 -1 31 14 0 0
-Affect -1 23 -1 -4 1 0 0
 Affect -1 23 -1 -9 12 0 0
+Affect -1 23 -1 -4 1 0 0
+Affect -1 23 -1 31 14 0 0
 End
 
 #O
@@ -1318,8 +1318,8 @@ Lev  53
 Cost 15000000
 Cond 99
 Repd 0
-Affect -1 53 -1 -1 2 0 0
 Affect -1 53 -1 1 4 0 0
+Affect -1 53 -1 -1 2 0 0
 End
 
 #O
@@ -1363,8 +1363,8 @@ Lev  23
 Cost 13000000
 Cond 88
 Repd 0
-Affect -1 23 -1 1 17 0 0
 Affect -1 23 -1 -5 12 0 0
+Affect -1 23 -1 1 17 0 0
 End
 
 #O
@@ -1419,8 +1419,8 @@ Cost 23000000
 Cond 98
 Repd 0
 Affect -1 32 -1 -4 4 0 0
-Affect -1 32 -1 3 22 0 0
 Affect -1 32 -1 2 24 0 0
+Affect -1 32 -1 3 22 0 0
 Affect -1 32 -1 -4 4 0 0
 End
 
@@ -1432,8 +1432,8 @@ Lev  31
 Cost 20000000
 Cond 98
 Repd 0
-Affect -1 31 -1 -2 22 0 0
 Affect -1 31 -1 1 17 0 0
+Affect -1 31 -1 -2 22 0 0
 End
 
 #O
@@ -1904,9 +1904,9 @@ Lev  49
 Cost 40000000
 Cond 100
 Repd 0
-Affect -1 49 -1 -1 13 0 0
-Affect -1 49 -1 -1 12 0 0
 Affect -1 49 -1 3 24 0 0
+Affect -1 49 -1 -1 12 0 0
+Affect -1 49 -1 -1 13 0 0
 End
 
 #O
@@ -2113,8 +2113,8 @@ Lev  51
 Cost 20000000
 Cond 100
 Repd 0
-Affect -1 51 -1 4 24 0 0
 Affect -1 51 -1 -3 4 0 0
+Affect -1 51 -1 4 24 0 0
 End
 
 #O
@@ -2250,8 +2250,8 @@ Lev  41
 Cost 14980000
 Cond 100
 Repd 0
-Affect -1 41 -1 -2 4 0 0
 Affect -1 41 -1 -2 1 0 0
+Affect -1 41 -1 -2 4 0 0
 End
 
 #O
