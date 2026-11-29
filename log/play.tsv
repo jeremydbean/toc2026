@@ -57058,3 +57058,8 @@
 1795918553	cmd	Ravagger	9	3772	school.are	standing	100	0	-	score		| Name:     Ravagger | Level:           9 | Class:      Monk | // | Played:    4 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
 1795918570	cmd	Ravagger	9	3772	school.are	standing	100	0	-	practice		dagger              33%  flail                6%  whip                15%   // dodge               61%  hand to hand        78%  kick                64%   // meditation          57%  recall              75%  	-	+
 1795918589	laid	-	0	0	-	859	herb	50	a head of cabbage	20171	prison.are	scatter
+1795918605	cmd	Ravagger	9	3772	school.are	standing	100	0	-	look		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795918607	cmd	Ravagger	9	3773	school.are	standing	100	0	-	east		Newbie Train Still In The Station //   This is the Newbie Train.  The first stop will be the mob factory. // Please find a seat if you can.  If you must stand, please hold on to the	-	+
+1795918615	area	Ravagger	9	9400	mobfact.are	school.are	mobfact.are	68	east
+1795918615	achieved	Ravagger	9	9400	mobfact.are	visit-mob-factory	10	110	east
+1795918615	cmd	Ravagger	9	9400	mobfact.are	standing	100	0	-	east		                    ACHIEVEMENT EARNED // Where Monsters Come From  +10 points // Find the entrance to the Mob Factory.	-	+
