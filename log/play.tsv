@@ -57749,3 +57749,13 @@
 1795921010	cmd	Ravagger	10	4802	dresden.are	standing	100	0	-	practice		axe                  8%  dagger              33%  flail                6%   // sword                3%  whip                15%  dodge               61%   // hand to hand        78%  kick                64%  trip                35%  	-	+
 1795921020	cmd	Ravagger	10	4802	dresden.are	standing	100	0	-	examine	stone	You do not see that here.	-	-
 1795921022	cmd	Ravagger	10	4803	dresden.are	standing	100	0	-	south		The Palm of the Creator //   A large stone hand rises out of the earth and points skyward...the only place // you find to stand in the room is at the center of the giant stone effigy.	-	+
+1795921032	cmd	Ravagger	10	4807	dresden.are	standing	100	0	-	west		The Training room //   The sounds of strenuous exercise come from a man at the center of this // room. Target dummies line the area, some with broken parts others shattered	-	+
+1795921035	cmd	Ravagger	10	4807	dresden.are	standing	100	0	-	practice		meditation          57%   // You have 11 practice sessions left.	-	-
+1795921038	cmd	Ravagger	10	4804	dresden.are	standing	100	0	-	east		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
+1795921040	cmd	Ravagger	10	4805	dresden.are	standing	100	0	-	north		The Masters Place //   Here resides the Master of all the monks, it is he that monks seek for // guidance. Lighted joss sticks fill the room with the sweet perfume of lotus	-	+
+1795921042	cmd	Ravagger	10	4805	dresden.are	standing	100	0	-	practice		axe                  8%  dagger              33%  flail                6%   // sword                3%  whip                15%  dodge               61%   // hand to hand        78%  kick                64%  trip                35%  	-	+
+1795921048	cmd	Ravagger	10	4805	dresden.are	standing	100	0	-	(social)		AAAAAARRRRRRGGGGGGHHHHHH!!!!!!	-	-
+1795921053	cmd	Ravagger	10	4805	dresden.are	standing	100	0	-	help		SUMMARY // MOVEMENT                            GROUP // north south east west up down       follow group gtell split	-	+
+1795921060	census	-	0	0	-	herbs=25/150 components=25/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=15 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=29 mobs_fought=5 secs=900
+1795921067	cmd	Ravagger	10	4805	dresden.are	standing	100	0	-	help	guild	TRAINERS GUILDMASTERS // Who teaches what, and how to find them: //   walkto trainers       every guildmaster and trainer, by where they stand	-	+
+1795921082	laid	-	0	0	-	1035	component	67	a beholder's eye	14027	whouse.are	scatter
