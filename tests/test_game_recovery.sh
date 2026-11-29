@@ -49,9 +49,20 @@ setup() {
 case "$1" in
   is-active) [ -f "$WORK/up" ] && exit 0 || exit 1 ;;
   start) [ -f "$WORK/start-works" ] && touch "$WORK/up"; echo start >> "$WORK/calls" ;;
+  restart) echo restart >> "$WORK/calls"; rm -f "$WORK/probe-unknown" ;;
   reset-failed) echo reset >> "$WORK/calls" ;;
 esac
 exit 0
+STUB
+
+    # Stands in for toc-game-probe: the game's MSSP count while it is up,
+    # "unknown" for a game that holds its port but does not answer, and
+    # "unknown" once only for a probe that came back late.
+    cat > "$WORK/bin/toc-game-probe" <<'STUB'
+#!/bin/bash
+if [ -f "$WORK/probe-unknown-once" ]; then rm -f "$WORK/probe-unknown-once"; echo unknown; exit 0; fi
+[ -f "$WORK/probe-unknown" ] && { echo unknown; exit 0; }
+[ -f "$WORK/up" ] && echo 1 || echo down
 STUB
 
     # Stands in for the /dev/tcp probe: up iff the service is "running".
@@ -118,6 +129,8 @@ run_recovery() {
     TOC_MAX_PLAIN_ATTEMPTS=1 \
     TOC_REBUILD_COOLDOWN_SEC=0 \
     TOC_MIN_FREE_MB=0 \
+    TOC_GAME_PROBE="$WORK/bin/toc-game-probe" \
+    TOC_PROBE_RETRY_SEC=0 \
     bash "$SCRIPT" >"$WORK/out" 2>&1
     echo $?
 }
@@ -129,6 +142,29 @@ setup; touch "$WORK/up"
 rc=$(run_recovery)
 check "healthy game is left alone" "$rc" "0"
 check "healthy game triggers no restart" "$(count_calls start)" "0"
+teardown
+
+# 1b. Review, 2026-11-29: an active service holding the port while the game
+# does not answer (toc-game-probe says unknown) was recorded healthy. It is
+# not -- but one miss is not a restart: only the second run in a row.
+setup; touch "$WORK/up" "$WORK/probe-unknown"
+rc=$(run_recovery)
+check "a port without an answer is no longer healthy, but one miss waits" "$rc" "0"
+check "one miss restarts nothing" "$(count_calls restart)$(count_calls start)" "00"
+check "the miss is counted" "$(cat "$WORK/state/probe-misses")" "1"
+rc=$(run_recovery)
+check "the second miss in a row restarts the running game" "$(count_calls restart)" "1"
+check "a running game is restarted, not started" "$(count_calls start)" "0"
+check "and it recovered" "$rc" "0"
+check "the miss count is cleared" "$(cat "$WORK/state/probe-misses")" "0"
+teardown
+
+# 1c. A probe that comes back late once: the second look answers, nothing happens.
+setup; touch "$WORK/up" "$WORK/probe-unknown-once"
+rc=$(run_recovery)
+check "a transient miss is looked at again and left alone" "$rc" "0"
+check "a transient miss restarts nothing" "$(count_calls restart)$(count_calls start)" "00"
+check "a transient miss is not counted" "$(cat "$WORK/state/probe-misses" 2>/dev/null || echo 0)" "0"
 teardown
 
 # 2. Down, but a plain restart fixes it: must not rebuild.

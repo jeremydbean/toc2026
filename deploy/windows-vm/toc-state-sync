@@ -234,6 +234,30 @@ mirror_push() {
 exec 9>"$LOCK_FILE"
 flock -n 9 || { RESULT=busy; echo "another sync is running"; exit 0; }
 
+# Crash-safe (2026-11-29): Oracle cut the power with no shutdown, and the
+# boot after found this clone's objects broken -- git had written them
+# without flushing them. core.fsync=all hardens every component git
+# writes: loose objects and packs, references (the branch a push moves --
+# "committed" is objects only, per git-config(1) for git 2.43, which is
+# why it is not used), the index, and pack and commit-graph metadata;
+# core.fsyncMethod=fsync is fsync(2) itself. Set after every clone and
+# reclone and at each run, read back, and a failure is said: in the
+# journal, and in the receipt's "partial", which the operations summary
+# reports.
+harden_clone() {
+    if git -C "$STATE_REPO" config core.fsync all &&
+       git -C "$STATE_REPO" config core.fsyncMethod fsync &&
+       [ "$(git -C "$STATE_REPO" config --get core.fsync)" = all ] &&
+       [ "$(git -C "$STATE_REPO" config --get core.fsyncMethod)" = fsync ]; then
+        return 0
+    fi
+    echo "could not set core.fsync=all and core.fsyncMethod=fsync on $STATE_REPO" >&2
+    logger -t toc-state-sync -p daemon.warning \
+        "git durability settings not applied to the clone" 2>/dev/null || true
+    PARTIAL="${PARTIAL}git durability settings not applied; "
+    return 0
+}
+
 if [ ! -d "$STATE_REPO/.git" ]; then
     echo "cloning $REMOTE into $STATE_REPO"
     # Shallow: the sync only ever adds a commit on top of main, and the
@@ -245,15 +269,7 @@ if [ ! -d "$STATE_REPO/.git" ]; then
 fi
 
 cd "$STATE_REPO"
-
-# Crash-safe (2026-11-29): Oracle cut the power mid-morning with no
-# shutdown, and the boot after found this clone's objects broken -- git
-# had written them and not flushed them. With core.fsync it flushes every
-# object, ref and index it writes before calling a step done, so a power
-# cut leaves the last whole commit, not a broken clone. Set each run, so
-# a clone made by hand or before this change gets it too.
-git config core.fsync committed,index 2>/dev/null || true
-git config core.fsyncMethod fsync 2>/dev/null || true
+harden_clone
 
 # Self-repair (owner, 2026-11-22: the sync failed for a day and nothing
 # fixed it). This run holds the sync's own lock, so no other git here is
@@ -309,6 +325,7 @@ reclone() {
     mv "$STATE_REPO" "$aside" || { echo "cannot move the broken clone aside" >&2; return 1; }
     echo "the clone was broken; moved it to $aside and cloning afresh" >&2
     git clone --quiet --depth 1 --branch "$BRANCH" "$REMOTE" "$STATE_REPO" || return 1
+    harden_clone
     git -C "$STATE_REPO" config user.name "toc state sync"
     git -C "$STATE_REPO" config user.email "toc@localhost"
     date +%s > "$STATE_REPO/.git/toc-recloned"

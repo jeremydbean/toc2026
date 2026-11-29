@@ -48,6 +48,7 @@ if [ "$(id -u)" -eq 0 ] && id -u "$OWNER" >/dev/null 2>&1 \
 fi
 
 COUNT_FILE="$STATE_DIR/recovery-failures"
+MISS_FILE="$STATE_DIR/probe-misses"
 LAST_REBUILD_FILE="$STATE_DIR/recovery-last-rebuild"
 DEPLOYED_COMMIT_FILE="$STATE_DIR/deployed-commit"
 LOCK_FILE=${TOC_RECOVERY_LOCK:-/run/lock/toc-game-recovery.lock}
@@ -56,6 +57,13 @@ LOCK_FILE=${TOC_RECOVERY_LOCK:-/run/lock/toc-game-recovery.lock}
 DEPLOY_LOCK=${TOC_DEPLOY_LOCK:-/run/toc-deploy.lock}
 
 GAME_PORT=${TOC_GAME_PORT:-9000}
+# The game's own answer (MSSP), not an open port: toc-deploy installs it.
+GAME_PROBE=${TOC_GAME_PROBE:-/usr/local/sbin/toc-game-probe}
+# A running game that misses a probe is looked at again after this many
+# seconds, and restarted only after this many runs in a row without an
+# answer: one slow pulse is not a hung game.
+PROBE_RETRY=${TOC_PROBE_RETRY_SEC:-5}
+PROBE_MISSES=${TOC_PROBE_MISSES:-2}
 START_GRACE=${TOC_START_GRACE_SEC:-20}
 # Plain restarts to try before considering a rebuild.
 MAX_PLAIN_ATTEMPTS=${TOC_MAX_PLAIN_ATTEMPTS:-3}
@@ -83,9 +91,21 @@ read_number()
 }
 
 # systemd says "active" as soon as the process is up; the game is only really
-# back when it answers on its port.
+# back when it answers. An open port is not an answer: a hung game loop, or
+# anything else holding the port, accepted the connection and was recorded
+# healthy (review, 2026-11-29). toc-game-probe asks for the game's MSSP
+# reply, which only the running game loop gives, and prints its player
+# count; "unknown" or "down" is no answer. Bounded by timeout. Without the
+# probe (a host toc-deploy has not reached), the port is all there is.
 game_answers()
 {
+    if [ -x "$GAME_PROBE" ]; then
+        said=$(timeout 10 "$GAME_PROBE" 127.0.0.1 "$GAME_PORT" 2>/dev/null)
+        case "$said" in
+            ''|*[!0-9]*) return 1 ;;
+            *) return 0 ;;
+        esac
+    fi
     # bash, not sh: /dev/tcp is a bash feature and dash does not have it.
     timeout 5 bash -c "exec 3<>/dev/tcp/127.0.0.1/$GAME_PORT" 2>/dev/null
 }
@@ -343,7 +363,27 @@ fi
 if healthy; then
     # Clear the history so an unrelated failure months later starts fresh.
     [ "$(read_number "$COUNT_FILE")" -eq 0 ] || echo 0 > "$COUNT_FILE"
+    [ "$(read_number "$MISS_FILE")" -eq 0 ] || echo 0 > "$MISS_FILE"
     exit 0
+fi
+
+# Running but not answering. A second look shortly, then the next run's:
+# a game is restarted only after PROBE_MISSES runs in a row without an
+# answer, never on one probe that came back late.
+hung=0
+if systemctl is-active --quiet "$SERVICE"; then
+    sleep "$PROBE_RETRY"
+    if game_answers; then
+        [ "$(read_number "$MISS_FILE")" -eq 0 ] || echo 0 > "$MISS_FILE"
+        exit 0
+    fi
+    misses=$(( $(read_number "$MISS_FILE") + 1 ))
+    echo "$misses" > "$MISS_FILE"
+    if [ "$misses" -lt "$PROBE_MISSES" ]; then
+        log "$SERVICE is running but did not answer a probe ($misses of $PROBE_MISSES); looking again next run."
+        exit 0
+    fi
+    hung=1
 fi
 
 failures=$(( $(read_number "$COUNT_FILE") + 1 ))
@@ -351,9 +391,16 @@ echo "$failures" > "$COUNT_FILE"
 log "service is not answering (consecutive recovery attempts: $failures)."
 
 # ---------------------------------------------------------------- stage one
-log "clearing any failed state and starting $SERVICE."
 systemctl reset-failed "$SERVICE" 2>/dev/null || true
-systemctl start "$SERVICE" 2>/dev/null || true
+if [ "$hung" -eq 1 ]; then
+    # "start" does nothing to a unit that is already active.
+    log "$SERVICE is running but has not answered for $PROBE_MISSES runs; restarting it."
+    systemctl restart "$SERVICE" 2>/dev/null || true
+else
+    log "clearing any failed state and starting $SERVICE."
+    systemctl start "$SERVICE" 2>/dev/null || true
+fi
+echo 0 > "$MISS_FILE"
 sleep "$START_GRACE"
 
 if healthy; then

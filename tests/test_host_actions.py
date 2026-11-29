@@ -486,6 +486,37 @@ class StateSyncHealingTests(unittest.TestCase):
         self.assertIn("leaving it for a person", again.stderr)
         self.assertEqual(len(list(self.root.glob("state.broken-auto-*"))), 1)
 
+    def fsync_settings(self) -> tuple[str, str]:
+        return (git("config", "--get", "core.fsync", cwd=self.repo).strip(),
+                git("config", "--get", "core.fsyncMethod", cwd=self.repo).strip())
+
+    def test_the_clone_is_hardened_after_a_clone_and_a_reclone(self) -> None:
+        """Review, 2026-11-29: core.fsync=committed,index left out references
+        ("committed" is objects only, git-config(1)), and errors setting it
+        were ignored. core.fsync=all and fsyncMethod=fsync are set after a
+        fresh clone, after a reclone, and each run."""
+        self.assertEqual(self.sync("Zone").returncode, 0)
+        self.assertEqual(self.fsync_settings(), ("all", "fsync"), "a fresh clone")
+        git("config", "--unset", "core.fsync", cwd=self.repo)
+        self.assertEqual(self.sync("Ztwo").returncode, 0)
+        self.assertEqual(self.fsync_settings(), ("all", "fsync"), "set again each run")
+        self.break_clone()
+        done = self.sync("Zthree")
+        self.assertIn("moved it to", done.stderr)
+        self.assertEqual(self.fsync_settings(), ("all", "fsync"), "a reclone")
+
+    def test_settings_that_will_not_apply_are_said(self) -> None:
+        self.assertEqual(self.sync("Zone").returncode, 0)
+        config = self.repo / ".git" / "config"
+        config.chmod(0o444)
+        (self.repo / ".git").chmod(0o555)          # git config writes config.lock beside it
+        try:
+            done = self.sync("Ztwo")
+        finally:
+            (self.repo / ".git").chmod(0o755)
+            config.chmod(0o644)
+        self.assertIn("could not set core.fsync=all", done.stderr)
+
     def test_the_clone_is_shallow_and_kept_packed(self) -> None:
         """2026-11-22: the clone grew to 24 GB of loose objects and filled
         the disk. It is cloned shallow now, and packed once its loose
