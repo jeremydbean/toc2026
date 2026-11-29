@@ -57247,3 +57247,18 @@
 1795919281	cmd	Ravagger	10	2471	dresden.are	standing	100	0	-	north		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
 1795919284	cmd	Ravagger	10	2470	dresden.are	standing	100	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
 1795919285	cmd	Ravagger	10	2415	dresden.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1795919286	cmd	Ravagger	10	2402	dresden.are	standing	100	0	-	south		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1795919288	cmd	Ravagger	10	2401	dresden.are	standing	100	0	-	south		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1795919291	cmd	Ravagger	10	2404	dresden.are	standing	100	0	-	south		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1795919292	cmd	Ravagger	10	2409	dresden.are	standing	100	0	-	west		Southwestern Oak Tree Square. //   This is the Southwestern corner of Oak Tree Square. // [Exits: north east]	-	-
+1795919293	cmd	Ravagger	10	2409	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1795919296	refused	Ravagger	10	2409	dresden.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1795919300	cmd	Ravagger	10	2405	dresden.are	standing	100	0	-	north		Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1795919300	cmd	Ravagger	10	2406	dresden.are	standing	100	0	-	north		Northwestern Oak Tree Square. //   This is the northwestern corner of Oak Tree Square. // [Exits: east south]	-	+
+1795919305	cmd	Ravagger	10	2405	dresden.are	standing	100	0	-	south		Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1795919309	cmd	Ravagger	10	2405	dresden.are	standing	100	0	-	practice		axe                  8%  dagger              33%  flail                6%   // sword                3%  whip                15%   // You have 13 practice sessions left.	-	-
+1795919317	cmd	Ravagger	10	2405	dresden.are	standing	100	0	-	train		You have 1 training sessions. // You can train: str int wis hp mana.	-	-
+1795919324	cmd	Ravagger	10	2405	dresden.are	standing	100	0	-	train		You have 1 training sessions. // You can train: str int wis hp mana.	-	-
+1795919330	laid	-	0	0	-	926	component	61	a mummy's wrapping	13430	hell.are	scatter
+1795919331	refused	Ravagger	10	2405	dresden.are	standing	98	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1795919334	cmd	Ravagger	10	2433	dresden.are	standing	98	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
