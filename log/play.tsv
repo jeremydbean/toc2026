@@ -58166,3 +58166,17 @@
 1795923803	laid	-	0	0	-	1139	component	82	a vial of purple worm stinger poison	7880	valley.are	scatter
 1795923804	cmd	Ravagger	10	2450	dresden.are	standing	97	0	-	look		Jerry's Boatshop. //   You are in side a very large building.  There are all types of boats in // the many racks.  Most common are canoes.  You see a very large older man	-	+
 1795923807	cmd	Ravagger	10	2450	dresden.are	standing	97	0	-	eat	bre	You eat a pipeweed bread. // You are no longer hungry.	-	-
+1795923813	cmd	Ravagger	10	2450	dresden.are	standing	97	0	-	open	down	Ok.	-	-
+1795923818	area	Ravagger	10	53	connect.are	dresden.are	connect.are	120	down
+1795923818	cmd	Ravagger	10	53	connect.are	standing	97	0	-	down		Rickety Stairway //   Musty smells assail your nostrils and you descend into the darkness. // Faint scratchings and squeaks can be heard from the blackness below.	-	+
+1795923822	area	Ravagger	10	3801	ratslair.are	connect.are	ratslair.are	4	down
+1795923822	cmd	Ravagger	10	3801	ratslair.are	standing	97	0	-	down		Below a Dark Stairway //   You are beneath a dark stairway.  Little light filters through from above,  // allowing you to see only a dim passage leading to the south.  You see around 	-	+
+1795923826	cmd	Ravagger	10	3801	ratslair.are	standing	97	0	-	scan		a small rat                        -to the South.	-	-
+1795923828	cmd	Ravagger	10	3802	ratslair.are	standing	97	0	-	south		A Hallway //   You are in a dim hallway.  Unlit torches hang from the walls, but the // little light coming from the north is enough for you to see around.  This	-	+
+1795923831	cmd	Ravagger	10	3802	ratslair.are	standing	97	0	-	consider	rat	A small rat is well below your level. // A small rat has a fraction of your hit points. // A small rat could barely scratch you; you would need a single round to bring her down.	-	+
+1795923838	refused	Ravagger	10	3802	ratslair.are	standing	97	0	-	(unknown)		Huh? Did you mean WHERE?	refusal:unknown-command	-
+1795923839	cmd	Ravagger	10	3801	ratslair.are	standing	97	0	-	north		Below a Dark Stairway //   You are beneath a dark stairway.  Little light filters through from above,  // allowing you to see only a dim passage leading to the south.  You see around 	-	+
+1795923840	area	Ravagger	10	53	connect.are	ratslair.are	connect.are	18	up
+1795923840	cmd	Ravagger	10	53	connect.are	standing	97	0	-	up		Rickety Stairway //   Musty smells assail your nostrils and you descend into the darkness. // Faint scratchings and squeaks can be heard from the blackness below.	-	+
+1795923845	area	Ravagger	10	2450	dresden.are	connect.are	dresden.are	5	up
+1795923845	cmd	Ravagger	10	2450	dresden.are	standing	97	0	-	up		Jerry's Boatshop. //   You are in side a very large building.  There are all types of boats in // the many racks.  Most common are canoes.  You see a very large older man	-	+
