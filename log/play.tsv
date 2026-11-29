@@ -57543,3 +57543,35 @@
 1795920481	cmd	Ravagger	10	6608	daycare.are	standing	82	0	-	west		Alas, you cannot go that way.	-	-
 1795920481	laid	-	0	0	-	999	component	82	a vial of purple worm stinger poison	5929	mid_ruin.are	scatter
 1795920484	cmd	Ravagger	10	6608	daycare.are	standing	92	0	-	west		Alas, you cannot go that way.	-	-
+1795920487	cmd	Ravagger	10	6608	daycare.are	standing	92	0	-	look		The Playground //   You are in the north-west corner of the playground. // [Exits: east south]	-	+
+1795920489	cmd	Ravagger	10	6610	daycare.are	standing	92	0	-	south		The Playground //   You are in the south-west corner of the playground. // [Exits: north east west]	-	+
+1795920491	cmd	Ravagger	10	6610	daycare.are	standing	92	0	-	south		Alas, you cannot go that way.	-	-
+1795920492	cmd	Ravagger	10	6611	daycare.are	standing	92	0	-	east		The Playground //   You are in the south-east corner of the playground. // [Exits: north west]	-	-
+1795920494	cmd	Ravagger	10	6609	daycare.are	standing	92	0	-	north		The Playground //   You are in the north-east corner of the playground. // [Exits: south west]	-	+
+1795920496	cmd	Ravagger	10	6608	daycare.are	standing	92	0	-	west		The Playground //   You are in the north-west corner of the playground. // [Exits: east south]	-	+
+1795920497	cmd	Ravagger	10	6610	daycare.are	standing	92	0	-	south		The Playground //   You are in the south-west corner of the playground. // [Exits: north east west]	-	+
+1795920498	cmd	Ravagger	10	6604	daycare.are	standing	92	0	-	west		Day Care Center //   You are in the south-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a playground to the east.	-	+
+1795920500	cmd	Ravagger	10	6602	daycare.are	standing	92	0	-	north		Day Care Center //   You are in the north-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a kitchen to the east.	-	+
+1795920503	cmd	Ravagger	10	6626	daycare.are	standing	92	0	-	east		Messy Kitchen //   You stand in the kitchen and eating area of the day care center.  Pots and // pans are everywhere, while the toddlers continue to create chaos.	-	+
+1795920504	cmd	Ravagger	10	6602	daycare.are	standing	92	0	-	west		Day Care Center //   You are in the north-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a kitchen to the east.	-	+
+1795920505	cmd	Ravagger	10	6603	daycare.are	standing	92	0	-	west		Day Care Center //   You are in the north-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a bathroom to the west.	-	+
+1795920507	cmd	Ravagger	10	6606	daycare.are	standing	92	0	-	west		The Messy Bathroom //   You hold your nose as you realize you have made the worst mistake of your // life.  The air is rancid and the walls are stained.	-	+
+1795920509	cmd	Ravagger	10	6603	daycare.are	standing	92	0	-	east		Day Care Center //   You are in the north-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a bathroom to the west.	-	+
+1795920511	cmd	Ravagger	10	6606	daycare.are	standing	92	0	-	west		The Messy Bathroom //   You hold your nose as you realize you have made the worst mistake of your // life.  The air is rancid and the walls are stained.	-	+
+1795920514	cmd	Ravagger	10	6606	daycare.are	standing	92	0	-	kill	do	Your punch grazes an old doll. // Your punch misses an old doll.	-	-
+1795920520	coin	Ravagger	10	6606	daycare.are	+2	loot	autoloot	corpse of an old doll	9445607
+1795920520	coin	Ravagger	10	6606	daycare.are	+2	loot	(violence)	corpse of an old doll	9445609
+1795920525	coin	Ravagger	10	6606	daycare.are	+2	loot	autoloot	corpse of a teddy bear	9445611
+1795920525	coin	Ravagger	10	6606	daycare.are	+2	loot	kick	corpse of a teddy bear	9445613
+1795920525	cmd	Ravagger	10	6606	daycare.are	fighting	92	2	fight	kick		Your kick grazes a teddy bear. // A teddy bear is DEAD!! // You receive 26 experience points (13 of them rested).	-	+
+1795920530	cmd	Ravagger	10	6603	daycare.are	standing	92	0	-	east		Day Care Center //   You are in the north-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a bathroom to the west.	-	+
+1795920533	cmd	Ravagger	10	6605	daycare.are	standing	92	0	-	south		Day Care Center //   You are in the south-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a staircase to the west.	-	+
+1795920535	got	Ravagger	10	6605	daycare.are	29829	a slice of pumpkin pie	pill	0	200	autoloot	corpse of an old doll
+1795920535	got	Ravagger	10	6605	daycare.are	6601	a pink ice ring	treasure	3	1400	autoloot	corpse of an old doll
+1795920535	coin	Ravagger	10	6605	daycare.are	+2	loot	autoloot	corpse of an old doll	9445615
+1795920535	coin	Ravagger	10	6605	daycare.are	+2	loot	kill	corpse of an old doll	9445617
+1795920535	cmd	Ravagger	10	6605	daycare.are	standing	92	2	-	kill	do	Your punch misses an old doll. // Your punch grazes an old doll. // An old doll is DEAD!!	-	+
+1795920542	refused	Ravagger	10	6605	daycare.are	standing	92	0	-	(unknown)		Huh? Did you mean EAT or WEAR?	refusal:unknown-command	-
+1795920543	laid	-	0	0	-	1006	herb	50	a head of cabbage	9672	newthalo.are	scatter
+1795920543	laid	-	0	0	-	1007	herb	37	a sprig of catnip	9533	newthalo.are	scatter
+1795920545	cmd	Ravagger	10	6605	daycare.are	standing	100	0	-	wear	ring	You wear a pink ice ring on your right finger.	-	-
