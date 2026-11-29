@@ -58068,3 +58068,11 @@
 1795923500	laid	-	0	0	-	1112	component	81	a vial of squid ink	7038	sewer.are	scatter
 1795923501	coin	Ravagger	10	2108	hood.are	+20	loot	sacrifice	-	9445707
 1795923501	cmd	Ravagger	10	2108	hood.are	standing	100	9	-	sacrifice	cor	The Gods give you 20 copper coins for your sacrifice.	-	-
+1795923507	state	Ravagger	10	2108	hood.are	lvl=10 hp=142/142 mana=344/344 mv=154/154 align=101 exp=23082 coin=9445707 bank=0 qp=0 prac=11 train=0 stash=0/50 remorts=0
+1795923507	cmd	Ravagger	10	2108	hood.are	standing	100	0	-	score		| Name:     Ravagger | Level:          10 | Class:      Monk | // | Played:    5 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1795923516	cmd	Ravagger	10	2108	hood.are	standing	100	0	-	look		Corner of Bronze and White Dragon //   This is the north-east corner of the neighborhood. White Dragon // boulevard heads west and Bronze Dragon street heads south.	-	+
+1795923520	cmd	Ravagger	10	2115	hood.are	standing	100	0	-	south		Bronze Dragon Street at wizard's back door //   Bronze Dragon street goes north and south.  The back door to what // remains of the magic shop is west.	-	+
+1795923523	cmd	Ravagger	10	2120	hood.are	standing	100	0	-	south		Bronze Dragon Street //   There used to be a gate out to the east here which led to distant lands. // The gate has rusted permanently shut.  The street goes north and south.	-	+
+1795923534	cmd	Ravagger	10	2120	hood.are	standing	100	0	-	consider	do	A doll is a little below your level. // A doll has about half your hit points. // Blow for blow, you would need about 10 rounds to bring a doll down; she would need about 39 rounds for you.	-	+
+1795923538	cmd	Ravagger	10	2120	hood.are	standing	100	0	-	kill	do	Your punch misses a doll. // Your punch misses a doll.	-	-
+1795923545	cmd	Ravagger	10	2120	hood.are	fighting	88	0	fight	kick		Your kick misses a doll.	-	-
