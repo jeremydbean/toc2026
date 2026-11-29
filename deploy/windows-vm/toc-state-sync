@@ -246,6 +246,15 @@ fi
 
 cd "$STATE_REPO"
 
+# Crash-safe (2026-11-29): Oracle cut the power mid-morning with no
+# shutdown, and the boot after found this clone's objects broken -- git
+# had written them and not flushed them. With core.fsync it flushes every
+# object, ref and index it writes before calling a step done, so a power
+# cut leaves the last whole commit, not a broken clone. Set each run, so
+# a clone made by hand or before this change gets it too.
+git config core.fsync committed,index 2>/dev/null || true
+git config core.fsyncMethod fsync 2>/dev/null || true
+
 # Self-repair (owner, 2026-11-22: the sync failed for a day and nothing
 # fixed it). This run holds the sync's own lock, so no other git here is
 # running: a lock file or a rebase left behind is from a run that was

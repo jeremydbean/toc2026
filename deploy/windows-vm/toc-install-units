@@ -101,6 +101,24 @@ for u in $UNITS; do
     fi
 done
 
+# --- the journal's settings (journald-toc.conf) ----------------------------
+# Written to disk every ten seconds, so a power cut keeps the run-up to it
+# (2026-11-29). Only as root, or with TOC_JOURNALD_DROPIN set (the tests):
+# a person running this unprivileged is not told it failed every time.
+JOURNALD_SRC="$SRC/journald-toc.conf"
+JOURNALD_DROPIN=${TOC_JOURNALD_DROPIN:-/etc/systemd/journald.conf.d/toc.conf}
+if [ -f "$JOURNALD_SRC" ] && { [ "$(id -u)" -eq 0 ] || [ -n "${TOC_JOURNALD_DROPIN:-}" ]; } &&
+   ! cmp -s "$JOURNALD_SRC" "$JOURNALD_DROPIN"; then
+    if mkdir -p "$(dirname "$JOURNALD_DROPIN")" &&
+       install -m 0644 "$JOURNALD_SRC" "$JOURNALD_DROPIN"; then
+        printf '   installed %s\n' "$JOURNALD_DROPIN"
+        systemctl restart systemd-journald >/dev/null 2>&1 ||
+            echo "   COULD NOT RESTART systemd-journald; the old journal settings stay until a reboot" >&2
+    else
+        echo "   COULD NOT INSTALL $JOURNALD_DROPIN; the journal settings are unchanged" >&2
+    fi
+fi
+
 # --- prove it -------------------------------------------------------------
 bad=0
 for u in $UNITS; do

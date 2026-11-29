@@ -123,6 +123,21 @@ class InstallUnitsTests(unittest.TestCase):
         self.assertFalse([c for c in calls if ".service" in c and
                           c.split()[1] in ("start", "restart", "enable")], calls)
 
+    def test_the_journal_settings_are_installed_once(self) -> None:
+        """2026-11-29: a power cut with no shutdown lost the journal's last
+        minute. journald-toc.conf writes it every ten seconds; installed and
+        journald restarted when it changes, nothing when it has not."""
+        dropin = self.host.root / "journald.conf.d" / "toc.conf"
+        self.host.env["TOC_JOURNALD_DROPIN"] = str(dropin)
+        done = self.host.install()
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertEqual(dropin.read_text(), (VM / "journald-toc.conf").read_text())
+        self.assertIn("SyncIntervalSec=10s", dropin.read_text())
+        self.assertIn("systemctl restart systemd-journald", self.host.calls())
+        before = len(self.host.calls())
+        self.assertEqual(self.host.install().returncode, 0)
+        self.assertNotIn("systemctl restart systemd-journald", self.host.calls()[before:])
+
     def test_a_changed_unit_is_reloaded_and_its_timer_restarted(self) -> None:
         self.assertEqual(self.host.install().returncode, 0)
         src = self.host.root / "src"
