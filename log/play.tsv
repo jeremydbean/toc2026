@@ -57409,3 +57409,20 @@
 1795920107	laid	-	0	0	-	979	component	63	a phoenix feather	2915	firenewt.are	scatter
 1795920109	cmd	Ravagger	10	6610	daycare.are	standing	100	0	-	sacrifice	gun	There is nothing like that on the floor here.  (SACRIFICE takes only what lies on the floor.)	-	-
 1795920112	cmd	Ravagger	10	6608	daycare.are	standing	100	0	-	north		The Playground //   You are in the north-west corner of the playground. // [Exits: east south]	-	+
+1795920116	cmd	Ravagger	10	6608	daycare.are	standing	100	0	-	kill	be	Your punch hits the ugly bear. // Your punch grazes the ugly bear.	-	-
+1795920119	cmd	Ravagger	10	6608	daycare.are	fighting	100	0	fight	kick		Your kick misses the ugly bear.	-	-
+1795920122	cmd	Ravagger	10	6608	daycare.are	fighting	99	0	fight	kick		Your kick misses the ugly bear.	-	-
+1795920123	got	Ravagger	10	6608	daycare.are	6649	a dwarven pogo stick	armor	5	20000	autoloot	corpse of the ugly bear
+1795920123	coin	Ravagger	10	6608	daycare.are	+6	loot	(violence)	corpse of the ugly bear	9440672
+1795920127	cmd	Ravagger	10	6608	daycare.are	fighting	99	0	fight	kick		Your kick misses a toy soldier.	-	-
+1795920130	cmd	Ravagger	10	6608	daycare.are	fighting	97	0	fight	kick		Your kick scratches a toy soldier.	-	-
+1795920132	got	Ravagger	10	6608	daycare.are	6647	a toy gun	weapon	0	300000	autoloot	corpse of a toy soldier
+1795920132	coin	Ravagger	10	6608	daycare.are	+6	loot	autoloot	corpse of a toy soldier	9440678
+1795920132	coin	Ravagger	10	6608	daycare.are	+6	loot	(violence)	corpse of a toy soldier	9440684
+1795920133	cmd	Ravagger	10	6608	daycare.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1795920149	cmd	Ravagger	10	6608	daycare.are	standing	97	0	-	drop	gun	You drop a toy gun.	-	-
+1795920149	coin	Ravagger	10	6608	daycare.are	+1	loot	sacrifice	-	9440685
+1795920149	cmd	Ravagger	10	6608	daycare.are	standing	97	0	-	sacrifice	gun	The Gods give you one copper coin for your sacrifice.	-	-
+1795920157	cmd	Ravagger	10	6608	daycare.are	standing	97	0	-	look		The Playground //   You are in the north-west corner of the playground. // [Exits: east south]	-	+
+1795920160	census	-	0	0	-	herbs=18/150 components=17/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=12 secs=900
+1795920161	cmd	Ravagger	10	6608	daycare.are	standing	97	0	-	inventory		You are carrying: //      a dwarven pogo stick //      a juicy steak	-	+
