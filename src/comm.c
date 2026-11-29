@@ -5515,7 +5515,7 @@ static void process_web_admin_action(char *line)
         char *id = strtok(NULL, "|");
         char *who = strtok(NULL, "|");
         char *text = strtok(NULL, "");
-        char why[MAX_STRING_LENGTH];
+        char why[256];
         char said[MAX_STRING_LENGTH];
 
         if (id == NULL || who == NULL || text == NULL)
@@ -5525,7 +5525,7 @@ static void process_web_admin_action(char *line)
         }
         if (!bug_reply_now(NULL, id, who, text, why, sizeof(why)))
         {
-            snprintf(said, sizeof(said), "Bug replies: queued reply '%s' to %s not sent: %s",
+            snprintf(said, sizeof(said), "Bug replies: queued reply '%.64s' to %.16s not sent: %s",
                      id, who, why);
             log_string(said);
         }
