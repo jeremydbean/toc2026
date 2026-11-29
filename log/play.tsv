@@ -58049,3 +58049,16 @@
 1795923424	cmd	Ravagger	10	2108	hood.are	standing	94	0	-	consider	br	A bruiser is about your level. // A bruiser has about as many hit points as you. // Blow for blow, you would need about 5 rounds to bring a bruiser down; he would need about 16 rounds for you.	-	+
 1795923431	cmd	Ravagger	10	2108	hood.are	standing	94	0	-	kill	br	Your punch scratches a bruiser. // Your punch injures a bruiser. // A bruiser walks off to the south.	-	+
 1795923437	cmd	Ravagger	10	2115	hood.are	standing	100	0	-	south		Bronze Dragon Street at wizard's back door //   Bronze Dragon street goes north and south.  The back door to what // remains of the magic shop is west.	-	+
+1795923441	cmd	Ravagger	10	2115	hood.are	standing	100	0	-	kill	br	Your punch hits a bruiser. // A bruiser walks off to the north. // A bruiser has fled!	-	-
+1795923447	cmd	Ravagger	10	2108	hood.are	standing	100	0	-	north		Corner of Bronze and White Dragon //   This is the north-east corner of the neighborhood. White Dragon // boulevard heads west and Bronze Dragon street heads south.	-	+
+1795923449	cmd	Ravagger	10	2108	hood.are	standing	100	0	-	kill	br	Your punch misses a bruiser. // Your punch injures a bruiser.	-	-
+1795923453	cmd	Ravagger	10	2108	hood.are	standing	100	0	-	kill	br	They aren't here.	-	-
+1795923453	cmd	Ravagger	10	2107	hood.are	standing	100	0	-	west		White Dragon Boulevard //   A once majestic inn with a white marble facade lies to the south. // Unfortunately, it has fallen into disrepair and decay.  You can continue	-	+
+1795923455	cmd	Ravagger	10	2107	hood.are	standing	100	0	-	kill	br	Your punch misses a bruiser. // Your punch misses a bruiser.	-	-
+1795923458	cmd	Ravagger	10	2107	hood.are	fighting	92	0	fight	kick		Your kick scratches a bruiser. // A bruiser walks off to the west. // A bruiser has fled!	-	-
+1795923463	cmd	Ravagger	10	2106	hood.are	standing	92	0	-	west		Corner of Ice and White Dragon //   Ice Dragon Way leads south from here.  It used to run the whole length // of the neighborhood and way lined with beautiful crystal sculptures.	-	+
+1795923465	got	Ravagger	10	2106	hood.are	2109	comfortable leather gloves	armor	8	54000	autoloot	corpse of a bruiser
+1795923465	coin	Ravagger	10	2106	hood.are	+20	loot	kill	corpse of a bruiser	9445687
+1795923465	cmd	Ravagger	10	2106	hood.are	standing	92	1	-	kill	br	Your punch hits a bruiser. // A bruiser is DEAD!! // You receive 384 experience points (192 of them rested).	-	+
+1795923474	cmd	Ravagger	10	2106	hood.are	standing	92	0	-	compare	gl	A) comfortable leather gloves (level 8) // B) a pair of sub issue gloves (level 0), worn // Slot: hands.  Your damage comes from weapons.	-	+
+1795923485	cmd	Ravagger	10	2106	hood.are	standing	92	0	-	wear	glove	You stop using a pair of sub issue gloves. // You wear comfortable leather gloves on your hands.	-	-
