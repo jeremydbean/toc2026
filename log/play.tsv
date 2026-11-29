@@ -57306,3 +57306,13 @@
 1795919757	laid	-	0	0	-	939	herb	46	a juniper berry	41	connect.are	scatter
 1795919757	laid	-	0	0	-	940	component	81	a vial of squid ink	7580	astral.are	scatter
 1795919821	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	look		Day Care Center //   You are in the north-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a kitchen to the east.	-	+
+1795919826	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	consider	be	A teddy bear is well below your level. // A teddy bear has a fraction of your hit points. // A teddy bear could barely scratch you; you would need about 2 rounds to bring him down.	-	+
+1795919829	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	kill	be	Your punch hits a teddy bear. // Your punch misses a teddy bear.	-	-
+1795919832	coin	Ravagger	10	6602	daycare.are	+2	loot	autoloot	corpse of a teddy bear	9440502
+1795919832	coin	Ravagger	10	6602	daycare.are	+2	loot	(violence)	corpse of a teddy bear	9440504
+1795919835	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	consider	nan	The nanny is well below your level. // The nanny has about half your hit points. // Blow for blow, you would need about 5 rounds to bring the nanny down; she would need over a hundred rounds for you.	-	+
+1795919844	cmd	Ravagger	10	6602	daycare.are	standing	100	0	-	kill	na	Your punch scratches the nanny. // Your punch misses the nanny.	-	-
+1795919847	cmd	Ravagger	10	6602	daycare.are	fighting	100	0	fight	kick		Your kick misses the nanny.	-	-
+1795919851	laid	-	0	0	-	942	component	54	eye of newt	24225	crypt.are	scatter
+1795919852	cmd	Ravagger	10	6602	daycare.are	fighting	100	0	fight	kick		Your kick scratches the nanny.	-	-
+1795919855	cmd	Ravagger	10	6602	daycare.are	fighting	100	0	fight	kick		Your kick scratches the nanny.	-	-
