@@ -57070,3 +57070,14 @@
 1795918642	cmd	Ravagger	9	9401	mobfact.are	fighting	100	0	fight	kick		Your kick grazes The toxic slime.	-	-
 1795918644	coin	Ravagger	9	9401	mobfact.are	+8	loot	kick	-	9439732
 1795918644	cmd	Ravagger	9	9401	mobfact.are	fighting	100	2	fight	kick		Your kick scratches The toxic slime. // The toxic slime is DEAD!! // You receive 104 experience points (52 of them rested).	-	+
+1795918652	cmd	Ravagger	9	9401	mobfact.are	standing	100	0	-	look		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1795918653	cmd	Ravagger	9	9402	mobfact.are	standing	100	0	-	north		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1795918656	cmd	Ravagger	9	9402	mobfact.are	standing	100	0	-	consider	fi	The mutant beastly fido is a little below your level. // The mutant beastly fido has about a third of your hit points. // Blow for blow, you would need about 3 rounds to bring The mutant beastly fido down; he would need about 23 rounds for	-	+
+1795918661	cmd	Ravagger	9	9402	mobfact.are	standing	100	0	-	kill	fi	Your punch misses The mutant beastly fido. // Your punch grazes The mutant beastly fido.	-	-
+1795918663	cmd	Ravagger	9	9402	mobfact.are	fighting	100	0	fight	kick		Your kick grazes The mutant beastly fido.	-	-
+1795918663	coin	Ravagger	9	9402	mobfact.are	+12	loot	(violence)	-	9439744
+1795918672	cmd	Ravagger	9	9402	mobfact.are	standing	100	0	-	look		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1795918672	cmd	Ravagger	9	9402	mobfact.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1795918675	cmd	Ravagger	9	9405	mobfact.are	standing	100	0	-	east		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1795918678	cmd	Ravagger	9	9406	mobfact.are	standing	100	0	-	south		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1795918682	cmd	Ravagger	9	9406	mobfact.are	standing	100	0	-	commands	ci	put          run          speedwalk    buy          cast         cc            // -            castle       cgos         channels     donate       exits         // exchange     get          inventory    ignore       kill         look      	-	+
