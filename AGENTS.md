@@ -8477,3 +8477,4 @@ unattended at final response.
 - `src/holiday.c` `holiday_extensions[]` adds days to one year's window (by the year it starts): Pilgrim's Bounty 2026 runs to Dec 2. Remove or add rows the same way for later outages; `tests/test_holidays.py` pins the 2026 and 2027 dates.
 
 - GAIN refused for want of training sessions now says the cost and what you have, and how to get more (GAIN CONVERT); it used to say "You are not yet ready", which a player read as a level gate (BUG, 2026-11-29). GAIN LIST ends with sessions and practices. `tests/test_gain_trains.py`.
+- Pickpockets (`spec_thief`) skip anyone with PLR_AFK, set by the player or by auto-AFK (owner, 2026-11-29). `tests/test_thief_afk.py` puts 25 thieves beside an AFK player, then the same player back.

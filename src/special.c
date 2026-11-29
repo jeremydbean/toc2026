@@ -1939,8 +1939,12 @@ bool spec_thief( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
     {
 	v_next = victim->next_in_room;
  
+	/* Not from someone marked AFK, by themselves or by the game
+	   (owner, 2026-11-28/29: a player idle where the giant turkey had
+	   dropped them was picked clean four times over). */
 	if ( IS_NPC(victim)
 	||   victim->level >= LEVEL_IMMORTAL
+	||   IS_SET(victim->act, PLR_AFK)
 	||   number_bits( 5 ) != 0
 	||   !can_see(mob,victim))
 	    continue;
