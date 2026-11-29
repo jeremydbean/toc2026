@@ -57388,3 +57388,24 @@
 1795920059	cmd	Ravagger	10	6611	daycare.are	fighting	100	0	fight	kick		Your kick misses the ugly bear.	-	-
 1795920062	cmd	Ravagger	10	6611	daycare.are	fighting	100	0	fight	kick		Your kick misses the ugly bear.	-	-
 1795920065	cmd	Ravagger	10	6611	daycare.are	fighting	100	0	fight	kick		Your kick misses the ugly bear.	-	-
+1795920068	cmd	Ravagger	10	6611	daycare.are	fighting	100	0	fight	kick		Your kick misses the ugly bear.	-	-
+1795920070	cmd	Ravagger	10	6611	daycare.are	fighting	99	0	fight	kick		Your kick misses the ugly bear.	-	-
+1795920072	coin	Ravagger	10	6611	daycare.are	+6	loot	(violence)	-	9440653
+1795920076	cmd	Ravagger	10	6611	daycare.are	standing	99	0	-	look		The Playground //   You are in the south-east corner of the playground. // [Exits: north west]	-	-
+1795920078	cmd	Ravagger	10	6611	daycare.are	standing	99	0	-	scan		a toy soldier                      -to the North. // a toy soldier                      -to the North. // the dwarven youth                  -to the North.	-	+
+1795920084	cmd	Ravagger	10	6610	daycare.are	standing	99	0	-	west		The Playground //   You are in the south-west corner of the playground. // [Exits: north east west]	-	+
+1795920086	cmd	Ravagger	10	6610	daycare.are	standing	99	0	-	consider	so	A toy soldier is well below your level. // A toy soldier has about a third of your hit points. // Blow for blow, you would need about 6 rounds to bring a toy soldier down; he would need over a hundred rounds for you.	-	+
+1795920089	cmd	Ravagger	10	6610	daycare.are	standing	99	0	-	kill	so	Your punch grazes a toy soldier. // Your punch grazes a toy soldier.	-	-
+1795920092	cmd	Ravagger	10	6610	daycare.are	fighting	99	0	fight	kick		Your kick grazes a toy soldier.	-	-
+1795920095	cmd	Ravagger	10	6610	daycare.are	fighting	97	0	fight	kick		Your kick scratches a toy soldier.	-	-
+1795920096	got	Ravagger	10	6610	daycare.are	6647	a toy gun	weapon	0	300000	autoloot	corpse of a toy soldier
+1795920096	coin	Ravagger	10	6610	daycare.are	+6	loot	autoloot	corpse of a toy soldier	9440659
+1795920096	coin	Ravagger	10	6610	daycare.are	+6	loot	(violence)	corpse of a toy soldier	9440665
+1795920104	cmd	Ravagger	10	6610	daycare.are	standing	97	0	-	drop	gu	You drop a toy gun.	-	-
+1795920107	coin	Ravagger	10	6610	daycare.are	+1	loot	sacrifice	-	9440666
+1795920107	cmd	Ravagger	10	6610	daycare.are	standing	97	0	-	sacrifice	gun	The Gods give you one copper coin for your sacrifice.	-	-
+1795920107	laid	-	0	0	-	977	herb	50	a head of cabbage	5133	drow1.are	scatter
+1795920107	laid	-	0	0	-	978	herb	44	a sprig of aconite	5122	drow1.are	scatter
+1795920107	laid	-	0	0	-	979	component	63	a phoenix feather	2915	firenewt.are	scatter
+1795920109	cmd	Ravagger	10	6610	daycare.are	standing	100	0	-	sacrifice	gun	There is nothing like that on the floor here.  (SACRIFICE takes only what lies on the floor.)	-	-
+1795920112	cmd	Ravagger	10	6608	daycare.are	standing	100	0	-	north		The Playground //   You are in the north-west corner of the playground. // [Exits: east south]	-	+
