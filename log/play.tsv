@@ -58401,3 +58401,6 @@
 1795995669	laid	-	0	0	-	908	herb	42	a marjoram plant	5749	mid_ruin.are	scatter
 1795995669	laid	-	0	0	-	909	component	79	a glass container of cobwebs	6518	dwarves.are	scatter
 1795995670	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1795995681	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1795995702	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // steel fist         3     stunning blow      3     fast healing       4     	-	+
+1795995720	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain	parry	The Silent Master trains you in the art of parry.	-	-
