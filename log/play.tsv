@@ -57869,3 +57869,7 @@
 1795922219	cmd	Ravagger	10	2401	dresden.are	standing	100	0	-	down		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
 1795922227	laid	-	0	0	-	1063	component	79	a glass container of cobwebs	5632	tarin.are	scatter
 1795922236	cmd	Ravagger	10	2401	dresden.are	standing	100	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 19 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1795922243	spotted	Ravagger	10	4803	dresden.are	1049	herb	46	a juniper berry	544	1	scatter	arrive
+1795922250	passed	Ravagger	10	4804	dresden.are	1049	herb	46	a juniper berry	551	7	1	scatter	4803	left
+1795922262	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain	parry	The Silent Master tells you 'You are not yet ready for that skill.'	-	-
+1795922271	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	help	parry	Passive.  A chance to turn a blow aside with your weapon.  Without a // weapon, hand to hand parries too, but only reduces the blow.  Knowing // both your weapon and your attacker's improves the chance.	-	+
