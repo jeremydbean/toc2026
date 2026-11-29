@@ -57797,3 +57797,16 @@
 1795921511	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          10 | Class:      Monk | // | Played:    5 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
 1795921516	state	Ravagger	10	4806	dresden.are	lvl=10 hp=142/142 mana=344/344 mv=154/154 align=94 exp=22375 coin=9445613 bank=0 qp=0 prac=11 train=0 stash=0/50 remorts=0
 1795921516	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          10 | Class:      Monk | // | Played:    5 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1795921520	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	inventory		You are carrying: // ( 6) a pipeweed bread //      (Glowing) a slice of pumpkin pie	-	+
+1795921531	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	drop	axe	You drop a dwarven battle axe.	-	-
+1795921535	coin	Ravagger	10	4806	dresden.are	+10	loot	sacrifice	-	9445623
+1795921535	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	sacrifice	axe	The Gods give you 10 copper coins for your sacrifice.	-	-
+1795921540	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	drop	sti	You drop a dwarven pogo stick.	-	-
+1795921547	coin	Ravagger	10	4806	dresden.are	+10	loot	sacrifice	-	9445633
+1795921547	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	sacrifice	st	The Gods give you 10 copper coins for your sacrifice.	-	-
+1795921555	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	examine	map	A sheet of parchment covered edge to edge in fine ink: roads, rivers, // doors and every turning between them, with a name across the top.  READ // it to fix every path in your memory; the old parchment will not survive	-	+
+1795921561	refused	Ravagger	10	4806	dresden.are	standing	100	0	-	(unknown)		Huh? Did you mean REST, READ or EAT?	refusal:unknown-command	-
+1795921565	achieved	Ravagger	10	4806	dresden.are	maps-1	10	135	read
+1795921565	achieved	Ravagger	10	4806	dresden.are	map-from-foe	15	150	read
+1795921565	item	Ravagger	10	4806	dresden.are	96	a map of Sewer	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
+1795921565	cmd	Ravagger	10	4806	dresden.are	standing	100	13	-	read	map	                    ACHIEVEMENT EARNED // A Map of One's Own  +10 points // Learn the whole map of an area.	-	+
