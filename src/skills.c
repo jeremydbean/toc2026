@@ -23,6 +23,27 @@ DECLARE_DO_FUN(do_say		);
 
 
 /* used to get new skills */
+/* GAIN refused for want of training sessions: say so, with the numbers,
+   and how to get more. It used to say "You are not yet ready for that
+   skill", which reads as a level gate -- a level 10 monk with no trains
+   left took it to mean parry and second attack were closed to them and
+   filed a BUG (2026-11-29). */
+static void gain_short_of_trains( CHAR_DATA *ch, CHAR_DATA *trainer, int cost )
+{
+    char buf[MAX_STRING_LENGTH];
+
+    snprintf( buf, sizeof(buf), "$N tells you 'That costs %d training session%s, "
+              "and you have %d.'", cost, cost == 1 ? "" : "s", ch->train );
+    act( buf, ch, NULL, trainer, TO_CHAR );
+    if ( ch->practice >= 10 )
+        snprintf( buf, sizeof(buf), "You have %d practices: GAIN CONVERT here turns 10 of "
+                  "them into one training session.\n\r", ch->practice );
+    else
+        snprintf( buf, sizeof(buf), "Training sessions come with each level; GAIN CONVERT "
+                  "turns 10 practices into one (you have %d).\n\r", ch->practice );
+    send_to_char( buf, ch );
+}
+
 void do_gain(CHAR_DATA *ch, char *argument)
 {
     char buf[MAX_STRING_LENGTH];
@@ -167,6 +188,10 @@ void do_gain(CHAR_DATA *ch, char *argument)
         }
         if (col % 3 != 0)
             send_to_char("\n\r",ch);
+        snprintf( buf, sizeof(buf), "\n\rYou have %d training session%s and %d practices "
+                  "(GAIN CONVERT: 10 practices for one session).\n\r",
+                  ch->train, ch->train == 1 ? "" : "s", ch->practice );
+        send_to_char( buf, ch );
 	return;
     }
 
@@ -174,8 +199,9 @@ void do_gain(CHAR_DATA *ch, char *argument)
     {
 	if (ch->practice < 10)
 	{
-	    act("$N tells you 'You are not yet ready.'",
-		ch,NULL,trainer,TO_CHAR);
+	    snprintf( buf, sizeof(buf), "$N tells you 'That takes 10 practices, and you "
+	              "have %d.'", ch->practice );
+	    act( buf, ch, NULL, trainer, TO_CHAR );
 	    return;
 	}
 
@@ -237,8 +263,7 @@ void do_gain(CHAR_DATA *ch, char *argument)
 
 	if (ch->train < group_table[gn].rating[ch->class])
 	{
-	    act("$N tells you 'You are not yet ready for that group.'",
-		ch,NULL,trainer,TO_CHAR);
+	    gain_short_of_trains( ch, trainer, group_table[gn].rating[ch->class] );
 	    return;
 	}
 
@@ -283,8 +308,7 @@ void do_gain(CHAR_DATA *ch, char *argument)
  
         if (ch->train < skill_table[sn].rating[ch->class])
         {
-            act("$N tells you 'You are not yet ready for that skill.'",
-                ch,NULL,trainer,TO_CHAR);
+            gain_short_of_trains( ch, trainer, skill_table[sn].rating[ch->class] );
             return;
         }
  
