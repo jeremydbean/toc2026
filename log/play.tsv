@@ -57517,3 +57517,29 @@
 1795920423	cmd	Ravagger	10	44	connect.are	standing	82	0	-	north		Before the Dwarven Daycare //   Before you is a small building. Toys in various stages of disrepair litter // the rocky yard. From inside the building, you can hear the sounds of chaos	-	+
 1795920425	area	Ravagger	10	6500	dwarves.are	connect.are	dwarves.are	2	north
 1795920425	cmd	Ravagger	10	6500	dwarves.are	standing	82	0	-	north		Path to Dwarven Village //   All around you are the mountains of the southern range, home of dwarves and  // giants.  You can climb back down the mountains to the west and leave these 	-	+
+1795920427	area	Ravagger	10	44	connect.are	dwarves.are	connect.are	2	south
+1795920427	cmd	Ravagger	10	44	connect.are	standing	82	0	-	south		Before the Dwarven Daycare //   Before you is a small building. Toys in various stages of disrepair litter // the rocky yard. From inside the building, you can hear the sounds of chaos	-	+
+1795920428	area	Ravagger	10	6601	daycare.are	connect.are	daycare.are	1	south
+1795920428	cmd	Ravagger	10	6601	daycare.are	standing	82	0	-	south		The Dwarven Drop Off //   This is where the dwarven mommies and daddies come to drop off their // annoying little brats.  You have the urge to leave.  There is a sign here.	-	+
+1795920429	cmd	Ravagger	10	6602	daycare.are	standing	82	0	-	south		Day Care Center //   You are in the north-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a kitchen to the east.	-	+
+1795920432	cmd	Ravagger	10	6626	daycare.are	standing	82	0	-	east		[explored] You have walked into every corner of Dwarven Day Care. // Messy Kitchen //   You stand in the kitchen and eating area of the day care center.  Pots and	-	+
+1795920436	cmd	Ravagger	10	6602	daycare.are	standing	82	0	-	west		Day Care Center //   You are in the north-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a kitchen to the east.	-	+
+1795920438	cmd	Ravagger	10	6604	daycare.are	standing	82	0	-	south		Day Care Center //   You are in the south-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a playground to the east.	-	+
+1795920440	cmd	Ravagger	10	6604	daycare.are	standing	82	0	-	south		Alas, you cannot go that way.	-	-
+1795920441	cmd	Ravagger	10	6605	daycare.are	standing	82	0	-	west		Day Care Center //   You are in the south-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a staircase to the west.	-	+
+1795920442	cmd	Ravagger	10	6603	daycare.are	standing	82	0	-	north		Day Care Center //   You are in the north-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a bathroom to the west.	-	+
+1795920443	cmd	Ravagger	10	6603	daycare.are	standing	82	0	-	north		Alas, you cannot go that way.	-	-
+1795920444	cmd	Ravagger	10	6606	daycare.are	standing	82	0	-	west		The Messy Bathroom //   You hold your nose as you realize you have made the worst mistake of your // life.  The air is rancid and the walls are stained.	-	+
+1795920447	cmd	Ravagger	10	6603	daycare.are	standing	82	0	-	east		Day Care Center //   You are in the north-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a bathroom to the west.	-	+
+1795920448	cmd	Ravagger	10	6605	daycare.are	standing	82	0	-	south		Day Care Center //   You are in the south-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a staircase to the west.	-	+
+1795920450	cmd	Ravagger	10	6607	daycare.are	standing	82	0	-	west		The Staircase //   You stand on top of a staircase leading down, and wonder what mystery could // lie down under.  Beware!	-	+
+1795920451	cmd	Ravagger	10	6605	daycare.are	standing	82	0	-	east		Day Care Center //   You are in the south-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a staircase to the west.	-	+
+1795920453	cmd	Ravagger	10	6604	daycare.are	standing	82	0	-	east		Day Care Center //   You are in the south-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a playground to the east.	-	+
+1795920454	cmd	Ravagger	10	6610	daycare.are	standing	82	0	-	east		The Playground //   You are in the south-west corner of the playground. // [Exits: north east west]	-	+
+1795920457	cmd	Ravagger	10	6611	daycare.are	standing	82	0	-	east		The Playground //   You are in the south-east corner of the playground. // [Exits: north west]	-	-
+1795920460	cmd	Ravagger	10	6609	daycare.are	standing	82	0	-	north		The Playground //   You are in the north-east corner of the playground. // [Exits: south west]	-	+
+1795920465	cmd	Ravagger	10	6608	daycare.are	standing	82	0	-	west		The Playground //   You are in the north-west corner of the playground. // [Exits: east south]	-	+
+1795920478	cmd	Ravagger	10	6608	daycare.are	standing	82	0	-	north		Alas, you cannot go that way.	-	-
+1795920481	cmd	Ravagger	10	6608	daycare.are	standing	82	0	-	west		Alas, you cannot go that way.	-	-
+1795920481	laid	-	0	0	-	999	component	82	a vial of purple worm stinger poison	5929	mid_ruin.are	scatter
+1795920484	cmd	Ravagger	10	6608	daycare.are	standing	92	0	-	west		Alas, you cannot go that way.	-	-
