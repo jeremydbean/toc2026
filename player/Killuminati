@@ -2,7 +2,7 @@
 Name Killuminati~
 Id   30948
 Serial 15065367
-LogO 1795533720
+LogO 1795972441
 Vers 4
 Desc You see something very special about him.
 ~
@@ -21,21 +21,22 @@ Fixes 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 202
 Cast Valh
 Levl 70
 Tru  70
-Plyd 6709659
+Plyd 6709677
 ListRemorts ~
 NumRemorts 0
 Note 1794571056
 StashMax 500
+ReportsSeen 1 0 0
 Scro 0
 Room 30607
-HMV  99284 100150 100100 100100 100000 100000
+HMV  99295 100150 100100 100100 100000 100000
 NewGold 468
 NewPlat 1000
 NewCopp 913
 NewSilv 877
-BankCP 17660497889089
-IntTime 1795459858
-IntTotal 2601875287237
+BankCP 17881254112699
+IntTime 1795891858
+IntTotal 2822631510847
 Dcount 0
 SavedOnce 1
 PkRec 0
@@ -114,7 +115,7 @@ Achv landmarks-10 1793019785
 Achv stash-ceiling 1793019785
 AchSet psi-disciplines 3 ~
 AchSet map-areas 1807702998 ~
-LastOut  1795533720
+LastOut  1795972441
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1795527580
@@ -132,9 +133,10 @@ QuestStrk 3
 CasinoWon  102
 CasinoLost 204
 Exp  1927300
-Act  274636
+Act  291020
 AfBy 2097792
 Comm 155680
+Invi 72
 Mounted 0
 On_Quest 0
 Quest_Pause 0
@@ -158,6 +160,8 @@ Color 13 3
 Color 14 11
 Color 15 6
 Color 16 6
+Color 17 10
+Color 18 12
 Pos  8
 Prac 265
 Trai 75
@@ -634,10 +638,10 @@ Lev  59
 Cost 208860000
 Cond 100
 Repd 0
-Affect -1 59 -1 -4 20 0 0
-Affect -1 59 -1 14 14 0 0
-Affect -1 59 -1 4 21 0 0
 Affect -1 59 -1 -13 12 0 0
+Affect -1 59 -1 4 21 0 0
+Affect -1 59 -1 14 14 0 0
+Affect -1 59 -1 -4 20 0 0
 End
 
 #O
@@ -1116,8 +1120,8 @@ Lev  30
 Cost 40000000
 Cond 94
 Repd 1
-Affect -1 30 -1 -3 3 0 0
 Affect -1 30 -1 1 20 0 0
+Affect -1 30 -1 -3 3 0 0
 End
 
 #O
