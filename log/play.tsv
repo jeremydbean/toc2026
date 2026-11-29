@@ -57094,3 +57094,14 @@
 1795918754	cmd	Ravagger	9	9406	mobfact.are	standing	56	0	-	equipment		You are using: // <used as light>     a hooded brass lantern // <worn around neck>  a sub issue cloak	-	+
 1795918760	cmd	Ravagger	9	9406	mobfact.are	standing	68	0	-	look		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
 1795918763	cmd	Ravagger	9	9411	mobfact.are	standing	68	0	-	east		Mob Factory Inspection Room //   You have entered the mob factory inspections room. This is where the // mobs manufactured on the assembly lines are inspected for defects. A	-	+
+1795918766	cmd	Ravagger	9	9411	mobfact.are	standing	68	0	-	consider	dr	The revolving drunk is well below your level. // The revolving drunk has a fraction of your hit points. // Blow for blow, you would need a single round to bring The revolving drunk down; he would need over a hundred rounds for you.	-	+
+1795918773	cmd	Ravagger	9	9411	mobfact.are	standing	68	0	-	kill	dro	They aren't here.	-	-
+1795918777	cmd	Ravagger	9	9411	mobfact.are	standing	68	0	-	scan		The Cityguard head                 -to the North. // The factory worker                 -to the North. // The factory worker                 -to the East.	-	-
+1795918783	cmd	Ravagger	9	9416	mobfact.are	standing	68	0	-	east		Primary Assembly Line //   This is the primary assembly line of the mob factory. Here, all the // mobs seen roaming around the city of Midgaard are manufactured from	-	+
+1795918787	cmd	Ravagger	9	9416	mobfact.are	standing	68	0	-	kill	wo	Your punch hits The factory worker. // Your punch injures The factory worker.	-	-
+1795918789	cmd	Ravagger	9	9416	mobfact.are	fighting	68	0	fight	kick		Your kick grazes The factory worker.	-	-
+1795918790	got	Ravagger	9	9416	mobfact.are	29829	a slice of pumpkin pie	pill	0	200	autoloot	corpse of The factory worker
+1795918790	coin	Ravagger	9	9416	mobfact.are	+6	loot	(violence)	corpse of The factory worker	9439768
+1795918798	laid	-	0	0	-	873	herb	37	a sprig of catnip	7538	astral.are	scatter
+1795918798	laid	-	0	0	-	874	herb	48	an alfalfa sprout	7556	astral.are	scatter
+1795918802	cmd	Ravagger	9	9416	mobfact.are	standing	79	0	-	eat	pie	You eat a slice of pumpkin pie. // You are already blessed. // You feel better!	-	-
