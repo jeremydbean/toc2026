@@ -114,6 +114,11 @@ static void bug_reply_post( const char *id, const char *player, const char *text
     pnote->to_list    = str_dup( player );
     pnote->subject    = str_dup( subject );
     pnote->text       = str_dup( text );
+    /* A tilde ends a notes.txt field (save_notes): REPORTS REPLY, a queued
+       reply and bug_replies.dat all come through here. */
+    smash_tilde( pnote->to_list );
+    smash_tilde( pnote->subject );
+    smash_tilde( pnote->text );
     pnote->old_text   = NULL;
     pnote->date_stamp = current_time;
 

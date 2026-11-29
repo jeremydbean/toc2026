@@ -2102,82 +2102,277 @@ void load_specials( FILE *fp )
  
  
 /*
- * Snarf notes file.
+ * The note board (notes.txt), read a line at a time.
+ *
+ * It used to be read keyword by keyword with fread_string, which ends a
+ * field at the first tilde, and the first keyword out of place stopped
+ * the boot: a mortal's "note + a~b" was enough (review, 2026-11-29). The
+ * writers now never put a tilde in a field (save_notes), and this reader
+ * no longer trusts that the file is whole. Each note is
+ *
+ *     Sender  <name>~
+ *     Date    <date>~
+ *     Stamp   <seconds>
+ *     To      <names>~
+ *     Subject <subject>~
+ *     Text
+ *     <lines>
+ *     ~
+ *
+ * A field is the rest of its line up to its last tilde, and a tilde
+ * inside it is read as '-'. The text runs to a line that is only "~". A
+ * line between notes that is not a Sender line is the tail of a text an
+ * early "~" cut short, and is put back on the note before it. A note
+ * missing a field keeps an empty one. Nothing is dropped, and the boot
+ * goes on: when anything had to be mended, the file as it was is kept as
+ * notes.txt.malformed-<seconds> and a clean board is written over it.
  */
+static char *notes_line_value( const char *line, size_t keyword, bool *mended )
+{
+    char value[MAX_STRING_LENGTH];
+    const char *start = line + keyword;
+    const char *last;
+    size_t n, i;
+
+    while ( *start == ' ' || *start == '\t' )
+        start++;
+    last = strrchr( start, '~' );
+    if ( last == NULL )
+    {
+        *mended = true;                 /* no end mark: the line is the value */
+        last = start + strlen( start );
+    }
+    n = (size_t) ( last - start );
+    if ( n >= sizeof(value) )
+        n = sizeof(value) - 1;
+    memcpy( value, start, n );
+    value[n] = '\0';
+    for ( i = 0; i < n; i++ )
+        if ( value[i] == '~' )
+        {
+            value[i] = '-';
+            *mended = true;
+        }
+    while ( n > 0 && ( value[n - 1] == '\r' || value[n - 1] == '\n' ) )
+        value[--n] = '\0';
+    return str_dup( value );
+}
+
+/* Whether the line is this field: the word (any case), then a space, a
+   tab, a tilde or the end -- so a text line "Tomorrow ..." is no To line.
+   *length is where the value starts looking. */
+static bool notes_keyword( const char *line, const char *word, size_t *length )
+{
+    size_t lead = strspn( line, " \t" );
+    size_t n = strlen( word );
+    char after;
+
+    if ( strncasecmp( line + lead, word, n ) )
+        return false;
+    after = line[lead + n];
+    if ( after != '\0' && after != ' ' && after != '\t' && after != '~' && after != '\r' )
+        return false;
+    *length = lead + n;
+    return true;
+}
+
+/* Text grows as lines are added: buf is owned here, len is its length. */
+static void notes_text_add( char **buf, size_t *len, size_t *cap, const char *line,
+                            bool *mended )
+{
+    size_t n = strlen( line );
+    size_t i;
+
+    if ( *len + n + 2 > *cap )
+    {
+        size_t want = ( *len + n + 2 ) * 2;
+        char *grown = realloc( *buf, want );
+
+        if ( grown == NULL )
+            return;
+        *buf = grown;
+        *cap = want;
+    }
+    if ( *len > 0 )
+        (*buf)[(*len)++] = '\n';
+    for ( i = 0; i < n; i++ )
+    {
+        char c = line[i];
+
+        if ( c == '~' )
+        {
+            c = '-';
+            *mended = true;
+        }
+        (*buf)[(*len)++] = c;
+    }
+    (*buf)[*len] = '\0';
+}
+
+static void notes_finish_text( NOTE_DATA *pnote, char *text )
+{
+    char *cut;
+
+    if ( pnote == NULL )
+        return;
+    free_string( pnote->text );
+    /* str_dup's strings live within MAX_STRING_LENGTH; a longer text (a
+       board edited by hand) keeps its first part. */
+    if ( text != NULL && strlen( text ) >= MAX_STRING_LENGTH - 1 )
+    {
+        text[MAX_STRING_LENGTH - 2] = '\0';
+        if ( ( cut = strrchr( text, '\n' ) ) != NULL )
+            *cut = '\0';
+    }
+    pnote->text = str_dup( text != NULL ? text : "" );
+}
+
+static NOTE_DATA *notes_new( void )
+{
+    NOTE_DATA *pnote = alloc_mem( sizeof(*pnote) );
+
+    memset( pnote, 0, sizeof(*pnote) );
+    pnote->sender  = str_dup( "" );
+    pnote->date    = str_dup( "" );
+    pnote->to_list = str_dup( "" );
+    pnote->subject = str_dup( "" );
+    pnote->text    = str_dup( "" );
+    return pnote;
+}
+
 void load_notes( void )
 {
     FILE *fp;
-    NOTE_DATA *pnotelast;
-    long expire_time;
- 
+    char line[MAX_STRING_LENGTH * 2];
+    NOTE_DATA *pnote = NULL, *last = NULL;
+    char *text = NULL;
+    size_t text_len = 0, text_cap = 0;
+    bool in_text = false, mended = false;
+    int notes = 0;
+    char buf[MAX_STRING_LENGTH];
+
     if ( ( fp = fopen( NOTE_FILE, "r" ) ) == NULL )
         return;
- 
-    pnotelast = NULL;
-    for ( ; ; )
-    {
-        NOTE_DATA *pnote;
-        char letter;
- 
-        do
-        {
-            letter = (char)(getc( fp ));
-            if ( feof(fp) )
-            {
-                fclose( fp );
-                return;
-	    }
-        }
-        while ( isspace(letter) );
-        ungetc( letter, fp );
- 
-        pnote           = alloc_mem( sizeof(*pnote) );
- 
-        if ( str_cmp( fread_word( fp ), "sender" ) )
-            break;
-        pnote->sender   = fread_string( fp );
- 
-        if ( str_cmp( fread_word( fp ), "date" ) )
-            break;
-        pnote->date     = fread_string( fp );
- 
-        if ( str_cmp( fread_word( fp ), "stamp" ) )
-            break;
-        pnote->date_stamp = (time_t) fread_long(fp);   /* written as a long */
- 
-        if ( str_cmp( fread_word( fp ), "to" ) )
-	    break;
-	pnote->to_list  = fread_string( fp );
 
-	if ( str_cmp( fread_word( fp ), "subject" ) )
-            break;
-        pnote->subject  = fread_string( fp );
- 
-        if ( str_cmp( fread_word( fp ), "text" ) )
-            break;
-        pnote->text     = fread_string( fp );
- 
-        /* Notes used to expire here -- two days for a note to all, two
-           weeks for a personal one -- so the seventy notes in this file,
-           the newest from 2000, were read and discarded at every boot.
-           Nothing could display them anyway while do_note was a stub.
-           Now that it is not, they are kept: the file is small and the
-           history is worth more than the disk. */
-        (void) expire_time;
- 
-        if ( note_list == NULL )
-            note_list           = pnote;
-        else
-            pnotelast->next     = pnote;
- 
-        pnotelast       = pnote;
+    while ( fgets( line, sizeof(line), fp ) != NULL )
+    {
+        size_t n = strcspn( line, "\n" );
+        size_t kw;
+
+        if ( line[n] != '\n' && !feof( fp ) )
+        {
+            int c;
+
+            mended = true;              /* a line too long: the rest is dropped */
+            while ( ( c = getc( fp ) ) != EOF && c != '\n' )
+                ;
+        }
+        line[n] = '\0';
+
+        if ( in_text )
+        {
+            if ( !strcmp( line, "~" ) || !strcmp( line, "\r~" ) )
+            {
+                notes_finish_text( pnote, text );
+                in_text = false;
+                text_len = 0;
+                if ( text != NULL )
+                    text[0] = '\0';
+                continue;
+            }
+            notes_text_add( &text, &text_len, &text_cap, line, &mended );
+            continue;
+        }
+
+        if ( notes_keyword( line, "Sender", &kw ) )
+        {
+            pnote = notes_new( );
+            free_string( pnote->sender );
+            pnote->sender = notes_line_value( line, kw, &mended );
+            if ( note_list == NULL )
+                note_list = pnote;
+            else
+                last->next = pnote;
+            last = pnote;
+            notes++;
+            continue;
+        }
+        if ( pnote == NULL )
+        {
+            if ( line[strspn( line, " \t\r" )] != '\0' )
+                mended = true;          /* before any note: nothing to keep it with */
+            continue;
+        }
+        if ( notes_keyword( line, "Date", &kw ) )
+        {
+            free_string( pnote->date );
+            pnote->date = notes_line_value( line, kw, &mended );
+        }
+        else if ( notes_keyword( line, "Stamp", &kw ) )
+        {
+            long stamp = 0;
+
+            if ( !parse_long( line + kw + strspn( line + kw, " \t" ), 0, LONG_MAX, &stamp ) )
+                mended = true;
+            pnote->date_stamp = (time_t) stamp;
+        }
+        else if ( notes_keyword( line, "To", &kw ) )
+        {
+            free_string( pnote->to_list );
+            pnote->to_list = notes_line_value( line, kw, &mended );
+        }
+        else if ( notes_keyword( line, "Subject", &kw ) )
+        {
+            free_string( pnote->subject );
+            pnote->subject = notes_line_value( line, kw, &mended );
+        }
+        else if ( notes_keyword( line, "Text", &kw ) && line[kw + strspn( line + kw, " \t\r" )] == '\0' )
+        {
+            in_text = true;
+            text_len = 0;
+            if ( text != NULL )
+                text[0] = '\0';
+        }
+        else if ( line[strspn( line, " \t\r" )] != '\0' )
+        {
+            /* Between notes, and no field: the tail of a text that an
+               early "~" cut short. It goes back on the end of that text. */
+            text_len = 0;
+            if ( text != NULL )
+                text[0] = '\0';
+            if ( pnote->text != NULL && pnote->text[0] != '\0' )
+                notes_text_add( &text, &text_len, &text_cap, pnote->text, &mended );
+            notes_text_add( &text, &text_len, &text_cap, line, &mended );
+            notes_finish_text( pnote, text );
+            mended = true;
+        }
     }
- 
-    toc_strlcpy( strArea, NOTE_FILE, sizeof(strArea) );
-    fpArea = fp;
-    bug( "Load_notes: bad key word.", 0 );
-    exit( 1 );
-    return;
+    if ( in_text )
+    {
+        notes_finish_text( pnote, text );   /* the file ended inside a text */
+        mended = true;
+    }
+    fclose( fp );
+    free( text );
+
+    if ( mended )
+    {
+        char aside[MAX_INPUT_LENGTH];
+
+        snprintf( aside, sizeof(aside), "%s.malformed-%ld", NOTE_FILE, (long) current_time );
+        if ( rename( NOTE_FILE, aside ) == 0 )
+        {
+            save_notes( );
+            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
+                      "kept the file as it was in %s and wrote a clean board.",
+                      NOTE_FILE, notes, notes == 1 ? "" : "s", aside );
+        }
+        else
+            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
+                      "but could not set it aside (%s), so it is left as it was.",
+                      NOTE_FILE, notes, notes == 1 ? "" : "s", strerror( errno ) );
+        log_string( buf );
+    }
 }
 
 void load_ban( void )

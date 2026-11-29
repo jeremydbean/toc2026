@@ -2298,6 +2298,18 @@ bool is_note_to( CHAR_DATA *ch, NOTE_DATA *pnote )
  * Called after every change: the file is small and a note lost to a crash
  * is a note the sender believes was delivered.
  */
+/* One field of notes.txt. A tilde ends a field there (fread_string), so
+   one inside a sender, subject or text cut the field short and left the
+   rest to be read as the next keyword: a mortal's "note + a~b" stopped
+   the next boot (review, 2026-11-29). Written as '-', whatever path made
+   the note -- the input paths smash it too, so what is shown is what is
+   kept. */
+static void note_put_field( FILE *fp, const char *text )
+{
+    for ( ; text != NULL && *text != '\0'; text++ )
+        fputc( *text == '~' ? '-' : *text, fp );
+}
+
 void save_notes( void )
 {
     FILE *fp;
@@ -2313,12 +2325,12 @@ void save_notes( void )
 
     for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
     {
-        fprintf( fp, "Sender  %s~\n",  pnote->sender  ? pnote->sender  : "" );
-        fprintf( fp, "Date    %s~\n",  pnote->date    ? pnote->date    : "" );
-        fprintf( fp, "Stamp   %ld\n",  (long) pnote->date_stamp );
-        fprintf( fp, "To      %s~\n",  pnote->to_list ? pnote->to_list : "" );
-        fprintf( fp, "Subject %s~\n",  pnote->subject ? pnote->subject : "" );
-        fprintf( fp, "Text\n%s\n~\n\n", pnote->text   ? pnote->text    : "" );
+        fputs( "Sender  ", fp );  note_put_field( fp, pnote->sender );  fputs( "~\n", fp );
+        fputs( "Date    ", fp );  note_put_field( fp, pnote->date );    fputs( "~\n", fp );
+        fprintf( fp, "Stamp   %ld\n", (long) pnote->date_stamp );
+        fputs( "To      ", fp );  note_put_field( fp, pnote->to_list ); fputs( "~\n", fp );
+        fputs( "Subject ", fp );  note_put_field( fp, pnote->subject ); fputs( "~\n", fp );
+        fputs( "Text\n", fp );    note_put_field( fp, pnote->text );    fputs( "\n~\n\n", fp );
     }
 
     temp_file_commit( fp, NOTE_FILE ".tmp", NOTE_FILE );
@@ -2772,6 +2784,7 @@ void do_note( CHAR_DATA *ch, char *argument )
             return;
         }
 
+        smash_tilde( argument );    /* notes.txt's field end (save_notes) */
         note_start( ch );
         free_string( ch->pnote->to_list );
         ch->pnote->to_list = str_dup( argument );
@@ -2788,6 +2801,7 @@ void do_note( CHAR_DATA *ch, char *argument )
             return;
         }
 
+        smash_tilde( argument );
         note_start( ch );
         free_string( ch->pnote->subject );
         ch->pnote->subject = str_dup( argument );
@@ -2804,6 +2818,7 @@ void do_note( CHAR_DATA *ch, char *argument )
             return;
         }
 
+        smash_tilde( argument );
         note_start( ch );
 
         /* Bounded: a note is written to a shared file that every player
@@ -2916,6 +2931,11 @@ void do_note( CHAR_DATA *ch, char *argument )
 
         pnote = ch->pnote;
         ch->pnote = NULL;
+        /* Whatever path filled it -- a reply or forward copies another
+           note's subject and text -- no field keeps a tilde. */
+        smash_tilde( pnote->to_list );
+        smash_tilde( pnote->subject );
+        smash_tilde( pnote->text );
         /* Addressed to a name a rename gave up: it goes to the character
            that name became, never to whoever might hold the name next. */
         note_follow_renames( pnote );
