@@ -37,6 +37,8 @@ Exit status: 0 when the verdict is "ok", 1 otherwise.
 """
 from __future__ import annotations
 
+import gzip
+import hashlib
 import json
 import os
 import re
@@ -63,6 +65,11 @@ UNIT_DIR = Path(E("TOC_UNIT_DIR", "/etc/systemd/system"))
 
 SYNC_MAX_AGE = int(E("TOC_SYNC_MAX_AGE_MIN", "20")) * 60
 ARCHIVE_MAX_AGE = int(E("TOC_ARCHIVE_MAX_AGE_MIN", "300")) * 60
+# A remembered verdict is trusted this long, then the archive is read through
+# again even if nothing about it seems to have changed (review, 2026-11-29).
+ARCHIVE_REVERIFY = int(E("TOC_ARCHIVE_REVERIFY_MIN", "360")) * 60
+# How long after a public push the mirror may still hold the commit before.
+MIRROR_GRACE = int(E("TOC_MIRROR_GRACE_SEC", "180"))
 DISK_MIN_MB = int(E("TOC_DISK_MIN_FREE_MB", "4096"))
 INODE_MIN_PCT = int(E("TOC_DISK_MIN_INODE_PCT", "10"))
 
@@ -199,27 +206,64 @@ def check_mirror() -> dict:
         else:
             problems.append("mirror: " + ("never verified" if age is None
                                           else f"last updated {age // 60} min ago"))
+        return out
+    # A fresh "ok" is not enough: the mirror must hold the commit the public
+    # sync last verified on GitHub. A run interrupted between the public
+    # receipt and the mirror push left an older "ok" that still looked
+    # current (review, 2026-11-29). The whole commit id is compared. The
+    # mirror is pushed seconds after the public receipt is written, so a
+    # public commit newer than MIRROR_GRACE is not yet a problem.
+    public = receipt(SYNC_STATE / "last-success")
+    want = (public.get("remote_commit") or "").strip()
+    have = (got.get("commit") or "").strip()
+    if not want:
+        return out
+    out["public_commit"] = want[:12]
+    if have == want:
+        return out
+    public_age = age_of(public.get("time"))
+    if public_age is not None and public_age <= MIRROR_GRACE and \
+            (age_of(got.get("time")) or 0) >= public_age:
+        out["status"] = "catching up"
+        return out
+    out["ok"] = False
+    out["status"] = "behind"
+    problems.append("mirror: holds " + (have[:12] or "no commit") +
+                    f", not {want[:12]}, the commit the public sync verified")
     return out
 
 
 def verify_archive(path: Path) -> tuple[bool, str, int]:
     """(whole, why not, character files): a restore drill on one archive.
-    Every member is read through, as extracting it would -- a truncated or
-    damaged archive fails here as gzip -t would -- and each character file
-    (player/<Name>) is opened and must begin "#PLAYER". A well-formed
-    archive of an empty player/ is not a backup. Nothing it reads is kept
-    or printed (review, 2026-11-23: the newest archive was judged by its
-    age alone, so one damaged after it was made still counted)."""
+
+    First the whole compressed stream is read to its end, as `gzip -t` does,
+    so the gzip trailer's CRC and length are checked: reading the tar alone
+    stops at the tar's own end and never reaches them, and an archive with a
+    damaged checksum passed (review, 2026-11-29). Then every member is read
+    through, every regular file to its last byte, and each character file
+    (player/<Name>) must begin "#PLAYER". A well-formed archive of an empty
+    player/ is not a backup. Nothing it reads is kept or printed (review,
+    2026-11-23: the newest archive was judged by its age alone)."""
     chars = bad = 0
     try:
+        with gzip.open(path, "rb") as stream:
+            while stream.read(1 << 20):
+                pass
         with tarfile.open(path, "r:gz") as tar:
             for member in tar:
                 name = member.name[3:] if member.name.startswith("../") else member.name
                 parts = name.split("/")
-                if member.isfile() and len(parts) == 2 and parts[0] == "player":
+                if not member.isfile():
+                    continue
+                handle = tar.extractfile(member)
+                if handle is None:
+                    raise tarfile.ReadError("a file that cannot be read")
+                head = handle.read(7)
+                while handle.read(1 << 20):
+                    pass
+                if len(parts) == 2 and parts[0] == "player":
                     chars += 1
-                    handle = tar.extractfile(member)
-                    if handle is None or handle.read(7) != b"#PLAYER":
+                    if head != b"#PLAYER":
                         bad += 1
     except (tarfile.TarError, OSError, EOFError, zlib.error) as error:
         return False, f"unreadable ({type(error).__name__})", chars
@@ -233,16 +277,37 @@ def verify_archive(path: Path) -> tuple[bool, str, int]:
 ARCHIVE_VERIFIED = RECOVERY_STATE / "archive-verified"
 
 
+def archive_digest(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
 def verified(path: Path) -> tuple[bool, str, int]:
-    """verify_archive, remembered by name, size and mtime: an archive is
-    read through once, not every five minutes."""
+    """verify_archive, remembered: the full read is not repeated every five
+    minutes. The verdict is kept against the archive's name, size, mtime and
+    a SHA-256 of its bytes -- name, size and mtime alone kept an old "whole"
+    for an archive whose contents had changed under them (review,
+    2026-11-29) -- and is trusted for ARCHIVE_REVERIFY at most, then the
+    archive is read through again."""
     st = path.stat()
-    key = f"{path.name}:{st.st_size}:{int(st.st_mtime)}"
+    try:
+        digest = archive_digest(path)
+    except OSError:
+        return False, "unreadable (OSError)", 0
+    key = f"{path.name}:{st.st_size}:{st.st_mtime_ns}:{digest}"
     seen = receipt(ARCHIVE_VERIFIED)
-    if seen.get("key") == key and seen.get("whole") in ("yes", "no"):
+    try:
+        checked = int(seen.get("checked") or 0)
+    except ValueError:
+        checked = 0
+    if (seen.get("key") == key and seen.get("whole") in ("yes", "no")
+            and 0 <= now - checked < ARCHIVE_REVERIFY):
         return seen["whole"] == "yes", seen.get("why", ""), int(seen.get("characters") or 0)
     whole, why, chars = verify_archive(path)
-    write_atomic(ARCHIVE_VERIFIED, f"key={key}\nwhole={'yes' if whole else 'no'}\n"
+    write_atomic(ARCHIVE_VERIFIED, f"key={key}\nchecked={now}\nwhole={'yes' if whole else 'no'}\n"
                                    f"why={why}\ncharacters={chars}\n")
     return whole, why, chars
 

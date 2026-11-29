@@ -380,7 +380,7 @@ class OpsSummaryTests(unittest.TestCase):
         now = int(time.time())
         mirror = self.sync / "mirror"
         self.mirror(True)
-        mirror.write_text(f"time={now}\nresult=ok\nreason=mirror holds abc\ncommit={'c' * 40}\n")
+        mirror.write_text(f"time={now}\nresult=ok\nreason=mirror holds aaa\ncommit={'a' * 40}\n")
         done, out = self.run_summary()
         self.assertTrue(out["checks"]["mirror"]["ok"], out["problems"])
         self.assertIs(out["checks"]["mirror"]["configured"], True,
@@ -395,6 +395,88 @@ class OpsSummaryTests(unittest.TestCase):
         self.assertIn("mirror: last updated 60 min ago", out["problems"])
         only, error = ops_status.parse_only("mirror")
         self.assertIsNone(error, "mirror is a name ?only= accepts")
+
+    def test_the_mirror_must_hold_the_commit_the_public_sync_verified(self) -> None:
+        """Review, 2026-11-29: a fresh result=ok was enough, so a run cut off
+        between the public receipt and the mirror push left the mirror an
+        older commit and still read healthy. The whole commit is compared."""
+        now = int(time.time())
+        self.mirror(True)
+        mirror = self.sync / "mirror"
+        # Cut off: the public sync verified B ten minutes ago; the mirror
+        # last pushed A before that.
+        (self.sync / "last-success").write_text(
+            f"time={now - 600}\nkind=pushed\nremote_commit={'b' * 40}\n")
+        mirror.write_text(f"time={now - 700}\nresult=ok\nreason=mirror holds aaa\ncommit={'a' * 40}\n")
+        done, out = self.run_summary()
+        self.assertFalse(out["checks"]["mirror"]["ok"])
+        self.assertEqual(out["checks"]["mirror"]["status"], "behind")
+        self.assertIn(f"mirror: holds {'a' * 12}, not {'b' * 12}, the commit the public sync verified",
+                      out["problems"])
+        # A receipt naming no commit is behind too.
+        mirror.write_text(f"time={now - 700}\nresult=ok\nreason=x\n")
+        done, out = self.run_summary()
+        self.assertFalse(out["checks"]["mirror"]["ok"])
+        # The seconds between the public receipt and the mirror push are not a problem.
+        (self.sync / "last-success").write_text(
+            f"time={now - 20}\nkind=pushed\nremote_commit={'c' * 40}\n")
+        mirror.write_text(f"time={now - 40}\nresult=ok\nreason=x\ncommit={'b' * 40}\n")
+        done, out = self.run_summary()
+        self.assertTrue(out["checks"]["mirror"]["ok"], out["problems"])
+        self.assertEqual(out["checks"]["mirror"]["status"], "catching up")
+        # Recovered: the mirror pushed the verified commit.
+        mirror.write_text(f"time={now}\nresult=ok\nreason=mirror holds ccc\ncommit={'c' * 40}\n")
+        done, out = self.run_summary()
+        self.assertTrue(out["checks"]["mirror"]["ok"], out["problems"])
+        self.assertEqual(out["checks"]["mirror"]["status"], "ok")
+        self.assertFalse([p for p in out["problems"] if p.startswith("mirror")])
+
+    def test_a_damaged_gzip_checksum_is_not_a_whole_archive(self) -> None:
+        """Review, 2026-11-29: reading the tar stops at the tar's own end and
+        never reaches the gzip trailer, so a damaged checksum passed while
+        `gzip -t` failed. The whole stream is read now."""
+        import tarfile
+        path = self.archive("Nov.24.tar.gz")
+        data = bytearray(path.read_bytes())
+        data[-8] ^= 0xFF                                    # the CRC-32 in the trailer
+        path.write_bytes(bytes(data))
+        with tarfile.open(path, "r:gz") as tar:             # the tar alone still reads
+            self.assertTrue(tar.getmembers())
+        self.assertNotEqual(subprocess.run(["gzip", "-t", str(path)],
+                                           capture_output=True).returncode, 0)
+        done, out = self.run_summary()
+        self.assertFalse(out["checks"]["game_archives"]["verified"])
+        self.assertIn("game_archives: the newest (Nov.24.tar.gz) unreadable", "\n".join(out["problems"]))
+
+    def test_a_remembered_verdict_follows_the_bytes_and_expires(self) -> None:
+        """Review, 2026-11-29: the verdict was kept by name, size and mtime,
+        so an archive changed under the same three kept its old "whole".
+        The key holds a SHA-256 of the bytes, and any verdict is trusted for
+        TOC_ARCHIVE_REVERIFY_MIN at most."""
+        import hashlib
+        path = self.archive("Nov.24.tar.gz")
+        done, out = self.run_summary()
+        self.assertTrue(out["checks"]["game_archives"]["verified"], out["problems"])
+        before = path.stat()
+        data = bytearray(path.read_bytes())
+        data[len(data) // 2] ^= 0xFF                        # same name and size...
+        path.write_bytes(bytes(data))
+        os.utime(path, ns=(before.st_atime_ns, before.st_mtime_ns))   # ...and mtime
+        done, out = self.run_summary()
+        self.assertFalse(out["checks"]["game_archives"]["verified"], "read again, found damaged")
+        # A stale "whole" for these very bytes: trusted while young, read
+        # through again once older than the limit.
+        st = path.stat()
+        key = (f"{path.name}:{st.st_size}:{st.st_mtime_ns}:"
+               f"{hashlib.sha256(path.read_bytes()).hexdigest()}")
+        cache = self.state / "archive-verified"
+        now = int(time.time())
+        cache.write_text(f"key={key}\nchecked={now - 60}\nwhole=yes\nwhy=\ncharacters=1\n")
+        done, out = self.run_summary()
+        self.assertTrue(out["checks"]["game_archives"]["verified"], "a young verdict is trusted")
+        cache.write_text(f"key={key}\nchecked={now - 7 * 3600}\nwhole=yes\nwhy=\ncharacters=1\n")
+        done, out = self.run_summary()
+        self.assertFalse(out["checks"]["game_archives"]["verified"], "an old one is not")
 
     def test_the_mirror_is_judged_by_configuration_too(self) -> None:
         """A missing receipt read "off" and healthy whatever the host was
