@@ -58000,3 +58000,10 @@
 1795923322	cmd	Ravagger	10	4208	dresden.are	standing	0	0	-	down		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
 1795923327	cmd	Ravagger	10	4208	dresden.are	standing	0	0	-	sleep		You go to sleep.	-	-
 1795923331	laid	-	0	0	-	1106	herb	43	a sprig of hyssop	6327	arac.are	scatter
+1795923339	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	rest		You rest.	-	-
+1795923352	cmd	Ravagger	10	4208	dresden.are	resting	100	0	-	stand		You stand up.	-	-
+1795923353	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1795923355	area	Ravagger	10	3700	school.are	dresden.are	school.are	39	up
+1795923355	cmd	Ravagger	10	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795923359	cmd	Ravagger	10	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795923360	cmd	Ravagger	10	3773	school.are	standing	100	0	-	east		Newbie Train Still In The Station //   This is the Newbie Train.  The first stop will be the mob factory. // Please find a seat if you can.  If you must stand, please hold on to the	-	+
