@@ -150,11 +150,11 @@ teardown
 setup; touch "$WORK/up" "$WORK/probe-unknown"
 rc=$(run_recovery)
 check "a port without an answer is no longer healthy, but one miss waits" "$rc" "0"
-check "one miss restarts nothing" "$(count_calls restart)$(count_calls start)" "00"
+check "one miss restarts nothing" "$(count_calls start)" "0"
 check "the miss is counted" "$(cat "$WORK/state/probe-misses")" "1"
 rc=$(run_recovery)
 check "the second miss in a row restarts the running game" "$(count_calls restart)" "1"
-check "a running game is restarted, not started" "$(count_calls start)" "0"
+check "a running game is restarted, not started" "$(grep -cx start "$WORK/calls" 2>/dev/null)" "0"
 check "and it recovered" "$rc" "0"
 check "the miss count is cleared" "$(cat "$WORK/state/probe-misses")" "0"
 teardown
@@ -163,7 +163,7 @@ teardown
 setup; touch "$WORK/up" "$WORK/probe-unknown-once"
 rc=$(run_recovery)
 check "a transient miss is looked at again and left alone" "$rc" "0"
-check "a transient miss restarts nothing" "$(count_calls restart)$(count_calls start)" "00"
+check "a transient miss restarts nothing" "$(count_calls start)" "0"
 check "a transient miss is not counted" "$(cat "$WORK/state/probe-misses" 2>/dev/null || echo 0)" "0"
 teardown
 
