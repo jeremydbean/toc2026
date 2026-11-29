@@ -2,7 +2,7 @@
 Name Misery~
 Id   59089
 Serial 133148
-LogO 1795983916
+LogO 1795983970
 Vers 4
 Desc .                       //:::::::::::::::::::::::::::::::::::::::::::::\\
 
@@ -113,14 +113,14 @@ Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-
 Cast Fors
 Levl 54
 Tru  70
-Plyd 1679170
+Plyd 1679224
 ListRemorts ~
 NumRemorts 0
 Note 1792619733
 SkillDamage 1223 1 54
 Scro 22
 Room 30607
-HMV  1727 2368 985 985 368 368
+HMV  2368 2368 985 985 368 368
 NewGold 58
 NewPlat 7481
 NewCopp 66
@@ -191,11 +191,11 @@ AchCount repairs 18
 AchSet areas 197071549 1257795624 1368665472 1674073230 1924732122 ~
 AchSet rooms 1047 2401 2403-2404 2420-2423 2427 2494 2507 4201-4202 4207-4208 10176 17109 30607 ~
 AchSet psi-disciplines 3 ~
-LastOut  1795983916
+LastOut  1795983970
 Rested 0 0
 Daily 0 0 0 0 0
-SesLogin 1795606918
-SesDur   316
+SesLogin 1795983834
+SesDur   136
 SesExpG  0
 SesLvlG  0
 SesKill  0
@@ -253,7 +253,7 @@ Pnts 40
 TSex 2
 LLev 3
 HMVP 1783 760 418
-Cond 0 24 24
+Cond 0 100 100
 Alias / who~
 Alias f flee~
 Alias ] recall~
