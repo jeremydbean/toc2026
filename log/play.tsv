@@ -57051,3 +57051,8 @@
 1795918542	cmd	Ravagger	9	4209	dresden.are	standing	100	0	-	south		Private Prayer Room. //   There are a number of pews for kneeling and a rack of candles in this room. // You feel at ease here as if Devota herself were here to protect you.  You	-	+
 1795918544	cmd	Ravagger	9	4205	dresden.are	standing	100	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
 1795918545	cmd	Ravagger	9	4207	dresden.are	standing	100	0	-	north		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1795918547	area	Ravagger	9	3700	school.are	dresden.are	school.are	92	up
+1795918547	cmd	Ravagger	9	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795918548	cmd	Ravagger	9	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795918553	state	Ravagger	9	3772	school.are	lvl=9 hp=119/119 mana=287/287 mv=143/148 align=64 exp=20465 coin=9439724 bank=0 qp=0 prac=9 train=0 stash=0/50 remorts=0
+1795918553	cmd	Ravagger	9	3772	school.are	standing	100	0	-	score		| Name:     Ravagger | Level:           9 | Class:      Monk | // | Played:    4 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
