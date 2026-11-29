@@ -57105,3 +57105,19 @@
 1795918798	laid	-	0	0	-	873	herb	37	a sprig of catnip	7538	astral.are	scatter
 1795918798	laid	-	0	0	-	874	herb	48	an alfalfa sprout	7556	astral.are	scatter
 1795918802	cmd	Ravagger	9	9416	mobfact.are	standing	79	0	-	eat	pie	You eat a slice of pumpkin pie. // You are already blessed. // You feel better!	-	-
+1795918806	cmd	Ravagger	9	9416	mobfact.are	standing	87	0	-	rest		You rest.	-	-
+1795918811	state	Ravagger	9	9416	mobfact.are	lvl=9 hp=104/119 mana=287/287 mv=148/148 align=71 exp=21233 coin=9439768 bank=0 qp=0 prac=9 train=0 stash=0/50 remorts=0
+1795918811	cmd	Ravagger	9	9416	mobfact.are	resting	87	0	-	score		| Name:     Ravagger | Level:           9 | Class:      Monk | // | Played:    4 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1795918822	cmd	Ravagger	9	9416	mobfact.are	resting	87	0	-	look		Primary Assembly Line //   This is the primary assembly line of the mob factory. Here, all the // mobs seen roaming around the city of Midgaard are manufactured from	-	+
+1795918825	cmd	Ravagger	9	9416	mobfact.are	resting	87	0	-	scan		The factory worker                 -to the North. // The toxic slime                    -to the North. // The Cityguard head                 -to the East.	-	+
+1795918830	cmd	Ravagger	9	9421	mobfact.are	resting	87	0	-	east		You stand up. // Secondary Assembly Line //   This is the secondary asembly line of the mob factory. You are	-	+
+1795918836	cmd	Ravagger	9	9421	mobfact.are	standing	87	0	-	consider	he	The Cityguard head is about your level. // The Cityguard head has about half your hit points. // Blow for blow, you would need about 7 rounds to bring The Cityguard head down; it would need about 16 rounds for you.	-	+
+1795918840	cmd	Ravagger	9	9422	mobfact.are	standing	87	0	-	south		Secondary Assembly Line //   This is the secondary asembly line of the mob factory. You are // surprised to see cityguard heads come floating on the conveyor belt!	-	+
+1795918843	cmd	Ravagger	9	9423	mobfact.are	standing	87	0	-	south		Secondary Assembly Line //   This is the secondary asembly line of the mob factory. You are // surprised to see cityguard heads come floating on the conveyor belt!	-	+
+1795918846	cmd	Ravagger	9	9424	mobfact.are	standing	87	0	-	south		Secondary Assembly Line //   This is the secondary asembly line of the mob factory. You are // surprised to see cityguard heads come floating on the conveyor belt!	-	+
+1795918848	cmd	Ravagger	9	9424	mobfact.are	standing	87	0	-	south		Alas, you cannot go that way.	-	-
+1795918850	cmd	Ravagger	9	9419	mobfact.are	standing	87	0	-	west		Primary Assembly Line //   This is the primary assembly line of the mob factory. Here, all the // mobs seen roaming around the city of Midgaard are manufactured from	-	+
+1795918854	cmd	Ravagger	9	9419	mobfact.are	standing	87	0	-	consider	wo	The factory worker is well below your level. // The factory worker has about half your hit points. // Blow for blow, you would need about 3 rounds to bring The factory worker down; he would need over a hundred rounds for you.	-	+
+1795918857	cmd	Ravagger	9	9419	mobfact.are	standing	87	0	-	kill	wo	Your punch grazes The factory worker. // Your punch injures The factory worker.	-	-
+1795918864	cmd	Ravagger	9	9419	mobfact.are	standing	87	0	-	kick		You aren't fighting anyone.	-	-
+1795918865	cmd	Ravagger	9	9418	mobfact.are	standing	87	0	-	north		Primary Assembly Line //   This is the primary assembly line of the mob factory. Here, all the // mobs seen roaming around the city of Midgaard are manufactured from	-	+
