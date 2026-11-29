@@ -8513,3 +8513,4 @@ When the owner asks about bug reports, typos or ideas:
 - **`toc-game-recovery`:** healthy means `toc-game-probe` got an MSSP answer, not just an open port.
   - A running game that misses is probed again after `TOC_PROBE_RETRY_SEC` (5), then counted in `probe-misses`.
   - It is restarted only after `TOC_PROBE_MISSES` (2) runs in a row, with `systemctl restart`, since `start` does nothing to an active unit.
+- **Deploy logs:** `toc-deploy` and `toc-restore` write their build and world-check logs to fresh `mktemp` files, kept only when a step fails. A fixed `/tmp/toc-deploy-*.log` left by a test run as `ubuntu` on the live host blocked the root deploy on 2026-11-29: `fs.protected_regular=2` stops root writing another user's file in a sticky directory. **When running tests on the live host, use a scratch directory and set `TMPDIR` inside it.**

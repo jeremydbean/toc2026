@@ -354,23 +354,32 @@ else
     echo "   $before -> $after"
 fi
 
+# The build and world-check logs are made fresh for this run (mktemp): a
+# fixed name in /tmp left by another user -- a test run as ubuntu, on
+# 2026-11-29 -- cannot be written by root where fs.protected_regular=2,
+# and the deploy failed before it began. Kept only when a step fails.
+BUILD_LOG=$(mktemp "${TMPDIR:-/tmp}/toc-deploy-build.XXXXXX") || BUILD_LOG=/dev/null
+CHECK_LOG=$(mktemp "${TMPDIR:-/tmp}/toc-deploy-check.XXXXXX") || CHECK_LOG=/dev/null
+
 say "building"
 make -C "$BUILD" clean >/dev/null 2>&1 || true
-if ! make -C "$BUILD" >/tmp/toc-deploy-build.log 2>&1; then
-    echo "   BUILD FAILED -- nothing has been touched. See /tmp/toc-deploy-build.log" >&2
-    tail -15 /tmp/toc-deploy-build.log >&2
+if ! make -C "$BUILD" >"$BUILD_LOG" 2>&1; then
+    echo "   BUILD FAILED -- nothing has been touched. See $BUILD_LOG" >&2
+    tail -15 "$BUILD_LOG" >&2
     exit 1
 fi
+[ "$BUILD_LOG" = /dev/null ] || rm -f "$BUILD_LOG"
 
 say "checking the world"
 # Not piped into tail: /bin/sh has no pipefail, so the pipe's status was
 # tail's and a world that would not load was installed anyway.
-if ! ( cd "$BUILD/area" && ../merc --check-area ) >/tmp/toc-deploy-check.log 2>&1; then
-    echo "   WORLD CHECK FAILED -- nothing has been touched. See /tmp/toc-deploy-check.log" >&2
-    tail -15 /tmp/toc-deploy-check.log >&2
+if ! ( cd "$BUILD/area" && ../merc --check-area ) >"$CHECK_LOG" 2>&1; then
+    echo "   WORLD CHECK FAILED -- nothing has been touched. See $CHECK_LOG" >&2
+    tail -15 "$CHECK_LOG" >&2
     exit 1
 fi
-tail -1 /tmp/toc-deploy-check.log
+tail -1 "$CHECK_LOG"
+[ "$CHECK_LOG" = /dev/null ] || rm -f "$CHECK_LOG"
 
 if [ "$DRY" = 1 ]; then
     say "dry run: built and validated, nothing installed"

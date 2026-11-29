@@ -178,24 +178,30 @@ newest=$(git -C "$BUILD" log -1 --format=%cI -- player gods 2>/dev/null || echo 
 echo "   state last committed: $newest"
 
 # ---------------------------------------------------------------- build
+# Fresh logs for this run (mktemp), kept only on failure: a fixed /tmp name
+# another user left cannot be written by root under fs.protected_regular=2.
+BUILD_LOG=$(mktemp "${TMPDIR:-/tmp}/toc-restore-build.XXXXXX") || BUILD_LOG=/dev/null
+CHECK_LOG=$(mktemp "${TMPDIR:-/tmp}/toc-restore-check.XXXXXX") || CHECK_LOG=/dev/null
 say "building"
 make -C "$BUILD" clean >/dev/null 2>&1 || true
-if ! make -C "$BUILD" >/tmp/toc-restore-build.log 2>&1; then
-    echo "   build failed; see /tmp/toc-restore-build.log" >&2
-    tail -15 /tmp/toc-restore-build.log >&2
+if ! make -C "$BUILD" >"$BUILD_LOG" 2>&1; then
+    echo "   build failed; see $BUILD_LOG" >&2
+    tail -15 "$BUILD_LOG" >&2
     exit 1
 fi
+[ "$BUILD_LOG" = /dev/null ] || rm -f "$BUILD_LOG"
 echo "   built $(ls -la "$BUILD/merc" | awk '{print $5}') bytes"
 
 # ------------------------------------------------------------ world check
 say "checking the world loads"
 # Not piped into tail: /bin/sh has no pipefail, so the pipe's status was
 # tail's and a world that would not load passed (audit, 2026-10-21).
-if ( cd "$BUILD/area" && ../merc --check-area ) >/tmp/toc-restore-check.log 2>&1; then
-    tail -1 /tmp/toc-restore-check.log
+if ( cd "$BUILD/area" && ../merc --check-area ) >"$CHECK_LOG" 2>&1; then
+    tail -1 "$CHECK_LOG"
+    [ "$CHECK_LOG" = /dev/null ] || rm -f "$CHECK_LOG"
 else
-    echo "   the world did not validate; see /tmp/toc-restore-check.log" >&2
-    tail -15 /tmp/toc-restore-check.log >&2
+    echo "   the world did not validate; see $CHECK_LOG" >&2
+    tail -15 "$CHECK_LOG" >&2
     exit 1
 fi
 
