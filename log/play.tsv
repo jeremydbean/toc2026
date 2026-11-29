@@ -57063,3 +57063,10 @@
 1795918615	area	Ravagger	9	9400	mobfact.are	school.are	mobfact.are	68	east
 1795918615	achieved	Ravagger	9	9400	mobfact.are	visit-mob-factory	10	110	east
 1795918615	cmd	Ravagger	9	9400	mobfact.are	standing	100	0	-	east		                    ACHIEVEMENT EARNED // Where Monsters Come From  +10 points // Find the entrance to the Mob Factory.	-	+
+1795918627	cmd	Ravagger	9	9401	mobfact.are	standing	100	0	-	north		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1795918631	cmd	Ravagger	9	9401	mobfact.are	standing	100	0	-	consider	sl	The toxic slime is well below your level. // The toxic slime has about a third of your hit points. // Blow for blow, you would need about 4 rounds to bring The toxic slime down; it would need about 59 rounds for you.	-	+
+1795918636	cmd	Ravagger	9	9401	mobfact.are	standing	100	0	-	kill	sl	Your punch hits The toxic slime. // Your punch scratches The toxic slime.	-	-
+1795918639	cmd	Ravagger	9	9401	mobfact.are	fighting	100	0	fight	kick		Your kick scratches The toxic slime.	-	-
+1795918642	cmd	Ravagger	9	9401	mobfact.are	fighting	100	0	fight	kick		Your kick grazes The toxic slime.	-	-
+1795918644	coin	Ravagger	9	9401	mobfact.are	+8	loot	kick	-	9439732
+1795918644	cmd	Ravagger	9	9401	mobfact.are	fighting	100	2	fight	kick		Your kick scratches The toxic slime. // The toxic slime is DEAD!! // You receive 104 experience points (52 of them rested).	-	+
