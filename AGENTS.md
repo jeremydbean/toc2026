@@ -8514,3 +8514,11 @@ When the owner asks about bug reports, typos or ideas:
   - A running game that misses is probed again after `TOC_PROBE_RETRY_SEC` (5), then counted in `probe-misses`.
   - It is restarted only after `TOC_PROBE_MISSES` (2) runs in a row, with `systemctl restart`, since `start` does nothing to an active unit.
 - **Deploy logs:** `toc-deploy` and `toc-restore` write their build and world-check logs to fresh `mktemp` files, kept only when a step fails. A fixed `/tmp/toc-deploy-*.log` left by a test run as `ubuntu` on the live host blocked the root deploy on 2026-11-29: `fs.protected_regular=2` stops root writing another user's file in a sticky directory. **When running tests on the live host, use a scratch directory and set `TMPDIR` inside it.**
+- **Lines that ran together (owner, 2026-11-29):**
+  - A mobile's long description that lacks its own line end (19 in the area files, prison.are's gangster among them) is now ended when shown (`show_char_to_char_0`).
+  - A command answered after a later prompt went out starts on a line of its own. The descriptor counts `prompts_sent`, `prompts_at_input` is copied when input arrives, and `answer_newline` lets `write_to_buffer` add the leading `\n\r`, as it does for unprompted output.
+  - `tests/test_layout_lines.py`.
+- **Staff-only WIZINFO:** `wizinfo()` also writes `log/webadmin-events.tsv`, which the state sync publishes, so the black market dealer's arrival room had been reaching the public repository.
+  - `wizinfo_unpublished()` reaches staff online only. Use it for anything that says where something is right now: the dealer's arrival, and his new room when he jumps (also new), the treasure goblin's arrival, and the room where the turkey or dragon waits.
+  - Past events ("slain in", "bought in") stay published.
+  - The dealer moves every 45-75 s; `BLACKMARKET` shows where he is now.

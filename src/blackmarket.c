@@ -870,6 +870,17 @@ static void bm_teleport( CHAR_DATA *dealer, ROOM_INDEX_DATA *to,
     snprintf( line, sizeof(line), "Black market: the dealer vanished from %s "
               "(%s).", from, why );
     log_string( line );
+    /* Staff online hear where he went (WIZINFO is not published): his
+       arrival notice named a room he left a minute later, and the owner
+       went there to find nobody (2026-11-29). */
+    {
+        char there[MAX_STRING_LENGTH];
+
+        bm_where( to, there, sizeof(there) );
+        snprintf( line, sizeof(line), "Black market: the dealer moved to %s (%s).",
+                  there, why );
+        wizinfo_unpublished( line, LEVEL_IMMORTAL );
+    }
 }
 
 /* A step through some exit he may take; false when there is none. */
@@ -926,9 +937,11 @@ bool black_market_arrive( ROOM_INDEX_DATA *room )
               bm_stock_count( black_market_dealer ), bm_stock_id, stay / 60 );
     log_string( line );
     snprintf( line, sizeof(line), "Black market: the dealer appeared in %s with "
-              "%d items (stock %ld), for %ld minutes.", where,
+              "%d items (stock %ld), for %ld minutes; he moves about every "
+              "minute -- BLACKMARKET says where he is now.", where,
               bm_stock_count( black_market_dealer ), bm_stock_id, stay / 60 );
-    wizinfo( line, LEVEL_IMMORTAL );
+    /* Staff online only: the events file WIZINFO also writes is published. */
+    wizinfo_unpublished( line, LEVEL_IMMORTAL );
     return true;
 }
 

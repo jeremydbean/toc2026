@@ -176,8 +176,11 @@ class BlackMarketSourceTests(unittest.TestCase):
         record = body("src/blackmarket.c", "void black_market_record(")
         for fn in (arrive, record):
             self.assertIn("log_string( line );", fn)
-            self.assertIn("wizinfo( line, LEVEL_IMMORTAL );", fn)
             self.assertIn("bm_where(", fn)
+        # Where he is goes to staff online only: WIZINFO's events file is
+        # published (review, 2026-11-29). A sale is history, and may be.
+        self.assertIn("wizinfo_unpublished( line, LEVEL_IMMORTAL );", arrive)
+        self.assertIn("wizinfo( line, LEVEL_IMMORTAL );", record)
 
     def test_the_dealer_is_a_shopkeeper_that_buys_nothing(self) -> None:
         text = (ROOT / "area" / "seasonal.are").read_text(encoding="latin-1")

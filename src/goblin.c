@@ -277,7 +277,7 @@ bool treasure_goblin_spawn( ROOM_INDEX_DATA *room )
     log_string( "Treasure goblin: appeared." );
     gob_where( room, where, sizeof(where) );
     snprintf( line, sizeof(line), "Treasure goblin: appeared in %s.", where );
-    wizinfo( line, LEVEL_IMMORTAL );
+    wizinfo_unpublished( line, LEVEL_IMMORTAL );   /* where it is: staff only */
     return true;
 }
 

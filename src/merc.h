@@ -643,6 +643,13 @@ struct  descriptor_data
     int                 descriptor;
     sh_int              connected;
     bool                fcommand;
+    /* Prompts sent, and how many had been sent when input last arrived:
+       a command answered after a later prompt went out (a tick, a tell
+       arriving first) starts on a line of its own, not after that
+       prompt (owner, 2026-11-29). */
+    unsigned int        prompts_sent;
+    unsigned int        prompts_at_input;
+    bool                answer_newline;
     char                inbuf           [4 * MAX_INPUT_LENGTH];
     char                incomm          [MAX_INPUT_LENGTH];
     char                inlast          [MAX_INPUT_LENGTH];
@@ -3792,6 +3799,7 @@ void    die_follower    ( CHAR_DATA *ch );
 void    release_followers ( CHAR_DATA *ch );
 bool    is_same_group   ( CHAR_DATA *ach, CHAR_DATA *bch );
 void    wizinfo         ( const char *info, int level );
+void    wizinfo_unpublished ( const char *info, int level );
 void    send_info       ( char *argument );
 void    write_web_admin_event ( const char *channel, const char *message,
                                 int level );

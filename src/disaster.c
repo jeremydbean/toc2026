@@ -946,7 +946,7 @@ static bool dragon_snatch( AREA_DATA *area, CHAR_DATA *named, CHAR_DATA *staff )
     log_string( buf );
     snprintf( buf, sizeof(buf), "The %s carried %s from room %d to room %d.",
               turkey ? "giant turkey" : "black dragon", prey->name, from->vnum, landing->vnum );
-    wizinfo( buf, LEVEL_IMMORTAL );
+    wizinfo_unpublished( buf, LEVEL_IMMORTAL );   /* where it waits: staff only */
     if ( staff != NULL )
         send_to_char( "Done.\n\r", staff );
     return true;

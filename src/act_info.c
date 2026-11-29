@@ -330,7 +330,15 @@ if(!scan)
     if( victim->position == victim->start_pos
          && victim->long_descr[0] != '\0')
     {
+      size_t end;
+
       toc_strlcat( buf, victim->long_descr, sizeof(buf) );
+      /* A long description is meant to end its own line, and 19 in the
+         area files do not (prison.are's gangster among them): two of
+         them in a room ran together on one line (owner, 2026-11-29). */
+      end = strlen( buf );
+      if ( end > 0 && buf[end - 1] != '\n' && buf[end - 1] != '\r' )
+        toc_strlcat( buf, "\n\r", sizeof(buf) );
       send_to_char( buf, ch );
       return;
     }

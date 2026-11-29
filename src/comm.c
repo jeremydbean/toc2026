@@ -1204,6 +1204,9 @@ void game_loop_unix( int control )
                 continue;
 
             d->fcommand = TRUE;
+            /* Typed before the prompt now on screen: the client's echo is
+               above that prompt, so the answer needs a line of its own. */
+            d->answer_newline = d->prompts_at_input != d->prompts_sent;
             if ( d->connected == CON_PLAYING && d->character != NULL )
                 afk_note_command( d->character, d->incomm );
 
@@ -2086,6 +2089,7 @@ bool read_from_descriptor( DESCRIPTOR_DATA *d )
             size_t kept;
 
             d->input_at = current_time;
+            d->prompts_at_input = d->prompts_sent;
             kept = telnet_filter_input( d, raw, (size_t)nRead,
                                                d->inbuf + iStart,
                                                (size_t)space_left );
@@ -2636,7 +2640,10 @@ bool process_output( DESCRIPTOR_DATA *d, bool fPrompt )
 
 
         if ( IS_SET(ch->comm, COMM_PROMPT) )
+        {
             write_prompt( d );
+            d->prompts_sent++;
+        }
 
 	gmcp_send_room( d );
 	gmcp_send_map_known( d );   /* the fog on the map (maps.c) */
@@ -2940,7 +2947,7 @@ void write_to_buffer( DESCRIPTOR_DATA *d, const char *txt, int length )
     /*
      * Initial \n\r if needed.
      */
-    if ( d->outtop == 0 && !d->fcommand )
+    if ( d->outtop == 0 && ( !d->fcommand || d->answer_newline ) )
     {
 	d->outbuf[0]    = '\n';
 	d->outbuf[1]    = '\r';
@@ -6069,12 +6076,29 @@ static void wizinfo_same_host( DESCRIPTOR_DATA *d, CHAR_DATA *ch )
 }
 
 
+static void wizinfo_send( const char *info, int level, bool publish );
+
 void wizinfo(const char *info, int level)
+{
+    wizinfo_send( info, level, TRUE );
+}
+
+/* WIZINFO for staff online only: not copied to log/webadmin-events.tsv,
+   which the state sync publishes. For what must not be public -- where
+   the black market dealer is (review, 2026-11-29: his arrival room had
+   been reaching the public repository that way). */
+void wizinfo_unpublished( const char *info, int level )
+{
+    wizinfo_send( info, level, FALSE );
+}
+
+static void wizinfo_send( const char *info, int level, bool publish )
 {
     char buf[MAX_STRING_LENGTH];
     DESCRIPTOR_DATA *d;
 
-    write_web_admin_event( "wizinfo", info, level );
+    if ( publish )
+        write_web_admin_event( "wizinfo", info, level );
     /* {00 closes the colour.  Without it the cyan ran on into whatever
        printed next, which on a busy staff channel is everything. */
     snprintf(buf,sizeof(buf),"{%02X[WIZINFO] %s{00\n\r",COL_WIZINFO,info);
