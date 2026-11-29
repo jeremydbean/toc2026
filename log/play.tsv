@@ -58116,3 +58116,26 @@
 1795923672	cmd	Ravagger	10	2117	hood.are	standing	97	0	-	south		Shortcut //   This is a shortcut between Dracolich Plaza and the center of town. // Dracolich Plaza is to the west and the shortcut continues south.	-	+
 1795923676	cmd	Ravagger	10	2117	hood.are	standing	100	0	-	consider	br	A bruiser is about your level. // A bruiser has about as many hit points as you. // Blow for blow, you would need about 16 rounds to bring a bruiser down; he would need about 15 rounds for you.	-	+
 1795923679	cmd	Ravagger	10	2117	hood.are	standing	100	0	-	rest		You rest.	-	-
+1795923682	state	Ravagger	10	2117	hood.are	lvl=10 hp=142/142 mana=344/344 mv=154/154 align=101 exp=23266 coin=9445747 bank=0 qp=0 prac=11 train=0 stash=0/50 remorts=0
+1795923682	cmd	Ravagger	10	2117	hood.are	resting	100	0	-	score		| Name:     Ravagger | Level:          10 | Class:      Monk | // | Played:    5 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1795923685	cmd	Ravagger	10	2117	hood.are	resting	100	0	-	affect		You are affected by: // Spell: 'bless'. // Spell: 'bless'.	-	-
+1795923688	cmd	Ravagger	10	2117	hood.are	resting	100	0	-	look		Shortcut //   This is a shortcut between Dracolich Plaza and the center of town. // Dracolich Plaza is to the west and the shortcut continues south.	-	+
+1795923695	cmd	Ravagger	10	2111	hood.are	resting	100	0	-	north		You stand up. // Armory //   Well actually, this is what USED to be the armory.  The equipment has	-	+
+1795923695	cmd	Ravagger	10	2104	hood.are	standing	100	0	-	north		White Dragon Boulevard at Armory //   Only gang members dare wander the streets here. // What used to be the armory lies to the south.  White Dragon Boulevard	-	+
+1795923696	cmd	Ravagger	10	2103	hood.are	standing	100	0	-	west		Along White Dragon Boulevard //   Everywhere you look you see signs of recent violence.  Patches of blood // lie everywhere and broken sticks and abandoned knives are strewn here	-	+
+1795923697	cmd	Ravagger	10	2102	hood.are	standing	100	0	-	west		Beginning of White Dragon Boulevard //   This section of town has been overrun by the Troll gang.  Even the // police stay out of here for fear of being brutalized.  This was once	-	+
+1795923697	cmd	Ravagger	10	2101	hood.are	standing	100	0	-	west		A Dark Alleyway //   The walls of the alleyway have been spray-painted over many times // over the years.  One section of graffiti actually looks legible,	-	+
+1795923698	area	Ravagger	10	2445	dresden.are	hood.are	dresden.are	327	west
+1795923698	cmd	Ravagger	10	2445	dresden.are	standing	100	0	-	west		End of River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1795923708	cmd	Ravagger	10	2446	dresden.are	standing	100	0	-	south		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1795923709	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	west		Jerry's Boatshop. //   You are in side a very large building.  There are all types of boats in // the many racks.  Most common are canoes.  You see a very large older man	-	+
+1795923710	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1795923711	refused	Ravagger	10	2450	dresden.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1795923713	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1795923713	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1795923714	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1795923714	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1795923714	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1795923717	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	look		Jerry's Boatshop. //   You are in side a very large building.  There are all types of boats in // the many racks.  Most common are canoes.  You see a very large older man	-	+
+1795923722	cmd	Ravagger	10	2450	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 0    37g 20s] a canoe. // [ 0        24g] a raft.	-	+
+1795923724	cmd	Ravagger	10	2446	dresden.are	standing	100	0	-	east		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
