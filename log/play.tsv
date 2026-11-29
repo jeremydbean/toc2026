@@ -57811,3 +57811,9 @@
 1795921565	item	Ravagger	10	4806	dresden.are	96	a map of Sewer	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
 1795921565	cmd	Ravagger	10	4806	dresden.are	standing	100	13	-	read	map	                    ACHIEVEMENT EARNED // A Map of One's Own  +10 points // Learn the whole map of an area.	-	+
 1795921570	laid	-	0	0	-	1047	herb	36	a belladonna plant	714	camelot.are	scatter
+1795921586	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	look		A Small Clearing //   You enter a small wooded clearing, it does not have many features besides the // huge trees that line either side. But you do notice a small man sitting near	-	+
+1795921590	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // steel fist         3     stunning blow      3     fast healing       4     	-	+
+1795921597	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gain	parry	The Silent Master tells you 'You are not yet ready for that skill.'	-	-
+1795921602	state	Ravagger	10	4806	dresden.are	lvl=10 hp=142/142 mana=344/344 mv=154/154 align=94 exp=22375 coin=9445633 bank=0 qp=0 prac=11 train=0 stash=0/50 remorts=0
+1795921602	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          10 | Class:      Monk | // | Played:    5 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1795921615	cmd	Ravagger	10	4806	dresden.are	standing	100	0	-	gainlist		Abilities for a level 10 monk of the monk guild: 15 learned, 19 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
