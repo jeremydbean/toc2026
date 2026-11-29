@@ -57291,3 +57291,9 @@
 1795919497	laid	-	0	0	-	931	component	86	an inert gelatinous cube	8727	kerofk.are	scatter
 1795919497	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	examine	healer	Although retired from adventuring, the healer still lends a hand. // Type 'heal' to see a listing of spells. // The healer is in excellent condition.	-	-
 1795919504	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	heal		The healer says 'I offer the following spells:' //   light:   cure light wounds     50 gold //   serious: cure serious wounds  150 gold	-	+
+1795919528	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1795919529	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1795919532	area	Ravagger	10	3700	school.are	dresden.are	school.are	358	up
+1795919532	cmd	Ravagger	10	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1795919537	cmd	Ravagger	10	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1795919541	cmd	Ravagger	10	3773	school.are	standing	100	0	-	east		Newbie Train Still In The Station //   This is the Newbie Train.  The first stop will be the mob factory. // Please find a seat if you can.  If you must stand, please hold on to the	-	+
