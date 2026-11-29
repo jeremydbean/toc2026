@@ -105,7 +105,12 @@ class HolidayCalendarLiveTests(unittest.TestCase):
                 self.assertIn("Pirates' Day Sep 19", cal)
                 cal = plain(hero.must("holidays 2026", "The holidays of 2026"))
                 self.assertIn("Noblegarden Mar 30 - Apr 5", cal)
-                self.assertIn("Pilgrim's Bounty Nov 23 - Nov 29", cal)
+                # 2026 only: three days more for the outage on its last day
+                # (owner, 2026-11-29). Other years keep the usual week.
+                self.assertIn("Pilgrim's Bounty Nov 23 - Dec 2", cal)
+                self.assertIn("celebrates Pilgrim's Bounty", hero.sync("holidays on 2026-12-02"))
+                self.assertIn("No holiday falls", hero.sync("holidays on 2026-12-03"))
+                self.assertIn("No holiday falls", hero.sync("holidays on 2027-11-29"))
                 self.assertIn("Name a year", hero.sync("holidays 12"))
 
                 # The fair: decoration and vendor, and eggs hidden in Dresden.

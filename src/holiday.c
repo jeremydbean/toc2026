@@ -296,10 +296,41 @@ void holiday_date( int *year, int *mon, int *day )
     *day  = tm_now->tm_mday;
 }
 
+/* Days added to one year's holiday, by the year its window starts in:
+   making up for time the game was down. Pilgrim's Bounty 2026 runs to
+   Wednesday, December 2 (owner, 2026-11-29: the server was stopped for
+   most of its last day -- "extend it because of the downtime"). */
+static const struct { const char *key; int year; int days; } holiday_extensions[] =
+{
+    { "pilgrim", 2026, 3 },
+    { NULL, 0, 0 }
+};
+
+static int holiday_extension( const HOLIDAY *h, long first )
+{
+    int y, m, d, i;
+
+    holiday_civil_from_days( first, &y, &m, &d );
+    UNUSED_PARAM( m );
+    UNUSED_PARAM( d );
+    for ( i = 0; holiday_extensions[i].key != NULL; i++ )
+        if ( holiday_extensions[i].year == y && !str_cmp( holiday_extensions[i].key, h->key ) )
+            return holiday_extensions[i].days;
+    return 0;
+}
+
+static void holiday_span_base( const HOLIDAY *h, int y, int mon, long *first, long *last );
+
 /* The first and last day of a holiday whose window holds year y's date
-   (as day numbers). A window that crosses the new year starts in y-1
-   when asked about January. */
+   (as day numbers), with any extension that year. A window that crosses
+   the new year starts in y-1 when asked about January. */
 static void holiday_span( const HOLIDAY *h, int y, int mon, long *first, long *last )
+{
+    holiday_span_base( h, y, mon, first, last );
+    *last += holiday_extension( h, *first );
+}
+
+static void holiday_span_base( const HOLIDAY *h, int y, int mon, long *first, long *last )
 {
     int m, d;
 

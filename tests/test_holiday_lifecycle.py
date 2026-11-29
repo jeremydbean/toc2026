@@ -102,6 +102,9 @@ FIXED = [  # in the order the game checks them: the first match wins
 EASTER = {2008: (3, 23), 2024: (3, 31), 2025: (4, 20), 2026: (4, 5), 2027: (3, 28),
           2028: (4, 16), 2038: (4, 25)}
 THANKSGIVING = {2024: 28, 2025: 27, 2026: 26, 2027: 25, 2030: 28}
+# src/holiday.c holiday_extensions: days added to one year's window
+# (owner, 2026-11-29: Pilgrim's Bounty 2026 made up for an outage).
+EXTENSIONS = {("Pilgrim's Bounty", 2026): 3}
 
 
 def window(name: str, day: datetime.date) -> tuple[datetime.date, datetime.date]:
@@ -111,7 +114,8 @@ def window(name: str, day: datetime.date) -> tuple[datetime.date, datetime.date]
         return easter - datetime.timedelta(days=6), easter
     if name == "Pilgrim's Bounty":
         thanks = datetime.date(y, 11, THANKSGIVING[y])
-        return thanks - datetime.timedelta(days=3), thanks + datetime.timedelta(days=3)
+        extra = EXTENSIONS.get((name, y), 0)
+        return thanks - datetime.timedelta(days=3), thanks + datetime.timedelta(days=3 + extra)
     (m1, d1), (m2, d2) = next((a, b) for n, a, b in FIXED if n == name)
     if (m1, d1) <= (m2, d2):
         return datetime.date(y, m1, d1), datetime.date(y, m2, d2)

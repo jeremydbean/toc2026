@@ -8470,3 +8470,8 @@ unattended at final response.
 - `afk_playing_within(ch, secs)` is the shared "really at the keyboard" test. The giant turkey uses it (`TURKEY_IDLE` 180 s, `TOC_TURKEY_IDLE`), and `turkey_refund_unseen` gives back `turkey_year` when it takes off unfought with its prey still where it dropped them and no new line since the snatch.
 - Owner request after a level 57 was carried off while idle on 2026-11-27; that player's marker was cleared on the host by hand at the owner's request (backup copy in /tmp on the host).
 - Tests: `tests/test_auto_afk.py`, `tests/test_giant_turkey.py` (idler and refund). Test with varied commands: repeats are deliberately not play.
+
+## Oracle stop and Pilgrim's Bounty extension (Nov 29, 2026)
+- The Oracle trial promotion ended 2026-11-29 08:42 UTC; Oracle's system stopped the instance at 09:11 (audit: SYSTEM- grouping, no user). Starts were refused with "Too many requests for the tenant" until the owner submitted the Pay As You Go upgrade; the host came back about 17:08 UTC and every unit, the game and the site recovered on their own. The UptimeRobot backup/mirror monitors read `/api/ops-summary?only=...`, which is 503 for the first heartbeat after a boot (game still starting) and 200 from the next one.
+- "database_preprod" in the tenancy's audit log is Oracle's own service principal (another tenancy, auth type service), not a user here.
+- `src/holiday.c` `holiday_extensions[]` adds days to one year's window (by the year it starts): Pilgrim's Bounty 2026 runs to Dec 2. Remove or add rows the same way for later outages; `tests/test_holidays.py` pins the 2026 and 2027 dates.
