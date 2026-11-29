@@ -9,6 +9,7 @@ disposable world only.
 from __future__ import annotations
 
 import re
+import time
 import unittest
 from pathlib import Path
 
@@ -119,9 +120,16 @@ class CombatLinesTests(unittest.TestCase):
                 for c in (fighter, watcher):
                     c.sync("scroll 0")
                 # Full: the watcher sees the fight.
-                fighter.send("kill dummy")
-                watcher.drain(6.0)
-                self.assertRegex(watcher.transcript, r"Zfighter's .*dummy", "full shows bystanders' blows")
+                # The fight is confirmed started, and the watcher waits for a
+                # blow rather than a fixed six seconds: on a loaded CI runner
+                # the window once closed before the first round reached them
+                # (2026-11-29).
+                self.assertIn("dummy", fighter.sync("kill dummy").lower())
+                seen = re.compile(r"Zfighter's .*dummy")
+                deadline = time.monotonic() + 30.0
+                while not seen.search(watcher.transcript) and time.monotonic() < deadline:
+                    watcher.drain(1.0)
+                self.assertRegex(watcher.transcript, seen, "full shows bystanders' blows")
                 # Brief: not other people's blows.
                 self.assertIn("brief", watcher.sync("screenreader combat brief"))
                 mark = len(watcher.transcript)

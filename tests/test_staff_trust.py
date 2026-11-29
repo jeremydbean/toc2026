@@ -105,7 +105,8 @@ class StaffTrustSourceTests(unittest.TestCase):
 
     def body(self, filename: str, function: str) -> str:
         text = self.sources[filename]
-        start = re.search(r"^(?:static )?(?:void|bool|int) " + function + r"\s*\(",
+        # The definition, never a forward declaration ending in ';'.
+        start = re.search(r"^(?:static )?(?:void|bool|int) " + function + r"\s*\([^;{]*\)\s*\{",
                           text, re.M)
         self.assertIsNotNone(start, function + " not found in " + filename)
         end = text.find("\n}", start.start())
@@ -148,7 +149,9 @@ class StaffTrustSourceTests(unittest.TestCase):
         self.assertIn("staff_trust( ch )", history)
 
     def test_wizinfo_reaches_staff_only(self) -> None:
-        body = self.body("comm.c", "wizinfo")
+        # wizinfo and wizinfo_unpublished both send through wizinfo_send.
+        self.assertIn("wizinfo_send( info, level, TRUE );", self.body("comm.c", "wizinfo"))
+        body = self.body("comm.c", "wizinfo_send")
         self.assertIn("staff_trust( d->character ) >= UMAX( level, LEVEL_IMMORTAL )", body)
 
     def test_sight_is_staff_trust(self) -> None:
