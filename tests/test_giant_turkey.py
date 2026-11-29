@@ -73,6 +73,18 @@ class TurkeySourceTests(unittest.TestCase):
         self.assertIn('fprintf( fp, "Turkey %d\\n", ch->pcdata->turkey_year );', save)
         self.assertIn('KEY( "Turkey",\tch->pcdata->turkey_year, fread_number( fp ) );', save)
 
+    def test_an_unseen_visit_is_judged_by_the_last_new_line_not_the_second(self) -> None:
+        # CI, 2026-11-29: a say processed in the same second as the snatch,
+        # just before it, read as typed after it (played_at >= the snatch
+        # second), so the visit was not given back and the live test above
+        # waited for a "left in a huff" that never came.
+        refund = self.body("static void turkey_refund_unseen(")
+        self.assertIn("prey->pcdata->afk_recent[0] != dragon_prey_line", refund)
+        self.assertNotIn("played_at", refund)
+        snatch = self.body("static bool dragon_snatch(")
+        self.assertIn("dragon_prey_line = prey->pcdata != NULL ? prey->pcdata->afk_recent[0] : 0;",
+                      snatch)
+
     def test_the_pop_up_timer_and_no_dragon_achievements(self) -> None:
         self.assertIn("pop-up timer", self.body("static bool spec_giant_turkey("))
         slain = self.body("void disaster_dragon_slain(")
