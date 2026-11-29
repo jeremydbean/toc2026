@@ -57976,3 +57976,13 @@
 1795923233	cmd	Ravagger	10	2107	hood.are	standing	92	0	-	east		White Dragon Boulevard //   A once majestic inn with a white marble facade lies to the south. // Unfortunately, it has fallen into disrepair and decay.  You can continue	-	+
 1795923234	cmd	Ravagger	10	2108	hood.are	standing	92	0	-	east		Corner of Bronze and White Dragon //   This is the north-east corner of the neighborhood. White Dragon // boulevard heads west and Bronze Dragon street heads south.	-	+
 1795923237	cmd	Ravagger	10	2108	hood.are	standing	92	0	-	consider	br	A bruiser is about your level. // A bruiser has about as many hit points as you. // Blow for blow, you would need about 17 rounds to bring a bruiser down; he would need about 17 rounds for you.	-	+
+1795923248	cmd	Ravagger	10	2108	hood.are	standing	92	0	-	kill	br	Your punch misses a bruiser. // Your punch misses a bruiser.	-	-
+1795923255	cmd	Ravagger	10	2108	hood.are	fighting	81	0	fight	kick		Your kick misses a bruiser.	-	-
+1795923258	cmd	Ravagger	10	2108	hood.are	fighting	66	0	fight	trip		Your trip misses a bruiser.	-	-
+1795923264	cmd	Ravagger	10	2108	hood.are	fighting	58	0	fight	kick		Your kick scratches a bruiser.	-	-
+1795923267	cmd	Ravagger	10	2108	hood.are	fighting	53	0	fight	trip		Your trip misses a bruiser.	-	-
+1795923271	cmd	Ravagger	10	2108	hood.are	fighting	40	0	fight	kick		Your kick scratches a bruiser.	-	-
+1795923271	laid	-	0	0	-	1103	herb	41	a sprig of mistletoe	6336	arac.are	scatter
+1795923271	laid	-	0	0	-	1104	herb	49	a pomegranate	6303	arac.are	scatter
+1795923274	skill	Ravagger	10	2108	hood.are	trip	35	36	mistake	trip
+1795923274	cmd	Ravagger	10	2108	hood.are	fighting	46	0	fight	trip		Your trip misses a bruiser. // You learn from your mistakes, and your trip skill improves.	-	-
