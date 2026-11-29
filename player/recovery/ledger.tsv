@@ -512,3 +512,8 @@
 512	1795900004	snapshot	committed	P6adc9d850001b1ba	Alaric	-	quest	-	Alaric.20261128_210644.quest fnv dbbd3916 34047 bytes	24747098
 513	1795900424	snapshot	committed	P6adc9d850001b1ba	Alaric	-	quest	-	Alaric.20261128_211344.quest fnv d7b5373e 34121 bytes	34c2f783
 514	1795919139	snapshot	committed	P6affbced01c2afdc	Ravagger	-	level	-	Ravagger.20261129_022539.level fnv 693e40a3 4193 bytes	3403dc1f
+515	1795923316	snapshot	committed	P6affbced01c2afdc	Ravagger	-	prepenalty	-	Ravagger.20261129_033516.prepenalty fnv f6e3acb6 4728 bytes	4633f37c
+516	1795923316	snapshot	committed	P6affbced01c2afdc	Ravagger	-	death	-	Ravagger.20261129_033516.death fnv 33646d6e 4728 bytes	64b30b90
+517	1795923316	request	pending	P6affbced01c2afdc	Ravagger	death:c6b0b9d74016b71	death	(violence_update)	corpse c6b0b9d74016b71 in room 2108	9623df80
+518	1795923316	corpse	created	P6affbced01c2afdc	Ravagger	c6b0b9d74016b71	death	-	made in room 2108 holding 23 objects; death snapshot Ravagger.20261129_033516.death	57d6b31b
+519	1795923316	request	committed	P6affbced01c2afdc	Ravagger	death:c6b0b9d74016b71	death	-	their save reached the disk	27607ffc

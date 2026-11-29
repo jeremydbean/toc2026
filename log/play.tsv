@@ -57991,3 +57991,9 @@
 1795923289	cmd	Ravagger	10	2108	hood.are	fighting	26	0	fight	drink	pot	An amber potion is a potion: QUAFF it.	-	-
 1795923295	cmd	Ravagger	10	2108	hood.are	fighting	19	0	fight	quaff	pot	You quaff an amber potion. // You feel better! // You are already protected.	-	-
 1795923301	skill	Ravagger	10	2108	hood.are	hand to hand	78	79	success	(violence)
+1795923310	cmd	Ravagger	10	2108	hood.are	fighting	9	0	fight	quaff	pot	You do not have that potion.	-	-
+1795923316	death	Ravagger	10	2108	hood.are	mob 2104 a bruiser	killer_lvl=10 last=13 punch hp_before=2 from=2104 age=0s big=13 punch from=2104 age=0s max_hp=142 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=13 burst_secs=0 cause=(violence)
+1795923316	area	Ravagger	10	4216	dresden.are	hood.are	dresden.are	193	death
+1795923316	achieved	Ravagger	10	4216	dresden.are	funny-flee-nothing	5	160	flee
+1795923316	cmd	Ravagger	10	4216	dresden.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone. //                     ACHIEVEMENT EARNED	-	+
+1795923319	cmd	Ravagger	10	4216	dresden.are	standing	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
