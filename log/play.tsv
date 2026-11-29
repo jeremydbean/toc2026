@@ -57428,3 +57428,25 @@
 1795920161	cmd	Ravagger	10	6608	daycare.are	standing	97	0	-	inventory		You are carrying: //      a dwarven pogo stick //      a juicy steak	-	+
 1795920167	cmd	Ravagger	10	6608	daycare.are	standing	97	0	-	compare	stick	A) a dwarven pogo stick (level 5) // B) a pair of sub issue boots (level 0), worn // Slot: feet.  Your damage comes from weapons.	-	+
 1795920178	laid	-	0	0	-	986	component	76	a vial of dragons blood	7056	sewer.are	scatter
+1795920186	cmd	Ravagger	10	6608	daycare.are	standing	100	0	-	look		The Playground //   You are in the north-west corner of the playground. // [Exits: east south]	-	+
+1795920188	cmd	Ravagger	10	6609	daycare.are	standing	100	0	-	east		The Playground //   You are in the north-east corner of the playground. // [Exits: south west]	-	+
+1795920190	cmd	Ravagger	10	6611	daycare.are	standing	100	0	-	south		The Playground //   You are in the south-east corner of the playground. // [Exits: north west]	-	-
+1795920193	cmd	Ravagger	10	6610	daycare.are	standing	100	0	-	west		The Playground //   You are in the south-west corner of the playground. // [Exits: north east west]	-	+
+1795920197	cmd	Ravagger	10	6604	daycare.are	standing	100	0	-	west		Day Care Center //   You are in the south-east corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a playground to the east.	-	+
+1795920200	cmd	Ravagger	10	6605	daycare.are	standing	100	0	-	west		Day Care Center //   You are in the south-west corner of the main part of the center.  Toys and // toddlers are all over the room.  There is a staircase to the west.	-	+
+1795920201	cmd	Ravagger	10	6607	daycare.are	standing	100	0	-	west		The Staircase //   You stand on top of a staircase leading down, and wonder what mystery could // lie down under.  Beware!	-	+
+1795920205	cmd	Ravagger	10	6612	daycare.are	standing	100	0	-	down		Entrance to the Mini-Maze //   You stand in the entrance to a small, but confusing maze.  You really hope // that you don't get lost.	-	+
+1795920208	cmd	Ravagger	10	6613	daycare.are	standing	100	0	-	east		Mini-Maze //   You are in a small passage that looks just like every other one. // [Exits: north east south]	-	-
+1795920210	cmd	Ravagger	10	6613	daycare.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1795920212	cmd	Ravagger	10	6614	daycare.are	standing	100	0	-	east		Mini-Maze //   You are in a small passage that looks just like every other one. // [Exits: east south]	-	-
+1795920214	cmd	Ravagger	10	6616	daycare.are	standing	100	0	-	east		Mini-Maze //   You are in a small passage that looks just like every other one. // [Exits: north east south]	-	-
+1795920216	cmd	Ravagger	10	6624	daycare.are	standing	100	0	-	south		End of the Mini-Maze //   You stand at the end of your journey.  There is a big sign here and you had // better read it!	-	+
+1795920220	cmd	Ravagger	10	6624	daycare.are	standing	100	0	-	consider	gu	The armed guard is a little below your level. // The armed guard has about as many hit points as you. // Blow for blow, you would need about 10 rounds to bring the armed guard down; he would need about 24 rounds for you.	-	+
+1795920225	cmd	Ravagger	10	6631	daycare.are	standing	100	0	-	south		The End? //   You have reached the final lair.  It is dominated by a huge five headed // dragon (actually an overgrown brat with a Halloween mask).	-	+
+1795920229	cmd	Ravagger	10	6631	daycare.are	standing	100	0	-	consider	br	The spoiled brat is well below your level. // The spoiled brat has a fraction of your hit points. // The spoiled brat could barely scratch you; you would need a single round to bring him down.	-	+
+1795920231	coin	Ravagger	10	6631	daycare.are	+6	loot	autoloot	corpse of the spoiled brat	9440691
+1795920231	coin	Ravagger	10	6631	daycare.are	+2	loot	kill	corpse of the spoiled brat	9440693
+1795920231	cmd	Ravagger	10	6631	daycare.are	standing	100	2	-	kill	br	Your punch grazes the spoiled brat. // Your punch injures the spoiled brat. // The spoiled brat is DEAD!!	-	+
+1795920238	cmd	Ravagger	10	6631	daycare.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1795920238	cmd	Ravagger	10	6624	daycare.are	standing	100	0	-	north		End of the Mini-Maze //   You stand at the end of your journey.  There is a big sign here and you had // better read it!	-	+
+1795920243	cmd	Ravagger	10	6624	daycare.are	standing	100	0	-	kill	gu	Your punch misses the armed guard. // Your punch misses the armed guard.	-	-
