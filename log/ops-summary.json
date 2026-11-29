@@ -1,46 +1,46 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 43043,
+   "free_mb": 42916,
    "inodes_free_pct": 96,
    "ok": true
   },
   "game": {
-   "ok": false,
-   "players": null,
-   "state": "down"
+   "ok": true,
+   "players": 0,
+   "state": "answering"
   },
   "game_archives": {
    "characters": 37,
-   "count": 266,
-   "newest_min": 654,
-   "ok": false,
-   "total_mb": 518,
+   "count": 265,
+   "newest_min": 4,
+   "ok": true,
+   "total_mb": 519,
    "verified": true
   },
   "mirror": {
-   "commit": "c70c76ffde79",
+   "commit": "2c9b7c10b939",
    "configured": true,
-   "last_min": 478,
-   "ok": false,
-   "reason": "mirror holds c70c76ffde79",
+   "last_min": 0,
+   "ok": true,
+   "reason": "mirror holds 2c9b7c10b939",
    "status": "ok"
   },
   "public_sync": {
    "kind": "pushed",
    "last_attempt": "ok",
-   "last_attempt_min": 478,
-   "last_success_min": 478,
-   "ok": false,
+   "last_attempt_min": 0,
+   "last_success_min": 0,
+   "ok": true,
    "reason": "pushed 1 files (0 characters)",
-   "remote_commit": "c70c76ffde79"
+   "remote_commit": "2c9b7c10b939"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 479,
-   "ok": false,
-   "said": "a deploy is running; leaving the game to it."
+   "last_run_min": 1,
+   "ok": true,
+   "said": "started"
   },
   "units": {
    "ok": true,
@@ -74,7 +74,7 @@
      "needs_daemon_reload": false
     },
     "toc-game.service": {
-     "active": "activating",
+     "active": "active",
      "enabled": "enabled",
      "from_shipped_file": true,
      "load": "loaded",
@@ -109,7 +109,7 @@
      "needs_daemon_reload": false
     },
     "toc-state-sync-check.service": {
-     "active": "activating",
+     "active": "inactive",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -144,7 +144,7 @@
      "needs_daemon_reload": false
     },
     "toc-web.service": {
-     "active": "inactive",
+     "active": "active",
      "enabled": "enabled",
      "from_shipped_file": true,
      "load": "loaded",
@@ -153,22 +153,15 @@
    }
   },
   "web": {
-   "ok": false
+   "ok": true
   }
  },
- "generated": 1795972104,
- "generated_utc": "2026-11-29T17:08:24Z",
+ "generated": 1795972380,
+ "generated_utc": "2026-11-29T17:13:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
- "overall": "degraded",
- "problems": [
-  "game: down",
-  "web: the dashboard does not answer",
-  "public_sync: last verified sync 478 min ago (pushed 1 files (0 characters))",
-  "mirror: last updated 478 min ago",
-  "game_archives: newest is 10 h old",
-  "recovery: has not run in 15 minutes"
- ],
+ "overall": "ok",
+ "problems": [],
  "schema": 1
 }
