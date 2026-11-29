@@ -57856,3 +57856,7 @@
 1795921889	laid	-	0	0	-	1056	herb	36	a belladonna plant	18014	icekeep.are	scatter
 1795921889	laid	-	0	0	-	1057	component	70	a dragon tooth	25001	mountain.are	scatter
 1795921922	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	walkto	seraloi the lost	You set off for Seraloi, the lost (City of Dresden), about 6 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1795921936	cmd	Ravagger	10	2410	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // ride               3     	-	-
+1795921944	cmd	Ravagger	10	2410	dresden.are	standing	100	0	-	practice		You have 11 practice sessions left.	-	-
+1795921957	laid	-	0	0	-	1059	herb	48	an alfalfa sprout	736	camelot.are	scatter
+1795921960	census	-	0	0	-	herbs=39/150 components=32/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=0 secs=900
