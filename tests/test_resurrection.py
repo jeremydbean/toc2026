@@ -215,14 +215,22 @@ class LiveTests(unittest.TestCase):
             with mud.connect(timeout=120) as staff:
                 login(staff, "Zrisestaff", PW)
                 run(staff, "scroll 0", 0.6)
-                self.assertIn("David", run(staff, "goto david", 3.0))
                 for name, check in (("Zrisemg", "learns"), ("Zriselow", "too low"),
                                     ("Zrisekept", "kept"), ("Zrisemage", "not a cleric")):
                     with mud.connect(timeout=120) as pc:
                         login(pc, name, PW)
                         run(pc, "scroll 0", 0.6)
-                        run(staff, "transfer " + name.lower(), 1.5)
-                        self.assertIn("David", run(pc, "look", 1.4), name)
+                        # David wanders Dresden: follow him to wherever he
+                        # is now, bring the character there, and try again
+                        # if he walked on in between (CI, 2026-11-30).
+                        here = ""
+                        for _ in range(5):
+                            run(staff, "goto david", 2.0)
+                            run(staff, "transfer " + name.lower(), 1.5)
+                            here = run(pc, "look", 1.4)
+                            if "David" in here:
+                                break
+                        self.assertIn("David", here, name)
                         listed = run(pc, "practice", 3.0)
                         tried = run(pc, "practice resurrection", 1.6)
                         if check == "learns":

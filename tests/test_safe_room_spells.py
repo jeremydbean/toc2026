@@ -72,9 +72,15 @@ class SafeRoomSpellLiveTests(unittest.TestCase):
                     # fights back and a level 50 kills it inside the drain
                     # window, which left nothing to STAT and failed CI.
                     for _ in range(8):
-                        said += run(witch, "cast poison worker", 3.5)
+                        out = run(witch, "cast poison worker", 3.5)
+                        said += out
                         if "I don't think so" in said or "looks very ill" in said:
                             break
+                        # A worker that saved fights back, and a level 50
+                        # kills it: the next cast had nobody to land on and
+                        # CI failed (2026-11-30). Another worker, then.
+                        if "aren't here" in out:
+                            run(warden, "load mob %d" % WORKER)
                     return said
 
                 for room in (TEMPLE, ALTAR):
