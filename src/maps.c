@@ -1381,7 +1381,9 @@ bool cartographer_spawn( ROOM_INDEX_DATA *room )
     cart_where( room, where, sizeof(where) );
     snprintf( line, sizeof(line), "Cartographer: appeared in %s (level %d).", where,
               cartographer->level );
-    wizinfo( line, LEVEL_IMMORTAL );
+    /* Staff online only: wizinfo() also writes log/webadmin-events.tsv,
+       which the state sync publishes (as the dealer's and goblin's). */
+    wizinfo_unpublished( line, LEVEL_IMMORTAL );
     return true;
 }
 

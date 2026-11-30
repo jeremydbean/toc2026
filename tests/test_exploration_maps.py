@@ -111,7 +111,10 @@ class SourceTests(unittest.TestCase):
         spawn = maps[maps.index("bool cartographer_spawn("):]
         spawn = spawn[:spawn.index("\n}\n")]
         self.assertIn('log_string( "Cartographer: appeared." );', spawn)
-        self.assertIn("wizinfo( line, LEVEL_IMMORTAL );", spawn)
+        # Staff hear the room; the published events file does not (2026-11-30:
+        # wizinfo() also writes log/webadmin-events.tsv, which is public).
+        self.assertIn("wizinfo_unpublished( line, LEVEL_IMMORTAL );", spawn)
+        self.assertNotIn("    wizinfo( line", spawn)
         self.assertIn('env.setdefault("TOC_NO_CARTOGRAPHER", "1")',
                       (ROOT / "tests" / "live_mud.py").read_text(encoding="utf-8"))
         handler = source("handler.c")
