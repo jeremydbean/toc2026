@@ -2,7 +2,7 @@
 Name Eclipse~
 Id   2891
 Serial 5861634
-LogO 1795293028
+LogO 1796050119
 Vers 4
 Desc Blah
 ~
@@ -20,7 +20,7 @@ Fixes 20261021-mage-groups 20261112-quest-serial 20261112-hyrule-crumble 2026111
 Cast none
 Levl 70
 Tru  70
-Plyd 11112319
+Plyd 11112330
 ListRemorts 0  0 ~
 NumRemorts 1
 Note 1792619733
@@ -32,7 +32,7 @@ NewPlat 4
 NewCopp 4
 NewSilv 0
 BankCP 0
-IntTime 1795271597
+IntTime 1796049197
 IntTotal 0
 Dcount 0
 SavedOnce 1
@@ -71,7 +71,7 @@ Achv mastered-15 1792940628
 Achv weapons-1 1792940628
 Achv weapons-3 1792940628
 Achv weapons-5 1792940628
-LastOut  1795271081
+LastOut  1796050119
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1792940628
@@ -111,6 +111,8 @@ Color 13 7
 Color 14 11
 Color 15 6
 Color 16 6
+Color 17 10
+Color 18 12
 Pos  8
 Prac 85
 Trai 78
@@ -362,26 +364,26 @@ Gr 'mage default'
 Gr 'necro default'
 Gr 'mage guild'
 Gr 'necromancy'
-AffD 'titanic'   0  -1 3380  13          0          0
-AffD 'titanic'   0  -1 1975  12          0          0
-AffD 'titanic'   0  -1 3095  14          0          0
-AffD 'titanic'   0  -1  50  16          0          0
-AffD 'empower'   0  -1   0   0          0          0
-AffD 'sanctuary'   0  -1   0   0        128          0
-AffD 'haste'   0  -1   4   2    2097152          0
-AffD 'fly'   0  -1   0   0     524288          0
-AffD 'pass door'  45  -1   0   0    1048576          0
-AffD 'protection evil'  45  -1   0   0       8192          0
-AffD 'fire shield'  47  -1   0   0          0          8
-AffD 'divine protection'  45  -1   0   0          0       4096
-AffD 'giant strength'  48  -1  15   1          0          0
-AffD 'empower'   0  -1  15   3          0          0
-AffD 'empower'   0  -1  15   4          0          0
-AffD 'empower'   0  -1  11   2          0          0
-AffD 'empower'   0  -1  15   5          0          0
-AffD 'empower'   0  -1  20  18          0          0
-AffD 'empower'   0  -1  20  19          0          0
 AffD 'empower'   0  -1 -100  17          0          0
+AffD 'empower'   0  -1  20  19          0          0
+AffD 'empower'   0  -1  20  18          0          0
+AffD 'empower'   0  -1  15   5          0          0
+AffD 'empower'   0  -1  11   2          0          0
+AffD 'empower'   0  -1  15   4          0          0
+AffD 'empower'   0  -1  15   3          0          0
+AffD 'giant strength'  48  -1  15   1          0          0
+AffD 'divine protection'  45  -1   0   0          0       4096
+AffD 'fire shield'  47  -1   0   0          0          8
+AffD 'protection evil'  45  -1   0   0       8192          0
+AffD 'pass door'  45  -1   0   0    1048576          0
+AffD 'fly'   0  -1   0   0     524288          0
+AffD 'haste'   0  -1   4   2    2097152          0
+AffD 'sanctuary'   0  -1   0   0        128          0
+AffD 'empower'   0  -1   0   0          0          0
+AffD 'titanic'   0  -1  50  16          0          0
+AffD 'titanic'   0  -1 3095  14          0          0
+AffD 'titanic'   0  -1 1975  12          0          0
+AffD 'titanic'   0  -1 3380  13          0          0
 End
 
 #O
