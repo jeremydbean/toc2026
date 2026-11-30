@@ -8543,4 +8543,3 @@ When the owner asks about bug reports, typos or ideas:
   - `REMOTE_COMMIT` keeps its old meaning in `last-attempt`, including on failure.
   - The tests stub `git` in `$PATH` to move the public branch during `ls-remote`, and to kill the run at the mirror push. In the kill stub use `kill -9 -PGID`: dash rejects `--`.
 - **Copying to the host for tests:** set `COPYFILE_DISABLE=1` for macOS `tar`, or delete `._*` afterwards. AppleDouble files fail `test_ops_units`' unit check.
-
