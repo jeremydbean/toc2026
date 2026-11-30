@@ -1,7 +1,13 @@
 
 > **Historical reference:** This page preserves the original ToC wiki text. Use
 > the maintained [Area Building Guide](area-building-guide.md) for current room,
-> exit, sector, room-affect, and validation rules.
+> exit, sector, room-affect, and validation rules; it is the current authority.
+> The example below ends the north exit's description with the door's keyword
+> (`gates~`, then `~`). `load_rooms` reads the first tilde as the end of the
+> description, so that makes `gates` part of the description and leaves the
+> door with no keyword: write the description, `~`, then the keyword and `~`.
+> `QQ` stands for the area's vnum digits; a vnum is a plain decimal number
+> from 1 to 1,000,000.
 
 <p><font size="3">This section should be fairly self-explanatory.
 Here is an example of a room from the #ROOMS section of an area:</font></p>

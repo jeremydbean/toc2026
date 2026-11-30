@@ -1,7 +1,10 @@
 
 > **Historical reference:** This page preserves the original balancing notes.
 > Use the maintained [Area Building Guide](area-building-guide.md) and current
-> source tables when the values differ.
+> source tables when the values differ; the guide is the current authority.
+> The loader no longer fills in zero dice: a mobile written `0d0+0` for its
+> hit points comes into the world with none (`create_mobile`), so give every
+> mobile real hit, mana and damage dice.
 
 <p align="center"><font size="5"><strong><u>How to assign HP and
 DAMDICE values to Mobs</u></strong></font></p>

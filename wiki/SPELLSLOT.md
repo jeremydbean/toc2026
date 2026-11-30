@@ -1,8 +1,13 @@
 
 
-> **Historical reference:** Verify spell slots against the maintained
-> [Area Building Guide](area-building-guide.md) and current `src/const.c` before
-> creating spell-bearing objects.
+> **Historical reference:** This page preserves the original ToC wiki table.
+> The maintained [Area Building Guide](area-building-guide.md) is the current
+> authority; verify spell slots against it and `skill_table` in `src/const.c`
+> before creating spell-bearing objects. Names here are not always the
+> table's (`colour spray`, `general purpose`, `divine intervention`), and an
+> unknown slot stops the boot. Butcher (557) and bewitch weapon (558) were
+> listed at 547 and 548, the slots of animate parts and shroud, and are
+> corrected below.
 
 <table border="1">
     <tr>
@@ -247,7 +252,7 @@
     </tr>
     <tr>
         <td valign="bottom"><font face="Arial">butcher</font></td>
-        <td align="right" valign="bottom"><font face="Arial">547</font></td>
+        <td align="right" valign="bottom"><font face="Arial">557</font></td>
         <td valign="bottom"><font face="Arial">lightning bolt</font></td>
         <td align="right" valign="bottom"><font face="Arial">30</font></td>
         <td valign="bottom"><font face="Arial">frost breath</font></td>
@@ -255,7 +260,7 @@
     </tr>
     <tr>
         <td valign="bottom"><font face="Arial">bewitch weapon</font></td>
-        <td align="right" valign="bottom"><font face="Arial">548</font></td>
+        <td align="right" valign="bottom"><font face="Arial">558</font></td>
         <td valign="bottom"><font face="Arial">locate object</font></td>
         <td align="right" valign="bottom"><font face="Arial">31</font></td>
         <td valign="bottom"><font face="Arial">gas breath</font></td>

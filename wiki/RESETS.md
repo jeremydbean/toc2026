@@ -1,7 +1,13 @@
 
 > **Historical reference:** This page preserves the original ToC wiki text. Use
 > the maintained [Area Building Guide](area-building-guide.md) for current reset
-> commands, context rules, wear locations, limits, and validation.
+> commands, context rules, wear locations, limits, and validation; it is the
+> current authority. Two statements below are wrong for this game: a `-1`
+> limit is not "infinite" on an `M` reset -- `reset_area` loads a mobile only
+> while fewer than the limit exist, so `-1` (or `0`) loads nothing; only `G`
+> and `E` read `-1` as no limit, and `O` and `P` ignore their middle number.
+> And `H` is `H 0 <container vnum> <object vnum or 0> <mob vnum>`, with no
+> `G` needed after it.
 
 <p><font size="3">This is the section that installs all the
 mobiles in their various locations, equips the mobiles, locks and

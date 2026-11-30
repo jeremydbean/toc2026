@@ -2,6 +2,10 @@
 > **Historical reference:** This page preserves the original ToC wiki text. Use
 > the maintained [Area Building Guide](area-building-guide.md) for current
 > object types, values, flags, applies, examples, and validation requirements.
+> It is the current authority. Two differences matter today: an object's
+> value (cost) is now counted in **copper**, not gold (a gold piece is 10000
+> copper), and `ITEM_MONEY` takes the number of coins in value0 and the coin
+> type (0 copper, 1 silver, 2 gold, 3 platinum) in value1.
 
 <p><font size="3">The #OBJECTS section is similar to the #MOBILES
 section. However, the main difference is that the values in the

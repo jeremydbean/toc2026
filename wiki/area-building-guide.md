@@ -17,6 +17,17 @@
 > `fread_flag` is the real trap: it has no handling for a minus sign, so a
 > `-1` returns 0 *and* leaves the `-` unconsumed, shifting every field after
 > it.
+>
+> **A number past its type is malformed, never wrapped.** `fread_number`
+> and `fread_flag` refuse a value outside an `int`, and `fread_long` (an
+> object's cost) one outside a `long`; the boot stops with `Fread_number:
+> number out of range.` (or `Fread_long`/`Fread_flag`) and the file and
+> line. A record vnum outside 1 to 1,000,000 stops it too (see below).
+> `webadmin/area_reader.py` refuses the same numbers. A value that fits an
+> `int` but not a narrower field (a mobile's mana or damage dice, its level,
+> a door's lock) is not refused everywhere, so keep to the ranges this
+> guide gives.
+
 This document covers every section, every flag, every option, and every value used in area files.
 Prefer this document over the old HTML wiki files, which contain the same information in a harder-to-read format.
 
@@ -27,6 +38,7 @@ Prefer this document over the old HTML wiki files, which contain the same inform
 1. [Overview & File Structure](#overview--file-structure)
 2. [Vnum Conventions & Naming](#vnum-conventions--naming)
 3. [#AREA Section](#area-section)
+   - [#AREADATA (Areas Built In Game)](#areadata-areas-built-in-game)
 4. [#HELPS Section](#helps-section)
 5. [#MOBILES Section](#mobiles-section)
    - [Mobile Format](#mobile-format)
@@ -84,7 +96,7 @@ Prefer this document over the old HTML wiki files, which contain the same inform
 
 ---
 
-> **Cost is copper.** The cost field on an object's value line is counted in copper, not gold: a gold piece is 10000 and a silver is 100. `tools/costs_to_copper.py` converted the world in one pass and is kept for reference; new areas should be written in copper directly.
+> **Cost is copper.** The cost field on an object's value line is counted in copper, not gold: a gold piece is 10000 and a silver is 100. `tools/costs_to_copper.py` converted the world in one pass and is kept for reference; new areas should be written in copper directly. A price should be worth about forty kills of a mobile of the level that can use the item: price low-level content (below level 10) in copper and silver and run `tools/reprice_by_level.py`, which `tests/test_shop_prices.py` holds to having nothing left to change. Shops and appraisal show a price through `format_price()` (`5g 20s`).
 
 ## Overview & File Structure
 
@@ -201,6 +213,33 @@ below are a convention of that string, not separate fields.
 #AREA   { 10 25 } Drakk   City of Dresden~
 ```
 
+### #AREADATA (Areas Built In Game)
+
+An area made in game with ANEW is written by `save_area_full` (ASAVE,
+RSAVE) with a keyword header in place of `#AREA`:
+
+```
+#AREADATA
+Name { 10 25 } Drakk   My Area~
+Builders All~
+VNUMs 41000 41099
+End
+```
+
+`load_areadata` reads keyword lines until `End`: `Name` and `Builders`
+are `~`-terminated strings, `VNUMs` is the area's vnum range, and any other
+keyword's line is skipped. A range that starts below 0, ends past
+1,000,000 or runs high to low stops the boot with `Load_areadata: VNUMs
+... is not a range`. Mobiles and objects carry no area pointer, so the range is how the
+writer knows which prototypes are the area's, and MCREATE/OCREATE refuse a
+vnum outside it. Such an area lives in `area/built/`, is listed in
+`area/built/built.lst` (loaded after `area.lst`), and is buildable only
+there (`area_is_built`): a shipped file with an `#AREADATA` header loads,
+but reads as an ordinary area. The writer is the loader's exact inverse
+and writes every flag as a decimal number; edit a built area in game, not
+by hand. The player guide to building is
+[In-Game Building](building-guide.md).
+
 ---
 
 ## #HELPS Section
@@ -277,14 +316,14 @@ entirely, or every field after it shifts.
 | `S` | The letter `S` for an ordinary mobile. `M` instead means a `{ ... }` block of `A <level> <room msg>~ <victim msg>~` actions follows the material (`read_m_mob_extras`); anything else stops the boot |
 | `level` | Mob's level (1–60+) |
 | `hitroll` | Bonus to hit rolls; raised to at least `level/2` on load |
-| `HitDice` | HP formula: `NdM+X` (e.g., `5d10+550`) |
-| `ManaDice` | Mana formula: `NdM+X` (e.g., `10d20+100`) |
+| `HitDice` | HP formula: `NdM+X` (e.g., `5d10+550`); N and M are held to 0-10,000 and X to -100,000-1,000,000 on load. `0d0+0` is no hit points: nothing fills zero dice in |
+| `ManaDice` | Mana formula: `NdM+X` (e.g., `10d20+100`); each number is held to -32,768-32,767, as are the damage dice |
 | `DamDice` | Damage per hit: `NdM+X` (e.g., `2d10+7`); the bonus is raised to at least `3*level/4` on load |
 | `dam_type` | Bare-hand attack, an index into `attack_table` (see Damage Types table) |
-| `ac_pierce` | Armor class vs pierce attacks (lower = better); capped at `100 - 6*level` on load |
-| `ac_bash` | Armor class vs bash attacks (same cap) |
-| `ac_slash` | Armor class vs slash attacks (same cap) |
-| `ac_exotic` | Armor class vs exotic/magic attacks (same cap) |
+| `ac_pierce` | Armor class vs pierce attacks (lower = better), in stock ROM units; capped at `100 - 6*level` on load. A positive figure is multiplied by ten for the live mobile, still under that cap (`create_mobile`), so `8` is 80; a negative figure is used as written. The prototype keeps the file's figure (MSHOW, SET MOB, the writer) |
+| `ac_bash` | Armor class vs bash attacks (same rules) |
+| `ac_slash` | Armor class vs slash attacks (same rules) |
+| `ac_exotic` | Armor class vs exotic/magic attacks (same rules) |
 | `OFF_FLAGS` | Letter-flag bitmask: offensive capabilities (plus the race's) |
 | `IMM_FLAGS` | Letter-flag bitmask: immunities (plus the race's) |
 | `RES_FLAGS` | Letter-flag bitmask: resistances (see RES Flags for the arithmetic) |
@@ -292,7 +331,7 @@ entirely, or every field after it shifts.
 | `start_pos` | Position when first loaded (integer; see Positions) |
 | `default_pos` | Position it returns to after combat (integer; see Positions) |
 | `sex` | 0=neuter, 1=male, 2=female |
-| `wealth` | `0` rolls the coin a mobile of its level carries; any other figure is split across the denominations and capped at three times the most the level roll gives (`mob_index_set_wealth`) |
+| `wealth` | `0` rolls the coin a mobile of its level carries; any other figure N is not a sum of coins but is split into every denomination at once (N/179 platinum, N/69 gold, N/39 silver, N/29 copper, so `400` is two platinum, five gold and more) and capped at three times the most the level roll gives (`mob_index_set_wealth`, `MOB_WEALTH_CAP_ROLLS`). Prefer `0` |
 | `form` | Body form flags (letters; see FORM Flags); the race's are added |
 | `parts` | Body parts flags (letters; see PARTS Flags); the race's are added |
 | `SIZE` | One letter: T/S/M/L/H/G (see Sizes); anything else is medium |
@@ -820,7 +859,7 @@ Used for `dam_type` (mob's bare-hand attack) and a weapon's `value3`: an index i
 ### HP & Damage Reference Chart
 
 Format for HP dice: `NdM+X` where N×M is max, (N×(M+1)/2)+X is average.
-**Default AC from the chart assumes average equipment.** Adjust by ±2–4 for heavily or lightly armored mobs.
+The AC column is in area-file units: a positive figure is ten times that for the live mobile (see `ac_pierce`), a negative one as written. **Default AC from the chart assumes average equipment.** Adjust by ±2–4 for heavily or lightly armored mobs.
 
 | Lvl | HP Dice | AC | Damage Die | Lvl | HP Dice | AC | Damage Die |
 |---|---|---|---|---|---|---|---|
@@ -919,7 +958,9 @@ T
 - `E` adds an extra description (unlimited).
 - `A` adds a bonus or penalty while worn (unlimited); see Apply Types.
 - `F` is ROM's affect-bit record: an apply plus `AFF_` bits granted while
-  worn (the Master Sword's haste). Only `F A ...` is understood.
+  worn (the Master Sword's haste). Only `F A ...` is understood: any other
+  letter after `F` keeps its apply but drops its bits, with a bug line
+  logged. The bits are read with `fread_flag`, so letters work.
 - `T` adds a wear message (see Item Wear Message below).
 
 **Example weapon object:**
@@ -1211,7 +1252,7 @@ negative number (see Object Format).
 
 **Notes:**
 - `spell level` is the *casting level* of the spell, not the reader's level
-- Use `vnum spell <spell name>` in-game to get spell slot numbers, or see [Spell Slot Reference](#spell-slot-reference); the loader turns slots into skill numbers
+- Use `vnum spell <spell name>` in-game to get spell slot numbers, or see [Spell Slot Reference](#spell-slot-reference); the loader turns slots into skill numbers, and a slot no spell has stops the boot
 - Scrolls, potions, and pills can have up to 3 spells; use `0` for unused spell slots
 - Armour values are **positive** and higher is better: `apply_ac` takes each value off the wearer's armour class, three times over on the body and twice on the head, legs and about-body slots. With object level `-1`, `create_object` rolls the first three from the level the object is made at
 - A drink container's liquid comes from `value2`; the drink is poisoned by a non-zero `value3`, never by the liquid's name
@@ -1494,8 +1535,9 @@ it to mortals above level 10 (`LEVEL_NEWBIE`), through the one test,
 `newbie_room_refuses` in `src/handler.c`, and walking up to one says
 "Mud School is for newbies only". Until 2026-11-12 `can_see_room` said
 above level 5 while the rest said above 10, so a mortal of level 6 to 10
-was routed to the school and refused at its door. Staff (by trust) are
-never stopped; mobiles above the line are kept out as well.
+was routed to the school and refused at its door. Staff (immortals by
+level, `is_staff`) are never stopped; a mortal given trust is not staff
+here. Mobiles above the line are kept out as well.
 
 When `Z` is present, place a ROOM_FLAGS2 token between ROOM_FLAGS and the sector type:
 
@@ -1650,7 +1692,9 @@ M 0 41010 5 41003
 Loads mob `41010` in room `41003` while fewer than `5` of it exist in the
 whole world. Each room also stops at the number of `M` resets that name
 the same mobile and room (`fix_reset_room_limits`), so survivors do not
-pile up reset after reset.
+pile up reset after reset. The limit is not "infinite" at `-1`: a mobile
+loads only while fewer than the limit exist, so a limit of `0` or `-1`
+loads nothing (and the `G` and `E` resets after it give nothing).
 
 **G — Give Object to Mobile:**
 ```
@@ -1780,7 +1824,9 @@ becoming trapped as well.
 | `open_hr` | Hour shop opens (0–23) |
 | `close_hr` | Hour shop closes (0–23). Use `0 23` for 24-hour shop |
 
-Section ends with `0` on its own line.
+Section ends with `0` on its own line. Anything after the close hour on a
+line is a comment. A keeper vnum that names no mobile -- one not yet
+loaded counts -- stops the boot (`get_mob_index` at boot).
 
 **Example:**
 ```
@@ -1906,7 +1952,7 @@ it needs its own terminator, `#SPECIALS` included.
 
 ## Spell Slot Reference
 
-Full list of spell names and their slot numbers for use in scroll, wand, staff, potion, and pill objects.
+Spell names and their slot numbers for use in scroll, wand, staff, potion, and pill objects, as `skill_table` in `src/const.c` spells them (`colour spray`, `vengence`, `general purpose`). `load_objects` turns each slot into a skill number with `slot_lookup`; a slot no spell has stops the boot with `Slot_lookup: bad slot N.`, and `0` is an empty slot.
 
 | Spell | Slot | Spell | Slot | Spell | Slot |
 |---|---|---|---|---|---|
@@ -1918,18 +1964,18 @@ Full list of spell names and their slot numbers for use in scroll, wand, staff, 
 | blindness | 4 | frenzy | 504 | slow | 511 |
 | blizzard | 520 | frost shield | 566 | spiritual hammer | 539 |
 | burning hands | 5 | gate | 83 | stinking cloud | 552 |
-| butcher | 547 | geyser | 538 | stone skin | 66 |
+| butcher | 557 | geyser | 538 | stone skin | 66 |
 | call lightning | 6 | giant strength | 39 | summon | 40 |
 | calm | 509 | harm | 27 | sunray | 541 |
 | cancellation | 507 | haste | 502 | teleport | 2 |
 | cause critical | 63 | haven | 554 | tentacles | 556 |
 | cause light | 62 | heal | 28 | trap the soul | 530 |
 | cause serious | 64 | heat metal | 514 | vampiric touch | 529 |
-| chain lightning | 500 | holy word | 506 | vengeance | 532 |
+| chain lightning | 500 | holy word | 506 | vengence | 532 |
 | change sex | 82 | icicle | 521 | ventriloquate | 41 |
 | charm person | 7 | identify | 45 | vortex | 536 |
 | chill touch | 8 | infravision | 77 | water burst | 537 |
-| color spray | 10 | invis | 29 | waterfall | 534 |
+| colour spray | 10 | invis | 29 | waterfall | 534 |
 | cone of cold | 549 | know alignment | 58 | weaken | 68 |
 | continual light | 57 | lightning bolt | 30 | word of recall | 42 |
 | control weather | 11 | locate object | 31 | acid breath | 200 |
@@ -1939,13 +1985,13 @@ Full list of spell names and their slot numbers for use in scroll, wand, staff, 
 | create vampire | 546 | mass healing | 508 | lightning breath | 204 |
 | create water | 13 | mass invis | 69 | death ray | 563 |
 | create wraith | 545 | neutrality field | 560 | dispel breath | 524 |
-| cure blindness | 14 | bewitch weapon | 548 | general purpose ammo | 401 |
+| cure blindness | 14 | bewitch weapon | 558 | general purpose | 401 |
 | cure critical | 15 | earth travel | 528 | high explosive | 402 |
 | cure disease | 501 | embalm | 567 | ghostly presence | 562 |
 | cure light | 16 | enchant armor | 510 | shock sphere | 561 |
 | cure nightmare | 519 | enchant weapon | 24 | shroud | 548 |
-| detect evil | — | energy drain | 25 | evil eye | 540 |
-| detect good | — | faerie fire | 72 | |
+| detect evil | 18 | energy drain | 25 | evil eye | 540 |
+| detect good | 513 | faerie fire | 72 | |
 | faerie fog | 73 | | | |
 
 To look up any spell not listed here, use the in-game command: `vnum spell <spell name>`
@@ -2133,7 +2179,7 @@ S
 
 ### Reset Guidelines
 - Limit numbers for common trash mobs can be 5–10; powerful or unique mobs should be limited to 1–3.
-- Use `-1` limit sparingly — it means **infinite** respawn of that object/mob worldwide.
+- A `-1` limit means no limit (999) only on `G` and `E`; use it sparingly. On an `M` reset it loads nothing, and `O` and `P` ignore their limit.
 - Every mob that carries equipment should have `G` or `E` resets for that equipment.
 - Comment your resets generously (`*`) — it makes debugging much easier.
 

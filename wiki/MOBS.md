@@ -1,7 +1,13 @@
 
 > **Historical reference:** This page preserves the original ToC wiki text. Use
 > the maintained [Area Building Guide](area-building-guide.md) for current
-> mobile formats, flags, balancing, examples, and validation requirements.
+> mobile formats, flags, balancing, examples, and validation requirements;
+> it is the current authority. Some flag letters below no longer match
+> `src/merc.h` (`AFF2_STEALTH` is `G`, not `F`; `VULN_WOOD` is `X`, not `T`;
+> `ACT_NOPUSH` and `AFF_INFRAVISION` are now `ACT_NOSHOVE` and
+> `AFF_INFRARED`): take letters from the guide's tables, which
+> `tests/test_area_guide.py` holds to the source. The last number on the
+> position line is a wealth figure, not gold; see the guide's `wealth` row.
 
 <p align="left"><font size="3"><strong><u>Definitions</u></strong></font></p>
 

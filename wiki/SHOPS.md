@@ -2,7 +2,11 @@
 
 > **Historical reference:** This page preserves the original ToC wiki text. Use
 > the maintained [Area Building Guide](area-building-guide.md) for current shop
-> format, item types, keeper rules, and validation.
+> format, item types, keeper rules, and validation; it is the current
+> authority. The OBJECT TYPES numbers at the end of this page do not match
+> this game's for most types from 6 on (treasure is 8, armour 9, potion 10,
+> food 19, pill 26, ...): take the trade numbers from the guide's "Item Types for Shops"
+> table, which are the `ITEM_*` numbers in `src/merc.h`.
 
 <p><font size="3">If you intend on having shops in your area,
 then you will need a #SHOPS section. This section, in fact, is
