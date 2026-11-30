@@ -1212,7 +1212,7 @@ Level 2: The Moon -- the dungeon map              N
   B the guardian's chamber    T the Triforce chest
   - | an open way    + a shut door    ! the way to the guardian
   ! The way to the guardian needs a small boomerang, from Level 1's chest.
-  T The chest is locked; the guardian carries its key.
+  T The chest is locked; the guardian's death gives each of its foes a key.
 ```
 
 Between rooms it shows what is there now: an open way, a door shut now, or

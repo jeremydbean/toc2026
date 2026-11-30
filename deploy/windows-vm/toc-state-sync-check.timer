@@ -2,9 +2,9 @@
 Description=Check the player-state backup every quarter hour
 
 [Timer]
-# On the wall clock, two minutes after a sync is due (syncs fall on every
-# fifth minute), so the two no longer meet every quarter hour; a monotonic
-# timer started by a deploy alongside the sync's did (2026-10-04).
+# On the wall clock, at a fixed minute of the quarter hour, not started
+# by a deploy alongside the sync (a monotonic timer was, and the two met
+# every quarter hour, 2026-10-04). Syncs now run every minute.
 # Persistent= applies only to OnCalendar= timers.
 OnCalendar=*-*-* *:07/15:00
 OnBootSec=10min

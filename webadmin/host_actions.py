@@ -47,7 +47,7 @@ ACTIONS: Dict[str, Dict[str, Any]] = {
         "title": "Check for a deploy now",
         "description": "Runs the auto-deployer's check at once instead of waiting "
                        "up to ten minutes. It still ships only code CI passed, and "
-                       "still holds while anybody is playing.",
+                       "still holds while any mortal is playing (staff do not hold it).",
         "danger": False,
     },
     "deploy": {

@@ -408,7 +408,7 @@ void hyrule_show_map( CHAR_DATA *ch, OBJ_DATA *obj )
         toc_strlcat( out, buf, sizeof(out) );
     }
     toc_strlcat( out,
-        "  T The chest is locked; the guardian carries its key.\n\r", sizeof(out) );
+        "  T The chest is locked; the guardian's death gives each of its foes a key.\n\r", sizeof(out) );
 
     if ( !inside )
         toc_strlcat( out,
