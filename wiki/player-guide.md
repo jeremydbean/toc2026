@@ -105,16 +105,19 @@ areas
 save
 ```
 
-New characters start with the **tutorial** on: short hints tied to what
-just happened -- your first steps and Mud School's signs, picking up and
+New characters start with the **tutorial** on. It walks you through Mud School
+room by room to its end, where the educated goblin holds the Mud School
+diploma (held, it adds 10 to intelligence, wisdom and constitution), then
+gives short hints tied to what just happened -- your first steps, picking up and
 wearing gear, `consider`, `wimpy` and your first fight, kill and death,
 `train`, `practice` and `gainlist` at a new level, `walkto` and `recall`,
 the guild choice at level 3, and the optional `pkill` at level 15. One hint
 at a time, never in a fight, a `walkto` or a page of text. `tutorial next`
-shows one now, `tutorial status` your progress, `tutorial off` stops them
-and `tutorial on` picks up where you left off (characters made before it
-start with it off). While you make a character, `help` at the class or
-alignment question reads about the choices without making one.
+shows one now, `tutorial <topic>` one you have had again, `tutorial status`
+your progress, `tutorial off` stops them and `tutorial on` picks up where you
+left off (characters made before it start with it off). While you make a
+character, `help` at the class or alignment question reads about the choices
+without making one.
 
 Three small paid jobs help a first session along: `errand` lists them and
 `errand take all` takes them -- slay three of Mud School's creatures, carry
@@ -392,6 +395,9 @@ the progression state; `score` shows experience and level information.
 - `train` improves supported attributes or resources.
 - `groups` lists skill groups known or available to the character.
 - `gain`, `gainlist`, and `teachlist` expose guildmaster and trainer options.
+  `gain` spends training sessions, not practices; when you are short it says
+  what the skill costs and what you have, and `gain convert` turns ten
+  practices into one session.
 - `skills` and `spells` reflect the character's current class, guild, level,
   and learned percentages.
 
@@ -483,8 +489,9 @@ thing was worth into its own level, so raising something formidable beats
 raising a rat. Name a corpse to pick one, or name nothing and any corpse in
 the room is used.
 
-Servant strength follows your level, not the corpse's. You may have five
-skeletons, two wraiths, or one vampire standing; they share one count.
+Servant strength follows your level, not the corpse's. Your servants share a
+budget of ten: a skeleton costs 2, a wraith 5 and a vampire 10, so five
+skeletons, two wraiths, one vampire, or a wraith and two skeletons.
 
 `animate parts` (level 5) throws something dead at whoever you are fighting.
 A dismembered part in the room - the kind `butcher` leaves - is what gets
@@ -632,11 +639,13 @@ unreachable, it is probably not meant for you yet.
 `repair` works on gear you are wearing as well as gear in your pack, so you do
 not have to take a dented breastplate off to have it seen to. The smith quotes
 a price from how worn the item is and how high a level it is, in the same
-denominations the shops use, and restores the item to full condition -- armour
-values and worth included, both of which a heavy blow can file down. An item
-remembers how often it has been mended; after about two dozen repairs the next
-attempt breaks it for good, and the running count is printed every time so you
-can see it coming.
+denominations the shops use, and restores the item to full condition --
+armour values included, which blows, heat or acid can file down. `repair all`
+mends everything that needs it, cheapest first, as far as your purse goes, and
+`repair quote <item>` or `repair quote all` shows the price anywhere, free.
+Nothing is destroyed by damage or by repair: a piece worn to nothing must be
+mended before it can be worn again, and always can be. Repair never changes
+what an item sells for; a shop pays a third for a broken piece.
 
 Banks support:
 
@@ -677,7 +686,7 @@ TIME and your login say so. Some treats do something:
 | --- | --- | --- |
 | Lunar Festival | red envelope | `OPEN` it: lucky money, about three kills' coin |
 | Love is in the Air | red rose (bought) | `GIVE` it to another player: you are both blessed |
-| St. Patrick's Day | four-leaf clover | `EAT` it: the next foe you slay spills a pot of gold |
+| St. Patrick's Day | four-leaf clover | `EAT` it: a point of luck, for at least 30 hours |
 | Noblegarden | painted egg | hidden all over Dresden; `OPEN` it for a sweet, a toy or coin |
 | Midsummer | festival firework | `DROP` it: it bursts over the whole area |
 | Brewfest | festival keg | `DRINK` from it in the square, free |
@@ -685,9 +694,18 @@ TIME and your login say so. Some treats do something:
 | Day of the Dead | sugar skull | `EAT` it: see the invisible and the hidden |
 
 Clovers, candy hearts and trick-or-treat candy can be eaten even when you
-are full. Each clover is luck for one kill, three at most; eating one says
-how many you hold, a fourth is kept rather than wasted, and the luck is
-gone when you leave the game. `HELP HOLIDAYS` has the whole list.
+are full. Luck works like a spell: `affects` shows its points (three at most)
+and the hours left, it is saved when you leave, and it ends when the hours run
+out or you die. While it lasts it leans many rolls your way -- a pot of gold
+from a kill (one in ten a point), map drops, rush and emergency quests, a
+second chance at a lost gamble, fewer misfired recalls -- and nothing spends
+it. `HELP LUCK` lists them all, and `HELP HOLIDAYS` the whole calendar.
+
+In Pilgrim's Bounty a giant turkey comes once for every character of level 40
+or more who is playing (not one who is AFK or idle), carries them off to
+another part of the area and lands beside them. `kill turkey` for its feast --
+coin, roast turkey and a piece of its own gear made for your level -- or walk
+away and it leaves. `HELP GIANT TURKEY` has the details.
 
 ## Groups And Social Play
 
@@ -726,7 +744,10 @@ note ...
 
 Use `channels` to review channel state, `quiet` to hear only says and emotes,
 `deaf` to stop tells, `shout` alone to stop shouts, `ignore <name>` for a
-player, and `afk [message]` when stepping away. Read `rules` and
+player, and `afk [message]` when stepping away. A new command, a step you take
+or a tell you send clears AFK, and ten minutes without a new command marks you
+AFK anyway (a client re-sending the same few commands does not count);
+pickpockets leave AFK players alone. Read `rules` and
 `help rules` before using public channels or PK systems. Report content
 problems with `bug`, `typo`, and `idea`.
 
@@ -786,10 +807,12 @@ return portals.
   piece spends the key, and a key is lost at `quit`. `help hyrule` has the
   whole chain. An ordinary character at the top of a dungeon's band, with
   no buffs, wins about two fights in three against the first seven
-  guardians; Level 8's is a fight for two and Ganon one for three. Go well
-  above the band, or go with friends.
-- Ganon is a fight for a group, ideally with two Silver Arrows: he blinks
-  about the dark throwing fireballs no parry stops, and heals if left alone.
+  guardians; Level 8's is a fight for two and Ganon one for three or four
+  strong heroes. Go well above the band, or go with friends.
+- Ganon is a fight for three or four strong heroes, ideally with two Silver
+  Arrows: he blinks about the dark throwing fireballs no parry stops, and heals
+  if left alone. No one fighter overwhelms him: in each round of combat a
+  player, their pets with them, takes at most a fiftieth of his health.
   His Golden Key opens Zelda's chamber and the great chest there, which holds
   the ninth piece and the Master Sword, level 58, the finest blade a mortal
   can wield, which hastens its wielder.
@@ -815,8 +838,8 @@ return portals.
 - Every guardian also drops three pieces from its own table of ten or eleven,
   each the best a character of its band can find.
 - Other weapons and spells can wound Ganon, but no normal attack can kill him.
-  Normal strikes with the wielded Silver Arrow still use full weapon mastery
-  and deal at least 10% of his maximum health after defenses.
+  Normal strikes with the wielded Silver Arrow use full weapon mastery and do
+  the Arrow's own damage; it is the finishing shot, not a bigger blow.
 - The Silver Arrow requires level 54. It does not require immortal status.
 - At one hit point Ganon turns bright red, all combat with him stops, and he
   remains stunned. Keep the Silver Arrow wielded and type `shoot ganon` in his
@@ -875,6 +898,11 @@ Useful preference commands include:
 - `brief`, `compact`, and `scroll` for output density.
 - `color` for color settings.
 - `damagenumbers` for numeric combat output.
+- `screenreader` for text that reads well aloud (no colour, decorative lines or
+  box borders, every word kept), and `screenreader combat full|brief|quiet` for
+  how many blow lines you see, with it on or off.
+- `diary` for your day written down: time played, levels, kills, quests,
+  achievements and coin in and out, for the last 30 days.
 - `prompt` for prompt formatting.
 - `description` and `title` for character presentation where allowed.
 - `nosummon`, `nofollow`, `noloot`, and `wimpy` for safety preferences.

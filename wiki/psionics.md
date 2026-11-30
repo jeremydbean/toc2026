@@ -4,16 +4,16 @@ Psionics are remort powers that use mana rather than spell slots. Characters
 unlock them beginning at remort 2, which grants one random power from each of
 the four disciplines. Powers stack and are kept across later remorts: remort 3
 brings each discipline to two powers (eight in all), remort 4 to three (twelve),
-and the final remort grants all 17.
+and the final remort grants all 17. A new or returned power starts at 1% and
+opens at its own level (below); practise it from there.
 Use `skills` to see which powers the current character knows and `help
 <power>` for live syntax.
 
 ## Where To Practice
 
 Psionic powers are practiced with **Salir the Monk**, who hovers in the Study
-of the Sage in the Astral Plane (room 7599). The Astral Plane is about 17 rooms
-from the Oak Tree Square: `r w 7;open gate;w;r n 3;r e 2;r n 2;r u 2` reaches
-the area, then find the Study of the Sage.
+of the Sage in the Astral Plane (room 7599). `walkto salir` walks you to him
+from wherever you stand.
 
 ## Disciplines
 
@@ -98,18 +98,24 @@ Astral Walk, Shift, Project, Clairvoyance, and Telekinesis respect private,
 staff-only, death-trap, jail, and no-teleport rooms as appropriate. Teleporting
 and item retrieval also respect no-recall rooms. Telekinesis can retrieve only
 visible, takeable ground objects and preserves normal carry, corpse-looting,
-quest ownership, NOLOCATE, and NO_TPORT restrictions.
+quest ownership, NOLOCATE, and NO_TPORT restrictions. The one exception is a
+player's corpse you may loot: Telekinesis fetches it, whole, from anywhere but
+a jail, a dungeon or a no-recall room included.
 
 ## Immortal Granting
 
-Level 70 administrators can use:
+The creator (trust 72) can use:
 
 ```text
-grantpsi <player> [now] [skill1,skill2,...]
+grantpsi <player> [now|level] [skill1,skill2,...]
 ```
 
-Without a list, normal remort selection rules apply. With a list, names must
-be valid and comma-separated; invalid or empty selections are rejected. The
-`now` option grants immediately instead of waiting for the next level check.
+Alone it grants at the player's awakening check, the first level they gain
+from 18 to 21 (past that band it waits until they reach it again after a
+remort); `level` grants on the next level they gain, whatever it is; `now`
+grants at once. The player need not be online, and is never told: they learn
+of it when their powers awaken. Without a list, normal remort selection rules
+apply. With a list, names must be valid and comma-separated; invalid or empty
+selections are rejected.
 
 See also: [Player Guide](player-guide.md), [Player Command Reference](player-command-reference.md)

@@ -6,8 +6,8 @@ the complete world database, a FastAPI operations dashboard, Docker packaging,
 validation tools, tests, and the source data used to generate Hyrule: First
 Quest.
 
-Recounted on 2026-11-15, the checked-in world parses as **102 listed area
-files, 7,766 rooms, 2,508 mobiles, and 3,762 objects** (`../merc
+Recounted on 2026-11-30, the checked-in world parses as **102 listed area
+files, 7,766 rooms, 2,509 mobiles, and 3,767 objects** (`../merc
 --check-area` from `area/` and `scripts/area_lint.py` give the current
 figures; recount rather than copy). Player progression spans six classes, five
 playable races, four optional cross-class guilds, five remorts, questing, group
@@ -72,7 +72,8 @@ documentation.
   CPU, memory, swap, network, disk, and temperature monitoring, and a
   browser-to-MUD WebSocket bridge.
 - First-class Mudlet support with GA-framed prompts, GMCP vitals and room data,
-  an automatically installed interface, and a mapped Mud School tutorial.
+  an automatically installed interface, and a world map that shows each
+  character what they have explored.
 - Automated player snapshots, scheduled archive backups, diagnostics, native
   area validation, Python reference checks, area-health linting, and unit tests.
 - Docker, Docker Compose, Make, CMake, Windows/WSL validation, and GitHub Actions
@@ -137,11 +138,13 @@ client.
 
 Leave **Enable GMCP** and **Allow server to install script packages** enabled,
 then connect to `timesofchaos.com` port `9000` (or `localhost:9000` for a
-local server). The server automatically supplies the official package and Mud
-School map. The interface includes live health, mana, movement, and experience
-gauges plus an embedded mapper; `Room.Info` continues mapping as the character
-explores beyond the tutorial. Revisited rooms refresh their names, areas,
-terrain, and visible exits, so removed or retargeted exits do not remain stale.
+local server). The server automatically supplies the official package and its
+world map. The interface includes live health, mana, movement, and experience
+gauges plus an embedded mapper; the map shows only the rooms the character
+knows -- rooms walked into, areas whose map they hold, and Dresden, Mud School
+and Limbo -- and fills in as they explore. Revisited rooms refresh their names,
+areas, terrain, and visible exits, so removed or retargeted exits do not remain
+stale.
 
 Inside Mudlet, `tocgui off` hides the interface, `tocgui on` restores it, and
 `tocgui status` reports its version and GMCP state. Package sources, manual
@@ -221,11 +224,14 @@ For a debug sanitizer build:
 ```bash
 cmake -S . -B build-sanitize \
   -DCMAKE_BUILD_TYPE=Debug \
-  -DENABLE_SANITIZERS=ON
+  -DENABLE_SANITIZERS=ON \
+  -DTOC_BIN_DIR="$PWD/build-sanitize/bin"
 cmake --build build-sanitize
 ```
 
-The Make build writes `merc` at the repository root. CMake writes `bin/rom`.
+The Make build writes `merc` at the repository root. CMake writes `bin/rom`
+unless `TOC_BIN_DIR` names another directory, as above, so a second tree does
+not overwrite the first one's binary.
 Both must be launched with `area/` as the current directory because legacy data
 paths are relative to that directory.
 
@@ -318,9 +324,12 @@ start of the new version moves them into `state/`. A game run by hand from
 the checkout (`startup.sh`) still writes in the checkout.
 
 The game creates a player archive every four hours and a daily archive every 24
-hours, pruning archives older than 30 days. Player saves also retain up to 30
-per-character snapshots, no more often than every 30 minutes. These local
-copies are not an off-site or encrypted backup strategy.
+hours, keeping the newest six and pruning older ones past 30 days (or past its
+disk budget). Every save also keeps a per-character snapshot in
+`player/versions/`, at most one a minute: every one for a day, the newest of
+each hour for a week and of each day for a year, plus milestone copies (death,
+remort, level, restores) for at least 90 days. These local copies are not an
+off-site or encrypted backup strategy.
 
 ## Player Progression At A Glance
 
@@ -403,8 +412,8 @@ python3 -m unittest discover -s tests
 git diff --check
 ```
 
-The November 2026 baseline (recounted 2026-11-15) is 0 critical, 12 warning,
-and 1,691 informational area-health findings. The warnings are reviewed disconnected room groups; the
+The November 2026 baseline (recounted 2026-11-30) is 0 critical, 12 warning,
+and 1,697 informational area-health findings. The warnings are reviewed disconnected room groups; the
 informational backlog includes intentional and reviewable one-way exits,
 unspawned definitions, and objects without reset sources (the generated Hyrule
 guardians' drop tables are made at kill time, so each counts as a source-less

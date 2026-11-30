@@ -44,6 +44,7 @@ Many character and object lookups support a numbered keyword such as
 | `speedwalk <route>` | Follow compact lowercase routes such as `3n2e1s` |
 | `walkto <place>` | Walk to an area, a guild hall, a guildmaster or trainer, the guild clerk, or the Temple from wherever you stand, a room every half second; any other command stops you |
 | `walkto`, `walkto guilds`, `walkto trainers`, `walkto areas` | List the places `walkto` knows |
+| `walkto quest` | Walk to the area your quest is in |
 | `walkto stop` | Stop walking |
 | `enter <portal>` | Step into a portal in the room (`enter portal`); some charge or need an item |
 | `climb`, `crawl`, `jump` | Use area-defined movement features |
@@ -70,6 +71,8 @@ Contextual movement may also be attached to `push`, `pull`, `move`, `turn`,
 | `maps [all]`, `read <map>` | The maps you hold and how much of each area you have walked; `read` an area's map to learn it (the Mudlet map shows only what you know) |
 | `alignment`, `devote light/dark/balance` | Your alignment tier, its perks and how to move it; `devote` works at the Temple |
 | `achievements [view]` | Points and progress for levels, bosses, relics, crafting, economy, unusual deaths, quests, exploration, and Hyrule |
+| `redeem` | Spend achievement marks on cosmetic and convenience perks |
+| `souvenirs` | A keepsake of each area you have walked end to end; cosmetic, nothing carried |
 | `diary [yesterday \| yyyy-mm-dd \| list]` | Your day written down: time played, levels, kills, deaths, quests, achievements, skills, areas, things gained, coin in and out (the last 30 days) |
 | `equipment`, `inventory`, `worth` | Worn items, carried items, and carried coin with experience to level (`balance` shows the bank) |
 | `errand`, `errand take <1-3\|all>`, `errand abandon <1-3>`, `errand expedition [abandon]` | Three starter errands (levels 1-10, paid once) and, from level 5, a daily expedition to an area at your level |
@@ -80,6 +83,7 @@ Contextual movement may also be attached to `push`, `pull`, `move`, `turn`,
 | `lore <object>` | Inspect an item with lore knowledge |
 | `count` | Show population/count information supported by the game |
 | `time`, `weather` | World time and environmental state |
+| `holidays`, `holidays <year>`, `holidays on <yyyy-mm-dd>` | The holiday on now and this year's dates; another year's; what one day is |
 | `who`, `whois`, `wizlist` | Connected players and staff information |
 | `info`, `news`, `changes`, `motd`, `story` | Server and world notices |
 | `credits`, `rules` | Attribution and conduct rules |
@@ -91,6 +95,7 @@ Contextual movement may also be attached to `push`, `pull`, `move`, `turn`,
 | `get`, `take` | Pick up an object or retrieve it from a container |
 | `pick` | Pick a lock on a door or container; a lock that cannot be picked says so at once |
 | `put` | Place an object in a container |
+| `stash`, `stash put <item>\|all`, `stash get <item>`, `stash buy`, `stash link <character>` | Storage that survives reboots: items go in from anywhere and come out at the Temple altar; `stash buy` adds room; two of your characters may share |
 | `drop` | Drop an object, or coins: `drop 20 gold` |
 | `give` | Give an object or coins: `give 5 silver guard` |
 | `wear`, `wield`, `hold` | Equip an object; `hold` takes wands, staves and other held items (a light goes in the light slot) |
@@ -118,8 +123,9 @@ does not consume the Arrow.
 |---|---|
 | `list` | List a shop, healer, or context-specific service |
 | `buy`, `sell`, `value` | Trade with a shopkeeper; `sell` is immediate, so `value` first |
-| `repair` | Repair a worn or carried item at a smith; price in coins |
+| `repair <item>`, `repair all`, `repair quote <item>\|all` | Repair a worn or carried item at a smith, or everything you can afford, cheapest first; `quote` shows the price anywhere, free |
 | `heal` | List or buy healer services |
+| `buff [spell\|group]` | Ask Hermie, the free healer, for her spells, when she is about |
 | `donate` | Send an eligible object to donation handling |
 | `balance`, `deposit`, `withdraw` | Use a bank |
 | `exchange`, `convert` | Convert supported currency or resources |
@@ -172,7 +178,9 @@ rejected, check position and active effects with `score` and `affect`.
 | `train` | Improve supported attributes/resources |
 | `groups` | Review skill groups |
 | `gain`, `gainlist`, `teachlist` | Buy skills; list what you can learn and where; list who can practise what you know |
-| `join` | Join a guild at Melancholy the guild clerk, levels 3 to 6, one gold; a castle head adds castle members |
+| `gain convert` | Turn ten practices into one training session; `gain` spends sessions, and says what a skill costs and what you have when you are short |
+| `join` | Join a guild at Melancholy the guild clerk, levels 3 to 5, one gold; a castle head adds castle members |
+| `join switch <guild> [confirm]` | Once, first life, level 15 or below: change guild, with what only the old guild gave taken back and its cost refunded |
 | `remort` | Begin a new life at level 3 from levels 54-58 (`help remort`, `help 'remort gifts'`, `help 'remort classes'`) |
 | `outfit` | Request supported starter equipment |
 | `roll` | Use character-roll behavior where allowed |
@@ -187,9 +195,6 @@ remort thresholds and class/race restrictions.
 | `follow` | Follow another character or stop following self |
 | `group` | Review or change group membership |
 | `lfg`, `lfg on\|off`, `lfg list` | Mark yourself looking for a group for an hour; list who is looking near your level and the helpers on |
-| `join switch <guild> [confirm]` | Once, first life, level 15 or below: change guild, with what only the old guild gave taken back and its cost refunded |
-| `souvenirs` | A keepsake of each area you have walked end to end; cosmetic, nothing carried |
-| `screenreader`, `screenreader on\|off` | Text for reading aloud: no colour, no decorative lines or box borders, every word kept; saved |
 | `helper`, `helper on\|off` | From level 10, mark yourself glad to help newer players (kept between logins) |
 | `gtell` | Send a group message |
 | `report` | Say your current and maximum hit points, mana and endurance, and your experience, to the room |
@@ -211,7 +216,7 @@ remort thresholds and class/race restrictions.
 | `note` | Use the in-game note system |
 | `channels` | Review channel settings |
 | `quiet`, `deaf` | `quiet`: only says and emotes; `deaf`: no tells. `shout` alone toggles hearing shouts |
-| `ignore` | Ignore a named player |
+| `ignore <player>`, `ignore`, `ignore clear` | Stop hearing a player (up to 20; kept between logins); the same again takes them off |
 | `beep` | Staff-level or context-limited alert command |
 | `afk [message]` | Mark yourself away; tellers see your message; a new command, a step elsewhere, or a tell clears it. Ten minutes without a new command or a step of your own marks you AFK anyway. Pickpockets leave AFK players alone; `wimpy afk flee` or `wimpy afk recall` gets you out the moment you are attacked while AFK |
 
@@ -238,6 +243,8 @@ an irreversible action.
 | `brief`, `compact`, `scroll` | Control output density and paging |
 | `color` | Configure color |
 | `damagenumbers` | Toggle numeric damage display |
+| `screenreader`, `screenreader on\|off` | Text for reading aloud: no colour, no decorative lines or box borders, every word kept; saved |
+| `screenreader combat full\|brief\|quiet` | How many blow lines you get, screen reader on or off: every one, only yours and those that land on you, or only a blow that takes a tenth of your health |
 | `prompt` | Configure the command prompt |
 | `alias` | Manage server-side aliases; one may run up to ten commands separated by `;` |
 | `description`, `title` | Customize character presentation; a title you set stays through levels until `title default` |
@@ -261,7 +268,7 @@ download, but does not currently include Mudlet's automatic mapper. See the
 
 | Commands | Use |
 |---|---|
-| `save` | Save now (the game also saves about every five minutes); keys other than Hyrule's small keys, blank maps and quest recovery items are never saved |
+| `save` | Save now (the game also saves you about once a minute, every tick); keys other than Hyrule's small keys, blank maps and quest recovery items are never saved |
 | `quit` | Leave the game normally |
 | `qui` | Only a reminder: `quit` must be typed in full (`quie` is `quiet`) |
 | `password` | Change the character password |
@@ -278,7 +285,8 @@ Telnet.
 |---|---|
 | `help <topic>` | Search in-game help |
 | `adventure` | A few things you might do next, each with its command or `walkto`: Mud School, first fight, training, the guild choice, a quest, areas at your level, company. Read-only; never sent unasked |
-| `tutorial`, `tutorial on`, `tutorial off`, `tutorial next` | The new-player hints: status, turn them on or off (progress is kept), or show the next one now |
+| `adventure return` | Coming back: how long you were away, what you left under way, the next command to type, and the hints you have had |
+| `tutorial`, `tutorial on`, `tutorial off`, `tutorial next`, `tutorial <topic>` | The new-player hints: status, turn them on or off (progress is kept), show the next one now, or one you have had again |
 | `commands` | Show currently available commands |
 | `socials` | List social actions |
 | `bug` | Report incorrect behavior |

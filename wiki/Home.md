@@ -1,8 +1,8 @@
 # Times of Chaos Documentation
 
 Welcome to the maintained documentation for Times of Chaos. Recounted on
-2026-11-15, the world inventory is 102 listed area entries, 7,766 rooms, 2,508
-mobiles, and 3,762 objects; `../merc --check-area` and `scripts/area_lint.py`
+2026-11-30, the world inventory is 102 listed area entries, 7,766 rooms, 2,509
+mobiles, and 3,767 objects; `../merc --check-area` and `scripts/area_lint.py`
 give the current figures. The live game runs on Oracle Cloud (`timesofchaos.com`); see
 [Disaster Recovery](disaster-recovery.md) for deploys and recovery.
 
@@ -17,7 +17,7 @@ give the current figures. The live game runs on Oracle Cloud (`timesofchaos.com`
   purpose with important syntax and restrictions
 - [Psionics Guide](psionics.md) - all 17 powers, costs, defenses, travel
   restrictions, and remort granting rules
-- [Achievement System](achievements.md) - the full catalog of accomplishments (399 on 2026-11-12) covering points,
+- [Achievement System](achievements.md) - the full catalog of accomplishments (408 on 2026-11-30) covering points,
   levels, bosses, relics, crafting, economy, unusual deaths, and Hyrule completion
 - [Advanced Gear Comparison](gear-comparison.md) - `compare` focuses,
   percentages, profile inference, modeled stats, and limitations
@@ -41,7 +41,7 @@ give the current figures. The live game runs on Oracle Cloud (`timesofchaos.com`
   troubleshooting
 - [Operator Guide](operator-guide.md) - daily checks, diagnostics, planned
   reboot, player restore, moderation, incidents, and maintenance records
-- [Security Policy](../.github/SECURITY.md) - Telnet/DES limitations, dashboard exposure,
+- [Security Policy](../.github/SECURITY.md) - Telnet and legacy DES-hash limitations, dashboard exposure,
   token handling, hardening, reporting, and incident response
 
 ## Developers
@@ -61,8 +61,8 @@ give the current figures. The live game runs on Oracle Cloud (`timesofchaos.com`
 
 ## Area Builders
 
-- [In-Game Building Guide](building-guide.md) - building areas, rooms and
-  (as later phases land) mobiles and objects from inside the game
+- [In-Game Building Guide](building-guide.md) - building areas, rooms,
+  mobiles, objects and resets from inside the game, and the guided BUILD
 - [Area Building Guide](area-building-guide.md) - authoritative modern `.are`
   reference, all sections/flags/values, complete template, and validation
 - [Hyrule: First Quest](hyrule-area.md) - manifest/generator contract and
