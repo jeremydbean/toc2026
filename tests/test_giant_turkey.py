@@ -78,12 +78,17 @@ class TurkeySourceTests(unittest.TestCase):
         # just before it, read as typed after it (played_at >= the snatch
         # second), so the visit was not given back and the live test above
         # waited for a "left in a huff" that never came.
+        # Review, 2026-11-30: by the play count, which a step the prey's own
+        # command takes moves too, as it keeps them from auto-AFK.
         refund = self.body("static void turkey_refund_unseen(")
-        self.assertIn("prey->pcdata->afk_recent[0] != dragon_prey_line", refund)
+        self.assertIn("prey->pcdata->afk_activity != dragon_prey_line", refund)
         self.assertNotIn("played_at", refund)
         snatch = self.body("static bool dragon_snatch(")
-        self.assertIn("dragon_prey_line = prey->pcdata != NULL ? prey->pcdata->afk_recent[0] : 0;",
+        self.assertIn("dragon_prey_line = prey->pcdata != NULL ? prey->pcdata->afk_activity : 0;",
                       snatch)
+        moved = (ROOT / "src" / "act_comm.c").read_text(encoding="latin-1")
+        moved = moved[moved.index("void afk_note_moved("):]
+        self.assertIn("pc->afk_activity++;", moved[:moved.index("\n}\n")])
 
     def test_the_pop_up_timer_and_no_dragon_achievements(self) -> None:
         self.assertIn("pop-up timer", self.body("static bool spec_giant_turkey("))
@@ -241,6 +246,32 @@ class TurkeyLiveTests(unittest.TestCase):
         self.assertEqual(log.count("Giant turkey: snatched Zgobble"), 2, log[-3000:])
         self.assertEqual(log.count("their visit is given back"), 1, log[-3000:])
         self.assertRegex(saved, r"\nTurkey 20\d\d\n")
+
+    def test_a_walker_on_repeated_directions_is_at_the_keyboard(self) -> None:
+        """Review, 2026-11-30: eligibility follows the activity rules --
+        steps the player's own NORTH and SOUTH take are play, though the
+        words repeat, so a walker is not passed over as an idler."""
+        env = dict(self.ENV, TOC_TURKEY_GRACE="30", TOC_TURKEY_IDLE="12", TOC_DRAGON_WAIT="10")
+        with LiveMud(extra_env=env) as mud:
+            make(mud, "Zstrider", Levl=45, Room=SQUARE)
+            with mud.connect(timeout=120) as prey:
+                login(prey, "Zstrider", PW)
+                prey.send("north")
+                prey.drain(1.5)
+                prey.send("south")
+                # Idle past the grace: passed over, as an idler is.
+                prey.drain(36.0)
+                self.assertNotIn("GOBBLE GOBBLE GOBBLE", prey.transcript)
+                # From here every line is a repeat; only the walking is new.
+                deadline = time.time() + 120
+                i = 0
+                while time.time() < deadline and "GOBBLE GOBBLE GOBBLE" not in prey.transcript:
+                    prey.send(["north", "south"][i % 2])
+                    i += 1
+                    prey.drain(2.0)
+                self.assertIn("GOBBLE GOBBLE GOBBLE", prey.transcript, prey.transcript[-1500:])
+                prey.send("quit")
+                self.assertTrue(prey.wait_closed())
 
     def test_a_staff_turkey_is_a_show_with_no_feast(self) -> None:
         """Review, 2026-11-24: DISASTER DRAGON <player> does not use up the

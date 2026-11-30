@@ -8,6 +8,31 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-11-30 -- review fixes: notes, RESURRECTION, walking, ADVENTURE, mirror
+
+- **Notes:** a note whose text lost its closing `~` no longer swallows the
+  next note. The loader ends the text at a whole next header, so that
+  note keeps its subject and recipients. When the clean board cannot be
+  written, the original stays in place for the next boot.
+- **Board writes are checked:** if notes.txt cannot be written, NOTE SEND
+  keeps the note as a draft and says so. REPORTS REPLY, a queued reply
+  and the boot's bug_replies.dat pass post nothing and tell no one, and
+  trying again posts the note once. NOTE REMOVE leaves the note in place.
+- **RESURRECTION:** every cleric by class can now practise it at a
+  trainer, whatever their guild (it is in `cleric basics`). Learned
+  percentages and the level gate are unchanged.
+- **Walking is play:** a step that a player's own command (or their
+  WALKTO) takes counts as activity, even if they repeat the same
+  directions, and it lifts auto-AFK. Being led by a group leader, being
+  forced or being shoved does not count. The giant turkey checks the same
+  activity count.
+- **ADVENTURE** shows helpers online even when nobody near your level is
+  on.
+- **Mirror:** the state sync now pushes the exact commit it verified on
+  GitHub (the one in `last-success`), not local HEAD. Before, a public
+  branch that moved during the check left the mirror on a different
+  commit.
+
 ### 2026-11-29 -- reports, AFK, GAIN, and the Oracle stop
 
 - **Reports:** `tools/reports.py` lists players' BUG, TYPO and IDEA

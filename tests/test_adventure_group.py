@@ -81,5 +81,33 @@ class AdventureGroupTests(unittest.TestCase):
                     client.wait_closed()
 
 
+    def test_a_helper_far_above_is_company_for_a_lone_player(self) -> None:
+        """Review, 2026-11-30: helpers were only looked up when somebody near
+        the player's level was on, so a lone level 3 saw a level 35 helper
+        in LFG LIST and no company line in ADVENTURE. IGNORE either way
+        still hides them, as it does from LFG LIST."""
+        with LiveMud(extra_env=QUIET) as mud:
+            make(mud, "Zadgnew", Levl=3, Room=TEMPLE)
+            make(mud, "Zadghelp", Levl=35, Room=TEMPLE)
+            with mud.connect(timeout=120) as new, mud.connect(timeout=120) as helper:
+                login(new, "Zadgnew", PW)
+                login(helper, "Zadghelp", PW)
+                for client in (new, helper):
+                    client.sync("scroll 0")
+                self.assertNotIn("Company", adventure(new), "no helper yet, nobody near")
+                helper.must("helper on", "marked as a helper")
+                self.assertIn("Zadghelp", new.sync("lfg list"))
+                said = adventure(new)
+                self.assertIn("Company: 0 looking for a group near your level, 1 helper on.", said)
+                self.assertIn("LFG LIST names them", said)
+                new.sync("ignore zadghelp")
+                self.assertNotIn("Company", adventure(new), "an ignored helper is not company")
+                new.sync("ignore zadghelp")      # and back
+                self.assertIn("1 helper on", adventure(new))
+                for client in (new, helper):
+                    client.send("quit")
+                    client.wait_closed()
+
+
 if __name__ == "__main__":
     unittest.main()

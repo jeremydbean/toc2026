@@ -484,7 +484,8 @@ void do_quiet ( CHAR_DATA *ch, char * argument)
  * them all is play (pcdata->played_at); a repeat is not -- an anti-idle
  * trigger cycling a few commands never counts. AUTO_AFK_SECS without
  * play, out of a fight, and the game marks them AFK (pcdata->auto_afk);
- * the next new command takes it off. An AFK the player set lifts on a new
+ * the next new command takes it off, and so does a step into another room
+ * that their own command took (afk_note_moved). An AFK the player set lifts on a new
  * command or a step to another room (AFK itself excepted), and on a tell,
  * so AFK is no hiding place from pickpockets. TOC_AUTOAFK_SECS, for tests.
  */
@@ -579,6 +580,7 @@ void afk_note_command( CHAR_DATA *ch, const char *line )
                  sizeof(pc->afk_recent[0]) * ( AFK_RECENT - 1 ) );
         pc->afk_recent[0] = h;
         pc->played_at = current_time;
+        pc->afk_activity++;
     }
     if ( !IS_SET(ch->act, PLR_AFK) )
         return;
@@ -597,6 +599,31 @@ void afk_note_command( CHAR_DATA *ch, const char *line )
         afk_clear( ch );
         send_to_char( was_auto ? "Welcome back: you are no longer marked AFK.\n\r"
                                : "You are back: AFK mode removed.\n\r", ch );
+    }
+}
+
+/*
+ * A step into another room that the player's own command took (owner's
+ * review, 2026-11-30: someone walking north and south was marked AFK while
+ * they changed rooms -- the repeats were not new lines, but the walking
+ * was play). Set by the game loop around the player's own typed line, and
+ * by WALKTO's steps; a follower led along, a player FORCEd or shoved, or a
+ * client re-sending a command that goes nowhere, moves nobody here.
+ */
+CHAR_DATA *afk_typed_mover = NULL;
+
+void afk_note_moved( CHAR_DATA *ch )
+{
+    PC_DATA *pc;
+
+    if ( ch == NULL || IS_NPC(ch) || ( pc = ch->pcdata ) == NULL )
+        return;
+    pc->played_at = current_time;
+    pc->afk_activity++;
+    if ( pc->auto_afk && IS_SET(ch->act, PLR_AFK) )
+    {
+        afk_clear( ch );
+        send_to_char( "Welcome back: you are no longer marked AFK.\n\r", ch );
     }
 }
 
@@ -2310,7 +2337,11 @@ static void note_put_field( FILE *fp, const char *text )
         fputc( *text == '~' ? '-' : *text, fp );
 }
 
-void save_notes( void )
+/* True only when the board on the disk is now the board in memory. Every
+   caller that tells somebody a note went out asks first: a board that
+   could not be written said "Note sent." and the note was gone at the
+   next boot (review, 2026-11-30). */
+bool save_notes( void )
 {
     FILE *fp;
     NOTE_DATA *pnote;
@@ -2320,7 +2351,7 @@ void save_notes( void )
     if ( ( fp = fopen( NOTE_FILE ".tmp", "w" ) ) == NULL )
     {
         bug( "save_notes: cannot open " NOTE_FILE ".tmp", 0 );
-        return;
+        return false;
     }
 
     for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
@@ -2333,7 +2364,31 @@ void save_notes( void )
         fputs( "Text\n", fp );    note_put_field( fp, pnote->text );    fputs( "\n~\n\n", fp );
     }
 
-    temp_file_commit( fp, NOTE_FILE ".tmp", NOTE_FILE );
+    return temp_file_commit( fp, NOTE_FILE ".tmp", NOTE_FILE );
+}
+
+/* Take a note off the board and free it. The board is not saved here. */
+void note_unpost( NOTE_DATA *pnote )
+{
+    NOTE_DATA *prev;
+
+    if ( pnote == NULL )
+        return;
+    if ( note_list == pnote )
+        note_list = pnote->next;
+    else
+    {
+        for ( prev = note_list; prev != NULL && prev->next != pnote; prev = prev->next )
+            ;
+        if ( prev != NULL )
+            prev->next = pnote->next;
+    }
+    free_string( pnote->text );
+    free_string( pnote->subject );
+    free_string( pnote->to_list );
+    free_string( pnote->date );
+    free_string( pnote->sender );
+    free_mem( pnote, sizeof(*pnote) );
 }
 
 
@@ -2379,8 +2434,9 @@ int notes_follow_renames( void )
     for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
         if ( note_follow_renames( pnote ) )
             changed++;
-    if ( changed > 0 )
-        save_notes( );
+    if ( changed > 0 && !save_notes( ) )
+        log_string( "Notes: a rename's change to the board could not be saved yet; "
+                    "the next save of the board writes it." );
     return changed;
 }
 
@@ -2903,7 +2959,7 @@ void do_note( CHAR_DATA *ch, char *argument )
 
     if ( !str_cmp( arg, "send" ) || !str_cmp( arg, "post" ) )
     {
-        NOTE_DATA *last;
+        NOTE_DATA *last = NULL;
 
         if ( ch->pnote == NULL )
         {
@@ -2964,7 +3020,23 @@ void do_note( CHAR_DATA *ch, char *argument )
             last->next = pnote;
         }
 
-        save_notes( );
+        if ( !save_notes( ) )
+        {
+            /* Off the board again and back in their hands: told it went,
+               it was gone at the next boot; left on, a second SEND would
+               post it twice once the board could be written. */
+            if ( last != NULL && last->next == pnote )
+                last->next = NULL;
+            else if ( note_list == pnote )
+                note_list = NULL;
+            ch->pnote = pnote;
+            send_to_char( "The note board could not be saved, so your note was not sent.\n\r"
+                          "It is still your draft: NOTE SEND tries again.\n\r", ch );
+            snprintf( buf, sizeof(buf), "%s's note to %s was not sent: the board could not "
+                      "be saved.", ch->name, pnote->to_list );
+            log_string( buf );
+            return;
+        }
         send_to_char( "Note sent.\n\r", ch );
 
         /* Who wrote to whom, never what: log/ is published, and a note to
@@ -3011,6 +3083,19 @@ void do_note( CHAR_DATA *ch, char *argument )
             else
                 prev->next = pnote->next;
 
+            /* Put back where it was when the board cannot be written:
+               "removed" and back again at the next boot is no removal. */
+            if ( !save_notes( ) )
+            {
+                if ( prev == NULL )
+                    note_list = pnote;
+                else
+                    prev->next = pnote;
+                send_to_char( "The note board could not be saved, so the note is still "
+                              "there. Try again in a moment.\n\r", ch );
+                return;
+            }
+
             free_string( pnote->text );
             free_string( pnote->subject );
             free_string( pnote->to_list );
@@ -3020,7 +3105,6 @@ void do_note( CHAR_DATA *ch, char *argument )
             pnote->date = pnote->sender = NULL;
             free_mem( pnote, sizeof(*pnote) );
 
-            save_notes( );
             send_to_char( "Note removed.\n\r", ch );
             return;
         }

@@ -213,7 +213,7 @@ remort thresholds and class/race restrictions.
 | `quiet`, `deaf` | `quiet`: only says and emotes; `deaf`: no tells. `shout` alone toggles hearing shouts |
 | `ignore` | Ignore a named player |
 | `beep` | Staff-level or context-limited alert command |
-| `afk [message]` | Mark yourself away; tellers see your message; a new command, a step elsewhere, or a tell clears it. Ten minutes without a new command marks you AFK anyway. Pickpockets leave AFK players alone |
+| `afk [message]` | Mark yourself away; tellers see your message; a new command, a step elsewhere, or a tell clears it. Ten minutes without a new command or a step of your own marks you AFK anyway. Pickpockets leave AFK players alone |
 
 Some channel commands are level-gated or may be disabled by local rules.
 

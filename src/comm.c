@@ -1289,7 +1289,9 @@ void game_loop_unix( int control )
                     /* Any command but WALKTO ends a walk under way. */
                     walkto_interrupt( ch, d->incomm );
                     interp_from_alias = d->incomm_from_alias;
+                    afk_typed_mover = ch;       /* their own line: a step is play */
                     interpret( ch, d->incomm );
+                    afk_typed_mover = NULL;
                     interp_from_alias = FALSE;
                 }
             }

@@ -93,7 +93,7 @@ static bool bug_reply_posted( const char *id, const char *player )
     return false;
 }
 
-static void bug_reply_post( const char *id, const char *player, const char *text )
+static NOTE_DATA *bug_reply_post( const char *id, const char *player, const char *text )
 {
     char subject[96];
     char date[64];
@@ -130,6 +130,7 @@ static void bug_reply_post( const char *id, const char *player, const char *text
             ;
         last->next = pnote;
     }
+    return pnote;
 }
 
 /* One entry read: post it if it is due. True when a note was added. */
@@ -183,7 +184,7 @@ static bool bug_reply_entry( const char *id, const char *date, const char *playe
     }
 
     bug_reply_post( id, name, text );
-    snprintf( buf, sizeof(buf), "Bug replies: posted '%s' to %s.", id, name );
+    snprintf( buf, sizeof(buf), "Bug replies: posting '%s' to %s.", id, name );
     log_string( buf );
     return true;
 }
@@ -199,9 +200,14 @@ void bug_replies_post( void )
     size_t used = 0;
     bool in_entry = false;
     int posted = 0;
+    NOTE_DATA *tail;
 
     if ( ( fp = fopen( BUG_REPLY_FILE, "r" ) ) == NULL )
         return;
+    /* The board's last note before this pass: whatever follows it is
+       this pass's, and is taken back if the board cannot be written. */
+    for ( tail = note_list; tail != NULL && tail->next != NULL; tail = tail->next )
+        ;
     text = malloc( BUG_REPLY_TEXT );
     if ( text == NULL )
     {
@@ -252,8 +258,24 @@ void bug_replies_post( void )
 
     fclose( fp );
     free( text );
-    if ( posted > 0 )
-        save_notes( );
+    if ( posted <= 0 )
+        return;
+    if ( save_notes( ) )
+    {
+        snprintf( line, sizeof(line), "Bug replies: posted %d repl%s; the board is saved.",
+                  posted, posted == 1 ? "y" : "ies" );
+        log_string( line );
+        return;
+    }
+    /* Not on the disk: taken back off the board, so what players read is
+       what the next boot will have, and the next boot -- which finds them
+       unposted -- posts them then, once each (review, 2026-11-30). */
+    while ( ( tail != NULL ? tail->next : note_list ) != NULL )
+        note_unpost( tail != NULL ? tail->next : note_list );
+    snprintf( line, sizeof(line), "Bug replies: the board could not be saved, so %d repl%s "
+              "%s not posted; the next boot tries again.",
+              posted, posted == 1 ? "y" : "ies", posted == 1 ? "was" : "were" );
+    log_string( line );
 }
 
 /* REPORTS REPLY <player> <text>: staff answer a report from inside the
@@ -274,6 +296,7 @@ bool bug_reply_now( CHAR_DATA *staff, const char *given_id, const char *player,
     char buf[MAX_STRING_LENGTH];
     struct tm *tm_now = gmtime( &current_time );
     DESCRIPTOR_DATA *d;
+    NOTE_DATA *pnote;
     size_t i, n;
 
     why[0] = '\0';
@@ -332,8 +355,19 @@ bool bug_reply_now( CHAR_DATA *staff, const char *given_id, const char *player,
         n = strlen( body );
     toc_strlcpy( body + n, "\n\r", sizeof(body) - n );
 
-    bug_reply_post( id, name, body );
-    save_notes( );
+    pnote = bug_reply_post( id, name, body );
+    if ( !save_notes( ) )
+    {
+        /* Nobody is told of a reply the next boot would not have; off the
+           board, so trying again posts it once (review, 2026-11-30). */
+        note_unpost( pnote );
+        snprintf( buf, sizeof(buf), "Bug replies: %s's reply to %s ('%s') was not sent: the "
+                  "board could not be saved.", staff != NULL ? staff->name : "staff", name, id );
+        log_string( buf );
+        snprintf( why, why_size, "The note board could not be saved, so nothing was sent to "
+                  "%s. Try again in a moment.", name );
+        return false;
+    }
     snprintf( buf, sizeof(buf), "Bug replies: %s answered %s ('%s').",
               staff != NULL ? staff->name : "staff", name, id );
     log_string( buf );

@@ -198,6 +198,55 @@ class LiveTests(unittest.TestCase):
                         caster.send("quit")
                         caster.wait_closed()
 
+    def test_a_cleric_in_another_guild_learns_it_from_the_missionary(self) -> None:
+        """Review, 2026-11-30: at level 45 a cleric in the mage guild, with
+        practices, at the missionary of Devota could neither PRACTICE nor
+        cast it -- PRACTICE needs the spell held at 1%, and only the cleric
+        guild's group gave that. It is the cleric class's own now. No spell
+        is put in these files: what the class gives is what is tested."""
+        with LiveMud() as mud:
+            make(mud, "Zrisestaff", Levl=70, Room=TEMPLE)
+            make(mud, "Zrisemg", Levl=45, Room=TEMPLE, Cla=1, Gui=0, Prac=6,
+                 HMV="900 900 2000 2000 500 500", HMVP="900 2000 500")
+            make(mud, "Zriselow", Levl=38, Room=TEMPLE, Cla=1, Gui=0, Prac=6)
+            make(mud, "Zrisekept", Levl=45, Room=TEMPLE, Cla=1, Gui=1, Prac=6)
+            add_lines(mud, "Zrisekept", player_lines=["Sk 60 'resurrection'"])
+            make(mud, "Zrisemage", Levl=45, Room=TEMPLE, Cla=0, Gui=0, Prac=6)
+            with mud.connect(timeout=120) as staff:
+                login(staff, "Zrisestaff", PW)
+                run(staff, "scroll 0", 0.6)
+                self.assertIn("David", run(staff, "goto david", 3.0))
+                for name, check in (("Zrisemg", "learns"), ("Zriselow", "too low"),
+                                    ("Zrisekept", "kept"), ("Zrisemage", "not a cleric")):
+                    with mud.connect(timeout=120) as pc:
+                        login(pc, name, PW)
+                        run(pc, "scroll 0", 0.6)
+                        run(staff, "transfer " + name.lower(), 1.5)
+                        self.assertIn("David", run(pc, "look", 1.4), name)
+                        listed = run(pc, "practice", 3.0)
+                        tried = run(pc, "practice resurrection", 1.6)
+                        if check == "learns":
+                            self.assertRegex(listed, r"resurrection\s+1%", listed)
+                            self.assertNotIn("can't practice", tried, tried)
+                            self.assertIn("resurrection", tried)
+                            after = run(pc, "practice", 3.0)
+                            pct = re.search(r"resurrection\s+(\d+)%", after)
+                            self.assertIsNotNone(pct, after)
+                            self.assertGreater(int(pct.group(1)), 1, after)
+                            cast = run(pc, "cast resurrection", 2.0)
+                            self.assertNotIn("practice some more", cast, cast)
+                            self.assertNotIn("don't know any spells", cast, cast)
+                        elif check == "too low":
+                            self.assertIn("cannot train it until level 40", tried, tried)
+                        elif check == "kept":
+                            self.assertRegex(listed, r"resurrection\s+60%", listed)
+                        else:
+                            # Refused: by David ("the wrong class") or the spell.
+                            self.assertNotIn("You practice", tried, tried)
+                            self.assertNotRegex(listed, r"resurrection\s+\d+%", listed)
+                        pc.send("quit")
+                        self.assertTrue(pc.wait_closed())
+
     def test_titanic_and_empower_come_from_a_potion_and_a_scroll(self) -> None:
         with LiveMud() as mud:
             make(mud, "Zbrewbig", Levl=30, Room=TEMPLE, Cla=1,

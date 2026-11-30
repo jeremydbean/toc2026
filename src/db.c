@@ -2120,7 +2120,8 @@ void load_specials( FILE *fp )
  *     ~
  *
  * A field is the rest of its line up to its last tilde, and a tilde
- * inside it is read as '-'. The text runs to a line that is only "~". A
+ * inside it is read as '-'. The text runs to a line that is only "~", or
+ * to a whole next header (notes_header_at) when that "~" was lost. A
  * line between notes that is not a Sender line is the tail of a text an
  * early "~" cut short, and is put back on the note before it. A note
  * missing a field keeps an empty one. Nothing is dropped, and the boot
@@ -2240,10 +2241,91 @@ static NOTE_DATA *notes_new( void )
     return pnote;
 }
 
+/* A field line as save_notes writes it: the keyword, and a value that
+   ends in a tilde. No text line can look like that -- every writer turns
+   a tilde in a text into '-' -- so a run of them is a note's header. */
+static bool notes_field_line( const char *line, const char *word )
+{
+    size_t kw;
+    const char *end;
+
+    if ( !notes_keyword( line, word, &kw ) )
+        return false;
+    end = line + strlen( line );
+    while ( end > line && ( end[-1] == '\r' || end[-1] == ' ' || end[-1] == '\t' ) )
+        end--;
+    return end > line + kw && end[-1] == '~';
+}
+
+/* Whether lines[i] begins a whole note header: Sender, Date, Stamp (old
+   boards may lack it), To and Subject, each a field line, then a bare
+   Text. A note whose "~" was lost ran on into the next one, which was
+   read as the first one's text, and its subject and recipients were lost
+   (review, 2026-11-30). A text line that merely starts "Sender" or "To"
+   is no header: it is one line, without the tilde. */
+static bool notes_header_at( char **lines, int count, int i )
+{
+    size_t kw;
+
+    if ( i + 4 >= count || !notes_field_line( lines[i], "Sender" )
+    ||   !notes_field_line( lines[i + 1], "Date" ) )
+        return false;
+    i += 2;
+    if ( notes_keyword( lines[i], "Stamp", &kw ) )
+        i++;
+    if ( i + 2 >= count || !notes_field_line( lines[i], "To" )
+    ||   !notes_field_line( lines[i + 1], "Subject" ) )
+        return false;
+    return notes_keyword( lines[i + 2], "Text", &kw )
+        && lines[i + 2][kw + strspn( lines[i + 2] + kw, " \t\r" )] == '\0';
+}
+
+/* The whole file, a line to an entry, in *lines (count in *count). Lines
+   past the buffer are cut, and that is a mend. */
+static bool notes_read_lines( FILE *fp, char ***lines, int *count, bool *mended )
+{
+    char line[MAX_STRING_LENGTH * 2];
+    int cap = 0;
+
+    *lines = NULL;
+    *count = 0;
+    while ( fgets( line, sizeof(line), fp ) != NULL )
+    {
+        size_t n = strcspn( line, "\n" );
+        char *copy;
+
+        if ( line[n] != '\n' && !feof( fp ) )
+        {
+            int c;
+
+            *mended = true;             /* a line too long: the rest is dropped */
+            while ( ( c = getc( fp ) ) != EOF && c != '\n' )
+                ;
+        }
+        line[n] = '\0';
+        if ( *count >= cap )
+        {
+            int want = cap > 0 ? cap * 2 : 256;
+            char **grown = realloc( *lines, sizeof(char *) * (size_t) want );
+
+            if ( grown == NULL )
+                return false;
+            *lines = grown;
+            cap = want;
+        }
+        if ( ( copy = malloc( n + 1 ) ) == NULL )
+            return false;
+        memcpy( copy, line, n + 1 );
+        (*lines)[(*count)++] = copy;
+    }
+    return true;
+}
+
 void load_notes( void )
 {
     FILE *fp;
-    char line[MAX_STRING_LENGTH * 2];
+    char **lines = NULL;
+    int count = 0, i;
     NOTE_DATA *pnote = NULL, *last = NULL;
     char *text = NULL;
     size_t text_len = 0, text_cap = 0;
@@ -2253,21 +2335,23 @@ void load_notes( void )
 
     if ( ( fp = fopen( NOTE_FILE, "r" ) ) == NULL )
         return;
-
-    while ( fgets( line, sizeof(line), fp ) != NULL )
+    if ( !notes_read_lines( fp, &lines, &count, &mended ) )
     {
-        size_t n = strcspn( line, "\n" );
+        /* Out of memory reading it: the board is left on the disk as it
+           is, never rewritten from a part of it. */
+        fclose( fp );
+        for ( i = 0; i < count; i++ )
+            free( lines[i] );
+        free( lines );
+        bug( "Load_notes: out of memory reading the board; it is left as it was.", 0 );
+        return;
+    }
+    fclose( fp );
+
+    for ( i = 0; i < count; i++ )
+    {
+        const char *line = lines[i];
         size_t kw;
-
-        if ( line[n] != '\n' && !feof( fp ) )
-        {
-            int c;
-
-            mended = true;              /* a line too long: the rest is dropped */
-            while ( ( c = getc( fp ) ) != EOF && c != '\n' )
-                ;
-        }
-        line[n] = '\0';
 
         if ( in_text )
         {
@@ -2280,8 +2364,19 @@ void load_notes( void )
                     text[0] = '\0';
                 continue;
             }
-            notes_text_add( &text, &text_len, &text_cap, line, &mended );
-            continue;
+            if ( !notes_header_at( lines, count, i ) )
+            {
+                notes_text_add( &text, &text_len, &text_cap, line, &mended );
+                continue;
+            }
+            /* The next note begins and this text was never ended: it ends
+               here, and the header below is read as the note it is. */
+            notes_finish_text( pnote, text );
+            in_text = false;
+            text_len = 0;
+            if ( text != NULL )
+                text[0] = '\0';
+            mended = true;
         }
 
         if ( notes_keyword( line, "Sender", &kw ) )
@@ -2352,25 +2447,39 @@ void load_notes( void )
         notes_finish_text( pnote, text );   /* the file ended inside a text */
         mended = true;
     }
-    fclose( fp );
+    for ( i = 0; i < count; i++ )
+        free( lines[i] );
+    free( lines );
     free( text );
 
     if ( mended )
     {
         char aside[MAX_INPUT_LENGTH];
 
+        /* The file as it was is set aside, and a clean board written in
+           its place. A board that cannot be written puts the original
+           back where it was, and the next boot mends it again: never no
+           board, and never a repair reported that did not happen
+           (review, 2026-11-30). */
         snprintf( aside, sizeof(aside), "%s.malformed-%ld", NOTE_FILE, (long) current_time );
-        if ( rename( NOTE_FILE, aside ) == 0 )
-        {
-            save_notes( );
-            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
-                      "kept the file as it was in %s and wrote a clean board.",
-                      NOTE_FILE, notes, notes == 1 ? "" : "s", aside );
-        }
-        else
+        if ( rename( NOTE_FILE, aside ) != 0 )
             snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
                       "but could not set it aside (%s), so it is left as it was.",
                       NOTE_FILE, notes, notes == 1 ? "" : "s", strerror( errno ) );
+        else if ( save_notes( ) )
+            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
+                      "kept the file as it was in %s and wrote a clean board.",
+                      NOTE_FILE, notes, notes == 1 ? "" : "s", aside );
+        else if ( rename( aside, NOTE_FILE ) == 0 )
+            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
+                      "but the clean board could not be written, so the file is left as "
+                      "it was and the next boot mends it again.",
+                      NOTE_FILE, notes, notes == 1 ? "" : "s" );
+        else
+            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
+                      "but the clean board could not be written and the original could "
+                      "not be put back: it is in %s.",
+                      NOTE_FILE, notes, notes == 1 ? "" : "s", aside );
         log_string( buf );
     }
 }

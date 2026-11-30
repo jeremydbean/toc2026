@@ -858,7 +858,10 @@ static void walkto_step( CHAR_DATA *ch )
                 return;
             }
         }
+        /* The player's own walk: each step is play (act_comm.c). */
+        afk_typed_mover = ch;
         move_char( ch, move.door, false );
+        afk_typed_mover = NULL;
     }
 
     if ( ch->in_room == NULL )

@@ -8522,3 +8522,25 @@ When the owner asks about bug reports, typos or ideas:
   - `wizinfo_unpublished()` reaches staff online only. Use it for anything that says where something is right now: the dealer's arrival, and his new room when he jumps (also new), the treasure goblin's arrival, and the room where the turkey or dragon waits.
   - Past events ("slain in", "bought in") stay published.
   - The dealer moves every 45-75 s; `BLACKMARKET` shows where he is now.
+
+## Review fixes (Nov 30, 2026)
+- **`save_notes` returns bool.** It is true only when notes.txt on disk now matches memory. Check it before telling anyone a note went out:
+  - NOTE SEND puts the note back as the player's draft.
+  - NOTE REMOVE puts the note back.
+  - `bug_reply_now` (REPORTS REPLY and queued `reply|...`) takes the note off with `note_unpost` and returns false, so no one is told.
+  - `bug_replies_post` at boot takes back that pass's notes, and the next boot tries them again.
+  - `load_notes` repair puts the original file back if the clean board cannot be written.
+  - To test a failed write, make a directory at `area/notes.txt.tmp` in a disposable world (`tests/test_note_board_repair.py`).
+- **Notes loader:** the file is read into lines first. Inside a text, a whole header (`notes_header_at`: Sender, Date, optional Stamp, To and Subject lines each ending in `~`, then a bare Text line) ends a text whose `~` was lost. Body lines can never end in `~`, since every writer turns it into `-`, so the check is unambiguous.
+- **RESURRECTION** is in `cleric basics`, so `apply_class_and_guild_skills` gives every class cleric 1% at each login. The trainer test practises it at David (`goto david`, then `transfer`) with no `Sk` line injected.
+- **Activity:** `pcdata->afk_activity` counts each new command line and each step a player's own command takes.
+  - The game loop sets `afk_typed_mover` around the player's own `interpret`, and WALKTO sets it around each step.
+  - `move_char` calls `afk_note_moved` only for that character and never for a shove, so followers and FORCEd characters do not count.
+  - The turkey's unseen-visit check compares `afk_activity`.
+- **ADVENTURE:** `adventure_group` always calls `lfg_counts` when the player is not grouped, so a helper at any level shows up.
+- **toc-state-sync:**
+  - `remote_holds` checks our commit against the commit `ls-remote` showed, not the fetched tip, and sets `VERIFIED_COMMIT`. `last-success` records it, and `mirror_push` pushes it (fast-forward only).
+  - `REMOTE_COMMIT` keeps its old meaning in `last-attempt`, including on failure.
+  - The tests stub `git` in `$PATH` to move the public branch during `ls-remote`, and to kill the run at the mirror push. In the kill stub use `kill -9 -PGID`: dash rejects `--`.
+- **Copying to the host for tests:** set `COPYFILE_DISABLE=1` for macOS `tar`, or delete `._*` afterwards. AppleDouble files fail `test_ops_units`' unit check.
+

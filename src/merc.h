@@ -2691,6 +2691,10 @@ struct  pc_data
     time_t played_at;
     unsigned long afk_recent[AFK_RECENT];
     bool auto_afk;
+    /* Counts each act of play -- a new command, or a step the player's own
+       command took into another room. Something waiting to see whether
+       they answered (the giant turkey) compares it, not the clock. */
+    unsigned long afk_activity;
     long                pkills_given;
     long                pkills_received;
     time_t              achievement_earned[MAX_ACHIEVEMENTS];
@@ -3625,6 +3629,8 @@ bool toc_path_join(char *dst, size_t size, const char *dir, const char *sep,
 void    afk_note_command  ( CHAR_DATA *ch, const char *line );
 void    afk_auto_check    ( CHAR_DATA *ch );
 bool    afk_playing_within( const CHAR_DATA *ch, int seconds );
+void    afk_note_moved    ( CHAR_DATA *ch );
+extern CHAR_DATA *afk_typed_mover;
 bool    is_note_to      ( CHAR_DATA *ch, NOTE_DATA *pnote );
 int     unread_note_count ( CHAR_DATA *ch );
 int     report_line_count ( int kind );
@@ -3789,7 +3795,8 @@ void    abilities_oracle_summary ( CHAR_DATA *ch, char *out, size_t size );
 bool    is_psionic_sn   ( int sn );
 void    watch_log       ( CHAR_DATA *ch, const char *fmt, ... );
 bool    room_hides_from_log ( ROOM_INDEX_DATA *room );
-void    save_notes      ( void );
+bool    save_notes      ( void );
+void    note_unpost     ( NOTE_DATA *pnote );
 int     notes_follow_renames ( void );
 void    check_sex       ( CHAR_DATA *ch);
 void    add_follower    ( CHAR_DATA *ch, CHAR_DATA *master );

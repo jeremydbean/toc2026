@@ -471,6 +471,98 @@ exit $rc
         self.assertEqual(git("--git-dir", str(mirror), "rev-parse", "main").strip(), theirs,
                          "never forced: the mirror keeps what it had")
 
+    # --- one verified commit for both (review, 2026-11-30) -------------------
+
+    def stub_git(self, body: str) -> None:
+        """A git that runs `body` (sh) first, then the real one."""
+        stub = self.stubs / "git"
+        stub.write_text(f"#!/bin/sh\n{body}\nexec {REAL_GIT} \"$@\"\n")
+        stub.chmod(0o755)
+
+    def summary_mirror(self) -> tuple[dict, list[str]]:
+        """toc-ops-summary's own mirror check, on these receipts."""
+        import importlib.machinery
+        import importlib.util
+        path = ROOT / "deploy" / "windows-vm" / "toc-ops-summary"
+        saved = {k: os.environ.get(k) for k in ("TOC_SYNC_STATE_DIR", "TOC_MIRROR_GRACE_SEC")}
+        os.environ.update(TOC_SYNC_STATE_DIR=str(self.state), TOC_MIRROR_GRACE_SEC="0")
+        try:
+            loader = importlib.machinery.SourceFileLoader("toc_ops_summary_mirror", str(path))
+            spec = importlib.util.spec_from_loader(loader.name, loader)
+            module = importlib.util.module_from_spec(spec)
+            loader.exec_module(module)
+        finally:
+            for k, v in saved.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+        module.mirror_configured = lambda: True
+        return module.check_mirror(), module.problems
+
+    def test_a_public_branch_that_moves_during_the_check_mirrors_what_was_checked(self) -> None:
+        mirror, other = self.root / "mirror.git", self.root / "other"
+        git("clone", "-q", "--bare", str(self.bare), str(mirror))
+        git("clone", "-q", str(self.bare), str(other))
+        once = self.root / "advanced"
+        # The moment GitHub is asked, somebody else's commit lands on top.
+        self.stub_git(
+            f'if [ "$1" = ls-remote ] && [ ! -e "{once}" ]; then\n'
+            f'  touch "{once}"\n'
+            f'  {REAL_GIT} -C "{other}" pull -q origin main >/dev/null 2>&1\n'
+            f'  echo x > "{other}/theirs"\n'
+            f'  {REAL_GIT} -C "{other}" add theirs\n'
+            f'  {REAL_GIT} -C "{other}" -c user.name=o -c user.email=o@o commit -qm theirs\n'
+            f'  {REAL_GIT} -C "{other}" push -q origin HEAD:main\n'
+            'fi')
+        done = self.mirrored(f"file://{mirror}")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertTrue(once.exists(), "the branch moved during the check")
+        verified = self.success()["remote_commit"]
+        self.assertEqual(verified, self.remote_main(), "the newer commit GitHub showed")
+        got = receipt(self.state / "mirror")
+        self.assertEqual(got["result"], "ok", got)
+        self.assertEqual(got["commit"], verified, "the mirror is given the verified commit")
+        self.assertEqual(git("--git-dir", str(mirror), "rev-parse", "main").strip(), verified)
+        out, problems = self.summary_mirror()
+        self.assertTrue(out["ok"], problems)
+        self.assertEqual(out["status"], "ok")
+
+    def test_a_run_cut_off_before_the_mirror_is_caught_up_by_the_next(self) -> None:
+        mirror = self.root / "mirror.git"
+        git("clone", "-q", "--bare", str(self.bare), str(mirror))
+        self.assertEqual(self.mirrored(f"file://{mirror}").returncode, 0)
+        before = receipt(self.state / "mirror")["commit"]
+        # The next run is killed the moment it starts the mirror push: after
+        # GitHub was shown to hold the commit, before the mirror has it.
+        self.player("Zlater")
+        self.stub_git(
+            f'case "$*" in *push*{mirror}*) '
+            'kill -9 -"$(ps -o pgid= -p $$ | tr -d " ")" ;; esac')
+        env = dict(self.env, MIRROR_REMOTE=f"file://{mirror}",
+                   MIRROR_SSH_KEY=str(self.root / "key"))
+        cut = subprocess.run(["sh", str(SYNC)], env=env, capture_output=True, text=True,
+                             timeout=120, start_new_session=True)
+        self.assertNotEqual(cut.returncode, 0, "the run was cut off")
+        verified = self.success()["remote_commit"]
+        self.assertEqual(verified, self.remote_main())
+        self.assertNotEqual(verified, before)
+        self.assertEqual(receipt(self.state / "mirror")["commit"], before, "never reached")
+        time.sleep(1.1)                       # past the (zero) grace
+        out, problems = self.summary_mirror()
+        self.assertFalse(out["ok"])
+        self.assertEqual(out["status"], "behind")
+        self.assertTrue(any(verified[:12] in p for p in problems), problems)
+        # The next run, with nothing new, pushes the verified commit.
+        (self.stubs / "git").unlink()
+        done = self.mirrored(f"file://{mirror}")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual(self.attempt()["result"], "nochange")
+        self.assertEqual(receipt(self.state / "mirror")["commit"], verified)
+        self.assertEqual(git("--git-dir", str(mirror), "rev-parse", "main").strip(), verified)
+        out, problems = self.summary_mirror()
+        self.assertTrue(out["ok"], problems)
+
     def test_no_mirror_configured_writes_no_mirror_receipt(self) -> None:
         self.assertEqual(self.sync().returncode, 0)
         self.assertFalse((self.state / "mirror").exists())

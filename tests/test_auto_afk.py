@@ -15,12 +15,13 @@ from __future__ import annotations
 import time
 import unittest
 
-from live_mud import LiveMud, create_character, login, skip_reason
+from live_mud import LiveMud, create_character, login, patch_player_file, skip_reason
 
 SKIP = skip_reason()
 PW = "Zafkpass1"
 MARKED = "so you are marked AFK"
 BACK = "Welcome back: you are no longer marked AFK."
+SQUARE = 2401          # Oak Tree Square: NORTH and SOUTH walk out and back
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
@@ -96,6 +97,61 @@ class AutoAfkTests(unittest.TestCase):
                 pc.sync("south")
                 pc.sync("afk")
                 self.assertIn("You are back: AFK mode removed.", pc.sync("north"))
+
+
+    def make_at_square(self, mud, *names: str) -> None:
+        for name in names:
+            with mud.connect(timeout=120) as setup:
+                create_character(setup, name, PW)
+                setup.send("quit")
+                self.assertTrue(setup.wait_closed())
+            patch_player_file(mud, name, Room=SQUARE)
+
+    def test_walking_is_play_even_by_the_same_two_directions(self) -> None:
+        """Review, 2026-11-30: someone walking north and south was marked
+        AFK while they changed rooms -- the directions were repeats, but
+        the walking was play. A step their own command takes counts, and
+        lifts an auto-AFK; a repeat that moves nobody still does not."""
+        with LiveMud(extra_env=self.ENV) as mud:
+            self.make_at_square(mud, "Zpacer")
+            with mud.connect(timeout=120) as pc:
+                login(pc, "Zpacer", PW)
+                pc.sync("look")
+                mark = len(pc.transcript)
+                self.assertFalse(self.keep_sending(pc, ["north", "south"], 40, until=MARKED),
+                                 pc.transcript[-1500:])
+                walked = pc.transcript[mark:]
+                self.assertNotIn("Alas, you cannot go that way", walked)
+                self.assertGreater(walked.count("Oak Tree Square"), 5, walked[-1500:])
+                # Standing still on repeats: marked, as before.
+                self.assertTrue(self.keep_sending(pc, ["look", "time"], 40, until=MARKED),
+                                pc.transcript[-1500:])
+                # NORTH is a repeat, but the step it takes is play: back.
+                self.assertIn(BACK, pc.sync("north"))
+                self.assertNotIn("[*AFK*]", pc.sync("look"))
+
+    def test_being_led_is_not_play(self) -> None:
+        """A follower moved by the leader's command did not type it: only
+        the walker's own steps count."""
+        with LiveMud(extra_env=self.ENV) as mud:
+            self.make_at_square(mud, "Zleader", "Zfollower")
+            with mud.connect(timeout=120) as lead, mud.connect(timeout=120) as led:
+                login(lead, "Zleader", PW)
+                login(led, "Zfollower", PW)
+                lead.sync("look")
+                led.sync("follow zleader")
+                led.sync("look")
+                mark = len(led.transcript)
+                deadline = time.time() + 40
+                i = 0
+                while time.time() < deadline and MARKED not in led.transcript[mark:]:
+                    lead.send(["north", "south"][i % 2])
+                    lead.send("say keeping on " + str(i))
+                    i += 1
+                    led.drain(1.5)
+                self.assertIn(MARKED, led.transcript[mark:], led.transcript[-1500:])
+                self.assertIn("Oak Tree Square", led.transcript[mark:], "they were led about")
+                self.assertNotIn(MARKED, lead.transcript)
 
 
 if __name__ == "__main__":

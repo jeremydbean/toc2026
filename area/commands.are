@@ -1167,8 +1167,9 @@ command, walking somewhere, or sending a TELL or REPLY clears it.  It
 lasts only for this session.
 
 After ten minutes without a new command you are marked AFK for you; a
-client re-sending the same few commands does not count.  Your next new
-command clears that one.
+client re-sending the same few commands does not count, unless they walk
+you somewhere.  Your next new command, or a step you take, clears that
+one.
 
 While you are AFK pickpockets leave your purse alone; nothing else holds
 back.  See SHADOWMELD.

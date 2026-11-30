@@ -174,27 +174,40 @@ skip() { RESULT=skipped; REASON="$1"; echo "$1"; exit 0; }
 
 # The remote shows this commit, or one built on it: then what this run
 # holds is on GitHub. Asked of GitHub itself, never of the clone's idea of
-# the remote.
+# the remote. VERIFIED_COMMIT is the commit GitHub showed once it is shown
+# to hold ours -- checked against that commit itself, held here, and the
+# one last-success records and the mirror is given. It was checked against
+# whatever the fetch brought, which can be newer still, while the mirror
+# was given local HEAD: a public branch that moved during the check left
+# the mirror on a commit toc-ops-summary never expected (review,
+# 2026-11-30).
+VERIFIED_COMMIT=""
 remote_holds() {
     want=$1
+    VERIFIED_COMMIT=""
     seen=$(git ls-remote origin "refs/heads/$BRANCH" 2>/dev/null | cut -f1)
     [ -n "$seen" ] || return 1
     REMOTE_COMMIT=$seen
-    [ "$seen" = "$want" ] && return 0
-    git fetch --quiet origin "$BRANCH" 2>/dev/null || return 1
-    git merge-base --is-ancestor "$want" "origin/$BRANCH" 2>/dev/null
+    if [ "$seen" != "$want" ]; then
+        git fetch --quiet origin "$BRANCH" 2>/dev/null || return 1
+        git cat-file -e "$seen^{commit}" 2>/dev/null || return 1
+        git merge-base --is-ancestor "$want" "$seen" 2>/dev/null || return 1
+    fi
+    VERIFIED_COMMIT=$seen
 }
 
 record_success() {
     printf 'time=%s\ntime_utc=%s\nkind=%s\nremote_commit=%s\nlocal_commit=%s\nfiles_changed=%s\ncharacters=%s\npartial=%s\n' \
-        "$(date +%s)" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$1" "$REMOTE_COMMIT" \
+        "$(date +%s)" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$1" "$VERIFIED_COMMIT" \
         "$(git rev-parse HEAD)" "$2" "$3" \
         "$(printf '%s' "${PARTIAL%; }" | tr '\t\n' '  ')" | receipt_write last-success ||
         fail "the sync finished but its receipt could not be written"
 }
 
 # A second, private copy (owner, 2026-11-23): the commit GitHub has just
-# been shown to hold, pushed in plaintext to a private repository. Never
+# been shown to hold -- VERIFIED_COMMIT, the one last-success records, so
+# the writer and toc-ops-summary agree on what the mirror should hold --
+# pushed in plaintext to a private repository. Never
 # forced, so the mirror can only ever be behind the public copy, never
 # different from it. Best effort: a mirror that fails costs this run
 # nothing -- the public push is the backup -- but its receipt says so,
@@ -205,8 +218,11 @@ MIRROR_SSH_KEY="${MIRROR_SSH_KEY:-/srv/toc/.ssh/id_ed25519_github_mirror}"
 mirror_push() {
     [ -n "$MIRROR_REMOTE" ] || return 0
     STEP=mirror
-    m_commit=$(git rev-parse HEAD)
-    if [ ! -r "$MIRROR_SSH_KEY" ]; then
+    m_commit=$VERIFIED_COMMIT
+    if [ -z "$m_commit" ]; then
+        m_result=failed
+        m_reason="no commit verified on GitHub to mirror"
+    elif [ ! -r "$MIRROR_SSH_KEY" ]; then
         m_result=failed
         m_reason="mirror key not readable: $MIRROR_SSH_KEY"
     elif m_out=$(GIT_SSH_COMMAND="ssh -i $MIRROR_SSH_KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=4" \

@@ -3874,8 +3874,16 @@ const   struct  group_type      group_table     [MAX_GROUP]     =
     },
 
     {
+	/* RESURRECTION is every cleric's by class, whatever the guild (owner,
+	   2026-11-27): the trainers list it for a cleric anywhere, but
+	   PRACTICE needs it held at 1%, and only the cleric guild gave that.
+	   A cleric in the mage guild could neither practise nor cast it
+	   (review, 2026-11-30). The base group is applied at every login
+	   (apply_class_and_guild_skills), so it reaches clerics made before
+	   this; a percentage already learned is kept, and its level still
+	   gates practising and casting. */
 	"cleric basics",          { -1, 0, -1, -1, -1, -1 },
-	{ "mace" }
+	{ "mace", "resurrection" }
     },
 
     {

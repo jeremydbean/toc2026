@@ -215,21 +215,28 @@ static void adventure_group( CHAR_DATA *ch, DString *out, int *shown )
             mates, mates == 1 ? "" : "s" );
         adventure_line( out, shown, buf );
     }
-    else if ( near > 0 )
+    else
     {
         int looking, helpers;
 
+        /* Helpers come at any level, so they are looked up whether or not
+           anyone near the player's is on: a lone level 3 saw a level 35
+           helper in LFG LIST and no company line here (review,
+           2026-11-30). lfg_counts applies LFG LIST's own rules -- who the
+           player may see, and IGNORE either way. */
         lfg_counts( ch, ADVENTURE_NEAR, &looking, &helpers );
         if ( looking > 0 || helpers > 0 )
             snprintf( buf, sizeof(buf),
                 "* Company: %d looking for a group near your level, %d helper%s on.\n\r"
                 "  LFG LIST names them; LFG marks you as looking too.\n\r",
                 looking, helpers, helpers == 1 ? "" : "s" );
-        else
+        else if ( near > 0 )
             snprintf( buf, sizeof(buf),
                 "* Company: %d other player%s near your level %s on (WHO lists them).\n\r"
                 "  LFG marks you as looking for a group; or ask on the QUESTION channel.\n\r",
                 near, near == 1 ? "" : "s", near == 1 ? "is" : "are" );
+        else
+            return;
         adventure_line( out, shown, buf );
     }
 }

@@ -1666,6 +1666,12 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
         ch->pcdata->trail_head = (sh_int)((ch->pcdata->trail_head + 1) % TRAIL_LEN);
     }
 
+    /* Walking is play when the walker's own command did it (act_comm.c):
+       followers below, the FORCEd and the shoved are moved by somebody
+       else's. */
+    if ( ch == afk_typed_mover && !shove )
+        afk_note_moved( ch );
+
     if ( ( !IS_AFFECTED(ch, AFF_SNEAK) && !IS_AFFECTED2(ch,AFF2_STEALTH) )
     && ( IS_NPC(ch) || !IS_SET(ch->act, PLR_WIZINVIS) )
     && !shove )
