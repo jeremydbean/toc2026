@@ -1172,7 +1172,8 @@ you somewhere.  Your next new command, or a step you take, clears that
 one.
 
 While you are AFK pickpockets leave your purse alone; nothing else holds
-back.  See SHADOWMELD.
+back.  WIMPY AFK FLEE or WIMPY AFK RECALL gets you out the moment
+anything attacks you while you are away.  See SHADOWMELD.
 
 Example: afk back in ten minutes
 
@@ -4359,15 +4360,23 @@ See also: WHERE, SCORE, AFK
 0 WIMPY~
 Syntax: wimpy
         wimpy <number>
+        wimpy afk <flee|recall|off>
 
 When a blow leaves you below your wimpy hit points, you try to FLEE by
 yourself, unless you are still lagged from a command of your own or from
 a bash or trip.  WIMPY alone sets it to a fifth of your maximum hit
 points; a number may be anything from 0 to half your maximum.
 
+WIMPY AFK says what happens if anything attacks you while you are AFK:
+FLEE flees at once, whatever your hit points and with no wait; RECALL
+recalls at once; OFF does nothing.  They follow the usual rules: a flee
+that fails is tried again at the next blow, a recall from a fight costs
+what RECALL costs, and a room that blocks recall still blocks it.  It is
+saved with your character.  WIMPY AFK alone shows your setting.
+
 Some creatures are wimpy too.
 
-See also: FLEE, RECALL, SCORE
+See also: FLEE, RECALL, AFK, SCORE
 ~
 
 0 !~

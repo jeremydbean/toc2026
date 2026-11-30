@@ -136,7 +136,7 @@ bank commands require the appropriate NPC or room.
 | `murder` | Attack a player; the victim yells and it is logged. `mur`/`murde` only say to type it in full |
 | `cast` | Cast a known spell |
 | `flee` | Attempt to escape combat |
-| `wimpy` | Set automatic flee threshold |
+| `wimpy [number]`, `wimpy afk flee`, `recall` or `off` | Set automatic flee threshold; what to do if attacked while AFK |
 | `rescue` | Attempt to redirect an ally's opponent |
 | `backstab`, `bs` | Thief-style opening attack when available |
 | `bash`, `trip`, `dirt`, `disarm`, `kick` | Common physical control and attacks |
@@ -213,7 +213,7 @@ remort thresholds and class/race restrictions.
 | `quiet`, `deaf` | `quiet`: only says and emotes; `deaf`: no tells. `shout` alone toggles hearing shouts |
 | `ignore` | Ignore a named player |
 | `beep` | Staff-level or context-limited alert command |
-| `afk [message]` | Mark yourself away; tellers see your message; a new command, a step elsewhere, or a tell clears it. Ten minutes without a new command or a step of your own marks you AFK anyway. Pickpockets leave AFK players alone |
+| `afk [message]` | Mark yourself away; tellers see your message; a new command, a step elsewhere, or a tell clears it. Ten minutes without a new command or a step of your own marks you AFK anyway. Pickpockets leave AFK players alone; `wimpy afk flee` or `wimpy afk recall` gets you out the moment you are attacked while AFK |
 
 Some channel commands are level-gated or may be disabled by local rules.
 

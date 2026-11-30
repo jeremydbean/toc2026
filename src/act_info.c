@@ -4544,13 +4544,65 @@ void do_practice(CHAR_DATA *ch, char *argument)
 /*
  * 'Wimpy' originally by Dionysos.
  */
+/* WIMPY AFK <flee|recall|off>: what to do when attacked while AFK. */
+static void wimpy_afk( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH];
+    static const char *const said[] = { "nothing", "flee", "recall" };
+
+    if ( IS_NPC(ch) || ch->pcdata == NULL )
+    {
+        send_to_char( "Only players can set that.\n\r", ch );
+        return;
+    }
+    one_argument( argument, arg );
+    if ( arg[0] == '\0' )
+    {
+        char buf[MAX_STRING_LENGTH];
+
+        snprintf( buf, sizeof(buf), "Attacked while AFK, you %s.\n\r"
+                  "WIMPY AFK FLEE, WIMPY AFK RECALL or WIMPY AFK OFF changes it.\n\r",
+                  ch->pcdata->afk_escape == 0 ? "do nothing"
+                  : said[ch->pcdata->afk_escape] );
+        send_to_char( buf, ch );
+        return;
+    }
+    if ( !str_prefix( arg, "flee" ) )
+    {
+        ch->pcdata->afk_escape = AFK_ESCAPE_FLEE;
+        send_to_char( "If anything attacks you while you are AFK, you will flee at once.\n\r", ch );
+    }
+    else if ( !str_prefix( arg, "recall" ) )
+    {
+        ch->pcdata->afk_escape = AFK_ESCAPE_RECALL;
+        send_to_char( "If anything attacks you while you are AFK, you will recall at once\n\r"
+                      "(from a fight that costs what RECALL costs).\n\r", ch );
+    }
+    else if ( !str_cmp( arg, "off" ) || !str_cmp( arg, "none" ) )
+    {
+        ch->pcdata->afk_escape = 0;
+        send_to_char( "Attacked while AFK, you will do nothing.\n\r", ch );
+    }
+    else
+    {
+        send_to_char( "Syntax: wimpy afk <flee|recall|off>\n\r", ch );
+        return;
+    }
+    save_char_obj( ch );
+}
+
 void do_wimpy( CHAR_DATA *ch, char *argument )
 {
     char buf[MAX_STRING_LENGTH];
     char arg[MAX_INPUT_LENGTH];
     int wimpy;
 
-    one_argument( argument, arg );
+    argument = one_argument( argument, arg );
+    if ( !str_cmp( arg, "afk" ) )
+    {
+        wimpy_afk( ch, argument );
+        return;
+    }
 
     if ( arg[0] == '\0' )
 	wimpy = ch->max_hit / 5;

@@ -2448,16 +2448,17 @@ void char_update( void )
  * dead, and connected but idle -- so it is the one place the answer
  * is worked out.
  *
- * Nobody gets less than a quarter of an hour. The old three minutes
- * was not long enough to answer a door, and players were losing
- * sessions to it. A minute is added per IDLE_LEVELS_PER_TICK levels
- * on top of that, so the rope grows with the character:
+ * Nobody gets less than half an hour. The old three minutes was not
+ * long enough to answer a door, and players were losing sessions to
+ * it; the owner doubled the whole table on 2026-11-30. Two minutes are
+ * added per IDLE_LEVELS_PER_TICK levels on top of that, so the rope
+ * grows with the character:
  *
  *   level     1   20   40   50   59
- *   minutes  15   19   23   25   26
+ *   minutes  30   38   46   50   52
  *
  * The third remort doubles the result, which is its named gift, and
- * is why a level 56 sits at 52 rather than 26. Remorting lengthens
+ * is why a level 56 sits at 104 rather than 52. Remorting lengthens
  * the rope through level as well, because levels 54 to 59 exist only
  * by remorting.
  *
@@ -2473,7 +2474,7 @@ int idle_purge_ticks( CHAR_DATA *ch )
         return LINKDEAD_PURGE_TICKS;
 
     ticks = LINKDEAD_PURGE_TICKS
-          + URANGE( 0, ch->level, MAX_LEVEL ) / IDLE_LEVELS_PER_TICK;
+          + IDLE_TICKS_PER_STEP * ( URANGE( 0, ch->level, MAX_LEVEL ) / IDLE_LEVELS_PER_TICK );
 
     if ( ch->pcdata->num_remorts >= REMORTS_FOR_LONG_IDLE )
         ticks *= 2;

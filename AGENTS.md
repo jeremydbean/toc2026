@@ -8543,3 +8543,11 @@ When the owner asks about bug reports, typos or ideas:
   - `REMOTE_COMMIT` keeps its old meaning in `last-attempt`, including on failure.
   - The tests stub `git` in `$PATH` to move the public branch during `ls-remote`, and to kill the run at the mirror push. In the kill stub use `kill -9 -PGID`: dash rejects `--`.
 - **Copying to the host for tests:** set `COPYFILE_DISABLE=1` for macOS `tar`, or delete `._*` afterwards. AppleDouble files fail `test_ops_units`' unit check.
+
+## Idle timeout and WIMPY AFK (Nov 30, 2026)
+- **Idle timeout:** `idle_purge_ticks` is `LINKDEAD_PURGE_TICKS` (30) + `IDLE_TICKS_PER_STEP` (2) × level/`IDLE_LEVELS_PER_TICK` (5). It is doubled at `REMORTS_FOR_LONG_IDLE`, and immortals are exempt. `tests/test_shadowmeld.py` pins the table.
+- **WIMPY AFK:**
+  - `pcdata->afk_escape` is 0, `AFK_ESCAPE_FLEE` or `AFK_ESCAPE_RECALL`, saved as `WimpAfk`.
+  - `afk_escape_attack(victim, attacker)` in `act_comm.c` is called at the top of `multi_hit` (before the swings, because a parried blow never reaches `damage()`). It is also called in `damage()` in place of the ordinary wimpy check, for spells.
+  - For FLEE it calls `set_fighting` first if the victim is not fighting yet, then runs the normal `do_flee` or `do_recall`. AFK stays on.
+  - `tests/test_afk_escape.py`.

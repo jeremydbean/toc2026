@@ -8,6 +8,17 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-11-30 -- longer idle time, WIMPY AFK
+
+- **Idle timeout doubled (owner):** 30 minutes at level 1, plus 2 per 5
+  levels (level 50: 50 minutes, level 59: 52), still doubled at the third
+  remort.
+- **WIMPY AFK (owner):** `wimpy afk flee`, `wimpy afk recall` or `wimpy
+  afk off`. An AFK player who chose FLEE or RECALL does it the moment
+  anything attacks them, before the round's swings land, even if a blow
+  would have been parried. FLEE and RECALL keep their usual rules. The
+  setting is saved with the character (`WimpAfk`).
+
 ### 2026-11-30 -- review fixes: notes, RESURRECTION, walking, ADVENTURE, mirror
 
 - **Notes:** a note whose text lost its closing `~` no longer swallows the

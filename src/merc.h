@@ -299,6 +299,8 @@ typedef enum
 #define MAX_VNUM               1000000
 #define MAX_SOCIALS             512
 #define MAX_SKILL               234
+#define AFK_ESCAPE_FLEE   1     /* WIMPY AFK FLEE */
+#define AFK_ESCAPE_RECALL 2     /* WIMPY AFK RECALL */
 #define AFK_RECENT 6            /* commands remembered; repeats of these are not play */
 #define AUTO_AFK_SECS 600        /* no new command this long: marked AFK */
 #define TRAIL_LEN               10
@@ -394,13 +396,15 @@ typedef enum
  *
  * This is the floor, for a level 1: it was 3, which is three minutes
  * to answer a door or read a message, and short enough that players
- * were losing sessions to it. One minute is added per
- * IDLE_LEVELS_PER_TICK levels on top, and the third remort doubles
- * the result. idle_purge_ticks() is the only place that works any of
- * it out.
+ * were losing sessions to it; then 15. IDLE_TICKS_PER_STEP minutes are
+ * added per IDLE_LEVELS_PER_TICK levels on top, and the third remort
+ * doubles the result. Owner, 2026-11-30: "let's double those across
+ * the board" -- 30 and 2 were 15 and 1. idle_purge_ticks() is the only
+ * place that works any of it out.
  */
-#define LINKDEAD_PURGE_TICKS    15
+#define LINKDEAD_PURGE_TICKS    30
 #define IDLE_LEVELS_PER_TICK    5
+#define IDLE_TICKS_PER_STEP     2
 
 /*
  * Remort gifts, by the count a character has (a remort taken at level
@@ -2695,6 +2699,10 @@ struct  pc_data
        command took into another room. Something waiting to see whether
        they answered (the giant turkey) compares it, not the clock. */
     unsigned long afk_activity;
+    /* WIMPY AFK (owner, 2026-11-30): what an AFK player does the moment
+       something attacks them -- AFK_ESCAPE_FLEE or _RECALL, 0 for
+       nothing. Saved ("WimpAfk"). */
+    int afk_escape;
     long                pkills_given;
     long                pkills_received;
     time_t              achievement_earned[MAX_ACHIEVEMENTS];
@@ -3630,6 +3638,7 @@ void    afk_note_command  ( CHAR_DATA *ch, const char *line );
 void    afk_auto_check    ( CHAR_DATA *ch );
 bool    afk_playing_within( const CHAR_DATA *ch, int seconds );
 void    afk_note_moved    ( CHAR_DATA *ch );
+bool    afk_escape_attack ( CHAR_DATA *victim, CHAR_DATA *attacker );
 extern CHAR_DATA *afk_typed_mover;
 bool    is_note_to      ( CHAR_DATA *ch, NOTE_DATA *pnote );
 int     unread_note_count ( CHAR_DATA *ch );

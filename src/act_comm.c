@@ -627,6 +627,53 @@ void afk_note_moved( CHAR_DATA *ch )
     }
 }
 
+/*
+ * WIMPY AFK (owner, 2026-11-30: "allow AFK players to set an instant
+ * 'wimpy' allowing them, if attacked, to either flee automatically or
+ * recall (let them choose)"). Called from damage() for every blow,
+ * missed or landed, that someone else aims at a player. An AFK player
+ * who chose FLEE flees at once, with no wait to run out first; one who
+ * chose RECALL recalls. Each is the ordinary command with its ordinary
+ * rules: a flee can fail, and is tried again at the next blow; a recall
+ * from a fight costs what RECALL costs, and a room that forbids recall
+ * forbids it here. AFK stays on -- they are still away. True when it
+ * tried, so the ordinary wimpy is not tried on top of it.
+ */
+extern void set_fighting( CHAR_DATA *ch, CHAR_DATA *victim );   /* fight.c */
+
+bool afk_escape_attack( CHAR_DATA *victim, CHAR_DATA *attacker )
+{
+    ROOM_INDEX_DATA *was_in;
+    int escape;
+
+    if ( victim == NULL || attacker == NULL || victim == attacker || IS_NPC(victim)
+    ||   victim->pcdata == NULL || !IS_SET(victim->act, PLR_AFK)
+    ||   ( escape = victim->pcdata->afk_escape ) == 0
+    ||   victim->hit <= 0 || victim->position <= POS_STUNNED
+    ||   ( was_in = victim->in_room ) == NULL )
+        return false;
+
+    if ( escape == AFK_ESCAPE_FLEE )
+    {
+        /* The first swing comes before the victim is fighting back, and
+           FLEE needs someone to flee from. */
+        if ( victim->fighting == NULL )
+        {
+            if ( attacker->in_room != was_in )
+                return false;
+            set_fighting( victim, attacker );
+        }
+        send_to_char( "{0BAttacked while you are AFK: you flee (WIMPY AFK).{00\n\r", victim );
+        do_flee( victim, "" );
+    }
+    else
+    {
+        send_to_char( "{0BAttacked while you are AFK: you recall (WIMPY AFK).{00\n\r", victim );
+        do_recall( victim, "" );
+    }
+    return true;
+}
+
 bool afk_playing_within( const CHAR_DATA *ch, int seconds )
 {
     return ch != NULL && !IS_NPC(ch) && ch->pcdata != NULL

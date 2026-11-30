@@ -978,6 +978,12 @@ void multi_hit( CHAR_DATA *ch, CHAR_DATA *victim, int dt )
 	   return;
     }
 
+    /* WIMPY AFK: before the round's swings, so a blow that is parried,
+       blocked or dodged -- which never reaches damage() -- is still an
+       attack the AFK player gets out of. */
+    if ( afk_escape_attack( victim, ch ) && victim->in_room != ch->in_room )
+	return;
+
     if (IS_NPC(ch))
     {
 	mob_hit(ch,victim,dt);
@@ -2525,7 +2531,11 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 	    do_flee( victim, "" );
     }
 
-    if ( !IS_NPC(victim)
+    /* WIMPY AFK: an AFK player who chose it is gone the moment anything
+       attacks them, without the wait an ordinary wimpy keeps. */
+    if ( afk_escape_attack( victim, ch ) )
+	;
+    else if ( !IS_NPC(victim)
     &&   victim->hit > 0
     &&   victim->hit <= victim->wimpy
     &&   victim->wait < PULSE_VIOLENCE / 2 )

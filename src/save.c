@@ -1531,6 +1531,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	ch->armor[0],ch->armor[1],ch->armor[2],ch->armor[3]);
     if (ch->wimpy !=0 )
 	fprintf( fp, "Wimp  %d\n",	ch->wimpy	);
+    if ( ch->pcdata != NULL && ch->pcdata->afk_escape != 0 )
+	fprintf( fp, "WimpAfk %d\n", ch->pcdata->afk_escape );
     fprintf( fp, "Attr %d %d %d %d %d\n",
 	ch->perm_stat[STAT_STR],
 	ch->perm_stat[STAT_INT],
@@ -5234,6 +5236,15 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 		int value = fread_number( fp );
 
 		ch->wimpy = URANGE( 0, value, POOL_MAX );
+		fMatch = true;
+		break;
+	    }
+	    if ( !str_cmp( word, "WimpAfk" ) )
+	    {
+		int value = fread_number( fp );
+
+		ch->pcdata->afk_escape = value == AFK_ESCAPE_FLEE || value == AFK_ESCAPE_RECALL
+		                       ? value : 0;
 		fMatch = true;
 		break;
 	    }

@@ -214,9 +214,10 @@ class ShadowmeldSourceTests(unittest.TestCase):
                         body.index("shadowmeld_break"))
 
     def test_the_idle_rope_is_a_quarter_hour_and_grows_with_level(self) -> None:
-        """Nobody gets less than fifteen minutes.
+        """Nobody gets less than thirty minutes.
 
-        Three was not long enough to answer a door. Level drives the
+        Three was not long enough to answer a door; fifteen became thirty
+        when the owner doubled the table (2026-11-30). Level drives the
         rest, and the third remort's named gift still doubles the
         result. The clamp matters: level comes out of a player file.
         """
@@ -229,17 +230,19 @@ class ShadowmeldSourceTests(unittest.TestCase):
         self.assertIn("URANGE( 0, ch->level, MAX_LEVEL )", body)
 
         merc = (ROOT / "src" / "merc.h").read_text(encoding="latin-1")
-        self.assertIn("#define LINKDEAD_PURGE_TICKS    15", merc)
+        self.assertIn("#define LINKDEAD_PURGE_TICKS    30", merc)
         self.assertIn("#define IDLE_LEVELS_PER_TICK    5", merc)
+        self.assertIn("#define IDLE_TICKS_PER_STEP     2", merc)
+        self.assertIn("IDLE_TICKS_PER_STEP", body)
 
         # The table the comment promises, worked the same way.
         def rope(level: int, remorts: int = 0) -> int:
-            ticks = 15 + min(max(level, 0), 70) // 5
+            ticks = 30 + 2 * (min(max(level, 0), 70) // 5)
             return ticks * 2 if remorts >= 3 else ticks
 
         self.assertEqual([rope(n) for n in (1, 20, 40, 50, 59)],
-                         [15, 19, 23, 25, 26])
-        self.assertEqual(rope(56, 3), 52)
+                         [30, 38, 46, 50, 52])
+        self.assertEqual(rope(56, 3), 104)
         # Monotonic: a later life is never shorter than an earlier one.
         ropes = [rope(53 + n, n) for n in range(6)]
         self.assertEqual(ropes, sorted(ropes), ropes)
