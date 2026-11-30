@@ -2159,7 +2159,7 @@ static bool typed_line_whole( const char *line )
 {
     static const char * const whole[] =
     {
-        "alias", "unalias", "password", "resetpwd", "delete", "remort", NULL
+        "alias", "unalias", "password", "resetpwd", "delete", "remort", "pkill", NULL
     };
     char word[MAX_INPUT_LENGTH];
     int i;

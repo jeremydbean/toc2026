@@ -4114,8 +4114,10 @@ log* (movement) and *must never be written down* (`password`,
 `resetpwd`, `delete`). Only the second is a rule, and reading both off
 the one flag was itself the second bug: `command_hides_arguments()` in
 `interp.c` now holds the secrecy list -- `password`, `resetpwd`,
-`delete`, `delet`, and `remort`, whose syntax is
-`remort <password> <class> <guild> <race>` -- while `LOG_NEVER` goes
+`delete`, `delet`, `remort`, whose syntax is
+`remort <password> <class> <guild> <race>`, `pkill` (confirmed with the
+password; missing until 2026-11-30, so a watched player's PKILL line was
+logged whole) and `alias` -- while `LOG_NEVER` goes
 on meaning only "keep it out of the global log". Before that split,
 every step a watched character took logged
 `south (arguments withheld)`, claiming something was hidden where

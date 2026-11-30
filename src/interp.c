@@ -726,8 +726,11 @@ static bool command_hides_arguments( const char *name )
        "alias <name>" answers with the body. Logging it wrote a tell's
        words or a password into the published journal (audit,
        2026-10-21). */
+    /* PKILL too: it is confirmed with the character's password
+       (do_pkill), and was missing here -- a watched player's PKILL line,
+       password and all, went to toc.log and play.tsv (review, 2026-11-30). */
     static const char * const secret[] =
-    { "password", "resetpwd", "delete", "delet", "remort", "alias", NULL };
+    { "password", "resetpwd", "delete", "delet", "remort", "pkill", "alias", NULL };
     int i;
 
     if ( name == NULL )
@@ -1358,7 +1361,7 @@ static bool command_lean_refused( int cmd )
 {
     static const char *const never[] =
     {
-        "quit", "delete", "delet", "remort", "password", "resetpwd",
+        "quit", "delete", "delet", "remort", "password", "resetpwd", "pkill",
         "sacrifice", "junk", "suicide", NULL
     };
     int i;

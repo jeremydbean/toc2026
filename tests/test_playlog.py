@@ -59,12 +59,46 @@ class PlaylogSourceTests(unittest.TestCase):
         interp = source("interp.c")
         self.assertIn("privacy != LINE_PUBLIC, false );", interp)
         # ALIAS bodies hold any command, and AT/FORCE/ORDER carry one.
-        self.assertIn('"remort", "alias", NULL', interp)
+        self.assertIn('"remort", "pkill", "alias", NULL', interp)
         for wrapper in ('"at"', '"force"', '"order"'):
             self.assertIn(wrapper, interp[interp.index("static int line_privacy("):])
         playlog = source("playlog.c")
         self.assertIn('secret ? "(withheld)" : reply', playlog)
         self.assertIn("room_hides_from_log( ch->in_room )", playlog)
+
+    def test_every_command_taking_a_password_hides_it(self) -> None:
+        """Review, 2026-11-30: PKILL is confirmed with the password and was
+        not on the secret list, so a watched player's PKILL line reached the
+        published logs. Every command whose handler checks a typed password
+        against the character's must be on all three lists: the secret one
+        (logs), the typed line kept whole (no split at ';') and the one no
+        abbreviation is leaned onto."""
+        import re as _re
+        interp = source("interp.c")
+        pairs = _re.findall(r'\{\s*"([a-z]+)",\s*(do_[a-z_]+),', interp)
+        sources = "".join(source(f.name) for f in sorted((ROOT / "src").glob("*.c")))
+        taking = set()
+        for fn in {fn for _, fn in pairs}:
+            m = _re.search(r"\nvoid " + fn + r"\s*\([^)]*\)\s*\{", sources)
+            if m is None:
+                continue
+            body = sources[m.end():sources.index("\n}\n", m.end())]
+            if _re.search(r"password_matches\(\s*(arg\w*|argument)\s*,\s*ch->pcdata->pwd", body):
+                taking.add(fn)
+        takers = {name for name, fn in pairs if fn in taking}
+        self.assertTrue({"password", "delete", "remort", "pkill"} <= takers, takers)
+        secret = interp[interp.index("static bool command_hides_arguments("):]
+        secret = secret[:secret.index("NULL };")]
+        lean = interp[interp.index("static bool command_lean_refused("):]
+        lean = lean[:lean.index("NULL")]
+        comm = source("comm.c")
+        whole = comm[comm.index("static bool typed_line_whole("):]
+        whole = whole[:whole.index("NULL")]
+        for name in sorted(takers):
+            self.assertIn('"%s"' % name, secret, name + " logs its password")
+            self.assertIn('"%s"' % name, lean, name + " can be reached by leaning")
+        for name in sorted(takers - {"delet"}):
+            self.assertIn('"%s"' % name, whole, name + " is split at ';'")
 
     def test_wizinvis_staff_are_never_written(self) -> None:
         code = source("playlog.c")

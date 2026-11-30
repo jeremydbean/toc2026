@@ -24,11 +24,18 @@ disclosure.
 The actively maintained target is the current `main` branch. Historical
 revisions and archived utilities may retain known legacy weaknesses.
 
-Current `password`, deletion guard/full command, `pkill`, `remort`, and
-`resetpwd` entries are registered `LOG_NEVER` so their arguments are blanked
-before command logging and snoop output. Treat logs from older revisions as
-potentially containing remort or staff-reset passwords and restrict or purge
-them according to incident/data-retention policy.
+The arguments of `password`, `resetpwd`, `delete`/`delet`, `remort`,
+`pkill` and `alias` are never written to the watch log or the play journal:
+only the command's name is (`command_hides_arguments` in `src/interp.c`;
+`tests/test_playlog.py` fails on any command that checks a typed password
+and is missing from the list). Every `LOG_NEVER` entry -- those and the
+movement commands -- also has its arguments blanked before the global
+command log and snoop output. Until 2026-11-30 `pkill`, which is confirmed
+with the password, was not on the list, so a watched player's PKILL line
+was logged whole. Treat logs
+from older revisions as potentially containing remort or staff-reset
+passwords and restrict or purge them according to incident/data-retention
+policy.
 
 ## Known Security Limitations
 
@@ -85,16 +92,21 @@ Increasing with warning"):
 
 - Every wrong password says how many more the address may make within 15
   minutes and how long the lockout will be.
-- Five within 15 minutes lock the address out, refused before the greeting:
+- Five within any 15 minutes (a rolling window: each failure leaves it 15
+  minutes after it was made) lock the address out, refused before the
+  greeting:
   15 minutes the first time, then 1 hour, 6 hours, 1 day and 7 days for
   each further lockout within a week. An address a player has logged in
   from in the last 90 days is locked out for an hour at most, so a
   forgotten password cannot shut a household out for a week.
 - Lockouts and their history are kept in `log/login_lockouts.tsv` and read
-  at boot: a reboot or a deploy does not lift them.
-- A successful login clears the count only when every failure counted was
-  for that same character; logging into one's own character between
-  guesses at another's resets nothing.
+  at boot: a reboot or a deploy does not lift them. A file that is there and
+  cannot be read whole is never written over; lockouts are then kept in
+  memory until a boot reads it.
+- A successful login forgives only the failures in the window that named
+  the character that logged in; every failure at another character still
+  counts, so logging into one's own character between guesses at another's
+  resets nothing.
 - Failures are also counted per character across addresses: the character
   is told at their next login how many attempts were made and from how
   many addresses, and staff get a WizInfo when one character draws ten in
@@ -126,8 +138,9 @@ game now (`src/connguard.c`, owner's rules of 2026-11-06):
 
 - pauses an address **no player has logged in from in the last 90 days**
   for six hours after six connections in six hours that reach no password
-  prompt, or twenty in a minute, doubling for each pause in a week, to
-  seven days. Since 2026-11-13 a paused address is **reset at connect with
+  prompt, or twenty in a minute, doubling for each pause in the last 30
+  days, to 30 days (a week and a week until 2026-11-24). Since 2026-11-13
+  a paused address is **reset at connect with
   no reply**, as a closed port answers (the kernel still completes the
   handshake; refusing that needs a firewall). A player's address is never
   paused, so a player is refused only on an address the guard does not
@@ -137,6 +150,13 @@ game now (`src/connguard.c`, owner's rules of 2026-11-06):
   connection the login prompt timed out, an MSSP poll and a web-bridge
   connection are never strikes. Every connection that goes nowhere is
   logged with its address and its strike count;
+- asks the name of an address before striking or refusing it (at most once
+  in six hours, on the resolver's worker thread): a name under a listed
+  uptime monitor's domain (`guard_monitor_domains`, UptimeRobot today)
+  whose forward lookup leads back to the address is exempt for two days,
+  any pause on it lifted, and its checks are not logged. A PTR record alone
+  proves nothing. While the answer is pending (at most 45 seconds) a pause
+  waits; twice the strike limit, the burst and the flood limits do not;
 - refuses a flood -- sixty connections in a minute -- before the greeting
   for an hour;
 - tells staff, as WIZINFO, every pause, flood refusal and lifted pause, a
@@ -195,10 +215,20 @@ public at the application layer, including:
 /api/objects
 /api/area_health
 /api/stats
+/api/directions
+/api/help
+/api/changes        (staff-only entries only with a valid token)
+/api/best_gear
+/api/leveling
+/api/health
+/api/ready
+/api/ops-summary    (the redacted verdict the state sync also publishes)
 /ws
 ```
 
-Player-list and player-detail routes require the admin token. World data and
+Player-list and player-detail routes, logins, channel history, the Oracle's
+usage, logs, events, backups, admin status and every write route require
+the admin token. World data and
 the browser-to-MUD bridge remain public at the application layer. Browser
 WebSockets must be same-origin unless their complete origin is listed in
 `WEB_ALLOWED_ORIGINS`; native clients without an Origin header remain
@@ -214,13 +244,15 @@ HTTP routes. It does not provide per-user identity, roles, expiration, or an
 operator audit trail. The log WebSocket accepts the token only as its first
 message, keeping it out of URLs and ordinary reverse-proxy access logs.
 
-Generated local installations also set `WEB_ADMIN_LOCAL_UNLOCK=1`. While
-`WEB_ADMIN_BIND` is loopback and the page is opened through `localhost`,
-`127.0.0.1`, or `::1`, the server can issue an HttpOnly, SameSite=Strict session
-cookie derived from the admin token. The token itself is not exposed to page
-JavaScript. This path is unavailable for non-loopback page hosts and is
-disabled when the configured web bind is not loopback. Set
-`WEB_ADMIN_LOCAL_UNLOCK=0` to require manual token entry even locally.
+Generated local installations also set `WEB_ADMIN_LOCAL_UNLOCK=1` (the
+server's own default is off). While the address the dashboard actually bound
+is loopback and the connection's TCP peer (`socket_peer`, never the Host
+header or a forwarded address) is loopback, the server can issue an
+HttpOnly, SameSite=Strict session cookie derived from the admin token. The
+token itself is not exposed to page JavaScript. A state-changing request
+authenticated by that cookie must also come from the dashboard's own pages
+(Fetch Metadata, then Origin). Set `WEB_ADMIN_LOCAL_UNLOCK=0` to require
+manual token entry even locally.
 
 Treat the token as an immortal credential. Generate at least 32 random bytes,
 store it outside Git, limit who can read it, and rotate it when staff access
@@ -259,6 +291,21 @@ or a shell, and without it the journal panels report themselves unavailable.
 Keep this endpoint behind the same boundary as every other protected dashboard
 route; system journals can still reveal operational timing and failure detail.
 
+### Host Maintenance Actions
+
+`GET` and `POST /api/host/actions` are token-protected. The dashboard never
+runs anything: it writes one request file naming one of a fixed list of
+actions (`ACTIONS` in `webadmin/host_actions.py`), confirmed by retyping the
+action, and the root helper `deploy/windows-vm/toc-host-action`, started by
+its path unit, compares the request with its own list and runs only its own
+case for it -- never anything taken from the file, which is never echoed.
+No action takes an argument. Results go to a root-owned directory readable by
+group `toc`; the feature is off wherever that directory does not exist. A
+cloud session may ask for a subset (`GIT_ACTIONS`, never a deploy) through
+`ops/host-requests.txt` on `main`; such requests expire after six hours.
+Commit access to `main` is therefore also the right to ask for those
+actions.
+
 ### Local Command Queue
 
 The dashboard writes immortal actions to `area/webadmin.queue`, and the game
@@ -291,13 +338,15 @@ Character data is committed in plaintext to the public repository, and that
 is deliberate (`AGENTS.md`, "Backups Say How They Went"): a test
 environment whose owner would rather lose the secrecy than the characters.
 There is therefore no encrypted off-host backup; one existed until
-2026-11-23 and was removed as redundant. The six-hour timer,
-successful remote push, and a periodic decrypt/list test should all be
-checked; a ciphertext file alone is not proof of restorable data.
+2026-11-23 and was removed as redundant. A private plaintext mirror
+(`jeremydbean/toc2026-player-backups`) receives the same commit after each
+verified public push, with its own deploy key held only on the host. Both
+copies live in one GitHub account; check the sync's receipts and the
+operations summary (`log/ops-summary.json`), not merely that a file exists.
 
 This repository tracks player, god, and hero files on purpose: the state
-sync publishes them every five minutes so the game can be rebuilt from Git
-alone (see AGENTS.md, "Live State Goes To GitHub"). Their password hashes
+sync publishes them within seconds of every save, and at least every minute,
+so the game can be rebuilt from Git alone (see AGENTS.md, "Live State Goes To GitHub"). Their password hashes
 must be considered publicly exposed. Character owners must change any password
 reused elsewhere, and hosts must not trust the checked-in hashes as private
 credentials. The runtime image does not carry them: `.dockerignore` keeps
@@ -1181,7 +1230,9 @@ offer against its saved-password login is recorded in this section.
 - Restrict `.env`, player data, queue, logs, and backups with filesystem ACLs.
 - Keep production source and mutable data writable only where necessary.
 - Never run the game or dashboard as root to work around a bind-mount problem.
-- Keep an encrypted, versioned, off-host backup and test restoration.
+- Keep a versioned, off-host backup and test restoration. Encrypt it unless,
+  as on the live host by the owner's decision, the data is published on
+  purpose.
 - Monitor authentication anomalies, queue actions, unexpected reboots, archive
   failures, disk usage, and dashboard access.
 - Preserve the first useful logs during an incident.
@@ -1207,7 +1258,10 @@ legacy compatibility when implemented carefully:
    accounts, roles or MFA. What remains is protecting that credential --
    rotation, never on a command line or in a URL, loopback-only binding --
    and recording each action with its source.
-5. Rate limiting and login abuse controls.
+5. Rate limiting and login abuse controls (done for the game: wrong-password
+   lockouts in `src/loginlock.c` and the connection guard in
+   `src/connguard.c`, 2026-11-06, which also count logins through the
+   browser bridge; the dashboard's own token checks have no limit yet).
 6. Replace shell-based archive creation/pruning with argument-safe process or
    library APIs and explicit path validation.
 7. Minimize player/API fields and redact hashes, addresses, and private data.
@@ -1231,8 +1285,9 @@ These are roadmap recommendations, not claims about current implementation.
 
 1. Stop further access and preserve relevant host/proxy audit evidence.
 2. Determine which files, snapshots, and dates were exposed.
-3. Notify affected players that hashes are fast to test offline and that reused
-   passwords elsewhere must be changed immediately.
+3. Notify affected players that hashes can be tested offline -- the old DES
+   ones quickly, SHA-512 crypt ones more slowly -- and that reused passwords
+   elsewhere must be changed immediately.
 4. Rotate staff/admin credentials and dashboard tokens present in the affected
    material.
 5. Correct the access path before restoring service.
