@@ -82,7 +82,10 @@ class TurkeySourceTests(unittest.TestCase):
         # command takes moves too, as it keeps them from auto-AFK.
         refund = self.body("static void turkey_refund_unseen(")
         self.assertIn("prey->pcdata->afk_activity != dragon_prey_line", refund)
-        self.assertNotIn("played_at", refund)
+        # CI, 2026-11-30: a say sent as it struck was read in the pulse
+        # after; only play past the reaction window answers it.
+        self.assertIn("prey->pcdata->played_at > dragon_snatched_at + TURKEY_REACT", refund)
+        self.assertIn("dragon_snatched_at = current_time;", self.body("static bool dragon_snatch("))
         snatch = self.body("static bool dragon_snatch(")
         self.assertIn("dragon_prey_line = prey->pcdata != NULL ? prey->pcdata->afk_activity : 0;",
                       snatch)
@@ -218,11 +221,17 @@ class TurkeyLiveTests(unittest.TestCase):
 
                 def type_until_taken() -> bool:
                     # New commands each time: repeats are an anti-idle
-                    # client's, not play (afk_playing_within).
+                    # client's, not play (afk_playing_within). Each say is
+                    # answered before the wait: a say still in flight when
+                    # the turkey struck was read after the snatch on a
+                    # loaded CI runner, counted as an answer, and rightly
+                    # spent the visit (CI, 2026-11-30).
                     deadline = time.time() + 90
                     mark = len(prey.transcript)
                     while time.time() < deadline:
-                        prey.send(f"say gobble {next(said)}")
+                        n = next(said)
+                        prey.send(f"say gobble {n}")
+                        prey.expect(f"gobble {n}'", timeout=30)
                         prey.drain(2.0)
                         if "GOBBLE GOBBLE GOBBLE" in prey.transcript[mark:]:
                             return True
@@ -234,7 +243,10 @@ class TurkeyLiveTests(unittest.TestCase):
 
                 # The visit was given back: typing again brings it again.
                 self.assertTrue(type_until_taken(), prey.transcript[-1500:])
-                # This time it is seen: one command, then let it go.
+                # This time it is seen: one command, past the moment in
+                # which a line already on its way does not count, then let
+                # it go.
+                prey.drain(4.0)
                 prey.send("look")
                 mark = len(prey.transcript)
                 prey.drain(25.0)

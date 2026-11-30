@@ -82,6 +82,7 @@ extern AREA_DATA *area_first;
 #define TURKEY_GAP           90      /* seconds between one turkey and the next */
 #define TURKEY_SECOND_PIECE  25      /* percent: a second piece of its gear */
 #define TURKEY_IDLE          180     /* seconds since a typed command: idlers are passed over */
+#define TURKEY_REACT         2       /* seconds after the snatch before a command answers it */
 
 const char *const disaster_name[DISASTER_COUNT] =
 {
@@ -148,6 +149,12 @@ static time_t turkey_next = 0;          /* no turkey before this */
    than the clock, because a command typed in the same second, just
    before the snatch, read as one typed after it (CI, 2026-11-29). */
 static unsigned long dragon_prey_line = 0;
+/* When it took them. Play only in the first TURKEY_REACT seconds after is
+   no answer: it was typed before the player could have read that a turkey
+   had them, and reached the game behind the snatch (CI, 2026-11-30: a say
+   sent as the turkey struck was read in the next pulse and spent the
+   visit of somebody who then typed nothing). */
+static time_t dragon_snatched_at = 0;
 static int turkey_year_before = 0;
 
 /* Pilgrim's Bounty, when the dragon is the giant turkey. */
@@ -899,6 +906,7 @@ static bool dragon_snatch( AREA_DATA *area, CHAR_DATA *named, CHAR_DATA *staff )
     dragon_prey_struck = false;
     dragon_prey_deaths = prey->pcdata != NULL ? prey->pcdata->achievement_deaths : 0;
     dragon_prey_line = prey->pcdata != NULL ? prey->pcdata->afk_activity : 0;
+    dragon_snatched_at = current_time;
     turkey_year_before = prey->pcdata != NULL ? prey->pcdata->turkey_year : 0;
     dragon_by_staff = staff != NULL || ( area != NULL && area->disaster_by_staff );
     if ( turkey )
@@ -959,7 +967,8 @@ static bool dragon_snatch( AREA_DATA *area, CHAR_DATA *named, CHAR_DATA *staff )
 
 /* A turkey that takes off unfought, with the one it carried off still
    standing where it dropped them and no new command from them since (a
-   client's anti-idle repeats do not count), was not seen: the visit is
+   client's anti-idle repeats do not count, nor one that reached the game
+   in the first TURKEY_REACT seconds), was not seen: the visit is
    given back, so it may come again while they are at the keyboard (owner,
    2026-11-28). Walking off is an answer; so is any blow. */
 static void turkey_refund_unseen( void )
@@ -969,7 +978,8 @@ static void turkey_refund_unseen( void )
 
     if ( !dragon_is_turkey || dragon_by_staff || prey == NULL || prey->pcdata == NULL
     ||   dragon_prey_struck || prey->in_room != dragon->in_room
-    ||   prey->pcdata->afk_activity != dragon_prey_line )
+    ||   ( prey->pcdata->afk_activity != dragon_prey_line
+        && prey->pcdata->played_at > dragon_snatched_at + TURKEY_REACT ) )
         return;
     prey->pcdata->turkey_year = turkey_year_before;
     send_to_char( "{0BWhile you were away, a giant turkey carried you off, waited, and "

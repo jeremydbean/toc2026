@@ -8472,7 +8472,7 @@ unattended at final response.
 - **Auto-AFK:** `afk_auto_check` (update.c tick, mortals with a link) sets PLR_AFK with `pcdata->auto_afk` after `AUTO_AFK_SECS` (600; `TOC_AUTOAFK_SECS` in tests) without play, never mid-fight. The next new line clears it ("Welcome back").
 - **A player's own AFK** lifts on a new line, on a typed movement (a direction, `ne`/`nw`/`se`/`sw`, WALKTO; being led by a group does not count), or on a tell. AFK itself still toggles. PLR_AFK is session-only, as before.
 - **Pickpockets** (`spec_thief`) skip anyone with PLR_AFK. With the rule above, AFK protects only someone really away.
-- **The giant turkey** skips anyone without play in `TURKEY_IDLE` (180 s, `TOC_TURKEY_IDLE`). `turkey_refund_unseen` gives back `turkey_year` when it takes off unfought, with its prey still where it dropped them and no new line since the snatch.
+- **The giant turkey** skips anyone without play in `TURKEY_IDLE` (180 s, `TOC_TURKEY_IDLE`). `turkey_refund_unseen` gives back `turkey_year` when it takes off unfought, with its prey still where it dropped them and no new line since the snatch. Play in the first `TURKEY_REACT` (2) seconds after it does not count: such a line was typed before the player could see the turkey, and reached the game after it (CI, 2026-11-30).
 - **Tests:** `tests/test_auto_afk.py`, `tests/test_thief_afk.py` (25 thieves beside an AFK player, then the same player back) and `tests/test_giant_turkey.py`. Test with varied commands: repeats are deliberately not play.
 - A level 57 was carried off while idle on 2026-11-27 and 11-28; the owner had their turkey marker cleared on the host both times (backups in /tmp on the host).
 
