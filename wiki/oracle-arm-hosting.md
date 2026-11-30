@@ -28,8 +28,8 @@ No game-source changes were required for the checks that passed.
 
 The source uses a POSIX C game process, zlib for MCCP2 compression, and a
 Python/FastAPI dashboard. The
-Debian Bookworm Docker base supports ARM64 and the installer chooses host-native
-Debian/Ubuntu packages. Build from source on the ARM host; do not copy an x86
+Docker image is built on Ubuntu 24.04 (`TOC_BASE_IMAGE`), published for amd64
+and arm64, and the installer chooses host-native packages. Build from source on the ARM host; do not copy an x86
 `merc` executable or its object files there.
 
 These are emulated build and startup results, not a hardware performance test
@@ -52,7 +52,9 @@ For a new installation, use:
 | Boot disk | 50 GB, using the Always Free allowance |
 | Region | The account's home region, preferably near the players |
 
-This is a suggested starting configuration, not a measured minimum.
+This is a suggested starting configuration, not a measured minimum. The live
+`timesofchaos.com` instance is `VM.Standard.A1.Flex` with 4 OCPUs and 24 GB
+(see [disaster-recovery.md](disaster-recovery.md)).
 
 As checked on September 9, 2026, Oracle documents 1,500 A1 OCPU-hours and
 9,000 GB-hours per month, equivalent to 2 OCPUs and 12 GB RAM for Always Free
@@ -65,6 +67,16 @@ Free compute capacity may be unavailable in a region. Oracle can reclaim
 instances meeting its idle-use criteria over seven days, so free hosting is not
 an uninterrupted-service guarantee. Keep recoverable off-host backups of player
 and world state. Do not manufacture CPU/network activity to evade idle policies.
+
+What happened to the live host shows the other risk: on 2026-11-29 the free
+trial ended and Oracle stopped the instance with a hard power-off, and every
+Start was refused until the account was upgraded. The account has been Pay As
+You Go since then, which exempts an idle Always Free instance from reclamation
+and still costs nothing within the free allowances. A budget alert emails the
+owner if a month's spend reaches $1 -- Oracle Budgets alert, they never stop
+anything -- and the boot volume has a weekly backup policy (`toc-weekly`) and a
+manual full backup. Details: [disaster-recovery.md](disaster-recovery.md),
+"The instance itself is down" and "The machine is gone".
 
 Primary references:
 

@@ -196,7 +196,14 @@ as `toc-restore` would -- with `deploy/toc-restore-state`, which refuses a
 tree that already holds state unless `TOC_RESTORE_REPLACE=1`, moves that
 state aside rather than deleting or merging it, and compares the result
 with the checkout (`wiki/disaster-recovery.md` "Restoring over an install
-that is still there"). An older state comes from git rather than from a
+that is still there"). Every run of it is a live one -- it takes the
+maintenance lock `/run/toc-deploy.lock` and refuses while a game runs in
+the tree -- so into a scratch tree give it `TOC_RESTORE_LIVE=0` (refused
+for `/srv/toc/current` itself):
+
+```bash
+TOC_RESTORE_LIVE=0 sh deploy/toc-restore-state /tmp/drill /tmp/drill-tree
+``` An older state comes from git rather than from a
 generation: `git -C /tmp/drill log --oneline -- player/<Name>` finds when
 it changed, and `git -C /tmp/drill show <commit>:player/<Name>` prints that
 version.
@@ -230,8 +237,9 @@ take is the section after it.
   looter's own file is saved on its own schedule, so a crash after the
   corpse's record caught up and before the looter's next save loses what
   they took (a known window, older than the death receipts).
-- **The host lost:** the play since a character's last save -- at most a
-  minute (every character is saved every minute) -- plus the seconds a save
+- **The host lost:** the play since a character's last save -- at most one
+  tick, 40 to 80 seconds (every playing character is saved every tick,
+  `AUTOSAVE_CYCLE_TICKS` 1) -- plus the seconds a save
   takes to reach GitHub (`toc-state-sync.path`), or the whole of a push
   outage if one was running. A rebuilt host's PRESTORE
   lists the same hourly, daily and milestone copies the lost one did,
@@ -254,9 +262,11 @@ Known boundaries of what is built:
   are what will catch that.
 - Corpse history is filed by name; CORPSE GEAR checks the recorded uid
   against the name's uid now and needs FORCE for an earlier character.
-- The state sync copies files that change independently, every five
-  minutes; it is not a consistent snapshot across players, and its
-  interval is not a measured maximum under failures.
+- The state sync copies files that change independently, within seconds
+  of a save and at least every minute; it is not a consistent snapshot
+  across players, and its delay is not a guaranteed maximum under failures
+  (measured figures: `wiki/disaster-recovery.md` "The recovery point,
+  measured").
 
 These are proposals, not built (handoff review, 2026-10-23):
 

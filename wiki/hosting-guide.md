@@ -381,12 +381,17 @@ Never solve a permissions problem with world-writable player files.
 
 ToC has two local backup layers:
 
-1. **Player snapshots:** before eligible character saves, the prior player file
-   is copied to `player/versions/<Name>/`. At most 30 snapshots are retained per
-   player, and snapshots are throttled to one every 30 minutes.
+1. **Player snapshots:** each save copies the player file to
+   `player/versions/<Name>/`, at most one a minute, and milestones are taken
+   before every death, remort, deletion, staff change and restore. Ordinary
+   copies are kept every one for a day, the newest of each hour for a week and
+   the newest of each day for a year; milestones every one for 90 days and the
+   newest 100 of each kind for ever. See [Player Backups](player-backups.md).
 2. **Player archives:** the running game creates a timestamped `tar.gz` archive
-   every four hours and a daily archive every 24 hours. Archives older than 30
-   days are pruned.
+   every four hours and a daily archive every 24 hours, each proven whole
+   before it replaces anything. Past the newest six, archives older than 30
+   days are pruned, then the oldest beyond a 4 GB budget
+   (`TOC_BACKUP_KEEP`, `TOC_BACKUP_DAYS`, `TOC_BACKUP_BUDGET_MB`).
 
 Immortal commands:
 
@@ -426,7 +431,10 @@ area/ and data/ if the host has unpublished world changes
 
 Encrypt the backup because player files contain password hashes, IP/history
 fields, and gameplay data. Keep more than one retention tier and perform a test
-restore on a non-production copy.
+restore on a non-production copy. (The live `timesofchaos.com` host is the
+deliberate exception: by the owner's decision its state is pushed in plaintext
+to the public repository and a private mirror within seconds of every save,
+with no encrypted copy; see [disaster-recovery.md](disaster-recovery.md).)
 
 ### Archive Restore Procedure
 
@@ -597,7 +605,13 @@ These routes do not check the admin token:
 | Method and path | Purpose |
 |---|---|
 | `GET /` | Dashboard application |
-| `GET /api/health` | Game/dashboard process and port health |
+| `GET`/`HEAD /api/health` | Game/dashboard process and port health |
+| `GET`/`HEAD /api/ready` | 200 only while the game's loop answers MSSP, 503 otherwise -- for an uptime monitor |
+| `GET`/`HEAD /api/ops-summary` | The host's redacted backup and self-healing verdict (`toc-ops-summary`): 200 when `ok` and fresh, 503 otherwise; `?only=<checks>` judges just those |
+| `GET /api/help`, `GET /api/help/{topic}` | Player help topics |
+| `GET /api/changes` | The game's CHANGES list (staff entries only with a valid token) |
+| `GET /api/directions` | Travel routes from the Oak Tree Square |
+| `GET /api/leveling` | Leveling guide for a level |
 | `GET /api/config` | Dashboard version and non-secret capability flags |
 | `GET /api/stats` | Parsed world totals |
 | `GET /api/area_health` | Area-health summary and findings |
@@ -663,6 +677,10 @@ intentionally available to players.
 | `GET /api/backups` | List up to 100 backup archives |
 | `POST /api/shutdown` | Queue an intentional shutdown |
 | `POST /api/reload` | Reparse dashboard area data after validation |
+| `GET /api/host/actions`, `POST /api/host/actions` | List and request the live host's fixed maintenance actions (only where `toc-host-action` is installed; see [disaster-recovery.md](disaster-recovery.md)) |
+| `GET /api/channels` | Public channel history from `log/channels.tsv` |
+| `GET /api/logins` | Login journal |
+| `POST /api/announce` | Queue an announcement to every player online |
 
 `POST /api/reload` swaps the dashboard parser only after the new parse has no
 critical area-health findings. It does **not** reload the live C server's world.

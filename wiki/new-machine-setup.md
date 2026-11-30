@@ -28,7 +28,7 @@ Two independent things:
    assuming either way.
 
 For day-to-day work on a friends game, (1) is enough: a push ships itself once
-CI vouches for it and nobody is playing (see below). (2) is for when you want
+CI vouches for it and no player who is not staff is on (see below). (2) is for when you want
 it at once or need to touch the host.
 
 | Capability | Clone + GitHub | + key + port 22 | Typical cloud sandbox |
@@ -47,9 +47,12 @@ changed deployable code only when all of these hold:
 - the `deploy-gate` job of a Validate run on a push to `main`, for that
   commit or one built on it, passed -- nothing else counts, and a
   cancelled, failed or missing run ships nothing;
-- the game reports nobody playing: with players online the commit is held
-  (`holding <sha>: N player(s) online`) and looked at again every ten
-  minutes, and a count the probe cannot read holds it too;
+- the game reports no mortal playing: with players online the commit is
+  held (`holding <sha> (...): N player(s) online`) and looked at again every ten
+  minutes, and a count the probe cannot read holds it too. Staff online do
+  not hold it (2026-11-29: it reads MSSP's MORTALS count with
+  `toc-game-probe --mortals`); they get the deploy's warning and save like
+  anyone;
 - that commit has not already failed to deploy or been rolled back.
 
 It then runs `toc-deploy` pinned to that commit, which rolls back if the game
@@ -115,7 +118,9 @@ AGENTS.md for why they disagree.
 
 ### What the host is
 
-- Oracle Cloud Always Free, ARM (aarch64) Ubuntu 24.04
+- Oracle Cloud, ARM (aarch64) Ubuntu 24.04, on Always Free resources in a Pay
+  As You Go account (since 2026-11-29, when the free trial's end stopped the
+  instance; see disaster-recovery.md)
 - IP `129.159.105.156` (a reserved IP; `timesofchaos.com`, `www.timesofchaos.com`
   and the older `toc.jeremybean.com` resolve to it)
 - SSH user `ubuntu`, port 22
@@ -182,6 +187,10 @@ at all. From there, append a fresh public key to
 `~ubuntu/.ssh/authorized_keys` and you have SSH again. So as long as you can
 log into the Oracle account and GitHub, the game is fully recoverable:
 
+- **Host gone, account still there:** restore the boot volume from its newest
+  backup (weekly `toc-weekly` policy, or the manual full backup) and move the
+  reserved IP to it; see [Disaster Recovery](disaster-recovery.md) "The machine
+  is gone".
 - **Host gone (reclaimed, deleted):** stand up any Debian-family box and run
   `deploy/toc-restore`, which rebuilds a working game -- code and live player
   state -- from this public repo alone. See [Disaster Recovery](disaster-recovery.md).

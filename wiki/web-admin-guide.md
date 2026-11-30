@@ -70,6 +70,7 @@ readable without an admin token. These capabilities require
 - opt-in read-only host resources, systemd state, boot history, repository
   state, and bounded operational journals
 - backup archive listing and backup requests
+- the live host's Server maintenance actions (where installed)
 - dashboard area-data refreshes
 - WizInfo broadcasts
 - immortal commands
@@ -109,7 +110,11 @@ save, and the most recent log or structured server activity.
 
 The dashboard status is always online when `/api/health` answers. Game status
 is a short TCP reachability check against `MUD_HOST:MUD_PORT`; it does not prove
-that login, area loading, or gameplay is healthy.
+that login, area loading, or gameplay is healthy. For that, the public
+`/api/ready` answers 200 only while the game's loop answers an MSSP query, and
+on the live host `/api/ops-summary` serves `toc-ops-summary`'s verdict on the
+backups and self-healing. Both answer HEAD as well as GET, which uptime
+monitors such as UptimeRobot send.
 
 ### World Database
 
@@ -213,7 +218,7 @@ the tab is hidden.
 Fixed allowlists expose only the ToC systemd units and timers named in
 `TOC_HOST_SERVICE_UNITS`, `TOC_HOST_TIMER_UNITS` and `TOC_HOST_JOURNAL_UNITS`
 (by default the `toc-*` units in `deploy/windows-vm/`: the game, dashboard,
-state sync and its check, and game recovery). Recent boot ranges make clean
+state sync and its check, game recovery, and the auto-deployer). Recent boot ranges make clean
 shutdowns and unexpected reboot windows visible. The journal pane is bounded,
 filterable in the browser by the sources it holds, and limited to those
 operational units and `systemd-shutdown` records.
@@ -241,9 +246,19 @@ Operations contains protected administrative controls:
 only the dashboard parser after rejecting snapshots with critical area-health
 issues. Reboot or use the appropriate in-game workflow for live world changes.
 
-The dashboard does not deploy. The live host ships `main` through
-`toc-auto-deploy` once CI passes, or `toc-deploy` by hand; see
+The live host ships `main` through `toc-auto-deploy` once CI passes and no
+mortal is playing, or `toc-deploy` by hand; see
 [disaster-recovery.md](disaster-recovery.md).
+
+On the live host, Operations also has a **Server maintenance** panel
+(2026-11-22): six fixed actions -- run the state sync, repair it (reclone),
+check for a deploy now, deploy `main` now (type `DEPLOY`), restart the
+website, and a read-only health report -- with each result listed below. The
+dashboard itself runs nothing: it writes one request file
+(`GET`/`POST /api/host/actions`, behind the token), and the root helper
+`toc-host-action` runs only the action it names. Where the helper is not
+installed the panel says "Not installed". See
+[disaster-recovery.md](disaster-recovery.md), "From the website, without SSH".
 
 Immortal commands have maximum trust and can alter live state. Queue payloads
 reject newlines, control characters, and the `|` protocol delimiter, but the

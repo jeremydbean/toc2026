@@ -47,8 +47,10 @@ sudo journalctl -u toc-game -n 50
 The game is set to restart itself: `Restart=always` after a crash, a
 60-second watchdog for a hang, enabled units after a reboot, and
 `toc-game-recovery` every couple of minutes as the backstop if it ever
-crash-loops past systemd's start limit. If it is still down, things that
-have actually caused it:
+crash-loops past systemd's start limit. Recovery also asks the running
+game for its MSSP count (`toc-game-probe`) -- an open port is not enough --
+and restarts a game that has not answered for two runs in a row
+(2026-11-29). If it is still down, things that have actually caused it:
 
 - **`custom.are: No such file or directory`** -- `area/custom.are` is
   tracked in git and listed in `area.lst`, and an install that treated
@@ -203,9 +205,15 @@ ship again). Recovery also refuses to rebuild when the tree's
 unhealthy deploy left for a person (exit 12) is in -- since that would
 put one commit's binary into another's tree.
 
-`toc-game-recovery`, which restarts a game systemd has given up on,
-rebuilds only the commit that is live when restarts do not work -- never
-the untested tip of `main`.
+`toc-game-recovery`, which restarts a game systemd has given up on (or one
+still running that has missed two MSSP probes in a row), rebuilds only the
+commit that is live when restarts do not work -- never the untested tip of
+`main`.
+
+`toc-deploy` writes its build and world-check output to a fresh `mktemp`
+file each run and keeps it only when that step fails; the failure message
+names it. (A fixed `/tmp/toc-deploy-*.log` left by a test run as another
+user once blocked a root deploy, 2026-11-29.)
 
 **Usually you do not need to run it.** `toc-auto-deploy.timer` checks
 `main` every ten minutes and deploys new code once CI's `deploy-gate`
@@ -214,8 +222,8 @@ minutes), pinned to that commit and rolling the code -- never player
 state -- back if the game does not come back healthy; `[deploy now]` on a line of its own in the message of the commit
 carrying the code skips the CI wait for that code (not for code pushed
 after it). It never restarts the game while a player who is not staff is
-on, or while the game cannot say who is: the status reads `holding <sha>:
-N player(s) online` (or `the game did not say who is online`) and it looks
+on, or while the game cannot say who is: the status reads `holding <sha>
+(...): N player(s) online` (or `the game did not say who is online`) and it looks
 again every ten minutes until no player is on (owner, 2026-10-20). Staff
 online do not hold it (2026-11-29: MSSP's MORTALS count, read with
 `toc-game-probe --mortals`); they get the deploy's warning and save like
@@ -258,8 +266,8 @@ five minutes):
 | `game` | `toc-game-probe` gets a count (the loop runs) |
 | `web` | the dashboard answers `/api/health` |
 | `public_sync` | a verified sync under 20 minutes old, no refused drop, and the last success whole: one that pushed but left something behind (`partial=` in its receipt -- an hourly copy that failed, unpushed commits that could not be carried) is a problem |
-| `mirror` | judged by what the host is configured to do (`MIRROR_REMOTE` in `toc-state-sync.service`, read through systemd) as well as by its receipt: not configured is `off`; configured and the sync never run is `pending`; configured, the sync run, and no receipt is a problem; otherwise the receipt under 20 minutes old and `ok` |
-| `game_archives` | the game's own newest archive in `backups/` under 5 hours old **and whole**: read through member by member as a restore would, holding character files that open with `#PLAYER` (an empty `player/` is not a backup); remembered by name, size and mtime, so each archive is read once. A damaged newest archive names how old the last whole one is |
+| `mirror` | judged by what the host is configured to do (`MIRROR_REMOTE` in `toc-state-sync.service`, read through systemd) as well as by its receipt: not configured is `off`; configured and the sync never run is `pending`; configured, the sync run, and no receipt is a problem; otherwise the receipt under 20 minutes old, `ok`, and holding the very commit the public sync last verified on GitHub (three minutes' grace while it catches up, 2026-11-29) |
+| `game_archives` | the game's own newest archive in `backups/` under 5 hours old **and whole**: read through member by member as a restore would, holding character files that open with `#PLAYER` (an empty `player/` is not a backup), the whole gzip stream checked as `gzip -t` would; the verdict is remembered by name, size, mtime and SHA-256 and read through again after six hours (`TOC_ARCHIVE_REVERIFY_MIN`). A damaged newest archive names how old the last whole one is |
 | `disk` | 4 GB and 10% of inodes free |
 | `recovery` | the last `toc-game-recovery` run (every two minutes) ended 0 with no failed restarts |
 | `units` | every support unit loaded from the file the repository ships, its timer active, no daemon-reload outstanding, and no unit whose last run `failed` |
@@ -294,8 +302,12 @@ a minute later whatever systemd thinks of it.
 a fifth of its files since the last sync (once it holds ten), or emptied, or
 cannot be read all the way down -- a disk not mounted, a restore half done
 -- is refused before anything is copied: nothing is mirrored with
-`--delete` and nothing is pushed, so GitHub keeps the last good state. The
-check reports it at once. If the drop is meant (old characters purged),
+`--delete` and nothing is pushed, so GitHub keeps the last good state.
+Each part is judged on its own as well as the whole: characters by name
+across `player/` and `player/archive/` (archiving moves one, so a move is
+not a loss), every other subdirectory of `player/` alone, any part that
+had files and now has none, and the `player/recovery/*.tsv` ledgers, which
+may never get shorter. The check reports a refusal at once. If the drop is meant (old characters purged),
 let it through once:
 
 ```bash
@@ -342,7 +354,7 @@ header says how -- and push to main. The auto-deployer hands it to the
 same helper within ten minutes (state-sync, state-sync-reclone,
 restart-web and status only; never deploy, which a push already is), and
 the state sync brings the result back as `log/host-actions/<id>` within
-five more. It starts no CI run and no deploy.
+about a minute more. It starts no CI run and no deploy.
 
 ### What fixes itself
 
@@ -411,13 +423,17 @@ TOC_PREFIX=/tmp/drill sh deploy/toc-restore
 Last rehearsed 2026-10-01 on the Oracle host: 968 characters, 212
 heroes, world validated, about two minutes.
 
-Two things are not in the repository, and neither blocks a restore
-because both can be made again:
+Three things are not in the repository, and none blocks a restore
+because each can be made again:
 
 - the admin token -- `openssl rand -hex 32` into `/etc/toc/web.env`
   (toc-restore writes one if none exists)
 - the state-sync deploy key -- `ssh-keygen -t ed25519`, then add the
   public half to the repository with **write** access, so backups resume
+- the private mirror's deploy key (`/srv/toc/.ssh/id_ed25519_github_mirror`,
+  toc's, 0600) -- made the same way and added, with write access, to
+  `toc2026-player-backups`; until then the `mirror` check reports it and the
+  public sync goes on regardless
 
 One host-specific step is not automated, because it is per-provider:
 **open the game port in the firewall.** On the Oracle box that is an
@@ -584,7 +600,7 @@ Same as "The machine is gone", plus:
 2. Point `timesofchaos.com`, `www.timesofchaos.com` and
    `toc.jeremybean.com` at the new address. DNS is maintained by hand
    (Namecheap for timesofchaos.com) -- nothing on the host updates it.
-3. Copy the two secrets across, or make new ones, and open the firewall
+3. Copy the secrets (the token and the two deploy keys) across, or make new ones, and open the firewall
    (9000, 80 and 443). Run `toc-web-proxy` once DNS points at the new box.
 4. Bring the game up, then enable `toc-state-sync` on the new host --
    and make sure the old host is no longer syncing, or the two will
@@ -625,7 +641,7 @@ A save reaches GitHub, and then the private mirror, in seconds
 | **Game process crash** | each character's last save on the host; `toc-game-recovery` restarts the game within two minutes | that character's play since its last save: at most one tick, 80 seconds |
 | **Power loss / kernel crash** | the same saves: flushed before they count, so the previous file stands, never a torn one | the same as a crash: at most one tick (80 seconds) of a character's play |
 | **Full disk** | the last good save of each character: a save is written aside and renamed only when whole, so a failed one leaves the old file; the game's archive is skipped and staff told on WIZINFO; `disk` alarms below 4 GB | play after the disk filled, if the game stops before space is freed; nothing already saved |
-| **A corrupt or wrong player file** | `player/versions/` (a snapshot at every save, at most one a minute; milestones before every death, remort, deletion, staff change and restore), git history every 5 minutes, the game's archives | the minute between the last good snapshot and the damage; `PRESTORE <player> <stamp>` |
+| **A corrupt or wrong player file** | `player/versions/` (a snapshot at every save, at most one a minute; milestones before every death, remort, deletion, staff change and restore), git history within seconds of each save, the game's archives | the minute between the last good snapshot and the damage; `PRESTORE <player> <stamp>` |
 | **A failed push** (network, GitHub, the key) | everything is still on the host; each run's commit is kept and carried into the next push (`refs/toc/unpushed/*` and `unpushed-*.bundle`), never reset away | nothing while the host survives; the off-host copy lags by the outage, and `public_sync` goes red after 20 minutes |
 | **The host lost** | the public repository (and the private mirror): the last push, seconds behind the last save | the unsaved play since a character's last save -- at most one tick, 80 seconds -- plus the time a save takes to reach GitHub: about 7 seconds, at worst about 40 (a minute more if a push races another pusher, or for as long as a deploy holds the lock); the whole of a push outage, if one was running when the host went |
 | **GitHub access lost** (the account, or an outage) | the host, untouched; the drive mirror if it is kept | nothing while the host lives. Host and GitHub both lost: back to the drive mirror's last `remote update` -- everything, without one |

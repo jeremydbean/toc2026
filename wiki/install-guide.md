@@ -175,9 +175,11 @@ cannot be stopped; a native installation then rebuilds the game for this
 computer before starting it.
 
 The game also archives player files itself every four hours into
-`state/backups/` and keeps up to 30 snapshots per character. Those copies
-live on the same disk: for safety, copy `./toc.sh backup` archives
-elsewhere.
+`state/backups/`, and keeps a snapshot of each character at every save (at
+most one a minute), thinned to hourly and then daily copies over a year,
+plus milestones before deaths, remorts and restores
+([Player Backups](player-backups.md)). Those copies live on the same disk:
+for safety, copy `./toc.sh backup` archives elsewhere.
 
 ## Updating
 
