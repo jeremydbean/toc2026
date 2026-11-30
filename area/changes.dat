@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261130mudletnotes 2026-11-30
+Mudlet: TOCGUI NOTE <text>, TOCGUI NOTES and TOCGUI READER work now.  The
+package only understood a few TOCGUI words, so these went to the game as
+unknown commands.  Your client fetches the fix (package 1.5.18) by itself.
+
 @ 20261129afkthieves 2026-11-29
 Pickpockets leave you alone while you are AFK.  AFK now lifts as soon as
 you play again -- a new command or a step somewhere -- so it is for when

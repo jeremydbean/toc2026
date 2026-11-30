@@ -13,7 +13,7 @@ end
 ]]></script>
    <command></command>
    <packageName>TimesOfChaos</packageName>
-   <regex>^tocgui(?:\s+(on|off|status|atlas|levels|mapcheck)(?:\s+(\w+))?)?$</regex>
+   <regex>^tocgui(?:\s+(on|off|status|atlas|levels|mapcheck|notes|note|reader)(?:\s+(.+?))?)?\s*$</regex>
   </Alias>
   <Alias isActive="yes" isFolder="no">
    <name>Times of Chaos walking</name>
@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.17"
+tocMudlet.version = "1.5.18"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil

@@ -288,6 +288,13 @@ not a description of the current one.
 
 ### Notes and reader mode
 
+Package 1.5.18 (2026-11-30). The `tocgui` alias now matches `note`, `notes`
+and `reader`, and `tocgui note` takes the whole line as its text. In 1.5.17
+the alias knew only on, off, status, atlas, levels and mapcheck, with at
+most one word after them, so all three were sent to the game as unknown
+words.
+
+
 Package 1.5.17 (2026-11-15). `tocgui note <text>` keeps a line of the
 player's own on the room they stand in, in `toc-notes.lua` beside the fog
 file, and sets it on the room as its `toc-note` user data; `tocgui note`

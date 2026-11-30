@@ -271,7 +271,23 @@ assert(#calls == 0, "teardown must be safe")
         alias = (ROOT / "mudlet" / "package" / "TimesOfChaos.xml").read_text(
             encoding="utf-8"
         )
-        self.assertIn("(on|off|status|atlas|levels|mapcheck)(?:\\s+(\\w+))?", alias)
+        regex = re.search(r"<regex>(\^tocgui[^<]*)</regex>", alias).group(1)
+        self.assertEqual(
+            regex, r"^tocgui(?:\s+(on|off|status|atlas|levels|mapcheck|notes|note|reader)"
+                   r"(?:\s+(.+?))?)?\s*$")
+        # 1.5.18: TOCGUI NOTE took no sentence and NOTES and READER were
+        # never matched, so all three went to the game as unknown words.
+        alias_re = re.compile(regex)
+        for line, groups in (("tocgui", (None, None)),
+                             ("tocgui note the guard here hits hard",
+                              ("note", "the guard here hits hard")),
+                             ("tocgui notes", ("notes", None)),
+                             ("tocgui reader on", ("reader", "on")),
+                             ("tocgui atlas confirm", ("atlas", "confirm"))):
+            match = alias_re.match(line)
+            self.assertIsNotNone(match, line)
+            self.assertEqual(match.groups(), groups, line)
+        self.assertIsNone(alias_re.match("tocguix"))
         self.assertIn("tocMudlet.command(matches[2], matches[3])", alias)
 
     def test_the_atlas_is_never_loaded_on_one_word(self) -> None:
