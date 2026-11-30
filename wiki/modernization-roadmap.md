@@ -48,6 +48,11 @@ rollback, and measurable acceptance criteria.
 | D5 | 59957e8f | Every workflow action pinned to a commit; Dependabot for actions, pip and Docker | -- |
 | I0 | the wizinvis journal commit, 2026-11-09 | Wizinvis staff leave no row in `play.tsv` or `progress.tsv`, and no name in a BUG line's context or the crash ring | -- |
 | (backups) | the review fixes of 2026-11-09 | The in-game archives are made under an `flock`, never a lock a job can judge stale and delete | -- |
+| P8.1 + P8.2 | 8126a3a3a (2026-11-11), 459e03a87 (2026-11-12) | `src/numparse.c` (`parse_int`, `parse_long`, `digit_append`, `int_add_checked`, no `merc.h`) with `tests/test_numparse.c`; every `atoi()` on typed input replaced; `fread_number`, `fread_long` and `fread_flag` refuse a number past their type instead of wrapping | `is_number` callers that do not go on to `parse_int` |
+| F1 + F5 (part) | 98f95329c (2026-11-12) | libFuzzer targets in `tests/fuzz/` -- `fuzz_numparse`, `fuzz_player` (a player file through `offline_player_load`), `fuzz_area` (every area section loader) -- with ASan/UBSan, regressions replayed and a fixed-seed smoke run by `tests/test_fuzz_smoke.py` | F2 (Telnet), F3 (PROXY), F4 (GMCP); the guard-store, lockout and ledger readers of F5 |
+| A1 | 22ab101e3 (2026-11-12) | Caddy, not nginx, serves `https://timesofchaos.com`; the dashboard listens on `127.0.0.1:9001` in proxy mode (`socket_peer` kept for every security decision), and the local unlock is refused behind a proxy. See A1 below | `toc-web.service`'s own default is still `0.0.0.0`: the move lives in `/etc/toc/web.env` |
+| P9.1 (part) | 25ba840bf (2026-11-15) | SCREENREADER: no colour, rules and borders dropped, saved as `ScreenReader 1`; `SCREENREADER COMBAT` (2026-11-27) thins blow lines | The MTTS screen-reader suggestion (bit 64 is only shown to staff in DNS LIST) |
+| V5 | decided 2026-11-23 | Not built: the owner decided against any encrypted off-host backup (`AGENTS.md`, "Backups Say How They Went"); a private plaintext mirror in the same GitHub account follows each verified public push (33bb9cdc4) | A copy off GitHub, deferred until an always-on machine can hold it |
 
 The ranked table below is left as it was assessed, so its reasoning can
 be read against the code it was written about.
@@ -62,7 +67,8 @@ the top were checked again against the source while this was merged:
    `--host 0.0.0.0 --port 9001`. The browser play client is served on the
    same port, so it is reachable from outside. When staff use the
    dashboard remotely, the shared token crosses the network in clear
-   (A1).
+   (A1). *Fixed on the live host 2026-11-12: it listens on `127.0.0.1`
+   behind Caddy's HTTPS; the unit's default is unchanged.*
 2. **Deploys never update the dashboard's Python environment.**
    `toc-deploy` has no pip or venv step. `webadmin/oracle.py` imports
    `anthropic`, which no requirements file names, so it was installed by
@@ -70,7 +76,8 @@ the top were checked again against the source while this was merged:
    `toc-restore` ignores failures (`|| true`) (D1, D2).
 3. **One bad number in one player file stops the whole game.** In
    `src/db.c`, `fread_number` calls `exit(1)`. It is reached from
-   `load_char_obj` at that player's name prompt (P8.3).
+   `load_char_obj` at that player's name prompt (P8.3). *Fixed: a player
+   file refuses that character (shipped, above).*
 4. **There is no copy off GitHub.** Both the public state sync and
    (until 2026-11-23) the encrypted backup lived in one GitHub account, so
    losing that account loses both. The encrypted copy was removed as
@@ -78,7 +85,8 @@ the top were checked again against the source while this was merged:
    copy with retention the host's own key cannot shorten (V5).
 5. **The game loop's pacing and its systemd watchdog ping use the wall
    clock** (`game_loop_unix`). A clock stepped back stalls the loop and
-   can miss `WatchdogSec` (P7.3).
+   can miss `WatchdogSec` (P7.3). *Fixed: `loop_clock`/`monotonic_ms`
+   (shipped, above).*
 6. **The play journal names wizinvis actors in some rows but not others.**
    `cmd`, `refused`, `report`, `anomaly`, `session` and `death` rows name
    the character; `outcome`, `state`, `craft` and `item` rows hide a
@@ -86,7 +94,7 @@ the top were checked again against the source while this was merged:
    watch log already names every watched character's commands
    (`Log <name> [room]: ...` in `log/toc.log`), so this exposes nothing
    new. It is an inconsistency, and a policy question for the owner
-   (I0).
+   (I0). *Decided and shipped: wizinvis staff leave no journal row.*
 7. **The lag has no open cause.** All 34 stall rows on record (Nov 5-8)
    came from the two causes already fixed: the reverse-DNS lookups
    (Nov 6) and the player-file backups (Nov 8). Commands run at a median
@@ -121,7 +129,9 @@ the top were checked again against the source while this was merged:
 - **Parsing.** Some strict parsers exist in places (`parse_long_value`,
   the achievement-set reader, the guard store, the lockout reader). The
   file and command boundaries still use `atoi`, `is_number` and
-  `fread_number`, about 460 sites in all.
+  `fread_number`, about 460 sites in all. *Since 2026-11-11 no `atoi`
+  is left in `src/` (`src/numparse.c`), and `fread_number` refuses a
+  number past its type (P8.1, P8.2, shipped above).*
 
 ## Ranked roadmap
 
@@ -225,11 +235,17 @@ squeezed into a small batch.
   command strings) stay enabled once typed operations exist?
 - **V5:** where the versioned encrypted backup lives (object storage
   provider and account), and who holds the offline recovery password.
+  **Decided** (owner, 2026-11-23): no encrypted backup; the private
+  plaintext mirror follows the public sync, and a copy off GitHub waits
+  for an always-on machine to hold it.
 - **A1:** whether the dashboard should also stop listening on 0.0.0.0
   once nginx fronts it. The browser play client is served from the same
-  port, so the proxy has to carry `/ws` too.
+  port, so the proxy has to carry `/ws` too. **Done** (2026-11-12):
+  Caddy fronts it, `/ws` included, and the live host binds it to
+  `127.0.0.1`.
 - **P9.1:** whether the game suggests SCREENREADER mode when a client's
   MTTS says it has a screen reader (a one-line suggestion, never forced).
+  SCREENREADER itself shipped 2026-11-15; no suggestion is made yet.
 
 ## What should wait (complexity exceeds value now)
 
@@ -255,8 +271,8 @@ squeezed into a small batch.
 - Synthetic Z-named fixtures in disposable worlds (`LiveMud`), and
   TEST-NET addresses. Never a real player file, credential or address
   in a test, example or export.
-- Both builds (`make` gnu89, `cmake --build build` c17) for any C
-  change.
+- Both builds (`make` and `cmake --build build`, both C17 since
+  2026-11-11; Make was gnu89 when this was written) for any C change.
 - The named module through `scripts/test-parallel.sh`.
   `test_login_throttle` runs alone.
 - `git diff --check`. CI's planned suite and deploy gate decide the rest.
@@ -562,6 +578,9 @@ Recommended order: A1 -> A2 -> A3 -> A4 -> A5. The rest can go in any order.
   - `tests/test_webadmin_api.py` still passes unchanged.
 
 #### A3. CSRF protection for state-changing routes (S)
+
+- **Status: shipped** (59957e8f): `same_origin_request` (Fetch Metadata, then Origin) for
+  cookie-authenticated requests; no per-session token.
 
 - **Exists**: `SameSite=Strict` on the local cookie. No Origin check on
   HTTP. Bodyless POSTs: `/api/backup`, `/api/shutdown`, `/api/update`, `/api/reload`.
@@ -946,6 +965,8 @@ commands after a crash. With rid dedupe in R2 that would be safe, but it is list
 
 #### D5. Pin GitHub Actions to SHAs; Dependabot for actions, pip and Docker (S)
 
+- **Status: shipped** (59957e8f).
+
 - **Proposal**:
   - Replace every `uses: x@vN` with `x@<40-hex> # vN.M.P` in both workflows.
   - Move `docker-image.yml` to `runs-on: ubuntu-24.04` like `validate.yml`.
@@ -1114,6 +1135,10 @@ and Z-named; worlds are disposable (`LiveMud`, temp dirs). "Both builds" means `
 
 #### F1. Fuzz infrastructure -- S/M
 
+- **Status: shipped differently, 2026-11-12** (98f95329c): `tests/fuzz/build.sh` and `run.sh`
+  build libFuzzer targets with clang (no standalone main); `tests/test_fuzz_smoke.py` replays
+  `tests/fuzz/regressions/` and fuzzes each target for a fixed count from a fixed seed.
+
 - Proposal, layout:
   - `tests/fuzz/<target>.c` -- defines `LLVMFuzzerTestOneInput` only.
   - `tests/fuzz/standalone_main.c` -- `main` that replays every file or directory given (and, with
@@ -1227,6 +1252,9 @@ and Z-named; worlds are disposable (`LiveMud`, temp dirs). "Both builds" means `
 - Acceptance: both builds; those two modules pass; target 60 s clean.
 
 #### F5. Persistence line readers -- M overall, one commit each
+
+- **Status:** the player-file and area-file loaders are fuzzed whole (`fuzz_player`,
+  `fuzz_area`, 2026-11-12); the three line readers below are not yet targets.
 
 | Reader | Where | Extraction | Invariants / seeds |
 |---|---|---|---|
@@ -1365,6 +1393,8 @@ and Z-named; worlds are disposable (`LiveMud`, temp dirs). "Both builds" means `
 - `tools/player_history.py` (`show`/`diff` of saved states in git), `tools/audit_players.py`.
 
 #### I0. Wizinvis actors in journal rows -- S (owner decision first)
+
+- **Status: decided and shipped, 2026-11-09**: wizinvis staff leave no journal row at all.
 
 - Gap: A7.
 - Proposal: in `playlog_end`, `playlog_session`, `playlog_death`, `playlog_report`, `anomaly` and
@@ -1637,6 +1667,9 @@ a command row (3% of the 640-byte line cap). Trim limits unchanged.
 
 #### V5. Versioned encrypted off-host backup with independent credentials -- M
 
+- **Status: not to be built as written** (owner, 2026-11-23: no encrypted backup; see
+  "Shipped since the assessment"). What remains is a copy off GitHub.
+
 - Gap: A8, A9. Replication (the public sync) is not a backup against deletion or corruption that the
   sync faithfully copies, and since 2026-11-23 it is the only off-host copy -- in the same GitHub
   account, erasable by the host's own deploy key. The encrypted private copy this item once built on
@@ -1872,6 +1905,9 @@ across restarts, or calendar-driven stays `current_time`/wall.**
 
 #### P7.3 Monotonic clock for pacing, watchdog and measurements (S)
 
+- **Status: shipped** (2528120e): `loop_clock`/`monotonic_ms` in `src/comm.c`, and
+  `playlog_now_ms` is it. The C test of pacing across a clock step is still open.
+
 - Exists: monotonic only in `write_raw_to_descriptor` and `dnsasync.c`.
 - Gap (7.1): a backward wall-clock step (timesyncd/chrony step) freezes
   the pulse sleep for the size of the step and can starve the systemd
@@ -2055,6 +2091,10 @@ Command boundary:
 
 #### P8.1 One strict parsing module with a C unit test (S)
 
+- **Status: shipped, 2026-11-11** (8126a3a3a), with a different interface from the
+  proposal: `parse_int`/`parse_long(text, min, max, &out)` returning bool, plus
+  `digit_append` and `int_add_checked` for the file readers; `tests/test_numparse.c`.
+
 - Proposal: `src/numparse.c`, no `merc.h` (pattern of
   `src/combat_rules.c`/`src/holiday_rules.c`), with:
   - `NUMPARSE_RESULT num_parse_long(const char *s, long lo, long hi,
@@ -2079,6 +2119,10 @@ Command boundary:
 - Rollback: unused module, revert.
 
 #### P8.2 Adoption order, one boundary per commit (S each, M total)
+
+- **Status: largely shipped**: every `atoi()` is gone from `src/` (2026-11-11), the MTTS
+  value goes through `parse_int`, and `fread_number`/`fread_long`/`fread_flag` refuse a
+  number past their type (2026-11-12).
 
 1. Network: MTTS (`telnet_proto.c` ~313) -> `num_parse_long(.., 0,
    65535)`; on failure leave `client_mtts_known` false. Env knobs ->
@@ -2109,6 +2153,9 @@ Command boundary:
   `test_help_keywords` unchanged.
 
 #### P8.3 Player-file loads that refuse instead of exiting (M)
+
+- **Status: shipped** (2528120e and the review fixes after it); the compatibility
+  corpus (P8.4) is still open.
 
 - Exists: fail-fast `exit(1)` in the `fread_*` family (`src/db.c`
   ~4904-5220), right for boot-time areas. PRESTORE STASH pre-validates
@@ -2240,6 +2287,11 @@ Command boundary:
   letters are then dropped by the game.
 
 #### P9.1 An explicit SCREENREADER mode, opt-in, suggested by MTTS (M)
+
+- **Status: shipped in part, 2026-11-15** (25ba840bf): SCREENREADER is a saved
+  `ScreenReader 1` field (not a `Comm` bit), takes colour off and simplifies boxed
+  output (`reader_simplify` in `src/color.c`); SCREENREADER COMBAT followed on
+  2026-11-27. Nothing suggests it from MTTS yet.
 
 - Gap: nothing adapts output for speech users; MTTS bit 64 is known and
   ignored.

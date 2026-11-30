@@ -137,9 +137,11 @@ one before it gives. Every dungeon works the same way:
 Both gates are asked of the character moving, never of a door, so nobody can
 hold the way open for anybody else. They are `hyrule_progress_gate` in
 `src/act_move.c`, asked by `move_char` and by `do_enter` (portals), and they
-pass if the character carries the item: in hand, worn, or one bag down. The
-stash does not count. Staff pass by trust, and a pet or charmed follower is
-asked about its master. Every dungeon room is `ROOM_NO_RECALL`, so gate,
+pass if the character carries the item: in hand, worn, or one bag down --
+or if it lies in their own player corpse, anywhere (2026-11-12: a death in a
+dungeon must not lock its owner out of their own pieces). The stash and
+anybody else's corpse do not count. Immortals pass by level, never a mortal's
+trust, and a pet or charmed follower is asked about its master. Every dungeon room is `ROOM_NO_RECALL`, so gate,
 summon, portal, astral walk, teleport, shift and earth travel cannot land
 in one, and `goto` and `transfer` are staff commands.
 
@@ -198,8 +200,10 @@ reading it, or walking into its dungeon with it in hand (once a session)
 sends the floor plan as `Hyrule.MapRoom` GMCP messages, one per room -- a
 whole dungeon does not fit `MAX_TELNET_SUBNEG` -- and `Hyrule.MapDone`
 (`hyrule_send_map` in `src/hyrule.c`). The package places each room at its
-plan position on z-level `-10 * level` (cellars one below) and links the
-exits at the end. Rooms walked without the map are still mapped as visited.
+plan position in a map area of its own, `Hyrule: Level N (<title>)`
+(`hyrule_map_area_name`, `hyrule_map_place`: column x, row -y, z 0, cellars
+at z -1; until 2026-11-12 the dungeons sat in the overworld's area on
+z-level `-10 * level`) and links the exits at the end. Rooms walked without the map are still mapped as visited.
 
 **Bombs where the walls want them.** A Hyrule enemy killed in or next to a
 room with a bomb wall leaves a bomb one time in four
@@ -228,8 +232,9 @@ The Magical Rod (Level 6) and the Magic Book (Level 8) stay in their cellars
 as loot the chain does not need; the cellars whose treasure moved to a chest
 hold gold coins instead.
 
-**Nothing in the chain can be lost for good.** A guardian repops with a fresh
-key at every area reset, and its chest relocks and refills at the same reset,
+**Nothing in the chain can be lost for good.** A guardian repops at every
+area reset, ready to hand its key again at its next death, and its chest
+relocks and refills at the same reset,
 players or no players (`reset_area` makes an exception for Hyrule's chests,
 since Hyrule is a single area and would otherwise refill nothing while anyone
 was in it). So a character who dies, junks or sells a piece or a treasure
@@ -257,7 +262,8 @@ in the game: beat the guardian again for another.
 
 **Entry levels.** There is no minimum level at any door. The gates already
 make the order strict, and each dungeon's band is a warning in its own
-right: its guardian is sized to beat a lone character at the top of the band.
+right: its guardian is sized for a lone median character at the top of the
+band (the last two for groups; see "Guardian Fights").
 A floor (say, the band's bottom less two) would stop a level 10 trailing a
 level 50 friend into Death Mountain for the experience, but it would also
 stop a lower member of a group that has earned every piece together. It is
@@ -373,20 +379,22 @@ The overworld already asked for at most two of anything and is unchanged.
 
 Bosses keep their catalog records and achievements; their stat lines are
 generated (`BOSS_STATS`), and each has an NES attack (`BOSS_VOLLEYS`, see
-Guardian Fights below). Each carries its Heart Guard, a weapon
-(`BOSS_WEAPONS`) and its dungeon's key through `G` resets.
+Guardian Fights below). Each carries its Heart Guard and a weapon
+(`BOSS_WEAPONS`) through `G` resets; its dungeon's key is no reset of its
+own but a copy handed at its death to every player the kill credits
+(`hyrule_guardian_slain`, see "Keys, Prizes And Tools" in `AGENTS.md`).
 
 | Level | Boss | Boss level | Hit points | Weapon | Weapon level | Avg + damroll | Best existing |
 | --- | --- | ---: | ---: | --- | ---: | ---: | --- |
-| 1 | Aquamentus | 10 | 160 | Aquamentus horn-spear 3d6, +2 hit +1 dam | 8 | 11.5 | 10.0, the large mace |
+| 1 | Aquamentus | 10 | 180 | Aquamentus horn-spear 3d6, +2 hit +1 dam | 8 | 11.5 | 10.0, the large mace |
 | 2 | Dodongo | 16 | 290 | Dodongo tail-club 4d8, +2/+2 | 14 | 20.0 | 17.0, an icy dagger |
 | 3 | Manhandla | 23 | 620 | Manhandla bloom-whip 6d9, +2/+2 | 20 | 32.0 | 28.0, a barbed whip |
 | 4 | Gleeok | 30 | 1,880 | Gleeok twin-fang glaive 7d8, +3/+2 | 27 | 33.5 | 28.0, a barbed whip |
 | 5 | Digdogger | 36 | 2,000 | Digdogger urchin flail 7d9, +3/+2 | 33 | 37.0 | 32.0, Hyrule's White Sword (level 30) |
 | 6 | Gohma | 43 | 2,200 | Gohma eye-lance 7d10, +3/+1 | 40 | 39.5 | 33.5, a two-handed sword |
-| 7 | ancient Aquamentus | 49 | 2,650 | Demon's dragonbone sword 9d9, +4/+4 | 46 | 49.0 | 42.0, A Glaive-Guisarme |
+| 7 | ancient Aquamentus | 49 | 2,450 | Demon's dragonbone sword 9d9, +4/+4 | 46 | 49.0 | 42.0, A Glaive-Guisarme |
 | 8 | ashen Gleeok | 55 | 9,200 | Lion's four-crowned axe 10d9, +9/+6 | 52 | 56.0 | 49.0, a flaming Light Saber |
-| 9 | Ganon | 64 | 12,000 (67,500 until 2026-11-24) | Trident of Ganon 11d10, +9/+3 | 59 | 63.5 | 54.0, the Power of the world |
+| 9 | Ganon | 64 | 15,000 (67,500 until 2026-11-24, 12,000 until 11-25) | Trident of Ganon 11d10, +9/+3 | 59 | 63.5 | 54.0, the Power of the world |
 
 "Best existing" is the best weapon a character of that level could otherwise
 carry: every mobile-carried weapon in the world at or below the weapon's level,
@@ -547,8 +555,10 @@ with her. The numbers:
   Levels 7 and 8. Out of a fight he recovers a tenth of his health
   every pulse, as the NES Ganon is whole again when you come back, so
   wounds cannot be banked by running out to rest. A collapsed
-  Ganon (one hit point, `AFF2_NO_RECOVER`) does not heal: the finishing shot
-  still waits.
+  Ganon (one hit point, `HYRULE_GANON_STUNNED` in his `hyrule_state`; it was
+  `AFF2_NO_RECOVER` until 2026-11-10, which NERVE DAMAGE and NIGHTMARE also
+  lay) does not heal: the finishing shot still waits. Nor does one knocked
+  down mid-fight (2026-11-24): only a Ganon with nobody fighting him heals.
 
 **The Silver Arrow only finishes him** (owner, 2026-11-24). Until then
 each landed Silver Arrow blow took a thirty-fifth of his health (a tenth
@@ -624,12 +634,14 @@ playtests set the numbers above. Every fireball still stays at or under 175
 through sanctuary, so none reads UNSPEAKABLE: the fight got harder by more
 fireballs and more hit points, not bigger ones.
 
-A group wants two Silver Arrows: the arrow's share of his health is what ends
-the fight, and the second arrow halves its length. Both cellars refill at each
-reset, so a group can arm itself over two visits.
+Until 2026-11-24 a group wanted two Silver Arrows, since the arrow's share
+of his health set the fight's length; the arrow now takes no share, so one
+for the finishing SHOOT is enough, and a second only guards against a
+DISARM. Both cellars refill at each reset.
 
 Death Mountain requires all eight Triforce shards before its bombed entrance
-can be used. Ganon drops Golden Key `30243`, Death Mountain's guardian key;
+can be used. Ganon's death hands each player it credits Golden Key `30243`,
+Death Mountain's guardian key;
 it opens Zelda's room and Ganon's great chest in it (`30648`), which holds the
 final Triforce piece `30408` and the Master Sword. The room's portal `30217`
 leads home.
@@ -641,7 +653,9 @@ tuned for players without Hermie's buffs). Hermie stands in the square only
 after a restart that put players off, so players meet the guardians
 unbuffed. A median player at the top of the band, unbuffed, wins about two
 fights in three against the guardians of Levels 1-7; the ashen Gleeok is a
-fight for two such players and Ganon one for three.
+fight for two such players. Ganon was a fight for three such players until
+2026-11-18; since then he is sized for three or four strong players buffed
+by Hermie (see "Ganon's Fight").
 
 Until then every guardian was sized for players buffed by Hermie --
 EMPOWER, TITANIC (five or six times every pool), the defence and combat
@@ -673,8 +687,8 @@ second, with what CONSIDER predicted beside it. A lost fight records the
 guardian's health left. `ganon_group.py` plays a group, unbuffed unless
 `PLAYTEST_HERMIE=1`; its leader fights Ganon with the Silver Arrow wielded
 from the first blow (`GANON_ARROW=red` keeps his weapon until Ganon flashes
-red, the tool's old way, which leaves the group wearing down all 67,500
-hit points by hand).
+red, the tool's old way, which while the arrow took a share of his health
+left the group wearing down all of it by hand).
 
 Things the retune found and fixed on the way:
 
@@ -741,14 +755,15 @@ a fresh guardian; "used" is the player's health spent in a win):
 | 6 | Gohma | 43 | 2,200 | 34 | the eye 15-20 | won 3 of 6, 56-86% used; lost with 63-558 left | 90-120 s |
 | 7 | ancient Aquamentus | 49 | 2,450 | 38 | 3 fireballs 8-12 | won 5 of 6, 62-82% used | 100-130 s |
 | 8 | ashen Gleeok | 55 | 9,200 | 45 | 4 heads 12-18 | a pair won 3 of 4 (one left at 1-42); alone lost 2 of 2 | 150-185 s |
-| 9 | Ganon | 64 | 67,500 | 100 | 4 fireballs 130-170 (250-305 since 2026-11-18) | a trio won 3 of 3 (one or two dead each time); a pair lost 2 of 2 | 20-40 s |
+| 9 | Ganon | 64 | 67,500 (15,000 since 2026-11-25) | 100 | 4 fireballs 130-170 (250-305 from 2026-11-18, 200-245 since 11-24) | a trio won 3 of 3 (one or two dead each time); a pair lost 2 of 2 | 20-40 s |
 
 Across the first seven that is 34 wins in 45, a little over two in three;
 single guardians sit between three in six and five in six, which six tries
 cannot tell apart from two in three. Ganon's trio at four fireballs of
 140-180 won one of two. Ganon's fight was short because the leader's
 wielded Silver Arrow took a tenth of his health with each landed blow;
-since 2026-11-18 it takes a thirty-fifth (see the next section).
+from 2026-11-18 it took a thirty-fifth, and since 2026-11-24 it takes no
+share at all (see "Ganon's Fight").
 
 Before 2026-11-13 (buffed basis):
 
@@ -830,8 +845,9 @@ it took any "is DEAD!!" for the guardian's, so a member's death ended the
 fight and scored it a win (the old "a buffed pair beat Ganon" came from
 that), and a second fight in one run is played in the relics the first
 looted, so only a run's first fight measures anything. An instant kill
-takes a tenth of the ashen Gleeok's health and one Silver Arrow blow's
-share of Ganon's (`hyrule_defies_instant_death`),
+takes a tenth of the ashen Gleeok's health and a thirty-fifth of Ganon's
+(`HYRULE_GANON_INSTANT_KILL_DIVISOR`, what one Silver Arrow blow took until
+2026-11-24; `hyrule_defies_instant_death`),
 so a lucky fatality cannot skip a fight sized for a group.
 
 Hit points climb guardian by guardian to Ganon's, and no guardian's blow
@@ -915,8 +931,10 @@ on**, and no more:
 
 ### Ganon Relics
 
-Ganon's corpse contains his crown, his trident and the Golden Key, two
-pieces of his drop table, and exactly one random relic from this table. All three random rewards
+Ganon's corpse contains his crown, his trident, three pieces of his drop
+table (`HYRULE_BOSS_DROPS_PER_KILL`), and exactly one random relic from this
+table; the Golden Key is not in it but handed to each player the kill
+credits. All three random rewards
 are usable below the immortal level boundary:
 
 | Relic | Vnum | Level | Slot | Unique effect |
@@ -1219,7 +1237,11 @@ the Master Sword, the Silver Arrow, The Triforce, each principal
 dungeon boss, Ganon, and reaching Princess Zelda. Finishing all nine boss
 achievements awards the `Hero of Hyrule` meta achievement.
 
-Boss credit is shared with grouped player characters present in the boss room.
+Boss credit is shared with grouped player characters present in the boss
+room, and since 2026-11-13 with any mortal in the room who struck the
+guardian, grouped or not (`achievement_record_boss_strikers`); a guardian's
+row also matches a death anywhere in its dungeon, and a chest claim records
+the chest's row for each claimer.
 The final hit still controls ordinary lifetime-kill credit, but healers and
 support characters receive the dungeon achievement. Collection bits remain
 earned after an item leaves the inventory. See [Achievement System](achievements.md)
@@ -1295,7 +1317,8 @@ Runtime rules add the behaviors the area format cannot express alone:
   guardian's key once its holder has the chest's prize. The shops' keys,
   tools, pieces and everything else are kept, and the map's plan stays on
   the client's map (`AchMaps`). `tests/test_hyrule_crumble.py`.
-- Shutters open when aggressive room guardians are defeated, and nothing
+- Shutters open when the room's Hyrule enemies are defeated (nothing in
+  Hyrule is aggressive; `hyrule_room_has_guardian()`), and nothing
   opens them before: not OPEN, PICK, DOORBASH or a ghost's pass door.
 - A puzzle's way is secret (`D` reset state 4) until its act opens it, and an
   opened way stays open while anyone is in Hyrule: the area's `D` resets skip
@@ -1307,8 +1330,12 @@ Runtime rules add the behaviors the area format cannot express alone:
   anything else (2026-11-20).
 - Ganon can be wounded by ordinary weapons, spells, poison, and lingering
   damage, but those effects and normal weapon attacks cannot kill him. Against
-  Ganon only, normal Silver Arrow strikes use full weapon mastery and deal at
-  least 10% of his maximum health after defenses. When protected from lethal
+  Ganon only, normal Silver Arrow strikes use full weapon mastery and deal
+  the arrow's own damage (they took at least a tenth of his maximum health,
+  then a thirty-fifth, until 2026-11-24). In each combat round one player,
+  with their pets and servants, takes at most a fiftieth of his maximum
+  (`ganon_round_share`); the rest of that round's blows land on nothing,
+  with no message. When protected from lethal
   damage, Ganon remains at one hit point, becomes stunned, and cannot recover.
   Combat immediately ends for everyone targeting him and his room-list
   appearance turns bright red. A level 54 or higher character must keep the
