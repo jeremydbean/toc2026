@@ -31,8 +31,8 @@ page asks for is in place; two steps are the owner's.
 
 | Mudlet asks for | Times of Chaos |
 | --- | --- |
-| A strong new-player experience | Mud School, NEWBIE INFO at creation |
-| Built-in map | the package's mapper and the world atlas (7,535 rooms, 93 areas) |
+| A strong new-player experience | Mud School, NEWBIE INFO at creation, the TUTORIAL's hints (on for every new character since 2026-11-13) |
+| Built-in map | the package's mapper and the world atlas (7,515 rooms in 91 map areas, recounted 2026-11-30) |
 | Speedwalking | click a room on the map; WALKTO in the game |
 | Vitals along the top | HP, mana, moves and experience gauges |
 | Tabbed chat | Chat, Tells, Here and Items tabs, fed by Comm.Channel |

@@ -20,8 +20,10 @@ Players normally do not need to install anything manually. In Mudlet, leave
 **Enable GMCP** and **Allow server to install script packages** enabled, create
 a profile for `timesofchaos.com` port `9000`, and connect. The local Mudlet
 alias `tocgui off` hides the interface and `tocgui on` restores it.
-`tocgui status` reports the installed package version and whether GMCP data is
-active. Mapping continues while the interface is hidden.
+`tocgui status` (or `tocgui` alone) reports the installed package version and
+whether GMCP data is active, and lists the other commands: `tocgui levels`,
+`tocgui mapcheck`, `tocgui atlas`, `tocgui note`/`tocgui notes` and `tocgui
+reader` (below). Mapping continues while the interface is hidden.
 
 Package 1.5.12 adds the fog (owner, 2026-11-12: the map shows only rooms
 you have been to, unless you hold the area's map, Dresden and the starting
@@ -49,11 +51,10 @@ mess"). Three things stacked layouts on top of each other:
   level above as outlined squares (`TMapPainter.cpp`,
   `mDrawUpperLowerLevels`, on by default; 4.x draws neither). Over a city
   with sewers under it and towers over it, that is three maps laid across
-  each other. The package turns it off at every start with
+  each other. 1.5.14 turned it off at every start with
   `setConfig("showUpperLowerLevels", false)` (the key exists from Mudlet 5.0),
-  so the map shows only the level you are on. It is a Mudlet-wide setting,
-  not a profile's: `tocgui levels` turns it back on, and the choice is kept
-  in `toc-settings.lua` in the profile so the package stops turning it off.
+  so the map showed only the level you are on. It is a Mudlet-wide setting,
+  not a profile's, and 1.5.15 stopped changing it silently: see below.
 - **The atlas layout.** `scripts/build_mudlet_package.py` used to put a room
   whose square was taken on the nearest free one, which bent every exit
   around it and packed Dresden into a solid block where neighbouring squares

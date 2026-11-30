@@ -41,8 +41,13 @@ tocgui off
 tocgui on
 ```
 
-They report package/GMCP status, hide the interface, and restore it. Mapping
-continues while the interface is hidden. If the package does not appear,
+They report package/GMCP status (with the list of the other `tocgui`
+commands), hide the interface, and restore it. Mapping continues while the
+interface is hidden. `tocgui mapcheck` says what the map shows where you
+stand and anything wrong with it; `tocgui levels on|off` chooses whether
+Mudlet draws the floors above and below yours; `tocgui atlas` explains
+loading the world map over the profile's own, which `tocgui atlas confirm`
+does after saving a backup. If the package does not appear,
 confirm both profile options above and reconnect. Manual assets and build
 instructions are in [the Mudlet directory](../mudlet/README.md).
 
@@ -54,7 +59,8 @@ or terminal libraries.
 ### Screen Readers And Notes
 
 `screenreader` in the game takes out colour, lines drawn only to decorate and
-box borders, keeping every word; in Mudlet, `tocgui reader on` hides the
+box borders, keeping every word, and `screenreader combat full|brief|quiet`
+thins the lines each blow of a fight prints; in Mudlet, `tocgui reader on` hides the
 package's panes and map window as well. `tocgui note <text>` keeps a note of
 your own on the room you stand in; `tocgui notes` lists them, never naming a
 room your map does not show.

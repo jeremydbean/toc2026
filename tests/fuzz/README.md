@@ -83,8 +83,9 @@ record in the writer's shape. `tests/fuzz/corpus/area/` is the test fixture area
 and `synthetic.are`, which has every section and record kind (an M-style
 mobile, F/A/E/T object records, teleport, river and affected rooms, doors,
 every reset letter, a shop, a special, helps, socials, `#AREADATA`).
-`python3 tests/fuzz/make_dict.py` writes `tests/fuzz/dict/`, the player dictionary
-straight from the keys `src/save.c` matches.
+`python3 tests/fuzz/make_dict.py` writes `tests/fuzz/dict/`: `player.dict`
+straight from the keys `src/save.c` matches, and `area.dict`, a fixed list of the
+area loader's section names, record letters and boundary numbers.
 
 ## What it found (2026-11-12)
 

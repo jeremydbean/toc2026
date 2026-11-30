@@ -50,19 +50,24 @@ Useful focused checks:
 
 ```bash
 make
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build
 cd area && ../merc --check-area && cd ..
 python3 scripts/check_parser.py
 python3 scripts/check_exits.py
 python3 scripts/check_resets.py
 python3 scripts/check_shops.py
 python3 scripts/area_lint.py --fail-on critical --limit 100
-python3 -m unittest discover -s tests
+scripts/test-parallel.sh test_stash          # the modules your change touches
 git diff --check
 ```
 
-Add regression coverage proportional to risk. Shared movement, combat,
-persistence, extraction, world loading, authorization, and queue changes need
-broader validation than a text-only correction.
+Build both trees: Make and CMake disagree on more than warnings. The whole
+test suite is hundreds of module-minutes and is not meant to be run
+routinely; run the relevant modules and let CI run what the change needs
+(`scripts/ci/classify.py`). Add regression coverage proportional to risk.
+Shared movement, combat, persistence, extraction, world loading,
+authorization, and queue changes need broader validation than a text-only
+correction. A push to `main` is a deploy once CI's `deploy-gate` passes.
 
 ## Change Checklist
 
@@ -70,8 +75,8 @@ Before requesting review:
 
 1. Re-read the diff from a clean `git status`.
 2. Confirm only intended source, generated output, tests, and docs changed.
-3. Run focused tests during development and the full validation suite at the
-   end.
+3. Run focused tests during development, both builds, and the relevant
+   modules at the end; the full suite when the change is broad.
 4. Test invalid input and interrupted/error paths, not only success.
 5. Verify player-facing text, in-game help, and documentation agree with code.
 6. Verify formatted output with color and paging both enabled and disabled.

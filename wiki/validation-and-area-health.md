@@ -64,9 +64,13 @@ Example:
 
 ### `scripts/validate.sh`
 
-Use this from Linux, macOS, WSL, containers, and CI. It accepts:
+Use this from Linux, macOS, WSL, containers, and CI. It takes one argument --
+`quick` (the checks that need no compiler; CI's `quick` job), `build` (the
+strict build and the checks that need its binary; CI's `build` job) or `all`
+(both, then every test module; the default) -- and accepts:
 
 - `PYTHON=/path/to/python` to choose a Python interpreter
+- `TOC_STRICT_CONVERSION=1` to make the strict warnings errors, as CI does
 - `RUN_SMOKE=1` to run the live startup smoke test
 - `SMOKE_PORT=9999` to choose the smoke-test port
 
@@ -80,15 +84,16 @@ PYTHON=python3 RUN_SMOKE=1 SMOKE_PORT=9999 bash scripts/validate.sh
 
 | Step | Command or behavior | Purpose |
 |------|---------------------|---------|
-| C clean build | `make clean && make` | Proves the default native build still works |
-| Strict C build | `make WARNFLAGS=...` | Catches warning regressions under the project strict-warning set |
+| Strict C build | `make clean && make WARNFLAGS=...` | One clean C17 build under the project strict-warning set (`validate.ps1` still builds twice, default then strict) |
 | Area validation mode | `cd area && ../merc --check-area` | Boots the world database and exits without listening on a port |
+| Recovery and iterator | `tests/test_game_recovery.sh`, `tests/test_list_iterator.c` under ASan/UBSan | The recovery script's failure paths and the list iterator's deferred free |
 | Optional smoke | `timeout 25s ../merc <port>` | Confirms the server can start and remain alive briefly |
 | Python syntax | `python -m py_compile ...` | Catches import and syntax errors in admin/helper scripts |
+| Generated assets | `scripts/build_mudlet_package.py --check`, `scripts/build_seasonal_areas.py --check` | The Mudlet package and starter map, and the holiday area copies, match their sources |
 | Legacy area checks | `scripts/check_parser.py`, `scripts/check_exits.py`, `scripts/check_resets.py`, `scripts/check_shops.py` | Validates basic parser counts and cross-reference integrity |
 | Area-health lint | `scripts/area_lint.py --fail-on critical` | Catches structural area issues with severity tiers |
-| Unit tests | `python -m unittest discover -s tests` | Exercises area-health output and web-admin API behavior |
-| Whitespace check | `git diff --check` | Catches trailing whitespace and patch formatting problems |
+| Unit tests | `scripts/test-parallel.sh` (`all` only) | Every test module, across every core |
+| Whitespace check | `git diff --check` (not `log/` or player state) | Catches trailing whitespace and patch formatting problems |
 
 ## Focused Commands
 
@@ -186,7 +191,7 @@ Info findings are cleanup candidates and are not deployment blockers by default.
 
 ## Current Disconnected-Room Review
 
-The baseline, recounted on 2026-11-15, is 102 listed area entries, 2,508 mobiles, 3,762 objects, and 7,766 rooms, with 0 critical, 12 warning, and 1,691 informational findings. Most of the informational growth since the first Hyrule pass is source-less objects the generated Hyrule guardians drop at kill time rather than through area resets (see the baseline notes in `AGENTS.md` for the exact arithmetic). The topology review earlier reduced the warning-level baseline from 21 areas to 11 without hiding unexplained rooms; the current 12 is that plus one later disconnected group. Operational pet storage, hardcoded/private rooms, jails, staff quest staging, and solitary rooms are now inferred or reported at info severity. The broken `#65` self-loop was repaired between `connect.are` and Hell room `#13418`, and Marilyn now uses the pet-shop special required by Solace's bird factory.
+The baseline, recounted on 2026-11-30, is 102 listed area entries, 2,509 mobiles, 3,767 objects, and 7,766 rooms, with 0 critical, 12 warning, and 1,697 informational findings. Most of the informational growth since the first Hyrule pass is source-less objects the generated Hyrule guardians drop at kill time rather than through area resets (see the baseline notes in `AGENTS.md` for the exact arithmetic). The topology review earlier reduced the warning-level baseline from 21 areas to 11 without hiding unexplained rooms; the current 12 is that plus one later disconnected group. Operational pet storage, hardcoded/private rooms, jails, staff quest staging, and solitary rooms are now inferred or reported at info severity. The broken `#65` self-loop was repaired between `connect.are` and Hell room `#13418`, and Marilyn now uses the pet-shop special required by Solace's bird factory.
 
 The Python tools report 102 entries from `area.lst`, while the native validator reports 95 indexed areas. This is expected: seven list entries (`commands`, `routelist`, `skills`, `spells`, `masters`, `toc`, `social`) are help/social data files with no `#AREA` record. The 95 includes the `custom.are` builder workshop; the C loader creates a separate online-building area only when `area.lst` does not list that file.
 
@@ -243,13 +248,16 @@ The dashboard does not deploy; the live Oracle host is deployed by
 
 The maintained deployment has three backup layers:
 
-- Scheduled/admin archives: `backup` and web-admin backup actions create `backups/*.tar.gz` archives from `player/`, then prune archives older than 30 days.
-- Per-player snapshots: successful saves write snapshots under `player/versions/<Name>/`, throttled by `PLAYER_SNAPSHOT_MIN_INTERVAL` and capped by `PLAYER_VER_MAX`. `prestore` bypasses throttling for its pre-change safety snapshot and atomically replaces the live file.
-- Off-host snapshots: `toc-state-sync.timer` (`deploy/windows-vm/toc-state-sync`)
-  age-encrypts the complete player directory before updating its dedicated
-  Git remote. Validate both the
-  timer/push and an actual decrypt/list operation with the off-device recovery
-  key; never print player archive contents during the check.
+- Scheduled/admin archives: `backup` and web-admin backup actions create `backups/*.tar.gz` archives from `player/`. Each job first expires archives past the newest six that are older than 30 days (and the oldest past those six over a 4 GB budget), and starts none without room for it.
+- Per-player snapshots: successful saves write snapshots under `player/versions/<Name>/`, at most one ordinary copy a minute (`PLAYER_SNAPSHOT_MIN_INTERVAL`), plus milestones (death, remort, restores and the rest). `snapshot_prune()` keeps every ordinary copy for a day, the newest of each hour for a week and of each day for a year, and a milestone for 90 days and the newest `PLAYER_MILESTONE_MAX` of its kind for ever. `prestore` bypasses throttling for its pre-change safety snapshot and atomically replaces the live file.
+- Off-host state: `deploy/windows-vm/toc-state-sync`, started by
+  `toc-state-sync.path` within seconds of a save and by its timer every
+  minute, commits `player/`, `gods/`, `heroes/`, `corpse/`, the logs and the
+  area runtime files to the public repository in plaintext, never
+  force-pushed, then pushes the same commit to a private mirror. There is no
+  encrypted copy (`AGENTS.md`, "Backups Say How They Went"). Check its
+  receipts in `/var/lib/toc-state-sync/` and rehearse a restore
+  (`wiki/player-backups.md`).
 
 The `diagnostics` immortal command shows:
 
@@ -270,8 +278,9 @@ A `plan` job decides what a change needs (`scripts/ci/classify.py`):
 documentation runs the cheap checks and any test that holds a document to
 the code; the browser client, the dashboard and test modules run their own
 tests; anything touching C, the world, the test harness, CI or deploy
-policy runs everything -- the cheap `quick` checks, both builds, eight
-duration-balanced test shards, the serial job and the sanitizer shards. It
+policy runs everything -- the cheap `quick` checks, both builds, up to
+fourteen duration-balanced test shards, the serial job and five sanitizer
+shards. It
 compares the change with the last commit on `main` whose `deploy-gate`
 passed, so a documentation commit on top of failing code still runs that
 code's full suite. The nightly run and a manual "full" run always run

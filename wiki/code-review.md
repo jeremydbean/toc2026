@@ -13,7 +13,9 @@ recordkeeping statement, not proof that the legacy code has no defects. New
 findings should include severity, player impact, reproduction, affected
 revision, fix status, and regression coverage.
 
-Before opening a change, run:
+Before opening a change, build both trees and run the relevant test modules
+(`scripts/test-parallel.sh <module>`); CI runs everything a change needs. For
+a broad change, run the full suite:
 
 ```bash
 bash scripts/validate.sh
@@ -27,9 +29,9 @@ On Windows, run:
 
 See `wiki/validation-and-area-health.md` for the full validation and area-health runbook.
 
-The parsed-world baseline, recounted on 2026-11-15, is 102 listed area entries,
-2,508 mobiles, 3,762 objects, and 7,766 rooms, with 0 critical, 12 warning, and
-1,691 informational area-health findings.
+The parsed-world baseline, recounted on 2026-11-30, is 102 listed area entries,
+2,509 mobiles, 3,767 objects, and 7,766 rooms, with 0 critical, 12 warning, and
+1,697 informational area-health findings.
 
 ## Resolved Findings
 
@@ -41,7 +43,10 @@ The parsed-world baseline, recounted on 2026-11-15, is 102 listed area entries,
   password.
 - **Current status**: resolved. Every password-bearing command and deletion
   guard is `LOG_NEVER`, with a regression test in
-  `tests/test_sensitive_command_logging.py`.
+  `tests/test_sensitive_command_logging.py`. `LOG_NEVER` now means only "keep
+  out of the global log"; what keeps their arguments (and ALIAS's) out of
+  every log, a watched character's and the play journal included, is
+  `command_hides_arguments()` in `src/interp.c`.
 
 ### Web admin queue processing on Unix builds
 

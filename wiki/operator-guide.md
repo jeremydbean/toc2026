@@ -33,8 +33,11 @@ clamping the current pool to it.
 ## Trust And Command Discovery
 
 Normal players advance through level 59 after remorts. Levels 60-70 are
-immortal/staff trust levels. A command's minimum trust is defined in
-`src/interp.c`; do not assume every immortal can perform every operation.
+immortal/staff levels (70 is implementor). Above them are trusts, not levels:
+71, which only the creator can give with TRUST and which outranks every
+implementor, and 72, the creator (a saved flag the founder grants with
+CREATOR). A command's minimum trust is defined in `src/interp.c` (`CR` is the
+creator alone); do not assume every immortal can perform every operation.
 
 **Staff are immortals by level; trust only opens commands** (owner,
 2026-11-12: "let trusted players act as mortals across the board",
@@ -60,9 +63,10 @@ diagnostics
 ```
 
 **Luck is the creator's to command** (trust 72; 2026-11-17). FATE
-<player> MISRECALL [room] / EMERGENCY / RUSH / MAP / CLEAR fixes that
-player's next roll of that kind, spent where the roll is made and never
-told to them; DISASTER <kind> AREA <area> starts a disaster in any
+<player> MISRECALL [room] / EMERGENCY / RUSH / MAP / DISASTER <kind> /
+CLEAR fixes that player's next roll of that kind, spent where the roll is
+made and never told to them, online or offline; FATE <player> LUCK <hours>
+[points] (or LUCK OFF) gives or ends the timed `luck` affect; DISASTER <kind> AREA <area> starts a disaster in any
 occupied area and DISASTER <kind> <player> lands one on them at once with
 no saving throw (never lethal, never in a shelter); GRANTPSI is the
 creator's too. HELP FATE, HELP DISASTER and HELP GRANTPSI have the
@@ -124,9 +128,9 @@ with `REPORTS REPLY <player> <short answer>`: the player is told at once
 if online, or at login. Keep replies to a few plain sentences: what was
 wrong, what changed, what to do now.
 
-Recounted on 2026-11-15, the checked-in parser inventory is 102 listed area
-files, 7,766 rooms, 2,508 mobiles, and 3,762 objects (the native validator
-said `areas=95 mobs=2508 objects=3762 rooms=7766`); recount with the tools
+Recounted on 2026-11-30, the checked-in parser inventory is 102 listed area
+files, 7,766 rooms, 2,509 mobiles, and 3,767 objects (the native validator
+said `areas=95 mobs=2509 objects=3767 rooms=7766`); recount with the tools
 rather than trusting this line. Native and Python area totals differ because seven
 listed help/social files have no `#AREA` record: the native validator reports
 95 areas, including the `custom.are` builder workshop. Investigate unexpected deltas, not the known counting model.
@@ -166,8 +170,8 @@ wizlock
   "The game is shutting down." If the marker cannot be written the game stays
   up and says so, since it would only come back as after a `reboot`.
 - Both are creator-only (trust 72).
-- `newlock` controls new-character creation.
-- `wizlock` restricts login according to the command's live help.
+- `newlock` controls new-character creation; creator-only.
+- `wizlock` restricts login according to the command's live help; creator-only.
 
 ### The Automatic Seasonal Restart
 
@@ -252,7 +256,8 @@ curl -fsS http://127.0.0.1:9001/api/health
 curl -fsS http://127.0.0.1:9001/api/stats
 ```
 
-Additional trust-gated commands such as `memory`, `sockets`, `mwhere`, `owhere`,
+Additional trust-gated commands such as `memory`, `memcheck` (the stale-pointer
+sweep's catches and the quarantine), `sockets`, `mwhere`, `owhere`,
 `gwhere`, and `dump_exits` help inspect a suspected subsystem. Use their help
 before running them against a busy production server.
 
@@ -268,17 +273,21 @@ backup daily
 
 - Four-hour archives use a timestamped filename.
 - Daily archives use a date-oriented filename.
-- Both archive `player/` and prune `*.tar.gz` files older than 30 days from the
-  configured backup directory.
+- Both archive `player/`. Before writing, the job expires archives past the
+  newest six (`TOC_BACKUP_KEEP`) that are older than 30 days, then the oldest
+  past those six while the archives hold more than `TOC_BACKUP_BUDGET_MB`
+  (4096); without room for the new archive it starts none and tells staff on
+  WIZINFO. A failed archive never replaces the last good one.
 - Dashboard `POST /api/backup` queues the same backup operation.
 
 Verify success in three places: the in-game/log completion message, a new
 nonempty file in `backups/`, and an off-host copy when the operation protects a
 major change.
 
-The off-host copy is the public GitHub sync (`toc-state-sync`, every five
-minutes, plaintext, never force-pushed). There is no encrypted off-host
-layer: the owner removed it on 2026-11-23 because it duplicated the sync
+The off-host copy is the public GitHub sync (`toc-state-sync`, within
+seconds of every save through `toc-state-sync.path` and at least every minute
+through its timer, plaintext, never force-pushed), followed by the same commit
+to the private mirror. There is no encrypted off-host layer: the owner removed it on 2026-11-23 because it duplicated the sync
 and cost a key that could be lost (`AGENTS.md`, "Backups Say How They
 Went"). Check the sync with:
 
@@ -286,6 +295,7 @@ Went"). Check the sync with:
 sudo cat /var/lib/toc-state-sync/last-attempt     # ok, nochange, skipped or failed, and why
 sudo cat /var/lib/toc-state-sync/last-success     # when, and the commit GitHub holds
 systemctl list-timers toc-state-sync.timer
+systemctl is-active toc-state-sync.path
 ```
 
 Only a restore proves a backup: run the drill in `wiki/player-backups.md`
@@ -358,9 +368,11 @@ offline:
 resetpwd <player> <newpassword>
 ```
 
-The command refuses a target at or above the operator's trust, validates the
-new value, rewrites through a temporary player file, and announces the reset
-without logging the password argument. Set a unique temporary value, deliver it
+The command refuses a target who is in the game or still at the login
+prompts, and one rank protects (`rank_protects`: anyone who outranks you, or a
+peer below implementor rank -- implementors may reset each other), validates
+the new value, rewrites through a temporary player file, and announces the
+reset without logging the password argument. Set a unique temporary value, deliver it
 through an appropriately private channel, and ask the player to change it after
 login. The command still crosses the operator's unencrypted Telnet connection.
 
@@ -395,8 +407,9 @@ puzzle/portal. Inspect room vnum, flags, exits, and area documentation. Use
 trust-gated movement commands only after recording the original location and
 checking carried followers, mounts, combat, and scripted state.
 
-For Hyrule, recall is intentionally disabled. Valid exits are the secret-tree
-return and post-Ganon portal; do not treat that design as a generic recall bug.
+In Hyrule only the nine dungeons (rooms 30400-30645) are no-recall; the
+overworld lets a player recall away. Inside a dungeon, PORTAL and ASTRAL WALK
+still leave it; do not treat the dungeons' design as a generic recall bug.
 
 ### Maps And The Cartographer
 
@@ -444,7 +457,8 @@ HELP AQUEST.
 
 Relevant command families include:
 
-- Access: `allow`, `ban`, `deny`, `newlock`, `wizlock`.
+- Access: `allow`, `ban`, `deny`, `undeny`, `newlock`, `wizlock` -- all
+  creator-only (trust 72), as are `log` and `snoop`.
 - Session control: `sockets`, `dump`/disconnect handling, `freeze`, `jail`.
 - Communication restrictions: `nochannels`, `noemote`, `nonote`, `noshout`,
   `notell`, `notitle`.
@@ -504,11 +518,18 @@ GET  /api/logs
 WS   /ws/logs (token in first JSON message)
 GET  /api/events
 WS   /ws/events (token in first JSON message)
+GET  /api/logs/page
 GET  /api/admin/status
 GET  /api/host/status
 GET  /api/host/resources
+GET  /api/host/actions
+POST /api/host/actions
 GET  /api/players
 GET  /api/player/{name}
+GET  /api/logins
+GET  /api/channels
+GET  /api/oracle
+POST /api/announce
 POST /api/wizinfo
 POST /api/command
 POST /api/backup
@@ -546,7 +567,16 @@ Important distinctions:
   reads `"journal"` and the number is only an upper bound: a session that ends
   without a recorded close leaves a stale `connect` in `log/logins.tsv`, so
   the journal over-reports and never under-reports. Check `source` before
-  trusting the count to decide whether a restart is safe.
+  trusting the count to decide whether a restart is safe. The count includes
+  staff; `toc-auto-deploy` asks the game for MSSP's `MORTALS` instead
+  (`toc-game-probe --mortals`), so staff online never hold a deploy.
+- `/api/host/actions` asks the host's root helper for one of a fixed list of
+  maintenance actions (the Operations page's **Server maintenance** panel);
+  [disaster-recovery.md](disaster-recovery.md) has the list.
+- A WIZINFO line is also written to `log/webadmin-events.tsv`, which the state
+  sync publishes. Lines saying where the black market dealer, the treasure
+  goblin or a waiting turkey or dragon is right now go to staff online only
+  (`wizinfo_unpublished`); `blackmarket` and `goblin` show where they are.
 - `/api/reload` reparses area files for the dashboard and rejects a parser swap
   if critical area-health findings exist. It does not reload the live game.
 - `/api/shutdown` queues an in-game shutdown request. Compose restart policy may

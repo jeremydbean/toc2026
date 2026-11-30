@@ -5,8 +5,8 @@ areas, rooms, and -- as the later phases land -- mobiles, objects, and the
 resets that make them respawn. Everything here is done with ordinary
 commands at the prompt; you never leave the game or edit a file by hand.
 
-Building commands are god-level (level 69 and up; MSHOW, OSHOW, ALIST,
-ASTAT and RESETS from 68). If a command answers "Huh?" you are not high
+Building commands are god-level (level 69 and up; MSHOW, OSHOW, RSHOW,
+ALIST, ASTAT and RESETS from 68). If a command answers "Huh?" you are not high
 enough.
 
 > **New to this?** Type `build` and let the game ask you what you want --

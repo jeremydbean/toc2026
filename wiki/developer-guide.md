@@ -51,7 +51,9 @@ It:
 - reads logs and backup metadata
 - optionally reads bounded, fixed-scope host/systemd telemetry without a shell
 - writes high-impact actions to `area/webadmin.queue`
-- touches a configured host-update request file without running privileged code
+- asks the host's root helper for one of a fixed list of maintenance actions
+  by writing a request file (`webadmin/host_actions.py`,
+  `deploy/windows-vm/toc-host-action`), without running privileged code
 - bridges a browser WebSocket to the local game port
 
 Dashboard `reload` swaps the Python parser after critical validation succeeds.
@@ -113,6 +115,7 @@ The parsers have different purposes and both must pass.
 | `skills.c` | Skill groups, practice/gain/teaching, skill utilities |
 | `gear_compare.c` | Advanced loadout/profile comparison model |
 | `handler.c` | Character/object/affect lookup and state helpers |
+| `recycle.c`, `memtrack.c`, `memguard.c` | Release to the quarantine, liveness by address and serial, the stale-pointer sweep, MEMCHECK (the old free-list pools are gone; see "Memory Is The System Allocator's" in `AGENTS.md`) |
 | `update.c` | Periodic updates, advancement, archive backups, world ticks |
 | `save.c` | Player serialization, loading, and version snapshots |
 | `quest.c`, `pkill.c` | Automated quest and player-killing systems |
@@ -136,10 +139,15 @@ make clean
 make
 ```
 
-Default compile definitions/options include `-std=c17`, `-O2`,
-`-DROM`, `-Dunix`, `-Wall`, and `-Wextra`. Linux links `libcrypt`, `libm`, and
-`libz`; macOS links `libm` and `libz` and expects `crypt` from the platform C
-library. `libz` backs MCCP2 output compression in `src/telnet_proto.c`.
+Default compile definitions/options are `-std=c17 -O2 -DROM -Dunix`, and the
+default `WARNFLAGS` is `-Wall -Wextra` plus the whole strict set
+(`CONVERSION_WARNINGS` and `QUALITY_WARNINGS` in the Makefile; gcc's
+`-Warith-conversion`, `-Wformat-overflow=2` and `-Wformat-truncation=2` only
+where the compiler takes them). Linux links `libcrypt`, `libm`, `libz`,
+`-pthread` and `-rdynamic` (crash.log backtraces name functions); macOS links
+`libm`, `libz` and `-pthread` and expects `crypt` from the platform C library.
+`libz` backs MCCP2 output compression in `src/telnet_proto.c`; threads back the
+DNS worker in `src/dnsasync.c`.
 
 Override warning flags without editing the Makefile:
 
@@ -148,9 +156,10 @@ make clean
 make WARNFLAGS='-Wall -Wextra -Wshadow -Wsign-compare -Wconversion -Wsign-conversion -Wformat-overflow=2 -Wunused-parameter -Wstrict-prototypes -Wold-style-definition -Wmissing-prototypes -Wcast-qual'
 ```
 
-The tree is clean under `-Wshadow -Wsign-compare -Wconversion
--Wsign-conversion`; keep them in any `WARNFLAGS` you pass (the default
-carries them). CI makes them errors (`TOC_STRICT_CONVERSION`), and
+The tree is clean under all of them; keep them in any `WARNFLAGS` you pass
+(the example is `scripts/validate.sh`'s strict set, which adds gcc's extras
+itself). CI makes them errors (`TOC_STRICT_CONVERSION=1 bash
+scripts/validate.sh build`, and `-DTOC_STRICT_CONVERSION=ON` for CMake), and
 `tests/test_strict_warnings.py` fails on any. See "Strict Warnings" in
 `AGENTS.md`.
 
@@ -166,17 +175,20 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ```
 
-Output is `bin/rom` at the repository root, not inside the build directory.
+Output is `bin/rom` at the repository root, not inside the build directory,
+for every CMake tree unless `TOC_BIN_DIR` names another; give a second tree
+its own, or a Release rebuild overwrites the sanitizer binary.
 
 Sanitizer build:
 
 ```bash
 cmake -S . -B build-sanitize \
   -DCMAKE_BUILD_TYPE=Debug \
-  -DENABLE_SANITIZERS=ON
+  -DENABLE_SANITIZERS=ON \
+  -DTOC_BIN_DIR="$PWD/build-sanitize/bin"
 cmake --build build-sanitize
 cd area
-ASAN_OPTIONS=detect_leaks=1 ../bin/rom --check-area
+ASAN_OPTIONS=detect_leaks=1 ../build-sanitize/bin/rom --check-area
 ```
 
 When adding a new C source file, update `CMakeLists.txt`. Make discovers
@@ -233,7 +245,9 @@ area boot are POSIX-oriented.
 ### Linux, macOS, And CI
 
 ```bash
-bash scripts/validate.sh
+bash scripts/validate.sh          # everything
+bash scripts/validate.sh quick    # the cheap checks, no compiler
+bash scripts/validate.sh build    # the strict build and the checks that need its binary
 ```
 
 ### Windows PowerShell
@@ -244,20 +258,26 @@ bash scripts/validate.sh
 .\scripts\validate.ps1 -Distro Ubuntu-24.04
 ```
 
-The suite covers:
+The Bash suite covers:
 
-1. clean default C build
-2. clean strict-warning C build
-3. native `merc --check-area`
-4. optional timed live startup smoke
+1. one clean C17 Make build with the strict warning set
+2. native `merc --check-area`
+3. the game-recovery script scenarios and the list-iterator sanitizer test
+4. optional timed live startup smoke (`RUN_SMOKE=1`)
 5. Python syntax compilation
-6. parser inventory and exit/reset/shop references
-7. shared area-health linting
-8. Python unit/API tests
-9. `git diff --check`
+6. the Mudlet package/starter map and seasonal area copies are current
+   (`--check`)
+7. parser inventory, exit/reset/shop references and area-health linting
+8. every test module, through `scripts/test-parallel.sh`
+9. the whitespace check (`git diff --check`, `log/` and player state excluded)
 
-Run the full suite before merging changes to shared gameplay, persistence,
-world loading, build configuration, generated content, or dashboard contracts.
+`validate.ps1` still runs a default and a strict build. The whole test suite
+is hundreds of module-minutes, and the maintainer does not want it run
+routinely: build both trees, run the relevant test module, and let CI run
+everything (it plans what a change needs; see
+[Validation And Area Health](validation-and-area-health.md#ci)). Reach for the
+full suite locally only when a change is broad enough that collateral damage
+is a real risk.
 
 ## Focused Validation
 
@@ -277,23 +297,24 @@ python3 scripts/check_shops.py
 
 # Shared dashboard/CLI health engine.
 python3 scripts/area_lint.py --fail-on critical --limit 20
-python3 scripts/area_lint.py --format json --output area-health.json
+python3 scripts/area_lint.py --json > area-health.json
 
-# Tests.
-python3 -m unittest discover -s tests
+# Tests: the modules you need, in parallel, from the repository root.
+scripts/test-parallel.sh test_stash test_alias
 
 # Patch hygiene.
 git diff --check
 ```
 
-Parser baseline (recounted 2026-11-15):
+Parser baseline (recounted 2026-11-30; recount with the tools rather than
+copying this):
 
 ```text
 102 listed area entries
-2,508 mobiles
-3,762 objects
+2,509 mobiles
+3,767 objects
 7,766 rooms
-0 critical, 12 warning, 1,691 information area-health findings
+0 critical, 12 warning, 1,697 information area-health findings
 ```
 
 Seven `area.lst` entries (`commands.are`, `routelist.are`, `skills.are`,
@@ -339,8 +360,9 @@ when a change crosses C/Python, parser/runtime, persistence, or world boundaries
    state, success, and interrupted success.
 
 Command-table order matters because prefix matching selects the first eligible
-match. Place aliases deliberately and use `LOG_NEVER` for password-bearing
-commands.
+match. Place aliases deliberately. `LOG_NEVER` only keeps a command out of the
+global log; a command whose arguments must never be written anywhere (a
+password-bearing one) goes on `command_hides_arguments()` in `src/interp.c`.
 
 ## Player Output, Color, And Paging
 
@@ -488,9 +510,11 @@ Development rules:
 - Add API tests for success, missing token, wrong token, malformed input,
   boundary limits, filesystem races, and parser failure.
 - Document whether a route is public or protected whenever adding one.
-- Keep host operations request-based. The web process may touch the configured
-  update request path, but must not receive general sudo or execute user-supplied
-  shell commands.
+- Keep host operations request-based. The web process may write the
+  host-actions request file naming one of its fixed actions (`ACTIONS` in
+  `webadmin/host_actions.py`, held to the root helper's list by
+  `tests/test_host_actions.py`), but must not receive general sudo or execute
+  user-supplied shell commands.
 - Keep host telemetry opt-in, authenticated, bounded, and fixed-scope. Never
   accept a browser-supplied executable, argument, systemd unit, journal selector,
   repository, or file path.
@@ -655,14 +679,16 @@ Before requesting review:
 1. Confirm `git status` contains only intended changes.
 2. Review the complete diff, including generated files.
 3. Run focused tests while developing.
-4. Run the full platform validation suite.
+4. Build both trees and run the relevant test modules; run the full suite
+   only for a broad change, and let CI run everything.
 5. Check `git diff --check`.
 6. Update player, host, operator, developer, security, and in-game help as
    applicable.
 7. Document persistence/API/world-format compatibility.
 8. Include manual test steps for behavior that automated tests cannot cover.
 9. Keep real player/god data and secrets out of the commit.
-10. Deploy through a reviewed branch with a verified backup and rollback point.
+10. Remember that a push to `main` is a deploy: `toc-auto-deploy` ships it once
+    CI's `deploy-gate` passes and nobody mortal is playing.
 
 ## Related Documentation
 
