@@ -213,7 +213,7 @@ class AdditionalRareMechanicTests(unittest.TestCase):
         self.assertIn("possibly to zero for simple items",
                       " ".join(self.skill_help.split()))
         self.assertIn("pending quest-point reward", self.command_help)
-        self.assertIn("5-7 more", self.command_help)
+        self.assertIn("5 to 7 practices", self.command_help)
         self.assertIn("cannot be used when doing so would reduce", self.skill_help)
         # RAISE DEAD spills what does not fit, as the code always did; the
         # help said otherwise until 2026-11-04.

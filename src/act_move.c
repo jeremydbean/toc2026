@@ -4672,7 +4672,7 @@ void do_enter( CHAR_DATA *ch, char *argument )
 
    if(obj->value[2] < 0)
    {
-    act("$p implodes into nonexistance.",ch,obj,NULL,TO_ROOM);
+    act("$p implodes into nonexistence.",ch,obj,NULL,TO_ROOM);
     extract_obj( obj );
    }
 

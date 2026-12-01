@@ -132,9 +132,9 @@ class MoneySafetyRegressionTests(unittest.TestCase):
         self.assertNotRegex(thief, r"victim->new_\w+\s*\*")
 
     def test_bank_and_casino_help_matches_runtime_defaults_and_limits(self) -> None:
-        self.assertIn("if omitted, platinum is assumed", self.help)
+        self.assertIn("platinum unless you name another", self.help)
         self.assertIn("1 to 100,000 gold", self.help)
-        self.assertIn("Bets above 500 gold require confirmation", self.help)
+        self.assertIn("A bet over 500 gold waits for BET CONFIRM", self.help)
 
 
 if __name__ == "__main__":

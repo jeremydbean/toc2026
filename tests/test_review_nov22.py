@@ -249,7 +249,7 @@ class RepliesAndWordsTests(unittest.TestCase):
                 versus = hero.sync("help save vs")
                 self.assertIn("saving throw", versus.lower(), versus)
                 jug = hero.sync("help jug")
-                self.assertIn("drink container", jug.lower(), jug)
+                self.assertIn("drinks from a jug", jug.lower(), jug)
                 for client in (staff, hero):
                     client.send("quit")
                     client.wait_closed()

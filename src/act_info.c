@@ -4750,7 +4750,7 @@ void do_scan( CHAR_DATA *ch, char *argument )
 
     if ( ch->position < POS_SLEEPING )
     {
-	send_to_char( "Your down for the count!\n\r", ch );
+	send_to_char( "You're down for the count!\n\r", ch );
 	return;
     }
 

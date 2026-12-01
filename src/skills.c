@@ -823,7 +823,7 @@ void do_groups(CHAR_DATA *ch, char *argument)
      {
 	send_to_char("No group of that name exist.\n\r",ch);
 	send_to_char(
-	    "Type 'groups all' or 'info all' for a full listing.\n\r",ch);
+	    "Type 'groups all' for a full listing.\n\r",ch);
 	return;
      }
 

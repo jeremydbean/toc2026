@@ -2164,6 +2164,12 @@ static bool typed_line_whole( const char *line )
     char word[MAX_INPUT_LENGTH];
     int i;
 
+    /* ';' is GTELL's shortcut: ";on my way; wait" is one group tell. */
+    while ( isspace( (unsigned char)*line ) )
+        line++;
+    if ( *line == ';' )
+        return TRUE;
+
     one_argument_const( line, word );
     if ( strlen( word ) < 2 )
         return FALSE;

@@ -4059,8 +4059,8 @@ void spell_raise_dead( int sn, int level, CHAR_DATA *ch, void *vo )
 
     if(victim->in_room != ch->in_room)
     {
-      act("$n slowly loses $s corporeal form to return to a previous existance.", victim, NULL,NULL, TO_ROOM);
-      send_to_char("Your corporeal form dissipates as you return to a previous existance.\n\r",victim);
+      act("$n slowly loses $s corporeal form to return to a previous existence.", victim, NULL,NULL, TO_ROOM);
+      send_to_char("Your corporeal form dissipates as you return to a previous existence.\n\r",victim);
       char_from_room(victim);
       char_to_room(victim, ch->in_room);
     }
@@ -5086,7 +5086,7 @@ void spell_fire_shield( int sn, int level, CHAR_DATA *ch, void *vo )
     af.bitvector = 0;
     af.bitvector2 = AFF2_FLAMING_HOT;
     affect_to_char( victim, &af );
-    act( "$n's shouts 'FLAME ON!' and bursts into flames.", victim,
+    act( "$n shouts 'FLAME ON!' and bursts into flames.", victim,
 	  NULL, NULL, TO_ROOM );
     send_to_char( "You are enveloped in an aura of molten flame!\n\r", victim );
     return;
@@ -5118,7 +5118,7 @@ void spell_frost_shield( int sn, int level, CHAR_DATA *ch, void *vo )
     af.bitvector = 0;
     af.bitvector2 = AFF2_FLAMING_COLD;
     affect_to_char( victim, &af );
-    act( "$n's shouts 'ICE ICE BABY!' and bursts into flames.", victim,
+    act( "$n shouts 'ICE ICE BABY!' and bursts into frozen flames.", victim,
 	  NULL, NULL, TO_ROOM );
     send_to_char( "You are enveloped in an aura of frozen flame!\n\r", victim );
     return;

@@ -8,6 +8,19 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-01 -- the in-game help checked against the code
+
+- All 624 help pages were read against the code that implements them; 217
+  were rewritten: 82 said something the code contradicts, 82 left out
+  options, limits or rules, and 36 were cut down (pages over 250 words: 35
+  to 18). Every claim kept was checked; see tests/test_help_review_fixes.py
+  and the updated phrase checks in the help tests.
+- Code the review found wrong: a line starting with `;` is a group tell
+  again (the typed-line splitter ate it); NONOTE now stops NOTE SEND;
+  staff ORACLE alone shows her status; STRING OBJ EXTENDED keeps its
+  newline; WALKTO said QUEST REQUEST (that is the Q/A channel) and the
+  holiday list and GROUPS pointed at the wrong topics; message typos.
+
 ### 2026-11-30 -- longer idle time, WIMPY AFK
 
 - **Idle timeout doubled (owner):** 30 minutes at level 1, plus 2 per 5

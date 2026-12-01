@@ -284,11 +284,14 @@ yours.
 
   - Costs 50 mana on success, a little on a miss.  If nothing it could
     fetch matches, you are told and it costs nothing.
-  - It cannot fetch money, treasure, hidden containers, carried items,
-    NOLOCATE items, or from protected or no-teleport rooms, and respects
-    carry limits, ownership and quest binding.
+  - It cannot fetch money, treasure, anything carried or inside a
+    container, anything above your level, NOLOCATE or no-teleport items,
+    anything lying in Hyrule, or from safe, no-recall, private, jail or
+    no-teleport rooms.  It respects carry limits, ownership and quest
+    binding.
   - A player's corpse you may loot comes from anywhere but a jail, a
     dungeon or a no-recall room included, whole, gear and all.
+  - It does not work while you are on a Hero Quest.
 
 Level 21 psionic power.
 
@@ -344,9 +347,9 @@ with that weapon.  Any class may use any weapon.
 
 Your class sets which weapon you start with and how well.  Rakar the
 Weaponsmaster (WALKTO RAKAR) practises every weapon skill with anyone.
-Knowing both your weapon and your foe's helps you PARRY.
+Knowing your foe's weapon as well as your own helps you DISARM them.
 
-See also: ARCHERY, PARRY, WEAPON MASTERY, WEAPON FLAGS
+See also: ARCHERY, DISARM, PARRY, WEAPON MASTERY, WEAPON FLAGS
 ~
 
 0 'WEAPON MASTERY' MASTERY WEAPONSMASTERY~
@@ -365,9 +368,10 @@ See also: WARRIOR, THIEF, GUILDS, WEAPONS
 ~
 
 -1 AGGROSTAB~
-Passive.  When an aggressive monster is about to attack you, you may get
-the first strike instead.  A thief by class who knows BACKSTAB may open
-with a backstab.
+Passive.  When an aggressive monster is about to attack you, a chance
+(about half your skill) that you strike first instead.  A thief by class
+or by guild who knows BACKSTAB may open with a backstab, a full thief
+more often.
 
   - Sold by the thieves' guild only.
 
@@ -383,8 +387,8 @@ Syntax: backstab <victim>
 
 Opens a fight with a blow from behind: your first two hits (three if
 hasted) land with the backstab multiplier, which grows with your level
-and is greater with a dagger.  A victim who is not awake takes double
-and is always hit.
+and is greater with a dagger.  Against a victim who is not awake your
+skill roll always succeeds and the blows do double damage.
 
   - Needs a wielded weapon of any kind; not usable while fighting.
   - A victim below a third of their health is "hurt and suspicious".
@@ -506,8 +510,10 @@ See also: FLEE, WIMPY, BERSERK
 ~
 
 -1 DESTRUCTION~
-Passive.  Your blows sometimes shatter your opponent's weapon.  The
-chance is small.
+Passive.  When your THIRD ATTACK comes, a small chance that instead
+of striking you shatter your opponent's weapon for good.  You must both
+be wielding weapons.  Skill and strength raise the chance; a higher
+level foe lowers it.
 
   - Full warriors (warrior class in the warriors' guild) only.
 
@@ -553,8 +559,10 @@ See also: HEROIC GRIP, BEWITCH WEAPON, BASH
 ~
 
 -1 DODGE~
-Passive.  A chance to step aside from a blow so it misses entirely.  Your
-dexterity and the attacker's count.
+Passive.  A chance to step aside from a blow so it misses entirely.
+The chance is half your skill, plus a point for each level you have over
+the attacker (less for each they have over you).  You cannot dodge while
+asleep.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:19  Cleric:22  Thief:5  Warrior:13  Monk:5  Necromancer:23
@@ -614,9 +622,10 @@ See also: BLINDING FISTS, CRANE DANCE, STUNNING BLOW
 ~
 
 -1 'HAND TO HAND'~
-Passive.  Your fists are your weapon when you wield none, and hand to
-hand lets you PARRY without a weapon (a parried blow is reduced rather
-than stopped).  Monks are best at it.
+Passive.  Your skill with bare hands, used whenever you wield no
+weapon: it decides how often your fists land and how hard they hit.  It
+also lets you DISARM with empty hands.  Monks hit far harder bare-handed
+than anybody else, and only monks can PARRY without a weapon.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:N/A  Cleric:N/A  Thief:15  Warrior:6  Monk:1  Necromancer:N/A
@@ -691,9 +700,10 @@ See also: STUNNING BLOW, BLINDING FISTS
 ~
 
 -1 PARRY~
-Passive.  A chance to turn a blow aside with your weapon.  Without a
-weapon, hand to hand parries too, but only reduces the blow.  Knowing
-both your weapon and your attacker's improves the chance.
+Passive.  A chance to turn a blow aside entirely with your weapon.  You
+must wield one; only monks parry bare-handed.  The chance is half your
+skill, plus a point for each level you have over the attacker (less for
+each they have over you).  You cannot parry while asleep.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:22  Cleric:20  Thief:13  Warrior:8  Monk:9  Necromancer:N/A
@@ -718,8 +728,9 @@ See also: GROUP, FLEE, BASH
 ~
 
 -1 'SLEIGHT OF HAND'~
-Passive.  When you pick something up or take it from a container, a
-chance that nobody in the room notices.  Sold by the thieves' guild.
+Passive.  When you GET something, from the floor or a container, or
+PUT something into a container, a chance that nobody in the room
+notices.  Sold by the thieves' guild.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:10  Cleric:18  Thief:6  Warrior:15  Monk:20  Necromancer:N/A
@@ -759,8 +770,9 @@ ticks.
   - A success halves your current movement points; a failure costs
     nothing.  Metal armour cuts the chance to a third.
   - Refused while you are sneaking or hiding, and for two ticks after a
-    fight with a player.  Striking anybody, or VISIBLE, ends it.
-  - You cannot STEAL in stealth.
+    fight with a player.
+  - Striking anybody, VISIBLE, SLEEP, or a FAERIE FOG you fail to save
+    against ends it.  You cannot STEAL in stealth.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:N/A  Cleric:N/A  Thief:18  Warrior:N/A  Monk:N/A  Necromancer:N/A
@@ -773,7 +785,7 @@ Syntax: steel fist
         steel
 
 A monk hardens their hands: damroll rises by 3d3 plus a sixth of your
-level for 5 to 8 ticks.
+level for 5 to 8 ticks.  While it lasts you cannot wield a weapon.
 
   - Not in a fight; empty hands; yourself only.
   - Costs 15 mana; a failure costs a few.
@@ -811,9 +823,10 @@ Takes a foe's feet from under them (your current foe if you name
 nobody).  Size, their dexterity and speed, level and a little bad luck
 count against you.
 
-  - A hit deals a little damage, costs the victim a round of lag (typed
-    commands and special attacks, not ordinary blows), and you six
-    seconds; a miss costs you four.  Tripping yourself costs twelve.
+  - A hit deals a little damage and knocks them down, costing them two
+    rounds of lag (typed commands and special attacks, not ordinary
+    blows); you lag six seconds.  A miss costs you four.  Tripping
+    yourself costs twelve.
   - Flying victims, riders, steeds and anybody already down cannot be
     tripped.
 
@@ -834,16 +847,17 @@ See also: THIRD ATTACK, DUAL WIELD
 ~
 
 0 'FOURTH ATTACK'~
-There is no fourth attack.  THIRD ATTACK is the last extra strike a
-character can train; haste, dual wield and your weapon's speed supply
-the rest of a round's blows.
+There is no fourth attack.  A round's extra blows come from SECOND
+ATTACK, THIRD ATTACK, HASTE and DUAL WIELD.
 
 See also: THIRD ATTACK, DUAL WIELD, HASTE
 ~
 
 -1 'THIRD ATTACK'~
-Passive.  A chance at a third blow each round, and a better chance at a
-second.  Full warriors (warrior class in the warriors' guild) only.
+Passive.  A chance at one more blow each round: a quarter of your
+skill, so at best one round in four.  With DESTRUCTION that blow may
+shatter your foe's weapon instead.  Full warriors (warrior class in the
+warriors' guild) only.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:15  Monk:N/A  Necromancer:N/A
@@ -961,7 +975,9 @@ See also: IDENTIFY, COMPARE, LOCATE OBJECT
 ~
 
 -1 MEDITATION~
-Passive.  Improves how fast you regain mana while resting or sleeping.
+Passive.  Improves how fast you regain mana each tick, in any
+position; it can fail on any tick.  Resting or sleeping regains the
+most.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:6  Cleric:6  Thief:15  Warrior:15  Monk:9  Necromancer:8
@@ -1075,15 +1091,17 @@ See also: BASH, REPAIR, DESTRUCTION
 ~
 
 -1 WANDS STAVES SCROLLS~
-Skills for using magical items.  Without them you fail, and may destroy
-the item.
+Skills for using magical items.  The chance is 20% plus four-fifths of
+your skill, so you sometimes succeed even without one.  A failure still
+uses up the scroll or one charge.
 
   scrolls   reading scrolls (RECITE)
   staves    using staves (BRANDISH)
   wands     using wands (ZAP)
 
-The mage guild gets wands and scrolls free, the cleric guild staves and
-scrolls.  GAINLIST shows whether you can buy them.
+Each use costs six seconds of lag, and you cannot use one above your
+level.  The mage guild gets wands and scrolls free, the cleric guild
+staves and scrolls.  GAINLIST shows whether you can buy them.
 
 For scrolls, minimum level by class:
 Mage:3  Cleric:4  Thief:5  Warrior:9  Monk:15  Necromancer:3
@@ -1098,14 +1116,18 @@ See also: RECITE, BRANDISH, ZAP, LORE
 ~
 
 -1 'SHIELD BLOCK' SHIELDBLOCK BLOCK~
-Passive.  Parrying with a shield: a chance to stop a blow with the
-shield you wear.  Without the skill a shield defends you poorly.  Flails
-ignore shield blocks and whips get round them more easily.
+Passive.  A chance to stop a blow with the shield you wear, or with a
+second weapon held in that hand (DUAL WIELD).  The chance is half your
+skill, plus a point for each level you have over the attacker (less for
+each they have over you).
+
+Now and then a blocked blow dents a shield, and very rarely shatters it
+into your pack; REPAIR mends it.
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:17  Cleric:17  Thief:16  Warrior:2  Monk:15  Necromancer:20
 
-See also: PARRY, DODGE
+See also: PARRY, DODGE, DUAL WIELD
 ~
 
 0 $~

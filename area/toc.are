@@ -55,12 +55,12 @@ Talking
   GOSSIP <message> reaches everybody; TELL <name> <message> one player.
 
 Settings and clients
-  HELP NEW lists your settings: colour, prompt, damage numbers, autoloot.
-  The Mudlet package and the browser client add maps and gauges.
-  TUTORIAL ON or OFF turns the in-game hints on or off.
+  HELP NEW lists your settings.  TUTORIAL ON or OFF turns the hints on or
+  off.  In Mudlet the game's own package adds a map and gauges (HELP
+  MUDLET).
 
-In Dresden, the BANK keeps coin safe and pays 0.25% a day on balances of
-a platinum or more.  CHANGES lists what is new.
+In Dresden the BANK keeps coin safe and pays interest.  CHANGES lists
+what is new.
 
 See also: NORTH, WALKTO, PRACTICE, GUILDS, DEATH, TUTORIAL, NEW, MUDLET, WEB
 ~
@@ -248,22 +248,16 @@ See also: JOBS, COMMANDMENTS, QUESTS
 ~
 
 63 'IMMORTAL RANK'~
-Your job is to help new players out.  This does not mean you will give
-out information about where stuff is, or what something does, or how to
-get somewhere.  You could however tell them to go check out the newbie
-train.  It means that if someone is clueless, you can say 'go through the
-mud school and read the signs', or 'Well, when I was a newbie, I found it
-a good idea to train such and such a skill/spell/attribute, but this is
-just my opinion.'  You are not to nursemaid the players.  Only help out
-when someone is in need of it.  Also, if someone has a bug to report, go
-listen to them.  Getting player input is very important, even if their
-opinions or supposed bugs may seem off the wall.  You can also run minor
-quests, though you must have at least 10 people wishing to participate.
-Read the help file QUESTS for more information.
+Your job is to help new players and to listen to them.  Point them to
+the help, mud school, WALKTO and the other ways the game helps every
+player alike, rather than doing it for them.  Help when someone needs it;
+do not nursemaid.
 
-(Written before WALKTO, the published routes, the Gear Finder and the
-help that now tell every player where things are and what they do.  JOBS
-says what staff of each trust do now.)
+When a player has a bug to report, go and listen: their reports matter,
+even when they seem off the wall.  You may run minor quests for at least
+10 players; read QUESTS first.
+
+JOBS says what staff of each trust do now.
 
 See also: MARTYR, COMMANDMENTS, JOBS
 ~
@@ -317,18 +311,13 @@ See also: ARCHANGEL, COMMANDMENTS, JOBS
 ~
 
 68 DEITY~
-Your job is to make sure that all the rules of the game are being
-followed.  This includes both mortal and immortal.  You are also
-responsible for reimbursements, whether this includes loading a few
-items, or doing a complete restore of the character.  Characters that
-delete themselves will not be reimbursed 99% of the time; you'll have to
-make a judgement call for the other 1% of the cases.  Reimbursed items
-that are loaded will be loaded at the level of an existing item in the
-game, or the character's level if the object is known to be in that
-level range.
+Your job is to make sure that all the rules of the game are followed,
+by mortals and immortals alike.
 
-Restores now go through PRESTORE and the player snapshots; see
-wiki/player-backups.md and wiki/operator-guide.md.
+You also handle reimbursements.  Put back what a bug or a crash took
+from the player's own snapshots with PRESTORE -- the whole character,
+their gear, stash or a corpse -- rather than loading replacements.  A
+character that deleted itself is almost never reimbursed.
 
 See also: DEMIGODS, COMMANDMENTS, JOBS
 ~
@@ -436,15 +425,13 @@ by breaking a rule.
 See also: PKILL, ARENA, BUG
 ~
 62 PUNISHED~
-This space is intended to keep a running list of punishments.
-Regularly updating the list will enable us to determine what is a
-first/second/third offense and handle it accordingly.
+There is no running list kept here.  Record every punishment in a note
+to immortal, saying who, what they did and what you did (COMMANDMENTS,
+rule 5).  Read those notes to tell a first offence from a second.
 
-Date           Name(s)            Offense                Punishment
-==============================================================================
+JAIL <player> STATUS shows who set a sentence and what it imposed.
 
-See also: COMMANDMENTS, RULES
-
+See also: COMMANDMENTS, RULES, JAIL
 ~
 
 -1 NEWS~
@@ -658,9 +645,9 @@ See also: HUMAN, DWARF, ELF, HOBBIT, SAURIAN, CLASS, STATS
 ~
 
 -1 DWARF DWARVES~
-Dwarves are short, stocky and stubborn: strong and hardy but clumsy,
-less clever than humans and wiser.  They make fine warriors and clerics
-and poor mages and thieves.
+Dwarves are short, stocky and stubborn: strong and hardy but clumsy, and
+less clever than humans.  They make fine warriors and clerics and poor
+mages and thieves.
 
   - Resist magic and disease; vulnerable to drowning.
   - See in the dark (infravision).
@@ -699,8 +686,8 @@ Humans are the most common adventurers: no special talents, but they may
 be any class, monk and necromancer included.
 
   - Train their class's main stat one point higher than other races.
-  - Gain one point more than other races from magic and gear that raise
-    stats.
+  - Magic and gear can raise any of their stats one point higher than
+    other races'.
 
 Experience per level is 2000 for every class.  A human monk pays 75
 more, and 75 more again for the monks' guild; nothing else costs a human
@@ -939,9 +926,10 @@ See also: SPELLGROUP, NECROMANCER, CREATE SKELETON
 
 -1 'ARCANE STUDIES'~
 Arcane studies holds spells from other classes' groups -- earthquake,
-plague, harm, major globe and vortex -- for mages, thieves and warriors
-in any guild.  You learn each at the level its own page gives for your
-class.  Dawn the Wand Maker sells it.
+plague, harm, major globe and vortex -- for mages, thieves and warriors.
+You learn each at the level its own page gives for your class.  Dawn the
+Wand Maker sells it in the University of Magic, which only members of
+the mages' guild may enter.
 
 HELP GROUP ARCANE STUDIES shows what it costs you.
 
@@ -1054,7 +1042,8 @@ See also: NOLOOT, RESURRECTION, RAISE DEAD, PKILL
 ~
 
 0 EXPERIENCE LEVEL XP~
-Experience comes from killing monsters, alone or in a group.  How much a
+Experience comes mostly from killing monsters, alone or in a group;
+errands and skills that improve with use pay a little too.  How much a
 level costs depends on your race, class and guild (see your race's page).
 
 A kill pays more for a monster above your level and little for one far
@@ -1063,10 +1052,13 @@ ALIGNMENT); a group shares it by level; monsters with special powers pay
 a little more; and every kill varies a little.  Rested experience and
 EMPOWER or TITANIC add more.
 
+Experience stops at level 50.  Level 51, the hero level, is bought from
+the questmaster (HELP HEROLEVELS); heroes then level by experience again.
+
 You lose experience by fleeing, recalling from a fight, to some spells,
 and by dying (see DEATH).
 
-See also: SCORE, HEROLEVELS, DEATH, ALIGNMENT
+See also: SCORE, HEROLEVELS, DEATH, ALIGNMENT, ERRAND
 ~
 
 -1 GUILDS~
@@ -1075,33 +1067,26 @@ mages' guild learns some magic, for instance.  Full members (a mage in
 the mages' guild) get each class's best.
 
   - Mages, clerics, thieves and warriors may join the mage, cleric, thief
-    or warrior guild, once, from level 3 until they reach level 6, with
+    or warrior guild from level 3 until they reach level 6, with
     Melancholy the guild clerk (WALKTO MELANCHOLY; JOIN <guild>, 1 gold).
     Joining gives the guild's free starting group.  GAINLIST PREVIEW
     <class> <guild> shows a build before you choose.
   - Anybody still without a guild on reaching level 6 is put in their
-    class's guild, free, with that guild's starting group; the choice is
-    then over until a REMORT.
+    class's guild, free, with that guild's starting group.
+  - Once, in a first life at level 15 or below, JOIN SWITCH moves you to
+    another of those four guilds (HELP JOIN).  After that the guild is
+    fixed until a REMORT.
   - Monks and necromancers belong to their own guild and cannot join
     another.
   - Each guild has a hall only members may enter.
-  - A guild may raise the experience your levels cost (see your race).
-
-Extra experience per level by race and guild:
-
-             mage guild  cleric guild  thief guild  warrior guild
-  dwarf         200          150           150          125
-  elf           100          125           150          200
-  human           0            0             0            0
-  hobbit        200          150           125          150
-  saurian       200          150           250          200
+  - A guild may raise the experience your levels cost (see your race's
+    page).
 
 The halls, each with its own page: UNIVERSITY OF MAGIC, TEMPLE OF BREAS,
 CITADEL OF WAR, HOUSE OF THIEVES, PALMS OF THE CREATOR (monks) and MORGUE
 OF DRESDEN (necromancers).  WALKTO UNIVERSITY, BREAS, CITADEL, THIEVES,
-PALM or MORGUE leads you to one.
-GAINLIST shows what you can buy and where; PRACTICELIST who practises
-what you know.
+PALM or MORGUE leads you to one.  GAINLIST shows what you can buy and
+where; PRACTICELIST who practises what you know.
 
 See also: GAINLIST, PRACTICELIST, JOIN, CLASS, REMORT
 ~
@@ -1111,9 +1096,10 @@ See also: GAINLIST, PRACTICELIST, JOIN, CLASS, REMORT
 A tick is the game's heartbeat for regeneration, spell durations and
 weather.  It comes about once a minute, anywhere from 40 to 80 seconds.
 
-Areas reset (monsters and items return) every few minutes while nobody
-is in them, and about every fifteen minutes while someone is.  Items
-lying on the ground are not replaced while anyone is in the area.
+An area resets (monsters and items return) about every fifteen minutes
+while someone is in it, a few minutes after the last player leaves, and
+about every half hour when nobody has been there.  Items lying on the
+ground are not replaced while anyone is in the area.
 
 See also: FAST HEALING, MEDITATION, REST
 ~

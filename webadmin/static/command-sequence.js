@@ -5,7 +5,7 @@
 
     // The game sends these lines whole, semicolons and all: an alias body,
     // a password. Mirrors typed_line_whole() in src/comm.c.
-    const WHOLE_LINE = ["alias", "unalias", "password", "resetpwd", "delete", "remort"];
+    const WHOLE_LINE = ["alias", "unalias", "password", "resetpwd", "delete", "remort", "pkill"];
 
     function quoteCanOpen(current) {
         if (!current) return true;
@@ -71,6 +71,8 @@
     }
 
     function wholeLine(value) {
+        // A leading ";" is GTELL's shortcut: the line is one group tell.
+        if (String(value ?? "").trimStart().startsWith(";")) return true;
         const word = String(value ?? "").trim().split(/\s+/)[0].toLowerCase();
         return word.length >= 2 && WHOLE_LINE.some((name) => name.startsWith(word));
     }

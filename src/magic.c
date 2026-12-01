@@ -1334,7 +1334,7 @@ void spell_call_lightning( int sn, int level, CHAR_DATA *ch, void *vo )
 
     dam = dice(level, 8);
 
-    send_to_char( "Lghtning from the Gods strikes your foes!\n\r", ch );
+    send_to_char( "Lightning from the Gods strikes your foes!\n\r", ch );
     act( "$n calls lightning from the Gods to strike $s foes!",
 	ch, NULL, NULL, TO_ROOM );
 
@@ -1601,13 +1601,13 @@ void spell_cancellation( int sn, int level, CHAR_DATA *ch, void *vo )
 
     if (check_dispel(level,victim,skill_lookup("invis")))
     {
-        act("$n fades into existance.",victim,NULL,NULL,TO_ROOM);
+        act("$n fades into existence.",victim,NULL,NULL,TO_ROOM);
         found = true;
     }
 
     if (check_dispel(level,victim,skill_lookup("mass invis")))
     {
-        act("$n fades into existance.",victim,NULL,NULL,TO_ROOM);
+        act("$n fades into existence.",victim,NULL,NULL,TO_ROOM);
         found = true;
     }
 
@@ -2613,13 +2613,13 @@ void spell_dispel_magic( int sn, int level, CHAR_DATA *ch, void *vo )
 
     if (check_dispel(level,victim,skill_lookup("invis")))
     {
-        act("$n fades into existance.",victim,NULL,NULL,TO_ROOM);
+        act("$n fades into existence.",victim,NULL,NULL,TO_ROOM);
         found = true;
     }
 
     if (check_dispel(level,victim,skill_lookup("mass invis")))
     {
-        act("$n fades into existance.",victim,NULL,NULL,TO_ROOM);
+        act("$n fades into existence.",victim,NULL,NULL,TO_ROOM);
         found = true;
     }
 
@@ -3731,7 +3731,7 @@ void spell_heat_metal( int sn, int level, CHAR_DATA *ch, void *vo )
     else
     {
 	 act( "\n$N resists your spell.\n", ch, NULL, victim, TO_CHAR);
-	 act( "\n$n uttered a sylable wrong.\n", ch, NULL, NULL, TO_NOTVICT );
+	 act( "\n$n uttered a syllable wrong.\n", ch, NULL, NULL, TO_NOTVICT );
 	 return;
     }
 }

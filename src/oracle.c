@@ -2071,7 +2071,8 @@ void do_oracle( CHAR_DATA *ch, char *argument )
 
     argument = one_argument( argument, arg );
 
-    if ( !str_prefix( arg, "ban" ) || !str_prefix( arg, "allow" ) )
+    if ( arg[0] != '\0'
+         && ( !str_prefix( arg, "ban" ) || !str_prefix( arg, "allow" ) ) )
     {
         char name[MAX_INPUT_LENGTH];
         CHAR_DATA *victim;
@@ -2113,7 +2114,8 @@ void do_oracle( CHAR_DATA *ch, char *argument )
         return;
     }
 
-    if ( !str_prefix( arg, "dismiss" ) || !str_prefix( arg, "purge" ) )
+    if ( arg[0] != '\0'
+         && ( !str_prefix( arg, "dismiss" ) || !str_prefix( arg, "purge" ) ) )
     {
         if ( oracle_mob == NULL )
         {

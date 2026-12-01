@@ -1276,7 +1276,7 @@ void do_holidays( CHAR_DATA *ch, char *argument )
                   &holidays[i] == now ? "   <-- now" : "" );
         send_to_char( buf, ch );
     }
-    send_to_char( "\n\rHELP HOLIDAYS says what each one brings.\n\r", ch );
+    send_to_char( "\n\rHELP 'HOLIDAY TREATS' says what each one brings.\n\r", ch );
 
     if ( is_staff( ch ) )
         holiday_staff_lines( ch, now );

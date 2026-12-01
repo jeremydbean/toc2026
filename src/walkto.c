@@ -1650,7 +1650,7 @@ void do_walkto( CHAR_DATA *ch, char *argument )
         ||   ( target = get_room_index( ch->questroom ) ) == NULL )
         {
             send_to_char( "You are not on a quest.  The quest master gives "
-                          "you one: QUEST REQUEST.\n\r", ch );
+                          "you one: AQUEST REQUEST.\n\r", ch );
             return;
         }
         name = target->name;

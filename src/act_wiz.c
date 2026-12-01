@@ -393,7 +393,7 @@ void do_nochannels( CHAR_DATA *ch, char *argument )
     if ( IS_SET(victim->comm, COMM_NOCHANNELS) )
     {
 	REMOVE_BIT(victim->comm, COMM_NOCHANNELS);
-	send_to_char( "The gods have restored your channel priviliges.\n\r",
+	send_to_char( "The gods have restored your channel privileges.\n\r",
 		      victim );
 	snprintf(buf, sizeof(buf),"NO_CHANNEL flag removed from %s.\n\r",victim->name);
 	send_to_char( buf, ch );
@@ -401,7 +401,7 @@ void do_nochannels( CHAR_DATA *ch, char *argument )
     else
     {
 	SET_BIT(victim->comm, COMM_NOCHANNELS);
-	send_to_char( "The gods have revoked your channel priviliges.\n\r",
+	send_to_char( "The gods have revoked your channel privileges.\n\r",
 		       victim );
 	snprintf(buf, sizeof(buf),"NO_CHANNEL flag set on %s.\n\r",victim->name);
 	send_to_char( buf, ch );
@@ -601,7 +601,7 @@ void do_nonote( CHAR_DATA *ch, char *argument )
     if ( IS_SET(victim->comm, COMM_NONOTE) )
     {
 	REMOVE_BIT(victim->comm, COMM_NONOTE);
-	send_to_char( "The gods have restored your note priviliges.\n\r",
+	send_to_char( "The gods have restored your note privileges.\n\r",
 		      victim );
 	snprintf(buf, sizeof(buf),"NO_NOTE flag removed from %s.\n\r",victim->name);
 	send_to_char( buf, ch );
@@ -609,7 +609,7 @@ void do_nonote( CHAR_DATA *ch, char *argument )
     else
     {
 	SET_BIT(victim->comm, COMM_NONOTE);
-	send_to_char( "The gods have revoked your note priviliges.\n\r",
+	send_to_char( "The gods have revoked your note privileges.\n\r",
 		       victim );
 	snprintf(buf, sizeof(buf),"NO_NOTE flag set on %s.\n\r",victim->name);
 	send_to_char( buf, ch );
@@ -5945,12 +5945,18 @@ void do_string( CHAR_DATA *ch, char *argument )
 		return;
 	    }
 
-            toc_strlcat(argument,"\n\r", sizeof(argument));
+	    {
+		/* argument is a pointer: sizeof(argument) was 8, so the
+		   newline was dropped from any description of 7+ chars. */
+		char edbuf[MAX_STRING_LENGTH];
 
-	    ed                      = extra_descr_new( );
+		toc_strlcpy( edbuf, argument, sizeof(edbuf) );
+		toc_strlcat( edbuf, "\n\r", sizeof(edbuf) );
+		ed                  = extra_descr_new( );
+		ed->description     = str_dup( edbuf );
+	    }
 
 	    ed->keyword         = str_dup( arg3     );
-	    ed->description     = str_dup( argument );
 	    ed->next            = obj->extra_descr;
 	    obj->extra_descr    = ed;
 	    snprintf(buf, sizeof(buf),"Extended Description on %s set.\n\r",obj->name);

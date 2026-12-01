@@ -29,25 +29,26 @@ The gods may bar a troublemaker from her.
 ~
 
 66 ORACLEADMIN 'ORACLE ADMIN'~
-Syntax: oracle
+Syntax: oracle status
         oracle dismiss
         oracle ban <player>
         oracle allow <player>
 
-Staff tools for the Oracle: ORACLE shows her status and recent transcript,
-DISMISS sends her home now, BAN bars a player from praying to her and
-ALLOW lifts the bar.  The Oracle and Herbie cannot be slain by a fatality.
+Staff tools for the Oracle.  ORACLE STATUS shows whom she attends, the
+room they prayed from and her recent transcript.  DISMISS sends her home
+now.  BAN bars an online player from praying to her (and sends her home
+if she is with them); ALLOW lifts the bar.  Both are saved and logged.
+The Oracle and Herbie cannot be slain by a fatality.
 
 See also: ORACLE, FARSLAY
 ~
 
 0 SUMMARY~
-
 MOVEMENT                            GROUP
 north south east west up down       follow group gtell split
 northeast ne northwest nw
 southeast se southwest sw
-run exits recall
+run exits recall walkto
 sleep wake rest stand
 
 OBJECTS                             INFORMATION
@@ -59,28 +60,24 @@ inventory equipment look compare    where who
 eat drink fill
 list buy sell value
 move climb flip push pull turn burn bomb feed play
-                                     map mudlet web
 
 COMMUNICATION
-gossip leveling music q/a
+gossip leveling music question
 shout quiet info yell
 say tell gtell reply
 emote pose note channels
 
 COMBAT                              OTHER
 kill flee kick rescue disarm        ! save quit
-dirt-kick backstab cast wimpy       practice train
-bash
+dirt backstab cast wimpy bash       practice train
 
 For more help, type 'help <topic>' for any command, skill, or spell.
-Type 'help KEYWORD' to see a list of all of the available topics.
+Type 'help KEYWORDS' to see a list of all of the available topics.
 Also help on: DAMAGE DYING EXPERIENCE NEWS STORY TICK WIZLIST GUILDS
-If you are new here, we recommend that you read BEGINNERS.
+MAP MUDLET WEB.  If you are new here, we recommend that you read
+BEGINNERS.
 
-The COMMANDS topic shows only the commands that your current trust level
-allows you to use.  Mortals and heroes will see only mortal commands here.
-Immortal-only commands are documented under WIZHELP and will not appear to
-non-immortals.
+COMMANDS lists only the commands your level allows you to use.
 
 See also: COMMANDS, KEYWORDS, BEGINNERS
 ~
@@ -89,27 +86,24 @@ See also: COMMANDS, KEYWORDS, BEGINNERS
 The automatic client-side map is a window in the Mudlet interface (HELP
 MUDLET) that follows you as you move.  The
 browser client and plain Telnet do not currently show it.  MAPS lists the
-maps you hold (HELP MAPS).
+area maps you hold.
 
-  - The map shows what your character knows: every room you have walked
-    into, every room of an area whose map you hold, and all of Dresden and
-    the starting areas.  The rest stays hidden until you find it.  A room
-    you visit is corrected from what the game reports: an exit that was
-    removed or points somewhere new is fixed there.
+  - It shows what your character knows: every room you have walked into,
+    every room of an area whose map you hold, and all of Dresden and the
+    starting areas.  A room you visit is corrected from what the game
+    reports: an exit that was removed or points somewhere new is fixed.
   - Secret exits are not sent until you find them.  Room descriptions,
     EXITS and SEARCH remain the authority.
   - Portals, ropes and the Hyrule cabinet are known too: clicking a room
     beyond one walks you through it.
   - Doors show as open, closed or locked, and a visited room shows what
     it offers:  $ shop  ? questmaster  + healer  P practice  T trainer
-                & pet shop  # jail  X death trap (marked once it kills you)
-  - It shows one level at a time: the level you are on.  Stairs up and
-    down are marks inside a room; take them and the map shows that level.
-    TOCGUI LEVELS also shows, faintly, the levels above and below.
-  - Each Hyrule dungeon is a map of its own, laid out like its dungeon
-    map, with its cellars a level below.
-  - Symbols and doors appear only when zoomed in far enough to draw the
-    room boxes.  The map shows no people: LOOK does that.
+                & pet shop  # jail  X death trap (once it kills you)
+  - It shows the level you are on; stairs are marks inside a room.
+    TOCGUI LEVELS also shows the levels above and below, faintly.
+  - Each Hyrule dungeon is a map of its own, its cellars a level below.
+  - Symbols and doors show only when zoomed in far enough.  The map shows
+    no people: LOOK does that.
   - The map is kept in your Mudlet profile, not your character.
 
 Click a room to walk there (HELP WALK).
@@ -125,30 +119,24 @@ and offers updates by itself.
 
 Mudlet commands (local aliases; they do nothing in other clients):
   tocgui status          package version, GMCP state and these commands
-  tocgui mapcheck        which map and floor you are on, the floors
-                         setting, and squares or exits drawn wrong near you
+  tocgui mapcheck        which map and floor you are on, and squares or
+                         exits drawn wrong near you
   tocgui levels on|off   draw the floors above and below yours, or not
-                         (alone it toggles; status says what it is)
   tocgui atlas           what loading the world map does; it REPLACES this
                          profile's map, so TOCGUI ATLAS BACKUP saves yours
                          first and TOCGUI ATLAS CONFIRM saves it, then loads
   tocgui off | on        hide or restore the interface
   tocgui note <text>     a note of your own on the room you stand in
                          (TOCGUI NOTE CLEAR removes it); TOCGUI NOTES
-                         lists them, never a room the map hides from you
+                         lists them
   tocgui reader on|off   only Mudlet's main window, for a screen reader
                          (HELP SCREENREADER)
   walk ...               walk to a room or place (HELP WALK)
 
-Drawing the floors above and below is Mudlet's own setting, shared by all
-your profiles.  The package hides them once, tells you it did and what it
-was before, and never changes it again after your own TOCGUI LEVELS.  The
-strip over the map names the map and the floor you are on.  An exit button
-opens a closed door before stepping through it, as a walk does.
-
-If the interface says GMCP is waiting, enable GMCP and server packages in
-the profile and reconnect.  Package files: github.com/jeremydbean/toc2026,
-folder mudlet.
+An exit button opens a closed door before stepping through it, as a walk
+does.  If the interface says GMCP is waiting, enable GMCP and server
+packages in the profile and reconnect.  Package files:
+github.com/jeremydbean/toc2026, folder mudlet.
 
 See also: 'MUDLET INTERFACE', MAP, WALK, SOUND, GMCP, WEBCLIENT
 ~
@@ -157,6 +145,7 @@ See also: 'MUDLET INTERFACE', MAP, WALK, SOUND, GMCP, WEBCLIENT
 What the Mudlet interface shows:
 
   Gauges    hit points, mana, endurance and experience
+  Lag       a thin bar under them that empties as you become free to act
   Identity  your name, level, race and class
   Affects   what is on you, soonest to lapse first; five ticks or less
             turns orange
@@ -166,8 +155,9 @@ What the Mudlet interface shows:
   Online    the players you could see
   Map       the world, following you (HELP MAP)
   Exits     a button for each way out
-  Tabs      Chat, Tells, Here (the room) and Items; the chat shows only
-            what you heard, in your COLOR choices
+  Tabs      Chat, Tells, Here (the room), Items, Buffs (each affect and
+            the time it has left) and Group (your group and its health);
+            the chat shows only what you heard, in your COLOR choices
   Awards    an achievement, shown for a few seconds as you earn it
 
 It also plays short sounds (HELP SOUND), shows your character and area in
@@ -337,6 +327,8 @@ turns it on receives:
   Char.Affects      what is on you, with durations
   Char.Quest        your quest, its timer, streak and last sighting
   Char.Target       your foe's health and your damage per round
+  Char.Group        your group: each member's level and health
+  Char.Lag          how long until you can act again
   Char.Online       who is playing, as far as you could see
   Char.Items        what you carry and wear
   Char.Achievement  an achievement as you earn it
@@ -408,23 +400,21 @@ Syntax: ignore
 Syntax: ignore <player>
 Syntax: ignore clear
 
-IGNORE stops you hearing one player.  IGNORE <player> adds them to your
-list, and the same again takes them off; IGNORE alone shows the list, and
-IGNORE CLEAR empties it.  They need not be in the game, and the list is
-kept when you quit.  You may ignore up to 20 players.
+IGNORE <player> adds a player to your list, and the same again takes them
+off; IGNORE alone shows the list, and IGNORE CLEAR empties it.  They need
+not be in the game, and the list is kept when you quit.  You may ignore
+up to 20 players.
 
 What an ignored player says, emotes or poses beside you, their tells and
 replies, their group tells and everything they put on a channel (gossip,
-question, answer, music, shout, yell, castle, hero ...) no longer reach
-you, and their lines drop out of your HISTORY.  Their notes leave your
-board too, so NOTE LIST numbers only the notes you can read.  Their
-tells and replies are answered "<your name> is ignoring you."; nothing
-else tells them.
+question, music, shout, yell, castle, hero ...) no longer reach you, and
+their lines drop out of your HISTORY.  Their notes leave your board too.
+Their tells and replies are answered "<your name> is ignoring you.";
+nothing else tells them.
 
-It does not stop what they do: their blows, spells, socials and arrivals
-still reach you.  The staff cannot be ignored.  To stop hearing a whole
-channel, type its name on its own (GOSSIP ...); DEAF stops every tell.
-Harassment breaks the RULES; tell the immortals with a NOTE.
+It does not stop their blows, spells, socials or arrivals.  The staff
+cannot be ignored.  To stop a whole channel, type its name alone
+(GOSSIP); DEAF stops every tell.  Report harassment with a NOTE.
 
 See also: DEAF, QUIET, CHANNELS, HISTORY, RULES
 ~
@@ -502,7 +492,7 @@ See also: STEALTH, HIDE, VISIBLE, REMORT
 
 0 HISTORY REPLAY~
 Syntax: history                  the last 20 lines, every channel
-        history <number>         that many instead
+        history <number>         that many instead, up to 100
         history <channel> [num]  one channel only
         history tell             your own tells
         history list             what is held, and how much
@@ -511,8 +501,8 @@ Reads back what was said on the channels you can hear, oldest first, with
 the time of each.  A line '--- while you were away ---' marks the moment
 you last left.
 
-  - Channels kept: gossip, shout, yell, question, answer, music, leveling,
-    and hero, immtalk and godtalk for those who can hear them.
+  - Channels kept: gossip, shout, yell, question, music, leveling, and
+    hero, immtalk and godtalk for those who can hear them.
   - Each channel keeps its last 30 lines; your tells, the last 20.
   - Tells are yours alone; nobody else can read them.
   - SAY is never kept.
@@ -667,32 +657,23 @@ See also: HOLYLIGHT, WIZINVIS, CLOAK
 ~
 
 0 DIARY~
-Syntax: diary
+Syntax: diary                  today
         diary yesterday
-        diary <yyyy-mm-dd>
-        diary list
+        diary <yyyy-mm-dd>     any day it still holds
+        diary list             the days at a glance, newest first
 
-Your diary writes down each day you play, by itself: how long you played,
-the levels and experience you gained, your kills (bosses and guardians by
-name), your deaths and close calls, the quests and dailies you finished
-with their points, the achievements you earned, the skills you improved,
-the areas you went through and how long you spent in each, the things you
-came by, and your coin -- what you earned, where from, and what you spent
-it on.
+Your diary keeps itself.  For each day you play it notes how long you
+played, the experience and levels you gained, your kills and deaths, the
+quests, dailies and achievements you finished, the skills you improved,
+the areas you went through, the things you came by, and the coin you
+earned and spent.
 
-DIARY shows today, DIARY YESTERDAY the day before, and DIARY with a date,
-such as DIARY 2026-11-12, any day it still holds.  DIARY LIST shows the
-days at a glance, one line each, newest first.  The diary keeps your last
-30 days; the oldest is let go as a new one begins.
-
-A day is the game's own calendar day, the one the holidays follow; the
-page turns at the game's midnight even while you are playing.  Things taken
-out of your own bag, corpse or stash are not counted as gained, and food,
-potions, scrolls and coin are left out of what you came by.
-
-Only you can read your diary.  The staff may read it to help you with a
-problem.  It never says who else was there, what anybody said, or which
-room you stood in.  The staff keep no diary.
+  - It keeps your last 30 days.
+  - A day is the game's calendar day, the one the holidays follow.
+  - Food, potions, scrolls, coin, and things taken back out of your own
+    bag, corpse or stash are not counted as things you came by.
+  - Only you can read your diary; the staff may, to help you with a
+    problem.
 
 See also: SCORE, ACHIEVEMENTS, AQUEST, HISTORY
 ~
@@ -773,27 +754,27 @@ See also: SCAN, LIST, BUY, 'TREASURE GOBLIN'
 ~
 
 65 GOBLIN~
-Syntax: goblin                (where he is, his hit points, the chase)
-        goblin spawn          (a new one at a random room, if none)
-        goblin here           (a new one in your room, replacing any)
-        goblin dismiss        (send him away; another comes soon)
+Syntax: goblin            (where he is, his hit points, the chase)
+        goblin spawn      (a new one at a random room, if none)
+        goblin here       (a new one in your room, replacing any)
+        goblin dismiss    (send him away; another comes soon)
 
 There is always one treasure goblin (mob 29941): a new one appears at a
-random room a minute to three after the last is killed.  He wanders a step
-every half minute or so and drifts to a random room every twenty to forty
-minutes while nobody is after him, and to another area after ten minutes in
-one, never into a room he could not be struck in.  Each landed blow spills
-four to eight kills' worth of coin at the striker's level and sends him out
-a random exit; it takes a thirteenth to an eighteenth of his health by how
-hard it hit, so a kill is 12 to 17 flights.  Nothing holds him: stuns,
-sleep, bash, trip and maze are shaken off at once, and CONFUSE is refused.
-A minute without a blow and he opens a portal and teleports.  His sack holds
-about two hundred kills' worth of coin at the killer's level, half the time
-the best piece in some slot for the killer's level, and a tenth of the time
-a black market rarity.  Appearances come to WIZINFO with the room and to the
-log without it (the log is published); kills to both, with the room and the
-flights.  Staff see him anywhere; mortals only in his room, or one room away
-with SCAN.  BLACKMARKET SUMMON does the same for the black market.
+random room one to three minutes after the last is killed.  He wanders,
+drifts to a random room every 20 to 40 minutes while nobody is after him,
+and to another area after ten minutes in one, never into a room he could
+not be struck in.
+
+Each landed blow spills coin for the striker's level and sends him out a
+random exit; a kill takes 12 to 17 blows.  Stuns, sleep, bash, trip and
+maze are shaken off and CONFUSE is refused.  A minute without a blow and
+he teleports.  His sack holds much coin, half the time the best piece in
+some slot for the killer's level, and a tenth of the time a black market
+rarity.
+
+Appearances go to WIZINFO with the room and to the public log without
+it; kills to both.  Staff see him anywhere; mortals only in his room, or
+one room away with SCAN.
 
 See also: 'TREASURE GOBLIN', BLACKMARKET
 ~
@@ -825,32 +806,24 @@ See also: MAP, MUDLET, ACHIEVEMENTS
 ~
 
 65 CARTOGRAPHER GRANTMAP~
-Syntax: cartographer                (where he is and when he leaves or comes)
-        cartographer spawn          (bring him now, somewhere at random)
-        cartographer here           (bring him to your room)
-        cartographer dismiss        (send him away; he comes back in hours)
+Syntax: cartographer          (where he is, when he leaves or comes)
+        cartographer spawn    (bring him now, somewhere at random)
+        cartographer here     (bring him to your room)
+        cartographer dismiss  (send him away; he is back in hours)
         grantmap <player> <area|hyrule1..hyrule9|all>
         grantmap <player> <area|hyrule1..hyrule9|all> revoke
-        grantmap list               (the words GRANTMAP takes)
+        grantmap list         (the names GRANTMAP takes)
 
-The cartographer (mob 29942) visits for twenty to forty minutes every two
-to five hours, the first visit half an hour to three hours after a boot, in
-an area a map can be made of, at the level of the monsters around him.  He
-walks the area a room at a time and never enters Hyrule.  Slain, he drops
-the map of the area he fell in.  Appearances come to WIZINFO with the room
-and to the log without it (the log is published).  Test worlds have none
-(TOC_NO_CARTOGRAPHER) unless called.
+The cartographer (mob 29942) visits for 20 to 40 minutes every two to
+five hours, in an area a map can be made of, at the level of the monsters
+around him, never in Hyrule.  Slain, he drops the map of the area he fell
+in.  Visits go to WIZINFO with the room and to the public log without it.
+A test world has none unless called (TOC_NO_CARTOGRAPHER).
 
-GRANTMAP gives a player the whole map of an area -- by file name, as
-"camelot", or the start of its name -- of one of Hyrule's dungeons, or of
-everything.  It works on a player online or saved, saves their file, is
-logged and refused on a player who outranks you.
-
-REVOKE at the end takes the map back instead -- one area's, one dungeon's,
-or every map they hold -- under the same rules.  Rooms they have walked
-into stay known, a Hyrule dungeon map they found in play is kept, and no
-achievement is taken away.  A player online is told, and their Mudlet map
-hides the rooms they no longer know at once.
+GRANTMAP gives a player, online or saved, the whole map of an area (by
+file name or the start of its name), of a Hyrule dungeon, or of all of
+them.  REVOKE takes it back; rooms they walked into stay known, as does a
+dungeon map found in play.  Refused on a player who outranks you; logged.
 
 See also: MAPS, 'WANDERING CARTOGRAPHER'
 ~
@@ -946,7 +919,8 @@ Syntax: holidays               what is on, and this year's dates
 
 While a holiday is on, a vendor and a decoration stand in the Oak Tree
 Square, creatures now and then carry its treat, and TIME and your login
-say so.  Vendors sell and buy nothing.  Dates follow the server's clock.
+say so.  The vendor sells holiday goods and buys nothing.  Dates follow
+the server's clock.
 
   Winter Veil         Dec 16 - Jan 6     Pirates' Day       Sep 19
   Lunar Festival      Jan 21 - Feb 4     Brewfest           Sep 20 - Oct 6
@@ -956,22 +930,17 @@ say so.  Vendors sell and buy nothing.  Dates follow the server's clock.
   Children's Week     Apr 30 - May 6
   Midsummer Fire      Jun 21 - Jul 5
 
-The decorated towns of Hallows End and Winter Veil change only when the
-world restarts, so it restarts itself for them, between 3 and 4 in the
-morning New York time: on the first day of each, and the day after each
-ends.  Everyone is warned five minutes and one minute before, and saved.
-No other holiday restarts anything.
-
-Staff: HOLIDAYS also shows where the date comes from, the fair, and which
-towns were loaded at boot -- and, when they disagree with the calendar,
-when the restart will be.  HOLIDAYS REFRESH puts the fair up now.
-HOLIDAYS RESTART shows the restart, HOLIDAYS RESTART CANCEL (implementor)
-calls it off and skips that night, and HOLIDAYS RESTART NOW (REBOOT's
-rank) starts the five-minute warning at once.  A game up less than an
-hour does not restart, so one restart a night is the most.
+Hallows End and Winter Veil decorate whole towns, which change only when
+the game restarts.  So it restarts itself between 3 and 4 in the morning,
+New York time, on the first day of each and the day after each ends.
+Everyone is warned five minutes and one minute before, and saved.
 
 In Pilgrim's Bounty a giant turkey comes for every hero of level 40 or
 more, once (HELP GIANT TURKEY).
+
+Staff: HOLIDAYS also shows the fair and the seasonal restart.  HOLIDAYS
+REFRESH puts the fair up now; HOLIDAYS RESTART NOW or CANCEL starts or
+calls off the restart.
 
 See also: 'HOLIDAY TREATS', TIME, 'BLACK MARKET', 'GIANT TURKEY'
 ~
@@ -1069,10 +1038,10 @@ See also: DISASTERS, 'GIANT TURKEY'
 
 0 'GIANT TURKEY' TURKEY GOBBLER~
 In Pilgrim's Bounty (Thanksgiving week) a turkey the size of a barn comes
-for every hero of level 40 or more -- once that holiday, some time after
-you have been playing a while.  It does not knock: it can find you indoors
-too, though not in a safe room, a fight, a jail, while you are AFK or
-idle, or somewhere you cannot recall from.  It carries you off (badly)
+for every player of level 40 or more -- once that holiday, some time
+after you have been playing a while.  It does not knock: it can find you
+indoors too, though not in a safe room, a fight, a jail, while you are AFK
+or idle, or somewhere you cannot recall from.  It carries you off (badly)
 to another part of the area and lands beside you.
 
   - KILL TURKEY to fight it: two levels above you, with twice the hit
@@ -1091,36 +1060,31 @@ See also: 'BLACK DRAGON', HOLIDAYS
 ~
 
 60 DISASTER~
-Syntax: disaster                    (areas suffering one; where the dragon is)
-        disaster <kind>             (strike the area you stand in)
-        disaster stop               (end the one in your area)
-        disaster dragon <player>    (the dragon takes that player now)
-        disaster <kind> area <area> (creator: strike that area, anywhere)
-        disaster <kind> <player>    (creator: a sure strike on them, now)
+Syntax: disaster                     (areas struck; where the dragon is)
+        disaster <kind>              (strike the area you stand in)
+        disaster stop                (end the one in your area)
+        disaster dragon <player>     (the dragon takes that player)
+        disaster <kind> area <area>  (creator: strike that area)
+        disaster <kind> <player>     (creator: a sure strike on them)
 
-Kinds: flood, lightning, earthquake, tornado, sandstorm, fire, tidal,
-dragon.  A disaster you start, like a random one, warns the area and
-strikes on the next cycle (every six or seven seconds), then ends half
-the time each cycle; fire, tidal and dragon strike once.  Random ones
-strike an occupied area two times in ten thousand per cycle, never Mud
-School or Limbo; floods need rain and lightning a thunderstorm.  They
-never kill and spare staff, characters below level 10, and the Temple,
-altar, safe rooms and arenas.  DISASTER DRAGON <player> needs a mortal
-of level 10 or more outdoors, out of a fight and not in a no-recall room;
-the dragon lands in another outdoor room of their area, scaled to their
-level, and leaves three minutes later if nobody fights it.  The log
-names who was taken and from which area, never where the dragon waits;
-WIZINFO gives the rooms.
+Kinds: flood lightning earthquake tornado sandstorm fire tidal dragon.
 
-The creator alone may aim one.  AREA takes an area's file (dresden) or a
-word of its name; somebody must be in it, and it warns and strikes as any
-disaster does.  A sure strike hits that player at once with no saving
-throw and no dodge -- and nobody else -- but still never kills, never
-strikes staff or anybody in a shelter, and does nothing a sector rules out
-(a sandstorm needs a desert): you are told which kinds would reach where
-they stand.  Neither pays the survival achievement.  A player who is
-offline is fated instead: the strike waits for them (FATE <player>
-DISASTER <kind>).
+A disaster warns the area, strikes on the next cycle (six or seven
+seconds), then ends half the time each cycle; fire, tidal and dragon
+strike once.  Disasters never kill and spare staff, characters below
+level 10, the Temple, safe rooms and arenas; Mud School and Limbo are
+never struck.
+
+DISASTER DRAGON <player> needs a mortal of level 10 or more, outdoors,
+out of a fight and not in a no-recall room.  The dragon lands in another
+outdoor room of their area at their level and leaves after three minutes
+if nobody fights it.  WIZINFO gives its room.
+
+AREA takes an area's file name or a word of its name; somebody must be
+in it.  A sure strike hits only that player, with no save or dodge, but
+never kills, never strikes staff or anyone sheltered, and only where the
+sector allows (a sandstorm needs a desert).  A player who is offline is
+fated instead (FATE <player> DISASTER <kind>).
 
 See also: DISASTERS
 ~
@@ -1160,28 +1124,23 @@ See also: QUAFF, RECITE, ZAP, BRANDISH, EAT, DRINK, WEAR, PLAY, BOMB
 Syntax: afk
         afk <message>
 
-Marks you away from the keyboard: [*AFK*] shows beside your name in WHO
-and before your prompt.  Anyone who sends you a TELL or REPLY is told you
-are AFK, with your message if you gave one.  Typing AFK again, a new
-command, walking somewhere, or sending a TELL or REPLY clears it.  It
-lasts only for this session.
+Marks you away from the keyboard: [*AFK*] shows by your name in WHO and
+before your prompt, and anyone who sends you a TELL or REPLY is told so,
+with your message if you gave one.  AFK again, a new command, a step, or
+a TELL or REPLY of your own clears it.  It lasts only for this session.
 
-After about ten minutes without a new command you are marked AFK for
-you; a client re-sending the same few commands does not count, unless
-they walk you somewhere.  Your next new command, or a step you take,
-clears that one.  AFK never logs you out.  The idle limit is separate
-and longer: 30 ticks with nothing typed at all, plus 2 for every five
-levels, doubled from your third remort.  Past it you go to the void, or
-are saved and logged out if your link was lost.
+After about ten minutes with no new command you are marked AFK for you;
+a client re-sending the same few commands does not count unless they
+move you.  AFK never logs you out; the longer idle limit sends you to
+the void.
 
-While you are AFK pickpockets leave your purse alone; nothing else holds
-back.  WIMPY AFK FLEE or WIMPY AFK RECALL tries to get you out when
-anything attacks you while you are away; the usual FLEE and RECALL rules
-apply.  See SHADOWMELD.
+While you are AFK pickpockets leave your purse alone.  WIMPY AFK FLEE or
+WIMPY AFK RECALL tries to get you out if anything attacks you.  See
+SHADOWMELD.
 
 Example: afk back in ten minutes
 
-See also: TELL, REPLY, WHO
+See also: TELL, REPLY, WHO, WIMPY
 ~
 
 0 CRAWL~
@@ -1233,6 +1192,8 @@ Display
   SCROLL          lines per page
   DAMAGENUMBERS   exact damage figures in combat (off by default)
   AUTOEXIT        list the exits as you enter a room
+  SOUND           short sounds, in a client that plays them (Mudlet)
+  TUTORIAL        the hints for new players
 
 What happens for you
   AUTOLOOT        take everything from corpses you kill
@@ -1246,7 +1207,7 @@ Others and you
   CHANNELS        the channels you hear
   NOSUMMON        stop others summoning you (on by default)
   NOFOLLOW        stop others following you
-  NOLOOT          stop others looting your corpse
+  NOLOOT          let others loot your corpse (off by default)
 
 See also: AUTO, PROMPT, COLOR, CHANNELS
 ~
@@ -1268,7 +1229,8 @@ See also: PRACTICE, GAINLIST, GAIN, GROUPS
 0 GAINLIST ABILITIES~
 Syntax: gainlist                          (or ABILITIES)
         gainlist trainers
-        gainlist preview <class> [guild]
+        gainlist preview <class> <guild>
+        gainlist preview monk|necromancer
 
 GAINLIST lists every skill and spell your class and guild can learn:
 
@@ -1285,8 +1247,9 @@ GAINLIST TRAINERS lists each trainer you may use and everything they sell:
 
 GAINLIST PREVIEW shows another build before you remort into it: its kit by
 level, starred where it must be GAINed, the trains it costs, blows a round
-at levels 10, 25, 40 and 50, and what a guild adds or gives up.  Monks and
-necromancers have no guild: GAINLIST PREVIEW MONK.
+at levels 10, 25, 40 and 50, and what a guild adds or gives up.  A mage,
+cleric, thief or warrior needs a guild named: GAINLIST PREVIEW WARRIOR
+THIEF.  Monks and necromancers have none: GAINLIST PREVIEW MONK.
 
 See also: GAIN, PRACTICELIST, TEACHLIST, TRAIN, WALKTO
 ~
@@ -1343,22 +1306,24 @@ See also: BALANCE, DEPOSIT, WITHDRAW, WORTH
 0 BALANCE~
 Syntax: balance
 
-Shows your current bank account balance in all denominations: platinum,
-gold, silver, and copper.  You must be inside a bank room.
+In a bank, shows what your account holds, platinum to copper, and the
+interest it earns: 0.25% a real day on a balance of at least one
+platinum.
 
-See also: BANK, DEPOSIT, WITHDRAW, WORTH
+See also: BANK, DEPOSIT, WITHDRAW, WORTH, INTEREST
 ~
 
 0 DEPOSIT~
 Syntax: deposit <amount> [platinum|gold|silver|copper]
 
-Moves coins from your inventory into your bank account.  An optional coin
-type may be specified; if omitted, platinum is assumed.  You must be inside
-a bank room.
+In a bank, moves coins from your purse to your account.  The kind is
+platinum unless you name another, and may be shortened.  Your purse pays
+in any mix of coins, and what is left in it is changed into the largest
+kinds, as CONVERT does.
 
 Examples:
   deposit 100 gold
-  deposit 500 platinum
+  deposit 5 plat
 
 See also: BANK, WITHDRAW, BALANCE, CONVERT
 ~
@@ -1366,11 +1331,11 @@ See also: BANK, WITHDRAW, BALANCE, CONVERT
 0 WITHDRAW~
 Syntax: withdraw <amount> [platinum|gold|silver|copper]
 
-Retrieves coins from your bank account into your inventory.  Same syntax
-as DEPOSIT.  You must have room in your inventory to carry the coins and
-must be inside a bank room.
+In a bank, moves coins from your account to your purse: platinum unless
+you name another kind.  You must be able to carry them, and your purse
+is then changed into the largest kinds, as CONVERT does.
 
-See also: BANK, DEPOSIT, BALANCE
+See also: BANK, DEPOSIT, BALANCE, CONVERT
 ~
 
 0 CONVERT~
@@ -1420,42 +1385,44 @@ See also: CASINO, BET, ROULETTE, POKER
 0 BET~
 Syntax: bet <amount> hi
 Syntax: bet <amount> lo
+Syntax: bet confirm
+Syntax: bet cancel
 
-Hi/Lo dice game at the casino.  Place a wager of 1 to 100,000 gold on the
-outcome of two dice.  Bets above 500 gold require confirmation.
+Hi/Lo dice at the Lucky Dragon Casino.  Bet 1 to 100,000 gold on the
+total of two dice.  HIGH and LOW may be spelled out.
 
-  HI: wins if the two-dice total is MORE than 7  (pays 1:1)
-  LO: wins if the two-dice total is LESS than 7  (pays 1:1)
-  Exactly 7: the house always wins.
+  HI wins on a total MORE than 7, LO on LESS than 7; either pays 1:1.
+  Exactly 7: the house wins.
+
+A bet over 500 gold waits for BET CONFIRM; BET CANCEL drops it.
 
 Examples:
   bet 50 hi
   bet 200 lo
-
-You must be inside the Lucky Dragon Casino to use this command.
 
 See also: CASINO, SLOTS, ROULETTE, POKER
 ~
 
 0 ROULETTE~
 Syntax: roulette <amount> <bet>
+Syntax: roulette confirm
+Syntax: roulette cancel
 
-European single-zero roulette at the casino.  Place a bet of 1 to 100,000
-gold.  Bets above 500 gold require confirmation.
+Single-zero roulette at the Lucky Dragon Casino.  Bet 1 to 100,000 gold.
 
-  EVEN-MONEY bets (1:1): red  black  even  odd  low(1-18)  high(19-36)
-  DOZEN bets      (2:1): first(1-12)  second(13-24)  third(25-36)
-  STRAIGHT-UP    (35:1): any single number from 0 to 36
+  EVEN-MONEY (1:1): red  black  even  odd  low (1-18)  high (19-36)
+  DOZEN      (2:1): first (1-12)  second (13-24)  third (25-36),
+                    or 1st, 2nd, 3rd
+  STRAIGHT  (35:1): any single number from 0 to 36
 
-  Zero (0) is green and loses all even-money and dozen bets.
+  Zero is green and loses every even-money and dozen bet.
+
+A bet over 500 gold waits for ROULETTE CONFIRM; ROULETTE CANCEL drops it.
 
 Examples:
   roulette 100 red
   roulette 50 17
   roulette 200 first
-  roulette 25 odd
-
-You must be inside the Lucky Dragon Casino to use this command.
 
 See also: CASINO, SLOTS, BET, POKER
 ~
@@ -1645,32 +1612,30 @@ See also: HYRULE, GANON, BUFF, HEARTS
 
 0 GANON RELICS 'MASTER SWORD' TRIFORCE 'RED RING'~
 Ganon, at the end of Death Mountain, is a fight for three or four strong
-heroes; fewer may try, but should expect to lose.  He blinks about the dark
-hurling fireballs no parry stops, at everyone fighting him, seen or not,
-and heals if left alone.  No one fighter can overwhelm him: in each round
-of combat a player, their pets with them, takes at most a fiftieth of his
-health, and the dark swallows the rest.  At one hit point he flashes red and
-is stunned, and only a level 54 or higher character wielding the Silver
-Arrow can finish him: SHOOT GANON.  The Silver Arrow lies in one of Death
-Mountain's cellars; a group does best with two.
+heroes.  He blinks about the dark hurling fireballs no parry stops at
+everyone fighting him, seen or not, and heals if left alone.  In each
+round a player, with their pets, takes at most a fiftieth of his health.
 
-  - Each player his death credits gets the Golden Key.  It opens Zelda's
-    chamber and the great chest there: the last Triforce piece and the
-    Master Sword (level 58), the finest blade a mortal can carry, which
-    hastens its wielder.
+At one hit point he flashes red and is stunned, and only a level 54 or
+higher character wielding the Silver Arrow can finish him: SHOOT GANON.
+The Silver Arrow lies in one of Death Mountain's cellars; a group does
+best with two.
+
+  - Each player his death credits gets the Golden Key: it opens Zelda's
+    chamber and its chest, with the last Triforce piece and the Master
+    Sword (level 58), which hastens its wielder.
   - He carries his crown and trident, and leaves three pieces of his drop
     table and one relic:
       Hero's Tunic (54)    heals you when you kill a creature yourself
       Pegasus Boots (55)   walking costs a quarter fewer moves
       Mirror Shield (56)   15% less damage from anything but blows
   - The Red Ring (level 58, Death Mountain's other cellar) gives sanctuary
-    and takes a fifth off all damage, the Blue Ring (level 45, from the
-    ring shop) a tenth.  One of each may be worn: 28% together.
-  - COMBINE TRIFORCE, with all nine pieces, makes The Triforce (level 58).
-    Worn as your light, it gives the sight of a level 59 HOLYLIGHT,
-    counts as every piece at every door, and is the best light there is:
-    +5 hitroll and damroll, +50 hit points, +100 mana, -10 armour and -5
-    to your save against spells.
+    and takes a fifth off all damage, the Blue Ring (level 45, ring shop)
+    a tenth; one of each, 28%.
+  - COMBINE TRIFORCE joins all nine pieces into The Triforce (level 58).
+    Worn as your light it gives the sight of HOLYLIGHT, counts as every
+    piece at every door, and gives +5 hitroll and damroll, +50 hit
+    points, +100 mana, -10 armour and -5 to your save against spells.
 
 EXAMINE a relic for its exact limits; COMPARE understands them.
 
@@ -1762,32 +1727,29 @@ See also: DEATH, CORPSE, WALKTO, RECALL
 ~
 
 0 AQUEST QUEST QUESTING QUESTPOINT QUESTPOINTS QUESTOR THEWS~
-Syntax: aquest info | points | time | gamble <yes|no>    anywhere
-        aquest request | complete | list | buy | abort    at a questmaster
-        aquest daily ...                                  see DAILY
+Syntax: aquest info | points | time                    anywhere
+        aquest gamble yes | no | never | ask           anywhere
+        aquest request | complete | list | buy | abort  at a questmaster
+        aquest daily ...                               see DAILY
 
-The questmaster sends you to kill a creature or recover an item.  Each
-subcommand may be cut to its first letter; AQUEST alone lists them.
-Questor Thews waits in a globe above the great oak: WALKTO SQUARE, then
-UP four times.
+The questmaster sends you to kill a creature or recover an item.  Questor
+Thews waits in a globe above the great oak: WALKTO SQUARE, then UP four
+times.  AQUEST alone lists the subcommands; the first letter is enough.
 
-  - Targets are creatures no higher than your level, in places you may
-    go; never in Hyrule, the training yard, Azeroth, Descent to Hell,
-    the Keep of Mahn-Tor or the Voyage Across Sea.
-    Your group in the room at the kill shares the credit, and a pet's
-    kill counts.
-  - A recovery item is bound to you and vanishes when the quest ends.
-  - Completed quests may be turned in to any questmaster for coin and a
-    pending quest-point reward.  AQUEST GAMBLE YES then risks it on an
-    even chance of double; NO keeps it.  Settle it before your next quest.
-    AQUEST GAMBLE NEVER always keeps it, with no offer; ASK brings it back.
+  - Targets are no higher than your level, and never in Hyrule, the
+    training yard, Azeroth, Descent to Hell, the Keep of Mahn-Tor or the
+    Voyage Across Sea.  Your group in the room shares a kill.
   - Most quests allow 10 to 30 minutes.  About one in five is a RUSH (5
     to 8 minutes, double points), one in twenty an EMERGENCY (5 minutes,
-    five times the points); never both.
-  - Quests in a row build a streak bonus, up to 300% more points.
-    Aborting, timing out or quitting on a quest ends it -- except an
-    EMERGENCY that runs out of time, which keeps your streak.
+    five times the points).
+  - GAMBLE YES risks the points you earned on an even chance of double,
+    NO keeps them; settle it before your next quest.  NEVER always keeps
+    them, ASK brings the offer back.
+  - Quests in a row build a streak bonus of up to 300%.  Aborting, timing
+    out or quitting ends it -- except an EMERGENCY that runs out of time.
   - The wait between quests runs while you are logged out too.
+  - Completed quests may be turned in to any questmaster for coin and a
+    pending quest-point reward (see GAMBLE above).
 
 AQUEST INFO shows your quest or wait, points, gamble and streak, and what
 ABORT would cost.  AQUEST LIST and BUY are the questmaster's shop.
@@ -1955,39 +1917,42 @@ See also: HUNTING, WALKTO, AREAS, ALIGNMENT, CONSIDER
 0 AREAS WORLD CITIES~
 Syntax: areas
 
-AREAS shows you a list of areas in the game.  Area names are shown with
-recommended levels.  However, those recommendations are just a rough range
-and it is a good idea to read road signs to determine if you are entering
-somewhere that may be particularly dangerous.
+Lists every area in the game, in two columns: its suggested level range
+in brackets, its author and its name.  The range is only a rough guide;
+read the road signs and CONSIDER what you meet before you fight it.
 
-AREAS lists everywhere that exists.  WALKTO lists everywhere there is a
-published walking route to, with the distance to each.
+WALKTO lists the areas you can walk to, and how far each one is.
 
 See also: WALKTO, ROUTES, WHERE, RECALL
 ~
 
 0 ARRIVE~
-Syntax: arrive <string>
+Syntax: arrive
+        arrive <message>
 
-Sets the message that others see when you enter a room.  The message must
-include $n (your name) and $T (the direction you arrived from).
+Sets the line others see when you walk into a room.  It must hold $n,
+your name, and $t or $T, the way you came: $t is a plain direction
+(south), $T reads "the south", "below" or "above".  No more than two $
+signs; it is cut at 55 characters.  ARRIVE alone shows yours.  It cannot
+be changed during a hero quest.  Running shows its own line, and
+sneaking none.
 
-  $T (arrive) = the north, the south, the east, the west, above, below
-
-Example:  arrive $n strides in from $T.
+Example: arrive $n strides in from $T.
 
 See also: DEPART
 ~
 
 0 DEPART~
-Syntax: depart <string>
+Syntax: depart
+        depart <message>
 
-Sets the message that others see when you leave a room.  The message must
-include $n (your name) and $t (the direction you are heading).
+Sets the line others see when you leave a room.  It must hold $n, your
+name, and $t or $T, the way you go: $t is a plain direction (north), $T
+reads "the north", "up" or "down".  No more than two $ signs; it is cut
+at 55 characters.  DEPART alone shows yours.  It cannot be changed
+during a hero quest.  Running shows its own line, and sneaking none.
 
-  $t (depart) = north, south, east, west, up, down
-
-Example:  depart $n slips away to the $t.
+Example: depart $n heads $t.
 
 See also: ARRIVE
 ~
@@ -2046,8 +2011,9 @@ See also: AUTO, EXITS, BRIEF
 0 AUTOASSIST~
 Syntax: autoassist
 
-Toggle automatic group assist.  When on, you automatically join combat
-if another member of your group is attacked.
+Turns automatic assist on or off.  With it on, when a member of your
+group in the same room is fighting, you join in against their foe.  It
+is on for new characters.
 
 See also: AUTO, GROUP, RESCUE
 ~
@@ -2055,8 +2021,10 @@ See also: AUTO, GROUP, RESCUE
 0 AUTOSPLIT~
 Syntax: autosplit
 
-Toggle automatic gold splitting.  When on, gold looted from kills is
-automatically split among all group members in the same room.
+Turns automatic coin sharing on or off.  With it on, coins you pick up --
+from a corpse, the ground or a container, platinum to copper -- are
+shared out as SPLIT would, among your group members in the room.  It is
+on for new characters.
 
 See also: AUTO, SPLIT, AUTOGOLD
 ~
@@ -2064,20 +2032,25 @@ See also: AUTO, SPLIT, AUTOGOLD
 0 BRANDISH~
 Syntax: brandish
 
-BRANDISH activates a magical staff you are holding.  You must HOLD the
-staff first.  Staves have multiple charges; each brandish uses one.  When
-all charges are exhausted the staff is consumed.  May require the STAVES
-skill.
+Uses the staff you HOLD: its spell reaches everyone in the room it suits
+-- a harmful spell every creature, a helpful one every player, you
+included; a spell on yourself, only you.
 
-See also: ZAP, HOLD, RECITE, QUAFF
+  - You must be at least the staff's level.
+  - Success is a roll on your STAVES skill; even an untrained hand has
+    a small chance.  A failure still uses a charge.
+  - Each brandish uses a charge; the last one destroys the staff.
+  - It costs about six seconds.
+
+See also: ZAP, HOLD, RECITE, QUAFF, STAVES
 ~
 
 0 QUAFF~
 Syntax: quaff <potion>
 
-QUAFF drinks a magical potion, triggering its effects immediately.  This
-is distinct from DRINK, which consumes mundane beverages.  Potions have a
-single charge and are consumed on use.  No skill is required to quaff.
+Drinks a potion you carry; its spells, up to three, take effect on you at
+once and the potion is gone.  You must be at least the potion's level.
+No skill is needed.  Plain drinks are for DRINK.
 
 See also: BRANDISH, RECITE, ZAP, DRINK
 ~
@@ -2085,29 +2058,37 @@ See also: BRANDISH, RECITE, ZAP, DRINK
 0 RECITE~
 Syntax: recite <scroll> [target]
 
-RECITE reads from a magical scroll, casting the inscribed spell.  The
-target argument is optional and depends on the nature of the scroll.
-Scrolls have a single charge and are consumed on use.  May require the
-SCROLLS skill.
+Reads a scroll you carry, casting its spells.  With no target it is read
+at you; a target may be someone here or something you carry.
 
-A scroll whose spell works on an object must be read at something you are
-carrying, and never at itself; either is refused before you start reading.
-Crafted scrolls, teas and potions answer to their colour, to what they are
-and to the spell they are known for: RECITE GLOBE reads an ironbound scroll.
+  - You must be at least the scroll's level.
+  - Success is a roll on your SCROLLS skill; on a failure you
+    mispronounce a syllable and the scroll is still used up.
+  - A scroll whose spell works on an object must be read at something
+    you carry, and never at itself.
+  - It costs about six seconds.
 
-See also: BRANDISH, QUAFF, ZAP
+Crafted scrolls, teas and potions answer to their colour, to what they
+are and to the spell they are known for: RECITE GLOBE reads an
+ironbound scroll.
+
+See also: BRANDISH, QUAFF, ZAP, SCROLLS
 ~
 
 0 ZAP~
 Syntax: zap <target>
 Syntax: zap
 
-ZAP fires a magical wand at a target.  You must HOLD the wand first.  If
-no target is given and you are in combat, the current opponent is targeted
-automatically.  Wands have multiple charges; each zap uses one.  When all
-charges are exhausted the wand is consumed.  May require the WANDS skill.
+Fires the wand you HOLD at someone or something here; ZAP alone, in a
+fight, fires at your foe.
 
-See also: BRANDISH, RECITE, HOLD
+  - You must be at least the wand's level.
+  - Success is a roll on your WANDS skill; even an untrained hand has a
+    small chance.  A failure still uses a charge.
+  - Each zap uses a charge; the last one destroys the wand.
+  - It costs about six seconds.
+
+See also: BRANDISH, RECITE, HOLD, WANDS
 ~
 
 5 TEACHLIST~
@@ -2122,66 +2103,33 @@ See also: PRACTICELIST, GAINLIST, PRACTICE, GAIN
 ~
 
 69 BUILDING OLC~
-Building rooms without leaving the game.
+Building rooms, mobiles and objects in game.
 
-The easy way in: BUILD.  BUILD AREA, BUILD ROOM, BUILD MOB and BUILD OBJ
-ask what you want a question at a time and do the rest.  See HELP BUILD.
-Everything below is what it does for you, for when you would rather type
-it yourself.
+BUILD AREA, BUILD ROOM, BUILD MOB and BUILD OBJ ask what you want a
+question at a time and do the rest (HELP BUILD).  By hand:
 
-GOTO <vnum> to a number no room uses makes one on the spot.  SET ROOM
-gives it a name, a description, flags and a sector.  RLINK connects it to
-its neighbours, with doors, locks and secret ways.  RSAVE writes the lot
-to disk, and until you type it nothing you built survives a reboot.
-
-  goto 29200                       a room forms out of nothing
+  anew 29200 29249 The Sunken Grotto   claim a block of vnums
+  goto 29200                           a room forms out of nothing
   set room 29200 name The Long Gallery
-  set room 29200 desc A hall of cracked mirrors runs north.
-  set room 29200 flags +indoors +no_mob
   set room 29200 sector inside
-  rshow                            read the room back in those words
-  rlink north 29201                dig on, and the way back comes free
-  rsave confirm                    keep it
+  rlink north 29201                    dig on; the way back comes free
+  mcreate 29210 4444                   a copy of mobile 4444
+  ocreate 29220                        a blank object
+  set mob 29210 level 30               edit it (HELP MSHOW, HELP OSHOW)
+  place mob 29210                      it comes back at every reset
+  asave                                write the whole area
 
-Rooms you make this way belong to the builder area, which is written to
-area/custom.are.  Anyone from level 69 up may build there freely, and
-saving takes no more than RSAVE CONFIRM.
+An area made with ANEW has its own file and saves whole with ASAVE.
+Rooms made outside one belong to the workshop, area/custom.are, which
+RSAVE CONFIRM writes.  Nothing built survives a reboot until saved.
 
-An area of your own.  ANEW <low> <high> <name> claims a block of vnums and
-makes a new area with its own file, so your work is not mixed in with
-everyone else's in custom.are.  A room, and later a mobile or object, whose
-vnum falls in the block belongs to that area and is yours to edit and save.
-ALIST shows every area with its range and contents; ASTAT reads one in
-detail.  See HELP ANEW.
+A room from a shipped area file can be changed only by an implementor,
+and saving it takes RSAVE CONFIRM <filename>.  The old file is kept as a
+dated backup.  River and teleport rooms, and rooms with a room affect,
+cannot be saved yet: the save stops and names the room.
 
-  anew 29200 29249 The Sunken Grotto
-  goto 29200                       the room is born into the Grotto
-  ...build and rsave as above...
-
-Mobiles and objects.  Inside an area of your own, MCREATE and OCREATE make
-a new mobile or object at a free vnum in its range -- blank, or a copy of
-any mobile or object in the game, which is the quickest start: copy the
-nearest thing to what you want and change it.  ASAVE then writes the whole
-area, mobiles, objects, rooms, resets and shops together.
-
-  mcreate 29210 4444               a copy of mobile 4444
-  ocreate 29220                    a blank object
-  load mob 29210                   see it
-  asave                            keep the lot
-
-Rooms that came out of a shipped area file are a different matter.  Only
-an implementor may change one at all, and saving over that area's file
-takes a confirmation naming the file, so a stray RSAVE cannot rewrite
-Hyrule because you happened to be standing in it.  The previous file is
-kept beside it as a dated backup either way.
-
-What will not save yet: river or teleport rooms, and rooms carrying a room
-affect.  Those hold data outside the room
-itself, and rather than write a file that has quietly lost it, RSAVE stops
-and names the room.  Move your building elsewhere, or ask for the format
-to be finished.
-
-See also: RLINK, RSAVE, ASAVE, MCREATE, OCREATE, SET, GOTO, RSTAT
+See also: BUILD, ANEW, RLINK, RSAVE, ASAVE, MCREATE, OCREATE, SET, GOTO,
+RSTAT
 ~
 
 69 RLINK DIG~
@@ -2195,22 +2143,18 @@ Syntax: rlink <dir> <vnum>      dig an exit, and the way back
         rlink <dir> name <word> what to call it: 'door gate'
         rlink <dir> desc <text> what you see looking that way
 
-Directions: north east south west up down, and the four diagonals.
+Directions: north east south west up down northeast northwest southeast
+southwest.
 
-RLINK works on the room you are standing in.  Digging to a vnum nothing
-uses makes that room as well, so you can lay out a run of rooms without
-stopping.  The matching exit back is dug for you, unless the far room
-already has one that way, or it came out of an area file and you are not
-an implementor -- then the link is one way and RLINK says so.
+RLINK works on the room you stand in.  Digging to an unused vnum makes
+that room too.  The exit back is dug for you, unless the far room already
+has one that way, or came from an area file and you are not an
+implementor: then RLINK says the link is one way.
 
-A secret exit is one the loader recognises by its keyword, so RLINK SECRET
-sets the keyword to 'secret' as well as the lock.  Add more words with
-RLINK <dir> NAME SECRET <word>, keeping 'secret' first; drop it and the
-exit stops being hidden the next time the area loads.
-
-OPEN, DOOR, PICK and KEY set the way back as well, when it leads here and
-is a room you may edit: a door is a door from both sides.  SECRET is left
-one-sided, since a way hidden from one side only is often the point.
+OPEN, DOOR, PICK and KEY set the way back as well when it leads here and
+you may edit that room; SECRET stays one-sided.  A secret exit is known
+by its keyword 'secret', which RLINK SECRET sets: add words with RLINK
+<dir> NAME SECRET <word>, keeping 'secret' first.
 
 Nothing is written to disk until RSAVE.
 
@@ -2222,29 +2166,19 @@ Syntax: rsave
         rsave confirm
         rsave confirm <filename>
 
-RSAVE writes the rooms of the area you are standing in back to that area's
-file.  Without it, everything built in game is gone at the next reboot.
+RSAVE writes the rooms of the area you stand in to that area's file;
+without it, rooms built in game are lost at the next reboot.  RSAVE alone
+writes nothing: it names the area, the file and how many rooms would be
+written.
 
-RSAVE on its own writes nothing.  It reports the area, the file, and how
-many rooms would be written, and tells you how to confirm.
+  - The workshop (custom.are): RSAVE CONFIRM.
+  - A shipped area: implementors only, naming the file, as in RSAVE
+    CONFIRM HYRULE.ARE.
+  - An area made with ANEW saves whole, exactly as ASAVE does.
 
-In the builder area -- the rooms you made yourself, held in custom.are --
-RSAVE CONFIRM is enough.
-
-In an area that shipped with the game, you must be an implementor and you
-must name the file: RSAVE CONFIRM HYRULE.ARE.  That is deliberate.  A room
-you are standing in for some unrelated reason should not be savable by
-reflex.
-
-What gets written is the rooms as they are loaded right now, including
-changes another immortal made this boot.  Mobiles, objects, resets, shops
-and specials in the file are left exactly as they are.  The old file is
-kept beside the new one with a timestamp, so a bad save can be undone from
-the shell.
-
-An area made with ANEW is different: it saves whole, exactly as ASAVE
-does, because writing only its rooms would leave the mobiles and objects
-built beside them out of the file.
+The rooms are written as loaded now, other staff's changes included; the
+file's mobiles, objects, resets, shops and specials are left as they are.
+The old file is kept beside the new one with a timestamp.
 
 See also: BUILDING, ASAVE, RLINK, SET
 ~
@@ -2307,26 +2241,18 @@ Syntax: asave
         asave <area name>
 
 ASAVE writes everything in an area made with ANEW to its file: the
-mobiles and objects in its vnum range, its rooms, its resets, its shops and
-its specials.  With no argument it saves the area you are standing in.
+mobiles and objects in its vnum range, its rooms, resets, shops and
+specials.  With no name it saves the area you stand in, and reports the
+counts.  The old file is kept beside the new one with a timestamp.
 
-  Saved The Sunken Grotto: 12 rooms, 4 mobiles, 7 objects, 9 resets.
+  - Nothing is written if something cannot be saved faithfully (a river
+    or teleport room, a room affect, a value the format cannot hold);
+    ASAVE names the room or vnum in the way.
+  - A reset naming something gone (a mobile never saved, a door taken
+    out) is left out of the file, and ASAVE says how many it dropped.
+  - A room with no exits comes back flagged NO_MOB after a boot.
 
-The previous file is kept beside the new one with a timestamp.  Nothing is
-written if anything in the area cannot be saved faithfully -- a river or
-teleport room, a room affect, a value the file format cannot hold -- and
-ASAVE says which room or vnum is in the way.
-
-A reset that names something gone (a mobile never saved, a door taken out
-since) would stop the game at the next boot, so it is left out of the file
-and ASAVE tells you how many it dropped.
-
-Only an area with a vnum range of its own can be saved whole: the range is
-how it knows which mobiles and objects are its.  The workshop and the
-areas that shipped with the game save their rooms with RSAVE.
-
-A room with no exits at all is made NO_MOB when the game boots, as it
-always has been, so a lone room comes back with that flag set.
+The workshop and the shipped areas save their rooms with RSAVE.
 
 See also: BUILDING, ANEW, MCREATE, OCREATE, RSAVE
 ~
@@ -2524,35 +2450,24 @@ Syntax: build area
         build mob
         build obj
 
-BUILD is the guided way to build.  It asks what you want, one question at
-a time, and makes it with the same commands you could type yourself --
-ANEW, RLINK, MCREATE, SET MOB, SET OBJ, PLACE, ASAVE -- so it can build
-anything they can and nothing they would refuse.
+BUILD asks what you want one question at a time and makes it with the
+ordinary commands (ANEW, RLINK, MCREATE, SET MOB, SET OBJ, PLACE, ASAVE),
+so it refuses whatever they would.
 
-  build area   asks how many rooms and what to call it, finds a free block
-               of vnums, makes the area and takes you to its first room
-  build room   names and describes the room you stand in, its kind of
-               ground, then offers to dig a new room in any direction and
-               walks you into it to build that one too
-  build mob    a mobile for the area you are in: names, description, race,
-               sex, level, how it fights, any other field you like, and
-               whether to place it in this room
-  build obj    an object: names, description, its type and what that type
-               needs (a weapon's class and dice, a drink's liquid...), where
-               it is worn, level, weight, price, and where to place it
+  build area   size and name; finds free vnums, makes the area and takes
+               you to its first room
+  build room   names and describes your room and its ground, then offers
+               to dig on in any direction and walks you into the new room
+  build mob    a mobile for this area: names, description, race, sex,
+               level, fighting, any other field, and whether to place it
+  build obj    an object: names, description, type and what the type
+               needs, wear slots, level, weight, price, where to place it
 
-Every question says what it wants and gives an example.
-
+While answering:
   Enter        keep what is there and go on
-  .            ends a description (they are typed a line at a time)
-  cancel       stop; what was made so far stays, ASAVE keeps it
-  /<command>   run a command without leaving the build: /look, /say hi
-
-A bad answer is refused in the command's own words and asked again.  A
-description can hold any punctuation, semicolons included.
-
-BUILD ROOM leaves you in the last room you dug, and BUILD MOB and BUILD
-OBJ place what they make in the room you are standing in.
+  .            ends a description (typed a line at a time)
+  cancel       stop; what was made stays, and ASAVE keeps it
+  /<command>   run a command without leaving the build: /look
 
 See also: BUILDING, ANEW, MSHOW, OSHOW, PLACE
 ~
@@ -2567,34 +2482,25 @@ Syntax: place mob <vnum> [<how many>]
         resets
         unplace <number>
 
-A reset is what makes something come back.  Every few minutes the game
-walks an area's resets and puts each mobile, object and door back the way
-they say.  PLACE adds one for the room you are standing in, and does it
-once straight away so you can see it.  Only an area made with ANEW holds
-resets, because ASAVE is what keeps them.
+PLACE adds a reset to the room you stand in -- what makes a mobile,
+object or door come back -- and does it once now.  Only an area made with
+ANEW holds resets; ASAVE keeps them.
 
-  place mob 21003           the smith stands here, and comes back if killed
-  place mob 21004 3         three rats
-  place obj 21010           a chest on the floor
-  place obj 21011 in 21010  a ring inside that chest
+  place mob 21003              the smith stands here, back after a kill
+  place mob 21004 3            three rats (1 to 20)
+  place obj 21011 in 21010     a ring in the chest placed here
   place obj 21012 worn 21003   the smith wields his hammer
-  place obj 21013 on 21003     and carries a key
-  place door north locked   the door north is locked again at every reset
+  place door north locked      locked again at every reset
 
-An item for a mobile, or for a container, needs that mobile or container
-placed in this room first: the reset that gives or fills follows the one
-that makes it.  WORN picks the slot from the item's wear slots, the second
-finger or wrist if the first is taken.  A door is set from both sides when
-the far room is one you may build in.
+ON gives a mobile an item to carry; WORN equips it in the item's slot (a
+second finger or wrist if the first is taken).  The mobile or container
+must be placed in this room first.  A door is set from both sides when
+you may build the far room.  Objects on the floor or in containers come
+back only when the area is empty of players.
 
-Objects on the floor and in containers come back only when a reset finds
-the area empty of players, as they always have; mobiles and doors come
-back whenever the area resets.
-
-RESETS (trust 68) lists what is placed in this room, numbered.  PLACE and
-UNPLACE need trust 69.  UNPLACE <number>
-takes one out -- and with a mobile its items, with a container what is
-in it.  What is in the room now stays until you PURGE it.
+RESETS (trust 68) lists this room's resets, numbered.  UNPLACE <number>
+(trust 69) removes one, with a mobile's items or a container's contents;
+what is in the room now stays until you PURGE it.
 
 See also: ASAVE, MCREATE, OCREATE, BUILDING
 ~
@@ -2740,22 +2646,20 @@ See also: GRANTPSI, DISASTER
 67 FSAVE~
 Syntax: fsave
 
-This command will force all the players to save, but doesn't send them a
-message when you do it.  This command is also invoked on reboots and
-shutdowns.
+FSAVE saves every player in the game now, link-dead ones included,
+without telling them, and lists each one saved.  Players below level 3
+and anyone whose trust is above yours are skipped.  REBOOT and SHUTDOWN
+do the same before the game stops.
 
 See also: SOCKETS, PRESTORE
-
 ~
 
 0 BRIEF~
 Syntax: brief
 
-If brief is on, you will see only short descriptions of rooms when you
-enter them and when you type LOOK.  Typing brief once, turns brief on; typing
-it again, turns it off, allowing you to see full descriptions.
-
-The default is for brief to be off.
+Turns brief mode on or off.  With it on a room's description is left
+out when you arrive and when you LOOK; you still see its name and who
+and what is there.  LOOK ROOM shows it all.  It is off for new characters.
 
 See also: COMPACT, COMBINE, PROMPT
 ~
@@ -2834,19 +2738,18 @@ Syntax: bomb <cracked surface | creature>
 Hyrule's hidden ways open only to the right act with the right tool in
 hand; OPEN, PICK, DOORBASH and UNLOCK will not shift them.
 
-  BOMB  uses one bomb you carry (not in your stash; the arrow shops sell
-        four for 20 gold).  It opens a cracked wall or rock; a surface
-        that will not open costs nothing.  At a creature, anywhere, it is
-        a blast of fire with three seconds of lag; Dodongo swallows one
-        and loses a quarter of his health; the fourth finishes him.
+  BOMB  uses one bomb you carry (the arrow shops sell four for 20 gold).
+        It opens a cracked wall or rock; a surface that will not open
+        costs nothing.  At a creature it is a blast of fire with three
+        seconds of lag; the fourth bomb Dodongo swallows finishes him.
   BURN  needs a lit candle as your light and does not use it up.  A bush
         burns away to show what it hid; a creature takes a lick of flame.
         The Blue Candle burns a creature once a room, the Red as often as
         you like and hotter.
-  PLAY (or BLOW) needs the Recorder.  It drains Level 7's lake and
-        shrinks a digdogger.  Elsewhere on the open land it calls a
-        whirlwind to the door of any dungeon whose piece you carry, or the
-        next you need: PLAY RECORDER <level> picks one.
+  PLAY  (or BLOW) needs the Recorder.  It drains Level 7's lake and
+        shrinks a digdogger.  On the open land it calls a whirlwind to
+        the door of a dungeon whose piece you carry, or the next you
+        need: PLAY RECORDER <level> picks one.
   FEED  gives bait to the hungry Goriya.  FEED BAIT anywhere else sets it
         down: the room's enemies turn to the smell for a while, and you
         keep the bait.  Guardians are not fooled.
@@ -2977,20 +2880,13 @@ See also: JUMP, CRAWL, EXITS
 Syntax: open  <object|direction>
 Syntax: close <object|direction>
 
-OPEN opens a door or container.  CLOSE shuts it again.  Both commands
-accept either a direction (to act on that exit's door) or an object name
-(to open a container in the room or your inventory).  In a room with more
-than one door, name the door and its direction together -- OPEN DOOR EAST
--- or just the direction.
+OPEN opens a door, or a container here or in your inventory; CLOSE shuts
+it.  Name a door by its direction, or by name and direction together
+(OPEN DOOR EAST).  A direction may be shortened as for walking (OP WES);
+a direction with a door wins over something you carry that begins with
+the same letters.
 
-A direction may be shortened to any start of its name, as the movement
-commands take one: OP WES opens the west door, OPEN SO the south one.
-Where a start fits more than one direction the plain one wins (NO is
-north, SO is south); a diagonal is NE, NW, SE or SW, or long enough to
-tell apart (NORTHE).  A direction with a door is that door, even when
-something you carry also begins with the same letters.
-
-See also: LOCK, UNLOCK, PICK, DOORBASH
+See also: LOCK, UNLOCK, PICK, DOORBASH, DIRECTIONS
 ~
 
 0 LOCK UNLOCK~
@@ -3040,27 +2936,14 @@ See also: PROMPT, COMPACT, BRIEF
 
 0 COMBINE~
 Syntax: combine
-Syntax: combine <item>
+Syntax: combine triforce
 
-If combine is on, you will see like items in your inventory combined on
-a single line.  The number of items of that type you have will be shown in
-parentheses in front of the item.
+COMBINE alone turns combined lists on or off.  With it on, alike items
+share one line with a count: (3) a big pot pie.  It is on for new
+characters.
 
-For example, if, with combine off, you see:
-a big pot pie
-a big pot pie
-a big pot pie
-
-with combine on you would see:
-(3) a big pot pie
-
-If combine is on, typing combine again turns it off, showing you the long
-inventory again.  The default is for combine to be on.
-
-COMBINE <item> makes something whole from its parts instead.  The one
-recipe is COMBINE TRIFORCE, which joins the nine Hyrule Triforce pieces,
-carried in hand or loose in your inventory, into The Triforce.
-See HYRULE.
+COMBINE TRIFORCE joins the nine Hyrule Triforce pieces, carried in hand
+or loose in your inventory, into The Triforce.  See HYRULE.
 
 See also: INVENTORY, COMPACT, BRIEF
 ~
@@ -3118,7 +3001,8 @@ See also: ACHIEVEMENTS, STASH, RECALL
 0 COMMANDS~
 Syntax: commands
 
-COMMANDS shows you all the commands in the game.
+Lists the commands you can use at your level.  A few shortcuts, such as
+' for SAY, are left out.  SOCIALS lists the socials.
 
 See also: KEYWORDS, HELP, SOCIALS
 ~
@@ -3126,12 +3010,9 @@ See also: KEYWORDS, HELP, SOCIALS
 0 COMPACT~
 Syntax: compact
 
-When COMPACT mode is on, your actions and the game responses are shown to
-you without spaces between the lines.  Typing compact once turns compact
-mode on; typing it again, removes compact mode, showing blank spaces between
-lines again.
-
-The default is for compact to be off.
+Turns compact mode on or off.  With it on, the blank line the game sends
+before each prompt is left out, so more fits on your screen.  It is off
+for new characters.
 
 See also: BRIEF, COLOR, COMBINE
 ~
@@ -3152,16 +3033,12 @@ level, skills, stats, race and the rest of what you wear.
   - For rings, amulets and bracers it compares against the weaker of the
     pair you wear.  It says when you cannot use an item yet, and why.
   - UPGRADES draws on gear creatures carry or sell, chests hold and
-    Hyrule's guardians drop (with how often); with a slot, the top five
-    and where to get them.
+    Hyrule's guardians drop; with a slot, the top five and where to get
+    them.
+  - With color on, the better figure shows in your BETTER color and the
+    worse in your WORSE color: COLOR BETTER <color> changes one.
 
-With color on, the winner of each row, its lead and the verdict's pick
-are green, and the number that lost is red.  On the "A instead of B"
-line, what you would gain is green and what you would give up red.
-They are your BETTER and WORSE colors: COLOR BETTER <color> changes one.
-
-The website's Gear Finder ranks the same way by class and level.  To
-settle it by hitting something, see DUMMY.
+To settle it by hitting something, see DUMMY.
 
 See also: DUMMY, LORE, EQUIPMENT, SCORE, COLOR
 ~
@@ -3169,22 +3046,18 @@ See also: DUMMY, LORE, EQUIPMENT, SCORE, COLOR
 0 CONSIDER~
 Syntax: consider <character>
 
-Sizes up a fight before you start it: their level against yours, their
-hit points against yours, about how many rounds each of you would need to
-bring the other down, and a verdict from "You should win easily" to "You
-would almost certainly die".  It also names sanctuary, unnatural speed, a
-foe that attacks on sight, one already fighting, and a player killer.
+Sizes up a fight before you start it: their level and hit points against
+yours, about how many rounds each of you would need to bring the other
+down, and a verdict from "You should win easily" to "You would almost
+certainly die".  It also names sanctuary, unnatural speed, a foe that
+attacks on sight, one already fighting, and a player killer.
 
-The rounds count both sides' weapons, armour, hit chance and defences
-(dodge, parry, shield block), and sanctuary and the like.  Skills and
-spells are counted from your own fights: once you have killed three foes
-alone, CONSIDER adds the damage your skills and spells did a round in your
-recent fights, and says how much.  It also learns how your blows really
-land against what your gear alone suggests (a monk's hands, say), and
-counts that too, between half and twice.  It learns again as you level.
-Fleeing and luck are not in it, so treat it as a guide.  Shopkeepers,
-trainers and anyone nobody may fight are not rated.  It is never an attack,
-so it works anywhere.
+The rounds count both sides' weapons, armour, hit chance, defences and
+sanctuary.  Once you have killed three foes alone it also counts what
+your skills and spells did in recent fights, and how your blows really
+land.  Fleeing and luck are not in it, so treat it as a guide.
+Shopkeepers, trainers and anyone nobody may fight are not rated.  It is
+never an attack, so it works anywhere.
 
 See also: SCORE, WIMPY, FLEE, COMPARE
 ~
@@ -3226,12 +3099,14 @@ See also: QUIT, PASSWORD, GODS
 ~
 
 0 DESCRIPTION DESC~
-Syntax: description <string>
-Syntax: description + <string>
+Syntax: description
+Syntax: description <text>
+Syntax: description + <text>
 
-Sets your long description to the given string.  If the description string
-starts with a '+', the part after the '+' is appended to your current
-description, so that you can make multi-line descriptions.
+Sets what others see when they LOOK at you.  DESCRIPTION <text> replaces
+it with one line; DESCRIPTION + <text> adds a line to the end, so a
+longer description is built a line at a time.  DESCRIPTION alone shows
+it.  It cannot be changed during a hero quest.
 
 See also: TITLE, WHO, SCORE
 ~
@@ -3239,23 +3114,25 @@ See also: TITLE, WHO, SCORE
 0 DONATE~
 Syntax: donate <object>
 
-If you have items in your inventory that you no longer need, you may
-wish to donate them for the use of other adventurers.  The donate command
-allows you to do this even if you are far away from the Temple of Devota.
-The donated item will be placed randomly in one of the donation pits -
-either in the Temple of Devota or in one of the guild halls in Dresden.
+Sends something you carry, from wherever you are, to a donation pit for
+other adventurers to take: the one in the Temple of Devota or one in a
+Dresden guild hall, chosen at random.  A player's corpse and anything on
+a timer cannot be donated.
 
 See also: DROP, SACRIFICE, JUNK
 ~
 
 0 DRINK JUG WATERSKIN~
-Syntax: drink <object>
+Syntax: drink
+Syntax: drink <container>
 
-DRINK consumes a liquid from a drink container -- a jug, a waterskin, a
-fountain -- to quench your thirst.  A potion is QUAFFed, not drunk.
+Drinks from a jug, a waterskin or a fountain to quench your thirst; DRINK
+alone drinks from a fountain in the room.  The Halls of Healing have one:
+RECALL, then SOUTH and EAST.  FILL refills a container at a fountain.  A
+potion is QUAFFed, not drunk.
+
 Characters who become dehydrated suffer regeneration penalties, and left
-parched they lose hit points each tick and cannot sleep (see HUNGER).  Use
-FILL to refill empty drink containers from a fountain or pool.
+parched they lose hit points each tick and cannot sleep (see HUNGER).
 
 See also: EAT, FILL, QUAFF, HUNGER
 ~
@@ -3279,13 +3156,13 @@ See also: SAVE, COMPARE, BLESS
 0 EAT~
 Syntax: eat <object>
 
-EAT consumes a food item to satisfy your hunger.  Characters who become
-hungry suffer regeneration penalties, and left starving they lose hit
-points each tick and cannot sleep (see HUNGER).  Some foods apply
-temporary magical or status effects when eaten.
+Eats food, a pill or a training cake you carry.  Food eases hunger,
+poisoned food poisons you, a pill casts its spells on you, and a training
+cake gives you a training session.  Below hero level you can be too full
+to eat more.
 
-Staff can eat anything they carry, which destroys it on the spot, and
-are never too full to.  An endless meal is still not used up.
+Characters who become hungry suffer regeneration penalties, and left
+starving they lose hit points each tick and cannot sleep (see HUNGER).
 
 See also: DRINK, FILL, HUNGER
 ~
@@ -3314,10 +3191,10 @@ See also: EAT, DRINK, FILL, SLEEP, REMORT GIFTS
 ~
 
 0 FILL~
-Syntax: fill <object>
+Syntax: fill <container>
 
-FILL refills a drink container with fresh water from a nearby fountain
-or pool.  You must be in a room with an accessible water source.
+Fills a drink container you carry with water from a fountain in the room.
+It must be empty or already hold water.
 
 See also: DRINK, EAT
 ~
@@ -3365,13 +3242,18 @@ See also: DROP, SPLIT, DONATE
 ~
 
 0 PUT~
-Syntax: put <object> <container>
+Syntax: put <object> [in] <container>
+        put all <container>
+        put all.<keyword> <container>
 
-PUT places an object into a container.  The container must be in your
-inventory or the room.  The object must fit within the container's weight
-and size limits.
+Puts things you carry into a container you carry or one in the room.  It
+must be open, and what goes in must fit within its weight limit.  Items
+on a timer cannot go in a donation pit.  PUT <item> STASH stores it in
+your STASH.
 
-See also: GET, DROP, INVENTORY
+Example: put all.potion bag
+
+See also: GET, DROP, INVENTORY, STASH
 ~
 
 0 EMOTE ,~
@@ -3451,12 +3333,10 @@ See also: EXAMINE, SCAN, 'HYRULE ITEMS'
 ~
 
 0 EXAMINE~
-Syntax: examine <container>
-Syntax: examine <corpse>
+Syntax: examine <object>
 
-EXAMINE is shorthand for 'LOOK <container>' followed by 'LOOK IN
-<container>'.  It shows the container itself and then lists all of its
-contents in one step.  Particularly useful for inspecting corpses and packs.
+Looks at something as LOOK does, and if it is a container, a drink
+container or a corpse, shows what is inside too.
 
 See also: LOOK, INVENTORY, GET
 ~
@@ -3464,22 +3344,23 @@ See also: LOOK, INVENTORY, GET
 0 EXCHANGE~
 Syntax: exchange
 
-If you are a hero, you may exchange experience for more practices.  The cost
-is 5000 experience points.  This means that if you would rather get more
-practices rather than another level, exchange the experience before leveling.
-Otherwise you'll have to get 5000 more experience up and above your new level.
-Exchanging experience for practices gives you 5-7 more; the exact number of
-practices you get is random.  You may exchange only at the guru in Hero Hall.
+A hero standing with Freddy, the training guru (WALKTO GURU), may trade
+5000 experience for 5 to 7 practices, the number chosen at random.  Only
+experience above the start of your current level can be spent, so it
+never costs a level: exchange before you level, or earn 5000 more past
+your new level first.
 
-See also: PRACTICE, GAIN, TRAIN, WORTH
+See also: PRACTICE, GAIN, TRAIN, WORTH, HEROLEVELS
 ~
 
 0 EXITS~
 Syntax: exits
 
-Tells you the visible exits of the room you are in.  Closed doors are shown
-in parentheses.  Not all exits are visible;  room descriptions will generally
-provide some clues as to the existence of hidden exits and their names.
+Lists the exits you can see and the room each leads to.  A closed door
+shows as "Closed" and its name, and a dark room beyond as "Too dark to
+tell".  AUTOEXIT adds a short exit line under each room, with closed
+doors in parentheses.  Some exits are hidden; room descriptions often
+hint at them.
 
 See also: AUTOEXIT, SEARCH, LOOK
 ~
@@ -3505,11 +3386,15 @@ Syntax: flip <object>
         push <object>
         turn <object>
 
-Some rooms contain objects which need to be manipulated by flipping, moving,
-pushing, pulling or turning them.  Manipulating these objects can have
-various effects.  For example, one might push a lever or flip a switch to
-open a secret door.  Read room descriptions carefully in order to find
-objects that you can manipulate.
+Some rooms hold things to work by flipping, moving, pulling, pushing or
+turning them: a lever or a switch that opens a secret door, say.  Read
+the room description to find them.  Most answer to one verb only; the
+wrong one gets "Nothing seems to happen."
+
+A numbered lever, switch or button may be named either way: PULL LEVER 5
+is the same as PULL 5.
+
+FLIP on its own, or at a person, is the social.
 
 See also: LOOK, SEARCH, OPEN, CLIMB
 ~
@@ -3536,27 +3421,28 @@ Syntax: gain list
         gain <skill or group>
         gain convert
 
-The gain command is used to learn new skills, once the proper trainer has
-been found.  The following options can be used with gain:
+GAIN works at a guildmaster who teaches your class and guild, and spends
+training sessions, not practices.
 
-gain list:    list all groups and skills that can be learned
-gain <name>:  add a skill or skill group, at the listed cost
-gain convert: turns 10 practices into one training session
+  gain list      what that trainer sells you, and the cost of each
+  gain <name>    learn a skill or spell group at the listed cost
+  gain convert   turn 10 practices into one training session
 
-Gain uses training sessions, not practices. (see 'help train').
-
-Read the helps on the various spellgroups and skills to determine what
-you want to gain.  The helps will show you the minimum level you need to be
-to use a skill or the lowest level spell in a spellgroup.
+Spells are sold only as whole groups.  A skill you gain starts at 1%;
+PRACTICE raises it.  The help for each skill and group shows the level
+you need to use it.
 
 See also: TRAIN, PRACTICE, GROUPS, TEACHLIST, GAINLIST
 ~
 
 0 GROUPS~
 Syntax: groups
+        groups all
+        groups <group>
 
-The GROUPS command shows which spell groups you have (both default and
-groups that you have gained).
+GROUPS lists the spell and skill groups you know, and your creation
+points.  GROUPS ALL lists every group in the game; GROUPS <group> lists
+what is in one.
 
 See also: GAIN, SKILLS, SPELLS
 ~
@@ -3615,11 +3501,12 @@ See also: WIELD, HOLD, REMOVE, EQUIPMENT
 ~
 
 0 WIELD~
-Syntax: wield <object>
+Syntax: wield <weapon>
 
-WIELD equips a weapon in your main hand.  Characters with the SECONDARY
-skill can equip a second weapon in the off hand using the SECONDARY
-command.
+Wields a weapon in your main hand, replacing the one there.  It must not
+be too heavy for your strength.  You are told how comfortable you are
+with it, which follows your skill with that kind of weapon.  With the
+DUAL WIELD skill, SECONDARY puts a second weapon in your off hand.
 
 See also: WEAR, HOLD, REMOVE, SECONDARY, DUAL WIELD
 ~
@@ -3649,27 +3536,23 @@ Syntax: join
         join <mage|cleric|thief|warrior>
         join switch <mage|cleric|thief|warrior> [confirm]
 
-At Melancholy the guild clerk (WALKTO MELANCHOLY), joins a guild.  JOIN
+Joins a guild, at Melancholy the guild clerk (WALKTO MELANCHOLY).  JOIN
 alone tells you the fee: one gold coin.
 
-  - From level 3 until you reach level 6, and only if you have never been
-    in a guild: the choice is made once.
-  - A mage, cleric, thief or warrior still in no guild on reaching level 6
-    is put in their own class's guild, free, with its starting group.
-    From then on the choice is over until a REMORT.
+  - From level 3 until you reach level 6, and only if you have never
+    been in a guild.  A mage, cleric, thief or warrior in no guild at
+    level 6 is put in their own class's guild, free, with its starting
+    group.
   - Monks and necromancers have their own guild and join no other.
   - Before you choose: HELP GUILDS, and GAINLIST PREVIEW <class> <guild>
     to see a build (GAINLIST PREVIEW WARRIOR THIEF).
 
-Changed your mind?  Once, in your first life and at level 15 or below, a
-mage, cleric, thief or warrior may change guild: JOIN SWITCH <guild> at
-Melancholy says what it means and changes nothing; JOIN SWITCH <guild>
-CONFIRM does it.  What only the old guild gave or sold goes -- its own
-spells and skills, and anything you bought from a trainer the new guild
-will not sell to you -- and everything you paid for it comes back: the
-trains GAIN took and the practices you spent.  The new guild's starting
-group is free, and everything else you know stays as it was.  It cannot
-be done twice.
+Once, in your first life and at level 15 or below, a mage, cleric, thief
+or warrior may change guild.  JOIN SWITCH <guild> says what it means and
+changes nothing; JOIN SWITCH <guild> CONFIRM does it.  What only the old
+guild gave or sold goes, and what you paid for it comes back: the trains
+GAIN took and the practices you spent.  The new guild's starting group
+is free; everything else stays.
 
 A castle head adds castle members with JOIN <player>: see CASTLE.
 
@@ -3770,21 +3653,17 @@ See also: BUG, IDEA, TYPO, IGNORE
 Syntax: order <character> <command>
 Syntax: order all <command>
 
-ORDER orders one or all of your charmed followers (including pets) to
-perform a command.  The command may have arguments.  A follower that
-somebody else is controlling answers only to them, and none obeys a
-command with more authority than yours.  A charmed player obeys what
-happens in the room -- fighting, moving, giving, saying -- but not what
-would outlast the charm or speak past the room: aliases, channels, tells,
-notes, settings, the stash, withdrawing, spending or quitting.  Their own
-aliases are not used.  You are responsible for the actions of your
-followers, and others who attack your followers will incur the same
-penalty as if they attacked you directly.
+Tells one, or all, of your charmed followers, pets included, to do a
+command.  A follower somebody else controls answers only to them, and
+none obeys a command with more authority than yours.  A charmed player
+obeys what happens in the room -- fighting, moving, giving, saying --
+but not what would outlast the charm or speak past the room: aliases,
+channels, tells, notes, settings, the stash, withdrawing, spending or
+quitting.
 
-Most charmed creatures lose their aggressive nature (while charmed).  However,
-they will become aggressive again when the charm wears off.  For that reason,
-charmed aggressive mobs should not be brought outside the areas they are
-normally found in.
+You answer for what your followers do, and attacking them counts as
+attacking you.  A charmed aggressive creature turns aggressive again
+when the charm ends, so do not lead one out of its home area (RULES).
 
 See also: GROUP, FOLLOW, CHARM PERSON
 ~
@@ -3856,11 +3735,9 @@ See also: QUIT, STASH
 ~
 
 0 RENT~
-Syntax: (not applicable)
-
-There is no RENT in this game.  Simply SAVE and QUIT when you want to
-leave; your character and equipment are stored automatically.  You will
-return to the same room next time you log in.
+There is no RENT here.  SAVE and QUIT when you want to leave: your
+character and everything you carry are kept, and you come back where you
+left off.
 
 See also: QUIT, SAVE
 ~
@@ -4008,13 +3885,12 @@ See also: SCORE, WORTH, GROUP
 0 SCORE~
 Syntax: score
 
-Displays your full character sheet: name, level, class, race, all
-attributes, hit points, mana, movement, armor class, hitroll, damroll,
-experience, gold, remort count, and more.  Attribute scores are shown as
-trained(current) so you can see exactly how much bonus gear and spells
-are contributing.  Only you can see your own SCORE output.  The sheet
-widens to fit: however large a number grows, every row stays inside the
-box and the columns stay lined up.
+Shows your character sheet: level, class, guild, race and castle,
+experience and what is left to the next level, practices and trains,
+hit points, mana and movement, coins, bank and quest points, alignment,
+what you carry, armour class against each kind of blow, and your hit and
+damage bonuses.  Attributes show as trained (current): the second number
+includes what gear and spells add.
 
 See also: ATTRIBUTE, AFFECT, WORTH, REPORT
 ~
@@ -4047,16 +3923,14 @@ See also: REST, STAND, WAKE, WIMPY, HUNGER
 
 0 REST STAND WAKE SIT~
 Syntax: rest
-Syntax: stand
-Syntax: wake
 Syntax: sit
+Syntax: stand
+Syntax: wake [character]
 
-These commands change your position.  When you REST or SIT, you regenerate
-hit points, mana, and movement faster than while standing, while remaining
-aware of your surroundings.
-
-STAND or WAKE returns you to a standing position.  You can also use WAKE
-to rouse a sleeping character.
+Resting, you recover faster than standing while staying awake; SLEEP is
+faster still.  Sitting is no faster than standing.  STAND, or WAKE
+alone, gets you up.  WAKE <character> rouses someone asleep, unless magic
+holds them.  Mounted, you must dismount first.
 
 Resting or sitting, you need not STAND first: a direction, ENTER, CROSS,
 CLIMB, CRAWL, JUMP, RUN, SPEEDWALK or FLEE stands you up and goes.  Asleep
@@ -4110,9 +3984,10 @@ See also: JUNK, AUTOSAC, DONATE
 0 SCAN~
 Syntax: scan
 
-The SCAN command tells you what mobs are in surrounding rooms.  Only visible
-mobs will be shown, unless you are affected by the appropriate detection
-spells.  You cannot scan through a closed door.
+Shows who you can see in the rooms next to yours, in every direction;
+heroes see two rooms out.  A closed door blocks the view.  You cannot
+scan asleep or blind, and in a dark room, without infravision, you see
+only who is with you.
 
 See also: SEARCH, TRACK, EXITS
 ~
@@ -4120,20 +3995,23 @@ See also: SEARCH, TRACK, EXITS
 0 SCROLL~
 Syntax: scroll
 Syntax: scroll <number>
+Syntax: scroll auto
 
-This command changes the number of lines the mud sends you in a page (the
-default is 24 lines).  Change this to a higher number for larger screen
-sizes, or to 0 to disable paging.
+Sets how many lines the game sends before it waits for you to press
+Return: 10 to 100, or 0 for no paging; 24 to begin with.  SCROLL AUTO
+matches the window size your client reports.  SCROLL alone shows the
+setting.
 
 See also: BRIEF, COMPACT, PROMPT
 ~
 
 70 FARSLAY~
-Syntax: farslay <player>
+Syntax: farslay <character>
 
-A god's Farslayer: it never misses, never backfires on the caster and
-reaches anywhere.  It works on anyone except the divinely warded, who turn
-the blade back on whoever casts it.  For the scroll mortals buy, HELP
+A god's Farslayer: it kills the named character anywhere in the world at
+once, never misses and never turns on the caster.  Not on yourself, nor
+on a player who outranks you; aimed at the creator it turns back on you.
+Every use goes to the log and WIZINFO.  For the scroll mortals buy, HELP
 SCROLL OF FARSLAY.
 
 See also: SLAY, ORACLEADMIN
@@ -4211,12 +4089,12 @@ See also: AUTOSPLIT, GROUP, GIVE
 0 TIME~
 Syntax: time
 
-Displays the current in-game time of day, the date since the mud was last
-started, and the real-world local time on the host server.  Game time
-progresses faster than real time; day and night cycles affect some spells,
-monster behavior, and room lighting.
+Shows the hour and date in the game world, the moon when it is up, any
+holiday being celebrated, when the game last started, and the time on
+its server.  Game time runs faster than real time; day and night change
+some spells, creatures and rooms.
 
-See also: WEATHER, TICK
+See also: WEATHER, TICK, HOLIDAYS
 ~
 
 0 WEATHER~
@@ -4286,42 +4164,31 @@ See also: TRAIN, GAIN, PRACTICE, GAINLIST, PRACTICELIST, WALKTO, GUILDS
 ~
 
 0 TUTORIAL~
-Syntax: tutorial            (or TUTORIAL STATUS)
+Syntax: tutorial            (or TUTORIAL STATUS) on or off, and your hints
         tutorial on
         tutorial off
-        tutorial next
+        tutorial next       the next hint, now
         tutorial <topic>    a hint you have had, again
                             (ADVENTURE RETURN lists yours)
 
 The tutorial walks you through Mud School room by room to its end, where
-the educated goblin holds the Mud School diploma: held, it adds 10 to
-your intelligence, wisdom and constitution, and every level you gain with
-it in hand gives more hit points, mana and practices.  After that it
-gives short hints as you play, each tied to something that just happened:
-your first steps, picking up and
-wearing things, sizing up and fighting monsters, your first kill and
-death, a new level, finding your way with WALKTO and RECALL, closed
-doors, food and drink, your stash, the questmaster, the Oracle, choosing
-a guild at level 3, and the optional player-killer choice at level 15.
+the educated goblin holds the Mud School diploma.  Held, the diploma adds
+10 to your intelligence, wisdom and constitution, and every level you
+gain with it in hand gives more hit points, mana and practices.
+
+After that it gives short hints as you play, each tied to something that
+just happened: your first fight, kill, death and level, gear, WALKTO and
+RECALL, doors, food, your stash, the questmaster, the Oracle, choosing a
+guild at level 3, and the optional player-killer choice at level 15.
 
   - New characters start with it on; older ones start with it off and
     may turn it on.  It remembers what you have seen, across logins,
-    lost links and remorts, and never repeats a hint.
-  - One hint at a time, never in the middle of a fight, a WALKTO or a
-    page of text.  There is no quest to follow and nothing is required.
+    lost links and remorts.
+  - One hint at a time, never in a fight, a WALKTO or a page of text.
+    Nothing is required, and no hint comes twice unasked.
   - TUTORIAL OFF stops the hints and keeps your progress; TUTORIAL ON
     picks up where you left off.
-  - TUTORIAL NEXT shows the next hint now.  TUTORIAL STATUS lists the
-    hints and which you have seen.
-  - It will ask you to try the Oracle (PRAY), who answers questions about
-    the game; asking her earns Seeker of Answers.  Seeing it through --
-    Mud School to the diploma, a first fight, kill and level, your gear,
-    WALKTO and the Oracle -- earns Schooled, once.  Dying and PKILL are
-    never part of it.
-  - TUTORIAL ON looks at where you stand: a guild still to choose, a
-    diploma not yet held, a new level, PKILL at 15.  A hint you show you
-    know -- a CONSIDER that found someone, a WALKTO that set off, gear
-    put on -- is not shown again; a failed try teaches nothing.
+  - Seeing it through earns the Schooled achievement, once.
 
 See also: BEGINNERS, 'NEWBIE INFO', MUDSCHOOL, GUILDS
 ~
@@ -4329,10 +4196,10 @@ See also: BEGINNERS, 'NEWBIE INFO', MUDSCHOOL, GUILDS
 0 VISIBLE~
 Syntax: visible
 
-VISIBLE cancels your hiding and sneaking, as well as any invisibility,
-making you visible again.
+Ends every way you are hidden: hiding, sneaking, stealth, invisibility,
+ghostly presence and shadowmeld.
 
-See also: HIDE, SNEAK, STEALTH
+See also: HIDE, SNEAK, STEALTH, SHADOWMELD
 ~
 
 0 WHERE~
@@ -4462,9 +4329,10 @@ See also: SHOUT, SAY, CHANNELS
 0 INFO~
 Syntax: info
 
-INFO is a broadcast channel that displays automatic notifications when a
-player attains a new level.  Typing INFO alone toggles the channel off or
-on; you cannot send messages on the info channel directly.
+The info channel carries the game's announcements: a player gaining a
+level, becoming a hero or remorting, a hero quest begun, finished or
+abandoned, a trap set off, a player warned or jailed, and other news.
+INFO alone turns it off or on.  Nobody speaks on it; answer on LEVELING.
 
 See also: LEVELING, CHANNELS
 ~
@@ -4538,16 +4406,13 @@ See also: TELL, SAY, GTELL
 
 10 CGOS CASTLECHAT CC -~
 Syntax: cgos <message>
-Syntax: cc <message>
+Syntax: cc <message>          (or - <message>)
 
-CGOS allows you to send a message to members of all castles.
+Channels for castle members.  CGOS talks to the members of every castle;
+CC, or the dash, to your own castle only.  Either alone turns that
+channel off or on.
 
-CC is used to send  message only to members of your castle.  The dash, '-'
-is a synonym for CC.
-
-Type a channel name without a message to turn that channel off.
-
-See also: CHANNELS, GOSSIP, TELL
+See also: CASTLE, CHANNELS, GOSSIP, TELL
 ~
 
 51 HERO =~
@@ -4579,62 +4444,56 @@ See also: GOSSIP, SHOUT, TELL, SAY, HISTORY, DEAF, QUIET
 ~
 
 63 AREAVNUMS~
-Revised 7/19/96 - Soul.
+Which block of 100 vnums each loaded area file uses: "24 dresden" is
+2400-2499.  Counted from the shipped area files; where two share a
+block the larger is named.  A block not listed is free.  Areas made
+with ANEW are not here: ALIST shows them.
 
-00  limbo     20  catacomb     40  moria        60  haon       80  mega1
-01  smurf     21  hood         41  moria        61  haon       81  -
-02  -         22  draconia     42  dresden      62  arac       82  -
-03  plains    23  mahntor      43  dresden      63  arachnos   83  marsh
-04  -         24  dresden      44  dresden      64  sea        84  -
-05  -         25  dresden      45  dresden      65  dwarven    85  -
-06  ofcol     26  arena        46  dresden      66  daycare    86  -
-07  camelot   27  horde        47  dresden      67  northsea   87  kerofk
-08  club      28  trollden     48  dresden      68  northsea   88  kerofk
-09  olympus   29  firenewt     49  -            69  -          89  grove
-10  uargo     30  nether       50  eastern      70  sewer      90  -
-11  shire     31  nether       51  drow         71  sewer      91  dylan
-12  -         32  school       52  thalos       72  sewer      92  canyon
-13  htower    33  -            53  mirror       73  sewer      93  galaxy
-14  htower    34  -            54  -            74  sewer      94  mobfact
-15  gnome     35  midennir     55  ofcol        75  astral     95  newthalo
-16  wyvern    36  dkforest     56  tarin        76  ultima     96  newthalo
-17  wyvern    37  school       57  zoo          77  ultima     97  newthalo
-18  haven     38  ratslair     58  mid_ruin     78  valley     98  -
-19  rand      39  dresden      59  abyss        79  redferne   99  valhalla
-100 glitter   101 glitter      110 ancalado     120 froboz     130 lakes
-132 solace    133 solace       134 hell         135 hell       140 whouse
-150 campus    160 pirate       170 AG           171 highland4  172 highland
-173 highland  174 istari       175 consortium   176 dominion   177 landoz
-178 landoz    180 thcult       182 gelidia      190 acult       191 rome
-203 quest1    210 -	       215 -            220 -          225 -
-230 gcult     240 faerie       241 coven        242 crypt      243 chess
-244 parinn    245 abyss        246 -            247 -          248 -
-250 mountain  251 mushroom     252 underdrk     253 Nethril    254 Nethril
-255 Nethril   280 pyramid      281 dkrealm      282 dkrealm    283 dkrealm
-290 Korzath   291 korzath      292 korzath2     293 world      294 world
-295 lud       296 reserved     297 reserved     298 reserved   299 reserved
-300 abbeyrd   301 abbeyrd      302 finalj       303 finalj
-
-Areas added after original table:
-102 tritia    111 ringfort     154 forsaken     155 sinistra    200 hcult
-201 prison    205 emerald      260 scult        267 ashen       270 trcult
+0 limbo           35 midennir       80 mega1          191 rome
+1 smurf           36 dkforest       83 marsh          201 prison
+2 connect         37 school         87-88 kerofk      203 quest1
+3 plains          38 ratslair       89 grove          205 emerald
+6 ofcol           39 dresden        91 dylan          240 faerie
+7 camelot         40-41 moria       92 canyon         241 coven
+8 club            42-43 dresden     93 galaxy         242 crypt
+9 olympus         44 limbo          94 mobfact        243 chess
+10 uargo          45-49 dresden     95-97 newthalo    245 abyss
+11 shire          50 eastern        99 valhalla       250 mountain
+13-14 htower      51 drow1          100-101 glitter   251 underdrk
+15 gnome          52 oldthalo       102 tritia        252 mushroom
+16-17 wyvern      53 mirror         110 ancala        267 ashen_wastes
+18 haven          55 ofcol          120 froboz        280 pyramid
+20 catacomb       56 tarin          130 lakes         281 azeroth
+21 hood           57-59 mid_ruin    132-133 solace    290-291 korzath1
+22 draconia       60-61 haon        134-135 hell      292 korzath2
+23 mahntor        62-63 arac        140 whouse        293 voyage
+24 dresden        64 sea            150-152 campus    294 world
+25 limbo          65 dwarves        154 forsaken      295 lud
+26 arena          66 daycare        160 pirate        298 holidays
+28 trollden       70-74 sewer       170 ag            299 seasonal
+29 firenewt       75 astral         171-173 highland  302-307 hyrule
+30-31 limbo       76-77 ultima      177-178 landoz    310-312 hyrule
+32 school         78 valley         180-181 icekeep   320-323 hyrule
+33 limbo          79 redfern        182 gelidia
 
 See also: VNUM, MEMORY
 ~
 
 
 63 CLONE~
-Syntax:
-  clone obj <object>
-  clone mob <mobile>
-  clone <name>
+Syntax: clone obj <object>
+        clone mob <mobile>
+        clone <name>
 
-The clone command duplicates an object or mobile.  The level of item or mobile
-that may be cloned depends on your level.  The target object or mob must be in
-the same room as you, or in your possession.  Strung and set information is
-preserved by clone, as well as any spell effects and container contents or
-mobile inventory, except for items which are too high for you to clone.
-Strung extended descriptions on objects are not kept, however.
+CLONE copies an object or mobile in the room with you, or an object you
+carry; a bare name tries an object first.  Strung names, set values,
+spell affects and contents (a container's, or a mobile's inventory and
+worn gear) are copied; strung extra descriptions are not.  Players
+cannot be cloned.
+
+Below trust 67 an object must be level 35 or less and worth at most
+25000 gold; anything over that inside a container or on a mobile is
+left out of the copy.
 
 See also: LOAD, VNUM, STRING
 ~
@@ -4668,10 +4527,10 @@ Syntax: creator
 The creator's rank stands above every level: trust 72, whatever the
 character's own level.  A creator outranks every implementor and anyone
 trusted to 71, holds the commands nobody else does (SHUTDOWN, REBOOT,
-LOG, SNOOP, BAN, ALLOW, WIZLOCK, NEWLOCK, DENY, UNDENY), always logs in
-wizinvis at 72 unless they left at a level of their choosing, and cannot
-die: blows stop at one hit point, and SLAY and FARSLAY strike down
-whoever throws them.
+LOG, SNOOP, BAN, ALLOW, WIZLOCK, NEWLOCK, DENY, UNDENY, GRANTPSI, FATE),
+always logs in wizinvis at 72 unless they left at a level of their
+choosing, and cannot die: blows stop at one hit point, and SLAY and
+FARSLAY strike down whoever throws them.
 
 CREATOR alone lists the creators online.  With a name, the founding
 creator grants or takes the rank -- online, or in the save file of a
@@ -4685,18 +4544,14 @@ See also: TRUST, WIZINVIS
 70 TRUST~
 Syntax: trust <character> <level>
 
-TRUST sets a character's trust to the specified level.  This is similar to
-advancing the character for accessing immortal commands, but has no effect
-on combat strength, et cetera.  You can give more trust to mortal (or
-immortal) characters to give them access to more power without messing up
-the character.  You can also restrict a player's trust to less than their
-natural level.
+TRUST sets the trust of a character in the room with you: the level used
+for staff commands, with no effect on combat or anything else.  It can
+lift a character above their level or hold them below it; 0 sets it back
+to their own level.  They are told, and it is logged.
 
-Trust may be set from 1 to 71, never above your own, and never on
-someone who outranks you; 0 resets it.  Trust 71 outranks every
+Trust runs from 1 to 71, never above your own, and never on someone who
+outranks you.  Only the creator gives trust 71, which outranks every
 implementor.
-
-A trust of 0 means to use the character's natural level again.
 
 See also: ADVANCE, WIZLIST
 ~
@@ -4733,34 +4588,23 @@ See also: BAN, DNS
 ~
 
 65 GATHER~
-Syntax: GATHER <object name>
-        gather <object name> <character>
+Syntax: gather <object> <character>
         gather <object vnum>
+        gather <object name>
 
-***WARNING***
-This command is very powerful.  Upmost discretion must be taken
-in its use.
+GATHER brings objects into your inventory from wherever they are.
 
-The command will gather all items in the game that match the object
-fields name. Example:
+  <object> <character>  one matching object from that character, worn
+                        first, then carried; they are told.
+  <vnum>                every object of that vnum in the world.
+  <name>                every object in the world with that word in its
+                        keywords.  Trust 68.
 
-gather sword
+By vnum or name, whoever held each object, or the room it lay in, sees
+it "gathered by the Gods".  Use it for retired quest items or objects
+suspected of a bug.
 
-This will gather all items that have the word 'sword' in the
-'name' field of the object.
-
-This command should only be used to gather quest items that are
-no longer in use, or objects that are suspected of being a bug
-in the game.
-
-The second form of the gather command, with a character's name as the
-argument, will gather all of the objects that match the name from that
-specific character.
-
-The third version will gather all objects that have a corresponding
-vnum.
-
-See also: SPLIT, GIVE, GET
+See also: GIVE, GET
 ~
 
 69 REBOOT SHUTDOWN~
@@ -4814,64 +4658,68 @@ See also: WIZLOCK, DENY
 ~
 
 67 DENY~
-Syntax: deny <name>
+Syntax: deny <player>
 
-DENY permanently locks a named character out of the game.  The player will
-be unable to log in with that character; the game simply disconnects them
-during the login sequence.  This is a hard ban on a character file.
+DENY locks a player's character out for good.  The player must be
+online: they are told "You are denied access!", saved, put out of the
+game at once, and refused at every later login.  Not on anyone who
+outranks you.  Creator only (trust 72), as is SET CHAR <player> DENY.
 
-DENY should be reserved for serious, repeated violations where a FREEZE or
-timeout is insufficient.  A denied character stays locked out until the
-creator uses UNDENY.  Creator only (trust 72), as is SET CHAR ... DENY.
+Keep it for serious, repeated offences where FREEZE is not enough.
+UNDENY lifts it.
 
 See also: UNDENY, FREEZE, BAN, WIZLOCK
 ~
 
 67 UNDENY~
-Syntax: undeny <name>
+Syntax: undeny <player>
 
-UNDENY removes a previously applied DENY flag from a character, restoring
-their ability to log in.  Only supply the character name - they do not need
-to be online for UNDENY to take effect.  Creator only (trust 72).
+UNDENY lifts DENY from a saved character so they can log in again.  It
+works on the save file, so the player must be offline (a denied one
+always is).  Creator only (trust 72).
 
 See also: DENY
 ~
 
 67 DUMP~
-Syntax: dump <name>
+Syntax: dump <player>
 
-DUMP (formerly DISCONNECT) breaks a player's network link, returning them to
-their telnet prompt or their client's connection screen.  The character
-remains in the game briefly in a link-dead state and saves normally.
-
-Use DUMP as a non-lethal first response to spammers or players who need to
-be cleanly logged off.  If the player reconnects and continues misbehaving,
-consider FREEZE, DENY, or escalate to BAN.
+DUMP closes a player's connection at once.  Their character stays in the
+game link-dead and can reconnect.  A character who is already link-dead
+has no connection to close.  Use it to clear a stuck or spamming
+connection; FREEZE, DENY and BAN are the stronger steps.
 
 See also: FREEZE, DENY, BAN, SNOOP
 ~
 
 64 FREEZE~
-Syntax: freeze <name>
+Syntax: freeze <player>
 
-FREEZE <character> is a toggle which prevents a character from issuing any
-commands at all. It can be removed from within the game, so freezing a
-troublemaker is usually a better option than the deny command.
+FREEZE stops an online player from using any command at all ("You're
+totally frozen!"); typed again, it lets them play.  It is saved, so it
+lasts across logins until lifted by FREEZE or PARDON <player> FREEZE.
+Not on anyone who outranks you.  Gentler than DENY, since it is undone
+in game.
 
 See also: DENY, PETRIFY, STASIS, MUTE
 ~
 
 63 FORCE~
 Syntax: force <character> <command>
-Syntax: force all <command>
+        force all <command>
+        force players <command>
+        force gods <command>
 
-FORCE forces one character to execute a command, except of course delete.
+FORCE makes a character type a command as if they had; they are told
+they were forced.  DELETE can never be forced.
 
-Below level 67 force can only be used on mobiles, and force all is
-unavailable.  You also cannot 'force orc murder hugo', for example.
+  <character>  any mobile; a player needs trust 67.  Not on anyone who
+               outranks you, nor on a mount being ridden.
+  all          every player below your trust.  Trust 68.
+  players      every mortal (below level 51) below your trust.  Trust 68.
+  gods         every hero and immortal below your trust.  Trust 70.
 
-FORCE 'all' forces all player characters to execute a command.
-This is typically used for 'force all save'.
+FSAVE saves everyone without forcing them.
 
 See also: TRANSFER, AT, SOCKETS
 ~
@@ -4882,30 +4730,16 @@ Syntax: lastlog
         lastlog <count> <name>
         lastlog <name>
 
-LASTLOG lists the most recent logins, newest first, with the date and time,
-the character, whether the session was a new character, an ordinary connect,
-or a reconnect, how long the session lasted, and the host the player came
-from.
+LASTLOG lists recent logins, newest first: date and time, character,
+event, session length and host.  Twenty are shown unless you give a
+count; a name limits the list to that character.  Only the last 200
+entries can be shown; the journal survives reboots.
 
-A session has no length until it ends, so the Played column shows a dash for
-a player who is still connected, and for the login half of a finished
-session.  The closing row carries the time.  Sessions that ended in a hard
-crash were never closed and keep the dash.
+Events: new, connect and reconnect for a login; quit, linkdead and
+shutdown for how a session ended.  Played shows a dash on login rows and
+for a session still open, or one a crash never closed.
 
-The Event column says how the session ended as well as how it began:
-quit is a deliberate exit, linkdead a dropped connection, and shutdown a
-server restart.
-
-SOCKETS only sees a descriptor while it is still attached, so it cannot tell
-you who was here an hour ago.  LASTLOG reads a journal the server appends at
-every login, so the history survives both disconnects and server restarts.
-
-Without arguments the last 20 logins are shown.  Supply a count to widen or
-narrow that, and a name to restrict the list to one character.  The server
-keeps the most recent 200 entries.
-
-Records contain player IP addresses.  Treat the output as private operational
-data and do not paste it into public channels.
+Hosts are player addresses: keep the output out of public channels.
 
 See also: SOCKETS, FINGER, WHOIS
 ~
@@ -4913,65 +4747,47 @@ See also: SOCKETS, FINGER, WHOIS
 63 SOCKETS~
 Syntax: sockets
         sockets <name>
-        sockets ip <ip address>
+        sockets ip <text>
 
-SOCKETS reports all of the visible users connected to the server, including
-users in the process of logging in.  The two numbers inside brackets are the
-channel number and the 'connected' state.  The 'connected' states are listed in
-merc.h:
+SOCKETS lists the connections you may see as [descriptor state]
+name@host, connections still at the login prompts included.  A name
+limits it to that character, or to whoever is switched into a mobile of
+that name.  SOCKETS IP lists the connections whose host name or address
+contains the text.
 
-PLAYING                      0
-GET_NAME                     1
-GET_OLD_PASSWORD             2
-CONFIRM_NEW_NAME             3
-GET_NEW_PASSWORD             4
-CONFIRM_NEW_PASSWORD         5
-GET_NEW_RACE                 6
-GET_NEW_SEX                  7
-GET_NEW_CLASS                8
-GET_ALIGNMENT                9
-DEFAULT_CHOICE              10
-GEN_GROUPS                  11
-PICK_WEAPON                 12
-READ_IMOTD                  13
-READ_MOTD                   14
-BREAK_CONNECT               15
-RETRY_PASSWORD              16
-COPYOVER_RECOVER            17
+States: 0 playing, 1 name, 2 password, 3 confirm new name, 4 new
+password, 5 confirm password, 6 race, 7 sex, 8 class, 9 alignment,
+10 default choice, 11 groups, 12 weapon, 13 imotd, 14 motd, 15 break
+connect, 17 copyover recover.
 
-The optional name argument shows the site of a player, or optional can be used
-to identify switched gods (i.e. socket orc shows the name of anyone switched
-into an orc).
-
-You can also use the IP argument to list only the players from a certain site.
-Example:  socket ip nowhere.com
-
-See also: TRANSFER, STAT, MEMORY
-
+See also: LASTLOG, TRANSFER, STAT
 ~
 
 65 LOAD~
 Syntax: load mob <vnum>
-        load obj <vnum> <level>
+        load obj <vnum> [level]
 
-The load command is used to load new objects or mobiles (use clone to
-duplicate strung items and mobs).  The vnums can be found with the vnum
-command, or by stat'ing an existing mob or object.
-
-Load puts objects in inventory if they can be carried.  Otherwise they are
-put in the room.  Mobiles are always put into the same room as the god. Old
-format objects must be given a level argument to determine their power, new
-format objects have a preset level that cannot be changed without set.
+LOAD makes a new mobile or object from its vnum (VNUM finds one; CLONE
+copies something already strung or set).  A mobile appears in your room.
+An object goes to your inventory if it can be taken, otherwise to the
+room.  The level, 0 to your own and your own if left off, is used only by
+an object whose prototype has no level of its own.  Portals,
+manipulation items and spell components need trust 70.
 
 See also: CLONE, VNUM, STAT
 ~
 
 67 SLOOKUP~
-This command will show the slot number, and skill number used by the
-system. It is useful for finding out numbers to use when 'setting'
-a potion or scroll, and various other items.
+There is no SLOOKUP command any more; the lookup is part of VNUM.
 
-See also: LOAD, BREW, SCRIBE
+Syntax: vnum skill <skill or spell>
+        vnum skill all
+
+It shows a skill's number (for SET SKILL) and its slot number (for the
+spells on scrolls, potions, pills and wands in area files).  Quote a name
+of two words: vnum skill 'cure light'.
+
+See also: VNUM, LOAD, BREW, SCRIBE
 ~
 
 66 SET~
@@ -5006,7 +4822,7 @@ The fields of SET CHAR (also SET PLAYER, SET MOB with a name):
   Stats       str int wis dex con
   Identity    sex class race level align guild
   Resources   hp mana end move maxmove practice train exp stash
-  Combat      hitroll damroll armor hunt annoy
+  Combat      hitroll damroll armor (or ac) wimpy hunt annoy
   Currency    platinum gold silver copper bank qp
   Conditions  thirst hunger drunk timer
   Estates     castle castlehead mountable were
@@ -5034,7 +4850,8 @@ Syntax: set obj <object> <field> <value>
 
 COST is in copper: a silver is 100, a gold 10000 (set obj sword cost
 50000 is five gold).  value0-value4 mean different things for each type;
-STAT OBJ shows them.  A portal or manipulation item needs trust 70.
+STAT OBJ shows them.  A weapon's v1 and v2 (its dice) stop at 75.  TYPE,
+and any change to a portal or manipulation item, needs trust 70.
 
 Flags take the letters STAT and area files use.  Lead with + to add or -
 to remove; without either the whole field is replaced.
@@ -5064,7 +4881,7 @@ to remove; without either the whole field is replaced.
     26 pill      27 protect   28 map       29 scuba gear 30 portal
     31 manipulation           32 castle relic           33 saddle
     34 herb      35 spell component        36 soul container
-    37 action
+    37 action    38 cake
 
 See also: SET, STRING, STAT
 ~
@@ -5097,41 +4914,41 @@ See also: SET, RSHOW, RSAVE, BUILDING
 ~
 
 63 STRING~
-Syntax: string obj <field> <string>
-        string mob <field> <string>
+Syntax: string char <name> <field> <text>
+        string obj  <name> <field> <text>
 
-The string command changes the various strings associated with an object or
-mobile.  A full list of fields can be viewed by typing string obj or string
-mob.  Sorry, multi-line strings are not yet supported.
+STRING changes the words on one mobile, player or object in the world,
+not its prototype.  Typed short of a text, it lists the fields.
 
-For the action_to_room and action_to_char strings.  Use $p for the object
-name and $n for the player name if you want those in the message.
+  char   name (mobiles only), short, long, desc, title (players only),
+         spec (a mobile's special, by spec_fun name)
+  obj    name, short, long, extended <keyword> <text>,
+         action_to_room, action_to_char
 
-DO NOT USE ANY OTHER VARIABLES, DOING SO WILL CAUSE THE MUD TO CRASH.
+ACTION_TO_ROOM and ACTION_TO_CHAR are shown when the item is worn, and
+only when both are set.  Use only $n (the wearer) and $p (the item) in
+them: any other $ code can crash the game.  Text is a single line.
 
 See also: STAT, LOAD, CLONE
 ~
 
 66 PARDON~
-Syntax: pardon <character> <flag>
+Syntax: pardon <player> <flag>
   Flags: wanted excon pkiller warned freeze deny all
 
-PARDON removes a punishment or status flag from a player.  The flag names
-are:
+PARDON clears a punishment or status from a player who is online, tells
+them, and saves them.
 
-  wanted   -- clears the WANTED flag
-  excon    -- clears the EXCON (ex-convict / con-death) flag
-  pkiller  -- clears active PKiller status
-  warned   -- clears the WARNED flag (and the LOG the warning turned on)
-  freeze   -- removes the FREEZE (total lockout) flag
-  deny     -- restores login access denied by the DENY flag
-  all      -- clears WANTED, EXCON, PKILLER, and WARNED in one step
+  wanted   the WANTED flag (KILLER also works)
+  excon    the EXCON flag (THIEF also works)
+  pkiller  their PKiller status
+  warned   the WARNED flag, and the LOG the warning turned on
+  freeze   a FREEZE; not on anyone who outranks you
+  deny     a DENY; the creator's alone (UNDENY is the usual way, since a
+           denied player cannot be online)
+  all      wanted, excon, pkiller and warned together
 
-The old keywords "killer" and "thief" are accepted as aliases for "wanted"
-and "excon" respectively.  Don't pardon a player unless you are sure they
-deserve it.  Characters are saved immediately after any flag change.
-
-See also: SET, FREEZE, DENY
+See also: SET, FREEZE, DENY, WANTED
 ~
 
 66 PURGE~
@@ -5157,15 +4974,17 @@ Syntax: restore <character>
         restore room
         restore all
 
-Restore restores full hit points, mana points, and movement points to the
-target character.  It also heals poison, plague, and blindness.
+RESTORE fills hit points, mana and movement and cures poison, plague,
+blindness, sleep and curse.  A named character (anywhere) and RESTORE ALL
+also fill a player's hunger and thirst.
 
-Restore room (or restore with no argument) performs a restore on every player
-in the room, restore all does the same for all connected players. Restore all
-is only usable by creators and implementors.  Restore should be used sparingly
-or not at all.
+  restore room   everyone in your room, mobiles too; RESTORE alone does
+                 the same
+  restore all    every player connected.  Trust 68.
 
-See also: PURGE, SLAY
+Use it sparingly.
+
+See also: HERBIE, PURGE, SLAY
 ~
 
 61 HERBIE~
@@ -5185,79 +5004,68 @@ See also: EMPOWER, SPELLUP
 ~
 
 66 HERMIE SPELLUP SPELLPURGE~
-Syntax: hermie [minutes]
-Syntax: spellpurge
+Syntax: hermie
+        hermie <minutes>
+        spellpurge
 
-HERMIE places Hermie the Angel -- Herbie's girlfriend -- in your current
-room (SPELLUP is the old name and still works).  With no number she stays
-there, taking requests, until somebody removes her.  With a number of
-minutes (1 to 1440) she leaves on her own when they run out; HERMIE
-<minutes> where she already stands sets how much longer she stays.
+HERMIE places Hermie the Angel (mob 98) in your room, casting for players
+for free.  SPELLUP is an old name for it.  Without a number she stays
+until removed; with 1 to 1440 minutes she leaves when they run out.
+HERMIE <minutes> where she already stands sets how much longer she stays.
 
-After a restart that put mortals off -- a deploy, a reboot, a crash with
-players on -- she comes by herself, as an apology: for four hours from the
-boot she stands in the Oak Tree Square whenever a mortal is playing, and
-steps away while none is.  A restart with only staff, or nobody, on brings
-no Hermie.  SPELLPURGE ends the four hours early.  Every arrival and
-departure is in the log and on WIZINFO.
+After a restart that put mortals off the game she keeps the Oak Tree
+Square by herself for four hours, there while any mortal plays.
 
-Players talk to her with SAY.  Saying her name, or 'menu', 'list', 'hello'
-or 'help', makes her read out her list; after that they say either the
-number or the name of what they want and she casts it on them.  Saying
-'all' gets them every entry in one go.
+SPELLPURGE removes every Hermie in the world; PURGE removes the one in
+front of you.  Removing the restart Hermie ends her four hours.
+Placements, SPELLPURGE and her restart visits are logged and shown on
+WIZINFO; each spell she gives is logged.
 
-She ignores anything else said in the room, so she can be parked somewhere
-busy without burying every conversation in her menu.
+Players ask with BUFF or by SAYing to her: her name, MENU or LIST reads
+the menu; a spell, a group or ALL is cast on them, lasting 30 ticks.
+HELP BUFF lists what she gives.
 
-She offers armor, bless, shield, stone skin, sanctuary, haste, fly, pass
-door, protection evil, fire shield, frost shield, divine protection, giant
-strength, frenzy, major globe, infravision, detect invis, detect hidden,
-detect magic, detect good, detect evil, refresh, heal and restore mana
-individually, plus empower as a bundle.
-
-Every spell she hands out lasts 30 ticks, whoever asks for it, and every
-one is written to the game log.
-
-She is a permanent fixture, not a visitor.  Remove the one in front of you
-with PURGE, or remove every copy of her in the world with SPELLPURGE.
-
-See also: HERBIE, EMPOWER, TITANIC, PURGE
+See also: BUFF, HERBIE, EMPOWER, PURGE
 ~
 
 66 SLAY~
 Syntax: slay <character>
 
-Slay kills a character in cold blood, no saving throw.  Best not to use this
-command on players if you enjoy being a god.
+SLAY kills a character in your room at once, with no save.  A player
+must be below your level and must not outrank you.  The Oracle cannot be
+slain (use ORACLE DISMISS), and slaying the creator strikes you down
+instead.  Best kept for mobiles.
 
-See also: PURGE, RESTORE, KILL
+See also: PURGE, RESTORE, KILL, FARSLAY
 ~
 
 63 TRANSFER TELEPORT~
-Syntax: transfer <character>
-        transfer all
-        transfer <character> <location>
-        transfer all         <location>
+Syntax: transfer <character> [location]
+        transfer all [location]
+        transfer message [text]
 
-Transfer transfers the target character, or ALL player characters, to your
-current location (default) or to a specified location.  Trans all should
-almost never be used, as 100 players popping into one room can have horrible
-effects on slow links.  Teleport is a synonym for transfer.  For the
-TELEPORT spell, HELP TELEPORTSPELL.
+TRANSFER brings a character, or every player you can see, to your room
+or to a location: a room vnum, or a character or object to go to.  A
+fight they are in stops, and a mount being ridden comes along.  A jailed
+player is moved only by JAIL RELEASE.  TELEPORT is the same command.
 
-See also: GOTO, AT, FORCE
+TRANSFER MESSAGE sets what the room they leave sees; it must contain $n
+(the one moved).  With no text it shows yours.  Unset, the room sees
+"<name> has been summoned by an Immortal."
+
+TRANSFER ALL should almost never be used.  For the spell, HELP
+TELEPORTSPELL.
+
+See also: GOTO, AT, FORCE, JAIL
 ~
 
 63 AT~
 Syntax: at <location> <command>
 
-At executes the given command (which may have arguments) at the given
-location.  The location may be specified as a vnum, as the name of
-a mobile, or as the name of an object.
-
-At works by temporarily moving you to that location, executing the
-command, and then moving you back (if the command didn't change your
-location).
+AT runs a command as if you stood at the location -- a room vnum, or the
+name of a character or object -- then puts you back where you were, even
+if the command moved you.  A private room is open to staff, but one
+flagged IMP_ONLY needs trust 69.
 
 See also: GOTO, TRANSFER, FORCE
 ~
@@ -5265,10 +5073,10 @@ See also: GOTO, TRANSFER, FORCE
 64 ECHO~
 Syntax: echo <message>
 
-ECHO sends a raw message to all characters in your current room.  No name
-or attribution is shown - the text appears verbatim on every nearby screen.
-Useful for producing custom room flavor text or staging events.  Immortals
-of higher trust will see a faint staff tag prepended to the message.
+ECHO shows your message, exactly as typed and with no name, to everyone
+in your room.  Anyone whose trust is at least yours sees it marked
+"local>", so staff can tell it is an echo.  Use it for room flavour or
+staging events.
 
 See also: GECHO, PECHO
 ~
@@ -5276,19 +5084,20 @@ See also: GECHO, PECHO
 64 GECHO~
 Syntax: gecho <message>
 
-GECHO broadcasts a message to every connected player on the entire MUD,
-regardless of location.  No attribution is appended.  Use sparingly -
-unnecessary global echoes are disruptive and are logged.
+GECHO shows your message, exactly as typed and with no name, to every
+player in the game.  Anyone whose trust is at least yours sees it marked
+"global>".  Every use is logged; use it sparingly.
 
 See also: ECHO, PECHO, ANNOUNCE
 ~
 
 64 PECHO~
-Syntax: pecho <player> <message>
+Syntax: pecho <character> <message>
 
-PECHO sends a raw private message directly to a single player's screen.
-No name or source is shown.  The player sees only the text you type.
-Useful for delivering event narration or hints without breaking immersion.
+PECHO shows your message, exactly as typed and with no name, to one
+character anywhere; you see a copy marked "personal>".  A character
+whose trust is at least yours sees the mark too, unless you are trust 70.
+Useful for event narration or a quiet hint.
 
 See also: ECHO, GECHO, TELL
 ~
@@ -5313,15 +5122,15 @@ See also: WIZINVIS, POOFIN, POOFOUT, TRANSFER, RWHERE
 ~
 
 63 EXPLODE~
-Syntax: explode container <container name>
+Syntax: explode container <container>
         explode room
 
-This command will scatter mobs in rooms, or items in containers in your
-inventory all over the MUD. Its main use is to simplify placing quest
-oriented stuff into the game. Item 26 is a generic item with a no_locate
-flag on it that can be used as a quest item.
+EXPLODE CONTAINER scatters what is in a container you carry: each item
+lands in a random room in the world, or rarely in a mobile's
+inventory.  EXPLODE ROOM sends every mobile in your room to a
+random room.  It is for spreading quest items or monsters about.
 
-See also: PURGE, LOAD, VNUM
+See also: LOAD, VNUM
 ~
 
 58 HOLYLIGHT~
@@ -5347,10 +5156,10 @@ Syntax: wizinvis
         wizinvis <level>
         wizinvis 0
 
-WIZINVIS hides you from everybody whose trust is below your wizinvis level.
-They do not see you in the room or on WHO, and what you do in front of them
-produces no message at all (see WIZINVIS LEAVES NO TRACE in the staff
-documentation).  Those at or above your level see you marked (WIZI).
+WIZINVIS hides you from everybody whose trust is below your wizinvis
+level.  They do not see you in the room or on WHO, and what you do in
+front of them produces no message at all.  Those at or above your level
+see you marked (WIZI).
 
   wizinvis           toggles: on at your own trust, or off if already on
   wizinvis <level>   on at that level, from 2 up to your own trust
@@ -5368,70 +5177,53 @@ See also: HOLYLIGHT, CLOAK, POOFIN, POOFOUT, TRUST
 65 MEMORY~
 Syntax: memory
 
-Memory reports the size of the mud.
-
-The 'Mobs' and 'Objs' lines report the number of types of mobiles and objects,
-not the number of instances currently in the game.
-
-The 'Strings' line shows memory used by area-file strings.  These strings have
-a maximum limit, which is also shown.
-
-The 'Perms' line shows permanently allocated memory blocks.  There is no limit
-on the number and size of these blocks.
+MEMORY counts what the game has loaded: affects, areas, extra
+descriptions, exits, helps, socials, mobile and object prototypes (with
+how many are new format), resets, rooms and shops.  "(in use)" is how
+many mobiles are in the world now; the other counts are prototypes, not
+copies.  Strings is the memory area-file text uses, with its limit;
+Perms is memory allocated for good, which has no limit.
 
 See also: SOCKETS, STAT, MEMCHECK
 ~
 
 60 MEMCHECK~
 Syntax: memcheck
-        memcheck selftest [reuse]
+        memcheck selftest [reuse]     (test worlds only)
 
-Memcheck reports the game's memory safeguards.  A character, object or
-connection that leaves the game is kept, whole and marked dead, for a
-minute before its memory is given back (the quarantine).  Once a second the
-game checks every stored pointer -- who is fighting, following, hunting or
-replying to whom, what carries or holds what, which connection plays which
-character -- and any that still points at something dead is written to the
-log as a MEMORY line, announced on WIZINFO, and cleared so the game goes
-on.
-
-Whether something is gone is looked up by its address, never read from it.
-A pointer to something still in quarantine is "dead", and the line names
-what it was.  One whose memory has already been given back is "freed": it
-is caught all the same, but nothing is known of what it was.  Everything
-made gets a serial of its own, and the long-lived pointers (fighting,
-following, leading, pets, hunting, reply, quest giver, a character's
-connection, a bottle and its captive, which connection plays or snoops
-whom) keep the serial of what they named: one whose memory was given to
-something new of the same kind is "reused", and caught too.  Lists of what
-is carried or in a room are checked by address alone.
+MEMCHECK reports the game's memory safeguards.  A character, object or
+connection that leaves the game is kept, marked dead, for a minute (the
+quarantine) before its memory is freed.  Once a second every stored
+pointer -- fighting, following, hunting, reply, carrying, which
+connection plays or snoops whom -- is checked; one that points at
+something gone is logged as a MEMORY line, shown on WIZINFO and cleared
+so play goes on.  It reads "dead" if the target is in quarantine,
+"freed" if its memory was released, "reused" if that memory now holds
+something new.
 
   Quarantine   blocks held, the oldest one's age, the window and the cap
-  Live         characters, players, objects and connections seen last check
-  Tracked      how many live and quarantined things are known by address
-  Stand-ins    temporary copies a command registers while it runs; any
-               still registered when the check runs is a bug
-  Sweep        how many checks, and what the last, slowest and average cost
-  Stale        pointers caught since boot, by field; how many were freed
-               or reused
+  Live         characters, players, objects and connections last check
+  Tracked      live and quarantined things known by address
+  Stand-ins    temporary copies a command registered; any left is a bug
+  Sweep        how many checks; the last, slowest and average cost
+  Stale        pointers caught since boot, by field
   Last events  the newest MEMORY lines
 
-Any MEMORY line is a bug to report: it names the field, who held it, and
-what it pointed at.  MEMCHECK SELFTEST (and SELFTEST REUSE) exists only in
-a test world.
+Every MEMORY line is a bug to report.
 
 See also: MEMORY, WIZINFO
 ~
 
 65 VNUM~
 Syntax: vnum <name>
-        vnum <obj or mob> <name>
-        vnum skill <name>
+        vnum obj <name>
+        vnum mob <name>
+        vnum skill <skill or spell | all>
 
-Vnum finds all objects and mobiles with a particular name, and prints out
-the results.  Use vnum obj or vnum mob to limit the search.  This vnum is
-very useful for loading. Vnum skill returns the skill number (for set) and
-the slot number (for making new zones) of a skill name.
+VNUM lists the vnum of every mobile and object prototype with that word
+in its keywords; OBJ or MOB limits the search.  VNUM SKILL (or SPELL)
+gives a skill's number, for SET SKILL, and its slot number, for spells on
+scrolls, potions, pills and wands in area files; ALL lists every one.
 
 See also: LOAD, STAT, AREAVNUMS
 ~
@@ -5439,73 +5231,84 @@ See also: LOAD, STAT, AREAVNUMS
 63 STAT MSTAT OSTAT RSTAT~
 Syntax: stat <name>
         stat mob  <name>
-        stat obj  <name>
-        stat room <number>
-        mstat <name>       (the same as stat mob)
-        ostat <name>       (the same as stat obj)
-        rstat [number]     (the same as stat room)
+        stat obj  <name or vnum>
+        stat room [vnum]
+        mstat <name>
+        ostat <name or vnum>
+        rstat [vnum]
 
-The stat command gives you detailed information on an object, mobile, or room
-within the game.  Without a class argument, the command will return an object
-(if found), a mobile (if no object exists, but a mobile does), or a room
-(if a number is  given).  Stat room with no argument stats the room you are
-standing in.  Stat can be used to find room vnums for goto.
+STAT shows everything about a character, object or room.  A bare name
+tries an object anywhere first, then a character, then a room by
+vnum.  STAT OBJ with a vnum reads the prototype.
+STAT ROOM with no vnum, or RSTAT alone, reads your own room; its Vnum
+line is the number GOTO takes.  MSTAT, OSTAT and RSTAT are STAT MOB, OBJ
+and ROOM; STAT CHAR is STAT MOB.
 
 See also: GOTO, TRANSFER, VNUM
 ~
 
 62 CLOAK~
-Syntax: cloak <level>
+Syntax: cloak
+        cloak <level>
 
-Cloak will make you invisible to anyone not in the same room with you.
-Anyone is higher level than the level you set your cloak at can see you
-anywhere though.
+CLOAK hides you from anyone outside your room whose trust is below your
+cloak level; in your room they see you as usual.  CLOAK alone turns it on
+at your own trust, or off.  CLOAK <level> turns it on at a level from 2
+to your trust.
 
-See also: WIZHELP, IMMORTAL
+See also: WIZINVIS, HOLYLIGHT, WIZHELP, IMMORTAL
 ~
 
 69 BACKUP~
 Syntax: backup
         backup now
+        backup daily
 
-This command will perform a backup on all of the pfiles.  Typing backup by
-itself will show when the next scheduled backup will take place.
+BACKUP shows when the next player-file backups are due: one every four
+hours and a daily one.  BACKUP NOW makes the four-hourly archive at once
+and BACKUP DAILY the daily one; either starts its own clock again.  Each
+is a compressed copy of the player files, made in the background.  When
+the disk runs short the oldest archives are removed; a failed or skipped
+backup is logged and reported to staff.
 
 See also: MEMORY, SOCKETS
-
 ~
 
 69 PSTAT~
 Syntax: pstat
 
-Pstat shows you various statistics of all the players connected to the mud.
+Lists every player in the game you can see, except you: level, hit
+points, mana and movement (current and maximum), hitroll and damroll,
+alignment, were-form number and whether they are psionic (1 or 0).  Only
+players with a connection are listed; PWHERE also shows the link-dead.
 
-See also: SOCKETS, MEMORY
+See also: SOCKETS, MEMORY, PWHERE
 ~
 
 62 MWHERE~
-Syntax: mwhere <keyword>
+Syntax: mwhere <name>
 
-MWHERE searches for all loaded instances of any mobile whose name field
-matches the given keyword and displays their room name and vnum.
-The search is case-insensitive and matches any part of the mob name.
+Lists every mobile in the world whose name matches, the way you would
+name it to LOOK or KILL (a word of its name, or the start of one): its
+vnum, its short description, and the vnum and name of its room.  At most
+about a hundred are listed.
 
-Example:
   mwhere guard
-  City Guard          [  2345]
-  North Gate Guard    [ 12001]
 
-See also: OWHERE, RWHERE, GWHERE, MSTAT
+See also: OWHERE, RWHERE, GWHERE
 ~
 
 62 OWHERE~
-Syntax: owhere <keyword>
+Syntax: owhere <name>
+        owhere <vnum>
 
-OWHERE locates all instances of an object whose name field matches the
-given keyword anywhere in the game world - carried, worn, in containers,
-or on mob corpses.  Displays object name, holder/location, and room vnum.
+Lists every object in the world you can see whose name matches, or with
+that vnum: a running number, its short description, its vnum, and where
+it is -- carried by someone (and their room), inside another object
+(and that object's room), or on the floor of a room.  At most about a
+hundred are listed.
 
-See also: MWHERE, RWHERE, GWHERE, VNUM
+See also: MWHERE, RWHERE, GWHERE
 ~
 
 62 RWHERE~
@@ -5525,11 +5328,16 @@ See also: MWHERE, OWHERE, GWHERE, GOTO
 ~
 
 62 GWHERE~
-Syntax: gwhere [keyword]
+Syntax: gwhere
+        gwhere <name>
 
-GWHERE with no argument lists every player currently connected, their
-room name, and their room vnum.  With a keyword argument it filters to
-mobiles matching that name, similar to MWHERE.
+GWHERE alone lists every player playing with a connection, except you:
+name, room vnum and room name.  Link-dead players are left out; PWHERE
+shows them.
+
+GWHERE <name> shows the first character you can see whose name matches
+-- a player or a mobile -- and the vnum and name of its room.  Only one
+is shown; MWHERE lists every matching mobile.
 
 See also: MWHERE, OWHERE, RWHERE, WIZCHECK, PWHERE
 ~
@@ -5548,22 +5356,28 @@ See also: GWHERE, MWHERE, WHERE, PSTAT
 62 QFLAG~
 Syntax: qflag <player>
 
-This command sets a (Quest) flag on players that will keep them from losing
-experience or equipment during quests.  Remember to remove the quest flag
-from the player after the quest is over.  The flag will automatically be
-removed when the player quits otherwise.
+Toggles the Quest flag on a player, for a staff-run quest.  They are told
+either way, and WHO shows (Quest) by their name.
 
-See also: WIZHELP, IMMORTAL
+A flagged player who dies loses nothing: no corpse is made and no
+experience is lost.  They vanish in a puff of smoke to the temple altar
+with their spells stripped, at one hit point or more, and staff are told
+on WIZINFO.
 
+The flag is saved and stays until you QFLAG them again, so take it off
+when the quest is over.
+
+See also: QUESTS, WIZHELP, IMMORTAL
 ~
 
 64 PEACE~
 Syntax: peace
 
-Peace causes all characters in a room to stop fighting. It also strips the
-AGGRESSIVE bit from mobiles.
+Stops every fight in your room.  Every mobile there also loses its
+AGGRESSIVE flag, forgets whom it hates and stops hunting.  The room sees
+"<you> speaks a word of power and the battle is ended."
 
-See also: SLAY, FORCE
+See also: FORCE
 ~
 
 62 POOFIN~
@@ -5696,9 +5510,11 @@ See also: GODTALK, HERO, WIZINFO, BEEP, CHANNELS
 60 WIZHELP~
 Syntax: wizhelp
 
-Wizhelp provides a list of all the immortal commands available to you.
+Lists, in alphabetical order, every staff command your trust lets you
+use, each with the trust it needs.  A few shortcuts (such as : and @)
+are left out of the list.  Each command has its own help page.
 
-See also: COMMANDS, SUMMARY
+See also: COMMANDS, SUMMARY, JOBS
 ~
 
 69 COMPONENT~
@@ -5746,10 +5562,14 @@ See also: SHOWHUNT
 ~
 
 67 SWEDISH~
-Syntax: swedish <character>
+Syntax: swedish <player>
 
-Makes the victim talk like a swede.  Remember to remove it from the player
-before you or they leave.
+Toggles the Swedish Chef filter on a player: what they SAY, TELL, REPLY
+and put on a channel comes out in mock Swedish.  They are told either
+way.  Never on a mobile or anyone who outranks you.
+
+The flag is saved with the player, so it lasts until you type SWEDISH
+<player> again.
 
 See also: WIZHELP
 ~
@@ -5771,11 +5591,11 @@ See also: IMMTALK, GODTALK, ANNOUNCE, WIZINVIS
 ~
 
 67 NONOTE~
-Syntax: nonote <character>
+Syntax: nonote <player>
 
-This command completely removes target character's noting privileges.
-This is to be used only as a last resort for players that have
-consistently abused their note privilege.
+Toggles a player's right to send notes and tells them it was revoked or
+restored.  While revoked, NOTE SEND refuses and keeps their draft; they
+can still read notes.  Never on anyone who outranks you.
 
 See also: NOTE, WIZHELP
 ~
@@ -5792,48 +5612,34 @@ See also: TELL, EMOTE, CHANNELS, HISTORY
 ~
 
 0 ; GTELL~
-Syntax: ;<message>
 Syntax: gtell <message>
+        ;<message>
 
-The semicolon (;) is a shortcut for the GTELL command.  Typing:
-   ;Careful, there's a trap ahead.
-is identical to:
-   gtell Careful, there's a trap ahead.
+Talks to every member of your group, wherever they are in the world.
+GROUP shows who is in it.
 
-GTELL sends a message privately to all members of your current group,
-regardless of where they are in the world.  Use GROUP to see who is in your
-party.  Note that you must have no space between the semicolon and your
-message.
+A line that starts with a semicolon is one group tell, semicolons and
+all: ;Careful, there's a trap ahead.
 
-See also: TELL, GOSSIP, GROUP
+See also: TELL, GOSSIP, GROUP, ALIAS
 ~
 
 64 IPORTAL~
-Syntax: iportal <target> [timer] [description]
+Syntax: iportal <room vnum> [timer] [description]
+        iportal <character> [timer] [description]
 
-IPORTAL creates an immortal portal in your current room leading to the
-specified destination.  The target can be either a room vnum or the name
-of a mob/player currently online.
+Makes a portal in your room leading to that room, or to the room that
+character is in now.  The timer is in ticks; 0, or none, makes it
+permanent.  Anything after the timer becomes the portal's room
+description; without it the room shows "(Shimmering) A portal is here."
 
-Options:
-  timer        - Number of ticks before the portal disappears.  Use 0 for
-                 permanent.  Default is 0.
-  description  - Custom description for the portal.  If omitted, the portal
-                 appears as "(Shimmering) <default portal text>".
+The portal has 10000 charges and anyone may use it.  PURGE <portal>
+removes it, or SMASH clears the room's objects.
 
-Examples:
-  iportal 3001               - Permanent portal to room 3001
-  iportal 3001 10            - Portal to room 3001 lasting 10 ticks
+  iportal 3001 10
   iportal Brak 0 A swirling vortex of energy crackles here.
 
-The portal carries 10000 charges and is not locked to you, so anyone who
-finds it can use it.  Treat it as a door you are leaving open in whatever
-room you drop it in.
-
-To remove one: SMASH clears every object in the room and leaves the mobs
-alone, or PURGE <portal> removes just that one.
-
-See also: SMASH, PURGE, GATE, GOTO, TRANSFER, RECALL
+See also: GATE, GOTO, TRANSFER, RECALL
 ~
 
 69 @ GODTALK~
@@ -5852,12 +5658,11 @@ See also: IMMTALK, HERO, WIZINFO
 70 DUMP_EXITS~
 Syntax: dump_exits
 
-DUMP_EXITS writes a complete dump of all room exits in the game to the
-file "exits.dmp" in the area directory.  This is an IMP-only diagnostic
-command used for debugging area connectivity or verifying exit data.
-
-The dump includes source room vnum, destination vnum, and exit direction
-for every exit defined in the loaded areas.
+Writes exits.dmp in the game's working directory: one line for every
+exit that leads into a different area -- the area and vnum it leaves,
+then the area and vnum it reaches.  Only north, east, south, west, up
+and down are checked; the diagonals are not.  Nothing is printed when it
+works.
 
 See also: AREAVNUMS, STAT, VNUM
 ~
@@ -5865,9 +5670,9 @@ See also: AREAVNUMS, STAT, VNUM
 64 ANNOUNCE~
 Syntax: announce <message>
 
-ANNOUNCE broadcasts a highlighted global message to every player online.
-The message is framed with a colored banner so it stands out from regular
-game text.  Use it for server-wide news, events, or important notices.
+Shows the message to everyone playing, in capital letters inside an
+ANNOUNCEMENT banner.  Your name is not shown with it; it is written to
+the log.  Use it for game-wide news and events.
 
 See also: WIZINFO, GECHO
 ~
@@ -5907,47 +5712,42 @@ See also: PURGE
 ~
 
 62 RENAME~
-Syntax: rename <player> <new_name>
+Syntax: rename <player> <new name>
 
-RENAME changes an online player's character name and renames their save
-file on disk accordingly.  The new name must be 2-12 alphabetic characters.
-The player is notified of the change.  Immortals of equal or higher trust
-cannot be renamed.
+Renames a player who is online and saves them under the new name; their
+old file goes once the new one is saved.  They are told.
 
-Use with caution - the old player file is deleted and replaced with a new
-one under the new name immediately.
+  - The new name must be 2 to 12 letters, not used by anyone online,
+    with no player file, and not a name another player gave up by a
+    rename.  Never on anyone who outranks you.
+  - The old name stays theirs: typed at the login prompt it leads to the
+    renamed character.  Notes and other players' IGNORE lists follow.
+  - If the new file or the rename record cannot be written, nothing
+    changes and you are told.
 
-The old name is never anybody else's afterwards. It is recorded with the
-rename, and typing it at the login prompt leads to the renamed character,
-whose password it asks -- so a player who missed the message, or was
-link-dead, still gets in. Notes addressed to the old name or sent under
-it, other players' IGNORE lists and waiting report replies all move to
-the new name. Nobody may make a new character, or be renamed, under an
-old name, except the same character renamed back to it. A rename that
-cannot be recorded is undone and says so.
-
-See also: RESETPWD, PRESTORE
+See also: WIZHELP
 ~
 
 63 MUTE~
 Syntax: mute <player>
 
-MUTE silences a player completely - they cannot use say, tell, shout,
-channels, or emote until the immortal toggles the mute off.  All
-communication flags are set simultaneously.  Toggling mute again on a
-muted player restores all speech privileges.  The flag is saved across
-logins.
+Toggles a full silence on a player.  MUTE sets NOCHANNELS, NOTELL,
+NOSHOUT and NOEMOTE together and stops SAY, so they cannot talk, tell,
+shout, yell, emote or use socials.  They are told, and it is saved.
 
-See also: NOCHANNELS, NOTELL, NOSHOUT, NOEMOTE
+MUTE again lifts all of those flags at once -- including any of them set
+on their own before.  Never on a mobile or anyone who outranks you.
+
+See also: NOCHANNELS
 ~
 
 64 DRAG~
 Syntax: drag <player>
 
-DRAG instantly pulls an online player from wherever they are to your
-current room, as if hauled by an unseen force.  Any active combat the
-victim is engaged in is stopped first.  The dragged player sees a
-notification and an automatic room description.
+Pulls a player from anywhere to your room.  A fight they are in is
+stopped; their old room sees them dragged away, your room sees them
+arrive, and they see the room.  Mobiles are refused, and a prisoner
+stays in the cell until JAIL RELEASE.  It has no rank check.
 
 See also: TRANSFER
 ~
@@ -5955,23 +5755,23 @@ See also: TRANSFER
 64 DUEL~
 Syntax: duel <player1> <player2>
 
-DUEL forces two online players into combat against each other.  Player2
-is transported to player1's room; both are set PK-enabled and their
-fighting is started automatically.  A global notification is sent to both
-participants and to you.
+Forces two players into a fight.  Player2 is taken to player1's room,
+any fight either was in is stopped, and player1 strikes first.  Only the
+two players and you are told.
 
-Use responsibly - this will force real combat between the two players.
+  - A player who was not PK is made PK, and stays so afterwards.
+  - It has no rank check: it works on any two players you can find.
 
-See also: SLAY, PEACE
+See also: PEACE
 ~
 
 63 IWEATHER~
 Syntax: iweather
         iweather sunny | cloudy | rain | storm
 
-Sets the weather at once.  Staff only (trust 63).  IWEATHER alone shows
-the current sky.  Each takes a start of its name, or of the word beside
-it:
+Sets the weather at once.  Staff only (trust 65).  IWEATHER alone shows
+the current sky as a number.  Each takes a start of its name, or of the
+word beside it:
 
   sunny  (clear)      clear sky, pressure 1010
   cloudy (overcast)   clouds, pressure 990
@@ -5988,10 +5788,9 @@ See also: WEATHER, LIGHTS
 63 LIGHTS~
 Syntax: lights
 
-LIGHTS toggles the ROOM_DARK flag on your current room by reaching over
-and flipping the proverbial light switch.  *CLICK*  When dark, mobs and
-players without infravision or a light source cannot see clearly.
-Flip it again to restore the room's lighting.  Let there be light!
+Toggles the DARK flag on the room you are in, and the room sees you flip
+a light switch.  In a dark room those without a light, infravision or
+HOLYLIGHT cannot see.  Type it again to light the room.
 
 See also: SEAL
 ~
@@ -5999,10 +5798,10 @@ See also: SEAL
 63 SEAL~
 Syntax: seal <direction>
 
-Toggles a wizard lock on that exit of your room.  Staff only (trust 63).
+Toggles a wizard lock on that exit of your room.  Staff only (trust 65).
 A character below level 68 cannot pass it, even with pass door; level
-68 and above step through.  Only this side of the
-exit is sealed: seal the way back from the other room too.
+68 and above step through.  Only this side of the exit is sealed: seal
+the way back from the other room too.
 
 Directions: north, east, south, west, up, down, northeast, northwest,
 southeast, southwest, a start of one (n, sou, northe), or the short
@@ -6014,12 +5813,12 @@ See also: LIGHTS, GOTO
 63 FINGER~
 Syntax: finger <player>
 
-FINGER retrieves information about a player.  If the player is online, their
-live stats (level, race, class, title, HP/mana/move, room, playing time) are
-shown.  If offline, the player file is scanned for level, race, class, last
-login, and total playing time.
+Shows a player's details.  Online: level, race, class, guild, remorts,
+title, hit points, mana and movement, room, and time played.  Offline,
+read from their player file: level, race, class, guild, remorts, when
+they last logged off, and time played.
 
-See also: ACTIVITY, PSTAT, WHOIS
+See also: ACTIVITY, WHOIS
 ~
 
 63 ACTIVITY~
@@ -6042,65 +5841,47 @@ See also: FINGER, TRAIL, PSTAT
 ~
 
 65 PRESTORE~
-Syntax: prestore <player>                    the newest 30 snapshots
-        prestore <player> all [page]         every snapshot, 50 a page
-        prestore <player> deaths [page]      one kind: deaths, remorts,
-                                             levels, quests, restores,
-                                             milestones
-        prestore <player> <stamp> show       what it holds, nothing changed
-        prestore <player> <stamp>            the whole character
-        prestore <player> <stamp> gear [force]   only their gear, back
-        prestore <player> <stamp> stash      only their stash, added back
-        prestore <player> corpses            their corpses, kept or ended
-        prestore <player> corpse <id> show   what one held
-        prestore <player> corpse <id> gear [force]   that, back to them
+Syntax: prestore <player> [list]                 newest 30 snapshots
+        prestore <player> all [page]             every one, 50 a page
+        prestore <player> <kind> [page]          deaths, remorts, levels,
+                                                 quests, restores,
+                                                 milestones
+        prestore <player> <stamp> show           what it holds
+        prestore <player> <stamp>                the whole character
+        prestore <player> <stamp> gear [force]   only their gear
+        prestore <player> <stamp> stash          only their stash
+        prestore <player> corpses                their corpses
+        prestore <player> corpse <id> [show]     what one held
+        prestore <player> corpse <id> gear [force]
 
-Every save of a player is a snapshot (at most one a minute): kept every
-one for a day, the newest of each hour for a week and of each day for a
-year.  A copy is also taken before every death, remort, deletion, staff
-change and restore, and after every level gain and quest; those are kept
-ninety days, and the newest hundred of each kind for good.  A death killed
-by a mobile has two: "dying, before the death's experience penalty" and
-"before death", which already carries the penalty.  Both are taken as the
-blow lands, so a character restored to one stands up at one hit point in
-the Temple rather than where they fell.
+Every save is a snapshot (at most one a minute), and one is taken before
+every death, remort, deletion, staff change and restore, and after every
+level and quest.  The list shows age, time, level, kind and stamp.  Use
+the stamp, not the list number: each save moves the numbers.  A unique
+start of the stamp will do; add the kind (20261023_023244.death) when
+two share a second.
 
-The list shows how long ago each was taken, then the time, the level, the
-kind, and the stamp.  Restore by the stamp, not the number: every save adds
-a snapshot at the top and moves the numbers down.  A unique prefix of the
-stamp is enough; add its kind (20261023_023244.death) when an ordinary save
-was taken the same second.  A second copy of one kind in the same second
-has _02 after its stamp.
+The whole form puts the character back (an online player is saved and
+disconnected first) but keeps their current password, trust, rank, jail
+sentence, login fixes and one-time claims.  GEAR puts what they wore and
+carried into their inventory; STASH restores the stash; both work online
+or offline.  GEAR waits while their own corpse still holds things.
+CORPSE <id> GEAR gives a corpse's contents back once; again, or while the
+corpse is still in the world, needs FORCE.
 
-SHOW lists what the snapshot wore, carried and stashed.  The whole form puts
-the character back as they were (an online player is saved and
-disconnected first), keeping their password, rank and any jail sentence
-as they stand now.  GEAR puts back only what they wore and carried, into
-their inventory; STASH only the stash.  Both work online or offline and
-change nothing else.  GEAR waits while the player's own corpse still holds
-things -- they can fetch it -- unless you add FORCE.
-
-A player's corpse lasts a week, is written down as it is after every
-change, and comes back exactly after a restart.  When it ends -- rotted,
-picked up, purged -- what it held is kept.  CORPSE <id> GEAR gives that
-back once; a second time, or while it is still in the world, needs FORCE.
-
-Every restore takes a copy of the character first, so it can be undone,
-and changes nothing if that copy cannot be taken; it is written in a
-ledger no restore rolls back, so a restore asked for through git never
-runs twice.  A full restore keeps their current password, trust, rank,
-login fixes and one-time claims.  See wiki/player-backups.md.
+Every restore takes a snapshot first, so it can be undone.  More in
+wiki/player-backups.md.
 ~
 
 63 TRAIL~
 Syntax: trail <player>
 
-TRAIL shows the last few rooms visited by the specified player, taken from
-their session ring-buffer.  The buffer holds the TRAIL_LEN most recent
-rooms and is updated every time the player moves.  Entries are shown
-oldest-first with room vnum and name.  The buffer is cleared on login.
+Shows the last ten rooms an online player walked into, oldest first,
+with vnum and name.  Only moves through exits count -- walking,
+running, fleeing; recall, portals, GOTO and other jumps do not.
+The list starts empty each time they log in.
 
-See also: FINGER, PSTAT
+See also: FINGER, ACTIVITY
 ~
 
 63 RESETPWD~
@@ -6108,21 +5889,19 @@ Syntax: resetpwd <player> <new password>
         resetpwd <player> '<new password with spaces>'
 
 Sets a new password for a player who is not logged in, for one who has
-forgotten theirs.  Staff only (trust 63).
+forgotten theirs.  Staff only (trust 65).
 
   - The player must be offline and not at the login prompts; one who is
     playing changes it with PASSWORD.
   - At least five characters, and no tilde.  Case counts.
   - Never on anyone who outranks you; below trust 70, not on your own
     trust either.  Implementors may reset each other.
-  - Only the password line of the save file is rewritten.  It is stored
-    as a SHA-512 crypt hash, counting every character.  An old password
-    moved from DES keeps DES's eight-character limit until it is changed.
+  - Only the password line of the save file is rewritten, as a SHA-512
+    hash of every character.
   - The password is never logged and a snooper sees an empty line; the
     reset itself is logged and announced on WIZINFO.
 
-The game connection is plain Telnet: a password crosses it unencrypted,
-and the save file holds a hash, not an encrypted copy.
+The game connection is plain Telnet: a password crosses it unencrypted.
 
 See also: PASSWORD, FINGER
 ~
@@ -6131,22 +5910,18 @@ See also: PASSWORD, FINGER
 Syntax: newbie
         newbie <player>
 
-NEWBIE builds a starter kit and hands it over.  With no argument the pack
-appears in your own hands; with a player name it is given to them, with a
-message to the recipient and to everyone in the room.
+Makes a starter pack.  Alone, it appears in your hands; with a player's
+name it is given to them, they and their room are told, and the gift is
+logged and announced on WIZINFO.  Mobiles are refused.
 
-The pack is a renamed container holding a mud school diploma, red potions,
-food and berries, potions of sanctuary and extra healing, a water jug, and
-an assortment of starter jewellery.  Its contents are defined in the server
-rather than in an area file, so they are the same every time regardless of
-what is loaded in the world.
+The pack holds a mud school diploma, five red potions, red berries and
+blueberries, an endless snack pack and water jug, two potions each of
+sanctuary and extra healing, starter jewellery, a belt, a few other
+small items and 100 platinum.  Every item is level 1 and weighs 1.  If
+an item no longer exists the pack is made without it and you are told
+how many are missing.
 
-If an item has been renumbered out of the world the command still hands over
-the pack and warns you how many pieces were missing, rather than failing.
-
-The gift is logged and announced on WIZINFO.
-
-See also: LOAD, TRANSFER
+See also: WIZHELP
 ~
 
 63 PETRIFY~
@@ -6161,55 +5936,39 @@ See also: FREEZE, STASIS
 ~
 
 66 EMPOWER~
-Syntax: empower <player>
-        empower <player> <ticks>
-        empower <player> perm
-        empower <player> toggle
+Syntax: empower <character> [ticks | perm | toggle]
 
-EMPOWER grants a player a full suite of divine buffs: sanctuary, haste,
-fly, pass door, protection, regeneration, divine shielding, and large
-boosts to all five stats plus hitroll, damroll, and armor class, and
-50% more experience for as long as it lasts.
+Lays on sanctuary, haste, fly, pass door, protection evil, fire shield,
+divine protection and giant strength, with +15 STR, INT, WIS, CON and
+DEX, +20 hitroll and damroll, -100 armour class, and half again the
+experience they earn.
 
-  empower bob           -- permanent (duration -1); default when no arg given
-  empower bob 200       -- applies for 200 ticks; expires naturally
-  empower bob perm      -- explicit permanent
-  empower bob toggle    -- permanent; if target is already empowered,
-                           removes all empower effects immediately instead
+  - No duration, PERM or TOGGLE: it lasts until removed.  A number of 1
+    or more lasts that many ticks; 0 or less lasts 100.
+  - Typed on someone already empowered, any form takes it all off,
+    along with any of those spells they had from elsewhere.
+  - It has no rank check and works on mobiles too.  It is announced on
+    WIZINFO.
 
-If the target is already empowered, a second empower call (any argument)
-strips the effects and acts as a toggle-off regardless of duration given.
-
-All effects use the 'empower' skill type and are removed atomically.
-
-For what a crafted EMPOWER does, HELP EMPOWER SPELL.
+For a crafted EMPOWER, HELP EMPOWER SPELL.
 
 See also: TITANIC, RESTORE
 ~
 
 66 TITANIC~
-Syntax: titanic <player>
-        titanic <player> <ticks>
-        titanic <player> perm
-        titanic <player> toggle
+Syntax: titanic <character> [ticks | perm | toggle]
 
-TITANIC makes a player's maximum HP, mana, and move five times what they
-were (capped at 1,000,000,000 each), then heals them to full immediately.
-Also grants +50% bonus experience for the duration.
+Makes maximum hit points, mana and movement five times what they were
+(at most 1,000,000,000 each), fills all three, and adds half again to the
+experience they earn.
 
-  titanic bob          -- permanent (duration -1); default when no arg given
-  titanic bob 300      -- 300-tick duration
-  titanic bob perm     -- explicit permanent
-  titanic bob toggle   -- permanent; if already titanic, strips and
-                          removes the boost instead
+  - No duration, PERM or TOGGLE: it lasts until removed.  A number of 1
+    or more lasts that many ticks; 0 or less lasts 100.
+  - Typed on someone already titanic, any form takes it off, and their
+    pools drop back to the old maximums.
+  - It has no rank check.  It is announced on WIZINFO.
 
-If the target is already under titanic, calling again strips it
-regardless of arguments.  Health, mana, and move are clamped back to
-new (reduced) max on removal.
-
-Boosts are applied as affects under the 'titanic' skill type.
-
-For what a crafted TITANIC does, HELP TITANIC SPELL.
+For a crafted TITANIC, HELP TITANIC SPELL.
 
 See also: EMPOWER, RESTORE
 ~
@@ -6217,33 +5976,23 @@ See also: EMPOWER, RESTORE
 65 SUMMONEVENT~
 Syntax: summonevent
         summonevent status
+        summonevent horseman | father | winter
 
-SUMMONEVENT manually spawns (or despawns) the current seasonal event boss
-in Dresden's Oak Tree / Christmas Tree Square (room 2401).
+Spawns or removes the seasonal event boss in Dresden's square (room
+2401).  It works in or out of season, for testing.
 
-  summonevent          -- if no boss is alive, spawn it; if alive, despawn it
-  summonevent status   -- show active season and boss state without acting
+  summonevent           no boss up: spawn the season's boss (the
+                        Horseman off-season); a boss up: remove it
+  summonevent status    the season, the areas booted, and the boss
+  summonevent horseman  spawn the Headless Horseman (29910), replacing
+                        any other boss
+  summonevent father    spawn Father Winter (29911); WINTER is the same
 
-The boss spawns automatically once every 48 hours during active seasonal
-events (Hallows End: Oct 18-Nov 1; Winter Veil: Dec 16-Jan 6).  It
-broadcasts a global shout on arrival, periodically yells taunts, and
-auto-despawns after two real hours if not killed.
-
-Event mobs:
-  the Headless Horseman (vnum 29910) -- Hallows End boss, undead, level 52
-  Father Winter          (vnum 29911) -- Winter Veil boss, human, level 50
-
-Rare drops on kill:
-  the Headless Horseman's Reaper (29920) -- two-handed vorpal sword
-  the Horseman's cursed helm (29921)     -- powerful head armor
-  Frostbite (29922)                      -- frost warhammer
-  the Winter Veil mantle (29923)         -- powerful cloak armor
-  a pumpkin-lantern charm (29924)        -- neck trinket (mana/move)
-  a snowflake pendant (29925)            -- neck trinket (mana/hp)
-  a piece of shadowed horseman's cake (29926) -- VERY RARE: +1 train on eat
-  a slice of Winter Veil yule log (29927)     -- VERY RARE: +1 train on eat
-
-This command requires Level 5 immortal or higher.
+In season (Hallows End, Oct 18 - Nov 1; Winter Veil, Dec 16 - Jan 6) a
+boss appears on its own about once in 48 hours on average.  Its arrival
+and death are shouted to everyone, it yells now and then in its area,
+and it leaves after two hours if nobody kills it.  LOOK at the boss lists
+what it drops.
 
 See also: TITANIC, EMPOWER, PETRIFY
 ~
@@ -6252,9 +6001,10 @@ See also: TITANIC, EMPOWER, PETRIFY
 Syntax: fling <player>
         fling all
 
-FLING hurls the target player (or all players) into the sky and drops
-them in a completely random room somewhere in the world.  The target sees
-an appropriately dramatic message and lands with a room description.
+Throws a player, or every other player playing, into a random room in
+the world, where they see the room.  Their room sees it happen, and the
+whole game sees a global echo of their scream and a bowling joke.
+Mobiles are refused.  It has no rank check.
 
 See also: TRANSFER, DRAG
 ~
@@ -6286,13 +6036,17 @@ See also: WIZINVIS, HOLYLIGHT
 ~
 
 68 ITRANS~
-Syntax: itrans <player> [room]
+Syntax: itrans <character> [room]
         itrans all [room]
 
-ITRANS performs a silent transfer - the target is moved without seeing
-the usual transfer arrival or departure messages.  Room may be a vnum or
-a player name for their current location.  Omit room to transfer to your
-own position.
+ITRANS <character> moves them without a word: nobody is told, and they
+do not see the new room until they look.  The room may be a vnum, a
+character's name or an object's name; without it, your own room.  A
+mount they ride goes with them.  It has no rank check; a prisoner is
+refused (JAIL RELEASE lets them out).
+
+ITRANS ALL is not silent: it TRANSFERs every player you can see, with
+TRANSFER's usual messages.
 
 See also: TRANSFER, DRAG
 ~
@@ -6326,10 +6080,11 @@ See also: TRANSFER, STASIS
 64 KSOCK~
 Syntax: ksock <descriptor>
 
-KSOCK forcibly closes a network connection by descriptor number.
-Use SOCKETS to view current descriptor numbers.
+Closes a connection by its descriptor number, as SOCKETS shows it.  It
+refuses your own connection and one whose character has a higher trust
+than yours.
 
-See also: SOCKETS, DUMP
+See also: SOCKETS
 ~
 
 63 NOCHANNELS NOCHANNEL~
@@ -6346,8 +6101,8 @@ See also: MUTE, NOSHOUT, NOEMOTE, NOTELL
 64 NOEMOTE~
 Syntax: noemote <player>
 
-NOEMOTE prevents a player from using the emote command.
-Toggle again to restore.
+Toggles a player's emote ban: they cannot EMOTE or use socials.  They are
+told either way.  Never on anyone who outranks you.
 
 See also: MUTE, NOCHANNELS
 ~
@@ -6355,8 +6110,12 @@ See also: MUTE, NOCHANNELS
 64 NOSHOUT~
 Syntax: noshout <player>
 
-NOSHOUT prevents a player from using the shout command.
-Toggle again to restore.
+Toggles a player's shout ban: they cannot SHOUT or YELL, and they do not
+hear shouts.  They are told either way.  Never on a mobile or anyone who
+outranks you.
+
+The flag is the one SHOUT typed alone turns off and on, so the player
+can lift the ban themselves that way.  MUTE is the firmer answer.
 
 See also: MUTE, NOCHANNELS
 ~
@@ -6435,21 +6194,21 @@ See also: NOCHANNELS, NONOTE
 
 62 WIZCHECK~
 Syntax: wizcheck
-        wizcheck <player>
+        wizcheck <name>
 
-WIZCHECK with no argument lists all immortals currently online with their
-invisibility level and room vnum.  With a player name, shows extended
-status info for that character.
+WIZCHECK alone lists every immortal playing whom you can see, you
+included: name, WIZINVIS level and room vnum.  WIZCHECK <name> shows the
+same for one other immortal.
 
-See also: WIZLIST
+See also: WIZLIST, WIZINVIS
 ~
 
 0 TRAITOR~
 A character marked (TRAITOR) has been flagged by the staff for betraying
-the game or its players.  Guildmasters and trainers refuse to teach a
-traitor, and city guards treat one as they treat the WANTED.  The flag is
-set and lifted by the staff alone; if you believe yours is a mistake,
-send a NOTE to immortal.
+the game or its players.  Guildmasters will not let a traitor PRACTICE,
+city guards and executioners attack one as they do the WANTED, and guild
+guards knock one into a wall.  The flag is set and lifted by the staff
+alone; if you believe yours is a mistake, send a NOTE to immortal.
 
 See also: WANTED, NOTE
 ~
@@ -6624,35 +6383,26 @@ See also: RACES, AFFECTS, 'IRON SKIN', DAMAGE
 Syntax: adventure
         adventure return       (or ADVENTURE BACK)
 
-ADVENTURE RETURN is for coming back: how long you were away, what you
-left under way (a quest and its minutes left, errands, the next Triforce
-piece, rested experience), the one command to type next, and the
-tutorial hints you have had.  It names no quest target and no hint you
-have not had yet.
-
 ADVENTURE lists a few things you might do next, each with the command to
 type or a WALKTO that gets you there.  It shows only what applies to you
-now, and nothing else:
+now:
 
-  - Mud School, if you have no diploma yet (to level 10), or the way to
-    put on the one you carry or keep in your stash.
-  - Your first fight, until you have won one; practices and trains
-    waiting to be spent, and where to spend them.
-  - The guild choice, from level 3 to 5 for a mage, cleric, thief or
-    warrior in no guild: at level 6 you join your class's guild free.
-  - Errands and an expedition you have under way (ERRAND shows what is
-    left), then whether more errands are on offer.
-  - A quest: whether the questmaster has one for you now, or how to check
-    on the one you are on.  It never names a quest's target.
-  - Up to three areas made for your level that you have not entered yet,
-    or not yet walked end to end, each a WALKTO away.
-  - Your group, or how many other players near your level are on.  It
-    counts them and never names them: WHO does that.
+  - Mud School and its diploma, up to level 10.
+  - Your first fight, and practices and trains still to spend.
+  - The guild choice, at levels 3 to 5 for a mage, cleric, thief or
+    warrior in no guild.
+  - Errands and an expedition, under way or on offer.
+  - A quest: whether one is ready for you, or how to check yours.
+  - Up to three areas made for your level that you have not entered, or
+    not yet walked end to end.
+  - Your group, or how many players near your level are on.
 
-It is only a list.  Reading it changes nothing -- no quest, reward, hint
-or setting -- and it never appears unless you ask for it.  The TUTORIAL
-is separate and stays on or off as you set it.  Every line is plain text
-and fits an 80-column screen, so it reads the same in any client.
+ADVENTURE RETURN is for coming back: how long you were away, what you
+left under way (a quest, errands, the next Triforce piece, rested
+experience), the command to type next, and the tutorial hints you have
+had.
+
+Neither names a quest's target, and reading them changes nothing.
 
 See also: TUTORIAL, ERRAND, HUNTING, WALKTO, AQUEST, GUILDS, MUDSCHOOL, MAPS,
 GROUP
@@ -6773,15 +6523,14 @@ See also: COLOR, BRIEF, SCROLL, PROMPT, SOUND, MUDLET
 0 SOUVENIRS SOUVENIR~
 Syntax: souvenirs
 
-Walk every room of an area -- every room you can walk into, not counting
-death traps or guild halls -- and you keep something of it: a sketch, a
-pressed flower, a pebble, a page of notes, from one of its own rooms.
-SOUVENIRS lists them.  They are yours alone (two players exploring the same
-area keep different things), they are the same every time you look, and
-they weigh nothing: nothing to carry, sell or lose.
+Explore an area -- walk into every room of it that MAPS counts, in an
+area of ten or more -- and you keep something of it: a sketch, a pressed
+flower, a pebble, a page of notes, from one of its own rooms.  SOUVENIRS
+lists them.  They are yours alone (two players exploring the same area
+keep different things), the same every time you look, and nothing to
+carry, sell or lose.  Areas everybody knows, such as Dresden, give none.
 
-MAPS shows how far through each area you are.  Walking an area end to end
-also counts toward the exploration achievements (ACHIEVEMENTS).
+Exploring an area also counts toward the exploration achievements.
 
 See also: MAPS, ACHIEVEMENTS, ADVENTURE
 ~

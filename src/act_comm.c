@@ -1403,7 +1403,7 @@ static bool channel_may_speak( CHAR_DATA *ch )
 
     if ( IS_SET( ch->comm, COMM_NOCHANNELS ) )
     {
-        send_to_char( "The gods have revoked your channel priviliges.\n\r", ch );
+        send_to_char( "The gods have revoked your channel privileges.\n\r", ch );
         return false;
     }
 
@@ -2160,7 +2160,7 @@ void do_gossip( CHAR_DATA *ch, char *argument )
  
         if (IS_SET(ch->comm,COMM_NOCHANNELS))
         {
-          send_to_char("The gods have revoked your channel priviliges.\n\r",ch);
+          send_to_char("The gods have revoked your channel privileges.\n\r",ch);
           return;
  
         }
@@ -2224,7 +2224,7 @@ void do_question( CHAR_DATA *ch, char *argument )
  
         if (IS_SET(ch->comm,COMM_NOCHANNELS))
         {
-          send_to_char("The gods have revoked your channel priviliges.\n\r",ch);
+          send_to_char("The gods have revoked your channel privileges.\n\r",ch);
           return;
  
         }
@@ -2288,7 +2288,7 @@ void do_music( CHAR_DATA *ch, char *argument )
  
         if (IS_SET(ch->comm,COMM_NOCHANNELS))
         {
-          send_to_char("The gods have revoked your channel priviliges.\n\r",ch);
+          send_to_char("The gods have revoked your channel privileges.\n\r",ch);
           return;
  
         }
@@ -3011,6 +3011,14 @@ void do_note( CHAR_DATA *ch, char *argument )
         if ( ch->pnote == NULL )
         {
             send_to_char( "You are not writing a note.\n\r", ch );
+            return;
+        }
+
+        /* NONOTE (staff) took the right away; the draft is kept. */
+        if ( IS_SET( ch->comm, COMM_NONOTE ) )
+        {
+            send_to_char( "Your note privileges have been revoked; the note "
+                          "is kept as your draft.\n\r", ch );
             return;
         }
 

@@ -22,11 +22,12 @@ Syntax: cast 'acid blast'    <victim>
 Single-target attack spells; the higher-level ones hurt more.  A saving
 throw halves all but shock sphere.
 
-  ACID BLAST     acid, many dice per caster level.  Full mages, from 28.
+  ACID BLAST     acid, a twelve-sided die per caster level.  Full mages,
+                 from 28.
   COLOUR SPRAY   light; a victim who fails the save may be blinded (a
                  player only by a caster more than five levels above).
-  MAGIC MISSILE  one missile, plus one every ten levels, each saved
-                 against apart.
+  MAGIC MISSILE  one missile, plus one every ten levels and now and then
+                 one more, each saved against apart.
   SHOCK SPHERE   lightning no save reduces.  Necromancers, from 15.
 
 Spell it COLOUR: CAST 'COLOUR SPRAY' BOB or CAST COLOUR BOB.  The spelling
@@ -44,19 +45,21 @@ See also: FIRE SPELLS, COLD SPELLS, ELECTRIC SPELLS, HARMFUL
 0 'GHOSTLY PRESENCE'~
 Syntax: cast 'ghostly presence'
 
-Turns you into a ghost for a while: you cannot be attacked, and you
-cannot attack.  Necromancers only, from level 25.
+Turns you into a ghost for a few ticks.  Blows and spells aimed at you
+pass through, mobiles cannot see you, and closed doors do not stop you
+(a locked one in Hyrule still does).  You cannot attack or cast spells;
+VISIBLE ends it at once.  Necromancers only, from level 25.
 
-See also: ANIMATE PARTS, LIFE-UNDEATH, PASS DOOR
+See also: ANIMATE PARTS, LIFE-UNDEATH, PASS DOOR, VISIBLE
 ~
 
 0 'ANIMATE PARTS'~
 Syntax: cast 'animate parts'
 
 Hurls something dead at whoever you are fighting; you must be fighting.
-A body part lying in the room (BUTCHER makes them) is thrown first and
-hurts most: a heart, then an arm or leg, then guts, then a head.  With
-none to hand you throw carrion from the air, which always works and
+A body part lying in the room (BUTCHER makes them) is used up and hurts
+most -- a heart hardest, then an arm or leg, then guts, then a head.
+With none to hand you throw carrion from the air, which always works and
 hurts least.  Necromancers only, from level 5.
 
 See also: BUTCHER, EMBALM, LIFE-UNDEATH
@@ -67,7 +70,7 @@ Syntax: cast armor <character>
         cast shield <character>
         cast 'stone skin'
         cast shroud
-        cast 'major globe'
+        cast 'major globe' <character>
 
 Protective spells that improve armour class:
 
@@ -76,7 +79,8 @@ Protective spells that improve armour class:
   STONE SKIN   40 points; never takes on a monk or necromancer, potions
                included
   SHROUD       35 points; necromancers only, from level 26
-  MAJOR GLOBE  80 points; cannot be combined with any of the others
+  MAJOR GLOBE  80 points plus the caster's level; may be cast on others,
+               and cannot be combined with any of the others
 
 For armor, minimum level depends on your primary class and is:
 Mage:3  Cleric:3  Thief:8  Warrior:7  Monk:N/A  Necromancer:3
@@ -107,8 +111,9 @@ See also: CURSE, DISARM, REMOVE CURSE
 0 BLESS~
 Syntax: cast bless <character>
 
-Improves hitroll and saving throw against spells, by an amount that
-grows with the caster's level.
+Improves hitroll and saving throw against spells by an eighth of the
+caster's level, for 6 plus the caster's level in ticks.  It cannot be
+laid on somebody who is fighting.
 
 Minimum level depends on your primary class and is:
 Mage:9  Cleric:6  Thief:12  Warrior:11  Monk:N/A  Necromancer:N/A
@@ -120,19 +125,22 @@ See also: CURSE, KNOW ALIGNMENT, BENEDICTIONS
 Syntax: cast blindness <victim>
 
 Blinds the victim for a time: they cannot see the room, its people or
-things, and fight worse.  CURE BLINDNESS ends it.
+things, and fight worse.  The victim may save.  Against a player, unless
+one of you belongs to a castle, you must be more than five levels above
+them.  CURE BLINDNESS ends it.
 
 Minimum level depends on your primary class and is:
 Mage:10  Cleric:8  Thief:15  Warrior:13  Monk:N/A  Necromancer:15
 
-See also: CURE BLINDNESS, DIRT KICKING
+See also: CURE BLINDNESS, DIRT KICKING, CASTLE
 ~
 
 0 BUTCHER~
 Syntax: cast butcher <corpse>
 
-Cuts a corpse into five body parts for ANIMATE PARTS.  Necromancers only,
-from level 10.
+Cuts a mobile's corpse (not a player's) into two arms, two legs and a
+head for ANIMATE PARTS; whatever it held spills to the ground.
+Necromancers only, from level 10.
 
 See also: ANIMATE PARTS, EMBALM, LIFE-UNDEATH
 ~
@@ -213,10 +221,10 @@ Syntax: cast 'chill touch'  <victim>
 
 Cold damage spells.
 
-  CHILL TOUCH   one victim; also lowers their strength
-  CONE OF COLD  a cone that may strike several victims, each with a save
-  BLIZZARD      everybody in the room you could attack; full mages, from
-                level 37
+  CHILL TOUCH   one victim; also lowers their strength unless they save
+  CONE OF COLD  everybody in the room you could attack; no save
+  BLIZZARD      everybody in the room you could attack, each with a
+                save; full mages, from level 37
   ICICLE        one victim
 
 For chill touch, minimum level depends on your primary class and is:
@@ -288,7 +296,7 @@ skeleton from level 15, wraith from 30, vampire from 45.
     raised from a body is half again as strong, lasts twice as long and
     keeps some of what the dead thing was worth.  With no corpse it
     comes thin.
-  - Its strength follows your level, not the corpse's.
+  - Its strength follows your level, and it is never above it.
   - Your will bears 10: a skeleton takes 2, a wraith 5, a vampire 10.
   - Each servant lasts a set time, then departs.
 
@@ -329,8 +337,8 @@ Restore hit points; the higher-level spells heal more.
   HEAL          100 hit points to level 25, two more a level above: 130
                 at 40, 150 at 50, 168 at 59.  A non-cleric heals two
                 thirds as much.
-  MASS HEALING  heals and refreshes everybody in the room.  Full clerics,
-                from level 38.
+  MASS HEALING  heals and refreshes every player in the room.  Full
+                clerics, from level 38.
 
 For cure light, minimum level depends on your primary class and is:
 Mage:2  Cleric:1  Thief:5  Warrior:3  Monk:N/A  Necromancer:N/A
@@ -478,8 +486,8 @@ See also: CURE POISON, DETECT MAGIC
 0 'DETECT TRAPS'~
 Syntax: cast 'detect traps'
 
-Reveals any trap in the room, on an object or on a door.  Mages and
-clerics, from level 11.
+Reveals trapped doors leading out of the room, and trapped containers
+lying here or carried by you.  Mages and clerics, from level 11.
 
 See also: SEARCH, DETECT HIDDEN, DETECTION
 ~
@@ -520,10 +528,12 @@ level, the harder; permanent effects (a mobile's own sanctuary) are
 hardest.  Poison and plague cannot be dispelled.
 
   DISPEL MAGIC      one target; less reliable, and an attack
-  CANCELLATION      allies only; more reliable, not an attack.  A player
-                    must have NOSUMMON off to be cancelled.
-  NEUTRALITY FIELD  dispel magic on everybody in the room; necromancers
-                    only, from level 40
+  CANCELLATION      players only, yourself included, never a mobile;
+                    more reliable, not an attack.  A player must have
+                    NOSUMMON off to be cancelled.
+  NEUTRALITY FIELD  dispel magic on everybody in the room you could
+                    attack, only while fighting; necromancers only, from
+                    level 40
 
 For dispel magic, minimum level depends on your primary class and is:
 Mage:16  Cleric:18  Thief:20  Warrior:22  Monk:N/A  Necromancer:N/A
@@ -537,8 +547,8 @@ See also: REMOVE CURSE, NOSUMMON, PROTECTIVE
 0 EARTHQUAKE~
 Syntax: cast earthquake
 
-Damages everybody in the room you could attack.  Others not yet fighting
-may turn on you.
+Damages everybody in the room you could attack; anybody flying takes no
+harm.  Others not yet fighting may turn on you.
 
 Minimum level depends on your primary class and is:
 Mage:14  Cleric:14  Thief:17  Warrior:17  Monk:N/A  Necromancer:N/A
@@ -560,7 +570,8 @@ Lightning damage spells; the higher-level ones hurt more.
   CHAIN LIGHTNING  jumps from victim to victim in the room, starting
                    with the one named, and may strike the caster.  Full
                    mages, from level 38.
-  CALL LIGHTNING   outdoors in bad weather only
+  CALL LIGHTNING   strikes every mobile in the room; outdoors in bad
+                   weather only
 
 For shocking grasp, minimum level depends on your primary class and is:
 Mage:10  Cleric:12  Thief:13  Warrior:14  Monk:N/A  Necromancer:N/A
@@ -629,7 +640,11 @@ See also: ENCHANT ARMOR, ENCHANT WEAPON, LORE
 Syntax: cast 'energy drain'   <victim>
         cast 'vampiric touch' <victim>
 
-ENERGY DRAIN saps the victim's experience, mana and movement.
+ENERGY DRAIN, unless the victim saves, takes some of their experience
+and 15 percent of their mana and movement, and hurts them; you heal by
+half the harm rolled (less from a victim that resists negative energy,
+none from one immune).  Each drain moves your alignment 50 toward the
+dark.
 
 VAMPIRIC TOUCH drains life: you gain half of the hit points the touch
 really takes.  A victim it cannot hurt gives nothing.  Necromancers only,
@@ -638,7 +653,7 @@ from level 15.
 For energy drain, minimum level depends on your primary class and is:
 Mage:35  Cleric:36  Thief:40  Warrior:40  Monk:N/A  Necromancer:28
 
-See also: MALADICTIONS, LIFE-UNDEATH
+See also: MALADICTIONS, LIFE-UNDEATH, ALIGNMENT
 ~
 
 0 'EVIL EYE'~
@@ -666,7 +681,8 @@ See also: FAERIE FOG, WEATHERSPELLS
 0 'FAERIE FOG'~
 Syntax: cast 'faerie fog'
 
-Reveals invisible, hidden, sneaking and stealthed characters in the room.
+Reveals invisible, hidden, sneaking, stealthed and shadowmelded
+characters in the room.  Each may resist with a saving throw.
 
 Minimum level depends on your primary class and is:
 Mage:14  Cleric:16  Thief:20  Warrior:18  Monk:N/A  Necromancer:N/A
@@ -684,8 +700,9 @@ Fire damage spells; the higher-level ones hurt more.
 
   FLAMESTRIKE   a nine-sided die per caster level for a cleric; other
                 classes roll half the dice
-  METEOR SWARM  four balls of fire among your foes; several may strike
-                one.  Full mages, from level 46.
+  METEOR SWARM  three meteors for each person in the room, twelve at
+                most, rained on your foes, no more than four on any one;
+                a save lessens each.  Full mages, from level 46.
 
 For burning hands, minimum level depends on your primary class and is:
 Mage:7  Cleric:8  Thief:9  Warrior:10  Monk:N/A  Necromancer:N/A
@@ -700,15 +717,17 @@ See also: COLD SPELLS, ELECTRIC SPELLS, ELEMENTAL
 ~
 
 0 FIRESHIELD FROSTSHIELD 'DEATHSHROUD' 'DEATH SHROUD' 'FIRE SHIELD' 'FROST SHIELD'~
-Syntax: cast 'fire shield'
-        cast 'frost shield'
+Syntax: cast 'fire shield'  <character>
+        cast 'frost shield' <character>
         cast 'death shroud'
 
-Wrap you in a shield that hurts anybody who strikes you.
+Wraps the target in an aura that burns anybody who strikes them, for up
+to 60 percent of each blow; it never kills the striker.  Only one aura
+at a time.
 
-  - Fire shield: fire attacks against you do more damage.  Frost shield:
-    cold attacks do.
-  - Death shroud is hot or cold at random.
+  - Fire shield: fire attacks against the wearer do half again as much.
+    Frost shield: cold attacks do.
+  - Death shroud is your own, hot or cold at random.
   - Fire and frost shield: full mages, from level 19.  Death shroud:
     necromancers, from level 22.
 
@@ -729,8 +748,9 @@ See also: LEVITATE, PASS DOOR, TRANSPORT
 0 'FORCE SWORD'~
 Syntax: cast 'force sword'
 
-Conjures a magical sword at your side that attacks each round you do.
-You show as (Guarded).  Full mages from level 32, necromancers from 34.
+Conjures a magical sword at your side for a few ticks.  Each round you
+fight it may strike your foe.  You show as (Guarded).  Full mages from
+level 32, necromancers from 34.
 
 See also: POWER GLOVES, ENHANCEMENT
 ~
@@ -738,8 +758,10 @@ See also: POWER GLOVES, ENHANCEMENT
 0 FRENZY~
 Syntax: cast frenzy <character>
 
-Fills the target with holy wrath: better hitroll and damroll, worse
-armour class.
+Fills the target with holy wrath for a third of the caster's level in
+ticks: better hitroll and damroll, worse armour class.  The target must
+share your alignment (good, neutral or evil), and somebody calmed
+refuses it.
 
 Minimum level depends on your primary class and is:
 Mage:N/A  Cleric:27  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
@@ -751,16 +773,18 @@ See also: HASTE, BERSERK, BENEDICTIONS
 Syntax: cast gate <character>
         cast 'earth travel' <character>
 
-Carries you to another character.
+Carries you to another character.  A gate brings your pet if it is with
+you.
 
-  - A player target must have NOSUMMON off.
+  - Not from a no-recall room or a jail.
   - The target may be no more than four levels above you, not an
     immortal, and not in a no-recall room or jail, nor anywhere you
     could not walk into: a full private room, a guild hall or guarded
     room closed to you, a Hyrule dungeon you have not earned.
+  - A player target must have NOSUMMON off and be below level 54.
   - With several of one name it goes to the first you could reach;
     2.kitten means the second.
-  - Earth travel: necromancers only, from level 25.
+  - Earth travel: necromancers only, from level 25; not while riding.
 
 For gate, minimum level depends on your primary class and is:
 Mage:20  Cleric:19  Thief:22  Warrior:24  Monk:N/A  Necromancer:N/A
@@ -845,8 +869,9 @@ Syntax: cast 'rope trick'
         cast haven
 
 Opens a pocket dimension, joined to nothing, to rest in until the spell
-ends.  Rope trick takes only you; haven takes your whole group and lasts
-longer.  The duration varies each cast.
+ends.  Rope trick takes only you; haven takes your group in the room,
+except anybody fighting, lasts longer and speeds healing.  The duration
+varies each cast.
 
   - Rope trick: full mages and full clerics from level 31, necromancers
     from 33.
@@ -859,11 +884,16 @@ See also: MAZE, PROTECTIVE, TRANSPORT
 0 'HEAT METAL'~
 Syntax: cast 'heat metal' <victim>
 
-Heats the victim's metal armour and weapons, burning them; a piece they
-cannot take off burns more.  Full mages from level 17, full clerics from
-19.
+Heats the victim's armour and weapons unless they save.  Each piece may
+be struck, a higher-level piece less often:
 
-See also: FIRE SPELLS, PYROTECHNICS, ATTACK
+  - one they can remove warps and drops into their pack, useless until
+    REPAIRed, and burns them;
+  - one they cannot remove stays on and burns them harder.
+
+Full mages from level 17, full clerics from 19.
+
+See also: FIRE SPELLS, PYROTECHNICS, ATTACK, REPAIR
 ~
 
 0 'HOLY WORD'~
@@ -945,19 +975,25 @@ See also: CONTINUAL LIGHT, ELEMENTAL, HARMFUL
 0 'LOCATE OBJECT'~
 Syntax: cast 'locate object' <name>
 
-Shows where objects of that name are.  Some objects cannot be located.
+Shows where objects of that name are.  It finds a random share of them,
+more as you rise in level, and only those no higher in level than you.
+Some objects cannot be located, and it does not work on a hero quest.
 
 Minimum level depends on your primary class and is:
 Mage:9  Cleric:13  Thief:15  Warrior:18  Monk:N/A  Necromancer:N/A
 
-See also: IDENTIFY, TELEKINESIS, DETECTION
+See also: IDENTIFY, TELEKINESIS, DETECTION, HEROQUEST
 ~
 
 0 'MANA CONVERT'~
 Syntax: cast 'mana convert'
 
-Turns your own vigour into mana: clerics pay in movement, others in hit
-points.  Refused when your mana is within 15 of full.
+Turns your own vigour into mana.  Refused when your mana is within 15 of
+full.
+
+  - Members of the cleric guild, and clerics in any guild but the mage
+    guild, spend all their movement (they need more than 25).
+  - Everybody else pays hit points and needs more than 60.
 
 Minimum level depends on your primary class and is:
 Mage:13  Cleric:12  Thief:16  Warrior:16  Monk:N/A  Necromancer:14
@@ -968,8 +1004,9 @@ See also: REFRESH, MEDITATION, BENEDICTIONS
 0 MAZE~
 Syntax: cast maze <victim>
 
-Leaves the victim lost: they may try to go north and wander off another
-way.  Full mages, full clerics and necromancers, from level 38.
+Leaves the victim lost for 12 ticks: they may try to go north and wander
+off another way.  A victim who saves often turns it back on you.  Full
+mages, full clerics and necromancers, from level 38.
 
 See also: HAVEN, TRAP THE SOUL, MALADICTIONS
 ~
@@ -989,8 +1026,10 @@ See also: FLY, TRANSPORT, GHOSTLY PRESENCE
 0 PLAGUE~
 Syntax: cast plague <victim>
 
-Diseases the victim: weakened, hurt each tick, and able to spread it to
-others near them.  CURE DISEASE ends it.
+Diseases the victim unless they save: weakened, hurt each tick, and able
+to spread it to others near them.  Undead mobiles are immune.  Against a
+player, unless one of you belongs to a castle, you must be more than
+five levels above them.  CURE DISEASE ends it.
 
 Minimum level depends on your primary class and is:
 Mage:23  Cleric:17  Thief:29  Warrior:26  Monk:N/A  Necromancer:20
@@ -1011,14 +1050,14 @@ See also: CURE POISON, DETECT POISON, PLAGUE
 ~
 
 0 'PROTECTION EVIL' SANCTUARY 'MASS SANCTUARY'~
-Syntax: cast 'protection evil'
+Syntax: cast 'protection evil' <character>
         cast sanctuary <character>
         cast 'mass sanctuary'
 
 The PROTECTION EVIL spell reduces the damage taken from evil attackers by
 a quarter.  The SANCTUARY spell reduces the damage taken from every attack
-by one half.  MASS SANCTUARY lays sanctuary on your whole group (full
-clerics, from level 35).  They combine.
+by one half.  MASS SANCTUARY lays sanctuary on your group in the room
+(full clerics, from level 35).  They combine.
 
 For protection evil, minimum level depends on your primary class and is:
 Mage:11  Cleric:9  Thief:13  Warrior:12  Monk:N/A  Necromancer:N/A
@@ -1034,10 +1073,12 @@ Syntax: cast portal <character>
         look in portal
         enter portal
 
-Opens a portal beside you to another character, for your group to step
-through.  It closes after a time or after a number of people, both set
-by your level.
+Opens a portal beside you to another character; anybody may step
+through.  It closes after ten ticks, or sooner once enough people have
+used it (more as you rise in level).
 
+  - The target is chosen as for GATE, and may not be fighting or be an
+    aggressive mobile.
   - It may be opened out of a no-recall room, never to a target standing
     in one; never into or out of a jail.
   - LOOK IN PORTAL shows the far side; ENTER PORTAL goes through.
@@ -1062,10 +1103,9 @@ Brings a dead player back to you, without asking them, and returns each
 item from their corpse they can carry; anything too heavy falls to the
 ground beside them.  The corpse is used up.
 
-  - Fails if the player is offline, has NOSUMMON on, or stands somewhere
-    a summons cannot reach.
-  - Nothing happens until the player's own file holds what was returned:
-    if that cannot be written, the corpse and player stay as they were.
+  - Not your own corpse.
+  - Fails if the player is offline, has NOSUMMON on, is fighting or
+    asleep, or stands somewhere a summons cannot reach.
   - Full clerics from level 31, necromancers from 29.
 
 See also: RESURRECTION, DEATH, LIFE-UNDEATH
@@ -1141,8 +1181,9 @@ See also: BREW, CONCOCT, HERMIE, MEDITATION
 0 'SKELETAL HANDS'~
 Syntax: cast 'skeletal hands' <victim>
 
-Skeletal hands claw up from the ground at the victim.  Necromancers
-only, from level 13.
+Skeletal hands claw up from the ground at the victim: one strike, and
+one more at each of levels 20, 30, 45 and 55, each saved against apart.
+Necromancers only, from level 13.
 
 See also: ANIMATE PARTS, LIFE-UNDEATH, HARMFUL
 ~
@@ -1151,7 +1192,10 @@ See also: ANIMATE PARTS, LIFE-UNDEATH, HARMFUL
 Syntax: cast sleep <victim>
 
 Puts the victim to sleep until the spell ends or something wakes them.
-Typing SLEEP without CAST puts you to sleep; see HELP SLEEP.
+It fails on undead mobiles and on anybody above your level, and the
+victim may save.  Against a player, unless one of you belongs to a
+castle, you must be more than five levels above them.  Typing SLEEP
+without CAST puts you to sleep; see HELP SLEEP.
 
 Minimum level depends on your primary class and is:
 Mage:12  Cleric:11  Thief:12  Warrior:14  Monk:N/A  Necromancer:N/A
@@ -1163,7 +1207,8 @@ See also: CHARM PERSON, BEGUILING, MALADICTIONS
 Syntax: cast slow <victim>
 
 Slows the victim: fewer attacks and worse dodging.  Cast on somebody
-hasted it removes the haste instead (a worn item's haste stays).
+hasted it removes the haste instead (a worn item's haste stays).  You
+may not slow somebody who is fighting anyone outside your group.
 
 Minimum level depends on your primary class and is:
 Mage:21  Cleric:29  Thief:26  Warrior:29  Monk:N/A  Necromancer:N/A
@@ -1174,8 +1219,10 @@ See also: HASTE, ENHANCEMENT
 0 'SPIRITUAL HAMMER'~
 Syntax: cast 'spiritual hammer' <victim>
 
-Throws a mystical hammer at the victim.  You must carry a weapon that
-strikes like a hammer; the spell uses it up.
+Throws a mystical hammer at the victim.  You must carry a mace or club
+in your pack (not wielded); the spell uses it up, and a higher-level
+weapon hits harder.  The hammer strikes holy for a good caster, unholy
+for an evil one.
 
 Minimum level depends on your primary class and is:
 Mage:21  Cleric:15  Thief:26  Warrior:29  Monk:N/A  Necromancer:N/A
@@ -1239,8 +1286,10 @@ See also: SKELETAL HANDS, LIFE-UNDEATH, HARMFUL
 Syntax: cast 'trap the soul' <victim>
 
 Sucks a mobile into an empty soul container you carry; it stays there
-until you open the container.  Players, Hyrule's creatures and protected
-mobiles cannot be trapped.  Necromancers only, from level 51.
+until you open the container.  The mobile may save, and must be no
+higher in level than you, not fighting and not aggressive.  Players,
+Hyrule's creatures and protected mobiles cannot be trapped.
+Necromancers only, from level 51.
 
 See also: MAZE, ANIMATE PARTS, LIFE-UNDEATH
 ~
@@ -1262,10 +1311,11 @@ This spell is inactive.
 Syntax: cast 'water burst' <victim>
         cast geyser        <victim>
 
-Water damage spells that need water from a container you carry.
-Water burst consumes 20 units and Geyser consumes 45 units; the
-container and the rest of its water are kept.  Geyser: full mages and
-full clerics, from level 43.
+Water damage spells that need water from a drink container in your
+pack.  Water burst consumes 20 units and Geyser consumes 45 units; the
+container and the rest of its water are kept.  Geyser also knocks the
+victim down.
+Geyser: full mages and full clerics, from level 43.
 
 For water burst, minimum level depends on your primary class and is:
 Mage:19  Cleric:19  Thief:24  Warrior:24  Monk:N/A  Necromancer:N/A
@@ -1288,7 +1338,8 @@ See also: GIANT STRENGTH, CURSE, MALADICTIONS
 Syntax: cast 'dust devil' <victim>
         cast vortex       <victim>
 
-Wind damage spells.  Vortex hurts more than dust devil.
+Wind damage spells.  Vortex hurts more than dust devil.  No saving throw
+lessens either.
 
 For dust devil, minimum level depends on your primary class and is:
 Mage:15  Cleric:17  Thief:21  Warrior:21  Monk:N/A  Necromancer:19
@@ -1337,8 +1388,9 @@ Syntax: cast 'acid breath'      <victim>
         cast 'lightning breath' <victim>
 
 Dragon breath.  Acid, fire, frost and lightning hit one victim; gas hits
-every player in the room.  Fire and frost can break objects, and acid
-can damage armour.
+everybody in the room you could attack.  The damage is a share of your
+current hit points, not set by your level.  Fire and frost can destroy
+carried objects, and acid can pit armour and dissolve containers.
 
 Full mages only (DRACONIAN group): frost breath 34, lightning breath 36,
 fire breath 39, acid breath 42, gas breath 44.

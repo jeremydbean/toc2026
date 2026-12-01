@@ -2870,7 +2870,7 @@ free_string(obj->description);
 								break;
 	case ITEM_SCUBA_GEAR: message = "$p gives out its last breath of oxygen.";
 								break;
-	case ITEM_PORTAL: message = "$p implodes into nonexistance.";
+	case ITEM_PORTAL: message = "$p implodes into nonexistence.";
 								break;
 	case ITEM_HERB:   message = "$p withers and dies.";
 							break;
@@ -2912,9 +2912,9 @@ free_string(obj->description);
 	  if(IS_SET(obj->extra_flags2, ITEM2_ADD_INVIS) &&
 	    !is_affected(ch,skill_lookup("invis") ) )
 	  {
-	      send_to_char("You slowly fade into existance.\n\r",ch);
+	      send_to_char("You slowly fade into existence.\n\r",ch);
 	      REMOVE_BIT(ch->affected_by, AFF_INVISIBLE);
-	      act("$n fades into existance.", ch, NULL,NULL,TO_ROOM);
+	      act("$n fades into existence.", ch, NULL,NULL,TO_ROOM);
 	  }
 
 	  if(IS_SET(obj->extra_flags2, ITEM2_ADD_DETECT_INVIS) &&
