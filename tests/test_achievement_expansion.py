@@ -150,7 +150,7 @@ class CatalogTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.ach = source("achievements.c")
-        table = cls.ach[cls.ach.index("achievement_table[] ="):]
+        table = cls.ach[cls.ach.index("achievement_base_table[] ="):]
         cls.table = table[:table.index("\n};\n")]
         cls.rows = [m.groupdict() for m in ROW_RE.finditer(cls.table)]
         cls.keys = [r["key"] for r in cls.rows]

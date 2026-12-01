@@ -79,6 +79,7 @@ set(SRC_FILES
     src/stubs.c
     src/update.c
     src/walkto.c
+    src/bestiary.c
     src/jail.c
     src/build.c
     src/bugreply.c

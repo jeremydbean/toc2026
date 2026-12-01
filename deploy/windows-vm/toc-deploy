@@ -186,6 +186,32 @@ record_code() {
     put_file "$1/$2" "$3 $(merc_sum "$1")"
 }
 
+# The bestiary's back-credit (tools/bestiary_backfill.py, 2026-12-01),
+# started once the game is back and healthy, never while it is stopped: a
+# slow scan of the state-sync history must not lengthen every deploy's
+# downtime. It reads append-only logs and fixed git history, writes
+# backups/bestiary-credit.tsv atomically (owned by the game's user) --
+# which the state sync never pushes and the rsync never deletes -- and
+# writes nothing at all when a source is missing. Until the file is there
+# the game marks nobody; each character's line is applied at its next
+# login. Its own transient unit (systemd-run), at idle priority, so the
+# deploy's service ending does not kill it. Later deploys find the file
+# and start nothing; a failure costs neither the deploy nor the credit.
+start_bestiary_backfill() {
+    [ -f "$CURRENT/tools/bestiary_backfill.py" ] || return 0
+    [ -f "$CURRENT/backups/bestiary-credit.tsv" ] && return 0
+    command -v python3 >/dev/null 2>&1 || return 0
+    set -- python3 "$CURRENT/tools/bestiary_backfill.py" --root "$CURRENT" \
+        --state-repo "${STATE_REPO:-/srv/toc/state-repo}" --owner toc:toc
+    if command -v systemd-run >/dev/null 2>&1; then
+        systemd-run --quiet --collect --unit=toc-bestiary-backfill \
+            -p Nice=19 -p IOSchedulingClass=idle -p RuntimeMaxSec=3600 "$@"
+    else
+        nohup nice -n 19 timeout 3600 "$@" </dev/null \
+            >>"$CURRENT/log/bestiary-backfill.log" 2>&1 &
+    fi
+}
+
 # record_deployed COMMIT [WHY]: what is live, for toc-auto-deploy and
 # toc-game-recovery to read. log/ is the game's, so a rollback keeps it.
 record_deployed() {
@@ -511,6 +537,8 @@ while [ $n -lt 30 ]; do
         # Written beside the file and renamed over it, like a rollback's.
         record_deployed "$(git -C "$BUILD" rev-parse HEAD)" ||
             echo "   COULD NOT RECORD WHAT IS LIVE in $CURRENT/log/deployed-commit" >&2
+        start_bestiary_backfill ||
+            echo "   bestiary back-credit not started; the next deploy tries again" >&2
 
         # Keep the host's copies of these scripts in step with the
         # checkout that just came back healthy. Nothing used to install

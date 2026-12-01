@@ -2250,6 +2250,10 @@ void char_to_room( CHAR_DATA *ch, ROOM_INDEX_DATA *pRoomIndex )
     &&   obj->value[2] != 0 )
 	++ch->in_room->light;
 
+    /* Who sees whom for the bestiary: a player arriving, or a creature
+       arriving where players are (bestiary.c). After the light. */
+    bestiary_arrival( ch );
+
     if (IS_AFFECTED(ch,AFF_PLAGUE))
     {
 	AFFECT_DATA *af, plague;

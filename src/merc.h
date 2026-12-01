@@ -254,6 +254,10 @@ typedef enum
     ACH_SET_MAP_AREAS,          /* map regions whose whole map is held (maps.c) */
     ACH_SET_EXPLORED_AREAS,     /* area identity of areas walked end to end */
     ACH_SET_CARTOGRAPHER_VISITS,/* the cartographer's visits found (arrival time) */
+    ACH_SET_BESTIARY_SLAIN,     /* mobile vnums the bestiary counts, slain (bestiary.c) */
+    ACH_SET_BESTIARY_SEEN,      /* ... and seen */
+    ACH_SET_BESTIARY_HOLIDAY,   /* holiday id * 100000 + vnum, slain in that holiday */
+    ACH_SET_BESTIARY_HOLIDAY_SEEN, /* ... and seen in it (a renamed kind's name) */
     ACH_SET_COUNT
 } achievement_set;
 
@@ -340,7 +344,7 @@ typedef enum
 #define QUEST_EMERGENCY_MINUTES     5
 #define QUEST_EMERGENCY_MULTIPLIER  5
 
-#define MAX_ACHIEVEMENTS        512
+#define MAX_ACHIEVEMENTS        1024
 #define MAX_LEVEL               70
 /* Ranks above the top level (owner, 2026-10-22). Nobody's level passes
    MAX_LEVEL; these are trusts. TRUST 71 may be given, by the creator
@@ -2757,6 +2761,13 @@ struct  pc_data
        marks bought, so the two cannot disagree. */
     long                achievement_marks_spent;
     long                achievement_perks;
+    /* "Achv" lines for bestiary rows this boot did not make, written back
+       as read (achievement_load_earned). Heap, freed by achievement_free. */
+    char *              achievement_kept;
+    /* The generation of the bestiary's back-credit file this character
+       has had (BestVer, case 'B'; bestiary.c): a later generation's line
+       is applied again, adding only what the character lacks. */
+    int                 bestiary_version;
     /* The disaster that last struck this character, and where, so its end
        can tell who lived through it (disaster.c). Not saved. */
     AREA_DATA *         disaster_area;
@@ -4621,6 +4632,34 @@ bool    hyrule_fairy_restores  ( CHAR_DATA *fairy );
 
 /* achievements.c, beside the others */
 bool    achievement_has_key    ( const CHAR_DATA *ch, const char *key );
+void    achievement_catalog_build ( void );
+bool    achievement_check_bestiary ( CHAR_DATA *ch, int vnum, bool announce );
+bool    achievement_set_add    ( CHAR_DATA *ch, achievement_set set, long id );
+
+/* bestiary.c: every kind of creature an area or a holiday has, slain and
+   seen (owner, 2026-12-01; area/bestiary.dat, tools/build_bestiary.py). */
+#define BESTIARY_MIN_KINDS       3   /* an area with fewer earns no achievement */
+#define BESTIARY_MIN_HOLIDAY_KINDS 1 /* a holiday with fewer earns no achievement */
+#define BESTIARY_HOLIDAY_SCALE   100000L /* holiday set ids: holiday id * this + vnum */
+void    bestiary_boot          ( void );
+bool    bestiary_tracked       ( int vnum );
+int     bestiary_area_count    ( void );
+int     bestiary_area_size     ( int area );
+const char *bestiary_area_key  ( int area );
+const char *bestiary_area_name ( int area );
+bool    bestiary_area_has      ( int area, int vnum );
+long    bestiary_area_slain    ( const CHAR_DATA *ch, int area );
+int     bestiary_holiday_count ( void );
+int     bestiary_holiday_size  ( int holiday );
+const char *bestiary_holiday_key  ( int holiday );
+const char *bestiary_holiday_name ( int holiday );
+bool    bestiary_holiday_has   ( int holiday, int vnum );
+long    bestiary_holiday_set_next ( long id );
+long    bestiary_holiday_slain ( const CHAR_DATA *ch, int holiday );
+void    bestiary_note_seen     ( CHAR_DATA *ch, CHAR_DATA *mob );
+void    bestiary_arrival       ( CHAR_DATA *ch );
+void    bestiary_record_kill   ( CHAR_DATA *credit, CHAR_DATA *victim );
+void    bestiary_login         ( CHAR_DATA *ch, bool new_character );
 bool    triforce_sight  ( const CHAR_DATA *ch );
 int     holylight_level ( const CHAR_DATA *ch, OBJ_DATA **source );
 int     sight_trust     ( const CHAR_DATA *ch );

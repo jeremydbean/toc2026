@@ -39,8 +39,11 @@ class AchievementSystemTests(unittest.TestCase):
         )
 
     def test_catalog_has_stable_unique_keys_and_fits_reserved_capacity(self) -> None:
-        table = self.source[self.source.index("achievement_table[] ="):]
+        # The hand-written rows live in achievement_base_table; the
+        # bestiary's rows are added to a runtime copy at boot.
+        table = self.source[self.source.index("achievement_base_table[] ="):]
         table = table[:table.index("\n};\n")]
+        self.assertIn("memcpy(achievement_table, achievement_base_table", self.source)
         catalog_lines = re.findall(r'^[ \t]*\{[ \t]*"', table, re.MULTILINE)
         self.assertEqual(len(self.entries), len(catalog_lines))
         # A tripwire, not a limit: it should move only when somebody
@@ -293,7 +296,7 @@ class AchievementSystemTests(unittest.TestCase):
         guide = (ROOT / "wiki" / "achievements.md").read_text(encoding="utf-8")
 
         self.assertIn("0 ACHIEVEMENT ACHIEVEMENTS~", command_help)
-        self.assertIn("MISADVENTURE, ECONOMY, and HYRULE", command_help)
+        self.assertIn("MISADVENTURE, ECONOMY, HYRULE and BESTIARY", command_help)
         self.assertIn("wiki/achievements.md", readme)
         # The README's count follows the catalog, so the two cannot drift.
         self.assertIn(f"{len(self.entries)}-achievement", readme)

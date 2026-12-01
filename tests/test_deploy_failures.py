@@ -68,6 +68,8 @@ STUBS = {
     # What the game answers over MSSP: a count when its loop runs.
     "toc-game-probe": 'echo "${STUB_PROBE-0}"',
     "install": "exit 0",
+    # The bestiary's back-credit: started in its own unit, not waited for.
+    "systemd-run": 'echo "systemd-run $*" >> "$STUB_LOG"; exit 0',
 }
 
 
@@ -76,7 +78,7 @@ class DeployFailureTests(unittest.TestCase):
     def deploy(self, check_status: int, rsync_status: int = 0,
                snapshot_status: int = 0, stop_status: int = 0, start_status: int = 0,
                healthy: bool = True, probe: str = "0",
-               args: tuple = ()) -> tuple[int, str, str]:
+               args: tuple = (), backfill: bool = False) -> tuple[int, str, str]:
         tmp = pathlib.Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, tmp)
         bin_dir, build, current = tmp / "bin", tmp / "build", tmp / "current"
@@ -87,6 +89,9 @@ class DeployFailureTests(unittest.TestCase):
             path = bin_dir / name
             path.write_text("#!/bin/sh\n" + body + "\n")
             path.chmod(path.stat().st_mode | stat.S_IEXEC)
+        if backfill:
+            (current / "tools").mkdir()
+            (current / "tools" / "bestiary_backfill.py").write_text("")
         merc = build / "merc"
         merc.write_text("#!/bin/sh\necho 'world check'\nexit %d\n" % check_status)
         merc.chmod(merc.stat().st_mode | stat.S_IEXEC)
@@ -156,6 +161,23 @@ class DeployFailureTests(unittest.TestCase):
         self.assertNotIn("rsync restore", calls)
         self.assertEqual(1, len(self.snapshots()), "kept for --rollback by hand")
         self.assertTrue((self.rollback_dir / self.snapshots()[0] / ".snapshot-ok").exists())
+
+    def test_the_bestiary_backfill_starts_after_the_game_is_back(self) -> None:
+        """Never during the stop: a slow history scan must not lengthen a
+        deploy's downtime. Its own unit, so the deploy does not wait for
+        it and its ending does not kill it; not at all once the file is
+        there, nor when the game did not come back."""
+        status, output, calls = self.deploy(check_status=0, backfill=True)
+        self.assertEqual(status, 0, output)
+        run = calls.index("systemd-run")
+        self.assertLess(calls.rindex("systemctl start toc-game"), run, calls)
+        line = calls[run:].splitlines()[0]
+        self.assertIn("bestiary_backfill.py --root", line)
+        self.assertIn("--owner toc:toc", line)
+        self.assertIn("IOSchedulingClass=idle", line)
+        status, output, calls = self.deploy(check_status=0, backfill=True, probe="down")
+        self.assertEqual(status, 11, output)
+        self.assertNotIn("systemd-run", calls)
 
     def test_rollback_by_hand_needs_a_complete_snapshot(self) -> None:
         status, output, calls = self.deploy(check_status=0, args=("--rollback",))

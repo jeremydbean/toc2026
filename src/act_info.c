@@ -420,6 +420,8 @@ void show_char_to_char_1( CHAR_DATA *victim, CHAR_DATA *ch )
     int percent;
     bool found;
 
+    bestiary_note_seen( ch, victim );       /* looked at: bestiary.c */
+
     if ( can_see( victim, ch ) )
     {
 	if (ch == victim)
@@ -536,6 +538,7 @@ void show_char_to_char( CHAR_DATA *list, CHAR_DATA *ch )
 	if ( can_see( ch, rch ) )
 	{
 	    show_char_to_char_0( rch, ch );
+	    bestiary_note_seen( ch, rch );      /* the bestiary: bestiary.c */
 	}
 	else if ( room_is_dark( ch->in_room )
 	&&        IS_AFFECTED(rch, AFF_INFRARED ) )
@@ -3617,6 +3620,7 @@ void do_consider( CHAR_DATA *ch, char *argument )
 	send_to_char( "They're not here.\n\r", ch );
 	return;
     }
+    bestiary_note_seen( ch, victim );       /* considered: bestiary.c */
 
     /* Sizing a mobile up is not an attack: only one nobody may fight is
        not rated. It used to ask is_safe, which says its own piece first,

@@ -1197,7 +1197,9 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
         send_to_char( dstring_cstr( &later ), ch );
     }
     send_to_char( "{0FHELP NEW ABILITIES{00 lists every one, with its class, level and "
-                  "trainer.\n\r\n\r", ch );
+                  "trainer.\n\r", ch );
+    send_to_char( "New with them: the {0FBESTIARY{00, every kind of creature in each "
+                  "area (HELP BESTIARY).\n\r\n\r", ch );
     dstring_free( &later );
 
     snprintf( buf, sizeof(buf), "Launch grant (abilities v%d) to %s: %d given, %d later.",

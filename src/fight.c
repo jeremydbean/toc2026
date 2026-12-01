@@ -3291,6 +3291,8 @@ void set_fighting( CHAR_DATA *ch, CHAR_DATA *victim )
     SET_CHAR_REF( ch, fighting, victim );
     ch->position = POS_FIGHTING;
     encounter_fight( ch, victim );      /* seen against fought: encounter.c */
+    bestiary_note_seen( ch, victim );   /* a foe fought is seen: bestiary.c */
+    bestiary_note_seen( victim, ch );
     tutorial_fight( ch, victim );       /* a hint for after it: tutorial.c */
     /* An encounter's start, for log/progress.tsv: a mobile entering a
        fight (set_fighting is only ever for one not already in one), or

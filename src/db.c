@@ -716,6 +716,9 @@ void boot_db( void )
         load_pkills( );
         walkto_load( );
         changes_load( );
+        /* The bestiary's lists, then its achievement rows: before any
+           player is read, so their saved rows are known (bestiary.c). */
+        bestiary_boot( );
 //	load_relics();  REMOVERELIC
     }
 

@@ -2961,7 +2961,7 @@ earn points, which are also marks to spend with REDEEM (spending never
 lowers your points).  They give no combat power.
 
 Categories: CHARACTER, COMBAT, ENCOUNTERS, QUESTS, EXPLORATION,
-COLLECTION, CRAFTING, MISADVENTURE, ECONOMY, and HYRULE.
+COLLECTION, CRAFTING, MISADVENTURE, ECONOMY, HYRULE and BESTIARY.
 
   - A hidden achievement shows nothing, and no search finds it, until
     you earn it.
@@ -2973,7 +2973,7 @@ COLLECTION, CRAFTING, MISADVENTURE, ECONOMY, and HYRULE.
 
 Example: achievements combat
 
-See also: REDEEM, SCORE
+See also: REDEEM, SCORE, BESTIARY
 ~
 
 0 REDEEM MARKS~
@@ -6564,6 +6564,27 @@ carry, sell or lose.  Areas everybody knows, such as Dresden, give none.
 Exploring an area also counts toward the exploration achievements.
 
 See also: MAPS, ACHIEVEMENTS, ADVENTURE
+~
+
+0 BESTIARY~
+Syntax: bestiary                every area, and how many of its kinds you
+                                have slain
+        bestiary <area>         what you have slain there, and what is left
+        bestiary holidays       the holiday creatures
+
+Slay every kind of creature an area has, at least once, for its
+achievement ("Scourge of" the area); 10, 25, 50 and every area complete
+earn more.  Shopkeepers, trainers, healers, pets and anything nobody may
+attack do not count.  A kill counts for your group in the room.
+
+A creature the area has only one of shows as ??? until you have seen it:
+been in a room with it, looked at it, CONSIDERed or fought it.
+
+Each holiday has its own creatures, slain only while it lasts; what you
+slay is kept from one year to the next.  Kills from October 22, 2026
+were remembered for you when the bestiary began.
+
+See also: ACHIEVEMENTS, CONSIDER
 ~
 
 0 $~

@@ -467,9 +467,13 @@ Some effects last combat rounds rather than hours; AFFECTS shows them as
 "Throat Jab: silenced, 2 more rounds."  Some abilities wait before they
 can be used again; COOLDOWNS (or CD) shows how long.
 
+New with them: the BESTIARY -- every kind of creature in each area, and
+an achievement for slaying them all.
+
 See also: PROVOKE, HAMSTRING, SWEEPING STRIKE, BULWARK, HEADSMAN,
 WAR CRY, CIRCLE, THROAT JAB, TUMBLE, STILL MIND, RENEWAL, AEGIS,
-GUARDIAN ANGEL, MANA WARD, CORPSE BURST, COOLDOWNS, GAINLIST
+GUARDIAN ANGEL, MANA WARD, CORPSE BURST, COOLDOWNS, GAINLIST,
+BESTIARY
 ~
 
 -1 NEWS~
@@ -1182,207 +1186,207 @@ autoloot           automap            automapper         autosac
 autosplit          axe                backstab           balance
 bank               bash               baura              begin
 beginner           beginners          beguiling          benchmark
-benedictions       berserk            bet                bewitch
-bewitch weapon     black dragon       black market       blacksmith
-bless              blinding fists     blindness          blizzard
-block              bloody aura        blow               blue ring
-bomb               bow                branani            brandish
-breas              brew               brief              browser
-browserclient      bs                 buff               bug
-bulwark            burn               burning hands      butcher
-buy                call lightning     calm               camelot
-cancellation       cartographer       casino             cast
-castle             castlechat         castles            cause critical
-cause light        cause serious      cc                 cd
-cgos               chain lightning    changes            channels
-charm person       chat               chill touch        circle
-citadel            citadel of war     cities             clairvoyance
-class              classes            clerics            clicktowalk
-climb              close              cold spells        color
-color spray        colour spray       combat             combine
-commands           compact            compare            compass
-concoct            cone of cold       confuse            consider
-constitution       continual light    control weather    convert
-cooldowns          corpse             corpse burst       corpses
-count              crane              crane dance        crawl
-create food        create skeleton    create spring      create vampire
-create water       create wraith      creation           credits
-cross              curative           cure blindness     cure critical
-cure disease       cure light         cure nightmare     cure poison
-cure serious       curse              customize          dagger
-dailies            daily              damage             damagenumbers
-damroll            danger sense       david              deaf
-dealer             death              death shroud       death trap
-death traps        deathshroud        deathtrap          deathtraps
-decline            delet              delete             demonfire
-depart             deposit            desc               description
-despair            destinations       destruction        detect evil
-detect good        detect hidden      detect invis       detect magic
-detect poison      detect traps       detection          devota
-devote             dex                dexterity          diary
-dice               diku               directions         dirt
-dirt kicking       dirt-kick          disarm             disasters
-dismount           dispel evil        dispel good        dispel magic
-divine intervention                   divine protection  dodge
-dominion shield    donate             door bash          door repair
-doorbash           down               dr                 draconian
-draconian spells   draga              dragon             dresden
-drink              drop               dshield            dt
-dual               dual wield         dummy              dummy report
-dummy settings     dungeon map        dungeons           dust devil
-dwarf              dwarves            dying              earth travel
-earthquake         east               eat                ego whip
-egowhip            electric spells    elemental          elestair
-elf                elves              embalm             emote
-empower            empower spell      enchant armor      enchant item
-enchant weapon     enchantment        energy drain       enervate
-enhanced damage    enhancement        enter              equipment
-errand             errands            evil               evil eye
-examine            exchange           exits              exotic
-expedition         expeditions        experience         exploration
-faerie fire        faerie fog         farslay            fast healing
-fatality           feed               festivals          fiend
-fill               fingers            fire breath        fire shield
-fire spells        fireball           fireshield         fists
-fists of fury      flag               flail              flamestrike
-flaming            flee               flip               fly
-follow             force sword        fourth attack      frenzy
-frost breath       frost shield       frost weapon       frostshield
-gain               gainlist           gamble             gambling
-ganon              gas breath         gate               get
-getting started    geyser             ghostly presence   giant potion
-giant strength     giant turkey       gioli              give
-gmcp               gobbler            goblin             god
-gods               good               gossip             greeting
-grip               grounds            group              groups
-gtell              guardian angel     guildmasters       guilds
-haggle             haggling           halfling           hamstring
-hand to hand       harm               harmful            haste
-hatchet            haven              headsman           headsman's blow
-heal               healing            healspell          hearts
-heat metal         help               helper             helpers
-herbal brewing     herbie             hermie             hero
-hero levels        heroes             heroic             heroic grip
-heroicgrip         herolevel          herolevels         heroquest
-hide               history            hit                hitroll
-hobbit             hold               holiday            holiday fair
-holiday treats     holidays           holy word          holylight
-house              house of thieves   hr                 human
-humans             hunger             hunting            hunting grounds
-hyrule             hyrule guardians   hyrule items       hyrule levels
-hyrule order       hyrule secrets     icaza              icicle
-idea               identify           ignore             immortal
-immortals          immune             immunity           info
-infravision        intelligence       interest           inventory
-invis              invisspell         iron               iron skin
-issue              jab                jazair             join
-jug                jump               junk               kalak
-keepsake           keepsake trophy    keepsakes          kick
-kill               killer             know alignment     leaderboard
-level              leveling           levitate           lfg
-life-undeath       light spells       lightning bolt     lightning breath
-link               list               listen at door     locate object
-lock               login              look               looking for group
-lore               lost mage          luck               lucky
-lycanthropy        mace               mage               magic missile
-magic user         magical shield     major globe        maladiction
-maladictions       man                mana convert       mana ward
-map                mapper             mapping            maps
-market             marks              mass healing       mass invis
-mass sanctuary     master             master sword       mastery
-maze               meditation         merc               meteor swarm
-mind blast         mind leech         mindbar            mindblast
-mindleech          money cave         monk               moonbeam
-morgue             morgue of dresden  motd               mount
-move               mudlet             mudlet interface   mudschool
-multiclass         murde              murder             music
-ne                 necromancer        nerve damage       neutral
-neutrality field   new                new abilities      newbie info
-news               night vision       nightmare          nofol
-nofollow           noloot             north              northeast
-northwest          nosummon           note               notes
-nw                 odric              open               options
-oracle             order              outfit             palms
-palms of the creator                  paragon            parched
-parry              pass door          password           peek
-pet                pets               phase              pick
-pick lock          pkill              pkilling           plague
-play               poison             poker              polearm
-portal             pose               potion of power    potion of the giant
-power gloves       power potion       practice           practicelist
-pray               project            prompt             protection evil
-protective         provoke            psionic            psionic armor
-psionics           psionist trainer   pstealing          psychic
-psychic shield     pull               push               put
-pyrotechnics       quaff              quest              questing
-question           questor            questpoint         questpoints
-qui                quiet              quit               race
-race help          races              racial trainer     raise dead
-rakar              rakar the weaponsmaster               read
-recall             recite             red ring           redeem
-refresh            reissue            relics             remort
-remort classes     remort gifts       remove             remove align
-remove curse       renewal            rent               repair
-replay             reply              report             rescue
-resistance         resistant          rest               rest xp
-rested             rested xp          restore mana       resurrection
-ride               riding             roll               rom
-rope trick         roulette           routelist          routes
-rules              run                ruthless           sacrifice
-salir              sanctuary          saurian            save
-save vs            saves              saving throw       saving throws
-say                scan               school trainer     score
-screen reader      screenreader       scribe             scroll
-scroll of farslay  scrolls            se                 search
-second attack      secondary          seer               sell
-seraloi            settings           shadowmeld         sharp
-shield             shield block       shieldblock        shift
-shock sphere       shocking grasp     shoot              shout
-shove              shroud             silvesti           sit
-skeletal hands     skills             sleep              sleepspell
-sleight of hand    slots              slow               smite
-smuggler           sneak              social             socials
-sound              south              southeast          southwest
-souvenir           souvenirs          spear              speedwalk
-spellgroup         spells             spiritual hammer   split
-staff              stand              start              starving
-stash              stashlink          stats              staves
-steal              stealth            steel              steel fist
-steelfist          still mind         stillmind          stone skin
-stop               story              strength           stunning blow
-sub issue          subissue           summary            summon
-sunray             sw                 sweeping strike    sword
-take               take any           tax                taxes
-teachlist          telekinesis        teleport           teleportspell
-tell               temple of breas    tentacles          thews
-thief              third attack       thirst             throat jab
-tia                tick               tifarah            time
-titanic            titanic spell      title              tk
-to hit             tocgui             topten             torment
-track              train              trainers           training
-traitor            transfusion        transport          transportation
-trap               trap the soul      traps              travel
-treasure goblin    trickery           triforce           trip
-trophy             tumble             turkey             turn
-tutorial           two handed         two-handed         typo
-unalias            university         university of magic
-unlock             up                 use                valley elf
-value              vampiric touch     vampiric weapon    vengeance
-vengence           ventriloquate      vesh               vile
-virtuous           visible            vorpal             vortex
-vulnerability      vulnerable         wake               walk
-walkto             wandering cartographer                wands
-wanted             war cry            warcry             warrior
-water burst        water spells       waterskin          weaken
-weapon             weapon flag        weapon flags       weapon mastery
-weapons            weaponsmaster      weaponsmastery     wear
-weather            weather group      weather spells     weatherspells
-web                webclient          west               what next
-where              where to hunt      whip               who
-whois              wield              wimpy              wind spells
-wisdom             withdraw           wizlist            word of recall
-world              worth              xp                 yard
-yell               zap
+benedictions       berserk            bestiary           bet
+bewitch            bewitch weapon     black dragon       black market
+blacksmith         bless              blinding fists     blindness
+blizzard           block              bloody aura        blow
+blue ring          bomb               bow                branani
+brandish           breas              brew               brief
+browser            browserclient      bs                 buff
+bug                bulwark            burn               burning hands
+butcher            buy                call lightning     calm
+camelot            cancellation       cartographer       casino
+cast               castle             castlechat         castles
+cause critical     cause light        cause serious      cc
+cd                 cgos               chain lightning    changes
+channels           charm person       chat               chill touch
+circle             citadel            citadel of war     cities
+clairvoyance       class              classes            clerics
+clicktowalk        climb              close              cold spells
+color              color spray        colour spray       combat
+combine            commands           compact            compare
+compass            concoct            cone of cold       confuse
+consider           constitution       continual light    control weather
+convert            cooldowns          corpse             corpse burst
+corpses            count              crane              crane dance
+crawl              create food        create skeleton    create spring
+create vampire     create water       create wraith      creation
+credits            cross              curative           cure blindness
+cure critical      cure disease       cure light         cure nightmare
+cure poison        cure serious       curse              customize
+dagger             dailies            daily              damage
+damagenumbers      damroll            danger sense       david
+deaf               dealer             death              death shroud
+death trap         death traps        deathshroud        deathtrap
+deathtraps         decline            delet              delete
+demonfire          depart             deposit            desc
+description        despair            destinations       destruction
+detect evil        detect good        detect hidden      detect invis
+detect magic       detect poison      detect traps       detection
+devota             devote             dex                dexterity
+diary              dice               diku               directions
+dirt               dirt kicking       dirt-kick          disarm
+disasters          dismount           dispel evil        dispel good
+dispel magic       divine intervention                   divine protection
+dodge              dominion shield    donate             door bash
+door repair        doorbash           down               dr
+draconian          draconian spells   draga              dragon
+dresden            drink              drop               dshield
+dt                 dual               dual wield         dummy
+dummy report       dummy settings     dungeon map        dungeons
+dust devil         dwarf              dwarves            dying
+earth travel       earthquake         east               eat
+ego whip           egowhip            electric spells    elemental
+elestair           elf                elves              embalm
+emote              empower            empower spell      enchant armor
+enchant item       enchant weapon     enchantment        energy drain
+enervate           enhanced damage    enhancement        enter
+equipment          errand             errands            evil
+evil eye           examine            exchange           exits
+exotic             expedition         expeditions        experience
+exploration        faerie fire        faerie fog         farslay
+fast healing       fatality           feed               festivals
+fiend              fill               fingers            fire breath
+fire shield        fire spells        fireball           fireshield
+fists              fists of fury      flag               flail
+flamestrike        flaming            flee               flip
+fly                follow             force sword        fourth attack
+frenzy             frost breath       frost shield       frost weapon
+frostshield        gain               gainlist           gamble
+gambling           ganon              gas breath         gate
+get                getting started    geyser             ghostly presence
+giant potion       giant strength     giant turkey       gioli
+give               gmcp               gobbler            goblin
+god                gods               good               gossip
+greeting           grip               grounds            group
+groups             gtell              guardian angel     guildmasters
+guilds             haggle             haggling           halfling
+hamstring          hand to hand       harm               harmful
+haste              hatchet            haven              headsman
+headsman's blow    heal               healing            healspell
+hearts             heat metal         help               helper
+helpers            herbal brewing     herbie             hermie
+hero               hero levels        heroes             heroic
+heroic grip        heroicgrip         herolevel          herolevels
+heroquest          hide               history            hit
+hitroll            hobbit             hold               holiday
+holiday fair       holiday treats     holidays           holy word
+holylight          house              house of thieves   hr
+human              humans             hunger             hunting
+hunting grounds    hyrule             hyrule guardians   hyrule items
+hyrule levels      hyrule order       hyrule secrets     icaza
+icicle             idea               identify           ignore
+immortal           immortals          immune             immunity
+info               infravision        intelligence       interest
+inventory          invis              invisspell         iron
+iron skin          issue              jab                jazair
+join               jug                jump               junk
+kalak              keepsake           keepsake trophy    keepsakes
+kick               kill               killer             know alignment
+leaderboard        level              leveling           levitate
+lfg                life-undeath       light spells       lightning bolt
+lightning breath   link               list               listen at door
+locate object      lock               login              look
+looking for group  lore               lost mage          luck
+lucky              lycanthropy        mace               mage
+magic missile      magic user         magical shield     major globe
+maladiction        maladictions       man                mana convert
+mana ward          map                mapper             mapping
+maps               market             marks              mass healing
+mass invis         mass sanctuary     master             master sword
+mastery            maze               meditation         merc
+meteor swarm       mind blast         mind leech         mindbar
+mindblast          mindleech          money cave         monk
+moonbeam           morgue             morgue of dresden  motd
+mount              move               mudlet             mudlet interface
+mudschool          multiclass         murde              murder
+music              ne                 necromancer        nerve damage
+neutral            neutrality field   new                new abilities
+newbie info        news               night vision       nightmare
+nofol              nofollow           noloot             north
+northeast          northwest          nosummon           note
+notes              nw                 odric              open
+options            oracle             order              outfit
+palms              palms of the creator                  paragon
+parched            parry              pass door          password
+peek               pet                pets               phase
+pick               pick lock          pkill              pkilling
+plague             play               poison             poker
+polearm            portal             pose               potion of power
+potion of the giant                   power gloves       power potion
+practice           practicelist       pray               project
+prompt             protection evil    protective         provoke
+psionic            psionic armor      psionics           psionist trainer
+pstealing          psychic            psychic shield     pull
+push               put                pyrotechnics       quaff
+quest              questing           question           questor
+questpoint         questpoints        qui                quiet
+quit               race               race help          races
+racial trainer     raise dead         rakar
+rakar the weaponsmaster               read               recall
+recite             red ring           redeem             refresh
+reissue            relics             remort             remort classes
+remort gifts       remove             remove align       remove curse
+renewal            rent               repair             replay
+reply              report             rescue             resistance
+resistant          rest               rest xp            rested
+rested xp          restore mana       resurrection       ride
+riding             roll               rom                rope trick
+roulette           routelist          routes             rules
+run                ruthless           sacrifice          salir
+sanctuary          saurian            save               save vs
+saves              saving throw       saving throws      say
+scan               school trainer     score              screen reader
+screenreader       scribe             scroll             scroll of farslay
+scrolls            se                 search             second attack
+secondary          seer               sell               seraloi
+settings           shadowmeld         sharp              shield
+shield block       shieldblock        shift              shock sphere
+shocking grasp     shoot              shout              shove
+shroud             silvesti           sit                skeletal hands
+skills             sleep              sleepspell         sleight of hand
+slots              slow               smite              smuggler
+sneak              social             socials            sound
+south              southeast          southwest          souvenir
+souvenirs          spear              speedwalk          spellgroup
+spells             spiritual hammer   split              staff
+stand              start              starving           stash
+stashlink          stats              staves             steal
+stealth            steel              steel fist         steelfist
+still mind         stillmind          stone skin         stop
+story              strength           stunning blow      sub issue
+subissue           summary            summon             sunray
+sw                 sweeping strike    sword              take
+take any           tax                taxes              teachlist
+telekinesis        teleport           teleportspell      tell
+temple of breas    tentacles          thews              thief
+third attack       thirst             throat jab         tia
+tick               tifarah            time               titanic
+titanic spell      title              tk                 to hit
+tocgui             topten             torment            track
+train              trainers           training           traitor
+transfusion        transport          transportation     trap
+trap the soul      traps              travel             treasure goblin
+trickery           triforce           trip               trophy
+tumble             turkey             turn               tutorial
+two handed         two-handed         typo               unalias
+university         university of magic                   unlock             up
+use                valley elf         value              vampiric touch
+vampiric weapon    vengeance          vengence           ventriloquate
+vesh               vile               virtuous           visible
+vorpal             vortex             vulnerability      vulnerable
+wake               walk               walkto             wandering cartographer
+wands              wanted             war cry            warcry
+warrior            water burst        water spells       waterskin
+weaken             weapon             weapon flag        weapon flags
+weapon mastery     weapons            weaponsmaster      weaponsmastery
+wear               weather            weather group      weather spells
+weatherspells      web                webclient          west
+what next          where              where to hunt      whip
+who                whois              wield              wimpy
+wind spells        wisdom             withdraw           wizlist
+word of recall     world              worth              xp
+yard               yell               zap
 ~
 
 

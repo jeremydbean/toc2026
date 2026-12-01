@@ -4511,6 +4511,9 @@ case CON_DEFAULT_CHOICE:
 	       notice, once per release; a new one is only marked
 	       (abilities.c). */
 	    abilities_launch_login( ch, is_new_character );
+	    /* The bestiary's back-credit, once, and any bestiary
+	       achievement already made (bestiary.c). */
+	    bestiary_login( ch, is_new_character );
 	    /* The immortal full kit: every skill and spell at 100% from
 	       level 66, by level (handler.c). */
 	    grant_full_kit( ch );

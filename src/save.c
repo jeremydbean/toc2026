@@ -1306,6 +1306,7 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
        abilities still waiting out a cooldown, by name (abilities.c,
        abilities_round.c). */
     fprintf( fp, "AbilVer %d\n", ch->pcdata->abilities_version );
+    fprintf( fp, "BestVer %d\n", ch->pcdata->bestiary_version );
     {
 	int ci;
 
@@ -4697,6 +4698,7 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    break;
 
 	case 'B':
+	    KEY( "BestVer", ch->pcdata->bestiary_version, fread_number( fp ) );
 	    KEYS( "Bamfin",	ch->pcdata->bamfin );
 	    KEYS( "Bamfout",	ch->pcdata->bamfout );
 	    if ( !str_cmp( word, "Bank" ) )

@@ -437,6 +437,17 @@ the hooks are installed.
 - **Disaster deaths** do not exist: disasters never kill.
 - **A heal or cure on oneself** is not teamwork and does not count.
 
+## The Bestiary (2026-12-01)
+
+Rows the game makes at boot from `area/bestiary.dat`, not in the table
+above (category Bestiary): "Scourge of <area>" for every area with three
+or more killable kinds (slay each kind once), Bestiary Scholar I-III and
+The Complete Bestiary for 10, 25, 50 and every area, and "Scourge of"
+each holiday (Hallows End, Winter Veil, Pilgrim's Bounty), whose kills
+keep from year to year. Keys are `bestiary-<area file>`,
+`bestiary-areas-<n|all>` and `bestiary-holiday-<key>`. BESTIARY shows the
+progress; see HELP BESTIARY and AGENTS.md, "The Bestiary".
+
 ## Existing Characters
 
 The first login after upgrading checks facts already present in an old player

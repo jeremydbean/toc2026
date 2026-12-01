@@ -29,6 +29,7 @@ typedef enum
     ACH_CAT_MISADVENTURE,
     ACH_CAT_ECONOMY,
     ACH_CAT_HYRULE,
+    ACH_CAT_BESTIARY,           /* generated at boot (bestiary.c) */
     ACH_CAT_COUNT
 } ACHIEVEMENT_CATEGORY;
 
@@ -70,7 +71,11 @@ typedef enum
     ACH_REQ_PSI_POWERS,         /* psionic powers known */
     ACH_REQ_HYRULE_SECRETS,     /* auxiliary: which secret bits */
     ACH_REQ_STASH_CEILING,      /* stash bought to its ceiling */
-    ACH_REQ_AREA_MAPS           /* whole maps held: map_held_count (maps.c) */
+    ACH_REQ_AREA_MAPS,          /* whole maps held: map_held_count (maps.c) */
+    /* The bestiary (2026-12-01): rows made at boot, never in the table. */
+    ACH_REQ_BESTIARY_AREA,      /* auxiliary: bestiary area; every kind slain */
+    ACH_REQ_BESTIARY_AREAS,     /* area bestiaries complete */
+    ACH_REQ_BESTIARY_HOLIDAY    /* auxiliary: bestiary holiday */
 } ACHIEVEMENT_REQUIREMENT;
 
 typedef struct achievement_definition
@@ -97,7 +102,8 @@ static const char *const achievement_category_names[ACH_CAT_COUNT] =
     "Crafting",
     "Misadventure",
     "Economy",
-    "Hyrule"
+    "Hyrule",
+    "Bestiary"
 };
 
 static const int hyrule_dungeon_entrances[9] =
@@ -143,7 +149,7 @@ enum
    area of room -auxiliary: Prince Starfire is WIMPY and may flee his
    bedroom before he falls. */
 
-static const ACHIEVEMENT_DEFINITION achievement_table[] =
+static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
 {
     { "level-5", "Out of the Nest", "Reach level 5.", ACH_CAT_CHARACTER, 5, false, ACH_REQ_LEVEL, 5, 0 },
     { "level-10", "Finding Your Feet", "Reach level 10.", ACH_CAT_CHARACTER, 5, false, ACH_REQ_LEVEL, 10, 0 },
@@ -612,12 +618,28 @@ static const ACHIEVEMENT_DEFINITION achievement_table[] =
 };
 
 typedef char achievement_table_must_fit[
-    (sizeof(achievement_table) / sizeof(achievement_table[0]) <= MAX_ACHIEVEMENTS) ? 1 : -1
+    (sizeof(achievement_base_table) / sizeof(achievement_base_table[0]) <= MAX_ACHIEVEMENTS) ? 1 : -1
 ];
+
+/*
+ * The catalog: the table above, in its order, then the rows the bestiary
+ * makes at boot (achievement_catalog_build) -- one an area, its metas and
+ * one a holiday, from area/bestiary.dat. Earned rows are saved by key, so
+ * the generated rows' positions may change from boot to boot; the table's
+ * own never do.
+ */
+static ACHIEVEMENT_DEFINITION achievement_table[MAX_ACHIEVEMENTS];
+static int achievement_rows = 0;
 
 static int achievement_table_count(void)
 {
-    return (int)(sizeof(achievement_table) / sizeof(achievement_table[0]));
+    if (achievement_rows == 0)
+    {
+        achievement_rows = (int)(sizeof(achievement_base_table)
+                                 / sizeof(achievement_base_table[0]));
+        memcpy(achievement_table, achievement_base_table, sizeof(achievement_base_table));
+    }
+    return achievement_rows;
 }
 
 static bool achievement_is_player(const CHAR_DATA *ch)
@@ -741,14 +763,16 @@ static const char *const achievement_set_names[ACH_SET_COUNT] =
 {
     "vesh-items", "recipes", "quest-areas", "areas", "rooms",
     "daily-kinds", "psi-disciplines", "map-areas", "explored-areas",
-    "cartographer-visits"
+    "cartographer-visits", "bestiary-slain", "bestiary-seen",
+    "bestiary-holiday", "bestiary-holiday-seen"
 };
 
 /* Bounds a corrupt or hostile file cannot push past. Rooms are the
    largest honest set: the world has under 8,000. */
 static const int achievement_set_limits[ACH_SET_COUNT] =
 {
-    4096, 4096, 1024, 1024, 16384, 64, 16, 1024, 1024, 4096
+    4096, 4096, 1024, 1024, 16384, 64, 16, 1024, 1024, 4096,
+    8192, 8192, 2048, 2048
 };
 
 /* The largest id each set can honestly hold (review, 2026-10-26: a saved
@@ -768,7 +792,11 @@ static const long achievement_set_max_id[ACH_SET_COUNT] =
     15L,            /* psi-disciplines */
     INT_MAX,        /* map-areas: map_region_id, 31 bits */
     INT_MAX,        /* explored-areas: achievement_area_id */
-    INT_MAX         /* cartographer-visits: the visit's arrival time */
+    INT_MAX,        /* cartographer-visits: the visit's arrival time */
+    INT_MAX,        /* bestiary-slain: mobile vnums */
+    INT_MAX,        /* bestiary-seen */
+    9999999L,       /* bestiary-holiday: holiday id * 100000 + vnum */
+    9999999L        /* bestiary-holiday-seen: the same ids */
 };
 
 static int achievement_set_search(const CHAR_DATA *ch, int set, long id,
@@ -834,12 +862,45 @@ static bool achievement_set_insert(CHAR_DATA *ch, int set, long id)
     return true;
 }
 
+/* "Achv <key> <time>" lines for bestiary rows the catalog lacks, kept
+   to be written back (achievement_load_earned). Bounded: a key is at most
+   63 characters of [a-z0-9-] and the whole at most 16K. */
+#define ACH_KEPT_MAX 16384
+static void achievement_keep_unknown(CHAR_DATA *ch, const char *key, time_t earned)
+{
+    char line[128];
+    const char *p;
+    size_t have;
+    size_t add;
+    char *grown;
+
+    if (strlen(key) > 63)
+        return;
+    for (p = key; *p != '\0'; p++)
+        if (!(islower((unsigned char)*p) || isdigit((unsigned char)*p) || *p == '-'))
+            return;
+    snprintf(line, sizeof(line), "Achv %s %ld\n", key, (long)(earned > 0 ? earned : 1));
+    have = ch->pcdata->achievement_kept != NULL ? strlen(ch->pcdata->achievement_kept) : 0;
+    if (have > 0 && strstr(ch->pcdata->achievement_kept, line) != NULL)
+        return;
+    add = strlen(line);
+    if (have + add + 1 > ACH_KEPT_MAX)
+        return;
+    grown = realloc(ch->pcdata->achievement_kept, have + add + 1);
+    if (grown == NULL)
+        return;
+    memcpy(grown + have, line, add + 1);
+    ch->pcdata->achievement_kept = grown;
+}
+
 void achievement_free(CHAR_DATA *ch)
 {
     int set;
 
     if (ch == NULL || ch->pcdata == NULL)
         return;
+    free(ch->pcdata->achievement_kept);
+    ch->pcdata->achievement_kept = NULL;
     for (set = 0; set < ACH_SET_COUNT; set++)
     {
         free(ch->pcdata->achievement_set[set]);
@@ -1378,6 +1439,21 @@ static long achievement_progress(const CHAR_DATA *ch, int index)
             return ch->pcdata->stash_max >= STASH_SLOTS_MAX ? 1 : 0;
         case ACH_REQ_AREA_MAPS:
             return map_held_count(ch);
+        case ACH_REQ_BESTIARY_AREA:
+            return bestiary_area_slain(ch, definition->auxiliary);
+        case ACH_REQ_BESTIARY_HOLIDAY:
+            return bestiary_holiday_slain(ch, definition->auxiliary);
+        case ACH_REQ_BESTIARY_AREAS:
+        {
+            long done = 0;
+            int row;
+
+            for (row = 0; row < achievement_table_count(); row++)
+                if (achievement_table[row].requirement == ACH_REQ_BESTIARY_AREA
+                    && ch->pcdata->achievement_earned[row] != 0)
+                    done++;
+            return done;
+        }
         case ACH_REQ_ROOM:
         case ACH_REQ_BOSS:
         case ACH_REQ_EVENT:
@@ -1615,6 +1691,13 @@ void achievement_check_state(CHAR_DATA *ch, bool announce)
                 || definition->requirement == ACH_REQ_BOSS
                 || definition->requirement == ACH_REQ_EVENT)
                 continue;
+            /* The bestiary's rows are asked at a kill and at login
+               (achievement_check_bestiary): counting every area's kinds
+               at every save would be work for nothing. */
+            if (definition->requirement == ACH_REQ_BESTIARY_AREA
+                || definition->requirement == ACH_REQ_BESTIARY_AREAS
+                || definition->requirement == ACH_REQ_BESTIARY_HOLIDAY)
+                continue;
             if (achievement_requirement_met(ch, index))
             {
                 if (achievement_unlock(ch, index, announce))
@@ -1623,6 +1706,170 @@ void achievement_check_state(CHAR_DATA *ch, bool announce)
         }
     }
     while (changed);
+}
+
+/* ------------------------------------------------------------------
+ * The bestiary's rows (bestiary.c; owner, 2026-12-01)
+ *
+ * Made at boot from area/bestiary.dat, after the table: one an area of
+ * BESTIARY_MIN_KINDS kinds or more ("Scourge of <area>"), the metas for
+ * 10, 25, 50 and every area, and one a holiday. Asked at a kill and at
+ * login, never by achievement_check_state.
+ * ------------------------------------------------------------------ */
+
+static int achievement_catalog_add(const char *key, const char *title,
+                                   const char *description, int points,
+                                   ACHIEVEMENT_REQUIREMENT requirement,
+                                   long target, int auxiliary)
+{
+    ACHIEVEMENT_DEFINITION *row;
+    int at = achievement_table_count();
+
+    if (at >= MAX_ACHIEVEMENTS)
+    {
+        bug("achievement_catalog_add: the catalog is full (%d rows).", MAX_ACHIEVEMENTS);
+        return -1;
+    }
+    if (achievement_index_by_key(key) >= 0)
+    {
+        bug("achievement_catalog_add: a duplicate key.", 0);
+        return -1;
+    }
+    row = &achievement_table[at];
+    row->key = str_dup(key);
+    row->title = str_dup(title);
+    row->description = str_dup(description);
+    row->category = ACH_CAT_BESTIARY;
+    row->points = points;
+    row->hidden = false;
+    row->requirement = requirement;
+    row->target = target;
+    row->auxiliary = auxiliary;
+    achievement_rows++;
+    return at;
+}
+
+void achievement_catalog_build(void)
+{
+    static const struct
+    {
+        int count;              /* 0: every area */
+        const char *key;
+        const char *title;
+        int points;
+    } metas[] =
+    {
+        { 10, "bestiary-areas-10", "Bestiary Scholar I", 25 },
+        { 25, "bestiary-areas-25", "Bestiary Scholar II", 50 },
+        { 50, "bestiary-areas-50", "Bestiary Scholar III", 100 },
+        { 0, "bestiary-areas-all", "The Complete Bestiary", 200 }
+    };
+    static bool built = false;
+    char key[96];
+    char title[192];
+    char description[MAX_STRING_LENGTH];
+    char buf[MAX_STRING_LENGTH];
+    int areas = 0;
+    int i;
+    size_t m;
+
+    if (built)
+        return;
+    built = true;
+    for (i = 0; i < bestiary_area_count(); i++)
+    {
+        int kinds = bestiary_area_size(i);
+
+        if (kinds < BESTIARY_MIN_KINDS)
+            continue;
+        snprintf(key, sizeof(key), "bestiary-%s", bestiary_area_key(i));
+        snprintf(title, sizeof(title), "Scourge of %s", bestiary_area_name(i));
+        snprintf(description, sizeof(description),
+            "Slay every kind of creature in %s at least once.", bestiary_area_name(i));
+        if (achievement_catalog_add(key, title, description,
+                kinds >= 25 ? 20 : kinds >= 10 ? 15 : 10,
+                ACH_REQ_BESTIARY_AREA, kinds, i) >= 0)
+            areas++;
+    }
+    for (m = 0; m < sizeof(metas) / sizeof(metas[0]); m++)
+    {
+        if (areas == 0 || metas[m].count > areas)
+            continue;
+        if (metas[m].count > 0)
+            snprintf(description, sizeof(description),
+                "Complete the bestiary of %d areas.", metas[m].count);
+        else
+            snprintf(description, sizeof(description),
+                "Complete the bestiary of every area.");
+        achievement_catalog_add(metas[m].key, metas[m].title, description,
+            metas[m].points, ACH_REQ_BESTIARY_AREAS,
+            metas[m].count > 0 ? metas[m].count : areas, 0);
+    }
+    for (i = 0; i < bestiary_holiday_count(); i++)
+    {
+        /* A holiday with no kinds (every line of it rejected) would have
+           target 0 and be earned by everyone at login. A holiday's one
+           visitor is a fair row (Pilgrim's Bounty's turkey), so the
+           floor is BESTIARY_MIN_HOLIDAY_KINDS, not the areas' minimum. */
+        if (bestiary_holiday_size(i) < BESTIARY_MIN_HOLIDAY_KINDS)
+            continue;
+        snprintf(key, sizeof(key), "bestiary-holiday-%s", bestiary_holiday_key(i));
+        snprintf(title, sizeof(title), "Scourge of %s", bestiary_holiday_name(i));
+        snprintf(description, sizeof(description),
+            "Slay every holiday creature of %s; kills count from year to year.",
+            bestiary_holiday_name(i));
+        achievement_catalog_add(key, title, description, 25,
+            ACH_REQ_BESTIARY_HOLIDAY, bestiary_holiday_size(i), i);
+    }
+    snprintf(buf, sizeof(buf), "Achievements: %d rows, %d of them the bestiary's.",
+        achievement_table_count(), achievement_table_count()
+        - (int)(sizeof(achievement_base_table) / sizeof(achievement_base_table[0])));
+    log_string(buf);
+}
+
+/* The bestiary rows a kind of creature belongs to (vnum), or all of them
+   (vnum 0), then the metas. True if anything was earned. */
+bool achievement_check_bestiary(CHAR_DATA *ch, int vnum, bool announce)
+{
+    bool changed = false;
+    int index;
+
+    if (!achievement_is_player(ch))
+        return false;
+    for (index = 0; index < achievement_table_count(); index++)
+    {
+        const ACHIEVEMENT_DEFINITION *definition = &achievement_table[index];
+
+        if (ch->pcdata->achievement_earned[index] != 0)
+            continue;
+        if (definition->requirement == ACH_REQ_BESTIARY_AREA)
+        {
+            if (vnum > 0 && !bestiary_area_has(definition->auxiliary, vnum))
+                continue;
+        }
+        else if (definition->requirement == ACH_REQ_BESTIARY_HOLIDAY)
+        {
+            if (vnum > 0 && !bestiary_holiday_has(definition->auxiliary, vnum))
+                continue;
+        }
+        else
+            continue;
+        if (achievement_requirement_met(ch, index)
+            && achievement_unlock(ch, index, announce))
+            changed = true;
+    }
+    if (achievement_check_requirement_type(ch, ACH_REQ_BESTIARY_AREAS, announce))
+        changed = true;
+    return changed;
+}
+
+/* An id into a set, with no achievement check: the bestiary's seen and
+   slain, which change often and are asked for by their own rows. */
+bool achievement_set_add(CHAR_DATA *ch, achievement_set set, long id)
+{
+    if (!achievement_is_player(ch) || (int)set < 0 || set >= ACH_SET_COUNT)
+        return false;
+    return achievement_set_insert(ch, (int)set, id);
 }
 
 /* Who a kill is credited to: the killer, or a pet's or servant's
@@ -1827,6 +2074,10 @@ void achievement_record_kill(CHAR_DATA *killer, CHAR_DATA *victim)
             achievement_record_boss_strikers(NULL, victim);
         return;
     }
+
+    /* The bestiary: this kind slain by the credited player and their
+       group in the room (bestiary.c). */
+    bestiary_record_kill(credit, victim);
 
     if (credit->pcdata->achievement_mob_kills < LONG_MAX)
         credit->pcdata->achievement_mob_kills++;
@@ -2157,6 +2408,9 @@ void achievement_write_char(CHAR_DATA *ch, FILE *fp)
         }
     }
 
+    if (ch->pcdata->achievement_kept != NULL)
+        fputs(ch->pcdata->achievement_kept, fp);
+
     for (index = 0; index < ACH_CTR_COUNT; index++)
     {
         if (ch->pcdata->achievement_counter[index] > 0)
@@ -2293,6 +2547,16 @@ void achievement_load_set(CHAR_DATA *ch, FILE *fp)
         /* Never steps past last, so last may be the set's largest id. */
         for (id = first; budget > 0; id++)
         {
+            /* The holiday sets hold a known holiday's ids only: an edited
+               file's junk is passed over without spending the budget. */
+            if (set == ACH_SET_BESTIARY_HOLIDAY || set == ACH_SET_BESTIARY_HOLIDAY_SEEN)
+            {
+                long next = bestiary_holiday_set_next(id);
+
+                if (next > last)
+                    break;
+                id = next;
+            }
             budget--;
             if (!achievement_set_insert(ch, set, id)
                 && ch->pcdata->achievement_set_len[set] >= achievement_set_limits[set])
@@ -2326,7 +2590,14 @@ void achievement_load_earned(CHAR_DATA *ch, const char *key, time_t earned)
 
     index = achievement_index_by_key(key);
     if (index < 0)
+    {
+        /* A bestiary row this boot has not made -- area/bestiary.dat
+           missing, or an area gone from it -- is kept as written, so a
+           save does not drop it. Any other unknown key is dropped. */
+        if (!str_prefix("bestiary-", key))
+            achievement_keep_unknown(ch, key, earned);
         return;
+    }
 
     if (earned <= 0)
         earned = 1;
