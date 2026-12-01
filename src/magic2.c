@@ -1249,6 +1249,8 @@ void do_astral_walk( CHAR_DATA *ch, char *argument )
 
     if (trans_pet)
     {
+	/* Out of its fight first, as GATE does (review, 2026-12-01). */
+	stop_fighting( ch->pet, true );
 	act("$n shimmers and is gone.",ch->pet,NULL,NULL,TO_ROOM);
 	send_to_char("You feel disorientated for a moment.\n\r",ch->pet);
 	char_from_room(ch->pet);
@@ -2656,6 +2658,9 @@ void spell_earth_travel( int sn, int level, CHAR_DATA *ch, void *vo )
 
     if ( travel_pet )
     {
+	/* Out of its fight first, both sides, as GATE and RECALL do (review,
+	   2026-12-01): it arrived still fighting whoever it left behind. */
+	stop_fighting( ch->pet, true );
 	act("$n sinks into the earth.",ch->pet,NULL,NULL,TO_ROOM);
 	send_to_char("You sink into the earth.\n\r",ch->pet);
 	char_from_room(ch->pet);

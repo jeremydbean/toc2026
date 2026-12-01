@@ -5739,12 +5739,15 @@ See also: WIZHELP
 63 MUTE~
 Syntax: mute <player>
 
-Toggles a full silence on a player.  MUTE sets NOCHANNELS, NOTELL,
-NOSHOUT and NOEMOTE together and stops SAY, so they cannot talk, tell,
-shout, yell, emote or use socials.  They are told, and it is saved.
+Toggles a full silence on a player: they cannot SAY, TELL, REPLY,
+GTELL, SHOUT, YELL, EMOTE, use socials or talk on any channel.  They are
+told, and it is saved.
 
-MUTE again lifts all of those flags at once -- including any of them set
-on their own before, and the player's own shouts-off.  Never on a mobile
+MUTE is a flag of its own, and MUTE again lifts only that.  A NOCHANNELS,
+NOTELL, NOSHOUT or NOEMOTE given on its own stays, whether it came before
+the mute or during it, and you are told which are still set so you can
+lift each with its own command.  A mute from before December 2026 set all
+four as well, so lifting one of those names them too.  Never on a mobile
 or anyone who outranks you.
 
 See also: NOCHANNELS
@@ -6126,7 +6129,14 @@ outranks you.
 
 The ban is its own flag, apart from the player's own shouts-off (SHOUT
 typed alone): they cannot lift it themselves, and they still hear shouts
-unless they turned them off.  MUTE is the firmer answer.
+unless they turned them off.  MUTE, which also stops shouting, neither sets
+nor lifts it.  MUTE is the firmer answer.
+
+Before December 2026 the ban and the shouts-off were one flag.  At a
+player's next login an old one becomes the ban when MUTE, NOTELL, NOEMOTE
+or a NOCHANNELS that was not a jail's stands beside it; otherwise it stays
+their own shouts-off, and the log names them ("Shout ban check") so you
+can give NOSHOUT again if it was yours.
 
 See also: MUTE, NOCHANNELS
 ~

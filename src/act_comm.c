@@ -266,6 +266,9 @@ void do_channels( CHAR_DATA *ch, char *argument )
       send_to_char(buf,ch);
     }
 
+    if (IS_SET(ch->comm,COMM_MUTE))
+      send_to_char("You are muted: you cannot speak at all.\n\r",ch);
+
     if (IS_SET(ch->comm,COMM_SHOUTBAN))
       send_to_char("You cannot shout.\n\r",ch);
   
@@ -1401,7 +1404,7 @@ static bool channel_may_speak( CHAR_DATA *ch )
         return false;
     }
 
-    if ( IS_SET( ch->comm, COMM_NOCHANNELS ) )
+    if ( COMM_BARRED( ch, COMM_NOCHANNELS ) )
     {
         send_to_char( "The gods have revoked your channel privileges.\n\r", ch );
         return false;
@@ -2158,7 +2161,7 @@ void do_gossip( CHAR_DATA *ch, char *argument )
           return;
         }
  
-        if (IS_SET(ch->comm,COMM_NOCHANNELS))
+        if (COMM_BARRED(ch,COMM_NOCHANNELS))
         {
           send_to_char("The gods have revoked your channel privileges.\n\r",ch);
           return;
@@ -2222,7 +2225,7 @@ void do_question( CHAR_DATA *ch, char *argument )
           return;
         }
  
-        if (IS_SET(ch->comm,COMM_NOCHANNELS))
+        if (COMM_BARRED(ch,COMM_NOCHANNELS))
         {
           send_to_char("The gods have revoked your channel privileges.\n\r",ch);
           return;
@@ -2286,7 +2289,7 @@ void do_music( CHAR_DATA *ch, char *argument )
           return;
         }
  
-        if (IS_SET(ch->comm,COMM_NOCHANNELS))
+        if (COMM_BARRED(ch,COMM_NOCHANNELS))
         {
           send_to_char("The gods have revoked your channel privileges.\n\r",ch);
           return;
@@ -3297,10 +3300,9 @@ void do_shout( CHAR_DATA *ch, char *argument )
       return;
     }
 
-    /* The staff ban (NOSHOUT, MUTE) is its own bit, so SHOUT alone above
-       never lifts it. */
-    if ( IS_SET(ch->comm, COMM_SHOUTBAN) || IS_SET(ch->comm, COMM_MUTE)
-      || IS_SET(ch->comm, COMM_NOSHOUT) )
+    /* The staff ban (NOSHOUT) is its own bit, so SHOUT alone above never
+       lifts it; MUTE bars it too. */
+    if ( COMM_BARRED(ch, COMM_SHOUTBAN) || IS_SET(ch->comm, COMM_NOSHOUT) )
     {
         send_to_char( "You can't shout.\n\r", ch );
         return;
@@ -3357,7 +3359,7 @@ void do_tell( CHAR_DATA *ch, char *argument )
         }
     }
 
-    if ( IS_SET(ch->comm, COMM_NOTELL) || IS_SET(ch->comm,COMM_DEAF))
+    if ( COMM_BARRED(ch, COMM_NOTELL) || IS_SET(ch->comm,COMM_DEAF))
     {
 	send_to_char( "Your message didn't get through.\n\r", ch );
 	return;
@@ -3482,7 +3484,7 @@ void do_reply( CHAR_DATA *ch, char *argument )
         }
     }
 
-    if ( IS_SET(ch->comm, COMM_NOTELL) || IS_SET(ch->comm, COMM_DEAF) )
+    if ( COMM_BARRED(ch, COMM_NOTELL) || IS_SET(ch->comm, COMM_DEAF) )
     {
 	send_to_char( "Your message didn't get through.\n\r", ch );
 	return;
@@ -3579,8 +3581,7 @@ void do_yell( CHAR_DATA *ch, char *argument )
     DESCRIPTOR_DATA *d;
     char buf[MAX_STRING_LENGTH];
 
-    if ( IS_SET(ch->comm, COMM_SHOUTBAN) || IS_SET(ch->comm, COMM_MUTE)
-      || IS_SET(ch->comm, COMM_NOSHOUT) )
+    if ( COMM_BARRED(ch, COMM_SHOUTBAN) || IS_SET(ch->comm, COMM_NOSHOUT) )
     {
 	send_to_char( "You can't yell.\n\r", ch );
 	return;
@@ -3625,7 +3626,7 @@ void do_emote( CHAR_DATA *ch, char *argument )
     char buf[MAX_STRING_LENGTH];
     char *plast;
 
-    if ( !IS_NPC(ch) && IS_SET(ch->comm, COMM_NOEMOTE) )
+    if ( !IS_NPC(ch) && COMM_BARRED(ch, COMM_NOEMOTE) )
     {
 	send_to_char( "You can't show your emotions.\n\r", ch );
 	return;
@@ -5402,7 +5403,7 @@ void do_gtell( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    if ( IS_SET( ch->comm, COMM_NOTELL ) )
+    if ( COMM_BARRED( ch, COMM_NOTELL ) )
     {
 	send_to_char( "Your message didn't get through.\n\r", ch );
 	return;

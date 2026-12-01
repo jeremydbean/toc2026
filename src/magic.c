@@ -3519,6 +3519,10 @@ void spell_gate( int sn, int level, CHAR_DATA *ch, void *vo )
 
     if (gate_pet)
     {
+	/* Out of its fight first, both sides, as RECALL does: char_from_room
+	   ends none, so the pet arrived still fighting whoever it left and
+	   set_fighting refused it any new fight (review, 2026-12-01). */
+	stop_fighting( ch->pet, true );
 	act("$n steps through a gate and vanishes.",ch->pet,NULL,NULL,TO_ROOM);
 	send_to_char("You step through a gate and vanish.\n\r",ch->pet);
 	char_from_room(ch->pet);
@@ -4921,18 +4925,22 @@ void spell_slow( int sn, int level, CHAR_DATA *ch, void *vo )
 	   return;
 	 }
 
+        if(is_safe_spell(ch,victim,false) )
+        {
+          send_to_char("You are unable to affect your victim.\n\r",ch);
+          return;
+        }
+
+    /* A fast mobile's speed goes only once the checks above let the spell
+       through: it went before is_safe_spell, so a protected fast mobile
+       (a shopkeeper, a safe room's) lost it to a refused SLOW (review,
+       2026-12-01). */
     if(IS_SET(victim->off_flags,OFF_FAST) )
 	 {
 		REMOVE_BIT(victim->off_flags,OFF_FAST);
 		act("$N slows down.\n\r",ch,NULL, victim,TO_CHAR);
 		return;
 	 }
-
-        if(is_safe_spell(ch,victim,false) )
-        {
-          send_to_char("You are unable to affect your victim.\n\r",ch);
-          return;
-        }
 
     /* Anybody else hasted loses the haste instead of being slowed, once
        the checks above have let the spell through (code review,

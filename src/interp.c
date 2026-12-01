@@ -2340,7 +2340,7 @@ bool check_social( CHAR_DATA *ch, char *command, char *argument )
     if ( !found )
 	return false;
 
-    if ( !IS_NPC(ch) && IS_SET(ch->comm, COMM_NOEMOTE) )
+    if ( !IS_NPC(ch) && COMM_BARRED(ch, COMM_NOEMOTE) )
     {
 	send_to_char( "You are anti-social!\n\r", ch );
 	return true;

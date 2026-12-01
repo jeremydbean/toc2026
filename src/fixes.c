@@ -295,6 +295,68 @@ static bool fix_hyrule_piece_credit( CHAR_DATA *ch )
     return true;
 }
 
+/*
+ * Shout bans saved before COMM_SHOUTBAN (2026-12-01). Until then
+ * COMM_NOSHOUT was both staff NOSHOUT's ban and the player's own SHOUT
+ * typed alone, and since then it is only the second, so a ban saved
+ * earlier could be lifted by typing SHOUT. Not every one is a ban, and
+ * nothing the game keeps records who set it: NOSHOUT wrote no ledger or
+ * penalty line, and the WARN and jail records do not mention shouts. What
+ * does tell is the bits staff alone set (review, 2026-12-01):
+ *  - COMM_MUTE: MUTE set NOSHOUT along with it;
+ *  - COMM_NOTELL or COMM_NOEMOTE: only NOTELL, NOEMOTE and MUTE set them;
+ *  - COMM_NOCHANNELS, unless a sentence imposed it (JAIL set it, and a
+ *    sentence from before JailInfo cannot say whether it did).
+ * With any of them the bit is taken for the ban: COMM_SHOUTBAN, and the
+ * shouts-off setting the player never chose is cleared (the old bit kept
+ * them from hearing shouts as well). With none it is kept as the player's
+ * own setting -- one plain NOSHOUT looks exactly like it -- and the log
+ * and online staff are told, once, so a ban can be given again.
+ */
+static bool fix_shout_ban_bit( CHAR_DATA *ch )
+{
+    char buf[MAX_STRING_LENGTH];
+    char evidence[64];          /* " mute notell noemote nochannels" */
+    bool jail_may_own;
+
+    if ( IS_NPC(ch) || ch->pcdata == NULL
+    ||   !IS_SET(ch->comm, COMM_NOSHOUT) || IS_SET(ch->comm, COMM_SHOUTBAN) )
+        return false;
+
+    jail_may_own = is_jailed( ch )
+        && ( ch->pcdata->jail_added & ( JAIL_ADDED_NOCHANNELS | JAIL_LEGACY ) );
+    evidence[0] = '\0';
+    if ( IS_SET(ch->comm, COMM_MUTE) )
+        toc_strlcat( evidence, " mute", sizeof(evidence) );
+    if ( IS_SET(ch->comm, COMM_NOTELL) )
+        toc_strlcat( evidence, " notell", sizeof(evidence) );
+    if ( IS_SET(ch->comm, COMM_NOEMOTE) )
+        toc_strlcat( evidence, " noemote", sizeof(evidence) );
+    if ( IS_SET(ch->comm, COMM_NOCHANNELS) && !jail_may_own )
+        toc_strlcat( evidence, " nochannels", sizeof(evidence) );
+
+    if ( evidence[0] == '\0' )
+    {
+        snprintf( buf, sizeof(buf),
+                  "Shout ban check: %s has shouts off and no other restriction, "
+                  "kept as their own setting; if it was a NOSHOUT, give it again.",
+                  ch->name );
+        log_string( buf );
+        wizinfo( buf, LEVEL_IMMORTAL );
+        return false;
+    }
+
+    REMOVE_BIT( ch->comm, COMM_NOSHOUT );
+    SET_BIT( ch->comm, COMM_SHOUTBAN );
+    snprintf( buf, sizeof(buf),
+              "Shout ban: %s's saved NOSHOUT stood with%s; it is the staff shout ban now.",
+              ch->name, evidence );
+    log_string( buf );
+    send_to_char( "{0BA correction:{00 the shout ban staff placed on you stays; "
+                  "SHOUT on its own now only turns hearing shouts off and on.\n\r", ch );
+    return true;
+}
+
 static const PLAYER_FIX player_fixes[] =
 {
     /* Creation gave every new non-mage the mage's starting groups,
@@ -340,6 +402,12 @@ static const PLAYER_FIX player_fixes[] =
        Staff skip without marking; the function gives mortals only. */
     { "20261123-hyrule-piece-credit", "Hyrule boss and chest achievements a held piece proves",
       fix_hyrule_piece_credit, false },
+    /* A shout ban saved in COMM_NOSHOUT, before COMM_SHOUTBAN: moved to
+       the new bit where the file shows staff set it, kept as the player's
+       setting and named to staff where it does not. Staff too: an
+       immortal can be shout-banned by a higher one. */
+    { "20261201-shout-ban", "a shout ban saved in the old shouts-off bit",
+      fix_shout_ban_bit, true },
 };
 
 #define PLAYER_FIX_COUNT ( (int)( sizeof(player_fixes) / sizeof(player_fixes[0]) ) )

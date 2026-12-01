@@ -5606,9 +5606,10 @@ expiry of a timer staff set). `wiki/operator-guide.md` has the command.
   whole character); `JailInfo <since> <added> <by>` is written only while
   jailed: `JAIL_ADDED_NOCHANNELS`/`NOTITLE` say which restriction this
   sentence turned on (it turns on only what was off), and the release
-  takes off only those. NOCHANNELS, NOTITLE or MUTE toggled by staff
+  takes off only those. NOCHANNELS or NOTITLE toggled by staff
   during a sentence clear the matching bit (`jail_restriction_touched`):
-  from then on it is theirs. Jail never touches the title, WARNED or
+  from then on it is theirs. MUTE is its own bit (2026-12-01) and touches
+  neither. Jail never touches the title, WARNED or
   EXCON (it overwrote the title with " . (JAILED)", cleared both flags,
   and release wrote "the Jailbird." and cleared every channel ban).
 - **Migration**: a file with `PLR_JAILED` and no `JailInfo` is
@@ -8553,3 +8554,11 @@ When the owner asks about bug reports, typos or ideas:
   - `afk_escape_attack(victim, attacker)` in `act_comm.c` is called at the top of `multi_hit` (before the swings, because a parried blow never reaches `damage()`). It is also called in `damage()` in place of the ordinary wimpy check, for spells.
   - For FLEE it calls `set_fighting` first if the victim is not fighting yet, then runs the normal `do_flee` or `do_recall`. AFK stays on.
   - `tests/test_afk_escape.py`.
+
+## Staff restrictions, old shout bans and the rank rule (Dec 1, 2026)
+- **Each restriction is its own bit, and MUTE is one of them.** NOCHANNELS, NOTELL, NOSHOUT (`COMM_SHOUTBAN`), NOEMOTE and MUTE (`COMM_MUTE`) are set and cleared only by their own command. MUTE used to set the other four and UNMUTE cleared them, so NOSHOUT, MUTE, UNMUTE lifted the shout ban. Every check those bits guard asks `COMM_BARRED(ch, bit)` (merc.h: the bit or MUTE): say, shout, yell, tell, reply, gtell, every channel (`channel_may_speak`, gossip, question, music), emote and socials. A new speech path asks `COMM_BARRED` for the bit that fits. `tests/test_review_regressions.py` sweeps act_comm.c and interp.c for a check that does not.
+- **An old mute keeps its four bits through UNMUTE.** A file muted before 2026-12-01 carries NOCHANNELS, NOTELL, the shout ban and NOEMOTE beside `COMM_MUTE`, and nothing says which staff set on their own. UNMUTE leaves them, as it leaves one set separately, and tells staff which are still set ("Still set on X, each lifted by its own command: ..."). Erring that way keeps a restriction staff meant; the other way silently lifts one.
+- **Old shout bans: evidence, not a blanket conversion.** `COMM_NOSHOUT` was both the ban and SHOUT-alone's shouts-off until b66e84967; it is only the second now. Nothing on file records who set it: NOSHOUT writes no ledger, warning or penalty line (the recovery ledger is snapshots; WARN's `WarnLog` and jail's `JailInfo` do not mention shouts), and the command log is bounded and on the host. The bits only staff set are the evidence: `COMM_MUTE` (MUTE set NOSHOUT with it), `COMM_NOTELL`, `COMM_NOEMOTE`, and `COMM_NOCHANNELS` unless a sentence may have set it (`JAIL_ADDED_NOCHANNELS` or `JAIL_LEGACY`). The login fix `20261201-shout-ban` (fixes.c, staff too) moves NOSHOUT to `COMM_SHOUTBAN` when any is set, clears the shouts-off the player never chose, tells them, and logs "Shout ban: X's saved NOSHOUT stood with ...". A plain NOSHOUT alone is indistinguishable from the preference, so it is kept and logged and WIZINFOed once ("Shout ban check: X has shouts off ...") for staff to re-issue NOSHOUT. The fix id is the one-time marker; it runs at login, before the player can type SHOUT, which is the only way the old bit could be lifted.
+- **`victim_outranks` is `rank_protects`.** act_wiz.c's helper for DISCONNECT, TRANSFER (and ALL), DRAG, DUEL, GATHER, STRING CHAR, EMPOWER, TITANIC, ITRANS and DUMP compared trust with `>`, so equal-rank staff below implementor could act on each other. It now resolves a switched victim to the original, exempts mobiles nobody is in and the caller's own body, and returns `rank_protects( ch, who )`: equal ranks protected below implementor, implementors exempt among peers, the founder protected from everyone else.
+- **A hostile spell changes nothing before its checks.** SLOW took `OFF_FAST` before `is_safe_spell`; it is after now, with the self/groupmate haste branch still first.
+- **A pet that travels leaves its fight.** EARTH TRAVEL, GATE and ASTRAL WALK call `stop_fighting( ch->pet, true )` before `char_from_room`, as RECALL does; the pet arrived still fighting someone left behind and `set_fighting` refused it any new fight until the next combat round tidied up.

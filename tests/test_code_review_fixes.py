@@ -89,7 +89,10 @@ class SourceTests(unittest.TestCase):
         noshout = function_body(wiz, "void do_noshout(")
         self.assertNotIn("COMM_NOSHOUT", noshout)
         mute = function_body(wiz, "void do_mute(")
-        self.assertIn("SET_BIT( victim->comm, COMM_SHOUTBAN );", mute)
+        # MUTE is its own bit since the second review (2026-12-01) and
+        # bars shouting through COMM_BARRED; it sets neither shout bit.
+        self.assertIn("SET_BIT( victim->comm, COMM_MUTE );", mute)
+        self.assertNotIn("SET_BIT( victim->comm, COMM_SHOUTBAN );", mute)
         self.assertNotIn("SET_BIT( victim->comm, COMM_NOSHOUT );", mute)
 
     def test_slow_checks_safety_before_taking_haste_from_a_stranger(self) -> None:

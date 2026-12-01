@@ -8,6 +8,25 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-01 -- review of the review fixes
+
+- Old shout bans: before today a staff NOSHOUT and a player's own shouts-off
+  were one flag. At each player's next login (login fix
+  `20261201-shout-ban`) an old one becomes the ban when MUTE, NOTELL,
+  NOEMOTE or a NOCHANNELS that no jail sentence set stands beside it;
+  otherwise it stays the player's setting and the log names them once
+  ("Shout ban check") so staff can give NOSHOUT again.
+- MUTE is its own flag: it no longer sets NOCHANNELS, NOTELL, the shout ban
+  and NOEMOTE, and UNMUTE no longer clears them, so NOSHOUT, MUTE, UNMUTE
+  keeps the shout ban. Everything those flags stop, MUTE stops too. UNMUTE
+  names any still set (an old mute carries all four).
+- Equal-rank staff below implementor can no longer DISCONNECT, TRANSFER,
+  DRAG, DUEL, GATHER, STRING CHAR, EMPOWER, TITANIC, ITRANS or DUMP each
+  other: those commands follow the same rank rule as the rest.
+- A refused SLOW no longer takes a fast mobile's speed.
+- EARTH TRAVEL, GATE and ASTRAL WALK end the pet's fight before taking it
+  along; it arrived still fighting whoever it left behind.
+
 ### 2026-12-01 -- Dawn for every guild, ventriloquate, traitors, the greeting
 
 - Dawn the Wand Maker sells to any guild but stood inside the University,

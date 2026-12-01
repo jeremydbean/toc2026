@@ -2318,6 +2318,13 @@ typedef struct hyrule_dungeon_gate
    player lifted the ban by typing SHOUT. */
 #define COMM_SHOUTBAN           (ee)
 
+/* Whether a staff restriction bars this: the bit itself, or MUTE. MUTE is
+   COMM_MUTE alone and refuses everything the separate restrictions do
+   (NOCHANNELS, NOTELL, the shout ban, NOEMOTE), so MUTE and UNMUTE never
+   touch a restriction staff set on its own (review, 2026-12-01). */
+#define COMM_BARRED(ch, bit)    ( IS_SET((ch)->comm, (bit)) \
+                               || IS_SET((ch)->comm, COMM_MUTE) )
+
 #define IS_QUESTOR(ch)          (IS_SET((ch)->act, PLR_QUESTOR ) )
 
 /* Prototype for mob action data. */

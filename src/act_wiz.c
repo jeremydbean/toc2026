@@ -109,24 +109,30 @@ void edit_exit( CHAR_DATA *ch, char *argument );
 extern	char 	*initial	args( ( const char *str ) );
 
 /*
- * Whether a player victim outranks the staff member acting on them: the
+ * Whether rank shields a player from the staff member acting on them: the
  * commands that move, disconnect, empower or rewrite a player refuse then
- * (code review, 2026-12-01). A mobile is never refused; a mobile someone
- * has switched into answers for the switcher (get_trust does).
+ * (code review, 2026-12-01). The rule is rank_protects's -- an equal rank
+ * is protected below implementor, implementors may act on their peers, and
+ * nobody but the founder acts on the founder -- asked of the player
+ * behind a switched mobile. It compared with `>` at first, so equal-rank
+ * staff could DISCONNECT, TRANSFER or DRAG each other (review,
+ * 2026-12-01). A mobile nobody is in is never shielded, and neither is
+ * the caller's own body.
  */
 static bool victim_outranks( CHAR_DATA *ch, CHAR_DATA *victim )
 {
     CHAR_DATA *who;
+    CHAR_DATA *me;
 
     if ( ch == NULL || victim == NULL || victim == ch )
         return false;
     who = ( victim->desc != NULL && victim->desc->original != NULL )
         ? victim->desc->original : victim;
-    if ( IS_NPC(who) || who == ch )
+    me = ( ch->desc != NULL && ch->desc->original != NULL )
+        ? ch->desc->original : ch;
+    if ( IS_NPC(who) || who == me )
         return false;
-    if ( is_creator_founder( who ) && !is_creator_founder( ch ) )
-        return true;
-    return get_trust( who ) > get_trust( ch );
+    return rank_protects( ch, who );
 }
 
 void do_explode( CHAR_DATA *ch, char *argument)
@@ -10027,27 +10033,47 @@ void do_mute( CHAR_DATA *ch, char *argument )
         return;
     }
 
-    jail_restriction_touched( victim, COMM_NOCHANNELS );
+    /*
+     * MUTE is COMM_MUTE and nothing else (review, 2026-12-01): every check
+     * NOCHANNELS, NOTELL, the shout ban and NOEMOTE guard refuses under it
+     * too (COMM_BARRED), so a restriction staff set on its own outlives a
+     * MUTE and its UNMUTE. It used to set and then clear all four, and
+     * NOSHOUT, MUTE, UNMUTE lifted the shout ban. A mute saved before this
+     * carries the four beside COMM_MUTE; UNMUTE leaves them, as it would
+     * one staff set, and names them for staff to lift one at a time.
+     */
     if ( IS_SET(victim->comm, COMM_MUTE) )
     {
+        static const struct { long bit; const char *command; } left[] =
+        {
+            { COMM_NOCHANNELS, "nochannels" }, { COMM_NOTELL, "notell" },
+            { COMM_SHOUTBAN, "noshout" },      { COMM_NOEMOTE, "noemote" },
+        };
+        char still[64];         /* " nochannels notell noshout noemote" */
+        size_t i;
+
         REMOVE_BIT( victim->comm, COMM_MUTE );
-        REMOVE_BIT( victim->comm, COMM_NOCHANNELS );
-        REMOVE_BIT( victim->comm, COMM_NOTELL );
-        REMOVE_BIT( victim->comm, COMM_SHOUTBAN );
-        /* Older mutes set the shouts-off preference; clear it as before. */
-        REMOVE_BIT( victim->comm, COMM_NOSHOUT );
-        REMOVE_BIT( victim->comm, COMM_NOEMOTE );
         send_to_char( "The silence lifts -- you can speak again.\n\r", victim );
         snprintf( buf, sizeof(buf), "Mute removed from %s.\n\r", victim->name );
         send_to_char( buf, ch );
+        still[0] = '\0';
+        for ( i = 0; i < sizeof(left) / sizeof(left[0]); i++ )
+            if ( IS_SET(victim->comm, left[i].bit) )
+            {
+                toc_strlcat( still, " ", sizeof(still) );
+                toc_strlcat( still, left[i].command, sizeof(still) );
+            }
+        if ( still[0] != '\0' )
+        {
+            snprintf( buf, sizeof(buf),
+                      "Still set on %s, each lifted by its own command:%s.\n\r",
+                      victim->name, still );
+            send_to_char( buf, ch );
+        }
     }
     else
     {
         SET_BIT( victim->comm, COMM_MUTE );
-        SET_BIT( victim->comm, COMM_NOCHANNELS );
-        SET_BIT( victim->comm, COMM_NOTELL );
-        SET_BIT( victim->comm, COMM_SHOUTBAN );
-        SET_BIT( victim->comm, COMM_NOEMOTE );
         send_to_char( "The gods have silenced you -- you cannot speak!\n\r", victim );
         snprintf( buf, sizeof(buf), "%s has been muted.\n\r", victim->name );
         send_to_char( buf, ch );
