@@ -4105,6 +4105,14 @@ static bool train_once( CHAR_DATA *ch, char *argument )
 	return false;
     }
 
+    /* Trainers refuse a traitor, as guildmasters do at PRACTICE and GAIN
+       (help review, 2026-12-01: only PRACTICE refused one). */
+    if ( !IS_NPC(ch) && IS_SET(ch->act, PLR_TRAITOR) )
+    {
+	act( "$n tells you 'I don't train TRAITORS!!!'", mob, NULL, ch, TO_VICT );
+	return false;
+    }
+
     if ( argument[0] == '\0' )
     {
         snprintf( buf, sizeof(buf), "You have %d training sessions.\n\r", ch->train );

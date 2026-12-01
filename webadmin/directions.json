@@ -5024,46 +5024,6 @@
    "rooms_away": 11
   },
   {
-   "name": "Dawn the Wand Maker (University of Magic)",
-   "role": "guildmaster",
-   "class": "any",
-   "guild": "any",
-   "members_only": "mage",
-   "who": "members of the mage guild",
-   "learners": "anyone",
-   "place": "University of Magic",
-   "keywords": "dawn wandmaker gm trainer guildmaster practice gain teacher train stats mage mages magic magician wizard university",
-   "mob": 40,
-   "teaches": [
-    "wands",
-    "staves",
-    "scrolls",
-    "scribe",
-    "earthquake",
-    "plague",
-    "harm",
-    "major globe",
-    "vortex"
-   ],
-   "gains": [
-    "arcane studies",
-    "scribe"
-   ],
-   "trains": true,
-   "room": "Wand and Staff Maker's shop.",
-   "vnum": 4329,
-   "commands": "r n 2;r w 2;r n 4;e;r n 2;e",
-   "steps": [
-    "north x2",
-    "west x2",
-    "north x4",
-    "east",
-    "north x2",
-    "east"
-   ],
-   "rooms_away": 12
-  },
-  {
    "name": "Kilar the mad magician (University of Magic)",
    "role": "guildmaster",
    "class": "other",
@@ -6539,7 +6499,8 @@
     "spiritual hammer",
     "flamestrike",
     "locate object",
-    "infravision"
+    "infravision",
+    "resurrection"
    ],
    "gains": [
     "night vision"
@@ -6552,6 +6513,45 @@
     "west x4"
    ],
    "rooms_away": 4
+  },
+  {
+   "name": "Dawn the Wand Maker (City of Dresden)",
+   "role": "guildmaster",
+   "class": "any",
+   "guild": "any",
+   "members_only": "",
+   "who": "anyone",
+   "learners": "anyone",
+   "place": "City of Dresden",
+   "keywords": "dawn wandmaker gm trainer guildmaster practice gain teacher train stats",
+   "mob": 40,
+   "teaches": [
+    "wands",
+    "staves",
+    "scrolls",
+    "scribe",
+    "earthquake",
+    "plague",
+    "harm",
+    "major globe",
+    "vortex",
+    "ventriloquate"
+   ],
+   "gains": [
+    "arcane studies",
+    "scribe",
+    "ventriloquate"
+   ],
+   "trains": true,
+   "room": "Outside the doors to the University of Magic.",
+   "vnum": 4319,
+   "commands": "r n 2;r w 2;n",
+   "steps": [
+    "north x2",
+    "west x2",
+    "north"
+   ],
+   "rooms_away": 5
   },
   {
    "name": "Magician (City of Dresden)",

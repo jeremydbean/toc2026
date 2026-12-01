@@ -8,6 +8,16 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-01 -- Dawn for every guild, ventriloquate, traitors, the greeting
+
+- Dawn the Wand Maker sells to any guild but stood inside the University,
+  which only mages may enter; she now stands outside its south doors (room
+  4319), and WALKTO DAWN goes there.
+- Ventriloquate had class levels and no seller: Dawn sells it as the
+  one-spell TRICKERY group.
+- Trainers refuse a TRAITOR at GAIN and TRAIN, not only PRACTICE.
+- GREETING no longer lists the original implementors' old e-mail addresses.
+
 ### 2026-12-01 -- bugs the help review found in the code
 
 - A staff shout ban (NOSHOUT, MUTE) has its own flag: it shared the bit

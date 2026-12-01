@@ -27,14 +27,14 @@ CLASSES = ["mage", "cleric", "thief", "warrior", "monk", "necro"]
 # gives: necromancers only, M/M only, C/C only, rope trick's own list,
 # "not available to players", a remort gift, the thieves' guild, or phase.
 EXPECTED_UNTAUGHT = {
-    "mage": {"ventriloquate", "shadowmeld", "vampiric touch", "phase",
+    "mage": {"shadowmeld", "vampiric touch", "phase",
              "word of recall", "tentacles", "trap the soul"},
-    "cleric": {"shadowmeld", "ventriloquate", "vampiric touch", "fire shield",
+    "cleric": {"shadowmeld", "vampiric touch", "fire shield",
                "frost shield", "mass invis", "phase", "blizzard", "tentacles",
                "trap the soul"},
-    "thief": {"ventriloquate", "shadowmeld", "phase", "mass invis",
+    "thief": {"shadowmeld", "phase", "mass invis",
               "vampiric touch", "word of recall", "rope trick"},
-    "warrior": {"shadowmeld", "ventriloquate", "phase", "word of recall",
+    "warrior": {"shadowmeld", "phase", "word of recall",
                 "vampiric touch", "mass invis", "rope trick"},
     "monk": {"shadowmeld", "sleight of hand", "lore", "phase"},
     "necro": {"shadowmeld", "phase"},
@@ -174,7 +174,7 @@ class ClassSkillCoverageLiveTests(unittest.TestCase):
     def test_gains_and_the_globe(self) -> None:
         with LiveMud() as mud:
             # A mage in the thieves' guild buys arcane studies from Dawn.
-            self.make(mud, "Zarcane", Cla=0, Gui=2, Levl=30, Trai=40, Room=4329)
+            self.make(mud, "Zarcane", Cla=0, Gui=2, Levl=30, Trai=40, Room=4319)
             # Anyone buys despair from Rakar.
             self.make(mud, "Zdespair", Cla=3, Gui=3, Levl=30, Trai=40, Room=2405)
             # A mage under armor cannot raise a globe over it.

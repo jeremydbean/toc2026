@@ -822,12 +822,13 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	}
     },
 
-    {   /* 21 Wand shop guy. Put him somewhere in dresden. wandering shop */
+    {   /* 21 Dawn the Wand Maker: outside the University's south doors
+	   (room 4319), where every guild can reach her (2026-12-01) */
 	40,     CLASS_ANY,     GUILD_ANY,
 	{
 	"wands",        "staves",	"scrolls",	"scribe",
 	"earthquake",   "plague",       "harm",         "major globe",
-	"vortex"
+	"vortex",       "ventriloquate"
 	},
 	{
 	  "arcane studies",
@@ -835,7 +836,10 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	     teaches scrolls to everyone, so she teaches writing them too
 	     (2026-10-04). Classes whose level for it is out of reach are
 	     refused by GAIN as usual. */
-	  "scribe"
+	  "scribe",
+	  /* Ventriloquate had class levels and no seller, so nobody could
+	     learn it (help review, 2026-12-01). */
+	  "trickery"
 	}
     },
     {   /* 22 Librarian */
@@ -4341,6 +4345,16 @@ const   struct  group_type      group_table     [MAX_GROUP]     =
 	"night vision",           { 1, 1, 2, 2, -1, -1 },
 	{
 	  "infravision"
+	}
+    },
+
+    /* Ventriloquate had class levels and no group, so nobody could learn
+       it; GAIN sells spells only in groups (help review, 2026-12-01).
+       Dawn the Wand Maker sells it to any guild. */
+    {
+	"trickery",               { 1, 1, 2, 2, -1, -1 },
+	{
+	  "ventriloquate"
 	}
     },
 };

@@ -4333,7 +4333,7 @@ void do_practice(CHAR_DATA *ch, char *argument)
 
     if ( IS_SET(ch->act, PLR_TRAITOR) )
     {
-	act("The $n tells you 'I don't train TRAITORS!!!.'",
+	act("$n tells you 'I don't train TRAITORS!!!'",
 		      gm, NULL, ch, TO_VICT);
 	return;
     }

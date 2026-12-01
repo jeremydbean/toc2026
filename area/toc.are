@@ -91,11 +91,10 @@ Killuminati   ( '))          |__>--<__|    /
       ,( ( ((, ))               --_->--<Tzu_/
 
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Welcome and Enjoy your Stay! Your Implementors are: Soulcrusher, Blackbird,
-Eclipse and Ungrim, we can be found at soul@kersur.net, armavirum@wxs.nl,
-belial@starlink.com and protaeseus@eudoramail.com.
-Times of Chaos (2018) is being maintained & hosted at timesofchaos.com:9000
-by Killuminati, whom you can reach at support@timesofchaos.com.
+Welcome and enjoy your stay!  Times of Chaos was built by Soulcrusher,
+Blackbird, Eclipse and Ungrim, and is maintained and hosted at
+timesofchaos.com:9000 by Killuminati.  Questions, bugs or ideas: once you
+are in, type BUG, TYPO or IDEA, or visit timesofchaos.com.
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 This mud is based on Dragons Legends and Lore (ROM 2.3).
 DikuMUD (C) 1990-1991 by Hans Staerfeldt, Katja Nyboe, Tom Madsen, Michael
@@ -741,6 +740,7 @@ other classes in that guild, and necromancers.
   ELEMENTAL     ENCHANTMENT    ENHANCEMENT    HARMFUL
   HEALING       LIFE-UNDEATH   MALADICTIONS   PROTECTIVE
   TRANSPORT     WEATHERSPELLS  NIGHT VISION   ARCANE STUDIES
+  TRICKERY
 
 Each of those pages names a group's versions.  HELP GROUP <name> -- for
 example HELP GROUP GUILD ATTACK -- lists that group's spells and what it
@@ -888,6 +888,17 @@ HELP GROUP NIGHT VISION shows what it costs you.
 See also: INFRAVISION, ENHANCEMENT, SPELLGROUP, GAIN
 ~
 
+-1 TRICKERY~
+Trickery holds one spell, ventriloquate.  Any mage, cleric, thief or
+warrior can buy it, whatever their guild, from Dawn the Wand Maker
+outside the University's south doors (WALKTO DAWN), who practises the
+spell too.
+
+HELP GROUP TRICKERY shows what it costs you.
+
+See also: VENTRILOQUATE, SPELLGROUP, GAIN
+~
+
 -1 HARMFUL~
 Harmful spells (cause serious, cause critical):
 
@@ -928,8 +939,8 @@ See also: SPELLGROUP, NECROMANCER, CREATE SKELETON
 Arcane studies holds spells from other classes' groups -- earthquake,
 plague, harm, major globe and vortex -- for mages, thieves and warriors.
 You learn each at the level its own page gives for your class.  Dawn the
-Wand Maker sells it in the University of Magic, which only members of
-the mages' guild may enter.
+Wand Maker sells it to any guild, outside the University of Magic's
+south doors (WALKTO DAWN).
 
 HELP GROUP ARCANE STUDIES shows what it costs you.
 
@@ -1304,10 +1315,10 @@ title              tk                 to hit             tocgui
 topten             torment            track              train
 trainers           training           traitor            transfusion
 transport          transportation     trap               trap the soul
-traps              travel             treasure goblin    triforce
-trip               trophy             turkey             turn
-tutorial           two handed         two-handed         typo
-unalias            university         university of magic
+traps              travel             treasure goblin    trickery
+triforce           trip               trophy             turkey
+turn               tutorial           two handed         two-handed
+typo               unalias            university         university of magic
 unlock             up                 use                valley elf
 value              vampiric touch     vampiric weapon    vengeance
 vengence           ventriloquate      vesh               vile

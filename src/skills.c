@@ -108,6 +108,12 @@ void do_gain(CHAR_DATA *ch, char *argument)
 	return;
     }
 
+    /* As at PRACTICE: a guildmaster sells nothing to a traitor. */
+    if ( IS_SET(ch->act, PLR_TRAITOR) )
+    {
+	act("$n tells you 'I don't train TRAITORS!!!'", trainer, NULL, ch, TO_VICT);
+	return;
+    }
 
     one_argument(argument,arg);
 

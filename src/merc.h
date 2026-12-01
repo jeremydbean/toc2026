@@ -304,7 +304,7 @@ typedef enum
 #define AFK_RECENT 6            /* commands remembered; repeats of these are not play */
 #define AUTO_AFK_SECS 600        /* no new command this long: marked AFK */
 #define TRAIL_LEN               10
-#define MAX_GROUP               58
+#define MAX_GROUP               59
 #define OBJ_UPDATE_EXTRACT_MAX  4096
 #define MAX_IN_GROUP            20
 #define MAX_CLASS               6
