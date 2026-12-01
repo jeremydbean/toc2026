@@ -4365,6 +4365,7 @@ char *comm_bit_name(long comm_flags)
     if (comm_flags & COMM_COMBINE       ) toc_strlcat( buf, " combine", sizeof(buf) );
     if (comm_flags & COMM_NOEMOTE       ) toc_strlcat( buf, " no_emote", sizeof(buf) );
     if (comm_flags & COMM_NOSHOUT       ) toc_strlcat( buf, " no_shout", sizeof(buf) );
+    if (comm_flags & COMM_SHOUTBAN      ) toc_strlcat( buf, " shout_ban", sizeof(buf) );
     if (comm_flags & COMM_NOTELL        ) toc_strlcat( buf, " no_tell", sizeof(buf) );
     if (comm_flags & COMM_NOCHANNELS    ) toc_strlcat( buf, " no_channels", sizeof(buf) );
 

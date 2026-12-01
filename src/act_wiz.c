@@ -108,6 +108,27 @@ void edit_desc( CHAR_DATA *ch, char *argument );
 void edit_exit( CHAR_DATA *ch, char *argument );
 extern	char 	*initial	args( ( const char *str ) );
 
+/*
+ * Whether a player victim outranks the staff member acting on them: the
+ * commands that move, disconnect, empower or rewrite a player refuse then
+ * (code review, 2026-12-01). A mobile is never refused; a mobile someone
+ * has switched into answers for the switcher (get_trust does).
+ */
+static bool victim_outranks( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    CHAR_DATA *who;
+
+    if ( ch == NULL || victim == NULL || victim == ch )
+        return false;
+    who = ( victim->desc != NULL && victim->desc->original != NULL )
+        ? victim->desc->original : victim;
+    if ( IS_NPC(who) || who == ch )
+        return false;
+    if ( is_creator_founder( who ) && !is_creator_founder( ch ) )
+        return true;
+    return get_trust( who ) > get_trust( ch );
+}
+
 void do_explode( CHAR_DATA *ch, char *argument)
 {
   char arg1[MAX_INPUT_LENGTH];
@@ -136,7 +157,7 @@ void do_explode( CHAR_DATA *ch, char *argument)
   {
     if( arg2[0] == '\0')
     {
-	send_to_char("Syntax: explode container <container name> <area #>.\n\r",ch);
+	send_to_char("Syntax: explode container <container name>\n\r",ch);
 	return;
     }
     /* check to see if ch has the container, and set as obj if is */
@@ -210,7 +231,8 @@ void do_explode( CHAR_DATA *ch, char *argument)
    {
     if(!is_name( arg1, "room" ) )
     {
-	 send_to_char("Syntax: explode room <area #>.\n\r",ch);
+	 send_to_char("Syntax: explode room\n\r",ch);
+	 send_to_char("        explode container <container name>\n\r",ch);
 	 return;
     }
 
@@ -245,7 +267,8 @@ void do_explode( CHAR_DATA *ch, char *argument)
    }
    else
    {
-	 send_to_char("Syntax: explode room <area #>.\n\r",ch);
+	 send_to_char("Syntax: explode room\n\r",ch);
+	 send_to_char("        explode container <container name>\n\r",ch);
 	 return;
    }
   }
@@ -743,6 +766,12 @@ void do_disconnect( CHAR_DATA *ch, char *argument )
 	return;
     }
 
+    if ( victim_outranks( ch, victim ) )
+    {
+	send_to_char( "You failed.\n\r", ch );
+	return;
+    }
+
     if ( victim->desc == NULL )
     {
 	act( "$N doesn't have a descriptor.", ch, NULL, victim, TO_CHAR );
@@ -1107,7 +1136,8 @@ void do_transfer( CHAR_DATA *ch, char *argument )
             if ( d->connected == CON_PLAYING
             &&   d->character != ch
             &&   d->character->in_room != NULL
-            &&   can_see( ch, d->character ) )
+            &&   can_see( ch, d->character )
+            &&   !victim_outranks( ch, d->character ) )
             {
                 snprintf( buf, sizeof(buf), "%s %s", d->character->name, arg2 );
                 do_transfer( ch, buf );
@@ -1149,6 +1179,12 @@ void do_transfer( CHAR_DATA *ch, char *argument )
     if ( victim->in_room == NULL )
     {
 	send_to_char( "They are in limbo.\n\r", ch );
+	return;
+    }
+
+    if ( victim_outranks( ch, victim ) )
+    {
+	send_to_char( "You failed.\n\r", ch );
 	return;
     }
 
@@ -1272,6 +1308,12 @@ void do_gather( CHAR_DATA *ch, char *argument )
       if ( ( victim = get_char_world( ch, arg2 ) ) == NULL )
       {
 	send_to_char( "They aren't here.\n\r", ch );
+	return;
+      }
+
+      if ( victim_outranks( ch, victim ) )
+      {
+	send_to_char( "You failed.\n\r", ch );
 	return;
       }
 
@@ -4218,16 +4260,16 @@ void do_noshout( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    if ( IS_SET(victim->comm, COMM_NOSHOUT) )
+    if ( IS_SET(victim->comm, COMM_SHOUTBAN) )
     {
-	REMOVE_BIT(victim->comm, COMM_NOSHOUT);
+	REMOVE_BIT(victim->comm, COMM_SHOUTBAN);
 	send_to_char( "You can shout again.\n\r", victim );
 	snprintf(buf, sizeof(buf),"NO_SHOUT flag removed from %s.\n\r",victim->name);
 	send_to_char( buf, ch );
     }
     else
     {
-	SET_BIT(victim->comm, COMM_NOSHOUT);
+	SET_BIT(victim->comm, COMM_SHOUTBAN);
 	send_to_char( "You can't shout!\n\r", victim );
 	snprintf(buf, sizeof(buf),"NO_SHOUT flag set on %s.\n\r",victim->name);
 	send_to_char( buf, ch );
@@ -5787,6 +5829,12 @@ void do_string( CHAR_DATA *ch, char *argument )
 	if ( ( victim = get_char_world( ch, arg1 ) ) == NULL )
 	{
 	    send_to_char( "They aren't here.\n\r", ch );
+	    return;
+	}
+
+	if ( victim_outranks( ch, victim ) )
+	{
+	    send_to_char( "You failed.\n\r", ch );
 	    return;
 	}
 
@@ -9216,7 +9264,8 @@ void do_bowl( CHAR_DATA *ch, char *argument )
             && ( victim = d->character ) != NULL
             &&   !IS_NPC(victim)
             &&   victim->in_room != NULL
-            &&   victim != ch) {
+            &&   victim != ch
+            &&   !victim_outranks( ch, victim ) ) {
 
 	    stupid_stuff = number_range(1,4);
 	    location = get_random_room(victim);
@@ -9270,6 +9319,11 @@ void do_bowl( CHAR_DATA *ch, char *argument )
 
     if( IS_NPC(victim) ) {
 	send_to_char("You can't bowl a mob silly.\n\r",ch);
+	return;
+    }
+
+    if ( victim_outranks( ch, victim ) ) {
+	send_to_char("You failed.\n\r",ch);
 	return;
     }
 
@@ -9403,7 +9457,8 @@ void do_itrans( CHAR_DATA *ch, char *argument )
 	    if ( d->connected == CON_PLAYING
 	    &&   d->character != ch
 	    &&   d->character->in_room != NULL
-	    &&   can_see( ch, d->character ) )
+	    &&   can_see( ch, d->character )
+	    &&   !victim_outranks( ch, d->character ) )
 	    {
                 char buf[MAX_STRING_LENGTH];
                 snprintf( buf, sizeof(buf), "%s %s", d->character->name, arg2 );
@@ -9444,6 +9499,12 @@ void do_itrans( CHAR_DATA *ch, char *argument )
     if ( victim->in_room == NULL )
     {
 	send_to_char( "They are in limbo.\n\r", ch );
+	return;
+    }
+
+    if ( victim_outranks( ch, victim ) )
+    {
+	send_to_char( "You failed.\n\r", ch );
 	return;
     }
 
@@ -9972,6 +10033,8 @@ void do_mute( CHAR_DATA *ch, char *argument )
         REMOVE_BIT( victim->comm, COMM_MUTE );
         REMOVE_BIT( victim->comm, COMM_NOCHANNELS );
         REMOVE_BIT( victim->comm, COMM_NOTELL );
+        REMOVE_BIT( victim->comm, COMM_SHOUTBAN );
+        /* Older mutes set the shouts-off preference; clear it as before. */
         REMOVE_BIT( victim->comm, COMM_NOSHOUT );
         REMOVE_BIT( victim->comm, COMM_NOEMOTE );
         send_to_char( "The silence lifts -- you can speak again.\n\r", victim );
@@ -9983,7 +10046,7 @@ void do_mute( CHAR_DATA *ch, char *argument )
         SET_BIT( victim->comm, COMM_MUTE );
         SET_BIT( victim->comm, COMM_NOCHANNELS );
         SET_BIT( victim->comm, COMM_NOTELL );
-        SET_BIT( victim->comm, COMM_NOSHOUT );
+        SET_BIT( victim->comm, COMM_SHOUTBAN );
         SET_BIT( victim->comm, COMM_NOEMOTE );
         send_to_char( "The gods have silenced you -- you cannot speak!\n\r", victim );
         snprintf( buf, sizeof(buf), "%s has been muted.\n\r", victim->name );
@@ -10026,6 +10089,12 @@ void do_drag( CHAR_DATA *ch, char *argument )
     if ( victim == ch )
     {
         send_to_char( "You can't drag yourself.\n\r", ch );
+        return;
+    }
+
+    if ( victim_outranks( ch, victim ) )
+    {
+        send_to_char( "You failed.\n\r", ch );
         return;
     }
 
@@ -10094,6 +10163,19 @@ void do_duel( CHAR_DATA *ch, char *argument )
     if ( p1 == p2 )
     {
         send_to_char( "A duel requires two different players.\n\r", ch );
+        return;
+    }
+
+    if ( victim_outranks( ch, p1 ) || victim_outranks( ch, p2 ) )
+    {
+        send_to_char( "You failed.\n\r", ch );
+        return;
+    }
+
+    /* A prisoner is not fetched out of the cell, nor fought in it. */
+    if ( is_jailed( p1 ) || is_jailed( p2 ) )
+    {
+        send_to_char( "Not while one of them is jailed.\n\r", ch );
         return;
     }
 
@@ -12813,6 +12895,12 @@ void do_empower( CHAR_DATA *ch, char *argument )
         return;
     }
 
+    if ( victim_outranks( ch, victim ) )
+    {
+        send_to_char( "You failed.\n\r", ch );
+        return;
+    }
+
     /* Toggle off if already empowered (sentinel is gsn_empower) */
     if ( is_affected( victim, gsn_empower ) )
     {
@@ -12891,6 +12979,12 @@ void do_titanic( CHAR_DATA *ch, char *argument )
     if ( ( victim = get_char_world( ch, arg1 ) ) == NULL )
     {
         send_to_char( "They aren't here.\n\r", ch );
+        return;
+    }
+
+    if ( victim_outranks( ch, victim ) )
+    {
+        send_to_char( "You failed.\n\r", ch );
         return;
     }
 

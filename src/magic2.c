@@ -2632,6 +2632,7 @@ void spell_earth_travel( int sn, int level, CHAR_DATA *ch, void *vo )
     UNUSED_PARAM(sn);
     UNUSED_PARAM(vo);
     CHAR_DATA *victim;
+    bool travel_pet;
     char buf[MAX_STRING_LENGTH];
 
     if ( (!IS_NPC(ch) && ch->pcdata->mounted)
@@ -2641,6 +2642,9 @@ void spell_earth_travel( int sn, int level, CHAR_DATA *ch, void *vo )
 	   return;
     }
 
+    /* The pet comes too, as through a gate (code review, 2026-12-01). */
+    travel_pet = ( ch->pet != NULL && ch->in_room == ch->pet->in_room );
+
     act("$n crosses $s arms and eerily sinks into the earth.",ch,NULL,NULL,TO_ROOM);
     send_to_char("You sink into the earth.\n\r",ch);
     char_from_room(ch);
@@ -2649,6 +2653,16 @@ void spell_earth_travel( int sn, int level, CHAR_DATA *ch, void *vo )
     act("$n hauntingly rises out of the earth, dust settling at $s feet.",ch,
        NULL,NULL,TO_ROOM);
     do_look(ch,"auto");
+
+    if ( travel_pet )
+    {
+	act("$n sinks into the earth.",ch->pet,NULL,NULL,TO_ROOM);
+	send_to_char("You sink into the earth.\n\r",ch->pet);
+	char_from_room(ch->pet);
+	char_to_room(ch->pet,victim->in_room);
+	act("$n rises out of the earth.",ch->pet,NULL,NULL,TO_ROOM);
+	do_look(ch->pet,"auto");
+    }
 
     snprintf(buf, sizeof buf,"%s traveled to %s via the earth. [Room: %d]",
 	 (ch->short_descr == NULL ? ch->name : ch->short_descr),

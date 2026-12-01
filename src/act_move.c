@@ -3203,6 +3203,7 @@ void do_sleep( CHAR_DATA *ch, char *argument )
 {
     UNUSED_PARAM(argument);
     int chance = 0;
+    bool fell_asleep = false;
 
     /* The Oracle's sanctum is no inn (oracle.c). */
     if ( oracle_refuses_sleep( ch ) )
@@ -3237,6 +3238,7 @@ void do_sleep( CHAR_DATA *ch, char *argument )
 	send_to_char( "You go to sleep.\n\r", ch );
 	act( "$n goes to sleep.", ch, NULL, NULL, TO_ROOM );
 	ch->position = POS_SLEEPING;
+	fell_asleep = true;
 	break;
 
     case POS_FIGHTING:
@@ -3244,13 +3246,31 @@ void do_sleep( CHAR_DATA *ch, char *argument )
 	break;
     }
 
+    /* Only a character who has just fallen asleep loses stealth and rolls
+       PHASE (code review, 2026-12-01): "already sleeping" and "already
+       fighting" rolled it too, and it set the bit bare -- no timer, and
+       nothing cleared it on WAKE or STAND.  It is STEALTH's own affect
+       now, by STEALTH's rules, so it ends as STEALTH does. */
+    if ( !fell_asleep )
+	return;
+
     if( IS_AFFECTED2( ch, AFF2_STEALTH) )
        affect_strip(ch, gsn_stealth);
 
-    if( ( chance = get_skill(ch,gsn_phase) ) > 1
+    if( ch->battleticks <= 0
+    &&  ( chance = get_skill(ch,gsn_phase) ) > 1
     &&  skill_roll_landed( ch, number_percent() < chance ) )
     {
-   	SET_BIT(ch->affected_by2, AFF2_STEALTH);
+	AFFECT_DATA af;
+
+	af.type      = gsn_stealth;
+	af.level     = ch->level;
+	af.duration  = 12;
+	af.location  = APPLY_NONE;
+	af.modifier  = 0;
+	af.bitvector = 0;
+	af.bitvector2 = AFF2_STEALTH;
+	affect_to_char( ch, &af );
 	check_improve( ch, gsn_phase,true,1);
     }
     return;
@@ -3351,6 +3371,10 @@ void do_sneak( CHAR_DATA *ch, char *argument )
 void recheck_sneak( CHAR_DATA *ch)
 {
     AFFECT_DATA af;
+    /* Only stealth already held is rolled again (code review,
+       2026-12-01): putting on metal while sneaking gave anybody who knew
+       STEALTH a one-in-three chance of it, on top of the sneak. */
+    bool had_stealth = IS_AFFECTED2( ch, AFF2_STEALTH );
 
     affect_strip( ch, gsn_sneak );
 
@@ -3368,6 +3392,9 @@ void recheck_sneak( CHAR_DATA *ch)
 	af.bitvector2 = 0;
 	affect_to_char( ch, &af );
     }
+
+    if ( !had_stealth )
+	return;
 
     affect_strip( ch, gsn_stealth );
 

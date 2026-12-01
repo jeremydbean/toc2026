@@ -212,28 +212,14 @@ void do_gain(CHAR_DATA *ch, char *argument)
 	return;
     }
 
+    /* Creation points no longer set the experience a level takes
+       (exp_per_level ignores them), so this spent two trains and reset
+       experience to the level's start for nothing (code review,
+       2026-12-01). It refuses and changes nothing. */
     if (!str_prefix(arg,"points"))
     {
-	if (ch->train < 2)
-	{
-	    act("$N tells you 'You are not yet ready.'",
-		ch,NULL,trainer,TO_CHAR);
-	    return;
-	}
-
-	if (ch->pcdata->points <= 40)
-	{
-	    act("$N tells you 'There would be no point in that.'",
-		ch,NULL,trainer,TO_CHAR);
-	    return;
-	}
-
-	act("$N trains you, and you feel more at ease with your skills.",
+	act("$N tells you 'Points no longer change anything; keep your training.'",
 	    ch,NULL,trainer,TO_CHAR);
-
-	ch->train = sh_int_clamp( ch->train - 2 );
-	ch->pcdata->points = sh_int_clamp( ch->pcdata->points - 1 );
-	ch->exp = exp_per_level(ch,ch->pcdata->points) * ch->level;
 	return;
     }
 

@@ -530,7 +530,7 @@ hardest.  Poison and plague cannot be dispelled.
   DISPEL MAGIC      one target; less reliable, and an attack
   CANCELLATION      players only, yourself included, never a mobile;
                     more reliable, not an attack.  A player must have
-                    NOSUMMON off to be cancelled.
+                    NOSUMMON off to be cancelled by somebody else.
   NEUTRALITY FIELD  dispel magic on everybody in the room you could
                     attack, only while fighting; necromancers only, from
                     level 40
@@ -773,7 +773,7 @@ See also: HASTE, BERSERK, BENEDICTIONS
 Syntax: cast gate <character>
         cast 'earth travel' <character>
 
-Carries you to another character.  A gate brings your pet if it is with
+Carries you to another character.  Either brings your pet if it is with
 you.
 
   - Not from a no-recall room or a jail.
@@ -1207,8 +1207,10 @@ See also: CHARM PERSON, BEGUILING, MALADICTIONS
 Syntax: cast slow <victim>
 
 Slows the victim: fewer attacks and worse dodging.  Cast on somebody
-hasted it removes the haste instead (a worn item's haste stays).  You
-may not slow somebody who is fighting anyone outside your group.
+hasted it removes the haste instead (a worn item's haste stays): on
+yourself or a groupmate always, on anybody else only where you could
+slow them.  You may not slow somebody who is fighting anyone outside
+your group.
 
 Minimum level depends on your primary class and is:
 Mage:21  Cleric:29  Thief:26  Warrior:29  Monk:N/A  Necromancer:N/A

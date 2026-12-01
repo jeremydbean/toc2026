@@ -996,8 +996,10 @@ See also: STEAL, HIDE, SEARCH
 ~
 
 0 PHASE~
-Passive.  When you go to SLEEP, a chance (your skill percentage) that
-you slip out of sight as though you had used STEALTH.
+Passive.  When you fall asleep with SLEEP, a chance (your skill
+percentage) that you slip out of sight as though you had used STEALTH:
+it lasts 12 ticks and ends when you wake or stand, as STEALTH does.  Not
+within two ticks of a fight with a player.
 
   - Every class, from level 25.  No trainer sells it.
 

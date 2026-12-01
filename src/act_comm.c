@@ -266,7 +266,7 @@ void do_channels( CHAR_DATA *ch, char *argument )
       send_to_char(buf,ch);
     }
 
-    if (IS_SET(ch->comm,COMM_NOSHOUT))
+    if (IS_SET(ch->comm,COMM_SHOUTBAN))
       send_to_char("You cannot shout.\n\r",ch);
   
     if (IS_SET(ch->comm,COMM_NOTELL))
@@ -3297,7 +3297,10 @@ void do_shout( CHAR_DATA *ch, char *argument )
       return;
     }
 
-    if ( IS_SET(ch->comm, COMM_NOSHOUT) )
+    /* The staff ban (NOSHOUT, MUTE) is its own bit, so SHOUT alone above
+       never lifts it. */
+    if ( IS_SET(ch->comm, COMM_SHOUTBAN) || IS_SET(ch->comm, COMM_MUTE)
+      || IS_SET(ch->comm, COMM_NOSHOUT) )
     {
         send_to_char( "You can't shout.\n\r", ch );
         return;
@@ -3576,7 +3579,8 @@ void do_yell( CHAR_DATA *ch, char *argument )
     DESCRIPTOR_DATA *d;
     char buf[MAX_STRING_LENGTH];
 
-    if ( IS_SET(ch->comm, COMM_NOSHOUT) )
+    if ( IS_SET(ch->comm, COMM_SHOUTBAN) || IS_SET(ch->comm, COMM_MUTE)
+      || IS_SET(ch->comm, COMM_NOSHOUT) )
     {
 	send_to_char( "You can't yell.\n\r", ch );
 	return;

@@ -7325,6 +7325,7 @@ void do_fists_of_fury( CHAR_DATA *ch, char *argument )
     OBJ_DATA     *obj;
     int chance, hit;
     bool struck = false;
+    bool missed;
 
     one_argument(argument,arg);
 
@@ -7438,13 +7439,16 @@ void do_fists_of_fury( CHAR_DATA *ch, char *argument )
 	 its chamber, or an enemy out of a shuttered room, opened the
 	 shutters with nothing killed (audit, 2026-11-10). The blow still
 	 misses and ends the fury. */
-      if( skill_roll_missed( ch, number_percent( ) > chance ) && hyrule_native( victim ) )
+      /* One roll a blow (code review, 2026-12-01): against anything not
+	 of Hyrule the miss was rolled twice and both had to miss. */
+      missed = skill_roll_missed( ch, number_percent( ) > chance );
+      if( missed && hyrule_native( victim ) )
       {
 	act("$N will not be driven from $S ground.",ch,NULL,victim,TO_CHAR);
 	check_improve(ch,gsn_fists_of_fury,false,6);
 	break;
       }
-      else if( !hyrule_native( victim ) && skill_roll_missed( ch, number_percent( ) > chance ) )
+      else if( missed )
       {
 	act("$N tries to flee from your onslaught.",ch,NULL,victim,TO_CHAR);
 	act("You try and escape from $N's onslaught.",ch,NULL,victim,TO_VICT);

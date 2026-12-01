@@ -466,6 +466,12 @@ void show_backup( CHAR_DATA *ch, char *argument )
       do_backup();
     else if ( !str_cmp( arg1, "daily" ) )
       do_dailybackup();
+    else
+    {
+      send_to_char("Syntax: backup\n\r",ch);
+      send_to_char("        backup now\n\r",ch);
+      send_to_char("        backup daily\n\r",ch);
+    }
 
     return;
 }

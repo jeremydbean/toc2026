@@ -3430,7 +3430,8 @@ training sessions, not practices.
 
 Spells are sold only as whole groups.  A skill you gain starts at 1%;
 PRACTICE raises it.  The help for each skill and group shows the level
-you need to use it.
+you need to use it.  GAIN POINTS is refused: creation points no longer
+change the experience a level takes, so trains bought nothing.
 
 See also: TRAIN, PRACTICE, GROUPS, TEACHLIST, GAINLIST
 ~
@@ -4312,7 +4313,8 @@ Syntax: shout <message>
 Talks to every player in the world, sleeping or awake, except those with
 shouts off or in QUIET mode.  Each shout costs three seconds.  SHOUT alone
 turns hearing shouts off or back on; with them off you cannot shout
-either.  From level 3.
+either.  A staff ban on shouting (NOSHOUT, MUTE) is apart from that, and
+SHOUT alone does not lift it.  From level 3.
 
 See also: GOSSIP, YELL, QUIET, CHANNELS
 ~
@@ -4595,7 +4597,8 @@ Syntax: gather <object> <character>
 GATHER brings objects into your inventory from wherever they are.
 
   <object> <character>  one matching object from that character, worn
-                        first, then carried; they are told.
+                        first, then carried; they are told.  Not from
+                        a player who outranks you.
   <vnum>                every object of that vnum in the world.
   <name>                every object in the world with that word in its
                         keywords.  Trust 68.
@@ -4686,8 +4689,9 @@ Syntax: dump <player>
 
 DUMP closes a player's connection at once.  Their character stays in the
 game link-dead and can reconnect.  A character who is already link-dead
-has no connection to close.  Use it to clear a stuck or spamming
-connection; FREEZE, DENY and BAN are the stronger steps.
+has no connection to close.  A player who outranks you is refused.  Use
+it to clear a stuck or spamming connection; FREEZE, DENY and BAN are the
+stronger steps.
 
 See also: FREEZE, DENY, BAN, SNOOP
 ~
@@ -4918,7 +4922,8 @@ Syntax: string char <name> <field> <text>
         string obj  <name> <field> <text>
 
 STRING changes the words on one mobile, player or object in the world,
-not its prototype.  Typed short of a text, it lists the fields.
+not its prototype.  Typed short of a text, it lists the fields.  STRING
+CHAR refuses a player who outranks you.
 
   char   name (mobiles only), short, long, desc, title (players only),
          spec (a mobile's special, by spec_fun name)
@@ -5047,7 +5052,9 @@ Syntax: transfer <character> [location]
 TRANSFER brings a character, or every player you can see, to your room
 or to a location: a room vnum, or a character or object to go to.  A
 fight they are in stops, and a mount being ridden comes along.  A jailed
-player is moved only by JAIL RELEASE.  TELEPORT is the same command.
+player is moved only by JAIL RELEASE.  A player who outranks you is
+refused, and TRANSFER ALL passes over them.  TELEPORT is the same
+command.
 
 TRANSFER MESSAGE sets what the room they leave sees; it must contain $n
 (the one moved).  With no text it shows yours.  Unset, the room sees
@@ -5269,7 +5276,8 @@ hours and a daily one.  BACKUP NOW makes the four-hourly archive at once
 and BACKUP DAILY the daily one; either starts its own clock again.  Each
 is a compressed copy of the player files, made in the background.  When
 the disk runs short the oldest archives are removed; a failed or skipped
-backup is logged and reported to staff.
+backup is logged and reported to staff.  Any other word shows the
+syntax.
 
 See also: MEMORY, SOCKETS
 ~
@@ -5736,7 +5744,8 @@ NOSHOUT and NOEMOTE together and stops SAY, so they cannot talk, tell,
 shout, yell, emote or use socials.  They are told, and it is saved.
 
 MUTE again lifts all of those flags at once -- including any of them set
-on their own before.  Never on a mobile or anyone who outranks you.
+on their own before, and the player's own shouts-off.  Never on a mobile
+or anyone who outranks you.
 
 See also: NOCHANNELS
 ~
@@ -5746,8 +5755,8 @@ Syntax: drag <player>
 
 Pulls a player from anywhere to your room.  A fight they are in is
 stopped; their old room sees them dragged away, your room sees them
-arrive, and they see the room.  Mobiles are refused, and a prisoner
-stays in the cell until JAIL RELEASE.  It has no rank check.
+arrive, and they see the room.  Mobiles are refused, and so is a player
+who outranks you; a prisoner stays in the cell until JAIL RELEASE.
 
 See also: TRANSFER
 ~
@@ -5760,7 +5769,7 @@ any fight either was in is stopped, and player1 strikes first.  Only the
 two players and you are told.
 
   - A player who was not PK is made PK, and stays so afterwards.
-  - It has no rank check: it works on any two players you can find.
+  - Refused if either player outranks you or either is jailed.
 
 See also: PEACE
 ~
@@ -5947,8 +5956,8 @@ experience they earn.
     or more lasts that many ticks; 0 or less lasts 100.
   - Typed on someone already empowered, any form takes it all off,
     along with any of those spells they had from elsewhere.
-  - It has no rank check and works on mobiles too.  It is announced on
-    WIZINFO.
+  - It works on mobiles too, but not on a player who outranks you.  It
+    is announced on WIZINFO.
 
 For a crafted EMPOWER, HELP EMPOWER SPELL.
 
@@ -5966,7 +5975,7 @@ experience they earn.
     or more lasts that many ticks; 0 or less lasts 100.
   - Typed on someone already titanic, any form takes it off, and their
     pools drop back to the old maximums.
-  - It has no rank check.  It is announced on WIZINFO.
+  - Not on a player who outranks you.  It is announced on WIZINFO.
 
 For a crafted TITANIC, HELP TITANIC SPELL.
 
@@ -6004,7 +6013,8 @@ Syntax: fling <player>
 Throws a player, or every other player playing, into a random room in
 the world, where they see the room.  Their room sees it happen, and the
 whole game sees a global echo of their scream and a bowling joke.
-Mobiles are refused.  It has no rank check.
+Mobiles are refused, and so is a player who outranks you; FLING ALL
+passes over them.
 
 See also: TRANSFER, DRAG
 ~
@@ -6042,11 +6052,11 @@ Syntax: itrans <character> [room]
 ITRANS <character> moves them without a word: nobody is told, and they
 do not see the new room until they look.  The room may be a vnum, a
 character's name or an object's name; without it, your own room.  A
-mount they ride goes with them.  It has no rank check; a prisoner is
-refused (JAIL RELEASE lets them out).
+mount they ride goes with them.  A player who outranks you is refused,
+and so is a prisoner (JAIL RELEASE lets them out).
 
 ITRANS ALL is not silent: it TRANSFERs every player you can see, with
-TRANSFER's usual messages.
+TRANSFER's usual messages, passing over any who outrank you.
 
 See also: TRANSFER, DRAG
 ~
@@ -6110,12 +6120,13 @@ See also: MUTE, NOCHANNELS
 64 NOSHOUT~
 Syntax: noshout <player>
 
-Toggles a player's shout ban: they cannot SHOUT or YELL, and they do not
-hear shouts.  They are told either way.  Never on a mobile or anyone who
+Toggles a player's shout ban: they cannot SHOUT or YELL.  They are told
+either way, and CHANNELS shows it.  Never on a mobile or anyone who
 outranks you.
 
-The flag is the one SHOUT typed alone turns off and on, so the player
-can lift the ban themselves that way.  MUTE is the firmer answer.
+The ban is its own flag, apart from the player's own shouts-off (SHOUT
+typed alone): they cannot lift it themselves, and they still hear shouts
+unless they turned them off.  MUTE is the firmer answer.
 
 See also: MUTE, NOCHANNELS
 ~

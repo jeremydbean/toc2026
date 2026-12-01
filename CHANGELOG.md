@@ -8,6 +8,23 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-01 -- bugs the help review found in the code
+
+- A staff shout ban (NOSHOUT, MUTE) has its own flag: it shared the bit
+  SHOUT toggles, so a banned player lifted it by typing SHOUT.
+- DUEL, FLING, DRAG, ITRANS, EMPOWER, TITANIC, DUMP, TRANSFER, GATHER and
+  STRING CHAR refuse a higher-ranked player ("You failed."); the ALL forms
+  skip them. DUEL refuses a jailed player.
+- SLOW took haste off anyone, with no kill-stealing or safety check; it now
+  runs those first, and leaves haste a worn item gives.
+- SLEEP gave PHASE's stealth even when you did not fall asleep, with no time
+  limit; recheck_sneak gave stealth to anyone who knew it. Both fixed.
+- FISTS OF FURY rolled its miss chance twice; CANCELLATION refused to cancel
+  yourself under NOSUMMON; EARTH TRAVEL now brings your pet like GATE;
+  ENCHANT ARMOR/WEAPON no longer read a mobile's missing skill table;
+  GAIN POINTS (two trains for nothing) refuses; BACKUP <unknown> and
+  EXPLODE say their real syntax.
+
 ### 2026-12-01 -- the in-game help checked against the code
 
 - All 624 help pages were read against the code that implements them; 217

@@ -2313,6 +2313,10 @@ typedef struct hyrule_dungeon_gate
 #define COMM_NOBEEP             (bb)
 #define COMM_MUTE               (cc)
 #define COMM_NOSOUND            (dd)    /* no Client.Media sounds (SOUND OFF) */
+/* Staff shout ban (NOSHOUT, MUTE).  COMM_NOSHOUT is the player's own
+   "shouts off" (SHOUT typed alone); the two were one bit, so a banned
+   player lifted the ban by typing SHOUT. */
+#define COMM_SHOUTBAN           (ee)
 
 #define IS_QUESTOR(ch)          (IS_SET((ch)->act, PLR_QUESTOR ) )
 

@@ -1467,7 +1467,8 @@ void spell_cancellation( int sn, int level, CHAR_DATA *ch, void *vo )
 	return;
     }
 
-  if(!IS_IMMORTAL(ch))
+  /* NOSUMMON guards against others; anybody may cancel themselves. */
+  if(!IS_IMMORTAL(ch) && victim != ch)
     {
    if(!IS_NPC(victim) && IS_SET(victim->act,PLR_NOSUMMON))
    {
@@ -2940,7 +2941,10 @@ void spell_enchant_armor( int sn, int level, CHAR_DATA *ch, void *vo )
 	return;
     }
 
-    if (result >= (100 - ch->pcdata->learned[sn]/5*3))  /* success! */
+    /* A mobile -- or staff switched into one -- has no learned table
+       (code review, 2026-12-01: this read ch->pcdata unguarded); it
+       enchants as a well-practised hand. */
+    if (result >= (100 - (IS_NPC(ch) ? 75 : ch->pcdata->learned[sn])/5*3))  /* success! */
     {
 	act("$p shimmers with a gold aura.",ch,obj,NULL,TO_CHAR);
 	act("$p shimmers with a gold aura.",ch,obj,NULL,TO_ROOM);
@@ -3076,7 +3080,10 @@ void spell_enchant_weapon( int sn, int level, CHAR_DATA *ch, void *vo )
 	return;
     }
 
-    if (result >= (100 - ch->pcdata->learned[sn]/5*3))  /* success! */
+    /* A mobile -- or staff switched into one -- has no learned table
+       (code review, 2026-12-01: this read ch->pcdata unguarded); it
+       enchants as a well-practised hand. */
+    if (result >= (100 - (IS_NPC(ch) ? 75 : ch->pcdata->learned[sn])/5*3))  /* success! */
     {
 	act("$p glows blue.",ch,obj,NULL,TO_CHAR);
 	act("$p glows blue.",ch,obj,NULL,TO_ROOM);
@@ -4879,14 +4886,15 @@ void spell_slow( int sn, int level, CHAR_DATA *ch, void *vo )
 {
     CHAR_DATA *victim = (CHAR_DATA *) vo;
     AFFECT_DATA af;
+    int haste_sn = skill_lookup( "haste" );
 
-    if (is_affected(victim,skill_lookup("haste") ) )
+    /* Your own haste or a groupmate's: is_safe_spell refuses both, so
+       the friendly case is answered before it. */
+    if ( ( victim == ch || is_same_group( ch, victim ) )
+      && haste_sn > 0 && is_affected( victim, haste_sn ) )
          {
-           int sn1;
-
-           sn1 = skill_lookup("haste");
-           affect_strip( victim, sn1);
-           send_to_char("You feel yourself slow down.", victim);
+           affect_strip( victim, haste_sn );
+           send_to_char("You feel yourself slow down.\n\r", victim);
            /* The spell goes; haste that a wielded Master Sword gives
               stays for as long as it is wielded. */
            if ( !equipment_grants_affect( victim, AFF_HASTE ) )
@@ -4920,19 +4928,29 @@ void spell_slow( int sn, int level, CHAR_DATA *ch, void *vo )
 		return;
 	 }
 
-    if(is_affected(victim,AFF_HASTE) )
-	 {
-		REMOVE_BIT(victim->affected_by,AFF_HASTE);
-		act("$N slows down.\n\r",ch,NULL, victim,TO_CHAR);
-		send_to_char("You feel yourself slow down.\n\r",victim);
-		return;
-	 }
-
         if(is_safe_spell(ch,victim,false) )
         {
           send_to_char("You are unable to affect your victim.\n\r",ch);
           return;
         }
+
+    /* Anybody else hasted loses the haste instead of being slowed, once
+       the checks above have let the spell through (code review,
+       2026-12-01: this branch asked is_affected() about AFF_HASTE, a
+       bit, as if it were a skill number, and never ran).  Haste a worn
+       item gives stays while it is worn. */
+    if ( ( haste_sn > 0 && is_affected( victim, haste_sn ) )
+      || ( IS_AFFECTED( victim, AFF_HASTE )
+        && !equipment_grants_affect( victim, AFF_HASTE ) ) )
+	 {
+		if ( haste_sn > 0 )
+		    affect_strip( victim, haste_sn );
+		if ( !equipment_grants_affect( victim, AFF_HASTE ) )
+		    REMOVE_BIT(victim->affected_by,AFF_HASTE);
+		act("$N slows down.",ch,NULL, victim,TO_CHAR);
+		send_to_char("You feel yourself slow down.\n\r",victim);
+		return;
+	 }
 
 
     af.type      = (sh_int)(sn);
