@@ -1256,6 +1256,7 @@ bool  progress_resume        args( ( CHAR_DATA *mob, CHAR_DATA *opponent ) );
 void  progress_fight_stopped args( ( CHAR_DATA *mob, CHAR_DATA *opponent, const char *how ) );
 void  progress_slain         args( ( CHAR_DATA *killer, CHAR_DATA *victim, int players, int pets ) );
 void  progress_loot          args( ( CHAR_DATA *ch, OBJ_DATA *corpse, OBJ_DATA *obj, long copper ) );
+void  progress_loot_from     args( ( CHAR_DATA *ch, OBJ_DATA *container, OBJ_DATA *obj ) );
 long  progress_encounter_id  args( ( CHAR_DATA *mob ) );
 void  consider_learn_fight   args( ( CHAR_DATA *pc, CHAR_DATA *victim, int players, int pets ) );
 double consider_learned_skills args( ( CHAR_DATA *ch ) );
@@ -3568,6 +3569,7 @@ int     psionic_mental_reduce ( CHAR_DATA *victim, int amount );
 bool    psionic_remote_room_blocked ( CHAR_DATA *ch, ROOM_INDEX_DATA *room,
                                       bool block_safe, bool block_no_recall );
 void    reapply_innate_affects  ( CHAR_DATA *ch );
+void    affect_bits_for_save    ( CHAR_DATA *ch, int *primary, int *secondary );
 void    release_mount           ( CHAR_DATA *ch );
 ROOM_INDEX_DATA *random_travel_room ( CHAR_DATA *ch, bool allow_safe );
 bool    travel_spell_refuses    ( CHAR_DATA *ch, ROOM_INDEX_DATA *to );
@@ -4945,6 +4947,7 @@ void    lfg_group_formed       ( CHAR_DATA *leader, CHAR_DATA *member );
 void    lfg_counts             ( CHAR_DATA *ch, int near, int *looking, int *helpers );
 /* abilities.c: JOIN SWITCH at the guild clerk */
 void    guild_switch           ( CHAR_DATA *clerk, CHAR_DATA *ch, char *argument );
+void    own_guild_login        ( CHAR_DATA *ch );
 bool    walkto_room_is_hyrule  ( ROOM_INDEX_DATA *room );
 ROOM_INDEX_DATA *walkto_area_entrance ( const char *argument, char *name, size_t size );
 
@@ -5058,10 +5061,12 @@ void    round_effects_tick      ( CHAR_DATA *ch );
 bool    round_affect_holds      ( CHAR_DATA *ch, const AFFECT_DATA *paf );
 bool    is_silenced             ( CHAR_DATA *ch );
 bool    is_held                 ( CHAR_DATA *ch );
+void    hold_repair_at_load     ( CHAR_DATA *ch );
 int     cooldown_left           ( CHAR_DATA *ch, int sn );
 void    cooldown_start          ( CHAR_DATA *ch, int sn, int seconds );
 bool    cooldown_refuses        ( CHAR_DATA *ch, int sn );
 void    cooldown_set_ready      ( CHAR_DATA *ch, int sn, time_t ready );
+time_t  cooldown_ready_clamped  ( int sn, time_t ready );
 void    cooldowns_show          ( CHAR_DATA *ch, bool heading );
 int     ability_cooldown_seconds( int sn );
 bool    pvp_level_gap_refuses   ( CHAR_DATA *ch, CHAR_DATA *victim );

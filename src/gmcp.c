@@ -13,7 +13,7 @@
 #include "dstring.h"
 #include "telnet_proto.h"
 
-#define TOC_MUDLET_PACKAGE_VERSION "1.5.19"
+#define TOC_MUDLET_PACKAGE_VERSION "1.5.20"
 #define TOC_MUDLET_PACKAGE_URL \
     "https://raw.githubusercontent.com/jeremydbean/toc2026/main/mudlet/TimesOfChaos.mpackage"
 #define TOC_MUDLET_MAP_URL \
@@ -922,39 +922,59 @@ void gmcp_send_affects( DESCRIPTOR_DATA *d )
 
     toc_strlcat( json, "]", sizeof(json) );
 
-    /* Abilities cooling down (abilities_round.c): seconds left as this
-       is sent; the package counts them down between sends. */
-    toc_strlcat( json, ",\"cooldowns\":[", sizeof(json) );
-    if ( !IS_NPC(ch) && ch->pcdata != NULL )
+    /* Abilities cooling down (abilities_round.c): each with the epoch
+       second it is ready ("ready") and, for a client that would rather
+       not trust its own clock against ours, the seconds left as this is
+       sent ("seconds"). Only the names and ready times are hashed: the
+       seconds change every second, and with them in the hash the whole
+       payload went again at every prompt while a cooldown ran (review,
+       2026-12-01). The package counts down between sends. */
     {
-        bool cfirst = true;
+        char sent[MAX_STRING_LENGTH];
 
-        for ( i = 0; i < MAX_COOLDOWNS; i++ )
+        toc_strlcat( json, ",\"cooldowns\":[", sizeof(json) );
+        toc_strlcpy( sent, json, sizeof(sent) );
+        if ( !IS_NPC(ch) && ch->pcdata != NULL )
         {
-            int csn = ch->pcdata->cooldown[i].sn;
+            bool cfirst = true;
 
-            if ( ch->pcdata->cooldown[i].ready <= current_time
-            ||   csn <= 0 || csn >= MAX_SKILL || skill_table[csn].name == NULL )
-                continue;
-            if ( !cfirst )
-                toc_strlcat( json, ",", sizeof(json) );
-            cfirst = false;
-            toc_strlcat( json, "{\"name\":", sizeof(json) );
-            gmcp_json_append_quoted( json, sizeof(json), skill_table[csn].name );
-            snprintf( number, sizeof(number), ",\"seconds\":%ld}",
-                      (long) ( ch->pcdata->cooldown[i].ready - current_time ) );
-            toc_strlcat( json, number, sizeof(json) );
+            for ( i = 0; i < MAX_COOLDOWNS; i++ )
+            {
+                int csn = ch->pcdata->cooldown[i].sn;
+                int left = cooldown_left( ch, csn );
+
+                if ( ch->pcdata->cooldown[i].ready <= current_time || left <= 0
+                ||   csn <= 0 || csn >= MAX_SKILL || skill_table[csn].name == NULL )
+                    continue;
+                if ( !cfirst )
+                {
+                    toc_strlcat( json, ",", sizeof(json) );
+                    toc_strlcat( sent, ",", sizeof(sent) );
+                }
+                cfirst = false;
+                toc_strlcat( json, "{\"name\":", sizeof(json) );
+                gmcp_json_append_quoted( json, sizeof(json), skill_table[csn].name );
+                toc_strlcat( sent, "{\"name\":", sizeof(sent) );
+                gmcp_json_append_quoted( sent, sizeof(sent), skill_table[csn].name );
+                snprintf( number, sizeof(number), ",\"ready\":%ld}",
+                          (long) ( current_time + left ) );
+                toc_strlcat( json, number, sizeof(json) );
+                snprintf( number, sizeof(number), ",\"ready\":%ld,\"seconds\":%d}",
+                          (long) ( current_time + left ), left );
+                toc_strlcat( sent, number, sizeof(sent) );
+            }
         }
+        toc_strlcat( json, "]}", sizeof(json) );
+        toc_strlcat( sent, "]}", sizeof(sent) );
+
+        hash = gmcp_room_hash( json );
+        if ( d->gmcp_affects_valid && d->gmcp_last_affect_hash == hash )
+            return;
+
+        telnet_send_gmcp( d, "Char.Affects", sent );
+        d->gmcp_last_affect_hash = hash;
+        d->gmcp_affects_valid = true;
     }
-    toc_strlcat( json, "]}", sizeof(json) );
-
-    hash = gmcp_room_hash( json );
-    if ( d->gmcp_affects_valid && d->gmcp_last_affect_hash == hash )
-        return;
-
-    telnet_send_gmcp( d, "Char.Affects", json );
-    d->gmcp_last_affect_hash = hash;
-    d->gmcp_affects_valid = true;
 }
 
 

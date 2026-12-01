@@ -493,6 +493,10 @@ bool spec_dominion_ward( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
     if ( cmd != NULL )
 	return false;
 
+    /* Silenced (Throat Jab): no ward is raised either (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
+
     if ( mob->position != POS_FIGHTING || mob->fighting == NULL )
 	return false;
 
@@ -2317,6 +2321,19 @@ bool spec_guild_clerk( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
             guild_switch( mob, ch, rest );
             return true;
         }
+    }
+
+    /* Monks and necromancers have their class's own guild, from level 6:
+       joined to another, their own guildmaster turned them away (review,
+       2026-12-01; own_guild_login in abilities.c moves any already in
+       one). JOIN SWITCH, above, refuses them with its own rule. */
+    if ( ch->class == CLASS_MONK || ch->class == CLASS_NECRO )
+    {
+        snprintf( buf, sizeof(buf), "$n tells you 'A %s joins no guild here: the %s guild takes "
+                  "you in at level 6.'", class_table[ch->class].name,
+                  get_guildname( ch->class == CLASS_MONK ? GUILD_MONK : GUILD_NECRO ) );
+        act( buf, mob, NULL, ch, TO_VICT );
+        return true;
     }
  
     if (ch->level < 3)

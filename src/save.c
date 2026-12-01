@@ -1445,10 +1445,17 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     }
     if (ch->act2 != 0)
 	fprintf( fp, "Act2 %ld\n",   ch->act2           );
-    if (ch->affected_by != 0)
-	fprintf( fp, "AfBy %d\n",	ch->affected_by	);
-    if (ch->affected_by2 != 0)
-	fprintf( fp, "AfBy2 %d\n",    ch->affected_by2  );
+    {
+	/* Less what only a round affect gives: those are never saved
+	   (handler.c, affect_bits_for_save). */
+	int afby, afby2;
+
+	affect_bits_for_save( ch, &afby, &afby2 );
+	if (afby != 0)
+	    fprintf( fp, "AfBy %d\n",	afby	);
+	if (afby2 != 0)
+	    fprintf( fp, "AfBy2 %d\n",    afby2  );
+    }
     fprintf( fp, "Comm %ld\n",   ch->comm		);
     if (ch->invis_level != 0)
 	fprintf( fp, "Invi %d\n", 	ch->invis_level	);
@@ -1770,10 +1777,16 @@ void fwrite_pet( CHAR_DATA *pet, FILE *fp)
 	fprintf(fp, "Exp  %ld\n", pet->exp);
     if (pet->act != pet->pIndexData->act)
 	fprintf(fp, "Act  %ld\n", pet->act);
-    if (pet->affected_by != pet->pIndexData->affected_by)
-        fprintf(fp, "AfBy %d\n", pet->affected_by);
-    if (pet->affected_by2 != pet->pIndexData->affected_by2)
-        fprintf(fp, "AfBy2 %d\n", pet->affected_by2);
+    {
+	/* As a player's: no bit only a round affect gives. */
+	int afby, afby2;
+
+	affect_bits_for_save( pet, &afby, &afby2 );
+	if (afby != pet->pIndexData->affected_by)
+	    fprintf(fp, "AfBy %d\n", afby);
+	if (afby2 != pet->pIndexData->affected_by2)
+	    fprintf(fp, "AfBy2 %d\n", afby2);
+    }
     if (pet->comm != 0)
         fprintf(fp, "Comm %ld\n", pet->comm);
     fprintf(fp,"Pos  %d\n",
@@ -1792,10 +1805,31 @@ void fwrite_pet( CHAR_DATA *pet, FILE *fp)
 	pet->perm_stat[STAT_STR], pet->perm_stat[STAT_INT],
 	pet->perm_stat[STAT_WIS], pet->perm_stat[STAT_DEX],
 	pet->perm_stat[STAT_CON]);
-    fprintf(fp, "AMod %d %d %d %d %d\n",
-	pet->mod_stat[STAT_STR], pet->mod_stat[STAT_INT],
-	pet->mod_stat[STAT_WIS], pet->mod_stat[STAT_DEX],
-	pet->mod_stat[STAT_CON]);
+    {
+	/* Less what a round affect lends (a hamstring's DEX): the affect is
+	   not saved, and a pet's stat bonuses are read back as written, with
+	   no reset_char to rebuild them. */
+	int amod[MAX_STATS], stat;
+
+	for ( stat = 0; stat < MAX_STATS; stat++ )
+	    amod[stat] = pet->mod_stat[stat];
+	for ( paf = pet->affected; paf != NULL; paf = paf->next )
+	{
+	    if ( paf->rounds <= 0 )
+		continue;
+	    switch ( paf->location )
+	    {
+	    case APPLY_STR: amod[STAT_STR] -= paf->modifier; break;
+	    case APPLY_INT: amod[STAT_INT] -= paf->modifier; break;
+	    case APPLY_WIS: amod[STAT_WIS] -= paf->modifier; break;
+	    case APPLY_DEX: amod[STAT_DEX] -= paf->modifier; break;
+	    case APPLY_CON: amod[STAT_CON] -= paf->modifier; break;
+	    }
+	}
+	fprintf(fp, "AMod %d %d %d %d %d\n",
+	    amod[STAT_STR], amod[STAT_INT], amod[STAT_WIS], amod[STAT_DEX],
+	    amod[STAT_CON]);
+    }
 
     for ( paf = pet->affected; paf != NULL; paf = paf->next )
     {
@@ -3348,6 +3382,16 @@ read_done:
     if ( found )
         revive_at_load( ch );
 
+    /* Nor held with no hamstring to hold them: round affects are never
+       saved, and files from before affect_bits_for_save kept the bit
+       (abilities_round.c). */
+    if ( found )
+    {
+        hold_repair_at_load( ch );
+        if ( ch->pet != NULL )
+            hold_repair_at_load( ch->pet );
+    }
+
     /* A sentence from before JailInfo, or none (jail.c). */
     if ( found )
         jail_load_fixup( ch );
@@ -4698,8 +4742,13 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 
 		fread_skill_name( fp, cool_name, sizeof(cool_name) );
 		cool_sn = skill_lookup( cool_name );
-		if ( cool_sn > 0 && !str_cmp( skill_table[cool_sn].name, cool_name ) )
-		    cooldown_set_ready( ch, cool_sn, (time_t) cool_ready );
+		/* Held to the ability's own length, and dropped for one with
+		   no cooldown: a hand-edited or skewed file waits no longer
+		   than the ability ever does (cooldown_ready_clamped). */
+		if ( cool_sn > 0 && !str_cmp( skill_table[cool_sn].name, cool_name )
+		&&   cooldown_ready_clamped( cool_sn, (time_t) cool_ready ) > 0 )
+		    cooldown_set_ready( ch, cool_sn,
+					cooldown_ready_clamped( cool_sn, (time_t) cool_ready ) );
 		fMatch = true;
 		break;
 	    }

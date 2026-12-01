@@ -1343,22 +1343,22 @@ bool is_full_name ( char *str, char *namelist )
 }
 
 
-static void restore_character_affect_bits( CHAR_DATA *ch,
-                                           int primary_bits,
-                                           int secondary_bits )
+/* Every affect bit the race, the spells (but round affects when
+   skip_rounds) and the worn gear give. */
+static void granted_affect_bits( CHAR_DATA *ch, bool skip_rounds,
+                                 int *primary, int *secondary )
 {
     AFFECT_DATA *paf;
     OBJ_DATA *obj;
     int restore_primary = 0;
     int restore_secondary = 0;
 
-    if ( ch == NULL )
-        return;
-
     restore_primary |= (int)race_table[ch->race].aff;
 
     for ( paf = ch->affected; paf != NULL; paf = paf->next )
     {
+        if ( skip_rounds && paf->rounds > 0 )
+            continue;
         restore_primary |= paf->bitvector;
         restore_secondary |= paf->bitvector2;
     }
@@ -1392,8 +1392,54 @@ static void restore_character_affect_bits( CHAR_DATA *ch,
         }
     }
 
+    *primary = restore_primary;
+    *secondary = restore_secondary;
+}
+
+static void restore_character_affect_bits( CHAR_DATA *ch,
+                                           int primary_bits,
+                                           int secondary_bits )
+{
+    int restore_primary, restore_secondary;
+
+    if ( ch == NULL )
+        return;
+    granted_affect_bits( ch, false, &restore_primary, &restore_secondary );
     SET_BIT( ch->affected_by, restore_primary & primary_bits );
     SET_BIT( ch->affected_by2, restore_secondary & secondary_bits );
+}
+
+/*
+ * The affect bits a save writes (AfBy, AfBy2; players and pets). A round
+ * affect is never saved (save.c), so a bit only it gives is left out too:
+ * written, it came back with nothing to take it off -- a save mid-
+ * hamstring left AFF2_HOLD for good, and the character never fled again
+ * (review, 2026-12-01). A bit the race, the mobile's own index, the worn
+ * gear or a saved affect also gives is kept.
+ */
+void affect_bits_for_save( CHAR_DATA *ch, int *primary, int *secondary )
+{
+    AFFECT_DATA *paf;
+    int round_primary = 0, round_secondary = 0, keep_primary, keep_secondary;
+
+    *primary = ch->affected_by;
+    *secondary = ch->affected_by2;
+    for ( paf = ch->affected; paf != NULL; paf = paf->next )
+        if ( paf->rounds > 0 )
+        {
+            round_primary |= paf->bitvector;
+            round_secondary |= paf->bitvector2;
+        }
+    if ( round_primary == 0 && round_secondary == 0 )
+        return;
+    granted_affect_bits( ch, true, &keep_primary, &keep_secondary );
+    if ( IS_NPC(ch) && ch->pIndexData != NULL )
+    {
+        keep_primary |= (int) ch->pIndexData->affected_by;
+        keep_secondary |= (int) ch->pIndexData->affected_by2;
+    }
+    *primary &= ~( round_primary & ~keep_primary );
+    *secondary &= ~( round_secondary & ~keep_secondary );
 }
 
 /* Every bit the race, the spells and the worn gear give, put back after

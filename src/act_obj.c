@@ -220,6 +220,30 @@ static OBJ_DATA *loot_corpse_of( OBJ_DATA *obj )
 
 static long coin_copper_value(int type);
 
+/* What a kill really paid, for the balance feed (log/progress.tsv): obj,
+   taken by ch out of container, counted when the outermost container is a
+   mobile's corpse. GET from a corpse, and Corpse Burst's spill of one
+   (abilities_round.c). Before obj moves. */
+void progress_loot_from( CHAR_DATA *ch, OBJ_DATA *container, OBJ_DATA *obj )
+{
+    OBJ_DATA *top = container;
+    long copper = 0;
+
+    if ( ch == NULL || container == NULL || obj == NULL )
+	return;
+    while ( top->in_obj != NULL )
+	top = top->in_obj;
+    if ( obj->item_type == ITEM_MONEY && obj->value[0] > 0 )
+    {
+	long unit = coin_copper_value( obj->value[1] );
+
+	copper = unit > 0 && obj->value[0] <= LONG_MAX / unit
+	       ? (long) obj->value[0] * unit : 0;
+    }
+    if ( top->item_type == ITEM_CORPSE_NPC )
+	progress_loot( ch, top, obj, copper );
+}
+
 void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 {
     CHAR_DATA *gch;
@@ -398,22 +422,7 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 	  act( "$n gets $p from $P.", ch, obj, container, TO_ROOM );
 	/* What a kill really paid, for the balance feed (log/progress.tsv):
 	   anything taken out of a mobile's corpse, at any depth. */
-	{
-	    OBJ_DATA *top = container;
-	    long copper = 0;
-
-	    while ( top->in_obj != NULL )
-		top = top->in_obj;
-	    if ( obj->item_type == ITEM_MONEY && obj->value[0] > 0 )
-	    {
-		long unit = coin_copper_value( obj->value[1] );
-
-		copper = unit > 0 && obj->value[0] <= LONG_MAX / unit
-		       ? (long) obj->value[0] * unit : 0;
-	    }
-	    if ( top->item_type == ITEM_CORPSE_NPC )
-		progress_loot( ch, top, obj, copper );
-	}
+	progress_loot_from( ch, container, obj );
 	obj_from_obj( obj );
     } else {
 	act( "You get $p.", ch, obj, container, TO_CHAR );

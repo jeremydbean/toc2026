@@ -4504,6 +4504,9 @@ case CON_DEFAULT_CHOICE:
 	    if ( player_identity_login( ch, is_new_character ) )
 	        save_char_obj( ch );
 	    player_fixes_login( ch, is_new_character );
+	    /* A monk or necromancer from level 6 in another guild is put back
+	       in their own, before the grant reads the guild (abilities.c). */
+	    own_guild_login( ch );
 	    /* The new abilities: an older character's free grant and the
 	       notice, once per release; a new one is only marked
 	       (abilities.c). */

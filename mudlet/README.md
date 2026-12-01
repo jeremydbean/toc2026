@@ -286,6 +286,15 @@ be revisited. Map data belongs to the Mudlet profile, not to a ToC character
 file. Release notes above this section are a dated history of the package,
 not a description of the current one.
 
+### Cooldowns sent once
+
+Package 1.5.20 (2026-12-01). Each cooldown in `Char.Affects` also carries
+`"ready"`, the epoch second it is ready. The game hashes only the names and
+ready times, so the payload is sent again only when the set changes, not at
+every prompt while a cooldown runs. The package pins a deadline once per
+ready time (from `"seconds"` as the payload arrives) and counts down to it;
+a redraw or `tocMudlet.refresh()` no longer restarts the countdown.
+
 ### Round effects and cooldowns
 
 Package 1.5.19 (2026-12-01). `Char.Affects` carries `"rounds"` on an affect

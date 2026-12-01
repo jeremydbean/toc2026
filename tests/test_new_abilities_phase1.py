@@ -209,7 +209,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn("tonumber(affect.rounds)", xml)
         self.assertIn("payload.cooldowns", xml)
         version = re.search(r'TOC_MUDLET_PACKAGE_VERSION "([\d.]+)"', src("gmcp.c")).group(1)
-        self.assertEqual(version, "1.5.19")
+        self.assertEqual(version, "1.5.20")
         self.assertIn('tocMudlet.version = "%s"' % version, xml)
         self.assertIn('version = "%s"' % version,
                       (ROOT / "mudlet" / "package" / "config.lua").read_text(encoding="utf-8"))
@@ -552,7 +552,9 @@ class CasterAndMonkTests(unittest.TestCase):
                     self.assertRegex(mo.sync("cd"), r"Still Mind\s+ready in 1m \d\ds")
                     self.assertIn("You can use still mind again in", mo.sync("stillmind"))
 
-                    # Corpse Burst: a mobile's corpse goes up against every foe.
+                    # Corpse Burst: a mobile's corpse goes up against every
+                    # mobile fighting the necromancer or the group.
+                    ne.sync("kill guard")
                     st.must(f"load mob {HEDGE_MAGE}", "You create")
                     st.sync("slay hedge")
                     self.assertIn("corpse of a hedge mage", ne.sync("look"))
@@ -637,8 +639,10 @@ class TreasureGoblinTests(unittest.TestCase):
         ham = body(rounds, "void do_hamstring(")
         self.assertLess(ham.index("treasure_goblin_refuses_hold( ch, victim )"),
                         ham.index("WAIT_STATE"))
+        # Both of Provoke's passes ask provokable(), which skips him.
+        self.assertIn("!is_treasure_goblin( vch )", body(rounds, "static bool provokable("))
         provoke = body(rounds, "void do_provoke(")
-        self.assertEqual(provoke.count("is_treasure_goblin( vch )"), 2)
+        self.assertEqual(provoke.count("provokable( ch, vch )"), 2)
 
     def test_hamstring_is_refused_and_he_still_runs(self) -> None:
         start = 4202     # east of the Temple: not safe, and he can run from it

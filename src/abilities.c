@@ -982,6 +982,41 @@ void guild_switch( CHAR_DATA *clerk, CHAR_DATA *ch, char *argument )
 }
 
 
+/*
+ * Monks and necromancers belong to their class's own guild, which takes
+ * them in at level 6 (update.c). The clerk used to let one of level 3 to 5
+ * JOIN the mages, clerics, thieves or warriors instead (review,
+ * 2026-12-01), and then their own guildmaster refused them -- Provoke,
+ * Still Mind and Corpse Burst out of reach. The clerk refuses them now
+ * (spec_guild_clerk); one already placed wrongly is moved at login, from
+ * level 6 (below it, update.c's own grant does it). What the other guild
+ * gave is left as it is.
+ */
+void own_guild_login( CHAR_DATA *ch )
+{
+    char buf[MAX_STRING_LENGTH];
+    int own, was;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL
+    ||   ( ch->class != CLASS_MONK && ch->class != CLASS_NECRO )
+    ||   ch->level < 6 || ch->level >= LEVEL_IMMORTAL )
+        return;
+    own = ch->class == CLASS_MONK ? GUILD_MONK : GUILD_NECRO;
+    if ( ch->pcdata->guild == own )
+        return;
+    was = ch->pcdata->guild;
+    ch->pcdata->guild = (sh_int) own;
+    snprintf( buf, sizeof(buf), "Guild: %s, a level %d %s, moved from the %s guild to the %s guild.",
+              ch->name, ch->level, class_table[ch->class].name,
+              was == GUILD_NONE ? "none" : get_guildname( was ), get_guildname( own ) );
+    log_string( buf );
+    snprintf( buf, sizeof(buf), "You belong to the %s guild, as every %s does; you are its member "
+              "again,\n\rand its guildmaster will train you.\n\r",
+              get_guildname( own ), class_table[ch->class].name );
+    send_to_char( buf, ch );
+    save_char_obj( ch );
+}
+
 /***************************************************************************
  * The new abilities' launch grant (owner, 2026-12-01).
  *
@@ -1078,11 +1113,13 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
     if ( was >= NEW_ABILITIES_VERSION )
         return;
     ch->pcdata->abilities_version = NEW_ABILITIES_VERSION;
-    /* Born after it, or staff: marked, nothing given. */
+    /* Born after it, or staff: marked, nothing given -- and the mark
+       saved at once. A new character's first save came before it, so a
+       crash before the next one left a file with no mark, and the next
+       login showed the notice with nothing in it (review, 2026-12-01). */
     if ( new_character || ch->level >= LEVEL_IMMORTAL )
     {
-        if ( !new_character )
-            save_char_obj( ch );
+        save_char_obj( ch );
         return;
     }
 

@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.19"
+tocMudlet.version = "1.5.20"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -1006,12 +1006,44 @@ function tocMudlet.showPane(which)
   end
 end
 
--- Abilities cooling down (1.5.19): the game sends the seconds left when
--- it sends Char.Affects; they count down here between sends.
+-- Abilities cooling down (1.5.19; 1.5.20): the game sends each one's
+-- ready time ("ready", its epoch second) and the seconds left as it sent
+-- them. Char.Affects is sent again only when the set changes, so the
+-- countdown is the package's: a deadline pinned once per ready time, from
+-- the seconds when the payload has just arrived (no clock skew between
+-- the two machines), and kept through redraws and tocMudlet.refresh().
+tocMudlet.cooldownDeadlines = tocMudlet.cooldownDeadlines or {}
+
+function tocMudlet.cooldownKey(cd)
+  return tostring(cd.name or "?") .. "@" .. tostring(cd.ready or cd.seconds or "")
+end
+
+-- fresh: the payload just arrived, so its seconds are seconds from now.
+function tocMudlet.pinCooldowns(list, fresh)
+  local now, seen = os.time(), {}
+  for _, cd in ipairs(list) do
+    local key = tocMudlet.cooldownKey(cd)
+    seen[key] = true
+    if not tocMudlet.cooldownDeadlines[key] then
+      local secs = math.max(0, tonumber(cd.seconds) or 0)
+      local ready = tonumber(cd.ready)
+      if not fresh and ready then
+        -- An old payload (a refresh): the ready time, never past the
+        -- seconds it was sent with.
+        secs = math.max(0, math.min(secs, ready - now))
+      end
+      tocMudlet.cooldownDeadlines[key] = now + secs
+    end
+  end
+  for key in pairs(tocMudlet.cooldownDeadlines) do
+    if not seen[key] then tocMudlet.cooldownDeadlines[key] = nil end
+  end
+end
+
 function tocMudlet.cooldownLeft(cd)
-  local secs = tonumber(cd.seconds) or 0
-  local at = tocMudlet.cooldownsAt or os.time()
-  return math.max(0, secs - (os.time() - at))
+  local deadline = tocMudlet.cooldownDeadlines[tocMudlet.cooldownKey(cd)]
+  if not deadline then return 0 end
+  return math.max(0, deadline - os.time())
 end
 
 function tocMudlet.cooldownText(secs)
@@ -1043,14 +1075,15 @@ function tocMudlet.drawCooldowns()
   return waiting
 end
 
-function tocMudlet.onAffects()
+function tocMudlet.onAffects(fresh)
   local payload = gmcp and gmcp.Char and gmcp.Char.Affects
   if type(payload) ~= "table" or not tocMudlet.ui.affects then return end
   if tocMudlet.cooldownTimer and killTimer then
     killTimer(tocMudlet.cooldownTimer)
     tocMudlet.cooldownTimer = nil
   end
-  if not tocMudlet.redrawingCooldowns then tocMudlet.cooldownsAt = os.time() end
+  tocMudlet.pinCooldowns(type(payload.cooldowns) == "table" and payload.cooldowns or {},
+    fresh == true)
 
   local list = type(payload.affects) == "table" and payload.affects or {}
   if #list == 0 then
@@ -1149,9 +1182,7 @@ function tocMudlet.scheduleCooldowns()
   if tocMudlet.drawCooldowns() and tempTimer then
     tocMudlet.cooldownTimer = tempTimer(1, function()
       tocMudlet.cooldownTimer = nil
-      tocMudlet.redrawingCooldowns = true
       pcall(tocMudlet.onAffects)
-      tocMudlet.redrawingCooldowns = false
     end)
   end
 end
@@ -2089,7 +2120,7 @@ function tocMudlet.install()
   end
   register("gmcp.Char.Vitals", function() tocMudlet.onVitals() end)
   register("gmcp.Char.Status", function() tocMudlet.onStatus() end)
-  register("gmcp.Char.Affects", function() tocMudlet.onAffects() end)
+  register("gmcp.Char.Affects", function() tocMudlet.onAffects(true) end)
   register("gmcp.Char.Quest", function() tocMudlet.onQuest() end)
   register("gmcp.Char.Target", function() tocMudlet.onTarget() end)
   register("gmcp.Char.Online", function() tocMudlet.onOnline() end)

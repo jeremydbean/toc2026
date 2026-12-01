@@ -155,15 +155,60 @@ bool is_silenced( CHAR_DATA *ch )
     return ch != NULL && is_affected( ch, gsn_silence );
 }
 
+/* Held only by a hamstring that is still on them: a bare AFF2_HOLD left
+   by an old save is no hold (review, 2026-12-01). */
 bool is_held( CHAR_DATA *ch )
 {
-    return ch != NULL && IS_AFFECTED2( ch, AFF2_HOLD );
+    return ch != NULL && IS_AFFECTED2( ch, AFF2_HOLD ) && is_affected( ch, gsn_hamstring );
+}
+
+/* At a load (players and pets): a round affect is never saved, so a hold
+   read from a file has no hamstring under it. Files written before the
+   save left such bits out (affect_bits_for_save, handler.c) kept it, and
+   the character never fled or wimpied again. */
+void hold_repair_at_load( CHAR_DATA *ch )
+{
+    if ( ch == NULL || !IS_AFFECTED2( ch, AFF2_HOLD ) || is_affected( ch, gsn_hamstring ) )
+        return;
+    REMOVE_BIT( ch->affected_by2, AFF2_HOLD );
+    if ( !IS_NPC(ch) && ( ch->desc == NULL || ch->desc->connected != CON_GET_NAME ) )
+    {
+        snprintf( log_buf, 2 * MAX_INPUT_LENGTH,
+                  "Load: %s had a hold with no hamstring; cleared.", ch->name );
+        log_string( log_buf );
+    }
 }
 
 
 /* ------------------------------------------------------------------ */
 /* Cooldowns                                                           */
 /* ------------------------------------------------------------------ */
+
+/*
+ * A ready time held to what the ability's own cooldown allows: never past
+ * now plus its length, and 0 (none) for an ability with no cooldown. A
+ * file's `Cool` and a clock set back are read through this, so no wait
+ * outlasts its ability and the seconds left always fit an int.
+ */
+time_t cooldown_ready_clamped( int sn, time_t ready )
+{
+    int length = ability_cooldown_seconds( sn );
+
+    if ( length <= 0 || ready <= current_time )
+        return 0;
+    if ( ready - current_time > (time_t) length )
+        return current_time + length;
+    return ready;
+}
+
+/* Seconds left in a slot, 0 to the ability's length. */
+static int cooldown_slot_left( CHAR_DATA *ch, int i )
+{
+    time_t ready = cooldown_ready_clamped( ch->pcdata->cooldown[i].sn,
+                                           ch->pcdata->cooldown[i].ready );
+
+    return ready > current_time ? (int) ( ready - current_time ) : 0;
+}
 
 int cooldown_left( CHAR_DATA *ch, int sn )
 {
@@ -174,7 +219,7 @@ int cooldown_left( CHAR_DATA *ch, int sn )
     for ( i = 0; i < MAX_COOLDOWNS; i++ )
         if ( ch->pcdata->cooldown[i].ready > current_time
         &&   ch->pcdata->cooldown[i].sn == sn )
-            return (int) ( ch->pcdata->cooldown[i].ready - current_time );
+            return cooldown_slot_left( ch, i );
     return 0;
 }
 
@@ -200,7 +245,7 @@ void cooldown_set_ready( CHAR_DATA *ch, int sn, time_t ready )
     if ( slot < 0 )
         return;     /* more waits than slots: the newest is forgiven */
     ch->pcdata->cooldown[slot].sn = (sh_int) sn;
-    ch->pcdata->cooldown[slot].ready = ready > current_time ? ready : 0;
+    ch->pcdata->cooldown[slot].ready = cooldown_ready_clamped( sn, ready );
 }
 
 void cooldown_start( CHAR_DATA *ch, int sn, int seconds )
@@ -248,13 +293,13 @@ void cooldowns_show( CHAR_DATA *ch, bool heading )
         int sn = ch->pcdata->cooldown[i].sn;
 
         if ( ch->pcdata->cooldown[i].ready <= current_time
-        ||   sn <= 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+        ||   sn <= 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL
+        ||   cooldown_slot_left( ch, i ) <= 0 )
             continue;
         if ( !any )
             send_to_char( heading ? "Cooling down:\n\r" : "\n\rCooling down:\n\r", ch );
         any = true;
-        cooldown_words( (int) ( ch->pcdata->cooldown[i].ready - current_time ),
-                        when, sizeof(when) );
+        cooldown_words( cooldown_slot_left( ch, i ), when, sizeof(when) );
         ability_title( sn, title, sizeof(title) );
         snprintf( buf, sizeof(buf), "  %-18s ready in %s\n\r", title, when );
         send_to_char( buf, ch );
@@ -349,6 +394,17 @@ static AFFECT_DATA *affect_of( CHAR_DATA *ch, int sn )
     return NULL;
 }
 
+/* A mana ward with under 2 mana behind it (one hit point's worth) holds
+   nothing: it collapses, whether a blow drained it or it was raised dry. */
+static void mana_ward_dry( CHAR_DATA *victim )
+{
+    if ( victim->mana < 2 && is_affected( victim, gsn_mana_ward ) )
+    {
+        affect_strip( victim, gsn_mana_ward );
+        send_to_char( "Your mana ward collapses as your mana runs dry.\n\r", victim );
+    }
+}
+
 /*
  * Aegis, then Mana Ward, take what they can of a landed blow of dam, never
  * past blow_absorb_room(): with the wards before them, at least
@@ -359,7 +415,10 @@ int ability_absorb( CHAR_DATA *victim, int dam, int ward_permille )
     AFFECT_DATA *paf;
     int room, taken = 0;
 
-    if ( victim == NULL || dam <= 0 )
+    if ( victim == NULL )
+        return dam;
+    mana_ward_dry( victim );
+    if ( dam <= 0 )
         return dam;
     room = blow_absorb_room( dam, ward_permille );
     if ( room <= 0 )
@@ -396,20 +455,31 @@ int ability_absorb( CHAR_DATA *victim, int dam, int ward_permille )
             victim->mana -= want * 2;
             taken += want;
         }
-        if ( victim->mana < 2 )
-        {
-            affect_strip( victim, gsn_mana_ward );
-            send_to_char( "Your mana ward collapses as your mana runs dry.\n\r", victim );
-        }
     }
+    mana_ward_dry( victim );
     return dam - taken;
+}
+
+/* Who an angel may watch over: a player, or a player's pet or charmed
+   follower -- never any other mobile, and never Hyrule's own. On Ganon it
+   undid the Silver Arrow: he came back from the finishing SHOOT at a
+   quarter of his health (review, 2026-12-01). */
+static bool angel_may_watch( CHAR_DATA *victim )
+{
+    if ( !IS_NPC(victim) )
+        return true;
+    if ( hyrule_native( victim ) )
+        return false;
+    return victim->master != NULL && !IS_NPC(victim->master)
+        && ( IS_AFFECTED( victim, AFF_CHARM ) || IS_SET( victim->act, ACT_PET ) );
 }
 
 /* A blow that would kill a character watched over leaves them at a
    quarter of their health instead, once (damage(), before the death). */
 bool guardian_angel_save( CHAR_DATA *victim )
 {
-    if ( victim == NULL || victim->hit >= 1 || !is_affected( victim, gsn_guardian_angel ) )
+    if ( victim == NULL || victim->hit >= 1 || !is_affected( victim, gsn_guardian_angel )
+    ||   !angel_may_watch( victim ) )
         return false;
     affect_strip( victim, gsn_guardian_angel );
     victim->hit = UMAX( 1, victim->max_hit / 4 );
@@ -510,6 +580,34 @@ bool ability_affect_describe( const AFFECT_DATA *paf, const char *dur_str,
     return false;
 }
 
+/* Whom Renewal, Aegis and Guardian Angel refuse, said to the caster:
+   Hyrule's own (a collapsed Ganon is never mended or shielded off his
+   last hit point), and for the angel any mobile that is not a pet or
+   charmed follower in the caster's group. Asked by CAST before the mana
+   and by the spells themselves (a wand, a scroll). */
+static bool ability_target_refused( CHAR_DATA *ch, int sn, CHAR_DATA *victim )
+{
+    if ( victim == NULL || !IS_NPC(victim) )
+        return false;
+    if ( sn != gsn_renewal && sn != gsn_aegis && sn != gsn_guardian_angel )
+        return false;
+    if ( hyrule_native( victim ) )
+    {
+        if ( ch != NULL )
+            act( "$N answers to Hyrule; the spell will not take hold.", ch, NULL, victim, TO_CHAR );
+        return true;
+    }
+    if ( sn == gsn_guardian_angel
+    &&   ( ch == NULL || !is_same_group( ch, victim ) || !angel_may_watch( victim ) ) )
+    {
+        if ( ch != NULL )
+            act( "No angel will watch over $N: only a player, or a pet or charmed\n\r"
+                 "follower in your group.", ch, NULL, victim, TO_CHAR );
+        return true;
+    }
+    return false;
+}
+
 /* Refusals a spell of these makes before CAST spends the mana. */
 static OBJ_DATA *burstable_corpse( CHAR_DATA *ch )
 {
@@ -537,6 +635,8 @@ bool ability_spell_refuses( CHAR_DATA *ch, int sn, CHAR_DATA *victim )
     }
     if ( victim == NULL )
         return false;
+    if ( ability_target_refused( ch, sn, victim ) )
+        return true;
     if ( sn == gsn_renewal && is_affected( victim, gsn_renewal ) )
     {
         if ( victim == ch )
@@ -651,19 +751,49 @@ static bool wields_weapon( CHAR_DATA *ch )
     return wield != NULL && wield->item_type == ITEM_WEAPON;
 }
 
+/* A mobile some other player owns -- a pet or charmed follower whose
+   master is outside ch's group. */
+static bool owned_by_another( CHAR_DATA *ch, CHAR_DATA *vch )
+{
+    return IS_NPC(vch) && vch->master != NULL && !IS_NPC(vch->master)
+        && ( IS_AFFECTED( vch, AFF_CHARM ) || IS_SET( vch->act, ACT_PET ) )
+        && !is_same_group( vch->master, ch );
+}
+
+/* A mobile in this room Provoke may turn: fighting someone of ch's group
+   here, not the treasure goblin (goblin.c). */
+static bool provokable( CHAR_DATA *ch, CHAR_DATA *vch )
+{
+    return IS_NPC(vch) && !is_treasure_goblin( vch )
+        && vch->fighting != NULL && vch->fighting != ch
+        && vch->fighting->in_room == ch->in_room
+        && is_same_group( vch->fighting, ch );
+}
+
 void do_provoke( CHAR_DATA *ch, char *argument )
 {
+    CHAR_DATA *refused[CORPSE_BURST_MAX];
     CHAR_DATA *vch, *vch_next;
-    int turned = 0, candidates = 0;
+    int turned = 0, candidates = 0, nrefused = 0, i;
 
     UNUSED_PARAM(argument);
     if ( !ability_ready( ch, gsn_provoke ) )
         return;
     for ( vch = ch->in_room->people; vch != NULL; vch = vch->next_in_room )
-        if ( IS_NPC(vch) && vch->fighting != NULL && vch->fighting != ch
-        &&   vch->fighting->in_room == ch->in_room
-        &&   is_same_group( vch->fighting, ch ) && !is_treasure_goblin( vch ) )
-            candidates++;
+    {
+        if ( !provokable( ch, vch ) )
+            continue;
+        /* Another player's pet or charmie only where you could attack it
+           yourself: the PK rules (is_safe), which say why not (review,
+           2026-12-01: a pet in a PK fight was pulled past them). */
+        if ( owned_by_another( ch, vch ) && is_safe( ch, vch ) )
+        {
+            if ( nrefused < CORPSE_BURST_MAX )
+                refused[nrefused++] = vch;
+            continue;
+        }
+        candidates++;
+    }
     if ( candidates == 0 )
     {
         send_to_char( "Nothing here is fighting your group.\n\r", ch );
@@ -676,14 +806,18 @@ void do_provoke( CHAR_DATA *ch, char *argument )
     for ( vch = ch->in_room->people; vch != NULL; vch = vch_next )
     {
         int chance;
+        bool skip = false;
 
         vch_next = vch->next_in_room;
         /* Mobiles only: a player chooses their own foe. Nothing keeps the
            treasure goblin in a fight (goblin.c). */
-        if ( !IS_NPC(vch) || is_treasure_goblin( vch )
-        ||   vch->fighting == NULL || vch->fighting == ch
-        ||   vch->fighting->in_room != ch->in_room
-        ||   !is_same_group( vch->fighting, ch ) )
+        if ( !provokable( ch, vch ) )
+            continue;
+        /* The count above asked is_safe already (and said why). */
+        for ( i = 0; i < nrefused; i++ )
+            if ( refused[i] == vch )
+                skip = true;
+        if ( skip || ( nrefused >= CORPSE_BURST_MAX && owned_by_another( ch, vch ) ) )
             continue;
         chance = get_skill( ch, gsn_provoke ) * 3 / 4 + 2 * ( ch->level - vch->level );
         chance = URANGE( 5, chance, 95 );
@@ -692,6 +826,7 @@ void do_provoke( CHAR_DATA *ch, char *argument )
             act( "$N ignores your challenge.", ch, NULL, vch, TO_CHAR );
             continue;
         }
+        check_killer( ch, vch );
         stop_fighting( vch, false );
         set_fighting( vch, ch );
         if ( ch->fighting == NULL )
@@ -864,10 +999,23 @@ void do_bulwark( CHAR_DATA *ch, char *argument )
     act( "$n sets $s feet and braces behind $p.", ch, shield, NULL, TO_ROOM );
 }
 
+/* Whether a blow just killed victim: a mobile extracted or lying dead, a
+   player whose death count moved (raw_kill sends them on, alive). Only
+   the extraction check reads nothing from a mobile already let go. */
+static bool blow_killed( CHAR_DATA *victim, int deaths_before )
+{
+    if ( char_data_released( victim ) )
+        return true;
+    if ( victim->position == POS_DEAD )
+        return true;
+    return !IS_NPC(victim) && victim->pcdata != NULL
+        && victim->pcdata->session_deaths != deaths_before;
+}
+
 void do_headsman( CHAR_DATA *ch, char *argument )
 {
     CHAR_DATA *victim;
-    ROOM_INDEX_DATA *room;
+    int deaths;
 
     if ( !ability_ready( ch, gsn_headsmans_blow ) )
         return;
@@ -889,7 +1037,6 @@ void do_headsman( CHAR_DATA *ch, char *argument )
 
     WAIT_STATE( ch, skill_table[gsn_headsmans_blow].beats );
     check_killer( ch, victim );
-    room = victim->in_room;
     if ( !ability_roll( ch, gsn_headsmans_blow ) )
     {
         check_improve( ch, gsn_headsmans_blow, false, 2 );
@@ -900,10 +1047,13 @@ void do_headsman( CHAR_DATA *ch, char *argument )
     act( "You raise your weapon high over $N...", ch, NULL, victim, TO_CHAR );
     act( "$n raises $s weapon high over you...", ch, NULL, victim, TO_VICT );
     act( "$n raises $s weapon high over $N...", ch, NULL, victim, TO_NOTVICT );
+    deaths = IS_NPC(victim) ? 0 : victim->pcdata->session_deaths;
     one_hit( ch, victim, gsn_headsmans_blow );
     /* A kill gives half the time back, never all of it (owner,
-       2026-12-01: nothing without its delay). */
-    if ( gone_after_blow( victim, room ) )
+       2026-12-01: nothing without its delay). A kill only: a foe that
+       fled at the blow (wimpy, the treasure goblin bolting) left the room
+       alive and gave nothing back (review, 2026-12-01). */
+    if ( blow_killed( victim, deaths ) )
     {
         ch->wait = UMIN( ch->wait, skill_table[gsn_headsmans_blow].beats / 2 );
         send_to_char( "The kill leaves you ready sooner.\n\r", ch );
@@ -1170,6 +1320,8 @@ void spell_renewal( int sn, int level, CHAR_DATA *ch, void *vo )
     CHAR_DATA *victim = (CHAR_DATA *) vo;
     AFFECT_DATA af;
 
+    if ( ability_target_refused( ch, sn, victim ) )
+        return;
     if ( is_affected( victim, sn ) )
     {
         if ( victim == ch )
@@ -1196,6 +1348,8 @@ void spell_aegis( int sn, int level, CHAR_DATA *ch, void *vo )
     CHAR_DATA *victim = (CHAR_DATA *) vo;
     AFFECT_DATA af;
 
+    if ( ability_target_refused( ch, sn, victim ) )
+        return;
     if ( is_affected( victim, sn ) )
     {
         if ( ch != NULL )
@@ -1219,6 +1373,8 @@ void spell_guardian_angel( int sn, int level, CHAR_DATA *ch, void *vo )
     CHAR_DATA *victim = (CHAR_DATA *) vo;
     AFFECT_DATA af;
 
+    if ( ability_target_refused( ch, sn, victim ) )
+        return;
     if ( is_affected( victim, sn ) )
     {
         act( "An angel already watches over $N.", ch, NULL, victim, TO_CHAR );
@@ -1278,10 +1434,15 @@ void spell_corpse_burst( int sn, int level, CHAR_DATA *ch, void *vo )
         return;
     }
     corpse_level = UMAX( 1, corpse->level );
-    /* What it held falls to the floor; the corpse is spent. */
+    /* What it held falls to the floor; the corpse is spent. It is the
+       kill's pay as a GET from the corpse would be (log/progress.tsv),
+       and a potion or scroll is no longer the corpse's to time out. */
     for ( obj = corpse->contains; obj != NULL; obj = obj_next )
     {
         obj_next = obj->next_content;
+        progress_loot_from( ch, corpse, obj );
+        if ( obj->item_type == ITEM_POTION || obj->item_type == ITEM_SCROLL )
+            obj->timer = 0;
         obj_from_obj( obj );
         obj_to_room( obj, room );
     }
@@ -1289,9 +1450,12 @@ void spell_corpse_burst( int sn, int level, CHAR_DATA *ch, void *vo )
     act( "$p swells, splits, and bursts in a spray of black rot!", ch, corpse, NULL, TO_ROOM );
     extract_obj( corpse );
 
+    /* Mobiles fighting the caster or the group, as Sweeping Strike picks
+       them; an idle bystander is left alone (review, 2026-12-01). */
     for ( vch = room->people; vch != NULL && n < CORPSE_BURST_MAX; vch = vch->next_in_room )
-        if ( vch != ch && !is_safe_spell( ch, vch, true ) && !IS_AFFECTED2( vch, AFF2_GHOST )
-        &&   ( IS_NPC(vch) || vch->fighting == ch ) )
+        if ( IS_NPC(vch) && vch->fighting != NULL
+        &&   ( vch->fighting == ch || is_same_group( vch->fighting, ch ) )
+        &&   !is_safe_spell( ch, vch, true ) && !IS_AFFECTED2( vch, AFF2_GHOST ) )
             targets[n++] = vch;
     for ( i = 0; i < n; i++ )
     {

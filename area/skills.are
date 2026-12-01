@@ -1139,6 +1139,8 @@ A roar that pulls the fight onto you.  Every mobile in the room that is
 fighting someone in your group rolls to turn and fight you instead -- the
 better you know the skill, and the more levels you have over it, the
 likelier.  Players are never moved by it; they choose their own foes.
+Another player's pet or charmed follower, outside your group, turns only
+where you could attack it yourself.
 
   - Two rounds of lag.  Nothing happens, and nothing is spent, when no
     mobile here is fighting your group.
@@ -1157,7 +1159,8 @@ Syntax: hamstring [victim]
 
 A cut behind the knee.  If it lands, your foe cannot flee -- neither a
 typed FLEE nor WIMPY, nor a mobile's own flight -- and loses 2 DEX, for
-three combat rounds.  It starts a fight if you are not in one.
+three combat rounds.  It stops fleeing only: RECALL still works.  It
+starts a fight if you are not in one.
 
   - Needs a wielded weapon.  Two rounds of lag, landed or not.
   - On another player it works only as blindness does: on one more than
