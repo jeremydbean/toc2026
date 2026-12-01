@@ -348,8 +348,13 @@ void do_spells(CHAR_DATA *ch, char *argument)
 	  skill_table[sn].spell_fun != spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
-	found = true;
 	lev = skill_table[sn].skill_level[ch->class];
+	/* The lists are indexed by level: a row with no level for this class
+	   (petrify's -1) wrote before the array -- SKILLS aborted the game
+	   for an immortal holding every skill (2026-12-01). */
+	if ( lev < 0 || lev >= LEVEL_HERO1 )
+	    continue;
+	found = true;
 	if (ch->level < lev)
           snprintf(buf, sizeof(buf), "%-18s  n/a      ", skill_table[sn].name);
         else
@@ -418,8 +423,13 @@ void do_skills(CHAR_DATA *ch, char *argument)
 	  skill_table[sn].spell_fun == spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
-	found = true;
 	lev = skill_table[sn].skill_level[ch->class];
+	/* The lists are indexed by level: a row with no level for this class
+	   (petrify's -1) wrote before the array -- SKILLS aborted the game
+	   for an immortal holding every skill (2026-12-01). */
+	if ( lev < 0 || lev >= LEVEL_HERO1 )
+	    continue;
+	found = true;
         if (ch->level < lev)
           snprintf(buf, sizeof(buf), "%-18s n/a      ", skill_table[sn].name);
         else

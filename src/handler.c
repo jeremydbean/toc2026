@@ -282,7 +282,19 @@ void grant_full_kit( CHAR_DATA *ch )
     if ( !has_full_kit( ch ) )
 	return;
     for ( sn = 0; sn < MAX_SKILL && skill_table[sn].name != NULL; sn++ )
+    {
+	int cl;
+	bool any_class = false;
+
+	/* Effect-only rows (petrify: -1 for every class, 2026-12-01 crash)
+	   are no skill to hold: SKILLS indexed its lists by that -1. */
+	for ( cl = 0; cl < MAX_CLASS; cl++ )
+	    if ( skill_table[sn].skill_level[cl] >= 0 )
+		any_class = true;
+	if ( !any_class || sn == 0 )
+	    continue;
 	ch->pcdata->learned[sn] = 100;
+    }
 }
 
 /* for returning skill information */

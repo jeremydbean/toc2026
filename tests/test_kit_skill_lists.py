@@ -1,0 +1,58 @@
+"""SKILLS and SPELLS for an immortal holding the full kit (2026-12-01).
+
+The kit set every skill_table row to 100%, petrify among them, whose level
+is -1 for every class. SKILLS indexes its lists by the skill's level, so
+it wrote before the array; the hardened Linux build aborted the game the
+moment the owner typed SKILLS. Rows with no class level are no skill to
+hold, and the lists skip any level they cannot index. The sanitizer build
+in CI catches the old write in the live test below.
+
+Synthetic Z characters in a disposable world.
+"""
+from __future__ import annotations
+
+import unittest
+from pathlib import Path
+
+from live_mud import LiveMud, create_character, login, patch_player_file, skip_reason
+
+ROOT = Path(__file__).resolve().parents[1]
+SKIP = skip_reason()
+PW = "Zkitlist1"
+
+
+class SourceTests(unittest.TestCase):
+    def test_lists_and_kit_are_guarded(self) -> None:
+        skills = (ROOT / "src" / "skills.c").read_text(encoding="latin-1")
+        self.assertEqual(skills.count("if ( lev < 0 || lev >= LEVEL_HERO1 )"), 2)
+        handler = (ROOT / "src" / "handler.c").read_text(encoding="latin-1")
+        kit = handler[handler.index("void grant_full_kit"):]
+        self.assertIn("skill_level[cl] >= 0", kit[:900])
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class LiveTests(unittest.TestCase):
+    def test_skills_and_spells_for_the_full_kit(self) -> None:
+        with LiveMud() as mud:
+            with mud.connect(timeout=120) as c:
+                create_character(c, "Zkitlist", PW)
+                c.send("quit")
+                self.assertTrue(c.wait_closed())
+            patch_player_file(mud, "Zkitlist", Levl=72, Room=4207)
+            with mud.connect(timeout=120) as c:
+                login(c, "Zkitlist", PW)
+                c.sync("scroll 0")
+                skills = c.sync("skills", timeout=30)
+                self.assertIn("Level", skills)
+                self.assertNotIn("petrify", skills)
+                spells = c.sync("spells", timeout=30)
+                self.assertIn("Level", spells)
+                # Still answering: the game is up.
+                c.must("score", "Zkitlist")
+                c.send("quit")
+                self.assertTrue(c.wait_closed())
+            self.assertNotIn("'petrify'", (mud.player_dir / "Zkitlist").read_text(encoding="latin-1"))
+
+
+if __name__ == "__main__":
+    unittest.main()
