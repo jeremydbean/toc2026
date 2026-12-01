@@ -2,7 +2,7 @@
 Name Misery~
 Id   59089
 Serial 133148
-LogO 1796167115
+LogO 1796167149
 Vers 4
 Desc .                       //:::::::::::::::::::::::::::::::::::::::::::::\\
 
@@ -114,7 +114,7 @@ AbilVer 1
 Cast Fors
 Levl 54
 Tru  70
-Plyd 1679225
+Plyd 1679259
 ListRemorts ~
 NumRemorts 0
 Note 1792619733
@@ -126,9 +126,9 @@ NewGold 58
 NewPlat 7481
 NewCopp 66
 NewSilv 83
-BankCP 1167410644588
-IntTime 1795971089
-IntTotal 78338623793
+BankCP 1173247697810
+IntTime 1796143889
+IntTotal 84175677015
 Dcount 0
 SavedOnce 1
 PkRec 0
@@ -192,7 +192,7 @@ AchCount repairs 18
 AchSet areas 197071549 1257795624 1368665472 1674073230 1924732122 ~
 AchSet rooms 1047 2401 2403-2404 2420-2423 2427 2494 2507 4201-4202 4207-4208 10176 17109 30607 ~
 AchSet psi-disciplines 3 ~
-LastOut  1796167115
+LastOut  1796167149
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1795983834
@@ -254,7 +254,7 @@ Pnts 40
 TSex 2
 LLev 3
 HMVP 1783 760 418
-Cond 0 100 100
+Cond 0 24 24
 Alias / who~
 Alias f flee~
 Alias ] recall~
@@ -322,7 +322,7 @@ Gr 'monk basics'
 Gr 'thief default'
 Gr 'monk default'
 Gr 'thief guild'
-AffD 'giant strength'   0   7   1   1          0          0
+AffD 'giant strength'   0   6   1   1          0          0
 End
 
 #O
