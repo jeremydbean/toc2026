@@ -1,0 +1,21 @@
+=== crash: signal 6 at 1796167242 during a command; the last commands, oldest first:
+build d556df3aff6d16bb888f3b665e3c3dccc359bca3
+--- backtrace ---
+/srv/toc/current/merc(+0x165c04)[0xbff0a4ae5c04]
+linux-vdso.so.1(__kernel_rt_sigreturn+0x0)[0xeca16b81ba60]
+/lib/aarch64-linux-gnu/libc.so.6(+0x874b8)[0xeca16b6174b8]
+/lib/aarch64-linux-gnu/libc.so.6(gsignal+0x1c)[0xeca16b5ccb3c]
+/lib/aarch64-linux-gnu/libc.so.6(abort+0xf4)[0xeca16b5b7e00]
+/lib/aarch64-linux-gnu/libc.so.6(+0x7aac4)[0xeca16b60aac4]
+/lib/aarch64-linux-gnu/libc.so.6(+0xf82a8)[0xeca16b6882a8]
+/lib/aarch64-linux-gnu/libc.so.6(+0xf7ae4)[0xeca16b687ae4]
+/lib/aarch64-linux-gnu/libc.so.6(__snprintf_chk+0xc0)[0xeca16b689170]
+/srv/toc/current/merc(do_skills+0x26c)[0xbff0a4b0a89c]
+/srv/toc/current/merc(+0x1322cc)[0xbff0a4ab22cc]
+/srv/toc/current/merc(interpret+0xb4)[0xbff0a4ab3314]
+/srv/toc/current/merc(game_loop_unix+0x8ac)[0xbff0a4a4f620]
+/srv/toc/current/merc(main+0x1b8)[0xbff0a49d13f8]
+/lib/aarch64-linux-gnu/libc.so.6(+0x284c4)[0xeca16b5b84c4]
+/lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x98)[0xeca16b5b8598]
+/srv/toc/current/merc(_start+0x30)[0xbff0a49d1530]
+=== end ===
