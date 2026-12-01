@@ -101,7 +101,7 @@ Contextual movement may also be attached to `push`, `pull`, `move`, `turn`,
 | `wear`, `wield`, `hold` | Equip an object; `hold` takes wands, staves and other held items (a light goes in the light slot) |
 | `secondary` | Equip or manage a secondary weapon where allowed |
 | `remove` | Unequip an object |
-| `sacrifice`, `junk` | Destroy an object lying on the ground for a little copper (`junk` is `sacrifice`) |
+| `sacrifice <object>`, `sacrifice <object> all`, `junk <object>` | Destroy an object lying on the ground for a little copper (`junk` is `sacrifice`). A corpse or container that still holds anything needs `all`, which gives the gods its contents too; a player's corpse that holds anything is always refused |
 | `open`, `close`, `lock`, `unlock`, `pick`, `doorbash` | Operate doors and containers |
 | `fill`, `drink`, `eat`, `feed` | Food, drink, and containers |
 | `quaff`, `recite`, `brandish`, `zap` | Activate potions, scrolls, staves, and wands |
@@ -142,7 +142,8 @@ bank commands require the appropriate NPC or room.
 | `murder` | Attack a player; the victim yells and it is logged. `mur`/`murde` only say to type it in full |
 | `cast` | Cast a known spell |
 | `flee` | Attempt to escape combat |
-| `wimpy [number]`, `wimpy afk flee`, `recall` or `off` | Set automatic flee threshold; what to do if attacked while AFK |
+| `wimpy`, `wimpy <number>` | Try to flee automatically when a blow leaves you below that many hit points (`wimpy` alone: a fifth of your maximum) |
+| `wimpy afk`, `wimpy afk flee\|recall\|off` | Show or set what to try if you are attacked while AFK; see [AFK and idling](#afk-and-idling) |
 | `rescue` | Attempt to redirect an ally's opponent |
 | `backstab`, `bs` | Thief-style opening attack when available |
 | `bash`, `trip`, `dirt`, `disarm`, `kick` | Common physical control and attacks |
@@ -218,9 +219,32 @@ remort thresholds and class/race restrictions.
 | `quiet`, `deaf` | `quiet`: only says and emotes; `deaf`: no tells. `shout` alone toggles hearing shouts |
 | `ignore <player>`, `ignore`, `ignore clear` | Stop hearing a player (up to 20; kept between logins); the same again takes them off |
 | `beep` | Staff-level or context-limited alert command |
-| `afk [message]` | Mark yourself away; tellers see your message; a new command, a step elsewhere, or a tell clears it. Ten minutes without a new command or a step of your own marks you AFK anyway. Pickpockets leave AFK players alone; `wimpy afk flee` or `wimpy afk recall` gets you out the moment you are attacked while AFK |
+| `afk`, `afk <message>` | Mark yourself away; tellers see your message. `afk` again, a new command, a step elsewhere, or a tell you send clears it. The game also marks you after about ten minutes without a new command; see [AFK and idling](#afk-and-idling) |
 
 Some channel commands are level-gated or may be disabled by local rules.
+
+### AFK and idling
+
+Two separate clocks run while you are away:
+
+- **Auto-AFK** marks you AFK after about ten minutes without a *new*
+  command. A client re-sending the same few lines does not count as play
+  unless it walks you somewhere. Your next new command, or a step of your
+  own, clears it. AFK never logs you out, and while you are AFK
+  pickpockets leave your purse alone.
+- **The idle limit** counts game ticks with no input at all: 30 ticks, plus
+  2 for every five levels, doubled from your third remort (level 50 with no
+  remorts is 50 ticks; level 56 with three is 104). A tick is 40 to 80
+  seconds, so treat these as rough times, not exact minutes. Past the limit
+  a connected player goes to the void and a link-dead one is saved and
+  logged out. Staff are exempt.
+
+`wimpy afk flee` or `wimpy afk recall` sets what to try if something attacks
+you while you are AFK: flee at the first blow, whatever your hit points, or
+recall. It is an attempt under the usual rules, not a guarantee: a failed flee
+is tried again at the next blow, a recall from a fight costs what `recall`
+costs, and a room that blocks recall still blocks it. `wimpy afk off` turns it
+off; the setting is saved.
 
 ## Quests And PK
 
@@ -243,12 +267,11 @@ an irreversible action.
 | `brief`, `compact`, `scroll` | Control output density and paging |
 | `color` | Configure color |
 | `damagenumbers` | Toggle numeric damage display |
-| `screenreader`, `screenreader on\|off` | Text for reading aloud: no colour, no decorative lines or box borders, every word kept; saved |
-| `screenreader combat full\|brief\|quiet` | How many blow lines you get, screen reader on or off: every one, only yours and those that land on you, or only a blow that takes a tenth of your health |
+| `screenreader`, `screenreader on\|off` | Text for reading aloud: no colour, no decorative lines or box borders, every word kept; saved with your character |
+| `screenreader combat`, `screenreader combat full\|brief\|quiet` | How many blow lines you get: every one, only yours and those at you that land, or none but a blow that takes a tenth of your health. A saved game setting, so it works in every client and with screen reader mode off; deaths, warnings, prompts and speech always come |
 | `prompt` | Configure the command prompt |
 | `alias` | Manage server-side aliases; one may run up to ten commands separated by `;` |
 | `description`, `title` | Customize character presentation; a title you set stays through levels until `title default` |
-| `afk [message]` | Toggle away status (lifts when you play again) |
 
 `AUTOGOLD` takes currency directly from a defeated mobile's corpse when
 `AUTOLOOT` is off. `AUTOSAC` sacrifices only empty corpses; anything that was
@@ -268,8 +291,8 @@ download, but does not currently include Mudlet's automatic mapper. See the
 
 | Commands | Use |
 |---|---|
-| `save` | Save now (the game also saves you about once a minute, every tick); keys other than Hyrule's small keys, blank maps and quest recovery items are never saved |
-| `quit` | Leave the game normally |
+| `save` | Save now. The game also saves you every tick (typically 40 to 80 seconds) and when you quit. Keys other than Hyrule's small keys, blank maps and quest recovery items are never saved |
+| `quit` | Save and leave the game. If that first save definitely fails, you stay in the game with nothing lost and are told to try `quit` again |
 | `qui` | Only a reminder: `quit` must be typed in full (`quie` is `quiet`) |
 | `password` | Change the character password |
 | `delete` | Begin permanent character deletion; read every confirmation |
@@ -285,7 +308,7 @@ Telnet.
 |---|---|
 | `help <topic>` | Search in-game help |
 | `adventure` | A few things you might do next, each with its command or `walkto`: Mud School, first fight, training, the guild choice, a quest, areas at your level, company. Read-only; never sent unasked |
-| `adventure return` | Coming back: how long you were away, what you left under way, the next command to type, and the hints you have had |
+| `adventure return`, `adventure back` | Coming back: how long you were away, what you left under way (a quest and its time left, errands or an expedition, the next Triforce piece, rested experience), whether a quest is ready, the next command to type, and the tutorial hints you have already had. It never names a quest target, a place you have not been told of, or a hint you have not earned |
 | `tutorial`, `tutorial on`, `tutorial off`, `tutorial next`, `tutorial <topic>` | The new-player hints: status, turn them on or off (progress is kept), show the next one now, or one you have had again |
 | `commands` | Show currently available commands |
 | `socials` | List social actions |

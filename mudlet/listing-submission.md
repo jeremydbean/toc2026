@@ -18,8 +18,8 @@ Mudlet's opening connection screen after the GMCP build is deployed publicly.
 
 Suggested short description:
 
-> Times of Chaos is a long-running fantasy hack-and-slash MUD: about 7,800
-> rooms across a hundred areas, levels to 59 with remorts, six classes and
+> Times of Chaos is a long-running fantasy hack-and-slash MUD: nearly 7,800
+> rooms across about ninety-five areas, levels to 59 with remorts, six classes and
 > their guilds, quests and dailies, achievements, seasonal holiday fairs,
 > player castles, a Zelda-inspired dungeon chain, and a guided Mud School
 > for new players.

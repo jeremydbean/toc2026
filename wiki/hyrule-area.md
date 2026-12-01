@@ -257,8 +257,10 @@ can be given, dropped, put in a container, sold or looted from somebody
 else's corpse, or one character could carry another through. A tool lying
 in Hyrule gives each player who picks it up a copy of their own, so a whole
 party equips without waiting on a reset. Bombs, the shop's candle and small
-keys can still be traded. A key is not saved when you quit, like every key
-in the game: beat the guardian again for another.
+keys can still be traded. Hyrule's small keys are kept through a quit; a
+dungeon's own small keys crumble when you leave that dungeon, the shops' keys
+do not, and a guardian's key lasts until its holder takes the chest's prize
+(see the runtime rules under "Puzzle Commands" below).
 
 **Entry levels.** There is no minimum level at any door. The gates already
 make the order strict, and each dungeon's band is a warning in its own
@@ -586,6 +588,9 @@ after it, he had already healed a tenth a pulse, and lost fights read
 | 9,000-12,000, 130-200, 0 or -20 | unbuffed | -- | lost all six (34-46 s; 82-89%) | -- |
 | **12,000, 200-245, -40** | **Hermie** | **lost 2 of 2 (76-90 s; 44-51%)** | **won 1 of 2 (lost at 8%), 116-123 s** | **won 2 of 2, all four standing, 96-113 s** |
 
+Each row gives the settings that trial used, on 2026-11-24, before the
+per-player round share and the 15,000 hit points of 2026-11-25 below.
+
 **No one fighter overwhelms him, and he has a quarter more health** (owner,
 2026-11-24: "Misery is really destroying ganon now ... we need to
 strengthen ganon"; 2026-11-25: "increase Ganon to about twice his hp or
@@ -604,9 +609,9 @@ measured, so a median trio will lose somewhat more often; not played again.
 The Silver Arrow's finishing SHOOT is never held back, and CONSIDER caps
 each player's side at the same share (`hyrule_ganon_round_cap`).
 
-So he was **12,000 hit points with four fireballs of 200-245** (15,000
-since 2026-11-25) (about 122
-through sanctuary). Unbuffed median players hardly hurt him at any setting
+So from 2026-11-24 he had **12,000 hit points with four fireballs of
+200-245** (about 122 through sanctuary), and since 2026-11-25 **15,000**
+with the same fireballs. Unbuffed median players hardly hurt him at any setting
 tried -- three did 30-40 a second between them and lasted under fifty
 seconds even with his fire at 130-170 and his armour at 0 -- so the
 basis is the one his 2026-11-18 tuning had: strong players, buffed. Better
@@ -755,7 +760,7 @@ a fresh guardian; "used" is the player's health spent in a win):
 | 6 | Gohma | 43 | 2,200 | 34 | the eye 15-20 | won 3 of 6, 56-86% used; lost with 63-558 left | 90-120 s |
 | 7 | ancient Aquamentus | 49 | 2,450 | 38 | 3 fireballs 8-12 | won 5 of 6, 62-82% used | 100-130 s |
 | 8 | ashen Gleeok | 55 | 9,200 | 45 | 4 heads 12-18 | a pair won 3 of 4 (one left at 1-42); alone lost 2 of 2 | 150-185 s |
-| 9 | Ganon | 64 | 67,500 (15,000 since 2026-11-25) | 100 | 4 fireballs 130-170 (250-305 from 2026-11-18, 200-245 since 11-24) | a trio won 3 of 3 (one or two dead each time); a pair lost 2 of 2 | 20-40 s |
+| 9 | Ganon | 64 | 67,500 in these trials (15,000 now) | 100 | 4 fireballs 130-170 in these trials (200-245 now) | with the Silver Arrow's old tenth a blow: a trio won 3 of 3 (one or two dead each time); a pair lost 2 of 2 | 20-40 s |
 
 Across the first seven that is 34 wins in 45, a little over two in three;
 single guardians sit between three in six and five in six, which six tries

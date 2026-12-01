@@ -1,7 +1,10 @@
 /***************************************************************************
  * Resurrection (owner, 2026-10-25).
  *
- * A member of the cleric guild casts RESURRECTION on a player's corpse.
+ * A cleric -- by class in any guild, or any class in the cleric guild
+ * (2026-11-27) -- casts RESURRECTION on a player's corpse, once it has
+ * learned the spell at its usual level. Primary clerics get it with
+ * "cleric basics", so they can practise it wherever they guild.
  * Nothing happens to the dead until they say so: the corpse's owner is
  * offered the return, and ACCEPT brings them to the corpse at one hit
  * point with everything it held; DECLINE, or two minutes, ends the offer.

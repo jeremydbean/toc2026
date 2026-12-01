@@ -1166,14 +1166,18 @@ are AFK, with your message if you gave one.  Typing AFK again, a new
 command, walking somewhere, or sending a TELL or REPLY clears it.  It
 lasts only for this session.
 
-After ten minutes without a new command you are marked AFK for you; a
-client re-sending the same few commands does not count, unless they walk
-you somewhere.  Your next new command, or a step you take, clears that
-one.
+After about ten minutes without a new command you are marked AFK for
+you; a client re-sending the same few commands does not count, unless
+they walk you somewhere.  Your next new command, or a step you take,
+clears that one.  AFK never logs you out.  The idle limit is separate
+and longer: 30 ticks with nothing typed at all, plus 2 for every five
+levels, doubled from your third remort.  Past it you go to the void, or
+are saved and logged out if your link was lost.
 
 While you are AFK pickpockets leave your purse alone; nothing else holds
-back.  WIMPY AFK FLEE or WIMPY AFK RECALL gets you out the moment
-anything attacks you while you are away.  See SHADOWMELD.
+back.  WIMPY AFK FLEE or WIMPY AFK RECALL tries to get you out when
+anything attacks you while you are away; the usual FLEE and RECALL rules
+apply.  See SHADOWMELD.
 
 Example: afk back in ten minutes
 
@@ -1860,6 +1864,9 @@ Syntax: quit
 Saves your character and leaves the game.  You cannot quit in a fight, and
 your things, purse, bank and stash are all kept.  Where you quit matters
 for rest: see RESTED.
+
+If your character cannot be saved, QUIT keeps you in the game, with
+nothing lost, and says so: type QUIT again in a moment.
 
 QUIT has to be typed in full.  QUI only reminds you to spell it out, and
 shorter words run other commands: Q and QU are QUESTION.
@@ -3835,8 +3842,8 @@ See also: PRACTICELIST, TRAIN, GAIN, SKILLS
 0 SAVE~
 Syntax: save
 
-Saves your character now.  The game also saves you about every five
-minutes and when you quit, so you seldom need it; it costs a few seconds
+Saves your character now.  The game also saves you every tick (40 to 80
+seconds) and when you quit, so you seldom need it; it costs a few seconds
 of lag.
 
 Some things are never saved, and are gone at your next login:
@@ -4367,12 +4374,13 @@ yourself, unless you are still lagged from a command of your own or from
 a bash or trip.  WIMPY alone sets it to a fifth of your maximum hit
 points; a number may be anything from 0 to half your maximum.
 
-WIMPY AFK says what happens if anything attacks you while you are AFK:
-FLEE flees at once, whatever your hit points and with no wait; RECALL
-recalls at once; OFF does nothing.  They follow the usual rules: a flee
-that fails is tried again at the next blow, a recall from a fight costs
-what RECALL costs, and a room that blocks recall still blocks it.  It is
-saved with your character.  WIMPY AFK alone shows your setting.
+WIMPY AFK says what to try if anything attacks you while you are AFK:
+FLEE tries to flee at the first blow, whatever your hit points and with
+no wait; RECALL tries to recall; OFF does nothing.  It is an attempt
+under the usual rules, not a promise: a flee that fails is tried again
+at the next blow, a recall from a fight costs what RECALL costs, and a
+room that blocks recall still blocks it.  It is saved with your
+character.  WIMPY AFK alone shows your setting.
 
 Some creatures are wimpy too.
 

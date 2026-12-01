@@ -145,6 +145,14 @@ Players reads extensionless, alphabetic save filenames from `PLAYER_PATH`.
 Names are resolved case-insensitively while preserving their real filename
 casing. Symlinks and invalid filenames are ignored.
 
+The player search needs the admin token, and it covers dormant characters
+too: those the game has moved to `player/archive/` at boot because they
+have not been saved in two years (`PLAYER_ARCHIVE_DAYS`, 730). They appear
+in the list beside everyone else, and opening one shows the status
+"Archived (not seen in two years; logging in brings them back)". Nothing is
+moved by viewing it. If a live save and an archived file share a name, the
+search lists the name once and the profile is read from the live save.
+
 The profile includes resources, class, guild, race, remorts, currency,
 attributes, armor, active affects, learned skills, description, and equipped
 objects. Password hashes and carried inventory are not returned.
@@ -394,7 +402,9 @@ For a split deployment, pass the reachable game address with `--mud-host` and
 
 Unlock admin access, verify `PLAYER_PATH`, and confirm the dashboard account
 can read regular player files. Directories, dotted files, names containing
-nonletters, and symlinks are intentionally hidden.
+nonletters, and symlinks are intentionally hidden. Archived characters are read from
+`PLAYER_PATH/archive`, so that folder must be readable too for them to
+appear.
 
 ### Logs say file not found
 

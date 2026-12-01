@@ -139,10 +139,11 @@ client.
 Leave **Enable GMCP** and **Allow server to install script packages** enabled,
 then connect to `timesofchaos.com` port `9000` (or `localhost:9000` for a
 local server). The server automatically supplies the official package and its
-world map. The interface includes live health, mana, movement, and experience
-gauges plus an embedded mapper; the map shows only the rooms the character
-knows -- rooms walked into, areas whose map they hold, and Dresden, Mud School
-and Limbo -- and fills in as they explore. Revisited rooms refresh their names,
+world atlas (7,515 rooms in 91 map areas, recounted 2026-11-30). The interface
+includes live health, mana, movement, and experience gauges plus an embedded
+mapper. The atlas sits under a discovery fog: the map shows only the rooms the
+character knows -- rooms walked into, areas whose map they hold, and Dresden,
+Mud School and Limbo -- and clears as they explore. Revisited rooms refresh their names,
 areas, terrain, and visible exits, so removed or retargeted exits do not remain
 stale.
 

@@ -229,11 +229,9 @@ online do not hold it (2026-11-29: MSSP's MORTALS count, read with
 `toc-game-probe --mortals`); they get the deploy's warning and save like
 anyone. `[deploy with players]` on a line of its own, in any commit
 waiting to ship, lifts the hold after a minute's warning. A game that is not
-running at all is deployed. A deploy
-by hand is the override; from a session that can only push, so is
-`[deploy with players]` on a line of its own in any waiting commit (owner, 2026-10-24), which
-still waits for CI, gives players a minute's warning and then the usual
-announce and save. Docs, tests and state-sync commits never
+running at all is deployed. A deploy by hand is the other override; both
+markers are explained once, in [New Machine Setup](new-machine-setup.md)
+("Ship code from anywhere"). Docs, tests and state-sync commits never
 trigger it. What it
 decided last is in `/srv/toc/current/log/auto-deploy.status` (also in
 git, via the state sync), the live commit in `log/deployed-commit`, and
@@ -286,6 +284,21 @@ to `main` within seconds of every save and at least every minute
 (`toc-state-sync.path`, `toc-state-sync.timer`); `toc-state-sync-check` complains every
 quarter hour if that stops, to the journal, to that marker file, and
 into the game where staff will see it (WIZINFO).
+
+**The private mirror follows the verified public commit** (review,
+2026-11-29/30). After the public push is confirmed, the sync pushes to the
+mirror exactly the commit GitHub was seen to hold -- the one `last-success`
+records as `remote_commit`; if `main` moved on during the check, that is
+the newer commit GitHub showed, once it is shown to contain this run's --
+never forced, and nothing at all (`no commit verified on GitHub to
+mirror`) when no commit was verified. The `mirror` check compares the
+whole commit id in the mirror's receipt with the public receipt's. A
+mirror receipt written before the latest public receipt, holding an
+older commit, is `catching up` -- not a problem -- for three minutes after
+the public receipt (`TOC_MIRROR_GRACE_SEC`, 180); after that, or if a
+mirror run after the public receipt still holds another commit, it is
+`behind` and reported. A run cut off between the public receipt and the
+mirror push used to leave an older `ok` that still looked current.
 
 **How the sync reports itself** (review, 2026-11-23). Its unit used to take
 exit 1 for success and the check judged systemd's `Result`, so a sync
@@ -470,12 +483,18 @@ in; nothing live is touched until the new tree is whole (reviews,
   **renamed** to `/srv/toc/pre-restore-<UTC stamp>/`, whole, never
   deleted, and the stage renamed into its place. The game's own archives
   (`backups/`) are moved across into the new tree.
-- **A step that fails puts the old tree back** and starts again what it
-  stopped. Each stage's failure is tested (`tests/test_player_backups.py`,
-  `RestoreSwapTests` and `RestoreStateTests`), as is a sync started in
-  the middle of a restore
+- **A step that fails before the swap is finished puts the old tree back**
+  and starts again what it stopped (exit 1); a failure before anything was
+  stopped just deletes the stage. Each stage's failure is tested
+  (`tests/test_player_backups.py`, `RestoreSwapTests` and
+  `RestoreStateTests`), as is a sync started in the middle of a restore
   (`test_a_sync_mid_restore_never_pushes_a_half_laid_tree`, which pushed
   11 characters of 12 before the lock).
+- **After the swap nothing rolls back.** Once the restored tree is renamed
+  into place, a required unit that does not come up (exit 4) or a backup
+  verdict that fails (exit 6) leaves the restored tree in place -- for
+  exit 6, running -- and the old tree whole in `pre-restore-<stamp>/`.
+  Putting the old tree back then is your decision, not the script's.
 
 ```bash
 cp /srv/toc/build/deploy/toc-restore /srv/toc/build/deploy/toc-restore-state /tmp/
@@ -535,29 +554,61 @@ Second review, 2026-11-24 -- what else a restore now refuses or proves:
   write access without writing) -- both as `toc`, with `HOME=/srv/toc`
   and the sync's own ssh options, as `toc-state-sync.service` runs (fourth
   review: as root, a key or `known_hosts` only root had passed) -- **and**
-  a sync has reached GitHub since the restore began: the restore runs one
-  and reads its `last-success` receipt in `/var/lib/toc-state-sync`. Push
-  access without that is reported as push access, not as a backup. A
-  restore on a running host (`TOC_RESTORE_SKIP_SERVICES=1`) is judged the
-  same way. Otherwise the restore says
-  **GAME RUNNING, BACKUPS NOT VERIFIED** and exits 6. After putting the key
-  in place, check again:
+  a sync has carried the *restored* state to GitHub after the swap.
+- **How the restore proves that** (review, 2026-11-27). Once the tree is
+  swapped in, the restore lets go of its own hold on the maintenance lock
+  and says so, because the sync skips while the lock is held: before this
+  review it started the sync under its own lock, so the sync never ran and
+  the verdict could never be met. If it was started by a caller that still
+  holds the lock (`TOC_DEPLOY_LOCKED` set), it cannot let go and warns
+  `the caller holds the maintenance lock, so the sync skips until it is
+  let go`. It then runs one sync and hands `deploy/toc-restore-verify` the
+  moment of the swap (`--since <epoch>`), the sync's clone (`--state-repo
+  /srv/toc/state-repo`) and the restored tree (`--tree /srv/toc/current`).
+  Full verification needs all four of:
+  1. a `last-success` receipt in `/var/lib/toc-state-sync` written at or
+     after the swap -- a receipt from after the restore began but before
+     the swap no longer counts;
+  2. that receipt's `remote_commit` equal to the clone's `HEAD`;
+  3. the remote branch (`git ls-remote origin`) standing at that same
+     commit;
+  4. the clone's `player/`, `gods/`, `heroes/` and `corpse/live/` the same
+     as the restored tree's, file for file (`versions/` aside; a directory
+     missing on one side counts as empty).
+
+  Push access without that is reported as push access, not as a backup.
+  Anything short of it is **GAME RUNNING, BACKUPS NOT VERIFIED** and exit 6
+  -- on a bare host and on an existing host restored with
+  `TOC_RESTORE_SKIP_SERVICES=1` alike. Exit 6 does not roll back (above).
+  After putting the key in place (or letting go of the lock), check again.
+  The bare-host message prints this command with the swap's epoch filled
+  in; use it. On an existing host, or if it has scrolled away, any epoch
+  after the swap is valid -- the one taken just before the sync you run
+  now is simplest:
 
   ```bash
-  sudo systemctl start toc-state-sync.service
+  since=$(date +%s)                          # or the epoch the restore printed
+  sudo systemctl start toc-state-sync.service    # oneshot: returns when the run ends
   sudo sh /srv/toc/build/deploy/toc-restore-verify \
       --backup-key /srv/toc/.ssh/id_ed25519_state_sync \
       --backup-remote git@github.com:jeremydbean/toc2026.git \
       --as toc --home /srv/toc --sync-receipts /var/lib/toc-state-sync \
-      --since "$(date -d '10 minutes ago' +%s)" toc-game.service
+      --since "$since" \
+      --state-repo /srv/toc/state-repo --tree /srv/toc/current \
+      toc-game.service
   ```
 
-Exit codes: 0 done (and, on a bare host, backups verified), 1 failed with
-the old tree back, 2 the lock is held or a game is running (or the live
-tree was asked for as a stage), 3 the target holds state and
-`TOC_RESTORE_REPLACE=1` was not given, 4 restored but a required unit is
-not running, 5 not enough free space, 6 the game is running but remote
-backups are not verified.
+  `REMOTE BACKUPS: verified -- ... holding the restored state` is the
+  answer you want; exit 0 from the verifier, 3 when backups are still not
+  verified.
+
+Exit codes: 0 done -- restored, running and backups verified; 1 failed
+before the swap was finished, with the old tree back (or nothing touched);
+2 the lock is held or a game is running (or the live tree was asked for as
+a stage); 3 the target holds state and `TOC_RESTORE_REPLACE=1` was not
+given; 4 restored but a required unit is not running (no rollback); 5 not
+enough free space; 6 restored and the game running, but remote backups not
+verified (no rollback; bare or existing host).
 
 ### When GitHub is unavailable
 
@@ -613,7 +664,7 @@ Same as "The machine is gone", plus:
 | Characters, gods, heroes, notes, reports, logs | `main` on GitHub, plaintext | within seconds of a save; every minute | yes | `last-success` (GitHub shows the commit) |
 | The same, a second copy | private `toc2026-player-backups`, `main` | right after each push | yes | the `mirror` receipt; the `mirror` check |
 | The same, held off GitHub | a `git clone --mirror` on a drive the owner holds | as often as `remote update` runs | yes, and survives losing the GitHub account | the newest player commit's date (below) |
-| The game's own archives of `player/` | `/srv/toc/current/backups/` | 4 h and daily | no | gzip and a full listing before the rename; read through again by `toc-ops-summary` |
+| The game's own archives of `player/` | `/srv/toc/current/backups/` | 4 h and daily | no | gzip and a full listing before the rename; then `toc-ops-summary` (`game_archives`): the gzip stream to its end, every member read through, the verdict cached under a SHA-256 key and the archive read through again every six hours |
 | Snapshots of each character | `player/versions/` | every save, milestones | no (the sync carries the tagged ones) | `#END` and a checksum |
 
 The GitHub sync -- within seconds of every save -- is the live backup and it is running. It is
@@ -628,8 +679,10 @@ off GitHub, on a drive, is the one that survives losing the account
 
 ## Recovery matrix
 
-What each failure costs, measured from the code (2026-11-23) and timed on
-the host (2026-11-24). "A character's save" is every tick online
+What each failure costs, worked out from the code (2026-11-23) and timed
+on the host (2026-11-24). The times are what those trials and a day of the
+live journal showed, not promises: a slow GitHub, a deploy or an outage
+stretches them. "A character's save" is every tick online
 (`AUTOSAVE_CYCLE_TICKS` 1; a tick is 40 to 80 seconds, at random), and at
 every level, quest, death, restore, stash change and quit; a save counts
 only once the file, its rename and the directory are flushed to the disk.
@@ -645,7 +698,7 @@ A save reaches GitHub, and then the private mirror, in seconds
 | **A failed push** (network, GitHub, the key) | everything is still on the host; each run's commit is kept and carried into the next push (`refs/toc/unpushed/*` and `unpushed-*.bundle`), never reset away | nothing while the host survives; the off-host copy lags by the outage, and `public_sync` goes red after 20 minutes |
 | **The host lost** | the public repository (and the private mirror): the last push, seconds behind the last save | the unsaved play since a character's last save -- at most one tick, 80 seconds -- plus the time a save takes to reach GitHub: about 7 seconds, at worst about 40 (a minute more if a push races another pusher, or for as long as a deploy holds the lock); the whole of a push outage, if one was running when the host went |
 | **GitHub access lost** (the account, or an outage) | the host, untouched; the drive mirror if it is kept | nothing while the host lives. Host and GitHub both lost: back to the drive mirror's last `remote update` -- everything, without one |
-| **A restore onto a host that still has state** | the backup, staged beside the live tree and swapped in under the maintenance lock | nothing: the restore refuses before writing unless asked to replace, stops the game itself, moves the old tree aside whole (`pre-restore-<stamp>/`), and puts it back if any step fails |
+| **A restore onto a host that still has state** | the backup, staged beside the live tree and swapped in under the maintenance lock | nothing: the restore refuses before writing unless asked to replace, stops the game itself, moves the old tree aside whole (`pre-restore-<stamp>/`), and puts it back if a step before the swap fails; after the swap a failed unit or backup verdict leaves the restored tree in place and the old one aside for you |
 
 Two windows remain: the play since a character's last save (at most one
 tick, 80 seconds) and the time a save takes to reach GitHub -- seconds,
@@ -667,10 +720,11 @@ live sync's journal:
 | a network outage | the whole outage; each try now gives up in 15 s (it hung 133 s per git command without `ConnectTimeout`) |
 
 Saves that go on through three rounds of one run are left to the timer,
-which now fires on the minute (`AccuracySec=1s`). So losing the whole
-host, with the network up and no deploy running, costs a character at
-most one tick of play (80 s) plus about 40 s -- two minutes at the very
-worst, about 40 s on average.
+which now fires on the minute (`AccuracySec=1s`). So in those trials,
+losing the whole host with the network up and no deploy running would
+have cost a character at most one tick of play (80 s) plus about 40 s --
+about two minutes at the worst seen, about 40 s typically. These are
+observations from one day and one test rig, not a guarantee.
 
 ## How near zero loss this gets
 

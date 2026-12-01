@@ -47,12 +47,15 @@ changed deployable code only when all of these hold:
 - the `deploy-gate` job of a Validate run on a push to `main`, for that
   commit or one built on it, passed -- nothing else counts, and a
   cancelled, failed or missing run ships nothing;
-- the game reports no mortal playing: with players online the commit is
-  held (`holding <sha> (...): N player(s) online`) and looked at again every ten
-  minutes, and a count the probe cannot read holds it too. Staff online do
-  not hold it (2026-11-29: it reads MSSP's MORTALS count with
-  `toc-game-probe --mortals`); they get the deploy's warning and save like
-  anyone;
+- the game reports no mortal playing. It waits for mortals only: it reads
+  MSSP's MORTALS count with `toc-game-probe --mortals` (2026-11-29), so
+  staff online, however many and with no mortal on, do not hold it -- they
+  get the deploy's warning and save like anyone. With mortals online the
+  commit is held (`holding <sha> (...): N player(s) online; deploying when
+  the game is empty`) and looked at again every ten minutes. A count the
+  probe cannot read -- a probe that fails, or anything but a number -- holds it too
+  (`the game did not say who is online`); only a game with nothing
+  listening at all is deployed without a count;
 - that commit has not already failed to deploy or been rolled back.
 
 It then runs `toc-deploy` pinned to that commit, which rolls back if the game
@@ -87,10 +90,19 @@ git show origin/main:log/auto-deploy.status   # what the auto-deployer last did
 ```
 
 The host also syncs `area/bugs.txt`, `typos.txt`, `ideas.txt`, `notes.txt`
-and `log/toc.log` into the repo every minute, so `git show
-origin/main:area/bugs.txt` reads the live reports (up to a minute stale).
-Those files carry player IP addresses -- filter them out of anything you
-print or paste.
+and `log/toc.log` into the repo with every sync run -- one follows each
+character save within seconds, and the timer runs one every minute -- so `git show origin/main:area/bugs.txt` reads the reports
+without host access. Treat those synced copies as a backup, not the live
+board: they are usually a minute or less behind, and further behind
+whenever the sync is skipped or failing (a deploy or restore holding the
+lock, a push outage). Those files carry player IP addresses -- filter them
+out of anything you print or paste.
+
+To read, investigate and answer reports, use `tools/reports.py` (`list`,
+`show <id>`, `reply <id> "..."`, `--now` to send at once) rather than
+reading the files by hand; it works from the same synced state after a
+`git fetch`. The workflow is in the [Operator Guide](operator-guide.md)
+("Players' reports, and answering them").
 
 ### Building on a new box
 

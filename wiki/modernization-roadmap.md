@@ -1568,7 +1568,7 @@ a command row (3% of the 640-byte line cap). Trim limits unchanged.
 
 | Mechanism | Kind | Where | Off-host | Versioned | Verified restore |
 |---|---|---|---|---|---|
-| `toc-state-sync` every 5 min, plaintext, public `main` (owner policy, keep) | replication into git history | `deploy/windows-vm/toc-state-sync` (`STATE_DIRS="player gods heroes log"`, area runtime files, `corpse/`, hourly/tagged `player/versions/`) | yes (GitHub) | yes, via git history | partly: `deploy/toc-restore` with `TOC_PREFIX` rehearsal checks code builds and the world loads (`--check-area`), not that characters load |
+| `toc-state-sync` when a save lands (`toc-state-sync.path`) and on a one-minute timer, plaintext, public `main` (owner policy, keep) | replication into git history | `deploy/windows-vm/toc-state-sync` (`STATE_DIRS="player gods heroes log"`, area runtime files, `corpse/`, hourly/tagged `player/versions/`) | yes (GitHub) | yes, via git history | partly: `deploy/toc-restore` with `TOC_PREFIX` rehearsal checks code builds and the world loads (`--check-area`), not that characters load |
 | `toc-state-sync-check` | monitor | 15-minute timer, WIZINFO | -- | -- | no |
 | Snapshots + milestones | local versioned copies | `player/versions/`, pruning `snapshot_prune` (`src/save.c`), ledger checksum records | via sync (subset) | yes | PRESTORE reads them; no bulk check |
 | Recovery ledger | receipts, uids, snapshot checksums | `player/recovery/ledger.tsv` (`src/recovery.c`) | via sync | append-only | boot trims torn tails |

@@ -676,6 +676,44 @@ Stop before allowing players in. Do not patch around a duplicate vnum or parse
 failure on production. Correct the source branch, run validation, deploy a
 reviewed build, and retain the failed log for diagnosis.
 
+### Note Board Damaged
+
+The board is `area/notes.txt`. A note whose closing `~` line was lost, a
+text cut short, or a missing field does not stop the boot or swallow
+the next note: the loader keeps every note it can read, and when it had
+to mend anything it renames the file as it was to
+`area/notes.txt.malformed-<epoch>` and writes a clean board in its place.
+Which of these happened is one line in `log/toc.log` (also in git through
+the state sync):
+
+| After `Load_notes: notes.txt was malformed; read N note(s), ...` | Meaning |
+| --- | --- |
+| `kept the file as it was in notes.txt.malformed-<epoch> and wrote a clean board.` | Repaired. The clean board is live; the aside is the original, byte for byte. |
+| `but the clean board could not be written, so the file is left as it was and the next boot mends it again.` | Not repaired: the original is back in place and no aside is kept. Usually the disk -- full, read-only, wrong ownership, or something in the way of `notes.txt.tmp`. Players still see the notes read at this boot. |
+| `but could not set it aside (...), so it is left as it was.` | Not repaired; the rename failed for the reason given. |
+| `but the clean board could not be written and the original could not be put back: it is in notes.txt.malformed-<epoch>.` | There is no `notes.txt` now. Copy the aside back to `notes.txt` before the next boot. |
+
+Report replies posted at boot from `area/bug_replies.dat` say the same
+thing their own way: `Bug replies: posted N replies; the board is saved.`,
+or `Bug replies: the board could not be saved, so N replies were not
+posted; the next boot tries again.` Nobody is told of a reply that was not
+saved, and none is posted twice. In play a failed save is reported too:
+NOTE SEND keeps the note as the player's draft, and REPORTS REPLY says
+nothing was sent.
+
+To recover:
+
+1. Fix the cause first (`df -h`, the ownership and permissions of `area/`,
+   anything left at `area/notes.txt.tmp`).
+2. After a repair, read the board in game (`note list`) against the aside.
+   Nothing deletes the aside; remove it once the board is known good.
+3. After a failed rewrite, restart once the cause is fixed: the next boot
+   mends the same file and logs the repaired line.
+4. If a repaired board is wrong, stop the game, copy
+   `notes.txt.malformed-<epoch>` back over `notes.txt`, fix the damaged
+   note by hand (each text ends with a line holding only `~`), and start
+   it. The git history of `area/notes.txt` is a second copy.
+
 ### Disk Nearly Full
 
 Stop write amplification first. Inspect logs, Docker images, build trees, player

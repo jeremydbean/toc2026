@@ -59,11 +59,20 @@ or terminal libraries.
 ### Screen Readers And Notes
 
 `screenreader` in the game takes out colour, lines drawn only to decorate and
-box borders, keeping every word, and `screenreader combat full|brief|quiet`
-thins the lines each blow of a fight prints; in Mudlet, `tocgui reader on` hides the
-package's panes and map window as well. `tocgui note <text>` keeps a note of
-your own on the room you stand in; `tocgui notes` lists them, never naming a
-room your map does not show.
+box borders, keeping every word; in Mudlet, `tocgui reader on` hides the
+package's panes and map window as well.
+
+`screenreader combat full|brief|quiet` thins the lines a fight prints:
+`full` sends every blow, `brief` only your own and those at you that land,
+and `quiet` none except a blow that takes a tenth of your health or more.
+Deaths, kills, fleeing, warnings, prompts, tells and channels always come.
+`screenreader combat` alone shows the setting. It is a game setting saved
+with your character, not a client option, so it applies in Mudlet, a plain
+telnet client and the browser client alike, and it works with screen reader
+mode off -- useful for anyone who finds fights too noisy.
+
+In Mudlet, `tocgui note <text>` keeps a note of your own on the room you stand
+in; `tocgui notes` lists them, never naming a room your map does not show.
 
 ## Open The Client
 

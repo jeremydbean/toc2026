@@ -140,6 +140,14 @@ on (a count, never names). It is only a list: it changes nothing, is never
 sent unasked, and leaves the tutorial on or off as you set it. Every line is
 plain text within 80 columns, so it reads the same in any client.
 
+Coming back after a break, `adventure return` (or `adventure back`) recaps
+where you left off: how long you were away; a quest under way and its minutes
+left; errands or an expedition you took; your next Triforce piece, if you have
+begun Hyrule; rested experience waiting; whether a new quest is ready; the one
+command to type next; and the tutorial hints you have already had (`tutorial
+<topic>` shows one again). It is spoiler-free: it names no quest target, no
+place you have not been told of, and no hint you have not earned yet.
+
 Then:
 
 1. Read room descriptions and signs. Builders often place directions and
@@ -321,6 +329,7 @@ Common combat controls:
 | `cast '<spell>' [target]` | Cast a known spell |
 | `flee` | Attempt to leave combat |
 | `wimpy <hp>` | Automatically attempt to flee below a hit-point threshold |
+| `wimpy afk flee\|recall\|off` | What to try if you are attacked while AFK (see [Communication](#communication)) |
 | `rescue <ally>` | Attempt to take over an ally's opponent |
 | `report` | Report current resources to the group |
 | `autoassist` | Toggle automatic entry into supported allied combat |
@@ -382,6 +391,30 @@ ever may. Killers are lootable: a WANTED player's corpse has no owner and is
 anybody's, logged in or not. Having `pkill` on is not enough -- a player
 killer who is only attacked is protected like anyone. `help death` has the
 details.
+
+A corpse that still holds anything cannot be sacrificed by accident:
+`sacrifice <corpse>` refuses and says what is inside, and `sacrifice <object>
+all` is needed to give the gods a container or a monster's corpse together
+with its contents. A player's corpse that holds anything is refused even with
+`all`, and an empty one only by those allowed to loot it, because it is what
+brings its owner back.
+
+Two spells bring a dead player back to their corpse's belongings:
+
+- **Raise Dead** (`cast 'raise dead' <corpse>`) pulls the owner to the caster
+  without asking them and hands back what they can carry; the rest falls to
+  the floor. It fails if the owner is offline, has `nosummon` on, or stands
+  where a summons cannot reach. Clerics and necromancers learn it.
+- **Resurrection** (`cast resurrection <corpse>`) asks first. The owner is
+  offered the return wherever they are; `accept` brings them to the corpse at
+  one hit point with everything it held, and `decline` or two minutes'
+  silence lets it fade. Any Cleric may learn it: a cleric by class in any
+  guild, or any class in the cleric guild, at the usual level (40 for a
+  primary cleric) and with the usual practice and mana. See `help
+  resurrection`.
+
+Either way the corpse is used up, and nothing moves unless the owner's file
+saves what they were given.
 
 ## Advancement
 
@@ -745,9 +778,18 @@ note ...
 Use `channels` to review channel state, `quiet` to hear only says and emotes,
 `deaf` to stop tells, `shout` alone to stop shouts, `ignore <name>` for a
 player, and `afk [message]` when stepping away. A new command, a step you take
-or a tell you send clears AFK, and ten minutes without a new command marks you
-AFK anyway (a client re-sending the same few commands does not count);
-pickpockets leave AFK players alone. Read `rules` and
+or a tell you send clears AFK, and about ten minutes without a new command
+marks you AFK anyway (a client re-sending the same few commands does not
+count); pickpockets leave AFK players alone. AFK never logs you out. The idle
+limit is separate and much longer: 30 ticks with no input at all, plus 2 for
+every five levels, doubled from your third remort. Ticks vary from 40 to 80
+seconds, so that is a rough time, not an exact one. Past it you are moved to
+the void, or saved and logged out if your link was lost.
+
+`wimpy afk flee` or `wimpy afk recall` tells the game what to try if something
+attacks you while you are AFK, and `wimpy afk off` turns it off. It is an
+automatic attempt, not a guarantee: a flee can fail (it is tried again at the
+next blow), and a room that blocks recall still blocks it. Read `rules` and
 `help rules` before using public channels or PK systems. Report content
 problems with `bug`, `typo`, and `idea`.
 
@@ -900,12 +942,14 @@ Useful preference commands include:
 - `damagenumbers` for numeric combat output.
 - `screenreader` for text that reads well aloud (no colour, decorative lines or
   box borders, every word kept), and `screenreader combat full|brief|quiet` for
-  how many blow lines you see, with it on or off.
+  how many blow lines you see. The combat setting is saved with your character,
+  so it works in every client and with screen reader mode off.
 - `diary` for your day written down: time played, levels, kills, quests,
   achievements and coin in and out, for the last 30 days.
 - `prompt` for prompt formatting.
 - `description` and `title` for character presentation where allowed.
-- `nosummon`, `nofollow`, `noloot`, and `wimpy` for safety preferences.
+- `nosummon`, `nofollow`, `noloot`, `wimpy`, and `wimpy afk flee|recall|off`
+  for safety preferences.
 
 `AUTOGOLD` collects currency even when `AUTOLOOT` is off. `AUTOSAC` only
 sacrifices empty corpses, so boss drops and anything you cannot carry remain in
@@ -917,10 +961,13 @@ normal hazard.
 
 ## Saving, Quitting, And Passwords
 
-Use `save` after leveling, changing equipment, training, receiving important
-items, or completing a difficult objective. Use the full `quit` command when
-leaving; `qui` only reminds you to spell `quit` out, and `quie` is the
-shortest way to type `quiet`.
+The game saves you every tick (typically 40 to 80 seconds) and when you quit,
+so `save` is only needed when you want a save right now: after leveling,
+changing equipment, training, receiving important items, or completing a
+difficult objective. Use the full `quit` command when leaving; `qui` only
+reminds you to spell `quit` out, and `quie` is the shortest way to type
+`quiet`. If the save `quit` makes first definitely fails, you stay in the
+game with nothing lost; wait a moment and type `quit` again.
 
 Change a password with the documented `password` command, using a unique value.
 A new password counts every character. A password carried over from the old DES
