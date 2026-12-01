@@ -250,7 +250,7 @@ def affects_payloads(client) -> list:
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class CombatFixTests(unittest.TestCase):
     def test_hold_angel_mana_ward_and_corpse_burst(self) -> None:
-        with LiveMud(fixtures=True, extra_env={"TOC_TICK_PULSES": "2400"}) as mud:
+        with LiveMud(fixtures=True, extra_env={"TOC_TICK_PULSES": "2400", "TOC_HAMSTRING_ROUNDS": "20"}) as mud:
             make(mud, "Zrfstaff", Levl=70, Room=ARENA)
             make(mud, "Zrfthief", Cla=2, Gui=2, Levl=50, Room=ARENA, Wimpy=0)
             make(mud, "Zrfmage", Cla=0, Gui=0, Levl=40, Room=ARENA, Wimpy=0)
@@ -299,14 +299,23 @@ class CombatFixTests(unittest.TestCase):
                     self.assertNotRegex(st.sync("stat char zrfmage"),
                                         r"Affected by2?:[^\n]*\bhold\b")
                     fled = ""
+                    tries = []
                     for _ in range(12):
-                        m.sync("kill guard")
+                        # Back in the guard's room and the guard there: a
+                        # flee that worked leaves the mage next door, and on
+                        # a loaded machine the next KILL found nobody (CI,
+                        # 2026-12-01).
+                        st.sync(f"transfer zrfmage {GALLERY}")
+                        if "aren't here" in st.sync("stat mob sparring"):
+                            st.sync(f"load mob {GUARD}")
+                        attacked = m.sync("kill guard")
                         fled = m.sync("flee")
+                        tries.append((attacked[-160:], fled[-160:]))
                         self.assertNotIn("hamstrung leg", fled)
                         if "You flee from combat" in fled:
                             break
                         m.drain(1.0)
-                    self.assertIn("You flee from combat", fled)
+                    self.assertIn("You flee from combat", fled, tries)
                     st.sync("peace")
                     m.send("quit")
                     self.assertTrue(m.wait_closed())

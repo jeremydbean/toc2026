@@ -38,6 +38,7 @@ void    check_killer    ( CHAR_DATA *ch, CHAR_DATA *victim );
 
 #define RENEWAL_ROUNDS      8
 #define HAMSTRING_ROUNDS    3
+static int hamstring_rounds( void );
 #define BULWARK_ROUNDS      4
 #define TUMBLE_ROUNDS       3
 #define SWEEP_MOVE         30
@@ -894,7 +895,7 @@ void do_hamstring( CHAR_DATA *ch, char *argument )
         af.modifier   = -2;
         af.bitvector  = 0;
         af.bitvector2 = AFF2_HOLD;
-        affect_to_char_rounds( victim, &af, HAMSTRING_ROUNDS );
+        affect_to_char_rounds( victim, &af, hamstring_rounds( ) );
         act( "You cut $N's hamstring; $E will not run from you now.", ch, NULL, victim, TO_CHAR );
         act( "$n cuts your hamstring!  You cannot flee.", ch, NULL, victim, TO_VICT );
         act( "$n cuts $N's hamstring.", ch, NULL, victim, TO_NOTVICT );
@@ -1145,6 +1146,24 @@ void do_circle( CHAR_DATA *ch, char *argument )
     check_improve( ch, gsn_circle, true, 2 );
     act( "You slip round behind $N.", ch, NULL, victim, TO_CHAR );
     one_hit( ch, victim, gsn_circle );
+}
+
+/* Tests only: TOC_HAMSTRING_ROUNDS holds a hamstring that many rounds, so
+   a test on a loaded machine can read AFFECTS and save while it is still
+   on (CI, 2026-12-01: three rounds ran out between the cut and the look).
+   HAMSTRING_ROUNDS otherwise. */
+static int hamstring_rounds( void )
+{
+    static int test_rounds = -1;
+
+    if ( test_rounds < 0 )
+    {
+        const char *env = getenv( "TOC_HAMSTRING_ROUNDS" );
+
+        if ( env == NULL || !parse_int( env, 1, 1000, &test_rounds ) )
+            test_rounds = 0;
+    }
+    return test_rounds > 0 ? test_rounds : HAMSTRING_ROUNDS;
 }
 
 /* Tests only: TOC_SILENCE_ROUNDS holds a jab's silence that many rounds,

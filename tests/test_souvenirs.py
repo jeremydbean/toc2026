@@ -69,6 +69,10 @@ class SouvenirTests(unittest.TestCase):
                              re.findall(r"(?m)^AchSet explored-areas .*$", after))
 
 
+LATER_ROWS = {"headsman", "provoke", "hamstring", "sweep", "bulwark", "warcry",
+              "circle", "jab", "tumble", "stillmind", "cooldowns", "cd"}
+
+
 class SouvenirSourceTests(unittest.TestCase):
     def test_writes_nothing_and_is_last(self) -> None:
         maps = (ROOT / "src" / "maps.c").read_text(encoding="utf-8")
@@ -77,7 +81,13 @@ class SouvenirSourceTests(unittest.TestCase):
             self.assertNotIn(call, body, call)
         interp = (ROOT / "src" / "interp.c").read_text(encoding="utf-8")
         table = interp.split("cmd_table	[] =", 1)[1].split("/* End of list. */", 1)[0]
-        self.assertEqual(re.findall(r'\{\s*"([^"]+)"', table)[-1], "souvenirs")
+        # After every command that was there before it, so no abbreviation
+        # an older command answered goes to SOUVENIRS. Rows added later
+        # (the new abilities, 2026-12-01) may follow it.
+        names = re.findall(r'\{\s*"([^"]+)"', table)
+        after = names[names.index("souvenirs") + 1:]
+        self.assertFalse([n for n in after if "souvenirs".startswith(n)], after)
+        self.assertFalse([n for n in after if n not in LATER_ROWS], after)
 
 
 if __name__ == "__main__":

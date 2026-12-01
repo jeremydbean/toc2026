@@ -334,7 +334,7 @@ class LaunchGrantTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class WarriorAndThiefTests(unittest.TestCase):
     def test_the_fighters_abilities(self) -> None:
-        with LiveMud(fixtures=True, extra_env={"TOC_SILENCE_ROUNDS": "6"}) as mud:
+        with LiveMud(fixtures=True, extra_env={"TOC_SILENCE_ROUNDS": "6", "TOC_HAMSTRING_ROUNDS": "20"}) as mud:
             make(mud, "Zabstaff", Levl=70, Room=GALLERY)
             make(mud, "Zabwar", Cla=3, Gui=3, Levl=55, Room=GALLERY, Wimpy=0)
             make(mud, "Zabthief", Cla=2, Gui=2, Levl=50, Room=GALLERY, Wimpy=0)
@@ -453,7 +453,7 @@ class WarriorAndThiefTests(unittest.TestCase):
                     self.assertIn("unable to affect your victim", t.sync("hamstring zabcaster"))
                     until(t, "hamstring zabmage", ("cut Zabmage's hamstring",))
                     self.assertIn("hamstrung leg will not carry you away", m.sync("flee"))
-                    self.assertRegex(m.sync("affects"), r"Hamstring: cannot flee, DEX -2, \d more rounds?\.")
+                    self.assertRegex(m.sync("affects"), r"Hamstring: cannot flee, DEX -2, \d+ more rounds?\.")
                     until(t, "jab zabmage", ("gags and cannot speak",))
                     st.sync("peace")
                     said = m.sync("cast 'magic missile' zabthief")
@@ -504,17 +504,21 @@ class CasterAndMonkTests(unittest.TestCase):
                     th.expect("You stop tumbling and find your feet.", timeout=60)
                     self.assertNotIn("Tumble:", th.sync("affects"))
 
-                    # Renewal on the warrior, who then fights; Aegis in the fight.
-                    until(cl, "cast renewal zcaswar", ("renewing warmth settles",))
-                    self.assertIn("Renewal is already mending Zcaswar", cl.sync("cast renewal zcaswar"))
-                    self.assertRegex(w.sync("affects"), r"Renewal: mending \d+\+d6 a round, 8 more rounds\.")
-                    # Blows must land for there to be something to mend.
+                    # Blows must land for there to be something to mend. The
+                    # fight is set up first: out of a fight Renewal ends at
+                    # the next tick, and on a loaded machine the setup
+                    # outlasted it (CI, 2026-12-01).
                     for skill in ("parry", "dodge", "'shield block'"):
                         st.sync(f"set skill zcaswar {skill} 0")
                     st.sync("load obj 3702")
                     st.sync("give sword zcaswar")
                     w.sync("wield sword")
                     st.must(f"load mob {GUARD}", "You create")
+                    # Renewal on the warrior, who then fights at once; Aegis
+                    # in the fight.
+                    until(cl, "cast renewal zcaswar", ("renewing warmth settles",))
+                    self.assertIn("Renewal is already mending Zcaswar", cl.sync("cast renewal zcaswar"))
+                    self.assertRegex(w.sync("affects"), r"Renewal: mending \d+\+d6 a round, 8 more rounds\.")
                     w.sync("kill guard")
                     w.expect("Renewal mends your wounds", timeout=60)
                     until(cl, "cast aegis zcaswar", ("shimmering aegis forms",))

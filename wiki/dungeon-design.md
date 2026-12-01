@@ -1,0 +1,440 @@
+# Dungeons: Diablo-style random dungeons -- design (2026-12-01)
+
+**Status:** This is the owner-approved design for Times of Chaos's random dungeons, awaiting build. Nothing here is implemented yet. It brings together every owner ruling through 2026-12-01:
+- the command is DUNGEON, and delves pay ordinary quest points at every level, banking them while levelling
+- runs are large, rescale floor by floor, and give at most 5 levels a run
+- most XP comes from bosses, and ordinary enemies drop gear
+- heavy logging with live tuning
+- a sixth quality tier (epic), achievements, WoW-style names with ToC flavour, Diablo-style COMPARE, and gems with a jeweler
+
+Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Measured figures come from the local log/ copies (progress.tsv, toc.log); the samples are small and mostly remorted characters.
+
+## 1. What the player sees
+- **The command is `DUNGEON`.** The only commands starting "du" are the staff commands `dump` and `duel` (interp.c:410, 506), which mortals never match, so "dun" is unambiguous.
+  - No DELVE alias: one word is simpler, and "del" already lands on DELET/DELETE (interp.c:203-204).
+  - Player subcommands: `DUNGEON START [hard]`, `JOIN <leader>`, `LEAVE`, `RETURN`, `STATUS`. Bare `DUNGEON` shows status.
+- **Who can enter.** Levels 5 to 59, including heroes and remorts. At entry the run level is the highest member's; everyone must be within 5 levels of it (3 below level 20). Groups of 1-4.
+- **Where.** Hollis Vane, the Dungeon Warden, and Mirabel Ashgrove, jewel-wright, stand side by side in Dresden near the questmaster.
+- **Other rules.** A new run can start at most once every 20 minutes, and not while an AQUEST contract is out.
+- **The dungeon grows with you.** Each floor, with its enemies, mini-boss, vaults and (on the last floor) the boss, is generated **when the party first steps onto it**, at the highest member's level at that moment. A party entering at level 10 might meet floors at 10, 11, 12 and 13 and leave at about 14-15.
+
+| Mode | Floors | Rooms per floor | Rooms per run | Typical time | Hard limit |
+|---|---|---|---|---|---|
+| Normal | 4 | 20-30 | 80-120 | ~45 min | 90 min |
+| Hard (+3 levels, +40% enemy HP) | 5 | 20-30 | 100-150 | ~60 min | 110 min |
+
+- **What each floor holds:**
+  - About 22 ordinary enemies, 0-4 levels below the floor's level.
+  - A mini-boss at the floor's level guarding the stairs down.
+  - 1-2 treasure vaults; the key drops from the mini-boss or lies on the floor.
+  - Half the time, a shrine giving a 10-minute buff.
+  - 1-2 trapped corridors using the existing trap effects.
+  - The last floor ends in the boss chamber.
+- **Stairs are one-way.** The floor above is cleared away once nobody is left on it.
+- **Leaving.** After the boss dies, a light opens home. `DUNGEON LEAVE` works any time. Recall does not work inside.
+- **Death** is an ordinary death. `DUNGEON RETURN` brings you back to the start of the current floor. A corpse on a floor being cleared away is carried down to the current floor's stairs. A wipe means the dungeon collapses in 5 minutes; anything already paid is kept.
+- **What others see.** WHERE shows "in a dungeon (Sunken Crypt, floor 2)". No PK inside.
+- **Status line:** "Sunken Crypt, floor 2 of 4 at level 12 (14/23 cleared), 61 min left. This run: +1.8 levels (cap 5). Hero: 2,410/7,000 quest points (34%). Best Normal clear: 38 min."
+
+## 2. How a dungeon is generated
+**Making and removing rooms at runtime already has a precedent.** Pocket rooms (ROPE TRICK, HAVEN) are allocated, put into the room hash only, and own their exits (magic2.c:5320-5355). When they expire, everyone and everything is moved out, `was_in_room` is fixed, and `extract_room` frees them (update.c:3978-4031, handler.c:4892-4933). Dungeons copy this exactly.
+
+**Room numbers and memory.**
+- Reserve **40000-59999** for runtime rooms. No area file uses anything above vnum 32378.
+- Each run takes a 160-vnum slot, so **125 runs at once**. Templates go in **39900-39999** in a new `area/dungeon.are`: about 16 item templates, 42 gems, mob templates and the entrance hall.
+- Sizes measured by compiling `sizeof` against merc.h outside the tree: room 168 bytes, exit 40, character 1,080, object 296.
+- A room is about 0.8 KB with exits and description; only the current floor has enemies (about 30). That is about **150 KB per run**: about 19 MB in the worst case of 125 runs, about 1.5 MB for a typical 10.
+
+**Keep generated rooms out of random travel.** Rooms go into the hash only, never `room_index_link` (db.c:345-353). Otherwise `random_room_where` (db.c:379), which feeds portals, the goblin and the black market, would pick them. They skip `create_room`, so `top_room` and the map cache (maps.c:209) are untouched.
+
+**Layout.**
+- Per floor, a grid of 6×6 to 8×8 cells. A randomized depth-first walk carves 20-30 rooms, then 2-4 extra links make loops.
+- The stairs go in the room farthest from the entry; dead ends become vaults, shrines or traps. Every floor is checked for reachability.
+- Each run has its own generator (xorshift, separate streams for layout, enemies and loot) seeded per run, so a seed reproduces its map, and retuning loot never changes the map.
+
+**Themes** are `area/dungeon/themes/<theme>.dat` (`#NAMES`, `#OPEN`, `#DETAIL`, `#RACES`, `#BOSSNAME`, `#EPITHET`, `#FEATURES`). Boot strings are never freed (db.c:6200-6203).
+
+**Room flags.** Every room is `ROOM_NO_RECALL` (merc.h:2147) and belongs to one dungeon area, which must be excluded from `achievement_room_counts` (achievements.c:2278) and `quest_area_is_excluded` (quest.c:2228).
+
+**Enemies.**
+- The look comes from a pool built at boot from `area/bestiary.dat` (bestiary.c:4-9), keyed by theme race and by level within 10 of the floor. Exclusions as in quest.c:2200-2230, plus Hyrule and holiday creatures.
+- Each enemy is created from a **template, never the source vnum**:
+  - `create_mobile` counts instances on the prototype (db.c:~4525) and resets stop at that cap (db.c:2753), so cloning a source vnum would stop its home area from repopulating.
+  - Quests credit kills by vnum (quest.c:974-1016).
+  - The bestiary credits kills by vnum (achievements.c:2071).
+- Stats are set after creation, as the training dummy does (dummy.c:645-660):
+  - Hit points: `dummy_typical_hp` (dummy.c:381) × role (ordinary 0.8, mini-boss 2.5, boss 6).
+  - Damage: Hyrule's `DAMAGE_CURVE` (scripts/build_hyrule_area.py:368).
+  - Party scaling per extra member: +40% ordinary HP, +60% boss HP, +1 enemy per room for every 2 extra members.
+- **Bosses.** Affixes Extra Strong, Stoneskin, Fire Enchanted, Vampiric, Summoner, Frenzied: one below level 20, two from 20, three from 40.
+  - A new `spec_dungeon_boss` fires volleys like `spec_hyrule_guardian` (special.c:~700).
+  - Instant kills count as one hard blow (wiki/hyrule-area.md:1361).
+
+**The band is re-checked at every new floor** as a logged warning only. Every reward is a fraction of the member's **own** level, so being carried gains nothing.
+
+**Collapse** happens 10 minutes after the boss falls, 5 after a wipe or the last player leaving, or at the limit. Players and player corpses go to the entrance hall, `was_in_room` is repointed (update.c:3994-3997), and the rooms are freed.
+
+## 3. Experience: bosses carry it, a cap of 5 levels a run
+**How levelling costs today.**
+- Below 50 every level costs the same: `exp_per_level` = 2000 + class_mult (100-250) + guild (0-250) (skills.c:587-601, const.c:483-510). The next level is at `(level+1) × exp_per_level`. **About 2,300 XP a level from 1 to 50.**
+- Hero levels cost 15k (51→52) up to 50k (58→59) (merc.h:368).
+- Experience stops at 50 (update.c:758-761) and caps at 54 plus remorts.
+
+**Best spots** (top quartile of base XP per active hour, by area and band, progress.tsv), against dungeons:
+
+| Band | Best areas measured | Top-quartile XP/h | Levels/h | 75% target | Dungeons (4.6 levels a run, 1.2 runs/h) | Dungeons as % of best |
+|---|---|---|---|---|---|---|
+| 5-19 | mushroom, school | 33,900 | 14.7 | 11.0 lv/h | 5.5 lv/h (the cap decides) | 37% |
+| 20-39 | pirate, korzath1 | 53,700 | 23.3 | 17.5 lv/h | 5.5 lv/h (the cap decides) | 24% |
+| 40-49 | pirate (one area) | 20,900 | 9.1 | 6.8 lv/h | 5.5 lv/h | 61% |
+| 51-59 | korzath2, hyrule, glitter | 11,600 | 0.2-0.6 | 8,700 XP/h | 8,700 XP/h (7,250 a run) | **75%** |
+
+- Below 50 the owner's 5-level cap decides. The budget sits just under it at **4.6 levels a Normal run (4.9 Hard)**, so the cap is a safety net. For heroes the 75% target decides.
+- Levelling 10 to 50 purely in dungeons takes about **7.3 hours**, against about 6 hours average in the world (remorted, measured) and about 3 hours at the best spots.
+
+**XP weights:** ordinary enemy 0.2, mini-boss 6, boss 10. One Normal run is 88×0.2 + 4×6 + 10 = 51.6 units, so **one unit is about 0.089 of a level** below 50, or **140 XP** for heroes.
+
+| Kill (below 50, as a fraction of your own level) | Normal | XP at 2,300 a level | Hero (51-59) |
+|---|---|---|---|
+| Ordinary enemy | 0.018 (about 2% of a level) | ~41 | ~28 |
+| Mini-boss | 0.53 | ~1,230 | ~840 |
+| Boss | 0.89 | ~2,050 | ~1,400 |
+| Whole run | **4.6** (Hard 4.9) | | **7,250** (Hard 8,700) |
+
+- Kills at lower levels are weighted by `xp_compute`'s level-gap table (fight.c:4270-4290) and normalised.
+- Extra enemies from party scaling share the floor's ordinary-enemy XP, so groups cannot multiply it.
+- **The cap is applied smoothly:**
+  - No single kill pays more than 1.0 of a level.
+  - From 4 levels gained this run, each kill's XP shrinks linearly to nothing at 5.0.
+  - Anything beyond, rested XP (fight.c:4207) included, is cut without spending the rested pool, and an `xp-cut` row is logged.
+  - Levels apply one at a time through `gain_exp` (update.c:794).
+
+## 4. Loot: six qualities, at the character's own level
+**Every drop is rolled at the member's level when it drops**, so it is always wearable and keeps pace as the floors rescale.
+
+**The ceiling at the item's level.** The best piece any mobile carries by reset for that slot and level (the 5- then 10-level window of `black_market_gear_for_level`, blackmarket.c:746-800).
+- Scored with `bm_gear_score` (blackmarket.c:338), filtered by `bm_sellable` (blackmarket.c:382). Weapons are also held to Hyrule's average-dice-plus-damroll rule (wiki/hyrule-area.md:403).
+- Built at boot like `bm_build_gear` (blackmarket.c:411); interpolated where a level has nothing in a slot.
+
+**Personal and shared drops.** Ordinary enemies drop into their corpse for the group. Mini-boss, vault and boss drops are one roll per eligible member, tagged with `obj->owner`. Only the owner may take a personal drop until they pick it up; that needs a new clause next to `loot_refusal` (act_obj.c:154-200).
+
+| Quality (colour) | Share of ceiling, gems included | Base roll (before gems) | Affixes | Sockets: weapon / body / head | Other armour | Ring / neck |
+|---|---|---|---|---|---|---|
+| Junk (grey) | 30-55% | same | 0 | 0 | 0 | 0 |
+| Common (white) | 55-72% | 53-70% | 0 | 0-1 | 0-1 | 0 |
+| Magic (blue) | 70-82% | 66-78% | 1-2 | 0-1 | 0-1 | 0-1 |
+| Rare (yellow) | 82-90% | 78-86% | 3-4 | 0-2 | 0-1 | 0-1 |
+| Epic (purple) | 90-96% | 85-91% | 4 | 1-2 (two-handed up to 3) | 1 | 1 |
+| Legendary (orange) | 96-104% | 90-98% | 4 + 1 power | 1-3 | 1-2 | 1 |
+
+**Drop rates.**
+
+| Source | Junk | Common | Magic | Rare | Epic | Legendary | Extras |
+|---|---|---|---|---|---|---|---|
+| Ordinary enemy (13% a kill drops gear) | 40 | 35 | 21.5 | 3 | 0.5 | 0 | 10% a consumable, normal coin, 1.5% a gem |
+| Mini-boss / vault (1 a member) | 20 | 37 | 33 | 8 | 1.7 | 0.3 (from level 10) | 15% / 25% a gem |
+| Boss (1 a member) | 0 | 20 | 45 | 26 | 5 (Hard 7) | 4 (Hard 6) | 1 gem guaranteed |
+
+- **Per Normal run per member:** about 1.4 rares, 0.28 epics (one every 3-4 runs) and 0.07 legendaries (one every ~14 runs, ~12 hours). The top tiers stay near the earlier targets; ordinary enemies yield about 11 items a run, mostly junk to magic.
+- **Consumables** are existing potions and scrolls chosen by level (cure light/serious/critical, heal at high levels, refresh, identify). Coin is the normal kill wealth (`black_market_kill_value`, blackmarket.c:263).
+- **Sale value stays low.** `cost` is 1 kill's worth for junk and common, 2 for magic, 4 for rare, 6 for epic and legendary. Shops price from cost (act_obj.c:5483).
+- **Affixes** are amounts scaled by item level, rolled at 60/80/90/95-100% of the level's value for magic/rare/epic/legendary, then trimmed to the base-roll ceiling.
+  - A legendary's power is detect invisible, detect hidden, infravision or fly, from level 20. Never haste or sanctuary.
+  - The clover's `CLOVER_RARE_STEP` (merc.h:5065) adds luck; 10 boss kills without a rare guarantee the next.
+- **Saving works without a format change.** About 16 affect-less templates (prototype affects apply on top, handler.c:536, 652).
+  - `fwrite_obj` saves names, flags, level, cost, values and every object affect (save.c:1903-1935, 1990-2010).
+  - `fread_obj` rebuilds through `create_object(idx,-1)` (save.c:5750-5870).
+- **Three gotchas:**
+  - Create with `create_object(t,-level)`, or the 1999 random affects fire (db.c:4980-5050).
+  - Set `level` afterwards, because creation caps it at 52 (db.c:4811).
+  - `extra_flags2` is never saved per object, so it must come from the template.
+- **Enchanting is refused.** ENCHANT WEAPON/ARMOR on dungeon items would add random affects past the ceiling (magic.c:~2700-2960), so it is refused with a line of its own.
+- **Binding.** Legendary and epic items bind on pickup: NODROP plus a check like `hyrule_bound_object` (hyrule.c:748), so remove curse cannot unbind them (magic.c:4739-4806). Rare and below trade freely.
+- **History line.** An extra description with keyword `provenance`: finder, run, floor, date and serial (`ExDe`, save.c:2018).
+
+**Names: WoW's style, ToC's words.** Word pools live in `area/dungeon/names/` and every name is kept to 36 characters or fewer.
+- `quality.dat`: junk prefixes (Battleworn, Rusted, Frayed, Cracked, Moth-eaten) and common prefixes (Fine, Sturdy, Sound, Plain).
+- `affixes.dat`: each line is `prefix|suffix word slots apply min@1 max@59`.
+  - Magic prefixes: Grim (damroll), Keen (hitroll), Stout (hit points), Arcane (mana), Warding (armour), Lucky (saves), Superior, Champion's.
+  - Stat suffixes: of the Bear (str), Fox (dex), Owl (wis), Sage (int), Ox (con), Boar (str+con), Hawk (dex+hit), the Oak (hit points).
+  - ToC suffixes: of Devota (wis+mana), Draga (damroll), Branani (saves), Elestair (mana), Breas (hit points+armour), Valhalla (hit+dam), Mahn-Tor (frost), the Abyss (vampiric), the Wastes (flaming). Devota, Draga, Branani and Elestair are Dresden's gods; Breas has a temple statue; Mahn-Tor, Valhalla, the Abyss and the Ashen Wastes are areas.
+- `rare.dat`: first halves (Doom, Grim, Ash, Bone, Storm, Night, Iron, Blood, Gloom, Thorn, Rune, Wrath, Dusk, Grave, Ember, Hollow, Raven, Mire, Oak, Rime) and second halves by slot (weapon -bite/-fang/-reaver/-edge, head -brow/-crown, body -shroud/-mail/-hide, hands -grasp/-grip, feet -stride/-tread, ring -coil/-loop, neck -charm, shield -wall/-ward, about -mantle).
+- `epic.dat`: a rare-style name + "of <ToC place or god>".
+- `legendary.dat`: about 60 curated names, each with a one-line lore blurb.
+- No WoW proper names or near-copies are used.
+
+**Sample names (45):**
+- **Junk:** a Battleworn shortsword · a rusted iron helm · a frayed wool cloak · a cracked bone ring · a Moth-eaten jerkin
+- **Common:** a Fine longsword · a sturdy oak buckler · a Sound leather belt · a plain silver ring
+- **Magic:** a Grim longsword of the Bear · a Keen dagger of the Fox · Stout greaves of the Oak · an Arcane circlet of Elestair · Warding gauntlets of Breas · a Lucky ring of Branani · a Superior mace of Valhalla · Champion's boots of the Hawk
+- **Rare:** Doomgrasp gauntlets · Gravebrow, a helm · Emberfang, a dagger · Thornstride boots · Gloomcoil, a ring · Ravenshroud, a robe · Mirewall, a tower shield · Duskreaver, an axe · Runeloop, a band · Hollowmantle, a cloak
+- **Epic:** Ironwake of Mahn-Tor · Ashcrown of the Wastes · Stormbite of Draga · Nightward of Devota · Bonecharm of the Abyss · Oakstride of Dresden · Wrathgrip of Valhalla · Rimemantle of Breas
+- **Legendary, with lore:**
+  - Oakheart, Last Bough of Dresden: "cut from the great oak before the square was paved"
+  - Devota's Vigil: "the ring of the Temple's first keeper"
+  - The Cold Crown of Mahn-Tor: "still rimed after a thousand thaws"
+  - Breas' Unyielding Wall: "it stood where the temple's doors once did"
+  - Draga's Red Promise: "a blade that keeps every oath in blood"
+  - Elestair's Open Hand: "gloves that gave more than they took"
+  - Branani's Long Watch: "an amulet that never sleeps"
+  - Shroud of the Ashen King: "his last cloak, still warm"
+  - The Abyssal Tithe: "a dagger that collects what is owed"
+  - Valhalla's Unfinished Song: "a horn-hilted axe, waiting for its final verse"
+
+## 5. Gems and the jeweler
+**What gems are.** Seven types: ruby, sapphire, emerald, topaz, amethyst, diamond, and gloomstone (from the Abyss). Six grades: chipped, flawed, ordinary, flawless, perfect, and **Devotan** (Devota's grade, the top). That is 42 prototypes, one per type and grade.
+- Gems are ordinary objects. The engine has no real stacking, but identical objects are already shown as one line, "( 3) a flawed ruby" (act_info.c:155-203, COMM_COMBINE), so 42 prototypes read cleanly.
+- A grade can only go into an item at or above its level: chipped 1, flawed 10, ordinary 20, flawless 30, perfect 40, Devotan 50.
+
+**Bonus per gem.** The grade unit u is 1, 2, 3, 4, 6, 8 from chipped to Devotan (`gems.dat`).
+
+| Gem | In a weapon | In armour | In a ring, amulet or bracer |
+|---|---|---|---|
+| Ruby | damroll ⌈u/2⌉ | hit points 4u | strength (+1 from flawless, +2 Devotan) |
+| Sapphire | hitroll ⌈u/2⌉; frost from perfect | mana 5u | intelligence (as ruby) |
+| Emerald | hitroll ⌈u/2⌉ | dexterity (as ruby) | dexterity |
+| Topaz | damroll ⌈u/3⌉; flaming from perfect | saves -⌈u/2⌉ | wisdom |
+| Amethyst | hit+dam ⌈u/3⌉ each | armour -2u | constitution |
+| Diamond | hitroll ⌈u/2⌉ | all saves -⌈u/3⌉ | mana 4u |
+| Gloomstone | damroll ⌈u/2⌉; vampiric from Devotan | hit points 3u | saves -⌈u/2⌉ |
+
+**Staying under the ceiling.**
+- Each quality's share includes gems. The base roll leaves room for them (the base-roll column in section 4).
+- Gem values are sized so that a full set of the best grade allowed at the item's level adds about 6% of the ceiling.
+- SOCKET checks the total with `bm_gear_score` and refuses only an edge case ("this stone would overwhelm the piece").
+- **A fully gemmed legendary is at most 104%.** Hyrule's guardian pieces (≥105%, wiki/hyrule-area.md:1068) and the Master Sword stay on top.
+
+**Saving works without a format change.** A socket is an object affect of a new non-player skill `socket`, added the way empower/titanic/petrify were (const.c:3857, db.c:233). Its index must not be 0, because `fread_obj` drops an `AffD` with sn 0 (save.c:5845).
+- Empty socket: location `APPLY_NONE`, modifier 0, level 0.
+- Filled socket: location is the gem's apply, modifier its bonus, level the gem's id (type×10 + grade). A weapon flag from a gem is recorded in `bitvector2` so UNSOCKET can lift it.
+- The duration is permanent (-1), so the expiry pass (update.c:2585-2596) never touches it.
+- `fwrite_obj` writes these as `AffD 'socket' …` (save.c:2000-2008) and `fread_obj` reads them back (save.c:5832-5870).
+- COMPARE already counts object affects (`gear_apply_item`, gear_compare.c:606), so gems appear there with no extra work.
+
+**Where gems come from.**
+- 1.5% from each ordinary enemy kill, 15% per mini-boss member roll, 25% per vault roll, and one guaranteed per member from the boss.
+- The grade follows the floor's level (level/10, with a 20% chance one lower and 10% one higher, within the grade's minimum).
+- Not from the wider world in the MVP.
+
+**Mirabel Ashgrove, jewel-wright.** Prices are in kills' worth at the gem's or item's level (blackmarket.c:263).
+- `SOCKET <gem> <item>`: free.
+- `UNSOCKET <item> [n]`: 5 kills; **the gem is returned**, which is friendlier and lets players move gems up as they level.
+- `COMBINE <gem>`: three of a grade make one of the next, for 2, 5, 10, 20 or 40 kills.
+- `ADD SOCKET <item>`: 60 kills (the black market's standard markup, blackmarket.c:280). Up to the quality's maximum, never on junk or common.
+- `LIST` / `BUY`: chipped and flawed gems of every type.
+
+**Interactions.**
+- Gems in a bound legendary or epic come back unbound when unsocketed.
+- Shops refuse an item with gems in it ("unsocket it first"), a hook in `do_sell` (act_obj.c:5778).
+- A gem's sale value is one kill's worth per grade.
+
+**MVP or later.** Sockets, gem drops, SOCKET and UNSOCKET go in the MVP, because a socket nobody can fill is pointless. COMBINE, ADD SOCKET, the gem shop and the gem achievements beyond the first come in phase 2. They are economy levers better tuned from the first weeks' drop logs.
+
+## 6. Diablo-style comparison
+**Reused from gear_compare.c:**
+- `gear_find_worn_match` (1192), which picks what the item would replace (the weaker of two rings or bracers; the wielded or dual-wielded weapon).
+- `gear_evaluate` (1174), `gear_measure` (1100) and `gear_score` (1161) for damage per round and toughness.
+- `gear_item_usable` (373) for why an item can't be worn.
+- The stat-difference walk of `gear_send_changes` (1338).
+
+**New in `dungeon_compare.c`:**
+- `dungeon_tooltip(obj)`: quality colour, name, quality word, item level, then every stat line: dice and average, hitroll, damroll, armour, hit points, mana, each stat, saves, weapon flags, sockets with their gems, the legendary power, provenance.
+- `dungeon_compare(ch, obj, worn)`: the two side by side, one line per stat with a change: green "+N" for better, red "-N" for worse, unchanged lines dimmed. It closes with "Overall: +14% damage per round, -3 armour, 1% tougher: an upgrade." from the existing scores.
+- With colour off, each line says "+2 better" or "-2 worse".
+- With `SCREENREADER` on (pcdata->screenreader, merc.h:2890), each stat is a sentence: "Hitroll 5 against 3, better by 2." Labels are plain words, no box drawing.
+- Plain text works in the web client and in Mudlet. A GMCP item message can come later.
+- **Automatic one-liners** when a personal drop lands and on GET: "Upgrade: +9% damage per round over your longsword." or "Not an upgrade: -4% toughness over your helm." Only for items you could wear.
+- **LOOK and EXAMINE** on a dungeon item show its tooltip, hooked by the template vnum range. `COMPARE <item>` on a dungeon item uses the Diablo layout; other gear keeps today's.
+
+## 7. Quest points (one currency with AQUEST) and the hero track
+**What AQUEST pays.**
+- The code: base pay 10-40 (quest.c:808); emergency 5% ×5, rush 19% ×2 (quest.c:1879-1915); streak bonus up to +300% (quest.c:244-264); the gamble is a fair coin; cooldown 5 minutes at 50+, 15 below (quest.c:924); hero 7000/5000 at level 50 (quest.c:45-46, 1482-1490).
+- Measured: **232 an hour at 50+ (30.2 hours to hero)**. Below 50: about **145 an hour**, derived from the code.
+
+**Below 50, quest points are paid for levels gained.** At each floor clear (mini-boss dead and 75% of ordinary enemies dead), a member gets **105 quest points per level of dungeon XP gained on that floor**. That counts XP after the cap and without rested XP; remorted characters get ×0.71.
+- There is no XP lock in the game, so this is bounded per life: about 40 × 105.
+- A member who earns no XP on a floor gets no points for it.
+- About 480 a run while levelling, which cannot be farmed because you level out of it.
+
+**At 50 and above**, 50 a floor and 80 for the boss (Hard ×1.15): a Normal run is 280, **about 302 an hour (+30% on AQUEST)**. The daily cap applies only here: the first 1,000 at full rate, the next 600 at half, then nothing.
+
+| Path | Quest points at 50 | Still needed | Then, at 302/h |
+|---|---|---|---|
+| First life, levels 10→50 in dungeons (~7.3 h) | ≈ **4,200 (60% of 7000)** | 2,800 | ~9.3 h |
+| Remorted, levels 5→50 in dungeons | ≈ **3,350 (67% of 5000)** | 1,650 | ~5.5 h |
+| Levelled elsewhere | 0 | 7,000 | 23 h of dungeons, or 30 h of AQUEST |
+
+- **Streaks, gamble and achievements are untouched.** Points go through `add_quest_points` (quest.c:205), `diary_quest_points` (diary.c:948) and `watch_log`. Never the streak, the gamble or `achievement_record_quest` (quest.c:869-874), so the quest-count and streak achievements (achievements.c:199-207, 347-349) stay honest.
+- **Quest shop inflation.** Practices at 500, potions at 450, Farslay at 600, sanctuary at 150, the heroes' boon/trophy/cache at 750/600/500 (quest.c:47-49, 1516-1646).
+  - At 50+ the cap bounds income at 1,300 a day; below 50 the bound is about 4,200 a life.
+  - Dungeon bosses resist Farslay.
+
+## 8. Achievements
+A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
+- New requirement types use the existing counters (`achievement_count`, achievements.c:2251) and sets (`achievement_set_add`, :1861).
+- The theme rows are built at boot like the bestiary's (`achievement_catalog_build`, :1751). Points follow the existing 5-150 scale.
+
+| Key | Name | Condition | Points |
+|---|---|---|---|
+| dungeon-first | Into the Dark | Complete a dungeon (boss slain) | 5 |
+| dungeon-10 / -50 / -100 / -250 | Regular Below / Deep Regular / Dungeon Crawler / Lives Underground | Complete 10 / 50 / 100 / 250 | 10 / 25 / 40 / 75 |
+| floors-25 / -100 / -500 | Stairs Down / Hundred Floors / Bottomless | Clear 25 / 100 / 500 floors | 10 / 25 / 50 |
+| boss-first, boss-25, boss-100 | Crowned in Bone / Kingslayer / Throne Breaker | Slay 1 / 25 / 100 dungeon bosses | 5 / 20 / 50 |
+| theme-<name> (×5) | Crypt Cleared, Cave Cleared, ... | Complete a run of that theme | 10 each |
+| theme-all | Every Dark Place | Every theme | 30 |
+| hard-first / hard-10 | Harder Still / Glutton for Punishment | Complete Hard 1 / 10 | 20 / 40 |
+| deathless | Not a Scratch Lost | Complete with no party member dying | 15 |
+| solo / solo-hard | Alone in the Dark / Nobody Needed | Complete solo / Hard solo | 20 / 50 |
+| no-shrine | Unblessed | Complete without using a shrine | 10 |
+| full-clear | Nothing Left Behind | Every enemy and vault on every floor | 20 |
+| party-four | Full Company | Complete with four players | 10 |
+| fast-normal / fast-hard | Swift Descent / Through Like Fire | Normal under 30 min / Hard under 40 | 20 / 35 |
+| last-light (hidden) | Last Light | Kill the boss with under a minute left | 10 |
+| grew-down | Grew Up Down There | Gain 5 levels in one run | 15 |
+| loot-magic / -rare / -epic / -legendary | Something Blue / Golden Find / Purple Patch / The Real Thing | First item of that quality | 5 / 10 / 20 / 40 |
+| epic-5 / epic-25 | Epic Collector / Epic Hoard | 5 / 25 epics found | 30 / 60 |
+| legendary-5 | Living Legend | 5 legendaries found | 75 |
+| matched-set | Matched Set | Rare or better worn in every armour slot at once | 40 |
+| early-fortune (hidden) | Early Fortune | A legendary at level 20 or below | 15 |
+| gem-first / gem-perfect / gem-devotan | First Facet / Flawless Taste / Devota's Own | First gem / first perfect / first Devotan | 5 / 20 / 40 |
+| full-sockets | Set in Stone | Every socket filled on a worn epic or better | 15 |
+| combine-50 (phase 2) | Patient Hands | Combine 50 gems | 20 |
+
+- The personal best clear time is kept in pcdata and shown on the status line.
+- These are separate from the quest-count achievements, which stay honest.
+
+## 9. Logging and live tuning (part of the MVP)
+**Precedents.**
+- `hyrulelog.c` writes log/hyrule.tsv: key=value rows, mortals only, names allowed, nothing anyone said.
+- Telemetry rows are written with one `write()` each, torn rows are cut back off, and files are trimmed by size (playlog.c:208-240). `progress_kill` records each fight's ledger (playlog.c:1993-2030).
+- toc-state-sync commits log/ to the public repository every few minutes.
+
+**Files.**
+- **`log/dungeons.tsv`**: one summary row per run, plus jeweler events (socket, unsocket, combine, add-socket, buy) and tuning changes. Uses `TELEMETRY_LOG_INIT`, trimmed at 20,000 rows to 10,000. Public; log_report gets a `== dungeons` section.
+- **`log/dungeons/<yyyymmdd>-<run>.tsv`**: the full record for one run, excluded from the public sync and pulled over `ssh toc-oracle`.
+  - Pruned to 1,000 runs or 300 MB; capped at 4 MB a run.
+  - A 64 KB buffer per run, written in one `write()` at 48 KB, at each floor's end, at run end and every 60 seconds. No fsync per row.
+  - Nothing is written for staff or wizinvis characters; `DUNGEON START TEST` writes to an unsynced test/ folder.
+
+**What a run file records.** Each row is `epoch_ms kind key=value…`, with characters identified by uid.
+
+| Row kind | Fields |
+|---|---|
+| `run` | seed, tuning version and hash, theme, entry level, mode, the party (uid, level, class, guild, remorts, damage per round from `gear_pc_round` (gear_compare.c:2317), toughness, gear tier) |
+| `room` | vnum, floor, x, y, exits, feature |
+| `floor-gen` | floor, run level, each member's level, band warnings |
+| `mob` | id, template, source vnum, role, level, hp, damage, affixes |
+| `fight` | start/end ms, rounds; per participant: dealt, taken, healed, mana, top 8 skills/spells; flees; outcome |
+| `death` | uid, cause, killer, the last 10 rounds of hp, room |
+| `loot` | serial or vnum, source, owner, quality, item level, slot, sockets, score, ceiling, ratio, affixes, name |
+| `gem` | grade, type, source, owner |
+| `item` | serial, then pickup/drop/give/sell/sac/wear |
+| `floor` | enter and clear ms, kills, XP and level fraction per uid, quest points per uid |
+| `xp-cut` | uid, amount cut by the cap or the taper |
+| `idle` | uid, seconds idle over 60 |
+| `trap`, `shrine`, `vault` | who, effect |
+| `end` | reason, level per floor, time per floor, totals |
+| `error` | generation retries, an unreachable floor, an empty pool, `bug()` |
+
+**Analysing right after a session: `tools/dungeon_report.py`.**
+- `fetch` over ssh, or `--dir`.
+- Per-run summary and aggregates by band, theme, mode, party size and tuning version.
+- Flags anything outside its target:
+  - levels a run outside 3.5-5
+  - hero XP a run off 7,250 by more than 15%
+  - more than 0.3 deaths per run, or wipes over 15%
+  - quality or gem rates off target by more than 3 standard deviations
+  - quest points an hour off target by more than 15%
+  - boss fights outside 8-30 rounds
+  - floor time outside 0.5-1.5× its target
+- In game: `DUNGEON RUNS [n]`, `DUNGEON REPORT <run>` (staff).
+
+**Tuning without code: `area/dungeon/tuning.dat`.**
+```
+version 10
+floors            normal 4 hard 5
+rooms             20 30
+features          vaults 1 2  shrine 50  traps 1 2
+trash             per_room 0.9  levels -4 0
+role.hp           trash 0.8 mini 2.5 boss 6
+role.dmg          trash 1.0 mini 1.3 boss 1.5
+party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
+hard              levels 3 hp 1.4 qp 1.15
+rescale           per_floor 1
+xp.weight         trash 0.2 mini 6 boss 10
+xp.run.levels     normal 4.6 hard 4.9
+xp.run.hero       normal 7250 hard 8700
+xp.kill.max       1.0
+xp.cap.levels     5
+xp.cap.taper      0.8
+loot.trash        chance 13 junk 40 common 35 magic 21.5 rare 3 epic 0.5 legendary 0
+loot.trash.extra  consumable 10 coin 1.0 gem 1.5
+tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
+tier.vault        same_as mini gem 25
+tier.boss         junk 0 common 20 magic 45 rare 26 epic 5 legendary 4 hard_epic 7 hard_legendary 6 gem 100
+ceiling           junk 30 55 common 55 72 magic 70 82 rare 82 90 epic 90 96 legendary 96 104
+gem.allowance     6
+sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1
+gems              unit 1 2 3 4 6 8  minlevel 1 10 20 30 40 50
+jeweler           unsocket 5 combine 2 5 10 20 40 add_socket 60
+cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
+qp.below50        per_level 105 remort 0.71
+qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
+timers            start_cooldown 20 limit_normal 90 limit_hard 110 collapse_boss 10 collapse_empty 5
+band              width 5 width_low 3 min_level 5
+```
+- **`DUNGEON RELOAD`** checks every range and rejects the whole file on any error, keeping the old table. Runs already going keep their table; the reload is logged (who, old and new, each changed key) and goes to WIZINFO.
+- **`DUNGEON TUNE <key> <value>`** makes a logged in-memory experiment (version `10+t1`); `TUNE SHOW` prints the diff for tuning.dat.
+- **`DUNGEON SIMULATE <run|seed> [level] [mode]`** rebuilds a run from its seed under the current tuning without creating rooms. `dungeon_report.py simulate --runs N` boots a test server like tools/hyrule_playtest and compares tunings.
+
+## 10. Integration
+- **Hyrule** is never a source of enemies or items.
+- **No PK inside:** a new clause in `is_safe` (fight.c:2597).
+- **Staff commands:** LIST, STAT, GOTO, CLOSE (refunds the cooldown), SEED, LOOT <level> <quality> [slot], OFF/ON, RUNS, REPORT, RELOAD, TUNE, SIMULATE, START TEST.
+- **Help pages:** `HELP DUNGEON`, `HELP GEMS`, `HELP JEWELER`, `HELP LOOT QUALITY`, plus additions to `HELP HEROLEVELS` (toc.are:217), `HELP AQUEST` and `HELP COMPARE`.
+- **Later phases:** the town portal, GMCP floor maps (hyrule.c:465), and the Oracle.
+
+## 11. Risks and edge cases
+- **Crash or reboot with players inside.**
+  - A saved room that no longer exists sends the player to Limbo today (save.c:5162-5168). Fix: save the entrance hall instead, as `oracle_saved_room` does (save.c:1366-1375).
+  - Corpses whose room is gone go to the altar (corpses.c:1360-1368); add a dungeon rule for the entrance hall.
+  - XP and quest points are paid as earned, the cooldown is refunded, and the run file is closed with `reason=crash` at the next boot.
+- **Linkdead players** go to the void (update.c:2176-2178), and collapse repoints `was_in_room`.
+- **Memory and CPU:** about 150 KB per run with one floor of enemies alive, at most 125 runs.
+- **Log growth:** full run files stay on the host; only summaries are public.
+- **Duplication:** every epic and legendary has a serial, and an audit tool can flag duplicates.
+- **Farming:**
+  - Below 50, quest points are tied to levels gained, so they are bounded per life.
+  - At 50+ there is the daily cap.
+  - Floor pay needs the mini-boss and 75% of ordinary enemies dead.
+  - Plus the start cooldown, one character per connection address, and party scaling.
+- **Code that strips object affects.** Paths that clear or remove affects on objects (handler.c:2957, 3060, the enchant spells) must skip `socket` affects. A test covers each.
+- **[RISK] Below 50 the cap holds dungeons to 24-61% of the best spots.** If it feels slow, raise `xp.cap.levels` and `xp.run.levels` together.
+- **[RISK] Thin samples.** The best spots in 40-49 rest on one area; the first-life levelling time is unmeasured. The report tool rechecks within days.
+- **[RISK] Loot and gem volume.** Watch inventory clutter, sale income and gem inflation.
+- **[RISK] Top-tier strength.** Epics and legendaries are bound; legendaries reach at most 104% with gems.
+
+## 12. Build plan
+| Phase | Scope | Size |
+|---|---|---|
+| 0 | `dungeon.are` templates (items, 42 gems, mobs, hall), crypt theme, name pools, `affixes.dat`, `gems.dat`, `tuning.dat`, test scaffolds | ~2 days |
+| 1 (MVP) | **Dungeon core (`src/dungeon.c`):** the DUNGEON commands, levels 5-59, Normal mode with features, floors generated on arrival, one-way stairs, collapse, saved-room and corpse fixes. **Loot (`dungeon_loot.c`):** six qualities, affixes, names, ceilings, provenance, binding, ordinary-enemy drops, consumables, sockets, gem drops, the enchant refusal. **Jeweler (`jeweler.c`):** SOCKET and UNSOCKET. **Compare (`dungeon_compare.c`):** tooltip, Diablo compare, one-liners, colour-off and screenreader modes. **Progression:** XP weights, taper and the 5-level cap; quest points per level below 50 and per floor at 50+ with the cap; the first-tier achievements. **Logging and tuning:** all of section 9 (`dungeonlog.c`, tools/dungeon_report.py). **Tests:** reachability across 1,000 seeds; item, socket and gem save and reload; collapse with corpses; reboot inside; ceilings at levels 10/30/50 with a full set of gems against the Gear Finder; the cap with taper; floor rescaling; loot never above the owner's level; COMPARE output in all three modes; reload rejecting a bad file; a seed reproducing its layout | ~4,200 lines C, ~800 lines Python, hooks in save.c, fight.c, quest.c, achievements.c, act_obj.c, act_info.c, gear_compare.c, magic.c and toc-state-sync |
+| 2 | Hard mode, 4 more themes, boss affixes, party scaling, COMBINE, ADD SOCKET, the gem shop, the remaining achievements | ~1,300 lines + data |
+| 3 | Town portal, GMCP maps and items, Oracle, web admin page | ~600 lines |
+| 4 | Retune after 1-2 weeks with the report tool | tuning.dat only |
+
+## 13. Decisions made (owner can override)
+1. **[RISK, hard to undo]** One currency with AQUEST (owner's call). The daily cap at 50+ starts at 1,000.
+2. Command DUNGEON with no alias. "dun" is unambiguous, and "del" already lands on DELETE.
+3. Levels 5-59, a 5-level entry band, re-checked per floor as a warning. Rewards are own-level fractions, so carrying gains nothing.
+4. Normal 4×20-30 rooms, Hard 5 floors, limits 90 and 110 minutes, floors generated on arrival, one-way stairs. Large, keeps pace with the party, and keeps memory flat.
+5. XP weights 0.2 / 6 / 10, 4.6 levels a run below 50 with a smooth taper to the 5-level cap; heroes 7,250 a run (75% of the best spots). Steady progress, big boss moments, no overshoot.
+6. Below 50, 105 quest points per level gained; at 50+, 280 a run. Players arrive at 50 with 60-67% of their hero price, and level 50+ is 30% faster than AQUEST.
+7. Six qualities with epic at 90-96% and per-run rates of about 1.4 rare, 0.28 epic and 0.07 legendary. Excitement without flooding the top.
+8. **[RISK, hard to undo]** Epics and legendaries bind on pickup. Binding can't be added later to items already handed around.
+9. **[RISK]** Ceilings include gems; a fully gemmed legendary is at most 104%, below Hyrule.
+10. Gems return on UNSOCKET (for a fee). Sockets, drops, SOCKET and UNSOCKET in the MVP; COMBINE, ADD SOCKET and the shop in phase 2. Gems must be usable at launch; the economy levers are tuned from data.
+11. WoW-style naming built from ToC's gods and places, with no Blizzard proper names. Names are capped at 36 characters.
+12. Diablo-style COMPARE for dungeon items only, built on gear_compare's scores, with plain-word and screenreader modes. Existing COMPARE users see no change.
+13. Detailed run logs stay on the host; summaries are public. One tuning file with live reload and version stamps.
+14. No PK inside, and enemy looks are borrowed through templates.
