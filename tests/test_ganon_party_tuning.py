@@ -102,17 +102,25 @@ class GanonExploitTests(unittest.TestCase):
                 god.must("set char zganonbrute damroll 500", "damroll set")
                 god.sync("restore zganonbrute")
                 god.must("transfer zganonbrute %d" % ROOM, "")
-                hero.sync("look")
-                mark = len(hero.transcript)
-                began = time.monotonic()
-                hero.send("kill ganon")
-                hero.drain(10.0)
-                # Read him while the fight lasts: out of it he heals a
-                # tenth a pulse.
-                hp, most = self.ganon_hp(god)
-                elapsed = time.monotonic() - began
-                god.sync("peace")
-                taken = most - hp
+                # Ganon's own pulse can break a fight off before a blow
+                # lands, and out of a fight he heals back to full; a try
+                # in which nothing landed says nothing about the share, so
+                # it is tried again (CI, 2026-12-01: 1 of many runs).
+                for _attempt in range(3):
+                    god.sync("restore ganon")
+                    hero.sync("look")
+                    mark = len(hero.transcript)
+                    began = time.monotonic()
+                    hero.send("kill ganon")
+                    hero.drain(10.0)
+                    # Read him while the fight lasts: out of it he heals a
+                    # tenth a pulse.
+                    hp, most = self.ganon_hp(god)
+                    elapsed = time.monotonic() - began
+                    god.sync("peace")
+                    taken = most - hp
+                    if taken > 0:
+                        break
                 # A round every 3 s, and one more for the round already
                 # under way when the fight began and the one PEACE met.
                 rounds = int(elapsed // 3) + 2
