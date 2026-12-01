@@ -115,7 +115,8 @@ class PsionicsSystemTests(unittest.TestCase):
         # Astral walk finds its mind through travel_target() in magic.c,
         # shared with gate and portal, and the room checks live there.
         magic = (ROOT / "src" / "magic.c").read_text(encoding="latin-1")
-        target = function_body(magic, "CHAR_DATA *travel_target(", "\n}\n")
+        target = function_body(magic, "CHAR_DATA *travel_target(", "\n}\n") \
+            + function_body(magic, "static bool travel_room_refuses(", "\n}\n")
         self.assertLess(astral.index("victim = travel_target"), astral.index("ch->mana -= 70"))
         self.assertIn("TRAVEL_ASTRAL", astral)
         self.assertIn("psionic_remote_room_blocked( ch, room, true, true )", target)

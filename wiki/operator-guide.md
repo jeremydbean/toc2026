@@ -49,6 +49,12 @@ rooms, kept out of staff rooms, deaf to IMMTALK, GODTALK and WIZINFO, shown
 no staff-only CHANGES, REPORTS banner or mail to `immortal`, and blind to
 wizinvis staff. To make somebody staff, make them an immortal by level.
 
+**From level 66 (the level of SET) a character holds every skill and spell
+at 100%** (owner, 2026-12-01), whatever the class, guild or race: set at
+login and on ADVANCE, and every class, guild and level gate lets them
+through. By level, not trust -- a lower character trusted to 70 gets
+nothing.
+
 The same holds for possession: SWITCH is refused to anybody below immortal
 level, trust or not (2026-11-14), and a switched immortal's QUIT returns them
 to their body and SAVE saves their own character. Nobody else can command a
@@ -465,6 +471,12 @@ Relevant command families include:
 - Investigation: `finger`, `activity`, `where` variants, logs, and diagnostics.
 - Correction: `restore`, `advance`, `transfer`, `goto`, `at`, `force`, and
   player-version restore, according to trust.
+- `goto` also takes an area's name (GOTO HYRULE): the entrance WALKTO AREAS
+  walks to, when no character, object or room has that name.
+- `duel <p1> <p2>` (trust 66) forces a fight. A player who was not PK is PK
+  only for the duel: it ends when either dies, when they stop fighting each
+  other (PEACE, FLEE, RECALL, leaving), or when either quits or loses link,
+  and the saved file never keeps the duel's PK. One already PK stays PK.
 
 ### Jail sentences
 

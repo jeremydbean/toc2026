@@ -66,7 +66,7 @@ bool skill_is_spell( int sn )
 bool spell_known( CHAR_DATA *ch, int sn )
 {
     return ch != NULL && !IS_NPC(ch) && ch->pcdata != NULL && skill_is_spell( sn )
-        && ch->level >= skill_table[sn].skill_level[ch->class]
+        && skill_level_reached( ch, sn )
         && ch->pcdata->learned[sn] > 0;
 }
 
@@ -555,6 +555,7 @@ void do_cast( CHAR_DATA *ch, char *argument )
     OBJ_DATA *obj;
     void *vo;
     int mana;
+    int spell_level;
     int sn;
     bool quoted;
     void check_killer args( ( CHAR_DATA *ch, CHAR_DATA *victim ) );
@@ -711,7 +712,7 @@ void do_cast( CHAR_DATA *ch, char *argument )
     }
 
     if ( ( sn = find_spell( ch, arg1 ) ) < 0
-    || ( !IS_NPC(ch) && ch->level < skill_table[sn].skill_level[ch->class] ) )
+    || ( !IS_NPC(ch) && !skill_level_reached( ch, sn ) ) )
     {
 	char near[MAX_INPUT_LENGTH];
 	char buf[MAX_STRING_LENGTH];
@@ -750,12 +751,17 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    if (ch->level + 2 == skill_table[sn].skill_level[ch->class])
+    /* The full kit casts another class's spell as at its own level:
+       above the caster's level the sum below would divide by zero. */
+    spell_level = skill_table[sn].skill_level[ch->class];
+    if ( has_full_kit( ch ) && spell_level > ch->level )
+	spell_level = ch->level;
+    if (ch->level + 2 == spell_level)
 	mana = 50;
     else
     	mana = UMAX(
 	    skill_table[sn].min_mana,
-	    100 / ( 2 + ch->level - skill_table[sn].skill_level[ch->class] ) );
+	    100 / ( 2 + ch->level - spell_level ) );
 
    if( !str_cmp( arg2, "all" ) && ch->level >= 69)
    {
@@ -3417,6 +3423,40 @@ if(!IS_IMMORTAL(ch) )
     act("$n gets a wild look in $s eyes!",victim,NULL,NULL,TO_ROOM);
 }
 
+/* Whether a travel spell of this mode may not leave the caster's room. */
+static bool travel_from_refuses( CHAR_DATA *ch, int mode )
+{
+    if ( ch->in_room == NULL || IS_SET(ch->in_room->room_flags, ROOM_JAIL) )
+	return true;
+    if ( mode == TRAVEL_GATE && IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL) )
+	return true;
+    if ( mode == TRAVEL_ASTRAL
+    &&   psionic_remote_room_blocked( ch, ch->in_room, false, false ) )
+	return true;
+    return false;
+}
+
+/* Whether a travel spell may not arrive in room, whoever is there: the
+   room's own rules, the same for a character's room and an area's
+   entrance. */
+static bool travel_room_refuses( CHAR_DATA *ch, ROOM_INDEX_DATA *room, int mode )
+{
+    if ( room == NULL || room == ch->in_room
+    ||   IS_SET(room->room_flags, ROOM_NO_RECALL)
+    ||   IS_SET(room->room_flags, ROOM_JAIL)
+    ||   IS_SET(room->room_flags, ROOM_DT)
+    ||   !can_see_room( ch, room )
+    ||   !can_enter_private_room( ch, room )
+    ||   ( !IS_NPC(ch) && newbie_room_refuses( ch, room ) )
+    ||   travel_spell_refuses( ch, room ) )
+	return true;
+    if ( mode == TRAVEL_ASTRAL
+    &&   psionic_remote_room_blocked( ch, room, true, true ) )
+	return true;
+    return false;
+}
+
+
 /* RT ROM-style gate */
 
 /*
@@ -3448,12 +3488,7 @@ CHAR_DATA *travel_target( CHAR_DATA *ch, char *argument, int level, int mode )
     int number;
     int count = 0;
 
-    if ( ch->in_room == NULL || IS_SET(ch->in_room->room_flags, ROOM_JAIL) )
-	return NULL;
-    if ( mode == TRAVEL_GATE && IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL) )
-	return NULL;
-    if ( mode == TRAVEL_ASTRAL
-    &&   psionic_remote_room_blocked( ch, ch->in_room, false, false ) )
+    if ( travel_from_refuses( ch, mode ) )
 	return NULL;
 
     number = number_argument( argument, arg );
@@ -3474,13 +3509,7 @@ CHAR_DATA *travel_target( CHAR_DATA *ch, char *argument, int level, int mode )
 	   and a portal open onto the cell, where summon already refused. */
 	if ( IS_IMMORTAL(wch)
 	||   is_jailed( wch )
-	||   IS_SET(room->room_flags, ROOM_NO_RECALL)
-	||   IS_SET(room->room_flags, ROOM_JAIL)
-	||   IS_SET(room->room_flags, ROOM_DT)
-	||   !can_see_room( ch, room )
-	||   !can_enter_private_room( ch, room )
-	||   ( !IS_NPC(ch) && newbie_room_refuses( ch, room ) )
-	||   travel_spell_refuses( ch, room )
+	||   travel_room_refuses( ch, room, mode )
 	||   ( !IS_NPC(wch) && IS_SET(wch->act, PLR_NOSUMMON) ) )
 	    continue;
 
@@ -3492,9 +3521,6 @@ CHAR_DATA *travel_target( CHAR_DATA *ch, char *argument, int level, int mode )
 	&&   ( wch->fighting != NULL
 	    || ( IS_NPC(wch) && IS_SET(wch->act, ACT_AGGRESSIVE) ) ) )
 	    continue;
-	if ( mode == TRAVEL_ASTRAL
-	&&   psionic_remote_room_blocked( ch, room, true, true ) )
-	    continue;
 
 	if ( ++count == number )
 	    return wch;
@@ -3502,16 +3528,76 @@ CHAR_DATA *travel_target( CHAR_DATA *ch, char *argument, int level, int mode )
     return NULL;
 }
 
+/*
+ * Whether a player by this name is somewhere the caster can see, for
+ * travel_destination: a player's name always wins over an area's
+ * (owner, 2026-12-01), so GATE BOB with Bob out of reach fails rather
+ * than going to an area that happens to be called Bob.
+ */
+static bool travel_player_named( CHAR_DATA *ch, const char *argument )
+{
+    char arg[MAX_INPUT_LENGTH];
+    char copy[MAX_INPUT_LENGTH];
+    DESCRIPTOR_DATA *d;
+
+    toc_strlcpy( copy, argument, sizeof(copy) );
+    number_argument( copy, arg );
+    if ( arg[0] == '\0' )
+	return false;
+    for ( d = descriptor_list; d != NULL; d = d->next )
+    {
+	CHAR_DATA *wch = d->original != NULL ? d->original : d->character;
+
+	if ( d->connected != CON_PLAYING || wch == NULL || wch == ch
+	||   IS_NPC(wch) || !can_see( ch, wch ) )
+	    continue;
+	if ( is_name( arg, wch->name ) )
+	    return true;
+    }
+    return false;
+}
+
+/*
+ * Where GATE, PORTAL and EARTH TRAVEL go (owner, 2026-12-01): a
+ * character's room (travel_target), or, when no character answers to
+ * the name, the entrance of the area of that name as WALKTO finds it
+ * (walkto_area_entrance). The entrance must pass every rule the spell
+ * keeps for a character's room (travel_room_refuses) or the spell fails.
+ * *victim is the character, or NULL for an area, whose name goes into
+ * place.
+ */
+ROOM_INDEX_DATA *travel_destination( CHAR_DATA *ch, char *argument, int level,
+                                     int mode, CHAR_DATA **victim,
+                                     char *place, size_t place_size )
+{
+    ROOM_INDEX_DATA *room;
+
+    if ( place_size > 0 )
+	place[0] = '\0';
+    if ( ( *victim = travel_target( ch, argument, level, mode ) ) != NULL )
+	return (*victim)->in_room;
+    if ( travel_from_refuses( ch, mode ) || travel_player_named( ch, argument ) )
+	return NULL;
+    if ( ( room = walkto_area_entrance( argument, place, place_size ) ) == NULL
+    ||   travel_room_refuses( ch, room, mode ) )
+	return NULL;
+    return room;
+}
+
 void spell_gate( int sn, int level, CHAR_DATA *ch, void *vo )
 {
     UNUSED_PARAM(sn);
     UNUSED_PARAM(vo);
     CHAR_DATA *victim;
+    ROOM_INDEX_DATA *to;
     bool gate_pet;
     char buf[MAX_STRING_LENGTH];
+    char place[96];
 
 
-    if ( ( victim = travel_target( ch, target_name, level, TRAVEL_GATE ) ) == NULL )
+    /* A character, or an area's entrance (travel_destination). */
+    if ( ( to = travel_destination( ch, target_name, level, TRAVEL_GATE,
+                                    &victim, place, sizeof(place) ) ) == NULL )
     {
 	send_to_char( "You failed.\n\r", ch );
 	   return;
@@ -3525,7 +3611,7 @@ void spell_gate( int sn, int level, CHAR_DATA *ch, void *vo )
     act("$n steps through a gate and vanishes.",ch,NULL,NULL,TO_ROOM);
     send_to_char("You step through a gate and vanish.\n\r",ch);
     char_from_room(ch);
-    char_to_room(ch,victim->in_room);
+    char_to_room(ch,to);
 
     act("$n has arrived through a gate.",ch,NULL,NULL,TO_ROOM);
     do_look(ch,"auto");
@@ -3539,14 +3625,15 @@ void spell_gate( int sn, int level, CHAR_DATA *ch, void *vo )
 	act("$n steps through a gate and vanishes.",ch->pet,NULL,NULL,TO_ROOM);
 	send_to_char("You step through a gate and vanish.\n\r",ch->pet);
 	char_from_room(ch->pet);
-	char_to_room(ch->pet,victim->in_room);
+	char_to_room(ch->pet,to);
 	act("$n has arrived through a gate.",ch->pet,NULL,NULL,TO_ROOM);
 	do_look(ch->pet,"auto");
     }
     snprintf(buf, sizeof(buf), "%s has gated to %s. [Room: %d]",
          (ch->short_descr == NULL ? ch->name : ch->short_descr),
-         (victim->short_descr == NULL ? victim->name : victim->short_descr),
-          victim->in_room->vnum);
+         victim == NULL ? place
+         : (victim->short_descr == NULL ? victim->name : victim->short_descr),
+          to->vnum);
 
     if (IS_SET(ch->act, PLR_WIZINVIS) )
       wizinfo(buf, ch->invis_level);
@@ -4997,7 +5084,8 @@ void spell_stone_skin( int sn, int level, CHAR_DATA *ch, void *vo )
 
     /* A refusal, not a miss: Alaric, newly a monk, ate eight guano pills
        in a row against "Spell failed." (2026-10-25). */
-    if( ch->class == CLASS_MONK || ch->class == CLASS_NECRO)
+    if( ( ch->class == CLASS_MONK || ch->class == CLASS_NECRO )
+    &&  !has_full_kit( ch ) )
     {
       send_to_char("Stone skin never takes on a monk or a necromancer.\n\r",ch);
       return;
@@ -5754,84 +5842,75 @@ void spell_portal( int sn, int level, CHAR_DATA *ch, void *vo )
     UNUSED_PARAM(sn);
     UNUSED_PARAM(vo);
     char buf[MAX_STRING_LENGTH];
-    CHAR_DATA *victim;
+    char place[96];
+    CHAR_DATA *victim = NULL;
+    ROOM_INDEX_DATA *to;
     OBJ_INDEX_DATA *pObjIndex;
     OBJ_DATA  *obj;
+    bool staff_portal = IS_IMMORTAL(ch);
 
-    if (IS_IMMORTAL(ch))
+    place[0] = '\0';
+    if ( staff_portal )
     {
-      if ( ( victim = get_char_world( ch, target_name ) ) == NULL
-      ||   victim == ch
-      ||   victim->in_room == NULL )
+      /* Staff open onto anyone, or an area's entrance by name. */
+      if ( ( victim = get_char_world( ch, target_name ) ) != NULL
+      &&   victim != ch && victim->in_room != NULL )
+	to = victim->in_room;
+      else if ( victim == NULL
+      &&        ( to = walkto_area_entrance( target_name, place, sizeof(place) ) ) != NULL
+      &&        to != ch->in_room )
+	;
+      else
       {
   	send_to_char( "Target not found.\n\r", ch );
   	return;
       }
-
-      pObjIndex = get_obj_index( 33 );
-      obj = create_object( pObjIndex, 0 );
-      obj_to_room( obj, ch->in_room );
-      obj->timer = 20;
-      obj->value[0] = 3;
-      obj->value[1] = victim->in_room->vnum;
-      obj->value[2] = 1 + ch->level/15;
-
-      act("A swirling portal of colors appears before you.",victim, NULL,
-  	NULL, TO_ROOM);
-      send_to_char("A swirling portal of colors appears before you.\n\r",victim);
-      send_to_char("A portal has opened at your target.\n\r",ch);
-      act("A swirling portal of colors appears before you.",ch,NULL,
-  	NULL,TO_ROOM);
-
-      snprintf(buf, sizeof(buf), "%s has created a portal to %s. [Room %d]",
-  	 (ch->short_descr != NULL ? ch->short_descr : ch->name),
-  	 (victim->short_descr != NULL ? victim->short_descr : victim->name),
-  	 victim->in_room->vnum);
-
-    if(!IS_SET(ch->act, PLR_WIZINVIS) )
-      wizinfo(buf, LEVEL_IMMORTAL);
-
-    return;
-}
+    }
     else
     {
     /*
      * Portal and astral walk may leave a no-recall room but never enter
      * one; jail stops both. So the target's room is refused for
      * ROOM_NO_RECALL and the caster's is deliberately not -- only for
-     * ROOM_JAIL. Gate and summon keep no-recall on both sides.
+     * ROOM_JAIL. Gate and summon keep no-recall on both sides. A
+     * character, or an area's entrance (travel_destination).
      */
-    if ( ( victim = travel_target( ch, target_name, level, TRAVEL_PORTAL ) ) == NULL )
+    if ( ( to = travel_destination( ch, target_name, level, TRAVEL_PORTAL,
+                                    &victim, place, sizeof(place) ) ) == NULL )
     {
 	send_to_char( "You failed.\n\r", ch );
 	return;
+    }
     }
 
     pObjIndex = get_obj_index( 33 );
     obj = create_object( pObjIndex, 0 );
     obj_to_room( obj, ch->in_room );
-    obj->timer = 10;
+    obj->timer = staff_portal ? 20 : 10;
     obj->value[0] = 3;
-    obj->value[1] = victim->in_room->vnum;
+    obj->value[1] = to->vnum;
     obj->value[2] = 1 + ch->level/15;
 
-    act("A swirling portal of colors appears before you.",victim, NULL,
-	NULL, TO_ROOM);
-    send_to_char("A swirling portal of colors appears before you.\n\r",victim);
+    if ( victim != NULL )
+    {
+	act("A swirling portal of colors appears before you.",victim, NULL,
+	    NULL, TO_ROOM);
+	send_to_char("A swirling portal of colors appears before you.\n\r",victim);
+    }
+    else
+	send_to_room( "A swirling portal of colors appears before you.\n\r", to->vnum );
     send_to_char("A portal has opened at your target.\n\r",ch);
     act("A swirling portal of colors appears before you.",ch,NULL,
 	NULL,TO_ROOM);
 
     snprintf(buf, sizeof(buf), "%s has created a portal to %s. [Room %d]",
 	 (ch->short_descr != NULL ? ch->short_descr : ch->name),
-	 (victim->short_descr != NULL ? victim->short_descr : victim->name),
-	 victim->in_room->vnum);
+	 victim == NULL ? place
+	 : (victim->short_descr != NULL ? victim->short_descr : victim->name),
+	 to->vnum);
 
     if(!IS_SET(ch->act, PLR_WIZINVIS) )
       wizinfo(buf, LEVEL_IMMORTAL);
-
-    return;
-  }
 }
 
 /*void spell_iportal( int sn, int level, CHAR_DATA *ch, void *vo )

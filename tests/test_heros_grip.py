@@ -70,8 +70,9 @@ class PracticeCapTests(unittest.TestCase):
     def test_practice_stops_at_seventy_five(self) -> None:
         with LiveMud() as mud:
             # Staff level so the test can walk to the guildmaster; the
-            # skill itself only cares that the character is W/W.
-            warrior(mud, "Zgriptwo", level=70)
+            # skill itself only cares that the character is W/W. Below 66,
+            # where the immortal kit holds every skill at 100% (2026-12-01).
+            warrior(mud, "Zgriptwo", level=65)
             # Enough sessions to blow past the cap if it were not enforced.
             patch_player_file(mud, "Zgriptwo", Prac=40)
 

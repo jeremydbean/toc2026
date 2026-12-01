@@ -1153,6 +1153,68 @@ static ROOM_INDEX_DATA *walkto_built_area( const char *argument, const char **na
 }
 
 
+/*
+ * The entrance room of the area named by argument, for GOTO, GATE, PORTAL
+ * and EARTH TRAVEL (owner, 2026-12-01), and the area's name into name.
+ * WALKTO's own list: an 'area' row of walkto.dat, matched as WALKTO
+ * matches (an exact name, the start of one, or every word) against the
+ * name without its builder's parenthesis, so a builder's name is not an
+ * area's; then an area built in game. NULL when nothing matches. The
+ * callers try a character first: a name always wins over an area.
+ */
+ROOM_INDEX_DATA *walkto_area_entrance( const char *argument, char *name, size_t size )
+{
+    char want[MAX_INPUT_LENGTH];
+    const char *built_name = NULL;
+    ROOM_INDEX_DATA *room;
+    int best = -1, best_q = 0, i;
+
+    if ( size > 0 )
+        name[0] = '\0';
+    walk_words( argument, want, sizeof(want) );
+    if ( strlen( want ) < 2 )
+        return NULL;
+
+    for ( i = 0; i < walkto_count; i++ )
+    {
+        char bare[96];
+        char have[256];
+        char *paren;
+        int q;
+
+        if ( str_cmp( walkto_dests[i].kind, "area" ) )
+            continue;
+        toc_strlcpy( bare, walkto_dests[i].name, sizeof(bare) );
+        if ( ( paren = strrchr( bare, '(' ) ) != NULL && paren > bare )
+            *paren = '\0';
+        walk_words( bare, have, sizeof(have) );
+        if ( !strcmp( have, want ) )
+            q = 3;
+        else if ( !str_prefix( want, have ) )
+            q = 2;
+        else
+            q = walk_words_match( want, have ) ? 1 : 0;
+        if ( q > best_q )
+        {
+            best = i;
+            best_q = q;
+        }
+    }
+
+    if ( best >= 0 && ( room = get_room_index( walkto_dests[best].vnum ) ) != NULL )
+    {
+        toc_strlcpy( name, walkto_dests[best].name, size );
+        return room;
+    }
+    if ( ( room = walkto_built_area( argument, &built_name ) ) != NULL )
+    {
+        toc_strlcpy( name, built_name != NULL ? built_name : "", size );
+        return room;
+    }
+    return NULL;
+}
+
+
 /* ---------------------------------------------------------------------
  * The lists.
  * ------------------------------------------------------------------- */

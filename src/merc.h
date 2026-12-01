@@ -351,6 +351,11 @@ typedef enum
 #define LEVEL_TRUST_MAX         (MAX_LEVEL + 1)
 #define LEVEL_CREATOR           (MAX_LEVEL + 2)
 #define LEVEL_IMMORTAL          (MAX_LEVEL - 10)
+/* The immortal full kit (owner, 2026-12-01): from the level of SET (L4)
+   up, by the character's own level and never trust, every skill and
+   spell is held at 100% whatever the class, guild or race
+   (has_full_kit, handler.c). */
+#define LEVEL_FULL_KIT          (MAX_LEVEL - 4)
 #define LEVEL_KING              (MAX_LEVEL - 11)
 #define LEVEL_HERO4             (MAX_LEVEL - 15)
 #define LEVEL_HERO3             (MAX_LEVEL - 16)
@@ -2685,6 +2690,13 @@ struct  pc_data
     int                 questor         [10];
     long                quest_pause;
     sh_int              pk_state;
+    /* A DUEL under way (act_wiz.c, owner 2026-12-01): the other duellist's
+       name, "" when none -- a name, not a pointer, so nothing dangles --
+       and whether the duel made this one PK. While it did, pk_state 1 is
+       the duel's: save_char_obj writes the 0 it was, and duel_end puts it
+       back. */
+    char                duel_with       [32];
+    bool                duel_made_pk;
     /* A jail sentence (jail.c), while PLR_JAILED is set: jw_timer is the
        absolute release time, or JAIL_INDEFINITE until staff release
        them; 0 when free. Saved as Jw_Timer and JailInfo, case 'J'. */
@@ -3549,6 +3561,9 @@ void    record_player_kill      ( CHAR_DATA *ch, CHAR_DATA *victim );
 #define TRAVEL_ASTRAL  2   /* astral walk */
 CHAR_DATA *travel_target          ( CHAR_DATA *ch, char *argument, int level,
                                     int mode );
+ROOM_INDEX_DATA *travel_destination ( CHAR_DATA *ch, char *argument, int level,
+                                      int mode, CHAR_DATA **victim,
+                                      char *place, size_t place_size );
 int     psionic_mental_reduce ( CHAR_DATA *victim, int amount );
 bool    psionic_remote_room_blocked ( CHAR_DATA *ch, ROOM_INDEX_DATA *room,
                                       bool block_safe, bool block_no_recall );
@@ -4324,6 +4339,11 @@ int     castle_lookup   ( const char *name);
 char* get_castlename  ( const int guild );
 int     get_skill       ( const CHAR_DATA *ch, int sn );
 bool    skill_roll_sure ( CHAR_DATA *ch );
+bool    has_full_kit    ( const CHAR_DATA *ch );
+bool    skill_level_reached ( const CHAR_DATA *ch, int sn );
+void    grant_full_kit  ( CHAR_DATA *ch );
+void    duel_end        ( CHAR_DATA *ch );
+void    duel_check      ( CHAR_DATA *ch );
 bool    skill_roll_landed ( CHAR_DATA *ch, bool landed );
 bool    skill_roll_missed ( CHAR_DATA *ch, bool missed );
 int     get_weapon_sn   ( CHAR_DATA *ch );
@@ -4926,6 +4946,7 @@ void    lfg_counts             ( CHAR_DATA *ch, int near, int *looking, int *hel
 /* abilities.c: JOIN SWITCH at the guild clerk */
 void    guild_switch           ( CHAR_DATA *clerk, CHAR_DATA *ch, char *argument );
 bool    walkto_room_is_hyrule  ( ROOM_INDEX_DATA *room );
+ROOM_INDEX_DATA *walkto_area_entrance ( const char *argument, char *name, size_t size );
 
 /* update.c */
 void    advance_level   ( CHAR_DATA *ch, bool is_advance );

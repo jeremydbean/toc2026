@@ -2,8 +2,11 @@
 
 Owner, 2026-10-04: the list had grown too long to read. CHANGES (src/changes.c)
 shows the last two weeks' entries a character has been shown fewer than
-three times, and counts each showing in the player file (ChangesSeen);
-CHANGES ALL shows the whole history from area/changes.dat.
+three times, and counts each showing in the player file (ChangesSeen).
+Owner, 2026-12-01: still too long. CHANGES shows at most the ten newest of
+those, each in full the first time and as a one-line headline after, then
+how many older ones there are; CHANGES ALL is one numbered line an entry
+(date and headline); CHANGES <number> reads one in full.
 
 The live test does not assume any entry is still recent -- the window moves
 with the clock -- only that what is shown stops being shown after three
@@ -58,6 +61,13 @@ class SourceTests(unittest.TestCase):
     def test_ids_are_unique_and_dated(self) -> None:
         ids = [entry_id for entry_id, _date, _first in ENTRIES + STAFF]
         self.assertGreater(len(ids), 20)
+        # changes.c reads an id with %47s: a longer one ran into the date
+        # (20261115killuminatisignet, 25 letters, was read as dated "et"
+        # while the limit was 23).
+        limit = int(re.search(r'sscanf\( line \+ 1, "%(\d+)s',
+                              (ROOT / "src" / "changes.c").read_text(encoding="latin-1")).group(1))
+        for entry_id in ids:
+            self.assertLessEqual(len(entry_id), limit, entry_id)
         self.assertEqual(len(ids), len(set(ids)), "an id was reused")
         # Every header is one of the two shapes: a malformed one is
         # read as an entry of its own or dropped with what follows it.
@@ -79,29 +89,100 @@ class SourceTests(unittest.TestCase):
         self.assertIn("src/changes.c", (ROOT / "CMakeLists.txt").read_text(encoding="utf-8"))
 
 
-def first_lines_shown(text: str) -> set[str]:
-    return {first.strip() for _id, _date, first in ENTRIES if first.strip() in text}
+def entry_text(entry_id: str) -> str:
+    """An entry's whole text, as one line."""
+    block = DATA.split("@ " + entry_id + " ", 1)[1].split("\n", 1)[1]
+    lines = []
+    for line in block.splitlines():
+        if line.startswith("@"):
+            break
+        if not line.startswith("#"):
+            lines.append(line)
+    return " ".join(" ".join(lines).split())
+
+
+def headline(entry_id: str, staff: bool = False) -> str:
+    """What changes.c's change_headline makes of it: the first sentence,
+    in at most 59 characters (51 for a staff entry), cut at a word with
+    '...'."""
+    width = 52 if staff else 60
+    text = entry_text(entry_id)
+    m = re.search(r"[.!?](?= |$)", text)
+    if m and m.end() <= width - 1:
+        return text[:m.end()]
+    if len(text) <= width - 1:
+        return text
+    cut = text[:width - 4]
+    cut = cut[:cut.rfind(" ") + 1] if " " in cut else ""
+    return cut.rstrip() + "..."
+
+
+def ids_in_full(text: str) -> set[str]:
+    """The entries shown in full: their last line is there."""
+    flat = " ".join(text.split())
+    found = set()
+    for entry_id, _date, _first in ENTRIES:
+        body = entry_text(entry_id)
+        if len(body) > 120 and body[-50:] in flat:
+            found.add(entry_id)
+    return found
+
+
+def ids_headlined(text: str) -> set[str]:
+    return {entry_id for entry_id, _date, _first in ENTRIES
+            if headline(entry_id) in text and entry_text(entry_id)[-50:] not in " ".join(text.split())}
+
+
+class HeadlineTests(unittest.TestCase):
+    def test_every_public_headline_is_one_line(self) -> None:
+        for entry_id, _date, _first in ENTRIES:
+            with self.subTest(entry_id=entry_id):
+                self.assertLessEqual(len(headline(entry_id)), 59)
+                self.assertTrue(headline(entry_id))
+
+    def test_the_newest_entry_is_short_and_ends_on_its_help(self) -> None:
+        entry_id = "20261201newabilities"
+        text = entry_text(entry_id)
+        self.assertLessEqual(len(re.findall(r"[.!?](?= |$)", text)), 3)
+        self.assertTrue(text.endswith("HELP NEW ABILITIES lists them with their trainers."), text)
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class LiveTests(unittest.TestCase):
-    def test_an_entry_stops_showing_after_three_times(self) -> None:
+    def test_changes_all_is_a_numbered_line_each_and_a_number_reads_one(self) -> None:
+        with LiveMud() as mud:
+            with mud.connect(timeout=120) as client:
+                create_character(client, "Zchangeall", PASSWORD)
+                client.send("scroll 0")
+                client.drain(1.0)
+                everything = client.command("changes all", settle=3.0)
+                rows = re.findall(r"(?m)^ *(\d+)  (\d{4}-\d\d-\d\d)  (.+)$", everything)
+                self.assertEqual(len(rows), len(ENTRIES), everything[-500:])
+                for n, (entry_id, date, _first) in enumerate(ENTRIES, start=1):
+                    self.assertEqual(rows[n - 1], (str(n), date, headline(entry_id)), entry_id)
+                # One line each: a fraction of the old 80K.
+                self.assertLess(len(everything), 90 * (len(ENTRIES) + 5))
+                # CHANGES <number>: that entry in full, later paragraphs too
+                # (review, 2026-11-13).
+                for n, (entry_id, _date, _first) in enumerate(ENTRIES, start=1):
+                    if "\n\n" not in DATA.split("@ " + entry_id + " ", 1)[1].split("\n@", 1)[0].strip():
+                        continue
+                    one = " ".join(client.command(f"changes {n}", settle=2.0).split())
+                    self.assertIn(entry_text(entry_id)[-60:], one)
+                    break
+                said = client.command("changes 9999", settle=1.5)
+                self.assertIn("There is no change 9999", said)
+                self.assertIn("Syntax", client.command("changes nonsense", settle=1.5))
+
+    def test_full_once_then_headlines_then_gone(self) -> None:
         with LiveMud() as mud:
             with mud.connect(timeout=120) as client:
                 create_character(client, "Zchanger", PASSWORD)
                 client.send("scroll 0")
                 client.drain(1.0)
-                everything = client.command("changes all", settle=3.0)
-                for _id, _date, first in ENTRIES[:3] + ENTRIES[-3:]:
-                    self.assertIn(first.strip(), everything)
-                # An entry's later paragraphs too, as the website shows them
-                # (review, 2026-11-13: the game dropped everything after an
-                # entry's first blank line).
-                for later in LATER_PARAGRAPHS:
-                    self.assertIn(later, " ".join(everything.split()))
                 first = client.command("changes", settle=3.0)
-                shown = first_lines_shown(first)
-                client.command("changes", settle=3.0)
+                full = ids_in_full(first)
+                second = client.command("changes", settle=3.0)
                 client.command("save", settle=1.0)
                 client.send("quit")
                 self.assertTrue(client.wait_closed())
@@ -111,18 +192,23 @@ class LiveTests(unittest.TestCase):
                 client.drain(1.0)
                 third = client.command("changes", settle=3.0)
                 fourth = client.command("changes", settle=3.0)
-                again = client.command("changes all", settle=3.0)
                 client.send("quit")
-            if shown:
-                self.assertEqual(shown, first_lines_shown(third),
-                                 "the third showing should still show them")
-            self.assertEqual(set(), first_lines_shown(fourth) & shown, fourth)
-            self.assertIn("Nothing new", fourth)
-            self.assertEqual(first_lines_shown(everything), first_lines_shown(again))
+            self.assertLessEqual(len(full), 10)
+            if "Nothing new" not in first:
+                self.assertIn("CHANGES ALL lists them, CHANGES <number> reads one.", first)
+                self.assertRegex(first, r"\d+ older changes?:")
+                # The second and third showings are headlines, no more.
+                self.assertEqual(set(), ids_in_full(second) & full, second)
+                self.assertTrue(full <= ids_headlined(second), second)
+                self.assertTrue(full <= ids_headlined(third), third)
+            # Seen three times, they are gone; the next ten, if any are
+            # recent enough, take their place.
+            self.assertEqual(set(), (ids_in_full(fourth) | ids_headlined(fourth)) & full, fourth)
+            self.assertLessEqual(len(ids_in_full(fourth)), 10)
+            self.assertIn("CHANGES ALL lists them, CHANGES <number> reads one.", fourth)
 
     def test_staff_changes_are_shown_to_staff_alone(self) -> None:
         self.assertTrue(STAFF)
-        firsts = [first.strip() for _id, _date, first in STAFF]
         with LiveMud() as mud:
             for name in ("Zmortalchg", "Zstaffchg"):
                 with mud.connect(timeout=120) as client:
@@ -138,14 +224,15 @@ class LiveTests(unittest.TestCase):
                     client.drain(1.0)
                 said = mortal.command("changes all", settle=3.0)
                 said += mortal.command("changes", settle=3.0)
-                for first in firsts:
-                    self.assertNotIn(first, said)
-                self.assertNotIn("staff only", said)
-                self.assertIn(ENTRIES[0][2].strip(), said)
-                seen = imm.command("changes all", settle=3.0)
-                for first in firsts:
-                    self.assertIn(first, seen)
-                self.assertIn("(staff only)", seen)
+                for entry_id, _date, _first in STAFF:
+                    self.assertNotIn(headline(entry_id, staff=True), said)
+                self.assertNotIn("(staff", said)
+                self.assertIn(headline(ENTRIES[0][0]), said)
+                seen = re.sub(r"\x1b\[[0-9;]*m", "", imm.command("changes all", settle=3.0))
+                for entry_id, _date, _first in STAFF:
+                    self.assertIn("(staff) " + headline(entry_id, staff=True), seen)
+                rows = re.findall(r"(?m)^ *(\d+)  \d{4}-\d\d-\d\d  ", seen)
+                self.assertEqual(len(rows), len(ENTRIES) + len(STAFF))
 
     def test_a_list_past_the_buffer_is_neither_a_crash_nor_a_disconnect(self) -> None:
         """2026-10-21: CHANGES ALL grew past 32,704 bytes. With paging on
@@ -158,13 +245,19 @@ class LiveTests(unittest.TestCase):
                 client.drain(1.0)
                 client.send("scroll 40")
                 client.drain(1.0)
+                # Paged now (one line an entry is under the pager's
+                # 32,000): Return shows the next page, to the oldest.
                 said = client.command("changes all", settle=3.0)
-                self.assertIn(ENTRIES[0][2].strip(), said)
-                self.assertIn(ENTRIES[-1][2].strip(), said, "the oldest arrives too")
+                self.assertIn(headline(ENTRIES[0][0]), said)
+                for _ in range(20):
+                    if headline(ENTRIES[-1][0]) in said:
+                        break
+                    said += client.command("", settle=1.0)
+                self.assertIn(headline(ENTRIES[-1][0]), said, "the oldest arrives too")
                 client.send("scroll 0")
                 client.drain(1.0)
                 said = client.command("changes all", settle=3.0)
-                self.assertIn(ENTRIES[-1][2].strip(), said)
+                self.assertIn(headline(ENTRIES[-1][0]), said)
                 self.assertIn("You say", client.command("say still here", settle=1.5))
             self.assertIsNone(mud.proc.poll(), "the game is still running")
 

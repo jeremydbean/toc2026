@@ -129,9 +129,10 @@ class ClassSkillCoverageTests(unittest.TestCase):
             text = (SRC / path).read_text(encoding="latin-1")
             body = text[text.index(spell):]
             body = body[:body.index("\n}\n")]
-            self.assertIn("travel_target( ch, target_name, level, TRAVEL_GATE )", body, spell)
+            self.assertIn("travel_destination( ch, target_name, level, TRAVEL_GATE,", body, spell)
         magic = (SRC / "magic.c").read_text(encoding="latin-1")
-        target = magic[magic.index("CHAR_DATA *travel_target("):]
+        # travel_target and an area's entrance share travel_room_refuses.
+        target = magic[magic.index("static bool travel_room_refuses("):]
         target = target[:target.index("\n}\n")]
         self.assertIn("travel_spell_refuses( ch, room )", target)
         move = (SRC / "act_move.c").read_text(encoding="latin-1")

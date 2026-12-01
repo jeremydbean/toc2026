@@ -138,8 +138,11 @@ class TrustedMortalTests(unittest.TestCase):
                 self.assertNotIn("Zpasser has left", trustee.transcript[marks[id(trustee)]:])
 
                 # --- CHANGES: staff-only entries for staff by level. ---
-                self.assertIn("(staff only)", imm.sync("changes all", timeout=60))
-                self.assertNotIn("(staff only)", trustee.sync("changes all", timeout=60))
+                # CHANGES ALL is one line an entry, paged (2026-12-01).
+                imm.sync("scroll 0")
+                trustee.sync("scroll 0")
+                self.assertIn("(staff) ", imm.sync("changes all", timeout=60))
+                self.assertNotIn("(staff) ", trustee.sync("changes all", timeout=60))
 
                 # --- Invulnerability: an immortal's. ---
                 refused = trustee.sync("invuln damage")

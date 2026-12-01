@@ -903,6 +903,7 @@ void do_pardon( CHAR_DATA *ch, char *argument )
     if ( !str_cmp( arg2, "pkiller" ) )
     {
 	victim->pcdata->pk_state = 0;
+	victim->pcdata->duel_made_pk = false;
 	snprintf(buf, sizeof(buf), "PKiller status cleared from %s.\n\r", victim->name);
 	send_to_char( buf, ch );
 	send_to_char( "Your PKiller status has been cleared.\n\r", victim );
@@ -958,6 +959,7 @@ void do_pardon( CHAR_DATA *ch, char *argument )
     if ( !str_cmp( arg2, "all" ) )
     {
 	victim->pcdata->pk_state = 0;
+	victim->pcdata->duel_made_pk = false;
 	REMOVE_BIT( victim->act, PLR_WANTED );
 	REMOVE_BIT( victim->act, PLR_EXCON );
 	warn_lift( victim );
@@ -1467,8 +1469,16 @@ void do_goto( CHAR_DATA *ch, char *argument )
 	    }
 	} else
 	{
-	    send_to_char( "No place like that around.\n\r", ch);
-	    return;
+	    char area_name[96];
+
+	    /* No character, object or room by that name: an area's
+	       entrance, as WALKTO finds it (walkto.c). */
+	    if ( ( location = walkto_area_entrance( argument, area_name,
+	                                            sizeof(area_name) ) ) == NULL )
+	    {
+		send_to_char( "No place like that around.\n\r", ch);
+		return;
+	    }
 	}
     }
 
@@ -5488,6 +5498,7 @@ void do_mset( CHAR_DATA *ch, char *argument )
 	if ( !str_prefix(arg3, "on") || !str_prefix(arg3, "yes") || !str_cmp(arg3, "1") )
 	{
 	    victim->pcdata->pk_state = 1;
+	    victim->pcdata->duel_made_pk = false;   /* kept after a duel */
 	    snprintf(buf, sizeof(buf), "%s is now a PKiller.\n\r", victim->name);
 	    send_to_char(buf, ch);
 	    send_to_char("You have been flagged as a PKiller by an immortal.\n\r", victim);
@@ -5495,6 +5506,7 @@ void do_mset( CHAR_DATA *ch, char *argument )
 	else if ( !str_prefix(arg3, "off") || !str_prefix(arg3, "no") || !str_cmp(arg3, "0") )
 	{
 	    victim->pcdata->pk_state = 0;
+	    victim->pcdata->duel_made_pk = false;
 	    snprintf(buf, sizeof(buf), "PKiller flag removed from %s.\n\r", victim->name);
 	    send_to_char(buf, ch);
 	    send_to_char("Your PKiller status has been cleared by an immortal.\n\r", victim);
@@ -10154,6 +10166,76 @@ void do_drag( CHAR_DATA *ch, char *argument )
 
 
 /*
+ * DUEL keeps PK as it was (owner, 2026-12-01). A duellist DUEL made PK is
+ * PK only while the duel lasts. It ends when either dies, when neither is
+ * fighting the other any more (PEACE, FLEE, RECALL, leaving the room --
+ * every one of them a stop_fighting, which asks duel_check), and when
+ * either quits, loses link or is extracted (duel_end). Each one DUEL made
+ * PK is put back to 0 and told; one already PK is untouched. While it
+ * lasts save_char_obj writes the 0, so a crash leaves nobody PK.
+ */
+static bool in_duel( const CHAR_DATA *ch )
+{
+    return ch != NULL && !IS_NPC(ch) && ch->pcdata != NULL
+        && ch->pcdata->duel_with[0] != '\0';
+}
+
+/* The other duellist, in the game, or NULL. */
+static CHAR_DATA *duel_partner( CHAR_DATA *ch )
+{
+    LIST_ITERATOR iter;
+    CHAR_DATA *wch;
+
+    if ( !in_duel( ch ) )
+        return NULL;
+    FOR_EACH_CHARACTER( iter, wch )
+        if ( wch != ch && !IS_NPC(wch) && wch->pcdata != NULL
+        &&   !str_cmp( wch->name, ch->pcdata->duel_with ) )
+            return wch;
+    return NULL;
+}
+
+static void duel_release( CHAR_DATA *ch )
+{
+    ch->pcdata->duel_with[0] = '\0';
+    if ( ch->pcdata->duel_made_pk )
+    {
+        ch->pcdata->duel_made_pk = false;
+        ch->pcdata->pk_state = 0;
+        send_to_char( "The duel is over; you are no longer a player killer.\n\r", ch );
+    }
+    else
+        send_to_char( "The duel is over.\n\r", ch );
+}
+
+/* End the duel ch is in, for both of them. */
+void duel_end( CHAR_DATA *ch )
+{
+    CHAR_DATA *partner;
+
+    if ( !in_duel( ch ) )
+        return;
+    partner = duel_partner( ch );
+    duel_release( ch );
+    if ( partner != NULL && in_duel( partner )
+    &&   !str_cmp( partner->pcdata->duel_with, ch->name ) )
+        duel_release( partner );
+}
+
+/* After a stop_fighting: the duel is over once neither duellist is
+   fighting the other (one stunned still has the other fighting them). */
+void duel_check( CHAR_DATA *ch )
+{
+    CHAR_DATA *partner;
+
+    if ( !in_duel( ch ) )
+        return;
+    if ( ( partner = duel_partner( ch ) ) == NULL
+    ||   ( ch->fighting != partner && partner->fighting != ch ) )
+        duel_end( ch );
+}
+
+/*
  * DUEL: force combat between two online players.
  */
 void do_duel( CHAR_DATA *ch, char *argument )
@@ -10224,7 +10306,13 @@ void do_duel( CHAR_DATA *ch, char *argument )
     act( "$n crashes in, ready to fight!", p2, NULL, NULL, TO_ROOM );
     do_look( p2, "auto" );
 
-    /* Enable pk so they can fight */
+    /* PK for the duel only: duel_end puts back whoever this turned on. */
+    duel_end( p1 );
+    duel_end( p2 );
+    toc_strlcpy( p1->pcdata->duel_with, p2->name, sizeof(p1->pcdata->duel_with) );
+    toc_strlcpy( p2->pcdata->duel_with, p1->name, sizeof(p2->pcdata->duel_with) );
+    p1->pcdata->duel_made_pk = p1->pcdata->pk_state == 0;
+    p2->pcdata->duel_made_pk = p2->pcdata->pk_state == 0;
     if ( p1->pcdata->pk_state == 0 )
         p1->pcdata->pk_state = 1;
     if ( p2->pcdata->pk_state == 0 )

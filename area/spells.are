@@ -770,11 +770,12 @@ See also: HASTE, BERSERK, BENEDICTIONS
 ~
 
 0 GATE 'EARTH TRAVEL'~
-Syntax: cast gate <character>
-        cast 'earth travel' <character>
+Syntax: cast gate <character or area>
+        cast 'earth travel' <character or area>
 
-Carries you to another character.  Either brings your pet if it is with
-you.
+Carries you to another character, or to an area's entrance (the room
+WALKTO AREAS walks to) when no character has that name; a player's name
+always wins.  Either brings your pet if it is with you.
 
   - Not from a no-recall room or a jail.
   - The target may be no more than four levels above you, not an
@@ -784,12 +785,13 @@ you.
   - A player target must have NOSUMMON off and be below level 54.
   - With several of one name it goes to the first you could reach;
     2.kitten means the second.
+  - An area's entrance must pass the same rules as a target's room.
   - Earth travel: necromancers only, from level 25; not while riding.
 
 For gate, minimum level depends on your primary class and is:
 Mage:20  Cleric:19  Thief:22  Warrior:24  Monk:N/A  Necromancer:N/A
 
-See also: PORTAL, SUMMON, TRANSPORT
+See also: PORTAL, SUMMON, TRANSPORT, WALKTO
 ~
 
 0 'GIANT STRENGTH'~
@@ -1069,13 +1071,13 @@ See also: ARMOR, BLESS, PROTECTIVE
 ~
 
 0 'PORTAL'~
-Syntax: cast portal <character>
+Syntax: cast portal <character or area>
         look in portal
         enter portal
 
-Opens a portal beside you to another character; anybody may step
-through.  It closes after ten ticks, or sooner once enough people have
-used it (more as you rise in level).
+Opens a portal beside you to another character, or to an area's entrance
+as GATE does; anybody may step through.  It closes after ten ticks, or
+sooner once enough people have used it (more as you rise in level).
 
   - The target is chosen as for GATE, and may not be fighting or be an
     aggressive mobile.

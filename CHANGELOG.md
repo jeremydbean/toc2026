@@ -27,6 +27,32 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - EARTH TRAVEL, GATE and ASTRAL WALK end the pet's fight before taking it
   along; it arrived still fighting whoever it left behind.
 
+### 2026-12-01 -- immortal kit, travel to areas, shorter CHANGES, DUEL
+
+- Immortal full kit: a character of level 66 or more (the level of SET; by
+  level, never trust) holds every skill and spell at 100% whatever the
+  class, guild or race -- `grant_full_kit` at login and in
+  `advance_level`, and `has_full_kit`/`skill_level_reached` in every gate
+  (`get_skill`, CAST and `spell_known`, the fight.c skill commands, stone
+  skin's monk/necro refusal, hero's grip). CAST's mana for a spell above
+  the caster's level is figured as at their own level.
+- GOTO, GATE, PORTAL and EARTH TRAVEL take an area's name: the entrance
+  WALKTO AREAS walks to (`walkto_area_entrance`, walkto.c, the 'area' rows
+  of walkto.dat). GOTO tries it after characters, objects and rooms; the
+  spells after characters (`travel_destination`, magic.c), a player's name
+  always winning, and the entrance must pass the same room rules
+  (`travel_room_refuses`, split out of `travel_target`).
+- CHANGES shows at most the ten newest entries still to see, in full once
+  and as a one-line headline after, then how many older ones there are;
+  CHANGES ALL is one numbered, paged line an entry; CHANGES <number> reads
+  one. An entry id may be 47 characters (20261115killuminatisignet, 25,
+  had been read with a date of "et").
+- DUEL keeps PK as it was: a duellist it made PK is PK for the duel only
+  (`pcdata->duel_with`, `duel_made_pk`). The duel ends on death, when
+  neither is fighting the other (`duel_check` in `stop_fighting`), and on
+  quit, link loss or extraction (`duel_end`); save_char_obj writes the
+  original 0 meanwhile.
+
 ### 2026-12-01 -- new abilities, phase 1
 
 - Fifteen skills and spells (HELP NEW ABILITIES): Provoke, Hamstring,

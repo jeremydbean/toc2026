@@ -681,14 +681,15 @@ See also: SCORE, ACHIEVEMENTS, AQUEST, HISTORY
 0 CHANGES~
 Syntax: changes
         changes all
+        changes <number>
 
-CHANGES shows what is new in the game, newest first: the changes from the
-last two weeks that you have not already been shown three times.  Once you
-have seen an entry three times, or it is more than two weeks old, it stops
-appearing, so the list stays short.
+CHANGES shows the ten newest changes you have not finished with: each in
+full the first time, then as a one-line headline.  An entry stops showing
+after three times, or once it is two weeks old.  The last line says how
+many older changes there are.
 
-CHANGES ALL shows every change there has ever been, however often you
-have seen it.
+CHANGES ALL lists every change, one numbered line each, newest first.
+CHANGES <number> reads that change in full.
 
 Type HELP on any command named in a change for the detail.
 
@@ -5112,10 +5113,14 @@ See also: ECHO, GECHO, TELL
 60 GOTO~
 Syntax: goto <room vnum>
         goto <character or object>
+        goto <area>
 
 GOTO takes you to a room: by its vnum, or to wherever the named character or
 object is.  Use the room's Vnum (STAT ROOM prints both Number and Vnum; only
 Vnum is a room you can go to).  A fight you are in ends when you leave.
+
+When no character, object or room has that name, GOTO takes an area's name
+(GOTO HYRULE) and goes to its entrance, the room WALKTO AREAS walks to.
 
 Staff walk into private and solitary rooms however full they are, except a
 room flagged IMP_ONLY, which needs trust 69.  The room sees your POOFOUT
@@ -5125,7 +5130,7 @@ your WIZINVIS level hides you from them.
 Careful with a number: GOTO to a vnum where no room exists creates an empty
 room there ("You form order from nothingness.").
 
-See also: WIZINVIS, POOFIN, POOFOUT, TRANSFER, RWHERE
+See also: WIZINVIS, POOFIN, POOFOUT, TRANSFER, RWHERE, WALKTO
 ~
 
 63 EXPLODE~
@@ -5771,7 +5776,11 @@ Forces two players into a fight.  Player2 is taken to player1's room,
 any fight either was in is stopped, and player1 strikes first.  Only the
 two players and you are told.
 
-  - A player who was not PK is made PK, and stays so afterwards.
+  - A player who was not PK is PK only for the duel.  It ends when either
+    dies, when they stop fighting each other (PEACE, FLEE, RECALL, leaving
+    the room), or when either quits or loses link; then each is told and
+    is no longer PK.  The saved file never keeps the duel's PK.
+  - A player who was already PK stays PK.
   - Refused if either player outranks you or either is jailed.
 
 See also: PEACE

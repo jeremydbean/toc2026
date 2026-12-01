@@ -4,6 +4,9 @@
  * Owner, 2026-10-04: the list had grown long enough that nobody read to the
  * end of it. CHANGES now shows what is recent and what this character has
  * not already been shown three times; CHANGES ALL shows the whole history.
+ * Owner, 2026-12-01: still too long. CHANGES shows at most the ten newest,
+ * each in full once and as a one-line headline after; CHANGES ALL is one
+ * numbered line an entry; CHANGES <number> reads one (do_changes).
  *
  * The entries live in area/changes.dat (code, not runtime state), each
  * headed "@ <id> <yyyy-mm-dd>" and ended by a blank line. Ids never change
@@ -25,9 +28,10 @@
 #define CHANGES_FILE        "changes.dat"
 #define CHANGES_MAX         400
 #define CHANGES_TEXT        2048
-#define CHANGES_ID          24
+#define CHANGES_ID          48     /* an id is read with %47s */
 #define CHANGES_FRESH_DAYS  14     /* older than this, only CHANGES ALL */
 #define CHANGES_SHOW_TIMES  3      /* shown this often, only CHANGES ALL */
+#define CHANGES_NEWEST      10     /* CHANGES shows at most this many */
 
 typedef struct change_entry
 {
@@ -92,7 +96,7 @@ void changes_load( void )
             gap = false;
             {
                 char tag[16];
-                int fields = sscanf( line + 1, "%23s %15s %15s",
+                int fields = sscanf( line + 1, "%47s %15s %15s",
                                      cur->id, cur->date, tag );
 
                 if ( fields < 2 )
@@ -185,33 +189,107 @@ static void count_shown( CHAR_DATA *ch, const bool *shown )
     ch->pcdata->changes_seen = str_dup( out );
 }
 
-static void changes_append( DString *buf, int i, const char **last_date )
+/*
+ * An entry's headline: its first sentence, as one line of at most width
+ * characters ("..." where it is cut). The text is read past the two
+ * spaces and line breaks changes_load put in.
+ */
+static void change_headline( int i, char *out, size_t width )
 {
-    if ( *last_date == NULL || strcmp( *last_date, changes[i].date ) )
+    const char *p = changes[i].text;
+    size_t n = 0;
+    bool space = false;
+
+    if ( width < 4 )
     {
-        dstring_append_cstr( buf, "{0B" );
-        dstring_append_cstr( buf, changes[i].date );
-        dstring_append_cstr( buf, "{00\n\r" );
-        *last_date = changes[i].date;
+        out[0] = '\0';
+        return;
     }
-    if ( changes[i].staff )
-        dstring_append_cstr( buf, "  (staff only)\n\r" );
+    while ( *p != '\0' && n + 1 < width )
+    {
+        char c = *p++;
+
+        if ( c == ' ' || c == '\n' || c == '\r' )
+        {
+            space = n > 0;
+            continue;
+        }
+        if ( space )
+        {
+            out[n++] = ' ';
+            space = false;
+            if ( n + 1 >= width )
+                break;
+        }
+        out[n++] = c;
+        /* The end of a sentence: . ! or ? before a space or the end. */
+        if ( ( c == '.' || c == '!' || c == '?' )
+        &&   ( *p == '\0' || *p == ' ' || *p == '\n' || *p == '\r' ) )
+        {
+            out[n] = '\0';
+            return;
+        }
+    }
+    out[n] = '\0';
+    if ( *p != '\0' )
+    {
+        /* Cut: back to a word's end, and say so. */
+        while ( n > 0 && n + 4 > width )
+            n--;
+        while ( n > 0 && out[n - 1] != ' ' )
+            n--;
+        while ( n > 0 && out[n - 1] == ' ' )
+            n--;
+        out[n] = '\0';
+        toc_strlcat( out, "...", width );
+    }
+}
+
+/* One numbered line: "  12  2026-11-30  <headline>". */
+static void changes_line( DString *buf, int i, int number )
+{
+    char head[80];
+    char line[160];
+
+    change_headline( i, head, changes[i].staff ? 52 : 60 );
+    snprintf( line, sizeof(line), "{0B%4d{00  %s  %s%s\n\r", number,
+              changes[i].date, changes[i].staff ? "(staff) " : "", head );
+    dstring_append_cstr( buf, line );
+}
+
+/* One entry in full, under its number and date. */
+static void changes_full( DString *buf, int i, int number )
+{
+    char head[64];
+
+    snprintf( head, sizeof(head), "{0B%d.  %s{00%s\n\r", number, changes[i].date,
+              changes[i].staff ? "  (staff only)" : "" );
+    dstring_append_cstr( buf, head );
     dstring_append_cstr( buf, changes[i].text );
     dstring_append_cstr( buf, "\n\r\n\r" );
 }
 
-/* CHANGES, and CHANGES ALL. */
+/*
+ * CHANGES, CHANGES ALL and CHANGES <number> (owner, 2026-12-01: the
+ * list was too long to read). Entries are numbered newest first among
+ * those this character may see, so a player's numbers skip the staff
+ * entries.
+ *
+ *   CHANGES          the CHANGES_NEWEST newest entries still to see --
+ *                    from the last two weeks, shown fewer than three
+ *                    times -- in full the first time and as a headline
+ *                    after; then how many older ones there are.
+ *   CHANGES ALL      one line each: number, date, headline. Paged.
+ *   CHANGES <n>      entry n in full.
+ */
 void do_changes( CHAR_DATA *ch, char *argument )
 {
-    /* Grown as it is written (growable output buffers, 2026-11-12): CHANGES
-       ALL is past 80K, and the static 128K array it was would have cut the
-       oldest entries -- and the tail -- off without a word. */
+    /* Grown as it is written (growable output buffers, 2026-11-12). */
     DString buf;
     static bool shown[CHANGES_MAX];
     char arg[MAX_INPUT_LENGTH];
-    const char *last_date = NULL;
     bool all, staff;
-    int i, count = 0, hidden = 0;
+    int i, number = 0, count = 0, last_shown = 0, wanted = 0;
 
     one_argument( argument, arg );
     all = arg[0] != '\0' && !str_prefix( arg, "all" );
@@ -221,45 +299,84 @@ void do_changes( CHAR_DATA *ch, char *argument )
         send_to_char( "There is no list of changes right now.\n\r", ch );
         return;
     }
+    if ( arg[0] != '\0' && !all
+    &&   ( !is_number( arg ) || !parse_int( arg, 1, INT_MAX, &wanted ) ) )
+    {
+        send_to_char( "Syntax: CHANGES, CHANGES ALL or CHANGES <number>.\n\r", ch );
+        return;
+    }
 
     dstring_init_limit( &buf, DSTRING_OUTPUT_MAX );
-    dstring_append_cstr( &buf, all ? "{0BEvery change, newest first:{00\n\r\n\r"
-                                   : "{0BWhat is new, newest first:{00\n\r\n\r" );
+    if ( all )
+        dstring_append_cstr( &buf, "{0BEvery change, newest first.{00  "
+                                   "CHANGES <number> reads one.\n\r\n\r" );
+    else if ( wanted == 0 )
+        dstring_append_cstr( &buf, "{0BWhat is new, newest first:{00\n\r\n\r" );
+
     for ( i = 0; i < changes_count; i++ )
     {
         shown[i] = false;
         if ( changes[i].staff && !staff )
             continue;
-        if ( !all )
+        number++;
+        if ( all )
         {
-            if ( current_time - changes[i].when > CHANGES_FRESH_DAYS * 24L * 60L * 60L
-            ||   seen_count( ch, changes[i].id ) >= CHANGES_SHOW_TIMES )
-            {
-                hidden++;
-                continue;
-            }
-            shown[i] = true;
+            changes_line( &buf, i, number );
+            continue;
         }
-        changes_append( &buf, i, &last_date );
+        if ( wanted > 0 )
+        {
+            if ( number == wanted )
+            {
+                changes_full( &buf, i, number );
+                shown[i] = true;
+                count++;
+            }
+            continue;
+        }
+        if ( count >= CHANGES_NEWEST
+        ||   current_time - changes[i].when > CHANGES_FRESH_DAYS * 24L * 60L * 60L
+        ||   seen_count( ch, changes[i].id ) >= CHANGES_SHOW_TIMES )
+            continue;
+        if ( seen_count( ch, changes[i].id ) == 0 )
+            changes_full( &buf, i, number );
+        else
+            changes_line( &buf, i, number );
+        shown[i] = true;
         count++;
+        last_shown = number;
     }
 
-    if ( !all && count == 0 )
+    if ( wanted > 0 && count == 0 )
     {
-        send_to_char( "Nothing new since you last looked.  CHANGES ALL shows every change.\n\r", ch );
+        char line[MAX_INPUT_LENGTH];
+
+        snprintf( line, sizeof(line), "There is no change %d; CHANGES ALL lists all %d.\n\r",
+                  wanted, number );
+        send_to_char( line, ch );
         dstring_free( &buf );
         return;
     }
-    if ( !all )
+    if ( !all && wanted == 0 )
     {
         char tail[MAX_INPUT_LENGTH];
 
-        snprintf( tail, sizeof(tail),
-                  "An entry stops showing here once you have seen it three times, or\n\r"
-                  "after two weeks.  CHANGES ALL shows all %d.\n\r", count + hidden );
+        if ( count == 0 )
+        {
+            dstring_free( &buf );
+            snprintf( tail, sizeof(tail), "Nothing new since you last looked.  %d changes: "
+                      "CHANGES ALL lists them, CHANGES <number> reads one.\n\r", number );
+            send_to_char( tail, ch );
+            return;
+        }
+        /* Every entry below the last one shown is older. */
+        snprintf( tail, sizeof(tail), "\n\r%d older change%s: CHANGES ALL lists them, "
+                  "CHANGES <number> reads one.\n\r",
+                  number - last_shown, number - last_shown == 1 ? "" : "s" );
         dstring_append_cstr( &buf, tail );
-        count_shown( ch, shown );
     }
+    if ( !all )
+        count_shown( ch, shown );
     page_to_char( dstring_cstr( &buf ), ch );
     dstring_free( &buf );
 }

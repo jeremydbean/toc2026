@@ -249,6 +249,42 @@ int check_immune(CHAR_DATA *ch, int dam_type)
 }
 
 
+/*
+ * The immortal full kit (owner, 2026-12-01). A character whose own level
+ * is LEVEL_FULL_KIT (66, the level of SET) or more holds every skill and
+ * spell in skill_table at 100%, whatever their class, guild or race:
+ * grant_full_kit sets learned[] at login and when ADVANCE brings them
+ * there, and every gate that would stop them using one asks this. By
+ * level, never trust: a lower character trusted with staff commands
+ * gets nothing, and nothing changes for anyone below 66.
+ */
+bool has_full_kit( const CHAR_DATA *ch )
+{
+    return ch != NULL && !IS_NPC(ch) && ch->pcdata != NULL
+        && ch->level >= LEVEL_FULL_KIT;
+}
+
+/* Whether ch is level enough for skill sn: their class's level for it,
+   or the full kit. */
+bool skill_level_reached( const CHAR_DATA *ch, int sn )
+{
+    if ( sn < 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+	return false;
+    return has_full_kit( ch )
+        || ch->level >= skill_table[sn].skill_level[ch->class];
+}
+
+/* Every named skill and spell at 100% for a character with the kit. */
+void grant_full_kit( CHAR_DATA *ch )
+{
+    int sn;
+
+    if ( !has_full_kit( ch ) )
+	return;
+    for ( sn = 0; sn < MAX_SKILL && skill_table[sn].name != NULL; sn++ )
+	ch->pcdata->learned[sn] = 100;
+}
+
 /* for returning skill information */
 int get_skill(const CHAR_DATA *ch, int sn)
 {
@@ -267,7 +303,7 @@ int get_skill(const CHAR_DATA *ch, int sn)
 
     else if (!IS_NPC(ch))
     {
-	if (ch->level < skill_table[sn].skill_level[ch->class])
+	if ( !skill_level_reached( ch, sn ) )
 	    skill = 0;
 	else
 	    skill = ch->pcdata->learned[sn];
@@ -3025,6 +3061,8 @@ void extract_char( CHAR_DATA *ch, bool fPull )
     OBJ_DATA *obj_next;
     LIST_ITERATOR iter;
 
+    /* A duel ends with a duellist leaving the game (act_wiz.c). */
+    duel_end( ch );
     black_market_forget( ch );
     treasure_goblin_forget( ch );
     cartographer_forget( ch );

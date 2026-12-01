@@ -1464,7 +1464,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
          fprintf( fp,"Quest_Pause %ld\n",   ch->pcdata->quest_pause);
       else
 	 fprintf(fp,"Quest_Pause %d\n", 0);
-      if(ch->pcdata->pk_state > 0 )
+      /* A DUEL's PK is never saved: the 0 it was (act_wiz.c). */
+      if(ch->pcdata->pk_state > 0 && !ch->pcdata->duel_made_pk )
 	fprintf(fp,"Pk_State %d\n",	   	ch->pcdata->pk_state);
       else
 	fprintf(fp,"Pk_State %d\n",0);

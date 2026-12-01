@@ -34,9 +34,12 @@ class SourceTests(unittest.TestCase):
     def test_one_finder_for_every_travel_spell(self) -> None:
         magic = (ROOT / "src" / "magic.c").read_text(encoding="latin-1")
         magic2 = (ROOT / "src" / "magic2.c").read_text(encoding="latin-1")
-        self.assertIn("travel_target( ch, target_name, level, TRAVEL_GATE )", magic)
-        self.assertIn("travel_target( ch, target_name, level, TRAVEL_PORTAL )", magic)
-        self.assertIn("travel_target( ch, target_name, level, TRAVEL_GATE )", magic2)
+        # Through travel_destination, which asks travel_target first and an
+        # area's name after (owner, 2026-12-01).
+        self.assertIn("travel_destination( ch, target_name, level, TRAVEL_GATE,", magic)
+        self.assertIn("travel_destination( ch, target_name, level, TRAVEL_PORTAL,", magic)
+        self.assertIn("travel_destination( ch, target_name, level, TRAVEL_GATE,", magic2)
+        self.assertIn("( *victim = travel_target( ch, argument, level, mode ) )", magic)
         self.assertIn("travel_target( ch, arg, ch->level, TRAVEL_ASTRAL )", magic2)
         finder = magic[magic.index("CHAR_DATA *travel_target("):]
         finder = finder[:finder.index("\n}\n")]

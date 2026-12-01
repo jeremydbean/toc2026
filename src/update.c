@@ -706,6 +706,9 @@ static void advance_level_body( CHAR_DATA *ch, bool is_advance )
 void advance_level( CHAR_DATA *ch, bool is_advance )
 {
     advance_level_body( ch, is_advance );
+    /* ADVANCE to 66 or more hands over the immortal full kit. */
+    if ( !IS_NPC(ch) )
+        grant_full_kit( ch );
     if ( !IS_NPC(ch) )
         playlog_level( ch, ch->level - 1, is_advance );     /* log/play.tsv */
     if ( !IS_NPC(ch) && IS_HERO(ch) )

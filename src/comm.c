@@ -1972,6 +1972,8 @@ void close_socket( DESCRIPTOR_DATA *dclose )
                 ch->pcdata->last_logout = (long)current_time;
             /* Nobody walks on without a link, or resumes on reconnecting. */
             walkto_clear( ch );
+            /* Nor fights a DUEL (act_wiz.c). */
+            duel_end( ch );
             build_wizard_clear( ch );
 	    SET_DESC_REF( ch, desc, NULL );
 	}
@@ -4506,6 +4508,9 @@ case CON_DEFAULT_CHOICE:
 	       notice, once per release; a new one is only marked
 	       (abilities.c). */
 	    abilities_launch_login( ch, is_new_character );
+	    /* The immortal full kit: every skill and spell at 100% from
+	       level 66, by level (handler.c). */
+	    grant_full_kit( ch );
 	    /* Their password moved to SHA-512 at this login: say so, once,
 	       and write it down (login_password_upgrade). */
 	    if ( !IS_NPC(ch) && ch->pcdata->pwd_upgraded )

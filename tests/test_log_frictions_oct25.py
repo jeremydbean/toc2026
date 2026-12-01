@@ -52,7 +52,9 @@ class LiveTests(unittest.TestCase):
                 client.drain(1.0)
                 client.send("quit")
                 self.assertTrue(client.wait_closed())
-            patch_player_file(mud, "Zfriction", Levl=70, Cla=4)
+            # Level 65: LOAD is staff's, and from 66 the immortal kit lets
+            # stone skin take on anyone (owner, 2026-12-01).
+            patch_player_file(mud, "Zfriction", Levl=65, Cla=4)
 
             with mud.connect(timeout=120) as client:
                 login(client, "Zfriction", PW)
@@ -62,6 +64,13 @@ class LiveTests(unittest.TestCase):
                 ate = client.sync("eat guano")
                 self.assertIn("never takes on a monk", ate, ate)
                 self.assertNotIn("Spell failed", ate, ate)
+                client.send("quit")
+                self.assertTrue(client.wait_closed())
+            patch_player_file(mud, "Zfriction", Levl=70)
+
+            with mud.connect(timeout=120) as client:
+                login(client, "Zfriction", PW)
+                client.sync("scroll 0")
 
                 client.must("set skill self shove 100", "skill is now 100")
                 # The fixture world's guard: not aggressive, so SHOVE gets

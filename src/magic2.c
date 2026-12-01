@@ -2633,12 +2633,16 @@ void spell_earth_travel( int sn, int level, CHAR_DATA *ch, void *vo )
 {
     UNUSED_PARAM(sn);
     UNUSED_PARAM(vo);
-    CHAR_DATA *victim;
+    CHAR_DATA *victim = NULL;
+    ROOM_INDEX_DATA *to = NULL;
     bool travel_pet;
     char buf[MAX_STRING_LENGTH];
+    char place[96];
 
+    /* A character, or an area's entrance (travel_destination). */
     if ( (!IS_NPC(ch) && ch->pcdata->mounted)
-    ||   ( victim = travel_target( ch, target_name, level, TRAVEL_GATE ) ) == NULL )
+    ||   ( to = travel_destination( ch, target_name, level, TRAVEL_GATE,
+                                    &victim, place, sizeof(place) ) ) == NULL )
     {
 	send_to_char( "You failed.\n\r", ch );
 	   return;
@@ -2650,7 +2654,7 @@ void spell_earth_travel( int sn, int level, CHAR_DATA *ch, void *vo )
     act("$n crosses $s arms and eerily sinks into the earth.",ch,NULL,NULL,TO_ROOM);
     send_to_char("You sink into the earth.\n\r",ch);
     char_from_room(ch);
-    char_to_room(ch,victim->in_room);
+    char_to_room(ch,to);
 
     act("$n hauntingly rises out of the earth, dust settling at $s feet.",ch,
        NULL,NULL,TO_ROOM);
@@ -2664,15 +2668,16 @@ void spell_earth_travel( int sn, int level, CHAR_DATA *ch, void *vo )
 	act("$n sinks into the earth.",ch->pet,NULL,NULL,TO_ROOM);
 	send_to_char("You sink into the earth.\n\r",ch->pet);
 	char_from_room(ch->pet);
-	char_to_room(ch->pet,victim->in_room);
+	char_to_room(ch->pet,to);
 	act("$n rises out of the earth.",ch->pet,NULL,NULL,TO_ROOM);
 	do_look(ch->pet,"auto");
     }
 
     snprintf(buf, sizeof buf,"%s traveled to %s via the earth. [Room: %d]",
 	 (ch->short_descr == NULL ? ch->name : ch->short_descr),
-	 (victim->short_descr == NULL ? victim->name : victim->short_descr),
-	  victim->in_room->vnum);
+	 victim == NULL ? place
+	 : (victim->short_descr == NULL ? victim->name : victim->short_descr),
+	  to->vnum);
 
     if (IS_SET(ch->act, PLR_WIZINVIS) )
       wizinfo(buf, ch->invis_level);

@@ -40,13 +40,17 @@ class TravelSourceTests(unittest.TestCase):
     def travel_target(self) -> str:
         # Gate, earth travel, portal and astral walk all choose their
         # target through travel_target() since 2026-10-04; the room rules
-        # live there, told apart by mode.
-        return function_body(self.magic, "CHAR_DATA *travel_target(")
+        # live there, told apart by mode -- in its two halves since
+        # 2026-12-01, the caster's room (travel_from_refuses) and the room
+        # arrived in (travel_room_refuses, shared with an area's entrance).
+        return "\n".join(function_body(self.magic, sig) for sig in (
+            "CHAR_DATA *travel_target(", "static bool travel_from_refuses(",
+            "static bool travel_room_refuses("))
 
     def test_portal_leaves_a_no_recall_room_but_never_enters_one(self) -> None:
         portal = self.magic[self.magic.index("void spell_portal("):]
         portal = portal[:portal.index("spell_iportal")]
-        self.assertIn("travel_target( ch, target_name, level, TRAVEL_PORTAL )", portal)
+        self.assertIn("travel_destination( ch, target_name, level, TRAVEL_PORTAL,", portal)
         check = self.travel_target()
         # The caster's room: jail for every mode, no-recall for gate only.
         self.assertIn(
@@ -80,9 +84,9 @@ class TravelSourceTests(unittest.TestCase):
         self.assertIn("ROOM_JAIL", unconditional)
 
     def test_the_others_keep_no_recall_on_the_caster_side(self) -> None:
-        self.assertIn("travel_target( ch, target_name, level, TRAVEL_GATE )",
+        self.assertIn("travel_destination( ch, target_name, level, TRAVEL_GATE,",
                       function_body(self.magic, "void spell_gate("))
-        self.assertIn("travel_target( ch, target_name, level, TRAVEL_GATE )",
+        self.assertIn("travel_destination( ch, target_name, level, TRAVEL_GATE,",
                       function_body(self.magic2, "void spell_earth_travel("))
         self.assertIn(
             "mode == TRAVEL_GATE && IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL)",

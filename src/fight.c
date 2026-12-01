@@ -3383,6 +3383,8 @@ void stop_fighting( CHAR_DATA *ch, bool fBoth )
 	}
     }
 
+    /* A DUEL is over once neither is fighting the other (act_wiz.c). */
+    duel_check( ch );
     return;
 }
 
@@ -4585,7 +4587,7 @@ bool heros_grip_holds( CHAR_DATA *victim )
     bool held;
     int grip;
 
-    if ( !is_warrior_warrior( victim ) )
+    if ( !is_warrior_warrior( victim ) && !has_full_kit( victim ) )
         return false;
 
     if ( ( grip = get_skill( victim, gsn_heros_grip ) ) <= 0 )
@@ -4662,7 +4664,7 @@ void do_berserk( CHAR_DATA *ch, char *argument)
     if ((chance = get_skill(ch,gsn_berserk)) == 0
     ||  (IS_NPC(ch) && !IS_SET(ch->off_flags,OFF_BERSERK))
     ||  (!IS_NPC(ch)
-    &&   ch->level < skill_table[gsn_berserk].skill_level[ch->class]))
+    &&   !skill_level_reached( ch, gsn_berserk )))
     {
 	send_to_char("You turn red in the face, but nothing happens.\n\r",ch);
 	return;
@@ -4751,7 +4753,7 @@ void do_bash( CHAR_DATA *ch, char *argument )
     if ( (chance = get_skill(ch,gsn_bash)) == 0
     ||   (IS_NPC(ch) && !IS_SET(ch->off_flags,OFF_BASH))
     ||   (!IS_NPC(ch)
-    &&    ch->level < skill_table[gsn_bash].skill_level[ch->class]))
+    &&    !skill_level_reached( ch, gsn_bash )))
     {
 	send_to_char("Bashing? What's that?\n\r",ch);
 	return;
@@ -4896,7 +4898,7 @@ void do_dirt( CHAR_DATA *ch, char *argument )
     if ( (chance = get_skill(ch,gsn_dirt)) == 0
     ||   (IS_NPC(ch) && !IS_SET(ch->off_flags,OFF_KICK_DIRT))
     ||   (!IS_NPC(ch)
-    &&    ch->level < skill_table[gsn_dirt].skill_level[ch->class]))
+    &&    !skill_level_reached( ch, gsn_dirt )))
     {
 	send_to_char("You get your feet dirty.\n\r",ch);
 	return;
@@ -5047,7 +5049,7 @@ void do_trip( CHAR_DATA *ch, char *argument )
     if ( (chance = get_skill(ch,gsn_trip)) == 0
     ||   (IS_NPC(ch) && !IS_SET(ch->off_flags,OFF_TRIP))
     ||   (!IS_NPC(ch)
-	  && ch->level < skill_table[gsn_trip].skill_level[ch->class]))
+	  && !skill_level_reached( ch, gsn_trip )))
     {
 	send_to_char("Tripping?  What's that?\n\r",ch);
 	return;
@@ -5959,7 +5961,7 @@ void do_kick( CHAR_DATA *ch, char *argument )
     CHAR_DATA *victim;
 
     if ( !IS_NPC(ch)
-    &&   ch->level < skill_table[gsn_kick].skill_level[ch->class] )
+    &&   !skill_level_reached( ch, gsn_kick ) )
     {
 	send_to_char(
 	    "You better leave the martial arts to fighters.\n\r", ch );
