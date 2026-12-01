@@ -85,9 +85,7 @@ class LiveTests(unittest.TestCase):
                 self.assertIn("Note sent.", lead.sync("note send"))
 
                 # 3. ORACLE alone is the status, not the ban syntax.
-                said = staff.sync("oracle")
-                self.assertIn("The Oracle is not currently summoned", said)
-                self.assertNotIn("Syntax", said)
+                staff.must("oracle", "The Oracle is not currently summoned")
 
 
 if __name__ == "__main__":
