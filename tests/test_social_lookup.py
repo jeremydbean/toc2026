@@ -47,7 +47,9 @@ class SocialLookupTests(unittest.TestCase):
             social for social in social_names()
             if social not in commands
             and any(c.startswith(social) for c in commands))
-        self.assertEqual(shadowed, ["comb", "poke", "whine"])
+        # HEADSMAN (Headsman's Blow, 2026-12-01) shares HEAD's prefix; the
+        # exact-social rule below keeps HEAD the social.
+        self.assertEqual(shadowed, ["comb", "head", "poke", "whine"])
 
     def test_an_exact_social_beats_a_prefix_command(self) -> None:
         body = self.interp.split("void interpret(", 1)[1]
