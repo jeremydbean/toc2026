@@ -699,6 +699,10 @@ void violence_update( void )
 	if ( ( victim = ch->fighting ) == NULL || ch->in_room == NULL )
 	    continue;
 
+	/* Round-length affects count down a round (abilities_round.c):
+	   only for a character in a fight, which this is. */
+	round_effects_update( ch );
+
 	/* A player's fight ledger looks at their hit points every round, so
 	   a heal and a direct loss inside one round are not taken as one
 	   net change (playlog.c, log/progress.tsv). */
@@ -1421,6 +1425,8 @@ void one_hit( CHAR_DATA *ch, CHAR_DATA *victim, int dt )
 	thac0 -= strike_thac0_bonus( get_skill(ch,gsn_backstab) );
     if (dt == gsn_smite)
         thac0 -= strike_thac0_bonus( get_skill(ch,gsn_smite) );
+    if (dt == gsn_circle)
+        thac0 -= strike_thac0_bonus( get_skill(ch,gsn_circle) );
 
     switch(dam_type)
     {
@@ -1514,7 +1520,15 @@ void one_hit( CHAR_DATA *ch, CHAR_DATA *victim, int dt )
 	    dam *= 2 + ch->level / 10;
     }
 
-    if ( (dt != gsn_backstab) && (get_skill(ch,gsn_enhanced_damage) > 0) )
+    /* Circle: a backstab mid-fight, at half the multiplier; the
+       headsman's blow grows with what the foe has lost (combat_rules.c). */
+    if ( dt == gsn_circle && wield != NULL )
+	dam *= circle_multiplier( ch->level, wield->value[0] == 2 );
+    if ( dt == gsn_headsmans_blow )
+	dam = (int) ( (long long) dam * headsman_percent( victim->hit, victim->max_hit ) / 100 );
+
+    if ( (dt != gsn_backstab) && (dt != gsn_circle)
+    &&   (get_skill(ch,gsn_enhanced_damage) > 0) )
     {
         diceroll = number_percent();
         if (diceroll <= get_skill(ch,gsn_enhanced_damage))
@@ -1620,7 +1634,7 @@ void one_hit( CHAR_DATA *ch, CHAR_DATA *victim, int dt )
        the level, more in the class's own guild (weapon_mastery_percent).
        Not a backstab, which multiplies itself above, and not damroll,
        added after, so gear does not run away with it. */
-    if ( !IS_NPC(ch) && wield != NULL && dt != gsn_backstab
+    if ( !IS_NPC(ch) && wield != NULL && dt != gsn_backstab && dt != gsn_circle
     &&   ( ch->class == CLASS_WARRIOR || ch->class == CLASS_THIEF ) )
 	dam += dam * weapon_mastery_percent( ch->level,
 	                                     ch->pcdata->guild == ch->class ) / 100;
@@ -1705,13 +1719,16 @@ static int blow_shield_element( CHAR_DATA *ch, CHAR_DATA *victim )
    defences), the shield's own element, alignment, immunity. *immune is
    set when the victim is immune; it is never cleared here. */
 static int blow_before_armor( CHAR_DATA *ch, CHAR_DATA *victim, int dam,
-                              int dam_type, bool *immune )
+                              int dam_type, bool *immune, int *ward_permille )
 {
     int verdict;
 
+    if ( ward_permille != NULL )
+	*ward_permille = 1000;
     if ( dam_type != DAM_MENTAL )
     {
 	int wards = 0;
+	int raw = dam;
 
 	if ( IS_AFFECTED( victim, AFF_SANCTUARY ) )
 	    wards |= BLOW_WARD_SANCTUARY;
@@ -1722,6 +1739,11 @@ static int blow_before_armor( CHAR_DATA *ch, CHAR_DATA *victim, int dam,
 	if ( IS_EVIL( ch ) )
 	    wards |= BLOW_WARD_EVIL_FOE;
 	dam = blow_ward_cut( dam, wards );
+	/* A bulwark, never below WARD_FLOOR_PCT of the blow with the wards
+	   (abilities_round.c); what they let through, for the absorbs. */
+	dam = ability_bulwark_ward( victim, raw, dam );
+	if ( ward_permille != NULL )
+	    *ward_permille = blow_ward_permille( raw, dam );
     }
     else
 	/* The same rule the mana and movement drains use, by gsn: the
@@ -1777,7 +1799,7 @@ static void blow_outcome( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dam_typ
     *landed = *burn = 0.0;
     if ( dam <= 0 )
 	return;
-    dam = blow_before_armor( ch, victim, dam, dam_type, &immune );
+    dam = blow_before_armor( ch, victim, dam, dam_type, &immune, NULL );
     if ( IS_NPC(victim) && element < 0 )
     {
 	/* Nothing after the roll: its mean is the answer. */
@@ -1845,6 +1867,7 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
     bool count_swing;
     bool hyrule_silver_arrow_finish;
     int shield = 0;
+    int ward_permille = 1000;
     LIST_ITERATOR iter;
     /* This blow's, taken at once so it can never carry to another. */
     bool vampiric = vampiric_blow;
@@ -2011,7 +2034,7 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
        CONSIDER counts them too (blow_landed_expected). The wards came
        before the defences above until 2026-11-12; nothing there reads
        the blow, so moving them here changes nothing. */
-    dam = blow_before_armor( ch, victim, dam, dam_type, &immune );
+    dam = blow_before_armor( ch, victim, dam, dam_type, &immune, &ward_permille );
     if ( dam > 1 )
 	dam = number_range( blow_armor_floor( dam, blow_armor_ac( victim, dam_type ),
 	                                      IS_NPC(victim) ), dam );
@@ -2055,6 +2078,12 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
        on something else, and hyrule.c says what. */
     if ( dam > 0 && victim != ch && hyrule_blow_turned_aside( ch, victim ) )
 	return false;
+
+    /* Aegis and Mana Ward take their share, never past the floor the
+       wards share with them (abilities_round.c, combat_rules.h). Not a
+       blow whose size Hyrule fixes, nor the Silver Arrow's. */
+    if ( dam > 0 && victim != ch && exact == 0 && !hyrule_silver_arrow_finish )
+	dam = ability_absorb( victim, dam, ward_permille );
 
     dam_message( ch, victim, dam, dt, immune );
 
@@ -2192,6 +2221,10 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
     }
     if ( dam > 0 )
         apply_hyrule_contact_effect( ch, victim );
+    /* A guardian angel turns a killing blow aside once
+       (abilities_round.c). */
+    if ( victim->hit < 1 )
+	guardian_angel_save( victim );
     /* Immortals, and the creator at any level, are held at one hit
        point: a blow never reaches the death below, so it records no kill,
        pays no killer and costs no experience (owner, 2026-10-22).
@@ -3042,6 +3075,9 @@ bool check_dodge( CHAR_DATA *ch, CHAR_DATA *victim )
 	chance  = UMIN( 30, victim->level );
     else
 	chance  = victim->pcdata->learned[gsn_dodge] / 2;
+
+    /* A tumble makes a player far harder to hit (abilities_round.c). */
+    tumble_dodge_bonus( victim, &chance );
 
     if ( number_percent( ) >= chance + victim->level - ch->level )
 	return false;
@@ -5682,6 +5718,13 @@ void do_flee( CHAR_DATA *ch, char *argument )
 	    ch->position = POS_STANDING;
 	send_to_char( "You aren't fighting anyone.\n\r", ch );
 	achievement_record_event( ch, ACHIEVEMENT_EVENT_FLEE_NOTHING, true );
+	return;
+    }
+    /* Hamstrung: no flight, typed or WIMPY, a player's or a mobile's
+       (AFF2_HOLD, abilities_round.c). */
+    if ( is_held( ch ) )
+    {
+	send_to_char( "Your hamstrung leg will not carry you away!\n\r", ch );
 	return;
     }
     /* The hit points fled on, before the way out can change them. */

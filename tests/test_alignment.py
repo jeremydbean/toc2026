@@ -113,7 +113,7 @@ class AlignmentSourceTests(unittest.TestCase):
         steps = body("fight.c", "static int blow_before_armor(")
         self.assertLess(steps.index("alignment_damage_mod( ch, victim, dam, dam_type )"),
                         steps.index("check_immune( victim, dam_type )"))
-        self.assertLess(damage.index("blow_before_armor( ch, victim, dam, dam_type, &immune )"),
+        self.assertLess(damage.index("blow_before_armor( ch, victim, dam, dam_type, &immune, "),
                         damage.index("blow_armor_floor("))
         sub = damage.index("victim->hit -= dam;")
         self.assertLess(sub, damage.index("alignment_drain( ch, victim, dam, dt );"))

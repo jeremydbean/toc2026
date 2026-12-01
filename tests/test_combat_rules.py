@@ -83,8 +83,10 @@ class CombatRulesCallSiteTests(unittest.TestCase):
         self.assertNotIn('skill_lookup("psionic_armor")', body)
         self.assertNotIn('skill_lookup("psychic_shield")', body)
         # The wards moved into blow_before_armor (2026-11-12), which damage()
-        # and CONSIDER share.
-        self.assertIn("dam = blow_before_armor( ch, victim, dam, dam_type, &immune );", body)
+        # and CONSIDER share; damage() also takes back the share the wards let
+        # through, for Aegis and Mana Ward (new abilities, 2026-12-01).
+        self.assertIn("dam = blow_before_armor( ch, victim, dam, dam_type, &immune, &ward_permille );",
+                      body)
         steps = function_body(self.fight, "static int blow_before_armor(")
         self.assertIn("dam = psionic_mental_reduce( victim, dam );", steps)
         rule = function_body(self.magic2, "int psionic_mental_reduce(")

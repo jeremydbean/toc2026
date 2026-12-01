@@ -151,4 +151,37 @@ double blow_armor_mean( int dam, int ac, int npc_victim );
 /* A fire or frost shield burns back 60% of a landed blow, truncated. */
 int blow_reflection( int dam );
 
+/*
+ * The new abilities' wards (phase 1, 2026-12-01; AGENTS.md "New
+ * Abilities"). Bulwark cuts what the wards (sanctuary, protection, divine
+ * protection) let through by BULWARK_CUT_PCT; Aegis and Mana Ward then
+ * absorb from the blow that landed. Together they never let less than
+ * WARD_FLOOR_PCT of the unwarded blow through: bulwark stops at the floor,
+ * and the absorbs may take only what is left above it.
+ */
+#define BULWARK_CUT_PCT   40
+#define WARD_FLOOR_PCT    25
+
+/* What a bulwark leaves of a blow the wards cut from raw to warded: warded
+   less BULWARK_CUT_PCT, never below WARD_FLOOR_PCT of raw (nor above
+   warded). */
+int blow_bulwark_cut( int raw, int warded );
+
+/* The share of a blow the wards let through, in thousandths: warded of
+   raw, 1000 for a blow of nothing. */
+int blow_ward_permille( int raw, int warded );
+
+/* The most Aegis and Mana Ward may absorb from a landed blow of dam when
+   the wards already let ward_permille of it through: what lies above the
+   floor. 0 when the wards are at or under the floor. */
+int blow_absorb_room( int dam, int ward_permille );
+
+/* Headsman's Blow: the weapon blow, in percent, by the foe's health:
+   100 plus twice the share missing (260 at a fifth left, 300 at none). */
+int headsman_percent( long long hit, long long max_hit );
+
+/* Circle: the backstab multiplier halved -- 1 + (level/15)/2, a dagger's
+   1 + (level/10)/2. */
+int circle_multiplier( int level, int dagger );
+
 #endif

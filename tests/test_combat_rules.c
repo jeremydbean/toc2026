@@ -431,5 +431,58 @@ int main( void )
                 ok ? "the old ranges were never wrong" : detail );
     }
 
+    /* The new abilities' wards (2026-12-01): sanctuary, Bulwark, Aegis and
+       Mana Ward together never let less than WARD_FLOOR_PCT of a blow land. */
+    {
+        int raw, ok = 1;
+
+        for ( raw = 0; raw <= 4000 && ok; raw += 7 )
+        {
+            int wards, sanct = blow_ward_cut( raw, BLOW_WARD_SANCTUARY | BLOW_WARD_PROTECT
+                                                    | BLOW_WARD_DIVINE | BLOW_WARD_EVIL_FOE );
+
+            for ( wards = 0; wards < 2 && ok; wards++ )
+            {
+                int warded = wards ? sanct : raw;
+                int bul = blow_bulwark_cut( raw, warded );
+                int permille = blow_ward_permille( raw, bul );
+                int room = blow_absorb_room( bul, permille );
+                long long landed = bul - room;
+
+                if ( bul > warded || bul < 0
+                ||   ( warded > 0 && (long long) bul * 100 < (long long) raw * WARD_FLOOR_PCT - 100 )
+                ||   room < 0 || room > bul
+                ||   ( raw > 0 && landed * 100 < (long long) raw * WARD_FLOOR_PCT - 100 )
+                ||   ( bul > 0 && landed < 1 ) )
+                {
+                    snprintf( detail, sizeof( detail ),
+                              "raw %d warded %d: bulwark %d, room %d", raw, warded, bul, room );
+                    ok = 0;
+                }
+            }
+        }
+        if ( ok && ( blow_bulwark_cut( 100, 100 ) != 60 || blow_bulwark_cut( 100, 50 ) != 30
+                  || blow_absorb_room( 100, 1000 ) != 75 || blow_absorb_room( 100, 250 ) != 0 ) )
+        {
+            snprintf( detail, sizeof( detail ), "bulwark 100/100 %d, 100/50 %d, room %d %d",
+                      blow_bulwark_cut( 100, 100 ), blow_bulwark_cut( 100, 50 ),
+                      blow_absorb_room( 100, 1000 ), blow_absorb_room( 100, 250 ) );
+            ok = 0;
+        }
+        report( "ward_floor_holds_for_bulwark_aegis_mana_ward", ok, detail );
+    }
+
+    /* Headsman's Blow and Circle's multipliers. */
+    {
+        int ok = headsman_percent( 20, 100 ) == 260 && headsman_percent( 0, 100 ) == 300
+              && headsman_percent( 100, 100 ) == 100 && headsman_percent( 5, 0 ) == 100
+              && circle_multiplier( 50, 1 ) == 3 && circle_multiplier( 50, 0 ) == 2
+              && circle_multiplier( 1, 1 ) == 1;
+
+        snprintf( detail, sizeof( detail ), "headsman 20/100 %d, circle 50 dagger %d",
+                  headsman_percent( 20, 100 ), circle_multiplier( 50, 1 ) );
+        report( "headsman_and_circle_multipliers", ok, detail );
+    }
+
     return failures;
 }

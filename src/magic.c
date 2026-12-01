@@ -960,6 +960,19 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	return;
     }
 
+    /* Silenced (Throat Jab): no words, no spell (abilities_round.c). */
+    if ( is_silenced( ch ) )
+    {
+	send_to_char( "Your throat will not shape the words of a spell!\n\r", ch );
+	return;
+    }
+
+    /* A spell waiting out its cooldown, or one of the new abilities'
+       refusals, before the mana (abilities_round.c). */
+    if ( !IS_NPC(ch) && ability_spell_refuses( ch, sn, victim != NULL ? victim
+                        : ( skill_table[sn].target == TAR_CHAR_SELF ? ch : NULL ) ) )
+	return;
+
     if ( !IS_NPC(ch) && ch->mana < mana )
     {
 	send_to_char( "You don't have enough mana.\n\r", ch );

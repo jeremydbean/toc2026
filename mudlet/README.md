@@ -286,6 +286,16 @@ be revisited. Map data belongs to the Mudlet profile, not to a ToC character
 file. Release notes above this section are a dated history of the package,
 not a description of the current one.
 
+### Round effects and cooldowns
+
+Package 1.5.19 (2026-12-01). `Char.Affects` carries `"rounds"` on an affect
+that lasts combat rounds rather than hours (Throat Jab's silence, a
+hamstring, a bulwark, a tumble, renewal in a fight) and a `"cooldowns"` list
+of the abilities waiting to be used again, each with the `"seconds"` left
+when it was sent. The status strip shows a round effect as `3r`, the Buffs
+pane as a bar of rounds, and the Buffs pane lists cooldowns under the
+spells ("ready in 1m 40s"), counting them down each second between sends.
+
 ### Notes and reader mode
 
 Package 1.5.18 (2026-11-30). The `tocgui` alias now matches `note`, `notes`

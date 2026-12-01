@@ -298,13 +298,14 @@ typedef enum
  */
 #define MAX_VNUM               1000000
 #define MAX_SOCIALS             512
-#define MAX_SKILL               234
+#define MAX_SKILL               250
+#define MAX_COOLDOWNS           12    /* abilities waiting at once (pcdata->cooldown) */
 #define AFK_ESCAPE_FLEE   1     /* WIMPY AFK FLEE */
 #define AFK_ESCAPE_RECALL 2     /* WIMPY AFK RECALL */
 #define AFK_RECENT 6            /* commands remembered; repeats of these are not play */
 #define AUTO_AFK_SECS 600        /* no new command this long: marked AFK */
 #define TRAIL_LEN               10
-#define MAX_GROUP               59
+#define MAX_GROUP               64
 #define OBJ_UPDATE_EXTRACT_MAX  4096
 #define MAX_IN_GROUP            20
 #define MAX_CLASS               6
@@ -1008,6 +1009,12 @@ struct  affect_data
     int                 modifier;   /* int, not sh_int: a pool bonus past 32,767 */
     int                 bitvector;
     int                 bitvector2;
+    /* Combat rounds left on a round-length affect, 0 for an ordinary one
+       (abilities_round.c, AGENTS.md "Round Effects"). Set only through
+       affect_to_char_rounds(): affect_to_char never copies it, so the
+       stack AFFECT_DATA every spell fills field by field cannot carry
+       garbage into it. Never saved. */
+    sh_int              rounds;
 };
 
 /* A kill structure (indexed by level). */
@@ -2399,7 +2406,7 @@ struct  mob_index_data
 
 /* Prototype for guildmaster. */
 #define MAX_TEACH       35
-#define MAX_GAIN        10
+#define MAX_GAIN        12
 struct guildmaster_type
 {
     int                 vnum;
@@ -2872,6 +2879,13 @@ struct  pc_data
        speech always come. Saved as CombatVerb (case 'C'). */
     int                 combat_verbosity;
     bool                guild_switched;       /* JOIN SWITCH used (GuildSwitched 1, case 'G') */
+    /* The new-abilities release this character has had its launch grant
+       for (AbilVer, case 'A'; abilities.c, NEW_ABILITIES_VERSION). */
+    int                 abilities_version;
+    /* Abilities waiting out a cooldown: a skill and the wall-clock time it
+       is ready again, so a wait survives logging out (Cool, case 'C';
+       abilities_round.c). A ready time of 0 is a free slot. */
+    struct { sh_int sn; time_t ready; } cooldown[MAX_COOLDOWNS];
     time_t              lfg_until;
     time_t              lfg_noticed;
     long                play_start_wealth;
@@ -3386,6 +3400,23 @@ extern sh_int  gsn_empower;
 extern sh_int  gsn_titanic;
 extern sh_int  gsn_petrify;
 extern sh_int  gsn_luck;
+/* The new abilities (abilities_round.c, phase 1, 2026-12-01). */
+extern sh_int  gsn_provoke;
+extern sh_int  gsn_hamstring;
+extern sh_int  gsn_sweeping_strike;
+extern sh_int  gsn_bulwark;
+extern sh_int  gsn_headsmans_blow;
+extern sh_int  gsn_war_cry;
+extern sh_int  gsn_circle;
+extern sh_int  gsn_throat_jab;
+extern sh_int  gsn_tumble;
+extern sh_int  gsn_renewal;
+extern sh_int  gsn_aegis;
+extern sh_int  gsn_guardian_angel;
+extern sh_int  gsn_still_mind;
+extern sh_int  gsn_mana_ward;
+extern sh_int  gsn_corpse_burst;
+extern sh_int  gsn_silence;
 
 /* A value narrowed into a 16-bit field, saturated at its ends rather than
    wrapped (strict-warnings sweep, 2026-11-12). Anything that fits is
@@ -4822,6 +4853,7 @@ void    treasure_goblin_forget   ( CHAR_DATA *ch );
 int     treasure_goblin_blow     ( CHAR_DATA *gob, int dam );
 void    treasure_goblin_struck   ( CHAR_DATA *ch, CHAR_DATA *gob );
 bool    treasure_goblin_refuses_daze ( CHAR_DATA *ch, CHAR_DATA *victim );
+bool    treasure_goblin_refuses_hold ( CHAR_DATA *ch, CHAR_DATA *victim );
 void    treasure_goblin_slain    ( CHAR_DATA *ch, CHAR_DATA *gob );
 bool    treasure_goblin_cheats_death ( CHAR_DATA *killer, CHAR_DATA *gob );
 void    treasure_goblin_update   ( void );
@@ -4995,6 +5027,34 @@ void        holiday_login_notice    ( CHAR_DATA *ch );
 void        holiday_shop_flavour    ( CHAR_DATA *keeper, CHAR_DATA *ch );
 void        holiday_forget          ( CHAR_DATA *ch );
 extern CHAR_DATA *event_vendor;
+
+/* The new abilities, phase 1 (abilities_round.c; AGENTS.md "New
+   Abilities: Round Effects, Silence, Cooldowns, The Launch Grant"). */
+#define NEW_ABILITIES_VERSION   1   /* bump when a phase adds to new_ability_table */
+void    affect_to_char_rounds   ( CHAR_DATA *ch, AFFECT_DATA *paf, int rounds );
+void    round_effects_update    ( CHAR_DATA *ch );
+void    round_effects_tick      ( CHAR_DATA *ch );
+bool    round_affect_holds      ( CHAR_DATA *ch, const AFFECT_DATA *paf );
+bool    is_silenced             ( CHAR_DATA *ch );
+bool    is_held                 ( CHAR_DATA *ch );
+int     cooldown_left           ( CHAR_DATA *ch, int sn );
+void    cooldown_start          ( CHAR_DATA *ch, int sn, int seconds );
+bool    cooldown_refuses        ( CHAR_DATA *ch, int sn );
+void    cooldown_set_ready      ( CHAR_DATA *ch, int sn, time_t ready );
+void    cooldowns_show          ( CHAR_DATA *ch, bool heading );
+int     ability_cooldown_seconds( int sn );
+bool    pvp_level_gap_refuses   ( CHAR_DATA *ch, CHAR_DATA *victim );
+bool    bulwark_refuses         ( CHAR_DATA *ch, DO_FUN *fun );
+bool    tumble_dodge_bonus      ( CHAR_DATA *victim, int *chance );
+int     ability_absorb          ( CHAR_DATA *victim, int dam, int ward_permille );
+bool    guardian_angel_save     ( CHAR_DATA *victim );
+void    abilities_launch_login  ( CHAR_DATA *ch, bool new_character );
+bool    ability_gainable        ( int cls, int guild, int sn );
+int     ability_bulwark_ward    ( CHAR_DATA *victim, int raw, int warded );
+bool    ability_affect_describe ( const AFFECT_DATA *paf, const char *dur_str, char *buf, size_t size );
+bool    ability_round_line      ( const AFFECT_DATA *paf, char *buf, size_t size );
+void    ability_title           ( int sn, char *buf, size_t size );
+bool    ability_spell_refuses   ( CHAR_DATA *ch, int sn, CHAR_DATA *victim );
 
 #undef  CD
 #undef  MID

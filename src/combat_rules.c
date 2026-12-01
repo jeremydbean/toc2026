@@ -271,3 +271,67 @@ void stunning_blow_range( int level, int landed, int *low, int *high )
         *high = level;
     }
 }
+
+/* The new abilities' wards: see combat_rules.h. */
+int blow_bulwark_cut( int raw, int warded )
+{
+    long long floor_dam, cut;
+
+    if ( warded <= 0 )
+        return warded;
+    cut = (long long) warded - (long long) warded * BULWARK_CUT_PCT / 100;
+    floor_dam = raw > 0 ? (long long) raw * WARD_FLOOR_PCT / 100 : 0;
+    if ( cut < floor_dam )
+        cut = floor_dam;
+    if ( cut > warded )
+        cut = warded;
+    return (int) cut;
+}
+
+int blow_ward_permille( int raw, int warded )
+{
+    long long p;
+
+    if ( raw <= 0 )
+        return 1000;
+    if ( warded <= 0 )
+        return 0;
+    p = (long long) warded * 1000 / raw;
+    return p > 1000 ? 1000 : (int) p;
+}
+
+int blow_absorb_room( int dam, int ward_permille )
+{
+    long long keep;
+
+    if ( dam <= 0 || ward_permille <= WARD_FLOOR_PCT * 10 )
+        return 0;
+    if ( ward_permille > 1000 )
+        ward_permille = 1000;
+    /* What must still land: dam * floor / share, rounded up. */
+    keep = ( (long long) dam * WARD_FLOOR_PCT * 10 + ward_permille - 1 ) / ward_permille;
+    if ( keep >= dam )
+        return 0;
+    return (int) ( dam - keep );
+}
+
+int headsman_percent( long long hit, long long max_hit )
+{
+    long long missing;
+
+    if ( max_hit <= 0 )
+        return 100;
+    if ( hit < 0 )
+        hit = 0;
+    if ( hit > max_hit )
+        hit = max_hit;
+    missing = ( max_hit - hit ) * 100 / max_hit;
+    return (int) ( 100 + 2 * missing );
+}
+
+int circle_multiplier( int level, int dagger )
+{
+    if ( level < 0 )
+        level = 0;
+    return 1 + ( level / ( dagger ? 10 : 15 ) ) / 2;
+}

@@ -1302,6 +1302,23 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
                  ch->pcdata->black_market_bought ? ch->pcdata->black_market_bought : "" );
     fprintf( fp, "ChangesSeen %s~\n", ch->pcdata->changes_seen ? ch->pcdata->changes_seen : "" );
     fprintf( fp, "Fixes %s~\n", ch->pcdata->fixes_done ? ch->pcdata->fixes_done : "" );
+    /* The new-abilities launch grant this character has had, and the
+       abilities still waiting out a cooldown, by name (abilities.c,
+       abilities_round.c). */
+    fprintf( fp, "AbilVer %d\n", ch->pcdata->abilities_version );
+    {
+	int ci;
+
+	for ( ci = 0; ci < MAX_COOLDOWNS; ci++ )
+	{
+	    int csn = ch->pcdata->cooldown[ci].sn;
+
+	    if ( ch->pcdata->cooldown[ci].ready > current_time
+	    &&   csn > 0 && csn < MAX_SKILL && skill_table[csn].name != NULL )
+		fprintf( fp, "Cool %ld '%s'\n", (long) ch->pcdata->cooldown[ci].ready,
+			 skill_table[csn].name );
+	}
+    }
     if ( ch->pcdata->creator )
         fprintf( fp, "Creator 1\n" );
     fprintf( fp, "Cast %s\n",	get_castlename( ch->pcdata->castle) );
@@ -1641,6 +1658,9 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     {
 	if (paf->type < 0 || paf->type>= MAX_SKILL)
 	    continue;
+	/* A round-length affect lasts seconds; it is not kept. */
+	if ( paf->rounds > 0 )
+	    continue;
 
 	fprintf( fp, "AffD '%s' %3d %3d %3d %3d %10d %10d\n",
 	    skill_table[paf->type].name,
@@ -1778,7 +1798,7 @@ void fwrite_pet( CHAR_DATA *pet, FILE *fp)
 
     for ( paf = pet->affected; paf != NULL; paf = paf->next )
     {
-	if (paf->type < 0 || paf->type >= MAX_SKILL)
+	if (paf->type < 0 || paf->type >= MAX_SKILL || paf->rounds > 0)
 	    continue;
 
 	fprintf(fp, "AffD '%s' %3d %3d %3d %3d %10d %10d\n",
@@ -4450,6 +4470,7 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 
 	case 'A':
 	    KEY( "AchKills", ch->pcdata->achievement_mob_kills, fread_long( fp ) );
+	    KEY( "AbilVer", ch->pcdata->abilities_version, fread_number( fp ) );
 	    KEY( "AchQuests", ch->pcdata->achievement_quests_completed, fread_long( fp ) );
 	    KEY( "AchDeaths", ch->pcdata->achievement_deaths, fread_long( fp ) );
 	    /* Bit sets, read back as the bits they were written as. */
@@ -4665,6 +4686,19 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    if ( !str_cmp( word, "CombatVerb" ) )
 	    {
 		ch->pcdata->combat_verbosity = URANGE( 0, fread_number( fp ), 2 );
+		fMatch = true;
+		break;
+	    }
+	    if ( !str_cmp( word, "Cool" ) )
+	    {
+		char cool_name[MAX_INPUT_LENGTH];
+		long cool_ready = fread_long( fp );
+		int cool_sn;
+
+		fread_skill_name( fp, cool_name, sizeof(cool_name) );
+		cool_sn = skill_lookup( cool_name );
+		if ( cool_sn > 0 && !str_cmp( skill_table[cool_sn].name, cool_name ) )
+		    cooldown_set_ready( ch, cool_sn, (time_t) cool_ready );
 		fMatch = true;
 		break;
 	    }

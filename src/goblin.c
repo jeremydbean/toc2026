@@ -403,6 +403,20 @@ bool treasure_goblin_refuses_daze( CHAR_DATA *ch, CHAR_DATA *victim )
 }
 
 /*
+ * Nothing holds him (owner, 2026-12-01): HAMSTRING, or anything else that
+ * would pin him in place or keep him in a fight, is refused before it costs
+ * anything, in words of its own. True when refused.
+ */
+bool treasure_goblin_refuses_hold( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    if ( !is_treasure_goblin( victim ) )
+        return false;
+    act( "$N skips aside, cackling; nothing will hold a goblin with gold in "
+         "sight.", ch, NULL, victim, TO_CHAR );
+    return true;
+}
+
+/*
  * damage() calls this once a blow has landed and he is still alive: coin
  * spills and he bolts through a random exit. Always: nothing holds him.
  */

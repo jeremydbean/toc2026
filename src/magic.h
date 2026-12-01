@@ -158,6 +158,12 @@ DECLARE_SPELL_FUN(	spell_lightning_breath	);
 DECLARE_SPELL_FUN(	spell_general_purpose	);
 DECLARE_SPELL_FUN(	spell_high_explosive	);
 DECLARE_SPELL_FUN(	spell_cause_madness	);
+/* The new abilities, phase 1 (abilities_round.c). */
+DECLARE_SPELL_FUN(	spell_renewal		);
+DECLARE_SPELL_FUN(	spell_aegis		);
+DECLARE_SPELL_FUN(	spell_guardian_angel	);
+DECLARE_SPELL_FUN(	spell_mana_ward		);
+DECLARE_SPELL_FUN(	spell_corpse_burst	);
 
 /* Gear-heating helper, defined in magic.c, called from magic2.c as well */
 void try_heat_gear( CHAR_DATA *ch, CHAR_DATA *victim );

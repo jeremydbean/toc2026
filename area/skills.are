@@ -1132,6 +1132,205 @@ Mage:17  Cleric:17  Thief:16  Warrior:2  Monk:15  Necromancer:20
 See also: PARRY, DODGE, DUAL WIELD
 ~
 
+0 PROVOKE~
+Syntax: provoke
+
+A roar that pulls the fight onto you.  Every mobile in the room that is
+fighting someone in your group rolls to turn and fight you instead -- the
+better you know the skill, and the more levels you have over it, the
+likelier.  Players are never moved by it; they choose their own foes.
+
+  - Two rounds of lag.  Nothing happens, and nothing is spent, when no
+    mobile here is fighting your group.
+  - Warriors and monks, from a trainer of each: every warrior
+    from Kalak the dwarven blacksmith in Dresden, monks from the Silent
+    Master.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:20  Monk:26  Necromancer:N/A
+
+See also: RESCUE, NEW ABILITIES
+~
+
+0 HAMSTRING~
+Syntax: hamstring [victim]
+
+A cut behind the knee.  If it lands, your foe cannot flee -- neither a
+typed FLEE nor WIMPY, nor a mobile's own flight -- and loses 2 DEX, for
+three combat rounds.  It starts a fight if you are not in one.
+
+  - Needs a wielded weapon.  Two rounds of lag, landed or not.
+  - On another player it works only as blindness does: on one more than
+    five levels below you, unless you are both castle members.
+  - Hyrule's own creatures cannot be hamstrung, and nothing holds the
+    treasure goblin.
+  - Warriors from Kalak the dwarven blacksmith and thieves from Tia the
+    ninja master, both in Dresden, whatever your guild.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:24  Warrior:22  Monk:N/A  Necromancer:N/A
+
+See also: FLEE, WIMPY, THROAT JAB, NEW ABILITIES
+~
+
+0 'SWEEPING STRIKE'~
+Syntax: sweep  (or sweeping strike)
+
+One swing of your weapon at every mobile in the room that is fighting you
+or your group, each an ordinary blow that can miss, be parried or be
+dodged.  It costs 30 movement and two rounds of lag.
+
+  - Needs a wielded weapon.
+  - Warriors, from Kalak the dwarven blacksmith in Dresden.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:28  Monk:N/A  Necromancer:N/A
+
+See also: PROVOKE, NEW ABILITIES
+~
+
+0 BULWARK~
+Syntax: bulwark
+
+You brace behind your shield.  For four combat rounds every blow that
+gets past your defences does 40% less damage -- a ward, like sanctuary,
+and it stacks with it -- but you can use no attacking skill while it is
+up (your ordinary swings go on).  BULWARK again lowers it.
+
+  - Needs a shield.  One round of lag, then a minute and a half before
+    you can raise it again (COOLDOWNS).
+  - Sanctuary, Bulwark, Aegis and Mana Ward together never stop more than
+    three quarters of a blow.
+  - Out of a fight it lasts until the next hour.
+  - Warriors, from Kalak the dwarven blacksmith in Dresden.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:33  Monk:N/A  Necromancer:N/A
+
+See also: SHIELD BLOCK, AEGIS, COOLDOWNS, NEW ABILITIES
+~
+
+0 HEADSMAN "HEADSMAN'S BLOW"~
+Syntax: headsman [victim]
+
+A finishing stroke, only at a foe under a fifth of its health.  It is one
+weapon blow, made heavier by what the foe has lost: two and a half times
+an ordinary hit at a fifth of its health left, three times near nothing.
+It goes through every defence and limit an ordinary blow does, so it never
+kills outright.  If it kills, half its lag is given back.
+
+  - Needs a wielded weapon.  Two rounds of lag, landed or not.
+  - Warriors, from Kalak the dwarven blacksmith in Dresden.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:42  Monk:N/A  Necromancer:N/A
+
+See also: SMITE, NEW ABILITIES
+~
+
+0 WARCRY 'WAR CRY'~
+Syntax: warcry  (or war cry)
+
+A cry that fires up everyone in your group who is in the room, you too:
+hitroll and damroll up by a point for every eight of your levels, and a
+tenth more maximum hit points, for three hours.  Someone already under a
+war cry is not stirred again.
+
+  - One round of lag, then ten minutes before you can cry again
+    (COOLDOWNS).
+  - Warriors, from Kalak the dwarven blacksmith in Dresden.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:52  Monk:N/A  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 CIRCLE~
+Syntax: circle [victim]
+
+A backstab in the middle of a fight: you slip round behind a foe who is
+busy fighting someone else in your group and drive your weapon in, at
+about half a backstab's multiplier.  A foe fighting you is watching you,
+and cannot be circled.
+
+  - Needs a wielded weapon, and you must be fighting.  Two rounds of lag.
+  - Thieves, from Tia the ninja master in Dresden.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:21  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: BACKSTAB, NEW ABILITIES
+~
+
+0 JAB 'THROAT JAB'~
+Syntax: jab [victim]  (or throat jab)
+
+A strike at the throat.  If it lands, your foe cannot speak for two or
+three combat rounds: a player cannot CAST, and a mobile cannot cast or
+breathe.  The fight goes on as before.
+
+  - Two rounds of lag, landed or not.
+  - On another player it works only as blindness does: on one more than
+    five levels below you, unless you are both castle members.
+  - Hyrule's own creatures cannot be silenced.
+  - Thieves from Tia the ninja master and warriors from Kalak the dwarven
+    blacksmith, both in Dresden, whatever your guild.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:33  Warrior:36  Monk:N/A  Necromancer:N/A
+
+See also: HAMSTRING, NEW ABILITIES
+~
+
+0 TUMBLE~
+Syntax: tumble
+
+You drop into a rolling tumble: for three combat rounds you are far
+harder to hit -- your dodge chance rises by 30 and a fifth of your tumble
+skill, even if you never learned to dodge.
+
+  - One round of lag, then a minute before you can tumble again
+    (COOLDOWNS).
+  - Thieves, from Tia the ninja master in Dresden.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:44  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: DODGE, COOLDOWNS, NEW ABILITIES
+~
+
+0 STILLMIND 'STILL MIND'~
+Syntax: stillmind  (or still mind)
+
+A monk's moment of calm.  It clears blindness, poison, slow, curse,
+weaken and stunning from you, and heals a tenth of your maximum hit
+points.  It costs 40 mana (half that when your mind will not quiet).
+
+  - One round of lag, then two minutes before you can use it again
+    (COOLDOWNS).
+  - Monks, from the Silent Master.
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:40  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 COOLDOWNS CD~
+Syntax: cooldowns
+        cd
+
+Lists the abilities you have used that are waiting before you can use
+them again, with the time left: "Bulwark   ready in 1m 40s".  The same
+list ends AFFECTS.  The wait goes on while you are logged out.
+
+Abilities with a cooldown: Bulwark (1m 30s), Tumble (1m), Still Mind
+(2m), War Cry (10m) and Guardian Angel (15m).
+
+See also: AFFECTS, NEW ABILITIES
+~
+
 0 $~
 
 #$

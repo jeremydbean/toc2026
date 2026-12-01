@@ -980,3 +980,191 @@ void guild_switch( CHAR_DATA *clerk, CHAR_DATA *ch, char *argument )
     playlog_outcome( ch, "guild-switch", "success", get_guildname( new_guild ), NULL, NULL );
     dstring_free( &report );
 }
+
+
+/***************************************************************************
+ * The new abilities' launch grant (owner, 2026-12-01).
+ *
+ * Every ability a release adds is a row of new_ability_table with the
+ * release (NEW_ABILITIES_VERSION, merc.h) it came in. A character's file
+ * keeps the last release it has had (`AbilVer`, case 'A'). At its first
+ * login after a release, a character older than that release is given
+ * each of that release's abilities its class and guild could GAIN (the
+ * rules above: a trainer who serves them sells it) and whose level for its
+ * class it has reached -- at 20%, free -- and is told so, with the rest and
+ * who teaches them. A new character is only marked: it learns normally.
+ * The mark is never reset, so a remort does not run it again, and a
+ * character marked 1 gets only the rows of release 2 at the next bump.
+ * Phases 2 and 3 append their rows here with the next number and raise
+ * NEW_ABILITIES_VERSION.
+ ***************************************************************************/
+
+#define LAUNCH_GRANT_PERCENT 20
+
+static const struct
+{
+    const char *name;
+    int         version;
+} new_ability_table[] =
+{
+    /* Phase 1, 2026-12-01 */
+    { "provoke",          1 },
+    { "hamstring",        1 },
+    { "sweeping strike",  1 },
+    { "bulwark",          1 },
+    { "headsman's blow",  1 },
+    { "war cry",          1 },
+    { "circle",           1 },
+    { "throat jab",       1 },
+    { "tumble",           1 },
+    { "renewal",          1 },
+    { "aegis",            1 },
+    { "guardian angel",   1 },
+    { "still mind",       1 },
+    { "mana ward",        1 },
+    { "corpse burst",     1 },
+    { NULL,               0 }
+};
+
+/* The skill a table row names, by its whole name. */
+static int new_ability_sn( int row )
+{
+    int sn = skill_lookup( new_ability_table[row].name );
+
+    return sn > 0 && !str_cmp( skill_table[sn].name, new_ability_table[row].name ) ? sn : -1;
+}
+
+bool ability_gainable( int cls, int guild, int sn )
+{
+    static ABILITY_SOURCE src[MAX_SKILL];
+
+    if ( sn <= 0 || sn >= MAX_SKILL || cls < 0 || cls >= MAX_CLASS )
+        return FALSE;
+    ability_sources_build( cls, guild, src );
+    return src[sn].gm != ABILITY_NONE;
+}
+
+/* A group the grant completed is known, so GAIN does not sell it again. */
+static void launch_mark_group( CHAR_DATA *ch, int gn )
+{
+    bool in_group[MAX_SKILL];
+    int sn;
+
+    if ( gn < 0 || gn >= MAX_GROUP || group_table[gn].name == NULL )
+        return;
+    memset( in_group, 0, sizeof(in_group) );
+    group_skills( gn, in_group );
+    for ( sn = 0; sn < MAX_SKILL; sn++ )
+        if ( in_group[sn] && ch->pcdata->learned[sn] <= 0 )
+            return;
+    ch->pcdata->group_known[gn] = TRUE;
+}
+
+void abilities_launch_login( CHAR_DATA *ch, bool new_character )
+{
+    static ABILITY_SOURCE src[MAX_SKILL];
+    char given[MAX_STRING_LENGTH];
+    char buf[2 * MAX_STRING_LENGTH];
+    char name[MAX_INPUT_LENGTH];
+    char place[MAX_INPUT_LENGTH];
+    char walk[MAX_INPUT_LENGTH];
+    DString later;
+    int was, row, ngiven = 0, nlater = 0;
+    int later_sn[64];
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    was = ch->pcdata->abilities_version;
+    if ( was >= NEW_ABILITIES_VERSION )
+        return;
+    ch->pcdata->abilities_version = NEW_ABILITIES_VERSION;
+    /* Born after it, or staff: marked, nothing given. */
+    if ( new_character || ch->level >= LEVEL_IMMORTAL )
+    {
+        if ( !new_character )
+            save_char_obj( ch );
+        return;
+    }
+
+    ability_sources( ch, src );
+    given[0] = '\0';
+    dstring_init_limit( &later, DSTRING_OUTPUT_MAX );
+    for ( row = 0; new_ability_table[row].name != NULL; row++ )
+    {
+        int sn = new_ability_sn( row );
+        int level;
+
+        if ( new_ability_table[row].version <= was
+        ||   new_ability_table[row].version > NEW_ABILITIES_VERSION
+        ||   sn < 0 || src[sn].gm == ABILITY_NONE )
+            continue;
+        level = skill_table[sn].skill_level[ch->class];
+        if ( level < 0 || level >= LEVEL_IMMORTAL )
+            continue;
+        if ( level <= ch->level )
+        {
+            if ( ch->pcdata->learned[sn] < LAUNCH_GRANT_PERCENT )
+                ch->pcdata->learned[sn] = LAUNCH_GRANT_PERCENT;
+            if ( src[sn].group != ABILITY_NONE )
+                launch_mark_group( ch, src[sn].group );
+            snprintf( buf, sizeof(buf), "%s{0C%s{00", ngiven > 0 ? ", " : "",
+                      skill_table[sn].name );
+            toc_strlcat( given, buf, sizeof(given) );
+            ngiven++;
+        }
+        else if ( nlater < (int) ( sizeof(later_sn) / sizeof(later_sn[0]) ) )
+        {
+            /* In level order, below. */
+            int k = nlater++;
+
+            while ( k > 0 && skill_table[later_sn[k - 1]].skill_level[ch->class] > level )
+            {
+                later_sn[k] = later_sn[k - 1];
+                k--;
+            }
+            later_sn[k] = sn;
+        }
+    }
+    for ( row = 0; row < nlater; row++ )
+    {
+        int sn = later_sn[row];
+
+        trainer_where( src[sn].gm, name, sizeof(name), place, sizeof(place),
+                       walk, sizeof(walk) );
+        snprintf( buf, sizeof(buf), "   {0C%s{00 at level %d%s%s%s -- %s%s%s\n\r",
+                  skill_table[sn].name, skill_table[sn].skill_level[ch->class],
+                  src[sn].group != ABILITY_NONE ? " (GAIN " : "",
+                  src[sn].group != ABILITY_NONE ? group_table[src[sn].group].name : "",
+                  src[sn].group != ABILITY_NONE ? ")" : "",
+                  name, walk[0] != '\0' ? ", WALKTO " : "", walk );
+        dstring_append_cstr( &later, buf );
+    }
+
+    send_to_char( "\n\r{0D*=============================================================*{00\n\r"
+                  "{0D|{00  {0F         NEW ABILITIES HAVE ARRIVED IN TIMES OF CHAOS{00     {0D|{00\n\r"
+                  "{0D*=============================================================*{00\n\r", ch );
+    if ( ngiven > 0 )
+    {
+        snprintf( buf, sizeof(buf),
+                  "{0FYours now, at %d%%, free -- no trains, practices or gold:{00\n\r"
+                  "   %s\n\r"
+                  "   PRACTICE them further at their trainers like any other.\n\r",
+                  LAUNCH_GRANT_PERCENT, given );
+        send_to_char( buf, ch );
+    }
+    else
+        send_to_char( "{0FNone of them is yours yet at your level.{00\n\r", ch );
+    if ( nlater > 0 )
+    {
+        send_to_char( "{0FStill to come as you level -- GAIN them from:{00\n\r", ch );
+        send_to_char( dstring_cstr( &later ), ch );
+    }
+    send_to_char( "{0FHELP NEW ABILITIES{00 lists every one, with its class, level and "
+                  "trainer.\n\r\n\r", ch );
+    dstring_free( &later );
+
+    snprintf( buf, sizeof(buf), "Launch grant (abilities v%d) to %s: %d given, %d later.",
+              NEW_ABILITIES_VERSION, ch->name, ngiven, nlater );
+    log_string( buf );
+    save_char_obj( ch );
+}

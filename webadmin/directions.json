@@ -6114,7 +6114,9 @@
     "parry",
     "dirt kicking",
     "trip",
-    "enhanced damage"
+    "enhanced damage",
+    "provoke",
+    "still mind"
    ],
    "gains": [
     "nerve damage",
@@ -6126,7 +6128,9 @@
     "dodge",
     "parry",
     "dirt kicking",
-    "enhanced damage"
+    "enhanced damage",
+    "provoke",
+    "still mind"
    ],
    "trains": true,
    "room": "A Small Clearing",
@@ -6249,11 +6253,13 @@
     "maze",
     "weaken",
     "blindness",
-    "cause serious"
+    "cause serious",
+    "corpse burst"
    ],
    "gains": [
     "necromancy",
-    "necro maladictions"
+    "necro maladictions",
+    "corpse craft"
    ],
    "trains": true,
    "room": "Master's Chambers",
@@ -6500,10 +6506,16 @@
     "flamestrike",
     "locate object",
     "infravision",
-    "resurrection"
+    "resurrection",
+    "renewal",
+    "aegis",
+    "guardian angel"
    ],
    "gains": [
-    "night vision"
+    "night vision",
+    "mending",
+    "warding",
+    "angelic watch"
    ],
    "trains": true,
    "room": "Temple Boulevard.",
@@ -6540,7 +6552,7 @@
    "gains": [
     "arcane studies",
     "scribe",
-    "ventriloquate"
+    "trickery"
    ],
    "trains": true,
    "room": "Outside the doors to the University of Magic.",
@@ -6579,10 +6591,12 @@
     "lightning bolt",
     "wands",
     "scrolls",
-    "infravision"
+    "infravision",
+    "mana ward"
    ],
    "gains": [
-    "night vision"
+    "night vision",
+    "spellguard"
    ],
    "trains": true,
    "room": "Corner of Wizards Way and Magic Street.",
@@ -6612,10 +6626,18 @@
     "steal",
     "search",
     "hide",
-    "infravision"
+    "infravision",
+    "hamstring",
+    "circle",
+    "throat jab",
+    "tumble"
    ],
    "gains": [
-    "night vision"
+    "night vision",
+    "hamstring",
+    "circle",
+    "throat jab",
+    "tumble"
    ],
    "trains": true,
    "room": "River Road.",
@@ -6697,10 +6719,24 @@
     "kick",
     "rescue",
     "disarm",
-    "infravision"
+    "infravision",
+    "provoke",
+    "hamstring",
+    "sweeping strike",
+    "bulwark",
+    "headsman's blow",
+    "war cry",
+    "throat jab"
    ],
    "gains": [
-    "night vision"
+    "night vision",
+    "provoke",
+    "hamstring",
+    "sweeping strike",
+    "bulwark",
+    "headsman's blow",
+    "war cry",
+    "throat jab"
    ],
    "trains": true,
    "room": "Smithy.",

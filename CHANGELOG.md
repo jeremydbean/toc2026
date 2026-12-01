@@ -27,6 +27,34 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - EARTH TRAVEL, GATE and ASTRAL WALK end the pet's fight before taking it
   along; it arrived still fighting whoever it left behind.
 
+### 2026-12-01 -- new abilities, phase 1
+
+- Fifteen skills and spells (HELP NEW ABILITIES): Provoke, Hamstring,
+  Sweeping Strike, Bulwark, Headsman's Blow, War Cry (warriors); Circle,
+  Throat Jab, Tumble (thieves; Hamstring and Throat Jab also); Still Mind
+  and Provoke (monks); Renewal, Aegis, Guardian Angel (clerics); Mana Ward
+  (mages); Corpse Burst (necromancers). Skills are sold by the class
+  guildmasters in Dresden (monks: the Silent); each spell is a one-spell
+  group (MENDING, WARDING, ANGELIC WATCH, SPELLGUARD, CORPSE CRAFT).
+  MAX_SKILL 250, MAX_GROUP 64, MAX_GAIN 12.
+- Round effects: an affect can last combat rounds (AFFECT_DATA `rounds`,
+  `affect_to_char_rounds`), counted in `violence_update`, ending at the
+  next tick out of a fight. AFFECTS shows them as "Throat Jab: silenced,
+  2 more rounds."
+- Silence (`is_silenced`) refuses CAST and every `spec_cast_*` and
+  `spec_breath_*` routine.
+- Cooldowns that survive logout (`Cool <time> '<skill>'` in the player
+  file): COOLDOWNS (or CD), and a section at the end of AFFECTS.
+- Launch grant: characters older than the release get the abilities their
+  class, guild and level allow at 20%, free, with a login notice, once per
+  release (`AbilVer`); new characters learn normally.
+- Bulwark, Aegis, Mana Ward and sanctuary together always let a quarter of
+  a blow through (`WARD_FLOOR_PCT`, combat_rules.c). Hamstring holds a foe
+  from FLEE and WIMPY (AFF2_HOLD). Hyrule's natives are immune to Throat
+  Jab and Hamstring, and Hamstring and Provoke never hold the treasure goblin; both, on players, keep blindness's level-gap rule.
+- GMCP `Char.Affects` carries `rounds` and `cooldowns`; Mudlet package
+  1.5.19 shows both in the Buffs pane.
+
 ### 2026-12-01 -- Dawn for every guild, ventriloquate, traitors, the greeting
 
 - Dawn the Wand Maker sells to any guild but stood inside the University,

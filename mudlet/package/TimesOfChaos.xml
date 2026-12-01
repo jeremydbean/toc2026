@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.18"
+tocMudlet.version = "1.5.19"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -1006,20 +1006,74 @@ function tocMudlet.showPane(which)
   end
 end
 
+-- Abilities cooling down (1.5.19): the game sends the seconds left when
+-- it sends Char.Affects; they count down here between sends.
+function tocMudlet.cooldownLeft(cd)
+  local secs = tonumber(cd.seconds) or 0
+  local at = tocMudlet.cooldownsAt or os.time()
+  return math.max(0, secs - (os.time() - at))
+end
+
+function tocMudlet.cooldownText(secs)
+  if secs >= 60 then
+    return string.format("%dm %02ds", math.floor(secs / 60), secs % 60)
+  end
+  return string.format("%ds", secs)
+end
+
+function tocMudlet.drawCooldowns()
+  local payload = gmcp and gmcp.Char and gmcp.Char.Affects
+  local list = type(payload) == "table" and type(payload.cooldowns) == "table"
+    and payload.cooldowns or {}
+  local waiting = false
+  if tocMudlet.ui.buffs then
+    for _, cd in ipairs(list) do
+      local left = tocMudlet.cooldownLeft(cd)
+      if left > 0 then
+        if not waiting then
+          tocMudlet.ui.buffs:decho(string.format("<%s>Cooling down:\n", rgbOf(P.muted)))
+        end
+        waiting = true
+        local name = tostring(cd.name or "?"):gsub("<", "("):sub(1, 14)
+        tocMudlet.ui.buffs:decho(string.format("<%s>%-14s <%s>ready in %s\n",
+          rgbOf(P.text), name, rgbOf(P.warn), tocMudlet.cooldownText(left)))
+      end
+    end
+  end
+  return waiting
+end
+
 function tocMudlet.onAffects()
   local payload = gmcp and gmcp.Char and gmcp.Char.Affects
   if type(payload) ~= "table" or not tocMudlet.ui.affects then return end
+  if tocMudlet.cooldownTimer and killTimer then
+    killTimer(tocMudlet.cooldownTimer)
+    tocMudlet.cooldownTimer = nil
+  end
+  if not tocMudlet.redrawingCooldowns then tocMudlet.cooldownsAt = os.time() end
 
   local list = type(payload.affects) == "table" and payload.affects or {}
   if #list == 0 then
     tocMudlet.ui.affects:echo(string.format(
       [[<span style="color:%s">No spells on you</span>]], P.muted))
+    if tocMudlet.ui.buffs then
+      tocMudlet.ui.buffs:clear()
+      tocMudlet.ui.buffs:decho(string.format(
+        "<%s>No spells on you.\n", rgbOf(P.muted)))
+    end
+    tocMudlet.scheduleCooldowns()
     return
   end
 
   -- Shortest first, because the one about to lapse is the one worth
-  -- seeing; a duration of -1 means it does not lapse at all.
+  -- seeing; a duration of -1 means it does not lapse at all. A
+  -- round-length affect (1.5.19, "rounds") lasts seconds: first of all.
   table.sort(list, function(a, b)
+    local ra, rb = tonumber(a.rounds), tonumber(b.rounds)
+    if ra or rb then
+      if ra and rb then return ra < rb end
+      return ra ~= nil
+    end
     local x = tonumber(a.duration) or 0
     local y = tonumber(b.duration) or 0
     if x < 0 then return false end
@@ -1034,10 +1088,12 @@ function tocMudlet.onAffects()
       break
     end
     local left = tonumber(affect.duration) or 0
-    local colour = left >= 0 and left <= 5 and "#ff9f6e" or P.text
+    local rounds = tonumber(affect.rounds)
+    local colour = (rounds or (left >= 0 and left <= 5)) and "#ff9f6e" or P.text
+    local suffix = rounds and (" " .. rounds .. "r") or (left >= 0 and (" " .. left) or "")
     parts[#parts + 1] = string.format(
       [[<span style="color:%s">%s%s</span>]], colour,
-      html(affect.name or "?"), left >= 0 and (" " .. left) or "")
+      html(affect.name or "?"), suffix)
   end
 
   tocMudlet.ui.affects:echo(table.concat(parts,
@@ -1062,8 +1118,16 @@ function tocMudlet.onAffects()
       end
       for _, a in ipairs(list) do
         local d = tonumber(a.duration) or 0
+        local rounds = tonumber(a.rounds)
         local name = tostring(a.name or "?"):gsub("<", "("):sub(1, 14)
-        if d < 0 then
+        if rounds then
+          -- Combat rounds left, not hours: a bar out of eight rounds.
+          local fill = math.max(0, math.min(10, math.floor(rounds / 8 * 10)))
+          tocMudlet.ui.buffs:decho(string.format(
+            "<%s>%-14s <%s>%s<%s>%s <%s>%d rnd\n",
+            rgbOf(P.text), name, rgbOf(P.warn), string.rep("|", fill),
+            rgbOf(P.border), string.rep("|", 10 - fill), rgbOf(P.muted), rounds))
+        elseif d < 0 then
           tocMudlet.ui.buffs:decho(string.format(
             "<%s>%-14s <%s>on\n", rgbOf(P.text), name, rgbOf(P.good)))
         else
@@ -1076,6 +1140,19 @@ function tocMudlet.onAffects()
         end
       end
     end
+  end
+  tocMudlet.scheduleCooldowns()
+end
+
+-- Cooldowns under the buffs, redrawn each second while any is waiting.
+function tocMudlet.scheduleCooldowns()
+  if tocMudlet.drawCooldowns() and tempTimer then
+    tocMudlet.cooldownTimer = tempTimer(1, function()
+      tocMudlet.cooldownTimer = nil
+      tocMudlet.redrawingCooldowns = true
+      pcall(tocMudlet.onAffects)
+      tocMudlet.redrawingCooldowns = false
+    end)
   end
 end
 

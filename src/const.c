@@ -984,10 +984,18 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	   51,     CLASS_WARRIOR,     GUILD_ANY,
 	   {
 	    "shield block",     "parry",            "kick",
-	    "rescue",           "disarm",           "infravision"
+	    "rescue",           "disarm",           "infravision",
+	    /* The new abilities, phase 1 (2026-12-01): every warrior's,
+	       whatever the guild. */
+	    "provoke",          "hamstring",        "sweeping strike",
+	    "bulwark",          "headsman's blow",  "war cry",
+	    "throat jab"
 	   },
 	   {
-	    "night vision"
+	    "night vision",
+	    "provoke",          "hamstring",        "sweeping strike",
+	    "bulwark",          "headsman's blow",  "war cry",
+	    "throat jab"
 	   }
     },
     {   /* 33 thief non-guild */
@@ -995,10 +1003,15 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	   {
 	    "backstab",        "sneak",          "pick lock",
 	    "steal",           "search",         "hide",
-	    "infravision"
+	    "infravision",
+	    /* The new abilities, phase 1 (2026-12-01). */
+	    "hamstring",       "circle",         "throat jab",
+	    "tumble"
 	   },
 	   {
-	    "night vision"
+	    "night vision",
+	    "hamstring",       "circle",         "throat jab",
+	    "tumble"
 	   }
     },
     {   /* 34 cleric */
@@ -1008,10 +1021,13 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	  "cause light",     "cure serious",     "bless",
           "refresh",	     "armor",            "scrolls",
           "staves", 	     "spiritual hammer", "flamestrike",
-	  "locate object",   "infravision",      "resurrection"
+	  "locate object",   "infravision",      "resurrection",
+	  /* The new abilities, phase 1 (2026-12-01), each in its group. */
+	  "renewal",         "aegis",            "guardian angel"
 	   },
 	   {
-	    "night vision"
+	    "night vision",
+	    "mending",         "warding",          "angelic watch"
 	   }
     },
     {   /* 35 Gioli <mage> */
@@ -1021,10 +1037,13 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	   "refresh",        "armor",            "fly",
 	   "faerie fire",    "giant strength",   "burning hands",
 	   "shield",         "identify",         "lightning bolt",
-	   "wands",	     "scrolls",          "infravision"
+	   "wands",	     "scrolls",          "infravision",
+	   /* The new abilities, phase 1 (2026-12-01). */
+	   "mana ward"
 	   },
 	   {
-	    "night vision"
+	    "night vision",
+	    "spellguard"
 	   }
     },
     {   /* 36 nomad gm */
@@ -1080,10 +1099,12 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	  "cause light",     "chill touch",	 "butcher",
 	  "bewitch weapon",  "neutrality field", "shock sphere",
 	  "remove curse",    "plague",           "maze",
-          "weaken",          "blindness",        "cause serious"
+          "weaken",          "blindness",        "cause serious",
+	  /* The new abilities, phase 1 (2026-12-01). */
+	  "corpse burst"
 	 },
 	 {
-	  "necromancy", "necro maladictions"
+	  "necromancy", "necro maladictions", "corpse craft"
 	 }
 
     },
@@ -1163,13 +1184,16 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	   "nerve damage",   "steel fist",       "stunning blow",
 	   "fast healing",   "hand to hand",     "kick",
 	   "dodge",          "parry",            "dirt kicking",
-	   "trip",	     "enhanced damage"
+	   "trip",	     "enhanced damage",
+	   /* The new abilities, phase 1 (2026-12-01). */
+	   "provoke",        "still mind"
 	   },
 	   {
 	   "nerve damage",   "steel fist",       "stunning blow",
 	   "fast healing",   "hand to hand",     "kick",
 	   "dodge",          "parry",            "dirt kicking",
-	   "enhanced damage"
+	   "enhanced damage",
+	   "provoke",        "still mind"
 	   }
     },
 
@@ -3858,11 +3882,143 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
         spell_null,             TAR_IGNORE,             POS_DEAD,
         &gsn_luck,              SLOT( 0),       0,      0,
         "",                     "Your luck runs out."
+    },
+
+    /* The new abilities, phase 1 (owner, 2026-12-01; abilities_round.c,
+       HELP NEW ABILITIES). Rating 0 where a class has no level: GAIN and
+       PRACTICE refuse it. Silence is only an affect (Throat Jab's), at
+       level 72 like luck, so nobody learns or casts it. */
+    {
+        "provoke",
+        { 62, 62, 62, 20, 26, 62 },     { 0, 0, 0, 2, 2, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_provoke,           SLOT( 0),     0,     24,
+        "",                     "!Provoke!"
+    },
+
+    {
+        "hamstring",
+        { 62, 62, 24, 22, 62, 62 },     { 0, 0, 2, 2, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_hamstring,         SLOT( 0),     0,     24,
+        "hamstring",            "Your hamstrung leg will carry you again."
+    },
+
+    {
+        "sweeping strike",
+        { 62, 62, 62, 28, 62, 62 },     { 0, 0, 0, 2, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_sweeping_strike,   SLOT( 0),     0,     24,
+        "sweeping strike",      "!Sweeping Strike!"
+    },
+
+    {
+        "bulwark",
+        { 62, 62, 62, 33, 62, 62 },     { 0, 0, 0, 2, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_bulwark,           SLOT( 0),     0,     12,
+        "",                     "You lower your guard from behind your shield."
+    },
+
+    {
+        "headsman's blow",
+        { 62, 62, 62, 42, 62, 62 },     { 0, 0, 0, 2, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_headsmans_blow,    SLOT( 0),     0,     24,
+        "headsman's blow",      "!Headsman's Blow!"
+    },
+
+    {
+        "war cry",
+        { 62, 62, 62, 52, 62, 62 },     { 0, 0, 0, 3, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_war_cry,           SLOT( 0),     0,     12,
+        "",                     "The fire of the war cry leaves you."
+    },
+
+    {
+        "circle",
+        { 62, 62, 21, 62, 62, 62 },     { 0, 0, 2, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_circle,            SLOT( 0),     0,     24,
+        "circle",               "!Circle!"
+    },
+
+    {
+        "throat jab",
+        { 62, 62, 33, 36, 62, 62 },     { 0, 0, 2, 2, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_throat_jab,        SLOT( 0),     0,     24,
+        "throat jab",           "!Throat Jab!"
+    },
+
+    {
+        "tumble",
+        { 62, 62, 44, 62, 62, 62 },     { 0, 0, 2, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_tumble,            SLOT( 0),     0,     12,
+        "",                     "You stop tumbling and find your feet."
+    },
+
+    {
+        "renewal",
+        { 62, 18, 62, 62, 62, 62 },     { 0, 1, 0, 0, 0, 0 },
+        spell_renewal,          TAR_CHAR_DEFENSIVE,     POS_FIGHTING,
+        &gsn_renewal,           SLOT(603),     20,     12,
+        "",                     "The renewing warmth fades."
+    },
+
+    {
+        "aegis",
+        { 62, 27, 62, 62, 62, 62 },     { 0, 1, 0, 0, 0, 0 },
+        spell_aegis,            TAR_CHAR_DEFENSIVE,     POS_FIGHTING,
+        &gsn_aegis,             SLOT(604),     30,     12,
+        "",                     "Your aegis is gone; it may be raised over you again."
+    },
+
+    {
+        "guardian angel",
+        { 62, 52, 62, 62, 62, 62 },     { 0, 2, 0, 0, 0, 0 },
+        spell_guardian_angel,   TAR_CHAR_DEFENSIVE,     POS_FIGHTING,
+        &gsn_guardian_angel,    SLOT(605),     75,     12,
+        "",                     "You no longer feel watched over."
+    },
+
+    {
+        "still mind",
+        { 62, 62, 62, 62, 40, 62 },     { 0, 0, 0, 0, 2, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_still_mind,        SLOT( 0),     0,     12,
+        "",                     "!Still Mind!"
+    },
+
+    {
+        "mana ward",
+        { 48, 62, 62, 62, 62, 62 },     { 2, 0, 0, 0, 0, 0 },
+        spell_mana_ward,        TAR_CHAR_SELF,          POS_FIGHTING,
+        &gsn_mana_ward,         SLOT(606),     40,     12,
+        "",                     "Your mana ward dissolves."
+    },
+
+    {
+        "corpse burst",
+        { 62, 62, 62, 62, 62, 53 },     { 0, 0, 0, 0, 0, 2 },
+        spell_corpse_burst,     TAR_IGNORE,             POS_FIGHTING,
+        &gsn_corpse_burst,      SLOT(607),     50,     12,
+        "corpse burst",         "!Corpse Burst!"
+    },
+
+    {
+        "silence",
+        { 72, 72, 72, 72, 72, 72 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_silence,           SLOT( 0),     0,     0,
+        "",                     "You can speak again."
     }
 
 };
 
-/* LAST USED SLOT: 602 */
+/* LAST USED SLOT: 607 */
 
 const   struct  group_type      group_table     [MAX_GROUP]     =
 {
@@ -4355,6 +4511,46 @@ const   struct  group_type      group_table     [MAX_GROUP]     =
 	"trickery",               { 1, 1, 2, 2, -1, -1 },
 	{
 	  "ventriloquate"
+	}
+    },
+
+    /* The new abilities' spells, phase 1 (2026-12-01): GAIN sells spells
+       only in groups, so each comes alone, as night vision and trickery
+       do. The class guildmasters in Dresden (mobs 53 and 54) sell the
+       cleric's and the mage's to any guild; the necromancers' master
+       (4701) sells corpse craft. */
+    {
+	"mending",                { -1, 1, -1, -1, -1, -1 },
+	{
+	  "renewal"
+	}
+    },
+
+    {
+	"warding",                { -1, 2, -1, -1, -1, -1 },
+	{
+	  "aegis"
+	}
+    },
+
+    {
+	"angelic watch",          { -1, 2, -1, -1, -1, -1 },
+	{
+	  "guardian angel"
+	}
+    },
+
+    {
+	"spellguard",             { 2, -1, -1, -1, -1, -1 },
+	{
+	  "mana ward"
+	}
+    },
+
+    {
+	"corpse craft",           { -1, -1, -1, -1, -1, 2 },
+	{
+	  "corpse burst"
 	}
     },
 };

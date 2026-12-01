@@ -306,6 +306,8 @@ static bool dragon( CHAR_DATA *mob, char *spell_name )
     CHAR_DATA *v_next;
     int sn;
  
+    if ( is_silenced( mob ) )
+	return false;
     if ( mob->position != POS_FIGHTING )
 	return false;
  
@@ -333,6 +335,9 @@ static bool dragon( CHAR_DATA *mob, char *spell_name )
  */
 bool spec_breath_any( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     if ( cmd != NULL)
@@ -360,6 +365,9 @@ bool spec_breath_any( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_breath_acid( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     if ( cmd != NULL)
@@ -370,6 +378,9 @@ bool spec_breath_acid( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_breath_dispel( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     if ( cmd != NULL)
@@ -381,6 +392,9 @@ bool spec_breath_dispel( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_breath_fire( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     if ( cmd != NULL)
@@ -393,6 +407,9 @@ bool spec_breath_fire( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_breath_frost( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     if ( cmd != NULL)
@@ -405,6 +422,9 @@ bool spec_breath_frost( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_breath_gas( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     int sn;
@@ -425,6 +445,9 @@ bool spec_breath_gas( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_breath_lightning( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     if ( cmd != NULL)
@@ -1047,6 +1070,9 @@ bool spec_hyrule_patra( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 
 bool spec_cast_adept( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     CHAR_DATA *victim;
@@ -1113,6 +1139,9 @@ bool spec_cast_adept( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_cast_cleric( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     char *spell __attribute__((unused)) = NULL;
@@ -1180,6 +1209,9 @@ bool spec_cast_cleric( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_cast_judge( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     char *spell __attribute__((unused)) = NULL;
@@ -1215,6 +1247,9 @@ bool spec_cast_judge( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_cast_mage( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     char *spell __attribute__((unused)) = NULL;
@@ -1295,6 +1330,9 @@ bool spec_cast_mage( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 bool spec_cast_undead( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     char *spell __attribute__((unused)) = NULL;
@@ -3690,6 +3728,9 @@ bool spec_monk( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 
 bool spec_cast_necro( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
+    /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
+    if ( is_silenced( mob ) )
+	return false;
     UNUSED_PARAM(ch);
     UNUSED_PARAM(arg);
     char *spell __attribute__((unused)) = NULL;

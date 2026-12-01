@@ -329,6 +329,18 @@ DECLARE_DO_FUN( do_lfg );
 DECLARE_DO_FUN( do_helper );
 DECLARE_DO_FUN( do_screenreader );
 DECLARE_DO_FUN( do_souvenirs );
+/* The new abilities, phase 1 (abilities_round.c). */
+DECLARE_DO_FUN( do_provoke );
+DECLARE_DO_FUN( do_hamstring );
+DECLARE_DO_FUN( do_sweep );
+DECLARE_DO_FUN( do_bulwark );
+DECLARE_DO_FUN( do_headsman );
+DECLARE_DO_FUN( do_warcry );
+DECLARE_DO_FUN( do_circle );
+DECLARE_DO_FUN( do_jab );
+DECLARE_DO_FUN( do_tumble );
+DECLARE_DO_FUN( do_stillmind );
+DECLARE_DO_FUN( do_cooldowns );
 DECLARE_DO_FUN( do_grantmap );
 DECLARE_DO_FUN( do_cartographer );
 DECLARE_DO_FUN( do_disaster );

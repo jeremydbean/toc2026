@@ -234,6 +234,24 @@ int16_t		gsn_empower;
 int16_t		gsn_titanic;
 int16_t		gsn_petrify;
 int16_t		gsn_luck;
+
+/* The new abilities, phase 1 (abilities_round.c). */
+int16_t		gsn_provoke;
+int16_t		gsn_hamstring;
+int16_t		gsn_sweeping_strike;
+int16_t		gsn_bulwark;
+int16_t		gsn_headsmans_blow;
+int16_t		gsn_war_cry;
+int16_t		gsn_circle;
+int16_t		gsn_throat_jab;
+int16_t		gsn_tumble;
+int16_t		gsn_renewal;
+int16_t		gsn_aegis;
+int16_t		gsn_guardian_angel;
+int16_t		gsn_still_mind;
+int16_t		gsn_mana_ward;
+int16_t		gsn_corpse_burst;
+int16_t		gsn_silence;
 /*
  * Locals.
  */

@@ -13,7 +13,7 @@
 #include "dstring.h"
 #include "telnet_proto.h"
 
-#define TOC_MUDLET_PACKAGE_VERSION "1.5.18"
+#define TOC_MUDLET_PACKAGE_VERSION "1.5.19"
 #define TOC_MUDLET_PACKAGE_URL \
     "https://raw.githubusercontent.com/jeremydbean/toc2026/main/mudlet/TimesOfChaos.mpackage"
 #define TOC_MUDLET_MAP_URL \
@@ -827,6 +827,9 @@ void gmcp_send_affects( DESCRIPTOR_DATA *d )
             toc_strlcat( json, ",", sizeof(json) );
         first = false;
 
+        /* Silence is Throat Jab's, and AFFECTS names it so. */
+        if ( paf->type == gsn_silence )
+            name = skill_table[gsn_throat_jab].name;
         toc_strlcat( json, "{\"name\":", sizeof(json) );
         gmcp_json_append_quoted( json, sizeof(json), name );
         toc_strlcat( json, ",\"duration\":", sizeof(json) );
@@ -835,6 +838,14 @@ void gmcp_send_affects( DESCRIPTOR_DATA *d )
         toc_strlcat( json, ",\"level\":", sizeof(json) );
         snprintf( number, sizeof(number), "%d", paf->level );
         toc_strlcat( json, number, sizeof(json) );
+        /* A round-length affect (abilities_round.c): combat rounds left,
+           which the package shows in place of the hours. */
+        if ( paf->rounds > 0 )
+        {
+            toc_strlcat( json, ",\"rounds\":", sizeof(json) );
+            snprintf( number, sizeof(number), "%d", paf->rounds );
+            toc_strlcat( json, number, sizeof(json) );
+        }
         toc_strlcat( json, "}", sizeof(json) );
     }
 
@@ -909,6 +920,32 @@ void gmcp_send_affects( DESCRIPTOR_DATA *d )
             sizeof(json) );
     }
 
+    toc_strlcat( json, "]", sizeof(json) );
+
+    /* Abilities cooling down (abilities_round.c): seconds left as this
+       is sent; the package counts them down between sends. */
+    toc_strlcat( json, ",\"cooldowns\":[", sizeof(json) );
+    if ( !IS_NPC(ch) && ch->pcdata != NULL )
+    {
+        bool cfirst = true;
+
+        for ( i = 0; i < MAX_COOLDOWNS; i++ )
+        {
+            int csn = ch->pcdata->cooldown[i].sn;
+
+            if ( ch->pcdata->cooldown[i].ready <= current_time
+            ||   csn <= 0 || csn >= MAX_SKILL || skill_table[csn].name == NULL )
+                continue;
+            if ( !cfirst )
+                toc_strlcat( json, ",", sizeof(json) );
+            cfirst = false;
+            toc_strlcat( json, "{\"name\":", sizeof(json) );
+            gmcp_json_append_quoted( json, sizeof(json), skill_table[csn].name );
+            snprintf( number, sizeof(number), ",\"seconds\":%ld}",
+                      (long) ( ch->pcdata->cooldown[i].ready - current_time ) );
+            toc_strlcat( json, number, sizeof(json) );
+        }
+    }
     toc_strlcat( json, "]}", sizeof(json) );
 
     hash = gmcp_room_hash( json );

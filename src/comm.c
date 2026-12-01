@@ -4502,6 +4502,10 @@ case CON_DEFAULT_CHOICE:
 	    if ( player_identity_login( ch, is_new_character ) )
 	        save_char_obj( ch );
 	    player_fixes_login( ch, is_new_character );
+	    /* The new abilities: an older character's free grant and the
+	       notice, once per release; a new one is only marked
+	       (abilities.c). */
+	    abilities_launch_login( ch, is_new_character );
 	    /* Their password moved to SHA-512 at this login: say so, once,
 	       and write it down (login_password_upgrade). */
 	    if ( !IS_NPC(ch) && ch->pcdata->pwd_upgraded )

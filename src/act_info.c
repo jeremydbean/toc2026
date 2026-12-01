@@ -1998,6 +1998,8 @@ void do_affect( CHAR_DATA *ch, char *argument)
     if( ch->affected == NULL && !melded && gear_count == 0 && holy_level == 0 )
     {
 	send_to_char( "You are not affected by any spells.\n\r",ch);
+	/* What is cooling down, at the end (abilities_round.c). */
+	cooldowns_show( ch, false );
 	return;
     }
 
@@ -2076,6 +2078,15 @@ void do_affect( CHAR_DATA *ch, char *argument)
 			continue;
 		}
 
+		/* A round-length affect counts in combat rounds, not hours:
+		   "Throat Jab: silenced, 2 more rounds." (abilities_round.c). */
+		if ( ability_round_line( paf, buf, sizeof(buf) - 2 ) )
+		{
+			toc_strlcat( buf, "\n\r", sizeof(buf) );
+			send_to_char( buf, ch );
+			continue;
+		}
+
 		/* Psionics and skills are not spells, and the player who
 		   went looking for one knows the difference. */
 		snprintf(buf, sizeof(buf), "%s: '%s'",
@@ -2098,7 +2109,11 @@ void do_affect( CHAR_DATA *ch, char *argument)
 
 			/* An immunity's modifier is an IMM_ bit, not an amount
 			   (iron skin, a monster's ward): name what it turns. */
-			if ( paf->location == APPLY_IMMUNITY )
+			if ( ability_affect_describe( paf, dur_str, buf, sizeof(buf) ) )
+			{
+				/* the new abilities' own words */
+			}
+			else if ( paf->location == APPLY_IMMUNITY )
 				snprintf(buf, sizeof(buf),
 				    " grants immunity to %s for %s",
 				    imm_bit_name( paf->modifier ), dur_str );
@@ -2114,6 +2129,8 @@ void do_affect( CHAR_DATA *ch, char *argument)
 	send_to_char( ".\n\r",ch );
 
 	}
+	/* What is cooling down, at the end (abilities_round.c). */
+	cooldowns_show( ch, false );
 	return;
 }
 

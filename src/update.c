@@ -2183,9 +2183,15 @@ void char_update( void )
 	was_max_mana = ch->max_mana;
 	was_max_move = ch->max_move;
 	was_hit = ch->hit;
+	/* Renewal mends at a tick out of a fight (abilities_round.c). */
+	round_effects_tick( ch );
 	for ( paf = ch->affected; paf != NULL; paf = paf_next )
 	{
 	    paf_next	= paf->next;
+	    /* A round-length affect on someone fighting is counted by its
+	       rounds, not the tick (abilities_round.c). */
+	    if ( round_affect_holds( ch, paf ) )
+		continue;
 	    if ( paf->duration > 0 )
 	    {
 		paf->duration--;

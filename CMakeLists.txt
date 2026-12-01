@@ -92,6 +92,7 @@ set(SRC_FILES
     src/fate.c
     src/lfg.c
     src/abilities.c
+    src/abilities_round.c
     src/blackmarket.c
     src/fixes.c
     src/goblin.c

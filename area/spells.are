@@ -1404,5 +1404,89 @@ fire breath 39, acid breath 42, gas breath 44.
 See also: FIRE SPELLS, COLD SPELLS, DRACONIAN
 ~
 
+0 RENEWAL~
+Syntax: cast renewal [target]
+
+A slow, steady mending.  In a fight it heals a quarter of your level plus
+1d6 hit points every combat round for eight rounds; out of a fight it
+heals the same at each hour, for two.  One renewal at a time on anyone.
+
+Clerics, sold alone as the MENDING group by David the missionary of
+Devota in Dresden, whatever your guild.
+
+For renewal, minimum level depends on your primary class and is:
+Mage:N/A  Cleric:18  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: HEAL, AEGIS, NEW ABILITIES
+~
+
+0 AEGIS~
+Syntax: cast aegis [target]
+
+A shimmering shield that takes the next three hit points a level of the
+caster's damage from blows, and then shatters.  Once it has shattered, no
+new aegis forms on that person until the next hour.  It never takes more
+than its share: with sanctuary, Bulwark and Mana Ward, a quarter of every
+blow always lands.
+
+Clerics, sold alone as the WARDING group by David the missionary of
+Devota in Dresden, whatever your guild.
+
+For aegis, minimum level depends on your primary class and is:
+Mage:N/A  Cleric:27  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: SANCTUARY, BULWARK, MANA WARD, NEW ABILITIES
+~
+
+0 'GUARDIAN ANGEL'~
+Syntax: cast 'guardian angel' [target]
+
+For about an hour an angel watches over your target: the first blow that
+would kill them leaves them at a quarter of their hit points instead, and
+the angel is gone.  The caster waits fifteen minutes before calling
+another (COOLDOWNS).
+
+Clerics, sold alone as the ANGELIC WATCH group by David the missionary
+of Devota in Dresden, whatever your guild.
+
+For guardian angel, minimum level depends on your primary class and is:
+Mage:N/A  Cleric:52  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: DIVINE PROTECTION, COOLDOWNS, NEW ABILITIES
+~
+
+0 'MANA WARD'~
+Syntax: cast 'mana ward'
+
+A ward you raise and lower by casting it: while it is up, half of the
+damage of every blow you take comes off your mana instead, two mana for
+each hit point, until your mana runs dry and the ward collapses.  With
+sanctuary, Bulwark and Aegis, a quarter of every blow always lands.
+
+Mages, sold alone as the SPELLGUARD group by Gioli the magician in
+Dresden, whatever your guild.
+
+For mana ward, minimum level depends on your primary class and is:
+Mage:48  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: AEGIS, SANCTUARY, NEW ABILITIES
+~
+
+0 'CORPSE BURST'~
+Syntax: cast 'corpse burst'
+
+The necromancer makes a mobile's corpse in the room swell and burst: it
+deals negative damage to every foe here -- the more powerful the creature
+the corpse came from, the harder -- and is used up.  What it held falls to
+the floor.  A player's corpse is never touched.
+
+Necromancers, sold as the CORPSE CRAFT group by the Necro Guild Master.
+
+For corpse burst, minimum level depends on your primary class and is:
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:53
+
+See also: ANIMATE PARTS, NEW ABILITIES
+~
+
 0 $~
 #$

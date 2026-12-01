@@ -36,6 +36,23 @@ AB 0 0 S
 8 8 1 0
 0 0 M 0
 
+#32702
+hedge mage fixture~
+a hedge mage~
+A hedge mage stands here, muttering.
+~
+A test fixture: a sentinel spell caster (spec_cast_mage) of level 2, so
+the only spells it casts are blindness and magic missile, with hit points
+to last a long fight (tests/test_new_abilities_phase1.py).
+~
+human~
+AB 0 0 S
+2 0 100d100+5000 10d10+100 1d4+1 17
+-8 -8 -8 -8
+0 0 0 0
+8 8 1 0
+0 0 M 0
+
 #0
 
 #OBJECTS
@@ -208,12 +225,23 @@ A plain wooden door.
 door~
 1 32709 32709
 S
+#32711
+The Duelling Ring~
+A bare test arena joined to nothing, where players may fight each other
+(tests/test_new_abilities_phase1.py).
+~
+0 DV 0
+S
 
 #0
 
 #RESETS
 D 0 32709 2 2
 D 0 32710 0 2
+S
+
+#SPECIALS
+M 32702 spec_cast_mage
 S
 
 #$

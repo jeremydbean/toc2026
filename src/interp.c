@@ -581,6 +581,21 @@ const	struct	cmd_type	cmd_table	[] =
     { "fate",           do_fate,        POS_DEAD,       CR,  LOG_ALWAYS, 1 },
     /* Keepsakes of explored areas (maps.c): last, so nothing moves. */
     { "souvenirs",      do_souvenirs,   POS_DEAD,        0,  LOG_NORMAL, 1 },
+    /* The new abilities, phase 1 (abilities_round.c, 2026-12-01): last,
+       so no shorter word that meant something moves. */
+    { "provoke",        do_provoke,     POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "hamstring",      do_hamstring,   POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "sweep",          do_sweep,       POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "bulwark",        do_bulwark,     POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "headsman",       do_headsman,    POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "warcry",         do_warcry,      POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "circle",         do_circle,      POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "jab",            do_jab,         POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "tumble",         do_tumble,      POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "stillmind",      do_stillmind,   POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    /* COOLDOWNS, and CD for it (no command began with CD). */
+    { "cooldowns",      do_cooldowns,   POS_DEAD,        1,  LOG_NORMAL, 1 },
+    { "cd",             do_cooldowns,   POS_DEAD,        1,  LOG_NORMAL, 0 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };
@@ -953,6 +968,11 @@ static const struct
     { "psychic shield", "psychic"     },
     { "steel fist",     "steel"       },
     { "stunning blow",  "stunning"    },
+    { "sweeping strike", "sweep"      },
+    { "headsman's blow", "headsman"   },
+    { "war cry",        "warcry"      },
+    { "throat jab",     "jab"         },
+    { "still mind",     "stillmind"   },
     { NULL,             NULL          }
 };
 
@@ -1933,6 +1953,14 @@ static void interpret_body( CHAR_DATA *ch, char *argument )
 	send_to_char( "Even charmed, some things are yours alone; you do not obey.\n\r", ch );
 	if ( ch->master != NULL && ch->master->in_room == ch->in_room )
 	    act( "$n will not do that, however charmed.", ch, NULL, ch->master, TO_VICT );
+	return;
+    }
+
+    /* Behind a bulwark, no offensive skill (abilities_round.c). */
+    if ( bulwark_refuses( ch, cmd_table[cmd].do_fun ) )
+    {
+	play_refused = true;
+	playlog_result( ch, "refusal", "bulwark" );
 	return;
     }
 
