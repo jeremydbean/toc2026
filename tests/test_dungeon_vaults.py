@@ -127,10 +127,14 @@ def fetch_key(staff, floor: dict) -> None:
     assert here, keys_where(staff)
     where, room = here[0]
     staff.sync(f"goto {room}")
-    if "in room" in where:
+    if where.strip() == "in":           # "in room [n]": on the floor
         staff.must("get key", "You get")
-    else:
-        staff.must("get key corpse", "You get")
+        return
+    for n in range(1, 30):
+        said = staff.sync(f"get key {n}.corpse")
+        if "You get" in said:
+            return
+    raise AssertionError(f"no corpse in {room} held the key: {where}")
 
 
 def loot_rows(mud, run: str) -> list[str]:
@@ -214,6 +218,93 @@ class VaultRollTests(unittest.TestCase):
             # The guardian's drop: the member inside only.
             self.assertGreaterEqual(count("mini", thief_serial), 1, rows)
             self.assertEqual(count("mini", pal_serial), 0, rows)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class VaultDoorTests(unittest.TestCase):
+    """13: PASS DOOR, ghost form, DOORBASH and PICK are refused at a vault,
+    into it and out of it; its own key opens it; an ordinary door is as
+    it was."""
+
+    def test_only_the_key_opens_a_vault(self) -> None:
+        with LiveMud(clock="freeze", extra_env=ENV, fixtures=True) as mud:
+            make(mud, "Zdvdstaff", Levl=70, Room=HALL)
+            make(mud, "Zdvdpasser", Levl=30, Room=HALL, Wimpy=0, AfBy=SIGHT | PASS_DOOR,
+                 Sk="100 'door bash'")
+            make(mud, "Zdvdspirit", Levl=30, Room=HALL, Wimpy=0, AfBy=SIGHT, AfBy2=GHOST)
+            make(mud, "Zdvdpicker", Cla=2, Gui=2, Levl=30, Room=HALL, Wimpy=0, AfBy=SIGHT,
+                 Sk="100 'pick lock'")
+            with mud.connect() as staff, mud.connect() as passer, mud.connect() as spirit, \
+                    mud.connect() as picker:
+                login(staff, "Zdvdstaff", PW)
+                login(passer, "Zdvdpasser", PW)
+                login(spirit, "Zdvdspirit", PW)
+                login(picker, "Zdvdpicker", PW)
+                # Ghost form hides from anybody without detect invisible:
+                # staff see by holy light, and transfer the spirit about
+                # (it walks the run without being a member of it).
+                staff.must("holylight", "Holy light mode on")
+                staff.must("dungeon on", "OPEN")
+                picker.must("follow zdvdpasser", "")
+                passer.must("group zdvdpicker", "")
+                passer.must("dungeon start", "Mind the stairs")
+                run = run_of(staff)
+                shown = stat(staff, run)
+                f1 = floor_of(shown, 1)
+                vault = vaults_of(shown, f1)[0]
+                self.assertTrue(vault["locked"], vault)
+                way, back = vault["way"], BACK[vault["way"]]
+                staff.sync(f"goto {f1['entry']}")
+                staff.must("dungeon clear all", "slain")
+
+                # From outside: nothing but the key.
+                for name, client in (("zdvdpasser", passer), ("zdvdspirit", spirit)):
+                    staff.must(f"transfer {name} {vault['room']}", "")
+                    said = client.sync(way)
+                    self.assertIn(REFUSED_PASS, said, said)
+                    self.assertEqual(room_of(staff, name), vault["room"], said)
+                said = passer.sync(f"doorbash {way}")
+                self.assertIn(REFUSED_BASH, said, said)
+                staff.must(f"transfer zdvdpicker {vault['room']}", "")
+                self.assertIn("beyond any pick", picker.sync(f"pick {way}"))
+                self.assertIn("You lack the key", picker.sync(f"unlock {way}"))
+                self.assertTrue(vaults_of(stat(staff, run), f1)[0]["locked"])
+
+                # From inside: the same.
+                for name, client in (("zdvdpasser", passer), ("zdvdspirit", spirit)):
+                    staff.must(f"transfer {name} {vault['vault']}", "")
+                    said = client.sync(back)
+                    self.assertIn(REFUSED_PASS, said, said)
+                    self.assertEqual(room_of(staff, name), vault["vault"], said)
+                said = passer.sync(f"doorbash {back}")
+                self.assertIn(REFUSED_BASH, said, said)
+                self.assertTrue(vaults_of(stat(staff, run), f1)[0]["locked"])
+
+                # The run's own key opens it.
+                fetch_key(staff, f1)
+                staff.sync(f"goto {vault['room']}")
+                staff.must("give key zdvdpicker", "You give")
+                picker.must(f"unlock {way}", "*Click*")
+                picker.must(f"open {way}", "Ok.")
+                picker.sync(way)
+                self.assertEqual(room_of(staff, "Zdvdpicker"), vault["vault"])
+
+                # An ordinary door: PASS DOOR and ghost form go through it,
+                # DOORBASH breaks it.
+                staff.sync(f"goto {LOCK_ROOM}")
+                for name, client in (("zdvdpasser", passer), ("zdvdspirit", spirit)):
+                    staff.must(f"transfer {name} {LOCK_ROOM}", "")
+                    self.assertIn("The door is closed", staff.sync("look south"))
+                    client.sync("south")
+                    self.assertEqual(room_of(staff, name), BEYOND_LOCK)
+                staff.must(f"transfer zdvdpasser {LOCK_ROOM}", "")
+                staff.must("set skill zdvdpasser 'door bash' 100", "set to", "is now")
+                for _ in range(10):
+                    said = passer.sync("doorbash south")
+                    if "shatters" in said:
+                        break
+                    passer.sync("stand")
+                self.assertIn("shatters", said)
 
 
 if __name__ == "__main__":

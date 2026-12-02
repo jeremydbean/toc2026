@@ -58,6 +58,8 @@ bool  dungeon_where_hidden   ( CHAR_DATA *viewer, CHAR_DATA *victim );
 bool  dungeon_pk_refused     ( CHAR_DATA *ch, CHAR_DATA *victim );  /* is_safe */
 bool  dungeon_travel_refuses ( CHAR_DATA *ch, ROOM_INDEX_DATA *to );
 bool  dungeon_move_refused   ( CHAR_DATA *ch, int door );           /* move_char */
+/* A run's vault door, shut and locked: only its key (do_doorbash). */
+bool  dungeon_vault_lock     ( const ROOM_INDEX_DATA *room, const EXIT_DATA *pexit );
 bool  dungeon_award_kill     ( CHAR_DATA *gch, CHAR_DATA *victim, int members );
 void  dungeon_death          ( CHAR_DATA *victim, CHAR_DATA *killer ); /* raw_kill */
 void  dungeon_login          ( CHAR_DATA *ch );

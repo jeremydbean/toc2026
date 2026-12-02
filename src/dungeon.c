@@ -2178,6 +2178,17 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
 
 /* ======================================================= the hooks */
 
+/* A vault's iron door, shut and locked, in a run that is going: its key
+   is the only way through it, from either side. PASS DOOR and ghost form
+   walked through one and DOORBASH broke one (review, 2026-12-02); PICK
+   meets its pickproof lock. */
+bool dungeon_vault_lock( const ROOM_INDEX_DATA *room, const EXIT_DATA *pexit )
+{
+    return pexit != NULL && pexit->key == OBJ_VNUM_DUNGEON_KEY
+        && IS_SET(pexit->exit_info, EX_CLOSED) && IS_SET(pexit->exit_info, EX_LOCKED)
+        && dungeon_room( room );
+}
+
 bool dungeon_move_refused( CHAR_DATA *ch, int door )
 {
     DUNGEON_RUN *run;
@@ -2188,6 +2199,16 @@ bool dungeon_move_refused( CHAR_DATA *ch, int door )
     if ( ch == NULL || ( run = dungeon_run_at( ch->in_room, &f, &idx ) ) == NULL )
         return false;
     fl = &run->floor[f];
+    /* Into a vault or out of one through its locked door: only the key.
+       Staff, as everywhere, pass. */
+    if ( door >= 0 && door <= DIR_SOUTHWEST && !is_staff( ch )
+    &&   ( IS_AFFECTED(ch, AFF_PASS_DOOR) || IS_AFFECTED2(ch, AFF2_GHOST) )
+    &&   dungeon_vault_lock( ch->in_room, ch->in_room->exit[door] ) )
+    {
+        act( "The vault's iron $d is bound shut: only its key opens it.", ch, NULL,
+             ch->in_room->exit[door]->keyword, TO_CHAR );
+        return true;
+    }
     if ( door == DIR_DOWN && idx == fl->layout.stairs && f < run->floors - 1 )
     {
         if ( !fl->mini_dead )

@@ -2763,6 +2763,10 @@ void do_doorbash( CHAR_DATA *ch, char *argument )
            2026-11-10). A refusal, before the lag. */
         if ( is_hyrule_room( ch->in_room ) && IS_SET(pexit->exit_info, EX_LOCKED) )
             { send_to_char( "Old magic binds this door; it wants its key, not your shoulder.\n\r", ch ); return; }
+        /* Nor a dungeon vault's, from either side (dungeon.c, review
+           2026-12-02). */
+        if ( dungeon_vault_lock( ch->in_room, pexit ) )
+            { send_to_char( "The vault's iron door wants its key, not your shoulder.\n\r", ch ); return; }
 
         WAIT_STATE( ch, skill_table[gsn_doorbash].beats );
         if ( skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_doorbash] ) )
