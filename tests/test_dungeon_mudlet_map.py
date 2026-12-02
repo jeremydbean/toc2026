@@ -27,7 +27,7 @@ import unittest
 from pathlib import Path
 from xml.etree import ElementTree
 
-from live_mud import (IAC, DO, SB, SE, TELOPT_GMCP, LiveMud, create_character, login,
+from live_mud import (IAC, DO, SB, SE, TELOPT_GMCP, LiveMud, advance, create_character, login,
                       patch_player_file, room_of, skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -124,8 +124,9 @@ class SourceTests(unittest.TestCase):
         self.assertIn("src/dungeon_map.c", (ROOT / "CMakeLists.txt").read_text())
 
     def test_no_text_reaches_the_player(self) -> None:
-        """Screen readers unaffected: dungeon_map.c sends GMCP only."""
-        text = src("dungeon_map.c")
+        """Screen readers unaffected: the floor maps are GMCP only (the
+        tattered map's own lines -- found, crumbled, LOOK MAP -- come after)."""
+        text = src("dungeon_map.c").split("/* ============================================ the tattered", 1)[0]
         for call in ("send_to_char", "act(", "page_to_char", "write_to_buffer", "printf_to_char"):
             self.assertNotIn(call, text)
 
@@ -335,6 +336,192 @@ class LiveTests(unittest.TestCase):
                 self.assertEqual(staff.subnegotiations(TELOPT_GMCP), [],
                                  "no GMCP to a client that never negotiated it")
                 staff.must("dungeon close", "closed")
+
+
+
+MAP = 39804
+CARRIED = re.compile(r"a tattered dungeon map\s+\[\s*%d\] carried by (.+?)\. Room \[\s*(\d+)\]" % MAP)
+
+
+def maps_where(staff) -> list[str]:
+    said = staff.sync(f"owhere {MAP}")
+    return [line for line in said.splitlines() if "tattered dungeon map" in line]
+
+
+class MapItemSourceTests(unittest.TestCase):
+    def test_the_template_and_hooks(self) -> None:
+        are = (ROOT / "area" / "dungeon.are").read_text(encoding="latin-1")
+        block = are.split("#%d\n" % MAP, 1)[1].split("\n#", 1)[0]
+        self.assertIn("a tattered dungeon map~", block)
+        self.assertIn("\n28 0 AO\n", block, "an ITEM_MAP one takes and holds")
+        self.assertIn("\n0 0 0 0 0\n", block, "value[0] 0: save.c never writes it")
+        dungeon = src("dungeon.c")
+        strip = dungeon.split("static void dungeon_strip_keys(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("dungeon_map_item_strip( obj )", strip)
+        self.assertIn("dungeon_map_item_place( run->id, run->seed", dungeon)
+        death = dungeon.split("void dungeon_death(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("dungeon_map_item_strip_char( victim )", death)
+        self.assertIn("dungeon_map_item_found( victim, receiver )", death)
+        self.assertIn("dungeon_map_item_is( obj )", src("dungeon_loot.c"))
+        look = src("hyrule.c").split("bool hyrule_look_tool(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("dungeon_map_item_look( ch, argument )", look)
+        help_text = are.split("0 DUNGEON~", 1)[1].split("\n~\n", 1)[0]
+        self.assertIn("tattered dungeon map", help_text)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class MapItemLiveTests(unittest.TestCase):
+    """The tattered dungeon map: one carrier on floor 1 by the seed, found
+    for its killer, the floor whole while held (GMCP and LOOK MAP), as
+    walked when put away, each new floor whole, and crumbling on LEAVE, a
+    collapse and QUIT, gone at login."""
+
+    def test_the_tattered_map(self) -> None:
+        with LiveMud(clock="freeze", extra_env=ENV) as mud:
+            make(mud, "Zdtstaff", Levl=70, Room=HALL)
+            make(mud, "Zdtmort", Levl=12, Room=HALL, Wimpy=0)
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort:
+                mort.send_raw(bytes([IAC, DO, TELOPT_GMCP]))
+                gmcp_send(mort, "Core.Supports.Set", SUPPORTS)
+                login(staff, "Zdtstaff", PW)
+                login(mort, "Zdtmort", PW)
+                staff.must("dungeon on", "OPEN")
+
+                # The seed chooses the carrier: one, on floor 1, the same twice.
+                carriers = []
+                for _ in range(2):
+                    staff.must("dungeon seed 777", "seed 777")
+                    staff.must("dungeon start test 12", "Mind the stairs")
+                    found = maps_where(staff)
+                    self.assertEqual(len(found), 1, found)
+                    m = CARRIED.search(found[0])
+                    self.assertTrue(m, found)
+                    carriers.append(int(m.group(2)))
+                    staff.must("dungeon close", "closed")
+                self.assertEqual(carriers[0], carriers[1])
+                self.assertEqual(maps_where(staff), [], "a closed run takes its map")
+
+                # The mortal's run; the carrier's killer finds it.
+                staff.must("dungeon seed 778", "seed 778")
+                mort.must("dungeon start", "Mind the stairs")
+                run = run_of(staff)
+                f1 = floor_of(staff.must(f"dungeon stat {run}", "Run #"), 1)
+                lo = f1["entry"] - (f1["entry"] - LO) % 30
+                floor1 = set(range(lo, lo + f1["rooms"]))
+                m = CARRIED.search(maps_where(staff)[0])
+                self.assertTrue(m)
+                there = int(m.group(2))
+                self.assertIn(there, floor1)
+                staff.must("set char zdtmort hp 30000", "Hit Points on")
+                staff.must("restore zdtmort", "restored.")
+                staff.must("set char zdtmort hitroll 100", "hitroll set to 100")
+                staff.must("set char zdtmort damroll 50", "damroll set to 50")
+                staff.must("set skill zdtmort 'hand to hand' 100", "100")
+                staff.sync(f"goto {there}")
+                for n in range(1, 7):
+                    staff.sync(f"set char {n}.foe hp 1")
+                    staff.sync(f"restore {n}.foe")
+                staff.must(f"transfer zdtmort {there}", "")
+                staff.sync(f"goto {HALL}")
+                mark = len(mort.transcript)
+                mort.heard(mark)
+                for _ in range(8):
+                    left = maps_where(staff)
+                    if left and "carried by" in left[0]:
+                        mark = len(mort.transcript)
+                        mort.sync("kill foe")
+                        for _ in range(20):
+                            if "is DEAD" in mort.heard(mark):
+                                break
+                            advance(staff, rounds=1)
+                    else:
+                        break
+                said = mort.heard(0)
+                self.assertIn("Found for you: a tattered dungeon map.", said)
+                # Autoloot may have taken it already; else GET it from its corpse.
+                for n in range(1, 8):
+                    if "carried by Zdtmort" in "".join(maps_where(staff)):
+                        break
+                    mort.sync(f"get map {n}.corpse")
+                self.assertIn("carried by Zdtmort", "".join(maps_where(staff)))
+
+                # Held: the floor whole, over GMCP and in LOOK MAP.
+                mark = len(messages(mort))
+                mort.must("hold map", "tattered dungeon map")
+                mort.sync("look")
+                whole = since(mort, mark, "Dungeon.Map")
+                self.assertTrue(whole, since(mort, mark))
+                floor = whole[-1][1]
+                self.assertTrue(floor["whole"])
+                self.assertEqual({r["num"] for r in floor["rooms"]}, floor1)
+                stair = next(r for r in floor["rooms"] if r["num"] == f1["stairs"])
+                self.assertEqual(stair["kind"], "stairs")
+                self.assertTrue(all("exits" in r for r in floor["rooms"]))
+                sketch = mort.sync("look map")
+                self.assertIn("A tattered map of floor 1 of 4", sketch)
+                self.assertIn("[@]", sketch)
+                self.assertIn("[v]", sketch)
+                self.assertIn("[E]", sketch)
+                self.assertTrue(all(len(line) <= 80 for line in sketch.splitlines()), sketch)
+                self.assertIn("A tattered map of floor 1", mort.sync("read map"))
+                mort.must("screenreader on", "")
+                spoken = mort.sync("look map")
+                self.assertIn("The stair down:", spoken)
+                self.assertNotIn("[@]", spoken)
+                mort.must("screenreader off", "")
+
+                # Put away: the floor as walked again.
+                mark = len(messages(mort))
+                mort.must("remove map", "tattered dungeon map")
+                mort.sync("look")
+                walked = since(mort, mark, "Dungeon.Map")[-1][1]
+                self.assertFalse(walked["whole"])
+                self.assertEqual({r["num"] for r in walked["rooms"] if r["visited"]},
+                                 {f1["entry"], there})
+                self.assertTrue(all(r["kind"] in SPECIAL for r in walked["rooms"]
+                                    if not r["visited"]))
+
+                # Held down the stair: floor 2 whole on arrival.
+                mort.must("hold map", "tattered dungeon map")
+                staff.sync(f"goto {f1['entry']}")
+                staff.must("dungeon clear all", "slain")
+                staff.sync(f"goto {HALL}")
+                staff.must(f"transfer zdtmort {f1['stairs']}", "")
+                mort.sync("look")
+                mark = len(messages(mort))
+                mort.sync("down")
+                f2 = floor_of(staff.must(f"dungeon stat {run}", "Run #"), 2)
+                arrival = since(mort, mark, "Dungeon.Map")[-1][1]
+                self.assertEqual(arrival["floor"], 2)
+                self.assertTrue(arrival["whole"])
+                self.assertEqual(len(arrival["rooms"]), f2["rooms"])
+
+                # LEAVE: it crumbles; nothing of it is left anywhere.
+                said = mort.must("dungeon leave", "warden's hall")
+                self.assertIn("crumbles to dust", said)
+                self.assertNotIn("tattered", mort.sync("inventory"))
+                self.assertEqual(maps_where(staff), [])
+
+                # A collapse: a map in hand crumbles with the run (staff's own
+                # test run: the mortal's wait is not refunded after a LEAVE).
+                staff.must("dungeon start test 12", "Mind the stairs")
+                staff.must("load obj %d" % MAP, "tattered dungeon map")
+                staff.must("hold map", "tattered dungeon map")
+                said = staff.must("dungeon close", "closed")
+                self.assertIn("crumbles to dust", said)
+                self.assertNotIn("tattered", staff.sync("inventory"))
+                self.assertEqual(maps_where(staff), [])
+
+                # QUIT with one: it is never saved, so gone at the next login.
+                staff.must("load obj %d" % MAP, "tattered dungeon map")
+                staff.must("give map zdtmort", "tattered dungeon map")
+                self.assertIn("tattered", mort.sync("inventory"))
+                mort.sync("save")
+                mort.send("quit")
+                self.assertTrue(mort.wait_closed(30))
+            with mud.connect(timeout=120) as mort:
+                login(mort, "Zdtmort", PW)
+                self.assertNotIn("tattered", mort.sync("inventory"))
 
 
 if __name__ == "__main__":

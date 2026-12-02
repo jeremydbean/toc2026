@@ -295,6 +295,8 @@ the package asks for them with `"Dungeon 1"` in `Core.Supports`). Rooms
 40000-59999 are never fogged, and any left in a profile are swept at start,
 connect and exit. Formats: `wiki/game-client-guide.md`, "Random Dungeon
 Floors"; played in `tests/mudlet_dungeon_spec.lua`.
+A floor sent `"whole": true` (the tattered dungeon map held) links every
+room it names; put away, the next whole map drops the rooms not walked.
 
 ### Cooldowns sent once
 

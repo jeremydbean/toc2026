@@ -31,6 +31,10 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     death: DUNGEON RETURN takes you back, from anywhere a recall would
     work.  If everyone is out, the dungeon collapses in five minutes; a
     run lasts at most 90 minutes.  A vault key stays in its run.
+  - One creature of the first floor carries a tattered dungeon map, found
+    for whoever kills it.  Held, it shows every floor of its run whole on
+    the Mudlet map; LOOK MAP or READ MAP draws the floor you stand on.  It
+    stays in its run: it crumbles when you leave, die there, or log out.
 
 See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER
 ~
@@ -378,6 +382,14 @@ E
 light shaft pale home~
 It is the way home.  DUNGEON LEAVE takes you up it to the hall.
 ~
+#39804
+map tattered dungeon~
+a tattered dungeon map~
+A tattered dungeon map lies here, curling at the edges.~
+paper~
+28 0 AO
+0 0 0 0 0
+1 1 0 P
 #39820
 dungeon weapon~
 a dungeon weapon~

@@ -81,6 +81,13 @@ is `num`, `name`, `x`, `y`, `z`, `environment`, `kind` (`room`, `entry`,
 `exits` and `doors`. `Room.Info` for a dungeon room then carries `map` with the
 same area and square. Source: `src/dungeon_map.c`.
 
+One creature of each run's first floor carries a tattered dungeon map. While
+you hold it, every floor of that run is sent whole (`"whole": true` on
+`Dungeon.Map` and in `Room.Info`'s `map`: every room with its exits, the stair
+and vaults marked); put away, the floor as walked comes back. `LOOK MAP` or
+`READ MAP` draws the floor in text for any client (a screen reader hears it in
+words). It never leaves its run.
+
 ### Screen Readers And Notes
 
 `screenreader` in the game takes out colour, lines drawn only to decorate and

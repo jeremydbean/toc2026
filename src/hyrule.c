@@ -20,6 +20,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "dungeon_loot.h"
+#include "dungeon_map.h"
 #include "magic.h"
 
 extern const char *dir_name[];
@@ -685,6 +686,9 @@ bool hyrule_look_tool( CHAR_DATA *ch, char *argument )
 
     if ( ch == NULL || argument == NULL || argument[0] == '\0' )
         return false;
+    /* A random dungeon's tattered map draws its floor (dungeon_map.c). */
+    if ( dungeon_map_item_look( ch, argument ) )
+        return true;
     obj = get_obj_carry( ch, argument );
     if ( obj == NULL )
         obj = get_obj_here( ch, argument );

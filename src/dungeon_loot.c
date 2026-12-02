@@ -39,6 +39,7 @@
 #include "dungeon.h"
 #include "dungeon_rules.h"
 #include "dungeon_loot.h"
+#include "dungeon_map.h"     /* phase 3a: the tattered map is personal too */
 #include "db.h"
 #include "numparse.h"
 
@@ -2458,6 +2459,7 @@ static bool dl_personal( const OBJ_DATA *obj )
 {
     return obj != NULL && obj->owner != NULL && obj->owner[0] != '\0'
         && ( dungeon_loot_item( obj ) || dungeon_gem_object( obj )
+          || dungeon_map_item_is( obj )      /* phase 3a: the tattered map */
           || ( obj->pIndexData != NULL
             && ( obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_POTION
               || obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_SCROLL ) ) );

@@ -2244,7 +2244,9 @@ end
 -- change every run: they are never fogged, never kept aside, and any left
 -- over (Mudlet closed mid-run, an older package) are swept at start, at
 -- connect and at exit. Nothing here prints: a screen reader hears nothing
--- new.
+-- new. Holding the tattered dungeon map, the game sends each floor whole
+-- ("whole": true, every room with its exits); put away, the floor as
+-- walked, and the whole Dungeon.Map takes off the rooms it no longer names.
 local DUNGEON_LO, DUNGEON_HI = 40000, 59999
 local DUNGEON_AREA = "^Dungeon %d+%-%d+$"
 local DUNGEON_MARK = { entry = "E", stairs = "v", vault = "V", shrine = "S", boss = "B" }
@@ -2313,14 +2315,17 @@ local function drawDungeonRoom(state, r)
   if setRoomChar then pcall(setRoomChar, roomId, DUNGEON_MARK[r.kind] or "") end
   local old = state.rooms[roomId]
   -- A room once entered stays entered, whatever a later message says.
-  if old and old.visited and not r.visited then r.exits, r.doors, r.visited = old.exits, old.doors, true end
+  if old and old.visited and not r.visited then
+    r.visited, r.exits, r.doors = true, r.exits or old.exits, r.doors or old.doors
+  end
   state.rooms[roomId] = r
 end
 
 local function linkDungeon(state)
   for roomId, r in pairs(state.rooms) do
-    if r.visited and roomExistsSafe(roomId) then
-      linkKnownExits(roomId, type(r.exits) == "table" and r.exits or {})
+    -- A room entered, or any room of a floor the tattered map shows whole.
+    if type(r.exits) == "table" and roomExistsSafe(roomId) then
+      linkKnownExits(roomId, r.exits)
       markDoors(roomId, r.doors)
     end
   end

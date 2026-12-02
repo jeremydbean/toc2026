@@ -42,6 +42,7 @@
 #include "dungeon.h"
 #include "dungeon_rules.h"
 #include "dungeon_loot.h"   /* wave B: loot and gems */
+#include "dungeon_map.h"    /* phase 3a: maps (the hook block at the end) */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -1513,6 +1514,8 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
     }
     fl->trash_total = placed;
     fl->trash_dead = 0;
+    if ( f == 0 )   /* phase 3a: the tattered map, to one of them */
+        dungeon_map_item_place( run->id, run->seed, fl->room, fl->layout.count );
 
     /* The guardian holds the stair (or the boss's door), and may carry the
        vault key; otherwise it lies somewhere on the floor. */
@@ -1586,6 +1589,8 @@ static void dungeon_strip_keys( OBJ_DATA *list )
         next = obj->next_content;
         if ( obj->contains != NULL )
             dungeon_strip_keys( obj->contains );
+        if ( dungeon_map_item_strip( obj ) )        /* phase 3a: the map too */
+            continue;
         if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_KEY )
             extract_obj( obj );
     }
@@ -2171,6 +2176,7 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
             char fields[96];
 
             m->died = true;
+            dungeon_map_item_strip_char( victim );  /* phase 3a: it never leaves */
             snprintf( fields, sizeof(fields), "member=%d floor=%d", m->serial, run->current + 1 );
             dungeon_log_event( run->id, "death", fields );
         }
@@ -2193,6 +2199,7 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
 
         if ( receiver != NULL && IS_NPC(receiver) && receiver->master != NULL )
             receiver = receiver->master;
+        dungeon_map_item_found( victim, receiver );     /* phase 3a */
         {
             /* Wave B: the kill, by the killer's serial. */
             char fields[160];
@@ -3742,9 +3749,11 @@ const DTUNE_TABLE *dungeon_tuning_table( void )
 }
 
 /* ===================================== phase 3a hook: Mudlet floor maps */
-/* dungeon_map.c draws a floor on a client's map (its GMCP messages)
-   and reads it only through these two; nothing else here knows of it. */
-#include "dungeon_map.h"
+/* dungeon_map.c draws a floor on a client's map (its GMCP messages) and
+   keeps the tattered dungeon map; it reads the run only through these.
+   Elsewhere here, one line each: dungeon_strip_keys strips the map too,
+   dungeon_make_floor gives floor 1's to an enemy, dungeon_death strips a
+   dying member's and marks a carrier's for its killer. */
 
 bool dungeon_map_floor( const ROOM_INDEX_DATA *room, DUNGEON_MAP_FLOOR *out )
 {
@@ -3768,4 +3777,10 @@ bool dungeon_map_floor( const ROOM_INDEX_DATA *room, DUNGEON_MAP_FLOOR *out )
 bool dungeon_map_run_live( int run_id )
 {
     return run_id > 0 && dungeon_run_by_id( run_id ) != NULL;
+}
+
+bool dungeon_map_trash_of( const CHAR_DATA *mob, int run_id )
+{
+    return mob != NULL && IS_NPC(mob) && mob->dungeon_tag != 0
+        && DTAG_ID( mob->dungeon_tag ) == run_id && DTAG_ROLE( mob->dungeon_tag ) == DROLE_TRASH;
 }

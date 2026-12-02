@@ -1949,6 +1949,7 @@ void gmcp_send_room( DESCRIPTOR_DATA *d )
         int y;
         int z;
         char dungeon_area[48];
+        bool whole = false;
 
         if ( hyrule_map_place( room, &level, &x, &y, &z ) )
         {
@@ -1960,11 +1961,12 @@ void gmcp_send_room( DESCRIPTOR_DATA *d )
         /* A random dungeon's floor: its own map area, "Dungeon <run>-<floor>",
            for a client that takes the floor maps (dungeon_map.c). */
         else if ( dungeon_map_place( d, room, dungeon_area, sizeof(dungeon_area),
-                                     &x, &y, &z ) )
+                                     &x, &y, &z, &whole ) )
         {
             toc_strlcat( json, ",\"map\":{\"area\":", sizeof(json) );
             gmcp_json_append_quoted( json, sizeof(json), dungeon_area );
-            snprintf( number, sizeof(number), ",\"x\":%d,\"y\":%d,\"z\":%d}", x, y, z );
+            snprintf( number, sizeof(number), ",\"x\":%d,\"y\":%d,\"z\":%d%s}", x, y, z,
+                      whole ? ",\"whole\":true" : "" );
             toc_strlcat( json, number, sizeof(json) );
         }
     }

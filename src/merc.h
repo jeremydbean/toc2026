@@ -850,6 +850,7 @@ struct  descriptor_data
     bool                gmcp_dungeon;
     int                 dungeon_map_run;
     int                 dungeon_map_floor;
+    bool                dungeon_map_whole;  /* that floor sent whole (a held map) */
     /* A GMCP Char.Login in progress (comm.c): 1 the account was typed for
        the player, 2 the password; the password waits here only between. */
     sh_int              gmcp_login_state;

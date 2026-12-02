@@ -39,9 +39,38 @@ bool  dungeon_map_run_live   ( int run_id );
 
 /* dungeon_map.c: gmcp_send_room calls these. */
 /* Room.Info's "map" for a dungeon room, for a client that takes the maps. */
+/* *whole: the character holds this run's map (the client is told, so a
+   map taken up or put away changes Room.Info and the floor is sent again). */
 bool  dungeon_map_place      ( const DESCRIPTOR_DATA *d, const ROOM_INDEX_DATA *room,
-                               char *area, size_t size, int *x, int *y, int *z );
+                               char *area, size_t size, int *x, int *y, int *z,
+                               bool *whole );
 /* After a Room.Info went out: End, Map or Room as the floor needs. */
 void  dungeon_map_room_sent  ( DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room );
+
+/* ------------------------------------------- the tattered dungeon map */
+/* One ordinary enemy of each run's first floor carries it (owner,
+   2026-12-02): ITEM_MAP, value[0] 0 so save.c never writes it, value[1]
+   the run it maps. Held, every floor of that run is shown whole; LOOK or
+   READ draws the floor stood on. It crumbles when it would leave the run. */
+#define OBJ_VNUM_DUNGEON_MAP    39804
+#define DRNG_MAP                4u      /* its own stream: no other roll moves */
+
+/* dungeon.c's hook block: whether a creature is one of a run's ordinary
+   enemies. */
+bool  dungeon_map_trash_of   ( const CHAR_DATA *mob, int run_id );
+
+bool  dungeon_map_item_is    ( const OBJ_DATA *obj );
+/* dungeon_make_floor, first floor: the map to one ordinary enemy. */
+void  dungeon_map_item_place ( int run_id, uint32_t seed, ROOM_INDEX_DATA *const *rooms,
+                               int count );
+/* dungeon_death: the carrier's map is the killer's to take. */
+void  dungeon_map_item_found ( CHAR_DATA *victim, CHAR_DATA *receiver );
+/* A map crumbles (with a line to whoever holds it) and is extracted; true
+   when obj was one. dungeon_strip_keys asks it of everything it strips. */
+bool  dungeon_map_item_strip ( OBJ_DATA *obj );
+/* Every map a character carries, at any depth (a death in the run). */
+void  dungeon_map_item_strip_char ( CHAR_DATA *ch );
+/* LOOK and READ (hyrule_look_tool): the floor drawn; true when handled. */
+bool  dungeon_map_item_look  ( CHAR_DATA *ch, char *argument );
 
 #endif /* DUNGEON_MAP_H */

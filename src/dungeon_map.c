@@ -36,6 +36,15 @@
  * Which rooms a character has entered is kept here by name, a record per
  * character, for the floor they are on: a link lost and found again, a
  * death and DUNGEON RETURN keep it; a new floor starts it afresh.
+ *
+ * The tattered dungeon map (owner, 2026-12-02; the end of this file): one
+ * ordinary enemy of the first floor carries it, found for its killer. Held
+ * by anyone in its run, each floor is sent whole ("whole": true, every room
+ * with its exits, the stair and the vaults marked) instead of as walked;
+ * LOOK MAP or READ MAP draws the floor stood on, in at most 80 columns, or
+ * says it in words to a screen reader. It is never saved (an ITEM_MAP whose
+ * value[0] is 0, save.c) and crumbles whenever it would leave its run:
+ * LEAVE, a collapse, a death there, login (dungeon_strip_keys's paths).
  */
 #include <stdio.h>
 #include <string.h>
@@ -43,6 +52,7 @@
 #include "merc.h"
 #include "dstring.h"
 #include "telnet_proto.h"
+#include "dungeon.h"
 #include "dungeon_map.h"
 
 #define DMAP_RECORDS   ( 4 * 128 )     /* a party of four in every run slot */
@@ -55,6 +65,7 @@ typedef struct dmap_record
     int           floor;                /* 0-based */
     uint32_t      visited;              /* a bit a room index */
     bool          stairs_found;
+    bool          whole;                /* holding this run's map, now */
     unsigned long used;
 } DMAP_RECORD;
 
@@ -96,11 +107,10 @@ static DMAP_RECORD *dmap_record( const char *name, int run_id, int floor )
             if ( dmap_records[i].name[0] == '\0'
             ||   !dungeon_map_run_live( dmap_records[i].run_id ) )
                 spare = &dmap_records[i];
-        for ( i = 0; i < DMAP_RECORDS && spare == NULL; i++ )
-            if ( spare == NULL || dmap_records[i].used < spare->used )
-                spare = &dmap_records[i];
         if ( spare == NULL )
-            spare = &dmap_records[0];
+            for ( i = 0; i < DMAP_RECORDS; i++ )
+                if ( spare == NULL || dmap_records[i].used < spare->used )
+                    spare = &dmap_records[i];
         memset( spare, 0, sizeof(*spare) );
         toc_strlcpy( spare->name, name, sizeof(spare->name) );
         spare->run_id = -1;
@@ -140,7 +150,7 @@ static bool dmap_seen_kind( const DUNGEON_MAP_FLOOR *fl, int i )
 static const char *dmap_kind( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec, int i )
 {
     if ( dmap_is_stairs( fl, i ) )
-        return fl->last ? "boss" : rec->stairs_found ? "stairs" : "room";
+        return fl->last ? "boss" : rec->stairs_found || rec->whole ? "stairs" : "room";
     if ( i == fl->layout->entry )
         return "entry";
     if ( dmap_is_vault( fl, i ) )
@@ -167,7 +177,7 @@ static bool dmap_seen( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec, int 
 
 static bool dmap_shown( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec, int i )
 {
-    return ( rec->visited & dmap_bit( i ) ) != 0 || dmap_seen( fl, rec, i );
+    return rec->whole || ( rec->visited & dmap_bit( i ) ) != 0 || dmap_seen( fl, rec, i );
 }
 
 /* An exit the map may draw: as Room.Info's, and the stair down only once
@@ -179,7 +189,7 @@ static const EXIT_DATA *dmap_exit( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECOR
 
     if ( pexit == NULL || pexit->u1.to_room == NULL || IS_SET(pexit->exit_info, EX_SECRET) )
         return NULL;
-    if ( d == DIR_DOWN && dmap_is_stairs( fl, i ) && !rec->stairs_found )
+    if ( d == DIR_DOWN && dmap_is_stairs( fl, i ) && !rec->stairs_found && !rec->whole )
         return NULL;
     return pexit;
 }
@@ -199,7 +209,7 @@ static bool dmap_room_json( DString *out, const DUNGEON_MAP_FLOOR *fl,
       && dstring_append_cstr( out, ",\"kind\":" )
       && gmcp_json_quote_onto( out, dmap_kind( fl, rec, i ) )
       && dstring_append_cstr( out, visited ? ",\"visited\":true" : ",\"visited\":false" );
-    if ( ok && visited )
+    if ( ok && ( visited || rec->whole ) )
     {
         ok = dstring_append_cstr( out, ",\"exits\":{" );
         for ( first = true, d = 0; ok && d < 10; d++ )
@@ -230,13 +240,15 @@ static bool dmap_room_json( DString *out, const DUNGEON_MAP_FLOOR *fl,
 }
 
 /* The head both messages share: run, floor, (floors and name), area, here. */
-static bool dmap_head( DString *out, const DUNGEON_MAP_FLOOR *fl, int here, bool whole )
+static bool dmap_head( DString *out, const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec,
+                       int here, bool whole )
 {
     char area[48];
 
     dmap_area( fl->run_id, fl->floor + 1, area, sizeof(area) );
     return dstring_printf( out, "{\"run\":%d,\"floor\":%d", fl->run_id, fl->floor + 1 )
-        && ( !whole || ( dstring_printf( out, ",\"floors\":%d,\"name\":", fl->floors )
+        && ( !whole || ( dstring_printf( out, ",\"floors\":%d,\"whole\":%s,\"name\":",
+                                         fl->floors, rec->whole ? "true" : "false" )
                          && gmcp_json_quote_onto( out, fl->name ) ) )
         && dstring_append_cstr( out, ",\"area\":" )
         && gmcp_json_quote_onto( out, area )
@@ -261,7 +273,7 @@ static bool dmap_send_map( DESCRIPTOR_DATA *d, const DUNGEON_MAP_FLOOR *fl,
     int i;
 
     dstring_init_limit( &out, DMAP_JSON_MAX );
-    ok = dmap_head( &out, fl, here, true );
+    ok = dmap_head( &out, fl, rec, here, true );
     for ( i = 0; ok && i < fl->layout->count; i++ )
     {
         if ( fl->rooms[i] == NULL || !dmap_shown( fl, rec, i ) )
@@ -281,7 +293,7 @@ static bool dmap_send_room( DESCRIPTOR_DATA *d, const DUNGEON_MAP_FLOOR *fl,
     int dir;
 
     dstring_init_limit( &out, DMAP_JSON_MAX );
-    ok = dmap_head( &out, fl, here, false ) && dmap_room_json( &out, fl, rec, fl->index );
+    ok = dmap_head( &out, fl, rec, here, false ) && dmap_room_json( &out, fl, rec, fl->index );
     for ( dir = 0; ok && dir < 4; dir++ )
     {
         int j = fl->layout->room[fl->index].exits[dir];
@@ -304,6 +316,7 @@ static void dmap_send_end( DESCRIPTOR_DATA *d, const char *reason )
     telnet_send_gmcp( d, "Dungeon.End", json );
     d->dungeon_map_run = 0;
     d->dungeon_map_floor = 0;
+    d->dungeon_map_whole = false;
 }
 
 static bool dmap_client( const DESCRIPTOR_DATA *d )
@@ -311,15 +324,18 @@ static bool dmap_client( const DESCRIPTOR_DATA *d )
     return d != NULL && d->gmcp_enabled && d->gmcp_dungeon && d->connected == CON_PLAYING;
 }
 
+static bool dmap_holds( const CHAR_DATA *ch, int run_id );
+
 bool dungeon_map_place( const DESCRIPTOR_DATA *d, const ROOM_INDEX_DATA *room,
-                        char *area, size_t size, int *x, int *y, int *z )
+                        char *area, size_t size, int *x, int *y, int *z, bool *whole )
 {
     DUNGEON_MAP_FLOOR fl;
     char name[48];
 
     if ( !dmap_client( d ) || area == NULL || size == 0 || x == NULL || y == NULL || z == NULL
-    ||   !dungeon_map_floor( room, &fl ) )
+    ||   whole == NULL || !dungeon_map_floor( room, &fl ) )
         return false;
+    *whole = d->character != NULL && dmap_holds( d->character, fl.run_id );
     /* Into a buffer of a known size, then copied: the caller's may be any. */
     dmap_area( fl.run_id, fl.floor + 1, name, sizeof(name) );
     toc_strlcpy( area, name, size );
@@ -350,17 +366,275 @@ void dungeon_map_room_sent( DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room )
         return;
 
     rec->visited |= dmap_bit( fl.index );
+    rec->whole = dmap_holds( ch, fl.run_id );
     if ( dmap_is_stairs( &fl, fl.index ) && !fl.last && room->exit[DIR_DOWN] != NULL )
         rec->stairs_found = true;
 
-    if ( d->dungeon_map_run == 0 )
+    /* No map of this floor yet, or the tattered map taken up or put away:
+       the floor whole (or as walked) again. */
+    if ( d->dungeon_map_run == 0 || d->dungeon_map_whole != rec->whole )
     {
         if ( dmap_send_map( d, &fl, rec, room->vnum ) )
         {
             d->dungeon_map_run = fl.run_id;
             d->dungeon_map_floor = fl.floor + 1;
+            d->dungeon_map_whole = rec->whole;
         }
     }
     else
         dmap_send_room( d, &fl, rec, room->vnum );
+}
+
+/* ============================================ the tattered dungeon map */
+
+bool dungeon_map_item_is( const OBJ_DATA *obj )
+{
+    return obj != NULL && obj->pIndexData != NULL
+        && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_MAP;
+}
+
+static bool dmap_holds( const CHAR_DATA *ch, int run_id )
+{
+    const OBJ_DATA *obj = ch != NULL ? get_eq_char( ch, WEAR_HOLD ) : NULL;
+
+    return dungeon_map_item_is( obj ) && obj->value[1] == run_id;
+}
+
+/* One ordinary enemy, chosen on the map's own stream of the run's seed:
+   the same seed, the same carrier, whatever else is rolled. */
+void dungeon_map_item_place( int run_id, uint32_t seed, ROOM_INDEX_DATA *const *rooms,
+                             int count )
+{
+    OBJ_INDEX_DATA *proto = get_obj_index( OBJ_VNUM_DUNGEON_MAP );
+    CHAR_DATA *mob;
+    DRNG r;
+    int i, n = 0, pick;
+
+    if ( proto == NULL || rooms == NULL )
+        return;
+    for ( i = 0; i < count; i++ )
+        for ( mob = rooms[i] != NULL ? rooms[i]->people : NULL; mob != NULL;
+              mob = mob->next_in_room )
+            if ( dungeon_map_trash_of( mob, run_id ) )
+                n++;
+    if ( n == 0 )
+        return;
+    drng_seed( &r, seed, DRNG_MAP, 0 );
+    pick = drng_range( &r, 0, n - 1 );
+    for ( i = 0; i < count; i++ )
+        for ( mob = rooms[i] != NULL ? rooms[i]->people : NULL; mob != NULL;
+              mob = mob->next_in_room )
+            if ( dungeon_map_trash_of( mob, run_id ) && pick-- == 0 )
+            {
+                OBJ_DATA *map = create_object( proto, 0 );
+
+                map->value[0] = 0;          /* never saved (save.c) */
+                map->value[1] = run_id;
+                obj_to_char( map, mob );
+                return;
+            }
+}
+
+void dungeon_map_item_found( CHAR_DATA *victim, CHAR_DATA *receiver )
+{
+    OBJ_DATA *obj;
+
+    if ( victim == NULL || receiver == NULL || IS_NPC(receiver) || receiver->name == NULL )
+        return;
+    for ( obj = victim->carrying; obj != NULL; obj = obj->next_content )
+        if ( dungeon_map_item_is( obj ) )
+        {
+            /* Personal, as every drop: its finder's to take (dungeon_loot.c). */
+            free_string( obj->owner );
+            obj->owner = str_dup( receiver->name );
+            act( "Found for you: $p.", receiver, obj, NULL, TO_CHAR );
+        }
+}
+
+bool dungeon_map_item_strip( OBJ_DATA *obj )
+{
+    if ( !dungeon_map_item_is( obj ) )
+        return false;
+    if ( obj->carried_by != NULL && !IS_NPC(obj->carried_by) )
+        act( "$p crumbles to dust: it was a map of a place you have left.",
+             obj->carried_by, obj, NULL, TO_CHAR );
+    extract_obj( obj );
+    return true;
+}
+
+static void dmap_strip_list( OBJ_DATA *list )
+{
+    OBJ_DATA *obj, *next;
+
+    for ( obj = list; obj != NULL; obj = next )
+    {
+        next = obj->next_content;
+        if ( obj->contains != NULL )
+            dmap_strip_list( obj->contains );
+        dungeon_map_item_strip( obj );
+    }
+}
+
+void dungeon_map_item_strip_char( CHAR_DATA *ch )
+{
+    if ( ch != NULL )
+        dmap_strip_list( ch->carrying );
+}
+
+/* The symbol a room is drawn with. */
+static char dmap_symbol( const DUNGEON_MAP_FLOOR *fl, int i, int here )
+{
+    if ( i == here )
+        return '@';
+    if ( dmap_is_stairs( fl, i ) )
+        return fl->last ? 'B' : 'v';
+    if ( i == fl->layout->entry )
+        return 'E';
+    if ( dmap_is_vault( fl, i ) )
+        return 'V';
+    if ( fl->layout->room[i].feature == DFEAT_SHRINE )
+        return 'S';
+    return ' ';
+}
+
+/* "3 east and 2 south of you", or "here". */
+static void dmap_where( int dx, int dy, char *buf, size_t size )
+{
+    char ew[32] = "", ns[32] = "";
+
+    if ( dx != 0 )
+        snprintf( ew, sizeof(ew), "%d %s", dx < 0 ? -dx : dx, dx < 0 ? "west" : "east" );
+    if ( dy != 0 )
+        snprintf( ns, sizeof(ns), "%d %s", dy < 0 ? -dy : dy, dy < 0 ? "north" : "south" );
+    if ( dx == 0 && dy == 0 )
+        toc_strlcpy( buf, "where you stand", size );
+    else
+        snprintf( buf, size, "%s%s%s of you", ew, ew[0] != '\0' && ns[0] != '\0' ? " and " : "",
+                  ns );
+}
+
+/* A screen reader: the floor in words, nearest things first in reading
+   order -- the stair or the boss, then vaults and shrines. */
+static void dmap_say( const DUNGEON_MAP_FLOOR *fl, DString *out )
+{
+    const DLAYOUT *l = fl->layout;
+    const DLAYOUT_ROOM *me = &l->room[fl->index];
+    char where[80];
+    int i;
+
+    dstring_printf( out, "The map shows floor %d of %d of %s: %d rooms.  ", fl->floor + 1,
+                    fl->floors, fl->name, l->count );
+    for ( i = 0; i < l->count; i++ )
+    {
+        const char *what = dmap_is_stairs( fl, i ) ? ( fl->last ? "The boss's chamber"
+                                                                 : "The stair down" )
+                         : dmap_is_vault( fl, i ) ? "A vault"
+                         : l->room[i].feature == DFEAT_SHRINE ? "A shrine"
+                         : i == l->entry ? "The entry" : NULL;
+
+        if ( what == NULL )
+            continue;
+        dmap_where( l->room[i].x - me->x, l->room[i].y - me->y, where, sizeof(where) );
+        dstring_printf( out, "%s: %s.  ", what, where );
+    }
+    dstring_append_cstr( out, "\n\r" );
+}
+
+/* The floor as a sketch: a room is [x], a way east '-', south '|', a
+   locked door '+'. Eight rooms across at most: 34 columns. */
+static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
+{
+    const DLAYOUT *l = fl->layout;
+    int cell[DLAYOUT_MAX_GRID][DLAYOUT_MAX_GRID];
+    int x, y, i, minx = DLAYOUT_MAX_GRID, maxx = -1, miny = DLAYOUT_MAX_GRID, maxy = -1;
+    char line[96];
+
+    for ( y = 0; y < DLAYOUT_MAX_GRID; y++ )
+        for ( x = 0; x < DLAYOUT_MAX_GRID; x++ )
+            cell[y][x] = -1;
+    for ( i = 0; i < l->count; i++ )
+    {
+        x = l->room[i].x;
+        y = l->room[i].y;
+        if ( x < 0 || y < 0 || x >= DLAYOUT_MAX_GRID || y >= DLAYOUT_MAX_GRID )
+            continue;
+        cell[y][x] = i;
+        minx = UMIN( minx, x );
+        maxx = UMAX( maxx, x );
+        miny = UMIN( miny, y );
+        maxy = UMAX( maxy, y );
+    }
+    dstring_printf( out, "A tattered map of floor %d of %d of %s:\n\r\n\r", fl->floor + 1,
+                    fl->floors, fl->name );
+    for ( y = miny; y <= maxy; y++ )
+    {
+        size_t n = 0;
+
+        /* The rooms and the ways east. */
+        line[n++] = ' ';
+        line[n++] = ' ';
+        for ( x = minx; x <= maxx && n + 5 < sizeof(line); x++ )
+        {
+            int k = cell[y][x], e = k >= 0 ? l->room[k].exits[1] : -1;
+            bool door = e >= 0 && ( dmap_is_vault( fl, k ) || dmap_is_vault( fl, e ) );
+
+            line[n++] = k >= 0 ? '[' : ' ';
+            line[n++] = k >= 0 ? dmap_symbol( fl, k, fl->index ) : ' ';
+            line[n++] = k >= 0 ? ']' : ' ';
+            line[n++] = e < 0 ? ' ' : door ? '+' : '-';
+        }
+        while ( n > 0 && line[n - 1] == ' ' )
+            n--;
+        line[n] = '\0';
+        dstring_printf( out, "%s\n\r", line );
+        if ( y == maxy )
+            break;
+        /* The ways south. */
+        n = 0;
+        line[n++] = ' ';
+        line[n++] = ' ';
+        for ( x = minx; x <= maxx && n + 5 < sizeof(line); x++ )
+        {
+            int k = cell[y][x], s = k >= 0 ? l->room[k].exits[2] : -1;
+            bool door = s >= 0 && ( dmap_is_vault( fl, k ) || dmap_is_vault( fl, s ) );
+
+            line[n++] = ' ';
+            line[n++] = s < 0 ? ' ' : door ? '+' : '|';
+            line[n++] = ' ';
+            line[n++] = ' ';
+        }
+        while ( n > 0 && line[n - 1] == ' ' )
+            n--;
+        line[n] = '\0';
+        dstring_printf( out, "%s\n\r", line );
+    }
+    dstring_printf( out, "\n\r  @ you  E entry  %s  V vault  S shrine  + a locked door\n\r",
+                    fl->last ? "B the boss" : "v the stair down" );
+}
+
+bool dungeon_map_item_look( CHAR_DATA *ch, char *argument )
+{
+    DUNGEON_MAP_FLOOR fl;
+    OBJ_DATA *obj;
+    DString out;
+
+    if ( ch == NULL || argument == NULL || argument[0] == '\0' )
+        return false;
+    if ( ( obj = get_obj_carry( ch, argument ) ) == NULL )
+        obj = get_obj_here( ch, argument );
+    if ( !dungeon_map_item_is( obj ) )
+        return false;
+    if ( !dungeon_map_floor( ch->in_room, &fl ) || fl.run_id != obj->value[1] )
+    {
+        act( "$p shows halls you are not in; here it is no use.", ch, obj, NULL, TO_CHAR );
+        return true;
+    }
+    dstring_init_limit( &out, DSTRING_OUTPUT_MAX );
+    if ( !IS_NPC(ch) && ch->pcdata != NULL && ch->pcdata->screenreader )
+        dmap_say( &fl, &out );
+    else
+        dmap_draw( &fl, &out );
+    page_to_char( dstring_cstr( &out ), ch );
+    dstring_free( &out );
+    return true;
 }
