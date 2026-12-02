@@ -535,7 +535,7 @@ class LiveMud:
         self._launch()
         return self
 
-    def _launch(self, wait_for_boot: bool = False) -> None:
+    def _launch(self) -> None:
         binary = find_binary()
         assert binary is not None, "no server binary; check skip_reason() first"
 
@@ -593,7 +593,7 @@ class LiveMud:
         finally:
             output.close()
         self._wait_for_port()
-        if wait_for_boot:
+        if getattr(self, "_boot_wait", False):
             # Only restart() waits for the whole boot: the connection
             # guard's tests (test_connection_guard) are written around a
             # client that knocks while the world is still booting, and
@@ -624,7 +624,11 @@ class LiveMud:
     def restart(self) -> None:
         """Stop and boot again on the same tree, for testing persistence."""
         self._stop()
-        self._launch(wait_for_boot=True)
+        self._boot_wait = True
+        try:
+            self._launch()
+        finally:
+            self._boot_wait = False
 
     def _stop(self) -> None:
         if self.proc is not None and self.proc.poll() is None:
