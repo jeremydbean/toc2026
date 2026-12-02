@@ -71,6 +71,27 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   a socket, and shops refuse a piece with stones in it. Staff: DUNGEON LOOT,
   LOOT CHECK, LOOT SCORE, LOOT CEILINGS, GEM.
 
+### 2026-12-02 -- random dungeons, wave B: compare, gear scaling, logs
+
+- COMPARE on a dungeon item is Diablo-style: the name in its quality's
+  colour, a line a stat with the change in your BETTER or WORSE colour
+  (unchanged lines dimmed) and "Overall: +14% damage per round, -3 armour,
+  1% tougher: an upgrade." Colour off shows a [Rare] tag and "+2 better" /
+  "-2 worse"; SCREENREADER reads each stat as a sentence. LOOK shows a
+  dungeon item's card; GET says "Upgrade: ..." for one you could wear.
+  Other gear compares exactly as before. `src/dungeon_compare.c`.
+- Gear scaling: each member's worn gear is scored with the Gear Finder's
+  model for their class and placed between the world's median and best gear
+  at their level (g 0..1, built at first use from the gear mobiles carry);
+  a floor's enemies get up to +40% hit points and +25% damage at the
+  party's g. Rewards are unchanged.
+- Logs: a host-only detail file a run, `log/dungeons/<date>-<run>.tsv` (run,
+  floor-gen with gear and scale, kill, death, loot, xp, qp, floor, end;
+  test runs under `test/`), kept out of the public state sync; a `gear` row
+  of everyone online every 30 minutes in `log/dungeons.tsv`.
+  `tools/dungeon_report.py` (fetch, summary, flags, drift, scaling, run).
+  Staff: DUNGEON REPORT, SIMULATE and GEAR. `src/dungeonlog.c`.
+
 ### 2026-12-02 -- random dungeons, wave A (switched off)
 
 - DUNGEON: random Diablo-style dungeons below the great oak (Hollis Vane's
