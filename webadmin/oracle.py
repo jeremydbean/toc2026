@@ -377,9 +377,20 @@ def _cache_write(path: Path, data: Dict[str, Any]) -> None:
 _CONTEXT_CACHE: Optional[str] = None
 
 
-_DOC_FILES = ("wiki/player-command-reference.md", "wiki/player-guide.md",
+# The December 2026 update's reference comes first: it is the newest and the
+# one players ask about most, and the rest may be read in its light.
+_DOC_FILES = ("wiki/oracle-update-dec-2026.md",
+              "wiki/player-command-reference.md", "wiki/player-guide.md",
               "wiki/psionics.md", "wiki/achievements.md",
               "wiki/game-client-guide.md")
+
+# _game_context() is never sent to the model: each question gets only the
+# few sections _relevant_docs picks (at most _DOC_BUDGET_CHARS, plus one
+# section's overshoot), whatever this is. It is what the answer-cache
+# namespace digests, so it must hold every doc whole -- a correction past a
+# cut would never retire the answers given from the old text. The docs come
+# to about 185K characters; this only stops a runaway file.
+_CONTEXT_MAX_CHARS = 400000
 
 
 def _doc_files() -> List[Tuple[str, str]]:
@@ -394,15 +405,16 @@ def _doc_files() -> List[Tuple[str, str]]:
 
 
 def _game_context() -> str:
-    """A bounded slice of the player-facing help, cached in memory, used
-    as the (prompt-cached) grounding so answers are about THIS game."""
+    """Every player doc, whole, cached in memory. The answer-cache namespace
+    digests it, so any change to any doc retires the answers given from the
+    old one; what is sent with a question is only the relevant part of it
+    (_relevant_docs). It used to be cut at 120,000 characters, which dropped
+    the end of the last doc from the digest."""
     global _CONTEXT_CACHE
     if _CONTEXT_CACHE is not None:
         return _CONTEXT_CACHE
     text = "\n\n".join("### %s\n%s" % (rel, body) for rel, body in _doc_files())
-    # The whole text is what the answer-cache namespace digests; what is sent
-    # with a question is only the relevant part of it (_relevant_docs).
-    _CONTEXT_CACHE = text[:120000] if text else "(no help text available)"
+    _CONTEXT_CACHE = text[:_CONTEXT_MAX_CHARS] if text else "(no help text available)"
     return _CONTEXT_CACHE
 
 
@@ -432,8 +444,16 @@ def _stem(w: str) -> str:
     return w
 
 
+# Players' short words for what the docs spell out. Terms need three letters,
+# so "how much xp do dungeons give?" lost its subject altogether.
+_ABBREV = {"xp": "experience", "exp": "experience", "qp": "quest points",
+           "qps": "quest points", "pk": "player killing", "hp": "hit points"}
+
+
 def _terms(text: str) -> List[str]:
-    return [_stem(w) for w in re.findall(r"[a-z0-9]{3,}", (text or "").lower())
+    text = re.sub(r"[a-z]+", lambda m: _ABBREV.get(m.group(0), m.group(0)),
+                  (text or "").lower())
+    return [_stem(w) for w in re.findall(r"[a-z0-9]{3,}", text)
             if w not in _DOC_STOP]
 
 

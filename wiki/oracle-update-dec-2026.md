@@ -1,0 +1,601 @@
+# December 2026 Update: Player Reference
+
+Everything the big December 2026 update added, with the exact numbers the
+in-game help leaves out. The Oracle reads this page. Every number here comes
+from the game's code and data as shipped; the dungeon numbers are defaults
+that staff can retune live, so DUNGEON STATUS and the game itself are the
+final word.
+
+## What is new in the December 2026 update
+
+The big update of December 2026 (UPDATE or HELP UPDATE in the game, also
+WHATSNEW) brought:
+
+- Fifteen new skills and spells for the six classes (HELP NEW ABILITIES).
+- Fifteen hero abilities for levels 51 to 58, among them an escape for every
+  class, all taught by Freddy the training guru; and Heroism for every hero.
+- Vesper the illusionist in Dresden's Dark Alley: the TRICKERY spells (lure,
+  disguise, smoke cloud beside ventriloquate) and a prank shop.
+- Legacy of Past Lives: each remort lets you keep one ability of the class you
+  left (LEGACY).
+- Three new psionic powers (psychic scream, dominate mind, psionic storm) and
+  Ascendance at the fifth remort.
+- COOLDOWNS (or CD), and effects that last combat rounds shown in AFFECTS.
+- The BESTIARY: every kind of creature in each area, with achievements.
+- HELP GEAR and HELP GEAR FOCUS: what gear gives and what each class wants.
+- Hamstring, Throat Jab and Despair now work on players you may attack.
+- Random dungeons under the great oak, with loot of six qualities, gems,
+  sockets and a jeweler (HELP DUNGEON).
+
+At each login a box announces the update until you type UPDATE CLEAR (or
+UPDATE OK). UPDATE alone shows the summary page; CHANGES lists recent changes.
+
+## The free 20% launch grant
+
+Characters who were already playing when each part of the update arrived were
+given its new abilities free, at 20%: every one their class and guild could
+GAIN and whose class level they had already reached. The rest are learned the
+usual way: GAIN from the trainer when you reach the level (GAINLIST shows what
+is yours to buy, the cost and the trainer), then PRACTICE. New characters get
+no free grant, and a remort never grants them again. Mastery psionics already
+held, and Ascendance for a character with five remorts, were raised to 20%
+the same way. A notice at login says what was given.
+
+## New skills for warriors and monks
+
+| Ability | Class and level | Cost and wait | What it does |
+|---|---|---|---|
+| Provoke | Warrior 20, Monk 26 | 2 rounds lag | Mobiles fighting your group roll to turn on you; never moves players |
+| Sweeping Strike | Warrior 28 | 30 moves, 2 rounds lag | One blow at every mobile fighting you or your group; needs a weapon |
+| Bulwark | Warrior 33 | 1 round lag, 1m 30s cooldown | 4 rounds: blows past your defences do 40% less; needs a shield; no attacking skills while up |
+| Headsman's Blow | Warrior 42 | 2 rounds lag | Finisher on a foe under a fifth of its health: 2.5x to 3x a normal hit; half the lag back on a kill |
+| War Cry | Warrior 52 | 1 round lag, 10 min cooldown | Your group in the room: +1 hitroll and damroll per 8 of your levels and +10% max hit points for 3 hours |
+| Still Mind | Monk 40 | 40 mana, 1 round lag, 2 min cooldown | Clears blindness, poison, slow, curse, weaken and stun; heals a tenth of max hit points |
+| Hamstring | Warrior 22, Thief 24 | 2 rounds lag | Foe cannot flee and loses 2 DEX for 3 rounds; needs a weapon; RECALL still works |
+| Throat Jab | Thief 33, Warrior 36 | 2 rounds lag | Foe is silenced 2 or 3 rounds: no casting, no breath |
+
+Warriors learn theirs from Kalak the dwarven blacksmith (WALKTO KALAK), monks
+from the Silent Master (WALKTO SILENT MASTER), whatever their guild.
+
+## New skills and spells for thieves, clerics, mages and necromancers
+
+| Ability | Class and level | Cost and wait | What it does |
+|---|---|---|---|
+| Circle | Thief 21 | 2 rounds lag | Mid-fight backstab at about half the multiplier, on a foe busy with someone else in your group |
+| Tumble | Thief 44 | 1 round lag, 1 min cooldown | 3 rounds: dodge chance +30 plus a fifth of your tumble skill |
+| Renewal | Cleric 18 | at least 20 mana | Heals a quarter of your level + 1d6 a round for 8 rounds (each hour for 2 hours out of a fight) |
+| Aegis | Cleric 27 | at least 30 mana | Absorbs 3 hit points per caster level, then shatters; none again on that person until the next hour |
+| Guardian Angel | Cleric 52 | 75 mana, 15 min cooldown | About an hour: the first ordinary killing blow leaves a quarter of max hit points instead |
+| Mana Ward | Mage 48 | at least 40 mana | Toggle: half of each blow comes off mana (2 mana a hit point) until mana runs dry |
+| Corpse Burst | Necromancer 53 | at least 50 mana | A mobile's corpse bursts: negative damage to every mobile fighting you or your group |
+
+Spell costs fall from 50 mana at the level you learn a spell to the minimum
+shown; SPELLS shows your exact cost. Thieves learn from Tia the ninja master
+(WALKTO TIA). The spells each come in a one-spell group: MENDING (Renewal),
+WARDING (Aegis) and ANGELIC WATCH (Guardian Angel) from David the missionary
+of Devota (WALKTO DAVID), SPELLGUARD (Mana Ward) from Gioli the magician
+(WALKTO GIOLI), CORPSE CRAFT (Corpse Burst) from the Necro Guild Master.
+Sanctuary, Bulwark, Aegis and Mana Ward together never stop more than three
+quarters of a blow.
+
+## Who teaches the new abilities and where they stand
+
+| Teacher | Teaches | Where (WALKTO) |
+|---|---|---|
+| Kalak the dwarven blacksmith | warriors' new skills | Smithy, Dresden (WALKTO KALAK) |
+| Tia the ninja master | thieves' new skills; SMOKECRAFT | River Road, Dresden (WALKTO TIA) |
+| David the missionary of Devota | Renewal, Aegis, Guardian Angel | Temple Boulevard, Dresden (WALKTO DAVID) |
+| Gioli the magician | Mana Ward | Corner of Wizards Way and Magic Street (WALKTO GIOLI) |
+| The Silent Master | monks' new skills | Palm of the Creator (WALKTO SILENT MASTER) |
+| Necro Guild Master | Corpse Burst | Morgue of Dresden (WALKTO NECRO GUILD MASTER) |
+| Rakar the weaponsmaster | Despair (every class, level 25) | Dresden (WALKTO RAKAR) |
+| Freddy the training guru | all hero abilities, level 51+ only | Chamber of Training, Hall of Heroes (WALKTO GURU) |
+| Vesper the illusionist | TRICKERY group and pranks | Dark Alley, Dresden (WALKTO VESPER) |
+| Salir the Monk | practises psionics and Ascendance; sells none | Astral Plane (WALKTO SALIR) |
+
+The class guildmasters teach their class whatever its guild. Freddy refuses
+GAIN and PRACTICE of his abilities below level 51.
+
+## Hero abilities, levels 51 to 58
+
+All from Freddy the training guru (WALKTO GURU), for heroes only.
+
+| Ability | Class, level | Cost | Cooldown | Effect |
+|---|---|---|---|---|
+| Heroism | every class, 51 | 50 moves | 10 min | Group haste and +10% damage for 4 rounds |
+| Divine Refuge | Cleric 52 | 60 mana | 10 min | Escape: untouchable 3 rounds, fight ends |
+| Feign Death | Monk 52 | 30 moves | 10 min | Escape: foes lose interest, no hunt |
+| Frozen Tomb | Mage 53 | 60 mana | 10 min | Escape: sealed in ice 2 rounds, no damage |
+| Intimidating Roar | Warrior 53 | 40 moves | 10 min | Escape: every other foe cowers 2 rounds, then starts no fight 2 more |
+| Vanish | Thief 54 | 50 moves | 10 min | Escape: out of the fight and stealthed about 2 hours |
+| Soul Exchange | Necromancer 54 | 50 mana | 10 min | Escape: your undead servant takes over your fight |
+| Touch of Karma | Monk 54 | 50 mana | 5 min | 4 rounds: half of each blow dealt back, up to 4x your level a round, never a kill |
+| Hymn of Renewal | Cleric 55 | 80 mana | 5 min | 3 rounds: your group in the room is mended each round |
+| Bladestorm | Warrior 55 | 80 moves | 5 min | 3 rounds: a Sweeping Strike every round; no bash, trip or stun; cannot flee |
+| Army of the Dead | Necromancer 56 | 100 mana | 10 min | 3 skeletal warriors for 5 rounds, outside your undead limit |
+| Spellsurge | Mage 57 | none | 20 min | 4 rounds: spells +30% damage at half mana; then a fifth of max mana drains |
+| Seven-Sided Strike | Monk 57 | 60 moves | 2 min | One blow at each of up to 7 foes |
+| Last Stand | Warrior 58 | 50 moves | 10 min | 4 rounds: +30% max hit points, healed by as much |
+| Shadow Dance | Thief 58 | 60 moves | 5 min | 3 rounds: BACKSTAB mid-fight at full strength; never a fatality |
+
+Caster abilities refuse while you are silenced.
+
+## Hero escapes: how they work, and against players
+
+The six escapes are Divine Refuge (cleric), Feign Death (monk), Frozen Tomb
+(mage), Intimidating Roar (warrior), Vanish (thief) and Soul Exchange
+(necromancer).
+
+- An escape ends your fight, names which mobiles in it are aggressive, and
+  gives two combat rounds of grace in which no aggressive mobile attacks you
+  of its own accord: move on or RECALL.
+- Each escape can be used once in ten minutes (COOLDOWNS).
+- Against other players (or a player's pet or charmed servant) an escape,
+  Intimidating Roar and Last Stand work about three times in four (75%). A
+  failed try still costs the price, the lag and the cooldown: "falters
+  against a determined foe".
+- No escape works in a DUEL or in the arena. The grace never holds off a
+  player. After a fight with a player Vanish ends the fight but gives no
+  stealth until the battle ticks pass.
+- None works while one of Hyrule's own creatures is fighting you, and Vanish
+  not in a Hyrule guardian's chamber.
+- Attacking or casting harm at anyone ends the grace and Vanish; CALM, FAERIE
+  FOG and SMOKE CLOUD count as harm.
+- Frozen Tomb and Divine Refuge protect from blows and spells, not hunger,
+  thirst, disasters or death traps.
+
+## Heroism
+
+HEROISM: every hero of any class can learn it at level 51 from Freddy the
+training guru. Everyone in your group in the room is hasted and does 10% more
+damage for four combat rounds. It costs 50 movement and one round of lag, and
+its cooldown is ten minutes. Afterwards each person it lifted is "spent" for
+ten minutes and a second Heroism does nothing for them until that passes.
+
+## Vesper the illusionist and the trickery spells
+
+Vesper the illusionist stands in the Dark Alley off Dresden's back streets
+(WALKTO VESPER or WALKTO ILLUSIONIST). She sells the TRICKERY group to any
+mage, cleric, thief or warrior, whatever their guild, and practises its
+spells; ventriloquate was already in the group. Monks and necromancers
+cannot learn it. Thieves can also buy smoke
+cloud alone as SMOKECRAFT from Tia. Dawn the wand maker no longer sells
+trickery.
+
+| Spell | Mage | Cleric | Thief | Warrior | Mana (at least) | Cooldown |
+|---|---|---|---|---|---|---|
+| Lure | 10 | 12 | 8 | 15 | 10 | 15 seconds |
+| Disguise | 15 | 18 | 12 | 20 | 20 | 5 minutes |
+| Smoke Cloud | 20 | 22 | 16 | 25 | 15 | none |
+
+- Lure (CAST LURE <direction>): one mobile that can wander comes from the next
+  room to look. Never a sentinel, shopkeeper, trainer, pet, fighter, Hyrule's
+  own or the treasure goblin; never out of its own area; never into a safe,
+  guild, Temple, newbie or no-mobile room or a jail; an aggressive one never
+  where it would fall on players outside your group.
+- Disguise: you look like a stranger in LOOK and the room list. WHO, tells and
+  channels still show your name. Ends when you leave the room or a fight
+  starts.
+- Smoke Cloud: three combat rounds of smoke lowering the hit roll of mobiles,
+  you, and players you could attack; a FLEE from the room always finds a way.
+  Not in Hyrule or a jail.
+
+## Vesper's pranks and what they cost
+
+Vesper keeps a prank shop (LIST, BUY): a smoke pellet (EAT it: a smoke cloud),
+a lure whistle (HOLD it, ZAP <direction>: three lures), a fake mustache, a
+crooked wig and thick glasses (worn on the head, for looks), a rubber chicken
+(a weapon that squeaks and does next to no harm), a whoopee cushion (DROP it:
+the next player who sits or rests there sets it off), sneezing powder (THROW
+powder <someone>: they sneeze a few rounds) and a joy buzzer (WEAR it, then
+HANDSHAKE <someone>).
+
+Prices are pocket change: every prank costs well under one gold coin. The
+smoke pellet and the lure whistle cost the most, the sneezing powder least.
+LIST shows your exact price.
+
+Pranks do no harm. None can be played on staff, a prisoner, or anyone asleep,
+fighting, AFK or link-dead, and none works in Hyrule or a jail. Throwing powder
+and the joy buzzer share a 30-second wait; the whistle waits as lure does
+(15 seconds).
+
+## Legacy of Past Lives: how picks work
+
+Each remort gives a Legacy pick. Each past life (up to five) lets you keep one
+ability of that life's class that your present class cannot learn. Two lives
+of the same class give two picks.
+
+- What can be kept: that class's own skills and spells (its basics, its
+  default and guild groups, its weapons, what its guild trainers sell). Not a
+  psionic power, not a remort gift (shadowmeld, heroic grip, Ascendance,
+  recall), not anything your present class, guild or race can already learn.
+- Percent: a kept ability starts at what you had of it in that life, never
+  below 20%. If that life's record cannot be found it starts at 20%.
+- It opens at the level that class learned it, is practised at any
+  guildmaster, and improves with use like any other.
+- It stays through every later remort. If a later class can learn it
+  normally, the pick opens again so you can choose something else.
+- Unremorted characters have no picks. Picks cost nothing.
+
+## Legacy commands, and resetting a pick
+
+- LEGACY: walks through each life with a pick open. Type a number or a name,
+  then CONFIRM (or YES) or CHANGE (or NO). INFO <number> shows its help, LIST
+  the list again, SKIP leaves a pick for later, DONE closes it. Anything else
+  you type runs as usual; a fight or QUIT closes it (an unconfirmed choice is
+  not kept).
+- LEGACY LIST: your past lives and what each keeps.
+- LEGACY OPTIONS <life>: what that life offers.
+- LEGACY CHOOSE <life> <ability>: pick directly.
+- LEGACY RESET: opens every pick again, once per character. After that only
+  staff can reset your picks.
+
+## New psionics and Ascendance
+
+Psionics come from remorting, never from a shop; Salir in the Astral Plane
+(WALKTO SALIR) practises them for those who hold them.
+
+| Remort | Psionics given |
+|---|---|
+| 2nd | one power from each of the four disciplines |
+| 3rd | two from each, and Psychic Scream |
+| 4th | three from each, and Dominate Mind |
+| 5th (final) | all 20 psionic powers, and Ascendance at 20% |
+
+- Psychic Scream (usable from level 40, 60 mana): every mobile here you could
+  attack panics and flees, and again each of the next two rounds.
+- Dominate Mind (level 48, 80 mana): one mobile at or below your level fights
+  for you for four combat rounds. Not a player, not in the city, one at a time.
+- Psionic Storm (level 49, 100 mana): mental damage to everyone here you could
+  attack, straight through armour; a save halves it.
+- Ascendance (any level, fifth remort only, cooldown 30 minutes): five combat
+  rounds of one extra strike a round, +25% damage, and no bash, trip,
+  stunning blow or confusion lands on you; it clears a stun.
+
+A newly granted or returned power starts at 1% (Ascendance at 20%).
+
+## COOLDOWNS, CD and round effects in AFFECTS
+
+COOLDOWNS (or CD) lists every ability you used that is still waiting, with the
+time left ("Bulwark   ready in 1m 40s"). The same list ends AFFECTS. A
+cooldown keeps running while you are logged out.
+
+Cooldowns: Bulwark 1m 30s, Tumble 1m, Still Mind 2m, War Cry 10m, Guardian
+Angel 15m; the six hero escapes, Last Stand, Army of the Dead and Heroism 10m;
+Spellsurge 20m; Hymn of Renewal, Shadow Dance, Bladestorm and Touch of Karma
+5m; Seven-Sided Strike 2m; Ascendance 30m; Lure 15s; Disguise 5m; thrown
+sneezing powder and the joy buzzer 30s.
+
+Some effects last combat rounds instead of hours. AFFECTS shows them as
+"Throat Jab: silenced, 2 more rounds." Out of a fight a round effect ends at
+the next tick. Round effects are never saved.
+
+## Hamstring, Throat Jab and Despair against players
+
+These three work on another player only where you may attack them: in the
+arena, in a DUEL (which staff set up), or when you are both player killers
+(PKILL) and within the usual PK level range of five. Everywhere else they are
+refused before any cost.
+
+- Hamstring: the foe cannot FLEE or WIMPY away for three rounds and loses 2
+  DEX. RECALL still works.
+- Throat Jab: the foe cannot CAST for two or three rounds.
+- Despair (every class from level 25, sold by Rakar the weaponsmaster): on a
+  landed roll the foe tries to FLEE, which can fail. Lag as long as a BASH.
+- Hyrule's own creatures cannot be hamstrung, silenced or made to despair, and
+  nothing holds the treasure goblin.
+
+## The bestiary
+
+BESTIARY lists every area and how many of its kinds of creature you have
+slain; BESTIARY <area> shows what you have slain there and what is left;
+BESTIARY HOLIDAYS the holiday creatures.
+
+- Slay every kind of creature in an area at least once for its achievement,
+  "Scourge of <area>": 10 points, 15 for an area of 10 or more kinds, 20 for 25
+  or more. Areas with fewer than three kinds have none.
+- Bestiary Scholar I, II and III for 10, 25 and 50 completed areas (25, 50 and
+  100 points); The Complete Bestiary for every area (200 points).
+- Holidays (Hallows End, Winter Veil, Pilgrim's Bounty) each have a
+  "Scourge of" achievement (25 points); their creatures count only while the
+  holiday lasts, and progress carries over year to year.
+- Shopkeepers, trainers, healers, pets and anything nobody may attack do not
+  count. A kill counts for your whole group in the room.
+- A kind the area has only one of shows as ??? until you have seen it.
+- Kills from October 22, 2026 on were credited when the bestiary began; at
+  login you are told "Your bestiary remembers N slain and M seen."
+- The bestiary survives remorts.
+
+## Gear help: HELP GEAR, GEAR FOCUS and what each class values
+
+HELP GEAR explains each property gear can give; HELP GEAR FOCUS what each
+class should look for. COMPARE and the website's Gear Finder rank gear for a
+class with these weights per point (the dungeons' loot uses the same):
+
+| Class | Weights, highest first |
+|---|---|
+| Warrior | hitroll 4, damroll 4, str 2.5, dex 1, saves 0.4, con 0.3, hp 0.2 |
+| Thief | hitroll 4, damroll 3, dex 3, str 1.8, saves 0.4, con 0.3, hp 0.2 |
+| Monk | hitroll 4, damroll 4, dex 2, str 1.8, con 0.4, saves 0.4, wis 0.3 |
+| Cleric | wis 2.5, hitroll 1.5, damroll 1.5, str 0.8, saves 0.8, mana 0.5 |
+| Mage, Necromancer | int 1.6, wis 1, saves 0.8, mana 0.6, dex 0.4, con 0.35 |
+
+Armour counts 1 a point for everyone, and weapon dice half a point of damroll.
+Casters get little from hitroll and damroll: their spell damage is set by
+level. Monks fight bare-handed, so they take hitroll and damroll from other
+slots. An item's level is the level you must be to wear it.
+
+## Dungeons: where they are and how to start
+
+Random dungeons lie under the great oak in Dresden. Hollis Vane, the Dungeon
+Warden, keeps their hall, the Dungeon Warden's Hall, just east of the entrance
+to the Hall of Heroes: from the centre of the Oak Tree Square go DOWN, then
+EAST (WALKTO DUNGEONS). Mirabel Ashgrove, the jewel-wright, works at a bench in
+the same hall.
+
+| Command | What it does |
+|---|---|
+| DUNGEON or DUNGEON STATUS | your run, or whether and when you may start |
+| DUNGEON START | start a run, in the hall, with your group there |
+| DUNGEON JOIN <leader> | join your group leader's run, from the hall |
+| DUNGEON LEAVE | leave the run and go back to the hall (not mid-fight) |
+| DUNGEON RETURN | back to the start of your run's current floor |
+| DUNGEON SHRINE | pray at a shrine you have found |
+
+To start: group up (FOLLOW, then the leader GROUPs you), stand in the hall
+together, and the leader types DUNGEON START. Everyone grouped in the hall
+goes down. To join a run already going, group with its leader and type
+DUNGEON JOIN <leader> in the hall. Staff switch the dungeons on and off; if
+DUNGEON says they are not open yet, they are closed for now. Hard mode is not
+open yet.
+
+## Dungeons: what level you need, party size and how often you can run
+
+- Levels 5 to 59, heroes and remorts included.
+- Alone or a group of up to four. Everyone must be within 5 levels of the
+  highest of you (within 3 when the highest is below level 20). A joiner must
+  be within that range of the run's highest member.
+- One run every 20 minutes: the wait starts when you go in (START or JOIN).
+  DUNGEON STATUS says how many minutes are left.
+- Not while you have an AQUEST contract out: finish or give it up first.
+- One character per connection: you cannot bring your own alt, and two
+  characters from the same connection cannot be in dungeons at once.
+- If you LEAVE and JOIN the same run again you take up your old place, with
+  what you had already gained still counted.
+- A run lasts at most 90 minutes; DUNGEON STATUS shows the minutes left.
+
+## Dungeons: floors, guardians, the boss, vaults and keys
+
+- A Normal run has four floors of 20 to 30 rooms. Each floor is made when your
+  party first reaches it, at the level of the highest member then, so the
+  dungeon grows with you. Floors come from a random seed: no two runs alike.
+- Ordinary creatures (about one a room) are 0 to 4 levels below the floor. A
+  guardian at the floor's level holds the stair down; nothing goes down until
+  it dies. Stairs go one way: there is no way back up, and a floor above is
+  cleared away once nobody stands on it.
+- The last floor ends in the boss's chamber; the guardian there holds the
+  boss's door. When the boss dies, a shaft of light opens home: DUNGEON LEAVE
+  (or UP from the boss's room).
+- Each floor has 1 or 2 vaults behind locked iron doors. The key is carried
+  by the guardian half the time, otherwise it lies somewhere on the floor. A
+  key opens only its own run's vaults and is taken from you when you leave.
+  Pass door, ghost form and DOORBASH do not get through, and the lock is
+  pickproof. A vault's chest holds coin worth about three kills and one roll
+  of loot for each member.
+- Half the floors have a shrine. DUNGEON SHRINE blesses every member in the
+  room for 10 minutes: +2 hitroll plus 1 per 10 levels, +1 damroll plus 1 per
+  15 levels. Each shrine works once.
+- One or two trapped corridors a floor (stinking cloud, volcanic or shocker
+  effects) hurt whoever passes.
+- WHERE shows others "in a dungeon (<name>, floor N)". Runs are named from a
+  crypt theme, such as the Sunken Crypt or the Charnel Deep.
+
+## Dungeons: how strong the enemies are, party and gear scaling
+
+- Hit points are set from a typical creature of the floor's level: ordinary
+  creatures 0.8 times, guardians 2.5 times, the boss 6 times. Damage is 1.0,
+  1.3 and 1.5 times the level's standard blow.
+- Each extra party member adds 40% hit points to ordinary creatures and 60% to
+  guardians and the boss. With three or four players there is one more
+  creature in each room. The floor's experience is shared over however many
+  creatures it has, so numbers gain nothing.
+- Gear scaling: your worn gear is scored the Gear Finder's way and placed
+  between the world's median gear for your class and level (0) and the best
+  in every slot (1). The party's average sets the floor's enemies: up to +40%
+  hit points and +25% damage at best-in-slot. It changes no reward: experience,
+  quest points and loot are the same, you only work harder for them.
+
+## Dungeons: how much experience (XP) a run gives, the five-level cap and the taper
+
+Dungeon XP (experience) is a share of your own level, so being carried by stronger friends
+gains nothing extra. Most of it comes from guardians and the boss.
+
+- A Normal run is worth about 4.6 levels below level 50. At your own level an
+  ordinary creature is worth about 0.02 of a level (a floor's creatures
+  together about 0.4), a guardian about 0.53 and the boss about 0.88.
+  Creatures below you pay less, ones above you more (up to 1.5 times).
+- No single kill pays more than 1.0 level.
+- The cap is 5 levels a run. From 4 levels gained in a run each kill pays less
+  and less, so a run never quite reaches 5. Rested experience is added only
+  while you are well below 4 levels gained.
+- Heroes (51 and up) earn about 7,250 experience a full run: a guardian about
+  840, the boss about 1,390.
+- At level 50 you earn no experience (as anywhere at 50), nor at the highest
+  level your remorts allow (54 plus remorts).
+
+## Dungeons: quest points, below 50 and at 50 and above
+
+A floor is cleared when its guardian is dead and three in four of its
+creatures are. Clearing pays quest points to each member:
+
+- Below level 50: 105 quest points for each level of dungeon experience you
+  gained on that floor (rested experience not counted); remorted characters
+  get 0.71 of that (about 75 a level). A whole run comes to about 480 (about
+  340 remorted). No daily limit below 50, and no experience means no points.
+- At level 50 and above: 50 for each floor cleared that you set foot on, and
+  80 for the boss, so 280 for a full run. Daily limit: the first 1,000 a day
+  at full rate, the next 600 at half (300 more), then nothing until the next
+  day (midnight UTC). At most 1,300 a day.
+- DUNGEON STATUS shows, from level 40 to 50, your progress toward buying hero
+  (7,000 quest points, 5,000 if remorted).
+- Dungeon quest points are ordinary quest points, spent at the questmaster.
+  They never touch your AQUEST streak, gamble or quest-count achievements.
+
+## Dungeons: if you die, quit or crash, and collapse
+
+- No player killing inside: players cannot attack each other or each other's
+  pets. No recall inside, and no magic travel in or out (gate, portal and the
+  like).
+- If you die in a dungeon it is an ordinary death. Your corpse stays where you fell; DUNGEON
+  RETURN takes you back to the start of the current floor, from anywhere a
+  recall would work (not from a no-recall room, Hyrule, a cell or battle
+  ticks). A corpse on a floor that is cleared away is carried down to the
+  current floor's entrance.
+- If everyone is out, the dungeon collapses after 5 minutes; 10 minutes after
+  the boss dies; or at the 90-minute limit (with a warning at 5 minutes left).
+  At a collapse everyone, their pets and player corpses go to the warden's
+  hall. Experience and quest points already paid, and everything you carry,
+  are kept.
+- Take your loot as you go. Anything the dungeon made that is still lying on
+  a floor -- in a creature's corpse, in a chest or on the ground -- is gone
+  when that floor is cleared away or the run collapses. Player corpses and
+  things players brought in are carried along instead.
+- QUIT inside: you log back in at the warden's hall. While the run is open,
+  DUNGEON RETURN takes you back. A guardian's or the boss's drop goes only to
+  members inside at the kill; vault rolls you missed while away are put in the
+  chests when you return.
+- A crash or reboot ends every run; at login Hollis Vane waives your
+  20-minute wait so you can start again at once. Vault keys never leave a run.
+
+## Dungeon loot: qualities, colours and tags
+
+Every piece is made at your own level for your class (an item's level is the
+level needed to wear it), and held under a ceiling: the best piece some
+creature in the world carries for that slot and level, as your class weighs
+it.
+
+| Quality | Colour | Share of the best piece | Stat lines | Sockets (weapon, body / other armour / jewellery) |
+|---|---|---|---|---|
+| Junk | grey | 30-55% | none | 0 / 0 / 0 |
+| Common | white | 55-72% | none | up to 1 / 1 / 0 |
+| Magic | blue | 70-82% | 1 or 2 | up to 1 / 1 / 1 |
+| Rare | yellow | 82-90% | 3 or 4 | up to 2 / 1 / 1 |
+| Epic | purple | 90-96% | 4 | 1 or 2 / 1 / 1 |
+| Legendary | orange (brown without 256 colours) | 96-104% | 4 and a power | 1 to 3 / 1 or 2 / 1 |
+
+With colour off the quality is a tag, as in "a runed blade [Rare]". The shares
+include gems: a piece with every socket filled by the best stone its level
+takes still stays within its quality. Sockets always drop empty.
+
+A legendary from level 20 carries a power for your class: warrior fly or
+infravision; thief detect hidden or infravision; monk fly or detect hidden;
+cleric detect invisible or fly; mage detect invisible or detect hidden;
+necromancer infravision or detect invisible. No legendary drops below level
+10.
+
+## Dungeon loot: drop rates
+
+| Source | Junk | Common | Magic | Rare | Epic | Legendary | Gem |
+|---|---|---|---|---|---|---|---|
+| Ordinary creature (13% of kills drop gear) | 40% | 35% | 21.5% | 3% | 0.5% | 0% | 1.5% |
+| Guardian, one roll a member | 20% | 37% | 33% | 8% | 1.7% | 0.3% | 15% |
+| Vault, one roll a member | 20% | 37% | 33% | 8% | 1.7% | 0.3% | 25% |
+| Boss, one roll a member | 0% | 20% | 45% | 26% | 5% | 4% | always |
+
+Ordinary creatures also drop a consumable 10% of the time (a healing draught
+for your level, a draught of second wind, or a scroll of plain sight) and
+ordinary coin. Over a Normal run each member can expect about 1.4 rares, an
+epic every 3 to 4 runs and a legendary about every 14 runs.
+
+## Dungeon loot: personal drops, binding, class aim and selling
+
+- An ordinary creature's drop goes in its corpse for the group. A guardian's,
+  vault's and the boss's give one piece to each member, yours alone until you
+  take it ("Found for you: ..."), and only you can take it or sacrifice it.
+- Epic and legendary pieces bind when you pick them up: always made for your
+  class, they can never be dropped, given or sold away, remove curse does not
+  free them, and nobody else can loot them from your corpse.
+- Junk to rare trade freely. Nine in ten are made for your class; one in ten
+  for another class, to trade.
+- What base you get by class: warriors mostly swords and axes; thieves mostly
+  daggers (with the best dice) and shields half as often; clerics maces and
+  flails; mages and necromancers only daggers, and weapons half as often;
+  monks never a weapon but fist wraps (or arm pieces) instead.
+- LOOK at a piece for its card: quality, item level, every stat, its sockets,
+  and its history (who found it, where, and the class it was made for).
+- Dungeon pieces take no enchantment. Shops pay little for them, and refuse a
+  piece with stones in it: UNSOCKET first.
+
+## Gems: the seven stones, grades and each class's signature gem
+
+| Gem | Signature for | Best in |
+|---|---|---|
+| Ruby | warrior | damroll and hit points in a weapon, strength elsewhere |
+| Emerald | thief | hitroll in a weapon, dexterity elsewhere |
+| Amethyst | monk | armour and saves; hitroll and damroll in fist wraps |
+| Topaz | cleric | wisdom and mana; damroll in a weapon |
+| Sapphire | mage | mana; intelligence in jewellery |
+| Gloomstone | necromancer | mana, saves and hit points |
+| Diamond | anyone | a little mana and saves; never anyone's best |
+
+Ten grades, each a step up, with the lowest item level each fits: chipped 1,
+flawed 6, cut 12, clear 18, flawless 24, perfect 30, radiant 36, brilliant
+42, exalted 48, Devotan 54. A perfect or better topaz makes a weapon flaming
+and a sapphire frosty.
+
+Drops: 70% of gems are drawn from your class's table (your signature stone
+most often), 30% any of the seven. The boss always gives your own signature
+stone (casters: sapphire or gloomstone). Grades drop low, weighted to the
+lowest: below level 18 chipped or flawed; 18-29 flawed to clear; 30-41 cut to
+perfect; 42-53 clear to radiant; 54 and up flawless to brilliant. Exalted and
+Devotan never drop. LOOK at a gem to see what it gives in each kind of piece.
+
+## Sockets and the jeweler: SOCKET and UNSOCKET
+
+Mirabel Ashgrove sets stones at her bench in the Dungeon Warden's Hall; she
+must be in the room.
+
+- SOCKET <item>: what is set in a piece's sockets.
+- SOCKET <gem> <item> [n]: set a stone, free. Into a filled socket (give its
+  number) it swaps, and the old stone comes back for the unsocket fee.
+- UNSOCKET <item> [n]: take a stone out for five kills' worth of coin at the
+  piece's level; the stone comes back whole.
+- Only dungeon pieces have sockets. A stone must fit the piece's level, no
+  stone may push a piece past its quality's share ("would overwhelm"), and
+  you must take a piece off before she works on it.
+
+Not in the game yet: combining gems into higher grades, a GEMS listing
+command, adding sockets, a gem shop and salvaging. HELP GEMS is the page about
+gems.
+
+## COMPARE and item cards for dungeon gear
+
+COMPARE <item> on a dungeon piece shows it stat by stat: its name in its
+quality's colour, a line for each stat either piece has, the change in your
+BETTER or WORSE colour, then a verdict such as "Overall: +14% damage per
+round, -3 armour, 1% tougher: an upgrade." With colour off each change reads
+"+2 better" or "-2 worse"; with SCREENREADER on each stat is a sentence.
+Picking up a piece you could wear says at once whether it is an upgrade. LOOK
+shows its card. COMPARE UPGRADES [slot] still finds the best world gear for
+you.
+
+## Dungeon achievements
+
+Into the Dark (complete a dungeon, 5 points); Regular Below, Deep Regular,
+Dungeon Crawler and Lives Underground (10, 50, 100 and 250 completed: 10, 25,
+40 and 75); Stairs Down, Hundred Floors, Bottomless (25, 100, 500 floors
+cleared: 10, 25, 50); Crowned in Bone, Kingslayer, Throne Breaker (1, 25, 100
+bosses: 5, 20, 50); Crypt Cleared (10); Not a Scratch Lost (nobody died, 15);
+Alone in the Dark (solo, 20); Unblessed (no shrine used, 10); Nothing Left
+Behind (every creature slain and every vault opened, 20); Full Company (four
+players, 10); Swift Descent (under 30 minutes, 20); Grew Up Down There (5
+levels in one run, 15); and one hidden achievement.
+
+## Numbers staff can retune
+
+The dungeon numbers above are the shipped defaults. Staff can retune them
+live: floors and rooms, enemy strength, experience per run, quest point pay
+and daily limits, the 20-minute wait, the 90-minute limit, the level band,
+gear scaling, drop rates, quality shares, sockets and the jeweler's fee. A run
+keeps the tuning it started with. The ability numbers (costs, cooldowns,
+levels) change only with a game update.

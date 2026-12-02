@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import importlib
 import json
+import re
 import sys
 import tempfile
 import time
@@ -587,6 +588,195 @@ class OracleContextTests(unittest.TestCase):
             "how do i get to the castle?", objs, mobs, rooms), [])
         self.assertEqual(_server._oracle_drop_lines(
             "where does the axe of doom drop?", objs, mobs, rooms), [])
+
+
+_GUIDE = "wiki/oracle-update-dec-2026.md"
+_GUIDE_TITLE = "December 2026 Update: Player Reference"
+
+
+@unittest.skipIf(_server is None, _SERVER_SKIP)
+class OracleUpdateGuideTests(unittest.TestCase):
+    """The December 2026 update's reference reaches the model for the
+    questions players ask about it. The questions are the kinds the Oracle's
+    transcript shows players asking -- what is new, where, what level, how
+    much, exact numbers -- reworded; none is a player's own words."""
+
+    # (question, the guide sections the model must be shown for it)
+    QUESTIONS = [
+        ("what's new in the december update?",
+         ["What is new in the December 2026 update"]),
+        ("how do I start a dungeon?", ["Dungeons: where they are and how to start"]),
+        ("what level do I need to go into the dungeons?",
+         ["Dungeons: what level you need, party size and how often you can run"]),
+        ("how much xp does a dungeon run give?",
+         ["Dungeons: how much experience (XP) a run gives"]),
+        ("how many quest points do dungeons pay?",
+         ["Dungeons: quest points, below 50 and at 50 and above"]),
+        ("what are gems and sockets for?",
+         ["Sockets and the jeweler", "Gems: the seven stones"]),
+        ("what is legacy of past lives?", ["Legacy of Past Lives: how picks work"]),
+        ("who teaches the hero abilities?",
+         ["Who teaches the new abilities and where they stand",
+          "Hero abilities, levels 51 to 58"]),
+        ("what does heroism do?", ["Heroism"]),
+        ("where can I find vesper?", ["Vesper the illusionist and the trickery spells"]),
+        ("what is the bestiary?", ["The bestiary"]),
+        ("do hero escapes work against other players?",
+         ["Hero escapes: how they work, and against players"]),
+        ("what are the loot rarities and their colours?",
+         ["Dungeon loot: qualities, colours and tags"]),
+        ("what happens if I die in a dungeon?",
+         ["Dungeons: if you die, quit or crash, and collapse"]),
+        ("how often can I run a dungeon?",
+         ["Dungeons: what level you need, party size and how often you can run"]),
+        ("what does the cooldowns command show?",
+         ["COOLDOWNS, CD and round effects in AFFECTS"]),
+    ]
+
+    def setUp(self):
+        import os
+        self.tmp = tempfile.mkdtemp()
+        self._saved_env = {k: os.environ.get(k) for k in (
+            "ORACLE_API_KEY", "ANTHROPIC_API_KEY", "ORACLE_ENABLED", "ORACLE_MODEL",
+            "ORACLE_DAILY_USD", "ORACLE_PER_PLAYER_HOUR", "ORACLE_STATE",
+            "ORACLE_USAGE", "ORACLE_CACHE")}
+        os.environ.update({"ORACLE_API_KEY": "sk-test", "ORACLE_ENABLED": "1",
+                           "ORACLE_MODEL": "claude-haiku-4-5", "ORACLE_DAILY_USD": "1.0",
+                           "ORACLE_PER_PLAYER_HOUR": "1000",
+                           "ORACLE_STATE": str(Path(self.tmp) / "oracle.state.json"),
+                           "ORACLE_CACHE": str(Path(self.tmp) / "oracle.cache.json")})
+        os.environ.pop("ANTHROPIC_API_KEY", None)
+        os.environ.pop("ORACLE_USAGE", None)
+        oracle._HISTORY.clear()
+        oracle._LAST_CACHE_KEY.clear()
+
+    def tearDown(self):
+        import os
+        for k, v in self._saved_env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+        sys.modules.pop("anthropic", None)
+        oracle._HISTORY.clear()
+
+    def _sent(self, question):
+        """Everything the model is given for a question: the rules, the doc
+        sections and the poller's live context (help lines included), with
+        the API stubbed and nothing personal or live looked up."""
+        from unittest.mock import patch
+
+        async def no_gear(**kw):
+            return {}
+
+        calls = []
+        oracle.forget("Nobodyhere")     # each a first question, not a follow-up
+        sys.modules["anthropic"] = _fake_anthropic("Seek the warden.", calls=calls)
+        with patch.object(_server, "parse_player_file", lambda name: {}), \
+                patch.object(_server, "get_best_gear", no_gear), \
+                patch.object(_server, "_oracle_live_lookup",
+                             lambda reqs, asker=None: [""] * len(reqs)), \
+                patch.object(_server, "parser", types.SimpleNamespace(
+                    objects={}, mobiles={}, rooms={})):
+            context = _server._oracle_context("Nobodyhere", question)
+            oracle.consult("Nobodyhere", question, context)
+        self.assertEqual(len(calls), 1, question)
+        return [block["text"] for block in calls[0]["system"]]
+
+    def test_the_guide_is_in_the_game_context_first_and_whole(self):
+        text = oracle._game_context()
+        self.assertEqual(oracle._DOC_FILES[0], _GUIDE)
+        self.assertTrue(text.startswith("### %s\n# %s" % (_GUIDE, _GUIDE_TITLE)))
+        for term in ("DUNGEON START", "DUNGEON JOIN", "Hollis Vane", "Mirabel Ashgrove",
+                     "Legacy", "LEGACY RESET", "Vesper", "Freddy the training guru",
+                     "Heroism", "BESTIARY", "COOLDOWNS", "gems", "SOCKET", "UNSOCKET",
+                     "Ascendance", "Legendary", "launch grant"):
+            self.assertIn(term, text)
+        # Every doc whole: the answer cache's namespace digests this, so a
+        # cut would leave a corrected paragraph past it serving old answers.
+        for rel, body in oracle._doc_files():
+            self.assertIn(body, text, rel)
+        self.assertLess(len(text), oracle._CONTEXT_MAX_CHARS)
+
+    def test_each_guide_section_is_sent_whole(self):
+        guide = [s for s in oracle._doc_sections() if s["title"].startswith(_GUIDE_TITLE)]
+        self.assertGreater(len(guide), 25)
+        for s in guide:
+            self.assertLessEqual(len(s["text"]), oracle._DOC_SECTION_CHARS, s["title"])
+
+    def test_update_questions_reach_the_section_that_answers_them(self):
+        for question, wanted in self.QUESTIONS:
+            with self.subTest(question=question):
+                blocks = self._sent(question)
+                docs = "\n".join(b for b in blocks if b.startswith("Game reference"))
+                for section in wanted:
+                    self.assertIn("## %s > %s" % (_GUIDE_TITLE, section), docs)
+                # Bounded as every question is: no whole manual rides along.
+                self.assertLess(sum(len(b) for b in blocks), 22000)
+
+    def test_players_shorthand_finds_its_subject(self):
+        # Terms need three letters; "xp", "qp" and "pk" were dropped whole.
+        self.assertEqual(oracle._terms("how much xp"), oracle._terms("how much experience"))
+        self.assertEqual(oracle._terms("daily qp cap"), oracle._terms("daily quest points cap"))
+        self.assertEqual(oracle._terms("is there pk"), oracle._terms("is there player killing"))
+        self.assertEqual(oracle._terms("xpath"), ["xpath"])   # whole words only
+
+    def test_the_guide_agrees_with_the_dungeon_tuning(self):
+        guide = ROOT.joinpath(_GUIDE).read_text(encoding="utf-8")
+        tuning = {}
+        for line in ROOT.joinpath("area", "dungeon", "tuning.dat").read_text().splitlines():
+            if line.strip() and not line.startswith("#"):
+                key, *rest = line.split()
+                tuning[key] = rest
+        def field(key, name):
+            row = tuning[key]
+            return row[row.index(name) + 1]
+        self.assertEqual(field("timers", "start_cooldown"), "20")
+        self.assertIn("One run every 20 minutes", guide)
+        self.assertEqual(field("timers", "limit_normal"), "90")
+        self.assertIn("at most 90 minutes", guide)
+        self.assertEqual((field("band", "width"), field("band", "width_low"),
+                          field("band", "min_level")), ("5", "3", "5"))
+        self.assertIn("Levels 5 to 59", guide)
+        self.assertEqual(field("qp.below50", "per_level"), "105")
+        self.assertEqual(field("qp.below50", "remort"), "0.71")
+        self.assertIn("105 quest points for each level", guide)
+        self.assertEqual((field("qp.hero", "floor"), field("qp.hero", "boss"),
+                          field("qp.hero", "daily_full"), field("qp.hero", "daily_half")),
+                         ("50", "80", "1000", "600"))
+        self.assertIn("the first 1,000 a day", guide)
+        self.assertEqual((field("xp.run.levels", "normal"), field("xp.run.hero", "normal"),
+                          tuning["xp.cap.levels"][0]),
+                         ("4.6", "7250", "5"))
+        self.assertIn("about 4.6 levels", guide)
+        self.assertIn("about 7,250 experience", guide)
+        self.assertEqual(field("jeweler", "unsocket"), "5")
+        self.assertIn("five kills' worth", guide)
+        self.assertEqual(tuning["ceiling"], ["junk", "30", "55", "common", "55", "72", "magic",
+                                             "70", "82", "rare", "82", "90", "epic", "90",
+                                             "96", "legendary", "96", "104"])
+        self.assertIn("| Legendary | orange (brown without 256 colours) | 96-104%", guide)
+
+    def test_the_guide_names_no_player_and_holds_no_secret(self):
+        guide = ROOT.joinpath(_GUIDE).read_text(encoding="utf-8")
+        words = set(re.findall(r"[a-z]+", guide.lower()))
+        players = ROOT / "player"
+        names = set()
+        if players.is_dir():
+            names = {p.name.lower() for p in players.iterdir()
+                     if p.is_file() and re.fullmatch(r"[A-Z][a-z]{2,}", p.name)}
+        # A name that is also a word of the world (a creature, a place) is
+        # the world's word here; anything else would be a player named.
+        world = set()
+        for are in ROOT.glob("area/*.are"):
+            world |= set(re.findall(r"[a-z]+",
+                                    are.read_text(encoding="latin-1").lower()))
+        # Counted, never printed: the names are private.
+        self.assertEqual(len((words & names) - world), 0)
+        for pattern in (r"sk-[A-Za-z0-9_-]{8,}", r"(?i)api[_ -]?key", r"(?i)token",
+                        r"(?i)password", r"\b\d{1,3}(?:\.\d{1,3}){3}\b",
+                        r"[A-Za-z0-9+/]{32,}", r"ORACLE_|ANTHROPIC"):
+            self.assertIsNone(re.search(pattern, guide), pattern)
 
 
 class OracleWiringTests(unittest.TestCase):
