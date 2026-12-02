@@ -33,3 +33,17 @@ linux-vdso.so.1(__kernel_rt_sigreturn+0x0)[0xf0fa0a4bea60]
 /lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x98)[0xf0fa0a258598]
 /srv/toc/current/merc(_start+0x30)[0xb5e8eea41c70]
 === end ===
+=== crash: signal 11 at 1796171713 during game loop; the last commands, oldest first:
+build 1ab6f1d0b108a7673a4b988b7eebab30386b2828
+--- backtrace ---
+/srv/toc/current/merc(+0x16afe4)[0xba7800e1afe4]
+linux-vdso.so.1(__kernel_rt_sigreturn+0x0)[0xfa818d48da60]
+/srv/toc/current/merc(str_cmp+0x14)[0xba7800d903d8]
+/srv/toc/current/merc(bestiary_login+0x1f8)[0xba7800d68558]
+/srv/toc/current/merc(nanny+0xf94)[0xba7800d7ff78]
+/srv/toc/current/merc(game_loop_unix+0xb14)[0xba7800d81e74]
+/srv/toc/current/merc(main+0x1b8)[0xba7800d01b38]
+/lib/aarch64-linux-gnu/libc.so.6(+0x284c4)[0xfa818d2284c4]
+/lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x98)[0xfa818d228598]
+/srv/toc/current/merc(_start+0x30)[0xba7800d01c70]
+=== end ===
