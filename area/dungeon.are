@@ -55,6 +55,13 @@ Syntax: dungeon list                every run, its floor, level and party
                                     10, 30 and 50, against the ceilings
         dungeon loot score <item> [class]   a piece's share of its ceiling
         dungeon gem <type> <grade>  make a gem
+        dungeon report <run>        a run's detail file, summed up
+        dungeon simulate <seed> [level]     a run's floors laid out again
+        dungeon simulate run <run> [level]  from its seed; no rooms made
+        dungeon gear [player]       gear score, median and best marks, g
+        dungeon gear marks <class> <level>  the marks, slot by slot
+        dungeon gear score <vnum> <class>   one piece, as the Gear Finder
+        dungeon gear quality <item> <n>     mark a piece 0 junk..5 legend.
 
 The dungeons start switched OFF, and the switch is kept across reboots
 (area/dungeon_switch.txt).  While off, players are told the dungeons are
@@ -69,6 +76,18 @@ TUNE SET changes one field of a key, or a whole key's values, in memory.
 
 A crash or reboot closes the runs that were open as reason=crash at the
 next boot; their players wake in the hall with their cooldown refunded.
+
+Gear scaling: each member's worn gear is scored as the Gear Finder scores
+it for their class and placed between the world's median and best gear
+at their level: g from 0 to 1.  A floor's creatures get up to +40% hit
+points and +25% damage at the party's g (gearscale in tuning.dat), made
+at the run's start and at each floor.  Rewards never change with it.
+
+Logs: log/dungeons.tsv is public: a row a run, and every 30 minutes a
+gear row for each player online, by serial, never by name.  A run's full
+record is log/dungeons/<date>-<run>.tsv, on the host only (test runs in
+log/dungeons/test/).  tools/dungeon_report.py reads both: summary, flags,
+drift and scaling.
 ~
 
 0 'LOOT QUALITY' 'DUNGEON LOOT'~

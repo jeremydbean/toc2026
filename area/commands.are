@@ -3203,9 +3203,22 @@ level, skills, stats, race and the rest of what you wear.
   - With color on, the better figure shows in your BETTER color and the
     worse in your WORSE color: COLOR BETTER <color> changes one.
 
+Dungeon items (see DUNGEON) compare stat by stat: the piece's name in the
+color of its quality, a line for each stat either piece has, the change
+in your BETTER or WORSE color (an unchanged line dimmed), then a verdict:
+  Overall: +14% damage per round, -3 armour, 1% tougher: an upgrade.
+  - With color off the quality is a tag, as in "a runed blade [Rare]",
+    and each change reads "+2 better" or "-2 worse".
+  - With SCREENREADER on each stat is a sentence: "Hitroll 5 against 3,
+    better by 2."  No table.
+  - LOOK at a dungeon item for its card: quality, item level and every
+    stat.  Picking one up that you could wear says at once whether it is
+    an upgrade: "Upgrade: +9% damage per round over a steel sword."
+Other gear compares exactly as above.
+
 To settle it by hitting something, see DUMMY.
 
-See also: DUMMY, LORE, EQUIPMENT, SCORE, COLOR
+See also: DUMMY, LORE, EQUIPMENT, SCORE, COLOR, DUNGEON, SCREENREADER
 ~
 
 0 CONSIDER~
