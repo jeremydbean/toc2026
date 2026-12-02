@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 42041,
+   "free_mb": 42037,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -13,18 +13,18 @@
   "game_archives": {
    "characters": 37,
    "count": 271,
-   "newest_min": 66,
+   "newest_min": 71,
    "ok": true,
    "total_mb": 572,
    "verified": true
   },
   "mirror": {
-   "commit": "d016ffa2cadb",
+   "commit": "06b71f1327d3",
    "configured": true,
    "last_min": 0,
    "ok": true,
-   "public_commit": "d016ffa2cadb",
-   "reason": "mirror holds d016ffa2cadb",
+   "public_commit": "06b71f1327d3",
+   "reason": "mirror holds 06b71f1327d3",
    "status": "ok"
   },
   "public_sync": {
@@ -33,13 +33,13 @@
    "last_attempt_min": 0,
    "last_success_min": 0,
    "ok": true,
-   "reason": "pushed 1 files (0 characters)",
-   "remote_commit": "d016ffa2cadb"
+   "reason": "pushed 2 files (0 characters)",
+   "remote_commit": "06b71f1327d3"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 1,
+   "last_run_min": 2,
    "ok": true,
    "said": "started"
   },
@@ -61,7 +61,7 @@
      "needs_daemon_reload": false
     },
     "toc-game-recovery.service": {
-     "active": "inactive",
+     "active": "activating",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -157,8 +157,8 @@
    "ok": true
   }
  },
- "generated": 1796194680,
- "generated_utc": "2026-12-02T06:58:00Z",
+ "generated": 1796194980,
+ "generated_utc": "2026-12-02T07:03:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
