@@ -256,6 +256,66 @@ static void dq_name( CHAR_DATA *ch, OBJ_DATA *obj, char *out, size_t size )
         snprintf( out, size, "%s", name );
 }
 
+/*
+ * A name in a list (format_obj_to_char, act_info.c; a shop's LIST). As
+ * Diablo: every quality in its colour, junk grey and common white. In
+ * words, junk is said ("[Junk]", "(junk)": SALVAGE ALL fodder) and common
+ * is not -- Diablo's white is the plain text, and a tag on a third of the
+ * drops would bury the ones worth reading. The colour goes on here, at
+ * display time; nothing is stored. A screen reader hears the word after
+ * the name, inside a closing full stop: "A sword lies here (rare)."
+ */
+const char *dungeon_item_list_name( CHAR_DATA *ch, const OBJ_DATA *obj,
+                                    const char *plain, char *out, size_t size )
+{
+    const char *colour;
+    size_t len;
+    int q;
+    DQ_MODE mode;
+
+    if ( ch == NULL || obj == NULL || plain == NULL || *plain == '\0' || out == NULL
+    ||   size == 0 || ( q = dungeon_item_quality( obj ) ) < 0 )
+        return plain;
+    mode = dq_mode( ch );
+    len = strlen( plain );
+    out[0] = '\0';
+    if ( mode == DQ_MODE_COLOUR )
+    {
+        colour = dq_colour( ch, q );
+        if ( strlen( colour ) + len + strlen( color_reset_code() ) >= size )
+            return plain;
+        toc_strlcpy( out, colour, size );
+        toc_strlcat( out, plain, size );
+        toc_strlcat( out, color_reset_code(), size );
+        return out;
+    }
+    if ( q == DQUALITY_COMMON )
+        return plain;
+    if ( mode == DQ_MODE_PLAIN )
+    {
+        if ( strlen( dungeon_quality_name( q ) ) + 3 + len >= size )
+            return plain;
+        toc_strlcpy( out, "[", size );
+        toc_strlcat( out, dungeon_quality_name( q ), size );
+        toc_strlcat( out, "] ", size );
+        toc_strlcat( out, plain, size );
+        return out;
+    }
+    /* A screen reader: "a sword (rare)", "A sword lies here (rare)." */
+    if ( len + strlen( dq_word[q] ) + 4 >= size )
+        return plain;
+    if ( plain[len - 1] == '.' )
+        len--;
+    memcpy( out, plain, len );
+    out[len] = '\0';
+    toc_strlcat( out, " (", size );
+    toc_strlcat( out, dq_word[q], size );
+    toc_strlcat( out, ")", size );
+    if ( plain[len] == '.' )
+        toc_strlcat( out, ".", size );
+    return out;
+}
+
 /* A number with a fixed count of decimals, printed through integers so
    no double can run past the buffer. */
 static const char *dq_fix( char *buf, size_t size, double v, int places )

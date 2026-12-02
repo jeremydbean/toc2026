@@ -123,15 +123,15 @@ char *format_obj_to_char( OBJ_DATA *obj, CHAR_DATA *ch, bool fShort )
 
 	 <if used, declare in merc.h for new item spec>
 */
-    if ( fShort )
+    /* A dungeon piece's name in its quality's colour, or with its tag
+       (dungeon_compare.c); every other item's exactly as it was. */
     {
-        if ( obj->short_descr != NULL )
-            toc_strlcat( buf, obj->short_descr, sizeof(buf) );
-    }
-    else
-    {
-        if ( obj->description != NULL )
-            toc_strlcat( buf, obj->description, sizeof(buf) );
+        char named[MAX_STRING_LENGTH];
+        const char *text = fShort ? obj->short_descr : obj->description;
+
+        if ( text != NULL )
+            toc_strlcat( buf, dungeon_item_list_name( ch, obj, text, named, sizeof(named) ),
+                         sizeof(buf) );
     }
 
     return buf;

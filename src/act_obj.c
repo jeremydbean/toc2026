@@ -5781,6 +5781,7 @@ void do_list( CHAR_DATA *ch, char *argument )
 	bool found;
 	char arg[MAX_INPUT_LENGTH];
 	char price_buf[MAX_INPUT_LENGTH];
+	char name_buf[MAX_INPUT_LENGTH];
 
 	/* A Hyrule cave whose keeper keeps no shop says what it offers
 	   instead of "You can't do that here" (hyrule.c). */
@@ -5808,7 +5809,9 @@ void do_list( CHAR_DATA *ch, char *argument )
                 /* cost is gold; the purse is copper. Say which. */
                 format_price( cost, price_buf, sizeof(price_buf) );
                 snprintf( buf, sizeof(buf), "[%2d %10s] %s.%s\n\r",
-                    obj->level, price_buf, obj->short_descr,
+                    obj->level, price_buf,
+                    dungeon_item_list_name( ch, obj, obj->short_descr, name_buf,
+                                            sizeof(name_buf) ),
                     black_market_bought( ch, keeper, obj )
                         ? "  (you have had yours)" : "");
 		send_to_char( buf, ch );

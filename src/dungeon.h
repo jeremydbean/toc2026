@@ -110,6 +110,15 @@ void      dungeon_log_event  ( int run_id, const char *kind, const char *fields 
 int         dungeon_item_quality     ( const OBJ_DATA *obj );
 void        dungeon_item_set_quality ( OBJ_DATA *obj, int quality );
 const char *dungeon_quality_name     ( int quality );   /* "Rare" */
+/*
+ * An item's name as a list shows it to ch (inventory, the floor, LOOK IN a
+ * container or corpse, EQUIPMENT, a shop's LIST, a stash): plain (its
+ * short or long description) in its quality's colour, or "[Rare] " before
+ * it with colour off, or " (rare)" after it for a screen reader. Written
+ * into out; an ordinary item gets plain back, the same pointer.
+ */
+const char *dungeon_item_list_name   ( CHAR_DATA *ch, const OBJ_DATA *obj,
+                                       const char *plain, char *out, size_t size );
 
 /* What COMPARE measures, for dungeon_compare.c (gear_compare.c fills it:
    the item on in place of what is in that slot, all else as it stands). */
