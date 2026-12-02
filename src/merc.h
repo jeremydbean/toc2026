@@ -360,6 +360,15 @@ typedef enum
    spell is held at 100% whatever the class, guild or race
    (has_full_kit, handler.c). */
 #define LEVEL_FULL_KIT          (MAX_LEVEL - 4)
+/* The kit is reversible (review, 2026-12-01): grant_full_kit remembers
+   what it raised (pcdata->kit_raised/kit_prior, saved as KitSk) and
+   full_kit_revoke puts it back below 66. KitVer is this version once a
+   file has been through full_kit_login (abilities.c), which takes a
+   snapshot for a file kitted before there were snapshots. A file below
+   66 without one that holds KIT_REPAIR_MIN or more skills at 100 that
+   nothing of theirs gives was demoted with the kit: those are taken. */
+#define KIT_SNAPSHOT_VERSION    1
+#define KIT_REPAIR_MIN          10
 #define LEVEL_KING              (MAX_LEVEL - 11)
 #define LEVEL_HERO4             (MAX_LEVEL - 15)
 #define LEVEL_HERO3             (MAX_LEVEL - 16)
@@ -2683,6 +2692,13 @@ struct  pc_data
     int                 starving_ticks;
     int                 parched_ticks;
     sh_int              learned         [MAX_SKILL];
+    /* The immortal full kit's snapshot (LEVEL_FULL_KIT): kit_raised[sn]
+       when grant_full_kit raised sn, kit_prior[sn] what it was before.
+       Saved as KitSk <prior> '<skill>', and kit_version as KitVer (case
+       'K'); full_kit_revoke (abilities.c) puts each back. */
+    bool                kit_raised      [MAX_SKILL];
+    sh_int              kit_prior       [MAX_SKILL];
+    int                 kit_version;
     bool                group_known     [MAX_GROUP];
     ALIAS_DATA          alias           [MAX_ALIASES];
     sh_int              points;
@@ -2696,12 +2712,11 @@ struct  pc_data
     long                quest_pause;
     sh_int              pk_state;
     /* A DUEL under way (act_wiz.c, owner 2026-12-01): the other duellist's
-       name, "" when none -- a name, not a pointer, so nothing dangles --
-       and whether the duel made this one PK. While it did, pk_state 1 is
-       the duel's: save_char_obj writes the 0 it was, and duel_end puts it
-       back. */
+       name, "" when none -- a name, not a pointer, so nothing dangles.
+       Never saved. DUEL leaves pk_state alone: duel_pair lets the two,
+       and only they, fight each other (is_safe, is_safe_spell, KILL,
+       MURDER, check_killer). */
     char                duel_with       [32];
-    bool                duel_made_pk;
     /* A jail sentence (jail.c), while PLR_JAILED is set: jw_timer is the
        absolute release time, or JAIL_INDEFINITE until staff release
        them; 0 when free. Saved as Jw_Timer and JailInfo, case 'J'. */
@@ -4375,8 +4390,13 @@ bool    skill_roll_sure ( CHAR_DATA *ch );
 bool    has_full_kit    ( const CHAR_DATA *ch );
 bool    skill_level_reached ( const CHAR_DATA *ch, int sn );
 void    grant_full_kit  ( CHAR_DATA *ch );
+bool    full_kit_skill  ( int sn );
+void    full_kit_forget ( CHAR_DATA *ch );
+int     full_kit_revoke ( CHAR_DATA *ch );
+void    full_kit_login  ( CHAR_DATA *ch, bool new_character );
 void    duel_end        ( CHAR_DATA *ch );
 void    duel_check      ( CHAR_DATA *ch );
+bool    duel_pair       ( const CHAR_DATA *ch, const CHAR_DATA *victim );
 bool    skill_roll_landed ( CHAR_DATA *ch, bool landed );
 bool    skill_roll_missed ( CHAR_DATA *ch, bool missed );
 int     get_weapon_sn   ( CHAR_DATA *ch );
@@ -5128,7 +5148,6 @@ void    cooldown_set_ready      ( CHAR_DATA *ch, int sn, time_t ready );
 time_t  cooldown_ready_clamped  ( int sn, time_t ready );
 void    cooldowns_show          ( CHAR_DATA *ch, bool heading );
 int     ability_cooldown_seconds( int sn );
-bool    pvp_level_gap_refuses   ( CHAR_DATA *ch, CHAR_DATA *victim );
 bool    bulwark_refuses         ( CHAR_DATA *ch, DO_FUN *fun );
 bool    tumble_dodge_bonus      ( CHAR_DATA *victim, int *chance );
 int     ability_absorb          ( CHAR_DATA *victim, int dam, int ward_permille );

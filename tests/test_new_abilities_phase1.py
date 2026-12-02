@@ -156,10 +156,13 @@ class SourceTests(unittest.TestCase):
         rounds = src("abilities_round.c")
         for fn in ("void do_jab(", "void do_hamstring("):
             text = body(rounds, fn)
-            self.assertIn("pvp_level_gap_refuses( ch, victim )", text)
+            # Between players the ordinary PK window, is_safe, and nothing
+            # more (review, 2026-12-01): blindness's level gap is gone.
+            self.assertIn("strike_refused( ch, victim )", text)
+            self.assertNotIn("pvp_level_gap_refuses", text)
             self.assertIn("hyrule_native( victim )", text)
             self.assertLess(text.index("hyrule_native"), text.index("WAIT_STATE"))
-        self.assertIn("castle == 0", body(rounds, "bool pvp_level_gap_refuses("))
+        self.assertIn("is_safe( ch, victim )", body(rounds, "static bool strike_refused("))
         flee = body(src("fight.c"), "void do_flee(")
         self.assertLess(flee.index("is_held( ch )"), flee.index("move_char( ch, door"))
         ready = body(rounds, "bool ability_ready(")
@@ -443,16 +446,19 @@ class WarriorAndThiefTests(unittest.TestCase):
                 self.assertIn("finds no tendon", t.sync("hamstring moblin"))
                 st.sync("slay moblin")
 
-                # Players: blindness's rule, in an arena.
+                # Players: the ordinary PK window -- in an arena, anyone,
+                # three levels apart included (blindness's gap refused it).
                 st.sync(f"transfer zabthief {ARENA}")
                 with mud.connect(timeout=120) as m, mud.connect(timeout=120) as m2:
                     login(m, "Zabmage", PW)
                     login(m2, "Zabcaster", PW)
-                    st.sync("set char zabmage hp 4000")
-                    st.sync("restore zabmage")
+                    for n in ("zabmage", "zabcaster"):
+                        st.sync(f"set char {n} hp 4000")
+                        st.sync(f"restore {n}")
                     st.sync("set skill zabmage 'magic missile' 100")
-                    self.assertIn("unable to affect your victim", t.sync("jab zabcaster"))
-                    self.assertIn("unable to affect your victim", t.sync("hamstring zabcaster"))
+                    until(t, "jab zabcaster", ("gags and cannot speak",))
+                    until(t, "hamstring zabcaster", ("cut Zabcaster's hamstring",))
+                    st.sync(f"at {ARENA} peace")
                     until(t, "hamstring zabmage", ("cut Zabmage's hamstring",))
                     self.assertIn("hamstrung leg will not carry you away", m.sync("flee"))
                     self.assertRegex(m.sync("affects"), r"Hamstring: cannot flee, DEX -2, \d+ more rounds?\.")

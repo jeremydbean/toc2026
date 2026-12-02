@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261201pkabilities 2026-12-01
+Hamstring, Throat Jab and Despair work on players now.  They reach anyone
+you may attack: in the arena, in a duel, or both of you PK and within five
+levels.  HELP HAMSTRING.
+
 @ 20261201bestiary 2026-12-01
 BESTIARY shows every kind of creature in each area and how many you have
 slain.  Slay them all for that area's achievement; holidays have their own,
@@ -28,8 +33,8 @@ player's name always wins over an area's.  HELP GATE.
 
 @ 20261201immortalkit 2026-12-01 staff
 Staff from level 66 hold every skill and spell at 100%, whatever their
-class.  GOTO takes an area's name (GOTO HYRULE).  DUEL makes a player PK only
-for the duel, and the saved file never keeps it.  HELP DUEL.
+class.  GOTO takes an area's name (GOTO HYRULE).  DUEL never makes anyone
+PK: the two may fight only each other.  HELP DUEL.
 
 @ 20261201newabilities 2026-12-01
 Fifteen new skills and spells have arrived, from Provoke to Corpse Burst.

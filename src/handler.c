@@ -256,7 +256,10 @@ int check_immune(CHAR_DATA *ch, int dam_type)
  * grant_full_kit sets learned[] at login and when ADVANCE brings them
  * there, and every gate that would stop them using one asks this. By
  * level, never trust: a lower character trusted with staff commands
- * gets nothing, and nothing changes for anyone below 66.
+ * gets nothing, and nothing changes for anyone below 66. It is undone
+ * below 66: grant_full_kit remembers what each skill it raised was, and
+ * full_kit_revoke (abilities.c) puts it back -- ADVANCE down, remort,
+ * and the login of a file somehow left below 66 with it.
  */
 bool has_full_kit( const CHAR_DATA *ch )
 {
@@ -274,7 +277,25 @@ bool skill_level_reached( const CHAR_DATA *ch, int sn )
         || ch->level >= skill_table[sn].skill_level[ch->class];
 }
 
-/* Every named skill and spell at 100% for a character with the kit. */
+/* Whether the kit holds sn: a named skill_table row, not the reserved
+   one. Effect-only rows (petrify: -1 for every class, 2026-12-01 crash)
+   are no skill to hold: SKILLS indexed its lists by that -1. */
+bool full_kit_skill( int sn )
+{
+    int cl;
+
+    if ( sn <= 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+	return false;
+    for ( cl = 0; cl < MAX_CLASS; cl++ )
+	if ( skill_table[sn].skill_level[cl] >= 0 )
+	    return true;
+    return false;
+}
+
+/* Every named skill and spell at 100% for a character with the kit,
+   remembering what each one raised was (kit_raised, kit_prior) the first
+   time it raises it, so full_kit_revoke can put it back. A skill already
+   at 100 is theirs and not marked. */
 void grant_full_kit( CHAR_DATA *ch )
 {
     int sn;
@@ -283,17 +304,29 @@ void grant_full_kit( CHAR_DATA *ch )
 	return;
     for ( sn = 0; sn < MAX_SKILL && skill_table[sn].name != NULL; sn++ )
     {
-	int cl;
-	bool any_class = false;
-
-	/* Effect-only rows (petrify: -1 for every class, 2026-12-01 crash)
-	   are no skill to hold: SKILLS indexed its lists by that -1. */
-	for ( cl = 0; cl < MAX_CLASS; cl++ )
-	    if ( skill_table[sn].skill_level[cl] >= 0 )
-		any_class = true;
-	if ( !any_class || sn == 0 )
+	if ( !full_kit_skill( sn ) || ch->pcdata->learned[sn] >= 100 )
 	    continue;
+	if ( !ch->pcdata->kit_raised[sn] )
+	{
+	    ch->pcdata->kit_raised[sn] = true;
+	    ch->pcdata->kit_prior[sn] = (sh_int) UMAX( 0, ch->pcdata->learned[sn] );
+	}
 	ch->pcdata->learned[sn] = 100;
+    }
+}
+
+/* Every skill was just wiped (remort, a guild switch): there is nothing
+   of the kit's left to put back. */
+void full_kit_forget( CHAR_DATA *ch )
+{
+    int sn;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+	return;
+    for ( sn = 0; sn < MAX_SKILL; sn++ )
+    {
+	ch->pcdata->kit_raised[sn] = false;
+	ch->pcdata->kit_prior[sn] = 0;
     }
 }
 

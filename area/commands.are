@@ -5965,11 +5965,13 @@ Forces two players into a fight.  Player2 is taken to player1's room,
 any fight either was in is stopped, and player1 strikes first.  Only the
 two players and you are told.
 
-  - A player who was not PK is PK only for the duel.  It ends when either
-    dies, when they stop fighting each other (PEACE, FLEE, RECALL, leaving
-    the room), or when either quits or loses link; then each is told and
-    is no longer PK.  The saved file never keeps the duel's PK.
-  - A player who was already PK stays PK.
+  - The two may fight each other whatever their PK and levels, and only
+    each other: DUEL makes nobody PK, so no other player may attack a
+    duellist who was not PK already, and neither is made WANTED for it.
+  - A player who was already PK stays PK, open to PK as ever.
+  - It ends when either dies, when they stop fighting each other (PEACE,
+    FLEE, RECALL, leaving the room), or when either quits or loses link;
+    then each is told.  Nothing of it is saved.
   - Refused if either player outranks you or either is jailed.
 
 See also: PEACE

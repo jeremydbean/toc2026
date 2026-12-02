@@ -2744,6 +2744,11 @@ bool is_safe(CHAR_DATA *ch, CHAR_DATA *victim )
 	if (!IS_NPC(ch) && IS_SET(ch->in_room->room_flags, ROOM_ARENA) )
 	    return false;
 
+	/* A DUEL: these two may fight each other whatever their PK and
+	   levels, and nobody else gains anything by it (act_wiz.c). */
+	if ( duel_pair( ch, victim ) )
+	    return false;
+
 	if ( !IS_NPC(victim) && !IS_SET(victim->act,PLR_WANTED) &&
 	((ch->level - victim->level > 5) || (victim->level - ch->level > 5)))
 	{
@@ -2973,6 +2978,10 @@ bool is_safe_spell(CHAR_DATA *ch, CHAR_DATA *victim, bool area )
 	if (IS_IMMORTAL(ch) && !area)
 	    return false;
 
+	/* A DUEL: the two duellists, and only they (is_safe). */
+	if ( duel_pair( ch, victim ) )
+	    return false;
+
 	/* no pets */
 	if (IS_NPC(victim) && IS_SET(victim->act,ACT_PET))
 	    return true;
@@ -3039,6 +3048,18 @@ void check_killer( CHAR_DATA *ch, CHAR_DATA *victim )
      * Arenas are kewl
      */
     if ( IS_SET(ch->in_room->room_flags, ROOM_ARENA) )
+	return;
+
+    /* Nor is a DUEL staff forced: neither duellist is made WANTED for
+       it, which would set the city guards on them and lift the level
+       limit for every PK player (act_wiz.c). A duellist's charmie or
+       pet joining in on the other duellist is the duel too: asked here,
+       before the charm branch below makes its master WANTED. */
+    if ( duel_pair( ch, victim ) )
+	return;
+    if ( IS_NPC(ch) && ch->master != NULL
+    &&   ( IS_AFFECTED(ch, AFF_CHARM) || IS_SET(ch->act, ACT_PET) )
+    &&   duel_pair( ch->master, victim ) )
 	return;
 
     /*
@@ -5296,7 +5317,8 @@ void do_kill( CHAR_DATA *ch, char *argument )
 
 
 
-    if ((!IS_NPC(ch)) && (victim->fighting != NULL) && (!IS_NPC(victim)))
+    if ((!IS_NPC(ch)) && (victim->fighting != NULL) && (!IS_NPC(victim))
+    &&  !duel_pair( ch, victim ))
     {   if ((ch->pcdata->pk_state != 1) ||
             ((ch->pcdata->pk_state == 1) && (victim->pcdata->pk_state != 1)))
         {   send_to_char("Kill stealing is not permitted.\n\r",ch);
@@ -5405,7 +5427,8 @@ void do_murder( CHAR_DATA *ch, char *argument )
     if( IS_IMMORTAL(ch) || IS_IMMORTAL(victim) )
 	return;
 
-    if(victim->fighting && !IS_NPC(ch) && !IS_NPC(victim)) {
+    if(victim->fighting && !IS_NPC(ch) && !IS_NPC(victim)
+    && !duel_pair( ch, victim )) {
         if(ch->pcdata->pk_state != 1 || victim->pcdata->pk_state != 1) {
             send_to_char("Kill stealing is not permitted.\n\r",ch);
             return;

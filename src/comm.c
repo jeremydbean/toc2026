@@ -4515,8 +4515,9 @@ case CON_DEFAULT_CHOICE:
 	       achievement already made (bestiary.c). */
 	    bestiary_login( ch, is_new_character );
 	    /* The immortal full kit: every skill and spell at 100% from
-	       level 66, by level (handler.c). */
-	    grant_full_kit( ch );
+	       level 66, by level (handler.c), and put back below it; a file
+	       from before its snapshots gets one (abilities.c). */
+	    full_kit_login( ch, is_new_character );
 	    /* Their password moved to SHA-512 at this login: say so, once,
 	       and write it down (login_password_upgrade). */
 	    if ( !IS_NPC(ch) && ch->pcdata->pwd_upgraded )

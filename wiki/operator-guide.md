@@ -53,7 +53,9 @@ wizinvis staff. To make somebody staff, make them an immortal by level.
 at 100%** (owner, 2026-12-01), whatever the class, guild or race: set at
 login and on ADVANCE, and every class, guild and level gate lets them
 through. By level, not trust -- a lower character trusted to 70 gets
-nothing.
+nothing. It is undone below 66: ADVANCE down puts each skill the kit raised
+back to what it was (0 if they never had it), and a relog keeps that; a
+promotion grants it again.
 
 The same holds for possession: SWITCH is refused to anybody below immortal
 level, trust or not (2026-11-14), and a switched immortal's QUIT returns them
@@ -473,10 +475,12 @@ Relevant command families include:
   player-version restore, according to trust.
 - `goto` also takes an area's name (GOTO HYRULE): the entrance WALKTO AREAS
   walks to, when no character, object or room has that name.
-- `duel <p1> <p2>` (trust 66) forces a fight. A player who was not PK is PK
-  only for the duel: it ends when either dies, when they stop fighting each
-  other (PEACE, FLEE, RECALL, leaving), or when either quits or loses link,
-  and the saved file never keeps the duel's PK. One already PK stays PK.
+- `duel <p1> <p2>` (trust 66) forces a fight. It never touches PK: the two
+  may fight each other whatever their PK and levels, and only each other --
+  no third player may attack a duellist who was not PK already, and neither
+  is made WANTED for it. One already PK stays PK, open to PK as ever. It
+  ends when either dies, when they stop fighting each other (PEACE, FLEE,
+  RECALL, leaving), or when either quits or loses link; nothing is saved.
 
 ### Jail sentences
 

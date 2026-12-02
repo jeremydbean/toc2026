@@ -841,6 +841,7 @@ static void guild_switch_apply( CHAR_DATA *ch, int new_guild, DString *report,
     /* Everything off; the new guild in; what is owed and held, back. */
     for ( sn = 0; sn < MAX_SKILL; sn++ )
         ch->pcdata->learned[sn] = 0;
+    full_kit_forget( ch );      /* the kit's snapshot went with them */
     ch->pcdata->guild = (sh_int) new_guild;
     apply_class_and_guild_skills( ch );
     for ( gn = 0; gn < MAX_GROUP && group_table[gn].name != NULL; gn++ )
@@ -1250,4 +1251,193 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
               NEW_ABILITIES_VERSION, ch->name, ngiven, nlater );
     log_string( buf );
     save_char_obj( ch );
+}
+
+/*
+ * The immortal full kit, undone (review, 2026-12-01). grant_full_kit
+ * (handler.c) raises every skill to 100 from level 66 and remembers what
+ * each one it raised was; below 66 full_kit_revoke puts each back. Before
+ * there were snapshots a demotion kept the lot: at 65 skill_level_reached
+ * lets through every other-class skill whose table level is 62, so a
+ * demoted necromancer bashed and cast fireball at 100% for good.
+ */
+
+/* Every skill ch could hold without staff: what GAIN sells their class
+   and guild, the groups a character of theirs is given (rom basics, the
+   class's base and default, the guild's, the race's), the groups they
+   know, their class's weapons, recall, and what any class may be given
+   (psionics, shadowmeld, a warrior/warrior's hero's grip). */
+static void kit_legit_skills( CHAR_DATA *ch, bool *legit )
+{
+    static ABILITY_SOURCE src[MAX_SKILL];
+    const char *given[4 + 5];
+    sh_int *const weapon_gsn[8] =
+    {
+        &gsn_sword, &gsn_dagger, &gsn_spear,  &gsn_mace,
+        &gsn_axe,   &gsn_flail,  &gsn_whip,   &gsn_polearm
+    };
+    int ngiven = 0, i, sn, gn;
+
+    memset( legit, 0, sizeof(bool) * MAX_SKILL );
+    if ( ch->class < 0 || ch->class >= MAX_CLASS )
+        return;
+    ability_sources_build( ch->class, ch->pcdata->guild, src );
+    for ( sn = 0; sn < MAX_SKILL; sn++ )
+        if ( src[sn].gm != ABILITY_NONE || is_psionic_sn( sn ) )
+            legit[sn] = TRUE;
+
+    given[ngiven++] = "rom basics";
+    given[ngiven++] = class_table[ch->class].base_group;
+    given[ngiven++] = class_table[ch->class].default_group;
+    if ( ( given[ngiven] = guild_group_name( ch->pcdata->guild ) ) != NULL )
+        ngiven++;
+    if ( ch->race >= 0 && ch->race < MAX_PC_RACE )
+        for ( i = 0; i < 5 && pc_race_table[ch->race].skills[i] != NULL; i++ )
+            given[ngiven++] = pc_race_table[ch->race].skills[i];
+    for ( i = 0; i < ngiven; i++ )
+    {
+        if ( given[i] == NULL )
+            continue;
+        if ( ( sn = skill_lookup( given[i] ) ) >= 0 )
+            legit[sn] = TRUE;
+        else if ( ( gn = group_lookup( given[i] ) ) >= 0 )
+            group_skills( gn, legit );
+    }
+    for ( gn = 0; gn < MAX_GROUP && group_table[gn].name != NULL; gn++ )
+        if ( ch->pcdata->group_known[gn] )
+            group_skills( gn, legit );
+    for ( i = 0; i < 8; i++ )
+        if ( class_table[ch->class].weapon_prof[i] > 0 && *weapon_gsn[i] > 0 )
+            legit[*weapon_gsn[i]] = TRUE;
+    if ( gsn_recall > 0 )
+        legit[gsn_recall] = TRUE;
+    if ( gsn_shadowmeld > 0 )
+        legit[gsn_shadowmeld] = TRUE;
+    if ( gsn_heros_grip > 0 && is_warrior_warrior( ch ) )
+        legit[gsn_heros_grip] = TRUE;
+}
+
+/* Below 66: each skill the kit raised back to what it was, and the marks
+   cleared. A group GAINed while the kit held its skills at 100 shows only
+   in group_known; what GAIN gives (1%) is kept for its skills. Returns how
+   many were put back. */
+int full_kit_revoke( CHAR_DATA *ch )
+{
+    bool in_known[MAX_SKILL];
+    int sn, gn, n = 0;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return 0;
+    memset( in_known, 0, sizeof(in_known) );
+    for ( gn = 0; gn < MAX_GROUP && group_table[gn].name != NULL; gn++ )
+        if ( ch->pcdata->group_known[gn] )
+            group_skills( gn, in_known );
+    for ( sn = 0; sn < MAX_SKILL; sn++ )
+    {
+        int was;
+
+        if ( !ch->pcdata->kit_raised[sn] )
+            continue;
+        was = ch->pcdata->kit_prior[sn];
+        if ( was <= 0 && in_known[sn] )
+            was = 1;
+        ch->pcdata->learned[sn] = (sh_int) URANGE( 0, was, 100 );
+        ch->pcdata->kit_raised[sn] = false;
+        ch->pcdata->kit_prior[sn] = 0;
+        n++;
+    }
+    return n;
+}
+
+/* A file from before snapshots (no KitVer). At 66 or more it held the kit
+   with nothing remembered: each kit skill at 100 that nothing of theirs
+   gives (kit_legit_skills) is marked the kit's, from 0; one something
+   does give is kept as it stands -- what they had before is not known,
+   and taking it would strip what they could have learned. Below 66 it
+   may have been demoted with the kit: KIT_REPAIR_MIN or more such skills
+   at 100 is the kit's mark, and those are taken, logged by name. Fewer
+   are left as they are and logged for staff (SET SKILL gives one too). */
+static void full_kit_legacy( CHAR_DATA *ch )
+{
+    static bool legit[MAX_SKILL];
+    char names[MAX_STRING_LENGTH];
+    char buf[MAX_STRING_LENGTH + 200];
+    int sn, n = 0;
+
+    kit_legit_skills( ch, legit );
+    names[0] = '\0';
+    for ( sn = 0; sn < MAX_SKILL && skill_table[sn].name != NULL; sn++ )
+        if ( full_kit_skill( sn ) && !legit[sn] && ch->pcdata->learned[sn] >= 100 )
+        {
+            n++;
+            if ( names[0] != '\0' )
+                toc_strlcat( names, ", ", sizeof(names) );
+            toc_strlcat( names, skill_table[sn].name, sizeof(names) );
+        }
+    if ( n == 0 )
+        return;
+
+    if ( has_full_kit( ch ) )
+    {
+        for ( sn = 0; sn < MAX_SKILL && skill_table[sn].name != NULL; sn++ )
+            if ( full_kit_skill( sn ) && !legit[sn] && ch->pcdata->learned[sn] >= 100 )
+            {
+                ch->pcdata->kit_raised[sn] = true;
+                ch->pcdata->kit_prior[sn] = 0;
+            }
+        snprintf( buf, sizeof(buf), "Kit snapshot: %s (level %d) held the kit before "
+                  "snapshots; %d skills no source of theirs gives are marked the kit's.",
+                  ch->name, ch->level, n );
+        log_string( buf );
+        return;
+    }
+
+    if ( n < KIT_REPAIR_MIN )
+    {
+        snprintf( buf, sizeof(buf), "Kit check: %s (level %d) holds %d skills at 100 that "
+                  "no source of theirs gives, too few to be the kit; left as they are: %s",
+                  ch->name, ch->level, n, names );
+        log_string( buf );
+        return;
+    }
+    for ( sn = 0; sn < MAX_SKILL && skill_table[sn].name != NULL; sn++ )
+        if ( full_kit_skill( sn ) && !legit[sn] && ch->pcdata->learned[sn] >= 100 )
+            ch->pcdata->learned[sn] = 0;
+    snprintf( buf, sizeof(buf), "Kit repair: %s (level %d) kept the immortal kit below %d; "
+              "%d skills no source of theirs gives were taken: %s",
+              ch->name, ch->level, LEVEL_FULL_KIT, n, names );
+    log_string( buf );
+    wizinfo( "Kit repair: a character kept the immortal kit below its level; see the log.",
+             LEVEL_IMMORTAL );
+    send_to_char( "The skills and spells the immortal kit gave you are gone with it.\n\r", ch );
+}
+
+/* At login, after the launch grant: a file without a snapshot gets one
+   (or its repair), then the kit is granted from 66 and undone below. */
+void full_kit_login( CHAR_DATA *ch, bool new_character )
+{
+    bool changed = false;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    if ( ch->pcdata->kit_version < KIT_SNAPSHOT_VERSION )
+    {
+        if ( !new_character )
+            full_kit_legacy( ch );
+        ch->pcdata->kit_version = KIT_SNAPSHOT_VERSION;
+        changed = true;
+    }
+    if ( has_full_kit( ch ) )
+        grant_full_kit( ch );
+    else if ( full_kit_revoke( ch ) > 0 )
+    {
+        char buf[MAX_STRING_LENGTH];
+
+        snprintf( buf, sizeof(buf), "Kit: %s logged in at level %d with the kit's "
+                  "skills; each put back.", ch->name, ch->level );
+        log_string( buf );
+        changed = true;
+    }
+    if ( changed )
+        save_char_obj( ch );
 }

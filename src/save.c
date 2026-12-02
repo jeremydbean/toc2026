@@ -1313,6 +1313,9 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
        abilities still waiting out a cooldown, by name (abilities.c,
        abilities_round.c). */
     fprintf( fp, "AbilVer %d\n", ch->pcdata->abilities_version );
+    /* The immortal kit's snapshot has been taken for this file (abilities.c,
+       full_kit_login); its KitSk lines follow the skills. */
+    fprintf( fp, "KitVer %d\n", ch->pcdata->kit_version );
     fprintf( fp, "BestVer %d\n", ch->pcdata->bestiary_version );
     {
 	int ci;
@@ -1479,8 +1482,9 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
          fprintf( fp,"Quest_Pause %ld\n",   ch->pcdata->quest_pause);
       else
 	 fprintf(fp,"Quest_Pause %d\n", 0);
-      /* A DUEL's PK is never saved: the 0 it was (act_wiz.c). */
-      if(ch->pcdata->pk_state > 0 && !ch->pcdata->duel_made_pk )
+      /* DUEL never touches pk_state (act_wiz.c), so this is the
+         character's own. */
+      if(ch->pcdata->pk_state > 0 )
 	fprintf(fp,"Pk_State %d\n",	   	ch->pcdata->pk_state);
       else
 	fprintf(fp,"Pk_State %d\n",0);
@@ -1659,6 +1663,15 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 		fprintf( fp, "Sk %d '%s'\n",
 		    ch->pcdata->learned[sn], skill_table[sn].name );
 	    }
+	}
+
+	/* What the immortal kit raised each skill from (handler.c), so a
+	   demotion below 66 puts it back after a relog too. */
+	for ( sn = 0; sn < MAX_SKILL; sn++ )
+	{
+	    if ( skill_table[sn].name != NULL && ch->pcdata->kit_raised[sn] )
+		fprintf( fp, "KitSk %d '%s'\n",
+		    ch->pcdata->kit_prior[sn], skill_table[sn].name );
 	}
 
 	for ( gn = 0; gn < MAX_GROUP; gn++ )
@@ -5023,6 +5036,26 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    }
 	    break;
 
+	case 'K':
+	    KEY( "KitVer", ch->pcdata->kit_version, fread_number( fp ) );
+	    /* KitSk <prior> '<skill>': the immortal kit raised this skill
+	       from <prior> (abilities.c). Read as Sk is: the rest of the line
+	       is the name. */
+	    if ( !str_cmp( word, "KitSk" ) )
+	    {
+		char skill_name[MAX_INPUT_LENGTH];
+		int prior = fread_number( fp );
+		int sn;
+
+		fread_skill_name( fp, skill_name, sizeof(skill_name) );
+		if ( ( sn = skill_lookup( skill_name ) ) >= 0 )
+		{
+		    ch->pcdata->kit_raised[sn] = true;
+		    ch->pcdata->kit_prior[sn] = (sh_int) URANGE( 0, prior, 100 );
+		}
+		fMatch = true;
+	    }
+	    break;
 
 	case 'L':
 	    KEY( "LastOut",	ch->pcdata->last_logout,	fread_number( fp ) );

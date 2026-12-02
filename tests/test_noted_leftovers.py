@@ -147,7 +147,10 @@ class SourceTests(unittest.TestCase):
         lag = despair.index("WAIT_STATE( ch, skill_table[gsn_despair].beats );")
         self.assertLess(lag, despair.index("ability_roll( ch, gsn_despair )"),
                         "lag on a hit or a miss")
-        self.assertLess(despair.index("pvp_level_gap_refuses( ch, victim )"), lag)
+        # Between players the ordinary PK window (strike_refused's is_safe),
+        # not blindness's level gap (review, 2026-12-01).
+        self.assertNotIn("pvp_level_gap_refuses", despair)
+        self.assertLess(despair.index("strike_refused( ch, victim )"), lag)
         self.assertLess(despair.index("hyrule_native( victim )"), lag)
         self.assertIn("ACT_SENTINEL", despair)
         self.assertLess(despair.index("ACT_SENTINEL"), despair.index("do_flee( victim"))

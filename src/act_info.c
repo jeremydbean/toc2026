@@ -5878,6 +5878,9 @@ void do_remort( CHAR_DATA *ch, char *arg)
    /* What the character had practised shadowmeld to. Every other skill
       goes, but this one is a remort gift, and taking a later remort must
       never be the thing that costs it. */
+   /* The immortal kit's skills back to what they were first (abilities.c),
+      so a shadowmeld only the kit gave is not kept as the remort gift. */
+   full_kit_revoke( ch );
    if ( gsn_shadowmeld > 0 )
       kept_meld = ch->pcdata->learned[gsn_shadowmeld];
 

@@ -29,8 +29,11 @@ class SourceTests(unittest.TestCase):
         self.assertIn("#define SKILL_LIST_LEVELS   LEVEL_IMMORTAL", skills)
         self.assertEqual(skills.count("if ( lev < 0 || lev >= SKILL_LIST_LEVELS )"), 2)
         handler = (ROOT / "src" / "handler.c").read_text(encoding="latin-1")
+        # The guard is full_kit_skill (2026-12-01), which the grant asks.
+        rows = handler[handler.index("bool full_kit_skill( int sn )"):]
+        self.assertIn("skill_level[cl] >= 0", rows[:600])
         kit = handler[handler.index("void grant_full_kit"):]
-        self.assertIn("skill_level[cl] >= 0", kit[:900])
+        self.assertIn("!full_kit_skill( sn )", kit[:900])
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")

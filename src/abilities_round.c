@@ -346,15 +346,6 @@ void do_cooldowns( CHAR_DATA *ch, char *argument )
 /* Rules the abilities share                                           */
 /* ------------------------------------------------------------------ */
 
-/* The rule blindness, sleep and plague keep between players: only on one
-   more than five levels below you, unless both are castle members. */
-bool pvp_level_gap_refuses( CHAR_DATA *ch, CHAR_DATA *victim )
-{
-    return ch != victim && !IS_NPC(ch) && !IS_NPC(victim)
-        && ch->pcdata->castle == 0 && victim->pcdata->castle == 0
-        && ch->level - victim->level <= 5;
-}
-
 /* Behind a bulwark, no offensive skill: the commands that attack with a
    skill rather than a swing of the round. */
 bool bulwark_refuses( CHAR_DATA *ch, DO_FUN *fun )
@@ -789,7 +780,12 @@ static CHAR_DATA *ability_foe( CHAR_DATA *ch, char *argument, const char *what )
     return victim;
 }
 
-/* The refusals every strike at a foe shares, before any lag. */
+/* The refusals every strike at a foe shares, before any lag. Between
+   players is_safe is the whole rule: the ordinary PK window (both PK and
+   within five levels, or WANTED), the arena, and a DUEL partner. The new
+   abilities once added blindness's "more than five levels below you" on
+   top, which no PK attack could ever meet (review, 2026-12-01); that rule
+   stays blindness's, sleep's and plague's alone. */
 static bool strike_refused( CHAR_DATA *ch, CHAR_DATA *victim )
 {
     if ( IS_AFFECTED2( victim, AFF2_GHOST ) )
@@ -922,11 +918,6 @@ void do_hamstring( CHAR_DATA *ch, char *argument )
         send_to_char( "You need a weapon to hamstring with.\n\r", ch );
         return;
     }
-    if ( pvp_level_gap_refuses( ch, victim ) )
-    {
-        send_to_char( "You are unable to affect your victim.\n\r", ch );
-        return;
-    }
     if ( IS_NPC(victim) && hyrule_native( victim ) )
     {
         act( "$N stands on Hyrule's own ground; your blade finds no tendon to cut.",
@@ -973,7 +964,7 @@ void do_hamstring( CHAR_DATA *ch, char *argument )
  * every way out closed or barred to it. Hyrule's creatures hold their
  * ground; a sentinel holds its post (a shopkeeper or guild guard is never
  * driven from where it stands); the treasure goblin is not refused -- he
- * runs anyway. Between players, blindness's rule.
+ * runs anyway. Between players, the ordinary PK window (strike_refused).
  */
 void do_despair( CHAR_DATA *ch, char *argument )
 {
@@ -986,11 +977,6 @@ void do_despair( CHAR_DATA *ch, char *argument )
         return;
     if ( strike_refused( ch, victim ) )
         return;
-    if ( pvp_level_gap_refuses( ch, victim ) )
-    {
-        send_to_char( "You are unable to affect your victim.\n\r", ch );
-        return;
-    }
     if ( IS_NPC(victim) && hyrule_native( victim ) )
     {
         act( "$N will not be driven from $S ground.", ch, NULL, victim, TO_CHAR );
@@ -1323,11 +1309,6 @@ void do_jab( CHAR_DATA *ch, char *argument )
         return;
     if ( strike_refused( ch, victim ) )
         return;
-    if ( pvp_level_gap_refuses( ch, victim ) )
-    {
-        send_to_char( "You are unable to affect your victim.\n\r", ch );
-        return;
-    }
     if ( IS_NPC(victim) && hyrule_native( victim ) )
     {
         act( "$N answers to Hyrule; no jab will silence it.", ch, NULL, victim, TO_CHAR );
