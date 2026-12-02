@@ -2703,6 +2703,10 @@ struct  pc_data
     long   black_market_stock;
     char * black_market_bought;
     char * changes_seen;     /* CHANGES: "id:count ...", changes.c */
+    /* CHANGES BRIEF: a change read once is a one-line headline after.
+       Off (CHANGES FULL, the default): the ten newest in full every
+       time. Saved as ChangesBrief, case 'C'; a file without it is FULL. */
+    bool   changes_brief;
     /* The big update whose login alert this character cleared (UPDATE
        CLEAR; changes.c, BIG_UPDATE_ID). Saved as UpdateSeen, case 'U'. */
     char   update_seen[BIG_UPDATE_ID_SIZE];

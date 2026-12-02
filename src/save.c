@@ -1309,6 +1309,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
         fprintf( fp, "BlackMarket %ld %s~\n", ch->pcdata->black_market_stock,
                  ch->pcdata->black_market_bought ? ch->pcdata->black_market_bought : "" );
     fprintf( fp, "ChangesSeen %s~\n", ch->pcdata->changes_seen ? ch->pcdata->changes_seen : "" );
+    if ( ch->pcdata->changes_brief )
+        fprintf( fp, "ChangesBrief 1\n" );
     /* The big update whose login alert was cleared (changes.c). */
     if ( ch->pcdata->update_seen[0] != '\0' )
         fprintf( fp, "UpdateSeen %s\n", ch->pcdata->update_seen );
@@ -4805,6 +4807,7 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    KEY( "Cast",	ch->pcdata->castle,
 					(sh_int)(castle_lookup(fread_word( fp ) )) );
 	    KEY( "CasinoWon",	ch->pcdata->casino_winnings,	fread_long( fp ) );
+	    KEY( "ChangesBrief",	ch->pcdata->changes_brief,	fread_number( fp ) != 0 );
 	    KEYS( "ChangesSeen",	ch->pcdata->changes_seen );
 	    KEY( "Creator",	ch->pcdata->creator,	fread_number( fp ) != 0 );
 	    KEY( "CasinoLost",	ch->pcdata->casino_losses,	fread_long( fp ) );

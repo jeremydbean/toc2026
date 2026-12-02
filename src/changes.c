@@ -7,6 +7,9 @@
  * Owner, 2026-12-01: still too long. CHANGES shows at most the ten newest,
  * each in full once and as a one-line headline after; CHANGES ALL is one
  * numbered line an entry; CHANGES <number> reads one (do_changes).
+ * Owner, 2026-12-02: now a little too brief. CHANGES (FULL, the default)
+ * shows the ten newest in full every time; CHANGES BRIEF is the
+ * 2026-12-01 way, saved per character (ChangesBrief); CHANGES FULL back.
  *
  * The entries live in area/changes.dat (code, not runtime state), each
  * headed "@ <id> <yyyy-mm-dd>" and ended by a blank line. Ids never change
@@ -258,13 +261,13 @@ static void changes_line( DString *buf, int i, int number )
     dstring_append_cstr( buf, line );
 }
 
-/* One entry in full, under its number and date. */
-static void changes_full( DString *buf, int i, int number )
+/* One entry in full, under its number and date; "(new)" if marked so. */
+static void changes_full( DString *buf, int i, int number, bool fresh )
 {
-    char head[64];
+    char head[96];
 
-    snprintf( head, sizeof(head), "{0B%d.  %s{00%s\n\r", number, changes[i].date,
-              changes[i].staff ? "  (staff only)" : "" );
+    snprintf( head, sizeof(head), "{0B%d.  %s{00%s%s\n\r", number, changes[i].date,
+              changes[i].staff ? "  (staff only)" : "", fresh ? "  (new)" : "" );
     dstring_append_cstr( buf, head );
     dstring_append_cstr( buf, changes[i].text );
     dstring_append_cstr( buf, "\n\r\n\r" );
@@ -276,25 +279,51 @@ static void changes_full( DString *buf, int i, int number )
  * those this character may see, so a player's numbers skip the staff
  * entries.
  *
- *   CHANGES          the CHANGES_NEWEST newest entries still to see --
+ *   CHANGES          FULL (the default): the CHANGES_NEWEST newest
+ *                    entries in full every time, "(new)" on one not
+ *                    shown before; then how many older ones there are.
+ *                    BRIEF: the CHANGES_NEWEST newest still to see --
  *                    from the last two weeks, shown fewer than three
  *                    times -- in full the first time and as a headline
- *                    after; then how many older ones there are.
+ *                    after.
  *   CHANGES ALL      one line each: number, date, headline. Paged.
  *   CHANGES <n>      entry n in full.
+ *   CHANGES BRIEF    and CHANGES FULL: choose, saved (ChangesBrief).
  */
+static void changes_mode( CHAR_DATA *ch, bool brief )
+{
+    if ( IS_NPC(ch) || ch->pcdata == NULL )
+    {
+        send_to_char( "Only players choose how CHANGES reads.\n\r", ch );
+        return;
+    }
+    ch->pcdata->changes_brief = brief;
+    if ( brief )
+        send_to_char( "CHANGES is BRIEF now: each change in full once, then a one-line "
+                      "headline.\n\rCHANGES FULL shows them in full again.\n\r", ch );
+    else
+        send_to_char( "CHANGES is FULL now: the ten newest changes in full, every time.\n\r"
+                      "CHANGES BRIEF gives headlines for the ones you have read.\n\r", ch );
+}
+
 void do_changes( CHAR_DATA *ch, char *argument )
 {
     /* Grown as it is written (growable output buffers, 2026-11-12). */
     DString buf;
     static bool shown[CHANGES_MAX];
     char arg[MAX_INPUT_LENGTH];
-    bool all, staff;
+    bool all, staff, brief;
     int i, number = 0, count = 0, last_shown = 0, wanted = 0;
 
     one_argument( argument, arg );
+    if ( arg[0] != '\0' && ( !str_prefix( arg, "brief" ) || !str_prefix( arg, "full" ) ) )
+    {
+        changes_mode( ch, !str_prefix( arg, "brief" ) );
+        return;
+    }
     all = arg[0] != '\0' && !str_prefix( arg, "all" );
     staff = is_staff( ch );
+    brief = !IS_NPC(ch) && ch->pcdata != NULL && ch->pcdata->changes_brief;
     if ( changes_count == 0 )
     {
         send_to_char( "There is no list of changes right now.\n\r", ch );
@@ -303,7 +332,8 @@ void do_changes( CHAR_DATA *ch, char *argument )
     if ( arg[0] != '\0' && !all
     &&   ( !is_number( arg ) || !parse_int( arg, 1, INT_MAX, &wanted ) ) )
     {
-        send_to_char( "Syntax: CHANGES, CHANGES ALL or CHANGES <number>.\n\r", ch );
+        send_to_char( "Syntax: CHANGES, CHANGES ALL, CHANGES <number>, CHANGES BRIEF or "
+                      "CHANGES FULL.\n\r", ch );
         return;
     }
 
@@ -329,10 +359,21 @@ void do_changes( CHAR_DATA *ch, char *argument )
         {
             if ( number == wanted )
             {
-                changes_full( &buf, i, number );
+                changes_full( &buf, i, number, false );
                 shown[i] = true;
                 count++;
             }
+            continue;
+        }
+        if ( !brief )
+        {
+            /* FULL: the newest, in full, whatever has been seen. */
+            if ( count >= CHANGES_NEWEST )
+                continue;
+            changes_full( &buf, i, number, seen_count( ch, changes[i].id ) == 0 );
+            shown[i] = true;
+            count++;
+            last_shown = number;
             continue;
         }
         if ( count >= CHANGES_NEWEST
@@ -340,7 +381,7 @@ void do_changes( CHAR_DATA *ch, char *argument )
         ||   seen_count( ch, changes[i].id ) >= CHANGES_SHOW_TIMES )
             continue;
         if ( seen_count( ch, changes[i].id ) == 0 )
-            changes_full( &buf, i, number );
+            changes_full( &buf, i, number, false );
         else
             changes_line( &buf, i, number );
         shown[i] = true;
@@ -365,15 +406,21 @@ void do_changes( CHAR_DATA *ch, char *argument )
         if ( count == 0 )
         {
             dstring_free( &buf );
-            snprintf( tail, sizeof(tail), "Nothing new since you last looked.  %d changes: "
-                      "CHANGES ALL lists them, CHANGES <number> reads one.\n\r", number );
+            if ( !brief )
+                snprintf( tail, sizeof(tail), "There is no list of changes right now.\n\r" );
+            else
+                snprintf( tail, sizeof(tail), "Nothing new since you last looked.  %d changes: "
+                          "CHANGES ALL lists them, CHANGES <number> reads one.\n\r"
+                          "CHANGES FULL shows the newest in full every time.\n\r", number );
             send_to_char( tail, ch );
             return;
         }
         /* Every entry below the last one shown is older. */
         snprintf( tail, sizeof(tail), "\n\r%d older change%s: CHANGES ALL lists them, "
-                  "CHANGES <number> reads one.\n\r",
-                  number - last_shown, number - last_shown == 1 ? "" : "s" );
+                  "CHANGES <number> reads one.\n\r%s\n\r",
+                  number - last_shown, number - last_shown == 1 ? "" : "s",
+                  brief ? "CHANGES FULL shows the newest in full every time."
+                        : "CHANGES BRIEF makes the ones you have read one line each." );
         dstring_append_cstr( &buf, tail );
     }
     if ( !all )

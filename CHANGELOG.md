@@ -8,6 +8,15 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-02 -- CHANGES full again, CHANGES BRIEF to shorten
+
+- Plain CHANGES shows the ten newest player-visible changes in full every
+  time, "(new)" on any not shown before. CHANGES BRIEF is the 2026-12-01
+  behaviour (full once, then one-line headlines, gone after three showings
+  or two weeks); CHANGES FULL goes back. The choice is saved as
+  `ChangesBrief 1` (case 'C'); a file without it is FULL. CHANGES ALL and
+  CHANGES <number> are unchanged.
+
 ### 2026-12-02 -- note board: no gap during a repair, same-second notes read
 
 - A damaged notes.txt is copied aside and flushed before a clean board is

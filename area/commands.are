@@ -682,11 +682,16 @@ See also: SCORE, ACHIEVEMENTS, AQUEST, HISTORY
 Syntax: changes
         changes all
         changes <number>
+        changes brief
+        changes full
 
-CHANGES shows the ten newest changes you have not finished with: each in
-full the first time, then as a one-line headline.  An entry stops showing
-after three times, or once it is two weeks old.  The last line says how
-many older changes there are.
+CHANGES shows the ten newest changes in full, newest first.  One you have
+not been shown before is marked (new).  The last line says how many older
+changes there are.
+
+CHANGES BRIEF shows each change in full once, then as a one-line headline;
+an entry stops showing after three times, or once it is two weeks old.
+CHANGES FULL goes back to full text.  Your choice is saved.
 
 CHANGES ALL lists every change, one numbered line each, newest first.
 CHANGES <number> reads that change in full.

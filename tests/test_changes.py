@@ -7,6 +7,11 @@ Owner, 2026-12-01: still too long. CHANGES shows at most the ten newest of
 those, each in full the first time and as a one-line headline after, then
 how many older ones there are; CHANGES ALL is one numbered line an entry
 (date and headline); CHANGES <number> reads one in full.
+Owner, 2026-12-02: now a little too brief. CHANGES (FULL, the default)
+shows the ten newest in full every time, "(new)" on one not shown before;
+CHANGES BRIEF is the 2026-12-01 way (full once, then headlines, then gone)
+and is saved as ChangesBrief; CHANGES FULL goes back. A file without the
+key is FULL.
 
 The live test does not assume any entry is still recent -- the window moves
 with the clock -- only that what is shown stops being shown after three
@@ -52,6 +57,7 @@ def _later_paragraphs() -> list[str]:
 
 
 LATER_PARAGRAPHS = _later_paragraphs()
+ANSI = re.compile(r"\x1b\[[0-9;]*m")
 
 
 class SourceTests(unittest.TestCase):
@@ -83,6 +89,12 @@ class SourceTests(unittest.TestCase):
         case_c = save.split("case 'C':", 1)[1].split("case 'D':", 1)[0]
         self.assertIn('"ChangesSeen"', case_c)
         self.assertIn('"ChangesSeen %s~', save)
+
+    def test_the_choice_is_saved_under_its_letter(self) -> None:
+        save = (ROOT / "src" / "save.c").read_text(encoding="latin-1")
+        case_c = save.split("case 'C':", 1)[1].split("case 'D':", 1)[0]
+        self.assertIn('"ChangesBrief"', case_c)
+        self.assertIn('"ChangesBrief 1', save)
 
     def test_the_file_is_loaded_at_boot_and_built(self) -> None:
         self.assertIn("changes_load( );", (ROOT / "src" / "db.c").read_text(encoding="latin-1"))
@@ -128,6 +140,12 @@ def ids_in_full(text: str) -> set[str]:
     return found
 
 
+# The ten newest a player is shown in full by plain CHANGES, as far as
+# ids_in_full can tell them (a body of more than 120 characters).
+NEWEST = {entry_id for entry_id, _date, _first in ENTRIES[:10]
+          if len(entry_text(entry_id)) > 120}
+
+
 def ids_headlined(text: str) -> set[str]:
     return {entry_id for entry_id, _date, _first in ENTRIES
             if headline(entry_id) in text and entry_text(entry_id)[-50:] not in " ".join(text.split())}
@@ -155,7 +173,9 @@ class LiveTests(unittest.TestCase):
                 create_character(client, "Zchangeall", PASSWORD)
                 client.send("scroll 0")
                 client.drain(1.0)
-                everything = client.command("changes all", settle=3.0)
+                # The client strips colour a read at a time: a code split
+                # across two reads is left in (a row of 337 was missed so).
+                everything = ANSI.sub("", client.command("changes all", settle=3.0))
                 rows = re.findall(r"(?m)^ *(\d+)  (\d{4}-\d\d-\d\d)  (.+)$", everything)
                 self.assertEqual(len(rows), len(ENTRIES), everything[-500:])
                 for n, (entry_id, date, _first) in enumerate(ENTRIES, start=1):
@@ -174,12 +194,79 @@ class LiveTests(unittest.TestCase):
                 self.assertIn("There is no change 9999", said)
                 self.assertIn("Syntax", client.command("changes nonsense", settle=1.5))
 
-    def test_full_once_then_headlines_then_gone(self) -> None:
+    def test_full_by_default_every_time_and_the_choice_is_kept(self) -> None:
+        self.assertGreaterEqual(len(NEWEST), 5)
+        with LiveMud() as mud:
+            with mud.connect(timeout=120) as client:
+                create_character(client, "Zchgfull", PASSWORD)
+                client.must("scroll 0", "Paging disabled")
+                first = client.sync("changes")
+                second = client.sync("changes")
+                # FULL: the ten newest in full, both times; "(new)" only
+                # on the first showing.
+                self.assertEqual(ids_in_full(first), NEWEST, first[-800:])
+                self.assertEqual(first.count("(new)"), 10, first[-800:])
+                self.assertEqual(ids_in_full(second), NEWEST, second[-800:])
+                self.assertNotIn("(new)", second)
+                self.assertIn("CHANGES BRIEF", second)
+                said = client.must("changes brief", "CHANGES is BRIEF now")
+                self.assertIn("CHANGES FULL", said)
+                # BRIEF: read before, so a headline (or gone), not in full.
+                third = client.sync("changes")
+                self.assertEqual(set(), ids_in_full(third) & NEWEST, third[-800:])
+                self.assertIn("CHANGES FULL", third)
+                client.must("save", "Saving", "saved", "Ok")
+                client.send("quit")
+                self.assertTrue(client.wait_closed())
+            pfile = (mud.player_dir / "Zchgfull").read_text(encoding="latin-1")
+            self.assertIn("\nChangesBrief 1\n", pfile)
+            with mud.connect(timeout=120) as client:
+                login(client, "Zchgfull", PASSWORD)
+                client.must("scroll 0", "Paging disabled")
+                kept = client.sync("changes")
+                self.assertEqual(set(), ids_in_full(kept) & NEWEST, kept[-800:])
+                said = client.must("changes full", "CHANGES is FULL now")
+                self.assertIn("CHANGES BRIEF", said)
+                back = client.sync("changes")
+                self.assertEqual(ids_in_full(back), NEWEST, back[-800:])
+                client.must("save", "Saving", "saved", "Ok")
+                client.send("quit")
+                self.assertTrue(client.wait_closed())
+            pfile = (mud.player_dir / "Zchgfull").read_text(encoding="latin-1")
+            self.assertNotIn("ChangesBrief", pfile)
+
+    def test_an_old_save_without_the_key_is_full(self) -> None:
+        with LiveMud() as mud:
+            with mud.connect(timeout=120) as client:
+                create_character(client, "Zchgold", PASSWORD)
+                client.must("scroll 0", "Paging disabled")
+                self.assertEqual(ids_in_full(client.sync("changes")), NEWEST)
+                client.must("changes brief", "CHANGES is BRIEF now")
+                client.must("save", "Saving", "saved", "Ok")
+                client.send("quit")
+                self.assertTrue(client.wait_closed())
+            # As a file saved before the key was: the line taken out.
+            path = mud.player_dir / "Zchgold"
+            lines = path.read_text(encoding="latin-1").split("\n")
+            self.assertIn("ChangesBrief 1", lines)
+            path.write_text("\n".join(l for l in lines if not l.startswith("ChangesBrief")),
+                            encoding="latin-1", newline="")
+            with mud.connect(timeout=120) as client:
+                login(client, "Zchgold", PASSWORD)
+                client.must("scroll 0", "Paging disabled")
+                # Seen once already: BRIEF would make these headlines.
+                said = client.sync("changes")
+                self.assertEqual(ids_in_full(said), NEWEST, said[-800:])
+                self.assertIn("CHANGES BRIEF", said)
+                client.send("quit")
+
+    def test_brief_is_full_once_then_headlines_then_gone(self) -> None:
         with LiveMud() as mud:
             with mud.connect(timeout=120) as client:
                 create_character(client, "Zchanger", PASSWORD)
                 client.send("scroll 0")
                 client.drain(1.0)
+                client.must("changes brief", "CHANGES is BRIEF now")
                 first = client.command("changes", settle=3.0)
                 full = ids_in_full(first)
                 second = client.command("changes", settle=3.0)
@@ -226,6 +313,7 @@ class LiveTests(unittest.TestCase):
                 said += mortal.command("changes", settle=3.0)
                 for entry_id, _date, _first in STAFF:
                     self.assertNotIn(headline(entry_id, staff=True), said)
+                    self.assertNotIn(entry_text(entry_id)[-50:], " ".join(said.split()))
                 self.assertNotIn("(staff", said)
                 self.assertIn(headline(ENTRIES[0][0]), said)
                 seen = re.sub(r"\x1b\[[0-9;]*m", "", imm.command("changes all", settle=3.0))
