@@ -78,7 +78,8 @@ class DeployFailureTests(unittest.TestCase):
     def deploy(self, check_status: int, rsync_status: int = 0,
                snapshot_status: int = 0, stop_status: int = 0, start_status: int = 0,
                healthy: bool = True, probe: str = "0",
-               args: tuple = (), backfill: bool = False) -> tuple[int, str, str]:
+               args: tuple = (), backfill: bool = False,
+               credit: str | None = None) -> tuple[int, str, str]:
         tmp = pathlib.Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, tmp)
         bin_dir, build, current = tmp / "bin", tmp / "build", tmp / "current"
@@ -92,6 +93,9 @@ class DeployFailureTests(unittest.TestCase):
         if backfill:
             (current / "tools").mkdir()
             (current / "tools" / "bestiary_backfill.py").write_text("")
+        if credit is not None:
+            (current / "backups").mkdir(exist_ok=True)
+            (current / "backups" / "bestiary-credit.tsv").write_text(credit)
         merc = build / "merc"
         merc.write_text("#!/bin/sh\necho 'world check'\nexit %d\n" % check_status)
         merc.chmod(merc.stat().st_mode | stat.S_IEXEC)
@@ -175,9 +179,27 @@ class DeployFailureTests(unittest.TestCase):
         self.assertIn("bestiary_backfill.py --root", line)
         self.assertIn("--owner toc:toc", line)
         self.assertIn("IOSchedulingClass=idle", line)
+        # As the sync's user, so its clone's access works; root needs none.
+        self.assertIn("-p User=toc", line)
+        self.assertIn("-p CacheDirectory=toc-bestiary-backfill", line)
+        self.assertIn("--history-dir /var/cache/toc-bestiary-backfill", line)
         status, output, calls = self.deploy(check_status=0, backfill=True, probe="down")
         self.assertEqual(status, 11, output)
         self.assertNotIn("systemd-run", calls)
+
+    def test_the_bestiary_backfill_runs_again_below_the_full_history_generation(self) -> None:
+        """Generation 1 was read from the shallow state clone alone: a file
+        at it (or naming none) is gathered again; at 2 or above nothing
+        starts. The number is the tool's MIN_GENERATION."""
+        for credit, starts in (("# generation 1\n", True), ("old\n", True),
+                               ("# generation 2\n", False), ("# generation 13\n", False)):
+            status, output, calls = self.deploy(check_status=0, backfill=True, credit=credit)
+            self.assertEqual(status, 0, output)
+            self.assertEqual(starts, "systemd-run" in calls, credit)
+        deploy = DEPLOY.read_text()
+        tool = (ROOT / "tools" / "bestiary_backfill.py").read_text()
+        self.assertIn("BESTIARY_MIN_GENERATION=2\n", deploy)
+        self.assertIn("\nMIN_GENERATION = 2\n", tool)
 
     def test_rollback_by_hand_needs_a_complete_snapshot(self) -> None:
         status, output, calls = self.deploy(check_status=0, args=("--rollback",))

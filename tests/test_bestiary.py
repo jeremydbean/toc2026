@@ -302,7 +302,7 @@ class BackfillToolTests(unittest.TestCase):
         out = self.tmp / "backups" / "bestiary-credit.tsv"
         self.assertEqual(0, BACKFILL.main(["--root", str(self.tmp), "--no-state-repo"]))
         text = out.read_text(encoding="latin-1")
-        self.assertEqual("# generation 1", text.splitlines()[0])
+        self.assertEqual("# generation 2", text.splitlines()[0])
         lines = {line.split("\t")[0]: line.split("\t")[1:]
                  for line in text.splitlines() if not line.startswith("#")}
         self.assertEqual(["300-301,309", "300-301,305,309", "-"], lines["Zalpha"])
@@ -310,9 +310,9 @@ class BackfillToolTests(unittest.TestCase):
         self.assertEqual(["%d" % BEGGAR, "%d" % BEGGAR, "-"], lines["Zgamma"])
         self.assertEqual(oct(out.stat().st_mode & 0o777), oct(0o640))
         # Once: a second run leaves it alone.
-        out.write_text("kept\n")
+        out.write_text("# generation 2\nkept\n")
         BACKFILL.main(["--root", str(self.tmp), "--no-state-repo"])
-        self.assertEqual("kept\n", out.read_text())
+        self.assertEqual("# generation 2\nkept\n", out.read_text())
 
     def test_a_missing_source_writes_nothing(self) -> None:
         """The state clone expected but missing, a clone with no history of
@@ -331,7 +331,11 @@ class BackfillToolTests(unittest.TestCase):
         self.assertFalse(out.exists())
         self.assertEqual([], [p.name for p in (self.tmp / "backups").glob(".bestiary-credit.*")]
                          if (self.tmp / "backups").exists() else [])
+        # A failure is not tried again for a day (each cause below is, here).
+        stamp = self.tmp / "backups" / BACKFILL.BACKOFF_FILE
+        self.assertTrue(stamp.exists())
         if shutil.which("git"):
+            stamp.unlink()
             empty = self.tmp / "empty-state"
             empty.mkdir()
             subprocess.run(["git", "init", "-q"], cwd=empty, check=True)
@@ -341,6 +345,7 @@ class BackfillToolTests(unittest.TestCase):
             self.assertFalse(out.exists())
         # An empty log/ (and no state clone asked for).
         (self.tmp / "log" / "progress.tsv").unlink()
+        stamp.unlink(missing_ok=True)
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertNotEqual(0, BACKFILL.main(["--root", str(self.tmp), "--no-state-repo"]))
         self.assertFalse(out.exists())
@@ -350,18 +355,18 @@ class BackfillToolTests(unittest.TestCase):
         log = self.tmp / "log" / "progress.tsv"
         log.write_text(self.row("slain", 70001, 301), encoding="latin-1")
         self.assertEqual(0, BACKFILL.main(["--root", str(self.tmp), "--no-state-repo"]))
-        self.assertEqual("# generation 1", out.read_text().splitlines()[0])
+        self.assertEqual("# generation 2", out.read_text().splitlines()[0])
         log.write_text(self.row("slain", 70001, 301) + self.row("slain", 70001, 305),
                        encoding="latin-1")
         self.assertEqual(0, BACKFILL.main(["--root", str(self.tmp), "--no-state-repo",
                                            "--force"]))
         text = out.read_text()
-        self.assertEqual("# generation 2", text.splitlines()[0])
+        self.assertEqual("# generation 3", text.splitlines()[0])
         self.assertIn("Zalpha\t301,305\t", text)
         # Never backwards: the game would skip a generation it has had.
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertNotEqual(0, BACKFILL.main(["--root", str(self.tmp), "--no-state-repo",
-                                                  "--force", "--generation", "2"]))
+                                                  "--force", "--generation", "3"]))
         self.assertEqual(0, BACKFILL.main(["--root", str(self.tmp), "--no-state-repo",
                                            "--force", "--generation", "7"]))
         self.assertEqual("# generation 7", out.read_text().splitlines()[0])
@@ -516,7 +521,7 @@ class LiveBestiaryTests(unittest.TestCase):
             text = saved(mud, "Zcredit")
             self.assertEqual({300}, set_ids(text, "bestiary-slain"))
             self.assertEqual({300, 305}, set_ids(text, "bestiary-seen"))
-            self.assertRegex(text, r"(?m)^BestVer 1$")
+            self.assertRegex(text, r"(?m)^BestVer 2$")
             with mud.connect(timeout=120) as client:
                 login(client, "Zcredit", PW)
                 client.drain(1.5)
@@ -546,7 +551,7 @@ class LiveBestiaryTests(unittest.TestCase):
             text = saved(mud, "Zcredit")
             self.assertEqual({300, 305}, set_ids(text, "bestiary-slain"))
             self.assertEqual({300, 305, 309}, set_ids(text, "bestiary-seen"))
-            self.assertRegex(text, r"(?m)^BestVer 2$")
+            self.assertRegex(text, r"(?m)^BestVer 3$")
 
             with mud.connect(timeout=120) as client:
                 login(client, "Zscholar", PW)

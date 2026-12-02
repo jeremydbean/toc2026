@@ -15,6 +15,13 @@ What has to stay true:
 - A version git lists but cannot hand over (missing or corrupt), or a
   history git cannot list, writes nothing -- no credit file, no new
   generation -- and exits non-zero.
+- A shallow state clone (the sync's is --depth 1) has its whole history
+  read from a temporary partial clone of its remote (commits, trees and
+  the log's versions only -- measured here against other files' blobs);
+  the sync's clone is left shallow and untouched. When that fails, or
+  there is too little room, nothing is written, and a failure is not
+  tried again for a day unless --force. A generation-1 file (read from
+  the shallow clone alone) is gathered again once, as generation 2.
 """
 from __future__ import annotations
 
@@ -26,6 +33,7 @@ import pathlib
 import shutil
 import subprocess
 import tempfile
+import time
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -50,7 +58,9 @@ def row(epoch: int, kind: str, vnum: int, ident: int = 70001) -> str:
 
 
 @unittest.skipUnless(shutil.which("git"), "git is required")
-class HistoryContinuityTests(unittest.TestCase):
+class SyntheticTree(unittest.TestCase):
+    """A game root, a Zalpha and a throwaway repository; no tests here.
+"""
 
     def setUp(self) -> None:
         self.tmp = pathlib.Path(tempfile.mkdtemp())
@@ -90,6 +100,11 @@ class HistoryContinuityTests(unittest.TestCase):
         self.assertEqual(1, len(lines))
         return lines[0].split("\t")[1:]
 
+
+
+@unittest.skipUnless(shutil.which("git"), "git is required")
+class HistoryContinuityTests(SyntheticTree):
+
     def test_a_rotation_that_grew_larger_is_still_read(self) -> None:
         old = self.commit(row(1000, "slain", 300) + row(1001, "consider", 305))
         # Rotated, and by the next snapshot the new log is already larger.
@@ -127,6 +142,8 @@ class HistoryContinuityTests(unittest.TestCase):
         self.assertEqual(["300-301,305,309", "300-301,305,309", "-"], self.credit_line())
 
     def assert_nothing_written(self, previous: str = None) -> None:
+        # Each cause on its own: the day's back-off (tested below) set aside.
+        (self.out.parent / BACKFILL.BACKOFF_FILE).unlink(missing_ok=True)
         args = ["--root", str(self.tmp), "--state-repo", str(self.repo)]
         if previous is not None:
             args.append("--force")
@@ -154,7 +171,7 @@ class HistoryContinuityTests(unittest.TestCase):
             self.assertEqual(0, BACKFILL.main(["--root", str(self.tmp),
                                                "--state-repo", str(self.repo)]))
         whole = self.out.read_text(encoding="latin-1")
-        self.assertTrue(whole.startswith("# generation 1\n"))
+        self.assertTrue(whole.startswith("# generation 2\n"))
         saved = self.blob_path(old).read_bytes()
         # Missing: git still lists the version, but cannot hand it over.
         self.blob_path(old).unlink()
@@ -181,6 +198,170 @@ class HistoryContinuityTests(unittest.TestCase):
         self.blob_path(old).unlink()
         with self.assertRaises(BACKFILL.Incomplete):
             list(BACKFILL.read_blobs(self.repo, [old]))
+
+
+@unittest.skipUnless(shutil.which("git"), "git is required")
+class ShallowCloneTests(SyntheticTree):
+    """The state clone made --depth 1 from a synthetic 'GitHub'."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        # self.repo plays GitHub (which serves partial clones and objects
+        # asked for by id); the shallow clone plays the sync's.
+        self.origin = self.repo
+        for key in ("uploadpack.allowFilter", "uploadpack.allowAnySHA1InWant"):
+            subprocess.run(["git", "config", key, "true"], cwd=self.origin, env=ENV, check=True)
+        # What makes the real history 24 GB: other files' blobs (a player
+        # file, saved with every sync), incompressible here.
+        self.big = self.origin / "player" / "Zbig"
+        self.big.parent.mkdir()
+        self.big_bytes = 0
+        self.old_rows = row(7000, "slain", 300) + row(7001, "consider", 305)
+        for i in range(4):
+            self.save_big()
+            self.commit(self.old_rows if i == 0 else self.old_rows + row(7010 + i, "engage", 301))
+        self.save_big()
+        self.new_rows = "".join(row(7100 + i, "slain", 309) for i in range(6))
+        self.commit(self.new_rows)               # rotated, and larger
+        self.shallow = self.tmp / "state-shallow"
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "file://%s" % self.origin,
+                        str(self.shallow)], env=ENV, check=True)
+        self.assertTrue(BACKFILL.is_shallow(self.shallow))
+        self.histories = self.tmp / "histories"
+        self.histories.mkdir()
+        self.live(self.new_rows)
+
+    def save_big(self) -> None:
+        data = os.urandom(512 * 1024)
+        self.big.write_bytes(data)
+        self.big_bytes += len(data)
+
+    def run_tool(self, *extra: str, backoff: bool = False) -> tuple:
+        if not backoff:
+            (self.out.parent / BACKFILL.BACKOFF_FILE).unlink(missing_ok=True)
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
+            status = BACKFILL.main(["--root", str(self.tmp), "--state-repo", str(self.shallow),
+                                    "--history-dir", str(self.histories),
+                                    "--history-min-free-mb", "0", *extra])
+        return status, err.getvalue()
+
+    def zalpha(self) -> list:
+        lines = [line for line in self.out.read_text(encoding="latin-1").splitlines()
+                 if line.startswith("Zalpha\t")]
+        return lines[0].split("\t")[1:]
+
+    def test_a_shallow_clone_is_read_in_full_and_left_shallow(self) -> None:
+        # A commit the sync has not pushed yet: read from the clone itself.
+        (self.shallow / "log" / "progress.tsv").write_text(
+            self.new_rows + row(7200, "slain", 301), encoding="latin-1")
+        subprocess.run(["git", "commit", "-qam", "State sync"], cwd=self.shallow,
+                       env=ENV, check=True)
+        status, err = self.run_tool()
+        self.assertEqual(0, status, err)
+        self.assertEqual("# generation 2",
+                         self.out.read_text(encoding="latin-1").splitlines()[0])
+        self.assertEqual(["300-301,309", "300-301,305,309", "-"], self.zalpha())
+        self.assertTrue(BACKFILL.is_shallow(self.shallow), "the sync's clone is left as it was")
+        self.assertEqual([], list(self.histories.iterdir()), "the temporary clone is removed")
+        _, _, _, stats = BACKFILL.gather(
+            self.tmp, self.shallow, self.tmp / "area" / "bestiary.dat", [self.tmp / "player"],
+            self.histories, 60, 0)
+        self.assertEqual(12, stats["rows"])      # 5 old, 6 new, 1 unpushed: each once
+
+    def test_a_generation_one_file_is_gathered_again_once(self) -> None:
+        self.out.parent.mkdir(parents=True)
+        self.out.write_text("# generation 1\nZalpha\t309\t309\t-\n", encoding="latin-1")
+        status, err = self.run_tool()
+        self.assertEqual(0, status, err)
+        self.assertEqual("# generation 2",
+                         self.out.read_text(encoding="latin-1").splitlines()[0])
+        self.assertEqual(["300,309", "300-301,305,309", "-"], self.zalpha())
+        written = self.out.read_text(encoding="latin-1")
+        status, err = self.run_tool()
+        self.assertEqual(0, status, err)
+        self.assertEqual(written, self.out.read_text(encoding="latin-1"))
+
+    def test_a_shallow_clone_whose_history_cannot_be_had_writes_nothing(self) -> None:
+        stale = self.histories / (BACKFILL.HISTORY_PREFIX + "killed")
+        stale.mkdir()
+        os.utime(stale, (1, 1))                  # left by a run that was killed
+        self.out.parent.mkdir(parents=True)
+        first = "# generation 1\nZalpha\t309\t309\t-\n"
+        self.out.write_text(first, encoding="latin-1")
+        subprocess.run(["git", "remote", "set-url", "origin",
+                        "file://%s" % (self.tmp / "no-such-remote")],
+                       cwd=self.shallow, env=ENV, check=True)
+        status, err = self.run_tool()
+        self.assertEqual(BACKFILL.INCOMPLETE, status, err)
+        self.assertIn("nothing written", err)
+        self.assertNotIn("no-such-remote", err, "never the remote's URL")
+        self.assertEqual(first, self.out.read_text(encoding="latin-1"))
+        self.assertEqual([], list(self.histories.iterdir()))
+        self.assertTrue(BACKFILL.is_shallow(self.shallow))
+        # Too little room for the whole history: not even tried.
+        subprocess.run(["git", "remote", "set-url", "origin", "file://%s" % self.origin],
+                       cwd=self.shallow, env=ENV, check=True)
+        status, err = self.run_tool("--history-min-free-mb", str(1 << 40))
+        self.assertEqual(BACKFILL.INCOMPLETE, status, err)
+        self.assertIn("MB is free", err)
+        self.assertEqual(first, self.out.read_text(encoding="latin-1"))
+        # The remote shallow too: still incomplete. (git spins a minute or
+        # more on a partial clone of a shallow repository: the timeout ends
+        # it, as it ends any clone or fetch that hangs.)
+        self.out.unlink()
+        subprocess.run(["git", "remote", "set-url", "origin", "file://%s" % self.shallow],
+                       cwd=self.shallow, env=ENV, check=True)
+        status, err = self.run_tool("--history-timeout", "3")
+        self.assertEqual(BACKFILL.INCOMPLETE, status, err)
+        self.assertFalse(self.out.exists())
+        self.assertEqual([], list(self.histories.iterdir()))
+
+    def test_the_partial_clone_holds_the_logs_versions_and_little_else(self) -> None:
+        """Measured: commits, trees and the log's versions, not the other
+        files' blobs; a version still missing reads as missing, with no
+        fetch an object behind it."""
+        with BACKFILL.FullHistory(self.shallow, self.histories, 60, 0) as full:
+            size = sum(f.stat().st_size for f in full.rglob("*") if f.is_file())
+            self.assertLess(size, self.big_bytes // 8, "the other files' blobs were fetched")
+            listed = BACKFILL.listed_blobs(full)
+            self.assertEqual(5, len(listed))
+            checked = BACKFILL.git(full, "cat-file", "--batch-check",
+                                   data=("\n".join(listed) + "\n").encode()).decode()
+            self.assertNotIn("missing", checked)
+            big = BACKFILL.git(full, "rev-parse", "HEAD:player/Zbig").decode().strip()
+            missing = BACKFILL.git(full, "cat-file", "--batch-check",
+                                   data=(big + "\n").encode()).decode()
+            self.assertIn("missing", missing, "lazy fetching is off")
+        self.assertEqual([], list(self.histories.iterdir()))
+
+    def test_a_failure_is_not_tried_again_for_a_day(self) -> None:
+        subprocess.run(["git", "remote", "set-url", "origin",
+                        "file://%s" % (self.tmp / "no-such-remote")],
+                       cwd=self.shallow, env=ENV, check=True)
+        status, err = self.run_tool()
+        self.assertEqual(BACKFILL.INCOMPLETE, status, err)
+        stamp = self.out.parent / BACKFILL.BACKOFF_FILE
+        self.assertTrue(stamp.exists())
+        # Fixed, but within the day: not tried (the deploy starts it each time).
+        subprocess.run(["git", "remote", "set-url", "origin", "file://%s" % self.origin],
+                       cwd=self.shallow, env=ENV, check=True)
+        status, err = self.run_tool(backoff=True)
+        self.assertEqual(BACKFILL.INCOMPLETE, status, err)
+        self.assertIn("not again", err)
+        self.assertEqual([], list(self.histories.iterdir()))
+        self.assertFalse(self.out.exists())
+        # A day on, it runs, succeeds and clears the stamp.
+        old = time.time() - BACKFILL.BACKOFF_SECONDS - 60
+        os.utime(stamp, (old, old))
+        status, err = self.run_tool(backoff=True)
+        self.assertEqual(0, status, err)
+        self.assertFalse(stamp.exists())
+        self.assertEqual(["300,309", "300-301,305,309", "-"], self.zalpha())
+        # --force tries at once, whatever the stamp.
+        stamp.write_text("0\n")
+        status, err = self.run_tool("--force", backoff=True)
+        self.assertEqual(0, status, err)
 
 
 if __name__ == "__main__":

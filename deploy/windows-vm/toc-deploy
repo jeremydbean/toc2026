@@ -197,15 +197,28 @@ record_code() {
 # login. Its own transient unit (systemd-run), at idle priority, so the
 # deploy's service ending does not kill it. Later deploys find the file
 # and start nothing; a failure costs neither the deploy nor the credit.
+# Generation 2 (BESTIARY_MIN_GENERATION, MIN_GENERATION in the tool) is
+# the first read from the log's whole history -- the state clone is
+# shallow, so generation 1 saw only what it held -- and a file below it is
+# gathered again once; the game adds only kinds a character lacks. A run
+# that fails does not try again for a day (the tool's own stamp).
+BESTIARY_MIN_GENERATION=2
 start_bestiary_backfill() {
     [ -f "$CURRENT/tools/bestiary_backfill.py" ] || return 0
-    [ -f "$CURRENT/backups/bestiary-credit.tsv" ] && return 0
+    _gen=$(sed -n '1s/^# generation \([0-9][0-9]*\)$/\1/p' \
+        "$CURRENT/backups/bestiary-credit.tsv" 2>/dev/null)
+    [ -n "$_gen" ] && [ "$_gen" -ge "$BESTIARY_MIN_GENERATION" ] && return 0
     command -v python3 >/dev/null 2>&1 || return 0
     set -- python3 "$CURRENT/tools/bestiary_backfill.py" --root "$CURRENT" \
         --state-repo "${STATE_REPO:-/srv/toc/state-repo}" --owner toc:toc
     if command -v systemd-run >/dev/null 2>&1; then
+        # As toc, the state sync's user: its clone's remote and key work
+        # without root holding any credential. The partial clone of the
+        # log's history goes in the unit's own cache directory (toc's).
         systemd-run --quiet --collect --unit=toc-bestiary-backfill \
-            -p Nice=19 -p IOSchedulingClass=idle -p RuntimeMaxSec=3600 "$@"
+            -p User=toc -p Group=toc -p CacheDirectory=toc-bestiary-backfill \
+            -p Nice=19 -p IOSchedulingClass=idle -p RuntimeMaxSec=3600 \
+            "$@" --history-dir /var/cache/toc-bestiary-backfill
     else
         nohup nice -n 19 timeout 3600 "$@" </dev/null \
             >>"$CURRENT/log/bestiary-backfill.log" 2>&1 &

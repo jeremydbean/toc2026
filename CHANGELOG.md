@@ -68,6 +68,13 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   stamped "# generation N"; it writes nothing when a source is missing.
   Each character's line is applied once per generation (BestVer), adding
   only what it lacks, so a `--force` rerun tops up.
+- Back-credit reads the log's whole history: the state clone is shallow,
+  so the tool makes a temporary partial clone of its remote (commits,
+  trees and only the log's versions, as toc, the sync's user; never into
+  the sync's clone), or writes nothing and waits a day before trying
+  again. Its
+  first such file is generation 2; a generation-1 file is gathered again
+  once at the next deploy, adding only kinds a character lacks.
 
 ### 2026-12-01 -- immortal kit, travel to areas, shorter CHANGES, DUEL
 
