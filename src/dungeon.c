@@ -2037,15 +2037,28 @@ bool dungeon_travel_refuses( CHAR_DATA *ch, ROOM_INDEX_DATA *to )
     return dungeon_room( to ) || ( ch != NULL && dungeon_room( ch->in_room ) );
 }
 
+/* A run's room, or a runtime vnum nothing holds now (a run a reboot
+   ended), is the hall; a room a built area really has at that vnum is
+   itself (tests/test_wide_vnums.py numbers one from 40000). */
+static int dungeon_hall_for( int vnum )
+{
+    ROOM_INDEX_DATA *room;
+
+    if ( !dungeon_vnum( vnum ) )
+        return vnum;
+    room = get_room_index( vnum );
+    return room == NULL || dungeon_room( room ) ? ROOM_VNUM_DUNGEON_HALL : vnum;
+}
+
 int dungeon_saved_room( CHAR_DATA *ch, int vnum )
 {
     UNUSED_PARAM(ch);
-    return dungeon_vnum( vnum ) ? ROOM_VNUM_DUNGEON_HALL : vnum;
+    return dungeon_hall_for( vnum );
 }
 
 int dungeon_loaded_room( int vnum )
 {
-    return dungeon_vnum( vnum ) ? ROOM_VNUM_DUNGEON_HALL : vnum;
+    return dungeon_hall_for( vnum );
 }
 
 ROOM_INDEX_DATA *dungeon_corpse_room( int vnum )

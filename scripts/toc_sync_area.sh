@@ -49,6 +49,7 @@ rsync -a --checksum --delete \
   --exclude '/bugs.txt.*' --exclude '/typos.txt.*' \
   --exclude '/ideas.txt.*' \
   --exclude '/built/' --exclude '/custom.are' \
+  --exclude '/dungeon/tuning.live.dat' \
   "$src/" "$dst/"
 
 if [ ! -f "$dst/custom.are" ] && [ -f "$src/custom.are" ]; then

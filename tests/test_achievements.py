@@ -298,7 +298,7 @@ class AchievementSystemTests(unittest.TestCase):
         guide = (ROOT / "wiki" / "achievements.md").read_text(encoding="utf-8")
 
         self.assertIn("0 ACHIEVEMENT ACHIEVEMENTS~", command_help)
-        self.assertIn("MISADVENTURE, ECONOMY, HYRULE and BESTIARY", command_help)
+        self.assertIn("MISADVENTURE, ECONOMY, HYRULE, BESTIARY and\nDUNGEONS", command_help)
         self.assertIn("wiki/achievements.md", readme)
         # The README's count follows the catalog, so the two cannot drift.
         self.assertIn(f"{len(self.entries)}-achievement", readme)
