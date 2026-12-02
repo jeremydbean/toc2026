@@ -2,7 +2,7 @@
 Name Misery~
 Id   59089
 Serial 133148
-LogO 1796247016
+LogO 1796247091
 Vers 4
 Desc .                       //:::::::::::::::::::::::::::::::::::::::::::::\\
 
@@ -117,18 +117,18 @@ AbilRel 30
 Cast Fors
 Levl 54
 Tru  70
-Plyd 1679421
+Plyd 1679496
 ListRemorts ~
 NumRemorts 0
 Note 1792619733
-SkillDamage 1223 1 54
+SkillDamage 1889 3 54
 Scro 22
 Room 39800
 Dungeon 1 1796248209 0 0 0
-HMV  2368 2368 985 985 224 368
+HMV  2368 2368 985 985 248 368
 NewGold 58
 NewPlat 7481
-NewCopp 66
+NewCopp 70
 NewSilv 83
 BankCP 1176180817054
 IntTime 1796230289
@@ -137,7 +137,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 24
-AchKills 5
+AchKills 7
 AchQuests 3
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchSet areas 197071549 1257795624 1266480763 1368665472 1674073230 1924732122 ~
 AchSet rooms 1047 2401 2403-2404 2410-2411 2414 2420-2423 2427 2494 2497 2507 4015 4201-4202 4207-4208 4649 10176 17109 30607 ~
 AchSet psi-disciplines 3 ~
 AchSet bestiary-seen 4001 4004 30225 ~
-LastOut  1796247016
+LastOut  1796247091
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796167115
@@ -214,7 +214,7 @@ QuestPnts 347
 QuestStrk 3
 Exp  177312
 Act  33976520
-AfBy 640
+AfBy 2097792
 Comm 24576
 Invi 70
 Mounted 0
@@ -246,11 +246,11 @@ Pos  8
 Tutorial 0 32776
 Save  -8
 Alig  -1000
-Hit   48
-Dam   27
+Hit   53
+Dam   32
 ACs -99 -102 -108 -30
 Attr 20 16 18 18 19
-AMod 12 -3 2 15 4
+AMod 11 -3 2 15 4
 Pass $6$.8p1Nq8Pjy.VJkh0$J2y7eWvH56QuwSxLoFuPmjyP3SxgTVJYdm2usAn.a6p2ygAO0YFkssP.TPCMqrK.IGGEt1QSQKHZgzo64G.pH0~
 Ariv $n lets an arrow fly to $T.~
 Dprt $n lets an arrow fly to $T.~
@@ -333,7 +333,6 @@ Gr 'thief default'
 Gr 'monk default'
 Gr 'thief guild'
 Gr 'smokecraft'
-AffD 'giant strength'   0   3   1   1          0          0
 End
 
 #O
@@ -1655,7 +1654,7 @@ End
 #O
 Vnum 30200
 Nest 0
-Wear -1
+Wear 16
 Lev  54
 Cost 500000000
 Cond 100
