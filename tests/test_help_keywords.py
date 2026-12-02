@@ -58,6 +58,30 @@ WANTED = {
     "start": "mud school",
     "gods": "run times of chaos",
     "god": "run times of chaos",
+    # 2026-12-01, the owner: helps for everything gear can have, and what
+    # each class should look for (wiki/gear-guide.md has the numbers).
+    "hit roll": "how often your blows land",
+    "damage roll": "never your damroll",
+    "ac": "how hard you are to hit and to hurt",
+    "armor class": "how hard you are to hit and to hurt",
+    "armour": "how hard you are to hit and to hurt",
+    "saves": "saving throw",
+    "save vs spell": "all add to that one figure",
+    "save vs breath": "all add to that one figure",
+    "hp": "your three pools",
+    "hit points": "your three pools",
+    "mana": "your three pools",
+    "endurance": "your three pools",
+    "gear": "what gear can give you",
+    "gear stats": "what gear can give you",
+    "item level": "the level you must be to wear it",
+    "item affects": "put a spell on you",
+    "resistances": "no gear grants one",
+    "carry": "items carried",
+    "weight": "items carried",
+    "gear focus": "what each class should look for",
+    "builds": "what each class should look for",
+    "classgear": "what each class should look for",
 }
 
 

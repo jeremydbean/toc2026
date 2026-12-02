@@ -652,6 +652,14 @@ already wear, and says plainly when you cannot use something yet.
 `compare upgrades` searches every piece of gear a mob in the world carries or
 sells. See [Gear Comparison](gear-comparison.md) for the complete model.
 
+### What Gear Gives
+
+`help gear` lists everything an item can carry -- attributes, hitroll and
+damroll, armour class, saving throws, hit points, mana and moves, weapon flags
+and spells while worn -- with a page for each, and `help gear focus` says what
+each class should look for. The [Gear Guide](gear-guide.md) has the numbers
+behind both.
+
 ## Shops, Currency, And Banking
 
 Shop commands include `list`, `buy`, `sell`, `value`, and `repair`. Healers use

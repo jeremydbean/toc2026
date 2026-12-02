@@ -1701,6 +1701,15 @@ python3 scripts/area_lint.py --fail-on critical --limit 100
   2026-10-31: HELP GAINLIST TRAINERS found nothing). Only then the
   suggestions. `help_index.first_word_fallback` mirrors it for the
   website (`tests/test_help_exact_match.py`).
+- **What gear gives** (owner, 2026-12-01: "helps for ... everything gear can
+  have", and a focus per class): HELP GEAR lists every property with its
+  page -- HITROLL, 'ARMOR CLASS', SAVES, 'HIT POINTS', 'WEAPON FLAGS',
+  'ITEM AFFECTS', 'CARRY WEIGHT', RESISTANCES -- and 'GEAR FOCUS' says what
+  each class wants. Their numbers are the code's (`one_hit`, `damage`,
+  `blow_armor_floor`, `saves_spell`, `advance_level`, the `*_app` tables);
+  `wiki/gear-guide.md` has the fuller figures and must move with them. No
+  bare CARRY keyword: the Oracle names a topic whose keyword a question
+  contains, and "carry" pushed STASH out of `test_oracle`.
 
 ## Achievements
 

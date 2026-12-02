@@ -21,6 +21,9 @@ give the current figures. The live game runs on Oracle Cloud (`timesofchaos.com`
   levels, bosses, relics, crafting, economy, unusual deaths, and Hyrule completion
 - [Advanced Gear Comparison](gear-comparison.md) - `compare` focuses,
   percentages, profile inference, modeled stats, and limitations
+- [Gear Guide](gear-guide.md) - what hitroll, damroll, armour class, saves,
+  pools, weapon flags and worn spells do in numbers, and what each class
+  should look for on gear
 - [Hyrule: First Quest](hyrule-area.md) - entry/exit, level bands, overworld,
   dungeons, maps, compasses, secrets, bosses, and generated content
 

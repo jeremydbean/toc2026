@@ -696,20 +696,183 @@ Type HELP on any command named in a change for the detail.
 See also: NEWS, MOTD
 ~
 
-0 HITROLL DAMROLL HR DR 'TO HIT'~
-Hitroll and damroll are the two numbers SCORE shows beside your armour.
+0 HITROLL DAMROLL HR DR 'TO HIT' 'HIT ROLL' 'DAMAGE ROLL' 'TO DAMAGE'~
+Hitroll and damroll are SCORE's "To Hit Bonus" and "To Damage Bonus";
+IDENTIFY calls them "hit roll" and "damage roll".  Strength adds to both
+(HELP STATS); gear, BLESS, BERSERK and FRENZY add more.
 
-  HITROLL  how often your blows land.  Each point is a little more likely
-           to get past your opponent's armour and defences.
-  DAMROLL  how hard they land.  Each point is added to every blow that
-           connects, so it counts for more the more often you swing.
+  HITROLL  how often your blows land.  A swing is a twenty-sided roll and
+           each point of hitroll is one more face that hits: 5% more of
+           your blows land, up to 95%.  Each 10 points of armour your foe
+           has takes a face away again ('ARMOR CLASS').
+  DAMROLL  how hard they land.  Each point adds one to every blow that
+           connects, so it counts for more the more often you swing.  It
+           is added last: backstab, weapon mastery, enhanced damage and
+           weapon flags multiply the weapon's dice, never your damroll.
 
-Both come from your strength, your gear and spells such as BLESS, GIANT
-STRENGTH and FRENZY.  COMPARE weighs a piece of gear by what it does to
-your damage, which is mostly these two, and the website's Gear Finder
-does the same for every slot at once.
+Both count in full only at 100% in the skill you are fighting with (bare
+hands: HAND TO HAND); at 60% you get 60% of them.  Spells use neither: a
+spell's damage is set by your level.
 
-See also: SCORE, COMPARE, ATTRIBUTES, AFFECTS
+COMPARE weighs a piece of gear by what it does to your damage, which is
+mostly these two, and the website's Gear Finder does the same for every
+slot at once.
+
+See also: SCORE, STATS, COMPARE, 'ARMOR CLASS', 'GEAR FOCUS'
+~
+
+0 'ARMOR CLASS' 'ARMOUR CLASS' AC ARMOUR~
+Armour class (AC) is how hard you are to hit and to hurt.  Lower is
+better: bare skin is 100, and good gear takes it well below zero.  SCORE
+shows four -- against piercing, bashing and slashing blows, and "magical"
+against everything else.
+
+  - Being hit: each 10 points lower is one face fewer of an attacker's
+    twenty-sided roll that lands, so 5% fewer blows reach you.  Below
+    -170 each point counts a fifth as much.
+  - Being hurt: a blow or spell that lands loses up to (100 - AC) / 12
+    at random -- up to 8 at AC 0, 16 at -100, 25 at -200.  A fixed cut,
+    so it matters most against many small blows.  Spells never miss for
+    it.
+  - Dexterity lowers all four while you are awake: 30 at 18, 50 at 20,
+    110 at 25 (HELP STATS).
+
+An item's armour counts three times on the body and twice on the head,
+the legs and about the body; "armor class" on gear, and spells such as
+ARMOR, SHIELD and STONE SKIN, change all four.  IDENTIFY or LORE shows an
+item's armour, and COMPARE what it does to your toughness.
+
+See also: SCORE, STATS, ARMOR, COMPARE, GEAR
+~
+
+0 'HIT POINTS' HITPOINTS HP MANA MOVEMENT ENDURANCE~
+Your three pools, shown on SCORE and in your prompt:
+
+  hit points   the harm you can take before you fall
+  mana         what spells and many skills cost
+  moves        endurance: walking and some skills spend it
+
+Each level adds to all three: hit points from your class, guild and
+constitution, mana from intelligence and wisdom (and 4 to 6 more with
+intelligence 17 or better), moves from constitution and dexterity, and
+one more of each for every remort.  TRAIN HP or TRAIN MANA adds 10.
+
+Gear marked "hp", "mana" or "moves" raises the maximum while you wear it.
+Gear's attributes also count when you gain a level, and spells' do not:
+wear your constitution, intelligence and wisdom pieces when a level comes.
+
+Each comes back every tick: hit points with constitution and level, mana
+with intelligence, wisdom and level, moves with dexterity.  Sleeping is
+fastest, resting next, fighting slowest.  Haste halves hit points and
+mana, and hunger and thirst each halve them again.
+
+See also: SCORE, STATS, TRAIN, GEAR, 'GEAR FOCUS'
+~
+
+0 'ITEM AFFECTS' 'GEAR AFFECTS' 'WORN AFFECTS'~
+A few items put a spell on you for as long as you wear them.  AFFECTS
+names each one and the item it comes from, and it ends the moment you
+take the item off.
+
+  sanctuary      half damage from everything but mental attacks (the
+                 Red Ring)
+  haste          one more blow every round, and harder to trip or blind
+                 with dirt -- but hit points and mana come back half as
+                 fast (the Master Sword)
+  invisibility   creatures without detect invis cannot see you
+  detect invis   you see what is invisible
+  fly            you float: no falling, and the air is open to you
+
+Invisibility, detect invis and fly come from items that wear out: about
+a thousand ticks (some seventeen hours of play) after one is first worn,
+it crumbles.  Anything else an item grants works as the spell of that
+name does.  IDENTIFY and LORE name what an item gives.
+
+See also: AFFECTS, SANCTUARY, HASTE, FLY, GEAR
+~
+
+0 'CARRY WEIGHT' WEIGHT ENCUMBRANCE~
+SCORE shows what you carry against what you can: "Encumbrance" for
+weight and "Items carried" for how many things.
+
+  weight     strength and level: about 340 at strength 18 and level 10,
+             490 at level 50, and 940 at strength 25 and level 50
+  items      18, plus twice your dexterity, plus your level
+  wielding   strength sets the heaviest weapon: 15 at strength 15, 25 at
+             18, 35 at 20, 60 at 25.  Fall below strength 6 and a weapon
+             too heavy for you drops.
+
+Your third remort doubles both limits, and your fifth lifts them.  What
+you carry also counts when you BASH or are bashed.
+
+See also: SCORE, STATS, GEAR, REMORT
+~
+
+0 GEAR 'GEAR STATS' 'EQUIPMENT STATS' 'ITEM STATS' 'STATS ON GEAR' 'ITEM LEVEL' APPLIES~
+What gear can give you, and the page that explains each.  IDENTIFY or
+LORE reads an item; COMPARE says what it would do for you.
+
+  strength, intelligence...   your attributes         STATS
+  hit roll, damage roll       landing and hurting     HITROLL
+  armor class                 being hit and hurt      'ARMOR CLASS'
+  save vs spell, breath...    shrugging off magic     SAVES
+  hp, mana, moves             your three pools        'HIT POINTS'
+  weapon flags                flaming, sharp, vorpal  'WEAPON FLAGS'
+  spells while worn           sanctuary, haste, fly   'ITEM AFFECTS'
+  less damage taken           the Hyrule relics       RELICS
+  sex                         changes it while worn
+
+Age, class, level, height, weight and gold appear on a few old items and
+do nothing.  No item grants a resistance or immunity (RESISTANCES).
+
+  - An item's level is the level you must be to wear it.
+  - Some items refuse a side or a race: "anti-evil", "dwarf-only".
+  - Weight, and how much you can carry: 'CARRY WEIGHT'.
+
+Which of these matter most depends on your class: 'GEAR FOCUS'.
+
+See also: COMPARE, IDENTIFY, LORE, 'GEAR FOCUS', 'CARRY WEIGHT'
+~
+
+0 'GEAR FOCUS' CLASSGEAR 'CLASS GEAR' BUILDS~
+What each class should look for on gear.  COMPARE ranks gear for you by
+the same reasoning; HELP GEAR explains each property.
+
+MAGE and NECROMANCER
+  A spell's damage is set by your level; gear only buys more casts.  Look
+  for mana, intelligence and wisdom, then hit points, armour and saves:
+  you have the fewest hit points of anyone.  Hitroll and damroll do next
+  to nothing for you, and a necromancer's undead fight with their own.
+
+CLERIC
+  Half caster, half mace.  Wisdom first (practices, mana, your best
+  stat), then mana, then hitroll and damroll for the melee, and saves.
+
+THIEF
+  Backstab multiplies your weapon's dice, not your damroll (2 + level/10
+  times with a dagger): wield the biggest-dice dagger you can.  Hitroll
+  lands the stab, damroll counts on every other blow, and dexterity is
+  your best stat: armour, carrying, staying on your feet, FATALITY.
+
+WARRIOR
+  The surest hands in the game, and weapon mastery adds up to 236% of a
+  weapon's dice: weapon dice and damroll first, then strength, hitroll,
+  hit points and armour.  Haste is a whole extra blow every round.
+
+MONK
+  Fight bare-handed: your fists hit for your level to twice it, far more
+  than any weapon, so take hitroll and damroll from every other slot.
+  Constitution is your best stat but feeds hit points, not fists.
+  Dexterity and armour keep blows off you.
+
+EVERYONE
+  Gear's attributes count when you level, spells' do not: wear your
+  constitution, intelligence and wisdom when a level comes.  A warrior or
+  thief in their own guild gets 4% mastery a level, others 3%.  A fighter
+  in a casters' guild, or a caster in a fighters', regains three quarters
+  of a caster's mana; a warrior or thief in a fighters' guild, half.
+
+See also: GEAR, COMPARE, CLASS, GUILDS, 'HIT POINTS'
 ~
 
 0 KEEPSAKE KEEPSAKES TROPHY 'KEEPSAKE TROPHY'~
@@ -3138,7 +3301,7 @@ parched they lose hit points each tick and cannot sleep (see HUNGER).
 See also: EAT, FILL, QUAFF, HUNGER
 ~
 
-0 SAVES 'SAVING THROW' 'SAVING THROWS' 'SAVE VS'~
+0 SAVES 'SAVING THROW' 'SAVING THROWS' 'SAVE VS' 'SAVE VS SPELL' 'SAVE VS BREATH' 'SAVE VS ROD' 'SAVE VS PARALYSIS' 'SAVE VS PETRIFICATION'~
 Most spells cast against you -- and some breath, poison and curses --
 give you a saving throw: a chance to shrug off the effect, or take half
 the damage.  The chance is
@@ -3147,11 +3310,16 @@ the damage.  The chance is
         + 5% for each point of your saving throw below zero
 
 kept between 5% and 95%.  Lower is better: a saving throw of -10 is
-fifty points of chance better than 0.  Gear and spells marked "save vs
-spell", "save vs breath" and the like all count toward the one figure,
-and BLESS improves it.  COMPARE shows yours and what an item would change.
+fifty points of chance better than 0.  Gear's "save vs spell", "save vs
+breath", "save vs rod", "save vs paralysis" and "save vs petrification"
+all add to that one figure; BLESS improves it, and BERSERK adds half your
+level to the chance.  Psionic powers ignore it.
 
-See also: SAVE, COMPARE, BLESS
+It guards against magic, not blows: worth most against spellcasters and
+breathers, and to casters, who have the fewest hit points to spare.
+COMPARE shows yours and what an item would change.
+
+See also: SAVE, COMPARE, BLESS, GEAR, 'GEAR FOCUS'
 ~
 
 0 EAT~
@@ -3887,7 +4055,11 @@ What each of your five attributes does:
   CON  hit points each level and hit points regained; endurance each
        level, with dexterity
 
-See also: ATTRIBUTE, TRAIN, HITROLL
+Gear and spells can lift an attribute about 4 past the most training
+reaches, never above 30.  What a level gives counts your training and
+your gear, never spells.
+
+See also: ATTRIBUTE, TRAIN, HITROLL, GEAR, 'GEAR FOCUS'
 ~
 
 0 REPORT~
@@ -6404,7 +6576,7 @@ you and fights beside you.
 See also: ORDER, RIDE, GROUP, BUY
 ~
 
-0 IMMUNE IMMUNITY RESISTANT RESISTANCE VULNERABLE VULNERABILITY~
+0 IMMUNE IMMUNITY IMMUNITIES RESISTANT RESISTANCE RESISTANCES VULNERABLE VULNERABILITY VULNERABILITIES~
 Some characters shrug off a kind of damage, and some suffer from it:
 
   immune       none of it lands ("is unaffected by")
@@ -6421,8 +6593,10 @@ fire damage.
 They come from race (HELP RACES), from monsters' own make-up, and from
 affects: IRON SKIN and some monsters' wards grant an immunity, and AFFECTS
 names what one turns.  Immunity to summon or charm stops those spells.
+No gear grants one; the Hyrule rings and the Mirror Shield take a share
+off damage instead (RELICS).
 
-See also: RACES, AFFECTS, 'IRON SKIN', DAMAGE
+See also: RACES, AFFECTS, 'IRON SKIN', DAMAGE, GEAR
 ~
 
 0 ADVENTURE 'WHAT NEXT'~
