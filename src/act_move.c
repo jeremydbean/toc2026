@@ -20,6 +20,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "dungeon.h"
+#include "dungeon_loot.h"   /* dungeon_history_shown */
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_look		);
@@ -824,6 +825,7 @@ static bool room_detail_names_word( const ROOM_INDEX_DATA *room, const char *wor
 void do_look( CHAR_DATA *ch, char *argument )
 {
     char buf  [MAX_STRING_LENGTH];
+    char hist [MAX_STRING_LENGTH];
     char arg1 [MAX_INPUT_LENGTH];
     char arg2 [MAX_INPUT_LENGTH];
     char arg3 [MAX_INPUT_LENGTH];
@@ -1071,7 +1073,10 @@ void do_look( CHAR_DATA *ch, char *argument )
             if ( pdesc != NULL ) {
                 if (++count == number)
                 {
-                    send_to_char( pdesc, ch );
+                    /* A dungeon piece's history without its ids, but
+                       for staff (dungeon_loot.c). */
+                    send_to_char( dungeon_history_shown( ch, obj, pdesc, hist,
+                                                         sizeof(hist) ), ch );
                     dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                     return;
                 }
@@ -1112,7 +1117,8 @@ void do_look( CHAR_DATA *ch, char *argument )
             if ( pdesc != NULL )
                 if (++count == number)
                 {
-                    send_to_char( pdesc, ch );
+                    send_to_char( dungeon_history_shown( ch, obj, pdesc, hist,
+                                                         sizeof(hist) ), ch );
                     dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                     return;
                 }
