@@ -189,5 +189,28 @@ class AttemptTests(unittest.TestCase):
         self.assertIn("/jobs?filter=latest", deploy)
 
 
+
+class NewestRunTests(unittest.TestCase):
+    """The state sync's [skip ci] commits move main's tip every few minutes
+    and start no run; superseded means a newer Validate run (2026-12-02)."""
+
+    def test_the_newest_validate_run_not_the_branch_tip(self) -> None:
+        asked = []
+
+        def fake(path):
+            asked.append(path)
+            return {"workflow_runs": [{"head_sha": SHA}]}
+
+        saved = RERUN.gh_json
+        RERUN.gh_json = fake
+        try:
+            self.assertEqual(RERUN.branch_tip(REPO, "main", "push"), SHA)
+        finally:
+            RERUN.gh_json = saved
+        self.assertIn("actions/workflows/validate.yml/runs", asked[0])
+        self.assertIn("branch=main", asked[0])
+        self.assertIn("event=push", asked[0])
+        self.assertNotIn("/branches/", asked[0])
+
 if __name__ == "__main__":
     unittest.main()

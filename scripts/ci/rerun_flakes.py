@@ -11,9 +11,12 @@ run. It does so only when all of this holds, and otherwise does nothing:
 
 * it is the run's first attempt (a shard that fails twice is no flake);
 * the run is for a push to main, or a pull request from this repository;
-* the commit is still its branch's tip: a newer push supersedes it, and a
-  re-run of the old run would join the workflow's concurrency group and
-  cancel the newer commit's run;
+* no newer Validate run exists for the branch: a newer push supersedes
+  it, and a re-run of the old run would join the workflow's concurrency
+  group and cancel the newer commit's run. ("Newest Validate run", not the
+  branch tip: the host's state sync pushes [skip ci] commits to main every
+  few minutes, and they start no run -- comparing with the tip refused
+  every re-run, 2026-12-02.)
 * every failed job is a test shard -- tests (N), tests-serial or
   sanitize-tests (N) -- apart from deploy-gate, which fails whenever one
   does. A failed plan, quick, build or build-sanitize job is never re-run:
@@ -88,12 +91,17 @@ def gh_jobs(repo: str, run_id: str) -> list[dict]:
     return [json.loads(line) for line in out.stdout.splitlines() if line.strip()]
 
 
-def branch_tip(repo: str, branch: str | None) -> str | None:
+def branch_tip(repo: str, branch: str | None, event: str | None = "push") -> str | None:
+    """The commit of the newest Validate run for the branch and event --
+    what a newer push would have started. Commits that start no run (the
+    state sync's [skip ci]) do not supersede anything."""
     if not branch:
         return None
     try:
-        return gh_json(f"repos/{repo}/branches/{branch}")["commit"]["sha"]
-    except (subprocess.CalledProcessError, KeyError, TypeError, ValueError):
+        runs = gh_json(f"repos/{repo}/actions/workflows/validate.yml/runs"
+                       f"?branch={branch}&event={event or 'push'}&per_page=1")
+        return runs["workflow_runs"][0]["head_sha"]
+    except (subprocess.CalledProcessError, KeyError, IndexError, TypeError, ValueError):
         return None
 
 
@@ -115,7 +123,7 @@ def main() -> int:
 
     run = gh_json(f"repos/{args.repo}/actions/runs/{args.run_id}")
     jobs = gh_jobs(args.repo, args.run_id)
-    rerun, why, shards = decide(run, jobs, branch_tip(args.repo, run.get("head_branch")),
+    rerun, why, shards = decide(run, jobs, branch_tip(args.repo, run.get("head_branch"), run.get("event")),
                                 args.repo)
     head = f"{WORKFLOW} run {args.run_id} ({str(run.get('head_sha'))[:8]}, {run.get('event')})"
     if not rerun:
@@ -123,7 +131,7 @@ def main() -> int:
                 + ([""] + [f"- failed shard: `{s}`" for s in shards] if shards else []))
         return 0
     # The tip once more, as close to the re-run as it can be read.
-    if branch_tip(args.repo, run.get("head_branch")) != run.get("head_sha"):
+    if branch_tip(args.repo, run.get("head_branch"), run.get("event")) != run.get("head_sha"):
         summary([f"### Not re-run: {head}", "", "superseded while deciding"])
         return 0
     summary([f"### Re-running {len(shards)} failed test shard(s) of {head}", "",

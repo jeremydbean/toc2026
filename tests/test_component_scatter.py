@@ -146,7 +146,9 @@ class ComponentSourceTests(unittest.TestCase):
         obj_update = self.update.split("void obj_update( void )", 1)[1].split("\nvoid ", 1)[0]
         self.assertIn("if ( obj->timer > 0 && is_forage_obj( obj ) )", obj_update)
         tick = self.update.split("pulse_point     = number_range", 1)[1].split("}", 1)[0]
-        self.assertIn("component_update ( );", tick)
+        self.assertIn("update_tick( );", tick)
+        tick_body = self.update.split("void update_tick( void )", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("component_update ( );", tick_body)
         weather = self.update.split("void weather_update( void )", 1)[1].split("\nvoid ", 1)[0]
         self.assertNotIn("component_update", weather)
 
