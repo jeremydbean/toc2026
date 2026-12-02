@@ -215,6 +215,9 @@ class Runner:
             # any that name another (scripts/ci/gate.py).
             "sha": os.environ.get("GITHUB_SHA"),
             "run_id": os.environ.get("GITHUB_RUN_ID"),
+            # A re-run shard's results sit beside its first attempt's; the
+            # gate counts only the newest of each (gate.latest_attempts).
+            "attempt": int(os.environ.get("GITHUB_RUN_ATTEMPT") or 1),
             "label": self.args.label,
             "kind": self.args.kind,
             "shard": self.args.shard,

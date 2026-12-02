@@ -51,6 +51,22 @@ def load_runs(directory: Path) -> list[dict]:
     return runs
 
 
+def latest_attempts(runs: list[dict]) -> list[dict]:
+    """Each job's newest attempt only. "Re-run failed jobs" (by hand, or
+    .github/workflows/rerun-flakes.yml) runs a failed shard again in the
+    same run, and the gate then finds both attempts' results; the first
+    one's failure is what the re-run answered, so it no longer counts --
+    nor would a module "ran twice" because of it. Results with no label
+    are never merged."""
+    newest: dict[tuple, int] = {}
+    for run in runs:
+        if run.get("label"):
+            key = (run.get("kind"), run["label"])
+            newest[key] = max(newest.get(key, 0), int(run.get("attempt") or 1))
+    return [run for run in runs if not run.get("label")
+            or int(run.get("attempt") or 1) == newest[(run.get("kind"), run["label"])]]
+
+
 def allowed(rules: list[dict], module: str, test_id: str, reason: str) -> bool:
     for rule in rules:
         if not fnmatch.fnmatchcase(module, rule.get("module", "*")):
@@ -302,7 +318,7 @@ def main() -> int:
     parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""))
     args = parser.parse_args()
 
-    runs = load_runs(args.results)
+    runs = latest_attempts(load_runs(args.results))
     needs = json.loads(args.needs or "{}")
     expected = sorted(p.stem for p in TESTS.glob("test_*.py"))
     try:

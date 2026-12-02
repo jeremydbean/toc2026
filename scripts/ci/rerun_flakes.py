@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""Re-run a failed Validate run's failed test shards, once.
+
+    python3 scripts/ci/rerun_flakes.py --repo OWNER/NAME --run-id ID
+
+Called by .github/workflows/rerun-flakes.yml when a Validate run finishes
+failed. A live test that loses a race with a loaded GitHub runner fails its
+shard, and a whole new round of CI cost 30-40 minutes; "re-run failed jobs"
+runs that one shard again (and deploy-gate, which needs it) in the same
+run. It does so only when all of this holds, and otherwise does nothing:
+
+* it is the run's first attempt (a shard that fails twice is no flake);
+* the run is for a push to main, or a pull request from this repository;
+* the commit is still its branch's tip: a newer push supersedes it, and a
+  re-run of the old run would join the workflow's concurrency group and
+  cancel the newer commit's run;
+* every failed job is a test shard -- tests (N), tests-serial or
+  sanitize-tests (N) -- apart from deploy-gate, which fails whenever one
+  does. A failed plan, quick, build or build-sanitize job is never re-run:
+  that is broken code, not a flake.
+
+What it re-ran, or why it did not, goes to the step summary, so a flake
+that a re-run hid is still on the record.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+
+WORKFLOW = "Validate"
+# Job names as GitHub shows them: a matrix leg carries its value.
+SHARD = re.compile(r"^(?:tests \(\d+\)|tests-serial|sanitize-tests \(\d+\))$")
+# Fails whenever anything above it did; re-run with them by GitHub itself.
+FOLLOWER = "deploy-gate"
+PASSED = {"success", "skipped", "neutral"}
+
+
+def decide(run: dict, jobs: list[dict], tip: str | None,
+           repo: str) -> tuple[bool, str, list[str]]:
+    """(re-run?, why, the shards that failed)."""
+    if run.get("name") != WORKFLOW:
+        return False, f"not a {WORKFLOW} run", []
+    if run.get("status") != "completed" or run.get("conclusion") != "failure":
+        return False, f"the run is {run.get('status')}/{run.get('conclusion')}, not failed", []
+    if int(run.get("run_attempt") or 0) != 1:
+        return False, f"attempt {run.get('run_attempt')}: a shard is re-run once only", []
+    event = run.get("event")
+    if event == "push":
+        if run.get("head_branch") != "main":
+            return False, f"a push to {run.get('head_branch')}, not main", []
+    elif event == "pull_request":
+        if (run.get("head_repository") or {}).get("full_name") != repo:
+            return False, "a pull request from another repository", []
+    else:
+        return False, f"a {event} run is never re-run", []
+    if not tip:
+        return False, f"could not read the tip of {run.get('head_branch')}", []
+    if tip != run.get("head_sha"):
+        return False, (f"superseded: {run.get('head_branch')} is at {tip[:8]} now, "
+                       f"not {str(run.get('head_sha'))[:8]}"), []
+
+    failed = [j for j in jobs if j.get("conclusion") not in PASSED]
+    shards = sorted(j["name"] for j in failed if SHARD.match(j.get("name", "")))
+    others = sorted(j.get("name", "?") for j in failed
+                    if not SHARD.match(j.get("name", "")) and j.get("name") != FOLLOWER)
+    if others:
+        return False, "not only test shards failed: " + ", ".join(others), shards
+    if not shards:
+        return False, "no test shard failed", []
+    return True, "only test shards failed", shards
+
+
+def gh_json(path: str) -> object:
+    out = subprocess.run(["gh", "api", path], capture_output=True, text=True, check=True)
+    return json.loads(out.stdout)
+
+
+def gh_jobs(repo: str, run_id: str) -> list[dict]:
+    out = subprocess.run(
+        ["gh", "api", "--paginate",
+         f"repos/{repo}/actions/runs/{run_id}/attempts/1/jobs?per_page=100",
+         "--jq", ".jobs[] | {name, status, conclusion}"],
+        capture_output=True, text=True, check=True)
+    return [json.loads(line) for line in out.stdout.splitlines() if line.strip()]
+
+
+def branch_tip(repo: str, branch: str | None) -> str | None:
+    if not branch:
+        return None
+    try:
+        return gh_json(f"repos/{repo}/branches/{branch}")["commit"]["sha"]
+    except (subprocess.CalledProcessError, KeyError, TypeError, ValueError):
+        return None
+
+
+def summary(lines: list[str]) -> None:
+    text = "\n".join(lines) + "\n"
+    print(text, end="")
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a") as fh:
+            fh.write(text)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--repo", required=True)
+    parser.add_argument("--run-id", required=True)
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+
+    run = gh_json(f"repos/{args.repo}/actions/runs/{args.run_id}")
+    jobs = gh_jobs(args.repo, args.run_id)
+    rerun, why, shards = decide(run, jobs, branch_tip(args.repo, run.get("head_branch")),
+                                args.repo)
+    head = f"{WORKFLOW} run {args.run_id} ({str(run.get('head_sha'))[:8]}, {run.get('event')})"
+    if not rerun:
+        summary([f"### Not re-run: {head}", "", why]
+                + ([""] + [f"- failed shard: `{s}`" for s in shards] if shards else []))
+        return 0
+    # The tip once more, as close to the re-run as it can be read.
+    if branch_tip(args.repo, run.get("head_branch")) != run.get("head_sha"):
+        summary([f"### Not re-run: {head}", "", "superseded while deciding"])
+        return 0
+    summary([f"### Re-running {len(shards)} failed test shard(s) of {head}", "",
+             "Each failed once and is run once more; a pass on the second attempt is a "
+             "flake to fix, not a fix:", ""] + [f"- `{s}`" for s in shards])
+    if args.dry_run:
+        return 0
+    subprocess.run(["gh", "run", "rerun", str(args.run_id), "--failed", "--repo", args.repo],
+                   check=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

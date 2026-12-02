@@ -33,6 +33,15 @@ name: Validate
 # named deploy-gate succeeded on a push to main for that commit or one
 # built on it. Rename it and the deployer stops deploying -- which is the
 # safe way to fail -- until the two are changed together.
+#
+# A failed test shard is re-run once, alone, in the same run
+# (rerun-flakes.yml: "re-run failed jobs", which re-runs deploy-gate after
+# it). So every artifact a test job uploads carries the attempt in its
+# name -- a re-run may not upload over the first attempt's -- every
+# download names this run, so a later attempt finds the first one's plan
+# and binary, and the gate counts only each shard's newest attempt
+# (scripts/ci/gate.py, latest_attempts). The deployer reads the run's
+# latest attempt, so a green second attempt ships like a green first.
 
 on:
   push:
@@ -314,6 +323,8 @@ jobs:
       - name: Fetch the plan
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           name: ci-plan
           path: ci-plan
 
@@ -358,6 +369,8 @@ jobs:
         if: needs.plan.outputs.build == 'true'
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           name: toc-binary
 
       - name: Require the binary
@@ -379,7 +392,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: results-normal-${{ matrix.shard }}
+          name: results-normal-${{ matrix.shard }}-a${{ github.run_attempt }}
           path: ci-results/
           retention-days: 14
           if-no-files-found: ignore
@@ -391,7 +404,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: failures-normal-${{ matrix.shard }}
+          name: failures-normal-${{ matrix.shard }}-a${{ github.run_attempt }}
           path: ci-artifacts/
           retention-days: 14
           if-no-files-found: ignore
@@ -411,6 +424,8 @@ jobs:
       - name: Fetch the plan
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           name: ci-plan
           path: ci-plan
 
@@ -432,6 +447,8 @@ jobs:
       - name: Fetch the tested binary
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           name: toc-binary
 
       - name: Require the binary
@@ -448,7 +465,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: results-serial
+          name: results-serial-a${{ github.run_attempt }}
           path: ci-results/
           retention-days: 14
           if-no-files-found: ignore
@@ -457,7 +474,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: failures-serial
+          name: failures-serial-a${{ github.run_attempt }}
           path: ci-artifacts/
           retention-days: 14
           if-no-files-found: ignore
@@ -481,6 +498,8 @@ jobs:
       - name: Fetch the plan
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           name: ci-plan
           path: ci-plan
 
@@ -495,6 +514,8 @@ jobs:
       - name: Fetch the sanitizer binary
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           name: toc-binary-sanitize
           path: bin
 
@@ -520,7 +541,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: results-sanitize-${{ matrix.shard }}
+          name: results-sanitize-${{ matrix.shard }}-a${{ github.run_attempt }}
           path: ci-results/
           retention-days: 14
           if-no-files-found: ignore
@@ -529,7 +550,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: failures-sanitize-${{ matrix.shard }}
+          name: failures-sanitize-${{ matrix.shard }}-a${{ github.run_attempt }}
           path: ci-artifacts/
           retention-days: 14
           if-no-files-found: ignore
@@ -558,12 +579,16 @@ jobs:
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         continue-on-error: true      # no plan is the gate's to report, not a crash
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           name: ci-plan
           path: ci-plan
 
       - name: Collect every job's results
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          run-id: ${{ github.run_id }}
+          github-token: ${{ github.token }}
           pattern: results-*
           path: ci-results
 

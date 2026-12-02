@@ -8707,3 +8707,13 @@ Three review findings on the batch above. Tests: `tests/test_immortal_kit.py`, `
   `drain(n)`/`expect(timeout=)`/`time.sleep`. Converted so far:
   test_new_abilities_phase1, test_phase1_review_fixes, test_afk_escape,
   test_ganon_party_tuning, test_direction_abbrev_and_staff_rolls.
+- **CI re-runs a failed test shard once** (`.github/workflows/rerun-flakes.yml`,
+  `scripts/ci/rerun_flakes.py`): on a failed first attempt of a push to main
+  or a same-repository PR, still its branch's tip, whose failed jobs are all
+  `tests (N)` / `tests-serial` / `sanitize-tests (N)` (plus deploy-gate),
+  `gh run rerun --failed`, named in the step summary. Never a failed plan,
+  quick, build or build-sanitize. Test artifacts are named `-a<attempt>`,
+  downloads pass `run-id`, and `gate.py` counts each shard's newest attempt
+  (`latest_attempts`). toc-auto-deploy already reads the latest attempt
+  (`run_attempt`, `jobs?filter=latest`), so a green re-run deploys.
+  `tests/test_ci_rerun.py` holds all of it.
