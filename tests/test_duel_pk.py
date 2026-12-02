@@ -240,10 +240,14 @@ class LiveTests(unittest.TestCase):
                     self.fail("the hedge mage was never charmed")
                 m2, = marks(two)
                 god.must("duel zduelone zdueltwo", "forced a duel")
-                for _ in range(15):
+                # The charmie joins on a combat round, not on a command:
+                # wait on the game's rounds (up to 30 s), not on fifteen
+                # quick LOOKs a loaded runner gets through in no rounds at
+                # all (CI, 2026-12-02).
+                for _ in range(30):
                     if "A hedge mage's" in since(two, m2):
                         break
-                    two.sync("look")
+                    two.drain(1.0)
                 self.assertRegex(since(two, m2), r"A hedge mage's \w+( \w+)? Zdueltwo|A hedge mage's \w+ \w+ you")
                 self.assertNotIn("wanted", act_flags(god, "zduelone"))
                 self.assertIn("Master: Zduelone", god.sync("stat mob hedge"))
