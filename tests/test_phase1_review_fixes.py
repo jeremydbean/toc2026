@@ -300,6 +300,9 @@ class CombatFixTests(unittest.TestCase):
                                         r"Affected by2?:[^\n]*\bhold\b")
                     fled = ""
                     tries = []
+                    # Every skill at 100 includes DESPAIR, which sends the
+                    # guard running and leaves nothing to flee from (CI).
+                    st.sync("set skill zrfmage despair 0")
                     for _ in range(12):
                         # Back in the guard's room and the guard there: a
                         # flee that worked leaves the mage next door, and on
@@ -312,10 +315,13 @@ class CombatFixTests(unittest.TestCase):
                         fled = m.sync("flee")
                         tries.append((attacked[-160:], fled[-160:]))
                         self.assertNotIn("hamstrung leg", fled)
-                        if "You flee from combat" in fled:
+                        # A flee that fails its roll (PANIC) was still a
+                        # flee the hold no longer refuses -- the point here.
+                        if "You flee from combat" in fled or "couldn't escape" in fled:
                             break
                         m.drain(1.0)
-                    self.assertIn("You flee from combat", fled, tries)
+                    self.assertTrue("You flee from combat" in fled or "couldn't escape" in fled,
+                                    tries)
                     st.sync("peace")
                     m.send("quit")
                     self.assertTrue(m.wait_closed())

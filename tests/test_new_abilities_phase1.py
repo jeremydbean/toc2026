@@ -626,7 +626,15 @@ class SilencedCasterTests(unittest.TestCase):
                 while time.monotonic() < deadline and not caster.search(heard):
                     heard += t.drain(2) + w.drain(0.2)
                 self.assertRegex(heard, caster)
-                self.assertNotIn("Spell: 'silence'", st.sync("stat mob hedge"))
+                # The spent affect is lifted at the round's end, which on a
+                # loaded machine can come a moment after the cast (CI,
+                # 2026-12-01).
+                deadline = time.monotonic() + 15
+                stat = st.sync("stat mob hedge")
+                while time.monotonic() < deadline and "Spell: 'silence'" in stat:
+                    t.drain(1.0)
+                    stat = st.sync("stat mob hedge")
+                self.assertNotIn("Spell: 'silence'", stat)
                 st.sync("peace")
 
 

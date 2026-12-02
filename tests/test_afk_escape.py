@@ -58,6 +58,20 @@ class AfkEscapeTests(unittest.TestCase):
         warden.drain(1.0)
         return "Zafkpc" in warden.sync("look")
 
+    def escaped(self, warden, pc, line: str, tries: int = 4) -> tuple[str, bool]:
+        """Attacked while AFK until the escape works. A flee can fail its
+        roll (PANIC) and a recall can go unanswered now and then, as for
+        anyone; each try must still be the WIMPY AFK attempt (CI,
+        2026-12-01: one unanswered recall failed the run)."""
+        said = ""
+        for _ in range(tries):
+            said = self.attacked(warden, pc)
+            self.assertIn(line, said, said)
+            if not self.here(warden):
+                return said, True
+            self.reset(warden, pc)
+        return said, False
+
     def reset(self, warden, pc) -> None:
         warden.sync("goto %d" % FIELD)
         warden.sync("purge")
@@ -81,9 +95,9 @@ class AfkEscapeTests(unittest.TestCase):
                 # FLEE, while AFK: gone at the first blow, at full health.
                 self.assertIn("you will flee at once", pc.sync("wimpy afk flee"))
                 pc.sync("afk")
-                said = self.attacked(warden, pc)
+                said, gone = self.escaped(warden, pc, FLED)
                 self.assertIn(FLED, said, said)
-                self.assertFalse(self.here(warden), "they left the room")
+                self.assertTrue(gone, "they left the room")
                 self.assertIn("[*AFK*]", said, "still marked AFK")
 
                 # Not AFK: the setting does nothing.
@@ -97,9 +111,9 @@ class AfkEscapeTests(unittest.TestCase):
                 self.reset(warden, pc)
                 self.assertIn("you will recall at once", pc.sync("wimpy afk recall"))
                 pc.sync("afk")
-                said = self.attacked(warden, pc)
+                said, gone = self.escaped(warden, pc, RECALLED)
                 self.assertIn(RECALLED, said, said)
-                self.assertFalse(self.here(warden))
+                self.assertTrue(gone)
 
                 # OFF: nothing, AFK or not.
                 pc.sync("afk")              # back, a new command anyway

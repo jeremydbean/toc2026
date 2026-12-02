@@ -41,7 +41,7 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 
 **Room numbers and memory.**
 - Reserve **40000-59999** for runtime rooms. No area file uses anything above vnum 32378.
-- Each run takes a 160-vnum slot, so **125 runs at once**. Templates go in **39900-39999** in a new `area/dungeon.are`: about 16 item templates, 42 gems, mob templates and the entrance hall.
+- Each run takes a 160-vnum slot, so **125 runs at once**. Templates go in **39800-39999** (200 vnums: 70 gems need the room) in a new `area/dungeon.are`: about 16 item templates, 70 gems, mob templates and the entrance hall.
 - Sizes measured by compiling `sizeof` against merc.h outside the tree: room 168 bytes, exit 40, character 1,080, object 296.
 - A room is about 0.8 KB with exits and description; only the current floor has enemies (about 30). That is about **150 KB per run**: about 19 MB in the worst case of 125 runs, about 1.5 MB for a typical 10.
 
@@ -182,11 +182,13 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
   - Valhalla's Unfinished Song: "a horn-hilted axe, waiting for its final verse"
 
 ## 5. Gems and the jeweler
-**What gems are.** Seven types: ruby, sapphire, emerald, topaz, amethyst, diamond, and gloomstone (from the Abyss). Six grades: chipped, flawed, ordinary, flawless, perfect, and **Devotan** (Devota's grade, the top). That is 42 prototypes, one per type and grade.
-- Gems are ordinary objects. The engine has no real stacking, but identical objects are already shown as one line, "( 3) a flawed ruby" (act_info.c:155-203, COMM_COMBINE), so 42 prototypes read cleanly.
-- A grade can only go into an item at or above its level: chipped 1, flawed 10, ordinary 20, flawless 30, perfect 40, Devotan 50.
+**Owner ruling (2026-12-01): items never drop with gems in them.** Every generated item drops with its sockets empty. Gems are separate drops, Diablo-style: low grades at low levels, combined into higher grades as a character levels, and moved freely between items (unsocket and resocket).
 
-**Bonus per gem.** The grade unit u is 1, 2, 3, 4, 6, 8 from chipped to Devotan (`gems.dat`).
+**What gems are.** Seven types: ruby, sapphire, emerald, topaz, amethyst, diamond, and gloomstone (from the Abyss). **Ten grades**, a long ladder like Diablo's, with ToC names (no Diablo grade names): chipped, flawed, cut, clear, flawless, perfect, radiant, brilliant, exalted, and **Devotan** (Devota's grade, the top). That is 70 prototypes, one per type and grade.
+- Gems are ordinary objects. The engine has no real stacking, but identical objects are already shown as one line, "( 3) a flawed ruby" (act_info.c:155-203, COMM_COMBINE), so the prototypes read cleanly.
+- A grade can only go into an item at or above its level: chipped 1, flawed 6, cut 12, clear 18, flawless 24, perfect 30, radiant 36, brilliant 42, exalted 48, Devotan 54.
+
+**Bonus per gem.** The grade unit u is 1, 2, 3, 4, 5, 6, 8, 10, 12, 14 from chipped to Devotan (`gems.dat`; tuned so a full set of the best grade allowed at an item's level still adds about 6% of the ceiling).
 
 | Gem | In a weapon | In armour | In a ring, amulet or bracer |
 |---|---|---|---|
@@ -213,22 +215,33 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 
 **Where gems come from.**
 - 1.5% from each ordinary enemy kill, 15% per mini-boss member roll, 25% per vault roll, and one guaranteed per member from the boss.
-- The grade follows the floor's level (level/10, with a 20% chance one lower and 10% one higher, within the grade's minimum).
+- **Drops stay low; combining is how you climb.** A drop is at most two grades below the highest grade the floor's level allows (level 5-17: chipped or flawed; 18-29: flawed to clear; 30-41: cut to perfect; 42-53: clear to radiant; 54-59: flawless to brilliant), weighted toward the lowest. Exalted and Devotan never drop: they are made only by combining, as Diablo's top gems are.
 - Not from the wider world in the MVP.
 
 **Mirabel Ashgrove, jewel-wright.** Prices are in kills' worth at the gem's or item's level (blackmarket.c:263).
 - `SOCKET <gem> <item>`: free.
-- `UNSOCKET <item> [n]`: 5 kills; **the gem is returned**, which is friendlier and lets players move gems up as they level.
-- `COMBINE <gem>`: three of a grade make one of the next, for 2, 5, 10, 20 or 40 kills.
+- `UNSOCKET <item> [n]`: 5 kills; **the gem is returned** whole, so gems move from item to item as a character upgrades gear.
+- `SOCKET <gem> <item> <n>` into a filled socket swaps them: the old gem comes back (the unsocket fee applies).
+- `COMBINE <gem> [count]`: three of a grade make one of the next; COMBINE ALL <type> climbs as far as the stones and gold allow. Fees rise with grade (2, 4, 7, 10, 15, 20, 30, 45, 60 kills' worth for each step).
+- `GEMS` lists the gems you carry by type and grade, and what three of each would make.
+- `SALVAGE <item>` (owner ruling, 2026-12-01): breaks a **rare, epic or legendary** dungeon item down for gems and coin, to speed gem levelling with gear that has been outgrown. Bound epics and legendaries may be salvaged (it is the only thing to do with them once outgrown). Any gems in its sockets come back first, whole.
+  - Rare: 1 gem, coin worth 3 kills.
+  - Epic: 2 gems, coin worth 5 kills.
+  - Legendary: 3 gems, one of them a grade higher, coin worth 8 kills.
+  - Gem grade: the grade a drop at the item's level would roll (never exalted or Devotan, which stay combine-only); type at random, or the type of a gem already socketed.
+  - Asks to confirm for epic and legendary (`SALVAGE <item> CONFIRM`), and logs every salvage in the dungeon summary log.
+- **Junk, common and magic items** salvage for coin only (owner ruling, 2026-12-01: "let the salvage just do the coin for you"): the same coin a shop would pay (their cost, section 4), so no trip to a shop is needed. Shops still buy them too.
+- `SALVAGE ALL <junk|common|magic|rare>` salvages every carried (not worn) item of that quality and lower in one go, with a total ("12 items: 340 gold and 2 flawed gems"). Never epic or legendary in bulk; those are one at a time with CONFIRM. Items with gems socketed give the gems back first.
 - `ADD SOCKET <item>`: 60 kills (the black market's standard markup, blackmarket.c:280). Up to the quality's maximum, never on junk or common.
 - `LIST` / `BUY`: chipped and flawed gems of every type.
+- Tuning: `salvage  junk 0 1  common 0 1  magic 0 2  rare 1 3  epic 2 5  legendary 3 8  legendary_up 1` in tuning.dat (gems, kills' worth of coin).
 
 **Interactions.**
 - Gems in a bound legendary or epic come back unbound when unsocketed.
 - Shops refuse an item with gems in it ("unsocket it first"), a hook in `do_sell` (act_obj.c:5778).
 - A gem's sale value is one kill's worth per grade.
 
-**MVP or later.** Sockets, gem drops, SOCKET and UNSOCKET go in the MVP, because a socket nobody can fill is pointless. COMBINE, ADD SOCKET, the gem shop and the gem achievements beyond the first come in phase 2. They are economy levers better tuned from the first weeks' drop logs.
+**MVP or later.** Sockets, gem drops, SOCKET, UNSOCKET, swapping, COMBINE and GEMS go in the MVP: combining is how gems climb, so it is part of the core loop. ADD SOCKET, the gem shop and the gem achievements beyond the first come in phase 2, tuned from the first weeks' drop logs.
 
 ## 6. Diablo-style comparison
 **Reused from gear_compare.c:**
@@ -375,8 +388,8 @@ tier.boss         junk 0 common 20 magic 45 rare 26 epic 5 legendary 4 hard_epic
 ceiling           junk 30 55 common 55 72 magic 70 82 rare 82 90 epic 90 96 legendary 96 104
 gem.allowance     6
 sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1
-gems              unit 1 2 3 4 6 8  minlevel 1 10 20 30 40 50
-jeweler           unsocket 5 combine 2 5 10 20 40 add_socket 60
+gems              unit 1 2 3 4 5 6 8 10 12 14  minlevel 1 6 12 18 24 30 36 42 48 54
+jeweler           unsocket 5 combine 2 4 7 10 15 20 30 45 60 add_socket 60
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 105 remort 0.71
 qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
@@ -417,7 +430,7 @@ band              width 5 width_low 3 min_level 5
 ## 12. Build plan
 | Phase | Scope | Size |
 |---|---|---|
-| 0 | `dungeon.are` templates (items, 42 gems, mobs, hall), crypt theme, name pools, `affixes.dat`, `gems.dat`, `tuning.dat`, test scaffolds | ~2 days |
+| 0 | `dungeon.are` templates (items, 70 gems, mobs, hall), crypt theme, name pools, `affixes.dat`, `gems.dat`, `tuning.dat`, test scaffolds | ~2 days |
 | 1 (MVP) | **Dungeon core (`src/dungeon.c`):** the DUNGEON commands, levels 5-59, Normal mode with features, floors generated on arrival, one-way stairs, collapse, saved-room and corpse fixes. **Loot (`dungeon_loot.c`):** six qualities, affixes, names, ceilings, provenance, binding, ordinary-enemy drops, consumables, sockets, gem drops, the enchant refusal. **Jeweler (`jeweler.c`):** SOCKET and UNSOCKET. **Compare (`dungeon_compare.c`):** tooltip, Diablo compare, one-liners, colour-off and screenreader modes. **Progression:** XP weights, taper and the 5-level cap; quest points per level below 50 and per floor at 50+ with the cap; the first-tier achievements. **Logging and tuning:** all of section 9 (`dungeonlog.c`, tools/dungeon_report.py). **Tests:** reachability across 1,000 seeds; item, socket and gem save and reload; collapse with corpses; reboot inside; ceilings at levels 10/30/50 with a full set of gems against the Gear Finder; the cap with taper; floor rescaling; loot never above the owner's level; COMPARE output in all three modes; reload rejecting a bad file; a seed reproducing its layout | ~4,200 lines C, ~800 lines Python, hooks in save.c, fight.c, quest.c, achievements.c, act_obj.c, act_info.c, gear_compare.c, magic.c and toc-state-sync |
 | 2 | Hard mode, 4 more themes, boss affixes, party scaling, COMBINE, ADD SOCKET, the gem shop, the remaining achievements | ~1,300 lines + data |
 | 3 | Town portal, GMCP maps and items, Oracle, web admin page | ~600 lines |
