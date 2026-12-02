@@ -1,0 +1,202 @@
+/*
+ * The dungeons' arithmetic with no game state behind it (wiki/dungeon-
+ * design.md, wave A): the seeded generator, a floor's layout, the
+ * experience cap and its taper, quest point pay and the daily cap, and
+ * the tuning file's reader, checker and layering. dungeon.c calls these;
+ * tests/test_dungeon_rules.c checks them on their own. Nothing here may
+ * include merc.h.
+ */
+#ifndef DUNGEON_RULES_H
+#define DUNGEON_RULES_H
+
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+
+/* ------------------------------------------------------------ the RNG */
+
+/* xorshift64*, one stream per purpose (layout, enemies, loot), so a seed
+   reproduces its map whatever the loot rolls do (design, section 2). */
+typedef struct dungeon_rng
+{
+    uint64_t s;
+} DRNG;
+
+#define DRNG_LAYOUT   1u
+#define DRNG_ENEMIES  2u
+#define DRNG_LOOT     3u
+
+void     drng_seed  ( DRNG *r, uint32_t seed, uint32_t stream, uint32_t floor );
+uint32_t drng_next  ( DRNG *r );
+int      drng_range ( DRNG *r, int lo, int hi );    /* lo..hi inclusive */
+
+/* ---------------------------------------------------------- a layout */
+
+#define DLAYOUT_MAX_ROOMS  30       /* a floor's rooms, and its vnum share */
+#define DLAYOUT_MAX_GRID    8
+
+enum
+{
+    DFEAT_NONE = 0,
+    DFEAT_ENTRY,        /* where the floor is entered */
+    DFEAT_STAIRS,       /* the farthest room: the stairs down, or the boss */
+    DFEAT_VAULT,        /* a dead end behind a locked door */
+    DFEAT_SHRINE,       /* a dead end with a shrine */
+    DFEAT_TRAP,         /* a trapped corridor */
+    DFEAT_GUARD         /* the last floor: the mini-boss's room before the boss */
+};
+
+/* Exits are by compass index: 0 north, 1 east, 2 south, 3 west, as the
+   game's DIR_ numbers. -1 is no exit. */
+typedef struct dlayout_room
+{
+    int x, y;
+    int exits[4];
+    int feature;
+    int dist;           /* steps from the entry */
+} DLAYOUT_ROOM;
+
+typedef struct dlayout
+{
+    int width, height;
+    int count;          /* rooms carved */
+    int entry;          /* room index of the entry */
+    int stairs;         /* room index of the farthest room */
+    int guard;          /* last floor: the room before the boss; else -1 */
+    int loops;          /* extra links made */
+    int vaults, shrines, traps;
+    DLAYOUT_ROOM room[DLAYOUT_MAX_ROOMS];
+} DLAYOUT;
+
+typedef struct dlayout_params
+{
+    int rooms_min, rooms_max;       /* 20 30 */
+    int vaults_min, vaults_max;     /* 1 2 */
+    int shrine_pct;                 /* 50 */
+    int traps_min, traps_max;       /* 1 2 */
+} DLAYOUT_PARAMS;
+
+/* Carves one floor from (seed, floor): the same three always give the
+   same layout. False only for parameters it cannot meet. */
+bool     dlayout_generate   ( DLAYOUT *out, uint32_t seed, int floor, bool last,
+                              const DLAYOUT_PARAMS *p );
+/* Every room reachable from the entry (doors ignored: a vault is behind a
+   locked door its key opens), and the stairs among them. */
+bool     dlayout_reachable  ( const DLAYOUT *l );
+/* The number of exits a room has. */
+int      dlayout_degree     ( const DLAYOUT *l, int room );
+/* A stable fingerprint of a layout, for "a seed reproduces its map". */
+uint32_t dlayout_hash       ( const DLAYOUT *l );
+
+/* ------------------------------------------------- experience and pay */
+
+/*
+ * One kill's share of a level, after the cap (design, section 3):
+ *   - no kill pays more than kill_max of a level;
+ *   - below taper * cap levels gained this run it is paid whole;
+ *   - from there each kill pays less, linearly in what is left, so the
+ *     total never passes cap (the integral of the linear shrink);
+ *   - *cut is what was offered and not paid.
+ */
+double dxp_after_cap ( double offered, double gained, double kill_max,
+                       double cap, double taper, double *cut );
+
+/* A dungeon enemy's role. */
+#define DROLE_TRASH  1
+#define DROLE_MINI   2
+#define DROLE_BOSS   3
+
+/* The level-gap weight of a kill against its role's usual gap, by
+   xp_compute's table (fight.c), normalised so a member at the floor's
+   level averages 1: trash usually 0-4 levels below, the bosses level. */
+double dxp_gap_weight ( int victim_level, int member_level, int role );
+
+/* Below 50: quest points for the levels of dungeon experience gained on a
+   floor (after the cap, rested left out). */
+int    dqp_below50   ( double floor_levels, int per_level, double remort_mult,
+                       bool remorted );
+
+/* At 50 and above: what `amount` pays against the daily cap, given what
+   was already counted today (`*today`, nominal points, moved on). The
+   first `full` at full rate, the next `half` at half, then nothing. */
+int    dqp_hero_capped ( int amount, int *today, int full, int half );
+
+/* -------------------------------------------------------------- tuning */
+
+#define DTUNE_TOKEN       32
+#define DTUNE_MAX_TOKENS  40
+#define DTUNE_MAX_ROWS    80
+
+typedef struct dtune_row
+{
+    char key[DTUNE_TOKEN];
+    int  ntok;
+    char tok[DTUNE_MAX_TOKENS][DTUNE_TOKEN];
+} DTUNE_ROW;
+
+typedef struct dtune_table
+{
+    char      version[DTUNE_TOKEN];
+    int       nrows;
+    DTUNE_ROW row[DTUNE_MAX_ROWS];
+} DTUNE_TABLE;
+
+/* The numbers wave A reads (the rest of the file is wave B's: its rows are
+   kept, layered and checked for shape only). */
+typedef struct dungeon_tuning
+{
+    int    floors_normal, floors_hard;
+    int    rooms_min, rooms_max;
+    int    vaults_min, vaults_max, shrine_pct, traps_min, traps_max;
+    double trash_per_room;
+    int    trash_levels_lo, trash_levels_hi;
+    double hp_trash, hp_mini, hp_boss;
+    double dmg_trash, dmg_mini, dmg_boss;
+    double party_trash_hp, party_boss_hp, party_extra_mobs;
+    int    hard_levels;
+    double hard_hp, hard_qp;
+    int    rescale_per_floor;
+    double w_trash, w_mini, w_boss;
+    double run_levels_normal, run_levels_hard;
+    double run_hero_normal, run_hero_hard;
+    double kill_max, cap_levels, cap_taper;
+    int    qp_per_level;
+    double qp_remort;
+    int    qp_floor, qp_boss, qp_daily_full, qp_daily_half;
+    int    start_cooldown, limit_normal, limit_hard, collapse_boss, collapse_empty;
+    int    band_width, band_width_low, band_min_level;
+    double gs_hp, gs_dmg, gs_floor, gs_cap;
+    int    level_offset[4];     /* junk common magic rare */
+} DUNGEON_TUNING;
+
+/* Reads tuning text (a whole file) into a table. False, with why in err,
+   for a line it cannot read: too many words, a word too long, a repeated
+   key, a character no key or value has. */
+bool     dtune_parse    ( DTUNE_TABLE *t, const char *text, char *err, size_t errsz );
+/* The overrides laid over the defaults into out. A key the defaults no
+   longer have is left out and named in dropped (space-separated). */
+void     dtune_layer    ( DTUNE_TABLE *out, const DTUNE_TABLE *defaults,
+                          const DTUNE_TABLE *overrides, char *dropped, size_t dsz );
+/* Every range checked; the numbers into tu. False with why in err. */
+bool     dtune_validate ( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err,
+                          size_t errsz );
+/* The numbers a missing or broken defaults file falls back to: the
+   design's, the same as the shipped tuning.dat (a test holds them so). */
+void     dtune_builtin  ( DUNGEON_TUNING *tu );
+/* FNV-1a of the table as written (dtune_render), so the same numbers in
+   the same order are the same hash. */
+uint32_t dtune_hash     ( const DTUNE_TABLE *t );
+/* One row as a tuning.dat line, without its newline. */
+void     dtune_row_text ( const DTUNE_ROW *r, char *buf, size_t size );
+const DTUNE_ROW *dtune_find ( const DTUNE_TABLE *t, const char *key );
+/* TUNE SET: `args` is "<field> <values>" for a row of named fields, or
+   the whole row's words. The row must exist; the count of values must
+   match what it replaces. */
+bool     dtune_set      ( DTUNE_TABLE *t, const char *key, const char *args,
+                          char *err, size_t errsz );
+/* Takes a row out of a table (TUNE RESET <key> on the overrides). */
+bool     dtune_remove   ( DTUNE_TABLE *t, const char *key );
+/* Puts a row in a table, replacing one of the same key. */
+bool     dtune_put      ( DTUNE_TABLE *t, const DTUNE_ROW *r );
+
+#endif /* DUNGEON_RULES_H */
