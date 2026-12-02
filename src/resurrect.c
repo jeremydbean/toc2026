@@ -166,15 +166,17 @@ void spell_resurrection( int sn, int level, CHAR_DATA *ch, void *vo )
     char name[MAX_INPUT_LENGTH];
     char buf[MAX_STRING_LENGTH];
 
-    UNUSED_PARAM( sn );
     UNUSED_PARAM( level );
     UNUSED_PARAM( vo );
 
     if ( IS_NPC(ch) || ch->pcdata == NULL || ch->in_room == NULL )
         return;
     /* A cleric by class or by guild (owner, 2026-11-27): C/C, C/anything
-       and anything/C. */
-    if ( ch->pcdata->guild != GUILD_CLERIC && ch->class != CLASS_CLERIC && !is_staff( ch ) )
+       and anything/C -- or one who kept it from a cleric's life, which
+       LEGACY counts as the present class's own (legacy.c; review,
+       2026-12-02: a warrior who kept it was shown it and refused it). */
+    if ( ch->pcdata->guild != GUILD_CLERIC && ch->class != CLASS_CLERIC && !is_staff( ch )
+    &&   !legacy_kept( ch, sn ) )
     {
         send_to_char( "Only a cleric, by class or by guild, may call a soul back.\n\r", ch );
         return;

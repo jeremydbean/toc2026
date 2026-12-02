@@ -633,20 +633,32 @@ void afk_note_moved( CHAR_DATA *ch )
 /*
  * WIMPY AFK (owner, 2026-11-30: "allow AFK players to set an instant
  * 'wimpy' allowing them, if attacked, to either flee automatically or
- * recall (let them choose)"). Called from damage() for every blow,
- * missed or landed, that someone else aims at a player. An AFK player
- * who chose FLEE flees at once, with no wait to run out first; one who
- * chose RECALL recalls. Each is the ordinary command with its ordinary
- * rules: a flee can fail, and is tried again at the next blow; a recall
- * from a fight costs what RECALL costs, and a room that forbids recall
- * forbids it here. AFK stays on -- they are still away. True when it
- * tried, so the ordinary wimpy is not tried on top of it.
+ * recall (let them choose)"). Called at the top of multi_hit and from
+ * damage() for every blow, missed or landed, that someone else aims at a
+ * player. An AFK player who chose FLEE flees at once, with no wait to run
+ * out first; one who chose RECALL recalls. Each is the ordinary command
+ * with its ordinary rules: a flee can fail, and is tried again at the
+ * next blow; a room that forbids recall forbids it here, as do a curse,
+ * jail, stasis, battleticks and a bladestorm; and what freezes every
+ * typed command (FREEZE, petrify, being trapped in an object) freezes
+ * this too. AFK stays on -- they are still away. True when it tried, so
+ * the ordinary wimpy is not tried on top of it.
+ *
+ * Review, 2026-12-02: an attack is a fight. The first swing comes before
+ * the victim is fighting back, so the victim is put in the fight first,
+ * for RECALL as for FLEE: FLEE needs someone to flee from, and a recall
+ * out of the attack costs what a recall from a fight costs (25, or 50
+ * without a link; it cost nothing at the first blow). And the line that
+ * says they got away comes only once they did -- they are in another
+ * room, alive; a flee that panicked or a recall the room refused says
+ * so instead of claiming an escape.
  */
 extern void set_fighting( CHAR_DATA *ch, CHAR_DATA *victim );   /* fight.c */
 
 bool afk_escape_attack( CHAR_DATA *victim, CHAR_DATA *attacker )
 {
     ROOM_INDEX_DATA *was_in;
+    long deaths;
     int escape;
 
     if ( victim == NULL || attacker == NULL || victim == attacker || IS_NPC(victim)
@@ -654,27 +666,37 @@ bool afk_escape_attack( CHAR_DATA *victim, CHAR_DATA *attacker )
     ||   ( escape = victim->pcdata->afk_escape ) == 0
     ||   victim->hit <= 0 || victim->position <= POS_STUNNED
     ||   ( was_in = victim->in_room ) == NULL
-    ||   bladestorm_holds( victim ) )   /* no way out of one (abilities_hero.c) */
+    ||   bladestorm_holds( victim )     /* no way out of one (abilities_hero.c) */
+    ||   IS_SET(victim->act, PLR_FREEZE) || is_affected( victim, gsn_petrify )
+    ||   victim->in_object != NULL )    /* what stops every command (interp.c) */
         return false;
 
-    if ( escape == AFK_ESCAPE_FLEE )
+    if ( victim->fighting == NULL )
     {
-        /* The first swing comes before the victim is fighting back, and
-           FLEE needs someone to flee from. */
-        if ( victim->fighting == NULL )
-        {
-            if ( attacker->in_room != was_in )
-                return false;
+        if ( attacker->in_room == was_in )
             set_fighting( victim, attacker );
-        }
-        send_to_char( "{0BAttacked while you are AFK: you flee (WIMPY AFK).{00\n\r", victim );
+        else if ( escape == AFK_ESCAPE_FLEE )
+            return false;   /* struck from afar: nobody here to flee from */
+    }
+
+    deaths = victim->pcdata->achievement_deaths;
+    if ( escape == AFK_ESCAPE_FLEE )
         do_flee( victim, "" );
-    }
     else
-    {
-        send_to_char( "{0BAttacked while you are AFK: you recall (WIMPY AFK).{00\n\r", victim );
         do_recall( victim, "" );
-    }
+
+    /* A way out that killed them (a trap) is no escape, and says nothing. */
+    if ( victim->in_room == NULL || victim->position == POS_DEAD
+    ||   victim->pcdata->achievement_deaths != deaths )
+        return true;
+    if ( victim->in_room != was_in )
+        send_to_char( escape == AFK_ESCAPE_FLEE
+                      ? "{0BAttacked while you are AFK: you fled (WIMPY AFK).{00\n\r"
+                      : "{0BAttacked while you are AFK: you recalled (WIMPY AFK).{00\n\r",
+                      victim );
+    else
+        send_to_char( "{0BAttacked while you are AFK: WIMPY AFK could not get you away.{00\n\r",
+                      victim );
     return true;
 }
 

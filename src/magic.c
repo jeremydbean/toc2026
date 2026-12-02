@@ -5104,9 +5104,12 @@ void spell_stone_skin( int sn, int level, CHAR_DATA *ch, void *vo )
     AFFECT_DATA af;
 
     /* A refusal, not a miss: Alaric, newly a monk, ate eight guano pills
-       in a row against "Spell failed." (2026-10-25). */
+       in a row against "Spell failed." (2026-10-25). A monk or
+       necromancer who kept it from a mage's or cleric's life casts it:
+       LEGACY counts a kept ability as the present class's own (legacy.c;
+       review, 2026-12-02). */
     if( ( ch->class == CLASS_MONK || ch->class == CLASS_NECRO )
-    &&  !has_full_kit( ch ) )
+    &&  !has_full_kit( ch ) && !legacy_kept( ch, sn ) )
     {
       send_to_char("Stone skin never takes on a monk or a necromancer.\n\r",ch);
       return;

@@ -20,6 +20,19 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   longer skips the second of two notes posted in the same second. Old boards
   and player files load as before.
 
+### 2026-12-02 -- review fixes: a kept RESURRECTION casts; WIMPY AFK's cost and words
+
+- A Legacy pick passes the spells' own class gates: RESURRECTION kept from a
+  cleric life casts for a warrior outside the cleric guild (it was shown at
+  100% and refused), and STONE SKIN kept by a monk or necromancer casts.
+  Every other resurrection refusal stands. `tests/test_legacy_gates.py`.
+- WIMPY AFK puts the attacked player in the fight before it recalls, so a
+  recall at the first blow costs the 25 XP a recall out of a fight costs (it
+  cost nothing). It says "you fled" / "you recalled" only after the player
+  has left the room; a refused recall or a panicked flee says WIMPY AFK could
+  not get them away. FREEZE, petrify and being trapped in an object stop it,
+  as they stop every command.
+
 ### 2026-12-01 -- new abilities, stage 4: Legacy of Past Lives, new psionics, Ascendance
 
 - LEGACY (`src/legacy.c`): each past life (ListRemorts) gives one pick -- an

@@ -4467,9 +4467,11 @@ WIMPY AFK says what to try if anything attacks you while you are AFK:
 FLEE tries to flee at the first blow, whatever your hit points and with
 no wait; RECALL tries to recall; OFF does nothing.  It is an attempt
 under the usual rules, not a promise: a flee that fails is tried again
-at the next blow, a recall from a fight costs what RECALL costs, and a
-room that blocks recall still blocks it.  It is saved with your
-character.  WIMPY AFK alone shows your setting.
+at the next blow, a recall out of an attack costs what RECALL out of a
+fight costs (from the first blow on), and a room that blocks recall
+still blocks it.  You are told you got away only once you have; if you
+could not, you are told that instead.  It is saved with your character.
+WIMPY AFK alone shows your setting.
 
 Some creatures are wimpy too.
 

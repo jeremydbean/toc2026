@@ -11,6 +11,8 @@ from __future__ import annotations
 import unittest
 from pathlib import Path
 
+import re
+
 from live_mud import (LiveMud, advance, create_character, login, patch_player_file,
                       skip_reason)
 
@@ -19,8 +21,11 @@ SKIP = skip_reason()
 PW = "Zafkesc12"
 FIELD = 4202            # east of the Temple: not safe
 WORKER = 12002          # a Factory Worker: sentinel, not wimpy
-FLED = "you flee (WIMPY AFK)"
-RECALLED = "you recall (WIMPY AFK)"
+NO_RECALL = 5905        # a grassy clearing (mid_ruin.are): no-recall only
+MIND_ARENA = 32706      # fixture world: a room joined to nothing
+FLED = "you fled (WIMPY AFK)"
+RECALLED = "you recalled (WIMPY AFK)"
+STUCK = "WIMPY AFK could not get you away"
 
 
 def make(mud, name: str, **fields) -> None:
@@ -31,7 +36,28 @@ def make(mud, name: str, **fields) -> None:
     patch_player_file(mud, name, **fields)
 
 
+def exp_saved(mud, warden) -> int:
+    """The player's experience, saved by FORCE: a command the player typed
+    would be play, and lift AFK."""
+    warden.sync("force zafkpc save")
+    text = (mud.player_dir / "Zafkpc").read_text(encoding="latin-1")
+    return int(re.search(r"^Exp +(-?\d+)$", text, re.M).group(1))
+
+
 class SourceTests(unittest.TestCase):
+    def test_success_is_said_after_the_move_and_a_recall_is_from_a_fight(self) -> None:
+        comm = (ROOT / "src" / "act_comm.c").read_text(encoding="latin-1")
+        at = comm.index("bool afk_escape_attack(")
+        fn = comm[at:comm.index("\n}\n", at)]
+        # In the fight first, for RECALL as for FLEE; then the command; then
+        # the line, only if they are somewhere else.
+        self.assertLess(fn.index("set_fighting( victim, attacker );"), fn.index("do_recall( victim"))
+        self.assertLess(fn.index("do_recall( victim"), fn.index("you recalled (WIMPY AFK)"))
+        self.assertLess(fn.index("do_flee( victim"), fn.index("you fled (WIMPY AFK)"))
+        self.assertIn("victim->in_room != was_in", fn)
+        self.assertNotIn("you flee (WIMPY AFK)", comm)
+        self.assertNotIn("you recall (WIMPY AFK)", comm)
+
     def test_it_runs_before_the_ordinary_wimpy_for_every_blow(self) -> None:
         fight = (ROOT / "src" / "fight.c").read_text(encoding="latin-1")
         at = fight.index("if ( afk_escape_attack( victim, ch ) )")
@@ -41,15 +67,16 @@ class SourceTests(unittest.TestCase):
         self.assertIn('!str_cmp( word, "WimpAfk" )', save)
 
 
-@unittest.skipIf(SKIP is not None, SKIP or "")
-class AfkEscapeTests(unittest.TestCase):
-    def attacked(self, warden, pc, rounds: int = 2) -> str:
+class Attacks:
+    """What both live classes do to the player."""
+
+    def attacked(self, warden, pc, rounds: int = 2, room: int = FIELD) -> str:
         """A worker set on the player, then `rounds` combat rounds run by
         the test clock (the clock is frozen: no others); the player's
         screen after. Every swing, missed or landed, tries the escape, so
         the murder's first swing and each round's are one try each."""
         mark = len(pc.transcript)
-        warden.sync("goto %d" % FIELD)
+        warden.sync("goto %d" % room)
         warden.sync("load mob %d" % WORKER)
         warden.sync("force worker murder zafkpc")
         advance(warden, rounds=rounds)
@@ -70,18 +97,24 @@ class AfkEscapeTests(unittest.TestCase):
         said = ""
         for _ in range(tries):
             said = self.attacked(warden, pc)
-            self.assertIn(line, said, said)
             if not self.here(warden):
+                self.assertIn(line, said, said)
                 return said, True
+            # Still here: never told it got them away (review, 2026-12-02).
+            self.assertNotIn(line, said, said)
+            self.assertIn(STUCK, said, said)
             self.reset(warden, pc)
         return said, False
 
-    def reset(self, warden, pc) -> None:
-        warden.sync("goto %d" % FIELD)
+    def reset(self, warden, pc, room: int = FIELD) -> None:
+        warden.sync("goto %d" % room)
         warden.sync("purge")
-        warden.sync("transfer zafkpc %d" % FIELD)
+        warden.sync("transfer zafkpc %d" % room)
         warden.sync("restore zafkpc")
 
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class AfkEscapeTests(Attacks, unittest.TestCase):
     def test_flee_recall_or_nothing_and_only_while_afk(self) -> None:
         with LiveMud(clock="freeze") as mud:
             make(mud, "Zafkwarden", Levl=70, Room=FIELD)
@@ -139,6 +172,68 @@ class AfkEscapeTests(unittest.TestCase):
                 login(pc, "Zafkpc", PW)
                 pc.sync("scroll 0")
                 self.assertIn("you recall", pc.sync("wimpy afk"))
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class AfkEscapeCostTests(Attacks, unittest.TestCase):
+    """Review, 2026-12-02: the first blow's recall cost nothing, where a
+    recall out of a fight costs 25; and the escape was announced before it
+    was tried, so a refused recall or a panicked flee still said it got
+    them away."""
+
+    def test_first_blow_recall_costs_a_fight_recall_and_refusals_say_so(self) -> None:
+        with LiveMud(clock="freeze", fixtures=True) as mud:
+            make(mud, "Zafkwarden", Levl=70, Room=FIELD)
+            make(mud, "Zafkpc", Levl=20, Room=FIELD, Exp=60000,
+                 HMV="2000 2000 500 500 500 500", HMVP="2000 500 500")
+            path = mud.player_dir / "Zafkpc"
+            text = path.read_text(encoding="latin-1")
+            at = text.index("\nEnd\n")
+            path.write_text(text[:at] + "\nSk 100 'recall'" + text[at:], encoding="latin-1")
+            with mud.connect(timeout=120) as warden, mud.connect(timeout=120) as pc:
+                login(warden, "Zafkwarden", PW)
+                login(pc, "Zafkpc", PW)
+                warden.sync("scroll 0")
+                pc.sync("scroll 0")
+                pc.sync("wimpy afk recall")
+                pc.sync("afk")
+
+                # The murder's own first swing, no round after it: gone, and
+                # charged what a recall out of a fight is charged.
+                said, gone = "", False
+                for _ in range(4):
+                    before = exp_saved(mud, warden)
+                    said = self.attacked(warden, pc, rounds=0)
+                    if not self.here(warden):
+                        gone = True
+                        break
+                    self.reset(warden, pc)
+                self.assertTrue(gone, said)
+                self.assertIn(RECALLED, said, said)
+                self.assertIn("You lose 25 exps.", said, said)
+                self.assertEqual(before - exp_saved(mud, warden), 25)
+
+                # A no-recall room: refused, no escape claimed, still there.
+                self.reset(warden, pc, NO_RECALL)
+                before = exp_saved(mud, warden)
+                said = self.attacked(warden, pc, room=NO_RECALL)
+                self.assertIn("The Gods have forsaken you.", said, said)
+                self.assertNotIn(RECALLED, said, said)
+                self.assertIn(STUCK, said, said)
+                self.assertIn("Zafkpc", warden.sync("look"))
+                self.assertEqual(exp_saved(mud, warden), before)
+
+                # A room joined to nothing: every flee panics; none claimed.
+                self.reset(warden, pc, MIND_ARENA)
+                pc.sync("afk")              # off: a new command would lift it
+                pc.sync("wimpy afk flee")
+                pc.sync("afk")
+                said = self.attacked(warden, pc, room=MIND_ARENA)
+                self.assertIn("PANIC! You couldn't escape!", said, said)
+                self.assertNotIn(FLED, said, said)
+                self.assertIn(STUCK, said, said)
+                self.assertIn("Zafkpc", warden.sync("look"))
+                self.assertIn("[*AFK*]", said, "still marked AFK")
 
 
 if __name__ == "__main__":
