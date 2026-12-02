@@ -1012,9 +1012,8 @@ static CHAR_DATA *soul_servant( CHAR_DATA *ch )
 
 void do_soulexchange( CHAR_DATA *ch, char *argument )
 {
-    CHAR_DATA *servant, *rch;
-    CHAR_DATA *foes[FOES_MAX];
-    int n = 0, i;
+    CHAR_DATA *servant, *rch, *rch_next, *first = NULL;
+    int n = 0;
 
     UNUSED_PARAM(argument);
     if ( !ability_ready( ch, gsn_soul_exchange ) )
@@ -1043,22 +1042,29 @@ void do_soulexchange( CHAR_DATA *ch, char *argument )
     hero_pay( ch, SOUL_MANA, 0 );
     escape_warn( ch );
     escape_mark_players( ch );
-    for ( rch = ch->in_room->people; rch != NULL && n < FOES_MAX; rch = rch->next_in_room )
-        if ( IS_NPC(rch) && !players_side( ch, rch ) && rch != servant && rch->fighting == ch )
-            foes[n++] = rch;
-    /* The mobiles turn on the servant; a player (or a player's pet) is let
-       go of and chooses their own foe. */
-    for ( i = 0; i < n; i++ )
+    /* The mobiles turn on the servant -- every one of them: a list of 32
+       left the 33rd still on the caster (review, 2026-12-02) -- and a
+       player (or a player's pet) is let go of and chooses their own foe.
+       Turning a mobile kills nobody and moves nobody (set_fighting only
+       names the foe), so the room's list is walked as it stands; its next
+       is read first all the same. */
+    for ( rch = ch->in_room->people; rch != NULL; rch = rch_next )
     {
-        stop_fighting( foes[i], false );
-        set_fighting( foes[i], servant );
+        rch_next = rch->next_in_room;
+        if ( !IS_NPC(rch) || players_side( ch, rch ) || rch == servant || rch->fighting != ch )
+            continue;
+        stop_fighting( rch, false );
+        set_fighting( rch, servant );
+        if ( first == NULL )
+            first = rch;
+        n++;
     }
     for ( rch = ch->in_room->people; rch != NULL; rch = rch->next_in_room )
         if ( rch->fighting == ch && players_side( ch, rch ) )
             stop_fighting( rch, false );
     if ( servant->fighting == NULL && ( n > 0 || ( ch->fighting != NULL && IS_NPC(ch->fighting)
                                                    && !players_side( ch, ch->fighting ) ) ) )
-        set_fighting( servant, n > 0 ? foes[0] : ch->fighting );
+        set_fighting( servant, n > 0 ? first : ch->fighting );
     stop_fighting( ch, false );
     grace_give( ch, ESCAPE_GRACE_ROUNDS );
     act( "{0CYour soul trades places with $N's, and $E takes up your fight.{00", ch, NULL, servant, TO_CHAR );
