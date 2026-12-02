@@ -2,7 +2,7 @@
 Name Killuminati~
 Id   30948
 Serial 15065367
-LogO 1796245884
+LogO 1796245917
 Vers 4
 Desc You see something very special about him.
 ~
@@ -25,7 +25,7 @@ AbilRel 30
 Cast Valh
 Levl 70
 Tru  70
-Plyd 6733663
+Plyd 6733696
 ListRemorts ~
 NumRemorts 0
 Note 1794571056
@@ -37,9 +37,9 @@ NewGold 468
 NewPlat 1000
 NewCopp 913
 NewSilv 877
-BankCP 18015587034218
-IntTime 1796151058
-IntTotal 2956964432366
+BankCP 18060626001803
+IntTime 1796237458
+IntTotal 3002003399951
 Dcount 0
 SavedOnce 1
 PkRec 0
@@ -120,7 +120,7 @@ AchSet psi-disciplines 3 ~
 AchSet map-areas 1807702998 ~
 AchSet bestiary-slain 10000 ~
 AchSet bestiary-seen 10000 ~
-LastOut  1796245884
+LastOut  1796245917
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796219380
@@ -462,6 +462,15 @@ Sk 100 'heroism'
 Sk 100 'escape grace'
 Sk 100 'cowering'
 Sk 100 'heroism spent'
+Sk 100 'lure'
+Sk 100 'disguise'
+Sk 100 'smoke cloud'
+Sk 100 'sneezing'
+Sk 100 'pranks'
+Sk 100 'psychic scream'
+Sk 100 'dominate mind'
+Sk 100 'psionic storm'
+Sk 100 'ascendance'
 KitSk 0 'aid'
 KitSk 0 'acid blast'
 KitSk 0 'animate parts'
@@ -664,6 +673,15 @@ KitSk 0 'heroism'
 KitSk 0 'escape grace'
 KitSk 0 'cowering'
 KitSk 0 'heroism spent'
+KitSk 0 'lure'
+KitSk 0 'disguise'
+KitSk 0 'smoke cloud'
+KitSk 0 'sneezing'
+KitSk 0 'pranks'
+KitSk 0 'psychic scream'
+KitSk 0 'dominate mind'
+KitSk 0 'psionic storm'
+KitSk 0 'ascendance'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'warrior basics'
