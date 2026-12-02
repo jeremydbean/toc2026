@@ -51,7 +51,7 @@ GHOST = 1 << 10                # AFF2_GHOST (K)
 SIGHT = 512                    # infravision
 LOCK_ROOM, BEYOND_LOCK = 32709, 32710   # tests/fixtures/area/ztestfix.are
 FIXTURE_SACK = 32710
-PONY = 2436                    # dresden.are: the pet shop's pony
+GUARD = 32700                  # the fixture sparring guard: a pet with hands
 CHARM = 1 << 18                # AFF_CHARM (S): a pet obeys ORDER
 REFUSED_PASS = "only its key opens it"
 REFUSED_BASH = "wants its key, not your shoulder"
@@ -70,10 +70,11 @@ def make(mud, name: str, **fields) -> None:
 
 
 def plant_pet(mud, owner: str, keyword: str) -> None:
+    """The fixture's sparring guard as a charmed pet (it can carry)."""
     path = mud.player_dir / owner
     text = path.read_text(encoding="latin-1")
-    pet = ("#PET\nVnum %d\nName %s pony~\nSex  0\nLevl 1\n"
-           "AfBy %d\nHMV  20 20 100 100 100 100\nEnd\n\n" % (PONY, keyword, CHARM))
+    pet = ("#PET\nVnum %d\nName %s sparring guard~\nSex  0\nLevl 20\n"
+           "AfBy %d\nHMV  200 200 100 100 100 100\nEnd\n\n" % (GUARD, keyword, CHARM))
     path.write_text(text.replace("#END", pet + "#END", 1), encoding="latin-1", newline="")
 
 
@@ -305,6 +306,129 @@ class VaultDoorTests(unittest.TestCase):
                         break
                     passer.sync("stand")
                 self.assertIn("shatters", said)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class VaultKeyTests(unittest.TestCase):
+    """14: a key is its run's: another run's vault refuses it. LEAVE, a
+    collapse and a login strip keys from the character and from a pet
+    following them, in bags at any depth, wherever the pet stands; an
+    ORDERed pet has nothing left to hand back."""
+
+    def test_keys_stay_in_their_run(self) -> None:
+        with LiveMud(clock="freeze", extra_env=ENV, fixtures=True) as mud:
+            make(mud, "Zdvkstaff", Levl=70, Room=HALL)
+            make(mud, "Zdvkowner", Levl=30, Room=HALL, Wimpy=0, AfBy=SIGHT)
+            plant_pet(mud, "Zdvkowner", "zdvkpet")
+            with mud.connect() as staff, mud.connect() as owner:
+                login(staff, "Zdvkstaff", PW)
+                login(owner, "Zdvkowner", PW)
+                staff.must("dungeon on", "OPEN")
+                staff.must("dungeon tune set timers start_cooldown 0", "Tuning now")
+                self.assertEqual(room_of(staff, "zdvkpet"), HALL)
+
+                # Run A: the pet comes too.
+                owner.must("dungeon start", "Mind the stairs")
+                run_a = run_of(staff)
+                shown = stat(staff, run_a)
+                fa = floor_of(shown, 1)
+                vault_a = vaults_of(shown, fa)[0]
+                self.assertEqual(room_of(staff, "zdvkpet"), fa["entry"])
+                fetch_key(staff, fa)
+                staff.must(f"transfer zdvkowner {vault_a['room']}", "")
+                staff.must(f"transfer zdvkpet {vault_a['room']}", "")
+                staff.sync(f"goto {vault_a['room']}")
+                staff.must("give key zdvkowner", "You give")
+                # A's key opens A's vault.
+                owner.must(f"unlock {vault_a['way']}", "*Click*")
+                owner.must(f"lock {vault_a['way']}", "*Click*")
+
+                # Run B, staff's test run: A's key is refused at its vault;
+                # B's own key opens it.
+                staff.sync(f"goto {HALL}")
+                staff.must("dungeon start test 30", "Mind the stairs")
+                run_b = run_of(staff)
+                shown = stat(staff, run_b)
+                fb = floor_of(shown, 1)
+                vault_b = vaults_of(shown, fb)[0]
+                fetch_key(staff, fb)
+                staff.must(f"transfer zdvkowner {vault_b['room']}", "")
+                self.assertIn("You lack the key", owner.sync(f"unlock {vault_b['way']}"))
+                self.assertTrue(vaults_of(stat(staff, run_b), fb)[0]["locked"],
+                                "run A's key opened run B's vault")
+                staff.sync(f"goto {vault_b['room']}")
+                staff.must("give key zdvkowner", "You give")
+                owner.must(f"unlock {vault_b['way']}", "*Click*")
+                owner.must(f"lock {vault_b['way']}", "*Click*")
+                owner.must("drop 1.key", "You drop")
+
+                # The pet is given A's key, and another in a sack in a sack;
+                # ORDERed, it hands one back, and is given it again.
+                staff.must(f"transfer zdvkowner {vault_a['room']}", "")
+                staff.sync(f"goto {vault_a['room']}")
+                owner.must("give key zdvkpet", "You give")
+                owner.must("order zdvkpet give key zdvkowner", "Ok.")
+                self.assertIn("vault key", owner.sync("inventory"))
+                owner.must("give key zdvkpet", "You give")
+                self.nest_a_key(staff, "zdvkpet")
+                self.assertEqual(len(self.keys_on(staff)), 2, keys_where(staff))
+
+                # LEAVE, the pet left standing in run B: every key on it goes.
+                staff.must(f"transfer zdvkpet {vault_b['room']}", "")
+                owner.must("dungeon leave", "warden's hall")
+                self.assertEqual(self.keys_on(staff), [], keys_where(staff))
+                staff.must(f"transfer zdvkpet {HALL}", "")
+                owner.sync("order zdvkpet give key zdvkowner")
+                self.assertNotIn("vault key", owner.sync("inventory"))
+
+                # A collapse: the pet beside its owner in a new run, keys
+                # given to it there, the run closed.
+                owner.must("dungeon start", "Mind the stairs")
+                run_c = run_of(staff)
+                fc = floor_of(stat(staff, run_c), 1)
+                self.assertEqual(room_of(staff, "zdvkpet"), fc["entry"])
+                staff.sync(f"goto {fc['entry']}")
+                staff.must("load obj %d" % KEY, "You create")
+                staff.must("give key zdvkpet", "You give")
+                self.nest_a_key(staff, "zdvkpet")
+                self.assertEqual(len(self.keys_on(staff)), 2, keys_where(staff))
+                staff.must(f"dungeon close {run_c}", "closed")
+                self.assertEqual(room_of(staff, "zdvkpet"), HALL)
+                self.assertEqual(self.keys_on(staff), [], keys_where(staff))
+                owner.send("quit")
+                self.assertTrue(owner.wait_closed())
+
+            # A login with no open run: a key in a sack in a sack is gone.
+            path = mud.player_dir / "Zdvkowner"
+            text = path.read_text(encoding="latin-1")
+            planted = ("#O\nVnum %d\nNest 0\nWear -1\nLev 1\nCond 100\nEnd\n\n"
+                       "#O\nVnum %d\nNest 1\nWear -1\nLev 1\nCond 100\nEnd\n\n"
+                       "#O\nVnum %d\nNest 2\nWear -1\nLev 1\nCond 100\nEnd\n\n"
+                       % (FIXTURE_SACK, FIXTURE_SACK, KEY))
+            path.write_text(text.replace("#END", planted + "#END", 1), encoding="latin-1",
+                            newline="")
+            with mud.connect() as staff, mud.connect() as owner:
+                login(staff, "Zdvkstaff", PW)
+                login(owner, "Zdvkowner", PW)
+                self.assertEqual(self.keys_on(staff), [], keys_where(staff))
+                self.assertIn("fixture sack", owner.sync("inventory"))
+
+    @staticmethod
+    def nest_a_key(staff, holder: str) -> None:
+        """A key in a sack in a sack, given to `holder`."""
+        staff.must(f"load obj {FIXTURE_SACK}", "You create")
+        staff.must(f"load obj {FIXTURE_SACK}", "You create")
+        staff.must("load obj %d" % KEY, "You create")
+        staff.must("open 1.sack", "Ok.")
+        staff.must("open 2.sack", "Ok.")
+        staff.must("put key 1.sack", "You put")
+        staff.must("put 1.sack 2.sack", "You put")
+        staff.must(f"give sack {holder}", "You give")
+
+    @staticmethod
+    def keys_on(staff) -> list[str]:
+        return [w for w, _ in keys_where(staff) if "sparring guard" in w or "sack" in w
+                or "Zdvkowner" in w]
 
 
 if __name__ == "__main__":

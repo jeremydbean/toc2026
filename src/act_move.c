@@ -2615,7 +2615,9 @@ bool has_key( CHAR_DATA *ch, int key )
 
     for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
     {
-	if ( obj->pIndexData != NULL && obj->pIndexData->vnum == key )
+	if ( obj->pIndexData != NULL && obj->pIndexData->vnum == key
+	/* A vault key opens its own run's vaults only (dungeon.c). */
+	&&   ( key != OBJ_VNUM_DUNGEON_KEY || dungeon_key_fits( obj, ch->in_room ) ) )
 	    return true;
 	if ( key == HYRULE_SMALL_KEY_VNUM
 	&&   obj->pIndexData != NULL

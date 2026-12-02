@@ -205,9 +205,12 @@ class SourceTests(unittest.TestCase):
     def test_keys_stay_in_their_run(self) -> None:
         text = src("dungeon.c")
         free = body(text, "static void dungeon_free_floor(")
-        self.assertEqual(free.count("dungeon_strip_keys("), 3)
+        # Three carried-out things, and (2026-12-02) anybody carried out
+        # of the run altogether.
+        self.assertEqual(free.count("dungeon_strip_keys("), 4)
         login_fn = body(text, "void dungeon_login( CHAR_DATA *ch )")
-        self.assertLess(login_fn.index("dungeon_strip_keys( ch->carrying );"),
+        # The character and whatever follows them (test_dungeon_vaults).
+        self.assertLess(login_fn.index("dungeon_strip_party_keys( ch );"),
                         login_fn.index("if ( ch->pcdata->dungeon_run == 0 )"))
 
     def test_builders_never_get_the_runtime_vnums(self) -> None:

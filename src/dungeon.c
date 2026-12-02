@@ -1496,6 +1496,10 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         {
             OBJ_DATA *key = create_object( pkey, -level );
 
+            /* Bound to this run: it opens no other run's vaults
+               (dungeon_key_fits; review, 2026-12-02). */
+            key->value[0] = run->id;
+
             if ( mini != NULL && drng_range( &r, 0, 1 ) == 0 )
                 obj_to_char( key, mini );
             else if ( neligible > 0 )
@@ -1554,6 +1558,35 @@ static void dungeon_strip_keys( OBJ_DATA *list )
         if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_KEY )
             extract_obj( obj );
     }
+}
+
+/* A character's keys and those of everything that follows them -- a pet
+   or a mount (ch->pet), a charmie, any creature whose master or leader
+   they are, wherever it stands -- at any depth of containers. A key given
+   to a pet left its run with it (review, 2026-12-02). */
+static void dungeon_strip_party_keys( CHAR_DATA *ch )
+{
+    LIST_ITERATOR iter;
+    CHAR_DATA *wch;
+
+    if ( ch == NULL )
+        return;
+    dungeon_strip_keys( ch->carrying );
+    if ( !IS_NPC(ch) && ch->pet != NULL )
+        dungeon_strip_keys( ch->pet->carrying );
+    FOR_EACH_CHARACTER( iter, wch )
+        if ( IS_NPC(wch) && wch != ch && ( wch->master == ch || wch->leader == ch ) )
+            dungeon_strip_keys( wch->carrying );
+}
+
+/* Whether a vault key opens the vaults of the run a room is in: only the
+   run that made it (OBJ_DATA.value[0], set at the floor's making). A key
+   matched by vnum alone opened every run's vaults. */
+bool dungeon_key_fits( const OBJ_DATA *key, const ROOM_INDEX_DATA *room )
+{
+    DUNGEON_RUN *run = dungeon_run_at( room, NULL, NULL );
+
+    return key != NULL && run != NULL && key->value[0] == run->id;
 }
 
 /* A character (and a pet beside them) to a room, looking. */
@@ -1632,6 +1665,10 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                 send_to_char( why, ch );
             if ( ch->fighting != NULL )
                 stop_fighting( ch, true );
+            /* Out of the run altogether (a collapse): no key goes with
+               anybody, a creature whose master is gone included. */
+            if ( dungeon_run_at( dest, NULL, NULL ) != run )
+                dungeon_strip_keys( ch->carrying );
             char_from_room( ch );
             char_to_room( ch, dest );
             if ( !IS_NPC(ch) && ch->desc != NULL )
@@ -1747,7 +1784,7 @@ static void dungeon_collapse( DUNGEON_RUN *run, int why )
 
         if ( ( ch = dungeon_member_char( &run->member[i] ) ) == NULL )
             continue;
-        dungeon_strip_keys( ch->carrying );
+        dungeon_strip_party_keys( ch );
         if ( run->member[i].active && ch->pcdata != NULL )
         {
             ch->pcdata->dungeon_run = 0;
@@ -2336,7 +2373,7 @@ void dungeon_login( CHAR_DATA *ch )
        2026-12-02). */
     run = ch->pcdata->dungeon_run != 0 ? dungeon_run_by_id( ch->pcdata->dungeon_run ) : NULL;
     if ( run == NULL || dungeon_member_of( run, ch ) == NULL )
-        dungeon_strip_keys( ch->carrying );
+        dungeon_strip_party_keys( ch );
     if ( ch->pcdata->dungeon_run == 0 )
         return;
     if ( run != NULL && dungeon_member_of( run, ch ) != NULL )
@@ -2845,7 +2882,7 @@ static void dungeon_leave( CHAR_DATA *ch )
     }
     m->active = false;
     ch->pcdata->dungeon_run = 0;
-    dungeon_strip_keys( ch->carrying );
+    dungeon_strip_party_keys( ch );
     if ( dungeon_in_run( run, ch ) )
     {
         send_to_char( run->complete ? "You climb the shaft of light, up and out.\n\r"
