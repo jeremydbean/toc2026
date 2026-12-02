@@ -4986,6 +4986,7 @@ void extract_room( ROOM_INDEX_DATA *pRoom )
     else
       pPrev->next = pRoomIndex->next;
     room_index_forget( pRoom );
+    smoke_room_forget( pRoom );     /* no smoke left pointing at it */
 
     /* The exits the pocket owns, once it is out of every list. */
     for ( door = 0; door <= 9; door++ )

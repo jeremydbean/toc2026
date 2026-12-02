@@ -627,7 +627,10 @@ void trick_fight_started( CHAR_DATA *ch )
 
 static struct
 {
-    ROOM_INDEX_DATA *room;      /* rooms are never freed */
+    /* A pocket room (ROPE TRICK, HAVEN) is freed when it ends:
+       extract_room calls smoke_room_forget first (review, 2026-12-02 --
+       smoke thrown in a pocket read the freed room when it cleared). */
+    ROOM_INDEX_DATA *room;
     int              rounds;
     int              penalty;
     /* Who threw it: a player's name, found again in the room by name (no
@@ -737,6 +740,23 @@ void smoke_rooms_pulse( void )
         }
         smoke[i].room = NULL;
     }
+}
+
+/* extract_room, before a pocket room is freed: its smoke goes with it,
+   unannounced (whoever was inside was put out first, and trick_left_room
+   took the smoke off them). */
+void smoke_room_forget( const ROOM_INDEX_DATA *room )
+{
+    int i;
+
+    if ( room == NULL )
+        return;
+    for ( i = 0; i < SMOKE_ROOMS_MAX; i++ )
+        if ( smoke[i].room == room )
+        {
+            smoke[i].room   = NULL;
+            smoke[i].rounds = 0;
+        }
 }
 
 /* A FLEE's try in smoke: a real way out at random, so every try finds

@@ -5254,6 +5254,7 @@ const char *disguise_seen       ( CHAR_DATA *victim, CHAR_DATA *looker );
 void    disguise_show           ( CHAR_DATA *ch );
 void    smoke_rooms_pulse       ( void );
 bool    smoke_fills             ( const ROOM_INDEX_DATA *room );
+void    smoke_room_forget       ( const ROOM_INDEX_DATA *room );
 int     smoke_flee_door         ( CHAR_DATA *ch, ROOM_INDEX_DATA *room );
 void    trick_each_round        ( CHAR_DATA *ch, const AFFECT_DATA *paf );
 bool    lure_whistle_zap        ( CHAR_DATA *ch, OBJ_DATA *wand, char *argument );

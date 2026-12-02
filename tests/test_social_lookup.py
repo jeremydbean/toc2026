@@ -12,7 +12,12 @@ import re
 import unittest
 from pathlib import Path
 
+from live_mud import LiveMud, create_character, login, patch_player_file, skip_reason
+
 ROOT = Path(__file__).resolve().parents[1]
+SKIP = skip_reason()
+PW = "Zsocialpw1"
+TEMPLE = 4207
 
 
 def read(*parts: str) -> str:
@@ -47,9 +52,11 @@ class SocialLookupTests(unittest.TestCase):
             social for social in social_names()
             if social not in commands
             and any(c.startswith(social) for c in commands))
-        # HEADSMAN (Headsman's Blow, 2026-12-01) shares HEAD's prefix; the
-        # exact-social rule below keeps HEAD the social.
-        self.assertEqual(shadowed, ["comb", "head", "poke", "whine"])
+        # HEADSMAN (Headsman's Blow, 2026-12-01) shares HEAD's prefix, and
+        # HANDSHAKE (the joy-buzzer prank, stage 3b) HAND's; the
+        # exact-social rule below keeps HEAD and HAND the socials
+        # (LiveTests holds HAND).
+        self.assertEqual(shadowed, ["comb", "hand", "head", "poke", "whine"])
 
     def test_an_exact_social_beats_a_prefix_command(self) -> None:
         body = self.interp.split("void interpret(", 1)[1]
@@ -80,6 +87,45 @@ class SocialLookupTests(unittest.TestCase):
         body = body.split("\n}", 1)[0]
         self.assertIn("i < social_count", body)
         self.assertIn("!str_cmp( name, social_table[i].name )", body)
+
+
+def make(mud, name: str, **fields) -> None:
+    with mud.connect(timeout=120) as client:
+        create_character(client, name, PW)
+        client.send("quit")
+        if not client.wait_closed():
+            raise AssertionError(f"{name} did not leave the world")
+    patch_player_file(mud, name, **fields)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class LiveTests(unittest.TestCase):
+    def test_hand_is_the_social_and_handshake_the_command(self) -> None:
+        """HAND is a prefix of the HANDSHAKE command and exactly the HAND
+        social (a kiss on the hand): the social. HANDSHAKE is exactly the
+        command (abilities_trick.c do_handshake), never the HANDSHAKE
+        social of the same name."""
+        with LiveMud() as mud:
+            make(mud, "Zhander", Levl=10, Room=TEMPLE)
+            make(mud, "Zhandee", Levl=10, Room=TEMPLE)
+            with mud.connect(timeout=120) as a, mud.connect(timeout=120) as b:
+                login(a, "Zhander", PW)
+                login(b, "Zhandee", PW)
+                said = a.sync("hand")
+                self.assertIn("Kiss whose hand?", said)
+                self.assertNotIn("Shake hands with whom?", said)
+                mark = len(b.transcript)
+                said = a.sync("hand zhandee")
+                self.assertRegex(said, r"You kiss (his|her|its) hand\.")
+                self.assertIn("Zhander kisses your hand.  How continental!", b.heard(mark))
+
+                said = a.sync("handshake")
+                self.assertIn("Shake hands with whom?", said)
+                self.assertNotIn("no one in particular", said)
+                mark = len(b.transcript)
+                said = a.sync("handshake zhandee")
+                self.assertIn("You shake Zhandee's hand.", said)
+                self.assertIn("Zhander shakes your hand.", b.heard(mark))
 
 
 if __name__ == "__main__":
