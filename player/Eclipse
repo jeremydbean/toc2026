@@ -2,7 +2,7 @@
 Name Eclipse~
 Id   2891
 Serial 5861634
-LogO 1796063164
+LogO 1796225166
 Vers 4
 Desc Blah
 ~
@@ -16,11 +16,14 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown astral walk,clairvoyance,confuse,ego whip,mindbar,mindblast,nightmare,project,psionic armor,psychic shield,pyrotechnics,shift,telekinesis,torment,transfusion~
 ChangesSeen ~
-Fixes 20261021-mage-groups 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools~
+Fixes 20261021-mage-groups 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261201-shout-ban~
+AbilVer 2
+KitVer 1
+BestVer 1
 Cast none
 Levl 70
 Tru  70
-Plyd 11125375
+Plyd 11125381
 ListRemorts 0  0 ~
 NumRemorts 1
 Note 1792619733
@@ -71,7 +74,7 @@ Achv mastered-15 1792940628
 Achv weapons-1 1792940628
 Achv weapons-3 1792940628
 Achv weapons-5 1792940628
-LastOut  1796051901
+LastOut  1796225166
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1792940628
@@ -234,6 +237,7 @@ Sk 100 'portal'
 Sk 100 'power gloves'
 Sk 100 'protection evil'
 Sk 100 'raise dead'
+Sk 100 'resurrection'
 Sk 100 'divine intervention'
 Sk 100 'refresh'
 Sk 100 'remove align'
@@ -281,11 +285,13 @@ Sk 100 'confuse'
 Sk 100 'ego whip'
 Sk 100 'mindbar'
 Sk 100 'mindblast'
+Sk 100 'mind leech'
 Sk 100 'nightmare'
 Sk 100 'project'
 Sk 100 'psionic armor'
 Sk 100 'psychic shield'
 Sk 100 'pyrotechnics'
+Sk 100 'enervate'
 Sk 100 'shift'
 Sk 100 'telekinesis'
 Sk 100 'torment'
@@ -308,6 +314,7 @@ Sk 100 'danger sense'
 Sk 100 'destruction'
 Sk 100 'dirt kicking'
 Sk 100 'disarm'
+Sk 100 'heroic grip'
 Sk 100 'dodge'
 Sk 100 'dual wield'
 Sk 100 'enhanced damage'
@@ -349,6 +356,7 @@ Sk 100 'sneak'
 Sk 100 'search'
 Sk 100 'sleight of hand'
 Sk 100 'steal'
+Sk 100 'shadowmeld'
 Sk 100 'stealth'
 Sk 100 'scrolls'
 Sk 100 'staves'
@@ -357,6 +365,247 @@ Sk 100 'wands'
 Sk 100 'recall'
 Sk 100 'enchant item'
 Sk 100 'smite'
+Sk 100 'empower'
+Sk 100 'titanic'
+Sk 100 'luck'
+Sk 100 'provoke'
+Sk 100 'hamstring'
+Sk 100 'sweeping strike'
+Sk 100 'bulwark'
+Sk 100 'headsman's blow'
+Sk 100 'war cry'
+Sk 100 'circle'
+Sk 100 'throat jab'
+Sk 100 'tumble'
+Sk 100 'renewal'
+Sk 100 'aegis'
+Sk 100 'guardian angel'
+Sk 100 'still mind'
+Sk 100 'mana ward'
+Sk 100 'corpse burst'
+Sk 100 'silence'
+Sk 100 'frozen tomb'
+Sk 100 'vanish'
+Sk 100 'divine refuge'
+Sk 100 'feign death'
+Sk 100 'soul exchange'
+Sk 100 'intimidating roar'
+Sk 100 'last stand'
+Sk 100 'spellsurge'
+Sk 100 'hymn of renewal'
+Sk 100 'shadow dance'
+Sk 100 'bladestorm'
+Sk 100 'touch of karma'
+Sk 100 'seven-sided strike'
+Sk 100 'army of the dead'
+Sk 100 'heroism'
+Sk 100 'escape grace'
+Sk 100 'cowering'
+Sk 100 'heroism spent'
+KitSk 0 'aid'
+KitSk 0 'acid blast'
+KitSk 0 'bless'
+KitSk 0 'blindness'
+KitSk 0 'blizzard'
+KitSk 0 'water burst'
+KitSk 0 'call lightning'
+KitSk 0 'calm'
+KitSk 0 'cancellation'
+KitSk 0 'cause critical'
+KitSk 0 'cause serious'
+KitSk 0 'chain lightning'
+KitSk 0 'change sex'
+KitSk 0 'charm person'
+KitSk 0 'colour spray'
+KitSk 0 'cone of cold'
+KitSk 0 'continual light'
+KitSk 0 'control weather'
+KitSk 0 'create food'
+KitSk 0 'create spring'
+KitSk 0 'create water'
+KitSk 0 'create skeleton'
+KitSk 0 'create wraith'
+KitSk 0 'create vampire'
+KitSk 0 'cure blindness'
+KitSk 0 'cure critical'
+KitSk 0 'cure disease'
+KitSk 0 'cure light'
+KitSk 0 'cure nightmare'
+KitSk 0 'cure poison'
+KitSk 0 'cure serious'
+KitSk 0 'death shroud'
+KitSk 0 'demonfire'
+KitSk 0 'detect evil'
+KitSk 0 'detect good'
+KitSk 0 'detect hidden'
+KitSk 0 'detect magic'
+KitSk 0 'detect poison'
+KitSk 0 'detect traps'
+KitSk 0 'dispel evil'
+KitSk 0 'dispel good'
+KitSk 0 'dispel magic'
+KitSk 0 'divine protection'
+KitSk 0 'dust devil'
+KitSk 0 'earthquake'
+KitSk 0 'earth travel'
+KitSk 0 'enchant armor'
+KitSk 0 'enchant weapon'
+KitSk 0 'energy drain'
+KitSk 0 'faerie fog'
+KitSk 0 'fireball'
+KitSk 0 'fire shield'
+KitSk 0 'flamestrike'
+KitSk 0 'force sword'
+KitSk 0 'frenzy'
+KitSk 0 'frost shield'
+KitSk 0 'gate'
+KitSk 0 'geyser'
+KitSk 0 'harm'
+KitSk 0 'haste'
+KitSk 0 'haven'
+KitSk 0 'heat metal'
+KitSk 0 'heal'
+KitSk 0 'holy word'
+KitSk 0 'icicle'
+KitSk 0 'infravision'
+KitSk 0 'invis'
+KitSk 0 'know alignment'
+KitSk 0 'major globe'
+KitSk 0 'mana convert'
+KitSk 0 'mass healing'
+KitSk 0 'mass invis'
+KitSk 0 'mass sanctuary'
+KitSk 0 'maze'
+KitSk 0 'meteor swarm'
+KitSk 0 'moonbeam'
+KitSk 0 'pass door'
+KitSk 0 'plague'
+KitSk 0 'portal'
+KitSk 0 'power gloves'
+KitSk 0 'protection evil'
+KitSk 0 'raise dead'
+KitSk 0 'resurrection'
+KitSk 0 'divine intervention'
+KitSk 0 'remove align'
+KitSk 0 'restore mana'
+KitSk 0 'rope trick'
+KitSk 0 'sanctuary'
+KitSk 0 'shroud'
+KitSk 0 'ghostly presence'
+KitSk 0 'shocking grasp'
+KitSk 0 'sleep'
+KitSk 0 'slow'
+KitSk 0 'spiritual hammer'
+KitSk 0 'stinking cloud'
+KitSk 0 'stone skin'
+KitSk 0 'summon'
+KitSk 0 'sunray'
+KitSk 0 'teleport'
+KitSk 0 'trap the soul'
+KitSk 0 'vengence'
+KitSk 0 'death ray'
+KitSk 0 'vortex'
+KitSk 0 'ventriloquate'
+KitSk 0 'waterfall'
+KitSk 0 'weaken'
+KitSk 0 'word of recall'
+KitSk 0 'acid breath'
+KitSk 0 'dispel breath'
+KitSk 0 'fire breath'
+KitSk 0 'frost breath'
+KitSk 0 'gas breath'
+KitSk 0 'lightning breath'
+KitSk 0 'general purpose'
+KitSk 0 'high explosive'
+KitSk 0 'cause madness'
+KitSk 0 'mind leech'
+KitSk 0 'enervate'
+KitSk 0 'shield block'
+KitSk 0 'aggrostab'
+KitSk 0 'backstab'
+KitSk 0 'bash'
+KitSk 0 'berserk'
+KitSk 0 'danger sense'
+KitSk 0 'destruction'
+KitSk 0 'dirt kicking'
+KitSk 0 'disarm'
+KitSk 0 'heroic grip'
+KitSk 0 'dual wield'
+KitSk 0 'enhanced damage'
+KitSk 0 'fatality'
+KitSk 0 'hand to hand'
+KitSk 0 'kick'
+KitSk 0 'parry'
+KitSk 0 'rescue'
+KitSk 0 'trip'
+KitSk 0 'third attack'
+KitSk 0 'blinding fists'
+KitSk 0 'crane dance'
+KitSk 0 'fists of fury'
+KitSk 0 'herbal brewing'
+KitSk 0 'iron skin'
+KitSk 0 'dshield'
+KitSk 0 'baura'
+KitSk 0 'levitate'
+KitSk 0 'nerve damage'
+KitSk 0 'steel fist'
+KitSk 0 'stunning blow'
+KitSk 0 'concoct'
+KitSk 0 'fast healing'
+KitSk 0 'haggle'
+KitSk 0 'hide'
+KitSk 0 'lore'
+KitSk 0 'listen at door'
+KitSk 0 'peek'
+KitSk 0 'phase'
+KitSk 0 'pick lock'
+KitSk 0 'door bash'
+KitSk 0 'sneak'
+KitSk 0 'search'
+KitSk 0 'sleight of hand'
+KitSk 0 'steal'
+KitSk 0 'shadowmeld'
+KitSk 0 'stealth'
+KitSk 0 'track'
+KitSk 0 'enchant item'
+KitSk 0 'smite'
+KitSk 0 'empower'
+KitSk 0 'titanic'
+KitSk 0 'luck'
+KitSk 0 'provoke'
+KitSk 0 'hamstring'
+KitSk 0 'sweeping strike'
+KitSk 0 'bulwark'
+KitSk 0 'headsman's blow'
+KitSk 0 'war cry'
+KitSk 0 'circle'
+KitSk 0 'throat jab'
+KitSk 0 'tumble'
+KitSk 0 'renewal'
+KitSk 0 'aegis'
+KitSk 0 'guardian angel'
+KitSk 0 'still mind'
+KitSk 0 'mana ward'
+KitSk 0 'corpse burst'
+KitSk 0 'silence'
+KitSk 0 'frozen tomb'
+KitSk 0 'vanish'
+KitSk 0 'divine refuge'
+KitSk 0 'feign death'
+KitSk 0 'soul exchange'
+KitSk 0 'intimidating roar'
+KitSk 0 'last stand'
+KitSk 0 'spellsurge'
+KitSk 0 'hymn of renewal'
+KitSk 0 'shadow dance'
+KitSk 0 'bladestorm'
+KitSk 0 'touch of karma'
+KitSk 0 'seven-sided strike'
+KitSk 0 'army of the dead'
+KitSk 0 'heroism'
+KitSk 0 'escape grace'
+KitSk 0 'cowering'
+KitSk 0 'heroism spent'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'necro basics'
@@ -364,26 +613,26 @@ Gr 'mage default'
 Gr 'necro default'
 Gr 'mage guild'
 Gr 'necromancy'
-AffD 'empower'   0  -1 -100  17          0          0
-AffD 'empower'   0  -1  20  19          0          0
-AffD 'empower'   0  -1  20  18          0          0
-AffD 'empower'   0  -1  15   5          0          0
-AffD 'empower'   0  -1  11   2          0          0
-AffD 'empower'   0  -1  15   4          0          0
-AffD 'empower'   0  -1  15   3          0          0
-AffD 'giant strength'  48  -1  15   1          0          0
-AffD 'divine protection'  45  -1   0   0          0       4096
-AffD 'fire shield'  47  -1   0   0          0          8
-AffD 'protection evil'  45  -1   0   0       8192          0
-AffD 'pass door'  45  -1   0   0    1048576          0
-AffD 'fly'   0  -1   0   0     524288          0
-AffD 'haste'   0  -1   4   2    2097152          0
-AffD 'sanctuary'   0  -1   0   0        128          0
-AffD 'empower'   0  -1   0   0          0          0
-AffD 'titanic'   0  -1  50  16          0          0
-AffD 'titanic'   0  -1 3095  14          0          0
-AffD 'titanic'   0  -1 1975  12          0          0
 AffD 'titanic'   0  -1 3380  13          0          0
+AffD 'titanic'   0  -1 1975  12          0          0
+AffD 'titanic'   0  -1 3095  14          0          0
+AffD 'titanic'   0  -1  50  16          0          0
+AffD 'empower'   0  -1   0   0          0          0
+AffD 'sanctuary'   0  -1   0   0        128          0
+AffD 'haste'   0  -1   4   2    2097152          0
+AffD 'fly'   0  -1   0   0     524288          0
+AffD 'pass door'  45  -1   0   0    1048576          0
+AffD 'protection evil'  45  -1   0   0       8192          0
+AffD 'fire shield'  47  -1   0   0          0          8
+AffD 'divine protection'  45  -1   0   0          0       4096
+AffD 'giant strength'  48  -1  15   1          0          0
+AffD 'empower'   0  -1  15   3          0          0
+AffD 'empower'   0  -1  15   4          0          0
+AffD 'empower'   0  -1  11   2          0          0
+AffD 'empower'   0  -1  15   5          0          0
+AffD 'empower'   0  -1  20  18          0          0
+AffD 'empower'   0  -1  20  19          0          0
+AffD 'empower'   0  -1 -100  17          0          0
 End
 
 #O
