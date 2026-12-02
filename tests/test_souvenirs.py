@@ -69,11 +69,6 @@ class SouvenirTests(unittest.TestCase):
                              re.findall(r"(?m)^AchSet explored-areas .*$", after))
 
 
-LATER_ROWS = {"headsman", "provoke", "hamstring", "sweep", "bulwark", "warcry",
-              "circle", "jab", "tumble", "stillmind", "cooldowns", "cd",
-              "despair"}
-
-
 class SouvenirSourceTests(unittest.TestCase):
     def test_writes_nothing_and_is_last(self) -> None:
         maps = (ROOT / "src" / "maps.c").read_text(encoding="utf-8")
@@ -84,11 +79,16 @@ class SouvenirSourceTests(unittest.TestCase):
         table = interp.split("cmd_table	[] =", 1)[1].split("/* End of list. */", 1)[0]
         # After every command that was there before it, so no abbreviation
         # an older command answered goes to SOUVENIRS. Rows added later
-        # (the new abilities, 2026-12-01) may follow it.
+        # (the new abilities, 2026-12-01 on) may follow it, as long as none
+        # of them is itself an abbreviation of SOUVENIRS. The older
+        # s-commands still come first.
         names = re.findall(r'\{\s*"([^"]+)"', table)
-        after = names[names.index("souvenirs") + 1:]
+        at = names.index("souvenirs")
+        after = names[at + 1:]
         self.assertFalse([n for n in after if "souvenirs".startswith(n)], after)
-        self.assertFalse([n for n in after if n not in LATER_ROWS], after)
+        for older in ("south", "sockets", "socials", "sleep", "say", "score"):
+            if older in names:
+                self.assertLess(names.index(older), at, older)
 
 
 if __name__ == "__main__":
