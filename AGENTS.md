@@ -8721,6 +8721,15 @@ Three review findings on the batch above. Tests: `tests/test_immortal_kit.py`, `
   (three TESTCLOCK commands) held 18 to 21 rounds instead of 19, ending
   SilencedCasterTests' 20-round silence early. PULSE n with n a multiple
   of 12 now always holds n/12 rounds.
+- **FREEZE holds wandering too** (Dec 2, 2026): `mobile_update` moves no
+  mobile while frozen (`!testclock_frozen()` in its Wander test); spec_funs,
+  scavenging and timers still run on the wall clock, and TESTCLOCK PULSE
+  wanders as the live game does. A villager walking off (1 in 512 per
+  mobile per 4-second pulse) left MindCrowdTests' scream 33 of 34 targets.
+  Also: `until()`/`sync()` already return a command's whole reply up to a
+  barrier -- never `sync("time")` (syncing the barrier itself leaves a
+  stale barrier answer in flight, and every later sync on that connection
+  reads one reply behind: the next scream "never answered").
 - **A mark is only as good as the transcript it is taken from.** FREEZE
   holds rounds, ticks and area resets, not mobile updates (spec_funs) or
   lag: they still run on the wall clock. A connection that typed nothing

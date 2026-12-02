@@ -91,6 +91,10 @@ class SourceTests(unittest.TestCase):
         # it is split (2026-12-02: 228 pulses held 18 to 21 rounds).
         for counter in ("pulse_area", "pulse_violence", "pulse_point"):
             self.assertIn(f"!testclock_frozen() && --{counter} <= 0", handler)
+        # Nor do mobiles wander on the wall clock (2026-12-02: a villager
+        # walked off and a 34-mobile scream counted 33).
+        mobiles = update.split("void mobile_update( void )\n{", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("!IS_SET(ch->act, ACT_SENTINEL)\n\t&& !testclock_frozen()", mobiles)
         tick = update.split("void update_tick( void )\n{", 1)[1].split("\n}\n", 1)[0]
         order = [tick.index(f) for f in ("weather_update", "char_update", "btick_update",
                                          "obj_update", "room_aff_update", "component_update")]

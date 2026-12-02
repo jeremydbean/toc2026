@@ -1367,8 +1367,12 @@ void mobile_update( void )
 	    }
 	}
 
-	/* Wander */
+	/* Wander -- not while the test clock is frozen (testclock.c): a
+	   mobile walking off on the wall clock left 33 of 34 villagers for
+	   a test's scream (MindCrowdTests, 2026-12-02). TESTCLOCK PULSE
+	   still wanders, as the live game does. */
 	if ( !IS_SET(ch->act, ACT_SENTINEL)
+	&& !testclock_frozen()
 	&& number_bits(4) == 0
 	&& ( door = number_bits( 5 ) ) <= 9
 	&& ( pexit = ch->in_room->exit[door] ) != NULL

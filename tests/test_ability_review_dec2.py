@@ -166,8 +166,9 @@ class MindCrowdTests(unittest.TestCase):
                 # Psychic Scream: every hedge mage panics (in place).
                 for _ in range(CROWD):
                     st.must(f"load mob {HEDGE_MAGE}", "You create")
+                # until() returns the cast's whole reply, read to a barrier.
                 said = until(c, "psychic scream", ("You loose a psychic scream",))
-                self.assertEqual(said.count("A hedge mage panics!"), CROWD)
+                self.assertEqual(said.count("A hedge mage panics!"), CROWD, said[-3000:])
                 st.sync("purge")
 
                 # And every villager runs -- north into the lava pit, where
@@ -176,8 +177,11 @@ class MindCrowdTests(unittest.TestCase):
                 st.sync(f"transfer zrvmpsi {BOUT_RING}")
                 for _ in range(CROWD):
                     st.must(f"load mob {VILLAGER}", "You create")
+                # All still here: FREEZE holds wandering too (a villager
+                # that walked off on the wall clock left 33, 2026-12-02).
+                self.assertEqual(c.sync("look").count("A nervous villager"), CROWD)
                 said = until(c, "psychic scream", ("You loose a psychic scream",))
-                self.assertEqual(said.count("A nervous villager panics!"), CROWD)
+                self.assertEqual(said.count("A nervous villager panics!"), CROWD, said[-3000:])
                 self.assertNotIn("villager", c.sync("look"))
 
                 # Psionic Storm: every villager is struck; half of them die
@@ -189,6 +193,7 @@ class MindCrowdTests(unittest.TestCase):
                 for i in range(1, CROWD + 1, 2):
                     st.must(f"set char {i}.villager hp 1", "Hit Points")
                     st.sync(f"restore {i}.villager")
+                self.assertEqual(c.sync("look").count("A nervous villager"), CROWD)
                 said = until(c, "psionic storm", ("A psionic storm breaks from your mind!",))
                 self.assertEqual(said.count("Your psionic storm"), CROWD, said[-3000:])
                 self.assertEqual(said.count("is DEAD!!"), CROWD // 2, said[-3000:])
