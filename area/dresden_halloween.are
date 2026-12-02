@@ -1287,6 +1287,25 @@ ACDEIKbb ABCD 0 0
 8 8 2 0
 0 0 M 0
 
+#2411
+herald dungeon crier~
+the dungeon herald~
+The dungeon herald strides by, ringing a brass handbell.
+~
+A lanky young man in a green and gold tabard, a brass handbell in one hand
+and a rolled notice in the other.  The Dungeon Warden pays him to walk the
+streets of Dresden and tell everyone about the dungeons beneath the Hall
+of Heroes.  He never tells you the same thing twice in half an hour, and
+he leaves alone anyone who is busy.  HELP DUNGEON HERALD.
+~
+human~
+AGMVX 0 0 S
+30 0 1d1+1499 1d1+99 2d6+10 8
+-20 -20 -20 -20
+0 AB 0 0
+8 8 1 0
+0 0 M 0
+
 #2442
 flame~
 a possessed flame~
@@ -11824,6 +11843,7 @@ G 1 2409 -1         rubber chicken
 G 1 2410 -1         whoopee cushion
 G 1 2411 -1         sneezing powder
 G 1 2412 -1         joy buzzer
+M 0 2411  1  2401 the dungeon herald, Oak Tree Square: walks Dresden telling of the dungeons
 M 0 41    1  4355  librarian in library
 M 0 42    1  4343  mad magician in basement
 G 1 3041 -1         potion of see invisible.
@@ -12782,6 +12802,7 @@ M  2434 spec_fido           fidos in town.
 *M  3060 spec_guard          guards in town
 M  2425 spec_thief          thieves in town
 M  2435 spec_janitor        janitors in town
+M  2411 spec_dungeon_herald the dungeon herald (dungeon_herald.c)
 *
 M 4460 spec_pet_shop_owner Pet shop Girl (exotics)
 *

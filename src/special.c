@@ -44,6 +44,7 @@ DECLARE_SPEC_FUN(       spec_hyrule_guardian    );
 DECLARE_SPEC_FUN(       spec_hyrule_patra       );
 DECLARE_SPEC_FUN(       spec_hyrule_fairy       );
 DECLARE_SPEC_FUN(       spec_training_dummy     );
+DECLARE_SPEC_FUN(       spec_dungeon_herald     );   /* dungeon_herald.c */
 DECLARE_SPEC_FUN(       spec_cast_adept         );
 DECLARE_SPEC_FUN(       spec_cast_cleric        );
 DECLARE_SPEC_FUN(       spec_cast_judge         );
@@ -238,6 +239,7 @@ const   struct  spec_type       spec_table      [ ] =
     { "spec_hyrule_patra",      spec_hyrule_patra       },
     { "spec_hyrule_fairy",      spec_hyrule_fairy       },
     { "spec_training_dummy",    spec_training_dummy     },
+    { "spec_dungeon_herald",    spec_dungeon_herald     },
     { "spec_cast_adept",        spec_cast_adept         },
     { "spec_cast_cleric",       spec_cast_cleric        },
     { "spec_cast_judge",        spec_cast_judge         },

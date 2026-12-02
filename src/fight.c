@@ -2717,6 +2717,14 @@ bool is_safe(CHAR_DATA *ch, CHAR_DATA *victim )
 	return true;
     }
 
+    /* Nor the dungeon herald, who walks unsafe streets (dungeon_herald.c):
+       no fight, no experience, no reset to farm. */
+    if ( dungeon_herald_mob(victim) )
+    {
+	act("$N is under the Dungeon Warden's protection.",ch,NULL,victim,TO_CHAR);
+	return true;
+    }
+
     /* No player killing in a dungeon, a DUEL's pair included (dungeon.c). */
     if ( dungeon_pk_refused( ch, victim ) )
     {
@@ -2951,7 +2959,8 @@ bool is_safe_spell(CHAR_DATA *ch, CHAR_DATA *victim, bool area )
 	return true;
 
     /* The Oracle is beyond spells too. */
-    if ( is_oracle_mob(victim) || is_hyrule_bystander(victim) )
+    if ( is_oracle_mob(victim) || is_hyrule_bystander(victim)
+    ||   dungeon_herald_mob(victim) )
 	return true;
 
     /* No player killing in a dungeon (dungeon.c). */

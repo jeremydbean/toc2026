@@ -3711,6 +3711,31 @@ const DUNGEON_TUNING *dungeon_tuning_now( void )
     return &tune_now;
 }
 
+/* The switch, for the dungeon herald (dungeon_herald.c): whether players
+   may start a run. */
+bool dungeon_is_open( void )
+{
+    return dungeon_switch_open;
+}
+
+/* Whether a player is in a run now or started one (or joined one) today,
+   by the dungeons' own day (current_time / 86400, the quest point day):
+   the herald has nothing to tell them. The cooldown is the only trace a
+   start leaves; staff test runs leave none. */
+bool dungeon_ran_today( CHAR_DATA *ch )
+{
+    time_t started;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return false;
+    if ( ch->pcdata->dungeon_run != 0 )
+        return true;
+    if ( ch->pcdata->dungeon_cooldown == 0 )
+        return false;
+    started = ch->pcdata->dungeon_cooldown - (time_t) tune_now.start_cooldown * 60;
+    return (long) ( started / 86400 ) == (long) ( current_time / 86400 );
+}
+
 const DTUNE_TABLE *dungeon_tuning_table( void )
 {
     return tune_effective;

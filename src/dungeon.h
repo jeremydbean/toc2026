@@ -178,6 +178,10 @@ void  dungeon_log_simulate   ( CHAR_DATA *ch, char *argument );   /* SIMULATE */
 /* dungeon.c: a public row of log/dungeons.tsv, and the tuning in force. */
 void  dungeon_summary_row    ( const char *kind, int run_id, const char *fields );
 const struct dungeon_tuning *dungeon_tuning_now  ( void );
+bool  dungeon_is_open        ( void );       /* the switch (dungeon_herald.c) */
+bool  dungeon_ran_today      ( CHAR_DATA *ch );  /* in a run, or started one today */
+#define MOB_VNUM_DUNGEON_HERALD 2411            /* dresden.are: walks Dresden */
+bool  dungeon_herald_mob     ( const CHAR_DATA *ch );  /* is_safe, is_safe_spell */
 const struct dtune_table    *dungeon_tuning_table( void );
 
 #endif /* DUNGEON_H */
