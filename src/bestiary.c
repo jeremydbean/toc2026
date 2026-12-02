@@ -41,6 +41,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <strings.h>  /* strcasecmp: string.h alone hides it under strict C17 on glibc */
 
 #include "merc.h"
 #include "interp.h"
@@ -668,6 +669,35 @@ static bool bestiary_read_line( FILE *fp, char **buf, size_t *cap )
     return true;
 }
 
+/* Next token of *cursor split on any of `delims', skipping empty ones, as
+   strtok_r does -- written here because strtok_r is not declared under
+   strict C17 on glibc: undeclared, it was taken to return an int and the
+   pointer was cut in half, and every login read the credit file into a
+   segfault on the server (2026-12-02). */
+static char *bestiary_token( char **cursor, const char *delims )
+{
+    char *start;
+    char *end;
+
+    if ( cursor == NULL || *cursor == NULL )
+        return NULL;
+    start = *cursor + strspn( *cursor, delims );
+    if ( *start == '\0' )
+    {
+        *cursor = NULL;
+        return NULL;
+    }
+    end = start + strcspn( start, delims );
+    if ( *end != '\0' )
+    {
+        *end = '\0';
+        *cursor = end + 1;
+    }
+    else
+        *cursor = NULL;
+    return start;
+}
+
 /* "a-b,c,d-e" into the set, ids the bestiary knows only. Returns how
    many were new. holiday: ids are holiday id * 100000 + vnum. */
 static int bestiary_credit_ids( CHAR_DATA *ch, char *text, achievement_set set, bool holiday )
@@ -678,7 +708,8 @@ static int bestiary_credit_ids( CHAR_DATA *ch, char *text, achievement_set set, 
 
     if ( text == NULL || !strcmp( text, "-" ) )
         return 0;
-    for ( tok = strtok_r( text, ",", &save ); tok != NULL; tok = strtok_r( NULL, ",", &save ) )
+    save = text;
+    for ( tok = bestiary_token( &save, "," ); tok != NULL; tok = bestiary_token( &save, "," ) )
     {
         char *dash = strchr( tok, '-' );
         long first;
@@ -774,8 +805,9 @@ static int bestiary_back_credit( CHAR_DATA *ch, bool apply, int *slain, int *see
 
         if ( line[0] == '\0' || line[0] == '#' )
             continue;
-        for ( tok = strtok_r( line, "\t", &save ); tok != NULL && n < 4;
-              tok = strtok_r( NULL, "\t", &save ) )
+        save = line;
+        for ( tok = bestiary_token( &save, "\t" ); tok != NULL && n < 4;
+              tok = bestiary_token( &save, "\t" ) )
             fields[n++] = tok;
         if ( n < 3 || str_cmp( fields[0], ch->name ) )
             continue;

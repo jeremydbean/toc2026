@@ -29,7 +29,7 @@ ARITH_CONVERSION_WARNING := $(shell $(CC) -Werror -Warith-conversion -x c -fsynt
 FORMAT_OVERFLOW_WARNING := $(shell $(CC) -Werror -Wformat-overflow=2 -x c -fsyntax-only /dev/null >/dev/null 2>&1 && echo -Wformat-overflow=2)
 FORMAT_TRUNCATION_WARNING := $(shell $(CC) -Werror -Wformat-truncation=2 -x c -fsyntax-only /dev/null >/dev/null 2>&1 && echo -Wformat-truncation=2)
 QUALITY_WARNINGS := -Wcast-qual -Wmissing-prototypes -Wunused-parameter -Wstrict-prototypes -Wold-style-definition $(ARITH_CONVERSION_WARNING) $(FORMAT_OVERFLOW_WARNING) $(FORMAT_TRUNCATION_WARNING)
-WARNFLAGS?= -Wall -Wextra -Wno-missing-field-initializers $(CONVERSION_WARNINGS) $(QUALITY_WARNINGS)
+WARNFLAGS?= -Wall -Wextra -Wno-missing-field-initializers -Werror=implicit-function-declaration $(CONVERSION_WARNINGS) $(QUALITY_WARNINGS)
 
 # Emit a .d per object listing the headers it read. Without this a header
 # edit recompiles nothing, and a constant that sizes a struct member leaves
