@@ -39,6 +39,7 @@
 #include <arpa/inet.h>
 #include <netdb.h>
 #include "merc.h"
+#include "dungeon.h"
 #include "interp.h"
 #include "magic.h"
 #include "dnsasync.h"
@@ -6357,6 +6358,11 @@ bool may_edit_room( CHAR_DATA *ch, ROOM_INDEX_DATA *room )
     if ( room == NULL )
         return false;
 
+    /* A dungeon's room lives for one run, and its exits' words are
+       literals an edit would free (review, 2026-12-02): nobody edits one. */
+    if ( dungeon_room( room ) )
+        return false;
+
     /* The builder workshop and any ANEW area with a declared range are
        freely editable by whoever may build there; a shipped area is an
        implementor's call. */
@@ -6475,6 +6481,16 @@ void do_anew( CHAR_DATA *ch, char *argument )
     {
         send_to_char( "That range is enormous; keep an area under 5000 "
                       "vnums.\n\r", ch );
+        return;
+    }
+
+    /* The dungeons' runtime rooms (dungeon.h) are empty between runs but
+       never an area's (review, 2026-12-02). */
+    if ( lo <= DUNGEON_ROOM_HI && hi >= DUNGEON_ROOM_LO )
+    {
+        snprintf( buf, sizeof(buf), "Vnums %d-%d are the dungeons'; pick another range.\n\r",
+                  DUNGEON_ROOM_LO, DUNGEON_ROOM_HI );
+        send_to_char( buf, ch );
         return;
     }
 

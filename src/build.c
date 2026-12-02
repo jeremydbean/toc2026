@@ -29,6 +29,7 @@
 #include "dstring.h"
 #include "interp.h"
 #include "db.h"
+#include "dungeon.h"
 
 /* db.c's counts of what has been allocated, kept honest for MEMORY. */
 extern int top_affect;
@@ -3556,7 +3557,9 @@ static int wiz_dig_vnum( ROOM_INDEX_DATA *here )
     if ( area_is_built( here->area ) )
         return wiz_free_vnum( here->area, WIZ_ROOM );
     for ( vnum = here->vnum + 1; vnum <= MAX_VNUM; vnum++ )
-        if ( get_room_index( vnum ) == NULL && area_for_vnum( vnum ) == NULL )
+        /* Never a dungeon's runtime vnum: free between runs, not ours. */
+        if ( get_room_index( vnum ) == NULL && area_for_vnum( vnum ) == NULL
+        &&   !dungeon_vnum( vnum ) )
             return vnum;
     return 0;
 }
@@ -3617,6 +3620,11 @@ static int wiz_free_block( int size )
         for ( v = lo; v <= hi; v++ )
             used[v] = true;
     }
+
+    /* The dungeons' runtime rooms (dungeon.h): empty between runs, and
+       never an area's (review, 2026-12-02). */
+    for ( vnum = DUNGEON_ROOM_LO; vnum <= DUNGEON_ROOM_HI && vnum <= MAX_VNUM; vnum++ )
+        used[vnum] = true;
 
     /* From 1000 up: the low numbers are the old world's. */
     for ( vnum = 1000; vnum <= MAX_VNUM; vnum++ )

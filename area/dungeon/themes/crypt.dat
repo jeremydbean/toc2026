@@ -2,7 +2,11 @@
 # #NAMES     what a run of this theme is called (WHERE, STATUS)
 # #OPEN      a room's title
 # #DETAIL    a sentence of a room's description; a room takes two
-# #RACES     the races its enemies are drawn from (area/bestiary.dat)
+# #RACES     the races its enemies are drawn from (area/bestiary.dat); each
+#            a name in race_table (src/const.c): a mobile whose race the
+#            table lacks ("ghost", "spider") is read as another race
+# #KINDS     and of those, only a look whose name has one of these words
+#            ("the skeleton", never "a tall tree"); none: any of the races
 # #BOSSNAME  the boss's name, and #EPITHET what follows it
 # #FEATURES  kind|title|the sentence that ends the room's description
 #            kinds: entry stairs boss guard vault shrine trap
@@ -39,7 +43,10 @@ Something has gnawed the edges of the burial shelves.
 A draught moves along the floor, though there is no door to let it in.
 Rusted iron rings are set into the walls at shoulder height.
 #RACES
-undead ghost wraith vampire bat spider arachnid rat centipede demon
+undead vampire bat centipede
+#KINDS
+skeleton skeletal zombie ghoul wight wraith ghost spectre shadow mummy lich
+banshee apparition lacedon vampire knight soul bat spider rat centipede crawler
 #BOSSNAME
 Morthal
 Vessiane

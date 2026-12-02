@@ -154,7 +154,7 @@ typedef struct dungeon_list
 #define DTEXT_BOSS 7
 typedef struct dungeon_theme
 {
-    DLIST names, open, detail, races, bossname, epithet;
+    DLIST names, open, detail, races, kinds, bossname, epithet;
     char *title[8], *text[8];
 } DTHEME;
 
@@ -228,6 +228,17 @@ static DUNGEON_MEMBER *dungeon_member_of( DUNGEON_RUN *run, const CHAR_DATA *ch 
         if ( run->member[i].active && !str_cmp( run->member[i].name, ch->name ) )
             return &run->member[i];
     return NULL;
+}
+
+/* Whether ch once was a member of the run and LEFT it. */
+static bool dungeon_was_member( const DUNGEON_RUN *run, const CHAR_DATA *ch )
+{
+    int i;
+
+    for ( i = 0; i < run->nmembers; i++ )
+        if ( !run->member[i].active && !str_cmp( run->member[i].name, ch->name ) )
+            return true;
+    return false;
 }
 
 /* The live run a character is a member of, wherever they stand. */
@@ -649,7 +660,9 @@ static bool dungeon_overrides_write( char *err, size_t errsz )
 {
     FILE *fp = fopen( DUNGEON_OVERRIDES_FILE ".tmp", "w" );
     char line[DTUNE_TOKEN * ( DTUNE_MAX_TOKENS + 2 )];
-    int i, version = atoi( over_version ) + 1;
+    long was = strtol( over_version, NULL, 10 );
+    /* A hand-edited version word ("99999999999", "x") must not overflow. */
+    int i, version = was > 0 && was < INT_MAX - 1 ? (int) was + 1 : 1;
 
     if ( fp == NULL )
     {
@@ -745,7 +758,8 @@ static void dungeon_theme_load( void )
                  : !str_cmp( line, "#DETAIL" ) ? &dungeon_theme.detail
                  : !str_cmp( line, "#BOSSNAME" ) ? &dungeon_theme.bossname
                  : !str_cmp( line, "#EPITHET" ) ? &dungeon_theme.epithet
-                 : !str_cmp( line, "#RACES" ) ? &dungeon_theme.races : NULL;
+                 : !str_cmp( line, "#RACES" ) ? &dungeon_theme.races
+                 : !str_cmp( line, "#KINDS" ) ? &dungeon_theme.kinds : NULL;
             continue;
         }
         if ( features )
@@ -771,7 +785,7 @@ static void dungeon_theme_load( void )
             }
             continue;
         }
-        if ( into == &dungeon_theme.races )
+        if ( into == &dungeon_theme.races || into == &dungeon_theme.kinds )
         {
             char word[MAX_INPUT_LENGTH];
             char *rest = line;
@@ -791,9 +805,46 @@ static void dungeon_theme_load( void )
     dungeon_theme_defaults();
 }
 
+/* Whether a look's short description names one of the theme's kinds
+   (#KINDS: "skeleton", "wraith", ...) as a whole word, and is no one in
+   particular ("the ghost of Platus"). A theme without #KINDS takes any
+   creature of its races. Review, 2026-12-02: the crypt's races alone
+   brought "a tall tree", "the Car Alarm" and "the undead riding beetle". */
+static bool dungeon_look_fits( const char *short_descr )
+{
+    char word[64];
+    const char *s = short_descr;
+    int i;
+
+    if ( dungeon_theme.kinds.n == 0 )
+        return true;
+    if ( strstr( short_descr, " of " ) != NULL )
+        return false;
+    while ( *s != '\0' )
+    {
+        size_t len = 0;
+
+        while ( *s != '\0' && !isalpha( (unsigned char) *s ) )
+            s++;
+        while ( isalpha( (unsigned char) *s ) )
+        {
+            if ( len + 1 < sizeof(word) )
+                word[len++] = (char) tolower( (unsigned char) *s );
+            s++;
+        }
+        word[len] = '\0';
+        if ( len == 0 )
+            continue;
+        for ( i = 0; i < dungeon_theme.kinds.n; i++ )
+            if ( !str_cmp( word, dungeon_theme.kinds.s[i] ) )
+                return true;
+    }
+    return false;
+}
+
 /* The looks: every creature area/bestiary.dat lists (killable, loaded in a
-   reachable room) whose race is the theme's, outside Hyrule and the
-   holidays. */
+   reachable room) whose race is the theme's and whose look is one of its
+   kinds, outside Hyrule, the holidays and the seasonal copies. */
 static void dungeon_pool_build( void )
 {
     char *text = dungeon_read_file( DUNGEON_BESTIARY_FILE, 8L << 20 );
@@ -815,7 +866,11 @@ static void dungeon_pool_build( void )
             continue;
         if ( !strcmp( kind, "area" ) )
         {
-            skip = sscanf( line, "area\t%63s", file ) != 1 || !str_prefix( "hyrule", file );
+            /* Hyrule never; a seasonal copy repeats its town's creatures,
+               and an archived file is no world's (AGENTS.md). */
+            skip = sscanf( line, "area\t%63s", file ) != 1 || !str_prefix( "hyrule", file )
+                || strstr( file, "_halloween" ) != NULL || strstr( file, "_xmas" ) != NULL
+                || strstr( file, "old.are" ) != NULL || !str_cmp( file, "savedTrinidad.are" );
             continue;
         }
         if ( !strcmp( kind, "holiday" ) )
@@ -836,7 +891,7 @@ static void dungeon_pool_build( void )
         for ( i = 0; i < dungeon_theme.races.n; i++ )
             if ( !str_cmp( race_table[idx->race].name, dungeon_theme.races.s[i] ) )
                 break;
-        if ( i >= dungeon_theme.races.n )
+        if ( i >= dungeon_theme.races.n || !dungeon_look_fits( idx->short_descr ) )
             continue;
         if ( dungeon_pool_n >= cap )
         {
@@ -914,6 +969,12 @@ void dungeon_boot( void )
                   dungeon_switch_open ? "open" : "closed" );
         log_string( buf );
     }
+    /* Tests only (every test client is 127.0.0.1). Nothing that starts the
+       real game may set it (tests/test_dungeon_review.py), and a server
+       that has it says so where the owner will see it. */
+    if ( getenv( "TOC_DUNGEON_ANY_ADDRESS" ) != NULL )
+        bug( "dungeon_boot: WARNING: TOC_DUNGEON_ANY_ADDRESS is set -- one character a "
+             "connection is NOT enforced. Tests only: never in production.", 0 );
 }
 
 /* ======================================================= making a floor */
@@ -1451,6 +1512,7 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                     &&   ( carried->pIndexData->vnum < DUNGEON_TEMPLATE_LO
                         || carried->pIndexData->vnum > DUNGEON_TEMPLATE_HI ) )
                     {
+                        dungeon_strip_keys( carried->contains );
                         obj_from_char( carried );
                         obj_to_room( carried, dest );
                     }
@@ -1487,6 +1549,7 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                         &&   ( in->pIndexData->vnum < DUNGEON_TEMPLATE_LO
                             || in->pIndexData->vnum > DUNGEON_TEMPLATE_HI ) )
                         {
+                            dungeon_strip_keys( in->contains );
                             obj_from_obj( in );
                             obj_to_room( in, dest );
                         }
@@ -1495,8 +1558,11 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                 extract_obj( obj );
                 continue;
             }
-            /* A player's corpse, or anything a player dropped: carried out.
-               obj_to_room tells the corpse registry where it lies now. */
+            /* A player's corpse, or anything a player dropped: carried out,
+               less any vault key in it -- a key that left a run opened every
+               vault of every run after (review, 2026-12-02). obj_to_room
+               tells the corpse registry where it lies now. */
+            dungeon_strip_keys( obj->contains );
             obj_from_room( obj );
             obj_to_room( obj, dest );
         }
@@ -2096,9 +2162,16 @@ void dungeon_login( CHAR_DATA *ch )
     DUNGEON_RUN *run;
     int i;
 
-    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || ch->pcdata->dungeon_run == 0 )
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
         return;
-    run = dungeon_run_by_id( ch->pcdata->dungeon_run );
+    /* A vault key goes no further than its run: one saved by a QUIT inside
+       is gone at the next login unless that run is still open (review,
+       2026-12-02). */
+    run = ch->pcdata->dungeon_run != 0 ? dungeon_run_by_id( ch->pcdata->dungeon_run ) : NULL;
+    if ( run == NULL || dungeon_member_of( run, ch ) == NULL )
+        dungeon_strip_keys( ch->carrying );
+    if ( ch->pcdata->dungeon_run == 0 )
+        return;
     if ( run != NULL && dungeon_member_of( run, ch ) != NULL )
     {
         send_to_char( "Your dungeon run is still open: DUNGEON RETURN takes you back.\n\r", ch );
@@ -2298,8 +2371,25 @@ static bool dungeon_address_taken( CHAR_DATA *ch, const char *addr )
 
 static void dungeon_add_member( DUNGEON_RUN *run, CHAR_DATA *ch )
 {
-    DUNGEON_MEMBER *m = &run->member[run->nmembers++];
+    DUNGEON_MEMBER *m;
+    int i;
 
+    /* One who LEFT and JOINs again takes up their own place: what they
+       gained stays counted, so the cap and the quest points are the run's,
+       not a fresh five levels (review, 2026-12-02). */
+    for ( i = 0; i < run->nmembers; i++ )
+        if ( !run->member[i].active && !str_cmp( run->member[i].name, ch->name ) )
+        {
+            m = &run->member[i];
+            if ( ch->desc != NULL )
+                toc_strlcpy( m->addr, ch->desc->addr_text, sizeof(m->addr) );
+            m->active = true;
+            ch->pcdata->dungeon_run = run->id;
+            if ( !run->test )
+                ch->pcdata->dungeon_cooldown = current_time + run->tune.start_cooldown * 60;
+            return;
+        }
+    m = &run->member[run->nmembers++];
     memset( m, 0, sizeof(*m) );
     toc_strlcpy( m->name, ch->name, sizeof(m->name) );
     m->serial = player_serial( ch );
@@ -2524,7 +2614,8 @@ static void dungeon_join( CHAR_DATA *ch, char *argument )
         send_to_char( "That run is ending; there is nothing to join.\n\r", ch );
         return;
     }
-    if ( dungeon_active_count( run ) >= DUNGEON_MAX_PARTY || run->nmembers >= DUNGEON_MAX_PARTY )
+    if ( dungeon_active_count( run ) >= DUNGEON_MAX_PARTY
+    ||   ( run->nmembers >= DUNGEON_MAX_PARTY && !dungeon_was_member( run, ch ) ) )
     {
         send_to_char( "That party is full.\n\r", ch );
         return;
@@ -2618,6 +2709,17 @@ static void dungeon_return( CHAR_DATA *ch )
     if ( is_jailed( ch ) )
     {
         send_to_char( "Not from a cell.\n\r", ch );
+        return;
+    }
+    /* RETURN then LEAVE would be a recall from anywhere (review,
+       2026-12-02): refused wherever a recall is -- a room that holds
+       against it, Hyrule, stasis, battletick mode. */
+    if ( ch->in_room == NULL || IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL)
+    ||   IS_HYRULE_ROOM_VNUM( ch->in_room->vnum ) || IS_SET(ch->act, PLR_STASIS)
+    ||   ch->battleticks > 0 )
+    {
+        send_to_char( "The way down is too far from here: go where a recall would take "
+                      "you, first.\n\r", ch );
         return;
     }
     m->on_floor[run->current] = true;

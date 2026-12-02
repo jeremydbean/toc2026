@@ -67,6 +67,12 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   stamped with the tuning hash in `log/dungeons.tsv`.
 - Shipped switched off: players are told the dungeons are not open yet until
   staff type DUNGEON ON. Loot, gems, the jeweler and COMPARE are wave B.
+- Review fixes: a smoke cloud on a freed dungeon floor (or pocket) no longer
+  leaves the smoke pulse reading freed memory; DUNGEON RETURN is refused
+  where a recall is; LEAVE and JOIN again keeps the run's cap; vault keys
+  never leave their run; TOC_DUNGEON_ANY_ADDRESS is tests-only (checked, and
+  logged at boot); builders never get vnums 40000-59999; the crypt's
+  enemies are crypt creatures (#KINDS). `tests/test_dungeon_review.py`.
 
 ### 2026-12-01 -- new abilities, stage 4: Legacy of Past Lives, new psionics, Ascendance
 
