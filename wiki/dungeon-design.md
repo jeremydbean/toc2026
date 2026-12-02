@@ -7,6 +7,7 @@
 - heavy logging with live tuning
 - a sixth quality tier (epic), achievements, WoW-style names with ToC flavour, Diablo-style COMPARE, and gems with a jeweler
 - loot and gems aim at the class of the character they drop for (2026-12-02, section 5, "Aimed at the receiver's class")
+- a signature gem for each class; enemies scaled by the party's gear; a switch, off at launch, to roll lower tiers a level or two low; live tuning kept in a backed-up overrides file, with an optional nightly auto-balancer later (all 2026-12-02)
 
 Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Measured figures come from the local log/ copies (progress.tsv, toc.log); the samples are small and mostly remorted characters.
 
@@ -67,11 +68,13 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
   - Hit points: `dummy_typical_hp` (dummy.c:381) × role (ordinary 0.8, mini-boss 2.5, boss 6).
   - Damage: Hyrule's `DAMAGE_CURVE` (scripts/build_hyrule_area.py:368).
   - Party scaling per extra member: +40% ordinary HP, +60% boss HP, +1 enemy per room for every 2 extra members.
+  - **Gear scaling** (owner, 2026-12-02), so a dungeon stays a fight for a well-geared farmer. At run start and at each floor's generation every member's worn gear is scored with the Gear Finder's model under their own class (the same per-class `gear_item_score` and weights as the loot ceilings), summed over the worn slots, and placed between two marks for their class and level: the **median** world gear (the sum over slots of the median score of the mobile-carried pieces wearable at that level, built at boot with the ceilings) and the **best** (the sum of the ceilings). A member's gear factor is `g = (score - median) / (best - median)`, clamped to 0..1: median gear or worse is 0, best in every slot is 1 (Hyrule's pieces above the ceiling still count as 1). The party's g is the mean of its members'. Enemies on that floor then get `HP × (1 + 0.40 g)` and `damage × (1 + 0.25 g)`, on top of party scaling and Hard mode. `gear_pc_round` and toughness (gear_compare.c:2317) are logged beside it as a check on the model.
+  - Gear scaling changes neither XP nor loot: a better-geared party clears as before for the same reward, only it works for it. It is capped (`gearscale` in tuning.dat), so best-in-slot is at most +40% HP and +25% damage.
 - **Bosses.** Affixes Extra Strong, Stoneskin, Fire Enchanted, Vampiric, Summoner, Frenzied: one below level 20, two from 20, three from 40.
   - A new `spec_dungeon_boss` fires volleys like `spec_hyrule_guardian` (special.c:~700).
   - Instant kills count as one hard blow (wiki/hyrule-area.md:1361).
 
-**The band is re-checked at every new floor** as a logged warning only. Every reward is a fraction of the member's **own** level, so being carried gains nothing.
+**The band and the gear factor are re-checked at every new floor**; the band as a logged warning only, the gear factor rescaling that floor's enemies. Every reward is a fraction of the member's **own** level, so being carried gains nothing.
 
 **Collapse** happens 10 minutes after the boss falls, 5 after a wipe or the last player leaving, or at the limit. Players and player corpses go to the entrance hall, `was_in_room` is repointed (update.c:3994-3997), and the rooms are freed.
 
@@ -112,6 +115,8 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 
 ## 4. Loot: six qualities, at the character's own level
 **Every drop is rolled at the member's level when it drops**, so it is always wearable and keeps pace as the floors rescale.
+- **A switch, off at launch: `loot.level_offset`** (owner, 2026-12-02). When on, junk, common, magic and rare drops roll 1-2 levels below the member (`loot.level_offset  junk 0 common 0 magic 0 rare 0` ships as zeros; e.g. `1 1 2 2`, never below level 1). Epics and legendaries always roll at the member's full level. It exists in case dungeon gear outpaces the world's.
+- **What would turn it on.** `tools/dungeon_report.py drift` compares the gear score (the Gear Finder model under each character's class, as gear scaling uses) of dungeon-equipped characters with characters at the same level and class who have not run dungeons, from the run logs' `run` rows and a periodic gear snapshot of everyone online (a `gear` row in log/dungeons.tsv every 30 minutes: uid, level, class, gear score, share of it from dungeon items). Drift over 10% for a band, held for a week, is flagged. The first lever is the rare and epic share of the ceiling (`ceiling` in tuning.dat); the offset switch is the second.
 
 **The ceiling at the item's level, for the receiver's class.** The best piece any mobile carries by reset for that slot and level (the 5- then 10-level window of `black_market_gear_for_level`, blackmarket.c:746-800), **as the receiver's class sees it** (2026-12-02).
 - Scored with the Gear Finder's own model (`gear_item_score` and `CLASS_WEIGHTS`, webadmin/server.py) under the class the piece is rolled for, filtered by `bm_sellable` (blackmarket.c:382). `bm_gear_score` stays the black market's. Weapons are also held to Hyrule's average-dice-plus-damroll rule (wiki/hyrule-area.md:403).
@@ -432,9 +437,9 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 
 | Row kind | Fields |
 |---|---|
-| `run` | seed, tuning version and hash, theme, entry level, mode, the party (uid, level, class, guild, remorts, damage per round from `gear_pc_round` (gear_compare.c:2317), toughness, gear tier) |
+| `run` | seed, tuning version and hash, the overrides' version and hash, theme, entry level, mode, the party (uid, level, class, guild, remorts, damage per round from `gear_pc_round` (gear_compare.c:2317), toughness, gear tier, gear score with its median and best marks, gear factor g), the party's g and the HP and damage scale applied |
 | `room` | vnum, floor, x, y, exits, feature |
-| `floor-gen` | floor, run level, each member's level, band warnings |
+| `floor-gen` | floor, run level, each member's level, band warnings, each member's gear score and g, the party's g, the HP and damage scale applied |
 | `mob` | id, template, source vnum, role, level, hp, damage, affixes |
 | `fight` | start/end ms, rounds; per participant: dealt, taken, healed, mana, top 8 skills/spells; flees; outcome |
 | `death` | uid, cause, killer, the last 10 rounds of hp, room |
@@ -460,6 +465,8 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
   - quest points an hour off target by more than 15%
   - boss fights outside 8-30 rounds
   - floor time outside 0.5-1.5× its target
+  - gear drift: dungeon-equipped characters' gear score more than 10% above non-dungeon characters' at the same level and class (`drift`, above)
+  - gear scaling: deaths or floor times by gear factor, to show whether +40% / +25% is right
 - In game: `DUNGEON RUNS [n]`, `DUNGEON REPORT <run>` (staff).
 
 **Tuning without code: `area/dungeon/tuning.dat`.**
@@ -495,6 +502,8 @@ qp.below50        per_level 105 remort 0.71
 qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
 timers            start_cooldown 20 limit_normal 90 limit_hard 110 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
+gearscale         hp 0.40 dmg 0.25 floor 0 cap 1
+loot.level_offset junk 0 common 0 magic 0 rare 0
 weights.warrior     hitroll 4 damroll 4 str 2.5 dex 1 saves 0.4 con 0.3 hp 0.2 wis 0.1 int 0.1 mana 0
 weights.thief       hitroll 4 damroll 3 dex 3 str 1.8 saves 0.4 con 0.3 hp 0.2 int 0.2 wis 0.2 mana 0
 weights.monk        hitroll 4 damroll 4 dex 2 str 1.8 con 0.4 saves 0.4 wis 0.3 hp 0.2 mana 0.2 int 0.2
@@ -521,6 +530,19 @@ aim.power           warrior fly infravision  thief detect_hidden infravision  mo
 - The `weights.*` rows mirror `CLASS_WEIGHTS` in webadmin/server.py, and a test holds the shipped file equal to it; change both together. Affix weights per class live in `affixes.dat`'s class columns, not here.
 - **`DUNGEON RELOAD`** checks every range and rejects the whole file on any error, keeping the old table. Runs already going keep their table; the reload is logged (who, old and new, each changed key) and goes to WIZINFO.
 - **`DUNGEON TUNE <key> <value>`** makes a logged in-memory experiment (version `10+t1`); `TUNE SHOW` prints the diff for tuning.dat.
+
+**Defaults in the repository, live changes on the host** (owner, 2026-12-02: rescale without publishing, and keep it backed up).
+- `area/dungeon/tuning.dat` in the repository holds the **defaults**. Live changes go to a separate **overrides file**, `area/dungeon/tuning.live.dat`, which holds only the keys that differ, with its own `version` line.
+- **`DUNGEON TUNE SAVE`** writes the in-memory experiment to the overrides file (TUNE alone stays an in-memory experiment, lost at reboot). **`DUNGEON TUNE RESET [key]`** clears the overrides file or one key from it. Both are logged and go to WIZINFO.
+- At boot and at `DUNGEON RELOAD` the overrides are layered over the defaults and the result is range-checked as a whole; a bad overrides file is rejected with the old table kept, as a bad defaults file is. A key the defaults no longer have is dropped from the overrides with a log line.
+- Every run record carries both versions and hashes (`run` row), so a run is always traceable to defaults plus overrides.
+- **`DUNGEON TUNE SHOW`** prints each override beside its default, as `tuning.dat` lines, so a change that proves itself can be copied into the repository defaults and its override cleared.
+- **Backed up to GitHub:** `deploy/windows-vm/toc-state-sync` adds `area/dungeon/tuning.live.dat` to `STATE_FILES` (it copies each existing file into the state repository and `git add -f`s it). `deploy/windows-vm/toc-deploy`'s `sync_code` rsync gets `--exclude 'area/dungeon/tuning.live.dat'` beside `area/custom.are`, so a deploy never overwrites or deletes it. `deploy/toc-restore` needs no change: it builds from the GitHub checkout, which holds the last synced copy (as it does `area/custom.are`), and `deploy/toc-restore-state` lays only the state directories. A test in the toc-state-sync suite checks all three.
+
+**A nightly auto-balancer (phase 4, off until two weeks of data).** `tools/dungeon_report.py --autotune`, run by a host timer, nudges only a few safe keys toward their targets: `xp.run.levels` and `xp.run.hero` (levels and hero XP a run), the tier drop rates (`loot.trash`, `tier.*`), and the `role.hp` / `role.dmg` multipliers (boss fight length, deaths a run).
+- Each nudge is bounded: at most 5% of a key's value a night and never outside an absolute range kept in the tool (for example `role.hp boss` 4-8, `tier.boss legendary` 2-6), and only when the measure has at least 30 runs behind it and is outside its target band.
+- It writes to the overrides file (never the defaults) through the same checks as `DUNGEON RELOAD`, with a logged reason per key ("boss rounds 34 > 30 over 41 runs: role.hp boss 6.0 → 5.7") and a WIZINFO line; the game reloads it.
+- `DUNGEON AUTOTUNE OFF|ON|SHOW` (staff) disables it, re-enables it and lists what it changed; the flag lives in the overrides file, so it survives a reboot and a restore.
 - **`DUNGEON SIMULATE <run|seed> [level] [mode]`** rebuilds a run from its seed under the current tuning without creating rooms. `dungeon_report.py simulate --runs N` boots a test server like tools/hyrule_playtest and compares tunings.
 
 ## 10. Integration
@@ -548,6 +570,9 @@ aim.power           warrior fly infravision  thief detect_hidden infravision  mo
 - **[RISK] Below 50 the cap holds dungeons to 24-61% of the best spots.** If it feels slow, raise `xp.cap.levels` and `xp.run.levels` together.
 - **[RISK] Thin samples.** The best spots in 40-49 rest on one area; the first-life levelling time is unmeasured. The report tool rechecks within days.
 - **[RISK] Loot and gem volume.** Watch inventory clutter, sale income and gem inflation.
+- **[RISK] Gear scaling punishes the geared.** It is capped at +40% HP / +25% damage and changes no reward; the report shows deaths and floor times by gear factor so the cap can be lowered.
+- **[RISK] Dungeon gear outpacing the world.** Measured by the drift report; levers are the rare and epic shares, then `loot.level_offset`.
+- **[RISK] Live tuning drifting from the repository.** Overrides are backed up and stamped in every run; TUNE SHOW makes promoting them to the defaults a copy. The auto-balancer only moves a few keys within hard bounds, and staff can switch it off.
 - **[RISK] Top-tier strength.** Epics and legendaries are bound; legendaries reach at most 104% with gems, for the class they were made for.
 - **[RISK] Aim and remorts.** A bound piece stays aimed at the class of the life that earned it; after a remort it is salvage. Off-class trade goods are only 10% of tradeable drops, so the market for a rare class's rares may stay thin; `aim.offclass` is the lever.
 
@@ -555,10 +580,10 @@ aim.power           warrior fly infravision  thief detect_hidden infravision  mo
 | Phase | Scope | Size |
 |---|---|---|
 | 0 | `dungeon.are` templates (items, 70 gems, mobs, hall), crypt theme, name pools, `affixes.dat`, `gems.dat`, `tuning.dat`, test scaffolds | ~2 days |
-| 1 (MVP) | **Dungeon core (`src/dungeon.c`):** the DUNGEON commands, levels 5-59, Normal mode with features, floors generated on arrival, one-way stairs, collapse, saved-room and corpse fixes. **Loot (`dungeon_loot.c`):** six qualities, affixes, names, ceilings, provenance, binding, ordinary-enemy drops, consumables, sockets, gem drops, the enchant refusal. **Jeweler (`jeweler.c`):** SOCKET and UNSOCKET. **Compare (`dungeon_compare.c`):** tooltip, Diablo compare, one-liners, colour-off and screenreader modes. **Progression:** XP weights, taper and the 5-level cap; quest points per level below 50 and per floor at 50+ with the cap; the first-tier achievements. **Logging and tuning:** all of section 9 (`dungeonlog.c`, tools/dungeon_report.py). **Tests:** reachability across 1,000 seeds; item, socket and gem save and reload; collapse with corpses; reboot inside; ceilings at levels 10/30/50 with a full set of gems against the Gear Finder, for every class; bound drops always made for their receiver and never a weapon for a monk; tuning.dat's weights equal to `CLASS_WEIGHTS`; the cap with taper; floor rescaling; loot never above the owner's level; COMPARE output in all three modes; reload rejecting a bad file; a seed reproducing its layout | ~4,200 lines C, ~800 lines Python, hooks in save.c, fight.c, quest.c, achievements.c, act_obj.c, act_info.c, gear_compare.c, magic.c and toc-state-sync |
+| 1 (MVP) | **Dungeon core (`src/dungeon.c`):** the DUNGEON commands, levels 5-59, Normal mode with features, floors generated on arrival, one-way stairs, collapse, saved-room and corpse fixes. **Loot (`dungeon_loot.c`):** six qualities, affixes, names, ceilings, provenance, binding, ordinary-enemy drops, consumables, sockets, gem drops, the enchant refusal. **Jeweler (`jeweler.c`):** SOCKET and UNSOCKET. **Compare (`dungeon_compare.c`):** tooltip, Diablo compare, one-liners, colour-off and screenreader modes. **Progression:** XP weights, taper and the 5-level cap; quest points per level below 50 and per floor at 50+ with the cap; the first-tier achievements. **Gear scaling** (median and best marks built with the ceilings, the gear factor per floor). **Logging and tuning:** all of section 9 (`dungeonlog.c`, tools/dungeon_report.py with `drift`), the `loot.level_offset` key (shipped at zero), the overrides file with TUNE SAVE/RESET and its backup (toc-state-sync `STATE_FILES`, toc-deploy exclude). **Tests:** reachability across 1,000 seeds; item, socket and gem save and reload; collapse with corpses; reboot inside; ceilings at levels 10/30/50 with a full set of gems against the Gear Finder, for every class; bound drops always made for their receiver and never a weapon for a monk; tuning.dat's weights equal to `CLASS_WEIGHTS`; the cap with taper; floor rescaling; gear scaling at median and best-in-slot gear; `loot.level_offset` never touching epics and legendaries; overrides layered over defaults, a bad overrides file rejected, and the file surviving a deploy; loot never above the owner's level; COMPARE output in all three modes; reload rejecting a bad file; a seed reproducing its layout | ~4,200 lines C, ~800 lines Python, hooks in save.c, fight.c, quest.c, achievements.c, act_obj.c, act_info.c, gear_compare.c, magic.c and toc-state-sync |
 | 2 | Hard mode, 4 more themes, boss affixes, party scaling, COMBINE, ADD SOCKET, the gem shop, the remaining achievements | ~1,300 lines + data |
 | 3 | Town portal, GMCP maps and items, Oracle, web admin page | ~600 lines |
-| 4 | Retune after 1-2 weeks with the report tool | tuning.dat only |
+| 4 | Retune after 1-2 weeks with the report tool; then, if wanted, the nightly auto-balancer (`--autotune`, its host timer, `DUNGEON AUTOTUNE`) | overrides and defaults; ~300 lines Python |
 
 ## 13. Decisions made (owner can override)
 1. **[RISK, hard to undo]** One currency with AQUEST (owner's call). The daily cap at 50+ starts at 1,000.
@@ -576,3 +601,6 @@ aim.power           warrior fly infravision  thief detect_hidden infravision  mo
 13. Detailed run logs stay on the host; summaries are public. One tuning file with live reload and version stamps.
 14. No PK inside, and enemy looks are borrowed through templates.
 15. Loot and gems aim at the receiver's class (owner, 2026-12-02): bases, affixes, gem types, legendary powers and ceilings by the Gear Finder's class weights. Bound epics and legendaries are always the receiver's; rare and below are 10% for another class, for trading. Every gem is someone's best (2026-12-02): ruby the warrior's, emerald the thief's, amethyst the monk's (with a fist row for fist wraps), topaz the cleric's, sapphire the mage's, gloomstone the necromancer's; diamond is everyone's backup. Whether gems may exceed 6% of a piece is open (section 5, [DECISION NEEDED]).
+16. Gear scaling (owner, 2026-12-02): enemies gain up to +40% HP and +25% damage as the party's gear goes from the world's median to best in every slot, measured with the Gear Finder model per class; rewards unchanged.
+17. `loot.level_offset` (owner, 2026-12-02) ships off: junk to rare can roll 1-2 levels low, epics and legendaries never. Turned on only if the drift report shows dungeon gear more than 10% ahead of the world's for a week and the rare and epic shares have been tried first.
+18. Live tuning without a deploy (owner, 2026-12-02): repository defaults plus a host overrides file written by TUNE SAVE, backed up by toc-state-sync, untouched by deploys, stamped in every run. A nightly auto-balancer may come in phase 4, bounded and switchable.
