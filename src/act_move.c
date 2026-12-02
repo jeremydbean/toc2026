@@ -1072,6 +1072,7 @@ void do_look( CHAR_DATA *ch, char *argument )
                 if (++count == number)
                 {
                     send_to_char( pdesc, ch );
+                    dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                     return;
                 }
                 else continue;
@@ -1085,6 +1086,7 @@ void do_look( CHAR_DATA *ch, char *argument )
                 if (++count == number)
                 {
                     send_to_char( pdesc, ch );
+                    dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                     return;
                 }
                 else continue;
@@ -1096,6 +1098,7 @@ void do_look( CHAR_DATA *ch, char *argument )
                     send_to_char( obj->description, ch );
                     send_to_char( "\n\r",ch);
 		    show_obj_condition(obj,ch);
+                    dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                     return;
                 }
         }
@@ -1110,6 +1113,7 @@ void do_look( CHAR_DATA *ch, char *argument )
                 if (++count == number)
                 {
                     send_to_char( pdesc, ch );
+                    dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                     return;
                 }
 
@@ -1121,6 +1125,7 @@ void do_look( CHAR_DATA *ch, char *argument )
                 if (++count == number)
                 {
                     send_to_char( pdesc, ch );
+                    dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                     return;
                 }
         }
@@ -1170,6 +1175,7 @@ void do_look( CHAR_DATA *ch, char *argument )
                 else {
                   send_to_char( obj->description, ch );
                   send_to_char("\n\r",ch);
+                  dungeon_tooltip( ch, obj );     /* a dungeon item's (wave B) */
                 }
                 return;
             }

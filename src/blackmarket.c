@@ -799,9 +799,11 @@ int black_market_gear_for_level( int level )
     return 0;
 }
 
-/* The dungeons' ceilings (dungeon_loot.c): whether a prototype is gear
-   some mobile carries by reset and the dealer could stock -- the world's
-   own best that a dungeon piece is measured against. */
+/* Whether a prototype is world gear as the goblin's sack counts it --
+   placed on a mobile by reset outside the skipped areas, and sellable.
+   The dungeons measure against these: dungeon_loot.c's ceilings (the
+   world's own best a dungeon piece is held under) and dungeon_compare.c's
+   gear scaling marks (median and best). */
 bool black_market_gear_candidate( OBJ_INDEX_DATA *pObj )
 {
     if ( !bm_gear_built )

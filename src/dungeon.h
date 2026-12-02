@@ -92,4 +92,79 @@ double    dungeon_gear_factor ( CHAR_DATA *ch );
    9). Wave A writes nothing; the public summary row is written anyway. */
 void      dungeon_log_event  ( int run_id, const char *kind, const char *fields );
 
+/* ------------------------- wave B: compare, gear scaling and the logs */
+/* dungeon_compare.c (section 6 and the gear scaling of section 2) and
+   dungeonlog.c (section 9). */
+
+/*
+ * An item's quality: a DQUALITY_ value, or -1 for anything that is not
+ * dungeon loot. The ONE accessor COMPARE, LOOK, the one-liners and the
+ * logs read; whoever makes loot (dungeon_loot.c) owns how it is kept and
+ * may change these two bodies only. Until that merge the mark is a
+ * placeholder: an extra description keyed DUNGEON_QUALITY_ED whose text
+ * is the number (saved with the object as any extra description is).
+ */
+#define DUNGEON_QUALITY_ED  "@quality"
+int         dungeon_item_quality     ( OBJ_DATA *obj );
+void        dungeon_item_set_quality ( OBJ_DATA *obj, int quality );
+const char *dungeon_quality_name     ( int quality );   /* "Rare" */
+
+/* What COMPARE measures, for dungeon_compare.c (gear_compare.c fills it:
+   the item on in place of what is in that slot, all else as it stands). */
+typedef struct gear_figures
+{
+    double melee, spell, toughness;     /* damage a round, mana, eff. hp */
+    double spell_share;                 /* 0..1 of the damage from spells */
+    int    hitroll, damroll, max_hit, max_mana, max_move;
+    int    average_ac, saving_throw;
+    int    stat[MAX_STATS];
+} GEAR_FIGURES;
+
+/* gear_compare.c: obj against what it would replace (the weaker of a
+   pair), or against the empty slot. False when it is worn nowhere. *worn
+   is the piece it replaces or NULL; *score is above zero for an upgrade
+   (COMPARE's verdict), *damage and *tough the fractional changes. */
+bool  gear_compare_figures   ( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA **worn,
+                               GEAR_FIGURES *a, GEAR_FIGURES *b, double *score,
+                               double *damage, double *tough, bool *usable );
+/* A character's weapon damage a round and toughness as they stand. */
+void  gear_char_figures      ( CHAR_DATA *ch, double *melee, double *toughness );
+/* COMPARE's Diablo layout for a dungeon item (do_compare calls it once it
+   has measured; false leaves today's layout). */
+bool  dungeon_compare_show   ( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
+                               const GEAR_FIGURES *a, const GEAR_FIGURES *b,
+                               double score, double damage, double tough,
+                               bool usable1, const char *why1 );
+/* LOOK and EXAMINE on a dungeon item (act_move.c). */
+void  dungeon_tooltip        ( CHAR_DATA *ch, OBJ_DATA *obj );
+/* "Upgrade: +9% damage per round over your longsword." on GET and when a
+   personal drop lands; nothing for an item you could not wear. */
+void  dungeon_upgrade_line   ( CHAR_DATA *ch, OBJ_DATA *obj );
+
+/* Gear scaling: the Gear Finder's score of a piece for a class (its
+   CLASS_WEIGHTS, read from tuning.dat's weights rows), of a character's
+   worn gear, and the median and best marks for a class and level. */
+double dungeon_item_score    ( OBJ_DATA *obj, int cls );
+double dungeon_gear_score    ( CHAR_DATA *ch, double *dungeon_part );
+void   dungeon_gear_marks    ( int cls, int level, double *median, double *best );
+/* key=value text of a member for the run and floor-gen rows: serial,
+   level, class, remorts, damage a round, toughness, score, marks, g. */
+void   dungeon_gear_fields   ( CHAR_DATA *ch, char *buf, size_t size );
+/* DUNGEON GEAR (staff): marks, scores and the factor. */
+void   dungeon_gear_staff    ( CHAR_DATA *ch, char *argument );
+
+/* The detail log (dungeonlog.c). A run's file is opened at its start and
+   closed at its end; test runs write under log/dungeons/test/. */
+void  dungeon_log_begin      ( int run_id, bool test );
+void  dungeon_log_finish     ( int run_id );
+void  dungeon_log_tick       ( void );      /* each tick: flush, gear rows */
+void  dungeon_log_item       ( int run_id, const char *kind, CHAR_DATA *owner,
+                               OBJ_DATA *obj, int source );
+void  dungeon_log_report     ( CHAR_DATA *ch, char *argument );   /* REPORT */
+void  dungeon_log_simulate   ( CHAR_DATA *ch, char *argument );   /* SIMULATE */
+/* dungeon.c: a public row of log/dungeons.tsv, and the tuning in force. */
+void  dungeon_summary_row    ( const char *kind, int run_id, const char *fields );
+const struct dungeon_tuning *dungeon_tuning_now  ( void );
+const struct dtune_table    *dungeon_tuning_table( void );
+
 #endif /* DUNGEON_H */

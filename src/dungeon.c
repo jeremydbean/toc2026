@@ -484,6 +484,9 @@ void dungeon_boot_recover( void )
                       *members != '\0' ? members : "-" );
             if ( !test )
                 dungeon_log_row( "end", id, fields );
+            dungeon_log_begin( id, test != 0 );     /* wave B: its detail file, closed */
+            dungeon_log_event( id, "end", fields );
+            dungeon_log_finish( id );
             dungeon_crashed_add( id, (long) current_time );
             closed++;
         }
@@ -1145,6 +1148,37 @@ static double dungeon_party_gear( DUNGEON_RUN *run )
     return URANGE( run->tune.gs_floor, sum, run->tune.gs_cap );
 }
 
+/* Wave B: the scale gear sets and each member's gear, onto a detail row
+   (dungeon_gear_fields: serial:level:class:remorts:dpr:toughness:score:
+   median:best:g). */
+static void dungeon_log_party_gear( DUNGEON_RUN *run, double gear, char *fields, size_t size )
+{
+    char one[320];
+    int i, shown = 0;
+    /* In thousandths, through integers: no double can overrun the row. */
+    double gf = URANGE( 0.0, gear, 1.0 );
+    long g = lround( gf * 1000.0 );
+    long hp = lround( URANGE( 0.0, 1.0 + run->tune.gs_hp * gf, 9.0 ) * 1000.0 );
+    long dmg = lround( URANGE( 0.0, 1.0 + run->tune.gs_dmg * gf, 9.0 ) * 1000.0 );
+
+    snprintf( one, sizeof(one), " g=%ld.%03ld hp_scale=%ld.%03ld dmg_scale=%ld.%03ld members=",
+              g / 1000, g % 1000, hp / 1000, hp % 1000, dmg / 1000, dmg % 1000 );
+    toc_strlcat( fields, one, size );
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *ch;
+
+        if ( !run->member[i].active || ( ch = dungeon_member_char( &run->member[i] ) ) == NULL )
+            continue;
+        dungeon_gear_fields( ch, one, sizeof(one) );
+        if ( shown++ > 0 )
+            toc_strlcat( fields, ",", size );
+        toc_strlcat( fields, one, size );
+    }
+    if ( shown == 0 )
+        toc_strlcat( fields, "-", size );
+}
+
 static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
                                    MOB_INDEX_DATA *look, ROOM_INDEX_DATA *room,
                                    int party, double gear )
@@ -1279,7 +1313,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
     int i, d, level, party = UMAX( 1, dungeon_active_count( run ) ), eligible[DLAYOUT_MAX_ROOMS];
     int neligible = 0, count, extra, placed = 0;
     double gear = dungeon_party_gear( run );
-    char fields[512];
+    char fields[2400];
 
     if ( f < 0 || f >= run->floors || fl->made )
         return false;
@@ -1433,6 +1467,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
               "traps=%d party=%d gear=%.2f layout=%08x", f + 1, level, fl->layout.count,
               fl->trash_total, fl->layout.vaults, fl->layout.shrines, fl->layout.traps, party,
               gear, dlayout_hash( &fl->layout ) );
+    dungeon_log_party_gear( run, gear, fields, sizeof(fields) );    /* wave B */
     dungeon_log_event( run->id, "floor-gen", fields );
 
     /* The band, rechecked as a warning only (section 2). */
@@ -1614,8 +1649,6 @@ static void dungeon_summary( DUNGEON_RUN *run, const char *reason )
     int qp = 0, i, floors = 0;
     double levels = 0.0;
 
-    if ( run->test )
-        return;
     party[0] = '\0';
     for ( i = 0; i < run->nmembers; i++ )
     {
@@ -1640,7 +1673,9 @@ static void dungeon_summary( DUNGEON_RUN *run, const char *reason )
               reason, run->seed, run->level_start, floors, run->floors,
               (long) ( current_time - run->started ), xp, qp, levels, party,
               run->tune_version, run->tune_hash, run->over_version, run->over_hash );
-    dungeon_log_row( "end", run->id, fields );
+    if ( !run->test )
+        dungeon_log_row( "end", run->id, fields );
+    dungeon_log_event( run->id, "end", fields );    /* wave B: the detail file too */
 }
 
 /* The run ends: everyone and every corpse to the hall, the floors freed. */
@@ -1669,6 +1704,7 @@ static void dungeon_collapse( DUNGEON_RUN *run, int why )
         }
     }
     dungeon_summary( run, dungeon_end_names[why] );
+    dungeon_log_finish( run->id );
     if ( run->test )
     {
         char buf[160];
@@ -1701,6 +1737,18 @@ static void dungeon_pay_qp( CHAR_DATA *ch, DUNGEON_MEMBER *m, int amount, const 
        achievements stay honest (design, section 7). */
     diary_quest_points( ch, granted );
     watch_log( ch, "dungeon quest points: %d (%s)", granted, why );
+    {
+        /* Wave B: the pay, in the run's detail file. */
+        DUNGEON_MEMBER *dm;
+        DUNGEON_RUN *qrun = dungeon_run_of( ch, &dm );
+        char fields[160];
+
+        if ( qrun != NULL )
+        {
+            snprintf( fields, sizeof(fields), "member=%d qp=%d why=%.60s", m->serial, granted, why );
+            dungeon_log_event( qrun->id, "qp", fields );
+        }
+    }
     snprintf( buf, sizeof(buf), "{0CYou earn %d quest point%s (%s).{00\n\r", granted,
               granted == 1 ? "" : "s", why );
     send_to_char( buf, ch );
@@ -1968,6 +2016,16 @@ bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
     if ( was_level < 50 )
         m->floor_levels[f] += paid;
     m->xp += accepted;
+    {
+        /* Wave B: what the kill paid (the floor and run rows add it up). */
+        char fields[160];
+
+        long tenk = lround( URANGE( 0.0, paid, 100.0 ) * 10000.0 );
+
+        snprintf( fields, sizeof(fields), "member=%d floor=%d xp=%ld levels=%ld.%04ld", m->serial,
+                  f + 1, accepted, tenk / 10000, tenk % 10000 );
+        dungeon_log_event( run->id, "xp", fields );
+    }
     progress_kill( gch, victim, xp, rested, accepted, members, 0 );
     diary_kill( gch, victim );
     return true;
@@ -2007,12 +2065,24 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
     fl = &run->floor[f];
     victim->dungeon_tag = 0;        /* counted once */
     {
-        /* Wave B: an ordinary enemy's drop for the member whose kill it
-           was, shared; a guardian's and the boss's one a member, owned. */
+        /* Wave B: the kill row, then an ordinary enemy's drop for the
+           member whose kill it was, shared; a guardian's and the boss's
+           one a member, owned. */
         CHAR_DATA *receiver = killer;
 
         if ( receiver != NULL && IS_NPC(receiver) && receiver->master != NULL )
             receiver = receiver->master;
+        {
+            /* Wave B: the kill, by the killer's serial. */
+            char fields[160];
+
+            snprintf( fields, sizeof(fields), "floor=%d role=%s level=%d hp=%d killer=%d",
+                      f + 1, role == DROLE_BOSS ? "boss" : role == DROLE_MINI ? "mini" : "trash",
+                      victim->level, victim->max_hit,
+                      receiver != NULL && receiver->pcdata != NULL && !is_staff( receiver )
+                      ? receiver->pcdata->serial : 0 );
+            dungeon_log_event( run->id, "kill", fields );
+        }
         if ( role == DROLE_BOSS || role == DROLE_MINI )
             dungeon_member_drops( run, f, role == DROLE_BOSS ? DLOOT_BOSS : DLOOT_MINI,
                                   victim, NULL );
@@ -2216,6 +2286,8 @@ void dungeon_login( CHAR_DATA *ch )
 void dungeon_update( void )
 {
     int i, f;
+
+    dungeon_log_tick();     /* wave B: detail files flushed, gear rows */
 
     for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
     {
@@ -2456,6 +2528,7 @@ static DUNGEON_RUN *dungeon_new_run( bool test, int level )
             run->started = current_time;
             run->limit_at = current_time + run->tune.limit_normal * 60;
             run->level_start = level;
+            dungeon_log_begin( run->id, test );     /* wave B: its detail file */
             {
                 DRNG r;
 
@@ -2575,6 +2648,7 @@ static void dungeon_start( CHAR_DATA *ch, bool test, int test_level )
             party[i]->pcdata->dungeon_cooldown = 0;
         }
         run->used = false;
+        dungeon_log_finish( run->id );
         send_to_char( "The stair is blocked by fallen stone; try again.\n\r", ch );
         return;
     }
@@ -2591,7 +2665,14 @@ static void dungeon_start( CHAR_DATA *ch, bool test, int test_level )
               run->tune_hash, run->over_version, run->over_hash );
     if ( !test )
         dungeon_log_row( "start", run->id, fields );
-    dungeon_log_event( run->id, "run", fields );
+    {
+        /* Wave B: the party in full, by serial, with its gear. */
+        char detail[2400];
+
+        snprintf( detail, sizeof(detail), "%s", fields );
+        dungeon_log_party_gear( run, dungeon_party_gear( run ), detail, sizeof(detail) );
+        dungeon_log_event( run->id, "run", detail );
+    }
     dungeon_journal_save();
 }
 
@@ -3299,6 +3380,14 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
        SCORE check the ceilings (dungeon_loot.c). */
     else if ( get_trust( ch ) >= L5 && dungeon_loot_staff( ch, arg, argument ) )
         ;
+    /* Wave B: the detail log and gear scaling (dungeonlog.c,
+       dungeon_compare.c). */
+    else if ( !str_cmp( arg, "report" ) )
+        dungeon_log_report( ch, argument );
+    else if ( !str_cmp( arg, "simulate" ) )
+        dungeon_log_simulate( ch, argument );
+    else if ( !str_cmp( arg, "gear" ) )
+        dungeon_gear_staff( ch, argument );
     else if ( !str_cmp( arg, "clear" ) )
     {
         /* The floor's creatures slain at once (no experience: a staff
@@ -3427,15 +3516,21 @@ const DTUNE_TABLE *dungeon_tune_table( void )
     return tune_effective;
 }
 
-double dungeon_gear_factor( CHAR_DATA *ch )
+/* dungeon_gear_factor is dungeon_compare.c's and dungeon_log_event
+   dungeonlog.c's (wave B). */
+
+/* For them: a public row, and the tuning in force. */
+void dungeon_summary_row( const char *kind, int run_id, const char *fields )
 {
-    UNUSED_PARAM(ch);
-    return 0.0;
+    dungeon_log_row( kind, run_id, fields );
 }
 
-void dungeon_log_event( int run_id, const char *kind, const char *fields )
+const DUNGEON_TUNING *dungeon_tuning_now( void )
 {
-    UNUSED_PARAM(run_id);
-    UNUSED_PARAM(kind);
-    UNUSED_PARAM(fields);
+    return &tune_now;
+}
+
+const DTUNE_TABLE *dungeon_tuning_table( void )
+{
+    return tune_effective;
 }

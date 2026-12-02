@@ -1,0 +1,1091 @@
+/*
+ * dungeon_compare.c -- the dungeons' Diablo-style comparison and their
+ * gear scaling (wiki/dungeon-design.md, sections 6 and 2; AGENTS.md,
+ * "Dungeons: wave B compare, scaling, logging").
+ *
+ * Comparison. A dungeon item -- one dungeon_item_quality() gives a
+ * quality -- shows a tooltip on LOOK and EXAMINE, a stat-by-stat COMPARE
+ * against what is worn in its slot, and a one-line verdict when it is
+ * picked up. Everything measured is gear_compare.c's (gear_compare_figures,
+ * the same damage a round and toughness COMPARE weighs); this file only
+ * lays it out. Three ways to read it:
+ *   - colour: the name in its quality's colour, a gain in the player's
+ *     BETTER colour and a loss in WORSE, an unchanged line dimmed;
+ *   - colour off: the same table, the quality as a [Rare] tag and each
+ *     change said "+2 better" or "-2 worse";
+ *   - SCREENREADER: a sentence a stat ("Hitroll 5 against 3, better by
+ *     2."), plain words, no table.
+ * The quality's colour is put on when the line is drawn, never stored in
+ * the item's name, so colour off and screen readers never see it.
+ *
+ * Gear scaling. A member's worn gear is scored with the Gear Finder's
+ * model (webadmin/server.py gear_item_score, its CLASS_WEIGHTS read from
+ * tuning.dat's weights rows) under their own class, and placed between
+ * two marks for that class and level: the median world gear (the median
+ * score, slot by slot, of the pieces mobiles carry by reset within five
+ * levels below -- ten if five hold none) and the best (the top of the
+ * same). g = (score - median) / (best - median), clamped to 0..1.
+ * dungeon.c scales each floor's enemies by the party's mean g.
+ */
+#if defined(macintosh)
+#include <types.h>
+#else
+#include <sys/types.h>
+#endif
+#include <ctype.h>
+#include <limits.h>
+#include <math.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+#include "merc.h"
+#include "interp.h"
+#include "dungeon.h"
+#include "dungeon_rules.h"
+#include "db.h"
+
+#define DQ_EVEN         0.005   /* as COMPARE: under half a percent is a tie */
+#define DQ_GOOD         "{11"   /* COL_BETTER */
+#define DQ_BAD          "{12"   /* COL_WORSE */
+#define DQ_HI           "{09"   /* COL_HIGHLIGHT */
+#define DQ_OFF          "{00"
+
+/* ================================================== the quality mark */
+
+int dungeon_item_quality( OBJ_DATA *obj )
+{
+    EXTRA_DESCR_DATA *ed;
+
+    if ( obj == NULL )
+        return -1;
+    for ( ed = obj->extra_descr; ed != NULL; ed = ed->next )
+        if ( ed->keyword != NULL && !strcmp( ed->keyword, DUNGEON_QUALITY_ED )
+        &&   ed->description != NULL
+        &&   ed->description[0] >= '0' && ed->description[0] <= '5' )
+            return ed->description[0] - '0';
+    return -1;
+}
+
+void dungeon_item_set_quality( OBJ_DATA *obj, int quality )
+{
+    EXTRA_DESCR_DATA *ed, *prev = NULL;
+    char text[4];
+
+    if ( obj == NULL )
+        return;
+    for ( ed = obj->extra_descr; ed != NULL; prev = ed, ed = ed->next )
+        if ( ed->keyword != NULL && !strcmp( ed->keyword, DUNGEON_QUALITY_ED ) )
+            break;
+    if ( quality < DQUALITY_JUNK || quality > DQUALITY_LEGENDARY )
+    {
+        if ( ed != NULL )
+        {
+            if ( prev == NULL )
+                obj->extra_descr = ed->next;
+            else
+                prev->next = ed->next;
+            extra_descr_release( ed );
+        }
+        return;
+    }
+    snprintf( text, sizeof(text), "%d", quality );
+    if ( ed == NULL )
+    {
+        ed = extra_descr_new();
+        ed->keyword = str_dup( DUNGEON_QUALITY_ED );
+        ed->next = obj->extra_descr;
+        obj->extra_descr = ed;
+    }
+    else
+        free_string( ed->description );
+    ed->description = str_dup( text );
+}
+
+const char *dungeon_quality_name( int quality )
+{
+    static const char *const names[] =
+        { "Junk", "Common", "Magic", "Rare", "Epic", "Legendary" };
+
+    return quality >= 0 && quality <= DQUALITY_LEGENDARY ? names[quality] : "Ordinary";
+}
+
+/* ======================================================== how it reads */
+
+typedef enum { DQ_MODE_COLOUR, DQ_MODE_PLAIN, DQ_MODE_READER } DQ_MODE;
+
+static DQ_MODE dq_mode( CHAR_DATA *ch )
+{
+    if ( ch->pcdata != NULL && ch->pcdata->screenreader )
+        return DQ_MODE_READER;
+    if ( !color_is_enabled( ch ) || ( ch->desc != NULL && !ch->desc->color ) )
+        return DQ_MODE_PLAIN;
+    return DQ_MODE_COLOUR;
+}
+
+/* The quality's colour, as a raw escape (no category holds it), only for
+   a player who sees colour: grey, white, blue, yellow, purple, orange. */
+static const char *dq_colour( CHAR_DATA *ch, int quality )
+{
+    static const char *const escape[] =
+        { "\x1b[90m", "\x1b[97m", "\x1b[94m", "\x1b[93m", "\x1b[95m", "\x1b[38;5;208m" };
+    const DESCRIPTOR_DATA *d = ch->desc;
+
+    if ( dq_mode( ch ) != DQ_MODE_COLOUR || quality < 0 || quality > DQUALITY_LEGENDARY )
+        return "";
+    /* A client that said it has no 256 colours gets brown for orange. */
+    if ( quality == DQUALITY_LEGENDARY && d != NULL && d->client_mtts_known
+    &&   ( d->client_mtts & ( 8 | 256 ) ) == 0 )
+        return "\x1b[33m";
+    return escape[quality];
+}
+
+static const char *dq_reset( CHAR_DATA *ch, int quality )
+{
+    return *dq_colour( ch, quality ) != '\0' ? color_reset_code() : "";
+}
+
+static const char *dq_dim( CHAR_DATA *ch )
+{
+    return dq_mode( ch ) == DQ_MODE_COLOUR ? "\x1b[90m" : "";
+}
+
+/* A piece's name as it should be read: in its colour, or with its tag. */
+static void dq_name( CHAR_DATA *ch, OBJ_DATA *obj, char *out, size_t size )
+{
+    int q = dungeon_item_quality( obj );
+    const char *name = obj->short_descr != NULL ? obj->short_descr : "something";
+
+    if ( q < 0 )
+        snprintf( out, size, "%s", name );
+    else if ( dq_mode( ch ) == DQ_MODE_COLOUR )
+        snprintf( out, size, "%s%s%s", dq_colour( ch, q ), name, dq_reset( ch, q ) );
+    else if ( dq_mode( ch ) == DQ_MODE_PLAIN )
+        snprintf( out, size, "%s [%s]", name, dungeon_quality_name( q ) );
+    else
+        snprintf( out, size, "%s", name );
+}
+
+/* A number with a fixed count of decimals, printed through integers so
+   no double can run past the buffer. */
+static const char *dq_fix( char *buf, size_t size, double v, int places )
+{
+    long long n;
+    long long whole, part;
+    const char *sign;
+
+    if ( v != v )
+        v = 0.0;
+    v = URANGE( -1e12, v, 1e12 );
+    places = URANGE( 0, places, 3 );
+    n = llround( v * ( places == 0 ? 1.0 : places == 1 ? 10.0 : places == 2 ? 100.0 : 1000.0 ) );
+    sign = n < 0 ? "-" : "";
+    if ( n < 0 )
+        n = -n;
+    switch ( places )
+    {
+    case 0:
+        snprintf( buf, size, "%s%lld", sign, n );
+        break;
+    case 1:
+        whole = n / 10;
+        part = n % 10;
+        snprintf( buf, size, "%s%lld.%01lld", sign, whole, part );
+        break;
+    case 2:
+        whole = n / 100;
+        part = n % 100;
+        snprintf( buf, size, "%s%lld.%02lld", sign, whole, part );
+        break;
+    default:
+        whole = n / 1000;
+        part = n % 1000;
+        snprintf( buf, size, "%s%lld.%03lld", sign, whole, part );
+        break;
+    }
+    return buf;
+}
+
+/* =================================================== a piece's numbers */
+
+enum
+{
+    DS_DICE,            /* weapon: average damage, in tenths */
+    DS_HITROLL, DS_DAMROLL, DS_ARMOUR, DS_HP, DS_MANA, DS_MOVE,
+    DS_STR, DS_INT, DS_WIS, DS_DEX, DS_CON, DS_SAVES,
+    DS_MAX
+};
+
+static const char *const ds_label[DS_MAX] =
+{
+    "Damage", "Hitroll", "Damroll", "Armour", "Hit points", "Mana", "Moves",
+    "Strength", "Intelligence", "Wisdom", "Dexterity", "Constitution", "Saves"
+};
+
+typedef struct dq_sheet
+{
+    int  v[DS_MAX];
+    int  dice_n, dice_s;
+    bool weapon;
+} DQ_SHEET;
+
+static void dq_sheet_add( DQ_SHEET *s, const AFFECT_DATA *paf )
+{
+    for ( ; paf != NULL; paf = paf->next )
+        switch ( paf->location )
+        {
+        case APPLY_HITROLL:  s->v[DS_HITROLL] += paf->modifier; break;
+        case APPLY_DAMROLL:  s->v[DS_DAMROLL] += paf->modifier; break;
+        case APPLY_AC:       s->v[DS_ARMOUR] -= paf->modifier; break;
+        case APPLY_HIT:      s->v[DS_HP] += paf->modifier; break;
+        case APPLY_MANA:     s->v[DS_MANA] += paf->modifier; break;
+        case APPLY_MOVE:     s->v[DS_MOVE] += paf->modifier; break;
+        case APPLY_STR:      s->v[DS_STR] += paf->modifier; break;
+        case APPLY_INT:      s->v[DS_INT] += paf->modifier; break;
+        case APPLY_WIS:      s->v[DS_WIS] += paf->modifier; break;
+        case APPLY_DEX:      s->v[DS_DEX] += paf->modifier; break;
+        case APPLY_CON:      s->v[DS_CON] += paf->modifier; break;
+        case APPLY_SAVING_PARA: case APPLY_SAVING_ROD: case APPLY_SAVING_PETRI:
+        case APPLY_SAVING_BREATH: case APPLY_SAVING_SPELL:
+                             s->v[DS_SAVES] += paf->modifier; break;
+        default: break;
+        }
+}
+
+static void dq_sheet( OBJ_DATA *obj, DQ_SHEET *s )
+{
+    memset( s, 0, sizeof(*s) );
+    if ( obj == NULL )
+        return;
+    dq_sheet_add( s, obj->affected );
+    if ( !obj->enchanted && obj->pIndexData != NULL )
+        dq_sheet_add( s, obj->pIndexData->affected );
+    if ( obj->item_type == ITEM_WEAPON )
+    {
+        s->weapon = true;
+        s->dice_n = obj->value[1];
+        s->dice_s = obj->value[2];
+        s->v[DS_DICE] = obj->value[1] * ( obj->value[2] + 1 ) * 10 / 2;
+    }
+    if ( obj->item_type == ITEM_ARMOR )
+        s->v[DS_ARMOUR] += ( obj->value[0] + obj->value[1] + obj->value[2]
+                           + obj->value[3] ) / 4;
+}
+
+/* Saves are better lower; everything else higher. */
+static int dq_gain( int stat, int a, int b )
+{
+    return stat == DS_SAVES ? b - a : a - b;
+}
+
+static void dq_value_text( int stat, const DQ_SHEET *s, char *out, size_t size )
+{
+    if ( stat == DS_DICE )
+    {
+        if ( !s->weapon )
+            snprintf( out, size, "-" );
+        else
+            snprintf( out, size, "%dd%d %d.%d", s->dice_n, s->dice_s, s->v[DS_DICE] / 10,
+                      s->v[DS_DICE] % 10 );
+    }
+    else
+        snprintf( out, size, "%d", s->v[stat] );
+}
+
+/* "2" or "2.5": a change, without its sign. */
+static void dq_change_text( int stat, int gain, char *out, size_t size )
+{
+    int g = abs( gain );
+
+    if ( stat == DS_DICE )
+        snprintf( out, size, "%d.%d", g / 10, g % 10 );
+    else
+        snprintf( out, size, "%d", g );
+}
+
+/* ============================================================ tooltip */
+
+void dungeon_tooltip( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    char buf[MAX_STRING_LENGTH], name[MAX_INPUT_LENGTH], val[64];
+    DQ_SHEET s;
+    EXTRA_DESCR_DATA *ed;
+    int q = dungeon_item_quality( obj ), i;
+    DQ_MODE mode;
+
+    if ( ch == NULL || IS_NPC(ch) || obj == NULL || q < 0 )
+        return;
+    mode = dq_mode( ch );
+    dq_sheet( obj, &s );
+    dq_name( ch, obj, name, sizeof(name) );
+    if ( mode == DQ_MODE_READER )
+        snprintf( buf, sizeof(buf), "%s: a %s %s of item level %d.\n\r", obj->short_descr,
+                  dungeon_quality_name( q ), item_type_name( obj ), obj->level );
+    else
+        snprintf( buf, sizeof(buf), "%s\n\r%s %s, item level %d\n\r", name,
+                  dungeon_quality_name( q ), item_type_name( obj ), obj->level );
+    send_to_char( buf, ch );
+    for ( i = 0; i < DS_MAX; i++ )
+    {
+        if ( i == DS_DICE )
+        {
+            if ( !s.weapon )
+                continue;
+            snprintf( buf, sizeof(buf), mode == DQ_MODE_READER
+                      ? "Damage %dd%d, %d.%d on average.\n\r" : "  Damage        %dd%d (average %d.%d)\n\r",
+                      s.dice_n, s.dice_s, s.v[DS_DICE] / 10, s.v[DS_DICE] % 10 );
+        }
+        else if ( s.v[i] == 0 )
+            continue;
+        else if ( mode == DQ_MODE_READER )
+            snprintf( buf, sizeof(buf), "%s %+d.\n\r", ds_label[i], s.v[i] );
+        else
+        {
+            snprintf( val, sizeof(val), "%+d", s.v[i] );
+            snprintf( buf, sizeof(buf), "  %-13s %s\n\r", ds_label[i], val );
+        }
+        send_to_char( buf, ch );
+    }
+    if ( obj->item_type == ITEM_WEAPON && obj->value[4] != 0 )
+    {
+        snprintf( buf, sizeof(buf), mode == DQ_MODE_READER ? "Weapon flags: %s.\n\r"
+                  : "  Weapon flags  %s\n\r", weapon_bit_name( obj->value[4] ) );
+        send_to_char( buf, ch );
+    }
+    /* Sockets, gems and the legendary power are dungeon_loot.c's to add
+       here; the history line is an extra description (section 4). */
+    for ( ed = obj->extra_descr; ed != NULL; ed = ed->next )
+        if ( ed->keyword != NULL && !str_cmp( ed->keyword, "provenance" )
+        &&   ed->description != NULL )
+        {
+            snprintf( buf, sizeof(buf), "%s%.400s%s", dq_dim( ch ), ed->description,
+                      *dq_dim( ch ) != '\0' ? color_reset_code() : "" );
+            send_to_char( buf, ch );
+            if ( strchr( ed->description, '\n' ) == NULL )
+                send_to_char( "\n\r", ch );
+        }
+}
+
+/* ============================================================ COMPARE */
+
+static void dq_overall( CHAR_DATA *ch, const GEAR_FIGURES *a, const GEAR_FIGURES *b,
+                        double score, double damage, double tough, char *out, size_t size )
+{
+    char part[160], num[32];
+    int armour = b->average_ac - a->average_ac;     /* lower AC is more armour */
+    bool reader = dq_mode( ch ) == DQ_MODE_READER, any = false;
+
+    snprintf( out, size, "Overall: " );
+    if ( fabs( damage ) >= DQ_EVEN )
+    {
+        dq_fix( num, sizeof(num), fabs( damage ) * 100.0, 0 );
+        if ( reader )
+            snprintf( part, sizeof(part), "%s percent %s damage per round", num,
+                      damage > 0 ? "more" : "less" );
+        else
+            snprintf( part, sizeof(part), "%c%s%% damage per round", damage > 0 ? '+' : '-', num );
+        toc_strlcat( out, part, size );
+        any = true;
+    }
+    if ( armour != 0 )
+    {
+        if ( reader )
+            snprintf( part, sizeof(part), "%s%d %s armour", any ? ", " : "", abs( armour ),
+                      armour > 0 ? "more" : "less" );
+        else
+            snprintf( part, sizeof(part), "%s%+d armour", any ? ", " : "", armour );
+        toc_strlcat( out, part, size );
+        any = true;
+    }
+    if ( fabs( tough ) >= DQ_EVEN )
+    {
+        dq_fix( num, sizeof(num), fabs( tough ) * 100.0, 0 );
+        snprintf( part, sizeof(part), "%s%s%s %s", any ? ", " : "", num,
+                  reader ? " percent" : "%", tough > 0 ? "tougher" : "less tough" );
+        toc_strlcat( out, part, size );
+        any = true;
+    }
+    if ( !any )
+        toc_strlcat( out, "nothing that counts changes", size );
+    if ( score > DQ_EVEN )
+        snprintf( part, sizeof(part), ": %san upgrade%s.\n\r", reader ? "" : DQ_GOOD,
+                  reader ? "" : DQ_OFF );
+    else if ( score < -DQ_EVEN )
+        snprintf( part, sizeof(part), ": %snot an upgrade%s.\n\r", reader ? "" : DQ_BAD,
+                  reader ? "" : DQ_OFF );
+    else
+        snprintf( part, sizeof(part), ": no real difference.\n\r" );
+    toc_strlcat( out, part, size );
+}
+
+bool dungeon_compare_show( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
+                           const GEAR_FIGURES *a, const GEAR_FIGURES *b,
+                           double score, double damage, double tough,
+                           bool usable1, const char *why1 )
+{
+    char buf[MAX_STRING_LENGTH], name[MAX_INPUT_LENGTH], va[64], vb[64], change[64];
+    DQ_SHEET sa, sb;
+    DQ_MODE mode;
+    int i, q1, q2;
+
+    if ( ch == NULL || IS_NPC(ch) || obj1 == NULL )
+        return false;
+    mode = dq_mode( ch );
+    q1 = dungeon_item_quality( obj1 );
+    q2 = obj2 != NULL ? dungeon_item_quality( obj2 ) : -1;
+    dq_sheet( obj1, &sa );
+    dq_sheet( obj2, &sb );
+
+    /* Who is who. */
+    dq_name( ch, obj1, name, sizeof(name) );
+    if ( mode == DQ_MODE_READER )
+        snprintf( buf, sizeof(buf), "A: %s, %s%sitem level %d.\n\r", obj1->short_descr,
+                  q1 >= 0 ? dungeon_quality_name( q1 ) : "", q1 >= 0 ? ", " : "", obj1->level );
+    else
+        snprintf( buf, sizeof(buf), DQ_HI "A)" DQ_OFF " %s%s%s, item level %d\n\r", name,
+                  mode == DQ_MODE_COLOUR && q1 >= 0 ? " -- " : "",
+                  mode == DQ_MODE_COLOUR && q1 >= 0 ? dungeon_quality_name( q1 ) : "",
+                  obj1->level );
+    send_to_char( buf, ch );
+    if ( obj2 == NULL )
+        snprintf( buf, sizeof(buf), mode == DQ_MODE_READER
+                  ? "B: nothing; the slot is empty.\n\r"
+                  : DQ_HI "B)" DQ_OFF " nothing -- the slot is empty\n\r" );
+    else
+    {
+        dq_name( ch, obj2, name, sizeof(name) );
+        if ( mode == DQ_MODE_READER )
+            snprintf( buf, sizeof(buf), "B: %s, %s%s%s.\n\r", obj2->short_descr,
+                      q2 >= 0 ? dungeon_quality_name( q2 ) : "", q2 >= 0 ? ", " : "",
+                      obj2->wear_loc != WEAR_NONE ? "which you wear now" : "which you carry" );
+        else
+            snprintf( buf, sizeof(buf), DQ_HI "B)" DQ_OFF " %s%s%s, item level %d%s\n\r", name,
+                      mode == DQ_MODE_COLOUR && q2 >= 0 ? " -- " : "",
+                      mode == DQ_MODE_COLOUR && q2 >= 0 ? dungeon_quality_name( q2 ) : "",
+                      obj2->level, obj2->wear_loc != WEAR_NONE ? " (worn)" : "" );
+    }
+    send_to_char( buf, ch );
+    if ( mode != DQ_MODE_READER )
+        send_to_char( "                       " DQ_HI "A" DQ_OFF "            " DQ_HI "B" DQ_OFF
+                      "\n\r", ch );
+
+    /* A line a stat either of them has. */
+    for ( i = 0; i < DS_MAX; i++ )
+    {
+        int gain;
+
+        if ( i == DS_DICE ? !sa.weapon && !sb.weapon : sa.v[i] == 0 && sb.v[i] == 0 )
+            continue;
+        gain = dq_gain( i, sa.v[i], sb.v[i] );
+        dq_value_text( i, &sa, va, sizeof(va) );
+        dq_value_text( i, &sb, vb, sizeof(vb) );
+        dq_change_text( i, gain, change, sizeof(change) );
+        if ( mode == DQ_MODE_READER )
+        {
+            if ( i == DS_DICE )
+                snprintf( buf, sizeof(buf), "Average damage %s against %s", va, vb );
+            else
+                snprintf( buf, sizeof(buf), "%s %s against %s", ds_label[i], va, vb );
+            toc_strlcat( buf, gain > 0 ? ", better by " : gain < 0 ? ", worse by " : ", the same",
+                         sizeof(buf) );
+            if ( gain != 0 )
+                toc_strlcat( buf, change, sizeof(buf) );
+            toc_strlcat( buf, ".\n\r", sizeof(buf) );
+        }
+        else if ( gain == 0 )
+            snprintf( buf, sizeof(buf), "%s  %-13s %12s %12s   same%s\n\r", dq_dim( ch ),
+                      ds_label[i], va, vb, *dq_dim( ch ) != '\0' ? DQ_OFF : "" );
+        else if ( mode == DQ_MODE_COLOUR )
+            snprintf( buf, sizeof(buf), "  %-13s %12s %12s   %s%c%s" DQ_OFF "\n\r", ds_label[i],
+                      va, vb, gain > 0 ? DQ_GOOD : DQ_BAD, gain > 0 ? '+' : '-', change );
+        else
+            snprintf( buf, sizeof(buf), "  %-13s %12s %12s   %c%s %s\n\r", ds_label[i], va, vb,
+                      gain > 0 ? '+' : '-', change, gain > 0 ? "better" : "worse" );
+        send_to_char( buf, ch );
+    }
+
+    dq_overall( ch, a, b, score, damage, tough, buf, sizeof(buf) );
+    send_to_char( buf, ch );
+    if ( !usable1 )
+    {
+        snprintf( buf, sizeof(buf), "%sYou cannot wear A yet%s (%s).\n\r",
+                  mode == DQ_MODE_READER ? "" : DQ_BAD, mode == DQ_MODE_READER ? "" : DQ_OFF,
+                  why1 != NULL && why1[0] != '\0' ? why1 : "not now" );
+        send_to_char( buf, ch );
+    }
+    return true;
+}
+
+void dungeon_upgrade_line( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    GEAR_FIGURES a, b;
+    OBJ_DATA *worn = NULL;
+    double score, damage, tough, measure;
+    char buf[MAX_STRING_LENGTH], name[MAX_INPUT_LENGTH], num[32];
+    const char *what;
+    bool usable, reader;
+
+    if ( ch == NULL || IS_NPC(ch) || obj == NULL || dungeon_item_quality( obj ) < 0
+    ||   obj->carried_by != ch
+    ||   !gear_compare_figures( ch, obj, &worn, &a, &b, &score, &damage, &tough, &usable )
+    ||   !usable )
+        return;
+    reader = dq_mode( ch ) == DQ_MODE_READER;
+    /* The measure that moved most says it. */
+    if ( fabs( damage ) >= DQ_EVEN && ( fabs( damage ) >= fabs( tough ) || fabs( tough ) < DQ_EVEN ) )
+    {
+        measure = damage;
+        what = "damage per round";
+    }
+    else
+    {
+        measure = tough;
+        what = "toughness";
+    }
+    dq_fix( num, sizeof(num), fabs( measure ) * 100.0, 0 );
+    if ( worn != NULL )
+        dq_name( ch, worn, name, sizeof(name) );
+    else
+        snprintf( name, sizeof(name), "an empty slot" );
+    if ( score > DQ_EVEN )
+        snprintf( buf, sizeof(buf), "%sUpgrade:%s %c%s%s %s over %s.\n\r", reader ? "" : DQ_GOOD,
+                  reader ? "" : DQ_OFF, measure >= 0 ? '+' : '-', num, reader ? " percent" : "%",
+                  what, name );
+    else if ( score < -DQ_EVEN )
+        snprintf( buf, sizeof(buf), "%sNot an upgrade:%s %c%s%s %s over %s.\n\r",
+                  reader ? "" : DQ_BAD, reader ? "" : DQ_OFF, measure >= 0 ? '+' : '-', num,
+                  reader ? " percent" : "%", what, name );
+    else
+        snprintf( buf, sizeof(buf), "About the same as %s.\n\r", name );
+    send_to_char( buf, ch );
+}
+
+/* ====================================================== gear scaling */
+
+/* The Gear Finder's slots, by the order WEAR puts a piece (server.py,
+   GEAR_WEAR_ORDER); the light by type. */
+enum
+{
+    DG_LIGHT, DG_FINGER, DG_NECK, DG_BODY, DG_HEAD, DG_LEGS, DG_FEET, DG_HANDS,
+    DG_ARMS, DG_ABOUT, DG_WAIST, DG_WRIST, DG_SHIELD, DG_WIELD, DG_HOLD,
+    DG_MAX
+};
+
+static const char *const dg_name[DG_MAX] =
+{
+    "light", "finger", "neck", "body", "head", "legs", "feet", "hands", "arms", "about",
+    "waist", "wrist", "shield", "wield", "hold"
+};
+
+#define DG_LEVELS   ( LEVEL_HERO + 9 )       /* 0..59 */
+
+typedef struct dg_weights
+{
+    double hitroll, damroll, str, dex, con, intel, wis, hp, mana, saves;
+    double armour, dice;        /* weights.all: armour 1, weapon_dice 0.5x_damroll */
+    bool   known;
+} DG_WEIGHTS;
+
+static DG_WEIGHTS dg_weights[MAX_CLASS];
+static double dg_median[MAX_CLASS][DG_MAX][DG_LEVELS];
+static double dg_best[MAX_CLASS][DG_MAX][DG_LEVELS];
+static int    dg_median_vnum[MAX_CLASS][DG_MAX][DG_LEVELS];
+static int    dg_best_vnum[MAX_CLASS][DG_MAX][DG_LEVELS];
+static uint32_t dg_built_hash;
+static bool   dg_built;
+
+static void dg_ready( void );
+
+/* The slot a piece goes in, as the Gear Finder counts it, or -1. */
+static int dg_group_of( int item_type, int wear_flags )
+{
+    static const struct { int flag; int group; } order[] =
+    {
+        { ITEM_WEAR_FINGER, DG_FINGER }, { ITEM_WEAR_NECK, DG_NECK },
+        { ITEM_WEAR_BODY, DG_BODY }, { ITEM_WEAR_HEAD, DG_HEAD },
+        { ITEM_WEAR_LEGS, DG_LEGS }, { ITEM_WEAR_FEET, DG_FEET },
+        { ITEM_WEAR_HANDS, DG_HANDS }, { ITEM_WEAR_ARMS, DG_ARMS },
+        { ITEM_WEAR_ABOUT, DG_ABOUT }, { ITEM_WEAR_WAIST, DG_WAIST },
+        { ITEM_WEAR_WRIST, DG_WRIST }, { ITEM_WEAR_SHIELD, DG_SHIELD },
+        { ITEM_WIELD, DG_WIELD }, { ITEM_HOLD, DG_HOLD },
+    };
+    size_t i;
+
+    if ( item_type == ITEM_LIGHT )
+        return DG_LIGHT;
+    for ( i = 0; i < sizeof(order) / sizeof(order[0]); i++ )
+        if ( IS_SET( wear_flags, order[i].flag ) )
+        {
+            /* Only weapons are wielded, and a weapon goes nowhere else. */
+            if ( ( order[i].group == DG_WIELD ) != ( item_type == ITEM_WEAPON ) )
+                return -1;
+            return order[i].group;
+        }
+    return -1;
+}
+
+static int dg_group_of_wear( int wear_loc, const OBJ_DATA *obj )
+{
+    switch ( wear_loc )
+    {
+    case WEAR_LIGHT:    return DG_LIGHT;
+    case WEAR_FINGER_L: case WEAR_FINGER_R: return DG_FINGER;
+    case WEAR_NECK_1:   case WEAR_NECK_2:   return DG_NECK;
+    case WEAR_BODY:     return DG_BODY;
+    case WEAR_HEAD:     return DG_HEAD;
+    case WEAR_LEGS:     return DG_LEGS;
+    case WEAR_FEET:     return DG_FEET;
+    case WEAR_HANDS:    return DG_HANDS;
+    case WEAR_ARMS:     return DG_ARMS;
+    /* A second weapon held there (SECONDARY) is weighed as a weapon. */
+    case WEAR_SHIELD:   return obj != NULL && obj->item_type == ITEM_WEAPON ? DG_WIELD : DG_SHIELD;
+    case WEAR_ABOUT:    return DG_ABOUT;
+    case WEAR_WAIST:    return DG_WAIST;
+    case WEAR_WRIST_L:  case WEAR_WRIST_R:  return DG_WRIST;
+    case WEAR_WIELD:    return DG_WIELD;
+    case WEAR_HOLD:     return DG_HOLD;
+    default:            return -1;
+    }
+}
+
+/* How many of a group one wears. */
+static int dg_count( int group )
+{
+    return group == DG_FINGER || group == DG_NECK || group == DG_WRIST ? 2 : 1;
+}
+
+/* Monks fight with their fists: no weapon in their marks or their score
+   (section 5: never a weapon for a monk). */
+static bool dg_skipped( int cls, int group )
+{
+    return cls == CLASS_MONK && group == DG_WIELD;
+}
+
+/* The weights rows of the tuning in force (tuning.dat mirrors
+   CLASS_WEIGHTS; a test holds them equal). */
+static void dg_read_weights( void )
+{
+    const DTUNE_TABLE *t = dungeon_tuning_table();
+    const DTUNE_ROW *all;
+    double armour = 1.0, dice = 0.5;
+    int c, k;
+
+    memset( dg_weights, 0, sizeof(dg_weights) );
+    if ( t == NULL )
+        return;
+    if ( ( all = dtune_find( t, "weights.all" ) ) != NULL )
+        for ( k = 0; k + 1 < all->ntok; k += 2 )
+        {
+            if ( !strcmp( all->tok[k], "armour" ) )
+                armour = atof( all->tok[k + 1] );
+            else if ( !strcmp( all->tok[k], "weapon_dice" ) )
+                dice = atof( all->tok[k + 1] );       /* "0.5x_damroll" */
+        }
+    for ( c = 0; c < MAX_CLASS; c++ )
+    {
+        char key[DTUNE_TOKEN];
+        const DTUNE_ROW *r;
+        DG_WEIGHTS *w = &dg_weights[c];
+
+        snprintf( key, sizeof(key), "weights.%.20s", class_table[c].name );
+        if ( ( r = dtune_find( t, key ) ) == NULL )
+            continue;
+        w->known = true;
+        w->armour = armour;
+        w->dice = dice;
+        for ( k = 0; k + 1 < r->ntok; k += 2 )
+        {
+            double v = atof( r->tok[k + 1] );
+            const char *n = r->tok[k];
+
+            if ( !strcmp( n, "hitroll" ) )      w->hitroll = v;
+            else if ( !strcmp( n, "damroll" ) ) w->damroll = v;
+            else if ( !strcmp( n, "str" ) )     w->str = v;
+            else if ( !strcmp( n, "dex" ) )     w->dex = v;
+            else if ( !strcmp( n, "con" ) )     w->con = v;
+            else if ( !strcmp( n, "int" ) )     w->intel = v;
+            else if ( !strcmp( n, "wis" ) )     w->wis = v;
+            else if ( !strcmp( n, "hp" ) )      w->hp = v;
+            else if ( !strcmp( n, "mana" ) )    w->mana = v;
+            else if ( !strcmp( n, "saves" ) )   w->saves = v;
+        }
+    }
+}
+
+static double dg_affects( const AFFECT_DATA *paf, const DG_WEIGHTS *w )
+{
+    double score = 0.0;
+
+    for ( ; paf != NULL; paf = paf->next )
+    {
+        switch ( paf->location )
+        {
+        case APPLY_HITROLL: score += paf->modifier * w->hitroll; break;
+        case APPLY_DAMROLL: score += paf->modifier * w->damroll; break;
+        case APPLY_STR:     score += paf->modifier * w->str; break;
+        case APPLY_DEX:     score += paf->modifier * w->dex; break;
+        case APPLY_CON:     score += paf->modifier * w->con; break;
+        case APPLY_INT:     score += paf->modifier * w->intel; break;
+        case APPLY_WIS:     score += paf->modifier * w->wis; break;
+        case APPLY_HIT:     score += paf->modifier * w->hp; break;
+        case APPLY_MANA:    score += paf->modifier * w->mana; break;
+        /* A save is better the lower it goes. */
+        case APPLY_SAVING_PARA: case APPLY_SAVING_ROD: case APPLY_SAVING_PETRI:
+        case APPLY_SAVING_BREATH: case APPLY_SAVING_SPELL:
+                            score -= paf->modifier * w->saves; break;
+        case APPLY_AC:      score -= paf->modifier * w->armour; break;
+        default: break;
+        }
+        /* What the piece grants while worn: haste is a swing a round,
+           sanctuary half of every blow (gear_item_score). */
+        if ( IS_SET( paf->bitvector, AFF_HASTE ) )
+            score += w->damroll * 10.0;
+        if ( IS_SET( paf->bitvector, AFF_SANCTUARY ) )
+            score += w->hp * 200.0;
+    }
+    return score;
+}
+
+/* gear_item_score (webadmin/server.py), in C. */
+static double dg_score( int item_type, const int *value, const AFFECT_DATA *own,
+                        const AFFECT_DATA *proto, int group, const DG_WEIGHTS *w )
+{
+    double score = dg_affects( own, w ) + dg_affects( proto, w );
+
+    if ( item_type == ITEM_WEAPON )
+        score += value[1] * ( value[2] + 1 ) / 2.0 * w->damroll * w->dice;
+    if ( item_type == ITEM_ARMOR )
+    {
+        int times = group == DG_BODY ? 3 : group == DG_HEAD || group == DG_LEGS
+                  || group == DG_ABOUT ? 2 : 1;
+
+        score += ( value[0] + value[1] + value[2] + value[3] ) / 4.0 * times;
+    }
+    return score;
+}
+
+double dungeon_item_score( OBJ_DATA *obj, int cls )
+{
+    int group;
+
+    if ( obj == NULL || cls < 0 || cls >= MAX_CLASS )
+        return 0.0;
+    dg_ready();
+    if ( !dg_weights[cls].known )
+        return 0.0;
+    group = obj->wear_loc != WEAR_NONE ? dg_group_of_wear( obj->wear_loc, obj )
+          : dg_group_of( obj->item_type, obj->wear_flags );
+    return dg_score( obj->item_type, obj->value, obj->affected,
+                     obj->enchanted || obj->pIndexData == NULL ? NULL : obj->pIndexData->affected,
+                     group, &dg_weights[cls] );
+}
+
+static double dg_index_score( OBJ_INDEX_DATA *p, int cls )
+{
+    return dg_score( p->item_type, p->value, p->affected, NULL,
+                     dg_group_of( p->item_type, p->wear_flags ), &dg_weights[cls] );
+}
+
+typedef struct dg_piece
+{
+    int    level, vnum;
+    double score;
+} DG_PIECE;
+
+static int dg_piece_cmp( const void *x, const void *y )
+{
+    const DG_PIECE *a = x, *b = y;
+
+    if ( a->score != b->score )
+        return a->score < b->score ? -1 : 1;
+    return a->vnum - b->vnum;
+}
+
+/* The marks for every class, slot and level, from the world's gear. */
+static void dg_build( void )
+{
+    DG_PIECE *pieces[DG_MAX], *window;
+    int npieces[DG_MAX], cap[DG_MAX];
+    int c, g, level, iHash;
+    const DTUNE_TABLE *t = dungeon_tuning_table();
+
+    dg_read_weights();
+    memset( dg_median, 0, sizeof(dg_median) );
+    memset( dg_best, 0, sizeof(dg_best) );
+    memset( dg_median_vnum, 0, sizeof(dg_median_vnum) );
+    memset( dg_best_vnum, 0, sizeof(dg_best_vnum) );
+    dg_built = true;
+    dg_built_hash = t != NULL ? dtune_hash( t ) : 0;
+    window = malloc( sizeof(DG_PIECE) * 4096 );
+    if ( window == NULL )
+        return;
+    for ( c = 0; c < MAX_CLASS; c++ )
+    {
+        if ( !dg_weights[c].known )
+            continue;
+        for ( g = 0; g < DG_MAX; g++ )
+        {
+            pieces[g] = NULL;
+            npieces[g] = cap[g] = 0;
+        }
+        /* Every piece a mobile carries or wears by reset that a player
+           can take and keep: the goblin's sack's rule (blackmarket.c). */
+        for ( iHash = 0; iHash < MAX_KEY_HASH; iHash++ )
+        {
+            OBJ_INDEX_DATA *p;
+
+            for ( p = obj_index_hash[iHash]; p != NULL; p = p->next )
+            {
+                if ( p->item_type != ITEM_ARMOR && p->item_type != ITEM_WEAPON
+                &&   p->item_type != ITEM_CLOTHING && p->item_type != ITEM_TREASURE
+                &&   p->item_type != ITEM_LIGHT )
+                    continue;
+                if ( ( g = dg_group_of( p->item_type, p->wear_flags ) ) < 0
+                ||   dg_skipped( c, g ) || p->level < 0 || p->level >= DG_LEVELS
+                ||   !black_market_gear_candidate( p ) )
+                    continue;
+                if ( npieces[g] == cap[g] )
+                {
+                    DG_PIECE *more = realloc( pieces[g], sizeof(DG_PIECE)
+                                              * (size_t) ( cap[g] = cap[g] * 2 + 64 ) );
+
+                    if ( more == NULL )
+                        continue;
+                    pieces[g] = more;
+                }
+                pieces[g][npieces[g]].level = p->level;
+                pieces[g][npieces[g]].vnum = p->vnum;
+                pieces[g][npieces[g]].score = dg_index_score( p, c );
+                npieces[g]++;
+            }
+        }
+        for ( g = 0; g < DG_MAX; g++ )
+        {
+            for ( level = 1; level < DG_LEVELS; level++ )
+            {
+                int width, n = 0, i;
+
+                for ( width = 5; width <= 10 && n == 0; width += 5 )
+                    for ( i = 0; i < npieces[g] && n < 4096; i++ )
+                        if ( pieces[g][i].level <= level && pieces[g][i].level >= level - width )
+                            window[n++] = pieces[g][i];
+                if ( n == 0 )
+                {
+                    /* Nothing near this level: the level below's marks. */
+                    dg_median[c][g][level] = dg_median[c][g][level - 1];
+                    dg_best[c][g][level] = dg_best[c][g][level - 1];
+                    dg_median_vnum[c][g][level] = dg_median_vnum[c][g][level - 1];
+                    dg_best_vnum[c][g][level] = dg_best_vnum[c][g][level - 1];
+                    continue;
+                }
+                qsort( window, (size_t) n, sizeof(DG_PIECE), dg_piece_cmp );
+                /* The lower middle: a real piece, so median gear exists. */
+                dg_median[c][g][level] = window[( n - 1 ) / 2].score;
+                dg_median_vnum[c][g][level] = window[( n - 1 ) / 2].vnum;
+                dg_best[c][g][level] = window[n - 1].score;
+                dg_best_vnum[c][g][level] = window[n - 1].vnum;
+            }
+            free( pieces[g] );
+        }
+    }
+    free( window );
+}
+
+/* Built the first time they are asked for (the world's resets are all in
+   by then), and again if the tuning's weights changed. */
+static void dg_ready( void )
+{
+    const DTUNE_TABLE *t = dungeon_tuning_table();
+
+    if ( !dg_built || ( t != NULL && dtune_hash( t ) != dg_built_hash ) )
+        dg_build();
+}
+
+void dungeon_gear_marks( int cls, int level, double *median, double *best )
+{
+    int g;
+
+    *median = *best = 0.0;
+    if ( cls < 0 || cls >= MAX_CLASS )
+        return;
+    dg_ready();
+    level = URANGE( 1, level, DG_LEVELS - 1 );
+    for ( g = 0; g < DG_MAX; g++ )
+        if ( !dg_skipped( cls, g ) )
+        {
+            *median += dg_median[cls][g][level] * dg_count( g );
+            *best += dg_best[cls][g][level] * dg_count( g );
+        }
+}
+
+double dungeon_gear_score( CHAR_DATA *ch, double *dungeon_part )
+{
+    OBJ_DATA *obj;
+    double sum = 0.0, part = 0.0;
+
+    if ( dungeon_part != NULL )
+        *dungeon_part = 0.0;
+    if ( ch == NULL || IS_NPC(ch) || ch->class < 0 || ch->class >= MAX_CLASS )
+        return 0.0;
+    dg_ready();
+    for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
+    {
+        int g;
+        double s;
+
+        if ( obj->wear_loc == WEAR_NONE
+        ||   ( g = dg_group_of_wear( obj->wear_loc, obj ) ) < 0 || dg_skipped( ch->class, g ) )
+            continue;
+        s = dg_score( obj->item_type, obj->value, obj->affected,
+                      obj->enchanted || obj->pIndexData == NULL ? NULL
+                      : obj->pIndexData->affected, g, &dg_weights[ch->class] );
+        sum += s;
+        if ( dungeon_item_quality( obj ) >= 0 )
+            part += s;
+    }
+    if ( dungeon_part != NULL )
+        *dungeon_part = part;
+    return sum;
+}
+
+double dungeon_gear_factor( CHAR_DATA *ch )
+{
+    double score, median, best;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->class < 0 || ch->class >= MAX_CLASS )
+        return 0.0;
+    score = dungeon_gear_score( ch, NULL );
+    dungeon_gear_marks( ch->class, ch->level, &median, &best );
+    if ( best - median <= 0.01 )
+        return 0.0;
+    return URANGE( 0.0, ( score - median ) / ( best - median ), 1.0 );
+}
+
+void dungeon_gear_fields( CHAR_DATA *ch, char *buf, size_t size )
+{
+    char dpr[32], tough[32], score[32], median[32], best[32], g[32];
+    double melee, toughness, s, m, b;
+
+    if ( ch == NULL || IS_NPC(ch) )
+    {
+        snprintf( buf, size, "-" );
+        return;
+    }
+    gear_char_figures( ch, &melee, &toughness );
+    s = dungeon_gear_score( ch, NULL );
+    dungeon_gear_marks( ch->class, ch->level, &m, &b );
+    snprintf( buf, size, "%d:%d:%s:%d:%s:%s:%s:%s:%s:%s",
+              ch->pcdata != NULL ? ch->pcdata->serial : 0, ch->level,
+              ch->class >= 0 && ch->class < MAX_CLASS ? class_table[ch->class].name : "?",
+              ch->pcdata != NULL ? ch->pcdata->num_remorts : 0,
+              dq_fix( dpr, sizeof(dpr), melee, 1 ), dq_fix( tough, sizeof(tough), toughness, 0 ),
+              dq_fix( score, sizeof(score), s, 1 ), dq_fix( median, sizeof(median), m, 1 ),
+              dq_fix( best, sizeof(best), b, 1 ),
+              dq_fix( g, sizeof(g), dungeon_gear_factor( ch ), 3 ) );
+}
+
+/* ========================================================= staff */
+
+static void dg_show_char( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    char buf[MAX_STRING_LENGTH], s[32], m[32], b[32], g[32], part[32];
+    double score, dpart, median, best;
+
+    score = dungeon_gear_score( victim, &dpart );
+    dungeon_gear_marks( victim->class, victim->level, &median, &best );
+    snprintf( buf, sizeof(buf), "%s (level %d %s): gear %s, median %s, best %s, g %s; "
+              "dungeon items %s of it.\n\r", victim->name, victim->level,
+              class_table[victim->class].name, dq_fix( s, sizeof(s), score, 1 ),
+              dq_fix( m, sizeof(m), median, 1 ), dq_fix( b, sizeof(b), best, 1 ),
+              dq_fix( g, sizeof(g), dungeon_gear_factor( victim ), 3 ),
+              dq_fix( part, sizeof(part), dpart, 1 ) );
+    send_to_char( buf, ch );
+}
+
+void dungeon_gear_staff( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH], a2[MAX_INPUT_LENGTH], a3[MAX_INPUT_LENGTH];
+    char buf[MAX_STRING_LENGTH], m[32], b[32];
+    CHAR_DATA *victim;
+    int cls, level, g, vnum;
+
+    argument = one_argument( argument, arg );
+    argument = one_argument( argument, a2 );
+    one_argument( argument, a3 );
+    if ( !str_cmp( arg, "marks" ) )
+    {
+        double median, best;
+
+        if ( ( cls = class_lookup( a2 ) ) < 0 || !parse_int( a3, 1, DG_LEVELS - 1, &level ) )
+        {
+            send_to_char( "DUNGEON GEAR MARKS <class> <level>.\n\r", ch );
+            return;
+        }
+        dg_ready();
+        snprintf( buf, sizeof(buf), "Marks for a level %d %s (slot: median [vnum], best [vnum]):\n\r",
+                  level, class_table[cls].name );
+        send_to_char( buf, ch );
+        for ( g = 0; g < DG_MAX; g++ )
+        {
+            if ( dg_skipped( cls, g ) )
+                continue;
+            snprintf( buf, sizeof(buf), "  %-7s x%d %8s [%d] %8s [%d]\n\r", dg_name[g], dg_count( g ),
+                      dq_fix( m, sizeof(m), dg_median[cls][g][level], 1 ),
+                      dg_median_vnum[cls][g][level],
+                      dq_fix( b, sizeof(b), dg_best[cls][g][level], 1 ),
+                      dg_best_vnum[cls][g][level] );
+            send_to_char( buf, ch );
+        }
+        dungeon_gear_marks( cls, level, &median, &best );
+        snprintf( buf, sizeof(buf), "Median %s, best %s.\n\r", dq_fix( m, sizeof(m), median, 1 ),
+                  dq_fix( b, sizeof(b), best, 1 ) );
+        send_to_char( buf, ch );
+        return;
+    }
+    if ( !str_cmp( arg, "score" ) )
+    {
+        OBJ_INDEX_DATA *p;
+
+        if ( !parse_int( a2, 1, INT_MAX, &vnum ) || ( p = get_obj_index( vnum ) ) == NULL
+        ||   ( cls = class_lookup( a3 ) ) < 0 )
+        {
+            send_to_char( "DUNGEON GEAR SCORE <vnum> <class>.\n\r", ch );
+            return;
+        }
+        dg_ready();
+        snprintf( buf, sizeof(buf), "Object %d for a %s: %s (slot %s).\n\r", vnum,
+                  class_table[cls].name, dq_fix( m, sizeof(m), dg_index_score( p, cls ), 2 ),
+                  dg_group_of( p->item_type, p->wear_flags ) >= 0
+                  ? dg_name[dg_group_of( p->item_type, p->wear_flags )] : "none" );
+        send_to_char( buf, ch );
+        return;
+    }
+    if ( !str_cmp( arg, "quality" ) )
+    {
+        /* Marks a carried piece with a quality, as dungeon_loot.c will:
+           for testing the layout on any item (0 junk .. 5 legendary, -1
+           takes the mark off). */
+        OBJ_DATA *obj;
+        int q;
+
+        if ( ( obj = get_obj_carry( ch, a2 ) ) == NULL || !parse_int( a3, -1, 5, &q ) )
+        {
+            send_to_char( "DUNGEON GEAR QUALITY <item> <-1..5>.\n\r", ch );
+            return;
+        }
+        dungeon_item_set_quality( obj, q );
+        snprintf( buf, sizeof(buf), "%s is now %s.\n\r", obj->short_descr,
+                  q < 0 ? "ordinary" : dungeon_quality_name( q ) );
+        send_to_char( buf, ch );
+        return;
+    }
+    if ( arg[0] == '\0' )
+        victim = ch;
+    else if ( ( victim = get_char_world( ch, arg ) ) == NULL || IS_NPC(victim) )
+    {
+        send_to_char( "DUNGEON GEAR [player], GEAR MARKS <class> <level>, GEAR SCORE <vnum> "
+                      "<class>, GEAR QUALITY <item> <n>.\n\r", ch );
+        return;
+    }
+    dg_show_char( ch, victim );
+}

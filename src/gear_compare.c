@@ -27,6 +27,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "magic.h"
+#include "dungeon.h"
 
 #define GEAR_TOUGH_WEIGHT   0.25    /* toughness, against damage at 1.0 */
 #define GEAR_EVEN           0.005   /* under half a percent is a tie */
@@ -2500,6 +2501,88 @@ void gear_consider_fight( CHAR_DATA *ch, CHAR_DATA *victim,
     *theirs = their + mine * my_burn;
 }
 
+/* ------------------------------------------------------------------ */
+/* Dungeons wave B (dungeon_compare.c): the same measures, outside      */
+/* ------------------------------------------------------------------ */
+
+static void gear_figures_of( const GEAR_PROFILE *profile,
+                             const GEAR_RESULT *result, GEAR_FIGURES *out )
+{
+    int i;
+
+    memset( out, 0, sizeof( *out ) );
+    out->melee = result->melee;
+    out->spell = result->spell;
+    out->toughness = result->toughness;
+    out->spell_share = profile->spell_share;
+    out->hitroll = result->hitroll;
+    out->damroll = result->damroll;
+    out->max_hit = result->max_hit;
+    out->max_mana = result->max_mana;
+    out->max_move = result->max_move;
+    out->average_ac = result->average_ac;
+    out->saving_throw = result->saving_throw;
+    for ( i = 0; i < MAX_STATS; i++ )
+        out->stat[i] = result->stat[i];
+}
+
+/* obj against what COMPARE <obj> would weigh it against. */
+bool gear_compare_figures( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA **worn,
+                           GEAR_FIGURES *a, GEAR_FIGURES *b, double *score,
+                           double *damage, double *tough, bool *usable )
+{
+    char why[MAX_INPUT_LENGTH];
+    GEAR_PROFILE profile;
+    GEAR_RESULT ra;
+    GEAR_RESULT rb;
+    OBJ_DATA *other;
+    int slot = WEAR_NONE;
+    int i;
+
+    if ( ch == NULL || IS_NPC( ch ) || obj == NULL )
+        return false;
+    gear_build_profile( ch, &profile );
+    other = gear_find_worn_match( ch, &profile, obj, false );
+    if ( other == NULL )
+    {
+        for ( i = 0; i < GEAR_SLOT_COUNT; i++ )
+            if ( get_eq_char( ch, gear_all_slots[i] ) == NULL
+                && gear_item_fits( obj, gear_all_slots[i] )
+                && !(gear_all_slots[i] == WEAR_SHIELD
+                     && obj->item_type == ITEM_WEAPON) )
+            {
+                slot = gear_all_slots[i];
+                break;
+            }
+    }
+    else
+        slot = gear_choose_slot( obj, other );
+    if ( slot == WEAR_NONE || other == obj )
+        return false;
+    gear_evaluate( ch, &profile, obj, other, slot, &ra, &rb );
+    gear_figures_of( &profile, &ra, a );
+    gear_figures_of( &profile, &rb, b );
+    *worn = other;
+    *score = gear_score( &profile, &ra, &rb, false );
+    *damage = gear_damage_change( &profile, &ra, &rb );
+    *tough = gear_tough_change( &ra, &rb );
+    *usable = gear_item_usable( ch, obj, slot, why, sizeof( why ) );
+    return true;
+}
+
+/* As gear_pc_round: the character as they stand. */
+void gear_char_figures( CHAR_DATA *ch, double *melee, double *toughness )
+{
+    GEAR_RESULT result;
+
+    *melee = 0.0;
+    *toughness = 0.0;
+    if ( ch == NULL || IS_NPC( ch ) )
+        return;
+    *melee = gear_pc_round( ch, NULL, &result );
+    *toughness = result.toughness;
+}
+
 static void gear_send_usage( CHAR_DATA *ch )
 {
     send_to_char( "COMPARE <item> [item]     A against B, or against what you wear\n\r", ch );
@@ -2631,6 +2714,23 @@ void do_compare( CHAR_DATA *ch, char *argument )
     usable1 = gear_item_usable( ch, obj1, slot, why1, sizeof( why1 ) );
     usable2 = obj2 == NULL
         || gear_item_usable( ch, obj2, slot, why2, sizeof( why2 ) );
+
+    /* Dungeons wave B: a dungeon item gets the Diablo layout
+       (dungeon_compare.c); every other piece keeps the one below. */
+    if ( dungeon_item_quality( obj1 ) >= 0
+        || (obj2 != NULL && dungeon_item_quality( obj2 ) >= 0) )
+    {
+        GEAR_FIGURES fa;
+        GEAR_FIGURES fb;
+
+        gear_figures_of( &profile, &a, &fa );
+        gear_figures_of( &profile, &b, &fb );
+        if ( dungeon_compare_show( ch, obj1, obj2, &fa, &fb,
+                gear_score( &profile, &a, &b, defense ),
+                gear_damage_change( &profile, &a, &b ),
+                gear_tough_change( &a, &b ), usable1, why1 ) )
+            return;
+    }
 
     gear_send_item( ch, 'A', obj1, usable1, why1 );
     if ( obj2 != NULL )

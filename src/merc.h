@@ -5005,7 +5005,9 @@ bool    is_unfindable_mob        ( const CHAR_DATA *ch );
 bool    black_market_room_ok     ( ROOM_INDEX_DATA *room );
 ROOM_INDEX_DATA *black_market_random_room ( AREA_DATA *avoid );
 int     black_market_gear_for_level ( int level );
-bool    black_market_gear_candidate ( OBJ_INDEX_DATA *pObj );  /* dungeon_loot.c */
+/* World gear as the goblin's sack counts it: dungeon_loot.c's ceilings and
+   dungeon_compare.c's scaling marks. */
+bool    black_market_gear_candidate ( OBJ_INDEX_DATA *pObj );
 int     black_market_rarity      ( void );
 long    black_market_kill_value  ( int level );
 

@@ -32,6 +32,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include "merc.h"
+#include "dungeon.h"
 #include "interp.h"
 #include "dungeon_loot.h"
 
@@ -538,6 +539,9 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 	/* A random dungeon's piece is the taker's now; an epic or a
 	   legendary binds (dungeon_loot.c). */
 	dungeon_loot_taken( ch, obj );
+	/* Dungeons wave B: "Upgrade: +9% damage per round over ..." for a
+	   dungeon item you could wear (dungeon_compare.c). */
+	dungeon_upgrade_line( ch, obj );
     }
 
     return;
