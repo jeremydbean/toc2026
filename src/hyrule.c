@@ -19,6 +19,7 @@
 
 #include "merc.h"
 #include "interp.h"
+#include "dungeon_loot.h"
 #include "magic.h"
 
 extern const char *dir_name[];
@@ -747,6 +748,10 @@ static void secret_set( CHAR_DATA *ch, int bit )
  */
 bool hyrule_bound_object( const OBJ_DATA *obj )
 {
+    /* A dungeon epic or legendary its finder took binds the same way
+       (dungeon_loot.c): remove curse leaves it, nobody else takes it. */
+    if ( dungeon_bound_object( obj ) )
+        return true;
     return obj != NULL && obj->pIndexData != NULL
         && obj->pIndexData->vnum >= HYRULE_OBJ_FIRST
         && obj->pIndexData->vnum <= HYRULE_OBJ_LAST

@@ -118,6 +118,11 @@ const	struct	cmd_type	cmd_table	[] =
     { "rested",		do_rested,	POS_DEAD,	 0,  LOG_NORMAL, 1 },
     { "sit",		do_sit,		POS_SLEEPING,    0,  LOG_NORMAL, 1 },
     { "sockets",   	do_sockets,	POS_DEAD,       L7,  LOG_NORMAL, 1 },
+    /* The dungeons' jeweler (jeweler.c, 2026-12-02), just below staff's
+       SOCKETS so SOCK and SOCKE stay theirs; staff reach the jeweler
+       with SOCKET typed whole (whole_name_first). Mortals, who have no
+       SOCKETS, abbreviate it freely. */
+    { "socket",         do_socket,      POS_RESTING,     0,  LOG_NORMAL, 1 },
     { "lastlog",	do_lastlog,	POS_DEAD,       L7,  LOG_ALWAYS, 1 },
     { "stand",		do_stand,	POS_SLEEPING,	 0,  LOG_NORMAL, 1 },
     { "secondary",      do_secondary,   POS_RESTING,     0,  LOG_NORMAL, 1 },
@@ -633,6 +638,9 @@ const	struct	cmd_type	cmd_table	[] =
     /* Random dungeons (dungeon.c, 2026-12-02): last, so no shorter word
        moves -- DU is still DUMMY, and DUN is new. */
     { "dungeon",        do_dungeon,     POS_RESTING,     0,  LOG_NORMAL, 1 },
+    /* The dungeons' jeweler's UNSOCKET (jeweler.c, 2026-12-02): last for
+       the same reason. SOCKET sits just above staff's SOCKETS. */
+    { "unsocket",       do_unsocket,    POS_RESTING,     0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };
@@ -1030,6 +1038,15 @@ static const struct
 static int command_index_exact( const char *name, int trust );
 static bool command_usable( CHAR_DATA *ch, int cmd );
 
+/* Commands whose whole name typed wins over a longer command above them
+   in the table that the name begins: SOCKET (the jeweler) under staff's
+   SOCKETS. Only a whole name; an abbreviation goes by the table. */
+static const char *const whole_name_first[] =
+{
+    "socket",
+    NULL
+};
+
 /* The spell a line typed as a command names, when it is one of the
    character's own: the longest leading run of its words, as CAST reads
    them (ARMOR, CURE LIGHT, MAG MIS). -1 when it is not. */
@@ -1271,6 +1288,18 @@ static int command_index_exact( const char *name, int trust )
     for ( cmd = 0; cmd_table[cmd].name[0] != '\0'; cmd++ )
         if ( !str_cmp( name, cmd_table[cmd].name ) )
             return cmd_table[cmd].level <= trust ? cmd : -1;
+    return -1;
+}
+
+/* whole_name_first's command when `command` is one of them typed whole
+   and this character's trust reaches it; -1 otherwise. */
+static int whole_name_command( const char *command, int trust )
+{
+    int i;
+
+    for ( i = 0; whole_name_first[i] != NULL; i++ )
+        if ( !str_cmp( command, whole_name_first[i] ) )
+            return command_index_exact( whole_name_first[i], trust );
     return -1;
 }
 
@@ -1793,6 +1822,8 @@ static void interpret_body( CHAR_DATA *ch, char *argument )
         }
         else if ( cmd == -2 )
             cmd = -1;
+        else if ( ( cmd = whole_name_command( command, trust ) ) >= 0 )
+            found = true;
         else
         {
             cmd = cmd_tab_sn_lookup(command, trust);

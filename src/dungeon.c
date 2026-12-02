@@ -41,6 +41,7 @@
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_rules.h"
+#include "dungeon_loot.h"   /* wave B: loot and gems */
 #include "db.h"
 
 #define DUNGEON_TUNING_FILE     "../area/dungeon/tuning.dat"
@@ -1246,6 +1247,27 @@ static void dungeon_trap( ROOM_INDEX_DATA *room, int level, DRNG *r )
     affect_to_room( room, raf );
 }
 
+/* Wave B: personal drops, one a member (wiki/dungeon-design.md, section
+   4) -- a guardian's and the boss's for those in the run, a vault's for
+   every member, each rolled at the member's own level. */
+static void dungeon_member_drops( DUNGEON_RUN *run, int f, int source, CHAR_DATA *to_char,
+                                  OBJ_DATA *to_obj )
+{
+    int i;
+
+    dungeon_loot_context( run->id, f + 1, run->name );
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *gch;
+
+        if ( !run->member[i].active || ( gch = dungeon_member_char( &run->member[i] ) ) == NULL
+        ||   ( source != DLOOT_VAULT && !dungeon_in_run( run, gch ) ) )
+            continue;
+        dungeon_drop( gch, gch->level, run->floor[f].level, source, to_char, to_obj );
+    }
+    dungeon_loot_context( 0, 0, NULL );
+}
+
 /* Lays out, builds and peoples floor f, at the highest member's level now. */
 static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
 {
@@ -1324,16 +1346,14 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
             if ( ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_CHEST ) ) != NULL )
             {
                 long copper = 3L * black_market_kill_value( level );
-                OBJ_DATA *loot;
 
                 obj = create_object( pobj, -level );
                 obj_to_room( obj, fl->room[i] );
                 if ( copper >= 100 )
                     obj_to_obj( create_money( (int) UMIN( copper / 100, 100000L ), TYPE_SILVER ),
                                 obj );
-                /* Wave B: a roll for the vault (one a member, owned). */
-                if ( ( loot = dungeon_roll_loot( NULL, level, DLOOT_VAULT, -1 ) ) != NULL )
-                    obj_to_obj( loot, obj );
+                /* Wave B: a roll for the vault, one a member, owned. */
+                dungeon_member_drops( run, f, DLOOT_VAULT, NULL, obj );
             }
             break;
         case DFEAT_TRAP:
@@ -1987,18 +2007,21 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
     fl = &run->floor[f];
     victim->dungeon_tag = 0;        /* counted once */
     {
-        /* Wave B: the drop, rolled for the member whose kill it was. */
+        /* Wave B: an ordinary enemy's drop for the member whose kill it
+           was, shared; a guardian's and the boss's one a member, owned. */
         CHAR_DATA *receiver = killer;
-        OBJ_DATA *loot;
 
         if ( receiver != NULL && IS_NPC(receiver) && receiver->master != NULL )
             receiver = receiver->master;
-        if ( receiver != NULL && !IS_NPC(receiver)
-        &&   ( loot = dungeon_roll_loot( receiver, receiver->level,
-                                         role == DROLE_BOSS ? DLOOT_BOSS
-                                         : role == DROLE_MINI ? DLOOT_MINI : DLOOT_TRASH,
-                                         -1 ) ) != NULL )
-            obj_to_char( loot, victim );
+        if ( role == DROLE_BOSS || role == DROLE_MINI )
+            dungeon_member_drops( run, f, role == DROLE_BOSS ? DLOOT_BOSS : DLOOT_MINI,
+                                  victim, NULL );
+        else if ( receiver != NULL && !IS_NPC(receiver) )
+        {
+            dungeon_loot_context( run->id, f + 1, run->name );
+            dungeon_drop( receiver, receiver->level, fl->level, DLOOT_TRASH, victim, NULL );
+            dungeon_loot_context( 0, 0, NULL );
+        }
     }
     switch ( role )
     {
@@ -3272,6 +3295,10 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
     }
     else if ( !str_cmp( arg, "tune" ) )
         dungeon_tune( ch, argument );
+    /* Wave B: LOOT and GEM make pieces and gems, LOOT CHECK and LOOT
+       SCORE check the ceilings (dungeon_loot.c). */
+    else if ( get_trust( ch ) >= L5 && dungeon_loot_staff( ch, arg, argument ) )
+        ;
     else if ( !str_cmp( arg, "clear" ) )
     {
         /* The floor's creatures slain at once (no experience: a staff
@@ -3392,21 +3419,12 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
 
 /* ================================================ wave B's stubs */
 
-OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int quality )
-{
-    UNUSED_PARAM(receiver);
-    UNUSED_PARAM(level);
-    UNUSED_PARAM(source);
-    UNUSED_PARAM(quality);
-    return NULL;
-}
+/* dungeon_roll_loot and dungeon_roll_gem are wave B's, in dungeon_loot.c. */
 
-OBJ_DATA *dungeon_roll_gem( CHAR_DATA *receiver, int level, int source )
+/* The tuning in force, for dungeon_loot.c's rows. */
+const DTUNE_TABLE *dungeon_tune_table( void )
 {
-    UNUSED_PARAM(receiver);
-    UNUSED_PARAM(level);
-    UNUSED_PARAM(source);
-    return NULL;
+    return tune_effective;
 }
 
 double dungeon_gear_factor( CHAR_DATA *ch )

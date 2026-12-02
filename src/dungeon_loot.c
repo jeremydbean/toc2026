@@ -1,0 +1,2621 @@
+/*
+ * dungeon_loot.c -- the dungeons' loot and gems, wave B part 1
+ * (wiki/dungeon-design.md, sections 4 and 5; AGENTS.md, "Dungeons: wave B
+ * loot and gems").
+ *
+ * Every piece is rolled for one member at their own level, aimed at a
+ * class (their own, or for a tradeable tier one time in ten another's),
+ * and held under a ceiling: the best piece some mobile carries by reset
+ * for that slot and level, scored as the Gear Finder scores it under the
+ * aimed class's CLASS_WEIGHTS (webadmin/server.py gear_item_score; the
+ * weights are tuning.dat's weights.* rows, held equal to it by a test).
+ * A quality is a share of that ceiling with gems included: each socket
+ * reserves the score the class's best stone of the best grade the level
+ * allows would add, so a piece with every socket filled stays under its
+ * quality's top share (104% for a legendary) by construction. SOCKET
+ * checks it again as a backstop.
+ *
+ * Sockets are object affects of the non-player skill 'socket', so items
+ * save and load with no change to the player file; the history line is
+ * an extra description with the keyword "provenance". Epics and
+ * legendaries bind when their finder takes them (NODROP, and
+ * hyrule_bound_object asks dungeon_bound_object, so remove curse leaves
+ * them and nobody else takes them from a corpse).
+ */
+#if defined(macintosh)
+#include <types.h>
+#else
+#include <sys/types.h>
+#endif
+#include <ctype.h>
+#include <limits.h>
+#include <math.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+
+#include "merc.h"
+#include "dungeon.h"
+#include "dungeon_rules.h"
+#include "dungeon_loot.h"
+#include "db.h"
+
+sh_int gsn_socket;
+
+#define DL_GEMS_FILE       "../area/dungeon/gems.dat"
+#define DL_AFFIX_FILE      "../area/dungeon/names/affixes.dat"
+#define DL_QUALITY_FILE    "../area/dungeon/names/quality.dat"
+#define DL_RARE_FILE       "../area/dungeon/names/rare.dat"
+#define DL_EPIC_FILE       "../area/dungeon/names/epic.dat"
+#define DL_LEGENDARY_FILE  "../area/dungeon/names/legendary.dat"
+
+#define DL_LEVELS          59           /* item levels 1-59 */
+#define DL_NAME_MAX        36           /* the design's cap on a name */
+#define DL_WORDS           64
+#define DL_LEGENDS         96
+#define DL_AFFIXES         40
+#define DL_COMPONENTS      12
+
+static const char *const dl_class_name[MAX_CLASS] =
+    { "mage", "cleric", "thief", "warrior", "monk", "necromancer" };
+static const char *const dl_quality_name[6] =
+    { "junk", "common", "magic", "rare", "epic", "legendary" };
+/* affixes.dat's six weight columns are war thf monk cle mage necro. */
+static const int dl_affix_column[MAX_CLASS] = { 4, 3, 1, 0, 2, 5 };
+
+/* ------------------------------------------------------------- slots */
+
+enum { DS_WEAPON, DS_HEAD, DS_BODY, DS_LEGS, DS_FEET, DS_HANDS, DS_ARMS, DS_SHIELD,
+       DS_ABOUT, DS_WAIST, DS_WRIST, DS_FINGER, DS_NECK, DS_N };
+enum { SK_WEAPON, SK_BODY, SK_OTHER, SK_JEWEL };
+enum { GP_WEAPON, GP_FIST, GP_ARMOUR, GP_JEWEL, GP_N };
+
+typedef struct dl_slot_info
+{
+    const char *name;
+    int  wear;
+    int  vnum;
+    int  ac_times;          /* the Gear Finder's GEAR_AC_MULTIPLIER */
+    int  sockets;           /* SK_ */
+    int  place;             /* GP_ */
+} DL_SLOT_INFO;
+
+static const DL_SLOT_INFO dl_slot[DS_N] =
+{
+    { "weapon", ITEM_WIELD,       39820, 1, SK_WEAPON, GP_WEAPON },
+    { "head",   ITEM_WEAR_HEAD,   39824, 2, SK_BODY,   GP_ARMOUR },
+    { "body",   ITEM_WEAR_BODY,   39823, 3, SK_BODY,   GP_ARMOUR },
+    { "legs",   ITEM_WEAR_LEGS,   39825, 2, SK_OTHER,  GP_ARMOUR },
+    { "feet",   ITEM_WEAR_FEET,   39826, 1, SK_OTHER,  GP_ARMOUR },
+    { "hands",  ITEM_WEAR_HANDS,  39827, 1, SK_OTHER,  GP_ARMOUR },
+    { "arms",   ITEM_WEAR_ARMS,   39828, 1, SK_OTHER,  GP_ARMOUR },
+    { "shield", ITEM_WEAR_SHIELD, 39829, 1, SK_OTHER,  GP_ARMOUR },
+    { "about",  ITEM_WEAR_ABOUT,  39830, 2, SK_OTHER,  GP_ARMOUR },
+    { "waist",  ITEM_WEAR_WAIST,  39831, 1, SK_OTHER,  GP_ARMOUR },
+    { "wrist",  ITEM_WEAR_WRIST,  39832, 1, SK_OTHER,  GP_JEWEL  },
+    { "finger", ITEM_WEAR_FINGER, 39833, 1, SK_JEWEL,  GP_JEWEL  },
+    { "neck",   ITEM_WEAR_NECK,   39834, 1, SK_JEWEL,  GP_JEWEL  },
+};
+#define DL_VNUM_GREAT  39821
+#define DL_VNUM_FIST   39822
+
+/* The order blackmarket.c's bm_slot_of tries a prototype's wear flags. */
+static const int dl_slot_order[] =
+    { DS_FINGER, DS_NECK, DS_BODY, DS_HEAD, DS_LEGS, DS_FEET, DS_HANDS, DS_ARMS,
+      DS_ABOUT, DS_WAIST, DS_WRIST, DS_SHIELD, DS_WEAPON };
+
+/* Weapon bases: tuning's aim.base names, the weapon class, the attack
+   (const.c attack_table) and the nouns. */
+typedef struct dl_base
+{
+    const char *name;
+    int  wclass;
+    int  attack;
+    const char *nouns[4];
+} DL_BASE;
+
+static const DL_BASE dl_bases[] =
+{
+    { "sword",   WEAPON_SWORD,   3,  { "longsword", "broadsword", "shortsword", "sabre" } },
+    { "axe",     WEAPON_AXE,     3,  { "axe", "war axe", "hatchet", NULL } },
+    { "polearm", WEAPON_POLEARM, 3,  { "halberd", "glaive", "poleaxe", NULL } },
+    { "mace",    WEAPON_MACE,    7,  { "mace", "morning star", "cudgel", NULL } },
+    { "flail",   WEAPON_FLAIL,   8,  { "flail", "chain flail", NULL, NULL } },
+    { "spear",   WEAPON_SPEAR,   11, { "spear", "lance", NULL, NULL } },
+    { "whip",    WEAPON_WHIP,    4,  { "whip", "scourge", NULL, NULL } },
+    { "dagger",  WEAPON_DAGGER,  2,  { "dagger", "dirk", "stiletto", "knife" } },
+};
+#define DL_NBASES ( (int) ( sizeof(dl_bases) / sizeof(dl_bases[0]) ) )
+
+/* Armour nouns, a trailing '*' marking a plural ("gauntlets"). */
+static const char *const dl_nouns[DS_N][4] =
+{
+    { NULL, NULL, NULL, NULL },
+    { "helm", "circlet", "hood", "coif" },
+    { "breastplate", "hauberk", "jerkin", "robe" },
+    { "greaves*", "leggings*", "legguards*", NULL },
+    { "boots*", "sabatons*", "sandals*", NULL },
+    { "gauntlets*", "gloves*", NULL, NULL },
+    { "vambraces*", "sleeves*", "armguards*", NULL },
+    { "buckler", "shield", "tower shield", "kite shield" },
+    { "cloak", "mantle", "cape", NULL },
+    { "belt", "girdle", "sash", NULL },
+    { "bracer", "armband", "cuff", NULL },
+    { "ring", "band", "signet", NULL },
+    { "amulet", "pendant", "torc", NULL },
+};
+
+/* ------------------------------------------------------- loaded data */
+
+typedef struct dl_gem_term
+{
+    sh_int apply;
+    int    sign, ck, chh, half, plus_h;   /* sign x (ck k | chh h), /2, + plus_h h */
+} DL_GEM_TERM;
+
+typedef struct dl_grade
+{
+    char name[16];
+    int  min, k, h;
+} DL_GRADE;
+
+typedef struct dl_gem_type
+{
+    char name[16];
+    char owner[16];
+    DL_GEM_TERM term[GP_N][4];
+    int  nterm[GP_N];
+    bool has_fist;
+    int  flag, flag_grade;
+} DL_GEM_TYPE;
+
+typedef struct dl_affix
+{
+    bool  prefix;
+    char  word[32];
+    int   slots;            /* 0 any, 1 armour, 2 weapon, 3 jewel */
+    int   kind;             /* 0 stats, 1 a quality word, 2 a weapon flag */
+    sh_int apply[2];
+    int   napply;
+    int   flag;
+    int   min, max;
+    int   w[MAX_CLASS];     /* by class index */
+} DL_AFFIX;
+
+typedef struct dl_legend
+{
+    char name[48];
+    int  slot;              /* DS_ */
+    char lore[96];
+} DL_LEGEND;
+
+typedef struct dl_words
+{
+    int  n;
+    char w[DL_WORDS][32];
+} DL_WORDS_LIST;
+
+static bool         dl_loaded;
+static DL_GRADE     dl_grade[DGEM_GRADES];
+static DL_GEM_TYPE  dl_gem[DGEM_TYPES + 1];        /* 1-7 */
+static int          dl_ngrades, dl_ntypes;
+static DL_AFFIX     dl_affix[DL_AFFIXES];
+static int          dl_naffix;
+static DL_WORDS_LIST dl_junk, dl_common, dl_rare_first, dl_epic_place;
+static DL_WORDS_LIST dl_rare_second[DS_N];
+static DL_LEGEND    dl_legend[DL_LEGENDS];
+static int          dl_nlegend;
+
+/* The run a drop is made in, for its history line. */
+static int  dl_ctx_run, dl_ctx_floor;
+static char dl_ctx_where[64];
+static long long dl_serial_n;      /* the last serial given */
+
+/* ------------------------------------------------------------ reading */
+
+static char *dl_read_file( const char *path )
+{
+    FILE *fp = fopen( path, "rb" );
+    char *buf;
+    long len;
+
+    if ( fp == NULL )
+        return NULL;
+    if ( fseek( fp, 0, SEEK_END ) != 0 || ( len = ftell( fp ) ) < 0 || len > ( 1L << 20 )
+    ||   fseek( fp, 0, SEEK_SET ) != 0 )
+    {
+        fclose( fp );
+        return NULL;
+    }
+    buf = malloc( (size_t) len + 1 );
+    if ( buf == NULL || fread( buf, 1, (size_t) len, fp ) != (size_t) len )
+    {
+        free( buf );
+        fclose( fp );
+        return NULL;
+    }
+    buf[len] = '\0';
+    fclose( fp );
+    return buf;
+}
+
+/* The next line of text, its newline and trailing blanks cut; NULL at the end. */
+static char *dl_next_line( char **cursor )
+{
+    char *line = *cursor, *nl;
+    size_t len;
+
+    if ( line == NULL || *line == '\0' )
+        return NULL;
+    nl = strchr( line, '\n' );
+    if ( nl != NULL )
+    {
+        *nl = '\0';
+        *cursor = nl + 1;
+    }
+    else
+        *cursor = line + strlen( line );
+    len = strlen( line );
+    while ( len > 0 && ( line[len - 1] == '\r' || line[len - 1] == ' ' ) )
+        line[--len] = '\0';
+    return line;
+}
+
+/* Splits on blanks into at most max words of 32; the count. */
+static int dl_split( const char *line, char words[][32], int max )
+{
+    int n = 0;
+
+    while ( *line != '\0' && n < max )
+    {
+        size_t len = 0;
+
+        while ( *line == ' ' || *line == '\t' )
+            line++;
+        if ( *line == '\0' )
+            break;
+        while ( line[len] != '\0' && line[len] != ' ' && line[len] != '\t' )
+            len++;
+        if ( len > 31 )
+            len = 31;
+        memcpy( words[n], line, len );
+        words[n][len] = '\0';
+        n++;
+        while ( *line != '\0' && *line != ' ' && *line != '\t' )
+            line++;
+    }
+    return n;
+}
+
+static void dl_words_add( DL_WORDS_LIST *list, const char *word )
+{
+    if ( list->n < DL_WORDS && word[0] != '\0' )
+        toc_strlcpy( list->w[list->n++], word, sizeof(list->w[0]) );
+}
+
+static sh_int dl_apply_named( const char *name )
+{
+    static const struct { const char *name; sh_int apply; } table[] =
+    {
+        { "damroll", APPLY_DAMROLL }, { "hitroll", APPLY_HITROLL }, { "hp", APPLY_HIT },
+        { "mana", APPLY_MANA },       { "armour", APPLY_AC },       { "saves", APPLY_SAVING_SPELL },
+        { "str", APPLY_STR },         { "dex", APPLY_DEX },         { "int", APPLY_INT },
+        { "wis", APPLY_WIS },         { "con", APPLY_CON },
+    };
+    size_t i;
+
+    for ( i = 0; i < sizeof(table) / sizeof(table[0]); i++ )
+        if ( !str_cmp( name, table[i].name ) )
+            return table[i].apply;
+    return -1;
+}
+
+static int dl_flag_named( const char *name )
+{
+    if ( !str_cmp( name, "flaming" ) ) return WEAPON_FLAMING;
+    if ( !str_cmp( name, "frost" ) )   return WEAPON_FROST;
+    if ( !str_cmp( name, "vampiric" ) ) return WEAPON_VAMPIRIC;
+    return 0;
+}
+
+static int dl_slot_named( const char *name )
+{
+    int s;
+
+    for ( s = 0; s < DS_N; s++ )
+        if ( !str_cmp( name, dl_slot[s].name ) )
+            return s;
+    return -1;
+}
+
+/* gems.dat's amounts: [-][n](k|h)[/2[+]][+[n]h]. */
+static bool dl_gem_term_parse( DL_GEM_TERM *t, const char *apply, const char *expr )
+{
+    const char *s = expr;
+
+    memset( t, 0, sizeof(*t) );
+    if ( ( t->apply = dl_apply_named( apply ) ) < 0 )
+        return false;
+    t->sign = 1;
+    if ( *s == '-' )
+    {
+        t->sign = -1;
+        s++;
+    }
+    {
+        int n = 1;
+
+        if ( isdigit( (unsigned char) *s ) )
+            n = *s++ - '0';
+        if ( *s == 'k' )
+            t->ck = n;
+        else if ( *s == 'h' )
+            t->chh = n;
+        else
+            return false;
+        s++;
+    }
+    if ( s[0] == '/' && s[1] == '2' )
+    {
+        s += 2;
+        t->half = 1;
+        if ( *s == '+' && s[1] != 'h' && !isdigit( (unsigned char) s[1] ) )
+        {
+            t->half = 2;
+            s++;
+        }
+    }
+    if ( *s == '+' )
+    {
+        s++;
+        t->plus_h = 1;
+        if ( isdigit( (unsigned char) *s ) )
+            t->plus_h = *s++ - '0';
+        if ( *s++ != 'h' )
+            return false;
+    }
+    return *s == '\0';
+}
+
+static int dl_gem_term_value( const DL_GEM_TERM *t, int k, int h )
+{
+    int v = t->ck * k + t->chh * h;
+
+    if ( t->half == 1 )
+        v /= 2;
+    else if ( t->half == 2 )
+        v = ( v + 1 ) / 2;
+    v += t->plus_h * h;
+    return t->sign * v;
+}
+
+static void dl_load_gems( void )
+{
+    char *text = dl_read_file( DL_GEMS_FILE ), *cursor = text, *line;
+    char words[40][32];
+
+    dl_ngrades = dl_ntypes = 0;
+    if ( text == NULL )
+    {
+        bug( "dungeon_loot: no " DL_GEMS_FILE "; no gems.", 0 );
+        return;
+    }
+    while ( ( line = dl_next_line( &cursor ) ) != NULL )
+    {
+        int n, i, place;
+        DL_GEM_TYPE *g;
+
+        if ( line[0] == '#' || line[0] == '\0' )
+            continue;
+        n = dl_split( line, words, 40 );
+        if ( n >= 5 && !str_cmp( words[0], "grade" ) && dl_ngrades < DGEM_GRADES )
+        {
+            DL_GRADE *gr = &dl_grade[dl_ngrades++];
+
+            toc_strlcpy( gr->name, words[1], sizeof(gr->name) );
+            gr->min = atoi( words[2] );
+            gr->k = atoi( words[3] );
+            gr->h = atoi( words[4] );
+            continue;
+        }
+        if ( n < 4 || str_cmp( words[0], "type" ) || dl_ntypes >= DGEM_TYPES )
+            continue;
+        g = &dl_gem[++dl_ntypes];
+        memset( g, 0, sizeof(*g) );
+        toc_strlcpy( g->name, words[1], sizeof(g->name) );
+        toc_strlcpy( g->owner, words[2], sizeof(g->owner) );
+        place = -1;
+        for ( i = 3; i < n; i++ )
+        {
+            if ( !strcmp( words[i], "|" ) )
+            {
+                place = place < 0 ? GP_WEAPON : place == GP_WEAPON || place == GP_FIST
+                      ? GP_ARMOUR : GP_JEWEL;
+                continue;
+            }
+            if ( place < 0 )
+                continue;
+            if ( !str_cmp( words[i], "fist" ) )
+            {
+                place = GP_FIST;
+                g->has_fist = true;
+                continue;
+            }
+            if ( !str_cmp( words[i], "flag" ) && i + 2 < n )
+            {
+                int gr;
+
+                g->flag = dl_flag_named( words[i + 1] );
+                for ( gr = 0; gr < dl_ngrades; gr++ )
+                    if ( !str_cmp( dl_grade[gr].name, words[i + 2] ) )
+                        g->flag_grade = gr;
+                i += 2;
+                continue;
+            }
+            if ( i + 1 < n && g->nterm[place] < 4
+            &&   dl_gem_term_parse( &g->term[place][g->nterm[place]], words[i], words[i + 1] ) )
+                g->nterm[place]++;
+            else
+                bug( "dungeon_loot: gems.dat has a bonus it cannot read (type %d).", dl_ntypes );
+            i++;
+        }
+    }
+    free( text );
+    if ( dl_ngrades != DGEM_GRADES || dl_ntypes != DGEM_TYPES )
+        bug( "dungeon_loot: gems.dat wants 10 grades and 7 types; it has %d types.", dl_ntypes );
+}
+
+static void dl_load_affixes( void )
+{
+    char *text = dl_read_file( DL_AFFIX_FILE ), *cursor = text, *line;
+    char words[16][32];
+
+    dl_naffix = 0;
+    if ( text == NULL )
+    {
+        bug( "dungeon_loot: no " DL_AFFIX_FILE "; no affixes.", 0 );
+        return;
+    }
+    while ( ( line = dl_next_line( &cursor ) ) != NULL )
+    {
+        DL_AFFIX *a;
+        char *plus, *u;
+        int c;
+
+        if ( line[0] == '#' || line[0] == '\0' || dl_naffix >= DL_AFFIXES )
+            continue;
+        if ( dl_split( line, words, 16 ) != 12 )
+            continue;
+        a = &dl_affix[dl_naffix];
+        memset( a, 0, sizeof(*a) );
+        a->prefix = !str_cmp( words[0], "prefix" );
+        toc_strlcpy( a->word, words[1], sizeof(a->word) );
+        for ( u = a->word; *u != '\0'; u++ )
+            if ( *u == '_' )
+                *u = ' ';
+        a->slots = !str_cmp( words[2], "armor" ) ? 1 : !str_cmp( words[2], "weapon" ) ? 2
+                 : !str_cmp( words[2], "jewel" ) ? 3 : 0;
+        if ( !str_cmp( words[3], "quality" ) )
+            a->kind = 1;
+        else if ( ( a->flag = dl_flag_named( words[3] ) ) != 0 )
+            a->kind = 2;
+        else
+        {
+            plus = strchr( words[3], '+' );
+            if ( plus != NULL )
+                *plus++ = '\0';
+            a->apply[0] = dl_apply_named( words[3] );
+            a->napply = 1;
+            if ( plus != NULL )
+            {
+                a->apply[1] = dl_apply_named( plus );
+                a->napply = 2;
+            }
+            if ( a->apply[0] < 0 || ( a->napply == 2 && a->apply[1] < 0 ) )
+            {
+                bug( "dungeon_loot: affixes.dat has an apply it cannot read.", 0 );
+                continue;
+            }
+        }
+        a->min = atoi( words[4] );
+        a->max = atoi( words[5] );
+        for ( c = 0; c < MAX_CLASS; c++ )
+            a->w[c] = URANGE( 0, atoi( words[6 + dl_affix_column[c]] ), 100 );
+        dl_naffix++;
+    }
+    free( text );
+}
+
+static void dl_load_names( void )
+{
+    char *text, *cursor, *line;
+    char words[24][32];
+
+    dl_junk.n = dl_common.n = dl_rare_first.n = dl_epic_place.n = 0;
+    if ( ( text = dl_read_file( DL_QUALITY_FILE ) ) != NULL )
+    {
+        DL_WORDS_LIST *into = NULL;
+
+        for ( cursor = text; ( line = dl_next_line( &cursor ) ) != NULL; )
+        {
+            if ( !str_cmp( line, "#JUNK" ) )
+                into = &dl_junk;
+            else if ( !str_cmp( line, "#COMMON" ) )
+                into = &dl_common;
+            else if ( line[0] == '#' )
+                into = NULL;
+            else if ( into != NULL )
+                dl_words_add( into, line );
+        }
+        free( text );
+    }
+    if ( ( text = dl_read_file( DL_RARE_FILE ) ) != NULL )
+    {
+        int part = 0;
+
+        for ( cursor = text; ( line = dl_next_line( &cursor ) ) != NULL; )
+        {
+            int n, i, s;
+
+            if ( !str_cmp( line, "#FIRST" ) ) { part = 1; continue; }
+            if ( !str_cmp( line, "#SECOND" ) ) { part = 2; continue; }
+            if ( line[0] == '#' ) { part = 0; continue; }
+            n = dl_split( line, words, 24 );
+            if ( part == 1 )
+                for ( i = 0; i < n; i++ )
+                    dl_words_add( &dl_rare_first, words[i] );
+            else if ( part == 2 && n >= 2 && ( s = dl_slot_named( words[0] ) ) >= 0 )
+                for ( i = 1; i < n; i++ )
+                    dl_words_add( &dl_rare_second[s], words[i] );
+        }
+        free( text );
+    }
+    if ( ( text = dl_read_file( DL_EPIC_FILE ) ) != NULL )
+    {
+        for ( cursor = text; ( line = dl_next_line( &cursor ) ) != NULL; )
+            if ( line[0] != '#' && line[0] != '\0' )
+                dl_words_add( &dl_epic_place, line );
+        free( text );
+    }
+    dl_nlegend = 0;
+    if ( ( text = dl_read_file( DL_LEGENDARY_FILE ) ) != NULL )
+    {
+        for ( cursor = text; ( line = dl_next_line( &cursor ) ) != NULL; )
+        {
+            char *bar1, *bar2;
+            int s;
+
+            if ( line[0] == '#' || dl_nlegend >= DL_LEGENDS
+            ||   ( bar1 = strchr( line, '|' ) ) == NULL
+            ||   ( bar2 = strchr( bar1 + 1, '|' ) ) == NULL )
+                continue;
+            *bar1++ = '\0';
+            *bar2++ = '\0';
+            if ( ( s = dl_slot_named( bar1 ) ) < 0 || strlen( line ) > DL_NAME_MAX )
+                continue;
+            toc_strlcpy( dl_legend[dl_nlegend].name, line, sizeof(dl_legend[0].name) );
+            toc_strlcpy( dl_legend[dl_nlegend].lore, bar2, sizeof(dl_legend[0].lore) );
+            dl_legend[dl_nlegend].slot = s;
+            dl_nlegend++;
+        }
+        free( text );
+    }
+    /* Never an empty pool. */
+    if ( dl_junk.n == 0 ) dl_words_add( &dl_junk, "Battleworn" );
+    if ( dl_common.n == 0 ) dl_words_add( &dl_common, "Sturdy" );
+    if ( dl_rare_first.n == 0 ) dl_words_add( &dl_rare_first, "Grim" );
+    if ( dl_epic_place.n == 0 ) dl_words_add( &dl_epic_place, "Dresden" );
+    {
+        int s;
+
+        for ( s = 0; s < DS_N; s++ )
+            if ( dl_rare_second[s].n == 0 )
+                dl_words_add( &dl_rare_second[s], "ward" );
+    }
+}
+
+static void dl_load( void )
+{
+    if ( dl_loaded )
+        return;
+    dl_loaded = true;
+    dl_load_gems();
+    dl_load_affixes();
+    dl_load_names();
+}
+
+/* ------------------------------------------------------------- tuning */
+
+static const DTUNE_ROW *dl_row( const char *key )
+{
+    const DTUNE_TABLE *t = dungeon_tune_table();
+
+    return t != NULL ? dtune_find( t, key ) : NULL;
+}
+
+/* The value `which` places after the word `name` in a row, or def. */
+static double dl_field( const char *key, const char *name, int which, double def )
+{
+    const DTUNE_ROW *r = dl_row( key );
+    int i;
+
+    if ( r == NULL )
+        return def;
+    for ( i = 0; i + 1 + which < r->ntok; i++ )
+        if ( !strcmp( r->tok[i], name ) )
+        {
+            char *end;
+            double v = strtod( r->tok[i + 1 + which], &end );
+
+            return end != r->tok[i + 1 + which] && *end == '\0' ? v : def;
+        }
+    return def;
+}
+
+static int dl_class_of( const CHAR_DATA *ch )
+{
+    if ( ch == NULL || ch->class < 0 || ch->class >= MAX_CLASS )
+        return CLASS_WARRIOR;
+    return ch->class;
+}
+
+static int dl_class_named( const char *name )
+{
+    int c;
+
+    for ( c = 0; c < MAX_CLASS; c++ )
+        if ( !str_cmp( name, dl_class_name[c] ) )
+            return c;
+    return -1;
+}
+
+/* The Gear Finder's weights for a class, from tuning.dat's weights rows. */
+enum { W_STR, W_DEX, W_INT, W_WIS, W_CON, W_MANA, W_HP, W_HIT, W_DAM, W_SAVES, W_N };
+static const char *const dl_weight_word[W_N] =
+    { "str", "dex", "int", "wis", "con", "mana", "hp", "hitroll", "damroll", "saves" };
+
+static double dl_weight( int cls, int w )
+{
+    char key[32];
+
+    snprintf( key, sizeof(key), "weights.%s", dl_class_name[URANGE( 0, cls, MAX_CLASS - 1 )] );
+    return dl_field( key, dl_weight_word[w], 0, 0.0 );
+}
+
+/* ------------------------------------------------------------- scoring */
+
+/* One affect, as gear_item_score counts it. */
+static double dl_affect_score( int cls, int location, int modifier )
+{
+    switch ( location )
+    {
+    case APPLY_STR:      return modifier * dl_weight( cls, W_STR );
+    case APPLY_DEX:      return modifier * dl_weight( cls, W_DEX );
+    case APPLY_INT:      return modifier * dl_weight( cls, W_INT );
+    case APPLY_WIS:      return modifier * dl_weight( cls, W_WIS );
+    case APPLY_CON:      return modifier * dl_weight( cls, W_CON );
+    case APPLY_MANA:     return modifier * dl_weight( cls, W_MANA );
+    case APPLY_HIT:      return modifier * dl_weight( cls, W_HP );
+    case APPLY_HITROLL:  return modifier * dl_weight( cls, W_HIT );
+    case APPLY_DAMROLL:  return modifier * dl_weight( cls, W_DAM );
+    case APPLY_SAVING_PARA: case APPLY_SAVING_ROD: case APPLY_SAVING_PETRI:
+    case APPLY_SAVING_BREATH: case APPLY_SAVING_SPELL:
+        return -modifier * dl_weight( cls, W_SAVES );
+    case APPLY_AC:       return -modifier * dl_field( "weights.all", "armour", 0, 1.0 );
+    default:             return 0.0;
+    }
+}
+
+static double dl_affects_score( const AFFECT_DATA *paf, int cls )
+{
+    double s = 0.0;
+
+    for ( ; paf != NULL; paf = paf->next )
+    {
+        s += dl_affect_score( cls, paf->location, paf->modifier );
+        /* An F record's bit: haste a third swing, sanctuary half of every
+           blow (gear_item_score's figures). */
+        if ( IS_SET( paf->bitvector, AFF_HASTE ) )
+            s += dl_weight( cls, W_DAM ) * 10;
+        if ( IS_SET( paf->bitvector, AFF_SANCTUARY ) )
+            s += dl_weight( cls, W_HP ) * 200;
+    }
+    return s;
+}
+
+static double dl_dice_score( int number, int size, int cls )
+{
+    return number * ( size + 1 ) / 2.0 * dl_weight( cls, W_DAM ) * 0.5;
+}
+
+/* The slot a prototype would be worn in, as the black market sees it;
+   -1 for none. A weapon's is the weapon slot, and only a weapon's. */
+static int dl_slot_of( int wear_flags, int item_type )
+{
+    size_t i;
+
+    for ( i = 0; i < sizeof(dl_slot_order) / sizeof(dl_slot_order[0]); i++ )
+        if ( IS_SET( wear_flags, dl_slot[dl_slot_order[i]].wear ) )
+        {
+            int s = dl_slot_order[i];
+
+            if ( ( s == DS_WEAPON ) != ( item_type == ITEM_WEAPON ) )
+                return -1;
+            return s;
+        }
+    return -1;
+}
+
+static double dl_parts_score( const AFFECT_DATA *proto, const AFFECT_DATA *own, int item_type,
+                              const int *value, int slot, int cls )
+{
+    double s = dl_affects_score( proto, cls ) + dl_affects_score( own, cls );
+
+    if ( item_type == ITEM_WEAPON )
+        s += dl_dice_score( value[1], value[2], cls );
+    else if ( item_type == ITEM_ARMOR && slot >= 0 )
+        s += ( value[0] + value[1] + value[2] + value[3] ) / 4.0 * dl_slot[slot].ac_times;
+    return s;
+}
+
+double dloot_score( const OBJ_DATA *obj, int cls )
+{
+    if ( obj == NULL || obj->pIndexData == NULL )
+        return 0.0;
+    dl_load();
+    return dl_parts_score( obj->pIndexData->affected, obj->affected, obj->item_type,
+                           obj->value, dl_slot_of( obj->wear_flags, obj->item_type ), cls );
+}
+
+/* ------------------------------------------------------------ ceilings */
+
+static float dl_ceil[MAX_CLASS][DS_N][DL_LEVELS + 1];
+static float dl_base_best[DS_N][DL_LEVELS + 1];   /* dice average or armour */
+static bool  dl_ceil_built;
+
+/* Fills the missing (negative) levels of a row by straight lines between
+   the known ones, flat past the ends; fallback when none is known. */
+static void dl_interpolate( float *row, float fallback )
+{
+    int l, prev = -1;
+
+    for ( l = 1; l <= DL_LEVELS; l++ )
+    {
+        if ( row[l] < 0.0f )
+            continue;
+        if ( prev < 0 )
+        {
+            int j;
+
+            for ( j = 1; j < l; j++ )
+                row[j] = row[l];
+        }
+        else
+        {
+            int j;
+
+            for ( j = prev + 1; j < l; j++ )
+                row[j] = row[prev] + ( row[l] - row[prev] ) * (float) ( j - prev )
+                                                            / (float) ( l - prev );
+        }
+        prev = l;
+    }
+    if ( prev < 0 )
+    {
+        for ( l = 1; l <= DL_LEVELS; l++ )
+            row[l] = fallback * (float) l / (float) DL_LEVELS + 1.0f;
+        return;
+    }
+    for ( l = prev + 1; l <= DL_LEVELS; l++ )
+        row[l] = row[prev];
+}
+
+static void dl_build_ceilings( void )
+{
+    static float at[MAX_CLASS][DS_N][DL_LEVELS + 1];
+    static float base_at[DS_N][DL_LEVELS + 1];
+    int iHash, c, s, l;
+
+    if ( dl_ceil_built )
+        return;
+    dl_ceil_built = true;
+    dl_load();
+    for ( s = 0; s < DS_N; s++ )
+        for ( l = 0; l <= DL_LEVELS; l++ )
+        {
+            base_at[s][l] = -1.0f;
+            for ( c = 0; c < MAX_CLASS; c++ )
+                at[c][s][l] = -1.0f;
+        }
+    for ( iHash = 0; iHash < MAX_KEY_HASH; iHash++ )
+    {
+        OBJ_INDEX_DATA *p;
+
+        for ( p = obj_index_hash[iHash]; p != NULL; p = p->next )
+        {
+            float base;
+
+            /* Race-restricted pieces are left out: the ceiling is what
+               anybody of the class could wear. */
+            if ( p->level < 1 || p->level > DL_LEVELS
+            ||   IS_SET( p->extra_flags, ITEM_RACE_RESTRICTED )
+            ||   ( p->item_type != ITEM_ARMOR && p->item_type != ITEM_WEAPON
+                && p->item_type != ITEM_CLOTHING && p->item_type != ITEM_TREASURE )
+            ||   ( s = dl_slot_of( p->wear_flags, p->item_type ) ) < 0
+            ||   !black_market_gear_candidate( p ) )
+                continue;
+            for ( c = 0; c < MAX_CLASS; c++ )
+            {
+                float score = (float) dl_parts_score( p->affected, NULL, p->item_type,
+                                                      p->value, s, c );
+
+                if ( score > 0.0f && score > at[c][s][p->level] )
+                    at[c][s][p->level] = score;
+            }
+            base = p->item_type == ITEM_WEAPON
+                 ? (float) ( p->value[1] * ( p->value[2] + 1 ) ) / 2.0f
+                 : p->item_type == ITEM_ARMOR
+                 ? (float) ( p->value[0] + p->value[1] + p->value[2] + p->value[3] ) / 4.0f
+                 : 0.0f;
+            if ( base > base_at[s][p->level] )
+                base_at[s][p->level] = base;
+        }
+    }
+    /* The best within five levels below, then ten. */
+    for ( s = 0; s < DS_N; s++ )
+    {
+        for ( l = 1; l <= DL_LEVELS; l++ )
+        {
+            int width, j;
+
+            for ( c = -1; c < MAX_CLASS; c++ )
+            {
+                float best = -1.0f;
+
+                for ( width = 5; width <= 10 && best < 0.0f; width += 5 )
+                    for ( j = UMAX( 1, l - width ); j <= l; j++ )
+                    {
+                        float v = c < 0 ? base_at[s][j] : at[c][s][j];
+
+                        if ( v > best )
+                            best = v;
+                    }
+                if ( c < 0 )
+                    dl_base_best[s][l] = best;
+                else
+                    dl_ceil[c][s][l] = best;
+            }
+        }
+        dl_interpolate( dl_base_best[s], s == DS_WEAPON ? 30.0f : 6.0f );
+        for ( c = 0; c < MAX_CLASS; c++ )
+            dl_interpolate( dl_ceil[c][s], 20.0f );
+    }
+}
+
+static double dl_ceiling( int cls, int slot, int level )
+{
+    dl_build_ceilings();
+    return dl_ceil[URANGE( 0, cls, MAX_CLASS - 1 )][URANGE( 0, slot, DS_N - 1 )]
+                  [URANGE( 1, level, DL_LEVELS )];
+}
+
+static double dl_world_base( int slot, int level )
+{
+    dl_build_ceilings();
+    return dl_base_best[URANGE( 0, slot, DS_N - 1 )][URANGE( 1, level, DL_LEVELS )];
+}
+
+/* A quality's share of the ceiling, gems included, in percent. */
+static void dl_share( int quality, double *lo, double *hi )
+{
+    static const double dlo[6] = { 30, 55, 70, 82, 90, 96 };
+    static const double dhi[6] = { 55, 72, 82, 90, 96, 104 };
+
+    quality = URANGE( 0, quality, 5 );
+    *lo = dl_field( "ceiling", dl_quality_name[quality], 0, dlo[quality] );
+    *hi = dl_field( "ceiling", dl_quality_name[quality], 1, dhi[quality] );
+    *hi = URANGE( 1.0, *hi, 110.0 );
+    *lo = URANGE( 0.0, *lo, *hi );
+}
+
+double dloot_top_share( int quality )
+{
+    double lo, hi;
+
+    dl_share( quality, &lo, &hi );
+    return hi;
+}
+
+/* ---------------------------------------------------------------- gems */
+
+static int dl_gem_place( int slot, bool fist )
+{
+    if ( fist )
+        return GP_FIST;
+    return dl_slot[URANGE( 0, slot, DS_N - 1 )].place;
+}
+
+/* A gem's bonuses in a place: applies and amounts, the count. */
+static int dl_gem_bonus( int id, int place, sh_int apply[], int amount[], int max )
+{
+    int type = DGEM_TYPE( id ), grade = DGEM_GRADE( id ), row, i, n = 0;
+    const DL_GEM_TYPE *g;
+
+    dl_load();
+    if ( type < 1 || type > dl_ntypes || grade < 0 || grade >= dl_ngrades )
+        return 0;
+    g = &dl_gem[type];
+    row = place == GP_FIST && !g->has_fist ? GP_WEAPON : place;
+    for ( i = 0; i < g->nterm[row] && n < max; i++ )
+    {
+        int v = dl_gem_term_value( &g->term[row][i], dl_grade[grade].k, dl_grade[grade].h );
+
+        if ( v != 0 )
+        {
+            apply[n] = g->term[row][i].apply;
+            amount[n] = v;
+            n++;
+        }
+    }
+    return n;
+}
+
+static int dl_gem_flag( int id, int place )
+{
+    int type = DGEM_TYPE( id ), grade = DGEM_GRADE( id );
+
+    if ( place != GP_WEAPON || type < 1 || type > dl_ntypes || dl_gem[type].flag == 0
+    ||   grade < dl_gem[type].flag_grade )
+        return 0;
+    return dl_gem[type].flag;
+}
+
+static double dl_gem_score( int id, int place, int cls )
+{
+    sh_int apply[4];
+    int amount[4], n, i;
+    double s = 0.0;
+
+    n = dl_gem_bonus( id, place, apply, amount, 4 );
+    for ( i = 0; i < n; i++ )
+        s += dl_affect_score( cls, apply[i], amount[i] );
+    return s;
+}
+
+int dgem_min_level( int id )
+{
+    int grade = DGEM_GRADE( id );
+
+    dl_load();
+    return grade >= 0 && grade < dl_ngrades ? dl_grade[grade].min : 1;
+}
+
+/* The best grade an item of this level takes. */
+static int dl_best_grade( int level )
+{
+    int g, best = 0;
+
+    dl_load();
+    for ( g = 0; g < dl_ngrades; g++ )
+        if ( dl_grade[g].min <= level )
+            best = g;
+    return best;
+}
+
+/* What one socket reserves: the most any stone of the best grade the level
+   allows adds in this place, for this class (decided option (a)). */
+static double dl_reserve( int cls, int place, int level )
+{
+    int t, grade = dl_best_grade( level );
+    double best = 0.0;
+
+    for ( t = 1; t <= dl_ntypes; t++ )
+    {
+        double s = dl_gem_score( DGEM_ID( t, grade ), place, cls );
+
+        if ( s > best )
+            best = s;
+    }
+    return best;
+}
+
+int dgem_id( const OBJ_DATA *gem )
+{
+    int v;
+
+    if ( gem == NULL || gem->pIndexData == NULL )
+        return 0;
+    v = gem->pIndexData->vnum;
+    if ( v < OBJ_VNUM_DUNGEON_GEM_LO || v > OBJ_VNUM_DUNGEON_GEM_HI )
+        return 0;
+    return DGEM_ID( ( v - OBJ_VNUM_DUNGEON_GEM_LO ) / 10 + 1, ( v - OBJ_VNUM_DUNGEON_GEM_LO ) % 10 );
+}
+
+bool dungeon_gem_object( const OBJ_DATA *obj )
+{
+    return dgem_id( obj ) != 0;
+}
+
+const char *dgem_name( int id, char *buf, size_t size )
+{
+    int type = DGEM_TYPE( id ), grade = DGEM_GRADE( id );
+
+    dl_load();
+    if ( type < 1 || type > dl_ntypes || grade < 0 || grade >= dl_ngrades )
+        toc_strlcpy( buf, "a stone", size );
+    else
+        snprintf( buf, size, "%s %s %s",
+                  strchr( "aeiouAEIOU", dl_grade[grade].name[0] ) != NULL ? "an" : "a",
+                  dl_grade[grade].name, dl_gem[type].name );
+    return buf;
+}
+
+long dloot_kill_value( int level )
+{
+    return black_market_kill_value( URANGE( 1, level, 60 ) );
+}
+
+OBJ_DATA *dgem_create( int id )
+{
+    OBJ_INDEX_DATA *p;
+    OBJ_DATA *gem;
+    int type = DGEM_TYPE( id ), grade = DGEM_GRADE( id );
+
+    if ( type < 1 || type > DGEM_TYPES || grade < 0 || grade >= DGEM_GRADES
+    ||   ( p = get_obj_index( OBJ_VNUM_DUNGEON_GEM_LO + 10 * ( type - 1 ) + grade ) ) == NULL )
+        return NULL;
+    gem = create_object( p, -UMAX( 1, p->level ) );
+    /* One kill's worth a grade, at the grade's level. */
+    gem->cost = ( grade + 1 ) * dloot_kill_value( dgem_min_level( id ) )
+              * (long) URANGE( 0, dl_field( "cost.kills", "gem", 0, 1.0 ), 100 );
+    return gem;
+}
+
+/* ------------------------------------------------------- the history */
+
+static EXTRA_DESCR_DATA *dl_history( const OBJ_DATA *obj )
+{
+    EXTRA_DESCR_DATA *ed;
+
+    if ( obj == NULL )
+        return NULL;
+    for ( ed = obj->extra_descr; ed != NULL; ed = ed->next )
+        if ( ed->keyword != NULL && is_name( "provenance", ed->keyword ) )
+            return ed;
+    return NULL;
+}
+
+bool dungeon_loot_item( const OBJ_DATA *obj )
+{
+    return obj != NULL && obj->pIndexData != NULL
+        && obj->pIndexData->vnum >= OBJ_VNUM_DUNGEON_ITEM_LO
+        && obj->pIndexData->vnum <= OBJ_VNUM_DUNGEON_ITEM_HI;
+}
+
+const char *dloot_quality_name( int quality )
+{
+    return quality >= 0 && quality < 6 ? dl_quality_name[quality] : "plain";
+}
+
+int dloot_quality( const OBJ_DATA *obj )
+{
+    EXTRA_DESCR_DATA *ed;
+    const char *q;
+    int i;
+
+    if ( !dungeon_loot_item( obj ) || ( ed = dl_history( obj ) ) == NULL
+    ||   ed->description == NULL || ( q = strstr( ed->description, "Quality: " ) ) == NULL )
+        return -1;
+    q += 9;
+    for ( i = 5; i >= 0; i-- )
+        if ( !str_prefix( dl_quality_name[i], q ) )
+            return i;
+    return -1;
+}
+
+int dloot_aim_class( const OBJ_DATA *obj, const CHAR_DATA *fallback )
+{
+    EXTRA_DESCR_DATA *ed;
+    const char *m;
+
+    if ( ( ed = dl_history( obj ) ) != NULL && ed->description != NULL
+    &&   ( m = strstr( ed->description, "made for a" ) ) != NULL )
+    {
+        char word[32];
+        int c;
+
+        m += 10;
+        if ( *m == 'n' )
+            m++;
+        while ( *m == ' ' )
+            m++;
+        for ( c = 0; c < 31 && isalpha( (unsigned char) m[c] ); c++ )
+            word[c] = m[c];
+        word[c] = '\0';
+        if ( ( c = dl_class_named( word ) ) >= 0 )
+            return c;
+    }
+    return dl_class_of( fallback );
+}
+
+static int dl_piece_slot( const OBJ_DATA *obj )
+{
+    return dl_slot_of( obj->wear_flags, obj->item_type );
+}
+
+static bool dl_is_fist( const OBJ_DATA *obj )
+{
+    return obj != NULL && obj->pIndexData != NULL && obj->pIndexData->vnum == DL_VNUM_FIST;
+}
+
+double dloot_ceiling_for( const OBJ_DATA *obj, int cls )
+{
+    int slot = dl_piece_slot( obj );
+
+    if ( slot < 0 )
+        return 0.0;
+    return dl_ceiling( cls, slot, obj->level );
+}
+
+/* ------------------------------------------------------------- sockets */
+
+static AFFECT_DATA *dl_affect_new( sh_int type, sh_int level, sh_int location, int modifier,
+                                   int bitvector )
+{
+    AFFECT_DATA *paf = new_affect();
+
+    paf->next = NULL;
+    paf->type = type;
+    paf->level = level;
+    paf->duration = -1;
+    paf->location = location;
+    paf->modifier = modifier;
+    paf->bitvector = bitvector;
+    paf->bitvector2 = 0;
+    paf->rounds = 0;
+    return paf;
+}
+
+static void dl_affect_add( OBJ_DATA *obj, AFFECT_DATA *paf )
+{
+    paf->next = obj->affected;
+    obj->affected = paf;
+}
+
+static bool dl_is_head( const AFFECT_DATA *paf )
+{
+    return paf->type == gsn_socket && gsn_socket > 0 && paf->level >= 0 && paf->level < 100;
+}
+
+/* The sockets, filled first (by gem id, highest first), then the empty
+   ones: the same order whatever order the affects were read back in. */
+int dloot_sockets( const OBJ_DATA *obj, int ids[], int max )
+{
+    AFFECT_DATA *paf;
+    int n = 0, i, j;
+
+    if ( obj == NULL )
+        return 0;
+    for ( paf = obj->affected; paf != NULL; paf = paf->next )
+        if ( dl_is_head( paf ) && n < max )
+            ids[n++] = paf->level;
+    for ( i = 1; i < n; i++ )
+        for ( j = i; j > 0 && ids[j] > ids[j - 1]; j-- )
+        {
+            int t = ids[j];
+
+            ids[j] = ids[j - 1];
+            ids[j - 1] = t;
+        }
+    return n;
+}
+
+bool dungeon_has_gems( const OBJ_DATA *obj )
+{
+    int ids[DLOOT_MAX_SOCKETS + 4];
+
+    return dungeon_loot_item( obj ) && dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 ) > 0
+        && ids[0] > 0;
+}
+
+/* Takes one affect of the socket skill at this level out of the object. */
+static bool dl_take_affect( OBJ_DATA *obj, int level )
+{
+    AFFECT_DATA *paf, *prev = NULL;
+
+    for ( paf = obj->affected; paf != NULL; prev = paf, paf = paf->next )
+        if ( paf->type == gsn_socket && paf->level == level )
+        {
+            if ( prev == NULL )
+                obj->affected = paf->next;
+            else
+                prev->next = paf->next;
+            paf->next = NULL;
+            free_affect( paf );
+            return true;
+        }
+    return false;
+}
+
+/* The weapon flags the gems in a weapon grant, set anew: the old records
+   lifted with the flags they added, then one record for each flag a gem
+   gives that the weapon did not have of its own. */
+static void dl_refresh_gem_flags( OBJ_DATA *obj )
+{
+    AFFECT_DATA *paf;
+    int ids[DLOOT_MAX_SOCKETS + 4], n, i, want = 0;
+    bool again = true;
+
+    while ( again )
+    {
+        again = false;
+        for ( paf = obj->affected; paf != NULL; paf = paf->next )
+            if ( paf->type == gsn_socket && paf->level == 200 )
+            {
+                if ( obj->item_type == ITEM_WEAPON )
+                    obj->value[4] &= ~paf->modifier;
+                dl_take_affect( obj, 200 );
+                again = true;
+                break;
+            }
+    }
+    if ( obj->item_type != ITEM_WEAPON || dl_is_fist( obj ) )
+        return;
+    n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+    for ( i = 0; i < n; i++ )
+        if ( ids[i] > 0 )
+            want |= dl_gem_flag( ids[i], GP_WEAPON );
+    for ( i = 0; i < 31; i++ )
+    {
+        int bit = 1 << i;
+
+        if ( ( want & bit ) && !( obj->value[4] & bit ) )
+        {
+            obj->value[4] |= bit;
+            dl_affect_add( obj, dl_affect_new( gsn_socket, 200, APPLY_NONE, bit, 0 ) );
+        }
+    }
+}
+
+void dloot_socket_set( OBJ_DATA *obj, int index, int id )
+{
+    int ids[DLOOT_MAX_SOCKETS + 4], n, old, place, i, nb;
+    sh_int apply[4];
+    int amount[4];
+
+    if ( obj == NULL || gsn_socket <= 0 )
+        return;
+    n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+    if ( index < 0 || index >= n )
+        return;
+    old = ids[index];
+    place = dl_gem_place( dl_piece_slot( obj ), dl_is_fist( obj ) );
+    /* The old stone out: its socket and its further bonuses. */
+    dl_take_affect( obj, old );
+    if ( old > 0 )
+    {
+        nb = dl_gem_bonus( old, place, apply, amount, 4 );
+        for ( i = 1; i < nb; i++ )
+            dl_take_affect( obj, 100 + old );
+    }
+    /* The new one in. */
+    nb = id > 0 ? dl_gem_bonus( id, place, apply, amount, 4 ) : 0;
+    dl_affect_add( obj, dl_affect_new( gsn_socket, (sh_int) id,
+                                       nb > 0 ? apply[0] : (sh_int) APPLY_NONE,
+                                       nb > 0 ? amount[0] : 0, 0 ) );
+    for ( i = 1; i < nb; i++ )
+        dl_affect_add( obj, dl_affect_new( gsn_socket, (sh_int) ( 100 + id ), apply[i],
+                                           amount[i], 0 ) );
+    dl_refresh_gem_flags( obj );
+}
+
+bool dloot_socket_fits( OBJ_DATA *obj, int index, int id, const CHAR_DATA *ch, double *pct )
+{
+    int ids[DLOOT_MAX_SOCKETS + 4], n, cls, quality;
+    double ceiling, score;
+
+    *pct = 0.0;
+    n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+    if ( index < 0 || index >= n )
+        return false;
+    cls = dloot_aim_class( obj, ch );
+    quality = UMAX( 0, dloot_quality( obj ) );
+    ceiling = dloot_ceiling_for( obj, cls );
+    {
+        int old = ids[index];
+
+        dloot_socket_set( obj, index, id );
+        score = dloot_score( obj, cls );
+        /* Back as it was: the stone goes in only if the jeweler says so. */
+        n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+        for ( index = 0; index < n && ids[index] != id; index++ )
+            ;
+        dloot_socket_set( obj, index, old );
+    }
+    *pct = ceiling > 0.0 ? 100.0 * score / ceiling : 0.0;
+    return *pct <= dloot_top_share( quality ) + 1e-6;
+}
+
+long dloot_unsocket_fee( const OBJ_DATA *obj )
+{
+    return (long) dl_field( "jeweler", "unsocket", 0, 5.0 ) * dloot_kill_value( obj->level );
+}
+
+/* ----------------------------------------------------------- the rolls */
+
+static double dl_uniform( double lo, double hi )
+{
+    if ( hi <= lo )
+        return lo;
+    return lo + ( hi - lo ) * number_range( 0, 10000 ) / 10000.0;
+}
+
+/* One of n weights, or -1 when they are all nothing. */
+static int dl_pick( const double *w, int n )
+{
+    double total = 0.0, r;
+    int i;
+
+    for ( i = 0; i < n; i++ )
+        total += UMAX( 0.0, w[i] );
+    if ( total <= 0.0 )
+        return -1;
+    r = dl_uniform( 0.0, total );
+    for ( i = 0; i < n; i++ )
+    {
+        if ( w[i] <= 0.0 )
+            continue;
+        if ( r < w[i] )
+            return i;
+        r -= w[i];
+    }
+    for ( i = n - 1; i >= 0; i-- )
+        if ( w[i] > 0.0 )
+            return i;
+    return -1;
+}
+
+static const char *dl_any( const DL_WORDS_LIST *list )
+{
+    return list->n > 0 ? list->w[number_range( 0, list->n - 1 )] : "";
+}
+
+/* A quality for a source: tuning's loot.trash and tier.* rows. */
+static int dl_roll_quality( int source )
+{
+    const char *key = source == DLOOT_BOSS ? "tier.boss" : source == DLOOT_TRASH ? "loot.trash"
+                    : "tier.mini";
+    double w[6];
+    int q;
+
+    for ( q = 0; q < 6; q++ )
+        w[q] = dl_field( key, dl_quality_name[q], 0, q == 0 ? 1.0 : 0.0 );
+    return UMAX( 0, dl_pick( w, 6 ) );
+}
+
+/* The class a piece is made for: the receiver's, or for a tradeable tier
+   one time in ten (aim.offclass) one of the other five. */
+static int dl_roll_aim( int cls, int quality )
+{
+    double off = dl_field( "aim.offclass", dl_quality_name[quality], 0,
+                           quality >= DQUALITY_EPIC ? 0.0 : 10.0 );
+
+    if ( quality >= DQUALITY_EPIC || off <= 0.0 || number_range( 1, 10000 ) > (int) ( off * 100 ) )
+        return cls;
+    {
+        int other = number_range( 0, MAX_CLASS - 2 );
+
+        return other >= cls ? other + 1 : other;
+    }
+}
+
+/* A slot for a class: weapons half as often for the casters, shields half
+   as often for a thief; a monk's weapon roll becomes fist wraps or arms. */
+static int dl_roll_slot( int cls, bool *fist )
+{
+    double w[DS_N];
+    int s;
+    char key[32];
+
+    *fist = false;
+    snprintf( key, sizeof(key), "aim.base.%s", dl_class_name[cls] );
+    for ( s = 0; s < DS_N; s++ )
+        w[s] = 1.0;
+    w[DS_WEAPON] = dl_field( key, "weapon", 0, 1.0 );
+    w[DS_SHIELD] = dl_field( key, "shield", 0, 1.0 );
+    if ( cls == CLASS_MONK )
+        w[DS_WEAPON] = 1.0;
+    s = dl_pick( w, DS_N );
+    if ( s < 0 )
+        s = DS_BODY;
+    if ( cls == CLASS_MONK && s == DS_WEAPON )
+    {
+        double hands = dl_field( key, "hands", 0, 60.0 ), arms = dl_field( key, "arms", 0, 40.0 );
+
+        if ( dl_uniform( 0.0, hands + arms ) < hands )
+        {
+            *fist = true;
+            return DS_HANDS;
+        }
+        return DS_ARMS;
+    }
+    return s;
+}
+
+static int dl_roll_base( int cls )
+{
+    double w[DL_NBASES];
+    char key[32];
+    int b;
+
+    snprintf( key, sizeof(key), "aim.base.%s", dl_class_name[cls] );
+    for ( b = 0; b < DL_NBASES; b++ )
+        w[b] = dl_field( key, dl_bases[b].name, 0, 0.0 );
+    b = dl_pick( w, DL_NBASES );
+    return b < 0 ? 0 : b;
+}
+
+/* One stat line of a piece while it is made. */
+typedef struct dl_comp
+{
+    int    affix;
+    sh_int apply;
+    int    amount;          /* the modifier's size, its sign by the apply */
+} DL_COMP;
+
+static int dl_modifier( sh_int apply, int amount )
+{
+    return apply == APPLY_AC || apply == APPLY_SAVING_SPELL ? -amount : amount;
+}
+
+/* A component's standard amounts at levels 1 and 59, for the pairs. */
+static void dl_standard( sh_int apply, int *lo, int *hi )
+{
+    switch ( apply )
+    {
+    case APPLY_HIT: case APPLY_MANA: *lo = 5; *hi = 60; break;
+    case APPLY_AC:                   *lo = 2; *hi = 20; break;
+    case APPLY_HITROLL: case APPLY_DAMROLL: case APPLY_SAVING_SPELL:
+                                     *lo = 1; *hi = 6; break;
+    default:                         *lo = 1; *hi = 3; break;
+    }
+}
+
+static int dl_scaled( int lo, int hi, int level, double pct )
+{
+    double v = ( lo + ( hi - lo ) * ( level - 1 ) / (double) ( DL_LEVELS - 1 ) ) * pct;
+
+    return UMAX( 1, (int) ( v + 0.5 ) );
+}
+
+static bool dl_affix_fits( const DL_AFFIX *a, int slot, bool fist )
+{
+    bool weapon = slot == DS_WEAPON && !fist;
+    bool jewel = slot == DS_FINGER || slot == DS_NECK || slot == DS_WRIST;
+
+    switch ( a->slots )
+    {
+    case 1:  return !weapon;
+    case 2:  return weapon;
+    case 3:  return jewel;
+    default: return true;
+    }
+}
+
+static double dl_comp_score( const DL_COMP *c, int n, int cls )
+{
+    double s = 0.0;
+    int i;
+
+    for ( i = 0; i < n; i++ )
+        s += dl_affect_score( cls, c[i].apply, dl_modifier( c[i].apply, c[i].amount ) );
+    return s;
+}
+
+/* The per-point worth of a component, for the trim: the lowest first. */
+static double dl_comp_worth( const DL_COMP *c, int cls )
+{
+    return dl_affect_score( cls, c->apply, dl_modifier( c->apply, 1 ) );
+}
+
+static const char *dl_noun_for( int slot, int base, bool fist, bool *plural )
+{
+    const char *noun;
+    int n = 0;
+
+    *plural = false;
+    if ( fist )
+    {
+        *plural = true;
+        return "fist wraps";
+    }
+    if ( slot == DS_WEAPON )
+    {
+        while ( n < 4 && dl_bases[base].nouns[n] != NULL )
+            n++;
+        return dl_bases[base].nouns[number_range( 0, n - 1 )];
+    }
+    while ( n < 4 && dl_nouns[slot][n] != NULL )
+        n++;
+    noun = dl_nouns[slot][number_range( 0, UMAX( 0, n - 1 ) )];
+    if ( noun == NULL )
+        return "piece";
+    if ( noun[strlen( noun ) - 1] == '*' )
+    {
+        static char bare[32];
+
+        toc_strlcpy( bare, noun, sizeof(bare) );
+        bare[strlen( bare ) - 1] = '\0';
+        *plural = true;
+        return bare;
+    }
+    return noun;
+}
+
+static const char *dl_article( const char *word )
+{
+    return strchr( "aeiouAEIOU", word[0] ) != NULL ? "an" : "a";
+}
+
+/* Whether a space-separated list holds this word whole. */
+static bool dl_has_word( const char *list, const char *word )
+{
+    size_t n = strlen( word );
+
+    while ( *list != '\0' )
+    {
+        size_t len = strcspn( list, " " );
+
+        if ( len == n && !strncmp( list, word, n ) )
+            return true;
+        list += len;
+        while ( *list == ' ' )
+            list++;
+    }
+    return false;
+}
+
+/* The keywords of a name: its words and the noun's lower-cased, without
+   commas and apostrophes, small words or repeats, and the quality's. */
+static void dl_keywords( char *out, size_t size, const char *name, const char *noun,
+                         int quality )
+{
+    char buf[MAX_INPUT_LENGTH], word[MAX_INPUT_LENGTH];
+    const char *p = buf;
+
+    snprintf( buf, sizeof(buf), "%s %s %s", name, noun, dl_quality_name[quality] );
+    out[0] = '\0';
+    while ( *p != '\0' )
+    {
+        size_t n = 0;
+
+        while ( *p == ' ' )
+            p++;
+        while ( *p != '\0' && *p != ' ' && n + 1 < sizeof(word) )
+        {
+            if ( *p != ',' && *p != '\'' )
+                word[n++] = (char) tolower( (unsigned char) *p );
+            p++;
+        }
+        word[n] = '\0';
+        if ( n == 0 || !str_cmp( word, "a" ) || !str_cmp( word, "an" ) || !str_cmp( word, "of" )
+        ||   !str_cmp( word, "the" ) || dl_has_word( out, word ) )
+            continue;
+        if ( out[0] != '\0' )
+            toc_strlcat( out, " ", size );
+        toc_strlcat( out, word, size );
+    }
+}
+
+/* A name in WoW's style with ToC's words (section 4), at most 36. */
+static void dl_name( char *out, size_t size, int quality, int slot, const char *noun,
+                     bool plural, const char *prefix, const char *suffix, char *lore,
+                     size_t lsize, int base )
+{
+    char rare[80], cand[256];
+    int tries;
+
+    lore[0] = '\0';
+    for ( tries = 0; tries < 8; tries++ )
+    {
+        snprintf( rare, sizeof(rare), "%s%s", dl_any( &dl_rare_first ),
+                  dl_any( &dl_rare_second[slot] ) );
+        switch ( quality )
+        {
+        case DQUALITY_JUNK:
+        case DQUALITY_COMMON:
+        {
+            const char *word = dl_any( quality == DQUALITY_JUNK ? &dl_junk : &dl_common );
+
+            if ( plural )
+                snprintf( cand, sizeof(cand), "%s %s", word, noun );
+            else
+                snprintf( cand, sizeof(cand), "%s %s %s", dl_article( word ), word, noun );
+            break;
+        }
+        case DQUALITY_MAGIC:
+        {
+            char head[96];
+
+            if ( prefix != NULL )
+                snprintf( head, sizeof(head), "%s %s", prefix, noun );
+            else
+                toc_strlcpy( head, noun, sizeof(head) );
+            if ( tries > 0 )
+                suffix = NULL;      /* too long: the suffix goes first */
+            if ( plural )
+                snprintf( cand, sizeof(cand), "%s%s%s", head, suffix != NULL ? " " : "",
+                          suffix != NULL ? suffix : "" );
+            else
+                snprintf( cand, sizeof(cand), "%s %s%s%s", dl_article( head ), head,
+                          suffix != NULL ? " " : "", suffix != NULL ? suffix : "" );
+            break;
+        }
+        case DQUALITY_RARE:
+            if ( plural || tries > 2 )
+                snprintf( cand, sizeof(cand), "%s %s", rare, noun );
+            else
+                snprintf( cand, sizeof(cand), "%s, %s %s", rare, dl_article( noun ), noun );
+            break;
+        case DQUALITY_EPIC:
+            snprintf( cand, sizeof(cand), "%s of %s", rare, dl_any( &dl_epic_place ) );
+            break;
+        default:
+        {
+            int pick[DL_LEGENDS], n = 0, i;
+
+            for ( i = 0; i < dl_nlegend; i++ )
+            {
+                if ( dl_legend[i].slot != slot )
+                    continue;
+                /* A weapon's lore names no other weapon than its own. */
+                if ( slot == DS_WEAPON )
+                {
+                    int b;
+                    bool other = false;
+
+                    for ( b = 0; b < DL_NBASES; b++ )
+                        if ( b != base && strstr( dl_legend[i].lore, dl_bases[b].name ) != NULL )
+                            other = true;
+                    if ( other )
+                        continue;
+                }
+                pick[n++] = i;
+            }
+            if ( n > 0 && tries < 4 )
+            {
+                i = pick[number_range( 0, n - 1 )];
+                toc_strlcpy( cand, dl_legend[i].name, sizeof(cand) );
+                toc_strlcpy( lore, dl_legend[i].lore, lsize );
+            }
+            else
+                snprintf( cand, sizeof(cand), "%s of %s", rare, dl_any( &dl_epic_place ) );
+            break;
+        }
+        }
+        if ( strlen( cand ) <= DL_NAME_MAX )
+        {
+            toc_strlcpy( out, cand, size );
+            return;
+        }
+    }
+    toc_strlcpy( out, noun, size );
+}
+
+/* The legendary powers by class (aim.power): two each, even odds. */
+static int dl_roll_power( int cls )
+{
+    const DTUNE_ROW *r = dl_row( "aim.power" );
+    const char *pick = NULL;
+    int i;
+
+    if ( r != NULL )
+        for ( i = 0; i + 2 < r->ntok; i++ )
+            if ( !str_cmp( r->tok[i], dl_class_name[cls] ) )
+            {
+                pick = r->tok[i + 1 + number_range( 0, 1 )];
+                break;
+            }
+    if ( pick == NULL )
+        pick = "infravision";
+    if ( !str_cmp( pick, "fly" ) )           return AFF_FLYING;
+    if ( !str_cmp( pick, "detect_hidden" ) ) return AFF_DETECT_HIDDEN;
+    if ( !str_cmp( pick, "detect_invis" ) )  return AFF_DETECT_INVIS;
+    return AFF_INFRARED;
+}
+
+/* What a piece is, for the self-check and the log. */
+typedef struct dl_made
+{
+    int    cls, level, quality, slot, sockets;
+    bool   fist;
+    double ceiling, reserve, base_top;
+} DL_MADE;
+
+static void dl_history_write( OBJ_DATA *obj, const char *finder, int quality, int cls,
+                              const char *lore, const char *keywords )
+{
+    EXTRA_DESCR_DATA *ed;
+    char text[MAX_STRING_LENGTH], when[32], line[256];
+    struct tm *tm = localtime( &current_time );
+
+    if ( tm == NULL || strftime( when, sizeof(when), "%Y-%m-%d", tm ) == 0 )
+        toc_strlcpy( when, "an unknown day", sizeof(when) );
+    snprintf( text, sizeof(text), "%s, item level %d.\n\r", obj->short_descr, obj->level );
+    if ( lore != NULL && lore[0] != '\0' )
+    {
+        snprintf( line, sizeof(line), "  \"%s.\"\n\r", lore );
+        toc_strlcat( text, line, sizeof(text) );
+    }
+    snprintf( line, sizeof(line), "Quality: %s; made for %s %s.\n\r", dl_quality_name[quality],
+              dl_article( dl_class_name[cls] ), dl_class_name[cls] );
+    toc_strlcat( text, line, sizeof(text) );
+    /* A serial: the time in thousandths, never repeated (a thousand a
+       second before it runs ahead of the clock). */
+    {
+        long long serial = (long long) current_time * 1000;
+
+        if ( serial <= dl_serial_n )
+            serial = dl_serial_n + 1;
+        dl_serial_n = serial;
+    }
+    if ( dl_ctx_run > 0 && finder != NULL )
+        snprintf( line, sizeof(line), "Found by %s on floor %d of %s (run %d), %s; "
+                  "serial %lld.\n\r", finder, dl_ctx_floor,
+                  dl_ctx_where[0] != '\0' ? dl_ctx_where : "a dungeon", dl_ctx_run, when,
+                  dl_serial_n );
+    else
+        snprintf( line, sizeof(line), "Made in the warden's hall, %s; serial %lld.\n\r", when,
+                  dl_serial_n );
+    toc_strlcat( text, line, sizeof(text) );
+    ed = extra_descr_new();
+    snprintf( line, sizeof(line), "%s provenance", keywords );
+    ed->keyword = str_dup( line );
+    ed->description = str_dup( text );
+    ed->next = obj->extra_descr;
+    obj->extra_descr = ed;
+}
+
+/* One piece: class cls, level, quality; slot -1 to roll one. NULL when the
+   templates are missing. */
+static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
+                          const char *finder, DL_MADE *made )
+{
+    OBJ_INDEX_DATA *p;
+    OBJ_DATA *obj;
+    DL_COMP comp[DL_COMPONENTS];
+    int ncomp = 0, chosen[6], nchosen = 0, want = 0, base = 0, sockets, smin, smax;
+    int dice_n = 0, dice_s = 0, flags = 0, i, place;
+    bool two = false, plural, top_roll = false;
+    double c, r, lo, hi, base_lo, base_hi, gap, shift, t, target, score;
+    const char *prefix = NULL, *suffix = NULL, *noun;
+    char name[64], keys[MAX_INPUT_LENGTH], buf[MAX_STRING_LENGTH], lore[96];
+    static const double allowance[6] = { 0, 2, 4, 4, 5, 6 };
+
+    dl_load();
+    cls = URANGE( 0, cls, MAX_CLASS - 1 );
+    quality = URANGE( 0, quality, 5 );
+    level = URANGE( 1, level, DL_LEVELS );
+    if ( slot < 0 )
+        slot = dl_roll_slot( cls, &fist );
+    if ( slot == DS_WEAPON )
+    {
+        base = dl_roll_base( cls );
+        two = dl_bases[base].wclass == WEAPON_POLEARM;
+    }
+    p = get_obj_index( fist ? DL_VNUM_FIST : two ? DL_VNUM_GREAT : dl_slot[slot].vnum );
+    if ( p == NULL )
+        return NULL;
+    place = dl_gem_place( slot, fist );
+
+    /* The ceiling, what a socket reserves, and how many. */
+    c = dl_ceiling( cls, slot, level );
+    r = dl_reserve( cls, place, level );
+    dl_share( quality, &lo, &hi );
+    {
+        static const char *const kinds[4] = { "weapon", "body", "other", "jewel" };
+        int kind = fist ? SK_WEAPON : dl_slot[slot].sockets;
+
+        smax = (int) dl_field( "sockets", kinds[kind], quality, 0.0 );
+        smax = URANGE( 0, smax, DLOOT_MAX_SOCKETS - 1 );
+        if ( two && quality == DQUALITY_EPIC )
+            smax++;
+        smin = quality >= DQUALITY_EPIC ? UMIN( 1, smax ) : 0;
+        sockets = number_range( smin, UMAX( smin, smax ) );
+    }
+    /* A full set must still leave the base a real share (30%). */
+    while ( sockets > 0 && c > 0.0 && hi - sockets * 100.0 * r / c < 30.0 )
+        sockets--;
+    base_hi = hi - allowance[quality];
+    base_lo = UMAX( 0.0, lo - allowance[quality] );
+    gap = hi - base_hi;
+    shift = c > 0.0 ? UMAX( 0.0, sockets * 100.0 * r / c - gap ) : 0.0;
+    base_hi -= shift;
+    base_lo = UMIN( UMAX( 25.0, base_lo - shift ), base_hi );
+
+    /* The affixes, by the class's column. */
+    switch ( quality )
+    {
+    case DQUALITY_MAGIC: want = number_range( 1, 2 ); break;
+    case DQUALITY_RARE:  want = number_range( 3, 4 ); break;
+    case DQUALITY_EPIC:
+    case DQUALITY_LEGENDARY: want = 4; break;
+    default: want = 0; break;
+    }
+    while ( nchosen < want )
+    {
+        double w[DL_AFFIXES];
+        int a;
+
+        for ( a = 0; a < dl_naffix; a++ )
+        {
+            bool taken = false;
+
+            for ( i = 0; i < nchosen; i++ )
+                if ( chosen[i] == a )
+                    taken = true;
+            w[a] = taken || !dl_affix_fits( &dl_affix[a], slot, fist ) ? 0.0 : dl_affix[a].w[cls];
+            /* A magic piece is named by one prefix and one suffix. */
+            if ( quality == DQUALITY_MAGIC
+            &&   ( ( dl_affix[a].prefix && prefix != NULL ) || ( !dl_affix[a].prefix && suffix != NULL ) ) )
+                w[a] = 0.0;
+        }
+        if ( ( a = dl_pick( w, dl_naffix ) ) < 0 )
+            break;
+        chosen[nchosen++] = a;
+        if ( dl_affix[a].prefix && prefix == NULL )
+            prefix = dl_affix[a].word;
+        else if ( !dl_affix[a].prefix && suffix == NULL )
+            suffix = dl_affix[a].word;
+    }
+    {
+        double amount_pct = quality == DQUALITY_MAGIC ? 0.60 : quality == DQUALITY_RARE ? 0.80
+                          : quality == DQUALITY_EPIC ? 0.90 : dl_uniform( 0.95, 1.0 );
+
+        for ( i = 0; i < nchosen; i++ )
+        {
+            const DL_AFFIX *a = &dl_affix[chosen[i]];
+            int j;
+
+            if ( a->kind == 1 )
+                top_roll = true;
+            else if ( a->kind == 2 )
+                flags |= a->flag;
+            else
+                for ( j = 0; j < a->napply && ncomp < DL_COMPONENTS; j++ )
+                {
+                    int alo = a->min, ahi = a->max;
+                    double pair = 1.0;
+
+                    if ( a->napply > 1 )
+                    {
+                        dl_standard( a->apply[j], &alo, &ahi );
+                        pair = 0.75;
+                    }
+                    comp[ncomp].affix = chosen[i];
+                    comp[ncomp].apply = a->apply[j];
+                    comp[ncomp].amount = dl_scaled( alo, ahi, level, amount_pct * pair );
+                    ncomp++;
+                }
+        }
+    }
+
+    /* The base roll's share, and what it is of the ceiling. */
+    t = top_roll ? base_hi : dl_uniform( base_lo, base_hi );
+    target = t * c / 100.0;
+
+    /* A weapon's dice: its share of the world's best at the level; a
+       thief's dagger in the top third, the stab being the dice. */
+    if ( slot == DS_WEAPON && !fist )
+    {
+        double avg = dl_world_base( DS_WEAPON, level ) * t / 100.0;
+
+        if ( cls == CLASS_THIEF && dl_bases[base].wclass == WEAPON_DAGGER )
+            avg = dl_world_base( DS_WEAPON, level )
+                * dl_uniform( base_hi - ( base_hi - base_lo ) / 3.0, base_hi ) / 100.0;
+        dice_n = URANGE( 1, 1 + level / 12, 6 );
+        dice_s = UMAX( 2, (int) ( 2.0 * avg / dice_n - 1.0 ) );
+    }
+
+    /* The trim: what the class weighs least goes first, a point at a time
+       (a thief's damroll before the dice); then the dice. */
+    for ( ;; )
+    {
+        int worst = -1;
+        double worth = 0.0;
+
+        score = dl_comp_score( comp, ncomp, cls )
+              + ( dice_n > 0 ? dl_dice_score( dice_n, dice_s, cls ) : 0.0 );
+        if ( score <= target + 1e-9 )
+            break;
+        for ( i = 0; i < ncomp; i++ )
+        {
+            double w = dl_comp_worth( &comp[i], cls );
+
+            if ( comp[i].amount > 0 && w > 0.0 && ( worst < 0 || w < worth ) )
+            {
+                worst = i;
+                worth = w;
+            }
+        }
+        if ( worst >= 0 )
+            comp[worst].amount--;
+        else if ( dice_s > 2 )
+            dice_s--;
+        else if ( dice_n > 1 )
+            dice_n--;
+        else
+            break;
+    }
+    /* Components the trim emptied go, and with a magic piece's last
+       prefix or suffix stat its word. */
+    for ( i = 0; i < ncomp; )
+        if ( comp[i].amount <= 0 )
+        {
+            comp[i] = comp[--ncomp];
+        }
+        else
+            i++;
+    if ( quality == DQUALITY_MAGIC )
+    {
+        bool has_prefix = false, has_suffix = false;
+
+        for ( i = 0; i < nchosen; i++ )
+        {
+            const DL_AFFIX *a = &dl_affix[chosen[i]];
+            bool kept = a->kind != 0;
+            int j;
+
+            for ( j = 0; j < ncomp; j++ )
+                if ( comp[j].affix == chosen[i] )
+                    kept = true;
+            if ( kept && a->prefix ) has_prefix = true;
+            if ( kept && !a->prefix ) has_suffix = true;
+        }
+        if ( !has_prefix ) prefix = NULL;
+        if ( !has_suffix ) suffix = NULL;
+    }
+
+    /* Make it. */
+    obj = create_object( p, -level );
+    obj->level = (sh_int) level;
+    noun = dl_noun_for( slot, base, fist, &plural );
+    if ( slot == DS_WEAPON && !fist )
+    {
+        obj->value[0] = dl_bases[base].wclass;
+        obj->value[1] = dice_n;
+        obj->value[2] = dice_s;
+        obj->value[3] = dl_bases[base].attack;
+        obj->value[4] = ( two ? WEAPON_TWO_HANDS : 0 ) | flags;
+    }
+    for ( i = 0; i < ncomp; i++ )
+        dl_affect_add( obj, dl_affect_new( -1, (sh_int) level, comp[i].apply,
+                                           dl_modifier( comp[i].apply, comp[i].amount ), 0 ) );
+    if ( quality == DQUALITY_LEGENDARY && level >= 20 )
+        dl_affect_add( obj, dl_affect_new( -1, (sh_int) level, APPLY_NONE, 0,
+                                           dl_roll_power( cls ) ) );
+    /* Armour fills what is left with its own armour, no more than the
+       world's best piece there has. */
+    if ( obj->item_type == ITEM_ARMOR )
+    {
+        double left = target - dloot_score( obj, cls );
+        int ac = (int) floor( left / dl_slot[slot].ac_times );
+
+        ac = URANGE( 0, ac, (int) floor( dl_world_base( slot, level ) ) );
+        for ( i = 0; i < 4; i++ )
+            obj->value[i] = ac;
+    }
+    for ( i = 0; i < sockets && gsn_socket > 0; i++ )
+        dl_affect_add( obj, dl_affect_new( gsn_socket, 0, APPLY_NONE, 0, 0 ) );
+    if ( quality >= DQUALITY_MAGIC )
+        SET_BIT( obj->extra_flags, ITEM_MAGIC );
+
+    dl_name( name, sizeof(name), quality, slot, noun, plural, prefix, suffix, lore,
+             sizeof(lore), base );
+    dl_keywords( keys, sizeof(keys), name, noun, quality );
+    obj->name = str_dup( keys );
+    obj->short_descr = str_dup( name );
+    snprintf( buf, sizeof(buf), "%s %s here.", name, plural ? "lie" : "lies" );
+    buf[0] = UPPER( buf[0] );
+    obj->description = str_dup( buf );
+    obj->cost = (long) URANGE( 0, dl_field( "cost.kills", dl_quality_name[quality], 0, 1.0 ), 100 )
+              * dloot_kill_value( level );
+    dl_history_write( obj, finder, quality, cls, lore, keys );
+
+    if ( made != NULL )
+    {
+        made->cls = cls;
+        made->level = level;
+        made->quality = quality;
+        made->slot = slot;
+        made->fist = fist;
+        made->sockets = sockets;
+        made->ceiling = c;
+        made->reserve = r;
+        made->base_top = base_hi;
+    }
+    return obj;
+}
+
+/* The level a piece of this quality rolls at for a member of `level`:
+   loot.level_offset lowers junk to rare, never epics or legendaries. */
+static int dl_roll_level( int level, int quality )
+{
+    int offset = 0;
+
+    if ( quality <= DQUALITY_RARE )
+        offset = (int) dl_field( "loot.level_offset", dl_quality_name[quality], 0, 0.0 );
+    offset = URANGE( 0, offset, 10 );
+    return URANGE( 1, level - offset, DL_LEVELS );
+}
+
+static void dl_log_loot( const OBJ_DATA *obj, const CHAR_DATA *receiver, int source,
+                         const DL_MADE *m )
+{
+    char fields[512];
+    double score;
+
+    if ( dl_ctx_run <= 0 || obj == NULL || m == NULL )
+        return;
+    score = dloot_score( obj, m->cls );
+    snprintf( fields, sizeof(fields), "source=%d owner_class=%s aim=%s offclass=%d quality=%s "
+              "level=%d slot=%s sockets=%d score=%.1f ceiling=%.1f ratio=%.3f name=%s",
+              source, receiver != NULL ? dl_class_name[dl_class_of( receiver )] : "-",
+              dl_class_name[m->cls], receiver != NULL && m->cls != dl_class_of( receiver ),
+              dl_quality_name[m->quality], m->level, m->fist ? "fist" : dl_slot[m->slot].name,
+              m->sockets, score, m->ceiling, m->ceiling > 0.0 ? score / m->ceiling : 0.0,
+              obj->short_descr );
+    dungeon_log_event( dl_ctx_run, "loot", fields );
+}
+
+OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int quality )
+{
+    OBJ_DATA *obj;
+    DL_MADE made;
+    int cls = dl_class_of( receiver );
+
+    dl_load();
+    if ( quality < 0 )
+    {
+        if ( source == DLOOT_TRASH
+        &&   number_range( 1, 10000 ) > (int) ( 100 * dl_field( "loot.trash", "chance", 0, 13.0 ) ) )
+            return NULL;
+        quality = dl_roll_quality( source );
+        /* No legendary below level 10 (the tier tables' note). */
+        if ( quality == DQUALITY_LEGENDARY && level < 10 )
+            quality = DQUALITY_EPIC;
+    }
+    quality = URANGE( 0, quality, 5 );
+    obj = dl_make( dl_roll_aim( cls, quality ), dl_roll_level( level, quality ), quality, -1,
+                   false, receiver != NULL ? receiver->name : NULL, &made );
+    if ( obj == NULL )
+        return NULL;
+    /* Personal: a guardian's, a vault's or a boss's, and every bound tier. */
+    if ( receiver != NULL && !IS_NPC(receiver)
+    &&   ( source != DLOOT_TRASH || quality >= DQUALITY_EPIC ) )
+        obj->owner = str_dup( receiver->name );
+    dl_log_loot( obj, receiver, source, &made );
+    return obj;
+}
+
+/* A gem's grade for a level: at most two below the highest the level
+   allows, never exalted or Devotan, weighted toward the lowest. */
+static int dl_roll_grade( int level )
+{
+    static const int band_lo[5] = { 0, 1, 2, 3, 4 };
+    static const int band_hi[5] = { 1, 3, 5, 6, 7 };
+    int b = level < 18 ? 0 : level < 30 ? 1 : level < 42 ? 2 : level < 54 ? 3 : 4;
+    double w[DGEM_GRADES];
+    int g;
+
+    for ( g = 0; g < DGEM_GRADES; g++ )
+        w[g] = g >= band_lo[b] && g <= band_hi[b] ? (double) ( band_hi[b] - g + 1 ) : 0.0;
+    g = dl_pick( w, DGEM_GRADES );
+    return g < 0 ? 0 : g;
+}
+
+static int dl_gem_type_named( const char *name )
+{
+    int t;
+
+    for ( t = 1; t <= dl_ntypes; t++ )
+        if ( !str_cmp( name, dl_gem[t].name ) )
+            return t;
+    return 0;
+}
+
+/* A gem's type for a class: aim.gem's class share from its table, the
+   rest any type evenly; the boss's always the class's own (boss part). */
+static int dl_roll_gem_type( int cls, bool boss, bool *aimed )
+{
+    char key[40];
+    const DTUNE_ROW *r;
+    double w[DGEM_TYPES + 1];
+    int t, i;
+
+    snprintf( key, sizeof(key), "aim.gem.%s", dl_class_name[cls] );
+    r = dl_row( key );
+    for ( t = 0; t <= DGEM_TYPES; t++ )
+        w[t] = 0.0;
+    *aimed = true;
+    if ( r != NULL && boss )
+    {
+        for ( i = 0; i < r->ntok && strcmp( r->tok[i], "boss" ); i++ )
+            ;
+        for ( i++; i < r->ntok; i++ )
+        {
+            int type = dl_gem_type_named( r->tok[i] );
+
+            if ( type == 0 )
+                continue;
+            w[type] = i + 1 < r->ntok && isdigit( (unsigned char) r->tok[i + 1][0] )
+                    ? atof( r->tok[i + 1] ) : 100.0;
+        }
+        if ( ( t = dl_pick( w, DGEM_TYPES + 1 ) ) > 0 )
+            return t;
+    }
+    if ( !boss && number_range( 1, 100 ) > (int) dl_field( "aim.gem", "class", 0, 70.0 ) )
+    {
+        *aimed = false;
+        return number_range( 1, UMAX( 1, dl_ntypes ) );
+    }
+    if ( r != NULL )
+        for ( i = 0; i + 1 < r->ntok && strcmp( r->tok[i], "boss" ); i += 2 )
+        {
+            int type = dl_gem_type_named( r->tok[i] );
+
+            if ( type > 0 )
+                w[type] = atof( r->tok[i + 1] );
+        }
+    t = dl_pick( w, DGEM_TYPES + 1 );
+    return t > 0 ? t : number_range( 1, UMAX( 1, dl_ntypes ) );
+}
+
+OBJ_DATA *dungeon_roll_gem( CHAR_DATA *receiver, int level, int source )
+{
+    const char *key = source == DLOOT_BOSS ? "tier.boss" : source == DLOOT_VAULT ? "tier.vault"
+                    : source == DLOOT_MINI ? "tier.mini" : "loot.trash.extra";
+    double chance = dl_field( key, "gem", 0, source == DLOOT_BOSS ? 100.0 : 0.0 );
+    int cls = dl_class_of( receiver ), type;
+    bool aimed;
+    OBJ_DATA *gem;
+
+    dl_load();
+    if ( number_range( 1, 10000 ) > (int) ( chance * 100 ) )
+        return NULL;
+    type = dl_roll_gem_type( cls, source == DLOOT_BOSS, &aimed );
+    if ( ( gem = dgem_create( DGEM_ID( type, dl_roll_grade( level ) ) ) ) == NULL )
+        return NULL;
+    if ( receiver != NULL && !IS_NPC(receiver) && source != DLOOT_TRASH )
+        gem->owner = str_dup( receiver->name );
+    if ( dl_ctx_run > 0 )
+    {
+        char fields[256];
+
+        snprintf( fields, sizeof(fields), "grade=%d type=%s source=%d owner_class=%s aimed=%d",
+                  DGEM_GRADE( dgem_id( gem ) ), dl_gem[type].name, source,
+                  dl_class_name[cls], aimed ? 1 : 0 );
+        dungeon_log_event( dl_ctx_run, "gem", fields );
+    }
+    return gem;
+}
+
+/* An ordinary enemy's consumable: a healing draught by level, a draught
+   of second wind, or a scroll of plain sight. */
+static OBJ_DATA *dl_roll_consumable( int level )
+{
+    OBJ_INDEX_DATA *p;
+    OBJ_DATA *obj;
+    const char *spell, *name, *keys;
+    int sn, roll = number_range( 1, 100 );
+    bool scroll = false;
+
+    if ( number_range( 1, 1000 ) > (int) ( 10 * dl_field( "loot.trash.extra", "consumable", 0, 10.0 ) ) )
+        return NULL;
+    if ( roll <= 15 )
+    {
+        spell = "identify";
+        name = "a scroll of plain sight";
+        keys = "scroll plain sight";
+        scroll = true;
+    }
+    else if ( roll <= 35 )
+    {
+        spell = "refresh";
+        name = "a draught of second wind";
+        keys = "draught potion second wind";
+    }
+    else
+    {
+        spell = level < 15 ? "cure light" : level < 30 ? "cure serious"
+              : level < 45 ? "cure critical" : "heal";
+        name = level < 15 ? "a pale healing draught" : level < 30 ? "a healing draught"
+             : level < 45 ? "a strong healing draught" : "a draught of deep healing";
+        keys = "draught potion healing";
+    }
+    if ( ( sn = skill_lookup( spell ) ) <= 0
+    ||   ( p = get_obj_index( scroll ? OBJ_VNUM_DUNGEON_SCROLL : OBJ_VNUM_DUNGEON_POTION ) ) == NULL )
+        return NULL;
+    obj = create_object( p, -UMAX( 1, level ) );
+    obj->level = (sh_int) URANGE( 1, level, DL_LEVELS );
+    obj->value[0] = URANGE( 1, level, DL_LEVELS );
+    obj->value[1] = sn;
+    obj->value[2] = -1;
+    obj->value[3] = -1;
+    obj->name = str_dup( keys );
+    obj->short_descr = str_dup( name );
+    {
+        char buf[128];
+
+        snprintf( buf, sizeof(buf), "%s lies here.", name );
+        buf[0] = UPPER( buf[0] );
+        obj->description = str_dup( buf );
+    }
+    obj->cost = dloot_kill_value( level ) / 2;
+    return obj;
+}
+
+void dungeon_loot_context( int run_id, int floor, const char *where )
+{
+    dl_ctx_run = run_id;
+    dl_ctx_floor = floor;
+    toc_strlcpy( dl_ctx_where, where != NULL ? where : "", sizeof(dl_ctx_where) );
+}
+
+static void dl_place( OBJ_DATA *obj, CHAR_DATA *to_char, OBJ_DATA *to_obj )
+{
+    if ( obj == NULL )
+        return;
+    if ( to_char != NULL )
+        obj_to_char( obj, to_char );
+    else if ( to_obj != NULL )
+        obj_to_obj( obj, to_obj );
+    else
+        extract_obj( obj );
+}
+
+void dungeon_drop( CHAR_DATA *receiver, int level, int gem_level, int source,
+                   CHAR_DATA *to_char, OBJ_DATA *to_obj )
+{
+    if ( receiver == NULL || IS_NPC(receiver) || ( to_char == NULL && to_obj == NULL ) )
+        return;
+    dl_place( dungeon_roll_loot( receiver, level, source, -1 ), to_char, to_obj );
+    dl_place( dungeon_roll_gem( receiver, gem_level, source ), to_char, to_obj );
+    if ( source == DLOOT_TRASH )
+        dl_place( dl_roll_consumable( level ), to_char, to_obj );
+}
+
+/* ------------------------------------------------------ the game's rules */
+
+bool dungeon_bound_object( const OBJ_DATA *obj )
+{
+    return dungeon_loot_item( obj ) && IS_SET( obj->extra_flags, ITEM_NODROP )
+        && dloot_quality( obj ) >= DQUALITY_EPIC;
+}
+
+static bool dl_personal( const OBJ_DATA *obj )
+{
+    return obj != NULL && obj->owner != NULL && obj->owner[0] != '\0'
+        && ( dungeon_loot_item( obj ) || dungeon_gem_object( obj )
+          || ( obj->pIndexData != NULL
+            && ( obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_POTION
+              || obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_SCROLL ) ) );
+}
+
+/* A personal drop is its finder's until they take it. */
+bool dungeon_loot_refused( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    if ( ch == NULL || !dl_personal( obj ) || is_staff( ch ) )
+        return false;
+    if ( !IS_NPC(ch) && ch->name != NULL && !str_cmp( ch->name, obj->owner ) )
+        return false;
+    act( "$p was found for someone else; it is theirs to take.", ch, obj, NULL, TO_CHAR );
+    return true;
+}
+
+/* Whether a container holds, at any depth, a personal drop that is not
+   this character's (staff excepted). */
+bool dungeon_holds_personal( CHAR_DATA *ch, const OBJ_DATA *container )
+{
+    const OBJ_DATA *in;
+
+    if ( container == NULL || is_staff( ch ) )
+        return false;
+    for ( in = container->contains; in != NULL; in = in->next_content )
+    {
+        if ( dl_personal( in ) && ( IS_NPC(ch) || str_cmp( ch->name, in->owner ) ) )
+            return true;
+        if ( dungeon_holds_personal( ch, in ) )
+            return true;
+    }
+    return false;
+}
+
+/* Taken: it is the taker's now, and an epic or a legendary binds. */
+void dungeon_loot_taken( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    if ( ch == NULL || obj == NULL || IS_NPC(ch) )
+        return;
+    if ( dl_personal( obj ) )
+    {
+        free_string( obj->owner );
+        obj->owner = NULL;
+    }
+    if ( dungeon_loot_item( obj ) && dloot_quality( obj ) >= DQUALITY_EPIC
+    &&   !IS_SET( obj->extra_flags, ITEM_NODROP ) )
+    {
+        SET_BIT( obj->extra_flags, ITEM_NODROP );
+        act( "$p binds itself to you.", ch, obj, NULL, TO_CHAR );
+    }
+}
+
+bool dungeon_enchant_refused( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    if ( !dungeon_loot_item( obj ) )
+        return false;
+    act( "$p was made whole in the deep; it takes no enchantment.", ch, obj, NULL, TO_CHAR );
+    return true;
+}
+
+/* ------------------------------------------------------- staff commands */
+
+static int dl_quality_named( const char *word )
+{
+    int q;
+
+    for ( q = 0; q < 6; q++ )
+        if ( !str_prefix( word, dl_quality_name[q] ) )
+            return q;
+    return -1;
+}
+
+/* What the self-check reports for a run of rolls. */
+typedef struct dl_check
+{
+    long   pieces, over, above, bound_off, monk_weapon, socket_short, offset_wrong;
+    double worst[6], worst_base[6];
+} DL_CHECK;
+
+/* A full set of a class's signature stone (aim.gem's boss stone; the
+   casters' first) and of the best stone for it, the score each reaches. */
+static void dl_full_set( OBJ_DATA *obj, int cls, int level, int place, double *sig_pct,
+                         double *best_pct, double ceiling )
+{
+    char key[40];
+    const DTUNE_ROW *r;
+    int ids[DLOOT_MAX_SOCKETS + 4], n, i, grade = dl_best_grade( level ), sig = 0, best = 0, t;
+    double top = -1.0;
+
+    snprintf( key, sizeof(key), "aim.gem.%s", dl_class_name[cls] );
+    if ( ( r = dl_row( key ) ) != NULL )
+        for ( i = 0; i + 1 < r->ntok; i++ )
+            if ( !strcmp( r->tok[i], "boss" ) )
+            {
+                sig = dl_gem_type_named( r->tok[i + 1] );
+                break;
+            }
+    for ( t = 1; t <= dl_ntypes; t++ )
+    {
+        double s = dl_gem_score( DGEM_ID( t, grade ), place, cls );
+
+        if ( s > top )
+        {
+            top = s;
+            best = t;
+        }
+    }
+    for ( t = 0; t < 2; t++ )
+    {
+        int type = t == 0 ? sig : best, j;
+
+        /* Every socket emptied, then each filled in turn (the order puts
+           the filled ones first, so the first empty one is looked up). */
+        for ( ;; )
+        {
+            n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+            for ( j = 0; j < n && ids[j] == 0; j++ )
+                ;
+            if ( j >= n )
+                break;
+            dloot_socket_set( obj, j, 0 );
+        }
+        for ( ;; )
+        {
+            n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+            for ( j = 0; j < n && ids[j] != 0; j++ )
+                ;
+            if ( j >= n || type <= 0 )
+                break;
+            dloot_socket_set( obj, j, DGEM_ID( type, grade ) );
+        }
+        if ( t == 0 )
+            *sig_pct = ceiling > 0.0 ? 100.0 * dloot_score( obj, cls ) / ceiling : 0.0;
+        else
+            *best_pct = ceiling > 0.0 ? 100.0 * dloot_score( obj, cls ) / ceiling : 0.0;
+    }
+}
+
+static void dl_check_one( DL_CHECK *k, int receiver_cls, int level, int quality )
+{
+    DL_MADE m;
+    OBJ_DATA *obj;
+    int aim = dl_roll_aim( receiver_cls, quality ), lvl = dl_roll_level( level, quality );
+    double base_pct, sig_pct = 0.0, best_pct = 0.0, hi = dloot_top_share( quality );
+    int ids[DLOOT_MAX_SOCKETS + 4];
+
+    if ( ( obj = dl_make( aim, lvl, quality, -1, false, NULL, &m ) ) == NULL )
+        return;
+    k->pieces++;
+    base_pct = m.ceiling > 0.0 ? 100.0 * dloot_score( obj, m.cls ) / m.ceiling : 0.0;
+    if ( obj->level > level )
+        k->above++;
+    if ( quality >= DQUALITY_EPIC && ( m.cls != receiver_cls || obj->level != level ) )
+        k->bound_off++;
+    if ( quality <= DQUALITY_RARE
+    &&   obj->level != URANGE( 1, level - URANGE( 0, (int) dl_field( "loot.level_offset",
+                               dl_quality_name[quality], 0, 0.0 ), 10 ), DL_LEVELS ) )
+        k->offset_wrong++;
+    if ( m.cls == CLASS_MONK && obj->item_type == ITEM_WEAPON )
+        k->monk_weapon++;
+    if ( dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 ) != m.sockets )
+        k->socket_short++;
+    dl_full_set( obj, m.cls, obj->level, dl_gem_place( m.slot, m.fist ), &sig_pct, &best_pct,
+                 m.ceiling );
+    if ( base_pct > hi + 1e-6 || sig_pct > hi + 1e-6 || best_pct > hi + 1e-6 )
+        k->over++;
+    k->worst[quality] = UMAX( k->worst[quality], UMAX( sig_pct, best_pct ) );
+    k->worst_base[quality] = UMAX( k->worst_base[quality], base_pct );
+    extract_obj( obj );
+}
+
+static void dl_check( CHAR_DATA *ch, int per )
+{
+    static const int levels[3] = { 10, 30, 50 };
+    DL_CHECK k;
+    char buf[MAX_STRING_LENGTH];
+    int cls, l, q, i;
+
+    memset( &k, 0, sizeof(k) );
+    for ( cls = 0; cls < MAX_CLASS; cls++ )
+        for ( l = 0; l < 3; l++ )
+            for ( q = 0; q < 6; q++ )
+                for ( i = 0; i < per; i++ )
+                    dl_check_one( &k, cls, levels[l], q );
+    snprintf( buf, sizeof(buf),
+              "Loot check: %ld pieces, %ld over their ceiling, %ld above their level, "
+              "%ld bound aimed elsewhere, %ld monk weapons, %ld socket counts wrong, "
+              "%ld levels off the offset.\n\r",
+              k.pieces, k.over, k.above, k.bound_off, k.monk_weapon, k.socket_short,
+              k.offset_wrong );
+    send_to_char( buf, ch );
+    for ( q = 0; q < 6; q++ )
+    {
+        snprintf( buf, sizeof(buf), "  %-9s top %5.1f%%: base at most %5.1f%%, with a full "
+                  "set of gems at most %5.1f%%.\n\r", dl_quality_name[q], dloot_top_share( q ),
+                  k.worst_base[q], k.worst[q] );
+        send_to_char( buf, ch );
+    }
+}
+
+/* DUNGEON LOOT <level> <quality> [slot|fist] [class]: a piece for staff.
+   DUNGEON LOOT CHECK [n]: n rolls of every class, quality and level 10/30/50.
+   DUNGEON LOOT CEILINGS <class> <level>: the ceiling of every slot.
+   DUNGEON LOOT SCORE <item> [class]: its score, ceiling and share.
+   DUNGEON GEM <type> <grade>: a gem. */
+bool dungeon_loot_staff( CHAR_DATA *ch, const char *arg, char *argument )
+{
+    char a1[MAX_INPUT_LENGTH], a2[MAX_INPUT_LENGTH], a3[MAX_INPUT_LENGTH], a4[MAX_INPUT_LENGTH];
+    char buf[MAX_STRING_LENGTH];
+
+    if ( str_cmp( arg, "loot" ) && str_cmp( arg, "gem" ) )
+        return false;
+    dl_load();
+    argument = one_argument( argument, a1 );
+    argument = one_argument( argument, a2 );
+    argument = one_argument( argument, a3 );
+    one_argument( argument, a4 );
+    if ( !str_cmp( arg, "gem" ) )
+    {
+        int type = dl_gem_type_named( a1 ), g;
+        OBJ_DATA *gem;
+
+        for ( g = 0; g < dl_ngrades && str_cmp( a2, dl_grade[g].name ); g++ )
+            ;
+        if ( type == 0 || g >= dl_ngrades || ( gem = dgem_create( DGEM_ID( type, g ) ) ) == NULL )
+        {
+            send_to_char( "DUNGEON GEM <ruby|emerald|amethyst|topaz|sapphire|gloomstone|diamond> "
+                          "<grade>.\n\r", ch );
+            return true;
+        }
+        obj_to_char( gem, ch );
+        act( "You make $p.", ch, gem, NULL, TO_CHAR );
+        return true;
+    }
+    if ( !str_cmp( a1, "check" ) )
+    {
+        dl_check( ch, URANGE( 1, is_number( a2 ) ? atoi( a2 ) : 20, 500 ) );
+        return true;
+    }
+    if ( !str_cmp( a1, "ceilings" ) )
+    {
+        int cls = dl_class_named( a2 ), level = atoi( a3 ), slot;
+
+        if ( cls < 0 || level < 1 || level > DL_LEVELS )
+        {
+            send_to_char( "DUNGEON LOOT CEILINGS <class> <level>.\n\r", ch );
+            return true;
+        }
+        snprintf( buf, sizeof(buf), "Ceilings for a %s at level %d:", dl_class_name[cls], level );
+        for ( slot = 0; slot < DS_N; slot++ )
+        {
+            char one[64];
+
+            snprintf( one, sizeof(one), " %s=%.2f", dl_slot[slot].name,
+                      dl_ceiling( cls, slot, level ) );
+            toc_strlcat( buf, one, sizeof(buf) );
+        }
+        toc_strlcat( buf, "\n\r", sizeof(buf) );
+        send_to_char( buf, ch );
+        return true;
+    }
+    if ( !str_cmp( a1, "score" ) )
+    {
+        OBJ_DATA *obj = get_obj_carry( ch, a2 );
+        int cls, q;
+        double score, ceiling;
+
+        if ( obj == NULL || !dungeon_loot_item( obj ) )
+        {
+            send_to_char( "You carry no dungeon piece by that name.\n\r", ch );
+            return true;
+        }
+        cls = a3[0] != '\0' && dl_class_named( a3 ) >= 0 ? dl_class_named( a3 )
+            : dloot_aim_class( obj, ch );
+        q = dloot_quality( obj );
+        score = dloot_score( obj, cls );
+        ceiling = dloot_ceiling_for( obj, cls );
+        snprintf( buf, sizeof(buf), "%s: %s, level %d, for a %s: score %.2f, ceiling %.2f, "
+                  "%.1f%% (top %.0f%%).\n\r", obj->short_descr, q >= 0 ? dl_quality_name[q] : "?",
+                  obj->level, dl_class_name[cls], score, ceiling,
+                  ceiling > 0.0 ? 100.0 * score / ceiling : 0.0, dloot_top_share( UMAX( 0, q ) ) );
+        send_to_char( buf, ch );
+        return true;
+    }
+    {
+        int level = atoi( a1 ), quality = dl_quality_named( a2 ), slot = -1, cls = dl_class_of( ch );
+        bool fist = false;
+        OBJ_DATA *obj;
+        DL_MADE m;
+
+        if ( a3[0] != '\0' )
+        {
+            if ( !str_cmp( a3, "fist" ) )
+            {
+                slot = DS_HANDS;
+                fist = true;
+            }
+            else if ( ( slot = dl_slot_named( a3 ) ) < 0 && dl_class_named( a3 ) >= 0 )
+                cls = dl_class_named( a3 );
+        }
+        if ( a4[0] != '\0' && dl_class_named( a4 ) >= 0 )
+            cls = dl_class_named( a4 );
+        if ( !is_number( a1 ) || level < 1 || quality < 0 )
+        {
+            send_to_char( "DUNGEON LOOT <level> <junk|common|magic|rare|epic|legendary> "
+                          "[slot|fist] [class], LOOT CHECK [n], LOOT SCORE <item>.\n\r", ch );
+            return true;
+        }
+        if ( ( obj = dl_make( cls, level, quality, slot, fist, ch->name, &m ) ) == NULL )
+        {
+            send_to_char( "The dungeon's item templates are missing.\n\r", ch );
+            return true;
+        }
+        obj_to_char( obj, ch );
+        snprintf( buf, sizeof(buf), "You make $p (%s, level %d, for a %s, %d socket%s).",
+                  dl_quality_name[m.quality], m.level, dl_class_name[m.cls], m.sockets,
+                  m.sockets == 1 ? "" : "s" );
+        act( buf, ch, obj, NULL, TO_CHAR );
+    }
+    return true;
+}

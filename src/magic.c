@@ -19,6 +19,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "magic.h"
+#include "dungeon_loot.h"
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_look		);
@@ -2772,9 +2773,15 @@ void spell_enchant_item( int sn, int level, CHAR_DATA *ch, void *vo )
         return;
     }
 
+    /* A dungeon piece is held under its ceiling (dungeon_loot.c). */
+    if ( dungeon_enchant_refused( ch, obj ) )
+        return;
+
     fail = 0;
     for ( paf = obj->pIndexData->affected; paf != NULL; paf = paf->next ) fail += 20;
-    for ( paf = obj->affected;             paf != NULL; paf = paf->next ) fail += 20;
+    /* A socket is not an enchantment, and is never touched below. */
+    for ( paf = obj->affected;             paf != NULL; paf = paf->next )
+        if ( paf->type != gsn_socket ) fail += 20;
 
     if (IS_OBJ_STAT(obj,ITEM_BLESS)) fail -= 15;
     if (IS_OBJ_STAT(obj,ITEM_GLOW))  fail -= 5;
@@ -2837,7 +2844,7 @@ void spell_enchant_item( int sn, int level, CHAR_DATA *ch, void *vo )
     do_extract = 0;
 
     for ( paf = obj->affected; paf != NULL; paf = paf->next )
-        if ( paf->location == obj_apply )
+        if ( paf->location == obj_apply && paf->type != gsn_socket )
         {   paf->modifier += obj_modifier;
             if (paf->modifier == 0) do_extract = 1;
             found = 1;
@@ -2856,7 +2863,7 @@ void spell_enchant_item( int sn, int level, CHAR_DATA *ch, void *vo )
       obj->affected   = paf;
     }
     if ((found) && (do_extract) && (obj->affected != NULL))
-    { if (obj->affected->location == obj_apply)
+    { if (obj->affected->location == obj_apply && obj->affected->type != gsn_socket)
       { del_paf = obj->affected;
         obj->affected = obj->affected->next;
         del_paf->next = NULL;
@@ -2865,7 +2872,7 @@ void spell_enchant_item( int sn, int level, CHAR_DATA *ch, void *vo )
       else
       { for (paf = obj->affected; paf != NULL; paf = paf->next)
           if (paf -> next != NULL)
-            if (paf->next->location == obj_apply)
+            if (paf->next->location == obj_apply && paf->next->type != gsn_socket)
             { del_paf = paf->next;
               paf->next = paf->next->next;
               del_paf->next = NULL;
@@ -2911,6 +2918,10 @@ void spell_enchant_armor( int sn, int level, CHAR_DATA *ch, void *vo )
 	return;
     }
 
+    /* A dungeon piece is held under its ceiling (dungeon_loot.c). */
+    if ( dungeon_enchant_refused( ch, obj ) )
+	return;
+
     /* this means they have no bonus */
     ac_bonus = 0;
     fail = 0;
@@ -2928,6 +2939,9 @@ void spell_enchant_armor( int sn, int level, CHAR_DATA *ch, void *vo )
 
     for ( paf = obj->affected; paf != NULL; paf = paf->next )
     {
+	/* A socket is not an enchantment, and is never touched below. */
+	if ( paf->type == gsn_socket )
+	    continue;
 	if ( paf->location == APPLY_AC )
   	{
 	    ac_bonus += paf->modifier;
@@ -3018,7 +3032,7 @@ void spell_enchant_armor( int sn, int level, CHAR_DATA *ch, void *vo )
     }
     else
     { for ( paf = obj->affected; paf != NULL; paf = paf->next )
-        if ( paf->location == APPLY_AC )
+        if ( paf->location == APPLY_AC && paf->type != gsn_socket )
         {   paf->modifier += added;
             break;
         }
@@ -3048,6 +3062,10 @@ void spell_enchant_weapon( int sn, int level, CHAR_DATA *ch, void *vo )
 	return;
     }
 
+    /* A dungeon piece is held under its ceiling (dungeon_loot.c). */
+    if ( dungeon_enchant_refused( ch, obj ) )
+	return;
+
     /* this means they have no bonus */
     hit_bonus = 0;
     dam_bonus = 0;
@@ -3072,6 +3090,9 @@ void spell_enchant_weapon( int sn, int level, CHAR_DATA *ch, void *vo )
 
     for ( paf = obj->affected; paf != NULL; paf = paf->next )
     {
+	/* A socket is not an enchantment, and is never touched below. */
+	if ( paf->type == gsn_socket )
+	    continue;
 	if ( paf->location == APPLY_HITROLL )
 	{
 	    hit_bonus += paf->modifier;
@@ -3158,7 +3179,7 @@ void spell_enchant_weapon( int sn, int level, CHAR_DATA *ch, void *vo )
     }
     else
     { for ( paf = obj->affected; paf != NULL; paf = paf->next )
-        if ( paf->location == APPLY_DAMROLL )
+        if ( paf->location == APPLY_DAMROLL && paf->type != gsn_socket )
         {   paf->modifier += added;
             break;
         }
@@ -3178,7 +3199,7 @@ void spell_enchant_weapon( int sn, int level, CHAR_DATA *ch, void *vo )
     }
     else
     { for ( paf = obj->affected; paf != NULL; paf = paf->next )
-        if ( paf->location == APPLY_HITROLL )
+        if ( paf->location == APPLY_HITROLL && paf->type != gsn_socket )
         {   paf->modifier += added;
             break;
         }

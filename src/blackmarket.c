@@ -799,6 +799,17 @@ int black_market_gear_for_level( int level )
     return 0;
 }
 
+/* The dungeons' ceilings (dungeon_loot.c): whether a prototype is gear
+   some mobile carries by reset and the dealer could stock -- the world's
+   own best that a dungeon piece is measured against. */
+bool black_market_gear_candidate( OBJ_INDEX_DATA *pObj )
+{
+    if ( !bm_gear_built )
+        bm_build_gear();
+    return pObj != NULL && bm_vnum_ok( pObj->vnum ) && bm_placed[pObj->vnum]
+        && bm_sellable( pObj );
+}
+
 int black_market_rarity( void )
 {
     switch ( number_range( 0, 2 ) )

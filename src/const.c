@@ -4285,6 +4285,18 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
         spell_null,             TAR_IGNORE,             POS_FIGHTING,
         &gsn_ascendance,       SLOT( 0),     0,     12,
         "",                     "Your ascendance fades; you are only mortal again."
+    },
+
+    /* Dungeons, wave B (dungeon_loot.c, 2026-12-02): a dungeon piece's
+       sockets are object affects of this skill, so they save as AffD
+       'socket' with no change to the player file. Nobody learns or casts
+       it; its index is never 0, which fread_obj would drop. */
+    {
+        "socket",
+        { -1, -1, -1, -1, -1, -1 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_socket,            SLOT( 0),       0,      0,
+        "",                     "!Socket!"
     }
 
 };

@@ -326,6 +326,8 @@ DECLARE_DO_FUN( do_adventure );
 DECLARE_DO_FUN( do_hunting );
 DECLARE_DO_FUN( do_errand );
 DECLARE_DO_FUN( do_dungeon );      /* dungeon.c */
+DECLARE_DO_FUN( do_socket );       /* jeweler.c */
+DECLARE_DO_FUN( do_unsocket );     /* jeweler.c */
 DECLARE_DO_FUN( do_lfg );
 DECLARE_DO_FUN( do_helper );
 DECLARE_DO_FUN( do_screenreader );

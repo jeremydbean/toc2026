@@ -33,6 +33,7 @@
 #include <unistd.h>
 #include "merc.h"
 #include "interp.h"
+#include "dungeon_loot.h"
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_split		);
@@ -279,6 +280,11 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 	    ch, obj, NULL, TO_CHAR);
 	return;
     }
+
+    /* A dungeon's personal drop is its finder's until they take it
+       (dungeon_loot.c). */
+    if ( dungeon_loot_refused( ch, obj ) )
+	return;
 
     if(obj->item_type != ITEM_MONEY) {
         if(ch->carry_number + get_obj_number(obj) > can_carry_n(ch)) {
@@ -529,6 +535,9 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 	/* A Hyrule dungeon's map fills in that dungeon on a client's map. */
 	if ( hyrule_is_dungeon_tool( obj ) )
 	    hyrule_send_map( ch, obj );
+	/* A random dungeon's piece is the taker's now; an epic or a
+	   legendary binds (dungeon_loot.c). */
+	dungeon_loot_taken( ch, obj );
     }
 
     return;
@@ -4614,6 +4623,15 @@ void do_sacrifice( CHAR_DATA *ch, char *argument )
 	return;
     }
 
+    /* Nor with another member's personal dungeon drop in it: that is
+       theirs to take first (dungeon_loot.c). */
+    if ( dungeon_holds_personal( ch, obj ) )
+    {
+	act( "$p holds something found for someone else; they take it first.",
+	     ch, obj, NULL, TO_CHAR );
+	return;
+    }
+
     /* A corpse or container that still holds things goes with all of it.
        AUTOSAC leaves such a corpse; by hand it is only done on purpose:
        SACRIFICE <it> ALL (review, 2026-11-27). */
@@ -5817,6 +5835,14 @@ void do_sell( CHAR_DATA *ch, char *argument )
     if ( !can_drop_obj( ch, obj ) )
     {
 	act( "You can't let go of $p.", ch, obj, NULL, TO_CHAR );
+	return;
+    }
+
+    /* Gems come out first: a shop never buys them set in a piece. */
+    if ( dungeon_has_gems( obj ) )
+    {
+	act( "$n tells you 'There are stones set in $p: have the jeweler unsocket "
+	     "them first.'", keeper, obj, ch, TO_VICT );
 	return;
     }
 

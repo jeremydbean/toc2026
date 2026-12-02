@@ -93,6 +93,8 @@ set(SRC_FILES
     src/errand.c
     src/dungeon.c
     src/dungeon_rules.c
+    src/dungeon_loot.c
+    src/jeweler.c
     src/fate.c
     src/lfg.c
     src/abilities.c

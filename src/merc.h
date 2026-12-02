@@ -3504,6 +3504,7 @@ extern sh_int  gsn_baura;
 extern sh_int  gsn_empower;
 extern sh_int  gsn_titanic;
 extern sh_int  gsn_petrify;
+extern sh_int  gsn_socket;     /* dungeon_loot.c: a dungeon piece's sockets */
 extern sh_int  gsn_luck;
 /* The new abilities (abilities_round.c, phase 1, 2026-12-01). */
 extern sh_int  gsn_provoke;
@@ -5004,6 +5005,7 @@ bool    is_unfindable_mob        ( const CHAR_DATA *ch );
 bool    black_market_room_ok     ( ROOM_INDEX_DATA *room );
 ROOM_INDEX_DATA *black_market_random_room ( AREA_DATA *avoid );
 int     black_market_gear_for_level ( int level );
+bool    black_market_gear_candidate ( OBJ_INDEX_DATA *pObj );  /* dungeon_loot.c */
 int     black_market_rarity      ( void );
 long    black_market_kill_value  ( int level );
 
