@@ -53,6 +53,15 @@
 #define LEGACY_READ_FOUND     0
 #define LEGACY_READ_ABSENT    1
 #define LEGACY_READ_FAILED    2
+/* No snapshot directory for the character at all (review, 2026-12-02,
+   live-reproduced: a versions directory away for a moment -- a mount not
+   up, a restore half done -- lowered a pick to 20% for good). Not
+   recorded as missing: the life stays unknown (never saved), a pick is
+   kept at the floor meanwhile, and the record is looked for again at
+   every login (legacy_picks_recheck), raising the pick if it turns up.
+   Only a directory that is there and holds no snapshot of that life is
+   missing for good. */
+#define LEGACY_READ_NODIR     3
 
 #define LEGACY_WIZ_OFF        0
 #define LEGACY_WIZ_WALK       1     /* LEGACY: every open pick in turn */
@@ -475,9 +484,10 @@ static int legacy_read_failed( const CHAR_DATA *ch, int i, const char *what, con
  * is still kept -- the newest .remort snapshot taken at that remort (its
  * NumRemorts the life's number less one) of that life's class. Read only
  * when this character asks, and then written into their file.
- * LEGACY_READ_FOUND, LEGACY_READ_ABSENT (no directory, or no snapshot of
- * that life in it), or LEGACY_READ_FAILED (the directory or a snapshot
- * that could have been the one could not be read).
+ * LEGACY_READ_FOUND, LEGACY_READ_ABSENT (no snapshot of that life in the
+ * directory), LEGACY_READ_NODIR (no directory: unknown, looked for
+ * again), or LEGACY_READ_FAILED (the directory or a snapshot that could
+ * have been the one could not be read).
  */
 static int legacy_snapshot_read( CHAR_DATA *ch, int i )
 {
@@ -501,7 +511,7 @@ static int legacy_snapshot_read( CHAR_DATA *ch, int i )
     if ( ( dp = opendir( dir ) ) == NULL )
     {
         if ( errno == ENOENT )
-            return LEGACY_READ_ABSENT;
+            return LEGACY_READ_NODIR;
         return legacy_read_failed( ch, i, dir, strerror( errno ) );
     }
     best[0] = '\0';
@@ -566,7 +576,8 @@ static int legacy_snapshot_read( CHAR_DATA *ch, int i )
 }
 
 /* The record of life i, looked for until it is found or known absent:
-   LEGACY_READ_FAILED leaves it unknown, to be read again. */
+   LEGACY_READ_FAILED and LEGACY_READ_NODIR leave it unknown, to be read
+   again. */
 static int legacy_record_load( CHAR_DATA *ch, int i )
 {
     int got;
@@ -605,6 +616,78 @@ static int legacy_percent( CHAR_DATA *ch, int i, int sn )
 {
     legacy_record_load( ch, i );
     return legacy_percent_known( ch, i, sn );
+}
+
+/*
+ * legacy_record_load, looking again first at a life recorded missing: an
+ * older binary recorded a snapshot directory that was away for a moment
+ * as missing for good. It only ever turns up -- anything but a snapshot
+ * found leaves the life missing (LEGACY_READ_ABSENT). If it turns up and
+ * life i's pick was kept meanwhile at the floor, the pick rises to what
+ * that life had, never lowered; returns whether it rose in *raised.
+ */
+static int legacy_record_recheck( CHAR_DATA *ch, int i, bool *raised )
+{
+    int was = ch->pcdata->legacy_source[i];
+    int got, sn, pct;
+
+    if ( raised != NULL )
+        *raised = false;
+    if ( was == LEGACY_SRC_REMORT || was == LEGACY_SRC_SNAPSHOT )
+        return LEGACY_READ_FOUND;
+    if ( was == LEGACY_SRC_MISSING )
+    {
+        if ( legacy_snapshot_read( ch, i ) != LEGACY_READ_FOUND )
+            return LEGACY_READ_ABSENT;
+        got = LEGACY_READ_FOUND;
+        ch->pcdata->legacy_source[i] = LEGACY_SRC_SNAPSHOT;
+    }
+    else if ( ( got = legacy_record_load( ch, i ) ) != LEGACY_READ_FOUND )
+        return got;
+    sn = ch->pcdata->legacy_pick[i];
+    if ( sn <= 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+        return got;
+    pct = legacy_percent_known( ch, i, sn );
+    if ( ch->pcdata->learned[sn] < pct )
+    {
+        char buf[MAX_STRING_LENGTH];
+        char title[MAX_INPUT_LENGTH];
+        int before = ch->pcdata->learned[sn];
+
+        ch->pcdata->learned[sn] = (sh_int) pct;
+        legacy_title( sn, title, sizeof(title) );
+        snprintf( buf, sizeof(buf), "{0FYour %s life's record has been found:{00 %s, kept "
+                  "from it, rises to %d%%.\n\r", legacy_ordinal[i], title, pct );
+        send_to_char( buf, ch );
+        snprintf( buf, sizeof(buf), "Legacy: %s's %s life's record found; %s raised from "
+                  "%d%% to %d%%.", ch->name, legacy_ordinal[i], skill_table[sn].name,
+                  before, pct );
+        log_string( buf );
+        if ( raised != NULL )
+            *raised = true;
+    }
+    return got;
+}
+
+/* Every kept pick whose life's record was not found when it was kept --
+   no snapshot directory then, or recorded missing -- looked for again
+   (login, LEGACY LIST); saved if one rose. */
+static void legacy_picks_recheck( CHAR_DATA *ch )
+{
+    int i;
+    bool any = false;
+
+    for ( i = 0; i < LEGACY_LIVES; i++ )
+    {
+        bool raised;
+
+        if ( ch->pcdata->legacy_pick[i] <= 0 || !legacy_pick_live( ch, i ) )
+            continue;
+        legacy_record_recheck( ch, i, &raised );
+        any = any || raised;
+    }
+    if ( any )
+        save_char_obj( ch );
 }
 
 
@@ -870,6 +953,7 @@ void legacy_login( CHAR_DATA *ch )
     legacy_refresh( ch );
     ability_learnable_map( ch, learnable );
     legacy_validate( ch, learnable );
+    legacy_picks_recheck( ch );
     if ( ( open = legacy_open_text( ch, learnable, lives, sizeof(lives) ) ) == 0 )
         return;
     if ( ch->pcdata->legacy_noticed )
@@ -1005,7 +1089,7 @@ static void legacy_show_options( CHAR_DATA *ch, int i, const bool *learnable )
         send_to_char( "  Nothing: your present class can learn everything that life knew.\n\r", ch );
         return;
     }
-    unread = legacy_record_load( ch, i ) == LEGACY_READ_FAILED;
+    unread = legacy_record_recheck( ch, i, NULL ) == LEGACY_READ_FAILED;
     for ( k = 0; k < n; k++ )
     {
         legacy_title( opts[k], title, sizeof(title) );
@@ -1087,7 +1171,7 @@ static bool legacy_keep( CHAR_DATA *ch, int i, int sn )
     int pct;
     int level = skill_table[sn].skill_level[ch->pcdata->legacy_class[i]];
 
-    if ( legacy_record_load( ch, i ) == LEGACY_READ_FAILED )
+    if ( legacy_record_recheck( ch, i, NULL ) == LEGACY_READ_FAILED )
     {
         snprintf( buf, sizeof(buf), "Your %s life's record could not be read just now, so "
                   "nothing is kept yet: CONFIRM again in a moment.\n\r", legacy_ordinal[i] );
@@ -1401,6 +1485,7 @@ static void legacy_list( CHAR_DATA *ch )
     }
     ability_learnable_map( ch, learnable );
     legacy_validate( ch, learnable );
+    legacy_picks_recheck( ch );
     send_to_char( "{0FYour past lives:{00\n\r", ch );
     for ( i = 0; i < n; i++ )
     {
