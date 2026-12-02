@@ -126,13 +126,16 @@ class StaffRollSourceTests(unittest.TestCase):
                           "void do_brandish(", "void do_zap(", "void do_steal("),
             "hunt.c": ("void do_danger_sense(", "void do_track("),
             "fight.c": ("void do_berserk(", "void do_bash(", "void do_dirt(", "void do_trip(",
-                        "void do_smite(", "void do_backstab(", "void do_flee(",
+                        "void do_smite(", "void do_backstab(",
                         "void do_rescue(", "void do_kick(", "void do_disarm(",
                         "void do_shoot(", "void do_steel_fist(", "void do_crane_dance(",
                         "void do_nerve_damage(", "void do_blinding_fists(",
                         "void do_fists_of_fury(", "void do_stunning_blow(",
                         "void do_iron_skin("),
             "magic.c": ("void do_cast(",),
+            # FLEE rolls nothing since DESPAIR became its own command
+            # (2026-12-01); the new abilities roll through ability_roll.
+            "abilities_round.c": ("static bool ability_roll(",),
             "magic2.c": ("void do_lore(", "void do_project(", "void do_mindleech(",
                          "void do_enervate(", "void do_mindblast(", "void do_nightmare(",
                          "void do_astral_walk(", "void do_telekinesis(", "void do_confuse(",
