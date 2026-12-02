@@ -469,7 +469,8 @@ static bool legacy_snapshot_read( CHAR_DATA *ch, int i )
         ||   tag == NULL || strcmp( tag, "remort" ) != 0
         ||   strlen( ent->d_name ) >= sizeof(best) )
             continue;
-        snprintf( path, sizeof(path), "%s/%s", dir, ent->d_name );
+        if ( !toc_path_join( path, sizeof(path), dir, "/", ent->d_name ) )
+            continue;
         if ( !legacy_snapshot_parse( path, NULL, &remorts, &cla, &released )
         ||   remorts != i || cla != ch->pcdata->legacy_class[i] )
             continue;
@@ -480,7 +481,8 @@ static bool legacy_snapshot_read( CHAR_DATA *ch, int i )
     if ( best[0] == '\0' )
         return false;
     memset( pct, 0, sizeof(pct) );
-    snprintf( path, sizeof(path), "%s/%s", dir, best );
+    if ( !toc_path_join( path, sizeof(path), dir, "/", best ) )
+        return false;
     if ( !legacy_snapshot_parse( path, pct, &remorts, &cla, &released ) )
         return false;
     memcpy( ch->pcdata->legacy_pct[i], pct, sizeof(pct) );
