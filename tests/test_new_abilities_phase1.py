@@ -15,8 +15,8 @@ import time
 import unittest
 from pathlib import Path
 
-from live_mud import (IAC, DO, TELOPT_GMCP, LiveMud, create_character, login,
-                      patch_player_file, skip_reason)
+from live_mud import (IAC, DO, TELOPT_GMCP, LiveMud, advance, advance_until,
+                      create_character, login, patch_player_file, skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
@@ -339,7 +339,11 @@ class LaunchGrantTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class WarriorAndThiefTests(unittest.TestCase):
     def test_the_fighters_abilities(self) -> None:
-        with LiveMud(fixtures=True, extra_env={"TOC_SILENCE_ROUNDS": "6", "TOC_HAMSTRING_ROUNDS": "20"}) as mud:
+        # A frozen test clock: rounds and ticks happen only when advance()
+        # runs them, so every count below is exact (CI, 2026-12-01: a
+        # loaded runner's late rounds failed the waits this test had).
+        with LiveMud(fixtures=True, clock="freeze",
+                     extra_env={"TOC_SILENCE_ROUNDS": "6", "TOC_HAMSTRING_ROUNDS": "20"}) as mud:
             make(mud, "Zabstaff", Levl=70, Room=GALLERY)
             make(mud, "Zabwar", Cla=3, Gui=3, Levl=55, Room=GALLERY, Wimpy=0)
             make(mud, "Zabthief", Cla=2, Gui=2, Levl=50, Room=GALLERY, Wimpy=0)
@@ -383,7 +387,7 @@ class WarriorAndThiefTests(unittest.TestCase):
                 until(w, "bulwark", ("brace behind",))
                 self.assertIn("braced behind your shield", w.sync("bash guard"))
                 aff = w.sync("affects")
-                self.assertRegex(aff, r"Bulwark: 40% less damage taken, no offensive skills, \d more rounds?\.")
+                self.assertIn("Bulwark: 40% less damage taken, no offensive skills, 4 more rounds.", aff)
                 self.assertRegex(aff, r"Cooling down:\n\r?  Bulwark\s+ready in 1m \d\ds")
                 self.assertRegex(w.sync("cd"), r"Bulwark\s+ready in \d+m \d\ds")
                 payload = gmcp_affects(w)
@@ -391,8 +395,13 @@ class WarriorAndThiefTests(unittest.TestCase):
                 self.assertEqual(rounds[0]["name"], "bulwark", payload)
                 self.assertEqual(payload["cooldowns"][0]["name"], "bulwark", payload)
                 self.assertGreater(payload["cooldowns"][0]["seconds"], 30)
-                # Bulwark's rounds run out in the fight.
-                w.expect("You lower your guard from behind your shield.", timeout=40)
+                # Bulwark's rounds run out in the fight: three rounds leave
+                # one, the fourth ends it.
+                advance(st, rounds=3)
+                self.assertIn("no offensive skills, 1 more round.", w.sync("affects"))
+                mark = len(w.transcript)
+                advance(st, rounds=1)
+                self.assertIn("You lower your guard from behind your shield.", w.heard(mark))
                 self.assertNotIn("Bulwark:", w.sync("affects"))
 
                 # Sweep, twice straight off: the second waits out the first's lag.
@@ -420,7 +429,7 @@ class WarriorAndThiefTests(unittest.TestCase):
                 self.assertIn("Spell: 'silence'", st.sync("stat mob sparring"))
                 # Tumble.
                 until(t, "tumble", ("rolling tumble",))
-                self.assertRegex(t.sync("affects"), r"Tumble: far harder to hit, \d more rounds?\.")
+                self.assertIn("Tumble: far harder to hit, 3 more rounds.", t.sync("affects"))
 
                 # War Cry stirs the group in the room.
                 until(w, "warcry", ("terrible war cry",))
@@ -461,12 +470,12 @@ class WarriorAndThiefTests(unittest.TestCase):
                     st.sync(f"at {ARENA} peace")
                     until(t, "hamstring zabmage", ("cut Zabmage's hamstring",))
                     self.assertIn("hamstrung leg will not carry you away", m.sync("flee"))
-                    self.assertRegex(m.sync("affects"), r"Hamstring: cannot flee, DEX -2, \d+ more rounds?\.")
+                    self.assertIn("Hamstring: cannot flee, DEX -2, 20 more rounds.", m.sync("affects"))
                     until(t, "jab zabmage", ("gags and cannot speak",))
                     st.sync("peace")
                     said = m.sync("cast 'magic missile' zabthief")
                     self.assertIn("will not shape the words of a spell", said)
-                    self.assertRegex(m.sync("affects"), r"Throat Jab: silenced, \d+ more rounds?\.")
+                    self.assertIn("Throat Jab: silenced, 6 more rounds.", m.sync("affects"))
 
                 # The cooldown is kept over a quit.
                 w.send("quit")
@@ -483,7 +492,8 @@ class WarriorAndThiefTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class CasterAndMonkTests(unittest.TestCase):
     def test_the_spells_and_still_mind(self) -> None:
-        with LiveMud(fixtures=True, extra_env={"TOC_TICK_PULSES": "80"}) as mud:
+        # Frozen: a tick or a round comes only from advance().
+        with LiveMud(fixtures=True, clock="freeze") as mud:
             make(mud, "Zcastaff", Levl=70, Room=GALLERY)
             for name, cls, level in (("Zcaswar", 3, 55), ("Zcascler", 1, 55), ("Zcasmonk", 4, 45),
                                      ("Zcasmage", 0, 50), ("Zcasnec", 5, 55), ("Zcasthief", 2, 50)):
@@ -506,16 +516,20 @@ class CasterAndMonkTests(unittest.TestCase):
                 w, cl, mo = clients["Zcaswar"], clients["Zcascler"], clients["Zcasmonk"]
                 ma, ne, th = clients["Zcasmage"], clients["Zcasnec"], clients["Zcasthief"]
                 try:
-                    # A round effect raised out of a fight ends at the next tick.
+                    # A round effect raised out of a fight ends at the next
+                    # tick, and rounds out of a fight do not count it down.
                     until(th, "tumble", ("rolling tumble",))
                     self.assertIn("Tumble: far harder to hit, 3 more rounds.", th.sync("affects"))
-                    th.expect("You stop tumbling and find your feet.", timeout=60)
+                    advance(st, rounds=4)
+                    self.assertIn("Tumble: far harder to hit, 3 more rounds.", th.sync("affects"))
+                    mark = len(th.transcript)
+                    advance(st, ticks=1)
+                    self.assertIn("You stop tumbling and find your feet.", th.heard(mark))
                     self.assertNotIn("Tumble:", th.sync("affects"))
 
-                    # Blows must land for there to be something to mend. The
-                    # fight is set up first: out of a fight Renewal ends at
-                    # the next tick, and on a loaded machine the setup
-                    # outlasted it (CI, 2026-12-01).
+                    # Blows must land for there to be something to mend. Out
+                    # of a fight Renewal ends at the next tick, which under
+                    # the frozen clock comes only when the test runs one.
                     for skill in ("parry", "dodge", "'shield block'"):
                         st.sync(f"set skill zcaswar {skill} 0")
                     st.sync("load obj 3702")
@@ -528,11 +542,13 @@ class CasterAndMonkTests(unittest.TestCase):
                     self.assertIn("Renewal is already mending Zcaswar", cl.sync("cast renewal zcaswar"))
                     self.assertRegex(w.sync("affects"), r"Renewal: mending \d+\+d6 a round, 8 more rounds\.")
                     w.sync("kill guard")
-                    w.expect("Renewal mends your wounds", timeout=60)
+                    # It mends only a hurt warrior: within its eight rounds.
+                    advance_until(st, w, "Renewal mends your wounds", limit=8)
                     until(cl, "cast aegis zcaswar", ("shimmering aegis forms",))
                     self.assertIn("An aegis already shields Zcaswar", cl.sync("cast aegis zcaswar"))
                     self.assertRegex(w.sync("affects"), r"Spell: 'aegis' absorbs \d+ more damage")
-                    w.expect("Your aegis absorbs the blow", "Your aegis shatters", timeout=60)
+                    advance_until(st, w, "Your aegis absorbs the blow", "Your aegis shatters",
+                                  limit=20)
                     st.sync("peace")
 
                     # Mana Ward: blows come off the mana while it stands.
@@ -549,10 +565,15 @@ class CasterAndMonkTests(unittest.TestCase):
                     _, before = pools(ma.sync("look"))
                     mark = len(ma.transcript)
                     ma.sync("kill guard")
-                    ma.drain(12)
+                    # Round by round until a blow has landed (at most twelve).
+                    seen = []
+                    for _ in range(12):
+                        advance(st, rounds=1)
+                        seen = [int(m) for m in re.findall(r"<\d+hp (\d+)m", ma.heard(mark))]
+                        if seen and min(seen) < before - 5:
+                            break
                     st.sync("peace")
                     st.sync("set mob guard level 27")
-                    seen = [int(m) for m in re.findall(r"<\d+hp (\d+)m", ma.transcript[mark:])]
                     # A guard's blow of a dozen hit points takes a dozen mana.
                     self.assertLess(min(seen), before - 5, "no blow came off the mana")
                     until(ma, "cast 'mana ward'", ("let your mana ward fall",))
@@ -600,8 +621,9 @@ class CasterAndMonkTests(unittest.TestCase):
                     st.sync("restore zcasmonk")
                     until(cl, "cast 'guardian angel' zcasmonk", ("guardian angel watches over",))
                     st.sync(f"transfer zcasmonk {ARENA}")
+                    mark = len(mo.transcript)
                     mo.send("kill guard")
-                    mo.expect("the killing blow turns aside", timeout=60)
+                    advance_until(st, mo, "the killing blow turns aside", limit=30, since=mark)
                     st.sync("peace")
                     self.assertNotIn("'guardian angel'", mo.sync("affects"))
                     self.assertIn("You can use guardian angel again in",
@@ -615,7 +637,7 @@ class CasterAndMonkTests(unittest.TestCase):
 class SilencedCasterTests(unittest.TestCase):
     def test_a_silenced_mobile_casts_nothing_until_it_can_speak(self) -> None:
         caster = re.compile(r"hedge mage's magic missile|You are blinded")
-        with LiveMud(fixtures=True, extra_env={"TOC_SILENCE_ROUNDS": "20"}) as mud:
+        with LiveMud(fixtures=True, clock="freeze", extra_env={"TOC_SILENCE_ROUNDS": "20"}) as mud:
             make(mud, "Zsilstaff", Levl=70, Room=GALLERY)
             make(mud, "Zsilthief", Cla=2, Gui=2, Levl=50, Room=GALLERY, Wimpy=0)
             make(mud, "Zsilwar", Cla=3, Gui=3, Levl=50, Room=GALLERY, Wimpy=0)
@@ -636,27 +658,25 @@ class SilencedCasterTests(unittest.TestCase):
                 t.sync("kill hedge")
                 until(t, "jab hedge", ("gags and cannot speak",))
                 mark_t, mark_w = len(t.transcript), len(w.transcript)
-                # Twenty rounds of silence: watch most of them.
-                t.drain(40)
-                w.drain(1)
-                quiet = t.transcript[mark_t:] + w.transcript[mark_w:]
+                # Twenty rounds of silence. Nineteen of them as whole
+                # pulses, so the mobile updates that would have it cast
+                # (spec_cast_*) run in them as they would in real time:
+                # twelve pulses hold exactly one round.
+                advance(st, pulses=12 * 19)
+                quiet = t.heard(mark_t) + w.heard(mark_w)
                 self.assertIn("Spell: 'silence'", st.sync("stat mob hedge"))
                 self.assertIsNone(caster.search(quiet), quiet[-1500:])
-                # Its voice back, it casts again.
-                deadline = time.monotonic() + 180
+                # The twentieth round ends it, and with its voice back it
+                # casts again at a mobile update.
+                mark_t, mark_w = len(t.transcript), len(w.transcript)
                 heard = ""
-                while time.monotonic() < deadline and not caster.search(heard):
-                    heard += t.drain(2) + w.drain(0.2)
+                for _ in range(40):
+                    advance(st, pulses=16)      # a mobile update in each
+                    heard = t.heard(mark_t) + w.heard(mark_w)
+                    if caster.search(heard):
+                        break
                 self.assertRegex(heard, caster)
-                # The spent affect is lifted at the round's end, which on a
-                # loaded machine can come a moment after the cast (CI,
-                # 2026-12-01).
-                deadline = time.monotonic() + 15
-                stat = st.sync("stat mob hedge")
-                while time.monotonic() < deadline and "Spell: 'silence'" in stat:
-                    t.drain(1.0)
-                    stat = st.sync("stat mob hedge")
-                self.assertNotIn("Spell: 'silence'", stat)
+                self.assertNotIn("Spell: 'silence'", st.sync("stat mob hedge"))
                 st.sync("peace")
 
 

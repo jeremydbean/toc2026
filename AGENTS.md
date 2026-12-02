@@ -8704,4 +8704,6 @@ Three review findings on the batch above. Tests: `tests/test_immortal_kit.py`, `
   client, *wanted, limit=)` (steps of game time, not seconds),
   `client.heard(mark)` (what a connection was sent since a mark, up to a
   barrier). Write a test that waits on rounds or ticks this way, never with
-  `drain(n)`/`expect(timeout=)`/`time.sleep`.
+  `drain(n)`/`expect(timeout=)`/`time.sleep`. Converted so far:
+  test_new_abilities_phase1, test_phase1_review_fixes, test_afk_escape,
+  test_ganon_party_tuning, test_direction_abbrev_and_staff_rolls.

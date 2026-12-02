@@ -11,7 +11,8 @@ from __future__ import annotations
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, create_character, login, patch_player_file, skip_reason
+from live_mud import (LiveMud, advance, create_character, login, patch_player_file,
+                      skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = skip_reason()
@@ -42,27 +43,30 @@ class SourceTests(unittest.TestCase):
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class AfkEscapeTests(unittest.TestCase):
-    def attacked(self, warden, pc, settle: float = 4.0) -> str:
-        """A worker set on the player, the player's screen after."""
+    def attacked(self, warden, pc, rounds: int = 2) -> str:
+        """A worker set on the player, then `rounds` combat rounds run by
+        the test clock (the clock is frozen: no others); the player's
+        screen after. Every swing, missed or landed, tries the escape, so
+        the murder's first swing and each round's are one try each."""
         mark = len(pc.transcript)
         warden.sync("goto %d" % FIELD)
         warden.sync("load mob %d" % WORKER)
         warden.sync("force worker murder zafkpc")
-        pc.drain(settle)
-        return pc.transcript[mark:]
+        advance(warden, rounds=rounds)
+        return pc.heard(mark)
 
     @staticmethod
     def here(warden) -> bool:
-        """Whether the player stands in the warden's room: the room alone,
-        after the messages of the fight have come in."""
-        warden.drain(1.0)
+        """Whether the player stands in the warden's room. The rounds ran
+        before advance() returned, so their messages are all in."""
         return "Zafkpc" in warden.sync("look")
 
     def escaped(self, warden, pc, line: str, tries: int = 4) -> tuple[str, bool]:
         """Attacked while AFK until the escape works. A flee can fail its
-        roll (PANIC) and a recall can go unanswered now and then, as for
-        anyone; each try must still be the WIMPY AFK attempt (CI,
-        2026-12-01: one unanswered recall failed the run)."""
+        roll (PANIC) and a recall can fail, as for anyone; each try must
+        still be the WIMPY AFK attempt. The rounds are the test clock's, so
+        a slow machine no longer runs out of time between them (CI,
+        2026-12-01)."""
         said = ""
         for _ in range(tries):
             said = self.attacked(warden, pc)
@@ -77,10 +81,9 @@ class AfkEscapeTests(unittest.TestCase):
         warden.sync("purge")
         warden.sync("transfer zafkpc %d" % FIELD)
         warden.sync("restore zafkpc")
-        pc.drain(1.0)
 
     def test_flee_recall_or_nothing_and_only_while_afk(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(clock="freeze") as mud:
             make(mud, "Zafkwarden", Levl=70, Room=FIELD)
             make(mud, "Zafkpc", Levl=20, Room=FIELD,
                  HMV="2000 2000 500 500 500 500", HMVP="2000 500 500")

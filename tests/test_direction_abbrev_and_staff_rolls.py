@@ -180,7 +180,9 @@ class StaffRollSourceTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class LiveTests(unittest.TestCase):
     def test_shortened_directions_and_rolls_staff_never_miss(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        # A frozen test clock holds the area resets, which relocked the door
+        # between UNLOCK and OPEN now and then (src/testclock.c).
+        with LiveMud(fixtures=True, clock="freeze") as mud:
             make(mud, "Zdirstaff", Levl=70, Room=LOCK_ROOM)
             # A builder trusted to staff rank at a mortal level rolls like
             # anyone (owner, 2026-11-10): level, not trust, never misses.
@@ -238,9 +240,8 @@ class LiveTests(unittest.TestCase):
                 staff.must("give sack zdirthief", "You give")
                 staff.must("unlock s", "*Click*", "already unlocked")
                 said = thief.sync("op s")
-                # A reset may have locked it again between the two; either
-                # way it is the door that answered.
-                self.assertTrue("Ok." in said or "It's locked." in said, said)
+                # The door answered, and opened: no reset relocks it.
+                self.assertIn("Ok.", said, said)
                 self.assertNotIn("sack", said, said)
                 self.assertIn("Ok.", thief.sync("open sack"), "the sack was still closed")
                 thief.sync("close s")

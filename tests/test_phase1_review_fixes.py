@@ -20,8 +20,8 @@ import time
 import unittest
 from pathlib import Path
 
-from live_mud import (IAC, DO, TELOPT_GMCP, LiveMud, create_character, login,
-                      patch_player_file, skip_reason)
+from live_mud import (IAC, DO, TELOPT_GMCP, LiveMud, advance_until, create_character,
+                      login, patch_player_file, skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
@@ -250,7 +250,9 @@ def affects_payloads(client) -> list:
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class CombatFixTests(unittest.TestCase):
     def test_hold_angel_mana_ward_and_corpse_burst(self) -> None:
-        with LiveMud(fixtures=True, extra_env={"TOC_TICK_PULSES": "2400", "TOC_HAMSTRING_ROUNDS": "20"}) as mud:
+        # A frozen test clock: no round or tick but the ones advance() runs,
+        # so the hamstring outlasts the setup and a corpse cannot rot.
+        with LiveMud(fixtures=True, clock="freeze") as mud:
             make(mud, "Zrfstaff", Levl=70, Room=ARENA)
             make(mud, "Zrfthief", Cla=2, Gui=2, Levl=50, Room=ARENA, Wimpy=0)
             make(mud, "Zrfmage", Cla=0, Gui=0, Levl=40, Room=ARENA, Wimpy=0)
@@ -319,7 +321,6 @@ class CombatFixTests(unittest.TestCase):
                         # flee the hold no longer refuses -- the point here.
                         if "You flee from combat" in fled or "couldn't escape" in fled:
                             break
-                        m.drain(1.0)
                     self.assertTrue("You flee from combat" in fled or "couldn't escape" in fled,
                                     tries)
                     st.sync("peace")
@@ -362,8 +363,10 @@ class CombatFixTests(unittest.TestCase):
                     st.sync("restore zrfwiz")
                     self.assertLessEqual(pools(wz.sync("look"))[1], 1)
                     self.assertIn("takes half of each blow from your mana", wz.sync("affects"))
+                    mark = len(wz.transcript)
                     wz.send("kill guard")
-                    wz.expect("Your mana ward collapses as your mana runs dry.", timeout=60)
+                    advance_until(st, wz, "Your mana ward collapses as your mana runs dry.",
+                                  limit=30, since=mark)
                     st.sync("peace")
                     self.assertNotIn("mana ward", wz.sync("affects").lower())
 
@@ -377,9 +380,8 @@ class CombatFixTests(unittest.TestCase):
                     st.must(f"load mob {HEDGE_MAGE}", "You create")
                     stat = st.sync("stat mob hedge")
                     hp_before = re.search(r"Hp: (\d+)/(\d+)", stat).groups()
-                    # A corpse is there to burst; on a loaded machine it may
-                    # already read as a rotting one (CI, 2026-12-01).
-                    self.assertRegex(ne.sync("look"), r"(?i)corpse")
+                    # A corpse is there to burst, fresh: no tick has run.
+                    self.assertIn("corpse of a hedge mage", ne.sync("look"))
                     until(ne, "cast 'corpse burst'", ("bursts in a spray",))
                     ne.drain(1.0)
                     self.assertIn("corpse burst", ne.transcript[-3000:])

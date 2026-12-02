@@ -20,11 +20,10 @@ Synthetic characters in a throwaway world.
 from __future__ import annotations
 
 import re
-import time
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, create_character, login, patch_player_file, skip_reason
+from live_mud import LiveMud, advance, create_character, login, patch_player_file, skip_reason
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = skip_reason()
@@ -44,7 +43,7 @@ def make(mud, name, **fields) -> None:
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class GanonExploitTests(unittest.TestCase):
     def test_confuse_refused_and_ganon_throws_at_his_fighter(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
             make(mud, "Zganongod", Levl=70, Room=4207)
             make(mud, "Zganonhero", Levl=56, Room=4207)
             with mud.connect(timeout=120) as god, mud.connect(timeout=120) as hero:
@@ -65,13 +64,17 @@ class GanonExploitTests(unittest.TestCase):
                 god.sync("restore zganonhero")
                 mark = len(hero.transcript)
                 hero.send("kill ganon")
+                # A round at a time, as whole pulses (his volley may come
+                # from his mobile update as well as the round), for up to
+                # thirty rounds of the test clock.
+                said = ""
                 for _ in range(30):
                     god.sync("restore zganonhero")
-                    hero.drain(1.0)
-                    if "hurls a ball of fire straight at you" in hero.transcript[mark:]:
+                    advance(god, pulses=12)
+                    said = hero.heard(mark)
+                    if "hurls a ball of fire straight at you" in said:
                         break
-                self.assertIn("hurls a ball of fire straight at you",
-                              hero.transcript[mark:])
+                self.assertIn("hurls a ball of fire straight at you", said)
 
     def test_one_fighter_takes_at_most_a_fiftieth_a_round(self) -> None:
         # Owner, 2026-11-24: one of the best-geared mortals finished him
@@ -81,7 +84,10 @@ class GanonExploitTests(unittest.TestCase):
         # share is 100 and every blow that lands at +500 damage is past it
         # (CI, 2026-11-25: at his full size and seven seconds his dodges
         # and parries sometimes left no blow past the share).
-        with LiveMud(fixtures=True) as mud:
+        # A frozen test clock: a round is one advance(), so every reading
+        # is held to exactly the one round it spans (CI, 2026-12-01: the
+        # wall-clock version guessed how many rounds a stretch held).
+        with LiveMud(fixtures=True, clock="freeze") as mud:
             make(mud, "Zganonsmith", Levl=70, Room=4207)
             make(mud, "Zganonbrute", Levl=59, Room=4207)
             with mud.connect(timeout=120) as god, mud.connect(timeout=120) as hero:
@@ -112,36 +118,30 @@ class GanonExploitTests(unittest.TestCase):
                 god.sync("restore zganonbrute")
                 god.must("transfer zganonbrute %d" % ROOM, "")
                 hero.sync("look")
-                # He parries and dodges too, so he is read about every
-                # second while the fight lasts, until a blow has landed and
-                # ten seconds have passed. Each stretch between two
-                # readings is held to the rounds it can span, and the whole
-                # fight to its rounds. Out of the fight he heals a tenth a
-                # pulse; if it breaks, it is taken up again.
+                # He parries and dodges too, so he is read after every round
+                # until a blow has landed and four rounds have passed. Each
+                # round -- KILL's own first blows are one -- is held to the
+                # share. Out of the fight he heals a tenth a pulse; if the
+                # fight breaks, KILL takes it up again, a round of its own.
                 mark = len(hero.transcript)
                 prev, fighting = self.ganon_reading(god)
                 self.assertEqual(prev, most)
-                began = prev_at = time.monotonic()
                 taken = 0
-                hero.send("kill ganon")
-                while time.monotonic() - began < 90:
-                    hero.drain(1.0)
+                rounds = 0
+                hero.sync("kill ganon")
+                for _ in range(30):
+                    rounds += 1
                     hp, fighting = self.ganon_reading(god)
-                    now = time.monotonic()
-                    # A round every 3 s, and one more for the round under
-                    # way at each end of the stretch.
-                    span = int((now - prev_at) // 3) + 2
-                    self.assertLessEqual(prev - hp, span * share,
-                                         hero.transcript[mark:])
+                    self.assertLessEqual(prev - hp, share, hero.transcript[mark:])
                     taken += max(0, prev - hp)
-                    prev, prev_at = hp, now
-                    if taken > 0 and now - began >= 10:
+                    prev = hp
+                    if taken > 0 and rounds >= 4:
                         break
-                    if not fighting:
-                        hero.send("kill ganon")
-                elapsed = time.monotonic() - began
+                    if fighting:
+                        advance(god, rounds=1)
+                    else:
+                        hero.sync("kill ganon")
                 god.sync("peace")
-                rounds = int(elapsed // 3) + 2
                 self.assertGreater(taken, 0, hero.transcript[mark:])
                 self.assertLessEqual(taken, rounds * share, hero.transcript[mark:])
                 self.assertNotIn("overwhelm", hero.transcript[mark:])
