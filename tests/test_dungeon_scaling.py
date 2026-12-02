@@ -13,8 +13,9 @@ import re
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, advance, create_character, login, patch_player_file, \
+from live_mud import LiveMud, create_character, login, patch_player_file, \
     skip_reason
+from test_dungeon_core import DEATH, advance_until_said, weaken_guardian
 
 try:
     import webadmin.server as server
@@ -214,20 +215,17 @@ class ScalingLive(unittest.TestCase):
                         staff.sync(f"goto {stairs}")
                         hp = int(re.search(r"Hp: \d+/(\d+)",
                                            staff.must("stat mob guardian", "Hp:")).group(1))
-                        staff.must("set char guardian hp 1", "Hit Points")
-                        staff.sync("restore guardian")
+                        weaken_guardian(self, staff)
                         staff.must(f"set char {thief.lower()} hp 5000", "Hit Points")
-                        staff.sync(f"restore {thief.lower()}")      # never stunned
+                        staff.must(f"restore {thief.lower()}", "restored.")  # never stunned
                         staff.must(f"transfer {thief.lower()} {stairs}", "")
                         staff.sync(f"goto {HALL}")
                         mark = len(me.transcript)
+                        me.heard(mark)          # the transfer's room, read first
+                        mark = len(me.transcript)
                         me.sync("kill guardian")
-                        said = me.heard(mark)
-                        for _ in range(40):
-                            if "stair down lies open" in said:
-                                break
-                            advance(staff, rounds=1)
-                            said = me.heard(mark)
+                        advance_until_said(staff, me, "stair down lies open", mark,
+                                           fail_on=DEATH)
                         # Closing the run writes its file out.
                         staff.must(f"dungeon close {run}", "closed")
                         rows = run_rows(mud, run)

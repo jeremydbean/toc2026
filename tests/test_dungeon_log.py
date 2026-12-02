@@ -28,6 +28,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import dungeon_report  # noqa: E402
 
 import test_state_sync_receipts as receipts  # noqa: E402
+from test_dungeon_core import DEATH, advance_until_said, weaken_guardian  # noqa: E402
 
 SKIP = skip_reason()
 PW = "Zdglog12"
@@ -232,20 +233,16 @@ class LogLive(unittest.TestCase):
                                        stat).group(1))
                 staff.sync(f"goto {stairs}")
                 staff.must("dungeon clear", "slain")
-                staff.must("set char guardian hp 1", "Hit Points")
-                staff.sync("restore guardian")
+                weaken_guardian(self, staff)
                 staff.must("set char zdlmort hp 5000", "Hit Points")
-                staff.sync("restore zdlmort")       # never stunned
+                staff.must("restore zdlmort", "restored.")      # never stunned
                 staff.must(f"transfer zdlmort {stairs}", "")
                 staff.sync(f"goto {HALL}")
                 mark = len(mort.transcript)
+                mort.heard(mark)        # the transfer's room, read first
+                mark = len(mort.transcript)
                 mort.sync("kill guardian")
-                said = mort.heard(mark)
-                for _ in range(40):
-                    if "stair down lies open" in said:
-                        break
-                    advance(staff, rounds=1)
-                    said = mort.heard(mark)
+                advance_until_said(staff, mort, "stair down lies open", mark, fail_on=DEATH)
                 staff.sync(f"goto {stairs}")
                 staff.sync("slay zdlmort")
                 staff.sync(f"goto {HALL}")

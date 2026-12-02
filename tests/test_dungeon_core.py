@@ -427,13 +427,26 @@ class RunTests(unittest.TestCase):
                 staff.sync(f"goto {f1['entry']}")
                 staff.must("dungeon clear", "slain")
                 staff.sync(f"goto {f1['stairs']}")
-                staff.must("set char guardian hp 1", "Hit Points")
-                staff.sync("restore guardian")
+                weaken_guardian(self, staff)
+                # The fight is not what is tested: a fresh level-12 file
+                # has a level-1 character's hit points and no hand-to-hand,
+                # and in CI (run 46911673942) the mortal missed the guardian
+                # until it died. Staff make the mortal sure to live and hit
+                # (none of it changes the experience or quest points).
+                staff.must("set char zdgrmort hp 30000", "Hit Points on")
+                staff.must("restore zdgrmort", "restored.")
+                staff.must("set char zdgrmort hitroll 100", "hitroll set to 100")
+                staff.must("set char zdgrmort damroll 50", "damroll set to 50")
+                staff.must("set skill zdgrmort 'hand to hand' 100", "100")
                 staff.must(f"transfer zdgrmort {f1['stairs']}", "")
                 staff.sync(f"goto {HALL}")
+                # Caught up first: the transfer's room is still on its way.
+                mark = len(mort.transcript)
+                mort.heard(mark)
                 mark = len(mort.transcript)
                 mort.sync("kill guardian")
-                said = advance_until_said(staff, mort, "the stair down lies open", mark)
+                said = advance_until_said(staff, mort, "the stair down lies open", mark,
+                                          fail_on=DEATH)
                 xp = [int(x) for x in re.findall(r"You receive (\d+) experience points", said)]
                 self.assertTrue(xp, said[-1500:])
                 # The guardian: about half a level of the killer's own.
@@ -572,14 +585,35 @@ class HeroAndTuningTests(unittest.TestCase):
             self.assertIn("reason=crash", ends[0])
 
 
-def advance_until_said(staff, client, wanted: str, mark: int, limit: int = 40) -> str:
+def weaken_guardian(test, staff) -> None:
+    """The guardian in staff's room at 1 hit point and wide open to blows.
+    SET HP sets the maximum (pool_set_base) and RESTORE fills to it, so
+    the order is set then restore; STAT proves 1/1. Armour 2000 leaves
+    only the natural miss (a roll of 0), so a fight with it is a round
+    or two, never a run of misses."""
+    staff.must("set char guardian hp 1", "Hit Points")
+    staff.must("restore guardian", "restored.")
+    staff.must("set char guardian ac 2000", "armour set to 2000")
+    test.assertRegex(staff.must("stat mob guardian", "Hp:"), r"Hp: 1/1\b")
+
+
+# What a fighter is sent when it falls: a test that waits on a fight
+# fails on it at once, not 40 rounds later on what never came.
+DEATH = ("You have been KILLED", "You are mortally wounded", "You are incapacitated")
+
+
+def advance_until_said(staff, client, wanted: str, mark: int, limit: int = 40,
+                       fail_on: tuple[str, ...] = ()) -> str:
     said = client.heard(mark)
     for _ in range(limit):
+        fell = [text for text in fail_on if text in said]
+        if fell:
+            raise AssertionError(f"{fell[0]!r} before {wanted!r}: {said[-1500:]!r}")
         if wanted in said:
             return said
         advance(staff, rounds=1)
         said = client.heard(mark)
-    raise AssertionError(f"{wanted!r} never came: {said[-1500:]!r}")
+    raise AssertionError(f"{wanted!r} never came in {limit} rounds: {said[-1500:]!r}")
 
 
 if __name__ == "__main__":
