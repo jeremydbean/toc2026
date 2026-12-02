@@ -47,6 +47,30 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   the page for the next big update); the cleared id saves as `UpdateSeen`.
   `TOC_UPDATE_ID` overrides it for tests. `tests/test_update_alert.py`.
 
+### 2026-12-02 -- random dungeons, wave B part 1: loot, gems and the jeweler
+
+- Loot: six qualities (junk, common, magic, rare, epic, legendary), each
+  rolled for one member at their own level and aimed at their class (rare
+  and below one time in ten at another class, to trade), held under a
+  ceiling: the best mobile-carried piece for the slot and level as the
+  Gear Finder scores it for that class. Affixes and WoW-style names in
+  ToC's words, a history line (LOOK PROVENANCE), legendary powers from 20,
+  empty sockets on drop. Ordinary enemies drop for the group (13%, plus a
+  consumable and 1.5% a gem); guardians, vaults and the boss one piece a
+  member, theirs alone until taken. Epics and legendaries bind on pickup.
+  `src/dungeon_loot.c`.
+- Gems: seven stones in ten grades (70 prototypes, 39900-39969, written
+  from `area/dungeon/gems.dat` by `scripts/build_dungeon_gems.py`), a
+  signature stone for each class. Sockets are object affects of a new
+  non-player skill 'socket'; no player file change.
+- Mirabel Ashgrove, jewel-wright: SOCKET (free) and UNSOCKET (five kills'
+  worth at the piece's level, the stone back whole), swaps, and the
+  ceiling enforced: a full set of the best stones keeps a legendary within
+  104%. `src/jeweler.c`. HELP GEMS, JEWELER, LOOT QUALITY.
+- Dungeon pieces refuse ENCHANT WEAPON/ARMOR/ITEM, the enchants never touch
+  a socket, and shops refuse a piece with stones in it. Staff: DUNGEON LOOT,
+  LOOT CHECK, LOOT SCORE, LOOT CEILINGS, GEM.
+
 ### 2026-12-02 -- random dungeons, wave A (switched off)
 
 - DUNGEON: random Diablo-style dungeons below the great oak (Hollis Vane's
