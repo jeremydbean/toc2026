@@ -8717,3 +8717,7 @@ Three review findings on the batch above. Tests: `tests/test_immortal_kit.py`, `
   (`latest_attempts`). toc-auto-deploy already reads the latest attempt
   (`run_attempt`, `jobs?filter=latest`), so a green re-run deploys.
   `tests/test_ci_rerun.py` holds all of it.
+
+## CI flake re-run: compare with the newest Validate run (Dec 2, 2026)
+- `scripts/ci/rerun_flakes.py` once compared a failed run's commit with main's tip. The host's state sync pushes `[skip ci]` commits to main every few minutes, so every run looked superseded and nothing was re-run. It now compares with the newest Validate run for the branch (`actions/workflows/validate.yml/runs`).
+- An empty commit never starts Validate: `paths-ignore` skips a push when every changed path matches, and an empty commit changes none. To re-trigger CI, change a real file.
