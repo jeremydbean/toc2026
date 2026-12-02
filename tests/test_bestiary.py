@@ -16,7 +16,8 @@ What has to stay true:
   achievement; ten areas complete earn the first meta at login.
 - A renamed holiday mobile counts for its holiday only in that holiday.
 - The back-credit is gathered from every copy of log/progress.tsv (the
-  live file, rotated ones and the versions git kept before each trim);
+  live file, rotated ones and the git versions the next one does not
+  hold whole);
   nothing is written when a source is missing. It is applied once per
   generation of the file per character; a later generation tops up.
 - A holiday's vnums stay below its id scale, a holiday with no kinds earns

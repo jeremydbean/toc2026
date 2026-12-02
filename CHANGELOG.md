@@ -64,7 +64,7 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Back-credit: `tools/bestiary_backfill.py`, started by toc-deploy once the
   game is back and healthy (its own idle-priority unit, never during the
   stop), reads every host copy of log/progress.tsv (live, rotated, and the
-  state-sync history before each trim) into `backups/bestiary-credit.tsv`,
+  state-sync history: every version the next one does not hold whole) into `backups/bestiary-credit.tsv`,
   stamped "# generation N"; it writes nothing when a source is missing.
   Each character's line is applied once per generation (BestVer), adding
   only what it lacks, so a `--force` rerun tops up.

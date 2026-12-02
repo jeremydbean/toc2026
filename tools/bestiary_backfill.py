@@ -14,10 +14,13 @@ area file it stood in. The kinds read here:
                           the creature was seen (fought, or sized up)
 
 Every copy on the host is read: the live log/progress.tsv and any rotated
-copy beside it (progress.tsv.*, gzipped or not), and every version of
-log/progress.tsv in the state-sync clone's git history that came just
-before the game trimmed the file, plus the newest -- the file is only
-ever appended to between trims, so those versions hold every row once.
+copy beside it (progress.tsv.*, gzipped or not), and the versions of
+log/progress.tsv in the state-sync clone's git history. A version is
+passed over only when the next one begins with every byte of it (the
+file was only appended to between the two snapshots); any other change --
+a trim, a rotation, a rewrite, however large the new file has grown by
+the next snapshot -- keeps it. The same row in two copies counts once
+(the exact line, epoch and all: two kills are two lines).
 The ids are matched to characters through the player files' Id and
 Serial lines; a legacy Id two files share credits neither.
 
@@ -41,14 +44,15 @@ tops up every character credited from an older one.
 
 Nothing is written -- and it exits 2 -- when a source it needs is not
 there: the state-sync clone (given, or the default) missing, unreadable
-or with no history of log/progress.tsv, no progress.tsv in log/, or no
-rows at all. A partial file would be applied as if it were whole. It
+or with no history of log/progress.tsv, a version git lists but cannot
+hand over whole, no progress.tsv in log/, or no rows at all. A partial file would be applied as if it were whole. It
 prints counts only, never a name.
 """
 from __future__ import annotations
 
 import argparse
 import gzip
+import hashlib
 import os
 import pathlib
 import shutil
@@ -132,9 +136,10 @@ def read_players(dirs):
 
 # ------------------------------------------------------------ the rows
 
-def rows_from_lines(lines, credit):
+def rows_from_lines(lines, credit, dedupe=None):
     for line in lines:
-        cols = line.rstrip("\r\n").split("\t")
+        line = line.rstrip("\r\n")
+        cols = line.split("\t")
         if len(cols) < 11:
             continue
         kind = cols[1]
@@ -144,7 +149,33 @@ def rows_from_lines(lines, credit):
             ident, vnum = int(cols[2]), int(cols[8])
         except ValueError:
             continue
+        if dedupe is not None and not dedupe.fresh(line):
+            continue
         credit(ident, kind, vnum, cols[10])
+
+
+class Dedupe:
+    """The same row read from two copies (the live log and a git version,
+    two versions either side of a trim) counts once. Keyed on the exact
+    line -- its epoch, ids and every column -- so two kills of one kind
+    are two rows. A line written n times into one copy counts n times
+    (the most any one copy holds). Only a 16-byte digest a row is kept."""
+
+    def __init__(self):
+        self.most = {}          # digest -> the most copies of it any source held
+        self.here = {}          # digest -> copies in the source being read
+
+    def next_source(self):
+        self.here = {}
+
+    def fresh(self, line: str) -> bool:
+        key = hashlib.blake2b(line.encode("latin-1", "replace"), digest_size=16).digest()
+        count = self.here.get(key, 0) + 1
+        self.here[key] = count
+        if count <= self.most.get(key, 0):
+            return False
+        self.most[key] = count
+        return True
 
 
 def local_copies(log_dir: pathlib.Path):
@@ -173,9 +204,98 @@ def git(repo, *args, data=None):
         input=data, capture_output=True, check=True).stdout
 
 
+def _batch(repo):
+    return subprocess.Popen(
+        ["git", "-c", "safe.directory=" + str(repo), "-C", str(repo), "cat-file", "--batch"],
+        stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+
+
+def _batch_body(proc, blob: str, chunks: int = 1 << 20):
+    """Ask the running cat-file --batch for one blob; yields its body in
+    chunks. Incomplete when git does not have it whole."""
+    proc.stdin.write((blob + "\n").encode())
+    proc.stdin.flush()
+    header = proc.stdout.readline().split()
+    if len(header) != 3 or header[1] != b"blob" or header[0].decode() != blob:
+        raise Incomplete("a version of the log in the state-sync clone is missing")
+    left = int(header[2])
+    while left > 0:
+        chunk = proc.stdout.read(min(chunks, left))
+        if not chunk:
+            raise Incomplete("a version of the log in the state-sync clone was cut short")
+        left -= len(chunk)
+        yield chunk
+    if proc.stdout.read(1) != b"\n":
+        raise Incomplete("a version of the log in the state-sync clone was cut short")
+
+
+def _batch_close(proc, failed=False):
+    """Close a cat-file --batch; its exit status. After a failure (or a
+    reader that stopped mid-blob) it is killed: git may be blocked writing
+    the rest of a body nobody will read."""
+    if failed:
+        proc.kill()
+    try:
+        proc.stdin.close()
+    except OSError:
+        pass
+    status = proc.wait()
+    proc.stdout.close()
+    return status
+
+
+def _continuity(repo, blobs, sizes):
+    """{i: True} for each version i the next one (i + 1) begins with,
+    byte for byte. Streams each version once through one cat-file
+    --batch, hashing; never holds a version whole."""
+    def wanted(i):
+        whole = i + 1 < len(blobs) and sizes[blobs[i + 1]] >= sizes[blobs[i]]
+        prefix = i > 0 and sizes[blobs[i]] >= sizes[blobs[i - 1]]
+        return whole, prefix
+
+    whole_digest = {}
+    contained = {}
+    proc = _batch(repo)
+    try:
+        for i, blob in enumerate(blobs):
+            whole, prefix = wanted(i)
+            if not whole and not prefix:
+                continue
+            cut = sizes[blobs[i - 1]] if prefix else -1
+            hasher = hashlib.sha256()
+            done = 0
+            head = None
+            if cut == 0:
+                head = hasher.copy().digest()
+            for chunk in _batch_body(proc, blob):
+                if head is None and done + len(chunk) >= cut >= 0:
+                    hasher.update(chunk[:cut - done])
+                    head = hasher.copy().digest()
+                    hasher.update(chunk[cut - done:])
+                else:
+                    hasher.update(chunk)
+                done += len(chunk)
+            if done != sizes[blob]:
+                raise Incomplete("a version of the log in the state-sync clone was cut short")
+            if whole:
+                whole_digest[i] = hasher.digest()
+            if prefix:
+                contained[i - 1] = head is not None and head == whole_digest.get(i - 1)
+    except BaseException:
+        _batch_close(proc, failed=True)
+        raise
+    status = _batch_close(proc)
+    if status != 0:
+        raise Incomplete("git cat-file failed in the state-sync clone")
+    return contained
+
+
 def history_blobs(repo: pathlib.Path, path: str = "log/progress.tsv"):
-    """The versions to read: each one just before a trim, and the newest.
-    Oldest first."""
+    """The versions to read, oldest first: every version except one the
+    next version provably holds whole (it begins with every byte of it:
+    nothing but appends between the two snapshots). A trim, a rotation or
+    any rewrite keeps the older version, whatever the sizes. Incomplete
+    when a version git lists is missing."""
     raw = git(repo, "log", "--format=%H", "--raw", "--no-abbrev", "--", path)
     blobs = []
     for line in raw.decode("latin-1").splitlines():
@@ -184,6 +304,8 @@ def history_blobs(repo: pathlib.Path, path: str = "log/progress.tsv"):
             if len(fields) >= 4 and set(fields[3]) != {"0"}:
                 blobs.append(fields[3])
     blobs.reverse()
+    # The same blob twice in a row (a mode change, a revert) is one version.
+    blobs = [b for i, b in enumerate(blobs) if i == 0 or blobs[i - 1] != b]
     if not blobs:
         return []
     sizes = {}
@@ -193,39 +315,38 @@ def history_blobs(repo: pathlib.Path, path: str = "log/progress.tsv"):
         parts = line.split()
         if len(parts) == 3 and parts[1] == "blob":
             sizes[parts[0]] = int(parts[2])
-    keep = []
-    for i, blob in enumerate(blobs):
-        if blob not in sizes:
-            continue
-        nxt = next((b for b in blobs[i + 1:] if b in sizes), None)
-        if nxt is None or sizes[nxt] < sizes[blob]:
-            if not keep or keep[-1] != blob:
-                keep.append(blob)
-    return keep
+    if any(blob not in sizes for blob in blobs):
+        raise Incomplete("a version of the log in the state-sync clone is missing")
+    contained = _continuity(repo, blobs, sizes)
+    return [blob for i, blob in enumerate(blobs) if not contained.get(i)]
 
 
-def read_blobs(repo: pathlib.Path, blobs):
-    """Each blob's lines, through one git cat-file --batch."""
+def read_blobs(repo: pathlib.Path, blobs, on_blob=None):
+    """Each blob's lines, through one git cat-file --batch, streamed (one
+    line in memory at a time). on_blob() is called before each blob.
+    Incomplete when a blob is missing or cut short, or git fails."""
     if not blobs:
         return
-    proc = subprocess.Popen(
-        ["git", "-c", "safe.directory=" + str(repo), "-C", str(repo), "cat-file", "--batch"],
-        stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+    proc = _batch(repo)
     try:
         for blob in blobs:
-            proc.stdin.write((blob + "\n").encode())
-            proc.stdin.flush()
-            header = proc.stdout.readline().split()
-            if len(header) != 3 or header[1] != b"blob":
-                continue
-            body = proc.stdout.read(int(header[2]))
-            proc.stdout.read(1)        # the newline after the body
-            for line in body.decode("latin-1").splitlines():
-                yield line
-    finally:
-        proc.stdin.close()
-        proc.wait()
-        proc.stdout.close()
+            if on_blob is not None:
+                on_blob()
+            carry = b""
+            for chunk in _batch_body(proc, blob):
+                chunk = carry + chunk
+                lines = chunk.split(b"\n")
+                carry = lines.pop()
+                for line in lines:
+                    yield line.decode("latin-1")
+            if carry:
+                yield carry.decode("latin-1")
+    except BaseException:       # GeneratorExit too: a reader that stopped early
+        _batch_close(proc, failed=True)
+        raise
+    status = _batch_close(proc)
+    if status != 0:
+        raise Incomplete("git cat-file failed in the state-sync clone")
 
 
 # ------------------------------------------------------------ the output
@@ -267,12 +388,18 @@ def gather(root: pathlib.Path, state_repo, dat: pathlib.Path, player_dirs):
                 continue
             holiday.setdefault(name, set()).add(hid * HOLIDAY_SCALE + vnum)
 
+    dedupe = Dedupe()
     copies = local_copies(root / "log")
     if not copies:
         raise Incomplete("no log/progress.tsv under the root")
     for path in copies:
         stats["sources"] += 1
-        rows_from_lines(read_local(path), credit)
+        dedupe.next_source()
+        try:
+            rows_from_lines(read_local(path), credit, dedupe)
+        except (OSError, EOFError) as exc:      # EOFError: a gzip cut short
+            raise Incomplete("a copy of the log could not be read (%s)"
+                             % type(exc).__name__) from exc
     if state_repo is not None:
         repo = pathlib.Path(state_repo)
         if not (repo / ".git").exists():
@@ -282,8 +409,8 @@ def gather(root: pathlib.Path, state_repo, dat: pathlib.Path, player_dirs):
             if not blobs:
                 raise Incomplete("the state-sync clone has no history of log/progress.tsv")
             stats["sources"] += len(blobs)
-            rows_from_lines(read_blobs(repo, blobs), credit)
-        except (OSError, subprocess.CalledProcessError) as exc:
+            rows_from_lines(read_blobs(repo, blobs, dedupe.next_source), credit, dedupe)
+        except (OSError, ValueError, subprocess.CalledProcessError) as exc:
             raise Incomplete("the state-sync clone could not be read (%s)"
                              % type(exc).__name__) from exc
     if stats["rows"] == 0:
