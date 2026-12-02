@@ -23,6 +23,7 @@
 #include "interp.h"
 #include "magic.h"
 #include "dungeon.h"
+#include "dungeon_loot.h"   /* jeweler_combine (phase 2b) */
 #pragma GCC diagnostic ignored "-Wformat-truncation"
 
 #define HYRULE_GANON_VNUM 30225
@@ -1398,6 +1399,10 @@ void do_combine(CHAR_DATA *ch, char *argument)
                 combine_recipe( ch, &combine_recipes[i] );
                 return;
             }
+        /* Dungeons phase 2b: COMBINE <gem> [count] and COMBINE ALL <type>
+           at Mirabel Ashgrove's bench (jeweler.c). */
+        if ( jeweler_combine( ch, argument ) )
+            return;
         send_to_char( "You know of nothing to make from that.  COMBINE TRIFORCE joins\n\r"
                       "the nine Triforce pieces; COMBINE alone switches how your\n\r"
                       "inventory is listed.\n\r", ch );

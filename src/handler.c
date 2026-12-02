@@ -17,6 +17,7 @@
 #include <time.h>
 #include "merc.h"
 #include "interp.h"
+#include "dungeon_loot.h"   /* dungeon_worn_check (phase 2b) */
 #include <stdlib.h>
 #include <stdlib.h>
 
@@ -2610,6 +2611,9 @@ void equip_char( CHAR_DATA *ch, OBJ_DATA *obj, int iWear )
         affect_modify( ch, paf, true );
     for ( paf = obj->affected; paf != NULL; paf = paf->next )
 	affect_modify( ch, paf, true );
+    /* Dungeons phase 2b: the Matched Set and Set in Stone achievements
+       (dungeon_loot.c). */
+    dungeon_worn_check( ch );
 
     if( IS_SET(obj->extra_flags, ITEM_ADD_AFFECT) )
     {

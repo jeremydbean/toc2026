@@ -641,6 +641,11 @@ const	struct	cmd_type	cmd_table	[] =
     /* The dungeons' jeweler's UNSOCKET (jeweler.c, 2026-12-02): last for
        the same reason. SOCKET sits just above staff's SOCKETS. */
     { "unsocket",       do_unsocket,    POS_RESTING,     0,  LOG_NORMAL, 1 },
+    /* Dungeons phase 2b (jeweler.c, 2026-12-02): GEMS, SALVAGE and ADD
+       SOCKET; last, so no shorter word moves (AD is still ADVENTURE). */
+    { "gems",           do_gems,        POS_RESTING,     0,  LOG_NORMAL, 1 },
+    { "salvage",        do_salvage,     POS_RESTING,     0,  LOG_NORMAL, 1 },
+    { "add",            do_add,         POS_RESTING,     0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };

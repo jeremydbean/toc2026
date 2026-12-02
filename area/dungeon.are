@@ -143,8 +143,11 @@ its level takes still stays within its quality.  Sockets drop empty.
     colour off a tag goes before it, as [Rare]; with SCREENREADER on the
     word follows it, as (rare).  Common pieces carry no tag.
   - Dungeon pieces take no enchantment.
+  - Outgrown pieces go to Mirabel Ashgrove: SALVAGE turns them into coin,
+    and rare and finer into gems too.  ADD SOCKET cuts one more socket
+    in a magic or finer piece, up to the most its quality may have.
 
-See also: DUNGEON, GEMS, JEWELER
+See also: DUNGEON, GEMS, JEWELER, SALVAGE
 ~
 
 0 GEMS GEM~
@@ -169,13 +172,35 @@ Gems drop low -- at most two grades below what your level allows, never
 exalted or Devotan -- and mostly your own class's stones.  The boss
 always gives you one of your own.  Mirabel Ashgrove sets them.
 
-See also: JEWELER, LOOT QUALITY, DUNGEON
+Syntax: gems                      the stones you carry, by type and grade,
+                                  and what three of each would make
+        combine <gem> [count]     at Mirabel: three of a grade into one of
+                                  the next, count times
+        combine all <type>        at Mirabel: as far up as your stones and
+                                  coin allow, lowest grade first
+
+Combining is how a stone climbs.  Three of a grade make one of the next;
+Mirabel's fee, in kills' worth of coin at the new stone's level, rises
+with the grade: 2, 4, 7, 10, 15, 20, 30, 45 and 60.  Exalted and Devotan
+stones are only ever made this way; nothing is finer than Devotan.
+
+Mirabel also sells chipped and flawed stones of every type (LIST and BUY
+at her bench), for anyone who wants another kind.
+
+See also: JEWELER, LOOT QUALITY, SALVAGE, DUNGEON
 ~
 
-0 JEWELER JEWELLER MIRABEL SOCKET UNSOCKET~
+0 JEWELER JEWELLER MIRABEL SOCKET UNSOCKET 'ADD SOCKET'~
 Syntax: socket <item>              what is set in a piece's sockets
         socket <gem> <item> [n]    set a stone, free
         unsocket <item> [n]        take a stone out, whole, for a fee
+        combine <gem> [count]      three stones of a grade into one finer
+        combine all <type>         as far up as stones and coin allow
+        salvage <item> [confirm]   break a piece down (HELP SALVAGE)
+        salvage all <quality>      every piece carried of that quality
+                                   or lower, up to rare
+        add socket <item>          one more socket, for a fee
+        list, buy <gem>            chipped and flawed stones
 
 Mirabel Ashgrove, jewel-wright, works at her bench in the Dungeon
 Warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
@@ -189,8 +214,43 @@ Warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
     carry a piece past its quality's share (HELP LOOT QUALITY): she says
     so if it would.  Take a piece off before she works on it.
   - Shops will not buy a piece with stones in it: unsocket them first.
+  - COMBINE: three stones of a grade become one of the next, for a fee
+    that rises with the grade (HELP GEMS).  Exalted and Devotan stones
+    are made only this way.  GEMS, anywhere, shows what you could make.
+  - ADD SOCKET: sixty kills' worth of coin at the piece's level cuts one
+    more socket in a magic, rare, epic or legendary piece, up to the most
+    its quality may have (HELP LOOT QUALITY); never in junk or common.
+    A stone that would carry the piece past its share is still refused.
+  - Her tray (LIST, BUY) holds chipped and flawed stones of every type.
 
-See also: GEMS, LOOT QUALITY, DUNGEON
+See also: GEMS, LOOT QUALITY, SALVAGE, DUNGEON
+~
+
+0 SALVAGE~
+Syntax: salvage <item>             break a dungeon piece down
+        salvage <item> confirm     the same, for an epic or a legendary
+        salvage all <quality>      every piece you carry (not wear) of
+                                   junk, common, magic or rare, and lower
+
+Mirabel Ashgrove breaks down what the dungeons give, at her bench in the
+Dungeon Warden's hall.  Any stones set in a piece come back to you first,
+whole.  Then, by its quality, in kills' worth of coin at its level:
+
+  junk, common    coin worth 1 kill (what a shop would pay)
+  magic           coin worth 2 kills
+  rare            1 gem and coin worth 3 kills
+  epic            2 gems and coin worth 5 kills
+  legendary       3 gems, one a grade finer, and coin worth 8 kills
+
+  - A gem's grade is what a drop at the piece's level would be, never
+    exalted or Devotan.  Its type is that of a stone that was set in the
+    piece, or else mostly your own class's.
+  - Bound epics and legendaries may be salvaged: it is the only thing to
+    do with one outgrown.  Each asks for CONFIRM, and goes for good.
+  - SALVAGE ALL takes junk, common, magic or rare and everything below
+    it, never epic or legendary, and never anything you wear.
+
+See also: JEWELER, GEMS, LOOT QUALITY
 ~
 
 0 $~
@@ -221,7 +281,9 @@ Mirabel Ashgrove, jewel-wright, sorts stones at a narrow bench.
 A small, sharp-eyed woman with a loupe pushed up into her greying hair.
 Trays of rough stones sit at her elbow, sorted by a system only she
 understands.  She sets stones in what the dungeons give and takes them
-out whole: SOCKET and UNSOCKET (HELP JEWELER).
+out whole, joins three into one finer, breaks outgrown pieces down and
+sells the smallest stones: SOCKET, UNSOCKET, COMBINE, SALVAGE, ADD
+SOCKET, LIST and BUY (HELP JEWELER).
 ~
 human~
 ABVX 0 0 S

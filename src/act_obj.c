@@ -5628,6 +5628,10 @@ void do_buy( CHAR_DATA *ch, char *argument )
 	argument = rest;
     }
 
+    /* Dungeons phase 2b: Mirabel's gem tray (jeweler.c). */
+    if ( jeweler_shop_buy( ch, argument, count ) )
+	return;
+
     if(!(keeper = find_keeper(ch)))
 	return;
 
@@ -5786,6 +5790,9 @@ void do_list( CHAR_DATA *ch, char *argument )
 	/* A Hyrule cave whose keeper keeps no shop says what it offers
 	   instead of "You can't do that here" (hyrule.c). */
 	if ( hyrule_list_cave( ch ) )
+	    return;
+	/* Dungeons phase 2b: Mirabel's gem tray (jeweler.c). */
+	if ( jeweler_shop_list( ch, argument ) )
 	    return;
 	if ( ( keeper = find_keeper( ch ) ) == NULL )
 	    return;

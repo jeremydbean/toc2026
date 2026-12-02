@@ -77,4 +77,33 @@ double dloot_score           ( const OBJ_DATA *obj, int cls );
 double dloot_ceiling_for     ( const OBJ_DATA *obj, int cls );
 double dloot_top_share       ( int quality );
 
+/* A piece's history (LOOK <piece>, act_move.c) as `ch` may read it:
+   staff whole; anyone else without the run number and the serial. */
+const char *dungeon_history_shown ( const CHAR_DATA *ch, const OBJ_DATA *obj,
+                                    const char *text, char *buf, size_t size );
+
+/* Phase 2b, the jeweler's trade (jeweler.c's COMBINE, GEMS, SALVAGE, ADD
+   SOCKET and gem shop; prices in tuning.dat's jeweler, salvage and
+   gem.shop rows, kills' worth at a level). */
+int   dgem_type_named        ( const char *word );       /* 0: none; plurals too */
+int   dgem_grade_named       ( const char *word );       /* -1: none */
+const char *dgem_type_word   ( int type );
+const char *dgem_grade_word  ( int grade );
+const char *dgem_plural      ( int type, char *buf, size_t size );
+long  dloot_combine_fee      ( int grade );     /* three of grade -> one up; -1 top */
+int   dloot_socket_max       ( const OBJ_DATA *obj );
+long  dloot_add_socket_fee   ( const OBJ_DATA *obj );
+bool  dloot_socket_add       ( OBJ_DATA *obj );
+int   dloot_salvage_roll     ( const OBJ_DATA *obj, const CHAR_DATA *ch, int ids[], int max,
+                               long *coin );
+long  dloot_shop_price       ( int id );        /* -1: not sold */
+void  dloot_gem_gained       ( CHAR_DATA *ch, int id );  /* the gem achievements */
+void  dungeon_worn_check     ( CHAR_DATA *ch );          /* equip_char */
+
+/* jeweler.c's hooks: COMBINE <gem>|ALL <type> (act_info.c do_combine),
+   LIST and BUY at Mirabel (act_obj.c do_list, do_buy). True when handled. */
+bool  jeweler_combine        ( CHAR_DATA *ch, char *argument );
+bool  jeweler_shop_list      ( CHAR_DATA *ch, char *argument );
+bool  jeweler_shop_buy       ( CHAR_DATA *ch, char *argument, int count );
+
 #endif /* DUNGEON_LOOT_H */

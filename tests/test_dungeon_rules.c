@@ -343,6 +343,17 @@ static void test_loot_tuning( const char *path )
         { "aim.base.thief", "dagger -75", "aim.base.thief" },
         { "aim.base.monk", "hands inf", "aim.base.monk" },
         { "aim.gem.mage", "sapphire nan", "aim.gem.mage" },
+        /* Phase 2b: COMBINE's ladder, SALVAGE and the gem shop. */
+        { "jeweler", "combine 2 4 7 10 15 20 30 45 5", "jeweler" },
+        { "jeweler", "add_socket -60", "jeweler" },
+        { "salvage", "rare 1.5 3", "salvage" },
+        { "salvage", "epic 11 5", "salvage" },
+        { "salvage", "junk 0 inf", "salvage" },
+        { "salvage", "magic 0 -2", "salvage" },
+        { "salvage", "legendary_up 4", "salvage" },
+        { "gem.shop", "chipped 0.5", "gem.shop" },
+        { "gem.shop", "flawed 1", "gem.shop" },
+        { "gem.shop", "chipped nan", "gem.shop" },
     };
     static const struct { const char *key, *args; } good[] =
     {
@@ -350,6 +361,8 @@ static void test_loot_tuning( const char *path )
         { "jeweler", "unsocket 0" }, { "ceiling", "legendary 40 50" },
         { "tier.mini", "legendary 100" }, { "weights.all", "weapon_dice 0.25x_damroll" },
         { "sockets", "weapon 0 0 0 0 0 3" },
+        { "salvage", "legendary 3 8" }, { "salvage", "junk 0 0" },
+        { "gem.shop", "chipped 1" }, { "jeweler", "combine 0 0 0 0 0 0 0 0 0" },
     };
     char *text = read_file( path );
     DTUNE_TABLE *defaults = calloc( 1, sizeof(DTUNE_TABLE) );
@@ -401,6 +414,10 @@ static void test_loot_tuning( const char *path )
     dtune_remove( cut, "jeweler" );
     check( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "jeweler" ) != NULL,
            "a missing wave B row is refused", err );
+    memcpy( cut, defaults, sizeof(*cut) );
+    dtune_remove( cut, "salvage" );
+    check( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "salvage" ) != NULL,
+           "a missing phase 2b row is refused", err );
     free( text );
     free( defaults );
     free( cut );

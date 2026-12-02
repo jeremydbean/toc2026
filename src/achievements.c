@@ -639,7 +639,24 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "party-four", "Full Company", "Complete a dungeon with four players.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_PARTY_FOUR, 0 },
     { "fast-normal", "Swift Descent", "Complete a Normal dungeon in under 30 minutes.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FAST, 0 },
     { "last-light", "Last Light", "Slay a dungeon boss with under a minute left.", ACH_CAT_DUNGEON, 10, true, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_LAST_LIGHT, 0 },
-    { "grew-down", "Grew Up Down There", "Gain 5 levels in one dungeon.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GREW, 0 }
+    { "grew-down", "Grew Up Down There", "Gain 5 levels in one dungeon.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GREW, 0 },
+    /* Dungeon loot, gems and the jeweler (dungeon_loot.c, jeweler.c;
+       phase 2b, 2026-12-02). A piece counts when its finder takes it: an
+       epic or a legendary as it binds, so each is counted once. */
+    { "loot-magic", "Something Blue", "Take your first magic piece from a dungeon.", ACH_CAT_DUNGEON, 5, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_LOOT_MAGIC, 0 },
+    { "loot-rare", "Golden Find", "Take your first rare piece from a dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_LOOT_RARE, 0 },
+    { "loot-epic", "Purple Patch", "Find your first epic piece in a dungeon.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_LOOT_EPIC, 0 },
+    { "loot-legendary", "The Real Thing", "Find your first legendary piece in a dungeon.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_LOOT_LEGENDARY, 0 },
+    { "epic-5", "Epic Collector", "Find 5 epic pieces in the dungeons.", ACH_CAT_DUNGEON, 30, false, ACH_REQ_COUNTER, 5, ACH_CTR_DUNGEON_EPICS },
+    { "epic-25", "Epic Hoard", "Find 25 epic pieces in the dungeons.", ACH_CAT_DUNGEON, 60, false, ACH_REQ_COUNTER, 25, ACH_CTR_DUNGEON_EPICS },
+    { "legendary-5", "Living Legend", "Find 5 legendary pieces in the dungeons.", ACH_CAT_DUNGEON, 75, false, ACH_REQ_COUNTER, 5, ACH_CTR_DUNGEON_LEGENDARIES },
+    { "matched-set", "Matched Set", "Wear rare or better dungeon pieces on your head, body, legs, feet, hands, arms, about you and at your waist, all at once.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_MATCHED_SET, 0 },
+    { "early-fortune", "Early Fortune", "Find a legendary piece at level 20 or below.", ACH_CAT_DUNGEON, 15, true, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_EARLY_FORTUNE, 0 },
+    { "gem-first", "First Facet", "Come by your first gem.", ACH_CAT_DUNGEON, 5, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GEM_FIRST, 0 },
+    { "gem-perfect", "Flawless Taste", "Come by a perfect gem, or a finer one.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GEM_PERFECT, 0 },
+    { "gem-devotan", "Devota's Own", "Come by a Devotan gem.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GEM_DEVOTAN, 0 },
+    { "full-sockets", "Set in Stone", "Wear an epic or legendary piece with every socket filled.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FULL_SOCKETS, 0 },
+    { "combine-50", "Patient Hands", "Have Mirabel combine gems 50 times.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_COUNTER, 50, ACH_CTR_GEMS_COMBINED }
 };
 
 typedef char achievement_table_must_fit[
@@ -782,7 +799,7 @@ static const char *const achievement_counter_names[ACH_CTR_COUNT] =
     "cures", "narrow-wins", "servant-kills", "brews", "concoctions",
     "scrolls", "training-foods", "rush-quests", "emergency-quests",
     "daily-quests", "repairs", "dungeon-runs", "dungeon-floors",
-    "dungeon-bosses"
+    "dungeon-bosses", "dungeon-epics", "dungeon-legendaries", "gems-combined"
 };
 
 static const char *const achievement_set_names[ACH_SET_COUNT] =

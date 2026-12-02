@@ -32,6 +32,8 @@ gem.allowance     6
 sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1
 gems              k 1 1 1 1 1 1 2 2 2 3  h 1 1 2 2 3 3 4 5 6 7  minlevel 1 6 12 18 24 30 36 42 48 54
 jeweler           unsocket 5 combine 2 4 7 10 15 20 30 45 60 add_socket 60
+salvage           junk 0 1 common 0 1 magic 0 2 rare 1 3 epic 2 5 legendary 3 8 legendary_up 1
+gem.shop          chipped 5 flawed 3
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 105 remort 0.71
 qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600

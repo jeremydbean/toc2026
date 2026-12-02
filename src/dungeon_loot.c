@@ -2166,9 +2166,10 @@ static int dl_gem_type_named( const char *name )
     return 0;
 }
 
-/* A gem's type for a class: aim.gem's class share from its table, the
-   rest any type evenly; the boss's always the class's own (boss part). */
-static int dl_roll_gem_type( int cls, bool boss, bool *aimed )
+/* A gem's type for a class: class_pct (aim.gem's class share, or for a
+   bound piece's salvage bound_salvage_class) from its table, the rest any
+   type evenly; the boss's always the class's own (boss part). */
+static int dl_roll_gem_type( int cls, bool boss, double class_pct, bool *aimed )
 {
     char key[40];
     const DTUNE_ROW *r;
@@ -2196,7 +2197,7 @@ static int dl_roll_gem_type( int cls, bool boss, bool *aimed )
         if ( ( t = dl_pick( w, DGEM_TYPES + 1 ) ) > 0 )
             return t;
     }
-    if ( !boss && number_range( 1, 100 ) > (int) dl_field( "aim.gem", "class", 0, 70.0 ) )
+    if ( !boss && number_range( 1, 100 ) > (int) class_pct )
     {
         *aimed = false;
         return number_range( 1, UMAX( 1, dl_ntypes ) );
@@ -2225,7 +2226,8 @@ OBJ_DATA *dungeon_roll_gem( CHAR_DATA *receiver, int level, int source )
     dl_load();
     if ( number_range( 1, 10000 ) > (int) ( chance * 100 ) )
         return NULL;
-    type = dl_roll_gem_type( cls, source == DLOOT_BOSS, &aimed );
+    type = dl_roll_gem_type( cls, source == DLOOT_BOSS, dl_field( "aim.gem", "class", 0, 70.0 ),
+                             &aimed );
     if ( ( gem = dgem_create( DGEM_ID( type, dl_roll_grade( level ) ) ) ) == NULL )
         return NULL;
     if ( receiver != NULL && !IS_NPC(receiver) && source != DLOOT_TRASH )
@@ -2490,9 +2492,14 @@ bool dungeon_holds_personal( CHAR_DATA *ch, const OBJ_DATA *container )
     return false;
 }
 
-/* Taken: it is the taker's now, and an epic or a legendary binds. */
+/* Taken: it is the taker's now, and an epic or a legendary binds. The
+   finds' achievements (phase 2b): a magic or rare piece whenever one is
+   taken, an epic or a legendary as it binds -- once a piece, since it
+   never leaves its finder -- and any gem. */
 void dungeon_loot_taken( CHAR_DATA *ch, OBJ_DATA *obj )
 {
+    int quality;
+
     if ( ch == NULL || obj == NULL || IS_NPC(ch) )
         return;
     if ( dl_personal( obj ) )
@@ -2500,11 +2507,31 @@ void dungeon_loot_taken( CHAR_DATA *ch, OBJ_DATA *obj )
         free_string( obj->owner );
         obj->owner = NULL;
     }
-    if ( dungeon_loot_item( obj ) && dloot_quality( obj ) >= DQUALITY_EPIC
-    &&   !IS_SET( obj->extra_flags, ITEM_NODROP ) )
+    if ( dungeon_gem_object( obj ) )
+        dloot_gem_gained( ch, dgem_id( obj ) );
+    if ( !dungeon_loot_item( obj ) )
+        return;
+    quality = dloot_quality( obj );
+    if ( quality == DQUALITY_MAGIC )
+        achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_LOOT_MAGIC, true );
+    else if ( quality == DQUALITY_RARE )
+        achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_LOOT_RARE, true );
+    if ( quality >= DQUALITY_EPIC && !IS_SET( obj->extra_flags, ITEM_NODROP ) )
     {
         SET_BIT( obj->extra_flags, ITEM_NODROP );
         act( "$p binds itself to you.", ch, obj, NULL, TO_CHAR );
+        if ( quality == DQUALITY_EPIC )
+        {
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_LOOT_EPIC, true );
+            achievement_count( ch, ACH_CTR_DUNGEON_EPICS, 1 );
+        }
+        else
+        {
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_LOOT_LEGENDARY, true );
+            achievement_count( ch, ACH_CTR_DUNGEON_LEGENDARIES, 1 );
+            if ( ch->level <= 20 )
+                achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_EARLY_FORTUNE, true );
+        }
     }
 }
 
@@ -2514,6 +2541,309 @@ bool dungeon_enchant_refused( CHAR_DATA *ch, OBJ_DATA *obj )
         return false;
     act( "$p was made whole in the deep; it takes no enchantment.", ch, obj, NULL, TO_CHAR );
     return true;
+}
+
+/* --------------------------------------- the history, as it is read */
+
+/* Whether text at p is `word` followed by digits; their end in *end. */
+static bool dl_id_at( const char *p, const char *word, const char **end )
+{
+    size_t n = strlen( word );
+
+    if ( strncmp( p, word, n ) || !isdigit( (unsigned char) p[n] ) )
+        return false;
+    for ( p += n; isdigit( (unsigned char) *p ); p++ )
+        ;
+    *end = p;
+    return true;
+}
+
+/* A piece's history as `ch` may read it (owner, 2026-12-02: "no need to
+   show the unique ID to mortals ... but let immortals see it"). The text
+   is kept whole -- the serial and the run number stay in the saved extra
+   description, for staff and for the duplicate audit -- and a mortal is
+   shown it without " (run N)" and "; serial N", so pieces saved before
+   this read cleanly too: "Found by Ann on floor 2 of the Sunken Crypt,
+   2026-12-02." Staff (is_staff) see it as written. */
+const char *dungeon_history_shown( const CHAR_DATA *ch, const OBJ_DATA *obj, const char *text,
+                                   char *buf, size_t size )
+{
+    const char *p, *end;
+    size_t n = 0;
+
+    if ( text == NULL )
+        return "";
+    if ( size == 0 || is_staff( ch ) || !dungeon_loot_item( obj )
+    ||   ( strstr( text, "; serial " ) == NULL && strstr( text, " (run " ) == NULL ) )
+        return text;
+    for ( p = text; *p != '\0' && n + 1 < size; )
+    {
+        if ( dl_id_at( p, " (run ", &end ) && *end == ')' )
+            p = end + 1;
+        else if ( dl_id_at( p, "; serial ", &end ) )
+            p = end;
+        else
+            buf[n++] = *p++;
+    }
+    buf[n] = '\0';
+    return buf;
+}
+
+/* ------------------------------------- phase 2b: the jeweler's trade */
+/* COMBINE's fees, ADD SOCKET, SALVAGE's yield and the gem shop's prices
+   (wiki/dungeon-design.md, section 5); jeweler.c does the talking. Every
+   price is kills' worth (black_market_kill_value) at a level, from
+   tuning.dat's jeweler, salvage and gem.shop rows. */
+
+static long dl_kills_worth( double kills, int level )
+{
+    double v = UMAX( 0.0, kills ) * (double) dloot_kill_value( level );
+
+    return v >= (double) LONG_MAX / 2 ? LONG_MAX / 2 : (long) ( v + 0.5 );
+}
+
+int dgem_type_named( const char *word )
+{
+    static const char *const ending[3] = { "ies", "es", "s" };
+    static const char *const becomes[3] = { "y", "", "" };
+    char one[32];
+    size_t n, e;
+    int t, k;
+
+    if ( word == NULL || word[0] == '\0' )
+        return 0;
+    dl_load();
+    if ( ( t = dl_gem_type_named( word ) ) > 0 )
+        return t;
+    /* Plurals: rubies, topazes, emeralds. */
+    n = strlen( word );
+    for ( k = 0; k < 3; k++ )
+    {
+        e = strlen( ending[k] );
+        if ( n <= e || n >= sizeof(one) || str_cmp( word + n - e, ending[k] ) )
+            continue;
+        memcpy( one, word, n - e );
+        one[n - e] = '\0';
+        toc_strlcat( one, becomes[k], sizeof(one) );
+        if ( ( t = dl_gem_type_named( one ) ) > 0 )
+            return t;
+    }
+    return 0;
+}
+
+int dgem_grade_named( const char *word )
+{
+    int g;
+
+    if ( word == NULL || word[0] == '\0' )
+        return -1;
+    dl_load();
+    for ( g = 0; g < dl_ngrades; g++ )
+        if ( !str_cmp( word, dl_grade[g].name ) )
+            return g;
+    return -1;
+}
+
+const char *dgem_type_word( int type )
+{
+    dl_load();
+    return type >= 1 && type <= dl_ntypes ? dl_gem[type].name : "stone";
+}
+
+const char *dgem_grade_word( int grade )
+{
+    dl_load();
+    return grade >= 0 && grade < dl_ngrades ? dl_grade[grade].name : "plain";
+}
+
+/* "rubies", "topazes", "sapphires". */
+const char *dgem_plural( int type, char *buf, size_t size )
+{
+    const char *w = dgem_type_word( type );
+    size_t n = strlen( w );
+
+    /* Bounded copies, not snprintf: gcc reads "%.*s" and "%ses" as
+       possibly truncated under -Wformat-truncation=2. */
+    if ( size == 0 )
+        return "";
+    toc_strlcpy( buf, w, size );
+    if ( n > 1 && w[n - 1] == 'y' )
+    {
+        if ( n - 1 < size )
+            buf[n - 1] = '\0';
+        toc_strlcat( buf, "ies", size );
+    }
+    else
+        toc_strlcat( buf, n > 1 && ( w[n - 1] == 'z' || w[n - 1] == 's' ) ? "es" : "s", size );
+    return buf;
+}
+
+/* Three of `grade` into one of the next: the fee at the made stone's
+   level (jeweler combine, one value a step), or -1 for the top grade,
+   which nothing is finer than. Exalted and Devotan come only this way. */
+long dloot_combine_fee( int grade )
+{
+    static const double def[DGEM_GRADES - 1] = { 2, 4, 7, 10, 15, 20, 30, 45, 60 };
+
+    dl_load();
+    if ( grade < 0 || grade >= dl_ngrades - 1 || grade >= DGEM_GRADES - 1 )
+        return -1;
+    return dl_kills_worth( dl_field( "jeweler", "combine", grade, def[grade] ),
+                           dgem_min_level( DGEM_ID( 1, grade + 1 ) ) );
+}
+
+/* The most sockets a piece of its quality and slot may have: the sockets
+   row (a two-handed epic one more, as dl_make rolls them); none for junk
+   or common, which ADD SOCKET never touches. */
+int dloot_socket_max( const OBJ_DATA *obj )
+{
+    static const char *const kinds[4] = { "weapon", "body", "other", "jewel" };
+    int quality = dloot_quality( obj ), slot, kind, most;
+    bool fist, two;
+
+    if ( quality < 0 || ( slot = dl_piece_slot( obj ) ) < 0 )
+        return 0;
+    fist = dl_is_fist( obj );
+    two = obj->pIndexData != NULL && obj->pIndexData->vnum == DL_VNUM_GREAT;
+    kind = fist ? SK_WEAPON : dl_slot[slot].sockets;
+    most = URANGE( 0, (int) dl_field( "sockets", kinds[kind], quality, 0.0 ),
+                   DLOOT_MAX_SOCKETS - 1 );
+    if ( two && quality == DQUALITY_EPIC )
+        most++;
+    return UMIN( most, DLOOT_MAX_SOCKETS );
+}
+
+long dloot_add_socket_fee( const OBJ_DATA *obj )
+{
+    return dl_kills_worth( dl_field( "jeweler", "add_socket", 0, 60.0 ), obj->level );
+}
+
+/* One more empty socket; false when the skill is missing. */
+bool dloot_socket_add( OBJ_DATA *obj )
+{
+    if ( obj == NULL || gsn_socket <= 0 )
+        return false;
+    dl_affect_add( obj, dl_affect_new( gsn_socket, 0, APPLY_NONE, 0, 0 ) );
+    return true;
+}
+
+/* What SALVAGE gives for a piece beyond the stones set in it (which come
+   back whole first, jeweler.c): `salvage` row's gems and kills' worth of
+   coin at the piece's level by its quality. A gem's grade is what a drop
+   at the piece's level rolls (dl_roll_grade: never exalted or Devotan);
+   a legendary's first legendary_up are a grade higher, still never past
+   brilliant. Its type is that of a stone set in it, if any, or else the
+   salvager's class table: aim.gem's class share, a bound piece's
+   bound_salvage_class. The gem ids into ids[], the count returned. */
+int dloot_salvage_roll( const OBJ_DATA *obj, const CHAR_DATA *ch, int ids[], int max,
+                        long *coin )
+{
+    static const double def_gems[6] = { 0, 0, 0, 1, 2, 3 };
+    static const double def_coin[6] = { 1, 1, 2, 3, 5, 8 };
+    int quality = dloot_quality( obj ), set[DLOOT_MAX_SOCKETS + 4], nset, typed[DLOOT_MAX_SOCKETS + 4];
+    int ntyped = 0, gems, up, i, top = DGEM_GRADES - 3, cls = dl_class_of( ch );
+    double share;
+
+    *coin = 0;
+    if ( quality < 0 || quality > DQUALITY_LEGENDARY )
+        return 0;
+    dl_load();
+    *coin = dl_kills_worth( dl_field( "salvage", dl_quality_name[quality], 1, def_coin[quality] ),
+                            obj->level );
+    gems = URANGE( 0, (int) dl_field( "salvage", dl_quality_name[quality], 0,
+                                      def_gems[quality] ), UMIN( max, DTUNE_SALVAGE_GEMS_MAX ) );
+    up = quality == DQUALITY_LEGENDARY
+       ? URANGE( 0, (int) dl_field( "salvage", "legendary_up", 0, 1.0 ), gems ) : 0;
+    nset = dloot_sockets( obj, set, DLOOT_MAX_SOCKETS + 4 );
+    for ( i = 0; i < nset; i++ )
+        if ( set[i] > 0 )
+            typed[ntyped++] = DGEM_TYPE( set[i] );
+    share = dungeon_bound_object( obj ) ? dl_field( "aim.gem", "bound_salvage_class", 0, 100.0 )
+                                        : dl_field( "aim.gem", "class", 0, 70.0 );
+    for ( i = 0; i < gems; i++ )
+    {
+        int grade = dl_roll_grade( obj->level ), type;
+        bool aimed;
+
+        if ( i < up )
+            grade++;
+        grade = URANGE( 0, grade, top );
+        type = ntyped > 0 ? typed[number_range( 0, ntyped - 1 )]
+                          : dl_roll_gem_type( cls, false, share, &aimed );
+        ids[i] = DGEM_ID( URANGE( 1, type, DGEM_TYPES ), grade );
+    }
+    return gems;
+}
+
+/* The gem shop (Mirabel's LIST and BUY): chipped and flawed stones of
+   every type, gem.shop's kills' worth at the stone's level; -1 for any
+   other grade, which she does not sell. */
+long dloot_shop_price( int id )
+{
+    static const char *const word[2] = { "chipped", "flawed" };
+    static const double def[2] = { 5, 3 };
+    int grade = DGEM_GRADE( id ), type = DGEM_TYPE( id );
+
+    if ( grade < 0 || grade > 1 || type < 1 || type > DGEM_TYPES )
+        return -1;
+    return UMAX( 1, dl_kills_worth( dl_field( "gem.shop", word[grade], 0, def[grade] ),
+                                    dgem_min_level( id ) ) );
+}
+
+/* A gem come by any way (taken, combined, salvaged, unsocketed, bought):
+   the gem achievements. */
+void dloot_gem_gained( CHAR_DATA *ch, int id )
+{
+    int grade = DGEM_GRADE( id );
+
+    if ( ch == NULL || IS_NPC(ch) || id <= 0 )
+        return;
+    achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_GEM_FIRST, true );
+    if ( grade >= 5 )           /* perfect, or finer */
+        achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_GEM_PERFECT, true );
+    if ( grade >= DGEM_GRADES - 1 )
+        achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_GEM_DEVOTAN, true );
+}
+
+/* After something is worn (equip_char): a rare or better dungeon piece in
+   each of the eight armour places -- head, body, legs, feet, hands, arms,
+   about and waist; not the shield, which a two-handed or dual-wielding
+   character cannot wear -- is the Matched Set; an epic or legendary worn
+   with every socket filled is Set in Stone. */
+void dungeon_worn_check( CHAR_DATA *ch )
+{
+    static const int armour[] =
+        { WEAR_HEAD, WEAR_BODY, WEAR_LEGS, WEAR_FEET, WEAR_HANDS, WEAR_ARMS, WEAR_ABOUT,
+          WEAR_WAIST };
+    OBJ_DATA *obj;
+    size_t i;
+    bool matched = true;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    for ( i = 0; i < sizeof(armour) / sizeof(armour[0]) && matched; i++ )
+        if ( ( obj = get_eq_char( ch, armour[i] ) ) == NULL
+        ||   dloot_quality( obj ) < DQUALITY_RARE )
+            matched = false;
+    if ( matched )
+        achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_MATCHED_SET, true );
+    for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
+    {
+        int ids[DLOOT_MAX_SOCKETS + 4], n, k;
+        bool full;
+
+        if ( obj->wear_loc == WEAR_NONE || dloot_quality( obj ) < DQUALITY_EPIC )
+            continue;
+        n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+        for ( k = 0, full = n > 0; k < n; k++ )
+            if ( ids[k] <= 0 )
+                full = false;
+        if ( full )
+        {
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_FULL_SOCKETS, true );
+            break;
+        }
+    }
 }
 
 /* ------------------------------------------------------- staff commands */

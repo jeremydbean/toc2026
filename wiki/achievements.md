@@ -5,15 +5,16 @@ the progression and collection model used by modern MMORPGs. Achievements are
 recognition and long-term goals: they award points, dates, and announcements,
 but never combat stats or economic rewards.
 
-The catalog holds **428** achievements: 203 from before 2026-10-25, the
+The catalog holds **442** achievements: 203 from before 2026-10-25, the
 175 of the 2026-10-25 expansion (rare encounters, more named bosses,
 combat and teamwork, skills and crafting, quests and exploration, Hyrule's
 actions and secrets, collection, services and world events), 8 close
 calls and comedy rows from 2026-11-01, 3 for the holiday fairs from
 2026-11-02, 10 for exploration maps from 2026-11-12, and 7 more for maps
 and the cartographer from 2026-11-13, and 2 for the tutorial and the
-Oracle the same day, and 20 for the random dungeons from 2026-12-02 (the
-Dungeons category; wiki/dungeon-design.md, section 8). Every point
+Oracle the same day, and 34 for the random dungeons from 2026-12-02 (the
+Dungeons category; wiki/dungeon-design.md, section 8: 20 with the
+dungeons and 14 for their loot, gems and jeweler). Every point
 earned is also a **mark** that can be spent at `REDEEM` on cosmetic and
 convenience perks; spending marks never lowers points.
 
@@ -442,6 +443,20 @@ the hooks are installed.
 | `fast-normal` | Swift Descent | Complete a Normal dungeon in under 30 minutes. | 20 |  | dungeon.c dungeon_complete | from now |
 | `last-light` | Last Light | Slay a dungeon boss with under a minute left. | 10 | yes | dungeon.c dungeon_complete | from now |
 | `grew-down` | Grew Up Down There | Gain 5 levels in one dungeon. | 15 |  | dungeon.c dungeon_complete | from now |
+| `loot-magic` | Something Blue | Take your first magic piece from a dungeon. | 5 |  | dungeon_loot.c dungeon_loot_taken | from now |
+| `loot-rare` | Golden Find | Take your first rare piece from a dungeon. | 10 |  | dungeon_loot.c dungeon_loot_taken | from now |
+| `loot-epic` | Purple Patch | Find your first epic piece in a dungeon. | 20 |  | dungeon_loot.c dungeon_loot_taken, as it binds | from now |
+| `loot-legendary` | The Real Thing | Find your first legendary piece in a dungeon. | 40 |  | as loot-epic | from now |
+| `epic-5` | Epic Collector | Find 5 epic pieces in the dungeons. | 30 |  | as loot-epic -> ACH_CTR_DUNGEON_EPICS | starts at 0 |
+| `epic-25` | Epic Hoard | Find 25 epic pieces in the dungeons. | 60 |  | as epic-5 | as epic-5 |
+| `legendary-5` | Living Legend | Find 5 legendary pieces in the dungeons. | 75 |  | as loot-legendary -> ACH_CTR_DUNGEON_LEGENDARIES | starts at 0 |
+| `matched-set` | Matched Set | Wear rare or better dungeon pieces on your head, body, legs, feet, hands, arms, about you and at your waist, all at once. | 40 |  | handler.c equip_char -> dungeon_worn_check | from the next piece worn |
+| `early-fortune` | Early Fortune | Find a legendary piece at level 20 or below. | 15 | yes | as loot-legendary | from now |
+| `gem-first` | First Facet | Come by your first gem. | 5 |  | dungeon_loot.c dloot_gem_gained: taken, combined, salvaged, unsocketed or bought | from now |
+| `gem-perfect` | Flawless Taste | Come by a perfect gem, or a finer one. | 20 |  | as gem-first | from now |
+| `gem-devotan` | Devota's Own | Come by a Devotan gem. | 40 |  | as gem-first | from now |
+| `full-sockets` | Set in Stone | Wear an epic or legendary piece with every socket filled. | 15 |  | as matched-set | from the next piece worn |
+| `combine-50` | Patient Hands | Have Mirabel combine gems 50 times. | 20 |  | jeweler.c COMBINE -> ACH_CTR_GEMS_COMBINED (one a stone made) | starts at 0 |
 
 ### Deferred candidates
 
@@ -508,7 +523,7 @@ character save, quit, autosave, snapshot, backup, and restore behavior.
 
 The catalog and command live in `src/achievements.c`. `PC_DATA` reserves 512
 timestamp slots through `MAX_ACHIEVEMENTS`, checked at compile time by
-`achievement_table_must_fit`; the current catalog uses 428. Add a new entry
+`achievement_table_must_fit`; the current catalog uses 442. Add a new entry
 only with a unique key that will never be repurposed, at the end of the
 table, and never move an old row.
 

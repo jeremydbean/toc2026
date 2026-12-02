@@ -809,6 +809,13 @@ static const DTUNE_LOOT_FIELD dtune_loot_fields[] =
     { "aim.gem", "boss_class", 1, 'd', 0, 100 },
     { "aim.gem", "bound_salvage_class", 1, 'd', 0, 100 },
     { "weights.all", "armour", 1, 'd', 0, 100 },
+    /* Phase 2b (jeweler.c): SALVAGE's gems and kills' worth of coin by
+       quality, and the gem shop's price in kills' worth at the stone's
+       level. The relationships are checked below (dtune_validate_2b). */
+    DT_QUALITIES( "salvage", 2, 'd', 0, 1000 ),
+    { "salvage", "legendary_up", 1, 'i', 0, DTUNE_SALVAGE_GEMS_MAX },
+    { "gem.shop", "chipped", 1, 'd', 0, 10000 },
+    { "gem.shop", "flawed", 1, 'd', 0, 10000 },
 };
 
 #undef DT_QUALITIES
@@ -895,6 +902,68 @@ static bool dtune_loot_pairs( const DTUNE_ROW *r, double max, bool boss_tail, ch
         if ( !dtune_loot_number( r->key, name, r->tok[i + 1], 'd', 0, max, &v, err, errsz ) )
             return false;
         i += 2;
+    }
+    return true;
+}
+
+/* One number of a row already range-checked: the `which`th value after
+   the word `field`. */
+static double dtune_loot_value( const DTUNE_TABLE *t, const char *row, const char *field,
+                                int which )
+{
+    const DTUNE_ROW *r = dtune_find( t, row );
+    double v = 0.0;
+    int k;
+
+    if ( r != NULL )
+        for ( k = 0; k + 1 + which < r->ntok; k++ )
+            if ( !strcmp( r->tok[k], field ) )
+                return dtune_finite_word( r->tok[k + 1 + which], &v ) ? v : 0.0;
+    return v;
+}
+
+/* Phase 2b's relationships (jeweler.c): COMBINE's fees never fall from
+   one grade to the next (design, section 5: "fees rise with grade");
+   SALVAGE gives whole gems, at most DTUNE_SALVAGE_GEMS_MAX, and the
+   legendary's grade-higher ones are among its own; the gem shop never
+   sells a stone for less than its worth (cost.kills gem a grade), so
+   buying and selling back can never make coin. */
+static bool dtune_validate_2b( const DTUNE_TABLE *t, char *err, size_t errsz )
+{
+    static const char *const quality[6] =
+        { "junk", "common", "magic", "rare", "epic", "legendary" };
+    double worth = dtune_loot_value( t, "cost.kills", "gem", 0 ), v;
+    int k;
+
+    for ( k = 1; k < 9; k++ )
+        if ( dtune_loot_value( t, "jeweler", "combine", k )
+           < dtune_loot_value( t, "jeweler", "combine", k - 1 ) )
+        {
+            snprintf( err, errsz, "jeweler combine: a grade's fee is below the one before it" );
+            return false;
+        }
+    for ( k = 0; k < 6; k++ )
+    {
+        v = dtune_loot_value( t, "salvage", quality[k], 0 );
+        if ( v != floor( v ) || v > DTUNE_SALVAGE_GEMS_MAX )
+        {
+            snprintf( err, errsz, "salvage %s: gems must be a whole number, 0 to %d",
+                      quality[k], DTUNE_SALVAGE_GEMS_MAX );
+            return false;
+        }
+    }
+    if ( dtune_loot_value( t, "salvage", "legendary_up", 0 )
+       > dtune_loot_value( t, "salvage", "legendary", 0 ) )
+    {
+        snprintf( err, errsz, "salvage legendary_up: more than the legendary's own gems" );
+        return false;
+    }
+    if ( dtune_loot_value( t, "gem.shop", "chipped", 0 ) < worth
+    ||   dtune_loot_value( t, "gem.shop", "flawed", 0 ) < 2 * worth )
+    {
+        snprintf( err, errsz, "gem.shop: a stone priced below its worth (cost.kills gem, a "
+                  "grade)" );
+        return false;
     }
     return true;
 }
@@ -1006,7 +1075,7 @@ static bool dtune_validate_loot( const DTUNE_TABLE *t, char *err, size_t errsz )
                 return false;
         }
     }
-    return true;
+    return dtune_validate_2b( t, err, errsz );
 }
 
 #undef DT_WEIGHT_MAX

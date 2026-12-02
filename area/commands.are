@@ -3106,6 +3106,8 @@ See also: PROMPT, COMPACT, BRIEF
 0 COMBINE~
 Syntax: combine
 Syntax: combine triforce
+Syntax: combine <gem> [count]
+Syntax: combine all <gem type>
 
 COMBINE alone turns combined lists on or off.  With it on, alike items
 share one line with a count: (3) a big pot pie.  It is on for new
@@ -3114,7 +3116,11 @@ characters.
 COMBINE TRIFORCE joins the nine Hyrule Triforce pieces, carried in hand
 or loose in your inventory, into The Triforce.  See HYRULE.
 
-See also: INVENTORY, COMPACT, BRIEF
+COMBINE <gem> at Mirabel Ashgrove's bench joins three dungeon gems of a
+grade into one of the next, for a fee; COMBINE ALL RUBY (or any type)
+climbs as far as your stones and coin allow.  See GEMS and JEWELER.
+
+See also: INVENTORY, COMPACT, BRIEF, GEMS
 ~
 
 0 ACHIEVEMENT ACHIEVEMENTS~
