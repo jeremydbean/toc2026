@@ -91,6 +91,14 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   of everyone online every 30 minutes in `log/dungeons.tsv`.
   `tools/dungeon_report.py` (fetch, summary, flags, drift, scaling, run).
   Staff: DUNGEON REPORT, SIMULATE and GEAR. `src/dungeonlog.c`.
+- Merged with part 1: the quality is the "Quality:" line of a piece's
+  history, read and written only through `dungeon_item_quality` /
+  `dungeon_item_set_quality` (the interim "@quality" description is gone);
+  the card shows each socket and its stone, gems, the legendary power and
+  binding; a personal drop says "Found for you" and whether it is an
+  upgrade as it lands; loot and gem rows go through the same log
+  formatter. Staff keep SOCK for SOCKETS; SOCKET typed whole is the
+  jeweler.
 
 ### 2026-12-02 -- random dungeons, wave A (switched off)
 

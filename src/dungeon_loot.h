@@ -29,8 +29,7 @@
    200, modifier the flag, so UNSOCKET can lift it. All last for ever.
    gsn_socket is declared in merc.h and defined in dungeon_loot.c. */
 
-/* The tuning in force (dungeon.c), for the loot's rows. */
-const struct dtune_table *dungeon_tune_table ( void );
+/* The tuning in force is dungeon.h's dungeon_tuning_table(). */
 
 /* The drops, from dungeon.c. A context names the run and floor for the
    pieces' history lines until it is cleared (run 0). dungeon_drop rolls
@@ -51,6 +50,9 @@ void  dungeon_loot_taken     ( CHAR_DATA *ch, OBJ_DATA *obj );     /* get_obj */
 bool  dungeon_enchant_refused ( CHAR_DATA *ch, OBJ_DATA *obj );    /* the enchants */
 bool  dungeon_has_gems       ( const OBJ_DATA *obj );   /* do_sell */
 bool  dungeon_loot_staff     ( CHAR_DATA *ch, const char *arg, char *argument );
+/* dungeon_tooltip's (dungeon_compare.c) lines for sockets, gems, the
+   legendary power and binding; true for a gem, whose card is only this. */
+bool  dloot_card             ( CHAR_DATA *ch, OBJ_DATA *obj, bool reader );
 
 /* For the jeweler. */
 int   dloot_quality          ( const OBJ_DATA *obj );   /* -1: not a piece */

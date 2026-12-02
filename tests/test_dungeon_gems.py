@@ -215,6 +215,13 @@ class JewelerTests(unittest.TestCase):
                 self.assertEqual(held, ["a perfect emerald"] * 2 + ["empty"] * (n - 2))
                 look = mort.must("look legendary", "Quality: legendary; made for a thief.")
                 self.assertIn(piece, look)
+                # The card (dungeon_tooltip with dungeon_loot.c's lines): the
+                # sockets and what each stone gives there, the power, binding.
+                self.assertRegex(look, r"Socket 1\s+a perfect emerald: hit roll \+1")
+                if n > 2:
+                    self.assertRegex(look, r"Socket %d\s+empty" % n)
+                self.assertRegex(look, r"\n\s+Legendary\s{2,}\S")
+                self.assertRegex(look, r"Binds\s+to whoever takes it")
 
                 # UNSOCKET: five kills' worth at the piece's level, and the
                 # stone back whole.
@@ -223,6 +230,10 @@ class JewelerTests(unittest.TestCase):
                 said = mort.must("unsocket legendary 1", "prises a perfect emerald out of")
                 self.assertEqual(had - carried_copper(mort), fee, said)
                 self.assertIn("perfect emerald", mort.must("inventory", "carrying"))
+                # A gem's card: what it is, where it sets, what it gives.
+                card = mort.must("look perfect", "Gem")
+                self.assertRegex(card, r"Gem\s+a perfect emerald, set by the jeweler")
+                self.assertRegex(card, r"In a weapon\s+hit roll \+1")
                 held = listing(mort.must("socket legendary", "socket"))
                 self.assertEqual(held, ["a perfect emerald"] + ["empty"] * (n - 1))
                 # The same stone goes back in (it came back whole).

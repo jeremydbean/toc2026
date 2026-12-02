@@ -65,14 +65,25 @@ class SourceTests(unittest.TestCase):
 
     def test_one_quality_accessor(self) -> None:
         header = src("dungeon.h")
-        self.assertIn("int         dungeon_item_quality     ( OBJ_DATA *obj );", header)
+        self.assertIn("int         dungeon_item_quality     ( const OBJ_DATA *obj );", header)
         self.assertIn("void        dungeon_item_set_quality ( OBJ_DATA *obj, int quality );", header)
         # Everything else asks the accessor; only its two bodies know how a
-        # quality is kept (dungeon_loot.c may change them, nothing else).
-        for name in ("gear_compare.c", "act_move.c", "act_obj.c", "dungeon.c", "dungeonlog.c"):
-            self.assertNotIn("DUNGEON_QUALITY_ED", src(name), name)
+        # quality is kept: the "Quality: <q>" line of the item's history.
+        # No other source writes or reads that line, and wave B's interim
+        # "@quality" extra description (LOOK showed it) is gone everywhere.
+        for path in sorted((ROOT / "src").glob("*.[ch]")):
+            text = re.sub(r"/\*.*?\*/", " ", path.read_text(encoding="latin-1"), flags=re.S)
+            self.assertNotIn("@quality", text, path.name)
+            self.assertNotIn("DUNGEON_QUALITY_ED", text, path.name)
+            if path.name != "dungeon_compare.c":
+                self.assertNotRegex(text, r'"[^"\n]*Quality: ', path.name)
         compare = src("dungeon_compare.c")
-        self.assertEqual(compare.count("DUNGEON_QUALITY_ED"), 3)
+        self.assertIn('#define DQ_MARK         "Quality: "', compare)
+        # The loot sets it through the setter and reads it through the
+        # getter (dloot_quality is a wrapper).
+        loot = src("dungeon_loot.c")
+        self.assertIn("dungeon_item_set_quality( obj, quality );", loot)
+        self.assertIn("dungeon_item_quality( obj )", body(loot, "int dloot_quality("))
 
     def test_rarity_colour_is_never_stored(self) -> None:
         compare = src("dungeon_compare.c")

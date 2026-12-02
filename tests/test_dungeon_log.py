@@ -80,7 +80,14 @@ class SourceTests(unittest.TestCase):
                      '"end"'):
             self.assertIn(f"dungeon_log_event( ", dungeon)
             self.assertRegex(dungeon, r"dungeon_log_event\( [^;]*%s" % re.escape(kind), kind)
-        self.assertIn('dungeon_log_item( run->id, "loot", receiver, loot,', dungeon)
+        # Loot and gem rows come from the loot itself (dungeon_loot.c),
+        # through the same formatter, the roll's own fields before name=.
+        loot = src("dungeon_loot.c")
+        self.assertIn('dungeon_log_item_with( dl_ctx_run, "loot", receiver, obj, source, fields );',
+                      loot)
+        self.assertIn('dungeon_log_item_with( dl_ctx_run, "gem", receiver, gem, source, fields );',
+                      loot)
+        self.assertNotIn('dungeon_log_event( dl_ctx_run, "loot"', loot)
         self.assertIn("dungeon_log_tick();", body(dungeon, "void dungeon_update( void )"))
         # Begun with the run (test runs into test/), finished with it.
         self.assertIn("dungeon_log_begin( run->id, test );",

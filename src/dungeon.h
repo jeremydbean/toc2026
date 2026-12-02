@@ -98,14 +98,12 @@ void      dungeon_log_event  ( int run_id, const char *kind, const char *fields 
 
 /*
  * An item's quality: a DQUALITY_ value, or -1 for anything that is not
- * dungeon loot. The ONE accessor COMPARE, LOOK, the one-liners and the
- * logs read; whoever makes loot (dungeon_loot.c) owns how it is kept and
- * may change these two bodies only. Until that merge the mark is a
- * placeholder: an extra description keyed DUNGEON_QUALITY_ED whose text
- * is the number (saved with the object as any extra description is).
+ * dungeon loot. The ONE accessor COMPARE, LOOK, the one-liners, the logs,
+ * the jeweler and the loot itself read and write; only these two bodies
+ * (dungeon_compare.c) know how a quality is kept -- the "Quality: <q>"
+ * line of the item's history (its "provenance" extra description).
  */
-#define DUNGEON_QUALITY_ED  "@quality"
-int         dungeon_item_quality     ( OBJ_DATA *obj );
+int         dungeon_item_quality     ( const OBJ_DATA *obj );
 void        dungeon_item_set_quality ( OBJ_DATA *obj, int quality );
 const char *dungeon_quality_name     ( int quality );   /* "Rare" */
 
@@ -160,6 +158,8 @@ void  dungeon_log_finish     ( int run_id );
 void  dungeon_log_tick       ( void );      /* each tick: flush, gear rows */
 void  dungeon_log_item       ( int run_id, const char *kind, CHAR_DATA *owner,
                                OBJ_DATA *obj, int source );
+void  dungeon_log_item_with  ( int run_id, const char *kind, CHAR_DATA *owner,
+                               OBJ_DATA *obj, int source, const char *extra );
 void  dungeon_log_report     ( CHAR_DATA *ch, char *argument );   /* REPORT */
 void  dungeon_log_simulate   ( CHAR_DATA *ch, char *argument );   /* SIMULATE */
 /* dungeon.c: a public row of log/dungeons.tsv, and the tuning in force. */

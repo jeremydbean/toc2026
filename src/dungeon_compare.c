@@ -43,6 +43,7 @@
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_rules.h"
+#include "dungeon_loot.h"
 #include "db.h"
 
 #define DQ_EVEN         0.005   /* as COMPARE: under half a percent is a tie */
@@ -53,52 +54,141 @@
 
 /* ================================================== the quality mark */
 
-int dungeon_item_quality( OBJ_DATA *obj )
-{
-    EXTRA_DESCR_DATA *ed;
+/*
+ * How a quality is kept -- the only code that knows. It is a line of the
+ * item's history, the extra description whose keywords include
+ * "provenance" (dungeon_loot.c writes it for every piece: LOOK PROVENANCE):
+ * "Quality: rare; made for a thief." The word after "Quality: " is the
+ * quality. The history saves as any extra description does, so the mark
+ * needs nothing of its own in the player file, and a player reads it as
+ * plain words. dungeon_loot.c writes the rest of the history, with a line
+ * "Made for a thief." that dungeon_item_set_quality turns into the
+ * quality's line. A mark set on any other item (DUNGEON GEAR QUALITY, for
+ * testing) is a history of its own keyed only "provenance", so LOOK
+ * <item> still shows what it showed.
+ */
+#define DQ_MARK         "Quality: "
+#define DQ_MADE_FOR     "Made for "
 
-    if ( obj == NULL )
+static const char *const dq_word[] =
+    { "junk", "common", "magic", "rare", "epic", "legendary" };
+
+static EXTRA_DESCR_DATA *dq_history( const OBJ_DATA *obj, EXTRA_DESCR_DATA **prev )
+{
+    EXTRA_DESCR_DATA *ed, *before = NULL;
+
+    for ( ed = obj != NULL ? obj->extra_descr : NULL; ed != NULL; before = ed, ed = ed->next )
+        if ( ed->keyword != NULL && is_name( "provenance", ed->keyword ) )
+        {
+            if ( prev != NULL )
+                *prev = before;
+            return ed;
+        }
+    return NULL;
+}
+
+/* The history up to `at`, into out. */
+static void dq_head( char *out, size_t size, const char *d, const char *at )
+{
+    size_t n = (size_t) ( at - d );
+
+    if ( n >= size )
+        n = size - 1;
+    memcpy( out, d, n );
+    out[n] = '\0';
+}
+
+int dungeon_item_quality( const OBJ_DATA *obj )
+{
+    EXTRA_DESCR_DATA *ed = dq_history( obj, NULL );
+    const char *q;
+    int i;
+
+    if ( ed == NULL || ed->description == NULL
+    ||   ( q = strstr( ed->description, DQ_MARK ) ) == NULL )
         return -1;
-    for ( ed = obj->extra_descr; ed != NULL; ed = ed->next )
-        if ( ed->keyword != NULL && !strcmp( ed->keyword, DUNGEON_QUALITY_ED )
-        &&   ed->description != NULL
-        &&   ed->description[0] >= '0' && ed->description[0] <= '5' )
-            return ed->description[0] - '0';
+    q += strlen( DQ_MARK );
+    for ( i = DQUALITY_LEGENDARY; i >= DQUALITY_JUNK; i-- )
+        if ( !strncmp( q, dq_word[i], strlen( dq_word[i] ) )
+        &&   !isalpha( (unsigned char) q[strlen( dq_word[i] )] ) )
+            return i;
     return -1;
 }
 
 void dungeon_item_set_quality( OBJ_DATA *obj, int quality )
 {
     EXTRA_DESCR_DATA *ed, *prev = NULL;
-    char text[4];
+    char text[MAX_STRING_LENGTH];
+    const char *d, *at;
+    bool valid = quality >= DQUALITY_JUNK && quality <= DQUALITY_LEGENDARY;
 
     if ( obj == NULL )
         return;
-    for ( ed = obj->extra_descr; ed != NULL; prev = ed, ed = ed->next )
-        if ( ed->keyword != NULL && !strcmp( ed->keyword, DUNGEON_QUALITY_ED ) )
-            break;
-    if ( quality < DQUALITY_JUNK || quality > DQUALITY_LEGENDARY )
+    if ( ( ed = dq_history( obj, &prev ) ) == NULL )
     {
-        if ( ed != NULL )
-        {
-            if ( prev == NULL )
-                obj->extra_descr = ed->next;
-            else
-                prev->next = ed->next;
-            extra_descr_release( ed );
-        }
-        return;
-    }
-    snprintf( text, sizeof(text), "%d", quality );
-    if ( ed == NULL )
-    {
+        /* Nothing to take off, or a mark on an item that is not a piece. */
+        if ( !valid || dungeon_loot_item( obj ) )
+            return;
         ed = extra_descr_new();
-        ed->keyword = str_dup( DUNGEON_QUALITY_ED );
+        ed->keyword = str_dup( "provenance" );
+        ed->description = str_dup( "" );
         ed->next = obj->extra_descr;
         obj->extra_descr = ed;
+        prev = NULL;
+    }
+    d = ed->description != NULL ? ed->description : "";
+    text[0] = '\0';
+    if ( ( at = strstr( d, DQ_MARK ) ) != NULL )
+    {
+        /* "Quality: <old>" -- the word swapped, or the mark taken off:
+           "Quality: rare; made for" back to "Made for", or a line of its
+           own dropped. */
+        const char *rest = at + strlen( DQ_MARK );
+
+        while ( isalpha( (unsigned char) *rest ) )
+            rest++;
+        dq_head( text, sizeof(text), d, at );
+        if ( valid )
+        {
+            toc_strlcat( text, DQ_MARK, sizeof(text) );
+            toc_strlcat( text, dq_word[quality], sizeof(text) );
+            toc_strlcat( text, rest, sizeof(text) );
+        }
+        else if ( !strncmp( rest, "; made for ", 11 ) )
+        {
+            toc_strlcat( text, DQ_MADE_FOR, sizeof(text) );
+            toc_strlcat( text, rest + 11, sizeof(text) );
+        }
+        else
+        {
+            rest += strspn( rest, "." );
+            rest += strspn( rest, "\n\r" );
+            toc_strlcat( text, rest, sizeof(text) );
+        }
+    }
+    else if ( !valid )
+        return;
+    else if ( ( at = strstr( d, DQ_MADE_FOR ) ) != NULL )
+    {
+        dq_head( text, sizeof(text), d, at );
+        toc_strlcat( text, DQ_MARK, sizeof(text) );
+        toc_strlcat( text, dq_word[quality], sizeof(text) );
+        toc_strlcat( text, "; made for ", sizeof(text) );
+        toc_strlcat( text, at + strlen( DQ_MADE_FOR ), sizeof(text) );
     }
     else
-        free_string( ed->description );
+        snprintf( text, sizeof(text), "%s%s%s.\n\r", d, DQ_MARK, dq_word[quality] );
+    if ( text[0] == '\0' && !dungeon_loot_item( obj ) )
+    {
+        /* A staff mark taken off: its history goes with it. */
+        if ( prev == NULL )
+            obj->extra_descr = ed->next;
+        else
+            prev->next = ed->next;
+        extra_descr_release( ed );
+        return;
+    }
+    free_string( ed->description );
     ed->description = str_dup( text );
 }
 
@@ -313,9 +403,19 @@ void dungeon_tooltip( CHAR_DATA *ch, OBJ_DATA *obj )
     int q = dungeon_item_quality( obj ), i;
     DQ_MODE mode;
 
-    if ( ch == NULL || IS_NPC(ch) || obj == NULL || q < 0 )
+    if ( ch == NULL || IS_NPC(ch) || obj == NULL || ( q < 0 && !dungeon_gem_object( obj ) ) )
         return;
     mode = dq_mode( ch );
+    if ( q < 0 )
+    {
+        /* A gem: its name, then dungeon_loot.c's lines. */
+        dq_name( ch, obj, name, sizeof(name) );
+        snprintf( buf, sizeof(buf), mode == DQ_MODE_READER ? "%s.\n\r" : "%s\n\r",
+                  mode == DQ_MODE_READER ? obj->short_descr : name );
+        send_to_char( buf, ch );
+        dloot_card( ch, obj, mode == DQ_MODE_READER );
+        return;
+    }
     dq_sheet( obj, &s );
     dq_name( ch, obj, name, sizeof(name) );
     if ( mode == DQ_MODE_READER )
@@ -352,8 +452,10 @@ void dungeon_tooltip( CHAR_DATA *ch, OBJ_DATA *obj )
                   : "  Weapon flags  %s\n\r", weapon_bit_name( obj->value[4] ) );
         send_to_char( buf, ch );
     }
-    /* Sockets, gems and the legendary power are dungeon_loot.c's to add
-       here; the history line is an extra description (section 4). */
+    /* Sockets and the stones in them, the legendary power and binding:
+       dungeon_loot.c's lines. Then the history, when it is a mark of its
+       own (a piece's, keyed with its keywords, LOOK has just shown). */
+    dloot_card( ch, obj, mode == DQ_MODE_READER );
     for ( ed = obj->extra_descr; ed != NULL; ed = ed->next )
         if ( ed->keyword != NULL && !str_cmp( ed->keyword, "provenance" )
         &&   ed->description != NULL )
@@ -525,8 +627,11 @@ void dungeon_upgrade_line( CHAR_DATA *ch, OBJ_DATA *obj )
     const char *what;
     bool usable, reader;
 
+    /* Carried, or a personal drop found for them that has just landed
+       (dungeon_loot.c's dungeon_drop). */
     if ( ch == NULL || IS_NPC(ch) || obj == NULL || dungeon_item_quality( obj ) < 0
-    ||   obj->carried_by != ch
+    ||   ( obj->carried_by != ch
+        && ( obj->owner == NULL || ch->name == NULL || str_cmp( obj->owner, ch->name ) ) )
     ||   !gear_compare_figures( ch, obj, &worn, &a, &b, &score, &damage, &tough, &usable )
     ||   !usable )
         return;

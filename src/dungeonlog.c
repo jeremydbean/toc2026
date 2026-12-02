@@ -171,8 +171,8 @@ static void dlog_prune( const char *dir )
 
         if ( len < 5 || len >= sizeof(files[0].file) || strcmp( de->d_name + len - 4, ".tsv" ) )
             continue;
-        snprintf( path, sizeof(path), "%.100s/%.63s", dir, de->d_name );
-        if ( stat( path, &st ) != 0 || !S_ISREG( st.st_mode ) )
+        if ( !toc_path_join( path, sizeof(path), dir, "/", de->d_name )
+        ||   stat( path, &st ) != 0 || !S_ISREG( st.st_mode ) )
             continue;
         if ( n == cap )
         {
@@ -182,7 +182,7 @@ static void dlog_prune( const char *dir )
                 break;
             files = more;
         }
-        snprintf( files[n].file, sizeof(files[n].file), "%.63s", de->d_name );
+        toc_strlcpy( files[n].file, de->d_name, sizeof(files[n].file) );
         files[n].size = (long) st.st_size;
         files[n].when = st.st_mtime;
         n++;
@@ -295,6 +295,15 @@ void dungeon_log_event( int run_id, const char *kind, const char *fields )
 void dungeon_log_item( int run_id, const char *kind, CHAR_DATA *owner, OBJ_DATA *obj,
                        int source )
 {
+    dungeon_log_item_with( run_id, kind, owner, obj, source, NULL );
+}
+
+/* The same, with the maker's own key=value fields (dungeon_loot.c: the
+   aim, the slot, the sockets, the share of the ceiling; a gem's grade and
+   whether it was aimed) before name=, which stays last. */
+void dungeon_log_item_with( int run_id, const char *kind, CHAR_DATA *owner, OBJ_DATA *obj,
+                            int source, const char *extra )
+{
     static const char *const sources[] = { "?", "trash", "mini", "vault", "boss" };
     char fields[1024], name[160], score[32];
     double s;
@@ -310,12 +319,13 @@ void dungeon_log_item( int run_id, const char *kind, CHAR_DATA *owner, OBJ_DATA 
     snprintf( score, sizeof(score), "%ld", (long) ( s * 10.0 ) );
     snprintf( fields, sizeof(fields),
               "vnum=%d source=%s owner=%d class=%s quality=%d level=%d type=%d score10=%s "
-              "name=%s", obj->pIndexData != NULL ? obj->pIndexData->vnum : 0,
+              "%s%sname=%s", obj->pIndexData != NULL ? obj->pIndexData->vnum : 0,
               source >= 1 && source <= 4 ? sources[source] : "?",
               owner != NULL && owner->pcdata != NULL ? owner->pcdata->serial : 0,
               owner != NULL && !IS_NPC(owner) && owner->class >= 0 && owner->class < MAX_CLASS
               ? class_table[owner->class].name : "-",
-              dungeon_item_quality( obj ), obj->level, obj->item_type, score, name );
+              dungeon_item_quality( obj ), obj->level, obj->item_type, score,
+              extra != NULL ? extra : "", extra != NULL && extra[0] != '\0' ? " " : "", name );
     dungeon_log_event( run_id, kind != NULL ? kind : "loot", fields );
 }
 
@@ -376,9 +386,9 @@ static bool dlog_path_of( int run_id, char *out, size_t size )
         {
             size_t len = strlen( de->d_name ), sl = strlen( suffix );
 
-            if ( len == 8 + sl && !strcmp( de->d_name + 8, suffix ) )
+            if ( len == 8 + sl && !strcmp( de->d_name + 8, suffix )
+            &&   toc_path_join( out, size, dirs[i], "/", de->d_name ) )
             {
-                snprintf( out, size, "%s/%.63s", dirs[i], de->d_name );
                 closedir( dp );
                 return true;
             }

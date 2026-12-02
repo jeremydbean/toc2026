@@ -629,7 +629,7 @@ static void dl_load( void )
 
 static const DTUNE_ROW *dl_row( const char *key )
 {
-    const DTUNE_TABLE *t = dungeon_tune_table();
+    const DTUNE_TABLE *t = dungeon_tuning_table();
 
     return t != NULL ? dtune_find( t, key ) : NULL;
 }
@@ -1098,20 +1098,11 @@ const char *dloot_quality_name( int quality )
     return quality >= 0 && quality < 6 ? dl_quality_name[quality] : "plain";
 }
 
+/* A piece's quality, through the one accessor (dungeon_compare.c), which
+   alone knows how it is kept; -1 for anything that is not a piece. */
 int dloot_quality( const OBJ_DATA *obj )
 {
-    EXTRA_DESCR_DATA *ed;
-    const char *q;
-    int i;
-
-    if ( !dungeon_loot_item( obj ) || ( ed = dl_history( obj ) ) == NULL
-    ||   ed->description == NULL || ( q = strstr( ed->description, "Quality: " ) ) == NULL )
-        return -1;
-    q += 9;
-    for ( i = 5; i >= 0; i-- )
-        if ( !str_prefix( dl_quality_name[i], q ) )
-            return i;
-    return -1;
+    return dungeon_loot_item( obj ) ? dungeon_item_quality( obj ) : -1;
 }
 
 int dloot_aim_class( const OBJ_DATA *obj, const CHAR_DATA *fallback )
@@ -1120,12 +1111,12 @@ int dloot_aim_class( const OBJ_DATA *obj, const CHAR_DATA *fallback )
     const char *m;
 
     if ( ( ed = dl_history( obj ) ) != NULL && ed->description != NULL
-    &&   ( m = strstr( ed->description, "made for a" ) ) != NULL )
+    &&   ( m = strstr( ed->description, "ade for a" ) ) != NULL )    /* [Mm]ade */
     {
         char word[32];
         int c;
 
-        m += 10;
+        m += 9;
         if ( *m == 'n' )
             m++;
         while ( *m == ' ' )
@@ -1733,7 +1724,11 @@ typedef struct dl_made
     double ceiling, reserve, base_top;
 } DL_MADE;
 
-static void dl_history_write( OBJ_DATA *obj, const char *finder, int quality, int cls,
+/* The history, keyed "<keywords> provenance". Its "Made for a <class>."
+   line becomes "Quality: <q>; made for a <class>." when dl_make sets the
+   quality through dungeon_item_set_quality (dungeon_compare.c), which
+   alone knows how a quality is kept. */
+static void dl_history_write( OBJ_DATA *obj, const char *finder, int cls,
                               const char *lore, const char *keywords )
 {
     EXTRA_DESCR_DATA *ed;
@@ -1748,7 +1743,7 @@ static void dl_history_write( OBJ_DATA *obj, const char *finder, int quality, in
         snprintf( line, sizeof(line), "  \"%s.\"\n\r", lore );
         toc_strlcat( text, line, sizeof(text) );
     }
-    snprintf( line, sizeof(line), "Quality: %s; made for %s %s.\n\r", dl_quality_name[quality],
+    snprintf( line, sizeof(line), "Made for %s %s.\n\r",
               dl_article( dl_class_name[cls] ), dl_class_name[cls] );
     toc_strlcat( text, line, sizeof(text) );
     /* A serial: the time in thousandths, never repeated (a thousand a
@@ -2021,7 +2016,8 @@ static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
     obj->description = str_dup( buf );
     obj->cost = (long) URANGE( 0, dl_field( "cost.kills", dl_quality_name[quality], 0, 1.0 ), 100 )
               * dloot_kill_value( level );
-    dl_history_write( obj, finder, quality, cls, lore, keys );
+    dl_history_write( obj, finder, cls, lore, keys );
+    dungeon_item_set_quality( obj, quality );
 
     if ( made != NULL )
     {
@@ -2050,23 +2046,22 @@ static int dl_roll_level( int level, int quality )
     return URANGE( 1, level - offset, DL_LEVELS );
 }
 
-static void dl_log_loot( const OBJ_DATA *obj, const CHAR_DATA *receiver, int source,
-                         const DL_MADE *m )
+/* The run's "loot" row (dungeonlog.c's dungeon_log_item_with): what the
+   detail log keeps of every piece, with the roll's own fields. */
+static void dl_log_loot( OBJ_DATA *obj, CHAR_DATA *receiver, int source, const DL_MADE *m )
 {
-    char fields[512];
+    char fields[384];
     double score;
 
     if ( dl_ctx_run <= 0 || obj == NULL || m == NULL )
         return;
     score = dloot_score( obj, m->cls );
-    snprintf( fields, sizeof(fields), "source=%d owner_class=%s aim=%s offclass=%d quality=%s "
-              "level=%d slot=%s sockets=%d score=%.1f ceiling=%.1f ratio=%.3f name=%s",
-              source, receiver != NULL ? dl_class_name[dl_class_of( receiver )] : "-",
-              dl_class_name[m->cls], receiver != NULL && m->cls != dl_class_of( receiver ),
-              dl_quality_name[m->quality], m->level, m->fist ? "fist" : dl_slot[m->slot].name,
-              m->sockets, score, m->ceiling, m->ceiling > 0.0 ? score / m->ceiling : 0.0,
-              obj->short_descr );
-    dungeon_log_event( dl_ctx_run, "loot", fields );
+    snprintf( fields, sizeof(fields), "aim=%s offclass=%d slot=%s sockets=%d aim_score=%.1f "
+              "ceiling=%.1f ratio=%.3f", dl_class_name[m->cls],
+              receiver != NULL && m->cls != dl_class_of( receiver ),
+              m->fist ? "fist" : dl_slot[m->slot].name, m->sockets, score, m->ceiling,
+              m->ceiling > 0.0 ? score / m->ceiling : 0.0 );
+    dungeon_log_item_with( dl_ctx_run, "loot", receiver, obj, source, fields );
 }
 
 OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int quality )
@@ -2191,12 +2186,11 @@ OBJ_DATA *dungeon_roll_gem( CHAR_DATA *receiver, int level, int source )
         gem->owner = str_dup( receiver->name );
     if ( dl_ctx_run > 0 )
     {
-        char fields[256];
+        char fields[128];
 
-        snprintf( fields, sizeof(fields), "grade=%d type=%s source=%d owner_class=%s aimed=%d",
-                  DGEM_GRADE( dgem_id( gem ) ), dl_gem[type].name, source,
-                  dl_class_name[cls], aimed ? 1 : 0 );
-        dungeon_log_event( dl_ctx_run, "gem", fields );
+        snprintf( fields, sizeof(fields), "grade=%d gem=%s aimed=%d",
+                  DGEM_GRADE( dgem_id( gem ) ), dl_gem[type].name, aimed ? 1 : 0 );
+        dungeon_log_item_with( dl_ctx_run, "gem", receiver, gem, source, fields );
     }
     return gem;
 }
@@ -2263,6 +2257,8 @@ void dungeon_loot_context( int run_id, int floor, const char *where )
     toc_strlcpy( dl_ctx_where, where != NULL ? where : "", sizeof(dl_ctx_where) );
 }
 
+static bool dl_personal( const OBJ_DATA *obj );
+
 static void dl_place( OBJ_DATA *obj, CHAR_DATA *to_char, OBJ_DATA *to_obj )
 {
     if ( obj == NULL )
@@ -2278,12 +2274,128 @@ static void dl_place( OBJ_DATA *obj, CHAR_DATA *to_char, OBJ_DATA *to_obj )
 void dungeon_drop( CHAR_DATA *receiver, int level, int gem_level, int source,
                    CHAR_DATA *to_char, OBJ_DATA *to_obj )
 {
+    OBJ_DATA *piece;
+
     if ( receiver == NULL || IS_NPC(receiver) || ( to_char == NULL && to_obj == NULL ) )
         return;
-    dl_place( dungeon_roll_loot( receiver, level, source, -1 ), to_char, to_obj );
+    piece = dungeon_roll_loot( receiver, level, source, -1 );
+    dl_place( piece, to_char, to_obj );
+    /* A piece found for them alone: named as it lands, and whether it is
+       an upgrade (dungeon_compare.c, as on GET). */
+    if ( piece != NULL && dl_personal( piece ) )
+    {
+        act( "Found for you: $p.", receiver, piece, NULL, TO_CHAR );
+        dungeon_upgrade_line( receiver, piece );
+    }
     dl_place( dungeon_roll_gem( receiver, gem_level, source ), to_char, to_obj );
     if ( source == DLOOT_TRASH )
         dl_place( dl_roll_consumable( level ), to_char, to_obj );
+}
+
+/* -------------------------------------------------------------- the card */
+
+/* A gem's bonuses in a place as words: "hitroll +2, sharp". */
+static void dl_gem_words( int id, int place, char *out, size_t size )
+{
+    sh_int apply[4];
+    int amount[4], n, i, flag;
+    char part[64];
+
+    out[0] = '\0';
+    n = dl_gem_bonus( id, place, apply, amount, 4 );
+    for ( i = 0; i < n; i++ )
+    {
+        snprintf( part, sizeof(part), "%s%s %+d", i > 0 ? ", " : "", affect_loc_name( apply[i] ),
+                  amount[i] );
+        toc_strlcat( out, part, size );
+    }
+    if ( ( flag = dl_gem_flag( id, place ) ) != 0 )
+    {
+        snprintf( part, sizeof(part), "%s%s", out[0] != '\0' ? ", " : "",
+                  weapon_bit_name( flag ) );
+        toc_strlcat( out, part, size );
+    }
+    if ( out[0] == '\0' )
+        toc_strlcpy( out, "nothing", size );
+}
+
+static void dl_card_line( CHAR_DATA *ch, bool reader, const char *label, const char *text )
+{
+    char buf[512];
+
+    if ( reader )
+        snprintf( buf, sizeof(buf), "%.31s: %.400s.\n\r", label, text );
+    else
+        snprintf( buf, sizeof(buf), "  %-13.31s %.400s\n\r", label, text );
+    send_to_char( buf, ch );
+}
+
+/* What dungeon_tooltip (dungeon_compare.c) shows of the loot's own: a
+   piece's sockets, empty or filled and what each stone gives there, a
+   legendary's power, whose it is and whether it binds; a gem's grade, the
+   level it sets at and what it gives in each kind of piece. True for a
+   gem, whose card is only this. */
+bool dloot_card( CHAR_DATA *ch, OBJ_DATA *obj, bool reader )
+{
+    char text[320], label[32], name[64], words[160];
+    int id, n, i, place;
+
+    if ( ch == NULL || obj == NULL )
+        return false;
+    if ( ( id = dgem_id( obj ) ) != 0 )
+    {
+        static const char *const where[GP_N] = { "In a weapon", "In fist wraps", "In armour",
+                                                  "In jewellery" };
+
+        dl_load();
+        snprintf( text, sizeof(text), "%s, set by the jeweler in a piece of item level %d or more",
+                  dgem_name( id, name, sizeof(name) ), dgem_min_level( id ) );
+        dl_card_line( ch, reader, "Gem", text );
+        for ( place = 0; place < GP_N; place++ )
+        {
+            if ( place == GP_FIST && ( DGEM_TYPE( id ) < 1 || DGEM_TYPE( id ) > dl_ntypes
+                                    || !dl_gem[DGEM_TYPE( id )].has_fist ) )
+                continue;
+            dl_gem_words( id, place, words, sizeof(words) );
+            dl_card_line( ch, reader, where[place], words );
+        }
+        return true;
+    }
+    if ( !dungeon_loot_item( obj ) )
+        return false;
+    {
+        int ids[DLOOT_MAX_SOCKETS + 4];
+        AFFECT_DATA *paf;
+
+        place = dl_gem_place( dl_piece_slot( obj ), dl_is_fist( obj ) );
+        n = dloot_sockets( obj, ids, DLOOT_MAX_SOCKETS + 4 );
+        for ( i = 0; i < n; i++ )
+        {
+            snprintf( label, sizeof(label), "Socket %d", i + 1 );
+            if ( ids[i] <= 0 )
+                toc_strlcpy( text, "empty", sizeof(text) );
+            else
+            {
+                dl_gem_words( ids[i], place, words, sizeof(words) );
+                snprintf( text, sizeof(text), "%s: %s", dgem_name( ids[i], name, sizeof(name) ),
+                          words );
+            }
+            dl_card_line( ch, reader, label, text );
+        }
+        for ( paf = obj->affected; paf != NULL; paf = paf->next )
+            if ( paf->type != gsn_socket && paf->location == APPLY_NONE && paf->bitvector != 0 )
+                dl_card_line( ch, reader, "Legendary", affect_bit_name( paf->bitvector ) );
+    }
+    if ( obj->owner != NULL && obj->owner[0] != '\0' )
+    {
+        snprintf( text, sizeof(text), "found for %.40s, theirs to take", obj->owner );
+        dl_card_line( ch, reader, "Personal", text );
+    }
+    if ( dungeon_bound_object( obj ) )
+        dl_card_line( ch, reader, "Bound", "to whoever took it; it never leaves them" );
+    else if ( dloot_quality( obj ) >= DQUALITY_EPIC )
+        dl_card_line( ch, reader, "Binds", "to whoever takes it" );
+    return false;
 }
 
 /* ------------------------------------------------------ the game's rules */
@@ -2549,9 +2661,9 @@ bool dungeon_loot_staff( CHAR_DATA *ch, const char *arg, char *argument )
         snprintf( buf, sizeof(buf), "Ceilings for a %s at level %d:", dl_class_name[cls], level );
         for ( slot = 0; slot < DS_N; slot++ )
         {
-            char one[64];
+            char one[384];
 
-            snprintf( one, sizeof(one), " %s=%.2f", dl_slot[slot].name,
+            snprintf( one, sizeof(one), " %.20s=%.2f", dl_slot[slot].name,
                       dl_ceiling( cls, slot, level ) );
             toc_strlcat( buf, one, sizeof(buf) );
         }

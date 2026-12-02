@@ -3510,16 +3510,11 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
 
 /* dungeon_roll_loot and dungeon_roll_gem are wave B's, in dungeon_loot.c. */
 
-/* The tuning in force, for dungeon_loot.c's rows. */
-const DTUNE_TABLE *dungeon_tune_table( void )
-{
-    return tune_effective;
-}
-
 /* dungeon_gear_factor is dungeon_compare.c's and dungeon_log_event
    dungeonlog.c's (wave B). */
 
-/* For them: a public row, and the tuning in force. */
+/* For them: a public row, and the tuning in force (dungeon_loot.c's rows,
+   dungeon_compare.c's weights). */
 void dungeon_summary_row( const char *kind, int run_id, const char *fields )
 {
     dungeon_log_row( kind, run_id, fields );
