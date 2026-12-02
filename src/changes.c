@@ -401,6 +401,8 @@ void do_changes( CHAR_DATA *ch, char *argument )
 #define BIG_UPDATE_ID       "2026-12-abilities"
 /* One line in the box: at most 60 characters. */
 #define BIG_UPDATE_NAME     "December 2026 -- new abilities, Legacy and more."
+/* How big it was (git diff --shortstat since 6804be653, Dec 2 2026). */
+#define BIG_UPDATE_SIZE     "Over 23,000 new lines of game code (51,000 in all)."
 
 const char *big_update_id( void )
 {
@@ -447,6 +449,7 @@ void update_alert_login( CHAR_DATA *ch, bool new_character )
         return;
     tbox_rule( box );
     tbox_text( box, "{0FBIG UPDATE:{00 %s", BIG_UPDATE_NAME );
+    tbox_text( box, "%s", BIG_UPDATE_SIZE );
     tbox_text( box, "{0FHELP UPDATE{00 for what's new." );
     tbox_text( box, "{0FUPDATE CLEAR{00 (or {0FUPDATE OK{00) to stop this notice." );
     tbox_rule( box );
