@@ -31,7 +31,7 @@ keeps their hall: from the centre of the Oak Tree Square go DOWN, then EAST.
     work.  If everyone is out, the dungeon collapses in five minutes; a
     run lasts at most 90 minutes.  A vault key stays in its run.
 
-See also: AQUEST, HERO, GROUP, ACHIEVEMENTS
+See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER
 ~
 
 60 'DUNGEON STAFF' DUNGEONADMIN~
@@ -50,6 +50,11 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon start test [level]  a run for you alone, switch or not
         dungeon clear [all]         slay the floor's creatures (ALL: and its
                                     guardian and boss); no experience
+        dungeon loot <level> <quality> [slot|fist] [class]   make a piece
+        dungeon loot check [n]      n rolls of every class and quality at
+                                    10, 30 and 50, against the ceilings
+        dungeon loot score <item> [class]   a piece's share of its ceiling
+        dungeon gem <type> <grade>  make a gem
 
 The dungeons start switched OFF, and the switch is kept across reboots
 (area/dungeon_switch.txt).  While off, players are told the dungeons are
@@ -64,6 +69,83 @@ TUNE SET changes one field of a key, or a whole key's values, in memory.
 
 A crash or reboot closes the runs that were open as reason=crash at the
 next boot; their players wake in the hall with their cooldown refunded.
+~
+
+0 'LOOT QUALITY' 'DUNGEON LOOT'~
+What the dungeons drop is made for you as it falls: at your own level,
+for your class nine times in ten, and held under a ceiling -- the best
+piece some creature in the world carries for that slot at that level, as
+your class weighs it (the website's Gear Finder).
+
+  Quality     Share of that best piece    Stat lines     Sockets
+  junk        30 to 55%                   none           none
+  common      55 to 72%                   none           up to 1
+  magic       70 to 82%                   1 or 2         up to 1
+  rare        82 to 90%                   3 or 4         up to 2
+  epic        90 to 96%                   4              1 or 2
+  legendary   96 to 104%                  4 and a power  1 to 3
+
+The shares count gems: a piece with every socket filled by the best stone
+its level takes still stays within its quality.  Sockets drop empty.
+
+  - Ordinary creatures drop now and then, for the group.  A guardian, a
+    vault and the boss drop one piece for each of you, yours alone until
+    you take it.
+  - Epic and legendary pieces bind to you when you take them: they are
+    always made for your class, and never leave you.  Rare and below
+    trade freely; one in ten is made for another class, to trade.
+  - A legendary from level 20 carries a power: flying, infravision, or
+    seeing the invisible or the hidden, by class.
+  - LOOK at a piece for its history: who found it, where, and for whom.
+  - Dungeon pieces take no enchantment.
+
+See also: DUNGEON, GEMS, JEWELER
+~
+
+0 GEMS GEM~
+Seven stones drop in the dungeons, each some class's best:
+
+  ruby        warrior      damroll and hit points in a weapon, strength
+  emerald     thief        hitroll in a weapon, dexterity elsewhere
+  amethyst    monk         armour and saves; hitroll and damroll in fist
+                           wraps
+  topaz       cleric       wisdom and mana; damroll in a weapon
+  sapphire    mage         mana; intelligence in jewellery
+  gloomstone  necromancer  mana, saves and hit points
+  diamond     anyone       mana and saves, a backup that always fits
+
+Ten grades, each a step up: chipped, flawed, cut, clear, flawless,
+perfect, radiant, brilliant, exalted and Devotan.  A grade fits a piece
+of its level or more: 1, 6, 12, 18, 24, 30, 36, 42, 48 and 54.  The top
+grades of topaz, sapphire and gloomstone also make a weapon flaming,
+frosty or vampiric.  LOOK at a gem to see exactly what it gives.
+
+Gems drop low -- at most two grades below what your level allows, never
+exalted or Devotan -- and mostly your own class's stones.  The boss
+always gives you one of your own.  Mirabel Ashgrove sets them.
+
+See also: JEWELER, LOOT QUALITY, DUNGEON
+~
+
+0 JEWELER JEWELLER MIRABEL SOCKET UNSOCKET~
+Syntax: socket <item>              what is set in a piece's sockets
+        socket <gem> <item> [n]    set a stone, free
+        unsocket <item> [n]        take a stone out, whole, for a fee
+
+Mirabel Ashgrove, jewel-wright, works at her bench in the Dungeon
+Warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
+
+  - Only pieces from the dungeons have sockets, and they drop empty.
+  - Setting a stone is free.  Into a filled socket (give its number) it
+    swaps: the old stone comes back to you, for the unsocket fee.
+  - Taking a stone out costs five kills' worth of coin at the piece's
+    level, and the stone comes back whole, for your next piece.
+  - A stone must fit the piece's level (HELP GEMS), and no stone may
+    carry a piece past its quality's share (HELP LOOT QUALITY): she says
+    so if it would.  Take a piece off before she works on it.
+  - Shops will not buy a piece with stones in it: unsocket them first.
+
+See also: GEMS, LOOT QUALITY, DUNGEON
 ~
 
 0 $~
@@ -93,7 +175,8 @@ Mirabel Ashgrove, jewel-wright, sorts stones at a narrow bench.
 ~
 A small, sharp-eyed woman with a loupe pushed up into her greying hair.
 Trays of rough stones sit at her elbow, sorted by a system only she
-understands.  Her bench is not open for business yet.
+understands.  She sets stones in what the dungeons give and takes them
+out whole: SOCKET and UNSOCKET (HELP JEWELER).
 ~
 human~
 ABVX 0 0 S
@@ -324,6 +407,1096 @@ stone~
 8 0 A
 0 0 0 0 0
 1 1 0 P
+#39837
+draught healing potion dungeon~
+a healing draught~
+A small stoppered healing draught lies here.~
+glass~
+10 0 A
+1 0 0 0 0
+1 1 0 P
+#39838
+scroll plain sight dungeon~
+a scroll of plain sight~
+A scroll of plain sight lies here.~
+paper~
+2 0 A
+1 0 0 0 0
+1 1 0 P
+#39900
+gem ruby chipped~
+a chipped ruby~
+A chipped ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 1 P
+E
+gem ruby chipped~
+A chipped ruby, the warrior's stone. Set in a weapon it gives damroll +1
+and hit points +1; in armour, strength +1; in a ring, amulet or bracer,
+strength +1. It fits an item of level 1 or more. Mirabel Ashgrove,
+jewel-wright, sets stones: HELP JEWELER.
+~
+#39901
+gem ruby flawed~
+a flawed ruby~
+A flawed ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+6 1 1224 P
+E
+gem ruby flawed~
+A flawed ruby, the warrior's stone. Set in a weapon it gives damroll +1
+and hit points +1; in armour, strength +1; in a ring, amulet or bracer,
+strength +1. It fits an item of level 6 or more. Mirabel Ashgrove,
+jewel-wright, sets stones: HELP JEWELER.
+~
+#39902
+gem ruby cut~
+a cut ruby~
+A cut ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+12 1 183744 P
+E
+gem ruby cut~
+A cut ruby, the warrior's stone. Set in a weapon it gives damroll +1 and
+hit points +2; in armour, strength +1 and hit points +1; in a ring,
+amulet or bracer, strength +1. It fits an item of level 12 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39903
+gem ruby clear~
+a clear ruby~
+A clear ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+18 1 367488 P
+E
+gem ruby clear~
+A clear ruby, the warrior's stone. Set in a weapon it gives damroll +1
+and hit points +2; in armour, strength +1 and hit points +1; in a ring,
+amulet or bracer, strength +1. It fits an item of level 18 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39904
+gem ruby flawless~
+a flawless ruby~
+A flawless ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+24 1 1224960 P
+E
+gem ruby flawless~
+A flawless ruby, the warrior's stone. Set in a weapon it gives damroll
++1 and hit points +3; in armour, strength +1 and hit points +1; in a
+ring, amulet or bracer, strength +1. It fits an item of level 24 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39905
+gem ruby perfect~
+a perfect ruby~
+A perfect ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+30 1 2755080 P
+E
+gem ruby perfect~
+A perfect ruby, the warrior's stone. Set in a weapon it gives damroll +1
+and hit points +3; in armour, strength +1 and hit points +1; in a ring,
+amulet or bracer, strength +1. It fits an item of level 30 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39906
+gem ruby radiant~
+a radiant ruby~
+A radiant ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+36 1 3857112 P
+E
+gem ruby radiant~
+A radiant ruby, the warrior's stone. Set in a weapon it gives damroll +2
+and hit points +4; in armour, strength +2 and hit points +2; in a ring,
+amulet or bracer, strength +2. It fits an item of level 36 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39907
+gem ruby brilliant~
+a brilliant ruby~
+A brilliant ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+42 1 5142816 P
+E
+gem ruby brilliant~
+A brilliant ruby, the warrior's stone. Set in a weapon it gives damroll
++2 and hit points +5; in armour, strength +2 and hit points +2; in a
+ring, amulet or bracer, strength +2. It fits an item of level 42 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39908
+gem ruby exalted~
+an exalted ruby~
+An exalted ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+48 1 6612192 P
+E
+gem ruby exalted~
+An exalted ruby, the warrior's stone. Set in a weapon it gives damroll
++2 and hit points +6; in armour, strength +2 and hit points +3; in a
+ring, amulet or bracer, strength +2. It fits an item of level 48 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39909
+gem ruby devotan~
+a Devotan ruby~
+A Devotan ruby glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+54 1 146017080 P
+E
+gem ruby devotan~
+A Devotan ruby, the warrior's stone. Set in a weapon it gives damroll +3
+and hit points +7; in armour, strength +3 and hit points +3; in a ring,
+amulet or bracer, strength +3. It fits an item of level 54 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39910
+gem emerald chipped~
+a chipped emerald~
+A chipped emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 1 P
+E
+gem emerald chipped~
+A chipped emerald, the thief's stone. Set in a weapon it gives hitroll
++1; in armour, dexterity +1; in a ring, amulet or bracer, dexterity +1.
+It fits an item of level 1 or more. Mirabel Ashgrove, jewel-wright, sets
+stones: HELP JEWELER.
+~
+#39911
+gem emerald flawed~
+a flawed emerald~
+A flawed emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+6 1 1224 P
+E
+gem emerald flawed~
+A flawed emerald, the thief's stone. Set in a weapon it gives hitroll
++1; in armour, dexterity +1; in a ring, amulet or bracer, dexterity +1.
+It fits an item of level 6 or more. Mirabel Ashgrove, jewel-wright, sets
+stones: HELP JEWELER.
+~
+#39912
+gem emerald cut~
+a cut emerald~
+A cut emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+12 1 183744 P
+E
+gem emerald cut~
+A cut emerald, the thief's stone. Set in a weapon it gives hitroll +1;
+in armour, dexterity +1; in a ring, amulet or bracer, dexterity +1. It
+fits an item of level 12 or more. Mirabel Ashgrove, jewel-wright, sets
+stones: HELP JEWELER.
+~
+#39913
+gem emerald clear~
+a clear emerald~
+A clear emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+18 1 367488 P
+E
+gem emerald clear~
+A clear emerald, the thief's stone. Set in a weapon it gives hitroll +1;
+in armour, dexterity +1; in a ring, amulet or bracer, dexterity +1. It
+fits an item of level 18 or more. Mirabel Ashgrove, jewel-wright, sets
+stones: HELP JEWELER.
+~
+#39914
+gem emerald flawless~
+a flawless emerald~
+A flawless emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+24 1 1224960 P
+E
+gem emerald flawless~
+A flawless emerald, the thief's stone. Set in a weapon it gives hitroll
++1; in armour, dexterity +1; in a ring, amulet or bracer, dexterity +1.
+It fits an item of level 24 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39915
+gem emerald perfect~
+a perfect emerald~
+A perfect emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+30 1 2755080 P
+E
+gem emerald perfect~
+A perfect emerald, the thief's stone. Set in a weapon it gives hitroll
++1; in armour, dexterity +1; in a ring, amulet or bracer, dexterity +1.
+It fits an item of level 30 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39916
+gem emerald radiant~
+a radiant emerald~
+A radiant emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+36 1 3857112 P
+E
+gem emerald radiant~
+A radiant emerald, the thief's stone. Set in a weapon it gives hitroll
++2; in armour, dexterity +2; in a ring, amulet or bracer, dexterity +2.
+It fits an item of level 36 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39917
+gem emerald brilliant~
+a brilliant emerald~
+A brilliant emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+42 1 5142816 P
+E
+gem emerald brilliant~
+A brilliant emerald, the thief's stone. Set in a weapon it gives hitroll
++2; in armour, dexterity +2; in a ring, amulet or bracer, dexterity +2.
+It fits an item of level 42 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39918
+gem emerald exalted~
+an exalted emerald~
+An exalted emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+48 1 6612192 P
+E
+gem emerald exalted~
+An exalted emerald, the thief's stone. Set in a weapon it gives hitroll
++2; in armour, dexterity +2; in a ring, amulet or bracer, dexterity +2.
+It fits an item of level 48 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39919
+gem emerald devotan~
+a Devotan emerald~
+A Devotan emerald glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+54 1 146017080 P
+E
+gem emerald devotan~
+A Devotan emerald, the thief's stone. Set in a weapon it gives hitroll
++3; in armour, dexterity +3; in a ring, amulet or bracer, dexterity +3.
+It fits an item of level 54 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39920
+gem amethyst chipped~
+a chipped amethyst~
+A chipped amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 1 P
+E
+gem amethyst chipped~
+A chipped amethyst, the monk's stone. Set in a weapon it gives nothing
+(in fist wraps, hitroll +1 and damroll +1); in armour, armour -2 and
+saves -1; in a ring, amulet or bracer, armour -2 and saves -1. It fits
+an item of level 1 or more. Mirabel Ashgrove, jewel-wright, sets stones:
+HELP JEWELER.
+~
+#39921
+gem amethyst flawed~
+a flawed amethyst~
+A flawed amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+6 1 1224 P
+E
+gem amethyst flawed~
+A flawed amethyst, the monk's stone. Set in a weapon it gives nothing
+(in fist wraps, hitroll +1 and damroll +1); in armour, armour -2 and
+saves -1; in a ring, amulet or bracer, armour -2 and saves -1. It fits
+an item of level 6 or more. Mirabel Ashgrove, jewel-wright, sets stones:
+HELP JEWELER.
+~
+#39922
+gem amethyst cut~
+a cut amethyst~
+A cut amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+12 1 183744 P
+E
+gem amethyst cut~
+A cut amethyst, the monk's stone. Set in a weapon it gives nothing (in
+fist wraps, hitroll +1 and damroll +1); in armour, armour -2 and saves
+-1; in a ring, amulet or bracer, armour -2 and saves -1. It fits an item
+of level 12 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39923
+gem amethyst clear~
+a clear amethyst~
+A clear amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+18 1 367488 P
+E
+gem amethyst clear~
+A clear amethyst, the monk's stone. Set in a weapon it gives nothing (in
+fist wraps, hitroll +1 and damroll +1); in armour, armour -2 and saves
+-1; in a ring, amulet or bracer, armour -2 and saves -1. It fits an item
+of level 18 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39924
+gem amethyst flawless~
+a flawless amethyst~
+A flawless amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+24 1 1224960 P
+E
+gem amethyst flawless~
+A flawless amethyst, the monk's stone. Set in a weapon it gives nothing
+(in fist wraps, hitroll +1 and damroll +1); in armour, armour -2 and
+saves -1; in a ring, amulet or bracer, armour -2 and saves -1. It fits
+an item of level 24 or more. Mirabel Ashgrove, jewel-wright, sets
+stones: HELP JEWELER.
+~
+#39925
+gem amethyst perfect~
+a perfect amethyst~
+A perfect amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+30 1 2755080 P
+E
+gem amethyst perfect~
+A perfect amethyst, the monk's stone. Set in a weapon it gives nothing
+(in fist wraps, hitroll +1 and damroll +1); in armour, armour -2 and
+saves -1; in a ring, amulet or bracer, armour -2 and saves -1. It fits
+an item of level 30 or more. Mirabel Ashgrove, jewel-wright, sets
+stones: HELP JEWELER.
+~
+#39926
+gem amethyst radiant~
+a radiant amethyst~
+A radiant amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+36 1 3857112 P
+E
+gem amethyst radiant~
+A radiant amethyst, the monk's stone. Set in a weapon it gives hitroll
++1 and damroll +1 (in fist wraps, hitroll +2 and damroll +1); in armour,
+armour -4 and saves -2; in a ring, amulet or bracer, armour -4 and saves
+-2. It fits an item of level 36 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39927
+gem amethyst brilliant~
+a brilliant amethyst~
+A brilliant amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+42 1 5142816 P
+E
+gem amethyst brilliant~
+A brilliant amethyst, the monk's stone. Set in a weapon it gives hitroll
++1 and damroll +1 (in fist wraps, hitroll +2 and damroll +1); in armour,
+armour -4 and saves -2; in a ring, amulet or bracer, armour -4 and saves
+-2. It fits an item of level 42 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39928
+gem amethyst exalted~
+an exalted amethyst~
+An exalted amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+48 1 6612192 P
+E
+gem amethyst exalted~
+An exalted amethyst, the monk's stone. Set in a weapon it gives hitroll
++1 and damroll +1 (in fist wraps, hitroll +2 and damroll +1); in armour,
+armour -4 and saves -2; in a ring, amulet or bracer, armour -4 and saves
+-2. It fits an item of level 48 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39929
+gem amethyst devotan~
+a Devotan amethyst~
+A Devotan amethyst glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+54 1 146017080 P
+E
+gem amethyst devotan~
+A Devotan amethyst, the monk's stone. Set in a weapon it gives hitroll
++1 and damroll +1 (in fist wraps, hitroll +3 and damroll +2); in armour,
+armour -6 and saves -3; in a ring, amulet or bracer, armour -6 and saves
+-3. It fits an item of level 54 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39930
+gem topaz chipped~
+a chipped topaz~
+A chipped topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 1 P
+E
+gem topaz chipped~
+A chipped topaz, the cleric's stone. Set in a weapon it gives damroll +1
+and mana +3; in armour, wisdom +1 and mana +2; in a ring, amulet or
+bracer, wisdom +1 and mana +2. It fits an item of level 1 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39931
+gem topaz flawed~
+a flawed topaz~
+A flawed topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+6 1 1224 P
+E
+gem topaz flawed~
+A flawed topaz, the cleric's stone. Set in a weapon it gives damroll +1
+and mana +3; in armour, wisdom +1 and mana +2; in a ring, amulet or
+bracer, wisdom +1 and mana +2. It fits an item of level 6 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39932
+gem topaz cut~
+a cut topaz~
+A cut topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+12 1 183744 P
+E
+gem topaz cut~
+A cut topaz, the cleric's stone. Set in a weapon it gives damroll +1 and
+mana +4; in armour, wisdom +1 and mana +3; in a ring, amulet or bracer,
+wisdom +1 and mana +3. It fits an item of level 12 or more. Mirabel
+Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39933
+gem topaz clear~
+a clear topaz~
+A clear topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+18 1 367488 P
+E
+gem topaz clear~
+A clear topaz, the cleric's stone. Set in a weapon it gives damroll +1
+and mana +4; in armour, wisdom +1 and mana +3; in a ring, amulet or
+bracer, wisdom +1 and mana +3. It fits an item of level 18 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39934
+gem topaz flawless~
+a flawless topaz~
+A flawless topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+24 1 1224960 P
+E
+gem topaz flawless~
+A flawless topaz, the cleric's stone. Set in a weapon it gives damroll
++1 and mana +5; in armour, wisdom +1 and mana +4; in a ring, amulet or
+bracer, wisdom +1 and mana +4. It fits an item of level 24 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39935
+gem topaz perfect~
+a perfect topaz~
+A perfect topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+30 1 2755080 P
+E
+gem topaz perfect~
+A perfect topaz, the cleric's stone. Set in a weapon it gives damroll +1
+and mana +5, and makes the weapon flaming; in armour, wisdom +1 and mana
++4; in a ring, amulet or bracer, wisdom +1 and mana +4. It fits an item
+of level 30 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39936
+gem topaz radiant~
+a radiant topaz~
+A radiant topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+36 1 3857112 P
+E
+gem topaz radiant~
+A radiant topaz, the cleric's stone. Set in a weapon it gives damroll +2
+and mana +8, and makes the weapon flaming; in armour, wisdom +2 and mana
++6; in a ring, amulet or bracer, wisdom +2 and mana +6. It fits an item
+of level 36 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39937
+gem topaz brilliant~
+a brilliant topaz~
+A brilliant topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+42 1 5142816 P
+E
+gem topaz brilliant~
+A brilliant topaz, the cleric's stone. Set in a weapon it gives damroll
++2 and mana +9, and makes the weapon flaming; in armour, wisdom +2 and
+mana +7; in a ring, amulet or bracer, wisdom +2 and mana +7. It fits an
+item of level 42 or more. Mirabel Ashgrove, jewel-wright, sets stones:
+HELP JEWELER.
+~
+#39938
+gem topaz exalted~
+an exalted topaz~
+An exalted topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+48 1 6612192 P
+E
+gem topaz exalted~
+An exalted topaz, the cleric's stone. Set in a weapon it gives damroll
++2 and mana +10, and makes the weapon flaming; in armour, wisdom +2 and
+mana +8; in a ring, amulet or bracer, wisdom +2 and mana +8. It fits an
+item of level 48 or more. Mirabel Ashgrove, jewel-wright, sets stones:
+HELP JEWELER.
+~
+#39939
+gem topaz devotan~
+a Devotan topaz~
+A Devotan topaz glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+54 1 146017080 P
+E
+gem topaz devotan~
+A Devotan topaz, the cleric's stone. Set in a weapon it gives damroll +3
+and mana +13, and makes the weapon flaming; in armour, wisdom +3 and
+mana +10; in a ring, amulet or bracer, wisdom +3 and mana +10. It fits
+an item of level 54 or more. Mirabel Ashgrove, jewel-wright, sets
+stones: HELP JEWELER.
+~
+#39940
+gem sapphire chipped~
+a chipped sapphire~
+A chipped sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 1 P
+E
+gem sapphire chipped~
+A chipped sapphire, the mage's stone. Set in a weapon it gives mana +2;
+in armour, mana +6; in a ring, amulet or bracer, intelligence +1 and
+mana +4. It fits an item of level 1 or more. Mirabel Ashgrove,
+jewel-wright, sets stones: HELP JEWELER.
+~
+#39941
+gem sapphire flawed~
+a flawed sapphire~
+A flawed sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+6 1 1224 P
+E
+gem sapphire flawed~
+A flawed sapphire, the mage's stone. Set in a weapon it gives mana +2;
+in armour, mana +6; in a ring, amulet or bracer, intelligence +1 and
+mana +4. It fits an item of level 6 or more. Mirabel Ashgrove,
+jewel-wright, sets stones: HELP JEWELER.
+~
+#39942
+gem sapphire cut~
+a cut sapphire~
+A cut sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+12 1 183744 P
+E
+gem sapphire cut~
+A cut sapphire, the mage's stone. Set in a weapon it gives mana +2; in
+armour, mana +7; in a ring, amulet or bracer, intelligence +1 and mana
++5. It fits an item of level 12 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39943
+gem sapphire clear~
+a clear sapphire~
+A clear sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+18 1 367488 P
+E
+gem sapphire clear~
+A clear sapphire, the mage's stone. Set in a weapon it gives mana +2; in
+armour, mana +7; in a ring, amulet or bracer, intelligence +1 and mana
++5. It fits an item of level 18 or more. Mirabel Ashgrove, jewel-wright,
+sets stones: HELP JEWELER.
+~
+#39944
+gem sapphire flawless~
+a flawless sapphire~
+A flawless sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+24 1 1224960 P
+E
+gem sapphire flawless~
+A flawless sapphire, the mage's stone. Set in a weapon it gives mana +2;
+in armour, mana +8; in a ring, amulet or bracer, intelligence +1 and
+mana +6. It fits an item of level 24 or more. Mirabel Ashgrove,
+jewel-wright, sets stones: HELP JEWELER.
+~
+#39945
+gem sapphire perfect~
+a perfect sapphire~
+A perfect sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+30 1 2755080 P
+E
+gem sapphire perfect~
+A perfect sapphire, the mage's stone. Set in a weapon it gives mana +2,
+and makes the weapon frost; in armour, mana +8; in a ring, amulet or
+bracer, intelligence +1 and mana +6. It fits an item of level 30 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39946
+gem sapphire radiant~
+a radiant sapphire~
+A radiant sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+36 1 3857112 P
+E
+gem sapphire radiant~
+A radiant sapphire, the mage's stone. Set in a weapon it gives mana +4,
+and makes the weapon frost; in armour, mana +14; in a ring, amulet or
+bracer, intelligence +2 and mana +10. It fits an item of level 36 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39947
+gem sapphire brilliant~
+a brilliant sapphire~
+A brilliant sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+42 1 5142816 P
+E
+gem sapphire brilliant~
+A brilliant sapphire, the mage's stone. Set in a weapon it gives mana
++4, and makes the weapon frost; in armour, mana +15; in a ring, amulet
+or bracer, intelligence +2 and mana +11. It fits an item of level 42 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39948
+gem sapphire exalted~
+an exalted sapphire~
+An exalted sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+48 1 6612192 P
+E
+gem sapphire exalted~
+An exalted sapphire, the mage's stone. Set in a weapon it gives mana +4,
+and makes the weapon frost; in armour, mana +16; in a ring, amulet or
+bracer, intelligence +2 and mana +12. It fits an item of level 48 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39949
+gem sapphire devotan~
+a Devotan sapphire~
+A Devotan sapphire glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+54 1 146017080 P
+E
+gem sapphire devotan~
+A Devotan sapphire, the mage's stone. Set in a weapon it gives mana +6,
+and makes the weapon frost; in armour, mana +22; in a ring, amulet or
+bracer, intelligence +3 and mana +16. It fits an item of level 54 or
+more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39950
+gem gloomstone chipped~
+a chipped gloomstone~
+A chipped gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 1 P
+E
+gem gloomstone chipped~
+A chipped gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +5; in armour, mana +4, saves -1 and hit points +1; in a ring,
+amulet or bracer, mana +4, saves -1 and hit points +1. It fits an item
+of level 1 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39951
+gem gloomstone flawed~
+a flawed gloomstone~
+A flawed gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+6 1 1224 P
+E
+gem gloomstone flawed~
+A flawed gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +5; in armour, mana +4, saves -1 and hit points +1; in a ring,
+amulet or bracer, mana +4, saves -1 and hit points +1. It fits an item
+of level 6 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39952
+gem gloomstone cut~
+a cut gloomstone~
+A cut gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+12 1 183744 P
+E
+gem gloomstone cut~
+A cut gloomstone, the necromancer's stone. Set in a weapon it gives mana
++6; in armour, mana +5, saves -1 and hit points +1; in a ring, amulet or
+bracer, mana +5, saves -1 and hit points +1. It fits an item of level 12
+or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39953
+gem gloomstone clear~
+a clear gloomstone~
+A clear gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+18 1 367488 P
+E
+gem gloomstone clear~
+A clear gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +6; in armour, mana +5, saves -1 and hit points +1; in a ring,
+amulet or bracer, mana +5, saves -1 and hit points +1. It fits an item
+of level 18 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39954
+gem gloomstone flawless~
+a flawless gloomstone~
+A flawless gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+24 1 1224960 P
+E
+gem gloomstone flawless~
+A flawless gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +7; in armour, mana +6, saves -1 and hit points +1; in a ring,
+amulet or bracer, mana +6, saves -1 and hit points +1. It fits an item
+of level 24 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39955
+gem gloomstone perfect~
+a perfect gloomstone~
+A perfect gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+30 1 2755080 P
+E
+gem gloomstone perfect~
+A perfect gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +7; in armour, mana +6, saves -1 and hit points +1; in a ring,
+amulet or bracer, mana +6, saves -1 and hit points +1. It fits an item
+of level 30 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39956
+gem gloomstone radiant~
+a radiant gloomstone~
+A radiant gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+36 1 3857112 P
+E
+gem gloomstone radiant~
+A radiant gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +12; in armour, mana +10, saves -2 and hit points +2; in a ring,
+amulet or bracer, mana +10, saves -2 and hit points +2. It fits an item
+of level 36 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39957
+gem gloomstone brilliant~
+a brilliant gloomstone~
+A brilliant gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+42 1 5142816 P
+E
+gem gloomstone brilliant~
+A brilliant gloomstone, the necromancer's stone. Set in a weapon it
+gives mana +13; in armour, mana +11, saves -2 and hit points +2; in a
+ring, amulet or bracer, mana +11, saves -2 and hit points +2. It fits an
+item of level 42 or more. Mirabel Ashgrove, jewel-wright, sets stones:
+HELP JEWELER.
+~
+#39958
+gem gloomstone exalted~
+an exalted gloomstone~
+An exalted gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+48 1 6612192 P
+E
+gem gloomstone exalted~
+An exalted gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +14; in armour, mana +12, saves -2 and hit points +2; in a ring,
+amulet or bracer, mana +12, saves -2 and hit points +2. It fits an item
+of level 48 or more. Mirabel Ashgrove, jewel-wright, sets stones: HELP
+JEWELER.
+~
+#39959
+gem gloomstone devotan~
+a Devotan gloomstone~
+A Devotan gloomstone glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+54 1 146017080 P
+E
+gem gloomstone devotan~
+A Devotan gloomstone, the necromancer's stone. Set in a weapon it gives
+mana +19, and makes the weapon vampiric; in armour, mana +16, saves -3
+and hit points +3; in a ring, amulet or bracer, mana +16, saves -3 and
+hit points +3. It fits an item of level 54 or more. Mirabel Ashgrove,
+jewel-wright, sets stones: HELP JEWELER.
+~
+#39960
+gem diamond chipped~
+a chipped diamond~
+A chipped diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 1 P
+E
+gem diamond chipped~
+A chipped diamond, everyone's backup stone. Set in a weapon it gives
+mana +1 and saves -1; in armour, mana +2 and saves -1; in a ring, amulet
+or bracer, mana +2 and saves -1. It fits an item of level 1 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39961
+gem diamond flawed~
+a flawed diamond~
+A flawed diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+6 1 1224 P
+E
+gem diamond flawed~
+A flawed diamond, everyone's backup stone. Set in a weapon it gives mana
++1 and saves -1; in armour, mana +2 and saves -1; in a ring, amulet or
+bracer, mana +2 and saves -1. It fits an item of level 6 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39962
+gem diamond cut~
+a cut diamond~
+A cut diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+12 1 183744 P
+E
+gem diamond cut~
+A cut diamond, everyone's backup stone. Set in a weapon it gives mana +1
+and saves -1; in armour, mana +2 and saves -1; in a ring, amulet or
+bracer, mana +2 and saves -1. It fits an item of level 12 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39963
+gem diamond clear~
+a clear diamond~
+A clear diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+18 1 367488 P
+E
+gem diamond clear~
+A clear diamond, everyone's backup stone. Set in a weapon it gives mana
++1 and saves -1; in armour, mana +2 and saves -1; in a ring, amulet or
+bracer, mana +2 and saves -1. It fits an item of level 18 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39964
+gem diamond flawless~
+a flawless diamond~
+A flawless diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+24 1 1224960 P
+E
+gem diamond flawless~
+A flawless diamond, everyone's backup stone. Set in a weapon it gives
+mana +1 and saves -1; in armour, mana +2 and saves -1; in a ring, amulet
+or bracer, mana +2 and saves -1. It fits an item of level 24 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39965
+gem diamond perfect~
+a perfect diamond~
+A perfect diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+30 1 2755080 P
+E
+gem diamond perfect~
+A perfect diamond, everyone's backup stone. Set in a weapon it gives
+mana +1 and saves -1; in armour, mana +2 and saves -1; in a ring, amulet
+or bracer, mana +2 and saves -1. It fits an item of level 30 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39966
+gem diamond radiant~
+a radiant diamond~
+A radiant diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+36 1 3857112 P
+E
+gem diamond radiant~
+A radiant diamond, everyone's backup stone. Set in a weapon it gives
+mana +2 and saves -2; in armour, mana +4 and saves -2; in a ring, amulet
+or bracer, mana +4 and saves -2. It fits an item of level 36 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39967
+gem diamond brilliant~
+a brilliant diamond~
+A brilliant diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+42 1 5142816 P
+E
+gem diamond brilliant~
+A brilliant diamond, everyone's backup stone. Set in a weapon it gives
+mana +2 and saves -2; in armour, mana +4 and saves -2; in a ring, amulet
+or bracer, mana +4 and saves -2. It fits an item of level 42 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39968
+gem diamond exalted~
+an exalted diamond~
+An exalted diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+48 1 6612192 P
+E
+gem diamond exalted~
+An exalted diamond, everyone's backup stone. Set in a weapon it gives
+mana +2 and saves -2; in armour, mana +4 and saves -2; in a ring, amulet
+or bracer, mana +4 and saves -2. It fits an item of level 48 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
+#39969
+gem diamond devotan~
+a Devotan diamond~
+A Devotan diamond glints here.~
+stone~
+8 0 A
+0 0 0 0 0
+54 1 146017080 P
+E
+gem diamond devotan~
+A Devotan diamond, everyone's backup stone. Set in a weapon it gives
+mana +3 and saves -3; in armour, mana +6 and saves -3; in a ring, amulet
+or bracer, mana +6 and saves -3. It fits an item of level 54 or more.
+Mirabel Ashgrove, jewel-wright, sets stones: HELP JEWELER.
+~
 #0
 
 #ROOMS
