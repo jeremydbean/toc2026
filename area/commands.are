@@ -102,6 +102,11 @@ area maps you hold.
   - It shows the level you are on; stairs are marks inside a room.
     TOCGUI LEVELS also shows the levels above and below, faintly.
   - Each Hyrule dungeon is a map of its own, its cellars a level below.
+  - A random dungeon (HELP DUNGEON) is drawn as you explore it: only the
+    rooms you have entered and their ways out, the stair down once you
+    have seen it open, a vault or the boss's chamber once seen.  Each
+    floor is a map of its own, taken off when you leave it:
+      E entry  v stair down  V vault  S shrine  B boss
   - Symbols and doors show only when zoomed in far enough.  The map shows
     no people: LOOK does that.
   - The map is kept in your Mudlet profile, not your character.
@@ -132,6 +137,9 @@ Mudlet commands (local aliases; they do nothing in other clients):
   tocgui reader on|off   only Mudlet's main window, for a screen reader
                          (HELP SCREENREADER)
   walk ...               walk to a room or place (HELP WALK)
+
+A random dungeon's floor is drawn on the map as you explore it and taken
+off when you leave it (HELP MAP).
 
 An exit button opens a closed door before stepping through it, as a walk
 does.  If the interface says GMCP is waiting, enable GMCP and server

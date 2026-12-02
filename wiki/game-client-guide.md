@@ -56,6 +56,31 @@ private web service as the administration dashboard. It works in current
 desktop and mobile browsers and does not download third-party scripts, fonts,
 or terminal libraries.
 
+### Random Dungeon Floors
+
+A random dungeon's floor (`HELP DUNGEON`) is drawn as it is explored, in a map
+area of its own named `Dungeon <run>-<floor>`: only the rooms you have entered
+on that floor and their ways out (unexplored stubs), the stair down once you
+have seen it open, and a vault or the boss's chamber once you have entered it
+or seen it through an exit. Marks: `E` entry, `v` stair down, `V` vault, `S`
+shrine, `B` boss. The package deletes that area when you leave the floor or the
+run ends, so no dungeon stays in the profile's saved map; one left by a closed
+Mudlet is swept at the next start, connection or exit. Nothing is printed, so
+a screen reader hears no difference. `tocgui note` refuses a dungeon room (its
+number is another run's next time).
+
+The game sends it only to a client whose `Core.Supports` names `Dungeon 1`
+(the package does, from 1.5.21): `Dungeon.Map` (the whole revealed floor:
+`run`, `floor`, `floors`, `name`, `area`, `here`, `rooms`) on arrival, a new
+connection or a package reload; `Dungeon.Room` (`run`, `floor`, `area`, `here`,
+and `rooms`: the room stood in and any vault or boss chamber it shows) as you
+move or the room changes; and `Dungeon.End` (`run`, `floor`, `area`, `reason`
+`floor`, `left` or `ended`) when the floor the client holds is left. Each room
+is `num`, `name`, `x`, `y`, `z`, `environment`, `kind` (`room`, `entry`,
+`stairs`, `vault`, `shrine`, `boss`), `visited`, and for a room entered its
+`exits` and `doors`. `Room.Info` for a dungeon room then carries `map` with the
+same area and square. Source: `src/dungeon_map.c`.
+
 ### Screen Readers And Notes
 
 `screenreader` in the game takes out colour, lines drawn only to decorate and

@@ -286,6 +286,16 @@ be revisited. Map data belongs to the Mudlet profile, not to a ToC character
 file. Release notes above this section are a dated history of the package,
 not a description of the current one.
 
+### Random dungeon floors
+
+Package 1.5.21 (2026-12-02). A random dungeon's floor is drawn as it is
+explored, in a map area of its own, `Dungeon <run>-<floor>`, deleted when the
+floor is left or the run ends (`Dungeon.Map`, `Dungeon.Room`, `Dungeon.End`;
+the package asks for them with `"Dungeon 1"` in `Core.Supports`). Rooms
+40000-59999 are never fogged, and any left in a profile are swept at start,
+connect and exit. Formats: `wiki/game-client-guide.md`, "Random Dungeon
+Floors"; played in `tests/mudlet_dungeon_spec.lua`.
+
 ### Cooldowns sent once
 
 Package 1.5.20 (2026-12-01). Each cooldown in `Char.Affects` also carries

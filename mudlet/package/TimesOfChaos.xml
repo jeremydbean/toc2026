@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.20"
+tocMudlet.version = "1.5.21"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -1865,7 +1865,7 @@ function tocMudlet.subscribe()
     '"Char.Affects 1","Char.Quest 1","Char.Target 1","Char.Items 1",' ..
     '"Char.Online 1","Char.Lag 1","Char.Group 1",' ..
     '"Char.Achievement 1","Room 1","Room.Info 1","Room.Chars 1",' ..
-    '"Comm 1","Comm.Channel 1","Hyrule 1","Map 1"]')
+    '"Comm 1","Comm.Channel 1","Dungeon 1","Hyrule 1","Map 1"]')
 end
 
 -- Alaric: "Mudlet map ui does not start automatically. User has to click
@@ -2113,6 +2113,7 @@ function tocMudlet.install()
   pcall(tocMudlet.loadNotes)
   pcall(tocMudlet.loadSettings)
   pcall(tocMudlet.applyLevels)
+  pcall(tocMudlet.dungeonSweep, nil, true)
   if tocMudlet.settings and tocMudlet.settings.reader then
     tocMudlet.enabled = false
   else
@@ -2134,8 +2135,14 @@ function tocMudlet.install()
   register("gmcp.Hyrule.MapRoom", function() tocMudlet.onMapRoom() end)
   register("gmcp.Hyrule.MapDone", function() tocMudlet.onMapDone() end)
   register("gmcp.Map.Known", function() tocMudlet.onMapKnown() end)
+  register("gmcp.Dungeon.Map", function() tocMudlet.onDungeonMap() end)
+  register("gmcp.Dungeon.Room", function() tocMudlet.onDungeonRoom() end)
+  register("gmcp.Dungeon.End", function() tocMudlet.onDungeonEnd() end)
   register("sysMapDownloadEvent", function() tocMudlet.onMapReplaced() end)
   register("sysConnectionEvent", function()
+    -- A dungeon floor left drawn by a dropped link: the game sends the
+    -- floor again if you are still on it.
+    pcall(tocMudlet.dungeonSweep, nil, true)
     tocMudlet.subscribe()
     if tocMudlet.routes == nil then tocMudlet.fetchRoutes(true) end
   end)
@@ -2148,7 +2155,11 @@ function tocMudlet.install()
   -- Mudlet closing within the five seconds saveFogSoon waits: the rooms a
   -- fog pass took off the map must be on the disk with them (review,
   -- 2026-11-13), or they were gone from the profile for good.
-  register("sysExitEvent", function() tocMudlet.flushFog() end)
+  register("sysExitEvent", function()
+    tocMudlet.flushFog()
+    -- Never saved with the map: a dungeon floor is gone when you are.
+    pcall(tocMudlet.dungeonSweep, nil, true)
+  end)
   if isConnected and isConnected() then tocMudlet.subscribe() end
   tempTimer(0.1, tocMudlet.refresh)
   -- After the load, never inside it: uninstalling a package while
@@ -2219,6 +2230,157 @@ function tocMudlet.onMapDone()
     cecho(string.format("\n<gold>[map]<reset> Level %d's map is drawn on your map.\n",
       number(done.level)))
   end
+end
+
+-- The random dungeons' floors (1.5.21; owner, 2026-12-02). A floor is
+-- drawn as it is explored -- the rooms entered and their ways out, the
+-- stair down once seen open, a vault or the boss's chamber once seen --
+-- in a map area of its own, "Dungeon <run>-<floor>", and that area is
+-- deleted when the floor is left or the run ends, so no dungeon stays in
+-- the profile's saved map. The game sends Dungeon.Map (the whole revealed
+-- floor) on arrival, Dungeon.Room (the room stood in and what it shows) as
+-- you move, and Dungeon.End when the floor is gone; Room.Info's map puts
+-- the room stood in on the same square. Runtime rooms are 40000-59999 and
+-- change every run: they are never fogged, never kept aside, and any left
+-- over (Mudlet closed mid-run, an older package) are swept at start, at
+-- connect and at exit. Nothing here prints: a screen reader hears nothing
+-- new.
+local DUNGEON_LO, DUNGEON_HI = 40000, 59999
+local DUNGEON_AREA = "^Dungeon %d+%-%d+$"
+local DUNGEON_MARK = { entry = "E", stairs = "v", vault = "V", shrine = "S", boss = "B" }
+
+function tocMudlet.isDungeonRoom(id)
+  id = tonumber(id)
+  return id ~= nil and id >= DUNGEON_LO and id <= DUNGEON_HI
+end
+
+local function dungeonAreas()
+  local out = {}
+  if not getAreaTable then return out end
+  local ok, areas = pcall(getAreaTable)
+  if not ok or type(areas) ~= "table" then return out end
+  for name, id in pairs(areas) do
+    if type(name) == "string" and name:match(DUNGEON_AREA) then out[name] = tonumber(id) end
+  end
+  return out
+end
+
+local function deleteDungeonArea(name)
+  if not deleteArea then return end
+  local id = dungeonAreas()[name]
+  pcall(deleteArea, id or name)
+end
+
+-- Every dungeon area but keep, and (full) every runtime room anywhere else.
+function tocMudlet.dungeonSweep(keep, full)
+  local changed = false
+  for name in pairs(dungeonAreas()) do
+    if name ~= keep then deleteDungeonArea(name) changed = true end
+  end
+  if keep == nil then tocMudlet.dungeon = nil end
+  if full and getRooms and deleteRoom then
+    local ok, rooms = pcall(getRooms)
+    if ok and type(rooms) == "table" then
+      local keepId = keep and dungeonAreas()[keep] or nil
+      for id in pairs(rooms) do
+        id = tonumber(id)
+        if tocMudlet.isDungeonRoom(id) and (keepId == nil or roomAreaId(id) ~= keepId) then
+          pcall(deleteRoom, id)
+          changed = true
+        end
+      end
+    end
+    for id in pairs(tocMudlet.fog) do
+      if tocMudlet.isDungeonRoom(id) then tocMudlet.fog[id] = nil changed = true end
+    end
+  end
+  if changed and updateMap then pcall(updateMap) end
+end
+
+local function drawDungeonRoom(state, r)
+  local roomId = tonumber(r.num)
+  if not tocMudlet.isDungeonRoom(roomId) then return end
+  if not roomExistsSafe(roomId) and addRoom then pcall(addRoom, roomId) end
+  if not roomExistsSafe(roomId) then return end
+  if state.areaId > 0 and setRoomArea then pcall(setRoomArea, roomId, state.areaId) end
+  if setRoomCoordinates then
+    pcall(setRoomCoordinates, roomId, number(r.x), number(r.y), number(r.z))
+  end
+  if setRoomName then pcall(setRoomName, roomId, tostring(r.name or roomId)) end
+  if setRoomEnv then
+    pcall(setRoomEnv, roomId, ENVIRONMENT[tostring(r.environment)] or 201)
+  end
+  if setRoomChar then pcall(setRoomChar, roomId, DUNGEON_MARK[r.kind] or "") end
+  local old = state.rooms[roomId]
+  -- A room once entered stays entered, whatever a later message says.
+  if old and old.visited and not r.visited then r.exits, r.doors, r.visited = old.exits, old.doors, true end
+  state.rooms[roomId] = r
+end
+
+local function linkDungeon(state)
+  for roomId, r in pairs(state.rooms) do
+    if r.visited and roomExistsSafe(roomId) then
+      linkKnownExits(roomId, type(r.exits) == "table" and r.exits or {})
+      markDoors(roomId, r.doors)
+    end
+  end
+end
+
+local function dungeonMessage(msg, whole)
+  if type(msg) ~= "table" or type(msg.area) ~= "string" or not msg.area:match(DUNGEON_AREA) then
+    return
+  end
+  local state = tocMudlet.dungeon
+  if whole or not state or state.area ~= msg.area then
+    -- Another floor's map, or one left from before: gone.
+    tocMudlet.dungeonSweep(msg.area, false)
+    state = { area = msg.area, run = number(msg.run), floor = number(msg.floor),
+      floors = number(msg.floors), name = msg.name, rooms = {} }
+    tocMudlet.dungeon = state
+  end
+  state.areaId = ensureArea(msg.area)
+  local sent = {}
+  for _, r in ipairs(type(msg.rooms) == "table" and msg.rooms or {}) do
+    if type(r) == "table" then
+      drawDungeonRoom(state, r)
+      sent[tonumber(r.num) or -1] = true
+    end
+  end
+  -- The whole floor: whatever else this area holds is not on it.
+  if whole and getAreaRooms and state.areaId > 0 then
+    local ok, inArea = pcall(getAreaRooms, state.areaId)
+    if ok and type(inArea) == "table" then
+      for _, id in pairs(inArea) do
+        id = tonumber(id)
+        if id and not sent[id] and id ~= tonumber(msg.here) then
+          pcall(deleteRoom, id)
+          state.rooms[id] = nil
+        end
+      end
+    end
+  end
+  linkDungeon(state)
+  local here = tonumber(msg.here)
+  if here and roomExistsSafe(here) and centerview then pcall(centerview, here) end
+  if updateMap then pcall(updateMap) end
+end
+
+function tocMudlet.onDungeonMap()
+  dungeonMessage(gmcp and gmcp.Dungeon and gmcp.Dungeon.Map, true)
+end
+
+function tocMudlet.onDungeonRoom()
+  dungeonMessage(gmcp and gmcp.Dungeon and gmcp.Dungeon.Room, false)
+end
+
+function tocMudlet.onDungeonEnd()
+  local msg = gmcp and gmcp.Dungeon and gmcp.Dungeon.End
+  if type(msg) ~= "table" or type(msg.area) ~= "string" or not msg.area:match(DUNGEON_AREA) then
+    return
+  end
+  deleteDungeonArea(msg.area)
+  if tocMudlet.dungeon and tocMudlet.dungeon.area == msg.area then tocMudlet.dungeon = nil end
+  if updateMap then pcall(updateMap) end
 end
 
 -- The fog (owner, 2026-11-12): the map shows only the rooms this
@@ -2513,6 +2675,11 @@ function tocMudlet.noteCommand(arg)
     cecho("\n<yellow>Walk somewhere first: a note goes on the room you stand in.<reset>\n")
     return
   end
+  if tocMudlet.isDungeonRoom(room) then
+    cecho("\n<yellow>A dungeon's rooms are made anew each run: a note here would " ..
+      "land on another run's room.<reset>\n")
+    return
+  end
   if arg == nil then
     local text = tocMudlet.notes[room]
     cecho(text and ("\n<cyan>Note here:<reset> " .. text .. "\n")
@@ -2583,7 +2750,9 @@ function tocMudlet.applyFog()
         if id then
           ids[#ids + 1] = id
           -- Never the room the player stands in, whatever the list says.
-          if not tocMudlet.isKnown(id) and id ~= tocMudlet.lastRoom then hide[id] = true end
+          -- Nor a dungeon's room: its floor's map comes and goes whole.
+          if not tocMudlet.isKnown(id) and id ~= tocMudlet.lastRoom
+             and not tocMudlet.isDungeonRoom(id) then hide[id] = true end
         end
       end
       if next(hide) then
