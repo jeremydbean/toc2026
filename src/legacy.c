@@ -30,6 +30,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <ctype.h>
+#include <errno.h>
 #include "merc.h"
 #include "interp.h"
 #include "magic.h"
@@ -42,6 +43,16 @@
 #define LEGACY_SRC_REMORT     1     /* written down at the remort */
 #define LEGACY_SRC_SNAPSHOT   2     /* read from the pre-remort snapshot */
 #define LEGACY_SRC_MISSING    3     /* no snapshot: everything 20% */
+
+/* What looking for a life's snapshot found (review finding 10,
+   2026-12-02): only true absence is recorded as LEGACY_SRC_MISSING. An
+   I/O failure -- a directory or file that would not open for any reason
+   but not being there, a read error, a copy cut short -- leaves the life
+   unknown (LEGACY_SRC_NONE, never saved) and is read again before a pick
+   is kept, so a moment's trouble never costs the percents for good. */
+#define LEGACY_READ_FOUND     0
+#define LEGACY_READ_ABSENT    1
+#define LEGACY_READ_FAILED    2
 
 #define LEGACY_WIZ_OFF        0
 #define LEGACY_WIZ_WALK       1     /* LEGACY: every open pick in turn */
@@ -355,20 +366,24 @@ static bool legacy_number( const char **p, int *out )
 /*
  * One pre-remort snapshot: its NumRemorts, Cla and AbilVer, and -- when
  * pct is given -- every Sk line of the player section (to its first End).
+ * LEGACY_READ_ABSENT if it is not there (gone since the directory was
+ * read); LEGACY_READ_FAILED if it would not open, a read failed, or it
+ * ends before its player section does (a copy cut short).
  */
-static bool legacy_snapshot_parse( const char *path, unsigned char *pct,
-                                   int *remorts, int *cla, int *released )
+static int legacy_snapshot_parse( const char *path, unsigned char *pct,
+                                  int *remorts, int *cla, int *released )
 {
     FILE *fp;
     char line[MAX_STRING_LENGTH];
-    bool at_start = true;
+    bool at_start = true, ended = false, failed;
     int abilver = 0, abilrel = 0;
 
     *remorts = 0;
     *cla = -1;
     *released = 0;
+    errno = 0;
     if ( ( fp = fopen( path, "r" ) ) == NULL )
-        return false;
+        return errno == ENOENT ? LEGACY_READ_ABSENT : LEGACY_READ_FAILED;
     while ( fgets( line, sizeof(line), fp ) != NULL )
     {
         size_t len = strlen( line );
@@ -382,7 +397,10 @@ static bool legacy_snapshot_parse( const char *path, unsigned char *pct,
         while ( len > 0 && ( line[len - 1] == '\n' || line[len - 1] == '\r' ) )
             line[--len] = '\0';
         if ( !strcmp( line, "End" ) )
+        {
+            ended = true;
             break;
+        }
         if ( !strncmp( line, "NumRemorts ", 11 ) )
         {
             p = line + 11;
@@ -429,12 +447,27 @@ static bool legacy_snapshot_parse( const char *path, unsigned char *pct,
                 pct[sn] = (unsigned char) URANGE( 0, v, 100 );
         }
     }
+    failed = ferror( fp ) != 0 || !ended;
     fclose( fp );
+    if ( failed )
+        return LEGACY_READ_FAILED;
     /* As abilities_release_load squares a loaded file. */
     if ( abilver > 0 )
         *released = abilrel != 0 ? abilrel & abilities_release_upto( abilver )
                                  : abilities_release_upto( abilver );
-    return true;
+    return LEGACY_READ_FOUND;
+}
+
+/* A snapshot read that failed: logged, and LEGACY_READ_FAILED. */
+static int legacy_read_failed( const CHAR_DATA *ch, int i, const char *what, const char *why )
+{
+    char buf[MAX_STRING_LENGTH];
+
+    snprintf( buf, sizeof(buf), "Legacy: %s's %s life's snapshot could not be read (%.512s: %.200s); "
+              "not recorded as missing, read again when asked.", ch->name, legacy_ordinal[i],
+              what, why );
+    log_string( buf );
+    return LEGACY_READ_FAILED;
 }
 
 /*
@@ -442,8 +475,11 @@ static bool legacy_snapshot_parse( const char *path, unsigned char *pct,
  * is still kept -- the newest .remort snapshot taken at that remort (its
  * NumRemorts the life's number less one) of that life's class. Read only
  * when this character asks, and then written into their file.
+ * LEGACY_READ_FOUND, LEGACY_READ_ABSENT (no directory, or no snapshot of
+ * that life in it), or LEGACY_READ_FAILED (the directory or a snapshot
+ * that could have been the one could not be read).
  */
-static bool legacy_snapshot_read( CHAR_DATA *ch, int i )
+static int legacy_snapshot_read( CHAR_DATA *ch, int i )
 {
     char cap[MAX_INPUT_LENGTH];
     char dir[MAX_STRING_LENGTH];
@@ -451,40 +487,72 @@ static bool legacy_snapshot_read( CHAR_DATA *ch, int i )
        platform's dirent holds (gcc's -Wformat-truncation=2 counts them). */
     char path[MAX_STRING_LENGTH + 1 + 1024];
     char best[MAX_INPUT_LENGTH];
+    char doubt[MAX_INPUT_LENGTH];
     unsigned char pct[MAX_SKILL];
     DIR *dp;
     struct dirent *ent;
-    int remorts, cla, released;
+    int remorts, cla, released, got;
 
     toc_strlcpy( cap, capitalize( ch->name ), sizeof(cap) );
     snprintf( dir, sizeof(dir), "%s%s", PLAYER_VER_DIR, cap );
+    if ( recovery_fault( "legacy-read" ) )      /* the tests' I/O error */
+        return legacy_read_failed( ch, i, dir, "injected fault" );
+    errno = 0;
     if ( ( dp = opendir( dir ) ) == NULL )
-        return false;
+    {
+        if ( errno == ENOENT )
+            return LEGACY_READ_ABSENT;
+        return legacy_read_failed( ch, i, dir, strerror( errno ) );
+    }
     best[0] = '\0';
-    while ( ( ent = readdir( dp ) ) != NULL )
+    doubt[0] = '\0';           /* the newest snapshot that would not read */
+    for ( ;; )
     {
         const char *tag = NULL;
 
+        errno = 0;
+        if ( ( ent = readdir( dp ) ) == NULL )
+            break;
         if ( !snapshot_name_parse( ent->d_name, cap, NULL, &tag )
         ||   tag == NULL || strcmp( tag, "remort" ) != 0
         ||   strlen( ent->d_name ) >= sizeof(best) )
             continue;
         if ( !toc_path_join( path, sizeof(path), dir, "/", ent->d_name ) )
             continue;
-        if ( !legacy_snapshot_parse( path, NULL, &remorts, &cla, &released )
+        got = legacy_snapshot_parse( path, NULL, &remorts, &cla, &released );
+        if ( got == LEGACY_READ_FAILED )
+        {
+            if ( strcmp( ent->d_name, doubt ) > 0 )
+                toc_strlcpy( doubt, ent->d_name, sizeof(doubt) );
+            continue;
+        }
+        if ( got != LEGACY_READ_FOUND
         ||   remorts != i || cla != ch->pcdata->legacy_class[i] )
             continue;
         if ( strcmp( ent->d_name, best ) > 0 )
             toc_strlcpy( best, ent->d_name, sizeof(best) );
     }
+    if ( errno != 0 )
+    {
+        int err = errno;
+
+        closedir( dp );
+        return legacy_read_failed( ch, i, dir, strerror( err ) );
+    }
     closedir( dp );
+    /* One that would not read could have been this life's newest: only a
+       readable match newer than all of those settles it. */
+    if ( doubt[0] != '\0' && strcmp( best, doubt ) < 0 )
+        return legacy_read_failed( ch, i, doubt, "unreadable or cut short" );
     if ( best[0] == '\0' )
-        return false;
+        return LEGACY_READ_ABSENT;
     memset( pct, 0, sizeof(pct) );
     if ( !toc_path_join( path, sizeof(path), dir, "/", best ) )
-        return false;
-    if ( !legacy_snapshot_parse( path, pct, &remorts, &cla, &released ) )
-        return false;
+        return legacy_read_failed( ch, i, best, "path too long" );
+    got = legacy_snapshot_parse( path, pct, &remorts, &cla, &released );
+    if ( got != LEGACY_READ_FOUND )
+        return legacy_read_failed( ch, i, best, got == LEGACY_READ_ABSENT
+                                   ? "gone while being read" : "unreadable or cut short" );
     memcpy( ch->pcdata->legacy_pct[i], pct, sizeof(pct) );
     ch->pcdata->legacy_released[i] = released;
     {
@@ -494,35 +562,49 @@ static bool legacy_snapshot_read( CHAR_DATA *ch, int i )
                   ch->name, legacy_ordinal[i], best );
         log_string( buf );
     }
-    return true;
+    return LEGACY_READ_FOUND;
 }
 
-/* The record of life i, looked for once. */
-static void legacy_record_load( CHAR_DATA *ch, int i )
+/* The record of life i, looked for until it is found or known absent:
+   LEGACY_READ_FAILED leaves it unknown, to be read again. */
+static int legacy_record_load( CHAR_DATA *ch, int i )
 {
+    int got;
+
     if ( ch->pcdata->legacy_source[i] != LEGACY_SRC_NONE )
-        return;
-    if ( legacy_snapshot_read( ch, i ) )
+        return LEGACY_READ_FOUND;
+    got = legacy_snapshot_read( ch, i );
+    if ( got == LEGACY_READ_FOUND )
         ch->pcdata->legacy_source[i] = LEGACY_SRC_SNAPSHOT;
     else
     {
         memset( ch->pcdata->legacy_pct[i], 0, sizeof(ch->pcdata->legacy_pct[i]) );
-        ch->pcdata->legacy_source[i] = LEGACY_SRC_MISSING;
+        if ( got == LEGACY_READ_ABSENT )
+            ch->pcdata->legacy_source[i] = LEGACY_SRC_MISSING;
     }
+    return got;
 }
 
-/* What keeping sn from life i starts it at. */
-static int legacy_percent( CHAR_DATA *ch, int i, int sn )
+/* What keeping sn from life i starts it at, its record already looked
+   for: the floor while it is unknown or missing. */
+static int legacy_percent_known( const CHAR_DATA *ch, int i, int sn )
 {
     int pct;
 
-    legacy_record_load( ch, i );
-    if ( ch->pcdata->legacy_source[i] == LEGACY_SRC_MISSING )
+    if ( ch->pcdata->legacy_source[i] == LEGACY_SRC_MISSING
+    ||   ch->pcdata->legacy_source[i] == LEGACY_SRC_NONE )
         return LEGACY_DEFAULT_PCT;
     /* Never below the free grants' 20% (owner, 2026-12-01): a 0 is no
        record of practice -- never learned, or newer than the record. */
     pct = ch->pcdata->legacy_pct[i][sn];
     return URANGE( LEGACY_DEFAULT_PCT, pct, 100 );
+}
+
+/* What keeping sn from life i starts it at. */
+static int legacy_percent( CHAR_DATA *ch, int i, int sn )
+{
+    legacy_record_load( ch, i );
+    return legacy_percent_known( ch, i, sn );
 }
 
 
@@ -912,6 +994,7 @@ static void legacy_show_options( CHAR_DATA *ch, int i, const bool *learnable )
 {
     int opts[MAX_SKILL];
     int n, k, cls = ch->pcdata->legacy_class[i];
+    bool unread;
     char line[MAX_STRING_LENGTH];
     char title[MAX_INPUT_LENGTH];
     char what[MAX_INPUT_LENGTH];
@@ -922,14 +1005,20 @@ static void legacy_show_options( CHAR_DATA *ch, int i, const bool *learnable )
         send_to_char( "  Nothing: your present class can learn everything that life knew.\n\r", ch );
         return;
     }
+    unread = legacy_record_load( ch, i ) == LEGACY_READ_FAILED;
     for ( k = 0; k < n; k++ )
     {
         legacy_title( opts[k], title, sizeof(title) );
         legacy_describe( opts[k], what, sizeof(what) );
         snprintf( line, sizeof(line), "  %2d) %-20s level %2d  %3d%%  %s\n\r", k + 1, title,
-                  skill_table[opts[k]].skill_level[cls], legacy_percent( ch, i, opts[k] ), what );
+                  skill_table[opts[k]].skill_level[cls], legacy_percent_known( ch, i, opts[k] ),
+                  what );
         send_to_char( line, ch );
     }
+    if ( unread )
+        send_to_char( "  {0FThat life's record could not be read just now{00: these show the "
+                      "20% floor until\n\r  it can be.  It is read again before you keep "
+                      "anything.\n\r", ch );
 }
 
 static void legacy_life_heading( CHAR_DATA *ch, int i )
@@ -989,14 +1078,23 @@ static bool legacy_wiz_next( CHAR_DATA *ch, const bool *learnable )
     return false;
 }
 
-/* Keep sn from life i. */
-static void legacy_keep( CHAR_DATA *ch, int i, int sn )
+/* Keep sn from life i; false, keeping nothing, while that life's record
+   cannot be read (it is read again here, so CONFIRM again retries). */
+static bool legacy_keep( CHAR_DATA *ch, int i, int sn )
 {
     char buf[MAX_STRING_LENGTH];
     char title[MAX_INPUT_LENGTH];
-    int pct = legacy_percent( ch, i, sn );
+    int pct;
     int level = skill_table[sn].skill_level[ch->pcdata->legacy_class[i]];
 
+    if ( legacy_record_load( ch, i ) == LEGACY_READ_FAILED )
+    {
+        snprintf( buf, sizeof(buf), "Your %s life's record could not be read just now, so "
+                  "nothing is kept yet: CONFIRM again in a moment.\n\r", legacy_ordinal[i] );
+        send_to_char( buf, ch );
+        return false;
+    }
+    pct = legacy_percent_known( ch, i, sn );
     ch->pcdata->legacy_pick[i] = (sh_int) sn;
     if ( ch->pcdata->learned[sn] < pct )
         ch->pcdata->learned[sn] = (sh_int) pct;
@@ -1016,6 +1114,7 @@ static void legacy_keep( CHAR_DATA *ch, int i, int sn )
               class_table[ch->pcdata->legacy_class[i]].name, ch->pcdata->learned[sn] );
     log_string( buf );
     save_char_obj( ch );
+    return true;
 }
 
 /* The option in life i that word names: its number in the list, or its
@@ -1223,7 +1322,8 @@ bool legacy_wizard_takes( CHAR_DATA *ch, const char *line )
             legacy_wiz_off( ch );
             return true;
         }
-        legacy_keep( ch, ch->pcdata->legacy_wiz_life, sn );
+        if ( !legacy_keep( ch, ch->pcdata->legacy_wiz_life, sn ) )
+            return true;        /* the choice stands; CONFIRM retries */
         ch->pcdata->legacy_wiz_sn = 0;
         legacy_wiz_advance( ch );
         return true;

@@ -559,7 +559,11 @@ class ReviewSourceTests(unittest.TestCase):
                           body(skills, "static int skill_list_slot("))
 
     def test_a_kept_ability_never_starts_below_twenty(self) -> None:
-        pct = body(legacy(), "static int legacy_percent(")
+        # legacy_percent looks the record up; legacy_percent_known floors it
+        # (split so a record that cannot be read is never saved as missing).
+        self.assertIn("return legacy_percent_known( ch, i, sn );",
+                      body(legacy(), "static int legacy_percent("))
+        pct = body(legacy(), "static int legacy_percent_known(")
         self.assertIn("return URANGE( LEGACY_DEFAULT_PCT, pct, 100 );", pct)
         self.assertNotIn("LEGACY_MIN_PCT", legacy())
         self.assertIn("never\n    below 20%",
