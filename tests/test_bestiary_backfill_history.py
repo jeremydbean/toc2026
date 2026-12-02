@@ -364,5 +364,58 @@ class ShallowCloneTests(SyntheticTree):
         self.assertEqual(0, status, err)
 
 
+
+@unittest.skipUnless(shutil.which("git"), "git is required")
+class DeployKeyTests(unittest.TestCase):
+    """2026-12-02: the history fetch ran as toc without the state sync's
+    deploy key (toc-state-sync sets GIT_SSH_COMMAND from GIT_SSH_KEY in its
+    own environment, not in the clone's config), and GitHub refused it.
+    toc-deploy now passes GIT_SSH_KEY; the fetch builds its ssh from it."""
+
+    def setUp(self) -> None:
+        self.tmp = pathlib.Path(tempfile.mkdtemp())
+        self.repo = self.tmp / "clone"
+        subprocess.run(["git", "init", "-q", str(self.repo)], check=True, env=ENV)
+        self.key = self.tmp / "deploy_key"
+        self.key.write_text("not a real key\n")
+        self.saved = {k: os.environ.get(k) for k in ("GIT_SSH_KEY", "GIT_SSH_COMMAND")}
+
+    def tearDown(self) -> None:
+        for k, v in self.saved.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def env(self) -> dict:
+        return BACKFILL.FullHistory(self.repo)._env()
+
+    def test_the_sync_deploy_key_is_used(self) -> None:
+        os.environ.pop("GIT_SSH_COMMAND", None)
+        os.environ["GIT_SSH_KEY"] = str(self.key)
+        ssh = self.env()["GIT_SSH_COMMAND"]
+        self.assertIn("-i %s" % self.key, ssh)
+        self.assertIn("BatchMode=yes", ssh)
+        self.assertIn("IdentitiesOnly=yes", ssh)
+
+    def test_no_key_no_key_and_a_clone_setting_wins(self) -> None:
+        os.environ.pop("GIT_SSH_COMMAND", None)
+        os.environ.pop("GIT_SSH_KEY", None)
+        self.assertEqual(self.env()["GIT_SSH_COMMAND"], "ssh -o BatchMode=yes")
+        os.environ["GIT_SSH_KEY"] = str(self.tmp / "missing")
+        self.assertEqual(self.env()["GIT_SSH_COMMAND"], "ssh -o BatchMode=yes")
+        os.environ["GIT_SSH_KEY"] = str(self.key)
+        subprocess.run(["git", "-C", str(self.repo), "config", "core.sshCommand", "ssh -x"],
+                       check=True, env=ENV)
+        self.assertEqual(self.env()["GIT_SSH_COMMAND"], "ssh -x")
+
+    def test_toc_deploy_passes_the_key(self) -> None:
+        deploy = (ROOT / "deploy" / "windows-vm" / "toc-deploy").read_text()
+        start = deploy[deploy.index("start_bestiary_backfill() {"):]
+        start = start[:start.index("\n}\n")]
+        self.assertIn("/usr/local/sbin/toc-state-sync", start)
+        self.assertIn("-p Environment=GIT_SSH_KEY=", start)
+
 if __name__ == "__main__":
     unittest.main()

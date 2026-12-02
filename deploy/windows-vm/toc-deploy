@@ -216,8 +216,13 @@ start_bestiary_backfill() {
         # As toc, the state sync's user: its clone's remote and key work
         # without root holding any credential. The partial clone of the
         # log's history goes in the unit's own cache directory (toc's).
+        # The state sync's deploy key (its GIT_SSH_KEY default), so the
+        # history fetch can reach GitHub as toc-state-sync does.
+        _key=$(sed -n 's/^GIT_SSH_KEY="\${GIT_SSH_KEY:-\(.*\)}"$/\1/p' \
+            /usr/local/sbin/toc-state-sync 2>/dev/null | head -n 1)
         systemd-run --quiet --collect --unit=toc-bestiary-backfill \
             -p User=toc -p Group=toc -p CacheDirectory=toc-bestiary-backfill \
+            ${_key:+-p Environment=GIT_SSH_KEY=$_key} \
             -p Nice=19 -p IOSchedulingClass=idle -p RuntimeMaxSec=3600 \
             "$@" --history-dir /var/cache/toc-bestiary-backfill
     else

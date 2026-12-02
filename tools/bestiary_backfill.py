@@ -68,6 +68,7 @@ import argparse
 import gzip
 import hashlib
 import os
+import shlex
 import pathlib
 import shutil
 import signal
@@ -522,8 +523,17 @@ class FullHistory:
             ssh = git(self.repo, "config", "--get", "core.sshCommand").decode().strip()
         except subprocess.CalledProcessError:
             ssh = ""
+        key = env.get("GIT_SSH_KEY", "")
         if ssh:
             env["GIT_SSH_COMMAND"] = ssh
+        elif key and os.access(key, os.R_OK) and "GIT_SSH_COMMAND" not in env:
+            # The state sync's own deploy key: toc-state-sync sets
+            # GIT_SSH_COMMAND from GIT_SSH_KEY in its own environment, not in
+            # the clone's config, so without this the fetch had no key and
+            # GitHub refused it (2026-12-02, "could not be fetched").
+            env["GIT_SSH_COMMAND"] = (
+                "ssh -i %s -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new "
+                "-o BatchMode=yes -o ConnectTimeout=15" % shlex.quote(key))
         else:
             env.setdefault("GIT_SSH_COMMAND", "ssh -o BatchMode=yes")
         return env
