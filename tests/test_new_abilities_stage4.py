@@ -575,7 +575,7 @@ class ReviewSourceTests(unittest.TestCase):
                      "ACT_QUESTM", "vch->spec_fun != NULL", "pShop != NULL"):
             self.assertIn(flag, rooted)
         self.assertIn("if ( panic_rooted( vch ) )", body(mind(), "static void panic_flee("))
-        self.assertIn("!panic_rooted( panic[i] )",
+        self.assertIn("!panic_rooted( vch )",
                       body(src("abilities_hero.c"), "void round_effects_pulse("))
 
     def test_order_dominate_and_practice(self) -> None:
