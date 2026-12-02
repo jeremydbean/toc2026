@@ -473,5 +473,120 @@ class TuneResetTests(unittest.TestCase):
                 self.assertNotIn("timers", overrides.read_text())
 
 
+def state_files() -> list[str]:
+    sync = (ROOT / "deploy" / "windows-vm" / "toc-state-sync").read_text()
+    return re.search(r'STATE_FILES="([^"]*)"', sync).group(1).split()
+
+
+DUNGEON_STATE = ("area/dungeon_switch.txt", "area/dungeon_runs.txt")
+
+
+class StateSyncListTests(unittest.TestCase):
+    """15: backed up by the state sync, never deployed over, never a
+    trigger for CI, never copied into a test world."""
+
+    def test_synced_and_never_deployed(self) -> None:
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts" / "ci"))
+        import classify  # noqa: E402
+        files = state_files()
+        deploy = (ROOT / "deploy" / "windows-vm" / "toc-deploy").read_text()
+        runtime = deploy.split("runtime_txt=", 1)[1].split('"')[1].split()
+        auto = (ROOT / "deploy" / "windows-vm" / "toc-auto-deploy").read_text()
+        area_sync = (ROOT / "scripts" / "toc_sync_area.sh").read_text()
+        area_runtime = area_sync.split("runtime_txt=", 1)[1].split('"')[1].split()
+        workflow = (ROOT / ".github" / "workflows" / "validate.yml").read_text()
+        ignored = re.findall(r"- '([^']+)'",
+                             workflow[workflow.index("paths-ignore:"):
+                                      workflow.index("pull_request:")])
+        live = (ROOT / "tests" / "live_mud.py").read_text()
+        for path in DUNGEON_STATE:
+            name = path.split("/", 1)[1]
+            self.assertIn(path, files)
+            self.assertIn(name, runtime, "toc-deploy would copy git's over the host's")
+            self.assertIn(name, area_runtime, "toc_sync_area.sh would copy it")
+            self.assertIn(f":(exclude){path}", auto)
+            self.assertIn(path, ignored)
+            self.assertTrue(any(fnmatch.fnmatchcase(path, g) for g in classify.STATE_GLOBS))
+            self.assertIn(path, classify.DEPLOY_EXCLUDES)
+            self.assertIn(f'"{name}"', live)
+
+    @unittest.skipUnless(shutil.which("rsync"), "rsync is required")
+    def test_a_deploy_keeps_the_hosts_copies(self) -> None:
+        deploy = (ROOT / "deploy" / "windows-vm" / "toc-deploy").read_text()
+        head = deploy[deploy.index("runtime_txt="):]
+        head = head[:head.index('"', head.index('"') + 1) + 1]
+        fn = deploy[deploy.index("sync_code() {"):]
+        fn = fn[:fn.index("\n}\n") + 3]
+        area_sync = ROOT / "scripts" / "toc_sync_area.sh"
+        with tempfile.TemporaryDirectory() as tmp:
+            code, live = Path(tmp) / "code", Path(tmp) / "live"
+            for tree in (code, live):
+                (tree / "area").mkdir(parents=True)
+            (code / "area" / "dungeon_switch.txt").write_text("closed\n")
+            (code / "area" / "dungeon_runs.txt").write_text("next 2\n")
+            (code / "area" / "other.txt").write_text("code\n")
+            (code / "area" / "area.lst").write_text("$\n")
+            (live / "area" / "dungeon_switch.txt").write_text("open\n")
+            (live / "area" / "dungeon_runs.txt").write_text("next 9\nopen 8 1 1 0 10 3 5\n")
+            subprocess.run(["sh", "-eu", "-c", head + "\n" + fn + f'\nsync_code "{code}" "{live}"\n'],
+                           check=True)
+            self.assertEqual((live / "area" / "dungeon_switch.txt").read_text(), "open\n")
+            self.assertTrue((live / "area" / "dungeon_runs.txt").read_text().startswith("next 9"))
+            self.assertEqual((live / "area" / "other.txt").read_text(), "code\n")
+            # The area sync of the build tree does the same.
+            subprocess.run(["sh", str(area_sync), str(code / "area"), str(live / "area")],
+                           check=True, capture_output=True)
+            self.assertEqual((live / "area" / "dungeon_switch.txt").read_text(), "open\n")
+            self.assertTrue((live / "area" / "dungeon_runs.txt").read_text().startswith("next 9"))
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class RestoreTests(unittest.TestCase):
+    """15: what toc-state-sync copies -- an open run's journal and the
+    switch ON -- laid into a fresh world boots with the switch on, the run
+    closed as a crash, and the member's wait refunded at login."""
+
+    def test_a_restore_keeps_the_switch_and_the_journal(self) -> None:
+        with tempfile.TemporaryDirectory() as backup:
+            backup = Path(backup)
+            with LiveMud(clock="freeze", extra_env=ENV) as mud:
+                make(mud, "Zdvsstaff", Levl=70, Room=HALL)
+                make(mud, "Zdvsmort", Levl=12, Room=HALL)
+                with mud.connect() as staff, mud.connect() as mort:
+                    login(staff, "Zdvsstaff", PW)
+                    login(mort, "Zdvsmort", PW)
+                    staff.must("dungeon on", "OPEN")
+                    mort.must("dungeon start", "Mind the stairs")
+                    run = run_of(staff)
+                    mort.send("quit")
+                    self.assertTrue(mort.wait_closed())
+                # toc-state-sync's copy loop, as it runs on the host.
+                for path in state_files() + ["player/Zdvsmort", "player/Zdvsstaff"]:
+                    source = mud.root / path
+                    if source.is_file():
+                        (backup / path).parent.mkdir(parents=True, exist_ok=True)
+                        shutil.copy2(source, backup / path)
+            for path in DUNGEON_STATE:
+                self.assertTrue((backup / path).is_file(), path)
+            self.assertIn(f"open {run} ", (backup / "area" / "dungeon_runs.txt").read_text())
+            with LiveMud(clock="freeze", extra_env=ENV) as mud:
+                for path in state_files() + ["player/Zdvsmort", "player/Zdvsstaff"]:
+                    if (backup / path).is_file():
+                        shutil.copy2(backup / path, mud.root / path)
+                mud.restart()
+                ends = [row for row in (mud.root / "log" / "dungeons.tsv")
+                        .read_text(encoding="latin-1").splitlines()
+                        if f"\tend\trun={run}\t" in row]
+                self.assertEqual(len(ends), 1, ends)
+                self.assertIn("reason=crash", ends[0])
+                with mud.connect() as mort:
+                    login(mort, "Zdvsmort", PW)
+                    self.assertIn("lost when the world stopped", mort.transcript)
+                    # The switch is on (a mortal may start one) and the wait
+                    # is refunded (start_cooldown is the shipped 20 minutes).
+                    mort.must("dungeon start", "Mind the stairs")
+
+
 if __name__ == "__main__":
     unittest.main()

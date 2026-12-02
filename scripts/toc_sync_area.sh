@@ -62,7 +62,7 @@ fi
 
 runtime_txt="shutdown.txt ban.txt bugs.txt ideas.txt typos.txt notes.txt
              wizlist.txt offense.txt relics.txt not.txt
-             pkilldata.txt dpsboard.txt"
+             pkilldata.txt dpsboard.txt dungeon_switch.txt dungeon_runs.txt"
 for f in "$src"/*.txt; do
     [ -f "$f" ] || continue
     b=$(basename "$f")

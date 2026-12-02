@@ -71,6 +71,8 @@ on:
       - 'area/ban.txt'
       - 'area/dpsboard.txt'
       - 'area/dungeon/tuning.live.dat'
+      - 'area/dungeon_switch.txt'
+      - 'area/dungeon_runs.txt'
       - 'area/built/**'
   pull_request:
   # A full regression whatever changed: every night, and by hand.

@@ -76,11 +76,18 @@ export GIT_SSH_COMMAND="ssh -i $GIT_SSH_KEY -o IdentitiesOnly=yes -o StrictHostK
 # copy of their names. A restore without it brings the game back
 # with a blank plaque.
 STATE_DIRS="player gods heroes log"
+# The dungeons' switch and open-run journal (dungeon.c) are state too: a
+# restore without them came back with the dungeons closed and a run that
+# was open never closed as a crash, so its members' wait was never
+# refunded (review, 2026-12-02). Never deployed over (toc-deploy's and
+# toc_sync_area.sh's runtime_txt, toc-auto-deploy, validate.yml,
+# scripts/ci/classify.py).
 STATE_FILES="area/notes.txt area/bugs.txt area/ideas.txt area/typos.txt
              area/pkilldata.txt area/wizlist.txt
              area/offense.txt area/relics.txt area/not.txt area/ban.txt
              area/dpsboard.txt area/custom.are
-             area/dungeon/tuning.live.dat"
+             area/dungeon/tuning.live.dat
+             area/dungeon_switch.txt area/dungeon_runs.txt"
 # The player report files. REPORTS CLEAR renames one aside as
 # <file>.<stamp> rather than deleting it, and those archives are the only
 # record of what players reported -- so they are saved too, and a report
