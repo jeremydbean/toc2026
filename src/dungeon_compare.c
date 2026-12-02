@@ -906,7 +906,47 @@ static int dg_piece_cmp( const void *x, const void *y )
     return a->vnum - b->vnum;
 }
 
-/* The marks for every class, slot and level, from the world's gear. */
+/* The marks' tables back to empty: what a failed build leaves. */
+static void dg_clear_marks( void )
+{
+    memset( dg_median, 0, sizeof(dg_median) );
+    memset( dg_best, 0, sizeof(dg_best) );
+    memset( dg_median_vnum, 0, sizeof(dg_median_vnum) );
+    memset( dg_best_vnum, 0, sizeof(dg_best_vnum) );
+}
+
+/* Every allocation the build makes, so a test can refuse one:
+   TOC_DUNGEON_ALLOC_FAIL=N (tests only -- tests/test_dungeon_marks_alloc.py
+   holds that nothing that starts the game sets it) refuses the Nth since
+   boot, once. Read the first time. */
+static void *dg_alloc( void *old, size_t size, int had )
+{
+    static int fail_at = -1, count;
+
+    if ( fail_at < 0 )
+    {
+        const char *knob = getenv( "TOC_DUNGEON_ALLOC_FAIL" );
+
+        if ( knob == NULL || !parse_int( knob, 1, INT_MAX, &fail_at ) )
+            fail_at = 0;
+        else
+            bug( "dg_alloc: WARNING: TOC_DUNGEON_ALLOC_FAIL is set (tests only): "
+                 "the gear marks' allocation %d will be refused", fail_at );
+    }
+    if ( count < INT_MAX && ++count == fail_at )
+    {
+        if ( had < 0 )
+            bug( "dg_alloc: refused (TOC_DUNGEON_ALLOC_FAIL): the window", 0 );
+        else
+            bug( "dg_alloc: refused (TOC_DUNGEON_ALLOC_FAIL), growing from %d pieces", had );
+        return NULL;
+    }
+    return realloc( old, size );
+}
+
+/* The marks for every class, slot and level, from the world's gear. A
+   failed allocation leaves no marks and the cache unbuilt, so the next
+   use builds again (gear scaling reads 0 meanwhile: no scaling). */
 static void dg_build( void )
 {
     DG_PIECE *pieces[DG_MAX], *window;
@@ -915,15 +955,19 @@ static void dg_build( void )
     const DTUNE_TABLE *t = dungeon_tuning_table();
 
     dg_read_weights();
-    memset( dg_median, 0, sizeof(dg_median) );
-    memset( dg_best, 0, sizeof(dg_best) );
-    memset( dg_median_vnum, 0, sizeof(dg_median_vnum) );
-    memset( dg_best_vnum, 0, sizeof(dg_best_vnum) );
-    dg_built = true;
-    dg_built_hash = t != NULL ? dtune_hash( t ) : 0;
-    window = malloc( sizeof(DG_PIECE) * 4096 );
+    dg_clear_marks();
+    dg_built = false;
+    for ( g = 0; g < DG_MAX; g++ )
+    {
+        pieces[g] = NULL;
+        npieces[g] = cap[g] = 0;
+    }
+    window = dg_alloc( NULL, sizeof(DG_PIECE) * 4096, -1 );
     if ( window == NULL )
+    {
+        bug( "dg_build: out of memory for the window; no gear marks until the next use", 0 );
         return;
+    }
     for ( c = 0; c < MAX_CLASS; c++ )
     {
         if ( !dg_weights[c].known )
@@ -951,12 +995,26 @@ static void dg_build( void )
                     continue;
                 if ( npieces[g] == cap[g] )
                 {
-                    DG_PIECE *more = realloc( pieces[g], sizeof(DG_PIECE)
-                                              * (size_t) ( cap[g] = cap[g] * 2 + 64 ) );
+                    /* The room grows only once the memory is there: a
+                       refused realloc leaves the old block, and cap[g]
+                       still its size. */
+                    int want = cap[g] <= ( INT_MAX - 64 ) / 2 ? cap[g] * 2 + 64 : -1;
+                    DG_PIECE *more = want < 0 ? NULL
+                                   : dg_alloc( pieces[g], sizeof(DG_PIECE) * (size_t) want, cap[g] );
 
                     if ( more == NULL )
-                        continue;
+                    {
+                        int k;
+
+                        for ( k = 0; k < DG_MAX; k++ )
+                            free( pieces[k] );
+                        free( window );
+                        dg_clear_marks();
+                        bug( "dg_build: out of memory for the pieces; no gear marks until the next use", 0 );
+                        return;
+                    }
                     pieces[g] = more;
+                    cap[g] = want;
                 }
                 pieces[g][npieces[g]].level = p->level;
                 pieces[g][npieces[g]].vnum = p->vnum;
@@ -991,9 +1049,12 @@ static void dg_build( void )
                 dg_best_vnum[c][g][level] = window[n - 1].vnum;
             }
             free( pieces[g] );
+            pieces[g] = NULL;
         }
     }
     free( window );
+    dg_built = true;
+    dg_built_hash = t != NULL ? dtune_hash( t ) : 0;
 }
 
 /* Built the first time they are asked for (the world's resets are all in
