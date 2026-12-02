@@ -416,7 +416,15 @@ a fighter, and `tests/test_hyrule_boss_drops.py` measures both against the
 whole world. The extra pieces were sized by a solver against the Gear Finder
 at the top of each band: hitroll and damroll at about a twelfth of the level,
 hit points to reach roughly 8% over the best warrior piece (never past the
-test's ceiling), then mana to 6% over the best mage piece. The weapons gained
+test's ceiling), then mana to 6% over the best mage piece. When the Gear
+Finder's caster weights were corrected (2026-12-02, `wiki/gear-guide.md`:
+mana counts more, hp, hitroll and damroll less), sixteen pieces fell behind or
+tied the best mage piece of their slot and took more mana, back to about 6%
+over it (2 to 27 points; the generator's baselines now name the mage piece as
+well). Mana weighs nothing for a warrior, so the warrior measure did not move.
+A copy already in a player's hands gets the new figure too: worn gear's
+applies are read from the prototype (`equip_char`), not saved with the
+object. The weapons gained
 hitroll (Levels 1, 2, 5, 6 and 9 lost to carrier-levelled weapons the
 Gear Finder ranks) and mana (`BOSS_WEAPON_MANA`); the Heart Guards, armour
 alone until then, gained `HEART_GUARD_APPLIES`.

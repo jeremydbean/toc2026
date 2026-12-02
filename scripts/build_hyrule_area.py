@@ -953,6 +953,8 @@ class DropPiece:
     armour: int
     affects: tuple[tuple[str, int], ...]
     baseline: str           # the best piece it was measured against: score, name
+                            # (warrior); "; mage score name" where the caster's
+                            # best set the piece's mana (2026-12-02)
     lore: str
 
 
@@ -989,7 +991,8 @@ BOSS_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "24.75 some snakeskin boots",
                   "Wide, heavy boots made from the soles of the beast's own feet."),
         DropPiece("waist", "crescent buckled belt moon", "a crescent-buckled belt", 3,
-                  (("hitroll", 2), ("damroll", 2), ("hit points", 12)), "19.75 a quick sheathe",
+                  (("hitroll", 2), ("damroll", 2), ("hit points", 12)),
+                  "19.75 a quick sheathe; mage 13.05 an apron",
                   "A plain belt with a silver buckle shaped like the Moon's crescent."),
         DropPiece("finger", "smoke grey moonstone ring", "a smoke-grey moonstone ring", 3,
                   (("hitroll", 1), ("damroll", 1), ("save vs spell", -2), ("hit points", 6)),
@@ -1068,10 +1071,12 @@ BOSS_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "35.25 a dented tower shield",
                   "A curved plate of the great crab's shell, harder than any forged shield."),
         DropPiece("head", "dragon crested helm", "a dragon-crested helm", 13,
-                  (("hitroll", 1), ("damroll", 1), ("save vs spell", -2)), "32.5 a wolf helm",
+                  (("hitroll", 1), ("damroll", 1), ("save vs spell", -2)),
+                  "32.5 a wolf helm; mage 32.6 a golden mask",
                   "A full helm with a dragon's crest, the Dragon dungeon's own emblem."),
         DropPiece("finger", "unblinking eye ring", "an unblinking eye ring", 10,
-                  (("hitroll", 2), ("damroll", 2), ("save vs spell", -5)), "25.95 a sapphire ring",
+                  (("hitroll", 2), ("damroll", 2), ("save vs spell", -5)),
+                  "25.95 a sapphire ring; mage 24.0 a banded ring",
                   "A ring holding a tiny red lens that never closes."),
         DropPiece("feet", "pincer toed boots", "a pair of pincer-toed boots", 10,
                   (("hitroll", 3), ("damroll", 3), ("dexterity", 2)),
@@ -1085,17 +1090,18 @@ BOSS_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "Plate of the old dragon's darkened scales, each one scarred by a hundred fights."),
         DropPiece("head", "chipped horn crown", "a chipped-horn crown", 15,
                   (("hitroll", 2), ("damroll", 2), ("save vs spell", -8)),
-                  "46.0 an ancient Ranger Lord's Stetson",
+                  "46.0 an ancient Ranger Lord's Stetson;"
+                  " mage 49.0 the Silver Circlet of Concentration",
                   "A crown cut from the ancient Aquamentus's horn, chipped where blades struck it."),
         DropPiece("hands", "demonclaw gauntlets", "a pair of demonclaw gauntlets", 11,
                   (("hitroll", 4), ("damroll", 4), ("strength", 2)), "44.5 Gauntlets of Bravery",
                   "Heavy gauntlets with black claws for fingertips."),
         DropPiece("legs", "ancient scale greaves", "a pair of ancient-scale greaves", 15,
                   (("hitroll", 1), ("damroll", 1), ("hit points", 10)),
-                  "37.5 etched steel leggings",
+                  "37.5 etched steel leggings; mage 91.6 a pair of leather leggings",
                   "Greaves of scale gone almost black with age."),
         DropPiece("about", "demon wing cloak", "a demon-wing cloak", 15,
-                  (("dexterity", 4),), "31.5 an oiled cloak",
+                  (("dexterity", 4),), "31.5 an oiled cloak; mage 37.6 a mantle of seaweed",
                   "A cloak of leathery wing that folds itself about you when you stand still."),
     ),
     8: (
@@ -1122,7 +1128,8 @@ BOSS_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   (("hitroll", 4), ("damroll", 4), ("strength", 3)), "49.75 battle gloves",
                   "Gauntlets of black iron sized for a boar-king's hands, cinched to fit yours."),
         DropPiece("legs", "boar hide greaves", "a pair of boar-hide greaves", 19,
-                  (("hitroll", 1), ("damroll", 1), ("hit points", 7)), "44.5 some corduroys",
+                  (("hitroll", 1), ("damroll", 1), ("hit points", 7)),
+                  "44.5 some corduroys; mage 91.6 a pair of leather leggings",
                   "Greaves of coarse blue hide, bristling at every seam."),
         DropPiece("arms", "ganon arm plates", "Ganon's arm plates", 14,
                   (("hitroll", 5), ("damroll", 5), ("strength", 1)), "52.5 titanic arm plates",
@@ -1214,12 +1221,12 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "10.75 the Titanic Arm plates of Hercules",
                   "Sleeves bound round with living vine that tightens when you strike."),
         DropPiece("shield", "four petal shield", "a four-petal shield", 10,
-                  (("hitroll", 1), ("damroll", 1)),
-                  "13.2 Orcish Horde Shield",
+                  (("hitroll", 1), ("damroll", 1), ("mana", 3)),
+                  "13.2 Orcish Horde Shield; mage 11.25 the shield of defense",
                   "A round shield of four great petals, each one hard as horn."),
         DropPiece("waist", "manji cross sash", "a Manji-cross sash", 5,
-                  (("hitroll", 1), ("damroll", 1), ("hit points", 42)),
-                  "19.75 a quick sheathe",
+                  (("hitroll", 1), ("damroll", 1), ("hit points", 42), ("mana", 2)),
+                  "19.75 a quick sheathe; mage 13.05 an apron",
                   "A red sash embroidered with the turning four-armed cross of the Manji."),
     ),
     4: (
@@ -1266,8 +1273,8 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "27.95 a small round shield",
                   "A domed shield cut from the great urchin's shell, spines still at the rim."),
         DropPiece("waist", "sand hide belt", "a sand-hide belt", 8,
-                  (("hitroll", 2), ("damroll", 2), ("mana", 20)),
-                  "19.75 a quick sheathe",
+                  (("hitroll", 2), ("damroll", 2), ("mana", 23)),
+                  "19.75 a quick sheathe; mage 20.5 a purple sash",
                   "A broad belt of sandy lizard hide, cool however hot the day."),
         DropPiece("wrist", "lizard eye bracer", "a lizard's-eye bracer", 8,
                   (("hitroll", 2), ("damroll", 2), ("mana", 38)),
@@ -1276,12 +1283,12 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
     ),
     6: (
         DropPiece("body", "carapace cuirass gohma", "a carapace cuirass", 20,
-                  (("hitroll", 2), ("damroll", 2), ("mana", 9)),
-                  "66.65 some Black velvet robes",
+                  (("hitroll", 2), ("damroll", 2), ("mana", 16)),
+                  "66.65 some Black velvet robes; mage 65.8 some Indigo blue velvet robes",
                   "A cuirass of Gohma's shell, ridged and heavy and harder than steel."),
         DropPiece("legs", "crab leg greaves", "a pair of crab-leg greaves", 10,
-                  (("hitroll", 3), ("damroll", 3), ("mana", 115)),
-                  "37.5 etched steel leggings",
+                  (("hitroll", 3), ("damroll", 3), ("mana", 128)),
+                  "37.5 etched steel leggings; mage 91.6 a pair of leather leggings",
                   "Greaves of jointed shell from the great crab's own legs."),
         DropPiece("hands", "pincer gauntlets", "a pair of pincer gauntlets", 10,
                   (("hitroll", 3), ("damroll", 3), ("mana", 8)),
@@ -1296,8 +1303,8 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "30.0 a chimaera cloak",
                   "A cloak cut from the Dragon dungeon's own banner, its beast in faded gold."),
         DropPiece("waist", "eye clasped belt", "an eye-clasped belt", 10,
-                  (("hitroll", 1), ("damroll", 1), ("hit points", 18), ("mana", 10)),
-                  "19.75 a quick sheathe",
+                  (("hitroll", 1), ("damroll", 1), ("hit points", 18), ("mana", 14)),
+                  "19.75 a quick sheathe; mage 20.5 a purple sash",
                   "A belt fastened with a clasp shaped like a single staring eye."),
     ),
     7: (
@@ -1306,8 +1313,8 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "28.5 a pirate's ring",
                   "A ring of black horn carved from the ancient dragon's brow."),
         DropPiece("feet", "ashstride boots", "a pair of ashstride boots", 12,
-                  (("hitroll", 3), ("damroll", 3), ("mana", 15)),
-                  "33.25 a pair of mithril boots",
+                  (("hitroll", 3), ("damroll", 3), ("mana", 20)),
+                  "33.25 a pair of mithril boots; mage 23.15 some fishing sandals",
                   "Boots that leave no print, even in the soft ash of the Demon's halls."),
         DropPiece("arms", "dragonbone vambraces", "a pair of dragonbone vambraces", 12,
                   (("hitroll", 3), ("damroll", 3), ("mana", 9)),
@@ -1318,8 +1325,8 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "35.75 a shield of defense",
                   "A tall shield faced with dark scales, each the size of a hand."),
         DropPiece("waist", "bone link girdle", "a bone-link girdle", 12,
-                  (("hitroll", 1), ("damroll", 1), ("hit points", 8), ("mana", 8)),
-                  "19.75 a quick sheathe",
+                  (("hitroll", 1), ("damroll", 1), ("hit points", 8), ("mana", 14)),
+                  "19.75 a quick sheathe; mage 20.5 a purple sash",
                   "A girdle of linked dragon vertebrae that creaks as you breathe."),
         DropPiece("wrist", "ancient scale bracer", "an ancient-scale bracer", 12,
                   (("hitroll", 3), ("damroll", 3), ("hit points", 8), ("mana", 25)),
@@ -1336,8 +1343,9 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
                   "55.0 battle helmet",
                   "A great helm crowned with a mane of ash-grey bristle."),
         DropPiece("legs", "ashen greaves", "a pair of ashen greaves", 13,
-                  (("hitroll", 3), ("damroll", 3), ("mana", 100)),
-                  "44.5 a pair of Solgartian battle armor leggings",
+                  (("hitroll", 3), ("damroll", 3), ("mana", 118)),
+                  "44.5 a pair of Solgartian battle armor leggings;"
+                  " mage 91.6 a pair of leather leggings",
                   "Greaves of grey scale that smell faintly of a long-dead fire."),
         DropPiece("feet", "ember tread boots", "a pair of ember-tread boots", 13,
                   (("hitroll", 3), ("damroll", 3), ("mana", 35)),
@@ -1377,14 +1385,20 @@ BOSS_EXTRA_DROPS: dict[int, tuple[DropPiece, ...]] = {
 }
 
 # Mana for the first five pieces, by index, so a caster finds them as
-# good as a fighter does: sized to the Gear Finder's mage weights.
+# good as a fighter does: sized to the Gear Finder's mage weights. When
+# those weights were corrected (2026-12-02: a caster's gear buys casts, so
+# mana counts more and hp, hitroll and damroll less) the pieces that fell
+# behind the best caster piece of their slot (or tied with it) were given
+# just enough more mana to sit about 6% over it again, the margin the
+# extra pieces were first sized to (wiki/hyrule-area.md); mana weighs nothing
+# for a warrior, so the warrior measure is untouched.
 BOSS_DROP_MANA: dict[tuple[int, int], int] = {
-    (1, 0): 1, (1, 1): 9, (1, 3): 14, (1, 4): 6, (2, 2): 22, (2, 3): 11,
+    (1, 0): 1, (1, 1): 9, (1, 3): 14, (1, 4): 6, (2, 2): 22, (2, 3): 14,
     (2, 4): 3, (3, 1): 19, (3, 2): 20, (3, 3): 36, (4, 1): 5, (4, 2): 19,
     (4, 4): 3, (5, 0): 29, (5, 1): 13, (5, 2): 14, (5, 3): 17, (5, 4): 25,
-    (6, 0): 30, (6, 1): 28, (6, 2): 2, (6, 3): 13, (6, 4): 18, (7, 0): 69,
-    (7, 1): 11, (7, 2): 4, (7, 3): 89, (7, 4): 10, (8, 0): 79, (8, 1): 24,
-    (8, 2): 12, (8, 3): 30, (8, 4): 37, (9, 0): 15, (9, 1): 70, (9, 2): 32,
+    (6, 0): 30, (6, 1): 28, (6, 2): 12, (6, 3): 19, (6, 4): 18, (7, 0): 69,
+    (7, 1): 26, (7, 2): 4, (7, 3): 109, (7, 4): 14, (8, 0): 79, (8, 1): 24,
+    (8, 2): 12, (8, 3): 30, (8, 4): 37, (9, 0): 15, (9, 1): 97, (9, 2): 32,
     (9, 3): 18, (9, 4): 28,
 }
 

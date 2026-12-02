@@ -1963,43 +1963,47 @@ def websocket_origin_allowed(websocket: WebSocket) -> bool:
 # fighting/casting stat -- carry large ones.  The arithmetic then lands where
 # it should: an ordinary damage upgrade outranks an ordinary hp roll, but a
 # genuinely huge hp bump (say +150) still wins over a marginal damage gain.
-# Constitution only feeds hp for most classes, so it is weighted like hp --
-# except for the monk, whose unarmed damage keys off CON, so there it stays a
-# prime (damage) stat.  Weapon dice are scaled by the class's melee weight
-# below, so a weapon matters to a fighter and barely moves a caster.
+# Constitution only feeds hp for every class (the monk's fists scale with
+# level and skill, not CON), so it is weighted like hp.  A caster's spell
+# damage is set by level, not INT: gear buys a caster more casts (mana, and
+# INT/WIS for mana and practices at each level), not harder ones.  Backstab
+# multiplies the weapon's dice, never damroll.  (wiki/gear-guide.md has the
+# formulas; corrected 2026-12-02.)  Weapon dice are scaled by the class's
+# melee weight below, so a weapon matters to a fighter and barely moves a
+# caster.
 
 CLASS_WEIGHTS = {
     "mage": {
-        # Pure caster: spell damage rides on INT.
-        "intelligence": 3.0,      # Prime: spell damage / learning
+        # Pure caster: damage is set by level, so gear buys more casts.
+        "intelligence": 1.6,      # Prime: mana at each level, learning
+        "wisdom": 1.0,            # Practices and some mana at each level
+        "mana": 0.6,              # More casts; large magnitude -> modest per-point
         "save vs spell": 0.8,     # Resist enemy spells
-        "mana": 0.4,              # Large magnitude -> small per-point
-        "wisdom": 0.4,            # Some mana benefit
-        "dexterity": 0.3,         # Minimal AC benefit
-        "constitution": 0.25,     # Survivability (hp) only
-        "hit points": 0.12,       # Large magnitude -> small per-point
-        "hitroll": 0.2,           # Rarely melee
-        "damroll": 0.2,           # Rarely melee
+        "dexterity": 0.4,         # AC
+        "constitution": 0.35,     # Fewest hp of any class: hp matter
+        "hit points": 0.18,       # Large magnitude -> small per-point
+        "hitroll": 0.1,           # Spells use neither
+        "damroll": 0.1,           # Spells use neither
         "strength": 0.1,          # Carry capacity only
     },
     "cleric": {
-        # Prime WIS caster who can also swing a mace.
-        "wisdom": 3.0,            # Prime: cleric spells
-        "hitroll": 1.5,           # Melee damage
-        "damroll": 1.5,           # Melee damage
+        # Half caster, half mace: WIS, then mana, then the mace.
+        "wisdom": 2.5,            # Prime: practices, mana at each level
+        "hitroll": 1.5,           # Mace blows land
+        "damroll": 1.5,           # Every landed mace blow
         "strength": 0.8,          # Bonus hit/dam
         "save vs spell": 0.8,     # Resist debuffs
-        "mana": 0.4,              # Large magnitude -> small per-point
+        "mana": 0.5,              # More casts; large magnitude
         "dexterity": 0.3,         # AC benefit
         "intelligence": 0.3,      # Minor mana benefit
         "constitution": 0.25,     # Survivability (hp) only
         "hit points": 0.15,       # Large magnitude -> small per-point
     },
     "thief": {
-        # Melee DPS: hit/dam are multiplied by backstab.
+        # Melee DPS: backstab multiplies the weapon's DICE, never damroll.
         "hitroll": 4.0,           # Critical for backstab to land
-        "damroll": 4.0,           # Multiplied by backstab
-        "dexterity": 3.0,         # Prime: skills / dodge
+        "damroll": 3.0,           # Every other blow (not the stab's multiplier)
+        "dexterity": 3.0,         # Prime: AC, item count, resisting bash/trip
         "strength": 1.8,          # Bonus hit/dam
         "save vs spell": 0.4,     # Some spell resist
         "constitution": 0.3,      # Survivability (hp) only
@@ -2022,30 +2026,31 @@ CLASS_WEIGHTS = {
         "mana": 0.0,              # Warriors don't cast
     },
     "monk": {
-        # Unarmed fighter whose damage keys off CON, so CON stays a prime.
+        # Unarmed fighter: fists scale with level and skill, not CON.
         "hitroll": 4.0,           # Need to hit
-        "damroll": 4.0,           # Unarmed damage
-        "constitution": 2.5,      # Prime: unarmed damage (and hp)
+        "damroll": 4.0,           # Every fist blow
+        "dexterity": 2.0,         # Keeps blows off you: AC and dodge
         "strength": 1.8,          # Bonus hit/dam
-        "dexterity": 1.5,         # Dodge / AC
+        "constitution": 0.4,      # Prime stat, but it feeds hp, not fists
         "save vs spell": 0.4,     # Magic resist
         "hit points": 0.2,        # Large magnitude -> small per-point
+        "mana": 0.2,              # Iron skin and steel fist
         "wisdom": 0.3,            # Minor
         "intelligence": 0.2,      # Minor
-        "mana": 0.1,              # A few monk abilities use mana
     },
     "necromancer": {
-        # Dark caster: spell damage rides on INT.
-        "intelligence": 3.0,      # Prime: spell damage
+        # Dark caster: damage is set by level; no melee skills; undead fight
+        # with their own figures, so gear buys casts and survival.
+        "intelligence": 1.6,      # Prime: mana at each level, learning
+        "wisdom": 1.0,            # Practices and some mana at each level
+        "mana": 0.6,              # More casts
         "save vs spell": 0.8,     # Resist enemy magic
-        "mana": 0.4,              # Large magnitude -> small per-point
-        "wisdom": 0.4,            # Some mana benefit
-        "dexterity": 0.3,         # AC
-        "constitution": 0.25,     # Survivability (hp) only
-        "hit points": 0.15,       # Large magnitude -> small per-point
-        "hitroll": 0.3,           # Rarely melee
-        "damroll": 0.3,           # Rarely melee
-        "strength": 0.2,          # Minor
+        "dexterity": 0.4,         # AC
+        "constitution": 0.35,     # Few hp: hp matter
+        "hit points": 0.18,       # Large magnitude -> small per-point
+        "hitroll": 0.1,           # No melee skills
+        "damroll": 0.1,           # No melee skills
+        "strength": 0.1,          # Minor
     },
 }
 

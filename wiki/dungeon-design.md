@@ -1,11 +1,12 @@
 # Dungeons: Diablo-style random dungeons -- design (2026-12-01)
 
-**Status:** This is the owner-approved design for Times of Chaos's random dungeons, awaiting build. Nothing here is implemented yet. It brings together every owner ruling through 2026-12-01:
+**Status:** This is the owner-approved design for Times of Chaos's random dungeons, awaiting build. Nothing here is implemented yet. It brings together every owner ruling through 2026-12-02:
 - the command is DUNGEON, and delves pay ordinary quest points at every level, banking them while levelling
 - runs are large, rescale floor by floor, and give at most 5 levels a run
 - most XP comes from bosses, and ordinary enemies drop gear
 - heavy logging with live tuning
 - a sixth quality tier (epic), achievements, WoW-style names with ToC flavour, Diablo-style COMPARE, and gems with a jeweler
+- loot and gems aim at the class of the character they drop for (2026-12-02, section 5, "Aimed at the receiver's class")
 
 Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Measured figures come from the local log/ copies (progress.tsv, toc.log); the samples are small and mostly remorted characters.
 
@@ -41,7 +42,7 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 
 **Room numbers and memory.**
 - Reserve **40000-59999** for runtime rooms. No area file uses anything above vnum 32378.
-- Each run takes a 160-vnum slot, so **125 runs at once**. Templates go in **39800-39999** (200 vnums: 70 gems need the room) in a new `area/dungeon.are`: about 16 item templates, 70 gems, mob templates and the entrance hall.
+- Each run takes a 160-vnum slot, so **125 runs at once**. Templates go in **39800-39999** (200 vnums: 70 gems need the room) in a new `area/dungeon.are`: about 17 item templates (one is the monks' fist wraps), 70 gems, mob templates and the entrance hall.
 - Sizes measured by compiling `sizeof` against merc.h outside the tree: room 168 bytes, exit 40, character 1,080, object 296.
 - A room is about 0.8 KB with exits and description; only the current floor has enemies (about 30). That is about **150 KB per run**: about 19 MB in the worst case of 125 runs, about 1.5 MB for a typical 10.
 
@@ -112,9 +113,10 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 ## 4. Loot: six qualities, at the character's own level
 **Every drop is rolled at the member's level when it drops**, so it is always wearable and keeps pace as the floors rescale.
 
-**The ceiling at the item's level.** The best piece any mobile carries by reset for that slot and level (the 5- then 10-level window of `black_market_gear_for_level`, blackmarket.c:746-800).
-- Scored with `bm_gear_score` (blackmarket.c:338), filtered by `bm_sellable` (blackmarket.c:382). Weapons are also held to Hyrule's average-dice-plus-damroll rule (wiki/hyrule-area.md:403).
-- Built at boot like `bm_build_gear` (blackmarket.c:411); interpolated where a level has nothing in a slot.
+**The ceiling at the item's level, for the receiver's class.** The best piece any mobile carries by reset for that slot and level (the 5- then 10-level window of `black_market_gear_for_level`, blackmarket.c:746-800), **as the receiver's class sees it** (2026-12-02).
+- Scored with the Gear Finder's own model (`gear_item_score` and `CLASS_WEIGHTS`, webadmin/server.py) under the class the piece is rolled for, filtered by `bm_sellable` (blackmarket.c:382). `bm_gear_score` stays the black market's. Weapons are also held to Hyrule's average-dice-plus-damroll rule (wiki/hyrule-area.md:403).
+- Built at boot like `bm_build_gear` (blackmarket.c:411), one table per class (6 classes × 13 slots × 59 levels); interpolated where a level has nothing in a slot.
+- So every share below ("96-104% of the best item at that level") is measured for the class the piece is aimed at; see section 5, "Aimed at the receiver's class".
 
 **Personal and shared drops.** Ordinary enemies drop into their corpse for the group. Mini-boss, vault and boss drops are one roll per eligible member, tagged with `obj->owner`. Only the owner may take a personal drop until they pick it up; that needs a new clause next to `loot_refusal` (act_obj.c:154-200).
 
@@ -138,10 +140,10 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 - **Per Normal run per member:** about 1.4 rares, 0.28 epics (one every 3-4 runs) and 0.07 legendaries (one every ~14 runs, ~12 hours). The top tiers stay near the earlier targets; ordinary enemies yield about 11 items a run, mostly junk to magic.
 - **Consumables** are existing potions and scrolls chosen by level (cure light/serious/critical, heal at high levels, refresh, identify). Coin is the normal kill wealth (`black_market_kill_value`, blackmarket.c:263).
 - **Sale value stays low.** `cost` is 1 kill's worth for junk and common, 2 for magic, 4 for rare, 6 for epic and legendary. Shops price from cost (act_obj.c:5483).
-- **Affixes** are amounts scaled by item level, rolled at 60/80/90/95-100% of the level's value for magic/rare/epic/legendary, then trimmed to the base-roll ceiling.
-  - A legendary's power is detect invisible, detect hidden, infravision or fly, from level 20. Never haste or sanctuary.
+- **Affixes** are drawn by the receiver's class weights (section 5, "Aimed at the receiver's class") and are amounts scaled by item level, rolled at 60/80/90/95-100% of the level's value for magic/rare/epic/legendary, then trimmed to the base-roll ceiling.
+  - A legendary's power is detect invisible, detect hidden, infravision or fly, from level 20, chosen for the receiver's class (section 5, "Aimed at the receiver's class"). Never haste or sanctuary.
   - The clover's `CLOVER_RARE_STEP` (merc.h:5065) adds luck; 10 boss kills without a rare guarantee the next.
-- **Saving works without a format change.** About 16 affect-less templates (prototype affects apply on top, handler.c:536, 652).
+- **Saving works without a format change.** About 17 affect-less templates (prototype affects apply on top, handler.c:536, 652).
   - `fwrite_obj` saves names, flags, level, cost, values and every object affect (save.c:1903-1935, 1990-2010).
   - `fread_obj` rebuilds through `create_object(idx,-1)` (save.c:5750-5870).
 - **Three gotchas:**
@@ -149,12 +151,13 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
   - Set `level` afterwards, because creation caps it at 52 (db.c:4811).
   - `extra_flags2` is never saved per object, so it must come from the template.
 - **Enchanting is refused.** ENCHANT WEAPON/ARMOR on dungeon items would add random affects past the ceiling (magic.c:~2700-2960), so it is refused with a line of its own.
-- **Binding.** Legendary and epic items bind on pickup: NODROP plus a check like `hyrule_bound_object` (hyrule.c:748), so remove curse cannot unbind them (magic.c:4739-4806). Rare and below trade freely.
-- **History line.** An extra description with keyword `provenance`: finder, run, floor, date and serial (`ExDe`, save.c:2018).
+- **Binding.** Legendary and epic items bind on pickup: NODROP plus a check like `hyrule_bound_object` (hyrule.c:748), so remove curse cannot unbind them (magic.c:4739-4806). Rare and below trade freely. Because they bind, epics and legendaries are always aimed wholly at their receiver; only rare and below can be rolled for another class (section 5, "Aimed at the receiver's class").
+- **What a piece was aimed at** is part of its history line (below): "made for a thief". SOCKET's check and COMPARE's ceiling line read it.
+- **History line.** An extra description with keyword `provenance`: finder, run, floor, date, serial and the class it was made for (`ExDe`, save.c:2018).
 
 **Names: WoW's style, ToC's words.** Word pools live in `area/dungeon/names/` and every name is kept to 36 characters or fewer.
 - `quality.dat`: junk prefixes (Battleworn, Rusted, Frayed, Cracked, Moth-eaten) and common prefixes (Fine, Sturdy, Sound, Plain).
-- `affixes.dat`: each line is `prefix|suffix word slots apply min@1 max@59`.
+- `affixes.dat`: each line is `prefix|suffix word slots apply min@1 max@59 war thf monk cle mage necro`, the last six the class weights (section 5, "Aimed at the receiver's class").
   - Magic prefixes: Grim (damroll), Keen (hitroll), Stout (hit points), Arcane (mana), Warding (armour), Lucky (saves), Superior, Champion's.
   - Stat suffixes: of the Bear (str), Fox (dex), Owl (wis), Sage (int), Ox (con), Boar (str+con), Hawk (dex+hit), the Oak (hit points).
   - ToC suffixes: of Devota (wis+mana), Draga (damroll), Branani (saves), Elestair (mana), Breas (hit points+armour), Valhalla (hit+dam), Mahn-Tor (frost), the Abyss (vampiric), the Wastes (flaming). Devota, Draga, Branani and Elestair are Dresden's gods; Breas has a temple statue; Mahn-Tor, Valhalla, the Abyss and the Ashen Wastes are areas.
@@ -196,14 +199,18 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 | Sapphire | hitroll ⌈u/2⌉; frost from perfect | mana 5u | intelligence (as ruby) |
 | Emerald | hitroll ⌈u/2⌉ | dexterity (as ruby) | dexterity |
 | Topaz | damroll ⌈u/3⌉; flaming from perfect | saves -⌈u/2⌉ | wisdom |
-| Amethyst | hit+dam ⌈u/3⌉ each | armour -2u | constitution |
-| Diamond | hitroll ⌈u/2⌉ | all saves -⌈u/3⌉ | mana 4u |
+| Amethyst | hit+dam ⌈u/3⌉ each (also in fist wraps, below) | armour -2u | constitution |
+| Diamond | mana 4u (was hitroll ⌈u/2⌉; 2026-12-02) | all saves -⌈u/3⌉ | mana 4u |
 | Gloomstone | damroll ⌈u/2⌉; vampiric from Devotan | hit points 3u | saves -⌈u/2⌉ |
 
+Two rows changed with the owner's ruling of 2026-12-02 (below), so that every class has a stone worth socketing in every slot it uses:
+- **Diamond in a weapon gives mana 4u**, not hitroll. Every weapon row was hitroll or damroll, which a mage or necromancer weighs at a tenth (wiki/gear-guide.md: spells use neither), so a caster's dagger had no useful gem; hitroll in a weapon is still sapphire's and emerald's. A diamond is now the casters' stone in weapons and jewellery, as the sapphire is in armour.
+- **Fist wraps take a gem's weapon row.** Monks do not wield (bare hands outdo any weapon's dice, and STEEL FIST forbids one), so they could never use a weapon row. The hands piece a monk gets in place of a weapon is a fist wraps template with a weapon's socket count, and any gem in it gives its weapon row: an amethyst's hit+dam ⌈u/3⌉ each is the monks' best gem there. Anyone may wear fist wraps; they are scored as a weapon-socket piece for whoever wears them, so the ceiling still holds.
+
 **Staying under the ceiling.**
-- Each quality's share includes gems. The base roll leaves room for them (the base-roll column in section 4).
+- Each quality's share includes gems, measured for the class the piece was made for. The base roll leaves room for them (the base-roll column in section 4).
 - Gem values are sized so that a full set of the best grade allowed at the item's level adds about 6% of the ceiling.
-- SOCKET checks the total with `bm_gear_score` and refuses only an edge case ("this stone would overwhelm the piece").
+- SOCKET checks the total with the Gear Finder's score under the class the piece was made for (its history line; the socketer's class for a piece without one) and refuses only an edge case ("this stone would overwhelm the piece").
 - **A fully gemmed legendary is at most 104%.** Hyrule's guardian pieces (≥105%, wiki/hyrule-area.md:1068) and the Master Sword stay on top.
 
 **Saving works without a format change.** A socket is an object affect of a new non-player skill `socket`, added the way empower/titanic/petrify were (const.c:3857, db.c:233). Its index must not be 0, because `fread_obj` drops an `AffD` with sn 0 (save.c:5845).
@@ -215,6 +222,7 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 
 **Where gems come from.**
 - 1.5% from each ordinary enemy kill, 15% per mini-boss member roll, 25% per vault roll, and one guaranteed per member from the boss.
+- The type is weighted to the receiver's class ("Aimed at the receiver's class", below); the boss's guaranteed gem is always one of that class's types.
 - **Drops stay low; combining is how you climb.** A drop is at most two grades below the highest grade the floor's level allows (level 5-17: chipped or flawed; 18-29: flawed to clear; 30-41: cut to perfect; 42-53: clear to radiant; 54-59: flawless to brilliant), weighted toward the lowest. Exalted and Devotan never drop: they are made only by combining, as Diablo's top gems are.
 - Not from the wider world in the MVP.
 
@@ -228,7 +236,7 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
   - Rare: 1 gem, coin worth 3 kills.
   - Epic: 2 gems, coin worth 5 kills.
   - Legendary: 3 gems, one of them a grade higher, coin worth 8 kills.
-  - Gem grade: the grade a drop at the item's level would roll (never exalted or Devotan, which stay combine-only); type at random, or the type of a gem already socketed.
+  - Gem grade: the grade a drop at the item's level would roll (never exalted or Devotan, which stay combine-only). Type: the type of a gem already socketed, or else drawn from the **salvager's** class table ("Aimed at the receiver's class", below), with the same 30% chance of any type; a bound epic or legendary's gems come from the salvager's table only.
   - Asks to confirm for epic and legendary (`SALVAGE <item> CONFIRM`), and logs every salvage in the dungeon summary log.
 - **Junk, common and magic items** salvage for coin only (owner ruling, 2026-12-01: "let the salvage just do the coin for you"): the same coin a shop would pay (their cost, section 4), so no trip to a shop is needed. Shops still buy them too.
 - `SALVAGE ALL <junk|common|magic|rare>` salvages every carried (not worn) item of that quality and lower in one go, with a total ("12 items: 340 gold and 2 flawed gems"). Never epic or legendary in bulk; those are one at a time with CONFIRM. Items with gems socketed give the gems back first.
@@ -242,6 +250,77 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 - A gem's sale value is one kill's worth per grade.
 
 **MVP or later.** Sockets, gem drops, SOCKET, UNSOCKET, swapping, COMBINE and GEMS go in the MVP: combining is how gems climb, so it is part of the core loop. ADD SOCKET, the gem shop and the gem achievements beyond the first come in phase 2, tuned from the first weeks' drop logs.
+
+### Aimed at the receiver's class
+**Owner ruling (2026-12-02): loot and gems aim at the receiver's class.** "Tweak the random statted gear and jewels to all target the different classes", using each class's focus in wiki/gear-guide.md ("What each class should look for"). And, because epics and legendaries bind on pickup, "the best legendary and such should best target them". Every roll below is made for **the member it drops for** (for a shared drop from an ordinary enemy, the member whose kill it was), and logged with that class.
+
+**Bound tiers are aimed wholly; tradeable tiers mostly.**
+
+| Quality | Made for the receiver's class | Made for another class (a trade good) |
+|---|---|---|
+| Junk, common, magic, rare | 90% | 10%: one of the other five classes at random, and the whole roll (base, affixes, sockets, ceiling) is that class's, so it is a good piece for someone else |
+| Epic, legendary (bind on pickup) | **100%**: the receiver's class weights, a base the class uses (never a weapon for a monk), affixes from its column only, its legendary power, its gem types, its ceiling | never |
+
+The off-class share is `aim.offclass` in tuning.dat, applied only to the tradeable tiers: bound pieces could never reach the class they would suit, so they never roll for one. A remort changes class; a bound piece keeps the aim of the life that earned it, and SALVAGE turns it into gems drawn for the new class.
+
+**Scoring and ceilings use the receiver's class.**
+- The weights are the Gear Finder's `CLASS_WEIGHTS` (webadmin/server.py, corrected 2026-12-02 from the gear guide), copied into tuning.dat as `weights.<class>` rows; a test holds the two equal, so the website, COMPARE's ceiling line and the dungeon agree on what "best" means.
+- The ceiling table is per class (section 4). "96-104% of the best item at that level" means 96-104% of the best piece **that class** could wear in that slot, by that class's weights. The trim to the ceiling removes the affixes that class weighs least first.
+- The 6% gem allowance (section 5) is measured with the class's own best stone at the best grade allowed.
+
+**Item bases.** A slot is chosen as now, then the base:
+
+| Class | Weapon bases (weapon skill levels, const.c:3287-3353) | Slot changes |
+|---|---|---|
+| Warrior | sword 30, axe 20, polearm 15 (two-handed often), mace 10, flail 10, spear 10, whip 5 | none |
+| Thief | dagger 75, sword 15, whip 10. A thief's dagger rolls its dice in the top third of the base's range, and the trim to the ceiling takes damroll before dice: **the dagger's dice are the stab** | shields half as often (dual wield wants a second dagger) |
+| Cleric | mace 70, flail 30 | none |
+| Mage, necromancer | dagger only | weapons half as often (a dagger is a stat stick: its affixes and a diamond, not its dice) |
+| Monk | **never a weapon** | the weapon roll becomes hands (60, the fist wraps) or arms (40), with a weapon's socket count |
+
+**Affix weights.** `affixes.dat` gains a column per class: 6 favoured, 3 normal, 1 rare, 0 never. Weapon-flag suffixes only roll on weapons.
+
+| Affix (apply) | Warrior | Thief | Monk | Cleric | Mage | Necro |
+|---|---|---|---|---|---|---|
+| Grim (damroll), of Draga (damroll) | 6 | 3 | 6 | 3 | 1 | 0 |
+| Keen (hitroll) | 6 | 6 | 6 | 3 | 1 | 0 |
+| of Valhalla (hit+dam) | 6 | 6 | 6 | 3 | 0 | 0 |
+| of the Hawk (dex+hit) | 3 | 6 | 6 | 1 | 0 | 0 |
+| of the Fox (dex) | 1 | 6 | 6 | 1 | 1 | 1 |
+| of the Bear (str) | 6 | 3 | 3 | 3 | 0 | 0 |
+| of the Boar (str+con) | 3 | 1 | 1 | 1 | 0 | 0 |
+| Stout, of the Oak (hit points) | 3 | 1 | 3 | 3 | 3 | 3 |
+| Warding (armour), of Breas (hp+armour) | 3 | 3 | 6 | 3 | 3 | 3 |
+| Lucky, of Branani (saves) | 1 | 1 | 1 | 3 | 6 | 6 |
+| Arcane, of Elestair (mana) | 0 | 0 | 1 | 6 | 6 | 6 |
+| of Devota (wis+mana) | 0 | 0 | 1 | 6 | 6 | 6 |
+| of the Owl (wis) | 0 | 0 | 1 | 6 | 3 | 3 |
+| of the Sage (int) | 0 | 0 | 0 | 1 | 6 | 6 |
+| of the Ox (con) | 1 | 1 | 1 | 1 | 3 | 3 |
+| of Mahn-Tor (frost), of the Abyss (vampiric), of the Wastes (flaming); weapons | 3 | 3 | none | 1 | 0 | 0 |
+| Superior, Champion's (quality words) | 3 | 3 | 3 | 3 | 3 | 3 |
+
+Why, from the gear guide: casters' damage is set by level and skill, so their gear buys casts and survival (mana, INT, WIS, saves, hp, AC), and hitroll and damroll are near worthless to a mage and useless to a necromancer, who has no melee skills. Clerics are half casters with a mace: WIS and mana, then hitroll and damroll. Thieves want DEX and the hitroll that lands the stab, and damroll less, since backstab multiplies dice and never damroll. Warriors want STR, hitroll, damroll and hp. Monks want hitroll, damroll (both count on every fist blow), DEX and AC; CON feeds only their hit points. A 0 never rolls for that class; a piece made for another class (the 10%) uses that class's column.
+
+**Gems aimed by class.** The best stone for each class in each place, by its Gear Finder weights at the perfect grade (u = 6; the first choice holds at every grade, except that ring stats give nothing below flawless):
+
+| Class | Weapon (fist wraps for a monk) | Armour | Ring, amulet, bracer | Drop and salvage type weights |
+|---|---|---|---|---|
+| Warrior | amethyst (16), then ruby, sapphire, gloomstone (12) | amethyst (12), then ruby (4.8) | ruby (strength), gloomstone below flawless | amethyst 35, ruby 35, gloomstone 15, emerald 15 |
+| Thief | amethyst (14), then emerald, sapphire (12) | amethyst (12), then ruby | emerald (dexterity) | emerald 40, amethyst 35, gloomstone 15, ruby 10 |
+| Monk | amethyst in fist wraps (16) | amethyst (12), then sapphire | diamond (mana for IRON SKIN), emerald | amethyst 50, emerald 25, ruby 15, diamond 10 |
+| Cleric | diamond (12), then amethyst (6) | sapphire (15), then amethyst | diamond, then topaz (wisdom) | sapphire 30, diamond 30, topaz 20, amethyst 20 |
+| Mage | diamond (14.4) | sapphire (18), then amethyst | diamond, then gloomstone (saves) | sapphire 40, diamond 40, amethyst 10, topaz 10 |
+| Necromancer | diamond (14.4) | sapphire (18), then amethyst | diamond, then gloomstone | sapphire 40, diamond 35, gloomstone 15, amethyst 10 |
+
+- **A drop's type:** 70% from the receiver's class weights above, 30% any of the seven evenly (`aim.gem`), so every type still turns up and gems trade. The boss's guaranteed gem, and the gems of a bound piece's salvage, use the class weights only.
+- **Salvage** draws types the same way for the salvager's class (section 5, SALVAGE); a socketed gem still comes back as itself.
+- **The shop** keeps every type (chipped and flawed), for anyone who wants another.
+- Before the two row changes above, a caster had no useful weapon gem (every weapon row scored under 1 for a mage) and a monk could use no weapon row at all. Topaz and emerald stay weak outside the cleric's and thief's jewellery; the phase 4 report (per class, which types are socketed and which are salvaged or sold) decides whether to re-row them.
+
+**Legendary powers by class** (from level 20; never haste or sanctuary): warrior fly or infravision; thief detect hidden or infravision; monk fly or detect hidden; cleric detect invisible or fly; mage detect invisible or detect hidden; necromancer infravision or detect invisible. Even odds within the pair.
+
+**Achievements** are unchanged: none counts by class. **Logging** (section 9) records the aim on every `loot` and `gem` row, and the report checks it.
 
 ## 6. Diablo-style comparison
 **Reused from gear_compare.c:**
@@ -339,8 +418,8 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 | `mob` | id, template, source vnum, role, level, hp, damage, affixes |
 | `fight` | start/end ms, rounds; per participant: dealt, taken, healed, mana, top 8 skills/spells; flees; outcome |
 | `death` | uid, cause, killer, the last 10 rounds of hp, room |
-| `loot` | serial or vnum, source, owner, quality, item level, slot, sockets, score, ceiling, ratio, affixes, name |
-| `gem` | grade, type, source, owner |
+| `loot` | serial or vnum, source, owner, owner's class, aim (the class it was made for), offclass (0/1), quality, item level, slot, base, sockets, score, ceiling and ratio (both for the aim's class), affixes, name |
+| `gem` | grade, type, source, owner, owner's class, aimed (0 for the 30% any-type roll) |
 | `item` | serial, then pickup/drop/give/sell/sac/wear |
 | `floor` | enter and clear ms, kills, XP and level fraction per uid, quest points per uid |
 | `xp-cut` | uid, amount cut by the cap or the taper |
@@ -357,6 +436,7 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
   - hero XP a run off 7,250 by more than 15%
   - more than 0.3 deaths per run, or wipes over 15%
   - quality or gem rates off target by more than 3 standard deviations
+  - per class: the share of tradeable drops made for the receiver off 90%, any bound drop not made for its receiver, a ratio outside its quality's share for the aim's class, or a gem type socketed by a class whose table never names it
   - quest points an hour off target by more than 15%
   - boss fights outside 8-30 rounds
   - floor time outside 0.5-1.5× its target
@@ -364,7 +444,7 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 
 **Tuning without code: `area/dungeon/tuning.dat`.**
 ```
-version 10
+version 11
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
@@ -395,7 +475,30 @@ qp.below50        per_level 105 remort 0.71
 qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
 timers            start_cooldown 20 limit_normal 90 limit_hard 110 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
+weights.warrior     hitroll 4 damroll 4 str 2.5 dex 1 saves 0.4 con 0.3 hp 0.2 wis 0.1 int 0.1 mana 0
+weights.thief       hitroll 4 damroll 3 dex 3 str 1.8 saves 0.4 con 0.3 hp 0.2 int 0.2 wis 0.2 mana 0
+weights.monk        hitroll 4 damroll 4 dex 2 str 1.8 con 0.4 saves 0.4 wis 0.3 hp 0.2 mana 0.2 int 0.2
+weights.cleric      wis 2.5 hitroll 1.5 damroll 1.5 str 0.8 saves 0.8 mana 0.5 dex 0.3 int 0.3 con 0.25 hp 0.15
+weights.mage        int 1.6 wis 1 saves 0.8 mana 0.6 dex 0.4 con 0.35 hp 0.18 hitroll 0.1 damroll 0.1 str 0.1
+weights.necromancer int 1.6 wis 1 saves 0.8 mana 0.6 dex 0.4 con 0.35 hp 0.18 hitroll 0.1 damroll 0.1 str 0.1
+weights.all         armour 1 weapon_dice 0.5x_damroll
+aim.offclass        junk 10 common 10 magic 10 rare 10 epic 0 legendary 0
+aim.gem             class 70 any 30 boss_class 100 bound_salvage_class 100
+aim.gem.warrior     amethyst 35 ruby 35 gloomstone 15 emerald 15
+aim.gem.thief       emerald 40 amethyst 35 gloomstone 15 ruby 10
+aim.gem.monk        amethyst 50 emerald 25 ruby 15 diamond 10
+aim.gem.cleric      sapphire 30 diamond 30 topaz 20 amethyst 20
+aim.gem.mage        sapphire 40 diamond 40 amethyst 10 topaz 10
+aim.gem.necromancer sapphire 40 diamond 35 gloomstone 15 amethyst 10
+aim.base.warrior    sword 30 axe 20 polearm 15 mace 10 flail 10 spear 10 whip 5
+aim.base.thief      dagger 75 sword 15 whip 10 dagger_dice_top 33 shield 0.5
+aim.base.cleric     mace 70 flail 30
+aim.base.mage       dagger 100 weapon 0.5
+aim.base.necromancer dagger 100 weapon 0.5
+aim.base.monk       weapon 0 hands 60 arms 40
+aim.power           warrior fly infravision  thief detect_hidden infravision  monk fly detect_hidden  cleric detect_invis fly  mage detect_invis detect_hidden  necromancer infravision detect_invis
 ```
+- The `weights.*` rows mirror `CLASS_WEIGHTS` in webadmin/server.py, and a test holds the shipped file equal to it; change both together. Affix weights per class live in `affixes.dat`'s class columns, not here.
 - **`DUNGEON RELOAD`** checks every range and rejects the whole file on any error, keeping the old table. Runs already going keep their table; the reload is logged (who, old and new, each changed key) and goes to WIZINFO.
 - **`DUNGEON TUNE <key> <value>`** makes a logged in-memory experiment (version `10+t1`); `TUNE SHOW` prints the diff for tuning.dat.
 - **`DUNGEON SIMULATE <run|seed> [level] [mode]`** rebuilds a run from its seed under the current tuning without creating rooms. `dungeon_report.py simulate --runs N` boots a test server like tools/hyrule_playtest and compares tunings.
@@ -425,13 +528,14 @@ band              width 5 width_low 3 min_level 5
 - **[RISK] Below 50 the cap holds dungeons to 24-61% of the best spots.** If it feels slow, raise `xp.cap.levels` and `xp.run.levels` together.
 - **[RISK] Thin samples.** The best spots in 40-49 rest on one area; the first-life levelling time is unmeasured. The report tool rechecks within days.
 - **[RISK] Loot and gem volume.** Watch inventory clutter, sale income and gem inflation.
-- **[RISK] Top-tier strength.** Epics and legendaries are bound; legendaries reach at most 104% with gems.
+- **[RISK] Top-tier strength.** Epics and legendaries are bound; legendaries reach at most 104% with gems, for the class they were made for.
+- **[RISK] Aim and remorts.** A bound piece stays aimed at the class of the life that earned it; after a remort it is salvage. Off-class trade goods are only 10% of tradeable drops, so the market for a rare class's rares may stay thin; `aim.offclass` is the lever.
 
 ## 12. Build plan
 | Phase | Scope | Size |
 |---|---|---|
 | 0 | `dungeon.are` templates (items, 70 gems, mobs, hall), crypt theme, name pools, `affixes.dat`, `gems.dat`, `tuning.dat`, test scaffolds | ~2 days |
-| 1 (MVP) | **Dungeon core (`src/dungeon.c`):** the DUNGEON commands, levels 5-59, Normal mode with features, floors generated on arrival, one-way stairs, collapse, saved-room and corpse fixes. **Loot (`dungeon_loot.c`):** six qualities, affixes, names, ceilings, provenance, binding, ordinary-enemy drops, consumables, sockets, gem drops, the enchant refusal. **Jeweler (`jeweler.c`):** SOCKET and UNSOCKET. **Compare (`dungeon_compare.c`):** tooltip, Diablo compare, one-liners, colour-off and screenreader modes. **Progression:** XP weights, taper and the 5-level cap; quest points per level below 50 and per floor at 50+ with the cap; the first-tier achievements. **Logging and tuning:** all of section 9 (`dungeonlog.c`, tools/dungeon_report.py). **Tests:** reachability across 1,000 seeds; item, socket and gem save and reload; collapse with corpses; reboot inside; ceilings at levels 10/30/50 with a full set of gems against the Gear Finder; the cap with taper; floor rescaling; loot never above the owner's level; COMPARE output in all three modes; reload rejecting a bad file; a seed reproducing its layout | ~4,200 lines C, ~800 lines Python, hooks in save.c, fight.c, quest.c, achievements.c, act_obj.c, act_info.c, gear_compare.c, magic.c and toc-state-sync |
+| 1 (MVP) | **Dungeon core (`src/dungeon.c`):** the DUNGEON commands, levels 5-59, Normal mode with features, floors generated on arrival, one-way stairs, collapse, saved-room and corpse fixes. **Loot (`dungeon_loot.c`):** six qualities, affixes, names, ceilings, provenance, binding, ordinary-enemy drops, consumables, sockets, gem drops, the enchant refusal. **Jeweler (`jeweler.c`):** SOCKET and UNSOCKET. **Compare (`dungeon_compare.c`):** tooltip, Diablo compare, one-liners, colour-off and screenreader modes. **Progression:** XP weights, taper and the 5-level cap; quest points per level below 50 and per floor at 50+ with the cap; the first-tier achievements. **Logging and tuning:** all of section 9 (`dungeonlog.c`, tools/dungeon_report.py). **Tests:** reachability across 1,000 seeds; item, socket and gem save and reload; collapse with corpses; reboot inside; ceilings at levels 10/30/50 with a full set of gems against the Gear Finder, for every class; bound drops always made for their receiver and never a weapon for a monk; tuning.dat's weights equal to `CLASS_WEIGHTS`; the cap with taper; floor rescaling; loot never above the owner's level; COMPARE output in all three modes; reload rejecting a bad file; a seed reproducing its layout | ~4,200 lines C, ~800 lines Python, hooks in save.c, fight.c, quest.c, achievements.c, act_obj.c, act_info.c, gear_compare.c, magic.c and toc-state-sync |
 | 2 | Hard mode, 4 more themes, boss affixes, party scaling, COMBINE, ADD SOCKET, the gem shop, the remaining achievements | ~1,300 lines + data |
 | 3 | Town portal, GMCP maps and items, Oracle, web admin page | ~600 lines |
 | 4 | Retune after 1-2 weeks with the report tool | tuning.dat only |
@@ -451,3 +555,4 @@ band              width 5 width_low 3 min_level 5
 12. Diablo-style COMPARE for dungeon items only, built on gear_compare's scores, with plain-word and screenreader modes. Existing COMPARE users see no change.
 13. Detailed run logs stay on the host; summaries are public. One tuning file with live reload and version stamps.
 14. No PK inside, and enemy looks are borrowed through templates.
+15. Loot and gems aim at the receiver's class (owner, 2026-12-02): bases, affixes, gem types, legendary powers and ceilings by the Gear Finder's class weights. Bound epics and legendaries are always the receiver's; rare and below are 10% for another class, for trading. Diamond's weapon row becomes mana and fist wraps take a gem's weapon row, so casters and monks have a weapon-place gem.

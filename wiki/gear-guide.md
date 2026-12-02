@@ -236,8 +236,8 @@ class. Toughness counts a quarter as much as damage.
 - Hitroll and damroll from every other slot are the gear that raises monk
   damage (thac0 0 at 32; both count at the hand to hand skill).
 - CON is prime: hit points per level and back per tick. It does **not** feed
-  fist damage (the website's Gear Finder weights say otherwise; the code
-  does not).
+  fist damage (the website's Gear Finder weighed it as if it did until
+  2026-12-02; its weights now follow this page).
 - DEX and AC keep blows off you; monks parry bare-handed. Mana is for IRON
   SKIN (45) and STEEL FIST (15).
 
