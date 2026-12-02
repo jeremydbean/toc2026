@@ -845,6 +845,11 @@ struct  descriptor_data
     uint32_t            gmcp_last_discord_hash;
     bool                gmcp_login;
     bool                gmcp_login_offered;
+    /* Dungeon floor maps (dungeon_map.c): Core.Supports named "Dungeon";
+       the run and floor (1-based) the client's map holds now, 0 none. */
+    bool                gmcp_dungeon;
+    int                 dungeon_map_run;
+    int                 dungeon_map_floor;
     /* A GMCP Char.Login in progress (comm.c): 1 the account was typed for
        the player, 2 the password; the password waits here only between. */
     sh_int              gmcp_login_state;
@@ -4764,6 +4769,10 @@ bool    hyrule_map_place       ( const ROOM_INDEX_DATA *room, int *level,
 void    gmcp_send_map_room     ( DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room, int level,
                                  int x, int y, int z );
 void    gmcp_send_map_done     ( DESCRIPTOR_DATA *d, int level, int rooms );
+/* A quoted, colourless JSON string onto a DString (dungeon_map.c). */
+struct dstring;
+bool    gmcp_json_quote_onto   ( struct dstring *out, const char *value );
+const char *gmcp_sector_text   ( int sector );
 void    hyrule_after_quaff     ( CHAR_DATA *ch, int vnum );
 bool    hyrule_rod_is_endless  ( const OBJ_DATA *wand );
 void    hyrule_after_zap       ( CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DATA *wand );

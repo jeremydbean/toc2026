@@ -3740,3 +3740,32 @@ const DTUNE_TABLE *dungeon_tuning_table( void )
 {
     return tune_effective;
 }
+
+/* ===================================== phase 3a hook: Mudlet floor maps */
+/* dungeon_map.c draws a floor on a client's map (its GMCP messages)
+   and reads it only through these two; nothing else here knows of it. */
+#include "dungeon_map.h"
+
+bool dungeon_map_floor( const ROOM_INDEX_DATA *room, DUNGEON_MAP_FLOOR *out )
+{
+    DUNGEON_RUN *run;
+    int f, i;
+
+    if ( out == NULL || ( run = dungeon_run_at( room, &f, &i ) ) == NULL )
+        return false;
+    out->run_id      = run->id;
+    out->floor       = f;
+    out->floors      = run->floors;
+    out->index       = i;
+    out->last        = f == run->floors - 1;
+    out->stairs_open = run->floor[f].stairs_open;
+    out->name        = run->name;
+    out->layout      = &run->floor[f].layout;
+    out->rooms       = run->floor[f].room;
+    return true;
+}
+
+bool dungeon_map_run_live( int run_id )
+{
+    return run_id > 0 && dungeon_run_by_id( run_id ) != NULL;
+}

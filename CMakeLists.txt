@@ -98,6 +98,7 @@ set(SRC_FILES
     src/jeweler.c
     src/dungeonlog.c
     src/dungeon_herald.c
+    src/dungeon_map.c
     src/fate.c
     src/lfg.c
     src/abilities.c

@@ -12,8 +12,9 @@
 #include "merc.h"
 #include "dstring.h"
 #include "telnet_proto.h"
+#include "dungeon_map.h"
 
-#define TOC_MUDLET_PACKAGE_VERSION "1.5.20"
+#define TOC_MUDLET_PACKAGE_VERSION "1.5.21"
 #define TOC_MUDLET_PACKAGE_URL \
     "https://raw.githubusercontent.com/jeremydbean/toc2026/main/mudlet/TimesOfChaos.mpackage"
 #define TOC_MUDLET_MAP_URL \
@@ -168,6 +169,17 @@ static bool gmcp_dstring_append_quoted( DString *out, const char *value )
         for ( cursor = (const unsigned char *)value; ok && *cursor != '\0'; cursor += taken )
             ok = dstring_append_cstr( out, gmcp_json_char( cursor, escaped, &taken ) );
     return ok && dstring_append_char( out, '"' );
+}
+
+/* For dungeon_map.c: the same writer, and a sector's GMCP name. */
+bool gmcp_json_quote_onto( struct dstring *out, const char *value )
+{
+    return out != NULL && gmcp_dstring_append_quoted( out, value );
+}
+
+const char *gmcp_sector_text( int sector )
+{
+    return sector >= 0 && sector < SECT_MAX ? gmcp_sector_name[sector] : "unknown";
 }
 
 static const char *gmcp_area_name( const char *raw_name )
@@ -456,24 +468,29 @@ static void gmcp_note_supports( DESCRIPTOR_DATA *d, const char *payload, int mod
     bool media = gmcp_list_has( payload, "Client.Media" );
     bool discord = gmcp_list_has( payload, "External.Discord" );
     bool login = gmcp_list_has( payload, "Char.Login" );
+    /* "Dungeon 1": the package draws dungeon floors (dungeon_map.c). */
+    bool dungeon = gmcp_list_has( payload, "Dungeon" );
 
     if ( mode == 0 )
     {
         d->gmcp_media = media;
         d->gmcp_discord = discord;
         d->gmcp_login = login;
+        d->gmcp_dungeon = dungeon;
     }
     else if ( mode == 1 )
     {
         d->gmcp_media = d->gmcp_media || media;
         d->gmcp_discord = d->gmcp_discord || discord;
         d->gmcp_login = d->gmcp_login || login;
+        d->gmcp_dungeon = d->gmcp_dungeon || dungeon;
     }
     else
     {
         if ( media )   d->gmcp_media = false;
         if ( discord ) d->gmcp_discord = false;
         if ( login )   d->gmcp_login = false;
+        if ( dungeon ) d->gmcp_dungeon = false;
     }
 
     if ( d->gmcp_media )
@@ -503,6 +520,8 @@ static void gmcp_reset_snapshots( DESCRIPTOR_DATA *d )
     d->gmcp_last_room = -1;
     d->gmcp_last_room_hash = 0;
     d->hyrule_maps_sent = 0;
+    d->dungeon_map_run = 0;     /* the next Room.Info sends a whole floor */
+    d->dungeon_map_floor = 0;
     d->gmcp_map_known_sent = false;
     d->gmcp_last_affect_hash = 0;
     d->gmcp_last_quest_hash = 0;
@@ -1929,11 +1948,22 @@ void gmcp_send_room( DESCRIPTOR_DATA *d )
         int x;
         int y;
         int z;
+        char dungeon_area[48];
 
         if ( hyrule_map_place( room, &level, &x, &y, &z ) )
         {
             toc_strlcat( json, ",\"map\":{\"area\":", sizeof(json) );
             gmcp_json_append_quoted( json, sizeof(json), hyrule_map_area_name( level ) );
+            snprintf( number, sizeof(number), ",\"x\":%d,\"y\":%d,\"z\":%d}", x, y, z );
+            toc_strlcat( json, number, sizeof(json) );
+        }
+        /* A random dungeon's floor: its own map area, "Dungeon <run>-<floor>",
+           for a client that takes the floor maps (dungeon_map.c). */
+        else if ( dungeon_map_place( d, room, dungeon_area, sizeof(dungeon_area),
+                                     &x, &y, &z ) )
+        {
+            toc_strlcat( json, ",\"map\":{\"area\":", sizeof(json) );
+            gmcp_json_append_quoted( json, sizeof(json), dungeon_area );
             snprintf( number, sizeof(number), ",\"x\":%d,\"y\":%d,\"z\":%d}", x, y, z );
             toc_strlcat( json, number, sizeof(json) );
         }
@@ -1949,6 +1979,10 @@ void gmcp_send_room( DESCRIPTOR_DATA *d )
 
     d->gmcp_last_room = room->vnum;
     d->gmcp_last_room_hash = room_hash;
+
+    /* A random dungeon's floor map: Dungeon.End for a floor left, then the
+       floor (Dungeon.Map) or what this room reveals (Dungeon.Room). */
+    dungeon_map_room_sent( d, room );
 
     /* Walking into a Hyrule dungeon with its map in hand draws the whole
        dungeon, once a session (hyrule.c). */
