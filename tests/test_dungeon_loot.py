@@ -164,8 +164,10 @@ class SourceTests(unittest.TestCase):
         self.assertLess(get.index("dungeon_loot_refused( ch, obj )"), get.index("obj_to_char( obj, ch );"))
         self.assertGreater(get.index("dungeon_loot_taken( ch, obj );"), get.index("obj_to_char( obj, ch );"))
         self.assertIn("dungeon_has_gems( obj )", body(act_obj, "void do_sell( CHAR_DATA *ch"))
-        self.assertIn("dungeon_holds_personal( ch, obj )",
-                      body(act_obj, "void do_sacrifice( CHAR_DATA *ch"))
+        sac = body(act_obj, "void do_sacrifice( CHAR_DATA *ch")
+        self.assertIn("dungeon_holds_personal( ch, obj )", sac)
+        # A loose personal drop too (spilled by a corpse-consuming spell).
+        self.assertLess(sac.index("dungeon_loot_refused( ch, obj )"), sac.index("extract_obj( obj )"))
         # Bound like Hyrule's: remove curse and corpse looting ask this.
         self.assertIn("dungeon_bound_object( obj )",
                       body(src("hyrule.c"), "bool hyrule_bound_object("))
@@ -423,6 +425,57 @@ class DropTests(unittest.TestCase):
                 for name in ("Zdldwar", "Zdldmonk"):
                     text = (mud.player_dir / name).read_text(encoding="latin-1")
                     self.assertTrue(re.search(r"^Vnum 399[0-6]\d$", text, re.M), name)
+
+    def test_spilled_personal_drop_is_its_owners_to_sacrifice(self) -> None:
+        """A corpse-consuming spell (BUTCHER) spills a guardian's drops onto
+        the floor. The finder may sacrifice theirs; nobody else may, by name
+        or by number; ordinary things there still go as always."""
+        with LiveMud(clock="freeze", extra_env=ENV) as mud:
+            make(mud, "Zdlsstaff", Levl=70, Room=HALL)
+            make(mud, "Zdlswar", Levl=20, Room=HALL, Cla=3)
+            make(mud, "Zdlsmonk", Levl=18, Room=HALL, Cla=4)
+            with mud.connect() as staff, mud.connect() as war, mud.connect() as monk:
+                login(staff, "Zdlsstaff", PW)
+                login(war, "Zdlswar", PW)
+                login(monk, "Zdlsmonk", PW)
+                staff.must("dungeon on", "OPEN")
+                for quality in ("junk", "common", "magic", "rare", "epic"):
+                    staff.must(f"dungeon tune set tier.mini {quality} 0", "Tuning now")
+                staff.must("dungeon tune set tier.mini legendary 100", "Tuning now")
+                staff.must("dungeon tune set tier.mini gem 0", "Tuning now")
+                monk.must("follow zdlswar", "")
+                war.must("group zdlsmonk", "")
+                war.must("dungeon start", "Mind the stairs")
+                run = re.findall(r"^#(\d+)", staff.must("dungeon list", "Dungeons are"), re.M)[-1]
+                entry, stairs = floor_rooms(staff, run)
+                staff.sync(f"goto {entry}")
+                staff.must("dungeon clear all", "slain")
+                staff.sync(f"goto {stairs}")
+                staff.sync(f"transfer zdlswar {stairs}")
+                staff.sync(f"transfer zdlsmonk {stairs}")
+                staff.must("cast butcher corpse", "rusty cleaver")
+                # The warrior takes his own from the floor; the monk's stays.
+                got = war.sync("get all")
+                self.assertIn("binds itself to you.", got)
+                m = re.search(r"^(.+?) was found for someone else; it is theirs to take\.", got, re.M)
+                self.assertIsNotNone(m, got)
+                piece = m.group(1).strip()
+                word = re.sub(r"[^a-z]", "", piece.split()[-1].lower())
+                self.assertIn(piece, monk.sync("look"))
+                # Another member cannot sacrifice it, by name or by number.
+                for line in (f"sacrifice {word}", f"sacrifice 1.{word}", f"junk {word}"):
+                    got = war.sync(line)
+                    self.assertIn("found for someone else", got, line)
+                    self.assertNotIn("The Gods give you", got, line)
+                self.assertIn(piece, monk.sync("look"))
+                # Ordinary things on that floor still go.
+                staff.must("load obj 601", "cleaver")
+                staff.must("drop cleaver", "You drop")
+                self.assertIn("The Gods give you", war.sync("sacrifice cleaver"))
+                # Its finder may.
+                got = monk.sync(f"sacrifice {word}")
+                self.assertIn("The Gods give you", got)
+                self.assertNotIn(piece, monk.sync("look"))
 
 
 if __name__ == "__main__":

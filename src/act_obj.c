@@ -4627,8 +4627,12 @@ void do_sacrifice( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    /* Nor with another member's personal dungeon drop in it: that is
-       theirs to take first (dungeon_loot.c). */
+    /* Another member's personal dungeon drop lying loose (a corpse-consuming
+       spell spills a corpse onto the floor) is theirs alone: only its
+       finder (or staff) may give it to the Gods. Nor anything with such a
+       drop in it, at any depth (dungeon_loot.c). */
+    if ( dungeon_loot_refused( ch, obj ) )
+	return;
     if ( dungeon_holds_personal( ch, obj ) )
     {
 	act( "$p holds something found for someone else; they take it first.",

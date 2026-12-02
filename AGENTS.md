@@ -8874,3 +8874,7 @@ State: main carries stages 3b and 4 of the new abilities, the six Dec 2 fixes (s
   15. toc-state-sync omits area/dungeon_switch.txt and area/dungeon_runs.txt (switch and crash journal lost on disaster restore); back them up without deploying them (keep scripts/ci/classify.py, validate.yml, toc-auto-deploy, toc-deploy excludes in agreement -- test_ci_classify).
   16. DUNGEON TUNE RESET changes live tuning before persisting tuning.live.dat; on write failure it keeps the changes and clears the unsaved count.
 - **Before every push:** `make clean && CC=gcc-16 TOC_STRICT_CONVERSION=1 bash scripts/validate.sh build` (Linux CI's gcc catches -Wformat-truncation the Mac misses), `bash scripts/validate.sh quick` (stale Mudlet map/seasonal/directions), `test_ci_classify` when deploy/state lists change, and avoid snprintf of d_name (toc_path_join) and atoi (numparse).
+
+## Dungeon loot review fixes (Dec 2, 2026)
+Findings 1, 2 and 4 of "Open work as of Dec 2, 2026" above.
+- **1, sacrifice of a loose personal drop:** `do_sacrifice` (act_obj.c, also JUNK; autosac goes through it) asks `dungeon_loot_refused` for the object itself before `dungeon_holds_personal` for its contents, so a drop spilled by BUTCHER / RAISE DEAD / animate (`spill_corpse`) is its finder's (or staff's) to sacrifice. There is no SACRIFICE ALL / all.<keyword>; `get_obj_list` takes one object (ordinals included). Test: `test_dungeon_loot.DropTests.test_spilled_personal_drop_is_its_owners_to_sacrifice`.
