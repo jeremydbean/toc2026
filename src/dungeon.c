@@ -44,6 +44,9 @@
 #include "dungeon_loot.h"   /* wave B: loot and gems */
 #include "db.h"
 
+extern char * const dir_name[];      /* act_move.c */
+extern const int16_t rev_dir[];
+
 #define DUNGEON_TUNING_FILE     "../area/dungeon/tuning.dat"
 #define DUNGEON_OVERRIDES_FILE  "../area/dungeon/tuning.live.dat"
 #define DUNGEON_THEME_FILE      "../area/dungeon/themes/crypt.dat"
@@ -82,6 +85,7 @@ typedef struct dungeon_member
     double levels;                          /* this run, after the cap */
     double floor_levels[DUNGEON_MAX_FLOORS];/* below 50, for quest points */
     bool   on_floor[DUNGEON_MAX_FLOORS];
+    bool   vault_owed[DUNGEON_MAX_FLOORS];  /* out of the game when it was made */
     long   xp;
     int    qp;
     bool   active;
@@ -1282,8 +1286,13 @@ static void dungeon_trap( ROOM_INDEX_DATA *room, int level, DRNG *r )
 }
 
 /* Wave B: personal drops, one a member (wiki/dungeon-design.md, section
-   4) -- a guardian's and the boss's for those in the run, a vault's for
-   every member, each rolled at the member's own level. */
+   4) -- a guardian's and the boss's for the members inside the run at the
+   kill (one out of the game, or up in the hall, has none), a vault's for
+   every member, each rolled at the member's own level. A member out of
+   the game when a floor's vaults are made is owed them: the roll is made
+   into each vault's chest when they come back down (dungeon_vaults_owed;
+   review, 2026-12-02 -- a QUIT member's vault rolls were lost). Runs do
+   not outlive a reboot, so nothing owed needs the journal. */
 static void dungeon_member_drops( DUNGEON_RUN *run, int f, int source, CHAR_DATA *to_char,
                                   OBJ_DATA *to_obj )
 {
@@ -1294,12 +1303,56 @@ static void dungeon_member_drops( DUNGEON_RUN *run, int f, int source, CHAR_DATA
     {
         CHAR_DATA *gch;
 
-        if ( !run->member[i].active || ( gch = dungeon_member_char( &run->member[i] ) ) == NULL
-        ||   ( source != DLOOT_VAULT && !dungeon_in_run( run, gch ) ) )
+        if ( !run->member[i].active )
+            continue;
+        if ( ( gch = dungeon_member_char( &run->member[i] ) ) == NULL )
+        {
+            if ( source == DLOOT_VAULT )
+                run->member[i].vault_owed[f] = true;
+            continue;
+        }
+        if ( source != DLOOT_VAULT && !dungeon_in_run( run, gch ) )
             continue;
         dungeon_drop( gch, gch->level, run->floor[f].level, source, to_char, to_obj );
     }
     dungeon_loot_context( 0, 0, NULL );
+}
+
+/* The vault rolls a member was owed (dungeon_member_drops), made now into
+   each vault's chest, at their level now. A floor already freed took its
+   vaults with it, as it takes anybody's unclaimed roll. */
+static void dungeon_vaults_owed( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA *ch )
+{
+    int f, i;
+
+    if ( run == NULL || m == NULL || ch == NULL || IS_NPC(ch) )
+        return;
+    for ( f = 0; f < DUNGEON_MAX_FLOORS; f++ )
+    {
+        DUNGEON_FLOOR *fl = &run->floor[f];
+
+        if ( !m->vault_owed[f] )
+            continue;
+        m->vault_owed[f] = false;
+        if ( !fl->made || fl->freed )
+            continue;
+        dungeon_loot_context( run->id, f + 1, run->name );
+        for ( i = 0; i < fl->layout.count; i++ )
+        {
+            OBJ_DATA *chest;
+
+            if ( fl->layout.room[i].feature != DFEAT_VAULT || fl->room[i] == NULL )
+                continue;
+            for ( chest = fl->room[i]->contents; chest != NULL; chest = chest->next_content )
+                if ( chest->pIndexData != NULL
+                &&   chest->pIndexData->vnum == OBJ_VNUM_DUNGEON_CHEST )
+                {
+                    dungeon_drop( ch, ch->level, fl->level, DLOOT_VAULT, NULL, chest );
+                    break;
+                }
+        }
+        dungeon_loot_context( 0, 0, NULL );
+    }
 }
 
 /* Lays out, builds and peoples floor f, at the highest member's level now. */
@@ -2553,6 +2606,7 @@ static void dungeon_enter( DUNGEON_RUN *run, CHAR_DATA *ch )
     dungeon_move( ch, dungeon_floor_entry( run, run->current ),
                   "$n follows Hollis Vane through the iron grille and down the stair.",
                   "$n comes down the stair." );
+    dungeon_vaults_owed( run, m, ch );
 }
 
 static void dungeon_start( CHAR_DATA *ch, bool test, int test_level )
@@ -2830,6 +2884,7 @@ static void dungeon_return( CHAR_DATA *ch )
     send_to_char( "You make your way back down to your party.\n\r", ch );
     dungeon_move( ch, dungeon_floor_entry( run, run->current ), "$n vanishes down a stair.",
                   "$n comes down the stair." );
+    dungeon_vaults_owed( run, m, ch );
 }
 
 static void dungeon_shrine( CHAR_DATA *ch )
@@ -3034,6 +3089,26 @@ static void dungeon_stat( CHAR_DATA *ch, DUNGEON_RUN *run )
                   fl->cleared ? ", cleared" : "", fl->boss_dead ? ", boss dead" : "",
                   fl->freed ? ", freed" : "" );
         send_to_char( buf, ch );
+        /* Each vault, and the room and way its iron door is reached by. */
+        for ( i = 0; i < fl->layout.count && !fl->freed; i++ )
+        {
+            int d, to;
+
+            if ( fl->layout.room[i].feature != DFEAT_VAULT )
+                continue;
+            for ( d = 0; d < 4; d++ )
+                if ( ( to = fl->layout.room[i].exits[d] ) >= 0 )
+                {
+                    const EXIT_DATA *door = fl->room[to]->exit[rev_dir[d]];
+
+                    snprintf( buf, sizeof(buf), "    Vault %d, the door %s of room %d%s\n\r",
+                              fl->room[i]->vnum, dir_name[rev_dir[d]], fl->room[to]->vnum,
+                              door != NULL && IS_SET(door->exit_info, EX_LOCKED)
+                              ? ", locked" : "" );
+                    send_to_char( buf, ch );
+                    break;
+                }
+        }
     }
     for ( i = 0; i < run->nmembers; i++ )
     {
