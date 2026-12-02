@@ -28,6 +28,7 @@ Synthetic Z characters in disposable worlds.
 from __future__ import annotations
 
 import fnmatch
+import os
 import re
 import shutil
 import subprocess
@@ -429,6 +430,47 @@ class VaultKeyTests(unittest.TestCase):
     def keys_on(staff) -> list[str]:
         return [w for w, _ in keys_where(staff) if "sparring guard" in w or "sack" in w
                 or "Zdvkowner" in w]
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class TuneResetTests(unittest.TestCase):
+    """16: a RESET whose write fails leaves the settings and the count of
+    unsaved changes exactly as they were."""
+
+    def test_a_failed_reset_changes_nothing(self) -> None:
+        with LiveMud(clock="freeze", extra_env={**ENV, "TOC_FAULT_FILE": "../fault.once"}) as mud:
+            make(mud, "Zdvtstaff", Levl=70, Room=HALL)
+            overrides = mud.root / "area" / "dungeon" / "tuning.live.dat"
+            with mud.connect() as staff:
+                login(staff, "Zdvtstaff", PW)
+                staff.must("dungeon tune set timers collapse_empty 2", "Tuning now 11+t1")
+                staff.must("dungeon tune save", "Saved to tuning.live.dat")
+                saved = overrides.read_text()
+                staff.must("dungeon tune set timers collapse_boss 3", "Tuning now 11+t1")
+                staff.must("dungeon tune set features shrine 10", "Tuning now 11+t2")
+                before = staff.must("dungeon tune show", "Tuning")
+                self.assertIn("unsaved changes", before)
+                # A folder the game cannot write in (root writes anyway).
+                folder = overrides.parent
+                if os.geteuid() != 0:
+                    folder.chmod(0o555)
+                    try:
+                        said = staff.must("dungeon tune reset", "Refused")
+                    finally:
+                        folder.chmod(0o755)
+                    self.assertEqual(staff.must("dungeon tune show", "Tuning"), before, said)
+                    self.assertEqual(overrides.read_text(), saved)
+                # The fault point, once each way.
+                for reset in ("dungeon tune reset", "dungeon tune reset timers"):
+                    (mud.root / "fault.once").write_text("dungeon-tune-write\n")
+                    said = staff.must(reset, "Refused")
+                    self.assertFalse((mud.root / "fault.once").exists(), said)
+                    self.assertEqual(staff.must("dungeon tune show", "Tuning"), before, reset)
+                    self.assertEqual(overrides.read_text(), saved)
+                # Without the fault it goes through.
+                staff.must("dungeon tune reset", "Overrides all cleared")
+                self.assertIn("No overrides", staff.must("dungeon tune show", "Tuning"))
+                self.assertNotIn("timers", overrides.read_text())
 
 
 if __name__ == "__main__":

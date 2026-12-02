@@ -664,13 +664,20 @@ static bool dungeon_tuning_load( CHAR_DATA *ch, char *why, size_t whysz )
     return true;
 }
 
-static bool dungeon_overrides_write( char *err, size_t errsz )
+/* Writes `table` as the overrides file, its version one past the one in
+   force; true, with table->version set, only once the file is in place.
+   Nothing in memory changes here: the callers commit after (review,
+   2026-12-02: RESET changed the live tuning first and kept it when the
+   write failed). "dungeon-tune-write" fails it for the tests
+   (TOC_FAULT_FILE). */
+static bool dungeon_overrides_write( DTUNE_TABLE *table, char *err, size_t errsz )
 {
     FILE *fp = fopen( DUNGEON_OVERRIDES_FILE ".tmp", "w" );
     char line[DTUNE_TOKEN * ( DTUNE_MAX_TOKENS + 2 )];
     long was = strtol( over_version, NULL, 10 );
     /* A hand-edited version word ("99999999999", "x") must not overflow. */
     int i, version = was > 0 && was < INT_MAX - 1 ? (int) was + 1 : 1;
+    bool closed;
 
     if ( fp == NULL )
     {
@@ -681,18 +688,42 @@ static bool dungeon_overrides_write( char *err, size_t errsz )
                  "# Only the keys that differ; backed up by toc-state-sync, never\n"
                  "# touched by a deploy. Promote a proven change to tuning.dat.\n" );
     fprintf( fp, "version %d\n", version );
-    for ( i = 0; i < tune_overrides->nrows; i++ )
+    for ( i = 0; i < table->nrows; i++ )
     {
-        dtune_row_text( &tune_overrides->row[i], line, sizeof(line) );
+        dtune_row_text( &table->row[i], line, sizeof(line) );
         fprintf( fp, "%s\n", line );
     }
-    if ( fclose( fp ) != 0 || rename( DUNGEON_OVERRIDES_FILE ".tmp", DUNGEON_OVERRIDES_FILE ) != 0 )
+    closed = fclose( fp ) == 0;
+    if ( !closed || recovery_fault( "dungeon-tune-write" )
+    ||   rename( DUNGEON_OVERRIDES_FILE ".tmp", DUNGEON_OVERRIDES_FILE ) != 0 )
     {
+        remove( DUNGEON_OVERRIDES_FILE ".tmp" );
         snprintf( err, errsz, "cannot replace " DUNGEON_OVERRIDES_FILE );
         return false;
     }
-    snprintf( tune_overrides->version, sizeof(tune_overrides->version), "%d", version );
+    snprintf( table->version, sizeof(table->version), "%d", version );
     return true;
+}
+
+/* Whether the defaults with these overrides make a table that passes
+   dtune_validate, changing nothing. */
+static bool dungeon_tune_check( const DTUNE_TABLE *defaults, const DTUNE_TABLE *overrides,
+                                char *err, size_t errsz )
+{
+    DTUNE_TABLE *eff = calloc( 1, sizeof(DTUNE_TABLE) );
+    DUNGEON_TUNING tu;
+    char dropped[512];
+    bool ok;
+
+    if ( eff == NULL )
+    {
+        snprintf( err, errsz, "out of memory" );
+        return false;
+    }
+    dtune_layer( eff, defaults, overrides, dropped, sizeof(dropped) );
+    ok = dtune_validate( eff, &tu, err, errsz );
+    free( eff );
+    return ok;
 }
 
 /* ============================================================== themes */
@@ -3331,7 +3362,7 @@ static void dungeon_tune( CHAR_DATA *ch, char *argument )
     }
     if ( !str_cmp( arg, "save" ) )
     {
-        if ( !dungeon_overrides_write( err, sizeof(err) ) )
+        if ( !dungeon_overrides_write( tune_overrides, err, sizeof(err) ) )
         {
             snprintf( buf, sizeof(buf), "Not saved: %s.\n\r", err );
             send_to_char( buf, ch );
@@ -3353,6 +3384,7 @@ static void dungeon_tune( CHAR_DATA *ch, char *argument )
     if ( !str_cmp( arg, "reset" ) )
     {
         DTUNE_TABLE *over = calloc( 1, sizeof(DTUNE_TABLE) );
+        int was_experiment;
 
         one_argument( argument, key );
         if ( over == NULL )
@@ -3372,16 +3404,37 @@ static void dungeon_tune( CHAR_DATA *ch, char *argument )
             free( over );
             return;
         }
-        tune_experiment = 0;
-        if ( !dungeon_tune_commit( tune_defaults, over, err, sizeof(err), NULL, 0 )
-        ||   !dungeon_overrides_write( err, sizeof(err) ) )
+        /* Checked, then written, then put in force: a refusal or a failed
+           write leaves the table, the overrides and the count of unsaved
+           changes exactly as they were. A key the defaults lack is not
+           written (the commit drops it from memory too). */
         {
-            snprintf( buf, sizeof(buf), "Refused: %s.\n\r", err );
+            int i;
+
+            for ( i = over->nrows - 1; i >= 0; i-- )
+                if ( dtune_find( tune_defaults, over->row[i].key ) == NULL )
+                    dtune_remove( over, over->row[i].key );
+        }
+        if ( !dungeon_tune_check( tune_defaults, over, err, sizeof(err) )
+        ||   !dungeon_overrides_write( over, err, sizeof(err) ) )
+        {
+            snprintf( buf, sizeof(buf), "Refused: %s.  Nothing has changed.\n\r", err );
             send_to_char( buf, ch );
             free( over );
             return;
         }
-        dungeon_tune_commit( tune_defaults, tune_overrides, err, sizeof(err), NULL, 0 );
+        was_experiment = tune_experiment;
+        tune_experiment = 0;
+        if ( !dungeon_tune_commit( tune_defaults, over, err, sizeof(err), NULL, 0 ) )
+        {
+            /* Checked a moment ago: only memory can fail it now. */
+            tune_experiment = was_experiment;
+            snprintf( buf, sizeof(buf), "Written, but not put in force: %s.  DUNGEON RELOAD "
+                      "reads it.\n\r", err );
+            send_to_char( buf, ch );
+            free( over );
+            return;
+        }
         free( over );
         snprintf( buf, sizeof(buf), "Overrides %s cleared; tuning now %s (%08x).\n\r",
                   key[0] != '\0' ? key : "all", tune_version, tune_hash );
