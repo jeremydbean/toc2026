@@ -363,6 +363,11 @@ DECLARE_DO_FUN( do_heroism );
 /* Vesper's pranks, stage 3b (abilities_trick.c). */
 DECLARE_DO_FUN( do_throw );
 DECLARE_DO_FUN( do_handshake );
+DECLARE_DO_FUN( do_psychicscream );
+DECLARE_DO_FUN( do_dominate );
+DECLARE_DO_FUN( do_psionicstorm );
+DECLARE_DO_FUN( do_ascendance );
+DECLARE_DO_FUN( do_legacy );
 DECLARE_DO_FUN( do_grantmap );
 DECLARE_DO_FUN( do_cartographer );
 DECLARE_DO_FUN( do_disaster );

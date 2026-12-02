@@ -4292,6 +4292,8 @@ void do_practice(CHAR_DATA *ch, char *argument)
     CHAR_DATA *gm;
     struct guildmaster_type gmdata;
     bool foundgm;
+    int legacy_sn = -1;     /* a LEGACY pick named: any guildmaster teaches it */
+    bool gm_serves;
 
     if (!ch->pcdata)
     {
@@ -4339,7 +4341,7 @@ void do_practice(CHAR_DATA *ch, char *argument)
 	{
 	    if ( skill_table[sn].name == NULL )
 		break;
-	    if ( ch->level < skill_table[sn].skill_level[ch->class]
+	    if ( ch->level < class_skill_level( ch, sn )
 		    || ch->pcdata->learned[sn] < 1 /* skill is not known */)
 		continue;
 
@@ -4364,21 +4366,34 @@ void do_practice(CHAR_DATA *ch, char *argument)
 	return;
     }
 
-    if(gmdata.class == CLASS_OTHER && ch->class == gmdata.guild)
+    /* A LEGACY pick is practised at any guildmaster at all, whatever the
+       class or guild they teach (legacy.c, stage 4). */
+    if ( argument[0] != '\0' )
+	legacy_sn = legacy_practice_sn( ch, argument );
+    /* Whether this guildmaster would teach this character anyway: then
+       their own skills come first, and a pick only by its whole name or
+       when nothing the guildmaster teaches matches (PRACTICE D for dodge
+       went to a kept dirt kicking). Otherwise only a pick is taught. */
+    gm_serves = !( gmdata.class == CLASS_OTHER && ch->class == gmdata.guild )
+	&& !( ( gmdata.class != CLASS_ANY && gmdata.class != CLASS_OTHER )
+	      && ch->class != gmdata.class )
+	&& !( gmdata.guild != GUILD_ANY && ch->pcdata->guild != gmdata.guild );
+
+    if(legacy_sn < 0 && gmdata.class == CLASS_OTHER && ch->class == gmdata.guild)
     {
       act("The $n tells you, 'Your knowledge is beyond mine. I can't teach you.'",
 	      gm, NULL, ch, TO_VICT);
       return;
     }
 
-    if ( (gmdata.class != CLASS_ANY && gmdata.class != CLASS_OTHER)
+    if ( legacy_sn < 0 && (gmdata.class != CLASS_ANY && gmdata.class != CLASS_OTHER)
       && (ch->class != gmdata.class) )
     {
 	send_to_char("You are the wrong class to train with this guildmaster.\n\r",ch);
 	return;
     }
 
-    if ((gmdata.guild != GUILD_ANY)
+    if (legacy_sn < 0 && (gmdata.guild != GUILD_ANY)
     && (ch->pcdata->guild != gmdata.guild))
     {
 	act("The $n tells you 'I only train members of my guild.'",
@@ -4414,10 +4429,30 @@ void do_practice(CHAR_DATA *ch, char *argument)
                 continue;
             }
 
-	    if ( ch->level < skill_table[sn].skill_level[ch->class]
+	    if ( ch->level < class_skill_level( ch, sn )
               || ch->pcdata->learned[sn] < 1 /* skill is not known */)
                 continue;
 
+            snprintf(buf, sizeof(buf), "%-18s %3d%%  ",
+                skill_table[sn].name, ch->pcdata->learned[sn] );
+            send_to_char( buf, ch );
+            if ( ++col % 3 == 0 )
+                send_to_char( "\n\r", ch );
+        }
+        /* The LEGACY picks, which every guildmaster teaches. */
+        for ( sn = 1; sn < MAX_SKILL; sn++ )
+        {
+            bool listed = false;
+
+            if ( skill_table[sn].name == NULL || !legacy_kept( ch, sn )
+              || ch->level < class_skill_level( ch, sn )
+              || ch->pcdata->learned[sn] < 1 )
+                continue;
+            for ( i = 0; i < MAX_TEACH && gmdata.can_teach[i] != NULL; i++ )
+                if ( skill_lookup( gmdata.can_teach[i] ) == sn )
+                    listed = true;
+            if ( listed )
+                continue;
             snprintf(buf, sizeof(buf), "%-18s %3d%%  ",
                 skill_table[sn].name, ch->pcdata->learned[sn] );
             send_to_char( buf, ch );
@@ -4491,13 +4526,17 @@ void do_practice(CHAR_DATA *ch, char *argument)
         }
 
         sn = -1;
-        for ( i = 0 ; (i < MAX_TEACH) && (sn < 0); i++ )
+        for ( i = 0 ; gm_serves && (i < MAX_TEACH) && (sn < 0); i++ )
         {
 	    if ((gmdata.can_teach[i] != NULL)
             && what[0] != '\0'
             && !str_prefix(what,gmdata.can_teach[i]))
                 sn = skill_lookup(gmdata.can_teach[i]);
         }
+        if ( legacy_sn >= 0
+          && ( sn < 0 || ch->pcdata->learned[sn] < 1
+               || !str_cmp( what, skill_table[legacy_sn].name ) ) )
+            sn = legacy_sn;
 
 
         /* Held, but not yet usable: a remort is level 3 holding psionics
@@ -4505,20 +4544,20 @@ void do_practice(CHAR_DATA *ch, char *argument)
            Salir, who only said "You can't practice that." */
         if ( sn >= 0 && !IS_NPC(ch)
         &&   ch->pcdata->learned[sn] >= 1
-        &&   skill_table[sn].rating[ch->class] != 0
-        &&   ch->level < skill_table[sn].skill_level[ch->class] )
+        &&   class_skill_rating( ch, sn ) != 0
+        &&   ch->level < class_skill_level( ch, sn ) )
         {
             snprintf( buf, sizeof(buf),
                 "You hold %s, but cannot train it until level %d.\n\r",
-                skill_table[sn].name, skill_table[sn].skill_level[ch->class] );
+                skill_table[sn].name, class_skill_level( ch, sn ) );
             send_to_char( buf, ch );
             return;
         }
 
         if ( sn < 0 || ( !IS_NPC(ch)
-        &&   (ch->level < skill_table[sn].skill_level[ch->class]
+        &&   (ch->level < class_skill_level( ch, sn )
         ||    ch->pcdata->learned[sn] < 1 /* skill is not known */
-        ||    skill_table[sn].rating[ch->class] == 0)))
+        ||    class_skill_rating( ch, sn ) == 0)))
         {
             send_to_char( "You can't practice that.\n\r", ch );
             return;
@@ -4553,7 +4592,7 @@ void do_practice(CHAR_DATA *ch, char *argument)
             int gain = sn == gsn_heros_grip
                 ? HEROS_GRIP_PRACTICE_GAIN
                 : UMAX( 1, int_app[get_curr_stat(ch,STAT_INT)].learn /
-                           UMAX( 1, skill_table[sn].rating[ch->class] ) );
+                           UMAX( 1, class_skill_rating( ch, sn ) ) );
 
             while ( done < count && ch->practice > 0
                  && ch->pcdata->learned[sn] < adept )
@@ -5516,6 +5555,7 @@ void do_remort( CHAR_DATA *ch, char *arg)
    int requested_guild = -2;
    int requested_race = -2;
    int kept_meld = 0;
+   int kept_legacy[LEGACY_LIVES];
    int i;
    int iWear;
    int old_level = 0;
@@ -5815,6 +5855,12 @@ void do_remort( CHAR_DATA *ch, char *arg)
       that carries nothing. */
    while (ch->affected) affect_remove(ch,ch->affected );
 
+   /* LEGACY (legacy.c): what this life had of each of its class's own
+      abilities, written down for the pick it now gives, and what the
+      kept picks are at, to hand back after the wipe below. Before the
+      class, the remort count and the skills change. */
+   legacy_remort_before( ch, kept_legacy );
+
    old_level    = ch->level;   /* the life being left behind, for the bag name */
    ch->level    = 3;
    ch->pcdata->points = sh_int_clamp( ch->pcdata->points + 2500 );
@@ -5957,6 +6003,12 @@ void do_remort( CHAR_DATA *ch, char *arg)
       SET SKILL, and the wipe above took it: put back what was there. */
    else if ( gsn_shadowmeld > 0 && kept_meld > 0 )
        ch->pcdata->learned[gsn_shadowmeld] = (sh_int)kept_meld;
+
+   /* Ascendance, the fifth remort's capstone (abilities_mind.c). */
+   ascendance_grant( ch );
+   /* The LEGACY picks come back at what they were; one the new class can
+      learn reopens; the life just left gives a new pick (legacy.c). */
+   legacy_remort_after( ch, kept_legacy );
 
    ch->position = POS_STANDING;
 

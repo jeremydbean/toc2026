@@ -267,14 +267,15 @@ bool has_full_kit( const CHAR_DATA *ch )
         && ch->level >= LEVEL_FULL_KIT;
 }
 
-/* Whether ch is level enough for skill sn: their class's level for it,
-   or the full kit. */
+/* Whether ch is level enough for skill sn: their class's level for it
+   (or, for a LEGACY pick, the level its past class had it at --
+   class_skill_level, legacy.c), or the full kit. */
 bool skill_level_reached( const CHAR_DATA *ch, int sn )
 {
     if ( sn < 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
 	return false;
     return has_full_kit( ch )
-        || ch->level >= skill_table[sn].skill_level[ch->class];
+        || ch->level >= class_skill_level( ch, sn );
 }
 
 /* Whether the kit holds sn: a named skill_table row, not the reserved

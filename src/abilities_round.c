@@ -81,6 +81,9 @@ static const struct
     { &gsn_lure,                15 },
     { &gsn_disguise,           300 },
     { &gsn_prank,               30 },
+    /* Stage 4 (abilities_mind.c): the fifth remort's capstone, once in
+       thirty minutes. */
+    { &gsn_ascendance,        1800 },
     { NULL,                  0 }
 };
 
@@ -587,6 +590,12 @@ static const char *round_affect_what( const AFFECT_DATA *paf, int *named_sn,
     }
     if ( paf->type == gsn_sneezing )
         return "sneezing";
+    if ( paf->type == gsn_ascendance )
+        return "an extra attack each round, 25% more damage, no stun or lag";
+    if ( paf->type == gsn_psychic_scream )
+        return "panicking";
+    if ( paf->type == gsn_dominate_mind )
+        return "dominated";
     if ( paf->location != APPLY_NONE && paf->modifier != 0 )
     {
         snprintf( buf, size, "%s %+d", affect_loc_name( paf->location ), paf->modifier );

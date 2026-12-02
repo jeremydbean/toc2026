@@ -9,7 +9,7 @@ Psionics stack. A remort wipes the whole skill table, so the powers it
 awarded were being redealt rather than added to -- a player could lose a
 discipline they had spent a life with. They are remembered by name now, in
 ``PsiKnown``, which survives the wipe and is put back from on the next
-grant. The final remort hands over all seventeen.
+grant. The final remort hands over all twenty.
 
 And the class history. The rule is that every life must be a different
 game from the last, and the class is what decides that, so the class is
@@ -49,7 +49,7 @@ FIRST_REMORT_LEVEL = 54
 MAGE, CLERIC, THIEF, WARRIOR, MONK, NECRO = range(6)
 
 # The whole psionic pool, from psionic_skill_names[] in src/stubs.c.
-PSIONIC_COUNT = 17
+PSIONIC_COUNT = 20
 
 
 def run(client, command: str, settle: float = 1.3) -> str:
@@ -154,11 +154,14 @@ class PsionicsStack(unittest.TestCase):
                 self.assertTrue(client.wait_closed())
 
             third = psionics(mud, "Mindly")
+            # Eight from the four disciplines, and the first mastery
+            # power, psychic scream (stage 4).
             self.assertEqual(
-                len(third), 8,
+                len(third), 9,
                 "the third remort should add a second power from each "
-                "discipline; got %r" % sorted(third),
+                "discipline and psychic scream; got %r" % sorted(third),
             )
+            self.assertIn("psychic scream", third)
             self.assertTrue(
                 second <= third,
                 "the powers of the earlier life were redealt rather than "

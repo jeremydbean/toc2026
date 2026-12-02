@@ -8,6 +8,35 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-01 -- new abilities, stage 4: Legacy of Past Lives, new psionics, Ascendance
+
+- LEGACY (`src/legacy.c`): each past life (ListRemorts) gives one pick -- an
+  ability that life's class had as its own (given, or GAINed in its own guild;
+  never arcane studies) that the present class cannot learn, not psionic, not
+  a remort gift. Two lives of one class give two picks. A kept ability is the
+  class's own at its past class's level and rating (`class_skill_level`,
+  `class_skill_rating`): it opens at that level, any guildmaster teaches it,
+  and it improves by use. It starts at what the life had of it: written down
+  at every remort (`LegacyLife`/`LegacyPct`), read from the life's `.remort`
+  snapshot for older lives, else 20% (20% too for an ability newer than the
+  record). Picks survive remorts; one the new class can learn reopens.
+- LEGACY walks through open picks (number or name, INFO, LIST, CONFIRM/YES,
+  CHANGE/NO, SKIP, DONE; anything else runs as a command, QUIT included).
+  LEGACY LIST, OPTIONS, CHOOSE, RESET (once; staff any time). A boxed login
+  notice the first time, a line after.
+- Psionics: Psychic Scream (40, third remort), Dominate Mind (48, fourth),
+  Psionic Storm (49, fifth), the "mastery" discipline (`src/abilities_mind.c`,
+  `stubs.c`). Practised with Salir.
+- Ascendance, the fifth remort's capstone at 20%: five rounds of an extra
+  blow, 25% more damage, no bash, trip, stunning blow or confusion; once in
+  thirty minutes.
+- Launch grant release 4 (`NEW_ABILITIES_VERSION` 4; release 3 is stage
+  3b's): the psionics where the remorts gave them, Ascendance from five
+  remorts, at 20% where the level allows. Releases are a mask (`AbilRel`):
+  a character at AbilVer 3 (stage 3b's grant) gets release 4 alone; one at
+  2 gets 3 and 4. MAX_SKILL 290. Fixture mob 32706 (a villager);
+  `tests/test_new_abilities_stage4.py`.
+
 ### 2026-12-01 -- new abilities, stage 3b: Vesper, trickery, pranks
 
 - Vesper the illusionist (mob 2410) in Dresden's Dark Alley, room 2505

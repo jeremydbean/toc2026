@@ -1317,6 +1317,10 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
        full_kit_login); its KitSk lines follow the skills. */
     fprintf( fp, "KitVer %d\n", ch->pcdata->kit_version );
     fprintf( fp, "BestVer %d\n", ch->pcdata->bestiary_version );
+    /* Which releases' grants it has had, one bit a release, so releases
+       shipped out of order are each given (abilities.c, stage 4). */
+    if ( ch->pcdata->abilities_released != 0 )
+	fprintf( fp, "AbilRel %d\n", ch->pcdata->abilities_released );
     {
 	int ci;
 
@@ -1340,6 +1344,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	ch->played + (int) (current_time - ch->logon)	);
     fprintf( fp, "ListRemorts %s~\n", ch->pcdata->list_remorts ? ch->pcdata->list_remorts : "" );
     fprintf( fp, "NumRemorts %d\n", ch->pcdata->num_remorts );
+    /* LEGACY's picks and each past life's percentages (legacy.c). */
+    legacy_write( ch, fp );
     fprintf( fp, "Note %d\n",	(int)	ch->last_note	);
     if ( ch->pcdata->stash_max != STASH_SLOTS_START )
 	fprintf( fp, "StashMax %d\n", ch->pcdata->stash_max );
@@ -3454,6 +3460,12 @@ read_done:
        whoever typed the name at the login prompt (2026-10-04). */
     psionic_sync_known( ch );
 
+    /* Each LEGACY pick's past class, from ListRemorts (legacy.c): the
+       level and rating it is practised and used at. */
+    legacy_refresh( ch );
+    /* The launch grant's releases had, squared with AbilVer (abilities.c). */
+    abilities_release_load( ch );
+
     /* Shadowmeld used to be a flat check against the remort count rather
      * than a skill. Anyone who earned it that way is given the skill, so
      * the gift does not quietly disappear the day it became one. */
@@ -3528,7 +3540,7 @@ read_done:
  * One skill name from a player file: everything up to the end of the line,
  * with surrounding whitespace and one layer of quotes removed.
  */
-static void fread_skill_name( FILE *fp, char *dest, size_t size )
+void fread_skill_name( FILE *fp, char *dest, size_t size )
 {
     char raw[MAX_INPUT_LENGTH];
     char *start = raw;
@@ -4537,6 +4549,7 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	case 'A':
 	    KEY( "AchKills", ch->pcdata->achievement_mob_kills, fread_long( fp ) );
 	    KEY( "AbilVer", ch->pcdata->abilities_version, fread_number( fp ) );
+	    KEY( "AbilRel", ch->pcdata->abilities_released, fread_number( fp ) );
 	    KEY( "AchQuests", ch->pcdata->achievement_quests_completed, fread_long( fp ) );
 	    KEY( "AchDeaths", ch->pcdata->achievement_deaths, fread_long( fp ) );
 	    /* Bit sets, read back as the bits they were written as. */
@@ -5058,6 +5071,12 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    break;
 
 	case 'L':
+	    /* LEGACY's lines (legacy.c). */
+	    if ( legacy_read( ch, word, fp ) )
+	    {
+		fMatch = true;
+		break;
+	    }
 	    KEY( "LastOut",	ch->pcdata->last_logout,	fread_number( fp ) );
 	    KEY( "LastLevel",	ch->pcdata->last_level, fread_number( fp ) );
 	    KEY( "LLev",	ch->pcdata->last_level, fread_number( fp ) );

@@ -39,7 +39,7 @@ class PsionicsSystemTests(unittest.TestCase):
             encoding="latin-1"
         )
 
-    def test_all_seventeen_powers_are_grantable_and_documented(self) -> None:
+    def test_all_twenty_powers_are_grantable_and_documented(self) -> None:
         expected = {
             "astral walk",
             "clairvoyance",
@@ -58,6 +58,10 @@ class PsionicsSystemTests(unittest.TestCase):
             "telekinesis",
             "torment",
             "transfusion",
+            # Stage 4's mastery powers (abilities_mind.c).
+            "psychic scream",
+            "dominate mind",
+            "psionic storm",
         }
         names_block = function_body(
             self.stubs,
@@ -70,7 +74,7 @@ class PsionicsSystemTests(unittest.TestCase):
         self.assertIn("static const int psi_set_sizes[4] = { 4, 4, 4, 5 }", self.stubs)
         # HELP PSIONICS lives in skills.are since the help audit (2026-10-27):
         # the commands.are copy loaded first and hid it.
-        self.assertIn("all 17 psionic skills", " ".join(self.skill_help.split()))
+        self.assertIn("all 20 psionic skills", " ".join(self.skill_help.split()))
         for name in expected:
             self.assertIn(name.upper(), self.skill_help.upper())
 

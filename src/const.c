@@ -1077,7 +1077,11 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	   "nightmare",      "project",           "psionic armor",
 	   "psychic shield", "shift",
 	   "telekinesis",    "torment",           "transfusion",
-	   "mind leech",     "enervate",          "pyrotechnics"
+	   "mind leech",     "enervate",          "pyrotechnics",
+	   /* Stage 4: the mastery powers, and the fifth remort's
+	      Ascendance (abilities_mind.c). */
+	   "psychic scream", "dominate mind",     "psionic storm",
+	   "ascendance"
 	   },
 	   {
           NULL
@@ -4245,6 +4249,42 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
         spell_null,             TAR_IGNORE,             POS_DEAD,
         &gsn_prank,            SLOT( 0),     0,     0,
         "",                     "!Pranks!"
+    },
+
+    /* Stage 4, 2026-12-01 (abilities_mind.c): the mastery psionics, given
+       by the third, fourth and fifth remorts (stubs.c), and Ascendance,
+       the fifth remort's capstone. Practised with Salir; nobody sells
+       them. */
+    {
+        "psychic scream",
+        { 40, 40, 40, 40, 40, 40 },     { 5, 5, 5, 5, 5, 5 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_psychic_scream,   SLOT( 0),     0,     12,
+        "",                     "!Psychic Scream!"
+    },
+
+    {
+        "dominate mind",
+        { 48, 48, 48, 48, 48, 48 },     { 5, 5, 5, 5, 5, 5 },
+        spell_null,             TAR_CHAR_OFFENSIVE,     POS_FIGHTING,
+        &gsn_dominate_mind,    SLOT( 0),     0,     12,
+        "",                     "!Dominate Mind!"
+    },
+
+    {
+        "psionic storm",
+        { 49, 49, 49, 49, 49, 49 },     { 5, 5, 5, 5, 5, 5 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_psionic_storm,    SLOT( 0),     0,     12,
+        "psionic storm",        "!Psionic Storm!"
+    },
+
+    {
+        "ascendance",
+        {  3,  3,  3,  3,  3,  3 },     { 5, 5, 5, 5, 5, 5 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_ascendance,       SLOT( 0),     0,     12,
+        "",                     "Your ascendance fades; you are only mortal again."
     }
 
 };

@@ -169,14 +169,18 @@ class AwakeningBandTests(unittest.TestCase):
         tail = self.grant.split("if ( selected == 0 )", 1)[1]
         self.assertIn("psionic_grant_pending = PSI_GRANT_NONE", tail[:tail.index("}")])
 
-    def test_the_name_list_and_the_sets_are_the_same_seventeen(self) -> None:
-        """psionic_sync_known walks one, grant_psionics walks the other."""
+    def test_the_name_list_and_the_sets_are_the_same_twenty(self) -> None:
+        """psionic_sync_known walks one, grant_psionics walks the other: the
+        four sets' seventeen and the mastery three (stage 4)."""
         names = re.search(r"psionic_skill_names\[\] =\s*\{(.*?)\};",
                           self.stubs, re.S).group(1)
         sets = re.search(r"psi_sets\[4\]\[6\] = \{(.*?)\};",
                          self.stubs, re.S).group(1)
-        self.assertEqual(len(re.findall(r'"[^"]+"', names)), 17)
+        mastery = re.search(r"psionic_mastery_names\[\] =\s*\{(.*?)\};",
+                            self.stubs, re.S).group(1)
+        self.assertEqual(len(re.findall(r'"[^"]+"', names)), 20)
         self.assertEqual(len(re.findall(r"&gsn_\w+", sets)), 17)
+        self.assertEqual(len(re.findall(r'"[^"]+"', mastery)), 3)
 
 
 if __name__ == "__main__":

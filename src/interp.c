@@ -622,6 +622,13 @@ const	struct	cmd_type	cmd_table	[] =
        that meant something moves. */
     { "throw",          do_throw,       POS_STANDING,    0,  LOG_NORMAL, 1 },
     { "handshake",      do_handshake,   POS_STANDING,    0,  LOG_NORMAL, 1 },
+    /* Stage 4 (2026-12-01): the mastery psionics and Ascendance
+       (abilities_mind.c), and LEGACY (legacy.c). */
+    { "psychicscream",  do_psychicscream, POS_FIGHTING,  0,  LOG_NORMAL, 1 },
+    { "dominate",       do_dominate,    POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "psionicstorm",   do_psionicstorm, POS_FIGHTING,   0,  LOG_NORMAL, 1 },
+    { "ascendance",     do_ascendance,  POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "legacy",         do_legacy,      POS_SLEEPING,    0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };
@@ -1010,6 +1017,9 @@ static const struct
     { "touch of karma", "karma"       },
     { "seven-sided strike", "sevenstrike" },
     { "army of the dead", "army"      },
+    { "psychic scream", "psychicscream" },
+    { "dominate mind",  "dominate"    },
+    { "psionic storm",  "psionicstorm" },
     { NULL,             NULL          }
 };
 
@@ -1524,6 +1534,8 @@ static const char * const order_refused_names[] =
     "stash", "withdraw", "redeem", "devote", "gain", "train", "practice",
     "join", "aquest", "gamble", "slots", "bet", "roulette", "poker",
     "combine", "accept",
+    /* LEGACY RESET is once a character, and a pick is for good. */
+    "legacy",
     NULL
 };
 

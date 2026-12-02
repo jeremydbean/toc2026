@@ -181,7 +181,9 @@ class SourceTests(unittest.TestCase):
         table = abilities[abilities.index("new_ability_table[] ="):]
         table = table[:table.index("};")]
         self.assertEqual(sorted(re.findall(r'\{ "([^"]+)",\s+3 \}', table)), sorted(NEW))
-        self.assertIn("#define NEW_ABILITIES_VERSION   3", src("merc.h"))
+        # Stage 4 raised it to 4 (tests/test_new_abilities_stage4.py).
+        self.assertGreaterEqual(int(re.search(r"#define NEW_ABILITIES_VERSION\s+(\d+)",
+                                              src("merc.h")).group(1)), 3)
 
     def test_the_help_and_the_changes(self) -> None:
         entries = help_index.load_helps(ROOT / "area")
@@ -229,8 +231,9 @@ class ReviewFixTests(unittest.TestCase):
         text = (ROOT / "tests" / "fixtures" / "area" / "ztestfix.are").read_text(encoding="latin-1")
         mobiles = text[text.index("#MOBILES"):text.index("#OBJECTS")]
         self.assertIn("#32705\nalley rat fixture~", mobiles)
-        # 32704 is stage 3a's cave troll, merged first: never the rat.
-        self.assertNotIn("#32704\nalley rat fixture~", mobiles)
+        self.assertIn("#32704\ncave troll fixture~", mobiles)
+        # Stage 4's villager came after both.
+        self.assertIn("#32706\nvillager fixture~", mobiles)
         vnums = re.findall(r"^#(\d+)$", mobiles, re.M)
         self.assertEqual(len(vnums), len(set(vnums)))
         self.assertEqual(RAT, 32705)
@@ -323,7 +326,7 @@ class VesperAndGrantTests(unittest.TestCase):
             make(mud, "Zvswar", Cla=3, Gui=3, Levl=30, Room=4207)
             make(mud, "Zvsthief", Cla=2, Gui=2, Levl=10, Room=4207)
             make(mud, "Zvsnew", Cla=0, Gui=0, Room=4207)
-            self.assertIn("\nAbilVer 3\n", (mud.player_dir / "Zvsnew").read_text(encoding="latin-1"))
+            self.assertRegex((mud.player_dir / "Zvsnew").read_text(encoding="latin-1"), r"\nAbilVer \d+\n")
             for name in ("Zvswar", "Zvsthief"):
                 patch_player_file(mud, name, AbilVer=2)
 
@@ -366,7 +369,7 @@ class VesperAndGrantTests(unittest.TestCase):
                 self.assertEqual(sk.get(name), 20, name)
             for name in ("provoke", "hamstring", "heroism", "ventriloquate"):
                 self.assertNotIn(name, sk)
-            self.assertIn("\nAbilVer 3\n", (mud.player_dir / "Zvswar").read_text(encoding="latin-1"))
+            self.assertRegex((mud.player_dir / "Zvswar").read_text(encoding="latin-1"), r"\nAbilVer [3-9]\n")
 
             with mud.connect(timeout=120) as c:
                 login(c, "Zvsthief", PW)

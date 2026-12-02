@@ -88,6 +88,8 @@ bool round_affect_free_running( const AFFECT_DATA *paf )
         /* Stage 3b (abilities_trick.c): the smoke cloud's hit roll penalty
            and the sneezing powder's sneezes. */
         &gsn_smoke_cloud,       &gsn_sneezing,
+        /* Stage 4 (abilities_mind.c). */
+        &gsn_psychic_scream,    &gsn_dominate_mind,     &gsn_ascendance,
         NULL
     };
     int i;
@@ -182,9 +184,11 @@ static void army_crumble( CHAR_DATA *skel )
 void round_effects_pulse( void )
 {
     CHAR_DATA *crumble[FOES_MAX];
+    CHAR_DATA *panic[FOES_MAX];
+    CHAR_DATA *lapse[FOES_MAX];
     CHAR_DATA *ch;
     LIST_ITERATOR iter;
-    int ncrumble = 0, i;
+    int ncrumble = 0, npanic = 0, nlapse = 0, i;
 
     FOR_EACH_CHARACTER( iter, ch )
     {
@@ -199,10 +203,24 @@ void round_effects_pulse( void )
                 continue;
             hero_each_round( ch, paf );
             trick_each_round( ch, paf );     /* sneezes: abilities_trick.c */
+            /* A panicked mobile still in a fight flees again, after the
+               walk (abilities_mind.c). */
+            if ( paf->type == gsn_psychic_scream && ch->fighting != NULL
+            &&   npanic < FOES_MAX )
+                panic[npanic++] = ch;
             paf->rounds = sh_int_clamp( paf->rounds - 1 );
             if ( paf->rounds > 0 )
                 continue;
             type = paf->type;
+            /* A dominated mobile is let go after the walk too. */
+            if ( type == gsn_dominate_mind )
+            {
+                if ( nlapse < FOES_MAX )
+                    lapse[nlapse++] = ch;
+                else
+                    paf->rounds = 1;
+                continue;
+            }
             if ( type == gsn_army_of_the_dead )
             {
                 if ( ncrumble < FOES_MAX )
@@ -229,6 +247,14 @@ void round_effects_pulse( void )
     }
     for ( i = 0; i < ncrumble; i++ )
         army_crumble( crumble[i] );
+    for ( i = 0; i < nlapse; i++ )
+        if ( !char_data_released( lapse[i] ) )
+            dominate_lapse( lapse[i] );
+    for ( i = 0; i < npanic; i++ )
+        if ( !char_data_released( panic[i] ) && panic[i]->in_room != NULL
+        &&   panic[i]->fighting != NULL && panic[i]->position > POS_STUNNED
+        &&   !panic_rooted( panic[i] ) )
+            do_flee( panic[i], "" );
 }
 
 
@@ -313,9 +339,11 @@ bool escape_grace_holds( CHAR_DATA *victim )
     return victim != NULL && !IS_NPC(victim) && is_affected( victim, gsn_escape_grace );
 }
 
+/* Roar's cowering, and Psychic Scream's panic (abilities_mind.c): the
+   mobile starts no fight of its own meanwhile. */
 bool is_cowering( CHAR_DATA *ch )
 {
-    return ch != NULL && is_affected( ch, gsn_cowering );
+    return ch != NULL && ( is_affected( ch, gsn_cowering ) || is_panicked( ch ) );
 }
 
 static bool hero_sheltered( CHAR_DATA *ch )
@@ -394,6 +422,8 @@ int hero_damage_bonus( CHAR_DATA *ch, int dt, int dam )
         more += (long long) dam * SPELLSURGE_PCT / 100;
     if ( is_affected( ch, gsn_heroism ) )
         more += (long long) dam * HEROISM_PCT / 100;
+    /* Ascendance's 25% more to everything (abilities_mind.c). */
+    more += ascendance_damage_bonus( ch, dam );
     return more > INT_MAX / 2 ? INT_MAX / 2 : (int) more;
 }
 
@@ -481,8 +511,9 @@ bool bladestorm_shrugs( CHAR_DATA *ch, CHAR_DATA *victim, const char *what )
 {
     char buf[MAX_INPUT_LENGTH];
 
+    /* Ascendance shrugs off the same (abilities_mind.c). */
     if ( !bladestorm_holds( victim ) )
-        return false;
+        return ascendance_shrugs( ch, victim, what );
     snprintf( buf, sizeof(buf), "$N's whirling blades keep your %s from landing.", what );
     act( buf, ch, NULL, victim, TO_CHAR );
     return true;

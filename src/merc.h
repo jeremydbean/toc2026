@@ -302,8 +302,9 @@ typedef enum
  */
 #define MAX_VNUM               1000000
 #define MAX_SOCIALS             512
-#define MAX_SKILL               280
+#define MAX_SKILL               290
 #define MAX_COOLDOWNS           12    /* abilities waiting at once (pcdata->cooldown) */
+#define LEGACY_LIVES            5     /* past lives a Legacy pick is kept from */
 #define AFK_ESCAPE_FLEE   1     /* WIMPY AFK FLEE */
 #define AFK_ESCAPE_RECALL 2     /* WIMPY AFK RECALL */
 #define AFK_RECENT 6            /* commands remembered; repeats of these are not play */
@@ -2921,6 +2922,32 @@ struct  pc_data
     /* The new-abilities release this character has had its launch grant
        for (AbilVer, case 'A'; abilities.c, NEW_ABILITIES_VERSION). */
     int                 abilities_version;
+    /* And which releases' grants exactly, one bit each (AbilRel, bit r
+       for release r), so a release shipped after a higher one is still
+       given (abilities.c, abilities_release_load). */
+    int                 abilities_released;
+    /* LEGACY (legacy.c; AGENTS.md "Stage 4"): for each past life, the
+       ability kept from it (0 while the pick is open), the class it was
+       lived as (from ListRemorts, legacy_refresh), what the character had
+       of each of that class's own abilities when it ended (recorded at the
+       remort, read from its pre-remort snapshot, or none: 20%), the source
+       of that record and the releases it was made after (a bit each, as
+       abilities_released). Saved as Legacy*
+       lines under case 'L'. */
+    sh_int              legacy_pick[LEGACY_LIVES];
+    sh_int              legacy_class[LEGACY_LIVES];
+    sh_int              legacy_source[LEGACY_LIVES];
+    int                 legacy_released[LEGACY_LIVES];
+    unsigned char       legacy_pct[LEGACY_LIVES][MAX_SKILL];
+    bool                legacy_reset_used;    /* the one free LEGACY RESET */
+    bool                legacy_noticed;       /* the boxed login notice was shown */
+    /* The LEGACY wizard (session only): 0 off, 1 the walk through every
+       open pick, 2 one CHOOSE awaiting its answer; the life it is on, the
+       ability awaiting CONFIRM, and the lives SKIPped this time. */
+    int                 legacy_wiz;
+    int                 legacy_wiz_life;
+    int                 legacy_wiz_sn;
+    int                 legacy_wiz_skipped;
     /* Abilities waiting out a cooldown: a skill and the wall-clock time it
        is ready again, so a wait survives logging out (Cool, case 'C';
        abilities_round.c). A ready time of 0 is a free slot. */
@@ -3489,6 +3516,11 @@ extern sh_int  gsn_disguise;
 extern sh_int  gsn_smoke_cloud;
 extern sh_int  gsn_sneezing;
 extern sh_int  gsn_prank;
+/* The new abilities, stage 4 (abilities_mind.c). */
+extern sh_int  gsn_psychic_scream;
+extern sh_int  gsn_dominate_mind;
+extern sh_int  gsn_psionic_storm;
+extern sh_int  gsn_ascendance;
 
 /* A value narrowed into a 16-bit field, saturated at its ends rather than
    wrapped (strict-warnings sweep, 2026-11-12). Anything that fits is
@@ -5146,7 +5178,7 @@ extern CHAR_DATA *event_vendor;
 
 /* The new abilities, phase 1 (abilities_round.c; AGENTS.md "New
    Abilities: Round Effects, Silence, Cooldowns, The Launch Grant"). */
-#define NEW_ABILITIES_VERSION   3   /* bump when a phase adds to new_ability_table */
+#define NEW_ABILITIES_VERSION   4   /* bump when a phase adds to new_ability_table */
 void    affect_to_char_rounds   ( CHAR_DATA *ch, AFFECT_DATA *paf, int rounds );
 void    round_effects_update    ( CHAR_DATA *ch );
 void    round_effects_tick      ( CHAR_DATA *ch );
@@ -5226,6 +5258,42 @@ int     smoke_flee_door         ( CHAR_DATA *ch, ROOM_INDEX_DATA *room );
 void    trick_each_round        ( CHAR_DATA *ch, const AFFECT_DATA *paf );
 bool    lure_whistle_zap        ( CHAR_DATA *ch, OBJ_DATA *wand, char *argument );
 void    whoopee_sat             ( CHAR_DATA *ch );
+
+/* The new abilities, stage 4 (AGENTS.md "Stage 4: Legacy Of Past Lives,
+   New Psionics, Ascendance"). legacy.c: */
+int     class_skill_level       ( const CHAR_DATA *ch, int sn );
+int     class_skill_rating      ( const CHAR_DATA *ch, int sn );
+int     legacy_skill_level      ( const CHAR_DATA *ch, int sn );
+bool    legacy_kept             ( const CHAR_DATA *ch, int sn );
+int     legacy_practice_sn      ( CHAR_DATA *ch, const char *argument );
+void    legacy_refresh          ( CHAR_DATA *ch );
+void    legacy_remort_before    ( CHAR_DATA *ch, int kept[LEGACY_LIVES] );
+void    legacy_remort_after     ( CHAR_DATA *ch, const int kept[LEGACY_LIVES] );
+void    legacy_login            ( CHAR_DATA *ch );
+bool    legacy_wizard_takes     ( CHAR_DATA *ch, const char *line );
+void    legacy_write            ( CHAR_DATA *ch, FILE *fp );
+bool    legacy_read             ( CHAR_DATA *ch, const char *word, FILE *fp );
+void    fread_skill_name        ( FILE *fp, char *dest, size_t size );   /* save.c */
+/* abilities.c: */
+bool    ability_class_own       ( int cls, int sn );
+bool    ability_learnable_now   ( CHAR_DATA *ch, int sn );
+bool    ability_held_by_right   ( CHAR_DATA *ch, int sn );
+void    ability_learnable_map   ( CHAR_DATA *ch, bool *out );
+int     new_ability_release     ( int sn );
+int     new_ability_release_bit ( int release );
+int     abilities_release_upto  ( int version );
+void    abilities_release_load  ( CHAR_DATA *ch );
+/* abilities_mind.c: the three mastery psionics and Ascendance. */
+#define REMORTS_FOR_ASCENDANCE  5
+bool    ascendance_holds        ( CHAR_DATA *ch );
+bool    ascendance_shrugs       ( CHAR_DATA *ch, CHAR_DATA *victim, const char *what );
+void    ascendance_round_strike ( CHAR_DATA *ch );
+int     ascendance_damage_bonus ( CHAR_DATA *ch, int dam );
+bool    blow_ignores_armour     ( int dt );
+bool    is_panicked             ( CHAR_DATA *ch );
+bool    panic_rooted            ( CHAR_DATA *vch );
+void    dominate_lapse          ( CHAR_DATA *ch );
+void    ascendance_grant        ( CHAR_DATA *ch );
 
 #undef  CD
 #undef  MID

@@ -716,6 +716,8 @@ void violence_update( void )
 
 	/* Bladestorm sweeps once a round; what it kills ends the fight. */
 	hero_round_strikes( ch );
+	/* Ascendance's extra blow, through one_hit (abilities_mind.c). */
+	ascendance_round_strike( ch );
 	if ( ( victim = ch->fighting ) == NULL || ch->in_room == NULL )
 	    continue;
 
@@ -2077,7 +2079,8 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
     else
     {
 	dam = blow_before_armor( ch, victim, dam, dam_type, &immune, &ward_permille );
-	if ( dam > 1 )
+	/* Psionic Storm goes straight through armour (abilities_mind.c). */
+	if ( dam > 1 && !blow_ignores_armour( dt ) )
 	    dam = number_range( blow_armor_floor( dam, blow_armor_ac( victim, dam_type ),
 	                                          IS_NPC(victim) ), dam );
     }
@@ -7723,7 +7726,7 @@ void do_stunning_blow( CHAR_DATA *ch, char *argument )
 	affect_to_char( victim, &af );
       }
       WAIT_STATE( ch, skill_table[gsn_stunning_blow].beats);
-      if ( !bladestorm_holds( victim ) )
+      if ( !bladestorm_holds( victim ) && !ascendance_holds( victim ) )
 	WAIT_STATE( victim, 1 * PULSE_VIOLENCE );
     }
     else
@@ -7750,7 +7753,7 @@ void do_stunning_blow( CHAR_DATA *ch, char *argument )
       }
       check_improve(ch,gsn_stunning_blow,false,6);
       WAIT_STATE( ch, skill_table[gsn_stunning_blow].beats);
-      if ( !bladestorm_holds( victim ) )
+      if ( !bladestorm_holds( victim ) && !ascendance_holds( victim ) )
 	WAIT_STATE( victim, 1 * PULSE_VIOLENCE );
     }
     return;

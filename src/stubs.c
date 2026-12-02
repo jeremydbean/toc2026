@@ -27,8 +27,30 @@ static const char * const psionic_skill_names[] =
     "telekinesis",
     "torment",
     "transfusion",
+    /* Stage 4: the mastery powers (abilities_mind.c). */
+    "psychic scream",
+    "dominate mind",
+    "psionic storm",
     NULL
 };
+
+/*
+ * The mastery powers (stage 4, 2026-12-01), a fifth discipline beside the
+ * four sets below and given in a fixed order: psychic scream at the third
+ * remort, dominate mind at the fourth, psionic storm at the fifth -- one
+ * more at every remort after the second, as each set gains one -- and,
+ * like everything else, all of them by the fifth.
+ */
+static const char * const psionic_mastery_names[] =
+{
+    "psychic scream", "dominate mind", "psionic storm", NULL
+};
+#define PSI_MASTERY_COUNT 3
+
+static int psionic_mastery_due( int remorts )
+{
+    return URANGE( 0, remorts - 2, PSI_MASTERY_COUNT );
+}
 
 static char *trim_psionic_selection( char *text )
 {
@@ -352,7 +374,7 @@ static void psionic_remember( CHAR_DATA *ch, const char *name )
     ch->pcdata->psionic_known = str_dup( buf );
 }
 
-/* Whether a skill number is one of the seventeen psionic powers. */
+/* Whether a skill number is one of the twenty psionic powers. */
 bool is_psionic_sn( int sn )
 {
     int i;
@@ -467,6 +489,14 @@ bool psionic_owed_by_remorts( CHAR_DATA *ch )
         if ( held < want )
             return true;
     }
+    /* The mastery powers, in their order. */
+    for ( i = 0; i < psionic_mastery_due( ch->pcdata->num_remorts ); i++ )
+    {
+        int sn = skill_lookup( psionic_mastery_names[i] );
+
+        if ( sn >= 0 && !psionic_is_known( ch, (sh_int)sn ) )
+            return true;
+    }
     return false;
 }
 
@@ -479,13 +509,70 @@ static void psi_note_granted( char *list, size_t size, sh_int sn )
     toc_strlcat( list, skill_table[(int)sn].name, size );
 }
 
+/*
+ * The mastery powers' part of a grant (stage 4): the known ones handed
+ * back at 1% where a remort wiped them, then -- for the final remort every
+ * one, for a staff list the ones it names, otherwise as many as the remort
+ * count is due, in their fixed order. Counts into *added and *selected as
+ * grant_psionics does.
+ */
+static void psionic_mastery_grant( CHAR_DATA *ch, bool is_final, bool spec_only,
+                                   char *granted, size_t size,
+                                   int *added, int *selected )
+{
+    int i, due = psionic_mastery_due( ch->pcdata->num_remorts );
+
+    for ( i = 0; psionic_mastery_names[i] != NULL; i++ )
+    {
+        int sn = skill_lookup( psionic_mastery_names[i] );
+        bool give;
+
+        if ( sn < 0 )
+            continue;
+        if ( psionic_is_known( ch, (sh_int)sn ) )
+        {
+            if ( ch->pcdata->learned[sn] < 1 )
+            {
+                char line[MAX_INPUT_LENGTH];
+
+                ch->pcdata->learned[sn] = 1;
+                psi_log( ch, "restored %s (Mastery) at 1%% from an earlier life",
+                         skill_table[sn].name );
+                snprintf( line, sizeof(line),
+                    "{0EYour mind remembers %s from an earlier life.{00\n\r",
+                    skill_table[sn].name );
+                send_to_char( line, ch );
+            }
+            (*selected)++;
+            continue;
+        }
+        if ( is_final )
+            give = true;
+        else if ( spec_only )
+            give = psionic_spec_contains( ch->pcdata->psionic_grant_spec,
+                                          skill_table[sn].name );
+        else
+            give = i < due;
+        if ( !give )
+            continue;
+        psionic_learn( ch, (sh_int)sn );
+        (*added)++;
+        (*selected)++;
+        psi_note_granted( granted, size, (sh_int)sn );
+        psi_log( ch, "granted %s (Mastery) -- %s", skill_table[sn].name,
+                 is_final ? "final remort, every power"
+                 : spec_only ? "named in the immortal spec"
+                 : "due by the remort count, in order" );
+    }
+}
+
 int grant_psionics( CHAR_DATA *ch, int chance, bool force_grant )
 {
     /* 4 thematic psionic skill sets.  A remort awards one power from each
      * set for every remort past the first -- 4 at the second remort, 8 at
      * the third, 12 at the fourth -- and the powers stack, because what
      * was awarded before is remembered by name and put back.  The final
-     * remort (num_remorts >= 5) hands over all 17, ahead of any immortal
+     * remort (num_remorts >= 5) hands over all 20 (with the mastery three), ahead of any immortal
      * spec: there is no later life to award the rest in.  An immortal
      * grantpsi with a spec otherwise honours the spec and bypasses sets.
      *
@@ -603,7 +690,8 @@ int grant_psionics( CHAR_DATA *ch, int chance, bool force_grant )
 
     if ( is_final )
     {
-        /* The final remort hands over the whole discipline: all 17 powers,
+        /* The final remort hands over the whole discipline: all 20 powers
+         * (the mastery three in psionic_mastery_grant, below),
          * ahead of any immortal-supplied list, because there is no later
          * life to award the rest in. */
         for ( s = 0; s < 4; s++ )
@@ -695,6 +783,10 @@ int grant_psionics( CHAR_DATA *ch, int chance, bool force_grant )
             }
         }
     }
+
+    /* The fifth discipline, the mastery powers (stage 4). */
+    psionic_mastery_grant( ch, is_final, spec_only, granted, sizeof(granted),
+                           &added, &selected );
 
     if ( selected == 0 )
     {

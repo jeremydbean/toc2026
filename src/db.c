@@ -280,6 +280,10 @@ int16_t		gsn_disguise;
 int16_t		gsn_smoke_cloud;
 int16_t		gsn_sneezing;
 int16_t		gsn_prank;
+int16_t		gsn_psychic_scream;
+int16_t		gsn_dominate_mind;
+int16_t		gsn_psionic_storm;
+int16_t		gsn_ascendance;
 /*
  * Locals.
  */

@@ -97,6 +97,8 @@ set(SRC_FILES
     src/abilities_round.c
     src/abilities_hero.c
     src/abilities_trick.c
+    src/abilities_mind.c
+    src/legacy.c
     src/blackmarket.c
     src/fixes.c
     src/goblin.c

@@ -104,6 +104,23 @@ A 0 0 S
 8 8 0 0
 0 0 S 0
 
+#32706
+villager fixture~
+a nervous villager~
+A nervous villager stands here, glancing at the exits.
+~
+A test fixture: a plain mobile -- no sentinel, no special, no shop -- of
+level 2 that a Psychic Scream sends out of the room
+(tests/test_new_abilities_stage4.py).
+~
+human~
+A 0 0 S
+2 0 100d100+5000 10d10+100 1d4+1 17
+-8 -8 -8 -8
+0 0 0 0
+8 8 1 0
+0 0 M 0
+
 #0
 
 #OBJECTS

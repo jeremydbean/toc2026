@@ -354,11 +354,11 @@ void do_spells(CHAR_DATA *ch, char *argument)
       if (skill_table[sn].name == NULL)
 	break;
 
-      if (skill_table[sn].skill_level[ch->class] < SKILL_LIST_LEVELS &&
+      if (class_skill_level( ch, sn ) < SKILL_LIST_LEVELS &&
 	  skill_table[sn].spell_fun != spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
-	lev = skill_table[sn].skill_level[ch->class];
+	lev = class_skill_level( ch, sn );
 	/* The lists are indexed by level: a row with no level for this class
 	   (petrify's -1) wrote before the array -- SKILLS aborted the game
 	   for an immortal holding every skill (2026-12-01). */
@@ -429,11 +429,11 @@ void do_skills(CHAR_DATA *ch, char *argument)
 	break;
 
 
-      if (skill_table[sn].skill_level[ch->class] < SKILL_LIST_LEVELS &&
+      if (class_skill_level( ch, sn ) < SKILL_LIST_LEVELS &&
 	  skill_table[sn].spell_fun == spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
-	lev = skill_table[sn].skill_level[ch->class];
+	lev = class_skill_level( ch, sn );
 	/* The lists are indexed by level: a row with no level for this class
 	   (petrify's -1) wrote before the array -- SKILLS aborted the game
 	   for an immortal holding every skill (2026-12-01). */
@@ -872,8 +872,10 @@ void check_improve( CHAR_DATA *ch, int sn, bool success, int multiplier )
     if ( success && ch->pcdata->learned[sn] > 0 )
 	achievement_record_psionic( ch, sn );
 
-    if (ch->level < skill_table[sn].skill_level[ch->class]
-    ||  skill_table[sn].rating[ch->class] == 0
+    /* A LEGACY pick counts as the class's own, at its past class's level
+       and rating (legacy.c). */
+    if (ch->level < class_skill_level( ch, sn )
+    ||  class_skill_rating( ch, sn ) == 0
     ||  ch->pcdata->learned[sn] == 0
     ||  ch->pcdata->learned[sn] == 100)
 	return;  /* skill is not known */ 
@@ -881,7 +883,7 @@ void check_improve( CHAR_DATA *ch, int sn, bool success, int multiplier )
     /* check to see if the character has a chance to learn */
     chance = 10 * int_app[get_curr_stat(ch,STAT_INT)].learn;
     chance /= (		multiplier
-		*	skill_table[sn].rating[ch->class] 
+		*	class_skill_rating( ch, sn )
 		*	4);
     chance += ch->level;
 
@@ -901,7 +903,7 @@ void check_improve( CHAR_DATA *ch, int sn, bool success, int multiplier )
 	    ch->pcdata->learned[sn]++;
 	    playlog_skill( ch, sn, ch->pcdata->learned[sn] - 1, true );
 	    playlog_exp_as( "skill use" );
-	    gain_exp(ch,2 * skill_table[sn].rating[ch->class]);
+	    gain_exp(ch,2 * class_skill_rating( ch, sn ));
 	    if ( ch->pcdata->learned[sn] >= 100 )
 		achievement_check_state( ch, true );
 	}
@@ -924,7 +926,7 @@ void check_improve( CHAR_DATA *ch, int sn, bool success, int multiplier )
 		playlog_skill( ch, sn, before, false );
 	    }
 	    playlog_exp_as( "skill use" );
-	    gain_exp(ch,2 * skill_table[sn].rating[ch->class]);
+	    gain_exp(ch,2 * class_skill_rating( ch, sn ));
 	    if ( ch->pcdata->learned[sn] >= 100 )
 		achievement_check_state( ch, true );
 	}

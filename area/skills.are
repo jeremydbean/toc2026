@@ -8,11 +8,13 @@ Salir in the Astral Plane (WALKTO SALIR); nobody sells them.
   Astral    astral walk, shift, project, telekinesis
   Defense   mindbar, psionic armor, psychic shield, transfusion
   Control   clairvoyance, confuse, mind leech, enervate, pyrotechnics
+  Mastery   psychic scream, dominate mind, psionic storm
 
 How you get them:
-  - 2nd remort: one power from each discipline; 3rd: two each; 4th:
-    three each; the 5th and final remort: all 17 psionic skills.
-    Powers stack and return after each remort.
+  - 2nd remort: one power from each of the first four disciplines; 3rd:
+    two each and psychic scream; 4th: three each and dominate mind; the
+    5th and final remort: all 20 psionic skills.  Powers stack and
+    return after each remort.
   - An immortal may grant powers, at once or with a later level.
 
 A new or returned power starts at 1%.  Each opens at its own level and
@@ -23,6 +25,8 @@ below it can be neither used nor practised:
   19 ego whip, project,       23 mindblast
      psychic shield           25 astral walk, shift
   20 pyrotechnics             28 transfusion
+  40 psychic scream           48 dominate mind
+  49 psionic storm
 
 Type a power by its whole name or its short word: ASTRAL WALK or ASTRAL,
 EGO WHIP or EGO, PSIONIC ARMOR or PSIONIC, MIND LEECH or MINDLEECH.  A
@@ -326,6 +330,69 @@ their maximum.  You lose exactly 50 whatever they gain.
 Level 28 psionic power.
 
 See also: PSIONICS, AID, HEALSPELL
+~
+
+0 'PSYCHIC SCREAM' PSYCHICSCREAM~
+Syntax: psychic scream
+
+Every mobile in the room you could attack panics and flees, and flees
+again each of the next two rounds; while it panics it starts no fight.
+Not your group, pets, charmed followers or shopkeepers.  A mobile that
+keeps its post -- a sentinel, a trainer, a healer, a banker, a quest
+master, anyone with a special -- panics where it stands and stays.
+
+  - Costs 60 mana; with nobody to frighten it costs nothing.
+  - Hyrule's own and the treasure goblin do not panic.
+
+Level 40 psionic power, given at the third remort.
+
+See also: PSIONICS, DOMINATE MIND, PSIONIC STORM
+~
+
+0 'DOMINATE MIND' DOMINATE~
+Syntax: dominate [mobile]
+
+One mobile becomes your charmed ally for four combat rounds and fights
+for you, then lets go.  Without a name, the one you are fighting.
+
+  - Costs 80 mana.  One mind at a time.
+  - Never a player, one of Hyrule's own, the treasure goblin, a
+    mobile above your level, someone else's follower, or in the city.
+  - A mind resistant to mental attack may throw it off and attack you;
+    an immune one always does.
+
+Level 48 psionic power, given at the fourth remort.
+
+See also: PSIONICS, CHARM PERSON, ORDER
+~
+
+0 'PSIONIC STORM' PSIONICSTORM~
+Syntax: psionic storm
+
+Mental damage to everybody in the room you could attack -- not your
+group, pets or shopkeepers -- that goes straight through armour.  It
+grows with your level; a saving throw halves it.  Players only within
+the usual player-killing rules.
+
+  - Costs 100 mana; with nobody to strike it costs nothing.
+
+Level 49 psionic power, given at the fifth remort.
+
+See also: PSIONICS, MINDBLAST, PSYCHIC SCREAM
+~
+
+0 ASCENDANCE~
+Syntax: ascendance
+
+The fifth remort's capstone.  For five combat rounds you strike one
+more time each round, deal 25% more damage, and no bash, trip,
+stunning blow or confusion lands on you or holds you up.  Using it
+clears a stun already on you.
+
+  - Once in thirty minutes (COOLDOWNS).
+  - Given at 20% at the fifth remort; practise it with Salir.
+
+See also: REMORT GIFTS, COOLDOWNS, NEW ABILITIES
 ~
 
 -1 EXOTIC WEAPONS WEAPON WEAPONSMASTER AXE DAGGER FLAIL MACE POLEARM SPEAR SWORD
@@ -1336,8 +1403,8 @@ Abilities with a cooldown: Bulwark (1m 30s), Tumble (1m), Still Mind
 (2m), War Cry (10m) and Guardian Angel (15m); the heroes' escapes, Last
 Stand, Army of the Dead and Heroism (10m), Spellsurge (20m), Hymn of
 Renewal, Shadow Dance, Bladestorm and Touch of Karma (5m),
-Seven-Sided Strike (2m); Lure (15s), Disguise (5m), and the pranks that
-are played on someone (30s: HELP PRANKS).
+Seven-Sided Strike (2m), Ascendance (30m); Lure (15s), Disguise (5m),
+and the pranks that are played on someone (30s: HELP PRANKS).
 
 See also: AFFECTS, NEW ABILITIES
 ~

@@ -1029,10 +1029,13 @@ void own_guild_login( CHAR_DATA *ch )
  * rules above: a trainer who serves them sells it) and whose level for its
  * class it has reached -- at 20%, free -- and is told so, with the rest and
  * who teaches them. A new character is only marked: it learns normally.
- * The mark is never reset, so a remort does not run it again, and a
- * character marked 1 gets only the rows of release 2 at the next bump.
- * Phases 2 and 3 append their rows here with the next number and raise
- * NEW_ABILITIES_VERSION.
+ * The mark is never reset, so a remort does not run it again. Which
+ * releases it has had is kept exactly too (`AbilRel`, a bit each), and
+ * every release with rows here that a character lacks is given -- so
+ * releases may ship in any order (stage 3b went live before stage 4,
+ * which brought the mask). A release
+ * appends its rows here with its own number and raises
+ * NEW_ABILITIES_VERSION to at least that number.
  ***************************************************************************/
 
 #define LAUNCH_GRANT_PERCENT 20
@@ -1082,6 +1085,15 @@ static const struct
     { "lure",               3 },
     { "disguise",           3 },
     { "smoke cloud",        3 },
+    /* Release 3 is stage 3b's. Stage 4, 2026-12-01 (abilities_mind.c):
+       the mastery psionics and Ascendance. Nobody sells them, so the
+       grant asks new_ability_qualifies, not GAIN's rules: a psionic power
+       the remorts have given (psionic_known), Ascendance from the fifth
+       remort. */
+    { "psychic scream",     4 },
+    { "dominate mind",      4 },
+    { "psionic storm",      4 },
+    { "ascendance",         4 },
     { NULL,               0 }
 };
 
@@ -1093,6 +1105,115 @@ static int new_ability_sn( int row )
     return sn > 0 && !str_cmp( skill_table[sn].name, new_ability_table[row].name ) ? sn : -1;
 }
 
+/*
+ * The releases a character has had, one bit each (AbilRel): bit r for
+ * release r. A single number (AbilVer) could not say "4 but not 3", so a
+ * release shipped after a higher one (stage 3b after stage 4) was skipped
+ * by everybody already marked with the higher (review, 2026-12-01). Each
+ * release missing from the mask is given, whatever order they came in:
+ * a file at AbilVer 3 (stage 3b's grant had) is given release 4's rows,
+ * one at AbilVer 2 releases 3 and 4.
+ */
+#define ABILITY_RELEASE_MAX  30
+
+int new_ability_release_bit( int release )
+{
+    return release >= 1 && release <= ABILITY_RELEASE_MAX ? 1 << release : 0;
+}
+
+/* Every release from 1 to version: what a file marked AbilVer version,
+   with no AbilRel, had. */
+int abilities_release_upto( int version )
+{
+    int r, mask = 0;
+
+    for ( r = 1; r <= version && r <= ABILITY_RELEASE_MAX; r++ )
+        mask |= new_ability_release_bit( r );
+    return mask;
+}
+
+/* The releases that have rows in this build, up to NEW_ABILITIES_VERSION. */
+static int new_ability_releases( void )
+{
+    int row, mask = 0;
+
+    for ( row = 0; new_ability_table[row].name != NULL; row++ )
+        if ( new_ability_table[row].version <= NEW_ABILITIES_VERSION )
+            mask |= new_ability_release_bit( new_ability_table[row].version );
+    return mask;
+}
+
+/*
+ * After a load: the mask squared with AbilVer. A file from before AbilRel
+ * had every release up to its AbilVer; a mask never holds a release above
+ * its AbilVer (the version is the newest release a grant ran for), and a
+ * file with no AbilVer has had none. Silent.
+ */
+void abilities_release_load( CHAR_DATA *ch )
+{
+    int upto;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    if ( ch->pcdata->abilities_version <= 0 )
+    {
+        ch->pcdata->abilities_released = 0;
+        return;
+    }
+    upto = abilities_release_upto( ch->pcdata->abilities_version );
+    if ( ch->pcdata->abilities_released == 0 )
+        ch->pcdata->abilities_released = upto;
+    else
+        ch->pcdata->abilities_released &= upto;
+}
+
+/* The release an ability came in (new_ability_table), or 0 for one the
+   game always had. LEGACY gives one newer than a past life's record 20%. */
+int new_ability_release( int sn )
+{
+    int row;
+
+    if ( sn <= 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+        return 0;
+    for ( row = 0; new_ability_table[row].name != NULL; row++ )
+        if ( !str_cmp( new_ability_table[row].name, skill_table[sn].name ) )
+            return new_ability_table[row].version;
+    return 0;
+}
+
+/*
+ * Whether the launch grant gives this character a row nobody sells
+ * (stage 4): a psionic power is theirs once the remorts have given it --
+ * psionic_login, just before, tops a remorted character up -- and
+ * Ascendance from the fifth remort. Sold ones go by GAIN's rules.
+ */
+static bool new_ability_unsold( int sn )
+{
+    return is_psionic_sn( sn ) || sn == gsn_ascendance;
+}
+
+static bool new_ability_qualifies( CHAR_DATA *ch, int sn, const ABILITY_SOURCE *src )
+{
+    if ( sn == gsn_ascendance )
+        return ch->pcdata->num_remorts >= REMORTS_FOR_ASCENDANCE;
+    if ( is_psionic_sn( sn ) )
+        return ch->pcdata->learned[sn] > 0;
+    return src[sn].gm != ABILITY_NONE;
+}
+
+/* The trainer row that teaches sn (PRACTICE), for a grant's notice of an
+   ability nobody sells; ABILITY_NONE if there is none. */
+static int ability_teacher_row( int sn )
+{
+    int row, i;
+
+    for ( row = 0; guildmaster_table[row].vnum != 0; row++ )
+        for ( i = 0; i < MAX_TEACH && guildmaster_table[row].can_teach[i] != NULL; i++ )
+            if ( !str_cmp( guildmaster_table[row].can_teach[i], skill_table[sn].name ) )
+                return row;
+    return ABILITY_NONE;
+}
+
 bool ability_gainable( int cls, int guild, int sn )
 {
     static ABILITY_SOURCE src[MAX_SKILL];
@@ -1101,6 +1222,208 @@ bool ability_gainable( int cls, int guild, int sn )
         return FALSE;
     ability_sources_build( cls, guild, src );
     return src[sn].gm != ABILITY_NONE;
+}
+
+/***************************************************************************
+ * What LEGACY asks (legacy.c, stage 4): a class's own abilities, and what
+ * a character can learn in the life they are living.
+ ***************************************************************************/
+
+/* Groups sold to classes that are not their own: Dawn's arcane studies
+   holds other classes' spells for the mage, thief and warrior. What a
+   class bought there is not what that class was. */
+static bool cross_class_group( int gn )
+{
+    return gn > 0 && group_table[gn].name != NULL
+        && !str_cmp( group_table[gn].name, "arcane studies" );
+}
+
+/* The guild a class belongs to when it is nobody else's: its own. */
+static int class_own_guild( int cls )
+{
+    switch ( cls )
+    {
+    case CLASS_MONK:  return GUILD_MONK;
+    case CLASS_NECRO: return GUILD_NECRO;
+    default:          return cls;   /* mage, cleric, thief, warrior */
+    }
+}
+
+static void group_named( const char *name, bool *out )
+{
+    int gn;
+
+    if ( name != NULL && ( gn = group_lookup( name ) ) >= 0 )
+        group_skills( gn, out );
+}
+
+/*
+ * A class's own abilities: what a character of that class in its own
+ * guild is given (its basics, its default and guild groups, its weapons)
+ * or could GAIN by GAIN's own rules -- a trainer who serves it selling a
+ * group rated for it, or the skill alone -- leaving out groups sold
+ * across classes (arcane studies). Only what the class has a level for
+ * below immortal. Built once a class, after the world is loaded.
+ */
+bool ability_class_own( int cls, int sn )
+{
+    static bool own[MAX_CLASS][MAX_SKILL];
+    static bool built[MAX_CLASS];
+
+    if ( cls < 0 || cls >= MAX_CLASS || sn <= 0 || sn >= MAX_SKILL
+    ||   skill_table[sn].name == NULL )
+        return FALSE;
+    if ( !built[cls] )
+    {
+        bool given[MAX_SKILL];
+        int row, i, k;
+        int guild = class_own_guild( cls );
+
+        memset( given, 0, sizeof(given) );
+        group_named( class_table[cls].base_group, given );
+        group_named( class_table[cls].default_group, given );
+        group_named( guild_group_name( guild ), given );
+        for ( row = 0; guildmaster_table[row].vnum != 0; row++ )
+        {
+            const struct guildmaster_type *gm = &guildmaster_table[row];
+
+            if ( !gm_serves_build( gm, cls, guild ) || get_mob_index( gm->vnum ) == NULL )
+                continue;
+            for ( i = 0; i < MAX_GAIN && gm->can_gain[i] != NULL; i++ )
+            {
+                int gn = group_lookup( gm->can_gain[i] );
+                int one;
+
+                if ( gn > 0 )
+                {
+                    if ( group_table[gn].rating[cls] > 0 && !cross_class_group( gn ) )
+                        group_skills( gn, given );
+                    continue;
+                }
+                if ( ( one = skill_lookup( gm->can_gain[i] ) ) > 0
+                &&   skill_table[one].spell_fun == spell_null
+                &&   skill_table[one].rating[cls] > 0 )
+                    given[one] = TRUE;
+            }
+        }
+        {
+            sh_int *const prof_gsn[8] =
+            {
+                &gsn_sword, &gsn_dagger, &gsn_spear,  &gsn_mace,
+                &gsn_axe,   &gsn_flail,  &gsn_whip,   &gsn_polearm
+            };
+
+            for ( k = 0; k < 8; k++ )
+                if ( class_table[cls].weapon_prof[k] > 0 && *prof_gsn[k] > 0 )
+                    given[*prof_gsn[k]] = TRUE;
+        }
+        for ( k = 1; k < MAX_SKILL; k++ )
+            own[cls][k] = given[k] && skill_table[k].name != NULL
+                && skill_table[k].skill_level[cls] >= 0
+                && skill_table[k].skill_level[cls] < LEVEL_IMMORTAL;
+        built[cls] = TRUE;
+    }
+    return own[cls][sn];
+}
+
+/*
+ * What this character can have in the life they are living, the way
+ * anyone of their class, guild and race does -- given by their basics,
+ * default, guild or race groups or their weapons, or theirs to GAIN --
+ * and only what their class has a level for below immortal: out[sn] for
+ * every skill at once (LEGACY asks of every ability).
+ */
+void ability_learnable_map( CHAR_DATA *ch, bool *out )
+{
+    static ABILITY_SOURCE src[MAX_SKILL];
+    int i, sn, cls;
+
+    memset( out, 0, sizeof(bool) * MAX_SKILL );
+    if ( IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    cls = ch->class;
+    if ( cls < 0 || cls >= MAX_CLASS )
+        return;
+    ability_sources_build( cls, ch->pcdata->guild, src );
+    group_named( "rom basics", out );
+    group_named( class_table[cls].base_group, out );
+    group_named( class_table[cls].default_group, out );
+    group_named( guild_group_name( ch->pcdata->guild ), out );
+    if ( ch->race >= 0 && ch->race < MAX_PC_RACE )
+        for ( i = 0; i < 5 && pc_race_table[ch->race].skills[i] != NULL; i++ )
+            group_named( pc_race_table[ch->race].skills[i], out );
+    {
+        sh_int *const prof_gsn[8] =
+        {
+            &gsn_sword, &gsn_dagger, &gsn_spear,  &gsn_mace,
+            &gsn_axe,   &gsn_flail,  &gsn_whip,   &gsn_polearm
+        };
+
+        for ( i = 0; i < 8; i++ )
+            if ( *prof_gsn[i] > 0 && class_table[cls].weapon_prof[i] > 0 )
+                out[*prof_gsn[i]] = TRUE;
+    }
+    for ( sn = 0; sn < MAX_SKILL; sn++ )
+    {
+        if ( src[sn].gm != ABILITY_NONE )
+            out[sn] = TRUE;
+        if ( skill_table[sn].name == NULL || skill_table[sn].skill_level[cls] < 0
+        ||   skill_table[sn].skill_level[cls] >= LEVEL_IMMORTAL )
+            out[sn] = FALSE;
+    }
+}
+
+/*
+ * Whether ch holds sn by right in this life, not only as a LEGACY pick:
+ * given by their basics, default, guild or race groups or their weapons,
+ * or in a group they know (GAINed). A pick that reopens because the class
+ * can now have it keeps what was learned only then; otherwise it was the
+ * pick alone, and a reopened pick with the ability kept as well would be
+ * two picks for one life (review, 2026-12-01).
+ */
+bool ability_held_by_right( CHAR_DATA *ch, int sn )
+{
+    bool map[MAX_SKILL];
+    int i, gn, cls;
+
+    if ( IS_NPC(ch) || ch->pcdata == NULL || sn <= 0 || sn >= MAX_SKILL )
+        return FALSE;
+    cls = ch->class;
+    if ( cls < 0 || cls >= MAX_CLASS )
+        return FALSE;
+    memset( map, 0, sizeof(map) );
+    group_named( "rom basics", map );
+    group_named( class_table[cls].base_group, map );
+    group_named( class_table[cls].default_group, map );
+    group_named( guild_group_name( ch->pcdata->guild ), map );
+    if ( ch->race >= 0 && ch->race < MAX_PC_RACE )
+        for ( i = 0; i < 5 && pc_race_table[ch->race].skills[i] != NULL; i++ )
+            group_named( pc_race_table[ch->race].skills[i], map );
+    for ( gn = 0; gn < MAX_GROUP && group_table[gn].name != NULL; gn++ )
+        if ( ch->pcdata->group_known[gn] )
+            group_skills( gn, map );
+    {
+        sh_int *const prof_gsn[8] =
+        {
+            &gsn_sword, &gsn_dagger, &gsn_spear,  &gsn_mace,
+            &gsn_axe,   &gsn_flail,  &gsn_whip,   &gsn_polearm
+        };
+
+        for ( i = 0; i < 8; i++ )
+            if ( *prof_gsn[i] > 0 && class_table[cls].weapon_prof[i] > 0 )
+                map[*prof_gsn[i]] = TRUE;
+    }
+    return map[sn];
+}
+
+bool ability_learnable_now( CHAR_DATA *ch, int sn )
+{
+    bool map[MAX_SKILL];
+
+    if ( sn <= 0 || sn >= MAX_SKILL )
+        return FALSE;
+    ability_learnable_map( ch, map );
+    return map[sn];
 }
 
 /* A group the grant completed is known, so GAIN does not sell it again. */
@@ -1128,15 +1451,20 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
     char place[MAX_INPUT_LENGTH];
     char walk[MAX_INPUT_LENGTH];
     DString later;
-    int was, row, ngiven = 0, nlater = 0;
+    int was, missing, row, ngiven = 0, nlater = 0;
     int later_sn[64];
 
     if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
         return;
-    was = ch->pcdata->abilities_version;
-    if ( was >= NEW_ABILITIES_VERSION )
+    was = ch->pcdata->abilities_released;
+    if ( was == 0 && ch->pcdata->abilities_version > 0 )
+        was = abilities_release_upto( ch->pcdata->abilities_version );
+    missing = new_ability_releases( ) & ~was;
+    if ( missing == 0 )
         return;
-    ch->pcdata->abilities_version = NEW_ABILITIES_VERSION;
+    ch->pcdata->abilities_released = was | missing;
+    if ( ch->pcdata->abilities_version < NEW_ABILITIES_VERSION )
+        ch->pcdata->abilities_version = NEW_ABILITIES_VERSION;
     /* Born after it, or staff: marked, nothing given -- and the mark
        saved at once. A new character's first save came before it, so a
        crash before the next one left a file with no mark, and the next
@@ -1155,9 +1483,9 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
         int sn = new_ability_sn( row );
         int level;
 
-        if ( new_ability_table[row].version <= was
+        if ( !( missing & new_ability_release_bit( new_ability_table[row].version ) )
         ||   new_ability_table[row].version > NEW_ABILITIES_VERSION
-        ||   sn < 0 || src[sn].gm == ABILITY_NONE )
+        ||   sn < 0 || !new_ability_qualifies( ch, sn, src ) )
             continue;
         level = skill_table[sn].skill_level[ch->class];
         if ( level < 0 || level >= LEVEL_IMMORTAL )
@@ -1166,7 +1494,7 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
         {
             if ( ch->pcdata->learned[sn] < LAUNCH_GRANT_PERCENT )
                 ch->pcdata->learned[sn] = LAUNCH_GRANT_PERCENT;
-            if ( src[sn].group != ABILITY_NONE )
+            if ( !new_ability_unsold( sn ) && src[sn].group != ABILITY_NONE )
                 launch_mark_group( ch, src[sn].group );
             snprintf( buf, sizeof(buf), "%s{0C%s{00", ngiven > 0 ? ", " : "",
                       skill_table[sn].name );
@@ -1189,21 +1517,36 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
     for ( row = 0; row < nlater; row++ )
     {
         int sn = later_sn[row];
+        bool unsold = new_ability_unsold( sn );
+        int teacher = unsold ? ability_teacher_row( sn ) : src[sn].gm;
+        bool grouped = !unsold && src[sn].group != ABILITY_NONE;
 
-        trainer_where( src[sn].gm, name, sizeof(name), place, sizeof(place),
-                       walk, sizeof(walk) );
-        snprintf( buf, sizeof(buf), "   {0C%s{00 at level %d%s%s%s -- %s%s%s\n\r",
-                  skill_table[sn].name, skill_table[sn].skill_level[ch->class],
-                  src[sn].group != ABILITY_NONE ? " (GAIN " : "",
-                  src[sn].group != ABILITY_NONE ? group_table[src[sn].group].name : "",
-                  src[sn].group != ABILITY_NONE ? ")" : "",
-                  name, walk[0] != '\0' ? ", WALKTO " : "", walk );
+        if ( teacher != ABILITY_NONE )
+            trainer_where( teacher, name, sizeof(name), place, sizeof(place),
+                           walk, sizeof(walk) );
+        else
+        {
+            toc_strlcpy( name, "nobody", sizeof(name) );
+            walk[0] = '\0';
+        }
+        /* One nobody sells is held already and opens at its level. */
+        if ( unsold )
+            snprintf( buf, sizeof(buf), "   {0C%s{00 at level %d (yours; practise it) -- %s%s%s\n\r",
+                      skill_table[sn].name, skill_table[sn].skill_level[ch->class],
+                      name, walk[0] != '\0' ? ", WALKTO " : "", walk );
+        else
+            snprintf( buf, sizeof(buf), "   {0C%s{00 at level %d%s%s%s -- %s%s%s\n\r",
+                      skill_table[sn].name, skill_table[sn].skill_level[ch->class],
+                      grouped ? " (GAIN " : "",
+                      grouped ? group_table[src[sn].group].name : "",
+                      grouped ? ")" : "",
+                      name, walk[0] != '\0' ? ", WALKTO " : "", walk );
         dstring_append_cstr( &later, buf );
     }
 
     /* A character who had an earlier release's grant is told in a few
        lines: the banner is for the first. */
-    if ( was >= 1 )
+    if ( was != 0 )
     {
         if ( ngiven > 0 )
         {

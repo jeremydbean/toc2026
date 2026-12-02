@@ -105,10 +105,12 @@ class PsionicTopUpTests(unittest.TestCase):
                 self.assertTrue(staff.wait_closed())
             self.assertIn("still standing", seen)
             # NOW pays at once, into the file of somebody offline: two of
-            # each discipline at three remorts.
+            # each discipline at three remorts, and the first mastery power
+            # (stage 4).
             text = (mud.player_dir / "Zpsioff").read_text(encoding="latin-1")
             known = re.search(r"(?m)^PsiKnown (.*)~", text).group(1).split(",")
-            self.assertEqual(len(known), 8, known)
+            self.assertEqual(len(known), 9, known)
+            self.assertIn("psychic scream", known)
             with mud.connect(timeout=120) as client:
                 login(client, "Zpsioff", PW)
                 client.send("quit")

@@ -3960,7 +3960,7 @@ Each remort lets you reach one level higher, to 59 after the fifth.
 
 Example: remort mypassword thief warrior elf
 
-See also: 'REMORT GIFTS', 'REMORT CLASSES', HEROLEVELS, SHADOWMELD
+See also: 'REMORT GIFTS', 'REMORT CLASSES', HEROLEVELS, SHADOWMELD, LEGACY
 ~
 
 0 'REMORT GIFTS'~
@@ -3968,14 +3968,19 @@ Each remort keeps the gifts of those before it:
 
   1st  Hunger and thirst no longer touch you.
   2nd  Psionic powers: one from each of the four disciplines.
-  3rd  A second power from each discipline; twice the carrying room;
-       twice as long before the idle void takes you; RECALL never fails
-       (from a fight it still costs experience).
-  4th  A third power from each discipline, and SHADOWMELD at 50%.
-  5th  Every psionic power, no carrying limit, and a free choice of class.
+  3rd  A second power from each discipline, and PSYCHIC SCREAM; twice
+       the carrying room; twice as long before the idle void takes you;
+       RECALL never fails (from a fight it still costs experience).
+  4th  A third power from each discipline, DOMINATE MIND, and
+       SHADOWMELD at 50%.
+  5th  Every psionic power (PSIONIC STORM among them), ASCENDANCE at
+       20%, no carrying limit, and a free choice of class.
+
+Every remort also gives a LEGACY pick: one ability of the life you leave
+to keep in every life after.
 
 Psionic powers are never lost: each life hands them back at 1%, to
-practise again.  Each opens at its own level, from 17 to 28; until then
+practise again.  Each opens at its own level, from 17 to 49; until then
 you hold it but cannot use or practise it.
 
   Remort  At level  New max  Start HP/Mana/Move  +Pracs  +Trains  Per level
@@ -3989,7 +3994,33 @@ Unspent practices and trains are kept, and the new life's are added.  "Per
 level" is added to hit points, mana and movement at each level of that
 life.
 
-See also: REMORT, PSIONICS, SHADOWMELD
+See also: REMORT, PSIONICS, SHADOWMELD, LEGACY, ASCENDANCE
+~
+
+0 LEGACY~
+Syntax: legacy
+        legacy list
+        legacy options <life>
+        legacy choose <life> <ability>
+        legacy reset
+
+Each past life lets you keep one ability of its class that your present
+class cannot learn -- not a psionic power or a remort gift.  Two lives
+of one class give two picks.
+
+  - LEGACY walks through each life with a pick open: type a number or a
+    name, then CONFIRM (or YES) or CHANGE (or NO).  INFO <number> shows
+    its help, LIST the list again (beside a shop LIST is the shop's:
+    type LEGACY), SKIP leaves a pick for later, DONE closes it.
+    Anything else you type works as usual.
+  - A kept ability starts at what you had of it in that life, never
+    below 20%, opens at the level that class learned it, is practised
+    at any guildmaster, and improves as you use it.
+  - It stays through every remort.  If a later class can learn it, the
+    pick opens again.
+  - LEGACY RESET opens every pick again, once.  Staff can reset yours.
+
+See also: REMORT, 'REMORT GIFTS', PRACTICE
 ~
 
 0 'REMORT CLASSES'~

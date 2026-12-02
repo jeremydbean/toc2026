@@ -753,7 +753,8 @@ void do_cast( CHAR_DATA *ch, char *argument )
 
     /* The full kit casts another class's spell as at its own level:
        above the caster's level the sum below would divide by zero. */
-    spell_level = skill_table[sn].skill_level[ch->class];
+    spell_level = IS_NPC(ch) ? skill_table[sn].skill_level[ch->class]
+                             : class_skill_level( ch, sn );
     if ( has_full_kit( ch ) && spell_level > ch->level )
 	spell_level = ch->level;
     if (ch->level + 2 == spell_level)

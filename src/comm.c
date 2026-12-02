@@ -1284,6 +1284,14 @@ void game_loop_unix( int control )
                     walkto_interrupt( ch, d->incomm );
                     build_wizard_input( ch, d->incomm );
                 }
+                /* The LEGACY wizard answers its own words (a number, an
+                   ability, INFO, LIST, CONFIRM, SKIP, DONE...); anything
+                   else -- QUIT among it -- goes on as a command below
+                   (legacy.c). */
+                else if ( !d->incomm_from_alias && legacy_wizard_takes( ch, d->incomm ) )
+                {
+                    walkto_interrupt( ch, d->incomm );
+                }
                 else if ( d->incomm_from_alias || split_typed_commands( d ) )
                 {
                     /* Any command but WALKTO ends a walk under way. */
@@ -4514,6 +4522,9 @@ case CON_DEFAULT_CHOICE:
 	    /* The bestiary's back-credit, once, and any bestiary
 	       achievement already made (bestiary.c). */
 	    bestiary_login( ch, is_new_character );
+	    /* LEGACY: picks a later class can learn reopen, and open ones
+	       are announced -- boxed once, a line after (legacy.c). */
+	    legacy_login( ch );
 	    /* The immortal full kit: every skill and spell at 100% from
 	       level 66, by level (handler.c), and put back below it; a file
 	       from before its snapshots gets one (abilities.c). */
