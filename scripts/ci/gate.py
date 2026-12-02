@@ -23,7 +23,8 @@ they ended, and it passes only if all of these hold:
 toc-auto-deploy deploys a commit only when this job, by name, succeeded on
 a push to main for that exact commit. It also writes the summary GitHub
 shows on the run page, and ci-durations.json, the measured module times
-that tests/ci_durations.json is refreshed from.
+that tests/ci_durations.json is refreshed from (uploaded per attempt as
+ci-durations-a<attempt>; scripts/ci/refresh_durations.py takes the newest).
 """
 from __future__ import annotations
 
@@ -367,7 +368,8 @@ def main() -> int:
         durations = {m: round(r.get("wall", 0), 1) for m, r in sorted(stats["records"].items())
                      if r.get("status") == "pass"}
         args.durations_out.write_text(json.dumps(
-            {"source": "measured by the Validate workflow's gate job", "modules": durations},
+            {"source": "measured by the Validate workflow's gate job",
+             "attempt": int(os.environ.get("GITHUB_RUN_ATTEMPT") or 1), "modules": durations},
             indent=1) + "\n")
     return 1 if problems else 0
 

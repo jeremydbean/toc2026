@@ -7,7 +7,9 @@ text: CI installs no YAML parser, and a skipped test fails the gate.
 """
 from __future__ import annotations
 
+import contextlib
 import importlib.util
+import io
 import re
 import unittest
 from pathlib import Path
@@ -189,6 +191,110 @@ class AttemptTests(unittest.TestCase):
         self.assertIn("/jobs?filter=latest", deploy)
 
 
+
+def workflow_jobs(text: str) -> dict[str, str]:
+    """validate.yml's jobs by id, each the text of its block (no YAML parser in CI)."""
+    body = text.split("\njobs:\n", 1)[1]
+    parts = re.split(r"(?m)^  ([a-z][a-z0-9-]*):\n", body)
+    return {parts[i]: parts[i + 1] for i in range(1, len(parts) - 1, 2)}
+
+
+def job_needs(block: str) -> list[str]:
+    m = re.search(r"(?m)^    needs: *(\[[^\]]*\]|\S+)", block)
+    if not m:
+        return []
+    return [n.strip() for n in m.group(1).strip("[]").split(",") if n.strip()]
+
+
+def upload_names(block: str) -> list[str]:
+    names = []
+    for step in re.split(r"(?m)^      - ", block)[1:]:
+        if "uses: actions/upload-artifact@" in step:
+            m = re.search(r"(?m)^          name: *(.+?)\s*$", step)
+            names.append(m.group(1) if m else "")
+    return names
+
+
+class RerunArtifactTests(unittest.TestCase):
+    """A re-run attempt uploads beside the first one, never onto its name:
+    upload-artifact refuses a name the run already holds (409), and the
+    gate's durations upload failing on a green re-run failed deploy-gate
+    (finding 8, 2026-12-02)."""
+
+    def rerunnable_jobs(self, jobs_: dict[str, str]) -> set[str]:
+        # The shards rerun-flakes re-runs, and every job that needs one of
+        # them, since "re-run failed jobs" re-runs the dependents too.
+        rerun = {j for j in jobs_ if RERUN.SHARD.match(j) or j in ("tests", "sanitize-tests")}
+        grew = True
+        while grew:
+            grew = False
+            for job, block in jobs_.items():
+                if job not in rerun and set(job_needs(block)) & rerun:
+                    rerun.add(job)
+                    grew = True
+        return rerun
+
+    def test_every_upload_in_a_rerunnable_job_names_its_attempt(self) -> None:
+        jobs_ = workflow_jobs(VALIDATE_YML.read_text())
+        rerun = self.rerunnable_jobs(jobs_)
+        self.assertTrue({"tests", "tests-serial", "sanitize-tests", "deploy-gate"} <= rerun, rerun)
+        seen = 0
+        for job in sorted(rerun):
+            for name in upload_names(jobs_[job]):
+                seen += 1
+                self.assertIn("${{ github.run_attempt }}", name, f"{job}: artifact {name!r}")
+        self.assertGreaterEqual(seen, 7)
+        durations = upload_names(jobs_["deploy-gate"])
+        self.assertEqual(durations, ["ci-durations-a${{ github.run_attempt }}"])
+        # The gate collects results only; a durations artifact never reaches it.
+        self.assertIn("pattern: results-*", jobs_["deploy-gate"])
+
+    def test_the_parser_sees_the_jobs(self) -> None:
+        jobs_ = workflow_jobs(VALIDATE_YML.read_text())
+        for job in ("plan", "quick", "build", "build-sanitize", "tests", "tests-serial",
+                    "sanitize-tests", "deploy-gate"):
+            self.assertIn(job, jobs_)
+        self.assertEqual(job_needs(jobs_["build"]), ["plan"])
+        self.assertEqual(upload_names(jobs_["plan"]), ["ci-plan"])
+
+    def test_the_refresh_reads_the_newest_attempts_durations(self) -> None:
+        import json
+        import tempfile
+        refresh = load("refresh_durations")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            # gh run download RUN -p 'ci-durations-*' -D root: one folder per attempt.
+            (root / "ci-durations-a1").mkdir()
+            (root / "ci-durations-a1" / "ci-durations.json").write_text(json.dumps(
+                {"source": "gate", "attempt": 1, "modules": {"test_a": 5.0}}))
+            (root / "ci-durations-a2").mkdir()
+            (root / "ci-durations-a2" / "ci-durations.json").write_text(json.dumps(
+                {"source": "gate", "attempt": 2, "modules": {"test_a": 6.0, "test_b": 9.0}}))
+            # The name before attempts were in it counts as attempt 1.
+            (root / "ci-durations").mkdir()
+            (root / "ci-durations" / "ci-durations.json").write_text(json.dumps(
+                {"source": "gate", "modules": {"test_old": 1.0}}))
+            attempt, path = refresh.newest(root)
+            self.assertEqual(attempt, 2)
+            self.assertEqual(path.parent.name, "ci-durations-a2")
+            out = root / "out.json"
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(refresh.main([str(root), "--out", str(out)]), 0)
+            self.assertEqual(json.loads(out.read_text())["modules"], {"test_a": 6.0, "test_b": 9.0})
+            # A folder name alone still orders attempts (a10 after a9).
+            for n in (9, 10):
+                (root / f"ci-durations-a{n}").mkdir()
+                (root / f"ci-durations-a{n}" / "ci-durations.json").write_text(json.dumps(
+                    {"modules": {"test_n": float(n)}}))
+            self.assertEqual(refresh.newest(root)[0], 10)
+        with tempfile.TemporaryDirectory() as tmp:
+            with contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(refresh.main([tmp, "--out", str(Path(tmp) / "o.json")]), 1)
+
+    def test_the_gate_records_its_attempt(self) -> None:
+        gate = (ROOT / "scripts" / "ci" / "gate.py").read_text()
+        self.assertTrue('"attempt": int(os.environ.get("GITHUB_RUN_ATTEMPT") or 1)' in gate,
+                        "gate.py writes the attempt into ci-durations.json")
 
 class NewestRunTests(unittest.TestCase):
     """The state sync's [skip ci] commits move main's tip every few minutes

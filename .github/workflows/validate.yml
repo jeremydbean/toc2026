@@ -604,12 +604,15 @@ jobs:
             --durations-out ci-durations.json
 
       # The measured module times, to refresh tests/ci_durations.json
-      # (which balances the shards) when they drift.
+      # (which balances the shards) when they drift. Named by attempt like
+      # the results: a re-run's gate uploading onto attempt 1's name is a
+      # 409 that failed deploy-gate after a green re-run (2026-12-02).
+      # scripts/ci/refresh_durations.py reads the newest attempt's.
       - name: Keep the measured durations
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: ci-durations
+          name: ci-durations-a${{ github.run_attempt }}
           path: ci-durations.json
           retention-days: 30
           if-no-files-found: ignore

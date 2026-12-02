@@ -418,9 +418,11 @@ python3 scripts/ci/run_tests.py --shard 3/8 --serial-mode exclude --list-plan
 The shards are planned longest first onto the least loaded, from
 `tests/ci_durations.json`, deterministically, so each shard job computes
 the same plan and none can drift from another. Refresh that file from the
-`ci-durations` artifact the gate uploads when the shards drift apart; a
-module it does not know is costed at the median, and every module at
-least two seconds.
+`ci-durations-a<attempt>` artifact the gate uploads when the shards drift
+apart (`gh run download RUN -p 'ci-durations*' -D DIR` then
+`python3 scripts/ci/refresh_durations.py DIR`, which keeps the newest
+attempt's); a module it does not know is costed at the median, and every
+module at least two seconds.
 
 **It runs from the repository root, and that is load bearing.** A third
 of the modules reach for `src/`, `area/` or `import webadmin` relative to
