@@ -18,6 +18,7 @@
 #include <time.h>
 #include "merc.h"
 #include "interp.h"
+#include "dungeon.h"
 
 #define HYRULE_GOHMA_VNUM       30223
 #define HYRULE_GANON_VNUM       30225
@@ -2709,6 +2710,13 @@ bool is_safe(CHAR_DATA *ch, CHAR_DATA *victim )
 	return true;
     }
 
+    /* No player killing in a dungeon, a DUEL's pair included (dungeon.c). */
+    if ( dungeon_pk_refused( ch, victim ) )
+    {
+	send_to_char("Not down here: the dungeon's creatures are enough.\n\r",ch);
+	return true;
+    }
+
 
     if ((ch->in_room->vnum == ROOM_VNUM_TEMPLE) ||
 	(victim->in_room->vnum == ROOM_VNUM_TEMPLE) ||
@@ -2937,6 +2945,10 @@ bool is_safe_spell(CHAR_DATA *ch, CHAR_DATA *victim, bool area )
 
     /* The Oracle is beyond spells too. */
     if ( is_oracle_mob(victim) || is_hyrule_bystander(victim) )
+	return true;
+
+    /* No player killing in a dungeon (dungeon.c). */
+    if ( dungeon_pk_refused( ch, victim ) )
 	return true;
 
     /* The Temple, the altar and safe rooms refuse a spell exactly as
@@ -3953,6 +3965,10 @@ static void raw_kill_internal( CHAR_DATA *ch, CHAR_DATA *victim,
         return;
     }
 
+    /* A dungeon counts its dead: a floor's creatures, its guardian and its
+       boss, and a member's death (dungeon.c). */
+    dungeon_death( victim, ch );
+
     /* A player's death moves everything they carry into a corpse and
        costs experience: keep a copy of them as they were, in case the
        death was a bug. */
@@ -4310,6 +4326,14 @@ void group_gain( CHAR_DATA *ch, CHAR_DATA *victim )
     {
 	if ( !is_same_group( gch, ch ) || IS_NPC(gch))
 	    continue;
+
+	/* A dungeon's creature pays a share of the member's own level, by
+	   the run's rules and its cap (dungeon.c), or nothing. */
+	if ( dungeon_award_kill( gch, victim, members ) )
+	{
+	    alignment_check_gear( gch );
+	    continue;
+	}
 
 	xp = xp_compute( gch, victim, group_levels, members );
 	{

@@ -91,6 +91,8 @@ set(SRC_FILES
     src/adventure.c
     src/hunting.c
     src/errand.c
+    src/dungeon.c
+    src/dungeon_rules.c
     src/fate.c
     src/lfg.c
     src/abilities.c

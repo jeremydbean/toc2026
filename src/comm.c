@@ -74,6 +74,7 @@
 #include "telnet_proto.h"
 #include "db.h"
 #include "dnsasync.h"
+#include "dungeon.h"
 
 #ifndef NI_MAXHOST
 #define NI_MAXHOST 1025
@@ -579,6 +580,8 @@ int main( int argc, char **argv )
     recovery_boot( );
     /* Player corpses a restart would have lost, made again (corpses.c). */
     corpse_registry_boot( );
+    /* Dungeon runs the last stop left open, closed as a crash (dungeon.c). */
+    dungeon_boot_recover( );
     /* Restores asked for through git (restores.c). */
     restores_boot( );
     snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "ROM is ready to rock on port %d.", port );
@@ -4501,6 +4504,9 @@ case CON_DEFAULT_CHOICE:
 	    rest_xp_on_login( ch );
 	    /* The quest cooldown ran while they were away (quest.c). */
 	    quest_login_cooldown( ch );
+	    /* A dungeon run that is still open, or one a crash closed
+	       (its cooldown refunded) (dungeon.c). */
+	    dungeon_login( ch );
 	    /* Corrections for bugs since fixed, each once per character
 	       (fixes.c); a character just made is born correct. */
 	    /* Their identity in the recovery ledger, which outlives any

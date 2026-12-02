@@ -1,0 +1,63 @@
+# The dungeons' tuning defaults (wiki/dungeon-design.md, section 9).
+# Live changes go to tuning.live.dat beside this file (DUNGEON TUNE SAVE),
+# which holds only the keys that differ; it is layered over these at boot
+# and at DUNGEON RELOAD, and the whole is range-checked or rejected.
+# Wave A reads the floor, enemy, experience, quest point, timer, band,
+# gearscale and loot.level_offset rows; the loot, gem and aim rows are
+# wave B's and are checked for shape only. The weights.* rows mirror
+# CLASS_WEIGHTS in webadmin/server.py: change both together.
+version 11
+floors            normal 4 hard 5
+rooms             20 30
+features          vaults 1 2  shrine 50  traps 1 2
+trash             per_room 0.9  levels -4 0
+role.hp           trash 0.8 mini 2.5 boss 6
+role.dmg          trash 1.0 mini 1.3 boss 1.5
+party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
+hard              levels 3 hp 1.4 qp 1.15
+rescale           per_floor 1
+xp.weight         trash 0.2 mini 6 boss 10
+xp.run.levels     normal 4.6 hard 4.9
+xp.run.hero       normal 7250 hard 8700
+xp.kill.max       1.0
+xp.cap.levels     5
+xp.cap.taper      0.8
+loot.trash        chance 13 junk 40 common 35 magic 21.5 rare 3 epic 0.5 legendary 0
+loot.trash.extra  consumable 10 coin 1.0 gem 1.5
+tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
+tier.vault        same_as mini gem 25
+tier.boss         junk 0 common 20 magic 45 rare 26 epic 5 legendary 4 hard_epic 7 hard_legendary 6 gem 100
+ceiling           junk 30 55 common 55 72 magic 70 82 rare 82 90 epic 90 96 legendary 96 104
+gem.allowance     6
+sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1
+gems              k 1 1 1 1 1 1 2 2 2 3  h 1 1 2 2 3 3 4 5 6 7  minlevel 1 6 12 18 24 30 36 42 48 54
+jeweler           unsocket 5 combine 2 4 7 10 15 20 30 45 60 add_socket 60
+cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
+qp.below50        per_level 105 remort 0.71
+qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
+timers            start_cooldown 20 limit_normal 90 limit_hard 110 collapse_boss 10 collapse_empty 5
+band              width 5 width_low 3 min_level 5
+gearscale         hp 0.40 dmg 0.25 floor 0 cap 1
+loot.level_offset junk 0 common 0 magic 0 rare 0
+weights.warrior     hitroll 4 damroll 4 str 2.5 dex 1 saves 0.4 con 0.3 hp 0.2 wis 0.1 int 0.1 mana 0
+weights.thief       hitroll 4 damroll 3 dex 3 str 1.8 saves 0.4 con 0.3 hp 0.2 int 0.2 wis 0.2 mana 0
+weights.monk        hitroll 4 damroll 4 dex 2 str 1.8 con 0.4 saves 0.4 wis 0.3 hp 0.2 mana 0.2 int 0.2
+weights.cleric      wis 2.5 hitroll 1.5 damroll 1.5 str 0.8 saves 0.8 mana 0.5 dex 0.3 int 0.3 con 0.25 hp 0.15
+weights.mage        int 1.6 wis 1 saves 0.8 mana 0.6 dex 0.4 con 0.35 hp 0.18 hitroll 0.1 damroll 0.1 str 0.1
+weights.necromancer int 1.6 wis 1 saves 0.8 mana 0.6 dex 0.4 con 0.35 hp 0.18 hitroll 0.1 damroll 0.1 str 0.1
+weights.all         armour 1 weapon_dice 0.5x_damroll
+aim.offclass        junk 10 common 10 magic 10 rare 10 epic 0 legendary 0
+aim.gem             class 70 any 30 boss_class 100 bound_salvage_class 100
+aim.gem.warrior     ruby 45 amethyst 20 topaz 15 emerald 10 gloomstone 5 diamond 5  boss ruby
+aim.gem.thief       emerald 45 ruby 20 amethyst 20 topaz 5 gloomstone 5 diamond 5  boss emerald
+aim.gem.monk        amethyst 45 emerald 20 ruby 20 topaz 5 gloomstone 5 diamond 5  boss amethyst
+aim.gem.cleric      topaz 45 gloomstone 20 sapphire 20 diamond 10 amethyst 5  boss topaz
+aim.gem.mage        sapphire 45 gloomstone 30 topaz 10 diamond 10 amethyst 5  boss sapphire 60 gloomstone 40
+aim.gem.necromancer gloomstone 45 sapphire 30 topaz 10 diamond 10 amethyst 5  boss gloomstone 60 sapphire 40
+aim.base.warrior    sword 30 axe 20 polearm 15 mace 10 flail 10 spear 10 whip 5
+aim.base.thief      dagger 75 sword 15 whip 10 dagger_dice_top 33 shield 0.5
+aim.base.cleric     mace 70 flail 30
+aim.base.mage       dagger 100 weapon 0.5
+aim.base.necromancer dagger 100 weapon 0.5
+aim.base.monk       weapon 0 hands 60 arms 40
+aim.power           warrior fly infravision  thief detect_hidden infravision  monk fly detect_hidden  cleric detect_invis fly  mage detect_invis detect_hidden  necromancer infravision detect_invis

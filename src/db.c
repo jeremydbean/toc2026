@@ -35,6 +35,7 @@
 #endif
 #include "db.h"
 #include "memrange.h"
+#include "dungeon.h"
 
 DECLARE_DO_FUN( do_look );
  
@@ -753,6 +754,9 @@ void boot_db( void )
         /* The bestiary's lists, then its achievement rows: before any
            player is read, so their saved rows are known (bestiary.c). */
         bestiary_boot( );
+        /* The dungeons' tuning, theme and looks (dungeon.c), after the
+           mobiles they borrow from. */
+        dungeon_boot( );
 //	load_relics();  REMOVERELIC
     }
 

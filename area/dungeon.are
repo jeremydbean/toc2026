@@ -1,0 +1,378 @@
+#AREA   { ALL } ToC     The Dungeons~
+
+#HELPS
+0 DUNGEON~
+Syntax: dungeon                 how your run stands, or whether you may start
+        dungeon start           start a run, with your group in the hall
+        dungeon join <leader>   join your group leader's run
+        dungeon leave           leave the run, and go back to the hall
+        dungeon return          back to the start of your run's floor
+        dungeon shrine          pray at a shrine you have found
+
+Random dungeons lie under the great oak.  Hollis Vane, the Dungeon Warden,
+keeps their hall: from the centre of the Oak Tree Square go DOWN, then EAST.
+
+  - Levels 5 to 59, alone or in a group of up to four, each within 5
+    levels of the highest of you (3 below level 20).
+  - One run every 20 minutes, never while an AQUEST contract is out, and
+    one character from each connection.
+  - Four floors of 20 to 30 rooms.  Each floor is made when you first
+    reach it, at the level of the highest of you then, so the dungeon
+    grows with you.  A guardian holds the stair down, which is one way;
+    the boss waits at the bottom.  Vaults want a key, shrines bless,
+    some corridors are trapped.
+  - Most experience comes from the guardians and the boss, and a run
+    gives at most five levels.  Below level 50, clearing a floor (its
+    guardian and three in four of its creatures) pays quest points for
+    the levels you gained there; at 50 and above it pays 50, and the
+    boss 80, up to a daily limit.
+  - No recall and no player killing inside.  Death is an ordinary
+    death: DUNGEON RETURN takes you back.  If everyone is out, the
+    dungeon collapses in five minutes; a run lasts at most 90 minutes.
+
+See also: AQUEST, HERO, GROUP, ACHIEVEMENTS
+~
+
+60 'DUNGEON STAFF' DUNGEONADMIN~
+Syntax: dungeon list                every run, its floor, level and party
+        dungeon stat <run>          one run in full
+        dungeon goto <run>          to the start of a run's floor
+        dungeon close <run>         collapse it now; its cooldowns refunded
+        dungeon seed [number]       the next run's seed (one run), or yours
+        dungeon off | on            close or open the dungeons to players
+        dungeon runs [n]            the last runs from log/dungeons.tsv
+        dungeon reload              read the tuning files again
+        dungeon tune show           every override beside its default
+        dungeon tune set <key> <field> <value>   an experiment, not saved
+        dungeon tune save           the experiment to tuning.live.dat
+        dungeon tune reset [key]    clear the overrides, or one key
+        dungeon start test [level]  a run for you alone, switch or not
+        dungeon clear [all]         slay the floor's creatures (ALL: and its
+                                    guardian and boss); no experience
+
+The dungeons start switched OFF, and the switch is kept across reboots
+(area/dungeon_switch.txt).  While off, players are told the dungeons are
+not open yet; staff may still run one with DUNGEON START TEST.
+
+Tuning: area/dungeon/tuning.dat holds the defaults (in git), and
+area/dungeon/tuning.live.dat the host's overrides, only the keys that
+differ.  Both are checked whole at boot and at RELOAD; a bad file is
+refused and the old table kept.  Every run is stamped with the hash of
+the table it ran under, and runs already going keep their table.
+TUNE SET changes one field of a key, or a whole key's values, in memory.
+
+A crash or reboot closes the runs that were open as reason=crash at the
+next boot; their players wake in the hall with their cooldown refunded.
+~
+
+0 $~
+
+#MOBILES
+#39800
+hollis vane warden dungeon~
+Hollis Vane, the Dungeon Warden~
+Hollis Vane, the Dungeon Warden, leans on a staff beside the sealed stair.
+~
+A spare, grey man in a long coat of faded green, with a ring of old iron
+keys at his belt and a lantern that never seems to need oil.  He has
+watched more people go down those stairs than he will say, and he counts
+the ones who come back.  Type DUNGEON to hear what he has to tell you.
+~
+human~
+ABVX 0 0 S
+55 0 1d1+3000 1d1+100 4d8+20 8
+-20 -20 -20 -20
+0 0 0 0
+8 8 1 0
+0 0 M 0
+#39801
+mirabel ashgrove jewel-wright jeweler~
+Mirabel Ashgrove, jewel-wright~
+Mirabel Ashgrove, jewel-wright, sorts stones at a narrow bench.
+~
+A small, sharp-eyed woman with a loupe pushed up into her greying hair.
+Trays of rough stones sit at her elbow, sorted by a system only she
+understands.  Her bench is not open for business yet.
+~
+human~
+ABVX 0 0 S
+50 0 1d1+2500 1d1+100 3d8+15 8
+-20 -20 -20 -20
+0 0 0 0
+8 8 2 0
+0 0 M 0
+#39810
+dungeon creature~
+a dungeon creature~
+A dungeon creature lurks here.
+~
+A template: the dungeons give it a look and its strength when it is made.
+~
+human~
+ABF 0 0 S
+1 0 1d1+10 1d1+0 1d4+0 0
+0 0 0 0
+0 0 0 0
+8 8 0 0
+0 0 M 0
+#39811
+dungeon guardian~
+a dungeon guardian~
+A dungeon guardian bars the way here.
+~
+A template: the dungeons give it a look and its strength when it is made.
+~
+human~
+ABF 0 0 S
+1 0 1d1+10 1d1+0 1d4+0 0
+0 0 0 0
+0 0 0 0
+8 8 0 0
+0 0 M 0
+#39812
+dungeon boss~
+a dungeon boss~
+A dungeon boss waits here.
+~
+A template: the dungeons give it a look and its strength when it is made.
+~
+human~
+ABF 0 0 S
+1 0 1d1+10 1d1+0 1d4+0 0
+0 0 0 0
+0 0 0 0
+8 8 0 0
+0 0 M 0
+#0
+
+#OBJECTS
+#39800
+key vault tarnished~
+a tarnished vault key~
+A tarnished vault key lies here.~
+iron~
+18 0 A
+0 0 0 0 0
+1 1 0 P
+#39801
+shrine pale stone~
+a shrine of pale stone~
+A shrine of pale stone glows faintly here.~
+stone~
+12 0 0
+0 0 0 0 0
+1 1000 0 P
+E
+shrine pale stone~
+A waist-high block of pale stone, its top worn hollow by many hands.  A
+faint light rises from it.  DUNGEON SHRINE asks its blessing, once.
+~
+#39802
+chest iron-bound vault~
+an iron-bound chest~
+An iron-bound chest sits here.~
+iron~
+15 0 0
+1000 0 0 1000 100
+1 1000 0 P
+#39803
+light shaft pale home~
+a shaft of pale light~
+A shaft of pale light falls from somewhere far above.~
+energy~
+13 0 0
+0 0 0 0 0
+1 0 0 P
+E
+light shaft pale home~
+It is the way home.  DUNGEON LEAVE takes you up it to the hall.
+~
+#39820
+dungeon weapon~
+a dungeon weapon~
+A dungeon weapon lies here.~
+iron~
+5 0 AN
+1 1 4 3 0
+1 5 0 P
+#39821
+dungeon great weapon~
+a dungeon great weapon~
+A dungeon great weapon lies here.~
+iron~
+5 0 ANP
+1 1 4 3 F
+1 10 0 P
+#39822
+dungeon fist wraps~
+dungeon fist wraps~
+A pair of dungeon fist wraps lies here.~
+cloth~
+9 0 AH
+0 0 0 0 0
+1 1 0 P
+#39823
+dungeon body armour~
+dungeon body armour~
+A piece of dungeon body armour lies here.~
+iron~
+9 0 AD
+0 0 0 0 0
+1 10 0 P
+#39824
+dungeon helm~
+a dungeon helm~
+A dungeon helm lies here.~
+iron~
+9 0 AE
+0 0 0 0 0
+1 3 0 P
+#39825
+dungeon leggings~
+dungeon leggings~
+A pair of dungeon leggings lies here.~
+iron~
+9 0 AF
+0 0 0 0 0
+1 4 0 P
+#39826
+dungeon boots~
+dungeon boots~
+A pair of dungeon boots lies here.~
+leather~
+9 0 AG
+0 0 0 0 0
+1 3 0 P
+#39827
+dungeon gauntlets~
+dungeon gauntlets~
+A pair of dungeon gauntlets lies here.~
+iron~
+9 0 AH
+0 0 0 0 0
+1 2 0 P
+#39828
+dungeon sleeves~
+dungeon sleeves~
+A pair of dungeon sleeves lies here.~
+iron~
+9 0 AI
+0 0 0 0 0
+1 3 0 P
+#39829
+dungeon shield~
+a dungeon shield~
+A dungeon shield lies here.~
+iron~
+9 0 AJ
+0 0 0 0 0
+1 6 0 P
+#39830
+dungeon cloak~
+a dungeon cloak~
+A dungeon cloak lies here.~
+cloth~
+9 0 AK
+0 0 0 0 0
+1 2 0 P
+#39831
+dungeon belt~
+a dungeon belt~
+A dungeon belt lies here.~
+leather~
+9 0 AL
+0 0 0 0 0
+1 1 0 P
+#39832
+dungeon bracer~
+a dungeon bracer~
+A dungeon bracer lies here.~
+iron~
+9 0 AM
+0 0 0 0 0
+1 1 0 P
+#39833
+dungeon ring~
+a dungeon ring~
+A dungeon ring lies here.~
+silver~
+9 0 AB
+0 0 0 0 0
+1 1 0 P
+#39834
+dungeon amulet~
+a dungeon amulet~
+A dungeon amulet lies here.~
+silver~
+9 0 AC
+0 0 0 0 0
+1 1 0 P
+#39835
+dungeon charm held~
+a dungeon charm~
+A dungeon charm lies here.~
+bone~
+9 0 AO
+0 0 0 0 0
+1 1 0 P
+#39836
+dungeon stone~
+a dungeon stone~
+A dungeon stone lies here.~
+stone~
+8 0 A
+0 0 0 0 0
+1 1 0 P
+#0
+
+#ROOMS
+#39800
+The Dungeon Warden's Hall~
+A long, low hall cut into the bedrock beneath the great oak, lit by
+lanterns hung from the roots that break through the ceiling.  Benches line
+the walls for parties gathering their nerve.  At the far end a stair goes
+down behind a grille of black iron, and beside it the warden keeps his
+post.  A jeweller's bench stands in an alcove nearby.
+
+West leads back to the entrance to the Hall of Heroes.  North is the
+sealed stair.  HELP DUNGEON tells you what the warden offers.
+~
+0 CDK 0
+D0
+The sealed stair.
+~
+~
+0 -1 39801
+D3
+The entrance to the Hall of Heroes.
+~
+~
+0 -1 4649
+E
+grille iron stair~
+The stair beyond the grille goes down into a dark no lantern reaches.
+The warden opens it for those who ask: DUNGEON START.
+~
+S
+#39801
+The Sealed Stair~
+A landing of worn stone before a door of black iron.  The door is warm to
+the touch and hums faintly, as if something far below were breathing.
+Scratched into the wall beside it are tallies, names and a few short
+prayers.  The warden's hall is back to the south.
+~
+0 CDK 0
+D2
+The warden's hall.
+~
+~
+0 -1 39800
+S
+#0
+
+#RESETS
+M 0 39800 1 39800
+M 0 39801 1 39800
+S
+
+#$

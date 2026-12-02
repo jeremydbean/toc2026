@@ -1,0 +1,64 @@
+# The crypt theme (wiki/dungeon-design.md, section 2). One entry a line.
+# #NAMES     what a run of this theme is called (WHERE, STATUS)
+# #OPEN      a room's title
+# #DETAIL    a sentence of a room's description; a room takes two
+# #RACES     the races its enemies are drawn from (area/bestiary.dat)
+# #BOSSNAME  the boss's name, and #EPITHET what follows it
+# #FEATURES  kind|title|the sentence that ends the room's description
+#            kinds: entry stairs boss guard vault shrine trap
+#NAMES
+Sunken Crypt
+Ossuary of the Drowned Kings
+Barrow of the Nameless
+Charnel Deep
+Vaults of the Last Vigil
+#OPEN
+A narrow burial passage
+A low vaulted crypt
+A row of empty niches
+A collapsed ossuary
+A dripping catacomb
+A hall of stone coffins
+A cramped burial cell
+A bone-lined gallery
+A sunken mourning chapel
+A cold embalming room
+A crooked stair landing
+A choked tomb corridor
+#DETAIL
+Bones are stacked in the walls here, skulls facing out in neat rows.
+Water drips from the ceiling and pools between the flagstones.
+The air is cold and smells of wet stone and old incense.
+Names were carved over the niches once; the damp has taken most of them.
+A lid lies broken beside an open coffin, and the coffin is empty.
+Roots have pushed through the ceiling and hang down like grey hair.
+Candle stubs line a ledge, every one burned to the stone.
+Faded paintings of mourners walk in procession along the plaster.
+The floor slopes gently downward, worn smooth by a thousand funerals.
+Something has gnawed the edges of the burial shelves.
+A draught moves along the floor, though there is no door to let it in.
+Rusted iron rings are set into the walls at shoulder height.
+#RACES
+undead ghost wraith vampire bat spider arachnid rat centipede demon
+#BOSSNAME
+Morthal
+Vessiane
+Old Grieve
+Corran Ashfell
+Ilsabet
+Dunmarrow
+#EPITHET
+the Hollow King
+the Last Mourner
+Keeper of the Drowned
+the Bone Abbess
+Lord of the Low Vaults
+the Unburied
+#FEATURES
+entry|The foot of the stair|The stair you came down is gone behind you; only stone remains.
+stairs|A stair going down|A narrow stair winds down into deeper dark.
+guard|An antechamber of black stone|A great door to one side stands open on a deeper chamber.
+boss|The burial throne|A throne of fused bones stands at the far end of the chamber.
+vault|A sealed burial vault|An iron-bound chest sits in the middle of the floor.
+shrine|A forgotten shrine|A shrine of pale stone glows faintly here (DUNGEON SHRINE).
+trap|A trapped corridor|Old pressure plates are set into the floor; tread carefully.

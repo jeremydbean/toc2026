@@ -5,14 +5,15 @@ the progression and collection model used by modern MMORPGs. Achievements are
 recognition and long-term goals: they award points, dates, and announcements,
 but never combat stats or economic rewards.
 
-The catalog holds **408** achievements: 203 from before 2026-10-25, the
+The catalog holds **428** achievements: 203 from before 2026-10-25, the
 175 of the 2026-10-25 expansion (rare encounters, more named bosses,
 combat and teamwork, skills and crafting, quests and exploration, Hyrule's
 actions and secrets, collection, services and world events), 8 close
 calls and comedy rows from 2026-11-01, 3 for the holiday fairs from
 2026-11-02, 10 for exploration maps from 2026-11-12, and 7 more for maps
 and the cartographer from 2026-11-13, and 2 for the tutorial and the
-Oracle the same day. Every point
+Oracle the same day, and 20 for the random dungeons from 2026-12-02 (the
+Dungeons category; wiki/dungeon-design.md, section 8). Every point
 earned is also a **mark** that can be spent at `REDEEM` on cosmetic and
 convenience perks; spending marks never lowers points.
 
@@ -29,7 +30,8 @@ convenience perks; spending marks never lowers points.
 | `redeem` | Marks held and what they buy |
 
 Categories are `character`, `combat`, `encounters`, `quests`, `exploration`,
-`collection`, `crafting`, `misadventure`, `economy`, and `hyrule`. The command
+`collection`, `crafting`, `misadventure`, `economy`, `hyrule`, `bestiary` and
+`dungeons`. The command
 accepts normal unambiguous command prefixes, but full category names are
 clearest. `score` also shows earned count and achievement points.
 
@@ -420,6 +422,26 @@ the hooks are installed.
 | `explored-50` | No Stone Unturned V | Walk into every room of 50 areas. | 60 |  | as explored-1 | as explored-1 |
 | `oracle-asked` | Seeker of Answers | Ask the Oracle a question in her sanctum. | 10 |  | oracle.c, the question accepted (beside oracle_journal) | from now |
 | `tutorial-done` | Schooled | See the tutorial through: Mud School to its diploma, a first fight and level, and the Oracle. | 10 |  | tutorial.c tut_finished | from now |
+| `dungeon-first` | Into the Dark | Complete a dungeon: its boss slain. | 5 |  | dungeon.c dungeon_complete -> ACH_CTR_DUNGEON_RUNS | starts at 0 |
+| `dungeon-10` | Regular Below | Complete 10 dungeons. | 10 |  | as dungeon-first | as dungeon-first |
+| `dungeon-50` | Deep Regular | Complete 50 dungeons. | 25 |  | as dungeon-first | as dungeon-first |
+| `dungeon-100` | Dungeon Crawler | Complete 100 dungeons. | 40 |  | as dungeon-first | as dungeon-first |
+| `dungeon-250` | Lives Underground | Complete 250 dungeons. | 75 |  | as dungeon-first | as dungeon-first |
+| `floors-25` | Stairs Down | Clear 25 dungeon floors. | 10 |  | dungeon.c dungeon_floor_clear -> ACH_CTR_DUNGEON_FLOORS | starts at 0 |
+| `floors-100` | Hundred Floors | Clear 100 dungeon floors. | 25 |  | as floors-25 | as floors-25 |
+| `floors-500` | Bottomless | Clear 500 dungeon floors. | 50 |  | as floors-25 | as floors-25 |
+| `boss-first` | Crowned in Bone | Slay a dungeon boss. | 5 |  | dungeon.c dungeon_complete -> ACH_CTR_DUNGEON_BOSSES | starts at 0 |
+| `boss-25` | Kingslayer | Slay 25 dungeon bosses. | 20 |  | as boss-first | as boss-first |
+| `boss-100` | Throne Breaker | Slay 100 dungeon bosses. | 50 |  | as boss-first | as boss-first |
+| `theme-crypt` | Crypt Cleared | Complete a crypt dungeon. | 10 |  | dungeon.c dungeon_complete | from now |
+| `deathless` | Not a Scratch Lost | Complete a dungeon with nobody in the party dying. | 15 |  | dungeon.c dungeon_complete | from now |
+| `solo` | Alone in the Dark | Complete a dungeon alone. | 20 |  | dungeon.c dungeon_complete | from now |
+| `no-shrine` | Unblessed | Complete a dungeon without using a shrine. | 10 |  | dungeon.c dungeon_complete | from now |
+| `full-clear` | Nothing Left Behind | Complete a dungeon with every creature slain and every vault opened. | 20 |  | dungeon.c dungeon_complete | from now |
+| `party-four` | Full Company | Complete a dungeon with four players. | 10 |  | dungeon.c dungeon_complete | from now |
+| `fast-normal` | Swift Descent | Complete a Normal dungeon in under 30 minutes. | 20 |  | dungeon.c dungeon_complete | from now |
+| `last-light` | Last Light | Slay a dungeon boss with under a minute left. | 10 | yes | dungeon.c dungeon_complete | from now |
+| `grew-down` | Grew Up Down There | Gain 5 levels in one dungeon. | 15 |  | dungeon.c dungeon_complete | from now |
 
 ### Deferred candidates
 
@@ -486,7 +508,7 @@ character save, quit, autosave, snapshot, backup, and restore behavior.
 
 The catalog and command live in `src/achievements.c`. `PC_DATA` reserves 512
 timestamp slots through `MAX_ACHIEVEMENTS`, checked at compile time by
-`achievement_table_must_fit`; the current catalog uses 408. Add a new entry
+`achievement_table_must_fit`; the current catalog uses 428. Add a new entry
 only with a unique key that will never be repurposed, at the end of the
 table, and never move an old row.
 

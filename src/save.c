@@ -24,6 +24,7 @@
 #include <time.h>
 #include "merc.h"
 #include "numparse.h"
+#include "dungeon.h"
 #if defined(unix) && defined(CHGRP_TO)
 #include <grp.h>
 #endif
@@ -1389,13 +1390,20 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
        wake up.  oracle_saved_room() names the room they prayed from (or the
        Temple), so a quit, a link-death or a crash puts them back where the
        audience began. */
-    fprintf( fp, "Room %d\n",
+    /* Nor inside a dungeon, whose rooms a reboot does not keep: the
+       warden's hall instead (dungeon.c). */
+    fprintf( fp, "Room %d\n", dungeon_saved_room( ch,
         oracle_saved_room( ch ) > 0
             ? oracle_saved_room( ch )
             : (  ch->in_room == get_room_index( ROOM_VNUM_LIMBO )
               && ch->was_in_room != NULL )
                 ? ch->was_in_room->vnum
-                : ch->in_room == NULL ? 3001 : ch->in_room->vnum );
+                : ch->in_room == NULL ? 3001 : ch->in_room->vnum ) );
+    if ( ch->pcdata->dungeon_run != 0 || ch->pcdata->dungeon_cooldown != 0
+    ||   ch->pcdata->dungeon_qp_today != 0 || ch->pcdata->dungeon_best != 0 )
+	fprintf( fp, "Dungeon %d %ld %ld %d %d\n", ch->pcdata->dungeon_run,
+	    (long) ch->pcdata->dungeon_cooldown, ch->pcdata->dungeon_qp_day,
+	    ch->pcdata->dungeon_qp_today, ch->pcdata->dungeon_best );
 
     fprintf( fp, "HMV  %d %d %d %d %d %d\n",
 	s_hit, s_max_hit, s_mana, s_max_mana, ch->move, ch->max_move );
@@ -4860,6 +4868,27 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 		fMatch = true;
 		break;
 	    }
+	    /* The dungeons (dungeon.c): run, cooldown, hero quest points
+	       counted today and the day, best clear. */
+	    if ( !str_cmp( word, "Dungeon" ) )
+	    {
+		int run = fread_number( fp );
+		long cooldown = fread_long( fp );
+		long day = fread_long( fp );
+		int today = fread_number( fp );
+		int best = fread_number( fp );
+
+		ch->pcdata->dungeon_run      = run > 0 ? run : 0;
+		/* Never longer than a day from now: a clock stepped back or a
+		   hand edit must not lock someone out. */
+		ch->pcdata->dungeon_cooldown = cooldown > 0
+		    ? (time_t) UMIN( cooldown, (long) current_time + 86400L ) : 0;
+		ch->pcdata->dungeon_qp_day   = day;
+		ch->pcdata->dungeon_qp_today = today > 0 ? today : 0;
+		ch->pcdata->dungeon_best     = best > 0 ? best : 0;
+		fMatch = true;
+		break;
+	    }
 	    /* When a daily given up lets the next one be asked for. */
 	    if ( !str_cmp( word, "DailyWait" ) )
 	    {
@@ -5228,7 +5257,7 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 
 	    if ( !str_cmp( word, "Room" ) )
 	    {
-		ch->in_room = get_room_index( fread_number( fp ) );
+		ch->in_room = get_room_index( dungeon_loaded_room( fread_number( fp ) ) );
 		if ( ch->in_room == NULL )
 		    ch->in_room = get_room_index( ROOM_VNUM_LIMBO );
 		if(ch->in_room == get_room_index( 9 ) )

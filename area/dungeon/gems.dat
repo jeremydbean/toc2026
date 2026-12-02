@@ -1,0 +1,27 @@
+# Gems (wiki/dungeon-design.md, section 5). Wave B reads this; the 70 gem
+# prototypes (one a type and grade) take vnums 39900-39969 then.
+#
+# grade  name  min_level  k  h        (k whole points, h the grade part)
+grade chipped    1  1 1
+grade flawed     6  1 1
+grade cut       12  1 2
+grade clear     18  1 2
+grade flawless  24  1 3
+grade perfect   30  1 3
+grade radiant   36  2 4
+grade brilliant 42  2 5
+grade exalted   48  2 6
+grade Devotan   54  3 7
+#
+# type  name  owner | weapon | armour | jewel
+# Each place is apply amount pairs; amounts are k, h, h/2 (floor), k/2
+# (floor), k/2+ (ceiling), 2k, 3k, 4k, 5k, k+h, 2k+h, 3k+h, 4k+h, 5k+h.
+# "fist" is the amethyst's row in fist wraps; "flag <weapon flag> <grade>"
+# a weapon flag from that grade up.
+type ruby       warrior     | damroll k hp h | str k hp h/2 | str k
+type emerald    thief       | hitroll k | dex k | dex k
+type amethyst   monk        | hitroll k/2 damroll k/2 fist hitroll k damroll k/2+ | armour -2k saves -k | armour -2k saves -k
+type topaz      cleric      | damroll k mana 2k+h flag flaming perfect | wis k mana k+h | wis k mana k+h
+type sapphire   mage        | mana 2k flag frost perfect | mana 5k+h | int k mana 3k+h
+type gloomstone necromancer | mana 4k+h flag vampiric Devotan | mana 3k+h saves -k hp k | mana 3k+h saves -k hp k
+type diamond    everyone    | mana k saves -k | mana 2k saves -k | mana 2k saves -k

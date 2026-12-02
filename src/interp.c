@@ -630,6 +630,9 @@ const	struct	cmd_type	cmd_table	[] =
     { "psionicstorm",   do_psionicstorm, POS_FIGHTING,   0,  LOG_NORMAL, 1 },
     { "ascendance",     do_ascendance,  POS_FIGHTING,    0,  LOG_NORMAL, 1 },
     { "legacy",         do_legacy,      POS_SLEEPING,    0,  LOG_NORMAL, 1 },
+    /* Random dungeons (dungeon.c, 2026-12-02): last, so no shorter word
+       moves -- DU is still DUMMY, and DUN is new. */
+    { "dungeon",        do_dungeon,     POS_RESTING,     0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };

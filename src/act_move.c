@@ -19,6 +19,7 @@
 #include <strings.h> /* for bzero() */
 #include "merc.h"
 #include "interp.h"
+#include "dungeon.h"
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_look		);
@@ -352,6 +353,9 @@ bool travel_spell_refuses( CHAR_DATA *ch, ROOM_INDEX_DATA *to )
         return true;
     if ( is_staff( ch ) )
         return false;
+    /* Nobody into or out of a dungeon by magic (dungeon.c). */
+    if ( dungeon_travel_refuses( ch, to ) )
+        return true;
     /* A sealed Hyrule room takes nobody by magic, a mobile sent there
        included (review, 2026-11-10: TELEPORT cast at a mobile). */
     if ( hyrule_room_sealed( to ) )
@@ -1342,6 +1346,14 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
     if ( !IS_NPC(ch) && IS_SET(ch->act, PLR_STASIS) )
     {
 	send_to_char( "You are held in place and cannot move!\n\r", ch );
+	return;
+    }
+
+    /* A dungeon's stair down makes the floor below the first time it is
+       taken, and the light home leads out (dungeon.c). */
+    if ( dungeon_move_refused( ch, door ) )
+    {
+	runner = 2;
 	return;
     }
 

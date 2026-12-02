@@ -9,6 +9,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "magic.h"
+#include "dungeon.h"
 
 #define HYRULE_DUNGEON_MASK 0x1FFUL
 /* Staff by level (is_staff; owner, 2026-11-12: trusted mortals act as
@@ -30,6 +31,7 @@ typedef enum
     ACH_CAT_ECONOMY,
     ACH_CAT_HYRULE,
     ACH_CAT_BESTIARY,           /* generated at boot (bestiary.c) */
+    ACH_CAT_DUNGEON,            /* the dungeons (dungeon.c) */
     ACH_CAT_COUNT
 } ACHIEVEMENT_CATEGORY;
 
@@ -103,7 +105,8 @@ static const char *const achievement_category_names[ACH_CAT_COUNT] =
     "Misadventure",
     "Economy",
     "Hyrule",
-    "Bestiary"
+    "Bestiary",
+    "Dungeons"
 };
 
 static const int hyrule_dungeon_entrances[9] =
@@ -614,7 +617,29 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "explored-50", "No Stone Unturned V", "Walk into every room of 50 areas.", ACH_CAT_EXPLORATION, 60, false, ACH_REQ_SET, 50, ACH_SET_EXPLORED_AREAS },
     /* The tutorial and the Oracle it sends you to (owner, 2026-11-13). */
     { "oracle-asked", "Seeker of Answers", "Ask the Oracle a question in her sanctum.", ACH_CAT_CHARACTER, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_ORACLE_ASKED, 0 },
-    { "tutorial-done", "Schooled", "See the tutorial through: Mud School to its diploma, a first fight and level, and the Oracle.", ACH_CAT_CHARACTER, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_TUTORIAL_DONE, 0 }
+    { "tutorial-done", "Schooled", "See the tutorial through: Mud School to its diploma, a first fight and level, and the Oracle.", ACH_CAT_CHARACTER, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_TUTORIAL_DONE, 0 },
+    /* The dungeons (dungeon.c; wiki/dungeon-design.md, section 8): the
+       first tier, those wave A can award. */
+    { "dungeon-first", "Into the Dark", "Complete a dungeon: its boss slain.", ACH_CAT_DUNGEON, 5, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_RUNS },
+    { "dungeon-10", "Regular Below", "Complete 10 dungeons.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_COUNTER, 10, ACH_CTR_DUNGEON_RUNS },
+    { "dungeon-50", "Deep Regular", "Complete 50 dungeons.", ACH_CAT_DUNGEON, 25, false, ACH_REQ_COUNTER, 50, ACH_CTR_DUNGEON_RUNS },
+    { "dungeon-100", "Dungeon Crawler", "Complete 100 dungeons.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_COUNTER, 100, ACH_CTR_DUNGEON_RUNS },
+    { "dungeon-250", "Lives Underground", "Complete 250 dungeons.", ACH_CAT_DUNGEON, 75, false, ACH_REQ_COUNTER, 250, ACH_CTR_DUNGEON_RUNS },
+    { "floors-25", "Stairs Down", "Clear 25 dungeon floors.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_COUNTER, 25, ACH_CTR_DUNGEON_FLOORS },
+    { "floors-100", "Hundred Floors", "Clear 100 dungeon floors.", ACH_CAT_DUNGEON, 25, false, ACH_REQ_COUNTER, 100, ACH_CTR_DUNGEON_FLOORS },
+    { "floors-500", "Bottomless", "Clear 500 dungeon floors.", ACH_CAT_DUNGEON, 50, false, ACH_REQ_COUNTER, 500, ACH_CTR_DUNGEON_FLOORS },
+    { "boss-first", "Crowned in Bone", "Slay a dungeon boss.", ACH_CAT_DUNGEON, 5, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_BOSSES },
+    { "boss-25", "Kingslayer", "Slay 25 dungeon bosses.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_COUNTER, 25, ACH_CTR_DUNGEON_BOSSES },
+    { "boss-100", "Throne Breaker", "Slay 100 dungeon bosses.", ACH_CAT_DUNGEON, 50, false, ACH_REQ_COUNTER, 100, ACH_CTR_DUNGEON_BOSSES },
+    { "theme-crypt", "Crypt Cleared", "Complete a crypt dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_CRYPT, 0 },
+    { "deathless", "Not a Scratch Lost", "Complete a dungeon with nobody in the party dying.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_DEATHLESS, 0 },
+    { "solo", "Alone in the Dark", "Complete a dungeon alone.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_SOLO, 0 },
+    { "no-shrine", "Unblessed", "Complete a dungeon without using a shrine.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_NO_SHRINE, 0 },
+    { "full-clear", "Nothing Left Behind", "Complete a dungeon with every creature slain and every vault opened.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FULL_CLEAR, 0 },
+    { "party-four", "Full Company", "Complete a dungeon with four players.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_PARTY_FOUR, 0 },
+    { "fast-normal", "Swift Descent", "Complete a Normal dungeon in under 30 minutes.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FAST, 0 },
+    { "last-light", "Last Light", "Slay a dungeon boss with under a minute left.", ACH_CAT_DUNGEON, 10, true, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_LAST_LIGHT, 0 },
+    { "grew-down", "Grew Up Down There", "Gain 5 levels in one dungeon.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GREW, 0 }
 };
 
 typedef char achievement_table_must_fit[
@@ -756,7 +781,8 @@ static const char *const achievement_counter_names[ACH_CTR_COUNT] =
     "goblins", "dragons", "vesh-visits", "rescues", "disarms", "heals",
     "cures", "narrow-wins", "servant-kills", "brews", "concoctions",
     "scrolls", "training-foods", "rush-quests", "emergency-quests",
-    "daily-quests", "repairs"
+    "daily-quests", "repairs", "dungeon-runs", "dungeon-floors",
+    "dungeon-bosses"
 };
 
 static const char *const achievement_set_names[ACH_SET_COUNT] =
@@ -2290,7 +2316,9 @@ bool achievement_room_counts(const ROOM_INDEX_DATA *room)
         return false;
     file = room->area->file_name;
     if (file == NULL || !str_prefix("built/", file)
-        || !str_cmp(file, "limbo.are") || !str_cmp(file, BUILDER_AREA_FILE))
+        || !str_cmp(file, "limbo.are") || !str_cmp(file, BUILDER_AREA_FILE)
+        /* The dungeons' hall and every generated room (dungeon.c). */
+        || !str_cmp(file, DUNGEON_AREA_FILE))
         return false;
     if (IS_SET(room->room_flags, ROOM_IMP_ONLY)
         || IS_SET(room->room_flags, ROOM_GODS_ONLY)

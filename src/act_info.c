@@ -22,6 +22,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "magic.h"
+#include "dungeon.h"
 #pragma GCC diagnostic ignored "-Wformat-truncation"
 
 #define HYRULE_GANON_VNUM 30225
@@ -3141,11 +3142,13 @@ void do_where( CHAR_DATA *ch, char *argument )
 	    &&   ch->in_room != NULL
 	    &&   victim->in_room->area == ch->in_room->area
 	    &&   victim != ch
-	    &&   can_see( ch, victim ) )
+	    &&   can_see( ch, victim )
+	    &&   !dungeon_where_hidden( ch, victim ) )
 	    {
 		found = true;
+		/* In a dungeon: which, and the floor (dungeon.c). */
 		snprintf(buf, sizeof(buf), "%-28s %s\n\r",
-		    victim->name, victim->in_room->name );
+		    victim->name, dungeon_where_text( ch, victim ) );
 		send_to_char( buf, ch );
 	    }
 	}
@@ -3166,11 +3169,12 @@ void do_where( CHAR_DATA *ch, char *argument )
 	    &&   !IS_AFFECTED2(victim, AFF2_SHADOWMELD)
 	    &&   can_see( ch, victim )
 	    &&   victim != ch
+	    &&   !dungeon_where_hidden( ch, victim )
 	    &&   is_name( arg, victim->name ) )
 	    {
 		found = true;
 		snprintf(buf, sizeof(buf), "%-28s %s\n\r",
-		    PERS(victim, ch), victim->in_room->name );
+		    PERS(victim, ch), dungeon_where_text( ch, victim ) );
 		send_to_char( buf, ch );
 		break;
 	    }

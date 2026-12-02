@@ -41,6 +41,7 @@
 #include <time.h>
 #include "merc.h"
 #include "numparse.h"
+#include "dungeon.h"
 
 #define CORPSE_LIVE_DIR      CORPSE_DIR "live/"
 #define CORPSE_HISTORY_DIR   CORPSE_DIR "history/"
@@ -1364,6 +1365,13 @@ static ROOM_INDEX_DATA *corpse_room( int vnum, char *note, size_t size )
     note[0] = '\0';
     if ( ( room = get_room_index( vnum ) ) != NULL )
         return room;
+    /* A dungeon's rooms are gone after a boot: its corpses wait in the
+       warden's hall (dungeon.c). */
+    if ( ( room = dungeon_corpse_room( vnum ) ) != NULL )
+    {
+        snprintf( note, size, " (room %d is gone; laid in the dungeon hall)", vnum );
+        return room;
+    }
     snprintf( note, size, " (room %d is gone; laid at the altar)", vnum );
     return get_room_index( ROOM_VNUM_ALTAR );
 }

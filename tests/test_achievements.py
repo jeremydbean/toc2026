@@ -59,8 +59,9 @@ class AchievementSystemTests(unittest.TestCase):
         # from 2026-11-12 with the exploration maps' ten
         # (tests/test_exploration_maps.py); 406 from 2026-11-13 with seven
         # more for the maps and the cartographer; 408 the same day with
-        # Seeker of Answers and Schooled (tests/test_tutorial.py).
-        self.assertEqual(len(self.entries), 408)
+        # Seeker of Answers and Schooled (tests/test_tutorial.py); 428
+        # from 2026-12-02 with the dungeons' twenty (tests/test_dungeon_core.py).
+        self.assertEqual(len(self.entries), 428)
 
         keys = [entry["key"] for entry in self.entries]
         self.assertEqual(len(keys), len(set(keys)))
@@ -83,6 +84,7 @@ class AchievementSystemTests(unittest.TestCase):
                 "ACH_CAT_MISADVENTURE",
                 "ACH_CAT_ECONOMY",
                 "ACH_CAT_HYRULE",
+                "ACH_CAT_DUNGEON",
             },
         )
         self.assertGreaterEqual(

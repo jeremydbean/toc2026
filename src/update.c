@@ -38,6 +38,7 @@
 #include "numparse.h"
 #include "interp.h"
 #include "testclock.h"
+#include "dungeon.h"
 #pragma GCC diagnostic ignored "-Wmissing-braces"
 #pragma GCC diagnostic ignored "-Wmisleading-indentation"
 #pragma GCC diagnostic ignored "-Wdangling-else"
@@ -3539,6 +3540,7 @@ void update_tick( void )
     playlog_phase_enter( "obj_update" );
     obj_update	( );
     room_aff_update ( );
+    dungeon_update ( );     /* collapses, freed floors, limits (dungeon.c) */
     playlog_phase_enter( "component_update" );
     component_update ( );
 //  update_relics   ();  REMOVERELIC

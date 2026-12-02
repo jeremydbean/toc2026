@@ -1,0 +1,3308 @@
+/*
+ * dungeon.c -- Diablo-style random dungeons, wave A (wiki/dungeon-design.md;
+ * AGENTS.md, "Dungeons: wave A").
+ *
+ * A run is a party of one to four in a slot of DUNGEON_SLOT runtime room
+ * vnums. Each floor is laid out from the run's seed (dungeon_rules.c) the
+ * first time the party reaches it, at the level of the highest member
+ * then; its rooms go into the room hash only, never the random-travel
+ * list, and are freed as pocket rooms are (extract_room) once nobody is
+ * left on them. Enemies are made from three templates in dungeon.are and
+ * dressed in the look of a world creature of the theme's races
+ * (area/bestiary.dat), never cloned from it: clones would count against
+ * the source's reset cap, its quests and its bestiary.
+ *
+ * Experience is a share of each member's own level, mostly from the
+ * guardians and the boss, tapered to at most five levels a run; quest
+ * points are paid at each floor clear. Tuning is area/dungeon/tuning.dat
+ * with the host's overrides in tuning.live.dat laid over it, checked whole
+ * or refused. Everything is behind a switch, off at the first boot and
+ * kept in area/dungeon_switch.txt; staff may always run DUNGEON START TEST.
+ *
+ * A run open when the world stops is closed at the next boot as
+ * reason=crash (area/dungeon_runs.txt, its journal); its members wake in
+ * the warden's hall (save.c maps every runtime room to it) with their
+ * cooldown refunded at login.
+ */
+#if defined(macintosh)
+#include <types.h>
+#else
+#include <sys/types.h>
+#endif
+#include <ctype.h>
+#include <limits.h>
+#include <math.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+
+#include "merc.h"
+#include "interp.h"
+#include "dungeon.h"
+#include "dungeon_rules.h"
+#include "db.h"
+
+#define DUNGEON_TUNING_FILE     "../area/dungeon/tuning.dat"
+#define DUNGEON_OVERRIDES_FILE  "../area/dungeon/tuning.live.dat"
+#define DUNGEON_THEME_FILE      "../area/dungeon/themes/crypt.dat"
+#define DUNGEON_BESTIARY_FILE   "../area/bestiary.dat"
+#define DUNGEON_SWITCH_FILE     "../area/dungeon_switch.txt"
+#define DUNGEON_RUNS_FILE       "../area/dungeon_runs.txt"
+#define DUNGEON_LOG_FILE        "../log/dungeons.tsv"
+#define DUNGEON_LOG_MAX         20000
+#define DUNGEON_LOG_KEEP        10000
+#define DUNGEON_CRASHED_MAX     256
+#define DUNGEON_CRASHED_DAYS    30
+
+/* Why a run ends, as log/dungeons.tsv says it. */
+#define DEND_NONE    0
+#define DEND_BOSS    1      /* the boss fell; the light home closed */
+#define DEND_EMPTY   2      /* everyone left */
+#define DEND_WIPE    3      /* everyone died */
+#define DEND_LIMIT   4      /* the time limit */
+#define DEND_CLOSE   5      /* staff closed it */
+static const char *const dungeon_end_names[] =
+    { "none", "boss", "empty", "wipe", "limit", "close" };
+
+/* A mobile's tag: run id, floor and role (merc.h, CHAR_DATA.dungeon_tag). */
+#define DTAG( id, floor, role )  ( ( (id) << 6 ) | ( (floor) << 2 ) | (role) )
+#define DTAG_ID( tag )           ( (tag) >> 6 )
+#define DTAG_FLOOR( tag )        ( ( (tag) >> 2 ) & 15 )
+#define DTAG_ROLE( tag )         ( (tag) & 3 )
+#define DUNGEON_ID_MAX           ( INT_MAX >> 6 )
+
+typedef struct dungeon_member
+{
+    char   name[32];
+    int    serial;
+    char   addr[NET_ADDR_TEXT];
+    int    cls, level_start, remorts;
+    double levels;                          /* this run, after the cap */
+    double floor_levels[DUNGEON_MAX_FLOORS];/* below 50, for quest points */
+    bool   on_floor[DUNGEON_MAX_FLOORS];
+    long   xp;
+    int    qp;
+    bool   active;
+    bool   died;
+    bool   shrine;
+} DUNGEON_MEMBER;
+
+typedef struct dungeon_floor
+{
+    bool   made, freed, cleared, stairs_open;
+    int    level;
+    DLAYOUT layout;
+    ROOM_INDEX_DATA *room[DLAYOUT_MAX_ROOMS];
+    int    trash_total, trash_dead;
+    bool   mini_dead, boss_dead;
+    time_t entered;
+} DUNGEON_FLOOR;
+
+typedef struct dungeon_run
+{
+    bool   used, test, complete;
+    int    id, slot;
+    uint32_t seed;
+    int    floors, current;
+    int    level_start;
+    int    ever;                            /* members who ever joined */
+    time_t started, limit_at, collapse_at, boss_at;
+    int    collapse_why;
+    bool   warned;
+    char   name[64];                        /* the run's theme name */
+    char   boss_name[64];
+    DUNGEON_TUNING tune;
+    uint32_t tune_hash, over_hash;
+    char   tune_version[DTUNE_TOKEN + 16], over_version[DTUNE_TOKEN];
+    DUNGEON_MEMBER member[DUNGEON_MAX_PARTY];
+    int    nmembers;
+    DUNGEON_FLOOR floor[DUNGEON_MAX_FLOORS];
+} DUNGEON_RUN;
+
+static DUNGEON_RUN dungeon_runs[DUNGEON_MAX_RUNS];
+static bool dungeon_switch_open;
+static int  dungeon_next_id = 1;
+static uint32_t dungeon_pending_seed;
+static int  dungeon_crashed[DUNGEON_CRASHED_MAX];
+static long dungeon_crashed_at[DUNGEON_CRASHED_MAX];
+static int  dungeon_ncrashed;
+
+static TELEMETRY_LOG dungeon_log =
+    TELEMETRY_LOG_INIT( DUNGEON_LOG_FILE, DUNGEON_LOG_MAX, DUNGEON_LOG_KEEP, false );
+
+/* ------------------------------------------------------------- tuning */
+
+static DTUNE_TABLE *tune_defaults;      /* tuning.dat as read */
+static DTUNE_TABLE *tune_overrides;     /* tuning.live.dat, plus any experiment */
+static DTUNE_TABLE *tune_effective;     /* the two laid together */
+static DUNGEON_TUNING tune_now;
+static uint32_t tune_hash, over_hash;
+static char tune_version[DTUNE_TOKEN + 16] = "builtin";
+static char over_version[DTUNE_TOKEN] = "0";
+static int  tune_experiment;            /* TUNE SETs since the last save */
+
+/* ------------------------------------------------------------- themes */
+
+#define DTHEME_LIST 40
+typedef struct dungeon_list
+{
+    int   n;
+    char *s[DTHEME_LIST];
+} DLIST;
+
+#define DTEXT_BOSS 7
+typedef struct dungeon_theme
+{
+    DLIST names, open, detail, races, bossname, epithet;
+    char *title[8], *text[8];
+} DTHEME;
+
+static DTHEME dungeon_theme;
+
+/* The looks enemies borrow: world creatures of the theme's races. */
+static MOB_INDEX_DATA **dungeon_pool;
+static int dungeon_pool_n;
+
+/* ============================================================ helpers */
+
+static ROOM_INDEX_DATA *dungeon_hall( void )
+{
+    ROOM_INDEX_DATA *hall = get_room_index( ROOM_VNUM_DUNGEON_HALL );
+
+    return hall != NULL ? hall : get_room_index( ROOM_VNUM_TEMPLE );
+}
+
+bool dungeon_vnum( int vnum )
+{
+    return vnum >= DUNGEON_ROOM_LO && vnum <= DUNGEON_ROOM_HI;
+}
+
+/* The run a room belongs to, and where in it; NULL for any other room. */
+static DUNGEON_RUN *dungeon_run_at( const ROOM_INDEX_DATA *room, int *floor, int *idx )
+{
+    DUNGEON_RUN *run;
+    int off, slot, f, i;
+
+    if ( room == NULL || !dungeon_vnum( room->vnum ) )
+        return NULL;
+    off = room->vnum - DUNGEON_ROOM_LO;
+    slot = off / DUNGEON_SLOT;
+    f = ( off % DUNGEON_SLOT ) / DLAYOUT_MAX_ROOMS;
+    i = ( off % DUNGEON_SLOT ) % DLAYOUT_MAX_ROOMS;
+    if ( slot >= DUNGEON_MAX_RUNS || f >= DUNGEON_MAX_FLOORS )
+        return NULL;
+    run = &dungeon_runs[slot];
+    if ( !run->used || !run->floor[f].made || run->floor[f].freed
+    ||   run->floor[f].room[i] != room )
+        return NULL;
+    if ( floor != NULL )
+        *floor = f;
+    if ( idx != NULL )
+        *idx = i;
+    return run;
+}
+
+bool dungeon_room( const ROOM_INDEX_DATA *room )
+{
+    return dungeon_run_at( room, NULL, NULL ) != NULL;
+}
+
+static DUNGEON_RUN *dungeon_run_by_id( int id )
+{
+    int i;
+
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+        if ( dungeon_runs[i].used && dungeon_runs[i].id == id )
+            return &dungeon_runs[i];
+    return NULL;
+}
+
+static DUNGEON_MEMBER *dungeon_member_of( DUNGEON_RUN *run, const CHAR_DATA *ch )
+{
+    int i;
+
+    if ( run == NULL || ch == NULL || IS_NPC(ch) )
+        return NULL;
+    for ( i = 0; i < run->nmembers; i++ )
+        if ( run->member[i].active && !str_cmp( run->member[i].name, ch->name ) )
+            return &run->member[i];
+    return NULL;
+}
+
+/* The live run a character is a member of, wherever they stand. */
+static DUNGEON_RUN *dungeon_run_of( const CHAR_DATA *ch, DUNGEON_MEMBER **member )
+{
+    int i;
+
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+    {
+        DUNGEON_MEMBER *m;
+
+        if ( dungeon_runs[i].used
+        &&   ( m = dungeon_member_of( &dungeon_runs[i], ch ) ) != NULL )
+        {
+            if ( member != NULL )
+                *member = m;
+            return &dungeon_runs[i];
+        }
+    }
+    return NULL;
+}
+
+/* A member's character, if they are in the game (link or not). */
+static CHAR_DATA *dungeon_member_char( const DUNGEON_MEMBER *m )
+{
+    LIST_ITERATOR iter;
+    CHAR_DATA *wch;
+
+    FOR_EACH_CHARACTER( iter, wch )
+        if ( !IS_NPC(wch) && !str_cmp( wch->name, m->name ) )
+            return wch;
+    return NULL;
+}
+
+static bool dungeon_in_run( const DUNGEON_RUN *run, const CHAR_DATA *ch )
+{
+    return ch != NULL && ch->in_room != NULL
+        && dungeon_run_at( ch->in_room, NULL, NULL ) == run;
+}
+
+static int dungeon_active_count( const DUNGEON_RUN *run )
+{
+    int i, n = 0;
+
+    for ( i = 0; i < run->nmembers; i++ )
+        if ( run->member[i].active )
+            n++;
+    return n;
+}
+
+static ROOM_INDEX_DATA *dungeon_floor_entry( DUNGEON_RUN *run, int f )
+{
+    if ( f < 0 || f >= DUNGEON_MAX_FLOORS || !run->floor[f].made || run->floor[f].freed )
+        return NULL;
+    return run->floor[f].room[run->floor[f].layout.entry];
+}
+
+static int dungeon_highest_level( DUNGEON_RUN *run )
+{
+    int i, best = 1;
+
+    /* A test run keeps the level staff asked for. */
+    if ( run->test )
+        return run->level_start;
+
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *ch;
+        int level;
+
+        if ( !run->member[i].active )
+            continue;
+        ch = dungeon_member_char( &run->member[i] );
+        level = ch != NULL ? ch->level : run->member[i].level_start;
+        best = UMAX( best, level );
+    }
+    return URANGE( 1, best, LEVEL_HERO + 8 );
+}
+
+static void dungeon_to_party( DUNGEON_RUN *run, const char *text )
+{
+    int i;
+
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *ch;
+
+        if ( run->member[i].active
+        &&   ( ch = dungeon_member_char( &run->member[i] ) ) != NULL )
+            send_to_char( text, ch );
+    }
+}
+
+/* One row of log/dungeons.tsv: epoch, kind, run, then key=value fields. */
+static void dungeon_log_row( const char *kind, int run_id, const char *fields )
+{
+    char row[2048];
+    int n;
+
+    n = snprintf( row, sizeof(row), "%ld\t%s\trun=%d\t%s\n", (long) current_time, kind,
+                  run_id, fields );
+    telemetry_append( &dungeon_log, row, n, sizeof(row) );
+}
+
+static char *dungeon_read_file( const char *path, long limit )
+{
+    FILE *fp = fopen( path, "rb" );
+    char *buf;
+    long len;
+
+    if ( fp == NULL )
+        return NULL;
+    if ( fseek( fp, 0, SEEK_END ) != 0 || ( len = ftell( fp ) ) < 0 || len > limit
+    ||   fseek( fp, 0, SEEK_SET ) != 0 )
+    {
+        fclose( fp );
+        return NULL;
+    }
+    buf = malloc( (size_t) len + 1 );
+    if ( buf == NULL || fread( buf, 1, (size_t) len, fp ) != (size_t) len )
+    {
+        free( buf );
+        fclose( fp );
+        return NULL;
+    }
+    buf[len] = '\0';
+    fclose( fp );
+    return buf;
+}
+
+/* ============================================================ the switch */
+
+static void dungeon_switch_save( void )
+{
+    FILE *fp = fopen( DUNGEON_SWITCH_FILE ".tmp", "w" );
+
+    if ( fp == NULL )
+    {
+        bug( "dungeon: cannot write " DUNGEON_SWITCH_FILE, 0 );
+        return;
+    }
+    fprintf( fp, "%s\n", dungeon_switch_open ? "open" : "closed" );
+    if ( fclose( fp ) != 0 || rename( DUNGEON_SWITCH_FILE ".tmp", DUNGEON_SWITCH_FILE ) != 0 )
+        bug( "dungeon: cannot replace " DUNGEON_SWITCH_FILE, 0 );
+}
+
+static void dungeon_switch_load( void )
+{
+    char *text = dungeon_read_file( DUNGEON_SWITCH_FILE, 4096 );
+
+    /* Off when there is no file: the dungeons ship closed. */
+    dungeon_switch_open = text != NULL && !strncmp( text, "open", 4 );
+    free( text );
+}
+
+/* =========================================================== the journal */
+
+/* area/dungeon_runs.txt: the next run id, the runs open now, and the runs a
+   crash closed (for their members' cooldown refund at login). */
+static void dungeon_journal_save( void )
+{
+    FILE *fp = fopen( DUNGEON_RUNS_FILE ".tmp", "w" );
+    int i, j;
+
+    if ( fp == NULL )
+    {
+        bug( "dungeon: cannot write " DUNGEON_RUNS_FILE, 0 );
+        return;
+    }
+    fprintf( fp, "next %d\n", dungeon_next_id );
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+    {
+        DUNGEON_RUN *run = &dungeon_runs[i];
+
+        if ( !run->used )
+            continue;
+        fprintf( fp, "open %d %ld %u %d %d %d", run->id, (long) run->started, run->seed,
+                 run->test ? 1 : 0, run->level_start, run->floors );
+        for ( j = 0; j < run->nmembers; j++ )
+            fprintf( fp, " %d", run->member[j].serial );
+        fprintf( fp, "\n" );
+    }
+    for ( i = 0; i < dungeon_ncrashed; i++ )
+        fprintf( fp, "crashed %d %ld\n", dungeon_crashed[i], dungeon_crashed_at[i] );
+    if ( fclose( fp ) != 0 || rename( DUNGEON_RUNS_FILE ".tmp", DUNGEON_RUNS_FILE ) != 0 )
+        bug( "dungeon: cannot replace " DUNGEON_RUNS_FILE, 0 );
+}
+
+static void dungeon_crashed_add( int id, long when )
+{
+    if ( dungeon_ncrashed >= DUNGEON_CRASHED_MAX )
+    {
+        memmove( &dungeon_crashed[0], &dungeon_crashed[1],
+                 sizeof(dungeon_crashed[0]) * ( DUNGEON_CRASHED_MAX - 1 ) );
+        memmove( &dungeon_crashed_at[0], &dungeon_crashed_at[1],
+                 sizeof(dungeon_crashed_at[0]) * ( DUNGEON_CRASHED_MAX - 1 ) );
+        dungeon_ncrashed--;
+    }
+    dungeon_crashed[dungeon_ncrashed] = id;
+    dungeon_crashed_at[dungeon_ncrashed] = when;
+    dungeon_ncrashed++;
+}
+
+void dungeon_boot_recover( void )
+{
+    char *text = dungeon_read_file( DUNGEON_RUNS_FILE, 1L << 20 );
+    char *line, *next;
+    int closed = 0;
+
+    if ( text == NULL )
+    {
+        dungeon_journal_save();
+        return;
+    }
+    for ( line = text; line != NULL && *line != '\0'; line = next )
+    {
+        int id, test, level, floors, n;
+        long started, when;
+        unsigned int seed;
+
+        next = strchr( line, '\n' );
+        if ( next != NULL )
+            *next++ = '\0';
+        if ( sscanf( line, "next %d", &id ) == 1 )
+        {
+            if ( id > dungeon_next_id && id < DUNGEON_ID_MAX )
+                dungeon_next_id = id;
+        }
+        else if ( sscanf( line, "open %d %ld %u %d %d %d%n", &id, &started, &seed, &test,
+                          &level, &floors, &n ) >= 6 )
+        {
+            char fields[512];
+            const char *members = line + n;
+
+            /* Whatever was paid was paid as it was earned; the run closes
+               here, and its members' cooldown is refunded at login. */
+            while ( *members == ' ' )
+                members++;
+            snprintf( fields, sizeof(fields),
+                      "reason=crash seed=%u level=%d floors=%d secs=%ld members=%.300s",
+                      seed, level, floors, (long) ( current_time - started ),
+                      *members != '\0' ? members : "-" );
+            if ( !test )
+                dungeon_log_row( "end", id, fields );
+            dungeon_crashed_add( id, (long) current_time );
+            closed++;
+        }
+        else if ( sscanf( line, "crashed %d %ld", &id, &when ) == 2 )
+        {
+            if ( (long) current_time - when < DUNGEON_CRASHED_DAYS * 86400L )
+                dungeon_crashed_add( id, when );
+        }
+    }
+    free( text );
+    dungeon_journal_save();
+    if ( closed > 0 )
+    {
+        char buf[128];
+
+        snprintf( buf, sizeof(buf), "dungeon: %d run%s open at the last stop closed as a crash.",
+                  closed, closed == 1 ? "" : "s" );
+        log_string( buf );
+    }
+}
+
+/* ============================================================== tuning */
+
+static bool dungeon_tune_commit( const DTUNE_TABLE *defaults, const DTUNE_TABLE *overrides,
+                                 char *err, size_t errsz, char *changed, size_t csz )
+{
+    DTUNE_TABLE *eff = calloc( 1, sizeof(DTUNE_TABLE) );
+    DUNGEON_TUNING tu;
+    char dropped[512];
+    int i;
+
+    if ( eff == NULL )
+    {
+        snprintf( err, errsz, "out of memory" );
+        return false;
+    }
+    dtune_layer( eff, defaults, overrides, dropped, sizeof(dropped) );
+    if ( !dtune_validate( eff, &tu, err, errsz ) )
+    {
+        free( eff );
+        return false;
+    }
+    if ( dropped[0] != '\0' )
+    {
+        char buf[640];
+
+        snprintf( buf, sizeof(buf), "dungeon: override keys the defaults lack, dropped: %.500s",
+                  dropped );
+        log_string( buf );
+    }
+    /* Which keys moved, for the log and WIZINFO. */
+    if ( changed != NULL && csz > 0 )
+    {
+        changed[0] = '\0';
+        for ( i = 0; i < eff->nrows; i++ )
+        {
+            const DTUNE_ROW *was = tune_effective != NULL
+                                 ? dtune_find( tune_effective, eff->row[i].key ) : NULL;
+            char a[1400], b[1400];
+
+            dtune_row_text( &eff->row[i], a, sizeof(a) );
+            if ( was != NULL )
+                dtune_row_text( was, b, sizeof(b) );
+            if ( was == NULL || strcmp( a, b ) )
+            {
+                if ( strlen( changed ) + strlen( eff->row[i].key ) + 2 < csz )
+                {
+                    if ( changed[0] != '\0' )
+                        toc_strlcat( changed, ",", csz );
+                    toc_strlcat( changed, eff->row[i].key, csz );
+                }
+            }
+        }
+    }
+    if ( tune_defaults != defaults )
+        memcpy( tune_defaults, defaults, sizeof(*tune_defaults) );
+    if ( tune_overrides != overrides )
+    {
+        if ( overrides != NULL )
+            memcpy( tune_overrides, overrides, sizeof(*tune_overrides) );
+        else
+            memset( tune_overrides, 0, sizeof(*tune_overrides) );
+    }
+    /* A key the defaults no longer have leaves the overrides too. */
+    for ( i = tune_overrides->nrows - 1; i >= 0; i-- )
+        if ( dtune_find( defaults, tune_overrides->row[i].key ) == NULL )
+            dtune_remove( tune_overrides, tune_overrides->row[i].key );
+    memcpy( tune_effective, eff, sizeof(*tune_effective) );
+    free( eff );
+    tune_now = tu;
+    tune_hash = dtune_hash( tune_effective );
+    over_hash = dtune_hash( tune_overrides );
+    snprintf( over_version, sizeof(over_version), "%s",
+              tune_overrides->version[0] != '\0' ? tune_overrides->version : "0" );
+    if ( tune_experiment > 0 )
+        snprintf( tune_version, sizeof(tune_version), "%s+t%d", tune_defaults->version,
+                  tune_experiment );
+    else
+        snprintf( tune_version, sizeof(tune_version), "%s", tune_defaults->version );
+    return true;
+}
+
+/* Reads both files and lays them together; on any fault the table in use
+   stays. NULL ch at boot. */
+static bool dungeon_tuning_load( CHAR_DATA *ch, char *why, size_t whysz )
+{
+    DTUNE_TABLE *defaults = calloc( 1, sizeof(DTUNE_TABLE) );
+    DTUNE_TABLE *overrides = calloc( 1, sizeof(DTUNE_TABLE) );
+    char err[256] = "", changed[1024] = "", fields[1400];
+    char *text;
+    uint32_t old_hash = tune_hash;
+    bool ok = false;
+
+    if ( defaults == NULL || overrides == NULL )
+    {
+        snprintf( why, whysz, "out of memory" );
+        free( defaults );
+        free( overrides );
+        return false;
+    }
+    if ( ( text = dungeon_read_file( DUNGEON_TUNING_FILE, 1L << 20 ) ) == NULL )
+        snprintf( err, sizeof(err), "cannot read " DUNGEON_TUNING_FILE );
+    else if ( !dtune_parse( defaults, text, err, sizeof(err) ) )
+    {
+        char tmp[256];
+
+        snprintf( tmp, sizeof(tmp), "tuning.dat: %.200s", err );
+        snprintf( err, sizeof(err), "%s", tmp );
+    }
+    else
+    {
+        char *over = dungeon_read_file( DUNGEON_OVERRIDES_FILE, 1L << 20 );
+
+        if ( over != NULL && !dtune_parse( overrides, over, err, sizeof(err) ) )
+        {
+            char tmp[256];
+
+            snprintf( tmp, sizeof(tmp), "tuning.live.dat: %.200s", err );
+            snprintf( err, sizeof(err), "%s", tmp );
+        }
+        else
+        {
+            if ( over == NULL )
+                memset( overrides, 0, sizeof(*overrides) );
+            tune_experiment = 0;
+            ok = dungeon_tune_commit( defaults, overrides, err, sizeof(err),
+                                      changed, sizeof(changed) );
+        }
+        free( over );
+    }
+    free( text );
+    free( defaults );
+    free( overrides );
+
+    if ( !ok )
+    {
+        snprintf( why, whysz, "%s", err );
+        snprintf( fields, sizeof(fields), "who=%s result=refused why=%.900s",
+                  ch != NULL ? "staff" : "boot", err );
+        dungeon_log_row( "reload", 0, fields );
+        return false;
+    }
+    snprintf( fields, sizeof(fields),
+              "who=%s result=ok version=%s hash=%08x old=%08x overrides=%s/%08x changed=%.1000s",
+              ch != NULL ? "staff" : "boot", tune_version, tune_hash, old_hash, over_version,
+              over_hash, changed[0] != '\0' ? changed : "-" );
+    if ( ch != NULL )
+        dungeon_log_row( "reload", 0, fields );
+    snprintf( why, whysz, "version %s, hash %08x; changed: %.900s", tune_version, tune_hash,
+              changed[0] != '\0' ? changed : "nothing" );
+    return true;
+}
+
+static bool dungeon_overrides_write( char *err, size_t errsz )
+{
+    FILE *fp = fopen( DUNGEON_OVERRIDES_FILE ".tmp", "w" );
+    char line[DTUNE_TOKEN * ( DTUNE_MAX_TOKENS + 2 )];
+    int i, version = atoi( over_version ) + 1;
+
+    if ( fp == NULL )
+    {
+        snprintf( err, errsz, "cannot write " DUNGEON_OVERRIDES_FILE );
+        return false;
+    }
+    fprintf( fp, "# The host's live overrides of tuning.dat (DUNGEON TUNE SAVE).\n"
+                 "# Only the keys that differ; backed up by toc-state-sync, never\n"
+                 "# touched by a deploy. Promote a proven change to tuning.dat.\n" );
+    fprintf( fp, "version %d\n", version );
+    for ( i = 0; i < tune_overrides->nrows; i++ )
+    {
+        dtune_row_text( &tune_overrides->row[i], line, sizeof(line) );
+        fprintf( fp, "%s\n", line );
+    }
+    if ( fclose( fp ) != 0 || rename( DUNGEON_OVERRIDES_FILE ".tmp", DUNGEON_OVERRIDES_FILE ) != 0 )
+    {
+        snprintf( err, errsz, "cannot replace " DUNGEON_OVERRIDES_FILE );
+        return false;
+    }
+    snprintf( tune_overrides->version, sizeof(tune_overrides->version), "%d", version );
+    return true;
+}
+
+/* ============================================================== themes */
+
+static void dlist_add( DLIST *l, const char *s )
+{
+    if ( l->n < DTHEME_LIST )
+        l->s[l->n++] = str_dup( s );
+}
+
+static void dungeon_theme_defaults( void )
+{
+    static const struct { int kind; const char *title, *text; } feature[] =
+    {
+        { DFEAT_ENTRY, "The foot of the stair", "The way you came is stone behind you." },
+        { DFEAT_STAIRS, "A stair going down", "A narrow stair winds down into the dark." },
+        { DFEAT_GUARD, "An antechamber", "A great door stands open on a deeper chamber." },
+        { DTEXT_BOSS, "The burial throne", "A throne of fused bones stands here." },
+        { DFEAT_VAULT, "A sealed vault", "An iron-bound chest sits in the middle of the floor." },
+        { DFEAT_SHRINE, "A forgotten shrine", "A shrine of pale stone glows here (DUNGEON SHRINE)." },
+        { DFEAT_TRAP, "A trapped corridor", "Old pressure plates are set into the floor." },
+    };
+    size_t i;
+
+    if ( dungeon_theme.names.n == 0 )
+        dlist_add( &dungeon_theme.names, "Sunken Crypt" );
+    if ( dungeon_theme.open.n == 0 )
+        dlist_add( &dungeon_theme.open, "A burial passage" );
+    if ( dungeon_theme.detail.n == 0 )
+        dlist_add( &dungeon_theme.detail, "The air is cold and smells of wet stone." );
+    if ( dungeon_theme.races.n == 0 )
+        dlist_add( &dungeon_theme.races, "undead" );
+    if ( dungeon_theme.bossname.n == 0 )
+        dlist_add( &dungeon_theme.bossname, "Morthal" );
+    if ( dungeon_theme.epithet.n == 0 )
+        dlist_add( &dungeon_theme.epithet, "the Hollow King" );
+    for ( i = 0; i < sizeof(feature) / sizeof(feature[0]); i++ )
+        if ( dungeon_theme.title[feature[i].kind] == NULL )
+        {
+            dungeon_theme.title[feature[i].kind] = str_dup( feature[i].title );
+            dungeon_theme.text[feature[i].kind] = str_dup( feature[i].text );
+        }
+}
+
+static void dungeon_theme_load( void )
+{
+    char *text = dungeon_read_file( DUNGEON_THEME_FILE, 1L << 20 );
+    char *line, *next;
+    DLIST *into = NULL;
+    bool features = false;
+
+    if ( text == NULL )
+        bug( "dungeon: no " DUNGEON_THEME_FILE "; the crypt is plain.", 0 );
+    for ( line = text; line != NULL && *line != '\0'; line = next )
+    {
+        size_t len;
+
+        next = strchr( line, '\n' );
+        if ( next != NULL )
+            *next++ = '\0';
+        len = strlen( line );
+        while ( len > 0 && ( line[len - 1] == '\r' || line[len - 1] == ' ' ) )
+            line[--len] = '\0';
+        if ( len == 0 || ( line[0] == '#' && line[1] == ' ' ) )
+            continue;
+        if ( line[0] == '#' )
+        {
+            features = !str_cmp( line, "#FEATURES" );
+            into = !str_cmp( line, "#NAMES" ) ? &dungeon_theme.names
+                 : !str_cmp( line, "#OPEN" ) ? &dungeon_theme.open
+                 : !str_cmp( line, "#DETAIL" ) ? &dungeon_theme.detail
+                 : !str_cmp( line, "#BOSSNAME" ) ? &dungeon_theme.bossname
+                 : !str_cmp( line, "#EPITHET" ) ? &dungeon_theme.epithet
+                 : !str_cmp( line, "#RACES" ) ? &dungeon_theme.races : NULL;
+            continue;
+        }
+        if ( features )
+        {
+            char *bar1 = strchr( line, '|' ), *bar2;
+            int kind;
+
+            if ( bar1 == NULL || ( bar2 = strchr( bar1 + 1, '|' ) ) == NULL )
+                continue;
+            *bar1++ = '\0';
+            *bar2++ = '\0';
+            kind = !str_cmp( line, "entry" ) ? DFEAT_ENTRY
+                 : !str_cmp( line, "stairs" ) ? DFEAT_STAIRS
+                 : !str_cmp( line, "guard" ) ? DFEAT_GUARD
+                 : !str_cmp( line, "boss" ) ? DTEXT_BOSS
+                 : !str_cmp( line, "vault" ) ? DFEAT_VAULT
+                 : !str_cmp( line, "shrine" ) ? DFEAT_SHRINE
+                 : !str_cmp( line, "trap" ) ? DFEAT_TRAP : -1;
+            if ( kind >= 0 && dungeon_theme.title[kind] == NULL )
+            {
+                dungeon_theme.title[kind] = str_dup( bar1 );
+                dungeon_theme.text[kind] = str_dup( bar2 );
+            }
+            continue;
+        }
+        if ( into == &dungeon_theme.races )
+        {
+            char word[MAX_INPUT_LENGTH];
+            char *rest = line;
+
+            for ( ;; )
+            {
+                rest = one_argument( rest, word );
+                if ( word[0] == '\0' )
+                    break;
+                dlist_add( into, word );
+            }
+        }
+        else if ( into != NULL )
+            dlist_add( into, line );
+    }
+    free( text );
+    dungeon_theme_defaults();
+}
+
+/* The looks: every creature area/bestiary.dat lists (killable, loaded in a
+   reachable room) whose race is the theme's, outside Hyrule and the
+   holidays. */
+static void dungeon_pool_build( void )
+{
+    char *text = dungeon_read_file( DUNGEON_BESTIARY_FILE, 8L << 20 );
+    char *line, *next;
+    bool skip = true;
+    int cap = 0;
+
+    dungeon_pool_n = 0;
+    for ( line = text; line != NULL && *line != '\0'; line = next )
+    {
+        char kind[16], file[64];
+        int vnum, i;
+        MOB_INDEX_DATA *idx;
+
+        next = strchr( line, '\n' );
+        if ( next != NULL )
+            *next++ = '\0';
+        if ( sscanf( line, "%15s", kind ) != 1 || kind[0] == '#' )
+            continue;
+        if ( !strcmp( kind, "area" ) )
+        {
+            skip = sscanf( line, "area\t%63s", file ) != 1 || !str_prefix( "hyrule", file );
+            continue;
+        }
+        if ( !strcmp( kind, "holiday" ) )
+        {
+            skip = true;
+            continue;
+        }
+        if ( skip || strcmp( kind, "mob" ) || sscanf( line, "mob\t%d", &vnum ) != 1 )
+            continue;
+        if ( ( idx = get_mob_index( vnum ) ) == NULL || IS_HYRULE_ROOM_VNUM( vnum )
+        ||   idx->race < 0 || race_table[idx->race].name == NULL )
+            continue;
+        /* Kinds, not people: "a ghoul", never "Lazarus, Assassin". */
+        if ( idx->short_descr == NULL
+        ||   ( str_prefix( "a ", idx->short_descr ) && str_prefix( "an ", idx->short_descr )
+            && str_prefix( "the ", idx->short_descr ) && str_prefix( "some ", idx->short_descr ) ) )
+            continue;
+        for ( i = 0; i < dungeon_theme.races.n; i++ )
+            if ( !str_cmp( race_table[idx->race].name, dungeon_theme.races.s[i] ) )
+                break;
+        if ( i >= dungeon_theme.races.n )
+            continue;
+        if ( dungeon_pool_n >= cap )
+        {
+            MOB_INDEX_DATA **grown;
+
+            cap = cap > 0 ? cap * 2 : 64;
+            grown = realloc( dungeon_pool, (size_t) cap * sizeof(*grown) );
+            if ( grown == NULL )
+                break;
+            dungeon_pool = grown;
+        }
+        dungeon_pool[dungeon_pool_n++] = idx;
+    }
+    free( text );
+}
+
+/* A look near `level` from the pool, by the run's enemy stream. */
+static MOB_INDEX_DATA *dungeon_pool_pick( DRNG *r, int level )
+{
+    int i, n = 0, best = INT_MAX, pick;
+
+    if ( dungeon_pool_n == 0 )
+        return NULL;
+    for ( i = 0; i < dungeon_pool_n; i++ )
+        if ( abs( dungeon_pool[i]->level - level ) <= 10 )
+            n++;
+    if ( n > 0 )
+    {
+        pick = drng_range( r, 0, n - 1 );
+        for ( i = 0; i < dungeon_pool_n; i++ )
+            if ( abs( dungeon_pool[i]->level - level ) <= 10 && pick-- == 0 )
+                return dungeon_pool[i];
+    }
+    /* Nothing within ten: the nearest. */
+    for ( i = 0; i < dungeon_pool_n; i++ )
+        best = UMIN( best, abs( dungeon_pool[i]->level - level ) );
+    for ( i = 0; i < dungeon_pool_n; i++ )
+        if ( abs( dungeon_pool[i]->level - level ) == best )
+            return dungeon_pool[i];
+    return dungeon_pool[0];
+}
+
+void dungeon_boot( void )
+{
+    char why[1024];
+    int i;
+
+    tune_defaults = calloc( 1, sizeof(DTUNE_TABLE) );
+    tune_overrides = calloc( 1, sizeof(DTUNE_TABLE) );
+    tune_effective = calloc( 1, sizeof(DTUNE_TABLE) );
+    if ( tune_defaults == NULL || tune_overrides == NULL || tune_effective == NULL )
+    {
+        bug( "dungeon_boot: out of memory.", 0 );
+        exit( 1 );
+    }
+    dtune_builtin( &tune_now );
+    if ( !dungeon_tuning_load( NULL, why, sizeof(why) ) )
+    {
+        char buf[1200];
+
+        snprintf( buf, sizeof(buf), "dungeon_boot: tuning refused (%.1000s); the built-in "
+                  "defaults are used.", why );
+        bug( buf, 0 );
+    }
+    dungeon_theme_load();
+    dungeon_pool_build();
+    dungeon_switch_load();
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+        dungeon_runs[i].used = false;
+    {
+        char buf[256];
+
+        snprintf( buf, sizeof(buf), "dungeon_boot: tuning %s (%08x), %d looks, the switch %s.",
+                  tune_version, tune_hash, dungeon_pool_n,
+                  dungeon_switch_open ? "open" : "closed" );
+        log_string( buf );
+    }
+}
+
+/* ======================================================= making a floor */
+
+/* Wrapped to 74 columns, each line ended "\n\r". */
+static void dungeon_wrap( char *out, size_t size, const char *text )
+{
+    size_t at = 0, col = 0;
+    const char *s = text;
+
+    out[0] = '\0';
+    while ( *s != '\0' )
+    {
+        const char *w = s;
+        size_t len;
+
+        while ( *w == ' ' )
+            w++;
+        if ( *w == '\0' )
+            break;
+        s = w;
+        while ( *s != '\0' && *s != ' ' )
+            s++;
+        len = (size_t) ( s - w );
+        /* 74: LOOK indents a description's first line by two. */
+        if ( col > 0 && col + 2 + len > 74 )
+        {
+            if ( at + 3 >= size )
+                break;
+            out[at++] = '\n';
+            out[at++] = '\r';
+            col = 0;
+        }
+        else if ( col > 0 )
+        {
+            /* Two spaces after a sentence, as the world's rooms have. */
+            bool stop = at > 0 && ( out[at - 1] == '.' || out[at - 1] == '!'
+                                 || out[at - 1] == '?' );
+
+            if ( at + 3 >= size )
+                break;
+            out[at++] = ' ';
+            col++;
+            if ( stop )
+            {
+                out[at++] = ' ';
+                col++;
+            }
+        }
+        if ( at + len + 3 >= size )
+            break;
+        memcpy( out + at, w, len );
+        at += len;
+        col += len;
+    }
+    if ( at + 3 < size && at > 0 )
+    {
+        out[at++] = '\n';
+        out[at++] = '\r';
+    }
+    out[at] = '\0';
+}
+
+static ROOM_INDEX_DATA *dungeon_room_new( DUNGEON_RUN *run, int f, int i, DRNG *r, bool last )
+{
+    ROOM_INDEX_DATA *hall = dungeon_hall(), *room;
+    const DLAYOUT_ROOM *lr = &run->floor[f].layout.room[i];
+    int vnum = DUNGEON_ROOM_LO + run->slot * DUNGEON_SLOT + f * DLAYOUT_MAX_ROOMS + i;
+    int kind = lr->feature, iHash, a, b;
+    char text[1024], wrapped[1200];
+    const char *title;
+
+    if ( get_room_index( vnum ) != NULL )
+    {
+        bug( "dungeon: room vnum %d is already in use.", vnum );
+        return NULL;
+    }
+    if ( last && kind == DFEAT_STAIRS )
+        kind = DTEXT_BOSS;
+    a = drng_range( r, 0, dungeon_theme.detail.n - 1 );
+    b = dungeon_theme.detail.n > 1 ? drng_range( r, 0, dungeon_theme.detail.n - 2 ) : a;
+    if ( b >= a && dungeon_theme.detail.n > 1 )
+        b++;
+    title = kind != DFEAT_NONE && dungeon_theme.title[kind] != NULL
+          ? dungeon_theme.title[kind]
+          : dungeon_theme.open.s[drng_range( r, 0, dungeon_theme.open.n - 1 )];
+    snprintf( text, sizeof(text), "%s %s %s", dungeon_theme.detail.s[a],
+              a != b ? dungeon_theme.detail.s[b] : "",
+              kind != DFEAT_NONE && dungeon_theme.text[kind] != NULL
+                  ? dungeon_theme.text[kind] : "" );
+    dungeon_wrap( wrapped, sizeof(wrapped), text );
+
+    room = alloc_mem( sizeof(*room) );
+    memset( room, 0, sizeof(*room) );
+    room->area        = hall != NULL ? hall->area : NULL;
+    room->vnum        = vnum;
+    room->name        = str_dup( title );
+    room->description = str_dup( wrapped );
+    room->room_flags  = ROOM_NO_RECALL | ROOM_INDOORS;
+    room->room_flags2 = ROOM2_NO_TPORT;
+    room->sector_type = SECT_INSIDE;
+    /* The hash only: never the list random travel draws from (db.c
+       room_index_link), so portals, the goblin and the black market never
+       pick a dungeon room. */
+    iHash = vnum % MAX_KEY_HASH;
+    room->next = room_index_hash[iHash];
+    room_index_hash[iHash] = room;
+    return room;
+}
+
+static void dungeon_exit_new( ROOM_INDEX_DATA *from, int door, ROOM_INDEX_DATA *to,
+                              bool vault_door )
+{
+    EXIT_DATA *pexit = alloc_mem( sizeof(*pexit) );
+
+    memset( pexit, 0, sizeof(*pexit) );
+    /* Literals, never freed: extract_room frees an exit, not its words. */
+    pexit->keyword = vault_door ? "door iron" : "";
+    pexit->description = "";
+    pexit->u1.to_room = to;
+    if ( vault_door )
+    {
+        pexit->exit_info = EX_ISDOOR | EX_CLOSED | EX_LOCKED | EX_PICKPROOF;
+        pexit->key = OBJ_VNUM_DUNGEON_KEY;
+    }
+    from->exit[door] = pexit;
+}
+
+static int dungeon_curve_damage( int level )
+{
+    /* Hyrule's DAMAGE_CURVE (scripts/build_hyrule_area.py): an average blow
+       a round at a level, interpolated. */
+    static const int points[][2] =
+    {
+        { 1, 45 }, { 5, 80 }, { 10, 140 }, { 15, 220 }, { 20, 290 }, { 25, 420 },
+        { 30, 590 }, { 35, 730 }, { 40, 860 }, { 45, 1170 }, { 50, 1290 },
+        { 55, 1470 }, { 60, 1500 }, { 65, 1600 },
+    };
+    size_t i;
+
+    if ( level <= points[0][0] )
+        return points[0][1];
+    for ( i = 1; i < sizeof(points) / sizeof(points[0]); i++ )
+        if ( level <= points[i][0] )
+            return points[i - 1][1] + ( points[i][1] - points[i - 1][1] )
+                 * ( level - points[i - 1][0] ) / ( points[i][0] - points[i - 1][0] );
+    return points[sizeof(points) / sizeof(points[0]) - 1][1];
+}
+
+/* The party's gear factor g (wave B measures it; 0 until then). */
+static double dungeon_party_gear( DUNGEON_RUN *run )
+{
+    double sum = 0.0;
+    int i, n = 0;
+
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *ch;
+
+        if ( run->member[i].active && ( ch = dungeon_member_char( &run->member[i] ) ) != NULL )
+        {
+            sum += dungeon_gear_factor( ch );
+            n++;
+        }
+    }
+    sum = n > 0 ? sum / n : 0.0;
+    return URANGE( run->tune.gs_floor, sum, run->tune.gs_cap );
+}
+
+static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
+                                   MOB_INDEX_DATA *look, ROOM_INDEX_DATA *room,
+                                   int party, double gear )
+{
+    const DUNGEON_TUNING *tu = &run->tune;
+    int vnum = role == DROLE_BOSS ? MOB_VNUM_DUNGEON_BOSS
+             : role == DROLE_MINI ? MOB_VNUM_DUNGEON_MINI : MOB_VNUM_DUNGEON_TRASH;
+    MOB_INDEX_DATA *tmpl = get_mob_index( vnum );
+    CHAR_DATA *mob;
+    double hp, blow, scale;
+    char buf[MAX_STRING_LENGTH];
+    int i, n;
+
+    if ( tmpl == NULL )
+        return NULL;
+    mob = create_mobile( tmpl );
+    level = URANGE( 1, level, LEVEL_HERO + 8 );
+
+    if ( look != NULL )
+    {
+        free_string( mob->short_descr );
+        free_string( mob->long_descr );
+        free_string( mob->description );
+        free_string( mob->name );
+        mob->race = look->race;
+        mob->dam_type = look->dam_type;
+        if ( role == DROLE_BOSS )
+        {
+            snprintf( buf, sizeof(buf), "%s boss foe %s", run->boss_name, look->player_name );
+            mob->name = str_dup( buf );
+            mob->short_descr = str_dup( run->boss_name );
+            snprintf( buf, sizeof(buf), "%s waits here, upon a throne of bone.\n\r",
+                      run->boss_name );
+            mob->long_descr = str_dup( buf );
+        }
+        else if ( role == DROLE_MINI )
+        {
+            snprintf( buf, sizeof(buf), "guardian foe %s", look->player_name );
+            mob->name = str_dup( buf );
+            mob->short_descr = str_dup( look->short_descr );
+            snprintf( buf, sizeof(buf), "%s stands guard here, larger and grimmer than the rest.\n\r",
+                      capitalize( look->short_descr ) );
+            mob->long_descr = str_dup( buf );
+        }
+        else
+        {
+            /* Every dungeon enemy answers to FOE as well as its own words. */
+            snprintf( buf, sizeof(buf), "%s foe", look->player_name );
+            mob->name = str_dup( buf );
+            mob->short_descr = str_dup( look->short_descr );
+            mob->long_descr = str_dup( look->long_descr );
+        }
+        mob->description = str_dup( look->description );
+    }
+
+    /* Strength set after creation, as the training dummy's is. */
+    scale = role == DROLE_BOSS ? tu->hp_boss : role == DROLE_MINI ? tu->hp_mini : tu->hp_trash;
+    hp = (double) dummy_typical_hp( level ) * scale;
+    hp *= 1.0 + ( role == DROLE_TRASH ? tu->party_trash_hp : tu->party_boss_hp )
+              * ( party - 1 );
+    hp *= 1.0 + tu->gs_hp * gear;
+    mob->level = (sh_int) level;
+    mob->max_hit = (int) URANGE( 10.0, hp, (double) POOL_MAX );
+    mob->hit = mob->max_hit;
+    blow = dungeon_curve_damage( level ) / 10.0
+         * ( role == DROLE_BOSS ? tu->dmg_boss : role == DROLE_MINI ? tu->dmg_mini : tu->dmg_trash )
+         * ( 1.0 + tu->gs_dmg * gear );
+    n = 1 + level / 10;
+    mob->damage[DICE_NUMBER] = (sh_int) n;
+    mob->damage[DICE_TYPE] = 6;
+    mob->damage[DICE_BONUS] = sh_int_clamp( (long long) UMAX( 0.0, blow - n * 3.5 ) );
+    mob->hitroll = level / 3;
+    mob->damroll = 0;
+    for ( i = 0; i < 4; i++ )
+        mob->armor[i] = 100 - 6 * level;
+    for ( i = 0; i < MAX_STATS; i++ )
+        mob->perm_stat[i] = (sh_int) UMIN( MAX_STAT, 11 + level / 4 );
+    mob->alignment = 0;
+    mob->dungeon_tag = DTAG( run->id, f, role );
+    char_to_room( mob, room );
+    return mob;
+}
+
+static void dungeon_trap( ROOM_INDEX_DATA *room, int level, DRNG *r )
+{
+    static const int types[] = { STINKING_CLOUD, VOLCANIC, SHOCKER };
+    ROOM_AFF_DATA *raf = alloc_mem( sizeof(*raf) );
+
+    memset( raf, 0, sizeof(*raf) );
+    raf->room       = room;
+    raf->timer      = -1;           /* never wears off: room_aff_update skips it */
+    raf->type       = (sh_int) types[drng_range( r, 0, 2 )];
+    raf->level      = (sh_int) level;
+    raf->name       = "dungeon trap";
+    raf->aff_exit   = 10;           /* any way in or out */
+    raf->dam_dice   = (sh_int) UMAX( 1, level / 5 );
+    raf->dam_number = 4;
+    raf->duration   = 2;
+    room->affected = raf;
+    affect_to_room( room, raf );
+}
+
+/* Lays out, builds and peoples floor f, at the highest member's level now. */
+static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    const DUNGEON_TUNING *tu = &run->tune;
+    DLAYOUT_PARAMS p;
+    DRNG r;
+    bool last = f == run->floors - 1;
+    int i, d, level, party = UMAX( 1, dungeon_active_count( run ) ), eligible[DLAYOUT_MAX_ROOMS];
+    int neligible = 0, count, extra, placed = 0;
+    double gear = dungeon_party_gear( run );
+    char fields[512];
+
+    if ( f < 0 || f >= run->floors || fl->made )
+        return false;
+    p.rooms_min = tu->rooms_min;
+    p.rooms_max = tu->rooms_max;
+    p.vaults_min = tu->vaults_min;
+    p.vaults_max = tu->vaults_max;
+    p.shrine_pct = tu->shrine_pct;
+    p.traps_min = tu->traps_min;
+    p.traps_max = tu->traps_max;
+    if ( !dlayout_generate( &fl->layout, run->seed, f, last, &p )
+    ||   !dlayout_reachable( &fl->layout ) )
+    {
+        bug( "dungeon: floor %d could not be laid out.", f );
+        return false;
+    }
+    level = tu->rescale_per_floor ? dungeon_highest_level( run ) : run->level_start;
+    level = URANGE( 1, level, LEVEL_HERO + 8 );
+    fl->level = level;
+
+    drng_seed( &r, run->seed, DRNG_ENEMIES, (uint32_t) ( f * 100 + level ) );
+    for ( i = 0; i < fl->layout.count; i++ )
+    {
+        fl->room[i] = dungeon_room_new( run, f, i, &r, last );
+        if ( fl->room[i] == NULL )
+        {
+            /* Free what was made: nothing is anywhere yet. */
+            while ( --i >= 0 )
+                extract_room( fl->room[i] );
+            return false;
+        }
+    }
+    fl->made = true;
+    fl->freed = false;
+    fl->entered = current_time;
+    for ( i = 0; i < fl->layout.count; i++ )
+        for ( d = 0; d < 4; d++ )
+        {
+            int to = fl->layout.room[i].exits[d];
+
+            if ( to >= 0 )
+                dungeon_exit_new( fl->room[i], d, fl->room[to],
+                                  fl->layout.room[to].feature == DFEAT_VAULT
+                                  || fl->layout.room[i].feature == DFEAT_VAULT );
+        }
+
+    /* Features. */
+    for ( i = 0; i < fl->layout.count; i++ )
+    {
+        OBJ_INDEX_DATA *pobj;
+        OBJ_DATA *obj;
+
+        switch ( fl->layout.room[i].feature )
+        {
+        case DFEAT_SHRINE:
+            if ( ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_SHRINE ) ) != NULL )
+            {
+                obj = create_object( pobj, -level );
+                obj->value[0] = 0;          /* 1 once used */
+                obj_to_room( obj, fl->room[i] );
+            }
+            break;
+        case DFEAT_VAULT:
+            if ( ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_CHEST ) ) != NULL )
+            {
+                long copper = 3L * black_market_kill_value( level );
+                OBJ_DATA *loot;
+
+                obj = create_object( pobj, -level );
+                obj_to_room( obj, fl->room[i] );
+                if ( copper >= 100 )
+                    obj_to_obj( create_money( (int) UMIN( copper / 100, 100000L ), TYPE_SILVER ),
+                                obj );
+                /* Wave B: a roll for the vault (one a member, owned). */
+                if ( ( loot = dungeon_roll_loot( NULL, level, DLOOT_VAULT, -1 ) ) != NULL )
+                    obj_to_obj( loot, obj );
+            }
+            break;
+        case DFEAT_TRAP:
+            dungeon_trap( fl->room[i], level, &r );
+            break;
+        default:
+            break;
+        }
+        if ( fl->layout.room[i].feature != DFEAT_ENTRY
+        &&   fl->layout.room[i].feature != DFEAT_VAULT
+        &&   fl->layout.room[i].feature != DFEAT_STAIRS
+        &&   fl->layout.room[i].feature != DFEAT_GUARD )
+            eligible[neligible++] = i;
+    }
+
+    /* Enemies: about per_room a room, then +1 a room for every two extra
+       members (their experience is shared out, so a party gains nothing
+       by numbers). */
+    count = (int) ( tu->trash_per_room * fl->layout.count + 0.5 );
+    extra = (int) ( tu->party_extra_mobs * ( party - 1 ) );
+    for ( i = neligible - 1; i > 0; i-- )
+    {
+        int j = drng_range( &r, 0, i ), tmp = eligible[i];
+
+        eligible[i] = eligible[j];
+        eligible[j] = tmp;
+    }
+    if ( neligible > 0 )
+    {
+        for ( i = 0; i < count + extra * neligible; i++ )
+        {
+            int at = eligible[i % neligible];
+            int tl = level + drng_range( &r, tu->trash_levels_lo, tu->trash_levels_hi );
+
+            if ( dungeon_mob_new( run, f, DROLE_TRASH, tl, dungeon_pool_pick( &r, tl ),
+                                  fl->room[at], party, gear ) != NULL )
+                placed++;
+        }
+    }
+    fl->trash_total = placed;
+    fl->trash_dead = 0;
+
+    /* The guardian holds the stair (or the boss's door), and may carry the
+       vault key; otherwise it lies somewhere on the floor. */
+    {
+        int at = last && fl->layout.guard >= 0 ? fl->layout.guard : fl->layout.stairs;
+        CHAR_DATA *mini = dungeon_mob_new( run, f, DROLE_MINI, level,
+                                           dungeon_pool_pick( &r, level ), fl->room[at],
+                                           party, gear );
+        OBJ_INDEX_DATA *pkey = get_obj_index( OBJ_VNUM_DUNGEON_KEY );
+
+        if ( fl->layout.vaults > 0 && pkey != NULL )
+        {
+            OBJ_DATA *key = create_object( pkey, -level );
+
+            if ( mini != NULL && drng_range( &r, 0, 1 ) == 0 )
+                obj_to_char( key, mini );
+            else if ( neligible > 0 )
+                obj_to_room( key, fl->room[eligible[drng_range( &r, 0, neligible - 1 )]] );
+            else
+                obj_to_room( key, fl->room[fl->layout.entry] );
+        }
+        if ( mini == NULL )
+            fl->mini_dead = true;
+    }
+    if ( last )
+    {
+        MOB_INDEX_DATA *look = dungeon_pool_pick( &r, level );
+
+        if ( dungeon_mob_new( run, f, DROLE_BOSS, level, look, fl->room[fl->layout.stairs],
+                              party, gear ) == NULL )
+            fl->boss_dead = true;
+    }
+    run->current = UMAX( run->current, f );
+
+    snprintf( fields, sizeof(fields), "floor=%d level=%d rooms=%d trash=%d vaults=%d shrines=%d "
+              "traps=%d party=%d gear=%.2f layout=%08x", f + 1, level, fl->layout.count,
+              fl->trash_total, fl->layout.vaults, fl->layout.shrines, fl->layout.traps, party,
+              gear, dlayout_hash( &fl->layout ) );
+    dungeon_log_event( run->id, "floor-gen", fields );
+
+    /* The band, rechecked as a warning only (section 2). */
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *mch;
+        int width = level < 20 ? tu->band_width_low : tu->band_width;
+
+        if ( run->member[i].active && ( mch = dungeon_member_char( &run->member[i] ) ) != NULL
+        &&   mch->level < level - width )
+        {
+            snprintf( fields, sizeof(fields), "floor=%d level=%d member=%d member_level=%d",
+                      f + 1, level, run->member[i].serial, mch->level );
+            dungeon_log_event( run->id, "band-warning", fields );
+        }
+    }
+    return true;
+}
+
+/* ===================================================== moving and freeing */
+
+static void dungeon_strip_keys( OBJ_DATA *list )
+{
+    OBJ_DATA *obj, *next;
+
+    for ( obj = list; obj != NULL; obj = next )
+    {
+        next = obj->next_content;
+        if ( obj->contains != NULL )
+            dungeon_strip_keys( obj->contains );
+        if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_KEY )
+            extract_obj( obj );
+    }
+}
+
+/* A character (and a pet beside them) to a room, looking. */
+static void dungeon_move( CHAR_DATA *ch, ROOM_INDEX_DATA *to, const char *leave,
+                          const char *arrive )
+{
+    ROOM_INDEX_DATA *from = ch->in_room;
+    CHAR_DATA *pet = !IS_NPC(ch) ? ch->pet : NULL;
+
+    if ( to == NULL || from == to )
+        return;
+    if ( ch->fighting != NULL )
+        stop_fighting( ch, true );
+    if ( leave != NULL && from != NULL )
+        act( leave, ch, NULL, NULL, TO_ROOM );
+    char_from_room( ch );
+    char_to_room( ch, to );
+    if ( arrive != NULL )
+        act( arrive, ch, NULL, NULL, TO_ROOM );
+    if ( pet != NULL && pet->in_room == from && from != NULL )
+    {
+        if ( pet->fighting != NULL )
+            stop_fighting( pet, true );
+        char_from_room( pet );
+        char_to_room( pet, to );
+    }
+    do_look( ch, "auto" );
+}
+
+/* Floor f leaves the world: players and anything of theirs to `dest`, the
+   run's creatures and its own things gone, then the rooms freed. */
+static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
+                                const char *why )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    LIST_ITERATOR iter;
+    CHAR_DATA *wch;
+    int i;
+
+    if ( !fl->made || fl->freed )
+        return;
+    if ( dest == NULL )
+        dest = dungeon_hall();
+    for ( i = 0; i < fl->layout.count; i++ )
+    {
+        ROOM_INDEX_DATA *room = fl->room[i];
+        CHAR_DATA *ch, *ch_next;
+        OBJ_DATA *obj, *obj_next;
+
+        if ( room == NULL )
+            continue;
+        for ( ch = room->people; ch != NULL; ch = ch_next )
+        {
+            ch_next = ch->next_in_room;
+            if ( IS_NPC(ch) && ch->dungeon_tag != 0 )
+            {
+                /* Anything not the dungeon's that it carries goes out. */
+                OBJ_DATA *carried, *carried_next;
+
+                for ( carried = ch->carrying; carried != NULL; carried = carried_next )
+                {
+                    carried_next = carried->next_content;
+                    if ( carried->pIndexData != NULL
+                    &&   ( carried->pIndexData->vnum < DUNGEON_TEMPLATE_LO
+                        || carried->pIndexData->vnum > DUNGEON_TEMPLATE_HI ) )
+                    {
+                        obj_from_char( carried );
+                        obj_to_room( carried, dest );
+                    }
+                }
+                extract_char( ch, true );
+                continue;
+            }
+            if ( !IS_NPC(ch) && why != NULL )
+                send_to_char( why, ch );
+            if ( ch->fighting != NULL )
+                stop_fighting( ch, true );
+            char_from_room( ch );
+            char_to_room( ch, dest );
+            if ( !IS_NPC(ch) && ch->desc != NULL )
+                do_look( ch, "auto" );
+        }
+        for ( obj = room->contents; obj != NULL; obj = obj_next )
+        {
+            obj_next = obj->next_content;
+            if ( obj->item_type == ITEM_CORPSE_NPC
+            ||   ( obj->pIndexData != NULL && obj->pIndexData->vnum >= DUNGEON_TEMPLATE_LO
+                && obj->pIndexData->vnum <= DUNGEON_TEMPLATE_HI
+                && obj->item_type != ITEM_CORPSE_PC ) )
+            {
+                /* A player's thing put in a vault's chest goes out first. */
+                if ( obj->item_type != ITEM_CORPSE_NPC )
+                {
+                    OBJ_DATA *in, *in_next;
+
+                    for ( in = obj->contains; in != NULL; in = in_next )
+                    {
+                        in_next = in->next_content;
+                        if ( in->pIndexData != NULL && in->item_type != ITEM_MONEY
+                        &&   ( in->pIndexData->vnum < DUNGEON_TEMPLATE_LO
+                            || in->pIndexData->vnum > DUNGEON_TEMPLATE_HI ) )
+                        {
+                            obj_from_obj( in );
+                            obj_to_room( in, dest );
+                        }
+                    }
+                }
+                extract_obj( obj );
+                continue;
+            }
+            /* A player's corpse, or anything a player dropped: carried out.
+               obj_to_room tells the corpse registry where it lies now. */
+            obj_from_room( obj );
+            obj_to_room( obj, dest );
+        }
+        if ( room->affected != NULL )
+            remove_room_affect( room, room->affected );
+    }
+    /* Nobody idle in the void comes back to a room about to be freed. */
+    FOR_EACH_CHARACTER( iter, wch )
+        if ( wch->was_in_room != NULL )
+            for ( i = 0; i < fl->layout.count; i++ )
+                if ( wch->was_in_room == fl->room[i] )
+                {
+                    wch->was_in_room = dest;
+                    break;
+                }
+    fl->freed = true;
+    for ( i = 0; i < fl->layout.count; i++ )
+        if ( fl->room[i] != NULL )
+        {
+            extract_room( fl->room[i] );
+            fl->room[i] = NULL;
+        }
+}
+
+static void dungeon_summary( DUNGEON_RUN *run, const char *reason )
+{
+    char fields[1600], party[700], one[512];
+    long xp = 0;
+    int qp = 0, i, floors = 0;
+    double levels = 0.0;
+
+    if ( run->test )
+        return;
+    party[0] = '\0';
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        const DUNGEON_MEMBER *m = &run->member[i];
+        CHAR_DATA *ch = dungeon_member_char( m );
+
+        snprintf( one, sizeof(one), "%s%d:%s:%d>%d:%+.2f%s", i > 0 ? "," : "", m->serial,
+                  m->cls >= 0 && m->cls < MAX_CLASS ? class_table[m->cls].who_name : "?",
+                  m->level_start, ch != NULL ? ch->level : m->level_start, m->levels,
+                  m->died ? ":died" : "" );
+        toc_strlcat( party, one, sizeof(party) );
+        xp += m->xp;
+        qp += m->qp;
+        levels += m->levels;
+    }
+    for ( i = 0; i < run->floors; i++ )
+        if ( run->floor[i].made )
+            floors++;
+    snprintf( fields, sizeof(fields),
+              "reason=%s mode=normal theme=crypt seed=%u level=%d floors=%d/%d secs=%ld "
+              "xp=%ld qp=%d levels=%.2f party=%s tuning=%s/%08x overrides=%s/%08x",
+              reason, run->seed, run->level_start, floors, run->floors,
+              (long) ( current_time - run->started ), xp, qp, levels, party,
+              run->tune_version, run->tune_hash, run->over_version, run->over_hash );
+    dungeon_log_row( "end", run->id, fields );
+}
+
+/* The run ends: everyone and every corpse to the hall, the floors freed. */
+static void dungeon_collapse( DUNGEON_RUN *run, int why )
+{
+    int f, i;
+
+    if ( !run->used )
+        return;
+    for ( f = 0; f < DUNGEON_MAX_FLOORS; f++ )
+        dungeon_free_floor( run, f, dungeon_hall(),
+                            "The dungeon shudders and folds away around you.\n\r" );
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *ch;
+
+        if ( ( ch = dungeon_member_char( &run->member[i] ) ) == NULL )
+            continue;
+        dungeon_strip_keys( ch->carrying );
+        if ( run->member[i].active && ch->pcdata != NULL )
+        {
+            ch->pcdata->dungeon_run = 0;
+            /* A run staff closed costs nobody their wait. */
+            if ( why == DEND_CLOSE )
+                ch->pcdata->dungeon_cooldown = 0;
+        }
+    }
+    dungeon_summary( run, dungeon_end_names[why] );
+    if ( run->test )
+    {
+        char buf[160];
+
+        snprintf( buf, sizeof(buf), "dungeon: test run %d ended (%s).", run->id,
+                  dungeon_end_names[why] );
+        log_string( buf );
+    }
+    run->used = false;
+    dungeon_journal_save();
+}
+
+/* ======================================================= rewards */
+
+static void dungeon_pay_qp( CHAR_DATA *ch, DUNGEON_MEMBER *m, int amount, const char *why )
+{
+    char buf[256];
+    int granted;
+
+    if ( amount <= 0 || ch == NULL || IS_NPC(ch) )
+        return;
+    if ( ch->questpoints < 0 )
+        ch->questpoints = 0;
+    granted = UMIN( amount, INT_MAX - ch->questpoints );
+    if ( granted <= 0 )
+        return;
+    ch->questpoints += granted;
+    m->qp += granted;
+    /* Never the streak, the gamble or the quest count: the quest
+       achievements stay honest (design, section 7). */
+    diary_quest_points( ch, granted );
+    watch_log( ch, "dungeon quest points: %d (%s)", granted, why );
+    snprintf( buf, sizeof(buf), "{0CYou earn %d quest point%s (%s).{00\n\r", granted,
+              granted == 1 ? "" : "s", why );
+    send_to_char( buf, ch );
+}
+
+/* The hero track's pay, through the daily cap. */
+static int dungeon_hero_pay( CHAR_DATA *ch, const DUNGEON_TUNING *tu, int amount )
+{
+    long today = (long) ( current_time / 86400 );
+    int counted;
+
+    if ( ch->pcdata->dungeon_qp_day != today )
+    {
+        ch->pcdata->dungeon_qp_day = today;
+        ch->pcdata->dungeon_qp_today = 0;
+    }
+    counted = ch->pcdata->dungeon_qp_today;
+    amount = dqp_hero_capped( amount, &counted, tu->qp_daily_full, tu->qp_daily_half );
+    ch->pcdata->dungeon_qp_today = counted;
+    return amount;
+}
+
+static void dungeon_floor_clear( DUNGEON_RUN *run, int f )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    char fields[256];
+    int i;
+
+    if ( fl->cleared )
+        return;
+    fl->cleared = true;
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        DUNGEON_MEMBER *m = &run->member[i];
+        CHAR_DATA *ch;
+        int pay = 0;
+
+        if ( !m->active || ( ch = dungeon_member_char( m ) ) == NULL || ch->pcdata == NULL )
+            continue;
+        if ( m->on_floor[f] )
+            achievement_count( ch, ACH_CTR_DUNGEON_FLOORS, 1 );
+        if ( run->test )
+            continue;
+        if ( ch->level < 50 )
+            pay = dqp_below50( m->floor_levels[f], run->tune.qp_per_level,
+                               run->tune.qp_remort, ch->pcdata->num_remorts > 0 );
+        else if ( m->on_floor[f] )
+            pay = dungeon_hero_pay( ch, &run->tune, run->tune.qp_floor );
+        if ( pay > 0 )
+        {
+            char why[64];
+
+            snprintf( why, sizeof(why), "floor %d cleared", f + 1 );
+            dungeon_pay_qp( ch, m, pay, why );
+        }
+        else
+            send_to_char( "The floor is cleared.\n\r", ch );
+    }
+    snprintf( fields, sizeof(fields), "floor=%d kills=%d/%d secs=%ld", f + 1, fl->trash_dead,
+              fl->trash_total, (long) ( current_time - fl->entered ) );
+    dungeon_log_event( run->id, "floor", fields );
+}
+
+static bool dungeon_vaults_open( DUNGEON_RUN *run )
+{
+    int f, i, d;
+
+    for ( f = 0; f < run->floors; f++ )
+    {
+        DUNGEON_FLOOR *fl = &run->floor[f];
+
+        if ( !fl->made )
+            return false;
+        if ( fl->freed )
+            continue;       /* left behind: judged when it was walked */
+        for ( i = 0; i < fl->layout.count; i++ )
+            if ( fl->layout.room[i].feature == DFEAT_VAULT )
+                for ( d = 0; d < 4; d++ )
+                {
+                    int from = fl->layout.room[i].exits[d];
+                    EXIT_DATA *pexit;
+
+                    if ( from >= 0 && fl->room[from] != NULL
+                    &&   ( pexit = fl->room[from]->exit[( d + 2 ) % 4] ) != NULL
+                    &&   IS_SET( pexit->exit_info, EX_LOCKED ) )
+                        return false;
+                }
+    }
+    return true;
+}
+
+static void dungeon_complete( DUNGEON_RUN *run )
+{
+    int i, f = run->floors - 1, present = 0;
+    bool deathless = true, shrine = false, full = true;
+    long secs = (long) ( current_time - run->started );
+    OBJ_INDEX_DATA *plight = get_obj_index( OBJ_VNUM_DUNGEON_LIGHT );
+
+    if ( run->complete )
+        return;
+    run->complete = true;
+    run->boss_at = current_time;
+    run->collapse_at = current_time + run->tune.collapse_boss * 60;
+    run->collapse_why = DEND_BOSS;
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        if ( run->member[i].died )
+            deathless = false;
+        if ( run->member[i].shrine )
+            shrine = true;
+        if ( run->member[i].active )
+            present++;
+    }
+    for ( i = 0; i < run->floors; i++ )
+        if ( !run->floor[i].made || run->floor[i].trash_dead < run->floor[i].trash_total
+        ||   !run->floor[i].mini_dead )
+            full = false;
+    if ( full && !dungeon_vaults_open( run ) )
+        full = false;
+
+    if ( plight != NULL && run->floor[f].made && !run->floor[f].freed )
+        obj_to_room( create_object( plight, 0 ),
+                     run->floor[f].room[run->floor[f].layout.stairs] );
+    dungeon_to_party( run, "{6A shaft of pale light falls from far above: the way home is open."
+                           "  DUNGEON LEAVE.{00\n\r" );
+
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        DUNGEON_MEMBER *m = &run->member[i];
+        CHAR_DATA *ch;
+
+        if ( !m->active || ( ch = dungeon_member_char( m ) ) == NULL || ch->pcdata == NULL )
+            continue;
+        achievement_count( ch, ACH_CTR_DUNGEON_RUNS, 1 );
+        if ( m->on_floor[f] )
+            achievement_count( ch, ACH_CTR_DUNGEON_BOSSES, 1 );
+        achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_THEME_CRYPT, true );
+        if ( deathless )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_DEATHLESS, true );
+        if ( run->ever == 1 )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_SOLO, true );
+        if ( present >= DUNGEON_MAX_PARTY )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_PARTY_FOUR, true );
+        if ( secs < 30 * 60 )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_FAST, true );
+        if ( run->limit_at - current_time < 60 )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_LAST_LIGHT, true );
+        if ( ch->level - m->level_start >= 5 )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_GREW, true );
+        if ( full )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_FULL_CLEAR, true );
+        if ( !shrine )
+            achievement_record_event( ch, ACHIEVEMENT_EVENT_DUNGEON_NO_SHRINE, true );
+        if ( !run->test
+        &&   ( ch->pcdata->dungeon_best == 0 || secs < ch->pcdata->dungeon_best ) )
+            ch->pcdata->dungeon_best = (int) UMIN( secs, (long) INT_MAX );
+        if ( !run->test && ch->level >= 50 && m->on_floor[f] )
+            dungeon_pay_qp( ch, m, dungeon_hero_pay( ch, &run->tune, run->tune.qp_boss ),
+                            "the boss slain" );
+    }
+}
+
+/* The share of a level a kill is worth before the cap. */
+static double dungeon_units( DUNGEON_RUN *run, int f, int role )
+{
+    const DUNGEON_TUNING *tu = &run->tune;
+    double nominal = tu->trash_per_room * ( tu->rooms_min + tu->rooms_max ) / 2.0;
+
+    if ( role == DROLE_BOSS )
+        return tu->w_boss;
+    if ( role == DROLE_MINI )
+        return tu->w_mini;
+    /* The floor's trash experience, shared among however many it had. */
+    return tu->w_trash * nominal / UMAX( 1, run->floor[f].trash_total );
+}
+
+static double dungeon_units_per_run( DUNGEON_RUN *run )
+{
+    const DUNGEON_TUNING *tu = &run->tune;
+    double nominal = tu->trash_per_room * ( tu->rooms_min + tu->rooms_max ) / 2.0;
+    double u = run->floors * ( nominal * tu->w_trash + tu->w_mini ) + tu->w_boss;
+
+    return u > 0.0 ? u : 1.0;
+}
+
+/* What the character's current level costs in experience. */
+static long dungeon_level_cost( CHAR_DATA *ch )
+{
+    long cost;
+
+    if ( ch->level < LEVEL_HERO )
+        return exp_per_level( ch, ch->pcdata->points );
+    {
+        sh_int was = ch->level;
+        long next = next_xp_level( ch ), prev;
+
+        ch->level = sh_int_clamp( was - 1 );
+        prev = next_xp_level( ch );
+        ch->level = was;
+        cost = next - prev;
+    }
+    return cost > 0 ? cost : 10000;
+}
+
+bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m;
+    const DUNGEON_TUNING *tu;
+    double units, gap, offered, paid, cut, cost;
+    int f, role, xp, rested = 0, was_level;
+    long before, accepted;
+    char buf[MAX_STRING_LENGTH];
+
+    if ( victim == NULL || !IS_NPC(victim) || victim->dungeon_tag == 0 )
+        return false;
+    /* A dungeon creature pays by the run's rules or not at all. */
+    if ( gch == NULL || IS_NPC(gch) || gch->pcdata == NULL
+    ||   ( run = dungeon_run_by_id( DTAG_ID( victim->dungeon_tag ) ) ) == NULL
+    ||   ( m = dungeon_member_of( run, gch ) ) == NULL )
+        return true;
+    tu = &run->tune;
+    f = DTAG_FLOOR( victim->dungeon_tag );
+    role = DTAG_ROLE( victim->dungeon_tag );
+    if ( f >= run->floors )
+        return true;
+    units = dungeon_units( run, f, role );
+    gap = dxp_gap_weight( victim->level, gch->level, role );
+    cost = (double) dungeon_level_cost( gch );
+    if ( gch->level == 50 || gch->level >= 54 + gch->pcdata->num_remorts
+    ||   gch->level >= LEVEL_IMMORTAL )
+        return true;            /* experience stops here (gain_exp) */
+    if ( gch->level >= LEVEL_HERO )
+        offered = units * ( tu->run_hero_normal / dungeon_units_per_run( run ) ) * gap / cost;
+    else
+        offered = units * ( tu->run_levels_normal / dungeon_units_per_run( run ) ) * gap;
+    paid = dxp_after_cap( offered, m->levels, tu->kill_max, tu->cap_levels, tu->cap_taper, &cut );
+    xp = (int) UMIN( paid * cost + 0.5, (double) INT_MAX / 4 );
+    /* Rested experience only well below the taper, so the cap never takes
+       it: past that the pool is left alone (section 3). */
+    if ( xp > 0 && m->levels + 2.0 * paid <= tu->cap_levels * tu->cap_taper )
+        rested = rest_xp_bonus( gch, xp );
+    if ( cut > 0.0005 )
+    {
+        char fields[768];
+
+        snprintf( fields, sizeof(fields), "member=%d cut=%.4f gained=%.3f", m->serial, cut,
+                  m->levels );
+        dungeon_log_event( run->id, "xp-cut", fields );
+    }
+    if ( xp + rested <= 0 )
+        return true;
+    if ( rested > 0 )
+        snprintf( buf, sizeof(buf), "You receive %d experience points (%d of them rested).\n\r",
+                  xp + rested, rested );
+    else
+        snprintf( buf, sizeof(buf), "You receive %d experience points.\n\r", xp );
+    send_to_char( buf, gch );
+    before = gch->exp;
+    was_level = gch->level;
+    playlog_exp_as( "dungeon" );
+    gain_exp( gch, xp + rested );
+    accepted = gch->exp - before;
+    m->levels += paid + rested / cost;
+    if ( was_level < 50 )
+        m->floor_levels[f] += paid;
+    m->xp += accepted;
+    progress_kill( gch, victim, xp, rested, accepted, members, 0 );
+    diary_kill( gch, victim );
+    return true;
+}
+
+/* A death in a dungeon: a creature's counts toward its floor, a member's
+   costs the run its deathless clear. */
+void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_FLOOR *fl;
+    int f, role;
+
+    if ( victim == NULL )
+        return;
+    if ( !IS_NPC(victim) )
+    {
+        DUNGEON_MEMBER *m;
+
+        if ( ( run = dungeon_run_of( victim, &m ) ) != NULL && dungeon_in_run( run, victim ) )
+        {
+            char fields[96];
+
+            m->died = true;
+            snprintf( fields, sizeof(fields), "member=%d floor=%d", m->serial, run->current + 1 );
+            dungeon_log_event( run->id, "death", fields );
+        }
+        return;
+    }
+    if ( victim->dungeon_tag == 0
+    ||   ( run = dungeon_run_by_id( DTAG_ID( victim->dungeon_tag ) ) ) == NULL )
+        return;
+    f = DTAG_FLOOR( victim->dungeon_tag );
+    role = DTAG_ROLE( victim->dungeon_tag );
+    if ( f >= run->floors )
+        return;
+    fl = &run->floor[f];
+    victim->dungeon_tag = 0;        /* counted once */
+    {
+        /* Wave B: the drop, rolled for the member whose kill it was. */
+        CHAR_DATA *receiver = killer;
+        OBJ_DATA *loot;
+
+        if ( receiver != NULL && IS_NPC(receiver) && receiver->master != NULL )
+            receiver = receiver->master;
+        if ( receiver != NULL && !IS_NPC(receiver)
+        &&   ( loot = dungeon_roll_loot( receiver, receiver->level,
+                                         role == DROLE_BOSS ? DLOOT_BOSS
+                                         : role == DROLE_MINI ? DLOOT_MINI : DLOOT_TRASH,
+                                         -1 ) ) != NULL )
+            obj_to_char( loot, victim );
+    }
+    switch ( role )
+    {
+    case DROLE_TRASH:
+        fl->trash_dead++;
+        break;
+    case DROLE_MINI:
+        fl->mini_dead = true;
+        if ( f < run->floors - 1 && !fl->stairs_open && fl->made && !fl->freed )
+        {
+            ROOM_INDEX_DATA *stairs = fl->room[fl->layout.stairs];
+
+            /* The stair down appears; it leads nowhere until somebody takes
+               it, when the floor below is made (dungeon_move_refused). */
+            fl->stairs_open = true;
+            if ( stairs != NULL && stairs->exit[DIR_DOWN] == NULL )
+                dungeon_exit_new( stairs, DIR_DOWN, stairs, false );
+            dungeon_to_party( run, "{0CWith the guardian fallen, the stair down lies open.{00\n\r" );
+        }
+        break;
+    case DROLE_BOSS:
+        fl->boss_dead = true;
+        dungeon_complete( run );
+        break;
+    default:
+        break;
+    }
+    if ( fl->mini_dead && fl->trash_dead * 100 >= 75 * fl->trash_total )
+        dungeon_floor_clear( run, f );
+}
+
+/* ======================================================= the hooks */
+
+bool dungeon_move_refused( CHAR_DATA *ch, int door )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_FLOOR *fl;
+    DUNGEON_MEMBER *m;
+    int f, idx;
+
+    if ( ch == NULL || ( run = dungeon_run_at( ch->in_room, &f, &idx ) ) == NULL )
+        return false;
+    fl = &run->floor[f];
+    if ( door == DIR_DOWN && idx == fl->layout.stairs && f < run->floors - 1 )
+    {
+        if ( !fl->mini_dead )
+        {
+            if ( !IS_NPC(ch) )
+                send_to_char( "The stair's guardian still stands.  Nothing goes down while it "
+                              "does.\n\r", ch );
+            return true;
+        }
+        if ( !run->floor[f + 1].made )
+        {
+            /* Only a member opens the floor below. */
+            if ( IS_NPC(ch) || dungeon_member_of( run, ch ) == NULL )
+                return true;
+            if ( !dungeon_make_floor( run, f + 1 ) )
+            {
+                send_to_char( "The stair is blocked by fallen stone.\n\r", ch );
+                return true;
+            }
+            if ( ch->in_room->exit[DIR_DOWN] != NULL )
+                ch->in_room->exit[DIR_DOWN]->u1.to_room = dungeon_floor_entry( run, f + 1 );
+            run->floor[f + 1].entered = current_time;
+        }
+        if ( ( m = dungeon_member_of( run, ch ) ) != NULL )
+            m->on_floor[f + 1] = true;
+        return false;
+    }
+    /* Up the shaft of light, home. */
+    if ( door == DIR_UP && run->complete && f == run->floors - 1 && idx == fl->layout.stairs
+    &&   !IS_NPC(ch) )
+    {
+        do_dungeon( ch, "leave" );
+        return true;
+    }
+    return false;
+}
+
+bool dungeon_pk_refused( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    CHAR_DATA *a = ch, *v = victim;
+
+    if ( ch == NULL || victim == NULL || ch->in_room == NULL || victim->in_room == NULL )
+        return false;
+    if ( IS_NPC(a) && a->master != NULL && !IS_NPC(a->master)
+    &&   ( IS_AFFECTED(a, AFF_CHARM) || IS_SET(a->act, ACT_PET) ) )
+        a = a->master;
+    if ( IS_NPC(v) && v->master != NULL && !IS_NPC(v->master)
+    &&   ( IS_AFFECTED(v, AFF_CHARM) || IS_SET(v->act, ACT_PET) ) )
+        v = v->master;
+    if ( IS_NPC(a) || IS_NPC(v) || a == v )
+        return false;
+    return dungeon_room( ch->in_room ) || dungeon_room( victim->in_room );
+}
+
+bool dungeon_travel_refuses( CHAR_DATA *ch, ROOM_INDEX_DATA *to )
+{
+    /* Into a run, or out of one, by magic: never. The ways in are the
+       warden's, and the way out is DUNGEON LEAVE. */
+    return dungeon_room( to ) || ( ch != NULL && dungeon_room( ch->in_room ) );
+}
+
+int dungeon_saved_room( CHAR_DATA *ch, int vnum )
+{
+    UNUSED_PARAM(ch);
+    return dungeon_vnum( vnum ) ? ROOM_VNUM_DUNGEON_HALL : vnum;
+}
+
+int dungeon_loaded_room( int vnum )
+{
+    return dungeon_vnum( vnum ) ? ROOM_VNUM_DUNGEON_HALL : vnum;
+}
+
+ROOM_INDEX_DATA *dungeon_corpse_room( int vnum )
+{
+    return dungeon_vnum( vnum ) ? dungeon_hall() : NULL;
+}
+
+const char *dungeon_where_text( CHAR_DATA *viewer, CHAR_DATA *victim )
+{
+    static char buf[160];
+    DUNGEON_RUN *run;
+    int f;
+
+    if ( victim == NULL || victim->in_room == NULL )
+        return "somewhere";
+    if ( ( run = dungeon_run_at( victim->in_room, &f, NULL ) ) == NULL
+    ||   ( viewer != NULL && dungeon_run_at( viewer->in_room, NULL, NULL ) == run ) )
+        return victim->in_room->name;
+    snprintf( buf, sizeof(buf), "in a dungeon (%.60s, floor %d)", run->name, f + 1 );
+    return buf;
+}
+
+bool dungeon_where_hidden( CHAR_DATA *viewer, CHAR_DATA *victim )
+{
+    DUNGEON_RUN *mine;
+
+    if ( viewer == NULL || victim == NULL )
+        return false;
+    mine = dungeon_run_at( viewer->in_room, NULL, NULL );
+    return mine != NULL && dungeon_run_at( victim->in_room, NULL, NULL ) != mine;
+}
+
+void dungeon_login( CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run;
+    int i;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || ch->pcdata->dungeon_run == 0 )
+        return;
+    run = dungeon_run_by_id( ch->pcdata->dungeon_run );
+    if ( run != NULL && dungeon_member_of( run, ch ) != NULL )
+    {
+        send_to_char( "Your dungeon run is still open: DUNGEON RETURN takes you back.\n\r", ch );
+        return;
+    }
+    for ( i = 0; i < dungeon_ncrashed; i++ )
+        if ( dungeon_crashed[i] == ch->pcdata->dungeon_run )
+        {
+            ch->pcdata->dungeon_cooldown = 0;
+            send_to_char( "The dungeon you were in was lost when the world stopped.  Hollis "
+                          "Vane waives\n\ryour wait: you may start another at once.\n\r", ch );
+            break;
+        }
+    ch->pcdata->dungeon_run = 0;
+}
+
+/* ======================================================= the clock */
+
+void dungeon_update( void )
+{
+    int i, f;
+
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+    {
+        DUNGEON_RUN *run = &dungeon_runs[i];
+        DUNGEON_FLOOR *fl;
+        int present = 0, j;
+        bool anyone_died = false;
+
+        if ( !run->used )
+            continue;
+        fl = &run->floor[run->current];
+
+        /* A guardian or a boss that left the world some other way (PURGE)
+           still opens what it held. */
+        if ( fl->made && !fl->freed && ( !fl->mini_dead || ( run->current == run->floors - 1
+                                                             && !fl->boss_dead ) ) )
+        {
+            bool mini = false, boss = false;
+            int k;
+
+            for ( k = 0; k < fl->layout.count; k++ )
+            {
+                CHAR_DATA *rch;
+
+                for ( rch = fl->room[k]->people; rch != NULL; rch = rch->next_in_room )
+                    if ( IS_NPC(rch) && rch->dungeon_tag != 0
+                    &&   DTAG_ID( rch->dungeon_tag ) == run->id
+                    &&   DTAG_FLOOR( rch->dungeon_tag ) == run->current )
+                    {
+                        if ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_MINI )
+                            mini = true;
+                        if ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_BOSS )
+                            boss = true;
+                    }
+            }
+            if ( !fl->mini_dead && !mini )
+            {
+                fl->mini_dead = true;
+                if ( run->current < run->floors - 1 && !fl->stairs_open )
+                {
+                    fl->stairs_open = true;
+                    if ( fl->room[fl->layout.stairs]->exit[DIR_DOWN] == NULL )
+                        dungeon_exit_new( fl->room[fl->layout.stairs], DIR_DOWN,
+                                          fl->room[fl->layout.stairs], false );
+                }
+            }
+            if ( run->current == run->floors - 1 && !fl->boss_dead && !boss )
+            {
+                fl->boss_dead = true;
+                dungeon_complete( run );
+            }
+        }
+
+        for ( j = 0; j < run->nmembers; j++ )
+        {
+            CHAR_DATA *ch;
+
+            if ( run->member[j].died )
+                anyone_died = true;
+            if ( run->member[j].active && ( ch = dungeon_member_char( &run->member[j] ) ) != NULL
+            &&   dungeon_in_run( run, ch ) )
+                present++;
+        }
+
+        /* Floors above the party, once nobody is on them. */
+        for ( f = 0; f < run->current; f++ )
+        {
+            DUNGEON_FLOOR *up = &run->floor[f];
+            bool someone = false;
+            int k;
+
+            if ( !up->made || up->freed )
+                continue;
+            for ( k = 0; k < up->layout.count && !someone; k++ )
+            {
+                CHAR_DATA *rch;
+
+                for ( rch = up->room[k]->people; rch != NULL; rch = rch->next_in_room )
+                    if ( !IS_NPC(rch) )
+                    {
+                        someone = true;
+                        break;
+                    }
+            }
+            if ( !someone )
+                dungeon_free_floor( run, f, dungeon_floor_entry( run, run->current ), NULL );
+        }
+
+        if ( present == 0 && run->collapse_at == 0 )
+        {
+            run->collapse_at = current_time + run->tune.collapse_empty * 60;
+            run->collapse_why = anyone_died ? DEND_WIPE : DEND_EMPTY;
+        }
+        else if ( present > 0 && run->collapse_at != 0
+        &&        ( run->collapse_why == DEND_EMPTY || run->collapse_why == DEND_WIPE ) )
+        {
+            run->collapse_at = 0;
+            run->collapse_why = DEND_NONE;
+        }
+
+        if ( current_time >= run->limit_at )
+        {
+            dungeon_to_party( run, "{0BTime is up: the dungeon collapses.{00\n\r" );
+            dungeon_collapse( run, DEND_LIMIT );
+            continue;
+        }
+        if ( !run->warned && run->limit_at - current_time <= 5 * 60 )
+        {
+            run->warned = true;
+            dungeon_to_party( run, "{0BThe dungeon groans: five minutes before it collapses.{00\n\r" );
+        }
+        if ( run->collapse_at != 0 && current_time >= run->collapse_at )
+            dungeon_collapse( run, run->collapse_why );
+    }
+}
+
+/* ======================================================= the commands */
+
+static int dungeon_cooldown_left( CHAR_DATA *ch )
+{
+    long left = (long) ( ch->pcdata->dungeon_cooldown - current_time );
+
+    return left > 0 ? (int) UMIN( left, (long) INT_MAX ) : 0;
+}
+
+/* Why a character may not go in, or NULL. */
+static const char *dungeon_refusal( CHAR_DATA *ch, bool test, char *buf, size_t size )
+{
+    if ( dungeon_run_of( ch, NULL ) != NULL )
+    {
+        snprintf( buf, size, "%s is already in a dungeon.", ch->name );
+        return buf;
+    }
+    if ( test )
+        return NULL;
+    if ( ch->level < tune_now.band_min_level || ch->level > LEVEL_HERO + 8 )
+    {
+        snprintf( buf, size, "%s must be level %d to %d.", ch->name, tune_now.band_min_level,
+                  LEVEL_HERO + 8 );
+        return buf;
+    }
+    if ( IS_QUESTOR( ch ) )
+    {
+        snprintf( buf, size, "%s has an AQUEST contract out; finish or give it up first.",
+                  ch->name );
+        return buf;
+    }
+    if ( dungeon_cooldown_left( ch ) > 0 )
+    {
+        int left = dungeon_cooldown_left( ch );
+
+        snprintf( buf, size, "%s must wait %d more minute%s.", ch->name, ( left + 59 ) / 60,
+                  ( left + 59 ) / 60 == 1 ? "" : "s" );
+        return buf;
+    }
+    return NULL;
+}
+
+/* One character from each connection (tests set TOC_DUNGEON_ANY_ADDRESS,
+   every client being 127.0.0.1). */
+static bool dungeon_address_taken( CHAR_DATA *ch, const char *addr )
+{
+    int i, j;
+
+    if ( addr == NULL || addr[0] == '\0' || getenv( "TOC_DUNGEON_ANY_ADDRESS" ) != NULL )
+        return false;
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+        if ( dungeon_runs[i].used && !dungeon_runs[i].test )
+            for ( j = 0; j < dungeon_runs[i].nmembers; j++ )
+                if ( dungeon_runs[i].member[j].active
+                &&   str_cmp( dungeon_runs[i].member[j].name, ch->name )
+                &&   !strcmp( dungeon_runs[i].member[j].addr, addr ) )
+                    return true;
+    return false;
+}
+
+static void dungeon_add_member( DUNGEON_RUN *run, CHAR_DATA *ch )
+{
+    DUNGEON_MEMBER *m = &run->member[run->nmembers++];
+
+    memset( m, 0, sizeof(*m) );
+    toc_strlcpy( m->name, ch->name, sizeof(m->name) );
+    m->serial = player_serial( ch );
+    if ( ch->desc != NULL )
+        toc_strlcpy( m->addr, ch->desc->addr_text, sizeof(m->addr) );
+    m->cls = ch->class;
+    m->level_start = ch->level;
+    m->remorts = ch->pcdata->num_remorts;
+    m->active = true;
+    run->ever++;
+    ch->pcdata->dungeon_run = run->id;
+    if ( !run->test )
+        ch->pcdata->dungeon_cooldown = current_time + run->tune.start_cooldown * 60;
+}
+
+static DUNGEON_RUN *dungeon_new_run( bool test, int level )
+{
+    int i;
+
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+        if ( !dungeon_runs[i].used )
+        {
+            DUNGEON_RUN *run = &dungeon_runs[i];
+
+            memset( run, 0, sizeof(*run) );
+            run->used = true;
+            run->test = test;
+            run->slot = i;
+            run->id = dungeon_next_id++;
+            if ( dungeon_next_id >= DUNGEON_ID_MAX )
+                dungeon_next_id = 1;
+            run->seed = dungeon_pending_seed != 0 ? dungeon_pending_seed
+                      : (uint32_t) number_range( 1, 1000000000 ); /* below 2^30: number_range doubles a power of two past it */
+            dungeon_pending_seed = 0;
+            run->tune = tune_now;
+            run->tune_hash = tune_hash;
+            run->over_hash = over_hash;
+            snprintf( run->tune_version, sizeof(run->tune_version), "%s", tune_version );
+            snprintf( run->over_version, sizeof(run->over_version), "%s", over_version );
+            run->floors = run->tune.floors_normal;
+            run->started = current_time;
+            run->limit_at = current_time + run->tune.limit_normal * 60;
+            run->level_start = level;
+            {
+                DRNG r;
+
+                drng_seed( &r, run->seed, DRNG_ENEMIES, 999 );
+                snprintf( run->name, sizeof(run->name), "%s",
+                          dungeon_theme.names.s[drng_range( &r, 0, dungeon_theme.names.n - 1 )] );
+                snprintf( run->boss_name, sizeof(run->boss_name), "%s %s",
+                          dungeon_theme.bossname.s[drng_range( &r, 0, dungeon_theme.bossname.n - 1 )],
+                          dungeon_theme.epithet.s[drng_range( &r, 0, dungeon_theme.epithet.n - 1 )] );
+            }
+            return run;
+        }
+    return NULL;
+}
+
+static void dungeon_enter( DUNGEON_RUN *run, CHAR_DATA *ch )
+{
+    DUNGEON_MEMBER *m = dungeon_member_of( run, ch );
+
+    if ( m != NULL )
+        m->on_floor[run->current] = true;
+    dungeon_move( ch, dungeon_floor_entry( run, run->current ),
+                  "$n follows Hollis Vane through the iron grille and down the stair.",
+                  "$n comes down the stair." );
+}
+
+static void dungeon_start( CHAR_DATA *ch, bool test, int test_level )
+{
+    CHAR_DATA *party[DUNGEON_MAX_PARTY + 1], *gch;
+    DUNGEON_RUN *run;
+    char buf[MAX_STRING_LENGTH], why[256], fields[512];
+    int n = 0, i, level = 0, width;
+
+    if ( dungeon_run_of( ch, NULL ) != NULL )
+    {
+        send_to_char( "You are already in a dungeon (DUNGEON STATUS).\n\r", ch );
+        return;
+    }
+    if ( !test )
+    {
+        if ( ch->in_room == NULL || ch->in_room->vnum != ROOM_VNUM_DUNGEON_HALL )
+        {
+            send_to_char( "Hollis Vane opens the dungeons in his hall under the great oak: "
+                          "from the centre\n\rof the Oak Tree Square go DOWN, then EAST.\n\r", ch );
+            return;
+        }
+        for ( gch = ch->in_room->people; gch != NULL; gch = gch->next_in_room )
+            if ( !IS_NPC(gch) && is_same_group( gch, ch ) )
+            {
+                if ( n >= DUNGEON_MAX_PARTY )
+                {
+                    send_to_char( "Four at most go down together.\n\r", ch );
+                    return;
+                }
+                party[n++] = gch;
+            }
+    }
+    else
+        party[n++] = ch;
+
+    for ( i = 0; i < n; i++ )
+    {
+        const char *refusal = dungeon_refusal( party[i], test, why, sizeof(why) );
+
+        if ( refusal != NULL )
+        {
+            snprintf( buf, sizeof(buf), "%s\n\r", refusal );
+            send_to_char( buf, ch );
+            return;
+        }
+        if ( !test && party[i]->desc != NULL
+        &&   dungeon_address_taken( party[i], party[i]->desc->addr_text ) )
+        {
+            snprintf( buf, sizeof(buf), "Somebody from %s's connection is in a dungeon already: "
+                      "one character a connection.\n\r", party[i]->name );
+            send_to_char( buf, ch );
+            return;
+        }
+        if ( !test && party[i]->desc != NULL && getenv( "TOC_DUNGEON_ANY_ADDRESS" ) == NULL )
+        {
+            int j;
+
+            for ( j = 0; j < i; j++ )
+                if ( party[j]->desc != NULL
+                &&   !strcmp( party[j]->desc->addr_text, party[i]->desc->addr_text ) )
+                {
+                    send_to_char( "Two of you share a connection: one character a connection "
+                                  "goes down.\n\r", ch );
+                    return;
+                }
+        }
+        level = UMAX( level, party[i]->level );
+    }
+    if ( test )
+        level = test_level > 0 ? test_level : UMIN( ch->level, LEVEL_HERO + 8 );
+    width = level < 20 ? tune_now.band_width_low : tune_now.band_width;
+    for ( i = 0; i < n && !test; i++ )
+        if ( party[i]->level < level - width )
+        {
+            snprintf( buf, sizeof(buf), "%s is more than %d levels below the highest of you.\n\r",
+                      party[i]->name, width );
+            send_to_char( buf, ch );
+            return;
+        }
+    if ( ( run = dungeon_new_run( test, level ) ) == NULL )
+    {
+        send_to_char( "Every dungeon is taken just now; try again shortly.\n\r", ch );
+        return;
+    }
+    for ( i = 0; i < n; i++ )
+        dungeon_add_member( run, party[i] );
+    if ( !dungeon_make_floor( run, 0 ) )
+    {
+        for ( i = 0; i < n; i++ )
+        {
+            party[i]->pcdata->dungeon_run = 0;
+            party[i]->pcdata->dungeon_cooldown = 0;
+        }
+        run->used = false;
+        send_to_char( "The stair is blocked by fallen stone; try again.\n\r", ch );
+        return;
+    }
+    snprintf( buf, sizeof(buf), "{0CHollis Vane unlocks the grille.  \"%s,\" he says.\n\r"
+              "\"Mind the stairs: they go one way.\"{00\n\r", run->name );
+    for ( i = 0; i < n; i++ )
+    {
+        send_to_char( buf, party[i] );
+        dungeon_enter( run, party[i] );
+        save_char_obj( party[i] );
+    }
+    snprintf( fields, sizeof(fields), "mode=normal theme=crypt seed=%u level=%d party=%d "
+              "tuning=%s/%08x overrides=%s/%08x", run->seed, level, n, run->tune_version,
+              run->tune_hash, run->over_version, run->over_hash );
+    if ( !test )
+        dungeon_log_row( "start", run->id, fields );
+    dungeon_log_event( run->id, "run", fields );
+    dungeon_journal_save();
+}
+
+static void dungeon_join( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH], why[256], buf[MAX_STRING_LENGTH];
+    LIST_ITERATOR iter;
+    CHAR_DATA *leader = NULL, *wch;
+    DUNGEON_RUN *run;
+    const char *refusal;
+    int width, level;
+
+    one_argument( argument, arg );
+    if ( arg[0] == '\0' )
+    {
+        send_to_char( "Join whose run?  DUNGEON JOIN <leader>.\n\r", ch );
+        return;
+    }
+    if ( ch->in_room == NULL || ch->in_room->vnum != ROOM_VNUM_DUNGEON_HALL )
+    {
+        send_to_char( "Ask Hollis Vane, in his hall under the oak (DOWN from the Oak Tree "
+                      "Square, then EAST).\n\r", ch );
+        return;
+    }
+    FOR_EACH_CHARACTER( iter, wch )
+        if ( !IS_NPC(wch) && is_name( arg, wch->name ) && can_see( ch, wch ) )
+        {
+            leader = wch;
+            break;
+        }
+    if ( leader == NULL || ( run = dungeon_run_of( leader, NULL ) ) == NULL )
+    {
+        send_to_char( "Nobody by that name is in a dungeon.\n\r", ch );
+        return;
+    }
+    if ( !is_same_group( ch, leader ) )
+    {
+        send_to_char( "Group with them first (FOLLOW, then they GROUP you).\n\r", ch );
+        return;
+    }
+    if ( run->complete || run->collapse_at != 0 || run->test )
+    {
+        send_to_char( "That run is ending; there is nothing to join.\n\r", ch );
+        return;
+    }
+    if ( dungeon_active_count( run ) >= DUNGEON_MAX_PARTY || run->nmembers >= DUNGEON_MAX_PARTY )
+    {
+        send_to_char( "That party is full.\n\r", ch );
+        return;
+    }
+    if ( ( refusal = dungeon_refusal( ch, false, why, sizeof(why) ) ) != NULL )
+    {
+        snprintf( buf, sizeof(buf), "%s\n\r", refusal );
+        send_to_char( buf, ch );
+        return;
+    }
+    if ( ch->desc != NULL && dungeon_address_taken( ch, ch->desc->addr_text ) )
+    {
+        send_to_char( "Somebody from your connection is in a dungeon already: one character "
+                      "a connection.\n\r", ch );
+        return;
+    }
+    level = dungeon_highest_level( run );
+    width = level < 20 ? run->tune.band_width_low : run->tune.band_width;
+    if ( ch->level < level - width || ch->level > level + width )
+    {
+        snprintf( buf, sizeof(buf), "You must be within %d levels of the run's highest, level %d.\n\r",
+                  width, level );
+        send_to_char( buf, ch );
+        return;
+    }
+    dungeon_add_member( run, ch );
+    send_to_char( "{0CHollis Vane lets you through the grille after them.{00\n\r", ch );
+    dungeon_enter( run, ch );
+    save_char_obj( ch );
+    dungeon_journal_save();
+}
+
+static void dungeon_leave( CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m;
+    char buf[MAX_STRING_LENGTH];
+
+    if ( ( run = dungeon_run_of( ch, &m ) ) == NULL )
+    {
+        send_to_char( "You are not in a dungeon.\n\r", ch );
+        return;
+    }
+    if ( ch->fighting != NULL && dungeon_in_run( run, ch ) )
+    {
+        send_to_char( "Not while you are fighting.\n\r", ch );
+        return;
+    }
+    m->active = false;
+    ch->pcdata->dungeon_run = 0;
+    dungeon_strip_keys( ch->carrying );
+    if ( dungeon_in_run( run, ch ) )
+    {
+        send_to_char( run->complete ? "You climb the shaft of light, up and out.\n\r"
+                                    : "You find your way back up to the warden's hall.\n\r", ch );
+        dungeon_move( ch, dungeon_hall(), "$n leaves the dungeon.",
+                      "$n comes up from the dungeon." );
+    }
+    else
+        send_to_char( "You give up your place in the run.\n\r", ch );
+    snprintf( buf, sizeof(buf), "%s has left the dungeon.\n\r", ch->name );
+    dungeon_to_party( run, buf );
+    save_char_obj( ch );
+}
+
+static void dungeon_return( CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m;
+
+    if ( ( run = dungeon_run_of( ch, &m ) ) == NULL )
+    {
+        send_to_char( "You are not in a dungeon.\n\r", ch );
+        return;
+    }
+    if ( dungeon_in_run( run, ch ) )
+    {
+        send_to_char( "You are in it already.\n\r", ch );
+        return;
+    }
+    if ( run->complete || run->collapse_why == DEND_LIMIT )
+    {
+        send_to_char( "That run is over; its way down has closed.\n\r", ch );
+        return;
+    }
+    if ( ch->fighting != NULL || ch->position < POS_STANDING )
+    {
+        send_to_char( "Stand up and stop fighting first.\n\r", ch );
+        return;
+    }
+    if ( is_jailed( ch ) )
+    {
+        send_to_char( "Not from a cell.\n\r", ch );
+        return;
+    }
+    m->on_floor[run->current] = true;
+    send_to_char( "You make your way back down to your party.\n\r", ch );
+    dungeon_move( ch, dungeon_floor_entry( run, run->current ), "$n vanishes down a stair.",
+                  "$n comes down the stair." );
+}
+
+static void dungeon_shrine( CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m;
+    OBJ_DATA *obj;
+    CHAR_DATA *gch;
+    int sn = skill_lookup( "bless" );
+    char fields[96];
+
+    if ( ( run = dungeon_run_at( ch->in_room, NULL, NULL ) ) == NULL
+    ||   ( m = dungeon_member_of( run, ch ) ) == NULL )
+    {
+        send_to_char( "There is no shrine here.\n\r", ch );
+        return;
+    }
+    for ( obj = ch->in_room->contents; obj != NULL; obj = obj->next_content )
+        if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_SHRINE )
+            break;
+    if ( obj == NULL )
+    {
+        send_to_char( "There is no shrine here.\n\r", ch );
+        return;
+    }
+    if ( obj->value[0] != 0 )
+    {
+        send_to_char( "The shrine is dark: its blessing is spent.\n\r", ch );
+        return;
+    }
+    obj->value[0] = 1;
+    act( "You lay a hand on $p.  Its light rises and settles on you.", ch, obj, NULL, TO_CHAR );
+    act( "$n lays a hand on $p.  Its light rises and settles on the room.", ch, obj, NULL, TO_ROOM );
+    for ( gch = ch->in_room->people; gch != NULL; gch = gch->next_in_room )
+    {
+        DUNGEON_MEMBER *gm;
+        AFFECT_DATA af;
+
+        if ( IS_NPC(gch) || ( gm = dungeon_member_of( run, gch ) ) == NULL || sn < 0 )
+            continue;
+        gm->shrine = true;
+        affect_strip( gch, sn );
+        memset( &af, 0, sizeof(af) );
+        af.type = (sh_int) sn;
+        af.level = gch->level;
+        af.duration = 10;           /* ten ticks: ten minutes */
+        af.location = APPLY_HITROLL;
+        af.modifier = 2 + gch->level / 10;
+        affect_to_char( gch, &af );
+        af.location = APPLY_DAMROLL;
+        af.modifier = 1 + gch->level / 15;
+        affect_to_char( gch, &af );
+        send_to_char( "You feel blessed.\n\r", gch );
+    }
+    snprintf( fields, sizeof(fields), "member=%d floor=%d", m->serial, run->current + 1 );
+    dungeon_log_event( run->id, "shrine", fields );
+}
+
+static void dungeon_status( CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m;
+    char buf[MAX_STRING_LENGTH];
+    int best = ch->pcdata->dungeon_best;
+
+    if ( ( run = dungeon_run_of( ch, &m ) ) != NULL )
+    {
+        DUNGEON_FLOOR *fl = &run->floor[run->current];
+        long left = (long) ( run->limit_at - current_time );
+        int cleared = fl->trash_dead + ( fl->mini_dead ? 1 : 0 );
+
+        snprintf( buf, sizeof(buf), "%s, floor %d of %d at level %d (%d/%d cleared), %ld min "
+                  "left.\n\r", run->name, run->current + 1, run->floors, fl->level, cleared,
+                  fl->trash_total + 1, left > 0 ? ( left + 59 ) / 60 : 0 );
+        send_to_char( buf, ch );
+        snprintf( buf, sizeof(buf), "This run: %+.1f levels (cap %g), %ld experience, %d quest "
+                  "points.\n\r", m->levels, run->tune.cap_levels, m->xp, m->qp );
+        send_to_char( buf, ch );
+        if ( run->complete )
+            send_to_char( "The boss is slain: DUNGEON LEAVE goes home.\n\r", ch );
+        else if ( !dungeon_in_run( run, ch ) )
+            send_to_char( "You are out of it: DUNGEON RETURN takes you back.\n\r", ch );
+    }
+    else
+    {
+        int left = dungeon_cooldown_left( ch );
+
+        if ( !dungeon_switch_open )
+            send_to_char( "The dungeons are not open yet.\n\r", ch );
+        else if ( left > 0 )
+        {
+            snprintf( buf, sizeof(buf), "You are not in a dungeon.  You may start another in %d "
+                      "minute%s.\n\r", ( left + 59 ) / 60, ( left + 59 ) / 60 == 1 ? "" : "s" );
+            send_to_char( buf, ch );
+        }
+        else
+            send_to_char( "You are not in a dungeon.  DUNGEON START in Hollis Vane's hall "
+                          "begins one (HELP DUNGEON).\n\r", ch );
+    }
+    if ( ch->level < LEVEL_HERO && ch->level >= 40 )
+    {
+        int price = ch->pcdata->num_remorts > 0 ? 5000 : 7000;
+
+        snprintf( buf, sizeof(buf), "Hero: %d/%d quest points (%d%%).\n\r", ch->questpoints,
+                  price, (int) UMIN( 100L, 100L * UMAX( 0, ch->questpoints ) / price ) );
+        send_to_char( buf, ch );
+    }
+    if ( best > 0 )
+    {
+        snprintf( buf, sizeof(buf), "Best Normal clear: %d min.\n\r", ( best + 59 ) / 60 );
+        send_to_char( buf, ch );
+    }
+}
+
+/* -------------------------------------------------------- staff */
+
+static void dungeon_list( CHAR_DATA *ch )
+{
+    char buf[MAX_STRING_LENGTH], line[512];
+    int i, j, shown = 0;
+
+    snprintf( buf, sizeof(buf), "Dungeons are %s.  Tuning %s (%08x), overrides %s (%08x).\n\r",
+              dungeon_switch_open ? "OPEN" : "CLOSED", tune_version, tune_hash, over_version,
+              over_hash );
+    send_to_char( buf, ch );
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+    {
+        DUNGEON_RUN *run = &dungeon_runs[i];
+
+        if ( !run->used )
+            continue;
+        shown++;
+        snprintf( line, sizeof(line), "#%-5d %-22.22s floor %d/%d level %-2d %3ld min left%s:",
+                  run->id, run->name, run->current + 1, run->floors,
+                  run->floor[run->current].level,
+                  (long) UMAX( 0, ( run->limit_at - current_time ) / 60 ),
+                  run->test ? " [test]" : "" );
+        for ( j = 0; j < run->nmembers; j++ )
+            if ( run->member[j].active )
+            {
+                char who[64];
+
+                snprintf( who, sizeof(who), " %s", run->member[j].name );
+                toc_strlcat( line, who, sizeof(line) );
+            }
+        toc_strlcat( line, "\n\r", sizeof(line) );
+        send_to_char( line, ch );
+    }
+    if ( shown == 0 )
+        send_to_char( "No dungeon is running.\n\r", ch );
+}
+
+static DUNGEON_RUN *dungeon_staff_run( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH];
+    DUNGEON_RUN *run;
+    int id;
+
+    one_argument( argument, arg );
+    if ( arg[0] == '#' )
+        memmove( arg, arg + 1, strlen( arg ) );
+    if ( arg[0] == '\0' )
+    {
+        if ( ( run = dungeon_run_at( ch->in_room, NULL, NULL ) ) != NULL )
+            return run;
+        send_to_char( "Which run?  DUNGEON LIST shows them.\n\r", ch );
+        return NULL;
+    }
+    if ( !parse_int( arg, 1, INT_MAX, &id ) || ( run = dungeon_run_by_id( id ) ) == NULL )
+    {
+        send_to_char( "No such run.  DUNGEON LIST shows them.\n\r", ch );
+        return NULL;
+    }
+    return run;
+}
+
+static void dungeon_stat( CHAR_DATA *ch, DUNGEON_RUN *run )
+{
+    char buf[MAX_STRING_LENGTH];
+    int f, i;
+
+    snprintf( buf, sizeof(buf), "Run #%d, %s%s: seed %u, slot %d, started %ld s ago, %ld s left.\n\r"
+              "Tuning %s (%08x), overrides %s (%08x).  Collapse: %s%s\n\r",
+              run->id, run->name, run->test ? " [test]" : "", run->seed, run->slot,
+              (long) ( current_time - run->started ), (long) ( run->limit_at - current_time ),
+              run->tune_version, run->tune_hash, run->over_version, run->over_hash,
+              run->collapse_at != 0 ? dungeon_end_names[run->collapse_why] : "not set",
+              run->complete ? ", boss slain" : "" );
+    send_to_char( buf, ch );
+    for ( f = 0; f < run->floors; f++ )
+    {
+        DUNGEON_FLOOR *fl = &run->floor[f];
+
+        if ( !fl->made )
+            continue;
+        snprintf( buf, sizeof(buf), "  Floor %d: level %d, %d rooms (entry %d, stairs %d), "
+                  "layout %08x, trash %d/%d, guardian %s%s%s%s\n\r", f + 1, fl->level,
+                  fl->layout.count, fl->freed ? 0 : fl->room[fl->layout.entry]->vnum,
+                  fl->freed ? 0 : fl->room[fl->layout.stairs]->vnum, dlayout_hash( &fl->layout ),
+                  fl->trash_dead,
+                  fl->trash_total, fl->mini_dead ? "dead" : "alive",
+                  fl->cleared ? ", cleared" : "", fl->boss_dead ? ", boss dead" : "",
+                  fl->freed ? ", freed" : "" );
+        send_to_char( buf, ch );
+    }
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        DUNGEON_MEMBER *m = &run->member[i];
+
+        snprintf( buf, sizeof(buf), "  %-12s serial %d, level %d at start, %+.3f levels, %ld xp, "
+                  "%d qp%s%s\n\r", m->name, m->serial, m->level_start, m->levels, m->xp, m->qp,
+                  m->died ? ", died" : "", m->active ? "" : ", left" );
+        send_to_char( buf, ch );
+    }
+}
+
+static void dungeon_runs_shown( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH];
+    char *text, *rows[50], *line, *next;
+    int want = 10, n = 0, i;
+
+    one_argument( argument, arg );
+    if ( arg[0] != '\0' && !parse_int( arg, 1, 50, &want ) )
+    {
+        send_to_char( "DUNGEON RUNS [1-50].\n\r", ch );
+        return;
+    }
+    if ( ( text = dungeon_read_file( DUNGEON_LOG_FILE, 16L << 20 ) ) == NULL )
+    {
+        send_to_char( "No run has been logged.\n\r", ch );
+        return;
+    }
+    for ( line = text; line != NULL && *line != '\0'; line = next )
+    {
+        char *tab = strchr( line, '\t' );
+
+        next = strchr( line, '\n' );
+        if ( next != NULL )
+            *next++ = '\0';
+        if ( tab == NULL || strncmp( tab + 1, "end\t", 4 ) )
+            continue;
+        if ( n < want )
+            rows[n++] = line;
+        else
+        {
+            memmove( &rows[0], &rows[1], sizeof(rows[0]) * (size_t) ( want - 1 ) );
+            rows[want - 1] = line;
+        }
+    }
+    if ( n == 0 )
+        send_to_char( "No run has ended yet.\n\r", ch );
+    for ( i = 0; i < n; i++ )
+    {
+        char out[1200];
+
+        snprintf( out, sizeof(out), "%.1100s\n\r", rows[i] );
+        send_to_char( out, ch );
+    }
+    free( text );
+}
+
+static void dungeon_tune( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH], key[MAX_INPUT_LENGTH], err[256], buf[MAX_STRING_LENGTH * 2];
+    char line[DTUNE_TOKEN * ( DTUNE_MAX_TOKENS + 2 )], fields[1400];
+
+    argument = one_argument( argument, arg );
+    if ( arg[0] == '\0' || !str_cmp( arg, "show" ) )
+    {
+        int i, shown = 0;
+
+        snprintf( buf, sizeof(buf), "Tuning %s (%08x); overrides version %s (%08x)%s.\n\r",
+                  tune_version, tune_hash, over_version, over_hash,
+                  tune_experiment > 0 ? ", with unsaved changes (TUNE SAVE keeps them)" : "" );
+        send_to_char( buf, ch );
+        for ( i = 0; i < tune_overrides->nrows; i++ )
+        {
+            const DTUNE_ROW *d = dtune_find( tune_defaults, tune_overrides->row[i].key );
+
+            shown++;
+            if ( d != NULL )
+            {
+                dtune_row_text( d, line, sizeof(line) );
+                snprintf( buf, sizeof(buf), "default: %s\n\r", line );
+                send_to_char( buf, ch );
+            }
+            dtune_row_text( &tune_overrides->row[i], line, sizeof(line) );
+            snprintf( buf, sizeof(buf), "   live: %s\n\r", line );
+            send_to_char( buf, ch );
+        }
+        if ( shown == 0 )
+            send_to_char( "No overrides: the defaults are in force.\n\r", ch );
+        return;
+    }
+    if ( get_trust( ch ) < L5 )
+    {
+        send_to_char( "Changing the tuning wants trust 65.\n\r", ch );
+        return;
+    }
+    if ( !str_cmp( arg, "set" ) )
+    {
+        DTUNE_TABLE *eff = calloc( 1, sizeof(DTUNE_TABLE) );
+        DTUNE_TABLE *over = calloc( 1, sizeof(DTUNE_TABLE) );
+        const DTUNE_ROW *row, *def;
+        char changed[1024];
+
+        argument = one_argument( argument, key );
+        if ( eff == NULL || over == NULL || key[0] == '\0' || argument[0] == '\0' )
+        {
+            send_to_char( "DUNGEON TUNE SET <key> <field> <value...>, or <key> <values...>.\n\r",
+                          ch );
+            free( eff );
+            free( over );
+            return;
+        }
+        memcpy( eff, tune_effective, sizeof(*eff) );
+        memcpy( over, tune_overrides, sizeof(*over) );
+        if ( !dtune_set( eff, key, argument, err, sizeof(err) )
+        ||   ( row = dtune_find( eff, key ) ) == NULL )
+        {
+            snprintf( buf, sizeof(buf), "Refused: %s.\n\r", err );
+            send_to_char( buf, ch );
+            free( eff );
+            free( over );
+            return;
+        }
+        /* The override holds the row only if it differs from the default. */
+        def = dtune_find( tune_defaults, key );
+        {
+            char a[sizeof(line)], b[sizeof(line)];
+
+            dtune_row_text( row, a, sizeof(a) );
+            if ( def != NULL )
+                dtune_row_text( def, b, sizeof(b) );
+            if ( def != NULL && !strcmp( a, b ) )
+                dtune_remove( over, key );
+            else
+                dtune_put( over, row );
+        }
+        tune_experiment++;
+        if ( !dungeon_tune_commit( tune_defaults, over, err, sizeof(err), changed,
+                                   sizeof(changed) ) )
+        {
+            tune_experiment--;
+            snprintf( buf, sizeof(buf), "Refused: %s.  The table in use is unchanged.\n\r", err );
+            send_to_char( buf, ch );
+        }
+        else
+        {
+            dtune_row_text( row, line, sizeof(line) );
+            snprintf( buf, sizeof(buf), "Tuning now %s (%08x): %s\n\rAn experiment until TUNE "
+                      "SAVE; new runs use it, runs going keep theirs.\n\r", tune_version,
+                      tune_hash, line );
+            send_to_char( buf, ch );
+            snprintf( fields, sizeof(fields), "who=staff action=set version=%s hash=%08x row=%.1200s",
+                      tune_version, tune_hash, line );
+            dungeon_log_row( "tune", 0, fields );
+            snprintf( buf, sizeof(buf), "Dungeon tuning: %s set %s (%s).", ch->name, key,
+                      tune_version );
+            wizinfo( buf, LEVEL_IMMORTAL );
+        }
+        free( eff );
+        free( over );
+        return;
+    }
+    if ( !str_cmp( arg, "save" ) )
+    {
+        if ( !dungeon_overrides_write( err, sizeof(err) ) )
+        {
+            snprintf( buf, sizeof(buf), "Not saved: %s.\n\r", err );
+            send_to_char( buf, ch );
+            return;
+        }
+        tune_experiment = 0;
+        dungeon_tune_commit( tune_defaults, tune_overrides, err, sizeof(err), NULL, 0 );
+        snprintf( buf, sizeof(buf), "Saved to tuning.live.dat as overrides version %s (%08x).\n\r",
+                  over_version, over_hash );
+        send_to_char( buf, ch );
+        snprintf( fields, sizeof(fields), "who=staff action=save overrides=%s/%08x hash=%08x",
+                  over_version, over_hash, tune_hash );
+        dungeon_log_row( "tune", 0, fields );
+        snprintf( buf, sizeof(buf), "Dungeon tuning: %s saved the overrides (version %s).",
+                  ch->name, over_version );
+        wizinfo( buf, LEVEL_IMMORTAL );
+        return;
+    }
+    if ( !str_cmp( arg, "reset" ) )
+    {
+        DTUNE_TABLE *over = calloc( 1, sizeof(DTUNE_TABLE) );
+
+        one_argument( argument, key );
+        if ( over == NULL )
+            return;
+        memcpy( over, tune_overrides, sizeof(*over) );
+        if ( key[0] == '\0' )
+        {
+            char version[DTUNE_TOKEN];
+
+            memcpy( version, over->version, sizeof(version) );
+            memset( over, 0, sizeof(*over) );
+            memcpy( over->version, version, sizeof(version) );
+        }
+        else if ( !dtune_remove( over, key ) )
+        {
+            send_to_char( "No override has that key.\n\r", ch );
+            free( over );
+            return;
+        }
+        tune_experiment = 0;
+        if ( !dungeon_tune_commit( tune_defaults, over, err, sizeof(err), NULL, 0 )
+        ||   !dungeon_overrides_write( err, sizeof(err) ) )
+        {
+            snprintf( buf, sizeof(buf), "Refused: %s.\n\r", err );
+            send_to_char( buf, ch );
+            free( over );
+            return;
+        }
+        dungeon_tune_commit( tune_defaults, tune_overrides, err, sizeof(err), NULL, 0 );
+        free( over );
+        snprintf( buf, sizeof(buf), "Overrides %s cleared; tuning now %s (%08x).\n\r",
+                  key[0] != '\0' ? key : "all", tune_version, tune_hash );
+        send_to_char( buf, ch );
+        snprintf( fields, sizeof(fields), "who=staff action=reset key=%s hash=%08x",
+                  key[0] != '\0' ? key : "all", tune_hash );
+        dungeon_log_row( "tune", 0, fields );
+        snprintf( buf, sizeof(buf), "Dungeon tuning: %s reset %s.", ch->name,
+                  key[0] != '\0' ? key : "every override" );
+        wizinfo( buf, LEVEL_IMMORTAL );
+        return;
+    }
+    send_to_char( "DUNGEON TUNE SHOW | SET <key> ... | SAVE | RESET [key].\n\r", ch );
+}
+
+static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
+{
+    char buf[MAX_STRING_LENGTH], word[MAX_INPUT_LENGTH];
+    DUNGEON_RUN *run;
+
+    if ( !is_staff( ch ) )
+        return false;
+    if ( !str_cmp( arg, "list" ) )
+        dungeon_list( ch );
+    else if ( !str_cmp( arg, "stat" ) )
+    {
+        if ( ( run = dungeon_staff_run( ch, argument ) ) != NULL )
+            dungeon_stat( ch, run );
+    }
+    else if ( !str_cmp( arg, "goto" ) )
+    {
+        if ( ( run = dungeon_staff_run( ch, argument ) ) != NULL )
+            dungeon_move( ch, dungeon_floor_entry( run, run->current ), NULL, NULL );
+    }
+    else if ( !str_cmp( arg, "close" ) )
+    {
+        if ( get_trust( ch ) < L5 )
+            send_to_char( "Closing a run wants trust 65.\n\r", ch );
+        else if ( ( run = dungeon_staff_run( ch, argument ) ) != NULL )
+        {
+            int id = run->id;
+
+            dungeon_to_party( run, "{0BThe warden calls the run off: the dungeon collapses.{00\n\r" );
+            dungeon_collapse( run, DEND_CLOSE );
+            snprintf( buf, sizeof(buf), "Run #%d closed; its cooldowns are refunded.\n\r", id );
+            send_to_char( buf, ch );
+        }
+    }
+    else if ( !str_cmp( arg, "seed" ) )
+    {
+        int seed;
+
+        one_argument( argument, word );
+        if ( word[0] == '\0' )
+        {
+            DUNGEON_RUN *here = dungeon_run_at( ch->in_room, NULL, NULL );
+
+            snprintf( buf, sizeof(buf), "%s%s.\n\r",
+                      here != NULL ? "This run's seed is " : "No run here; the next seed is ",
+                      here != NULL ? "" : ( dungeon_pending_seed != 0 ? "set" : "random" ) );
+            send_to_char( buf, ch );
+            if ( here != NULL || dungeon_pending_seed != 0 )
+            {
+                snprintf( buf, sizeof(buf), "  %u\n\r", here != NULL ? here->seed
+                                                                     : dungeon_pending_seed );
+                send_to_char( buf, ch );
+            }
+        }
+        else if ( !parse_int( word, 1, INT_MAX, &seed ) )
+            send_to_char( "A seed is a number from 1.\n\r", ch );
+        else
+        {
+            dungeon_pending_seed = (uint32_t) seed;
+            snprintf( buf, sizeof(buf), "The next run started uses seed %d.\n\r", seed );
+            send_to_char( buf, ch );
+        }
+    }
+    else if ( !str_cmp( arg, "off" ) || !str_cmp( arg, "on" ) )
+    {
+        char fields[64];
+
+        if ( get_trust( ch ) < L5 )
+        {
+            send_to_char( "The switch wants trust 65.\n\r", ch );
+            return true;
+        }
+        dungeon_switch_open = !str_cmp( arg, "on" );
+        dungeon_switch_save();
+        snprintf( buf, sizeof(buf), "The dungeons are %s.\n\r",
+                  dungeon_switch_open ? "OPEN to players" : "CLOSED to players" );
+        send_to_char( buf, ch );
+        snprintf( buf, sizeof(buf), "Dungeons %s by %s.", dungeon_switch_open ? "opened" : "closed",
+                  ch->name );
+        wizinfo( buf, LEVEL_IMMORTAL );
+        snprintf( fields, sizeof(fields), "who=staff open=%d", dungeon_switch_open ? 1 : 0 );
+        dungeon_log_row( "switch", 0, fields );
+    }
+    else if ( !str_cmp( arg, "runs" ) )
+        dungeon_runs_shown( ch, argument );
+    else if ( !str_cmp( arg, "reload" ) )
+    {
+        char why[1024];
+
+        if ( get_trust( ch ) < L5 )
+        {
+            send_to_char( "Reloading the tuning wants trust 65.\n\r", ch );
+            return true;
+        }
+        if ( dungeon_tuning_load( ch, why, sizeof(why) ) )
+        {
+            snprintf( buf, sizeof(buf), "Tuning reloaded: %s.\n\rRuns already going keep their "
+                      "table.\n\r", why );
+            send_to_char( buf, ch );
+            snprintf( buf, sizeof(buf), "Dungeon tuning reloaded by %s: %.300s.", ch->name, why );
+            wizinfo( buf, LEVEL_IMMORTAL );
+        }
+        else
+        {
+            snprintf( buf, sizeof(buf), "Refused, and the old table kept: %s.\n\r", why );
+            send_to_char( buf, ch );
+            snprintf( buf, sizeof(buf), "Dungeon tuning reload by %s refused: %.300s.", ch->name,
+                      why );
+            wizinfo( buf, LEVEL_IMMORTAL );
+        }
+    }
+    else if ( !str_cmp( arg, "tune" ) )
+        dungeon_tune( ch, argument );
+    else if ( !str_cmp( arg, "clear" ) )
+    {
+        /* The floor's creatures slain at once (no experience: a staff
+           kill pays none), the guardian and boss too with ALL: for a
+           stuck floor, and for testing. */
+        int f, k, slain = 0;
+        bool all;
+
+        one_argument( argument, word );
+        all = !str_cmp( word, "all" );
+        if ( get_trust( ch ) < L5 )
+            send_to_char( "Clearing a floor wants trust 65.\n\r", ch );
+        else if ( ( run = dungeon_run_at( ch->in_room, &f, NULL ) ) == NULL )
+            send_to_char( "Stand on the floor to clear.\n\r", ch );
+        else
+        {
+            int id = run->id;
+
+            for ( k = 0; k < run->floor[f].layout.count && run->used && run->id == id
+                         && !run->floor[f].freed; k++ )
+            {
+                CHAR_DATA *rch, *rnext;
+
+                for ( rch = run->floor[f].room[k]->people; rch != NULL; rch = rnext )
+                {
+                    rnext = rch->next_in_room;
+                    if ( IS_NPC(rch) && rch->dungeon_tag != 0
+                    &&   DTAG_ID( rch->dungeon_tag ) == id
+                    &&   ( all || DTAG_ROLE( rch->dungeon_tag ) == DROLE_TRASH ) )
+                    {
+                        raw_kill( ch, rch );
+                        slain++;
+                    }
+                }
+            }
+            snprintf( buf, sizeof(buf), "%d slain.\n\r", slain );
+            send_to_char( buf, ch );
+        }
+    }
+    else
+        return false;
+    return true;
+}
+
+void do_dungeon( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH];
+
+    if ( IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    argument = one_argument( argument, arg );
+    if ( arg[0] == '\0' || !str_cmp( arg, "status" ) )
+    {
+        dungeon_status( ch );
+        return;
+    }
+    if ( dungeon_staff( ch, arg, argument ) )
+        return;
+    if ( !str_cmp( arg, "start" ) )
+    {
+        char word[MAX_INPUT_LENGTH];
+
+        argument = one_argument( argument, word );
+        if ( !str_cmp( word, "test" ) && is_staff( ch ) )
+        {
+            int level = 0;
+
+            one_argument( argument, word );
+            if ( word[0] != '\0' && !parse_int( word, 1, LEVEL_HERO + 8, &level ) )
+            {
+                send_to_char( "DUNGEON START TEST [level 1-59].\n\r", ch );
+                return;
+            }
+            dungeon_start( ch, true, level );
+            return;
+        }
+        if ( !dungeon_switch_open && !is_staff( ch ) )
+        {
+            send_to_char( "The dungeons are not open yet.\n\r", ch );
+            return;
+        }
+        if ( !str_cmp( word, "hard" ) )
+        {
+            send_to_char( "Hard mode is not open yet.\n\r", ch );
+            return;
+        }
+        dungeon_start( ch, false, 0 );
+        return;
+    }
+    if ( !str_cmp( arg, "join" ) )
+    {
+        if ( !dungeon_switch_open && !is_staff( ch ) )
+        {
+            send_to_char( "The dungeons are not open yet.\n\r", ch );
+            return;
+        }
+        dungeon_join( ch, argument );
+        return;
+    }
+    if ( !str_cmp( arg, "leave" ) )
+    {
+        dungeon_leave( ch );
+        return;
+    }
+    if ( !str_cmp( arg, "return" ) )
+    {
+        dungeon_return( ch );
+        return;
+    }
+    if ( !str_cmp( arg, "shrine" ) || !str_cmp( arg, "pray" ) )
+    {
+        dungeon_shrine( ch );
+        return;
+    }
+    send_to_char( "DUNGEON [STATUS], START, JOIN <leader>, LEAVE, RETURN or SHRINE.  "
+                  "HELP DUNGEON.\n\r", ch );
+}
+
+/* ================================================ wave B's stubs */
+
+OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int quality )
+{
+    UNUSED_PARAM(receiver);
+    UNUSED_PARAM(level);
+    UNUSED_PARAM(source);
+    UNUSED_PARAM(quality);
+    return NULL;
+}
+
+OBJ_DATA *dungeon_roll_gem( CHAR_DATA *receiver, int level, int source )
+{
+    UNUSED_PARAM(receiver);
+    UNUSED_PARAM(level);
+    UNUSED_PARAM(source);
+    return NULL;
+}
+
+double dungeon_gear_factor( CHAR_DATA *ch )
+{
+    UNUSED_PARAM(ch);
+    return 0.0;
+}
+
+void dungeon_log_event( int run_id, const char *kind, const char *fields )
+{
+    UNUSED_PARAM(run_id);
+    UNUSED_PARAM(kind);
+    UNUSED_PARAM(fields);
+}

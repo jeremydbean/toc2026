@@ -31,6 +31,7 @@
 #include <time.h>
 #include "merc.h"
 #include "interp.h"
+#include "dungeon.h"
 
 DECLARE_DO_FUN( do_say );
 /* Object vnums for Quest Rewards */
@@ -2126,6 +2127,8 @@ static const char *const quest_unwanted_areas[] =
     "hell.are",
     "mahntor.are",
     "voyage.are",
+    /* The dungeons: their creatures live and die with a run. */
+    DUNGEON_AREA_FILE,
     NULL
 };
 

@@ -1,0 +1,33 @@
+# Affixes (wiki/dungeon-design.md, sections 4 and 5). One a line:
+#   prefix|suffix  word  slots  apply  min@1  max@59  war thf monk cle mage necro
+# word: underscores for spaces ("of_the_Bear"). slots: any, weapon, armor or
+# jewel. apply: an apply name, two joined by "+", or "quality" for the
+# quality words. min@1 and max@59: the amount at levels 1 and 59 (wave B
+# scales between, then trims to the ceiling; these amounts are a first
+# guess for wave B to tune). The last six are the class weights: 6
+# favoured, 3 normal, 1 rare, 0 never.
+prefix Grim             any    damroll    1  6   6 3 6 3 1 0
+prefix Keen             any    hitroll    1  6   6 6 6 3 1 0
+prefix Stout            any    hp         5 60   3 1 3 3 3 3
+prefix Arcane           any    mana       5 60   0 0 1 6 6 6
+prefix Warding          armor  armour     2 20   3 3 6 3 3 3
+prefix Lucky            any    saves      1  6   1 1 1 3 6 6
+prefix Superior         any    quality    0  0   3 3 3 3 3 3
+prefix Champion's       any    quality    0  0   3 3 3 3 3 3
+suffix of_the_Bear      any    str        1  3   6 3 3 3 0 0
+suffix of_the_Fox       any    dex        1  3   1 6 6 1 1 1
+suffix of_the_Owl       any    wis        1  3   0 0 1 6 3 3
+suffix of_the_Sage      any    int        1  3   0 0 0 1 6 6
+suffix of_the_Ox        any    con        1  3   1 1 1 1 3 3
+suffix of_the_Boar      any    str+con    1  2   3 1 1 1 0 0
+suffix of_the_Hawk      any    dex+hitroll 1 3   3 6 6 1 0 0
+suffix of_the_Oak       any    hp         5 60   3 1 3 3 3 3
+suffix of_Devota        any    wis+mana   1 30   0 0 1 6 6 6
+suffix of_Draga         any    damroll    1  6   6 3 6 3 1 0
+suffix of_Branani       any    saves      1  6   1 1 1 3 6 6
+suffix of_Elestair      any    mana       5 60   0 0 1 6 6 6
+suffix of_Breas         armor  hp+armour  3 30   3 3 6 3 3 3
+suffix of_Valhalla      any    hitroll+damroll 1 4 6 6 6 3 0 0
+suffix of_Mahn-Tor      weapon frost      0  0   3 3 0 1 0 0
+suffix of_the_Abyss     weapon vampiric   0  0   3 3 0 1 0 0
+suffix of_the_Wastes    weapon flaming    0  0   3 3 0 1 0 0

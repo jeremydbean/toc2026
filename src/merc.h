@@ -213,7 +213,17 @@ typedef enum
     ACHIEVEMENT_EVENT_MAP_TOO_LATE,     /* read the map of an area already walked */
     /* The tutorial (owner, 2026-11-13). */
     ACHIEVEMENT_EVENT_ORACLE_ASKED,     /* asked the Oracle a question */
-    ACHIEVEMENT_EVENT_TUTORIAL_DONE     /* saw every hint the tutorial had */
+    ACHIEVEMENT_EVENT_TUTORIAL_DONE,    /* saw every hint the tutorial had */
+    /* The dungeons (dungeon.c, 2026-12-02): at a boss's fall. */
+    ACHIEVEMENT_EVENT_DUNGEON_THEME_CRYPT,
+    ACHIEVEMENT_EVENT_DUNGEON_DEATHLESS,
+    ACHIEVEMENT_EVENT_DUNGEON_SOLO,
+    ACHIEVEMENT_EVENT_DUNGEON_PARTY_FOUR,
+    ACHIEVEMENT_EVENT_DUNGEON_FAST,
+    ACHIEVEMENT_EVENT_DUNGEON_LAST_LIGHT,
+    ACHIEVEMENT_EVENT_DUNGEON_GREW,
+    ACHIEVEMENT_EVENT_DUNGEON_FULL_CLEAR,
+    ACHIEVEMENT_EVENT_DUNGEON_NO_SHRINE
 } achievement_event_type;
 
 /* Counted achievements (achievements.c). Saved by name as
@@ -237,6 +247,10 @@ typedef enum
     ACH_CTR_EMERGENCY_QUESTS,
     ACH_CTR_DAILY_QUESTS,
     ACH_CTR_REPAIRS,
+    /* The dungeons (dungeon.c, 2026-12-02). */
+    ACH_CTR_DUNGEON_RUNS,
+    ACH_CTR_DUNGEON_FLOORS,
+    ACH_CTR_DUNGEON_BOSSES,
     ACH_CTR_COUNT
 } achievement_counter;
 
@@ -2613,6 +2627,9 @@ struct  char_data
     /* A Hyrule mobile's fight state (hyrule.c): the eyes cut from a
        patra's ring, whether a digdogger has been shrunk. Not saved. */
     sh_int              hyrule_state;
+    /* A dungeon creature's run, floor and role (dungeon.c DTAG); 0 for
+       everything else. Not saved: a dungeon never outlives a boot. */
+    int                 dungeon_tag;
 };
 
 /* Hate data */
@@ -2822,6 +2839,15 @@ struct  pc_data
        take-any choices, bigger bomb bags (hyrule.c). Saved as
        HyruleSecrets under case 'H'. */
     unsigned long       hyrule_secrets;
+    /* Dungeons (dungeon.c): the run they are in (its id, 0 none), when
+       they may start the next, the day and count of hero quest points
+       toward the daily cap, and the best Normal clear in seconds. Saved
+       as one "Dungeon" line under case 'D'. */
+    int                 dungeon_run;
+    time_t              dungeon_cooldown;
+    long                dungeon_qp_day;
+    int                 dungeon_qp_today;
+    int                 dungeon_best;
     /* Hyrule enemies killed in a row without a wound; not saved. */
     int                 hyrule_streak;
     /* Where in Hyrule log/hyrule.tsv last saw them (hyrulelog.c: 0
