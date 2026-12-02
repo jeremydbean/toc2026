@@ -135,7 +135,7 @@ class StaffRollSourceTests(unittest.TestCase):
             "magic.c": ("void do_cast(",),
             # FLEE rolls nothing since DESPAIR became its own command
             # (2026-12-01); the new abilities roll through ability_roll.
-            "abilities_round.c": ("static bool ability_roll(",),
+            "abilities_round.c": ("bool ability_roll( CHAR_DATA",),
             "magic2.c": ("void do_lore(", "void do_project(", "void do_mindleech(",
                          "void do_enervate(", "void do_mindblast(", "void do_nightmare(",
                          "void do_astral_walk(", "void do_telekinesis(", "void do_confuse(",
