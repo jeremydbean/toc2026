@@ -377,7 +377,9 @@ class CombatFixTests(unittest.TestCase):
                     st.must(f"load mob {HEDGE_MAGE}", "You create")
                     stat = st.sync("stat mob hedge")
                     hp_before = re.search(r"Hp: (\d+)/(\d+)", stat).groups()
-                    self.assertIn("corpse of a hedge mage", ne.sync("look"))
+                    # A corpse is there to burst; on a loaded machine it may
+                    # already read as a rotting one (CI, 2026-12-01).
+                    self.assertRegex(ne.sync("look"), r"(?i)corpse")
                     until(ne, "cast 'corpse burst'", ("bursts in a spray",))
                     ne.drain(1.0)
                     self.assertIn("corpse burst", ne.transcript[-3000:])
