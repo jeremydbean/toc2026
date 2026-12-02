@@ -5255,6 +5255,20 @@ void    ability_title           ( int sn, char *buf, size_t size );
 bool    ability_spell_refuses   ( CHAR_DATA *ch, int sn, CHAR_DATA *victim );
 bool    ability_ready           ( CHAR_DATA *ch, int sn );
 bool    ability_roll            ( CHAR_DATA *ch, int sn );
+/* The characters a command or a round acts on, as many as there are
+   (review, 2026-12-02: fixed lists of 32 left the 33rd foe untouched).
+   Zeroed to start; char_set_free after. A pointer read back from it may
+   name someone an earlier step extracted: ask char_data_released first
+   (a character is released, never freed, until the game loop's
+   recycle_flush, so asking within the same command is safe). */
+typedef struct char_set
+{
+    CHAR_DATA **    list;
+    int             count;
+    int             cap;
+} CHAR_SET;
+bool    char_set_add            ( CHAR_SET *set, CHAR_DATA *ch );
+void    char_set_free           ( CHAR_SET *set );
 
 /* The new abilities, stage 3a (abilities_hero.c; AGENTS.md "Stage 3a:
    Escapes, Hero Powers, Heroism"). */

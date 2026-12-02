@@ -33,7 +33,6 @@
 void    set_fighting    ( CHAR_DATA *ch, CHAR_DATA *victim );
 void    check_killer    ( CHAR_DATA *ch, CHAR_DATA *victim );
 
-#define MIND_FOES_MAX         32
 #define PANIC_DIRS            ( DIR_SOUTHWEST + 1 )   /* the exits a room has */
 #define SCREAM_ROUNDS          2     /* it flees again each of these */
 #define SCREAM_MANA           60
@@ -250,16 +249,18 @@ static void panic_flee( CHAR_DATA *vch )
 
 void do_psychicscream( CHAR_DATA *ch, char *argument )
 {
-    CHAR_DATA *targets[MIND_FOES_MAX];
+    CHAR_SET targets = { NULL, 0, 0 };
     CHAR_DATA *vch;
     ROOM_INDEX_DATA *room;
-    int n = 0, spared = 0, i;
+    int spared = 0, i;
 
     UNUSED_PARAM(argument);
     if ( !ability_ready( ch, gsn_psychic_scream ) )
         return;
     room = ch->in_room;
-    for ( vch = room->people; vch != NULL && n < MIND_FOES_MAX; vch = vch->next_in_room )
+    /* Every mobile it reaches, however many (a list of 32 left the rest
+       calm: review, 2026-12-02). */
+    for ( vch = room->people; vch != NULL; vch = vch->next_in_room )
     {
         if ( !scream_reaches( ch, vch ) )
             continue;
@@ -272,16 +273,21 @@ void do_psychicscream( CHAR_DATA *ch, char *argument )
                  ch, NULL, vch, TO_CHAR );
             continue;
         }
-        targets[n++] = vch;
+        if ( !char_set_add( &targets, vch ) )
+            break;
     }
-    if ( n == 0 )
+    if ( targets.count == 0 )
     {
         if ( spared == 0 )
             send_to_char( "Nothing here would be frightened by your scream.\n\r", ch );
+        char_set_free( &targets );
         return;
     }
     if ( mind_cannot_pay( ch, SCREAM_MANA ) )
+    {
+        char_set_free( &targets );
         return;
+    }
 
     WAIT_STATE( ch, skill_table[gsn_psychic_scream].beats );
     if ( !ability_roll( ch, gsn_psychic_scream ) )
@@ -289,25 +295,33 @@ void do_psychicscream( CHAR_DATA *ch, char *argument )
         mind_pay( ch, SCREAM_MANA / 10 );
         send_to_char( "Your scream catches in your mind and dies there.\n\r", ch );
         check_improve( ch, gsn_psychic_scream, false, 4 );
+        char_set_free( &targets );
         return;
     }
     mind_pay( ch, SCREAM_MANA );
     send_to_char( "{0DYou loose a psychic scream into every mind around you!{00\n\r", ch );
     act( "$n's silent scream tears through your mind!", ch, NULL, NULL, TO_ROOM );
-    for ( i = 0; i < n; i++ )
+    for ( i = 0; i < targets.count; i++ )
     {
         AFFECT_DATA af;
 
-        vch = targets[i];
-        /* A mobile killed or gone meanwhile (another's flight, a trap). */
-        if ( vch->in_room != room || vch->position == POS_DEAD )
+        vch = targets.list[i];
+        /* A mobile killed or gone meanwhile (another's flight into a death
+           trap, an aggressive mobile next door): released, not freed, so
+           asking is safe; then the room. */
+        if ( char_data_released( vch ) || vch->in_room != room || vch->position == POS_DEAD )
             continue;
+        /* The caster gone or down meanwhile: the scream is over. */
+        if ( char_data_released( ch ) || ch->in_room != room )
+            break;
         mind_affect_init( &af, gsn_psychic_scream, ch->level );
         affect_to_char_rounds( vch, &af, SCREAM_ROUNDS );
         act( "$N panics!", ch, NULL, vch, TO_CHAR );
         panic_flee( vch );
     }
-    check_improve( ch, gsn_psychic_scream, true, 4 );
+    char_set_free( &targets );
+    if ( !char_data_released( ch ) )
+        check_improve( ch, gsn_psychic_scream, true, 4 );
 }
 
 
@@ -477,25 +491,32 @@ void do_dominate( CHAR_DATA *ch, char *argument )
 
 void do_psionicstorm( CHAR_DATA *ch, char *argument )
 {
-    CHAR_DATA *targets[MIND_FOES_MAX];
+    CHAR_SET targets = { NULL, 0, 0 };
     CHAR_DATA *vch;
     ROOM_INDEX_DATA *room;
-    int n = 0, i;
+    int i;
 
     UNUSED_PARAM(argument);
     if ( !ability_ready( ch, gsn_psionic_storm ) )
         return;
     room = ch->in_room;
-    for ( vch = room->people; vch != NULL && n < MIND_FOES_MAX; vch = vch->next_in_room )
-        if ( vch != ch && !IS_AFFECTED2( vch, AFF2_GHOST ) && !is_safe_spell( ch, vch, true ) )
-            targets[n++] = vch;
-    if ( n == 0 )
+    /* Everyone it may strike, however many (a list of 32 spared the rest:
+       review, 2026-12-02). */
+    for ( vch = room->people; vch != NULL; vch = vch->next_in_room )
+        if ( vch != ch && !IS_AFFECTED2( vch, AFF2_GHOST ) && !is_safe_spell( ch, vch, true )
+        &&   !char_set_add( &targets, vch ) )
+            break;
+    if ( targets.count == 0 )
     {
         send_to_char( "There is nobody here your storm could strike.\n\r", ch );
+        char_set_free( &targets );
         return;
     }
     if ( mind_cannot_pay( ch, STORM_MANA ) )
+    {
+        char_set_free( &targets );
         return;
+    }
 
     WAIT_STATE( ch, skill_table[gsn_psionic_storm].beats );
     if ( !ability_roll( ch, gsn_psionic_storm ) )
@@ -503,27 +524,33 @@ void do_psionicstorm( CHAR_DATA *ch, char *argument )
         mind_pay( ch, STORM_MANA / 10 );
         send_to_char( "The storm gathers in your mind and scatters.\n\r", ch );
         check_improve( ch, gsn_psionic_storm, false, 4 );
+        char_set_free( &targets );
         return;
     }
     mind_pay( ch, STORM_MANA );
     send_to_char( "{0DA psionic storm breaks from your mind!{00\n\r", ch );
     act( "A psionic storm breaks from $n's mind!", ch, NULL, NULL, TO_ROOM );
-    for ( i = 0; i < n; i++ )
+    for ( i = 0; i < targets.count; i++ )
     {
         int dam;
 
-        /* The caster gone or down, or this one dead or away meanwhile. */
-        if ( ch->in_room != room || ch->position <= POS_STUNNED )
+        /* The caster gone or down (a karma's blow back, a death), or this
+           one dead or away meanwhile: released, not freed, so asking is
+           safe; then the room. Each blow is damage()'s, so Ganon's share a
+           round and every shelter hold for the 33rd as for the first. */
+        if ( char_data_released( ch ) || ch->in_room != room || ch->position <= POS_STUNNED )
             break;
-        vch = targets[i];
-        if ( vch->in_room != room || vch->position == POS_DEAD )
+        vch = targets.list[i];
+        if ( char_data_released( vch ) || vch->in_room != room || vch->position == POS_DEAD )
             continue;
         dam = number_range( ch->level * 3 / 2, ch->level * 3 );
         if ( saves_spell( ch->level, vch ) )
             dam /= 2;
         damage( ch, vch, dam, gsn_psionic_storm, DAM_MENTAL );
     }
-    check_improve( ch, gsn_psionic_storm, true, 4 );
+    char_set_free( &targets );
+    if ( !char_data_released( ch ) )
+        check_improve( ch, gsn_psionic_storm, true, 4 );
 }
 
 

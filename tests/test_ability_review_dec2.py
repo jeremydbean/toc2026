@@ -128,5 +128,72 @@ class SoulExchangeTests(unittest.TestCase):
                 self.assertEqual(turned, ["skeleton"] * CROWD, turned)
 
 
+# ---------------------------------------------------------------------------
+
+class MindCrowdTests(unittest.TestCase):
+    """Finding 11: a scream and a storm reach everyone eligible."""
+
+    def test_scream_storm_and_the_reflight_keep_no_fixed_list(self) -> None:
+        hero, mind = src("abilities_hero.c"), src("abilities_mind.c")
+        self.assertNotIn("MIND_FOES_MAX", mind)
+        for name in ("void do_psychicscream(", "void do_psionicstorm("):
+            text = body(mind, name)
+            self.assertIn("char_set_add( &targets, vch )", text)
+            self.assertIn("char_data_released( vch )", text)
+            # Freed on every way out after the list is made (the first
+            # return, ability_ready's, is before it; the last is the end).
+            self.assertEqual(text.count("char_set_free( &targets );"),
+                             text.count("return;"), name)
+        pulse = body(hero, "void round_effects_pulse(")
+        self.assertIn("char_set_add( &panic, ch );", pulse)
+        self.assertIn("char_set_free( &panic );", pulse)
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_scream_and_storm_reach_every_target(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zrvmstaff", Levl=70, Room=GALLERY)
+            make(mud, "Zrvmpsi", Cla=WARRIOR, Gui=WARRIOR, Levl=50, NumRemorts=5,
+                 ListRemorts="0 0  2 2  1 1  4  5 ~", Room=GALLERY, AbilVer=4, Wimpy=0)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as c:
+                login(st, "Zrvmstaff", PW)
+                login(c, "Zrvmpsi", PW)
+                for name in ("psychic scream", "psionic storm"):
+                    st.must("set skill zrvmpsi '%s' 100" % name, "skill set to 100")
+                st.sync("set char zrvmpsi hp 30000")
+                st.sync("set char zrvmpsi mana 30000")
+                st.sync("restore zrvmpsi")
+
+                # Psychic Scream: every hedge mage panics (in place).
+                for _ in range(CROWD):
+                    st.must(f"load mob {HEDGE_MAGE}", "You create")
+                said = until(c, "psychic scream", ("You loose a psychic scream",))
+                self.assertEqual(said.count("A hedge mage panics!"), CROWD)
+                st.sync("purge")
+
+                # And every villager runs -- north into the lava pit, where
+                # each dies in the middle of the scream's walk.
+                st.sync(f"goto {BOUT_RING}")
+                st.sync(f"transfer zrvmpsi {BOUT_RING}")
+                for _ in range(CROWD):
+                    st.must(f"load mob {VILLAGER}", "You create")
+                said = until(c, "psychic scream", ("You loose a psychic scream",))
+                self.assertEqual(said.count("A nervous villager panics!"), CROWD)
+                self.assertNotIn("villager", c.sync("look"))
+
+                # Psionic Storm: every villager is struck; half of them die
+                # of it in the middle of the storm's walk.
+                st.sync(f"goto {GALLERY}")
+                st.sync(f"transfer zrvmpsi {GALLERY}")
+                for _ in range(CROWD):
+                    st.must(f"load mob {VILLAGER}", "You create")
+                for i in range(1, CROWD + 1, 2):
+                    st.must(f"set char {i}.villager hp 1", "Hit Points")
+                    st.sync(f"restore {i}.villager")
+                said = until(c, "psionic storm", ("A psionic storm breaks from your mind!",))
+                self.assertEqual(said.count("Your psionic storm"), CROWD, said[-3000:])
+                self.assertEqual(said.count("is DEAD!!"), CROWD // 2, said[-3000:])
+                st.sync("peace")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -184,11 +184,11 @@ static void army_crumble( CHAR_DATA *skel )
 void round_effects_pulse( void )
 {
     CHAR_DATA *crumble[FOES_MAX];
-    CHAR_DATA *panic[FOES_MAX];
+    CHAR_SET panic = { NULL, 0, 0 };
     CHAR_DATA *lapse[FOES_MAX];
     CHAR_DATA *ch;
     LIST_ITERATOR iter;
-    int ncrumble = 0, npanic = 0, nlapse = 0, i;
+    int ncrumble = 0, nlapse = 0, i;
 
     FOR_EACH_CHARACTER( iter, ch )
     {
@@ -204,10 +204,10 @@ void round_effects_pulse( void )
             hero_each_round( ch, paf );
             trick_each_round( ch, paf );     /* sneezes: abilities_trick.c */
             /* A panicked mobile still in a fight flees again, after the
-               walk (abilities_mind.c). */
-            if ( paf->type == gsn_psychic_scream && ch->fighting != NULL
-            &&   npanic < FOES_MAX )
-                panic[npanic++] = ch;
+               walk (abilities_mind.c) -- every one: a list of 32 left the
+               rest of a crowded scream fighting (review, 2026-12-02). */
+            if ( paf->type == gsn_psychic_scream && ch->fighting != NULL )
+                char_set_add( &panic, ch );
             paf->rounds = sh_int_clamp( paf->rounds - 1 );
             if ( paf->rounds > 0 )
                 continue;
@@ -250,11 +250,16 @@ void round_effects_pulse( void )
     for ( i = 0; i < nlapse; i++ )
         if ( !char_data_released( lapse[i] ) )
             dominate_lapse( lapse[i] );
-    for ( i = 0; i < npanic; i++ )
-        if ( !char_data_released( panic[i] ) && panic[i]->in_room != NULL
-        &&   panic[i]->fighting != NULL && panic[i]->position > POS_STUNNED
-        &&   !panic_rooted( panic[i] ) )
-            do_flee( panic[i], "" );
+    for ( i = 0; i < panic.count; i++ )
+    {
+        CHAR_DATA *vch = panic.list[i];
+
+        if ( !char_data_released( vch ) && vch->in_room != NULL
+        &&   vch->fighting != NULL && vch->position > POS_STUNNED
+        &&   !panic_rooted( vch ) )
+            do_flee( vch, "" );
+    }
+    char_set_free( &panic );
 }
 
 

@@ -27,6 +27,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <limits.h>
 #include <time.h>
 #include "merc.h"
 #include "interp.h"
@@ -429,6 +430,47 @@ static void mana_ward_dry( CHAR_DATA *victim )
         affect_strip( victim, gsn_mana_ward );
         send_to_char( "Your mana ward collapses as your mana runs dry.\n\r", victim );
     }
+}
+
+/*
+ * CHAR_SET (merc.h): a growable list of characters, so an area power or a
+ * round's walk reaches everyone it should however crowded the room (Soul
+ * Exchange, Psychic Scream and Psionic Storm had lists of 32). Doubles as
+ * it fills; false when memory runs out (a bug line), and the caller acts
+ * on what it has.
+ */
+bool char_set_add( CHAR_SET *set, CHAR_DATA *ch )
+{
+    if ( set == NULL || ch == NULL )
+        return false;
+    if ( set->count >= set->cap )
+    {
+        int cap = set->cap > 0 ? set->cap * 2 : 32;
+        CHAR_DATA **list;
+
+        if ( set->cap > INT_MAX / 2 )
+            return false;
+        list = realloc( set->list, (size_t) cap * sizeof(*list) );
+        if ( list == NULL )
+        {
+            bug( "Char_set_add: out of memory at %d characters.", set->count );
+            return false;
+        }
+        set->list = list;
+        set->cap  = cap;
+    }
+    set->list[set->count++] = ch;
+    return true;
+}
+
+void char_set_free( CHAR_SET *set )
+{
+    if ( set == NULL )
+        return;
+    free( set->list );
+    set->list  = NULL;
+    set->count = 0;
+    set->cap   = 0;
 }
 
 /*
