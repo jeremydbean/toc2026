@@ -1108,6 +1108,12 @@ void obj_cast_spell( int sn, int level, CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DA
 	return;
 
     case TAR_IGNORE:
+	/* Nor CALM, FAERIE FOG or SMOKE CLOUD from an object in a Divine
+	   Refuge: EAT, QUAFF, RECITE, ZAP and BRANDISH refuse the item before
+	   it is used up (hero_item_spell_refuses); this holds for any other
+	   caller. A mobile's is unchanged (abilities_hero.c). */
+	if ( hostile_room_spell( sn ) && hero_spell_refuses( ch, sn ) )
+	    return;
 	if(sn == skill_lookup("vengence") )
 	    vo = (void *) victim;
 	else

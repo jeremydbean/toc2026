@@ -3735,6 +3735,11 @@ void do_eat( CHAR_DATA *ch, char *argument )
 	}
     }
 
+    /* A smoke pellet (any pill of a hostile room spell) from a Divine
+       Refuge: refused and kept (abilities_hero.c). */
+    if ( obj->item_type == ITEM_PILL && hero_item_spell_refuses( ch, obj ) )
+	return;
+
     if ( obj->item_type == ITEM_CAKE )
     {
 	if ( IS_NPC(ch) )
@@ -4729,6 +4734,10 @@ void do_quaff( CHAR_DATA *ch, char *argument )
 	return;
     }
 
+    /* Refused and kept from a Divine Refuge (abilities_hero.c). */
+    if ( hero_item_spell_refuses( ch, obj ) )
+	return;
+
     act( "$n quaffs $p.", ch, obj, NULL, TO_ROOM );
     act( "You quaff $p.", ch, obj, NULL ,TO_CHAR );
 
@@ -4799,6 +4808,10 @@ void do_recite( CHAR_DATA *ch, char *argument )
 		"This scroll is too complex for you to comprehend.\n\r",ch);
 	return;
     }
+
+    /* Refused and kept from a Divine Refuge (abilities_hero.c). */
+    if ( hero_item_spell_refuses( ch, scroll ) )
+	return;
 
     farslay_sn = skill_lookup("vengence");
     farslay_scroll = farslay_sn >= 0
@@ -4997,6 +5010,11 @@ void do_brandish( CHAR_DATA *ch, char *argument )
 	return;
     }
 
+    /* Refused from a Divine Refuge before the lag or a charge
+       (abilities_hero.c). */
+    if ( hero_item_spell_refuses( ch, staff ) )
+	return;
+
     chance = ( 20 + get_skill(ch,gsn_staves) * 4/5);
 
     if ( staff->pIndexData != NULL && staff->pIndexData->vnum == 4513 )
@@ -5123,6 +5141,11 @@ void do_zap( CHAR_DATA *ch, char *argument )
 	    return;
 	}
     }
+
+    /* Refused from a Divine Refuge before the lag or a charge
+       (abilities_hero.c). */
+    if ( hero_item_spell_refuses( ch, wand ) )
+	return;
 
     WAIT_STATE( ch, 2 * PULSE_VIOLENCE );
 

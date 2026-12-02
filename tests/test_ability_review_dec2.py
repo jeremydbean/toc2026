@@ -10,6 +10,8 @@ work as of Dec 2, 2026" items 5, 6, 7, 9 and 11).
   a Frozen Tomb or Divine Refuge, a player inside a dungeon from another
   player, and casting them never ended the caster's escape grace or
   Vanish. Divine Refuge now forbids them too.
+  The same from an object (EAT a smoke pellet, QUAFF, RECITE, ZAP,
+  BRANDISH): refused in a Divine Refuge before the item is used up.
 - 7: Touch of Karma's exact reflection was cut by the striker's Hyrule
   relics and absorbed by their Aegis and Mana Ward (spending them).
 - 9: POLICY (owner's session decision, 2026-12-02; the owner may overturn
@@ -429,6 +431,181 @@ class HostileRoomSpellTests(unittest.TestCase):
                 was = hitroll(st, "zrvdtarget")
                 until(a, "cast 'smoke cloud'", ("thick grey smoke billows out",))
                 self.assertEqual(hitroll(st, "zrvdtarget"), was)
+
+
+# ---------------------------------------------------------------------------
+
+WHISTLE = 2405          # the lure whistle: a wand (spell in value 3)
+ARMOR_POTION = 3089     # a potion of armor (limbo)
+ITEM_SCROLL, ITEM_WAND, ITEM_STAFF, ITEM_POTION = 2, 3, 4, 10
+
+
+class ObjectHostileRoomSpellTests(unittest.TestCase):
+    """Finding 6 from an object (live-reproduced, Dec 2): a sheltered
+    cleric ate a smoke pellet, Divine Refuge held, and a guard's hit roll
+    fell. EAT, QUAFF, RECITE, ZAP and BRANDISH now refuse a hostile room
+    spell from a Divine Refuge before the item is used up (it is kept);
+    outside one it still works, ending the grace and Vanish; a dungeon
+    still spares the other players; mobiles and benign items as before."""
+
+    def test_every_verb_asks_before_the_item_is_used(self) -> None:
+        objs, magic = src("act_obj.c"), src("magic.c")
+        hero = body(src("abilities_hero.c"), "bool hero_item_spell_refuses(")
+        self.assertIn("IS_NPC(ch)", hero)
+        self.assertIn("hostile_room_spell( obj->value[slot] ) && hero_spell_refuses(", hero)
+        for verb, item in (("void do_eat(", "obj"), ("void do_quaff(", "obj"),
+                           ("void do_recite(", "scroll"), ("void do_brandish(", "staff"),
+                           ("void do_zap(", "wand")):
+            text = body(objs, verb)
+            call = "hero_item_spell_refuses( ch, %s )" % item
+            self.assertIn(call, text, verb)
+            # Before the item, a charge or the lag is spent.
+            used = min(i for i in (text.find("extract_obj("), text.find("WAIT_STATE("),
+                                   text.find("value[2]")) if i >= 0)
+            self.assertLess(text.index(call), used, verb)
+        cast = body(magic, "void obj_cast_spell(")
+        self.assertIn("if ( hostile_room_spell( sn ) && hero_spell_refuses( ch, sn ) )", cast)
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_refuge_refuses_every_item_and_keeps_it(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zrvostaff", Levl=70, Room=FLOOR)
+            make(mud, "Zrvoclr", Cla=CLERIC, Gui=CLERIC, Levl=58, Room=FLOOR, Wimpy=0)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as clr:
+                login(st, "Zrvostaff", PW)
+                login(clr, "Zrvoclr", PW)
+                ready(st, "Zrvoclr", "divine refuge", "scrolls", "wands", "staves")
+                # The smoke cloud's number, from a pellet (a pill of it).
+                st.must(f"load obj {PELLET}", "You create")
+                found = re.search(r"Values: \d+ (\d+) ", stat(st, "pellet", "obj"))
+                self.assertTrue(found)
+                smoke = int(found.group(1))
+                st.sync("drop pellet")
+                st.sync("purge")
+                st.must(f"load mob {GUARD}", "You create")
+                clr.sync("kill guard")
+                escape(clr, "refuge", "divine light folds around you", "goes unanswered")
+                st.sync("peace")
+                self.assertIn("Divine Refuge", clr.sync("affects"))
+                guard = hitroll(st, "guard", "mob")
+
+                def make_item(vnum: int, keyword: str, kind: int | None, slot: int,
+                              spell: int, charges: bool = False) -> None:
+                    st.must(f"load obj {vnum}", "You create")
+                    first = "pellet" if vnum == PELLET else "whistle"
+                    if kind is not None:
+                        st.must(f"set obj {first} type {kind}", "Type on")
+                    st.must(f"set obj {first} v{slot} {spell}", "V%d on" % slot)
+                    if charges:
+                        st.must(f"set obj {first} v2 3", "V2 on")
+                    st.must(f"set obj {first} name {keyword}", "Keywords on")
+                    st.must(f"give {keyword} zrvoclr", "You give")
+
+                items = (
+                    ("pellet", PELLET, None, 1, "eat pellet", None),
+                    ("flask", PELLET, ITEM_POTION, 1, "quaff flask", None),
+                    ("parchment", PELLET, ITEM_SCROLL, 1, "recite parchment", None),
+                    ("whistle", WHISTLE, None, 3, "zap guard", "hold whistle"),
+                    ("rod", WHISTLE, ITEM_STAFF, 3, "brandish", "hold rod"),
+                )
+                for keyword, vnum, kind, slot, use, hold in items:
+                    make_item(vnum, keyword, kind, slot, smoke, charges=vnum == WHISTLE)
+                    if hold:
+                        self.assertIn("You hold", clr.sync(hold), keyword)
+                    said = clr.sync(use)
+                    self.assertIn("forbids harmful magic", said, keyword)
+                    self.assertNotIn("billows out", said, keyword)
+                    self.assertNotIn("You eat", said, keyword)
+                    self.assertNotIn("You quaff", said, keyword)
+                    self.assertNotIn("You recite", said, keyword)
+                    self.assertNotIn("You zap", said, keyword)
+                    self.assertNotIn("You brandish", said, keyword)
+                    # Kept, every charge with it.
+                    kept = stat(st, keyword, "obj")
+                    self.assertRegex(kept, r"Carried by: Zrvoclr", keyword)
+                    if hold:
+                        self.assertRegex(kept, r"Values: \d+ 3 3 ", keyword)
+                        clr.sync(f"remove {keyword}")
+                    self.assertEqual(hitroll(st, "guard", "mob"), guard, keyword)
+                    self.assertIn("Divine Refuge", clr.sync("affects"), keyword)
+
+                # A benign item works from the refuge as ever.
+                st.must(f"load obj {ARMOR_POTION}", "You create")
+                st.must("give armor zrvoclr", "You give")
+                self.assertIn("You quaff", clr.sync("quaff armor"))
+                self.assertNotIn("potion of armor", clr.sync("inventory"))
+                self.assertIn("'armor'", clr.sync("affects"))
+
+                # A mobile's pellet smokes the room as ever, and passes over
+                # the refuge.
+                was = hitroll(st, "zrvoclr")
+                st.must(f"load obj {PELLET}", "You create")
+                st.sync("give pellet guard")
+                st.sync("force guard eat pellet")
+                self.assertLess(hitroll(st, "guard", "mob"), guard)
+                self.assertEqual(hitroll(st, "zrvoclr"), was)
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_a_pellet_outside_the_refuge_ends_the_grace_and_vanish(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zrvqstaff", Levl=70, Room=FLOOR)
+            make(mud, "Zrvqthief", Cla=THIEF, Gui=THIEF, Levl=58, Room=FLOOR, Wimpy=0)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as c:
+                login(st, "Zrvqstaff", PW)
+                login(c, "Zrvqthief", PW)
+                ready(st, "Zrvqthief", "vanish")
+                st.must(f"load obj {PELLET}", "You create")
+                st.must("give pellet zrvqthief", "You give")
+                st.must(f"load mob {GUARD}", "You create")
+                c.sync("kill guard")
+                escape(c, "vanish", "vanish into the shadows", "every eye is still on you")
+                st.sync("peace")
+                aff = c.sync("affects")
+                self.assertIn("Escape Grace", aff)
+                self.assertIn("'vanish'", aff)
+                guard = hitroll(st, "guard", "mob")
+                said = c.sync("eat pellet")
+                self.assertIn("thick grey smoke billows out", said)
+                self.assertIn("your moment of grace is over", said)
+                self.assertIn("step out of the shadows", said)
+                aff = c.sync("affects")
+                self.assertNotIn("Escape Grace", aff)
+                self.assertNotIn("'vanish'", aff)
+                self.assertNotIn("smoke pellet", c.sync("inventory"))
+                self.assertLess(hitroll(st, "guard", "mob"), guard)
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_a_pellet_in_a_dungeon_spares_the_other_player(self) -> None:
+        env = {"TOC_DUNGEON_ANY_ADDRESS": "1"}
+        with LiveMud(clock="freeze", extra_env=env) as mud:
+            make(mud, "Zrvestaff", Levl=70, Room=HALL)
+            make(mud, "Zrvecaster", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
+            make(mud, "Zrvetarget", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
+            for name in ("Zrvecaster", "Zrvetarget"):
+                patch_player_file(mud, name, Pk_State=1)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as a, \
+                    mud.connect(timeout=120) as b:
+                login(st, "Zrvestaff", PW)
+                login(a, "Zrvecaster", PW)
+                login(b, "Zrvetarget", PW)
+                ready(st, "Zrvecaster")
+                st.must("dungeon on", "OPEN")
+                b.must("follow zrvecaster", "")
+                a.must("group zrvetarget", "")
+                a.must("dungeon start", "Mind the stairs")
+                b.must("follow self", "")
+                where = re.search(r"Room: (\d+)", stat(st, "zrvecaster"))
+                self.assertTrue(where)
+                st.sync(f"goto {where.group(1)}")
+                st.must("dungeon clear", "slain")
+                st.sync("peace")
+                self.assertIn("Not down here", a.sync("murder zrvetarget"))
+                was_a, was_b = hitroll(st, "zrvecaster"), hitroll(st, "zrvetarget")
+                st.must(f"load obj {PELLET}", "You create")
+                st.must("give pellet zrvecaster", "You give")
+                self.assertIn("thick grey smoke billows out", a.sync("eat pellet"))
+                self.assertLess(hitroll(st, "zrvecaster"), was_a)     # the eater's own smoke
+                self.assertEqual(hitroll(st, "zrvetarget"), was_b)
 
 
 # ---------------------------------------------------------------------------

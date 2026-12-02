@@ -484,6 +484,42 @@ bool hero_spell_refuses( CHAR_DATA *ch, int sn )
 }
 
 /*
+ * The same from an object (review, 2026-12-02: a sheltered cleric ate a
+ * smoke pellet and smoked a guard): a player in a Divine Refuge is refused
+ * a pill, potion, scroll, wand or staff that holds a hostile room spell.
+ * EAT, QUAFF, RECITE, ZAP and BRANDISH (and USE, which hands the line to
+ * them) ask before anything is used up -- the item, a charge, the lag --
+ * so a refused item is kept, as CAST refuses before the mana. Mobiles and
+ * items without a hostile room spell pass as before. obj_cast_spell asks
+ * hero_spell_refuses again for any other caller.
+ */
+bool hero_item_spell_refuses( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    int slot, first;
+
+    if ( ch == NULL || obj == NULL || IS_NPC(ch) )
+        return false;
+    switch ( obj->item_type )
+    {
+    case ITEM_PILL:
+    case ITEM_POTION:
+    case ITEM_SCROLL:
+        first = 1;
+        break;
+    case ITEM_WAND:
+    case ITEM_STAFF:
+        first = 3;
+        break;
+    default:
+        return false;
+    }
+    for ( slot = first; slot <= 3; slot++ )
+        if ( hostile_room_spell( obj->value[slot] ) && hero_spell_refuses( ch, obj->value[slot] ) )
+            return true;
+    return false;
+}
+
+/*
  * A blow of dam landed on victim (damage(), after the hit points come
  * off): it may break a hymn, and Touch of Karma returns half of it, within
  * the round's cap. Returns what karma will send back at the end of the
