@@ -6,7 +6,7 @@
   "area_display": "City of Dresden (Drakk)"
  },
  "counts": {
-  "computed": 90,
+  "computed": 91,
   "legacy_ok": 71,
   "legacy_drifted": 10,
   "legacy_repaired": 9,
@@ -1902,6 +1902,20 @@
    "area": "Strahd Town Of Solace",
    "area_display": "Town Of Solace (Strahd)",
    "rooms_away": 24,
+   "status": "computed"
+  },
+  {
+   "name": "The Dungeons (ToC)",
+   "commands": "d;e",
+   "steps": [
+    "down",
+    "east"
+   ],
+   "room": "The Dungeon Warden's Hall",
+   "vnum": 39800,
+   "area": "ToC The Dungeons",
+   "area_display": "The Dungeons (ToC)",
+   "rooms_away": 2,
    "status": "computed"
   },
   {
@@ -5375,7 +5389,9 @@
     "aid",
     "mana convert",
     "raise dead",
-    "concoct"
+    "concoct",
+    "fire shield",
+    "frost shield"
    ],
    "gains": [
     "cleric elemental",

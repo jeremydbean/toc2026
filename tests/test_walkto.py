@@ -88,7 +88,9 @@ class WalktoDataTests(unittest.TestCase):
         for row in self.rows:
             self.assertEqual(6, len(row), row)
             self.assertIn(row[0], kinds, row)
-            self.assertTrue(row[1].isdigit() and 0 < int(row[1]) < 32768, row)
+            # Any room vnum walkto.c reads (1..MAX_VNUM): the dungeons'
+            # hall is 39800 (2026-12-02).
+            self.assertTrue(row[1].isdigit() and 0 < int(row[1]) <= 1000000, row)
 
     def test_every_published_area_route_is_a_destination(self) -> None:
         areas = {row[2] for row in self.rows if row[0] == "area"}
