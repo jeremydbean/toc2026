@@ -168,7 +168,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn("!is_treasure_goblin( vch )", cows)
         karma = body(text, "void karma_reflect(")
         self.assertIn("is_treasure_goblin( ch )", karma)
-        self.assertIn("pvp_level_gap_refuses( victim, ch )", karma)
+        self.assertIn("is_safe_spell( victim, ch, true )", karma)
         self.assertIn("amount = UMIN( amount, ch->hit - 1 );", karma)
         self.assertIn("damage( victim, ch, amount, gsn_touch_of_karma, DAM_ENERGY );", karma)
         # Every blow through one_hit or damage(); the bonuses before Ganon's

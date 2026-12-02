@@ -445,8 +445,8 @@ int hero_blow_landed( CHAR_DATA *ch, CHAR_DATA *victim, int dam )
 /* Karma's share of a blow back on the one who struck it: through damage()
    as an exact blow (karma_exact_blow: no Heroism, ward, vulnerability or
    alignment on it, clamped to the striker's hit points less one right
-   before they come off), so never a killing blow, never on someone
-   blindness's rule would spare, never on the treasure goblin. */
+   before they come off), so never a killing blow, never on a player
+   outside the ordinary PK window, never on the treasure goblin. */
 void karma_reflect( CHAR_DATA *victim, CHAR_DATA *ch, int amount )
 {
     if ( amount <= 0 || karma_busy || ch == NULL || victim == NULL || ch == victim
@@ -454,7 +454,8 @@ void karma_reflect( CHAR_DATA *victim, CHAR_DATA *ch, int amount )
     ||   ch->position <= POS_STUNNED || victim->position <= POS_STUNNED
     ||   is_treasure_goblin( ch ) )
         return;
-    if ( !IS_NPC(ch) && !IS_NPC(victim) && pvp_level_gap_refuses( victim, ch ) )
+    /* Between players, the ordinary PK window (silent: is_safe_spell). */
+    if ( !IS_NPC(ch) && !IS_NPC(victim) && is_safe_spell( victim, ch, true ) )
         return;
     amount = UMIN( amount, ch->hit - 1 );
     if ( amount <= 0 )
