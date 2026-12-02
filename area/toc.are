@@ -227,7 +227,8 @@ Hero status is reached at level 51.
   - Freddy, the training guru (WALKTO GURU), trades a hero's spare
     experience for practices: EXCHANGE.
 
-Heroes keep questing with the questmaster like everybody else.
+Heroes keep questing with the questmaster like everybody else, and
+have a channel of their own: HERO <message>, or = for short.
 
 See also: REMORT, EXCHANGE, AQUEST, EXPERIENCE
 ~
@@ -372,7 +373,7 @@ own rules are RULES.
 See also: JOBS, QUESTS, RULES, IMOTD
 ~
 
--1 HERBIE ANGEL~
+-1 HERBIE~
 Herbie, the wonder angel, now and then visits whoever in the world is
 most hurt and heals them.  He is a kindness, not something to rely on.
 
@@ -888,7 +889,7 @@ See also: SPELLGROUP, GAIN, DRACONIAN SPELLS
 Elemental spells (cold, water, wind, light and fire):
 
   mage elemental     full mages
-  cleric elemental   full clerics
+  cleric elemental   full clerics; with fire and frost shield
   necro elemental    necromancers
   guild elemental    others in the mages' or clerics' guild
 
@@ -1176,36 +1177,36 @@ achievement        achievements       acid blast         acid breath
 adept              adventure          aegis              affect
 affects            afk                aggrostab          aid
 alias              aliases            align              alignment
-alignment perks    angel              animate parts      aquest
-arcane studies     archery            area map           area maps
-arealist           areas              arena              armor
-arrive             ask                astral             astral walk
-attack             attribute          attributes         auto
-autoassist         autoexit           autogold           autolist
-autoloot           automap            automapper         autosac
-autosplit          axe                backstab           balance
-bank               bash               baura              begin
-beginner           beginners          beguiling          benchmark
-benedictions       berserk            bestiary           bet
-bewitch            bewitch weapon     black dragon       black market
-blacksmith         bless              blinding fists     blindness
-blizzard           block              bloody aura        blow
-blue ring          bomb               bow                branani
-brandish           breas              brew               brief
-browser            browserclient      bs                 buff
-bug                bulwark            burn               burning hands
-butcher            buy                call lightning     calm
-camelot            cancellation       cartographer       casino
-cast               castle             castlechat         castles
-cause critical     cause light        cause serious      cc
-cd                 cgos               chain lightning    changes
-channels           charm person       chat               chill touch
-circle             citadel            citadel of war     cities
-clairvoyance       class              classes            clerics
-clicktowalk        climb              close              cold spells
-color              color spray        colour spray       combat
-combine            commands           compact            compare
-compass            concoct            cone of cold       confuse
+alignment perks    animate parts      aquest             arcane studies
+archery            area map           area maps          arealist
+areas              arena              armor              arrive
+ask                astral             astral walk        attack
+attribute          attributes         auto               autoassist
+autoexit           autogold           autolist           autoloot
+automap            automapper         autosac            autosplit
+axe                backstab           balance            bank
+bash               baura              begin              beginner
+beginners          beguiling          benchmark          benedictions
+berserk            bestiary           bet                bewitch
+bewitch weapon     black dragon       black market       blacksmith
+bless              blinding fists     blindness          blizzard
+block              bloody aura        blow               blue ring
+bomb               bow                branani            brandish
+breas              brew               brief              browser
+browserclient      bs                 buff               bug
+bulwark            burn               burning hands      butcher
+buy                call lightning     calm               camelot
+cancellation       cartographer       casino             cast
+castle             castlechat         castles            cause critical
+cause light        cause serious      cc                 cd
+cgos               chain lightning    changes            channels
+charm person       chat               chill touch        circle
+citadel            citadel of war     cities             clairvoyance
+class              classes            clerics            clicktowalk
+climb              close              cold spells        color
+color spray        colour spray       combat             combine
+commands           compact            compare            compass
+con                concoct            cone of cold       confuse
 consider           constitution       continual light    control weather
 convert            cooldowns          corpse             corpse burst
 corpses            count              crane              crane dance
@@ -1266,63 +1267,63 @@ haste              hatchet            haven              headsman
 headsman's blow    heal               healing            healspell
 hearts             heat metal         help               helper
 helpers            herbal brewing     herbie             hermie
-hero               hero levels        heroes             heroic
-heroic grip        heroicgrip         herolevel          herolevels
-heroquest          hide               history            hit
-hitroll            hobbit             hold               holiday
-holiday fair       holiday treats     holidays           holy word
-holylight          house              house of thieves   hr
-human              humans             hunger             hunting
-hunting grounds    hyrule             hyrule guardians   hyrule items
-hyrule levels      hyrule order       hyrule secrets     icaza
-icicle             idea               identify           ignore
-immortal           immortals          immune             immunity
-info               infravision        intelligence       interest
-inventory          invis              invisspell         iron
-iron skin          issue              jab                jazair
-join               jug                jump               junk
-kalak              keepsake           keepsake trophy    keepsakes
-kick               kill               killer             know alignment
-leaderboard        level              leveling           levitate
-lfg                life-undeath       light spells       lightning bolt
-lightning breath   link               list               listen at door
-locate object      lock               login              look
-looking for group  lore               lost mage          luck
-lucky              lycanthropy        mace               mage
-magic missile      magic user         magical shield     major globe
-maladiction        maladictions       man                mana convert
-mana ward          map                mapper             mapping
-maps               market             marks              mass healing
-mass invis         mass sanctuary     master             master sword
-mastery            maze               meditation         merc
-meteor swarm       mind blast         mind leech         mindbar
-mindblast          mindleech          money cave         monk
-moonbeam           morgue             morgue of dresden  motd
-mount              move               mudlet             mudlet interface
-mudschool          multiclass         murde              murder
-music              ne                 necromancer        nerve damage
-neutral            neutrality field   new                new abilities
-newbie info        news               night vision       nightmare
-nofol              nofollow           noloot             north
-northeast          northwest          nosummon           note
-notes              nw                 odric              open
-options            oracle             order              outfit
-palms              palms of the creator                  paragon
-parched            parry              pass door          password
-peek               pet                pets               phase
-pick               pick lock          pkill              pkilling
-plague             play               poison             poker
-polearm            portal             pose               potion of power
-potion of the giant                   power gloves       power potion
-practice           practicelist       pray               project
-prompt             protection evil    protective         provoke
-psionic            psionic armor      psionics           psionist trainer
-pstealing          psychic            psychic shield     pull
-push               put                pyrotechnics       quaff
-quest              questing           question           questor
-questpoint         questpoints        qui                quiet
-quit               race               race help          races
-racial trainer     raise dead         rakar
+hero               hero channel       hero levels        heroes
+heroic             heroic grip        heroicgrip         herolevel
+herolevels         heroquest          hide               history
+hit                hitroll            hobbit             hold
+holiday            holiday fair       holiday treats     holidays
+holy word          holylight          house              house of thieves
+hr                 human              humans             hunger
+hunting            hunting grounds    hyrule             hyrule guardians
+hyrule items       hyrule levels      hyrule order       hyrule secrets
+icaza              icicle             idea               identify
+ignore             immortal           immortals          immune
+immunity           info               infravision        int
+intelligence       interest           inventory          invis
+invisspell         iron               iron skin          issue
+jab                jazair             join               jug
+jump               junk               kalak              keepsake
+keepsake trophy    keepsakes          kick               kill
+killer             know alignment     leaderboard        level
+leveling           levitate           lfg                life-undeath
+light spells       lightning bolt     lightning breath   link
+list               listen at door     locate object      lock
+login              look               looking for group  lore
+lost mage          luck               lucky              lycanthropy
+mace               mage               magic missile      magic user
+magical shield     major globe        maladiction        maladictions
+man                mana convert       mana ward          map
+mapper             mapping            maps               market
+marks              mass healing       mass invis         mass sanctuary
+master             master sword       mastery            maze
+meditation         merc               meteor swarm       mind blast
+mind leech         mindbar            mindblast          mindleech
+money cave         monk               moonbeam           morgue
+morgue of dresden  motd               mount              move
+mudlet             mudlet interface   mudschool          multiclass
+murde              murder             music              ne
+necromancer        nerve damage       neutral            neutrality field
+new                new abilities      newbie info        news
+night vision       nightmare          nofol              nofollow
+noloot             north              northeast          northwest
+nosummon           note               notes              nw
+odric              open               options            oracle
+order              outfit             palms              palms of the creator
+paragon            parched            parry              pass door
+password           peek               pet                pets
+phase              pick               pick lock          pkill
+pkilling           plague             play               poison
+poker              polearm            portal             pose
+potion of power    potion of the giant                   power gloves
+power potion       practice           practicelist       pray
+project            prompt             protection evil    protective
+provoke            psionic            psionic armor      psionics
+psionist trainer   pstealing          psychic            psychic shield
+pull               push               put                pyrotechnics
+quaff              quest              questing           question
+questor            questpoint         questpoints        qui
+quiet              quit               race               race help
+races              racial trainer     raise dead         rakar
 rakar the weaponsmaster               read               recall
 recite             red ring           redeem             refresh
 reissue            relics             remort             remort classes
@@ -1351,40 +1352,41 @@ south              southeast          southwest          souvenir
 souvenirs          spear              speedwalk          spellgroup
 spells             spiritual hammer   split              staff
 stand              start              starving           stash
-stashlink          stats              staves             steal
-stealth            steel              steel fist         steelfist
-still mind         stillmind          stone skin         stop
-story              strength           stunning blow      sub issue
-subissue           summary            summon             sunray
-sw                 sweeping strike    sword              take
-take any           tax                taxes              teachlist
-telekinesis        teleport           teleportspell      tell
-temple of breas    tentacles          thews              thief
-third attack       thirst             throat jab         tia
-tick               tifarah            time               titanic
-titanic spell      title              tk                 to hit
-tocgui             topten             torment            track
-train              trainers           training           traitor
-transfusion        transport          transportation     trap
-trap the soul      traps              travel             treasure goblin
-trickery           triforce           trip               trophy
-tumble             turkey             turn               tutorial
-two handed         two-handed         typo               unalias
-university         university of magic                   unlock             up
-use                valley elf         value              vampiric touch
-vampiric weapon    vengeance          vengence           ventriloquate
-vesh               vile               virtuous           visible
-vorpal             vortex             vulnerability      vulnerable
-wake               walk               walkto             wandering cartographer
-wands              wanted             war cry            warcry
-warrior            water burst        water spells       waterskin
-weaken             weapon             weapon flag        weapon flags
-weapon mastery     weapons            weaponsmaster      weaponsmastery
-wear               weather            weather group      weather spells
-weatherspells      web                webclient          west
-what next          where              where to hunt      whip
-who                whois              wield              wimpy
-wind spells        wisdom             withdraw           wizlist
+stashlink          statistics         stats              staves
+steal              stealth            steel              steel fist
+steelfist          still mind         stillmind          stone skin
+stop               story              str                strength
+stunning blow      sub issue          subissue           summary
+summon             sunray             sw                 sweeping strike
+sword              take               take any           tax
+taxes              teachlist          telekinesis        teleport
+teleportspell      tell               temple of breas    tentacles
+thews              thief              third attack       thirst
+throat jab         tia                tick               tifarah
+time               titanic            titanic spell      title
+tk                 to hit             tocgui             topten
+torment            track              train              trainers
+training           traitor            transfusion        transport
+transportation     trap               trap the soul      traps
+travel             treasure goblin    trickery           triforce
+trip               trophy             tumble             turkey
+turn               tutorial           two handed         two-handed
+typo               unalias            university         university of magic
+unlock             up                 use                valley elf
+value              vampiric touch     vampiric weapon    vengeance
+vengence           ventriloquate      vesh               vile
+virtuous           visible            vorpal             vortex
+vulnerability      vulnerable         wake               walk
+walkto             wandering cartographer                wands
+wanted             war cry            warcry             warrior
+water burst        water spells       waterskin          weaken
+weapon             weapon flag        weapon flags       weapon mastery
+weapons            weaponsmaster      weaponsmastery     wear
+weather            weather group      weather spells     weatherspells
+web                webclient          west               what next
+where              where to hunt      whip               who
+whois              wield              wimpy              wind spells
+wis                wisdom             withdraw           wizlist
 word of recall     world              worth              xp
 yard               yell               zap
 ~

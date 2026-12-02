@@ -857,7 +857,7 @@ and he leaves dropped coin wherever he runs.
 See also: SCAN, 'BLACK MARKET'
 ~
 
-60 QUESTDIAG GEARDIAG HYRULESTATUS ALIGNCHECK~
+65 QUESTDIAG GEARDIAG HYRULESTATUS ALIGNCHECK~
 Syntax: questdiag <player>
         geardiag <player> [item]
         hyrulestatus <player>
@@ -891,7 +891,7 @@ game host.
 
 ~
 
-60 BLACKMARKET~
+65 BLACKMARKET~
 Syntax: blackmarket                (where he is, how long, stock, pool)
         blackmarket summon         (bring him into the world now)
         blackmarket here           (bring him, or move him, to your room)
@@ -1060,7 +1060,7 @@ to another part of the area and lands beside you.
 See also: 'BLACK DRAGON', HOLIDAYS
 ~
 
-60 DISASTER~
+65 DISASTER~
 Syntax: disaster                     (areas struck; where the dragon is)
         disaster <kind>              (strike the area you stand in)
         disaster stop                (end the one in your area)
@@ -2522,7 +2522,7 @@ boot (asked, named, nameless, queue full, dropped, average and slowest).
 DNS ON | OFF turns lookups on or off.  They run off the game loop, only for
 a connection that sends a line; when a name arrives the bans are asked
 again.  With lookups off, a ban on a host name never matches; a ban on an
-address always does (HELP BAN).
+address always does.
 
 DNS LIST shows each connection SOCKETS would show you, with its host name,
 its address and its client.  A name is only shown: the address decides.
@@ -2532,7 +2532,7 @@ DNS GUARD and DNS ALLOW: HELP 'DNS GUARD'.
 DNS <address or name> resolves one now, and blocks the whole game until
 the answer comes: never point it at something that may hang.
 
-See also: 'DNS GUARD', BAN, SOCKETS
+See also: 'DNS GUARD', SOCKETS
 ~
 
 70 'DNS GUARD' 'DNS ALLOW'~
@@ -2569,7 +2569,7 @@ addresses are kept in log/player_addresses.tsv.  A shared address is an
 observation, not proof that two characters are one person.  BAN is a
 separate list.
 
-See also: DNS, BAN, WIZINFO
+See also: DNS, WIZINFO
 ~
 
 72 GRANTPSI~
@@ -3862,7 +3862,7 @@ lists 'holylight' with the level it sees at.
 See also: SCORE, IDENTIFY, ATTRIBUTE
 ~
 
-0 ATTRIBUTE ATTRIBUTES STATS STRENGTH INTELLIGENCE WISDOM DEXTERITY CONSTITUTION DEX~
+0 ATTRIBUTE ATTRIBUTES~
 Syntax: attribute
 
 Displays a quick summary of your five core attributes: Strength,
@@ -3870,7 +3870,24 @@ Intelligence, Wisdom, Dexterity, and Constitution.  Values are shown as
 base(current) to separate your trained score from bonuses applied by
 equipment or active spells.
 
-See also: SCORE, AFFECT, TRAIN
+See also: STATS, SCORE, AFFECT, TRAIN
+~
+
+0 STATS STATISTICS STRENGTH INTELLIGENCE WISDOM DEXTERITY CONSTITUTION STR INT WIS DEX CON~
+What each of your five attributes does:
+
+  STR  hitroll and damroll, how much weight you carry, the heaviest
+       weapon you can wield
+  INT  how much a practice teaches you; mana each level and mana
+       regained, with wisdom
+  WIS  practices each level; mana each level and mana regained, with
+       intelligence
+  DEX  armour class, how many things you carry, avoiding a bash, trip or
+       dirt kick; endurance each level, with constitution, and regained
+  CON  hit points each level and hit points regained; endurance each
+       level, with dexterity
+
+See also: ATTRIBUTE, TRAIN, HITROLL
 ~
 
 0 REPORT~
@@ -4418,7 +4435,7 @@ channel off or on.
 See also: CASTLE, CHANNELS, GOSSIP, TELL
 ~
 
-51 HERO =~
+51 'HERO CHANNEL' =~
 Syntax: hero <message>
 
 A channel is provided for heroes to communicate with one another.  This is
@@ -4483,7 +4500,7 @@ See also: VNUM, MEMORY
 ~
 
 
-63 CLONE~
+65 CLONE~
 Syntax: clone obj <object>
         clone mob <mobile>
         clone <name>
@@ -4559,7 +4576,7 @@ implementor.
 See also: ADVANCE, WIZLIST
 ~
 
-67 ALLOW BAN~
+72 ALLOW BAN~
 Syntax: allow   <site>
         ban     <site>
         ban
@@ -4611,7 +4628,7 @@ suspected of a bug.
 See also: GIVE, GET
 ~
 
-69 REBOOT SHUTDOWN~
+72 REBOOT SHUTDOWN~
 Syntax: reboot
         shutdown
 
@@ -4634,7 +4651,7 @@ ANNOUNCE first.
 See also: ANNOUNCE, WIZLOCK, CREATOR, TRUST
 ~
 
-66 WIZLOCK~
+72 WIZLOCK~
 Syntax: wizlock
 
 WIZLOCK toggles a lock on logins: a character below level 51 (hero) is
@@ -4648,7 +4665,7 @@ ANNOUNCE it first.  Type WIZLOCK again to unlock.
 See also: NEWLOCK, SHUTDOWN, REBOOT, DENY
 ~
 
-62 NEWLOCK~
+72 NEWLOCK~
 Syntax: newlock
 
 NEWLOCK toggles a lock on character creation: existing characters log in
@@ -4661,7 +4678,7 @@ Type NEWLOCK again to allow new characters.
 See also: WIZLOCK, DENY
 ~
 
-67 DENY~
+72 DENY~
 Syntax: deny <player>
 
 DENY locks a player's character out for good.  The player must be
@@ -4675,7 +4692,7 @@ UNDENY lifts it.
 See also: UNDENY, FREEZE, BAN, WIZLOCK
 ~
 
-67 UNDENY~
+72 UNDENY~
 Syntax: undeny <player>
 
 UNDENY lifts DENY from a saved character so they can log in again.  It
@@ -4694,7 +4711,7 @@ has no connection to close.  A player who outranks you is refused.  Use
 it to clear a stuck or spamming connection; FREEZE, DENY and BAN are the
 stronger steps.
 
-See also: FREEZE, DENY, BAN, SNOOP
+See also: FREEZE
 ~
 
 64 FREEZE~
@@ -4706,7 +4723,7 @@ lasts across logins until lifted by FREEZE or PARDON <player> FREEZE.
 Not on anyone who outranks you.  Gentler than DENY, since it is undone
 in game.
 
-See also: DENY, PETRIFY, STASIS, MUTE
+See also: DENY, STASIS
 ~
 
 63 FORCE~
@@ -4746,7 +4763,7 @@ for a session still open, or one a crash never closed.
 
 Hosts are player addresses: keep the output out of public channels.
 
-See also: SOCKETS, FINGER, WHOIS
+See also: SOCKETS, WHOIS
 ~
 
 63 SOCKETS~
@@ -4935,7 +4952,7 @@ ACTION_TO_ROOM and ACTION_TO_CHAR are shown when the item is worn, and
 only when both are set.  Use only $n (the wearer) and $p (the item) in
 them: any other $ code can crash the game.  Text is a single line.
 
-See also: STAT, LOAD, CLONE
+See also: STAT, LOAD
 ~
 
 66 PARDON~
@@ -5086,10 +5103,10 @@ in your room.  Anyone whose trust is at least yours sees it marked
 "local>", so staff can tell it is an echo.  Use it for room flavour or
 staging events.
 
-See also: GECHO, PECHO
+See also: PECHO
 ~
 
-64 GECHO~
+66 GECHO~
 Syntax: gecho <message>
 
 GECHO shows your message, exactly as typed and with no name, to every
@@ -5107,7 +5124,7 @@ character anywhere; you see a copy marked "personal>".  A character
 whose trust is at least yours sees the mark too, unless you are trust 70.
 Useful for event narration or a quiet hint.
 
-See also: ECHO, GECHO, TELL
+See also: ECHO, TELL
 ~
 
 60 GOTO~
@@ -5426,7 +5443,7 @@ Example: poofout Galdor vanishes with a thunderclap.
 See also: POOFIN, GOTO, WIZINVIS
 ~
 
-62 LOG~
+72 LOG~
 Syntax: log <character>
         log all
 
@@ -5450,7 +5467,7 @@ with a reason.
 See also: SNOOP, WARN, PSTAT
 ~
 
-67 SNOOP~
+72 SNOOP~
 Syntax: snoop <character>
         snoop <your own name>
 
@@ -5517,7 +5534,7 @@ turns the channel off or on for you.  The colon is a shortcut for it.
 Lines are kept for HISTORY at the rank that may hear them, and in the
 channel log.
 
-See also: GODTALK, HERO, WIZINFO, BEEP, CHANNELS
+See also: GODTALK, 'HERO CHANNEL', WIZINFO, BEEP, CHANNELS
 ~
 
 60 WIZHELP~
@@ -5665,7 +5682,7 @@ GODTALK alone turns it off or on for you; @ is a shortcut.
 
   @Anyone around for a reboot?
 
-See also: IMMTALK, HERO, WIZINFO
+See also: IMMTALK, 'HERO CHANNEL', WIZINFO
 ~
 
 70 DUMP_EXITS~
@@ -5687,10 +5704,10 @@ Shows the message to everyone playing, in capital letters inside an
 ANNOUNCEMENT banner.  Your name is not shown with it; it is written to
 the log.  Use it for game-wide news and events.
 
-See also: WIZINFO, GECHO
+See also: WIZINFO
 ~
 
-63 REPOP~
+65 REPOP~
 Syntax: repop
 
 REPOP forces an immediate reset of the area you are currently standing in.
@@ -5724,7 +5741,7 @@ unaffected.  A count of removed items is echoed back to the immortal.
 See also: PURGE
 ~
 
-62 RENAME~
+66 RENAME~
 Syntax: rename <player> <new name>
 
 Renames a player who is online and saves them under the new name; their
@@ -5741,7 +5758,7 @@ old file goes once the new one is saved.  They are told.
 See also: WIZHELP
 ~
 
-63 MUTE~
+65 MUTE~
 Syntax: mute <player>
 
 Toggles a full silence on a player: they cannot SAY, TELL, REPLY,
@@ -5769,7 +5786,7 @@ who outranks you; a prisoner stays in the cell until JAIL RELEASE.
 See also: TRANSFER
 ~
 
-64 DUEL~
+66 DUEL~
 Syntax: duel <player1> <player2>
 
 Forces two players into a fight.  Player2 is taken to player1's room,
@@ -5786,7 +5803,7 @@ two players and you are told.
 See also: PEACE
 ~
 
-63 IWEATHER~
+65 IWEATHER~
 Syntax: iweather
         iweather sunny | cloudy | rain | storm
 
@@ -5806,7 +5823,7 @@ always does.  Players read it with WEATHER.
 See also: WEATHER, LIGHTS
 ~
 
-63 LIGHTS~
+65 LIGHTS~
 Syntax: lights
 
 Toggles the DARK flag on the room you are in, and the room sees you flip
@@ -5816,7 +5833,7 @@ HOLYLIGHT cannot see.  Type it again to light the room.
 See also: SEAL
 ~
 
-63 SEAL~
+65 SEAL~
 Syntax: seal <direction>
 
 Toggles a wizard lock on that exit of your room.  Staff only (trust 65).
@@ -5831,7 +5848,7 @@ forms NE, NW, SE and SW, as you would walk them.
 See also: LIGHTS, GOTO
 ~
 
-63 FINGER~
+65 FINGER~
 Syntax: finger <player>
 
 Shows a player's details.  Online: level, race, class, guild, remorts,
@@ -5842,7 +5859,7 @@ they last logged off, and time played.
 See also: ACTIVITY, WHOIS
 ~
 
-63 ACTIVITY~
+65 ACTIVITY~
 Syntax: activity <player>
 
 ACTIVITY shows session statistics for a player.
@@ -5901,11 +5918,9 @@ Shows the last ten rooms an online player walked into, oldest first,
 with vnum and name.  Only moves through exits count -- walking,
 running, fleeing; recall, portals, GOTO and other jumps do not.
 The list starts empty each time they log in.
-
-See also: FINGER, ACTIVITY
 ~
 
-63 RESETPWD~
+65 RESETPWD~
 Syntax: resetpwd <player> <new password>
         resetpwd <player> '<new password with spaces>'
 
@@ -5945,7 +5960,7 @@ how many are missing.
 See also: WIZHELP
 ~
 
-63 PETRIFY~
+65 PETRIFY~
 Syntax: petrify <player> [duration]
 
 PETRIFY applies a stone affect to a player, completely blocking all commands
@@ -6117,7 +6132,7 @@ gossip, question, music, leveling, hero, castle chat, CGOS or the staff
 channels; they can still SAY, EMOTE, TELL, SHOUT and YELL.  They are told
 either way.  MUTE is the heavier answer.
 
-See also: MUTE, NOSHOUT, NOEMOTE, NOTELL
+See also: NOSHOUT, NOEMOTE, NOTELL
 ~
 
 64 NOEMOTE~
@@ -6126,7 +6141,7 @@ Syntax: noemote <player>
 Toggles a player's emote ban: they cannot EMOTE or use socials.  They are
 told either way.  Never on anyone who outranks you.
 
-See also: MUTE, NOCHANNELS
+See also: NOCHANNELS
 ~
 
 64 NOSHOUT~
@@ -6147,7 +6162,7 @@ or a NOCHANNELS that was not a jail's stands beside it; otherwise it stays
 their own shouts-off, and the log names them ("Shout ban check") so you
 can give NOSHOUT again if it was yours.
 
-See also: MUTE, NOCHANNELS
+See also: NOCHANNELS
 ~
 
 65 NOTELL~
@@ -6202,13 +6217,13 @@ no message to send.
     rules." and everyone on INFO "<name> has been warned for breaking the
     rules!"
   - It also sets LOG on them, if it was off: every command is recorded in
-    full, tells included (HELP LOG).  Lifting the warning -- WARN again,
+    full, tells included.  Lifting the warning -- WARN again,
     or PARDON <player> WARNED -- lifts the LOG the warning turned on, and
     only that: a LOG set with LOG <name>, before or during the warning,
     stays.
   - Never on anyone who outranks you.
 
-See also: LOG, PARDON, FREEZE
+See also: PARDON, FREEZE
 ~
 
 67 WHINER WHINE~

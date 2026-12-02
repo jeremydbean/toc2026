@@ -53,6 +53,23 @@ AB 0 0 S
 8 8 1 0
 0 0 M 0
 
+#32703
+skittish recruit fixture~
+a skittish recruit~
+A skittish recruit stands here, glancing at the way out.
+~
+A test fixture: a mobile that is not a sentinel, so it may be driven to
+FLEE (DESPAIR, tests/test_noted_leftovers.py), with hit points to last a
+long fight.  It never starts one.
+~
+human~
+A 0 0 S
+20 0 100d100+5000 10d10+100 1d4+1 17
+-8 -8 -8 -8
+0 0 0 0
+8 8 1 0
+0 0 M 0
+
 #0
 
 #OBJECTS

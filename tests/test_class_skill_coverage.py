@@ -29,9 +29,8 @@ CLASSES = ["mage", "cleric", "thief", "warrior", "monk", "necro"]
 EXPECTED_UNTAUGHT = {
     "mage": {"shadowmeld", "vampiric touch", "phase",
              "word of recall", "tentacles", "trap the soul"},
-    "cleric": {"shadowmeld", "vampiric touch", "fire shield",
-               "frost shield", "mass invis", "phase", "blizzard", "tentacles",
-               "trap the soul"},
+    "cleric": {"shadowmeld", "vampiric touch", "mass invis", "phase",
+               "blizzard", "tentacles", "trap the soul"},
     "thief": {"shadowmeld", "phase", "mass invis",
               "vampiric touch", "word of recall", "rope trick"},
     "warrior": {"shadowmeld", "phase", "word of recall",

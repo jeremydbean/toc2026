@@ -594,6 +594,8 @@ const	struct	cmd_type	cmd_table	[] =
     { "jab",            do_jab,         POS_FIGHTING,    0,  LOG_NORMAL, 1 },
     { "tumble",         do_tumble,      POS_FIGHTING,    0,  LOG_NORMAL, 1 },
     { "stillmind",      do_stillmind,   POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    /* DESPAIR, active since 2026-12-01 (abilities_round.c). */
+    { "despair",        do_despair,     POS_FIGHTING,    0,  LOG_NORMAL, 1 },
     /* COOLDOWNS, and CD for it (no command began with CD). */
     { "cooldowns",      do_cooldowns,   POS_DEAD,        1,  LOG_NORMAL, 1 },
     { "cd",             do_cooldowns,   POS_DEAD,        1,  LOG_NORMAL, 0 },

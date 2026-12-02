@@ -5709,12 +5709,8 @@ void do_flee( CHAR_DATA *ch, char *argument )
     ROOM_INDEX_DATA *was_in;
     ROOM_INDEX_DATA *now_in;
     CHAR_DATA *victim;
-    int attempt, chance;
+    int attempt;
     int fled_on;
-    static bool despair_answering = false;
-    bool despair_held = false;
-    bool despair_others = false;
-    bool despair_tried = false;
 
     if ( ( victim = ch->fighting ) == NULL )
     {
@@ -5734,20 +5730,6 @@ void do_flee( CHAR_DATA *ch, char *argument )
     /* The hit points fled on, before the way out can change them. */
     fled_on = ch->hit;
     was_in = ch->in_room;
-    /* Despair drives off one foe. With others on them too it would leave
-       the fleer standing among the rest: Trentlin, at one hit point with
-       five killer clowns on him, typed FLEE, one clown ran, and another
-       killed him (play journal, 2026-11-20). Then the flight is theirs. */
-    {
-	CHAR_DATA *rch;
-
-	for ( rch = was_in->people; rch != NULL; rch = rch->next_in_room )
-	    if ( rch != victim && rch != ch && rch->fighting == ch )
-	    {
-		despair_others = true;
-		break;
-	    }
-    }
     /* Eight tries at a random one of ten directions: about the odds the
        old six tries at eight gave, now that SE and SW can be drawn. */
     for ( attempt = 0; attempt < 8; attempt++ )
@@ -5762,55 +5744,6 @@ void do_flee( CHAR_DATA *ch, char *argument )
 	|| ( IS_NPC(ch)
 	&&   IS_SET(pexit->u1.to_room->room_flags, ROOM_NO_MOB) ) )
 	    continue;
-
-	/* Despair answers a flee with the opponent's flight instead. The
-	   opponent's own flight must not answer back with despair of its
-	   own: two fighters who both had it fled into each other, one
-	   do_flee inside the next, for as long as the rolls held. */
-	if( !despair_answering && !despair_others && !despair_tried
-	&&  (chance = get_skill(ch,gsn_despair) ) > 1
-	&&  skill_roll_landed( ch, number_percent () < chance ) )
-	{
-	  /* Nothing of Hyrule's is driven off (play journal, 2026-11-10:
-	     Digdogger fled its den into the next room, out from behind the
-	     gate that asks for the recorder; and an ordinary enemy driven out
-	     of a shuttered room opened the shutters with nothing killed). The
-	     flight is the fleer's own instead, said once however many tries
-	     it takes. */
-	  if ( hyrule_native( victim ) )
-	  {
-	    if ( !despair_held )
-	      act("$N will not be driven from $S ground.",
-		ch, NULL, victim, TO_CHAR);
-	    despair_held = true;
-	  }
-	  else
-	  {
-	  act("$N is overcome with a feeling of despair and flees the battle.",ch,
-	    NULL,victim,TO_NOTVICT);
-	  act("You are overcome with a feeling of despair and flee the battle.",ch,
-	    NULL,victim,TO_VICT);
-	  act("$N is overcome with a feeling of despair and flees the battle.",ch,
-	    NULL,victim,TO_CHAR);
-
-	  despair_answering = true;
-	  do_flee(victim, "");
-	  despair_answering = false;
-	  /* Gone, dead, or the fight over: the despair did its work. A foe
-	     that found no way out -- every exit closed or, for a mobile, into
-	     a NO_MOB room -- is still here and still fighting, and the fleer
-	     used to be left in the fight having been told it ran (play
-	     journal, 2026-11-21: killer clowns in Korzath's maze, twice). Say
-	     so, and the fleer's own flight goes on through the door already
-	     drawn. A miss is not a lie. */
-	  if ( gone_after_blow( victim, was_in ) || ch->fighting != victim
-	  ||   ch->in_room != was_in )
-	      return;
-	  act("But $N finds no way out!", ch, NULL, victim, TO_CHAR);
-	  act("But $N finds no way out!", ch, NULL, victim, TO_NOTVICT);
-	  despair_tried = true;
-	  }
-	}
 
 	{
 	    /* Deaths so far: a trap on the way out or in kills inside

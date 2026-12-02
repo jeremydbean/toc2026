@@ -498,12 +498,16 @@ See also: TRACK, WHERE, SCAN
 ~
 
 0 DESPAIR~
-Passive.  Despair: when you try to FLEE, there is a chance (your skill
-percentage) that your opponent loses heart and flees instead, leaving you
-where you stand.  It works only when that opponent is the only one
-fighting you: with others on you too, you flee yourself.  Hyrule's
-creatures are never driven off this way.
+Syntax: despair [<foe>]
 
+Breaks a foe's spirit: on a landed roll (your skill percentage) the foe
+you name, or the one you are fighting, tries to FLEE.  Like any flight it
+can fail.  Hit or miss, it holds you up as long as a BASH.
+
+  - Only on a foe already in a fight.  Hyrule's creatures and anything
+    that holds its post (guards, shopkeepers) stand firm.
+  - On players, only one more than five levels below you, unless both
+    of you are castle members.
   - Every class, from level 25.  Rakar the Weaponsmaster sells it.
 
 See also: FLEE, WIMPY, BERSERK

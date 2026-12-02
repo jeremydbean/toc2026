@@ -70,7 +70,8 @@ class SouvenirTests(unittest.TestCase):
 
 
 LATER_ROWS = {"headsman", "provoke", "hamstring", "sweep", "bulwark", "warcry",
-              "circle", "jab", "tumble", "stillmind", "cooldowns", "cd"}
+              "circle", "jab", "tumble", "stillmind", "cooldowns", "cd",
+              "despair"}
 
 
 class SouvenirSourceTests(unittest.TestCase):

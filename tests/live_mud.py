@@ -37,6 +37,7 @@ GAS_HALL_EXIT = 32703
 WEST_PADDOCK = 32704          # outdoors: east to EAST_PADDOCK
 EAST_PADDOCK = 32705
 MIND_ARENA = 32706            # an arena, joined to nothing: players may fight
+SKITTISH_RECRUIT = 32703      # mob: not a sentinel, so DESPAIR can drive it off
 
 # Telnet control bytes and the options the server implements.
 IAC, DONT, DO, WONT, WILL, SB, SE = 255, 254, 253, 252, 251, 250, 240

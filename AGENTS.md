@@ -8619,3 +8619,25 @@ Owner: an achievement per area for slaying every kind of creature in it, holiday
 - **Back-credit:** `tools/bestiary_backfill.py` reads every host copy of `log/progress.tsv` (live, `progress.tsv.*` rotated or gzipped, and from the state-sync clone only the versions just before each trim plus the newest -- found by blob size) and writes `backups/bestiary-credit.tsv` (never synced: not in STATE_DIRS; excluded from the deploy rsync), first line `# generation N`, atomically. It exits 2 and writes nothing when a source is missing: the state clone (`--state-repo`, default `/srv/toc/state-repo`; `--no-state-repo` to skip) absent, unreadable or with no history of the log, no `progress.tsv` in log/, or no rows. Kills: `slain`, `kill`, `reward`; seen: those and `engage`, `consider`, `flee`, `death`, `fled`, `parted`. Ids map through the player files' Serial, or a legacy Id only one file holds. toc-deploy starts it (`start_bestiary_backfill`) only after the game is back and healthy, in a transient `systemd-run` unit at Nice 19 / idle IO with a one-hour cap, `--owner toc:toc`; it starts nothing once the file exists. `--force` rewrites as the next generation (`--generation N` to set it, never at or below the file's). At login `bestiary_login` (after the launch grant) applies the character's line when the file's generation is above its `BestVer`, adding only kinds it lacks, stores the generation, and says "Your bestiary remembers N slain and M seen." for what was new; with no readable file (or no generation line) nobody is marked; a new character is only marked with the file's generation. `TOC_BESTIARY_CREDIT` overrides the path (tests).
 - **Holiday guards:** an `hmob` vnum must be below `BESTIARY_HOLIDAY_SCALE` (100000, merc.h; `HOLIDAY_SCALE` in build_bestiary.py) or it is left out with a bug/stderr line; a holiday with fewer than `BESTIARY_MIN_HOLIDAY_KINDS` (1) kinds gets no achievement row; the AchSet loader keeps only ids of holidays bestiary.dat names in `bestiary-holiday(-seen)` (all ids when no holidays loaded), skipping junk without spending the load budget (`bestiary_holiday_set_next`).
 - **Tests:** `tests/test_bestiary.py` (generator, rules on a mutated world, synthetic logs and a synthetic git history, missing sources write nothing, generations, live seen/kill/group/achievement/remort, back-credit once and a generation top-up, the 10-area meta at login, a broken holiday and junk holiday ids, a Hallows End kill); `tests/test_deploy_failures.py` checks the backfill starts after the game is back.
+
+## The Reviews' Leftovers (2026-12-01)
+
+- **DESPAIR is a command** (`do_despair`, `abilities_round.c`; owner:
+  "maybe just typing despair and the mob makes them attempt to flee"). On
+  a landed roll the foe named, or the one fought, tries the ordinary
+  `do_flee`, which can fail. Refused before any lag: Hyrule's natives, a
+  foe in no fight, blindness's PvP level gap; a sentinel or training
+  dummy "holds its post" after the roll. Lag is `skill_table` beats (24,
+  as BASH). FLEE no longer answers with the foe's flight.
+  `tests/test_noted_leftovers.py` drives it on the fixture world's
+  skittish recruit (32703, the one fixture mobile that is not a sentinel).
+- **Fire and frost shield are in cleric elemental** (clerics from 25),
+  practised by the High Priest of Breas.
+- **A staff command's page is at the command's level**, except HOLYLIGHT
+  (58, the Triforce), the players' HERMIE and ORACLE pages, and PLACE
+  (shared with RESETS at 68). `test_noted_leftovers` holds it.
+- **HELP HERO is HEROLEVELS** for everyone; the channel is `'HERO CHANNEL'`.
+  ANGEL is the rank page only. STR/INT/WIS/DEX/CON and STATS reach the STATS
+  page, held to `const.c`'s `*_app` tables; ATTRIBUTE is the command.
+- **ENERGY DRAIN no longer kills a level 1-2 victim outright**: it takes
+  the damage roll, and nothing else.

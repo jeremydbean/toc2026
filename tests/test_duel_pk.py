@@ -51,7 +51,7 @@ class SourceTests(unittest.TestCase):
 
     def test_the_help_says_so(self) -> None:
         commands = (ROOT / "area" / "commands.are").read_text(encoding="latin-1")
-        page = commands.split("64 DUEL~", 1)[1].split("~", 1)[0]
+        page = commands.split("66 DUEL~", 1)[1].split("~", 1)[0]
         self.assertNotIn("stays so afterwards", page)
         self.assertIn("PK only for the duel", page)
 

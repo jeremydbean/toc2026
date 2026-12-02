@@ -340,6 +340,7 @@ DECLARE_DO_FUN( do_circle );
 DECLARE_DO_FUN( do_jab );
 DECLARE_DO_FUN( do_tumble );
 DECLARE_DO_FUN( do_stillmind );
+DECLARE_DO_FUN( do_despair );
 DECLARE_DO_FUN( do_cooldowns );
 DECLARE_DO_FUN( do_bestiary );
 DECLARE_DO_FUN( do_grantmap );

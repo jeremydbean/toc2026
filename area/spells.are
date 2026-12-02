@@ -643,8 +643,8 @@ Syntax: cast 'energy drain'   <victim>
 ENERGY DRAIN, unless the victim saves, takes some of their experience
 and 15 percent of their mana and movement, and hurts them; you heal by
 half the harm rolled (less from a victim that resists negative energy,
-none from one immune).  Each drain moves your alignment 50 toward the
-dark.
+none from one immune).  A victim of level 2 or below is only hurt.  Each
+drain moves your alignment 50 toward the dark.
 
 VAMPIRIC TOUCH drains life: you gain half of the hit points the touch
 really takes.  A victim it cannot hurt gives nothing.  Necromancers only,
@@ -728,10 +728,11 @@ at a time.
   - Fire shield: fire attacks against the wearer do half again as much.
     Frost shield: cold attacks do.
   - Death shroud is your own, hot or cold at random.
-  - Fire and frost shield: full mages, from level 19.  Death shroud:
-    necromancers, from level 22.
+  - Fire and frost shield: full mages from level 19 (enhancement), full
+    clerics from 25 (cleric elemental).  Death shroud: necromancers,
+    from level 22.
 
-See also: ARMOR, ENHANCEMENT
+See also: ARMOR, ENHANCEMENT, ELEMENTAL
 ~
 
 0 FLY~

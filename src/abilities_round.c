@@ -342,6 +342,7 @@ bool bulwark_refuses( CHAR_DATA *ch, DO_FUN *fun )
         do_steel_fist,   do_crane_dance,  do_nerve_damage,  do_blinding_fists,
         do_fists_of_fury, do_stunning_blow, do_shoot,       do_hamstring,
         do_sweep,        do_headsman,     do_circle,        do_jab,
+        do_despair,
         NULL
     };
     int i;
@@ -900,6 +901,71 @@ void do_hamstring( CHAR_DATA *ch, char *argument )
         act( "$n cuts your hamstring!  You cannot flee.", ch, NULL, victim, TO_VICT );
         act( "$n cuts $N's hamstring.", ch, NULL, victim, TO_NOTVICT );
     }
+}
+
+/*
+ * DESPAIR <foe>, or the foe being fought (owner, 2026-12-01: "maybe just
+ * typing despair and the mob makes them attempt to flee"). It was passive:
+ * a FLEE of yours answered, at your skill, by your lone foe's flight. Now
+ * the foe, on a landed roll, tries the ordinary FLEE -- which can fail,
+ * every way out closed or barred to it. Hyrule's creatures hold their
+ * ground; a sentinel holds its post (a shopkeeper or guild guard is never
+ * driven from where it stands); the treasure goblin is not refused -- he
+ * runs anyway. Between players, blindness's rule.
+ */
+void do_despair( CHAR_DATA *ch, char *argument )
+{
+    CHAR_DATA *victim;
+    ROOM_INDEX_DATA *room;
+
+    if ( !ability_ready( ch, gsn_despair ) )
+        return;
+    if ( ( victim = ability_foe( ch, argument, "Despair" ) ) == NULL )
+        return;
+    if ( strike_refused( ch, victim ) )
+        return;
+    if ( pvp_level_gap_refuses( ch, victim ) )
+    {
+        send_to_char( "You are unable to affect your victim.\n\r", ch );
+        return;
+    }
+    if ( IS_NPC(victim) && hyrule_native( victim ) )
+    {
+        act( "$N will not be driven from $S ground.", ch, NULL, victim, TO_CHAR );
+        return;
+    }
+    if ( victim->fighting == NULL )
+    {
+        act( "$N is in no fight to flee from.", ch, NULL, victim, TO_CHAR );
+        return;
+    }
+
+    WAIT_STATE( ch, skill_table[gsn_despair].beats );
+    check_killer( ch, victim );
+    if ( !ability_roll( ch, gsn_despair ) )
+    {
+        check_improve( ch, gsn_despair, false, 2 );
+        act( "$N meets your gaze, unshaken.", ch, NULL, victim, TO_CHAR );
+        act( "$n tries to break your spirit, and fails.", ch, NULL, victim, TO_VICT );
+        return;
+    }
+    check_improve( ch, gsn_despair, true, 2 );
+    act( "$N is overcome with a feeling of despair.", ch, NULL, victim, TO_CHAR );
+    act( "You are overcome with a feeling of despair.", ch, NULL, victim, TO_VICT );
+    act( "$N is overcome with a feeling of despair.", ch, NULL, victim, TO_NOTVICT );
+    if ( IS_NPC(victim)
+    &&   ( IS_SET(victim->act, ACT_SENTINEL) || is_training_dummy( victim ) ) )
+    {
+        act( "But $N holds $S post!", ch, NULL, victim, TO_CHAR );
+        act( "But $N holds $S post!", ch, NULL, victim, TO_NOTVICT );
+        return;
+    }
+    room = victim->in_room;
+    do_flee( victim, "" );
+    if ( gone_after_blow( victim, room ) || victim->in_room != room )
+        return;
+    act( "But $N finds no way out!", ch, NULL, victim, TO_CHAR );
+    act( "But $N finds no way out!", ch, NULL, victim, TO_NOTVICT );
 }
 
 void do_sweep( CHAR_DATA *ch, char *argument )

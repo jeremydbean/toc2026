@@ -100,33 +100,59 @@ class GanonExploitTests(unittest.TestCase):
                 god.must("set char zganonbrute hp 60000", "")
                 god.must("set char zganonbrute hitroll 500", "hitroll set")
                 god.must("set char zganonbrute damroll 500", "damroll set")
+                # He disarms, and a fighter with no hand to hand never lands
+                # a punch whatever the hitroll: a run in which he disarmed
+                # the brute early landed nothing and proved nothing (CI,
+                # 2026-12-01; reproduced under load). With the skill a
+                # punch lands for about what the sword did; the extra
+                # attacks put more blows past the share each round.
+                for skill in ("hand to hand", "second attack", "third attack",
+                              "enhanced damage"):
+                    god.must("set skill zganonbrute '%s' 100" % skill, "skill set")
                 god.sync("restore zganonbrute")
                 god.must("transfer zganonbrute %d" % ROOM, "")
-                # Ganon's own pulse can break a fight off before a blow
-                # lands, and out of a fight he heals back to full; a try
-                # in which nothing landed says nothing about the share, so
-                # it is tried again (CI, 2026-12-01: 1 of many runs).
-                for _attempt in range(3):
-                    god.sync("restore ganon")
-                    hero.sync("look")
-                    mark = len(hero.transcript)
-                    began = time.monotonic()
-                    hero.send("kill ganon")
-                    hero.drain(10.0)
-                    # Read him while the fight lasts: out of it he heals a
-                    # tenth a pulse.
-                    hp, most = self.ganon_hp(god)
-                    elapsed = time.monotonic() - began
-                    god.sync("peace")
-                    taken = most - hp
-                    if taken > 0:
+                hero.sync("look")
+                # He parries and dodges too, so he is read about every
+                # second while the fight lasts, until a blow has landed and
+                # ten seconds have passed. Each stretch between two
+                # readings is held to the rounds it can span, and the whole
+                # fight to its rounds. Out of the fight he heals a tenth a
+                # pulse; if it breaks, it is taken up again.
+                mark = len(hero.transcript)
+                prev, fighting = self.ganon_reading(god)
+                self.assertEqual(prev, most)
+                began = prev_at = time.monotonic()
+                taken = 0
+                hero.send("kill ganon")
+                while time.monotonic() - began < 90:
+                    hero.drain(1.0)
+                    hp, fighting = self.ganon_reading(god)
+                    now = time.monotonic()
+                    # A round every 3 s, and one more for the round under
+                    # way at each end of the stretch.
+                    span = int((now - prev_at) // 3) + 2
+                    self.assertLessEqual(prev - hp, span * share,
+                                         hero.transcript[mark:])
+                    taken += max(0, prev - hp)
+                    prev, prev_at = hp, now
+                    if taken > 0 and now - began >= 10:
                         break
-                # A round every 3 s, and one more for the round already
-                # under way when the fight began and the one PEACE met.
+                    if not fighting:
+                        hero.send("kill ganon")
+                elapsed = time.monotonic() - began
+                god.sync("peace")
                 rounds = int(elapsed // 3) + 2
                 self.assertGreater(taken, 0, hero.transcript[mark:])
                 self.assertLessEqual(taken, rounds * share, hero.transcript[mark:])
                 self.assertNotIn("overwhelm", hero.transcript[mark:])
+
+    @staticmethod
+    def ganon_reading(god) -> tuple[int, bool]:
+        """His hit points now, and whether he is in a fight."""
+        said = god.sync("stat mob ganon")
+        found = re.search(r"Hp: (\d+)/\d+", said)
+        assert found, said
+        return int(found.group(1)), "Fighting: (none)" not in said
 
     @staticmethod
     def ganon_hp(god) -> tuple[int, int]:

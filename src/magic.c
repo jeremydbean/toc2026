@@ -3187,17 +3187,17 @@ void spell_energy_drain( int sn, int level, CHAR_DATA *ch, void *vo )
     }
 
     alignment_shift( ch, -50, true );
-    if ( victim->level <= 2 )
-    {
-	dam		 = ch->hit + 1;
-    }
-    else
+    dam		 = dice(3, ch->level/3);
+    /* A victim of level 2 or below took the caster's own hit points plus
+       one -- old ROM's instant kill. They take the drain's damage now,
+       and nothing more: no experience, mana or endurance drained, and
+       nothing back to the caster (review, 2026-12-01). */
+    if ( victim->level > 2 )
     {
 	playlog_exp_as( "drained" );
 	gain_exp( victim, 0 - 2 * number_range( level/3, level / 2 ) );
 	victim->mana	= (int)(victim->mana - victim->mana * .15);
 	victim->move	= (int)(victim->move - victim->move * .15);
-	dam		 = dice(3, ch->level/3);
 	/* As vampiric touch: nothing back from what negative energy cannot
 	   hurt, half from what resists it. */
 	if ( check_immune( victim, DAM_NEGATIVE ) == IS_RESISTANT )

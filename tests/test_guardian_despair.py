@@ -7,6 +7,10 @@ the next room, out from behind the gate that asks for the recorder and
 with its shutters reading the chamber as clear. A guardian holds its
 room; the fleer's own flight runs instead, and the player is told why
 despair did not take.
+
+DESPAIR is a command since 2026-12-01 (owner: "maybe just typing despair
+and the mob makes them attempt to flee"); a guardian still holds its
+room, and the player is told so before any lag.
 """
 
 from __future__ import annotations
@@ -16,8 +20,8 @@ import sys
 import unittest
 from pathlib import Path
 
-from live_mud import (EAST_PADDOCK, WEST_PADDOCK, LiveMud, create_character,
-                      login, patch_player_file, room_of, skip_reason)
+from live_mud import (WEST_PADDOCK, LiveMud, create_character, login,
+                      patch_player_file, skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -39,10 +43,11 @@ def make(mud: LiveMud, name: str, **fields) -> None:
 
 class GuardianDespairSourceTests(unittest.TestCase):
     def test_despair_asks_whether_the_opponent_is_a_guardian(self) -> None:
-        fight = (ROOT / "src" / "fight.c").read_text(encoding="latin-1")
-        flee = fight.split("void do_flee(", 1)[1].split("\nvoid ", 1)[0]
-        guard = flee.index("hyrule_native( victim )")
-        self.assertLess(guard, flee.index("do_flee(victim"),
+        source = (ROOT / "src" / "abilities_round.c").read_text(encoding="latin-1")
+        despair = source.split("void do_despair(", 1)[1].split("\nvoid ", 1)[0]
+        guard = despair.index("hyrule_native( victim )")
+        self.assertLess(guard, despair.index("WAIT_STATE"), "refused before any lag")
+        self.assertLess(guard, despair.index("do_flee( victim"),
                         "the guardian test comes before the opponent's flight")
         special = (ROOT / "src" / "special.c").read_text(encoding="latin-1")
         helper = special.split("bool is_hyrule_guardian(", 1)[1].split("\n}", 1)[0]
@@ -52,7 +57,7 @@ class GuardianDespairSourceTests(unittest.TestCase):
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class GuardianDespairLiveTests(unittest.TestCase):
-    def test_a_guardian_holds_its_room_and_the_fleer_flees(self) -> None:
+    def test_a_guardian_holds_its_room(self) -> None:
         guardian = BOSS_MOBS[5]          # Digdogger: no blade hurts it whole
         with LiveMud(fixtures=True) as mud:
             make(mud, "Zdespstaff", Levl=70, Room=WEST_PADDOCK)
@@ -74,41 +79,20 @@ class GuardianDespairLiveTests(unittest.TestCase):
                 staff.must("goto 4207", "")
 
                 replies = [monk.sync("kill digdogger", timeout=60)]
-                # Ten directions are drawn and only east leads out, so a
-                # FLEE panics about two times in five; try until one goes.
-                for _ in range(20):
-                    said = monk.sync("flee", timeout=60)
-                    replies.append(said)
-                    if "You flee from combat" in said:
-                        break
-                    if "aren't fighting" in said:
-                        # Out of the fight with nobody fleeing: a guardian
-                        # despair drove off has left the paddock (the old
-                        # bug), and one still standing there is fought
-                        # again (CI, 2026-11-10: the first FLEE found the
-                        # monk already out of the fight).
-                        stat = staff.must("stat mob digdogger", "Room:")
-                        if not re.search(r"Room: %d\b" % WEST_PADDOCK, stat):
-                            break
-                        replies.append(monk.sync("kill digdogger", timeout=60))
-                        continue
-                    if "PANIC" not in said:
-                        replies.append(monk.sync("kill digdogger", timeout=60))
+                for _ in range(5):
+                    replies.append(monk.sync("despair", timeout=60))
                 transcript = "\n".join(replies)
 
                 where = re.search(r"Room: (-?\d+)",
                                   staff.must("stat mob digdogger", "Room:"))
-                monk_room = room_of(staff, "zdespmonk")
                 for client in (staff, monk):
                     client.send("quit")
                     client.wait_closed()
 
         self.assertNotIn("overcome with a feeling of despair", transcript)
-        self.assertRegex(transcript, HELD)
-        self.assertIn("You flee from combat", transcript, transcript)
+        self.assertEqual(len(re.findall(HELD, transcript)), 5, transcript)
         self.assertEqual(int(where.group(1)), WEST_PADDOCK,
                          "the guardian stayed in its room")
-        self.assertEqual(monk_room, EAST_PADDOCK, "the fleer fled")
 
 
 if __name__ == "__main__":

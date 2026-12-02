@@ -28,7 +28,7 @@ PASSWORD = "Zhelper1pass"
 # should get nothing rather than a description of something they lack.
 # HOLYLIGHT at 58 (owner, 2026-11-03): a staff command, and the sight the
 # Triforce (a level 58 item) gives whoever can wear it.
-ALLOWED_GATES = {"TEACHLIST", "CGOS CASTLECHAT CC -", "HERO =", "HOLYLIGHT"}
+ALLOWED_GATES = {"TEACHLIST", "CGOS CASTLECHAT CC -", "'HERO CHANNEL' =", "HOLYLIGHT"}
 
 # word asked -> text the topic a mortal gets must contain
 WANTED = {

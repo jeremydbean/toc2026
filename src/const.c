@@ -815,7 +815,7 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	  "bless",		"calm",			"frenzy",
 	  "holy word",		"remove curse",		"aid",
 	  "mana convert",	"raise dead",
-	  "concoct"
+	  "concoct",		"fire shield",		"frost shield"
 	},
 	{
 	  "cleric elemental", "benedictions", "concoct"
@@ -3630,7 +3630,7 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
 	"despair",
 	{ 25, 25, 25, 25, 25, 25 },      { 1, 1, 1, 1, 1, 1},
 	spell_null,             TAR_IGNORE,             POS_FIGHTING,
-	&gsn_despair,           SLOT( 0),       0,      0,
+	&gsn_despair,           SLOT( 0),       0,      24,
 	"",                     "!Despair!"
     },
 
@@ -4260,11 +4260,16 @@ const   struct  group_type      group_table     [MAX_GROUP]     =
     },
 
     {
+	/* Fire and frost shield give a cleric a level (25) and sat in no
+	   cleric group, and GAIN sells spells only in groups, so no cleric
+	   could ever learn them (review, 2026-12-01). Fire and cold are this
+	   group's elements, as they are in the mage's enhancement; groups
+	   are re-applied at login, so clerics holding it gain them then. */
 	"cleric elemental",       { -1, 6, -1, -1, -1, -1 },
 	{
 	  "icicle",     "cone of cold",		"water burst",
 	  "geyser",	"dust devil",		"vortex",
-	  "sunray"
+	  "sunray",	"fire shield",		"frost shield"
 	}
     },
 

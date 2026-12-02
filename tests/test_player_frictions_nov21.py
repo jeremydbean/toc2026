@@ -6,7 +6,8 @@
   that foe is the only one fighting them; otherwise they flee themselves.
   And a foe despair drives off that finds no way out says so, and the
   fleer's own flight goes on (2026-11-22: it said the foe fled, and the
-  fleer stayed in the fight).
+  fleer stayed in the fight). Since 2026-12-01 DESPAIR is a command of
+  its own (tests/test_noted_leftovers.py) and a FLEE is only ever yours.
 - A mobile's armour was read without stock ROM's times ten, so a builder's
   poorly armoured beast -- Mud School's educated goblin, 8 meaning 80 --
   wore armour of 8 and a level 4 fighter missed seven blows in ten. A
@@ -111,7 +112,7 @@ class FrictionTests(unittest.TestCase):
                 self.assertRegex(said, r"You should win")
                 self.assertRegex(said, r"It would be a long fight, though: about \d+ minutes?\.")
 
-    def test_despair_answers_only_a_lone_foe(self) -> None:
+    def test_flee_is_your_own_whatever_your_despair(self) -> None:
         with LiveMud(fixtures=True) as mud:
             make(mud, "Zfrkeeper", Levl=70, Room=TEMPLE)
             make(mud, "Zfrdesp", Levl=40, Room=TEMPLE,
@@ -123,53 +124,19 @@ class FrictionTests(unittest.TestCase):
                     client.sync("scroll 0")
                 staff.must("set skill zfrdesp despair 100", "")
                 staff.must(f"goto {QUIET}", "")
-
-                def fight(guards: int) -> str:
-                    staff.sync("peace")
-                    staff.sync("purge")
-                    staff.must(f"transfer zfrdesp {QUIET}", "")
-                    staff.sync("restore zfrdesp")
-                    for _ in range(guards):
-                        staff.must(f"load mob {SPARRING_GUARD}", "You create")
-                    hero.sync("look")
-                    hero.sync("kill sparring")
-                    for n in range(2, guards + 1):
-                        staff.must(f"force {n}.sparring murder zfrdesp", "Force command issued")
-                    mark = len(hero.transcript)
-                    for _ in range(20):
-                        said = hero.sync("flee")
-                        if "despair" in said or "You flee" in said:
-                            break
-                        hero.drain(0.5)
-                    return hero.transcript[mark:]
-
-                # Alone with one foe: despair drives it off. At 100% the roll
-                # still misses one time in a hundred (number_percent() < 100
-                # fails on a 100), and the fleer then flees themselves: CI
-                # drew it on 2026-11-22. Three fights make that one in a
-                # million; the two-foe case below stays strict.
-                for _ in range(3):
-                    said = fight(1)
-                    if "is overcome with a feeling of despair" in said:
+                staff.must(f"transfer zfrdesp {QUIET}", "")
+                staff.must(f"load mob {SPARRING_GUARD}", "You create")
+                hero.sync("look")
+                hero.sync("kill sparring")
+                mark = len(hero.transcript)
+                for _ in range(20):
+                    said = hero.sync("flee")
+                    if "You flee" in said:
                         break
-                self.assertIn("is overcome with a feeling of despair", said, said[-1500:])
-                # With a second on them: they flee themselves.
-                said = fight(2)
-                self.assertNotIn("despair", said, said[-1500:])
-                self.assertIn("You flee", said, said[-1500:])
-
-                # A foe despair drives off that finds no way out -- its only
-                # exit leads into a NO_MOB room -- stays and fights: the
-                # fleer is told so and their own flight goes on (play
-                # journal, 2026-11-21: killer clowns in Korzath's maze).
-                staff.must(f"set room {QUIET - 1} flags +no_mob", "no_mob")
-                for _ in range(3):
-                    said = fight(1)
-                    if "is overcome with a feeling of despair" in said:
-                        break
-                self.assertIn("is overcome with a feeling of despair", said, said[-1500:])
-                self.assertIn("But a sparring guard finds no way out!", said, said[-1500:])
+                    hero.drain(0.5)
+                said = hero.transcript[mark:]
                 self.assertIn("You flee from combat", said, said[-1500:])
+                self.assertNotIn("despair", said, said[-1500:])
                 self.assertEqual(room_of(staff, "zfrdesp"), QUIET - 1, "the fleer fled")
 
 

@@ -99,8 +99,14 @@ class AuditSourceTests(unittest.TestCase):
                       "a creature of Hyrule never reaches the flight")
         self.assertLess(fists.index("missed && hyrule_native( victim )"),
                         fists.index("else if( missed )"))
+        # DESPAIR is a command since 2026-12-01 (abilities_round.c); FLEE
+        # no longer sends the foe running at all.
         flee = fight.split("void do_flee(", 1)[1].split("\nvoid ", 1)[0]
-        self.assertLess(flee.index("hyrule_native( victim )"), flee.index("do_flee(victim"))
+        self.assertNotIn("do_flee(victim", flee)
+        rounds = (ROOT / "src" / "abilities_round.c").read_text(encoding="latin-1")
+        despair = rounds.split("void do_despair(", 1)[1].split("\nvoid ", 1)[0]
+        self.assertLess(despair.index("hyrule_native( victim )"),
+                        despair.index("do_flee( victim"))
 
     def test_steal_and_charm_ask_first(self) -> None:
         act_obj = (ROOT / "src" / "act_obj.c").read_text(encoding="latin-1")
