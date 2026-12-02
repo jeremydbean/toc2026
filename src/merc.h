@@ -4889,6 +4889,7 @@ char * one_argument_case( char *argument, char *arg_first );
 
 /* magic.c */
 int     mana_cost       (CHAR_DATA *ch, int min_mana, int level);
+int     spell_mana_cost ( CHAR_DATA *ch, int sn );
 int     skill_lookup    ( const char *name );
 int     find_spell      ( CHAR_DATA *ch, const char *name );
 bool    spell_known     ( CHAR_DATA *ch, int sn );

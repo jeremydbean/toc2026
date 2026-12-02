@@ -407,8 +407,10 @@ void do_spells(CHAR_DATA *ch, char *argument)
           snprintf(buf, sizeof(buf), "%-18s  n/a      ", skill_table[sn].name);
         else
         {
-          mana = UMAX(skill_table[sn].min_mana,
-                      100/(2 + UMAX( 0, ch->level - lev )));
+          /* What CAST charges (magic.c), not a sum from the list's level:
+             a full-kit immortal's spell is listed at the lowest level any
+             class has it, and paid at their own class's (2026-12-02). */
+          mana = spell_mana_cost( ch, sn );
           snprintf(buf, sizeof(buf), "%-18s  %3d mana  ",skill_table[sn].name,mana);
         }
 

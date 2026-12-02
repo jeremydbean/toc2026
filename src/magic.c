@@ -505,6 +505,39 @@ int mana_cost (CHAR_DATA *ch, int min_mana, int level)
     return UMAX(min_mana,(100/(2 + ch->level - level)));
 }
 
+/*
+ * The mana CAST charges ch for spell sn, and so what SPELLS shows: the
+ * further the caster's level is above their class's level for it (or a
+ * LEGACY pick's, class_skill_level), the cheaper, down to the spell's
+ * min_mana; Spellsurge halves it (hero_mana_cost). The full kit casts
+ * another class's spell as at its own level -- above the caster's level
+ * the sum would divide by zero. SPELLS lists a kit spell at the lowest
+ * level any class learns it, and once figured the mana from that level:
+ * a level-66 necromancer read 13 for magic missile and paid 16
+ * (2026-12-02). Do not figure a spell's cost anywhere else.
+ */
+int spell_mana_cost( CHAR_DATA *ch, int sn )
+{
+    int spell_level, gap, mana;
+
+    if ( ch == NULL || sn < 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+	return 0;
+    spell_level = IS_NPC(ch) ? skill_table[sn].skill_level[ch->class]
+                             : class_skill_level( ch, sn );
+    if ( has_full_kit( ch ) && spell_level > ch->level )
+	spell_level = ch->level;
+    gap = 2 + ch->level - spell_level;
+    if ( gap == 0 )
+	mana = 50;
+    else if ( gap < 0 )
+	/* Not reached (do_cast refuses it first): the old sum's quotient
+	   was negative, so the minimum. */
+	mana = skill_table[sn].min_mana;
+    else
+	mana = UMAX( skill_table[sn].min_mana, 100 / gap );
+    return hero_mana_cost( ch, mana );
+}
+
 
 
 /*
@@ -556,7 +589,6 @@ void do_cast( CHAR_DATA *ch, char *argument )
     OBJ_DATA *obj;
     void *vo;
     int mana;
-    int spell_level;
     int sn;
     bool quoted;
     void check_killer args( ( CHAR_DATA *ch, CHAR_DATA *victim ) );
@@ -752,18 +784,8 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    /* The full kit casts another class's spell as at its own level:
-       above the caster's level the sum below would divide by zero. */
-    spell_level = IS_NPC(ch) ? skill_table[sn].skill_level[ch->class]
-                             : class_skill_level( ch, sn );
-    if ( has_full_kit( ch ) && spell_level > ch->level )
-	spell_level = ch->level;
-    if (ch->level + 2 == spell_level)
-	mana = 50;
-    else
-    	mana = UMAX(
-	    skill_table[sn].min_mana,
-	    100 / ( 2 + ch->level - spell_level ) );
+    /* What it costs, Spellsurge included: the sum SPELLS shows too. */
+    mana = spell_mana_cost( ch, sn );
 
    if( !str_cmp( arg2, "all" ) && ch->level >= 69)
    {
@@ -988,9 +1010,6 @@ void do_cast( CHAR_DATA *ch, char *argument )
     if ( !IS_NPC(ch) && ability_spell_refuses( ch, sn, victim != NULL ? victim
                         : ( skill_table[sn].target == TAR_CHAR_SELF ? ch : NULL ) ) )
 	return;
-
-    /* Spellsurge halves it (abilities_hero.c). */
-    mana = hero_mana_cost( ch, mana );
 
     if ( !IS_NPC(ch) && ch->mana < mana )
     {

@@ -190,6 +190,9 @@ static void gear_build_profile( CHAR_DATA *ch, GEAR_PROFILE *profile )
 
     if ( profile->spell_sn < 0 )
         profile->spell_share = 0.0;
+    else if ( skill_level_reached( ch, profile->spell_sn ) )
+        /* What CAST charges for it (magic.c), as SPELLS shows. */
+        profile->spell_cost = UMAX( 1, spell_mana_cost( ch, profile->spell_sn ) );
     else
         profile->spell_cost = UMAX( 1, mana_cost( ch,
             skill_table[profile->spell_sn].min_mana, best_level ) );
