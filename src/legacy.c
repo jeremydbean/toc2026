@@ -447,7 +447,9 @@ static bool legacy_snapshot_read( CHAR_DATA *ch, int i )
 {
     char cap[MAX_INPUT_LENGTH];
     char dir[MAX_STRING_LENGTH];
-    char path[MAX_STRING_LENGTH];
+    /* Room for the directory, a slash and the longest entry name any
+       platform's dirent holds (gcc's -Wformat-truncation=2 counts them). */
+    char path[MAX_STRING_LENGTH + 1 + 1024];
     char best[MAX_INPUT_LENGTH];
     unsigned char pct[MAX_SKILL];
     DIR *dp;
