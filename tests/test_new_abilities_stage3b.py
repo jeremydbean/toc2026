@@ -15,7 +15,7 @@ import time
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, login, patch_player_file, skip_reason
+from live_mud import LiveMud, freeze_clock, login, patch_player_file, skip_reason
 from test_new_abilities_phase1 import body, make, skill_rows, src, until, PW, GALLERY
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -386,7 +386,11 @@ class VesperAndGrantTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class TrickeryTests(unittest.TestCase):
     def test_ventriloquate_lure_and_disguise(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        # The test clock, frozen while refusals are weighed: "refused before
+        # the mana" compares exact mana, and a tick's regeneration in the
+        # wait (15.5 s for the cooldown) raised 2975 to 2993 in CI run
+        # 46932653134.
+        with LiveMud(fixtures=True, clock=True) as mud:
             make(mud, "Zvtstaff", Levl=70, Room=GALLERY)
             make(mud, "Zvtmage", Cla=0, Gui=0, Levl=30, Room=GALLERY, Sex=1)
             make(mud, "Zvtspeak", Cla=3, Gui=3, Levl=30, Room=GALLERY)
@@ -406,7 +410,9 @@ class TrickeryTests(unittest.TestCase):
                     st.sync(f"restore {n}")
 
                 # Ventriloquate: refused before the mana for staff and for
-                # anyone not in the room.
+                # anyone not in the room. No ticks until the refusals are
+                # done, so the mana moves only by what a cast costs.
+                freeze_clock(st)
                 before = mana(st, "zvtmage")
                 self.assertIn("staff member's mouth", m.sync("cast ventriloquate zvtstaff hello"))
                 self.assertIn("must be someone in this room", m.sync("cast ventriloquate nobody hello"))
@@ -462,6 +468,7 @@ class TrickeryTests(unittest.TestCase):
                 st.sync(f"goto {GALLERY}")
                 self.assertIn("nothing draws a goblin away from gold", m.sync("cast lure south"))
                 self.assertEqual(mana(st, "zvtmage"), before)
+                freeze_clock(st, False)
                 st.sync(f"goto {FLOOR}")
                 st.sync("purge")
                 # The lure whistle: the same lure, with ZAP <direction>.
