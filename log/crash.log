@@ -47,3 +47,38 @@ linux-vdso.so.1(__kernel_rt_sigreturn+0x0)[0xfa818d48da60]
 /lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x98)[0xfa818d228598]
 /srv/toc/current/merc(_start+0x30)[0xba7800d01c70]
 === end ===
+=== crash: signal 6 at 1796176255 during a command; the last commands, oldest first:
+1796171963 Killuminati [20181] lo
+1796171964 Killuminati [20181] .
+1796171965 Killuminati [20181] .
+1796171966 Killuminati [20181] /
+1796171970 Killuminati [20181] help changes
+1796171974 Killuminati [20181] changes
+1796174424 Killuminati [20181] quit
+1796176183 Killuminati [20181] /
+1796176187 Killuminati [20181] changes
+1796176194 Killuminati [20181] changes 4
+1796176206 Killuminati [20181] changes 3
+1796176220 Killuminati [20181] help new abilities
+1796176235 Killuminati [20181] help still mind
+1796176255 Killuminati [20181] ski
+build d556df3aff6d16bb888f3b665e3c3dccc359bca3
+--- backtrace ---
+/srv/toc/current/merc(+0x165c04)[0xbc7490a15c04]
+linux-vdso.so.1(__kernel_rt_sigreturn+0x0)[0xea3b3da00a60]
+/lib/aarch64-linux-gnu/libc.so.6(+0x874b8)[0xea3b3d7f74b8]
+/lib/aarch64-linux-gnu/libc.so.6(gsignal+0x1c)[0xea3b3d7acb3c]
+/lib/aarch64-linux-gnu/libc.so.6(abort+0xf4)[0xea3b3d797e00]
+/lib/aarch64-linux-gnu/libc.so.6(+0x7aac4)[0xea3b3d7eaac4]
+/lib/aarch64-linux-gnu/libc.so.6(+0xf82a8)[0xea3b3d8682a8]
+/lib/aarch64-linux-gnu/libc.so.6(+0xf7ae4)[0xea3b3d867ae4]
+/lib/aarch64-linux-gnu/libc.so.6(__snprintf_chk+0xc0)[0xea3b3d869170]
+/srv/toc/current/merc(do_skills+0x26c)[0xbc7490a3a89c]
+/srv/toc/current/merc(+0x1322cc)[0xbc74909e22cc]
+/srv/toc/current/merc(interpret+0xb4)[0xbc74909e3314]
+/srv/toc/current/merc(game_loop_unix+0x8ac)[0xbc749097f620]
+/srv/toc/current/merc(main+0x1b8)[0xbc74909013f8]
+/lib/aarch64-linux-gnu/libc.so.6(+0x284c4)[0xea3b3d7984c4]
+/lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x98)[0xea3b3d798598]
+/srv/toc/current/merc(_start+0x30)[0xbc7490901530]
+=== end ===
