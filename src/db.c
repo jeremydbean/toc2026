@@ -2193,7 +2193,9 @@ void load_specials( FILE *fp )
  * shared a stamp, and NOTE READ, which moves a cursor of stamps, skipped
  * the second (note_unread). A board written before it has no Seq lines;
  * its notes are numbered in board order as they load (notes_number), and
- * the next save writes them. A binary older than Seq reads the line as a
+ * the next save writes them; the numbering is the same at every boot until
+ * then, as the board is. notes_number never
+ * moves a note behind a saved cursor (finding 12, 2026-12-02). A binary older than Seq reads the line as a
  * stray one, drops it and mends the board once; no note or text is lost.
  */
 static char *notes_line_value( const char *line, size_t keyword, bool *mended )
@@ -2540,22 +2542,84 @@ static bool notes_parse( const char *path, int *notes_read, bool *was_mended )
     return true;
 }
 
-/* Every note its place in the posting order. Notes that carry a Seq keep
-   it; the rest -- a board from before Seq, or a bad Seq line -- are
-   numbered after the highest one, in board order, so no two notes ever
-   share one. note_seq_top is where NOTE SEND and the replies go on. */
+/*
+ * Every note its place in the posting order, repaired without moving any
+ * note behind a reader's saved cursor (review finding 12, 2026-12-02). A
+ * cursor is (stamp, seq) (note_unread), so a repair may only ever move a
+ * note later in that order, never earlier:
+ *
+ *  - A note's Seq, read from the board, is kept.
+ *  - A note with no Seq (a board from before Seq, a bad Seq line) or the
+ *    second of two with one Seq gets a new one above the highest, in board
+ *    order. Its stamp keeps it where it was for every cursor at another
+ *    second; at its own second it is after every cursor, so it is unread
+ *    there -- the repeated Seq hid it from a cursor on the first.
+ *  - A note posted after a later-stamped one -- after it on the board and
+ *    in Seq, so posted after it, with the clock behind -- is moved up to
+ *    that stamp: it was behind the cursor of everybody who had read the
+ *    note before it, and never shown to them.
+ *
+ * Board order is posting order (NOTE SEND and the replies append), and
+ * NOTE READ takes the first unread note in (stamp, seq) order, not board
+ * order, so a new Seq ahead of a later note of the same second no longer
+ * moves the cursor past it. Nothing is written here: the same board gives
+ * the same repair at every boot, and the next save of the board (a post,
+ * a removal) writes it. note_seq_top is where NOTE SEND and the replies
+ * go on.
+ */
 static void notes_number( void )
 {
-    NOTE_DATA *pnote;
+    NOTE_DATA *pnote, *prev;
     long top = 0;
+    int renumbered = 0, raised = 0;
 
     for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
         if ( pnote->seq > top )
             top = pnote->seq;
     for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
-        if ( pnote->seq <= 0 )
-            pnote->seq = ++top;
+    {
+        bool repeated = false;
+
+        if ( pnote->seq > 0 )
+            for ( prev = note_list; prev != pnote; prev = prev->next )
+                if ( prev->seq == pnote->seq )
+                {
+                    repeated = true;
+                    break;
+                }
+        if ( pnote->seq <= 0 || repeated )
+        {
+            if ( top < LONG_MAX - 1 )
+                top++;
+            pnote->seq = top;
+            renumbered++;
+        }
+    }
+    for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
+    {
+        time_t before = pnote->date_stamp;
+
+        /* Every note before it on the board and before it in Seq was
+           posted before it (stamps as already moved up). */
+        for ( prev = note_list; prev != pnote; prev = prev->next )
+            if ( prev->seq < pnote->seq && prev->date_stamp > before )
+                before = prev->date_stamp;
+        if ( before > pnote->date_stamp )
+        {
+            pnote->date_stamp = before;
+            raised++;
+        }
+    }
     note_seq_top = top;
+    if ( renumbered > 0 || raised > 0 )
+    {
+        char buf[MAX_STRING_LENGTH];
+
+        snprintf( buf, sizeof(buf), "Load_notes: %d note%s given a new Seq (none, or one "
+                  "repeated) and %d posted with the clock behind moved up to the stamp "
+                  "before them.", renumbered, renumbered == 1 ? "" : "s", raised );
+        log_string( buf );
+    }
 }
 
 /*

@@ -120,7 +120,7 @@ static NOTE_DATA *bug_reply_post( const char *id, const char *player, const char
     smash_tilde( pnote->subject );
     smash_tilde( pnote->text );
     pnote->old_text   = NULL;
-    pnote->date_stamp = current_time;
+    pnote->date_stamp = note_next_stamp( );     /* never below the board's newest */
     pnote->seq        = note_next_seq( );   /* replies queued together share a second */
 
     if ( note_list == NULL )

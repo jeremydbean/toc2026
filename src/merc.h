@@ -3996,6 +3996,8 @@ void    note_unpost     ( NOTE_DATA *pnote );
 #define NOTE_SEQ_ALL    LONG_MAX
 extern long note_seq_top;
 long    note_next_seq   ( void );
+time_t  note_next_stamp ( void );
+NOTE_DATA *note_next_unread ( CHAR_DATA *ch );
 bool    note_unread     ( const CHAR_DATA *ch, const NOTE_DATA *pnote );
 void    note_mark_read  ( CHAR_DATA *ch, const NOTE_DATA *pnote );
 int     notes_follow_renames ( void );

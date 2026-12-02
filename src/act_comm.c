@@ -2466,6 +2466,40 @@ long note_next_seq( void )
     return note_seq_top;
 }
 
+/* The stamp a note posted now takes: the clock, but never below the
+   board's newest stamp. A note posted while the clock was behind took a
+   stamp below notes posted before it, and was behind the cursor of
+   everybody who had read those (review finding 12, 2026-12-02). */
+time_t note_next_stamp( void )
+{
+    const NOTE_DATA *pnote;
+    time_t stamp = current_time;
+
+    for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
+        if ( pnote->date_stamp > stamp )
+            stamp = pnote->date_stamp;
+    return stamp;
+}
+
+/* The unread note to ch that comes first in (stamp, seq) order, or NULL:
+   what NOTE READ shows next. The board's own order can differ (a Seq
+   given at load to a note ahead of a later one of the same second), and
+   reading in board order moved the cursor past a note never shown. */
+NOTE_DATA *note_next_unread( CHAR_DATA *ch )
+{
+    NOTE_DATA *pnote, *best = NULL;
+
+    for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
+    {
+        if ( !is_note_to( ch, pnote ) || !note_unread( ch, pnote ) )
+            continue;
+        if ( best == NULL || pnote->date_stamp < best->date_stamp
+        ||   ( pnote->date_stamp == best->date_stamp && pnote->seq < best->seq ) )
+            best = pnote;
+    }
+    return best;
+}
+
 bool note_unread( const CHAR_DATA *ch, const NOTE_DATA *pnote )
 {
     if ( pnote->date_stamp != ch->last_note )
@@ -2893,11 +2927,9 @@ void do_note( CHAR_DATA *ch, char *argument )
            which is how the help has always described it. */
         if ( argument[0] == '\0' || !str_prefix( argument, "next" ) )
         {
-            for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
+            /* The first unread in (stamp, seq) order, never board order. */
+            if ( ( pnote = note_next_unread( ch ) ) != NULL )
             {
-                if ( !is_note_to( ch, pnote ) || !note_unread( ch, pnote ) )
-                    continue;
-
                 snprintf( buf, sizeof(buf),
                     "From:    %s\n\rTo:      %s\n\rDate:    %s\n\rSubject: %s\n\r\n\r",
                     pnote->sender  ? pnote->sender  : "(nobody)",
@@ -3123,7 +3155,7 @@ void do_note( CHAR_DATA *ch, char *argument )
 
         free_string( pnote->date );
         pnote->date       = str_dup( ctime( &current_time ) );
-        pnote->date_stamp = current_time;
+        pnote->date_stamp = note_next_stamp( );
         pnote->seq        = note_next_seq( );
 
         /* ctime leaves a newline on the end, which would break the one
