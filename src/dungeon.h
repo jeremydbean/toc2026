@@ -66,6 +66,13 @@ bool  dungeon_award_kill     ( CHAR_DATA *gch, CHAR_DATA *victim, int members );
 void  dungeon_death          ( CHAR_DATA *victim, CHAR_DATA *killer ); /* raw_kill */
 void  dungeon_login          ( CHAR_DATA *ch );
 
+/* Phase 2a: a boss's affixes each round of its fight (violence_update),
+   an instant kill as one hard blow to a boss (raw_kill), and whether a
+   run is a Hard one (dungeon_loot.c's boss rates). */
+void  dungeon_boss_round     ( CHAR_DATA *ch );
+bool  dungeon_boss_cheats_death ( CHAR_DATA *killer, CHAR_DATA *victim );
+bool  dungeon_run_hard       ( int run_id );
+
 /* ---------------------------------------------------- wave B's stubs */
 
 /* Where a drop came from, for loot and gems. */

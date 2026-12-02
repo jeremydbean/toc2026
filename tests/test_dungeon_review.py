@@ -254,7 +254,8 @@ class LiveReviewTests(unittest.TestCase):
             make(mud, "Zdvpal", Levl=30, Room=HALL, Wimpy=0)
             boot = (mud.root / "server-output.log").read_text(encoding="latin-1")
             self.assertIn("TOC_DUNGEON_ANY_ADDRESS is set", boot)
-            looks = re.search(r"dungeon_boot: tuning \S+ \([0-9a-f]+\), (\d+) looks", boot)
+            # The crypt's own looks (phase 2a: every theme has a pool).
+            looks = re.search(r"dungeon_boot: \d+ themes: .*\bcrypt (\d+)", boot)
             self.assertTrue(looks, boot[-2000:])
             self.assertEqual(int(looks.group(1)), len(crypt_looks()))
             with mud.connect() as staff, mud.connect() as thief, mud.connect() as pal:

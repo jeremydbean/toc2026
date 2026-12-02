@@ -3,7 +3,7 @@
 #HELPS
 0 DUNGEON~
 Syntax: dungeon                 how your run stands, or whether you may start
-        dungeon start           start a run, with your group in the hall
+        dungeon start [hard]    start a run, with your group in the hall
         dungeon join <leader>   join your group leader's run
         dungeon leave           leave the run, and go back to the hall
         dungeon return          back to the start of your run's floor
@@ -35,6 +35,16 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     for whoever kills it.  Held, it shows every floor of its run whole on
     the Mudlet map; LOOK MAP or READ MAP draws the floor you stand on.  It
     stays in its run: it crumbles when you leave, die there, or log out.
+  - Five kinds of dungeon, drawn for each run: a crypt, a cave, the frozen
+    deep under Mahn-Tor, the ember deep under the Ashen Wastes and a
+    drowned temple, each with its own creatures.  Every boss has an
+    affix or more (more from levels 20 and 40), named as you reach its
+    floor: Extra Strong, Stoneskin, Fire Enchanted, Vampiric, Summoner or
+    Frenzied.  A bigger party meets tougher creatures, and more of them.
+  - Hard mode (DUNGEON START HARD) opens to each of you after your first
+    Normal clear: five floors, creatures three levels up with more hit
+    points, a little more experience, better odds of an epic or a
+    legendary from the boss, and 110 minutes.
 
 See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER
 ~
@@ -71,7 +81,9 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon tune set <key> <field> <value>   an experiment, not saved
         dungeon tune save           the experiment to tuning.live.dat
         dungeon tune reset [key]    clear the overrides, or one key
-        dungeon start test [level]  a run for you alone, switch or not
+        dungeon start test [hard] [level]  a run for you alone, switch or not
+        dungeon theme [name]        the themes and their looks, or the next
+                                    run's theme (one run)
         dungeon clear [all]         slay the floor's creatures (ALL: and its
                                     guardian and boss); no experience
         dungeon loot <level> <quality> [slot|fist] [class]   make a piece
@@ -100,6 +112,15 @@ TUNE SET changes one field of a key, or a whole key's values, in memory.
 
 A crash or reboot closes the runs that were open as reason=crash at the
 next boot; their players wake in the hall with their cooldown refunded.
+
+Themes, parties, bosses: a run's theme is drawn from its seed by the
+themes row of tuning.dat (a weight of 0 never comes up).  Party scaling
+is the party and party.dmg rows, each under party.cap, then gear
+scaling, then Hard mode's hit points.  Boss affixes: boss.affixes (how
+many from which level), boss.affix.weight (0 never rolls) and an
+affix.<name> row each; an instant kill is a tenth of a boss's hit
+points.  Hard mode is the hard, floors, timers, xp.run.* and tier.boss
+hard_* numbers.
 
 Gear scaling: each member's worn gear is scored as the Gear Finder scores
 it for their class and placed between the world's median and best gear

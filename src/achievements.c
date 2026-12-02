@@ -137,6 +137,7 @@ enum
     ACH_COHORT_GUARDIAN_ANGEL,
     ACH_COHORT_RARE_SIGHTINGS,
     ACH_COHORT_CARTOGRAPHY,
+    ACH_COHORT_DUNGEON_THEMES,          /* dungeons phase 2a: theme-all */
     ACH_COHORT_COUNT
 };
 
@@ -656,7 +657,18 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "gem-perfect", "Flawless Taste", "Come by a perfect gem, or a finer one.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GEM_PERFECT, 0 },
     { "gem-devotan", "Devota's Own", "Come by a Devotan gem.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_GEM_DEVOTAN, 0 },
     { "full-sockets", "Set in Stone", "Wear an epic or legendary piece with every socket filled.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FULL_SOCKETS, 0 },
-    { "combine-50", "Patient Hands", "Have Mirabel combine gems 50 times.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_COUNTER, 50, ACH_CTR_GEMS_COMBINED }
+    { "combine-50", "Patient Hands", "Have Mirabel combine gems 50 times.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_COUNTER, 50, ACH_CTR_GEMS_COMBINED },
+    /* Dungeons phase 2a (dungeon.c, 2026-12-02): the other four themes,
+       all five, and Hard mode (wiki/dungeon-design.md, section 8). */
+    { "theme-cave", "Cave Cleared", "Complete a cave dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_CAVE, 0 },
+    { "theme-frost", "Frozen Deep Cleared", "Complete a frozen dungeon under Mahn-Tor.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_FROST, 0 },
+    { "theme-ember", "Ember Deep Cleared", "Complete a burning dungeon under the Ashen Wastes.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_EMBER, 0 },
+    { "theme-drowned", "Drowned Temple Cleared", "Complete a drowned temple.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_DROWNED, 0 },
+    { "theme-all", "Every Dark Place", "Complete a dungeon of every kind: crypt, cave, frozen deep, ember deep and drowned temple.", ACH_CAT_DUNGEON, 30, false, ACH_REQ_COHORT, 0, ACH_COHORT_DUNGEON_THEMES },
+    { "hard-first", "Harder Still", "Complete a Hard dungeon.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_HARD },
+    { "hard-10", "Glutton for Punishment", "Complete 10 Hard dungeons.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_COUNTER, 10, ACH_CTR_DUNGEON_HARD },
+    { "solo-hard", "Nobody Needed", "Complete a Hard dungeon alone.", ACH_CAT_DUNGEON, 50, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_SOLO_HARD, 0 },
+    { "fast-hard", "Through Like Fire", "Complete a Hard dungeon in under 40 minutes.", ACH_CAT_DUNGEON, 35, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FAST_HARD, 0 }
 };
 
 typedef char achievement_table_must_fit[
@@ -799,7 +811,8 @@ static const char *const achievement_counter_names[ACH_CTR_COUNT] =
     "cures", "narrow-wins", "servant-kills", "brews", "concoctions",
     "scrolls", "training-foods", "rush-quests", "emergency-quests",
     "daily-quests", "repairs", "dungeon-runs", "dungeon-floors",
-    "dungeon-bosses", "dungeon-epics", "dungeon-legendaries", "gems-combined"
+    "dungeon-bosses", "dungeon-epics", "dungeon-legendaries", "gems-combined",
+    "dungeon-hard"      /* dungeons phase 2a */
 };
 
 static const char *const achievement_set_names[ACH_SET_COUNT] =
@@ -1219,6 +1232,12 @@ static const char *const cohort_cartography[] =
     "maps-25", "explored-25", "cartographer-slain", NULL
 };
 
+/* Dungeons phase 2a: every theme's (theme-all). */
+static const char *const cohort_dungeon_themes[] =
+{
+    "theme-crypt", "theme-cave", "theme-frost", "theme-ember", "theme-drowned", NULL
+};
+
 static const char *const *const achievement_cohorts[ACH_COHORT_COUNT] =
 {
     cohort_world_bosses_v1,
@@ -1239,7 +1258,8 @@ static const char *const *const achievement_cohorts[ACH_COHORT_COUNT] =
     cohort_triple_craft,
     cohort_guardian_angel,
     cohort_rare_sightings,
-    cohort_cartography
+    cohort_cartography,
+    cohort_dungeon_themes
 };
 
 static int achievement_index_by_key(const char *key);

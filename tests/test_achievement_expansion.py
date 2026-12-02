@@ -160,8 +160,8 @@ class CatalogTests(unittest.TestCase):
             if p.name != "achievements.c")
 
     def test_counts_capacity_and_keys(self) -> None:
-        self.assertEqual(len(self.rows), 442)
-        self.assertEqual(len(self.new), 239)
+        self.assertEqual(len(self.rows), 451)
+        self.assertEqual(len(self.new), 248)   # 2b: +14, dungeons phase 2a: +9
         self.assertEqual(len(self.keys), len(set(self.keys)))
         merc = source("merc.h")
         self.assertGreaterEqual(int(re.search(r"#define MAX_ACHIEVEMENTS\s+(\d+)", merc).group(1)), 512)
@@ -176,7 +176,7 @@ class CatalogTests(unittest.TestCase):
         catalog = guide[guide.index("### Catalog"):guide.index("### Deferred candidates")]
         listed = re.findall(r"^\| `([a-z0-9-]+)` \|", catalog, re.MULTILINE)
         self.assertEqual(listed, [r["key"] for r in self.new])
-        self.assertIn("**442**", guide)
+        self.assertIn("**451**", guide)
         self.assertNotIn("uses 196", guide)
 
     def test_the_player_guide_counts_the_catalog(self) -> None:
@@ -215,7 +215,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_every_cohort_names_real_keys(self) -> None:
         names = re.findall(r"static const char \*const (cohort_\w+)\[\]", self.ach)
-        self.assertEqual(len(names), 19)
+        self.assertEqual(len(names), 20)   # dungeons phase 2a: cohort_dungeon_themes
         for name in names:
             for key in cohort(self.ach, name):
                 with self.subTest(cohort=name, key=key):

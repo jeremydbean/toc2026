@@ -1429,6 +1429,13 @@ static int dl_roll_quality( int source )
 
     for ( q = 0; q < 6; q++ )
         w[q] = dl_field( key, dl_quality_name[q], 0, q == 0 ? 1.0 : 0.0 );
+    /* Phase 2a: a Hard run's boss rolls its own epic and legendary rates
+       (tier.boss hard_epic, hard_legendary; dungeon.c). */
+    if ( source == DLOOT_BOSS && dungeon_run_hard( dl_ctx_run ) )
+    {
+        w[DQUALITY_EPIC] = dl_field( key, "hard_epic", 0, w[DQUALITY_EPIC] );
+        w[DQUALITY_LEGENDARY] = dl_field( key, "hard_legendary", 0, w[DQUALITY_LEGENDARY] );
+    }
     return UMAX( 0, dl_pick( w, 6 ) );
 }
 

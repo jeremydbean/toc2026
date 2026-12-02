@@ -720,6 +720,8 @@ void violence_update( void )
 	hero_round_strikes( ch );
 	/* Ascendance's extra blow, through one_hit (abilities_mind.c). */
 	ascendance_round_strike( ch );
+	/* A dungeon boss's affixes: fire, drain, summons, frenzy (dungeon.c). */
+	dungeon_boss_round( ch );
 	if ( ( victim = ch->fighting ) == NULL || ch->in_room == NULL )
 	    continue;
 
@@ -3965,6 +3967,9 @@ static void raw_kill_internal( CHAR_DATA *ch, CHAR_DATA *victim,
        blackmarket.c). */
     if ( black_market_cheats_death( ch, victim )
     ||   treasure_goblin_cheats_death( ch, victim ) )
+        return;
+    /* An instant kill is one hard blow to a dungeon boss (dungeon.c). */
+    if ( !bypass_hyrule_ganon && dungeon_boss_cheats_death( ch, victim ) )
         return;
 
     /* Every instant kill -- a fatality, a death ray, a slay -- arrives

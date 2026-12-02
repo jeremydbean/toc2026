@@ -91,13 +91,19 @@ class SourceTests(unittest.TestCase):
     def test_scaling_and_rewards(self) -> None:
         dungeon = src("dungeon.c")
         mob = body(dungeon, "static CHAR_DATA *dungeon_mob_new(")
-        self.assertIn("hp *= 1.0 + tu->gs_hp * gear;", mob)
-        self.assertIn("* ( 1.0 + tu->gs_dmg * gear );", mob)
+        # Phase 2a: gear scaling is one factor of dscale_enemy (dungeon_rules.c),
+        # after party scaling and before Hard mode.
+        self.assertIn("dscale_enemy( tu, role, party, gear, run->hard, &hp_mult, &dmg_mult );", mob)
+        self.assertIn("* hp_mult", mob)
+        self.assertIn("* dmg_mult", mob)
+        rules = src("dungeon_rules.c")
+        self.assertIn("h *= 1.0 + tu->gs_hp * gear;", rules)
+        self.assertIn("d *= 1.0 + tu->gs_dmg * gear;", rules)
         party = body(dungeon, "static double dungeon_party_gear(")
         self.assertIn("dungeon_gear_factor( ch )", party)
         self.assertIn("URANGE( run->tune.gs_floor, sum, run->tune.gs_cap )", party)
         # Measured at each floor's making (the first is the run's start).
-        self.assertIn("double gear = dungeon_party_gear( run );",
+        self.assertIn("double gear = dungeon_party_gear( run ),",
                       body(dungeon, "static bool dungeon_make_floor("))
         # Rewards never look at gear.
         for fn in ("bool dungeon_award_kill(", "static void dungeon_pay_qp(",

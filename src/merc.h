@@ -235,7 +235,14 @@ typedef enum
     ACHIEVEMENT_EVENT_DUNGEON_GEM_FIRST,
     ACHIEVEMENT_EVENT_DUNGEON_GEM_PERFECT,
     ACHIEVEMENT_EVENT_DUNGEON_GEM_DEVOTAN,
-    ACHIEVEMENT_EVENT_DUNGEON_FULL_SOCKETS
+    ACHIEVEMENT_EVENT_DUNGEON_FULL_SOCKETS,
+    /* Dungeons phase 2a (dungeon.c): the four more themes, Hard mode. */
+    ACHIEVEMENT_EVENT_DUNGEON_THEME_CAVE,
+    ACHIEVEMENT_EVENT_DUNGEON_THEME_FROST,
+    ACHIEVEMENT_EVENT_DUNGEON_THEME_EMBER,
+    ACHIEVEMENT_EVENT_DUNGEON_THEME_DROWNED,
+    ACHIEVEMENT_EVENT_DUNGEON_SOLO_HARD,
+    ACHIEVEMENT_EVENT_DUNGEON_FAST_HARD
 } achievement_event_type;
 
 /* Counted achievements (achievements.c). Saved by name as
@@ -267,6 +274,7 @@ typedef enum
     ACH_CTR_DUNGEON_EPICS,      /* epics bound to their finder */
     ACH_CTR_DUNGEON_LEGENDARIES,
     ACH_CTR_GEMS_COMBINED,      /* COMBINEs: three stones into one */
+    ACH_CTR_DUNGEON_HARD,           /* dungeons phase 2a: Hard runs completed */
     ACH_CTR_COUNT
 } achievement_counter;
 

@@ -62,8 +62,9 @@ class AchievementSystemTests(unittest.TestCase):
         # Seeker of Answers and Schooled (tests/test_tutorial.py); 428
         # from 2026-12-02 with the dungeons' twenty (tests/test_dungeon_core.py);
         # 442 the same day with their loot, gems and jeweler's fourteen
-        # (tests/test_dungeon_phase2b.py).
-        self.assertEqual(len(self.entries), 442)
+        # (tests/test_dungeon_phase2b.py); 451 with dungeons phase 2a's
+        # nine (tests/test_dungeon_phase2a.py).
+        self.assertEqual(len(self.entries), 451)
 
         keys = [entry["key"] for entry in self.entries]
         self.assertEqual(len(keys), len(set(keys)))
