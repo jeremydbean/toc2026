@@ -144,8 +144,9 @@ void damage_drain_next( int divisor )
    killed a level 31 pols voice one shot in six. */
 bool hyrule_exact_blow;
 /* Touch of Karma's reflection (karma_reflect, abilities_hero.c): the next
-   damage() lands exactly what was given, no bonus, ward, vulnerability or
-   alignment on it, and never past the striker's last hit point. */
+   damage() lands exactly what was given, no bonus, ward, relic,
+   Aegis, Mana Ward, vulnerability or alignment on it, and never past the
+   striker's last hit point. */
 bool karma_exact_blow;
 
 static void raw_kill_internal   args( ( CHAR_DATA *ch, CHAR_DATA *victim,
@@ -2088,7 +2089,10 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 
     if (dam < 0) dam = 0;
 
-    dam = apply_hyrule_relic_damage_reduction( victim, dam, dam_type );
+    /* Karma's share is exact: the striker's own relics (the rings, the
+       shields) take nothing off it, as no ward does (review, 2026-12-02). */
+    if ( karma_exact == 0 )
+	dam = apply_hyrule_relic_damage_reduction( victim, dam, dam_type );
     if ( hyrule_silver_arrow_finish )
         dam = UMAX( dam, victim->hit );
     if ( exact > 0 && !immune && ch != victim )
@@ -2128,8 +2132,11 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 
     /* Aegis and Mana Ward take their share, never past the floor the
        wards share with them (abilities_round.c, combat_rules.h). Not a
-       blow whose size Hyrule fixes, nor the Silver Arrow's. */
-    if ( dam > 0 && victim != ch && exact == 0 && !hyrule_silver_arrow_finish )
+       blow whose size Hyrule fixes, nor the Silver Arrow's, nor karma's
+       exact share: it neither shrinks nor spends the striker's aegis or
+       mana (review, 2026-12-02). */
+    if ( dam > 0 && victim != ch && exact == 0 && karma_exact == 0
+    &&   !hyrule_silver_arrow_finish )
 	dam = ability_absorb( victim, dam, ward_permille );
 
     /* Karma never kills: at most to the striker's last hit point, said

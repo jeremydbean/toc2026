@@ -195,5 +195,91 @@ class MindCrowdTests(unittest.TestCase):
                 st.sync("peace")
 
 
+# ---------------------------------------------------------------------------
+
+class KarmaTests(unittest.TestCase):
+    """Finding 7: karma's reflection is exact past relics and wards."""
+
+    def test_karma_is_exact_past_relics_and_wards(self) -> None:
+        dmg = body(src("fight.c"), "bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )")
+        self.assertIn("if ( karma_exact == 0 )\n\tdam = apply_hyrule_relic_damage_reduction(", dmg)
+        absorb = dmg[:dmg.index("dam = ability_absorb( victim, dam, ward_permille );")]
+        self.assertIn("exact == 0 && karma_exact == 0", absorb[-200:])
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_the_reflection_passes_relics_aegis_and_mana_ward(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zrvkstaff", Levl=70, Room=ARENA)
+            make(mud, "Zrvkmonk", Cla=MONK, Gui=MONK, Levl=58, Room=ARENA, Wimpy=0)
+            make(mud, "Zrvkmage", Cla=MAGE, Gui=MAGE, Levl=58, Room=ARENA, Wimpy=0)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as monk, \
+                    mud.connect(timeout=120) as mage:
+                login(st, "Zrvkstaff", PW)
+                login(monk, "Zrvkmonk", PW)
+                login(mage, "Zrvkmage", PW)
+                ready(st, "Zrvkmonk", "touch of karma", hit=30000)
+                ready(st, "Zrvkmage", "mana ward", hit=30000)
+                until(monk, "karma", ("Karma settles over you",))
+                cap = 58 * 4            # karma_round_cap: what one round reflects
+
+                def blast() -> tuple[int, int, int]:
+                    """An acid blast at the monk until one lands: the monk's
+                    loss, the mage's loss and the mage's mana spent on it."""
+                    for _ in range(8):
+                        m0, s0, n0 = hp(st, "zrvkmonk"), hp(st, "zrvkmage"), mana(st, "zrvkmage")
+                        mage.sync("cast 'acid blast' zrvkmonk")
+                        m1, s1, n1 = hp(st, "zrvkmonk"), hp(st, "zrvkmage"), mana(st, "zrvkmage")
+                        if m1 < m0:
+                            return m0 - m1, s0 - s1, n0 - n1
+                    raise AssertionError("the acid blast never landed")
+
+                def next_round() -> None:
+                    st.sync("peace")
+                    advance(st, rounds=1)      # karma's cap is whole again
+
+                # The Red Ring takes a fifth off any blow -- not karma's:
+                # half the blow comes back, within the round's cap. (The
+                # blast's own cost, for the mana ward below.) Karma lasts
+                # four rounds; a round between the cases makes its cap whole.
+                st.must(f"load obj {RED_RING}", "You create")
+                st.sync("give ring zrvkmage")
+                self.assertIn("You wear the Red Ring", mage.sync("wear ring"))
+                took, back, cost = blast()
+                self.assertEqual(back, min(took // 2, cap), "the ring cut karma's share")
+                mage.sync("remove ring")
+                next_round()
+
+                # An aegis neither shrinks it nor is spent on it.
+                self.assertIn("aegis forms around", st.sync("cast aegis zrvkmage"))
+                shield = re.search(r"absorbs (\d+) more damage", mage.sync("affects"))
+                self.assertTrue(shield)
+                mark = len(mage.transcript)
+                took, back, _ = blast()
+                self.assertEqual(back, min(took // 2, cap), "the aegis absorbed karma's share")
+                self.assertIn("absorbs %s more damage" % shield.group(1), mage.sync("affects"))
+                self.assertNotIn("Your aegis absorbs the blow", mage.transcript[mark:])
+                next_round()
+
+                # A mana ward takes no mana for it.
+                self.assertIn("humming ward", mage.sync("cast 'mana ward'"))
+                took, back, spent = blast()
+                self.assertEqual(back, min(took // 2, cap), "the mana ward took karma's share")
+                self.assertEqual(spent, cost, "the mana ward paid for karma's share")
+                next_round()
+
+                # Never a killing blow: ring, aegis and ward on, a few hit
+                # points left -- the reflection takes exactly its share, and
+                # never the last point.
+                st.sync("set char zrvkmage hp 10")
+                st.sync("restore zrvkmage")
+                mage.sync("wear ring")
+                left = hp(st, "zrvkmage")
+                self.assertLess(left, 200)
+                took, back, _ = blast()
+                self.assertEqual(hp(st, "zrvkmage"), max(1, left - min(took // 2, cap)))
+                self.assertIn("absorbs %s more damage" % shield.group(1), mage.sync("affects"))
+                st.sync("peace")
+
+
 if __name__ == "__main__":
     unittest.main()
