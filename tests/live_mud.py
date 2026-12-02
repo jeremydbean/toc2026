@@ -580,6 +580,7 @@ class LiveMud:
         if self._output_path not in self._outputs:
             self._outputs.append(self._output_path)
         output = open(self._output_path, "ab")
+        booted_from = output.tell()
         try:
             self.proc = subprocess.Popen(
                 [str(binary), str(self.port)],
@@ -592,6 +593,28 @@ class LiveMud:
         finally:
             output.close()
         self._wait_for_port()
+        self._wait_for_boot(booted_from)
+
+    def _wait_for_boot(self, offset: int, timeout: float = 120.0) -> None:
+        """The port listens before the world boots (comm.c: init_socket,
+        then boot_db and the boot-time work such as corpse_registry_boot),
+        so an open port is not a booted game. A test that read a file
+        straight after restart() -- a corpse's history -- read it before
+        boot had moved anything there (CI, 2026-12-01). Wait for the line
+        logged just before the game loop; a client's login waited for it
+        anyway."""
+        deadline = time.monotonic() + timeout
+        while time.monotonic() < deadline:
+            if self.proc is None or self.proc.poll() is not None:
+                return  # _wait_for_port and the tests report a dead server
+            try:
+                with open(self._output_path, "rb") as f:
+                    f.seek(offset)
+                    if b"ROM is ready to rock" in f.read():
+                        return
+            except OSError:
+                return
+            time.sleep(0.05)
 
     def restart(self) -> None:
         """Stop and boot again on the same tree, for testing persistence."""

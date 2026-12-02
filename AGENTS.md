@@ -430,6 +430,14 @@ Running from inside `tests/` -- which is the obvious way to write it --
 fails eleven modules with import and file-not-found errors that look
 like product bugs and are not.
 
+**An open port is not a booted game.** `comm.c` listens (`init_socket`)
+before `boot_db` and the boot-time work (`corpse_registry_boot` moving
+`<id>.ending.corpse` into history, recovery, restores), so a connect
+succeeds while boot is still running. `LiveMud._launch` therefore waits
+for "ROM is ready to rock" after the port opens; a test that read a
+corpse's history straight after `restart()` read it before boot and
+failed on slower machines and CI (`test_recovery_failures`, 2026-12-01).
+
 **`test_login_throttle` runs on its own.** Its tests measure against the
 wall clock, so a dozen servers competing for the same cores make them miss
 a window and time out waiting for "wrong password". They were part of
