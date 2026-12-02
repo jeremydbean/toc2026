@@ -226,7 +226,7 @@ static void test_tuning( const char *path )
         return;
     }
     check( dtune_parse( defaults, text, err, sizeof(err) ), "the shipped tuning.dat reads", err );
-    check( !strcmp( defaults->version, "11" ), "its version is 11", defaults->version );
+    check( !strcmp( defaults->version, "12" ), "its version is 12", defaults->version );
     check( dtune_validate( defaults, &tu, err, sizeof(err) ), "the shipped tuning.dat is in range",
            err );
     dtune_builtin( &built );
@@ -423,6 +423,358 @@ static void test_loot_tuning( const char *path )
     free( cut );
 }
 
+/* ------------------------------------------------------------ phase 2a */
+
+/* Every theme the shipped themes row names: it reads, and across 1,000
+   seeds every floor of a Normal (4) and a Hard (5) run is reachable and
+   every room gets its title and words from the theme. */
+static void test_themes( const char *tuning_path )
+{
+    char *text = read_file( tuning_path ), dir[512], why[300] = "", err[256] = "";
+    DTUNE_TABLE *t = calloc( 1, sizeof(DTUNE_TABLE) );
+    const DTUNE_ROW *row;
+    const char *slash = strrchr( tuning_path, '/' );
+    int k, themes = 0, bad = 0;
+
+    if ( text == NULL || t == NULL || !dtune_parse( t, text, err, sizeof(err) )
+    ||   ( row = dtune_find( t, "themes" ) ) == NULL )
+    {
+        check( 0, "every theme reads", "no themes row" );
+        free( text );
+        free( t );
+        return;
+    }
+    snprintf( dir, sizeof(dir), "%.*s", slash != NULL ? (int) ( slash - tuning_path ) : 1,
+              slash != NULL ? tuning_path : "." );
+    for ( k = 0; k + 1 < row->ntok && !bad; k += 2 )
+    {
+        char path[700], *body;
+        DTHEME_TEXT th;
+        DLAYOUT_PARAMS p = params();
+        int seed, floor, mode;
+
+        snprintf( path, sizeof(path), "%s/themes/%s.dat", dir, row->tok[k] );
+        if ( ( body = read_file( path ) ) == NULL || !dtheme_parse( &th, body, err, sizeof(err) ) )
+        {
+            snprintf( why, sizeof(why), "%s: %s", row->tok[k], body == NULL ? "no file" : err );
+            bad = 1;
+            free( body );
+            break;
+        }
+        free( body );
+        themes++;
+        if ( strstr( th.text[DFEAT_SHRINE], "(DUNGEON SHRINE)" ) == NULL || th.pose.n == 0
+        ||   th.kinds.n == 0 || th.names.n < 3 || th.detail.n < 6 || th.open.n < 6 )
+        {
+            snprintf( why, sizeof(why), "%s: thin, or no SHRINE word or #POSE", row->tok[k] );
+            bad = 1;
+        }
+        for ( mode = 0; mode < 2 && !bad; mode++ )
+            for ( seed = 1; seed <= 1000 && !bad; seed++ )
+            {
+                int floors = mode == 0 ? 4 : 5;
+
+                for ( floor = 0; floor < floors && !bad; floor++ )
+                {
+                    DLAYOUT l;
+                    DRNG r;
+                    bool last = floor == floors - 1;
+                    int i;
+
+                    if ( !dlayout_generate( &l, (uint32_t) seed, floor, last, &p )
+                    ||   !dlayout_reachable( &l ) )
+                    {
+                        snprintf( why, sizeof(why), "%s seed %d floor %d: unreachable",
+                                  row->tok[k], seed, floor );
+                        bad = 1;
+                        break;
+                    }
+                    drng_seed( &r, (uint32_t) seed, DRNG_ENEMIES, (uint32_t) floor );
+                    for ( i = 0; i < l.count; i++ )
+                    {
+                        const char *title = NULL;
+                        char words[1024];
+
+                        dtheme_room( &th, l.room[i].feature, last, &r, &title, words,
+                                     sizeof(words) );
+                        if ( title == NULL || title[0] == '\0' || strlen( words ) < 20
+                        ||   ( last && i == l.stairs && strcmp( title, th.title[DTHEME_BOSS] ) ) )
+                        {
+                            snprintf( why, sizeof(why), "%s seed %d floor %d room %d: no words",
+                                      row->tok[k], seed, floor, i );
+                            bad = 1;
+                            break;
+                        }
+                    }
+                }
+            }
+        dtheme_free( &th );
+    }
+    check( !bad && themes >= 5, "every theme reachable and worded across 1000 seeds", why );
+
+    /* The draw: by weight, only the weighted, every one in its turn. */
+    {
+        static const char *const keys[] = { "crypt", "cave", "frost", "ember", "drowned" };
+        int seen[5] = { 0 }, seed, i, never = 0;
+
+        for ( seed = 1; seed <= 5000; seed++ )
+        {
+            int pick = dtheme_pick( t, (uint32_t) seed, keys, 5 );
+
+            if ( pick >= 0 )
+                seen[pick]++;
+        }
+        for ( i = 0; i < 5; i++ )
+            if ( seen[i] < 800 || seen[i] > 1200 )
+                never = 1;
+        check( !never && dtheme_pick( t, 77, keys, 5 ) == dtheme_pick( t, 77, keys, 5 ),
+               "each theme drawn about a fifth of the time, the same for a seed",
+               "uneven or unstable" );
+        dtune_set( t, "themes", "crypt 0", err, sizeof(err) );
+        dtune_set( t, "themes", "frost 0", err, sizeof(err) );
+        dtune_set( t, "themes", "ember 0", err, sizeof(err) );
+        dtune_set( t, "themes", "drowned 0", err, sizeof(err) );
+        for ( seed = 1, never = 0; seed <= 500; seed++ )
+            if ( dtheme_pick( t, (uint32_t) seed, keys, 5 ) != 1 )
+                never = 1;
+        check( !never, "a weight of 0 never comes up", "it did" );
+        check( dtheme_pick( t, 5, keys + 2, 3 ) == -1, "no weighted theme loaded: none", "one" );
+        check( dtheme_pick( t, 5, keys, 2 ) == 1, "a theme the row weighs, among those loaded",
+               "another" );
+    }
+    {
+        DTHEME_TEXT th;
+        const char *mini = "#NAMES\nA\n#OPEN\nB\n#DETAIL\nC c c c c c c c c c c.\n#RACES\nundead\n"
+                           "#KINDS\nghoul wolf\n#NOT\nsnail\n#BOSSNAME\nD\n#EPITHET\nE\n"
+                           "#FEATURES\nentry|a|b\nstairs|a|b\nguard|a|b\nboss|a|b\nvault|a|b\n"
+                           "shrine|a|b\ntrap|a|b\n";
+
+        check( dtheme_parse( &th, mini, err, sizeof(err) ), "a small theme reads", err );
+        check( dtheme_look_fits( &th, "the ghoul" ) && dtheme_look_fits( &th, "A Grey WOLF" )
+               && !dtheme_look_fits( &th, "the ghoul of Platus" )
+               && !dtheme_look_fits( &th, "the wolf snail" ) && !dtheme_look_fits( &th, "a bat" ),
+               "a look fits by #KINDS, never by #NOT or a name", "wrong fit" );
+        dtheme_free( &th );
+        check( !dtheme_parse( &th, "#NAMES\nA\n#FEATURES\nentry|a|b\n", err, sizeof(err) ),
+               "a theme missing a section or a feature is refused", "accepted" );
+        check( !dtheme_parse( &th, "#FEATURES\nporch|a|b\n", err, sizeof(err) ),
+               "an unknown feature is refused", "accepted" );
+        check( dtheme_key_ok( "drowned" ) && !dtheme_key_ok( ".." ) && !dtheme_key_ok( "Cave" )
+               && !dtheme_key_ok( "" ) && !dtheme_key_ok( "abcdefghijklmnop" ),
+               "theme keys are lower-case words", "a bad key passed" );
+    }
+    free( text );
+    free( t );
+}
+
+/* The boss's affixes: as many as its level gives, distinct, by weight. */
+static void test_affixes( void )
+{
+    DUNGEON_TUNING tu;
+    int out[DAFFIX_N], seed, n, i, j, bad = 0, counts[DAFFIX_N] = { 0 };
+    char why[160] = "";
+
+    dtune_builtin( &tu );
+    check( dboss_affix_count( &tu, 5 ) == 1 && dboss_affix_count( &tu, 19 ) == 1
+           && dboss_affix_count( &tu, 20 ) == 2 && dboss_affix_count( &tu, 39 ) == 2
+           && dboss_affix_count( &tu, 40 ) == 3 && dboss_affix_count( &tu, 62 ) == 3,
+           "one affix below 20, two from 20, three from 40", "wrong count" );
+    for ( seed = 1; seed <= 3000 && !bad; seed++ )
+    {
+        int level = 1 + seed % 62;
+
+        n = dboss_affix_roll( &tu, (uint32_t) seed, level, out );
+        if ( n != dboss_affix_count( &tu, level ) )
+            bad = 1;
+        for ( i = 0; i < n; i++ )
+        {
+            if ( out[i] < 0 || out[i] >= DAFFIX_N )
+                bad = 1;
+            else
+                counts[out[i]]++;
+            for ( j = 0; j < i; j++ )
+                if ( out[i] == out[j] )
+                    bad = 1;
+        }
+        if ( bad )
+            snprintf( why, sizeof(why), "seed %d level %d: %d affixes", seed, level, n );
+    }
+    for ( i = 0; i < DAFFIX_N; i++ )
+        if ( counts[i] < 800 )
+            bad = 1;
+    check( !bad, "boss affixes roll distinct, as many as the level gives, all six about evenly",
+           why );
+    {
+        int a[DAFFIX_N], b[DAFFIX_N], na = dboss_affix_roll( &tu, 4242, 45, a );
+        int nb = dboss_affix_roll( &tu, 4242, 45, b );
+
+        check( na == nb && !memcmp( a, b, sizeof(int) * (size_t) na ),
+               "a seed rolls the same affixes", "differ" );
+    }
+    for ( i = 0; i < DAFFIX_N; i++ )
+        tu.affix_weight[i] = 0;
+    tu.affix_weight[DAFFIX_VAMPIRIC] = 1;
+    n = dboss_affix_roll( &tu, 9, 50, out );
+    check( n == 1 && out[0] == DAFFIX_VAMPIRIC, "a weight of 0 never rolls: fewer when "
+           "fewer are weighted", "wrong roll" );
+    check( !strcmp( daffix_name( DAFFIX_FIRE ), "Fire Enchanted" )
+           && !strcmp( daffix_key( DAFFIX_FRENZIED ), "frenzied" ), "the affixes' names",
+           "wrong name" );
+}
+
+static int near( double a, double b )
+{
+    return fabs( a - b ) < 1e-9;
+}
+
+/* Party scaling at 1, 2 and 4, its caps, gear and Hard on top. */
+static void test_party( void )
+{
+    DUNGEON_TUNING tu;
+    double hp, dmg;
+    int ok = 1;
+
+    dtune_builtin( &tu );
+    dscale_enemy( &tu, DROLE_TRASH, 1, 0.0, false, &hp, &dmg );
+    ok &= near( hp, 1.0 ) && near( dmg, 1.0 );
+    dscale_enemy( &tu, DROLE_TRASH, 2, 0.0, false, &hp, &dmg );
+    ok &= near( hp, 1.4 ) && near( dmg, 1.0 );
+    dscale_enemy( &tu, DROLE_TRASH, 4, 0.0, false, &hp, &dmg );
+    ok &= near( hp, 2.2 ) && near( dmg, 1.0 );
+    dscale_enemy( &tu, DROLE_BOSS, 1, 0.0, false, &hp, &dmg );
+    ok &= near( hp, 1.0 ) && near( dmg, 1.0 );
+    dscale_enemy( &tu, DROLE_BOSS, 2, 0.0, false, &hp, &dmg );
+    ok &= near( hp, 1.6 ) && near( dmg, 1.1 );
+    dscale_enemy( &tu, DROLE_MINI, 4, 0.0, false, &hp, &dmg );
+    ok &= near( hp, 2.8 ) && near( dmg, 1.3 );
+    check( ok, "party scaling at 1, 2 and 4", "wrong multiplier" );
+
+    tu.party_cap_hp = 2.5;
+    tu.party_cap_dmg = 1.2;
+    dscale_enemy( &tu, DROLE_BOSS, 4, 0.0, false, &hp, &dmg );
+    check( near( hp, 2.5 ) && near( dmg, 1.2 ), "party scaling held under party.cap", "uncapped" );
+    dscale_enemy( &tu, DROLE_BOSS, 9, 0.0, false, &hp, &dmg );
+    check( near( hp, 2.5 ), "a party past four counts as four", "more" );
+
+    dtune_builtin( &tu );
+    dscale_enemy( &tu, DROLE_BOSS, 4, 1.0, false, &hp, &dmg );
+    ok = near( hp, 2.8 * 1.4 ) && near( dmg, 1.3 * 1.25 );
+    dscale_enemy( &tu, DROLE_TRASH, 2, 0.5, true, &hp, &dmg );
+    ok &= near( hp, 1.4 * 1.2 * 1.4 ) && near( dmg, 1.0 * 1.125 );
+    dscale_enemy( &tu, DROLE_ADD, 1, 3.0, false, &hp, &dmg );   /* g past 1 held at 1 */
+    ok &= near( hp, 1.4 ) && near( dmg, 1.25 );
+    check( ok, "party scaling composed with gear scaling and Hard mode", "wrong product" );
+}
+
+/* The new keys are checked like the old: finite, in range, in order. */
+static void test_phase2a_tuning( const char *path )
+{
+    static const struct { const char *key, *args, *says; } bad[] =
+    {
+        { "party.dmg", "boss inf", "party.dmg" }, { "party.dmg", "trash -0.1", "party.dmg" },
+        { "party.dmg", "boss nan", "party.dmg" }, { "party.cap", "hp 0.5", "party.cap" },
+        { "party.cap", "dmg 1e999", "party.cap" }, { "party.cap", "hp abc", "party.cap" },
+        { "boss.affixes", "count 1 2 7", "boss.affixes" },
+        { "boss.affixes", "count 3 2 1", "boss.affixes" },
+        { "boss.affixes", "levels 1 40 20", "boss.affixes" },
+        { "boss.affixes", "levels 1 20 40.5", "boss.affixes" },
+        { "boss.affix.weight", "fire -1", "boss.affix.weight" },
+        { "boss.affix.weight", "summoner inf", "boss.affix.weight" },
+        { "affix.strong", "dmg 0.5", "affix.strong" }, { "affix.strong", "dmg 9", "affix.strong" },
+        { "affix.stoneskin", "resist 2", "affix.stoneskin" },
+        { "affix.fire", "every 0", "affix.fire" }, { "affix.fire", "burst nan", "affix.fire" },
+        { "affix.vampiric", "heal -1", "affix.vampiric" },
+        { "affix.summoner", "max 9", "affix.summoner" }, { "affix.summoner", "hp 0", "affix.summoner" },
+        { "affix.frenzied", "blows 4", "affix.frenzied" },
+        { "affix.frenzied", "below 101", "affix.frenzied" },
+        { "themes", "crypt -1", "themes" }, { "themes", "cave inf", "themes" },
+        { "themes", "frost nan", "themes" }, { "themes", "drowned 5000", "themes" },
+        { "themes", "ember x", "themes" }, { "themes", "Cave 1", "themes" },
+        { "themes", "lair 1 den", "themes" }, { "themes", "x9 1", "themes" },
+    };
+    static const struct { const char *key, *args; } good[] =
+    {
+        { "party.cap", "hp 1" }, { "boss.affixes", "count 0 0 0" },
+        { "boss.affix.weight", "strong 0" }, { "themes", "crypt 1" },
+        { "themes", "cave 5" }, { "affix.frenzied", "blows 0" }, { "themes", "crypt 0" },
+    };
+    char *text = read_file( path );
+    DTUNE_TABLE *defaults = calloc( 1, sizeof(DTUNE_TABLE) );
+    DTUNE_TABLE *cut = calloc( 1, sizeof(DTUNE_TABLE) );
+    DUNGEON_TUNING tu;
+    char err[256] = "", name[200];
+    size_t i;
+    int refused = 0, kept = 0;
+
+    if ( text == NULL || defaults == NULL || cut == NULL
+    ||   !dtune_parse( defaults, text, err, sizeof(err) ) )
+    {
+        check( 0, "phase 2a's numbers are checked", "no tuning file" );
+        free( text );
+        free( defaults );
+        free( cut );
+        return;
+    }
+    for ( i = 0; i < sizeof(bad) / sizeof(bad[0]); i++ )
+    {
+        memcpy( cut, defaults, sizeof(*cut) );
+        snprintf( name, sizeof(name), "refused: %s %s", bad[i].key, bad[i].args );
+        if ( !dtune_set( cut, bad[i].key, bad[i].args, err, sizeof(err) ) )
+        {
+            check( 0, name, err );
+            continue;
+        }
+        if ( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, bad[i].says ) != NULL )
+            refused++;
+        else
+            check( 0, name, err[0] != '\0' ? err : "accepted" );
+    }
+    for ( i = 0; i < sizeof(good) / sizeof(good[0]); i++ )
+    {
+        memcpy( cut, defaults, sizeof(*cut) );
+        snprintf( name, sizeof(name), "accepted: %s %s", good[i].key, good[i].args );
+        if ( dtune_set( cut, good[i].key, good[i].args, err, sizeof(err) )
+        &&   dtune_validate( cut, &tu, err, sizeof(err) ) )
+            kept++;
+        else
+            check( 0, name, err );
+    }
+    check( refused == (int) ( sizeof(bad) / sizeof(bad[0]) ),
+           "phase 2a's bad keys are refused", "see above" );
+    check( kept == (int) ( sizeof(good) / sizeof(good[0]) ), "phase 2a's keys in range are kept",
+           "see above" );
+    memcpy( cut, defaults, sizeof(*cut) );
+    for ( i = 0; i < 5; i++ )
+    {
+        static const char *const zero[] = { "crypt 0", "cave 0", "frost 0", "ember 0",
+                                            "drowned 0" };
+
+        dtune_set( cut, "themes", zero[i], err, sizeof(err) );
+    }
+    check( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "themes" ) != NULL,
+           "themes with every weight 0 are refused", err );
+    memcpy( cut, defaults, sizeof(*cut) );
+    dtune_remove( cut, "themes" );
+    check( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "themes" ) != NULL,
+           "a missing themes row is refused", err );
+    /* An overrides file from before phase 2a lays over the new defaults. */
+    {
+        DTUNE_TABLE *over = calloc( 1, sizeof(DTUNE_TABLE) ), *eff = calloc( 1, sizeof(DTUNE_TABLE) );
+        char dropped[64];
+
+        dtune_parse( over, "version 4\nparty trash_hp 0.5 boss_hp 0.6 extra_mobs 0.5\n", err,
+                     sizeof(err) );
+        dtune_layer( eff, defaults, over, dropped, sizeof(dropped) );
+        check( dtune_validate( eff, &tu, err, sizeof(err) ) && near( tu.party_trash_hp, 0.5 )
+               && near( tu.party_boss_dmg, 0.1 ), "an older overrides file still lays over", err );
+        free( over );
+        free( eff );
+    }
+    free( text );
+    free( defaults );
+    free( cut );
+}
+
 int main( int argc, char **argv )
 {
     test_layouts();
@@ -431,6 +783,10 @@ int main( int argc, char **argv )
     test_qp();
     test_tuning( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
     test_loot_tuning( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
+    test_themes( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
+    test_affixes();
+    test_party();
+    test_phase2a_tuning( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
     printf( "%d failure%s\n", failures, failures == 1 ? "" : "s" );
     return failures == 0 ? 0 : 1;
 }

@@ -1,0 +1,65 @@
+# The drowned theme (wiki/dungeon-design.md, section 2; phase 2a): a temple
+# the sea took. The format is crypt.dat's. A race of two words is written
+# with an underscore (water_fowl).
+#NAMES
+The Drowned Temple
+The Sunken Halls
+Tidecaller's Grotto
+The Flooded Deep
+Halls beneath the Tide
+#OPEN
+A flooded passage
+A half-sunken colonnade
+A dripping grotto
+A temple hall knee-deep in water
+A collapsed sea cave
+A barnacled stair landing
+A pool-filled chamber
+A narrow water tunnel
+A coral-crusted gallery
+A drowned chapel
+A tidal cistern
+A weed-choked corridor
+#DETAIL
+Cold water swirls about your knees, smelling of salt and rot.
+The walls are crusted with barnacles and pale coral.
+Strands of black weed hang from the ceiling, dripping.
+Somewhere the tide booms against stone, far off and deep.
+Carvings of fish-headed figures line the walls, worn smooth by the water.
+The floor is slick with green slime.
+Small things dart away through the water at your feet.
+A broken statue lies on its side, half sunk in silt.
+The air is damp and heavy, and every sound echoes.
+Shells crunch underfoot among the bones of drowned things.
+The water here is very still and very black.
+A tide line runs along the wall well above your head.
+#RACES
+fish snake lizard saurian undead water_fowl horse
+#KINDS
+triton eel shark squid crab kraken naga serpent scrag koalinth hopoacinth morkoth
+sirene lacedon septopus aboleth froghemoth tadhemoth frog leech whale seahorse
+sea ixitxachitl captain
+#BOSSNAME
+Nereth
+Vaskar
+Mother Brine
+Oszrel
+Ithra
+Corlagh
+#EPITHET
+the Drowned Prophet
+Voice of the Deep Tide
+the Sunken Queen
+Keeper of the Flooded Altar
+the Pale Leviathan
+Lord of the Black Water
+#POSE
+upon a throne of coral and bone
+#FEATURES
+entry|The foot of the flooded stair|The stair you came down has vanished under black water behind you.
+stairs|A stair going down|Worn steps lead down into deeper, colder water.
+guard|A flooded antechamber|A great carved arch opens on a deeper hall beyond the water.
+boss|The drowned sanctum|A throne of coral and bone rises from a black pool at the far end.
+vault|A sealed tide vault|An iron-bound chest sits on a dry ledge above the water.
+shrine|A forgotten shrine|A shrine of pale stone glows faintly above the waterline (DUNGEON SHRINE).
+trap|A flooded corridor|The water here hides sudden drops and sharp stones; tread carefully.

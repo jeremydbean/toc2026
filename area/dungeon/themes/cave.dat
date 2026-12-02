@@ -1,0 +1,66 @@
+# The cave theme (wiki/dungeon-design.md, section 2; phase 2a). The format
+# is crypt.dat's. #NOT keeps out any look with one of its words, so "the
+# giant snail" never stands in for a cave giant.
+#NAMES
+The Hollow Deeps
+Gloomwater Caverns
+The Grey Warrens
+The Echoing Deep
+Rootdeep Caverns
+#OPEN
+A low winding tunnel
+A cave of dripping stone
+A narrow crawlway
+A cavern of broken columns
+A bat-haunted gallery
+A wide grotto
+A cramped side passage
+A chamber of fallen rock
+A glittering crystal pocket
+A muddy stream bank
+A sloping shaft of loose scree
+A den strewn with gnawed bones
+#DETAIL
+Stalactites hang from the ceiling like teeth, dripping slowly.
+The floor is slick with mud and the droppings of bats.
+Somewhere water runs, loud in the dark and never seen.
+Veins of pale quartz catch what little light there is.
+The walls are scored with claw marks, some of them fresh.
+A cold wind breathes out of a crack too narrow to follow.
+Old bones lie in a heap, cracked open for the marrow.
+The ceiling drops so low here that you must stoop.
+Pale fungus glows faintly in the seams of the rock.
+Loose stones shift underfoot, and the sound echoes away.
+A crude fire pit holds ashes that are not quite cold.
+The rock sweats, and the air tastes of iron and earth.
+#RACES
+troll goblin hobgoblin kobold orc bear wolf bat centipede insect snake giant
+#KINDS
+troll goblin hobgoblin kobold orc bear wolf bat centipede spider crawler fisher
+snake viper adder asp rattlesnake giant cyclops golem
+#NOT
+snail leech harmless hornet wasp scorched polar ice glaze whitish fire storm
+#BOSSNAME
+Grath
+Old Mother Skarr
+Ulgo
+Krell
+Bogrot
+Hask
+#EPITHET
+the Bone-Gnawer
+King under the Stone
+the Deep Hunger
+Chief of the Warrens
+the Blind Matriarch
+Lord of the Dripping Dark
+#POSE
+on a heap of gnawed bones
+#FEATURES
+entry|The foot of the scree|The way you came in is a slope of loose stone, too steep to climb back.
+stairs|A shaft going down|A black shaft drops away into deeper caves, with handholds cut in its side.
+guard|A wide cavern|At its far end a tunnel opens on a vast and echoing chamber.
+boss|The great cavern|The roof is lost in darkness, and bones are piled around a crude seat of stone.
+vault|A sealed hoard-hole|A chest sits on a ledge, half buried under a heap of stolen things.
+shrine|A miners' shrine|A cairn of pale stone left by long-dead miners glows faintly here (DUNGEON SHRINE).
+trap|A treacherous passage|The ledge here is undercut and the stones are loose; tread carefully.

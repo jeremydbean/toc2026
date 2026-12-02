@@ -471,7 +471,7 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 
 **Tuning without code: `area/dungeon/tuning.dat`.**
 ```
-version 11
+version 12
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
@@ -528,6 +528,17 @@ aim.base.mage       dagger 100 weapon 0.5
 aim.base.necromancer dagger 100 weapon 0.5
 aim.base.monk       weapon 0 hands 60 arms 40
 aim.power           warrior fly infravision  thief detect_hidden infravision  monk fly detect_hidden  cleric detect_invis fly  mage detect_invis detect_hidden  necromancer infravision detect_invis
+party.dmg         trash 0 boss 0.1
+party.cap         hp 3 dmg 1.5
+boss.affixes      count 1 2 3 levels 1 20 40
+boss.affix.weight strong 1 stoneskin 1 fire 1 vampiric 1 summoner 1 frenzied 1
+affix.strong      dmg 1.3
+affix.stoneskin   ac 4 resist 1
+affix.fire        every 3 burst 0.5
+affix.vampiric    every 2 drain 0.5 heal 1
+affix.summoner    every 4 max 3 hp 0.5
+affix.frenzied    blows 1 below 30
+themes            crypt 1 cave 1 frost 1 ember 1 drowned 1
 ```
 - The `weights.*` rows mirror `CLASS_WEIGHTS` in webadmin/server.py, and a test holds the shipped file equal to it; change both together. Affix weights per class live in `affixes.dat`'s class columns, not here.
 - **`DUNGEON RELOAD`** checks every range and rejects the whole file on any error, keeping the old table. Runs already going keep their table; the reload is logged (who, old and new, each changed key) and goes to WIZINFO.

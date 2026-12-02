@@ -713,6 +713,39 @@ static const DTUNE_FIELD dtune_fields[] =
     TI( "loot.level_offset", "common", 0, 0, 5, 0, level_offset[1] ),
     TI( "loot.level_offset", "magic", 0, 0, 5, 0, level_offset[2] ),
     TI( "loot.level_offset", "rare", 0, 0, 5, 0, level_offset[3] ),
+    /* Phase 2a: party scaling's damage and its caps (new rows, so an
+       overrides file written before them still lays over cleanly). */
+    TD( "party.dmg", "trash", 0, 0, 3, 0, party_trash_dmg ),
+    TD( "party.dmg", "boss", 0, 0, 3, 0.1, party_boss_dmg ),
+    TD( "party.cap", "hp", 0, 1, 10, 3, party_cap_hp ),
+    TD( "party.cap", "dmg", 0, 1, 10, 1.5, party_cap_dmg ),
+    /* The boss's affixes: how many from which level, which, and what each
+       does. */
+    TI( "boss.affixes", "count", 0, 0, DAFFIX_N, 1, boss_affix_count[0] ),
+    TI( "boss.affixes", "count", 1, 0, DAFFIX_N, 2, boss_affix_count[1] ),
+    TI( "boss.affixes", "count", 2, 0, DAFFIX_N, 3, boss_affix_count[2] ),
+    TI( "boss.affixes", "levels", 0, 1, 70, 1, boss_affix_level[0] ),
+    TI( "boss.affixes", "levels", 1, 1, 70, 20, boss_affix_level[1] ),
+    TI( "boss.affixes", "levels", 2, 1, 70, 40, boss_affix_level[2] ),
+    TD( "boss.affix.weight", "strong", 0, 0, 1000, 1, affix_weight[DAFFIX_STRONG] ),
+    TD( "boss.affix.weight", "stoneskin", 0, 0, 1000, 1, affix_weight[DAFFIX_STONESKIN] ),
+    TD( "boss.affix.weight", "fire", 0, 0, 1000, 1, affix_weight[DAFFIX_FIRE] ),
+    TD( "boss.affix.weight", "vampiric", 0, 0, 1000, 1, affix_weight[DAFFIX_VAMPIRIC] ),
+    TD( "boss.affix.weight", "summoner", 0, 0, 1000, 1, affix_weight[DAFFIX_SUMMONER] ),
+    TD( "boss.affix.weight", "frenzied", 0, 0, 1000, 1, affix_weight[DAFFIX_FRENZIED] ),
+    TD( "affix.strong", "dmg", 0, 1, 3, 1.3, affix_strong_dmg ),
+    TI( "affix.stoneskin", "ac", 0, 0, 20, 4, affix_stone_ac ),
+    TI( "affix.stoneskin", "resist", 0, 0, 1, 1, affix_stone_resist ),
+    TI( "affix.fire", "every", 0, 1, 20, 3, affix_fire_every ),
+    TD( "affix.fire", "burst", 0, 0, 5, 0.5, affix_fire_burst ),
+    TI( "affix.vampiric", "every", 0, 1, 20, 2, affix_vamp_every ),
+    TD( "affix.vampiric", "drain", 0, 0, 5, 0.5, affix_vamp_drain ),
+    TD( "affix.vampiric", "heal", 0, 0, 5, 1, affix_vamp_heal ),
+    TI( "affix.summoner", "every", 0, 1, 20, 4, affix_summon_every ),
+    TI( "affix.summoner", "max", 0, 0, 6, 3, affix_summon_max ),
+    TD( "affix.summoner", "hp", 0, 0.05, 5, 0.5, affix_summon_hp ),
+    TI( "affix.frenzied", "blows", 0, 0, 3, 1, affix_frenzy_blows ),
+    TI( "affix.frenzied", "below", 0, 0, 100, 30, affix_frenzy_below ),
 };
 
 #undef TI
@@ -1080,6 +1113,45 @@ static bool dtune_validate_loot( const DTUNE_TABLE *t, char *err, size_t errsz )
 
 #undef DT_WEIGHT_MAX
 
+/* Phase 2a: the themes row, "<key> <weight>" pairs: a key a theme file
+   may have (dtheme_key_ok), a weight from 0 to 1000, and at least one
+   above 0. A theme the row does not name is never chosen. */
+static bool dtune_validate_themes( const DTUNE_TABLE *t, char *err, size_t errsz )
+{
+    const DTUNE_ROW *r = dtune_find( t, "themes" );
+    double v, total = 0.0;
+    int i;
+
+    if ( r == NULL )
+    {
+        snprintf( err, errsz, "themes is missing" );
+        return false;
+    }
+    if ( r->ntok == 0 || r->ntok % 2 != 0 )
+    {
+        snprintf( err, errsz, "themes: a name and a weight for each theme" );
+        return false;
+    }
+    for ( i = 0; i < r->ntok; i += 2 )
+    {
+        if ( !dtheme_key_ok( r->tok[i] ) )
+        {
+            snprintf( err, errsz, "themes: \"%s\" is not a theme's name", r->tok[i] );
+            return false;
+        }
+        if ( !dtune_loot_number( "themes", r->tok[i], r->tok[i + 1], 'd', 0, 1000, &v, err,
+                                 errsz ) )
+            return false;
+        total += v;
+    }
+    if ( total <= 0.0 )
+    {
+        snprintf( err, errsz, "themes: every weight is 0, so no theme could be chosen" );
+        return false;
+    }
+    return true;
+}
+
 bool dtune_validate( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err, size_t errsz )
 {
     DUNGEON_TUNING v;
@@ -1106,7 +1178,9 @@ bool dtune_validate( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err, size_t
             return false;
         }
         num = strtod( word, &end );
-        if ( *end != '\0' || num != num )
+        /* Finite only: "inf", "nan" and an overflow such as 1e999 are not
+           numbers a run may keep (phase 2a; wave B's rows did this). */
+        if ( end == word || *end != '\0' || !isfinite( num ) )
         {
             snprintf( err, errsz, "%s %s: \"%s\" is not a number", f->row,
                       f->field != NULL ? f->field : "", word );
@@ -1141,7 +1215,15 @@ bool dtune_validate( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err, size_t
         snprintf( err, errsz, "trash levels: the lower is above the upper" );
         return false;
     }
-    if ( !dtune_validate_loot( t, err, errsz ) )
+    if ( v.boss_affix_level[0] > v.boss_affix_level[1]
+    ||   v.boss_affix_level[1] > v.boss_affix_level[2]
+    ||   v.boss_affix_count[0] > v.boss_affix_count[1]
+    ||   v.boss_affix_count[1] > v.boss_affix_count[2] )
+    {
+        snprintf( err, errsz, "boss.affixes: the levels and counts must not go down" );
+        return false;
+    }
+    if ( !dtune_validate_loot( t, err, errsz ) || !dtune_validate_themes( t, err, errsz ) )
         return false;
     if ( tu != NULL )
         *tu = v;
@@ -1278,4 +1360,444 @@ bool dtune_put( DTUNE_TABLE *t, const DTUNE_ROW *r )
         return false;
     memcpy( &t->row[t->nrows++], r, sizeof(*r) );
     return true;
+}
+
+/* ======================================== phase 2a: party and bosses */
+
+void dscale_enemy( const DUNGEON_TUNING *tu, int role, int party, double gear, bool hard,
+                   double *hp, double *dmg )
+{
+    bool boss = role == DROLE_MINI || role == DROLE_BOSS;
+    double extra, h, d;
+
+    if ( party < 1 )
+        party = 1;
+    if ( party > 4 )
+        party = 4;
+    if ( !( gear >= 0.0 ) )     /* nan too */
+        gear = 0.0;
+    if ( gear > 1.0 )
+        gear = 1.0;
+    extra = (double) ( party - 1 );
+    /* Party scaling, each held under its cap... */
+    h = 1.0 + ( boss ? tu->party_boss_hp : tu->party_trash_hp ) * extra;
+    d = 1.0 + ( boss ? tu->party_boss_dmg : tu->party_trash_dmg ) * extra;
+    if ( h > tu->party_cap_hp )
+        h = tu->party_cap_hp;
+    if ( d > tu->party_cap_dmg )
+        d = tu->party_cap_dmg;
+    /* ...then the party's gear, then Hard mode, on top (section 2). */
+    h *= 1.0 + tu->gs_hp * gear;
+    d *= 1.0 + tu->gs_dmg * gear;
+    if ( hard )
+        h *= tu->hard_hp;
+    if ( hp != NULL )
+        *hp = h;
+    if ( dmg != NULL )
+        *dmg = d;
+}
+
+static const char *const daffix_keys[DAFFIX_N] =
+    { "strong", "stoneskin", "fire", "vampiric", "summoner", "frenzied" };
+static const char *const daffix_names[DAFFIX_N] =
+    { "Extra Strong", "Stoneskin", "Fire Enchanted", "Vampiric", "Summoner", "Frenzied" };
+
+const char *daffix_key( int affix )
+{
+    return affix >= 0 && affix < DAFFIX_N ? daffix_keys[affix] : "?";
+}
+
+const char *daffix_name( int affix )
+{
+    return affix >= 0 && affix < DAFFIX_N ? daffix_names[affix] : "?";
+}
+
+int dboss_affix_count( const DUNGEON_TUNING *tu, int level )
+{
+    int i, n = 0;
+
+    for ( i = 0; i < 3; i++ )
+        if ( level >= tu->boss_affix_level[i] )
+            n = tu->boss_affix_count[i];
+    return n < 0 ? 0 : n > DAFFIX_N ? DAFFIX_N : n;
+}
+
+int dboss_affix_roll( const DUNGEON_TUNING *tu, uint32_t seed, int level, int out[DAFFIX_N] )
+{
+    double w[DAFFIX_N];
+    int want = dboss_affix_count( tu, level ), got = 0, i;
+    DRNG r;
+
+    drng_seed( &r, seed, DRNG_BOSS, (uint32_t) ( level < 0 ? 0 : level ) );
+    for ( i = 0; i < DAFFIX_N; i++ )
+        w[i] = tu->affix_weight[i] > 0.0 && isfinite( tu->affix_weight[i] )
+             ? tu->affix_weight[i] : 0.0;
+    while ( got < want )
+    {
+        double total = 0.0, x;
+
+        for ( i = 0; i < DAFFIX_N; i++ )
+            total += w[i];
+        if ( total <= 0.0 )
+            break;
+        x = drng_next( &r ) / 4294967296.0 * total;
+        for ( i = 0; i < DAFFIX_N; i++ )
+        {
+            if ( w[i] <= 0.0 )
+                continue;
+            if ( x < w[i] )
+                break;
+            x -= w[i];
+        }
+        if ( i >= DAFFIX_N )                /* rounding past the end */
+            for ( i = DAFFIX_N - 1; i > 0 && w[i] <= 0.0; i-- )
+                ;
+        out[got++] = i;
+        w[i] = 0.0;                         /* each affix once */
+    }
+    return got;
+}
+
+/* ============================================================ themes */
+
+static char *dtheme_dup( const char *s )
+{
+    size_t len = strlen( s );
+    char *d = malloc( len + 1 );
+
+    if ( d != NULL )
+        memcpy( d, s, len + 1 );
+    return d;
+}
+
+static bool dtheme_add( DTHEME_LIST *l, const char *s, bool lower )
+{
+    char *d;
+
+    if ( l->n >= DTHEME_WORDS )
+        return true;            /* a long list keeps its first entries */
+    if ( ( d = dtheme_dup( s ) ) == NULL )
+        return false;
+    if ( lower )
+    {
+        char *c;
+
+        for ( c = d; *c != '\0'; c++ )
+            *c = (char) tolower( (unsigned char) *c );
+    }
+    l->s[l->n++] = d;
+    return true;
+}
+
+static void dtheme_list_free( DTHEME_LIST *l )
+{
+    int i;
+
+    for ( i = 0; i < l->n; i++ )
+        free( l->s[i] );
+    l->n = 0;
+}
+
+void dtheme_free( DTHEME_TEXT *t )
+{
+    int i;
+
+    dtheme_list_free( &t->names );
+    dtheme_list_free( &t->open );
+    dtheme_list_free( &t->detail );
+    dtheme_list_free( &t->races );
+    dtheme_list_free( &t->kinds );
+    dtheme_list_free( &t->nots );
+    dtheme_list_free( &t->bossname );
+    dtheme_list_free( &t->epithet );
+    dtheme_list_free( &t->pose );
+    for ( i = 0; i < DTHEME_KINDS; i++ )
+    {
+        free( t->title[i] );
+        free( t->text[i] );
+        t->title[i] = t->text[i] = NULL;
+    }
+}
+
+static int dtheme_feature_kind( const char *word )
+{
+    static const struct { const char *name; int kind; } kinds[] =
+    {
+        { "entry", DFEAT_ENTRY }, { "stairs", DFEAT_STAIRS }, { "guard", DFEAT_GUARD },
+        { "boss", DTHEME_BOSS }, { "vault", DFEAT_VAULT }, { "shrine", DFEAT_SHRINE },
+        { "trap", DFEAT_TRAP },
+    };
+    size_t i;
+
+    for ( i = 0; i < sizeof(kinds) / sizeof(kinds[0]); i++ )
+        if ( !strcmp( word, kinds[i].name ) )
+            return kinds[i].kind;
+    return -1;
+}
+
+bool dtheme_parse( DTHEME_TEXT *t, const char *text, char *err, size_t errsz )
+{
+    static const struct { const char *name; size_t at; bool words; } sections[] =
+    {
+        { "#NAMES", offsetof(DTHEME_TEXT, names), false },
+        { "#OPEN", offsetof(DTHEME_TEXT, open), false },
+        { "#DETAIL", offsetof(DTHEME_TEXT, detail), false },
+        { "#RACES", offsetof(DTHEME_TEXT, races), true },
+        { "#KINDS", offsetof(DTHEME_TEXT, kinds), true },
+        { "#NOT", offsetof(DTHEME_TEXT, nots), true },
+        { "#BOSSNAME", offsetof(DTHEME_TEXT, bossname), false },
+        { "#EPITHET", offsetof(DTHEME_TEXT, epithet), false },
+        { "#POSE", offsetof(DTHEME_TEXT, pose), false },
+    };
+    const char *line = text;
+    DTHEME_LIST *into = NULL;
+    bool words = false, features = false, ok = true;
+    int lineno = 0, k;
+
+    memset( t, 0, sizeof(*t) );
+    while ( ok && line != NULL && *line != '\0' )
+    {
+        const char *next = strchr( line, '\n' );
+        size_t len = next != NULL ? (size_t) ( next - line ) : strlen( line );
+        char buf[512];
+
+        lineno++;
+        if ( len >= sizeof(buf) )
+        {
+            snprintf( err, errsz, "line %d is too long", lineno );
+            ok = false;
+            break;
+        }
+        memcpy( buf, line, len );
+        buf[len] = '\0';
+        line = next != NULL ? next + 1 : NULL;
+        while ( len > 0 && ( buf[len - 1] == '\r' || buf[len - 1] == ' ' ) )
+            buf[--len] = '\0';
+        if ( len == 0 || ( buf[0] == '#' && buf[1] == ' ' ) )
+            continue;
+        if ( buf[0] == '#' )
+        {
+            size_t i;
+
+            into = NULL;
+            features = !strcmp( buf, "#FEATURES" );
+            for ( i = 0; i < sizeof(sections) / sizeof(sections[0]); i++ )
+                if ( !strcmp( buf, sections[i].name ) )
+                {
+                    into = (DTHEME_LIST *) ( (char *) t + sections[i].at );
+                    words = sections[i].words;
+                }
+            continue;
+        }
+        if ( features )
+        {
+            char *bar1 = strchr( buf, '|' ), *bar2;
+
+            if ( bar1 == NULL || ( bar2 = strchr( bar1 + 1, '|' ) ) == NULL )
+            {
+                snprintf( err, errsz, "line %d: a feature is kind|title|sentence", lineno );
+                ok = false;
+                break;
+            }
+            *bar1++ = '\0';
+            *bar2++ = '\0';
+            if ( ( k = dtheme_feature_kind( buf ) ) < 0 )
+            {
+                snprintf( err, errsz, "line %d: no feature is called %s", lineno, buf );
+                ok = false;
+                break;
+            }
+            if ( t->title[k] == NULL )
+            {
+                t->title[k] = dtheme_dup( bar1 );
+                t->text[k] = dtheme_dup( bar2 );
+                if ( t->title[k] == NULL || t->text[k] == NULL )
+                {
+                    snprintf( err, errsz, "out of memory" );
+                    ok = false;
+                }
+            }
+            continue;
+        }
+        if ( into == NULL )
+            continue;
+        if ( words )
+        {
+            char *w = buf;
+
+            for ( ;; )
+            {
+                char *end;
+
+                while ( *w == ' ' || *w == '\t' )
+                    w++;
+                if ( *w == '\0' )
+                    break;
+                for ( end = w; *end != '\0' && *end != ' ' && *end != '\t'; end++ )
+                    ;
+                if ( *end != '\0' )
+                    *end++ = '\0';
+                if ( !dtheme_add( into, w, true ) )
+                {
+                    snprintf( err, errsz, "out of memory" );
+                    ok = false;
+                    break;
+                }
+                w = end;
+            }
+        }
+        else if ( !dtheme_add( into, buf, false ) )
+        {
+            snprintf( err, errsz, "out of memory" );
+            ok = false;
+        }
+    }
+    if ( ok )
+    {
+        static const struct { const char *name; size_t at; } needed[] =
+        {
+            { "#NAMES", offsetof(DTHEME_TEXT, names) }, { "#OPEN", offsetof(DTHEME_TEXT, open) },
+            { "#DETAIL", offsetof(DTHEME_TEXT, detail) }, { "#RACES", offsetof(DTHEME_TEXT, races) },
+            { "#BOSSNAME", offsetof(DTHEME_TEXT, bossname) },
+            { "#EPITHET", offsetof(DTHEME_TEXT, epithet) },
+        };
+        static const char *const kind_names[DTHEME_KINDS] =
+            { "", "entry", "stairs", "vault", "shrine", "trap", "guard", "boss" };
+        size_t i;
+
+        for ( i = 0; ok && i < sizeof(needed) / sizeof(needed[0]); i++ )
+            if ( ( (const DTHEME_LIST *) ( (const char *) t + needed[i].at ) )->n == 0 )
+            {
+                snprintf( err, errsz, "%s has nothing in it", needed[i].name );
+                ok = false;
+            }
+        for ( k = 1; ok && k < DTHEME_KINDS; k++ )
+            if ( t->title[k] == NULL )
+            {
+                snprintf( err, errsz, "#FEATURES has no %s", kind_names[k] );
+                ok = false;
+            }
+    }
+    if ( !ok )
+    {
+        dtheme_free( t );
+        return false;
+    }
+    if ( err != NULL && errsz > 0 )
+        err[0] = '\0';
+    return true;
+}
+
+void dtheme_room( const DTHEME_TEXT *t, int feature, bool last, DRNG *r, const char **title,
+                  char *text, size_t size )
+{
+    int kind = last && feature == DFEAT_STAIRS ? DTHEME_BOSS : feature, a, b;
+
+    if ( kind < 0 || kind >= DTHEME_KINDS )
+        kind = DFEAT_NONE;
+    /* Two sentences of detail (one when there is only one), then the
+       feature's own: the same draws, in the same order, as wave A's. */
+    a = drng_range( r, 0, t->detail.n - 1 );
+    b = t->detail.n > 1 ? drng_range( r, 0, t->detail.n - 2 ) : a;
+    if ( b >= a && t->detail.n > 1 )
+        b++;
+    *title = kind != DFEAT_NONE && t->title[kind] != NULL
+           ? t->title[kind] : t->open.s[drng_range( r, 0, t->open.n - 1 )];
+    snprintf( text, size, "%s %s %s", t->detail.s[a], a != b ? t->detail.s[b] : "",
+              kind != DFEAT_NONE && t->text[kind] != NULL ? t->text[kind] : "" );
+}
+
+static bool dtheme_word_in( const DTHEME_LIST *l, const char *word )
+{
+    int i;
+
+    for ( i = 0; i < l->n; i++ )
+        if ( !strcmp( l->s[i], word ) )
+            return true;
+    return false;
+}
+
+bool dtheme_look_fits( const DTHEME_TEXT *t, const char *short_descr )
+{
+    const char *s = short_descr;
+    bool kind = t->kinds.n == 0;
+
+    if ( short_descr == NULL || strstr( short_descr, " of " ) != NULL )
+        return false;
+    while ( *s != '\0' )
+    {
+        char word[64];
+        size_t len = 0;
+
+        while ( *s != '\0' && !isalpha( (unsigned char) *s ) )
+            s++;
+        while ( isalpha( (unsigned char) *s ) )
+        {
+            if ( len + 1 < sizeof(word) )
+                word[len++] = (char) tolower( (unsigned char) *s );
+            s++;
+        }
+        word[len] = '\0';
+        if ( len == 0 )
+            continue;
+        if ( dtheme_word_in( &t->nots, word ) )
+            return false;
+        if ( !kind && dtheme_word_in( &t->kinds, word ) )
+            kind = true;
+    }
+    return kind;
+}
+
+bool dtheme_key_ok( const char *key )
+{
+    size_t i;
+
+    if ( key == NULL || key[0] == '\0' || strlen( key ) >= DTHEME_KEY )
+        return false;
+    for ( i = 0; key[i] != '\0'; i++ )
+        if ( key[i] < 'a' || key[i] > 'z' )
+            return false;
+    return true;
+}
+
+int dtheme_pick( const DTUNE_TABLE *t, uint32_t seed, const char *const keys[], int nkeys )
+{
+    const DTUNE_ROW *r = t != NULL ? dtune_find( t, "themes" ) : NULL;
+    double w[64], total = 0.0, x;
+    int i, j;
+    DRNG rng;
+
+    if ( r == NULL || nkeys <= 0 )
+        return -1;
+    if ( nkeys > 64 )
+        nkeys = 64;
+    for ( i = 0; i < nkeys; i++ )
+    {
+        w[i] = 0.0;
+        for ( j = 0; j + 1 < r->ntok; j += 2 )
+            if ( !strcmp( r->tok[j], keys[i] ) )
+            {
+                char *end;
+                double v = strtod( r->tok[j + 1], &end );
+
+                if ( *end == '\0' && isfinite( v ) && v > 0.0 )
+                    w[i] = v;
+                break;
+            }
+        total += w[i];
+    }
+    if ( total <= 0.0 )
+        return -1;
+    drng_seed( &rng, seed, DRNG_THEME, 0 );
+    x = drng_next( &rng ) / 4294967296.0 * total;
+    for ( i = 0; i < nkeys; i++ )
+    {
+        if ( w[i] > 0.0 && x < w[i] )
+            return i;
+        x -= w[i];
+    }
+    for ( i = nkeys - 1; i >= 0; i-- )     /* rounding past the end */
+        if ( w[i] > 0.0 )
+            return i;
+    return -1;
 }

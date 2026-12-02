@@ -7,7 +7,9 @@
 #            table lacks ("ghost", "spider") is read as another race
 # #KINDS     and of those, only a look whose name has one of these words
 #            ("the skeleton", never "a tall tree"); none: any of the races
+# #NOT       and never a look whose name has one of these words
 # #BOSSNAME  the boss's name, and #EPITHET what follows it
+# #POSE      how the boss waits ("Morthal waits here, upon a throne of bone.")
 # #FEATURES  kind|title|the sentence that ends the room's description
 #            kinds: entry stairs boss guard vault shrine trap
 #NAMES
@@ -61,6 +63,8 @@ Keeper of the Drowned
 the Bone Abbess
 Lord of the Low Vaults
 the Unburied
+#POSE
+upon a throne of bone
 #FEATURES
 entry|The foot of the stair|The stair you came down is gone behind you; only stone remains.
 stairs|A stair going down|A narrow stair winds down into deeper dark.

@@ -25,6 +25,8 @@ typedef struct dungeon_rng
 #define DRNG_LAYOUT   1u
 #define DRNG_ENEMIES  2u
 #define DRNG_LOOT     3u
+#define DRNG_BOSS     4u    /* phase 2a: the boss's affixes */
+#define DRNG_THEME    5u    /* phase 2a: the run's theme */
 
 void     drng_seed  ( DRNG *r, uint32_t seed, uint32_t stream, uint32_t floor );
 uint32_t drng_next  ( DRNG *r );
@@ -101,7 +103,9 @@ uint32_t dlayout_hash       ( const DLAYOUT *l );
 double dxp_after_cap ( double offered, double gained, double kill_max,
                        double cap, double taper, double *cut );
 
-/* A dungeon enemy's role. */
+/* A dungeon enemy's role. A summoner's add (phase 2a) is role 0 in a
+   tag that is not 0: it pays nothing, drops nothing, counts for nothing. */
+#define DROLE_ADD    0
 #define DROLE_TRASH  1
 #define DROLE_MINI   2
 #define DROLE_BOSS   3
@@ -173,6 +177,19 @@ typedef struct dungeon_tuning
     int    band_width, band_width_low, band_min_level;
     double gs_hp, gs_dmg, gs_floor, gs_cap;
     int    level_offset[4];     /* junk common magic rare */
+    /* Phase 2a: party scaling's damage and caps, the boss's affixes. */
+    double party_trash_dmg, party_boss_dmg, party_cap_hp, party_cap_dmg;
+    int    boss_affix_count[3], boss_affix_level[3];
+    double affix_weight[6];     /* DAFFIX_ order */
+    double affix_strong_dmg;
+    int    affix_stone_ac, affix_stone_resist;
+    int    affix_fire_every;
+    double affix_fire_burst;
+    int    affix_vamp_every;
+    double affix_vamp_drain, affix_vamp_heal;
+    int    affix_summon_every, affix_summon_max;
+    double affix_summon_hp;
+    int    affix_frenzy_blows, affix_frenzy_below;
 } DUNGEON_TUNING;
 
 /* Reads tuning text (a whole file) into a table. False, with why in err,
@@ -204,5 +221,81 @@ bool     dtune_set      ( DTUNE_TABLE *t, const char *key, const char *args,
 bool     dtune_remove   ( DTUNE_TABLE *t, const char *key );
 /* Puts a row in a table, replacing one of the same key. */
 bool     dtune_put      ( DTUNE_TABLE *t, const DTUNE_ROW *r );
+
+/* ------------------------------------------- phase 2a: party, bosses */
+
+/*
+ * What a floor's creature is scaled by (wiki/dungeon-design.md, section
+ * 2): party scaling (the party/party.dmg rows, each multiplier held under
+ * party.cap), the gear factor g (gearscale, already floored and capped by
+ * the caller) and Hard mode's hit points, multiplied together. `role` is
+ * a DROLE_ value; an add scales as an ordinary creature. `party` is
+ * clamped to 1-4.
+ */
+void   dscale_enemy  ( const DUNGEON_TUNING *tu, int role, int party, double gear,
+                       bool hard, double *hp, double *dmg );
+
+/* The six boss affixes (section 2, "Bosses"), in tuning's order. */
+#define DAFFIX_STRONG    0
+#define DAFFIX_STONESKIN 1
+#define DAFFIX_FIRE      2
+#define DAFFIX_VAMPIRIC  3
+#define DAFFIX_SUMMONER  4
+#define DAFFIX_FRENZIED  5
+#define DAFFIX_N         6
+
+const char *daffix_key  ( int affix );     /* "strong" */
+const char *daffix_name ( int affix );     /* "Extra Strong" */
+/* How many affixes a boss of `level` has: boss.affixes count by levels. */
+int    dboss_affix_count ( const DUNGEON_TUNING *tu, int level );
+/* Rolls a boss's affixes from the run's seed: distinct, drawn by
+   boss.affix.weight (a weight of 0 never rolls), as many as the level
+   gives or as the weights allow. Returns the count; out[] the affixes. */
+int    dboss_affix_roll  ( const DUNGEON_TUNING *tu, uint32_t seed, int level,
+                           int out[DAFFIX_N] );
+
+/* --------------------------------------------------- phase 2a: themes */
+
+/*
+ * A theme file, area/dungeon/themes/<key>.dat (section 2): #NAMES, #OPEN,
+ * #DETAIL, #RACES, #KINDS, #NOT, #BOSSNAME, #EPITHET, #POSE and
+ * #FEATURES. The strings are malloc'd; dtheme_free gives them back.
+ */
+#define DTHEME_WORDS     48
+#define DTHEME_KINDS     8      /* DFEAT_ENTRY .. DFEAT_GUARD, and the boss */
+#define DTHEME_BOSS      7      /* the boss's room, in title[]/text[] */
+#define DTHEME_KEY       16
+
+typedef struct dtheme_list
+{
+    int   n;
+    char *s[DTHEME_WORDS];
+} DTHEME_LIST;
+
+typedef struct dtheme_text
+{
+    DTHEME_LIST names, open, detail, races, kinds, nots, bossname, epithet, pose;
+    char *title[DTHEME_KINDS], *text[DTHEME_KINDS];
+} DTHEME_TEXT;
+
+/* Reads a theme file's text and checks it whole: every section but #KINDS,
+   #NOT and #POSE has an entry, and #FEATURES every kind. False, with why
+   in err, and nothing kept. */
+bool   dtheme_parse     ( DTHEME_TEXT *t, const char *text, char *err, size_t errsz );
+void   dtheme_free      ( DTHEME_TEXT *t );
+/* A room's title and description sentences for its feature, drawing from
+   r as the game does. */
+void   dtheme_room      ( const DTHEME_TEXT *t, int feature, bool last, DRNG *r,
+                          const char **title, char *text, size_t size );
+/* Whether a creature's short description fits the theme: no one in
+   particular (" of "), none of #NOT's words, and one of #KINDS' (any, when
+   the theme has no #KINDS). Whole words, any case. */
+bool   dtheme_look_fits ( const DTHEME_TEXT *t, const char *short_descr );
+/* A key fit for a theme: 1-15 lower-case letters. */
+bool   dtheme_key_ok    ( const char *key );
+/* The run's theme from its seed, by the tuning's themes row: an index into
+   keys[] (the themes loaded), or -1 when none of them has a weight. */
+int    dtheme_pick      ( const DTUNE_TABLE *t, uint32_t seed, const char *const keys[],
+                          int nkeys );
 
 #endif /* DUNGEON_RULES_H */
