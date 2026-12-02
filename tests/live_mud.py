@@ -542,6 +542,9 @@ class LiveMud:
             ignore=shutil.ignore_patterns(
                 "notes.txt", "bugs.txt", "typos.txt", "ideas.txt",
                 "bugs.txt.*", "typos.txt.*", "ideas.txt.*",
+                # A board set aside as malformed is read at a boot that
+                # finds no notes.txt (load_notes), so it is the board too.
+                "notes.txt.*",
                 # A test world must not inherit somebody's benchmark
                 # board, for the same reason it must not inherit notes.
                 "dpsboard.txt", "dpsboard.txt.tmp",

@@ -121,6 +121,7 @@ static NOTE_DATA *bug_reply_post( const char *id, const char *player, const char
     smash_tilde( pnote->text );
     pnote->old_text   = NULL;
     pnote->date_stamp = current_time;
+    pnote->seq        = note_next_seq( );   /* replies queued together share a second */
 
     if ( note_list == NULL )
         note_list = pnote;

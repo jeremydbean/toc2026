@@ -8,6 +8,18 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-02 -- note board: no gap during a repair, same-second notes read
+
+- A damaged notes.txt is copied aside and flushed before a clean board is
+  written to a temp file, flushed and renamed over it, so a crash part way
+  through leaves the original board instead of none. A boot that finds no
+  notes.txt but a `notes.txt.malformed-*` archive reads the newest archive
+  and writes a clean board from it.
+- Each note carries a `Seq` (its place in the posting order) and a reader's
+  cursor is stamp plus seq (`NoteSeq` in the player file), so NOTE READ no
+  longer skips the second of two notes posted in the same second. Old boards
+  and player files load as before.
+
 ### 2026-12-01 -- new abilities, stage 4: Legacy of Past Lives, new psionics, Ascendance
 
 - LEGACY (`src/legacy.c`): each past life (ListRemorts) gives one pick -- an

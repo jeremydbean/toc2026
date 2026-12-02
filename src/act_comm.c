@@ -2397,8 +2397,9 @@ bool save_notes( void )
     FILE *fp;
     NOTE_DATA *pnote;
 
-    /* Written aside and renamed over, so a crash or a full disk part way
-       through keeps the board as it was instead of truncating it. */
+    /* Written aside, flushed to the disk and renamed over, so a crash, a
+       power cut or a full disk part way through keeps the board as it was
+       instead of truncating it. */
     if ( ( fp = fopen( NOTE_FILE ".tmp", "w" ) ) == NULL )
     {
         bug( "save_notes: cannot open " NOTE_FILE ".tmp", 0 );
@@ -2410,12 +2411,53 @@ bool save_notes( void )
         fputs( "Sender  ", fp );  note_put_field( fp, pnote->sender );  fputs( "~\n", fp );
         fputs( "Date    ", fp );  note_put_field( fp, pnote->date );    fputs( "~\n", fp );
         fprintf( fp, "Stamp   %ld\n", (long) pnote->date_stamp );
+        fprintf( fp, "Seq     %ld\n", pnote->seq );
         fputs( "To      ", fp );  note_put_field( fp, pnote->to_list ); fputs( "~\n", fp );
         fputs( "Subject ", fp );  note_put_field( fp, pnote->subject ); fputs( "~\n", fp );
         fputs( "Text\n", fp );    note_put_field( fp, pnote->text );    fputs( "\n~\n\n", fp );
     }
 
-    return temp_file_commit( fp, NOTE_FILE ".tmp", NOTE_FILE );
+    /* Uncertain is renamed into place, only not confirmed on the disk:
+       the board the game reads is this one. */
+    return durable_commit( fp, NOTE_FILE ".tmp", NOTE_FILE ) != DURABLE_FAILED;
+}
+
+/*
+ * The order notes were posted in, and how far a character has read.
+ *
+ * A note's place is (date_stamp, seq): seq numbers every note on the board
+ * in the order it was posted (note_next_seq). The stamp alone is a second,
+ * and two replies queued together are posted in the same one; NOTE READ
+ * moved the reader's cursor to the first one's stamp and the second, no
+ * later, was never shown (review, 2026-12-02). The cursor is
+ * (last_note, last_note_seq) and every check of what is unread -- LIST,
+ * UNREAD, READ, CATCHUP, the login count -- asks note_unread. A cursor
+ * from a player file saved before seq has NOTE_SEQ_ALL: everything up to
+ * and at its stamp is read, as it was.
+ */
+long note_seq_top = 0;
+
+long note_next_seq( void )
+{
+    if ( note_seq_top < LONG_MAX - 1 )
+        note_seq_top++;
+    return note_seq_top;
+}
+
+bool note_unread( const CHAR_DATA *ch, const NOTE_DATA *pnote )
+{
+    if ( pnote->date_stamp != ch->last_note )
+        return pnote->date_stamp > ch->last_note;
+    return pnote->seq > ch->last_note_seq;
+}
+
+/* Read up to and including pnote; never moves the cursor back. */
+void note_mark_read( CHAR_DATA *ch, const NOTE_DATA *pnote )
+{
+    if ( !note_unread( ch, pnote ) )
+        return;
+    ch->last_note     = pnote->date_stamp;
+    ch->last_note_seq = pnote->seq;
 }
 
 /* Take a note off the board and free it. The board is not saved here. */
@@ -2510,6 +2552,7 @@ static void note_start( CHAR_DATA *ch )
     pnote->text       = str_dup( "" );
     pnote->old_text   = NULL;
     pnote->date_stamp = 0;
+    pnote->seq        = 0;              /* given at NOTE SEND */
 
     ch->pnote = pnote;
 }
@@ -2619,7 +2662,7 @@ static void note_list_filtered( CHAR_DATA *ch, int filter, const char *needle )
             continue;
 
         number++;
-        unread = pnote->date_stamp > ch->last_note;
+        unread = note_unread( ch, pnote );
 
         if ( filter == NOTE_FILTER_UNREAD && !unread )
             continue;
@@ -2716,7 +2759,7 @@ void do_note( CHAR_DATA *ch, char *argument )
         count = 0;
         for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
         {
-            if ( is_note_to( ch, pnote ) && pnote->date_stamp > ch->last_note )
+            if ( is_note_to( ch, pnote ) && note_unread( ch, pnote ) )
                 count++;
         }
 
@@ -2726,7 +2769,10 @@ void do_note( CHAR_DATA *ch, char *argument )
             return;
         }
 
-        ch->last_note = current_time;
+        /* Up to the last note on the board, not to the clock: a note
+           posted later in this same second is still new. */
+        for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
+            note_mark_read( ch, pnote );
         snprintf( buf, sizeof(buf),
             "%d note%s marked as read without opening %s.\n\r",
             count, count == 1 ? "" : "s", count == 1 ? "it" : "them" );
@@ -2827,8 +2873,7 @@ void do_note( CHAR_DATA *ch, char *argument )
         {
             for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
             {
-                if ( !is_note_to( ch, pnote )
-                  || pnote->date_stamp <= ch->last_note )
+                if ( !is_note_to( ch, pnote ) || !note_unread( ch, pnote ) )
                     continue;
 
                 snprintf( buf, sizeof(buf),
@@ -2839,7 +2884,7 @@ void do_note( CHAR_DATA *ch, char *argument )
                     pnote->subject ? pnote->subject : "(no subject)" );
                 send_to_char( buf, ch );
                 page_to_char( pnote->text ? pnote->text : "", ch );
-                ch->last_note = pnote->date_stamp;
+                note_mark_read( ch, pnote );
                 return;
             }
 
@@ -2874,8 +2919,7 @@ void do_note( CHAR_DATA *ch, char *argument )
 
             /* Reading the newest note you have seen is what clears the
                unread marker; an older one leaves it alone. */
-            if ( pnote->date_stamp > ch->last_note )
-                ch->last_note = pnote->date_stamp;
+            note_mark_read( ch, pnote );
             return;
         }
 
@@ -3058,6 +3102,7 @@ void do_note( CHAR_DATA *ch, char *argument )
         free_string( pnote->date );
         pnote->date       = str_dup( ctime( &current_time ) );
         pnote->date_stamp = current_time;
+        pnote->seq        = note_next_seq( );
 
         /* ctime leaves a newline on the end, which would break the one
            line per field the file format expects. */
@@ -4002,7 +4047,7 @@ int unread_note_count( CHAR_DATA *ch )
 
     for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
     {
-	if ( is_note_to( ch, pnote ) && pnote->date_stamp > ch->last_note )
+	if ( is_note_to( ch, pnote ) && note_unread( ch, pnote ) )
 	    count++;
     }
 

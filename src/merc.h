@@ -1003,6 +1003,7 @@ struct  note_data
     char * text;
     char * old_text;
     time_t      date_stamp;
+    long        seq;            /* posting order on the board (note_next_seq) */
 };
 
 struct  board_data
@@ -2528,6 +2529,7 @@ struct  char_data
     int                 lines;
     time_t              logon;
     time_t              last_note;
+    long                last_note_seq;  /* with last_note: read up to (stamp, seq) */
     int                 timer;          /* int: a link-dead immortal's idle ticks never stop */
     int                 wait;           /* int: WAIT_STATE takes any int pulse count */
     /* int, not sh_int: a guardian with 36,000 hit points wrapped to a
@@ -3956,6 +3958,13 @@ void    watch_log       ( CHAR_DATA *ch, const char *fmt, ... );
 bool    room_hides_from_log ( ROOM_INDEX_DATA *room );
 bool    save_notes      ( void );
 void    note_unpost     ( NOTE_DATA *pnote );
+/* A note's place is (date_stamp, seq); a cursor's seq of NOTE_SEQ_ALL,
+   from a player file saved before seq, reads everything at its stamp. */
+#define NOTE_SEQ_ALL    LONG_MAX
+extern long note_seq_top;
+long    note_next_seq   ( void );
+bool    note_unread     ( const CHAR_DATA *ch, const NOTE_DATA *pnote );
+void    note_mark_read  ( CHAR_DATA *ch, const NOTE_DATA *pnote );
 int     notes_follow_renames ( void );
 void    check_sex       ( CHAR_DATA *ch);
 void    add_follower    ( CHAR_DATA *ch, CHAR_DATA *master );

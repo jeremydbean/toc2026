@@ -21,6 +21,8 @@
 #include <sys/time.h>
 #include <sys/resource.h>
 #include <unistd.h>
+#include <fcntl.h>
+#include <dirent.h>
 #endif
 
 #include "merc.h"
@@ -2166,6 +2168,7 @@ void load_specials( FILE *fp )
  *     Sender  <name>~
  *     Date    <date>~
  *     Stamp   <seconds>
+ *     Seq     <number>
  *     To      <names>~
  *     Subject <subject>~
  *     Text
@@ -2180,6 +2183,14 @@ void load_specials( FILE *fp )
  * missing a field keeps an empty one. Nothing is dropped, and the boot
  * goes on: when anything had to be mended, the file as it was is kept as
  * notes.txt.malformed-<seconds> and a clean board is written over it.
+ *
+ * Seq (2026-12-02) is the note's place in the order notes were posted,
+ * which Stamp alone could not give: two replies posted in the same second
+ * shared a stamp, and NOTE READ, which moves a cursor of stamps, skipped
+ * the second (note_unread). A board written before it has no Seq lines;
+ * its notes are numbered in board order as they load (notes_number), and
+ * the next save writes them. A binary older than Seq reads the line as a
+ * stray one, drops it and mends the board once; no note or text is lost.
  */
 static char *notes_line_value( const char *line, size_t keyword, bool *mended )
 {
@@ -2310,8 +2321,8 @@ static bool notes_field_line( const char *line, const char *word )
     return end > line + kw && end[-1] == '~';
 }
 
-/* Whether lines[i] begins a whole note header: Sender, Date, Stamp (old
-   boards may lack it), To and Subject, each a field line, then a bare
+/* Whether lines[i] begins a whole note header: Sender, Date, Stamp and
+   Seq (old boards may lack either), To and Subject, each a field line, then a bare
    Text. A note whose "~" was lost ran on into the next one, which was
    read as the first one's text, and its subject and recipients were lost
    (review, 2026-11-30). A text line that merely starts "Sender" or "To"
@@ -2325,6 +2336,8 @@ static bool notes_header_at( char **lines, int count, int i )
         return false;
     i += 2;
     if ( notes_keyword( lines[i], "Stamp", &kw ) )
+        i++;
+    if ( notes_keyword( lines[i], "Seq", &kw ) )
         i++;
     if ( i + 2 >= count || !notes_field_line( lines[i], "To" )
     ||   !notes_field_line( lines[i + 1], "Subject" ) )
@@ -2374,7 +2387,9 @@ static bool notes_read_lines( FILE *fp, char ***lines, int *count, bool *mended 
     return true;
 }
 
-void load_notes( void )
+/* The board at path onto note_list. False when it could not be read at
+   all (then nothing was added, and nothing should be written over it). */
+static bool notes_parse( const char *path, int *notes_read, bool *was_mended )
 {
     FILE *fp;
     char **lines = NULL;
@@ -2384,10 +2399,11 @@ void load_notes( void )
     size_t text_len = 0, text_cap = 0;
     bool in_text = false, mended = false;
     int notes = 0;
-    char buf[MAX_STRING_LENGTH];
 
-    if ( ( fp = fopen( NOTE_FILE, "r" ) ) == NULL )
-        return;
+    *notes_read = 0;
+    *was_mended = false;
+    if ( ( fp = fopen( path, "r" ) ) == NULL )
+        return false;
     if ( !notes_read_lines( fp, &lines, &count, &mended ) )
     {
         /* Out of memory reading it: the board is left on the disk as it
@@ -2397,7 +2413,7 @@ void load_notes( void )
             free( lines[i] );
         free( lines );
         bug( "Load_notes: out of memory reading the board; it is left as it was.", 0 );
-        return;
+        return false;
     }
     fclose( fp );
 
@@ -2464,6 +2480,17 @@ void load_notes( void )
                 mended = true;
             pnote->date_stamp = (time_t) stamp;
         }
+        else if ( notes_keyword( line, "Seq", &kw ) )
+        {
+            long seq = 0;
+
+            if ( !parse_long( line + kw + strspn( line + kw, " \t" ), 1, LONG_MAX - 1, &seq ) )
+            {
+                mended = true;          /* numbered with the unnumbered below */
+                seq = 0;
+            }
+            pnote->seq = seq;
+        }
         else if ( notes_keyword( line, "To", &kw ) )
         {
             free_string( pnote->to_list );
@@ -2504,35 +2531,206 @@ void load_notes( void )
         free( lines[i] );
     free( lines );
     free( text );
+    *notes_read = notes;
+    *was_mended = mended;
+    return true;
+}
+
+/* Every note its place in the posting order. Notes that carry a Seq keep
+   it; the rest -- a board from before Seq, or a bad Seq line -- are
+   numbered after the highest one, in board order, so no two notes ever
+   share one. note_seq_top is where NOTE SEND and the replies go on. */
+static void notes_number( void )
+{
+    NOTE_DATA *pnote;
+    long top = 0;
+
+    for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
+        if ( pnote->seq > top )
+            top = pnote->seq;
+    for ( pnote = note_list; pnote != NULL; pnote = pnote->next )
+        if ( pnote->seq <= 0 )
+            pnote->seq = ++top;
+    note_seq_top = top;
+}
+
+/*
+ * A copy of the board as it was, at aside, flushed to the disk with its
+ * directory entry before anything is written over the board. The copy is
+ * made beside the original, never by moving it: until a whole clean board
+ * is in place, notes.txt stays the board (review, 2026-12-02 -- the old
+ * repair renamed notes.txt away first, and a crash or a full disk before
+ * the clean board was written left a boot with no board at all). aside is
+ * filled with the name used; a name already taken is never overwritten.
+ */
+static bool notes_copy_aside( const char *from, char *aside, size_t aside_size )
+{
+    FILE *in;
+    char block[8192];
+    size_t got;
+    bool ok = true;
+    int fd = -1, attempt;
+
+    if ( ( in = fopen( from, "rb" ) ) == NULL )
+        return false;
+    for ( attempt = 0; attempt < 10 && fd < 0; attempt++ )
+    {
+        if ( attempt == 0 )
+            snprintf( aside, aside_size, "%s.malformed-%ld", from, (long) current_time );
+        else
+            snprintf( aside, aside_size, "%s.malformed-%ld.%d", from, (long) current_time,
+                      attempt );
+        fd = open( aside, O_WRONLY | O_CREAT | O_EXCL, 0644 );
+        if ( fd < 0 && errno != EEXIST )
+            break;
+    }
+    if ( fd < 0 )
+    {
+        int err = errno;
+
+        fclose( in );
+        errno = err;
+        return false;
+    }
+    while ( ok && ( got = fread( block, 1, sizeof(block), in ) ) > 0 )
+    {
+        size_t done = 0;
+
+        while ( done < got )
+        {
+            ssize_t put = write( fd, block + done, got - done );
+
+            if ( put < 0 && errno == EINTR )
+                continue;
+            if ( put <= 0 )
+            {
+                ok = false;
+                break;
+            }
+            done += (size_t) put;
+        }
+    }
+    if ( ferror( in ) )
+        ok = false;
+    fclose( in );
+    if ( ok && ( recovery_fault( "fsync" ) || fsync( fd ) != 0 ) )
+        ok = false;
+    if ( close( fd ) != 0 )
+        ok = false;
+    if ( ok && !durable_dir_sync( aside ) )
+        ok = false;
+    if ( !ok )
+    {
+        int err = errno;
+
+        remove( aside );
+        errno = err;
+    }
+    return ok;
+}
+
+/* The newest notes.txt.malformed-<seconds> in the area directory, in
+   *found; false when there is none. */
+static bool notes_newest_aside( char *found, size_t found_size )
+{
+    DIR *dir;
+    struct dirent *entry;
+    const char *prefix = NOTE_FILE ".malformed-";
+    size_t plen = strlen( prefix );
+    long best = -1;
+
+    found[0] = '\0';
+    if ( ( dir = opendir( "." ) ) == NULL )
+        return false;
+    while ( ( entry = readdir( dir ) ) != NULL )
+    {
+        char *end;
+        long when;
+
+        if ( strncmp( entry->d_name, prefix, plen ) || !isdigit( (unsigned char) entry->d_name[plen] ) )
+            continue;
+        errno = 0;
+        when = strtol( entry->d_name + plen, &end, 10 );
+        if ( errno != 0 || ( *end != '\0' && *end != '.' ) )
+            continue;
+        if ( when > best || ( when == best && strcmp( entry->d_name, found ) > 0 ) )
+        {
+            best = when;
+            toc_strlcpy( found, entry->d_name, found_size );
+        }
+    }
+    closedir( dir );
+    return best >= 0 && found[0] != '\0';
+}
+
+void load_notes( void )
+{
+    int notes = 0;
+    bool mended = false;
+    char buf[MAX_STRING_LENGTH];
+    char aside[MAX_INPUT_LENGTH];
+    struct stat st;
+
+    if ( stat( NOTE_FILE, &st ) != 0 && errno == ENOENT )
+    {
+        /* No board, but a board set aside as malformed: what an older
+           binary left when it stopped between renaming notes.txt away and
+           writing the clean one. NOTE LIST was empty although every note
+           was in the copy. The newest copy is the board: it is read,
+           mended, and a clean board written from it; the copy stays. */
+        if ( !notes_newest_aside( aside, sizeof(aside) ) )
+            return;
+        if ( !notes_parse( aside, &notes, &mended ) )
+            return;
+        notes_number( );
+        if ( save_notes( ) )
+            snprintf( buf, sizeof(buf), "Load_notes: there was no %s, so the board was "
+                      "read from %s (%d note%s), which is kept, and a clean board written.",
+                      NOTE_FILE, aside, notes, notes == 1 ? "" : "s" );
+        else
+            snprintf( buf, sizeof(buf), "Load_notes: there was no %s, so the board was "
+                      "read from %s (%d note%s), but a clean board could not be written; "
+                      "the next boot reads it again.",
+                      NOTE_FILE, aside, notes, notes == 1 ? "" : "s" );
+        log_string( buf );
+        return;
+    }
+
+    if ( !notes_parse( NOTE_FILE, &notes, &mended ) )
+        return;
+    notes_number( );
 
     if ( mended )
     {
-        char aside[MAX_INPUT_LENGTH];
-
-        /* The file as it was is set aside, and a clean board written in
-           its place. A board that cannot be written puts the original
-           back where it was, and the next boot mends it again: never no
-           board, and never a repair reported that did not happen
-           (review, 2026-11-30). */
-        snprintf( aside, sizeof(aside), "%s.malformed-%ld", NOTE_FILE, (long) current_time );
-        if ( rename( NOTE_FILE, aside ) != 0 )
+        /* The file as it was is copied aside and flushed; then a clean
+           board is written to a temp file, flushed, and renamed over
+           notes.txt (save_notes). notes.txt is the board at every moment
+           between: a crash leaves the original, which the next boot mends
+           again. A clean board that cannot be written leaves notes.txt
+           exactly as it was and takes its copy back (review, 2026-11-30,
+           2026-12-02). */
+        if ( !notes_copy_aside( NOTE_FILE, aside, sizeof(aside) ) )
             snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
-                      "but could not set it aside (%s), so it is left as it was.",
+                      "but could not keep a copy of it (%s), so it is left as it was.",
                       NOTE_FILE, notes, notes == 1 ? "" : "s", strerror( errno ) );
-        else if ( save_notes( ) )
-            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
-                      "kept the file as it was in %s and wrote a clean board.",
-                      NOTE_FILE, notes, notes == 1 ? "" : "s", aside );
-        else if ( rename( aside, NOTE_FILE ) == 0 )
-            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
-                      "but the clean board could not be written, so the file is left as "
-                      "it was and the next boot mends it again.",
-                      NOTE_FILE, notes, notes == 1 ? "" : "s" );
         else
-            snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
-                      "but the clean board could not be written and the original could "
-                      "not be put back: it is in %s.",
-                      NOTE_FILE, notes, notes == 1 ? "" : "s", aside );
+        {
+            /* The test of a stop between the copy and the clean board. */
+            if ( recovery_fault( "notes-repair-crash" ) )
+                _exit( 3 );
+            if ( save_notes( ) )
+                snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
+                          "kept the file as it was in %s and wrote a clean board.",
+                          NOTE_FILE, notes, notes == 1 ? "" : "s", aside );
+            else
+            {
+                remove( aside );
+                snprintf( buf, sizeof(buf), "Load_notes: %s was malformed; read %d note%s, "
+                          "but the clean board could not be written, so the file is left as "
+                          "it was and the next boot mends it again.",
+                          NOTE_FILE, notes, notes == 1 ? "" : "s" );
+            }
+        }
         log_string( buf );
     }
 }
@@ -5147,6 +5345,7 @@ void clear_char( CHAR_DATA *ch )
     ch->prompt			= &str_empty[0];
     ch->logon                   = current_time;
     ch->last_note               = 0;
+    ch->last_note_seq           = NOTE_SEQ_ALL;
     ch->lines                   = PAGELEN;
     for (i = 0; i < 4; i++)
 	ch->armor[i]            = 100;

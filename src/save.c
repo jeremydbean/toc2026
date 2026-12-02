@@ -1347,6 +1347,10 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     /* LEGACY's picks and each past life's percentages (legacy.c). */
     legacy_write( ch, fp );
     fprintf( fp, "Note %d\n",	(int)	ch->last_note	);
+    /* Where in that second (note_unread); a binary older than it skips
+       the line. Absent, the cursor reads everything at its stamp. */
+    if ( ch->last_note_seq != NOTE_SEQ_ALL )
+	fprintf( fp, "NoteSeq %ld\n", ch->last_note_seq );
     if ( ch->pcdata->stash_max != STASH_SLOTS_START )
 	fprintf( fp, "StashMax %d\n", ch->pcdata->stash_max );
     /* What CONSIDER has learned of their fighting (act_info.c). */
@@ -5111,6 +5115,7 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
             KEY( "NewSilv",     ch->new_silver,          fread_long( fp ) );
 	    KEYS( "Name",	ch->name );
 	    KEY( "Note",	ch->last_note,		fread_number( fp ) );
+	    KEY( "NoteSeq",	ch->last_note_seq,	fread_long( fp ) );
             KEY( "NoOracle",    ch->pcdata->no_oracle,   fread_number( fp ) );
             KEY( "NumRemorts",  ch->pcdata->num_remorts, fread_number( fp ) );
 	    break;
