@@ -47,6 +47,27 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   the page for the next big update); the cleared id saves as `UpdateSeen`.
   `TOC_UPDATE_ID` overrides it for tests. `tests/test_update_alert.py`.
 
+### 2026-12-02 -- random dungeons, wave A (switched off)
+
+- DUNGEON: random Diablo-style dungeons below the great oak (Hollis Vane's
+  hall, DOWN from the Oak Tree Square then EAST). DUNGEON START/JOIN/
+  LEAVE/RETURN/STATUS/SHRINE for levels 5-59 in groups of 1-4 within the
+  level band; four floors of 20-30 rooms, each made when first reached at
+  the party's level then; a guardian on every floor holds the one-way stair,
+  the boss waits at the bottom; vaults, shrines and trapped corridors. No
+  recall and no PK inside. `src/dungeon.c`, `src/dungeon_rules.c`,
+  `area/dungeon.are`, `area/dungeon/`.
+- Experience mostly from guardians and the boss, at most five levels a run
+  with a smooth taper; quest points at each floor clear (105 a level below
+  50; 50 a floor and 80 the boss at 50+, with a daily cap); twenty
+  achievements in a new Dungeons category.
+- Live tuning: `area/dungeon/tuning.dat` defaults plus the host's
+  `tuning.live.dat` overrides (DUNGEON TUNE SET/SAVE/RESET, DUNGEON RELOAD),
+  backed up by toc-state-sync and never touched by a deploy; every run
+  stamped with the tuning hash in `log/dungeons.tsv`.
+- Shipped switched off: players are told the dungeons are not open yet until
+  staff type DUNGEON ON. Loot, gems, the jeweler and COMPARE are wave B.
+
 ### 2026-12-01 -- new abilities, stage 4: Legacy of Past Lives, new psionics, Ascendance
 
 - LEGACY (`src/legacy.c`): each past life (ListRemorts) gives one pick -- an
