@@ -379,7 +379,17 @@ _CONTEXT_CACHE: Optional[str] = None
 
 # The December 2026 update's reference comes first: it is the newest and the
 # one players ask about most, and the rest may be read in its light.
+# The references written for her come next (places and routes, formulas,
+# progression, Hyrule), then the gear pages and the older player docs. Staff,
+# hosting, recovery, building and design pages are never hers: they name
+# hosts and procedures, not the game a player sees. The dungeon design's
+# player-facing parts are in the update guide.
 _DOC_FILES = ("wiki/oracle-update-dec-2026.md",
+              "wiki/oracle-reference-places.md",
+              "wiki/oracle-reference-mechanics.md",
+              "wiki/oracle-reference-progression.md",
+              "wiki/oracle-reference-hyrule.md",
+              "wiki/gear-guide.md", "wiki/gear-comparison.md",
               "wiki/player-command-reference.md", "wiki/player-guide.md",
               "wiki/psionics.md", "wiki/achievements.md",
               "wiki/game-client-guide.md")
@@ -389,8 +399,8 @@ _DOC_FILES = ("wiki/oracle-update-dec-2026.md",
 # section's overshoot), whatever this is. It is what the answer-cache
 # namespace digests, so it must hold every doc whole -- a correction past a
 # cut would never retire the answers given from the old text. The docs come
-# to about 185K characters; this only stops a runaway file.
-_CONTEXT_MAX_CHARS = 400000
+# to about 310K characters; this only stops a runaway file.
+_CONTEXT_MAX_CHARS = 600000
 
 
 def _doc_files() -> List[Tuple[str, str]]:
@@ -453,11 +463,48 @@ _ABBREV = {"xp": "experience", "exp": "experience", "qp": "quest points",
 def _terms(text: str) -> List[str]:
     text = re.sub(r"[a-z]+", lambda m: _ABBREV.get(m.group(0), m.group(0)),
                   (text or "").lower())
-    return [_stem(w) for w in re.findall(r"[a-z0-9]{3,}", text)
+    # Two-digit numbers count too: "where should I level at 30?" had only
+    # "level" left, and the sections for each band are titled by number.
+    return [_stem(w) for w in re.findall(r"[a-z0-9]{3,}|(?<![a-z0-9])\d\d(?![a-z0-9])", text)
             if w not in _DOC_STOP]
 
 
 _SECTIONS: Optional[List[Dict[str, Any]]] = None
+
+
+_DOC_SKIP_SECTIONS = frozenset((
+    "The Oracle", "Administration", "Client Security", "Game Unavailable",
+    "The Page Loads But The WebSocket Fails", "Admin Unlock Is Rejected",
+    "The Address Refuses The Browser"))
+
+
+def _split_text(text: str, limit: int) -> List[str]:
+    """A section's text in pieces of at most `limit` characters, cut between
+    paragraphs, else between lines, else anywhere. A section is sent cut at
+    _DOC_SECTION_CHARS, so a long one lost its end: a long table's later
+    rows, a guide's last paragraphs. Each piece is ranked on its own."""
+    if len(text) <= limit:
+        return [text]
+    pieces: List[str] = []
+    for sep in ("\n\n", "\n"):
+        pieces = []
+        current = ""
+        ok = True
+        for chunk in text.split(sep):
+            if len(chunk) > limit:
+                ok = False
+                break
+            joined = current + sep + chunk if current else chunk
+            if len(joined) <= limit:
+                current = joined
+            else:
+                pieces.append(current)
+                current = chunk
+        if ok:
+            if current:
+                pieces.append(current)
+            return [p.strip() for p in pieces if p.strip()]
+    return [text[i:i + limit] for i in range(0, len(text), limit)]
 
 
 def _doc_sections() -> List[Dict[str, Any]]:
@@ -473,12 +520,18 @@ def _doc_sections() -> List[Dict[str, Any]]:
         def flush() -> None:
             text = "\n".join(body).strip()
             # Her own page describes what she can see -- "wearing", "right
-            # now" -- and would win every lookup question while saying nothing.
-            if text and not (heads and heads[-1] == "The Oracle"):
+            # now" -- and would win every lookup question while saying
+            # nothing; the client guide's staff sections name the host, its
+            # services and the admin token's home, which are no player's.
+            if text and not (heads and heads[-1] in _DOC_SKIP_SECTIONS):
                 title = " > ".join(h for h in heads if h)
-                rec = term_counts(text, title)
-                rec.update({"title": title, "text": text})
-                sections.append(rec)
+                parts = _split_text(text, _DOC_SECTION_CHARS)
+                for n, part in enumerate(parts, 1):
+                    name = title if len(parts) == 1 else "%s (part %d of %d)" % (
+                        title, n, len(parts))
+                    rec = term_counts(part, name)
+                    rec.update({"title": name, "text": part})
+                    sections.append(rec)
 
         in_code = False
         for line in doc.splitlines():

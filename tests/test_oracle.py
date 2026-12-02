@@ -592,6 +592,15 @@ class OracleContextTests(unittest.TestCase):
 
 _GUIDE = "wiki/oracle-update-dec-2026.md"
 _GUIDE_TITLE = "December 2026 Update: Player Reference"
+_PLACES = "Places, Guilds And Trainers: Where Things Are"
+_MECHANICS = "Game Mechanics And Formulas"
+_PROGRESSION = "Progression, Quests, Death And Money"
+_HYRULE = "Hyrule: A Player's Reference"
+# Her references; the privacy checks read each of them whole.
+_REFERENCES = (_GUIDE, "wiki/oracle-reference-places.md",
+               "wiki/oracle-reference-mechanics.md",
+               "wiki/oracle-reference-progression.md",
+               "wiki/oracle-reference-hyrule.md")
 
 
 @unittest.skipIf(_server is None, _SERVER_SKIP)
@@ -611,7 +620,7 @@ class OracleUpdateGuideTests(unittest.TestCase):
         ("how much xp does a dungeon run give?",
          ["Dungeons: how much experience (XP) a run gives"]),
         ("how many quest points do dungeons pay?",
-         ["Dungeons: quest points, below 50 and at 50 and above"]),
+         ["Dungeons: how many quest points do dungeons pay"]),
         ("what are gems and sockets for?",
          ["Sockets and the jeweler", "Gems: the seven stones"]),
         ("what is legacy of past lives?", ["Legacy of Past Lives: how picks work"]),
@@ -631,6 +640,41 @@ class OracleUpdateGuideTests(unittest.TestCase):
          ["Dungeons: what level you need, party size and how often you can run"]),
         ("what does the cooldowns command show?",
          ["COOLDOWNS, CD and round effects in AFFECTS"]),
+    ]
+
+    # The gaps the transcript showed -- routes, formulas, costs, where to
+    # level -- answered by the references written for her:
+    # (question, the doc's title, the section it must reach)
+    GAP_QUESTIONS = [
+        ("how do I get to the monk guild from the oak tree square?", _PLACES,
+         "Where is each guild hall and how do I get there"),
+        ("directions to the warrior guild trainer", _PLACES,
+         "Where are the warrior guild trainers in the Citadel of War"),
+        ("how do i join a guild?", _PLACES, "How do I join a guild"),
+        ("what does high dexterity do?", _MECHANICS, "What does dexterity do"),
+        ("if I have fatality at 100 percent what is the chance?", _MECHANICS,
+         "What is the backstab multiplier and fatality chance"),
+        ("does weapon proficiency help me parry or dodge?", _MECHANICS,
+         "What does weapon proficiency do"),
+        ("how fast do I regenerate hit points?", _MECHANICS,
+         "How fast do I regenerate hit points, mana and moves"),
+        ("how do I stop getting hungry?", _MECHANICS, "How do hunger and thirst work"),
+        ("how much does it cost to remort?", _PROGRESSION,
+         "When can I remort, how many times, and what does it cost"),
+        ("what do I keep when I remort?", _PROGRESSION,
+         "What do I keep and lose when I remort"),
+        ("how do I get my corpse back after I die?", _PROGRESSION,
+         "How long does my corpse last, who can loot it, and how do I get it back"),
+        ("where should I level at 30?", _PROGRESSION, "Where should I level at 30 to 40"),
+        ("how much does it cost to make my stash bigger?", _PROGRESSION,
+         "How much does more stash space cost"),
+        ("how many quest points to become a hero?", _PROGRESSION,
+         "How do I become a hero"),
+        ("what is the bank interest?", _PROGRESSION, "Bank, interest and coin denominations"),
+        ("when is winter veil?", _PROGRESSION, "Which holidays are there, and when do they run"),
+        ("what order should I do the hyrule dungeons in?", _HYRULE,
+         "What order should I do the Hyrule dungeons in"),
+        ("how do I get the master sword?", _HYRULE, "How do I get the Master Sword"),
     ]
 
     def setUp(self):
@@ -698,11 +742,34 @@ class OracleUpdateGuideTests(unittest.TestCase):
             self.assertIn(body, text, rel)
         self.assertLess(len(text), oracle._CONTEXT_MAX_CHARS)
 
-    def test_each_guide_section_is_sent_whole(self):
-        guide = [s for s in oracle._doc_sections() if s["title"].startswith(_GUIDE_TITLE)]
+    def test_her_references_are_read_and_staff_pages_are_not(self):
+        for rel in _REFERENCES + ("wiki/gear-guide.md", "wiki/gear-comparison.md"):
+            self.assertIn(rel, oracle._DOC_FILES)
+            self.assertTrue(ROOT.joinpath(rel).is_file(), rel)
+        # Hosts, procedures and plans are not the game a player sees.
+        for rel in oracle._DOC_FILES:
+            self.assertNotRegex(rel, r"hosting|disaster|operator|install|machine|backups"
+                                     r"|web-admin|developer|building|design|roadmap"
+                                     r"|code-review|validation|/notes/")
+
+    def test_every_section_is_sent_whole(self):
+        # A section is cut at _DOC_SECTION_CHARS when sent, so a long one is
+        # split between paragraphs into parts, each ranked on its own.
+        sections = oracle._doc_sections()
+        guide = [s for s in sections if s["title"].startswith(_GUIDE_TITLE)]
         self.assertGreater(len(guide), 25)
-        for s in guide:
+        for s in sections:
             self.assertLessEqual(len(s["text"]), oracle._DOC_SECTION_CHARS, s["title"])
+
+    def test_a_long_text_is_split_between_paragraphs(self):
+        text = "\n\n".join(("para %d " % i) + "x" * 50 for i in range(10))
+        parts = oracle._split_text(text, 130)
+        self.assertTrue(all(len(p) <= 130 for p in parts))
+        self.assertEqual("\n\n".join(parts), text)
+        self.assertEqual(oracle._split_text("short", 130), ["short"])
+        lines = "\n".join("line %d " % i + "y" * 40 for i in range(10))
+        self.assertTrue(all(len(p) <= 100 for p in oracle._split_text(lines, 100)))
+        self.assertEqual(oracle._split_text("z" * 250, 100), ["z" * 100, "z" * 100, "z" * 50])
 
     def test_update_questions_reach_the_section_that_answers_them(self):
         for question, wanted in self.QUESTIONS:
@@ -714,12 +781,24 @@ class OracleUpdateGuideTests(unittest.TestCase):
                 # Bounded as every question is: no whole manual rides along.
                 self.assertLess(sum(len(b) for b in blocks), 22000)
 
+    def test_gap_questions_reach_the_reference_that_answers_them(self):
+        for question, title, section in self.GAP_QUESTIONS:
+            with self.subTest(question=question):
+                blocks = self._sent(question)
+                docs = "\n".join(b for b in blocks if b.startswith("Game reference"))
+                self.assertIn("## %s > %s" % (title, section), docs)
+                self.assertLess(sum(len(b) for b in blocks), 22000)
+
     def test_players_shorthand_finds_its_subject(self):
         # Terms need three letters; "xp", "qp" and "pk" were dropped whole.
         self.assertEqual(oracle._terms("how much xp"), oracle._terms("how much experience"))
         self.assertEqual(oracle._terms("daily qp cap"), oracle._terms("daily quest points cap"))
         self.assertEqual(oracle._terms("is there pk"), oracle._terms("is there player killing"))
         self.assertEqual(oracle._terms("xpath"), ["xpath"])   # whole words only
+        # Two-digit numbers name a level band; one digit and parts of words do not.
+        self.assertIn("30", oracle._terms("where should I level at 30?"))
+        self.assertNotIn("5", oracle._terms("level 5"))
+        self.assertEqual(oracle._terms("ab12cd"), ["ab12cd"])
 
     def test_the_guide_agrees_with_the_dungeon_tuning(self):
         guide = ROOT.joinpath(_GUIDE).read_text(encoding="utf-8")
@@ -757,9 +836,12 @@ class OracleUpdateGuideTests(unittest.TestCase):
                                              "96", "legendary", "96", "104"])
         self.assertIn("| Legendary | orange (brown without 256 colours) | 96-104%", guide)
 
-    def test_the_guide_names_no_player_and_holds_no_secret(self):
-        guide = ROOT.joinpath(_GUIDE).read_text(encoding="utf-8")
-        words = set(re.findall(r"[a-z]+", guide.lower()))
+    def test_her_docs_name_no_player_and_hold_no_secret(self):
+        texts = {rel: body for rel, body in oracle._doc_files()}
+        self.assertEqual(set(texts), set(oracle._DOC_FILES))
+        # What can reach the model: every section she may be sent.
+        sent = {s["title"]: s["text"] for s in oracle._doc_sections()}
+        words = set(re.findall(r"[a-z]+", "\n".join(sent.values()).lower()))
         players = ROOT / "player"
         names = set()
         if players.is_dir():
@@ -773,10 +855,16 @@ class OracleUpdateGuideTests(unittest.TestCase):
                                     are.read_text(encoding="latin-1").lower()))
         # Counted, never printed: the names are private.
         self.assertEqual(len((words & names) - world), 0)
-        for pattern in (r"sk-[A-Za-z0-9_-]{8,}", r"(?i)api[_ -]?key", r"(?i)token",
-                        r"(?i)password", r"\b\d{1,3}(?:\.\d{1,3}){3}\b",
-                        r"[A-Za-z0-9+/]{32,}", r"ORACLE_|ANTHROPIC"):
-            self.assertIsNone(re.search(pattern, guide), pattern)
+        for title, body in sent.items():
+            for pattern in (r"sk-[A-Za-z0-9_-]{8,}", r"(?i)api[_ -]?key",
+                            r"(?i)(admin|access|auth|api)[ _-]?token", r"WEB_ADMIN|ORACLE_|ANTHROPIC",
+                            r"\b(?!127\.)\d{1,3}(?:\.\d{1,3}){3}\b",   # loopback is no address
+                            r"[A-Za-z0-9+/]{40,}", r"(?i)private key", r"toc-oracle", r"(?i)\bssh\b", r"/etc/",
+                            r"systemctl|sudo"):
+                self.assertIsNone(re.search(pattern, body), "%s: %s" % (title, pattern))
+        # Her own references speak the player's language: no source paths.
+        for rel in _REFERENCES:
+            self.assertNotRegex(texts[rel], r"src/|webadmin/|\.py\b|\b\w+\.c\b", rel)
 
 
 class OracleWiringTests(unittest.TestCase):

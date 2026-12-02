@@ -423,7 +423,7 @@ gains nothing extra. Most of it comes from guardians and the boss.
 - At level 50 you earn no experience (as anywhere at 50), nor at the highest
   level your remorts allow (54 plus remorts).
 
-## Dungeons: quest points, below 50 and at 50 and above
+## Dungeons: how many quest points do dungeons pay, below 50 and at 50 and above
 
 A floor is cleared when its guardian is dead and three in four of its
 creatures are. Clearing pays quest points to each member:
@@ -525,6 +525,35 @@ epic every 3 to 4 runs and a legendary about every 14 runs.
   and its history (who found it, where, and the class it was made for).
 - Dungeon pieces take no enchantment. Shops pay little for them, and refuse a
   piece with stones in it: UNSOCKET first.
+
+## What the words in a dungeon item's name mean
+
+Magic and better pieces are named for what they carry. The standard amount
+of each grows with the item's level, from the first figure at level 1 to the
+second at level 59; magic pieces roll about 60% of it, rare 80%, epic 90%,
+legendary 95-100%, and a piece is then trimmed to stay under its quality's
+ceiling. Which words turn up depends on the class the piece was made for.
+
+| Word | Gives | Level 1 to 59 |
+|---|---|---|
+| Grim, of Draga | damroll | 1 to 6 |
+| Keen | hitroll | 1 to 6 |
+| of Valhalla | hitroll and damroll | 1 to 4 |
+| of the Hawk | dexterity and hitroll | 1 to 3 |
+| Stout, of the Oak | hit points | 5 to 60 |
+| Arcane, of Elestair | mana | 5 to 60 |
+| of Devota | wisdom and mana | 1 to 30 |
+| Warding (armour only) | armour class | 2 to 20 |
+| of Breas (armour only) | hit points and armour | 3 to 30 |
+| Lucky, of Branani | saving throws | 1 to 6 |
+| of the Bear / Fox / Owl / Sage / Ox | str / dex / wis / int / con | 1 to 3 |
+| of the Boar | strength and constitution | 1 to 2 |
+| of Mahn-Tor / the Abyss / the Wastes (weapons) | frost / vampiric / flaming | a weapon flag |
+| Superior, Champion's | nothing: a word of quality | |
+
+Junk pieces carry words like Battleworn, Rusted or Cracked, common ones Fine
+or Sturdy. Rare pieces get a two-part name (Emberfang, Doomgrasp), epics such
+a name and "of" a place or god, and legendaries a name of their own.
 
 ## Gems: the seven stones, grades and each class's signature gem
 

@@ -699,7 +699,7 @@ convert
 
 If the denomination is omitted, `deposit` and `withdraw` use platinum. The bank
 stores exact copper value, charges no transaction fee, and saves successful
-deposits and withdrawals immediately. Balances of at least 1 platinum earn 1%
+deposits and withdrawals immediately. Balances of at least 1 platinum earn 0.25%
 per real day while the character is in the game, with at most seven elapsed
 days paid in one catch-up. `convert` exchanges carried value upward into the
 fewest practical coins.
