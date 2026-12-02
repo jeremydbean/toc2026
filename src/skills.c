@@ -329,12 +329,51 @@ void do_gain(CHAR_DATA *ch, char *argument)
    and hid the hero abilities (review, 2026-12-01); a staff-only row at 60
    or more stays out. */
 #define SKILL_LIST_LEVELS   LEVEL_IMMORTAL
+/* One more list after the levels: what a full-kit immortal holds that no
+   class learns below 60 (staff rows). */
+#define SKILL_LIST_SLOTS    ( SKILL_LIST_LEVELS + 1 )
+
+/* Where sn is listed for ch, or -1 to leave it out. Their class's level
+   for it (or a LEGACY pick's); for an immortal with the full kit
+   (has_full_kit), whose class may learn almost none of what they hold,
+   the lowest level any class has it at, and the last list for rows no
+   class learns below 60 -- SPELLS showed a level-70 immortal only
+   RESURRECTION (2026-12-02). Effect-only rows (petrify) stay out. */
+static int skill_list_slot( CHAR_DATA *ch, int sn )
+{
+    int lev = class_skill_level( ch, sn );
+    int cl, best = -1;
+
+    if ( lev >= 0 && lev < SKILL_LIST_LEVELS )
+        return lev;
+    if ( !has_full_kit( ch ) || !full_kit_skill( sn ) )
+        return -1;
+    for ( cl = 0; cl < MAX_CLASS; cl++ )
+    {
+        int l = skill_table[sn].skill_level[cl];
+
+        if ( l >= 0 && ( best < 0 || l < best ) )
+            best = l;
+    }
+    if ( best < 0 )
+        return -1;
+    return best < SKILL_LIST_LEVELS ? best : SKILL_LIST_LEVELS;
+}
+
+/* The heading of list slot lev. */
+static void skill_list_head( char *out, size_t size, int lev, const char *buf )
+{
+    if ( lev >= SKILL_LIST_LEVELS )
+        snprintf( out, size, "\n\rStaff:    %.4000s", buf );
+    else
+        snprintf( out, size, "\n\rLevel %2d: %.4000s", lev, buf );
+}
 
 void do_spells(CHAR_DATA *ch, char *argument)
 {
     UNUSED_PARAM(argument);
-    char spell_list[SKILL_LIST_LEVELS][MAX_STRING_LENGTH];
-    char spell_columns[SKILL_LIST_LEVELS];
+    char spell_list[SKILL_LIST_SLOTS][MAX_STRING_LENGTH];
+    char spell_columns[SKILL_LIST_SLOTS];
     int sn,lev,mana;
     bool found = false;
     char buf[MAX_STRING_LENGTH];
@@ -343,7 +382,7 @@ void do_spells(CHAR_DATA *ch, char *argument)
       return;
 
     /* initilize data */
-    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
+    for (lev = 0; lev < SKILL_LIST_SLOTS; lev++)
     {
 	spell_columns[lev] = 0;
 	spell_list[lev][0] = '\0';
@@ -354,28 +393,27 @@ void do_spells(CHAR_DATA *ch, char *argument)
       if (skill_table[sn].name == NULL)
 	break;
 
-      if (class_skill_level( ch, sn ) < SKILL_LIST_LEVELS &&
-	  skill_table[sn].spell_fun != spell_null &&
+      if (skill_table[sn].spell_fun != spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
-	lev = class_skill_level( ch, sn );
+	lev = skill_list_slot( ch, sn );
 	/* The lists are indexed by level: a row with no level for this class
 	   (petrify's -1) wrote before the array -- SKILLS aborted the game
 	   for an immortal holding every skill (2026-12-01). */
-	if ( lev < 0 || lev >= SKILL_LIST_LEVELS )
+	if ( lev < 0 || lev >= SKILL_LIST_SLOTS )
 	    continue;
 	found = true;
-	if (ch->level < lev)
+	if (!skill_level_reached( ch, sn ))
           snprintf(buf, sizeof(buf), "%-18s  n/a      ", skill_table[sn].name);
         else
         {
           mana = UMAX(skill_table[sn].min_mana,
-                      100/(2 + ch->level - lev));
+                      100/(2 + UMAX( 0, ch->level - lev )));
           snprintf(buf, sizeof(buf), "%-18s  %3d mana  ",skill_table[sn].name,mana);
         }
 
         if (spell_list[lev][0] == '\0')
-          snprintf(spell_list[lev], sizeof(spell_list[lev]), "\n\rLevel %2d: %.4000s",lev,buf);
+          skill_list_head(spell_list[lev], sizeof(spell_list[lev]), lev, buf);
         else /* append */
         {
           if ( ++spell_columns[lev] % 2 == 0)
@@ -393,7 +431,7 @@ void do_spells(CHAR_DATA *ch, char *argument)
       return;
     }
 
-    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
+    for (lev = 0; lev < SKILL_LIST_SLOTS; lev++)
       if (spell_list[lev][0] != '\0') {
 	 if(ch->lines)
 	   page_to_char(spell_list[lev],ch);
@@ -407,8 +445,8 @@ void do_spells(CHAR_DATA *ch, char *argument)
 void do_skills(CHAR_DATA *ch, char *argument)
 {
     UNUSED_PARAM(argument);
-    char skill_list[SKILL_LIST_LEVELS][MAX_STRING_LENGTH];
-    char skill_columns[SKILL_LIST_LEVELS];
+    char skill_list[SKILL_LIST_SLOTS][MAX_STRING_LENGTH];
+    char skill_columns[SKILL_LIST_SLOTS];
     int sn,lev;
     bool found = false;
     char buf[MAX_STRING_LENGTH];
@@ -417,7 +455,7 @@ void do_skills(CHAR_DATA *ch, char *argument)
       return;
 
     /* initilize data */
-    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
+    for (lev = 0; lev < SKILL_LIST_SLOTS; lev++)
     {
 	skill_columns[lev] = 0;
 	skill_list[lev][0] = '\0';
@@ -429,25 +467,24 @@ void do_skills(CHAR_DATA *ch, char *argument)
 	break;
 
 
-      if (class_skill_level( ch, sn ) < SKILL_LIST_LEVELS &&
-	  skill_table[sn].spell_fun == spell_null &&
+      if (skill_table[sn].spell_fun == spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
-	lev = class_skill_level( ch, sn );
+	lev = skill_list_slot( ch, sn );
 	/* The lists are indexed by level: a row with no level for this class
 	   (petrify's -1) wrote before the array -- SKILLS aborted the game
 	   for an immortal holding every skill (2026-12-01). */
-	if ( lev < 0 || lev >= SKILL_LIST_LEVELS )
+	if ( lev < 0 || lev >= SKILL_LIST_SLOTS )
 	    continue;
 	found = true;
-        if (ch->level < lev)
+        if (!skill_level_reached( ch, sn ))
           snprintf(buf, sizeof(buf), "%-18s n/a      ", skill_table[sn].name);
         else
           snprintf(buf, sizeof(buf), "%-18s %3d%%      ",skill_table[sn].name,
                                          ch->pcdata->learned[sn]);
 
         if (skill_list[lev][0] == '\0')
-          snprintf(skill_list[lev], sizeof(skill_list[lev]), "\n\rLevel %2d: %.4000s",lev,buf);
+          skill_list_head(skill_list[lev], sizeof(skill_list[lev]), lev, buf);
         else /* append */
         {
           if ( ++skill_columns[lev] % 2 == 0)
@@ -465,7 +502,7 @@ void do_skills(CHAR_DATA *ch, char *argument)
       return;
     }
 
-    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
+    for (lev = 0; lev < SKILL_LIST_SLOTS; lev++)
       if (skill_list[lev][0] != '\0')
 	send_to_char(skill_list[lev],ch);
     send_to_char("\n\r",ch);

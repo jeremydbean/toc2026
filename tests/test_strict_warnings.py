@@ -127,6 +127,12 @@ class StrictWarningTests(unittest.TestCase):
         kinds = Counter(m.group(0) for line in warnings
                         for m in [re.search(r"\[-W[^\]]+\]", line)] if m)
         self.assertEqual(failed, [], "files that did not compile")
+        # The first line of a failure is all CI's annotation shows, and a
+        # list diff cut the warning to "src/du[117 chars]s=]" (2026-12-02):
+        # name each warning there, path trimmed to src/.
+        if warnings:
+            self.fail("%d warning(s): %s" % (len(warnings), " | ".join(
+                "src/" + w.split("/src/", 1)[-1] for w in warnings[:6])))
         self.assertEqual(
             warnings, [],
             "%d warning(s) under %s, by kind %s; first ones:\n%s"

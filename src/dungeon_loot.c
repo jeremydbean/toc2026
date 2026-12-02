@@ -1772,7 +1772,7 @@ static void dl_history_write( OBJ_DATA *obj, const char *finder, int cls,
                               const char *lore, const char *keywords )
 {
     EXTRA_DESCR_DATA *ed;
-    char text[MAX_STRING_LENGTH], when[32], line[256];
+    char text[MAX_STRING_LENGTH], when[32], line[MAX_STRING_LENGTH];
     struct tm *tm = localtime( &current_time );
 
     if ( tm == NULL || strftime( when, sizeof(when), "%Y-%m-%d", tm ) == 0 )

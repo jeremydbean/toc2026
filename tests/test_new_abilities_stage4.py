@@ -550,9 +550,13 @@ class ReviewSourceTests(unittest.TestCase):
         for fn in ("void do_spells(", "void do_skills("):
             # Stage 3a's final form: the level read through class_skill_level
             # and anything outside 0..58 skipped before it indexes a column.
+            # Since 2026-12-02 through skill_list_slot, which starts from
+            # class_skill_level and adds the full kit's lists.
             code = body(skills, fn)
-            self.assertIn("lev = class_skill_level( ch, sn );", code)
-            self.assertIn("if ( lev < 0 || lev >= SKILL_LIST_LEVELS )", code)
+            self.assertIn("lev = skill_list_slot( ch, sn );", code)
+            self.assertIn("if ( lev < 0 || lev >= SKILL_LIST_SLOTS )", code)
+            self.assertIn("int lev = class_skill_level( ch, sn );",
+                          body(skills, "static int skill_list_slot("))
 
     def test_a_kept_ability_never_starts_below_twenty(self) -> None:
         pct = body(legacy(), "static int legacy_percent(")

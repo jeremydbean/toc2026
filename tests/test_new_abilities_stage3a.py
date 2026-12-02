@@ -313,7 +313,8 @@ class ReviewFixTests(unittest.TestCase):
         for fn in ("void do_spells(", "void do_skills("):
             code = body(skills, fn)
             self.assertNotIn("LEVEL_HERO1", code)
-            self.assertIn("if ( lev < 0 || lev >= SKILL_LIST_LEVELS )", code)
+            # The full kit's extra list slot sits after the levels (2026-12-02).
+            self.assertIn("if ( lev < 0 || lev >= SKILL_LIST_SLOTS )", code)
 
     def test_karma_and_hymn_read_the_bearers_level(self) -> None:
         text = hero()

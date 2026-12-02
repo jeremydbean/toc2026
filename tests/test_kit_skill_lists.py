@@ -27,7 +27,13 @@ class SourceTests(unittest.TestCase):
         # Every level a mortal learns at, 0-59, since the stage 3a review
         # (tests/test_new_abilities_stage3a.py); the guard is the same.
         self.assertIn("#define SKILL_LIST_LEVELS   LEVEL_IMMORTAL", skills)
-        self.assertEqual(skills.count("if ( lev < 0 || lev >= SKILL_LIST_LEVELS )"), 2)
+        self.assertEqual(skills.count("if ( lev < 0 || lev >= SKILL_LIST_SLOTS )"), 2)
+        # A full-kit immortal's list is by the lowest level any class has
+        # each one (SPELLS showed a level-70 immortal only RESURRECTION,
+        # 2026-12-02).
+        slot = skills[skills.index("static int skill_list_slot("):]
+        self.assertIn("has_full_kit( ch )", slot[:900])
+        self.assertIn("full_kit_skill( sn )", slot[:900])
         handler = (ROOT / "src" / "handler.c").read_text(encoding="latin-1")
         # The guard is full_kit_skill (2026-12-01), which the grant asks.
         rows = handler[handler.index("bool full_kit_skill( int sn )"):]
@@ -44,7 +50,10 @@ class LiveTests(unittest.TestCase):
                 create_character(c, "Zkitlist", PW)
                 c.send("quit")
                 self.assertTrue(c.wait_closed())
-            patch_player_file(mud, "Zkitlist", Levl=72, Room=4207)
+            # A warrior in the warriors' guild: a class that learns almost
+            # no spells, so the kit's spells must be listed by other
+            # classes' levels.
+            patch_player_file(mud, "Zkitlist", Levl=72, Cla=3, Gui=3, Room=4207)
             with mud.connect(timeout=120) as c:
                 login(c, "Zkitlist", PW)
                 c.sync("scroll 0")
@@ -53,6 +62,9 @@ class LiveTests(unittest.TestCase):
                 self.assertNotIn("petrify", skills)
                 spells = c.sync("spells", timeout=30)
                 self.assertIn("Level", spells)
+                for name in ("magic missile", "fireball", "heal", "sanctuary", "resurrection"):
+                    self.assertIn(name, spells.lower())
+                self.assertNotIn("n/a", spells)
                 # Still answering: the game is up.
                 c.must("score", "Zkitlist")
                 c.send("quit")
