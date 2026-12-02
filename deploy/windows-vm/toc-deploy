@@ -118,6 +118,7 @@ sync_code() {
       --exclude 'area/bugs.txt.*' --exclude 'area/typos.txt.*' \
       --exclude 'area/ideas.txt.*' \
       --exclude 'area/built/' --exclude 'area/custom.are' \
+      --exclude 'area/dungeon/tuning.live.dat' \
       "$src/" "$dst/" || return
     # The three report globs are REPORTS CLEAR's archives
     # (bugs.txt.<stamp>): it renames rather than deletes because they are

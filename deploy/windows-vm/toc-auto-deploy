@@ -310,6 +310,7 @@ deployable() {
         ':(exclude)area/offense.txt' \
         ':(exclude)area/relics.txt' ':(exclude)area/not.txt' \
         ':(exclude)area/ban.txt' ':(exclude)area/dpsboard.txt' \
+        ':(exclude)area/dungeon/tuning.live.dat' \
         ':(exclude)area/built'
 }
 changed=$(deployable diff --name-only "$live" "$target")

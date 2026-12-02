@@ -86,3 +86,11 @@ area/ideas.txt.*
 
 # Personal editor settings (removed from the repository 2026-11-12)
 .vscode/
+# The dungeons' runtime state (dungeon.c): the switch and the open-run
+# journal stay on the host. tuning.live.dat is the host's too, but
+# toc-state-sync commits it with git add -f.
+area/dungeon_switch.txt
+area/dungeon_runs.txt
+area/dungeon/tuning.live.dat
+area/*.txt.tmp
+area/dungeon/*.tmp

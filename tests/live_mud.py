@@ -549,7 +549,13 @@ class LiveMud:
                 # board, for the same reason it must not inherit notes.
                 "dpsboard.txt", "dpsboard.txt.tmp",
                 # Nor a dashboard's HUNTING file: a test writes its own.
-                "hunting.txt", "hunting.txt.tmp"))
+                "hunting.txt", "hunting.txt.tmp",
+                # Nor the host's dungeon state: the switch, the open-run
+                # journal and the live tuning overrides (dungeon.c). A test
+                # world starts closed, with the shipped defaults.
+                "dungeon_switch.txt", "dungeon_switch.txt.tmp",
+                "dungeon_runs.txt", "dungeon_runs.txt.tmp",
+                "tuning.live.dat", "tuning.live.dat.tmp"))
         for name in ("player", "gods", "heroes", "corpse", "backups", "log"):
             (self.root / name).mkdir()
         if self.fixtures:
