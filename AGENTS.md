@@ -8710,6 +8710,23 @@ Three review findings on the batch above. Tests: `tests/test_immortal_kit.py`, `
   test_new_abilities_phase1, test_phase1_review_fixes, test_afk_escape,
   test_ganon_party_tuning, test_direction_abbrev_and_staff_rolls,
   test_duel_pk's first live test.
+
+  test_ganon_party_tuning, test_direction_abbrev_and_staff_rolls.
+- **FREEZE holds the counters too** (Dec 2, 2026): `update_handler` skips
+  `--pulse_area`, `--pulse_violence` and `--pulse_point` while frozen
+  (`!testclock_frozen() && --pulse_x <= 0`), so the wall clock's pulses do
+  not move the next round. Before, they did, and `advance(pulses=228)`
+  (three TESTCLOCK commands) held 18 to 21 rounds instead of 19, ending
+  SilencedCasterTests' 20-round silence early. PULSE n with n a multiple
+  of 12 now always holds n/12 rounds.
+- **A mark is only as good as the transcript it is taken from.** FREEZE
+  holds rounds, ticks and area resets, not mobile updates (spec_funs) or
+  lag: they still run on the wall clock. A connection that typed nothing
+  for a while has unread output in its socket, so `len(c.transcript)` is
+  behind; catch it up with `c.heard(len(c.transcript))` before taking a
+  mark. SilencedCasterTests failed under load (Dec 2, 2026) because a
+  magic missile cast at Zsilwar before the jab's silence was read after
+  the mark and counted as a cast inside the silence.
 - **CI re-runs a failed test shard once** (`.github/workflows/rerun-flakes.yml`,
   `scripts/ci/rerun_flakes.py`): on a failed first attempt of a push to main
   or a same-repository PR, still its branch's tip, whose failed jobs are all

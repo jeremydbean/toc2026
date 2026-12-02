@@ -3591,19 +3591,21 @@ void update_handler( void )
 	playlog_phase_enter( "season_restart" );
 	season_restart_update( );
     }
-    if ( --pulse_area     <= 0 )
+    /* A frozen test clock holds area resets, rounds and ticks: the wall
+       clock's pulses run none of them and do not even count towards them,
+       so TESTCLOCK PULSE n holds the same rounds however the test splits
+       it or however long it waits between (testclock.c). Counting the wall
+       clock's pulses moved the next round, and 228 test pulses held 18 to
+       21 rounds, not 19 (SilencedCasterTests, 2026-12-02). A door the test
+       unlocked stays unlocked. */
+    if ( !testclock_frozen() && --pulse_area <= 0 )
     {
 	pulse_area	= number_range( PULSE_AREA / 2, 3 * PULSE_AREA / 2 );
-	/* A frozen test clock holds area resets too: a door the test
-	   unlocked stays unlocked (testclock.c). */
-	if ( !testclock_frozen() )
-	{
-	    playlog_phase_enter( "area_update" );
-	    area_update	( );
-	    sanity_check	( );
-	    quest_update	( );
-	    save_pkills	( );
-	}
+	playlog_phase_enter( "area_update" );
+	area_update	( );
+	sanity_check	( );
+	quest_update	( );
+	save_pkills	( );
     }
 
     if ( --pulse_room	  <= 0 )
@@ -3624,12 +3626,11 @@ void update_handler( void )
 	spellup_boot_update( );     /* Hermie after a restart (act_wiz.c) */
     }
 
-    if ( --pulse_violence <= 0 )
+    /* Rounds, the same way. */
+    if ( !testclock_frozen() && --pulse_violence <= 0 )
     {
 	pulse_violence	= PULSE_VIOLENCE;
-	/* A frozen test clock leaves rounds to TESTCLOCK (testclock.c). */
-	if ( !testclock_frozen() )
-	    update_round( );
+	update_round( );
     }
 
     if ( --pulse_disaster <= 0)
@@ -3640,13 +3641,12 @@ void update_handler( void )
       disaster_update();
     }
 
-    if ( --pulse_point    <= 0 )
+    /* And ticks. */
+    if ( !testclock_frozen() && --pulse_point <= 0 )
     {
 	pulse_point     = number_range( 2*PULSE_TICK/3, 4*PULSE_TICK/3 );
 	pulse_point     = test_tick_pulses( pulse_point );
-	/* And ticks, the same way. */
-	if ( !testclock_frozen() )
-	    update_tick( );
+	update_tick( );
     }
 
     if ( --pulse_hunting   <= 0 )

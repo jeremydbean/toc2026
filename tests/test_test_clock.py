@@ -86,6 +86,11 @@ class SourceTests(unittest.TestCase):
         self.assertIn("update_tick( );", handler)
         self.assertNotIn("violence_update", handler)
         self.assertNotIn("char_update", handler)
+        # Frozen, the wall clock's pulses do not even count towards the next
+        # round, tick or area reset: PULSE n holds the same rounds however
+        # it is split (2026-12-02: 228 pulses held 18 to 21 rounds).
+        for counter in ("pulse_area", "pulse_violence", "pulse_point"):
+            self.assertIn(f"!testclock_frozen() && --{counter} <= 0", handler)
         tick = update.split("void update_tick( void )\n{", 1)[1].split("\n}\n", 1)[0]
         order = [tick.index(f) for f in ("weather_update", "char_update", "btick_update",
                                          "obj_update", "room_aff_update", "component_update")]

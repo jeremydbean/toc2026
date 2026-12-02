@@ -658,6 +658,14 @@ class SilencedCasterTests(unittest.TestCase):
                 w.sync("kill hedge")
                 t.sync("kill hedge")
                 until(t, "jab hedge", ("gags and cannot speak",))
+                # Mobile updates still run on the wall clock under a frozen
+                # clock, so the mage may have cast during the jabs' lag,
+                # before the silence. Zsilwar has typed nothing since KILL:
+                # read each connection up to a barrier answered after the
+                # jab, so what it was sent before the silence is behind the
+                # mark and not taken for a cast inside it.
+                t.heard(len(t.transcript))
+                w.heard(len(w.transcript))
                 mark_t, mark_w = len(t.transcript), len(w.transcript)
                 # Twenty rounds of silence. Nineteen of them as whole
                 # pulses, so the mobile updates that would have it cast

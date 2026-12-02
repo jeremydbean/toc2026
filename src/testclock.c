@@ -14,6 +14,8 @@
  *   TESTCLOCK PULSE [n]   n whole pulses of update_handler                 *
  *   TESTCLOCK FREEZE      rounds, ticks and area resets come only from     *
  *                         TESTCLOCK (PULSE runs all three as the loop does)*
+ *                         and the wall clock's pulses do not count towards *
+ *                         them; mobile updates and lag still run on it     *
  *   TESTCLOCK THAW        and from the wall clock again                    *
  *   TESTCLOCK             which of the two it is                           *
  *                                                                          *
