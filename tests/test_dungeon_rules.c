@@ -303,6 +303,109 @@ static void test_tuning( const char *path )
     free( eff );
 }
 
+/* Wave B's loot rows (read in dungeon_loot.c and dungeon_compare.c, not
+   into DUNGEON_TUNING) are checked by dtune_validate too: finite, in
+   range, and in order. */
+static void test_loot_tuning( const char *path )
+{
+    static const struct { const char *key, *args, *says; } bad[] =
+    {
+        { "loot.trash", "chance inf", "loot.trash" },
+        { "loot.trash", "chance nan", "loot.trash" },
+        { "loot.trash", "chance -inf", "loot.trash" },
+        { "loot.trash", "chance 1e999", "loot.trash" },
+        { "loot.trash", "chance -1", "loot.trash" },
+        { "loot.trash", "chance 101", "loot.trash" },
+        { "loot.trash", "chance abc", "loot.trash" },
+        { "loot.trash", "legendary -0.5", "loot.trash" },
+        { "loot.trash.extra", "consumable inf", "loot.trash.extra" },
+        { "tier.mini", "gem 1000", "tier.mini" },
+        { "tier.mini", "epic 1e300x", "tier.mini" },
+        { "tier.vault", "gem nan", "tier.vault" },
+        { "tier.boss", "hard_epic -1", "tier.boss" },
+        { "ceiling", "legendary 104 96", "ceiling" },
+        { "ceiling", "rare 82 inf", "ceiling" },
+        { "gem.allowance", "-6", "gem.allowance" },
+        { "sockets", "weapon 0 1 1 2 2 9", "sockets" },
+        { "sockets", "body 0 1 1 2 2 1.5", "sockets" },
+        { "gems", "minlevel 1 6 12 18 24 30 36 42 48 5", "gems" },
+        { "jeweler", "unsocket -5", "jeweler" },
+        { "jeweler", "unsocket inf", "jeweler" },
+        { "jeweler", "5", "jeweler" },
+        { "cost.kills", "gem nan", "cost.kills" },
+        { "cost.kills", "legendary 1e9", "cost.kills" },
+        { "aim.offclass", "junk -10", "aim.offclass" },
+        { "aim.gem", "class 150", "aim.gem" },
+        { "weights.warrior", "hitroll inf", "weights.warrior" },
+        { "weights.mage", "int -1", "weights.mage" },
+        { "weights.all", "weapon_dice infx_damroll", "weights.all" },
+        { "weights.all", "armour nan", "weights.all" },
+        { "aim.base.thief", "dagger -75", "aim.base.thief" },
+        { "aim.base.monk", "hands inf", "aim.base.monk" },
+        { "aim.gem.mage", "sapphire nan", "aim.gem.mage" },
+    };
+    static const struct { const char *key, *args; } good[] =
+    {
+        { "loot.trash", "chance 0" }, { "loot.trash", "chance 100" },
+        { "jeweler", "unsocket 0" }, { "ceiling", "legendary 40 50" },
+        { "tier.mini", "legendary 100" }, { "weights.all", "weapon_dice 0.25x_damroll" },
+        { "sockets", "weapon 0 0 0 0 0 3" },
+    };
+    char *text = read_file( path );
+    DTUNE_TABLE *defaults = calloc( 1, sizeof(DTUNE_TABLE) );
+    DTUNE_TABLE *cut = calloc( 1, sizeof(DTUNE_TABLE) );
+    DUNGEON_TUNING tu;
+    char err[256] = "", name[160];
+    size_t i;
+    int refused = 0, kept = 0;
+
+    if ( text == NULL || defaults == NULL || cut == NULL
+    ||   !dtune_parse( defaults, text, err, sizeof(err) ) )
+    {
+        check( 0, "wave B's numbers are checked", "no tuning file" );
+        free( text );
+        free( defaults );
+        free( cut );
+        return;
+    }
+    for ( i = 0; i < sizeof(bad) / sizeof(bad[0]); i++ )
+    {
+        memcpy( cut, defaults, sizeof(*cut) );
+        snprintf( name, sizeof(name), "refused: %s %s", bad[i].key, bad[i].args );
+        if ( !dtune_set( cut, bad[i].key, bad[i].args, err, sizeof(err) ) )
+        {
+            check( 0, name, err );      /* the case itself is wrong */
+            continue;
+        }
+        if ( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, bad[i].says ) != NULL )
+            refused++;
+        else
+            check( 0, name, err[0] != '\0' ? err : "accepted" );
+    }
+    for ( i = 0; i < sizeof(good) / sizeof(good[0]); i++ )
+    {
+        memcpy( cut, defaults, sizeof(*cut) );
+        snprintf( name, sizeof(name), "accepted: %s %s", good[i].key, good[i].args );
+        if ( dtune_set( cut, good[i].key, good[i].args, err, sizeof(err) )
+        &&   dtune_validate( cut, &tu, err, sizeof(err) ) )
+            kept++;
+        else
+            check( 0, name, err );
+    }
+    check( refused == (int) ( sizeof(bad) / sizeof(bad[0]) ),
+           "wave B's malformed, negative, oversized and inf/nan numbers are refused", "see above" );
+    check( kept == (int) ( sizeof(good) / sizeof(good[0]) ),
+           "wave B's numbers in range are kept", "see above" );
+    /* A missing wave B row is refused like an older one. */
+    memcpy( cut, defaults, sizeof(*cut) );
+    dtune_remove( cut, "jeweler" );
+    check( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "jeweler" ) != NULL,
+           "a missing wave B row is refused", err );
+    free( text );
+    free( defaults );
+    free( cut );
+}
+
 int main( int argc, char **argv )
 {
     test_layouts();
@@ -310,6 +413,7 @@ int main( int argc, char **argv )
     test_cap();
     test_qp();
     test_tuning( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
+    test_loot_tuning( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
     printf( "%d failure%s\n", failures, failures == 1 ? "" : "s" );
     return failures == 0 ? 0 : 1;
 }

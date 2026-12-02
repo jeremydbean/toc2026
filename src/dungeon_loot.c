@@ -44,6 +44,9 @@
 
 sh_int gsn_socket;
 
+/* dtune_validate (dungeon_rules.c) holds the sockets row to this. */
+typedef char dl_sockets_row_agrees[DTUNE_SOCKETS_MAX == DLOOT_MAX_SOCKETS - 1 ? 1 : -1];
+
 #define DL_GEMS_FILE       "../area/dungeon/gems.dat"
 #define DL_AFFIX_FILE      "../area/dungeon/names/affixes.dat"
 #define DL_QUALITY_FILE    "../area/dungeon/names/quality.dat"
@@ -688,7 +691,10 @@ static double dl_field( const char *key, const char *name, int which, double def
             char *end;
             double v = strtod( r->tok[i + 1 + which], &end );
 
-            return end != r->tok[i + 1 + which] && *end == '\0' ? v : def;
+            /* dtune_validate refuses a table with a non-finite or
+               out-of-range number here; finite is checked again anyway,
+               as a roll casts these to int. */
+            return end != r->tok[i + 1 + which] && *end == '\0' && isfinite( v ) ? v : def;
         }
     return def;
 }

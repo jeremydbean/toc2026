@@ -125,6 +125,10 @@ int    dqp_hero_capped ( int amount, int *today, int full, int half );
 
 #define DTUNE_TOKEN       32
 #define DTUNE_MAX_TOKENS  40
+/* The most sockets the sockets row may give a quality (dungeon_loot.c
+   adds one for a two-handed epic): DLOOT_MAX_SOCKETS - 1, which
+   dungeon_loot.c holds equal at compile time. */
+#define DTUNE_SOCKETS_MAX 3
 #define DTUNE_MAX_ROWS    80
 
 typedef struct dtune_row

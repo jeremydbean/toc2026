@@ -102,7 +102,9 @@ class RulesHarnessTests(unittest.TestCase):
                      "105 a level below 50", "the daily cap: 1000 whole, 600 at half, then nothing",
                      "loot.level_offset ships at zero",
                      "the override wins, the rest are the defaults'",
-                     "an override out of range is refused", "a missing row is refused"):
+                     "an override out of range is refused", "a missing row is refused",
+                     "wave B's malformed, negative, oversized and inf/nan numbers are refused",
+                     "wave B's numbers in range are kept", "a missing wave B row is refused"):
             self.assertIn("ok " + name, run.stdout)
 
 

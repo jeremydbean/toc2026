@@ -754,6 +754,263 @@ static const char *field_word( const DTUNE_ROW *r, const DTUNE_FIELD *f )
     return NULL;
 }
 
+/* ------------------------------------------------- wave B's loot rows */
+
+/* Wave B's rows (dungeon_loot.c, dungeon_compare.c) are read where they
+   are used, not into DUNGEON_TUNING; their numbers are checked here all
+   the same, so TUNE SET or a reload cannot keep an infinity that a roll
+   later casts to int, or a negative jeweler fee. Chances are percents
+   (0-100), weights 0 or more, fees and kill counts 0 or more. */
+typedef struct dtune_loot_field
+{
+    const char *row;
+    const char *field;
+    int         count;      /* values after the field's word */
+    char        kind;       /* 'i' an integer, 'd' a number */
+    double      min, max;
+} DTUNE_LOOT_FIELD;
+
+#define DT_WEIGHT_MAX  1000000.0
+#define DT_QUALITIES(r, n, k, lo, hi) \
+    { r, "junk", n, k, lo, hi }, { r, "common", n, k, lo, hi }, { r, "magic", n, k, lo, hi }, \
+    { r, "rare", n, k, lo, hi }, { r, "epic", n, k, lo, hi }, { r, "legendary", n, k, lo, hi }
+
+static const DTUNE_LOOT_FIELD dtune_loot_fields[] =
+{
+    { "loot.trash", "chance", 1, 'd', 0, 100 },
+    DT_QUALITIES( "loot.trash", 1, 'd', 0, DT_WEIGHT_MAX ),
+    { "loot.trash.extra", "consumable", 1, 'd', 0, 100 },
+    { "loot.trash.extra", "coin", 1, 'd', 0, 100 },
+    { "loot.trash.extra", "gem", 1, 'd', 0, 100 },
+    DT_QUALITIES( "tier.mini", 1, 'd', 0, DT_WEIGHT_MAX ),
+    { "tier.mini", "gem", 1, 'd', 0, 100 },
+    { "tier.vault", "gem", 1, 'd', 0, 100 },
+    DT_QUALITIES( "tier.boss", 1, 'd', 0, DT_WEIGHT_MAX ),
+    { "tier.boss", "hard_epic", 1, 'd', 0, DT_WEIGHT_MAX },
+    { "tier.boss", "hard_legendary", 1, 'd', 0, DT_WEIGHT_MAX },
+    { "tier.boss", "gem", 1, 'd', 0, 100 },
+    DT_QUALITIES( "ceiling", 2, 'd', 0, 110 ),
+    { "gem.allowance", NULL, 1, 'd', 0, 100 },
+    { "sockets", "weapon", 6, 'i', 0, DTUNE_SOCKETS_MAX },
+    { "sockets", "body", 6, 'i', 0, DTUNE_SOCKETS_MAX },
+    { "sockets", "other", 6, 'i', 0, DTUNE_SOCKETS_MAX },
+    { "sockets", "jewel", 6, 'i', 0, DTUNE_SOCKETS_MAX },
+    { "gems", "k", 10, 'i', 0, 100 },
+    { "gems", "h", 10, 'i', 0, 1000 },
+    { "gems", "minlevel", 10, 'i', 1, 59 },
+    { "jeweler", "unsocket", 1, 'd', 0, 1000 },
+    { "jeweler", "combine", 9, 'd', 0, 1000 },
+    { "jeweler", "add_socket", 1, 'd', 0, 10000 },
+    DT_QUALITIES( "cost.kills", 1, 'd', 0, 100 ),
+    { "cost.kills", "gem", 1, 'd', 0, 100 },
+    DT_QUALITIES( "aim.offclass", 1, 'd', 0, 100 ),
+    { "aim.gem", "class", 1, 'd', 0, 100 },
+    { "aim.gem", "any", 1, 'd', 0, 100 },
+    { "aim.gem", "boss_class", 1, 'd', 0, 100 },
+    { "aim.gem", "bound_salvage_class", 1, 'd', 0, 100 },
+    { "weights.all", "armour", 1, 'd', 0, 100 },
+};
+
+#undef DT_QUALITIES
+
+/* A finite number, the whole word (strtod's "inf", "nan" and an overflow
+   to HUGE_VAL are not). */
+static bool dtune_finite_word( const char *word, double *out )
+{
+    char *end;
+    double v;
+
+    if ( word == NULL || *word == '\0' )
+        return false;
+    v = strtod( word, &end );
+    if ( end == word || *end != '\0' || !isfinite( v ) )
+        return false;
+    *out = v;
+    return true;
+}
+
+static bool dtune_loot_number( const char *row, const char *field, const char *word,
+                               char kind, double min, double max, double *out,
+                               char *err, size_t errsz )
+{
+    if ( !dtune_finite_word( word, out ) )
+    {
+        snprintf( err, errsz, "%s %s: \"%s\" is not a finite number", row,
+                  field != NULL ? field : "", word != NULL ? word : "" );
+        return false;
+    }
+    if ( kind == 'i' && *out != floor( *out ) )
+    {
+        snprintf( err, errsz, "%s %s: %s is not a whole number", row,
+                  field != NULL ? field : "", word );
+        return false;
+    }
+    if ( *out < min || *out > max )
+    {
+        snprintf( err, errsz, "%s %s: %s is outside %g to %g", row,
+                  field != NULL ? field : "", word, min, max );
+        return false;
+    }
+    return true;
+}
+
+/* A row of "<name> <number>" pairs (weights.<class>, aim.base.<class>,
+   and aim.gem.<class> up to its "boss"; after it, stone names each with
+   an optional weight). */
+static bool dtune_loot_pairs( const DTUNE_ROW *r, double max, bool boss_tail, char *err,
+                              size_t errsz )
+{
+    int i = 0;
+    double v;
+
+    if ( r->ntok == 0 )
+    {
+        snprintf( err, errsz, "%s has no values", r->key );
+        return false;
+    }
+    while ( i < r->ntok )
+    {
+        const char *name = r->tok[i];
+
+        if ( dtune_finite_word( name, &v ) || is_number_token( name ) )
+        {
+            snprintf( err, errsz, "%s: a number (%s) where a name belongs", r->key, name );
+            return false;
+        }
+        if ( boss_tail && !strcmp( name, "boss" ) )
+        {
+            for ( i++; i < r->ntok; i++ )
+            {
+                if ( !isalpha( (unsigned char) r->tok[i][0] )
+                &&   !dtune_loot_number( r->key, "boss", r->tok[i], 'd', 0, max, &v, err, errsz ) )
+                    return false;
+            }
+            return true;
+        }
+        if ( i + 1 >= r->ntok )
+        {
+            snprintf( err, errsz, "%s %s has no value", r->key, name );
+            return false;
+        }
+        if ( !dtune_loot_number( r->key, name, r->tok[i + 1], 'd', 0, max, &v, err, errsz ) )
+            return false;
+        i += 2;
+    }
+    return true;
+}
+
+static bool dtune_validate_loot( const DTUNE_TABLE *t, char *err, size_t errsz )
+{
+    double ceil_lo[6] = { 0 }, ceil_hi[6] = { 0 }, minlevel[10] = { 0 };
+    size_t i;
+    int k, q = 0;
+    const DTUNE_ROW *r;
+
+    for ( i = 0; i < sizeof(dtune_loot_fields) / sizeof(dtune_loot_fields[0]); i++ )
+    {
+        const DTUNE_LOOT_FIELD *f = &dtune_loot_fields[i];
+        int at = -1;
+
+        if ( ( r = dtune_find( t, f->row ) ) == NULL )
+        {
+            snprintf( err, errsz, "%s is missing", f->row );
+            return false;
+        }
+        if ( f->field == NULL )
+            at = 0;
+        else
+            for ( k = 0; k < r->ntok; k++ )
+                if ( !strcmp( r->tok[k], f->field ) )
+                {
+                    at = k + 1;
+                    break;
+                }
+        if ( at < 0 )
+        {
+            snprintf( err, errsz, "%s %s is missing", f->row, f->field );
+            return false;
+        }
+        for ( k = 0; k < f->count; k++ )
+        {
+            double v;
+
+            if ( at + k >= r->ntok )
+            {
+                snprintf( err, errsz, "%s %s takes %d value%s", f->row,
+                          f->field != NULL ? f->field : "", f->count, f->count == 1 ? "" : "s" );
+                return false;
+            }
+            if ( !dtune_loot_number( f->row, f->field, r->tok[at + k], f->kind, f->min, f->max,
+                                     &v, err, errsz ) )
+                return false;
+            if ( !strcmp( f->row, "ceiling" ) )
+            {
+                if ( k == 0 )
+                    ceil_lo[q] = v;
+                else
+                    ceil_hi[q++] = v;
+            }
+            else if ( !strcmp( f->row, "gems" ) && !strcmp( f->field, "minlevel" ) )
+                minlevel[k] = v;
+        }
+    }
+    /* The relationships: a quality's share runs low to high (and its top
+       at least 1: dl_share's floor); stones come in by level. */
+    for ( q = 0; q < 6; q++ )
+        if ( ceil_lo[q] > ceil_hi[q] || ceil_hi[q] < 1 )
+        {
+            snprintf( err, errsz, "ceiling: a quality's least is above its most (or its most "
+                      "below 1)" );
+            return false;
+        }
+    for ( k = 1; k < 10; k++ )
+        if ( minlevel[k] < minlevel[k - 1] )
+        {
+            snprintf( err, errsz, "gems minlevel: the grades' levels must not go down" );
+            return false;
+        }
+    /* weights.all's weapon_dice is "<n>x_damroll" (or a bare number). */
+    if ( ( r = dtune_find( t, "weights.all" ) ) != NULL )
+        for ( k = 0; k + 1 < r->ntok; k++ )
+            if ( !strcmp( r->tok[k], "weapon_dice" ) )
+            {
+                char word[DTUNE_TOKEN];
+                size_t len = strlen( r->tok[k + 1] );
+                double v;
+
+                memcpy( word, r->tok[k + 1], len + 1 );
+                if ( len > 9 && !strcmp( word + len - 9, "x_damroll" ) )
+                    word[len - 9] = '\0';
+                if ( !dtune_loot_number( "weights.all", "weapon_dice", word, 'd', 0, 100, &v,
+                                         err, errsz ) )
+                    return false;
+            }
+    /* The rows by class: every value a weight. */
+    for ( k = 0; k < t->nrows; k++ )
+    {
+        const char *key = t->row[k].key;
+
+        if ( !strncmp( key, "weights.", 8 ) && strcmp( key, "weights.all" ) )
+        {
+            if ( !dtune_loot_pairs( &t->row[k], 100, false, err, errsz ) )
+                return false;
+        }
+        else if ( !strncmp( key, "aim.base.", 9 ) )
+        {
+            if ( !dtune_loot_pairs( &t->row[k], DT_WEIGHT_MAX, false, err, errsz ) )
+                return false;
+        }
+        else if ( !strncmp( key, "aim.gem.", 8 ) )
+        {
+            if ( !dtune_loot_pairs( &t->row[k], DT_WEIGHT_MAX, true, err, errsz ) )
+                return false;
+        }
+    }
+    return true;
+}
+
+#undef DT_WEIGHT_MAX
+
 bool dtune_validate( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err, size_t errsz )
 {
     DUNGEON_TUNING v;
@@ -815,6 +1072,8 @@ bool dtune_validate( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err, size_t
         snprintf( err, errsz, "trash levels: the lower is above the upper" );
         return false;
     }
+    if ( !dtune_validate_loot( t, err, errsz ) )
+        return false;
     if ( tu != NULL )
         *tu = v;
     if ( err != NULL && errsz > 0 )
