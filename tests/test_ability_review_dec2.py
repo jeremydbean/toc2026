@@ -281,5 +281,150 @@ class KarmaTests(unittest.TestCase):
                 st.sync("peace")
 
 
+# ---------------------------------------------------------------------------
+
+class HostileRoomSpellTests(unittest.TestCase):
+    """Finding 6: CALM, FAERIE FOG and SMOKE CLOUD are hostile acts."""
+
+    def test_hostile_room_spells(self) -> None:
+        hero, magic, trick = src("abilities_hero.c"), src("magic.c"), src("abilities_trick.c")
+        self.assertIn("fun == spell_calm || fun == spell_faerie_fog || fun == spell_smoke_cloud",
+                      body(hero, "bool hostile_room_spell( int sn )"))
+        self.assertIn("hero_untouchable( ch, vch, true ) || dungeon_pk_refused( ch, vch )",
+                      body(hero, "bool hostile_room_spell_spares("))
+        self.assertIn("!hostile_room_spell( sn )", body(hero, "bool hero_spell_refuses("))
+        cast = body(magic, "void do_cast(")
+        self.assertIn("if ( hostile_room_spell( sn ) && hero_spell_refuses( ch, sn ) )", cast)
+        self.assertIn("else if ( victim == NULL && hostile_room_spell( sn ) )\n\tescape_grace_break( ch );",
+                      cast)
+        for name in ("void spell_calm(", "void spell_faerie_fog("):
+            text = body(magic, name)
+            self.assertIn("escape_grace_break( ch );", text)
+            self.assertIn("hostile_room_spell_spares(", text)
+        self.assertIn("escape_grace_break( ch );", body(trick, "void spell_smoke_cloud("))
+        self.assertIn("hero_untouchable( rch, rch, true )", body(trick, "static bool smoke_may_touch("))
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_shelter_holds_and_refuge_forbids_them(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zrvhstaff", Levl=70, Room=FLOOR)
+            make(mud, "Zrvhclr", Cla=CLERIC, Gui=CLERIC, Levl=58, Room=FLOOR, Wimpy=0)
+            make(mud, "Zrvhthief", Cla=THIEF, Gui=THIEF, Levl=59, Room=FLOOR, Wimpy=0)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as clr, \
+                    mud.connect(timeout=120) as thief:
+                login(st, "Zrvhstaff", PW)
+                login(clr, "Zrvhclr", PW)
+                login(thief, "Zrvhthief", PW)
+                ready(st, "Zrvhclr", "divine refuge", "smoke cloud")
+                ready(st, "Zrvhthief")
+                st.must(f"load mob {GUARD}", "You create")
+                clr.sync("kill guard")
+                escape(clr, "refuge", "divine light folds around you", "goes unanswered")
+                st.sync("peace")
+                self.assertIn("Divine Refuge", clr.sync("affects"))
+
+                # Faerie fog passes over the refuge (a level 59 at a 58
+                # reveals four times in five without it).
+                mark = len(clr.transcript)
+                for _ in range(6):
+                    until(thief, "cast 'faerie fog'", ("You conjure a cloud of purple smoke",))
+                self.assertNotIn("You are revealed!", clr.heard(mark))
+
+                # A mobile's smoke (a pellet) too.
+                was = hitroll(st, "zrvhclr")
+                st.must(f"load obj {PELLET}", "You create")
+                st.sync("give pellet guard")
+                st.sync("force guard eat pellet")
+                self.assertIn("smoke", thief.heard(len(thief.transcript)) + thief.sync("look"))
+                self.assertEqual(hitroll(st, "zrvhclr"), was)
+
+                # Calm: a wave over the room, not into the refuge.
+                mark = len(clr.transcript)
+                until(thief, "cast calm", ("wave of calm",))
+                self.assertNotIn("A wave of calm passes over you", clr.heard(mark))
+                self.assertNotIn("'calm'", clr.sync("affects"))
+
+                # From inside the refuge: none of the three.
+                for spell in ("calm", "faerie fog", "smoke cloud"):
+                    self.assertIn("forbids harmful magic", clr.sync(f"cast '{spell}'"), spell)
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_casting_one_ends_the_grace_and_vanish(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zrvgstaff", Levl=70, Room=FLOOR)
+            thieves = {"Zrvgcalm": "calm", "Zrvgfog": "faerie fog", "Zrvgsmoke": "smoke cloud"}
+            for name in thieves:
+                make(mud, name, Cla=THIEF, Gui=THIEF, Levl=58, Room=FLOOR, Wimpy=0)
+            with mud.connect(timeout=120) as st:
+                login(st, "Zrvgstaff", PW)
+                clients = {}
+                try:
+                    for name, spell in thieves.items():
+                        c = clients[name] = mud.connect(timeout=120)
+                        login(c, name, PW)
+                        ready(st, name, "vanish")
+                        st.must(f"load mob {GUARD}", "You create")
+                        c.sync("kill guard")
+                        escape(c, "vanish", "vanish into the shadows", "every eye is still on you")
+                        st.sync("peace")
+                        st.sync("purge guard")
+                        aff = c.sync("affects")
+                        self.assertIn("Escape Grace", aff)
+                        self.assertIn("'vanish'", aff)
+                        mark = len(c.transcript)
+                        until(c, f"cast '{spell}'", ("wave of calm", "purple smoke",
+                                                     "thick grey smoke billows out"))
+                        said = c.heard(mark)
+                        self.assertIn("your moment of grace is over", said, spell)
+                        self.assertIn("step out of the shadows", said, spell)
+                        aff = c.sync("affects")
+                        self.assertNotIn("Escape Grace", aff, spell)
+                        self.assertNotIn("'vanish'", aff, spell)
+                        st.sync(f"transfer {name.lower()} {GALLERY}")
+                finally:
+                    for c in clients.values():
+                        c.close()
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_no_hostile_effect_on_a_player_inside_a_dungeon(self) -> None:
+        env = {"TOC_DUNGEON_ANY_ADDRESS": "1"}
+        with LiveMud(clock="freeze", extra_env=env) as mud:
+            make(mud, "Zrvdstaff", Levl=70, Room=HALL)
+            make(mud, "Zrvdcaster", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
+            make(mud, "Zrvdtarget", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
+            for name in ("Zrvdcaster", "Zrvdtarget"):
+                patch_player_file(mud, name, Pk_State=1)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as a, \
+                    mud.connect(timeout=120) as b:
+                login(st, "Zrvdstaff", PW)
+                login(a, "Zrvdcaster", PW)
+                login(b, "Zrvdtarget", PW)
+                ready(st, "Zrvdcaster")
+                st.must("dungeon on", "OPEN")
+                b.must("follow zrvdcaster", "")
+                a.must("group zrvdtarget", "")
+                a.must("dungeon start", "Mind the stairs")
+                b.must("follow self", "")
+                where = re.search(r"Room: (\d+)", stat(st, "zrvdcaster"))
+                self.assertTrue(where)
+                st.sync(f"goto {where.group(1)}")
+                st.must("dungeon clear", "slain")
+                st.sync("peace")
+                # Two players in the PK window, outside the group: a murder
+                # is refused down here, and so is each hostile room spell.
+                self.assertIn("Not down here", a.sync("murder zrvdtarget"))
+                mark = len(b.transcript)
+                until(a, "cast calm", ("wave of calm",))
+                for _ in range(6):
+                    until(a, "cast 'faerie fog'", ("You conjure a cloud of purple smoke",))
+                said = b.heard(mark)
+                self.assertNotIn("A wave of calm passes over you", said)
+                self.assertNotIn("You are revealed!", said)
+                self.assertNotIn("'calm'", b.sync("affects"))
+                was = hitroll(st, "zrvdtarget")
+                until(a, "cast 'smoke cloud'", ("thick grey smoke billows out",))
+                self.assertEqual(hitroll(st, "zrvdtarget"), was)
+
+
 if __name__ == "__main__":
     unittest.main()

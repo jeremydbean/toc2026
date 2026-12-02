@@ -5296,6 +5296,8 @@ bool    bladestorm_holds        ( CHAR_DATA *ch );
 bool    shadow_dancing          ( CHAR_DATA *ch );
 bool    hero_trainer_refuses    ( CHAR_DATA *ch, CHAR_DATA *trainer, int vnum );
 bool    hero_spell_refuses      ( CHAR_DATA *ch, int sn );
+bool    hostile_room_spell      ( int sn );
+bool    hostile_room_spell_spares( CHAR_DATA *ch, CHAR_DATA *vch );
 
 /* The new abilities, stage 3b (abilities_trick.c; AGENTS.md "Stage 3b:
    Vesper, Trickery, Pranks"). */

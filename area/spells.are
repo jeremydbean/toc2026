@@ -1361,8 +1361,9 @@ Syntax: cast 'smoke cloud'
 Thick smoke fills the room for three combat rounds.  Mobiles in it, you,
 and players you could attack (the usual PK rules; not your group, not
 staff) have a lower hit roll while they stay -- those who walk in too --
-and a FLEE out of the room always finds a way.  Not in Hyrule or a jail.
-Vesper's smoke pellets do the same.
+and a FLEE out of the room always finds a way.  Never anyone in a Frozen
+Tomb or Divine Refuge.  Not in Hyrule or a jail.  Vesper's smoke pellets
+do the same.  Casting it ends your escape grace and Vanish.
 
 TRICKERY group, from Vesper the illusionist (WALKTO VESPER); thieves can
 also buy it alone as SMOKECRAFT from Tia, their class guildmaster.
@@ -1571,7 +1572,8 @@ spells, not from hunger, thirst, disasters or death traps.
   - Ends the fight and names any aggressive mobile in it.  Then, for two
     rounds, no aggressive mobile attacks you of its own accord: move on
     or RECALL.  The grace never holds off a player, and it ends if you
-    attack or cast harm at anyone.
+    attack or cast harm at anyone (CALM, FAERIE FOG and SMOKE CLOUD
+    count too).
   - Against other players it works about three times in four; a failed
     attempt still uses the cooldown.  Not usable in duels or the arena.
   - Not while one of Hyrule's own is fighting you.
@@ -1598,7 +1600,8 @@ STEALTH, a mobile of immortal level still sees you.
   - Ends the fight and names any aggressive mobile in it.  Then, for two
     rounds, no aggressive mobile attacks you of its own accord: move on
     or RECALL.  The grace never holds off a player, and it ends if you
-    attack or cast harm at anyone.
+    attack or cast harm at anyone (CALM, FAERIE FOG and SMOKE CLOUD
+    count too).
   - Against other players it works about three times in four; a failed
     attempt still uses the cooldown.  Not usable in duels or the arena.
   - Not while one of Hyrule's own is fighting you.
@@ -1621,7 +1624,8 @@ and the fight ends.
   - Ends the fight and names any aggressive mobile in it.  Then, for two
     rounds, no aggressive mobile attacks you of its own accord: move on
     or RECALL.  The grace never holds off a player, and it ends if you
-    attack or cast harm at anyone.
+    attack or cast harm at anyone (CALM, FAERIE FOG and SMOKE CLOUD
+    count too).
   - Against other players it works about three times in four; a failed
     attempt still uses the cooldown.  Not usable in duels or the arena.
   - Not while one of Hyrule's own is fighting you.
@@ -1645,7 +1649,7 @@ fighting you is let go of, and chooses their own foe.
   - Names any aggressive mobile in the fight; then two rounds of grace
     in which no aggressive mobile attacks you of its own accord.  The
     grace never holds off a player, and it ends if you attack or cast
-    harm at anyone.
+    harm at anyone (CALM, FAERIE FOG and SMOKE CLOUD count too).
   - Against other players it works about three times in four; a failed
     attempt still uses the cooldown.  Not usable in duels or the arena.
   - Not while one of Hyrule's own is fighting you, nor while silenced.
@@ -1846,7 +1850,8 @@ death traps.
   - Ends the fight and names any aggressive mobile in it.  Then, for two
     rounds, no aggressive mobile attacks you of its own accord: move on
     or RECALL.  The grace never holds off a player, and it ends if you
-    attack or cast harm at anyone.
+    attack or cast harm at anyone (CALM, FAERIE FOG and SMOKE CLOUD
+    count too).
   - Against other players it works about three times in four; a failed
     attempt still uses the cooldown.  Not usable in duels or the arena.
   - Not while one of Hyrule's own is fighting you.

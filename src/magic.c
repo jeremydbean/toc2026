@@ -792,6 +792,10 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	return;
 
     case TAR_IGNORE:
+	/* Nor CALM, FAERIE FOG or SMOKE CLOUD from a Divine Refuge
+	   (abilities_hero.c). */
+	if ( hostile_room_spell( sn ) && hero_spell_refuses( ch, sn ) )
+	    return;
 	break;
 
     case TAR_CHAR_OFFENSIVE:
@@ -995,7 +999,8 @@ void do_cast( CHAR_DATA *ch, char *argument )
     }
 
     /* Casting at someone ends a Vanish; casting harm at them ends the
-       escape grace too (abilities_hero.c). */
+       escape grace too, and so does a hostile room spell -- CALM, FAERIE
+       FOG, SMOKE CLOUD -- that names nobody (abilities_hero.c). */
     if ( victim != NULL && victim != ch )
     {
 	if ( skill_table[sn].target == TAR_CHAR_OFFENSIVE )
@@ -1003,6 +1008,8 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	else
 	    vanish_break( ch );
     }
+    else if ( victim == NULL && hostile_room_spell( sn ) )
+	escape_grace_break( ch );
 
     if(IS_SET(ch->in_room->room_flags, ROOM_SILENT) && !IS_IMMORTAL(ch))
     {
@@ -1409,6 +1416,10 @@ void spell_calm( int sn, int level, CHAR_DATA *ch, void *vo )
     int chance;
     AFFECT_DATA af;
 
+    /* A hostile act: the caster's escape grace and Vanish end, whether
+       it was CAST, a wand, a scroll or a pill (abilities_hero.c). */
+    escape_grace_break( ch );
+
     /* get sum of all mobile levels in the room */
     for (vch = ch->in_room->people; vch != NULL; vch = vch->next_in_room)
     {
@@ -1447,6 +1458,11 @@ void spell_calm( int sn, int level, CHAR_DATA *ch, void *vo )
    	{
 	    if (IS_NPC(vch) && (IS_SET(vch->imm_flags,IMM_MAGIC) ||
 				IS_SET(vch->act,ACT_UNDEAD)))
+	      continue;
+
+	    /* Not into a Frozen Tomb or a Divine Refuge, nor from one,
+	       nor at a player inside a dungeon (abilities_hero.c). */
+	    if (vch != ch && hostile_room_spell_spares(ch, vch))
 	      continue;
 
 	    if (IS_AFFECTED(vch,AFF_CALM) || IS_AFFECTED(vch,AFF_BERSERK)
@@ -3347,6 +3363,10 @@ void spell_faerie_fog( int sn, int level, CHAR_DATA *ch, void *vo )
     UNUSED_PARAM(vo);
     CHAR_DATA *ich;
 
+    /* A hostile act: the caster's escape grace and Vanish end, whether
+       it was CAST, a wand, a scroll or a pill (abilities_hero.c). */
+    escape_grace_break( ch );
+
     act( "$n conjures a cloud of purple smoke.", ch, NULL, NULL, TO_ROOM );
     send_to_char( "You conjure a cloud of purple smoke.\n\r", ch );
 
@@ -3355,7 +3375,9 @@ void spell_faerie_fog( int sn, int level, CHAR_DATA *ch, void *vo )
 	if ( !IS_NPC(ich) && IS_SET(ich->act, PLR_WIZINVIS) )
 	    continue;
 
-	if ( ich == ch || saves_spell( level, ich ) )
+	/* Not into a Frozen Tomb or a Divine Refuge, nor from one, nor at
+	   a player inside a dungeon (abilities_hero.c). */
+	if ( ich == ch || hostile_room_spell_spares( ch, ich ) || saves_spell( level, ich ) )
 	    continue;
 
 	affect_strip ( ich, gsn_invis			);

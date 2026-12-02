@@ -683,6 +683,10 @@ static bool smoke_may_touch( CHAR_DATA *rch, int slot )
 {
     CHAR_DATA *caster = NULL, *vch;
 
+    /* Never into a Frozen Tomb or a Divine Refuge, whoever threw it -- a
+       mobile's smoke or a pellet's too (review, 2026-12-02). */
+    if ( hero_untouchable( rch, rch, true ) )
+        return false;
     if ( IS_NPC(rch) && !staff_body( rch ) )
         return true;
     if ( staff_body( rch ) || rch->in_room == NULL )
@@ -808,6 +812,9 @@ void spell_smoke_cloud( int sn, int level, CHAR_DATA *ch, void *vo )
         send_to_char( "The smoke will not gather just now.\n\r", ch );
         return;
     }
+    /* A hostile act: the caster's escape grace and Vanish end, whether
+       it was CAST or a smoke pellet (abilities_hero.c). */
+    escape_grace_break( ch );
     smoke[slot].room    = ch->in_room;
     smoke[slot].rounds  = smoke_rounds( );
     smoke[slot].penalty = URANGE( 2, 2 + level / 10, 8 );

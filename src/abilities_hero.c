@@ -30,6 +30,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "magic.h"
+#include "dungeon.h"
 
 /* Declared in fight.c only. */
 void    set_fighting    ( CHAR_DATA *ch, CHAR_DATA *victim );
@@ -440,11 +441,43 @@ int hero_mana_cost( CHAR_DATA *ch, int mana )
     return UMAX( 1, mana / 2 );
 }
 
-/* Divine Refuge forbids harmful magic at anyone else (do_cast). */
+/*
+ * The room spells that hinder whoever they reach with no target named
+ * (TAR_IGNORE): CALM (a hit and damage penalty, and the fight taken away),
+ * FAERIE FOG (stealth stripped) and SMOKE CLOUD (a hit penalty). Hostile
+ * acts like a spell at someone (review, 2026-12-02): Divine Refuge forbids
+ * them, casting one ends the caster's escape grace and Vanish, and they
+ * pass over whom hostile_room_spell_spares names.
+ */
+bool hostile_room_spell( int sn )
+{
+    SPELL_FUN *fun;
+
+    if ( sn <= 0 || sn >= MAX_SKILL )
+        return false;
+    fun = skill_table[sn].spell_fun;
+    return fun == spell_calm || fun == spell_faerie_fog || fun == spell_smoke_cloud;
+}
+
+/* One a hostile room spell of ch's passes over: anyone in a Frozen Tomb
+   or a Divine Refuge -- and everyone, while ch is in one -- and, from a
+   player, a player (or a player's pet or charmie) inside a dungeon, where
+   players never fight each other (dungeon_pk_refused). The caster and
+   their own followers are never spared by the dungeon rule. */
+bool hostile_room_spell_spares( CHAR_DATA *ch, CHAR_DATA *vch )
+{
+    if ( ch == NULL || vch == NULL )
+        return true;
+    return hero_untouchable( ch, vch, true ) || dungeon_pk_refused( ch, vch );
+}
+
+/* Divine Refuge forbids harmful magic at anyone else, and the hostile room
+   spells (do_cast). */
 bool hero_spell_refuses( CHAR_DATA *ch, int sn )
 {
     if ( IS_NPC(ch) || !is_affected( ch, gsn_divine_refuge )
-    ||   sn <= 0 || sn >= MAX_SKILL || skill_table[sn].target != TAR_CHAR_OFFENSIVE )
+    ||   sn <= 0 || sn >= MAX_SKILL
+    ||   ( skill_table[sn].target != TAR_CHAR_OFFENSIVE && !hostile_room_spell( sn ) ) )
         return false;
     send_to_char( "Your divine refuge forbids harmful magic while it lasts.\n\r", ch );
     return true;
