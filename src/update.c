@@ -3350,6 +3350,7 @@ if ( !IS_NPC(ch)
             ||   ch->fighting != NULL
             ||   IS_AFFECTED(ch, AFF_CHARM)
             ||   !IS_AWAKE(ch)
+            ||   is_cowering(ch)        /* Intimidating Roar (abilities_hero.c) */
             ||   ( IS_SET(ch->act, ACT_WIMPY) && IS_AWAKE(wch) )
             ||   !can_see( ch, wch )
             ||   number_bits(1) == 0)
@@ -3372,6 +3373,9 @@ if ( !IS_NPC(ch)
 		&&   ch->level >= vch->level - 7
 		&&   ( !IS_SET(ch->act, ACT_WIMPY) || !IS_AWAKE(vch) )
 		&&   !IS_AFFECTED2(vch,AFF2_GHOST)
+		/* An escape's grace: no aggressive mobile attacks of
+		   its own accord for a few rounds (abilities_hero.c). */
+		&&   !escape_grace_holds( vch )
 		&&   can_see( ch, vch ) )
 		{
 		    if ( number_range( 0, count ) == 0 )
@@ -3430,6 +3434,8 @@ void hate_update( void )
 	    ||   ch->fighting != NULL
 	    ||   IS_AFFECTED(ch, AFF_CHARM)
 	    ||   !IS_AWAKE(ch)
+	    ||   is_cowering(ch)
+	    ||   escape_grace_holds(wch)
 	    ||   ( IS_SET(ch->act, ACT_WIMPY) && IS_AWAKE(wch) )
 	    ||   !can_see( ch, wch )
 	    ||   number_bits(1) == 0

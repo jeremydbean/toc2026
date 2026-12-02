@@ -115,6 +115,10 @@ void do_gain(CHAR_DATA *ch, char *argument)
 	return;
     }
 
+    /* Freddy the training guru teaches heroes only (abilities_hero.c). */
+    if ( hero_trainer_refuses( ch, trainer, gmdata.vnum ) )
+	return;
+
     one_argument(argument,arg);
 
     if ((arg[0] == '\0') || (!str_prefix(arg,"list")))
@@ -320,11 +324,17 @@ void do_gain(CHAR_DATA *ch, char *argument)
 
 /* RT spells and skills show the players spells (or skills) */
 
+/* The SKILLS and SPELLS lists are by level, every level a mortal can learn
+   at: 0 to 59 (LEVEL_IMMORTAL - 1). They stopped below LEVEL_HERO1 (52)
+   and hid the hero abilities (review, 2026-12-01); a staff-only row at 60
+   or more stays out. */
+#define SKILL_LIST_LEVELS   LEVEL_IMMORTAL
+
 void do_spells(CHAR_DATA *ch, char *argument)
 {
     UNUSED_PARAM(argument);
-    char spell_list[LEVEL_HERO1][MAX_STRING_LENGTH];
-    char spell_columns[LEVEL_HERO1];
+    char spell_list[SKILL_LIST_LEVELS][MAX_STRING_LENGTH];
+    char spell_columns[SKILL_LIST_LEVELS];
     int sn,lev,mana;
     bool found = false;
     char buf[MAX_STRING_LENGTH];
@@ -333,7 +343,7 @@ void do_spells(CHAR_DATA *ch, char *argument)
       return;
 
     /* initilize data */
-    for (lev = 0; lev < LEVEL_HERO1; lev++)
+    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
     {
 	spell_columns[lev] = 0;
 	spell_list[lev][0] = '\0';
@@ -344,7 +354,7 @@ void do_spells(CHAR_DATA *ch, char *argument)
       if (skill_table[sn].name == NULL)
 	break;
 
-      if (skill_table[sn].skill_level[ch->class] < LEVEL_HERO1 &&
+      if (skill_table[sn].skill_level[ch->class] < SKILL_LIST_LEVELS &&
 	  skill_table[sn].spell_fun != spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
@@ -352,7 +362,7 @@ void do_spells(CHAR_DATA *ch, char *argument)
 	/* The lists are indexed by level: a row with no level for this class
 	   (petrify's -1) wrote before the array -- SKILLS aborted the game
 	   for an immortal holding every skill (2026-12-01). */
-	if ( lev < 0 || lev >= LEVEL_HERO1 )
+	if ( lev < 0 || lev >= SKILL_LIST_LEVELS )
 	    continue;
 	found = true;
 	if (ch->level < lev)
@@ -383,7 +393,7 @@ void do_spells(CHAR_DATA *ch, char *argument)
       return;
     }
 
-    for (lev = 0; lev < LEVEL_HERO1; lev++)
+    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
       if (spell_list[lev][0] != '\0') {
 	 if(ch->lines)
 	   page_to_char(spell_list[lev],ch);
@@ -397,8 +407,8 @@ void do_spells(CHAR_DATA *ch, char *argument)
 void do_skills(CHAR_DATA *ch, char *argument)
 {
     UNUSED_PARAM(argument);
-    char skill_list[LEVEL_HERO1][MAX_STRING_LENGTH];
-    char skill_columns[LEVEL_HERO1];
+    char skill_list[SKILL_LIST_LEVELS][MAX_STRING_LENGTH];
+    char skill_columns[SKILL_LIST_LEVELS];
     int sn,lev;
     bool found = false;
     char buf[MAX_STRING_LENGTH];
@@ -407,7 +417,7 @@ void do_skills(CHAR_DATA *ch, char *argument)
       return;
 
     /* initilize data */
-    for (lev = 0; lev < LEVEL_HERO1; lev++)
+    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
     {
 	skill_columns[lev] = 0;
 	skill_list[lev][0] = '\0';
@@ -419,7 +429,7 @@ void do_skills(CHAR_DATA *ch, char *argument)
 	break;
 
 
-      if (skill_table[sn].skill_level[ch->class] < LEVEL_HERO1 &&
+      if (skill_table[sn].skill_level[ch->class] < SKILL_LIST_LEVELS &&
 	  skill_table[sn].spell_fun == spell_null &&
 	  ch->pcdata->learned[sn] > 0)
       {
@@ -427,7 +437,7 @@ void do_skills(CHAR_DATA *ch, char *argument)
 	/* The lists are indexed by level: a row with no level for this class
 	   (petrify's -1) wrote before the array -- SKILLS aborted the game
 	   for an immortal holding every skill (2026-12-01). */
-	if ( lev < 0 || lev >= LEVEL_HERO1 )
+	if ( lev < 0 || lev >= SKILL_LIST_LEVELS )
 	    continue;
 	found = true;
         if (ch->level < lev)
@@ -455,7 +465,7 @@ void do_skills(CHAR_DATA *ch, char *argument)
       return;
     }
 
-    for (lev = 0; lev < LEVEL_HERO1; lev++)
+    for (lev = 0; lev < SKILL_LIST_LEVELS; lev++)
       if (skill_list[lev][0] != '\0')
 	send_to_char(skill_list[lev],ch);
     send_to_char("\n\r",ch);

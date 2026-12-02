@@ -1262,6 +1262,13 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 {
     AFFECT_DATA *paf;
     int sn, gn, i;
+    /* The pools as if every round effect had ended (abilities_hero.c):
+       round effects are not saved, so neither is what they add. */
+    int s_hit, s_max_hit, s_mana, s_max_mana;
+    long long s_carry_hit, s_carry_mana;
+
+    hero_saved_pools( ch, &s_hit, &s_max_hit, &s_carry_hit,
+                      &s_mana, &s_max_mana, &s_carry_mana );
 
     fprintf( fp, "#%s\n", IS_NPC(ch) ? "MOB" : "PLAYER"	);
 
@@ -1375,7 +1382,7 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
                 : ch->in_room == NULL ? 3001 : ch->in_room->vnum );
 
     fprintf( fp, "HMV  %d %d %d %d %d %d\n",
-	ch->hit, ch->max_hit, ch->mana, ch->max_mana, ch->move, ch->max_move );
+	s_hit, s_max_hit, s_mana, s_max_mana, ch->move, ch->max_move );
     sanitize_carried_money(ch);
     if (ch->pcdata->bank < 0) ch->pcdata->bank = 0;
     if (ch->pcdata->casino_winnings < 0) ch->pcdata->casino_winnings = 0;
@@ -1602,10 +1609,10 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	/* What a clamped maximum carries past POOL_MAX (pool_max_adjust):
 	   reset_char's full rebuild takes the bonuses off the saved
 	   maximum, and without it took them off the clamped value. */
-	if ( ch->pool_carry[POOL_CARRY_HIT] != 0 || ch->pool_carry[POOL_CARRY_MANA] != 0
+	if ( s_carry_hit != 0 || s_carry_mana != 0
 	||   ch->pool_carry[POOL_CARRY_MOVE] != 0 )
-	    fprintf( fp, "PoolCarry %lld %lld %lld\n", ch->pool_carry[POOL_CARRY_HIT],
-		     ch->pool_carry[POOL_CARRY_MANA], ch->pool_carry[POOL_CARRY_MOVE] );
+	    fprintf( fp, "PoolCarry %lld %lld %lld\n", s_carry_hit,
+		     s_carry_mana, ch->pool_carry[POOL_CARRY_MOVE] );
 
 
 /*	if(ch->were_shape.were_type != NULL)*/

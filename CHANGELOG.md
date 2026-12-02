@@ -8,6 +8,28 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-01 -- new abilities, stage 3a: escapes, hero powers, Heroism
+
+- Fifteen abilities for heroes, sold (GAIN) and practised by Freddy the
+  training guru (WALKTO GURU), who refuses anyone below level 51: Frozen
+  Tomb (mage 53), Vanish (thief 54), Divine Refuge (cleric 52), Feign Death
+  (monk 52), Soul Exchange (necromancer 54), Intimidating Roar (warrior 53),
+  Last Stand (warrior 58), Spellsurge (mage 57), Hymn of Renewal (cleric
+  55), Shadow Dance (thief 58), Bladestorm (warrior 55), Touch of Karma
+  (monk 54), Seven-Sided Strike (monk 57), Army of the Dead (necromancer
+  56) and Heroism (every class, 51). `src/abilities_hero.c`.
+- Escapes end the fight, name the aggressive mobiles in it, and leave an
+  escape grace: two combat rounds in which no aggressive mobile attacks of
+  its own accord (aggr_update, hate_update, hunting, check_assist). Each is
+  once in ten minutes; none works while one of Hyrule's own fights you.
+- Their round effects count every round, fighting or not
+  (`round_effects_pulse`). Cooldowns in COOLDOWNS, round effects in
+  AFFECTS and GMCP.
+- Launch grant release 2: a character who had release 1 gets only these,
+  at 20% where its level allows, with a short notice.
+- MAX_SKILL 270, MAX_GAIN 16. Fixture mobile 32703, an aggressive cave
+  troll. `tests/test_new_abilities_stage3a.py`.
+
 ### 2026-12-01 -- review of the review fixes
 
 - Old shout bans: before today a staff NOSHOUT and a player's own shouts-off

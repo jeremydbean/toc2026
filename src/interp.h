@@ -343,6 +343,23 @@ DECLARE_DO_FUN( do_stillmind );
 DECLARE_DO_FUN( do_despair );
 DECLARE_DO_FUN( do_cooldowns );
 DECLARE_DO_FUN( do_bestiary );
+
+/* The new abilities, stage 3a (abilities_hero.c). */
+DECLARE_DO_FUN( do_tomb );
+DECLARE_DO_FUN( do_vanish );
+DECLARE_DO_FUN( do_refuge );
+DECLARE_DO_FUN( do_feign );
+DECLARE_DO_FUN( do_soulexchange );
+DECLARE_DO_FUN( do_roar );
+DECLARE_DO_FUN( do_laststand );
+DECLARE_DO_FUN( do_spellsurge );
+DECLARE_DO_FUN( do_hymn );
+DECLARE_DO_FUN( do_shadowdance );
+DECLARE_DO_FUN( do_bladestorm );
+DECLARE_DO_FUN( do_karma );
+DECLARE_DO_FUN( do_sevenstrike );
+DECLARE_DO_FUN( do_army );
+DECLARE_DO_FUN( do_heroism );
 DECLARE_DO_FUN( do_grantmap );
 DECLARE_DO_FUN( do_cartographer );
 DECLARE_DO_FUN( do_disaster );

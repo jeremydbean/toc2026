@@ -70,6 +70,24 @@ A 0 0 S
 8 8 1 0
 0 0 M 0
 
+#32704
+cave troll fixture~
+a cave troll~
+A cave troll crouches here, glaring at anyone who comes near.
+~
+A test fixture: an aggressive sentinel of level 55, so it attacks heroes
+of its own accord (and, below immortal level, cannot see through
+stealth), with a feeble blow and hit points to last
+(tests/test_new_abilities_stage3a.py: the escapes' grace).
+~
+troll~
+ABF 0 0 S
+55 0 100d100+50000 10d10+100 1d2+0 17
+-8 -8 -8 -8
+0 0 0 0
+8 8 1 0
+0 0 M 0
+
 #0
 
 #OBJECTS

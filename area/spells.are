@@ -1497,5 +1497,305 @@ Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:53
 See also: ANIMATE PARTS, NEW ABILITIES
 ~
 
+0 TOMB 'FROZEN TOMB'~
+Syntax: tomb  (or frozen tomb)
+
+Ice seals you in for two combat rounds: you take no damage and can do
+nothing but look (AFFECTS, SCORE, COOLDOWNS).  Every fight you are in
+ends -- yours, and everyone's fighting you.  It protects from blows and
+spells, not from hunger, thirst, disasters or death traps.
+
+  - Ends the fight and names any aggressive mobile in it.  Then, for two
+    rounds, no aggressive mobile attacks you of its own accord: move on
+    or RECALL.  The grace never holds off a player, and it ends if you
+    attack or cast harm at anyone.
+  - Against other players it works about three times in four; a failed
+    attempt still uses the cooldown.  Not usable in duels or the arena.
+  - Not while one of Hyrule's own is fighting you.
+  - 60 mana, one round of lag, then ten minutes (COOLDOWNS).  Not while
+    silenced.
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:53  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 VANISH~
+Syntax: vanish
+
+You drop out of the fight and out of sight: stealth of your own for
+about two hours, without the STEALTH skill.  After a fight with a
+player you drop out of the fight but not out of sight: no stealth until
+the ticks after a battle pass.  It ends early if you attack or cast at
+someone, go VISIBLE, are caught in faerie fog, or fall asleep.  As with
+STEALTH, a mobile of immortal level still sees you.
+
+  - Ends the fight and names any aggressive mobile in it.  Then, for two
+    rounds, no aggressive mobile attacks you of its own accord: move on
+    or RECALL.  The grace never holds off a player, and it ends if you
+    attack or cast harm at anyone.
+  - Against other players it works about three times in four; a failed
+    attempt still uses the cooldown.  Not usable in duels or the arena.
+  - Not while one of Hyrule's own is fighting you.
+  - Not in a Hyrule guardian's chamber.
+  - 50 movement, one round of lag, then ten minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:54  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: STEALTH, COOLDOWNS, NEW ABILITIES
+~
+
+0 FEIGN 'FEIGN DEATH'~
+Syntax: feign  (or feign death)
+
+You drop as if dead.  Your foes lose interest -- no grudge, no hunt --
+and the fight ends.
+
+  - Ends the fight and names any aggressive mobile in it.  Then, for two
+    rounds, no aggressive mobile attacks you of its own accord: move on
+    or RECALL.  The grace never holds off a player, and it ends if you
+    attack or cast harm at anyone.
+  - Against other players it works about three times in four; a failed
+    attempt still uses the cooldown.  Not usable in duels or the arena.
+  - Not while one of Hyrule's own is fighting you.
+  - 30 movement, one round of lag, then ten minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:52  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 SOULEXCHANGE 'SOUL EXCHANGE'~
+Syntax: soulexchange  (or soul exchange)
+
+Your undead servant in the room takes over your fight: every mobile
+fighting you turns on it, and you step out.  You need a servant here
+(CREATE SKELETON, WRAITH or VAMPIRE, or one of your ARMY).  A player
+fighting you is let go of, and chooses their own foe.
+
+  - Names any aggressive mobile in the fight; then two rounds of grace
+    in which no aggressive mobile attacks you of its own accord.  The
+    grace never holds off a player, and it ends if you attack or cast
+    harm at anyone.
+  - Against other players it works about three times in four; a failed
+    attempt still uses the cooldown.  Not usable in duels or the arena.
+  - Not while one of Hyrule's own is fighting you, nor while silenced.
+  - 50 mana, one round of lag, then ten minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:54
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 ROAR 'INTIMIDATING ROAR'~
+Syntax: roar  (or intimidating roar)
+
+Every mobile fighting you except the one you are fighting breaks off
+and cowers for two rounds; it then starts no fight for two more.  You
+keep fighting your target.
+
+  - Says which of them are aggressive.  Hyrule's own, the treasure
+    goblin and other players' pets are not cowed.  A player (or a
+    player's pet) fighting you, other than your target, falls back
+    instead -- and may come straight back.
+  - Against other players it works about three times in four; a failed
+    attempt still uses the cooldown.  Not usable in duels or the arena.
+  - 40 movement, one round of lag, then ten minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:53  Monk:N/A  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 LASTSTAND 'LAST STAND'~
+Syntax: laststand  (or last stand)
+
+For four combat rounds your maximum hit points rise by 30%, and you are
+healed by as much.  When it ends the maximum goes back, and anything
+above it is lost; quitting ends it the same way.
+
+  - Against other players it works about three times in four; a failed
+    attempt still uses the cooldown.  Not usable in duels or the arena.
+  - 50 movement, one round of lag, then ten minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:58  Monk:N/A  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 SPELLSURGE~
+Syntax: spellsurge
+
+For four combat rounds your spells do 30% more damage and cost half the
+mana.  When it ends a fifth of your maximum mana drains away, and
+quitting while it lasts drains it as well.
+
+  - One round of lag, then twenty minutes (COOLDOWNS).  Not while
+    silenced.
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:57  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 HYMN 'HYMN OF RENEWAL'~
+Syntax: hymn  (or hymn of renewal)
+
+You sing for three combat rounds, and each round everyone in your group
+in the room is mended.  A blow that lands on you can break the hymn.
+
+  - 80 mana, two rounds of lag, then five minutes (COOLDOWNS).  Not
+    while silenced.
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:55  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: RENEWAL, COOLDOWNS, NEW ABILITIES
+~
+
+0 SHADOWDANCE 'SHADOW DANCE'~
+Syntax: shadowdance  (or shadow dance)
+
+For three combat rounds you can BACKSTAB in the middle of a fight, at
+full strength and at a wounded foe; BACKSTAB alone strikes the one you
+are fighting.  A backstab in a fight is never a fatality.
+
+  - Needs a fight; out of one, BACKSTAB is as ever.
+  - 60 movement, one round of lag, then five minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:58  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: BACKSTAB, CIRCLE, COOLDOWNS, NEW ABILITIES
+~
+
+0 BLADESTORM~
+Syntax: bladestorm
+
+For three combat rounds you make a Sweeping Strike every round: a blow
+at every mobile fighting you or your group, while you are awake.
+Meanwhile nothing bashes, trips or stuns you, and you cannot flee:
+WIMPY and WIMPY AFK do not try either.
+
+  - Needs a weapon and a fight.  80 movement, one round of lag, then
+    five minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:55  Monk:N/A  Necromancer:N/A
+
+See also: SWEEPING STRIKE, COOLDOWNS, NEW ABILITIES
+~
+
+0 KARMA 'TOUCH OF KARMA'~
+Syntax: karma  (or touch of karma)
+
+For four combat rounds half of every blow that lands on you is dealt
+back to whoever struck it, up to four times your level a round.  It
+never kills the striker.
+
+  - On a player only as blindness works: one more than five levels
+    below you, unless you are both castle members.
+  - 50 mana, one round of lag, then five minutes (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:54  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 SEVENSTRIKE 'SEVEN-SIDED STRIKE'~
+Syntax: sevenstrike  (or seven-sided strike)
+
+One strike at each of up to seven mobiles fighting you or your group,
+each an ordinary blow that can miss.
+
+  - Needs a fight.  60 movement, two rounds of lag, then two minutes
+    (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:57  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 ARMY 'ARMY OF THE DEAD'~
+Syntax: army  (or army of the dead)
+
+Three skeletal warriors claw out of the ground and fight for you for
+five combat rounds, then crumble.  They do not count against the
+undead servants you can control.
+
+  - Needs a fight.  100 mana, two rounds of lag, then ten minutes
+    (COOLDOWNS).  Not while silenced.
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:N/A  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:56
+
+See also: SOUL EXCHANGE, COOLDOWNS, NEW ABILITIES
+~
+
+0 HEROISM~
+Syntax: heroism
+
+Everyone in your group in the room is hasted and does 10% more damage
+for four combat rounds.  Afterwards each of them is spent for ten
+minutes, and Heroism does nothing for them until that passes.
+
+  - Any class.  50 movement, one round of lag, then ten minutes
+    (COOLDOWNS).
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:51  Cleric:51  Thief:51  Warrior:51  Monk:51  Necromancer:51
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
+0 REFUGE 'DIVINE REFUGE'~
+Syntax: refuge  (or divine refuge)
+
+A divine light makes you untouchable for three combat rounds, and the
+fight ends.  While it lasts you can attack nobody and cast nothing
+harmful, but you can move, RECALL and cast on yourself -- a heal.  It
+protects from blows and spells, not from hunger, thirst, disasters or
+death traps.
+
+  - Ends the fight and names any aggressive mobile in it.  Then, for two
+    rounds, no aggressive mobile attacks you of its own accord: move on
+    or RECALL.  The grace never holds off a player, and it ends if you
+    attack or cast harm at anyone.
+  - Against other players it works about three times in four; a failed
+    attempt still uses the cooldown.  Not usable in duels or the arena.
+  - Not while one of Hyrule's own is fighting you.
+  - 60 mana, one round of lag, then ten minutes (COOLDOWNS).  Not while
+    silenced.
+  - Heroes, from Freddy the training guru (WALKTO GURU).
+
+Minimum level by class (GAINLIST shows who sells it):
+Mage:N/A  Cleric:52  Thief:N/A  Warrior:N/A  Monk:N/A  Necromancer:N/A
+
+See also: COOLDOWNS, NEW ABILITIES
+~
+
 0 $~
 #$

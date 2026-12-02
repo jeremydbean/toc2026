@@ -653,7 +653,8 @@ bool afk_escape_attack( CHAR_DATA *victim, CHAR_DATA *attacker )
     ||   victim->pcdata == NULL || !IS_SET(victim->act, PLR_AFK)
     ||   ( escape = victim->pcdata->afk_escape ) == 0
     ||   victim->hit <= 0 || victim->position <= POS_STUNNED
-    ||   ( was_in = victim->in_room ) == NULL )
+    ||   ( was_in = victim->in_room ) == NULL
+    ||   bladestorm_holds( victim ) )   /* no way out of one (abilities_hero.c) */
         return false;
 
     if ( escape == AFK_ESCAPE_FLEE )

@@ -252,6 +252,26 @@ int16_t		gsn_still_mind;
 int16_t		gsn_mana_ward;
 int16_t		gsn_corpse_burst;
 int16_t		gsn_silence;
+
+/* The new abilities, stage 3a (abilities_hero.c). */
+int16_t		gsn_frozen_tomb;
+int16_t		gsn_vanish;
+int16_t		gsn_divine_refuge;
+int16_t		gsn_feign_death;
+int16_t		gsn_soul_exchange;
+int16_t		gsn_intimidating_roar;
+int16_t		gsn_last_stand;
+int16_t		gsn_spellsurge;
+int16_t		gsn_hymn_of_renewal;
+int16_t		gsn_shadow_dance;
+int16_t		gsn_bladestorm;
+int16_t		gsn_touch_of_karma;
+int16_t		gsn_seven_sided_strike;
+int16_t		gsn_army_of_the_dead;
+int16_t		gsn_heroism;
+int16_t		gsn_escape_grace;
+int16_t		gsn_cowering;
+int16_t		gsn_heroism_spent;
 /*
  * Locals.
  */

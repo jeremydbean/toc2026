@@ -59,6 +59,22 @@ static const struct
     { &gsn_war_cry,        600 },
     { &gsn_guardian_angel, 900 },
     { &gsn_still_mind,     120 },
+    /* Stage 3a (abilities_hero.c): each escape once in ten minutes. */
+    { &gsn_frozen_tomb,        600 },
+    { &gsn_vanish,             600 },
+    { &gsn_divine_refuge,      600 },
+    { &gsn_feign_death,        600 },
+    { &gsn_soul_exchange,      600 },
+    { &gsn_intimidating_roar,  600 },
+    { &gsn_last_stand,         600 },
+    { &gsn_spellsurge,        1200 },
+    { &gsn_hymn_of_renewal,    300 },
+    { &gsn_shadow_dance,       300 },
+    { &gsn_bladestorm,         300 },
+    { &gsn_touch_of_karma,     300 },
+    { &gsn_seven_sided_strike, 120 },
+    { &gsn_army_of_the_dead,   600 },
+    { &gsn_heroism,            600 },
     { NULL,                  0 }
 };
 
@@ -82,16 +98,23 @@ void affect_to_char_rounds( CHAR_DATA *ch, AFFECT_DATA *paf, int rounds )
     AFFECT_DATA *before = ch->affected;
 
     affect_to_char( ch, paf );
-    /* affect_to_char puts the new affect first, or refuses it. */
+    /* affect_to_char puts the new affect first, or refuses it. It does not
+       copy the level; a round effect keeps its caster's (review,
+       2026-12-01). */
     if ( ch->affected != NULL && ch->affected != before )
+    {
         ch->affected->rounds = sh_int_clamp( rounds < 1 ? 1 : rounds );
+        ch->affected->level  = paf->level;
+    }
 }
 
 /* char_update leaves a round affect alone while its bearer fights: the
-   rounds are counting it. */
+   rounds are counting it. Stage 3a's run free, fighting or not
+   (round_effects_pulse, abilities_hero.c), so the tick never ends them. */
 bool round_affect_holds( CHAR_DATA *ch, const AFFECT_DATA *paf )
 {
-    return paf != NULL && paf->rounds > 0 && ch->fighting != NULL;
+    return paf != NULL && paf->rounds > 0
+        && ( ch->fighting != NULL || round_affect_free_running( paf ) );
 }
 
 static void renewal_mend( CHAR_DATA *ch, int base )
@@ -116,7 +139,8 @@ void round_effects_update( CHAR_DATA *ch )
     for ( paf = ch->affected; paf != NULL; paf = paf_next )
     {
         paf_next = paf->next;
-        if ( paf->rounds <= 0 )
+        /* Stage 3a's count in round_effects_pulse, for everyone. */
+        if ( paf->rounds <= 0 || round_affect_free_running( paf ) )
             continue;
         if ( paf->type == gsn_renewal )
             renewal_mend( ch, paf->modifier );
@@ -530,6 +554,34 @@ static const char *round_affect_what( const AFFECT_DATA *paf, int *named_sn,
         snprintf( buf, size, "mending %d+d6 a round", paf->modifier );
         return buf;
     }
+    /* Stage 3a (abilities_hero.c). */
+    if ( paf->type == gsn_escape_grace )
+        return "aggressive foes hold off";
+    if ( paf->type == gsn_frozen_tomb )
+        return "sealed in ice, untouchable, cannot act";
+    if ( paf->type == gsn_divine_refuge )
+        return "untouchable, harming nobody";
+    if ( paf->type == gsn_cowering )
+        return "cowering, starts no fight";
+    if ( paf->type == gsn_last_stand )
+    {
+        snprintf( buf, size, "max hp %+d", paf->modifier );
+        return buf;
+    }
+    if ( paf->type == gsn_spellsurge )
+        return "spells 30% stronger at half the mana";
+    if ( paf->type == gsn_hymn_of_renewal )
+        return "mending your group each round";
+    if ( paf->type == gsn_shadow_dance )
+        return "BACKSTAB works mid-fight";
+    if ( paf->type == gsn_bladestorm )
+        return "sweeping every round, no bash, trip or stun, no fleeing";
+    if ( paf->type == gsn_touch_of_karma )
+        return "half of each blow struck back";
+    if ( paf->type == gsn_army_of_the_dead )
+        return "crumbles when it ends";
+    if ( paf->type == gsn_heroism )
+        return "hasted, 10% more damage";
     if ( paf->location != APPLY_NONE && paf->modifier != 0 )
     {
         snprintf( buf, size, "%s %+d", affect_loc_name( paf->location ), paf->modifier );
@@ -577,6 +629,16 @@ bool ability_affect_describe( const AFFECT_DATA *paf, const char *dur_str,
     if ( paf->type == gsn_guardian_angel )
     {
         snprintf( buf, size, " turns one killing blow aside, for %s", dur_str );
+        return true;
+    }
+    if ( paf->type == gsn_vanish )
+    {
+        snprintf( buf, size, " hides you in stealth, for %s", dur_str );
+        return true;
+    }
+    if ( paf->type == gsn_heroism_spent )
+    {
+        snprintf( buf, size, " -- heroism does nothing for you, for %s", dur_str );
         return true;
     }
     return false;
@@ -671,7 +733,7 @@ bool ability_spell_refuses( CHAR_DATA *ch, int sn, CHAR_DATA *victim )
 
 /* Whether ch may use this skill at all: players only, known at their
    level, not a ghost. */
-static bool ability_ready( CHAR_DATA *ch, int sn )
+bool ability_ready( CHAR_DATA *ch, int sn )
 {
     char buf[MAX_STRING_LENGTH];
 
@@ -691,7 +753,7 @@ static bool ability_ready( CHAR_DATA *ch, int sn )
     return true;
 }
 
-static bool ability_roll( CHAR_DATA *ch, int sn )
+bool ability_roll( CHAR_DATA *ch, int sn )
 {
     return skill_roll_landed( ch, number_percent( ) < get_skill( ch, sn ) );
 }

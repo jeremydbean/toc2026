@@ -1742,6 +1742,8 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
                 !IS_SET(to_room->room_flags, ROOM_SAFE) &&
                 !IS_AFFECTED(fch, AFF_CALM) &&
                 !IS_AFFECTED(fch, AFF_CHARM) &&
+                !is_cowering(fch) &&           /* Intimidating Roar */
+                !escape_grace_holds(ch) &&     /* abilities_hero.c */
                 IS_AWAKE(fch) )
 		 {
 		   if ( ch->level < LEVEL_IMMORTAL
@@ -3256,6 +3258,7 @@ void do_sleep( CHAR_DATA *ch, char *argument )
 
     if( IS_AFFECTED2( ch, AFF2_STEALTH) )
        affect_strip(ch, gsn_stealth);
+    vanish_break( ch );     /* asleep, no Vanish (abilities_hero.c) */
 
     if( ch->battleticks <= 0
     &&  ( chance = get_skill(ch,gsn_phase) ) > 1
@@ -3555,6 +3558,7 @@ void do_visible( CHAR_DATA *ch, char *argument )
     affect_strip ( ch, gsn_mass_invis			);
     affect_strip ( ch, gsn_sneak			);
     affect_strip ( ch, gsn_stealth                      );
+    vanish_break ( ch );
     affect_strip ( ch, gsn_ghostly_presence             );
     REMOVE_BIT   ( ch->affected_by, AFF_HIDE		);
     REMOVE_BIT   ( ch->affected_by, AFF_INVISIBLE	);

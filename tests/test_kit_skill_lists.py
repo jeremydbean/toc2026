@@ -24,7 +24,10 @@ PW = "Zkitlist1"
 class SourceTests(unittest.TestCase):
     def test_lists_and_kit_are_guarded(self) -> None:
         skills = (ROOT / "src" / "skills.c").read_text(encoding="latin-1")
-        self.assertEqual(skills.count("if ( lev < 0 || lev >= LEVEL_HERO1 )"), 2)
+        # Every level a mortal learns at, 0-59, since the stage 3a review
+        # (tests/test_new_abilities_stage3a.py); the guard is the same.
+        self.assertIn("#define SKILL_LIST_LEVELS   LEVEL_IMMORTAL", skills)
+        self.assertEqual(skills.count("if ( lev < 0 || lev >= SKILL_LIST_LEVELS )"), 2)
         handler = (ROOT / "src" / "handler.c").read_text(encoding="latin-1")
         kit = handler[handler.index("void grant_full_kit"):]
         self.assertIn("skill_level[cl] >= 0", kit[:900])

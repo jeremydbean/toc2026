@@ -1197,6 +1197,26 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	   }
     },
 
+    {  /* Freddy Krugar, the training guru (WALKTO GURU): the new
+          abilities of stage 3a (2026-12-01), each class its own, to
+          heroes only (hero_trainer_refuses, abilities_hero.c). */
+	   59,            CLASS_ANY,      GUILD_ANY,
+	   {
+	   "frozen tomb",    "vanish",           "divine refuge",
+	   "feign death",    "soul exchange",    "intimidating roar",
+	   "last stand",     "spellsurge",       "hymn of renewal",
+	   "shadow dance",   "bladestorm",       "touch of karma",
+	   "seven-sided strike", "army of the dead", "heroism"
+	   },
+	   {
+	   "frozen tomb",    "vanish",           "divine refuge",
+	   "feign death",    "soul exchange",    "intimidating roar",
+	   "last stand",     "spellsurge",       "hymn of renewal",
+	   "shadow dance",   "bladestorm",       "touch of karma",
+	   "seven-sided strike", "army of the dead", "heroism"
+	   }
+    },
+
     /* The end. Every reader stops at vnum 0, and there was none: each
        walk of this table ran off its end into whatever the linker put
        next until something there happened to read as zero. */
@@ -4014,6 +4034,155 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
         spell_null,             TAR_IGNORE,             POS_DEAD,
         &gsn_silence,           SLOT( 0),     0,     0,
         "",                     "You can speak again."
+    },
+
+    /* The new abilities, stage 3a (owner, 2026-12-01; abilities_hero.c,
+       HELP NEW ABILITIES): the heroes' escapes and powers, taught by
+       Freddy the training guru (59) to heroes only, and Heroism for every
+       class. Escape grace, cowering and heroism spent are only affects,
+       at level 72 like silence. */
+    {
+        "frozen tomb",
+        { 53, 62, 62, 62, 62, 62 },     { 3, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_frozen_tomb,      SLOT( 0),     0,     12,
+        "",                     "The ice around you cracks and falls away."
+    },
+
+    {
+        "vanish",
+        { 62, 62, 54, 62, 62, 62 },     { 0, 0, 3, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_vanish,           SLOT( 0),     0,     12,
+        "",                     "You step out of the shadows you vanished into."
+    },
+
+    {
+        "divine refuge",
+        { 62, 52, 62, 62, 62, 62 },     { 0, 3, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_divine_refuge,    SLOT( 0),     0,     12,
+        "",                     "Your divine refuge fades."
+    },
+
+    {
+        "feign death",
+        { 62, 62, 62, 62, 52, 62 },     { 0, 0, 0, 0, 3, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_feign_death,      SLOT( 0),     0,     12,
+        "",                     "!Feign Death!"
+    },
+
+    {
+        "soul exchange",
+        { 62, 62, 62, 62, 62, 54 },     { 0, 0, 0, 0, 0, 3 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_soul_exchange,    SLOT( 0),     0,     12,
+        "",                     "!Soul Exchange!"
+    },
+
+    {
+        "intimidating roar",
+        { 62, 62, 62, 53, 62, 62 },     { 0, 0, 0, 3, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_intimidating_roar,  SLOT( 0),     0,     12,
+        "",                     "!Intimidating Roar!"
+    },
+
+    {
+        "last stand",
+        { 62, 62, 62, 58, 62, 62 },     { 0, 0, 0, 3, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_last_stand,       SLOT( 0),     0,     12,
+        "",                     "Your last stand is over, and your strength ebbs back to its measure."
+    },
+
+    {
+        "spellsurge",
+        { 57, 62, 62, 62, 62, 62 },     { 3, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_spellsurge,       SLOT( 0),     0,     12,
+        "",                     "The spellsurge ebbs away, and drains your mana with it."
+    },
+
+    {
+        "hymn of renewal",
+        { 62, 55, 62, 62, 62, 62 },     { 0, 3, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_hymn_of_renewal,  SLOT( 0),     0,     24,
+        "",                     "Your hymn of renewal falls silent."
+    },
+
+    {
+        "shadow dance",
+        { 62, 62, 58, 62, 62, 62 },     { 0, 0, 3, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_shadow_dance,     SLOT( 0),     0,     12,
+        "",                     "You step out of the shadow dance."
+    },
+
+    {
+        "bladestorm",
+        { 62, 62, 62, 55, 62, 62 },     { 0, 0, 0, 3, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_bladestorm,       SLOT( 0),     0,     12,
+        "",                     "Your bladestorm slows and stops."
+    },
+
+    {
+        "touch of karma",
+        { 62, 62, 62, 62, 54, 62 },     { 0, 0, 0, 0, 3, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_touch_of_karma,   SLOT( 0),     0,     12,
+        "karmic backlash",      "The touch of karma leaves you."
+    },
+
+    {
+        "seven-sided strike",
+        { 62, 62, 62, 62, 57, 62 },     { 0, 0, 0, 0, 3, 0 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_seven_sided_strike,  SLOT( 0),     0,     24,
+        "",                     "!Seven-Sided Strike!"
+    },
+
+    {
+        "army of the dead",
+        { 62, 62, 62, 62, 62, 56 },     { 0, 0, 0, 0, 0, 3 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_army_of_the_dead,  SLOT( 0),     0,     24,
+        "",                     "!Army Of The Dead!"
+    },
+
+    {
+        "heroism",
+        { 51, 51, 51, 51, 51, 51 },     { 2, 2, 2, 2, 2, 2 },
+        spell_null,             TAR_IGNORE,             POS_FIGHTING,
+        &gsn_heroism,          SLOT( 0),     0,     12,
+        "",                     "The heroism leaves you."
+    },
+
+    {
+        "escape grace",
+        { 72, 72, 72, 72, 72, 72 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_escape_grace,     SLOT( 0),     0,     0,
+        "",                     "Your moment of grace is over: aggressive foes may attack again."
+    },
+
+    {
+        "cowering",
+        { 72, 72, 72, 72, 72, 72 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_cowering,         SLOT( 0),     0,     0,
+        "",                     "!Cowering!"
+    },
+
+    {
+        "heroism spent",
+        { 72, 72, 72, 72, 72, 72 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_heroism_spent,    SLOT( 0),     0,     0,
+        "",                     "You feel ready to be heroic again."
     }
 
 };

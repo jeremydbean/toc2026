@@ -94,6 +94,7 @@ set(SRC_FILES
     src/lfg.c
     src/abilities.c
     src/abilities_round.c
+    src/abilities_hero.c
     src/blackmarket.c
     src/fixes.c
     src/goblin.c

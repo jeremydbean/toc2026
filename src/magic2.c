@@ -1616,6 +1616,14 @@ void do_confuse( CHAR_DATA *ch, char *argument )
         return;
     }
 
+    /* No stun lands inside a bladestorm (abilities_hero.c). */
+    if ( bladestorm_shrugs( ch, victim, "confusion" ) )
+    {
+        psionic_start_combat( ch, victim );
+        WAIT_STATE( ch, skill_table[gsn_confuse].beats );
+        return;
+    }
+
     af.type       = gsn_confuse;
     af.level      = (sh_int)(ch->level);
     af.duration   = (sh_int)(4 + (ch->level >= 30) + (ch->level >= 40));
@@ -4366,9 +4374,12 @@ static int undead_budget_used( CHAR_DATA *ch )
            is_same_group, a necro following anyone counted none and the
            cap was gone. A servant whose charm has lapsed has no master
            and costs nothing. */
+        /* Army of the Dead's skeletons are borrowed for a few rounds and
+           crumble on their own: they cost nothing (abilities_hero.c). */
         if ( IS_NPC( gch ) && gch->master == ch
           && gch->pIndexData != NULL
-          && gch->pIndexData->vnum == MOB_VNUM_ANIMATE )
+          && gch->pIndexData->vnum == MOB_VNUM_ANIMATE
+          && !is_affected( gch, gsn_army_of_the_dead ) )
             used += undead_servant_cost( gch );
     }
 

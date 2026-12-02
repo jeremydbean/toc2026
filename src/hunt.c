@@ -757,7 +757,10 @@ void hunt_victim(CHAR_DATA *ch, int ANNOY)
 	    return;
 	} */
 
-	if (!IS_SET(ch->in_room->room_flags,ROOM_SAFE) && can_see(ch,ch->hunting))
+	/* Not at someone in an escape's grace, nor while cowering
+	   (abilities_hero.c). */
+	if (!IS_SET(ch->in_room->room_flags,ROOM_SAFE) && can_see(ch,ch->hunting)
+	&&  !escape_grace_holds(ch->hunting) && !is_cowering(ch))
 	{
 	    if (ch->position == POS_RESTING || ch->position == POS_SITTING)
 		do_stand(ch,"");

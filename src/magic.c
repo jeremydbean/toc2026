@@ -828,6 +828,10 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	    return;
 	}
 
+	/* No harmful magic from a Divine Refuge (abilities_hero.c). */
+	if ( ch != victim && hero_spell_refuses( ch, sn ) )
+	    return;
+
 	if ( !IS_NPC(ch) )
 	{
 
@@ -979,10 +983,23 @@ void do_cast( CHAR_DATA *ch, char *argument )
                         : ( skill_table[sn].target == TAR_CHAR_SELF ? ch : NULL ) ) )
 	return;
 
+    /* Spellsurge halves it (abilities_hero.c). */
+    mana = hero_mana_cost( ch, mana );
+
     if ( !IS_NPC(ch) && ch->mana < mana )
     {
 	send_to_char( "You don't have enough mana.\n\r", ch );
 	return;
+    }
+
+    /* Casting at someone ends a Vanish; casting harm at them ends the
+       escape grace too (abilities_hero.c). */
+    if ( victim != NULL && victim != ch )
+    {
+	if ( skill_table[sn].target == TAR_CHAR_OFFENSIVE )
+	    escape_grace_break( ch );
+	else
+	    vanish_break( ch );
     }
 
     if(IS_SET(ch->in_room->room_flags, ROOM_SILENT) && !IS_IMMORTAL(ch))
@@ -3323,6 +3340,7 @@ void spell_faerie_fog( int sn, int level, CHAR_DATA *ch, void *vo )
 	affect_strip ( ich, gsn_mass_invis		);
 	affect_strip ( ich, gsn_sneak			);
 	affect_strip ( ich, gsn_stealth			);
+	vanish_break ( ich );
 	REMOVE_BIT   ( ich->affected_by, AFF_HIDE	);
 	REMOVE_BIT   ( ich->affected_by, AFF_INVISIBLE	);
 	REMOVE_BIT   ( ich->affected_by, AFF_SNEAK	);
@@ -4982,6 +5000,8 @@ void spell_sleep( int sn, int level, CHAR_DATA *ch, void *vo )
 	act( "$n goes to sleep.", victim, NULL, NULL, TO_ROOM );
 	victim->position = POS_SLEEPING;
     }
+    /* Asleep, no Vanish (abilities_hero.c). */
+    vanish_break( victim );
 
     return;
 }

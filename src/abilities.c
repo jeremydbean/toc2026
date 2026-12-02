@@ -1058,6 +1058,23 @@ static const struct
     { "still mind",       1 },
     { "mana ward",        1 },
     { "corpse burst",     1 },
+    /* Stage 3a, 2026-12-01: the heroes' escapes and powers, and Heroism
+       (abilities_hero.c), all from Freddy the training guru. */
+    { "frozen tomb",        2 },
+    { "vanish",             2 },
+    { "divine refuge",      2 },
+    { "feign death",        2 },
+    { "soul exchange",      2 },
+    { "intimidating roar",  2 },
+    { "last stand",         2 },
+    { "spellsurge",         2 },
+    { "hymn of renewal",    2 },
+    { "shadow dance",       2 },
+    { "bladestorm",         2 },
+    { "touch of karma",     2 },
+    { "seven-sided strike", 2 },
+    { "army of the dead",   2 },
+    { "heroism",            2 },
     { NULL,               0 }
 };
 
@@ -1175,6 +1192,33 @@ void abilities_launch_login( CHAR_DATA *ch, bool new_character )
                   src[sn].group != ABILITY_NONE ? ")" : "",
                   name, walk[0] != '\0' ? ", WALKTO " : "", walk );
         dstring_append_cstr( &later, buf );
+    }
+
+    /* A character who had an earlier release's grant is told in a few
+       lines: the banner is for the first. */
+    if ( was >= 1 )
+    {
+        if ( ngiven > 0 )
+        {
+            snprintf( buf, sizeof(buf),
+                      "\n\r{0FNew abilities are yours, at %d%%, free:{00 %s.\n\r",
+                      LAUNCH_GRANT_PERCENT, given );
+            send_to_char( buf, ch );
+        }
+        if ( nlater > 0 )
+        {
+            snprintf( buf, sizeof(buf), "%s{0F%d more new abilit%s yours to GAIN as you level.{00\n\r",
+                      ngiven > 0 ? "" : "\n\r", nlater, nlater == 1 ? "y is" : "ies are" );
+            send_to_char( buf, ch );
+        }
+        if ( ngiven > 0 || nlater > 0 )
+            send_to_char( "HELP NEW ABILITIES lists them, with their trainers.\n\r\n\r", ch );
+        dstring_free( &later );
+        snprintf( buf, sizeof(buf), "Launch grant (abilities v%d) to %s: %d given, %d later.",
+                  NEW_ABILITIES_VERSION, ch->name, ngiven, nlater );
+        log_string( buf );
+        save_char_obj( ch );
+        return;
     }
 
     send_to_char( "\n\r{0D*=============================================================*{00\n\r"

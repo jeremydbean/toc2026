@@ -142,6 +142,10 @@ void damage_drain_next( int divisor )
    shaves the blow below what it was asked to be. Passing "hit + 10" alone
    killed a level 31 pols voice one shot in six. */
 bool hyrule_exact_blow;
+/* Touch of Karma's reflection (karma_reflect, abilities_hero.c): the next
+   damage() lands exactly what was given, no bonus, ward, vulnerability or
+   alignment on it, and never past the striker's last hit point. */
+bool karma_exact_blow;
 
 static void raw_kill_internal   args( ( CHAR_DATA *ch, CHAR_DATA *victim,
                                         bool bypass_hyrule_ganon ) );
@@ -688,6 +692,11 @@ void violence_update( void )
 
     violence_round++;   /* each player's share of Ganon a round */
 
+    /* Stage 3a's round effects count for everyone, in a fight or out of
+       one: an escape's whole point is that the fight is over
+       (abilities_hero.c). */
+    round_effects_pulse( );
+
     FOR_EACH_CHARACTER( iter, ch )
     {
         /*ch_next = ch->next;*/
@@ -702,6 +711,11 @@ void violence_update( void )
 	/* Round-length affects count down a round (abilities_round.c):
 	   only for a character in a fight, which this is. */
 	round_effects_update( ch );
+
+	/* Bladestorm sweeps once a round; what it kills ends the fight. */
+	hero_round_strikes( ch );
+	if ( ( victim = ch->fighting ) == NULL || ch->in_room == NULL )
+	    continue;
 
 	/* A player's fight ledger looks at their hit points every round, so
 	   a heal and a direct loss inside one round are not taken as one
@@ -872,7 +886,9 @@ void check_assist(CHAR_DATA *ch,CHAR_DATA *victim)
 
 	if ( victim->in_room == NULL ) return;  /* victim died in a prior iteration */
 
-	if (IS_AWAKE(rch) && rch->fighting == NULL)
+	/* A cowering mobile joins nothing (Intimidating Roar,
+	   abilities_hero.c). */
+	if (IS_AWAKE(rch) && rch->fighting == NULL && !is_cowering(rch))
 	{
 
 	    /* quick check for ASSIST_PLAYER */
@@ -889,7 +905,9 @@ void check_assist(CHAR_DATA *ch,CHAR_DATA *victim)
 	    /* PCs next */
 	    if (!IS_NPC(ch) || IS_AFFECTED(ch,AFF_CHARM))
 	    {
-		if ( ( (!IS_NPC(rch) && IS_SET(rch->act,PLR_AUTOASSIST))
+		/* Not one who has just escaped the fight (abilities_hero.c). */
+		if ( ( (!IS_NPC(rch) && IS_SET(rch->act,PLR_AUTOASSIST)
+		        && !escape_grace_holds(rch))
 		||     IS_AFFECTED(rch,AFF_CHARM))
 		&&   is_same_group(ch,rch) )
 		{
@@ -931,6 +949,7 @@ void check_assist(CHAR_DATA *ch,CHAR_DATA *victim)
                     {
                         if (can_see(rch,vch)
 			&&  is_same_group(vch,victim)
+			&&  !escape_grace_holds(vch)
 			&&  number_range(0,number) == 0)
 			{
 			    target = vch;
@@ -1868,17 +1887,25 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
     bool hyrule_silver_arrow_finish;
     int shield = 0;
     int ward_permille = 1000;
+    int karma = 0;
     LIST_ITERATOR iter;
     /* This blow's, taken at once so it can never carry to another. */
     bool vampiric = vampiric_blow;
     int drain = drain_next_divisor;
     int exact = hyrule_exact_blow ? dam : 0;
+    int karma_exact = karma_exact_blow ? dam : 0;
 
     vampiric_blow = false;
     drain_next_divisor = 0;
     hyrule_exact_blow = false;
+    karma_exact_blow = false;
 
     if ( victim->position == POS_DEAD )
+	return false;
+
+    /* Frozen Tomb and Divine Refuge: nothing harms the one inside, and
+       the one inside harms nobody (abilities_hero.c). */
+    if ( hero_untouchable( ch, victim, true ) )
 	return false;
 
     /* A player's melee swing at a mobile, landed or not (a miss comes here
@@ -1934,6 +1961,9 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 	if ( is_safe( ch, victim ) )
 	    return false;
 	check_killer( ch, victim );
+	/* Striking at someone ends a Vanish and the escape grace
+	   (abilities_hero.c). */
+	escape_grace_break( ch );
 
 	if ( victim->position > POS_STUNNED )
 	{
@@ -1956,6 +1986,7 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 	    &&   IS_AFFECTED(victim, AFF_CHARM)
 	    &&   victim->master != NULL
 	    &&   victim->master->in_room == ch->in_room
+	    &&   !escape_grace_holds( victim->master )   /* abilities_hero.c */
 	    &&   number_bits( 3 ) == 0 )
 	    {
 		stop_fighting( ch, false );
@@ -1996,6 +2027,11 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 
     immune = false;
 
+    /* Spellsurge's spells and Heroism's blows strike harder, before the
+       armour, Ganon's share and every ward (abilities_hero.c); never a
+       blow whose size Hyrule fixes, nor the Silver Arrow's. */
+    if ( ch != victim && exact == 0 && karma_exact == 0 && !hyrule_silver_arrow_finish )
+	dam = hero_damage_bonus( ch, dt, dam );
 
     /*
      * Check for parry, and dodge.
@@ -2034,10 +2070,15 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
        CONSIDER counts them too (blow_landed_expected). The wards came
        before the defences above until 2026-11-12; nothing there reads
        the blow, so moving them here changes nothing. */
-    dam = blow_before_armor( ch, victim, dam, dam_type, &immune, &ward_permille );
-    if ( dam > 1 )
-	dam = number_range( blow_armor_floor( dam, blow_armor_ac( victim, dam_type ),
-	                                      IS_NPC(victim) ), dam );
+    if ( karma_exact > 0 )
+	dam = karma_exact;      /* karma's share is the share, nothing on it */
+    else
+    {
+	dam = blow_before_armor( ch, victim, dam, dam_type, &immune, &ward_permille );
+	if ( dam > 1 )
+	    dam = number_range( blow_armor_floor( dam, blow_armor_ac( victim, dam_type ),
+	                                          IS_NPC(victim) ), dam );
+    }
 
     if (dam < 0) dam = 0;
 
@@ -2084,6 +2125,11 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
        blow whose size Hyrule fixes, nor the Silver Arrow's. */
     if ( dam > 0 && victim != ch && exact == 0 && !hyrule_silver_arrow_finish )
 	dam = ability_absorb( victim, dam, ward_permille );
+
+    /* Karma never kills: at most to the striker's last hit point, said
+       as what lands (karma_reflect). */
+    if ( karma_exact > 0 )
+	dam = URANGE( 0, dam, victim->hit - 1 );
 
     dam_message( ch, victim, dam, dt, immune );
 
@@ -2183,6 +2229,10 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 		ch->hit = UMIN( ch->max_hit, ch->hit + taken / drain );
 	}
     }
+    /* A landed blow may break a hymn, and Touch of Karma sends half of it
+       back at the end of the blow (abilities_hero.c). */
+    if ( dam > 0 && victim != ch )
+	karma = hero_blow_landed( ch, victim, dam );
     if ( IS_NPC(victim) && victim->pIndexData != NULL )
     {
         /* Only an arrow at the open eye finishes her (Gohma_HandleWeapon-
@@ -2566,7 +2616,11 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 
     /* WIMPY AFK: an AFK player who chose it is gone the moment anything
        attacks them, without the wait an ordinary wimpy keeps. */
-    if ( afk_escape_attack( victim, ch ) )
+    /* Not out of a bladestorm, by either (abilities_hero.c): no flight
+       tried, so no refusal said, at every blow. */
+    if ( bladestorm_holds( victim ) )
+	;
+    else if ( afk_escape_attack( victim, ch ) )
 	;
     else if ( !IS_NPC(victim)
     &&   victim->hit > 0
@@ -2590,6 +2644,11 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
        damage, a spell included. Both are idempotent. */
     shadowmeld_break( ch, "You break from the shadows to strike." );
 
+    /* Karma's share, through damage() again: never a killing blow, never
+       past the round's cap (abilities_hero.c). */
+    if ( karma > 0 )
+	karma_reflect( victim, ch, karma );
+
     tail_chain( );
     return true;
 }
@@ -2597,6 +2656,10 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 bool is_safe(CHAR_DATA *ch, CHAR_DATA *victim )
 {
     if ( ch->in_room == NULL || victim->in_room == NULL )
+	return true;
+
+    /* Frozen Tomb and Divine Refuge (abilities_hero.c). */
+    if ( hero_untouchable( ch, victim, false ) )
 	return true;
 
     /* no killing in shops hack */
@@ -2834,6 +2897,10 @@ bool is_safe_spell(CHAR_DATA *ch, CHAR_DATA *victim, bool area )
 
     /* can't zap self (crash bug) */
     if (ch == victim)
+	return true;
+
+    /* Frozen Tomb and Divine Refuge (abilities_hero.c). */
+    if ( hero_untouchable( ch, victim, true ) )
 	return true;
 
     /* immortals not hurt in area attacks */
@@ -4798,6 +4865,13 @@ void do_bash( CHAR_DATA *ch, char *argument )
     if (is_safe(ch,victim))
 	return;
 
+    /* Nothing knocks down a warrior inside a bladestorm (abilities_hero.c). */
+    if ( bladestorm_shrugs( ch, victim, "bash" ) )
+    {
+	WAIT_STATE( ch, skill_table[gsn_bash].beats );
+	return;
+    }
+
     if ( victim->fighting != NULL && !is_same_group(ch,victim->fighting))
     {
 	send_to_char("Kill stealing is not permitted.\n\r",ch);
@@ -5076,6 +5150,13 @@ void do_trip( CHAR_DATA *ch, char *argument )
 
     if (is_safe(ch,victim))
 	return;
+
+    /* Nothing knocks down a warrior inside a bladestorm (abilities_hero.c). */
+    if ( bladestorm_shrugs( ch, victim, "trip" ) )
+    {
+	WAIT_STATE( ch, skill_table[gsn_trip].beats );
+	return;
+    }
 
     if ( victim->fighting != NULL && !is_same_group(ch,victim->fighting))
     {
@@ -5545,13 +5626,16 @@ void do_backstab( CHAR_DATA *ch, char *argument )
 
     one_argument( argument, arg );
 
-    if ( arg[0] == '\0' )
+    /* In a Shadow Dance, BACKSTAB alone is at the foe in front of you
+       (abilities_hero.c). */
+    if ( arg[0] == '\0' && shadow_dancing( ch ) && ch->fighting != NULL )
+	victim = ch->fighting;
+    else if ( arg[0] == '\0' )
     {
 	send_to_char( "Backstab whom?\n\r", ch );
 	return;
     }
-
-    if ( ( victim = get_char_room( ch, arg ) ) == NULL )
+    else if ( ( victim = get_char_room( ch, arg ) ) == NULL )
     {
 	send_to_char( "They aren't here.\n\r", ch );
 	return;
@@ -5597,7 +5681,8 @@ void do_backstab( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    if ( ch->fighting != NULL )
+    /* Shadow Dance: mid-fight, at full strength (abilities_hero.c). */
+    if ( ch->fighting != NULL && !shadow_dancing( ch ) )
     {
 	send_to_char( "You can't backstab while fighting.\n\r", ch );
 	return;
@@ -5617,7 +5702,9 @@ void do_backstab( CHAR_DATA *ch, char *argument )
         return;
     }
 
-    if( victim->hit < victim->max_hit/3 )
+    /* Shadow Dance lifts it only mid-fight (review, 2026-12-01). */
+    if( victim->hit < victim->max_hit/3
+    &&  !( shadow_dancing( ch ) && ch->fighting != NULL ) )
     {
         /* Not a missed roll: a wounded victim cannot be caught unawares,
            and "You failed." read as one (2026-10-13). */
@@ -5649,6 +5736,11 @@ void do_backstab( CHAR_DATA *ch, char *argument )
         chance = 0;
 
     if(ch->pcdata->learned[gsn_fatality] < 2)
+        chance = 0;
+
+    /* A Shadow Dance's backstab mid-fight is a blow, never an instant
+       kill (abilities_hero.c). */
+    if ( ch->fighting != NULL )
         chance = 0;
 
     /* The training dummy cannot die, so it cannot be finished either:
@@ -5725,6 +5817,12 @@ void do_flee( CHAR_DATA *ch, char *argument )
     if ( is_held( ch ) )
     {
 	send_to_char( "Your hamstrung leg will not carry you away!\n\r", ch );
+	return;
+    }
+    /* Nor out of your own bladestorm (abilities_hero.c). */
+    if ( bladestorm_holds( ch ) )
+    {
+	send_to_char( "You are caught up in your own bladestorm and cannot flee!\n\r", ch );
 	return;
     }
     /* The hit points fled on, before the way out can change them. */
@@ -7581,7 +7679,9 @@ void do_stunning_blow( CHAR_DATA *ch, char *argument )
       }
       check_improve(ch,gsn_stunning_blow,true,6);
 
-      if(!is_affected( victim, skill_lookup("stunning blow") ) )
+      /* No stun lands inside a bladestorm (abilities_hero.c). */
+      if(!is_affected( victim, skill_lookup("stunning blow") )
+      && !bladestorm_shrugs( ch, victim, "stun" ) )
       {
 	af.type         = gsn_stunning_blow;
 	af.level        = ch->level;
@@ -7593,7 +7693,8 @@ void do_stunning_blow( CHAR_DATA *ch, char *argument )
 	affect_to_char( victim, &af );
       }
       WAIT_STATE( ch, skill_table[gsn_stunning_blow].beats);
-      WAIT_STATE( victim, 1 * PULSE_VIOLENCE );
+      if ( !bladestorm_holds( victim ) )
+	WAIT_STATE( victim, 1 * PULSE_VIOLENCE );
     }
     else
     {
@@ -7619,7 +7720,8 @@ void do_stunning_blow( CHAR_DATA *ch, char *argument )
       }
       check_improve(ch,gsn_stunning_blow,false,6);
       WAIT_STATE( ch, skill_table[gsn_stunning_blow].beats);
-      WAIT_STATE( victim, 1 * PULSE_VIOLENCE );
+      if ( !bladestorm_holds( victim ) )
+	WAIT_STATE( victim, 1 * PULSE_VIOLENCE );
     }
     return;
 

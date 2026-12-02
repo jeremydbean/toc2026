@@ -4295,6 +4295,19 @@ void do_practice(CHAR_DATA *ch, char *argument)
 	    }
 	}
 
+    /* Freddy the training guru teaches heroes only (abilities_hero.c);
+       below that, PRACTICE alone in his room is the usual list. */
+    if ( foundgm && !IS_NPC(ch) && gmdata.vnum == MOB_VNUM_TRAINING_GURU
+    &&   ch->level < LEVEL_HERO )
+    {
+	if ( argument[0] != '\0' )
+	{
+	    hero_trainer_refuses( ch, gm, gmdata.vnum );
+	    return;
+	}
+	foundgm = false;
+    }
+
     if (!foundgm && (argument[0] == '\0'))
     {
 	int col;
@@ -5206,8 +5219,8 @@ bool we_want_this_obj ( OBJ_DATA *obj, char *key_type, char *key_word)
 
 /* Null functions for use with certain specs */
 
-/* Freddy Krugar, the training guru in the Chamber of Training. */
-#define MOB_VNUM_TRAINING_GURU  59
+/* Freddy Krugar, the training guru in the Chamber of Training
+   (MOB_VNUM_TRAINING_GURU, merc.h). */
 #define EXCHANGE_EXP_COST       5000
 
 void do_exchange( CHAR_DATA *ch, char *argument )

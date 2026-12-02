@@ -90,7 +90,8 @@ class SourceTests(unittest.TestCase):
         slots = [r["slot"] for r in rows.values() if r["slot"]]
         self.assertEqual(len(slots), len(set(slots)), "a spell slot is used twice")
         merc = src("merc.h")
-        self.assertIn("#define MAX_SKILL               250", merc)
+        # Stage 3a raised it (tests/test_new_abilities_stage3a.py).
+        self.assertGreaterEqual(int(re.search(r"#define MAX_SKILL\s+(\d+)", merc).group(1)), 250)
         self.assertGreaterEqual(int(re.search(r"#define MAX_SKILL\s+(\d+)", merc).group(1)), len(rows))
 
     def test_every_one_is_sold_and_practised_by_a_trainer(self) -> None:
@@ -161,7 +162,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn("castle == 0", body(rounds, "bool pvp_level_gap_refuses("))
         flee = body(src("fight.c"), "void do_flee(")
         self.assertLess(flee.index("is_held( ch )"), flee.index("move_char( ch, door"))
-        ready = body(rounds, "static bool ability_ready(")
+        ready = body(rounds, "bool ability_ready(")
         self.assertIn("if ( IS_NPC(ch) || ch->pcdata == NULL )\n        return false;", ready)
         # Every command goes through ability_ready, and through WAIT_STATE.
         for fn in re.findall(r"^void (do_\w+)\( CHAR_DATA", rounds, re.M):
@@ -192,7 +193,8 @@ class SourceTests(unittest.TestCase):
         table = abilities[abilities.index("new_ability_table[] ="):]
         table = table[:table.index("};")]
         self.assertEqual(sorted(re.findall(r'\{ "([^"]+)",\s+1 \}', table)), sorted(NEW))
-        self.assertIn("#define NEW_ABILITIES_VERSION   1", src("merc.h"))
+        # Stage 3a's rows are release 2 (tests/test_new_abilities_stage3a.py).
+        self.assertRegex(src("merc.h"), r"#define NEW_ABILITIES_VERSION   [12]\b")
         save = src("save.c")
         self.assertIn('fprintf( fp, "AbilVer %d\\n", ch->pcdata->abilities_version );', save)
         self.assertIn('KEY( "AbilVer", ch->pcdata->abilities_version, fread_number( fp ) );', save)
@@ -275,7 +277,7 @@ class LaunchGrantTests(unittest.TestCase):
             make(mud, "Zgrantnew", Cla=3, Gui=3, Room=4207)
             # A new character is marked at creation and given nothing.
             new_text = (mud.player_dir / "Zgrantnew").read_text(encoding="latin-1")
-            self.assertIn("\nAbilVer 1\n", new_text)
+            self.assertRegex(new_text, r"\nAbilVer [12]\n")
             self.assertNotIn("'provoke'", new_text)
             # The two old ones: files from before the release.
             for name in ("Zgrantwar", "Zgrantclr"):
@@ -296,7 +298,7 @@ class LaunchGrantTests(unittest.TestCase):
                 self.assertEqual(sk.get(name), 20, name)
             for name in ("bulwark", "throat jab", "headsman's blow", "circle", "tumble"):
                 self.assertNotIn(name, sk)
-            self.assertIn("\nAbilVer 1\n", (mud.player_dir / "Zgrantwar").read_text(encoding="latin-1"))
+            self.assertRegex((mud.player_dir / "Zgrantwar").read_text(encoding="latin-1"), r"\nAbilVer [12]\n")
 
             # A second login grants nothing more and says nothing.
             with mud.connect(timeout=120) as c:
@@ -532,11 +534,18 @@ class CasterAndMonkTests(unittest.TestCase):
                     self.assertIn("takes half of each blow from your mana", ma.sync("affects"))
                     for skill in ("parry", "dodge", "'shield block'"):
                         st.sync(f"set skill zcasmage {skill} 0")
+                    # The guard made the mage's better for this bout: a level-27
+                    # guard was turned aside by the level gap alone (parry,
+                    # dodge and block at 0 still take the levels between),
+                    # and on a loaded machine no blow landed in the time
+                    # looked at (2026-12-01). Its own level again after.
+                    st.sync("set mob guard level 60")
                     _, before = pools(ma.sync("look"))
                     mark = len(ma.transcript)
                     ma.sync("kill guard")
                     ma.drain(12)
                     st.sync("peace")
+                    st.sync("set mob guard level 27")
                     seen = [int(m) for m in re.findall(r"<\d+hp (\d+)m", ma.transcript[mark:])]
                     # A guard's blow of a dozen hit points takes a dozen mana.
                     self.assertLess(min(seen), before - 5, "no blow came off the mana")
@@ -570,20 +579,27 @@ class CasterAndMonkTests(unittest.TestCase):
                     st.sync("peace")
 
                     # Guardian Angel turns a killing blow aside, once, and waits.
-                    until(cl, "cast 'guardian angel' zcasmonk", ("guardian angel watches over",))
-                    self.assertIn("You can use guardian angel again in",
-                                  cl.sync("cast 'guardian angel' zcaswar"))
-                    st.sync(f"transfer zcasmonk {ARENA}")
+                    # The angel lasts a tick (twenty seconds here), so the
+                    # fight is set up first and the angel cast just before
+                    # it, and the guard is made the monk's better: a level-45
+                    # monk parried, dodged and blocked a low guard four
+                    # rounds in five with every defence at 0, and the angel
+                    # went before the killing blow came (2026-12-01).
                     st.sync(f"goto {ARENA}")
+                    st.must(f"load mob {GUARD}", "You create")
+                    st.sync("set mob guard level 60")
                     for skill in ("parry", "dodge", "'shield block'", "'iron skin'"):
                         st.sync(f"set skill zcasmonk {skill} 0")
                     st.sync("set char zcasmonk hp 30")
                     st.sync("restore zcasmonk")
-                    st.must(f"load mob {GUARD}", "You create")
+                    until(cl, "cast 'guardian angel' zcasmonk", ("guardian angel watches over",))
+                    st.sync(f"transfer zcasmonk {ARENA}")
                     mo.send("kill guard")
                     mo.expect("the killing blow turns aside", timeout=60)
                     st.sync("peace")
                     self.assertNotIn("'guardian angel'", mo.sync("affects"))
+                    self.assertIn("You can use guardian angel again in",
+                                  cl.sync("cast 'guardian angel' zcaswar"))
                 finally:
                     for c in clients.values():
                         c.close()

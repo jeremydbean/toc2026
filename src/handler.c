@@ -760,6 +760,14 @@ void reset_char(CHAR_DATA *ch)
     if (ch->sex < 0 || ch->sex > 2)
 	ch->sex = ch->pcdata->true_sex;
 
+    /* Never above the maximum at load: a file written with a round
+       effect's bonus on (Last Stand, before save_char_obj took it off)
+       came back above it (review, 2026-12-01). */
+    if ( ch->hit > ch->max_hit )
+	ch->hit = ch->max_hit;
+    if ( ch->mana > ch->max_mana )
+	ch->mana = ch->max_mana;
+
     /* A pool rebuilt from a broken maximum starts full: its current value
        was thousands below zero with the maximum, and a character standing
        at -5515 of 200 is as stuck as one whose maximum is wrong. */
@@ -3125,6 +3133,9 @@ void extract_char( CHAR_DATA *ch, bool fPull )
 
     /* A duel ends with a duellist leaving the game (act_wiz.c). */
     duel_end( ch );
+    /* Spellsurge's drain and Last Stand's end, as if they had run out
+       (abilities_hero.c). */
+    hero_effects_settle( ch );
     black_market_forget( ch );
     treasure_goblin_forget( ch );
     cartographer_forget( ch );

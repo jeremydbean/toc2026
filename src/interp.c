@@ -599,6 +599,23 @@ const	struct	cmd_type	cmd_table	[] =
     /* COOLDOWNS, and CD for it (no command began with CD). */
     { "cooldowns",      do_cooldowns,   POS_DEAD,        1,  LOG_NORMAL, 1 },
     { "cd",             do_cooldowns,   POS_DEAD,        1,  LOG_NORMAL, 0 },
+    /* The new abilities, stage 3a (abilities_hero.c, 2026-12-01): the
+       heroes' escapes and powers, and Heroism. */
+    { "tomb",           do_tomb,        POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "vanish",         do_vanish,      POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "refuge",         do_refuge,      POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "feign",          do_feign,       POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "soulexchange",   do_soulexchange, POS_FIGHTING,   0,  LOG_NORMAL, 1 },
+    { "roar",           do_roar,        POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "laststand",      do_laststand,   POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "spellsurge",     do_spellsurge,  POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "hymn",           do_hymn,        POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "shadowdance",    do_shadowdance, POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "bladestorm",     do_bladestorm,  POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "karma",          do_karma,       POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "sevenstrike",    do_sevenstrike, POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "army",           do_army,        POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    { "heroism",        do_heroism,     POS_FIGHTING,    0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };
@@ -976,6 +993,17 @@ static const struct
     { "war cry",        "warcry"      },
     { "throat jab",     "jab"         },
     { "still mind",     "stillmind"   },
+    { "frozen tomb",    "tomb"        },
+    { "divine refuge",  "refuge"      },
+    { "feign death",    "feign"       },
+    { "soul exchange",  "soulexchange" },
+    { "intimidating roar", "roar"     },
+    { "last stand",     "laststand"   },
+    { "hymn of renewal", "hymn"       },
+    { "shadow dance",   "shadowdance" },
+    { "touch of karma", "karma"       },
+    { "seven-sided strike", "sevenstrike" },
+    { "army of the dead", "army"      },
     { NULL,             NULL          }
 };
 
@@ -1964,6 +1992,14 @@ static void interpret_body( CHAR_DATA *ch, char *argument )
     {
 	play_refused = true;
 	playlog_result( ch, "refusal", "bulwark" );
+	return;
+    }
+
+    /* Sealed in a Frozen Tomb: nothing that needs a body (abilities_hero.c). */
+    if ( tomb_refuses( ch, cmd_table[cmd].position ) )
+    {
+	play_refused = true;
+	playlog_result( ch, "refusal", "frozen tomb" );
 	return;
     }
 

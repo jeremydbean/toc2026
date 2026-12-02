@@ -302,7 +302,7 @@ typedef enum
  */
 #define MAX_VNUM               1000000
 #define MAX_SOCIALS             512
-#define MAX_SKILL               250
+#define MAX_SKILL               270
 #define MAX_COOLDOWNS           12    /* abilities waiting at once (pcdata->cooldown) */
 #define AFK_ESCAPE_FLEE   1     /* WIMPY AFK FLEE */
 #define AFK_ESCAPE_RECALL 2     /* WIMPY AFK RECALL */
@@ -2416,7 +2416,7 @@ struct  mob_index_data
 
 /* Prototype for guildmaster. */
 #define MAX_TEACH       35
-#define MAX_GAIN        12
+#define MAX_GAIN        16
 struct guildmaster_type
 {
     int                 vnum;
@@ -3441,6 +3441,26 @@ extern sh_int  gsn_still_mind;
 extern sh_int  gsn_mana_ward;
 extern sh_int  gsn_corpse_burst;
 extern sh_int  gsn_silence;
+/* The new abilities, stage 3a: escapes, hero powers, Heroism
+   (abilities_hero.c, 2026-12-01). */
+extern sh_int  gsn_frozen_tomb;
+extern sh_int  gsn_vanish;
+extern sh_int  gsn_divine_refuge;
+extern sh_int  gsn_feign_death;
+extern sh_int  gsn_soul_exchange;
+extern sh_int  gsn_intimidating_roar;
+extern sh_int  gsn_last_stand;
+extern sh_int  gsn_spellsurge;
+extern sh_int  gsn_hymn_of_renewal;
+extern sh_int  gsn_shadow_dance;
+extern sh_int  gsn_bladestorm;
+extern sh_int  gsn_touch_of_karma;
+extern sh_int  gsn_seven_sided_strike;
+extern sh_int  gsn_army_of_the_dead;
+extern sh_int  gsn_heroism;
+extern sh_int  gsn_escape_grace;
+extern sh_int  gsn_cowering;
+extern sh_int  gsn_heroism_spent;
 
 /* A value narrowed into a 16-bit field, saturated at its ends rather than
    wrapped (strict-warnings sweep, 2026-11-12). Anything that fits is
@@ -5093,7 +5113,7 @@ extern CHAR_DATA *event_vendor;
 
 /* The new abilities, phase 1 (abilities_round.c; AGENTS.md "New
    Abilities: Round Effects, Silence, Cooldowns, The Launch Grant"). */
-#define NEW_ABILITIES_VERSION   1   /* bump when a phase adds to new_ability_table */
+#define NEW_ABILITIES_VERSION   2   /* bump when a phase adds to new_ability_table */
 void    affect_to_char_rounds   ( CHAR_DATA *ch, AFFECT_DATA *paf, int rounds );
 void    round_effects_update    ( CHAR_DATA *ch );
 void    round_effects_tick      ( CHAR_DATA *ch );
@@ -5120,6 +5140,35 @@ bool    ability_affect_describe ( const AFFECT_DATA *paf, const char *dur_str, c
 bool    ability_round_line      ( const AFFECT_DATA *paf, char *buf, size_t size );
 void    ability_title           ( int sn, char *buf, size_t size );
 bool    ability_spell_refuses   ( CHAR_DATA *ch, int sn, CHAR_DATA *victim );
+bool    ability_ready           ( CHAR_DATA *ch, int sn );
+bool    ability_roll            ( CHAR_DATA *ch, int sn );
+
+/* The new abilities, stage 3a (abilities_hero.c; AGENTS.md "Stage 3a:
+   Escapes, Hero Powers, Heroism"). */
+#define MOB_VNUM_TRAINING_GURU  59  /* Freddy Krugar, who teaches them */
+bool    round_affect_free_running( const AFFECT_DATA *paf );
+void    round_effects_pulse     ( void );
+void    hero_round_strikes      ( CHAR_DATA *ch );
+bool    escape_grace_holds      ( CHAR_DATA *victim );
+bool    is_cowering             ( CHAR_DATA *ch );
+bool    hero_untouchable        ( CHAR_DATA *ch, CHAR_DATA *victim, bool quiet );
+bool    tomb_refuses            ( CHAR_DATA *ch, int position );
+void    vanish_break            ( CHAR_DATA *ch );
+void    escape_grace_break      ( CHAR_DATA *ch );
+int     escape_pvp_pct          ( void );
+void    hero_saved_pools        ( CHAR_DATA *ch, int *hit, int *max_hit, long long *carry_hit,
+                                  int *mana, int *max_mana, long long *carry_mana );
+void    hero_effects_settle     ( CHAR_DATA *ch );
+extern bool karma_exact_blow;   /* fight.c: the next damage() is karma's, exact */
+int     hero_damage_bonus       ( CHAR_DATA *ch, int dt, int dam );
+int     hero_mana_cost          ( CHAR_DATA *ch, int mana );
+int     hero_blow_landed        ( CHAR_DATA *ch, CHAR_DATA *victim, int dam );
+void    karma_reflect           ( CHAR_DATA *victim, CHAR_DATA *ch, int amount );
+bool    bladestorm_shrugs       ( CHAR_DATA *ch, CHAR_DATA *victim, const char *what );
+bool    bladestorm_holds        ( CHAR_DATA *ch );
+bool    shadow_dancing          ( CHAR_DATA *ch );
+bool    hero_trainer_refuses    ( CHAR_DATA *ch, CHAR_DATA *trainer, int vnum );
+bool    hero_spell_refuses      ( CHAR_DATA *ch, int sn );
 
 #undef  CD
 #undef  MID
