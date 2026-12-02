@@ -95,16 +95,37 @@ def gh_jobs(repo: str, run_id: str) -> list[dict]:
     return [json.loads(line) for line in out.stdout.splitlines() if line.strip()]
 
 
-def branch_tip(repo: str, branch: str | None, event: str | None = "push") -> str | None:
-    """The commit of the newest Validate run for the branch and event --
-    what a newer push would have started. Commits that start no run (the
-    state sync's [skip ci]) do not supersede anything."""
+def newest_validate(runs: list[dict], branch: str | None, event: str | None,
+                    this_run: dict) -> str | None:
+    """The head commit of the newest Validate run for the branch and event,
+    judged by run_number, never below this run's own: a listing that does
+    not yet hold this run (GitHub's filtered run lists lag -- at 18:09 on
+    2026-12-02 one still named 1ab2b6d24 an hour after 53555fb40's run
+    began, and the re-run was skipped as "superseded") cannot make an
+    older run look newer. Commits that start no run (the state sync's
+    [skip ci]) supersede nothing."""
+    if not branch:
+        return None
+    best_n = int(this_run.get("run_number") or 0)
+    best = this_run.get("head_sha")
+    for r in runs:
+        if (r.get("name") == WORKFLOW and r.get("head_branch") == branch
+                and r.get("event") == (event or "push")
+                and int(r.get("run_number") or 0) > best_n):
+            best_n, best = int(r["run_number"]), r.get("head_sha")
+    return best
+
+
+def branch_tip(repo: str, branch: str | None, event: str | None = "push",
+               this_run: dict | None = None) -> str | None:
+    """newest_validate over the repository's recent runs. The unfiltered
+    list is read, not workflows/validate.yml/runs?branch=..., which lagged."""
     if not branch:
         return None
     try:
-        runs = gh_json(f"repos/{repo}/actions/workflows/validate.yml/runs"
-                       f"?branch={branch}&event={event or 'push'}&per_page=1")
-        return runs["workflow_runs"][0]["head_sha"]
+        runs = gh_json(f"repos/{repo}/actions/runs?event={event or 'push'}&per_page=50")
+        return newest_validate(runs.get("workflow_runs", []), branch, event,
+                               this_run or {})
     except (subprocess.CalledProcessError, KeyError, IndexError, TypeError, ValueError):
         return None
 
@@ -127,7 +148,7 @@ def main() -> int:
 
     run = gh_json(f"repos/{args.repo}/actions/runs/{args.run_id}")
     jobs = gh_jobs(args.repo, args.run_id)
-    rerun, why, shards = decide(run, jobs, branch_tip(args.repo, run.get("head_branch"), run.get("event")),
+    rerun, why, shards = decide(run, jobs, branch_tip(args.repo, run.get("head_branch"), run.get("event"), run),
                                 args.repo)
     head = f"{WORKFLOW} run {args.run_id} ({str(run.get('head_sha'))[:8]}, {run.get('event')})"
     if not rerun:
@@ -135,7 +156,7 @@ def main() -> int:
                 + ([""] + [f"- failed shard: `{s}`" for s in shards] if shards else []))
         return 0
     # The tip once more, as close to the re-run as it can be read.
-    if branch_tip(args.repo, run.get("head_branch"), run.get("event")) != run.get("head_sha"):
+    if branch_tip(args.repo, run.get("head_branch"), run.get("event"), run) != run.get("head_sha"):
         summary([f"### Not re-run: {head}", "", "superseded while deciding"])
         return 0
     summary([f"### Re-running {len(shards)} failed test shard(s) of {head}", "",

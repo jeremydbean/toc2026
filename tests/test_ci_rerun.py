@@ -301,23 +301,55 @@ class NewestRunTests(unittest.TestCase):
     """The state sync's [skip ci] commits move main's tip every few minutes
     and start no run; superseded means a newer Validate run (2026-12-02)."""
 
+    def vrun(self, sha, n, name="Validate", branch="main", event="push"):
+        return {"name": name, "head_sha": sha, "run_number": n,
+                "head_branch": branch, "event": event}
+
     def test_the_newest_validate_run_not_the_branch_tip(self) -> None:
         asked = []
+        this = self.vrun(SHA, 895)
 
         def fake(path):
             asked.append(path)
-            return {"workflow_runs": [{"head_sha": SHA}]}
+            return {"workflow_runs": [self.vrun(SHA, 895)]}
 
         saved = RERUN.gh_json
         RERUN.gh_json = fake
         try:
-            self.assertEqual(RERUN.branch_tip(REPO, "main", "push"), SHA)
+            self.assertEqual(RERUN.branch_tip(REPO, "main", "push", this), SHA)
         finally:
             RERUN.gh_json = saved
-        self.assertIn("actions/workflows/validate.yml/runs", asked[0])
-        self.assertIn("branch=main", asked[0])
-        self.assertIn("event=push", asked[0])
+        # The unfiltered list: the filtered workflows/validate.yml/runs lagged.
+        self.assertIn("actions/runs?event=push", asked[0])
+        self.assertNotIn("validate.yml", asked[0])
         self.assertNotIn("/branches/", asked[0])
+
+    def test_a_stale_listing_does_not_supersede_a_docs_kick(self) -> None:
+        """2026-12-02: a docs commit pushed to start CI (run 895, 53555fb4),
+        then state-sync [skip ci] commits; at re-run time the listing still
+        led with the older run 894 (1ab2b6d2), and the failed run was skipped
+        as superseded. Older or missing runs in the listing never win."""
+        this = self.vrun(SHA, 895)
+        older = "b" * 40
+        stale = [self.vrun(older, 894), self.vrun("c" * 40, 893)]
+        self.assertEqual(RERUN.newest_validate(stale, "main", "push", this), SHA)
+        self.assertEqual(RERUN.newest_validate([], "main", "push", this), SHA)
+        ok, _, _ = RERUN.decide(run(), jobs("tests (7)", "deploy-gate"),
+                                RERUN.newest_validate(stale, "main", "push", this), REPO)
+        self.assertTrue(ok)
+
+    def test_a_newer_push_run_still_supersedes(self) -> None:
+        this = self.vrun(SHA, 895)
+        newer = "d" * 40
+        runs = [self.vrun(newer, 896), self.vrun(SHA, 895),
+                # Not Validate, another branch, a pull request: none count.
+                self.vrun("e" * 40, 999, name="Rerun flaky shards"),
+                self.vrun("f" * 40, 998, branch="feature"),
+                self.vrun("0" * 40, 997, event="pull_request")]
+        self.assertEqual(RERUN.newest_validate(runs, "main", "push", this), newer)
+        ok, why, _ = RERUN.decide(run(), jobs("tests (7)"), newer, REPO)
+        self.assertFalse(ok)
+        self.assertIn("superseded", why)
 
 if __name__ == "__main__":
     unittest.main()
