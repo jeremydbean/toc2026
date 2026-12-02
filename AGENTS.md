@@ -8683,3 +8683,25 @@ Three review findings on the batch above. Tests: `tests/test_immortal_kit.py`, `
 - **Login:** `full_kit_login` (comm.c, where `grant_full_kit` was) replaces the bare grant. A file with no `KitVer` (before snapshots) goes through `full_kit_legacy` once: `kit_legit_skills` is what the character's class/guild/race could hold without staff (GAIN sources via `ability_sources_build`, rom basics, base/default/guild/race groups, known groups, class weapons, recall, shadowmeld, psionics, a warrior/warrior's hero's grip). At 66+ each kit skill at 100 with no such source is marked the kit's from 0; a sourced one is left as it stands (its prior is unknown; taking it could strip something learned). Below 66, `KIT_REPAIR_MIN` (10) or more unsourced skills at exactly 100 is the kit's mark: they go to 0, a "Kit repair:" log line names them all, WIZINFO notes it, the player is told; fewer are left and logged ("Kit check:"), since SET SKILL gives one too. New characters are only marked.
 - **DUEL never touches `pk_state`.** `duel_pair(ch, victim)` (act_wiz.c: each names the other in `duel_with`) returns false from `is_safe` (after the temple/safe-room checks, before the level and PK checks) and `is_safe_spell`, passes KILL's and MURDER's kill-stealing check, and returns early from `check_killer` (no WANTED for a forced duel, as the arena) -- also for a duellist's charmie or pet striking the other duellist, asked of its master before the charm branch. So the two fight each other whatever their PK and levels, and a third PK player gets the ordinary "They are not a pkiller" unless that duellist was PK already. `duel_made_pk` is gone; save.c writes `Pk_State` as it is. A new PK gate must ask `duel_pair` too.
 - **New abilities follow the PK window.** `pvp_level_gap_refuses` is deleted; Hamstring, Throat Jab and Despair rely on `strike_refused` (is_safe + kill stealing). Blindness, sleep and plague keep their own castle/level rule in magic.c, untouched.
+
+## The Test Clock (Dec 1, 2026)
+
+- **TESTCLOCK** (`src/testclock.c`, hook at the top of the command lookup in
+  `interp_body`) moves game time for the live tests: `ROUND [n]` runs
+  `update_round()` (violence_update, which counts round effects), `TICK [n]`
+  runs `update_tick()` (weather, char, btick, obj, room affects,
+  components), `PULSE [n]` runs `update_handler()` whole. `update_handler`
+  calls the same two functions, so a test's round is the game's. `FREEZE` /
+  `THAW` (or `TOC_TEST_CLOCK=freeze` at boot) stop the wall clock's rounds,
+  ticks and area resets, so only the test moves them; PULSE runs all three.
+  It exists only when the server starts with `TOC_TEST_CLOCK=1|freeze`,
+  only for trust 70, is in no command table (no list shows it; "Huh?"
+  otherwise), refuses inside `update_handler` or itself, and logs every use
+  as `TESTCLOCK: <name>: <args>`. Nothing outside `tests/` and the clock's
+  own files may name the variable (`tests/test_test_clock.py`).
+- **Harness:** `LiveMud(clock=True|"freeze")`, `advance(staff, rounds=,
+  ticks=, pulses=)` (waits for "Test clock: ran ..."), `advance_until(staff,
+  client, *wanted, limit=)` (steps of game time, not seconds),
+  `client.heard(mark)` (what a connection was sent since a mark, up to a
+  barrier). Write a test that waits on rounds or ticks this way, never with
+  `drain(n)`/`expect(timeout=)`/`time.sleep`.

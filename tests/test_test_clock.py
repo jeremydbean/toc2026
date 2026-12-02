@@ -1,0 +1,179 @@
+"""TESTCLOCK: the live tests move game time themselves (src/testclock.c).
+
+Tests that waited in real time for a combat round or a tick failed on a
+loaded CI runner (2026-12-01). TESTCLOCK runs the main loop's own round
+and tick functions at once, and only in a server started with
+TOC_TEST_CLOCK; anywhere else it is no command at all. Nothing that starts
+the real game may set that variable. Synthetic Z characters in a
+disposable world.
+"""
+from __future__ import annotations
+
+import subprocess
+import unittest
+from pathlib import Path
+
+from live_mud import (SPARRING_FLOOR, SPARRING_GUARD, LiveMud, advance, create_character,
+                      login, patch_player_file, skip_reason)
+
+ROOT = Path(__file__).resolve().parents[1]
+SKIP = skip_reason()
+PW = "Zclockpw12"
+
+
+def make(mud, name: str, **fields) -> None:
+    with mud.connect(timeout=120) as c:
+        create_character(c, name, PW)
+        c.send("quit")
+        assert c.wait_closed(), name
+    patch_player_file(mud, name, **fields)
+
+
+def src(name: str) -> str:
+    return (ROOT / "src" / name).read_text(encoding="latin-1")
+
+
+class NeverInProductionTests(unittest.TestCase):
+    # Where the variable may be named at all: the clock itself, the tests
+    # that start servers with it, and writing about it.
+    ALLOWED = ("src/testclock.c", "src/testclock.h", "tests/")
+
+    def test_nothing_that_starts_the_game_sets_it(self) -> None:
+        files = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True,
+                               text=True, check=True).stdout.split()
+        self.assertIn("deploy/windows-vm/toc-game.service", files)
+        offenders = []
+        for name in files:
+            if name.startswith(self.ALLOWED) or name.endswith(".md"):
+                continue
+            path = ROOT / name
+            if not path.is_file() or path.is_symlink():
+                continue
+            try:
+                text = path.read_bytes().decode("latin-1")
+            except OSError:
+                continue
+            if "TOC_TEST_CLOCK" in text:
+                offenders.append(name)
+        self.assertEqual(offenders, [], "only tests may start a server with the test clock")
+
+    def test_the_start_paths_named(self) -> None:
+        # Read by name too, so a moved file cannot slip out of the scan.
+        for name in ("scripts/docker-entrypoint.sh", "scripts/toc_run_game.sh",
+                     "deploy/windows-vm/toc-game.service", "deploy/windows-vm/toc-deploy",
+                     "deploy/windows-vm/toc-auto-deploy", "deploy/windows-vm/oracle.env.example",
+                     "startup.sh", "toc.sh"):
+            path = ROOT / name
+            self.assertTrue(path.is_file(), name)
+            self.assertNotIn("TOC_TEST_CLOCK", path.read_text(encoding="latin-1"), name)
+
+
+class SourceTests(unittest.TestCase):
+    def test_no_command_table_row_and_a_hook_before_the_lookup(self) -> None:
+        interp = src("interp.c")
+        table = interp.split("cmd_table	[] =", 1)[1].split("/* End of list. */", 1)[0]
+        self.assertNotIn('"testclock"', table)
+        body = interp.split("static void interpret_body( CHAR_DATA *ch, char *argument )\n{", 1)[1]
+        self.assertLess(body.index("testclock_command( ch, command, argument )"),
+                        body.index("full_name_command( ch, command, argument, trust, &rest )"))
+        # After the freeze and petrify refusals, which come first.
+        self.assertLess(body.index("PLR_FREEZE"), body.index("testclock_command("))
+
+    def test_the_same_functions_as_the_main_loop_and_no_reentry(self) -> None:
+        update = src("update.c")
+        handler = update.split("void update_handler( void )\n{", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("update_round( );", handler)
+        self.assertIn("update_tick( );", handler)
+        self.assertNotIn("violence_update", handler)
+        self.assertNotIn("char_update", handler)
+        tick = update.split("void update_tick( void )\n{", 1)[1].split("\n}\n", 1)[0]
+        order = [tick.index(f) for f in ("weather_update", "char_update", "btick_update",
+                                         "obj_update", "room_aff_update", "component_update")]
+        self.assertEqual(order, sorted(order))
+        clock = src("testclock.c")
+        self.assertIn('getenv( "TOC_TEST_CLOCK" )', clock)
+        self.assertIn("get_trust( ch ) < IMPLEMENTOR", clock)
+        self.assertIn("clock_driving || update_handler_active()", clock)
+        self.assertIn("log_string( line );", clock)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class LiveTests(unittest.TestCase):
+    def test_without_the_variable_it_is_no_command(self) -> None:
+        with LiveMud() as mud:
+            make(mud, "Zclockoff", Levl=70, Room=4207)
+            with mud.connect(timeout=120) as st:
+                login(st, "Zclockoff", PW)
+                said = st.sync("testclock round 1")
+                self.assertIn("Huh?", said)
+                self.assertNotIn("Test clock", said)
+                self.assertNotIn("testclock", st.sync("wizhelp").lower())
+            self.assertNotIn("TESTCLOCK", (mud.root / "server-output.log")
+                             .read_text(encoding="latin-1"))
+
+    def test_rounds_and_ticks_exactly_under_a_frozen_clock(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zclockstaff", Levl=70, Room=SPARRING_FLOOR)
+            # Two thieves: Tumble waits a minute of the wall clock between uses.
+            make(mud, "Zclockthief", Cla=2, Gui=2, Levl=50, Room=SPARRING_FLOOR, Wimpy=0)
+            make(mud, "Zclockrogue", Cla=2, Gui=2, Levl=50, Room=SPARRING_FLOOR, Wimpy=0)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as t, \
+                    mud.connect(timeout=120) as r:
+                login(st, "Zclockstaff", PW)
+                login(t, "Zclockthief", PW)
+                login(r, "Zclockrogue", PW)
+                # Only staff of the top rank; a mortal is answered Huh?.
+                self.assertIn("Huh?", t.sync("testclock round"))
+                self.assertIn("Test clock: frozen.", st.sync("testclock"))
+                self.assertIn("a count is 1 to 1000", st.sync("testclock round 0"))
+                self.assertIn("Syntax: TESTCLOCK", st.sync("testclock hours"))
+                for n in ("zclockthief", "zclockrogue"):
+                    st.must(f"set skill {n} tumble 100", "skill set to 100")
+                    st.sync(f"set char {n} hp 4000")
+                    st.sync(f"restore {n}")
+
+                # Out of a fight, a round effect ends at the next tick -- and
+                # under a frozen clock, only at the tick the test runs.
+                tumble(t)
+                self.assertIn("Tumble: far harder to hit, 3 more rounds.", t.sync("affects"))
+                advance(st, rounds=5)
+                self.assertIn("Tumble: far harder to hit, 3 more rounds.", t.sync("affects"))
+                mark = len(t.transcript)
+                self.assertIn("Test clock: ran 1 tick.", advance(st, ticks=1))
+                self.assertIn("You stop tumbling and find your feet.", t.heard(mark))
+                self.assertNotIn("Tumble:", t.sync("affects"))
+
+                # In a fight it counts down one a round, and nothing else
+                # moves it: real seconds pass and it is where it was.
+                st.must(f"load mob {SPARRING_GUARD}", "You create")
+                st.sync("set mob sparring hp 60000")
+                st.sync("restore sparring")
+                r.sync("kill guard")
+                tumble(r)
+                self.assertIn("Tumble: far harder to hit, 3 more rounds.", r.sync("affects"))
+                r.drain(4.0)        # more than a round of the wall clock
+                self.assertIn("Tumble: far harder to hit, 3 more rounds.", r.sync("affects"))
+                advance(st, rounds=1)
+                self.assertIn("Tumble: far harder to hit, 2 more rounds.", r.sync("affects"))
+                mark = len(r.transcript)
+                self.assertIn("Test clock: ran 2 rounds.", advance(st, rounds=2))
+                self.assertIn("You stop tumbling and find your feet.", r.heard(mark))
+                self.assertNotIn("Tumble:", r.sync("affects"))
+                st.sync("peace")
+                st.must("testclock thaw", "Test clock: running.")
+                self.assertIn("Test clock: running.", st.sync("testclock"))
+            log = (mud.root / "server-output.log").read_text(encoding="latin-1")
+            self.assertIn("TESTCLOCK: test clock on, frozen", log)
+            # Every use is logged, the refused ones too.
+            self.assertIn("TESTCLOCK: Zclockstaff: round 1", log)
+            self.assertIn("TESTCLOCK: Zclockstaff: hours", log)
+
+
+def tumble(client) -> None:
+    for _ in range(6):
+        if "rolling tumble" in client.sync("tumble"):
+            return
+    raise AssertionError("never tumbled:\n" + client.transcript[-1500:])
+
+if __name__ == "__main__":
+    unittest.main()

@@ -76,6 +76,7 @@ set(SRC_FILES
     src/special.c
     src/string_safe.c
     src/telnet_proto.c
+    src/testclock.c
     src/stubs.c
     src/update.c
     src/walkto.c

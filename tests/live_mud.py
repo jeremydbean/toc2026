@@ -449,6 +449,28 @@ class MudClient:
             f"last output: {' '.join(self.transcript[mark:].split())[-200:]!r}.\n"
             f"{self.server_state()}\n--- transcript ---\n{self.transcript[-4000:]}")
 
+    def heard(self, mark: int, barrier: str = "time", timeout: float | None = None) -> str:
+        """Everything this connection was sent from transcript position
+        `mark` up to the answer to a barrier typed now.
+
+        For output nobody on this connection asked for -- what a round run
+        by advance() said to a fighter: the game wrote it before it read
+        the barrier, so it is all in."""
+        pattern = BARRIERS[barrier]
+        start = len(self.transcript)
+        self.send(barrier)
+        deadline = time.monotonic() + (timeout or self.timeout)
+        while time.monotonic() < deadline:
+            found = pattern.search(self.transcript, start)
+            if found:
+                self.buffer = self.transcript[found.end():]
+                return self.transcript[mark:found.start()]
+            if not self._pump():
+                break
+        raise AssertionError(
+            f"no answer to the barrier within {timeout or self.timeout:.0f}s.\n"
+            f"{self.server_state()}\n--- transcript ---\n{self.transcript[-4000:]}")
+
     def must(self, line: str, *expected: str, timeout: float | None = None) -> str:
         """sync(line), and fail unless the reply says one of `expected`.
 
@@ -468,8 +490,14 @@ class LiveMud:
     """Boot a real server against a throwaway data tree."""
 
     def __init__(self, extra_env: dict[str, str] | None = None,
-                 expect_crash: bool = False, fixtures: bool = False):
-        self.extra_env = extra_env or {}
+                 expect_crash: bool = False, fixtures: bool = False,
+                 clock: bool | str = False):
+        self.extra_env = dict(extra_env or {})
+        # clock=True starts the server with the test clock (src/testclock.c,
+        # advance() below); clock="freeze" starts it frozen, so combat
+        # rounds and ticks happen only when the test advances them.
+        if clock:
+            self.extra_env.setdefault("TOC_TEST_CLOCK", "freeze" if clock == "freeze" else "1")
         # fixtures=True loads tests/fixtures/area/ztestfix.are into this
         # world as a built area: rooms 32700-32706 joined to nothing, and
         # the sparring guard (mob 32700), a sentinel that never flees or
@@ -966,3 +994,52 @@ def place_sparring_guard(staff: MudClient, staff_name: str, room: int) -> None:
     stat = staff.must("stat mob sparring", "Vnum: %d" % SPARRING_GUARD)
     assert re.search(r"Room: %d\b" % room, stat), stat
     assert re.search(r"Act 1:.*\bsentinel\b", stat), stat
+
+
+def advance(staff: MudClient, rounds: int = 0, ticks: int = 0, pulses: int = 0,
+            timeout: float | None = None) -> str:
+    """Move game time on by exact amounts, at once: `pulses` whole pulses,
+    then `rounds` combat rounds, then `ticks` ticks (TESTCLOCK,
+    src/testclock.c). Needs LiveMud(clock=True or "freeze") and `staff`
+    logged in as an implementor (Levl=70).
+
+    Each runs the main loop's own update functions before the game
+    answers, so when this returns, everything those rounds did has
+    happened, and what they said to anybody is on its way to them (read it
+    with that client's heard()). No sleeping: the reply is the end. Under
+    a frozen clock nothing else moves rounds or ticks, so a count is exact;
+    otherwise the wall clock may add a round of its own."""
+    said = ""
+    for word, n in (("pulse", pulses), ("round", rounds), ("tick", ticks)):
+        while n > 0:
+            step = min(n, 100)
+            said += staff.must(f"testclock {word} {step}",
+                               f"Test clock: ran {step} {word}", timeout=timeout)
+            n -= step
+    return said
+
+
+def freeze_clock(staff: MudClient, frozen: bool = True) -> None:
+    """Stop (or restart) the wall clock's rounds and ticks: from now on
+    only advance() moves them."""
+    staff.must("testclock freeze" if frozen else "testclock thaw",
+               "Test clock: frozen" if frozen else "Test clock: running")
+
+
+def advance_until(staff: MudClient, client: MudClient, *wanted: str, rounds: int = 1,
+                  pulses: int = 0, limit: int = 30, since: int | None = None) -> str:
+    """advance() `rounds` (or `pulses`) at a time until `client` has been
+    sent any of `wanted` -- since transcript position `since`, by default
+    from now -- and return everything it was sent. A count, not a timeout:
+    at most `limit` steps of game time, however slow the machine."""
+    mark = len(client.transcript) if since is None else since
+    said = client.heard(mark)
+    for _ in range(limit):
+        if any(w in said for w in wanted):
+            return said
+        advance(staff, rounds=0 if pulses else rounds, pulses=pulses)
+        said = client.heard(mark)
+    if any(w in said for w in wanted):
+        return said
+    raise AssertionError(f"none of {wanted!r} in {limit} steps of the test clock; "
+                         f"it was sent: {' '.join(said.split())[-1500:]!r}")

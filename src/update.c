@@ -37,6 +37,7 @@
 #include "merc.h"
 #include "numparse.h"
 #include "interp.h"
+#include "testclock.h"
 #pragma GCC diagnostic ignored "-Wmissing-braces"
 #pragma GCC diagnostic ignored "-Wmisleading-indentation"
 #pragma GCC diagnostic ignored "-Wdangling-else"
@@ -3519,6 +3520,39 @@ static int test_tick_pulses( int normal )
     return tick_pulses > 0 ? tick_pulses : normal;
 }
 
+/* One combat round, as update_handler runs it every PULSE_VIOLENCE, and
+   one tick, as it runs it every pulse_point. TESTCLOCK (testclock.c)
+   runs these same two, so a test's round or tick is the game's. */
+void update_round( void )
+{
+    playlog_phase_enter( "violence_update" );
+    violence_update	( );
+}
+
+void update_tick( void )
+{
+    playlog_phase_enter( "weather_update" );
+    weather_update	( );
+    playlog_phase_enter( "char_update" );
+    char_update	( );
+    btick_update	();
+    playlog_phase_enter( "obj_update" );
+    obj_update	( );
+    room_aff_update ( );
+    playlog_phase_enter( "component_update" );
+    component_update ( );
+//  update_relics   ();  REMOVERELIC
+}
+
+/* update_handler is running: TESTCLOCK typed from inside it (a forced or
+   ordered command) must not run it again. */
+static bool in_update_handler = FALSE;
+
+bool update_handler_active( void )
+{
+    return in_update_handler;
+}
+
 void update_handler( void )
 {
 
@@ -3534,6 +3568,7 @@ void update_handler( void )
     static  int     pulse_event=0;
     static  int     pulse_memory=0;
 
+    in_update_handler = TRUE;
     playlog_phase_enter( "update" );
     /* Once a second, before anything else follows a stored pointer: the
        stale-pointer sweep (memguard.c). */
@@ -3557,11 +3592,16 @@ void update_handler( void )
     if ( --pulse_area     <= 0 )
     {
 	pulse_area	= number_range( PULSE_AREA / 2, 3 * PULSE_AREA / 2 );
-	playlog_phase_enter( "area_update" );
-	area_update	( );
-	sanity_check	( );
-	quest_update	( );
-	save_pkills	( );
+	/* A frozen test clock holds area resets too: a door the test
+	   unlocked stays unlocked (testclock.c). */
+	if ( !testclock_frozen() )
+	{
+	    playlog_phase_enter( "area_update" );
+	    area_update	( );
+	    sanity_check	( );
+	    quest_update	( );
+	    save_pkills	( );
+	}
     }
 
     if ( --pulse_room	  <= 0 )
@@ -3585,8 +3625,9 @@ void update_handler( void )
     if ( --pulse_violence <= 0 )
     {
 	pulse_violence	= PULSE_VIOLENCE;
-	playlog_phase_enter( "violence_update" );
-	violence_update	( );
+	/* A frozen test clock leaves rounds to TESTCLOCK (testclock.c). */
+	if ( !testclock_frozen() )
+	    update_round( );
     }
 
     if ( --pulse_disaster <= 0)
@@ -3601,17 +3642,9 @@ void update_handler( void )
     {
 	pulse_point     = number_range( 2*PULSE_TICK/3, 4*PULSE_TICK/3 );
 	pulse_point     = test_tick_pulses( pulse_point );
-	playlog_phase_enter( "weather_update" );
-	weather_update	( );
-	playlog_phase_enter( "char_update" );
-	char_update	( );
-	btick_update	();
-	playlog_phase_enter( "obj_update" );
-	obj_update	( );
-	room_aff_update ( );
-	playlog_phase_enter( "component_update" );
-	component_update ( );
-//	update_relics   ();  REMOVERELIC
+	/* And ticks, the same way. */
+	if ( !testclock_frozen() )
+	    update_tick( );
     }
 
     if ( --pulse_hunting   <= 0 )
@@ -3660,6 +3693,7 @@ void update_handler( void )
     }
 
     playlog_phase_enter( "game loop" );
+    in_update_handler = FALSE;
     tail_chain( );
     return;
 }

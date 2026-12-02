@@ -22,6 +22,7 @@
 #include "merc.h"
 #pragma GCC diagnostic ignored "-Wformat-overflow"
 #include "interp.h"
+#include "testclock.h"
 
 
 bool	check_social	args( ( CHAR_DATA *ch, char *command,
@@ -1735,6 +1736,11 @@ static void interpret_body( CHAR_DATA *ch, char *argument )
 		    break;
                 }
         }
+
+    /* TESTCLOCK, in a test server only (testclock.c); no command anywhere
+       else, so it is in no table and falls through to "Huh?". */
+    if ( testclock_command( ch, command, argument ) )
+        return;
 
     /*
      * Look for command in command table.
