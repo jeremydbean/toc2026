@@ -302,14 +302,14 @@ typedef enum
  */
 #define MAX_VNUM               1000000
 #define MAX_SOCIALS             512
-#define MAX_SKILL               270
+#define MAX_SKILL               280
 #define MAX_COOLDOWNS           12    /* abilities waiting at once (pcdata->cooldown) */
 #define AFK_ESCAPE_FLEE   1     /* WIMPY AFK FLEE */
 #define AFK_ESCAPE_RECALL 2     /* WIMPY AFK RECALL */
 #define AFK_RECENT 6            /* commands remembered; repeats of these are not play */
 #define AUTO_AFK_SECS 600        /* no new command this long: marked AFK */
 #define TRAIL_LEN               10
-#define MAX_GROUP               64
+#define MAX_GROUP               72
 #define OBJ_UPDATE_EXTRACT_MAX  4096
 #define MAX_IN_GROUP            20
 #define MAX_CLASS               6
@@ -1092,7 +1092,7 @@ struct  kill_data
 #define DPSBOARD_SHOWN     10
 
 /* The highest attack_table index dam_message will name. */
-#define MAX_DAMAGE_MESSAGE 32
+#define MAX_DAMAGE_MESSAGE 33
 #define ROOM_VNUM_TRAINING_YARD     2419
 #define MOB_VNUM_FIDO              3090
 #define MOB_VNUM_CITYGUARD         4456
@@ -2925,6 +2925,11 @@ struct  pc_data
        is ready again, so a wait survives logging out (Cool, case 'C';
        abilities_round.c). A ready time of 0 is a free slot. */
     struct { sh_int sn; time_t ready; } cooldown[MAX_COOLDOWNS];
+    /* DISGUISE (abilities_trick.c): which disguise, 1-based (0 none), and
+       the room it was put on in -- leaving that room ends it. Never
+       saved: quitting leaves the room. */
+    sh_int              disguise;
+    int                 disguise_room;
     time_t              lfg_until;
     time_t              lfg_noticed;
     long                play_start_wealth;
@@ -3476,6 +3481,14 @@ extern sh_int  gsn_heroism;
 extern sh_int  gsn_escape_grace;
 extern sh_int  gsn_cowering;
 extern sh_int  gsn_heroism_spent;
+/* The new abilities, stage 3b: trickery and pranks (abilities_trick.c,
+   2026-12-01). */
+extern sh_int  gsn_ventriloquate;
+extern sh_int  gsn_lure;
+extern sh_int  gsn_disguise;
+extern sh_int  gsn_smoke_cloud;
+extern sh_int  gsn_sneezing;
+extern sh_int  gsn_prank;
 
 /* A value narrowed into a 16-bit field, saturated at its ends rather than
    wrapped (strict-warnings sweep, 2026-11-12). Anything that fits is
@@ -5133,7 +5146,7 @@ extern CHAR_DATA *event_vendor;
 
 /* The new abilities, phase 1 (abilities_round.c; AGENTS.md "New
    Abilities: Round Effects, Silence, Cooldowns, The Launch Grant"). */
-#define NEW_ABILITIES_VERSION   2   /* bump when a phase adds to new_ability_table */
+#define NEW_ABILITIES_VERSION   3   /* bump when a phase adds to new_ability_table */
 void    affect_to_char_rounds   ( CHAR_DATA *ch, AFFECT_DATA *paf, int rounds );
 void    round_effects_update    ( CHAR_DATA *ch );
 void    round_effects_tick      ( CHAR_DATA *ch );
@@ -5188,6 +5201,31 @@ bool    bladestorm_holds        ( CHAR_DATA *ch );
 bool    shadow_dancing          ( CHAR_DATA *ch );
 bool    hero_trainer_refuses    ( CHAR_DATA *ch, CHAR_DATA *trainer, int vnum );
 bool    hero_spell_refuses      ( CHAR_DATA *ch, int sn );
+
+/* The new abilities, stage 3b (abilities_trick.c; AGENTS.md "Stage 3b:
+   Vesper, Trickery, Pranks"). */
+#define MOB_VNUM_VESPER         2410  /* Vesper the illusionist, the Dark Alley */
+#define OBJ_VNUM_SMOKE_PELLETS  2404
+#define OBJ_VNUM_LURE_WHISTLE   2405
+#define OBJ_VNUM_FAKE_MUSTACHE  2406
+#define OBJ_VNUM_CROOKED_WIG    2407
+#define OBJ_VNUM_THICK_GLASSES  2408
+#define OBJ_VNUM_RUBBER_CHICKEN 2409
+#define OBJ_VNUM_WHOOPEE        2410
+#define OBJ_VNUM_SNEEZE_POWDER  2411
+#define OBJ_VNUM_JOY_BUZZER     2412
+bool    trick_spell_refuses     ( CHAR_DATA *ch, int sn );
+void    trick_left_room         ( CHAR_DATA *ch );
+void    trick_entered_room      ( CHAR_DATA *ch );
+void    trick_fight_started     ( CHAR_DATA *ch );
+const char *disguise_seen       ( CHAR_DATA *victim, CHAR_DATA *looker );
+void    disguise_show           ( CHAR_DATA *ch );
+void    smoke_rooms_pulse       ( void );
+bool    smoke_fills             ( const ROOM_INDEX_DATA *room );
+int     smoke_flee_door         ( CHAR_DATA *ch, ROOM_INDEX_DATA *room );
+void    trick_each_round        ( CHAR_DATA *ch, const AFFECT_DATA *paf );
+bool    lure_whistle_zap        ( CHAR_DATA *ch, OBJ_DATA *wand, char *argument );
+void    whoopee_sat             ( CHAR_DATA *ch );
 
 #undef  CD
 #undef  MID

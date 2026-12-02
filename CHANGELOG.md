@@ -8,6 +8,30 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-01 -- new abilities, stage 3b: Vesper, trickery, pranks
+
+- Vesper the illusionist (mob 2410) in Dresden's Dark Alley, room 2505
+  (WALKTO VESPER / ILLUSIONIST): a trainer for any guild who sells
+  TRICKERY and practises its spells, and a prank shop. Dawn no longer
+  sells trickery.
+- TRICKERY gains Lure (direction; one mobile that can move comes to look;
+  Hyrule's own and the treasure goblin refuse before any cost; 15 s
+  cooldown), Disguise (name hidden in LOOK and the room's list only, until
+  the caster leaves the room or a fight starts; 5 min cooldown) and Smoke
+  Cloud (three rounds: lower hit roll in the room, FLEE always finds a
+  way). Thieves can buy Smoke Cloud alone as SMOKECRAFT from Tia (mob 52).
+- Ventriloquate: the speaker must be someone in the room the caster can
+  see, never staff; the speaker is always told (with their own save);
+  staff see who did it.
+- Pranks (objects 2404-2412): smoke pellet, lure whistle (ZAP
+  <direction>), fake mustache, crooked wig, thick glasses, rubber chicken
+  (new attack "squeak", MAX_DAMAGE_MESSAGE 33), whoopee cushion, sneezing
+  powder (THROW), joy buzzer (HANDSHAKE). Never on staff, not in Hyrule
+  or a jail, 30 s cooldown.
+- Launch grant release 3 (NEW_ABILITIES_VERSION 3). MAX_SKILL 280,
+  MAX_GROUP 72. `src/abilities_trick.c`; fixture mob 32705;
+  `tests/test_new_abilities_stage3b.py`.
+
 ### 2026-12-01 -- new abilities, stage 3a: escapes, hero powers, Heroism
 
 - Fifteen abilities for heroes, sold (GAIN) and practised by Freddy the

@@ -5290,35 +5290,7 @@ void spell_teleport( int sn, int level, CHAR_DATA *ch, void *vo )
 
 
 
-void spell_ventriloquate( int sn, int level, CHAR_DATA *ch, void *vo )
-{
-    UNUSED_PARAM(sn);
-    UNUSED_PARAM(vo);
-    char buf1[MAX_STRING_LENGTH];
-    char buf2[MAX_STRING_LENGTH];
-    char speaker[MAX_INPUT_LENGTH];
-    CHAR_DATA *vch;
-
-    if(!IS_NPC(ch) && ch->pcdata->on_quest)
-    {
-      send_to_char("This spell is inactive on a Hero Quest.\n\r",ch);
-      return;
-    }
-
-    target_name = one_argument( target_name, speaker );
-
-    snprintf( buf1, sizeof(buf1), "%s says '%s'.\n\r",              speaker, target_name );
-    snprintf( buf2, sizeof(buf2), "Someone makes %s say '%s'.\n\r", speaker, target_name );
-    buf1[0] = UPPER(buf1[0]);
-
-    for ( vch = ch->in_room->people; vch != NULL; vch = vch->next_in_room )
-    {
-	if ( !is_name( speaker, vch->name ) )
-	    send_to_char( saves_spell( level, vch ) ? buf2 : buf1, vch );
-    }
-
-    return;
-}
+/* spell_ventriloquate is in abilities_trick.c (stage 3b, 2026-12-01). */
 
 
 

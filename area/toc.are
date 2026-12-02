@@ -436,11 +436,11 @@ See also: COMMANDMENTS, RULES, JAIL
 
 0 'NEW ABILITIES'~
 New skills and spells came to Times of Chaos on December 1, 2026: fifteen
-for every class, then fifteen for heroes.  Characters who were playing
-before each arrived were given, free and at 20%, each one their class and
-guild can learn and whose level they had reached; the rest are learned as
-usual -- GAIN them from the trainer below as you reach the level, then
-PRACTICE.  GAINLIST shows what is yours to buy.
+for every class, fifteen for heroes, then three tricks.  Characters who
+were playing before each arrived were given, free and at 20%, each one
+their class and guild can learn and whose level they had reached; the
+rest are learned as usual -- GAIN them from the trainer below as you
+reach the level, then PRACTICE.  GAINLIST shows what is yours to buy.
 
 Ability            Class and level        Trainer
 Provoke            Warrior 20, Monk 26    Kalak; the Silent Master
@@ -477,6 +477,14 @@ Seven-Sided Strike Monk 57
 Last Stand         Warrior 58
 Shadow Dance       Thief 58
 
+Tricks, in the TRICKERY group beside ventriloquate, from
+Vesper the illusionist in the Dark Alley (WALKTO VESPER), any guild:
+Lure               Mage 10, Cleric 12, Thief 8, Warrior 15
+Disguise           Mage 15, Cleric 18, Thief 12, Warrior 20
+Smoke Cloud        Mage 20, Cleric 22, Thief 16, Warrior 25 (thieves:
+                   also alone as SMOKECRAFT, from Tia)
+Vesper sells pranks too: HELP PRANKS.
+
 An escape ends your fight, tells you which of the mobiles in it are
 aggressive, and gives you a moment of grace: for two combat rounds no
 aggressive mobile attacks you of its own accord, so you can move on or
@@ -501,8 +509,11 @@ an achievement for slaying them all.
 
 See also: PROVOKE, HAMSTRING, SWEEPING STRIKE, BULWARK, HEADSMAN,
 WAR CRY, CIRCLE, THROAT JAB, TUMBLE, STILL MIND, RENEWAL, AEGIS,
-GUARDIAN ANGEL, MANA WARD, CORPSE BURST, COOLDOWNS, GAINLIST,
-BESTIARY
+GUARDIAN ANGEL, MANA WARD, CORPSE BURST, HEROISM, FROZEN TOMB, VANISH,
+DIVINE REFUGE, FEIGN DEATH, SOUL EXCHANGE, INTIMIDATING ROAR, LAST STAND,
+SPELLSURGE, HYMN OF RENEWAL, SHADOW DANCE, BLADESTORM, TOUCH OF KARMA,
+SEVEN-SIDED STRIKE, ARMY OF THE DEAD, LURE, DISGUISE, SMOKE CLOUD,
+VESPER, PRANKS, COOLDOWNS, GAINLIST, BESTIARY
 ~
 
 -1 NEWS~
@@ -511,6 +522,9 @@ entry).  This page is kept as history: the entries below are old and
 some no longer describe the game.
 
 Recent (2026)
+- Vesper the illusionist in the Dark Alley sells TRICKERY -- lure,
+  disguise and smoke cloud beside ventriloquate -- and pranks (December
+  1): HELP VESPER, HELP PRANKS.
 - Fifteen new abilities for heroes from Freddy the training guru, escapes
   among them, and Heroism for every class (December 1): HELP NEW
   ABILITIES.
@@ -967,14 +981,60 @@ See also: INFRAVISION, ENHANCEMENT, SPELLGROUP, GAIN
 ~
 
 -1 TRICKERY~
-Trickery holds one spell, ventriloquate.  Any mage, cleric, thief or
-warrior can buy it, whatever their guild, from Dawn the Wand Maker
-outside the University's south doors (WALKTO DAWN), who practises the
-spell too.
+Trickery holds four spells: ventriloquate, lure, disguise and smoke
+cloud.  Any mage, cleric, thief or warrior can buy it, whatever their
+guild, from Vesper the illusionist in the Dark Alley (WALKTO VESPER),
+who practises them too.
 
 HELP GROUP TRICKERY shows what it costs you.
 
-See also: VENTRILOQUATE, SPELLGROUP, GAIN
+See also: VENTRILOQUATE, LURE, DISGUISE, SMOKE CLOUD, VESPER, SPELLGROUP, GAIN
+~
+
+-1 SMOKECRAFT~
+Smokecraft holds one spell, smoke cloud, for thieves: Tia, the thieves'
+class guildmaster in Dresden, sells it whatever their guild and
+practises it.  It is in TRICKERY as well.
+
+HELP GROUP SMOKECRAFT shows what it costs you.
+
+See also: SMOKE CLOUD, TRICKERY, SPELLGROUP, GAIN
+~
+
+-1 VESPER ILLUSIONIST~
+Vesper the illusionist works the Dark Alley off Dresden's back streets
+(WALKTO VESPER).  She sells the TRICKERY group -- ventriloquate, lure,
+disguise and smoke cloud -- to any mage, cleric, thief or warrior,
+whatever their guild, and practises its spells (GAIN, PRACTICE).
+
+She keeps a prank shop as well: LIST, BUY.  HELP PRANKS says what each
+prank does.
+
+See also: TRICKERY, PRANKS
+~
+
+-1 PRANKS THROW HANDSHAKE 'JOY BUZZER' 'WHOOPEE CUSHION' 'SNEEZING POWDER'~
+Syntax: throw <powder> <someone>
+        handshake <someone>
+
+Vesper the illusionist (WALKTO VESPER) sells pranks for pocket change:
+
+  smoke pellet      EAT it: a smoke cloud fills the room
+  lure whistle      HOLD it, ZAP <direction>: a lure, three blows
+  fake mustache, crooked wig, thick glasses
+                    worn on the head; for looks only
+  rubber chicken    a weapon that squeaks and does next to no harm
+  whoopee cushion   DROP it: the next player who sits or rests there
+                    sets it off, and it is spent
+  sneezing powder   THROW powder <someone>: they sneeze for a few rounds
+  joy buzzer        WEAR it, then HANDSHAKE <someone>: a harmless jolt
+
+HANDSHAKE without a buzzer is an ordinary handshake.  No prank does harm,
+none can be played on staff, a prisoner, or anyone asleep, fighting, AFK
+or link-dead, and none works in Hyrule or a jail.  Throwing powder and the
+buzzer wait 30 seconds between uses; the whistle waits as lure does.
+
+See also: VESPER, LURE, SMOKE CLOUD, DISGUISE
 ~
 
 -1 HARMFUL~
@@ -1261,8 +1321,8 @@ detect invis       detect magic       detect poison      detect traps
 detection          devota             devote             dex
 dexterity          diary              dice               diku
 directions         dirt               dirt kicking       dirt-kick
-disarm             disasters          dismount           dispel evil
-dispel good        dispel magic       divine intervention
+disarm             disasters          disguise           dismount
+dispel evil        dispel good        dispel magic       divine intervention
 divine protection  divine refuge      dodge              dominion shield
 donate             door bash          door repair        doorbash
 down               dr                 draconian          draconian spells
@@ -1299,38 +1359,39 @@ god                gods               good               gossip
 greeting           grip               grounds            group
 groups             gtell              guardian angel     guildmasters
 guilds             haggle             haggling           halfling
-hamstring          hand to hand       harm               harmful
-haste              hatchet            haven              headsman
-headsman's blow    heal               healing            healspell
-hearts             heat metal         help               helper
-helpers            herbal brewing     herbie             hermie
-hero               hero channel       hero levels        heroes
-heroic             heroic grip        heroicgrip         heroism
-herolevel          herolevels         heroquest          hide
-history            hit                hit points         hit roll
-hitpoints          hitroll            hobbit             hold
-holiday            holiday fair       holiday treats     holidays
-holy word          holylight          house              house of thieves
-hp                 hr                 human              humans
-hunger             hunting            hunting grounds    hymn
-hymn of renewal    hyrule             hyrule guardians   hyrule items
-hyrule levels      hyrule order       hyrule secrets     icaza
-icicle             idea               identify           ignore
-immortal           immortals          immune             immunities
-immunity           info               infravision        int
-intelligence       interest           intimidating roar  inventory
-invis              invisspell         iron               iron skin
-issue              item affects       item level         item stats
-jab                jazair             join               jug
-jump               junk               kalak              karma
-keepsake           keepsake trophy    keepsakes          kick
-kill               killer             know alignment     last stand
-laststand          leaderboard        level              leveling
-levitate           lfg                life-undeath       light spells
-lightning bolt     lightning breath   link               list
-listen at door     locate object      lock               login
-look               looking for group  lore               lost mage
-luck               lucky              lycanthropy        mace
+hamstring          hand to hand       handshake          harm
+harmful            haste              hatchet            haven
+headsman           headsman's blow    heal               healing
+healspell          hearts             heat metal         help
+helper             helpers            herbal brewing     herbie
+hermie             hero               hero channel       hero levels
+heroes             heroic             heroic grip        heroicgrip
+heroism            herolevel          herolevels         heroquest
+hide               history            hit                hit points
+hit roll           hitpoints          hitroll            hobbit
+hold               holiday            holiday fair       holiday treats
+holidays           holy word          holylight          house
+house of thieves   hp                 hr                 human
+humans             hunger             hunting            hunting grounds
+hymn               hymn of renewal    hyrule             hyrule guardians
+hyrule items       hyrule levels      hyrule order       hyrule secrets
+icaza              icicle             idea               identify
+ignore             illusionist        immortal           immortals
+immune             immunities         immunity           info
+infravision        int                intelligence       interest
+intimidating roar  inventory          invis              invisspell
+iron               iron skin          issue              item affects
+item level         item stats         jab                jazair
+join               joy buzzer         jug                jump
+junk               kalak              karma              keepsake
+keepsake trophy    keepsakes          kick               kill
+killer             know alignment     last stand         laststand
+leaderboard        level              leveling           levitate
+lfg                life-undeath       light spells       lightning bolt
+lightning breath   link               list               listen at door
+locate object      lock               login              look
+looking for group  lore               lost mage          luck
+lucky              lure               lycanthropy        mace
 mage               magic missile      magic user         magical shield
 major globe        maladiction        maladictions       man
 mana               mana convert       mana ward          map
@@ -1357,28 +1418,28 @@ pick lock          pkill              pkilling           plague
 play               poison             poker              polearm
 portal             pose               potion of power    potion of the giant
 power gloves       power potion       practice           practicelist
-pray               project            prompt             protection evil
-protective         provoke            psionic            psionic armor
-psionics           psionist trainer   pstealing          psychic
-psychic shield     pull               push               put
-pyrotechnics       quaff              quest              questing
-question           questor            questpoint         questpoints
-qui                quiet              quit               race
-race help          races              racial trainer     raise dead
-rakar              rakar the weaponsmaster               read
-recall             recite             red ring           redeem
-refresh            refuge             reissue            relics
-remort             remort classes     remort gifts       remove
-remove align       remove curse       renewal            rent
-repair             replay             reply              report
-rescue             resistance         resistances        resistant
-rest               rest xp            rested             rested xp
-restore mana       resurrection       ride               riding
-roar               roll               rom                rope trick
-roulette           routelist          routes             rules
-run                ruthless           sacrifice          salir
-sanctuary          saurian            save               save vs
-save vs breath     save vs paralysis  save vs petrification
+pranks             pray               project            prompt
+protection evil    protective         provoke            psionic
+psionic armor      psionics           psionist trainer   pstealing
+psychic            psychic shield     pull               push
+put                pyrotechnics       quaff              quest
+questing           question           questor            questpoint
+questpoints        qui                quiet              quit
+race               race help          races              racial trainer
+raise dead         rakar              rakar the weaponsmaster
+read               recall             recite             red ring
+redeem             refresh            refuge             reissue
+relics             remort             remort classes     remort gifts
+remove             remove align       remove curse       renewal
+rent               repair             replay             reply
+report             rescue             resistance         resistances
+resistant          rest               rest xp            rested
+rested xp          restore mana       resurrection       ride
+riding             roar               roll               rom
+rope trick         roulette           routelist          routes
+rules              run                ruthless           sacrifice
+salir              sanctuary          saurian            save
+save vs            save vs breath     save vs paralysis  save vs petrification
 save vs rod        save vs spell      saves              saving throw
 saving throws      say                scan               school trainer
 score              screen reader      screenreader       scribe
@@ -1391,23 +1452,24 @@ shift              shock sphere       shocking grasp     shoot
 shout              shove              shroud             silvesti
 sit                skeletal hands     skills             sleep
 sleepspell         sleight of hand    slots              slow
-smite              smuggler           sneak              social
-socials            soul exchange      soulexchange       sound
-south              southeast          southwest          souvenir
-souvenirs          spear              speedwalk          spellgroup
-spells             spellsurge         spiritual hammer   split
-staff              stand              start              starving
-stash              stashlink          statistics         stats
-stats on gear      staves             steal              stealth
-steel              steel fist         steelfist          still mind
-stillmind          stone skin         stop               story
-str                strength           stunning blow      sub issue
-subissue           summary            summon             sunray
-sw                 sweeping strike    sword              take
-take any           tax                taxes              teachlist
-telekinesis        teleport           teleportspell      tell
-temple of breas    tentacles          thews              thief
-third attack       thirst             throat jab         tia
+smite              smoke cloud        smokecraft         smuggler
+sneak              sneezing powder    social             socials
+soul exchange      soulexchange       sound              south
+southeast          southwest          souvenir           souvenirs
+spear              speedwalk          spellgroup         spells
+spellsurge         spiritual hammer   split              staff
+stand              start              starving           stash
+stashlink          statistics         stats              stats on gear
+staves             steal              stealth            steel
+steel fist         steelfist          still mind         stillmind
+stone skin         stop               story              str
+strength           stunning blow      sub issue          subissue
+summary            summon             sunray             sw
+sweeping strike    sword              take               take any
+tax                taxes              teachlist          telekinesis
+teleport           teleportspell      tell               temple of breas
+tentacles          thews              thief              third attack
+thirst             throat jab         throw              tia
 tick               tifarah            time               titanic
 titanic spell      title              tk                 to damage
 to hit             tocgui             tomb               topten
@@ -1421,21 +1483,22 @@ two-handed         typo               unalias            university
 university of magic                   unlock             up                 use
 valley elf         value              vampiric touch     vampiric weapon
 vanish             vengeance          vengence           ventriloquate
-vesh               vile               virtuous           visible
-vorpal             vortex             vulnerabilities    vulnerability
-vulnerable         wake               walk               walkto
-wandering cartographer                wands              wanted
-war cry            warcry             warrior            water burst
-water spells       waterskin          weaken             weapon
-weapon flag        weapon flags       weapon mastery     weapons
-weaponsmaster      weaponsmastery     wear               weather
-weather group      weather spells     weatherspells      web
-webclient          weight             west               what next
-where              where to hunt      whip               who
-whois              wield              wimpy              wind spells
-wis                wisdom             withdraw           wizlist
-word of recall     world              worn affects       worth
-xp                 yard               yell               zap
+vesh               vesper             vile               virtuous
+visible            vorpal             vortex             vulnerabilities
+vulnerability      vulnerable         wake               walk
+walkto             wandering cartographer                wands
+wanted             war cry            warcry             warrior
+water burst        water spells       waterskin          weaken
+weapon             weapon flag        weapon flags       weapon mastery
+weapons            weaponsmaster      weaponsmastery     wear
+weather            weather group      weather spells     weatherspells
+web                webclient          weight             west
+what next          where              where to hunt      whip
+who                whois              whoopee cushion    wield
+wimpy              wind spells        wis                wisdom
+withdraw           wizlist            word of recall     world
+worn affects       worth              xp                 yard
+yell               zap
 ~
 
 

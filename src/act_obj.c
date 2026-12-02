@@ -3712,7 +3712,10 @@ void do_eat( CHAR_DATA *ch, char *argument )
 	   full: a pill or a training cake is not a meal. */
 	if ( !IS_NPC(ch) && ch->level < LEVEL_HERO
 	&&   ch->pcdata->condition[COND_FULL] > 40
-	&&   !holiday_snack( obj ) )
+	&&   !holiday_snack( obj )
+	/* A smoke pellet is crushed, not eaten (abilities_trick.c). */
+	&&   !( obj->pIndexData != NULL
+	     && obj->pIndexData->vnum == OBJ_VNUM_SMOKE_PELLETS ) )
 	{
 	    send_to_char( "You are too full to eat more.\n\r", ch );
 	    return;
@@ -5066,6 +5069,11 @@ void do_zap( CHAR_DATA *ch, char *argument )
 	send_to_char( "You can zap only with a wand.\n\r", ch );
 	return;
     }
+
+    /* A lure whistle is blown toward a direction, not at anybody
+       (abilities_trick.c). */
+    if ( lure_whistle_zap( ch, wand, argument ) )
+	return;
 
     obj = NULL;
     if ( arg[0] == '\0' )

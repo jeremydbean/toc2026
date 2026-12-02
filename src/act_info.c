@@ -254,6 +254,10 @@ void show_char_to_char_0( CHAR_DATA *victim, CHAR_DATA *ch )
 {
     char buf[MAX_STRING_LENGTH];
     bool red_ganon;
+    /* A DISGUISE in the room's list: the disguise in place of the name
+       and title, to all but staff and those fighting them
+       (abilities_trick.c). */
+    const char *disguise = disguise_seen( victim, ch );
 
     buf[0] = '\0';
     red_ganon = is_red_hyrule_ganon( victim );
@@ -318,7 +322,9 @@ if(!scan)
   if ( scan )
   {
     buf[0] = '\0';
-    if (!IS_NPC(victim) )
+    if ( disguise != NULL )
+      snprintf(buf, sizeof(buf), "%-25s", disguise );
+    else if (!IS_NPC(victim) )
       snprintf(buf, sizeof(buf), "%-25s", victim->name );
     else
       snprintf(buf, sizeof(buf), "%-25s", victim->short_descr );
@@ -347,10 +353,10 @@ if(!scan)
 
   if ( red_ganon )
       toc_strlcat( buf, "{0C", sizeof(buf) );
-  toc_strlcat( buf, PERS( victim, ch ), sizeof(buf) );
+  toc_strlcat( buf, disguise != NULL ? disguise : PERS( victim, ch ), sizeof(buf) );
 
 
-  if ( (!IS_NPC(victim) && !IS_SET(ch->comm, COMM_BRIEF) ) )
+  if ( disguise == NULL && !IS_NPC(victim) && !IS_SET(ch->comm, COMM_BRIEF) )
   {
     if( victim->pcdata->mounted )
     {
@@ -419,6 +425,7 @@ void show_char_to_char_1( CHAR_DATA *victim, CHAR_DATA *ch )
     int iWear;
     int percent;
     bool found;
+    const char *disguise = disguise_seen( victim, ch );   /* abilities_trick.c */
 
     bestiary_note_seen( ch, victim );       /* looked at: bestiary.c */
 
@@ -440,7 +447,11 @@ void show_char_to_char_1( CHAR_DATA *victim, CHAR_DATA *ch )
             ch );
     }
 
-    if ( victim->description[0] != '\0' )
+    if ( disguise != NULL )
+    {
+	send_to_char( "A disguise hides whoever is underneath; nothing about them looks familiar.\n\r", ch );
+    }
+    else if ( victim->description[0] != '\0' )
     {
 	send_to_char( victim->description, ch );
     }
@@ -455,7 +466,7 @@ void show_char_to_char_1( CHAR_DATA *victim, CHAR_DATA *ch )
     else
 	percent = -1;
 
-    toc_strlcpy( buf, PERS(victim, ch), sizeof(buf) );
+    toc_strlcpy( buf, disguise != NULL ? disguise : PERS(victim, ch), sizeof(buf) );
 
     if (percent >= 100)
         toc_strlcat( buf, " is in excellent condition.\n\r", sizeof(buf));
@@ -492,7 +503,14 @@ void show_char_to_char_1( CHAR_DATA *victim, CHAR_DATA *ch )
 	    if ( !found )
 	    {
 		send_to_char( "\n\r", ch );
-		act( "$N is using:", ch, NULL, victim, TO_CHAR );
+		if ( disguise != NULL )
+		{
+		    snprintf( buf, sizeof(buf), "%s is using:\n\r", disguise );
+		    buf[0] = UPPER(buf[0]);
+		    send_to_char( buf, ch );
+		}
+		else
+		    act( "$N is using:", ch, NULL, victim, TO_CHAR );
 		found = true;
 	    }
 
@@ -2001,7 +2019,9 @@ void do_affect( CHAR_DATA *ch, char *argument)
     if( ch->affected == NULL && !melded && gear_count == 0 && holy_level == 0 )
     {
 	send_to_char( "You are not affected by any spells.\n\r",ch);
-	/* What is cooling down, at the end (abilities_round.c). */
+	/* A disguise (abilities_trick.c), then what is cooling down, at the
+	   end (abilities_round.c). */
+	disguise_show( ch );
 	cooldowns_show( ch, false );
 	return;
     }
@@ -2132,7 +2152,9 @@ void do_affect( CHAR_DATA *ch, char *argument)
 	send_to_char( ".\n\r",ch );
 
 	}
-	/* What is cooling down, at the end (abilities_round.c). */
+	/* A disguise (abilities_trick.c), then what is cooling down, at the
+	   end (abilities_round.c). */
+	disguise_show( ch );
 	cooldowns_show( ch, false );
 	return;
 }

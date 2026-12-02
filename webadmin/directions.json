@@ -11,7 +11,7 @@
   "legacy_drifted": 10,
   "legacy_repaired": 9,
   "links": 113,
-  "trainers": 64,
+  "trainers": 65,
   "places": 3
  },
  "routes": [
@@ -6578,13 +6578,11 @@
     "plague",
     "harm",
     "major globe",
-    "vortex",
-    "ventriloquate"
+    "vortex"
    ],
    "gains": [
     "arcane studies",
-    "scribe",
-    "trickery"
+    "scribe"
    ],
    "trains": true,
    "room": "Outside the doors to the University of Magic.",
@@ -6662,14 +6660,16 @@
     "hamstring",
     "circle",
     "throat jab",
-    "tumble"
+    "tumble",
+    "smoke cloud"
    ],
    "gains": [
     "night vision",
     "hamstring",
     "circle",
     "throat jab",
-    "tumble"
+    "tumble",
+    "smokecraft"
    ],
    "trains": true,
    "room": "River Road.",
@@ -6779,6 +6779,39 @@
     "east x4"
    ],
    "rooms_away": 8
+  },
+  {
+   "name": "Vesper the illusionist (City of Dresden)",
+   "role": "guildmaster",
+   "class": "any",
+   "guild": "any",
+   "members_only": "",
+   "who": "anyone",
+   "learners": "anyone",
+   "place": "City of Dresden",
+   "keywords": "vesper illusionist masked trainer guildmaster practice gain teacher train stats",
+   "mob": 2410,
+   "teaches": [
+    "ventriloquate",
+    "lure",
+    "disguise",
+    "smoke cloud"
+   ],
+   "gains": [
+    "trickery"
+   ],
+   "trains": true,
+   "room": "Dark Alley.",
+   "vnum": 2505,
+   "commands": "r n 2;r e 4;n;e;n",
+   "steps": [
+    "north x2",
+    "east x4",
+    "north",
+    "east",
+    "north"
+   ],
+   "rooms_away": 9
   },
   {
    "name": "Adept of Eclipse (Mud School)",

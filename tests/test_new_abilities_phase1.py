@@ -197,7 +197,7 @@ class SourceTests(unittest.TestCase):
         table = table[:table.index("};")]
         self.assertEqual(sorted(re.findall(r'\{ "([^"]+)",\s+1 \}', table)), sorted(NEW))
         # Stage 3a's rows are release 2 (tests/test_new_abilities_stage3a.py).
-        self.assertRegex(src("merc.h"), r"#define NEW_ABILITIES_VERSION   [12]\b")
+        self.assertRegex(src("merc.h"), r"#define NEW_ABILITIES_VERSION   [123]\b")
         save = src("save.c")
         self.assertIn('fprintf( fp, "AbilVer %d\\n", ch->pcdata->abilities_version );', save)
         self.assertIn('KEY( "AbilVer", ch->pcdata->abilities_version, fread_number( fp ) );', save)
@@ -280,7 +280,7 @@ class LaunchGrantTests(unittest.TestCase):
             make(mud, "Zgrantnew", Cla=3, Gui=3, Room=4207)
             # A new character is marked at creation and given nothing.
             new_text = (mud.player_dir / "Zgrantnew").read_text(encoding="latin-1")
-            self.assertRegex(new_text, r"\nAbilVer [12]\n")
+            self.assertRegex(new_text, r"\nAbilVer [123]\n")
             self.assertNotIn("'provoke'", new_text)
             # The two old ones: files from before the release.
             for name in ("Zgrantwar", "Zgrantclr"):
@@ -301,7 +301,7 @@ class LaunchGrantTests(unittest.TestCase):
                 self.assertEqual(sk.get(name), 20, name)
             for name in ("bulwark", "throat jab", "headsman's blow", "circle", "tumble"):
                 self.assertNotIn(name, sk)
-            self.assertRegex((mud.player_dir / "Zgrantwar").read_text(encoding="latin-1"), r"\nAbilVer [12]\n")
+            self.assertRegex((mud.player_dir / "Zgrantwar").read_text(encoding="latin-1"), r"\nAbilVer [123]\n")
 
             # A second login grants nothing more and says nothing.
             with mud.connect(timeout=120) as c:

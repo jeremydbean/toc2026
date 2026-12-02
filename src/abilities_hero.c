@@ -85,6 +85,9 @@ bool round_affect_free_running( const AFFECT_DATA *paf )
         &gsn_cowering,          &gsn_last_stand,        &gsn_spellsurge,
         &gsn_hymn_of_renewal,   &gsn_shadow_dance,      &gsn_bladestorm,
         &gsn_touch_of_karma,    &gsn_army_of_the_dead,  &gsn_heroism,
+        /* Stage 3b (abilities_trick.c): the smoke cloud's hit roll penalty
+           and the sneezing powder's sneezes. */
+        &gsn_smoke_cloud,       &gsn_sneezing,
         NULL
     };
     int i;
@@ -195,6 +198,7 @@ void round_effects_pulse( void )
             if ( !round_affect_free_running( paf ) )
                 continue;
             hero_each_round( ch, paf );
+            trick_each_round( ch, paf );     /* sneezes: abilities_trick.c */
             paf->rounds = sh_int_clamp( paf->rounds - 1 );
             if ( paf->rounds > 0 )
                 continue;

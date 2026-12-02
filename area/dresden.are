@@ -1187,10 +1187,140 @@ ACDEFGV ABEKP CN 0
 8 8 1 2000
 0 0 M 0
 
+#2410
+vesper illusionist masked trainer~
+Vesper the illusionist~
+Vesper the illusionist leans in a doorway, shuffling a deck that keeps changing.
+~
+A slender figure in a half mask of silver and black, Vesper performs for
+whoever wanders into the alley -- coins that vanish, voices from empty
+corners, smoke that turns into doves.  For a fee she will teach the tricks
+of TRICKERY (GAIN, PRACTICE), and her coat is lined with pranks for sale
+(LIST).  HELP VESPER, HELP PRANKS.
+~
+human~
+ABJKV DF 0 S
+36 0 1d1+1999 1d1+199 3d8+24 13
+-20 -20 -20 -20
+ACDEIKbb ABCD 0 0
+8 8 2 0
+0 0 M 0
+
 #0
 
 
 #OBJECTS
+#2404
+smoke pellet pellets~
+a smoke pellet~
+A little grey smoke pellet lies here.~
+clay~
+26 0 A
+20 610 0 0 0
+0 1 3000 P
+E
+smoke pellet pellets~
+A little grey clay ball, light as chalk.  EAT it (crush it between your
+teeth) and a smoke cloud fills the room.  Sold by Vesper; HELP PRANKS.
+~
+#2405
+lure whistle~
+a lure whistle~
+A little tin whistle lies here.~
+tin~
+3 0 AO
+10 3 3 608 0
+0 1 5000 P
+E
+lure whistle~
+A tin whistle that throws its note around corners.  HOLD it and ZAP
+<direction>: something in the next room comes to see.  Three blows.
+~
+#2406
+fake mustache~
+a fake mustache~
+A bristly fake mustache lies here.~
+cloth~
+11 0 AE
+0 0 0 0 0
+0 1 400 P
+E
+fake mustache~
+A bushy black mustache on a strip of sticky cloth.  Nobody is fooled.
+~
+#2407
+crooked wig~
+a crooked wig~
+A crooked wig lies here like a sleeping cat.~
+cloth~
+11 0 AE
+0 0 0 0 0
+0 1 400 P
+E
+crooked wig~
+A curly orange wig that will not sit straight however you pull it.
+~
+#2408
+thick glasses~
+a pair of thick glasses~
+A pair of thick glasses lies here.~
+glass~
+11 0 AE
+0 0 0 0 0
+0 1 400 P
+E
+thick glasses~
+Plain window glass in heavy frames.  They make your eyes look enormous.
+~
+#2409
+rubber chicken~
+a rubber chicken~
+A limp rubber chicken lies here.~
+rubber~
+5 0 AN
+0 1 2 33 0
+0 1 600 P
+E
+rubber chicken~
+A floppy yellow chicken that squeaks when it hits anything.  It does
+next to no harm.
+~
+#2410
+whoopee cushion~
+a whoopee cushion~
+A suspiciously flat cushion lies on the floor here.~
+rubber~
+13 0 A
+0 0 0 0 0
+0 1 500 P
+E
+whoopee cushion~
+DROP it where somebody will sit or rest.  It goes off once.
+~
+#2411
+sneezing powder pouch~
+a pouch of sneezing powder~
+A small pouch of sneezing powder lies here.~
+cloth~
+13 0 A
+0 0 0 0 0
+0 1 300 P
+E
+sneezing powder pouch~
+THROW powder <someone>: a few seconds of loud sneezing, nothing more.
+~
+#2412
+joy buzzer~
+a joy buzzer~
+A joy buzzer lies here, coiled and ready.~
+tin~
+11 0 AH
+0 0 0 0 0
+0 1 500 P
+E
+joy buzzer~
+A little spring-loaded disc.  WEAR it, then HANDSHAKE someone.
+~
 #2400
 key dresden~
 the key of Dresden~
@@ -11302,6 +11432,16 @@ G 1 9581 10         a wand of oak
 G 1 9579 10         a grey-silver wand
 G 1 3044 -1         magic missile wand
 G 1 3091 -1         potion of flying
+M 0 2410  1  2505 Vesper the illusionist in the Dark Alley: trickery and pranks
+G 1 2404 -1         smoke pellet
+G 1 2405 -1         lure whistle
+G 1 2406 -1         fake mustache
+G 1 2407 -1         crooked wig
+G 1 2408 -1         thick glasses
+G 1 2409 -1         rubber chicken
+G 1 2410 -1         whoopee cushion
+G 1 2411 -1         sneezing powder
+G 1 2412 -1         joy buzzer
 M 0 41    1  4355  librarian in library
 M 0 42    1  4343  mad magician in basement
 G 1 3041 -1         potion of see invisible.
@@ -12189,6 +12329,7 @@ S
  21      15 0  0  0  0   100  50         0 23   ; The shopkeeper TG/GM
  25      0  0  0  0  0   100  50         0 23   ; The cook TG/GM
  40      3  0  0  0  0   105  15         0 23   ; The Wand shop MG/GM
+ 2410    0  0  0  0  0   110 100         0 23   ; Vesper the illusionist (pranks)
  42      4  10 0  0  0   105  15         0 23   ; The magic shop MG/GM
  51      9  0  0  0  0   100  50         0 23   ; The Armourer W/GM
  4472    0  0  0  0  0   110 100         0 23   ; Joe

@@ -64,7 +64,10 @@ const   struct attack_type      attack_table    []              =
     {   "flaming bite", DAM_FIRE        },
     {   "freezing bite", DAM_COLD       },  /* 30 */
     {   "acidic bite",  DAM_ACID        },
-    {   "chomp",        DAM_PIERCE      }
+    {   "chomp",        DAM_PIERCE      },
+    /* Vesper's rubber chicken (dresden.are, 2026-12-01): a blow that
+       squeaks and does next to nothing. */
+    {   "squeak",       DAM_BASH        }   /* 33 */
 };
 /* No NULL row ends it: every reader stops at MAX_DAMAGE_MESSAGE. */
 _Static_assert( sizeof( attack_table ) / sizeof( attack_table[0] )
@@ -828,7 +831,7 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	{
 	"wands",        "staves",	"scrolls",	"scribe",
 	"earthquake",   "plague",       "harm",         "major globe",
-	"vortex",       "ventriloquate"
+	"vortex"
 	},
 	{
 	  "arcane studies",
@@ -836,10 +839,9 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	     teaches scrolls to everyone, so she teaches writing them too
 	     (2026-10-04). Classes whose level for it is out of reach are
 	     refused by GAIN as usual. */
-	  "scribe",
-	  /* Ventriloquate had class levels and no seller, so nobody could
-	     learn it (help review, 2026-12-01). */
-	  "trickery"
+	  "scribe"
+	  /* Trickery moved to Vesper the illusionist in the Dark Alley
+	     (stage 3b, 2026-12-01), who teaches all its spells. */
 	}
     },
     {   /* 22 Librarian */
@@ -1006,12 +1008,14 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	    "infravision",
 	    /* The new abilities, phase 1 (2026-12-01). */
 	    "hamstring",       "circle",         "throat jab",
-	    "tumble"
+	    "tumble",
+	    /* Stage 3b: a thief's smoke cloud, on its own. */
+	    "smoke cloud"
 	   },
 	   {
 	    "night vision",
 	    "hamstring",       "circle",         "throat jab",
-	    "tumble"
+	    "tumble",          "smokecraft"
 	   }
     },
     {   /* 34 cleric */
@@ -1214,6 +1218,19 @@ const   struct  guildmaster_type        guildmaster_table       []  =
 	   "last stand",     "spellsurge",       "hymn of renewal",
 	   "shadow dance",   "bladestorm",       "touch of karma",
 	   "seven-sided strike", "army of the dead", "heroism"
+	   }
+    },
+
+    {  /* Vesper the illusionist, in Dresden's Dark Alley (WALKTO VESPER):
+          the trickery spells of stage 3b (2026-12-01) to any guild. She
+          keeps a prank shop too (dresden.are #SHOPS). */
+	   2410,          CLASS_ANY,      GUILD_ANY,
+	   {
+	   "ventriloquate",  "lure",             "disguise",
+	   "smoke cloud"
+	   },
+	   {
+	   "trickery"
 	   }
     },
 
@@ -3049,7 +3066,7 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
 	"ventriloquate",
 	{  1,  5, 2, 8, 62, 62 },     { 1,  1,  2,  2, 2, 2},
 	spell_ventriloquate,    TAR_IGNORE,             POS_STANDING,
-	NULL,                   SLOT(41),       15,     12,
+	&gsn_ventriloquate,     SLOT(41),       15,     12,
 	"",                     "!Ventriloquate!"
     },
 
@@ -4183,11 +4200,56 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
         spell_null,             TAR_IGNORE,             POS_DEAD,
         &gsn_heroism_spent,    SLOT( 0),     0,     0,
         "",                     "You feel ready to be heroic again."
+    },
+
+    /* The new abilities, stage 3b (abilities_trick.c, 2026-12-01): the
+       trickery spells beside ventriloquate, from Vesper the illusionist.
+       Smoke cloud's hit roll penalty and the sneezing powder's sneezes
+       are free-running round effects; "pranks" is the prank items'
+       cooldown. */
+    {
+        "lure",
+        { 10, 12,  8, 15, 62, 62 },     { 1, 1, 2, 2, 0, 0 },
+        spell_lure,             TAR_IGNORE,             POS_STANDING,
+        &gsn_lure,             SLOT(608),    10,     12,
+        "",                     "!Lure!"
+    },
+
+    {
+        "disguise",
+        { 15, 18, 12, 20, 62, 62 },     { 1, 1, 2, 2, 0, 0 },
+        spell_disguise,         TAR_CHAR_SELF,          POS_STANDING,
+        &gsn_disguise,         SLOT(609),    20,     12,
+        "",                     "!Disguise!"
+    },
+
+    {
+        "smoke cloud",
+        { 20, 22, 16, 25, 62, 62 },     { 1, 1, 2, 2, 0, 0 },
+        spell_smoke_cloud,      TAR_IGNORE,             POS_FIGHTING,
+        &gsn_smoke_cloud,      SLOT(610),    15,     12,
+        "",                     "!Smoke Cloud!"
+    },
+
+    {
+        "sneezing",
+        { 72, 72, 72, 72, 72, 72 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_sneezing,         SLOT( 0),     0,     0,
+        "",                     "Your nose finally stops tickling."
+    },
+
+    {
+        "pranks",
+        { 72, 72, 72, 72, 72, 72 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_prank,            SLOT( 0),     0,     0,
+        "",                     "!Pranks!"
     }
 
 };
 
-/* LAST USED SLOT: 607 */
+/* LAST USED SLOT: 610 */
 
 const   struct  group_type      group_table     [MAX_GROUP]     =
 {
@@ -4680,11 +4742,22 @@ const   struct  group_type      group_table     [MAX_GROUP]     =
 
     /* Ventriloquate had class levels and no group, so nobody could learn
        it; GAIN sells spells only in groups (help review, 2026-12-01).
-       Dawn the Wand Maker sells it to any guild. */
+       Stage 3b added lure, disguise and smoke cloud, and Vesper the
+       illusionist (mob 2410, the Dark Alley) sells it to any guild. */
     {
 	"trickery",               { 1, 1, 2, 2, -1, -1 },
 	{
-	  "ventriloquate"
+	  "ventriloquate",   "lure",             "disguise",
+	  "smoke cloud"
+	}
+    },
+
+    /* A thief's smoke cloud on its own, from the thieves' class
+       guildmaster in Dresden (mob 52), as night vision is (stage 3b). */
+    {
+	"smokecraft",             { -1, -1, 1, -1, -1, -1 },
+	{
+	  "smoke cloud"
 	}
     },
 

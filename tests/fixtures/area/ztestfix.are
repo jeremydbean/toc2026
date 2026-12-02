@@ -88,6 +88,22 @@ ABF 0 0 S
 8 8 1 0
 0 0 M 0
 
+#32705
+alley rat fixture~
+an alley rat~
+An alley rat sniffs along the floor here.
+~
+A test fixture: a mobile that can wander and starts no fight, for a lure
+to bring (tests/test_new_abilities_stage3b.py).
+~
+human~
+A 0 0 S
+1 0 100d100+5000 10d10+100 1d2+0 17
+-8 -8 -8 -8
+0 0 0 0
+8 8 0 0
+0 0 S 0
+
 #0
 
 #OBJECTS

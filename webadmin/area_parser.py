@@ -198,6 +198,7 @@ DAMAGE_TYPES = {
     30: 'freezing bite',
     31: 'acidic bite',
     32: 'chomp',
+    33: 'squeak',
 }
 
 # Container flags

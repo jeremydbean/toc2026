@@ -475,7 +475,7 @@ class LoginFixTests(unittest.TestCase):
             with mud.connect(timeout=120) as c:
                 create_character(c, "Zrfnewbie", PW)
                 c.sync("look")
-                self.assertRegex(file_text(mud, "Zrfnewbie"), r"\nAbilVer [12]\n")
+                self.assertRegex(file_text(mud, "Zrfnewbie"), r"\nAbilVer [123]\n")
                 c.send("quit")
                 self.assertTrue(c.wait_closed())
 

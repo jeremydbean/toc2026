@@ -617,6 +617,11 @@ const	struct	cmd_type	cmd_table	[] =
     { "sevenstrike",    do_sevenstrike, POS_FIGHTING,    0,  LOG_NORMAL, 1 },
     { "army",           do_army,        POS_FIGHTING,    0,  LOG_NORMAL, 1 },
     { "heroism",        do_heroism,     POS_FIGHTING,    0,  LOG_NORMAL, 1 },
+    /* Vesper's pranks (abilities_trick.c, 2026-12-01): THROW sneezing
+       powder, HANDSHAKE (with a joy buzzer on). Last, so no shorter word
+       that meant something moves. */
+    { "throw",          do_throw,       POS_STANDING,    0,  LOG_NORMAL, 1 },
+    { "handshake",      do_handshake,   POS_STANDING,    0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };

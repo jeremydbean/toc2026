@@ -696,6 +696,8 @@ void violence_update( void )
        one: an escape's whole point is that the fight is over
        (abilities_hero.c). */
     round_effects_pulse( );
+    /* A smoke cloud fills its room for rounds (abilities_trick.c). */
+    smoke_rooms_pulse( );
 
     FOR_EACH_CHARACTER( iter, ch )
     {
@@ -3378,6 +3380,10 @@ void set_fighting( CHAR_DATA *ch, CHAR_DATA *victim )
 
     SET_CHAR_REF( ch, fighting, victim );
     ch->position = POS_FIGHTING;
+    /* A fight ends a disguise on either side (abilities_trick.c). */
+    trick_fight_started( ch );
+    if ( victim != NULL )
+	trick_fight_started( victim );
     encounter_fight( ch, victim );      /* seen against fought: encounter.c */
     bestiary_note_seen( ch, victim );   /* a foe fought is seen: bestiary.c */
     bestiary_note_seen( victim, ch );
@@ -5858,7 +5864,8 @@ void do_flee( CHAR_DATA *ch, char *argument )
 	EXIT_DATA *pexit;
 	int door;
 
-	door = number_door( );
+	/* In a smoke cloud every try is a real way out (abilities_trick.c). */
+	door = smoke_fills( was_in ) ? smoke_flee_door( ch, was_in ) : number_door( );
 	if ( ( pexit = was_in->exit[door] ) == 0
 	||   pexit->u1.to_room == NULL
 	||   IS_SET(pexit->exit_info, EX_CLOSED)

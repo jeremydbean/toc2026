@@ -214,7 +214,8 @@ class SourceTests(unittest.TestCase):
         table = abilities[abilities.index("new_ability_table[] ="):]
         table = table[:table.index("};")]
         self.assertEqual(sorted(re.findall(r'\{ "([^"]+)",\s+2 \}', table)), sorted(NEW))
-        self.assertIn("#define NEW_ABILITIES_VERSION   2", src("merc.h"))
+        # Stage 3b raised it to 3 (tests/test_new_abilities_stage3b.py).
+        self.assertRegex(src("merc.h"), r"#define NEW_ABILITIES_VERSION   [23]\b")
 
     def test_the_help_and_the_changes(self) -> None:
         entries = help_index.load_helps(ROOT / "area")
@@ -452,7 +453,7 @@ class GrantAndFreddyTests(unittest.TestCase):
             make(mud, "Zsthnew", Cla=3, Gui=3, Room=4207)
             make(mud, "Zsthfred", Cla=3, Gui=3, Levl=50, Room=FREDDY_ROOM, Trai=20, Prac=20)
             make(mud, "Zsthhero", Cla=3, Gui=3, Levl=51, Room=FREDDY_ROOM, Trai=20, Prac=20)
-            self.assertIn("\nAbilVer 2\n", (mud.player_dir / "Zsthnew").read_text(encoding="latin-1"))
+            self.assertRegex((mud.player_dir / "Zsthnew").read_text(encoding="latin-1"), r"\nAbilVer [23]\n")
             # Characters who had the first release's grant.
             for name in ("Zsthwar", "Zsthmage", "Zsthlow"):
                 patch_player_file(mud, name, AbilVer=1)
@@ -476,7 +477,7 @@ class GrantAndFreddyTests(unittest.TestCase):
             # Only release 2: nothing of release 1, nothing of other classes.
             for name in ("provoke", "war cry", "frozen tomb", "vanish", "spellsurge"):
                 self.assertNotIn(name, sk)
-            self.assertIn("\nAbilVer 2\n", (mud.player_dir / "Zsthwar").read_text(encoding="latin-1"))
+            self.assertRegex((mud.player_dir / "Zsthwar").read_text(encoding="latin-1"), r"\nAbilVer [23]\n")
             # A second login gives nothing and says nothing.
             with mud.connect(timeout=120) as c:
                 login(c, "Zsthwar", PW)

@@ -2181,6 +2181,9 @@ void char_from_room( CHAR_DATA *ch )
 
     shadowmeld_break( ch, "You step out of the shadows." );
     oracle_on_char_from_room( ch );
+    /* Leaving the room ends a disguise and a smoke cloud's hold on you,
+       however you go (abilities_trick.c). */
+    trick_left_room( ch );
 
     /* Leaving the training yard mid-run abandons the run and puts
        your hit points back now, while you are still standing in it:
@@ -2285,6 +2288,9 @@ void char_to_room( CHAR_DATA *ch, ROOM_INDEX_DATA *pRoomIndex )
 	if ( ch->desc != NULL && ch->desc->connected == CON_PLAYING )
 	    achievement_record_room_visit( ch, pRoomIndex );
     }
+
+    /* Walking into a smoke cloud (abilities_trick.c). */
+    trick_entered_room( ch );
 
     if ( ( obj = get_eq_char( ch, WEAR_LIGHT ) ) != NULL
     &&   obj->item_type == ITEM_LIGHT

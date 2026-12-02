@@ -272,6 +272,14 @@ int16_t		gsn_heroism;
 int16_t		gsn_escape_grace;
 int16_t		gsn_cowering;
 int16_t		gsn_heroism_spent;
+
+/* The new abilities, stage 3b (abilities_trick.c). */
+int16_t		gsn_ventriloquate;
+int16_t		gsn_lure;
+int16_t		gsn_disguise;
+int16_t		gsn_smoke_cloud;
+int16_t		gsn_sneezing;
+int16_t		gsn_prank;
 /*
  * Locals.
  */

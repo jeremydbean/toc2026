@@ -1302,12 +1302,74 @@ See also: MAZE, ANIMATE PARTS, LIFE-UNDEATH
 0 VENTRILOQUATE~
 Syntax: cast ventriloquate <speaker> <message>
 
-Throws your voice so somebody or something in the room seems to say your
-message; those who save know it was a trick.  Dawn the Wand Maker, outside
-the University's south doors, sells it to any guild as the TRICKERY group.
+Throws your voice so somebody in the room you can see seems to say your
+message; those who save see "Someone makes <speaker> say ..." instead.
+The speaker always hears it said in their voice, and may see that it was
+you.  Never a staff member, a prisoner or one of Hyrule's own, and not in
+Hyrule or a jail; staff always see who did it.
+
+Vesper the illusionist in the Dark Alley (WALKTO VESPER) sells it to any
+guild in the TRICKERY group.
 
 For ventriloquate, minimum level depends on your primary class and is:
 Mage:1  Cleric:5  Thief:2  Warrior:8  Monk:N/A  Necromancer:N/A
+
+See also: TRICKERY, VESPER
+~
+
+0 LURE~
+Syntax: cast lure <direction>
+
+Throws a small noise into the next room that way, and one mobile there
+that can wander comes into your room to look.  Sentinels, shopkeepers,
+trainers, pets and anyone fighting stay put; Hyrule's own and the
+treasure goblin pay it no heed, and you are told so before it costs
+anything.  A mobile never leaves its own area, nor comes into a safe,
+private, no-mobile, newbie, guild or Temple room, Hyrule or a jail; an
+aggressive one never comes where it would fall on players outside your
+group.  Once every 15 seconds.  Vesper's lure whistle does the same.
+
+TRICKERY group, from Vesper the illusionist (WALKTO VESPER).
+
+For lure, minimum level depends on your primary class and is:
+Mage:10  Cleric:12  Thief:8  Warrior:15  Monk:N/A  Necromancer:N/A
+
+See also: TRICKERY, PRANKS, NEW ABILITIES
+~
+
+0 DISGUISE~
+Syntax: cast disguise
+
+You pass for a stranger -- "a hooded stranger", "a man in a fake
+mustache", "a woman in a crooked wig" -- in LOOK and the room's list.
+WHO, tells and channels still show your name, as do staff and anyone
+fighting you.  It falls off when you leave the room, by any way, or when
+a fight starts.  AFFECTS shows it.  Once in five minutes.
+
+TRICKERY group, from Vesper the illusionist (WALKTO VESPER).
+
+For disguise, minimum level depends on your primary class and is:
+Mage:15  Cleric:18  Thief:12  Warrior:20  Monk:N/A  Necromancer:N/A
+
+See also: TRICKERY, NEW ABILITIES
+~
+
+0 'SMOKE CLOUD'~
+Syntax: cast 'smoke cloud'
+
+Thick smoke fills the room for three combat rounds.  Mobiles in it, you,
+and players you could attack (the usual PK rules; not your group, not
+staff) have a lower hit roll while they stay -- those who walk in too --
+and a FLEE out of the room always finds a way.  Not in Hyrule or a jail.
+Vesper's smoke pellets do the same.
+
+TRICKERY group, from Vesper the illusionist (WALKTO VESPER); thieves can
+also buy it alone as SMOKECRAFT from Tia, their class guildmaster.
+
+For smoke cloud, minimum level depends on your primary class and is:
+Mage:20  Cleric:22  Thief:16  Warrior:25  Monk:N/A  Necromancer:N/A
+
+See also: TRICKERY, SMOKECRAFT, FLEE, NEW ABILITIES
 ~
 
 62 WATERFALL~

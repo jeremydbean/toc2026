@@ -4,7 +4,8 @@ all that").
 1. Dawn the Wand Maker sells to any guild (const.c) but stood inside the
    University, whose guards admit only mages. She now stands outside its
    south doors (room 4319), and WALKTO DAWN goes there.
-2. Ventriloquate had class levels and no seller: Dawn sells it.
+2. Ventriloquate had class levels and no seller: Dawn sold it (Vesper
+   the illusionist does since stage 3b).
 3. A TRAITOR was refused only at PRACTICE; GAIN and TRAIN refuse too.
 4. GREETING no longer gives the 1990s implementors' e-mail addresses.
 
@@ -42,7 +43,9 @@ class SourceTests(unittest.TestCase):
         self.assertIn("trainer\t4319\tDawn the Wand Maker", walkto)
         const = (ROOT / "src" / "const.c").read_text(encoding="latin-1")
         dawn = const[const.index("/* 21 Dawn the Wand Maker"):]
-        self.assertIn('"trickery"', dawn[:dawn.index("/* 22")])
+        # Trickery moved to Vesper in the Dark Alley (stage 3b).
+        self.assertNotIn('"trickery"', dawn[:dawn.index("/* 22")])
+        self.assertIn('"arcane studies"', dawn[:dawn.index("/* 22")])
         toc = (ROOT / "area" / "toc.are").read_text(encoding="latin-1")
         greeting = toc[toc.index("-1 GREETING~"):]
         greeting = greeting[:greeting.index("\n~")]
@@ -67,13 +70,15 @@ class LiveTests(unittest.TestCase):
                 pc.sync("scroll 0")
                 self.assertIn("The wand maker is here", pc.sync("look"))
                 listed = pc.sync("gain list")
-                self.assertIn("trickery", listed, listed)
+                self.assertIn("arcane studies", listed, listed)
+                # Trickery is Vesper's now (tests/test_new_abilities_stage3b.py).
+                self.assertNotIn("trickery", listed, listed)
                 self.assertNotIn("only train members", listed)
-                said = pc.sync("gain trickery")
+                said = pc.sync("gain arcane studies")
                 self.assertNotIn("can't", said.lower(), said)
                 pc.send("quit")
                 self.assertTrue(pc.wait_closed())
-            self.assertIn("'ventriloquate'",
+            self.assertIn("'vortex'",
                           (mud.player_dir / "Zfwarrior").read_text(encoding="latin-1"))
 
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as pc:

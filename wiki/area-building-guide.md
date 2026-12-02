@@ -853,6 +853,7 @@ Used for `dam_type` (mob's bare-hand attack) and a weapon's `value3`: an index i
 | 30 | Freezing Bite | Cold |
 | 31 | Acidic Bite | Acid |
 | 32 | Chomp | Pierce |
+| 33 | Squeak | Bash |
 
 ---
 

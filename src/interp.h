@@ -360,6 +360,9 @@ DECLARE_DO_FUN( do_karma );
 DECLARE_DO_FUN( do_sevenstrike );
 DECLARE_DO_FUN( do_army );
 DECLARE_DO_FUN( do_heroism );
+/* Vesper's pranks, stage 3b (abilities_trick.c). */
+DECLARE_DO_FUN( do_throw );
+DECLARE_DO_FUN( do_handshake );
 DECLARE_DO_FUN( do_grantmap );
 DECLARE_DO_FUN( do_cartographer );
 DECLARE_DO_FUN( do_disaster );

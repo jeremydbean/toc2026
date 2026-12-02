@@ -75,6 +75,12 @@ static const struct
     { &gsn_seven_sided_strike, 120 },
     { &gsn_army_of_the_dead,   600 },
     { &gsn_heroism,            600 },
+    /* Stage 3b (abilities_trick.c): a lure every so often, so a room is
+       not pulled one by one; a disguise once in five minutes; and the
+       prank items' own short wait. */
+    { &gsn_lure,                15 },
+    { &gsn_disguise,           300 },
+    { &gsn_prank,               30 },
     { NULL,                  0 }
 };
 
@@ -573,6 +579,14 @@ static const char *round_affect_what( const AFFECT_DATA *paf, int *named_sn,
         return "crumbles when it ends";
     if ( paf->type == gsn_heroism )
         return "hasted, 10% more damage";
+    /* Stage 3b (abilities_trick.c). */
+    if ( paf->type == gsn_smoke_cloud )
+    {
+        snprintf( buf, size, "hit roll %+d, fleeing always finds a way out", paf->modifier );
+        return buf;
+    }
+    if ( paf->type == gsn_sneezing )
+        return "sneezing";
     if ( paf->location != APPLY_NONE && paf->modifier != 0 )
     {
         snprintf( buf, size, "%s %+d", affect_loc_name( paf->location ), paf->modifier );
@@ -682,6 +696,9 @@ bool ability_spell_refuses( CHAR_DATA *ch, int sn, CHAR_DATA *victim )
     AFFECT_DATA *paf;
 
     if ( cooldown_refuses( ch, sn ) )
+        return true;
+    /* Ventriloquate, lure, disguise and smoke cloud (abilities_trick.c). */
+    if ( trick_spell_refuses( ch, sn ) )
         return true;
     if ( sn == gsn_corpse_burst && burstable_corpse( ch ) == NULL )
     {

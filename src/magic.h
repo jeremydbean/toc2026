@@ -164,6 +164,10 @@ DECLARE_SPELL_FUN(	spell_aegis		);
 DECLARE_SPELL_FUN(	spell_guardian_angel	);
 DECLARE_SPELL_FUN(	spell_mana_ward		);
 DECLARE_SPELL_FUN(	spell_corpse_burst	);
+/* The new abilities, stage 3b (abilities_trick.c). */
+DECLARE_SPELL_FUN(	spell_lure		);
+DECLARE_SPELL_FUN(	spell_disguise		);
+DECLARE_SPELL_FUN(	spell_smoke_cloud	);
 
 /* Gear-heating helper, defined in magic.c, called from magic2.c as well */
 void try_heat_gear( CHAR_DATA *ch, CHAR_DATA *victim );

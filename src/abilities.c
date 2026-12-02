@@ -1076,6 +1076,12 @@ static const struct
     { "seven-sided strike", 2 },
     { "army of the dead",   2 },
     { "heroism",            2 },
+    /* Stage 3b, 2026-12-01: the trickery spells beside ventriloquate
+       (abilities_trick.c), from Vesper the illusionist; a thief's smoke
+       cloud from the thieves' guildmaster too. */
+    { "lure",               3 },
+    { "disguise",           3 },
+    { "smoke cloud",        3 },
     { NULL,               0 }
 };
 

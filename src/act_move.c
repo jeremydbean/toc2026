@@ -3144,6 +3144,7 @@ void do_rest( CHAR_DATA *ch, char *argument )
 	send_to_char( "You rest.\n\r", ch );
 	act( "$n sits down and rests.", ch, NULL, NULL, TO_ROOM );
 	ch->position = POS_RESTING;
+	whoopee_sat( ch );      /* a whoopee cushion here (abilities_trick.c) */
 	break;
 
     case POS_SITTING:
@@ -3195,6 +3196,7 @@ void do_sit (CHAR_DATA *ch, char *argument )
 	    send_to_char("You sit down.\n\r",ch);
 	    act("$n sits down on the ground.",ch,NULL,NULL,TO_ROOM);
 	    ch->position = POS_SITTING;
+	    whoopee_sat( ch );  /* a whoopee cushion here (abilities_trick.c) */
 	    break;
     }
     return;
