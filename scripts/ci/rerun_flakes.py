@@ -9,7 +9,7 @@ shard, and a whole new round of CI cost 30-40 minutes; "re-run failed jobs"
 runs that one shard again (and deploy-gate, which needs it) in the same
 run. It does so only when all of this holds, and otherwise does nothing:
 
-* it is the run's first attempt (a shard that fails twice is no flake);
+* it is the run's first or second attempt (three failures are no flake);
 * the run is for a push to main, or a pull request from this repository;
 * no newer Validate run exists for the branch: a newer push supersedes
   it, and a re-run of the old run would join the workflow's concurrency
@@ -39,6 +39,8 @@ WORKFLOW = "Validate"
 SHARD = re.compile(r"^(?:tests \(\d+\)|tests-serial|sanitize-tests \(\d+\))$")
 # Fails whenever anything above it did; re-run with them by GitHub itself.
 FOLLOWER = "deploy-gate"
+# Attempts after which a failed run may still be re-run (so 3 in all).
+MAX_RERUNS = 2
 PASSED = {"success", "skipped", "neutral"}
 
 
@@ -49,8 +51,10 @@ def decide(run: dict, jobs: list[dict], tip: str | None,
         return False, f"not a {WORKFLOW} run", []
     if run.get("status") != "completed" or run.get("conclusion") != "failure":
         return False, f"the run is {run.get('status')}/{run.get('conclusion')}, not failed", []
-    if int(run.get("run_attempt") or 0) != 1:
-        return False, f"attempt {run.get('run_attempt')}: a shard is re-run once only", []
+    # Two re-runs at most (2026-12-02): with ~430 live modules a different
+    # shard can lose a race on each attempt; a real failure fails all three.
+    if not 1 <= int(run.get("run_attempt") or 0) <= MAX_RERUNS:
+        return False, f"attempt {run.get('run_attempt')}: a shard is re-run {MAX_RERUNS} times at most", []
     event = run.get("event")
     if event == "push":
         if run.get("head_branch") != "main":

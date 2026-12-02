@@ -69,7 +69,8 @@ class DecideTests(unittest.TestCase):
             self.assertIn(job, why)
 
     def test_once_only_and_only_a_failed_run(self) -> None:
-        self.assertFalse(self.decide(run(run_attempt=2), jobs("tests (1)"))[0])
+        self.assertTrue(self.decide(run(run_attempt=2), jobs("tests (1)"))[0])
+        self.assertFalse(self.decide(run(run_attempt=3), jobs("tests (1)"))[0])
         self.assertFalse(self.decide(run(conclusion="cancelled"), jobs("tests (1)"))[0])
         self.assertFalse(self.decide(run(conclusion="success"), jobs())[0])
         self.assertFalse(self.decide(run(status="in_progress"), jobs("tests (1)"))[0])
@@ -115,7 +116,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertNotIn("pull_request", on, "no trigger runs a pull request's code here")
         guard = self.text[self.text.index("    if: >-"):self.text.index("    runs-on:")]
         self.assertIn("github.event.workflow_run.conclusion == 'failure'", guard)
-        self.assertIn("github.event.workflow_run.run_attempt == 1", guard)
+        self.assertIn("github.event.workflow_run.run_attempt <= 2", guard)
         self.assertIn("github.event.workflow_run.event == 'push'", guard)
         # Validate's name, which the trigger and the script both rely on.
         self.assertRegex(VALIDATE_YML.read_text(), r"\Aname: Validate\n")
