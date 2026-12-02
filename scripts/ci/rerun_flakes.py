@@ -86,10 +86,18 @@ def gh_json(path: str) -> object:
     return json.loads(out.stdout)
 
 
-def gh_jobs(repo: str, run_id: str) -> list[dict]:
+def jobs_path(repo: str, run_id: str, attempt: int) -> str:
+    """The jobs of the run's CURRENT attempt. Attempt 1's were read always
+    (review, 2026-12-02): after a re-run the decision and the summary used
+    the first attempt's failures, so a shard that passed on attempt 2 could
+    still approve a third attempt when only deploy-gate failed."""
+    return f"repos/{repo}/actions/runs/{run_id}/attempts/{max(1, attempt)}/jobs?per_page=100"
+
+
+def gh_jobs(repo: str, run_id: str, attempt: int = 1) -> list[dict]:
     out = subprocess.run(
         ["gh", "api", "--paginate",
-         f"repos/{repo}/actions/runs/{run_id}/attempts/1/jobs?per_page=100",
+         jobs_path(repo, run_id, attempt),
          "--jq", ".jobs[] | {name, status, conclusion}"],
         capture_output=True, text=True, check=True)
     return [json.loads(line) for line in out.stdout.splitlines() if line.strip()]
@@ -147,7 +155,7 @@ def main() -> int:
     args = parser.parse_args()
 
     run = gh_json(f"repos/{args.repo}/actions/runs/{args.run_id}")
-    jobs = gh_jobs(args.repo, args.run_id)
+    jobs = gh_jobs(args.repo, args.run_id, int(run.get("run_attempt") or 1))
     rerun, why, shards = decide(run, jobs, branch_tip(args.repo, run.get("head_branch"), run.get("event"), run),
                                 args.repo)
     head = f"{WORKFLOW} run {args.run_id} ({str(run.get('head_sha'))[:8]}, {run.get('event')})"

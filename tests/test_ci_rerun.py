@@ -351,5 +351,52 @@ class NewestRunTests(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("superseded", why)
 
+
+class AttemptJobsTests(unittest.TestCase):
+    """Review, 2026-12-02: the decision must read the jobs of the attempt
+    that just failed, not attempt 1's."""
+
+    def test_the_current_attempts_jobs_are_read(self) -> None:
+        self.assertIn("/attempts/2/jobs", RERUN.jobs_path(REPO, "77", 2))
+        self.assertIn("/attempts/1/jobs", RERUN.jobs_path(REPO, "77", 0))
+        calls = []
+        saved_run, saved_json = RERUN.subprocess.run, RERUN.gh_json
+
+        class Done:
+            stdout = ""
+
+        def fake_run(args, **kw):
+            calls.append(args)
+            return Done()
+
+        RERUN.subprocess.run = fake_run
+        try:
+            RERUN.gh_jobs(REPO, "77", 2)
+        finally:
+            RERUN.subprocess.run = saved_run
+        self.assertTrue(any("/attempts/2/jobs" in a for a in calls[0]), calls)
+
+    def test_failures_that_change_between_attempts(self) -> None:
+        """Attempt 1: tests (3) and tests (5) failed. Attempt 2 re-ran them:
+        tests (3) passed, tests (5) failed again, deploy-gate failed. The
+        third attempt re-runs only tests (5) and names only it."""
+        attempt2 = jobs("tests (5)", "deploy-gate")
+        ok, why, shards = RERUN.decide(run(run_attempt=2), attempt2, SHA, REPO)
+        self.assertTrue(ok, why)
+        self.assertEqual(shards, ["tests (5)"])
+
+    def test_only_deploy_gate_failing_on_attempt_2_is_not_retried(self) -> None:
+        """Both shards passed on attempt 2 and deploy-gate alone failed: no
+        shard failed, so nothing is re-run and the failure stays visible."""
+        ok, why, shards = RERUN.decide(run(run_attempt=2), jobs("deploy-gate"), SHA, REPO)
+        self.assertFalse(ok)
+        self.assertEqual(shards, [])
+
+    def test_a_build_failure_on_attempt_2_is_never_retried(self) -> None:
+        ok, why, _ = RERUN.decide(run(run_attempt=2), jobs("tests (2)", "build", "deploy-gate"),
+                                  SHA, REPO)
+        self.assertFalse(ok)
+        self.assertIn("build", why)
+
 if __name__ == "__main__":
     unittest.main()
