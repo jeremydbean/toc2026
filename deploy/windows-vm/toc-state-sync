@@ -567,7 +567,15 @@ for d in $STATE_DIRS; do
     mkdir -p "$STATE_REPO/$d"
     # versions/ is the game's own rolling backup of saves. One copy of
     # history is enough and git is already keeping it.
-    rsync -a --delete --exclude 'versions/' "$TOC_ROOT/$d/" "$STATE_REPO/$d/"
+    # log/dungeons/ is the dungeons' per-run detail (dungeonlog.c): host
+    # only, never public -- tools/dungeon_report.py fetch pulls it over
+    # ssh. log/dungeons.tsv beside it is the public summary.
+    if [ "$d" = log ]; then
+        rsync -a --delete --exclude 'versions/' --exclude '/dungeons/' \
+            "$TOC_ROOT/$d/" "$STATE_REPO/$d/"
+    else
+        rsync -a --delete --exclude 'versions/' "$TOC_ROOT/$d/" "$STATE_REPO/$d/"
+    fi
 done
 
 # The results of the host's maintenance actions (toc-host-action), so a
