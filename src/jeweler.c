@@ -29,6 +29,7 @@
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_loot.h"
+#include "numparse.h"
 
 /* Mirabel, if she stands here and is awake to business. */
 static CHAR_DATA *jeweler_here( CHAR_DATA *ch )
@@ -107,10 +108,9 @@ static int jeweler_index( const int *ids, int n, const char *arg, bool want_empt
 
     if ( arg[0] != '\0' )
     {
-        if ( !is_number( arg ) )
+        if ( n < 1 || !parse_int( arg, 1, n, &i ) )
             return -1;
-        i = atoi( arg ) - 1;
-        return i >= 0 && i < n ? i : -1;
+        return i - 1;
     }
     for ( i = 0; i < n; i++ )
         if ( ( ids[i] == 0 ) == want_empty )

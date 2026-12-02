@@ -1929,7 +1929,10 @@ static void progress_write( const char *kind, CHAR_DATA *ch, CHAR_DATA *foe, con
 void progress_engage( CHAR_DATA *mob, CHAR_DATA *opponent )
 {
     CHAR_DATA *pc = progress_player( opponent );
-    char tail[384], id[48], buffs[8];
+    /* The four predictions go through format_tenths, as the consider row's
+       do: "%.1f" of a double is up to 312 bytes (gcc 16 -O2 reports it). */
+    char tail[384], id[48], buffs[8], a[FORMAT_TENTHS_MAX], b[FORMAT_TENTHS_MAX],
+         c[FORMAT_TENTHS_MAX], d[FORMAT_TENTHS_MAX];
     double yours = 0, theirs = 0, your_rounds = 0, their_rounds = 0;
     const char *verdict = "-";
     bool caster = false;
@@ -1959,10 +1962,14 @@ void progress_engage( CHAR_DATA *mob, CHAR_DATA *opponent )
     mob->enc_with = player_serial( pc );
     mob->enc_left_ms = 0;
     snprintf( tail, sizeof(tail),
-              "%s\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%s\t%.1f\t%.1f\t%.1f\t%.1f\t%s\t%d",
+              "%s\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%s\t%s\t%s\t%s\t%s\t%s\t%d",
               encounter_text( mob->encounter_seq, id, sizeof(id) ), mob->max_hit,
               pc->hit, pc->max_hit, pc->mana, pc->max_mana, players, pets,
-              progress_gear_tier( pc ), buffs, yours, theirs, your_rounds, their_rounds,
+              progress_gear_tier( pc ), buffs,
+              format_tenths( a, sizeof(a), yours, 1e12 ),
+              format_tenths( b, sizeof(b), theirs, 1e12 ),
+              format_tenths( c, sizeof(c), your_rounds, 1e12 ),
+              format_tenths( d, sizeof(d), their_rounds, 1e12 ),
               verdict, caster ? 1 : 0 );
     progress_write( "engage", pc, mob, tail );
 }

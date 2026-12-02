@@ -423,6 +423,11 @@ class CombatTests(unittest.TestCase):
         with LiveMud() as mud:
             client = self._staff_with_beggar(mud, "Zstabber", "backstab", "divine protection")
             try:
+                # No fatality: staff know it, and a high level over the
+                # beggar made each stab ~8% an instant kill that skips the
+                # backstab line and the counter (a CI flake, 2026-12-02).
+                # Under 2% learned, do_backstab never rolls one.
+                run(client, "set skill self 'fatality' 0", 0.6)
                 warded = run(client, "cast 'divine protection' beggar", 1.0)
                 self.assertIn("divine protection", warded, warded)
                 stabs = ""

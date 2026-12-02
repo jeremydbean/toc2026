@@ -248,8 +248,11 @@ class JewelerTests(unittest.TestCase):
 
                 # A stone that would carry the piece past its share is
                 # refused: with the legendary share cut to 50%, any is.
+                # Socket 1 named: a 2-socket roll (the loop above takes 2 or
+                # 3) is full by now, and "every socket is filled" would
+                # answer before the share is measured (CI, 2026-12-02).
                 staff.must("dungeon tune set ceiling legendary 40 50", "Tuning now")
-                mort.must("socket perfect legendary", "would overwhelm")
+                mort.must("socket perfect legendary 1", "would overwhelm")
                 staff.must("dungeon tune reset ceiling", "")
 
 

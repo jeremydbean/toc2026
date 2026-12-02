@@ -40,6 +40,7 @@
 #include "dungeon_rules.h"
 #include "dungeon_loot.h"
 #include "db.h"
+#include "numparse.h"
 
 sh_int gsn_socket;
 
@@ -390,6 +391,34 @@ static int dl_gem_term_value( const DL_GEM_TERM *t, int k, int h )
     return t->sign * v;
 }
 
+/* A whole number from a data file or a staff argument, through numparse
+   (never atoi: "5abc" is not 5). fallback when the text is not one. */
+static int dl_int( const char *text, int fallback )
+{
+    int n;
+
+    return parse_int( text, INT_MIN, INT_MAX, &n ) ? n : fallback;
+}
+
+/* Every listed word a whole number; a data row with one that is not is
+   refused whole (logged), never half read. */
+static bool dl_ints( const char *file, char words[][32], int first, int count, int *out )
+{
+    int i;
+
+    for ( i = 0; i < count; i++ )
+        if ( !parse_int( words[first + i], INT_MIN, INT_MAX, &out[i] ) )
+        {
+            char msg[MAX_STRING_LENGTH];
+
+            snprintf( msg, sizeof(msg), "dungeon_loot: %s: '%.31s' is not a number; row skipped.",
+                      file, words[first + i] );
+            bug( msg, 0 );
+            return false;
+        }
+    return true;
+}
+
 static void dl_load_gems( void )
 {
     char *text = dl_read_file( DL_GEMS_FILE ), *cursor = text, *line;
@@ -411,12 +440,17 @@ static void dl_load_gems( void )
         n = dl_split( line, words, 40 );
         if ( n >= 5 && !str_cmp( words[0], "grade" ) && dl_ngrades < DGEM_GRADES )
         {
-            DL_GRADE *gr = &dl_grade[dl_ngrades++];
+            int v[3];
 
-            toc_strlcpy( gr->name, words[1], sizeof(gr->name) );
-            gr->min = atoi( words[2] );
-            gr->k = atoi( words[3] );
-            gr->h = atoi( words[4] );
+            if ( dl_ints( "gems.dat", words, 2, 3, v ) )
+            {
+                DL_GRADE *gr = &dl_grade[dl_ngrades++];
+
+                toc_strlcpy( gr->name, words[1], sizeof(gr->name) );
+                gr->min = v[0];
+                gr->k = v[1];
+                gr->h = v[2];
+            }
             continue;
         }
         if ( n < 4 || str_cmp( words[0], "type" ) || dl_ntypes >= DGEM_TYPES )
@@ -518,10 +552,16 @@ static void dl_load_affixes( void )
                 continue;
             }
         }
-        a->min = atoi( words[4] );
-        a->max = atoi( words[5] );
-        for ( c = 0; c < MAX_CLASS; c++ )
-            a->w[c] = URANGE( 0, atoi( words[6 + dl_affix_column[c]] ), 100 );
+        {
+            int v[8];
+
+            if ( !dl_ints( "affixes.dat", words, 4, 8, v ) )
+                continue;
+            a->min = v[0];
+            a->max = v[1];
+            for ( c = 0; c < MAX_CLASS; c++ )
+                a->w[c] = URANGE( 0, v[2 + dl_affix_column[c]], 100 );
+        }
         dl_naffix++;
     }
     free( text );
@@ -2646,12 +2686,12 @@ bool dungeon_loot_staff( CHAR_DATA *ch, const char *arg, char *argument )
     }
     if ( !str_cmp( a1, "check" ) )
     {
-        dl_check( ch, URANGE( 1, is_number( a2 ) ? atoi( a2 ) : 20, 500 ) );
+        dl_check( ch, URANGE( 1, dl_int( a2, 20 ), 500 ) );
         return true;
     }
     if ( !str_cmp( a1, "ceilings" ) )
     {
-        int cls = dl_class_named( a2 ), level = atoi( a3 ), slot;
+        int cls = dl_class_named( a2 ), level = dl_int( a3, 0 ), slot;
 
         if ( cls < 0 || level < 1 || level > DL_LEVELS )
         {
@@ -2695,7 +2735,7 @@ bool dungeon_loot_staff( CHAR_DATA *ch, const char *arg, char *argument )
         return true;
     }
     {
-        int level = atoi( a1 ), quality = dl_quality_named( a2 ), slot = -1, cls = dl_class_of( ch );
+        int level = dl_int( a1, 0 ), quality = dl_quality_named( a2 ), slot = -1, cls = dl_class_of( ch );
         bool fist = false;
         OBJ_DATA *obj;
         DL_MADE m;

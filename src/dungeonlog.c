@@ -408,9 +408,12 @@ static bool dlog_value( const char *row, const char *key, char *out, size_t size
     {
         if ( ( p == row || p[-1] == ' ' || p[-1] == '\t' ) && p[kl] == '=' )
         {
-            size_t n = strcspn( p + kl + 1, " \t\n" );
+            size_t n = UMIN( strcspn( p + kl + 1, " \t\n" ), size - 1 );
 
-            snprintf( out, size, "%.*s", (int) UMIN( n, size - 1 ), p + kl + 1 );
+            /* A bounded copy: an snprintf "%.*s" here reads to gcc as an
+             * unbounded directive (-Wformat-truncation=2). */
+            memcpy( out, p + kl + 1, n );
+            out[n] = '\0';
             return true;
         }
         p += kl;
@@ -467,14 +470,24 @@ void dungeon_log_report( CHAR_DATA *ch, char *argument )
         else if ( !strcmp( kind, "end" ) )
             snprintf( end_row, sizeof(end_row), "%s", fields );
         else if ( !strcmp( kind, "xp" ) && dlog_value( fields, "xp", val, sizeof(val) ) )
-            xp += atol( val );
+        {
+            long n;
+
+            if ( parse_long( val, 0, LONG_MAX / 2, &n ) && xp <= LONG_MAX / 2 )
+                xp += n;
+        }
         else if ( !strcmp( kind, "qp" ) && dlog_value( fields, "qp", val, sizeof(val) ) )
-            qp += atol( val );
+        {
+            long n;
+
+            if ( parse_long( val, 0, LONG_MAX / 2, &n ) && qp <= LONG_MAX / 2 )
+                qp += n;
+        }
         else if ( !strcmp( kind, "loot" ) && dlog_value( fields, "quality", val, sizeof(val) ) )
         {
-            int q = atoi( val );
+            int q;
 
-            if ( q >= 0 && q <= 5 )
+            if ( parse_int( val, 0, 5, &q ) )
                 quality[q]++;
         }
     }
