@@ -426,5 +426,82 @@ class HostileRoomSpellTests(unittest.TestCase):
                 self.assertEqual(hitroll(st, "zrvdtarget"), was)
 
 
+# ---------------------------------------------------------------------------
+
+class SmokePetPolicyTests(unittest.TestCase):
+    """POLICY (owner's session decision, 2026-12-02; the owner may overturn
+    it): a pet or charmie is hindered by smoke only where its master is."""
+
+    def test_the_rule_is_in_the_smoke(self) -> None:
+        may = body(src("abilities_trick.c"), "static bool smoke_may_touch(")
+        self.assertIn("owner = rch->master;", may)
+        self.assertIn("!is_safe_spell( caster, owner, true ) && !dungeon_pk_refused( caster, rch )", may)
+        self.assertIn("POLICY", src("abilities_trick.c"))
+
+    @unittest.skipIf(SKIP is not None, SKIP or "")
+    def test_a_pet_has_its_masters_protection(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zrvpstaff", Levl=70, Room=FLOOR)
+            make(mud, "Zrvpthief", Cla=THIEF, Gui=THIEF, Levl=30, Room=FLOOR, Wimpy=0)
+            make(mud, "Zrvpsafe", Cla=MAGE, Gui=MAGE, Levl=30, Room=FLOOR, Wimpy=0)
+            make(mud, "Zrvppk", Cla=MAGE, Gui=MAGE, Levl=30, Room=GALLERY, Wimpy=0)
+            for name in ("Zrvpthief", "Zrvppk"):
+                patch_player_file(mud, name, Pk_State=1)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as thief, \
+                    mud.connect(timeout=120) as safe, mud.connect(timeout=120) as pk:
+                login(st, "Zrvpstaff", PW)
+                login(thief, "Zrvpthief", PW)
+                login(safe, "Zrvpsafe", PW)
+                login(pk, "Zrvppk", PW)
+                for name in ("Zrvpthief", "Zrvpsafe", "Zrvppk"):
+                    ready(st, name)
+
+                def charm(client, room: int) -> None:
+                    st.sync(f"goto {room}")
+                    st.must(f"load mob {RAT}", "You create")
+                    for _ in range(8):
+                        if "now follows you" in client.sync("cast 'charm person' rat"):
+                            st.sync("peace")
+                            return
+                        st.sync("peace")
+                    raise AssertionError("the charm never landed")
+
+                charm(safe, FLOOR)
+                charm(pk, GALLERY)
+                pk.sync("south")
+                st.sync(f"goto {FLOOR}")
+                st.must(f"load mob {GUARD}", "You create")
+
+                def rats() -> dict:
+                    """Each charmed rat's hit roll, by its master."""
+                    out = {}
+                    for i in (1, 2):
+                        text = stat(st, f"{i}.rat", "mob")
+                        master = re.search(r"Master: (\S+)", text).group(1).lower()
+                        out[master] = int(re.search(r"Hit: (-?\d+)", text).group(1))
+                    return out
+
+                before, guard = rats(), hitroll(st, "guard", "mob")
+                self.assertEqual(set(before), {"zrvpsafe", "zrvppk"})
+                until(thief, "cast 'smoke cloud'", ("thick grey smoke billows out",))
+                after = rats()
+                # An unrelated owner outside the PK window: the pet is spared.
+                self.assertEqual(after["zrvpsafe"], before["zrvpsafe"])
+                # An enemy mobile, and the pet of an owner the thief may
+                # attack, are hindered.
+                self.assertLess(hitroll(st, "guard", "mob"), guard)
+                self.assertLess(after["zrvppk"], before["zrvppk"])
+
+                # The same rule when they walk back into the smoke.
+                for client in (safe, pk):
+                    client.sync("north")
+                self.assertEqual(rats(), before)        # left the smoke: none
+                for client in (safe, pk):
+                    client.sync("south")
+                again = rats()
+                self.assertEqual(again["zrvpsafe"], before["zrvpsafe"])
+                self.assertLess(again["zrvppk"], before["zrvppk"])
+
+
 if __name__ == "__main__":
     unittest.main()

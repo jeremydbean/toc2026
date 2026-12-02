@@ -37,6 +37,7 @@
 #include "interp.h"
 #include "magic.h"
 #include "numparse.h"
+#include "dungeon.h"
 
 extern char * const dir_name[];
 
@@ -678,27 +679,53 @@ bool smoke_fills( const ROOM_INDEX_DATA *room )
    never; another player only where the caster could reach them with an
    area spell (is_safe_spell: the PK window, the arena, a foe fighting the
    caster -- not the caster's group). With the caster gone, only in an
-   arena. */
+   arena.
+
+   A player's pet or charmie is judged by its master (POLICY, owner's
+   session decision 2026-12-02, which the owner may overturn: the smoke
+   debuffed an unrelated player's pet despite is_safe_spell): hindered
+   only where the master would be -- the caster's own, a PK-attackable
+   master's, any in a mobile's smoke -- never outside the PK window, in a
+   safe room, outside a DUEL's pair or inside a dungeon. */
+static CHAR_DATA *smoke_caster_here( const CHAR_DATA *rch, int slot )
+{
+    CHAR_DATA *vch;
+
+    for ( vch = rch->in_room->people; vch != NULL; vch = vch->next_in_room )
+        if ( !IS_NPC(vch) && !str_cmp( vch->name, smoke[slot].caster ) )
+            return vch;
+    return NULL;
+}
+
 static bool smoke_may_touch( CHAR_DATA *rch, int slot )
 {
-    CHAR_DATA *caster = NULL, *vch;
+    CHAR_DATA *caster, *owner = NULL;
 
     /* Never into a Frozen Tomb or a Divine Refuge, whoever threw it -- a
        mobile's smoke or a pellet's too (review, 2026-12-02). */
     if ( hero_untouchable( rch, rch, true ) )
         return false;
-    if ( IS_NPC(rch) && !staff_body( rch ) )
-        return true;
     if ( staff_body( rch ) || rch->in_room == NULL )
         return false;
+    if ( IS_NPC(rch) )
+    {
+        owner = rch->master;
+        if ( owner == NULL || IS_NPC(owner)
+        ||   ( !IS_AFFECTED(rch, AFF_CHARM) && !IS_SET(rch->act, ACT_PET) ) )
+            return true;        /* a mobile of its own */
+    }
     if ( smoke[slot].caster[0] == '\0' )
         return true;            /* a mobile's smoke: no PK window to keep */
-    for ( vch = rch->in_room->people; vch != NULL; vch = vch->next_in_room )
-        if ( !IS_NPC(vch) && !str_cmp( vch->name, smoke[slot].caster ) )
-        {
-            caster = vch;
-            break;
-        }
+    caster = smoke_caster_here( rch, slot );
+    if ( owner != NULL )
+    {
+        /* A player's pet or charmie: its master's protection. */
+        if ( caster == owner )
+            return true;
+        if ( caster == NULL )
+            return IS_SET(rch->in_room->room_flags, ROOM_ARENA) != 0;
+        return !is_safe_spell( caster, owner, true ) && !dungeon_pk_refused( caster, rch );
+    }
     if ( caster == rch )
         return true;
     if ( caster == NULL )
