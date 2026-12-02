@@ -1,4 +1,4 @@
-"""Gear scaling (wiki/dungeon-design.md, section 2; AGENTS.md, "Dungeons:
+"""Gear scaling (wiki/dungeon-design.md, section 2; the agent notes, "Dungeons:
 wave B compare, scaling, logging").
 
 Each member's worn gear is scored with the Gear Finder's model for their

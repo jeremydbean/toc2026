@@ -1,5 +1,5 @@
 """Diablo-style COMPARE for dungeon items (wiki/dungeon-design.md,
-section 6; AGENTS.md, "Dungeons: wave B compare, scaling, logging").
+section 6; the agent notes, "Dungeons: wave B compare, scaling, logging").
 
 A dungeon item -- one dungeon_item_quality() gives a quality -- compares
 stat by stat against what is worn in its slot, in three ways: colour (the

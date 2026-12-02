@@ -72,6 +72,7 @@ STATE_GLOBS = [
     "area/bugs.txt.*", "area/ideas.txt.*", "area/typos.txt.*",
     "area/pkilldata.txt", "area/wizlist.txt", "area/offense.txt",
     "area/relics.txt", "area/not.txt", "area/ban.txt", "area/dpsboard.txt",
+    "area/dungeon/tuning.live.dat",
 ]
 
 # Paths that look narrow but are not: the shared harness, CI and deploy
@@ -118,6 +119,9 @@ DEPLOY_EXCLUDES = [
     "area/ideas.txt*", "area/typos.txt*", "area/pkilldata.txt", "area/wizlist.txt",
     "area/offense.txt", "area/relics.txt", "area/not.txt",
     "area/ban.txt", "area/dpsboard.txt", "area/built/**",
+    # The dungeons' live tuning overrides: written on the host, backed up
+    # by toc-state-sync, never deployed over (toc-auto-deploy, toc-deploy).
+    "area/dungeon/tuning.live.dat",
 ]
 
 

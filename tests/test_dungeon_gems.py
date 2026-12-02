@@ -1,5 +1,5 @@
 """Random dungeons, wave B part 1: gems, sockets and the jeweler
-(wiki/dungeon-design.md, section 5; AGENTS.md, "Dungeons: wave B loot and
+(wiki/dungeon-design.md, section 5; the agent notes, "Dungeons: wave B loot and
 gems").
 
 gems.dat holds the seven stones and ten grades; every class's signature

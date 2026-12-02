@@ -1,4 +1,4 @@
-"""The dungeons' logs (wiki/dungeon-design.md, section 9; AGENTS.md,
+"""The dungeons' logs (wiki/dungeon-design.md, section 9; the agent notes,
 "Dungeons: wave B compare, scaling, logging").
 
 log/dungeons.tsv is public (a row a run, the gear snapshot every 30

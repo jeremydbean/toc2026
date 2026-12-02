@@ -1,5 +1,5 @@
 """Random dungeons, wave B part 1: loot (wiki/dungeon-design.md, section 4
-and "Aimed at the receiver's class"; AGENTS.md, "Dungeons: wave B loot and
+and "Aimed at the receiver's class"; the agent notes, "Dungeons: wave B loot and
 gems").
 
 The game checks its own ceilings with DUNGEON LOOT CHECK: every quality

@@ -1,4 +1,4 @@
-"""Random dungeons, wave A (wiki/dungeon-design.md; AGENTS.md, "Dungeons:
+"""Random dungeons, wave A (wiki/dungeon-design.md; the agent notes, "Dungeons:
 wave A").
 
 The arithmetic -- layouts across 1,000 seeds, a seed reproducing its
