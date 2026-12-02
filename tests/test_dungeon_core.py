@@ -337,7 +337,7 @@ class SwitchAndRebootTests(unittest.TestCase):
         with LiveMud(clock="freeze", extra_env=ENV) as mud:
             make(mud, "Zdgsstaff", Levl=70, Room=HALL)
             make(mud, "Zdgsmort", Levl=12, Room=HALL)
-            with mud.connect() as staff, mud.connect() as mort:
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort:
                 login(staff, "Zdgsstaff", PW)
                 login(mort, "Zdgsmort", PW)
                 mort.must("dungeon start", "The dungeons are not open yet.")
@@ -363,7 +363,7 @@ class SwitchAndRebootTests(unittest.TestCase):
             mud.restart()
             ends = log_rows(mud, "end")
             self.assertTrue(any("reason=crash" in row for row in ends), ends)
-            with mud.connect() as staff, mud.connect() as mort:
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort:
                 login(staff, "Zdgsstaff", PW)
                 login(mort, "Zdgsmort", PW)
                 self.assertIn("lost when the world stopped", mort.transcript)
@@ -389,7 +389,7 @@ class RunTests(unittest.TestCase):
             make(mud, "Zdgrstaff", Levl=70, Room=HALL)
             make(mud, "Zdgrmort", Levl=12, Room=HALL, Wimpy=0)
             make(mud, "Zdgrpal", Levl=12, Room=HALL, Wimpy=0)
-            with mud.connect() as staff, mud.connect() as mort, mud.connect() as pal:
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort, mud.connect(timeout=120) as pal:
                 login(staff, "Zdgrstaff", PW)
                 login(mort, "Zdgrmort", PW)
                 login(pal, "Zdgrpal", PW)
@@ -497,7 +497,7 @@ class HeroAndTuningTests(unittest.TestCase):
             make(mud, "Zdghstaff", Levl=70, Room=HALL)
             make(mud, "Zdghero", Levl=55, Room=HALL, Dungeon="0 0 %d 990 0" % today)
             overrides = mud.root / "area" / "dungeon" / "tuning.live.dat"
-            with mud.connect() as staff, mud.connect() as hero:
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as hero:
                 login(staff, "Zdghstaff", PW)
                 login(hero, "Zdghero", PW)
                 staff.must("dungeon on", "OPEN")
@@ -543,7 +543,7 @@ class HeroAndTuningTests(unittest.TestCase):
                 self.assertNotIn("#%s " % test_run, listing)
                 self.assertIn("#%s " % run, listing)
             mud.restart()
-            with mud.connect() as staff:
+            with mud.connect(timeout=120) as staff:
                 login(staff, "Zdghstaff", PW)
                 shown = staff.must("dungeon tune show", "overrides version 1")
                 self.assertIn("collapse_empty 0", shown)

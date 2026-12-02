@@ -1112,7 +1112,7 @@ void dungeon_gear_staff( CHAR_DATA *ch, char *argument )
     char arg[MAX_INPUT_LENGTH], a2[MAX_INPUT_LENGTH], a3[MAX_INPUT_LENGTH];
     char buf[MAX_STRING_LENGTH], m[32], b[32];
     CHAR_DATA *victim;
-    int cls, level, g, vnum;
+    int cls, level, g, vnum, slot;
 
     argument = one_argument( argument, arg );
     argument = one_argument( argument, a2 );
@@ -1158,10 +1158,12 @@ void dungeon_gear_staff( CHAR_DATA *ch, char *argument )
             return;
         }
         dg_ready();
+        /* Read once: gcc could not tell the two calls agree, and warned
+           of a -1 subscript (-Warray-bounds, CI 2026-12-02). */
+        slot = dg_group_of( p->item_type, p->wear_flags );
         snprintf( buf, sizeof(buf), "Object %d for a %s: %s (slot %s).\n\r", vnum,
                   class_table[cls].name, dq_fix( m, sizeof(m), dg_index_score( p, cls ), 2 ),
-                  dg_group_of( p->item_type, p->wear_flags ) >= 0
-                  ? dg_name[dg_group_of( p->item_type, p->wear_flags )] : "none" );
+                  slot >= 0 && slot < DG_MAX ? dg_name[slot] : "none" );
         send_to_char( buf, ch );
         return;
     }
