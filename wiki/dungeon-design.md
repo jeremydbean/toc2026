@@ -191,27 +191,48 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 - Gems are ordinary objects. The engine has no real stacking, but identical objects are already shown as one line, "( 3) a flawed ruby" (act_info.c:155-203, COMM_COMBINE), so the prototypes read cleanly.
 - A grade can only go into an item at or above its level: chipped 1, flawed 6, cut 12, clear 18, flawless 24, perfect 30, radiant 36, brilliant 42, exalted 48, Devotan 54.
 
-**Bonus per gem.** The grade unit u is 1, 2, 3, 4, 5, 6, 8, 10, 12, 14 from chipped to Devotan (`gems.dat`; tuned so a full set of the best grade allowed at an item's level still adds about 6% of the ceiling).
+**Bonus per gem: a signature stone for each class** (owner, 2026-12-02: "every gem should be someone's best"). A row gives whole points of a stat, hitroll or damroll on a ladder k, plus a grade-scaled part on h, so every grade is a step up:
 
-| Gem | In a weapon | In armour | In a ring, amulet or bracer |
+| Grade | chipped | flawed | cut | clear | flawless | perfect | radiant | brilliant | exalted | Devotan |
+|---|---|---|---|---|---|---|---|---|---|---|
+| min level | 1 | 6 | 12 | 18 | 24 | 30 | 36 | 42 | 48 | 54 |
+| k (whole points) | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 3 |
+| h = ⌈u/2⌉ (u = 1 2 3 4 5 6 8 10 12 14) | 1 | 1 | 2 | 2 | 3 | 3 | 4 | 5 | 6 | 7 |
+
+| Gem (whose) | In a weapon | In armour | In a ring, amulet or bracer |
 |---|---|---|---|
-| Ruby | damroll ⌈u/2⌉ | hit points 4u | strength (+1 from flawless, +2 Devotan) |
-| Sapphire | hitroll ⌈u/2⌉; frost from perfect | mana 5u | intelligence (as ruby) |
-| Emerald | hitroll ⌈u/2⌉ | dexterity (as ruby) | dexterity |
-| Topaz | damroll ⌈u/3⌉; flaming from perfect | saves -⌈u/2⌉ | wisdom |
-| Amethyst | hit+dam ⌈u/3⌉ each (also in fist wraps, below) | armour -2u | constitution |
-| Diamond | mana 4u (was hitroll ⌈u/2⌉; 2026-12-02) | all saves -⌈u/3⌉ | mana 4u |
-| Gloomstone | damroll ⌈u/2⌉; vampiric from Devotan | hit points 3u | saves -⌈u/2⌉ |
+| Ruby (warrior) | damroll k, hit points h | strength k, hit points ⌊h/2⌋ | strength k |
+| Emerald (thief) | hitroll k: landing the stab | dexterity k | dexterity k |
+| Amethyst (monk) | hitroll ⌊k/2⌋, damroll ⌊k/2⌋; **in fist wraps: hitroll k, damroll ⌈k/2⌉** | armour -2k, saves -k | armour -2k, saves -k |
+| Topaz (cleric) | damroll k, mana 2k+h; flaming from perfect | wisdom k, mana k+h | wisdom k, mana k+h |
+| Sapphire (mage) | mana 2k; frost from perfect | mana 5k+h | intelligence k, mana 3k+h |
+| Gloomstone (necromancer) | mana 4k+h; vampiric from Devotan | mana 3k+h, saves -k, hit points k | as armour |
+| Diamond (everyone's backup) | mana k, saves -k | mana 2k, saves -k | mana 2k, saves -k |
 
-Two rows changed with the owner's ruling of 2026-12-02 (below), so that every class has a stone worth socketing in every slot it uses:
-- **Diamond in a weapon gives mana 4u**, not hitroll. Every weapon row was hitroll or damroll, which a mage or necromancer weighs at a tenth (wiki/gear-guide.md: spells use neither), so a caster's dagger had no useful gem; hitroll in a weapon is still sapphire's and emerald's. A diamond is now the casters' stone in weapons and jewellery, as the sapphire is in armour.
-- **Fist wraps take a gem's weapon row.** Monks do not wield (bare hands outdo any weapon's dice, and STEEL FIST forbids one), so they could never use a weapon row. The hands piece a monk gets in place of a weapon is a fist wraps template with a weapon's socket count, and any gem in it gives its weapon row: an amethyst's hit+dam ⌈u/3⌉ each is the monks' best gem there. Anyone may wear fist wraps; they are scored as a weapon-socket piece for whoever wears them, so the ceiling still holds.
+**Each class's signature stone scores highest for it in its key places at every grade, chipped to Devotan**, by the Gear Finder's corrected `CLASS_WEIGHTS` (`gear_item_score`; checked by a script over all ten grades and six classes, to become a test with `gems.dat`). Score of the best and the second stone, flawless and Devotan:
+
+| Class | Weapon (fist wraps for a monk) | Armour | Ring, amulet, bracer |
+|---|---|---|---|
+| Warrior | **ruby** 4.6 / 13.4; topaz 4 / 12 | **ruby** 2.7 / 8.1; amethyst 2.4 / 7.2 | **ruby** 2.5 / 7.5; amethyst 2.4 / 7.2 |
+| Thief | **emerald** 4 / 12; ruby 3.6 / 10.4 | **emerald** 3 / 9; amethyst 2.4 / 7.2 | **emerald** 3 / 9; amethyst 2.4 / 7.2 |
+| Monk | **amethyst** 8 / 20; topaz 5 / 14.6 | **amethyst** 2.4 / 7.2; ruby 2 / 6 | **amethyst** 2.4 / 7.2; emerald 2 / 6 |
+| Cleric | **topaz** 4 / 11; gloomstone 3.5 / 9.5 | **topaz** 4.5 / 12.5; sapphire 4 / 11 | **topaz** 4.5 / 12.5; gloomstone 3.95 / 10.85 |
+| Mage | **gloomstone** 4.2 / 11.4; topaz 3.1 / 8.1 | **sapphire** 4.8 / 13.2; gloomstone 4.58 / 12.54 | **sapphire** 5.2 / 14.4; gloomstone 4.58 / 12.54 |
+| Necromancer | **gloomstone** 4.2 / 11.4; topaz 3.1 / 8.1 | **sapphire** 4.8 / 13.2; gloomstone 4.58 / 12.54 | **sapphire** 5.2 / 14.4; gloomstone 4.58 / 12.54 |
+
+- **Mage and necromancer have identical weights** (the Gear Finder's), so one stone wins a place for both: their signatures split the places. The sapphire is the casters' armour and jewellery stone (the mage's key places), the gloomstone their weapon stone (the necromancer's key place: a dagger it never swings) and second everywhere else.
+- **Diamond is never the best anywhere**, for anyone: saves and a little mana, a backup that always fits.
+- **Fist wraps.** Monks do not wield (bare hands outdo any weapon's dice, and STEEL FIST forbids one). The hands piece a monk gets in place of a weapon is a fist wraps template with a weapon's socket count, and a gem in it gives its weapon row, except the amethyst, which has a fist row of its own. Anyone may wear fist wraps; they are scored for whoever wears them, so the ceiling still holds.
+- **Second places** stay sensible: a warrior's second weapon stone is the cleric's topaz (damroll and mana), a thief's the ruby, everyone's second armour stone a neighbour's.
 
 **Staying under the ceiling.**
 - Each quality's share includes gems, measured for the class the piece was made for. The base roll leaves room for them (the base-roll column in section 4).
-- Gem values are sized so that a full set of the best grade allowed at the item's level adds about 6% of the ceiling.
-- SOCKET checks the total with the Gear Finder's score under the class the piece was made for (its history line; the socketer's class for a piece without one) and refuses only an edge case ("this stone would overwhelm the piece").
+- SOCKET checks the total with the Gear Finder's score under the class the piece was made for (its history line; the socketer's class for a piece without one) and refuses a stone that would carry the piece past its quality's top share ("this stone would overwhelm the piece").
 - **A fully gemmed legendary is at most 104%.** Hyrule's guardian pieces (≥105%, wiki/hyrule-area.md:1068) and the Master Sword stay on top.
+- **[DECISION NEEDED] The 6% allowance cannot hold with whole-number gems.** Measured against the Gear Finder's best piece at each grade's minimum level (cut to Devotan), a full legendary set of the class's signature stone adds: warrior 17-26% of a weapon, 13-26% of a body, 18-34% of other armour, 11-19% of a ring; thief about the same; cleric 24-40 / 21-51 / 36-68 / 13-24%; mage and necromancer 50-109 / 25-63 / 43-66 / 15-31% (casters' daggers score little); a monk's fist wraps 76-116% of the best gloves. One point of damroll is already 4 of a warrior's points, about 2-8% of a piece; even a single top-grade ruby in a level-54 weapon is 7.7%. The 6% figure came from the earlier, unchecked unit ladder (u up to 14 damroll-halves), which was further over. Two ways to keep a fully gemmed legendary at 104% or less:
+  - **(a, recommended) Each socket reserves its room.** The base roll's top falls by the measured share of a signature stone of the best grade allowed, per socket (a table built at boot with the ceilings, per class and slot). A three-socket legendary weapon then rolls about 75-85% before gems; gems are a real part of a top piece, Diablo-like. `gem.allowance` becomes `gem.reserve measured`.
+  - **(b) Keep 6% per piece.** SOCKET refuses past 6%, which today refuses most single top-grade stones in fighters' pieces; for 6% to admit full sets the rows would shrink to hit points, mana and armour slivers, and no stat, hitroll or damroll point could appear below about Devotan, so the classes' stones could not differ (warriors, thieves and monks weigh hp, armour and saves alike).
+  Until the owner chooses, the rows above stand and SOCKET enforces the quality's top share (104% for a legendary), which holds under either.
 
 **Saving works without a format change.** A socket is an object affect of a new non-player skill `socket`, added the way empower/titanic/petrify were (const.c:3857, db.c:233). Its index must not be 0, because `fread_obj` drops an `AffD` with sn 0 (save.c:5845).
 - Empty socket: location `APPLY_NONE`, modifier 0, level 0.
@@ -266,7 +287,7 @@ The off-class share is `aim.offclass` in tuning.dat, applied only to the tradeab
 **Scoring and ceilings use the receiver's class.**
 - The weights are the Gear Finder's `CLASS_WEIGHTS` (webadmin/server.py, corrected 2026-12-02 from the gear guide), copied into tuning.dat as `weights.<class>` rows; a test holds the two equal, so the website, COMPARE's ceiling line and the dungeon agree on what "best" means.
 - The ceiling table is per class (section 4). "96-104% of the best item at that level" means 96-104% of the best piece **that class** could wear in that slot, by that class's weights. The trim to the ceiling removes the affixes that class weighs least first.
-- The 6% gem allowance (section 5) is measured with the class's own best stone at the best grade allowed.
+- The gem allowance (section 5) is measured with the class's own signature stone at the best grade allowed.
 
 **Item bases.** A slot is chosen as now, then the base:
 
@@ -302,21 +323,20 @@ The off-class share is `aim.offclass` in tuning.dat, applied only to the tradeab
 
 Why, from the gear guide: casters' damage is set by level and skill, so their gear buys casts and survival (mana, INT, WIS, saves, hp, AC), and hitroll and damroll are near worthless to a mage and useless to a necromancer, who has no melee skills. Clerics are half casters with a mace: WIS and mana, then hitroll and damroll. Thieves want DEX and the hitroll that lands the stab, and damroll less, since backstab multiplies dice and never damroll. Warriors want STR, hitroll, damroll and hp. Monks want hitroll, damroll (both count on every fist blow), DEX and AC; CON feeds only their hit points. A 0 never rolls for that class; a piece made for another class (the 10%) uses that class's column.
 
-**Gems aimed by class.** The best stone for each class in each place, by its Gear Finder weights at the perfect grade (u = 6; the first choice holds at every grade, except that ring stats give nothing below flawless):
+**Gems aimed by class.** The best stones per class are in section 5's table (each class's signature stone, by its Gear Finder weights, at every grade). Drop and salvage type weights (`aim.gem.<class>`), signature heaviest:
 
-| Class | Weapon (fist wraps for a monk) | Armour | Ring, amulet, bracer | Drop and salvage type weights |
-|---|---|---|---|---|
-| Warrior | amethyst (16), then ruby, sapphire, gloomstone (12) | amethyst (12), then ruby (4.8) | ruby (strength), gloomstone below flawless | amethyst 35, ruby 35, gloomstone 15, emerald 15 |
-| Thief | amethyst (14), then emerald, sapphire (12) | amethyst (12), then ruby | emerald (dexterity) | emerald 40, amethyst 35, gloomstone 15, ruby 10 |
-| Monk | amethyst in fist wraps (16) | amethyst (12), then sapphire | diamond (mana for IRON SKIN), emerald | amethyst 50, emerald 25, ruby 15, diamond 10 |
-| Cleric | diamond (12), then amethyst (6) | sapphire (15), then amethyst | diamond, then topaz (wisdom) | sapphire 30, diamond 30, topaz 20, amethyst 20 |
-| Mage | diamond (14.4) | sapphire (18), then amethyst | diamond, then gloomstone (saves) | sapphire 40, diamond 40, amethyst 10, topaz 10 |
-| Necromancer | diamond (14.4) | sapphire (18), then amethyst | diamond, then gloomstone | sapphire 40, diamond 35, gloomstone 15, amethyst 10 |
+| Class | Signature | Type weights (the class-weighted 70%) | Boss's guaranteed gem |
+|---|---|---|---|
+| Warrior | ruby | ruby 45, amethyst 20, topaz 15, emerald 10, gloomstone 5, diamond 5 | ruby |
+| Thief | emerald | emerald 45, ruby 20, amethyst 20, topaz 5, gloomstone 5, diamond 5 | emerald |
+| Monk | amethyst | amethyst 45, emerald 20, ruby 20, topaz 5, gloomstone 5, diamond 5 | amethyst |
+| Cleric | topaz | topaz 45, gloomstone 20, sapphire 20, diamond 10, amethyst 5 | topaz |
+| Mage | sapphire | sapphire 45, gloomstone 30, topaz 10, diamond 10, amethyst 5 | sapphire or gloomstone, 60/40 |
+| Necromancer | gloomstone | gloomstone 45, sapphire 30, topaz 10, diamond 10, amethyst 5 | gloomstone or sapphire, 60/40 |
 
-- **A drop's type:** 70% from the receiver's class weights above, 30% any of the seven evenly (`aim.gem`), so every type still turns up and gems trade. The boss's guaranteed gem, and the gems of a bound piece's salvage, use the class weights only.
+- **A drop's type:** 70% from the receiver's class weights above, 30% any of the seven evenly (`aim.gem`), so every type still turns up and gems trade. The boss's guaranteed gem is the class's signature (for the casters, who share a pair, one of their top two); the gems of a bound piece's salvage use the class weights only.
 - **Salvage** draws types the same way for the salvager's class (section 5, SALVAGE); a socketed gem still comes back as itself.
 - **The shop** keeps every type (chipped and flawed), for anyone who wants another.
-- Before the two row changes above, a caster had no useful weapon gem (every weapon row scored under 1 for a mage) and a monk could use no weapon row at all. Topaz and emerald stay weak outside the cleric's and thief's jewellery; the phase 4 report (per class, which types are socketed and which are salvaged or sold) decides whether to re-row them.
 
 **Legendary powers by class** (from level 20; never haste or sanctuary): warrior fly or infravision; thief detect hidden or infravision; monk fly or detect hidden; cleric detect invisible or fly; mage detect invisible or detect hidden; necromancer infravision or detect invisible. Even odds within the pair.
 
@@ -468,7 +488,7 @@ tier.boss         junk 0 common 20 magic 45 rare 26 epic 5 legendary 4 hard_epic
 ceiling           junk 30 55 common 55 72 magic 70 82 rare 82 90 epic 90 96 legendary 96 104
 gem.allowance     6
 sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1
-gems              unit 1 2 3 4 5 6 8 10 12 14  minlevel 1 6 12 18 24 30 36 42 48 54
+gems              k 1 1 1 1 1 1 2 2 2 3  h 1 1 2 2 3 3 4 5 6 7  minlevel 1 6 12 18 24 30 36 42 48 54
 jeweler           unsocket 5 combine 2 4 7 10 15 20 30 45 60 add_socket 60
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 105 remort 0.71
@@ -484,12 +504,12 @@ weights.necromancer int 1.6 wis 1 saves 0.8 mana 0.6 dex 0.4 con 0.35 hp 0.18 hi
 weights.all         armour 1 weapon_dice 0.5x_damroll
 aim.offclass        junk 10 common 10 magic 10 rare 10 epic 0 legendary 0
 aim.gem             class 70 any 30 boss_class 100 bound_salvage_class 100
-aim.gem.warrior     amethyst 35 ruby 35 gloomstone 15 emerald 15
-aim.gem.thief       emerald 40 amethyst 35 gloomstone 15 ruby 10
-aim.gem.monk        amethyst 50 emerald 25 ruby 15 diamond 10
-aim.gem.cleric      sapphire 30 diamond 30 topaz 20 amethyst 20
-aim.gem.mage        sapphire 40 diamond 40 amethyst 10 topaz 10
-aim.gem.necromancer sapphire 40 diamond 35 gloomstone 15 amethyst 10
+aim.gem.warrior     ruby 45 amethyst 20 topaz 15 emerald 10 gloomstone 5 diamond 5  boss ruby
+aim.gem.thief       emerald 45 ruby 20 amethyst 20 topaz 5 gloomstone 5 diamond 5  boss emerald
+aim.gem.monk        amethyst 45 emerald 20 ruby 20 topaz 5 gloomstone 5 diamond 5  boss amethyst
+aim.gem.cleric      topaz 45 gloomstone 20 sapphire 20 diamond 10 amethyst 5  boss topaz
+aim.gem.mage        sapphire 45 gloomstone 30 topaz 10 diamond 10 amethyst 5  boss sapphire 60 gloomstone 40
+aim.gem.necromancer gloomstone 45 sapphire 30 topaz 10 diamond 10 amethyst 5  boss gloomstone 60 sapphire 40
 aim.base.warrior    sword 30 axe 20 polearm 15 mace 10 flail 10 spear 10 whip 5
 aim.base.thief      dagger 75 sword 15 whip 10 dagger_dice_top 33 shield 0.5
 aim.base.cleric     mace 70 flail 30
@@ -555,4 +575,4 @@ aim.power           warrior fly infravision  thief detect_hidden infravision  mo
 12. Diablo-style COMPARE for dungeon items only, built on gear_compare's scores, with plain-word and screenreader modes. Existing COMPARE users see no change.
 13. Detailed run logs stay on the host; summaries are public. One tuning file with live reload and version stamps.
 14. No PK inside, and enemy looks are borrowed through templates.
-15. Loot and gems aim at the receiver's class (owner, 2026-12-02): bases, affixes, gem types, legendary powers and ceilings by the Gear Finder's class weights. Bound epics and legendaries are always the receiver's; rare and below are 10% for another class, for trading. Diamond's weapon row becomes mana and fist wraps take a gem's weapon row, so casters and monks have a weapon-place gem.
+15. Loot and gems aim at the receiver's class (owner, 2026-12-02): bases, affixes, gem types, legendary powers and ceilings by the Gear Finder's class weights. Bound epics and legendaries are always the receiver's; rare and below are 10% for another class, for trading. Every gem is someone's best (2026-12-02): ruby the warrior's, emerald the thief's, amethyst the monk's (with a fist row for fist wraps), topaz the cleric's, sapphire the mage's, gloomstone the necromancer's; diamond is everyone's backup. Whether gems may exceed 6% of a piece is open (section 5, [DECISION NEEDED]).
