@@ -4525,6 +4525,9 @@ case CON_DEFAULT_CHOICE:
 	    /* LEGACY: picks a later class can learn reopen, and open ones
 	       are announced -- boxed once, a line after (legacy.c). */
 	    legacy_login( ch );
+	    /* The big update's alert, each login until UPDATE CLEAR; a
+	       new character is only marked (changes.c). */
+	    update_alert_login( ch, is_new_character );
 	    /* The immortal full kit: every skill and spell at 100% from
 	       level 66, by level (handler.c), and put back below it; a file
 	       from before its snapshots gets one (abilities.c). */

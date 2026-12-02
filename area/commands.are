@@ -693,7 +693,7 @@ CHANGES <number> reads that change in full.
 
 Type HELP on any command named in a change for the detail.
 
-See also: NEWS, MOTD
+See also: UPDATE, NEWS, MOTD
 ~
 
 0 HITROLL DAMROLL HR DR 'TO HIT' 'HIT ROLL' 'DAMAGE ROLL' 'TO DAMAGE'~
@@ -6661,6 +6661,30 @@ Neither names a quest's target, and reading them changes nothing.
 
 See also: TUTORIAL, ERRAND, HUNTING, WALKTO, AQUEST, GUILDS, MUDSCHOOL, MAPS,
 GROUP
+~
+
+0 UPDATE WHATSNEW 'WHATS NEW' "WHAT'S NEW" 'BIG UPDATE'~
+Syntax: update
+        update clear      (or UPDATE OK: no more notice at login)
+
+The big update of December 2026, one line each:
+
+- New skills and spells.  Those your level allows were given you at 20%,
+  free: HELP NEW ABILITIES.
+- Heroes: an escape for every class, new powers, and Heroism for all:
+  HELP HEROISM.
+- Vesper the illusionist's trickery and pranks: HELP VESPER, HELP PRANKS.
+- Legacy of Past Lives, an ability kept from each life: HELP LEGACY.
+- New psionics, and Ascendance at the fifth remort: HELP PSIONICS,
+  HELP ASCENDANCE.
+- What you are still waiting on: HELP COOLDOWNS.
+- Every kind of creature you have slain, by area: HELP BESTIARY.
+- What gear gives you, and what your class wants: HELP GEAR,
+  HELP GEAR FOCUS.
+- Hamstring, Throat Jab and Despair work on players you may attack: in
+  the arena, in a duel, or both PK: HELP HAMSTRING, HELP PKILL.
+
+See also: CHANGES, NEWS
 ~
 
 0 HUNTING~

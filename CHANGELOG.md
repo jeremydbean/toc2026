@@ -33,6 +33,20 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   not get them away. FREEZE, petrify and being trapped in an object stop it,
   as they stop every command.
 
+### 2026-12-02 -- the big update login alert, UPDATE and HELP UPDATE
+
+- A character who played before the December 2026 update sees a short box at
+  every login (after LEGACY's notice): the update's name, HELP UPDATE for
+  what's new, UPDATE CLEAR (or UPDATE OK) to stop it. Staff see it too; a
+  character made after it is marked at creation and never sees it. Boxed by
+  `src/textbox.c`, so SCREENREADER drops the borders.
+- UPDATE shows HELP UPDATE (also WHATSNEW, WHATS NEW, WHAT'S NEW, BIG UPDATE):
+  one line per part of the release, each with its HELP page. HELP NEWS and
+  HELP CHANGES point at it.
+- The id is `BIG_UPDATE_ID` in `src/changes.c` (bump it, `BIG_UPDATE_NAME` and
+  the page for the next big update); the cleared id saves as `UpdateSeen`.
+  `TOC_UPDATE_ID` overrides it for tests. `tests/test_update_alert.py`.
+
 ### 2026-12-01 -- new abilities, stage 4: Legacy of Past Lives, new psionics, Ascendance
 
 - LEGACY (`src/legacy.c`): each past life (ListRemorts) gives one pick -- an

@@ -18,6 +18,7 @@
  * it, by CHANGES or CHANGES ALL, and it is not in their count.
  ***************************************************************************/
 
+#include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -379,4 +380,113 @@ void do_changes( CHAR_DATA *ch, char *argument )
         count_shown( ch, shown );
     page_to_char( dstring_cstr( &buf ), ch );
     dstring_free( &buf );
+}
+
+
+/*
+ * The big update login alert, and UPDATE (owner, 2026-12-02).
+ *
+ * After a big release every character who played before it is shown a
+ * short box at each login -- what the update is, HELP UPDATE for the
+ * page, UPDATE CLEAR to stop it -- until they clear it. The cleared id
+ * is saved (UpdateSeen, case 'U' in fread_char). A character made after
+ * the release is marked at creation and never shown it; staff are shown
+ * it like anyone.
+ *
+ * The next big update: change BIG_UPDATE_ID (any new word: every
+ * character sees the alert again), BIG_UPDATE_NAME, and the HELP UPDATE
+ * page in area/commands.are. TOC_UPDATE_ID in the environment stands in
+ * for the id (the live tests' way to "bump" it).
+ */
+#define BIG_UPDATE_ID       "2026-12-abilities"
+/* One line in the box: at most 60 characters. */
+#define BIG_UPDATE_NAME     "December 2026 -- new abilities, Legacy and more."
+
+const char *big_update_id( void )
+{
+    const char *forced = getenv( "TOC_UPDATE_ID" );
+    size_t i;
+
+    if ( forced == NULL || forced[0] == '\0'
+    ||   strlen( forced ) >= BIG_UPDATE_ID_SIZE )
+        return BIG_UPDATE_ID;
+    for ( i = 0; forced[i] != '\0'; i++ )
+        if ( !isalnum( (unsigned char) forced[i] )
+        &&   forced[i] != '-' && forced[i] != '_' && forced[i] != '.' )
+            return BIG_UPDATE_ID;
+    return forced;
+}
+
+static bool update_cleared( const CHAR_DATA *ch )
+{
+    return !strcmp( ch->pcdata->update_seen, big_update_id( ) );
+}
+
+static void update_clear( CHAR_DATA *ch )
+{
+    toc_strlcpy( ch->pcdata->update_seen, big_update_id( ),
+                 sizeof(ch->pcdata->update_seen) );
+}
+
+/* At login, with the other notices (comm.c, after LEGACY's). */
+void update_alert_login( CHAR_DATA *ch, bool new_character )
+{
+    TEXT_BOX *box;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || update_cleared( ch ) )
+        return;
+    /* Born after it: they read it fresh. Saved at once, so a crash
+       before the next save does not show a new character the alert. */
+    if ( new_character )
+    {
+        update_clear( ch );
+        save_char_obj( ch );
+        return;
+    }
+    if ( ( box = tbox_new( ) ) == NULL )
+        return;
+    tbox_rule( box );
+    tbox_text( box, "{0FBIG UPDATE:{00 %s", BIG_UPDATE_NAME );
+    tbox_text( box, "{0FHELP UPDATE{00 for what's new." );
+    tbox_text( box, "{0FUPDATE CLEAR{00 (or {0FUPDATE OK{00) to stop this notice." );
+    tbox_rule( box );
+    send_to_char( "\n\r", ch );
+    tbox_send( box, ch );
+}
+
+/*
+ * UPDATE         the page (HELP UPDATE).
+ * UPDATE CLEAR   no more login alert for this update; UPDATE OK the same.
+ */
+void do_update( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH];
+
+    one_argument( argument, arg );
+    if ( arg[0] == '\0' )
+    {
+        do_help( ch, "update" );
+        return;
+    }
+    if ( str_cmp( arg, "clear" ) && str_cmp( arg, "ok" ) )
+    {
+        send_to_char( "Syntax: UPDATE, or UPDATE CLEAR (UPDATE OK) to stop the login "
+                      "notice.\n\r", ch );
+        return;
+    }
+    if ( IS_NPC(ch) || ch->pcdata == NULL )
+    {
+        send_to_char( "Only players have the update notice.\n\r", ch );
+        return;
+    }
+    if ( update_cleared( ch ) )
+    {
+        send_to_char( "The update notice is already off.  HELP UPDATE reads it any "
+                      "time.\n\r", ch );
+        return;
+    }
+    update_clear( ch );
+    save_char_obj( ch );
+    send_to_char( "The update notice will not show at login again.  HELP UPDATE reads "
+                  "it any time.\n\r", ch );
 }

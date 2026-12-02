@@ -478,6 +478,9 @@ typedef enum
 #define HISTORY_DEFAULT_LINES   20
 #define HISTORY_MAX_LINES       100
 
+/* The big update login alert (changes.c): room for its id. */
+#define BIG_UPDATE_ID_SIZE      32
+
 #define BATTLE_TICKS            2
 
 #define IMPLEMENTOR             MAX_LEVEL
@@ -2683,6 +2686,9 @@ struct  pc_data
     long   black_market_stock;
     char * black_market_bought;
     char * changes_seen;     /* CHANGES: "id:count ...", changes.c */
+    /* The big update whose login alert this character cleared (UPDATE
+       CLEAR; changes.c, BIG_UPDATE_ID). Saved as UpdateSeen, case 'U'. */
+    char   update_seen[BIG_UPDATE_ID_SIZE];
     /* Not saved: a tell scrollback for the length of the session. */
     char * tell_history [TELL_HISTORY_LINES];
     time_t              tell_history_when [TELL_HISTORY_LINES];
@@ -5041,6 +5047,8 @@ void    jail_term_text   ( const CHAR_DATA *ch, char *buf, size_t size );
 /* walkto.c */
 void    walkto_load      ( void );
 void    changes_load     ( void );
+void    update_alert_login( CHAR_DATA *ch, bool new_character );
+const char *big_update_id( void );
 void    bug_replies_post ( void );   /* bugreply.c: notes answering reports */
 bool    bug_reply_now ( CHAR_DATA *staff, const char *given_id, const char *player,
                         const char *text, char *why, size_t why_size );

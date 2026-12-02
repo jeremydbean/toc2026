@@ -1308,6 +1308,9 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
         fprintf( fp, "BlackMarket %ld %s~\n", ch->pcdata->black_market_stock,
                  ch->pcdata->black_market_bought ? ch->pcdata->black_market_bought : "" );
     fprintf( fp, "ChangesSeen %s~\n", ch->pcdata->changes_seen ? ch->pcdata->changes_seen : "" );
+    /* The big update whose login alert was cleared (changes.c). */
+    if ( ch->pcdata->update_seen[0] != '\0' )
+        fprintf( fp, "UpdateSeen %s\n", ch->pcdata->update_seen );
     fprintf( fp, "Fixes %s~\n", ch->pcdata->fixes_done ? ch->pcdata->fixes_done : "" );
     /* The new-abilities launch grant this character has had, and the
        abilities still waiting out a cooldown, by name (abilities.c,
@@ -5354,6 +5357,16 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 		break;
 	    }
 
+	    break;
+
+	case 'U':
+	    if ( !str_cmp( word, "UpdateSeen" ) )
+	    {
+		toc_strlcpy( ch->pcdata->update_seen, fread_word( fp ),
+		             sizeof(ch->pcdata->update_seen) );
+		fMatch = true;
+		break;
+	    }
 	    break;
 
 	case 'V':

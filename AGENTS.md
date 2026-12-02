@@ -8772,3 +8772,12 @@ The TRICKERY spells and Vesper's pranks, all in `src/abilities_trick.c`, on the 
   - The reader's cursor is `(ch->last_note, ch->last_note_seq)`, saved as `Note` plus `NoteSeq` (written only when it is not `NOTE_SEQ_ALL`). A file with no NoteSeq loads as `NOTE_SEQ_ALL`, meaning everything at its stamp is read, as before.
   - Every unread check goes through `note_unread()` and every advance through `note_mark_read()`: LIST/UNREAD, READ, READ <n>, CATCHUP (up to the board's last note, not the clock) and the login count. A new reader of the board must use them, never compare `date_stamp` alone.
   - `tests/test_note_board_order.py` posts two replies in one pulse (one write of two `reply|` lines to `webadmin.queue`) and checks the order across a restart.
+
+## The Big Update Alert, UPDATE And HELP UPDATE (Dec 2, 2026)
+
+- **Where:** `src/changes.c` (end): `BIG_UPDATE_ID` and `BIG_UPDATE_NAME` (one line, at most 60 characters), `big_update_id()` (`TOC_UPDATE_ID` overrides it -- word characters, `-`, `_`, `.` only; the tests' way to bump it), `update_alert_login`, `do_update`. Called in comm.c's login right after `legacy_login`.
+- **Rule:** shown at each login while `pcdata->update_seen` (fixed `char[BIG_UPDATE_ID_SIZE]`, saved `UpdateSeen <id>` only when set, case 'U' in fread_char -- the first 'U' key) differs from the id. Staff included. A new character is marked at creation and saved at once. UPDATE CLEAR / UPDATE OK set it and save; UPDATE alone is `do_help(ch, "update")`.
+- **The box** is `tbox_*` (textbox.c): 5 lines, 64 columns; SCREENREADER strips it to three plain lines.
+- **Next big update:** change `BIG_UPDATE_ID` to any new word (everyone sees the alert again), `BIG_UPDATE_NAME`, and the HELP UPDATE page (area/commands.are, after ADVENTURE so HELP WHAT still finds 'WHAT NEXT'). Keep the page within one screen (PAGELEN 22; the test checks there is no "Hit Return"), and write HELP refs unquoted (`HELP GEAR FOCUS`): help_audit's HELP_REF never matches a quoted one, so it goes unchecked.
+- **HELP DUEL is level 66**, so the page sends players to HELP HAMSTRING and HELP PKILL for the PK changes.
+- `tests/test_update_alert.py`.
