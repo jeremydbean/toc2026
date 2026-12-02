@@ -23,7 +23,8 @@ import re
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, create_character, login, patch_player_file, skip_reason
+from live_mud import (LiveMud, advance_until, create_character, login, patch_player_file,
+                      skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
@@ -126,6 +127,13 @@ def until(client, command: str, wanted: str, tries: int = 12) -> str:
 
 
 def marks(*clients) -> list:
+    """Where each client's new output starts. Each first reads all it was
+    already sent (a barrier): a client nobody read for a while still has
+    earlier steps' lines on the way -- a failed charm's hedge mage striking
+    Zduelone, an earlier duel's "The duel is over." -- and a mark taken
+    before them counted them as this step's (CI, 2026-12-02)."""
+    for c in clients:
+        c.heard(len(c.transcript))
     return [len(c.transcript) for c in clients]
 
 
@@ -142,7 +150,10 @@ def act_flags(god, name: str) -> str:
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class LiveTests(unittest.TestCase):
     def test_only_the_duellists_and_each_ending(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        # A frozen clock: no combat round runs unless the test runs it, so
+        # nothing fights on, dies or wears off between the steps, and the
+        # charmie's blow is waited for in rounds, not seconds.
+        with LiveMud(fixtures=True, clock="freeze") as mud:
             make(mud, "Zduelgod", Levl=70, Room=ROOM)
             for name in ("Zduelone", "Zdueltwo", "Zduelpk", "Zduelthird"):
                 make(mud, name, Cla=0, Gui=0, Levl=20, Room=ROOM, Wimpy=0, **POOLS)
@@ -230,7 +241,7 @@ class LiveTests(unittest.TestCase):
                 # master before its charm branch), and keeps the charmie.
                 god.sync("restore all")
                 god.must("set skill zduelone 'charm person' 100", "skill")
-                for _ in range(8):
+                for _ in range(24):     # charm person is a coin flip
                     god.must(f"load mob {HEDGE_MAGE}", "You create")
                     if "now follows you" in one.sync("cast 'charm person' hedge"):
                         break
@@ -238,17 +249,14 @@ class LiveTests(unittest.TestCase):
                     god.sync("slay hedge")
                 else:
                     self.fail("the hedge mage was never charmed")
+                self.assertIn("Master: Zduelone", god.sync("stat mob hedge"))
                 m2, = marks(two)
                 god.must("duel zduelone zdueltwo", "forced a duel")
-                # The charmie joins on a combat round, not on a command:
-                # wait on the game's rounds (up to 30 s), not on fifteen
-                # quick LOOKs a loaded runner gets through in no rounds at
-                # all (CI, 2026-12-02).
-                for _ in range(30):
-                    if "A hedge mage's" in since(two, m2):
-                        break
-                    two.drain(1.0)
-                self.assertRegex(since(two, m2), r"A hedge mage's \w+( \w+)? Zdueltwo|A hedge mage's \w+ \w+ you")
+                # The charmie joins on a combat round (check_assist, after
+                # its master's blows), not on a command: run the rounds.
+                # The first one does it; a few more are only a margin.
+                said = advance_until(god, two, "A hedge mage's", limit=3, since=m2)
+                self.assertRegex(said, r"A hedge mage's (\w+ )+you\b")   # a blow or a spell
                 self.assertNotIn("wanted", act_flags(god, "zduelone"))
                 self.assertIn("Master: Zduelone", god.sync("stat mob hedge"))
                 god.sync("at zduelone peace")
