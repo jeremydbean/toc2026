@@ -59286,3 +59286,32 @@
 1796266406	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You practice third attack.	-	-
 1796266406	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You practice third attack.	-	-
 1796266407	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You are now learned at third attack.	-	-
+1796266411	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You are already learned at third attack.	-	-
+1796266416	cmd	Alaric	57	3757	school.are	standing	100	0	-	west		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796266418	cmd	Alaric	57	3700	school.are	standing	100	0	-	south		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796266418	area	Alaric	57	4207	dresden.are	school.are	dresden.are	20	down
+1796266418	cmd	Alaric	57	4207	dresden.are	standing	100	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796266420	cmd	Alaric	57	2427	dresden.are	standing	100	0	-	run	e 3	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1796266421	cmd	Alaric	57	2404	dresden.are	standing	100	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796266421	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796266422	cmd	Alaric	57	2426	dresden.are	standing	100	0	-	run	e 8	Eastern Oak Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1796266423	cmd	Alaric	57	2426	dresden.are	standing	100	0	-	open		Ok.	-	-
+1796266424	area	Alaric	57	3503	midennir.are	dresden.are	midennir.are	6	run
+1796266424	area	Alaric	57	42	connect.are	midennir.are	connect.are	0	run
+1796266424	area	Alaric	57	9669	newthalo.are	connect.are	newthalo.are	0	run
+1796266424	cmd	Alaric	57	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1796266424	area	Alaric	57	64	connect.are	newthalo.are	connect.are	0	run
+1796266424	area	Alaric	57	29001	korzath1.are	connect.are	korzath1.are	0	run
+1796266424	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1796266425	cmd	Alaric	57	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1796266425	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	look		Center Tunnelway //   The ceiling in this tunnelway is non existent.  A constant rain  // falls through making puddles on the floor.  In front of you is a massive	-	+
+1796266426	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	open		It's locked.	-	-
+1796266427	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	run	n	You run right into a glowing door.	-	-
+1796266427	cmd	Alaric	57	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1796266429	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	look		Center Tunnelway //   The ceiling in this tunnelway is non existent.  A constant rain  // falls through making puddles on the floor.  In front of you is a massive	-	+
+1796266432	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	kill	gu	Your punch DISEMBOWELS Guardian Knight! [-44] // Guardian Knight parries your attack. // Your punch ^^^ DESTROYS ^^^ Guardian Knight! [-84]	-	+
+1796266435	cmd	Alaric	57	29004	korzath1.are	fighting	100	0	fight	sevenstrike		You blur from foe to foe in a seven-sided strike! // Your punch ^^^ DESTROYS ^^^ Guardian Knight! [-113]	-	-
+1796266440	coin	Alaric	57	29004	korzath1.are	+3000000	loot	autogold	corpse of Guardian Knight	30834144644
+1796266440	coin	Alaric	57	29004	korzath1.are	+3400	loot	autogold	corpse of Guardian Knight	30834148044
+1796266440	coin	Alaric	57	29004	korzath1.are	+40	loot	autogold	corpse of Guardian Knight	30834148084
+1796266440	coin	Alaric	57	29004	korzath1.are	+670000	loot	autogold	corpse of Guardian Knight	30834818084
