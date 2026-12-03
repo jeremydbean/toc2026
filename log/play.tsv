@@ -59100,3 +59100,6 @@
 1796265830	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	legacy	1	Syntax: LEGACY                  choose what your past lives keep //         LEGACY LIST             your past lives and what each gave //         LEGACY OPTIONS <life>   what a life offers	-	+
 1796265836	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	legacy	options 1	Your first life: a warrior of the warriors' guild. // You keep Third Attack from it.  What it could have given: //    1) Shield Block         level  2   20%  a skill	-	+
 1796265842	cmd	Alaric	57	2497	dresden.are	standing	100	1	-	legacy	options 2	Your second life: a necromancer. //    1) Armor                level  3   71%  Protective spells that improve armour class: //    2) Scrolls              level  3   20%  a skill	-	+
+1796265877	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	help	legacy	LEGACY // Syntax: legacy //         legacy list	-	+
+1796265883	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	legacy	choose 2 48	Keep Tentacles from your necromancer life? CONFIRM (or YES) / CHANGE (or NO)	-	-
+1796265887	cmd	Alaric	57	2497	dresden.are	standing	100	1	-	legacy		Your third life: a thief of the thieves' guild. // Keep one of these in every life to come: //    1) Haggle               level  1   20%  a skill	-	+
