@@ -59,12 +59,17 @@ class DeepSourceTests(unittest.TestCase):
 
         update_c = (ROOT / "src" / "update.c").read_text(encoding="latin-1")
         handler = update_c.split("void update_handler( void )", 1)[1].split("\n}\n", 1)[0]
-        # A combat round and a tick are their own functions (update_round,
-        # update_tick), which update_handler and TESTCLOCK both run.
+        # update_handler is one whole pulse of run_pulse (which TESTCLOCK's
+        # frozen ROUND and TICK also run without rounds and ticks), and a
+        # combat round and a tick are their own functions (update_round,
+        # update_tick), which run_pulse and TESTCLOCK both run.
+        self.assertIn("run_pulse( TRUE );", handler)
+        pulse = update_c.split("static void run_pulse( bool whole )", 1)[1].split("\n}\n", 1)[0]
+        handler += pulse
         for part in ("void update_round( void )", "void update_tick( void )"):
             handler += update_c.split(part, 1)[1].split("\n}\n", 1)[0]
-        self.assertIn("update_round( );", update_c.split("void update_handler( void )", 1)[1])
-        self.assertIn("update_tick( );", update_c.split("void update_handler( void )", 1)[1])
+        self.assertIn("update_round( );", pulse)
+        self.assertIn("update_tick( );", pulse)
         self.assertNotIn("playlog_phase =", handler, "every phase is timed through the helper")
         for phase in ("area_update", "mobile_update", "violence_update", "char_update",
                       "obj_update", "aggr_update"):

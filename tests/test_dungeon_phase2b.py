@@ -22,7 +22,7 @@ import unittest
 from pathlib import Path
 
 from live_mud import LiveMud, carried_copper, create_character, login, patch_player_file, \
-    room_of, skip_reason
+    room_of, skip_reason, dungeon_bounties_paid
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -61,10 +61,8 @@ def make(mud, name: str, achcount: dict | None = None, **fields) -> None:
 def bounties_done() -> str:
     """A DRenown line whose bounties (dungeon_renown.c) are all paid for
     today and this week: a salvage bounty's cache would add a gem the
-    counts here do not expect."""
-    import time
-    day = int(time.time()) // 86400
-    return "0 0 0 %d 0 0 0 0 0 %d %d 15 4 1 1 4 1 1 4 1 1 11 5 5 -" % (day, day, (day + 3) // 7)
+    counts here do not expect (live_mud.dungeon_bounties_paid)."""
+    return dungeon_bounties_paid()
 
 
 def gem_total(client) -> int:

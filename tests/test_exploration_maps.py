@@ -211,8 +211,14 @@ class LiveTests(unittest.TestCase):
                 staff.must("cartographer", "The cartographer is in room")
                 # A mortal who stands with him has found him: once a visit.
                 staff.must("transfer zmapwalker", "")
-                walker.drain(2.0)
-                walker.sync("look")
+                # Noted on his next mobile pulse (every 4 s of the wall
+                # clock, cartographer_update): a fixed 2 s wait missed it
+                # about half the time. Up to 5 pulses.
+                for _ in range(10):
+                    walker.drain(2.0)
+                    walker.sync("look")
+                    if "A Man With a Map I" in walker.transcript:
+                        break
                 self.assertIn("A Man With a Map I", walker.transcript)
                 self.assertEqual(walker.transcript.count("A Man With a Map I"), 1)
                 staff.must("transfer zmapwalker 4207", "")

@@ -14,9 +14,11 @@
    clock is off, the word is not exactly TESTCLOCK, or ch may not use it. */
 bool testclock_command( CHAR_DATA *ch, const char *command, const char *argument );
 
-/* Whether update_handler is to leave combat rounds, ticks and area resets
-   to the test clock (TOC_TEST_CLOCK=freeze, or TESTCLOCK FREEZE). Always
-   false in a server without the clock, and while TESTCLOCK itself runs. */
+/* Whether update_handler is to leave every game-driven update (rounds,
+   ticks, area resets, rooms, mobiles, aggression, hunting, disasters,
+   death traps, the event boss) to the test clock (TOC_TEST_CLOCK=freeze,
+   or TESTCLOCK FREEZE). Always false in a server without the clock, and
+   while TESTCLOCK itself runs. */
 bool testclock_frozen( void );
 
 /* update.c: one combat round and one tick, exactly as update_handler
@@ -24,5 +26,16 @@ bool testclock_frozen( void );
 void update_round( void );
 void update_tick( void );
 bool update_handler_active( void );
+
+/* update.c: one pulse of the world's own counters only (rooms, mobiles,
+   disasters, hunting, aggression, death traps, the event boss), and how
+   many pulses a tick lasts. For TESTCLOCK ROUND and TICK on a frozen
+   clock. */
+void update_world_pulse( void );
+int update_tick_pulses( void );
+
+/* update.c: one aggression pass (aggr_update, hate_update), as the world's
+   pulse runs it every PULSE_AGGR. For TESTCLOCK AGGR. */
+void update_aggr_pass( void );
 
 #endif

@@ -1372,8 +1372,10 @@ void mobile_update( void )
 
 	/* Wander -- not while the test clock is frozen (testclock.c): a
 	   mobile walking off on the wall clock left 33 of 34 villagers for
-	   a test's scream (MindCrowdTests, 2026-12-02). TESTCLOCK PULSE
-	   still wanders, as the live game does. */
+	   a test's scream (MindCrowdTests, 2026-12-02). A frozen clock now
+	   holds mobile_update whole (run_pulse); this stays as a guard.
+	   TESTCLOCK PULSE, and ROUND and TICK while frozen, still wander, as
+	   the live game does. */
 	if ( !IS_SET(ch->act, ACT_SENTINEL)
 	&& !testclock_frozen()
 	&& number_bits(4) == 0
@@ -3566,9 +3568,26 @@ bool update_handler_active( void )
     return in_update_handler;
 }
 
-void update_handler( void )
+/*
+ * One pulse. `whole` is the main loop's pulse (update_handler); without it,
+ * only the world's pulse (update_world_pulse below): room, mobile, disaster,
+ * hunting, aggression, death trap and event counters, in the same order.
+ *
+ * A frozen test clock (testclock.c) holds every game-driven update here
+ * but the bookkeeping (the once-a-second sweep, walkers, lag, crumbling,
+ * the Oracle's daze, the corpse registry): the wall clock's pulses run
+ * none of them and do not even count towards them, so nothing happens to
+ * a test's characters until the test moves time on, and TESTCLOCK PULSE n
+ * holds the same rounds however the test splits it or however long it
+ * waits between. Counting the wall clock's pulses moved the next round,
+ * and 228 test pulses held 18 to 21 rounds, not 19 (SilencedCasterTests,
+ * 2026-12-02); aggr_update on the wall clock jumped a test's mortal about
+ * once a second (test_dungeon_mudlet_map, 2026-12-03). testclock_frozen()
+ * is false while TESTCLOCK itself drives, and in a server without the
+ * clock, where this is the main loop's pulse unchanged.
+ */
+static void run_pulse( bool whole )
 {
-
     static  int     pulse_area=0;
     static  int     pulse_room=0;
     static  int     pulse_mobile=0;
@@ -3580,12 +3599,11 @@ void update_handler( void )
     static  int	    pulse_dtrap=0;
     static  int     pulse_event=0;
     static  int     pulse_memory=0;
+    bool held = testclock_frozen();
 
-    in_update_handler = TRUE;
-    playlog_phase_enter( "update" );
     /* Once a second, before anything else follows a stored pointer: the
        stale-pointer sweep (memguard.c). */
-    if ( --pulse_memory <= 0 )
+    if ( whole && --pulse_memory <= 0 )
     {
 	pulse_memory	= PULSE_PER_SECOND;
 	playlog_phase_enter( "memguard_sweep" );
@@ -3602,14 +3620,8 @@ void update_handler( void )
 	playlog_phase_enter( "season_restart" );
 	season_restart_update( );
     }
-    /* A frozen test clock holds area resets, rounds and ticks: the wall
-       clock's pulses run none of them and do not even count towards them,
-       so TESTCLOCK PULSE n holds the same rounds however the test splits
-       it or however long it waits between (testclock.c). Counting the wall
-       clock's pulses moved the next round, and 228 test pulses held 18 to
-       21 rounds, not 19 (SilencedCasterTests, 2026-12-02). A door the test
-       unlocked stays unlocked. */
-    if ( !testclock_frozen() && --pulse_area <= 0 )
+    /* A door the test unlocked stays unlocked. */
+    if ( whole && !held && --pulse_area <= 0 )
     {
 	pulse_area	= number_range( PULSE_AREA / 2, 3 * PULSE_AREA / 2 );
 	playlog_phase_enter( "area_update" );
@@ -3619,14 +3631,14 @@ void update_handler( void )
 	save_pkills	( );
     }
 
-    if ( --pulse_room	  <= 0 )
+    if ( !held && --pulse_room	  <= 0 )
     {
 	pulse_room	= PULSE_ROOM;
 	playlog_phase_enter( "room_update" );
 	room_update	( );
     }
 
-    if ( --pulse_mobile   <= 0 )
+    if ( !held && --pulse_mobile   <= 0 )
     {
 	pulse_mobile	= PULSE_MOBILE;
 	playlog_phase_enter( "mobile_update" );
@@ -3637,14 +3649,14 @@ void update_handler( void )
 	spellup_boot_update( );     /* Hermie after a restart (act_wiz.c) */
     }
 
-    /* Rounds, the same way. */
-    if ( !testclock_frozen() && --pulse_violence <= 0 )
+    /* Rounds. */
+    if ( whole && !held && --pulse_violence <= 0 )
     {
 	pulse_violence	= PULSE_VIOLENCE;
 	update_round( );
     }
 
-    if ( --pulse_disaster <= 0)
+    if ( !held && --pulse_disaster <= 0)
     {
 /*      pulse_disaster = number_range( PULSE_DISASTER/4, PULSE_DISASTER/3);
 */    pulse_disaster = number_range( PULSE_DISASTER/5, PULSE_DISASTER/4);
@@ -3653,36 +3665,39 @@ void update_handler( void )
     }
 
     /* And ticks. */
-    if ( !testclock_frozen() && --pulse_point <= 0 )
+    if ( whole && !held && --pulse_point <= 0 )
     {
 	pulse_point     = number_range( 2*PULSE_TICK/3, 4*PULSE_TICK/3 );
 	pulse_point     = test_tick_pulses( pulse_point );
 	update_tick( );
     }
 
-    if ( --pulse_hunting   <= 0 )
+    if ( !held && --pulse_hunting   <= 0 )
     {
 	pulse_hunting    = PULSE_HUNTING;
 	playlog_phase_enter( "hunting_update" );
 	hunting_update   ( );
     }
 
-    /* Every pulse: walkto.c paces each walker by their own lag. */
-    playlog_phase_enter( "walkto_update" );
-    walkto_update( );
-    playlog_phase_enter( "fight_lag_update" );
-    fight_lag_update( );
-    /* A Hyrule dungeon's own map, compass and keys crumble once it is left
-       (hyrule.c). */
-    playlog_phase_enter( "hyrule_crumble_update" );
-    hyrule_crumble_update( );
-    playlog_phase_enter( "oracle_daze_update" );
-    oracle_daze_update( );
-    /* Player corpses written down within a second of a change. */
-    playlog_phase_enter( "corpse_registry_update" );
-    corpse_registry_update( );
+    if ( whole )
+    {
+	/* Every pulse: walkto.c paces each walker by their own lag. */
+	playlog_phase_enter( "walkto_update" );
+	walkto_update( );
+	playlog_phase_enter( "fight_lag_update" );
+	fight_lag_update( );
+	/* A Hyrule dungeon's own map, compass and keys crumble once it is
+	   left (hyrule.c). */
+	playlog_phase_enter( "hyrule_crumble_update" );
+	hyrule_crumble_update( );
+	playlog_phase_enter( "oracle_daze_update" );
+	oracle_daze_update( );
+	/* Player corpses written down within a second of a change. */
+	playlog_phase_enter( "corpse_registry_update" );
+	corpse_registry_update( );
+    }
 
-    if ( --pulse_aggr <= 0 )
+    if ( !held && --pulse_aggr <= 0 )
     {
 	pulse_aggr	= PULSE_AGGR;
 	playlog_phase_enter( "aggr_update" );
@@ -3690,7 +3705,7 @@ void update_handler( void )
 	hate_update( );
     }
 
-    if( --pulse_dtrap <= 0 )
+    if( !held && --pulse_dtrap <= 0 )
     {
 	pulse_dtrap 	= PULSE_DEATHTRAP;
 	playlog_phase_enter( "dtrap_update" );
@@ -3698,17 +3713,56 @@ void update_handler( void )
     }
 
     /* Seasonal event boss: spawn roll + yell + despawn timer, once per tick. */
-    if ( --pulse_event <= 0 )
+    if ( !held && --pulse_event <= 0 )
     {
         pulse_event = PULSE_TICK;
         playlog_phase_enter( "event_boss" );
         tick_event_boss();
     }
+}
 
+void update_handler( void )
+{
+    in_update_handler = TRUE;
+    playlog_phase_enter( "update" );
+    run_pulse( TRUE );
     playlog_phase_enter( "game loop" );
     in_update_handler = FALSE;
     tail_chain( );
     return;
+}
+
+/* TESTCLOCK ROUND and TICK on a frozen clock (testclock.c): the time a
+   round or a tick takes passes for the world's own counters too, one
+   pulse at a time, so aggression, mobile updates, hunting and the rest
+   come as they would have in that much game time. Never rounds, ticks or
+   area resets: the caller runs the round or tick itself. */
+void update_world_pulse( void )
+{
+    bool was = in_update_handler;
+
+    in_update_handler = TRUE;
+    run_pulse( FALSE );
+    in_update_handler = was;
+}
+
+/* TESTCLOCK AGGR: one aggression pass, and nothing else. */
+void update_aggr_pass( void )
+{
+    bool was = in_update_handler;
+
+    in_update_handler = TRUE;
+    playlog_phase_enter( "aggr_update" );
+    aggr_update( );
+    hate_update( );
+    in_update_handler = was;
+}
+
+/* How many pulses a tick lasts for update_world_pulse: PULSE_TICK, or a
+   test's TOC_TICK_PULSES. */
+int update_tick_pulses( void )
+{
+    return test_tick_pulses( PULSE_TICK );
 }
 
 

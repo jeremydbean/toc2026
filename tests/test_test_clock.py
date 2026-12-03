@@ -82,15 +82,28 @@ class SourceTests(unittest.TestCase):
     def test_the_same_functions_as_the_main_loop_and_no_reentry(self) -> None:
         update = src("update.c")
         handler = update.split("void update_handler( void )\n{", 1)[1].split("\n}\n", 1)[0]
-        self.assertIn("update_round( );", handler)
-        self.assertIn("update_tick( );", handler)
-        self.assertNotIn("violence_update", handler)
-        self.assertNotIn("char_update", handler)
-        # Frozen, the wall clock's pulses do not even count towards the next
-        # round, tick or area reset: PULSE n holds the same rounds however
-        # it is split (2026-12-02: 228 pulses held 18 to 21 rounds).
+        self.assertIn("run_pulse( TRUE );", handler)
+        pulse = update.split("static void run_pulse( bool whole )\n{", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("update_round( );", pulse)
+        self.assertIn("update_tick( );", pulse)
+        self.assertNotIn("violence_update", pulse)
+        self.assertNotIn("char_update", pulse)
+        # Frozen, the wall clock's pulses run no game-driven update and do
+        # not even count towards one: PULSE n holds the same rounds however
+        # it is split (2026-12-02: 228 pulses held 18 to 21 rounds), and no
+        # aggressive mobile jumps a test's mortal on the wall clock
+        # (2026-12-03: test_dungeon_mudlet_map, test_dungeon_phase3b).
+        self.assertIn("bool held = testclock_frozen();", pulse)
         for counter in ("pulse_area", "pulse_violence", "pulse_point"):
-            self.assertIn(f"!testclock_frozen() && --{counter} <= 0", handler)
+            self.assertIn(f"whole && !held && --{counter} <= 0", pulse)
+        for counter in ("pulse_room", "pulse_mobile", "pulse_disaster", "pulse_hunting",
+                        "pulse_aggr", "pulse_dtrap", "pulse_event"):
+            self.assertRegex(pulse, rf"!held && --{counter}\s*<= ?0")
+        # Only the bookkeeping is left to the wall clock.
+        self.assertIn("if ( whole && --pulse_memory <= 0 )", pulse)
+        # A frozen ROUND or TICK runs that much of the world's time first.
+        world = update.split("void update_world_pulse( void )\n{", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("run_pulse( FALSE );", world)
         # Nor do mobiles wander on the wall clock (2026-12-02: a villager
         # walked off and a 34-mobile scream counted 33).
         mobiles = update.split("void mobile_update( void )\n{", 1)[1].split("\n}\n", 1)[0]
@@ -100,6 +113,9 @@ class SourceTests(unittest.TestCase):
                                          "obj_update", "room_aff_update", "component_update")]
         self.assertEqual(order, sorted(order))
         clock = src("testclock.c")
+        self.assertIn("world = PULSE_VIOLENCE;", clock)
+        self.assertIn("world = update_tick_pulses( );", clock)
+        self.assertIn("update_world_pulse( );", clock)
         self.assertIn('getenv( "TOC_TEST_CLOCK" )', clock)
         self.assertIn("get_trust( ch ) < IMPLEMENTOR", clock)
         self.assertIn("clock_driving || update_handler_active()", clock)
@@ -176,6 +192,62 @@ class LiveTests(unittest.TestCase):
             # Every use is logged, the refused ones too.
             self.assertIn("TESTCLOCK: Zclockstaff: round 1", log)
             self.assertIn("TESTCLOCK: Zclockstaff: hours", log)
+
+    def test_a_frozen_clock_holds_aggression_until_advanced(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            make(mud, "Zclockag", Levl=70, Room=SPARRING_FLOOR)
+            make(mud, "Zclockprey", Levl=50, Room=SPARRING_FLOOR, Wimpy=0)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as p:
+                login(st, "Zclockag", PW)
+                login(p, "Zclockprey", PW)
+                # Level 50 by its file alone: the pools a level-50 body has
+                # (live_mud.default_pools), not a fresh character's 20.
+                self.assertRegex(st.sync("stat char zclockprey"),
+                                 r"Hp: 510/510\s+Mana: 345/345\s+End: 394/394")
+                st.sync("set char zclockprey hp 30000")
+                st.sync("restore zclockprey")
+                st.must(f"load mob {TROLL}", "You create")
+                # Unfrozen, an aggressive troll attacks on half of the
+                # once-a-second passes; frozen, never on the wall clock.
+                p.drain(4.0)
+                self.assertEqual(troll_fighting(st), "(none)")
+                advance_until_fighting(self, st, aggr=1)
+                st.sync("peace")
+                st.sync("purge troll")
+
+                # A frozen ROUND runs a round's worth of the world's pulses
+                # (three aggression passes) before the round.
+                st.must(f"load mob {TROLL}", "You create")
+                p.drain(2.0)
+                self.assertEqual(troll_fighting(st), "(none)")
+                advance_until_fighting(self, st, rounds=1)
+                st.sync("peace")
+                st.sync("purge troll")
+
+                # And PULSE runs everything the main loop does.
+                st.must(f"load mob {TROLL}", "You create")
+                advance_until_fighting(self, st, pulses=4)
+                st.sync("peace")
+            log = (mud.root / "server-output.log").read_text(encoding="latin-1")
+            self.assertIn("TESTCLOCK: Zclockag: aggr 1", log)
+
+
+TROLL = 32704           # fixture: an aggressive level-55 sentinel
+
+
+def troll_fighting(st) -> str:
+    import re
+    found = re.search(r"Fighting: (\S+)", st.sync("stat mob troll"))
+    assert found, st.transcript[-800:]
+    return found.group(1).lower()
+
+
+def advance_until_fighting(test, st, limit: int = 40, **step) -> None:
+    for _ in range(limit):
+        advance(st, **step)
+        if troll_fighting(st) == "zclockprey":
+            return
+    test.fail(f"the troll never attacked in {limit} steps of {step}")
 
 
 def tumble(client) -> None:

@@ -24,7 +24,6 @@ clock (LiveMud(clock="freeze")).
 from __future__ import annotations
 
 import re
-import time
 import unittest
 
 from live_mud import LiveMud, advance, login, patch_player_file, skip_reason
@@ -119,12 +118,15 @@ class SoulExchangeTests(unittest.TestCase):
                 until(nec, "cast 'create skeleton'", ("lock together", "skeleton stands up"))
                 for _ in range(CROWD):
                     st.must(f"load mob {TROLL}", "You create")
-                # Each aggressive troll attacks the necromancer (aggr_update
-                # runs on the wall clock); no round runs meanwhile.
-                deadline = time.monotonic() + 120
-                while any(fighting(st, f"{i}.troll") != "zrvxnec" for i in range(1, CROWD + 1)):
-                    self.assertLess(time.monotonic(), deadline, "the trolls never all attacked")
-                    nec.drain(0.5)
+                # Each aggressive troll attacks the necromancer: aggression
+                # passes of the test clock (a frozen clock holds aggr_update
+                # too), and no round runs meanwhile.
+                for _ in range(40):
+                    if all(fighting(st, f"{i}.troll") == "zrvxnec" for i in range(1, CROWD + 1)):
+                        break
+                    advance(st, aggr=2)
+                else:
+                    self.fail("the trolls never all attacked")
                 escape(nec, "soulexchange", "takes up your fight", "slips back")
                 turned = [fighting(st, f"{i}.troll") for i in range(1, CROWD + 1)]
                 self.assertEqual(turned, ["skeleton"] * CROWD, turned)
@@ -641,7 +643,11 @@ class SmokePetPolicyTests(unittest.TestCase):
                 def charm(client, room: int) -> None:
                     st.sync(f"goto {room}")
                     st.must(f"load mob {RAT}", "You create")
-                    for _ in range(8):
+                    # Charm person is a coin flip (number_percent() < 50, and
+                    # a lost concentration besides): 8 tries all failed in
+                    # CI 47079765294. 30 fail together about once in 10^8;
+                    # the clock is frozen, so the rat stays to be tried.
+                    for _ in range(30):
                         if "now follows you" in client.sync("cast 'charm person' rat"):
                             st.sync("peace")
                             return

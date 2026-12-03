@@ -216,7 +216,8 @@ class PortalLiveTests(unittest.TestCase):
                 room = next(v for v in range(f1["lo"], f1["lo"] + f1["rooms"])
                             if v not in (f1["entry"], f1["stairs"]))
                 # The floor's creatures slain before alpha arrives: a fresh
-                # level-12 file has a level-1 character's 20 hit points, and
+                # level-12 file had a level-1 character's 20 hit points (it
+                # has a level's now: live_mud.default_pools), and
                 # an aggressive creature (or a champion pack, since the
                 # dungeon events) standing in the room struck the moment
                 # staff's TRANSFER landed -- twice in 18 runs to below zero,

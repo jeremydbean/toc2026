@@ -224,12 +224,13 @@ class LiveTests(unittest.TestCase):
 
                 # Staff clear the trash (the guardian stays) so the walk is quiet.
                 # CLEAR leaves a floor's named unique standing, and it is
-                # aggressive: aggr_update runs on the wall clock even with
-                # the test clock frozen, so a mortal standing in its room
-                # was jumped about half the time before the next step ("No
-                # way! You are still fighting!"; CI 47038494405, and seed 81's
-                # Weeping Bride on room 40002 every time with a pause). Staff
-                # slay it too.
+                # aggressive: aggr_update ran on the wall clock even with the
+                # test clock frozen, so a mortal standing in its room was
+                # jumped about half the time before the next step ("No way!
+                # You are still fighting!"; CI 47038494405, and seed 81's
+                # Weeping Bride on room 40002 every time with a pause). A
+                # frozen clock now holds aggression too (Dec 3, 2026); staff
+                # still slay it, so the walk does not lean on that alone.
                 staff.sync(f"goto {f1['entry']}")
                 staff.must("dungeon clear", "slain")
                 unique = re.search(r"Unique: .* in room (\d+)",

@@ -495,7 +495,8 @@ class LiveMud:
         self.extra_env = dict(extra_env or {})
         # clock=True starts the server with the test clock (src/testclock.c,
         # advance() below); clock="freeze" starts it frozen, so combat
-        # rounds and ticks happen only when the test advances them.
+        # rounds, ticks, aggression, mobile updates and every other
+        # game-driven update happen only when the test advances them.
         if clock:
             self.extra_env.setdefault("TOC_TEST_CLOCK", "freeze" if clock == "freeze" else "1")
         # fixtures=True loads tests/fixtures/area/ztestfix.are into this
@@ -898,6 +899,11 @@ def patch_player_file(mud: "LiveMud", name: str, **fields: object) -> None:
     already correct, so no host crypt(3) binding is needed (Python removed the
     `crypt` module in 3.13). The character must have saved and quit first.
 
+    Setting `Levl` without `HMV` or `HMVP` also raises the character's hit
+    points, mana and movement to what is typical of that level
+    (default_pools: 20 + 10, 100 + 5 and 100 + 6 a level past the first);
+    pass HMV/HMVP to choose them yourself.
+
     Only ever touches the throwaway tree; see the module docstring.
     """
     path = mud.player_dir / name
@@ -905,6 +911,9 @@ def patch_player_file(mud: "LiveMud", name: str, **fields: object) -> None:
         raise AssertionError("no saved player file for " + name)
 
     lines = path.read_text(encoding="latin-1").split("\n")
+    if "Levl" in fields and "HMV" not in fields and "HMVP" not in fields:
+        fields = dict(fields)
+        fields.update(level_pools(lines, int(str(fields["Levl"]).split()[0])))
     for key, value in fields.items():
         replacement = "%s %s" % (key, value)
         for i, line in enumerate(lines):
@@ -920,6 +929,64 @@ def patch_player_file(mud: "LiveMud", name: str, **fields: object) -> None:
             lines.insert(end, replacement)
 
     path.write_text("\n".join(lines), encoding="latin-1", newline="")
+
+
+def default_pools(level: int) -> tuple[int, int, int]:
+    """Hit points, mana and movement typical of a character at `level`:
+    a fresh character's 20/100/100 plus about what a level gives
+    (advance_level, src/update.c: some 10 hit points, 5 mana and 6
+    movement a level, before remorts and stats)."""
+    gained = max(0, level - 1)
+    return 20 + 10 * gained, 100 + 5 * gained, 100 + 6 * gained
+
+
+def level_pools(lines: list[str], level: int) -> dict[str, str]:
+    """HMV and HMVP for a file patched to `level` without them, so a test's
+    level-12 mortal is not left with a level-1 character's 20 hit points
+    (one trap or one blow and it was stunned or dead: test_dungeon_phase3b,
+    the guardian fights, test_dungeon_mudlet_map, Dec 2026). Each pool is
+    raised to default_pools(level) and never lowered; the current pool is
+    full. Empty when nothing would rise. A test that passes HMV or HMVP
+    keeps exactly what it passed."""
+    def numbers(key: str, count: int) -> list[int] | None:
+        for line in lines:
+            parts = line.split()
+            if parts and parts[0] == key and len(parts) == count + 1:
+                try:
+                    return [int(p) for p in parts[1:]]
+                except ValueError:
+                    return None
+        return None
+
+    hmv = numbers("HMV", 6)
+    perm = numbers("HMVP", 3)
+    if hmv is None or perm is None:
+        return {}
+    wanted = default_pools(level)
+    maxima = [max(hmv[1], perm[0], wanted[0]), max(hmv[3], perm[1], wanted[1]),
+              max(hmv[5], perm[2], wanted[2])]
+    if maxima == [hmv[1], hmv[3], hmv[5]] and maxima == perm:
+        return {}
+    # The leading space keeps the game's own "HMV  " (save.c), which tests
+    # that rewrite the line by regex expect.
+    return {"HMV": " %d %d %d %d %d %d" % (maxima[0], maxima[0], maxima[1], maxima[1],
+                                           maxima[2], maxima[2]),
+            "HMVP": "%d %d %d" % tuple(maxima)}
+
+
+def dungeon_bounties_paid() -> str:
+    """A DRenown value (patch_player_file(..., DRenown=...)) whose Marks
+    bounties (src/dungeon_renown.c) are all drawn and paid for today and
+    this week, so a run pays only the floor and run pay. The daily draw
+    comes from the day and the character's serial: on a "slay 30 dungeon
+    creatures" day DUNGEON CLEAR ALL completed it, and its 10 quest points
+    landed before the floor's (test_dungeon_core's hero crossed the 1000
+    QP threshold at half rate: 25, not 30), a salvage bounty's cache added
+    a gem. Any dungeon test that counts quest points, Marks or gems
+    exactly gives its characters this, unless bounties are its subject."""
+    import time
+    day = int(time.time()) // 86400
+    return "0 0 0 %d 0 0 0 0 0 %d %d 15 4 1 1 4 1 1 4 1 1 11 5 5 -" % (day, day, (day + 3) // 7)
 
 
 # A bank room, so deposit/withdraw are reachable. Rooms 4 and 9621 are the
@@ -1016,11 +1083,20 @@ def place_sparring_guard(staff: MudClient, staff_name: str, room: int) -> None:
 
 
 def advance(staff: MudClient, rounds: int = 0, ticks: int = 0, pulses: int = 0,
-            timeout: float | None = None) -> str:
-    """Move game time on by exact amounts, at once: `pulses` whole pulses,
-    then `rounds` combat rounds, then `ticks` ticks (TESTCLOCK,
+            aggr: int = 0, timeout: float | None = None) -> str:
+    """Move game time on by exact amounts, at once: `aggr` aggression
+    passes (aggr_update alone: each aggressive mobile in a mortal's room
+    attacks on about half of them), then `pulses` whole pulses, then
+    `rounds` combat rounds, then `ticks` ticks (TESTCLOCK,
     src/testclock.c). Needs LiveMud(clock=True or "freeze") and `staff`
     logged in as an implementor (Levl=70).
+
+    A frozen clock holds everything the game does by itself -- aggression,
+    mobile updates, hunting, disasters, death traps as well as rounds,
+    ticks and area resets -- so nothing happens to a test's characters
+    until it advances. Frozen, a round also runs a round's worth (12) of
+    those pulses first, and a tick a tick's worth (240, or
+    TOC_TICK_PULSES), so a test that advances still meets aggression.
 
     Each runs the main loop's own update functions before the game
     answers, so when this returns, everything those rounds did has
@@ -1029,7 +1105,7 @@ def advance(staff: MudClient, rounds: int = 0, ticks: int = 0, pulses: int = 0,
     a frozen clock nothing else moves rounds or ticks, so a count is exact;
     otherwise the wall clock may add a round of its own."""
     said = ""
-    for word, n in (("pulse", pulses), ("round", rounds), ("tick", ticks)):
+    for word, n in (("aggr", aggr), ("pulse", pulses), ("round", rounds), ("tick", ticks)):
         while n > 0:
             step = min(n, 100)
             said += staff.must(f"testclock {word} {step}",
@@ -1039,8 +1115,9 @@ def advance(staff: MudClient, rounds: int = 0, ticks: int = 0, pulses: int = 0,
 
 
 def freeze_clock(staff: MudClient, frozen: bool = True) -> None:
-    """Stop (or restart) the wall clock's rounds and ticks: from now on
-    only advance() moves them."""
+    """Stop (or restart) the wall clock's rounds, ticks and every other
+    game-driven update (aggression, mobiles, hunting...): from now on only
+    advance() moves them."""
     staff.must("testclock freeze" if frozen else "testclock thaw",
                "Test clock: frozen" if frozen else "Test clock: running")
 

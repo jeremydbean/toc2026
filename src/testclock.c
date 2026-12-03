@@ -12,10 +12,19 @@
  *   TESTCLOCK TICK [n]    n ticks: update_handler's tick path (weather,    *
  *                         characters, objects, room affects, components)   *
  *   TESTCLOCK PULSE [n]   n whole pulses of update_handler                 *
- *   TESTCLOCK FREEZE      rounds, ticks and area resets come only from     *
- *                         TESTCLOCK (PULSE runs all three as the loop does)*
- *                         and the wall clock's pulses do not count towards *
- *                         them; mobile updates and lag still run on it     *
+ *   TESTCLOCK AGGR [n]    n aggression passes (aggr_update, hate_update)   *
+ *                         and nothing else                                 *
+ *   TESTCLOCK FREEZE      every game-driven update -- rounds, ticks, area  *
+ *                         resets, rooms, mobiles (spec_funs, scavenging,   *
+ *                         wandering), aggression, hunting, disasters,      *
+ *                         death traps, the event boss -- comes only from   *
+ *                         TESTCLOCK, and the wall clock's pulses do not    *
+ *                         count towards them. PULSE runs them all as the   *
+ *                         loop does; frozen, a ROUND first runs a round's  *
+ *                         worth of the world's pulses (PULSE_VIOLENCE) and *
+ *                         a TICK a tick's worth (update_world_pulse). Lag, *
+ *                         walking and the once-a-second bookkeeping still  *
+ *                         run on the wall clock.                           *
  *   TESTCLOCK THAW        and from the wall clock again                    *
  *   TESTCLOCK             which of the two it is                           *
  *                                                                          *
@@ -88,7 +97,7 @@ bool testclock_command( CHAR_DATA *ch, const char *command, const char *argument
     char count[MAX_INPUT_LENGTH];
     char line[MAX_STRING_LENGTH];
     const char *unit;
-    int n = 1, i, limit;
+    int n = 1, i, limit, w, world;
 
     if ( !testclock_enabled() || str_cmp( command, "testclock" )
     ||   ch == NULL || IS_NPC( ch ) || get_trust( ch ) < IMPLEMENTOR )
@@ -132,9 +141,11 @@ bool testclock_command( CHAR_DATA *ch, const char *command, const char *argument
         unit = "tick", limit = 100;
     else if ( !str_cmp( what, "pulse" ) || !str_cmp( what, "pulses" ) )
         unit = "pulse", limit = 10000;
+    else if ( !str_cmp( what, "aggr" ) )
+        unit = "aggr", limit = 1000;
     else
     {
-        send_to_char( "Syntax: TESTCLOCK ROUND|TICK|PULSE [n], FREEZE or THAW.\n\r", ch );
+        send_to_char( "Syntax: TESTCLOCK ROUND|TICK|PULSE|AGGR [n], FREEZE or THAW.\n\r", ch );
         return TRUE;
     }
     if ( count[0] != '\0' && !parse_int( count, 1, limit, &n ) )
@@ -144,13 +155,26 @@ bool testclock_command( CHAR_DATA *ch, const char *command, const char *argument
         return TRUE;
     }
 
+    /* Frozen, a round or a tick is that much time for the world too: its
+       pulses run first, in update_handler's order, then the round or the
+       tick. Running, the wall clock already moves the world. */
+    world = 0;
+    if ( clock_frozen && unit[0] == 'r' )
+        world = PULSE_VIOLENCE;
+    else if ( clock_frozen && unit[0] == 't' )
+        world = update_tick_pulses( );
+
     clock_driving = TRUE;
     for ( i = 0; i < n; i++ )
     {
+        for ( w = 0; w < world; w++ )
+            update_world_pulse( );
         if ( unit[0] == 'r' )
             update_round( );
         else if ( unit[0] == 't' )
             update_tick( );
+        else if ( unit[0] == 'a' )
+            update_aggr_pass( );
         else
             update_handler( );
     }
@@ -162,7 +186,7 @@ bool testclock_command( CHAR_DATA *ch, const char *command, const char *argument
     if ( still_here( ch ) )
     {
         snprintf( line, sizeof(line), "Test clock: ran %d %s%s.\n\r",
-                  n, unit, n == 1 ? "" : "s" );
+                  n, unit, n == 1 || unit[0] == 'a' ? "" : "s" );
         send_to_char( line, ch );
     }
     return TRUE;

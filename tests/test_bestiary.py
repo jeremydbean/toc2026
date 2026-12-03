@@ -114,6 +114,25 @@ def set_ids(text: str, name: str) -> set:
     return out
 
 
+def quit_out(test, client) -> None:
+    """QUIT, and see the connection close. The kills here run on the wall
+    clock in a live world: one of three characters once did not close
+    after its kill (repeat run, Dec 3, 2026) -- QUIT refuses while fighting,
+    and something can still be swinging at a fighter when its kill dies.
+    A refused QUIT flees and tries again; any other refusal fails with the
+    transcript."""
+    for _ in range(5):
+        mark = len(client.transcript)
+        client.send("quit")
+        if client.wait_closed(20.0):
+            return
+        if "You are fighting" not in client.transcript[mark:]:
+            break
+        client.send("flee")
+        client.drain(1.0)
+    test.fail("did not quit:\n" + client.transcript[-1500:])
+
+
 def kill(client, keyword: str, timeout: float = 40.0) -> str:
     mark = len(client.transcript)
     client.send("kill %s" % keyword)
@@ -456,8 +475,7 @@ class LiveBestiaryTests(unittest.TestCase):
                 self.assertIn("City of Dresden (1/", beggar)
                 self.assertNotIn("Hallows End", beggar)
                 for c in (one, two, beg):
-                    c.send("quit")
-                    self.assertTrue(c.wait_closed())
+                    quit_out(self, c)
 
             first = saved(mud, "Zbeastone")
             self.assertTrue(PLAINS <= set_ids(first, "bestiary-slain"))
@@ -606,11 +624,17 @@ class LiveBestiaryTests(unittest.TestCase):
             with mud.connect(timeout=120) as client:
                 login(client, "Zhallow", PW)
                 run(client, "scroll 0")
-                self.assertIn("Hallows End (holiday)", run(client, "bestiary", 3.0))
+                self.assertIn("Hallows End (holiday)", client.sync("bestiary", timeout=60))
                 fight = kill(client, "beggar")
                 self.assertIn("is DEAD", fight, fight[-1500:])
                 self.assertIn("Hallows End (1/", fight)
-                self.assertIn("the pumpkin-bowl beggar", run(client, "bestiary hallows", 3.0))
+                # Read to a barrier, not for a fixed 3 s: the kill's lag
+                # (a round, do_kill) can still be running when the fight
+                # ends at once, and under load BESTIARY HALLOWS answered
+                # after the window -- '' in CI 47079765294 (the beggar was
+                # dead and counted: the lines above passed).
+                self.assertIn("the pumpkin-bowl beggar",
+                              client.sync("bestiary hallows", timeout=60))
                 client.send("quit")
                 self.assertTrue(client.wait_closed())
             text = saved(mud, "Zhallow")

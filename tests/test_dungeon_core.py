@@ -23,7 +23,7 @@ import unittest
 from pathlib import Path
 
 from live_mud import LiveMud, advance, create_character, login, patch_player_file, room_of, \
-    skip_reason
+    skip_reason, dungeon_bounties_paid
 
 ROOT = Path(__file__).resolve().parents[1]
 CC = os.environ.get("CC", "cc").split()[-1]
@@ -511,7 +511,11 @@ class HeroAndTuningTests(unittest.TestCase):
         today = int(time.time()) // 86400
         with LiveMud(clock="freeze", extra_env=ENV) as mud:
             make(mud, "Zdghstaff", Levl=70, Room=HALL)
-            make(mud, "Zdghero", Levl=55, Room=HALL, Dungeon="0 0 %d 990 0" % today)
+            # Bounties paid: a "slay 30" draw completed by CLEAR ALL paid
+            # its 10 quest points first, and the floor's pay crossed the
+            # 1000 threshold at half rate (25, not 30).
+            make(mud, "Zdghero", Levl=55, Room=HALL, Dungeon="0 0 %d 990 0" % today,
+                 DRenown=dungeon_bounties_paid())
             overrides = mud.root / "area" / "dungeon" / "tuning.live.dat"
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as hero:
                 login(staff, "Zdghstaff", PW)

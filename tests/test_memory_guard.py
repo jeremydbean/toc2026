@@ -108,7 +108,7 @@ class MemoryGuardSourceTests(unittest.TestCase):
         self.assertIn("src/memguard.c", (ROOT / "CMakeLists.txt").read_text())
 
     def test_the_sweep_runs_once_a_second(self) -> None:
-        handler = body("update.c", "void update_handler( void )")
+        handler = body("update.c", "static void run_pulse( bool whole )")
         self.assertIn("pulse_memory\t= PULSE_PER_SECOND;", handler)
         self.assertLess(handler.index("memguard_sweep\t( );"), handler.index("area_update\t( );"))
 
