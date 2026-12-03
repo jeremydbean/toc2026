@@ -59262,3 +59262,27 @@
 1796266368	skill	Alaric	57	29204	korzath2.are	third attack	20	21	success	(violence)
 1796266375	cmd	Alaric	57	29204	korzath2.are	fighting	33	0	fight	sevenstrike		You blur forward, and lose the line of your strikes.	-	-
 1796266381	cmd	Alaric	57	29204	korzath2.are	fighting	25	0	fight	sevenstrike		You blur forward, and lose the line of your strikes.	-	-
+1796266386	cmd	Alaric	57	29203	korzath2.are	fighting	19	1	fight	flee		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1796266388	area	Alaric	57	2497	dresden.are	korzath2.are	dresden.are	79	recall
+1796266388	cmd	Alaric	57	2497	dresden.are	standing	19	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1796266391	cmd	Alaric	57	2401	dresden.are	standing	19	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1796266394	cmd	Alaric	57	2401	dresden.are	standing	19	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1796266395	cmd	Alaric	57	2404	dresden.are	standing	100	0	-	south		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796266395	cmd	Alaric	57	2427	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1796266396	cmd	Alaric	57	4201	dresden.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1796266397	cmd	Alaric	57	4202	dresden.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796266397	cmd	Alaric	57	4207	dresden.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796266398	area	Alaric	57	3700	school.are	dresden.are	school.are	10	up
+1796266398	cmd	Alaric	57	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796266399	cmd	Alaric	57	3757	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796266399	cmd	Alaric	57	3759	school.are	standing	100	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1796266399	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice		dodge               96%  recall             100%  parry              100%   // sword               75%  mace                80%  dagger              20%   // hand to hand       100%  kick                 1%  trip                 1%  	-	+
+1796266402	laid	-	0	0	-	893	herb	42	a marjoram plant	18137	icekeep.are	scatter
+1796266402	laid	-	0	0	-	894	herb	37	a sprig of catnip	18145	icekeep.are	scatter
+1796266405	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You practice third attack.	-	-
+1796266405	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You practice third attack.	-	-
+1796266406	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice third attack.	-	-
+1796266406	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You practice third attack.	-	-
+1796266406	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You practice third attack.	-	-
+1796266406	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You practice third attack.	-	-
+1796266407	cmd	Alaric	57	3759	school.are	standing	100	0	-	practice	third	You are now learned at third attack.	-	-
