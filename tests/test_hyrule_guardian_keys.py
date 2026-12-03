@@ -505,9 +505,17 @@ class SilverArrowFightTests(unittest.TestCase):
                 monk.sync("wield arrow", timeout=60)
                 # Every blow lands; none is made heavier than the weapon's own.
                 staff.must("set char zarrowmonk hitroll 300", "")
-                said = monk.sync("kill ganon", timeout=60)
-                said += monk.drain(5.0)
-                staff.sync(f"at {GANON_LAIR} peace")
+                # Ganon may dodge every swing of a round and blink to another
+                # room of the dark (CI run 47107122734): go after him again,
+                # a few times at most, until a blow has landed.
+                said = ""
+                for _ in range(6):
+                    said += monk.sync("kill ganon", timeout=60)
+                    said += monk.drain(5.0)
+                    if re.search(r"(?i)\byour [a-z' ]+ganon\b", said):
+                        break
+                    staff.sync("transfer zarrowmonk ganon")
+                staff.sync("at ganon peace")
                 hit, top_after, _ = hp_of(mob_stat(staff, GANON_LAIR, "ganon"))
             finally:
                 quit_all(monk, staff)
