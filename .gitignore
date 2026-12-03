@@ -92,6 +92,8 @@ area/ideas.txt.*
 area/dungeon_switch.txt
 area/dungeon_runs.txt
 area/dungeon_autotune.txt
+# The dungeon leaderboards (dungeon_top.c): host state, backed up, never deployed.
+area/dungeon_top.txt
 # toc-auto-deploy's marker while a deploy waits for dungeon runs (host only).
 area/deploy_pending.txt
 area/dungeon/tuning.live.dat

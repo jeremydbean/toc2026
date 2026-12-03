@@ -179,7 +179,8 @@ class SourceTests(unittest.TestCase):
             build = subprocess.run(
                 ["cc", "-std=c17", "-Wall", "-Wextra", "-Werror", "-I", str(ROOT / "src"),
                  "-o", str(binary), str(ROOT / "tests" / "test_dungeon_rules.c"),
-                 str(ROOT / "src" / "dungeon_rules.c"), "-lm"], capture_output=True, text=True)
+                 str(ROOT / "src" / "dungeon_rules.c"),
+                 str(ROOT / "src" / "dungeon_tiers_rules.c"), "-lm"], capture_output=True, text=True)
             self.assertEqual(build.returncode, 0, build.stderr)
             run = subprocess.run([str(binary), str(ROOT / "area" / "dungeon" / "tuning.dat")],
                                  capture_output=True, text=True, timeout=300)

@@ -453,10 +453,13 @@ def tune_number(x: float) -> str:
 def autotune_measures(summary, runs, dver: str, over: str, effective: dict) -> list[dict]:
     """Each measure: name, n, value, band, the factor that would bring it
     to target, and the fields it moves (empty: reported only)."""
+    # Nightmare runs (mode=nightmare tier=N) are harder on purpose: their
+    # deaths, wipes and floor times must never ease the base rows.
     ends = [r for r in ended(summary)
             if r.get("tuning", "").partition("/")[0] == dver
             and r.get("overrides", "").partition("/")[0] == over
-            and r.get("reason") in COUNTED_ENDS]
+            and r.get("reason") in COUNTED_ENDS
+            and r.get("mode") != "nightmare"]
     out = [{"name": "runs under the tuning in force", "n": len(ends), "value": len(ends),
             "fields": []}]
     if not ends:

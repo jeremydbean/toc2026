@@ -82,7 +82,7 @@ healthy() {
 runtime_txt="shutdown.txt ban.txt bugs.txt ideas.txt typos.txt notes.txt
              wizlist.txt offense.txt relics.txt not.txt
              pkilldata.txt dpsboard.txt dungeon_switch.txt dungeon_runs.txt
-             dungeon_autotune.txt deploy_pending.txt"
+             dungeon_autotune.txt deploy_pending.txt dungeon_top.txt"
 
 # Copy the code in one tree over another, and nothing the running game
 # owns: sync_code SRC DST [rsync options]. It is the install (build tree

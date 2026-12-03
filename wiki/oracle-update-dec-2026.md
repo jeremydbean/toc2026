@@ -28,7 +28,8 @@ WHATSNEW) brought:
   sockets and a jeweler (HELP DUNGEON); Hard mode, ten dungeon themes with
   their own bosses and named uniques, boss affixes, the jeweler's COMBINE,
   SALVAGE and shop, Mudlet floor maps, the tattered dungeon map, the dungeon
-  herald and the town portal (DUNGEON PORTAL) came after.
+  herald and the town portal (DUNGEON PORTAL) came after, then Nightmare
+  tiers below Hard mode and the dungeon leaderboards (DUNGEON TOP).
 
 At each login a box announces the update until you type UPDATE CLEAR (or
 UPDATE OK). UPDATE alone shows the summary page; CHANGES lists recent changes.
@@ -651,6 +652,47 @@ full run for heroes), 1.15 times the hero quest points, and its boss's roll
 is 7% epic and 6% legendary (Normal 5% and 4%). Your best Normal clear time
 shows in DUNGEON STATUS; Hard clears do not change it.
 
+## Nightmare tiers: how to unlock them, how hard they are, and the timer
+
+Nightmare tiers lie below Hard mode (HELP NIGHTMARE TIERS; HELP NIGHTMARE is
+the psionic power). Nightmare 1 opens to you after your first Hard clear;
+beating a tier before its timer runs out opens the next, down to tier 10.
+Start one with DUNGEON START NIGHTMARE <tier>; DUNGEON STATUS shows your best
+tier and how deep you may go, and your best tier is kept with your character.
+
+A Nightmare run is a Hard run (five floors, Hard's experience and quest
+points) with more on top, each tier: its creatures have 15% more hit points
+(at most 150% more), deal 8% more damage (at most 100% more) and stand one
+level higher (at most six), beside the party and gear scaling every run has.
+Its timer is 100 minutes at tier 1, three fewer each tier after, never under
+70. If time runs out, or everyone dies or leaves, the run ends and the tier
+opens nothing new.
+
+In a party every member must have the tier open, at START and at JOIN; each
+member who is there when the boss falls beats it for themselves.
+
+## Nightmare loot: better odds of rare, epic and legendary finds
+
+Each Nightmare tier makes rare finds 12% more likely and epic and legendary
+finds 15% more likely, from every drop (creatures, guardians, vaults and the
+boss), at most twice as likely. Only the odds change: a piece found at tier
+10 is no stronger than the same quality found anywhere else, held under the
+same ceiling. Each tier also pays 25% more Dungeon Marks (MARKS). Experience
+and quest points are Hard mode's at every tier, so a deeper tier gives better
+loot and more Marks, not more experience.
+
+## Dungeon leaderboards: DUNGEON TOP
+
+DUNGEON TOP shows the leader of every board; DUNGEON TOP <board> shows its
+top ten (and your own place if you are further down). The boards are
+nightmare (the deepest tier beaten, then the fastest), hard (the fastest Hard
+clears) and one for each of the ten kinds of dungeon (crypt, cave, frost,
+ember, drowned, fungal, forge, jungle, bandit, void: the fastest Normal
+clears); DUNGEON TOP NORMAL shows them all. Each board
+keeps every character's best with class, level, time and date; each member of
+a party that clears a run posts their own. Staff and test runs never post. The
+website's Dungeon records page shows the same boards without names.
+
 ## Dungeons: themes and boss affixes, what this boss does
 
 Each run is one of ten themes, drawn at random: a crypt, a cave, the frozen
@@ -801,6 +843,10 @@ a legendary bound at level 20 or below, a first gem, a perfect or finer gem,
 a Devotan gem, a matched set of rare or better armour, every socket of a worn
 epic filled, and 50 stones made by COMBINE.
 
+Nightmare tiers and leaderboards: Waking Nightmare, Night Terrors and Dreamer
+of the Deep (beat Nightmare tier 1, 5 and 10 in time: 25, 50 and 75 points)
+and Top of the Board (hold first place on a DUNGEON TOP board, 30).
+
 ## Dungeon Marks: how to earn them (MARKS)
 
 Dungeon Marks are the dungeons' own coin. They are not REDEEM's achievement
@@ -811,6 +857,8 @@ marks. Every member who stood on a floor earns them:
 - 15 more for your first finished run of the day.
 - Hard mode pays half as much again (+50%), a party of two or more a quarter
   more (+25%); the two add up. A solo Normal floor is 4, a party Hard floor 7.
+- A Nightmare tier adds a quarter more for each tier (+25% a tier: Nightmare
+  4 pays double the base), on top of Hard's half.
 - At most 300 a day, counted from midnight UTC, like the dungeons' quest point
   limit. Bounty caches pay on top of that limit. Staff test runs pay none.
 
@@ -879,6 +927,7 @@ The dungeon numbers above are the shipped defaults. Staff can retune them
 live: floors and rooms, enemy strength, experience per run, quest point pay
 and daily limits, the 20-minute wait, the 90-minute limit, the level band,
 gear scaling, drop rates, quality shares, sockets, the jeweler's fee and the
-Dungeon Marks, shop, REFORGE and bounty numbers. A run
+Dungeon Marks, shop, REFORGE and bounty numbers, and the Nightmare tiers'
+steps, caps and timers. A run
 keeps the tuning it started with. The ability numbers (costs, cooldowns,
 levels) change only with a game update.

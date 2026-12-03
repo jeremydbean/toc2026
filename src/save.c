@@ -1408,6 +1408,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	    (long) ch->pcdata->dungeon_cooldown, ch->pcdata->dungeon_qp_day,
 	    ch->pcdata->dungeon_qp_today, ch->pcdata->dungeon_best );
     dungeon_renown_save( ch, fp );      /* renown: Marks and bounties (dungeon_renown.c) */
+    if ( ch->pcdata->dungeon_tier_best > 0 )      /* Nightmare tiers (dungeon_tiers.c) */
+	fprintf( fp, "DungeonTier %d\n", ch->pcdata->dungeon_tier_best );
 
     fprintf( fp, "HMV  %d %d %d %d %d %d\n",
 	s_hit, s_max_hit, s_mana, s_max_mana, ch->move, ch->max_move );
@@ -4870,6 +4872,16 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 		ch->pcdata->daily_done      = URANGE( 0, done, 100 );
 		ch->pcdata->daily_streak    = streak > 0 ? streak : 0;
 		ch->pcdata->daily_last_full = last_full;
+		fMatch = true;
+		break;
+	    }
+	    /* Nightmare tiers (dungeon_tiers.c): the deepest cleared. An
+	       old pfile has no line, and so tier 0. */
+	    if ( !str_cmp( word, "DungeonTier" ) )
+	    {
+		int tier = fread_number( fp );
+
+		ch->pcdata->dungeon_tier_best = URANGE( 0, tier, 25 );
 		fMatch = true;
 		break;
 	    }

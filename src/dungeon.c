@@ -49,6 +49,8 @@
 #include "dungeon_hold.h"   /* deploys wait for runs: START/JOIN refused while one is pending */
 #include "dungeon_unique.h"   /* five more themes: named uniques (the block at the end) */
 #include "dungeon_renown.h" /* renown: Marks, the Warden's shop, bounties (hooks marked "renown") */
+#include "dungeon_tiers.h"  /* Nightmare tiers: hooks marked "nightmare tiers" */
+#include "dungeon_top.h"    /* the leaderboards: DUNGEON TOP */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -502,6 +504,7 @@ static void dungeon_journal_save( void )
            binary from before skips (and this one does without). */
         fprintf( fp, "mode %d %s %.15s\n", run->id, run->hard ? "hard" : "normal",
                  dungeon_run_theme( run )->key );
+        dungeon_tier_journal( fp, run->id );        /* nightmare tiers: "tier <id> <n>" */
     }
     for ( i = 0; i < dungeon_ncrashed; i++ )
         fprintf( fp, "crashed %d %ld\n", dungeon_crashed[i], dungeon_crashed_at[i] );
@@ -588,6 +591,7 @@ void dungeon_boot_recover( void )
             while ( *members == ' ' )
                 members++;
             dungeon_journal_mode( copy, id, mode, sizeof(mode) );
+            dungeon_tier_journal_mode( copy, id, mode, sizeof(mode) );  /* nightmare tiers */
             snprintf( fields, sizeof(fields),
                       "reason=crash %sseed=%u level=%d floors=%d secs=%ld members=%.300s",
                       mode, seed, level, floors, (long) ( current_time - started ),
@@ -1430,6 +1434,7 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
        scaling, the party's gear and Hard mode multiply together, each
        party multiplier under its cap (dscale_enemy; phase 2a). */
     dscale_enemy( tu, role, party, gear, run->hard, &hp_mult, &dmg_mult );
+    dungeon_tier_scale( run->id, &hp_mult, &dmg_mult );     /* nightmare tiers, capped */
     scale = role == DROLE_BOSS ? tu->hp_boss : role == DROLE_MINI ? tu->hp_mini : tu->hp_trash;
     hp = (double) dummy_typical_hp( level ) * scale * hp_mult;
     if ( role == DROLE_ADD )
@@ -1607,7 +1612,8 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
     fl->level = level;
     /* Hard mode: the floor's creatures stand hard_levels above it (its
        level, and so every reward's, stays the party's; phase 2a). */
-    foe = level + ( run->hard ? run->tune.hard_levels : 0 );
+    foe = level + ( run->hard ? run->tune.hard_levels : 0 )
+        + dungeon_tier_levels( run->id );                   /* nightmare tiers */
 
     drng_seed( &r, run->seed, DRNG_ENEMIES, (uint32_t) ( f * 100 + level ) );
     for ( i = 0; i < fl->layout.count; i++ )
@@ -1770,11 +1776,13 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         /* A guardian's and the boss's multipliers before the party's gear
            (g and its scale follow, from dungeon_log_party_gear). */
         dscale_enemy( tu, DROLE_BOSS, party, 0.0, run->hard, &hp_mult, &dmg_mult );
+        dungeon_tier_scale( run->id, &hp_mult, &dmg_mult );     /* nightmare tiers */
         snprintf( fields, sizeof(fields), "floor=%d level=%d foe_level=%d rooms=%d trash=%d "
                   "vaults=%d shrines=%d traps=%d party=%d gear=%.2f mode=%s boss_hp_mult=%s "
                   "boss_dmg_mult=%s layout=%08x", f + 1, level, foe, fl->layout.count,
                   fl->trash_total, fl->layout.vaults, fl->layout.shrines, fl->layout.traps, party,
-                  gear, run->hard ? "hard" : "normal", dungeon_milli( hm, sizeof(hm), hp_mult ),
+                  gear, dungeon_tier_mode( run->id, run->hard ),
+                  dungeon_milli( hm, sizeof(hm), hp_mult ),
                   dungeon_milli( dm, sizeof(dm), dmg_mult ), dlayout_hash( &fl->layout ) );
     }
     dungeon_log_party_gear( run, gear, fields, sizeof(fields) );    /* wave B */
@@ -2016,7 +2024,7 @@ static void dungeon_summary( DUNGEON_RUN *run, const char *reason )
     snprintf( fields, sizeof(fields),
               "reason=%s mode=%s theme=%.15s affixes=%s seed=%u level=%d floors=%d/%d secs=%ld "
               "xp=%ld qp=%d levels=%.2f party=%s tuning=%s/%08x overrides=%s/%08x",
-              reason, run->hard ? "hard" : "normal", dungeon_run_theme( run )->key,
+              reason, dungeon_tier_mode( run->id, run->hard ), dungeon_run_theme( run )->key,
               dungeon_affix_text( run, true, aff, sizeof(aff) ), run->seed, run->level_start,
               floors, run->floors,
               (long) ( current_time - run->started ), xp, qp, levels, party,
@@ -2033,6 +2041,13 @@ static void dungeon_collapse( DUNGEON_RUN *run, int why )
 
     if ( !run->used )
         return;
+    {
+        /* nightmare tiers: an unfinished one opens nothing, and says so */
+        const char *failed = dungeon_tier_failed( run->id, run->complete, dungeon_end_names[why] );
+
+        if ( failed != NULL )
+            dungeon_to_party( run, failed );
+    }
     for ( f = 0; f < DUNGEON_FLOOR_SLOTS; f++ )      /* Dec 2026: the vault level too */
         dungeon_free_floor( run, f, dungeon_hall(),
                             "The dungeon shudders and folds away around you.\n\r" );
@@ -2052,6 +2067,7 @@ static void dungeon_collapse( DUNGEON_RUN *run, int why )
         }
     }
     dungeon_summary( run, dungeon_end_names[why] );
+    dungeon_tier_end( run->id );                    /* nightmare tiers: forgotten */
     dungeon_log_finish( run->id );
     if ( run->test )
     {
@@ -2230,7 +2246,7 @@ static void dungeon_complete( DUNGEON_RUN *run )
     if ( plight != NULL && run->floor[f].made && !run->floor[f].freed )
         obj_to_room( create_object( plight, 0 ),
                      run->floor[f].room[run->floor[f].layout.stairs] );
-    dungeon_to_party( run, "{6A shaft of pale light falls from far above: the way home is open."
+    dungeon_to_party( run, "{0CA shaft of pale light falls from far above: the way home is open."
                            "  DUNGEON LEAVE.{00\n\r" );
 
     for ( i = 0; i < run->nmembers; i++ )
@@ -2294,6 +2310,9 @@ static void dungeon_complete( DUNGEON_RUN *run )
         if ( !run->test && !run->hard
         &&   ( ch->pcdata->dungeon_best == 0 || secs < ch->pcdata->dungeon_best ) )
             ch->pcdata->dungeon_best = (int) UMIN( secs, (long) INT_MAX );
+        /* nightmare tiers: the unlock, its achievements, the leaderboards */
+        dungeon_tier_cleared( ch, run->id, dungeon_run_theme( run )->key, run->hard, run->test,
+                              secs, run->limit_at );
         if ( !run->test && ch->level >= 50 && m->on_floor[f] )
             dungeon_pay_qp( ch, m, dungeon_hero_pay( ch, &run->tune,
                                                      dungeon_hero_amount( run, run->tune.qp_boss ) ),
@@ -3362,7 +3381,7 @@ static bool dungeon_hard_open( CHAR_DATA *ch )
     return is_staff( ch ) || ( ch->pcdata != NULL && ch->pcdata->dungeon_best > 0 );
 }
 
-static void dungeon_start( CHAR_DATA *ch, bool test, int test_level, bool hard )
+static void dungeon_start( CHAR_DATA *ch, bool test, int test_level, bool hard, int tier )
 {
     CHAR_DATA *party[DUNGEON_MAX_PARTY + 1], *gch;
     DUNGEON_RUN *run;
@@ -3413,6 +3432,8 @@ static void dungeon_start( CHAR_DATA *ch, bool test, int test_level, bool hard )
             send_to_char( buf, ch );
             return;
         }
+        if ( !test && dungeon_tier_refuses( party[i], ch, tier, false ) )  /* nightmare tiers */
+            return;
         if ( !test && party[i]->desc != NULL
         &&   dungeon_address_taken( party[i], party[i]->desc->addr_text ) )
         {
@@ -3454,8 +3475,10 @@ static void dungeon_start( CHAR_DATA *ch, bool test, int test_level, bool hard )
     }
     for ( i = 0; i < n; i++ )
         dungeon_add_member( run, party[i] );
+    dungeon_tier_begin( run->id, tier, test, run->started, &run->limit_at );  /* nightmare tiers */
     if ( !dungeon_make_floor( run, 0 ) )
     {
+        dungeon_tier_end( run->id );                /* nightmare tiers */
         for ( i = 0; i < n; i++ )
         {
             party[i]->pcdata->dungeon_run = 0;
@@ -3472,11 +3495,12 @@ static void dungeon_start( CHAR_DATA *ch, bool test, int test_level, bool hard )
     for ( i = 0; i < n; i++ )
     {
         send_to_char( buf, party[i] );
+        dungeon_tier_announce( party[i], run->id );     /* nightmare tiers */
         dungeon_enter( run, party[i] );
         save_char_obj( party[i] );
     }
     snprintf( fields, sizeof(fields), "mode=%s theme=%.15s seed=%u level=%d party=%d "
-              "tuning=%s/%08x overrides=%s/%08x", run->hard ? "hard" : "normal",
+              "tuning=%s/%08x overrides=%s/%08x", dungeon_tier_mode( run->id, run->hard ),
               dungeon_run_theme( run )->key, run->seed, level, n, run->tune_version,
               run->tune_hash, run->over_version, run->over_hash );
     if ( !test )
@@ -3553,6 +3577,8 @@ static void dungeon_join( CHAR_DATA *ch, char *argument )
                       "Normal clear.\n\r", ch );
         return;
     }
+    if ( dungeon_tier_refuses( ch, ch, dungeon_run_tier( run->id ), true ) )  /* nightmare tiers */
+        return;
     if ( ch->desc != NULL && dungeon_address_taken( ch, ch->desc->addr_text ) )
     {
         send_to_char( "Somebody from your connection is in a dungeon already: one character "
@@ -3728,7 +3754,7 @@ static void dungeon_status( CHAR_DATA *ch )
         int cleared = fl->trash_dead + ( fl->mini_dead ? 1 : 0 );
 
         snprintf( buf, sizeof(buf), "%s%s, floor %d of %d at level %d (%d/%d cleared), %ld min "
-                  "left.\n\r", run->name, run->hard ? " (Hard)" : "", run->current + 1,
+                  "left.\n\r", run->name, dungeon_tier_tag( run->id, run->hard ), run->current + 1,
                   run->floors, fl->level, cleared, fl->trash_total + 1,
                   left > 0 ? ( left + 59 ) / 60 : 0 );
         send_to_char( buf, ch );
@@ -3785,6 +3811,7 @@ static void dungeon_status( CHAR_DATA *ch )
     else if ( run == NULL && dungeon_switch_open )
         send_to_char( "Hard mode opens to you after your first Normal clear.\n\r", ch );
     dungeon_renown_status( ch );        /* renown: Marks and bounties */
+    dungeon_tier_status( ch, run != NULL ? run->id : 0 );  /* nightmare tiers */
 }
 
 /* -------------------------------------------------------- staff */
@@ -4195,6 +4222,29 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
             send_to_char( buf, ch );
         }
     }
+    else if ( !str_cmp( arg, "timer" ) )      /* nightmare tiers: a run's time left */
+    {
+        char idw[MAX_INPUT_LENGTH];
+        int secs;
+
+        argument = one_argument( argument, idw );
+        one_argument( argument, word );
+        if ( get_trust( ch ) < L5 )
+            send_to_char( "A run's timer wants trust 65.\n\r", ch );
+        else if ( !parse_int( word, 0, 36000, &secs ) )
+            send_to_char( "DUNGEON TIMER <run> <seconds left, 0-36000>.\n\r", ch );
+        else if ( ( run = dungeon_staff_run( ch, idw ) ) != NULL )
+        {
+            run->limit_at = current_time + secs;
+            run->warned = secs <= 5 * 60;
+            snprintf( buf, sizeof(buf), "Run #%d now ends in %d second%s.\n\r", run->id, secs,
+                      secs == 1 ? "" : "s" );
+            send_to_char( buf, ch );
+            snprintf( buf, sizeof(buf), "dungeon: %s set run %d's timer to %d seconds.", ch->name,
+                      run->id, secs );
+            log_string( buf );
+        }
+    }
     else if ( !str_cmp( arg, "seed" ) )
     {
         int seed;
@@ -4387,6 +4437,11 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
         dungeon_status( ch );
         return;
     }
+    if ( !str_cmp( arg, "top" ) )           /* the leaderboards (dungeon_top.c) */
+    {
+        dungeon_top_command( ch, argument );
+        return;
+    }
     if ( dungeon_staff( ch, arg, argument ) )
         return;
     if ( !str_cmp( arg, "start" ) )
@@ -4396,8 +4451,9 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
         argument = one_argument( argument, word );
         if ( !str_cmp( word, "test" ) && is_staff( ch ) )
         {
-            /* START TEST [HARD] [level], in either order (phase 2a). */
-            int level = 0;
+            /* START TEST [HARD|NIGHTMARE <tier>] [level], in either order
+               (phase 2a; nightmare tiers). */
+            int level = 0, tier = 0;
             bool hard = false;
 
             for ( ;; )
@@ -4407,13 +4463,21 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
                     break;
                 if ( !str_cmp( word, "hard" ) )
                     hard = true;
+                else if ( !str_cmp( word, "nightmare" ) )
+                {
+                    if ( !dungeon_tier_parse( ch, argument, &tier ) )
+                        return;
+                    argument = one_argument( argument, word );
+                    hard = true;
+                }
                 else if ( !parse_int( word, 1, LEVEL_HERO + 8, &level ) )
                 {
-                    send_to_char( "DUNGEON START TEST [HARD] [level 1-59].\n\r", ch );
+                    send_to_char( "DUNGEON START TEST [HARD|NIGHTMARE <tier>] [level 1-59].\n\r",
+                                  ch );
                     return;
                 }
             }
-            dungeon_start( ch, true, level, hard );
+            dungeon_start( ch, true, level, hard, tier );
             return;
         }
         if ( !dungeon_switch_open && !is_staff( ch ) )
@@ -4421,14 +4485,24 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
             send_to_char( "The dungeons are not open yet.\n\r", ch );
             return;
         }
+        if ( !str_cmp( word, "nightmare" ) )   /* nightmare tiers */
+        {
+            int tier;
+
+            if ( !dungeon_tier_parse( ch, argument, &tier ) || dungeon_hold_refuses( ch ) )
+                return;
+            dungeon_start( ch, false, 0, true, tier );
+            return;
+        }
         if ( word[0] != '\0' && str_cmp( word, "hard" ) && str_cmp( word, "normal" ) )
         {
-            send_to_char( "DUNGEON START, or DUNGEON START HARD.\n\r", ch );
+            send_to_char( "DUNGEON START, DUNGEON START HARD, or DUNGEON START NIGHTMARE "
+                          "<tier>.\n\r", ch );
             return;
         }
         if ( dungeon_hold_refuses( ch ) )     /* deploy hold (dungeon_hold.c) */
             return;
-        dungeon_start( ch, false, 0, !str_cmp( word, "hard" ) );
+        dungeon_start( ch, false, 0, !str_cmp( word, "hard" ), 0 );
         return;
     }
     if ( !str_cmp( arg, "join" ) )
@@ -4465,8 +4539,8 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
     }
     if ( dungeon_renown_command( ch, arg, argument ) )  /* renown: MARKS, BOUNTY */
         return;
-    send_to_char( "DUNGEON [STATUS], START [HARD], JOIN <leader>, LEAVE, RETURN, SHRINE or "
-                  "PORTAL.  HELP DUNGEON.\n\r", ch );
+    send_to_char( "DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, "
+                  "RETURN, SHRINE, PORTAL or TOP.  HELP DUNGEON.\n\r", ch );
 }
 
 /* ===================================== phase 2a: the boss's affixes */
@@ -4880,7 +4954,8 @@ void dungeon_oracle_state( CHAR_DATA *ch, char *out, size_t size )
     run = dungeon_run_of( ch, &m );
     cool = dungeon_cooldown_left( ch );
     qp_today = ch->pcdata->dungeon_qp_day == today ? ch->pcdata->dungeon_qp_today : 0;
-    if ( run == NULL && cool <= 0 && !dungeon_ran_today( ch ) && qp_today <= 0 )
+    if ( run == NULL && cool <= 0 && !dungeon_ran_today( ch ) && qp_today <= 0
+    &&   dungeon_tier_best( ch ) <= 0 )            /* nightmare tiers: a best tier is news */
         return;
 
     toc_strlcpy( out, dungeon_switch_open ? "dungeon=open:1" : "dungeon=open:0", size );
@@ -4941,6 +5016,7 @@ void dungeon_oracle_state( CHAR_DATA *ch, char *out, size_t size )
                   tune_now.qp_daily_full, tune_now.qp_daily_half );
         toc_strlcat( out, part, size );
     }
+    dungeon_tier_oracle( ch, run != NULL ? run->id : 0, out, size );  /* nightmare tiers */
     toc_strlcat( out, ";", size );
 }
 
@@ -5796,4 +5872,11 @@ static void dungeon_oracle_floor( DUNGEON_RUN *run, CHAR_DATA *ch, char *out, si
 bool dungeon_renown_theme_loaded( const char *key )
 {
     return key != NULL && dungeon_theme_find( key ) >= 0;
+}
+
+/* ============== nightmare tiers: the themes' keys, for the leaderboards */
+
+const char *dungeon_theme_key_at( int i )
+{
+    return i >= 0 && i < dungeon_ntheme ? dungeon_themes[i].key : NULL;
 }

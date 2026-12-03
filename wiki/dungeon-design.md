@@ -475,7 +475,7 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 
 **Tuning without code: `area/dungeon/tuning.dat`.**
 ```
-version 14
+version 15
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
@@ -558,6 +558,8 @@ renown.marks      floor 4 run 10 hard 50 party 25 tier 25 first_day 15 daily_cap
 renown.shop       pouch 40 pouch_gems 3 token 150 scroll 30 cache 250 cache_epic 10 draught 10 draughts 3 title 100
 renown.reforge    marks 40 step 20 most 0 kills 2 floor_pct 50
 renown.bounty     marks 30 weekly 120 gems 1 weekly_gems 3 qp 10 weekly_qp 40 fast_minutes 35
+nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 100 limit_step 3 limit_min 70
+nightmare.loot    rare 0.12 epic 0.15 legendary 0.15 cap 2
 ```
 - The `weights.*` rows mirror `CLASS_WEIGHTS` in webadmin/server.py, and a test holds the shipped file equal to it; change both together. Affix weights per class live in `affixes.dat`'s class columns, not here.
 - **`DUNGEON RELOAD`** checks every range and rejects the whole file on any error, keeping the old table. Runs already going keep their table; the reload is logged (who, old and new, each changed key) and goes to WIZINFO.

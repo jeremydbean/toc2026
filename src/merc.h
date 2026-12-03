@@ -248,7 +248,12 @@ typedef enum
     ACHIEVEMENT_EVENT_DUNGEON_THEME_FORGE,
     ACHIEVEMENT_EVENT_DUNGEON_THEME_JUNGLE,
     ACHIEVEMENT_EVENT_DUNGEON_THEME_BANDIT,
-    ACHIEVEMENT_EVENT_DUNGEON_THEME_VOID
+    ACHIEVEMENT_EVENT_DUNGEON_THEME_VOID,
+    /* Dungeons: Nightmare tiers and leaderboards (dungeon_tiers.c). */
+    ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_ONE,
+    ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_FIVE,
+    ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_TEN,
+    ACHIEVEMENT_EVENT_DUNGEON_TOP_OF_BOARD
 } achievement_event_type;
 
 /* Counted achievements (achievements.c). Saved by name as
@@ -2917,6 +2922,9 @@ struct  pc_data
     int                 dungeon_best;
     /* Dungeon Marks, shop, reforge and bounties (dungeon_renown.c). */
     DUNGEON_RENOWN_DATA renown;
+    /* Nightmare tiers (dungeon_tiers.c): the deepest tier cleared, 0 none.
+       Saved as "DungeonTier <n>" under case 'D' when above 0. */
+    int                 dungeon_tier_best;
     /* Hyrule enemies killed in a row without a wound; not saved. */
     int                 hyrule_streak;
     /* Where in Hyrule log/hyrule.tsv last saw them (hyrulelog.c: 0

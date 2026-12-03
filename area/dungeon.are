@@ -4,6 +4,7 @@
 0 DUNGEON~
 Syntax: dungeon                 how your run stands, or whether you may start
         dungeon start [hard]    start a run, with your group in the hall
+        dungeon start nightmare <tier>   a Nightmare tier (HELP NIGHTMARE)
         dungeon join <leader>   join your group leader's run
         dungeon leave           leave the run, and go back to the hall
         dungeon return          back to the start of your run's floor
@@ -12,6 +13,7 @@ Syntax: dungeon                 how your run stands, or whether you may start
         search                  in a dungeon room, look for a hidden way
         dungeon marks           your Dungeon Marks (HELP MARKS)
         dungeon bounty          today's and this week's bounties (HELP BOUNTY)
+        dungeon top [board]     the leaderboards: nightmare, hard, or a theme
 
 Random dungeons lie under the great oak.  Hollis Vane, the Dungeon Warden,
 keeps their hall: from the centre of the Oak Tree Square go DOWN, then EAST.
@@ -99,9 +101,53 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     you and more (HELP MARKS); Mirabel takes them to REFORGE a piece's
     stat line.  Three bounties a day and one a week pay Marks, gems and
     quest points on top (HELP BOUNTY).
+  - Nightmare tiers (DUNGEON START NIGHTMARE <tier>) open after your
+    first Hard clear: each tier is harder, shorter and better for loot,
+    and beating one in time opens the next (HELP NIGHTMARE TIERS).
+  - DUNGEON TOP shows the leaderboards: the deepest Nightmare tier, the
+    fastest Hard clears and the fastest Normal clear of each theme.
 
 See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER,
-MARKS, BOUNTY, REFORGE
+MARKS, BOUNTY, REFORGE, NIGHTMARE TIERS
+~
+
+0 'NIGHTMARE TIERS' 'DUNGEON NIGHTMARE' 'DUNGEON TOP' 'DUNGEON LEADERBOARD'~
+Syntax: dungeon start nightmare <tier>   a Nightmare run at that tier
+        dungeon top                      the leaderboards' leaders
+        dungeon top <board>              one board's top ten: nightmare,
+                                         hard, normal (every theme's), or
+                                         a theme: crypt, cave, frost and
+                                         the rest HELP DUNGEON names
+
+Nightmare tiers lie below Hard mode.  Nightmare 1 opens to you after your
+first Hard clear, and beating a tier before its timer runs out opens the
+next, down to tier 10.  DUNGEON STATUS shows your best tier and how deep
+you may go.
+
+  - A Nightmare run is a Hard run (five floors, Hard's experience and
+    quest points) with more on top, each tier: its creatures have 15%
+    more hit points (up to 150% more), deal 8% more damage (up to 100%
+    more) and stand a level higher (up to six), beside the party and
+    gear scaling every run has.
+  - Better loot odds: rare finds come 12% more often a tier, epic and
+    legendary 15% more, at most twice as often.  Only the odds change:
+    a piece is no stronger for its tier.  Experience and quest points
+    are Hard mode's at every tier; Dungeon Marks are 25% more a tier
+    (HELP MARKS).
+  - A timer: 100 minutes at tier 1, three fewer each tier after, never
+    under 70.  If time runs out, or everyone dies or leaves, the run ends
+    and the tier opens nothing.
+  - A party: every one of you must have the tier open, and nobody may
+    JOIN a run deeper than they have opened.  Each of you who is there
+    when the boss falls beats the tier.
+  - Your best tier is kept with your character.
+
+The leaderboards keep each character's best: the deepest Nightmare tier
+(then the fastest), the fastest Hard clear, and the fastest Normal clear
+of each theme, with class, level, time and date.  Every member of a party
+that clears a run posts their own.  Staff and their test runs never post.
+
+See also: DUNGEON, ACHIEVEMENTS, LOOT QUALITY
 ~
 
 0 'DUNGEON HERALD' HERALD~
@@ -228,6 +274,10 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon tune reset [key]    clear the overrides, or one key
         dungeon autotune [on|off|status]   the nightly auto-balancer
         dungeon start test [hard] [level]  a run for you alone, switch or not
+        dungeon start test nightmare <tier> [level]   the same at a tier
+        dungeon timer <run> <seconds>      set a run's time left (trust 65)
+        dungeon top remove <board|all> <name>   take a character off
+        dungeon top clear <board|all> confirm   empty a board, or all
         dungeon theme [name]        the themes and their looks, or the next
                                     run's theme (one run)
         dungeon modifier [name|none|random]  the floor modifiers, or every
@@ -300,7 +350,11 @@ scaling, then Hard mode's hit points.  Boss affixes: boss.affixes (how
 many from which level), boss.affix.weight (0 never rolls) and an
 affix.<name> row each; an instant kill is a tenth of a boss's hit
 points.  Hard mode is the hard, floors, timers, xp.run.* and tier.boss
-hard_* numbers.
+hard_* numbers.  Nightmare tiers are the nightmare row (max, hp, dmg,
+levels and their caps, limit, limit_step, limit_min) and nightmare.loot
+(rare, epic, legendary a tier, cap); a run keeps the numbers it began
+with.  The leaderboards are area/dungeon_top.txt (host state, backed up,
+never deployed over); REMOVE and CLEAR are logged and go to WIZINFO.
 
 Shapes, secrets, vault levels, modifiers: a floor's shape is drawn from
 the seed by layout.weight; secret (chance, second, cache) rolls its

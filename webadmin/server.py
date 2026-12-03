@@ -1316,7 +1316,9 @@ def _oracle_dungeon_lines(state: Optional[Dict[str, Any]]) -> List[str]:
     if d.get("run") == "1":
         run = "in a %s run of %s (%s theme), on floor %s of %s at level %s, %s cleared, " \
               "%d minutes left, a party of %s" % (
-                  "Hard" if d.get("mode") == "hard" else "Normal", d.get("name") or "a dungeon",
+                  ("Nightmare tier %s" % d["tier"]) if num("tier") > 0
+                  else "Hard" if d.get("mode") == "hard" else "Normal",
+                  d.get("name") or "a dungeon",
                   d.get("theme", "?"), d.get("floor", "?"), d.get("floors", "?"),
                   d.get("level", "?"), d.get("cleared", "?"), num("left"), d.get("party", "1"))
         parts.append(run)
@@ -1349,6 +1351,14 @@ def _oracle_dungeon_lines(state: Optional[Dict[str, Any]]) -> List[str]:
                                        else "not open to them yet (it opens after a Normal clear)"))
     if num("best") > 0:
         parts.append("best Normal clear %d minutes" % num("best"))
+    # Nightmare tiers (src/dungeon_tiers.c): the best beaten and how deep
+    # they may start (DUNGEON START NIGHTMARE <tier>).
+    if num("tier_best") > 0:
+        parts.append("best Nightmare tier beaten: %d" % num("tier_best"))
+    if num("tier_open") > 0:
+        parts.append("Nightmare tiers 1 to %d are open to them" % num("tier_open"))
+    elif "tier_open" in d and d.get("hard_open") == "1":
+        parts.append("Nightmare tiers open to them after their first Hard clear")
     if "qp_today" in d:
         full, half, today = num("qp_full"), num("qp_half"), num("qp_today")
         parts.append("hero dungeon quest points today: %d counted of %d at full rate, then %d "
@@ -3786,7 +3796,74 @@ def dungeon_overview(limit: int = 30) -> Dict[str, Any]:
                    "live_file": live_path.exists(),
                    "overrides": sum(1 for r in tuning if r["live"] is not None),
                    "rows": tuning},
+        "leaderboards": dungeon_leaderboards(area, names=True)["boards"],
     }
+
+
+# The leaderboards (DUNGEON TOP; src/dungeon_top.c): area/dungeon_top.txt,
+# "<board> <name> <class> <level> <secs> <tier> <when>" a line. Names are
+# public in game (as WHO's are), but the public site names no player -- it
+# has no who-list -- so the public view (/api/dungeons/top) leaves them out
+# unless the request is staff's; the staff Dungeons page shows them.
+DUNGEON_TOP_KEEP = 20
+DUNGEON_TOP_SHOW = 10
+
+
+def _dungeon_top_order(key: str):
+    if key == "nightmare":
+        return lambda e: (-e["tier"], e["secs"], e["when"])
+    return lambda e: (e["secs"], e["when"])
+
+
+def _dungeon_top_title(key: str) -> str:
+    if key == "nightmare":
+        return "Nightmare: the deepest tier cleared"
+    if key == "hard":
+        return "Hard: the fastest clears"
+    return "Normal %s: the fastest clears" % key
+
+
+def dungeon_leaderboards(area: Path, names: bool) -> Dict[str, Any]:
+    """The boards as the game reads them: a malformed line is skipped, a
+    character's best entry kept, nightmare first, then hard, then themes."""
+    boards: Dict[str, Dict[str, Dict[str, Any]]] = {}
+    for line in _dungeon_read(area / "dungeon_top.txt").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        words = line.split()
+        if len(words) != 7:
+            continue
+        key, name = words[0], words[1]
+        if not (key in ("nightmare", "hard") or re.fullmatch(r"[a-z]{1,15}", key)):
+            continue
+        if not re.fullmatch(r"[A-Za-z]{1,12}", name):
+            continue
+        try:
+            cls, level, secs, tier, when = (int(w) for w in words[2:])
+        except ValueError:
+            continue
+        if not (0 <= cls < len(CLASS_NAMES)) or level < 1 or secs < 1 or tier < 0 or when < 0:
+            continue
+        entry = {"name": name, "class": CLASS_NAMES[cls], "level": level, "secs": secs,
+                 "tier": tier, "when": when}
+        board = boards.setdefault(key, {})
+        old = board.get(name.lower())
+        if old is None or _dungeon_top_order(key)(entry) < _dungeon_top_order(key)(old):
+            board[name.lower()] = entry
+    out = []
+    for key in sorted(boards, key=lambda k: (k != "nightmare", k != "hard", k)):
+        entries = sorted(boards[key].values(), key=_dungeon_top_order(key))
+        entries = entries[:DUNGEON_TOP_KEEP if names else DUNGEON_TOP_SHOW]
+        rows = []
+        for place, e in enumerate(entries, 1):
+            row = {"place": place, "class": e["class"], "level": e["level"], "secs": e["secs"],
+                   "tier": e["tier"],
+                   "date": time.strftime("%Y-%m-%d", time.gmtime(e["when"]))}
+            if names:
+                row["name"] = e["name"]
+            rows.append(row)
+        out.append({"key": key, "title": _dungeon_top_title(key), "entries": rows})
+    return {"boards": out, "names": names}
 
 
 def _dungeon_report_module():
@@ -3864,6 +3941,16 @@ async def dungeons_overview(
     last finished runs from log/dungeons.tsv and the tuning, defaults beside
     the live overrides. Read-only."""
     return await asyncio.to_thread(dungeon_overview, limit)
+
+
+@app.get("/api/dungeons/top")
+async def dungeons_top(request: Request, x_admin_token: str = Header(default="")) -> Dict[str, Any]:
+    """The dungeon leaderboards (DUNGEON TOP), read-only. Public, like the
+    help and CHANGES: class, level, time, tier and date for everyone; the
+    characters' names only for a request the admin token (or the local
+    staff session) authenticates, since the public site names no player."""
+    staff = await request_is_staff(request, x_admin_token)
+    return await asyncio.to_thread(dungeon_leaderboards, AREA_PATH, staff)
 
 
 @app.get("/api/dungeons/report")

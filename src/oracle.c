@@ -599,7 +599,7 @@ static void oracle_state( CHAR_DATA *ch, char *out, size_t size )
 {
     OBJ_DATA *obj;
     OBJ_DATA *in;
-    char dungeon[512];
+    char dungeon[768];      /* room for the Nightmare tier fields too */
     int count = 0;
 
     /* Phase 3b: the asker's dungeon run and standing, or nothing. */

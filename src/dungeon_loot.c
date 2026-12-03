@@ -38,6 +38,7 @@
 #include "merc.h"
 #include "dungeon.h"
 #include "dungeon_rules.h"
+#include "dungeon_tiers.h"   /* nightmare tiers: dungeon_tier_quality */
 #include "dungeon_loot.h"
 #include "dungeon_map.h"     /* phase 3a: the tattered map is personal too */
 #include "db.h"
@@ -1436,6 +1437,7 @@ static int dl_roll_quality( int source )
         w[DQUALITY_EPIC] = dl_field( key, "hard_epic", 0, w[DQUALITY_EPIC] );
         w[DQUALITY_LEGENDARY] = dl_field( key, "hard_legendary", 0, w[DQUALITY_LEGENDARY] );
     }
+    dungeon_tier_quality( dl_ctx_run, w );  /* nightmare tiers: rare/epic/legendary odds, capped */
     return UMAX( 0, dl_pick( w, 6 ) );
 }
 

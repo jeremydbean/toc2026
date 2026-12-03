@@ -1,6 +1,7 @@
 /*
  * The dungeons' arithmetic on its own (src/dungeon_rules.c), driven by
- * tests/test_dungeon_core.py: cc -I src this.c src/dungeon_rules.c -lm,
+ * tests/test_dungeon_core.py: cc -I src this.c src/dungeon_rules.c
+ * src/dungeon_tiers_rules.c -lm (dtune_validate checks the Nightmare rows),
  * then run with the shipped area/dungeon/tuning.dat as its argument.
  * Prints "ok <name>" or "FAIL <name>: why" per check.
  */
@@ -237,7 +238,7 @@ static void test_tuning( const char *path )
         return;
     }
     check( dtune_parse( defaults, text, err, sizeof(err) ), "the shipped tuning.dat reads", err );
-    check( !strcmp( defaults->version, "14" ), "its version is 14", defaults->version );
+    check( !strcmp( defaults->version, "15" ), "its version is 15", defaults->version );
     check( dtune_validate( defaults, &tu, err, sizeof(err) ), "the shipped tuning.dat is in range",
            err );
     dtune_builtin( &built );

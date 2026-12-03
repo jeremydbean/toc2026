@@ -10,7 +10,7 @@
     const ADMIN_VIEWS = new Set(["players", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations"]);
 
     const VIEW_NAMES = new Set([
-        "overview", "world", "areas", "players", "gear", "leveling", "routes", "changes", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
+        "overview", "world", "areas", "players", "gear", "leveling", "routes", "changes", "records", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
     ]);
     const SVG_NS = "http://www.w3.org/2000/svg";
 
@@ -422,6 +422,62 @@
             node("td", { text: r.default ?? "" }),
             node("td", { text: r.live ?? "" }),
         ])) : [emptyRow("No tuning file.", 3)]));
+        const top = [];
+        for (const board of data.leaderboards || []) {
+            for (const e of board.entries) top.push(node("tr", {}, [
+                node("td", { text: board.key }),
+                node("td", { text: `#${e.place}` }),
+                node("td", { text: e.name || "" }),
+                node("td", { text: e.class }),
+                node("td", { text: String(e.level) }),
+                node("td", { text: e.tier ? String(e.tier) : "" }),
+                node("td", { text: recordTime(e.secs) }),
+                node("td", { text: e.date }),
+            ]));
+        }
+        byId("dungeons-top").querySelector("tbody").replaceChildren(...(top.length ? top : [emptyRow("Nobody has posted a clear yet.", 8)]));
+    }
+
+    // The dungeon leaderboards (DUNGEON TOP). Public: everyone sees class,
+    // level, time, tier and date; the names come back only for staff, as
+    // the public site names no player.
+    function recordTime(secs) {
+        const s = Number(secs) || 0;
+        return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+    }
+    async function loadRecords() {
+        let data;
+        try {
+            data = await api("/api/dungeons/top", { auth: true });
+        } catch (error) {
+            byId("records-results").replaceChildren(node("div", { className: "empty-state large", text: error.message }));
+            return;
+        }
+        const boards = data.boards || [];
+        byId("records-count").textContent = boards.length ? `${boards.length} boards` : "";
+        if (!boards.length) {
+            byId("records-results").replaceChildren(node("div", { className: "empty-state large", text: "Nobody has posted a dungeon clear yet." }));
+            return;
+        }
+        byId("records-results").replaceChildren(...boards.map((board) => {
+            const section = node("section", { className: "changes-month" });
+            section.append(node("h3", { text: board.title }));
+            const head = ["Place", ...(data.names ? ["Name"] : []), "Class", "Level", ...(board.key === "nightmare" ? ["Tier"] : []), "Time", "Date"];
+            const table = node("table", {}, [
+                node("thead", {}, [node("tr", {}, head.map((h) => node("th", { text: h })))]),
+                node("tbody", {}, board.entries.map((e) => node("tr", {}, [
+                    node("td", { text: `#${e.place}` }),
+                    ...(data.names ? [node("td", { text: e.name || "" })] : []),
+                    node("td", { text: e.class }),
+                    node("td", { text: String(e.level) }),
+                    ...(board.key === "nightmare" ? [node("td", { text: String(e.tier) })] : []),
+                    node("td", { text: recordTime(e.secs) }),
+                    node("td", { text: e.date }),
+                ]))),
+            ]);
+            section.append(node("div", { className: "table-frame borderless" }, [table]));
+            return section;
+        }));
     }
     async function loadDungeonReport() {
         if (!await ensureAuth()) return;
@@ -470,6 +526,7 @@
         else if (view === "routes") await loadRoutes();
         else if (view === "leveling") await loadLeveling();
         else if (view === "changes") await loadChanges();
+        else if (view === "records") await loadRecords();
         else if (view === "oracle") await loadOracle();
         else if (view === "dungeons") await loadDungeons();
     }

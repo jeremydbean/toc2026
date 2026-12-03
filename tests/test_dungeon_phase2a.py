@@ -179,7 +179,8 @@ class RulesHarnessTests(unittest.TestCase):
             build = subprocess.run(
                 [CC, "-std=c17", "-Wall", "-Wextra", "-Werror", "-I", str(ROOT / "src"),
                  "-o", str(binary), str(ROOT / "tests" / "test_dungeon_rules.c"),
-                 str(ROOT / "src" / "dungeon_rules.c"), "-lm"],
+                 str(ROOT / "src" / "dungeon_rules.c"),
+                 str(ROOT / "src" / "dungeon_tiers_rules.c"), "-lm"],
                 capture_output=True, text=True)
             self.assertEqual(build.returncode, 0, build.stderr)
             run = subprocess.run([str(binary), str(ROOT / "area" / "dungeon" / "tuning.dat")],
@@ -353,7 +354,7 @@ class LiveHardModeTests(unittest.TestCase):
                 self.assertIn("Hard mode is open to you", vet.must("dungeon", "Best Normal"))
                 new.must("dungeon start hard", "Zpbhnew has not cleared a Normal dungeon yet")
                 self.assertEqual(room_of(staff, "Zpbhnew"), HALL)
-                new.must("dungeon start sideways", "DUNGEON START, or DUNGEON START HARD")
+                new.must("dungeon start sideways", "DUNGEON START, DUNGEON START HARD, or DUNGEON START NIGHTMARE")
 
                 new.must("follow zpbhvet", "")
                 vet.must("group zpbhnew", "")

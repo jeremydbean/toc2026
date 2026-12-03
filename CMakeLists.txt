@@ -105,6 +105,9 @@ set(SRC_FILES
     src/dungeon_autotune.c
     src/dungeon_unique.c
     src/dungeon_renown.c
+    src/dungeon_tiers.c
+    src/dungeon_tiers_rules.c
+    src/dungeon_top.c
     src/fate.c
     src/lfg.c
     src/abilities.c

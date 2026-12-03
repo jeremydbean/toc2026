@@ -9,6 +9,7 @@
 #include <string.h>
 
 #include "dungeon_rules.h"
+#include "dungeon_tiers_rules.h"   /* Nightmare tiers: dtier_validate */
 
 /* ------------------------------------------------------------ the RNG */
 
@@ -1748,6 +1749,8 @@ bool dtune_validate( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err, size_t
         }
     }
     if ( !dtune_validate_loot( t, err, errsz ) || !dtune_validate_themes( t, err, errsz ) )
+        return false;
+    if ( !dtier_validate( t, err, errsz ) )    /* Nightmare tiers (dungeon_tiers_rules.c) */
         return false;
     if ( tu != NULL )
         *tu = v;

@@ -682,7 +682,13 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "bounty-first", "Bounty Hunter", "Complete a dungeon bounty.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_BOUNTIES },
     { "bounty-50", "The Warden's Regular", "Complete 50 dungeon bounties.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_COUNTER, 50, ACH_CTR_DUNGEON_BOUNTIES },
     { "reforge-first", "Second Fire", "Have Mirabel reforge a dungeon piece.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_REFORGES },
-    { "marks-1000", "Big Spender Below", "Spend 1,000 Dungeon Marks in the warden's hall.", ACH_CAT_DUNGEON, 25, false, ACH_REQ_COUNTER, 1000, ACH_CTR_MARKS_SPENT }
+    { "marks-1000", "Big Spender Below", "Spend 1,000 Dungeon Marks in the warden's hall.", ACH_CAT_DUNGEON, 25, false, ACH_REQ_COUNTER, 1000, ACH_CTR_MARKS_SPENT },
+    /* Dungeons: Nightmare tiers and leaderboards (dungeon_tiers.c,
+       2026-12-02). */
+    { "nightmare-1", "Waking Nightmare", "Beat Nightmare tier 1 of a dungeon before its timer runs out.", ACH_CAT_DUNGEON, 25, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_ONE, 0 },
+    { "nightmare-5", "Night Terrors", "Beat Nightmare tier 5 of a dungeon before its timer runs out.", ACH_CAT_DUNGEON, 50, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_FIVE, 0 },
+    { "nightmare-10", "Dreamer of the Deep", "Beat Nightmare tier 10 of a dungeon before its timer runs out.", ACH_CAT_DUNGEON, 75, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_TEN, 0 },
+    { "top-of-the-board", "Top of the Board", "Hold first place on a dungeon leaderboard (DUNGEON TOP).", ACH_CAT_DUNGEON, 30, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_TOP_OF_BOARD, 0 }
 };
 
 typedef char achievement_table_must_fit[

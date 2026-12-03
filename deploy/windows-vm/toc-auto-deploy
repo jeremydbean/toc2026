@@ -480,6 +480,7 @@ deployable() {
         ':(exclude)area/dungeon/tuning.live.dat' \
         ':(exclude)area/dungeon_switch.txt' ':(exclude)area/dungeon_runs.txt' \
         ':(exclude)area/dungeon_autotune.txt' ':(exclude)area/deploy_pending.txt' \
+        ':(exclude)area/dungeon_top.txt' \
         ':(exclude)area/built'
 }
 changed=$(deployable diff --name-only "$live" "$target")

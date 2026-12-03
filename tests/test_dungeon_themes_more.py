@@ -127,7 +127,8 @@ class RulesHarnessTests(unittest.TestCase):
             build = subprocess.run(
                 [CC, "-std=c17", "-Wall", "-Wextra", "-Werror", "-I", str(ROOT / "src"),
                  "-o", str(binary), str(ROOT / "tests" / "test_dungeon_rules.c"),
-                 str(ROOT / "src" / "dungeon_rules.c"), "-lm"],
+                 str(ROOT / "src" / "dungeon_rules.c"),
+                 str(ROOT / "src" / "dungeon_tiers_rules.c"), "-lm"],
                 capture_output=True, text=True)
             self.assertEqual(build.returncode, 0, build.stderr)
             run = subprocess.run([str(binary), str(ROOT / "area" / "dungeon" / "tuning.dat")],
@@ -165,7 +166,8 @@ class RulesHarnessTests(unittest.TestCase):
                 'printf("%d ",dunique_roll(s,f,37,5,0,0,3,10,NULL));return 0;}\n')
             binary = Path(tmp) / "roll"
             build = subprocess.run([CC, "-std=c17", "-I", str(ROOT / "src"), "-o", str(binary),
-                                    str(prog), str(ROOT / "src" / "dungeon_rules.c"), "-lm"],
+                                    str(prog), str(ROOT / "src" / "dungeon_rules.c"),
+                 str(ROOT / "src" / "dungeon_tiers_rules.c"), "-lm"],
                                    capture_output=True, text=True)
             self.assertEqual(build.returncode, 0, build.stderr)
             got = subprocess.run([str(binary)], capture_output=True, text=True).stdout.split()
@@ -181,7 +183,7 @@ class DataTests(unittest.TestCase):
         row = re.search(r"^themes\s+(.*)$", tuning, re.M).group(1).split()
         self.assertEqual(dict(zip(row[0::2], row[1::2])), {k: "1" for k in ALL})
         self.assertRegex(tuning, r"(?m)^uniques\s+chance 10 max 2 every 3$")
-        self.assertRegex(tuning, r"(?m)^version 14$")
+        self.assertGreaterEqual(int(re.search(r"(?m)^version (\d+)$", tuning).group(1)), 14)
 
     def test_each_new_theme_looks_like_itself_at_every_level(self) -> None:
         levels = mob_levels()

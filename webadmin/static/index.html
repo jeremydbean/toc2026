@@ -30,6 +30,7 @@
                 <button class="nav-item" type="button" data-view="leveling">Leveling</button>
                 <button class="nav-item" type="button" data-view="routes">Directions</button>
                 <button class="nav-item" type="button" data-view="changes">Changes</button>
+                <button class="nav-item" type="button" data-view="records">Dungeon records</button>
                 <button class="nav-item" type="button" data-admin data-view="console">Game console</button>
                 <button class="nav-item" type="button" data-admin data-view="logins">Logins</button>
                 <button class="nav-item" type="button" data-admin data-view="chat">Chat</button>
@@ -330,6 +331,15 @@
                 <div id="changes-results" class="changes-results"><div class="empty-state large">Loading changes.</div></div>
             </section>
 
+            <section class="view" id="records-view" data-title="Dungeon Records">
+                <div class="section-heading">
+                    <div><span class="eyebrow">What DUNGEON TOP shows in game</span><h2>Dungeon records</h2></div>
+                    <span class="panel-subtitle" id="records-count"></span>
+                </div>
+                <p class="routes-intro" id="records-intro">The deepest Nightmare tier, the fastest Hard clears and the fastest Normal clear of each kind of dungeon. Type DUNGEON TOP in game to see who holds them.</p>
+                <div id="records-results" class="changes-results"><div class="empty-state large">Loading records.</div></div>
+            </section>
+
             <section class="view" data-admin id="console-view" data-title="Game Console">
                 <div class="section-heading">
                     <div><span class="eyebrow">Direct game connection</span><h2>Game console</h2></div>
@@ -494,6 +504,15 @@
                         <table id="dungeons-tuning">
                             <thead><tr><th>Key</th><th>Default (tuning.dat)</th><th>Live override</th></tr></thead>
                             <tbody><tr><td colspan="3" class="empty-state">Admin access required.</td></tr></tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="panel-heading"><h3>Leaderboards</h3><span class="panel-subtitle">area/dungeon_top.txt (DUNGEON TOP); staff REMOVE/CLEAR in game</span></div>
+                    <div class="table-frame borderless">
+                        <table id="dungeons-top">
+                            <thead><tr><th>Board</th><th>Place</th><th>Name</th><th>Class</th><th>Level</th><th>Tier</th><th>Time</th><th>Date</th></tr></thead>
+                            <tbody><tr><td colspan="8" class="empty-state">Admin access required.</td></tr></tbody>
                         </table>
                     </div>
                 </section>

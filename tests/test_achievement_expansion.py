@@ -160,9 +160,10 @@ class CatalogTests(unittest.TestCase):
             if p.name != "achievements.c")
 
     def test_counts_capacity_and_keys(self) -> None:
-        self.assertEqual(len(self.rows), 460)
-        # 2b: +14, dungeons phase 2a: +9, five more themes: +5, renown: +4
-        self.assertEqual(len(self.new), 257)
+        self.assertEqual(len(self.rows), 464)
+        # 2b: +14, dungeons phase 2a: +9, five more themes: +5, renown: +4,
+        # Nightmare tiers and leaderboards: +4
+        self.assertEqual(len(self.new), 261)
         self.assertEqual(len(self.keys), len(set(self.keys)))
         merc = source("merc.h")
         self.assertGreaterEqual(int(re.search(r"#define MAX_ACHIEVEMENTS\s+(\d+)", merc).group(1)), 512)
@@ -177,7 +178,7 @@ class CatalogTests(unittest.TestCase):
         catalog = guide[guide.index("### Catalog"):guide.index("### Deferred candidates")]
         listed = re.findall(r"^\| `([a-z0-9-]+)` \|", catalog, re.MULTILINE)
         self.assertEqual(listed, [r["key"] for r in self.new])
-        self.assertIn("**460**", guide)
+        self.assertIn("**464**", guide)
         self.assertNotIn("uses 196", guide)
 
     def test_the_player_guide_counts_the_catalog(self) -> None:
@@ -195,8 +196,9 @@ class CatalogTests(unittest.TestCase):
                 self.assertLessEqual(points, 100)
                 if row["req"] == "ACH_REQ_COHORT" and points >= 75:
                     continue
-                # The dungeons' top rungs keep the design's 75 (section 8).
-                if row["key"] in ("dungeon-250", "legendary-5"):
+                # The dungeons' top rungs keep the design's 75 (section 8);
+                # Nightmare 10 is the tiers' top rung.
+                if row["key"] in ("dungeon-250", "legendary-5", "nightmare-10"):
                     self.assertEqual(points, 75)
                     continue
                 self.assertLessEqual(points, 60)

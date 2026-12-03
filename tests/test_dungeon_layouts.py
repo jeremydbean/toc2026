@@ -183,7 +183,8 @@ class HarnessTests(unittest.TestCase):
             build = subprocess.run(
                 [CC, "-std=c17", "-Wall", "-Wextra", "-Werror", "-I", str(ROOT / "src"),
                  "-o", str(binary), str(ROOT / "tests" / "test_dungeon_layouts.c"),
-                 str(ROOT / "src" / "dungeon_rules.c"), "-lm"],
+                 str(ROOT / "src" / "dungeon_rules.c"),
+                 str(ROOT / "src" / "dungeon_tiers_rules.c"), "-lm"],
                 capture_output=True, text=True)
             self.assertEqual(build.returncode, 0, build.stderr)
             run = subprocess.run([str(binary), str(ROOT / "area" / "dungeon" / "tuning.dat")],
@@ -228,7 +229,8 @@ class SourceTests(unittest.TestCase):
 
     def test_the_tuning_rows(self) -> None:
         shipped = (ROOT / "area" / "dungeon" / "tuning.dat").read_text(encoding="latin-1")
-        self.assertIn("\nversion 14\n", shipped)
+        # 14 brought these rows; later rows raise it (15: Nightmare tiers).
+        self.assertGreaterEqual(int(re.search(r"\nversion (\d+)\n", shipped).group(1)), 14)
         for row in ("layout.weight", "secret", "bonus", "modifier", "modifier.weight",
                     "mod.bountiful", "mod.cursed", "mod.haunted", "mod.treasure", "mod.echoing"):
             self.assertRegex(shipped, r"\n%s\s+\S" % re.escape(row))

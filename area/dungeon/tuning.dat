@@ -18,7 +18,10 @@
 # party and tier are percents more), the Warden's shop prices, REFORGE's
 # price and its roll's low end, and the bounties' caches. Checked whole by
 # dungeon_renown_validate with the rest.
-version 14
+# Version 15: Nightmare tiers' two rows (nightmare, nightmare.loot) are read by
+# dungeon_tiers_rules.c, checked with the rest; a table without them runs
+# on the same defaults.
+version 15
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
@@ -101,3 +104,5 @@ renown.marks      floor 4 run 10 hard 50 party 25 tier 25 first_day 15 daily_cap
 renown.shop       pouch 40 pouch_gems 3 token 150 scroll 30 cache 250 cache_epic 10 draught 10 draughts 3 title 100
 renown.reforge    marks 40 step 20 most 0 kills 2 floor_pct 50
 renown.bounty     marks 30 weekly 120 gems 1 weekly_gems 3 qp 10 weekly_qp 40 fast_minutes 35
+nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 100 limit_step 3 limit_min 70
+nightmare.loot    rare 0.12 epic 0.15 legendary 0.15 cap 2
