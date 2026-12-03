@@ -43,12 +43,27 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     for whoever kills it.  Held, it shows every floor of its run whole on
     the Mudlet map; LOOK MAP or READ MAP draws the floor you stand on.  It
     stays in its run: it crumbles when you leave, die there, or log out.
-  - Five kinds of dungeon, drawn for each run: a crypt, a cave, the frozen
-    deep under Mahn-Tor, the ember deep under the Ashen Wastes and a
-    drowned temple, each with its own creatures.  Every boss has an
-    affix or more (more from levels 20 and 40), named as you reach its
-    floor: Extra Strong, Stoneskin, Fire Enchanted, Vampiric, Summoner or
-    Frenzied.  A bigger party meets tougher creatures, and more of them.
+  - Ten kinds of dungeon, drawn for each run, each with its own creatures
+    and its own bosses:
+      crypt     a sunken crypt of the restless dead
+      cave      warrens of trolls, goblins and worse
+      frost     the frozen deep under Mahn-Tor
+      ember     the ember deep under the Ashen Wastes
+      drowned   a temple the sea took
+      fungal    caverns the mould took, under the drow's mushroom forest
+      forge     a dwarven forge-hold whose fires never went out
+      jungle    a jungle temple and the serpent cult that keeps it
+      bandit    a robbers' fortress in the hills
+      void      a place under the world where the stars went out
+    Every boss has an affix or more (more from levels 20 and 40), named as
+    you reach its floor: Extra Strong, Stoneskin, Fire Enchanted,
+    Vampiric, Summoner or Frenzied.  A bigger party meets tougher
+    creatures, and more of them.
+  - Now and then a floor holds a named unique, a creature of the theme
+    with a name of its own and a trick of its own (a spell, a blast, a
+    drain or a frenzy), announced as you reach the floor.  It is as tough
+    as a guardian and drops as a guardian does, for each of you, but it
+    holds no stair: leave it if you like.  No run meets the same one twice.
   - Hard mode (DUNGEON START HARD) opens to each of you after your first
     Normal clear: five floors, creatures three levels up with more hit
     points, a little more experience, better odds of an epic or a
@@ -134,7 +149,11 @@ A crash or reboot closes the runs that were open as reason=crash at the
 next boot; their players wake in the hall with their cooldown refunded.
 
 Themes, parties, bosses: a run's theme is drawn from its seed by the
-themes row of tuning.dat (a weight of 0 never comes up).  Party scaling
+themes row of tuning.dat (a weight of 0 never comes up); DUNGEON THEME
+lists each theme's looks, weight, bosses and uniques.  Its boss comes from
+the theme file's #BOSSES.  Uniques: the uniques row -- chance (in a
+hundred, each floor), max (a run) and every (rounds between a unique's
+signature uses); DUNGEON STAT names a floor's.  Party scaling
 is the party and party.dmg rows, each under party.cap, then gear
 scaling, then Hard mode's hit points.  Boss affixes: boss.affixes (how
 many from which level), boss.affix.weight (0 never rolls) and an
@@ -371,6 +390,21 @@ a dungeon boss~
 A dungeon boss waits here.
 ~
 A template: the dungeons give it a look and its strength when it is made.
+~
+human~
+ABF 0 0 S
+1 0 1d1+10 1d1+0 1d4+0 0
+0 0 0 0
+0 0 0 0
+8 8 0 0
+0 0 M 0
+#39818
+dungeon unique~
+a dungeon unique~
+A dungeon unique waits here.
+~
+A template: the dungeons give a named unique a look, its name and its
+strength when it is made.
 ~
 human~
 ABF 0 0 S

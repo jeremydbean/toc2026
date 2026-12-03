@@ -40,22 +40,16 @@ troll goblin hobgoblin kobold orc bear wolf bat centipede spider crawler fisher
 snake viper adder asp rattlesnake giant cyclops golem
 #NOT
 snail leech harmless hornet wasp scorched polar ice glaze whitish fire storm
-#BOSSNAME
-Grath
-Old Mother Skarr
-Ulgo
-Krell
-Bogrot
-Hask
-#EPITHET
-the Bone-Gnawer
-King under the Stone
-the Deep Hunger
-Chief of the Warrens
-the Blind Matriarch
-Lord of the Dripping Dark
+#BOSSES
+Grath|the Bone-Gnawer|He cracks the bones of everything he kills for the marrow, and he has killed a great deal.
+Old Mother Skarr|the Blind Matriarch|She has not seen light in fifty years and has never needed to.
+Ulgo|King under the Stone|He rules the warrens by the simple rule that he is the biggest thing in them.
+Bogrot|Lord of the Dripping Dark|The deepest caves are his, and he is not fond of visitors.
 #POSE
 on a heap of gnawed bones
+#UNIQUES
+gnasher old cave|Old Gnasher|Old Gnasher crouches here, a scarred brute gnawing on a thighbone.|frenzy|$n roars and tears at $N in a frenzy!
+vrask skitterqueen|Skitterqueen Vrask|Skitterqueen Vrask clings to the ceiling here, legs folded like a cage.|spell:poison|$n's mandibles sink into $N, and venom follows!
 #FEATURES
 entry|The foot of the scree|The way you came in is a slope of loose stone, too steep to climb back.
 stairs|A shaft going down|A black shaft drops away into deeper caves, with handholds cut in its side.

@@ -1,0 +1,64 @@
+# The jungle theme (five more themes, after phase 2a): a temple the jungle
+# swallowed, and the serpent cult that still keeps it. The format is
+# crypt.dat's; #BOSSES and #UNIQUES are described there.
+#NAMES
+The Temple of the Coiled God
+Vault of the Jade Serpent
+The Overgrown Ziggurat
+Shrine of a Thousand Fangs
+The Sunken Sanctum of Itzal
+#OPEN
+A vine-choked corridor
+A hall of carved serpents
+A collapsed step-court
+A root-split chamber
+A gallery of jade masks
+A steaming, overgrown passage
+A sunken offering pool
+A hall of painted pillars
+A narrow priests' stair
+A courtyard swallowed by trees
+A chamber of fallen idols
+A moss-slick tunnel
+#DETAIL
+Thick vines hang from the ceiling, and some of them are moving.
+The air is hot, wet and loud with the drone of insects.
+Carved serpents coil along the walls, their eyes set with dull green stone.
+Roots as thick as a man have split the floor stones apart.
+Bright birds scatter from the shadows, shrieking, and settle again.
+Faded paintings show priests feeding something in a pit.
+Water drips everywhere and runs down the steps in little green streams.
+Flowers the size of shields open slowly, breathing out a heavy perfume.
+Old offering bowls are stacked by the wall, stained dark at the bottom.
+A snake's shed skin, longer than a rope, lies coiled in the corner.
+Light falls in green shafts through holes in the broken roof.
+The stones here are carved with a calendar that ends in a picture of fangs.
+#RACES
+snake cat lizard saurian insect song_bird plant tree dragon wyvern undead human
+#KINDS
+snake serpent cobra asp adder viper rattlesnake naga lion beast displacer lizard
+frog hydra chimera roc wasp spider mummy treant willow priest priestess acolyte
+cat panther jaguar tiger demon
+#NOT
+fire newt ice crystal horned sea holy flaming mutated alley calico lava roving
+cowardly mountain troll hell kitten pyrohydra cryohydra harmless slag blizzard
+minotaur
+#BOSSES
+Itzalcoa|the Coiled God|The temple was built to worship it, and it has grown fat on worship ever since.
+Mother Venom|High Priestess of the Fang|She has drunk so much of the god's venom that her own blood is poison.
+Kaaxtun|the Jaguar King|A priest-king who wore the jaguar's skin until the skin began to wear him.
+Old Xochi|Keeper of the Jade Idol|The last of the old priests, kept alive by the idol he will not let anyone touch.
+#POSE
+coiled about a towering jade idol
+#UNIQUES
+sisska patient snake|Sisska the Patient|Sisska the Patient lies coiled here, perfectly still, watching.|spell:poison|$n strikes like a whip, and venom burns in $N's blood!
+painted stalker cat|the Painted Stalker|The Painted Stalker crouches here, almost invisible among the leaves.|frenzy|$n melts out of the green and rakes at $N again and again!
+quetza idol-speaker priest|Quetza the Idol-Speaker|Quetza the Idol-Speaker mutters here over a small jade idol.|spell:curse|$n raises a jade idol, and a whispered curse settles on $N!
+#FEATURES
+entry|The foot of the vine stair|The vines you climbed down have pulled back up into the canopy.
+stairs|A priests' stair going down|Steep, worn steps lead down into a hotter, darker part of the temple.
+guard|A hall of serpent pillars|Between the pillars a great stone mouth opens on the inner sanctum.
+boss|The inner sanctum|A jade idol towers over a pit at the far end of the sanctum.
+vault|A sealed offering vault|An iron-bound chest sits here among heaps of rotted offerings.
+shrine|A forgotten shrine|A shrine of pale stone glows faintly among the vines (DUNGEON SHRINE).
+trap|A corridor of loose flagstones|Some of the flagstones here sit loose over dark holes; tread carefully.

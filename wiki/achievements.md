@@ -5,17 +5,17 @@ the progression and collection model used by modern MMORPGs. Achievements are
 recognition and long-term goals: they award points, dates, and announcements,
 but never combat stats or economic rewards.
 
-The catalog holds **451** achievements: 203 from before 2026-10-25, the
+The catalog holds **456** achievements: 203 from before 2026-10-25, the
 175 of the 2026-10-25 expansion (rare encounters, more named bosses,
 combat and teamwork, skills and crafting, quests and exploration, Hyrule's
 actions and secrets, collection, services and world events), 8 close
 calls and comedy rows from 2026-11-01, 3 for the holiday fairs from
 2026-11-02, 10 for exploration maps from 2026-11-12, and 7 more for maps
 and the cartographer from 2026-11-13, and 2 for the tutorial and the
-Oracle the same day, and 43 for the random dungeons from 2026-12-02 (the
+Oracle the same day, and 48 for the random dungeons from 2026-12-02 (the
 Dungeons category; wiki/dungeon-design.md, section 8: 20 with the
-dungeons, 14 for their loot, gems and jeweler, and 9 for their other four
-themes and Hard mode). Every point
+dungeons, 14 for their loot, gems and jeweler, 9 for their other four
+themes and Hard mode, and 5 for five more themes). Every point
 earned is also a **mark** that can be spent at `REDEEM` on cosmetic and
 convenience perks; spending marks never lowers points.
 
@@ -462,11 +462,16 @@ the hooks are installed.
 | `theme-frost` | Frozen Deep Cleared | Complete a frozen dungeon under Mahn-Tor. | 10 |  | dungeon.c dungeon_complete | from now |
 | `theme-ember` | Ember Deep Cleared | Complete a burning dungeon under the Ashen Wastes. | 10 |  | dungeon.c dungeon_complete | from now |
 | `theme-drowned` | Drowned Temple Cleared | Complete a drowned temple. | 10 |  | dungeon.c dungeon_complete | from now |
-| `theme-all` | Every Dark Place | Complete a dungeon of every kind: crypt, cave, frozen deep, ember deep and drowned temple. | 30 |  | meta: the five theme rows | from the members |
+| `theme-all` | Every Dark Place | Complete a dungeon of every kind: crypt, cave, frozen deep, ember deep, drowned temple, fungal caverns, dwarven forge, jungle temple, bandit fortress and the void. | 30 |  | meta: the ten theme rows (five until five more themes; an earned row is never taken back) | from the members |
 | `hard-first` | Harder Still | Complete a Hard dungeon. | 20 |  | dungeon.c dungeon_complete -> ACH_CTR_DUNGEON_HARD | starts at 0 |
 | `hard-10` | Glutton for Punishment | Complete 10 Hard dungeons. | 40 |  | as hard-first | as hard-first |
 | `solo-hard` | Nobody Needed | Complete a Hard dungeon alone. | 50 |  | dungeon.c dungeon_complete | from now |
 | `fast-hard` | Through Like Fire | Complete a Hard dungeon in under 40 minutes. | 35 |  | dungeon.c dungeon_complete | from now |
+| `theme-fungal` | Fungal Caverns Cleared | Complete a dungeon of fungal caverns. | 10 |  | dungeon.c dungeon_complete | from now |
+| `theme-forge` | Dwarven Forge Cleared | Complete a dwarven forge. | 10 |  | dungeon.c dungeon_complete | from now |
+| `theme-jungle` | Jungle Temple Cleared | Complete a jungle temple. | 10 |  | dungeon.c dungeon_complete | from now |
+| `theme-bandit` | Bandit Fortress Cleared | Complete a bandit fortress. | 10 |  | dungeon.c dungeon_complete | from now |
+| `theme-void` | Void Cleared | Complete a dungeon in the void. | 10 |  | dungeon.c dungeon_complete | from now |
 
 ### Deferred candidates
 
@@ -533,7 +538,7 @@ character save, quit, autosave, snapshot, backup, and restore behavior.
 
 The catalog and command live in `src/achievements.c`. `PC_DATA` reserves 512
 timestamp slots through `MAX_ACHIEVEMENTS`, checked at compile time by
-`achievement_table_must_fit`; the current catalog uses 451. Add a new entry
+`achievement_table_must_fit`; the current catalog uses 456. Add a new entry
 only with a unique key that will never be repurposed, at the end of the
 table, and never move an old row.
 

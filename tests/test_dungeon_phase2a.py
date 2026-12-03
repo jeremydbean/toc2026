@@ -30,7 +30,9 @@ PW = "Zphase2a12"
 HALL = 39800
 LO, HI = 40000, 59999
 ENV = {"TOC_DUNGEON_ANY_ADDRESS": "1"}
-THEMES = ("cave", "crypt", "drowned", "ember", "frost")
+# Five more themes (tests/test_dungeon_themes_more.py) joined phase 2a's five.
+THEMES = ("bandit", "cave", "crypt", "drowned", "ember", "forge", "frost", "fungal", "jungle",
+          "void")
 AFFIXES = ("strong", "stoneskin", "fire", "vampiric", "summoner", "frenzied")
 # Words a theme's creatures must never show (looks that once slipped in, or
 # would: "the giant snail" for a cave giant, a star for a fire creature).
@@ -40,6 +42,11 @@ ODD = {
     "drowned": ("tree", "dragon", " of "),
     "ember": ("supergiant", "polar", "ice", " of "),
     "frost": ("snail", "hornet", "scorched", "zombie", "manticore", "fire", " of "),
+    "fungal": ("polar", "scorched", "ice ", "tree", " of "),
+    "forge": ("snail", "vampire", "smurf", "nanny", " of "),
+    "jungle": ("polar", "fire newt", "ice ", "kitten", " of "),
+    "bandit": ("cityguard", "palace", "student", " of "),
+    "void": ("forest", "swamp", "blizzard", " of "),
 }
 
 
@@ -83,6 +90,12 @@ def world_mobs() -> dict[int, tuple[str, str, str]]:
     """vnum -> (file, short description, race), from every area file."""
     mobs: dict[int, tuple[str, str, str]] = {}
     for path in (ROOT / "area").glob("*.are"):
+        # A seasonal or archived copy shares its town's numbers; the game's
+        # creature is the town's ("a dwarven guard" in limbo.are, never
+        # limbo_halloween.are's vampire; five more themes).
+        if "_halloween" in path.name or "_xmas" in path.name or "old.are" in path.name \
+                or path.name == "savedTrinidad.are":
+            continue
         text = path.read_text(encoding="latin-1")
         start = text.find("#MOBILES")
         if start < 0:
@@ -203,8 +216,9 @@ class DataTests(unittest.TestCase):
         known = set(re.findall(r'^\s*"([a-z ]+)",\s*(?:true|false)', table, re.M))
         for key in THEMES:
             lists = theme_lists(key)
-            for section in ("#NAMES", "#OPEN", "#DETAIL", "#RACES", "#KINDS", "#BOSSNAME",
-                            "#EPITHET", "#POSE", "#FEATURES"):
+            # Five more themes: #BOSSES took #BOSSNAME and #EPITHET's place.
+            for section in ("#NAMES", "#OPEN", "#DETAIL", "#RACES", "#KINDS", "#BOSSES",
+                            "#POSE", "#FEATURES"):
                 self.assertTrue(lists.get(section), (key, section))
             kinds = {line.split("|")[0] for line in lists["#FEATURES"]}
             self.assertEqual(kinds, {"entry", "stairs", "guard", "boss", "vault", "shrine",
@@ -230,6 +244,11 @@ class DataTests(unittest.TestCase):
         levels = {}
         for path in (ROOT / "area").glob("*.are"):
             text = path.read_text(encoding="latin-1")
+            # Mobiles only: a room or object of the same number is no level
+            # (five more themes: the fungal Dwarven Miner, 50, read as 40).
+            if "#MOBILES" not in text:
+                continue
+            text = text[text.index("#MOBILES"):text.find("\n#0", text.index("#MOBILES"))]
             for m in re.finditer(r"^#(\d+)\n[^~]*~[^~]*~[^~]*~[^~]*~[^~]*~\n[^\n]*\n(-?\d+) ",
                                  text, re.M):
                 levels[int(m.group(1))] = int(m.group(2))
@@ -591,7 +610,7 @@ class AchievementRowTests(unittest.TestCase):
             self.assertTrue(row, key)
             self.assertEqual(int(row.group(1)), points, key)
         self.assertRegex(ach, r'cohort_dungeon_themes\[\] =\s*\{\s*"theme-crypt", "theme-cave", '
-                              r'"theme-frost", "theme-ember", "theme-drowned", NULL')
+                              r'"theme-frost", "theme-ember", "theme-drowned",\s*"theme-fungal"')
         complete = body(src("dungeon.c"), "static void dungeon_complete(")
         self.assertIn("secs < 30 * 60 && !run->hard", complete)
         self.assertIn("secs < 40 * 60", complete)
@@ -642,9 +661,11 @@ class LiveAchievementTests(unittest.TestCase):
                     self.assertIn("ACHIEVEMENT EARNED", heard, theme)
                     self.assertIn(title, heard, theme)
                     if hard:
-                        for earned in ("Harder Still", "Nobody Needed", "Through Like Fire",
-                                       "Every Dark Place"):
+                        for earned in ("Harder Still", "Nobody Needed", "Through Like Fire"):
                             self.assertIn(earned, heard)
+                        # Every Dark Place wants all ten themes now (five more
+                        # themes); test_dungeon_themes_more earns it.
+                        self.assertNotIn("Every Dark Place", heard)
                         # "A Normal dungeon in under 30 minutes" is a Normal one.
                         self.assertNotIn("Swift Descent", heard)
                     else:

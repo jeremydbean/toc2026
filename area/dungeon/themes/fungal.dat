@@ -1,0 +1,65 @@
+# The fungal theme (five more themes, after phase 2a): caverns the mould
+# took, under the drow's mushroom forest. The format is crypt.dat's;
+# #BOSSES and #UNIQUES are described there.
+#NAMES
+The Mycelial Deep
+Caverns of the Pale Bloom
+The Sporewarren
+Gardens of Rot
+The Gloamcap Hollows
+#OPEN
+A tunnel furred with mould
+A grotto of giant toadstools
+A dripping fungal gallery
+A cave of glowing caps
+A chamber of puffball heaps
+A narrow root-choked crawl
+A hall of shelf fungus
+A damp, spore-filled cavern
+A forest of pale stalks
+A slime-slick passage
+A sunken mushroom grove
+A bend of rotting timbers
+#DETAIL
+Mushrooms as tall as a man crowd the cavern, their caps glowing a faint blue.
+The air is warm and wet, thick with a sweet, rotten smell.
+Pale threads of fungus web the walls and creak softly when touched.
+Every step raises a puff of drifting spores that glitter in the dark.
+Shelf fungus juts from the rock in tiers like the steps of a stair.
+Something has been dragged through here, leaving a trail of crushed caps.
+Old mining timbers have rotted to sponge, bearded with grey mould.
+Clusters of tiny luminous mushrooms make a field of faint green stars.
+A slow drip feeds a pool skinned over with a scum of yellow slime.
+The floor is soft and gives underfoot, like walking on a wet sponge.
+A bone pokes out of a mound of fungus, half eaten away by the growth.
+Puffballs the size of barrels lean against each other, ready to burst.
+#RACES
+plant insect centipede snake kobold goblin hobgoblin elf dwarf horse undead
+school_monster troll lizard
+#KINDS
+mushroom fungus fungal mold spore centipede crawler fisher spider beetle snail
+slug leech worm grub roth drow duergar kobold zombie toad ooze frog myconid
+putrid mindflayer troll miner
+#NOT
+snow ice crystal riding white whitish red supergiant hornet hill marsh storm
+merchant female brewmaster noble smuggler gateguard priestess draconian swamp
+sea scorched tunnel baby young small
+#BOSSES
+Vothra|the Rot Queen|Her body is a lattice of pale threads, and where she passes the stone softens and blooms.
+Old Puffcap|Grandfather of the Bloom|He has slept so long in the dark that whole caverns have grown out of his back.
+Szelgaroth|the Mind in the Mould|A drow sorcerer once, now a crown of fungus around a mind that will not die.
+Lichenmaw|Eater of the Fallen|Everything that dies in these caverns feeds it, sooner or later.
+#POSE
+enthroned on a mound of pale fungus
+#UNIQUES
+ilka sporemother|Sporemother Ilka|Sporemother Ilka drifts here on a slow cloud of glittering spores.|burst:gas|$n bursts a ripe pod, and choking spores roll across the cavern!
+gloomcap shrieker|the Gloomcap Shrieker|The Gloomcap Shrieker sways here, its cap trembling with a held scream.|spell:blindness|$n shrieks, and a cloud of stinging spores flies at $N's eyes!
+rotgut overgrown|Rotgut the Overgrown|Rotgut the Overgrown shambles here, mushrooms sprouting from every wound.|drain|$n wraps $N in damp, feeding threads!
+#FEATURES
+entry|The foot of the root stair|The roots you climbed down have curled back up out of reach.
+stairs|A spore-choked shaft going down|A shaft furred with mould drops away into a deeper, warmer dark.
+guard|A cavern of giant caps|Beyond the caps a wide passage opens on a chamber that glows a sickly green.
+boss|The heart of the bloom|A mound of pale fungus rises like a throne at the far end of the chamber.
+vault|A sealed spore cellar|An iron-bound chest sits here, half swallowed by a creeping white mould.
+shrine|A forgotten shrine|A shrine of pale stone glows faintly through the mould (DUNGEON SHRINE).
+trap|A cavern of ripe puffballs|The puffballs here are ripe to bursting; tread carefully.

@@ -664,11 +664,19 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "theme-frost", "Frozen Deep Cleared", "Complete a frozen dungeon under Mahn-Tor.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_FROST, 0 },
     { "theme-ember", "Ember Deep Cleared", "Complete a burning dungeon under the Ashen Wastes.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_EMBER, 0 },
     { "theme-drowned", "Drowned Temple Cleared", "Complete a drowned temple.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_DROWNED, 0 },
-    { "theme-all", "Every Dark Place", "Complete a dungeon of every kind: crypt, cave, frozen deep, ember deep and drowned temple.", ACH_CAT_DUNGEON, 30, false, ACH_REQ_COHORT, 0, ACH_COHORT_DUNGEON_THEMES },
+    { "theme-all", "Every Dark Place", "Complete a dungeon of every kind: crypt, cave, frozen deep, ember deep, drowned temple, fungal caverns, dwarven forge, jungle temple, bandit fortress and the void.", ACH_CAT_DUNGEON, 30, false, ACH_REQ_COHORT, 0, ACH_COHORT_DUNGEON_THEMES },
     { "hard-first", "Harder Still", "Complete a Hard dungeon.", ACH_CAT_DUNGEON, 20, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_HARD },
     { "hard-10", "Glutton for Punishment", "Complete 10 Hard dungeons.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_COUNTER, 10, ACH_CTR_DUNGEON_HARD },
     { "solo-hard", "Nobody Needed", "Complete a Hard dungeon alone.", ACH_CAT_DUNGEON, 50, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_SOLO_HARD, 0 },
-    { "fast-hard", "Through Like Fire", "Complete a Hard dungeon in under 40 minutes.", ACH_CAT_DUNGEON, 35, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FAST_HARD, 0 }
+    { "fast-hard", "Through Like Fire", "Complete a Hard dungeon in under 40 minutes.", ACH_CAT_DUNGEON, 35, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_FAST_HARD, 0 },
+    /* Dungeons, five more themes (dungeon.c, 2026-12-02): theme-all's
+       cohort grew to all ten -- an earned row is never taken back, so
+       whoever had it with five keeps it. */
+    { "theme-fungal", "Fungal Caverns Cleared", "Complete a dungeon of fungal caverns.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_FUNGAL, 0 },
+    { "theme-forge", "Dwarven Forge Cleared", "Complete a dwarven forge.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_FORGE, 0 },
+    { "theme-jungle", "Jungle Temple Cleared", "Complete a jungle temple.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_JUNGLE, 0 },
+    { "theme-bandit", "Bandit Fortress Cleared", "Complete a bandit fortress.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_BANDIT, 0 },
+    { "theme-void", "Void Cleared", "Complete a dungeon in the void.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_VOID, 0 }
 };
 
 typedef char achievement_table_must_fit[
@@ -1232,10 +1240,12 @@ static const char *const cohort_cartography[] =
     "maps-25", "explored-25", "cartographer-slain", NULL
 };
 
-/* Dungeons phase 2a: every theme's (theme-all). */
+/* Dungeons phase 2a: every theme's (theme-all); five more themes made it
+   ten. Lengthening it takes theme-all from nobody who earned it. */
 static const char *const cohort_dungeon_themes[] =
 {
-    "theme-crypt", "theme-cave", "theme-frost", "theme-ember", "theme-drowned", NULL
+    "theme-crypt", "theme-cave", "theme-frost", "theme-ember", "theme-drowned",
+    "theme-fungal", "theme-forge", "theme-jungle", "theme-bandit", "theme-void", NULL
 };
 
 static const char *const *const achievement_cohorts[ACH_COHORT_COUNT] =

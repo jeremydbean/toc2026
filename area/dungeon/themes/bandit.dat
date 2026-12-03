@@ -1,0 +1,64 @@
+# The bandit theme (five more themes, after phase 2a): a robbers' fortress
+# cut into the hills, its cellars and tunnels full of stolen goods. The
+# format is crypt.dat's; #BOSSES and #UNIQUES are described there.
+#NAMES
+Blackrook Hold
+The Cutthroat Keep
+Redhand Stockade
+The Robbers' Roost
+Fort Ransom
+#OPEN
+A torchlit tunnel
+A cellar of stolen crates
+A barracks of filthy cots
+A guardroom
+A narrow smugglers' passage
+A kennel of iron cages
+A hall of dice tables
+A storeroom of plunder
+A cramped holding cell
+A rough-cut stair landing
+A drinking den
+A watch post
+#DETAIL
+Stolen crates are stacked to the ceiling, their markings scraped off.
+Torches gutter in iron brackets, filling the passage with greasy smoke.
+Dice, bones and empty bottles litter a table scarred with knife marks.
+A wanted poster is nailed to the wall, a dozen knives stuck in its face.
+Bedrolls and dirty blankets lie in heaps along the walls.
+Someone has chalked a tally of shares on the wall, crossed out many times.
+The smell of stale ale and old sweat hangs heavy in the air.
+Rusty manacles hang from a ring in the wall above a pile of straw.
+Wagon wheels and harness, taken from some caravan, are piled in a corner.
+A crude map of the trade roads is pinned up, the ambush spots circled.
+Arrow slits look out onto nothing but rock and darkness.
+Somewhere a dog barks, and somebody curses it into silence.
+#RACES
+human elf orc goblin hobgoblin dog kobold
+#KINDS
+bandit brigand thief robber outlaw thug hoodlum gang bruiser vandal punk gangster
+raider pirate bucaneer swashbuckler assassin smuggler mercenary rogue lookout
+cutthroat footpad hunter captain lieutenant pitbull warg sentry scout archer
+graverobber sailor midshipman mate warrior
+#NOT
+student royal palace imperial city cityguard sultan guild githyanki drow elven
+valley triton rainbow barbarian nomad bite saxon angle priest ice
+#BOSSES
+Mag Redhand|Queen of Thieves|She has robbed three kings and hanged two of the men they sent after her.
+Corvin Blackrook|the Bandit Lord|He took this hold from its last lord with a single knife and a hundred liars.
+Sly Tobiah|King of the Low Road|Every coin that crosses the hills pays him something, whether its owner knows it or not.
+Ironjaw Brask|the Ransom-Taker|His jaw is a hinge of black iron, and he says he lost the old one in an argument.
+#POSE
+lounging on a heap of stolen plunder
+#UNIQUES
+jessa one-eyed|One-Eyed Jessa|One-Eyed Jessa leans here, flipping a knife from hand to hand.|frenzy|$n's knives flash at $N in a blur of steel!
+pell gutter poisoner|Gutter Pell|Gutter Pell lurks here, wiping a stained blade on his sleeve.|spell:poison|$n flicks a stained blade, and $N reels from the poison!
+rolf big gaoler|Big Rolf the Gaoler|Big Rolf the Gaoler stands here, a jailer's chain wrapped around one fist.|spell:weaken|$n wraps a jailer's chain around $N and wrenches hard!
+#FEATURES
+entry|The foot of the hidden stair|The trapdoor you came through has been barred from above.
+stairs|A smugglers' stair going down|A narrow stair winds down to the deeper cellars of the hold.
+guard|A fortified gate|A heavy gate stands open on the bandit lord's own hall.
+boss|The bandit lord's hall|A throne made of a wagon seat stands on a heap of plunder at the far end.
+vault|A locked strongroom|An iron-bound chest sits here, the pick of the hold's stolen treasure.
+shrine|A forgotten shrine|A shrine of pale stone glows faintly behind the stolen crates (DUNGEON SHRINE).
+trap|A rigged corridor|Tripwires are strung low across the passage here; tread carefully.

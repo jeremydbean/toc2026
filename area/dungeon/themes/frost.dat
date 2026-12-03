@@ -39,22 +39,16 @@ wolf bear dragon giant dog troll snake undead
 ice frost polar glaze blizzard white whitish warg wolf bear cryohydra giant viper
 #NOT
 hornet snail rattlesnake leech zombie marsh hill rock snake manticore scorched swamp
-#BOSSNAME
-Hrimvald
-Vethra
-Old Rime
-Kaldr
-Yrsa
-Morrow
-#EPITHET
-the Frozen Jarl
-Keeper of the Long Winter
-the White Wolf-Mother
-Lord of Rime
-the Unthawed
-Heart of the Glacier
+#BOSSES
+Hrimvald|the Frozen Jarl|He led his war-band into the ice to wait out a winter, and the winter is not over.
+Vethra|the White Wolf-Mother|Every wolf in the Rimevault is her child, and every one of them is hungry.
+Kaldr|Lord of Rime|The cold does not hurt him; the cold is what he is made of now.
+Yrsa|Heart of the Glacier|She sleeps inside the ice and dreams the snow that buries Mahn-Tor.
 #POSE
 upon a throne of blue ice
+#UNIQUES
+rimefang white wolf|Rimefang|Rimefang paces here, a white wolf with frost crusted on its muzzle.|burst:frost|$n howls, and a blast of freezing wind fills the cave!
+hollow jarl thrain|Thrain the Hollow|Thrain the Hollow stands here, a frozen warrior with ice where his eyes were.|spell:chill_touch|$n lays an ice-cold hand on $N!
 #FEATURES
 entry|The foot of the ice stair|The ice stair you came down has frozen solid behind you.
 stairs|A frozen stair going down|Steps cut into the ice spiral down into deeper cold.

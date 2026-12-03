@@ -39,22 +39,16 @@ fish snake lizard saurian undead water_fowl horse
 triton eel shark squid crab kraken naga serpent scrag koalinth hopoacinth morkoth
 sirene lacedon septopus aboleth froghemoth tadhemoth frog leech whale seahorse
 sea ixitxachitl captain
-#BOSSNAME
-Nereth
-Vaskar
-Mother Brine
-Oszrel
-Ithra
-Corlagh
-#EPITHET
-the Drowned Prophet
-Voice of the Deep Tide
-the Sunken Queen
-Keeper of the Flooded Altar
-the Pale Leviathan
-Lord of the Black Water
+#BOSSES
+Nereth|the Drowned Prophet|He foretold the flood, and was the first one it took.
+Mother Brine|the Sunken Queen|She ruled the temple when it stood in the sun, and rules it still beneath the sea.
+Oszrel|Voice of the Deep Tide|It speaks with the voice of the sea, and the sea has never once been merciful.
+Corlagh|the Pale Leviathan|A thing of the deep water that came up through the flooded altar and stayed.
 #POSE
 upon a throne of coral and bone
+#UNIQUES
+choirmaster drowned|the Drowned Choirmaster|The Drowned Choirmaster stands here, still conducting a choir long gone.|spell:weaken|$n sings a drowning hymn, and $N's limbs grow heavy as wet sand!
+barnacle old crab|Old Barnacle|Old Barnacle sits here, a crab as wide as a cart and crusted with shells.|drain|$n drags $N under the black water!
 #FEATURES
 entry|The foot of the flooded stair|The stair you came down has vanished under black water behind you.
 stairs|A stair going down|Worn steps lead down into deeper, colder water.

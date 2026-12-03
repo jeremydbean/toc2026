@@ -8,8 +8,16 @@
 # #KINDS     and of those, only a look whose name has one of these words
 #            ("the skeleton", never "a tall tree"); none: any of the races
 # #NOT       and never a look whose name has one of these words
-# #BOSSNAME  the boss's name, and #EPITHET what follows it
+# #BOSSES    the bosses a run may meet, name|epithet|flavour: the boss is
+#            "<name> <epithet>", told by its flavour when its floor is made
+#            (an older file may have #BOSSNAME and #EPITHET instead)
 # #POSE      how the boss waits ("Morthal waits here, upon a throne of bone.")
+# #UNIQUES   named creatures a floor may hold now and then, never twice in a
+#            run, words|short|long|ability|line: the words it answers to,
+#            its name, how it stands in a room, its signature (spell:<name>,
+#            burst:<fire|frost|acid|gas|lightning>, drain or frenzy; see
+#            src/dungeon_rules.h) and what the room sees then ($n it, $N
+#            its foe)
 # #FEATURES  kind|title|the sentence that ends the room's description
 #            kinds: entry stairs boss guard vault shrine trap
 #NAMES
@@ -49,22 +57,17 @@ undead vampire bat centipede
 #KINDS
 skeleton skeletal zombie ghoul wight wraith ghost spectre shadow mummy lich
 banshee apparition lacedon vampire knight soul bat spider rat centipede crawler
-#BOSSNAME
-Morthal
-Vessiane
-Old Grieve
-Corran Ashfell
-Ilsabet
-Dunmarrow
-#EPITHET
-the Hollow King
-the Last Mourner
-Keeper of the Drowned
-the Bone Abbess
-Lord of the Low Vaults
-the Unburied
+#BOSSES
+Morthal|the Hollow King|A king who would not be buried, he still keeps his court among the bones.
+Vessiane|the Last Mourner|She wept at every funeral in the barrow until the weeping was all that was left of her.
+Corran Ashfell|Lord of the Low Vaults|He sealed himself in with his treasure, and found too late that he could not die.
+Ilsabet|the Bone Abbess|Her order prayed over the dead; she taught the dead to answer.
+Dunmarrow|the Unburied|No grave would hold him, so he made the whole crypt his own.
 #POSE
 upon a throne of bone
+#UNIQUES
+mordaunt sexton|Sexton Mordaunt|Sexton Mordaunt leans here on a grave-spade, humming a funeral hymn.|spell:weaken|$n's grave-cold hand closes on $N, and the strength drains out of $N!
+weeping bride|the Weeping Bride|The Weeping Bride drifts here in a rotted wedding gown, sobbing softly.|drain|$n embraces $N and draws the warmth out of $N!
 #FEATURES
 entry|The foot of the stair|The stair you came down is gone behind you; only stone remains.
 stairs|A stair going down|A narrow stair winds down into deeper dark.

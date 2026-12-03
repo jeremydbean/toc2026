@@ -103,6 +103,7 @@ set(SRC_FILES
     src/dungeon_hold.c
     src/dungeon_gmcp.c
     src/dungeon_autotune.c
+    src/dungeon_unique.c
     src/fate.c
     src/lfg.c
     src/abilities.c

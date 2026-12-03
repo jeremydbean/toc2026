@@ -1,0 +1,62 @@
+# The forge theme (five more themes, after phase 2a): a dwarven forge-hold
+# whose fires never went out. The format is crypt.dat's; #BOSSES and
+# #UNIQUES are described there.
+#NAMES
+The Deepforge of Khazrun
+Halls of the Iron Oath
+The Anvil Deeps
+The Molten Holds
+The Forgotten Foundry
+#OPEN
+A hall of cold anvils
+A soot-blackened gallery
+A cart-track tunnel
+A chamber of silent bellows
+A quenching hall
+A narrow ore chute
+A collapsed smelting room
+A forge-lit corridor
+A hall of broken moulds
+A gallery of iron statues
+A furnace-warm passage
+A storeroom of rusted ingots
+#DETAIL
+Rows of anvils stand in the gloom, every one worn into a shallow bowl.
+The air is hot and dry and tastes of iron and old coal smoke.
+Runes of oath and warning are cut deep into the stone above the doors.
+Rails for ore carts run along the floor and vanish into the dark.
+A great chain hangs from the ceiling, its hook big enough to lift a wagon.
+Slag has run and set in black glassy puddles across the floor.
+Somewhere far off a hammer rings, slow and steady, though no one is there.
+Bellows the size of a house sag against the wall, their leather cracked.
+Heat breathes up through grates in the floor from fires far below.
+Half-finished armour hangs on racks, waiting for hands that never came back.
+Statues of bearded smiths stand guard in alcoves, hammers raised.
+Coal dust lies thick on every ledge, printed with heavy boots.
+#RACES
+dwarf giant human modron hobbit
+#KINDS
+dwarf dwarven duergar miner smith blacksmith metalurgist golem elemental gnome
+iron magma slag cinder soot gargoyle scorched schlepper
+#NOT
+youth nanny brat unwanted doctor prince prisoner merchant mayor smurf vampire
+mage gossip white mist air ghostly maker magician gateguard
+#BOSSES
+Ulfgar|the Forge-Thane|He swore to keep the fires lit until the mountain's end, and has outlived everyone who heard the oath.
+Brannoc Ironbeard|the Last Deep Smith|His hammer has not stopped in three hundred years; it rings in time with his heart.
+Kessa Coalheart|the Furnace Queen|She fed the great furnace with her own fire, and now it will not let her go.
+Mother Slag|the Unfinished Golem|Poured from slag and broken oaths by smiths who did not live to finish her.
+#POSE
+before an anvil the size of an altar
+#UNIQUES
+clangor runaway golem|Clangor the Runaway|Clangor the Runaway stomps here, steam hissing from the joints of its iron body.|frenzy|$n whirls its iron arms in a furious, clattering storm!
+hrodna smelter|Smelter Hrodna|Smelter Hrodna stands here with a ladle of glowing iron.|burst:fire|$n hurls a ladle of molten iron across the hall!
+pim gearwright gnome|Gearwright Pim|Gearwright Pim tinkers here with a crackling brass contraption.|spell:lightning_bolt|$n throws a sparking contraption at $N!
+#FEATURES
+entry|The foot of the forge stair|The stair you came down has been sealed by a fallen iron door.
+stairs|A cart ramp going down|A steep cart ramp runs down into deeper heat and the glow of coals.
+guard|A great foundry hall|Past the cooling troughs a pair of iron doors stands open on a red-lit chamber.
+boss|The great forge|A furnace roars at the far end of the hall, and before it stands an anvil like an altar.
+vault|A sealed strongroom|An iron-bound chest sits here, stamped with a smith's mark.
+shrine|A smiths' shrine|A shrine of pale stone glows faintly among the soot (DUNGEON SHRINE).
+trap|A slag-run corridor|Molten slag still seeps through cracks in the floor here; tread carefully.

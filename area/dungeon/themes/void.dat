@@ -1,0 +1,63 @@
+# The void theme (five more themes, after phase 2a): a place under the
+# world where the stars went out, and what came in through the gap. The
+# format is crypt.dat's; #BOSSES and #UNIQUES are described there.
+#NAMES
+The Hollow Between
+The Unlit Expanse
+Where the Stars Went Out
+The Starless Reach
+The Rift Below
+#OPEN
+A floating causeway of black stone
+A chamber with no walls
+A shard of drifting rock
+A gallery of frozen light
+A hall of upside-down pillars
+A narrow bridge over nothing
+A room that folds in on itself
+A pocket of whispering dark
+A cavern lit by dead stars
+A spiral of hanging stones
+A chamber of silent bells
+A corridor that goes on too long
+#DETAIL
+Beyond the edge of the floor there is nothing at all, not even darkness.
+Faint, dying stars drift past far below, too slow to watch.
+Sound comes a moment late, as if the air must think about carrying it.
+The stone underfoot is cold and smooth, and holds no reflection.
+Your shadow stretches the wrong way, toward nothing.
+Something vast moves in the black beyond the edge, and is gone.
+Shards of rock hang in the air, turning slowly, never falling.
+A whisper repeats your last words back to you, slightly wrong.
+Light bends around the corners of the room and pools on the ceiling.
+The air tastes of metal and of nothing, both at once.
+Pale lines of frost trace patterns no hand made on every surface.
+Gravity leans a little to one side, then rights itself.
+#RACES
+undead human modron orc elf dragon horse
+#KINDS
+shadow wraith spectre nightmare mindflayer githyanki githzerai gish stalker hag
+soulless soul daemon hezrou glabrezu vrock imp lich demon gaunt apparition
+ethereal nebula star slayer tentacle insubstantial death guardian
+#NOT
+forest swamp blizzard slag ash ice little smokey elemental crimson dark knight
+gatekeeper red enslaved mist marsh beast holy cinder
+#BOSSES
+Nyzhal|the Unborn Star|It should have been a sun. It fell into the gap instead, and learned to hunger.
+Vael|the Eye Between Worlds|It has watched every world through the cracks beneath them, and found them all wanting.
+Xoth|Hunger at the Edge|Nobody knows what Xoth was before it began to eat the light.
+Sereth Unmade|the Last Astronomer|He stared too long into the gaps between the stars, and they stared back and took him.
+#POSE
+hanging over a pit of starless black
+#UNIQUES
+whispering absence|the Whispering Absence|The Whispering Absence hangs here, a hole in the shape of a man.|spell:dispel_magic|$n opens like a wound in the air, and $N's protections unravel!
+seraphel gaunt|Gaunt Seraphel|Gaunt Seraphel drifts here, thin as a shadow at noon.|drain|$n feeds on the light around $N, and $N grows pale!
+starless choir|the Starless Choir|The Starless Choir circles here, a ring of pale and singing faces.|burst:frost|$n sings a note of absolute cold, and frost races across the chamber!
+#FEATURES
+entry|The edge of the rift|The way you came is gone; there is only the drop into black.
+stairs|A stair of floating stones|Stepping stones hang in the dark, leading down into a deeper nothing.
+guard|A threshold of broken light|Beyond a ring of cold light lies a chamber where the dark is thickest.
+boss|The heart of the rift|A pit of perfect black opens at the far end, and something waits above it.
+vault|A sealed starvault|An iron-bound chest hangs here in the dark, anchored by chains to nothing.
+shrine|A forgotten shrine|A shrine of pale stone glows here, the only steady light (DUNGEON SHRINE).
+trap|A crumbling causeway|The stones here crumble into the void at a touch; tread carefully.

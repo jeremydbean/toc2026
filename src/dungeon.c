@@ -47,6 +47,7 @@
 #include "dungeon_portal.h" /* phase 3b: the town portal, the Oracle (hooks at the end) */
 #include "dungeon_autotune.h" /* phase 4: the auto-balancer (its hook below RELOAD) */
 #include "dungeon_hold.h"   /* deploys wait for runs: START/JOIN refused while one is pending */
+#include "dungeon_unique.h"   /* five more themes: named uniques (the block at the end) */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -130,6 +131,14 @@ typedef struct dungeon_run
     int    boss_rounds;                     /* rounds the boss has fought */
     int    boss_hp_seen;                    /* its hit points at the last round */
     int    mobs;                            /* creatures made, for the mob rows */
+    /* Five more themes: the boss's #BOSSES entry (-1: an older theme's
+       #BOSSNAME and #EPITHET), and the named uniques met -- which entries
+       (a bit each), how many, each floor's (its entry + 1, 0 for none) and
+       the rounds it has fought. */
+    int    boss_entry;
+    uint32_t unique_seen;
+    int    unique_count;
+    int    unique_on[DUNGEON_MAX_FLOORS], unique_rounds[DUNGEON_MAX_FLOORS];
     DUNGEON_TUNING tune;
     uint32_t tune_hash, over_hash;
     char   tune_version[DTUNE_TOKEN + 16], over_version[DTUNE_TOKEN];
@@ -183,6 +192,15 @@ static const DUNGEON_THEME *dungeon_run_theme( const DUNGEON_RUN *run )
 {
     return &dungeon_themes[run->theme >= 0 && run->theme < dungeon_ntheme ? run->theme : 0];
 }
+
+/* Five more themes: the boss's flavour, a floor's named unique, the theme
+   row (the block at the end of the file). */
+static void dungeon_boss_flavour ( DUNGEON_RUN *run, CHAR_DATA *mob, const MOB_INDEX_DATA *look );
+static void dungeon_unique_place ( DUNGEON_RUN *run, int f, int foe, const int *eligible,
+                                   int neligible, int party, double gear );
+static bool dungeon_unique_round ( CHAR_DATA *ch );
+static void dungeon_unique_stat  ( CHAR_DATA *ch, DUNGEON_RUN *run, int f );
+static void dungeon_theme_row    ( DUNGEON_RUN *run );
 
 
 /* ============================================================ helpers */
@@ -840,6 +858,7 @@ static bool dungeon_theme_add( const char *key, const char *text )
         return false;
     }
     toc_strlcpy( th->key, key, sizeof(th->key) );
+    dungeon_unique_check( th->key, &th->text );    /* five more themes: spells known */
     dungeon_ntheme++;
     return true;
 }
@@ -1302,12 +1321,17 @@ static const char *dungeon_milli( char *buf, size_t size, double v )
     return buf;
 }
 
+/* Five more themes: the named unique the next dungeon_mob_new makes (a
+   guardian made from its own template, in its own words), or NULL. */
+static const DUNIQUE *dungeon_mob_unique;
+
 static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
                                    MOB_INDEX_DATA *look, ROOM_INDEX_DATA *room,
                                    int party, double gear )
 {
     const DUNGEON_TUNING *tu = &run->tune;
-    int vnum = role == DROLE_BOSS ? MOB_VNUM_DUNGEON_BOSS
+    int vnum = dungeon_mob_unique != NULL ? MOB_VNUM_DUNGEON_UNIQUE   /* five more themes */
+             : role == DROLE_BOSS ? MOB_VNUM_DUNGEON_BOSS
              : role == DROLE_MINI ? MOB_VNUM_DUNGEON_MINI : MOB_VNUM_DUNGEON_TRASH;
     MOB_INDEX_DATA *tmpl = get_mob_index( vnum );
     CHAR_DATA *mob;
@@ -1343,6 +1367,14 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
                                      : "upon a throne of bone" );
             mob->long_descr = str_dup( buf );
         }
+        else if ( vnum == MOB_VNUM_DUNGEON_UNIQUE )
+        {
+            /* Five more themes: a named unique's own words. */
+            mob->name = str_dup( "" );
+            mob->short_descr = str_dup( "" );
+            mob->long_descr = str_dup( "" );
+            dungeon_unique_dress( mob, dungeon_mob_unique );
+        }
         else if ( role == DROLE_MINI )
         {
             snprintf( buf, sizeof(buf), "guardian foe %s", look->player_name );
@@ -1361,6 +1393,8 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
             mob->long_descr = str_dup( look->long_descr );
         }
         mob->description = str_dup( look->description );
+        if ( role == DROLE_BOSS )
+            dungeon_boss_flavour( run, mob, look );     /* five more themes */
     }
 
     /* Strength set after creation, as the training dummy's is. Party
@@ -1410,7 +1444,8 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
 
         snprintf( fields, sizeof(fields), "id=%d floor=%d role=%s look=%d level=%d hp=%d dmg=%d "
                   "hp_mult=%s dmg_mult=%s affixes=%s", ++run->mobs, f + 1,
-                  role == DROLE_BOSS ? "boss" : role == DROLE_MINI ? "mini"
+                  vnum == MOB_VNUM_DUNGEON_UNIQUE ? "unique"      /* five more themes */
+                  : role == DROLE_BOSS ? "boss" : role == DROLE_MINI ? "mini"
                   : role == DROLE_ADD ? "add" : "trash",
                   look != NULL ? look->vnum : 0, level, mob->max_hit,
                   (int) ( n * 3.5 + mob->damage[DICE_BONUS] ),
@@ -1671,6 +1706,9 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         if ( mini == NULL )
             fl->mini_dead = true;
     }
+    /* Five more themes: now and then a named unique (its own stream, so
+       nothing above or below draws differently). */
+    dungeon_unique_place( run, f, foe, eligible, neligible, party, gear );
     if ( last )
     {
         MOB_INDEX_DATA *look = dungeon_pool_pick( th, &r, foe );
@@ -1688,6 +1726,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
                       dungeon_affix_text( run, false, aff, sizeof(aff) ) );
             dungeon_to_party( run, line );
         }
+        dungeon_boss_flavour( run, NULL, NULL );    /* five more themes: told */
         snprintf( line, sizeof(line), "level=%d affixes=%s", foe,
                   dungeon_affix_text( run, true, aff, sizeof(aff) ) );
         dungeon_log_event( run->id, "boss-affixes", line );
@@ -2178,6 +2217,12 @@ static void dungeon_complete( DUNGEON_RUN *run )
                 { "frost", ACHIEVEMENT_EVENT_DUNGEON_THEME_FROST },
                 { "ember", ACHIEVEMENT_EVENT_DUNGEON_THEME_EMBER },
                 { "drowned", ACHIEVEMENT_EVENT_DUNGEON_THEME_DROWNED },
+                /* Five more themes. */
+                { "fungal", ACHIEVEMENT_EVENT_DUNGEON_THEME_FUNGAL },
+                { "forge", ACHIEVEMENT_EVENT_DUNGEON_THEME_FORGE },
+                { "jungle", ACHIEVEMENT_EVENT_DUNGEON_THEME_JUNGLE },
+                { "bandit", ACHIEVEMENT_EVENT_DUNGEON_THEME_BANDIT },
+                { "void", ACHIEVEMENT_EVENT_DUNGEON_THEME_VOID },
             };
             size_t t;
 
@@ -2394,7 +2439,8 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
             char fields[160];
 
             snprintf( fields, sizeof(fields), "floor=%d role=%s level=%d hp=%d killer=%d",
-                      f + 1, role == DROLE_BOSS ? "boss" : role == DROLE_MINI ? "mini"
+                      f + 1, dungeon_unique_mob( victim ) ? "unique"    /* five more themes */
+                      : role == DROLE_BOSS ? "boss" : role == DROLE_MINI ? "mini"
                       : role == DROLE_ADD ? "add" : "trash",
                       victim->level, victim->max_hit,
                       receiver != NULL && receiver->pcdata != NULL && !is_staff( receiver )
@@ -2417,6 +2463,8 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
         fl->trash_dead++;
         break;
     case DROLE_MINI:
+        if ( dungeon_unique_mob( victim ) )
+            break;          /* five more themes: a unique holds nothing shut */
         fl->mini_dead = true;
         if ( f < run->floors - 1 && !fl->stairs_open && fl->made && !fl->freed )
         {
@@ -2658,7 +2706,8 @@ void dungeon_update( void )
                     &&   DTAG_ID( rch->dungeon_tag ) == run->id
                     &&   DTAG_FLOOR( rch->dungeon_tag ) == run->current )
                     {
-                        if ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_MINI )
+                        if ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_MINI
+                        &&   !dungeon_unique_mob( rch ) )   /* five more themes */
                             mini = true;
                         if ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_BOSS )
                             boss = true;
@@ -2899,9 +2948,10 @@ static DUNGEON_RUN *dungeon_new_run( bool test, int level, bool hard )
                 drng_seed( &r, run->seed, DRNG_ENEMIES, 999 );
                 snprintf( run->name, sizeof(run->name), "%s",
                           tt->names.s[drng_range( &r, 0, tt->names.n - 1 )] );
-                snprintf( run->boss_name, sizeof(run->boss_name), "%s %s",
-                          tt->bossname.s[drng_range( &r, 0, tt->bossname.n - 1 )],
-                          tt->epithet.s[drng_range( &r, 0, tt->epithet.n - 1 )] );
+                /* Five more themes: from #BOSSES, or an older theme's
+                   #BOSSNAME and #EPITHET (dtheme_boss_pick). */
+                run->boss_entry = dtheme_boss_pick( tt, &r, run->boss_name,
+                                                    sizeof(run->boss_name) );
             }
             return run;
         }
@@ -3055,6 +3105,7 @@ static void dungeon_start( CHAR_DATA *ch, bool test, int test_level, bool hard )
         dungeon_log_party_gear( run, dungeon_party_gear( run ), detail, sizeof(detail) );
         dungeon_log_event( run->id, "run", detail );
     }
+    dungeon_theme_row( run );   /* five more themes: the theme row */
     dungeon_journal_save();
 }
 
@@ -3450,6 +3501,7 @@ static void dungeon_stat( CHAR_DATA *ch, DUNGEON_RUN *run )
                   fl->cleared ? ", cleared" : "", fl->boss_dead ? ", boss dead" : "",
                   fl->freed ? ", freed" : "" );
         send_to_char( buf, ch );
+        dungeon_unique_stat( ch, run, f );      /* five more themes */
         /* Each vault, and the room and way its iron door is reached by. */
         for ( i = 0; i < fl->layout.count && !fl->freed; i++ )
         {
@@ -3834,8 +3886,10 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
             for ( k = 0; row != NULL && k + 1 < row->ntok; k += 2 )
                 if ( !strcmp( row->tok[k], dungeon_themes[i].key ) )
                     weight = row->tok[k + 1];
-            snprintf( buf, sizeof(buf), "  %-10.15s %3d looks, weight %s%s\n\r", dungeon_themes[i].key,
-                      dungeon_themes[i].pool_n, weight,
+            snprintf( buf, sizeof(buf), "  %-10.15s %3d looks, weight %s, %d bosses, %d uniques%s\n\r",
+                      dungeon_themes[i].key, dungeon_themes[i].pool_n, weight,
+                      dungeon_themes[i].text.bosses.n > 0 ? dungeon_themes[i].text.bosses.n : 1,
+                      dungeon_themes[i].text.uniques.n,
                       dungeon_pending_theme == i ? " (the next run)" : "" );
             send_to_char( buf, ch );
         }
@@ -4074,6 +4128,8 @@ void dungeon_boss_round( CHAR_DATA *ch )
     CHAR_DATA *victim;
     int f;
 
+    if ( dungeon_unique_round( ch ) )
+        return;             /* five more themes: a unique's signature */
     if ( run == NULL || ( victim = ch->fighting ) == NULL || ( room = ch->in_room ) == NULL
     ||   victim->in_room != room || ch->position <= POS_STUNNED )
         return;
@@ -4489,4 +4545,194 @@ void dungeon_oracle_state( CHAR_DATA *ch, char *out, size_t size )
         toc_strlcat( out, part, size );
     }
     toc_strlcat( out, ";", size );
+}
+
+/* ================================ five more themes: bosses and uniques */
+
+/*
+ * The run's side of the named uniques (dungeon_unique.c dresses one and
+ * acts for it) and of the #BOSSES flavour. A floor's unique is drawn when
+ * the floor is made (dunique_roll, its own stream: the floor's layout and
+ * creatures draw as before), stands in a room of the floor at the floor's
+ * level, and is a guardian to everything that counts -- strength, a
+ * mini-boss roll for every member inside, a guardian's experience --
+ * except that it holds nothing shut. Rows: `theme` at the start, `unique`
+ * when one is placed, `unique-ability` each time its signature is used,
+ * and its `kill` row says role=unique.
+ */
+
+/* A row value with no spaces ("The_Sporewarren"). */
+static void dungeon_row_word( char *out, size_t size, const char *text )
+{
+    size_t i;
+
+    for ( i = 0; text[i] != '\0' && i + 1 < size; i++ )
+        out[i] = text[i] == ' ' || text[i] == '\t' ? '_' : text[i];
+    out[i] = '\0';
+}
+
+/* The unique floor f holds (its entry), split; false for none. */
+static bool dungeon_unique_of( const DUNGEON_RUN *run, int f, DUNIQUE *u )
+{
+    const DTHEME_TEXT *tt = &dungeon_run_theme( run )->text;
+    int entry = f >= 0 && f < DUNGEON_MAX_FLOORS ? run->unique_on[f] - 1 : -1;
+    char err[160];
+
+    return entry >= 0 && entry < tt->uniques.n && dunique_split( tt->uniques.s[entry], u, err,
+                                                                  sizeof(err) );
+}
+
+/* "spell:faerie_fire", "burst:frost", "drain", "frenzy". */
+static const char *dungeon_unique_ability( const DUNIQUE *u, char *buf, size_t size )
+{
+    char arg[sizeof(u->arg)];
+
+    dungeon_row_word( arg, sizeof(arg), u->arg );
+    snprintf( buf, size, "%s%s", u->kind == DUNIQUE_SPELL ? "spell:" : u->kind == DUNIQUE_BURST
+              ? "burst:" : u->kind == DUNIQUE_DRAIN ? "drain" : "frenzy",
+              u->kind == DUNIQUE_SPELL || u->kind == DUNIQUE_BURST ? arg : "" );
+    return buf;
+}
+
+/* The boss's #BOSSES flavour: with mob, leading its description; without,
+   told to the party as its floor is made. Nothing for an older theme's. */
+static void dungeon_boss_flavour( DUNGEON_RUN *run, CHAR_DATA *mob, const MOB_INDEX_DATA *look )
+{
+    const DTHEME_TEXT *tt = &dungeon_run_theme( run )->text;
+    char name[DTHEME_BOSS_NAME], flavour[DTHEME_FLAVOUR], buf[MAX_STRING_LENGTH];
+
+    if ( run->boss_entry < 0 || run->boss_entry >= tt->bosses.n
+    ||   !dtheme_boss_split( tt->bosses.s[run->boss_entry], name, sizeof(name), flavour,
+                             sizeof(flavour) ) )
+        return;
+    if ( mob == NULL )
+    {
+        snprintf( buf, sizeof(buf), "{0B%s: %s{00\n\r", run->boss_name, flavour );
+        dungeon_to_party( run, buf );
+        return;
+    }
+    {
+        char wrapped[600];
+
+        dungeon_wrap( wrapped, sizeof(wrapped), flavour );
+        snprintf( buf, sizeof(buf), "%s\n\r%s", wrapped,
+                  look != NULL && look->description != NULL ? look->description : "" );
+        free_string( mob->description );
+        mob->description = str_dup( buf );
+    }
+}
+
+static void dungeon_unique_place( DUNGEON_RUN *run, int f, int foe, const int *eligible,
+                                  int neligible, int party, double gear )
+{
+    const DUNGEON_THEME *th = dungeon_run_theme( run );
+    const DUNGEON_TUNING *tu = &run->tune;
+    DUNGEON_FLOOR *fl;
+    CHAR_DATA *mob;
+    DUNIQUE u;
+    DRNG r;
+    char err[160], key[64], ability[48], fields[400], line[300];
+    int at, pick;
+
+    if ( f < 0 || f >= DUNGEON_MAX_FLOORS || neligible <= 0 )
+        return;
+    fl = &run->floor[f];
+    pick = dunique_roll( run->seed, f, tu->unique_chance, tu->unique_max, run->unique_count,
+                         run->unique_seen, th->text.uniques.n, neligible, &at );
+    if ( pick < 0 || at < 0 || at >= neligible
+    ||   !dunique_split( th->text.uniques.s[pick], &u, err, sizeof(err) ) )
+        return;
+    /* Counted whether or not it could be made: never the same one twice. */
+    run->unique_seen |= 1u << pick;
+    run->unique_count++;
+    drng_seed( &r, run->seed, DRNG_UNIQUE, (uint32_t) ( 100 + f ) );
+    dungeon_mob_unique = &u;
+    mob = dungeon_mob_new( run, f, DROLE_MINI, foe, dungeon_pool_pick( th, &r, foe ),
+                           fl->room[eligible[at]], party, gear );
+    dungeon_mob_unique = NULL;
+    if ( mob == NULL )
+        return;
+    run->unique_on[f] = pick + 1;
+    run->unique_rounds[f] = 0;
+    snprintf( line, sizeof(line), "{0RSomething rare walks this floor: %s.{00\n\r", u.shortd );
+    dungeon_to_party( run, line );
+    dungeon_row_word( key, sizeof(key), u.words );
+    snprintf( fields, sizeof(fields), "floor=%d entry=%d key=%s ability=%s level=%d hp=%d room=%d "
+              "met=%d", f + 1, pick, key, dungeon_unique_ability( &u, ability, sizeof(ability) ),
+              mob->level, mob->max_hit, fl->room[eligible[at]]->vnum, run->unique_count );
+    dungeon_log_event( run->id, "unique", fields );
+}
+
+/* Each round of a unique's fight (dungeon_boss_round asks first): its
+   signature every `uniques every` rounds. True for any unique. */
+static bool dungeon_unique_round( CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run;
+    DUNIQUE u;
+    int f, n, amount, rounds;
+    char fields[240], key[64], ability[48];
+
+    if ( !dungeon_unique_mob( ch ) )
+        return false;
+    if ( ch->dungeon_tag == 0 || ch->fighting == NULL
+    ||   ( run = dungeon_run_by_id( DTAG_ID( ch->dungeon_tag ) ) ) == NULL
+    ||   ( f = DTAG_FLOOR( ch->dungeon_tag ) ) >= DUNGEON_MAX_FLOORS
+    ||   !dungeon_unique_of( run, f, &u ) )
+        return true;
+    rounds = ++run->unique_rounds[f];
+    if ( rounds % UMAX( 1, run->tune.unique_every ) != 0
+    ||   !dungeon_unique_use( ch, &u, &run->tune, &n, &amount ) )
+        return true;
+    /* ch may be gone now: only the run and the copy are used. */
+    dungeon_row_word( key, sizeof(key), u.words );
+    snprintf( fields, sizeof(fields), "floor=%d key=%s ability=%s round=%d n=%d amount=%d", f + 1,
+              key, dungeon_unique_ability( &u, ability, sizeof(ability) ), rounds, n, amount );
+    dungeon_log_event( run->id, "unique-ability", fields );
+    return true;
+}
+
+/* DUNGEON STAT's line for a floor's unique: where it stands, or slain. */
+static void dungeon_unique_stat( CHAR_DATA *ch, DUNGEON_RUN *run, int f )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    DUNIQUE u;
+    char buf[300], ability[48];
+    int at = 0, i;
+
+    if ( !dungeon_unique_of( run, f, &u ) )
+        return;
+    for ( i = 0; i < fl->layout.count && !fl->freed && at == 0; i++ )
+    {
+        CHAR_DATA *rch;
+
+        for ( rch = fl->room[i]->people; rch != NULL; rch = rch->next_in_room )
+            if ( dungeon_unique_mob( rch ) && rch->dungeon_tag != 0
+            &&   DTAG_ID( rch->dungeon_tag ) == run->id && DTAG_FLOOR( rch->dungeon_tag ) == f )
+            {
+                at = fl->room[i]->vnum;
+                break;
+            }
+    }
+    if ( at > 0 )
+        snprintf( buf, sizeof(buf), "    Unique: %s (%s) in room %d, %d round%s fought\n\r",
+                  u.shortd, dungeon_unique_ability( &u, ability, sizeof(ability) ), at,
+                  run->unique_rounds[f], run->unique_rounds[f] == 1 ? "" : "s" );
+    else
+        snprintf( buf, sizeof(buf), "    Unique: %s (%s), slain or gone\n\r", u.shortd,
+                  dungeon_unique_ability( &u, ability, sizeof(ability) ) );
+    send_to_char( buf, ch );
+}
+
+/* The run's theme row: which, its name, its boss and what the theme holds. */
+static void dungeon_theme_row( DUNGEON_RUN *run )
+{
+    const DUNGEON_THEME *th = dungeon_run_theme( run );
+    char name[80], boss[80], fields[400];
+
+    dungeon_row_word( name, sizeof(name), run->name );
+    dungeon_row_word( boss, sizeof(boss), run->boss_name );
+    snprintf( fields, sizeof(fields), "theme=%.15s name=%s boss=%s boss_entry=%d bosses=%d "
+              "uniques=%d looks=%d", th->key, name, boss, run->boss_entry, th->text.bosses.n,
+              th->text.uniques.n, th->pool_n );
+    dungeon_log_event( run->id, "theme", fields );
 }
