@@ -171,7 +171,11 @@ class LiveTests(unittest.TestCase):
         with LiveMud(clock="freeze", extra_env=ENV) as mud:
             make(mud, "Zdmstaff", Levl=70, Room=HALL)
             make(mud, "Zdmbare", Levl=70, Room=HALL)
-            make(mud, "Zdmmort", Levl=12, Room=HALL)
+            # Hit points to walk through the floor's trapped corridors:
+            # a fresh file's 20 came down to 5 in three steps (a sweep of
+            # 240 seeds), and a stunned mortal takes no step.
+            make(mud, "Zdmmort", Levl=12, Room=HALL,
+                 HMV="200 200 100 100 100 100", HMVP="200 100 100")
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as bare, \
                     mud.connect(timeout=120) as mort:
                 # The mortal's client asks for the maps; the second staff's
@@ -219,8 +223,21 @@ class LiveTests(unittest.TestCase):
                 self.assertNotEqual(info[-1]["area"], area, "Room.Info's area stays the game's")
 
                 # Staff clear the trash (the guardian stays) so the walk is quiet.
+                # CLEAR leaves a floor's named unique standing, and it is
+                # aggressive: aggr_update runs on the wall clock even with
+                # the test clock frozen, so a mortal standing in its room
+                # was jumped about half the time before the next step ("No
+                # way! You are still fighting!"; CI 47038494405, and seed 81's
+                # Weeping Bride on room 40002 every time with a pause). Staff
+                # slay it too.
                 staff.sync(f"goto {f1['entry']}")
                 staff.must("dungeon clear", "slain")
+                unique = re.search(r"Unique: .* in room (\d+)",
+                                   staff.must(f"dungeon stat {run}", "Run #"))
+                if unique:
+                    staff.sync(f"goto {unique.group(1)}")
+                    staff.sync("slay unique")
+                    self.assertIn("slain or gone", staff.must(f"dungeon stat {run}", "Run #"))
                 staff.sync(f"goto {HALL}")
 
                 # Each step reveals the room entered, with its exits.
