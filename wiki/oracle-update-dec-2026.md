@@ -29,7 +29,8 @@ WHATSNEW) brought:
   their own bosses and named uniques, boss affixes, the jeweler's COMBINE,
   SALVAGE and shop, Mudlet floor maps, the tattered dungeon map, the dungeon
   herald and the town portal (DUNGEON PORTAL) came after, then Nightmare
-  tiers below Hard mode and the dungeon leaderboards (DUNGEON TOP).
+  tiers below Hard mode and the dungeon leaderboards (DUNGEON TOP), item sets
+  (HELP SETS) and theme mastery (MASTERY).
 
 At each login a box announces the update until you type UPDATE CLEAR (or
 UPDATE OK). UPDATE alone shows the summary page; CHANGES lists recent changes.
@@ -697,7 +698,8 @@ website's Dungeon records page shows the same boards without names.
 
 ## Dungeons: themes and boss affixes, what this boss does
 
-Each run is one of ten themes, drawn at random: a crypt, a cave, the frozen
+There are ten dungeon themes, and each run is one of them, drawn at random:
+a crypt, a cave, the frozen
 deep under Mahn-Tor (frost), the ember deep under the Ashen Wastes (ember), a
 drowned temple, fungal caverns under the drow's mushroom forest (fungal), a
 dwarven forge-hold (forge), a jungle temple of a serpent cult (jungle), a
@@ -886,6 +888,49 @@ Picking up a piece you could wear says at once whether it is an upgrade. LOOK
 shows its card. COMPARE UPGRADES [slot] still finds the best world gear for
 you.
 
+## Dungeon item sets: set pieces, set bonuses and where they drop
+
+Each kind of dungeon has two item sets: one for warriors, thieves and monks
+and one for mages, clerics and necromancers. Crypt: the Gravewarden's Vigil
+and Raiment of the Ossuary. Cave: the Deepdelver's Harness and the
+Mossbinder's Wraps. Frozen deep: the Rimeguard's Panoply and the Hoarfrost
+Regalia. Ember deep: the Ashforged Plate and the Cinderweave Vestments.
+Drowned temple: the Tidecaller's Scales and the Pearlsong Raiment. Fungal
+caverns: the Sporewalker's Hide and the Bloomweaver's Mantle. Dwarven forge:
+the Oathbound Mail and the Runescribe's Regalia. Jungle temple: the
+Serpentfang Wraps and the Jade Coil Vestments. Bandit fortress: the Blackrook
+Leathers and the Redhand Cloaks. The void: the Starless Plate and the
+Voidsworn Shroud. A set has
+five or six pieces, one for each of its slots (no weapons or shields).
+
+A set piece is an epic or legendary found in a run of its kind: about 3 in 10
+epics and 4 in 10 legendaries made for your class there are set pieces, and a
+slot you do not hold yet comes up three times as often. Set pieces bind when
+you take them. Worn together they give bonuses at 2 pieces, at 4 and with the
+whole set: stats your class values, a power at 4 (seeing the hidden or the
+invisible, infravision or flying) and, for the whole set, a spell cast now and
+then in a fight. Taking a piece off takes its step away, and two copies of the
+same piece count once. Each set piece is a little weaker alone (it keeps back
+10% of the best piece for its slot), and the whole set gives that back: a full
+set with every socket filled is as strong as legendaries can be, never more.
+Lists show a set piece green, or [Set] with colour off, or (set) with
+SCREENREADER on; LOOK and COMPARE show the set, the pieces you wear and each
+step's bonuses, the active ones lit. Wearing a whole set earns All of a Piece.
+
+## Dungeon mastery of each kind: MASTERY, levels and titles
+
+Every dungeon run you complete adds to your mastery of its kind (crypt, cave,
+frost, ember, drowned, fungal, forge, jungle, bandit, void): 1 point for a Normal run, 2 for a Hard one (and a quarter more for each
+Nightmare tier: tier 4 gives 4), for each
+member there when the boss falls. MASTERY lists them. Ten levels, at 1, 3, 5,
+8, 11, 15, 19, 24, 29 and 35 points; each level is 0.5% more damage against
+that kind's creatures and 2% more drops from its ordinary creatures, inside
+that kind's runs only (5% and 20% at level 10). At level 10 MASTERY TITLE
+<kind> gives its title (the Cryptwarden, the Deepdelver, the Frostborn, the
+Emberheart, the Tidecaller, the Sporewarden, the Oathkeeper, the
+Serpent-Sworn, the Brigand-Bane or the Starless) and the achievement Master
+of the Deep.
+
 ## Dungeon achievements
 
 Into the Dark (complete a dungeon, 5 points); Regular Below, Deep Regular,
@@ -912,6 +957,9 @@ Chest (a mimic, 10) and Caught Red-Handed (the treasure runner, 15).
 Nightmare tiers and leaderboards: Waking Nightmare, Night Terrors and Dreamer
 of the Deep (beat Nightmare tier 1, 5 and 10 in time: 25, 50 and 75 points)
 and Top of the Board (hold first place on a DUNGEON TOP board, 30).
+
+Item sets and mastery: All of a Piece (a whole item set worn, 30) and Master
+of the Deep (a kind of dungeon mastered, 50).
 
 ## Dungeon Marks: how to earn them (MARKS)
 

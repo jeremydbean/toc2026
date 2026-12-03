@@ -41,6 +41,8 @@
 #include "dungeon_tiers.h"   /* nightmare tiers: dungeon_tier_quality */
 #include "dungeon_loot.h"
 #include "dungeon_map.h"     /* phase 3a: the tattered map is personal too */
+#include "dungeon_sets.h"    /* item sets: set pieces, their share, their card */
+#include "dungeon_mastery.h" /* theme mastery: more finds in a mastered theme */
 #include "db.h"
 #include "numparse.h"
 
@@ -217,6 +219,9 @@ static int          dl_nlegend;
 static int  dl_ctx_run, dl_ctx_floor;
 static char dl_ctx_where[64];
 static long long dl_serial_n;      /* the last serial given */
+/* Item sets (dungeon_sets.c): the percent of its ceiling the piece being
+   made keeps back for its set's bonuses, 0 for an ordinary piece. */
+static double dl_set_pct;
 
 /* ------------------------------------------------------------ reading */
 
@@ -1373,6 +1378,8 @@ bool dloot_socket_fits( OBJ_DATA *obj, int index, int id, const CHAR_DATA *ch, d
         dloot_socket_set( obj, index, old );
     }
     *pct = ceiling > 0.0 ? 100.0 * score / ceiling : 0.0;
+    /* Item sets: a set piece's share for its set's bonuses counts too. */
+    *pct += dungeon_set_reserve_pct( obj );
     return *pct <= dloot_top_share( quality ) + 1e-6;
 }
 
@@ -1875,13 +1882,14 @@ static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
         smin = quality >= DQUALITY_EPIC ? UMIN( 1, smax ) : 0;
         sockets = number_range( smin, UMAX( smin, smax ) );
     }
-    /* A full set must still leave the base a real share (30%). */
-    while ( sockets > 0 && c > 0.0 && hi - sockets * 100.0 * r / c < 30.0 )
+    /* A full set must still leave the base a real share (30%). A set
+       piece keeps back its set's share as well (dl_set_pct, item sets). */
+    while ( sockets > 0 && c > 0.0 && hi - sockets * 100.0 * r / c - dl_set_pct < 30.0 )
         sockets--;
     base_hi = hi - allowance[quality];
     base_lo = UMAX( 0.0, lo - allowance[quality] );
     gap = hi - base_hi;
-    shift = c > 0.0 ? UMAX( 0.0, sockets * 100.0 * r / c - gap ) : 0.0;
+    shift = c > 0.0 ? UMAX( 0.0, sockets * 100.0 * r / c + dl_set_pct - gap ) : 0.0;
     base_hi -= shift;
     base_lo = UMIN( UMAX( 25.0, base_lo - shift ), base_hi );
 
@@ -2124,13 +2132,17 @@ OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int qua
 {
     OBJ_DATA *obj;
     DL_MADE made;
-    int cls = dl_class_of( receiver );
+    int cls = dl_class_of( receiver ), aim, set, slot = -1;
+    const char *set_slot = NULL;
 
     dl_load();
     if ( quality < 0 )
     {
+        /* Theme mastery: more finds in a theme the receiver has mastered. */
         if ( source == DLOOT_TRASH
-        &&   number_range( 1, 10000 ) > (int) ( 100 * dl_field( "loot.trash", "chance", 0, 13.0 ) ) )
+        &&   number_range( 1, 10000 ) > (int) ( 100 * dl_field( "loot.trash", "chance", 0, 13.0 )
+                                                * dungeon_mastery_loot_factor( receiver,
+                                                                               dl_ctx_run ) ) )
             return NULL;
         quality = dl_roll_quality( source );
         /* No legendary below level 10 (the tier tables' note). */
@@ -2138,10 +2150,23 @@ OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int qua
             quality = DQUALITY_EPIC;
     }
     quality = URANGE( 0, quality, 5 );
-    obj = dl_make( dl_roll_aim( cls, quality ), dl_roll_level( level, quality ), quality, -1,
-                   false, receiver != NULL ? receiver->name : NULL, &made );
+    aim = dl_roll_aim( cls, quality );
+    /* Item sets (dungeon_sets.c): an epic or legendary from a run may be a
+       piece of a set of its theme for the finder's class, for a slot the
+       set has, keeping back the set's share of its ceiling. */
+    if ( ( set = dungeon_set_roll( receiver, aim, quality, dl_ctx_run, &set_slot,
+                                   &dl_set_pct ) ) > 0
+    &&   ( slot = dl_slot_named( set_slot ) ) < 0 )
+        set = 0;
+    if ( set <= 0 )
+        dl_set_pct = 0.0;
+    obj = dl_make( aim, dl_roll_level( level, quality ), quality, slot, false,
+                   receiver != NULL ? receiver->name : NULL, &made );
+    dl_set_pct = 0.0;
     if ( obj == NULL )
         return NULL;
+    if ( set > 0 )
+        dungeon_set_mark( obj, set, dl_ctx_run, receiver, source );
     /* Personal: a guardian's, a vault's or a boss's, and every bound tier. */
     if ( receiver != NULL && !IS_NPC(receiver)
     &&   ( source != DLOOT_TRASH || quality >= DQUALITY_EPIC ) )
@@ -2453,6 +2478,8 @@ bool dloot_card( CHAR_DATA *ch, OBJ_DATA *obj, bool reader )
         dl_card_line( ch, reader, "Bound", "to whoever took it; it never leaves them" );
     else if ( dloot_quality( obj ) >= DQUALITY_EPIC )
         dl_card_line( ch, reader, "Binds", "to whoever takes it" );
+    /* Item sets: the set, the pieces worn and its bonuses (dungeon_sets.c). */
+    dungeon_set_card( ch, obj, reader );
     return false;
 }
 
@@ -3117,4 +3144,72 @@ bool dungeon_loot_staff( CHAR_DATA *ch, const char *arg, char *argument )
         act( buf, ch, obj, NULL, TO_CHAR );
     }
     return true;
+}
+
+
+/* ------------------------------------------- item sets (dungeon_sets.c) */
+
+/* A set piece of a class, level and quality for a slot, keeping back
+   reserve_pct of its ceiling for its set's bonuses; NULL for a slot that
+   is no piece's or with the templates missing. dungeon_set_mark makes it
+   the set's. */
+OBJ_DATA *dloot_make_set_piece( int cls, int level, int quality, const char *slot,
+                                double reserve_pct, const char *finder )
+{
+    int s = slot != NULL ? dl_slot_named( slot ) : -1;
+    OBJ_DATA *obj;
+
+    if ( s < 0 || s == DS_WEAPON )
+        return NULL;
+    dl_load();
+    dl_set_pct = URANGE( 0.0, reserve_pct, 50.0 );
+    obj = dl_make( URANGE( 0, cls, MAX_CLASS - 1 ), level, URANGE( 0, quality, 5 ), s, false,
+                   finder, NULL );
+    dl_set_pct = 0.0;
+    return obj;
+}
+
+/* One affect's Gear Finder score for a class (a set bonus's). */
+double dloot_affect_score( int cls, int location, int modifier )
+{
+    return dl_affect_score( URANGE( 0, cls, MAX_CLASS - 1 ), location, modifier );
+}
+
+/* The slot a piece is worn in, by this file's names ("head"), or "". */
+const char *dloot_piece_slot_name( const OBJ_DATA *obj )
+{
+    int s = obj != NULL ? dl_piece_slot( obj ) : -1;
+
+    return s >= 0 && !dl_is_fist( obj ) ? dl_slot[s].name : "";
+}
+
+double dloot_slot_ceiling( int cls, const char *slot, int level )
+{
+    int s = slot != NULL ? dl_slot_named( slot ) : -1;
+
+    return s >= 0 ? dl_ceiling( cls, s, level ) : 0.0;
+}
+
+/* Every socket filled with the best stone of the best grade the piece's
+   level takes for the class (as LOOT CHECK fills them); its score then. */
+double dloot_fill_best_gems( OBJ_DATA *obj, int cls )
+{
+    double sig = 0.0, best = 0.0;
+
+    if ( obj == NULL )
+        return 0.0;
+    cls = URANGE( 0, cls, MAX_CLASS - 1 );
+    dl_full_set( obj, cls, obj->level, dl_gem_place( dl_piece_slot( obj ), dl_is_fist( obj ) ),
+                 &sig, &best, dloot_ceiling_for( obj, cls ) );
+    return dloot_score( obj, cls );
+}
+
+int dloot_class_named( const char *name )
+{
+    return name != NULL ? dl_class_named( name ) : -1;
+}
+
+const char *dloot_class_word( int cls )
+{
+    return dl_class_name[URANGE( 0, cls, MAX_CLASS - 1 )];
 }

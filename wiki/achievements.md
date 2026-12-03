@@ -5,7 +5,7 @@ the progression and collection model used by modern MMORPGs. Achievements are
 recognition and long-term goals: they award points, dates, and announcements,
 but never combat stats or economic rewards.
 
-The catalog holds **468** achievements: 203 from before 2026-10-25, the
+The catalog holds **470** achievements: 203 from before 2026-10-25, the
 175 of the 2026-10-25 expansion (rare encounters, more named bosses,
 combat and teamwork, skills and crafting, quests and exploration, Hyrule's
 actions and secrets, collection, services and world events), 8 close
@@ -17,7 +17,8 @@ Dungeons category; wiki/dungeon-design.md, section 8: 20 with the
 dungeons, 14 for their loot, gems and jeweler, 9 for their other four
 themes and Hard mode, 5 for five more themes, 4 for bounties, REFORGE
 and Dungeon Marks, 4 for Nightmare tiers and the dungeon leaderboards,
-and 4 for their encounters and events). Every point
+4 for their encounters and events, and 2 for item sets and
+mastery). Every point
 earned is also a **mark** that can be spent at `REDEEM` on cosmetic and
 convenience perks; spending marks never lowers points.
 
@@ -497,6 +498,13 @@ the hooks are installed.
 | `mimic` | Not a Chest | Be in at the death of a mimic in a dungeon. | 10 |  | as champion-pack | from now |
 | `treasure-runner` | Caught Red-Handed | Be in at the death of a dungeon's treasure runner before it gets away. | 15 |  | as champion-pack | from now |
 
+#### The dungeons' rows, continued: item sets and mastery (2026-12-02)
+
+| Key | Title | Criterion | Pts | Hidden | Hook | Migration |
+|---|---|---|---|---|---|---|
+| `set-complete` | All of a Piece | Wear every piece of an item set at once. | 30 |  | dungeon_sets.c | from now |
+| `mastery-max` | Master of the Deep | Reach the top mastery level of a kind. | 50 |  | dungeon_mastery.c | from now |
+
 ### Deferred candidates
 
 - **The Witch King (9901)** has a `#SHOPS` row, so he is a shopkeeper:
@@ -562,7 +570,7 @@ character save, quit, autosave, snapshot, backup, and restore behavior.
 
 The catalog and command live in `src/achievements.c`. `PC_DATA` reserves 512
 timestamp slots through `MAX_ACHIEVEMENTS`, checked at compile time by
-`achievement_table_must_fit`; the current catalog uses 468. Add a new entry
+`achievement_table_must_fit`; the current catalog uses 470. Add a new entry
 only with a unique key that will never be repurposed, at the end of the
 table, and never move an old row.
 

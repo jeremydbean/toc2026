@@ -782,6 +782,11 @@ class OracleUpdateGuideTests(unittest.TestCase):
          ["Dungeons: mimic chests, cursed chests, the treasure runner and the merchant"]),
         ("how do dungeon corridor traps and shrine blessings work?",
          ["Dungeons: shrine blessings, corridor traps, lore books and challenge rooms"]),
+        # Item sets and theme mastery (Dec 2, 2026).
+        ("what are dungeon item sets and set bonuses?",
+         ["Dungeon item sets: set pieces, set bonuses and where they drop"]),
+        ("how does dungeon mastery work?",
+         ["Dungeon mastery of each kind: MASTERY, levels and titles"]),
     ]
 
     # The gaps the transcript showed -- routes, formulas, costs, where to

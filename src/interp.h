@@ -329,6 +329,7 @@ DECLARE_DO_FUN( do_dungeon );      /* dungeon.c */
 DECLARE_DO_FUN( do_socket );       /* jeweler.c */
 DECLARE_DO_FUN( do_unsocket );     /* jeweler.c */
 DECLARE_DO_FUN( do_gems );         /* jeweler.c, phase 2b */
+DECLARE_DO_FUN( do_mastery );      /* dungeon_mastery.c */
 DECLARE_DO_FUN( do_salvage );      /* jeweler.c, phase 2b */
 DECLARE_DO_FUN( do_add );          /* jeweler.c, phase 2b: ADD SOCKET */
 DECLARE_DO_FUN( do_marks );        /* dungeon_renown.c: Dungeon Marks */

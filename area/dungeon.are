@@ -111,9 +111,11 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     and beating one in time opens the next (HELP NIGHTMARE TIERS).
   - DUNGEON TOP shows the leaderboards: the deepest Nightmare tier, the
     fastest Hard clears and the fastest Normal clear of each theme.
+  - Each kind has item sets for its finders' classes (HELP SETS), and
+    every completed run adds to your mastery of its kind (HELP MASTERY).
 
 See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER,
-MARKS, BOUNTY, REFORGE, NIGHTMARE TIERS, DUNGEON EVENTS
+MARKS, BOUNTY, REFORGE, NIGHTMARE TIERS, DUNGEON EVENTS, SETS, MASTERY
 ~
 
 0 'NIGHTMARE TIERS' 'DUNGEON NIGHTMARE' 'DUNGEON TOP' 'DUNGEON LEADERBOARD'~
@@ -354,6 +356,14 @@ Syntax: dungeon list                every run, its floor, level and party
                                     patrol, runner, merchant, chest, mimic,
                                     cursed, lore, challenge, ambush, trap
                                     <dart|fire|pit|alarm>, shrine <blessing>
+        dungeon sets [list]         the item sets (area/dungeon/sets.dat)
+        dungeon sets reload         read sets.dat again (refused whole if bad)
+        dungeon sets check [n]      full sets of every class at 20, 40, 55
+                                    with the best gems, against the cap
+        dungeon sets worn <player>  their sets, steps and bonus score
+        dungeon sets make <set> <slot> <level> [epic|legendary] [class]
+        dungeon mastery <player> [<theme> <points>]   see or set mastery
+        dungeon mastery reload      read mastery.dat again
 
 The dungeons start switched OFF, and the switch is kept across reboots
 (area/dungeon_switch.txt).  While off, players are told the dungeons are
@@ -579,6 +589,51 @@ whole.  Then, by its quality, in kills' worth of coin at its level:
     it, never epic or legendary, and never anything you wear.
 
 See also: JEWELER, GEMS, LOOT QUALITY
+~
+
+0 SETS 'ITEM SETS' 'SET PIECES' 'DUNGEON SETS'~
+Each kind of dungeon has two item sets: one for warriors, thieves and
+monks, one for mages, clerics and necromancers; five or six pieces each,
+one a slot (no weapons or shields).
+
+  - Some epics and legendaries found in a run are set pieces of its kind,
+    made for your class; a slot you lack comes up three times as often.
+    They bind to you when you take them.
+  - Worn together: bonuses at 2 pieces, at 4 and with the whole set --
+    stats your class values, a power at 4, and with the whole set a spell
+    now and then in a fight.  A piece off takes its step away; two copies
+    of a piece count once.
+  - Each set piece keeps back 10% of its slot's best alone, and the whole
+    set gives it back: a full set with every socket filled is as strong
+    as legendaries can be, no more.
+  - Lists show a set piece green, [Set] with colour off, (set) with
+    SCREENREADER.  LOOK, EXAMINE and COMPARE show its set, the pieces you
+    wear and each step, the active ones lit ([active] with colour off).
+  - A whole set worn earns All of a Piece.
+
+See also: DUNGEON, LOOT QUALITY, MASTERY, GEMS
+~
+
+0 MASTERY 'DUNGEON MASTERY' 'THEME MASTERY'~
+Syntax: mastery                 your mastery of each kind of dungeon
+        mastery title <kind>    the title of a kind you have mastered
+
+Every dungeon run you complete adds to your mastery of its kind: a point
+for a Normal run and two for a Hard one (a quarter more again for each
+Nightmare tier), for each of you there when the boss falls.  Mastery has
+ten levels, at 1, 3, 5, 8, 11, 15, 19, 24, 29 and 35 points.
+
+Each level gives you, inside runs of that kind only:
+  - half a percent more damage against its creatures (5% at level 10),
+  - two percent more finds from its ordinary creatures (20% at 10).
+
+At level 10 you have mastered that kind: MASTERY TITLE <kind> gives its
+title (the Cryptwarden, the Deepdelver, the Frostborn, the Emberheart,
+the Tidecaller, the Sporewarden, the Oathkeeper, the Serpent-Sworn, the
+Brigand-Bane or the Starless), and the achievement Master of the Deep is
+yours.  Your mastery is kept for good.
+
+See also: DUNGEON, SETS, TITLE, ACHIEVEMENTS
 ~
 
 0 $~

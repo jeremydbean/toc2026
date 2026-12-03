@@ -1,0 +1,282 @@
+# The dungeons' item sets (src/dungeon_sets.c; HELP SETS). Read at the
+# first use and at DUNGEON SETS RELOAD; anything wrong refuses the whole
+# file (the old table stays, or none at boot) and says why in the log.
+#
+# chance   how often an epic or legendary piece found in a run is a set
+#          piece of the run's theme, when the theme has a set for the
+#          finder's class (percent, 0-100)
+# budget   what the worn pieces give back, cumulative, as a percent of the
+#          summed ceilings of the pieces worn: at 2 pieces, at 4, and the
+#          whole set (0 < 2 <= 4 <= full <= 15). Every set piece keeps
+#          back the full share of its own ceiling, so a whole set gives
+#          back exactly what its pieces held and the ceilings hold.
+# proc     the chance a fighting round that a full set's spell is cast
+#          (percent, 0-50)
+#
+# #SET <number> <key> <theme>   numbers are never reused: a piece keeps its
+#                               set's number for good (1-999)
+# name     the set's name
+# classes  the classes it is made for
+# piece    <slot> <the piece's name>; a trailing * marks a plural ("boots")
+#          slots: head body legs feet hands arms about waist wrist finger neck
+# bonus    <2|4|full> <stat> <share> ... [power <bit>] [proc <spell>]
+#          stats: hitroll damroll hp mana armour saves str dex int wis con;
+#          the shares of a bonus add up to 100 (of that step's budget,
+#          turned into points by the wearer's class weights). power:
+#          detect_invis detect_hidden infravision fly. proc: a spell, its
+#          spaces written _, cast at the wearer's level.
+# A set has 4 to 6 pieces, one a slot; 2 and full bonuses, and 4 when it
+# has more than four pieces.
+version  1
+chance   epic 30 legendary 40
+budget   2 3 4 6 full 10
+proc     chance 6
+
+#SET 1 gravewarden crypt
+name     The Gravewarden's Vigil
+classes  warrior thief monk
+piece    head  the Gravewarden's visor
+piece    body  the Gravewarden's hauberk
+piece    legs  the Gravewarden's greaves*
+piece    hands the Gravewarden's grips*
+piece    feet  the Gravewarden's sabatons*
+piece    arms  the Gravewarden's vambraces*
+bonus    2     hitroll 40 hp 60
+bonus    4     damroll 70 hp 30 power detect_hidden
+bonus    full  damroll 70 str 30 proc cause_critical
+
+#SET 2 ossuary crypt
+name     Raiment of the Ossuary
+classes  mage cleric necromancer
+piece    head  the Ossuary cowl
+piece    body  the Ossuary shroud
+piece    hands the Ossuary wraps*
+piece    waist the Ossuary cord
+piece    neck  the Ossuary phylactery
+bonus    2     mana 60 hp 40
+bonus    4     wis 60 saves 40 power detect_invis
+bonus    full  wis 50 mana 50 proc energy_drain
+
+#SET 3 deepdelver cave
+name     The Deepdelver's Harness
+classes  warrior thief monk
+piece    head  the Deepdelver's lamp-helm
+piece    body  the Deepdelver's harness
+piece    legs  the Deepdelver's leggings*
+piece    feet  the Deepdelver's boots*
+piece    waist the Deepdelver's girdle
+bonus    2     hitroll 50 hp 50
+bonus    4     damroll 60 dex 40 power infravision
+bonus    full  damroll 60 hitroll 40 proc acid_blast
+
+#SET 4 mossbinder cave
+name     The Mossbinder's Wraps
+classes  mage cleric necromancer
+piece    head  the Mossbinder's hood
+piece    body  the Mossbinder's robe
+piece    legs  the Mossbinder's leggings*
+piece    about the Mossbinder's mantle
+piece    wrist the Mossbinder's bracer
+bonus    2     mana 50 hp 50
+bonus    4     wis 50 con 50 power infravision
+bonus    full  saves 60 mana 40 proc cure_serious
+
+#SET 5 rimeguard frost
+name     The Rimeguard's Panoply
+classes  warrior thief monk
+piece    head  the Rimeguard's helm
+piece    body  the Rimeguard's breastplate
+piece    legs  the Rimeguard's legguards*
+piece    hands the Rimeguard's gauntlets*
+piece    arms  the Rimeguard's armguards*
+piece    about the Rimeguard's cloak
+bonus    2     armour 50 hp 50
+bonus    4     hitroll 50 str 50 power detect_invis
+bonus    full  damroll 60 con 40 proc chill_touch
+
+#SET 6 hoarfrost frost
+name     The Hoarfrost Regalia
+classes  mage cleric necromancer
+piece    head  the Hoarfrost circlet
+piece    body  the Hoarfrost robe
+piece    hands the Hoarfrost gloves*
+piece    about the Hoarfrost mantle
+piece    finger the Hoarfrost signet
+bonus    2     mana 50 saves 50
+bonus    4     wis 50 hp 50 power detect_hidden
+bonus    full  wis 50 mana 50 proc cure_critical
+
+#SET 7 ashforged ember
+name     The Ashforged Plate
+classes  warrior thief monk
+piece    body  the Ashforged cuirass
+piece    legs  the Ashforged greaves*
+piece    feet  the Ashforged boots*
+piece    hands the Ashforged gauntlets*
+piece    arms  the Ashforged vambraces*
+piece    waist the Ashforged belt
+bonus    2     damroll 40 hp 60
+bonus    4     hitroll 60 str 40 power infravision
+bonus    full  damroll 70 dex 30 proc burning_hands
+
+#SET 8 cinderweave ember
+name     The Cinderweave Vestments
+classes  mage cleric necromancer
+piece    head  the Cinderweave hood
+piece    body  the Cinderweave robe
+piece    legs  the Cinderweave leggings*
+piece    feet  the Cinderweave sandals*
+piece    neck  the Cinderweave torc
+bonus    2     mana 60 con 40
+bonus    4     saves 50 wis 50 power detect_invis
+bonus    full  mana 50 hp 50 proc flamestrike
+
+#SET 9 tidecaller drowned
+name     The Tidecaller's Scales
+classes  warrior thief monk
+piece    head  the Tidecaller's coif
+piece    body  the Tidecaller's scale hauberk
+piece    hands the Tidecaller's gloves*
+piece    feet  the Tidecaller's boots*
+piece    about the Tidecaller's cape
+bonus    2     hitroll 50 hp 50
+bonus    4     damroll 50 dex 50 power fly
+bonus    full  damroll 60 hitroll 40 proc shocking_grasp
+
+#SET 10 pearlsong drowned
+name     The Pearlsong Raiment
+classes  mage cleric necromancer
+piece    head  the Pearlsong circlet
+piece    body  the Pearlsong robe
+piece    arms  the Pearlsong sleeves*
+piece    waist the Pearlsong sash
+piece    wrist the Pearlsong cuff
+piece    neck  the Pearlsong pendant
+bonus    2     mana 50 hp 50
+bonus    4     wis 60 saves 40 power detect_hidden
+bonus    full  wis 40 mana 60 proc cure_critical
+
+#SET 11 sporewalker fungal
+name     The Sporewalker's Hide
+classes  warrior thief monk
+piece    head  the Sporewalker's cap
+piece    body  the Sporewalker's hide
+piece    legs  the Sporewalker's leggings*
+piece    hands the Sporewalker's mitts*
+piece    feet  the Sporewalker's boots*
+bonus    2     hitroll 50 hp 50
+bonus    4     damroll 60 con 40 power infravision
+bonus    full  damroll 60 dex 40 proc poison
+
+#SET 12 bloomweaver fungal
+name     The Bloomweaver's Mantle
+classes  mage cleric necromancer
+piece    head  the Bloomweaver's hood
+piece    body  the Bloomweaver's robe
+piece    hands the Bloomweaver's gloves*
+piece    about the Bloomweaver's mantle
+piece    neck  the Bloomweaver's spore-locket
+bonus    2     mana 50 hp 50
+bonus    4     wis 50 saves 50 power detect_hidden
+bonus    full  mana 60 con 40 proc weaken
+
+#SET 13 oathbound forge
+name     The Oathbound Mail
+classes  warrior thief monk
+piece    head  the Oathbound helm
+piece    body  the Oathbound mail
+piece    legs  the Oathbound greaves*
+piece    feet  the Oathbound sabatons*
+piece    hands the Oathbound gauntlets*
+piece    arms  the Oathbound vambraces*
+bonus    2     armour 50 hp 50
+bonus    4     str 50 damroll 50 power infravision
+bonus    full  damroll 60 hitroll 40 proc fireball
+
+#SET 14 runescribe forge
+name     The Runescribe's Regalia
+classes  mage cleric necromancer
+piece    head  the Runescribe's circlet
+piece    body  the Runescribe's robe
+piece    hands the Runescribe's gloves*
+piece    waist the Runescribe's girdle
+piece    wrist the Runescribe's rune-cuff
+bonus    2     mana 60 saves 40
+bonus    4     wis 60 hp 40 power detect_invis
+bonus    full  saves 50 mana 50 proc cure_critical
+
+#SET 15 serpentfang jungle
+name     The Serpentfang Wraps
+classes  warrior thief monk
+piece    head  the Serpentfang mask
+piece    body  the Serpentfang jerkin
+piece    legs  the Serpentfang leggings*
+piece    feet  the Serpentfang sandals*
+piece    arms  the Serpentfang armbands*
+piece    waist the Serpentfang sash
+bonus    2     hitroll 40 hp 60
+bonus    4     dex 50 damroll 50 power detect_hidden
+bonus    full  damroll 70 hitroll 30 proc poison
+
+#SET 16 jadecoil jungle
+name     The Jade Coil Vestments
+classes  mage cleric necromancer
+piece    head  the Jade Coil diadem
+piece    body  the Jade Coil robe
+piece    legs  the Jade Coil leggings*
+piece    about the Jade Coil mantle
+piece    neck  the Jade Coil torc
+bonus    2     mana 50 hp 50
+bonus    4     wis 60 con 40 power detect_invis
+bonus    full  saves 60 wis 40 proc cure_serious
+
+#SET 17 blackrook bandit
+name     The Blackrook Leathers
+classes  warrior thief monk
+piece    head  the Blackrook hood
+piece    body  the Blackrook jerkin
+piece    legs  the Blackrook breeches*
+piece    hands the Blackrook gloves*
+piece    feet  the Blackrook boots*
+piece    about the Blackrook cloak
+bonus    2     hitroll 50 hp 50
+bonus    4     dex 60 damroll 40 power detect_hidden
+bonus    full  damroll 60 str 40 proc blindness
+
+#SET 18 redhand bandit
+name     The Redhand Cloaks
+classes  mage cleric necromancer
+piece    head  the Redhand cowl
+piece    body  the Redhand vestment
+piece    hands the Redhand gloves*
+piece    about the Redhand cloak
+piece    finger the Redhand signet
+bonus    2     mana 60 hp 40
+bonus    4     saves 60 wis 40 power infravision
+bonus    full  mana 50 wis 50 proc weaken
+
+#SET 19 starless void
+name     The Starless Plate
+classes  warrior thief monk
+piece    head  the Starless helm
+piece    body  the Starless breastplate
+piece    legs  the Starless greaves*
+piece    hands the Starless gauntlets*
+piece    arms  the Starless vambraces*
+piece    about the Starless cloak
+bonus    2     armour 40 hp 60
+bonus    4     hitroll 50 str 50 power fly
+bonus    full  damroll 70 con 30 proc energy_drain
+
+#SET 20 voidsworn void
+name     The Voidsworn Shroud
+classes  mage cleric necromancer
+piece    head  the Voidsworn veil
+piece    body  the Voidsworn shroud
+piece    legs  the Voidsworn leggings*
+piece    about the Voidsworn mantle
+piece    wrist the Voidsworn band
+piece    neck  the Voidsworn star-chain
+bonus    2     mana 50 saves 50
+bonus    4     wis 50 hp 50 power fly
+bonus    full  mana 50 wis 50 proc colour_spray

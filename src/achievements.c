@@ -693,7 +693,11 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "champion-pack", "Feeling Blue", "Be in at the fall of the last of a champion pack in a dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_CHAMPIONS, 0 },
     { "rare-elite", "Known by Name", "Be in at the death of a rare elite in a dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_ELITE, 0 },
     { "mimic", "Not a Chest", "Be in at the death of a mimic in a dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_MIMIC, 0 },
-    { "treasure-runner", "Caught Red-Handed", "Be in at the death of a dungeon's treasure runner before it gets away.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_RUNNER, 0 }
+    { "treasure-runner", "Caught Red-Handed", "Be in at the death of a dungeon's treasure runner before it gets away.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_RUNNER, 0 },
+    /* Dungeons: item sets and theme mastery (dungeon_sets.c,
+       dungeon_mastery.c, 2026-12-02). */
+    { "set-complete", "All of a Piece", "Wear every piece of a dungeon item set at once.", ACH_CAT_DUNGEON, 30, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_SET_COMPLETE, 0 },
+    { "mastery-max", "Master of the Deep", "Reach the highest mastery of a kind of dungeon.", ACH_CAT_DUNGEON, 50, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_MASTERY_MAX, 0 }
 };
 
 typedef char achievement_table_must_fit[

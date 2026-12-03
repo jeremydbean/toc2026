@@ -41,6 +41,7 @@
 #include "dungeon_rules.h"
 #include "dungeon_loot.h"
 #include "dungeon_renown.h"
+#include "dungeon_sets.h"    /* item sets: a set piece keeps its set's share back */
 #include "numparse.h"
 
 #define DRN_AFFIX_FILE "../area/dungeon/names/affixes.dat"
@@ -1721,7 +1722,10 @@ static bool drn_reroll( CHAR_DATA *ch, OBJ_DATA *obj, AFFECT_DATA *paf, AFFECT_D
 {
     int cls = dloot_aim_class( obj, ch ), quality = dloot_quality( obj ), tries;
     int floor_pct = (int) drn_whole( "renown.reforge", "floor_pct" );
-    double limit = dloot_ceiling_for( obj, cls ) * dloot_top_share( quality ) / 100.0;
+    /* Item sets: a set piece keeps its set's share of the ceiling back
+       (dungeon_sets.c), so a reforge never eats it. */
+    double limit = dloot_ceiling_for( obj, cls )
+                 * ( dloot_top_share( quality ) - dungeon_set_reserve_pct( obj ) ) / 100.0;
     double before = dloot_score( obj, cls );
     bool weapon = obj->item_type == ITEM_WEAPON;
     bool jewel = CAN_WEAR( obj, ITEM_WEAR_FINGER ) || CAN_WEAR( obj, ITEM_WEAR_NECK )

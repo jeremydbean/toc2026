@@ -44,6 +44,7 @@
 #include "dungeon.h"
 #include "dungeon_rules.h"
 #include "dungeon_loot.h"
+#include "dungeon_sets.h"    /* item sets: green, [Set], (set); the set card */
 #include "db.h"
 
 #define DQ_EVEN         0.005   /* as COMPARE: under half a percent is a tie */
@@ -240,18 +241,24 @@ static const char *dq_dim( CHAR_DATA *ch )
     return dq_mode( ch ) == DQ_MODE_COLOUR ? "\x1b[90m" : "";
 }
 
+/* Item sets (dungeon_sets.c): a set piece reads green, "[Set]" with
+   colour off and "(set)" to a screen reader, in place of its quality's. */
+#define DQ_SET_COLOUR   "\x1b[92m"
+
 /* A piece's name as it should be read: in its colour, or with its tag. */
 static void dq_name( CHAR_DATA *ch, OBJ_DATA *obj, char *out, size_t size )
 {
     int q = dungeon_item_quality( obj );
     const char *name = obj->short_descr != NULL ? obj->short_descr : "something";
+    bool set = q >= 0 && dungeon_set_piece( obj );
 
     if ( q < 0 )
         snprintf( out, size, "%s", name );
     else if ( dq_mode( ch ) == DQ_MODE_COLOUR )
-        snprintf( out, size, "%s%s%s", dq_colour( ch, q ), name, dq_reset( ch, q ) );
+        snprintf( out, size, "%s%s%s", set ? DQ_SET_COLOUR : dq_colour( ch, q ), name,
+                  set ? color_reset_code() : dq_reset( ch, q ) );
     else if ( dq_mode( ch ) == DQ_MODE_PLAIN )
-        snprintf( out, size, "%s [%s]", name, dungeon_quality_name( q ) );
+        snprintf( out, size, "%s [%s]", name, set ? "Set" : dungeon_quality_name( q ) );
     else
         snprintf( out, size, "%s", name );
 }
@@ -268,10 +275,11 @@ static void dq_name( CHAR_DATA *ch, OBJ_DATA *obj, char *out, size_t size )
 const char *dungeon_item_list_name( CHAR_DATA *ch, const OBJ_DATA *obj,
                                     const char *plain, char *out, size_t size )
 {
-    const char *colour;
+    const char *colour, *tag, *word;
     size_t len;
     int q;
     DQ_MODE mode;
+    bool set;
 
     if ( ch == NULL || obj == NULL || plain == NULL || *plain == '\0' || out == NULL
     ||   size == 0 || ( q = dungeon_item_quality( obj ) ) < 0 )
@@ -279,9 +287,13 @@ const char *dungeon_item_list_name( CHAR_DATA *ch, const OBJ_DATA *obj,
     mode = dq_mode( ch );
     len = strlen( plain );
     out[0] = '\0';
+    /* Item sets: green, [Set], (set). */
+    set = dungeon_set_piece( obj );
+    tag = set ? "Set" : dungeon_quality_name( q );
+    word = set ? "set" : dq_word[q];
     if ( mode == DQ_MODE_COLOUR )
     {
-        colour = dq_colour( ch, q );
+        colour = set ? DQ_SET_COLOUR : dq_colour( ch, q );
         if ( strlen( colour ) + len + strlen( color_reset_code() ) >= size )
             return plain;
         toc_strlcpy( out, colour, size );
@@ -289,27 +301,27 @@ const char *dungeon_item_list_name( CHAR_DATA *ch, const OBJ_DATA *obj,
         toc_strlcat( out, color_reset_code(), size );
         return out;
     }
-    if ( q == DQUALITY_COMMON )
+    if ( q == DQUALITY_COMMON && !set )
         return plain;
     if ( mode == DQ_MODE_PLAIN )
     {
-        if ( strlen( dungeon_quality_name( q ) ) + 3 + len >= size )
+        if ( strlen( tag ) + 3 + len >= size )
             return plain;
         toc_strlcpy( out, "[", size );
-        toc_strlcat( out, dungeon_quality_name( q ), size );
+        toc_strlcat( out, tag, size );
         toc_strlcat( out, "] ", size );
         toc_strlcat( out, plain, size );
         return out;
     }
     /* A screen reader: "a sword (rare)", "A sword lies here (rare)." */
-    if ( len + strlen( dq_word[q] ) + 4 >= size )
+    if ( len + strlen( word ) + 4 >= size )
         return plain;
     if ( plain[len - 1] == '.' )
         len--;
     memcpy( out, plain, len );
     out[len] = '\0';
     toc_strlcat( out, " (", size );
-    toc_strlcat( out, dq_word[q], size );
+    toc_strlcat( out, word, size );
     toc_strlcat( out, ")", size );
     if ( plain[len] == '.' )
         toc_strlcat( out, ".", size );
@@ -666,6 +678,10 @@ bool dungeon_compare_show( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
         send_to_char( buf, ch );
     }
 
+    /* Item sets: A's set, and B's when it is another's (dungeon_sets.c). */
+    dungeon_set_card( ch, obj1, mode == DQ_MODE_READER );
+    if ( obj2 != NULL && dungeon_set_of( obj2 ) != dungeon_set_of( obj1 ) )
+        dungeon_set_card( ch, obj2, mode == DQ_MODE_READER );
     dq_overall( ch, a, b, score, damage, tough, buf, sizeof(buf) );
     send_to_char( buf, ch );
     if ( !usable1 )
@@ -1168,6 +1184,13 @@ double dungeon_gear_score( CHAR_DATA *ch, double *dungeon_part )
         sum += s;
         if ( dungeon_item_quality( obj ) >= 0 )
             part += s;
+    }
+    /* Item sets: the bonuses of the sets worn are part of the gear. */
+    {
+        double sets = dungeon_set_worn_score( ch );
+
+        sum += sets;
+        part += sets;
     }
     if ( dungeon_part != NULL )
         *dungeon_part = part;

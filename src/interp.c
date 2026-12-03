@@ -651,6 +651,9 @@ const	struct	cmd_type	cmd_table	[] =
     { "marks",          do_marks,       POS_RESTING,     0,  LOG_NORMAL, 1 },
     { "bounty",         do_bounty,      POS_RESTING,     0,  LOG_NORMAL, 1 },
     { "reforge",        do_reforge,     POS_RESTING,     0,  LOG_NORMAL, 1 },
+    /* Dungeons: theme mastery (dungeon_mastery.c, 2026-12-02); last, so no
+       shorter word moves (MA is still MAPS). */
+    { "mastery",        do_mastery,     POS_DEAD,        0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };

@@ -26,6 +26,8 @@
 #include "numparse.h"
 #include "dungeon.h"
 #include "dungeon_renown.h"   /* renown: the DRenown line */
+#include "dungeon_mastery.h"   /* theme mastery's DMastery rows */
+#include "dungeon_sets.h"      /* item sets: their bonuses are not saved */
 #if defined(unix) && defined(CHGRP_TO)
 #include <grp.h>
 #endif
@@ -1271,6 +1273,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 
     hero_saved_pools( ch, &s_hit, &s_max_hit, &s_carry_hit,
                       &s_mana, &s_max_mana, &s_carry_mana );
+    /* Nor is what a worn item set adds (dungeon_sets.c). */
+    dungeon_set_saved_pools( ch, &s_hit, &s_max_hit, &s_mana, &s_max_mana );
 
     fprintf( fp, "#%s\n", IS_NPC(ch) ? "MOB" : "PLAYER"	);
 
@@ -1410,6 +1414,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     dungeon_renown_save( ch, fp );      /* renown: Marks and bounties (dungeon_renown.c) */
     if ( ch->pcdata->dungeon_tier_best > 0 )      /* Nightmare tiers (dungeon_tiers.c) */
 	fprintf( fp, "DungeonTier %d\n", ch->pcdata->dungeon_tier_best );
+    /* Theme mastery: a DMastery row a theme with points. */
+    dungeon_mastery_write( ch, fp );
 
     fprintf( fp, "HMV  %d %d %d %d %d %d\n",
 	s_hit, s_max_hit, s_mana, s_max_mana, ch->move, ch->max_move );
@@ -1716,6 +1722,10 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	    continue;
 	/* A round-length affect lasts seconds; it is not kept. */
 	if ( paf->rounds > 0 )
+	    continue;
+	/* Nor a worn set's bonus: the next login makes it again from what is
+	   worn (dungeon_sets.c), and an older binary never reads one. */
+	if ( paf->type == gsn_dungeon_set && gsn_dungeon_set > 0 )
 	    continue;
 
 	fprintf( fp, "AffD '%s' %3d %3d %3d %3d %10d %10d\n",
@@ -4911,6 +4921,13 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    if ( !str_cmp( word, "DRenown" ) )
 	    {
 		dungeon_renown_read( ch, fp );
+		fMatch = true;
+		break;
+	    }
+	    /* Theme mastery (dungeon_mastery.c): a theme and its points. */
+	    if ( !str_cmp( word, "DMastery" ) )
+	    {
+		dungeon_mastery_read( ch, fp );
 		fMatch = true;
 		break;
 	    }

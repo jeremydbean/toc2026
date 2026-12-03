@@ -20,6 +20,8 @@
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_events.h"     /* the runner and the merchant never strike */
+#include "dungeon_sets.h"       /* item sets: a full set's spell a round */
+#include "dungeon_mastery.h"    /* theme mastery: more damage in a mastered theme */
 
 #define HYRULE_GOHMA_VNUM       30223
 #define HYRULE_GANON_VNUM       30225
@@ -723,6 +725,8 @@ void violence_update( void )
 	ascendance_round_strike( ch );
 	/* A dungeon boss's affixes: fire, drain, summons, frenzy (dungeon.c). */
 	dungeon_boss_round( ch );
+	/* A full item set's spell, now and then (dungeon_sets.c). */
+	dungeon_set_round( ch );
 	if ( ( victim = ch->fighting ) == NULL || ch->in_room == NULL )
 	    continue;
 
@@ -2041,7 +2045,12 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
        armour, Ganon's share and every ward (abilities_hero.c); never a
        blow whose size Hyrule fixes, nor the Silver Arrow's. */
     if ( ch != victim && exact == 0 && karma_exact == 0 && !hyrule_silver_arrow_finish )
+    {
 	dam = hero_damage_bonus( ch, dt, dam );
+	/* Theme mastery: more against a mastered theme's creatures, inside
+	   its runs (dungeon_mastery.c). */
+	dam = dungeon_mastery_damage( ch, victim, dam );
+    }
 
     /*
      * Check for parry, and dodge.

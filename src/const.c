@@ -4297,6 +4297,18 @@ const   struct  skill_type      skill_table     [MAX_SKILL]     =
         spell_null,             TAR_IGNORE,             POS_DEAD,
         &gsn_socket,            SLOT( 0),       0,      0,
         "",                     "!Socket!"
+    },
+
+    /* Dungeons: item sets (dungeon_sets.c, 2026-12-02). A set piece's mark
+       is an object affect of this skill (level the set's number), and the
+       bonuses of the sets a character wears are character affects of it,
+       never saved. Nobody learns or casts it. */
+    {
+        "set bonus",
+        { -1, -1, -1, -1, -1, -1 },     { 0, 0, 0, 0, 0, 0 },
+        spell_null,             TAR_IGNORE,             POS_DEAD,
+        &gsn_dungeon_set,       SLOT( 0),       0,      0,
+        "",                     "!Set Bonus!"
     }
 
 };

@@ -52,6 +52,8 @@
 #include "dungeon_tiers.h"  /* Nightmare tiers: hooks marked "nightmare tiers" */
 #include "dungeon_top.h"    /* the leaderboards: DUNGEON TOP */
 #include "dungeon_events.h" /* dungeon events: packs, elites, traps (the block at the end) */
+#include "dungeon_sets.h"   /* item sets and theme mastery (the hook block at the end) */
+#include "dungeon_mastery.h"
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -2319,6 +2321,9 @@ static void dungeon_complete( DUNGEON_RUN *run )
         /* nightmare tiers: the unlock, its achievements, the leaderboards */
         dungeon_tier_cleared( ch, run->id, dungeon_run_theme( run )->key, run->hard, run->test,
                               secs, run->limit_at );
+        /* Theme mastery: points in the run's theme (dungeon_mastery.c). */
+        dungeon_mastery_complete( ch, dungeon_run_theme( run )->key, run->hard, run->test,
+                                  run->id );
         if ( !run->test && ch->level >= 50 && m->on_floor[f] )
             dungeon_pay_qp( ch, m, dungeon_hero_pay( ch, &run->tune,
                                                      dungeon_hero_amount( run, run->tune.qp_boss ) ),
@@ -2728,6 +2733,8 @@ void dungeon_login( CHAR_DATA *ch )
 
     if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
         return;
+    /* Item sets: the bonuses of what is worn, never saved, made again. */
+    dungeon_set_refresh( ch, true );
     /* A vault key goes no further than its run: one saved by a QUIT inside
        is gone at the next login unless that run is still open (review,
        2026-12-02). */
@@ -3106,6 +3113,7 @@ void dungeon_update( void )
 
     dungeon_log_tick();     /* wave B: detail files flushed, gear rows */
     dungeon_portal_tick();  /* phase 3b: portals expire */
+    dungeon_sets_tick();    /* item sets: worn bonuses put right after a death */
 
     for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
     {
@@ -4382,6 +4390,11 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
     /* Wave B: LOOT and GEM make pieces and gems, LOOT CHECK and LOOT
        SCORE check the ceilings (dungeon_loot.c). */
     else if ( get_trust( ch ) >= L5 && dungeon_loot_staff( ch, arg, argument ) )
+        ;
+    /* Item sets and theme mastery: SETS and MASTERY (dungeon_sets.c,
+       dungeon_mastery.c). */
+    else if ( get_trust( ch ) >= L5 && ( dungeon_sets_staff( ch, arg, argument )
+                                      || dungeon_mastery_staff( ch, arg, argument ) ) )
         ;
     /* Wave B: the detail log and gear scaling (dungeonlog.c,
        dungeon_compare.c). */
@@ -6084,4 +6097,27 @@ void dungeon_event_party( int run_id, const char *text )
 
     if ( run != NULL )
         dungeon_to_party( run, text );
+}
+
+/* ========= item sets and theme mastery hooks (dungeon_sets.c, _mastery.c) */
+
+/* A run's theme key, for its loot and mastery; NULL for no such run. */
+const char *dungeon_run_theme_key( int run_id )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+
+    return run != NULL ? dungeon_run_theme( run )->key : NULL;
+}
+
+/* The theme of a dungeon creature's run; NULL for anything else. */
+const char *dungeon_mob_theme_key( const CHAR_DATA *mob )
+{
+    if ( mob == NULL || !IS_NPC(mob) || mob->dungeon_tag == 0 )
+        return NULL;
+    return dungeon_run_theme_key( DTAG_ID( mob->dungeon_tag ) );
+}
+
+int dungeon_theme_count( void )
+{
+    return dungeon_ntheme;
 }

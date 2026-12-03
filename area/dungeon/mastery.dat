@@ -1,0 +1,32 @@
+# Theme mastery (src/dungeon_mastery.c; HELP MASTERY). Read at the first
+# use and at DUNGEON MASTERY RELOAD; anything wrong refuses the whole file
+# (the old table stays, or the built-in one at boot) and says why.
+#
+# points   mastery points a completed run gives each member there, by mode
+#          (whole numbers 0-100; a tier module may multiply them)
+# levels   the points each level needs, rising (1 to 20 levels, 1-100000)
+# damage   percent more damage a level against the theme's creatures,
+#          inside its runs only (0-5)
+# loot     percent more ordinary drops a level from the theme's creatures
+#          (0-25)
+# tier     how much more a Nightmare run gives, a tier: the points times
+#          1 + tier x this (0-2; 0.25: tier 4 gives twice Hard's)
+# title    <theme> <title>: the title the top level gives (MASTERY TITLE),
+#          at most 30 characters; a theme without one gets "the master of
+#          the <theme>"
+version  1
+points   normal 1 hard 2
+levels   1 3 5 8 11 15 19 24 29 35
+damage   0.5
+loot     2
+tier     0.25
+title    crypt the Cryptwarden
+title    cave the Deepdelver
+title    frost the Frostborn
+title    ember the Emberheart
+title    drowned the Tidecaller
+title    fungal the Sporewarden
+title    forge the Oathkeeper
+title    jungle the Serpent-Sworn
+title    bandit the Brigand-Bane
+title    void the Starless

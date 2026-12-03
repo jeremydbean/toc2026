@@ -19,6 +19,7 @@
 #include "interp.h"
 #include "dungeon_loot.h"   /* dungeon_worn_check (phase 2b) */
 #include "dungeon.h"        /* dungeon_creature (mob protection) */
+#include "dungeon_sets.h"   /* item sets: dungeon_set_refresh */
 #include <stdlib.h>
 #include <stdlib.h>
 
@@ -2615,6 +2616,8 @@ void equip_char( CHAR_DATA *ch, OBJ_DATA *obj, int iWear )
     /* Dungeons phase 2b: the Matched Set and Set in Stone achievements
        (dungeon_loot.c). */
     dungeon_worn_check( ch );
+    /* Item sets: the bonuses of the sets now worn (dungeon_sets.c). */
+    dungeon_set_refresh( ch, false );
 
     if( IS_SET(obj->extra_flags, ITEM_ADD_AFFECT) )
     {
@@ -2789,6 +2792,8 @@ void unequip_char( CHAR_DATA *ch, OBJ_DATA *obj )
     &&   ch->in_room->light > 0 )
 	--ch->in_room->light;
 
+    /* Item sets: a piece off, its set's bonuses step down (dungeon_sets.c). */
+    dungeon_set_refresh( ch, false );
     return;
 }
 

@@ -259,7 +259,11 @@ typedef enum
     ACHIEVEMENT_EVENT_DUNGEON_CHAMPIONS,
     ACHIEVEMENT_EVENT_DUNGEON_ELITE,
     ACHIEVEMENT_EVENT_DUNGEON_MIMIC,
-    ACHIEVEMENT_EVENT_DUNGEON_RUNNER
+    ACHIEVEMENT_EVENT_DUNGEON_RUNNER,
+    /* Dungeons: item sets and theme mastery (dungeon_sets.c,
+       dungeon_mastery.c). */
+    ACHIEVEMENT_EVENT_DUNGEON_SET_COMPLETE,
+    ACHIEVEMENT_EVENT_DUNGEON_MASTERY_MAX
 } achievement_event_type;
 
 /* Counted achievements (achievements.c). Saved by name as
@@ -362,6 +366,7 @@ typedef enum
 #define MAX_VNUM               1000000
 #define MAX_SOCIALS             512
 #define MAX_SKILL               290
+#define DMASTERY_MAX            16      /* themes a character's mastery holds (dungeon_mastery.c) */
 #define MAX_COOLDOWNS           12    /* abilities waiting at once (pcdata->cooldown) */
 #define LEGACY_LIVES            5     /* past lives a Legacy pick is kept from */
 #define AFK_ESCAPE_FLEE   1     /* WIMPY AFK FLEE */
@@ -2934,6 +2939,10 @@ struct  pc_data
     /* Nightmare tiers (dungeon_tiers.c): the deepest tier cleared, 0 none.
        Saved as "DungeonTier <n>" under case 'D' when above 0. */
     int                 dungeon_tier_best;
+    /* Dungeons: theme mastery (dungeon_mastery.c), a theme's key and its
+       points; saved as "DMastery <theme> <points>" rows under case 'D'. */
+    char                dmastery_key[DMASTERY_MAX][16];
+    int                 dmastery_points[DMASTERY_MAX];
     /* Hyrule enemies killed in a row without a wound; not saved. */
     int                 hyrule_streak;
     /* Where in Hyrule log/hyrule.tsv last saw them (hyrulelog.c: 0
@@ -3591,6 +3600,7 @@ extern sh_int  gsn_empower;
 extern sh_int  gsn_titanic;
 extern sh_int  gsn_petrify;
 extern sh_int  gsn_socket;     /* dungeon_loot.c: a dungeon piece's sockets */
+extern sh_int  gsn_dungeon_set; /* dungeon_sets.c: a set piece's mark, a set's bonuses */
 extern sh_int  gsn_luck;
 /* The new abilities (abilities_round.c, phase 1, 2026-12-01). */
 extern sh_int  gsn_provoke;
