@@ -59527,3 +59527,12 @@
 1796326997	cmd	Misery	54	39800	dungeon.are	standing	100	0	-	enter	dungeon	You do not see that here.	-	-
 1796327006	cmd	Misery	54	39800	dungeon.are	standing	100	0	-	help	dungeon	DUNGEON // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
 1796327012	cmd	Misery	54	40000	dungeon.are	standing	100	16	-	dungeon	start	Found for you: Battleworn gauntlets. // Not an upgrade: -1% damage per round over battle gloves. // Hollis Vane unlocks the grille.  "Halls of the Iron Oath," he says.	-	+
+1796327018	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1796327021	refused	Misery	54	40004	dungeon.are	fighting	99	0	fight	bs	gua	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796327028	cmd	Misery	54	40004	dungeon.are	fighting	100	0	fight	affect		You are affected by: // Spell: 'sanctuary' from the Red Ring of Hyrule, for as long as it is worn. // Power: 'holylight' at level 54, until you turn it off.	-	-
+1796327029	coin	Misery	54	40004	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	1186622857473
+1796327030	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	cast	haste self	Your not skilled enough yet, best go practice some more.	-	-
+1796327035	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	empower	self	You are filled with divine power -- all buffs applied, and 50% more experience! // Misery has been permanently empowered.	-	-
+1796327038	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	say		Say what?	-	-
+1796327039	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the South. // A Slag Demon                       -to the far South. // An iron golem                      -to the far West.	-	-
+1796327041	cmd	Misery	54	40007	dungeon.are	standing	100	0	-	south		A hall of broken moulds //   Runes of oath and warning are cut deep into the stone above the doors. // Heat breathes up through grates in the floor from fires far below.	-	+
