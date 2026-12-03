@@ -33,6 +33,11 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     death: DUNGEON RETURN takes you back, from anywhere a recall would
     work.  If everyone is out, the dungeon collapses in five minutes; a
     run lasts at most 90 minutes.  A vault key stays in its run.
+  - A dungeon's creatures leave it only by dying: no bottle, charm or
+    bent mind takes one, nothing is stolen from one but coins, and
+    Farslay reaches one only from inside its run.  A key the guardian
+    carries is won by its death; a key lying on the floor is yours to
+    pick up.
   - While a game update waits, no new run starts; open runs go on.
   - DUNGEON PORTAL, inside a run and out of a fight, opens a portal to
     the warden's hall, once on each floor.  It waits there ten minutes,
@@ -130,6 +135,8 @@ Syntax: dungeon list                every run, its floor, level and party
                                     floor of the next run's (one run)
         dungeon clear [all]         slay the floor's creatures (ALL: and its
                                     guardian and boss); no experience
+        dungeon recover <run> [open|finish]  a guardian or boss gone
+                                    without a kill (below)
         dungeon loot <level> <quality> [slot|fist] [class]   make a piece
         dungeon loot check [n]      n rolls of every class and quality at
                                     10, 30 and 50, against the ceilings
@@ -167,6 +174,20 @@ change; TUNE RESET <key> undoes one.
 
 A crash or reboot closes the runs that were open as reason=crash at the
 next boot; their players wake in the hall with their cooldown refunded.
+
+A run's creatures leave it only by dying, for mortals: trap the soul,
+charm person, dominate mind, STEAL (but coins) and Farslay from outside
+the run are refused, and a creature gives or drops nothing.  Staff keep
+PURGE, SLAY, TRANSFER and the rest.  A guardian or boss gone from the
+world without a kill (a PURGE) opens nothing and pays nothing: at the
+next tick it stands again at its post, a guardian with a new vault key
+if its run's key went with it (logged, and on WIZINFO).  SLAY and CLEAR
+ALL kill as always.  RECOVER <run> reports the floor and stands a
+vanished one up now; OPEN counts the floor's guardian gone and opens its
+stair with no drop, experience or quest points (its key left on the
+floor); FINISH, on the last floor, counts the boss slain and completes
+the run with its completion rewards -- quest points and achievements,
+no boss drop.  Both are logged and go to WIZINFO.
 
 Themes, parties, bosses: a run's theme is drawn from its seed by the
 themes row of tuning.dat (a weight of 0 never comes up); DUNGEON THEME
