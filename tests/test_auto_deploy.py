@@ -20,6 +20,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -39,8 +40,11 @@ def git(cwd: Path, *args: str) -> str:
                           text=True).stdout.strip()
 
 
-@unittest.skipIf(SKIP is not None, SKIP or "")
-class AutoDeployDecisionTests(unittest.TestCase):
+class AutoDeployHarness(unittest.TestCase):
+    """The throwaway repository, fake GitHub, fake probe and fake
+    toc-deploy every decision test plays the real script against. No tests
+    of its own."""
+
     def setUp(self) -> None:
         self.tmp = Path(tempfile.mkdtemp(prefix="toc-auto-deploy-"))
         self.origin = self.tmp / "origin.git"
@@ -79,6 +83,11 @@ class AutoDeployDecisionTests(unittest.TestCase):
         (self.bin / "toc-deploy").write_text(
             "#!/bin/sh\necho \"$TOC_DEPLOY_REF $TOC_DEPLOY_ROLLBACK\" >> " + str(self.calls) +
             "\n[ -z \"$FAKE_DEPLOY_FAILS\" ]\n")
+        # The lock is not what these tests are about; where flock is not
+        # installed (macOS) a stand-in that always gets it lets the hold
+        # tests run there too. The decision tests below still skip.
+        if shutil.which("flock") is None:
+            (self.bin / "flock").write_text("#!/bin/sh\nexit 0\n")
         for f in self.bin.iterdir():
             f.chmod(0o755)
         self.mark_live(self.live)
@@ -120,8 +129,8 @@ class AutoDeployDecisionTests(unittest.TestCase):
         return json.dumps({"jobs": jobs})
 
     def run_script(self, fake_ci: str = "", deploy_fails: bool = False,
-                   players: str = "0", fake_jobs: str | None = None) -> str:
-        env = dict(os.environ,
+                   players: str = "0", fake_jobs: str | None = None, **extra: str) -> str:
+        env = dict(os.environ, **extra,
                    PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}",
                    BUILD=str(self.build), CURRENT=str(self.current),
                    STATE_DIR=str(self.state), TOC_DEPLOY_LOCK=str(self.tmp / "lock"),
@@ -130,13 +139,16 @@ class AutoDeployDecisionTests(unittest.TestCase):
                    FAKE_JOBS=self.jobs() if fake_jobs is None else fake_jobs,
                    TOC_PLAYERS_PROBE=str(self.bin / "players"), FAKE_PLAYERS=players,
                    TOC_PLAYERS_WARN_SECONDS="0")
-        subprocess.run(["sh", str(SCRIPT)], env=env, capture_output=True, text=True)
+        self.last = subprocess.run(["sh", str(SCRIPT)], env=env, capture_output=True, text=True)
         return (self.current / "log" / "auto-deploy.status").read_text() \
             if (self.current / "log" / "auto-deploy.status").exists() else ""
 
     def deploys(self) -> list:
         return self.calls.read_text().split("\n")[:-1] if self.calls.exists() else []
 
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class AutoDeployDecisionTests(AutoDeployHarness):
     def test_nothing_new_does_nothing(self) -> None:
         self.run_script()
         self.assertEqual([], self.deploys())
@@ -390,6 +402,159 @@ class AutoDeployDecisionTests(unittest.TestCase):
         self.assertEqual([f"{tip} 1"], self.deploys())
 
 
+HOLD_SKIP = next((f"needs {t}" for t in ("sh", "git", "python3", "awk")
+                  if shutil.which(t) is None), None)
+
+
+@unittest.skipIf(HOLD_SKIP is not None, HOLD_SKIP or "")
+class DungeonHoldTests(AutoDeployHarness):
+    """Owner, 2026-12-02: a deploy restart cut a level-54 run off at floor
+    4, and "Sure" to holding deploys while a run is going. The real script,
+    on macOS too (a stand-in flock): open runs in the game's journal hold a
+    commit that would otherwise ship -- [deploy with players] included --
+    and area/deploy_pending.txt closes the dungeons to new runs meanwhile;
+    the wait is capped; [deploy now] never waits; the marker goes after the
+    deploy and whenever nothing is pending."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        (self.current / "area").mkdir(parents=True, exist_ok=True)
+        self.journal = self.current / "area" / "dungeon_runs.txt"
+        self.marker = self.current / "area" / "deploy_pending.txt"
+        self.journal.write_text("next 2\ncrashed 1 1796248196\n")
+
+    def open_run(self, test: int = 0) -> None:
+        started = int(time.time()) - 600
+        self.journal.write_text(f"next 3\nopen 2 {started} 77 {test} 54 4 17 22\n"
+                                "mode 2 normal cave\ncrashed 1 1796248196\n")
+
+    def close_runs(self) -> None:
+        self.journal.write_text("next 3\ncrashed 1 1796248196\n")
+
+    def test_an_open_run_holds_the_deploy_and_closes_the_dungeons(self) -> None:
+        code = self.commit("fix", {"src/game.c": "int r1;\n"})
+        green = self.ci(code, "completed", "success")
+        self.open_run()
+        for _ in range(2):
+            status = self.run_script(green)
+            self.assertIn("waiting: 1 dungeon run(s) in progress", status)
+            self.assertIn("waiting: 1 dungeon run(s) in progress", self.last.stdout)
+            self.assertEqual([], self.deploys())
+            self.assertTrue(self.marker.exists(), "the game is told to start no new run")
+            self.assertFalse((self.state / "attempted").exists(), "held, not tried")
+        self.assertIn(code, (self.state / "dungeon-wait").read_text())
+        self.close_runs()
+        self.assertIn("deployed", self.run_script(green))
+        self.assertEqual([f"{code} 1"], self.deploys())
+        self.assertFalse(self.marker.exists(), "removed after the deploy")
+        self.assertFalse((self.state / "dungeon-wait").exists())
+
+    def test_a_staff_test_run_does_not_hold(self) -> None:
+        code = self.commit("fix", {"src/game.c": "int r2;\n"})
+        self.open_run(test=1)
+        self.assertIn("deployed", self.run_script(self.ci(code, "completed", "success")))
+        self.assertEqual([f"{code} 1"], self.deploys())
+        self.assertFalse(self.marker.exists())
+
+    def test_the_wait_is_capped(self) -> None:
+        code = self.commit("fix", {"src/game.c": "int r3;\n"})
+        green = self.ci(code, "completed", "success")
+        self.open_run()
+        self.assertIn("in 60 minutes at most",
+                      self.run_script(green, TOC_DUNGEON_WAIT_MAX="3600"))
+        # A record for another commit is not this one's wait.
+        (self.state / "dungeon-wait").write_text(f"{self.live} {int(time.time()) - 7200}\n")
+        self.assertIn("waiting: 1 dungeon run(s)",
+                      self.run_script(green, TOC_DUNGEON_WAIT_MAX="3600"))
+        self.assertEqual([], self.deploys())
+        (self.state / "dungeon-wait").write_text(f"{code} {int(time.time()) - 3601}\n")
+        status = self.run_script(green, TOC_DUNGEON_WAIT_MAX="3600")
+        self.assertIn("deployed", status)
+        self.assertIn("1 dungeon run(s) still open after 60 minutes", status)
+        self.assertEqual([f"{code} 1"], self.deploys())
+        self.assertFalse(self.marker.exists())
+        # The default cap is three hours.
+        self.assertIn('DUNGEON_WAIT_MAX="${TOC_DUNGEON_WAIT_MAX:-10800}"', SCRIPT.read_text())
+
+    def test_deploy_now_does_not_wait(self) -> None:
+        code = self.commit("hotfix\n\n[deploy now]", {"src/game.c": "int r4;\n"})
+        self.open_run()
+        status = self.run_script(fake_ci="")
+        self.assertIn("deployed", status)
+        self.assertNotIn("dungeon run", status)
+        self.assertEqual([f"{code} 1"], self.deploys())
+        self.assertFalse(self.marker.exists())
+
+    def test_deploy_with_players_waits_for_runs_before_warning(self) -> None:
+        queue = self.current / "area" / "webadmin.queue"
+        queue.write_text("")
+        code = self.commit("fix", {"src/game.c": "int r5;\n"})
+        green = self.ci(code, "completed", "success")
+        tip = self.commit("ship it\n\n[deploy with players]", {"README.md": "now\n"})
+        self.open_run()
+        self.assertIn("waiting: 1 dungeon run(s) in progress", self.run_script(green, players="2"))
+        self.assertEqual([], self.deploys())
+        self.assertEqual("", queue.read_text(), "no restart warning while it waits")
+        self.assertTrue(self.marker.exists())
+        self.close_runs()
+        status = self.run_script(green, players="2")
+        self.assertIn("[deploy with players], 2 player(s) online", status)
+        self.assertEqual([f"{tip} 1"], self.deploys())
+        self.assertIn("restarts for an update in one minute", queue.read_text())
+        self.assertFalse(self.marker.exists())
+
+    def test_the_player_hold_and_a_stopped_game_leave_the_dungeons_alone(self) -> None:
+        """Held for players, nothing is about to ship: the dungeons stay
+        open. A game that is not running has no run to protect."""
+        code = self.commit("fix", {"src/game.c": "int r6;\n"})
+        green = self.ci(code, "completed", "success")
+        self.open_run()
+        self.assertIn("holding", self.run_script(green, players="1"))
+        self.assertFalse(self.marker.exists())
+        self.assertIn("deployed", self.run_script(green, players="down"))
+        self.assertEqual([f"{code} 1"], self.deploys())
+
+    def test_a_marker_is_removed_when_nothing_is_pending(self) -> None:
+        self.marker.write_text("abc 2026-12-02T00:00:00Z\n")
+        self.run_script()
+        self.assertFalse(self.marker.exists(), "nothing new: no marker")
+        code = self.commit("fix", {"src/game.c": "int r7;\n"})
+        self.marker.write_text("abc 2026-12-02T00:00:00Z\n")
+        self.assertIn("waiting for CI", self.run_script(self.ci(code, "in_progress")))
+        self.assertFalse(self.marker.exists(), "waiting for CI is not a deploy pending")
+
+    def test_a_deploy_by_hand_names_the_runs_it_will_close(self) -> None:
+        deploy = DEPLOY.read_text()
+        start = deploy.index('runs_file="$CURRENT/area/dungeon_runs.txt"')
+        block = deploy[start:deploy.index("\nfi\n", start) + 4]
+        started = int(time.time()) - 1500
+        self.journal.write_text(f"next 5\nopen 3 {started} 9 0 54 4 17 22\nmode 3 normal cave\n"
+                                f"open 4 {started} 1 1 10 4\n")
+        out = subprocess.run(["sh", "-eu", "-c", block], env=dict(os.environ, CURRENT=str(self.current)),
+                             capture_output=True, text=True, check=True)
+        self.assertIn("WARNING", out.stderr)
+        self.assertIn("run #3: level 54, 25 minutes in, members (serials): 17 22", out.stderr)
+        self.assertIn("run #4 (staff test)", out.stderr)
+        self.close_runs()
+        out = subprocess.run(["sh", "-eu", "-c", block], env=dict(os.environ, CURRENT=str(self.current)),
+                             capture_output=True, text=True, check=True)
+        self.assertEqual("", out.stderr)
+        self.assertNotIn("TOC_DUNGEON", deploy, "a deploy by hand never waits")
+
+    def test_the_marker_is_state_that_is_never_synced(self) -> None:
+        sync = (ROOT / "deploy" / "windows-vm" / "toc-state-sync").read_text()
+        self.assertNotIn("deploy_pending", sync, "ephemeral: never committed")
+        for path in (DEPLOY, ROOT / "scripts" / "toc_sync_area.sh"):
+            runtime = path.read_text().split("runtime_txt=", 1)[1].split('"')[1].split()
+            self.assertIn("deploy_pending.txt", runtime, path.name)
+        self.assertIn(":(exclude)area/deploy_pending.txt", SCRIPT.read_text())
+        workflow = (ROOT / ".github" / "workflows" / "validate.yml").read_text()
+        self.assertIn("- 'area/deploy_pending.txt'",
+                      workflow[workflow.index("paths-ignore:"):workflow.index("pull_request:")])
+        self.assertIn("area/deploy_pending.txt", (ROOT / ".gitignore").read_text().split())
+        self.assertIn('"deploy_pending.txt"', (ROOT / "tests" / "live_mud.py").read_text())
+
+
 try:
     from live_mud import LiveMud, skip_reason
     LIVE_SKIP = skip_reason()
@@ -414,6 +579,72 @@ class PlayersProbeLiveTests(unittest.TestCase):
         out = subprocess.run(["python3", str(PROBE), "127.0.0.1", "1"],
                              capture_output=True, text=True, timeout=30)
         self.assertEqual("down", out.stdout.strip())
+
+
+@unittest.skipIf(LIVE_SKIP is not None, LIVE_SKIP or "")
+class DungeonHoldLiveTests(unittest.TestCase):
+    """The game's half (src/dungeon_hold.c): while area/deploy_pending.txt
+    is there, a new run neither starts nor is joined; staff START TEST
+    still runs, an open run goes on and RETURN takes its member back; a
+    marker an hour old is a dead deployer's and is ignored; gone, START
+    works again."""
+
+    HALL, LO, HI = 39800, 40000, 59999
+    PW = "Zdunghold12"
+    REFUSED = "The dungeons close briefly for an update -- try again in a few minutes."
+
+    def make(self, mud, name: str, **fields) -> None:
+        from live_mud import create_character, patch_player_file
+        with mud.connect(timeout=120) as c:
+            create_character(c, name, self.PW)
+            c.send("quit")
+            assert c.wait_closed(), name
+        patch_player_file(mud, name, **fields)
+
+    def test_new_runs_wait_for_the_deploy(self) -> None:
+        from live_mud import login, room_of
+        with LiveMud(extra_env={"TOC_DUNGEON_ANY_ADDRESS": "1"}) as mud:
+            self.make(mud, "Zdhstaff", Levl=70, Room=self.HALL)
+            for name in ("Zdhmort", "Zdhpal", "Zdhlate"):
+                self.make(mud, name, Levl=12, Room=self.HALL, Wimpy=0)
+            marker = mud.root / "area" / "deploy_pending.txt"
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort, \
+                    mud.connect(timeout=120) as pal, mud.connect(timeout=120) as late:
+                login(staff, "Zdhstaff", self.PW)
+                login(mort, "Zdhmort", self.PW)
+                login(pal, "Zdhpal", self.PW)
+                login(late, "Zdhlate", self.PW)
+                staff.must("dungeon on", "OPEN")
+                mort.must("dungeon start", "Mind the stairs")
+                inside = room_of(staff, "Zdhmort")
+                self.assertTrue(self.LO <= inside <= self.HI, inside)
+
+                marker.write_text("abc1234 2026-12-02T00:00:00Z\n")
+                pal.must("dungeon start", self.REFUSED)
+                pal.must("dungeon start hard", self.REFUSED)
+                pal.must("dungeon join zdhmort", self.REFUSED)
+                self.assertEqual(room_of(staff, "Zdhpal"), self.HALL)
+                # Staff tests are never held.
+                staff.must("dungeon start test 10", "Mind the stairs")
+                staff.must("dungeon close", "closed")
+                # The open run goes on, and RETURN takes its member back.
+                self.assertRegex(mort.must("dungeon", "floor 1 of"), r"floor 1 of \d")
+                staff.sync(f"goto {inside}")
+                staff.sync("slay zdhmort")
+                staff.sync(f"goto {self.HALL}")
+                self.assertFalse(self.LO <= room_of(staff, "Zdhmort") <= self.HI)
+                mort.sync("stand")
+                mort.must("dungeon return", "back down")
+                self.assertTrue(self.LO <= room_of(staff, "Zdhmort") <= self.HI)
+
+                # A deployer that died an hour ago does not close them.
+                old = time.time() - 3700
+                os.utime(marker, (old, old))
+                pal.must("dungeon start", "Mind the stairs")
+                marker.write_text("abc1234 2026-12-02T00:00:00Z\n")
+                late.must("dungeon start", self.REFUSED)
+                marker.unlink()
+                late.must("dungeon start", "Mind the stairs")
 
 
 class GameProbeTests(unittest.TestCase):

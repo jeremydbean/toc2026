@@ -46,6 +46,7 @@
 #include "dungeon_map.h"    /* phase 3a: maps (the hook block at the end) */
 #include "dungeon_portal.h" /* phase 3b: the town portal, the Oracle (hooks at the end) */
 #include "dungeon_autotune.h" /* phase 4: the auto-balancer (its hook below RELOAD) */
+#include "dungeon_hold.h"   /* deploys wait for runs: START/JOIN refused while one is pending */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -3979,6 +3980,8 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
             send_to_char( "DUNGEON START, or DUNGEON START HARD.\n\r", ch );
             return;
         }
+        if ( dungeon_hold_refuses( ch ) )     /* deploy hold (dungeon_hold.c) */
+            return;
         dungeon_start( ch, false, 0, !str_cmp( word, "hard" ) );
         return;
     }
@@ -3989,6 +3992,8 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
             send_to_char( "The dungeons are not open yet.\n\r", ch );
             return;
         }
+        if ( dungeon_hold_refuses( ch ) )     /* deploy hold (dungeon_hold.c) */
+            return;
         dungeon_join( ch, argument );
         return;
     }

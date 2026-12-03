@@ -74,6 +74,7 @@ on:
       - 'area/dungeon_switch.txt'
       - 'area/dungeon_runs.txt'
       - 'area/dungeon_autotune.txt'
+      - 'area/deploy_pending.txt'
       - 'area/built/**'
   pull_request:
   # A full regression whatever changed: every night, and by hand.

@@ -82,7 +82,7 @@ healthy() {
 runtime_txt="shutdown.txt ban.txt bugs.txt ideas.txt typos.txt notes.txt
              wizlist.txt offense.txt relics.txt not.txt
              pkilldata.txt dpsboard.txt dungeon_switch.txt dungeon_runs.txt
-             dungeon_autotune.txt"
+             dungeon_autotune.txt deploy_pending.txt"
 
 # Copy the code in one tree over another, and nothing the running game
 # owns: sync_code SRC DST [rsync options]. It is the install (build tree
@@ -442,6 +442,22 @@ if [ -n "$token" ]; then
         curl -s --max-time 5 -H @- http://127.0.0.1:9001/api/admin/status |
         grep -o '"count":[0-9]*' | head -1 || true
 fi
+# Dungeon runs going now (dungeon.c's journal, "open" lines) close as
+# crashes at the restart, their members' cooldown refunded at login.
+# toc-auto-deploy waits for them; by hand that is staff's call, so this
+# only names them (owner, 2026-12-02).
+runs_file="$CURRENT/area/dungeon_runs.txt"
+if [ -f "$runs_file" ] && grep -q '^open ' "$runs_file" 2>/dev/null; then
+    echo "   WARNING: these dungeon runs are in progress and will close as crashes:" >&2
+    awk -v now="$(date +%s)" '$1 == "open" && NF >= 7 {
+        members = ""
+        for (i = 8; i <= NF; i++) members = members " " $i
+        printf "     run #%s%s: level %s, %d minutes in, members (serials):%s\n", \
+            $2, ($5 == "1" ? " (staff test)" : ""), $6, (now - $3) / 60, \
+            (members == "" ? " none" : members)
+    }' "$runs_file" >&2 || true
+fi
+
 # Somebody being connected is not a reason to hold. The update is
 # already built and validated by this point, and holding a validated
 # update until the mud happens to be empty is the worse failure --

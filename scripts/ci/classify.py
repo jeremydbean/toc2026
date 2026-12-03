@@ -73,7 +73,7 @@ STATE_GLOBS = [
     "area/pkilldata.txt", "area/wizlist.txt", "area/offense.txt",
     "area/relics.txt", "area/not.txt", "area/ban.txt", "area/dpsboard.txt",
     "area/dungeon/tuning.live.dat", "area/dungeon_switch.txt", "area/dungeon_runs.txt",
-    "area/dungeon_autotune.txt",
+    "area/dungeon_autotune.txt", "area/deploy_pending.txt",
 ]
 
 # Paths that look narrow but are not: the shared harness, CI and deploy
@@ -127,6 +127,9 @@ DEPLOY_EXCLUDES = [
     "area/dungeon_switch.txt", "area/dungeon_runs.txt",
     # And the auto-balancer's switch (dungeon_autotune.c, phase 4).
     "area/dungeon_autotune.txt",
+    # And toc-auto-deploy's own marker while it waits for dungeon runs
+    # (dungeon_hold.c): host state, never synced, never deployed.
+    "area/deploy_pending.txt",
 ]
 
 

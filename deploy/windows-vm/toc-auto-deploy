@@ -48,6 +48,17 @@
 #     commit, for a session that can only push (a minute's warning, then
 #     the same announce and save).
 #
+#   * no dungeon run is going (owner, 2026-12-02: a level-54 run was cut
+#     off at floor 4 by a deploy restart). Once a commit would otherwise
+#     ship, the open runs in the game's journal (area/dungeon_runs.txt,
+#     "open" lines; a staff test run does not count) hold it, and
+#     area/deploy_pending.txt tells the game to start no new run or let
+#     anyone join one (dungeon_hold.c) so the open ones drain. The hold is
+#     capped (TOC_DUNGEON_WAIT_MAX, three hours from the first wait for
+#     that commit); after it the deploy goes ahead and says so. The marker
+#     is removed on every way out but that wait. [deploy now] does not
+#     wait, for emergencies; a deploy by hand only warns.
+#
 # Then it runs toc-deploy pinned to that commit, so code pushed while it
 # was waiting for CI cannot ride along unchecked, with rollback on: an
 # unattended deploy that does not come back healthy puts the old code
@@ -92,6 +103,14 @@ fi
 # The job whose success, and nothing else, means CI vouches for a commit.
 # validate.yml names it; change the two together.
 GATE_JOB="${TOC_GATE_JOB:-deploy-gate}"
+# The dungeons' open-run journal (dungeon.c) and the marker that closes
+# them to new runs while a deploy waits (dungeon_hold.c); the cap on that
+# wait, in seconds, and the record of when the wait for a commit began.
+DUNGEON_RUNS="${TOC_DUNGEON_RUNS:-$CURRENT/area/dungeon_runs.txt}"
+DEPLOY_PENDING="${TOC_DEPLOY_PENDING:-$CURRENT/area/deploy_pending.txt}"
+DUNGEON_WAIT_MAX="${TOC_DUNGEON_WAIT_MAX:-10800}"
+case "$DUNGEON_WAIT_MAX" in ''|*[!0-9]*) DUNGEON_WAIT_MAX=10800 ;; esac
+DUNGEON_WAIT="$STATE_DIR/dungeon-wait"
 
 mkdir -p "$STATE_DIR"
 
@@ -247,6 +266,42 @@ has_marker() {
     sed 's/^[[:space:]]*//; s/[[:space:]]*$//' | grep -qxF "$1"
 }
 
+# How many runs the journal FILE has open, staff test runs aside (an
+# "open <id> <started> <seed> <test> <level> <floors> [serial...]" line,
+# dungeon_journal_save). No journal is no run.
+open_dungeon_runs() {
+    [ -r "$1" ] || { echo 0; return 0; }
+    awk '$1 == "open" && NF >= 7 && $5 == "0" { n++ } END { print n + 0 }' "$1" 2>/dev/null ||
+        echo 0
+}
+
+# dungeon_wait_began COMMIT NOW: when the wait for COMMIT began, recorded
+# the first time it is asked; a wait for another commit starts again.
+dungeon_wait_began() {
+    began=$(awk -v c="$1" '$1 == c { print $2; exit }' "$DUNGEON_WAIT" 2>/dev/null || true)
+    case "$began" in
+        ''|*[!0-9]*)
+            began=$2
+            printf '%s %s\n' "$1" "$2" > "$DUNGEON_WAIT" 2>/dev/null || true ;;
+    esac
+    echo "$began"
+}
+
+# The marker the game reads (dungeon_hold.c): while it is there, no new
+# dungeon run starts. Written whole; a failure costs the hold, not the
+# deploy.
+deploy_pending() {
+    tmp="$DEPLOY_PENDING.tmp"
+    if printf '%s %s\n' "$1" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$tmp" 2>/dev/null &&
+       mv -f "$tmp" "$DEPLOY_PENDING" 2>/dev/null; then
+        chown toc:toc "$DEPLOY_PENDING" 2>/dev/null || true
+    else
+        rm -f "$tmp" 2>/dev/null || true
+        logger -t toc-auto-deploy "cannot write $DEPLOY_PENDING" 2>/dev/null || true
+    fi
+    return 0
+}
+
 status() {
     printf '%s %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$*" > "$STATUS.tmp" &&
         mv "$STATUS.tmp" "$STATUS"
@@ -262,7 +317,10 @@ if ! flock -n 9; then
     exit 0
 fi
 # Every way out of here, with the lock let go first (see GIT_HOST_ACTIONS).
-trap 'rc=$?; exec 9>&-; hand_over_git_requests || true; exit $rc' EXIT
+# The deploy-pending marker goes too, unless this run is the one waiting
+# on dungeon runs: after a deploy, and whenever nothing is pending.
+keep_pending=0
+trap 'rc=$?; exec 9>&-; hand_over_git_requests || true; [ "$keep_pending" = 1 ] || rm -f "$DEPLOY_PENDING"; exit $rc' EXIT
 
 git -C "$BUILD" checkout --quiet -- . 2>/dev/null || true
 git -C "$BUILD" fetch --quiet origin main
@@ -312,7 +370,7 @@ deployable() {
         ':(exclude)area/ban.txt' ':(exclude)area/dpsboard.txt' \
         ':(exclude)area/dungeon/tuning.live.dat' \
         ':(exclude)area/dungeon_switch.txt' ':(exclude)area/dungeon_runs.txt' \
-        ':(exclude)area/dungeon_autotune.txt' \
+        ':(exclude)area/dungeon_autotune.txt' ':(exclude)area/deploy_pending.txt' \
         ':(exclude)area/built'
 }
 changed=$(deployable diff --name-only "$live" "$target")
@@ -350,8 +408,10 @@ if [ -f "$STATE_DIR/rolled-back" ]; then
     done < "$STATE_DIR/rolled-back"
 fi
 
+deploy_now=0
 if git -C "$BUILD" log -1 --format=%B "$effective" | has_marker '[deploy now]'; then
     why="[deploy now] on $effective_short"
+    deploy_now=1
 else
     # The run that vouches for $effective is the newest Validate run on a
     # push to main for $effective or a commit built on it: a later push
@@ -458,6 +518,7 @@ fi
 # minute's warning here, then toc-deploy's own announce, save and
 # announce before the stop.
 players=$(players_online)
+warn_players=0
 case "$players" in
     0) ;;
     down)
@@ -476,20 +537,50 @@ case "$players" in
             exit 0
         fi
         why="$why; [deploy with players], $who"
-        queue="$CURRENT/area/webadmin.queue"
-        if [ -f "$queue" ]; then
-            python3 -c 'import fcntl, sys
+        warn_players=1 ;;
+esac
+
+# Nobody's dungeon run is cut off either (owner, 2026-12-02), [deploy
+# with players] or not: the marker first, so no run starts between the
+# count and the deploy, then the journal. While runs are open the commit
+# waits, not attempted, with the marker left for the game; after
+# DUNGEON_WAIT_MAX it ships over them (they close as crashes, their
+# members' cooldown refunded at login). [deploy now] is the emergency
+# and does not wait. A game that is not running has no run to protect.
+deploy_pending "$short"
+if [ "$deploy_now" = 0 ] && [ "$players" != down ]; then
+    runs=$(open_dungeon_runs "$DUNGEON_RUNS")
+    if [ "$runs" -gt 0 ]; then
+        now=$(date +%s)
+        began=$(dungeon_wait_began "$effective" "$now")
+        waited=$((now - began))
+        if [ "$waited" -lt "$DUNGEON_WAIT_MAX" ]; then
+            keep_pending=1
+            status "waiting: $runs dungeon run(s) in progress; deploying $short when they end, or in $(( (DUNGEON_WAIT_MAX - waited + 59) / 60 )) minutes at most ($why)"
+            logger -t toc-auto-deploy "waiting: $runs dungeon run(s) in progress before deploying $short" 2>/dev/null || true
+            exit 0
+        fi
+        why="$why; $runs dungeon run(s) still open after $((waited / 60)) minutes"
+        logger -t toc-auto-deploy "dungeon wait cap reached: deploying $short over $runs open run(s)" 2>/dev/null || true
+    fi
+fi
+
+if [ "$warn_players" = 1 ]; then
+    queue="$CURRENT/area/webadmin.queue"
+    if [ -f "$queue" ]; then
+        python3 -c 'import fcntl, sys
 with open(sys.argv[1], "a", encoding="ascii") as f:
     fcntl.lockf(f.fileno(), fcntl.LOCK_EX)
     f.write(sys.argv[2] + "\n")' "$queue" \
-                "announce|The game restarts for an update in one minute. Finish your fight; everyone is saved first." \
-                2>/dev/null || true
-        fi
-        status "warning players ($who): deploying $short in ${TOC_PLAYERS_WARN_SECONDS:-60}s ($why)"
-        sleep "${TOC_PLAYERS_WARN_SECONDS:-60}" ;;
-esac
+            "announce|The game restarts for an update in one minute. Finish your fight; everyone is saved first." \
+            2>/dev/null || true
+    fi
+    status "warning players ($who): deploying $short in ${TOC_PLAYERS_WARN_SECONDS:-60}s ($why)"
+    sleep "${TOC_PLAYERS_WARN_SECONDS:-60}"
+fi
 
 echo "$effective" > "$STATE_DIR/attempted"
+rm -f "$DUNGEON_WAIT"
 status "deploying $short ($why)"
 logger -t toc-auto-deploy "deploying $short ($why)" 2>/dev/null || true
 rc=0

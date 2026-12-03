@@ -92,6 +92,8 @@ area/ideas.txt.*
 area/dungeon_switch.txt
 area/dungeon_runs.txt
 area/dungeon_autotune.txt
+# toc-auto-deploy's marker while a deploy waits for dungeon runs (host only).
+area/deploy_pending.txt
 area/dungeon/tuning.live.dat
 area/*.txt.tmp
 area/dungeon/*.tmp

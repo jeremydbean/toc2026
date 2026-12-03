@@ -100,6 +100,7 @@ set(SRC_FILES
     src/dungeon_herald.c
     src/dungeon_map.c
     src/dungeon_portal.c
+    src/dungeon_hold.c
     src/dungeon_gmcp.c
     src/dungeon_autotune.c
     src/fate.c

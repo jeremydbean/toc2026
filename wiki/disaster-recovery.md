@@ -229,7 +229,16 @@ online do not hold it (2026-11-29: MSSP's MORTALS count, read with
 `toc-game-probe --mortals`); they get the deploy's warning and save like
 anyone. `[deploy with players]` on a line of its own, in any commit
 waiting to ship, lifts the hold after a minute's warning. A game that is not
-running at all is deployed. A deploy by hand is the other override; both
+running at all is deployed.
+It also waits for open dungeon runs (owner, 2026-12-02), `[deploy with
+players]` or not: while `area/dungeon_runs.txt` has an `open` line (a staff
+test run aside) the status reads `waiting: N dungeon run(s) in progress`,
+and `area/deploy_pending.txt` stops new runs from starting or being joined
+so the open ones end. After three hours from its first wait for a commit
+(`TOC_DUNGEON_WAIT_MAX`, seconds) it deploys anyway and says so; `[deploy
+now]` does not wait. The marker is removed after the deploy and whenever
+nothing is pending; the game ignores one older than an hour. A deploy by
+hand does not wait, but prints the open runs it will close as crashes. A deploy by hand is the other override; both
 markers are explained once, in [New Machine Setup](new-machine-setup.md)
 ("Ship code from anywhere"). Docs, tests and state-sync commits never
 trigger it. What it
