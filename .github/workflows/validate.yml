@@ -92,12 +92,16 @@ on:
         type: boolean
         default: false
 
-# A push while a run is going makes that run pointless: it validates code
-# already replaced. Changes cancel changes; the nightly and manual runs
-# have a group of their own and are never cancelled by a push.
+# A push no longer cancels the run going on main (Dec 3, 2026): five
+# pushes in a row once cancelled each other's runs and nothing deployed
+# for three hours, though every commit was good. A push now waits its
+# turn; GitHub keeps one run going and one waiting per group, and a newer
+# push replaces the one waiting, so the newest commit always runs next.
+# A pull request's new push still cancels its old run. The nightly and
+# manual runs have a group of their own.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-${{ (github.event_name == 'push' || github.event_name == 'pull_request') && 'change' || github.event_name }}
-  cancel-in-progress: ${{ github.event_name == 'push' || github.event_name == 'pull_request' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
