@@ -4847,6 +4847,10 @@ void do_recite( CHAR_DATA *ch, char *argument )
       }
 	if ( added_holylight )
 	  REMOVE_BIT(ch->act, PLR_HOLYLIGHT);
+	/* Refused, and the scroll kept, at a dungeon's creature from
+	   outside its run (mob protection, Dec 2, 2026). */
+	if ( dungeon_farslay_refused( ch, victim ) )
+	  return;
     }
     else
     {
@@ -5250,6 +5254,10 @@ void do_steal( CHAR_DATA *ch, char *argument )
 	     ch, NULL, victim, TO_CHAR );
 	return;
     }
+    /* Nor a dungeon run's creature (mob protection, Dec 2, 2026): a
+       guardian's vault key and the tattered map are won by its death. */
+    if ( dungeon_steal_refused( ch, victim, arg1 ) )
+	return;
 
     if (victim->position == POS_FIGHTING)
     {

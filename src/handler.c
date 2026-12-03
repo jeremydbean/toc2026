@@ -18,6 +18,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "dungeon_loot.h"   /* dungeon_worn_check (phase 2b) */
+#include "dungeon.h"        /* dungeon_creature (mob protection) */
 #include <stdlib.h>
 #include <stdlib.h>
 
@@ -4225,6 +4226,12 @@ bool can_see_obj( CHAR_DATA *ch, const OBJ_DATA *obj )
  */
 bool can_drop_obj( CHAR_DATA *ch, OBJ_DATA *obj )
 {
+    /* A dungeon run's creature lets go of nothing while it lives -- GIVE,
+       DROP, PUT, an ORDER to any of them: a guardian's vault key is won by
+       its death (mob protection, dungeon.c, Dec 2, 2026). */
+    if ( dungeon_creature( ch ) && !is_staff( ch ) )
+	return false;
+
     if ( !IS_SET(obj->extra_flags, ITEM_NODROP) )
 	return true;
 

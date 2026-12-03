@@ -28,6 +28,7 @@
 #include <limits.h>
 #include "merc.h"
 #include "interp.h"
+#include "dungeon.h"
 
 /* Declared in fight.c only. */
 void    set_fighting    ( CHAR_DATA *ch, CHAR_DATA *victim );
@@ -364,6 +365,10 @@ static bool dominate_refused( CHAR_DATA *ch, CHAR_DATA *victim )
         act( "$N answers to Hyrule; its mind will not bend to yours.", ch, NULL, victim, TO_CHAR );
         return true;
     }
+    /* Nor a dungeon run's creature (mob protection, Dec 2, 2026). */
+    if ( dungeon_creature_kept( ch, victim,
+             "$N answers to the dungeon; its mind will not bend to yours." ) )
+        return true;
     if ( is_treasure_goblin( victim ) )
     {
         act( "$N thinks only of treasure; there is no room in its mind for you.",

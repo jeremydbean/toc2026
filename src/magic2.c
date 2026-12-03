@@ -20,6 +20,7 @@
 #include "numparse.h"
 #include "interp.h"
 #include "magic.h"
+#include "dungeon.h"
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_look	);
@@ -3866,6 +3867,12 @@ void spell_vengence( int sn, int level, CHAR_DATA *ch, void *vo )
         return;
     }
 
+    /* A dungeon's creature falls to Farslay only from inside its run
+       (mob protection, Dec 2, 2026): read from anywhere it opened another
+       party's stair. */
+    if ( dungeon_farslay_refused( ch, victim ) )
+        return;
+
     /* Even odds, tilted by a clover's luck: the caster's toward the
        victim, the victim's back toward the caster (holiday.c). */
     chance = number_percent()
@@ -5020,6 +5027,12 @@ void spell_trap_the_soul_fixed(int sn,int level, CHAR_DATA *ch, void *vo)
              ch, NULL, victim, TO_CHAR );
         return;
       }
+
+      /* Nor a dungeon run's creature (mob protection, Dec 2, 2026): a
+         bottled boss left the world and the run paid its completion. */
+      if ( dungeon_creature_kept( ch, victim,
+             "$N's soul is bound to the dungeon; no bottle will hold it." ) )
+        return;
 
       /* is_protected_npc too: the training dummy stands in an arena, which
          is_safe_spell waves through, and bottling it carried it out of the

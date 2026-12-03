@@ -20,6 +20,7 @@
 #include "interp.h"
 #include "magic.h"
 #include "dungeon_loot.h"
+#include "dungeon.h"
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_look		);
@@ -987,6 +988,21 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	}
     }
 
+    /* Nor a dungeon's creature (mob protection, Dec 2, 2026): a bottle or
+       a charm takes it from its run without a kill. Refused before the
+       mana and the provocation; the spells refuse too, for items. */
+    if ( victim != NULL && victim != ch && dungeon_creature( victim ) )
+    {
+	if ( skill_table[sn].spell_fun == spell_charm_person
+	&&   dungeon_creature_kept( ch, victim,
+		 "$N's will belongs to the dungeon; your charm finds no hold on it." ) )
+	    return;
+	if ( skill_table[sn].spell_fun == spell_trap_the_soul_fixed
+	&&   dungeon_creature_kept( ch, victim,
+		 "$N's soul is bound to the dungeon; no bottle will hold it." ) )
+	    return;
+    }
+
     /* Nor a charm on a mobile somebody is in (a switched immortal, a
        projection): refused before the mana and the provocation, or the
        refused cast still started a fight with them (review, 2026-11-13). */
@@ -1892,6 +1908,13 @@ void spell_charm_person( int sn, int level, CHAR_DATA *ch, void *vo )
 	     ch, NULL, victim, TO_CHAR );
 	return;
     }
+
+    /* Nor anything of a dungeon run's (mob protection, Dec 2, 2026): a
+       charmed guardian was ORDERed to hand over its vault key. Wands,
+       scrolls and staves reach here without do_cast's refusal. */
+    if ( dungeon_creature_kept( ch, victim,
+	     "$N's will belongs to the dungeon; your charm finds no hold on it." ) )
+	return;
 
     /* Somebody is in it -- a switched immortal, a projection -- and a
        charm handed its master ORDERs run at their trust (review,

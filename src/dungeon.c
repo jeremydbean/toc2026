@@ -2702,6 +2702,352 @@ void dungeon_login( CHAR_DATA *ch )
     ch->pcdata->dungeon_run = 0;
 }
 
+/* ================================== mob protection (Dec 2, 2026) */
+/*
+ * A run's creatures -- every one with a dungeon tag: ordinary enemies,
+ * summoned adds, the guardians, the boss -- leave it only by dying. A
+ * mortal may not bottle one (trap the soul), charm or dominate one (a
+ * charmie can be ORDERed to hand over a key, or led out), lift what one
+ * carries (STEAL), or Farslay one from outside its run. Staff keep PURGE,
+ * SLAY, TRANSFER and the rest. And a guardian or boss that is gone from
+ * the world without a kill never opens a stair or ends a run: the tick
+ * stands it up again at its post (dungeon_update), and DUNGEON RECOVER is
+ * staff's way out of a floor that cannot be put right. A trap the soul
+ * bottled the boss and the run paid its completion (review, 2026-12-02).
+ */
+
+static DUNGEON_RUN *dungeon_staff_run( CHAR_DATA *ch, char *argument );
+
+bool dungeon_creature( const CHAR_DATA *ch )
+{
+    return ch != NULL && IS_NPC(ch) && ch->dungeon_tag != 0;
+}
+
+/* True, and said to ch (msg, or the default), when ch may not take victim
+   out of its run by anything but a kill. */
+bool dungeon_creature_kept( CHAR_DATA *ch, CHAR_DATA *victim, const char *msg )
+{
+    if ( !dungeon_creature( victim ) || is_staff( ch ) )
+        return false;
+    if ( ch != NULL )
+        act( msg != NULL ? msg : "$N belongs to the dungeon: only a kill takes $M from it.",
+             ch, NULL, victim, TO_CHAR );
+    return true;
+}
+
+/* Farslay from outside a creature's run: refused. Read inside the run it
+   is an instant kill like a fatality (a boss takes it as one hard blow,
+   dungeon_boss_cheats_death). */
+bool dungeon_farslay_refused( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    DUNGEON_RUN *run;
+
+    if ( !dungeon_creature( victim ) || is_staff( ch ) )
+        return false;
+    run = dungeon_run_by_id( DTAG_ID( victim->dungeon_tag ) );
+    if ( run != NULL && dungeon_in_run( run, ch ) )
+        return false;
+    if ( ch != NULL )
+        act( "The blade circles $N once and falls: the dungeon's creatures fall only to those "
+             "inside it.", ch, NULL, victim, TO_CHAR );
+    return true;
+}
+
+/* What a creature carries -- a guardian's vault key, the tattered map --
+   is won by its death: a mortal steals none of it (coins aside). That it
+   gives, drops or puts away none of it while it lives is can_drop_obj's
+   (handler.c). */
+bool dungeon_steal_refused( CHAR_DATA *ch, CHAR_DATA *victim, const char *what )
+{
+    if ( !dungeon_creature( victim ) || is_staff( ch ) || what == NULL
+    ||   !str_cmp( what, "platinum" ) || !str_cmp( what, "gold" )
+    ||   !str_cmp( what, "silver" ) || !str_cmp( what, "copper" ) )
+        return false;
+    act( "$N holds what $E carries too close to lift: in the dungeon, you win it.",
+         ch, NULL, victim, TO_CHAR );
+    return true;
+}
+
+/* A creature of floor f with the given role, alive anywhere in the world
+   (its floor first, then everywhere: staff may have TRANSFERed it). */
+static bool dungeon_role_alive( const DUNGEON_RUN *run, int f, int role )
+{
+    const DUNGEON_FLOOR *fl = &run->floor[f];
+    LIST_ITERATOR iter;
+    CHAR_DATA *wch;
+    int k;
+
+#define DROLE_IS( c ) ( IS_NPC(c) && (c)->dungeon_tag != 0 && DTAG_ID( (c)->dungeon_tag ) == run->id \
+                        && DTAG_FLOOR( (c)->dungeon_tag ) == f && DTAG_ROLE( (c)->dungeon_tag ) == role \
+                        && !( role == DROLE_MINI && dungeon_unique_mob( c ) ) )   /* a unique is no guardian */
+    for ( k = 0; k < fl->layout.count; k++ )
+        for ( wch = fl->room[k] != NULL ? fl->room[k]->people : NULL; wch != NULL;
+              wch = wch->next_in_room )
+            if ( DROLE_IS( wch ) )
+                return true;
+    FOR_EACH_CHARACTER( iter, wch )
+        if ( wch->in_room != NULL && DROLE_IS( wch ) )
+            return true;
+#undef DROLE_IS
+    return false;
+}
+
+/* The living creature of floor f with the given role, wherever it is. */
+static CHAR_DATA *dungeon_role_mob( const DUNGEON_RUN *run, int f, int role )
+{
+    LIST_ITERATOR iter;
+    CHAR_DATA *wch;
+
+    FOR_EACH_CHARACTER( iter, wch )
+        if ( wch->in_room != NULL && IS_NPC(wch) && wch->dungeon_tag != 0
+        &&   DTAG_ID( wch->dungeon_tag ) == run->id && DTAG_FLOOR( wch->dungeon_tag ) == f
+        &&   DTAG_ROLE( wch->dungeon_tag ) == role
+        &&   !( role == DROLE_MINI && dungeon_unique_mob( wch ) ) )   /* a unique is no guardian */
+            return wch;
+    return NULL;
+}
+
+/* Whether any vault key of this run is still in the world. */
+static bool dungeon_run_key_exists( const DUNGEON_RUN *run )
+{
+    LIST_ITERATOR iter;
+    OBJ_DATA *obj;
+
+    FOR_EACH_OBJECT( iter, obj )
+        if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_KEY
+        &&   obj->value[0] == run->id )
+            return true;
+    return false;
+}
+
+/* A guardian (or the boss) at its post again, for one that vanished: a
+   look of the theme at the floor's foe level, scaled for the party now.
+   A guardian whose floor has vaults and whose run's key went with it
+   carries a new key. */
+static bool dungeon_stand_again( DUNGEON_RUN *run, int f, int role )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    bool last = f == run->floors - 1;
+    int at = role == DROLE_MINI && last && fl->layout.guard >= 0 ? fl->layout.guard
+                                                                   : fl->layout.stairs;
+    int foe = fl->level + ( run->hard ? run->tune.hard_levels : 0 );
+    OBJ_INDEX_DATA *pkey = get_obj_index( OBJ_VNUM_DUNGEON_KEY );
+    CHAR_DATA *mob;
+    DRNG r;
+
+    if ( at < 0 || at >= fl->layout.count || fl->room[at] == NULL )
+        return false;
+    drng_seed( &r, run->seed, DRNG_ENEMIES, (uint32_t) ( 9000 + f * 10 + role ) );
+    mob = dungeon_mob_new( run, f, role, foe, dungeon_pool_pick( dungeon_run_theme( run ), &r, foe ),
+                           fl->room[at], dungeon_party_size( run ), dungeon_party_gear( run ) );
+    if ( mob == NULL )
+        return false;
+    if ( role == DROLE_MINI && fl->layout.vaults > 0 && pkey != NULL
+    &&   !dungeon_run_key_exists( run ) )
+    {
+        OBJ_DATA *key = create_object( pkey, -fl->level );
+
+        key->value[0] = run->id;
+        obj_to_char( key, mob );
+    }
+    act( "$n takes up its post again.", mob, NULL, NULL, TO_ROOM );
+    return true;
+}
+
+/* The tick found a guardian or boss gone without a kill: nothing opens,
+   nothing is paid; it stands again, said to staff and logged. If it
+   cannot, the floor stays shut and staff are told how to open it. */
+static void dungeon_vanished( DUNGEON_RUN *run, int f, int role )
+{
+    static int said_for[DUNGEON_MAX_RUNS];  /* the run/floor/role last said stuck */
+    char buf[MAX_STRING_LENGTH], fields[96];
+    const char *what = role == DROLE_BOSS ? "boss" : "guardian";
+    int key = DTAG( run->id, f, role );
+
+    if ( dungeon_stand_again( run, f, role ) )
+    {
+        snprintf( buf, sizeof(buf), "Dungeon run #%d floor %d: the %s left the world without a "
+                  "kill; it stands again (nothing opened, nothing paid).", run->id, f + 1, what );
+        log_string( buf );
+        wizinfo( buf, LEVEL_IMMORTAL );
+        snprintf( fields, sizeof(fields), "floor=%d role=%s result=respawned", f + 1,
+                  role == DROLE_BOSS ? "boss" : "mini" );
+        dungeon_log_event( run->id, "vanish", fields );
+        dungeon_to_party( run, role == DROLE_BOSS
+                          ? "{0BThe dungeon's master takes its throne again: only its death ends "
+                            "this run.{00\n\r"
+                          : "{0BThe stair's guardian takes up its post again: only its death "
+                            "opens the way.{00\n\r" );
+        said_for[run->slot] = 0;
+        return;
+    }
+    if ( said_for[run->slot] == key )
+        return;
+    said_for[run->slot] = key;
+    snprintf( buf, sizeof(buf), "Dungeon run #%d floor %d: the %s left the world without a kill and "
+              "could not stand again; the floor stays shut.  DUNGEON RECOVER %d %s opens it.",
+              run->id, f + 1, what, run->id, role == DROLE_BOSS ? "FINISH" : "OPEN" );
+    log_string( buf );
+    wizinfo( buf, LEVEL_IMMORTAL );
+    snprintf( fields, sizeof(fields), "floor=%d role=%s result=stuck", f + 1,
+              role == DROLE_BOSS ? "boss" : "mini" );
+    dungeon_log_event( run->id, "vanish", fields );
+}
+
+/* A living creature taken away by staff's choice: its keys to the floor
+   of its room (they stay the run's), then gone without a kill. */
+static void dungeon_take_away( CHAR_DATA *mob )
+{
+    OBJ_DATA *obj, *obj_next;
+
+    for ( obj = mob->carrying; obj != NULL; obj = obj_next )
+    {
+        obj_next = obj->next_content;
+        if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_KEY
+        &&   mob->in_room != NULL )
+        {
+            obj_from_char( obj );
+            obj_to_room( obj, mob->in_room );
+        }
+    }
+    mob->dungeon_tag = 0;
+    act( "$n fades from the dungeon.", mob, NULL, NULL, TO_ROOM );
+    extract_char( mob, true );
+}
+
+/*
+ * DUNGEON RECOVER <run> [OPEN|FINISH] (trust 65): a floor a guardian or
+ * boss left without a kill. Alone: what the party's floor holds, and a
+ * vanished one stood up now rather than at the tick. OPEN: the floor's
+ * guardian counts as gone and its stair opens -- no drop, no experience,
+ * and no quest points for clearing the floor. FINISH (the last floor):
+ * the boss counts as slain and the run completes with its completion
+ * rewards (quest points and achievements, as a kill pays them; no boss
+ * drop) -- the one mode that pays. Each is logged and goes to WIZINFO.
+ */
+static void dungeon_recover( CHAR_DATA *ch, char *argument )
+{
+    char idword[MAX_INPUT_LENGTH], mode[MAX_INPUT_LENGTH], buf[MAX_STRING_LENGTH], fields[96];
+    DUNGEON_RUN *run;
+    DUNGEON_FLOOR *fl;
+    CHAR_DATA *mob;
+    bool last;
+    int f;
+
+    argument = one_argument( argument, idword );
+    one_argument( argument, mode );
+    if ( get_trust( ch ) < L5 )
+    {
+        send_to_char( "Recovering a run wants trust 65.\n\r", ch );
+        return;
+    }
+    if ( idword[0] == '\0' )
+    {
+        send_to_char( "DUNGEON RECOVER <run> [OPEN|FINISH]\n\r", ch );
+        return;
+    }
+    if ( ( run = dungeon_staff_run( ch, idword ) ) == NULL )
+        return;
+    f = run->current;
+    fl = &run->floor[f];
+    last = f == run->floors - 1;
+    if ( !fl->made || fl->freed )
+    {
+        send_to_char( "That run's floor is not made.\n\r", ch );
+        return;
+    }
+    if ( mode[0] == '\0' )
+    {
+        int pass;
+
+        for ( pass = 0; pass < ( last ? 2 : 1 ); pass++ )
+        {
+            int role = pass == 0 ? DROLE_MINI : DROLE_BOSS;
+            bool dead = role == DROLE_MINI ? fl->mini_dead : fl->boss_dead;
+            const char *what = role == DROLE_BOSS ? "boss" : "guardian";
+
+            if ( dead )
+                snprintf( buf, sizeof(buf), "Floor %d: the %s is dead.\n\r", f + 1, what );
+            else if ( ( mob = dungeon_role_mob( run, f, role ) ) != NULL )
+                snprintf( buf, sizeof(buf), "Floor %d: the %s is alive in room %d%s.\n\r", f + 1,
+                          what, mob->in_room->vnum,
+                          dungeon_run_at( mob->in_room, NULL, NULL ) == run ? "" : ", outside its run" );
+            else if ( dungeon_stand_again( run, f, role ) )
+            {
+                snprintf( buf, sizeof(buf), "Floor %d: the %s was gone without a kill; it stands "
+                          "again.\n\r", f + 1, what );
+                snprintf( fields, sizeof(fields), "floor=%d role=%s result=respawned how=recover",
+                          f + 1, role == DROLE_BOSS ? "boss" : "mini" );
+                dungeon_log_event( run->id, "vanish", fields );
+            }
+            else
+                snprintf( buf, sizeof(buf), "Floor %d: the %s is gone and could not stand again: "
+                          "RECOVER %d %s.\n\r", f + 1, what, run->id, role == DROLE_BOSS ? "FINISH"
+                          : "OPEN" );
+            send_to_char( buf, ch );
+        }
+        return;
+    }
+    if ( !str_cmp( mode, "open" ) )
+    {
+        if ( fl->mini_dead )
+        {
+            send_to_char( "That floor's guardian is already gone; nothing to open.\n\r", ch );
+            return;
+        }
+        if ( ( mob = dungeon_role_mob( run, f, DROLE_MINI ) ) != NULL )
+            dungeon_take_away( mob );
+        fl->mini_dead = true;
+        fl->cleared = true;     /* no quest points for this floor's clear */
+        if ( !last && !fl->stairs_open )
+        {
+            ROOM_INDEX_DATA *stairs = fl->room[fl->layout.stairs];
+
+            fl->stairs_open = true;
+            if ( stairs != NULL && stairs->exit[DIR_DOWN] == NULL )
+                dungeon_exit_new( stairs, DIR_DOWN, stairs, false );
+        }
+        dungeon_to_party( run, last ? "{0CThe warden waves the guardian's post aside.{00\n\r"
+                                    : "{0CThe warden opens the stair down.{00\n\r" );
+    }
+    else if ( !str_cmp( mode, "finish" ) )
+    {
+        if ( !last )
+        {
+            send_to_char( "FINISH is for the boss's floor; the run is not there yet.\n\r", ch );
+            return;
+        }
+        if ( fl->boss_dead || run->complete )
+        {
+            send_to_char( "That run's boss is already dead.\n\r", ch );
+            return;
+        }
+        if ( ( mob = dungeon_role_mob( run, f, DROLE_BOSS ) ) != NULL )
+            dungeon_take_away( mob );
+        fl->boss_dead = true;
+        dungeon_complete( run );
+    }
+    else
+    {
+        send_to_char( "DUNGEON RECOVER <run> [OPEN|FINISH]\n\r", ch );
+        return;
+    }
+    snprintf( buf, sizeof(buf), "Dungeon RECOVER %s by %s: run #%d floor %d (%s).",
+              !str_cmp( mode, "open" ) ? "OPEN" : "FINISH", ch->name, run->id, f + 1,
+              !str_cmp( mode, "open" ) ? "stair opened, nothing paid"
+                                       : "the run completed with its rewards" );
+    log_string( buf );
+    wizinfo( buf, LEVEL_IMMORTAL );
+    snprintf( fields, sizeof(fields), "floor=%d mode=%s", f + 1,
+              !str_cmp( mode, "open" ) ? "open" : "finish" );
+    dungeon_log_event( run->id, "recover", fields );
+    snprintf( buf, sizeof(buf), "Run #%d floor %d: %s.\n\r", run->id, f + 1,
+              !str_cmp( mode, "open" ) ? "the guardian's post is open, nothing paid"
+                                       : "the boss counts as slain and the run is complete" );
+    send_to_char( buf, ch );
+}
+/* =========================== end of mob protection (Dec 2, 2026) */
+
 /* ======================================================= the clock */
 
 void dungeon_update( void )
@@ -2722,46 +3068,17 @@ void dungeon_update( void )
             continue;
         fl = &run->floor[run->current];
 
-        /* A guardian or a boss that left the world some other way (PURGE)
-           still opens what it held. */
-        if ( fl->made && !fl->freed && ( !fl->mini_dead || ( run->current == run->floors - 1
-                                                             && !fl->boss_dead ) ) )
+        /* Mob protection (Dec 2, 2026): a guardian or boss gone from the
+           world without a kill (a PURGE, a bottle) opens nothing and pays
+           nothing. Only dungeon_death sets mini_dead/boss_dead; one that
+           vanished stands again at its post (dungeon_vanished). */
+        if ( fl->made && !fl->freed )
         {
-            bool mini = false, boss = false;
-            int k;
-
-            for ( k = 0; k < fl->layout.count; k++ )
-            {
-                CHAR_DATA *rch;
-
-                for ( rch = fl->room[k]->people; rch != NULL; rch = rch->next_in_room )
-                    if ( IS_NPC(rch) && rch->dungeon_tag != 0
-                    &&   DTAG_ID( rch->dungeon_tag ) == run->id
-                    &&   DTAG_FLOOR( rch->dungeon_tag ) == run->current )
-                    {
-                        if ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_MINI
-                        &&   !dungeon_unique_mob( rch ) )   /* five more themes */
-                            mini = true;
-                        if ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_BOSS )
-                            boss = true;
-                    }
-            }
-            if ( !fl->mini_dead && !mini )
-            {
-                fl->mini_dead = true;
-                if ( run->current < run->floors - 1 && !fl->stairs_open )
-                {
-                    fl->stairs_open = true;
-                    if ( fl->room[fl->layout.stairs]->exit[DIR_DOWN] == NULL )
-                        dungeon_exit_new( fl->room[fl->layout.stairs], DIR_DOWN,
-                                          fl->room[fl->layout.stairs], false );
-                }
-            }
-            if ( run->current == run->floors - 1 && !fl->boss_dead && !boss )
-            {
-                fl->boss_dead = true;
-                dungeon_complete( run );
-            }
+            if ( !fl->mini_dead && !dungeon_role_alive( run, run->current, DROLE_MINI ) )
+                dungeon_vanished( run, run->current, DROLE_MINI );
+            if ( run->current == run->floors - 1 && !fl->boss_dead && !run->complete
+            &&   !dungeon_role_alive( run, run->current, DROLE_BOSS ) )
+                dungeon_vanished( run, run->current, DROLE_BOSS );
         }
 
         for ( j = 0; j < run->nmembers; j++ )
@@ -3988,6 +4305,8 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
         dungeon_log_simulate( ch, argument );
     else if ( !str_cmp( arg, "gear" ) )
         dungeon_gear_staff( ch, argument );
+    else if ( !str_cmp( arg, "recover" ) )     /* mob protection (Dec 2, 2026) */
+        dungeon_recover( ch, argument );
     else if ( !str_cmp( arg, "clear" ) )
     {
         /* The floor's creatures slain at once (no experience: a staff

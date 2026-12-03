@@ -73,6 +73,17 @@ bool  dungeon_search         ( CHAR_DATA *ch, const char *arg );
 void  dungeon_death          ( CHAR_DATA *victim, CHAR_DATA *killer ); /* raw_kill */
 void  dungeon_login          ( CHAR_DATA *ch );
 
+/* Mob protection (Dec 2, 2026): a run's creatures leave it only by dying.
+   Each refusal is said to ch and is true; staff are never refused. */
+bool  dungeon_creature       ( const CHAR_DATA *ch );   /* tagged by a run */
+/* trap the soul, charm person, dominate mind (msg NULL: the default). */
+bool  dungeon_creature_kept  ( CHAR_DATA *ch, CHAR_DATA *victim, const char *msg );
+/* Farslay at one from outside its run (spell_vengence, do_recite). */
+bool  dungeon_farslay_refused( CHAR_DATA *ch, CHAR_DATA *victim );
+/* STEAL of anything but coins from one (do_steal). */
+bool  dungeon_steal_refused  ( CHAR_DATA *ch, CHAR_DATA *victim, const char *what );
+/* And one lets go of nothing while it lives: can_drop_obj (handler.c). */
+
 /* Phase 2a: a boss's affixes each round of its fight (violence_update),
    an instant kill as one hard blow to a boss (raw_kill), and whether a
    run is a Hard one (dungeon_loot.c's boss rates). */
