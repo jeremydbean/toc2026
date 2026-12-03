@@ -68,19 +68,65 @@ def marks(staff, cls: str, level: int) -> dict[str, tuple[int, int, int]]:
     return out
 
 
-def dress(staff, me, pieces: list[int]) -> str:
-    """Strip `me` and put on exactly these prototypes; what is left over."""
-    me.command("remove all", 0.5)
-    me.command("drop all", 0.5)
-    staff.command("purge", 0.5)
-    for vnum in pieces:
-        if vnum:
-            staff.command(f"load obj {vnum}", 0.2)
-    staff.command("drop all", 0.5)
-    me.command("get all", 0.8)
-    me.command("wear all", 1.5)
-    left = me.command("inventory", 0.5)
-    return "" if "Nothing." in left else left
+def carried(reply: str, which: int = -1) -> int:
+    """How many things an INVENTORY in `reply` lists ("( 2) x" counts two);
+    `which` picks the listing when the reply holds several."""
+    listing = reply.split("You are carrying:")[which]
+    count = 0
+    for line in listing.splitlines()[1:]:
+        line = line.strip()
+        if not line or line.startswith("<"):        # its end, or the prompt
+            break
+        if line == "Nothing.":
+            continue
+        m = re.match(r"\(\s*(\d+)\)", line)
+        count += int(m.group(1)) if m else 1
+    return count
+
+
+def batch(client, *lines: str) -> str:
+    """Type these lines and read everything up to a barrier typed after
+    them: the game answers one connection's lines in order, so all of their
+    replies are in it, however slow the server is."""
+    mark = len(client.transcript)
+    for line in lines:
+        client.send(line)
+    return client.heard(mark)
+
+
+def dress(staff, me, pieces: list[int], tries: int = 4) -> str:
+    """Strip `me` and put on exactly these prototypes; what is left over.
+
+    Each step is read to a barrier, never a timed window: the two
+    connections race otherwise. Under load staff's PURGE ran before the
+    wearer's DROP ALL, so what they had on (a run's loot, the last set)
+    stayed on the floor, came back with GET ALL and took a slot from a
+    piece that then stayed in the pack (CI run 46984784379: "Gloombite of
+    the Wastes"). Naked and empty-handed is confirmed by EQUIPMENT and
+    INVENTORY, the pieces by INVENTORY's count before WEAR ALL, a bounded
+    number of times."""
+    loads = [f"load obj {vnum}" for vnum in pieces if vnum]
+    seen = ""
+    for _ in range(tries):
+        stripped = batch(me, "remove all", "drop all", "equipment", "inventory")
+        # Staff's own pack must not join the pieces: emptied, then counted.
+        made = batch(staff, "drop all", "purge", "inventory", *loads, "drop all")
+        worn = stripped.split("You are using:")[-1].split("You are carrying:")[0]
+        if "Nothing." not in worn or carried(stripped) or carried(made):
+            seen = f"not stripped: {stripped!r}; staff: {made!r}"
+            continue
+        if "Room purged." not in made or made.count("You create") != len(loads):
+            seen = f"staff's room or loads: {made!r}"
+            continue
+        dressed = batch(me, "get all", "inventory", "wear all", "inventory")
+        got = carried(dressed, 1)
+        if got != len(loads):
+            seen = f"picked up {got} of {len(loads)}: {dressed!r}"
+            continue
+        left = "You are carrying:" + dressed.split("You are carrying:")[-1]
+        return "" if carried(left) == 0 else left.split("\n\n")[0]
+    raise AssertionError(f"dress: no clean {len(loads)}-piece dressing in {tries} "
+                         f"tries; last {seen}")
 
 
 def set_of(m: dict, which: int) -> list[int]:
@@ -190,9 +236,7 @@ class ScalingLive(unittest.TestCase):
                             self.assertAlmostEqual(g, min(1.0, (score - median) / (best - median)),
                                                    delta=0.002)
                             self.assertGreater(g, 0.8)
-                        me.command("remove all", 0.5)
-                        me.command("drop all", 0.5)
-                        staff.command("purge", 0.5)
+                        dress(staff, me, [])
 
                 # Fighters and the cleric wear every best piece at once.
                 self.assertTrue({"warrior", "thief", "cleric", "monk"} <= set(whole), whole)

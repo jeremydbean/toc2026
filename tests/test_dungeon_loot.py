@@ -363,6 +363,28 @@ def floor_rooms(staff, run: str) -> tuple[str, str]:
     return m.group(1), m.group(2)
 
 
+def floor_keyword(staff, piece: str, room: str) -> str:
+    """A keyword that finds `piece` first on the floor of `room`, where
+    staff stands, read from the server: STAT OBJ looks at the room before
+    anything carried, as SACRIFICE does. The name's last word with its
+    letters only was wrong for a hyphenated one -- "The Cold Crown of
+    Mahn-Tor" is keyed "mahn-tor" (dl_keywords keeps hyphens), so
+    "sacrifice mahntor" found nothing on the floor."""
+    words = [w for w in (re.sub(r"[,']", "", w).lower() for w in piece.split())
+             if w and w not in ("a", "an", "of", "the")]
+    tried = []
+    for word in reversed(words):
+        said = staff.sync(f"stat obj {word}")
+        names = re.search(r"Name\(s\): (.*)$", said, re.M)      # after the prompt
+        if (names and word in names.group(1).split()
+                and f"short description: {piece.lower()}" in said.lower()
+                and re.search(rf"^In room: {room}\b", said, re.M)):
+            return word
+        tried.append(word)
+    raise AssertionError(f"no keyword of {piece!r} finds it on the floor of {room} "
+                         f"first (tried {tried})")
+
+
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class DropTests(unittest.TestCase):
     """A guardian drops one piece a member, each its member's alone until
@@ -457,11 +479,13 @@ class DropTests(unittest.TestCase):
                 # The warrior takes his own from the floor; the monk's stays.
                 got = war.sync("get all")
                 self.assertIn("binds itself to you.", got)
-                m = re.search(r"^(.+?) was found for someone else; it is theirs to take\.", got, re.M)
+                # (the reply's first line follows the prompt)
+                m = re.search(r"^(?:<[^>\n]*>\s*)?(.+?) was found for someone else; "
+                              r"it is theirs to take\.", got, re.M)
                 self.assertIsNotNone(m, got)
                 piece = m.group(1).strip()
-                word = re.sub(r"[^a-z]", "", piece.split()[-1].lower())
                 self.assertIn(piece, monk.sync("look"))
+                word = floor_keyword(staff, piece, stairs)
                 # Another member cannot sacrifice it, by name or by number.
                 for line in (f"sacrifice {word}", f"sacrifice 1.{word}", f"junk {word}"):
                     got = war.sync(line)

@@ -8738,6 +8738,18 @@ Three review findings on the batch above. Tests: `tests/test_immortal_kit.py`, `
   mark. SilencedCasterTests failed under load (Dec 2, 2026) because a
   magic missile cast at Zsilwar before the jab's silence was read after
   the mark and counted as a cast inside the silence.
+- **Two connections race; read each to a barrier before the other acts**
+  (Dec 2, 2026). test_dungeon_scaling's `dress` timed its steps with
+  `command(line, 0.5)`: under load staff's PURGE ran before the wearer's
+  DROP ALL, a run's loot came back with GET ALL and stayed in the pack
+  (CI run 46984784379). It now types each side's lines and reads them to
+  one barrier (`batch()` = send lines, then `heard(mark)`), confirms
+  stripped/loaded/picked-up counts, and retries 4 times before a clear
+  failure. And never build an object keyword from its name by hand:
+  `dl_keywords` keeps hyphens ("mahn-tor"), so test_dungeon_loot's
+  "sacrifice mahntor" found nothing; `floor_keyword` reads the Name(s)
+  from STAT OBJ. A sync reply's first line follows the prompt -- anchor
+  `^` regexes past `<...>`.
 - **CI re-runs a failed test shard once** (`.github/workflows/rerun-flakes.yml`,
   `scripts/ci/rerun_flakes.py`): on a failed first attempt of a push to main
   or a same-repository PR, still its branch's tip, whose failed jobs are all
