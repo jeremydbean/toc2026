@@ -1322,6 +1322,10 @@ def _oracle_dungeon_lines(state: Optional[Dict[str, Any]]) -> List[str]:
         parts.append(run)
         parts.append("this run so far: %s levels of a %s-level cap, %s quest points"
                      % (d.get("levels", "0"), d.get("cap", "5"), d.get("qp", "0")))
+        if d.get("modifier"):
+            parts.append("their floor's modifier is %s" % d["modifier"])
+        if d.get("vault_level") == "1":
+            parts.append("they are in a hidden vault level off their floor (UP climbs back)")
         if d.get("boss"):
             parts.append("the boss on the last floor is %s, affixes: %s"
                          % (d["boss"], d.get("affixes") or "none"))

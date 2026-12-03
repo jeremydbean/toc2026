@@ -703,6 +703,32 @@ most two in a run.
   (bandit, knives), the Whispering Absence (void, strips your protections),
   the Weeping Bride (crypt, drain), Rimefang (frost, freezing wind).
 
+## Dungeons: secret rooms (SEARCH), hidden vault levels and floor modifiers
+
+Floors come in six shapes, drawn at random: a maze of passages, winding
+corridors, open caverns, halls with side chambers, branching wings and a
+ring.
+
+- Secret rooms: up to two a floor, behind a hidden way. A room whose
+  description says "A faint draught stirs along one wall" hides one: type
+  SEARCH there. Anyone may; the search skill raises the chance and detect
+  hidden always finds it. Each holds a treasure cache (coin and a roll of
+  loot for each member, as a vault) or a shrine (DUNGEON SHRINE). The
+  Mudlet map shows a secret room once found; the tattered map shows it at
+  once, its way still hidden.
+- Hidden vault levels: now and then (never on the boss's floor) a room has
+  a narrow crawlway DOWN to a small vault level: a few creatures that pay
+  no experience guard a hoard of coin and a roll for each member. It never
+  blocks the way on: UP climbs back, and it vanishes when its floor does or
+  the run ends.
+- Floor modifiers: a floor may have one, more often in Hard mode, told as
+  you arrive and shown by DUNGEON STATUS. Darkness: the rooms are dark, so
+  carry a light or have infravision. Bountiful: about 30% more creatures and
+  more drops. Cursed: creatures hit 15% harder and regenerate, and drop
+  more. Frenzied: creatures are hasted. Haunted: the restless dead walk
+  among them. Treasure-laden: two or three extra chests. Echoing: a death
+  cry draws up to two idle creatures from the rooms next door.
+
 ## Dungeons: the town portal (DUNGEON PORTAL)
 
 Inside a run, standing and out of a fight, DUNGEON PORTAL opens a shimmering

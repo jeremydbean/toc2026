@@ -762,6 +762,11 @@ class OracleUpdateGuideTests(unittest.TestCase):
          ["Dungeon uniques: named rare foes like Sporemother Ilka"]),
         ("what does a dungeon unique drop?",
          ["Dungeon uniques: named rare foes like Sporemother Ilka"]),
+        # Layouts, secret rooms, vault levels and floor modifiers (Dec 2026).
+        ("how do i find secret rooms in the dungeon?",
+         ["Dungeons: secret rooms (SEARCH), hidden vault levels and floor modifiers"]),
+        ("what do dungeon floor modifiers like darkness and echoing do?",
+         ["Dungeons: secret rooms (SEARCH), hidden vault levels and floor modifiers"]),
     ]
 
     # The gaps the transcript showed -- routes, formulas, costs, where to

@@ -9,6 +9,7 @@ Syntax: dungeon                 how your run stands, or whether you may start
         dungeon return          back to the start of your run's floor
         dungeon shrine          pray at a shrine you have found
         dungeon portal          a portal to the hall and back (once a floor)
+        search                  in a dungeon room, look for a hidden way
 
 Random dungeons lie under the great oak.  Hollis Vane, the Dungeon Warden,
 keeps their hall: from the centre of the Oak Tree Square go DOWN, then EAST.
@@ -68,6 +69,23 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     Normal clear: five floors, creatures three levels up with more hit
     points, a little more experience, better odds of an epic or a
     legendary from the boss, and 110 minutes.
+  - Floors come in six shapes: a maze of passages, winding corridors,
+    open caverns, halls with side chambers, branching wings and a ring.
+  - Secret rooms: up to two a floor, behind a hidden way.  A faint
+    draught along one wall gives one away: SEARCH there (no skill needed;
+    the search skill helps, detect hidden always finds it).  Each holds a
+    treasure cache (coin and a roll for each of you) or a shrine.  The
+    Mudlet map shows it once found; the tattered map shows it at once.
+  - Now and then a floor has a side passage DOWN to a hidden vault level:
+    a few creatures (no experience) guard a hoard, coin and a roll for
+    each of you.  It is never in your way: UP climbs back, and it goes
+    when its floor does.
+  - A floor may have a modifier, more often in Hard mode, told as you
+    arrive and by DUNGEON: Darkness (dark rooms: carry a light, or have
+    infravision), Bountiful (more creatures and drops), Cursed (creatures
+    hit harder and regenerate; more drops), Frenzied (hasted creatures),
+    Haunted (the restless dead walk it too), Treasure-laden (extra
+    chests) or Echoing (a death cry draws creatures from next door).
 
 See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER
 ~
@@ -108,6 +126,8 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon start test [hard] [level]  a run for you alone, switch or not
         dungeon theme [name]        the themes and their looks, or the next
                                     run's theme (one run)
+        dungeon modifier [name|none|random]  the floor modifiers, or every
+                                    floor of the next run's (one run)
         dungeon clear [all]         slay the floor's creatures (ALL: and its
                                     guardian and boss); no experience
         dungeon loot <level> <quality> [slot|fist] [class]   make a piece
@@ -160,6 +180,16 @@ many from which level), boss.affix.weight (0 never rolls) and an
 affix.<name> row each; an instant kill is a tenth of a boss's hit
 points.  Hard mode is the hard, floors, timers, xp.run.* and tier.boss
 hard_* numbers.
+
+Shapes, secrets, vault levels, modifiers: a floor's shape is drawn from
+the seed by layout.weight; secret (chance, second, cache) rolls its
+secret rooms; bonus (chance a floor, rooms, foes) the rare side passage
+to a vault level, never on the boss's floor; modifier (normal, hard) and
+modifier.weight a floor's modifier, and mod.<name> what each does.  STAT
+shows each floor's shape, modifier, secret rooms (hidden or found) and
+side passage; SIMULATE the same from a seed.  A test world
+(TOC_NO_DUNGEON_MODIFIERS) rolls no modifier; DUNGEON MODIFIER still
+sets one.
 
 Gear scaling: each member's worn gear is scored as the Gear Finder scores
 it for their class and placed between the world's median and best gear

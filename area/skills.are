@@ -1127,8 +1127,12 @@ See also: FLY, BASH, FOLLOW
 0 SEARCH~
 Syntax: search <container>
         search <direction>
+        search                  (in a dungeon room)
 
 Looks for a trap on a closed, locked container or door, and disarms it.
+In a random dungeon's room, SEARCH alone looks for a secret room's hidden
+way instead (HELP DUNGEON): anyone may, the skill helps, and detect hidden
+always finds it.
 
   - Costs six seconds of lag whatever happens, once you know the skill
     above 1%; below that it is refused, with no lag.
