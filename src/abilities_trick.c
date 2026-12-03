@@ -38,6 +38,7 @@
 #include "magic.h"
 #include "numparse.h"
 #include "dungeon.h"
+#include "dungeon_events.h"     /* a dungeon's treasure runner scorns a lure */
 
 extern char * const dir_name[];
 
@@ -284,7 +285,7 @@ void spell_ventriloquate( int sn, int level, CHAR_DATA *ch, void *vo )
    bosses among them -- and the treasure goblin. */
 static bool lure_scorned( CHAR_DATA *rch )
 {
-    return hyrule_native( rch ) || is_treasure_goblin( rch );
+    return hyrule_native( rch ) || is_treasure_goblin( rch ) || dungeon_event_runner( rch );
 }
 
 /* A room no mobile is lured into (review, stage 3b: lure moved a mobile

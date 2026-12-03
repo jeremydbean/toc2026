@@ -108,6 +108,7 @@ set(SRC_FILES
     src/dungeon_tiers.c
     src/dungeon_tiers_rules.c
     src/dungeon_top.c
+    src/dungeon_events.c
     src/fate.c
     src/lfg.c
     src/abilities.c

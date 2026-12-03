@@ -39,6 +39,8 @@
 #include "interp.h"
 #include "testclock.h"
 #include "dungeon.h"
+#include "dungeon_events.h"     /* dungeon events: patrols, the runner, timers */
+#include "dungeon.h"
 #include "dungeon_autotune.h"
 #pragma GCC diagnostic ignored "-Wmissing-braces"
 #pragma GCC diagnostic ignored "-Wmisleading-indentation"
@@ -3533,6 +3535,9 @@ void update_round( void )
 {
     playlog_phase_enter( "violence_update" );
     violence_update	( );
+    /* Random dungeons: patrols walk, the runner flees, the merchant and the
+       timed waves count down (dungeon_events.c). */
+    dungeon_events_round( );
 }
 
 void update_tick( void )

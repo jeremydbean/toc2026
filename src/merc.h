@@ -253,7 +253,13 @@ typedef enum
     ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_ONE,
     ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_FIVE,
     ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_TEN,
-    ACHIEVEMENT_EVENT_DUNGEON_TOP_OF_BOARD
+    ACHIEVEMENT_EVENT_DUNGEON_TOP_OF_BOARD,
+    /* Dungeon events (dungeon_events.c): a champion pack's last, a rare
+       elite, a mimic and the treasure runner slain. */
+    ACHIEVEMENT_EVENT_DUNGEON_CHAMPIONS,
+    ACHIEVEMENT_EVENT_DUNGEON_ELITE,
+    ACHIEVEMENT_EVENT_DUNGEON_MIMIC,
+    ACHIEVEMENT_EVENT_DUNGEON_RUNNER
 } achievement_event_type;
 
 /* Counted achievements (achievements.c). Saved by name as
@@ -2675,6 +2681,9 @@ struct  char_data
     /* A dungeon creature's run, floor and role (dungeon.c DTAG); 0 for
        everything else. Not saved: a dungeon never outlives a boot. */
     int                 dungeon_tag;
+    /* Dungeon events: what event a dungeon creature belongs to -- kind,
+       group and affixes (dungeon_events.h DEV_MAKE); 0 for none. */
+    int                 dungeon_event;
 };
 
 /* Hate data */

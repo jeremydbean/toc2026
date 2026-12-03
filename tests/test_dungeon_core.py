@@ -145,7 +145,7 @@ class DataTests(unittest.TestCase):
 
     def test_tuning_ships_the_designs_block(self) -> None:
         design = (ROOT / "wiki" / "dungeon-design.md").read_text(encoding="utf-8")
-        block = design[design.index("```\nversion 15\n") + 4:]
+        block = design[design.index("```\nversion 16\n") + 4:]
         block = block[:block.index("```")]
         shipped = (ROOT / "area" / "dungeon" / "tuning.dat").read_text(encoding="latin-1")
         rows = [line for line in shipped.splitlines() if line and not line.startswith("#")]
@@ -495,7 +495,7 @@ class RunTests(unittest.TestCase):
                 ends = [row for row in log_rows(mud, "end") if "\trun=%s\t" % run in row]
                 self.assertEqual(len(ends), 1, log_rows(mud, "end"))
                 self.assertIn("reason=close", ends[0])
-                self.assertIn("tuning=15/", ends[0])
+                self.assertIn("tuning=16/", ends[0])
                 # Players are logged by serial, never by name.
                 self.assertNotIn("Zdgr", (mud.root / "log" / "dungeons.tsv").read_text())
 
@@ -529,7 +529,7 @@ class HeroAndTuningTests(unittest.TestCase):
                 self.assertIn("You earn 30 quest points (floor 1 cleared)", said)
 
                 # Tuning: an experiment first.
-                staff.must("dungeon tune set timers collapse_empty 0", "Tuning now 15+t1")
+                staff.must("dungeon tune set timers collapse_empty 0", "Tuning now 16+t1")
                 shown = staff.must("dungeon tune show", "default:")
                 self.assertIn("default: timers start_cooldown 20 limit_normal 90 limit_hard 110 "
                               "collapse_boss 10 collapse_empty 5", shown)

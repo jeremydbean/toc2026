@@ -1,0 +1,180 @@
+# Lore books in the random dungeons (src/dungeon_events.c): READ BOOK.
+# "#<theme key>" begins a theme's pages; "#any" pages suit every theme and
+# fill in for a theme with none of its own. A page is the lines up to one
+# holding only "~". Keep lines under 76 characters, plain ASCII.
+#any
+The ink has run, but a few lines can still be made out:
+
+  "Third day below.  The stair we came down is gone -- not fallen, gone,
+  as if it had never been cut.  Marrek says the deep remakes itself
+  for every fool who enters.  I said that made two of us fools.  He did
+  not laugh."
+~
+#any
+A ledger, mostly coin counts.  The last entry is written in a shaking
+hand:
+
+  "Saw the little thief again, the one with the sack.  It had my brother's
+  ring on a cord round its neck.  It ran before I could draw.  Do not
+  chase it far.  It wants you to chase it far."
+~
+#any
+A pedlar's price list, much amended.  At the bottom:
+
+  "Prices double below the second stair.  Prices triple if they look
+  desperate.  Never open a chest that smiles at you."
+~
+#any
+Most of the pages are torn out.  On the inside of the cover someone has
+scratched, over and over: "THE CHESTS HAVE TEETH."
+~
+#crypt
+A book of the dead, its names struck through one by one in red.  The
+last page reads:
+
+  "We buried them deep so they would sleep.  We did not think to ask
+  what else slept down here, or whether it minded the company."
+~
+#crypt
+A gravedigger's prayer, copied out many times as if for practice:
+
+  "Lie still, lie still, the stone is warm,
+   the lamp is lit, you'll come to no harm.
+   Lie still, lie still, and if you rise,
+   forgive the hand that shut your eyes."
+~
+#crypt
+A warden's note, pinned between two pages:
+
+  "Whatever walks the third gallery is not one of ours.  It wears the
+  robes of the order but it knows none of the words.  Seal the
+  gallery.  Do not argue with it."
+~
+#cave
+A miner's tally book.  The marks stop halfway down a page, and under
+them is written:
+
+  "Broke through to a hollow that was not on any chart.  Warm air
+  coming up.  Something is breathing down there, slow and deep, and the
+  lamps all lean toward it."
+~
+#cave
+A child's drawing of a spider, very large, beside a stick figure with a
+pick.  Underneath, in an adult hand: "She said it was real.  We should
+have listened."
+~
+#cave
+Notes on the stone, in a careful hand:
+
+  "The rock here sweats.  The water tastes of iron and something else.
+  The bats will not roost below this level, and I have stopped asking
+  them why."
+~
+#frost
+A journal, its pages stiff with old frost:
+
+  "Ninth night under the mountain.  The cold is not the cold of winter;
+  it does not come from outside.  It comes up from below, like a tide.
+  Asha's beard froze to her coat in her sleep.  We cut her free.  She
+  did not wake."
+~
+#frost
+A list of supplies, every item crossed out but one: "fire".  Beside it,
+underlined three times: "NOT ENOUGH."
+~
+#frost
+A hymn to Mahn-Tor's old gods, the verses about spring torn out.  Only
+the winter verses remain, and someone has added one of their own:
+
+  "The ice remembers every name.  The ice forgives none."
+~
+#ember
+A smith's daybook, scorched at every edge:
+
+  "The forge-fires down here need no fuel.  They burn on the rock itself.
+  Gorran tried to quench one and the water screamed.  I am writing this
+  so someone will know: the fire is not a fire.  It is a thing that
+  looks like fire because fire is what we expect."
+~
+#ember
+Ash has filled the spine.  One page is legible:
+
+  "When the Wastes burned, the burning did not stop.  It went down.  It
+  went down into the cracks and it kept going, and now it waits under
+  everything, and it is patient."
+~
+#ember
+A recipe for a salve against burns, crossed out, and beneath it:
+"Useless.  Just run."
+~
+#drowned
+A priest's homily, the ink blurred by water to blue clouds:
+
+  "The sea took the temple and we did not grieve, for the sea is the
+  god's and the god is the sea.  But the sea did not give it back.  And
+  now the things that pray in it pray to something else."
+~
+#drowned
+A tide table, its columns all reading the same thing: "rising".
+~
+#drowned
+A note in a sailor's hand, tucked into the binding:
+
+  "If you can read this, you are deeper than the light goes.  Do not
+  answer the bells.  The bells are not ringing for you."
+~
+#fungal
+A herbalist's notebook, its pages furred with a fine grey bloom:
+
+  "The caps glow brighter when you are near them.  I thought it was the
+  lamp.  I put the lamp out.  They glow brighter still.  I think they are
+  glad of the company.  I think they would like us to stay."
+~
+#fungal
+Most of the book has been eaten through. Someone has scratched into the
+cover with a knife: "DON'T BREATHE THE YELLOW ONES."
+~
+#forge
+A smith's tally of blades, four hundred lines long.  The last line:
+
+  "The anvil rang on its own tonight.  Nobody was at it.  Durgin says it
+  is the old master finishing his work.  The old master has been dead
+  ninety years."
+~
+#forge
+A dwarven ledger of ore by weight, neat to the last page, where the hand
+breaks: "The deep vein is warm. It should not be warm. Close the shaft."
+~
+#jungle
+A collector's journal, the paper swollen with damp:
+
+  "Day eleven in the temple.  The vines have grown over the door we came
+  in by.  They were not there this morning.  The carvings on the walls
+  are of men like us, carrying lamps, walking in.  None walking out."
+~
+#jungle
+A torn map of the temple, every corridor marked "snakes" except one,
+which is marked, in a different hand, "worse".
+~
+#bandit
+A bandit's ledger of takings, with a note on the last page:
+
+  "Split the chest four ways, they said.  Then three, after Rook.  Then
+  two, after Hesk.  I sleep with the key in my boot now, and I do not
+  sleep much."
+~
+#bandit
+A wanted poster, folded small. The face has been scratched out and
+"he's already inside" written across it.
+~
+#void
+The pages are blank, but as you watch, words rise through them like ink
+through water:
+
+  "You are reading this.  You were always going to read this.  Turn
+  back now, or do not; it has already been decided, a long way below."
+~
+#void
+A book with no title and no end. Each page you turn is the page you were
+just on, and the one before it is gone.
+~

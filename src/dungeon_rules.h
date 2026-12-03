@@ -34,6 +34,7 @@ typedef struct dungeon_rng
 #define DRNG_SECRET   23u   /* its secret rooms */
 #define DRNG_BONUS    24u   /* the side passage and its vault level */
 #define DRNG_MODIFIER 25u   /* a floor's modifier, and what it adds */
+#define DRNG_EVENTS   26u   /* dungeon events: a floor's encounters and events */
 
 void     drng_seed  ( DRNG *r, uint32_t seed, uint32_t stream, uint32_t floor );
 uint32_t drng_next  ( DRNG *r );

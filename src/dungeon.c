@@ -51,6 +51,7 @@
 #include "dungeon_renown.h" /* renown: Marks, the Warden's shop, bounties (hooks marked "renown") */
 #include "dungeon_tiers.h"  /* Nightmare tiers: hooks marked "nightmare tiers" */
 #include "dungeon_top.h"    /* the leaderboards: DUNGEON TOP */
+#include "dungeon_events.h" /* dungeon events: packs, elites, traps (the block at the end) */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -640,7 +641,8 @@ static bool dungeon_tune_commit( const DTUNE_TABLE *defaults, const DTUNE_TABLE 
     }
     dtune_layer( eff, defaults, overrides, dropped, sizeof(dropped) );
     if ( !dtune_validate( eff, &tu, err, errsz )
-    ||   !dungeon_renown_validate( eff, err, errsz ) )     /* renown: its rows */
+    ||   !dungeon_renown_validate( eff, err, errsz )     /* renown: its rows */
+    ||   !dungeon_events_tune_check( eff, err, errsz ) )    /* dungeon events' rows */
     {
         free( eff );
         return false;
@@ -848,7 +850,8 @@ static bool dungeon_tune_check( const DTUNE_TABLE *defaults, const DTUNE_TABLE *
     }
     dtune_layer( eff, defaults, overrides, dropped, sizeof(dropped) );
     ok = dtune_validate( eff, &tu, err, errsz )
-      && dungeon_renown_validate( eff, err, errsz );    /* renown: its rows */
+      && dungeon_renown_validate( eff, err, errsz )    /* renown: its rows */
+      && dungeon_events_tune_check( eff, err, errsz );     /* dungeon events' rows */
     free( eff );
     return ok;
 }
@@ -1126,6 +1129,7 @@ void dungeon_boot( void )
     if ( getenv( "TOC_DUNGEON_ANY_ADDRESS" ) != NULL )
         bug( "dungeon_boot: WARNING: TOC_DUNGEON_ANY_ADDRESS is set -- one character a "
              "connection is NOT enforced. Tests only: never in production.", 0 );
+    dungeon_events_boot();      /* dungeon events: champions and elites exist (bounties) */
 }
 
 /* ======================================================= making a floor */
@@ -1788,6 +1792,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
     dungeon_log_party_gear( run, gear, fields, sizeof(fields) );    /* wave B */
     dungeon_floor_fields( run, f, fields, sizeof(fields) );         /* Dec 2026 */
     dungeon_log_event( run->id, "floor-gen", fields );
+    dungeon_events_floor_made( run->id, f );    /* dungeon events: packs, chests, traps */
 
     /* The band, rechecked as a warning only (section 2). */
     for ( i = 0; i < run->nmembers; i++ )
@@ -1892,6 +1897,7 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
 
     if ( !fl->made || fl->freed )
         return;
+    dungeon_events_floor_freed( run->id, f );   /* dungeon events: their state goes */
     if ( dest == NULL )
         dest = dungeon_hall();
     for ( i = 0; i < fl->layout.count; i++ )
@@ -2515,6 +2521,9 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
             dungeon_loot_context( 0, 0, NULL );
         }
         dungeon_floor_kill( run, f, victim, killer, receiver );    /* Dec 2026: modifiers */
+        /* Dungeon events: a champion's, an elite's, a mimic's or the
+           runner's own drop, a chest's wave or a challenge won. */
+        dungeon_events_death( victim, receiver, run->id, f );
     }
     switch ( role )
     {
@@ -3691,7 +3700,7 @@ static void dungeon_shrine( CHAR_DATA *ch )
     OBJ_DATA *obj;
     CHAR_DATA *gch;
     int sn = skill_lookup( "bless" );
-    char fields[96];
+    char fields[128];
 
     if ( ( run = dungeon_run_at( ch->in_room, NULL, NULL ) ) == NULL
     ||   ( m = dungeon_member_of( run, ch ) ) == NULL )
@@ -3723,6 +3732,8 @@ static void dungeon_shrine( CHAR_DATA *ch )
         if ( IS_NPC(gch) || ( gm = dungeon_member_of( run, gch ) ) == NULL || sn < 0 )
             continue;
         gm->shrine = true;
+        if ( dungeon_events_bless( gch, obj ) )     /* dungeon events: its own blessing */
+            continue;
         affect_strip( gch, sn );
         memset( &af, 0, sizeof(af) );
         af.type = (sh_int) sn;
@@ -3736,7 +3747,8 @@ static void dungeon_shrine( CHAR_DATA *ch )
         affect_to_char( gch, &af );
         send_to_char( "You feel blessed.\n\r", gch );
     }
-    snprintf( fields, sizeof(fields), "member=%d floor=%d", m->serial, run->current + 1 );
+    snprintf( fields, sizeof(fields), "member=%d floor=%d blessing=%.12s", m->serial,
+              run->current + 1, dungeon_events_blessing( obj ) );
     dungeon_log_event( run->id, "shrine", fields );
 }
 
@@ -3777,6 +3789,7 @@ static void dungeon_status( CHAR_DATA *ch )
         else if ( !dungeon_in_run( run, ch ) )
             send_to_char( "You are out of it: DUNGEON RETURN takes you back.\n\r", ch );
         dungeon_portal_status( ch );        /* phase 3b: a portal waiting */
+        dungeon_events_status( ch );        /* dungeon events: a challenge, a fortune */
     }
     else
     {
@@ -4409,13 +4422,16 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
                     if ( IS_NPC(rch) && rch->dungeon_tag != 0
                     &&   DTAG_ID( rch->dungeon_tag ) == id
                     &&   ( all || DTAG_ROLE( rch->dungeon_tag ) == DROLE_TRASH
-                        || DTAG_ROLE( rch->dungeon_tag ) == DROLE_ADD ) )
+                        || ( DTAG_ROLE( rch->dungeon_tag ) == DROLE_ADD
+                          /* dungeon events: not the merchant or the runner */
+                          && !dungeon_event_harmless( rch ) ) ) )
                     {
                         raw_kill( ch, rch );
                         slain++;
                     }
                 }
             }
+            dungeon_events_cleared( id, f );    /* dungeon events: ambushes, traps disarmed */
             snprintf( buf, sizeof(buf), "%d slain.\n\r", slain );
             send_to_char( buf, ch );
         }
@@ -4539,8 +4555,10 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
     }
     if ( dungeon_renown_command( ch, arg, argument ) )  /* renown: MARKS, BOUNTY */
         return;
+    if ( dungeon_events_command( ch, arg, argument ) )  /* dungeon events: CHALLENGE, EVENTS */
+        return;
     send_to_char( "DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, "
-                  "RETURN, SHRINE, PORTAL or TOP.  HELP DUNGEON.\n\r", ch );
+                  "RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.\n\r", ch );
 }
 
 /* ===================================== phase 2a: the boss's affixes */
@@ -4570,13 +4588,26 @@ static bool dungeon_boss_gone( CHAR_DATA *ch, ROOM_INDEX_DATA *room )
     return char_data_released( ch ) || ch->in_room != room || ch->position == POS_DEAD;
 }
 
-static void dungeon_affix_row( DUNGEON_RUN *run, const char *affix, int a, int b )
+static void dungeon_affix_row( DUNGEON_RUN *run, const char *affix, int round, int a, int b )
 {
     char fields[128];
 
-    snprintf( fields, sizeof(fields), "affix=%s round=%d n=%d amount=%d", affix,
-              run->boss_rounds, a, b );
+    snprintf( fields, sizeof(fields), "affix=%s round=%d n=%d amount=%d", affix, round, a, b );
     dungeon_log_event( run->id, "affix", fields );
+}
+
+static void dungeon_affixes_act( DUNGEON_RUN *run, CHAR_DATA *ch, const int *affix, int naffix,
+                                 int round, double strength );
+
+/* Whether a list of affixes holds one. */
+static bool dungeon_affix_in( const int *affix, int naffix, int which )
+{
+    int i;
+
+    for ( i = 0; i < naffix; i++ )
+        if ( affix[i] == which )
+            return true;
+    return false;
 }
 
 /*
@@ -4591,29 +4622,51 @@ static void dungeon_affix_row( DUNGEON_RUN *run, const char *affix, int a, int b
 void dungeon_boss_round( CHAR_DATA *ch )
 {
     DUNGEON_RUN *run = dungeon_boss_run( ch );
-    const DUNGEON_TUNING *tu;
     ROOM_INDEX_DATA *room;
     CHAR_DATA *victim;
-    int f;
 
     if ( dungeon_unique_round( ch ) )
         return;             /* five more themes: a unique's signature */
-    if ( run == NULL || ( victim = ch->fighting ) == NULL || ( room = ch->in_room ) == NULL
+    if ( run == NULL )
+    {
+        dungeon_events_fight_round( ch );   /* dungeon events: a champion's, an elite's */
+        return;
+    }
+    if ( ( victim = ch->fighting ) == NULL || ( room = ch->in_room ) == NULL
     ||   victim->in_room != room || ch->position <= POS_STUNNED )
         return;
-    tu = &run->tune;
-    f = DTAG_FLOOR( ch->dungeon_tag );
     run->boss_rounds++;
     run->boss_hp_seen = ch->hit;
     if ( run->naffix == 0 )
         return;
+    dungeon_affixes_act( run, ch, run->affix, run->naffix, run->boss_rounds, 1.0 );
+}
 
-    if ( dungeon_has_affix( run, DAFFIX_FIRE ) && run->boss_rounds % tu->affix_fire_every == 0
+/*
+ * What a creature's affixes do in a round of its fight: the boss's at
+ * strength 1, and (dungeon events) a champion's or a rare elite's at a
+ * lesser strength -- the fire's burst, the drain and its heal scaled, at
+ * most strength x the summoner's adds (one at least), the frenzy's second
+ * doubling only at full strength. `round` is the fight's round count.
+ */
+static void dungeon_affixes_act( DUNGEON_RUN *run, CHAR_DATA *ch, const int *affix, int naffix,
+                                 int round, double strength )
+{
+    const DUNGEON_TUNING *tu = &run->tune;
+    ROOM_INDEX_DATA *room = ch->in_room;
+    CHAR_DATA *victim;
+    int f = DTAG_FLOOR( ch->dungeon_tag );
+
+    if ( room == NULL || strength <= 0.0 )
+        return;
+
+    if ( dungeon_affix_in( affix, naffix, DAFFIX_FIRE ) && round % tu->affix_fire_every == 0
     &&   tu->affix_fire_burst > 0.0 )
     {
         static int sn = -2;
         CHAR_DATA *vch, *vnext;
-        int dam = (int) UMAX( 1.0, dungeon_boss_blow( ch ) * tu->affix_fire_burst ), hit = 0;
+        int dam = (int) UMAX( 1.0, dungeon_boss_blow( ch ) * tu->affix_fire_burst * strength ),
+            hit = 0;
 
         if ( sn == -2 )
             sn = skill_lookup( "fire breath" );
@@ -4635,15 +4688,15 @@ void dungeon_boss_round( CHAR_DATA *ch )
             if ( vnext != NULL && ( char_data_released( vnext ) || vnext->in_room != room ) )
                 break;
         }
-        dungeon_affix_row( run, "fire", hit, dam );
+        dungeon_affix_row( run, "fire", round, hit, dam );
     }
 
-    if ( dungeon_has_affix( run, DAFFIX_VAMPIRIC ) && run->boss_rounds % tu->affix_vamp_every == 0
+    if ( dungeon_affix_in( affix, naffix, DAFFIX_VAMPIRIC ) && round % tu->affix_vamp_every == 0
     &&   tu->affix_vamp_drain > 0.0 && ( victim = ch->fighting ) != NULL && victim->in_room == room
     &&   !( !IS_NPC(victim) && is_staff( victim ) ) )
     {
         static int sn = -2;
-        int dam = (int) UMAX( 1.0, dungeon_boss_blow( ch ) * tu->affix_vamp_drain );
+        int dam = (int) UMAX( 1.0, dungeon_boss_blow( ch ) * tu->affix_vamp_drain * strength );
         int before = victim->hit, took, healed;
 
         if ( sn == -2 )
@@ -4660,10 +4713,10 @@ void dungeon_boss_round( CHAR_DATA *ch )
             act( "{0B$n drinks the life it tore away, and its wounds close.{00", ch, NULL, NULL,
                  TO_ROOM );
         }
-        dungeon_affix_row( run, "vampiric", took, healed );
+        dungeon_affix_row( run, "vampiric", round, took, healed );
     }
 
-    if ( dungeon_has_affix( run, DAFFIX_SUMMONER ) && run->boss_rounds % tu->affix_summon_every == 0
+    if ( dungeon_affix_in( affix, naffix, DAFFIX_SUMMONER ) && round % tu->affix_summon_every == 0
     &&   tu->affix_summon_max > 0 && ( victim = ch->fighting ) != NULL && victim->in_room == room )
     {
         CHAR_DATA *rch;
@@ -4673,20 +4726,20 @@ void dungeon_boss_round( CHAR_DATA *ch )
             if ( IS_NPC(rch) && rch->dungeon_tag != 0 && DTAG_ID( rch->dungeon_tag ) == run->id
             &&   DTAG_ROLE( rch->dungeon_tag ) == DROLE_ADD )
                 adds++;
-        if ( adds < tu->affix_summon_max )
+        if ( adds < UMAX( 1, (int) ( tu->affix_summon_max * UMIN( 1.0, strength ) ) ) )
         {
             DRNG r;
             CHAR_DATA *add;
             int level = UMAX( 1, ch->level - 2 );
 
-            drng_seed( &r, run->seed, DRNG_ENEMIES, (uint32_t) ( 5000 + run->boss_rounds ) );
+            drng_seed( &r, run->seed, DRNG_ENEMIES, (uint32_t) ( 5000 + round ) );
             add = dungeon_mob_new( run, f, DROLE_ADD, level,
                                    dungeon_pool_pick( dungeon_run_theme( run ), &r, level ), room,
                                    dungeon_party_size( run ), 0.0 );
             if ( add != NULL )
             {
                 act( "{0B$n calls out, and $N answers from the dark!{00", ch, NULL, add, TO_ROOM );
-                dungeon_affix_row( run, "summoner", adds + 1, add->max_hit );
+                dungeon_affix_row( run, "summoner", round, adds + 1, add->max_hit );
                 multi_hit( add, victim, TYPE_UNDEFINED );
                 if ( dungeon_boss_gone( ch, room ) )
                     return;
@@ -4694,11 +4747,12 @@ void dungeon_boss_round( CHAR_DATA *ch )
         }
     }
 
-    if ( dungeon_has_affix( run, DAFFIX_FRENZIED ) && tu->affix_frenzy_blows > 0 )
+    if ( dungeon_affix_in( affix, naffix, DAFFIX_FRENZIED ) && tu->affix_frenzy_blows > 0 )
     {
         int blows = tu->affix_frenzy_blows, i;
 
-        if ( ch->max_hit > 0 && ch->hit * 100 < ch->max_hit * tu->affix_frenzy_below )
+        if ( strength >= 1.0 && ch->max_hit > 0
+        &&   ch->hit * 100 < ch->max_hit * tu->affix_frenzy_below )
             blows *= 2;
         for ( i = 0; i < blows; i++ )
         {
@@ -4710,7 +4764,7 @@ void dungeon_boss_round( CHAR_DATA *ch )
                 return;
         }
         if ( i > 0 )
-            dungeon_affix_row( run, "frenzied", i, 0 );
+            dungeon_affix_row( run, "frenzied", round, i, 0 );
     }
 }
 
@@ -4740,7 +4794,7 @@ bool dungeon_boss_cheats_death( CHAR_DATA *killer, CHAR_DATA *victim )
         victim->position = victim->fighting != NULL ? POS_FIGHTING : POS_STANDING;
     act( "$n reels from the blow, but will not fall to it: $e must be worn down.",
          victim, NULL, NULL, TO_ROOM );
-    dungeon_affix_row( run, "instant-kill", share, victim->hit );
+    dungeon_affix_row( run, "instant-kill", run->boss_rounds, share, victim->hit );
     return true;
 }
 
@@ -5879,4 +5933,155 @@ bool dungeon_renown_theme_loaded( const char *key )
 const char *dungeon_theme_key_at( int i )
 {
     return i >= 0 && i < dungeon_ntheme ? dungeon_themes[i].key : NULL;
+}
+
+/* ================================ dungeon events: what dungeon_events.c reads */
+/* dungeon_events.c (champion packs, rare elites, patrols, ambushes, chests,
+   the runner, shrines' blessings, corridor traps, the merchant, lore and
+   the challenge room) reads a run only through these. Elsewhere here, one
+   marked line each: the floor made and freed, a death, the boss round
+   (its affix code is dungeon_affixes_act, shared), the shrine, STATUS,
+   DUNGEON CLEAR, the commands and the tuning checks. */
+
+static void dungeon_event_fill( DUNGEON_RUN *run, int f, DEVENT_FLOOR *out )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    int i;
+
+    memset( out, 0, sizeof(*out) );
+    out->run_id = run->id;
+    out->slot = run->slot;
+    out->floor = f;
+    out->floors = run->floors;
+    out->level = fl->level;
+    out->foe = fl->level + ( run->hard ? run->tune.hard_levels : 0 )
+             + dungeon_tier_levels( run->id );          /* nightmare tiers */
+    out->hard = run->hard;
+    out->test = run->test;
+    out->seed = run->seed;
+    toc_strlcpy( out->theme, dungeon_run_theme( run )->key, sizeof(out->theme) );
+    toc_strlcpy( out->name, run->name, sizeof(out->name) );
+    out->count = fl->layout.count;
+    out->entry = fl->layout.entry;
+    out->stairs = fl->layout.stairs;
+    out->guard = fl->layout.guard;
+    for ( i = 0; i < fl->layout.count && i < DLAYOUT_MAX_ROOMS; i++ )
+    {
+        out->feature[i] = fl->layout.room[i].feature;
+        out->room[i] = fl->room[i];
+    }
+}
+
+bool dungeon_event_floor( int run_id, int f, DEVENT_FLOOR *out )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+
+    if ( run == NULL || f < 0 || f >= run->floors || !run->floor[f].made
+    ||   run->floor[f].freed )
+        return false;
+    dungeon_event_fill( run, f, out );
+    return true;
+}
+
+bool dungeon_event_floor_at( const ROOM_INDEX_DATA *room, DEVENT_FLOOR *out, int *idx )
+{
+    int f, i;
+    DUNGEON_RUN *run = dungeon_run_at( room, &f, &i );
+
+    if ( run == NULL || f < 0 || f >= run->floors || !run->floor[f].made
+    ||   run->floor[f].freed )
+        return false;
+    dungeon_event_fill( run, f, out );
+    if ( idx != NULL )
+        *idx = i;
+    return true;
+}
+
+MOB_INDEX_DATA *dungeon_event_look( int run_id, DRNG *r, int level )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+
+    return run != NULL ? dungeon_pool_pick( dungeon_run_theme( run ), r, level ) : NULL;
+}
+
+CHAR_DATA *dungeon_event_mob( int run_id, int f, int role, int level, MOB_INDEX_DATA *look,
+                              ROOM_INDEX_DATA *room )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+    CHAR_DATA *mob;
+
+    if ( run == NULL || room == NULL || f < 0 || f >= run->floors || !run->floor[f].made
+    ||   run->floor[f].freed )
+        return NULL;
+    mob = dungeon_mob_new( run, f, role, level, look, room, dungeon_party_size( run ),
+                           dungeon_party_gear( run ) );
+    if ( mob != NULL && role == DROLE_TRASH )
+        run->floor[f].trash_total++;
+    return mob;
+}
+
+int dungeon_event_tag( int run_id, int f, int role )
+{
+    return DTAG( run_id, f, role );
+}
+
+void dungeon_event_uncount( int run_id, int f, int n )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+    DUNGEON_FLOOR *fl;
+
+    if ( run == NULL || f < 0 || f >= run->floors || n <= 0 )
+        return;
+    fl = &run->floor[f];
+    fl->trash_total = UMAX( fl->trash_dead, fl->trash_total - n );
+    if ( fl->made && !fl->freed && fl->mini_dead && fl->trash_dead * 100 >= 75 * fl->trash_total )
+        dungeon_floor_clear( run, f );
+}
+
+bool dungeon_event_member( int run_id, const CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+    DUNGEON_MEMBER *m;
+
+    return run != NULL && ch != NULL && !IS_NPC(ch)
+        && ( m = dungeon_member_of( run, ch ) ) != NULL && m->active;
+}
+
+int dungeon_event_members( int run_id, CHAR_DATA **out, int max )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+    int i, n = 0;
+
+    if ( run == NULL )
+        return 0;
+    for ( i = 0; i < run->nmembers && n < max; i++ )
+    {
+        CHAR_DATA *ch;
+
+        if ( run->member[i].active && ( ch = dungeon_member_char( &run->member[i] ) ) != NULL
+        &&   dungeon_in_run( run, ch ) )
+            out[n++] = ch;
+    }
+    return n;
+}
+
+void dungeon_event_affixes( CHAR_DATA *ch, const int *affix, int n, int round, double strength )
+{
+    DUNGEON_RUN *run;
+    CHAR_DATA *victim;
+
+    if ( ch == NULL || !IS_NPC(ch) || ch->dungeon_tag == 0 || n <= 0
+    ||   ( run = dungeon_run_by_id( DTAG_ID( ch->dungeon_tag ) ) ) == NULL
+    ||   ( victim = ch->fighting ) == NULL || ch->in_room == NULL
+    ||   victim->in_room != ch->in_room || ch->position <= POS_STUNNED )
+        return;
+    dungeon_affixes_act( run, ch, affix, n, round, strength );
+}
+
+void dungeon_event_party( int run_id, const char *text )
+{
+    DUNGEON_RUN *run = run_id > 0 ? dungeon_run_by_id( run_id ) : NULL;
+
+    if ( run != NULL )
+        dungeon_to_party( run, text );
 }

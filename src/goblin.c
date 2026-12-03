@@ -41,6 +41,7 @@
 #include <stdlib.h>
 #include <limits.h>
 #include "merc.h"
+#include "dungeon_events.h"     /* a dungeon's treasure runner: held by nothing */
 #include "interp.h"
 
 extern char * const dir_name[];
@@ -395,6 +396,8 @@ static OBJ_DATA *gob_spill( ROOM_INDEX_DATA *room, long copper )
  */
 bool treasure_goblin_refuses_daze( CHAR_DATA *ch, CHAR_DATA *victim )
 {
+    if ( dungeon_event_refuses_hold( ch, victim ) )     /* dungeon_events.c */
+        return true;
     if ( !is_treasure_goblin( victim ) )
         return false;
     act( "$N's mind holds one thought -- gold -- and there is no room in it "
@@ -409,6 +412,8 @@ bool treasure_goblin_refuses_daze( CHAR_DATA *ch, CHAR_DATA *victim )
  */
 bool treasure_goblin_refuses_hold( CHAR_DATA *ch, CHAR_DATA *victim )
 {
+    if ( dungeon_event_refuses_hold( ch, victim ) )     /* dungeon_events.c */
+        return true;
     if ( !is_treasure_goblin( victim ) )
         return false;
     act( "$N skips aside, cackling; nothing will hold a goblin with gold in "

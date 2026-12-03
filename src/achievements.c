@@ -688,7 +688,12 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "nightmare-1", "Waking Nightmare", "Beat Nightmare tier 1 of a dungeon before its timer runs out.", ACH_CAT_DUNGEON, 25, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_ONE, 0 },
     { "nightmare-5", "Night Terrors", "Beat Nightmare tier 5 of a dungeon before its timer runs out.", ACH_CAT_DUNGEON, 50, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_FIVE, 0 },
     { "nightmare-10", "Dreamer of the Deep", "Beat Nightmare tier 10 of a dungeon before its timer runs out.", ACH_CAT_DUNGEON, 75, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_NIGHTMARE_TEN, 0 },
-    { "top-of-the-board", "Top of the Board", "Hold first place on a dungeon leaderboard (DUNGEON TOP).", ACH_CAT_DUNGEON, 30, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_TOP_OF_BOARD, 0 }
+    { "top-of-the-board", "Top of the Board", "Hold first place on a dungeon leaderboard (DUNGEON TOP).", ACH_CAT_DUNGEON, 30, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_TOP_OF_BOARD, 0 },
+    /* Dungeon events (dungeon_events.c, 2026-12-02): be in at the kill. */
+    { "champion-pack", "Feeling Blue", "Be in at the fall of the last of a champion pack in a dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_CHAMPIONS, 0 },
+    { "rare-elite", "Known by Name", "Be in at the death of a rare elite in a dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_ELITE, 0 },
+    { "mimic", "Not a Chest", "Be in at the death of a mimic in a dungeon.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_MIMIC, 0 },
+    { "treasure-runner", "Caught Red-Handed", "Be in at the death of a dungeon's treasure runner before it gets away.", ACH_CAT_DUNGEON, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_RUNNER, 0 }
 };
 
 typedef char achievement_table_must_fit[

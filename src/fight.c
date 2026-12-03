@@ -19,6 +19,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "dungeon.h"
+#include "dungeon_events.h"     /* the runner and the merchant never strike */
 
 #define HYRULE_GOHMA_VNUM       30223
 #define HYRULE_GANON_VNUM       30225
@@ -999,8 +1000,9 @@ void multi_hit( CHAR_DATA *ch, CHAR_DATA *victim, int dt )
     if (ch->position < POS_RESTING)
 	return;
 
-    /* The treasure goblin never strikes back. */
-    if ( is_treasure_goblin( ch ) )
+    /* The treasure goblin never strikes back, nor a dungeon's treasure
+       runner or merchant (dungeon_events.c). */
+    if ( is_treasure_goblin( ch ) || dungeon_event_harmless( ch ) )
 	return;
 
     if( IS_AFFECTED2(ch, AFF2_STUNNED) )

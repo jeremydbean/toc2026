@@ -24,6 +24,7 @@
 #include "magic.h"
 #include "dungeon.h"
 #include "dungeon_loot.h"   /* jeweler_combine (phase 2b) */
+#include "dungeon_events.h" /* a champion's and an elite's tag */
 #pragma GCC diagnostic ignored "-Wformat-truncation"
 
 #define HYRULE_GANON_VNUM 30225
@@ -339,8 +340,11 @@ if(!scan)
          && victim->long_descr[0] != '\0')
     {
       size_t end;
+      char tagged[MAX_STRING_LENGTH];
 
-      toc_strlcat( buf, victim->long_descr, sizeof(buf) );
+      /* A dungeon champion's or rare elite's tag (dungeon_events.c). */
+      toc_strlcat( buf, dungeon_event_list_name( ch, victim, victim->long_descr, tagged,
+                                                 sizeof(tagged) ), sizeof(buf) );
       /* A long description is meant to end its own line, and 19 in the
          area files do not (prison.are's gangster among them): two of
          them in a room ran together on one line (owner, 2026-11-29). */
@@ -415,7 +419,12 @@ if(!scan)
         toc_strlcat( buf, "{00", sizeof(buf) );
     toc_strlcat( buf, "\n\r", sizeof(buf) );
     buf[0] = UPPER(buf[0]);
-    send_to_char( buf, ch );
+    {
+        /* A dungeon champion or rare elite in a fight keeps its tag. */
+        char tagged[MAX_STRING_LENGTH];
+
+        send_to_char( dungeon_event_list_name( ch, victim, buf, tagged, sizeof(tagged) ), ch );
+    }
     return;
 }
 

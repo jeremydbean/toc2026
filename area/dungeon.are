@@ -14,6 +14,7 @@ Syntax: dungeon                 how your run stands, or whether you may start
         dungeon marks           your Dungeon Marks (HELP MARKS)
         dungeon bounty          today's and this week's bounties (HELP BOUNTY)
         dungeon top [board]     the leaderboards: nightmare, hard, or a theme
+        dungeon challenge       wake a challenge room's runes
 
 Random dungeons lie under the great oak.  Hollis Vane, the Dungeon Warden,
 keeps their hall: from the centre of the Oak Tree Square go DOWN, then EAST.
@@ -28,6 +29,10 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     grows with you.  A guardian holds the stair down, which is one way;
     the boss waits at the bottom.  Vaults want a key, shrines bless,
     some corridors are trapped.
+  - More waits below (HELP DUNGEON EVENTS): champion packs and rare
+    elites, patrols and ambushes, chests that are mimics or cursed, a
+    treasure runner, a wandering merchant, lore books, shrines with
+    other blessings, more traps and challenge rooms.
   - Most experience comes from the guardians and the boss, and a run
     gives at most five levels.  Below level 50, clearing a floor (its
     guardian and three in four of its creatures) pays quest points for
@@ -108,7 +113,7 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     fastest Hard clears and the fastest Normal clear of each theme.
 
 See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER,
-MARKS, BOUNTY, REFORGE, NIGHTMARE TIERS
+MARKS, BOUNTY, REFORGE, NIGHTMARE TIERS, DUNGEON EVENTS
 ~
 
 0 'NIGHTMARE TIERS' 'DUNGEON NIGHTMARE' 'DUNGEON TOP' 'DUNGEON LEADERBOARD'~
@@ -148,6 +153,51 @@ of each theme, with class, level, time and date.  Every member of a party
 that clears a run posts their own.  Staff and their test runs never post.
 
 See also: DUNGEON, ACHIEVEMENTS, LOOT QUALITY
+~
+
+0 'DUNGEON EVENTS' 'DUNGEON EVENT' MIMIC MIMICS 'TREASURE RUNNER' AMBUSH~
+What else waits in a dungeon, besides its creatures, guardians and boss.
+Each floor rolls its own when it is made; no two alike.
+
+  - Champion packs: three to five of one kind sharing one boss power at
+    half its strength (Extra Strong, Stoneskin, Fire Enchanted, Vampiric
+    or Frenzied), with more hit points.  Shown in blue, [Champion] with
+    colour off, "(champion)" for a screen reader.  Each may drop a better
+    piece than an ordinary creature.
+  - Rare elites: a named leader ("Vargath the Flayer") with two or three
+    powers and two to four followers.  Shown in yellow, [Elite] or
+    "(elite)".  It always drops a guardian's piece and coin.
+  - Patrols: a few creatures that walk the floor's rooms together.
+  - Ambushes: walking into some rooms drops two to four creatures on
+    you, once.  Never the start, the stair or the guardian's room.
+  - Old chests: OPEN CHEST.  Some hold coin and a find; some are mimics
+    that wake and fight (a vault's piece when slain); some are cursed and
+    loose a wave of guardians: slay them within 20 rounds and the chest
+    opens with a piece for each of you in the room, or it crumbles.
+  - The treasure runner (a hoard-runner): rare.  Seen, it flees from room
+    to room and is gone within 8 rounds.  Nothing holds it, nothing lures
+    it, and it never fights back; catch it for a burst of coin and two
+    guardian's pieces.
+  - A wandering merchant sells a few draughts and scrolls (LIST, BUY) and
+    leaves a while after you find him.  Nobody may harm him.
+  - Lore books: READ BOOK.
+  - Shrines (DUNGEON SHRINE) may bless with speed, protection (armour),
+    power (strength and damroll) or fortune (coin on every kill) for ten
+    minutes instead; each still works once.
+  - More traps: a dart, fire or pit trap (a share of your hit points,
+    never taking you below 30%) or an alarm that brings creatures running,
+    once each.  DETECT TRAPS shows one here or a step away, and you then step
+    around it; SEARCH <direction> may find and disarm it; a knack for
+    either may spot one as you walk in.
+  - Challenge rooms: a ring of runes.  DUNGEON CHALLENGE calls five foes:
+    slay them all within 30 rounds for a prize chest, a vault's piece for
+    each of you in the room.  Fail, and the runes go dark.
+
+Event creatures share the floor's experience as any creature does: they
+add finds, not experience.  Achievements: Feeling Blue, Known by Name,
+Not a Chest and Caught Red-Handed.
+
+See also: DUNGEON, LOOT QUALITY, DETECT TRAPS
 ~
 
 0 'DUNGEON HERALD' HERALD~
@@ -299,6 +349,11 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon gear score <vnum> <class>   one piece, as the Gear Finder
         dungeon gear quality <item> <n>     mark a piece 0 junk..5 legend.
         dungeon marks set <player> <n>      a player's Dungeon Marks
+        dungeon events              the floor's events (you stand on it)
+        dungeon event <kind> [what] make one here: champion [affix], elite,
+                                    patrol, runner, merchant, chest, mimic,
+                                    cursed, lore, challenge, ambush, trap
+                                    <dart|fire|pit|alarm>, shrine <blessing>
 
 The dungeons start switched OFF, and the switch is kept across reboots
 (area/dungeon_switch.txt).  While off, players are told the dungeons are
@@ -623,6 +678,38 @@ ABF 0 0 S
 0 0 0 0
 8 8 0 0
 0 0 M 0
+#39870
+merchant wandering pedlar~
+a wandering merchant~
+A wandering merchant sits on his pack here, wares spread on a cloth.
+~
+A lean, quick-eyed pedlar in a patched coat, with a pack nearly as big as
+he is.  He has no business this deep and knows it, and he will not stay
+long.  LIST shows what he carries; BUY takes it.
+~
+human~
+ABMX 0 0 S
+30 0 1d1+2000 1d1+100 1d4+0 0
+-20 -20 -20 -20
+0 AB 0 0
+8 8 1 0
+0 0 M 0
+#39871
+hoard runner thief treasure~
+a hoard-runner~
+A hunched hoard-runner clutches a bulging sack here, eyes darting.
+~
+A scrawny, long-fingered thing in a rag of a cloak, all knees and elbows,
+hugging a sack that clinks with every twitch.  It has stolen from
+everything down here, and it will not be caught if it can help it.
+~
+human~
+ABM 0 0 S
+1 0 1d1+10 1d1+0 1d1+0 0
+0 0 0 0
+0 AB 0 0
+8 8 0 0
+0 0 S 0
 #0
 
 #OBJECTS
@@ -855,6 +942,75 @@ A scroll sealed with the warden's green wax.  Carried in a dungeon, it
 lets DUNGEON PORTAL open a second time on a floor where you have opened
 one already; it crumbles as it does.  It is bound to you.
 ~
+#39870
+chest old iron~
+an old chest~
+An old chest, bound in rusted iron, sits against the wall here.~
+iron~
+15 0 0
+1000 5 0 1000 100
+1 1000 0 P
+E
+chest old iron~
+An old chest bound in rusted iron, its lid shut.  OPEN CHEST to see what
+it holds.
+~
+#39871
+chest old iron~
+an old chest~
+An old chest, bound in rusted iron, sits against the wall here.~
+iron~
+15 0 0
+1000 5 0 1000 100
+1 1000 0 P
+E
+chest old iron~
+An old chest bound in rusted iron, its lid shut.  OPEN CHEST to see what
+it holds.
+~
+#39872
+chest old iron~
+an old chest~
+An old chest, bound in rusted iron, sits against the wall here.~
+iron~
+15 0 0
+1000 5 0 1000 100
+1 1000 0 P
+E
+chest old iron~
+An old chest bound in rusted iron, its lid shut.  OPEN CHEST to see what
+it holds.
+~
+#39873
+book crumbling lore~
+a crumbling book~
+A crumbling book lies open on a stone lectern here.~
+paper~
+8 0 0
+0 0 0 0 0
+1 1000 0 P
+#39874
+runes ring circle~
+a ring of runes~
+A ring of runes is cut into the floor here, faintly glowing.~
+stone~
+12 0 0
+0 0 0 0 0
+1 1000 0 P
+E
+runes ring circle~
+Runes cut deep into the stone make a ring wide enough to stand in.  They
+hum when you come near.  DUNGEON CHALLENGE wakes them: slay all they call
+before the light dies, and they give up a prize.
+~
+#39875
+chest rune-carved prize~
+a rune-carved chest~
+A rune-carved chest stands open here.~
+stone~
+15 0 0
+1000 0 0 1000 100
+1 1000 0 P
 #39900
 gem ruby chipped~
 a chipped ruby~
@@ -1980,5 +2136,9 @@ S
 M 0 39800 1 39800
 M 0 39801 1 39800
 S
+
+#SHOPS
+39870 0 0 0 0 0 100 0 0 23 ; the wandering merchant (sells only)
+0
 
 #$

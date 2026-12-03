@@ -17,6 +17,7 @@
 #include <strings.h> /* for bzero() */
 #include <time.h>
 #include "merc.h"
+#include "dungeon_events.h"     /* dungeon events: corridor traps */
 #include "numparse.h"
 #include "interp.h"
 #include "magic.h"
@@ -5285,6 +5286,10 @@ void spell_detect_traps( int sn, int level, CHAR_DATA *ch, void *vo )
 	  }
 	}
     }
+
+    /* A random dungeon's corridor traps, here and a step away. */
+    if ( dungeon_events_detect_traps( ch ) )
+      found = true;
 
     if(!found)
       send_to_char("Your magic revealed no traps.\n\r",ch);

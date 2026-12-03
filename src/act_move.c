@@ -21,6 +21,7 @@
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_loot.h"   /* dungeon_history_shown */
+#include "dungeon_events.h" /* dungeon events: ambushes, traps, chests */
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_look		);
@@ -1743,6 +1744,12 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
           return;
     }
 
+    /* A random dungeon's ambush or corridor trap, and the runner or the
+       merchant seen (dungeon_events.c). */
+    dungeon_events_entered( ch );
+    if ( gone_after_blow( ch, to_room ) )
+        return;
+
     /* Check for mob actions (Haiku) */
     for ( fch = to_room->people; fch != NULL; fch = fch_next )
     {
@@ -2387,6 +2394,9 @@ void do_open( CHAR_DATA *ch, char *argument )
 	    { send_to_char( "You can't do that.\n\r",      ch ); return; }
 	if ( IS_SET(obj->value[1], CONT_LOCKED) )
 	    { send_to_char( "It's locked.\n\r",            ch ); return; }
+	/* A dungeon's mimic or cursed chest (dungeon_events.c). */
+	if ( dungeon_events_open( ch, obj ) )
+	    return;
 
 	REMOVE_BIT(obj->value[1], CONT_CLOSED);
 	send_to_char( "Ok.\n\r", ch );
@@ -5230,6 +5240,10 @@ void do_search( CHAR_DATA *ch, char *argument)
 	act( "$n checks $p for traps, then whispers, 'Yes!'", ch, obj, NULL, TO_ROOM );
 	return;
     }
+
+    /* A random dungeon's corridor trap, that way (dungeon_events.c). */
+    if ( dungeon_events_search( ch, arg, chance ) )
+	return;
 
     if ( ( door = find_door( ch, argument ) ) >= 0 )
     {
