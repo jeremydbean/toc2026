@@ -604,6 +604,109 @@ _REFERENCES = (_GUIDE, "wiki/oracle-reference-places.md",
 
 
 @unittest.skipIf(_server is None, _SERVER_SKIP)
+class OracleDungeonContextTests(unittest.TestCase):
+    """Dungeons phase 3b: the game sends the asker's run and standing in the
+    question's STATE (src/dungeon.c, dungeon_oracle_state); the poller turns
+    it into one short line for that asker alone, and never caches an answer
+    built on it."""
+
+    STATE = ("room=39800;hyrule_next=1;dungeon=open:1|run:1|mode:hard|theme:ember|"
+             "name:the Cinder Vault|floor:5|floors:5|level:24|cleared:3/23|left:61|"
+             "inside:0|party:2|levels:1.8|cap:5|xp:900|qp:210|complete:0|"
+             "boss:Varek the Ashen|affixes:Extra Strong, Vampiric|portal:8|"
+             "cooldown:12|hard_open:1|best:38;hyrule_items=")
+
+    def setUp(self):
+        OracleUpdateGuideTests.setUp(self)      # the API stubbed, caps out of the way
+
+    def tearDown(self):
+        OracleUpdateGuideTests.tearDown(self)
+
+    def test_the_state_is_parsed(self):
+        state = oracle.parse_state(self.STATE)
+        self.assertEqual(state["room"], 39800)
+        d = state["dungeon"]
+        self.assertEqual((d["run"], d["mode"], d["floor"], d["floors"], d["portal"]),
+                         ("1", "hard", "5", "5", "8"))
+        self.assertEqual(d["affixes"], "Extra Strong, Vampiric")
+        self.assertEqual(d["boss"], "Varek the Ashen")
+        self.assertNotIn("dungeon", oracle.parse_state("room=3001;hyrule_next=0;hyrule_items="))
+        # Bounded, whatever arrives.
+        big = oracle.parse_state("dungeon=" + "|".join("k%d:%s" % (i, "v" * 500)
+                                                     for i in range(100)))
+        self.assertLessEqual(len(big["dungeon"]), 40)
+        self.assertTrue(all(len(v) <= 100 for v in big["dungeon"].values()))
+
+    def test_one_short_line_says_how_far_what_the_boss_does_and_when_again(self):
+        lines = _server._oracle_dungeon_lines(oracle.parse_state(self.STATE))
+        self.assertEqual(len(lines), 1)
+        line = lines[0]
+        for words in ("Hard run of the Cinder Vault", "floor 5 of 5", "61 minutes left",
+                      "a party of 2", "Varek the Ashen", "Extra Strong, Vampiric",
+                      "out of the run", "portal waits", "8 more minutes",
+                      "next run may start in 12 minutes", "Hard mode is open",
+                      "tell it only to them"):
+            self.assertIn(words, line)
+        self.assertLess(len(line), 900)
+        # Not in a run, a wait left; and a hero's daily quest points.
+        idle = oracle.parse_state("dungeon=open:1|run:0|cooldown:0|hard_open:0|best:0|"
+                                  "qp_today:300|qp_full:1000|qp_half:600;")
+        line = _server._oracle_dungeon_lines(idle)[0]
+        self.assertIn("not in a dungeon run now", line)
+        self.assertIn("start another run now", line)
+        self.assertIn("300 counted of 1000 at full rate", line)
+        self.assertIn("not open to them yet", line)
+        self.assertEqual(_server._oracle_dungeon_lines({}), [])
+        self.assertEqual(_server._oracle_dungeon_lines(None), [])
+
+    def _patched(self):
+        from unittest.mock import patch
+        from contextlib import ExitStack
+
+        stack = ExitStack()
+        stack.enter_context(patch.object(_server, "parse_player_file", lambda name: {}))
+        stack.enter_context(patch.object(_server, "_oracle_live_lookup",
+                                         lambda reqs, asker=None: [""] * len(reqs)))
+        stack.enter_context(patch.object(_server, "parser", types.SimpleNamespace(
+            objects={}, mobiles={}, rooms={})))
+        return stack
+
+    def test_it_is_the_askers_alone_and_never_cached(self):
+        state = oracle.parse_state(self.STATE)
+        with self._patched():
+            for question in ("how far am I in my dungeon?", "what does this boss do?",
+                             "can I run again?", "when can i start another run?"):
+                context, key = _server._oracle_provider("Zasker", question, state)
+                self.assertIsNone(key, question)
+                self.assertIn("Their own dungeon standing", context)
+                self.assertIn("Varek the Ashen", context)
+            # A cacheable question's shared context never carries it.
+            shared = _server._oracle_context("Zasker", "how far am I in my dungeon?",
+                                             state, shared=True)
+            self.assertNotIn("dungeon standing", shared)
+            self.assertNotIn("Varek", shared)
+            # From inside a run (a runtime room), nothing is cached at all.
+            inside = dict(state, room=40012)
+            _, key = _server._oracle_provider("Zasker", "what does sanctuary do?", inside)
+            self.assertIsNone(key)
+
+    def test_the_line_reaches_the_model(self):
+        calls = []
+        oracle.forget("Zasker")
+        sys.modules["anthropic"] = _fake_anthropic("Floor five, beware.", calls=calls)
+        state = oracle.parse_state(self.STATE)
+        try:
+            with self._patched():
+                context = _server._oracle_context("Zasker", "how far am I?", state)
+                oracle.consult("Zasker", "how far am I?", context)
+        finally:
+            sys.modules.pop("anthropic", None)
+        self.assertEqual(len(calls), 1)
+        sent = "\n".join(b["text"] for b in calls[0]["system"])
+        self.assertIn("floor 5 of 5", sent)
+        self.assertIn("affixes: Extra Strong, Vampiric", sent)
+
+@unittest.skipIf(_server is None, _SERVER_SKIP)
 class OracleUpdateGuideTests(unittest.TestCase):
     """The December 2026 update's reference reaches the model for the
     questions players ask about it. The questions are the kinds the Oracle's
@@ -640,6 +743,18 @@ class OracleUpdateGuideTests(unittest.TestCase):
          ["Dungeons: what level you need, party size and how often you can run"]),
         ("what does the cooldowns command show?",
          ["COOLDOWNS, CD and round effects in AFFECTS"]),
+        # Phases 2 and 3 of the dungeons (Dec 2, 2026).
+        ("how does the dungeon town portal work?",
+         ["Dungeons: the town portal (DUNGEON PORTAL)"]),
+        ("what is dungeon hard mode and how do i unlock it?", ["Dungeons: Hard mode"]),
+        ("what does a vampiric boss affix do?",
+         ["Dungeons: themes and boss affixes, what this boss does"]),
+        ("how do I combine gems?", ["COMBINE: three stones into a finer one, and Mirabel's shop"]),
+        ("how do i salvage dungeon gear?",
+         ["SALVAGE and ADD SOCKET: breaking dungeon pieces down"]),
+        ("what is the tattered dungeon map?",
+         ["Dungeon maps: Mudlet floor maps and the tattered dungeon map"]),
+        ("who is the dungeon herald?", ["The dungeon herald"]),
     ]
 
     # The gaps the transcript showed -- routes, formulas, costs, where to

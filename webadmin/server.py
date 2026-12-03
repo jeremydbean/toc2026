@@ -1280,6 +1280,79 @@ def _oracle_gear_season() -> str:
     return ",".join(sorted(on)) or "none"
 
 
+# Dungeons phase 3b: the asker's own run and standing, which the game sends
+# with each question (STATE's dungeon=, src/dungeon.c dungeon_oracle_state).
+# A question about it, or any from inside a run, is never cached: the answer
+# is theirs alone.
+_ORACLE_DUNGEON_ROOMS = (40000, 59999)
+_ORACLE_DUNGEON_HINTS = (
+    "dungeon", "floor", "boss", "affix", "portal", "run again", "another run",
+    "next run", "cooldown", "how far", "how long", "time left", "minutes left",
+    "hard mode", "quest point", " qp", "daily", "this run", "my run", "how deep",
+    "stair", "vault", "can i run", "can i start", "level cap",
+)
+
+
+def _oracle_dungeon_question(question: str) -> bool:
+    ql = " " + " ".join(re.findall(r"[a-z0-9']+", (question or "").lower())) + " "
+    return any(h in ql for h in _ORACLE_DUNGEON_HINTS)
+
+
+def _oracle_dungeon_lines(state: Optional[Dict[str, Any]]) -> List[str]:
+    """One short line of the asker's dungeon standing, or none."""
+    d = (state or {}).get("dungeon")
+    if not isinstance(d, dict) or not d:
+        return []
+
+    def num(key: str) -> int:
+        try:
+            return int(float(d.get(key, "0") or 0))
+        except ValueError:
+            return 0
+
+    parts = []
+    if d.get("open") == "0":
+        parts.append("the dungeons are closed now")
+    if d.get("run") == "1":
+        run = "in a %s run of %s (%s theme), on floor %s of %s at level %s, %s cleared, " \
+              "%d minutes left, a party of %s" % (
+                  "Hard" if d.get("mode") == "hard" else "Normal", d.get("name") or "a dungeon",
+                  d.get("theme", "?"), d.get("floor", "?"), d.get("floors", "?"),
+                  d.get("level", "?"), d.get("cleared", "?"), num("left"), d.get("party", "1"))
+        parts.append(run)
+        parts.append("this run so far: %s levels of a %s-level cap, %s quest points"
+                     % (d.get("levels", "0"), d.get("cap", "5"), d.get("qp", "0")))
+        if d.get("boss"):
+            parts.append("the boss on the last floor is %s, affixes: %s"
+                         % (d["boss"], d.get("affixes") or "none"))
+        if d.get("complete") == "1":
+            parts.append("the boss is slain: DUNGEON LEAVE goes home")
+        elif d.get("inside") == "0":
+            parts.append("they are out of the run now: DUNGEON RETURN takes them back to "
+                         "the start of the floor")
+        if num("portal") > 0:
+            parts.append("their town portal waits in the warden's hall for %d more minutes "
+                         "(DUNGEON PORTAL there takes them back to where they stood)"
+                         % num("portal"))
+    else:
+        parts.append("not in a dungeon run now")
+        wait = num("cooldown")
+        parts.append("they may start another run %s"
+                     % ("now" if wait <= 0 else "in %d minutes" % wait))
+    if d.get("run") == "1" and num("cooldown") > 0:
+        parts.append("their next run may start in %d minutes" % num("cooldown"))
+    parts.append("Hard mode is %s" % ("open to them" if d.get("hard_open") == "1"
+                                       else "not open to them yet (it opens after a Normal clear)"))
+    if num("best") > 0:
+        parts.append("best Normal clear %d minutes" % num("best"))
+    if "qp_today" in d:
+        full, half, today = num("qp_full"), num("qp_half"), num("qp_today")
+        parts.append("hero dungeon quest points today: %d counted of %d at full rate, then %d "
+                     "at half" % (today, full, half))
+    return ["Their own dungeon standing, live from the game (tell it only to them) -- "
+            + "; ".join(parts) + "."]
+
+
 def _oracle_context(player: str, question: str, state: Optional[Dict[str, Any]] = None,
                     shared: bool = False) -> str:
     """Build live grounding for one question: the asker's level, class and worn
@@ -1336,6 +1409,8 @@ def _oracle_context(player: str, question: str, state: Optional[Dict[str, Any]] 
     if prof and not shared:
         lines.append("Currently worn -- " + ("; ".join(worn[:20]) if worn
                                               else "nothing of note") + ".")
+    if not shared:
+        lines += _oracle_dungeon_lines(state)     # dungeons phase 3b
 
     # Other players named in the question, so she can answer "is X wearing Y?".
     # Only their names are taken from here. What they have on comes from the
@@ -1663,6 +1738,12 @@ def _oracle_provider(player: str, question: str, state: Optional[Dict[str, Any]]
     key = _oracle_cache_key(player, question)
     if hyrule_oracle.is_hyrule_question(question) \
             or hyrule_oracle.in_hyrule(int((state or {}).get("room") or 0)):
+        key = None
+    # Dungeons phase 3b: from inside a run, or about their own run, the
+    # answer is the asker's alone.
+    room = int((state or {}).get("room") or 0)
+    if _ORACLE_DUNGEON_ROOMS[0] <= room <= _ORACLE_DUNGEON_ROOMS[1] \
+            or ((state or {}).get("dungeon") and _oracle_dungeon_question(question)):
         key = None
     if key is None:
         return _oracle_context(player, question, state), None

@@ -65,8 +65,9 @@ ORACLE_CONTROL = "\x01"
 # The game appends the asker's skills and spells to each question as a last
 # field starting with this (src/abilities.c, abilities_oracle_summary).
 ABILITIES_FIELD = "ABILITIES:"
-# ... and where they stand, as "room=N;hyrule_next=N;hyrule_items=a|b"
-# (src/oracle.c, oracle_state), which the context provider routes from.
+# ... and where they stand, as "room=N;hyrule_next=N;[dungeon=k:v|...;]
+# hyrule_items=a|b" (src/oracle.c, oracle_state), which the context provider
+# routes from.
 STATE_FIELD = "STATE:"
 
 
@@ -86,6 +87,18 @@ def parse_state(text: str) -> dict:
                 pass
         elif key == "hyrule_items":
             state[key] = [v.strip() for v in value.split("|") if v.strip()]
+        elif key == "dungeon":
+            # Phase 3b: the asker's dungeon run and standing,
+            # "open:1|run:1|mode:hard|floor:2|...|cooldown:12" (src/dungeon.c,
+            # dungeon_oracle_state), as a dict of short strings.
+            run: dict = {}
+            for pair in value.split("|"):
+                k, colon, v = pair.partition(":")
+                k = k.strip()
+                if colon and k and len(run) < 40:
+                    run[k[:20]] = v.strip()[:100]
+            if run:
+                state[key] = run
     return state
 
 

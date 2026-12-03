@@ -25,7 +25,10 @@ WHATSNEW) brought:
 - HELP GEAR and HELP GEAR FOCUS: what gear gives and what each class wants.
 - Hamstring, Throat Jab and Despair now work on players you may attack.
 - Random dungeons under the great oak, with loot of six qualities, gems,
-  sockets and a jeweler (HELP DUNGEON).
+  sockets and a jeweler (HELP DUNGEON); Hard mode, five dungeon themes, boss
+  affixes, the jeweler's COMBINE, SALVAGE and shop, Mudlet floor maps, the
+  tattered dungeon map, the dungeon herald and the town portal (DUNGEON
+  PORTAL) came after.
 
 At each login a box announces the update until you type UPDATE CLEAR (or
 UPDATE OK). UPDATE alone shows the summary page; CHANGES lists recent changes.
@@ -337,17 +340,19 @@ the same hall.
 |---|---|
 | DUNGEON or DUNGEON STATUS | your run, or whether and when you may start |
 | DUNGEON START | start a run, in the hall, with your group there |
+| DUNGEON START HARD | a Hard run, once you have cleared a Normal one |
 | DUNGEON JOIN <leader> | join your group leader's run, from the hall |
 | DUNGEON LEAVE | leave the run and go back to the hall (not mid-fight) |
 | DUNGEON RETURN | back to the start of your run's current floor |
 | DUNGEON SHRINE | pray at a shrine you have found |
+| DUNGEON PORTAL | a town portal to the hall and back, once a floor |
 
 To start: group up (FOLLOW, then the leader GROUPs you), stand in the hall
 together, and the leader types DUNGEON START. Everyone grouped in the hall
 goes down. To join a run already going, group with its leader and type
 DUNGEON JOIN <leader> in the hall. Staff switch the dungeons on and off; if
-DUNGEON says they are not open yet, they are closed for now. Hard mode is not
-open yet.
+DUNGEON says they are not open yet, they are closed for now. The dungeon
+herald walks Dresden telling newcomers the way (HELP DUNGEON HERALD).
 
 ## Dungeons: what level you need, party size and how often you can run
 
@@ -396,7 +401,8 @@ open yet.
   creatures 0.8 times, guardians 2.5 times, the boss 6 times. Damage is 1.0,
   1.3 and 1.5 times the level's standard blow.
 - Each extra party member adds 40% hit points to ordinary creatures and 60% to
-  guardians and the boss. With three or four players there is one more
+  guardians and the boss (at most 3 times the hit points), and 10% damage to
+  the boss (at most 1.5 times). With three or four players there is one more
   creature in each room. The floor's experience is shared over however many
   creatures it has, so numbers gain nothing.
 - Gear scaling: your worn gear is scored the Gear Finder's way and placed
@@ -557,6 +563,9 @@ a name and "of" a place or god, and legendaries a name of their own.
 
 ## Gems: the seven stones, grades and each class's signature gem
 
+What gems are for: sockets. Set in a dungeon piece's sockets by Mirabel
+(SOCKET), each gem adds its bonus to the piece.
+
 | Gem | Signature for | Best in |
 |---|---|---|
 | Ruby | warrior | damroll and hit points in a weapon, strength elsewhere |
@@ -593,9 +602,117 @@ must be in the room.
   stone may push a piece past its quality's share ("would overwhelm"), and
   you must take a piece off before she works on it.
 
-Not in the game yet: combining gems into higher grades, a GEMS listing
-command, adding sockets, a gem shop and salvaging. HELP GEMS is the page about
-gems.
+COMBINE, GEMS, SALVAGE, ADD SOCKET and Mirabel's gem shop are in the game
+too (the next sections). HELP GEMS is the page about gems.
+
+## COMBINE: three stones into a finer one, and Mirabel's shop
+
+- GEMS, anywhere: the stones you carry by type and grade, and what three of
+  each would make.
+- COMBINE <gem> [count], at Mirabel's bench: three stones of a grade make one
+  of the next grade, count times (1 to 333). COMBINE ALL <type> climbs as far
+  as your stones and coin allow, lowest grade first.
+- The fee is kills' worth of coin at the new stone's level, rising with the
+  grade made: 2, 4, 7, 10, 15, 20, 30, 45 and 60 (flawed up to Devotan).
+  Exalted and Devotan stones are only ever made this way; Devotan never
+  combines further.
+- LIST and BUY at Mirabel: chipped and flawed stones of every type, chipped
+  for 5 kills' worth of coin and flawed for 3, at the stone's own level (1
+  and 6: a level-1 kill is worth 1 copper, a level-6 kill 612).
+- Gems from COMBINE, SALVAGE, UNSOCKET and the shop count toward the gem
+  achievements; a gem someone GIVEs you does not.
+
+## SALVAGE and ADD SOCKET: breaking dungeon pieces down
+
+At Mirabel's bench. SALVAGE <item> gives back any set stones first, whole,
+then by quality, in kills' worth of coin at the piece's level: junk or common
+1 kill; magic 2; rare 1 stone and 3; epic 2 stones and 5; legendary 3 stones,
+one a grade finer, and 8. A stone's grade is what a drop at the piece's level
+would be; its type is a set stone's, else mostly your class's. Epic and legendary
+pieces (bound ones too: it is the only way to be rid of one outgrown) need
+SALVAGE <item> CONFIRM and go for good. SALVAGE ALL <junk|common|magic|rare>
+takes that quality and lower, never epic or better, never anything worn.
+
+ADD SOCKET <item> cuts one more in a magic, rare, epic or legendary piece
+(never junk or common) for 60 kills' worth of coin at its level, up to the
+most its quality may have (a two-handed epic one more). Take the piece
+off first. A stone that would carry it past its quality's share is still
+refused.
+
+## Dungeons: Hard mode
+
+DUNGEON START HARD opens to each character after their own first Normal
+clear (every member, at START and at JOIN). A Hard run has five floors and a
+110-minute limit. Its creatures are three levels above the floor's level with
+1.4 times the hit points (on top of party and gear scaling); the floor's
+level, and so your loot, gems and level band, stay your party's. It pays a
+little more experience (about 4.9 levels below 50; about 8,700 experience a
+full run for heroes), 1.15 times the hero quest points, and its boss's roll
+is 7% epic and 6% legendary (Normal 5% and 4%). Your best Normal clear time
+shows in DUNGEON STATUS; Hard clears do not change it.
+
+## Dungeons: themes and boss affixes, what this boss does
+
+Each run is one of five themes, drawn at random: a crypt, a cave, the frozen
+deep under Mahn-Tor (frost), the ember deep under the Ashen Wastes (ember)
+and a drowned temple. Each has its own creatures and rooms.
+
+Every boss has affixes, named to the party when its floor is made and shown
+by DUNGEON STATUS ("Below waits ..."): one, two from level 20, three from
+level 40.
+
+- Extra Strong: 1.3 times the damage.
+- Stoneskin: much harder to hit, and resists weapons.
+- Fire Enchanted: every third round flame rolls across the chamber, half a
+  blow to everyone fighting it.
+- Vampiric: every second round drains its foe for half a blow and heals by
+  what it took.
+- Summoner: every fourth round calls a creature of its floor, up to three at
+  once, at half hit points; they pay no experience and drop nothing.
+- Frenzied: one extra blow a round, two when under 30% hit points.
+
+An instant kill (fatality, Farslay, death ray) takes only a tenth of a
+boss's hit points.
+
+## Dungeons: the town portal (DUNGEON PORTAL)
+
+Inside a run, standing and out of a fight, DUNGEON PORTAL opens a shimmering
+portal: you (and a pet beside you) step through to the Dungeon Warden's Hall,
+to see Mirabel, sell, or rest. The portal waits in the hall for 10 minutes,
+and the run waits with it (a solo run does not collapse while it is open).
+DUNGEON PORTAL, or DUNGEON RETURN, in the hall takes you back to the very room
+you left, once; if that floor is gone, to the start of your party's floor.
+
+- Once on each floor for each member.
+- Vault keys and the tattered dungeon map never go through: they are left on
+  the ground of the room you opened it in, waiting for you.
+- No portal once the boss is dead: the light home is open (DUNGEON LEAVE).
+- When it closes unused, DUNGEON RETURN still takes you to the start of your
+  floor. DUNGEON STATUS shows how long your portal has left.
+
+## Dungeon maps: Mudlet floor maps and the tattered dungeon map
+
+In the Mudlet package (1.5.21 and later) each floor is drawn as you explore
+it, in a map area of its own that is deleted when you leave the floor or the
+run ends: the rooms you entered with their exits, the stair down once seen
+open, a vault or the boss's chamber once seen. From 1.5.22 the Items pane
+shows dungeon pieces in their quality's colour. A screen reader hears no
+difference.
+
+One creature of every run's first floor carries a tattered dungeon map,
+found for whoever kills it. HOLD it and every floor of that run is drawn
+whole on the Mudlet map; LOOK MAP or READ MAP draws the floor you stand on in
+text (in words with SCREENREADER on). It never leaves its run: it crumbles
+when you LEAVE, die there or QUIT, and the town portal leaves it behind.
+
+## The dungeon herald
+
+The dungeon herald walks the streets of Dresden telling newcomers about the
+dungeons: where they are, how to start, who may go. He keeps it short: he
+speaks to his room at most every four or five minutes, never repeats himself
+to you within half an hour, yells to Dresden at most every half hour and only
+when someone new has come, and says nothing to anyone AFK, asleep, fighting,
+in a run, or who started one today. Nobody may fight, charm or lure him.
 
 ## COMPARE and item cards for dungeon gear
 
@@ -619,6 +736,14 @@ Alone in the Dark (solo, 20); Unblessed (no shrine used, 10); Nothing Left
 Behind (every creature slain and every vault opened, 20); Full Company (four
 players, 10); Swift Descent (under 30 minutes, 20); Grew Up Down There (5
 levels in one run, 15); and one hidden achievement.
+
+Later: a clear of each theme (cave, frost, ember, drowned: 10 each) and all
+five (30); a first Hard clear (20), ten Hard clears (40), a solo Hard clear
+(50) and a Hard clear under 40 minutes (35); and loot ones -- a magic and a
+rare piece taken, a first epic and legendary, 5 and 25 epics, 5 legendaries,
+a legendary bound at level 20 or below, a first gem, a perfect or finer gem,
+a Devotan gem, a matched set of rare or better armour, every socket of a worn
+epic filled, and 50 stones made by COMBINE.
 
 ## Numbers staff can retune
 
