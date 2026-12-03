@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796339192
+LogO 1796339207
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,12 +48,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 659929
+Plyd 659944
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
 Scro 22
 Room 39800
+Dungeon 3 1796340407 0 0 0
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
@@ -105,7 +106,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796339192
+LastOut  1796339207
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1790843341
@@ -149,15 +150,15 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Tutorial 0 0
+Tutorial 0 8
 Save  -15
-Alig  950
+Alig  -950
 Hit   64
 Dam   46
-ACs -162 -160 -175 -111
+ACs -157 -155 -170 -106
 Wimp  150
 Attr 20 16 18 18 19
-AMod 25 3 -1 9 -1
+AMod 25 3 -1 12 -1
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -892,7 +893,7 @@ End
 #O
 Vnum 5720
 Nest 0
-Wear -1
+Wear 16
 Lev  50
 Cost 90000000
 Cond 100
