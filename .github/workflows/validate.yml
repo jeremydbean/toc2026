@@ -339,8 +339,10 @@ jobs:
             --shard "${{ matrix.shard }}/${{ needs.plan.outputs.shard_count }}" \
             --serial "$SERIAL_MODULES" --serial-mode exclude --list-plan > shard-modules.txt
           echo "modules: $(wc -l < shard-modules.txt)"
-          # lua compiles the Mudlet package's script; only its module needs it.
-          if grep -qx test_mudlet_assets shard-modules.txt; then
+          # lua runs the Mudlet package's script; only the modules that need
+          # it (tests/test_ci_lua_modules.py keeps this list whole -- a module
+          # left out skips "no lua" and the gate fails on the skip).
+          if grep -qxE 'test_mudlet_assets|test_dungeon_mudlet_map|test_dungeon_phase3b' shard-modules.txt; then
             echo "lua=lua5.4" >> "$GITHUB_OUTPUT"
           fi
           # clang's libFuzzer and sanitizer runtimes build the readers'
