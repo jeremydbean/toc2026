@@ -59477,3 +59477,29 @@
 1796266623	cmd	Alaric	57	24256	crypt.are	standing	97	0	-	east		An Old Stone Road //   You find yourself on an old stone road, leading away from a large // building to the north.  Blocking the road directly to the north is a large	-	+
 1796266625	area	Alaric	57	5379	mirror.are	crypt.are	mirror.are	2	west
 1796266625	cmd	Alaric	57	5379	mirror.are	standing	97	0	-	west		The Temple Of Midgaard //   You are in the southern end of the temple hall in the Temple of Midgaard. // The temple has been constructed from giant marble blocks, eternal in	-	+
+1796266626	cmd	Alaric	57	5386	mirror.are	standing	97	0	-	north		By the Temple Altar //   You are by the temple altar in the northern end of the Temple of Midgaard. // A huge altar made from white polished marble is standing in front of you and	-	+
+1796266628	cmd	Alaric	57	5379	mirror.are	standing	97	0	-	south		The Temple Of Midgaard //   You are in the southern end of the temple hall in the Temple of Midgaard. // The temple has been constructed from giant marble blocks, eternal in	-	+
+1796266628	cmd	Alaric	57	5380	mirror.are	standing	97	0	-	south		The Temple Square //   You are standing on the temple square.  Huge marble steps lead up to the // temple gate.  The ground is just dirt but there are plans to make the road	-	+
+1796266629	cmd	Alaric	57	5381	mirror.are	standing	97	0	-	south		Market Square //   You are standing on the market square, the Square of Midgaard.  It seems // that a large, peculiar looking statue is being built here in the middle of	-	+
+1796266629	cmd	Alaric	57	5382	mirror.are	standing	97	0	-	east		The Main Street //   You are on Main Street crossing through this booming town.  The main // street continues east.  To the west you see and hear a small market place.	-	+
+1796266629	cmd	Alaric	57	5383	mirror.are	standing	97	0	-	east		The Main Street //   The main street, to the east you leave town and to the west the street // leads to the market square.	-	+
+1796266629	cmd	Alaric	57	5384	mirror.are	standing	97	0	-	east		Inside the East Gate of Midgaard //   You are by two small newly built towers that have been built into the // city wall and connected with a footbridge across the heavy wooden gate.	-	+
+1796266630	cmd	Alaric	57	5385	mirror.are	standing	97	0	-	east		Outside the East Gate of Midgaard //   You are by two small towers that have been built into the city wall and // connected with a footbridge across the heavy wooden gate.  To the east the	-	+
+1796266630	cmd	Alaric	57	5364	mirror.are	standing	97	0	-	east		City Entrance //   You stand on the outskirts of a construction site - Midgaard; the capital // of this land. The road leads east into the peace and quiet - and dangers -	-	+
+1796266630	cmd	Alaric	57	5362	mirror.are	standing	97	0	-	east		The Cross Roads //   The roads cross here.  Midgaard is to the west.  To the east, you see the // stately oaks and poplars of the holy grove.  A wide path leads south through	-	+
+1796266631	cmd	Alaric	57	5361	mirror.are	standing	97	0	-	south		The dwarf forest //   You see many big green trees here.  You see many leaves on these huge // trees.  Grass layer the ground with 2 inches of padding.	-	+
+1796266631	cmd	Alaric	57	5360	mirror.are	standing	97	0	-	south		The dwarf forest //   You see more big green trees here.  It looks almost as if this place was // blessed by a god to be green and mild.  The trail leads north and south.	-	+
+1796266632	cmd	Alaric	57	5359	mirror.are	standing	97	0	-	south		The dwarf forest //   You see more big green trees here.  It looks almost as if this place was // blessed by a god to be green and mild.  The trail leads north and south.	-	+
+1796266632	cmd	Alaric	57	5358	mirror.are	standing	97	0	-	south		The dwarf forest //   You see tall, healthy green trees here.  The trail bends north to // west from here.	-	+
+1796266633	cmd	Alaric	57	5358	mirror.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1796266633	cmd	Alaric	57	5357	mirror.are	standing	97	0	-	west		A trail at the end of the dwarf forest //   A side trail here leads from the dwarf forest.  It is definitely milder // here.  The trail continues to the east from here.	-	+
+1796266635	cmd	Alaric	57	5356	mirror.are	standing	97	0	-	west		A trail at the end of the dwarf forest //   The trail ends here, with tall, leafy, green trees all around you. // To the west, you can see a huge beautiful and radiant city.  Something	-	+
+1796266635	cmd	Alaric	57	5300	mirror.are	standing	97	0	-	west		The Grand Gate of Thalos //   You stand in the archway of a gigantic stone archway. The two // steel gates look indestructible, yet they are elaborate in engravings.  You can	-	+
+1796266638	got	Alaric	57	5300	mirror.are	25040	The Crown of Eclipse	trash	59	0	get	the floor
+1796266638	cmd	Alaric	57	5300	mirror.are	standing	97	0	-	get	all	You get The Crown of Eclipse.	-	-
+1796266638	area	Alaric	57	2497	dresden.are	mirror.are	dresden.are	13	recall
+1796266638	cmd	Alaric	57	2497	dresden.are	standing	97	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1796266640	coin	Alaric	57	2497	dresden.are	+231193710	quests	aquest	-	31081408787
+1796266640	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	emergency qp=2838->2838 offered=110 daily=4->4 coin=+231193710 kill=15412914 streak=3 level=57 target=0
+1796266640	cmd	Alaric	57	2497	dresden.are	standing	97	31	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Crown of Eclipse to Questor Thews. // Questor Thews says 'Well done! I knew you were right for the job.'	success:-	+
+1796266642	cmd	Alaric	57	2497	dresden.are	standing	97	6	-	aquest	ga no	You safely collect 110 quest points.	-	-
