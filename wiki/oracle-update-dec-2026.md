@@ -25,10 +25,10 @@ WHATSNEW) brought:
 - HELP GEAR and HELP GEAR FOCUS: what gear gives and what each class wants.
 - Hamstring, Throat Jab and Despair now work on players you may attack.
 - Random dungeons under the great oak, with loot of six qualities, gems,
-  sockets and a jeweler (HELP DUNGEON); Hard mode, five dungeon themes, boss
-  affixes, the jeweler's COMBINE, SALVAGE and shop, Mudlet floor maps, the
-  tattered dungeon map, the dungeon herald and the town portal (DUNGEON
-  PORTAL) came after.
+  sockets and a jeweler (HELP DUNGEON); Hard mode, ten dungeon themes with
+  their own bosses and named uniques, boss affixes, the jeweler's COMBINE,
+  SALVAGE and shop, Mudlet floor maps, the tattered dungeon map, the dungeon
+  herald and the town portal (DUNGEON PORTAL) came after.
 
 At each login a box announces the update until you type UPDATE CLEAR (or
 UPDATE OK). UPDATE alone shows the summary page; CHANGES lists recent changes.
@@ -392,8 +392,8 @@ herald walks Dresden telling newcomers the way (HELP DUNGEON HERALD).
   15 levels. Each shrine works once.
 - One or two trapped corridors a floor (stinking cloud, volcanic or shocker
   effects) hurt whoever passes.
-- WHERE shows others "in a dungeon (<name>, floor N)". Runs are named from a
-  crypt theme, such as the Sunken Crypt or the Charnel Deep.
+- WHERE shows others "in a dungeon (<name>, floor N)". Runs are named from
+  their theme, such as the Sunken Crypt, the Sporewarren or Blackrook Hold.
 
 ## Dungeons: how strong the enemies are, party and gear scaling
 
@@ -653,9 +653,15 @@ shows in DUNGEON STATUS; Hard clears do not change it.
 
 ## Dungeons: themes and boss affixes, what this boss does
 
-Each run is one of five themes, drawn at random: a crypt, a cave, the frozen
-deep under Mahn-Tor (frost), the ember deep under the Ashen Wastes (ember)
-and a drowned temple. Each has its own creatures and rooms.
+Each run is one of ten themes, drawn at random: a crypt, a cave, the frozen
+deep under Mahn-Tor (frost), the ember deep under the Ashen Wastes (ember), a
+drowned temple, fungal caverns under the drow's mushroom forest (fungal), a
+dwarven forge-hold (forge), a jungle temple of a serpent cult (jungle), a
+bandit fortress in the hills (bandit) and the void, where the stars went
+out. Each has its own creatures, rooms and four or five named bosses, such
+as Morthal the Hollow King (crypt), Ulfgar the Forge-Thane (forge) or Mag
+Redhand Queen of Thieves (bandit); the party hears a line about its boss
+when the last floor is made.
 
 Every boss has affixes, named to the party when its floor is made and shown
 by DUNGEON STATUS ("Below waits ..."): one, two from level 20, three from
@@ -673,6 +679,29 @@ level 40.
 
 An instant kill (fatality, Farslay, death ray) takes only a tenth of a
 boss's hit points.
+
+## Dungeon uniques: named rare foes like Sporemother Ilka
+
+Now and then (one floor in ten by default) a floor holds a named unique: a
+creature of its theme with a name of its own and one signature trick. The
+party is told as the floor is made: "Something rare walks this floor: ...".
+Each theme has two or three; a run never meets the same one twice, and at
+most two in a run.
+
+- As tough as the floor's guardian, and pays a guardian's experience.
+- Drops as a guardian does: one roll at guardian odds for each member
+  inside the run.
+- Holds no stair: the guardian still opens the way down, so a unique may be
+  left alone.
+- Every third round of its fight it uses its signature: a spell (blindness,
+  poison, curse, weaken, dispel magic, chill touch, a lightning bolt or a
+  fireball), a blast on everyone fighting it (fire, frost or choking
+  spores), a drain that heals it by what it took, or a frenzy of two more
+  blows.
+- Some of them: Sporemother Ilka (fungal, spores), Clangor the Runaway
+  (forge, frenzy), Sisska the Patient (jungle, poison), One-Eyed Jessa
+  (bandit, knives), the Whispering Absence (void, strips your protections),
+  the Weeping Bride (crypt, drain), Rimefang (frost, freezing wind).
 
 ## Dungeons: the town portal (DUNGEON PORTAL)
 
@@ -737,8 +766,9 @@ Behind (every creature slain and every vault opened, 20); Full Company (four
 players, 10); Swift Descent (under 30 minutes, 20); Grew Up Down There (5
 levels in one run, 15); and one hidden achievement.
 
-Later: a clear of each theme (cave, frost, ember, drowned: 10 each) and all
-five (30); a first Hard clear (20), ten Hard clears (40), a solo Hard clear
+Later: a clear of each theme (cave, frost, ember, drowned, fungal, forge,
+jungle, bandit, void: 10 each) and all ten (Every Dark Place, 30; whoever
+earned it with the first five keeps it); a first Hard clear (20), ten Hard clears (40), a solo Hard clear
 (50) and a Hard clear under 40 minutes (35); and loot ones -- a magic and a
 rare piece taken, a first epic and legendary, 5 and 25 epics, 5 legendaries,
 a legendary bound at level 20 or below, a first gem, a perfect or finer gem,

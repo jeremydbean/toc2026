@@ -755,6 +755,13 @@ class OracleUpdateGuideTests(unittest.TestCase):
         ("what is the tattered dungeon map?",
          ["Dungeon maps: Mudlet floor maps and the tattered dungeon map"]),
         ("who is the dungeon herald?", ["The dungeon herald"]),
+        # Five more themes (Dec 2, 2026).
+        ("what dungeon themes are there?",
+         ["Dungeons: themes and boss affixes, what this boss does"]),
+        ("what is a named unique in the dungeons?",
+         ["Dungeon uniques: named rare foes like Sporemother Ilka"]),
+        ("what does a dungeon unique drop?",
+         ["Dungeon uniques: named rare foes like Sporemother Ilka"]),
     ]
 
     # The gaps the transcript showed -- routes, formulas, costs, where to
