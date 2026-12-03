@@ -97,9 +97,11 @@ class SourceTests(unittest.TestCase):
         self.assertNotIn("boss_dead = true", update)
         self.assertNotIn("dungeon_complete", update)
         self.assertIn("dungeon_vanished", update)
-        # Only a death, a floor that could not make its creature, and
-        # staff's RECOVER mark one dead.
-        self.assertEqual(text.count("mini_dead = true"), 3, "dungeon_death, make_floor, RECOVER")
+        # Only a death, a floor that could not make its creature, staff's
+        # RECOVER and (guardian only) a bonus floor, which has none, mark
+        # one dead.
+        self.assertEqual(text.count("mini_dead = true"), 4,
+                         "dungeon_death, make_floor, RECOVER, bonus floor")
         self.assertEqual(text.count("boss_dead = true"), 3, "dungeon_death, make_floor, RECOVER")
 
     def test_farslay_is_scroll_only_for_mortals(self) -> None:

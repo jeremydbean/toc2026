@@ -677,9 +677,12 @@ static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
         line[n] = '\0';
         dstring_printf( out, "%s\n\r", line );
     }
-    dstring_printf( out, "\n\r  @ you  E entry  %s  V vault  S shrine  + a locked door"
-                    "%s\n\r", fl->bonus ? "V the hoard" : fl->last ? "B the boss" : "v the stair down",
-                    l->secrets > 0 ? "  ? a hidden room (SEARCH)" : "" );
+    /* The hidden-room key gets a line of its own: on one line the legend
+       ran past 80 columns (test_dungeon_mudlet_map). */
+    dstring_printf( out, "\n\r  @ you  E entry  %s  V vault  S shrine  + a locked door\n\r",
+                    fl->bonus ? "V the hoard" : fl->last ? "B the boss" : "v the stair down" );
+    if ( l->secrets > 0 )
+        dstring_printf( out, "  ? a hidden room (SEARCH)\n\r" );
 }
 
 bool dungeon_map_item_look( CHAR_DATA *ch, char *argument )
