@@ -4350,6 +4350,9 @@ char *affect_bit_name( long vector )
     if ( vector & AFF_CALM          ) toc_strlcat( buf, " calm", sizeof(buf) );
     if ( vector & AFF_HASTE         ) toc_strlcat( buf, " haste", sizeof(buf) );
     if ( vector & AFF_PLAGUE        ) toc_strlcat( buf, " plague", sizeof(buf) );
+    /* Shown "none" before (Dec 2026: a Cursed dungeon floor's creatures
+       regenerate). */
+    if ( vector & AFF_REGENERATION  ) toc_strlcat( buf, " regeneration", sizeof(buf) );
     return ( buf[0] != '\0' ) ? buf+1 : "none";
 }
 

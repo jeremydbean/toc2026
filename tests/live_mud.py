@@ -607,6 +607,12 @@ class LiveMud:
         # one hit point in CI (2026-11-03). Staff's HERBIE still works.
         # Pass extra_env={"TOC_NO_HERBIE": None} to allow the random visit.
         env.setdefault("TOC_NO_HERBIE", "1")
+        # A dungeon floor may roll a modifier (dungeon.c, Dec 2026): a dark
+        # floor, more creatures, creatures drawn by a death cry. A test
+        # world rolls none, so none lands in another test's way; staff's
+        # DUNGEON MODIFIER still sets one. Pass
+        # extra_env={"TOC_NO_DUNGEON_MODIFIERS": None} to roll them.
+        env.setdefault("TOC_NO_DUNGEON_MODIFIERS", "1")
         env.update(self.extra_env)
         for key, value in self.extra_env.items():
             if value is None:

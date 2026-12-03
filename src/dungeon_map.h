@@ -30,6 +30,8 @@ typedef struct dungeon_map_floor
     const char      *name;          /* the run's theme name */
     const DLAYOUT   *layout;
     ROOM_INDEX_DATA *const *rooms;  /* layout->count of them */
+    bool             bonus;         /* Dec 2026: the run's vault level */
+    int              parent;        /* the floor (0-based) it lies below */
 } DUNGEON_MAP_FLOOR;
 
 /* dungeon.c (its phase 3a hook): the floor a runtime room is on, and

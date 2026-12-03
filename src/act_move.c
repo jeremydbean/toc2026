@@ -5146,6 +5146,11 @@ void do_search( CHAR_DATA *ch, char *argument)
 
     one_argument( argument, arg );
 
+    /* A run's room: SEARCH alone (or ROOM, WALLS, HERE) looks for a secret
+       room's hidden way, skill or no (dungeon.c; Dec 2026). */
+    if ( dungeon_search( ch, arg ) )
+	return;
+
     if ( arg[0] == '\0' )
     {
 	send_to_char( "Search for traps where?\n\r", ch );

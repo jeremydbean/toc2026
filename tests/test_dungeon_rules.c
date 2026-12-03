@@ -49,7 +49,18 @@ static char *read_file( const char *path )
 
 static DLAYOUT_PARAMS params( void )
 {
-    DLAYOUT_PARAMS p = { 20, 30, 1, 2, 50, 1, 2 };
+    DLAYOUT_PARAMS p;
+
+    /* Wave A's numbers; no shape weights or secret chance (Dec 2026's
+       fields, all 0): the classic floor, as these checks always knew it. */
+    memset( &p, 0, sizeof(p) );
+    p.rooms_min = 20;
+    p.rooms_max = 30;
+    p.vaults_min = 1;
+    p.vaults_max = 2;
+    p.shrine_pct = 50;
+    p.traps_min = 1;
+    p.traps_max = 2;
     return p;
 }
 
@@ -226,7 +237,7 @@ static void test_tuning( const char *path )
         return;
     }
     check( dtune_parse( defaults, text, err, sizeof(err) ), "the shipped tuning.dat reads", err );
-    check( !strcmp( defaults->version, "13" ), "its version is 13", defaults->version );
+    check( !strcmp( defaults->version, "14" ), "its version is 14", defaults->version );
     check( dtune_validate( defaults, &tu, err, sizeof(err) ), "the shipped tuning.dat is in range",
            err );
     dtune_builtin( &built );

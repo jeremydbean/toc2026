@@ -89,9 +89,10 @@ typedef struct dungeon_member
     char   addr[NET_ADDR_TEXT];
     int    cls, level_start, remorts;
     double levels;                          /* this run, after the cap */
-    double floor_levels[DUNGEON_MAX_FLOORS];/* below 50, for quest points */
-    bool   on_floor[DUNGEON_MAX_FLOORS];
-    bool   vault_owed[DUNGEON_MAX_FLOORS];  /* out of the game when it was made */
+    /* DUNGEON_FLOOR_SLOTS: the floors and the vault level (Dec 2026). */
+    double floor_levels[DUNGEON_FLOOR_SLOTS];/* below 50, for quest points */
+    bool   on_floor[DUNGEON_FLOOR_SLOTS];
+    bool   vault_owed[DUNGEON_FLOOR_SLOTS]; /* out of the game when it was made */
     long   xp;
     int    qp;
     bool   active;
@@ -108,6 +109,10 @@ typedef struct dungeon_floor
     int    trash_total, trash_dead;
     bool   mini_dead, boss_dead;
     time_t entered;
+    /* Dec 2026: the floor's modifier (DMOD_), and the room of its side
+       passage down to the vault level (-1: none). */
+    int    modifier;
+    int    passage;
 } DUNGEON_FLOOR;
 
 typedef struct dungeon_run
@@ -144,7 +149,11 @@ typedef struct dungeon_run
     char   tune_version[DTUNE_TOKEN + 16], over_version[DTUNE_TOKEN];
     DUNGEON_MEMBER member[DUNGEON_MAX_PARTY];
     int    nmembers;
-    DUNGEON_FLOOR floor[DUNGEON_MAX_FLOORS];
+    DUNGEON_FLOOR floor[DUNGEON_FLOOR_SLOTS];   /* the last, the vault level */
+    /* Dec 2026: the floor whose side passage leads to the vault level (-1:
+       none this run), and staff's modifier for every floor (-1: rolled). */
+    int    bonus_parent;
+    int    forced_modifier;
 } DUNGEON_RUN;
 
 static DUNGEON_RUN dungeon_runs[DUNGEON_MAX_RUNS];
@@ -188,6 +197,23 @@ static DUNGEON_THEME dungeon_themes[DUNGEON_THEME_MAX];
 static int dungeon_ntheme;
 static int dungeon_pending_theme = -1;      /* DUNGEON THEME: the next run's */
 
+/* Dec 2026: layouts, secret rooms, the vault level and floor modifiers
+   (the block at the end of this file; one marked line at each hook). */
+static int  dungeon_pending_modifier = -1;  /* DUNGEON MODIFIER: the next run's */
+static void dungeon_floor_arrive  ( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA *ch, int f );
+static void dungeon_floor_extras  ( DUNGEON_RUN *run, int f, int level, int foe, int party,
+                                    double gear );
+static void dungeon_floor_fields  ( DUNGEON_RUN *run, int f, char *fields, size_t size );
+static void dungeon_floor_kill    ( DUNGEON_RUN *run, int f, CHAR_DATA *victim,
+                                    CHAR_DATA *killer, CHAR_DATA *receiver );
+static bool dungeon_bonus_descend ( DUNGEON_RUN *run, int f, CHAR_DATA *ch );
+static bool dungeon_bonus_occupied( DUNGEON_RUN *run, int f );
+static void dungeon_floor_status  ( DUNGEON_RUN *run, CHAR_DATA *ch );
+static void dungeon_stat_floor    ( CHAR_DATA *ch, DUNGEON_RUN *run, int f );
+static int  dungeon_floor_number  ( const DUNGEON_RUN *run, int f );
+static void dungeon_modifier_staff( CHAR_DATA *ch, char *argument );
+static void dungeon_oracle_floor  ( DUNGEON_RUN *run, CHAR_DATA *ch, char *out, size_t size );
+
 static const DUNGEON_THEME *dungeon_run_theme( const DUNGEON_RUN *run )
 {
     return &dungeon_themes[run->theme >= 0 && run->theme < dungeon_ntheme ? run->theme : 0];
@@ -229,7 +255,7 @@ static DUNGEON_RUN *dungeon_run_at( const ROOM_INDEX_DATA *room, int *floor, int
     slot = off / DUNGEON_SLOT;
     f = ( off % DUNGEON_SLOT ) / DLAYOUT_MAX_ROOMS;
     i = ( off % DUNGEON_SLOT ) % DLAYOUT_MAX_ROOMS;
-    if ( slot >= DUNGEON_MAX_RUNS || f >= DUNGEON_MAX_FLOORS )
+    if ( slot >= DUNGEON_MAX_RUNS || f > DUNGEON_BONUS_FLOOR )    /* Dec 2026: its vault level too */
         return NULL;
     run = &dungeon_runs[slot];
     if ( !run->used || !run->floor[f].made || run->floor[f].freed
@@ -1488,7 +1514,7 @@ static void dungeon_member_drops( DUNGEON_RUN *run, int f, int source, CHAR_DATA
 {
     int i;
 
-    dungeon_loot_context( run->id, f + 1, run->name );
+    dungeon_loot_context( run->id, dungeon_floor_number( run, f ), run->name );
     for ( i = 0; i < run->nmembers; i++ )
     {
         CHAR_DATA *gch;
@@ -1517,7 +1543,7 @@ static void dungeon_vaults_owed( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA 
 
     if ( run == NULL || m == NULL || ch == NULL || IS_NPC(ch) )
         return;
-    for ( f = 0; f < DUNGEON_MAX_FLOORS; f++ )
+    for ( f = 0; f < DUNGEON_FLOOR_SLOTS; f++ )
     {
         DUNGEON_FLOOR *fl = &run->floor[f];
 
@@ -1526,12 +1552,16 @@ static void dungeon_vaults_owed( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA 
         m->vault_owed[f] = false;
         if ( !fl->made || fl->freed )
             continue;
-        dungeon_loot_context( run->id, f + 1, run->name );
+        dungeon_loot_context( run->id, dungeon_floor_number( run, f ), run->name );
         for ( i = 0; i < fl->layout.count; i++ )
         {
             OBJ_DATA *chest;
 
-            if ( fl->layout.room[i].feature != DFEAT_VAULT || fl->room[i] == NULL )
+            /* A vault, a secret cache, or the vault level's hoard (Dec 2026). */
+            if ( ( fl->layout.room[i].feature != DFEAT_VAULT
+                && fl->layout.room[i].feature != DFEAT_CACHE
+                && ( f != DUNGEON_BONUS_FLOOR || i != fl->layout.stairs ) )
+            ||   fl->room[i] == NULL )
                 continue;
             for ( chest = fl->room[i]->contents; chest != NULL; chest = chest->next_content )
                 if ( chest->pIndexData != NULL
@@ -1561,13 +1591,8 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
 
     if ( f < 0 || f >= run->floors || fl->made )
         return false;
-    p.rooms_min = tu->rooms_min;
-    p.rooms_max = tu->rooms_max;
-    p.vaults_min = tu->vaults_min;
-    p.vaults_max = tu->vaults_max;
-    p.shrine_pct = tu->shrine_pct;
-    p.traps_min = tu->traps_min;
-    p.traps_max = tu->traps_max;
+    fl->passage = -1;
+    dlayout_params_of( tu, &p );    /* Dec 2026: shapes and secret rooms too */
     if ( !dlayout_generate( &fl->layout, run->seed, f, last, &p )
     ||   !dlayout_reachable( &fl->layout ) )
     {
@@ -1606,6 +1631,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
                                   fl->layout.room[to].feature == DFEAT_VAULT
                                   || fl->layout.room[i].feature == DFEAT_VAULT );
         }
+    fl->modifier = DMOD_NONE;   /* Dec 2026: set with the extras below */
 
     /* Features. */
     for ( i = 0; i < fl->layout.count; i++ )
@@ -1646,7 +1672,8 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         if ( fl->layout.room[i].feature != DFEAT_ENTRY
         &&   fl->layout.room[i].feature != DFEAT_VAULT
         &&   fl->layout.room[i].feature != DFEAT_STAIRS
-        &&   fl->layout.room[i].feature != DFEAT_GUARD )
+        &&   fl->layout.room[i].feature != DFEAT_GUARD
+        &&   !dfeat_secret( fl->layout.room[i].feature ) )  /* Dec 2026: secret rooms stay quiet */
             eligible[neligible++] = i;
     }
 
@@ -1731,6 +1758,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
                   dungeon_affix_text( run, true, aff, sizeof(aff) ) );
         dungeon_log_event( run->id, "boss-affixes", line );
     }
+    dungeon_floor_extras( run, f, level, foe, party, gear );    /* Dec 2026 */
     run->current = UMAX( run->current, f );
 
     {
@@ -1747,6 +1775,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
                   dungeon_milli( dm, sizeof(dm), dmg_mult ), dlayout_hash( &fl->layout ) );
     }
     dungeon_log_party_gear( run, gear, fields, sizeof(fields) );    /* wave B */
+    dungeon_floor_fields( run, f, fields, sizeof(fields) );         /* Dec 2026 */
     dungeon_log_event( run->id, "floor-gen", fields );
 
     /* The band, rechecked as a warning only (section 2). */
@@ -2001,7 +2030,7 @@ static void dungeon_collapse( DUNGEON_RUN *run, int why )
 
     if ( !run->used )
         return;
-    for ( f = 0; f < DUNGEON_MAX_FLOORS; f++ )
+    for ( f = 0; f < DUNGEON_FLOOR_SLOTS; f++ )      /* Dec 2026: the vault level too */
         dungeon_free_floor( run, f, dungeon_hall(),
                             "The dungeon shudders and folds away around you.\n\r" );
     for ( i = 0; i < run->nmembers; i++ )
@@ -2421,7 +2450,7 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
         return;
     f = DTAG_FLOOR( victim->dungeon_tag );
     role = DTAG_ROLE( victim->dungeon_tag );
-    if ( f >= run->floors )
+    if ( f >= run->floors && f != DUNGEON_BONUS_FLOOR )    /* Dec 2026: the vault level's drop */
         return;
     fl = &run->floor[f];
     victim->dungeon_tag = 0;        /* counted once */
@@ -2456,6 +2485,7 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
             dungeon_drop( receiver, receiver->level, fl->level, DLOOT_TRASH, victim, NULL );
             dungeon_loot_context( 0, 0, NULL );
         }
+        dungeon_floor_kill( run, f, victim, killer, receiver );    /* Dec 2026: modifiers */
     }
     switch ( role )
     {
@@ -2485,7 +2515,7 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
     default:
         break;
     }
-    if ( fl->mini_dead && fl->trash_dead * 100 >= 75 * fl->trash_total )
+    if ( f < run->floors && fl->mini_dead && fl->trash_dead * 100 >= 75 * fl->trash_total )
         dungeon_floor_clear( run, f );
 }
 
@@ -2512,6 +2542,9 @@ bool dungeon_move_refused( CHAR_DATA *ch, int door )
     if ( ch == NULL || ( run = dungeon_run_at( ch->in_room, &f, &idx ) ) == NULL )
         return false;
     fl = &run->floor[f];
+    /* Dec 2026: the side passage down to the vault level. */
+    if ( door == DIR_DOWN && f < run->floors && idx == fl->passage )
+        return dungeon_bonus_descend( run, f, ch );
     /* Into a vault or out of one through its locked door: only the key.
        Staff, as everywhere, pass. */
     if ( door >= 0 && door <= DIR_SOUTHWEST && !is_staff( ch )
@@ -2546,7 +2579,7 @@ bool dungeon_move_refused( CHAR_DATA *ch, int door )
             run->floor[f + 1].entered = current_time;
         }
         if ( ( m = dungeon_member_of( run, ch ) ) != NULL )
-            m->on_floor[f + 1] = true;
+            dungeon_floor_arrive( run, m, ch, f + 1 );     /* Dec 2026: told its modifier */
         return false;
     }
     /* Up the shaft of light, home. */
@@ -2624,7 +2657,7 @@ const char *dungeon_where_text( CHAR_DATA *viewer, CHAR_DATA *victim )
     ||   ( viewer != NULL && dungeon_run_at( viewer->in_room, NULL, NULL ) == run ) )
         return victim->in_room->name;
     snprintf( buf, sizeof(buf), "in a dungeon (%.60s%s, floor %d)", run->name,
-              run->hard ? ", Hard" : "", f + 1 );
+              run->hard ? ", Hard" : "", dungeon_floor_number( run, f ) );
     return buf;
 }
 
@@ -2764,8 +2797,15 @@ void dungeon_update( void )
                         break;
                     }
             }
+            if ( !someone && dungeon_bonus_occupied( run, f ) )    /* Dec 2026 */
+                someone = true;
             if ( !someone )
+            {
+                if ( run->bonus_parent == f )   /* Dec 2026: its vault level with it */
+                    dungeon_free_floor( run, DUNGEON_BONUS_FLOOR,
+                                        dungeon_floor_entry( run, run->current ), NULL );
                 dungeon_free_floor( run, f, dungeon_floor_entry( run, run->current ), NULL );
+            }
         }
 
         if ( present == 0 && run->collapse_at == 0 )
@@ -2940,6 +2980,11 @@ static DUNGEON_RUN *dungeon_new_run( bool test, int level, bool hard )
                     run->theme = 0;
                 dungeon_pending_theme = -1;
             }
+            /* Dec 2026: the vault level's floor from the seed, and staff's
+               modifier for this one run (DUNGEON MODIFIER). */
+            run->bonus_parent = dbonus_floor( &run->tune, run->seed, run->floors );
+            run->forced_modifier = dungeon_pending_modifier;
+            dungeon_pending_modifier = -1;
             dungeon_log_begin( run->id, test );     /* wave B: its detail file */
             tt = &dungeon_run_theme( run )->text;
             {
@@ -2962,11 +3007,11 @@ static void dungeon_enter( DUNGEON_RUN *run, CHAR_DATA *ch )
 {
     DUNGEON_MEMBER *m = dungeon_member_of( run, ch );
 
-    if ( m != NULL )
-        m->on_floor[run->current] = true;
     dungeon_move( ch, dungeon_floor_entry( run, run->current ),
                   "$n follows Hollis Vane through the iron grille and down the stair.",
                   "$n comes down the stair." );
+    if ( m != NULL )
+        dungeon_floor_arrive( run, m, ch, run->current );  /* Dec 2026: told its modifier */
     dungeon_vaults_owed( run, m, ch );
 }
 
@@ -3348,6 +3393,7 @@ static void dungeon_status( CHAR_DATA *ch )
                   run->floors, fl->level, cleared, fl->trash_total + 1,
                   left > 0 ? ( left + 59 ) / 60 : 0 );
         send_to_char( buf, ch );
+        dungeon_floor_status( run, ch );    /* Dec 2026: the floor's modifier, the vault level */
         if ( run->current == run->floors - 1 && fl->made && !fl->boss_dead )
         {
             char aff[160];
@@ -3502,6 +3548,7 @@ static void dungeon_stat( CHAR_DATA *ch, DUNGEON_RUN *run )
                   fl->freed ? ", freed" : "" );
         send_to_char( buf, ch );
         dungeon_unique_stat( ch, run, f );      /* five more themes */
+        dungeon_stat_floor( ch, run, f );   /* Dec 2026: shape, modifier, secrets, passage */
         /* Each vault, and the room and way its iron door is reached by. */
         for ( i = 0; i < fl->layout.count && !fl->freed; i++ )
         {
@@ -3523,6 +3570,7 @@ static void dungeon_stat( CHAR_DATA *ch, DUNGEON_RUN *run )
                 }
         }
     }
+    dungeon_stat_floor( ch, run, DUNGEON_BONUS_FLOOR );   /* Dec 2026: the vault level */
     for ( i = 0; i < run->nmembers; i++ )
     {
         DUNGEON_MEMBER *m = &run->member[i];
@@ -3894,6 +3942,8 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
             send_to_char( buf, ch );
         }
     }
+    else if ( !str_cmp( arg, "modifier" ) )     /* Dec 2026: the next run's floors */
+        dungeon_modifier_staff( ch, argument );
     else if ( !str_cmp( arg, "reload" ) )
     {
         char why[1024];
@@ -4356,6 +4406,8 @@ bool dungeon_map_floor( const ROOM_INDEX_DATA *room, DUNGEON_MAP_FLOOR *out )
     out->name        = run->name;
     out->layout      = &run->floor[f].layout;
     out->rooms       = run->floor[f].room;
+    out->bonus       = f == DUNGEON_BONUS_FLOOR;      /* Dec 2026: the vault level */
+    out->parent      = run->bonus_parent;
     return true;
 }
 
@@ -4440,7 +4492,7 @@ void dungeon_portal_go( CHAR_DATA *ch, ROOM_INDEX_DATA *to )
     run = dungeon_run_of( ch, &m );
     if ( run != NULL && m != NULL && dungeon_run_at( to, &f, NULL ) == run )
     {
-        m->on_floor[f] = true;
+        dungeon_floor_arrive( run, m, ch, f );     /* Dec 2026 */
         dungeon_move( ch, to, "$n steps into a shimmering portal and is gone.",
                       "A shimmering portal opens; $n steps out of it, and it closes." );
         dungeon_vaults_owed( run, m, ch );
@@ -4508,6 +4560,7 @@ void dungeon_oracle_state( CHAR_DATA *ch, char *out, size_t size )
                   left > 0 ? ( left + 59 ) / 60 : 0L, dungeon_in_run( run, ch ) ? 1 : 0,
                   dungeon_active_count( run ) );
         toc_strlcat( out, part, size );
+        dungeon_oracle_floor( run, ch, out, size );     /* Dec 2026: the floor's modifier */
         {
             /* Tenths as whole numbers: a %f is up to 312 bytes to gcc. */
             int lv = (int) lround( URANGE( 0.0, m->levels, 1000.0 ) * 10.0 );
@@ -4735,4 +4788,657 @@ static void dungeon_theme_row( DUNGEON_RUN *run )
               "uniques=%d looks=%d", th->key, name, boss, run->boss_entry, th->text.bosses.n,
               th->text.uniques.n, th->pool_n );
     dungeon_log_event( run->id, "theme", fields );
+}
+
+/* ============ Dec 2026: layouts, secret rooms, vault level, modifiers */
+/* AGENTS.md, "Dungeons: layouts, secrets, floor modifiers". The shapes
+   and secret rooms are laid out in dungeon_rules.c (dlayout_generate);
+   this block dresses them in the world. Elsewhere here, one marked line
+   each: dungeon_make_floor's params, eligible rooms, extras and log
+   fields; the stair and portal arrivals; dungeon_death's vault-level drop
+   and modifiers; the side passage in dungeon_move_refused; the vault
+   level freed with its floor (dungeon_update) and in a collapse; STATUS,
+   STAT, WHERE, the Oracle's line; DUNGEON MODIFIER. */
+
+void set_fighting( CHAR_DATA *ch, CHAR_DATA *victim );     /* fight.c */
+
+/* A floor as players count it: the vault level is "below floor N". */
+static int dungeon_floor_number( const DUNGEON_RUN *run, int f )
+{
+    return f == DUNGEON_BONUS_FLOOR && run->bonus_parent >= 0 ? run->bonus_parent + 1 : f + 1;
+}
+
+/* The floor's modifier: staff's for the run (DUNGEON MODIFIER), else the
+   seed's. A test world (tests/live_mud.py) sets TOC_NO_DUNGEON_MODIFIERS so
+   a random one never lands in another test's way; staff's still apply. */
+static int dungeon_floor_modifier( const DUNGEON_RUN *run, int f )
+{
+    if ( run->forced_modifier >= 0 && run->forced_modifier < DMOD_N )
+        return run->forced_modifier;
+    if ( getenv( "TOC_NO_DUNGEON_MODIFIERS" ) != NULL )
+        return DMOD_NONE;
+    return dmod_roll( &run->tune, run->seed, f, run->hard );
+}
+
+/* A room's description again with one more sentence, wrapped as the rest. */
+static void dungeon_room_add_line( ROOM_INDEX_DATA *room, const char *sentence )
+{
+    char flat[1600], wrapped[1800];
+    const char *s;
+    size_t n = 0;
+
+    if ( room == NULL || room->description == NULL )
+        return;
+    for ( s = room->description; *s != '\0' && n + 1 < sizeof(flat); s++ )
+        flat[n++] = ( *s == '\n' || *s == '\r' ) ? ' ' : *s;
+    flat[n] = '\0';
+    toc_strlcat( flat, " ", sizeof(flat) );
+    toc_strlcat( flat, sentence, sizeof(flat) );
+    dungeon_wrap( wrapped, sizeof(wrapped), flat );
+    free_string( room->description );
+    room->description = str_dup( wrapped );
+}
+
+/* A room of the vault level worded again as `feature`, with a sentence. */
+static void dungeon_room_retext( DUNGEON_RUN *run, ROOM_INDEX_DATA *room, int feature,
+                                 const char *title, const char *sentence, DRNG *r )
+{
+    char text[1024], flat[1400], wrapped[1600];
+    const char *themed;
+
+    dtheme_room( &dungeon_run_theme( run )->text, feature, false, r, &themed, text,
+                 sizeof(text) );
+    snprintf( flat, sizeof(flat), "%s %s", text, sentence != NULL ? sentence : "" );
+    dungeon_wrap( wrapped, sizeof(wrapped), flat );
+    free_string( room->name );
+    room->name = str_dup( title != NULL ? title : themed );
+    free_string( room->description );
+    room->description = str_dup( wrapped );
+}
+
+/* A chest of coin (kills' worth at the level) in a room. */
+static OBJ_DATA *dungeon_chest( ROOM_INDEX_DATA *room, int level, int kills )
+{
+    OBJ_INDEX_DATA *pobj = get_obj_index( OBJ_VNUM_DUNGEON_CHEST );
+    OBJ_DATA *obj;
+    long copper = (long) kills * black_market_kill_value( level );
+
+    if ( pobj == NULL || room == NULL )
+        return NULL;
+    obj = create_object( pobj, -level );
+    obj_to_room( obj, room );
+    if ( copper >= 100 )
+        obj_to_obj( create_money( (int) UMIN( copper / 100, 100000L ), TYPE_SILVER ), obj );
+    return obj;
+}
+
+/* Rooms of a floor its creatures may stand in: not the entry, a vault,
+   the stairs, the guard's or a secret room. Shuffled on r. */
+static int dungeon_floor_open_rooms( DUNGEON_FLOOR *fl, int *out, DRNG *r )
+{
+    int i, n = 0;
+
+    for ( i = 0; i < fl->layout.count; i++ )
+    {
+        int feat = fl->layout.room[i].feature;
+
+        if ( feat != DFEAT_ENTRY && feat != DFEAT_VAULT && feat != DFEAT_STAIRS
+        &&   feat != DFEAT_GUARD && !dfeat_secret( feat ) && i != fl->layout.stairs )
+            out[n++] = i;
+    }
+    for ( i = n - 1; i > 0; i-- )
+    {
+        int j = drng_range( r, 0, i ), tmp = out[i];
+
+        out[i] = out[j];
+        out[j] = tmp;
+    }
+    return n;
+}
+
+/* `count` more ordinary creatures on floor f, dressed from `th`. */
+static int dungeon_floor_more( DUNGEON_RUN *run, int f, const DUNGEON_THEME *th, int count,
+                               int foe, int party, double gear, DRNG *r )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    const DUNGEON_TUNING *tu = &run->tune;
+    int rooms[DLAYOUT_MAX_ROOMS], n = dungeon_floor_open_rooms( fl, rooms, r ), i, placed = 0;
+
+    for ( i = 0; n > 0 && i < count; i++ )
+    {
+        int tl = foe + drng_range( r, tu->trash_levels_lo, tu->trash_levels_hi );
+
+        if ( dungeon_mob_new( run, f, DROLE_TRASH, tl, dungeon_pool_pick( th, r, tl ),
+                              fl->room[rooms[i % n]], party, gear ) != NULL )
+            placed++;
+    }
+    fl->trash_total += placed;
+    return placed;
+}
+
+/* The secret rooms' ways shut and hidden, their hosts' hint, and what each
+   holds; the side passage; then the floor's modifier. */
+static void dungeon_floor_extras( DUNGEON_RUN *run, int f, int level, int foe, int party,
+                                  double gear )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    const DUNGEON_TUNING *tu = &run->tune;
+    DRNG r;
+    int i, extra = 0, changed = 0;
+    char fields[400], chests[200] = "";
+
+    drng_seed( &r, run->seed, DRNG_MODIFIER, 100u + (uint32_t) f );
+    for ( i = 0; i < fl->layout.count; i++ )
+    {
+        int feat = fl->layout.room[i].feature, dir, host;
+        EXIT_DATA *in, *out;
+
+        if ( !dfeat_secret( feat ) || ( host = dlayout_secret_host( &fl->layout, i, &dir ) ) < 0 )
+            continue;
+        in = fl->room[host]->exit[dir];
+        out = fl->room[i]->exit[rev_dir[dir]];
+        /* Hidden as the world's secret doors are: no keyword to OPEN it
+           by, unseen in EXITS, LOOK and GMCP, shut to PASS DOOR and ghosts
+           (move_char). SEARCH opens it (dungeon_search). */
+        if ( in != NULL )
+            in->exit_info = EX_ISDOOR | EX_CLOSED | EX_SECRET;
+        if ( out != NULL )
+            out->exit_info = EX_ISDOOR | EX_CLOSED | EX_SECRET;
+        dungeon_room_add_line( fl->room[host], "A faint draught stirs along one wall." );
+        if ( feat == DFEAT_CACHE )
+        {
+            OBJ_DATA *chest = dungeon_chest( fl->room[i], level, 3 );
+
+            if ( chest != NULL )
+                dungeon_member_drops( run, f, DLOOT_VAULT, NULL, chest );
+        }
+        else
+        {
+            OBJ_INDEX_DATA *pobj = get_obj_index( OBJ_VNUM_DUNGEON_SHRINE );
+
+            if ( pobj != NULL )
+            {
+                OBJ_DATA *obj = create_object( pobj, -level );
+
+                obj->value[0] = 0;
+                obj_to_room( obj, fl->room[i] );
+            }
+        }
+    }
+
+    /* The side passage, on the floor the seed chose for it. */
+    if ( f == run->bonus_parent && f < run->floors - 1
+    &&   ( fl->passage = dbonus_passage( &fl->layout, run->seed, f ) ) >= 0 )
+    {
+        ROOM_INDEX_DATA *room = fl->room[fl->passage];
+
+        /* It leads nowhere until a member takes it (dungeon_bonus_descend),
+           as the stair does. */
+        dungeon_exit_new( room, DIR_DOWN, room, false );
+        dungeon_room_add_line( room, "A narrow crawlway slopes steeply DOWN into the dark here." );
+    }
+
+    fl->modifier = dungeon_floor_modifier( run, f );
+    switch ( fl->modifier )
+    {
+    case DMOD_DARKNESS:
+        for ( i = 0; i < fl->layout.count; i++ )
+            SET_BIT( fl->room[i]->room_flags, ROOM_DARK );
+        break;
+    case DMOD_BOUNTIFUL:
+        extra = dungeon_floor_more( run, f, dungeon_run_theme( run ),
+                            URANGE( 1, (int) ( fl->trash_total * ( tu->bountiful_foes - 1.0 ) + 0.5 ),
+                                    15 ), foe, party, gear, &r );
+        break;
+    case DMOD_HAUNTED:
+    {
+        /* The restless dead: the crypt's creatures, whatever the theme. */
+        int k = dungeon_theme_find( "crypt" );
+        const DUNGEON_THEME *th = k >= 0 && dungeon_themes[k].pool_n > 0 ? &dungeon_themes[k]
+                                                                         : dungeon_run_theme( run );
+
+        extra = dungeon_floor_more( run, f, th, URANGE( 1, (int) ( fl->trash_total * tu->haunted_foes + 0.5 ),
+                                                15 ), foe, party, gear, &r );
+        break;
+    }
+    case DMOD_TREASURE:
+    {
+        int rooms[DLAYOUT_MAX_ROOMS], n = dungeon_floor_open_rooms( fl, rooms, &r );
+        int want = drng_range( &r, tu->treasure_min, tu->treasure_max ), k;
+
+        for ( k = 0; k < want && k < n; k++ )
+        {
+            OBJ_DATA *chest = dungeon_chest( fl->room[rooms[k]], level, 2 );
+            char one[16];
+
+            if ( chest == NULL )
+                continue;
+            dungeon_member_drops( run, f, DLOOT_TRASH, NULL, chest );
+            snprintf( one, sizeof(one), "%s%d", chests[0] != '\0' ? "," : "", fl->room[rooms[k]]->vnum );
+            toc_strlcat( chests, one, sizeof(chests) );
+        }
+        break;
+    }
+    default:
+        break;
+    }
+    /* Cursed and Frenzied: every creature of the floor, guardian and boss
+       too, through their own stats. */
+    if ( fl->modifier == DMOD_CURSED || fl->modifier == DMOD_FRENZIED )
+        for ( i = 0; i < fl->layout.count; i++ )
+        {
+            CHAR_DATA *mob;
+
+            for ( mob = fl->room[i]->people; mob != NULL; mob = mob->next_in_room )
+            {
+                if ( !IS_NPC(mob) || mob->dungeon_tag == 0 || DTAG_ID( mob->dungeon_tag ) != run->id
+                ||   DTAG_FLOOR( mob->dungeon_tag ) != f )
+                    continue;
+                changed++;
+                if ( fl->modifier == DMOD_FRENZIED )
+                    SET_BIT( mob->affected_by, AFF_HASTE );
+                else
+                {
+                    double die = mob->damage[DICE_NUMBER] * ( mob->damage[DICE_TYPE] + 1 ) / 2.0;
+                    double blow = die + mob->damage[DICE_BONUS];
+
+                    mob->damage[DICE_BONUS] = sh_int_clamp( (long long) UMAX( 0.0, blow * tu->cursed_dmg
+                                                                               - die + 0.5 ) );
+                    if ( tu->cursed_regen )
+                        SET_BIT( mob->affected_by, AFF_REGENERATION );
+                }
+            }
+        }
+    if ( fl->modifier != DMOD_NONE )
+    {
+        snprintf( fields, sizeof(fields), "floor=%d modifier=%s trash=%d extra=%d changed=%d "
+                  "chests=%s", f + 1, dmod_key( fl->modifier ), fl->trash_total, extra, changed,
+                  chests[0] != '\0' ? chests : "-" );
+        dungeon_log_event( run->id, "modifier", fields );
+    }
+}
+
+static void dungeon_floor_fields( DUNGEON_RUN *run, int f, char *fields, size_t size )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    char more[160];
+
+    snprintf( more, sizeof(more), " shape=%s secrets=%d modifier=%s passage=%d",
+              dshape_key( fl->layout.shape ), fl->layout.secrets, dmod_key( fl->modifier ),
+              fl->passage >= 0 ? fl->room[fl->passage]->vnum : 0 );
+    toc_strlcat( fields, more, size );
+}
+
+/* What a member is told reaching a floor the first time: its modifier;
+   the vault level, what it is. */
+static void dungeon_floor_arrive( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA *ch, int f )
+{
+    char buf[400];
+
+    if ( m == NULL || f < 0 || f >= DUNGEON_FLOOR_SLOTS )
+        return;
+    if ( !m->on_floor[f] && ch != NULL && !IS_NPC(ch) )
+    {
+        if ( f == DUNGEON_BONUS_FLOOR )
+            send_to_char( "{0CYou squeeze down the crawlway into a hidden vault level.  Its hoard "
+                          "lies at the far end; UP from where you came in climbs back.{00\n\r", ch );
+        else if ( run->floor[f].modifier != DMOD_NONE )
+        {
+            snprintf( buf, sizeof(buf), "{0BFloor %d is %s.  %s{00\n\r", f + 1,
+                      dmod_name( run->floor[f].modifier ), dmod_says( run->floor[f].modifier ) );
+            send_to_char( buf, ch );
+        }
+    }
+    m->on_floor[f] = true;
+}
+
+/* Down the side passage: the vault level is made the first time a member
+   takes it, at the floor's level, as a floor below is. */
+static bool dungeon_make_bonus( DUNGEON_RUN *run, int parent )
+{
+    DUNGEON_FLOOR *fl = &run->floor[DUNGEON_BONUS_FLOOR], *up = &run->floor[parent];
+    const DUNGEON_TUNING *tu = &run->tune;
+    DRNG r;
+    int i, d, foe, placed = 0, party = dungeon_party_size( run ), rooms[DLAYOUT_MAX_ROOMS], n;
+    double gear = dungeon_party_gear( run );
+    char fields[200];
+
+    if ( fl->made || up->passage < 0 || !up->made || up->freed
+    ||   !dbonus_generate( &fl->layout, tu, run->seed, parent ) )
+        return false;
+    fl->level = up->level;
+    fl->passage = -1;
+    fl->modifier = DMOD_NONE;
+    foe = fl->level + ( run->hard ? tu->hard_levels : 0 );
+    drng_seed( &r, run->seed, DRNG_BONUS, 200u + (uint32_t) parent );
+    for ( i = 0; i < fl->layout.count; i++ )
+        if ( ( fl->room[i] = dungeon_room_new( run, DUNGEON_BONUS_FLOOR, i, &r, false ) ) == NULL )
+        {
+            while ( --i >= 0 )
+                extract_room( fl->room[i] );
+            return false;
+        }
+    fl->made = true;
+    fl->freed = false;
+    fl->entered = current_time;
+    fl->mini_dead = true;           /* no guardian: nothing to open */
+    for ( i = 0; i < fl->layout.count; i++ )
+        for ( d = 0; d < 4; d++ )
+            if ( fl->layout.room[i].exits[d] >= 0 )
+                dungeon_exit_new( fl->room[i], d, fl->room[fl->layout.room[i].exits[d]], false );
+    /* Up the crawlway to the passage's room; the hoard at the far end. */
+    dungeon_exit_new( fl->room[fl->layout.entry], DIR_UP, up->room[up->passage], false );
+    dungeon_room_retext( run, fl->room[fl->layout.entry], DFEAT_NONE, "The foot of a crawlway",
+                         "A narrow crawlway climbs back UP to the floor above.", &r );
+    dungeon_room_retext( run, fl->room[fl->layout.stairs], DFEAT_VAULT, NULL,
+                         "Coin and treasure lie heaped about it: someone hid a hoard here.", &r );
+    {
+        OBJ_DATA *chest = dungeon_chest( fl->room[fl->layout.stairs], fl->level, 4 );
+
+        if ( chest != NULL )
+            dungeon_member_drops( run, DUNGEON_BONUS_FLOOR, DLOOT_VAULT, NULL, chest );
+    }
+    n = dungeon_floor_open_rooms( fl, rooms, &r );
+    for ( i = 0; n > 0 && i < (int) ( tu->bonus_foes * fl->layout.count + 0.5 ); i++ )
+    {
+        int tl = foe + drng_range( &r, tu->trash_levels_lo, tu->trash_levels_hi );
+
+        if ( dungeon_mob_new( run, DUNGEON_BONUS_FLOOR, DROLE_TRASH, tl,
+                              dungeon_pool_pick( dungeon_run_theme( run ), &r, tl ),
+                              fl->room[rooms[i % n]], party, gear ) != NULL )
+            placed++;
+    }
+    fl->trash_total = placed;
+    snprintf( fields, sizeof(fields), "below=%d level=%d rooms=%d trash=%d shape=%s layout=%08x",
+              parent + 1, fl->level, fl->layout.count, placed, dshape_key( fl->layout.shape ),
+              dlayout_hash( &fl->layout ) );
+    dungeon_log_event( run->id, "vault-level", fields );
+    return true;
+}
+
+static bool dungeon_bonus_descend( DUNGEON_RUN *run, int f, CHAR_DATA *ch )
+{
+    DUNGEON_FLOOR *fl = &run->floor[DUNGEON_BONUS_FLOOR], *up = &run->floor[f];
+    DUNGEON_MEMBER *m;
+
+    if ( !fl->made )
+    {
+        /* Only a member opens the way. */
+        if ( IS_NPC(ch) || dungeon_member_of( run, ch ) == NULL )
+            return true;
+        if ( !dungeon_make_bonus( run, f ) )
+        {
+            send_to_char( "The crawlway is choked with fallen stone.\n\r", ch );
+            return true;
+        }
+        if ( up->room[up->passage]->exit[DIR_DOWN] != NULL )
+            up->room[up->passage]->exit[DIR_DOWN]->u1.to_room =
+                fl->room[fl->layout.entry];
+    }
+    else if ( fl->freed )
+    {
+        send_to_char( "The crawlway has fallen in.\n\r", ch );
+        return true;
+    }
+    if ( ( m = dungeon_member_of( run, ch ) ) != NULL )
+        dungeon_floor_arrive( run, m, ch, DUNGEON_BONUS_FLOOR );
+    return false;
+}
+
+/* Whether a player stands on floor f's vault level: its floor stays. */
+static bool dungeon_bonus_occupied( DUNGEON_RUN *run, int f )
+{
+    DUNGEON_FLOOR *fl = &run->floor[DUNGEON_BONUS_FLOOR];
+    int k;
+
+    if ( run->bonus_parent != f || !fl->made || fl->freed )
+        return false;
+    for ( k = 0; k < fl->layout.count; k++ )
+    {
+        CHAR_DATA *rch;
+
+        for ( rch = fl->room[k]->people; rch != NULL; rch = rch->next_in_room )
+            if ( !IS_NPC(rch) )
+                return true;
+    }
+    return false;
+}
+
+/* A creature of floor f died: Bountiful and Cursed roll another drop for
+   its killer; on an Echoing floor its cry draws up to echoing_draw of the
+   floor's idle ordinary creatures from the rooms next door, to fight its
+   killer. Only for a player's kill (staff's CLEAR walks the rooms). */
+static void dungeon_floor_kill( DUNGEON_RUN *run, int f, CHAR_DATA *victim, CHAR_DATA *killer,
+                                CHAR_DATA *receiver )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    const DUNGEON_TUNING *tu = &run->tune;
+    ROOM_INDEX_DATA *room = victim->in_room;
+    int pct = fl->modifier == DMOD_BOUNTIFUL ? tu->bountiful_drop
+            : fl->modifier == DMOD_CURSED ? tu->cursed_drop : 0;
+    int drawn = 0, d;
+
+    if ( receiver == NULL || IS_NPC(receiver) || is_staff( receiver ) || room == NULL )
+        return;
+    if ( pct > 0 && number_percent() <= pct )
+    {
+        dungeon_loot_context( run->id, dungeon_floor_number( run, f ), run->name );
+        dungeon_drop( receiver, receiver->level, fl->level, DLOOT_TRASH, victim, NULL );
+        dungeon_loot_context( 0, 0, NULL );
+    }
+    if ( fl->modifier != DMOD_ECHOING || tu->echoing_draw <= 0 )
+        return;
+    for ( d = 0; d <= DIR_SOUTHWEST && drawn < tu->echoing_draw; d++ )
+    {
+        EXIT_DATA *pexit = room->exit[d];
+        CHAR_DATA *mob, *next;
+
+        if ( pexit == NULL || pexit->u1.to_room == NULL || pexit->u1.to_room == room
+        ||   IS_SET(pexit->exit_info, EX_CLOSED) || IS_SET(pexit->exit_info, EX_SECRET) )
+            continue;
+        for ( mob = pexit->u1.to_room->people; mob != NULL && drawn < tu->echoing_draw; mob = next )
+        {
+            next = mob->next_in_room;
+            if ( !IS_NPC(mob) || mob == victim || mob->dungeon_tag == 0
+            ||   DTAG_ID( mob->dungeon_tag ) != run->id || DTAG_FLOOR( mob->dungeon_tag ) != f
+            ||   DTAG_ROLE( mob->dungeon_tag ) != DROLE_TRASH || mob->fighting != NULL
+            ||   mob->position < POS_STANDING )
+                continue;
+            act( "$n hears the death cry and rushes in!", mob, NULL, NULL, TO_ROOM );
+            char_from_room( mob );
+            char_to_room( mob, room );
+            act( "$n rushes in, drawn by the death cry!", mob, NULL, NULL, TO_ROOM );
+            if ( killer != NULL && killer->in_room == room && killer != victim )
+                set_fighting( mob, killer );
+            drawn++;
+        }
+    }
+    if ( drawn > 0 )
+    {
+        char fields[96];
+
+        snprintf( fields, sizeof(fields), "floor=%d room=%d drawn=%d", f + 1, room->vnum, drawn );
+        dungeon_log_event( run->id, "echo", fields );
+    }
+}
+
+/* DUNGEON STATUS: the modifier of the floor stood on; the vault level. */
+static void dungeon_floor_status( DUNGEON_RUN *run, CHAR_DATA *ch )
+{
+    char buf[400];
+    int f = -1;
+
+    if ( dungeon_run_at( ch->in_room, &f, NULL ) != run )
+        f = run->current;
+    if ( f == DUNGEON_BONUS_FLOOR )
+    {
+        snprintf( buf, sizeof(buf), "You are in a hidden vault level below floor %d: UP from its "
+                  "first room climbs back.\n\r", run->bonus_parent + 1 );
+        send_to_char( buf, ch );
+        return;
+    }
+    if ( f >= 0 && f < run->floors && run->floor[f].made && run->floor[f].modifier != DMOD_NONE )
+    {
+        snprintf( buf, sizeof(buf), "Floor %d is %s: %s\n\r", f + 1,
+                  dmod_name( run->floor[f].modifier ), dmod_says( run->floor[f].modifier ) );
+        send_to_char( buf, ch );
+    }
+}
+
+/* DUNGEON STAT: a floor's shape, modifier, secret rooms and side passage;
+   or the vault level. */
+static void dungeon_stat_floor( CHAR_DATA *ch, DUNGEON_RUN *run, int f )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    char buf[400];
+    int i;
+
+    if ( f == DUNGEON_BONUS_FLOOR )
+    {
+        if ( run->bonus_parent < 0 )
+            return;
+        if ( !fl->made )
+            snprintf( buf, sizeof(buf), "  Vault level below floor %d: not made yet.\n\r",
+                      run->bonus_parent + 1 );
+        else
+            snprintf( buf, sizeof(buf), "  Vault level below floor %d: level %d, %d rooms (entry %d, "
+                      "hoard %d), shape %s, layout %08x, trash %d/%d%s\n\r", run->bonus_parent + 1,
+                      fl->level, fl->layout.count, fl->freed ? 0 : fl->room[fl->layout.entry]->vnum,
+                      fl->freed ? 0 : fl->room[fl->layout.stairs]->vnum,
+                      dshape_key( fl->layout.shape ), dlayout_hash( &fl->layout ), fl->trash_dead,
+                      fl->trash_total, fl->freed ? ", freed" : "" );
+        send_to_char( buf, ch );
+        return;
+    }
+    snprintf( buf, sizeof(buf), "    Shape %s (%s); modifier %s; %d secret room%s%s\n\r",
+              dshape_key( fl->layout.shape ), dshape_name( fl->layout.shape ),
+              dmod_name( fl->modifier ), fl->layout.secrets, fl->layout.secrets == 1 ? "" : "s",
+              fl->passage >= 0 && !fl->freed ? "; a side passage down to the vault level" : "" );
+    send_to_char( buf, ch );
+    for ( i = 0; i < fl->layout.count && !fl->freed; i++ )
+    {
+        int dir, host = dlayout_secret_host( &fl->layout, i, &dir );
+        const EXIT_DATA *way;
+
+        if ( host < 0 )
+            continue;
+        way = fl->room[host]->exit[dir];
+        snprintf( buf, sizeof(buf), "    Secret %d (%s), %s of room %d%s\n\r", fl->room[i]->vnum,
+                  fl->layout.room[i].feature == DFEAT_CACHE ? "cache" : "shrine", dir_name[dir],
+                  fl->room[host]->vnum,
+                  way != NULL && IS_SET(way->exit_info, EX_SECRET) ? ", hidden" : ", found" );
+        send_to_char( buf, ch );
+    }
+    if ( fl->passage >= 0 && !fl->freed )
+    {
+        snprintf( buf, sizeof(buf), "    Side passage in room %d\n\r", fl->room[fl->passage]->vnum );
+        send_to_char( buf, ch );
+    }
+}
+
+bool dungeon_search( CHAR_DATA *ch, const char *arg )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_FLOOR *fl;
+    int f, idx, i, chance, found = -1, dir = -1;
+    char buf[200], fields[160];
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL
+    ||   ( run = dungeon_run_at( ch->in_room, &f, &idx ) ) == NULL )
+        return false;
+    if ( arg != NULL && arg[0] != '\0' && str_cmp( arg, "room" ) && str_cmp( arg, "walls" )
+    &&   str_cmp( arg, "wall" ) && str_cmp( arg, "here" ) )
+        return false;
+    fl = &run->floor[f];
+    for ( i = 0; i < fl->layout.count; i++ )
+    {
+        int d, host = dlayout_secret_host( &fl->layout, i, &d );
+
+        if ( host == idx && fl->room[host]->exit[d] != NULL
+        &&   IS_SET(fl->room[host]->exit[d]->exit_info, EX_SECRET) )
+        {
+            found = i;
+            dir = d;
+            break;
+        }
+    }
+    WAIT_STATE( ch, PULSE_VIOLENCE );
+    act( "$n runs $s hands carefully along the walls.", ch, NULL, NULL, TO_ROOM );
+    /* Detect hidden always finds it; else the search skill helps. */
+    chance = IS_AFFECTED(ch, AFF_DETECT_HIDDEN) || is_staff( ch ) ? 100
+           : URANGE( 5, 40 + ch->pcdata->learned[gsn_search] / 2, 95 );
+    if ( found < 0 || number_percent() > chance )
+    {
+        send_to_char( "You search the walls carefully, but find nothing hidden here.\n\r", ch );
+        return true;
+    }
+    fl->room[idx]->exit[dir]->exit_info = 0;
+    if ( fl->room[found]->exit[rev_dir[dir]] != NULL )
+        fl->room[found]->exit[rev_dir[dir]]->exit_info = 0;
+    snprintf( buf, sizeof(buf), "You find a hidden way %s!\n\r", dir_name[dir] );
+    send_to_char( buf, ch );
+    act( "$n finds a hidden way $T!", ch, NULL, dir_name[dir], TO_ROOM );
+    snprintf( fields, sizeof(fields), "floor=%d room=%d kind=%s finder=%d", f + 1,
+              fl->room[found]->vnum,
+              fl->layout.room[found].feature == DFEAT_CACHE ? "cache" : "shrine",
+              is_staff( ch ) ? 0 : ch->pcdata->serial );
+    dungeon_log_event( run->id, "secret", fields );
+    return true;
+}
+
+/* DUNGEON MODIFIER [name|none|random]: every floor of the next run started
+   takes that modifier (one run, as SEED and THEME), or rolls its own. */
+static void dungeon_modifier_staff( CHAR_DATA *ch, char *argument )
+{
+    const DUNGEON_TUNING *tu = &tune_now;
+    char word[MAX_INPUT_LENGTH], buf[MAX_STRING_LENGTH];
+    int k;
+
+    one_argument( argument, word );
+    if ( word[0] == '\0' )
+    {
+        snprintf( buf, sizeof(buf), "A floor rolls a modifier %d%% of the time (Hard %d%%), then by "
+                  "weight; the next run's: %s.\n\r", tu->mod_pct_normal, tu->mod_pct_hard,
+                  dungeon_pending_modifier < 0 ? "rolled" : dmod_name( dungeon_pending_modifier ) );
+        send_to_char( buf, ch );
+        for ( k = DMOD_NONE + 1; k < DMOD_N; k++ )
+        {
+            snprintf( buf, sizeof(buf), "  %-10s weight %-4d %s\n\r", dmod_key( k ), tu->mod_weight[k],
+                      dmod_says( k ) );
+            send_to_char( buf, ch );
+        }
+        return;
+    }
+    if ( !str_cmp( word, "random" ) )
+    {
+        dungeon_pending_modifier = -1;
+        send_to_char( "The next run's floors roll their own modifiers.\n\r", ch );
+        return;
+    }
+    if ( ( k = dmod_find( word ) ) < 0 )
+    {
+        send_to_char( "No such modifier.  DUNGEON MODIFIER lists them; NONE or RANDOM.\n\r", ch );
+        return;
+    }
+    dungeon_pending_modifier = k;
+    snprintf( buf, sizeof(buf), "Every floor of the next run started is %s.\n\r",
+              k == DMOD_NONE ? "without a modifier" : dmod_name( k ) );
+    send_to_char( buf, ch );
+}
+
+/* The Oracle's line: the modifier of the floor the asker stands on (or
+   the party's), and whether they are in the vault level. */
+static void dungeon_oracle_floor( DUNGEON_RUN *run, CHAR_DATA *ch, char *out, size_t size )
+{
+    int f = -1;
+
+    if ( dungeon_run_at( ch->in_room, &f, NULL ) != run )
+        f = run->current;
+    if ( f == DUNGEON_BONUS_FLOOR )
+        toc_strlcat( out, "|vault_level:1", size );
+    else if ( f >= 0 && f < run->floors && run->floor[f].modifier != DMOD_NONE )
+    {
+        toc_strlcat( out, "|modifier:", size );
+        toc_strlcat( out, dmod_name( run->floor[f].modifier ), size );
+    }
 }

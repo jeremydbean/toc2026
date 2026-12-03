@@ -37,6 +37,13 @@
  * character, for the floor they are on: a link lost and found again, a
  * death and DUNGEON RETURN keep it; a new floor starts it afresh.
  *
+ * Dec 2026 (AGENTS.md, "Dungeons: layouts, secrets, floor modifiers"): a
+ * secret room is shown once its hidden way is found (SEARCH), as a vault
+ * or a shrine, like a vault seen through an exit; the tattered map shows
+ * it before, its way still hidden. The vault level below a side passage
+ * is a floor of its own ("Dungeon <run>-6"), its hoard a vault; what was
+ * revealed of the floor above is kept while it is walked.
+ *
  * The tattered dungeon map (owner, 2026-12-02; the end of this file): one
  * ordinary enemy of the first floor carries it, found for its killer. Held
  * by anyone in its run, each floor is sent whole ("whole": true, every room
@@ -64,6 +71,7 @@ typedef struct dmap_record
     int           run_id;
     int           floor;                /* 0-based */
     uint32_t      visited;              /* a bit a room index */
+    uint32_t      vault_visited;        /* the run's vault level's (Dec 2026) */
     bool          stairs_found;
     bool          whole;                /* holding this run's map, now */
     unsigned long used;
@@ -83,9 +91,10 @@ static uint32_t dmap_bit( int index )
 }
 
 /* The character's record for this floor; a record for another floor is
-   started afresh. A full table gives up a record of a run that is over,
-   else the one used longest ago. */
-static DMAP_RECORD *dmap_record( const char *name, int run_id, int floor )
+   started afresh (the vault level keeps the floor's: Dec 2026). A full
+   table gives up a record of a run that is over, else the one used
+   longest ago. */
+static DMAP_RECORD *dmap_record( const char *name, int run_id, int floor, bool vault_level )
 {
     DMAP_RECORD *r, *spare = NULL;
     int i;
@@ -115,9 +124,16 @@ static DMAP_RECORD *dmap_record( const char *name, int run_id, int floor )
         toc_strlcpy( spare->name, name, sizeof(spare->name) );
         spare->run_id = -1;
     }
-    if ( spare->run_id != run_id || spare->floor != floor )
+    if ( spare->run_id != run_id )
     {
         spare->run_id = run_id;
+        spare->floor = -1;
+        spare->visited = 0;
+        spare->vault_visited = 0;
+        spare->stairs_found = false;
+    }
+    if ( !vault_level && spare->floor != floor )
+    {
         spare->floor = floor;
         spare->visited = 0;
         spare->stairs_found = false;
@@ -141,21 +157,45 @@ static bool dmap_is_vault( const DUNGEON_MAP_FLOOR *fl, int i )
     return fl->layout->room[i].feature == DFEAT_VAULT;
 }
 
-/* A room shown before it is entered: a vault, or the boss's chamber. */
+/* The rooms the character entered on this floor (the vault level keeps
+   its own, so the floor above is whole when they climb back). */
+static uint32_t dmap_visited( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec )
+{
+    return fl->bonus ? rec->vault_visited : rec->visited;
+}
+
+/* A secret room whose hidden way has been found (SEARCH). */
+static bool dmap_secret_found( const DUNGEON_MAP_FLOOR *fl, int i )
+{
+    int dir, host = dlayout_secret_host( fl->layout, i, &dir );
+    const EXIT_DATA *way;
+
+    if ( host < 0 || fl->rooms[host] == NULL )
+        return false;
+    way = fl->rooms[host]->exit[dir];
+    return way != NULL && !IS_SET(way->exit_info, EX_SECRET);
+}
+
+/* A room shown before it is entered: a vault, the boss's chamber, the
+   vault level's hoard, or a secret room once found. */
 static bool dmap_seen_kind( const DUNGEON_MAP_FLOOR *fl, int i )
 {
-    return dmap_is_vault( fl, i ) || ( fl->last && dmap_is_stairs( fl, i ) );
+    if ( dfeat_secret( fl->layout->room[i].feature ) )
+        return dmap_secret_found( fl, i );
+    return dmap_is_vault( fl, i ) || ( ( fl->last || fl->bonus ) && dmap_is_stairs( fl, i ) );
 }
 
 static const char *dmap_kind( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec, int i )
 {
     if ( dmap_is_stairs( fl, i ) )
-        return fl->last ? "boss" : rec->stairs_found || rec->whole ? "stairs" : "room";
+        return fl->bonus ? "vault"
+             : fl->last ? "boss" : rec->stairs_found || rec->whole ? "stairs" : "room";
     if ( i == fl->layout->entry )
         return "entry";
-    if ( dmap_is_vault( fl, i ) )
+    if ( dmap_is_vault( fl, i ) || fl->layout->room[i].feature == DFEAT_CACHE )
         return "vault";
-    if ( fl->layout->room[i].feature == DFEAT_SHRINE )
+    if ( fl->layout->room[i].feature == DFEAT_SHRINE
+    ||   fl->layout->room[i].feature == DFEAT_HIDDEN_SHRINE )
         return "shrine";
     return "room";
 }
@@ -168,7 +208,7 @@ static bool dmap_seen( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec, int 
     if ( !dmap_seen_kind( fl, i ) )
         return false;
     for ( j = 0; j < fl->layout->count; j++ )
-        if ( ( rec->visited & dmap_bit( j ) ) != 0 )
+        if ( ( dmap_visited( fl, rec ) & dmap_bit( j ) ) != 0 )
             for ( d = 0; d < 4; d++ )
                 if ( fl->layout->room[j].exits[d] == i )
                     return true;
@@ -177,7 +217,7 @@ static bool dmap_seen( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec, int 
 
 static bool dmap_shown( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *rec, int i )
 {
-    return rec->whole || ( rec->visited & dmap_bit( i ) ) != 0 || dmap_seen( fl, rec, i );
+    return rec->whole || ( dmap_visited( fl, rec ) & dmap_bit( i ) ) != 0 || dmap_seen( fl, rec, i );
 }
 
 /* An exit the map may draw: as Room.Info's, and the stair down only once
@@ -199,7 +239,7 @@ static bool dmap_room_json( DString *out, const DUNGEON_MAP_FLOOR *fl,
 {
     const ROOM_INDEX_DATA *room = fl->rooms[i];
     const DLAYOUT_ROOM *lr = &fl->layout->room[i];
-    bool visited = ( rec->visited & dmap_bit( i ) ) != 0, ok, first;
+    bool visited = ( dmap_visited( fl, rec ) & dmap_bit( i ) ) != 0, ok, first;
     int d;
 
     ok = dstring_printf( out, "{\"num\":%d,\"name\":", room->vnum )
@@ -299,7 +339,7 @@ static bool dmap_send_room( DESCRIPTOR_DATA *d, const DUNGEON_MAP_FLOOR *fl,
         int j = fl->layout->room[fl->index].exits[dir];
 
         if ( j < 0 || j >= fl->layout->count || fl->rooms[j] == NULL
-        ||   ( rec->visited & dmap_bit( j ) ) != 0 || !dmap_seen_kind( fl, j ) )
+        ||   ( dmap_visited( fl, rec ) & dmap_bit( j ) ) != 0 || !dmap_seen_kind( fl, j ) )
             continue;
         ok = dstring_append_char( &out, ',' ) && dmap_room_json( &out, fl, rec, j );
     }
@@ -362,10 +402,13 @@ void dungeon_map_room_sent( DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room )
         dmap_send_end( d, !dungeon_map_run_live( d->dungeon_map_run ) ? "ended"
                           : inside && fl.run_id == d->dungeon_map_run ? "floor" : "left" );
     if ( !inside || fl.index < 0 || fl.index >= fl.layout->count
-    ||   ( rec = dmap_record( ch->name, fl.run_id, fl.floor ) ) == NULL )
+    ||   ( rec = dmap_record( ch->name, fl.run_id, fl.floor, fl.bonus ) ) == NULL )
         return;
 
-    rec->visited |= dmap_bit( fl.index );
+    if ( fl.bonus )
+        rec->vault_visited |= dmap_bit( fl.index );
+    else
+        rec->visited |= dmap_bit( fl.index );
     rec->whole = dmap_holds( ch, fl.run_id );
     if ( dmap_is_stairs( &fl, fl.index ) && !fl.last && room->exit[DIR_DOWN] != NULL )
         rec->stairs_found = true;
@@ -486,8 +529,10 @@ static char dmap_symbol( const DUNGEON_MAP_FLOOR *fl, int i, int here )
 {
     if ( i == here )
         return '@';
+    if ( dfeat_secret( fl->layout->room[i].feature ) )
+        return '?';             /* a hidden room (Dec 2026) */
     if ( dmap_is_stairs( fl, i ) )
-        return fl->last ? 'B' : 'v';
+        return fl->bonus ? 'V' : fl->last ? 'B' : 'v';
     if ( i == fl->layout->entry )
         return 'E';
     if ( dmap_is_vault( fl, i ) )
@@ -522,12 +567,18 @@ static void dmap_say( const DUNGEON_MAP_FLOOR *fl, DString *out )
     char where[80];
     int i;
 
-    dstring_printf( out, "The map shows floor %d of %d of %s: %d rooms.  ", fl->floor + 1,
-                    fl->floors, fl->name, l->count );
+    if ( fl->bonus )
+        dstring_printf( out, "The map shows the vault level below floor %d of %s: %d rooms.  ",
+                        fl->parent + 1, fl->name, l->count );
+    else
+        dstring_printf( out, "The map shows floor %d of %d of %s: %d rooms.  ", fl->floor + 1,
+                        fl->floors, fl->name, l->count );
     for ( i = 0; i < l->count; i++ )
     {
-        const char *what = dmap_is_stairs( fl, i ) ? ( fl->last ? "The boss's chamber"
-                                                                 : "The stair down" )
+        const char *what = dfeat_secret( l->room[i].feature ) ? "A hidden room"
+                         : dmap_is_stairs( fl, i ) ? ( fl->bonus ? "The hoard"
+                                                       : fl->last ? "The boss's chamber"
+                                                                  : "The stair down" )
                          : dmap_is_vault( fl, i ) ? "A vault"
                          : l->room[i].feature == DFEAT_SHRINE ? "A shrine"
                          : i == l->entry ? "The entry" : NULL;
@@ -540,8 +591,22 @@ static void dmap_say( const DUNGEON_MAP_FLOOR *fl, DString *out )
     dstring_append_cstr( out, "\n\r" );
 }
 
+/* A layout link the sketch draws: none to or from a secret room while its
+   way is hidden (Dec 2026). */
+static int dmap_link( const DUNGEON_MAP_FLOOR *fl, int k, int d )
+{
+    int e = fl->layout->room[k].exits[d];
+
+    if ( e < 0 )
+        return -1;
+    if ( ( dfeat_secret( fl->layout->room[k].feature ) && !dmap_secret_found( fl, k ) )
+    ||   ( dfeat_secret( fl->layout->room[e].feature ) && !dmap_secret_found( fl, e ) ) )
+        return -1;
+    return e;
+}
+
 /* The floor as a sketch: a room is [x], a way east '-', south '|', a
-   locked door '+'. Eight rooms across at most: 34 columns. */
+   locked door '+'. Ten rooms across at most: 42 columns. */
 static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
 {
     const DLAYOUT *l = fl->layout;
@@ -564,8 +629,12 @@ static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
         miny = UMIN( miny, y );
         maxy = UMAX( maxy, y );
     }
-    dstring_printf( out, "A tattered map of floor %d of %d of %s:\n\r\n\r", fl->floor + 1,
-                    fl->floors, fl->name );
+    if ( fl->bonus )
+        dstring_printf( out, "A tattered map of the vault level below floor %d of %s:\n\r\n\r",
+                        fl->parent + 1, fl->name );
+    else
+        dstring_printf( out, "A tattered map of floor %d of %d of %s:\n\r\n\r", fl->floor + 1,
+                        fl->floors, fl->name );
     for ( y = miny; y <= maxy; y++ )
     {
         size_t n = 0;
@@ -575,7 +644,7 @@ static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
         line[n++] = ' ';
         for ( x = minx; x <= maxx && n + 5 < sizeof(line); x++ )
         {
-            int k = cell[y][x], e = k >= 0 ? l->room[k].exits[1] : -1;
+            int k = cell[y][x], e = k >= 0 ? dmap_link( fl, k, 1 ) : -1;
             bool door = e >= 0 && ( dmap_is_vault( fl, k ) || dmap_is_vault( fl, e ) );
 
             line[n++] = k >= 0 ? '[' : ' ';
@@ -595,7 +664,7 @@ static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
         line[n++] = ' ';
         for ( x = minx; x <= maxx && n + 5 < sizeof(line); x++ )
         {
-            int k = cell[y][x], s = k >= 0 ? l->room[k].exits[2] : -1;
+            int k = cell[y][x], s = k >= 0 ? dmap_link( fl, k, 2 ) : -1;
             bool door = s >= 0 && ( dmap_is_vault( fl, k ) || dmap_is_vault( fl, s ) );
 
             line[n++] = ' ';
@@ -608,8 +677,9 @@ static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
         line[n] = '\0';
         dstring_printf( out, "%s\n\r", line );
     }
-    dstring_printf( out, "\n\r  @ you  E entry  %s  V vault  S shrine  + a locked door\n\r",
-                    fl->last ? "B the boss" : "v the stair down" );
+    dstring_printf( out, "\n\r  @ you  E entry  %s  V vault  S shrine  + a locked door"
+                    "%s\n\r", fl->bonus ? "V the hoard" : fl->last ? "B the boss" : "v the stair down",
+                    l->secrets > 0 ? "  ? a hidden room (SEARCH)" : "" );
 }
 
 bool dungeon_map_item_look( CHAR_DATA *ch, char *argument )

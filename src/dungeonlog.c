@@ -558,7 +558,7 @@ void dungeon_log_simulate( CHAR_DATA *ch, char *argument )
     DLAYOUT_PARAMS p;
     DLAYOUT layout;
     uint32_t seed = 0;
-    int level = 0, f, n;
+    int level = 0, f, n, bonus;
 
     argument = one_argument( argument, arg );
     if ( !str_cmp( arg, "run" ) )
@@ -581,13 +581,8 @@ void dungeon_log_simulate( CHAR_DATA *ch, char *argument )
     }
     if ( level == 0 )
         level = URANGE( 1, ch->level, LEVEL_HERO + 8 );
-    p.rooms_min = tu->rooms_min;
-    p.rooms_max = tu->rooms_max;
-    p.vaults_min = tu->vaults_min;
-    p.vaults_max = tu->vaults_max;
-    p.shrine_pct = tu->shrine_pct;
-    p.traps_min = tu->traps_min;
-    p.traps_max = tu->traps_max;
+    dlayout_params_of( tu, &p );    /* as dungeon_make_floor: shapes and secrets too */
+    bonus = dbonus_floor( tu, seed, tu->floors_normal );
     snprintf( buf, sizeof(buf), "Seed %u at level %d, a party of one, under the tuning in force "
               "(no rooms made):\n\r", seed, level );
     send_to_char( buf, ch );
@@ -606,6 +601,14 @@ void dungeon_log_simulate( CHAR_DATA *ch, char *argument )
                   layout.height, layout.loops, layout.vaults, layout.shrines, layout.traps,
                   (int) ( tu->trash_per_room * layout.count + 0.5 ), dlayout_hash( &layout ),
                   last ? " (the boss)" : "" );
+        send_to_char( buf, ch );
+        /* Dec 2026: its shape, secret rooms, modifier (as the seed rolls
+           it; staff's DUNGEON MODIFIER and a test world's switch aside) and
+           side passage. */
+        snprintf( buf, sizeof(buf), "    shape %s, %d secret room%s, modifier %s%s\n\r",
+                  dshape_key( layout.shape ), layout.secrets, layout.secrets == 1 ? "" : "s",
+                  dmod_key( dmod_roll( tu, seed, f, false ) ),
+                  f == bonus ? ", a side passage down to a vault level" : "" );
         send_to_char( buf, ch );
     }
     snprintf( buf, sizeof(buf), "  hit points at level %d: foe %ld, guardian %ld, boss %ld (before "

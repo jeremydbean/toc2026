@@ -28,6 +28,12 @@ typedef struct dungeon_rng
 #define DRNG_BOSS     4u    /* phase 2a: the boss's affixes */
 #define DRNG_THEME    5u    /* phase 2a: the run's theme */
 #define DRNG_UNIQUE  21u    /* five more themes: a floor's named unique */
+/* Layouts, secret rooms, side vaults and floor modifiers (Dec 2026): each
+   its own stream, so none of them moves another's rolls. */
+#define DRNG_SHAPE    22u   /* which shape a floor takes */
+#define DRNG_SECRET   23u   /* its secret rooms */
+#define DRNG_BONUS    24u   /* the side passage and its vault level */
+#define DRNG_MODIFIER 25u   /* a floor's modifier, and what it adds */
 
 void     drng_seed  ( DRNG *r, uint32_t seed, uint32_t stream, uint32_t floor );
 uint32_t drng_next  ( DRNG *r );
@@ -36,7 +42,30 @@ int      drng_range ( DRNG *r, int lo, int hi );    /* lo..hi inclusive */
 /* ---------------------------------------------------------- a layout */
 
 #define DLAYOUT_MAX_ROOMS  30       /* a floor's rooms, and its vnum share */
-#define DLAYOUT_MAX_GRID    8
+#define DLAYOUT_MAX_GRID   10       /* caverns and wings spread wider */
+#define DLAYOUT_CLASSIC_GRID 8      /* the first shape's grid, as it always was */
+#define DLAYOUT_BONUS_ROOMS 10      /* a vault level: a run slot's last ten vnums */
+
+/* A floor's shape (Dec 2026), drawn from the seed by layout.weight. All
+   weights 0 (a DLAYOUT_PARAMS from before shapes) is the classic maze. */
+#define DSHAPE_CLASSIC  0       /* a maze of passages with a few loops */
+#define DSHAPE_WINDING  1       /* long winding corridors, hardly a loop */
+#define DSHAPE_CAVERNS  2       /* open caverns: wide, bushy, many loops */
+#define DSHAPE_HALLS    3       /* a great hall with side chambers */
+#define DSHAPE_WINGS    4       /* wings branching off a hub to dead ends */
+#define DSHAPE_RING     5       /* a ring corridor with chambers off it */
+#define DSHAPE_N        6
+
+/* A floor's modifier (Dec 2026): none, or one drawn from the seed. */
+#define DMOD_NONE       0
+#define DMOD_DARKNESS   1       /* its rooms dark: a light or infravision */
+#define DMOD_BOUNTIFUL  2       /* more creatures, more drops */
+#define DMOD_CURSED     3       /* creatures hit harder and regenerate; better loot */
+#define DMOD_FRENZIED   4       /* creatures hasted */
+#define DMOD_HAUNTED    5       /* the restless dead walk it too */
+#define DMOD_TREASURE   6       /* more chests */
+#define DMOD_ECHOING    7       /* a death is heard next door */
+#define DMOD_N          8
 
 enum
 {
@@ -46,8 +75,15 @@ enum
     DFEAT_VAULT,        /* a dead end behind a locked door */
     DFEAT_SHRINE,       /* a dead end with a shrine */
     DFEAT_TRAP,         /* a trapped corridor */
-    DFEAT_GUARD         /* the last floor: the mini-boss's room before the boss */
+    DFEAT_GUARD,        /* the last floor: the mini-boss's room before the boss */
+    /* Secret rooms (Dec 2026), behind a hidden way SEARCH finds. 7 is the
+       themes' boss text (DTHEME_BOSS), so these start at 8. */
+    DFEAT_CACHE = 8,    /* a treasure cache */
+    DFEAT_HIDDEN_SHRINE /* a shrine */
 };
+
+/* Whether a feature is a secret room's. */
+bool     dfeat_secret       ( int feature );
 
 /* Exits are by compass index: 0 north, 1 east, 2 south, 3 west, as the
    game's DIR_ numbers. -1 is no exit. */
@@ -69,6 +105,8 @@ typedef struct dlayout
     int loops;          /* extra links made */
     int vaults, shrines, traps;
     DLAYOUT_ROOM room[DLAYOUT_MAX_ROOMS];
+    int shape;          /* DSHAPE_ */
+    int secrets;        /* secret rooms (in count; each a dead end off a plain room) */
 } DLAYOUT;
 
 typedef struct dlayout_params
@@ -77,6 +115,12 @@ typedef struct dlayout_params
     int vaults_min, vaults_max;     /* 1 2 */
     int shrine_pct;                 /* 50 */
     int traps_min, traps_max;       /* 1 2 */
+    /* Dec 2026; left 0 (an older caller's), the floor is the classic
+       maze with no secret room, exactly as before. */
+    int shape_weight[DSHAPE_N];     /* layout.weight */
+    int secret_pct;                 /* secret chance: one secret room */
+    int secret_second_pct;          /* secret second: then a second */
+    int secret_cache_pct;           /* secret cache: a cache, else a shrine */
 } DLAYOUT_PARAMS;
 
 /* Carves one floor from (seed, floor): the same three always give the
@@ -90,6 +134,12 @@ bool     dlayout_reachable  ( const DLAYOUT *l );
 int      dlayout_degree     ( const DLAYOUT *l, int room );
 /* A stable fingerprint of a layout, for "a seed reproduces its map". */
 uint32_t dlayout_hash       ( const DLAYOUT *l );
+/* A secret room's host -- the plain room its hidden way opens from -- and
+   the way from the host (*dir); -1 for a room that is not secret. */
+int      dlayout_secret_host( const DLAYOUT *l, int room, int *dir );
+const char *dshape_key      ( int shape );     /* "caverns" */
+const char *dshape_name     ( int shape );     /* "open caverns" */
+int      dshape_find        ( const char *key );
 
 /* ------------------------------------------------- experience and pay */
 
@@ -136,7 +186,7 @@ int    dqp_hero_capped ( int amount, int *today, int full, int half );
 #define DTUNE_SOCKETS_MAX 3
 /* The most gems SALVAGE gives for one piece (tuning.dat's salvage row). */
 #define DTUNE_SALVAGE_GEMS_MAX 10
-#define DTUNE_MAX_ROWS    80
+#define DTUNE_MAX_ROWS    128     /* 80 until Dec 2026's rows */
 
 typedef struct dtune_row
 {
@@ -193,6 +243,21 @@ typedef struct dungeon_tuning
     int    affix_frenzy_blows, affix_frenzy_below;
     /* Five more themes: a floor's named unique (the uniques row). */
     int    unique_chance, unique_max, unique_every;
+    /* Dec 2026: layouts, secret rooms, side vaults and floor modifiers
+       (new rows, so an older overrides file still lays over). */
+    int    shape_weight[DSHAPE_N];      /* layout.weight */
+    int    secret_pct, secret_second_pct, secret_cache_pct;
+    int    bonus_pct, bonus_rooms_min, bonus_rooms_max;
+    double bonus_foes;
+    int    mod_pct_normal, mod_pct_hard;
+    int    mod_weight[DMOD_N];          /* [DMOD_NONE] unused */
+    double bountiful_foes;
+    int    bountiful_drop;
+    double cursed_dmg;
+    int    cursed_regen, cursed_drop;
+    double haunted_foes;
+    int    treasure_min, treasure_max;
+    int    echoing_draw;
 } DUNGEON_TUNING;
 
 /* Reads tuning text (a whole file) into a table. False, with why in err,
@@ -367,5 +432,28 @@ bool   dunique_spell_self( const char *name );
  */
 int    dunique_roll      ( uint32_t seed, int floor, int chance, int max, int count,
                            uint32_t seen, int n, int nrooms, int *room );
+/* ------------------- Dec 2026: layouts, side vaults, floor modifiers */
+
+/* A floor's layout parameters from the tuning: rooms, features, shapes
+   and secret rooms. dungeon.c and SIMULATE both build them here, so a
+   simulated floor is the floor STAT shows. */
+void   dlayout_params_of ( const DUNGEON_TUNING *tu, DLAYOUT_PARAMS *p );
+/* The floor (0-based, never the last) whose side passage leads down to a
+   vault level, or -1: at most one a run, from the seed by bonus chance. */
+int    dbonus_floor      ( const DUNGEON_TUNING *tu, uint32_t seed, int floors );
+/* The plain room of a floor the side passage opens in, or -1. */
+int    dbonus_passage    ( const DLAYOUT *l, uint32_t seed, int floor );
+/* The vault level below floor `parent`: bonus rooms, no vault, shrine,
+   trap or secret; its stairs room is the hoard. At most
+   DLAYOUT_BONUS_ROOMS rooms. */
+bool   dbonus_generate   ( DLAYOUT *out, const DUNGEON_TUNING *tu, uint32_t seed, int parent );
+/* A floor's modifier from the seed: DMOD_NONE, or one drawn by
+   modifier.weight with the mode's modifier chance. */
+int    dmod_roll         ( const DUNGEON_TUNING *tu, uint32_t seed, int floor, bool hard );
+const char *dmod_key     ( int mod );   /* "darkness" */
+const char *dmod_name    ( int mod );   /* "Darkness" */
+/* What a party is told on arriving at a floor with it, one sentence. */
+const char *dmod_says    ( int mod );
+int    dmod_find         ( const char *key );
 
 #endif /* DUNGEON_RULES_H */

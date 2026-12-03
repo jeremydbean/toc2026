@@ -11,7 +11,10 @@
 # Five more themes (version 13): the themes row names all ten, and the
 # uniques row is a floor's chance in a hundred of a named unique, the most
 # a run meets, and the rounds between its signature's uses.
-version 13
+# Version 14's rows (the last ten, Dec 2026) are a floor's shapes, its
+# secret rooms, the rare side passage to a vault level, and the floor
+# modifiers with what each does (HELP DUNGEON STAFF).
+version 14
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
@@ -80,3 +83,13 @@ affix.summoner    every 4 max 3 hp 0.5
 affix.frenzied    blows 1 below 30
 themes            crypt 1 cave 1 frost 1 ember 1 drowned 1 fungal 1 forge 1 jungle 1 bandit 1 void 1
 uniques           chance 10 max 2 every 3
+layout.weight     classic 30 winding 14 caverns 14 halls 14 wings 14 ring 14
+secret            chance 45 second 25 cache 60
+bonus             chance 6 rooms 5 9 foes 0.6
+modifier          normal 30 hard 50
+modifier.weight   darkness 1 bountiful 1 cursed 1 frenzied 1 haunted 1 treasure 1 echoing 1
+mod.bountiful     foes 1.3 drop 40
+mod.cursed        dmg 1.15 regen 1 drop 30
+mod.haunted       foes 0.3
+mod.treasure      chests 2 3
+mod.echoing       draw 2

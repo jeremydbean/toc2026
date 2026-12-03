@@ -213,8 +213,9 @@ class VaultRollTests(unittest.TestCase):
                 return sum(1 for r in rows if f"source={source} " in r
                            and f" owner={serial} " in r)
 
-            # One vault roll a vault for each member, the absent one too.
-            made = len(first) + len(vaults)
+            # One vault roll a vault for each member, the absent one too; a
+            # secret room's cache (Dec 2026) rolls as a vault does.
+            made = len(first) + len(vaults) + len(re.findall(r"Secret \d+ \(cache\)", shown))
             self.assertEqual(count("vault", thief_serial), made, rows)
             self.assertEqual(count("vault", pal_serial), made, rows)
             # The guardian's drop: the member inside only.
@@ -443,11 +444,11 @@ class TuneResetTests(unittest.TestCase):
             overrides = mud.root / "area" / "dungeon" / "tuning.live.dat"
             with mud.connect() as staff:
                 login(staff, "Zdvtstaff", PW)
-                staff.must("dungeon tune set timers collapse_empty 2", "Tuning now 13+t1")
+                staff.must("dungeon tune set timers collapse_empty 2", "Tuning now 14+t1")
                 staff.must("dungeon tune save", "Saved to tuning.live.dat")
                 saved = overrides.read_text()
-                staff.must("dungeon tune set timers collapse_boss 3", "Tuning now 13+t1")
-                staff.must("dungeon tune set features shrine 10", "Tuning now 13+t2")
+                staff.must("dungeon tune set timers collapse_boss 3", "Tuning now 14+t1")
+                staff.must("dungeon tune set features shrine 10", "Tuning now 14+t2")
                 before = staff.must("dungeon tune show", "Tuning")
                 self.assertIn("unsaved changes", before)
                 # A folder the game cannot write in (root writes anyway).

@@ -117,44 +117,141 @@ static void shuffle( DRNG *r, int *list, int n )
     }
 }
 
-bool dlayout_generate( DLAYOUT *l, uint32_t seed, int floor, bool last,
-                       const DLAYOUT_PARAMS *p )
+/*
+ * Carving (Dec 2026: layout variety). Every shape lays rooms on a grid,
+ * room 0 the entry, each new room linked to the one it grew from, then
+ * the features are placed alike (dlayout_features). The classic maze is
+ * the walk wave A shipped, its draws in the same order, so a floor laid
+ * with no shape weights is the floor it always was.
+ */
+typedef struct dcarve
 {
-    int cell[DLAYOUT_MAX_GRID][DLAYOUT_MAX_GRID];
-    int stack[DLAYOUT_MAX_ROOMS], parent[DLAYOUT_MAX_ROOMS];
-    int pick[DLAYOUT_MAX_ROOMS];
-    int top = 0, target, i, x, y, want, attempts, npick;
-    DRNG r;
+    DLAYOUT *l;
+    DRNG    *r;
+    int      cell[DLAYOUT_MAX_GRID][DLAYOUT_MAX_GRID];
+    int      target;
+} DCARVE;
 
-    memset( l, 0, sizeof(*l) );
-    if ( p == NULL || p->rooms_min < 2 || p->rooms_max > DLAYOUT_MAX_ROOMS
-    ||   p->rooms_min > p->rooms_max || floor < 0 )
-        return false;
+bool dfeat_secret( int feature )
+{
+    return feature == DFEAT_CACHE || feature == DFEAT_HIDDEN_SHRINE;
+}
 
-    drng_seed( &r, seed, DRNG_LAYOUT, (uint32_t) floor );
-    l->width  = drng_range( &r, 6, DLAYOUT_MAX_GRID );
-    l->height = drng_range( &r, 6, DLAYOUT_MAX_GRID );
-    /* Two short of the most, so a dead end can be added for each vault
-       when the walk left too few (a walk that is one long corridor). */
-    target = drng_range( &r, p->rooms_min, p->rooms_max - 2 < p->rooms_min
-                                           ? p->rooms_min : p->rooms_max - 2 );
-    l->guard = -1;
+static void dcarve_start( DCARVE *c, int x, int y )
+{
+    DLAYOUT *l = c->l;
+    int k;
 
-    for ( x = 0; x < DLAYOUT_MAX_GRID; x++ )
-        for ( y = 0; y < DLAYOUT_MAX_GRID; y++ )
-            cell[x][y] = -1;
-
-    /* A randomized depth-first walk carves the rooms. */
-    x = drng_range( &r, 0, l->width - 1 );
-    y = drng_range( &r, 0, l->height - 1 );
     l->room[0].x = x;
     l->room[0].y = y;
-    for ( i = 0; i < 4; i++ )
-        l->room[0].exits[i] = -1;
-    cell[x][y] = 0;
+    for ( k = 0; k < 4; k++ )
+        l->room[0].exits[k] = -1;
+    c->cell[x][y] = 0;
     l->count = 1;
+}
+
+/* A new room the way d from room `from`, linked both ways; its index, or
+   -1 off the grid, on a room, or with the floor full. */
+static int dcarve_add( DCARVE *c, int from, int d )
+{
+    DLAYOUT *l = c->l;
+    int nx, ny, n, k;
+
+    if ( from < 0 || from >= l->count || d < 0 || d > 3 || l->count >= DLAYOUT_MAX_ROOMS )
+        return -1;
+    nx = l->room[from].x + dx[d];
+    ny = l->room[from].y + dy[d];
+    if ( nx < 0 || nx >= l->width || ny < 0 || ny >= l->height || c->cell[nx][ny] >= 0 )
+        return -1;
+    n = l->count++;
+    l->room[n].x = nx;
+    l->room[n].y = ny;
+    for ( k = 0; k < 4; k++ )
+        l->room[n].exits[k] = -1;
+    c->cell[nx][ny] = n;
+    l->room[from].exits[d] = n;
+    l->room[n].exits[opposite( d )] = from;
+    return n;
+}
+
+/* Grows from random rooms until the target, then from any room with a
+   free side in order: a shape that ran out of its own moves still reaches
+   its count (the grid always has more cells than a floor has rooms). */
+static void dcarve_fill( DCARVE *c )
+{
+    int attempts, a, d;
+
+    for ( attempts = 0; attempts < 600 && c->l->count < c->target; attempts++ )
+    {
+        a = drng_range( c->r, 0, c->l->count - 1 );
+        d = drng_range( c->r, 0, 3 );
+        dcarve_add( c, a, d );
+    }
+    for ( a = 0; a < c->l->count && c->l->count < c->target; a++ )
+        for ( d = 0; d < 4 && c->l->count < c->target; d++ )
+            dcarve_add( c, a, d );
+}
+
+/* Extra links between neighbours make loops, never through a dead end:
+   those are the vaults' and shrines'. Open (caverns) links any two, and
+   the features add a dead end for a vault where too few are left. */
+static void dcarve_links( DCARVE *c, int want, bool open )
+{
+    DLAYOUT *l = c->l;
+    int attempts;
+
+    for ( attempts = 0; attempts < 400 && l->loops < want; attempts++ )
+    {
+        int a = drng_range( c->r, 0, l->count - 1 );
+        int d = drng_range( c->r, 0, 3 );
+        int nx = l->room[a].x + dx[d], ny = l->room[a].y + dy[d];
+        int b;
+
+        if ( nx < 0 || nx >= l->width || ny < 0 || ny >= l->height )
+            continue;
+        b = c->cell[nx][ny];
+        if ( b < 0 || l->room[a].exits[d] >= 0
+        ||   ( !open && ( dlayout_degree( l, a ) == 1 || dlayout_degree( l, b ) == 1 ) ) )
+            continue;
+        l->room[a].exits[d] = b;
+        l->room[b].exits[opposite( d )] = a;
+        l->loops++;
+    }
+}
+
+static void dcarve_loops( DCARVE *c, int want )
+{
+    dcarve_links( c, want, false );
+}
+
+static int dcarve_target( DRNG *r, const DLAYOUT_PARAMS *p, int reserve )
+{
+    /* Two short of the most, so a dead end can be added for each vault
+       when the walk left too few (a walk that is one long corridor); and
+       short of the secret rooms to come. */
+    int hi = p->rooms_max - 2 - reserve;
+
+    return drng_range( r, p->rooms_min, hi < p->rooms_min ? p->rooms_min : hi );
+}
+
+/* The classic maze: a randomized depth-first walk, then two to four loops
+   (wave A's, draw for draw). */
+static void dcarve_classic( DCARVE *c, const DLAYOUT_PARAMS *p, int reserve )
+{
+    DLAYOUT *l = c->l;
+    int stack[DLAYOUT_MAX_ROOMS], top = 0;
+
+    l->width  = drng_range( c->r, 6, DLAYOUT_CLASSIC_GRID );
+    l->height = drng_range( c->r, 6, DLAYOUT_CLASSIC_GRID );
+    c->target = dcarve_target( c->r, p, reserve );
+    {
+        int x = drng_range( c->r, 0, l->width - 1 );
+        int y = drng_range( c->r, 0, l->height - 1 );
+
+        dcarve_start( c, x, y );
+    }
     stack[top++] = 0;
-    while ( l->count < target && top > 0 )
+    while ( l->count < c->target && top > 0 )
     {
         int at = stack[top - 1], open[4], nopen = 0, d;
 
@@ -162,8 +259,7 @@ bool dlayout_generate( DLAYOUT *l, uint32_t seed, int floor, bool last,
         {
             int nx = l->room[at].x + dx[d], ny = l->room[at].y + dy[d];
 
-            if ( nx >= 0 && nx < l->width && ny >= 0 && ny < l->height
-            &&   cell[nx][ny] < 0 )
+            if ( nx >= 0 && nx < l->width && ny >= 0 && ny < l->height && c->cell[nx][ny] < 0 )
                 open[nopen++] = d;
         }
         if ( nopen == 0 )
@@ -171,44 +267,260 @@ bool dlayout_generate( DLAYOUT *l, uint32_t seed, int floor, bool last,
             top--;
             continue;
         }
-        d = open[drng_range( &r, 0, nopen - 1 )];
-        {
-            int n = l->count++;
-            int k;
-
-            l->room[n].x = l->room[at].x + dx[d];
-            l->room[n].y = l->room[at].y + dy[d];
-            for ( k = 0; k < 4; k++ )
-                l->room[n].exits[k] = -1;
-            cell[l->room[n].x][l->room[n].y] = n;
-            l->room[at].exits[d] = n;
-            l->room[n].exits[opposite( d )] = at;
-            stack[top++] = n;
-        }
+        d = open[drng_range( c->r, 0, nopen - 1 )];
+        stack[top++] = dcarve_add( c, at, d );
     }
+    dcarve_loops( c, drng_range( c->r, 2, 4 ) );
+}
 
-    /* Two to four extra links make loops. */
-    want = drng_range( &r, 2, 4 );
-    for ( attempts = 0; attempts < 400 && l->loops < want; attempts++ )
+/* Winding corridors: the walk keeps its heading three times in four, so
+   passages run long before they turn; at most one loop. */
+static void dcarve_winding( DCARVE *c, const DLAYOUT_PARAMS *p, int reserve )
+{
+    DLAYOUT *l = c->l;
+    int stack[DLAYOUT_MAX_ROOMS], heading[DLAYOUT_MAX_ROOMS], top = 0;
+
+    l->width  = drng_range( c->r, 7, DLAYOUT_MAX_GRID );
+    l->height = drng_range( c->r, 6, DLAYOUT_MAX_GRID - 1 );
+    c->target = dcarve_target( c->r, p, reserve );
     {
-        int a = drng_range( &r, 0, l->count - 1 );
-        int d = drng_range( &r, 0, 3 );
-        int nx = l->room[a].x + dx[d], ny = l->room[a].y + dy[d];
-        int b;
+        int x = drng_range( c->r, 0, l->width - 1 );
+        int y = drng_range( c->r, 0, l->height - 1 );
 
-        if ( nx < 0 || nx >= l->width || ny < 0 || ny >= l->height )
-            continue;
-        b = cell[nx][ny];
-        /* Never through a dead end: those are the vaults' and shrines'. */
-        if ( b < 0 || l->room[a].exits[d] >= 0
-        ||   dlayout_degree( l, a ) == 1 || dlayout_degree( l, b ) == 1 )
-            continue;
-        l->room[a].exits[d] = b;
-        l->room[b].exits[opposite( d )] = a;
-        l->loops++;
+        dcarve_start( c, x, y );
     }
+    heading[0] = -1;
+    stack[top++] = 0;
+    while ( l->count < c->target && top > 0 )
+    {
+        int at = stack[top - 1], open[4], nopen = 0, d, n, k;
+        bool ahead = false;
 
-    /* The entry is the walk's first room; the stairs the farthest. */
+        for ( d = 0; d < 4; d++ )
+        {
+            int nx = l->room[at].x + dx[d], ny = l->room[at].y + dy[d];
+
+            if ( nx >= 0 && nx < l->width && ny >= 0 && ny < l->height && c->cell[nx][ny] < 0 )
+            {
+                open[nopen++] = d;
+                if ( d == heading[at] )
+                    ahead = true;
+            }
+        }
+        if ( nopen == 0 )
+        {
+            top--;
+            continue;
+        }
+        k = drng_range( c->r, 1, 100 );
+        d = ahead && k <= 75 ? heading[at] : open[drng_range( c->r, 0, nopen - 1 )];
+        if ( ( n = dcarve_add( c, at, d ) ) < 0 )
+            break;
+        heading[n] = d;
+        stack[top++] = n;
+    }
+    dcarve_fill( c );
+    dcarve_loops( c, drng_range( c->r, 0, 1 ) );
+}
+
+/* Open caverns: a wide grid grown from any room at random (short, bushy
+   ways), then many loops. */
+static void dcarve_caverns( DCARVE *c, const DLAYOUT_PARAMS *p, int reserve )
+{
+    DLAYOUT *l = c->l;
+    int attempts;
+
+    l->width  = drng_range( c->r, 8, DLAYOUT_MAX_GRID );
+    l->height = drng_range( c->r, 8, DLAYOUT_MAX_GRID );
+    c->target = dcarve_target( c->r, p, reserve );
+    dcarve_start( c, l->width / 2 + drng_range( c->r, -1, 1 ),
+                  l->height / 2 + drng_range( c->r, -1, 1 ) );
+    for ( attempts = 0; attempts < 800 && l->count < c->target; attempts++ )
+        dcarve_add( c, drng_range( c->r, 0, l->count - 1 ), drng_range( c->r, 0, 3 ) );
+    dcarve_fill( c );
+    dcarve_links( c, drng_range( c->r, 5, 9 ), true );
+}
+
+/* Halls with side chambers: a great hall runs east from the entry, and
+   chambers one or two deep open north and south off it, some with a room
+   beside. */
+static void dcarve_halls( DCARVE *c, const DLAYOUT_PARAMS *p, int reserve )
+{
+    DLAYOUT *l = c->l;
+    int spine[DLAYOUT_MAX_GRID], len, i, attempts;
+
+    l->width  = drng_range( c->r, 8, DLAYOUT_MAX_GRID );
+    l->height = drng_range( c->r, 7, DLAYOUT_MAX_GRID );
+    c->target = dcarve_target( c->r, p, reserve );
+    len = c->target / 2 < 3 ? 3 : c->target / 2;
+    if ( len > l->width )
+        len = l->width;
+    dcarve_start( c, drng_range( c->r, 0, l->width - len ), drng_range( c->r, 2, l->height - 3 ) );
+    spine[0] = 0;
+    for ( i = 1; i < len; i++ )
+        spine[i] = dcarve_add( c, spine[i - 1], 1 );
+    for ( attempts = 0; attempts < 600 && l->count < c->target; attempts++ )
+    {
+        int at = spine[drng_range( c->r, 1, len - 1 )], d = drng_range( c->r, 0, 1 ) ? 0 : 2;
+        int depth = drng_range( c->r, 1, 2 ), k, n;
+
+        for ( k = 0; k < depth && l->count < c->target; k++ )
+        {
+            if ( ( n = dcarve_add( c, at, d ) ) < 0 )
+                break;
+            at = n;
+        }
+        if ( k > 0 && l->count < c->target && drng_range( c->r, 1, 100 ) <= 40 )
+            dcarve_add( c, at, drng_range( c->r, 0, 1 ) ? 1 : 3 );
+    }
+    dcarve_fill( c );
+    dcarve_loops( c, drng_range( c->r, 0, 2 ) );
+}
+
+/* Branching wings: three or four corridors leave a hub (the entry); each
+   forks at its end into shorter branches, and those again: many dead
+   ends and no loops. */
+static void dcarve_wings( DCARVE *c, const DLAYOUT_PARAMS *p, int reserve )
+{
+#define DWING_QUEUE 128
+    DLAYOUT *l = c->l;
+    int qroom[DWING_QUEUE], qdir[DWING_QUEUE], qleft[DWING_QUEUE], head = 0, tail = 0;
+    int dirs[4] = { 0, 1, 2, 3 }, wings, i;
+
+    l->width  = drng_range( c->r, 8, DLAYOUT_MAX_GRID );
+    l->height = drng_range( c->r, 8, DLAYOUT_MAX_GRID );
+    c->target = dcarve_target( c->r, p, reserve );
+    dcarve_start( c, l->width / 2 + drng_range( c->r, -1, 0 ),
+                  l->height / 2 + drng_range( c->r, -1, 0 ) );
+    shuffle( c->r, dirs, 4 );
+    wings = drng_range( c->r, 3, 4 );
+    for ( i = 0; i < wings; i++ )
+    {
+        qroom[tail] = 0;
+        qdir[tail] = dirs[i];
+        qleft[tail++] = drng_range( c->r, 2, 3 );
+    }
+    while ( head < tail && l->count < c->target )
+    {
+        int at = qroom[head], d = qdir[head], left = qleft[head++], n, side;
+
+        if ( left > 0 )
+        {
+            if ( ( n = dcarve_add( c, at, d ) ) >= 0 && tail < DWING_QUEUE )
+            {
+                qroom[tail] = n;
+                qdir[tail] = d;
+                qleft[tail++] = left - 1;
+            }
+            continue;
+        }
+        /* A wing's end: it forks to either side. */
+        for ( side = 1; side <= 3; side += 2 )
+            if ( tail < DWING_QUEUE && drng_range( c->r, 1, 100 ) <= 65 )
+            {
+                qroom[tail] = at;
+                qdir[tail] = ( d + side ) % 4;
+                qleft[tail++] = drng_range( c->r, 1, 3 );
+            }
+    }
+#undef DWING_QUEUE
+    dcarve_fill( c );
+}
+
+/* A ring: a corridor round a rectangle, closed on itself (one loop),
+   entered at a random place on it, with chambers grown off it. A floor
+   too small for a ring is grown from its entry instead. */
+static void dcarve_ring( DCARVE *c, const DLAYOUT_PARAMS *p, int reserve )
+{
+    DLAYOUT *l = c->l;
+    int px[4 * DLAYOUT_MAX_GRID], py[4 * DLAYOUT_MAX_GRID], a, b, x0, y0, n = 0, i, start, prev;
+
+    l->width  = drng_range( c->r, 7, DLAYOUT_MAX_GRID );
+    l->height = drng_range( c->r, 7, DLAYOUT_MAX_GRID );
+    c->target = dcarve_target( c->r, p, reserve );
+    a = drng_range( c->r, 3, l->width - 2 );
+    b = drng_range( c->r, 3, l->height - 2 );
+    while ( 2 * ( a + b ) - 4 > c->target - 3 && ( a > 3 || b > 3 ) )
+    {
+        if ( a >= b && a > 3 )
+            a--;
+        else
+            b--;
+    }
+    if ( 2 * ( a + b ) - 4 > c->target - 3 )
+    {
+        dcarve_start( c, drng_range( c->r, 0, l->width - 1 ), drng_range( c->r, 0, l->height - 1 ) );
+        dcarve_fill( c );
+        return;
+    }
+    x0 = drng_range( c->r, 1, l->width - a - 1 );
+    y0 = drng_range( c->r, 1, l->height - b - 1 );
+    /* The rectangle's edge, clockwise from its north-west corner. */
+    for ( i = 0; i < a; i++ )
+    {
+        px[n] = x0 + i;
+        py[n++] = y0;
+    }
+    for ( i = 1; i < b; i++ )
+    {
+        px[n] = x0 + a - 1;
+        py[n++] = y0 + i;
+    }
+    for ( i = a - 2; i >= 0; i-- )
+    {
+        px[n] = x0 + i;
+        py[n++] = y0 + b - 1;
+    }
+    for ( i = b - 2; i >= 1; i-- )
+    {
+        px[n] = x0;
+        py[n++] = y0 + i;
+    }
+    start = drng_range( c->r, 0, n - 1 );
+    dcarve_start( c, px[start], py[start] );
+    prev = 0;
+    for ( i = 1; i < n; i++ )
+    {
+        int k = ( start + i ) % n, d;
+
+        for ( d = 0; d < 4; d++ )
+            if ( l->room[prev].x + dx[d] == px[k] && l->room[prev].y + dy[d] == py[k] )
+                break;
+        if ( ( prev = dcarve_add( c, prev, d ) ) < 0 )
+            break;
+    }
+    if ( prev < 0 )
+    {
+        dcarve_fill( c );
+        return;
+    }
+    /* Closed: the last room of the round links back to the first. */
+    {
+        int d;
+
+        for ( d = 0; d < 4; d++ )
+            if ( l->room[prev].x + dx[d] == l->room[0].x && l->room[prev].y + dy[d] == l->room[0].y )
+            {
+                l->room[prev].exits[d] = 0;
+                l->room[0].exits[opposite( d )] = prev;
+                l->loops++;
+                break;
+            }
+    }
+    dcarve_fill( c );
+}
+
+/* The features, alike for every shape: the entry is room 0 and the stairs
+   the farthest room; dead ends become vaults (one added off a plain room
+   into an empty cell when there are too few), then perhaps a shrine;
+   corridors carry the traps. */
+static void dlayout_features( DCARVE *c, bool last, const DLAYOUT_PARAMS *p )
+{
+    DLAYOUT *l = c->l;
+    DRNG *r = c->r;
+    int parent[DLAYOUT_MAX_ROOMS], pick[DLAYOUT_MAX_ROOMS];
+    int i, x, want, attempts, npick;
+
     l->entry = 0;
     dlayout_bfs( l, parent );
     l->stairs = 0;
@@ -223,46 +535,37 @@ bool dlayout_generate( DLAYOUT *l, uint32_t seed, int floor, bool last,
         l->room[l->guard].feature = DFEAT_GUARD;
     }
 
-    /* Dead ends become vaults, then perhaps a shrine. Too few, and a
-       room is added off a plain room into an empty cell. */
-    want = drng_range( &r, p->vaults_min, p->vaults_max );
+    want = drng_range( r, p->vaults_min, p->vaults_max );
     for ( attempts = 0; attempts < 400 && l->count < DLAYOUT_MAX_ROOMS; attempts++ )
     {
-        int have = 0, a, d, nx, ny, n, k;
+        int have = 0, a, d, nx, ny, n;
 
         for ( i = 0; i < l->count; i++ )
             if ( l->room[i].feature == DFEAT_NONE && dlayout_degree( l, i ) == 1 )
                 have++;
         if ( have >= want )
             break;
-        a = drng_range( &r, 0, l->count - 1 );
-        d = drng_range( &r, 0, 3 );
+        a = drng_range( r, 0, l->count - 1 );
+        d = drng_range( r, 0, 3 );
         nx = l->room[a].x + dx[d];
         ny = l->room[a].y + dy[d];
         if ( l->room[a].feature != DFEAT_NONE || dlayout_degree( l, a ) == 1
-        ||   nx < 0 || nx >= l->width || ny < 0 || ny >= l->height || cell[nx][ny] >= 0 )
+        ||   nx < 0 || nx >= l->width || ny < 0 || ny >= l->height || c->cell[nx][ny] >= 0 )
             continue;
-        n = l->count++;
-        l->room[n].x = nx;
-        l->room[n].y = ny;
-        for ( k = 0; k < 4; k++ )
-            l->room[n].exits[k] = -1;
+        n = dcarve_add( c, a, d );
         l->room[n].dist = l->room[a].dist + 1;
-        cell[nx][ny] = n;
-        l->room[a].exits[d] = n;
-        l->room[n].exits[opposite( d )] = a;
     }
     npick = 0;
     for ( i = 0; i < l->count; i++ )
         if ( l->room[i].feature == DFEAT_NONE && dlayout_degree( l, i ) == 1 )
             pick[npick++] = i;
-    shuffle( &r, pick, npick );
+    shuffle( r, pick, npick );
     for ( i = 0; i < npick && l->vaults < want; i++ )
     {
         l->room[pick[i]].feature = DFEAT_VAULT;
         l->vaults++;
     }
-    if ( drng_range( &r, 1, 100 ) <= p->shrine_pct )
+    if ( drng_range( r, 1, 100 ) <= p->shrine_pct )
     {
         int at = -1;
 
@@ -286,7 +589,6 @@ bool dlayout_generate( DLAYOUT *l, uint32_t seed, int floor, bool last,
         }
     }
 
-    /* Corridors (two ways out) carry the traps. */
     npick = 0;
     for ( i = 0; i < l->count; i++ )
         if ( l->room[i].feature == DFEAT_NONE && dlayout_degree( l, i ) == 2 )
@@ -295,13 +597,119 @@ bool dlayout_generate( DLAYOUT *l, uint32_t seed, int floor, bool last,
         for ( i = 0; i < l->count; i++ )
             if ( l->room[i].feature == DFEAT_NONE )
                 pick[npick++] = i;
-    shuffle( &r, pick, npick );
-    want = drng_range( &r, p->traps_min, p->traps_max );
+    shuffle( r, pick, npick );
+    want = drng_range( r, p->traps_min, p->traps_max );
     for ( i = 0; i < npick && l->traps < want; i++ )
     {
         l->room[pick[i]].feature = DFEAT_TRAP;
         l->traps++;
     }
+}
+
+/* Secret rooms, last of all on their own stream: each a dead end off a
+   plain room (no feature) into an empty cell, a cache or a shrine, within
+   the floor's most rooms. */
+static void dlayout_secrets( DCARVE *c, DRNG *sr, int wanted, const DLAYOUT_PARAMS *p )
+{
+    DLAYOUT *l = c->l;
+    int k;
+
+    for ( k = 0; k < wanted; k++ )
+    {
+        int cand[DLAYOUT_MAX_ROOMS], ncand = 0, i, d, host, open[4], nopen = 0, n;
+
+        if ( l->count >= p->rooms_max || l->count >= DLAYOUT_MAX_ROOMS )
+            break;
+        for ( i = 0; i < l->count; i++ )
+        {
+            if ( l->room[i].feature != DFEAT_NONE )
+                continue;
+            for ( d = 0; d < 4; d++ )
+            {
+                int nx = l->room[i].x + dx[d], ny = l->room[i].y + dy[d];
+
+                if ( nx >= 0 && nx < l->width && ny >= 0 && ny < l->height && c->cell[nx][ny] < 0 )
+                {
+                    cand[ncand++] = i;
+                    break;
+                }
+            }
+        }
+        if ( ncand == 0 )
+            break;
+        host = cand[drng_range( sr, 0, ncand - 1 )];
+        for ( d = 0; d < 4; d++ )
+        {
+            int nx = l->room[host].x + dx[d], ny = l->room[host].y + dy[d];
+
+            if ( nx >= 0 && nx < l->width && ny >= 0 && ny < l->height && c->cell[nx][ny] < 0 )
+                open[nopen++] = d;
+        }
+        if ( ( n = dcarve_add( c, host, open[drng_range( sr, 0, nopen - 1 )] ) ) < 0 )
+            break;
+        l->room[n].dist = l->room[host].dist + 1;
+        l->room[n].feature = drng_range( sr, 1, 100 ) <= p->secret_cache_pct
+                           ? DFEAT_CACHE : DFEAT_HIDDEN_SHRINE;
+        l->secrets++;
+    }
+}
+
+static int dlayout_shape_pick( uint32_t seed, int floor, const DLAYOUT_PARAMS *p )
+{
+    DRNG r;
+    int total = 0, k, roll;
+
+    for ( k = 0; k < DSHAPE_N; k++ )
+        total += p->shape_weight[k] > 0 ? p->shape_weight[k] : 0;
+    if ( total <= 0 )
+        return DSHAPE_CLASSIC;
+    drng_seed( &r, seed, DRNG_SHAPE, (uint32_t) floor );
+    roll = drng_range( &r, 1, total );
+    for ( k = 0; k < DSHAPE_N; k++ )
+        if ( p->shape_weight[k] > 0 && ( roll -= p->shape_weight[k] ) <= 0 )
+            return k;
+    return DSHAPE_CLASSIC;
+}
+
+bool dlayout_generate( DLAYOUT *l, uint32_t seed, int floor, bool last,
+                       const DLAYOUT_PARAMS *p )
+{
+    DCARVE c;
+    DRNG r, sr;
+    int x, y, wanted = 0;
+
+    memset( l, 0, sizeof(*l) );
+    if ( p == NULL || p->rooms_min < 2 || p->rooms_max > DLAYOUT_MAX_ROOMS
+    ||   p->rooms_min > p->rooms_max || floor < 0 )
+        return false;
+
+    l->shape = dlayout_shape_pick( seed, floor, p );
+    if ( p->secret_pct > 0 )
+    {
+        drng_seed( &sr, seed, DRNG_SECRET, (uint32_t) floor );
+        if ( drng_range( &sr, 1, 100 ) <= p->secret_pct )
+            wanted = drng_range( &sr, 1, 100 ) <= p->secret_second_pct ? 2 : 1;
+    }
+    drng_seed( &r, seed, DRNG_LAYOUT, (uint32_t) floor );
+    memset( &c, 0, sizeof(c) );
+    c.l = l;
+    c.r = &r;
+    for ( x = 0; x < DLAYOUT_MAX_GRID; x++ )
+        for ( y = 0; y < DLAYOUT_MAX_GRID; y++ )
+            c.cell[x][y] = -1;
+    l->guard = -1;
+    switch ( l->shape )
+    {
+    case DSHAPE_WINDING: dcarve_winding( &c, p, wanted ); break;
+    case DSHAPE_CAVERNS: dcarve_caverns( &c, p, wanted ); break;
+    case DSHAPE_HALLS:   dcarve_halls( &c, p, wanted );   break;
+    case DSHAPE_WINGS:   dcarve_wings( &c, p, wanted );   break;
+    case DSHAPE_RING:    dcarve_ring( &c, p, wanted );    break;
+    default:             dcarve_classic( &c, p, wanted ); break;
+    }
+    dlayout_features( &c, last, p );
+    if ( wanted > 0 )
+        dlayout_secrets( &c, &sr, wanted, p );
     return true;
 }
 
@@ -341,6 +749,8 @@ uint32_t dlayout_hash( const DLAYOUT *l )
     MIX( l->entry );
     MIX( l->stairs );
     MIX( l->guard );
+    if ( l->shape != DSHAPE_CLASSIC )   /* a classic floor hashes as it always did */
+        MIX( 100 + l->shape );
     for ( i = 0; i < l->count; i++ )
     {
         MIX( l->room[i].x );
@@ -351,6 +761,49 @@ uint32_t dlayout_hash( const DLAYOUT *l )
     }
 #undef MIX
     return h;
+}
+
+
+int dlayout_secret_host( const DLAYOUT *l, int room, int *dir )
+{
+    int d;
+
+    if ( l == NULL || room < 0 || room >= l->count || !dfeat_secret( l->room[room].feature ) )
+        return -1;
+    for ( d = 0; d < 4; d++ )
+        if ( l->room[room].exits[d] >= 0 )
+        {
+            if ( dir != NULL )
+                *dir = opposite( d );
+            return l->room[room].exits[d];
+        }
+    return -1;
+}
+
+static const char *const dshape_keys[DSHAPE_N] =
+    { "classic", "winding", "caverns", "halls", "wings", "ring" };
+static const char *const dshape_names[DSHAPE_N] =
+    { "a maze of passages", "winding corridors", "open caverns", "halls with side chambers",
+      "branching wings", "a ring of corridors" };
+
+const char *dshape_key( int shape )
+{
+    return shape >= 0 && shape < DSHAPE_N ? dshape_keys[shape] : "classic";
+}
+
+const char *dshape_name( int shape )
+{
+    return shape >= 0 && shape < DSHAPE_N ? dshape_names[shape] : dshape_names[0];
+}
+
+int dshape_find( const char *key )
+{
+    int k;
+
+    for ( k = 0; key != NULL && k < DSHAPE_N; k++ )
+        if ( !strcmp( key, dshape_keys[k] ) )
+            return k;
+    return -1;
 }
 
 /* ------------------------------------------------- experience and pay */
@@ -752,6 +1205,40 @@ static const DTUNE_FIELD dtune_fields[] =
     TI( "uniques", "chance", 0, 0, 100, 10, unique_chance ),
     TI( "uniques", "max", 0, 0, 5, 2, unique_max ),     /* 5: the most floors */
     TI( "uniques", "every", 0, 1, 20, 3, unique_every ),
+    /* Dec 2026: a floor's shape (weights; one above 0, checked below),
+       its secret rooms, the rare side passage to a vault level, and the
+       floor modifiers with what each does. */
+    TI( "layout.weight", "classic", 0, 0, 1000, 30, shape_weight[DSHAPE_CLASSIC] ),
+    TI( "layout.weight", "winding", 0, 0, 1000, 14, shape_weight[DSHAPE_WINDING] ),
+    TI( "layout.weight", "caverns", 0, 0, 1000, 14, shape_weight[DSHAPE_CAVERNS] ),
+    TI( "layout.weight", "halls", 0, 0, 1000, 14, shape_weight[DSHAPE_HALLS] ),
+    TI( "layout.weight", "wings", 0, 0, 1000, 14, shape_weight[DSHAPE_WINGS] ),
+    TI( "layout.weight", "ring", 0, 0, 1000, 14, shape_weight[DSHAPE_RING] ),
+    TI( "secret", "chance", 0, 0, 100, 45, secret_pct ),
+    TI( "secret", "second", 0, 0, 100, 25, secret_second_pct ),
+    TI( "secret", "cache", 0, 0, 100, 60, secret_cache_pct ),
+    TI( "bonus", "chance", 0, 0, 100, 6, bonus_pct ),
+    TI( "bonus", "rooms", 0, 4, DLAYOUT_BONUS_ROOMS, 5, bonus_rooms_min ),
+    TI( "bonus", "rooms", 1, 4, DLAYOUT_BONUS_ROOMS, 9, bonus_rooms_max ),
+    TD( "bonus", "foes", 0, 0, 2, 0.6, bonus_foes ),
+    TI( "modifier", "normal", 0, 0, 100, 30, mod_pct_normal ),
+    TI( "modifier", "hard", 0, 0, 100, 50, mod_pct_hard ),
+    TI( "modifier.weight", "darkness", 0, 0, 1000, 1, mod_weight[DMOD_DARKNESS] ),
+    TI( "modifier.weight", "bountiful", 0, 0, 1000, 1, mod_weight[DMOD_BOUNTIFUL] ),
+    TI( "modifier.weight", "cursed", 0, 0, 1000, 1, mod_weight[DMOD_CURSED] ),
+    TI( "modifier.weight", "frenzied", 0, 0, 1000, 1, mod_weight[DMOD_FRENZIED] ),
+    TI( "modifier.weight", "haunted", 0, 0, 1000, 1, mod_weight[DMOD_HAUNTED] ),
+    TI( "modifier.weight", "treasure", 0, 0, 1000, 1, mod_weight[DMOD_TREASURE] ),
+    TI( "modifier.weight", "echoing", 0, 0, 1000, 1, mod_weight[DMOD_ECHOING] ),
+    TD( "mod.bountiful", "foes", 0, 1, 2, 1.3, bountiful_foes ),
+    TI( "mod.bountiful", "drop", 0, 0, 100, 40, bountiful_drop ),
+    TD( "mod.cursed", "dmg", 0, 1, 2, 1.15, cursed_dmg ),
+    TI( "mod.cursed", "regen", 0, 0, 1, 1, cursed_regen ),
+    TI( "mod.cursed", "drop", 0, 0, 100, 30, cursed_drop ),
+    TD( "mod.haunted", "foes", 0, 0, 1, 0.3, haunted_foes ),
+    TI( "mod.treasure", "chests", 0, 1, 6, 2, treasure_min ),
+    TI( "mod.treasure", "chests", 1, 1, 6, 3, treasure_max ),
+    TI( "mod.echoing", "draw", 0, 0, 4, 2, echoing_draw ),
 };
 
 #undef TI
@@ -1228,6 +1715,37 @@ bool dtune_validate( const DTUNE_TABLE *t, DUNGEON_TUNING *tu, char *err, size_t
     {
         snprintf( err, errsz, "boss.affixes: the levels and counts must not go down" );
         return false;
+    }
+    {
+        /* Dec 2026: a shape must be possible, and a modifier when one may
+           roll; ranges in order. */
+        int k, shapes = 0, mods = 0;
+
+        for ( k = 0; k < DSHAPE_N; k++ )
+            shapes += v.shape_weight[k];
+        for ( k = DMOD_NONE + 1; k < DMOD_N; k++ )
+            mods += v.mod_weight[k];
+        if ( shapes <= 0 )
+        {
+            snprintf( err, errsz, "layout.weight: every weight is 0, so no shape could be chosen" );
+            return false;
+        }
+        if ( mods <= 0 && ( v.mod_pct_normal > 0 || v.mod_pct_hard > 0 ) )
+        {
+            snprintf( err, errsz, "modifier.weight: every weight is 0, so no modifier could be "
+                      "chosen (set modifier normal 0 hard 0 for none)" );
+            return false;
+        }
+        if ( v.bonus_rooms_min > v.bonus_rooms_max )
+        {
+            snprintf( err, errsz, "bonus rooms: the least is more than the most" );
+            return false;
+        }
+        if ( v.treasure_min > v.treasure_max )
+        {
+            snprintf( err, errsz, "mod.treasure chests: the least is more than the most" );
+            return false;
+        }
     }
     if ( !dtune_validate_loot( t, err, errsz ) || !dtune_validate_themes( t, err, errsz ) )
         return false;
@@ -1733,6 +2251,11 @@ void dtheme_room( const DTHEME_TEXT *t, int feature, bool last, DRNG *r, const c
 {
     int kind = last && feature == DFEAT_STAIRS ? DTHEME_BOSS : feature, a, b;
 
+    /* A secret room reads as the theme's vault or shrine (Dec 2026). */
+    if ( feature == DFEAT_CACHE )
+        kind = DFEAT_VAULT;
+    else if ( feature == DFEAT_HIDDEN_SHRINE )
+        kind = DFEAT_SHRINE;
     if ( kind < 0 || kind >= DTHEME_KINDS )
         kind = DFEAT_NONE;
     /* Two sentences of detail (one when there is only one), then the
@@ -2107,4 +2630,134 @@ int dunique_roll( uint32_t seed, int floor, int chance, int max, int count, uint
     if ( room != NULL && nrooms > 0 )
         *room = drng_range( &r, 0, nrooms - 1 );
     return i;
+}
+
+/* ------------------- Dec 2026: layouts, side vaults, floor modifiers */
+
+void dlayout_params_of( const DUNGEON_TUNING *tu, DLAYOUT_PARAMS *p )
+{
+    int k;
+
+    memset( p, 0, sizeof(*p) );
+    p->rooms_min = tu->rooms_min;
+    p->rooms_max = tu->rooms_max;
+    p->vaults_min = tu->vaults_min;
+    p->vaults_max = tu->vaults_max;
+    p->shrine_pct = tu->shrine_pct;
+    p->traps_min = tu->traps_min;
+    p->traps_max = tu->traps_max;
+    for ( k = 0; k < DSHAPE_N; k++ )
+        p->shape_weight[k] = tu->shape_weight[k];
+    p->secret_pct = tu->secret_pct;
+    p->secret_second_pct = tu->secret_second_pct;
+    p->secret_cache_pct = tu->secret_cache_pct;
+}
+
+int dbonus_floor( const DUNGEON_TUNING *tu, uint32_t seed, int floors )
+{
+    DRNG r;
+    int f;
+
+    if ( tu == NULL || tu->bonus_pct <= 0 )
+        return -1;
+    drng_seed( &r, seed, DRNG_BONUS, 0 );
+    for ( f = 0; f < floors - 1; f++ )
+        if ( drng_range( &r, 1, 100 ) <= tu->bonus_pct )
+            return f;
+    return -1;
+}
+
+int dbonus_passage( const DLAYOUT *l, uint32_t seed, int floor )
+{
+    int cand[DLAYOUT_MAX_ROOMS], n = 0, i;
+    DRNG r;
+
+    for ( i = 0; i < l->count; i++ )
+        if ( l->room[i].feature == DFEAT_NONE )
+            cand[n++] = i;
+    if ( n == 0 )
+        return -1;
+    drng_seed( &r, seed, DRNG_BONUS, 100u + (uint32_t) floor );
+    return cand[drng_range( &r, 0, n - 1 )];
+}
+
+bool dbonus_generate( DLAYOUT *out, const DUNGEON_TUNING *tu, uint32_t seed, int parent )
+{
+    DLAYOUT_PARAMS p;
+    int k;
+
+    memset( &p, 0, sizeof(p) );
+    p.rooms_min = tu->bonus_rooms_min;
+    p.rooms_max = tu->bonus_rooms_max < DLAYOUT_BONUS_ROOMS ? tu->bonus_rooms_max
+                                                            : DLAYOUT_BONUS_ROOMS;
+    for ( k = 0; k < DSHAPE_N; k++ )
+        p.shape_weight[k] = tu->shape_weight[k];
+    /* Floors 40 and on: its own draws, never a floor's of the run. */
+    return parent >= 0 && dlayout_generate( out, seed, 40 + parent, false, &p )
+        && out->count <= DLAYOUT_BONUS_ROOMS && dlayout_reachable( out );
+}
+
+static const char *const dmod_keys[DMOD_N] =
+    { "none", "darkness", "bountiful", "cursed", "frenzied", "haunted", "treasure", "echoing" };
+static const char *const dmod_names[DMOD_N] =
+    { "None", "Darkness", "Bountiful", "Cursed", "Frenzied", "Haunted", "Treasure-laden",
+      "Echoing" };
+static const char *const dmod_lines[DMOD_N] =
+{
+    "",
+    "Darkness swallows this floor: without a light or infravision you will see little.",
+    "This floor teems with creatures, and they carry more than usual.",
+    ( "A curse lies on this floor: its creatures hit harder and mend their wounds, but its "
+      "treasure is richer." ),
+    "A frenzy grips this floor: its creatures move and strike with unnatural speed.",
+    "This floor is haunted: the restless dead walk among its creatures.",
+    "Treasure lies scattered about this floor: look for extra chests.",
+    "Every sound carries on this floor: a creature's death cry draws its neighbours.",
+};
+
+const char *dmod_key( int mod )
+{
+    return mod > DMOD_NONE && mod < DMOD_N ? dmod_keys[mod] : "none";
+}
+
+const char *dmod_name( int mod )
+{
+    return mod > DMOD_NONE && mod < DMOD_N ? dmod_names[mod] : "None";
+}
+
+const char *dmod_says( int mod )
+{
+    return mod > DMOD_NONE && mod < DMOD_N ? dmod_lines[mod] : "";
+}
+
+int dmod_find( const char *key )
+{
+    int k;
+
+    for ( k = 0; key != NULL && k < DMOD_N; k++ )
+        if ( !strcmp( key, dmod_keys[k] ) )
+            return k;
+    return -1;
+}
+
+int dmod_roll( const DUNGEON_TUNING *tu, uint32_t seed, int floor, bool hard )
+{
+    DRNG r;
+    int pct, total = 0, k, roll;
+
+    if ( tu == NULL || floor < 0 )
+        return DMOD_NONE;
+    pct = hard ? tu->mod_pct_hard : tu->mod_pct_normal;
+    for ( k = DMOD_NONE + 1; k < DMOD_N; k++ )
+        total += tu->mod_weight[k] > 0 ? tu->mod_weight[k] : 0;
+    if ( pct <= 0 || total <= 0 )
+        return DMOD_NONE;
+    drng_seed( &r, seed, DRNG_MODIFIER, (uint32_t) floor );
+    if ( drng_range( &r, 1, 100 ) > pct )
+        return DMOD_NONE;
+    roll = drng_range( &r, 1, total );
+    for ( k = DMOD_NONE + 1; k < DMOD_N; k++ )
+        if ( tu->mod_weight[k] > 0 && ( roll -= tu->mod_weight[k] ) <= 0 )
+            return k;
+    return DMOD_NONE;
 }

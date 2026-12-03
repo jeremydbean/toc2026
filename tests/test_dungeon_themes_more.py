@@ -181,7 +181,7 @@ class DataTests(unittest.TestCase):
         row = re.search(r"^themes\s+(.*)$", tuning, re.M).group(1).split()
         self.assertEqual(dict(zip(row[0::2], row[1::2])), {k: "1" for k in ALL})
         self.assertRegex(tuning, r"(?m)^uniques\s+chance 10 max 2 every 3$")
-        self.assertRegex(tuning, r"(?m)^version 13$")
+        self.assertRegex(tuning, r"(?m)^version 14$")
 
     def test_each_new_theme_looks_like_itself_at_every_level(self) -> None:
         levels = mob_levels()

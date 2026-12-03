@@ -24,6 +24,10 @@
 #define DUNGEON_MAX_RUNS        125
 #define DUNGEON_MAX_FLOORS      5
 #define DUNGEON_MAX_PARTY       4
+/* Dec 2026: a run's vault level, below a floor's side passage, is floor
+   index DUNGEON_MAX_FLOORS: the slot's last DLAYOUT_BONUS_ROOMS vnums. */
+#define DUNGEON_BONUS_FLOOR     DUNGEON_MAX_FLOORS
+#define DUNGEON_FLOOR_SLOTS     ( DUNGEON_MAX_FLOORS + 1 )
 
 #define DUNGEON_AREA_FILE       "dungeon.are"
 #define ROOM_VNUM_DUNGEON_HALL  39800
@@ -63,6 +67,9 @@ bool  dungeon_vault_lock     ( const ROOM_INDEX_DATA *room, const EXIT_DATA *pex
 /* A vault key opens only the run that made it (has_key). */
 bool  dungeon_key_fits       ( const OBJ_DATA *key, const ROOM_INDEX_DATA *room );
 bool  dungeon_award_kill     ( CHAR_DATA *gch, CHAR_DATA *victim, int members );
+/* Dec 2026: SEARCH (no argument, or ROOM/WALLS/HERE) in a run's room looks
+   for a secret room's hidden way (do_search); true when it answered. */
+bool  dungeon_search         ( CHAR_DATA *ch, const char *arg );
 void  dungeon_death          ( CHAR_DATA *victim, CHAR_DATA *killer ); /* raw_kill */
 void  dungeon_login          ( CHAR_DATA *ch );
 
