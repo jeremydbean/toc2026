@@ -59723,3 +59723,9 @@
 1796339203	cmd	Astarte	51	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796339207	cmd	Astarte	51	40000	dungeon.are	standing	100	7	-	dungeon	start	Found for you: a Sound ring. // Not an upgrade: -4% toughness over the Ring of Real Heroism. // Found for you: a Sturdy mantle.	-	+
 1796339210	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	north		A gallery of jade masks //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1796339214	cmd	Astarte	51	40001	dungeon.are	fighting	99	0	fight	look		A gallery of jade masks //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1796339218	got	Astarte	51	40001	dungeon.are	725	Gauntlets of Bravery	armor	46	9500000	get	the floor
+1796339218	cmd	Astarte	51	40001	dungeon.are	fighting	100	0	fight	get	all	You get Gauntlets of Bravery.	-	-
+1796339220	coin	Astarte	51	40001	dungeon.are	+1	loot	autogold	corpse of A towering, black scaled demon	1206626813
+1796339220	laid	-	0	0	-	943	component	69	a basilisks tongue	15211	campus.are	scatter
+1796339222	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	compare	gau	A) Gauntlets of Bravery (level 46) -- can't use: made for another side // B) nothing -- the slot is empty // Slot: hands.  Your damage comes from weapons.	-	+

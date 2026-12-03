@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796339207
+LogO 1796339220
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,17 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 659944
+Plyd 659957
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
+SkillDamage 0 1 51
+MeleeRatio 791 1
 Scro 22
 Room 39800
 Dungeon 3 1796340407 0 0 0
+DRenown 0 0 0 0 0 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 0 1 20 0 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 112
+NewCopp 113
 NewSilv 67
 BankCP 0
 IntTime 1796272891
@@ -67,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 2
+AchKills 3
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -106,7 +109,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796339207
+LastOut  1796339220
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1790843341
@@ -119,7 +122,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 90
 QuestStrk 2
-Exp  113672
+Exp  113699
 Act  131272
 AfBy 3678908
 AfBy2 4106
@@ -153,12 +156,12 @@ Pos  8
 Tutorial 0 8
 Save  -15
 Alig  -950
-Hit   64
-Dam   46
-ACs -157 -155 -170 -106
+Hit   61
+Dam   42
+ACs -147 -147 -161 -105
 Wimp  150
 Attr 20 16 18 18 19
-AMod 25 3 -1 12 -1
+AMod 22 3 -1 10 -1
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -225,37 +228,37 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'giant strength'  37   7  15   1          0          0
-AffD 'divine protection'  30   7   0   0          0       4096
-AffD 'fire shield'  47   7   0   0          0          8
-AffD 'protection evil'  41   7   0   0       8192          0
-AffD 'pass door'  44   7   0   0    1048576          0
-AffD 'fly'  47   7   0   0     524288          0
-AffD 'haste'  34   7   4   2    2097152          0
-AffD 'sanctuary'  34   7   0   0        128          0
-AffD 'power gloves'  34   7  14  19          0          0
-AffD 'detect evil'  46   7   0   0          4          0
-AffD 'detect good'  43   7   0   0          0          2
-AffD 'detect magic'  43   7   0   0         16          0
-AffD 'detect hidden'  42   7   0   0         32          0
-AffD 'detect invis'  37   7   0   0          8          0
-AffD 'major globe'  44   7 -131  17          0          0
-AffD 'frenzy'  38   7 110  17          0          0
-AffD 'frenzy'  44   7  11  19          0          0
-AffD 'frenzy'  44   7  11  18          0          0
-AffD 'giant strength'  23   7   4   1          0          0
-AffD 'divine protection'  24   7   0   0          0       4096
-AffD 'fire shield'  45   7   0   0          0          8
-AffD 'protection evil'  40   7   0   0       8192          0
-AffD 'pass door'  48   7   0   0    1048576          0
-AffD 'fly'  48   7   0   0     524288          0
-AffD 'haste'  46   7   4   2    2097152          0
-AffD 'sanctuary'   0   7   0   0        128          0
-AffD 'stone skin'   0   7 -40  17          0          0
-AffD 'shield'  34   7 -20  17          0          0
-AffD 'bless'   0   7  -8  24          0          0
-AffD 'bless'   0   7   8  18          0          0
-AffD 'armor'   0   7 -20  17          0          0
+AffD 'giant strength'  36   6  15   1          0          0
+AffD 'divine protection'  30   6   0   0          0       4096
+AffD 'fire shield'  47   6   0   0          0          8
+AffD 'protection evil'  40   6   0   0       8192          0
+AffD 'pass door'  44   6   0   0    1048576          0
+AffD 'fly'  47   6   0   0     524288          0
+AffD 'haste'  34   6   4   2    2097152          0
+AffD 'sanctuary'  33   6   0   0        128          0
+AffD 'power gloves'  34   6  14  19          0          0
+AffD 'detect evil'  46   6   0   0          4          0
+AffD 'detect good'  43   6   0   0          0          2
+AffD 'detect magic'  43   6   0   0         16          0
+AffD 'detect hidden'  42   6   0   0         32          0
+AffD 'detect invis'  37   6   0   0          8          0
+AffD 'major globe'  44   6 -131  17          0          0
+AffD 'frenzy'  38   6 110  17          0          0
+AffD 'frenzy'  43   6  11  19          0          0
+AffD 'frenzy'  44   6  11  18          0          0
+AffD 'giant strength'  23   6   4   1          0          0
+AffD 'divine protection'  23   6   0   0          0       4096
+AffD 'fire shield'  45   6   0   0          0          8
+AffD 'protection evil'  40   6   0   0       8192          0
+AffD 'pass door'  48   6   0   0    1048576          0
+AffD 'fly'  48   6   0   0     524288          0
+AffD 'haste'  46   6   4   2    2097152          0
+AffD 'sanctuary'   0   6   0   0        128          0
+AffD 'stone skin'   0   6 -40  17          0          0
+AffD 'shield'  34   6 -20  17          0          0
+AffD 'bless'   0   6  -8  24          0          0
+AffD 'bless'   0   6   8  18          0          0
+AffD 'armor'   0   6 -20  17          0          0
 End
 
 #O
@@ -763,16 +766,6 @@ Repd 0
 End
 
 #O
-Vnum 725
-Nest 0
-Wear 9
-Lev  46
-Cost 9500000
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 28112
 Nest 0
 Wear 17
@@ -896,6 +889,16 @@ Nest 0
 Wear 16
 Lev  50
 Cost 90000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 725
+Nest 0
+Wear -1
+Lev  46
+Cost 9500000
 Cond 100
 Repd 0
 End
