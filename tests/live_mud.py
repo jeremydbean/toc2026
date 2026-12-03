@@ -555,6 +555,7 @@ class LiveMud:
                 # world starts closed, with the shipped defaults.
                 "dungeon_switch.txt", "dungeon_switch.txt.tmp",
                 "dungeon_runs.txt", "dungeon_runs.txt.tmp",
+                "dungeon_autotune.txt", "dungeon_autotune.txt.tmp",
                 "tuning.live.dat", "tuning.live.dat.tmp"))
         for name in ("player", "gods", "heroes", "corpse", "backups", "log"):
             (self.root / name).mkdir()

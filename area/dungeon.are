@@ -88,6 +88,7 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon tune set <key> <field> <value>   an experiment, not saved
         dungeon tune save           the experiment to tuning.live.dat
         dungeon tune reset [key]    clear the overrides, or one key
+        dungeon autotune [on|off|status]   the nightly auto-balancer
         dungeon start test [hard] [level]  a run for you alone, switch or not
         dungeon theme [name]        the themes and their looks, or the next
                                     run's theme (one run)
@@ -116,6 +117,17 @@ differ.  Both are checked whole at boot and at RELOAD; a bad file is
 refused and the old table kept.  Every run is stamped with the hash of
 the table it ran under, and runs already going keep their table.
 TUNE SET changes one field of a key, or a whole key's values, in memory.
+
+The auto-balancer (AUTOTUNE, trust 65 to switch) starts OFF and stays as
+set across reboots (area/dungeon_autotune.txt).  While ON, a nightly run
+on the host may move xp.run.levels, xp.run.hero, role.hp, role.dmg and
+the rare/epic/legendary weights of loot.trash, tier.mini and tier.boss:
+at most 5% a night, inside fixed limits, only when a measure with 30
+runs under the tuning in force is off its target.  It writes only
+tuning.live.dat, checked as RELOAD checks it; the game loads it at the
+next tick (or RELOAD) and names each change and its reason on WIZINFO.
+It never loads over an unsaved TUNE experiment.  STATUS shows its last
+change; TUNE RESET <key> undoes one.
 
 A crash or reboot closes the runs that were open as reason=crash at the
 next boot; their players wake in the hall with their cooldown refunded.

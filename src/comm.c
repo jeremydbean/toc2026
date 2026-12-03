@@ -75,6 +75,7 @@
 #include "db.h"
 #include "dnsasync.h"
 #include "dungeon.h"
+#include "dungeon_autotune.h"
 
 #ifndef NI_MAXHOST
 #define NI_MAXHOST 1025
@@ -508,6 +509,12 @@ int main( int argc, char **argv )
 	perror( NULL_FILE );
 	exit( 1 );
     }
+
+    /* Phase 4: tools/dungeon_report.py --autotune checks a proposed
+       tuning.live.dat with the game's own rules before writing it
+       (dungeon_autotune.c). Nothing is booted. */
+    if ( argc == 4 && !strcmp( argv[1], "--dungeon-tune-check" ) )
+        exit( dungeon_tune_check_files( argv[2], argv[3] ) ? 0 : 1 );
 
     /*
      * Get the port number.

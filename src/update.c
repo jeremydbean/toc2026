@@ -39,6 +39,7 @@
 #include "interp.h"
 #include "testclock.h"
 #include "dungeon.h"
+#include "dungeon_autotune.h"
 #pragma GCC diagnostic ignored "-Wmissing-braces"
 #pragma GCC diagnostic ignored "-Wmisleading-indentation"
 #pragma GCC diagnostic ignored "-Wdangling-else"
@@ -3545,6 +3546,7 @@ void update_tick( void )
     obj_update	( );
     room_aff_update ( );
     dungeon_update ( );     /* collapses, freed floors, limits (dungeon.c) */
+    dungeon_autotune_update ( );    /* the auto-balancer's pickup (dungeon_autotune.c) */
     playlog_phase_enter( "component_update" );
     component_update ( );
 //  update_relics   ();  REMOVERELIC

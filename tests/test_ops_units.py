@@ -68,7 +68,8 @@ UNITS = ["toc-state-sync.service", "toc-state-sync.timer", "toc-state-sync.path"
          "toc-state-sync-check.timer", "toc-game-recovery.service", "toc-game-recovery.timer",
          "toc-auto-deploy.service", "toc-auto-deploy.timer", "toc-host-action.service",
          "toc-host-action.path",
-         "toc-heartbeat.service", "toc-heartbeat.timer"]
+         "toc-heartbeat.service", "toc-heartbeat.timer",
+         "toc-dungeon-autotune.service", "toc-dungeon-autotune.timer"]
 
 
 class FakeHost:

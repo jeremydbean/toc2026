@@ -101,6 +101,7 @@ set(SRC_FILES
     src/dungeon_map.c
     src/dungeon_portal.c
     src/dungeon_gmcp.c
+    src/dungeon_autotune.c
     src/fate.c
     src/lfg.c
     src/abilities.c

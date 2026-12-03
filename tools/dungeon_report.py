@@ -24,15 +24,34 @@ Commands:
             whether +40% HP / +25% damage is right
   run N     one run's file summed up
 
+--autotune [--dry-run] [--root DIR] [--merc PATH]
+          the nightly auto-balancer (phase 4; toc-dungeon-autotune.timer).
+          Does nothing at all while area/dungeon_autotune.txt is not "on"
+          (DUNGEON AUTOTUNE ON|OFF in the game; OFF by default). Otherwise
+          it measures the runs played under the tuning in force and moves
+          only the keys in AUTOTUNE_LIMITS toward their targets: at most 5%
+          a night, never outside those limits, and only for a measure with
+          30 runs or more behind it that is outside its band. The result
+          is checked by the game's own rules (merc --dungeon-tune-check)
+          and written, atomically, to area/dungeon/tuning.live.dat only --
+          never tuning.dat -- with a "# autotune-why" line a change, then
+          an `autotune` row goes to log/dungeons.tsv. The game reloads it
+          at its next tick and names each change on WIZINFO. --dry-run
+          prints the proposal and writes nothing, switch or not. Exit 0
+          (done, or nothing to do), 2 (refused by the game's check), 3
+          (cannot write), 4 (no game binary to check with).
+
 Players appear by serial only; nothing here names anyone.
 """
 from __future__ import annotations
 
 import argparse
 import math
+import os
 import statistics
 import subprocess
 import sys
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -372,11 +391,363 @@ def cmd_fetch(args, summary, runs) -> int:
     return 0
 
 
+# ------------------------------------------------------------- autotune
+# Phase 4 (wiki/dungeon-design.md, section 9, "A nightly auto-balancer").
+
+AUTOTUNE_MIN_RUNS = 30      # runs under the tuning in force behind a measure
+AUTOTUNE_STEP = 0.05        # at most 5% of a value a night
+AUTOTUNE_SWITCH = "area/dungeon_autotune.txt"
+AUTOTUNE_DEFAULTS = "area/dungeon/tuning.dat"
+AUTOTUNE_OVERRIDES = "area/dungeon/tuning.live.dat"
+# The only fields it may move, and the absolute range each stays inside.
+AUTOTUNE_LIMITS = {
+    ("xp.run.levels", "normal"): (3.5, 4.95), ("xp.run.levels", "hard"): (3.5, 4.95),
+    ("xp.run.hero", "normal"): (5000, 10000), ("xp.run.hero", "hard"): (6000, 12000),
+    ("role.hp", "trash"): (0.5, 1.2), ("role.hp", "boss"): (4, 8),
+    ("role.dmg", "trash"): (0.7, 1.3), ("role.dmg", "mini"): (0.9, 1.7),
+    ("role.dmg", "boss"): (1.0, 2.0),
+    ("loot.trash", "rare"): (2, 4.5), ("loot.trash", "epic"): (0.3, 0.8),
+    ("tier.mini", "rare"): (5, 11), ("tier.mini", "epic"): (1, 2.5),
+    ("tier.mini", "legendary"): (0.1, 0.5),
+    ("tier.boss", "rare"): (18, 34), ("tier.boss", "epic"): (3, 8),
+    ("tier.boss", "legendary"): (2, 6),
+}
+BOSS_ROUNDS = (8, 30)
+FLOOR_SECS = 90 * 60 / 4 * 0.6          # a floor's share of a run's usual hour
+LOOT_A_RUN = {3: 1.4, 4: 0.28, 5: 0.07}  # rare, epic, legendary a member a run
+COUNTED_ENDS = ("boss", "wipe", "empty", "limit")   # not staff CLOSE, not crash
+
+
+def tuning_read(path: Path) -> tuple[str, dict[str, list[str]]]:
+    """(version, key -> words) as dtune_parse reads it; ({}, "0") if none."""
+    version, rows = "0", {}
+    if not path.exists():
+        return version, rows
+    for line in path.read_text(encoding="latin-1").splitlines():
+        words = line.split("#", 1)[0].split()
+        if len(words) < 2:
+            continue
+        if words[0] == "version":
+            version = words[1]
+        else:
+            rows[words[0]] = words[1:]
+    return version, rows
+
+
+def tune_field(words: list[str], field: str) -> int | None:
+    """The index of a named field's (first) value in a row's words."""
+    for i in range(len(words) - 1):
+        if words[i] == field:
+            try:
+                float(words[i + 1])
+            except ValueError:
+                return None
+            return i + 1
+    return None
+
+
+def tune_number(x: float) -> str:
+    return str(int(x)) if x == int(x) else f"{x:.3f}".rstrip("0").rstrip(".")
+
+
+def autotune_measures(summary, runs, dver: str, over: str, effective: dict) -> list[dict]:
+    """Each measure: name, n, value, band, the factor that would bring it
+    to target, and the fields it moves (empty: reported only)."""
+    ends = [r for r in ended(summary)
+            if r.get("tuning", "").partition("/")[0] == dver
+            and r.get("overrides", "").partition("/")[0] == over
+            and r.get("reason") in COUNTED_ENDS]
+    out = [{"name": "runs under the tuning in force", "n": len(ends), "value": len(ends),
+            "fields": []}]
+    if not ends:
+        return out
+    boss = [r for r in ends if r.get("reason") == "boss"]
+    out.append({"name": "clear rate", "n": len(ends), "value": len(boss) / len(ends),
+                "fields": []})
+    secs = sum(int(r.get("secs", "0") or 0) for r in ends)
+    if secs > 0:
+        out.append({"name": "quest points an hour", "n": len(ends), "fields": [],
+                    "value": sum(int(r.get("qp", "0") or 0) for r in ends) * 3600 / secs})
+        out.append({"name": "experience an hour", "n": len(ends), "fields": [],
+                    "value": sum(int(r.get("xp", "0") or 0) for r in ends) * 3600 / secs})
+
+    def aim(key, field, fallback):
+        words = effective["defaults"].get(key, [])
+        at = tune_field(words, field)
+        return float(words[at]) if at is not None else fallback
+
+    for mode in ("normal", "hard"):
+        # Levels a run, below 50, finished runs.
+        per = []
+        for r in boss:
+            if r.get("mode") != mode:
+                continue
+            gains = [m["levels"] for m in end_party(r.get("party", "")) if m["start"] < 50]
+            if gains:
+                per.append(statistics.mean(gains))
+        if per:
+            v, target = statistics.mean(per), aim("xp.run.levels", mode, 4.6)
+            lo, hi = LEVELS_A_RUN
+            out.append({"name": f"levels a run ({mode})", "n": len(per), "value": v,
+                        "band": (lo, hi), "factor": target / v if v > 0 else 1 + AUTOTUNE_STEP,
+                        "fields": [("xp.run.levels", mode)]})
+        # Hero XP a run, finished runs, from the run files.
+        per = []
+        for r in boss:
+            rows = runs.get(r["_run"])
+            if r.get("mode") != mode or rows is None:
+                continue
+            heroes = [m["serial"] for m in end_party(r.get("party", ""))
+                      if m["start"] >= HERO_LEVEL]
+            for serial in heroes:
+                per.append(sum(int(x.get("xp", "0") or 0) for x in rows
+                               if x["_kind"] == "xp" and x.get("member") == serial))
+        if per:
+            v, target = statistics.mean(per), aim("xp.run.hero", mode, HERO_XP)
+            out.append({"name": f"hero XP a run ({mode})", "n": len(per), "value": v,
+                        "band": (target * (1 - HERO_XP_SLACK), target * (1 + HERO_XP_SLACK)),
+                        "factor": target / v if v > 0 else 1 + AUTOTUNE_STEP,
+                        "fields": [("xp.run.hero", mode)]})
+    # Deaths a run and wipes: only ever eased.
+    deaths = sum(sum(1 for m in end_party(r.get("party", "")) if m["died"]) for r in ends)
+    wipes = sum(1 for r in ends if r.get("reason") == "wipe")
+    d, w = deaths / len(ends), wipes / len(ends)
+    factor = 1.0
+    if d > DEATHS_A_RUN:
+        factor = min(factor, DEATHS_A_RUN / d)
+    if w > WIPE_SHARE:
+        factor = min(factor, WIPE_SHARE / w)
+    out.append({"name": f"deaths a run (wipes {100 * w:.0f}%)", "n": len(ends), "value": d,
+                "band": (0.0, DEATHS_A_RUN), "out": factor < 1.0,
+                "target": f"at most {DEATHS_A_RUN} a run and {int(WIPE_SHARE * 100)}% wipes",
+                "factor": factor,
+                "fields": [("role.dmg", "trash"), ("role.dmg", "mini"), ("role.dmg", "boss")]})
+    # Boss fight length: the boss's kill row's rounds= (when logged).
+    rounds = [int(x["rounds"]) for r in boss for x in runs.get(r["_run"], [])
+              if x["_kind"] == "kill" and x.get("role") == "boss"
+              and x.get("rounds", "").isdigit()]
+    if rounds:
+        v = statistics.median(rounds)
+        lo, hi = BOSS_ROUNDS
+        out.append({"name": "boss fight rounds", "n": len(rounds), "value": v, "band": (lo, hi),
+                    "factor": (hi if v > hi else lo) / v if v > 0 else 1.0,
+                    "fields": [("role.hp", "boss")]})
+    # Floor time against its share of the limit.
+    floor_secs, counted = [], 0
+    for r in ends:
+        got = [int(x.get("secs", "0") or 0) for x in runs.get(r["_run"], [])
+               if x["_kind"] == "floor" and int(x.get("secs", "0") or 0) > 0]
+        if got:
+            counted += 1
+            floor_secs += got
+    if floor_secs:
+        v = statistics.median(floor_secs)
+        lo, hi = 0.5 * FLOOR_SECS, 1.5 * FLOOR_SECS
+        out.append({"name": "floor seconds", "n": counted, "value": v, "band": (lo, hi),
+                    "factor": (hi if v > hi else lo) / v if v > 0 else 1.0,
+                    "fields": [("role.hp", "trash")]})
+    # Rare, epic and legendary drops a member a run (Normal runs with files).
+    normal = [r for r in ends if r.get("mode") == "normal" and r["_run"] in runs]
+    members_runs = sum(len(end_party(r.get("party", ""))) for r in normal)
+    if normal and members_runs:
+        for q, rate in LOOT_A_RUN.items():
+            count = sum(1 for r in normal for x in runs[r["_run"]]
+                        if x["_kind"] == "loot" and x.get("quality") == str(q))
+            expected = rate * members_runs
+            sd = math.sqrt(expected) or 1.0
+            out.append({"name": f"{QUALITY_NAMES[q]} drops a member a run", "n": len(normal),
+                        "value": count / members_runs,
+                        "band": (rate - 3 * sd / members_runs, rate + 3 * sd / members_runs),
+                        "factor": expected / count if count else 1 + AUTOTUNE_STEP,
+                        "fields": [(k, QUALITY_NAMES[q]) for k in ("loot.trash", "tier.mini",
+                                                                    "tier.boss")]})
+    return out
+
+
+def measure_out(m: dict) -> bool:
+    if "out" in m:
+        return m["out"]
+    lo, hi = m["band"]
+    return not lo <= m["value"] <= hi
+
+
+def autotune_propose(measures, effective: dict) -> tuple[dict, list[str], list[str]]:
+    """(key -> new words, reasons, notes) for the measures out of band."""
+    rows = {k: list(v) for k, v in effective["rows"].items()}
+    changed, reasons, notes = {}, [], []
+    for m in measures:
+        if not m.get("fields") or "band" not in m:
+            continue
+        lo, hi = m["band"]
+        if not measure_out(m):
+            continue
+        if m["n"] < AUTOTUNE_MIN_RUNS:
+            notes.append(f"{m['name']}: {m['value']:.3g} is outside its band but has only "
+                         f"{m['n']} runs (needs {AUTOTUNE_MIN_RUNS}); left alone")
+            continue
+        factor = min(max(m["factor"], 1 - AUTOTUNE_STEP), 1 + AUTOTUNE_STEP)
+        moves = []
+        for key, field in m["fields"]:
+            if (key, field) not in AUTOTUNE_LIMITS or key not in effective["defaults"]:
+                continue
+            words = rows.get(key)
+            at = tune_field(words or [], field)
+            if at is None:
+                continue
+            old = float(words[at])
+            flo, fhi = AUTOTUNE_LIMITS[(key, field)]
+            if old == 0:
+                continue
+            if not flo <= old <= fhi:
+                notes.append(f"{key} {field} {words[at]} is outside the balancer's limits "
+                             f"{tune_number(flo)}-{tune_number(fhi)}; left to staff")
+                continue
+            new = min(max(old * factor, flo), fhi)
+            # Rounded toward the old value, so never past 5%.
+            scale = 1 if key == "xp.run.hero" else 1000
+            new = (math.floor(new * scale) if new > old else math.ceil(new * scale)) / scale
+            if tune_number(new) == tune_number(old) or abs(new - old) > AUTOTUNE_STEP * old + 1e-9:
+                continue
+            moves.append(f"{field} {words[at]} -> {tune_number(new)}")
+            words[at] = tune_number(new)
+            changed[key] = words
+        if moves:
+            reasons.append(f"{m['fields'][0][0]} " + ", ".join(moves) +
+                           f": {m['name']} {m['value']:.3g}, target "
+                           + m.get("target", f"{tune_number(round(lo, 3))}-"
+                                             f"{tune_number(round(hi, 3))}")
+                           + f", over {m['n']} runs")
+    return changed, reasons, notes
+
+
+def autotune_text(over_version: str, over_rows: dict, changed: dict, reasons: list[str],
+                  stamp: int) -> str:
+    try:
+        was = int(over_version)
+    except ValueError:
+        was = 0
+    version = was + 1 if 0 < was < 2**31 - 2 else 1
+    rows = dict(over_rows)
+    rows.update(changed)
+    lines = ["# The host's live overrides of tuning.dat (DUNGEON TUNE SAVE, or the auto-balancer).",
+             "# Only the keys that differ; backed up by toc-state-sync, never",
+             "# touched by a deploy. Promote a proven change to tuning.dat.",
+             f"# autotune {stamp} ({time.strftime('%Y-%m-%d %H:%M', time.gmtime(stamp))} UTC), "
+             f"from overrides version {over_version}"]
+    lines += [f"# autotune-why {r}" for r in reasons]
+    lines.append(f"version {version}")
+    lines += [" ".join([k] + v) for k, v in rows.items()]
+    return "\n".join(lines) + "\n"
+
+
+def autotune_check(merc: Path, defaults: Path, text: str) -> tuple[bool, str]:
+    """The game's own parser and validator (merc --dungeon-tune-check),
+    reading the proposal on its standard input: nothing is written."""
+    try:
+        done = subprocess.run([str(merc), "--dungeon-tune-check", str(defaults), "/dev/stdin"],
+                              input=text.encode("latin-1"), capture_output=True, timeout=60)
+    except (OSError, subprocess.TimeoutExpired) as e:
+        return False, f"the check could not run: {e}"
+    said = (done.stdout + done.stderr).decode("latin-1", "replace").strip()
+    return done.returncode == 0 and said.startswith("ok "), said
+
+
+def autotune_log(root: Path, fields: str) -> None:
+    row = f"{int(time.time())}\tautotune\trun=0\t{fields}\n"
+    try:
+        with open(root / "log" / "dungeons.tsv", "a", encoding="latin-1") as f:
+            f.write(row[:2000])
+    except OSError as e:
+        print(f"autotune: could not log to log/dungeons.tsv: {e}", file=sys.stderr)
+
+
+def cmd_autotune(args) -> int:
+    root = Path(args.root)
+    switch = root / AUTOTUNE_SWITCH
+    # As the game reads it (dungeon_autotune.c, at_load): "on" first, alone.
+    text = switch.read_text(encoding="latin-1") if switch.exists() else ""
+    on = text.startswith("on") and text[2:3] in ("", " ", "\r", "\n")
+    if not on and not args.dry_run:
+        print("The dungeon auto-balancer is OFF (DUNGEON AUTOTUNE ON in the game); nothing done.")
+        return 0
+    defaults_path, live = root / AUTOTUNE_DEFAULTS, root / AUTOTUNE_OVERRIDES
+    merc = Path(args.merc) if args.merc else root / "merc"
+    if not (merc.is_file() and os.access(merc, os.X_OK)):
+        print(f"autotune: no game binary at {merc} to check a change with; nothing done.",
+              file=sys.stderr)
+        return 4
+    if not args.dry_run and not (os.access(live.parent, os.W_OK)
+                                 and (not live.exists() or os.access(live, os.W_OK))):
+        print(f"autotune: cannot write {live}; nothing done.", file=sys.stderr)
+        return 3
+    dver, defaults = tuning_read(defaults_path)
+    over, over_rows = tuning_read(live)
+    rows = dict(defaults)
+    rows.update({k: v for k, v in over_rows.items() if k in defaults})
+    effective = {"defaults": defaults, "rows": rows}
+    summary = read_summary(root / "log" / "dungeons.tsv")
+    runs = read_runs(root / "log" / "dungeons")
+    measures = autotune_measures(summary, runs, dver, over, effective)
+    print(f"Dungeon auto-balancer: {'ON' if on else 'OFF'}{' (dry run)' if args.dry_run else ''}; "
+          f"tuning.dat version {dver}, tuning.live.dat version {over}.")
+    for m in measures:
+        where = "" if "band" not in m else (" (OUT of band)" if measure_out(m) else " (in band)")
+        print(f"  {m['name']:44} {m['value']:10.3f}  over {m['n']} runs{where}")
+    changed, reasons, notes = autotune_propose(measures, effective)
+    for n in notes:
+        print("  note:", n)
+    if not changed:
+        print("Nothing to move: every measure is in its band or has too few runs.")
+        if not args.dry_run:
+            autotune_log(root, f"result=hold runs={measures[0]['n']} overrides={over}")
+        return 0
+    stamp = int(time.time())
+    text = autotune_text(over, over_rows, changed, reasons, stamp)
+    for r in reasons:
+        print("  move:", r)
+    ok, said = autotune_check(merc, defaults_path, text)
+    if not ok:
+        print(f"autotune: the game's check refused the proposal: {said}", file=sys.stderr)
+        if not args.dry_run:
+            autotune_log(root, f"result=refused why={said.replace(chr(9), ' ')[:300]}")
+        return 2
+    if args.dry_run:
+        print("Dry run: tuning.live.dat would be --\n" + text, end="")
+        return 0
+    tmp = live.with_name(live.name + ".autotune.tmp")
+    try:
+        with open(tmp, "w", encoding="latin-1") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, live)
+    except OSError as e:
+        try:
+            tmp.unlink()
+        except OSError:
+            pass
+        print(f"autotune: cannot write {live}: {e}; nothing done.", file=sys.stderr)
+        return 3
+    new_version = text.split("\nversion ", 1)[1].split("\n", 1)[0]
+    autotune_log(root, f"result=changed stamp={stamp} overrides={over}>{new_version} "
+                       f"keys={','.join(changed)} why=" + " | ".join(reasons))
+    print(f"Wrote {live} version {new_version}; the game loads it at its next tick.")
+    return 0
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--dir", default="dungeon-logs",
                         help="holds dungeons.tsv and dungeons/ (the game's log/ works)")
-    sub = parser.add_subparsers(dest="command", required=True)
+    parser.add_argument("--autotune", action="store_true",
+                        help="the nightly auto-balancer (phase 4): see the module notes")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="with --autotune: print the proposal, write nothing")
+    parser.add_argument("--root", default=str(Path(__file__).resolve().parents[1]),
+                        help="with --autotune: the game's tree (area/ and log/)")
+    parser.add_argument("--merc", default=None,
+                        help="with --autotune: the game binary that checks (ROOT/merc)")
+    sub = parser.add_subparsers(dest="command")
     sub.add_parser("fetch")
     sub.add_parser("summary")
     fl = sub.add_parser("flags")
@@ -386,6 +757,10 @@ def main(argv=None) -> int:
     one = sub.add_parser("run")
     one.add_argument("number", type=int)
     args = parser.parse_args(argv)
+    if args.autotune:
+        return cmd_autotune(args)
+    if args.command is None:
+        parser.error("a command, or --autotune")
     folder = Path(args.dir)
     if args.command == "fetch":
         return cmd_fetch(args, [], {})

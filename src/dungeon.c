@@ -45,6 +45,7 @@
 #include "dungeon_loot.h"   /* wave B: loot and gems */
 #include "dungeon_map.h"    /* phase 3a: maps (the hook block at the end) */
 #include "dungeon_portal.h" /* phase 3b: the town portal, the Oracle (hooks at the end) */
+#include "dungeon_autotune.h" /* phase 4: the auto-balancer (its hook below RELOAD) */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -722,6 +723,20 @@ static bool dungeon_tuning_load( CHAR_DATA *ch, char *why, size_t whysz )
     snprintf( why, whysz, "version %s, hash %08x; changed: %.900s", tune_version, tune_hash,
               changed[0] != '\0' ? changed : "nothing" );
     return true;
+}
+
+/* ======================== phase 4 hook: the auto-balancer's pickup */
+/* dungeon_autotune.c reloads a tuning.live.dat the nightly tool wrote as
+   RELOAD does: 1 loaded, 0 refused (the old table kept), -1 held while an
+   unsaved TUNE experiment is in force, which a reload would drop. */
+int dungeon_tuning_autoload( char *why, size_t whysz )
+{
+    if ( tune_experiment > 0 )
+    {
+        snprintf( why, whysz, "an unsaved TUNE experiment is in force" );
+        return -1;
+    }
+    return dungeon_tuning_load( NULL, why, whysz ) ? 1 : 0;
 }
 
 /* Writes `table` as the overrides file, its version one past the one in
@@ -3840,6 +3855,7 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
             send_to_char( buf, ch );
             snprintf( buf, sizeof(buf), "Dungeon tuning reloaded by %s: %.300s.", ch->name, why );
             wizinfo( buf, LEVEL_IMMORTAL );
+            dungeon_autotune_reloaded( ch );    /* phase 4: the balancer's reasons */
         }
         else
         {
@@ -3852,6 +3868,9 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
     }
     else if ( !str_cmp( arg, "tune" ) )
         dungeon_tune( ch, argument );
+    /* Phase 4: the nightly auto-balancer's switch (dungeon_autotune.c). */
+    else if ( !str_cmp( arg, "autotune" ) )
+        dungeon_autotune_command( ch, argument );
     /* Wave B: LOOT and GEM make pieces and gems, LOOT CHECK and LOOT
        SCORE check the ceilings (dungeon_loot.c). */
     else if ( get_trust( ch ) >= L5 && dungeon_loot_staff( ch, arg, argument ) )

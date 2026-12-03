@@ -312,6 +312,7 @@ deployable() {
         ':(exclude)area/ban.txt' ':(exclude)area/dpsboard.txt' \
         ':(exclude)area/dungeon/tuning.live.dat' \
         ':(exclude)area/dungeon_switch.txt' ':(exclude)area/dungeon_runs.txt' \
+        ':(exclude)area/dungeon_autotune.txt' \
         ':(exclude)area/built'
 }
 changed=$(deployable diff --name-only "$live" "$target")

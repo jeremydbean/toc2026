@@ -1,0 +1,26 @@
+[Unit]
+Description=Nudge the dungeons' live tuning toward its targets (does nothing while DUNGEON AUTOTUNE is OFF)
+Documentation=https://github.com/jeremydbean/toc2026/blob/main/wiki/dungeon-design.md
+After=toc-game.service
+
+[Service]
+Type=oneshot
+User=toc
+Group=toc
+WorkingDirectory=/srv/toc/current
+# The tool reads area/dungeon_autotune.txt first and exits at once unless it
+# says "on" (DUNGEON AUTOTUNE ON in the game; OFF when the file is missing).
+# When on, it writes only area/dungeon/tuning.live.dat (checked first by
+# merc --dungeon-tune-check) and one row of log/dungeons.tsv; the game loads
+# the file at its next tick. Exit 2 (the check refused), 3 (cannot write) or
+# 4 (no game binary) fail the unit and change nothing.
+ExecStart=/usr/bin/python3 /srv/toc/current/tools/dungeon_report.py --autotune --root /srv/toc/current
+Nice=19
+IOSchedulingClass=idle
+TimeoutStartSec=600
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/srv/toc/current/area/dungeon /srv/toc/current/log

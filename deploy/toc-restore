@@ -408,7 +408,8 @@ for u in toc-game.service toc-web.service \
          toc-game-recovery.service toc-game-recovery.timer \
          toc-auto-deploy.service toc-auto-deploy.timer \
          toc-host-action.service toc-host-action.path \
-         toc-heartbeat.service toc-heartbeat.timer; do
+         toc-heartbeat.service toc-heartbeat.timer \
+         toc-dungeon-autotune.service toc-dungeon-autotune.timer; do
     [ -f "$BUILD/deploy/windows-vm/$u" ] && install -m 0644 "$BUILD/deploy/windows-vm/$u" /etc/systemd/system/
 done
 for s in toc-deploy toc-state-sync toc-state-sync-check toc-game-recovery toc-auto-deploy \

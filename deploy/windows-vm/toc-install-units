@@ -39,7 +39,8 @@ toc-state-sync-check.service toc-state-sync-check.timer
 toc-game-recovery.service toc-game-recovery.timer
 toc-auto-deploy.service toc-auto-deploy.timer
 toc-host-action.service toc-host-action.path
-toc-heartbeat.service toc-heartbeat.timer"}
+toc-heartbeat.service toc-heartbeat.timer
+toc-dungeon-autotune.service toc-dungeon-autotune.timer"}
 
 # The first run on a host: what is installed already was put there by a
 # person or by toc-restore, and its enablement is theirs.

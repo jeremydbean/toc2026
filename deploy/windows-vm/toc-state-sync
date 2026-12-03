@@ -79,7 +79,9 @@ STATE_DIRS="player gods heroes log"
 # The dungeons' switch and open-run journal (dungeon.c) are state too: a
 # restore without them came back with the dungeons closed and a run that
 # was open never closed as a crash, so its members' wait was never
-# refunded (review, 2026-12-02). Never deployed over (toc-deploy's and
+# refunded (review, 2026-12-02). The auto-balancer's switch
+# (dungeon_autotune.c, phase 4: area/dungeon_autotune.txt, OFF when
+# missing) the same way. Never deployed over (toc-deploy's and
 # toc_sync_area.sh's runtime_txt, toc-auto-deploy, validate.yml,
 # scripts/ci/classify.py).
 STATE_FILES="area/notes.txt area/bugs.txt area/ideas.txt area/typos.txt
@@ -87,7 +89,8 @@ STATE_FILES="area/notes.txt area/bugs.txt area/ideas.txt area/typos.txt
              area/offense.txt area/relics.txt area/not.txt area/ban.txt
              area/dpsboard.txt area/custom.are
              area/dungeon/tuning.live.dat
-             area/dungeon_switch.txt area/dungeon_runs.txt"
+             area/dungeon_switch.txt area/dungeon_runs.txt
+             area/dungeon_autotune.txt"
 # The player report files. REPORTS CLEAR renames one aside as
 # <file>.<stamp> rather than deleting it, and those archives are the only
 # record of what players reported -- so they are saved too, and a report

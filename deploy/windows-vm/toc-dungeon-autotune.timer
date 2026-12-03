@@ -1,0 +1,13 @@
+[Unit]
+Description=Run the dungeon auto-balancer once a night
+
+[Timer]
+# Once a night, in the quiet hours. The service does nothing while the
+# game's DUNGEON AUTOTUNE switch is OFF, which is the default, so having
+# the timer enabled changes nothing until staff turn it on.
+OnCalendar=*-*-* 04:20:00
+RandomizedDelaySec=20min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
