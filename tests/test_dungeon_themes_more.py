@@ -263,6 +263,8 @@ class DataTests(unittest.TestCase):
         dungeon = src("dungeon.c")
         self.assertIn('#include "dungeon_unique.h"', dungeon)
         block = dungeon[dungeon.index("= five more themes: bosses and uniques */"):]
+        # Up to the next block (the layouts' and modifiers', Dec 2026), if any.
+        block = block.split("\n/* ============ ", 1)[0]
         self.assertLess(block.count("\n"), 260)
         marked = dungeon.count("five more themes")
         self.assertGreaterEqual(marked, 12)
