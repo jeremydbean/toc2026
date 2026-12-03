@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796339875
+LogO 1796339951
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 660612
+Plyd 660688
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 971 17 51
-MeleeRatio 1389 17
+SkillDamage 874 18 51
+MeleeRatio 1380 18
 Scro 22
 Room 39800
 Dungeon 3 1796340407 20790 50 0
 DRenown 4 4 0 20790 4 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 1 1 20 1 -
-HMV  2027 2068 567 567 910 910
+HMV  2015 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 139
+NewCopp 140
 NewSilv 200067
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 29
+AchKills 30
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -112,7 +112,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796339875
+LastOut  1796339951
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1790843341
@@ -125,7 +125,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 140
 QuestStrk 2
-Exp  115290
+Exp  115315
 Act  131288
 AfBy 512
 Comm 24576
@@ -1004,6 +1004,24 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine leggings common provenance~ Fine leggings, item level 51.
 Quality: common; made for a thief.
 Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339664000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name battleworn jerkin junk~
+ShD  a Battleworn jerkin~
+Desc A Battleworn jerkin lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe battleworn jerkin junk provenance~ a Battleworn jerkin, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 2 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339922000.
 ~
 End
 
