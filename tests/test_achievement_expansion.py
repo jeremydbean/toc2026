@@ -160,10 +160,11 @@ class CatalogTests(unittest.TestCase):
             if p.name != "achievements.c")
 
     def test_counts_capacity_and_keys(self) -> None:
-        self.assertEqual(len(self.rows), 464)
+        self.assertEqual(len(self.rows), 468)
         # 2b: +14, dungeons phase 2a: +9, five more themes: +5, renown: +4,
-        # Nightmare tiers and leaderboards: +4
-        self.assertEqual(len(self.new), 261)
+        # Nightmare tiers and leaderboards: +4,
+        # dungeon events: +4
+        self.assertEqual(len(self.new), 265)
         self.assertEqual(len(self.keys), len(set(self.keys)))
         merc = source("merc.h")
         self.assertGreaterEqual(int(re.search(r"#define MAX_ACHIEVEMENTS\s+(\d+)", merc).group(1)), 512)
@@ -178,7 +179,7 @@ class CatalogTests(unittest.TestCase):
         catalog = guide[guide.index("### Catalog"):guide.index("### Deferred candidates")]
         listed = re.findall(r"^\| `([a-z0-9-]+)` \|", catalog, re.MULTILINE)
         self.assertEqual(listed, [r["key"] for r in self.new])
-        self.assertIn("**464**", guide)
+        self.assertIn("**468**", guide)
         self.assertNotIn("uses 196", guide)
 
     def test_the_player_guide_counts_the_catalog(self) -> None:

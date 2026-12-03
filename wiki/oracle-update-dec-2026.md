@@ -389,10 +389,12 @@ herald walks Dresden telling newcomers the way (HELP DUNGEON HERALD).
   pickproof. A vault's chest holds coin worth about three kills and one roll
   of loot for each member.
 - Half the floors have a shrine. DUNGEON SHRINE blesses every member in the
-  room for 10 minutes: +2 hitroll plus 1 per 10 levels, +1 damroll plus 1 per
-  15 levels. Each shrine works once.
+  room for 10 minutes. Each shrine works once. Most bless (+2 hitroll plus 1
+  per 10 levels, +1 damroll plus 1 per 15 levels); others give speed,
+  protection, power or fortune (see the encounters and events section).
 - One or two trapped corridors a floor (stinking cloud, volcanic or shocker
-  effects) hurt whoever passes.
+  effects) hurt whoever passes. Other corridors may hide a one-time dart,
+  fire, pit or alarm trap.
 - WHERE shows others "in a dungeon (<name>, floor N)". Runs are named from
   their theme, such as the Sunken Crypt, the Sporewarren or Blackrook Hold.
 
@@ -802,6 +804,68 @@ whole on the Mudlet map; LOOK MAP or READ MAP draws the floor you stand on in
 text (in words with SCREENREADER on). It never leaves its run: it crumbles
 when you LEAVE, die there or QUIT, and the town portal leaves it behind.
 
+## Dungeons: champion packs, rare elites, patrols and ambushes
+
+Each floor rolls its own encounters when it is made (HELP DUNGEON EVENTS).
+
+- Champion packs (about one floor in three): three to five creatures of one
+  kind sharing one boss affix at half strength (Extra Strong, Stoneskin,
+  Fire Enchanted, Vampiric or Frenzied), with 1.5 times the hit points. Shown
+  in blue, [Champion] with colour off, "(champion)" with SCREENREADER. Each
+  has a 35% chance to drop a guardian's piece as well as its own drop.
+- Rare elites (about one floor in seven): a named leader such as "Vargath
+  the Flayer" with two or three affixes at three-quarter strength, three
+  times the hit points and a fifth more damage, and two to four followers.
+  Shown in yellow, [Elite] or "(elite)". It always drops a guardian's piece
+  and coin.
+- Patrols: two or three creatures walking the floor together, a step every
+  4 rounds; they stop to fight anyone they find.
+- Ambushes: up to two rooms a floor drop two to four creatures on whoever
+  walks in first, with a warning line. Once only; never the start, the
+  stair or the guardian's room.
+- Event creatures share the floor's experience like any creature: they add
+  finds and fights, not experience.
+- Achievements: Feeling Blue (be there when a champion pack's last falls),
+  Known by Name (a rare elite), Not a Chest (a mimic), Caught Red-Handed
+  (the treasure runner).
+
+## Dungeons: mimic chests, cursed chests, the treasure runner and the merchant
+
+- Old chests (about one floor in three): OPEN CHEST. A third are mimics: the
+  lid becomes a fanged maw and it fights; slain, it drops a vault's piece
+  for its killer and coin. A third are cursed: the lid stays shut and three
+  or four guardians rise; slay them all within 20 rounds and the chest
+  opens with a guardian's piece for each member in the room, or it crumbles.
+  The rest hold coin and an ordinary find.
+- The treasure runner (a hoard-runner, about one floor in twelve): once you
+  see it, it squeals and has 8 rounds before it dives into a crack and is
+  gone. Struck, it always bolts to another room; watched, it often does.
+  It never fights back, and nothing holds, dazes or lures it. Caught, its
+  sack bursts: coin worth about six kills and two guardian's pieces.
+- The wandering merchant (about one floor in eight) sells three or four
+  draughts and scrolls (healing, second wind, plain sight, iron skin) with
+  LIST and BUY, for gold. Nobody may harm him, and he leaves about five
+  minutes (100 rounds) after you first find him.
+
+## Dungeons: shrine blessings, corridor traps, lore books and challenge rooms
+
+- Shrines: DUNGEON SHRINE gives every member in the room one blessing for 10
+  minutes, chosen when the floor is made: bless (the commonest), speed
+  (haste), protection (armour), power (strength and damroll) or fortune
+  (coin on every kill, about one kill's worth more). Each shrine works once;
+  DUNGEON STATUS shows fortune's minutes left.
+- Corridor traps: a dart, fire or pit trap takes a tenth of your hit points
+  (a pit also stuns you a moment) and never takes you below 30%; an alarm
+  brings two creatures running. Each springs once. DETECT TRAPS shows one
+  where you stand or a step away, and you then step around it; SEARCH
+  <direction> may find and disarm it; knowing search or detect traps may
+  let you spot one as you walk in.
+- Lore books: READ BOOK for a page of the dungeon's own story.
+- Challenge rooms: a ring of runes. DUNGEON CHALLENGE calls five
+  challengers; slay them all within 30 rounds and a prize chest rises with
+  a vault's piece for each member in the room. Fail, and the runes go dark
+  for good.
+
 ## The dungeon herald
 
 The dungeon herald walks the streets of Dresden telling newcomers about the
@@ -841,7 +905,9 @@ earned it with the first five keeps it); a first Hard clear (20), ten Hard clear
 rare piece taken, a first epic and legendary, 5 and 25 epics, 5 legendaries,
 a legendary bound at level 20 or below, a first gem, a perfect or finer gem,
 a Devotan gem, a matched set of rare or better armour, every socket of a worn
-epic filled, and 50 stones made by COMBINE.
+epic filled, and 50 stones made by COMBINE. And for the encounters: Feeling
+Blue (a champion pack's last, 10), Known by Name (a rare elite, 10), Not a
+Chest (a mimic, 10) and Caught Red-Handed (the treasure runner, 15).
 
 Nightmare tiers and leaderboards: Waking Nightmare, Night Terrors and Dreamer
 of the Deep (beat Nightmare tier 1, 5 and 10 in time: 25, 50 and 75 points)

@@ -775,6 +775,13 @@ class OracleUpdateGuideTests(unittest.TestCase):
          ["REFORGE: rerolling a stat line on dungeon gear"]),
         ("what are the daily dungeon bounties?",
          ["Dungeon bounties: daily and weekly (BOUNTY)"]),
+        # The dungeons' encounters and events (Dec 2, 2026).
+        ("what is a champion pack in the dungeons?",
+         ["Dungeons: champion packs, rare elites, patrols and ambushes"]),
+        ("what happens if i open a mimic chest?",
+         ["Dungeons: mimic chests, cursed chests, the treasure runner and the merchant"]),
+        ("how do dungeon corridor traps and shrine blessings work?",
+         ["Dungeons: shrine blessings, corridor traps, lore books and challenge rooms"]),
     ]
 
     # The gaps the transcript showed -- routes, formulas, costs, where to

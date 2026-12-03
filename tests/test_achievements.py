@@ -67,8 +67,9 @@ class AchievementSystemTests(unittest.TestCase):
         # five (tests/test_dungeon_themes_more.py); 460 with the dungeons'
         # bounties, REFORGE and Dungeon Marks (tests/test_dungeon_renown.py);
         # 464 with Nightmare tiers and the leaderboards' four
-        # (tests/test_dungeon_tiers.py).
-        self.assertEqual(len(self.entries), 464)
+        # (tests/test_dungeon_tiers.py); 468 with the dungeon
+        # events' four (tests/test_dungeon_events.py).
+        self.assertEqual(len(self.entries), 468)
 
         keys = [entry["key"] for entry in self.entries]
         self.assertEqual(len(keys), len(set(keys)))
