@@ -237,7 +237,14 @@ and `area/deploy_pending.txt` stops new runs from starting or being joined
 so the open ones end. After three hours from its first wait for a commit
 (`TOC_DUNGEON_WAIT_MAX`, seconds) it deploys anyway and says so; `[deploy
 now]` does not wait. The marker is removed after the deploy and whenever
-nothing is pending; the game ignores one older than an hour. A deploy by
+nothing is pending; the game ignores one older than an hour. If the runs
+cannot be counted while the game runs -- the journal missing (the game
+writes it at every boot), unreadable or not in the game's format, or the
+marker not written -- the status reads `deferring <sha>: open dungeon runs
+cannot be ruled out -- <why>`, staff get one WIZINFO a reason, and the
+three-hour cap does not apply; after a day of it without a break
+(`TOC_DUNGEON_UNKNOWN_MAX`, seconds) it deploys with a `WARNING` in the
+status, the log and WIZINFO. A deploy by
 hand does not wait, but prints the open runs it will close as crashes. A deploy by hand is the other override; both
 markers are explained once, in [New Machine Setup](new-machine-setup.md)
 ("Ship code from anywhere"). Docs, tests and state-sync commits never

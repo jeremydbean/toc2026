@@ -81,7 +81,8 @@ commit waiting to ship, lifts the empty-game hold and nothing else: CI must
 still pass, and players are warned and saved before the restart. Use it
 only when the owner has asked to ship with people on. Neither marker but
 `[deploy now]` skips the wait for open dungeon runs: while one is going the
-deploy waits (three hours at most) and no new run starts
+deploy waits (three hours at most; a day if the game's journal of runs
+cannot be read) and no new run starts
 ([Disaster Recovery](disaster-recovery.md) has the details).
 
 Check what is live without any host access:

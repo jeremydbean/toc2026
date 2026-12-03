@@ -53,8 +53,11 @@ class AutoDeployHarness(unittest.TestCase):
         self.current = self.tmp / "current"
         self.state = self.tmp / "state"
         self.bin = self.tmp / "bin"
-        for d in (self.current / "log", self.state, self.bin):
+        for d in (self.current / "log", self.current / "area", self.state, self.bin):
             d.mkdir(parents=True)
+        # A running game always has its dungeon journal (dungeon.c writes
+        # it at boot); without one toc-auto-deploy defers (DungeonHoldTests).
+        (self.current / "area" / "dungeon_runs.txt").write_text("next 1\n")
         subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(self.origin)], check=True)
         subprocess.run(["git", "clone", "-q", str(self.origin), str(self.work)], check=True,
                        capture_output=True)
@@ -541,6 +544,240 @@ class DungeonHoldTests(AutoDeployHarness):
         self.assertEqual("", out.stderr)
         self.assertNotIn("TOC_DUNGEON", deploy, "a deploy by hand never waits")
 
+    # -- The runs cannot be counted (review, 2026-12-02): a missing journal
+    # -- read as no runs and shipped over two players. Now it defers.
+
+    def green_commit(self, n: str, message: str = "fix") -> tuple[str, str]:
+        code = self.commit(message, {"src/game.c": f"int u{n};\n"})
+        return code, self.ci(code, "completed", "success")
+
+    def wizinfo(self) -> list:
+        queue = self.current / "area" / "webadmin.queue"
+        return [l for l in queue.read_text().splitlines() if l.startswith("wizinfo|60|")] \
+            if queue.exists() else []
+
+    def assert_deferred(self, status: str, why: str) -> None:
+        self.assertIn("deferring", status)
+        self.assertIn("open dungeon runs cannot be ruled out", status)
+        self.assertIn(why, status)
+        self.assertIn("[deploy now] overrides", status)
+        self.assertEqual([], self.deploys())
+        self.assertFalse((self.state / "attempted").exists(), "deferred, not tried")
+        self.assertFalse((self.state / "dungeon-wait").exists(), "the 3-hour cap is not started")
+
+    def test_a_missing_journal_defers_while_the_game_runs(self) -> None:
+        (self.current / "area" / "webadmin.queue").write_text("")
+        code, green = self.green_commit("1")
+        self.journal.unlink()
+        status = self.run_script(green)
+        self.assert_deferred(status, "dungeon journal")
+        self.assertIn("is missing", status)
+        self.assertIn("deferring", self.last.stdout)
+        self.assertTrue(self.marker.exists(), "the dungeons stay closed to new runs")
+        self.assertIn(f"{code} ", (self.state / "dungeon-unknown").read_text())
+        told = self.wizinfo()
+        self.assertEqual(1, len(told), told)
+        self.assertIn("cannot tell whether a dungeon run is open", told[0])
+        self.run_script(green)
+        self.assertEqual(1, len(self.wizinfo()), "told once a reason, not every tick")
+        # The game writes it (at its next boot): with no run open, it ships.
+        self.close_runs()
+        self.assertIn("deployed", self.run_script(green))
+        self.assertEqual([f"{code} 1"], self.deploys())
+        self.assertFalse(self.marker.exists())
+        self.assertFalse((self.state / "dungeon-unknown").exists())
+
+    def test_a_missing_journal_defers_deploy_with_players_too(self) -> None:
+        """The verified failure: two players on, [deploy with players], no
+        journal -- it used to deploy."""
+        queue = self.current / "area" / "webadmin.queue"
+        queue.write_text("")
+        _, green = self.green_commit("2")
+        self.commit("ship\n\n[deploy with players]", {"README.md": "x\n"})
+        self.journal.unlink()
+        self.assert_deferred(self.run_script(green, players="2"), "is missing")
+        self.assertNotIn("announce|", queue.read_text(), "no restart warning")
+
+    @unittest.skipIf(hasattr(os, "geteuid") and os.geteuid() == 0, "root reads anything")
+    def test_an_unreadable_journal_defers(self) -> None:
+        _, green = self.green_commit("3")
+        self.journal.chmod(0)
+        try:
+            self.assert_deferred(self.run_script(green), "is unreadable")
+        finally:
+            self.journal.chmod(0o644)
+
+    def test_a_journal_that_is_a_directory_defers(self) -> None:
+        _, green = self.green_commit("4")
+        self.journal.unlink()
+        self.journal.mkdir()
+        self.assert_deferred(self.run_script(green), "is unreadable")
+
+    def test_a_malformed_journal_defers(self) -> None:
+        _, green = self.green_commit("5")
+        started = int(time.time()) - 600
+        bad = {
+            "garbage": "next 3\nhello world\n",
+            "a word for a number": f"next 3\nopen 2 {started} 77 zero 54 4 17\n",
+            "a test field of 2": f"next 3\nopen 2 {started} 77 2 54 4 17\n",
+            "too few fields": f"next 3\nopen 2 {started} 77 0 54\n",
+            "cut short": f"next 3\nopen 2 {started} 77 0 54 4 17",
+            "CRLF": f"next 3\r\nopen 2 {started} 77 0 54 4 17\r\n",
+            "double spaces": f"next 3\nopen 2  {started} 77 0 54 4 17\n",
+            "no next first": f"open 2 {started} 77 0 54 4 17\nnext 3\n",
+            "a stray mode": "next 3\nmode 2 normal cave\n",
+            "a bad theme": f"next 3\nopen 2 {started} 77 0 54 4\nmode 2 normal Cave\n",
+            "a bad crashed": "next 3\ncrashed 1\n",
+            "blank line": "next 3\n\ncrashed 1 1796248196\n",
+        }
+        for name, text in bad.items():
+            with self.subTest(name):
+                self.journal.write_text(text, newline="")
+                self.assert_deferred(self.run_script(green), "is malformed")
+        # Everything the writer writes is read: one open (non-test) run.
+        self.journal.write_text(f"next 9\nopen 7 {started} 4294967295 0 54 4 17 22\n"
+                                "mode 7 hard abyss\nopen 8 {started} 1 1 10 4\n"
+                                "mode 8 normal cave\nopen 5 0 0 0 1 1\ncrashed 1 1796248196\n"
+                                .replace("{started}", str(started)))
+        self.assertIn("waiting: 2 dungeon run(s) in progress", self.run_script(green))
+        self.assertFalse((self.state / "dungeon-unknown").exists(), "cleared on a clean read")
+
+    def test_an_empty_journal_is_no_runs(self) -> None:
+        code, green = self.green_commit("6")
+        self.journal.write_text("")
+        self.assertIn("deployed", self.run_script(green))
+        self.assertEqual([f"{code} 1"], self.deploys())
+
+    def test_the_marker_is_written_whole(self) -> None:
+        code, green = self.green_commit("7")
+        self.open_run()
+        self.run_script(green)
+        sha, when = self.marker.read_text().split()
+        self.assertTrue(code.startswith(sha), (code, sha))
+        self.assertRegex(when, r"^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
+        self.assertFalse(Path(str(self.marker) + ".tmp").exists())
+
+    @unittest.skipIf(hasattr(os, "geteuid") and os.geteuid() == 0, "root writes anything")
+    def test_an_unwritable_marker_defers(self) -> None:
+        (self.current / "area" / "webadmin.queue").write_text("")
+        _, green = self.green_commit("8")
+        area = self.current / "area"
+        area.chmod(0o555)
+        try:
+            status = self.run_script(green)
+        finally:
+            area.chmod(0o755)
+        self.assert_deferred(status, "the marker that closes the dungeons")
+        self.assertIn("it cannot be written", status)
+        self.assertFalse(self.marker.exists())
+        self.assertIn("deploy_pending.txt", self.wizinfo()[0])
+
+    def test_a_full_disk_under_the_marker_defers(self) -> None:
+        """The flush failing as it does on a full disk (ENOSPC at fsync):
+        a sync on PATH that fails, which works on any platform."""
+        _, green = self.green_commit("9")
+        fake = self.bin / "sync"
+        fake.write_text("#!/bin/sh\necho 'sync: No space left on device' >&2\nexit 1\n")
+        fake.chmod(0o755)
+        status = self.run_script(green)
+        self.assert_deferred(status, "could not be flushed to the disk")
+        self.assertFalse(self.marker.exists())
+        self.assertFalse(Path(str(self.marker) + ".tmp").exists(), "no half-made marker left")
+
+    def test_a_stopped_game_deploys_whatever_the_journal_says(self) -> None:
+        code, green = self.green_commit("10")
+        for name, setup in (("missing", lambda: self.journal.unlink()),
+                            ("malformed", lambda: self.journal.write_text("junk\n")),
+                            ("open run", self.open_run)):
+            with self.subTest(name):
+                if self.journal.exists():
+                    self.journal.unlink()
+                self.journal.write_text("next 2\n")
+                setup()
+                (self.state / "attempted").unlink(missing_ok=True)
+                self.calls.unlink(missing_ok=True)
+                self.assertIn("deployed", self.run_script(green, players="down"))
+                self.assertEqual([f"{code} 1"], self.deploys())
+
+    def test_a_run_of_link_dead_members_holds(self) -> None:
+        """Link-dead players are not playing descriptors -- the probe
+        counts nobody -- but their run is open in the journal until the
+        game closes it, so it holds."""
+        _, green = self.green_commit("11")
+        self.open_run()
+        status = self.run_script(green, players="0")
+        self.assertIn("waiting: 1 dungeon run(s) in progress", status)
+        self.assertEqual([], self.deploys())
+        self.assertTrue(self.marker.exists())
+
+    def test_a_confirmed_run_holds_three_hours_by_default(self) -> None:
+        code, green = self.green_commit("12")
+        self.open_run()
+        (self.state / "dungeon-wait").write_text(f"{code} {int(time.time()) - 10700}\n")
+        self.assertIn("in 2 minutes at most", self.run_script(green))
+        self.assertEqual([], self.deploys())
+        (self.state / "dungeon-wait").write_text(f"{code} {int(time.time()) - 10801}\n")
+        status = self.run_script(green)
+        self.assertIn("deployed", status)
+        self.assertIn("1 dungeon run(s) still open after 180 minutes", status)
+        self.assertEqual([f"{code} 1"], self.deploys())
+
+    def test_an_unknown_state_ships_loudly_after_its_own_cap(self) -> None:
+        (self.current / "area" / "webadmin.queue").write_text("")
+        code, green = self.green_commit("13")
+        self.journal.write_text("junk\n")
+        # An old confirmed wait neither ends nor shortens it.
+        (self.state / "dungeon-wait").write_text(f"{code} {int(time.time()) - 99999}\n")
+        self.assertIn("deferring", self.run_script(green))
+        self.assertIn("deploying anyway in 1440 minutes", self.run_script(green))
+        self.assertEqual([], self.deploys())
+        (self.state / "dungeon-unknown").write_text(f"{code} {int(time.time()) - 86401} malformed\n")
+        status = self.run_script(green)
+        self.assertIn("deployed", status)
+        self.assertIn("WARNING: deployed over unknown dungeon runs after 1440 minutes", status)
+        self.assertEqual([f"{code} 1"], self.deploys())
+        self.assertIn("WARNING: auto-deploy is deploying", self.wizinfo()[-1])
+        self.assertFalse((self.state / "dungeon-unknown").exists())
+        # Its own knob, a day by default.
+        self.assertIn('DUNGEON_UNKNOWN_MAX="${TOC_DUNGEON_UNKNOWN_MAX:-86400}"', SCRIPT.read_text())
+
+    def test_the_unknown_cap_is_a_knob_and_a_clean_read_restarts_it(self) -> None:
+        code, green = self.green_commit("14")
+        self.journal.unlink()
+        self.assertIn("in 10 minutes unless fixed",
+                      self.run_script(green, TOC_DUNGEON_UNKNOWN_MAX="600"))
+        self.open_run()
+        self.assertIn("waiting: 1 dungeon run(s)", self.run_script(green, TOC_DUNGEON_UNKNOWN_MAX="600"))
+        self.assertFalse((self.state / "dungeon-unknown").exists())
+        self.journal.unlink()
+        (self.state / "dungeon-unknown").write_text(f"{code} {int(time.time()) - 601} missing\n")
+        status = self.run_script(green, TOC_DUNGEON_UNKNOWN_MAX="600")
+        self.assertIn("WARNING: deployed over unknown dungeon runs", status)
+        self.assertEqual([f"{code} 1"], self.deploys())
+
+    def test_deploy_now_deploys_in_every_case(self) -> None:
+        """No CI, no journal check, no marker: the emergency override (the
+        player hold is not the dungeons' and is not this test's)."""
+        code = self.commit("hotfix\n\n[deploy now]", {"src/game.c": "int u15;\n"})
+        fake_sync = self.bin / "sync"
+        cases = (("missing", lambda: self.journal.unlink()),
+                 ("malformed", lambda: self.journal.write_text("junk\n")),
+                 ("open run", self.open_run),
+                 ("marker fails", lambda: (fake_sync.write_text("#!/bin/sh\nexit 1\n"),
+                                           fake_sync.chmod(0o755))))
+        for name, setup in cases:
+            with self.subTest(name):
+                self.journal.unlink(missing_ok=True)
+                self.journal.write_text("next 2\n")
+                setup()
+                (self.state / "attempted").unlink(missing_ok=True)
+                self.calls.unlink(missing_ok=True)
+                status = self.run_script(fake_ci="")
+                self.assertIn("deployed", status)
+                self.assertNotIn("dungeon", status)
+                self.assertEqual([f"{code} 1"], self.deploys())
+                self.assertFalse(self.marker.exists())
+
     def test_the_marker_is_state_that_is_never_synced(self) -> None:
         sync = (ROOT / "deploy" / "windows-vm" / "toc-state-sync").read_text()
         self.assertNotIn("deploy_pending", sync, "ephemeral: never committed")
@@ -600,6 +837,24 @@ class DungeonHoldLiveTests(unittest.TestCase):
             c.send("quit")
             assert c.wait_closed(), name
         patch_player_file(mud, name, **fields)
+
+    def test_the_game_writes_its_journal_at_boot(self) -> None:
+        """toc-auto-deploy defers while the game runs without a journal,
+        which means something only because the game writes one at every
+        boot (dungeon_boot_recover), runs or none. LiveMud copies none in;
+        the script's own parser reads what the game wrote as no runs."""
+        script = SCRIPT.read_text()
+        start = script.index("open_dungeon_runs() {")
+        func = script[start:script.index("\n}\n", start) + 3]
+        with LiveMud() as mud:
+            journal = mud.root / "area" / "dungeon_runs.txt"
+            deadline = time.time() + 30
+            while not journal.exists() and time.time() < deadline:
+                time.sleep(0.2)
+            self.assertTrue(journal.exists(), "the game wrote no journal at boot")
+            out = subprocess.run(["sh", "-c", func + '\nopen_dungeon_runs "$1"', "sh", str(journal)],
+                                 capture_output=True, text=True, check=True)
+            self.assertEqual("0", out.stdout.strip(), journal.read_text())
 
     def test_new_runs_wait_for_the_deploy(self) -> None:
         from live_mud import login, room_of

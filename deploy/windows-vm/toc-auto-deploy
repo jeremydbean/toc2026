@@ -58,6 +58,16 @@
 #     that commit); after it the deploy goes ahead and says so. The marker
 #     is removed on every way out but that wait. [deploy now] does not
 #     wait, for emergencies; a deploy by hand only warns.
+#     A running game whose runs cannot be counted is not a game with none
+#     (review, 2026-12-02: a missing journal read as zero and shipped over
+#     two players): a journal missing (the game writes it at every boot),
+#     unreadable or not in dungeon_journal_save's format, or a marker that
+#     cannot be written and read back, DEFERS the commit every tick, with
+#     a status and a WIZINFO saying why. The three-hour cap is for runs
+#     the journal confirms; an unknown state has its own, longer one
+#     (TOC_DUNGEON_UNKNOWN_MAX, a day of it without a break), after which
+#     the deploy goes ahead with a loud warning, so a broken journal
+#     cannot hold deploys for good.
 #
 # Then it runs toc-deploy pinned to that commit, so code pushed while it
 # was waiting for CI cannot ride along unchecked, with rollback on: an
@@ -111,6 +121,16 @@ DEPLOY_PENDING="${TOC_DEPLOY_PENDING:-$CURRENT/area/deploy_pending.txt}"
 DUNGEON_WAIT_MAX="${TOC_DUNGEON_WAIT_MAX:-10800}"
 case "$DUNGEON_WAIT_MAX" in ''|*[!0-9]*) DUNGEON_WAIT_MAX=10800 ;; esac
 DUNGEON_WAIT="$STATE_DIR/dungeon-wait"
+# How long the runs may be unknown -- the journal missing, unreadable or
+# malformed, or the marker unwritable -- before the deploy goes ahead over
+# them anyway, loudly; and the record of when that began (<commit> <epoch>
+# <why>), dropped whenever the journal reads cleanly again.
+DUNGEON_UNKNOWN_MAX="${TOC_DUNGEON_UNKNOWN_MAX:-86400}"
+case "$DUNGEON_UNKNOWN_MAX" in ''|*[!0-9]*) DUNGEON_UNKNOWN_MAX=86400 ;; esac
+DUNGEON_UNKNOWN="$STATE_DIR/dungeon-unknown"
+# The game's command queue (webadmin.queue): restart warnings to players,
+# and WIZINFO to staff about a deploy the dungeons hold.
+QUEUE="$CURRENT/area/webadmin.queue"
 
 mkdir -p "$STATE_DIR"
 
@@ -266,13 +286,56 @@ has_marker() {
     sed 's/^[[:space:]]*//; s/[[:space:]]*$//' | grep -qxF "$1"
 }
 
-# How many runs the journal FILE has open, staff test runs aside (an
-# "open <id> <started> <seed> <test> <level> <floors> [serial...]" line,
-# dungeon_journal_save). No journal is no run.
+# How many runs the journal FILE has open, staff test runs aside, or why
+# that cannot be known: "missing", "unreadable", or "malformed (line N:
+# ...)". The format is dungeon_journal_save's, exactly -- single spaces,
+# every line ending in a newline (it is written whole and renamed in):
+#
+#     next <id>                                 (always first)
+#     open <id> <started> <seed> <test 0|1> <level> <floors> [serial...]
+#     mode <id> normal|hard <theme a-z, 15 at most>   (after its open line)
+#     crashed <id> <when>
+#
+# An empty file is no runs. The game writes the journal at every boot
+# (dungeon_boot_recover), so one missing while it runs is not "no runs".
 open_dungeon_runs() {
-    [ -r "$1" ] || { echo 0; return 0; }
-    awk '$1 == "open" && NF >= 7 && $5 == "0" { n++ } END { print n + 0 }' "$1" 2>/dev/null ||
-        echo 0
+    if [ ! -e "$1" ] && [ ! -L "$1" ]; then echo missing; return 0; fi
+    if [ ! -f "$1" ] || ! cat "$1" > /dev/null 2>&1; then echo unreadable; return 0; fi
+    [ -s "$1" ] || { echo 0; return 0; }
+    if [ "$(tail -c 1 "$1" 2>/dev/null | od -An -tx1 | tr -d ' \n')" != 0a ]; then
+        echo "malformed (it does not end in a newline: cut short?)"
+        return 0
+    fi
+    awk '
+        function num(s) { return s ~ /^-?[0-9]+$/ }
+        function bad(why) { if (!why_bad) why_bad = "line " NR ": " why }
+        why_bad { next }
+        $0 !~ /^[a-z]+( [^ ]+)*$/ { bad("not single-spaced words"); next }
+        NR == 1 && $1 != "next"   { bad("the first line is not \"next <id>\""); next }
+        $1 == "next" {
+            if (NR != 1 || NF != 2 || !num($2)) bad("a bad next line")
+            last = ""; next
+        }
+        $1 == "open" {
+            if (NF < 7) { bad("an open line with too few fields"); next }
+            for (i = 2; i <= NF; i++) if (!num($i)) { bad("a field of an open line is not a number"); next }
+            if ($5 != "0" && $5 != "1") { bad("an open line whose test field is not 0 or 1"); next }
+            if ($5 == "0") n++
+            last = $2; next
+        }
+        $1 == "mode" {
+            if (NF != 4 || $2 != last || ($3 != "normal" && $3 != "hard") ||
+                $4 !~ /^[a-z]+$/ || length($4) > 15)
+                bad("a bad mode line")
+            last = ""; next
+        }
+        $1 == "crashed" {
+            if (NF != 3 || !num($2) || !num($3)) bad("a bad crashed line")
+            last = ""; next
+        }
+        { bad("an unknown line \"" $1 "\"") }
+        END { if (why_bad) print "malformed (" why_bad ")"; else print n + 0 }
+    ' "$1" 2>/dev/null || echo unreadable
 }
 
 # dungeon_wait_began COMMIT NOW: when the wait for COMMIT began, recorded
@@ -287,19 +350,65 @@ dungeon_wait_began() {
     echo "$began"
 }
 
+# dungeon_unknown_began COMMIT NOW WHY: "<epoch> same|new" -- when the runs
+# of COMMIT's wait became unknown, and whether WHY (missing, unreadable,
+# malformed, marker) is new since the last tick, so staff are told once a
+# reason, not every ten minutes.
+dungeon_unknown_began() {
+    rec=$(awk -v c="$1" '$1 == c { print $2, $3; exit }' "$DUNGEON_UNKNOWN" 2>/dev/null || true)
+    began=${rec%% *}
+    was=${rec#* }
+    case "$began" in ''|*[!0-9]*) began=$2; was= ;; esac
+    printf '%s %s %s\n' "$1" "$began" "$3" > "$DUNGEON_UNKNOWN" 2>/dev/null || true
+    if [ "$was" = "$3" ]; then echo "$began same"; else echo "$began new"; fi
+}
+
 # The marker the game reads (dungeon_hold.c): while it is there, no new
-# dungeon run starts. Written whole; a failure costs the hold, not the
-# deploy.
+# dungeon run starts. Written whole -- to a temporary file, flushed to the
+# disk, renamed in -- and read back. Its failure is printed (and the
+# caller defers: without the marker a run could start under the deploy).
 deploy_pending() {
     tmp="$DEPLOY_PENDING.tmp"
-    if printf '%s %s\n' "$1" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$tmp" 2>/dev/null &&
-       mv -f "$tmp" "$DEPLOY_PENDING" 2>/dev/null; then
-        chown toc:toc "$DEPLOY_PENDING" 2>/dev/null || true
-    else
+    line="$1 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+    if ! printf '%s\n' "$line" > "$tmp" 2>/dev/null; then
         rm -f "$tmp" 2>/dev/null || true
-        logger -t toc-auto-deploy "cannot write $DEPLOY_PENDING" 2>/dev/null || true
+        echo "it cannot be written"
+        return 1
     fi
+    # GNU sync with a file fsyncs it, and fails as the write would have on
+    # a full disk; elsewhere it syncs everything.
+    if ! sync "$tmp" 2>/dev/null; then
+        rm -f "$tmp" 2>/dev/null || true
+        echo "it could not be flushed to the disk (full?)"
+        return 1
+    fi
+    if ! mv -f "$tmp" "$DEPLOY_PENDING" 2>/dev/null; then
+        rm -f "$tmp" 2>/dev/null || true
+        echo "it could not be renamed into place"
+        return 1
+    fi
+    if [ "$(head -n 1 "$DEPLOY_PENDING" 2>/dev/null || true)" != "$line" ]; then
+        echo "it is not there, or not what was written, when read back"
+        return 1
+    fi
+    chown toc:toc "$DEPLOY_PENDING" 2>/dev/null || true
     return 0
+}
+
+# queue_line LINE: one command for the game, appended under the fcntl lock
+# it takes while it reads and truncates the queue. Best-effort.
+queue_line() {
+    [ -f "$QUEUE" ] || return 0
+    python3 -c 'import fcntl, sys
+with open(sys.argv[1], "a", encoding="ascii", errors="replace") as f:
+    fcntl.lockf(f.fileno(), fcntl.LOCK_EX)
+    f.write(sys.argv[2] + "\n")' "$QUEUE" "$1" 2>/dev/null || true
+}
+
+# tell_staff TEXT: WIZINFO at immortal level, as the state sync's check
+# does -- a deploy held is staff's to fix, not players'.
+tell_staff() {
+    queue_line "wizinfo|60|$1"
 }
 
 status() {
@@ -545,42 +654,71 @@ esac
 # count and the deploy, then the journal. While runs are open the commit
 # waits, not attempted, with the marker left for the game; after
 # DUNGEON_WAIT_MAX it ships over them (they close as crashes, their
-# members' cooldown refunded at login). [deploy now] is the emergency
-# and does not wait. A game that is not running has no run to protect.
-deploy_pending "$short"
+# members' cooldown refunded at login). A run whose members are all
+# link-dead is open in the journal and holds the same: the game keeps it
+# while they stand in it. While the runs cannot be counted -- the marker
+# not written, the journal missing, unreadable or malformed -- the commit
+# defers each tick, the three-hour cap neither started nor used; after
+# DUNGEON_UNKNOWN_MAX of that it ships, loudly. [deploy now] is the
+# emergency and does none of this. A game that is not running has no run
+# to protect.
 if [ "$deploy_now" = 0 ] && [ "$players" != down ]; then
-    runs=$(open_dungeon_runs "$DUNGEON_RUNS")
-    if [ "$runs" -gt 0 ]; then
-        now=$(date +%s)
-        began=$(dungeon_wait_began "$effective" "$now")
-        waited=$((now - began))
-        if [ "$waited" -lt "$DUNGEON_WAIT_MAX" ]; then
+    unknown=
+    if ! pending_err=$(deploy_pending "$short"); then
+        unknown_key=marker
+        unknown="the marker that closes the dungeons to new runs ($DEPLOY_PENDING) failed: $pending_err"
+    else
+        runs=$(open_dungeon_runs "$DUNGEON_RUNS")
+        case "$runs" in
+            ''|*[!0-9]*)
+                unknown_key=${runs%% *}
+                unknown="the dungeon journal ($DUNGEON_RUNS) is $runs" ;;
+        esac
+    fi
+    now=$(date +%s)
+    if [ -n "$unknown" ]; then
+        read -r ubegan utold <<EOF
+$(dungeon_unknown_began "$effective" "$now" "$unknown_key")
+EOF
+        waited=$((now - ubegan))
+        left=$(( (DUNGEON_UNKNOWN_MAX - waited + 59) / 60 ))
+        if [ "$waited" -lt "$DUNGEON_UNKNOWN_MAX" ]; then
+            # An old marker is left for the game while this one is not.
             keep_pending=1
-            status "waiting: $runs dungeon run(s) in progress; deploying $short when they end, or in $(( (DUNGEON_WAIT_MAX - waited + 59) / 60 )) minutes at most ($why)"
-            logger -t toc-auto-deploy "waiting: $runs dungeon run(s) in progress before deploying $short" 2>/dev/null || true
+            status "deferring $short: open dungeon runs cannot be ruled out -- $unknown; deploying anyway in $left minutes unless fixed ([deploy now] overrides) ($why)"
+            logger -p daemon.warning -t toc-auto-deploy "deferring $short: $unknown" 2>/dev/null || true
+            [ "$utold" = same ] ||
+                tell_staff "Auto-deploy is holding $short: $unknown, so it cannot tell whether a dungeon run is open. It deploys anyway in $left minutes; fix it, or push [deploy now]."
             exit 0
         fi
-        why="$why; $runs dungeon run(s) still open after $((waited / 60)) minutes"
-        logger -t toc-auto-deploy "dungeon wait cap reached: deploying $short over $runs open run(s)" 2>/dev/null || true
+        why="$why; WARNING: deployed over unknown dungeon runs after $((waited / 60)) minutes ($unknown) -- any open run was cut off"
+        logger -p daemon.err -t toc-auto-deploy "WARNING: deploying $short over unknown dungeon runs: $unknown" 2>/dev/null || true
+        tell_staff "WARNING: auto-deploy is deploying $short although it could not tell for $((waited / 60)) minutes whether a dungeon run is open ($unknown). Any open run will be cut off."
+    else
+        rm -f "$DUNGEON_UNKNOWN"
+        if [ "$runs" -gt 0 ]; then
+            began=$(dungeon_wait_began "$effective" "$now")
+            waited=$((now - began))
+            if [ "$waited" -lt "$DUNGEON_WAIT_MAX" ]; then
+                keep_pending=1
+                status "waiting: $runs dungeon run(s) in progress; deploying $short when they end, or in $(( (DUNGEON_WAIT_MAX - waited + 59) / 60 )) minutes at most ($why)"
+                logger -t toc-auto-deploy "waiting: $runs dungeon run(s) in progress before deploying $short" 2>/dev/null || true
+                exit 0
+            fi
+            why="$why; $runs dungeon run(s) still open after $((waited / 60)) minutes"
+            logger -t toc-auto-deploy "dungeon wait cap reached: deploying $short over $runs open run(s)" 2>/dev/null || true
+        fi
     fi
 fi
 
 if [ "$warn_players" = 1 ]; then
-    queue="$CURRENT/area/webadmin.queue"
-    if [ -f "$queue" ]; then
-        python3 -c 'import fcntl, sys
-with open(sys.argv[1], "a", encoding="ascii") as f:
-    fcntl.lockf(f.fileno(), fcntl.LOCK_EX)
-    f.write(sys.argv[2] + "\n")' "$queue" \
-            "announce|The game restarts for an update in one minute. Finish your fight; everyone is saved first." \
-            2>/dev/null || true
-    fi
+    queue_line "announce|The game restarts for an update in one minute. Finish your fight; everyone is saved first."
     status "warning players ($who): deploying $short in ${TOC_PLAYERS_WARN_SECONDS:-60}s ($why)"
     sleep "${TOC_PLAYERS_WARN_SECONDS:-60}"
 fi
 
 echo "$effective" > "$STATE_DIR/attempted"
-rm -f "$DUNGEON_WAIT"
+rm -f "$DUNGEON_WAIT" "$DUNGEON_UNKNOWN"
 status "deploying $short ($why)"
 logger -t toc-auto-deploy "deploying $short ($why)" 2>/dev/null || true
 rc=0
