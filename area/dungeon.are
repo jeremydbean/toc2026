@@ -163,11 +163,11 @@ Each floor rolls its own when it is made; no two alike.
 
   - Champion packs: three to five of one kind sharing one boss power at
     half its strength (Extra Strong, Stoneskin, Fire Enchanted, Vampiric
-    or Frenzied), with more hit points.  Shown in blue, [Champion] with
+    or Frenzied), with more hit points.  Shown in cyan, [Champion] with
     colour off, "(champion)" for a screen reader.  Each may drop a better
     piece than an ordinary creature.
   - Rare elites: a named leader ("Vargath the Flayer") with two or three
-    powers and two to four followers.  Shown in yellow, [Elite] or
+    powers and two to four followers.  Shown in gold, [Elite] or
     "(elite)".  It always drops a guardian's piece and coin.
   - Patrols: a few creatures that walk the floor's rooms together.
   - Ambushes: walking into some rooms drops two to four creatures on
@@ -472,10 +472,11 @@ its level takes still stays within its quality.  Sockets drop empty.
   - LOOK at a piece for its history: who found it, where, and for whom.
   - Every list shows a piece's quality: your inventory, EQUIPMENT, the
     ground, a chest, bag or corpse (LOOK IN), and a shop's LIST.  With
-    colour on its name is in the quality's colour: junk grey, common
-    white, magic blue, rare yellow, epic purple, legendary orange.  With
-    colour off a tag goes before it, as [Rare]; with SCREENREADER on the
-    word follows it, as (rare).  Common pieces carry no tag.
+    colour on its name is in the quality's colour: junk dark grey,
+    common light grey, magic cyan, rare gold, epic violet, legendary
+    orange.  With colour off a tag goes before it, as [Rare]; with
+    SCREENREADER on the word follows it, as (rare).  Common pieces
+    carry no tag.
   - Dungeon pieces take no enchantment.
   - Outgrown pieces go to Mirabel Ashgrove: SALVAGE turns them into coin,
     and rare and finer into gems too.  ADD SOCKET cuts one more socket

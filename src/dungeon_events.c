@@ -2570,13 +2570,13 @@ const char *dungeon_event_list_name( CHAR_DATA *viewer, const CHAR_DATA *victim,
     {
         tag = "[Champion] ";
         word = " (champion)";
-        colour = "\x1b[94m";            /* blue, as a magic piece */
+        colour = dungeon_quality_colour( viewer, DQUALITY_MAGIC );   /* as a magic piece */
     }
     else if ( kind == DEV_ELITE )
     {
         tag = "[Elite] ";
         word = " (elite)";
-        colour = "\x1b[93m";            /* yellow, as a rare one */
+        colour = dungeon_quality_colour( viewer, DQUALITY_RARE );    /* as a rare one */
     }
     else
         return plain;

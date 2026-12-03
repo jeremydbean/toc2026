@@ -24,7 +24,7 @@ ME = "Zdcmpme"
 IMM = "Zdcmpimm"
 GREEN = "\x1b[92m"
 RED = "\x1b[91m"
-YELLOW = "\x1b[93m"        # rare
+GOLD = "\x1b[38;5;178m"    # rare
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
 SKIP = skip_reason()
 
@@ -127,7 +127,7 @@ class CompareLive(unittest.TestCase):
 
                 # Colour: the name in the rare colour, gains green, losses red.
                 on = raw_reply(me, "compare starlight")
-                self.assertIn(YELLOW + "Starlight", on, on)
+                self.assertIn(GOLD + "Starlight", on, on)
                 self.assertIn("-- Rare, item level 45", ANSI.sub("", on))
                 self.assertIn(GREEN + "+1", line_with(on, "Hitroll"), on)
                 self.assertIn(RED + "-20", line_with(on, "Mana"), on)

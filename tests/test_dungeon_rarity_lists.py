@@ -24,8 +24,8 @@ ME = "Zdrarme"
 IMM = "Zdrarimm"
 SHOP = 2494                 # Dresden's weapons shop
 MASS = 3701                 # the shapeless mass (school)
-GREY, WHITE, BLUE = "\x1b[90m", "\x1b[97m", "\x1b[94m"
-YELLOW, PURPLE, ORANGE = "\x1b[93m", "\x1b[95m", "\x1b[38;5;208m"
+GREY, LIGHT, CYAN = "\x1b[90m", "\x1b[37m", "\x1b[36m"
+GOLD, VIOLET, ORANGE = "\x1b[38;5;178m", "\x1b[38;5;135m", "\x1b[38;5;208m"
 BANNER = "the blue war banner of Persante of Inde"
 SKIP = skip_reason()
 
@@ -132,14 +132,14 @@ class RarityListsLive(unittest.TestCase):
 
                 # Colour: the name wrapped in its quality's colour.
                 on = views()
-                self.assertIn(WHITE + pieces["common"] + "\x1b[0m", on["inv"], on["inv"])
-                self.assertIn(BLUE + pieces["magic"] + "\x1b[0m", on["inv"])
+                self.assertIn(LIGHT + pieces["common"] + "\x1b[0m", on["inv"], on["inv"])
+                self.assertIn(CYAN + pieces["magic"] + "\x1b[0m", on["inv"])
                 self.assertIn(ORANGE + "the moonray sword", on["eq"], on["eq"])
                 junk_long = pieces["junk"][0].upper() + pieces["junk"][1:]
                 self.assertIn(GREY + junk_long, on["floor"], on["floor"])
-                self.assertIn(YELLOW + "Starlight", on["bag"], on["bag"])
-                self.assertIn(YELLOW + pieces["rare"], on["corpse"], on["corpse"])
-                self.assertIn(PURPLE + "a dagger", on["shop"], on["shop"])
+                self.assertIn(GOLD + "Starlight", on["bag"], on["bag"])
+                self.assertIn(GOLD + pieces["rare"], on["corpse"], on["corpse"])
+                self.assertIn(VIOLET + "a dagger", on["shop"], on["shop"])
                 # Ordinary items: their lines as they always were.
                 banner = line_with(on["inv"], BANNER)
                 self.assertNotIn("\x1b", banner)

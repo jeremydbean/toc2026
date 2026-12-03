@@ -171,6 +171,8 @@ bool  dungeon_compare_show   ( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
                                const GEAR_FIGURES *a, const GEAR_FIGURES *b,
                                double score, double damage, double tough,
                                bool usable1, const char *why1 );
+/* A quality's colour escape for this viewer, "" with colour off. */
+const char *dungeon_quality_colour( CHAR_DATA *ch, int quality );
 /* LOOK and EXAMINE on a dungeon item (act_move.c). */
 void  dungeon_tooltip        ( CHAR_DATA *ch, OBJ_DATA *obj );
 /* "Upgrade: +9% damage per round over your longsword." on GET and when a

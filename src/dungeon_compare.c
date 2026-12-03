@@ -215,20 +215,35 @@ static DQ_MODE dq_mode( CHAR_DATA *ch )
 }
 
 /* The quality's colour, as a raw escape (no category holds it), only for
-   a player who sees colour: grey, white, blue, yellow, purple, orange. */
+   a player who sees colour: grey, light grey, cyan, gold, violet, orange.
+   Soft shades on purpose (Dec 3, 2026): the bright blue, yellow and
+   magenta read harshly on a black background. A client that said it has
+   no 256 colours gets the nearest of the sixteen. */
+static bool dq_basic_client( CHAR_DATA *ch )
+{
+    const DESCRIPTOR_DATA *d = ch->desc;
+
+    return d != NULL && d->client_mtts_known && ( d->client_mtts & ( 8 | 256 ) ) == 0;
+}
+
 static const char *dq_colour( CHAR_DATA *ch, int quality )
 {
     static const char *const escape[] =
-        { "\x1b[90m", "\x1b[97m", "\x1b[94m", "\x1b[93m", "\x1b[95m", "\x1b[38;5;208m" };
-    const DESCRIPTOR_DATA *d = ch->desc;
+        { "\x1b[90m", "\x1b[37m", "\x1b[36m",
+          "\x1b[38;5;178m", "\x1b[38;5;135m", "\x1b[38;5;208m" };
+    static const char *const basic[] =
+        { "\x1b[90m", "\x1b[37m", "\x1b[36m", "\x1b[93m", "\x1b[35m", "\x1b[33m" };
 
     if ( dq_mode( ch ) != DQ_MODE_COLOUR || quality < 0 || quality > DQUALITY_LEGENDARY )
         return "";
-    /* A client that said it has no 256 colours gets brown for orange. */
-    if ( quality == DQUALITY_LEGENDARY && d != NULL && d->client_mtts_known
-    &&   ( d->client_mtts & ( 8 | 256 ) ) == 0 )
-        return "\x1b[33m";
-    return escape[quality];
+    return dq_basic_client( ch ) ? basic[quality] : escape[quality];
+}
+
+/* For the champion and elite tags (dungeon_events.c), which wear the
+   magic and rare colours. */
+const char *dungeon_quality_colour( CHAR_DATA *ch, int quality )
+{
+    return ch != NULL ? dq_colour( ch, quality ) : "";
 }
 
 static const char *dq_reset( CHAR_DATA *ch, int quality )
@@ -243,7 +258,10 @@ static const char *dq_dim( CHAR_DATA *ch )
 
 /* Item sets (dungeon_sets.c): a set piece reads green, "[Set]" with
    colour off and "(set)" to a screen reader, in place of its quality's. */
-#define DQ_SET_COLOUR   "\x1b[92m"
+static const char *dq_set_colour( CHAR_DATA *ch )
+{
+    return dq_basic_client( ch ) ? "\x1b[32m" : "\x1b[38;5;71m";      /* soft green */
+}
 
 /* A piece's name as it should be read: in its colour, or with its tag. */
 static void dq_name( CHAR_DATA *ch, OBJ_DATA *obj, char *out, size_t size )
@@ -255,7 +273,7 @@ static void dq_name( CHAR_DATA *ch, OBJ_DATA *obj, char *out, size_t size )
     if ( q < 0 )
         snprintf( out, size, "%s", name );
     else if ( dq_mode( ch ) == DQ_MODE_COLOUR )
-        snprintf( out, size, "%s%s%s", set ? DQ_SET_COLOUR : dq_colour( ch, q ), name,
+        snprintf( out, size, "%s%s%s", set ? dq_set_colour( ch ) : dq_colour( ch, q ), name,
                   set ? color_reset_code() : dq_reset( ch, q ) );
     else if ( dq_mode( ch ) == DQ_MODE_PLAIN )
         snprintf( out, size, "%s [%s]", name, set ? "Set" : dungeon_quality_name( q ) );
@@ -293,7 +311,7 @@ const char *dungeon_item_list_name( CHAR_DATA *ch, const OBJ_DATA *obj,
     word = set ? "set" : dq_word[q];
     if ( mode == DQ_MODE_COLOUR )
     {
-        colour = set ? DQ_SET_COLOUR : dq_colour( ch, q );
+        colour = set ? dq_set_colour( ch ) : dq_colour( ch, q );
         if ( strlen( colour ) + len + strlen( color_reset_code() ) >= size )
             return plain;
         toc_strlcpy( out, colour, size );

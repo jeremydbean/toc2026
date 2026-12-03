@@ -37,7 +37,7 @@ SLOTS = ("head", "body", "legs", "feet", "hands", "arms", "about", "waist", "wri
          "neck")
 STATS = ("hitroll", "damroll", "hp", "mana", "armour", "saves", "str", "dex", "int", "wis",
          "con")
-GREEN = "\x1b[92m"
+GREEN = "\x1b[38;5;71m"     # a set piece's soft green
 
 
 def src(name: str) -> str:

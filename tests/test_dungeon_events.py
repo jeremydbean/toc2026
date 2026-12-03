@@ -1,7 +1,7 @@
 """Random dungeons: encounters and events (src/dungeon_events.c, HELP
 DUNGEON EVENTS).
 
-Champion packs (one shared boss affix at lesser strength, blue/[Champion]/
+Champion packs (one shared boss affix at lesser strength, cyan/[Champion]/
 "(champion)"), rare elites (a named leader with two or three affixes and
 followers, yellow/[Elite]/"(elite)"), patrols that walk their floor,
 ambushes that fire once, mimic and cursed chests, the treasure runner,
@@ -30,7 +30,7 @@ LO, HI = 40000, 59999
 SLOT, FLOOR_ROOMS = 160, 30
 ENV = {"TOC_DUNGEON_ANY_ADDRESS": "1"}
 TOUGH = {"HMV": "900 900 500 500 500 500", "HMVP": "900 500 500"}
-BLUE, YELLOW = "\x1b[94m", "\x1b[93m"
+CYAN, GOLD = "\x1b[36m", "\x1b[38;5;178m"   # the magic and rare colours
 EARNED = "ACHIEVEMENT EARNED"
 DIRS = ("north", "east", "south", "west")
 BACK = {"north": "south", "south": "north", "east": "west", "west": "east"}
@@ -274,7 +274,7 @@ class RolledFloorTests(unittest.TestCase):
                 self.assertEqual(len(shared), 1, shared)
                 staff.must("color on", "")
                 on = raw_sync(staff, "look")
-                self.assertIn(BLUE + "A champion ", on)
+                self.assertIn(CYAN + "A champion ", on)
                 staff.must("color off", "")
                 off = raw_sync(staff, "look")
                 self.assertNotIn("\x1b[", off)
@@ -290,7 +290,7 @@ class RolledFloorTests(unittest.TestCase):
                                       r"band here\.")
                 self.assertEqual(off.count("follows its leader here"), elite["made"] - 1, off)
                 staff.must("color on", "")
-                self.assertIn(YELLOW, raw_sync(staff, "look"))
+                self.assertIn(GOLD, raw_sync(staff, "look"))
 
                 # The patrol walks, a step at a time, only on its floor.
                 staff.sync(f"goto {f1['entry']}")
