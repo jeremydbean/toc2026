@@ -59613,3 +59613,14 @@
 1796336796	cmd	Misery	54	2401	dresden.are	standing	100	0	-	help	hamstring	HAMSTRING // Syntax: hamstring [victim] // A cut behind the knee.  If it lands, your foe cannot flee -- neither a	-	+
 1796336813	laid	-	0	0	-	886	component	72	a minotaur's ear	9656	newthalo.are	scatter
 1796336818	cmd	Misery	54	2401	dresden.are	standing	100	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796336819	cmd	Misery	54	2401	dresden.are	standing	100	0	-	who		[54 Dwarf   Kngt  ] [*Fors] Misery... the man, the myth, the legend.  // Players found: 1	-	-
+1796336821	refused	Misery	54	2401	dresden.are	standing	100	1	-	(unknown)		Huh? Did you mean STEALTH or STEAL?	refusal:unknown-command	-
+1796336822	cmd	Misery	54	2401	dresden.are	standing	100	0	-	stealth		You blend into the shadows.	-	-
+1796336823	cmd	Misery	54	2401	dresden.are	standing	100	0	-	who		[54 Dwarf   Kngt  ] [*Fors] Misery... the man, the myth, the legend.  // Players found: 1	-	-
+1796336825	cmd	Misery	54	2401	dresden.are	standing	100	0	-	affect		You are affected by: // Spell: 'sanctuary' from the Red Ring of Hyrule, for as long as it is worn. // Power: 'holylight' at level 54, until you turn it off.	-	+
+1796336832	cmd	Misery	54	2401	dresden.are	standing	100	0	-	stealth		You blend into the shadows.	-	-
+1796336834	cmd	Misery	54	2401	dresden.are	standing	100	0	-	affect		You are affected by: // Spell: 'sanctuary' from the Red Ring of Hyrule, for as long as it is worn. // Power: 'holylight' at level 54, until you turn it off.	-	+
+1796336838	cmd	Misery	54	2401	dresden.are	standing	100	0	-	who		[54 Dwarf   Kngt  ] [*Fors] Misery... the man, the myth, the legend.  // Players found: 1	-	-
+1796336868	laid	-	0	0	-	887	herb	37	a sprig of catnip	5943	mid_ruin.are	scatter
+1796336868	laid	-	0	0	-	888	herb	37	a sprig of catnip	5732	mid_ruin.are	scatter
+1796336868	laid	-	0	0	-	889	component	84	a vial of froghemoth saliva	3757	school.are	scatter
