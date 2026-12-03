@@ -59207,3 +59207,42 @@
 1796266281	cmd	Alaric	57	29004	korzath1.are	fighting	95	0	fight	sevenstrike	gu	You blur forward, and lose the line of your strikes.	-	-
 1796266283	laid	-	0	0	-	885	herb	35	a sprig of angelica	5066	eastern.are	scatter
 1796266287	cmd	Alaric	57	29004	korzath1.are	fighting	97	0	fight	sevenstrike	gu	You blur forward, and lose the line of your strikes.	-	-
+1796266293	cmd	Alaric	57	29004	korzath1.are	fighting	97	0	fight	sevenstrike	gu	You blur forward, and lose the line of your strikes.	-	-
+1796266296	coin	Alaric	57	29004	korzath1.are	+3000000	loot	autogold	corpse of Guardian Knight	30830471204
+1796266296	coin	Alaric	57	29004	korzath1.are	+3400	loot	autogold	corpse of Guardian Knight	30830474604
+1796266296	coin	Alaric	57	29004	korzath1.are	+40	loot	autogold	corpse of Guardian Knight	30830474644
+1796266296	coin	Alaric	57	29004	korzath1.are	+670000	loot	autogold	corpse of Guardian Knight	30831144644
+1796266304	cmd	Alaric	57	29003	korzath1.are	standing	97	0	-	south		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1796266304	cmd	Alaric	57	29002	korzath1.are	standing	97	0	-	south		Inside Korzath's Private Fortress //   The paved path leading to the fortress stops at the entrance to the // hallway that you now stand in.  High above, you can see the stalagmites	-	+
+1796266304	cmd	Alaric	57	29001	korzath1.are	standing	97	0	-	south		Entrance to the Fortress //   You stand before the entrance to Korzath's mighty fortress.  The // fortress is built into the lower side of the mountain here.  The entrance	-	+
+1796266304	area	Alaric	57	64	connect.are	korzath1.are	connect.are	49	south
+1796266304	cmd	Alaric	57	64	connect.are	standing	97	0	-	south		Misty Clearing //   As you emerge from the forest, your head  slowly begins to  swim, and you // get  the  distinct  feeling  that you are very close to a highly powerful	-	+
+1796266305	area	Alaric	57	9783	newthalo.are	connect.are	newthalo.are	1	south
+1796266305	cmd	Alaric	57	9783	newthalo.are	standing	97	0	-	south		Edge of the forest //   You stand at the edge of a huge forest. The line of trees // continues as far as the eye can see to the east and west. A large	-	+
+1796266305	cmd	Alaric	57	9782	newthalo.are	standing	97	0	-	south		On the Plains //   You stand on an open field of grass. The forest to the north is // closer but still a good distance away. To the south a small dirt	-	+
+1796266305	cmd	Alaric	57	9783	newthalo.are	standing	97	0	-	north		Edge of the forest //   You stand at the edge of a huge forest. The line of trees // continues as far as the eye can see to the east and west. A large	-	+
+1796266305	area	Alaric	57	64	connect.are	newthalo.are	connect.are	0	north
+1796266305	cmd	Alaric	57	64	connect.are	standing	97	0	-	north		Misty Clearing //   As you emerge from the forest, your head  slowly begins to  swim, and you // get  the  distinct  feeling  that you are very close to a highly powerful	-	+
+1796266306	area	Alaric	57	29001	korzath1.are	connect.are	korzath1.are	1	north
+1796266306	cmd	Alaric	57	29001	korzath1.are	standing	97	0	-	north		Entrance to the Fortress //   You stand before the entrance to Korzath's mighty fortress.  The // fortress is built into the lower side of the mountain here.  The entrance	-	+
+1796266306	cmd	Alaric	57	29002	korzath1.are	standing	97	0	-	north		Inside Korzath's Private Fortress //   The paved path leading to the fortress stops at the entrance to the // hallway that you now stand in.  High above, you can see the stalagmites	-	+
+1796266306	cmd	Alaric	57	29003	korzath1.are	standing	97	0	-	north		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1796266306	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	north		Center Tunnelway //   The ceiling in this tunnelway is non existent.  A constant rain  // falls through making puddles on the floor.  In front of you is a massive	-	+
+1796266307	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	north		The door is closed.	-	-
+1796266307	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	north		The door is closed.	-	-
+1796266307	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	north		The door is closed.	-	-
+1796266307	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	north		The door is closed.	-	-
+1796266308	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	north		The door is closed.	-	-
+1796266308	got	Alaric	57	29004	korzath1.are	29003	a diamond key	key	40	1000000	get	corpse of Guardian Knight
+1796266308	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	get	key cor	You get a diamond key from corpse of Guardian Knight.	-	-
+1796266309	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1796266309	cmd	Alaric	57	29004	korzath1.are	standing	97	0	-	open		Ok.	-	-
+1796266309	area	Alaric	57	29201	korzath2.are	korzath1.are	korzath2.are	3	north
+1796266309	cmd	Alaric	57	29201	korzath2.are	standing	97	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1796266310	cmd	Alaric	57	29202	korzath2.are	standing	97	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1796266310	cmd	Alaric	57	29202	korzath2.are	standing	97	0	-	north		The door is closed.	-	-
+1796266311	cmd	Alaric	57	29203	korzath2.are	standing	97	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1796266311	cmd	Alaric	57	29204	korzath2.are	standing	97	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1796266315	cmd	Alaric	57	29204	korzath2.are	standing	97	0	-	sevenstrike	cl	You are not fighting anyone.	-	-
+1796266317	cmd	Alaric	57	29204	korzath2.are	standing	97	0	-	kill	cl	Your punch ^^^ DESTROYS ^^^ a killer clown! [-104] // Your punch ^^^ DESTROYS ^^^ a killer clown! [-85]	-	-
+1796266320	cmd	Alaric	57	29204	korzath2.are	fighting	97	0	fight	sevenstrike		You blur forward, and lose the line of your strikes.	-	-
