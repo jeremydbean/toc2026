@@ -182,8 +182,10 @@ class SourceTests(unittest.TestCase):
         refresh = refresh[:refresh.index("\nend\n")]
         self.assertIn("tocMudlet.onAffects()", refresh)
         version = re.search(r'TOC_MUDLET_PACKAGE_VERSION "([\d.]+)"', src("gmcp.c")).group(1)
-        self.assertEqual(version, "1.5.20")
-        self.assertIn('tocMudlet.version = "1.5.20"', xml)
+        # At least the package that brought this (1.5.20); later packages
+        # keep it. The game and the package must agree on the number.
+        self.assertGreaterEqual(tuple(map(int, version.split("."))), (1, 5, 20))
+        self.assertIn('tocMudlet.version = "%s"' % version, xml)
 
     def test_12_the_help_says_what_the_angel_and_the_hamstring_do_not(self) -> None:
         angel = re.sub(r"\s+", " ", help_entry(area("spells.are"), "'GUARDIAN ANGEL'"))

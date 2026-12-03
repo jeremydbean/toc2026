@@ -215,7 +215,9 @@ class SourceTests(unittest.TestCase):
         self.assertIn("tonumber(affect.rounds)", xml)
         self.assertIn("payload.cooldowns", xml)
         version = re.search(r'TOC_MUDLET_PACKAGE_VERSION "([\d.]+)"', src("gmcp.c")).group(1)
-        self.assertEqual(version, "1.5.20")
+        # At least 1.5.20, which brought rounds and cooldowns; later
+        # packages keep them (the dungeon maps made 1.5.21, 2026-12-02).
+        self.assertGreaterEqual(tuple(map(int, version.split("."))), (1, 5, 20))
         self.assertIn('tocMudlet.version = "%s"' % version, xml)
         self.assertIn('version = "%s"' % version,
                       (ROOT / "mudlet" / "package" / "config.lua").read_text(encoding="utf-8"))
