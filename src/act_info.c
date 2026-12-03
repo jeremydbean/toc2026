@@ -2760,7 +2760,7 @@ void do_whois (CHAR_DATA *ch, char *argument)
 		}
 
 	    /* a little formatting */
-	    snprintf(buf, sizeof(buf), "[%2d %s %s%s ] %s%s%s%s%s%s%s%s%s%s%s%s%s%s%s\n\r",
+	    snprintf(buf, sizeof(buf), "[%2d %s %s%s ] %s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s\n\r",
 		wch->level,
 		wch->race < MAX_PC_RACE ? pc_race_table[wch->race].who_name
 					: "      ",
@@ -2777,6 +2777,10 @@ void do_whois (CHAR_DATA *ch, char *argument)
 		IS_SET(wch->act,PLR_EXCON) ? "(EXCON) " : "",
 		IS_SET(wch->act,PLR_QFLAG) ? "(Quest) " : "",
 	 	IS_SET(wch->act,PLR_CLOAKED) ? "[CLOAKED] " : "",
+		/* Only those who can see a stealthed player list them at all
+		   (can_see: holylight, the Triforce, themselves); the tag tells
+		   them why the others cannot (owner, Dec 3, 2026). */
+		IS_AFFECTED2(wch, AFF2_STEALTH) ? "[STEALTH] " : "",
 		IS_AFFECTED2(wch, AFF2_SHADOWMELD) ? "[SHADOW] " : "",
 		IS_SET(wch->act,PLR_AFK) ? "[*AFK*] " : "",
 		wch->name, IS_NPC(wch) ? "" : wch->pcdata->title);
@@ -3010,7 +3014,7 @@ void do_who( CHAR_DATA *ch, char *argument )
 	/*
 	 * Format it up.
 	 */
-	snprintf(buf, sizeof(buf), "[%2d %s %s%s ] %s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s\n\r",
+	snprintf(buf, sizeof(buf), "[%2d %s %s%s ] %s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s%s\n\r",
 	    wch->level,
             (!str_cmp(wch->name,"Blackbird") ? "Bird   "
              : (!str_cmp(wch->name,"Gravestone") ? "Tomb   "
@@ -3036,6 +3040,10 @@ void do_who( CHAR_DATA *ch, char *argument )
 	    IS_SET(wch->act, PLR_EXCON)  ? "(EXCON) "  : "",
             IS_SET(wch->act, PLR_QFLAG) ? "(Quest) " : "",
 	    IS_SET(wch->act, PLR_CLOAKED) ? "[CLOAKED] " : "",
+	    /* Listed only to those who can see them (can_see: holylight,
+	       the Triforce, themselves): the tag says why others cannot
+	       (owner, Dec 3, 2026). */
+	    IS_AFFECTED2(wch, AFF2_STEALTH) ? "[STEALTH] " : "",
 	    IS_AFFECTED2(wch, AFF2_SHADOWMELD) ? "[SHADOW] " : "",
 	    IS_SET(wch->act, PLR_AFK)     ? "[*AFK*] " : "",
 	    player_lfg( wch )             ? "(LFG) " : "",       /* lfg.c */
