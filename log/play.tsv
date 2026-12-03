@@ -59558,3 +59558,10 @@
 1796327101	cmd	Misery	54	40021	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     OFF // autoexit       ON	-	+
 1796327103	cmd	Misery	54	40021	dungeon.are	standing	100	0	-	scan		You don't see anything near you.	-	-
 1796327105	cmd	Misery	54	40021	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796327106	cmd	Misery	54	40008	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Heat breathes up through grates in the floor from fires far below. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1796327107	cmd	Misery	54	40008	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796327109	cmd	Misery	54	40012	dungeon.are	standing	100	0	-	south		A quenching hall //   Bellows the size of a house sag against the wall, their leather cracked. // A great chain hangs from the ceiling, its hook big enough to lift a	-	+
+1796327114	got	Misery	54	40012	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1796327114	coin	Misery	54	40012	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1186622857477
+1796327116	cmd	Misery	54	40012	dungeon.are	standing	100	0	-	look	in cor	Corpse of An iron golem contains: //      Nothing.	-	-
+1796327117	cmd	Misery	54	40012	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a draught of deep healing //      a flawless emerald	-	+
