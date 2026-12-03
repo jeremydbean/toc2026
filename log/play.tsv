@@ -59830,3 +59830,25 @@
 1796339535	coin	Astarte	51	40012	dungeon.are	+1	loot	autoloot	corpse of the High Priest	1206626831
 1796339537	cmd	Astarte	51	40012	dungeon.are	standing	100	0	-	scan		An ominous mummy                   -to the far West. // A Prism Cat                        -to the far West.	-	-
 1796339539	cmd	Astarte	51	40013	dungeon.are	standing	100	0	-	west		A sunken offering pool //   Water drips everywhere and runs down the steps in little green streams. // The air is hot, wet and loud with the drone of insects.	-	+
+1796339539	cmd	Astarte	51	40014	dungeon.are	standing	100	0	-	west		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339540	got	Astarte	51	40014	dungeon.are	39823	a Frayed jerkin	armor	51	13790502	autoloot	corpse of A Prism Cat
+1796339540	coin	Astarte	51	40014	dungeon.are	+1	loot	autoloot	corpse of A Prism Cat	1206626832
+1796339540	cmd	Astarte	51	40014	dungeon.are	standing	100	2	-	bs	ca	Your backstab does UNSPEAKABLE things to A Prism Cat! // Your backstab does UNSPEAKABLE things to A Prism Cat! // Your backstab does UNSPEAKABLE things to A Prism Cat!	-	+
+1796339547	got	Astarte	51	40014	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of An ominous mummy
+1796339547	coin	Astarte	51	40014	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	1206626833
+1796339552	cmd	Astarte	51	40014	dungeon.are	standing	100	0	-	look		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339554	cmd	Astarte	51	40015	dungeon.are	standing	100	0	-	west		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1796339558	cmd	Astarte	51	40015	dungeon.are	fighting	100	0	fight	unlock	south	You can't do that, you're fighting!	-	-
+1796339562	coin	Astarte	51	40015	dungeon.are	+1	loot	autoloot	corpse of the High Priest	1206626834
+1796339565	cmd	Astarte	51	40015	dungeon.are	standing	100	0	-	south		The vault's iron door is bound shut: only its key opens it.	-	-
+1796339568	cmd	Astarte	51	40015	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1796339570	cmd	Astarte	51	40015	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1796339571	cmd	Astarte	51	40018	dungeon.are	standing	100	0	-	south		A sealed offering vault //   Light falls in green shafts through holes in the broken roof.  Roots as // thick as a man have split the floor stones apart.  An iron-bound chest	-	+
+1796339576	got	Astarte	51	40018	dungeon.are	39833	a Sound ring	armor	51	13790502	get	an iron-bound chest
+1796339576	coin	Astarte	51	40018	dungeon.are	+10000000	loot	get	an iron-bound chest	1216626834
+1796339576	cmd	Astarte	51	40018	dungeon.are	standing	100	0	-	get	all chest	You get a Sound ring from an iron-bound chest. // Not an upgrade: -4% toughness over the Ring of Real Heroism. // You get 100000 silver coins from an iron-bound chest.	-	-
+1796339577	cmd	Astarte	51	40015	dungeon.are	standing	100	0	-	north		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1796339580	cmd	Astarte	51	40014	dungeon.are	standing	100	0	-	east		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339581	cmd	Astarte	51	40015	dungeon.are	standing	100	0	-	west		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1796339582	cmd	Astarte	51	40000	dungeon.are	standing	100	0	-	west		The foot of the vine stair //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The air is hot, wet and loud with the drone of insects.  The vines you	-	+
+1796339582	cmd	Astarte	51	40000	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
