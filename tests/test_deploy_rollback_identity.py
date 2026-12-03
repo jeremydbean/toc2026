@@ -152,6 +152,12 @@ class RollbackIdentityTests(unittest.TestCase):
                    TOC_DEPLOY_BIN=str(abin / "toc-deploy"), FAKE_CI=json.dumps(runs),
                    FAKE_JOBS=json.dumps(jobs), TOC_PLAYERS_PROBE=str(abin / "players"),
                    TOC_PLAYERS_WARN_SECONDS="0")
+        # An empty dungeon journal: no runs open. Without one a running
+        # game's runs cannot be counted and the deploy defers (76bcadd93).
+        journal = self.tmp / "dungeon_runs.txt"
+        journal.touch()
+        env["TOC_DUNGEON_RUNS"] = str(journal)
+        env["TOC_DEPLOY_PENDING"] = str(self.tmp / "deploy_pending.txt")
         calls = self.tmp / "auto-calls"
         calls.unlink(missing_ok=True)
         subprocess.run(["sh", str(AUTO)], env=env, capture_output=True, text=True,
