@@ -59901,3 +59901,8 @@
 1796339694	cmd	Astarte	51	40006	dungeon.are	standing	100	0	-	east		A corridor of loose flagstones //   Light falls in green shafts through holes in the broken roof.  The stones // here are carved with a calendar that ends in a picture of fangs.  Some of	-	+
 1796339694	cmd	Astarte	51	40007	dungeon.are	standing	99	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You wound yourself. // A sunken offering pool	-	+
 1796339696	cmd	Astarte	51	40008	dungeon.are	standing	98	0	-	east		A priests' stair going down //   Water drips everywhere and runs down the steps in little green streams. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1796339712	refused	Astarte	51	40008	dungeon.are	standing	98	0	-	(unknown)		Huh? Did you mean HELP or HERO?	refusal:unknown-command	-
+1796339715	cmd	Astarte	51	40008	dungeon.are	standing	98	0	-	help	dungeon	DUNGEON // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
+1796339737	laid	-	0	0	-	1011	herb	46	a juniper berry	3230	school.are	scatter
+1796339737	laid	-	0	0	-	1012	herb	42	a marjoram plant	3221	school.are	scatter
+1796339737	laid	-	0	0	-	1013	component	86	an inert gelatinous cube	16052	pirate.are	scatter
