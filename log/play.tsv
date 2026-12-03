@@ -59315,3 +59315,21 @@
 1796266440	coin	Alaric	57	29004	korzath1.are	+3400	loot	autogold	corpse of Guardian Knight	30834148044
 1796266440	coin	Alaric	57	29004	korzath1.are	+40	loot	autogold	corpse of Guardian Knight	30834148084
 1796266440	coin	Alaric	57	29004	korzath1.are	+670000	loot	autogold	corpse of Guardian Knight	30834818084
+1796266451	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1796266451	cmd	Alaric	57	29004	korzath1.are	standing	100	0	-	open		Ok.	-	-
+1796266451	area	Alaric	57	29201	korzath2.are	korzath1.are	korzath2.are	27	north
+1796266451	cmd	Alaric	57	29201	korzath2.are	standing	100	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1796266452	cmd	Alaric	57	29202	korzath2.are	standing	100	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1796266453	cmd	Alaric	57	29203	korzath2.are	standing	100	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1796266453	cmd	Alaric	57	29204	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1796266458	coin	Alaric	57	29204	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	30839818084
+1796266458	coin	Alaric	57	29204	korzath2.are	+2300	loot	autogold	corpse of a killer clown	30839820384
+1796266458	coin	Alaric	57	29204	korzath2.are	+31	loot	autogold	corpse of a killer clown	30839820415
+1796266458	coin	Alaric	57	29204	korzath2.are	+130000	loot	autogold	corpse of a killer clown	30839950415
+1796266463	cmd	Alaric	57	29204	korzath2.are	standing	100	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1796266468	cmd	Alaric	57	29204	korzath2.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796266470	cmd	Alaric	57	29205	korzath2.are	standing	100	0	-	south		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1796266472	cmd	Alaric	57	29205	korzath2.are	standing	100	0	-	kill	cl	Your punch *** DEVASTATES *** a killer clown! [-68] // Your punch <<< ERADICATES >>> a killer clown! [-176] // Your punch *** DEVASTATES *** a killer clown! [-74]	-	+
+1796266475	cmd	Alaric	57	29205	korzath2.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury wounds a killer clown. [-19] // Your crackling fists of fury maims a killer clown! [-36]	-	+
+1796266480	laid	-	0	0	-	901	herb	43	a sprig of hyssop	7647	ultima.are	scatter
+1796266481	cmd	Alaric	57	29205	korzath2.are	fighting	98	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury maims a killer clown! [-33] // Your frost-wreathed fists of fury MASSACRES a killer clown! [-50]	-	+

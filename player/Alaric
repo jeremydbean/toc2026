@@ -2,7 +2,7 @@
 Name Alaric~
 Id   22012
 Serial 1251902
-LogO 1796266402
+LogO 1796266480
 Vers 4
 Prom ~
 Race dwarf~
@@ -20,9 +20,10 @@ AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
+Cool 1796266555 'seven-sided strike'
 Cast none
 Levl 57
-Plyd 1145572
+Plyd 1145650
 ListRemorts 3  3  5  2  2 ~
 NumRemorts 3
 LegacyLife 1 3 0
@@ -117,15 +118,15 @@ Legacy 3 'dual wield'
 LegacyFlags 0 1
 Note 1790386686
 StashMax 350
-SkillDamage 518 8 57
-MeleeRatio 860 6
+SkillDamage 415 10 57
+MeleeRatio 1001 8
 Scro 22
-Room 3759
-HMV  1544 1544 2875 2875 983 983
-NewGold 108
-NewPlat 690
-NewCopp 95
-NewSilv 106
+Room 29205
+HMV  1528 1544 2836 2875 881 983
+NewGold 188
+NewPlat 698
+NewCopp 166
+NewSilv 163
 BankCP 30140053949
 IntTime 1796259484
 IntTotal 2498053949
@@ -133,7 +134,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3800
+AchKills 3802
 AchQuests 434
 AchDeaths 9
 AchExplore 5
@@ -282,7 +283,7 @@ AchSet explored-areas 197071549 1819706833 ~
 AchSet bestiary-slain 600 623-624 706 730 762 1105 1127 1312 1360 1502 1518 1524 1706 2001-2002 2005-2007 2011 2101-2102 2106 2200-2202 2205 2207 2221 2223 2226 2240 2242 2309 2319-2324 2430 2433-2435 2442 2907 3506 3705 3727-3729 4001 4052 4457-4458 4468 4600 5005 5106 5308 5716 5726 6416 6500 6505 6514 6516 7003 7006 7013 7201 7505 7601 7604 7607 7612-7613 7616 7619-7623 7625-7629 7631 7633-7634 7636 7638-7640 7642 7644-7646 7652 7654-7655 7663-7667 7801-7802 7805 8004-8005 8009 8707 8905-8906 9101 9202 9223-9224 9306 9406-9407 9537 9542 9556 9561 9578 9582 10000-10001 10005-10006 10012 10021 10032 10038 11010 13005 13008-13009 13014 13204-13206 13215 13233 13238 13242 14013 15012-15013 15021-15023 15038 16000 16004 16006-16012 16014 17715 18008 18200 18209 19131 20524 20591 24003 24202 25011 25113 25208 28102-28103 28106 28114 28117-28119 29008 29012-29013 29019 29021-29025 29030-29032 29201-29205 29232 29350-29351 29353 29910 ~
 AchSet bestiary-seen 600 623-624 706 730 762 1105 1127 1312 1360 1502 1518 1524 1706 2001-2002 2005-2007 2011 2101-2102 2106 2200-2202 2205 2207 2221 2223 2226 2240 2242 2309 2319-2324 2430 2433-2435 2442 2907 3506 3623 3705 3727-3729 4001 4052 4445 4457-4458 4468 4600 5005 5106 5308 5716 5726 6416 6500 6505 6514 6516 7003 7006 7013 7201 7505 7601 7604 7607 7612-7613 7616 7619-7623 7625-7629 7631 7633-7634 7636 7638-7640 7642 7644-7646 7652 7654-7655 7663-7669 7801-7802 7805 8004-8005 8009 8707 8905-8906 9101 9202 9223-9224 9306 9406-9407 9519-9520 9533 9537-9538 9540-9544 9556 9561-9562 9578 9582 9592 10000-10001 10005-10006 10012 10021 10032 10038 11010 13005 13008-13009 13014 13204-13206 13215 13233 13238 13242 13434 13437 13440 14013 15012-15013 15021-15023 15038 16000 16004 16006-16012 16014 17715 18008 18200 18209 19131 20524 20591 24003 24202 25008 25011 25113 25208 28102-28103 28106 28114 28117-28119 29008 29012-29013 29019 29021-29025 29030-29032 29201-29205 29232 29350-29351 29353 29910 ~
 AchSet bestiary-holiday 102434-102435 102442 104458 104468 129910 ~
-LastOut  1796266402
+LastOut  1796266480
 Rested 46163 0
 Daily 4 20751 3 1 20751
 SesLogin 1795993309
@@ -301,7 +302,7 @@ CasinoWon  51
 CasinoLost 304
 Exp  252749
 Act  4261068
-AfBy 3678910
+AfBy 3678908
 AfBy2 4106
 Comm 24576
 Mounted 0
@@ -330,13 +331,13 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 36
+Prac 29
 Trai 76
 Tutorial 0 1048576
 Save  -12
 Alig  1000
 Hit   91
-Dam   135
+Dam   149
 ACs -319 -298 -343 -97
 Attr 20 13 13 16 21
 AMod 31 14 17 28 15
@@ -384,7 +385,7 @@ Sk 1 'kick'
 Sk 100 'parry'
 Sk 1 'trip'
 Sk 95 'second attack'
-Sk 21 'third attack'
+Sk 75 'third attack'
 Sk 75 'crane dance'
 Sk 100 'fists of fury'
 Sk 75 'iron skin'
@@ -404,46 +405,46 @@ Sk 20 'psychic scream'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'empower'   0  29  50  16          0          0
-AffD 'empower'   0  29 -100  17          0          0
-AffD 'empower'   0  29  20  19          0          0
-AffD 'empower'   0  29  20  18          0          0
-AffD 'empower'   0  29  15   5          0          0
-AffD 'empower'   0  29  11   2          0          0
-AffD 'empower'   0  29  15   4          0          0
-AffD 'empower'   0  29  15   3          0          0
-AffD 'giant strength'   0  29  15   1          0          0
-AffD 'divine protection'   0  29   0   0          0       4096
-AffD 'fire shield'   0  29   0   0          0          8
-AffD 'protection evil'   0  29   0   0       8192          0
-AffD 'pass door'   0  29   0   0    1048576          0
-AffD 'fly'   0  29   0   0     524288          0
-AffD 'haste'   0  29   4   2    2097152          0
-AffD 'sanctuary'   0  29   0   0        128          0
-AffD 'empower'   0  29   0   0          0          0
-AffD 'shroud'   0  29 -35  17          0          0
-AffD 'power gloves'   0  29  42  19          0          0
-AffD 'invis'   0  29   0   0          2          0
-AffD 'detect evil'   0  29   0   0          4          0
-AffD 'detect good'   0  29   0   0          0          2
-AffD 'detect magic'   0  29   0   0         16          0
-AffD 'detect hidden'   0  29   0   0         32          0
-AffD 'detect invis'   0  29   0   0          8          0
-AffD 'frenzy'   0  29 110  17          0          0
-AffD 'frenzy'   0  29  11  19          0          0
-AffD 'frenzy'   0  29  11  18          0          0
-AffD 'giant strength'   0  29   4   1          0          0
-AffD 'divine protection'   0  29   0   0          0       4096
-AffD 'fire shield'   0  29   0   0          0          8
-AffD 'protection evil'   0  29   0   0       8192          0
-AffD 'pass door'   0  29   0   0    1048576          0
-AffD 'haste'   0  29   4   2    2097152          0
-AffD 'sanctuary'   0  29   0   0        128          0
-AffD 'shield'   0  29 -20  17          0          0
-AffD 'bless'   0  29  -8  24          0          0
-AffD 'bless'   0  29   8  18          0          0
-AffD 'armor'   0  29 -20  17          0          0
-AffD 'levitate'   0   4   0   0     524288          0
+AffD 'steel fist'   0   6  14  19          0          0
+AffD 'empower'   0  28  50  16          0          0
+AffD 'empower'   0  28 -100  17          0          0
+AffD 'empower'   0  28  20  19          0          0
+AffD 'empower'   0  28  20  18          0          0
+AffD 'empower'   0  28  15   5          0          0
+AffD 'empower'   0  28  11   2          0          0
+AffD 'empower'   0  28  15   4          0          0
+AffD 'empower'   0  28  15   3          0          0
+AffD 'giant strength'   0  28  15   1          0          0
+AffD 'divine protection'   0  28   0   0          0       4096
+AffD 'fire shield'   0  28   0   0          0          8
+AffD 'protection evil'   0  28   0   0       8192          0
+AffD 'pass door'   0  28   0   0    1048576          0
+AffD 'fly'   0  28   0   0     524288          0
+AffD 'haste'   0  28   4   2    2097152          0
+AffD 'sanctuary'   0  28   0   0        128          0
+AffD 'empower'   0  28   0   0          0          0
+AffD 'shroud'   0  28 -35  17          0          0
+AffD 'power gloves'   0  28  42  19          0          0
+AffD 'detect evil'   0  28   0   0          4          0
+AffD 'detect good'   0  28   0   0          0          2
+AffD 'detect magic'   0  28   0   0         16          0
+AffD 'detect hidden'   0  28   0   0         32          0
+AffD 'detect invis'   0  28   0   0          8          0
+AffD 'frenzy'   0  28 110  17          0          0
+AffD 'frenzy'   0  28  11  19          0          0
+AffD 'frenzy'   0  28  11  18          0          0
+AffD 'giant strength'   0  28   4   1          0          0
+AffD 'divine protection'   0  28   0   0          0       4096
+AffD 'fire shield'   0  28   0   0          0          8
+AffD 'protection evil'   0  28   0   0       8192          0
+AffD 'pass door'   0  28   0   0    1048576          0
+AffD 'haste'   0  28   4   2    2097152          0
+AffD 'sanctuary'   0  28   0   0        128          0
+AffD 'shield'   0  28 -20  17          0          0
+AffD 'bless'   0  28  -8  24          0          0
+AffD 'bless'   0  28   8  18          0          0
+AffD 'armor'   0  28 -20  17          0          0
+AffD 'levitate'   0   3   0   0     524288          0
 End
 
 #O
