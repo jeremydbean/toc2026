@@ -59341,3 +59341,17 @@
 1796266498	cmd	Alaric	57	29205	korzath2.are	standing	98	0	-	worth		You have 703 platinum, 201 gold, 186 silver, 197 copper // and 252749 experience (39551 exp to level).	-	-
 1796266502	cmd	Alaric	57	29205	korzath2.are	standing	98	0	-	kill	cl	A killer clown dodges your attack. // A killer clown parries your attack. // A killer clown parries your attack.	-	+
 1796266505	cmd	Alaric	57	29205	korzath2.are	fighting	98	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury mauls a killer clown. [-24] // Your blazing fists of fury ^^^ DESTROYS ^^^ a killer clown! [-94]	-	+
+1796266511	cmd	Alaric	57	29205	korzath2.are	fighting	95	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury DISEMBOWELS a killer clown! [-44] // Your frost-wreathed fists of fury *** DEMOLISHES *** a killer clown! [-60]	-	+
+1796266516	cmd	Alaric	57	29205	korzath2.are	fighting	94	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury hits a killer clown. [-10] // Your frost-wreathed fists of fury injures a killer clown. [-15]	-	+
+1796266521	coin	Alaric	57	29205	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	30850082746
+1796266521	coin	Alaric	57	29205	korzath2.are	+2300	loot	autogold	corpse of a killer clown	30850085046
+1796266521	coin	Alaric	57	29205	korzath2.are	+31	loot	autogold	corpse of a killer clown	30850085077
+1796266521	coin	Alaric	57	29205	korzath2.are	+130000	loot	autogold	corpse of a killer clown	30850215077
+1796266524	cmd	Alaric	57	29205	korzath2.are	standing	94	0	-	worth		You have 708 platinum, 214 gold, 209 silver, 228 copper // and 252749 experience (39551 exp to level).	-	-
+1796266526	cmd	Alaric	57	29205	korzath2.are	standing	94	0	-	wake		You are already standing.	-	-
+1796266527	cmd	Alaric	57	29205	korzath2.are	standing	94	0	-	look		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1796266528	cmd	Alaric	57	29204	korzath2.are	standing	94	0	-	north		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1796266529	area	Alaric	57	2497	dresden.are	korzath2.are	dresden.are	78	recall
+1796266529	cmd	Alaric	57	2497	dresden.are	standing	94	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1796266531	quest	Alaric	57	2497	dresden.are	emergency	recover	25040	The Crown of Eclipse	59	mirror.are	5
+1796266531	cmd	Alaric	57	2497	dresden.are	standing	94	16	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'Bandits have made off with The Crown of Eclipse!'	-	+
