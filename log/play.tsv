@@ -59124,3 +59124,13 @@
 1796266024	rare-seen	Alaric	57	2401	dresden.are	hermie	98	858	arrive
 1796266024	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
 1796266025	laid	-	0	0	-	859	herb	36	a belladonna plant	8788	kerofk.are	scatter
+1796266038	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	help	psych	'PSYCHIC SHIELD' PSYCHIC // Syntax: psychic shield //         psychic	-	+
+1796266044	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	help	psychic scream	'PSYCHIC SCREAM' PSYCHICSCREAM // Syntax: psychic scream // Every mobile in the room you could attack panics and flees, and flees	-	+
+1796266068	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	wake		You are already standing.	-	-
+1796266068	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796266069	rare-passed	Alaric	57	4649	dresden.are	hermie	98	858	45	left
+1796266069	cmd	Alaric	57	4649	dresden.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796266070	area	Alaric	57	39800	dungeon.are	dresden.are	dungeon.are	372	east
+1796266070	cmd	Alaric	57	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796266073	laid	-	0	0	-	862	component	59	a patch of lycanthrope fur	10176	glitter.are	scatter
+1796266073	cmd	Alaric	57	39800	dungeon.are	standing	100	0	-	help	dungeon	DUNGEON // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
