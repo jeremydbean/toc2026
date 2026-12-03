@@ -2193,6 +2193,11 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
     &&   !is_invulnerable( victim ) )
     {
 	victim->hit -= dam;
+	/* A dungeon boss's hit points as this blow left them, so an instant
+	   kill takes its share from those and not from what it had at its
+	   last round (dungeon_boss_cheats_death). */
+	if ( IS_NPC(victim) && victim->dungeon_tag != 0 && victim->hit > 0 )
+	    dungeon_boss_struck( victim );
 	/* Each side of a mobile's encounter (log/progress.tsv): the hit
 	   points that came off it -- never the overkill -- and of them a
 	   pet's or servant's, and what it took off a player. Kept on the

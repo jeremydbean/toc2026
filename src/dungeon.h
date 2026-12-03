@@ -89,6 +89,11 @@ bool  dungeon_steal_refused  ( CHAR_DATA *ch, CHAR_DATA *victim, const char *wha
    run is a Hard one (dungeon_loot.c's boss rates). */
 void  dungeon_boss_round     ( CHAR_DATA *ch );
 bool  dungeon_boss_cheats_death ( CHAR_DATA *killer, CHAR_DATA *victim );
+/* Whom a dungeon creature's blow on the whole room passes over: not a
+   member of its run, whatever the levels (dungeon.c). */
+bool  dungeon_area_spares    ( CHAR_DATA *ch, CHAR_DATA *vch );
+/* damage(): a dungeon boss's hit points after a blow that landed. */
+void  dungeon_boss_struck    ( const CHAR_DATA *ch );
 bool  dungeon_run_hard       ( int run_id );
 
 /* ---------------------------------------------------- wave B's stubs */

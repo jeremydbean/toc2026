@@ -139,7 +139,9 @@ bool dungeon_unique_use( CHAR_DATA *ch, const DUNIQUE *u, const DUNGEON_TUNING *
         for ( vch = room->people; vch != NULL; vch = vnext )
         {
             vnext = vch->next_in_room;
-            if ( dungeon_unique_spares( ch, vch ) || is_safe_spell( ch, vch, true ) )
+            /* Not is_safe_spell: its level rule spared a party's lowest
+               member (dungeon_area_spares). */
+            if ( dungeon_unique_spares( ch, vch ) || dungeon_area_spares( ch, vch ) )
                 continue;
             damage( ch, vch, dam, sn > 0 ? sn : TYPE_UNDEFINED, bursts[b].dam_type );
             ( *n )++;

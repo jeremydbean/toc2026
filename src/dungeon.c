@@ -4614,6 +4614,40 @@ static DUNGEON_RUN *dungeon_boss_run( const CHAR_DATA *ch )
     return run;
 }
 
+/*
+ * Whom a dungeon creature's blow on the whole room (the boss's Fire
+ * Enchanted, a unique's burst) passes over. Not is_safe_spell's rule for
+ * a mobile and a player more than five levels apart: START lets a party
+ * spread five levels and Hard's creatures stand three above the floor, so
+ * a healer at the bottom of the party who was not fighting it was never
+ * burned while the rest were (review, Dec 3, 2026). Every member of the
+ * creature's own run in the room is fair. Spared still: the creature
+ * itself and the dungeon's own, staff, a safe room, Frozen Tomb and Divine
+ * Refuge, any player who is not of the run, and -- as is_safe_spell says --
+ * a pet or a charmed creature (an area blow never hits another mobile) and
+ * all players from a creature that is charmed or a pet.
+ */
+bool dungeon_area_spares( CHAR_DATA *ch, CHAR_DATA *vch )
+{
+    DUNGEON_RUN *run;
+
+    if ( ch == NULL || vch == NULL || vch == ch || ch->in_room == NULL || vch->in_room == NULL )
+        return true;
+    if ( IS_NPC(vch) )
+        return vch->dungeon_tag != 0 || is_safe_spell( ch, vch, true );
+    if ( is_staff( vch ) || IS_IMMORTAL(vch) )
+        return true;
+    if ( !IS_NPC(ch) || ch->dungeon_tag == 0
+    ||   ( run = dungeon_run_by_id( DTAG_ID( ch->dungeon_tag ) ) ) == NULL
+    ||   dungeon_member_of( run, vch ) == NULL )
+        return true;
+    if ( IS_AFFECTED(ch, AFF_CHARM) || IS_SET(ch->act, ACT_PET) )
+        return true;
+    if ( IS_SET(ch->in_room->room_flags, ROOM_SAFE) || IS_SET(vch->in_room->room_flags, ROOM_SAFE) )
+        return true;
+    return hero_untouchable( ch, vch, true );
+}
+
 /* An average blow of the boss's, for its fire and its drain. */
 static int dungeon_boss_blow( const CHAR_DATA *ch )
 {
@@ -4716,8 +4750,7 @@ static void dungeon_affixes_act( DUNGEON_RUN *run, CHAR_DATA *ch, const int *aff
             vnext = vch->next_in_room;
             /* The party and what follows it: never the dungeon's own, never
                staff. */
-            if ( vch == ch || ( IS_NPC(vch) && vch->dungeon_tag != 0 )
-            ||   ( !IS_NPC(vch) && is_staff( vch ) ) || is_safe_spell( ch, vch, true ) )
+            if ( dungeon_area_spares( ch, vch ) )
                 continue;
             damage( ch, vch, dam, sn > 0 ? sn : TYPE_UNDEFINED, DAM_FIRE );
             hit++;
@@ -4812,9 +4845,21 @@ static void dungeon_affixes_act( DUNGEON_RUN *run, CHAR_DATA *ch, const int *aff
  * to a dungeon boss, a tenth of its hit points, never its death unless
  * that blow is enough (section 2, "Bosses"; raw_kill asks this first, as
  * it asks the goblin). Farslay sets its victim to one hit point before it
- * kills, so the blow is taken from what the boss had at its last round.
- * Staff kill outright, as everywhere.
+ * kills, so the blow is taken from what the boss had after the last blow
+ * that landed on it -- damage() keeps that (dungeon_boss_struck) as well
+ * as its rounds. It once was only its last round's, so every blow landed
+ * since came back with the instant kill (review, Dec 3, 2026). A heal
+ * since then counts: the greater of the two. Staff kill outright, as
+ * everywhere.
  */
+void dungeon_boss_struck( const CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run = dungeon_boss_run( ch );
+
+    if ( run != NULL && ch->hit > 0 )
+        run->boss_hp_seen = ch->hit;
+}
+
 bool dungeon_boss_cheats_death( CHAR_DATA *killer, CHAR_DATA *victim )
 {
     DUNGEON_RUN *run = dungeon_boss_run( victim );
