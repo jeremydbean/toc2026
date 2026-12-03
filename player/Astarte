@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796339332
+LogO 1796339412
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 660069
+Plyd 660149
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 0 2 51
-MeleeRatio 2395 2
+SkillDamage 6734 3 51
+MeleeRatio 2457 3
 Scro 22
 Room 39800
 Dungeon 3 1796340407 0 0 0
-DRenown 0 0 0 0 0 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 0 1 20 0 -
+DRenown 0 0 0 0 0 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 1 1 20 0 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 117
+NewCopp 121
 NewSilv 67
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 7
+AchKills 11
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796339332
+LastOut  1796339412
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1790843341
@@ -123,7 +123,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 90
 QuestStrk 2
-Exp  113820
+Exp  114755
 Act  131288
 AfBy 3678908
 AfBy2 4106
@@ -159,7 +159,7 @@ Save  -15
 Alig  -950
 Hit   61
 Dam   42
-ACs -147 -147 -161 -105
+ACs -159 -159 -173 -117
 Wimp  150
 Attr 20 16 18 18 19
 AMod 22 3 -1 10 -1
@@ -229,37 +229,37 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'giant strength'  35   4  15   1          0          0
-AffD 'divine protection'  30   4   0   0          0       4096
-AffD 'fire shield'  47   4   0   0          0          8
-AffD 'protection evil'  40   4   0   0       8192          0
-AffD 'pass door'  44   4   0   0    1048576          0
-AffD 'fly'  47   4   0   0     524288          0
-AffD 'haste'  33   4   4   2    2097152          0
-AffD 'sanctuary'  32   4   0   0        128          0
-AffD 'power gloves'  33   4  14  19          0          0
-AffD 'detect evil'  46   4   0   0          4          0
-AffD 'detect good'  42   4   0   0          0          2
-AffD 'detect magic'  42   4   0   0         16          0
-AffD 'detect hidden'  42   4   0   0         32          0
-AffD 'detect invis'  37   4   0   0          8          0
-AffD 'major globe'  44   4 -131  17          0          0
-AffD 'frenzy'  37   4 110  17          0          0
-AffD 'frenzy'  43   4  11  19          0          0
-AffD 'frenzy'  43   4  11  18          0          0
-AffD 'giant strength'  23   4   4   1          0          0
-AffD 'divine protection'  23   4   0   0          0       4096
-AffD 'fire shield'  44   4   0   0          0          8
-AffD 'protection evil'  40   4   0   0       8192          0
-AffD 'pass door'  46   4   0   0    1048576          0
-AffD 'fly'  48   4   0   0     524288          0
-AffD 'haste'  46   4   4   2    2097152          0
-AffD 'sanctuary'   0   4   0   0        128          0
-AffD 'stone skin'   0   4 -40  17          0          0
-AffD 'shield'  34   4 -20  17          0          0
-AffD 'bless'   0   4  -8  24          0          0
-AffD 'bless'   0   4   8  18          0          0
-AffD 'armor'   0   4 -20  17          0          0
+AffD 'giant strength'  35   3  15   1          0          0
+AffD 'divine protection'  30   3   0   0          0       4096
+AffD 'fire shield'  47   3   0   0          0          8
+AffD 'protection evil'  39   3   0   0       8192          0
+AffD 'pass door'  44   3   0   0    1048576          0
+AffD 'fly'  47   3   0   0     524288          0
+AffD 'haste'  33   3   4   2    2097152          0
+AffD 'sanctuary'  32   3   0   0        128          0
+AffD 'power gloves'  33   3  14  19          0          0
+AffD 'detect evil'  46   3   0   0          4          0
+AffD 'detect good'  41   3   0   0          0          2
+AffD 'detect magic'  42   3   0   0         16          0
+AffD 'detect hidden'  41   3   0   0         32          0
+AffD 'detect invis'  36   3   0   0          8          0
+AffD 'major globe'  44   3 -131  17          0          0
+AffD 'frenzy'  37   3 110  17          0          0
+AffD 'frenzy'  43   3  11  19          0          0
+AffD 'frenzy'  43   3  11  18          0          0
+AffD 'giant strength'  22   3   4   1          0          0
+AffD 'divine protection'  23   3   0   0          0       4096
+AffD 'fire shield'  44   3   0   0          0          8
+AffD 'protection evil'  39   3   0   0       8192          0
+AffD 'pass door'  46   3   0   0    1048576          0
+AffD 'fly'  48   3   0   0     524288          0
+AffD 'haste'  46   3   4   2    2097152          0
+AffD 'sanctuary'   0   3   0   0        128          0
+AffD 'stone skin'   0   3 -40  17          0          0
+AffD 'shield'  33   3 -20  17          0          0
+AffD 'bless'   0   3  -8  24          0          0
+AffD 'bless'   0   3   8  18          0          0
+AffD 'armor'   0   3 -20  17          0          0
 End
 
 #O
@@ -840,22 +840,10 @@ End
 #O
 Vnum 10
 Nest 0
-ShD  a very rotted corpse~
-Desc Maggots are munching on a rotting corpse.~
+ShD  an old skeleton~
+Desc An old skeleton is lying here.~
 Wear -1
 Lev  10
-Time 2
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 17
-Nest 0
-ShD  the brains of a citizen of Dresden~
-Desc The splattered brains of a citizen of Dresden are lying here.~
-Wear -1
 Time 1
 Cost 0
 Cond 25
@@ -921,6 +909,24 @@ Affect -1 51 -1 3 18 0 0
 ExDe keen dirk magic provenance~ a Keen dirk, item level 51.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339240000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear 4
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe sound torc common provenance~ a Sound torc, item level 51.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339370000.
 ~
 End
 

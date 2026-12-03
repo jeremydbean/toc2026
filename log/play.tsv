@@ -59798,3 +59798,9 @@
 1796339400	cmd	Astarte	51	40009	dungeon.are	standing	100	0	-	south		A chamber of fallen idols //   Bright birds scatter from the shadows, shrieking, and settle again.  Old // offering bowls are stacked by the wall, stained dark at the bottom.  A	-	+
 1796339400	coin	Astarte	51	40009	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1206626821
 1796339400	cmd	Astarte	51	40009	dungeon.are	standing	100	1	-	bs	spi	Your backstab does UNSPEAKABLE things to a giant spider! // Your backstab does UNSPEAKABLE things to a giant spider! // A giant spider is DEAD!!	-	+
+1796339412	item	Astarte	51	40009	dungeon.are	10	an old skeleton	type=npc corpse level=10 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
+1796339413	cmd	Astarte	51	40010	dungeon.are	standing	100	0	-	south		A gallery of jade masks //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339414	coin	Astarte	51	40010	dungeon.are	+1	loot	autoloot	corpse of the Treant	1206626822
+1796339414	cmd	Astarte	51	40010	dungeon.are	standing	100	1	-	bs	tre	Your backstab does UNSPEAKABLE things to the Treant! // Your backstab does UNSPEAKABLE things to the Treant! // The Treant is DEAD!!	-	+
+1796339415	got	Astarte	51	40010	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of The Master Cat
+1796339415	coin	Astarte	51	40010	dungeon.are	+1	loot	autoloot	corpse of The Master Cat	1206626823
