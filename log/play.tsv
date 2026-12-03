@@ -59671,3 +59671,10 @@
 1796339037	achieved	Astarte	51	2419	dummy.are	crystalline-sword	20	405	(game loop)
 1796339037	achieved	Astarte	51	2419	dummy.are	crystalline-cloak	20	425	(game loop)
 1796339046	cmd	Astarte	51	2419	dummy.are	standing	95	6	-	update	ok	The update notice will not show at login again.  HELP UPDATE reads it any time.	-	-
+1796339058	cmd	Astarte	51	2419	dummy.are	standing	95	0	-	who		[51 Dwarf   Hero  ] Astarte... the immortal mortal. // Players found: 1	-	-
+1796339061	cmd	Astarte	51	2419	dummy.are	standing	95	0	-	look		The Training Yard // [Exits: north] // A battered training dummy stands here, waiting.	-	-
+1796339063	state	Astarte	51	2419	dummy.are	lvl=51 hp=9584/10038 mana=3262/3302 mv=1910/2385 align=0 exp=113672 coin=1206320572 bank=0 qp=90 prac=0 train=0 stash=0/50 remorts=0
+1796339063	cmd	Astarte	51	2419	dummy.are	standing	95	0	-	score		| Name:       Astarte | Level:            51 | Class:       Thief | // | Played:   183 hours | Sex:            Male | Guild:     Warrior | // | Age:       26 years | Race:          Dwarf | Castle:       None |	-	+
+1796339068	area	Astarte	51	4207	dresden.are	dummy.are	dresden.are	31	recall
+1796339068	cmd	Astarte	51	4207	dresden.are	standing	95	0	-	recall		Before the Altar. // [Exits: north east south west up] // (Flying) (White Aura) (Silver Aura) The formless shape of the watcher stands guard over the city.	-	-
+1796339070	cmd	Astarte	51	4202	dresden.are	standing	95	0	-	east		Halls of Healing. // [Exits: north east south west]	-	-
