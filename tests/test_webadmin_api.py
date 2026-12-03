@@ -999,5 +999,88 @@ class WebAdminApiTests(unittest.TestCase):
                 writer.append("backup\nshutdown")
 
 
+    def test_dungeons_page_is_staff_only_read_only_and_by_serial(self) -> None:
+        """Dungeons phase 3b: the switch, the open runs from the journal (by
+        serial), recent runs from log/dungeons.tsv, tuning defaults beside
+        the live overrides, and tools/dungeon_report.py's flags and drift."""
+        with self.webadmin_client() as (server, client, temp_root):
+            headers = {"X-Admin-Token": "secret"}
+            area = temp_root / "area"
+            (area / "dungeon").mkdir(parents=True)
+            (area / "dungeon_switch.txt").write_text("open\n", encoding="ascii")
+            (area / "dungeon_runs.txt").write_text(
+                "next 9\nopen 7 1796247009 14591626 0 54 4 133148 140022\n"
+                "mode 7 hard cave\nopen 8 1796247100 99 1 20 4 133148\n"
+                "crashed 3 1796240000\n", encoding="ascii")
+            (area / "dungeon" / "tuning.dat").write_text(
+                "# defaults\nversion 12\nfloors            normal 4 hard 5\n"
+                "timers            start_cooldown 20 limit_normal 90\n", encoding="ascii")
+            (area / "dungeon" / "tuning.live.dat").write_text(
+                "# overrides\nversion 3\ntimers start_cooldown 15 limit_normal 90\n"
+                "made.up 1\n", encoding="ascii")
+            now = int(server.time.time())
+            (temp_root / "dungeons.tsv").write_text(
+                "%d\tswitch\trun=0\twho=staff open=1\n"
+                "%d\tstart\trun=5\tmode=normal theme=crypt seed=1 level=12 party=1\n"
+                "%d\tend\trun=5\treason=boss mode=normal theme=crypt affixes=strong seed=1 "
+                "level=12 floors=4/4 secs=2400 xp=900 qp=480 levels=4.40 "
+                "party=133148:thief:12>16:+4.40 tuning=12/1 overrides=0/2\n"
+                "%d\tend\trun=6\treason=wipe mode=hard theme=ember affixes=fire seed=2 "
+                "level=30 floors=2/5 secs=900 xp=10 qp=0 levels=0.10 "
+                "party=140022:mage:30>30:+0.10:died tuning=12/1 overrides=0/2\n"
+                % (now - 300, now - 290, now - 200, now - 100), encoding="latin-1")
+            with patch.object(server, "AREA_PATH", area):
+                self.assertEqual(client.get("/api/dungeons").status_code, 403)
+                self.assertEqual(client.get("/api/dungeons/report").status_code, 403)
+                data = client.get("/api/dungeons", headers=headers).json()
+            self.assertTrue(data["switch"]["open"])
+            runs = data["journal"]["open"]
+            self.assertEqual([r["run"] for r in runs], [7, 8])
+            self.assertEqual((runs[0]["mode"], runs[0]["theme"], runs[0]["members"]),
+                             ("hard", "cave", [133148, 140022]))
+            self.assertTrue(runs[1]["test"])
+            self.assertEqual(data["journal"]["next"], 9)
+            self.assertEqual(data["journal"]["crashed"], [{"run": 3, "time": 1796240000}])
+            self.assertEqual([r["run"] for r in data["recent"]], ["6", "5"], "newest first")
+            self.assertEqual(data["recent"][0]["reason"], "wipe")
+            self.assertEqual(data["recent"][1]["party"], "133148:thief:12>16:+4.40")
+            self.assertEqual(data["today"]["ends_today"], 2)
+            self.assertEqual(data["today"]["reasons_today"], {"boss": 1, "wipe": 1})
+            self.assertEqual([e["kind"] for e in data["events"]], ["switch"])
+            rows = {r["key"]: r for r in data["tuning"]["rows"]}
+            self.assertEqual(rows["timers"]["default"], "start_cooldown 20 limit_normal 90")
+            self.assertEqual(rows["timers"]["live"], "start_cooldown 15 limit_normal 90")
+            self.assertIsNone(rows["floors"]["live"])
+            self.assertTrue(rows["made.up"]["unknown"])
+            self.assertEqual((data["tuning"]["version"], data["tuning"]["live_version"],
+                              data["tuning"]["overrides"]), ("12", "3", 2))
+            # By serial only: the fixture's player is named nowhere.
+            self.assertNotIn("MiXeD", str(data))
+
+            # The report tool's own reading: a wipe share over its target.
+            (temp_root / "dungeons").mkdir()
+            (temp_root / "dungeons" / "20261202-5.tsv").write_text(
+                "1796247009000\trun\tseed=1 members=133148:12:thief:0:10:100:5:4:6:0.5\n"
+                "1796247100000\tfloor\tfloor=1 kills=20/22 secs=600\n", encoding="latin-1")
+            report = client.get("/api/dungeons/report", headers=headers).json()
+            self.assertTrue(report["available"], report)
+            self.assertEqual(report["finished"], 2)
+            self.assertEqual(report["runs_read"], 1)
+            self.assertFalse(report["partial"])
+            self.assertTrue(any("wipes" in f for f in report["flags"]), report["flags"])
+            self.assertIsInstance(report["drift"], list)
+
+            # Nothing on the page writes: both are GETs, no POST answers.
+            self.assertEqual(client.post("/api/dungeons", headers=headers).status_code, 405)
+
+        static = Path(__file__).resolve().parents[1] / "webadmin" / "static"
+        markup = (static / "index.html").read_text(encoding="utf-8")
+        script = (static / "app.js").read_text(encoding="utf-8")
+        self.assertIn('<button class="nav-item" type="button" data-admin data-view="dungeons">',
+                      markup)
+        self.assertIn('<section class="view" data-admin id="dungeons-view"', markup)
+        self.assertRegex(script, r'const ADMIN_VIEWS = new Set\(\[[^\]]*"dungeons"')
+        self.assertIn('api("/api/dungeons?limit=50", { auth: true })', script)
+
 if __name__ == "__main__":
     unittest.main()

@@ -34,6 +34,7 @@
                 <button class="nav-item" type="button" data-admin data-view="logins">Logins</button>
                 <button class="nav-item" type="button" data-admin data-view="chat">Chat</button>
                 <button class="nav-item" type="button" data-admin data-view="oracle">Oracle</button>
+                <button class="nav-item" type="button" data-admin data-view="dungeons">Dungeons</button>
                 <button class="nav-item" type="button" data-admin data-view="logs">Live logs</button>
                 <button class="nav-item" type="button" data-admin data-view="host">Host status</button>
                 <button class="nav-item" type="button" data-admin data-view="operations">Operations</button>
@@ -450,6 +451,63 @@
                         <table id="oracle-calls">
                             <thead><tr><th>When</th><th>Player</th><th>Asked</th><th>Answered</th><th>Tokens</th><th>Cost</th></tr></thead>
                             <tbody><tr><td colspan="6" class="empty-state">Admin access required.</td></tr></tbody>
+                        </table>
+                    </div>
+                </section>
+            </section>
+            <section class="view" data-admin id="dungeons-view" data-title="Dungeons">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">Random dungeons, read-only</span>
+                        <h2>Dungeons</h2>
+                    </div>
+                    <span class="timestamp" id="dungeons-updated">Not refreshed</span>
+                </div>
+                <section class="panel">
+                    <div class="panel-heading"><h3>Switch and today</h3><span class="panel-subtitle" id="dungeons-switch"></span></div>
+                    <div class="log-actions">
+                        <button class="button button-secondary compact" id="dungeons-refresh" type="button">Refresh</button>
+                        <span class="panel-subtitle" id="dungeons-today"></span>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="panel-heading"><h3>Open runs</h3><span class="panel-subtitle">From the run journal; players by serial</span></div>
+                    <div class="table-frame borderless">
+                        <table id="dungeons-open">
+                            <thead><tr><th>Run</th><th>Started</th><th>Mode</th><th>Theme</th><th>Level</th><th>Floors</th><th>Members</th></tr></thead>
+                            <tbody><tr><td colspan="7" class="empty-state">Admin access required.</td></tr></tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="panel-heading"><h3>Recent runs</h3><span class="panel-subtitle">log/dungeons.tsv, newest first</span></div>
+                    <div class="table-frame borderless">
+                        <table id="dungeons-recent">
+                            <thead><tr><th>Ended</th><th>Run</th><th>Reason</th><th>Mode</th><th>Theme</th><th>Level</th><th>Floors</th><th>Minutes</th><th>XP</th><th>QP</th><th>Party</th></tr></thead>
+                            <tbody><tr><td colspan="11" class="empty-state">Admin access required.</td></tr></tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="panel-heading"><h3>Tuning</h3><span class="panel-subtitle" id="dungeons-tuning-note"></span></div>
+                    <div class="table-frame borderless">
+                        <table id="dungeons-tuning">
+                            <thead><tr><th>Key</th><th>Default (tuning.dat)</th><th>Live override</th></tr></thead>
+                            <tbody><tr><td colspan="3" class="empty-state">Admin access required.</td></tr></tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="panel-heading"><h3>Report</h3><span class="panel-subtitle">tools/dungeon_report.py: flags and drift</span></div>
+                    <div class="log-actions">
+                        <button class="button button-secondary compact" id="dungeons-report-run" type="button">Run the report</button>
+                        <span class="panel-subtitle" id="dungeons-report-note"></span>
+                    </div>
+                    <ul class="plain-list" id="dungeons-report-flags"></ul>
+                    <div class="table-frame borderless">
+                        <table id="dungeons-drift">
+                            <thead><tr><th>Band</th><th>Class</th><th>Dungeon gear</th><th>World gear</th><th>Drift</th><th>Days</th></tr></thead>
+                            <tbody></tbody>
                         </table>
                     </div>
                 </section>

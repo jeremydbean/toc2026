@@ -7,10 +7,10 @@
     // Views that cannot show anything without the admin token. Hidden while
     // locked, and not reachable by hash either, so a stale #host bookmark
     // lands on the overview rather than an empty page.
-    const ADMIN_VIEWS = new Set(["players", "console", "logins", "chat", "oracle", "logs", "host", "operations"]);
+    const ADMIN_VIEWS = new Set(["players", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations"]);
 
     const VIEW_NAMES = new Set([
-        "overview", "world", "areas", "players", "gear", "leveling", "routes", "changes", "console", "logins", "chat", "oracle", "logs", "host", "operations",
+        "overview", "world", "areas", "players", "gear", "leveling", "routes", "changes", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
     ]);
     const SVG_NS = "http://www.w3.org/2000/svg";
 
@@ -361,6 +361,99 @@
         ])) : [node("tr", {}, [node("td", { className: "empty-state", text: "No questions yet.", attrs: { colspan: 6 } })])]));
     }
 
+    // Dungeons (phase 3b): the switch, open runs by serial, recent runs,
+    // tuning defaults beside the live overrides, and the report tool's
+    // flags and drift on demand. Read-only.
+    let dungeonsWired = false;
+    function emptyRow(text, span) {
+        return node("tr", {}, [node("td", { className: "empty-state", text, attrs: { colspan: span } })]);
+    }
+    async function loadDungeons() {
+        if (!await ensureAuth()) return;
+        if (!dungeonsWired) {
+            dungeonsWired = true;
+            byId("dungeons-refresh").addEventListener("click", () => void loadDungeons());
+            byId("dungeons-report-run").addEventListener("click", () => void loadDungeonReport());
+        }
+        let data;
+        try {
+            data = await api("/api/dungeons?limit=50", { auth: true });
+        } catch (error) {
+            byId("dungeons-today").textContent = error.message;
+            return;
+        }
+        byId("dungeons-updated").textContent = `Updated ${new Date().toLocaleTimeString()}`;
+        byId("dungeons-switch").textContent = data.switch.open ? "Open to players" : "Closed (DUNGEON ON opens them)";
+        const today = data.today || {};
+        const reasons = Object.entries(today.reasons_today || {}).map(([k, v]) => `${k} ${v}`).join(", ");
+        byId("dungeons-today").textContent =
+            `Today: ${formatNumber(today.starts_today || 0)} started, ${formatNumber(today.ends_today || 0)} ended` +
+            (reasons ? ` (${reasons})` : "") + (data.journal.next ? ` · next run #${data.journal.next}` : "");
+        const open = data.journal.open || [];
+        byId("dungeons-open").querySelector("tbody").replaceChildren(...(open.length ? open.map((r) => node("tr", {}, [
+            node("td", { text: `#${r.run}${r.test ? " (test)" : ""}` }),
+            node("td", { text: new Date(r.started * 1000).toLocaleString() }),
+            node("td", { text: r.mode || "?" }),
+            node("td", { text: r.theme || "?" }),
+            node("td", { text: String(r.level) }),
+            node("td", { text: String(r.floors) }),
+            node("td", { text: (r.members || []).map((s) => `#${s}`).join(", ") }),
+        ])) : [emptyRow("No runs open.", 7)]));
+        const recent = data.recent || [];
+        byId("dungeons-recent").querySelector("tbody").replaceChildren(...(recent.length ? recent.map((r) => node("tr", {}, [
+            node("td", { text: new Date(r.time * 1000).toLocaleString() }),
+            node("td", { text: `#${r.run}` }),
+            node("td", { text: r.reason }),
+            node("td", { text: r.mode || "normal" }),
+            node("td", { text: r.theme || "crypt" }),
+            node("td", { text: r.level }),
+            node("td", { text: r.floors }),
+            node("td", { text: r.secs ? (Number(r.secs) / 60).toFixed(1) : "" }),
+            node("td", { text: r.xp }),
+            node("td", { text: r.qp }),
+            node("td", { text: r.party }),
+        ])) : [emptyRow("No finished runs in the log.", 11)]));
+        const tuning = data.tuning || { rows: [] };
+        byId("dungeons-tuning-note").textContent =
+            `tuning.dat version ${tuning.version || "?"}; ` +
+            (tuning.live_file ? `tuning.live.dat version ${tuning.live_version || "?"}, ${tuning.overrides} override(s)` : "no live overrides");
+        byId("dungeons-tuning").querySelector("tbody").replaceChildren(...(tuning.rows.length ? tuning.rows.map((r) => node("tr", {}, [
+            node("td", { text: r.key + (r.unknown ? " (not a default: dropped)" : "") }),
+            node("td", { text: r.default ?? "" }),
+            node("td", { text: r.live ?? "" }),
+        ])) : [emptyRow("No tuning file.", 3)]));
+    }
+    async function loadDungeonReport() {
+        if (!await ensureAuth()) return;
+        byId("dungeons-report-note").textContent = "Reading the logs...";
+        let data;
+        try {
+            data = await api("/api/dungeons/report", { auth: true });
+        } catch (error) {
+            byId("dungeons-report-note").textContent = error.message;
+            return;
+        }
+        if (!data.available) {
+            byId("dungeons-report-note").textContent = `The report tool is unavailable (${data.error || "?"}).`;
+            return;
+        }
+        byId("dungeons-report-note").textContent =
+            `${formatNumber(data.finished)} finished runs, ${formatNumber(data.runs_read)} run files read` +
+            (data.partial ? " (newest only: run tools/dungeon_report.py for all)" : "");
+        const flags = data.flags || [];
+        byId("dungeons-report-flags").replaceChildren(...(flags.length ? flags.map((f) => node("li", { text: f }))
+            : [node("li", { text: "Nothing outside its target." })]));
+        const drift = data.drift || [];
+        byId("dungeons-drift").querySelector("tbody").replaceChildren(...(drift.length ? drift.map((d) => node("tr", {}, [
+            node("td", { text: d.band }),
+            node("td", { text: d.class }),
+            node("td", { text: String(d.dungeon) }),
+            node("td", { text: String(d.world) }),
+            node("td", { text: `${(d.drift * 100).toFixed(1)}%` }),
+            node("td", { text: String(d.days) }),
+        ])) : [emptyRow("No drift data yet.", 6)]));
+    }
+
     async function loadView(view) {
         // The Admin and Game lights sit in the top bar, which every view
         // shares, so they are refreshed here rather than inside one view.
@@ -378,6 +471,7 @@
         else if (view === "leveling") await loadLeveling();
         else if (view === "changes") await loadChanges();
         else if (view === "oracle") await loadOracle();
+        else if (view === "dungeons") await loadDungeons();
     }
 
     // The game's CHANGES list (area/changes.dat). Public: staff entries

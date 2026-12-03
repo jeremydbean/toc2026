@@ -3572,6 +3572,221 @@ async def oracle_usage(
     return await asyncio.to_thread(oracle_report, limit)
 
 
+# --------------------------------------------------------------- dungeons
+# Dungeons phase 3b: the staff page. Read-only, behind the admin token like
+# every protected view. Players appear by serial only, as the dungeon logs
+# and the run journal keep them (the game writes no names there, and nothing
+# here looks one up). Sources: area/dungeon_switch.txt, area/dungeon_runs.txt
+# (the open runs' journal), area/dungeon/tuning.dat and tuning.live.dat, and
+# log/dungeons.tsv; the report is tools/dungeon_report.py's own reading of
+# log/dungeons.tsv and the host-only log/dungeons/ run files.
+DUNGEON_SUMMARY_LINES = 4000
+DUNGEON_REPORT_BYTES = 64 * 1024 * 1024
+DUNGEON_EVENT_KINDS = {"switch", "tune", "reload"}
+
+
+def _dungeon_log_dir() -> Path:
+    return Path(os.getenv("DUNGEON_LOG_DIR") or DEFAULT_LOG.parent)
+
+
+def _dungeon_read(path: Path, limit: int = 1024 * 1024) -> str:
+    try:
+        with path.open("rb") as fh:
+            return fh.read(limit).decode("latin-1")
+    except OSError:
+        return ""
+
+
+def _dungeon_fields(text: str) -> Dict[str, str]:
+    """key=value words of a dungeons.tsv row; `party=`/`name=` as written."""
+    out: Dict[str, str] = {}
+    for word in (text or "").split():
+        key, eq, value = word.partition("=")
+        if eq and re.fullmatch(r"[a-z_.]{1,24}", key):
+            out[key] = value[:400]
+    return out
+
+
+def dungeon_journal(area: Path) -> Dict[str, Any]:
+    """The open runs, the next run id and the runs a crash closed."""
+    runs: Dict[int, Dict[str, Any]] = {}
+    crashed = []
+    next_id = None
+    for line in _dungeon_read(area / "dungeon_runs.txt").splitlines():
+        words = line.split()
+        if not words:
+            continue
+        try:
+            if words[0] == "next" and len(words) >= 2:
+                next_id = int(words[1])
+            elif words[0] == "open" and len(words) >= 7:
+                rid = int(words[1])
+                runs[rid] = {
+                    "run": rid, "started": int(words[2]), "seed": int(words[3]),
+                    "test": words[4] == "1", "level": int(words[5]), "floors": int(words[6]),
+                    "members": [int(w) for w in words[7:11] if w.isdigit()],
+                    "mode": "", "theme": "",
+                }
+            elif words[0] == "mode" and len(words) >= 4 and int(words[1]) in runs:
+                runs[int(words[1])].update(mode=words[2][:16], theme=words[3][:16])
+            elif words[0] == "crashed" and len(words) >= 3:
+                crashed.append({"run": int(words[1]), "time": int(words[2])})
+        except ValueError:
+            continue
+    return {"open": sorted(runs.values(), key=lambda r: r["run"]), "next": next_id,
+            "crashed": crashed[-20:]}
+
+
+def dungeon_tuning_rows(path: Path) -> Tuple[str, Dict[str, str]]:
+    """A tuning file's version and its rows, key -> the rest of the line."""
+    version, rows = "", {}
+    for line in _dungeon_read(path).splitlines():
+        line = line.split("#", 1)[0].strip()
+        if not line:
+            continue
+        key, _, rest = line.partition(" ")
+        if key == "version":
+            version = rest.strip()[:32]
+        elif re.fullmatch(r"[a-z][a-z0-9_.]{0,47}", key):
+            rows[key] = " ".join(rest.split())[:400]
+    return version, rows
+
+
+def dungeon_overview(limit: int = 30) -> Dict[str, Any]:
+    area = AREA_PATH
+    switch_text = _dungeon_read(area / "dungeon_switch.txt", 4096)
+    default_version, defaults = dungeon_tuning_rows(area / "dungeon" / "tuning.dat")
+    live_path = area / "dungeon" / "tuning.live.dat"
+    live_version, live = dungeon_tuning_rows(live_path)
+    tuning = [{"key": k, "default": v, "live": live.get(k)} for k, v in defaults.items()]
+    tuning += [{"key": k, "default": None, "live": v, "unknown": True}
+               for k, v in live.items() if k not in defaults]
+
+    summary = _dungeon_log_dir() / "dungeons.tsv"
+    ends, events = [], []
+    today = int(time.time()) // 86400
+    counts = {"starts_today": 0, "ends_today": 0, "reasons_today": {}}
+    try:
+        text = tail_log_file(summary, DUNGEON_SUMMARY_LINES) if summary.exists() else ""
+    except OSError:
+        text = ""
+    for line in text.splitlines():
+        parts = line.split("\t")
+        if len(parts) < 4 or not parts[0].isdigit():
+            continue
+        when, kind = int(parts[0]), parts[1][:16]
+        rid = parts[2].partition("=")[2]
+        fields = _dungeon_fields(parts[3])
+        if kind == "start" and when // 86400 == today:
+            counts["starts_today"] += 1
+        if kind == "end":
+            if when // 86400 == today:
+                counts["ends_today"] += 1
+                reason = fields.get("reason", "?")
+                counts["reasons_today"][reason] = counts["reasons_today"].get(reason, 0) + 1
+            ends.append({"time": when, "run": rid, **{k: fields.get(k, "") for k in (
+                "reason", "mode", "theme", "affixes", "level", "floors", "secs", "xp", "qp",
+                "levels", "party", "tuning", "overrides")}})
+        elif kind in DUNGEON_EVENT_KINDS:
+            events.append({"time": when, "kind": kind, "run": rid,
+                           "fields": parts[3][:300]})
+    return {
+        "switch": {"open": switch_text.startswith("open"),
+                   "file": (area / "dungeon_switch.txt").exists()},
+        "journal": dungeon_journal(area),
+        "recent": ends[::-1][:limit],
+        "events": events[::-1][:20],
+        "today": counts,
+        "tuning": {"version": default_version, "live_version": live_version or None,
+                   "live_file": live_path.exists(),
+                   "overrides": sum(1 for r in tuning if r["live"] is not None),
+                   "rows": tuning},
+    }
+
+
+def _dungeon_report_module():
+    import importlib.util
+    path = REPOSITORY_ROOT / "tools" / "dungeon_report.py"
+    spec = importlib.util.spec_from_file_location("toc_dungeon_report", path)
+    if spec is None or spec.loader is None:
+        raise ImportError(str(path))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def dungeon_report() -> Dict[str, Any]:
+    """tools/dungeon_report.py's flags and drift, as it reads the logs.
+    The run files are read newest first up to DUNGEON_REPORT_BYTES, so a
+    full log/dungeons/ (300 MB) cannot stall the page."""
+    try:
+        report = _dungeon_report_module()
+    except Exception as exc:  # the tool missing or broken
+        return {"available": False, "error": type(exc).__name__}
+    folder = _dungeon_log_dir()
+    summary = report.read_summary(folder / "dungeons.tsv")
+    runs: Dict[str, list] = {}
+    files = []
+    run_dir = folder / "dungeons"
+    if run_dir.is_dir():
+        try:
+            files = sorted(run_dir.glob("*.tsv"), key=lambda f: f.stat().st_mtime,
+                           reverse=True)
+        except OSError:
+            files = []
+    used, partial = 0, False
+    for path in files:
+        try:
+            size = path.stat().st_size
+        except OSError:
+            continue
+        if used + size > DUNGEON_REPORT_BYTES:
+            partial = True
+            break
+        used += size
+        rows = []
+        for line in _dungeon_read(path, size).splitlines():
+            parts = line.split("\t", 2)
+            if len(parts) < 3:
+                continue
+            row = report.parse_fields(parts[2])
+            row["_ms"] = int(parts[0]) if parts[0].lstrip("-").isdigit() else 0
+            row["_kind"] = parts[1]
+            rows.append(row)
+        runs[path.stem.partition("-")[2]] = rows
+    try:
+        flags = report.flags(summary, runs)
+        drift = report.drift(summary)
+    except Exception as exc:
+        return {"available": False, "error": type(exc).__name__}
+    return {
+        "available": True,
+        "runs_read": len(runs), "partial": partial,
+        "finished": sum(1 for r in summary if r.get("_kind") == "end"),
+        "flags": flags[:200],
+        "drift": [{"band": k[0], "class": k[1], "dungeon": round(v["dungeon"], 2),
+                   "world": round(v["world"], 2), "drift": round(v["drift"], 4),
+                   "days": len(v.get("days", []))} for k, v in sorted(drift.items())],
+    }
+
+
+@app.get("/api/dungeons")
+async def dungeons_overview(
+    limit: int = Query(default=30, ge=1, le=200),
+    _: None = Depends(verify_token),
+) -> Dict[str, Any]:
+    """The dungeons for staff: the switch, the open runs (by serial), the
+    last finished runs from log/dungeons.tsv and the tuning, defaults beside
+    the live overrides. Read-only."""
+    return await asyncio.to_thread(dungeon_overview, limit)
+
+
+@app.get("/api/dungeons/report")
+async def dungeons_report(_: None = Depends(verify_token)) -> Dict[str, Any]:
+    """tools/dungeon_report.py's flags and drift over the dungeon logs."""
+    return await asyncio.to_thread(dungeon_report)
+
+
 @app.get("/api/auth/check")
 async def check_auth(_: None = Depends(verify_token)) -> Dict[str, bool]:
     return {"authenticated": True}

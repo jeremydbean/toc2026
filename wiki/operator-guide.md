@@ -545,6 +545,8 @@ GET  /api/player/{name}
 GET  /api/logins
 GET  /api/channels
 GET  /api/oracle
+GET  /api/dungeons
+GET  /api/dungeons/report
 POST /api/announce
 POST /api/wizinfo
 POST /api/command

@@ -680,6 +680,7 @@ intentionally available to players.
 | `GET /api/host/actions`, `POST /api/host/actions` | List and request the live host's fixed maintenance actions (only where `toc-host-action` is installed; see [disaster-recovery.md](disaster-recovery.md)) |
 | `GET /api/channels` | Public channel history from `log/channels.tsv` |
 | `GET /api/logins` | Login journal |
+| `GET /api/dungeons`, `GET /api/dungeons/report` | Dungeons (read-only): the switch, open runs by serial, recent runs from `log/dungeons.tsv`, tuning defaults beside live overrides; the report is `tools/dungeon_report.py`'s flags and drift |
 | `POST /api/announce` | Queue an announcement to every player online |
 
 `POST /api/reload` swaps the dashboard parser only after the new parse has no
