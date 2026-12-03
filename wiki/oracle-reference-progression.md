@@ -123,18 +123,9 @@ left. Quest "minutes" are game ticks of roughly a minute.
   multiplies it by five (never both). Then the streak bonus is added.
 - Coin: a hunt pays the coin of 2 to 6 kills at your level, a recovery 3
   to 6; rush doubles it and emergency multiplies it by five.
-- Streak: each ordinary quest completed in a row raises the bonus on the
-  next one's points:
-
-| Quests in a row | Bonus per quest | Bonus reached |
-|---|---|---|
-| 1 to 5 | +10% each | 50% at 5 |
-| 6 to 15 | +5% each | 100% at 15 |
-| 16 to 30 | +3% each | 145% at 30 |
-| 31 to 50 | +2% each | 185% at 50 |
-| beyond 50 | +1% each | capped at 300% |
-
-(The quest shop's own list still says "max +50%"; the real cap is 300%.)
+- Streak: each ordinary quest completed in a row adds +10% to the next
+  one's points, up to +50% at five in a row. The streak keeps counting
+  past five (AQUEST INFO shows it) but the bonus stays at +50%.
 
 - Gamble: after each ordinary quest the points are offered double or
   nothing. `aquest gamble yes` is a 50% chance of double, otherwise zero;

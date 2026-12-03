@@ -5432,6 +5432,8 @@ always worth more without the reward running away:
 | 31-50 | +2% | 185% at fifty |
 | 51+ | +1% | to `QUEST_STREAK_BONUS_MAX` (300%) |
 
+**Superseded Dec 3, 2026:** the owner set the bonus back to +10% a quest, at most +50% (five in a row), matching AQUEST INFO; `QUEST_STREAK_BONUS_MAX` is 50. The curve above is history.
+
 Two rules if you touch the curve. **The first tier stays as it is** --
 changing it would make somebody's existing streak worth less than it
 was yesterday. And **the cap is load bearing**: `queststreak` is a
@@ -8952,7 +8954,7 @@ Items 3 and 13-16 of "Open work as of Dec 2, 2026" above; `tests/test_dungeon_va
 - **`_game_context()` is never sent to the model** (only `_relevant_docs`' few sections, 6000-char budget, are); it is the answer-cache namespace digest. It is no longer cut at 120,000 characters (the last doc's tail was missing from the digest): `_CONTEXT_MAX_CHARS` 400,000 only stops a runaway file.
 - **`_terms` expands players' shorthand** (`_ABBREV`: xp/exp, qp, pk, hp) before the three-letter minimum dropped it, for the doc ranking and the HELP search alike.
 - **More references (Dec 2, 2026, second pass):** `wiki/oracle-reference-places.md` (guild halls, every trainer with WALKTO word and route, services, areas by distance), `-mechanics.md` (stat tables, skill success/improvement, practice/train/gain, hit/damage/parry formulas, fatality, regeneration, hunger, carrying, experience), `-progression.md` (hero and remort rules and costs, AQUEST and quest shop, death/corpses/resurrection, stash and bank prices, where to level by band, holidays, channels), `-hyrule.md` (the player-facing parts of hyrule-area.md), plus `gear-guide.md` and `gear-comparison.md`, all in `_DOC_FILES` after the update guide. Staff, hosting, recovery, building, design and review pages are never hers (a test holds the list to that). Sections longer than `_DOC_SECTION_CHARS` are split between paragraphs into "(part n of m)" sections (`_split_text`), and `_DOC_SKIP_SECTIONS` drops the client guide's admin/host sections and her own page. `_terms` keeps two-digit numbers ("level at 30"). `OracleUpdateGuideTests.GAP_QUESTIONS` holds 18 route/formula/cost/levelling questions to their sections, and the privacy test reads every section she can be sent (no player names, keys, tokens, non-loopback IPs, host or sudo commands).
-- **Write the references as the game is:** they are source-derived; when a formula, price, route or trainer changes, change the page. The progression page notes the quest shop's own list still says the streak bonus maxes at +50% while the code caps it at 300%; the bank pays 0.25% a day (player-guide.md said 1%, corrected).
+- **Write the references as the game is:** they are source-derived; when a formula, price, route or trainer changes, change the page. The streak bonus is +50% at most (owner, Dec 3, 2026; it was 300% in code while AQUEST INFO said +50%); the bank pays 0.25% a day (player-guide.md said 1%, corrected).
 
 ## Dungeons: rarity in item lists (Dec 2, 2026)
 Owner asked to see a piece's colour/rarity in chests, on the ground and in corpses; wave B had deferred it.
@@ -9137,3 +9139,6 @@ Owner: "make this more valuable for players." Two systems, each in a file of its
 - **Not a game bug:** uniques are meant to be aggressive mini-boss strength, and staff CLEAR keeping them is documented ("CLEAR (not ALL) leaves it standing").
 - **Fix (test only):** after CLEAR the test reads STAT's `Unique: ... in room N`, and if there is one, staff go there and `slay unique` (STAT then says "slain or gone"). The guardian stays alive for the stair checks. A sweep of seeds 1-279 through the same walk found no other refusal (no movement or modifier stops on floor 1; the trapped corridors -- room affects, 2d4 a crossing at level 12 -- took the 20-hp mortal down to 5, so it now has 200 hp).
 - **Other live tests that CLEAR and then walk a low-level mortal** (phase2a, phase3b, events, layouts, core, log, mob_protection) can meet the same unique ~10% of floors; if one flakes with "still fighting", slay the unique the same way rather than pin a seed.
+
+## Quest streak bonus is +50% at most (Dec 3, 2026)
+- The owner confirmed the AQUEST INFO screen's "+10% per quest in a row (max +50%)" is the rule. `quest_streak_bonus` (quest.c) is now `UMIN(queststreak, 5) * 10` and `QUEST_STREAK_BONUS_MAX` is 50; the 300% curve is gone. HELP AQUEST, the player guide, the Oracle's progression reference and CHANGES (20261203queststreak) say +50%. `tests/test_quest_streak_cap.py` pins it.

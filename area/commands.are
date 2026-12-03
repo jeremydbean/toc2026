@@ -1922,8 +1922,9 @@ times.  AQUEST alone lists the subcommands; the first letter is enough.
   - GAMBLE YES risks the points you earned on an even chance of double,
     NO keeps them; settle it before your next quest.  NEVER always keeps
     them, ASK brings the offer back.
-  - Quests in a row build a streak bonus of up to 300%.  Aborting, timing
-    out or quitting ends it -- except an EMERGENCY that runs out of time.
+  - Quests in a row build a streak bonus: +10% each, up to 50%.
+    Aborting, timing out or quitting ends it -- except an EMERGENCY
+    that runs out of time.
   - The wait between quests runs while you are logged out too.
   - Completed quests may be turned in to any questmaster for coin and a
     pending quest-point reward (see GAMBLE above).

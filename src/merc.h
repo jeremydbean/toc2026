@@ -391,7 +391,7 @@ typedef enum
 #define MAX_HUNTERS             50
 /* How far a questing streak can lift the point reward, in percent.
    See quest_streak_bonus() for the curve that climbs to it. */
-#define QUEST_STREAK_BONUS_MAX  300
+#define QUEST_STREAK_BONUS_MAX  50     /* +10% a quest in a row, five deep */
 
 /* An emergency contract: rare, short, and worth a great deal.
    The multiplier is the whole reward, not an addition to the rush

@@ -816,7 +816,7 @@ crown, Gravestone's sceptre, Tifarah's heart and the Signet of Killuminati --
 and each is bound to you and vanishes when the quest ends. Most quests allow 10
 to 30 minutes; about one in five is a RUSH (5 to 8 minutes, double points) and
 one in twenty an EMERGENCY (5 minutes, five times the points). Quests in a row
-build a streak bonus of up to 300% more points. Abandoning a quest, quitting
+build a streak bonus of +10% each, up to 50% more points. Abandoning a quest, quitting
 on one or running out of time ends the streak, except an EMERGENCY that runs
 out of time, which keeps it. The wait between quests runs while you are logged
 out too.

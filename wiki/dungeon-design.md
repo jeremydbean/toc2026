@@ -369,7 +369,7 @@ Why, from the gear guide: casters' damage is set by level and skill, so their ge
 
 ## 7. Quest points (one currency with AQUEST) and the hero track
 **What AQUEST pays.**
-- The code: base pay 10-40 (quest.c:808); emergency 5% ×5, rush 19% ×2 (quest.c:1879-1915); streak bonus up to +300% (quest.c:244-264); the gamble is a fair coin; cooldown 5 minutes at 50+, 15 below (quest.c:924); hero 7000/5000 at level 50 (quest.c:45-46, 1482-1490).
+- The code: base pay 10-40 (quest.c:808); emergency 5% ×5, rush 19% ×2 (quest.c:1879-1915); streak bonus +10% a quest in a row, up to +50% (quest_streak_bonus); the gamble is a fair coin; cooldown 5 minutes at 50+, 15 below (quest.c:924); hero 7000/5000 at level 50 (quest.c:45-46, 1482-1490).
 - Measured: **232 an hour at 50+ (30.2 hours to hero)**. Below 50: about **145 an hour**, derived from the code.
 
 **Below 50, quest points are paid for levels gained.** At each floor clear (mini-boss dead and 75% of ordinary enemies dead), a member gets **105 quest points per level of dungeon XP gained on that floor**. That counts XP after the cap and without rested XP; remorted characters get ×0.71.
