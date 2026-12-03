@@ -1573,6 +1573,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	fprintf( fp, "TutPending %d\n", ch->pcdata->tutorial_pending );
     if ( ch->pcdata != NULL && ch->pcdata->helper )
 	fprintf( fp, "Helper 1\n" );
+    if ( ch->pcdata != NULL && ch->pcdata->herald_pamphlet )
+	fprintf( fp, "HeraldPamphlet 1\n" );
     if ( ch->pcdata != NULL && ch->pcdata->screenreader )
 	fprintf( fp, "ScreenReader 1\n" );
     if ( ch->pcdata != NULL && ch->pcdata->combat_verbosity > 0 )
@@ -5054,6 +5056,8 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	case 'H':
 	    /* lfg.c: marked as a helper (written only when set). */
 	    KEY( "Helper",	ch->pcdata->helper,	fread_number( fp ) != 0 );
+	    /* dungeon_herald.c: his pamphlet given (written only when set). */
+	    KEY( "HeraldPamphlet", ch->pcdata->herald_pamphlet, fread_number( fp ) != 0 );
 	    KEY( "Hitroll",	ch->hitroll,		fread_number( fp ) );
 	    KEY( "Hit",		ch->hitroll,		fread_number( fp ) );
 	    KEY( "HyruleSecrets", ch->pcdata->hyrule_secrets,

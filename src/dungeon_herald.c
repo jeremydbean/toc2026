@@ -14,6 +14,11 @@
  *     came;                                                                *
  *   - never to a player who is AFK, fighting, asleep, link-dead, or who    *
  *     is in a run or started one today (dungeon_ran_today).                *
+ *   - (Dec 3, 2026, owner) He rings his handbell and hands each character  *
+ *     a pamphlet (READ PAMPHLET) the first time they meet -- as they walk  *
+ *     in on him, he on them, or at his next beat -- and never again: the  *
+ *     gift is saved (HeraldPamphlet). Not while the dungeons are closed,  *
+ *     not to staff or anyone above level 59, nor on the terms above.       *
  *                                                                          *
  * Time is counted in beats: one beat is one of his mobile updates (every   *
  * PULSE_MOBILE, 4 seconds), so the test clock's TESTCLOCK PULSE moves him  *
@@ -228,6 +233,83 @@ static bool herald_yell( CHAR_DATA *mob )
     return true;
 }
 
+/* Whether he may hand this player his pamphlet now: the first time, the
+   dungeons open, the player one who may go (level 59 or below, not staff)
+   and one he may speak to. */
+static bool herald_owes_pamphlet( CHAR_DATA *mob, CHAR_DATA *vch )
+{
+    return mob != NULL && vch != NULL && !IS_NPC(vch) && vch->pcdata != NULL
+        && !vch->pcdata->herald_pamphlet
+        && vch->level <= 59 && !IS_IMMORTAL(vch)
+        && mob->in_room != NULL && vch->in_room == mob->in_room
+        && mob->fighting == NULL && mob->position == POS_STANDING
+        && dungeon_is_open( ) && herald_may_tell( vch ) && can_see( mob, vch );
+}
+
+/* The bell, and the pamphlet into their hands (at their feet when their
+   hands are full). Marked at once, so it is given once. */
+static void herald_give_pamphlet( CHAR_DATA *mob, CHAR_DATA *vch )
+{
+    OBJ_INDEX_DATA *index = get_obj_index( OBJ_VNUM_DUNGEON_PAMPHLET );
+    OBJ_DATA *pamphlet;
+
+    if ( index == NULL || ( pamphlet = create_object( index, 0 ) ) == NULL )
+        return;
+    vch->pcdata->herald_pamphlet = true;
+    act( "$n rings a brass handbell at you: 'The dungeons are open! Here, read this.'",
+         mob, NULL, vch, TO_VICT );
+    act( "$n rings a brass handbell and hands $N a pamphlet.", mob, NULL, vch, TO_NOTVICT );
+    if ( vch->carry_number + get_obj_number( pamphlet ) > can_carry_n( vch ) )
+    {
+        obj_to_room( pamphlet, vch->in_room );
+        act( "$n sets a pamphlet about the dungeons at your feet, your hands being full.",
+             mob, NULL, vch, TO_VICT );
+    }
+    else
+    {
+        obj_to_char( pamphlet, vch );
+        act( "$n hands you a pamphlet about the dungeons.", mob, NULL, vch, TO_VICT );
+    }
+    send_to_char( "READ PAMPHLET to read it, or HELP DUNGEON.\n\r", vch );
+}
+
+/* Everyone in his room he owes a pamphlet. */
+static void herald_greet_room( CHAR_DATA *mob )
+{
+    CHAR_DATA *vch, *vnext;
+
+    if ( mob->in_room == NULL )
+        return;
+    for ( vch = mob->in_room->people; vch != NULL; vch = vnext )
+    {
+        vnext = vch->next_in_room;
+        if ( herald_owes_pamphlet( mob, vch ) )
+            herald_give_pamphlet( mob, vch );
+    }
+}
+
+void dungeon_herald_entered( CHAR_DATA *ch )
+{
+    CHAR_DATA *mob;
+
+    if ( ch == NULL || ch->in_room == NULL )
+        return;
+    if ( dungeon_herald_mob( ch ) )
+    {
+        herald_greet_room( ch );
+        return;
+    }
+    if ( IS_NPC(ch) || ch->pcdata == NULL || ch->pcdata->herald_pamphlet )
+        return;
+    for ( mob = ch->in_room->people; mob != NULL; mob = mob->next_in_room )
+        if ( dungeon_herald_mob( mob ) )
+        {
+            if ( herald_owes_pamphlet( mob, ch ) )
+                herald_give_pamphlet( mob, ch );
+            return;
+        }
+}
+
 /* Only one herald counts the beats and speaks: one a staff member loads
    beside the reset one would otherwise double his pace. */
 static bool herald_is_the_voice( CHAR_DATA *mob )
@@ -256,6 +338,9 @@ bool spec_dungeon_herald( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg 
         return false;
 
     herald_beat++;
+    /* Anyone come into his room another way (a login, a transfer): the
+       pamphlet, once. */
+    herald_greet_room( mob );
     if ( herald_next_yell == 0 )
     {
         herald_next_say = herald_beat;

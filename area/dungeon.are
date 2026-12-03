@@ -215,6 +215,9 @@ He keeps it short:
     somebody has come to town since his last yell.
   - He says nothing to anyone AFK, asleep or fighting, or to anyone who is
     in a dungeon run or started one today.
+  - The first time you meet him while the dungeons are open, he rings his
+    handbell and hands you a pamphlet (READ PAMPHLET).  Only once: he
+    remembers whom he has given one.
 
 Nobody may fight, charm or lure him, and he never leaves Dresden.
 
@@ -818,6 +821,32 @@ paper~
 28 0 AO
 0 0 0 0 0
 1 1 0 P
+#39805
+pamphlet dungeon dungeons herald folded~
+a pamphlet about the dungeons~
+A folded pamphlet about the dungeons lies here.~
+paper~
+13 0 A
+0 0 0 0 0
+0 0 0 P
+E
+pamphlet dungeon dungeons herald folded~
+A folded pamphlet, stamped with the Dungeon Warden's seal, reads:
+
+  THE DUNGEONS BENEATH THE HALL OF HEROES
+  From the centre of Oak Tree Square go DOWN, then EAST, to the hall
+  where Hollis Vane, the Dungeon Warden, keeps the way in.
+
+  - Levels 5 to 59, alone or in a group of up to four close in level.
+  - DUNGEON START begins a run, DUNGEON START HARD a harder one; your
+    group follows its leader with DUNGEON JOIN <leader>.
+  - Four floors that grow with you.  A guardian holds each stair down,
+    and the boss waits at the bottom.
+  - Gear made for your class, gems, quest points, and Dungeon Marks to
+    spend with the Warden.
+
+  HELP DUNGEON tells everything.  PRAY to ask the Oracle.
+~
 #39820
 dungeon weapon~
 a dungeon weapon~

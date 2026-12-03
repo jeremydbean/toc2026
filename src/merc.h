@@ -3041,6 +3041,9 @@ struct  pc_data
     /* lfg.c: HELPER (saved, "Helper 1" under case 'H') and the LFG mark,
        with when the helpers were last told of it (memory only). */
     bool                helper;
+    /* The dungeon herald has handed this character his pamphlet
+       (dungeon_herald.c): once only. Saved as HeraldPamphlet, case 'H'. */
+    bool                herald_pamphlet;
     bool                screenreader;         /* SCREENREADER (ScreenReader 1, case 'S') */
     /* SCREENREADER COMBAT: 0 every blow, 1 brief (yours and those at you
        that land), 2 quiet (none but a big one at you). Only routine blow

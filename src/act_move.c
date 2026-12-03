@@ -1750,6 +1750,10 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
     if ( gone_after_blow( ch, to_room ) )
         return;
 
+    /* The dungeon herald rings his bell and hands a newcomer his
+       pamphlet, once a character (dungeon_herald.c). */
+    dungeon_herald_entered( ch );
+
     /* Check for mob actions (Haiku) */
     for ( fch = to_room->people; fch != NULL; fch = fch_next )
     {

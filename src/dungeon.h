@@ -214,6 +214,10 @@ bool  dungeon_is_open        ( void );       /* the switch (dungeon_herald.c) */
 bool  dungeon_ran_today      ( CHAR_DATA *ch );  /* in a run, or started one today */
 #define MOB_VNUM_DUNGEON_HERALD 2411            /* dresden.are: walks Dresden */
 bool  dungeon_herald_mob     ( const CHAR_DATA *ch );  /* is_safe, is_safe_spell */
+/* move_char: a player walked in on the herald, or he on them -- his bell
+   and his pamphlet, once a character (dungeon_herald.c). */
+void  dungeon_herald_entered ( CHAR_DATA *ch );
+#define OBJ_VNUM_DUNGEON_PAMPHLET 39805         /* dungeon.are: the herald's pamphlet */
 const struct dtune_table    *dungeon_tuning_table( void );
 
 #endif /* DUNGEON_H */

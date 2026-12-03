@@ -339,6 +339,72 @@ class OpenTests(unittest.TestCase):
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
+class PamphletTests(unittest.TestCase):
+    """His bell and his pamphlet (owner, Dec 3, 2026): to each character
+    the first time they meet while the dungeons are open, saved, and
+    never again -- clear, and no spam."""
+
+    BELL = "rings a brass handbell at you"
+
+    def test_once_a_character(self) -> None:
+        with LiveMud(clock="freeze", extra_env=ENV) as mud:
+            make(mud, "Zhpstaff", Levl=70, Room=HALL)
+            make(mud, "Zhpnew", Levl=20, Room=NORTH)
+            make(mud, "Zhpvet", Levl=20, Room=NORTH, HeraldPamphlet="1")
+            make(mud, "Zhphero", Levl=60, Room=NORTH)
+            make(mud, "Zhpstill", Levl=20, Room=SQUARE)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as new, \
+                    mud.connect(timeout=120) as vet, mud.connect(timeout=120) as hero:
+                login(st, "Zhpstaff", PW)
+                for c, name in ((new, "Zhpnew"), (vet, "Zhpvet"), (hero, "Zhphero")):
+                    login(c, name, PW)
+                self.assertEqual(herald_room(st), SQUARE)
+
+                # Closed: nothing yet.
+                st.must("dungeon off", "CLOSED")
+                self.assertNotIn(self.BELL, new.sync("south"))
+                new.sync("north")
+                st.must("dungeon on", "OPEN to players")
+
+                # The first meeting: the bell, the pamphlet, how to read it.
+                said = new.sync("south")
+                self.assertIn(self.BELL, said)
+                self.assertIn("hands you a pamphlet about the dungeons", said)
+                self.assertIn("READ PAMPHLET", said)
+                self.assertIn("a pamphlet about the dungeons", new.sync("inventory"))
+                page = new.sync("read pamphlet")
+                self.assertIn("THE DUNGEONS BENEATH THE HALL OF HEROES", page)
+                self.assertIn("DUNGEON START", page)
+                self.assertIn("HELP DUNGEON", page)
+                # Never again: not walking in again, not after a quit.
+                new.sync("north")
+                self.assertNotIn(self.BELL, new.sync("south"))
+                new.sync("north")
+                new.sync("save")
+                self.assertIn("HeraldPamphlet 1", (mud.player_dir / "Zhpnew").read_text(
+                    encoding="latin-1"))
+                # One already had; one above the dungeons' levels: none.
+                self.assertNotIn(self.BELL, vet.sync("south"))
+                self.assertNotIn(self.BELL, hero.sync("south"))
+                self.assertNotIn("pamphlet", hero.sync("inventory"))
+
+            # Logged in where he stands: at his next beat, once.
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as still, \
+                    mud.connect(timeout=120) as new:
+                login(st, "Zhpstaff", PW)
+                login(still, "Zhpstill", PW)
+                login(new, "Zhpnew", PW)
+                st.must("dungeon on", "OPEN to players")
+                self.assertNotIn(self.BELL, new.sync("south"))
+                mark = len(still.transcript)
+                st.must(f"testclock pulse {CHUNK}", f"Test clock: ran {CHUNK} pulse")
+                st.must(f"testclock pulse {CHUNK}", f"Test clock: ran {CHUNK} pulse")
+                heard = still.heard(mark)
+                self.assertEqual(heard.count(self.BELL), 1, heard)
+                self.assertIn("a pamphlet about the dungeons", still.sync("inventory"))
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
 class ProtectionTests(unittest.TestCase):
     """KILL, MURDER, CHARM PERSON and LURE all leave him be."""
 
