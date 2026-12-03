@@ -113,6 +113,8 @@ class UpdateAlertLiveTests(unittest.TestCase):
                 self.assertTrue(all(len(line) <= 79 for line in box), box)
                 said = words(" ".join(box))
                 self.assertIn("HELP UPDATE for what's new.", said)
+                # The dungeons have a line of their own (owner, Dec 3, 2026).
+                self.assertIn("NEW: random dungeons, levels 5 to 59 -- HELP DUNGEON.", said)
                 self.assertIn("UPDATE CLEAR (or UPDATE OK) to stop this notice.", said)
                 self.assertIsNone(saved_seen(mud, "Zupdold"))
 

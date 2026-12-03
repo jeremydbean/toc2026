@@ -533,6 +533,11 @@ class SmokeAndPrankTests(unittest.TestCase):
                 # gallery's one way out (eight random tries at ten sides
                 # find it about 57% of the time without the smoke).
                 st.must(f"load mob {GUARD}", "You create")
+                # It must outlive the flee loop: the clock runs, and a thief
+                # with every skill at 100 killed it before a flee in CI
+                # ("You aren't fighting anyone", Dec 3, 2026).
+                st.must("set char guard hp 30000", "Hit Points")
+                st.must("restore guard", "restored.")
                 t.sync("kill guard")
                 was = hitroll(st, "zsmthief")
                 pal_was = hitroll(st, "zsmpal")

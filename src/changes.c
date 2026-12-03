@@ -445,11 +445,17 @@ void do_changes( CHAR_DATA *ch, char *argument )
  * page in area/commands.are. TOC_UPDATE_ID in the environment stands in
  * for the id (the live tests' way to "bump" it).
  */
-#define BIG_UPDATE_ID       "2026-12-abilities"
+/* "2026-12-abilities" until Dec 3, 2026: the dungeons joined the notice
+   (owner), so everyone who had cleared it is shown it once more. */
+#define BIG_UPDATE_ID       "2026-12-dungeons"
 /* One line in the box: at most 60 characters. */
-#define BIG_UPDATE_NAME     "December 2026 -- new abilities, Legacy and more."
-/* How big it was (git diff --shortstat since 6804be653, Dec 2 2026). */
-#define BIG_UPDATE_SIZE     "Over 23,000 new lines of game code (51,000 in all)."
+#define BIG_UPDATE_NAME     "December 2026 -- dungeons, new abilities, Legacy and more."
+/* How big it was: insertions since 6804be653 in src/ (game code), and in
+   everything but player/, gods/, heroes/, wiki/, docs/, notes/ and log/
+   (in all). Recounted Dec 3, 2026, with the dungeons. */
+#define BIG_UPDATE_SIZE     "Over 40,000 new lines of game code (83,000 in all)."
+/* The dungeons, in the box of their own line. */
+#define BIG_UPDATE_DUNGEON  "{0FNEW:{00 random dungeons, levels 5 to 59 -- {0FHELP DUNGEON{00."
 
 const char *big_update_id( void )
 {
@@ -497,6 +503,7 @@ void update_alert_login( CHAR_DATA *ch, bool new_character )
     tbox_rule( box );
     tbox_text( box, "{0FBIG UPDATE:{00 %s", BIG_UPDATE_NAME );
     tbox_text( box, "%s", BIG_UPDATE_SIZE );
+    tbox_text( box, "%s", BIG_UPDATE_DUNGEON );
     tbox_text( box, "{0FHELP UPDATE{00 for what's new." );
     tbox_text( box, "{0FUPDATE CLEAR{00 (or {0FUPDATE OK{00) to stop this notice." );
     tbox_rule( box );
