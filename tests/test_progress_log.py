@@ -10,6 +10,7 @@ never a name, and the finest place written is the area file.
 """
 from __future__ import annotations
 
+import re
 import sys
 import time
 import unittest
@@ -194,6 +195,15 @@ class ProgressLogTests(unittest.TestCase):
                 # Until a blow has landed: a foe at full health is a new fight.
                 self.assertTrue(seen(chaser, mark, "sparring guard", 30), chaser.transcript[-800:])
                 chaser.drain(4.0)
+                # Until a blow has landed (CI run 47053211298: every swing
+                # missed, and the guard fled at 100%).
+                for _ in range(20):
+                    hp = re.search(r"Hp: (-?\d+)/(\d+)", ref.must("stat char sparring", "Hp:"))
+                    if hp and int(hp.group(1)) < int(hp.group(2)):
+                        break
+                    chaser.drain(1.5)
+                else:
+                    self.fail("no blow landed on the guard:\n" + chaser.transcript[-800:])
                 mark = len(ref.transcript)
                 for _ in range(25):
                     ref.send("force sparring flee")

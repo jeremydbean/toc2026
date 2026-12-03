@@ -194,8 +194,9 @@ class HolidayFairLiveTests(unittest.TestCase):
                               slay_weak_guard(staff, hero, "zholhero"))
                 eaten = plain(hero.sync("eat clover"))
                 self.assertIn("You have 1 point of luck (at most 3) for the next 30 hours", eaten)
-                self.assertIn("Spell: 'luck' -- 1 point of luck (at most 3), for 30 more hours",
-                              plain(hero.sync("affects")))
+                # 30 hours, or 29 if a tick fell between (CI run 47053211298).
+                self.assertRegex(plain(hero.sync("affects")),
+                                 r"Spell: 'luck' -- 1 point of luck \(at most 3\), for (30|29) more hours")
                 staff.must("purge", "")
                 slain = plain(slay_weak_guard(staff, hero, "zholhero"))
                 self.assertIn("pot of gold tumbles out", slain)
@@ -212,8 +213,9 @@ class HolidayFairLiveTests(unittest.TestCase):
                     staff.must("load obj 29822", "")
                     staff.must("give clover zholhero", "")
                     hero.sync("eat clover")
-                self.assertIn("Spell: 'luck' -- 3 points of luck (at most 3), for 30 more hours",
-                              plain(hero.sync("affects")))
+                # 30 hours, or 29 if a tick fell between (CI run 47053211298).
+                self.assertRegex(plain(hero.sync("affects")),
+                                 r"Spell: 'luck' -- 3 points of luck \(at most 3\), for (30|29) more hours")
 
                 # It is saved with them, as a spell is.
                 hero.send("quit")
