@@ -215,24 +215,33 @@ class PortalLiveTests(unittest.TestCase):
                 f1 = floor_one(staff, run_a)
                 room = next(v for v in range(f1["lo"], f1["lo"] + f1["rooms"])
                             if v not in (f1["entry"], f1["stairs"]))
+                # The floor's creatures slain before alpha arrives: a fresh
+                # level-12 file has a level-1 character's 20 hit points, and
+                # an aggressive creature (or a champion pack, since the
+                # dungeon events) standing in the room struck the moment
+                # staff's TRANSFER landed -- twice in 18 runs to below zero,
+                # and DUNGEON PORTAL then said "hurt far too bad".
+                staff.sync(f"goto {room}")
+                staff.must("dungeon clear", "slain")
                 staff.sync(f"transfer zpalpha {room}")
                 self.assertEqual(room_of(staff, "Zpalpha"), room)
-                staff.sync(f"goto {room}")
                 staff.must(f"load obj {KEY}", "You create")
                 staff.must(f"load obj {MAP}", "You create")
                 staff.must("give key zpalpha", "You give")
                 staff.must("give map zpalpha", "You give")
 
-                # Refused in a fight (the floor's own creatures slain first,
-                # so the template is the only one answering to its name).
-                staff.must("dungeon clear", "slain")
+                # Refused in a fight, with the template: the room's own
+                # creatures are slain, and nothing else on a floor answers
+                # to "dungeon" (the template's own word: "dungeon creature").
                 staff.must(f"load mob {TEMPLATE_TRASH}", "You create")
-                staff.sync("set char creature hp 30000")
-                staff.sync("restore creature")
-                alpha.sync("kill creature")
+                self.assertIn("Vnum: %d" % TEMPLATE_TRASH,
+                              staff.must("stat mob dungeon", "Vnum:"))
+                staff.sync("set char dungeon hp 30000")
+                staff.sync("restore dungeon")
+                alpha.sync("kill dungeon")
                 alpha.must("dungeon portal", "Not while you are fighting.")
                 self.assertEqual(room_of(staff, "Zpalpha"), room)
-                staff.sync("purge creature")
+                staff.sync("purge dungeon")
                 staff.sync(f"goto {HALL}")
 
                 # Through: to the hall; key and map left where alpha stood.
