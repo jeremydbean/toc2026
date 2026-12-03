@@ -746,6 +746,12 @@ static const DTUNE_FIELD dtune_fields[] =
     TD( "affix.summoner", "hp", 0, 0.05, 5, 0.5, affix_summon_hp ),
     TI( "affix.frenzied", "blows", 0, 0, 3, 1, affix_frenzy_blows ),
     TI( "affix.frenzied", "below", 0, 0, 100, 30, affix_frenzy_below ),
+    /* Five more themes: the chance in a hundred that a floor holds a
+       named unique, the most a run meets, and how many rounds of its fight
+       between its signature's uses (a new row, as phase 2a's). */
+    TI( "uniques", "chance", 0, 0, 100, 10, unique_chance ),
+    TI( "uniques", "max", 0, 0, 5, 2, unique_max ),     /* 5: the most floors */
+    TI( "uniques", "every", 0, 1, 20, 3, unique_every ),
 };
 
 #undef TI
@@ -1511,6 +1517,8 @@ void dtheme_free( DTHEME_TEXT *t )
     dtheme_list_free( &t->bossname );
     dtheme_list_free( &t->epithet );
     dtheme_list_free( &t->pose );
+    dtheme_list_free( &t->bosses );
+    dtheme_list_free( &t->uniques );
     for ( i = 0; i < DTHEME_KINDS; i++ )
     {
         free( t->title[i] );
@@ -1548,6 +1556,8 @@ bool dtheme_parse( DTHEME_TEXT *t, const char *text, char *err, size_t errsz )
         { "#BOSSNAME", offsetof(DTHEME_TEXT, bossname), false },
         { "#EPITHET", offsetof(DTHEME_TEXT, epithet), false },
         { "#POSE", offsetof(DTHEME_TEXT, pose), false },
+        { "#BOSSES", offsetof(DTHEME_TEXT, bosses), false },
+        { "#UNIQUES", offsetof(DTHEME_TEXT, uniques), false },
     };
     const char *line = text;
     DTHEME_LIST *into = NULL;
@@ -1658,8 +1668,6 @@ bool dtheme_parse( DTHEME_TEXT *t, const char *text, char *err, size_t errsz )
         {
             { "#NAMES", offsetof(DTHEME_TEXT, names) }, { "#OPEN", offsetof(DTHEME_TEXT, open) },
             { "#DETAIL", offsetof(DTHEME_TEXT, detail) }, { "#RACES", offsetof(DTHEME_TEXT, races) },
-            { "#BOSSNAME", offsetof(DTHEME_TEXT, bossname) },
-            { "#EPITHET", offsetof(DTHEME_TEXT, epithet) },
         };
         static const char *const kind_names[DTHEME_KINDS] =
             { "", "entry", "stairs", "vault", "shrine", "trap", "guard", "boss" };
@@ -1677,6 +1685,38 @@ bool dtheme_parse( DTHEME_TEXT *t, const char *text, char *err, size_t errsz )
                 snprintf( err, errsz, "#FEATURES has no %s", kind_names[k] );
                 ok = false;
             }
+        /* Five more themes: a boss from #BOSSES, or from #BOSSNAME and
+           #EPITHET as phase 2a's files had it; every line of both new
+           sections whole. */
+        if ( ok && t->bosses.n == 0 && ( t->bossname.n == 0 || t->epithet.n == 0 ) )
+        {
+            snprintf( err, errsz, "#BOSSES has nothing in it" );
+            ok = false;
+        }
+        for ( i = 0; ok && i < (size_t) t->bosses.n; i++ )
+        {
+            char name[DTHEME_BOSS_NAME], flavour[DTHEME_FLAVOUR];
+
+            if ( !dtheme_boss_split( t->bosses.s[i], name, sizeof(name), flavour,
+                                     sizeof(flavour) ) )
+            {
+                snprintf( err, errsz, "#BOSSES: \"%.60s\" is not name|epithet|flavour, "
+                          "the name and epithet under %d letters together, the flavour a "
+                          "sentence", t->bosses.s[i], DTHEME_BOSS_NAME - 1 );
+                ok = false;
+            }
+        }
+        for ( i = 0; ok && i < (size_t) t->uniques.n; i++ )
+        {
+            DUNIQUE u;
+            char why[160];
+
+            if ( !dunique_split( t->uniques.s[i], &u, why, sizeof(why) ) )
+            {
+                snprintf( err, errsz, "#UNIQUES: \"%.40s\": %s", t->uniques.s[i], why );
+                ok = false;
+            }
+        }
     }
     if ( !ok )
     {
@@ -1800,4 +1840,271 @@ int dtheme_pick( const DTUNE_TABLE *t, uint32_t seed, const char *const keys[], 
         if ( w[i] > 0.0 )
             return i;
     return -1;
+}
+
+/* ============================ five more themes: bosses and uniques */
+
+/* How many '|' a line has. */
+static int dtheme_bars( const char *line )
+{
+    int n = 0;
+
+    for ( ; *line != '\0'; line++ )
+        if ( *line == '|' )
+            n++;
+    return n;
+}
+
+/* The n-th '|' field of a line into out, without spaces at its ends;
+   false when it has fewer fields or the field will not fit. */
+static bool dtheme_field( const char *line, int n, char *out, size_t size )
+{
+    const char *start = line, *end;
+    size_t len;
+
+    while ( n-- > 0 )
+    {
+        if ( ( start = strchr( start, '|' ) ) == NULL )
+            return false;
+        start++;
+    }
+    if ( ( end = strchr( start, '|' ) ) == NULL )
+        end = start + strlen( start );
+    while ( start < end && *start == ' ' )
+        start++;
+    while ( end > start && end[-1] == ' ' )
+        end--;
+    len = (size_t) ( end - start );
+    if ( size == 0 || len >= size )
+        return false;
+    memcpy( out, start, len );
+    out[len] = '\0';
+    return true;
+}
+
+/* Text a player sees as it stands: printable, no colour code ({), no
+   string end (~) and no act() code ($) unless `codes` lets $n and $N by. */
+static bool dtheme_plain( const char *s, bool codes )
+{
+    for ( ; *s != '\0'; s++ )
+    {
+        unsigned char c = (unsigned char) *s;
+
+        if ( c < 32 || c > 126 || c == '{' || c == '~' )
+            return false;
+        if ( c == '$' && ( !codes || ( s[1] != 'n' && s[1] != 'N' ) ) )
+            return false;
+    }
+    return true;
+}
+
+/* A sentence: some words, ending in a full stop, ! or ?. */
+static bool dtheme_sentence( const char *s, bool codes )
+{
+    size_t len = strlen( s );
+
+    return len >= 8 && dtheme_plain( s, codes ) && strchr( ".!?", s[len - 1] ) != NULL;
+}
+
+bool dtheme_boss_split( const char *line, char *name, size_t nsz, char *flavour, size_t fsz )
+{
+    char first[DTHEME_BOSS_NAME], epithet[DTHEME_BOSS_NAME];
+
+    if ( line == NULL || name == NULL || flavour == NULL || dtheme_bars( line ) != 2
+    ||   !dtheme_field( line, 0, first, sizeof(first) )
+    ||   !dtheme_field( line, 1, epithet, sizeof(epithet) )
+    ||   !dtheme_field( line, 2, flavour, fsz )
+    ||   first[0] == '\0' || epithet[0] == '\0'
+    ||   !dtheme_plain( first, false ) || !dtheme_plain( epithet, false )
+    ||   !dtheme_sentence( flavour, false )
+    ||   strlen( first ) + 1 + strlen( epithet ) >= DTHEME_BOSS_NAME
+    ||   strlen( first ) + 1 + strlen( epithet ) >= nsz )
+        return false;
+    {
+        /* Lengths checked above: memcpy, never a formatted copy. */
+        size_t a = strlen( first ), b = strlen( epithet );
+
+        memcpy( name, first, a );
+        name[a] = ' ';
+        memcpy( name + a + 1, epithet, b + 1 );
+    }
+    return true;
+}
+
+int dtheme_boss_pick( const DTHEME_TEXT *t, DRNG *r, char *name, size_t nsz )
+{
+    if ( t->bosses.n > 0 )
+    {
+        char flavour[DTHEME_FLAVOUR];
+        int i = drng_range( r, 0, t->bosses.n - 1 );
+
+        if ( dtheme_boss_split( t->bosses.s[i], name, nsz, flavour, sizeof(flavour) ) )
+            return i;
+    }
+    if ( t->bossname.n > 0 && t->epithet.n > 0 )
+    {
+        int a = drng_range( r, 0, t->bossname.n - 1 );
+        int b = drng_range( r, 0, t->epithet.n - 1 );
+
+        snprintf( name, nsz, "%s %s", t->bossname.s[a], t->epithet.s[b] );
+    }
+    else
+        snprintf( name, nsz, "%s", "the Nameless One" );
+    return -1;
+}
+
+/* The spells a unique may cast: harm that needs nothing carried and takes
+   no experience (energy drain), sends nobody away (teleport, maze) and
+   charms nobody; and the shields it casts on itself. */
+static const char *const dunique_spells[] =
+{
+    "acid blast", "blindness", "burning hands", "cause critical", "chill touch",
+    "colour spray", "curse", "dispel magic", "dust devil", "faerie fire", "fireball",
+    "flamestrike", "harm", "icicle", "lightning bolt", "poison", "shocking grasp",
+    "vampiric touch", "weaken",
+};
+static const char *const dunique_shields[] =
+{
+    "fire shield", "frost shield", "haste", "sanctuary", "shield", "stone skin",
+};
+
+static bool dunique_in( const char *const *list, size_t n, const char *name )
+{
+    size_t i;
+
+    for ( i = 0; i < n; i++ )
+        if ( !strcmp( list[i], name ) )
+            return true;
+    return false;
+}
+
+bool dunique_spell_ok( const char *name )
+{
+    return name != NULL
+        && ( dunique_in( dunique_spells, sizeof(dunique_spells) / sizeof(dunique_spells[0]), name )
+          || dunique_in( dunique_shields, sizeof(dunique_shields) / sizeof(dunique_shields[0]),
+                         name ) );
+}
+
+/* A spell of the shields: the unique casts it on itself. */
+bool dunique_spell_self( const char *name )
+{
+    return name != NULL
+        && dunique_in( dunique_shields, sizeof(dunique_shields) / sizeof(dunique_shields[0]), name );
+}
+
+bool dunique_split( const char *line, DUNIQUE *u, char *err, size_t errsz )
+{
+    static const char *const bursts[] = { "fire", "frost", "acid", "gas", "lightning" };
+    char ability[64];
+    const char *w;
+    size_t i;
+
+    memset( u, 0, sizeof(*u) );
+    if ( line == NULL || dtheme_bars( line ) != 4
+    ||   !dtheme_field( line, 0, u->words, sizeof(u->words) )
+    ||   !dtheme_field( line, 1, u->shortd, sizeof(u->shortd) )
+    ||   !dtheme_field( line, 2, u->longd, sizeof(u->longd) )
+    ||   !dtheme_field( line, 3, ability, sizeof(ability) )
+    ||   !dtheme_field( line, 4, u->line, sizeof(u->line) ) )
+    {
+        snprintf( err, errsz, "not words|short|long|ability|line, each under its size" );
+        return false;
+    }
+    for ( w = u->words; *w != '\0'; w++ )
+        if ( !( *w >= 'a' && *w <= 'z' ) && *w != ' ' && *w != '-' )
+            break;
+    if ( u->words[0] == '\0' || *w != '\0' )
+    {
+        snprintf( err, errsz, "its words are lower-case letters" );
+        return false;
+    }
+    if ( u->shortd[0] == '\0' || !dtheme_plain( u->shortd, false ) )
+    {
+        snprintf( err, errsz, "its name is plain text" );
+        return false;
+    }
+    if ( !dtheme_sentence( u->longd, false ) )
+    {
+        snprintf( err, errsz, "its long description is a sentence" );
+        return false;
+    }
+    if ( !dtheme_sentence( u->line, true ) || strstr( u->line, "$n" ) == NULL )
+    {
+        snprintf( err, errsz, "its line is a sentence with $n (and no $ code but $n, $N)" );
+        return false;
+    }
+    if ( !strcmp( ability, "drain" ) )
+        u->kind = DUNIQUE_DRAIN;
+    else if ( !strcmp( ability, "frenzy" ) )
+        u->kind = DUNIQUE_FRENZY;
+    else if ( !strncmp( ability, "spell:", 6 ) )
+    {
+        char *c;
+        size_t len = strlen( ability + 6 );
+
+        if ( len >= sizeof(u->arg) )
+        {
+            snprintf( err, errsz, "a spell's name is under %d letters", (int) sizeof(u->arg) );
+            return false;
+        }
+        memcpy( u->arg, ability + 6, len + 1 );
+        for ( c = u->arg; *c != '\0'; c++ )
+            if ( *c == '_' )
+                *c = ' ';
+        if ( !dunique_spell_ok( u->arg ) )
+        {
+            snprintf( err, errsz, "no unique may cast %s", u->arg );
+            return false;
+        }
+        u->kind = DUNIQUE_SPELL;
+    }
+    else if ( !strncmp( ability, "burst:", 6 ) )
+    {
+        for ( i = 0; i < sizeof(bursts) / sizeof(bursts[0]); i++ )
+            if ( !strcmp( ability + 6, bursts[i] ) )
+                break;
+        if ( i == sizeof(bursts) / sizeof(bursts[0]) )
+        {
+            snprintf( err, errsz, "no burst is called %s", ability + 6 );
+            return false;
+        }
+        snprintf( u->arg, sizeof(u->arg), "%s", bursts[i] );
+        u->kind = DUNIQUE_BURST;
+    }
+    else
+    {
+        snprintf( err, errsz, "no ability is called %s", ability );
+        return false;
+    }
+    if ( err != NULL && errsz > 0 )
+        err[0] = '\0';
+    return true;
+}
+
+int dunique_roll( uint32_t seed, int floor, int chance, int max, int count, uint32_t seen,
+                  int n, int nrooms, int *room )
+{
+    DRNG r;
+    int i, avail = 0, pick;
+
+    if ( room != NULL )
+        *room = -1;
+    drng_seed( &r, seed, DRNG_UNIQUE, (uint32_t) ( floor < 0 ? 0 : floor ) );
+    if ( drng_range( &r, 0, 99 ) >= chance || n <= 0 || count >= max )
+        return -1;
+    if ( n > DUNIQUE_MAX )
+        n = DUNIQUE_MAX;
+    for ( i = 0; i < n; i++ )
+        if ( !( seen & ( 1u << i ) ) )
+            avail++;
+    if ( avail == 0 )
+        return -1;
+    pick = drng_range( &r, 0, avail - 1 );
+    for ( i = 0; i < n; i++ )
+        if ( !( seen & ( 1u << i ) ) && pick-- == 0 )
+            break;
+    if ( room != NULL && nrooms > 0 )
+        *room = drng_range( &r, 0, nrooms - 1 );
+    return i;
 }

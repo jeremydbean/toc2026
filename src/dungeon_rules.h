@@ -27,6 +27,7 @@ typedef struct dungeon_rng
 #define DRNG_LOOT     3u
 #define DRNG_BOSS     4u    /* phase 2a: the boss's affixes */
 #define DRNG_THEME    5u    /* phase 2a: the run's theme */
+#define DRNG_UNIQUE  21u    /* five more themes: a floor's named unique */
 
 void     drng_seed  ( DRNG *r, uint32_t seed, uint32_t stream, uint32_t floor );
 uint32_t drng_next  ( DRNG *r );
@@ -190,6 +191,8 @@ typedef struct dungeon_tuning
     int    affix_summon_every, affix_summon_max;
     double affix_summon_hp;
     int    affix_frenzy_blows, affix_frenzy_below;
+    /* Five more themes: a floor's named unique (the uniques row). */
+    int    unique_chance, unique_max, unique_every;
 } DUNGEON_TUNING;
 
 /* Reads tuning text (a whole file) into a table. False, with why in err,
@@ -258,8 +261,9 @@ int    dboss_affix_roll  ( const DUNGEON_TUNING *tu, uint32_t seed, int level,
 
 /*
  * A theme file, area/dungeon/themes/<key>.dat (section 2): #NAMES, #OPEN,
- * #DETAIL, #RACES, #KINDS, #NOT, #BOSSNAME, #EPITHET, #POSE and
- * #FEATURES. The strings are malloc'd; dtheme_free gives them back.
+ * #DETAIL, #RACES, #KINDS, #NOT, #BOSSES (or the older #BOSSNAME and
+ * #EPITHET), #POSE, #UNIQUES and #FEATURES. The strings are malloc'd;
+ * dtheme_free gives them back.
  */
 #define DTHEME_WORDS     48
 #define DTHEME_KINDS     8      /* DFEAT_ENTRY .. DFEAT_GUARD, and the boss */
@@ -276,11 +280,15 @@ typedef struct dtheme_text
 {
     DTHEME_LIST names, open, detail, races, kinds, nots, bossname, epithet, pose;
     char *title[DTHEME_KINDS], *text[DTHEME_KINDS];
+    /* Five more themes: whole lines, split when used (dtheme_boss_split,
+       dunique_split), each checked by dtheme_parse. */
+    DTHEME_LIST bosses, uniques;
 } DTHEME_TEXT;
 
 /* Reads a theme file's text and checks it whole: every section but #KINDS,
-   #NOT and #POSE has an entry, and #FEATURES every kind. False, with why
-   in err, and nothing kept. */
+   #NOT, #POSE and #UNIQUES has an entry (#BOSSES, or #BOSSNAME and
+   #EPITHET), every boss and unique line reads, and #FEATURES has every
+   kind. False, with why in err, and nothing kept. */
 bool   dtheme_parse     ( DTHEME_TEXT *t, const char *text, char *err, size_t errsz );
 void   dtheme_free      ( DTHEME_TEXT *t );
 /* A room's title and description sentences for its feature, drawing from
@@ -297,5 +305,67 @@ bool   dtheme_key_ok    ( const char *key );
    keys[] (the themes loaded), or -1 when none of them has a weight. */
 int    dtheme_pick      ( const DTUNE_TABLE *t, uint32_t seed, const char *const keys[],
                           int nkeys );
+
+/* ----------------------------- five more themes: bosses and uniques */
+
+/*
+ * #BOSSES: "name|epithet|flavour" a line -- "Morthal|the Hollow King|A king
+ * who would not be buried ...". The boss is "<name> <epithet>"; the
+ * flavour is told to the party when its floor is made and leads its
+ * description.
+ */
+#define DTHEME_BOSS_NAME   64       /* name and epithet together */
+#define DTHEME_FLAVOUR     240
+bool   dtheme_boss_split ( const char *line, char *name, size_t nsz, char *flavour,
+                           size_t fsz );
+/* The run's boss from r (the run's naming stream): one draw from #BOSSES,
+   or a #BOSSNAME and an #EPITHET as before. The #BOSSES entry, or -1. */
+int    dtheme_boss_pick  ( const DTHEME_TEXT *t, DRNG *r, char *name, size_t nsz );
+
+/*
+ * #UNIQUES: "words|short|long|ability|line" a line -- a named creature a
+ * floor may hold now and then (the uniques row), never twice in a run:
+ *   words    what it answers to besides FOE ("ilka sporemother")
+ *   short    its name ("Sporemother Ilka")
+ *   long     how it stands in a room, a sentence ending in a full stop
+ *   ability  its signature, used every `uniques every` rounds of its fight:
+ *              spell:<name>   a spell (dunique_spell_ok), _ for a space,
+ *                             at its foe or, for a shield, on itself
+ *              burst:<fire|frost|acid|gas|lightning>   a blast on everyone
+ *                             not of the dungeon in its room (affix.fire's
+ *                             burst of a blow)
+ *              drain          a drain of its foe, healing what it took
+ *                             (affix.vampiric's drain and heal)
+ *              frenzy         two more blows at once
+ *   line     what the room sees as it does so: $n is the unique, $N its
+ *            foe, and no other $ code
+ */
+#define DUNIQUE_SPELL     1
+#define DUNIQUE_BURST     2
+#define DUNIQUE_DRAIN     3
+#define DUNIQUE_FRENZY    4
+#define DUNIQUE_MAX       32        /* a theme's uniques a run can tell apart */
+
+typedef struct dunique
+{
+    char words[64], shortd[64], longd[200], line[200];
+    int  kind;
+    char arg[32];                   /* the spell ("faerie fire") or the burst */
+} DUNIQUE;
+
+bool   dunique_split     ( const char *line, DUNIQUE *u, char *err, size_t errsz );
+/* The spells a unique may use: harmful ones that need nothing carried and
+   take no experience, and a few shields. */
+bool   dunique_spell_ok  ( const char *name );
+/* One of them a shield, which it casts on itself. */
+bool   dunique_spell_self( const char *name );
+/*
+ * Whether floor `floor` of the run of `seed` holds a unique: `chance` in a
+ * hundred (stream DRNG_UNIQUE), while fewer than `max` have come, drawn
+ * among the `n` the theme has that `seen` (a bit an entry) lacks. Returns
+ * the entry or -1; *room is a draw among `nrooms` (or -1).
+ */
+int    dunique_roll      ( uint32_t seed, int floor, int chance, int max, int count,
+                           uint32_t seen, int n, int nrooms, int *room );
 
 #endif /* DUNGEON_RULES_H */

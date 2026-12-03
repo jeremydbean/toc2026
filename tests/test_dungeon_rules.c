@@ -226,7 +226,7 @@ static void test_tuning( const char *path )
         return;
     }
     check( dtune_parse( defaults, text, err, sizeof(err) ), "the shipped tuning.dat reads", err );
-    check( !strcmp( defaults->version, "12" ), "its version is 12", defaults->version );
+    check( !strcmp( defaults->version, "13" ), "its version is 13", defaults->version );
     check( dtune_validate( defaults, &tu, err, sizeof(err) ), "the shipped tuning.dat is in range",
            err );
     dtune_builtin( &built );
@@ -744,10 +744,11 @@ static void test_phase2a_tuning( const char *path )
     check( kept == (int) ( sizeof(good) / sizeof(good[0]) ), "phase 2a's keys in range are kept",
            "see above" );
     memcpy( cut, defaults, sizeof(*cut) );
-    for ( i = 0; i < 5; i++ )
+    for ( i = 0; i < 10; i++ )
     {
         static const char *const zero[] = { "crypt 0", "cave 0", "frost 0", "ember 0",
-                                            "drowned 0" };
+                                            "drowned 0", "fungal 0", "forge 0", "jungle 0",
+                                            "bandit 0", "void 0" };
 
         dtune_set( cut, "themes", zero[i], err, sizeof(err) );
     }
@@ -775,6 +776,339 @@ static void test_phase2a_tuning( const char *path )
     free( cut );
 }
 
+/* ------------------------------------------------- five more themes */
+
+/* Every theme of the themes row: three to five bosses, each drawn in its
+   turn; two or three uniques, each one that reads; and the five new ones
+   among them. */
+static void test_more_themes( const char *tuning_path )
+{
+    static const char *const fresh[] = { "fungal", "forge", "jungle", "bandit", "void" };
+    char *text = read_file( tuning_path ), dir[512], why[300] = "", err[256] = "";
+    DTUNE_TABLE *t = calloc( 1, sizeof(DTUNE_TABLE) );
+    const DTUNE_ROW *row;
+    const char *slash = strrchr( tuning_path, '/' );
+    int k, bad = 0, themes = 0, found = 0;
+    size_t i;
+
+    if ( text == NULL || t == NULL || !dtune_parse( t, text, err, sizeof(err) )
+    ||   ( row = dtune_find( t, "themes" ) ) == NULL )
+    {
+        check( 0, "every theme has its bosses and uniques", "no themes row" );
+        free( text );
+        free( t );
+        return;
+    }
+    snprintf( dir, sizeof(dir), "%.*s", slash != NULL ? (int) ( slash - tuning_path ) : 1,
+              slash != NULL ? tuning_path : "." );
+    for ( i = 0; i < sizeof(fresh) / sizeof(fresh[0]); i++ )
+        for ( k = 0; k + 1 < row->ntok; k += 2 )
+            if ( !strcmp( row->tok[k], fresh[i] ) && strtod( row->tok[k + 1], NULL ) > 0 )
+                found++;
+    check( found == 5, "the five new themes are weighted in the themes row", "one is missing" );
+    for ( k = 0; k + 1 < row->ntok && !bad; k += 2 )
+    {
+        char path[700], *body, name[DTHEME_BOSS_NAME];
+        DTHEME_TEXT th;
+        int seen[DTHEME_WORDS] = { 0 }, seed, j;
+
+        snprintf( path, sizeof(path), "%s/themes/%s.dat", dir, row->tok[k] );
+        if ( ( body = read_file( path ) ) == NULL || !dtheme_parse( &th, body, err, sizeof(err) ) )
+        {
+            snprintf( why, sizeof(why), "%s: %s", row->tok[k], body == NULL ? "no file" : err );
+            bad = 1;
+            free( body );
+            break;
+        }
+        free( body );
+        themes++;
+        if ( th.bosses.n < 3 || th.bosses.n > 5 || th.uniques.n < 2 || th.uniques.n > 3
+        ||   th.pose.n == 0 )
+        {
+            snprintf( why, sizeof(why), "%s: %d bosses, %d uniques", row->tok[k], th.bosses.n,
+                      th.uniques.n );
+            bad = 1;
+        }
+        for ( seed = 1; seed <= 400 && !bad; seed++ )
+        {
+            DRNG r;
+            int pick;
+
+            drng_seed( &r, (uint32_t) seed, DRNG_ENEMIES, 999 );
+            drng_range( &r, 0, th.names.n - 1 );    /* the run's name first, as the game */
+            pick = dtheme_boss_pick( &th, &r, name, sizeof(name) );
+            if ( pick < 0 || pick >= th.bosses.n || strlen( name ) < 4 )
+            {
+                snprintf( why, sizeof(why), "%s seed %d: boss %d", row->tok[k], seed, pick );
+                bad = 1;
+            }
+            else
+                seen[pick]++;
+        }
+        for ( j = 0; j < th.bosses.n && !bad; j++ )
+            if ( seen[j] == 0 )
+            {
+                snprintf( why, sizeof(why), "%s: boss %d never drawn", row->tok[k], j );
+                bad = 1;
+            }
+        for ( j = 0; j < th.uniques.n && !bad; j++ )
+        {
+            DUNIQUE u;
+
+            if ( !dunique_split( th.uniques.s[j], &u, err, sizeof(err) ) )
+            {
+                snprintf( why, sizeof(why), "%s unique %d: %s", row->tok[k], j, err );
+                bad = 1;
+            }
+        }
+        dtheme_free( &th );
+    }
+    check( !bad && themes >= 10, "every theme has three to five bosses and two or three uniques",
+           why );
+    free( text );
+    free( t );
+}
+
+/* A floor's unique: at the chance asked, never twice in a run, never more
+   than max, the same for a seed. */
+static void test_uniques( void )
+{
+    int seed, f, hits = 0, rolls = 0, twice = 0, over = 0, unstable = 0, room_bad = 0;
+    int zero = 0, full = 0;
+    DUNIQUE u;
+    DTHEME_TEXT th;
+    char err[256];
+
+    for ( seed = 1; seed <= 4000; seed++ )
+    {
+        uint32_t seen = 0;
+        int count = 0;
+
+        for ( f = 0; f < 5; f++ )
+        {
+            int room, again, pick = dunique_roll( (uint32_t) seed, f, 10, 5, 0, 0, 3, 20, &room );
+
+            rolls++;
+            if ( pick >= 0 )
+            {
+                hits++;
+                if ( room < 0 || room >= 20 )
+                    room_bad = 1;
+            }
+            again = dunique_roll( (uint32_t) seed, f, 10, 5, 0, 0, 3, 20, &room );
+            if ( again != pick )
+                unstable = 1;
+            /* A whole run at chance 100: one a floor until the pool or
+               max runs out, never the same twice. */
+            pick = dunique_roll( (uint32_t) seed, f, 100, 2, count, seen, 3, 20, &room );
+            if ( pick >= 0 )
+            {
+                if ( seen & ( 1u << pick ) )
+                    twice = 1;
+                seen |= 1u << pick;
+                count++;
+            }
+            if ( dunique_roll( (uint32_t) seed, f, 0, 5, 0, 0, 3, 20, &room ) >= 0 )
+                zero = 1;
+        }
+        if ( count > 2 )
+            over = 1;
+        if ( count == 2 )
+            full++;
+    }
+    {
+        char why[120];
+
+        snprintf( why, sizeof(why), "%d of %d floors", hits, rolls );
+        check( hits * 100 >= rolls * 8 && hits * 100 <= rolls * 12,
+               "uniques come at the chance asked (10 in a hundred)", why );
+    }
+    check( !twice && !over && full == 4000, "a unique never twice in a run, never past max",
+           "repeated or over" );
+    check( !zero, "a chance of 0 brings none", "one came" );
+    check( !unstable && !room_bad, "a seed's unique is the same, in one of its rooms",
+           "unstable" );
+    {
+        uint32_t all = 0;
+        int pick;
+
+        for ( pick = 0; pick < 3; pick++ )
+            all |= 1u << pick;
+        check( dunique_roll( 7, 0, 100, 5, 0, all, 3, 20, NULL ) < 0
+               && dunique_roll( 7, 0, 100, 5, 0, 0, 0, 20, NULL ) < 0,
+               "no unique once all are met, or for a theme with none", "one came" );
+    }
+
+    /* The lines: what reads and what is refused. */
+    check( dunique_split( "ilka spore|Ilka|Ilka drifts here on spores.|spell:faerie_fire|"
+                          "$n points at $N!", &u, err, sizeof(err) )
+           && u.kind == DUNIQUE_SPELL && !strcmp( u.arg, "faerie fire" )
+           && dunique_split( "a|B|B stands here quietly.|burst:frost|$n breathes frost!", &u, err,
+                             sizeof(err) ) && u.kind == DUNIQUE_BURST
+           && dunique_split( "a|B|B stands here quietly.|drain|$n drinks from $N!", &u, err,
+                             sizeof(err) ) && u.kind == DUNIQUE_DRAIN
+           && dunique_split( "a|B|B stands here quietly.|frenzy|$n goes wild!", &u, err,
+                             sizeof(err) ) && u.kind == DUNIQUE_FRENZY
+           && dunique_spell_self( "stone skin" ) && !dunique_spell_self( "poison" ),
+           "a unique's line reads: spell, burst, drain, frenzy", err );
+    {
+        static const char *const refused[] =
+        {
+            "a|B|B stands here quietly.|spell:teleport|$n waves!",
+            "a|B|B stands here quietly.|spell:energy_drain|$n waves!",
+            "a|B|B stands here quietly.|spell:maze|$n waves!",
+            "a|B|B stands here quietly.|burst:water|$n waves!",
+            "a|B|B stands here quietly.|sing|$n waves!",
+            "a|B|B stands here quietly.|frenzy|Nobody waves!",
+            "a|B|B stands here quietly.|frenzy|$n waves at $r!",
+            "a|B|B stands here quietly.|frenzy",
+            "A Capital|B|B stands here quietly.|frenzy|$n waves!",
+            "a|B|B stands here|frenzy|$n waves!",
+            "a|{RB|B stands here quietly.|frenzy|$n waves!",
+            "a|B|B stands here quietly.|frenzy|$n waves!|extra",
+        };
+        size_t i;
+        int kept = 0;
+
+        for ( i = 0; i < sizeof(refused) / sizeof(refused[0]); i++ )
+            if ( dunique_split( refused[i], &u, err, sizeof(err) ) )
+            {
+                printf( "  kept: %s\n", refused[i] );
+                kept++;
+            }
+        check( kept == 0, "a bad unique line is refused (spell, burst, ability, $ codes, shape)",
+               "one was kept" );
+    }
+    {
+        char name[DTHEME_BOSS_NAME], flavour[DTHEME_FLAVOUR];
+        const char *base = "#NAMES\nA\n#OPEN\nB\n#DETAIL\nC c c c c c c c c c c.\n#RACES\nundead\n"
+                           "#FEATURES\nentry|a|b\nstairs|a|b\nguard|a|b\nboss|a|b\nvault|a|b\n"
+                           "shrine|a|b\ntrap|a|b\n";
+        char buf[2048];
+
+        check( dtheme_boss_split( "Morthal|the Hollow King|He would not be buried.", name,
+                                  sizeof(name), flavour, sizeof(flavour) )
+               && !strcmp( name, "Morthal the Hollow King" )
+               && !dtheme_boss_split( "Morthal|the Hollow King", name, sizeof(name), flavour,
+                                      sizeof(flavour) )
+               && !dtheme_boss_split( "Morthal|the Hollow King|no stop", name, sizeof(name),
+                                      flavour, sizeof(flavour) )
+               && !dtheme_boss_split( "Morthalmorthalmorthalmorthal|the Hollow King of the Very "
+                                      "Long Name|He would not be buried.", name, sizeof(name),
+                                      flavour, sizeof(flavour) ),
+               "a boss line reads, and a short or too long one is refused", "wrong" );
+        snprintf( buf, sizeof(buf), "%s", base );
+        check( !dtheme_parse( &th, buf, err, sizeof(err) ) && strstr( err, "#BOSSES" ) != NULL,
+               "a theme with no boss at all is refused", err );
+        snprintf( buf, sizeof(buf), "%s#BOSSES\nD|E|He waits below.\n#UNIQUES\n"
+                  "a|B|B stands here quietly.|spell:teleport|$n waves!\n", base );
+        check( !dtheme_parse( &th, buf, err, sizeof(err) ) && strstr( err, "#UNIQUES" ) != NULL,
+               "a theme with a bad unique is refused", err );
+        snprintf( buf, sizeof(buf), "%s#BOSSES\nD|E|He waits below.\n", base );
+        if ( dtheme_parse( &th, buf, err, sizeof(err) ) )
+        {
+            check( th.bosses.n == 1 && th.uniques.n == 0, "a theme with no uniques reads",
+                   "wrong counts" );
+            dtheme_free( &th );
+        }
+        else
+            check( 0, "a theme with no uniques reads", err );
+    }
+}
+
+/* The uniques row: its numbers checked, the row required. */
+static void test_unique_tuning( const char *path )
+{
+    static const char *const bad[] =
+    {
+        "chance -1", "chance 101", "chance 2.5", "chance nan", "chance inf", "max 6", "max -1",
+        "every 0", "every 21", "every 1e999", "chance x",
+    };
+    static const char *const good[] = { "chance 0", "chance 100", "max 0", "max 5", "every 1" };
+    char *text = read_file( path );
+    DTUNE_TABLE *defaults = calloc( 1, sizeof(DTUNE_TABLE) );
+    DTUNE_TABLE *cut = calloc( 1, sizeof(DTUNE_TABLE) );
+    DUNGEON_TUNING tu;
+    char err[256] = "";
+    size_t i;
+    int refused = 0, kept = 0;
+
+    if ( text == NULL || defaults == NULL || cut == NULL
+    ||   !dtune_parse( defaults, text, err, sizeof(err) ) )
+    {
+        check( 0, "the uniques row is checked", "no tuning file" );
+        free( text );
+        free( defaults );
+        free( cut );
+        return;
+    }
+    check( dtune_validate( defaults, &tu, err, sizeof(err) ) && tu.unique_chance == 10
+           && tu.unique_max == 2 && tu.unique_every == 3, "the shipped uniques row reads", err );
+    for ( i = 0; i < sizeof(bad) / sizeof(bad[0]); i++ )
+    {
+        memcpy( cut, defaults, sizeof(*cut) );
+        if ( dtune_set( cut, "uniques", bad[i], err, sizeof(err) )
+        &&   !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "uniques" ) != NULL )
+            refused++;
+        else
+            printf( "  not refused: uniques %s (%s)\n", bad[i], err );
+    }
+    for ( i = 0; i < sizeof(good) / sizeof(good[0]); i++ )
+    {
+        memcpy( cut, defaults, sizeof(*cut) );
+        if ( dtune_set( cut, "uniques", good[i], err, sizeof(err) )
+        &&   dtune_validate( cut, &tu, err, sizeof(err) ) )
+            kept++;
+        else
+            printf( "  not kept: uniques %s (%s)\n", good[i], err );
+    }
+    check( refused == (int) ( sizeof(bad) / sizeof(bad[0]) ), "bad uniques numbers are refused",
+           "see above" );
+    check( kept == (int) ( sizeof(good) / sizeof(good[0]) ), "uniques numbers in range are kept",
+           "see above" );
+    memcpy( cut, defaults, sizeof(*cut) );
+    dtune_remove( cut, "uniques" );
+    check( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "uniques" ) != NULL,
+           "a missing uniques row is refused", err );
+    memcpy( cut, defaults, sizeof(*cut) );
+    check( dtune_set( cut, "themes", "void 0", err, sizeof(err) )
+           && dtune_validate( cut, &tu, err, sizeof(err) )
+           && dtune_set( cut, "themes", "fungal -2", err, sizeof(err) )
+           && !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "themes" ) != NULL,
+           "a new theme's weight is checked as the others'", err );
+    {
+        /* A host's overrides from before (version 12, a themes row of
+           five): it still lays over, the five new themes weighted 0 there
+           until the row is reset. */
+        DTUNE_TABLE *over = calloc( 1, sizeof(DTUNE_TABLE) ), *eff = calloc( 1, sizeof(DTUNE_TABLE) );
+        static const char *const keys[] = { "crypt", "cave", "frost", "ember", "drowned",
+                                            "fungal", "forge", "jungle", "bandit", "void" };
+        char dropped[64];
+        int seed, newer = 0;
+
+        dtune_parse( over, "version 12\nthemes crypt 1 cave 1 frost 1 ember 1 drowned 1\n", err,
+                     sizeof(err) );
+        dtune_layer( eff, defaults, over, dropped, sizeof(dropped) );
+        for ( seed = 1; seed <= 500; seed++ )
+            if ( dtheme_pick( eff, (uint32_t) seed, keys, 10 ) >= 5 )
+                newer++;
+        check( dtune_validate( eff, &tu, err, sizeof(err) ) && tu.unique_chance == 10 && newer == 0,
+               "an overrides file of five themes still lays over", err );
+        free( over );
+        free( eff );
+    }
+    {
+        DUNGEON_TUNING built;
+
+        dtune_builtin( &built );
+        check( built.unique_chance == 10 && built.unique_max == 2 && built.unique_every == 3,
+               "the built-in uniques numbers are the shipped file's", "differ" );
+    }
+    free( text );
+    free( defaults );
+    free( cut );
+}
+
 int main( int argc, char **argv )
 {
     test_layouts();
@@ -787,6 +1121,9 @@ int main( int argc, char **argv )
     test_affixes();
     test_party();
     test_phase2a_tuning( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
+    test_more_themes( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
+    test_uniques();
+    test_unique_tuning( argc > 1 ? argv[1] : "area/dungeon/tuning.dat" );
     printf( "%d failure%s\n", failures, failures == 1 ? "" : "s" );
     return failures == 0 ? 0 : 1;
 }

@@ -56,6 +56,7 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 
 **Themes** are `area/dungeon/themes/<theme>.dat` (`#NAMES`, `#OPEN`, `#DETAIL`, `#RACES`, `#BOSSNAME`, `#EPITHET`, `#FEATURES`). Boot strings are never freed (db.c:6200-6203).
   - Built (phase 2a): crypt, cave, frost, ember and drowned. A file may also have `#KINDS` (a look must name one), `#NOT` (a look naming one is never used) and `#POSE` (how the boss waits). Each run's theme is drawn from its seed by the `themes` row's weights (0 never comes up); `DUNGEON THEME <name>` (staff) sets the next run's.
+  - Five more themes (built 2026-12-02): fungal (caverns under the drow's mushroom forest), forge (a dwarven forge-hold), jungle (a serpent cult's temple), bandit (a robbers' fortress) and void (where the stars went out). Every theme now has `#BOSSES` (`name|epithet|flavour`, 3-5 bosses, the flavour told to the party as the last floor is made; it replaced `#BOSSNAME`/`#EPITHET`, which an older file may still use) and `#UNIQUES` (`words|short|long|ability|line`, 2-3 named creatures a floor holds now and then -- the `uniques` row: chance 10 a floor, at most 2 a run, never one twice; a guardian's strength, experience and drop, but no stair held; a signature spell, burst, drain or frenzy every 3 rounds). Details in AGENTS.md, "Dungeons: five more themes".
 
 **Room flags.** Every room is `ROOM_NO_RECALL` (merc.h:2147) and belongs to one dungeon area, which must be excluded from `achievement_room_counts` (achievements.c:2278) and `quest_area_is_excluded` (quest.c:2228).
 
@@ -472,7 +473,7 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 
 **Tuning without code: `area/dungeon/tuning.dat`.**
 ```
-version 12
+version 13
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
@@ -539,7 +540,8 @@ affix.fire        every 3 burst 0.5
 affix.vampiric    every 2 drain 0.5 heal 1
 affix.summoner    every 4 max 3 hp 0.5
 affix.frenzied    blows 1 below 30
-themes            crypt 1 cave 1 frost 1 ember 1 drowned 1
+themes            crypt 1 cave 1 frost 1 ember 1 drowned 1 fungal 1 forge 1 jungle 1 bandit 1 void 1
+uniques           chance 10 max 2 every 3
 ```
 - The `weights.*` rows mirror `CLASS_WEIGHTS` in webadmin/server.py, and a test holds the shipped file equal to it; change both together. Affix weights per class live in `affixes.dat`'s class columns, not here.
 - **`DUNGEON RELOAD`** checks every range and rejects the whole file on any error, keeping the old table. Runs already going keep their table; the reload is logged (who, old and new, each changed key) and goes to WIZINFO.

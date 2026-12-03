@@ -8,7 +8,10 @@
 # CLASS_WEIGHTS in webadmin/server.py: change both together.
 # Phase 2a's rows (the last eleven) are read into DUNGEON_TUNING too: party
 # scaling's damage and caps, the boss's affixes and the themes' weights.
-version 12
+# Five more themes (version 13): the themes row names all ten, and the
+# uniques row is a floor's chance in a hundred of a named unique, the most
+# a run meets, and the rounds between its signature's uses.
+version 13
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
@@ -75,4 +78,5 @@ affix.fire        every 3 burst 0.5
 affix.vampiric    every 2 drain 0.5 heal 1
 affix.summoner    every 4 max 3 hp 0.5
 affix.frenzied    blows 1 below 30
-themes            crypt 1 cave 1 frost 1 ember 1 drowned 1
+themes            crypt 1 cave 1 frost 1 ember 1 drowned 1 fungal 1 forge 1 jungle 1 bandit 1 void 1
+uniques           chance 10 max 2 every 3
