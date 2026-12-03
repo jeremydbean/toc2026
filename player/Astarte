@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796339267
+LogO 1796339332
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,12 +48,12 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 660004
+Plyd 660069
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 0 1 51
-MeleeRatio 791 1
+SkillDamage 0 2 51
+MeleeRatio 2395 2
 Scro 22
 Room 39800
 Dungeon 3 1796340407 0 0 0
@@ -61,7 +61,7 @@ DRenown 0 0 0 0 0 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 0 1 20 0 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 116
+NewCopp 117
 NewSilv 67
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 6
+AchKills 7
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -105,11 +105,12 @@ Achv mastered-5 1796339037
 Achv weapons-1 1796339037
 Achv crystalline-sword 1796339037
 Achv crystalline-cloak 1796339037
+Achv loot-magic 1796339281
 AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796339267
+LastOut  1796339332
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1790843341
@@ -122,8 +123,8 @@ SesDead  0
 SesQuest 0
 QuestPnts 90
 QuestStrk 2
-Exp  113796
-Act  131272
+Exp  113820
+Act  131288
 AfBy 3678908
 AfBy2 4106
 Comm 24576
@@ -202,7 +203,7 @@ Sk 1 'dirt kicking'
 Sk 1 'disarm'
 Sk 100 'dodge'
 Sk 100 'enhanced damage'
-Sk 1 'hand to hand'
+Sk 2 'hand to hand'
 Sk 1 'kick'
 Sk 100 'parry'
 Sk 1 'rescue'
@@ -228,37 +229,37 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'giant strength'  35   5  15   1          0          0
-AffD 'divine protection'  30   5   0   0          0       4096
-AffD 'fire shield'  47   5   0   0          0          8
-AffD 'protection evil'  40   5   0   0       8192          0
-AffD 'pass door'  44   5   0   0    1048576          0
-AffD 'fly'  47   5   0   0     524288          0
-AffD 'haste'  34   5   4   2    2097152          0
-AffD 'sanctuary'  32   5   0   0        128          0
-AffD 'power gloves'  34   5  14  19          0          0
-AffD 'detect evil'  46   5   0   0          4          0
-AffD 'detect good'  42   5   0   0          0          2
-AffD 'detect magic'  42   5   0   0         16          0
-AffD 'detect hidden'  42   5   0   0         32          0
-AffD 'detect invis'  37   5   0   0          8          0
-AffD 'major globe'  44   5 -131  17          0          0
-AffD 'frenzy'  38   5 110  17          0          0
-AffD 'frenzy'  43   5  11  19          0          0
-AffD 'frenzy'  43   5  11  18          0          0
-AffD 'giant strength'  23   5   4   1          0          0
-AffD 'divine protection'  23   5   0   0          0       4096
-AffD 'fire shield'  45   5   0   0          0          8
-AffD 'protection evil'  40   5   0   0       8192          0
-AffD 'pass door'  47   5   0   0    1048576          0
-AffD 'fly'  48   5   0   0     524288          0
-AffD 'haste'  46   5   4   2    2097152          0
-AffD 'sanctuary'   0   5   0   0        128          0
-AffD 'stone skin'   0   5 -40  17          0          0
-AffD 'shield'  34   5 -20  17          0          0
-AffD 'bless'   0   5  -8  24          0          0
-AffD 'bless'   0   5   8  18          0          0
-AffD 'armor'   0   5 -20  17          0          0
+AffD 'giant strength'  35   4  15   1          0          0
+AffD 'divine protection'  30   4   0   0          0       4096
+AffD 'fire shield'  47   4   0   0          0          8
+AffD 'protection evil'  40   4   0   0       8192          0
+AffD 'pass door'  44   4   0   0    1048576          0
+AffD 'fly'  47   4   0   0     524288          0
+AffD 'haste'  33   4   4   2    2097152          0
+AffD 'sanctuary'  32   4   0   0        128          0
+AffD 'power gloves'  33   4  14  19          0          0
+AffD 'detect evil'  46   4   0   0          4          0
+AffD 'detect good'  42   4   0   0          0          2
+AffD 'detect magic'  42   4   0   0         16          0
+AffD 'detect hidden'  42   4   0   0         32          0
+AffD 'detect invis'  37   4   0   0          8          0
+AffD 'major globe'  44   4 -131  17          0          0
+AffD 'frenzy'  37   4 110  17          0          0
+AffD 'frenzy'  43   4  11  19          0          0
+AffD 'frenzy'  43   4  11  18          0          0
+AffD 'giant strength'  23   4   4   1          0          0
+AffD 'divine protection'  23   4   0   0          0       4096
+AffD 'fire shield'  44   4   0   0          0          8
+AffD 'protection evil'  40   4   0   0       8192          0
+AffD 'pass door'  46   4   0   0    1048576          0
+AffD 'fly'  48   4   0   0     524288          0
+AffD 'haste'  46   4   4   2    2097152          0
+AffD 'sanctuary'   0   4   0   0        128          0
+AffD 'stone skin'   0   4 -40  17          0          0
+AffD 'shield'  34   4 -20  17          0          0
+AffD 'bless'   0   4  -8  24          0          0
+AffD 'bless'   0   4   8  18          0          0
+AffD 'armor'   0   4 -20  17          0          0
 End
 
 #O
@@ -839,11 +840,11 @@ End
 #O
 Vnum 10
 Nest 0
-ShD  a rotting corpse~
-Desc Flies are buzzing around a rotting corpse.~
+ShD  a very rotted corpse~
+Desc Maggots are munching on a rotting corpse.~
 Wear -1
 Lev  10
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
@@ -855,7 +856,7 @@ Nest 0
 ShD  the brains of a citizen of Dresden~
 Desc The splattered brains of a citizen of Dresden are lying here.~
 Wear -1
-Time 2
+Time 1
 Cost 0
 Cond 25
 Repd 0
@@ -901,6 +902,26 @@ Lev  46
 Cost 9500000
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name keen dirk magic~
+ShD  a Keen dirk~
+Desc A Keen dirk lies here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  2 5 9 2 0
+Affect -1 51 -1 3 18 0 0
+ExDe keen dirk magic provenance~ a Keen dirk, item level 51.
+Quality: magic; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339240000.
+~
 End
 
 #END

@@ -59748,3 +59748,32 @@
 1796339266	cmd	Astarte	51	40004	dungeon.are	standing	100	1	-	bs	dem	Your backstab does UNSPEAKABLE things to the guardian demon! // Your backstab does UNSPEAKABLE things to the guardian demon! // The guardian demon is DEAD!!	-	+
 1796339267	laid	-	0	0	-	950	herb	51	a piece of kelp	1308	htower.are	scatter
 1796339267	laid	-	0	0	-	951	herb	43	a sprig of hyssop	1398	htower.are	scatter
+1796339276	cmd	Astarte	51	40004	dungeon.are	standing	100	0	-	get	all cor	I see nothing in the cor.	-	-
+1796339276	cmd	Astarte	51	40004	dungeon.are	standing	100	0	-	autoloot		Automatic corpse looting set.	-	-
+1796339278	cmd	Astarte	51	40003	dungeon.are	standing	100	0	-	south		A hall of carved serpents //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339279	cmd	Astarte	51	40003	dungeon.are	standing	100	0	-	get	all cor	I see nothing in the cor.	-	-
+1796339280	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	south		A root-split chamber //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339281	got	Astarte	51	40002	dungeon.are	39820	a Keen dirk	weapon	51	27581004	get	corpse of An ominous mummy
+1796339281	achieved	Astarte	51	40002	dungeon.are	loot-magic	5	430	get
+1796339281	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	get	all cor	You get a Keen dirk from corpse of An ominous mummy. //                     ACHIEVEMENT EARNED // Something Blue  +5 points	-	+
+1796339290	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	inventory		You are carrying: //      (Magical) a Keen dirk // ( 2) (Magical) Gauntlets of Bravery	-	+
+1796339295	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) Starlight // <worn on finger>    (Magical) (Glowing) the Ring of Real Heroism	-	+
+1796339297	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	wear	dir	You stop using Heartseaker. // You wield a Keen dirk. // A Keen dirk feels like a part of you!	-	-
+1796339298	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) Starlight // <worn on finger>    (Magical) (Glowing) the Ring of Real Heroism	-	+
+1796339300	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	remove	dir	You stop using a Keen dirk.	-	-
+1796339301	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	look		A root-split chamber //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339302	cmd	Astarte	51	40003	dungeon.are	standing	100	0	-	north		A hall of carved serpents //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339304	cmd	Astarte	51	40004	dungeon.are	standing	100	0	-	north		A root-split chamber //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339304	cmd	Astarte	51	40004	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796339305	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	east		A gallery of jade masks //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Water drips everywhere and runs down the steps in little green streams.	-	+
+1796339307	skill	Astarte	51	40005	dungeon.are	hand to hand	1	2	success	(violence)
+1796339316	cmd	Astarte	51	40005	dungeon.are	fighting	99	0	fight	wear	hear	You wield Heartseaker. // Heartseaker feels like a part of you!	-	-
+1796339322	coin	Astarte	51	40005	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	1206626817
+1796339327	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	get	all cor	I see nothing in the cor.	-	-
+1796339328	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	look		A gallery of jade masks //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Water drips everywhere and runs down the steps in little green streams.	-	+
+1796339329	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	scan		A towering, black scaled demon          -to the East. // A towering, black scaled demon          -to the far East.	-	-
+1796339332	laid	-	0	0	-	955	herb	38	a foxglove flower	679	ofcol.are	scatter
+1796339332	laid	-	0	0	-	956	herb	40	a clove	659	ofcol.are	scatter
+1796339333	cmd	Astarte	51	40006	dungeon.are	standing	100	0	-	east		A corridor of loose flagstones //   Light falls in green shafts through holes in the broken roof.  The stones // here are carved with a calendar that ends in a picture of fangs.  Some of	-	+
+1796339333	coin	Astarte	51	40006	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	1206626818
+1796339333	cmd	Astarte	51	40006	dungeon.are	standing	99	1	-	bs	dem	Your backstab does UNSPEAKABLE things to A towering, black scaled demon! // Your backstab does UNSPEAKABLE things to A towering, black scaled demon! // A towering, black scaled demon is DEAD!!	-	+
