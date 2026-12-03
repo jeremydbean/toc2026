@@ -8,6 +8,7 @@ Syntax: dungeon                 how your run stands, or whether you may start
         dungeon leave           leave the run, and go back to the hall
         dungeon return          back to the start of your run's floor
         dungeon shrine          pray at a shrine you have found
+        dungeon portal          a portal to the hall and back (once a floor)
 
 Random dungeons lie under the great oak.  Hollis Vane, the Dungeon Warden,
 keeps their hall: from the centre of the Oak Tree Square go DOWN, then EAST.
@@ -31,6 +32,12 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     death: DUNGEON RETURN takes you back, from anywhere a recall would
     work.  If everyone is out, the dungeon collapses in five minutes; a
     run lasts at most 90 minutes.  A vault key stays in its run.
+  - DUNGEON PORTAL, inside a run and out of a fight, opens a portal to
+    the warden's hall, once on each floor.  It waits there ten minutes,
+    and the run waits with it: DUNGEON PORTAL (or RETURN) in the hall
+    takes you back to the very room you left, once.  Vault keys and the
+    tattered map stay behind in that room.  No portal once the boss is
+    dead: the light home is open.
   - One creature of the first floor carries a tattered dungeon map, found
     for whoever kills it.  Held, it shows every floor of its run whole on
     the Mudlet map; LOOK MAP or READ MAP draws the floor you stand on.  It

@@ -49,6 +49,7 @@
 
 #include "merc.h"
 #include "interp.h"
+#include "dungeon_portal.h"   /* phase 3b: dungeon_oracle_state */
 
 /* Both spools live in the game working directory (area/), beside
    webadmin.queue, so the two processes agree on where they are.  The
@@ -598,10 +599,15 @@ static void oracle_state( CHAR_DATA *ch, char *out, size_t size )
 {
     OBJ_DATA *obj;
     OBJ_DATA *in;
+    char dungeon[512];
     int count = 0;
 
-    snprintf( out, size, "room=%d;hyrule_next=%d;hyrule_items=",
-              ch->in_room != NULL ? ch->in_room->vnum : 0, hyrule_next_level( ch ) );
+    /* Phase 3b: the asker's dungeon run and standing, or nothing. */
+    dungeon_oracle_state( ch, dungeon, sizeof(dungeon) );
+    snprintf( out, size, "room=%d;hyrule_next=%d;", ch->in_room != NULL ? ch->in_room->vnum : 0,
+              hyrule_next_level( ch ) );
+    toc_strlcat( out, dungeon, size );
+    toc_strlcat( out, "hyrule_items=", size );
     for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
     {
         oracle_state_item( out, size, obj, &count );

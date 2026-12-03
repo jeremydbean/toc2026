@@ -44,6 +44,7 @@
 #include "dungeon_rules.h"
 #include "dungeon_loot.h"   /* wave B: loot and gems */
 #include "dungeon_map.h"    /* phase 3a: maps (the hook block at the end) */
+#include "dungeon_portal.h" /* phase 3b: the town portal, the Oracle (hooks at the end) */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -2611,6 +2612,7 @@ void dungeon_update( void )
     int i, f;
 
     dungeon_log_tick();     /* wave B: detail files flushed, gear rows */
+    dungeon_portal_tick();  /* phase 3b: portals expire */
 
     for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
     {
@@ -2674,6 +2676,8 @@ void dungeon_update( void )
             &&   dungeon_in_run( run, ch ) )
                 present++;
         }
+        if ( present == 0 && dungeon_portal_holds( run->id ) )
+            present = 1;    /* phase 3b: a waiting portal holds the run open */
 
         /* Floors above the party, once nobody is on them. */
         for ( f = 0; f < run->current; f++ )
@@ -3183,6 +3187,8 @@ static void dungeon_return( CHAR_DATA *ch )
         send_to_char( "Not from a cell.\n\r", ch );
         return;
     }
+    if ( dungeon_portal_return( ch ) )      /* phase 3b: through a waiting portal */
+        return;
     /* RETURN then LEAVE would be a recall from anywhere (review,
        2026-12-02): refused wherever a recall is -- a room that holds
        against it, Hyrule, stasis, battletick mode. */
@@ -3292,6 +3298,7 @@ static void dungeon_status( CHAR_DATA *ch )
             send_to_char( "The boss is slain: DUNGEON LEAVE goes home.\n\r", ch );
         else if ( !dungeon_in_run( run, ch ) )
             send_to_char( "You are out of it: DUNGEON RETURN takes you back.\n\r", ch );
+        dungeon_portal_status( ch );        /* phase 3b: a portal waiting */
     }
     else
     {
@@ -3981,8 +3988,13 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
         dungeon_shrine( ch );
         return;
     }
-    send_to_char( "DUNGEON [STATUS], START [HARD], JOIN <leader>, LEAVE, RETURN or SHRINE.  "
-                  "HELP DUNGEON.\n\r", ch );
+    if ( !str_cmp( arg, "portal" ) )        /* phase 3b: the town portal */
+    {
+        dungeon_portal( ch );
+        return;
+    }
+    send_to_char( "DUNGEON [STATUS], START [HARD], JOIN <leader>, LEAVE, RETURN, SHRINE or "
+                  "PORTAL.  HELP DUNGEON.\n\r", ch );
 }
 
 /* ===================================== phase 2a: the boss's affixes */
@@ -4276,4 +4288,181 @@ bool dungeon_map_trash_of( const CHAR_DATA *mob, int run_id )
 {
     return mob != NULL && IS_NPC(mob) && mob->dungeon_tag != 0
         && DTAG_ID( mob->dungeon_tag ) == run_id && DTAG_ROLE( mob->dungeon_tag ) == DROLE_TRASH;
+}
+
+/* ======== phase 3b hooks: the town portal and the Oracle's live context */
+/* dungeon_portal.c keeps the town portals and reads a run only through
+   these. Elsewhere here, one marked line each: do_dungeon's PORTAL,
+   dungeon_return's way back through a waiting portal, dungeon_status's
+   line, and dungeon_update's tick and the run held open while a portal
+   waits. oracle.c's question STATE asks dungeon_oracle_state. */
+
+bool dungeon_portal_member( CHAR_DATA *ch, DUNGEON_PORTAL_INFO *out )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m;
+    int f = -1;
+
+    if ( ch == NULL || IS_NPC(ch) || out == NULL || ( run = dungeon_run_of( ch, &m ) ) == NULL )
+        return false;
+    memset( out, 0, sizeof(*out) );
+    out->run_id   = run->id;
+    out->serial   = m->serial;
+    out->current  = run->current;
+    out->inside   = dungeon_run_at( ch->in_room, &f, NULL ) == run;
+    out->floor    = out->inside ? f : -1;
+    out->complete = run->complete;
+    out->over     = run->complete || run->collapse_why == DEND_LIMIT;
+    return true;
+}
+
+bool dungeon_portal_still_member( int run_id, const char *name )
+{
+    DUNGEON_RUN *run = dungeon_run_by_id( run_id );
+    int i;
+
+    if ( run == NULL || name == NULL )
+        return false;
+    for ( i = 0; i < run->nmembers; i++ )
+        if ( run->member[i].active && !str_cmp( run->member[i].name, name ) )
+            return true;
+    return false;
+}
+
+ROOM_INDEX_DATA *dungeon_portal_room( int run_id, int vnum )
+{
+    DUNGEON_RUN *run = dungeon_run_by_id( run_id );
+    ROOM_INDEX_DATA *room;
+
+    if ( run == NULL )
+        return NULL;
+    /* By vnum, never a kept pointer: the floor may have been freed, and its
+       slot taken by another run since. */
+    room = dungeon_vnum( vnum ) ? get_room_index( vnum ) : NULL;
+    if ( room != NULL && dungeon_run_at( room, NULL, NULL ) == run )
+        return room;
+    return dungeon_floor_entry( run, run->current );
+}
+
+ROOM_INDEX_DATA *dungeon_portal_hall( void )
+{
+    return dungeon_hall();
+}
+
+void dungeon_portal_go( CHAR_DATA *ch, ROOM_INDEX_DATA *to )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m = NULL;
+    int f;
+
+    if ( ch == NULL || to == NULL )
+        return;
+    run = dungeon_run_of( ch, &m );
+    if ( run != NULL && m != NULL && dungeon_run_at( to, &f, NULL ) == run )
+    {
+        m->on_floor[f] = true;
+        dungeon_move( ch, to, "$n steps into a shimmering portal and is gone.",
+                      "A shimmering portal opens; $n steps out of it, and it closes." );
+        dungeon_vaults_owed( run, m, ch );
+        return;
+    }
+    /* Out to the hall: dungeon_portal.c has told the room already. */
+    dungeon_move( ch, to, NULL, "A shimmering portal opens, and $n steps out of it." );
+}
+
+/* One word for the state: the field's own separators taken out. */
+static void dungeon_oracle_word( char *out, size_t size, const char *text )
+{
+    char *p;
+
+    toc_strlcpy( out, text != NULL ? text : "", size );
+    for ( p = out; *p != '\0'; p++ )
+        if ( *p == '|' || *p == ':' || *p == ';' || *p == '=' || *p == '{' )
+            *p = ' ';
+}
+
+/*
+ * "dungeon=open:1|run:1|mode:hard|...|cooldown:12;" -- the asker's run
+ * and dungeon standing for the Oracle's live context (webadmin/oracle.py
+ * parse_state). Nothing for a character with no run, no wait, no run
+ * started today and no dungeon quest points today. Private to the asker:
+ * the web side never caches an answer built from it.
+ */
+void dungeon_oracle_state( CHAR_DATA *ch, char *out, size_t size )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m = NULL;
+    char part[256], word[96], aff[160];
+    long today = (long) ( current_time / 86400 );
+    int cool, qp_today;
+
+    if ( out == NULL || size == 0 )
+        return;
+    out[0] = '\0';
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    run = dungeon_run_of( ch, &m );
+    cool = dungeon_cooldown_left( ch );
+    qp_today = ch->pcdata->dungeon_qp_day == today ? ch->pcdata->dungeon_qp_today : 0;
+    if ( run == NULL && cool <= 0 && !dungeon_ran_today( ch ) && qp_today <= 0 )
+        return;
+
+    toc_strlcpy( out, dungeon_switch_open ? "dungeon=open:1" : "dungeon=open:0", size );
+    if ( run != NULL && m != NULL )
+    {
+        DUNGEON_FLOOR *fl = &run->floor[run->current];
+        long left = (long) ( run->limit_at - current_time );
+
+        /* The words by bounded copies, the numbers by snprintf: gcc cannot
+           bound a theme key or a run name inside one format. */
+        toc_strlcat( out, run->hard ? "|run:1|mode:hard|theme:" : "|run:1|mode:normal|theme:",
+                     size );
+        dungeon_oracle_word( word, sizeof(word), dungeon_run_theme( run )->key );
+        toc_strlcat( out, word, size );
+        toc_strlcat( out, "|name:", size );
+        dungeon_oracle_word( word, sizeof(word), run->name );
+        toc_strlcat( out, word, size );
+        snprintf( part, sizeof(part), "|floor:%d|floors:%d|level:%d|cleared:%d/%d|left:%ld"
+                  "|inside:%d|party:%d", run->current + 1, run->floors, fl->level,
+                  fl->trash_dead + ( fl->mini_dead ? 1 : 0 ), fl->trash_total + 1,
+                  left > 0 ? ( left + 59 ) / 60 : 0L, dungeon_in_run( run, ch ) ? 1 : 0,
+                  dungeon_active_count( run ) );
+        toc_strlcat( out, part, size );
+        {
+            /* Tenths as whole numbers: a %f is up to 312 bytes to gcc. */
+            int lv = (int) lround( URANGE( 0.0, m->levels, 1000.0 ) * 10.0 );
+            int cap = (int) lround( URANGE( 0.0, run->tune.cap_levels, 1000.0 ) * 10.0 );
+
+            snprintf( part, sizeof(part), "|levels:%d.%d|cap:%d.%d|xp:%ld|qp:%d|complete:%d",
+                      lv / 10, lv % 10, cap / 10, cap % 10, m->xp, m->qp,
+                      run->complete ? 1 : 0 );
+        }
+        toc_strlcat( out, part, size );
+        /* The boss and its affixes once its floor is made, as STATUS says. */
+        if ( run->current == run->floors - 1 && fl->made && !fl->boss_dead )
+        {
+            dungeon_oracle_word( word, sizeof(word), run->boss_name );
+            toc_strlcat( out, "|boss:", size );
+            toc_strlcat( out, word, size );
+            dungeon_oracle_word( word, sizeof(word), run->naffix > 0
+                                 ? dungeon_affix_text( run, false, aff, sizeof(aff) ) : "none" );
+            toc_strlcat( out, "|affixes:", size );
+            toc_strlcat( out, word, size );
+        }
+        snprintf( part, sizeof(part), "|portal:%d", dungeon_portal_minutes( ch ) );
+        toc_strlcat( out, part, size );
+    }
+    else
+        toc_strlcat( out, "|run:0", size );
+    snprintf( part, sizeof(part), "|cooldown:%d|hard_open:%d|best:%d",
+              cool > 0 ? ( cool + 59 ) / 60 : 0, dungeon_hard_open( ch ) ? 1 : 0,
+              ch->pcdata->dungeon_best > 0 ? ( ch->pcdata->dungeon_best + 59 ) / 60 : 0 );
+    toc_strlcat( out, part, size );
+    if ( ch->level >= 50 )
+    {
+        snprintf( part, sizeof(part), "|qp_today:%d|qp_full:%d|qp_half:%d", qp_today,
+                  tune_now.qp_daily_full, tune_now.qp_daily_half );
+        toc_strlcat( out, part, size );
+    }
+    toc_strlcat( out, ";", size );
 }
