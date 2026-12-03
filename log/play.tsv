@@ -59709,3 +59709,6 @@
 1796339137	cmd	Astarte	51	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) Starlight // <worn on finger>    (Magical) (Glowing) the Ring of Real Heroism	-	+
 1796339147	cmd	Astarte	51	39800	dungeon.are	standing	100	0	-	wear	dag	Heartseaker rejects you: it is for the dark (Ruthless or darker), and you are Balanced.	-	-
 1796339151	cmd	Astarte	51	39800	dungeon.are	standing	100	0	-	set	char self align	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1796339172	cmd	Astarte	51	39800	dungeon.are	standing	100	0	-	set	char self align evil	That field takes a whole number, and that is not one in range.	-	-
+1796339177	laid	-	0	0	-	935	component	64	a manticore's spine	10205	tritia.are	scatter
+1796339181	cmd	Astarte	51	39800	dungeon.are	standing	100	16	-	set	char self align 950	Your Alignment is now 950.	-	-

@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796339131
+LogO 1796339181
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 659868
+Plyd 659918
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -105,7 +105,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796339131
+LastOut  1796339181
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1790843341
@@ -224,37 +224,37 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'giant strength'  37   8  15   1          0          0
-AffD 'divine protection'  30   8   0   0          0       4096
-AffD 'fire shield'  47   8   0   0          0          8
-AffD 'protection evil'  41   8   0   0       8192          0
-AffD 'pass door'  44   8   0   0    1048576          0
-AffD 'fly'  47   8   0   0     524288          0
-AffD 'haste'  35   8   4   2    2097152          0
-AffD 'sanctuary'  35   8   0   0        128          0
-AffD 'power gloves'  34   8  14  19          0          0
-AffD 'detect evil'  46   8   0   0          4          0
-AffD 'detect good'  43   8   0   0          0          2
-AffD 'detect magic'  43   8   0   0         16          0
-AffD 'detect hidden'  42   8   0   0         32          0
-AffD 'detect invis'  37   8   0   0          8          0
-AffD 'major globe'  44   8 -131  17          0          0
-AffD 'frenzy'  38   8 110  17          0          0
-AffD 'frenzy'  44   8  11  19          0          0
-AffD 'frenzy'  44   8  11  18          0          0
-AffD 'giant strength'  23   8   4   1          0          0
-AffD 'divine protection'  24   8   0   0          0       4096
-AffD 'fire shield'  45   8   0   0          0          8
-AffD 'protection evil'  40   8   0   0       8192          0
-AffD 'pass door'  48   8   0   0    1048576          0
-AffD 'fly'  48   8   0   0     524288          0
-AffD 'haste'  46   8   4   2    2097152          0
-AffD 'sanctuary'   0   8   0   0        128          0
-AffD 'stone skin'   0   8 -40  17          0          0
-AffD 'shield'  35   8 -20  17          0          0
-AffD 'bless'   0   8  -8  24          0          0
-AffD 'bless'   0   8   8  18          0          0
-AffD 'armor'   0   8 -20  17          0          0
+AffD 'giant strength'  37   7  15   1          0          0
+AffD 'divine protection'  30   7   0   0          0       4096
+AffD 'fire shield'  47   7   0   0          0          8
+AffD 'protection evil'  41   7   0   0       8192          0
+AffD 'pass door'  44   7   0   0    1048576          0
+AffD 'fly'  47   7   0   0     524288          0
+AffD 'haste'  34   7   4   2    2097152          0
+AffD 'sanctuary'  34   7   0   0        128          0
+AffD 'power gloves'  34   7  14  19          0          0
+AffD 'detect evil'  46   7   0   0          4          0
+AffD 'detect good'  43   7   0   0          0          2
+AffD 'detect magic'  43   7   0   0         16          0
+AffD 'detect hidden'  42   7   0   0         32          0
+AffD 'detect invis'  37   7   0   0          8          0
+AffD 'major globe'  44   7 -131  17          0          0
+AffD 'frenzy'  38   7 110  17          0          0
+AffD 'frenzy'  44   7  11  19          0          0
+AffD 'frenzy'  44   7  11  18          0          0
+AffD 'giant strength'  23   7   4   1          0          0
+AffD 'divine protection'  24   7   0   0          0       4096
+AffD 'fire shield'  45   7   0   0          0          8
+AffD 'protection evil'  40   7   0   0       8192          0
+AffD 'pass door'  48   7   0   0    1048576          0
+AffD 'fly'  48   7   0   0     524288          0
+AffD 'haste'  46   7   4   2    2097152          0
+AffD 'sanctuary'   0   7   0   0        128          0
+AffD 'stone skin'   0   7 -40  17          0          0
+AffD 'shield'  34   7 -20  17          0          0
+AffD 'bless'   0   7  -8  24          0          0
+AffD 'bless'   0   7   8  18          0          0
+AffD 'armor'   0   7 -20  17          0          0
 End
 
 #O
@@ -845,11 +845,11 @@ End
 #O
 Vnum 10
 Nest 0
-ShD  corpse of a citizen of Dresden~
-Desc The corpse of a citizen of Dresden is lying here.~
+ShD  a stinking corpse~
+Desc A stinking corpse is lying here.~
 Wear -1
 Lev  10
-Time 6
+Time 4
 Cost 0
 Cond 25
 Repd 0
@@ -861,7 +861,7 @@ Nest 0
 ShD  the brains of a citizen of Dresden~
 Desc The splattered brains of a citizen of Dresden are lying here.~
 Wear -1
-Time 5
+Time 3
 Cost 0
 Cond 25
 Repd 0
