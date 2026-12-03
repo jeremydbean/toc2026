@@ -330,7 +330,8 @@ void dungeon_tier_cleared( CHAR_DATA *ch, int run_id, const char *theme, bool ha
                   "renown_bonus=%d", tier, player_serial( ch ), secs,
                   dungeon_tier_best( ch ), bonus );
         dungeon_log_event( run_id, "tier", fields );
-        save_char_obj( ch );
+        /* Saved by dungeon.c's dungeon_save_finished once every reward of
+           the clear is paid (review, Dec 3, 2026). */
     }
     if ( is_staff( ch ) || ( board = dtier_board( tier, hard, theme ) ) == NULL )
         return;

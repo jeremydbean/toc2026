@@ -1232,8 +1232,9 @@ static void drn_buy( CHAR_DATA *ch, CHAR_DATA *warden, int w, char *rest, int co
         send_to_char( "You can't carry that many items.\n\r", ch );
         return;
     }
-    snprintf( extra, sizeof(extra), "ware=%s count=%d", drn_wares[w].key, count );
-    drn_spend( ch, total, "buy", extra );
+    /* The goods are made first and only what was handed over is paid for
+       (review, Dec 3, 2026: a missing template or a roll that made nothing
+       took the Marks anyway). */
     list[0] = '\0';
     for ( i = 0; i < count; i++ )
     {
@@ -1288,6 +1289,13 @@ static void drn_buy( CHAR_DATA *ch, CHAR_DATA *warden, int w, char *rest, int co
             break;
         }
     }
+    if ( made == 0 )
+    {
+        bug( "dungeon_renown: a %d bought made nothing.", w );
+        send_to_char( "Hollis Vane searches his shelves and finds none to give you.  No Dungeon "
+                      "Marks are taken.\n\r", ch );
+        return;
+    }
     if ( w == W_DRAUGHT )
     {
         snprintf( buf, sizeof(buf), "Hollis Vane hands you %d healing draught%s.\n\r", made,
@@ -1301,12 +1309,23 @@ static void drn_buy( CHAR_DATA *ch, CHAR_DATA *warden, int w, char *rest, int co
                   list[0] != '\0' ? list : "nothing at all" );
         send_to_char( buf, ch );
     }
+    /* Short of what was paid for: the undelivered share is not charged
+       (rounded in the buyer's favour). */
+    if ( made < items )
+    {
+        total = total * made / items;
+        snprintf( extra, sizeof(extra), "ware=%s count=%d made=%d of=%d", drn_wares[w].key,
+                  count, made, items );
+        send_to_char( "Hollis Vane comes up short and charges only for what he hands over.\n\r",
+                      ch );
+    }
+    else
+        snprintf( extra, sizeof(extra), "ware=%s count=%d", drn_wares[w].key, count );
+    drn_spend( ch, total, "buy", extra );
     snprintf( buf, sizeof(buf), "%ld Dungeon Mark%s spent; %ld left.\n\r", total,
               total == 1 ? "" : "s", r->marks );
     send_to_char( buf, ch );
     act( "$n trades with Hollis Vane.", ch, NULL, NULL, TO_ROOM );
-    if ( made == 0 )
-        bug( "dungeon_renown: a %d bought made nothing.", w );
 }
 
 bool dungeon_renown_shop_buy( CHAR_DATA *ch, char *argument, int count )

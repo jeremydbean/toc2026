@@ -294,7 +294,15 @@ has_marker() {
 #     next <id>                                 (always first)
 #     open <id> <started> <seed> <test 0|1> <level> <floors> [serial...]
 #     mode <id> normal|hard <theme a-z, 15 at most>   (after its open line)
+#     tier <id> <1-25>                          (a Nightmare run: after its
+#                                                mode line, once at most)
 #     crashed <id> <when>
+#
+# dungeon_tier_journal (dungeon_tiers.c) writes the tier line straight
+# after its run's mode line, and only for a run with a tier; 25 is
+# DTIER_MAX_CAP (dungeon_tiers_rules.h). A tier line anywhere else -- with
+# no mode line just before it, for another run, twice, or out of range --
+# is malformed.
 #
 # An empty file is no runs. The game writes the journal at every boot
 # (dungeon_boot_recover), so one missing while it runs is not "no runs".
@@ -314,24 +322,31 @@ open_dungeon_runs() {
         NR == 1 && $1 != "next"   { bad("the first line is not \"next <id>\""); next }
         $1 == "next" {
             if (NR != 1 || NF != 2 || !num($2)) bad("a bad next line")
-            last = ""; next
+            last = ""; moded = ""; next
         }
         $1 == "open" {
             if (NF < 7) { bad("an open line with too few fields"); next }
             for (i = 2; i <= NF; i++) if (!num($i)) { bad("a field of an open line is not a number"); next }
             if ($5 != "0" && $5 != "1") { bad("an open line whose test field is not 0 or 1"); next }
             if ($5 == "0") n++
-            last = $2; next
+            last = $2; moded = ""; next
         }
         $1 == "mode" {
             if (NF != 4 || $2 != last || ($3 != "normal" && $3 != "hard") ||
                 $4 !~ /^[a-z]+$/ || length($4) > 15)
                 bad("a bad mode line")
-            last = ""; next
+            moded = last; last = ""; next
+        }
+        $1 == "tier" {
+            # Only straight after the mode line of its own run, once.
+            if (NF != 3 || !num($2) || !num($3) || $2 != moded ||
+                $3 !~ /^[1-9][0-9]?$/ || $3 + 0 > 25)
+                bad("a bad tier line")
+            moded = ""; next
         }
         $1 == "crashed" {
             if (NF != 3 || !num($2) || !num($3)) bad("a bad crashed line")
-            last = ""; next
+            last = ""; moded = ""; next
         }
         { bad("an unknown line \"" $1 "\"") }
         END { if (why_bad) print "malformed (" why_bad ")"; else print n + 0 }

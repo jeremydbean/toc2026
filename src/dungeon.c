@@ -2333,6 +2333,29 @@ static void dungeon_complete( DUNGEON_RUN *run )
                                          dungeon_run_theme( run )->key, secs, m->on_floor[f],
                                          m->died );
     }
+    /* No save here: the caller saves the party once every reward of the
+       blow is paid (dungeon_save_finished). */
+}
+
+/* One save for each member a finished run paid, after every completion
+   reward -- the Nightmare unlock, mastery, Marks, quest points,
+   achievements, and the boss kill's bounty credit -- so a world that
+   stops abruptly keeps all of them or none (review, Dec 3, 2026: the
+   unlock alone was saved, before mastery and Marks were paid). Called by
+   each way a run is finished: the boss's death (dungeon_death) and staff
+   RECOVER FINISH. run->complete pays once; a crashed run never reopens. */
+static void dungeon_save_finished( DUNGEON_RUN *run )
+{
+    int i;
+
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        CHAR_DATA *ch;
+
+        if ( run->member[i].active && ( ch = dungeon_member_char( &run->member[i] ) ) != NULL
+        &&   ch->pcdata != NULL )
+            save_char_obj( ch );
+    }
 }
 
 /* The share of a level a kill is worth before the cap. */
@@ -2572,6 +2595,8 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
                 dungeon_renown_kill( mch, role );
         }
     }
+    if ( role == DROLE_BOSS && run->complete )
+        dungeon_save_finished( run );   /* every reward of the blow is paid */
 }
 
 /* ======================================================= the hooks */
@@ -3083,6 +3108,7 @@ static void dungeon_recover( CHAR_DATA *ch, char *argument )
             dungeon_take_away( mob );
         fl->boss_dead = true;
         dungeon_complete( run );
+        dungeon_save_finished( run );
     }
     else
     {

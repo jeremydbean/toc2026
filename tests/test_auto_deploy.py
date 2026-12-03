@@ -642,6 +642,57 @@ class DungeonHoldTests(AutoDeployHarness):
         self.assertIn("waiting: 2 dungeon run(s) in progress", self.run_script(green))
         self.assertFalse((self.state / "dungeon-unknown").exists(), "cleared on a clean read")
 
+    def test_a_nightmare_run_is_an_open_run(self) -> None:
+        """Dec 3 review: dungeon_journal_save writes "tier <id> <n>" after a
+        Nightmare run's mode line (dungeon_tier_journal), and the parser
+        called it an unknown line -- a 24-hour unknown-journal hold, not the
+        ordinary 3-hour wait for a run known to be open."""
+        code, green = self.green_commit("9")
+        started = int(time.time()) - 600
+        self.journal.write_text(f"next 3\nopen 2 {started} 77 0 54 5 17\n"
+                                "mode 2 hard crypt\ntier 2 1\ncrashed 1 1796248196\n")
+        status = self.run_script(green)
+        self.assertIn("waiting: 1 dungeon run(s) in progress", status)
+        self.assertEqual([], self.deploys())
+        self.assertTrue((self.state / "dungeon-wait").exists(), "the ordinary capped wait")
+        self.assertFalse((self.state / "dungeon-unknown").exists(), "not the unknown hold")
+        # Two Nightmare runs and an ordinary one, tiers 1 and 25 (DTIER_MAX_CAP).
+        self.journal.write_text(f"next 5\nopen 2 {started} 77 0 54 5 17\nmode 2 hard crypt\n"
+                                f"tier 2 25\nopen 3 {started} 78 0 30 4 18\nmode 3 normal cave\n"
+                                f"open 4 {started} 79 0 40 4 19\nmode 4 hard void\ntier 4 1\n")
+        self.assertIn("waiting: 3 dungeon run(s) in progress", self.run_script(green))
+        self.close_runs()
+        self.assertIn("deployed", self.run_script(green))
+        self.assertEqual([f"{code} 1"], self.deploys())
+
+    def test_a_bad_tier_line_is_malformed(self) -> None:
+        _, green = self.green_commit("10")
+        started = int(time.time()) - 600
+        run = f"next 4\nopen 2 {started} 77 0 54 5 17\nmode 2 hard crypt\n"
+        other = f"open 3 {started} 78 0 30 4 18\nmode 3 normal cave\n"
+        bad = {
+            "orphaned, no run": "next 3\ntier 2 1\n",
+            "before its mode line": f"next 3\nopen 2 {started} 77 0 54 5 17\ntier 2 1\n"
+                                    "mode 2 hard crypt\n",
+            "another run's": run + other + "tier 2 1\n",
+            "a mismatched id": run + "tier 3 1\n",
+            "duplicated": run + "tier 2 1\ntier 2 1\n",
+            "after a crashed line": run + "crashed 1 1796248196\ntier 2 1\n",
+            "tier 0": run + "tier 2 0\n",
+            "tier 26": run + "tier 2 26\n",
+            "a negative tier": run + "tier 2 -1\n",
+            "a leading zero": run + "tier 2 01\n",
+            "a word for a tier": run + "tier 2 one\n",
+            "too few fields": run + "tier 2\n",
+            "too many fields": run + "tier 2 1 1\n",
+            "a word for the id": run + "tier two 1\n",
+        }
+        for name, text in bad.items():
+            with self.subTest(name):
+                self.journal.write_text(text, newline="")
+                self.assert_deferred(self.run_script(green), "is malformed")
+                self.assertIn("a bad tier line", self.run_script(green))
+
     def test_an_empty_journal_is_no_runs(self) -> None:
         code, green = self.green_commit("6")
         self.journal.write_text("")
@@ -855,6 +906,30 @@ class DungeonHoldLiveTests(unittest.TestCase):
             out = subprocess.run(["sh", "-c", func + '\nopen_dungeon_runs "$1"', "sh", str(journal)],
                                  capture_output=True, text=True, check=True)
             self.assertEqual("0", out.stdout.strip(), journal.read_text())
+
+    def test_the_journal_of_a_live_nightmare_run_is_read(self) -> None:
+        """The producer and the parser cannot drift: a real Nightmare run's
+        journal, as the game writes it, is one open run to the script."""
+        script = SCRIPT.read_text()
+        start = script.index("open_dungeon_runs() {")
+        func = script[start:script.index("\n}\n", start) + 3]
+        from live_mud import login
+        with LiveMud(extra_env={"TOC_DUNGEON_ANY_ADDRESS": "1"}) as mud:
+            self.make(mud, "Zdjstaff", Levl=70, Room=self.HALL)
+            # A Normal clear on record and Nightmare 1 cleared: Nightmare 2 opens.
+            self.make(mud, "Zdjnight", Levl=30, Room=self.HALL, Wimpy=0,
+                      Dungeon="0 0 0 0 1500", DungeonTier=1)
+            journal = mud.root / "area" / "dungeon_runs.txt"
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as night:
+                login(staff, "Zdjstaff", self.PW)
+                login(night, "Zdjnight", self.PW)
+                staff.must("dungeon on", "OPEN")
+                night.must("dungeon start nightmare 2", "Nightmare 2")
+                text = journal.read_text()
+                self.assertRegex(text, r"(?m)^mode \d+ hard [a-z]+\ntier \d+ 2$", text)
+                out = subprocess.run(["sh", "-c", func + '\nopen_dungeon_runs "$1"', "sh",
+                                      str(journal)], capture_output=True, text=True, check=True)
+                self.assertEqual("1", out.stdout.strip(), text)
 
     def test_new_runs_wait_for_the_deploy(self) -> None:
         from live_mud import login, room_of
