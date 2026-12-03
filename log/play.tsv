@@ -59536,3 +59536,5 @@
 1796327038	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	say		Say what?	-	-
 1796327039	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the South. // A Slag Demon                       -to the far South. // An iron golem                      -to the far West.	-	-
 1796327041	cmd	Misery	54	40007	dungeon.are	standing	100	0	-	south		A hall of broken moulds //   Runes of oath and warning are cut deep into the stone above the doors. // Heat breathes up through grates in the floor from fires far below.	-	+
+1796327052	cmd	Misery	54	40007	dungeon.are	fighting	100	0	fight	affect		You are affected by: // Spell: 'sanctuary' from the Red Ring of Hyrule, for as long as it is worn. // Power: 'holylight' at level 54, until you turn it off.	-	+
+1796327056	coin	Misery	54	40007	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1186622857474
