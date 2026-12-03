@@ -37,6 +37,7 @@
 #include "dungeon.h"
 #include "dungeon_rules.h"
 #include "dungeon_autotune.h"
+#include "dungeon_renown.h"   /* renown: its tuning rows are checked too */
 
 #define AUTOTUNE_FILE       "../area/dungeon_autotune.txt"
 #define AUTOTUNE_OVERRIDES  "../area/dungeon/tuning.live.dat"
@@ -402,7 +403,8 @@ bool dungeon_tune_check_files( const char *defaults_path, const char *overrides_
     else
     {
         dtune_layer( eff, defaults, overrides, dropped, sizeof(dropped) );
-        ok = dtune_validate( eff, &tu, err, sizeof(err) );
+        ok = dtune_validate( eff, &tu, err, sizeof(err) )
+          && dungeon_renown_validate( eff, err, sizeof(err) );   /* renown */
     }
     if ( ok )
     {

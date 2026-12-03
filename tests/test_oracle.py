@@ -767,6 +767,14 @@ class OracleUpdateGuideTests(unittest.TestCase):
          ["Dungeons: secret rooms (SEARCH), hidden vault levels and floor modifiers"]),
         ("what do dungeon floor modifiers like darkness and echoing do?",
          ["Dungeons: secret rooms (SEARCH), hidden vault levels and floor modifiers"]),
+        # Dungeon Marks, the Warden's shop, REFORGE and bounties (Dec 2, 2026).
+        ("how do I earn dungeon marks?", ["Dungeon Marks: how to earn them (MARKS)"]),
+        ("what can I buy with dungeon marks?",
+         ["The Warden's shop: what Dungeon Marks buy (LIST MARKS, BUY)"]),
+        ("how do i reforge a stat on my dungeon gear?",
+         ["REFORGE: rerolling a stat line on dungeon gear"]),
+        ("what are the daily dungeon bounties?",
+         ["Dungeon bounties: daily and weekly (BOUNTY)"]),
     ]
 
     # The gaps the transcript showed -- routes, formulas, costs, where to

@@ -585,7 +585,7 @@ achievements economy
 achievements hyrule
 ```
 
-The 456-entry catalog covers character levels and remorts, play time, mobile
+The 460-entry catalog covers character levels and remorts, play time, mobile
 and player kills, named world bosses, rare relics, crafting, unusual deaths,
 close calls, quest completions and streaks, exploration and maps, banking and
 casino feats, the tutorial, and the full Hyrule campaign. The full list, with

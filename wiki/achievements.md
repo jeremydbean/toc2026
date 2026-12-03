@@ -5,17 +5,18 @@ the progression and collection model used by modern MMORPGs. Achievements are
 recognition and long-term goals: they award points, dates, and announcements,
 but never combat stats or economic rewards.
 
-The catalog holds **456** achievements: 203 from before 2026-10-25, the
+The catalog holds **460** achievements: 203 from before 2026-10-25, the
 175 of the 2026-10-25 expansion (rare encounters, more named bosses,
 combat and teamwork, skills and crafting, quests and exploration, Hyrule's
 actions and secrets, collection, services and world events), 8 close
 calls and comedy rows from 2026-11-01, 3 for the holiday fairs from
 2026-11-02, 10 for exploration maps from 2026-11-12, and 7 more for maps
 and the cartographer from 2026-11-13, and 2 for the tutorial and the
-Oracle the same day, and 48 for the random dungeons from 2026-12-02 (the
+Oracle the same day, and 52 for the random dungeons from 2026-12-02 (the
 Dungeons category; wiki/dungeon-design.md, section 8: 20 with the
 dungeons, 14 for their loot, gems and jeweler, 9 for their other four
-themes and Hard mode, and 5 for five more themes). Every point
+themes and Hard mode, 5 for five more themes, and 4 for bounties,
+REFORGE and Dungeon Marks). Every point
 earned is also a **mark** that can be spent at `REDEEM` on cosmetic and
 convenience perks; spending marks never lowers points.
 
@@ -472,6 +473,10 @@ the hooks are installed.
 | `theme-jungle` | Jungle Temple Cleared | Complete a jungle temple. | 10 |  | dungeon.c dungeon_complete | from now |
 | `theme-bandit` | Bandit Fortress Cleared | Complete a bandit fortress. | 10 |  | dungeon.c dungeon_complete | from now |
 | `theme-void` | Void Cleared | Complete a dungeon in the void. | 10 |  | dungeon.c dungeon_complete | from now |
+| `bounty-first` | Bounty Hunter | Complete a dungeon bounty. | 10 |  | dungeon_renown.c drn_bounty_pay -> ACH_CTR_DUNGEON_BOUNTIES | starts at 0 |
+| `bounty-50` | The Warden's Regular | Complete 50 dungeon bounties. | 40 |  | as bounty-first | as bounty-first |
+| `reforge-first` | Second Fire | Have Mirabel reforge a dungeon piece. | 10 |  | dungeon_renown.c do_reforge -> ACH_CTR_DUNGEON_REFORGES | starts at 0 |
+| `marks-1000` | Big Spender Below | Spend 1,000 Dungeon Marks in the warden's hall. | 25 |  | dungeon_renown.c drn_spend -> ACH_CTR_MARKS_SPENT (the Marks of each purchase and REFORGE) | starts at 0 |
 
 ### Deferred candidates
 
@@ -538,7 +543,7 @@ character save, quit, autosave, snapshot, backup, and restore behavior.
 
 The catalog and command live in `src/achievements.c`. `PC_DATA` reserves 512
 timestamp slots through `MAX_ACHIEVEMENTS`, checked at compile time by
-`achievement_table_must_fit`; the current catalog uses 456. Add a new entry
+`achievement_table_must_fit`; the current catalog uses 460. Add a new entry
 only with a unique key that will never be repurposed, at the end of the
 table, and never move an old row.
 

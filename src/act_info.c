@@ -1844,6 +1844,13 @@ void do_score( CHAR_DATA *ch, char *argument )
         tbox_cell( box, "Achievements:", "%d/%d", achievement_earned_count(ch),
                    achievement_catalog_count() );
         tbox_cell( box, "Achv points:", "%d", achievement_points(ch) );
+        /* Dungeon Marks (dungeon_renown.c), once any were earned. */
+        if ( ch->pcdata->renown.earned > 0 || ch->pcdata->renown.marks > 0 )
+        {
+            tbox_row( box );
+            tbox_cell( box, "Dungeon Marks:", "%ld", ch->pcdata->renown.marks );
+            tbox_cell( box, "Bounties done:", "%d", ch->pcdata->renown.bounties );
+        }
     }
     tbox_row( box );
     tbox_cell( box, "Wimpy Points:", "%d", ch->wimpy );

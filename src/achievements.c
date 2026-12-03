@@ -676,7 +676,13 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "theme-forge", "Dwarven Forge Cleared", "Complete a dwarven forge.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_FORGE, 0 },
     { "theme-jungle", "Jungle Temple Cleared", "Complete a jungle temple.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_JUNGLE, 0 },
     { "theme-bandit", "Bandit Fortress Cleared", "Complete a bandit fortress.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_BANDIT, 0 },
-    { "theme-void", "Void Cleared", "Complete a dungeon in the void.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_VOID, 0 }
+    { "theme-void", "Void Cleared", "Complete a dungeon in the void.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_DUNGEON_THEME_VOID, 0 },
+    /* Dungeon renown (dungeon_renown.c, 2026-12-02): bounties, REFORGE
+       and the Marks spent with the warden. */
+    { "bounty-first", "Bounty Hunter", "Complete a dungeon bounty.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_BOUNTIES },
+    { "bounty-50", "The Warden's Regular", "Complete 50 dungeon bounties.", ACH_CAT_DUNGEON, 40, false, ACH_REQ_COUNTER, 50, ACH_CTR_DUNGEON_BOUNTIES },
+    { "reforge-first", "Second Fire", "Have Mirabel reforge a dungeon piece.", ACH_CAT_DUNGEON, 10, false, ACH_REQ_COUNTER, 1, ACH_CTR_DUNGEON_REFORGES },
+    { "marks-1000", "Big Spender Below", "Spend 1,000 Dungeon Marks in the warden's hall.", ACH_CAT_DUNGEON, 25, false, ACH_REQ_COUNTER, 1000, ACH_CTR_MARKS_SPENT }
 };
 
 typedef char achievement_table_must_fit[
@@ -820,7 +826,8 @@ static const char *const achievement_counter_names[ACH_CTR_COUNT] =
     "scrolls", "training-foods", "rush-quests", "emergency-quests",
     "daily-quests", "repairs", "dungeon-runs", "dungeon-floors",
     "dungeon-bosses", "dungeon-epics", "dungeon-legendaries", "gems-combined",
-    "dungeon-hard"      /* dungeons phase 2a */
+    "dungeon-hard",     /* dungeons phase 2a */
+    "dungeon-bounties", "dungeon-reforges", "marks-spent"  /* dungeon renown */
 };
 
 static const char *const achievement_set_names[ACH_SET_COUNT] =

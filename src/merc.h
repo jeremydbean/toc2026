@@ -281,6 +281,10 @@ typedef enum
     ACH_CTR_DUNGEON_LEGENDARIES,
     ACH_CTR_GEMS_COMBINED,      /* COMBINEs: three stones into one */
     ACH_CTR_DUNGEON_HARD,           /* dungeons phase 2a: Hard runs completed */
+    /* Dungeon renown (dungeon_renown.c, 2026-12-02). */
+    ACH_CTR_DUNGEON_BOUNTIES,       /* bounties completed */
+    ACH_CTR_DUNGEON_REFORGES,       /* REFORGEs at Mirabel's bench */
+    ACH_CTR_MARKS_SPENT,            /* Dungeon Marks spent */
     ACH_CTR_COUNT
 } achievement_counter;
 
@@ -2699,6 +2703,29 @@ struct  dummy_source_data
     int                 best;
 };
 
+/* Dungeon Marks, the Warden's shop, REFORGE and the bounties
+   (dungeon_renown.c, 2026-12-02): a character's renown, saved as one
+   "DRenown" line under case 'D'. Days are current_time / 86400 (the
+   dungeons' quest point day), weeks start on Monday. The bounty kinds are
+   dungeon_renown.c's DB_ numbers, saved as numbers: append only. */
+#define DRENOWN_BOUNTIES 4                  /* three daily, one weekly */
+typedef struct dungeon_renown_data
+{
+    long marks;                             /* held */
+    long earned, spent;                     /* in all */
+    long day;                               /* the day `today` counts */
+    long today;                             /* earned that day, toward the cap */
+    long first_day;                         /* the day of the last first-run bonus */
+    int  bounties, reforges;                /* done in all */
+    int  titles;                            /* a bit a Warden's title bought */
+    long bounty_day, bounty_week;           /* what the bounties were drawn for */
+    int  bounty_done;                       /* a bit a bounty paid */
+    int  bounty_kind[DRENOWN_BOUNTIES];
+    int  bounty_goal[DRENOWN_BOUNTIES];
+    int  bounty_have[DRENOWN_BOUNTIES];
+    char bounty_theme[16];                  /* the weekly's theme key, if it has one */
+} DUNGEON_RENOWN_DATA;
+
 struct  pc_data
 {
     PC_DATA * next;
@@ -2888,6 +2915,8 @@ struct  pc_data
     long                dungeon_qp_day;
     int                 dungeon_qp_today;
     int                 dungeon_best;
+    /* Dungeon Marks, shop, reforge and bounties (dungeon_renown.c). */
+    DUNGEON_RENOWN_DATA renown;
     /* Hyrule enemies killed in a row without a wound; not saved. */
     int                 hyrule_streak;
     /* Where in Hyrule log/hyrule.tsv last saw them (hyrulelog.c: 0

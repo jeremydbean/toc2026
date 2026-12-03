@@ -25,6 +25,7 @@
 #include "merc.h"
 #include "numparse.h"
 #include "dungeon.h"
+#include "dungeon_renown.h"   /* renown: the DRenown line */
 #if defined(unix) && defined(CHGRP_TO)
 #include <grp.h>
 #endif
@@ -1406,6 +1407,7 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	fprintf( fp, "Dungeon %d %ld %ld %d %d\n", ch->pcdata->dungeon_run,
 	    (long) ch->pcdata->dungeon_cooldown, ch->pcdata->dungeon_qp_day,
 	    ch->pcdata->dungeon_qp_today, ch->pcdata->dungeon_best );
+    dungeon_renown_save( ch, fp );      /* renown: Marks and bounties (dungeon_renown.c) */
 
     fprintf( fp, "HMV  %d %d %d %d %d %d\n",
 	s_hit, s_max_hit, s_mana, s_max_mana, ch->move, ch->max_move );
@@ -4889,6 +4891,14 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 		ch->pcdata->dungeon_qp_day   = day;
 		ch->pcdata->dungeon_qp_today = today > 0 ? today : 0;
 		ch->pcdata->dungeon_best     = best > 0 ? best : 0;
+		fMatch = true;
+		break;
+	    }
+	    /* Dungeon Marks and bounties (dungeon_renown.c); a file
+	       without the line loads with none. */
+	    if ( !str_cmp( word, "DRenown" ) )
+	    {
+		dungeon_renown_read( ch, fp );
 		fMatch = true;
 		break;
 	    }

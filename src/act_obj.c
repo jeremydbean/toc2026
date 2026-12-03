@@ -35,6 +35,7 @@
 #include "dungeon.h"
 #include "interp.h"
 #include "dungeon_loot.h"
+#include "dungeon_renown.h"   /* renown: the Warden's shop (LIST, BUY) */
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_split		);
@@ -5637,6 +5638,8 @@ void do_buy( CHAR_DATA *ch, char *argument )
     }
 
     /* Dungeons phase 2b: Mirabel's gem tray (jeweler.c). */
+    if ( dungeon_renown_shop_buy( ch, argument, count ) )  /* renown: Hollis Vane's wares */
+	return;
     if ( jeweler_shop_buy( ch, argument, count ) )
 	return;
 
@@ -5800,8 +5803,13 @@ void do_list( CHAR_DATA *ch, char *argument )
 	if ( hyrule_list_cave( ch ) )
 	    return;
 	/* Dungeons phase 2b: Mirabel's gem tray (jeweler.c). */
-	if ( jeweler_shop_list( ch, argument ) )
+	if ( dungeon_renown_shop_list( ch, argument ) )  /* renown: Hollis Vane's wares */
 	    return;
+	if ( jeweler_shop_list( ch, argument ) )
+	{
+	    dungeon_renown_shop_hint( ch );
+	    return;
+	}
 	if ( ( keeper = find_keeper( ch ) ) == NULL )
 	    return;
         one_argument(argument,arg);

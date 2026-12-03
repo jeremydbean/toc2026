@@ -58,6 +58,15 @@ def make(mud, name: str, achcount: dict | None = None, **fields) -> None:
         path.write_text("\n".join(lines), encoding="latin-1", newline="")
 
 
+def bounties_done() -> str:
+    """A DRenown line whose bounties (dungeon_renown.c) are all paid for
+    today and this week: a salvage bounty's cache would add a gem the
+    counts here do not expect."""
+    import time
+    day = int(time.time()) // 86400
+    return "0 0 0 %d 0 0 0 0 0 %d %d 15 4 1 1 4 1 1 4 1 1 11 5 5 -" % (day, day, (day + 3) // 7)
+
+
 def gem_total(client) -> int:
     said = client.must("gems", "gem")
     m = re.search(r"You carry (\d+) gems?:", said)
@@ -315,7 +324,8 @@ class SalvageSocketTests(unittest.TestCase):
         kill = kv(30)
         with LiveMud(clock="freeze") as mud:
             make(mud, "Zjwsstaff", Levl=70, Room=HALL)
-            make(mud, "Zjwsalv", Levl=30, Room=HALL, Cla=2, NewPlat=2000)
+            make(mud, "Zjwsalv", Levl=30, Room=HALL, Cla=2, NewPlat=2000,
+                 DRenown=bounties_done())
             with mud.connect() as staff, mud.connect() as mort:
                 login(staff, "Zjwsstaff", PW)
                 login(mort, "Zjwsalv", PW)

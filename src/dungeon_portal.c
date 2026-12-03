@@ -31,6 +31,7 @@
 #include "dungeon.h"
 #include "dungeon_map.h"
 #include "dungeon_portal.h"
+#include "dungeon_renown.h"   /* renown: a portal scroll, a second portal */
 
 #define DPORTAL_MAX ( DUNGEON_MAX_RUNS * DUNGEON_MAX_PARTY )
 
@@ -165,7 +166,8 @@ static void dportal_open( CHAR_DATA *ch, const DUNGEON_PORTAL_INFO *info )
         send_to_char( "The air will not open here.\n\r", ch );
         return;
     }
-    if ( info->floor >= 0 && info->floor < 31 && ( p->used & ( 1 << info->floor ) ) )
+    if ( info->floor >= 0 && info->floor < 31 && ( p->used & ( 1 << info->floor ) )
+    &&   !dungeon_renown_portal_scroll( ch ) )      /* renown: a Warden's portal scroll */
     {
         send_to_char( "You have opened a portal on this floor already: one a floor.\n\r", ch );
         return;

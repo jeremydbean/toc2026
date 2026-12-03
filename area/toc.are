@@ -1276,74 +1276,75 @@ help itself (tools/help_audit.py --write-keywords).
 !                  ,                  -                  .
 /                  ;                  =                  abilities
 ac                 accept             accessibility      account
-accounts           achievement        achievements       acid blast
-acid breath        add socket         adept              adventure
-aegis              affect             affects            afk
-aggrostab          aid                alias              aliases
-align              alignment          alignment perks    animate parts
-applies            aquest             arcane studies     archery
-area map           area maps          arealist           areas
-arena              armor              armor class        armour
-armour class       army               army of the dead   arrive
-ascendance         ask                astral             astral walk
-attack             attribute          attributes         auto
-autoassist         autoexit           autogold           autolist
-autoloot           automap            automapper         autosac
-autosplit          axe                backstab           balance
-bank               bash               baura              begin
-beginner           beginners          beguiling          benchmark
-benedictions       berserk            bestiary           bet
-bewitch            bewitch weapon     big update         black dragon
-black market       blacksmith         bladestorm         bless
-blinding fists     blindness          blizzard           block
-bloody aura        blow               blue ring          bomb
-bow                branani            brandish           breas
-brew               brief              browser            browserclient
-bs                 buff               bug                builds
-bulwark            burn               burning hands      butcher
-buy                call lightning     calm               camelot
-cancellation       carry weight       cartographer       casino
-cast               castle             castlechat         castles
-cause critical     cause light        cause serious      cc
-cd                 cgos               chain lightning    changes
-channels           charm person       chat               chill touch
-circle             citadel            citadel of war     cities
-clairvoyance       class              class gear         classes
-classgear          clerics            clicktowalk        climb
-close              cold spells        color              color spray
-colour spray       combat             combine            commands
-compact            compare            compass            con
-concoct            cone of cold       confuse            consider
-constitution       continual light    control weather    convert
-cooldowns          corpse             corpse burst       corpses
-count              crane              crane dance        crawl
-create food        create skeleton    create spring      create vampire
-create water       create wraith      creation           credits
-cross              curative           cure blindness     cure critical
-cure disease       cure light         cure nightmare     cure poison
-cure serious       curse              customize          dagger
-dailies            daily              damage             damage roll
-damagenumbers      damroll            danger sense       david
-deaf               dealer             death              death shroud
-death trap         death traps        deathshroud        deathtrap
-deathtraps         decline            delet              delete
-demonfire          depart             deposit            desc
-description        despair            destinations       destruction
-detect evil        detect good        detect hidden      detect invis
-detect magic       detect poison      detect traps       detection
-devota             devote             dex                dexterity
-diary              dice               diku               directions
-dirt               dirt kicking       dirt-kick          disarm
-disasters          disguise           dismount           dispel evil
-dispel good        dispel magic       divine intervention
-divine protection  divine refuge      dodge              dominate
-dominate mind      dominion shield    donate             door bash
-door repair        doorbash           down               dr
-draconian          draconian spells   draga              dragon
-dresden            drink              drop               dshield
-dt                 dual               dual wield         dummy
-dummy report       dummy settings     dungeon            dungeon herald
-dungeon loot       dungeon map        dungeons           dust devil
+accounts           achievement        achievement marks  achievements
+acid blast         acid breath        add socket         adept
+adventure          aegis              affect             affects
+afk                aggrostab          aid                alias
+aliases            align              alignment          alignment perks
+animate parts      applies            aquest             arcane studies
+archery            area map           area maps          arealist
+areas              arena              armor              armor class
+armour             armour class       army               army of the dead
+arrive             ascendance         ask                astral
+astral walk        attack             attribute          attributes
+auto               autoassist         autoexit           autogold
+autolist           autoloot           automap            automapper
+autosac            autosplit          axe                backstab
+balance            bank               bash               baura
+begin              beginner           beginners          beguiling
+benchmark          benedictions       berserk            bestiary
+bet                bewitch            bewitch weapon     big update
+black dragon       black market       blacksmith         bladestorm
+bless              blinding fists     blindness          blizzard
+block              bloody aura        blow               blue ring
+bomb               bounties           bounty             bow
+branani            brandish           breas              brew
+brief              browser            browserclient      bs
+buff               bug                builds             bulwark
+burn               burning hands      butcher            buy
+call lightning     calm               camelot            cancellation
+carry weight       cartographer       casino             cast
+castle             castlechat         castles            cause critical
+cause light        cause serious      cc                 cd
+cgos               chain lightning    changes            channels
+charm person       chat               chill touch        circle
+citadel            citadel of war     cities             clairvoyance
+class              class gear         classes            classgear
+clerics            clicktowalk        climb              close
+cold spells        color              color spray        colour spray
+combat             combine            commands           compact
+compare            compass            con                concoct
+cone of cold       confuse            consider           constitution
+continual light    control weather    convert            cooldowns
+corpse             corpse burst       corpses            count
+crane              crane dance        crawl              create food
+create skeleton    create spring      create vampire     create water
+create wraith      creation           credits            cross
+curative           cure blindness     cure critical      cure disease
+cure light         cure nightmare     cure poison        cure serious
+curse              customize          dagger             dailies
+daily              damage             damage roll        damagenumbers
+damroll            danger sense       david              deaf
+dealer             death              death shroud       death trap
+death traps        deathshroud        deathtrap          deathtraps
+decline            delet              delete             demonfire
+depart             deposit            desc               description
+despair            destinations       destruction        detect evil
+detect good        detect hidden      detect invis       detect magic
+detect poison      detect traps       detection          devota
+devote             dex                dexterity          diary
+dice               diku               directions         dirt
+dirt kicking       dirt-kick          disarm             disasters
+disguise           dismount           dispel evil        dispel good
+dispel magic       divine intervention                   divine protection
+divine refuge      dodge              dominate           dominate mind
+dominion shield    donate             door bash          door repair
+doorbash           down               dr                 draconian
+draconian spells   draga              dragon             dresden
+drink              drop               dshield            dt
+dual               dual wield         dummy              dummy report
+dummy settings     dungeon            dungeon herald     dungeon loot
+dungeon map        dungeon marks      dungeons           dust devil
 dwarf              dwarves            dying              earth travel
 earthquake         east               eat                ego whip
 egowhip            electric spells    elemental          elestair
@@ -1445,19 +1446,19 @@ questor            questpoint         questpoints        qui
 quiet              quit               race               race help
 races              racial trainer     raise dead         rakar
 rakar the weaponsmaster               read               recall
-recite             red ring           redeem             refresh
-refuge             reissue            relics             remort
-remort classes     remort gifts       remove             remove align
-remove curse       renewal            rent               repair
-replay             reply              report             rescue
-resistance         resistances        resistant          rest
-rest xp            rested             rested xp          restore mana
-resurrection       ride               riding             roar
-roll               rom                rope trick         roulette
-routelist          routes             rules              run
-ruthless           sacrifice          salir              salvage
-sanctuary          saurian            save               save vs
-save vs breath     save vs paralysis  save vs petrification
+recite             red ring           redeem             reforge
+refresh            refuge             reissue            relics
+remort             remort classes     remort gifts       remove
+remove align       remove curse       renewal            rent
+repair             replay             reply              report
+rescue             resistance         resistances        resistant
+rest               rest xp            rested             rested xp
+restore mana       resurrection       ride               riding
+roar               roll               rom                rope trick
+roulette           routelist          routes             rules
+run                ruthless           sacrifice          salir
+salvage            sanctuary          saurian            save
+save vs            save vs breath     save vs paralysis  save vs petrification
 save vs rod        save vs spell      saves              saving throw
 saving throws      say                scan               school trainer
 score              screen reader      screenreader       scribe
@@ -1506,19 +1507,19 @@ vesh               vesper             vile               virtuous
 visible            vorpal             vortex             vulnerabilities
 vulnerability      vulnerable         wake               walk
 walkto             wandering cartographer                wands
-wanted             war cry            warcry             warrior
-water burst        water spells       waterskin          weaken
-weapon             weapon flag        weapon flags       weapon mastery
-weapons            weaponsmaster      weaponsmastery     wear
-weather            weather group      weather spells     weatherspells
-web                webclient          weight             west
-what next          what's new         whats new          whatsnew
-where              where to hunt      whip               who
-whois              whoopee cushion    wield              wimpy
-wind spells        wis                wisdom             withdraw
-wizlist            word of recall     world              worn affects
-worth              xp                 yard               yell
-zap
+wanted             war cry            warcry             warden shop
+warrior            water burst        water spells       waterskin
+weaken             weapon             weapon flag        weapon flags
+weapon mastery     weapons            weaponsmaster      weaponsmastery
+wear               weather            weather group      weather spells
+weatherspells      web                webclient          weight
+west               what next          what's new         whats new
+whatsnew           where              where to hunt      whip
+who                whois              whoopee cushion    wield
+wimpy              wind spells        wis                wisdom
+withdraw           wizlist            word of recall     world
+worn affects       worth              xp                 yard
+yell               zap
 ~
 
 

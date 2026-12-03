@@ -64,8 +64,9 @@ class AchievementSystemTests(unittest.TestCase):
         # 442 the same day with their loot, gems and jeweler's fourteen
         # (tests/test_dungeon_phase2b.py); 451 with dungeons phase 2a's
         # nine (tests/test_dungeon_phase2a.py); 456 with five more themes'
-        # five (tests/test_dungeon_themes_more.py).
-        self.assertEqual(len(self.entries), 456)
+        # five (tests/test_dungeon_themes_more.py); 460 with the dungeons'
+        # bounties, REFORGE and Dungeon Marks (tests/test_dungeon_renown.py).
+        self.assertEqual(len(self.entries), 460)
 
         keys = [entry["key"] for entry in self.entries]
         self.assertEqual(len(keys), len(set(keys)))

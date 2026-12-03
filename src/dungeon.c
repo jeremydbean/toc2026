@@ -48,6 +48,7 @@
 #include "dungeon_autotune.h" /* phase 4: the auto-balancer (its hook below RELOAD) */
 #include "dungeon_hold.h"   /* deploys wait for runs: START/JOIN refused while one is pending */
 #include "dungeon_unique.h"   /* five more themes: named uniques (the block at the end) */
+#include "dungeon_renown.h" /* renown: Marks, the Warden's shop, bounties (hooks marked "renown") */
 #include "db.h"
 
 extern char * const dir_name[];      /* act_move.c */
@@ -634,7 +635,8 @@ static bool dungeon_tune_commit( const DTUNE_TABLE *defaults, const DTUNE_TABLE 
         return false;
     }
     dtune_layer( eff, defaults, overrides, dropped, sizeof(dropped) );
-    if ( !dtune_validate( eff, &tu, err, errsz ) )
+    if ( !dtune_validate( eff, &tu, err, errsz )
+    ||   !dungeon_renown_validate( eff, err, errsz ) )     /* renown: its rows */
     {
         free( eff );
         return false;
@@ -841,7 +843,8 @@ static bool dungeon_tune_check( const DTUNE_TABLE *defaults, const DTUNE_TABLE *
         return false;
     }
     dtune_layer( eff, defaults, overrides, dropped, sizeof(dropped) );
-    ok = dtune_validate( eff, &tu, err, errsz );
+    ok = dtune_validate( eff, &tu, err, errsz )
+      && dungeon_renown_validate( eff, err, errsz );    /* renown: its rows */
     free( eff );
     return ok;
 }
@@ -2158,6 +2161,9 @@ static void dungeon_floor_clear( DUNGEON_RUN *run, int f )
         }
         else
             send_to_char( "The floor is cleared.\n\r", ch );
+        /* renown: Dungeon Marks and bounties (dungeon_renown.c) */
+        dungeon_renown_floor_cleared( ch, run->id, run->hard, dungeon_active_count( run ),
+                                      m->on_floor[f] );
     }
     snprintf( fields, sizeof(fields), "floor=%d kills=%d/%d secs=%ld", f + 1, fl->trash_dead,
               fl->trash_total, (long) ( current_time - fl->entered ) );
@@ -2292,6 +2298,10 @@ static void dungeon_complete( DUNGEON_RUN *run )
             dungeon_pay_qp( ch, m, dungeon_hero_pay( ch, &run->tune,
                                                      dungeon_hero_amount( run, run->tune.qp_boss ) ),
                             "the boss slain" );
+        if ( !run->test )   /* renown: Marks, the day's first, bounties (dungeon_renown.c) */
+            dungeon_renown_run_complete( ch, run->id, run->hard, present,
+                                         dungeon_run_theme( run )->key, secs, m->on_floor[f],
+                                         m->died );
     }
 }
 
@@ -2517,6 +2527,18 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
     }
     if ( f < run->floors && fl->mini_dead && fl->trash_dead * 100 >= 75 * fl->trash_total )
         dungeon_floor_clear( run, f );
+    if ( !run->test )       /* renown: bounty progress for each member inside */
+    {
+        int i;
+
+        for ( i = 0; i < run->nmembers; i++ )
+        {
+            CHAR_DATA *mch = run->member[i].active ? dungeon_member_char( &run->member[i] ) : NULL;
+
+            if ( mch != NULL && dungeon_in_run( run, mch ) )
+                dungeon_renown_kill( mch, role );
+        }
+    }
 }
 
 /* ======================================================= the hooks */
@@ -3762,6 +3784,7 @@ static void dungeon_status( CHAR_DATA *ch )
     }
     else if ( run == NULL && dungeon_switch_open )
         send_to_char( "Hard mode opens to you after your first Normal clear.\n\r", ch );
+    dungeon_renown_status( ch );        /* renown: Marks and bounties */
 }
 
 /* -------------------------------------------------------- staff */
@@ -4440,6 +4463,8 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
         dungeon_portal( ch );
         return;
     }
+    if ( dungeon_renown_command( ch, arg, argument ) )  /* renown: MARKS, BOUNTY */
+        return;
     send_to_char( "DUNGEON [STATUS], START [HARD], JOIN <leader>, LEAVE, RETURN, SHRINE or "
                   "PORTAL.  HELP DUNGEON.\n\r", ch );
 }
@@ -5760,4 +5785,15 @@ static void dungeon_oracle_floor( DUNGEON_RUN *run, CHAR_DATA *ch, char *out, si
         toc_strlcat( out, "|modifier:", size );
         toc_strlcat( out, dmod_name( run->floor[f].modifier ), size );
     }
+}
+
+/* ================================ renown hook: Dungeon Marks, bounties */
+/* dungeon_renown.c pays Marks and keeps the bounties; it learns of a run
+   only through the marked one-line calls above (floor clear, completion,
+   each kill, STATUS, the MARKS/BOUNTY words, the tuning check) and this. */
+
+/* Whether a theme of that key is loaded (a weekly bounty names one). */
+bool dungeon_renown_theme_loaded( const char *key )
+{
+    return key != NULL && dungeon_theme_find( key ) >= 0;
 }

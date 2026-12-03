@@ -40,6 +40,7 @@
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_loot.h"
+#include "dungeon_renown.h"   /* renown: salvage bounties, socket tokens */
 #include "numparse.h"
 
 /* Mirabel, if she stands here and is awake to business. */
@@ -711,6 +712,7 @@ static void jeweler_salvage_one( CHAR_DATA *ch, OBJ_DATA *obj, JW_SALVAGE *s )
     s->coin += coin;
     s->pieces++;
     extract_obj( obj );
+    dungeon_renown_salvaged( ch );      /* renown: the salvage bounty */
 }
 
 /* "a flawed ruby, 2 chipped emeralds". */
@@ -966,6 +968,8 @@ void do_add( CHAR_DATA *ch, char *argument )
         jeweler_say( jeweler, ch, buf, obj );
         return;
     }
+    if ( dungeon_renown_token_pays( ch, jeweler, obj ) )  /* renown: a socket token, not coin */
+        return;
     fee = dloot_add_socket_fee( obj );
     format_price( fee, price, sizeof(price) );
     if ( !has_enough_copper( ch, fee ) )

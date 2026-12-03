@@ -10,6 +10,8 @@ Syntax: dungeon                 how your run stands, or whether you may start
         dungeon shrine          pray at a shrine you have found
         dungeon portal          a portal to the hall and back (once a floor)
         search                  in a dungeon room, look for a hidden way
+        dungeon marks           your Dungeon Marks (HELP MARKS)
+        dungeon bounty          today's and this week's bounties (HELP BOUNTY)
 
 Random dungeons lie under the great oak.  Hollis Vane, the Dungeon Warden,
 keeps their hall: from the centre of the Oak Tree Square go DOWN, then EAST.
@@ -91,8 +93,15 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     hit harder and regenerate; more drops), Frenzied (hasted creatures),
     Haunted (the restless dead walk it too), Treasure-laden (extra
     chests) or Echoing (a death cry draws creatures from next door).
+  - Every floor cleared and every run finished pays Dungeon Marks, more
+    for Hard, a party and your first run of the day.  Hollis Vane trades
+    them for gems, socket tokens, portal scrolls, a rare piece made for
+    you and more (HELP MARKS); Mirabel takes them to REFORGE a piece's
+    stat line.  Three bounties a day and one a week pay Marks, gems and
+    quest points on top (HELP BOUNTY).
 
-See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER
+See also: AQUEST, HERO, GROUP, ACHIEVEMENTS, LOOT QUALITY, GEMS, JEWELER,
+MARKS, BOUNTY, REFORGE
 ~
 
 0 'DUNGEON HERALD' HERALD~
@@ -112,6 +121,96 @@ He keeps it short:
 Nobody may fight, charm or lure him, and he never leaves Dresden.
 
 See also: DUNGEON
+~
+
+0 MARKS 'DUNGEON MARKS' 'WARDEN SHOP'~
+Syntax: marks                   your Dungeon Marks, today's and in all
+        marks shop              the warden's wares and their prices
+        marks title [name]      your Warden's titles; wear one again
+        list marks              the wares, at Hollis Vane
+        buy <ware> [count]      buy one, at Hollis Vane
+        buy title <name>        a title, at Hollis Vane
+
+Dungeon Marks are the dungeons' own coin, earned below and spent in the
+warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
+They are not REDEEM's achievement marks (HELP REDEEM).
+
+Earning them, for each of you who stood on the floor:
+  - 4 for every floor cleared (its guardian and three in four of its
+    creatures), and 10 when the boss falls.
+  - Your first finished run of the day pays 15 more.
+  - Hard mode pays half as much again, and a party of two or more a
+    quarter more; the two add up.
+  - At most 300 a day (midnight UTC), like the dungeons' quest points.
+    Bounties (HELP BOUNTY) pay on top of that limit.
+  - Staff test runs pay none.
+
+Hollis Vane's wares (LIST MARKS shows today's prices):
+  pouch     40   three gems of your level, mostly your class's stones
+  token    150   a socket token: ADD SOCKET at Mirabel takes it, not coin
+  scroll    30   a portal scroll: DUNGEON PORTAL once more on a floor
+  cache    250   the warden's cache: a rare piece made for your class, at
+                 your level, one time in ten an epic (which binds)
+  draught   10   three healing draughts of your level
+  title    100   a title: the Deep-Walker, the Warden's Lantern, of the
+                 Sealed Stair, the Unbowed Delver, or Bane of the Deep
+
+What he sells is never better than the dungeons drop: a cache's piece is
+held under its quality's share of the best gear in the world, as any
+drop is.  Tokens and scrolls are bound to you: they cannot be dropped,
+given or sold.  A title bought is yours to wear again for nothing (MARKS
+TITLE); TITLE sets any other.
+
+See also: DUNGEON, BOUNTY, REFORGE, JEWELER, LOOT QUALITY
+~
+
+0 BOUNTY BOUNTIES~
+Syntax: bounty
+        dungeon bounty
+
+Hollis Vane posts three bounties for you each day and one each week,
+drawn for you alone from the date.  Do one in any run and its cache is
+paid the moment it is done, wherever you stand:
+
+  a daily bounty    30 Dungeon Marks, a gem and 10 quest points
+  the weekly        120 Dungeon Marks, three gems and 40 quest points
+
+  - Daily bounties: clear some floors, slay some creatures or guardians,
+    finish a run, finish one in under 35 minutes, finish one without
+    dying in it, salvage some pieces at Mirabel's bench, or finish a
+    Hard run (once Hard mode is open to you).
+  - The weekly: finish several runs, clear many floors or guardians,
+    slay many creatures, finish a dungeon of one kind (a cave, a crypt,
+    a frozen deep...), or finish several Hard runs.
+  - The gems are your class's own stones at your level.  At level 50 and
+    above the quest points count toward the dungeons' daily limit.
+  - New daily bounties come at midnight UTC and the weekly on Monday;
+    anything unfinished is gone with the old ones.
+  - Staff test runs count for nothing.
+
+See also: MARKS, DUNGEON, REFORGE
+~
+
+0 REFORGE~
+Syntax: reforge <item>          a piece's stat lines, and the price
+        reforge <item> <n>      roll line n again
+
+Mirabel Ashgrove reforges one stat line of a magic, rare, epic or
+legendary piece from the dungeons, at her bench in the Dungeon Warden's
+hall.  The line becomes another stat your class values, one the piece
+has no other line of, at an amount its quality gives at its level --
+from half of it to all of it.  If the new line would carry the piece past
+its quality's share of the best gear in the world (stones set in it
+counted; HELP LOOT QUALITY), it is made smaller until it does not.
+
+  - It costs 40 Dungeon Marks, and 20 more each time that piece has been
+    reforged before, and two kills' worth of coin at its level.  LOOK at
+    a piece to see how often it was.
+  - Its name, its sockets and its stones stay as they are.  Take it off
+    first.
+  - Junk and common pieces have no stat lines.
+
+See also: MARKS, JEWELER, LOOT QUALITY
 ~
 
 60 'DUNGEON STAFF' DUNGEONADMIN~
@@ -149,6 +248,7 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon gear marks <class> <level>  the marks, slot by slot
         dungeon gear score <vnum> <class>   one piece, as the Gear Finder
         dungeon gear quality <item> <n>     mark a piece 0 junk..5 legend.
+        dungeon marks set <player> <n>      a player's Dungeon Marks
 
 The dungeons start switched OFF, and the switch is kept across reboots
 (area/dungeon_switch.txt).  While off, players are told the dungeons are
@@ -336,6 +436,10 @@ Warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
     more socket in a magic, rare, epic or legendary piece, up to the most
     its quality may have (HELP LOOT QUALITY); never in junk or common.
     A stone that would carry the piece past its share is still refused.
+    A warden's socket token, if you carry one, pays instead of the coin
+    (HELP MARKS).
+  - REFORGE rolls one stat line of a piece again, for Dungeon Marks and
+    coin (HELP REFORGE).
   - Her tray (LIST, BUY) holds chipped and flawed stones of every type.
 
 See also: GEMS, LOOT QUALITY, SALVAGE, DUNGEON
@@ -379,7 +483,8 @@ Hollis Vane, the Dungeon Warden, leans on a staff beside the sealed stair.
 A spare, grey man in a long coat of faded green, with a ring of old iron
 keys at his belt and a lantern that never seems to need oil.  He has
 watched more people go down those stairs than he will say, and he counts
-the ones who come back.  Type DUNGEON to hear what he has to tell you.
+the ones who come back.  Type DUNGEON to hear what he has to tell you;
+he keeps the bounties (BOUNTY) and trades for Dungeon Marks (LIST MARKS).
 ~
 human~
 ABVX 0 0 S
@@ -668,6 +773,34 @@ paper~
 2 0 A
 1 0 0 0 0
 1 1 0 P
+#39880
+token socket warden~
+a warden's socket token~
+A small iron token stamped with a socket's ring lies here.~
+iron~
+8 H A
+0 0 0 0 0
+1 1 0 P
+E
+token socket warden~
+A small iron token stamped with a socket's ring, from Hollis Vane's
+ledger.  Carried to Mirabel Ashgrove, it pays for ADD SOCKET instead of
+coin.  It is bound to you: it cannot be dropped, given or sold.
+~
+#39881
+scroll portal warden~
+a warden's portal scroll~
+A scroll sealed with the warden's green wax lies here.~
+paper~
+8 H A
+0 0 0 0 0
+1 1 0 P
+E
+scroll portal warden~
+A scroll sealed with the warden's green wax.  Carried in a dungeon, it
+lets DUNGEON PORTAL open a second time on a floor where you have opened
+one already; it crumbles as it does.  It is bound to you.
+~
 #39900
 gem ruby chipped~
 a chipped ruby~

@@ -3159,7 +3159,7 @@ Example: achievements combat
 See also: REDEEM, SCORE, BESTIARY
 ~
 
-0 REDEEM MARKS~
+0 REDEEM 'ACHIEVEMENT MARKS'~
 Syntax: redeem
 Syntax: redeem recall
 Syntax: redeem trophy <achievement>
@@ -3179,7 +3179,9 @@ your achievement points.
 A new weapon name runs from 4 to 45 plain characters, takes no colour, and
 must keep one of the weapon's old keywords so you can still GET and WIELD it.
 
-See also: ACHIEVEMENTS, STASH, RECALL
+Dungeon Marks, from the random dungeons, are another thing: HELP MARKS.
+
+See also: ACHIEVEMENTS, STASH, RECALL, MARKS
 ~
 
 0 COMMANDS~

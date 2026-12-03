@@ -331,6 +331,9 @@ DECLARE_DO_FUN( do_unsocket );     /* jeweler.c */
 DECLARE_DO_FUN( do_gems );         /* jeweler.c, phase 2b */
 DECLARE_DO_FUN( do_salvage );      /* jeweler.c, phase 2b */
 DECLARE_DO_FUN( do_add );          /* jeweler.c, phase 2b: ADD SOCKET */
+DECLARE_DO_FUN( do_marks );        /* dungeon_renown.c: Dungeon Marks */
+DECLARE_DO_FUN( do_bounty );       /* dungeon_renown.c: the bounties */
+DECLARE_DO_FUN( do_reforge );      /* dungeon_renown.c: REFORGE at Mirabel */
 DECLARE_DO_FUN( do_lfg );
 DECLARE_DO_FUN( do_helper );
 DECLARE_DO_FUN( do_screenreader );

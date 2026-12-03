@@ -801,11 +801,84 @@ a legendary bound at level 20 or below, a first gem, a perfect or finer gem,
 a Devotan gem, a matched set of rare or better armour, every socket of a worn
 epic filled, and 50 stones made by COMBINE.
 
+## Dungeon Marks: how to earn them (MARKS)
+
+Dungeon Marks are the dungeons' own coin. They are not REDEEM's achievement
+marks. Every member who stood on a floor earns them:
+
+- 4 Marks for each floor cleared (its guardian and three in four of its
+  creatures) and 10 when the boss falls.
+- 15 more for your first finished run of the day.
+- Hard mode pays half as much again (+50%), a party of two or more a quarter
+  more (+25%); the two add up. A solo Normal floor is 4, a party Hard floor 7.
+- At most 300 a day, counted from midnight UTC, like the dungeons' quest point
+  limit. Bounty caches pay on top of that limit. Staff test runs pay none.
+
+MARKS shows how many you have, how many you earned today and in all, and what
+you spent. DUNGEON STATUS and SCORE show them too.
+
+## The Warden's shop: what Dungeon Marks buy (LIST MARKS, BUY)
+
+Hollis Vane, the Dungeon Warden, trades for Marks in his hall (from the Oak
+Tree Square, DOWN then EAST). LIST MARKS (or MARKS SHOP anywhere) shows the
+wares; BUY <ware> [count] buys there.
+
+- pouch, 40: three gems of your level, mostly your class's stones.
+- token, 150: a socket token. ADD SOCKET at Mirabel uses it instead of coin.
+- scroll, 30: a portal scroll. It lets DUNGEON PORTAL open once more on a
+  floor where you have used it already; it crumbles as it does.
+- cache, 250: the warden's cache, a rare piece made for your class at your
+  level; one time in ten an epic, which binds to you.
+- draught, 10: three healing draughts of your level.
+- title, 100: BUY TITLE deepwalker, lantern, stair, delver or bane. A bought
+  title is yours to wear again free with MARKS TITLE.
+
+Nothing he sells is better than a drop: a cache piece stays under its
+quality's share of the best gear in the world. Tokens and scrolls are bound:
+they cannot be dropped, given or sold.
+
+## REFORGE: rerolling a stat line on dungeon gear
+
+Mirabel Ashgrove, the jeweler in the warden's hall, rerolls one stat line of
+a magic, rare, epic or legendary dungeon piece. REFORGE <item> lists its stat
+lines and the price; REFORGE <item> <number> rolls that line again.
+
+- The new line is a stat your class values that the piece has no other line
+  of, at half to all of what its quality gives at its level.
+- It is made smaller if it would carry the piece past its quality's share of
+  the best gear (set gems counted), so a reforge never breaks the ceiling.
+- It costs 40 Dungeon Marks, 20 more for each earlier reforge of that piece,
+  plus two kills' worth of coin at the piece's level. LOOK at the piece shows
+  how often it was reforged.
+- The name, sockets and gems stay. Take the piece off first.
+
+## Dungeon bounties: daily and weekly (BOUNTY)
+
+BOUNTY (or DUNGEON BOUNTY) shows your three daily bounties and one weekly
+bounty, drawn for you from the date. Each pays the moment it is done:
+
+- A daily bounty: 30 Dungeon Marks, a gem of your class and 10 quest points.
+- The weekly: 120 Dungeon Marks, three gems and 40 quest points.
+- Daily kinds: clear some floors, slay creatures or guardians, finish a run,
+  finish one in under 35 minutes, finish one without dying, salvage pieces
+  at Mirabel's bench, or finish a Hard run once Hard mode is open to you.
+- Weekly kinds: finish several runs, clear many floors or guardians, slay
+  many creatures, finish one kind of dungeon (a cave, a crypt, a frozen
+  deep...), or finish several Hard runs.
+- New daily bounties come at midnight UTC and the weekly on Monday; whatever
+  is unfinished goes with them. At level 50 and up the quest points count
+  toward the dungeons' daily quest point limit.
+
+Achievements: Bounty Hunter (a first bounty, 10 points), The Warden's Regular
+(50 bounties, 40), Second Fire (a first REFORGE, 10) and Big Spender Below
+(1,000 Dungeon Marks spent, 25).
+
 ## Numbers staff can retune
 
 The dungeon numbers above are the shipped defaults. Staff can retune them
 live: floors and rooms, enemy strength, experience per run, quest point pay
 and daily limits, the 20-minute wait, the 90-minute limit, the level band,
-gear scaling, drop rates, quality shares, sockets and the jeweler's fee. A run
+gear scaling, drop rates, quality shares, sockets, the jeweler's fee and the
+Dungeon Marks, shop, REFORGE and bounty numbers. A run
 keeps the tuning it started with. The ability numbers (costs, cooldowns,
 levels) change only with a game update.

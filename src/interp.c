@@ -646,6 +646,11 @@ const	struct	cmd_type	cmd_table	[] =
     { "gems",           do_gems,        POS_RESTING,     0,  LOG_NORMAL, 1 },
     { "salvage",        do_salvage,     POS_RESTING,     0,  LOG_NORMAL, 1 },
     { "add",            do_add,         POS_RESTING,     0,  LOG_NORMAL, 1 },
+    /* Dungeon renown (dungeon_renown.c, 2026-12-02): MARKS, BOUNTY and
+       REFORGE; last, so no shorter word moves. */
+    { "marks",          do_marks,       POS_RESTING,     0,  LOG_NORMAL, 1 },
+    { "bounty",         do_bounty,      POS_RESTING,     0,  LOG_NORMAL, 1 },
+    { "reforge",        do_reforge,     POS_RESTING,     0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };
