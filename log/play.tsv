@@ -59678,3 +59678,18 @@
 1796339068	area	Astarte	51	4207	dresden.are	dummy.are	dresden.are	31	recall
 1796339068	cmd	Astarte	51	4207	dresden.are	standing	95	0	-	recall		Before the Altar. // [Exits: north east south west up] // (Flying) (White Aura) (Silver Aura) The formless shape of the watcher stands guard over the city.	-	-
 1796339070	cmd	Astarte	51	4202	dresden.are	standing	95	0	-	east		Halls of Healing. // [Exits: north east south west]	-	-
+1796339070	cmd	Astarte	51	4201	dresden.are	standing	95	0	-	east		Entrance to the Temple of Devota. // [Exits: north east west]	-	-
+1796339072	cmd	Astarte	51	4201	dresden.are	standing	95	0	-	brief		Full descriptions activated.	-	-
+1796339073	cmd	Astarte	51	2433	dresden.are	standing	95	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1796339073	cmd	Astarte	51	2433	dresden.are	standing	95	0	-	north		Alas, you cannot go that way.	-	-
+1796339074	cmd	Astarte	51	2405	dresden.are	standing	95	0	-	east		Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1796339076	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	east		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796339081	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	look	cit	He is one of the wealthy citizens of Dresden. // A citizen of Dresden is in excellent condition.	-	-
+1796339087	coin	Astarte	51	2401	dresden.are	+6200	loot	autogold	corpse of a citizen of Dresden	1206326772
+1796339087	coin	Astarte	51	2401	dresden.are	+40	loot	autogold	corpse of a citizen of Dresden	1206326812
+1796339087	coin	Astarte	51	2401	dresden.are	+300000	loot	autogold	corpse of a citizen of Dresden	1206626812
+1796339087	cmd	Astarte	51	2401	dresden.are	standing	95	1	-	kill	ci	Your stab does UNSPEAKABLE things to a citizen of Dresden! // A citizen of Dresden is DEAD!! // You receive 0 experience points.	-	+
+1796339096	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	inventory		You are carrying: //      (Humming) A Glaive-Guisarme // ( 9) guano	-	+
+1796339100	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) Starlight // <worn on finger>    (Magical) (Glowing) the Ring of Real Heroism	-	+
+1796339102	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	wear	hear	You do not have that item.	-	-
+1796339104	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
