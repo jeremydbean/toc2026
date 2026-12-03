@@ -59693,3 +59693,16 @@
 1796339100	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) Starlight // <worn on finger>    (Magical) (Glowing) the Ring of Real Heroism	-	+
 1796339102	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	wear	hear	You do not have that item.	-	-
 1796339104	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796339107	got	Astarte	51	2401	dresden.are	10	corpse of a citizen of Dresden	npc corpse	10	0	get	the floor
+1796339107	got	Astarte	51	2401	dresden.are	17	the brains of a citizen of Dresden	food	0	0	get	the floor
+1796339107	got	Astarte	51	2401	dresden.are	10004	the Crystalline Royal Cloak	armor	50	30000000	get	the floor
+1796339107	got	Astarte	51	2401	dresden.are	7649	a big red face	armor	45	9500000	get	the floor
+1796339107	got	Astarte	51	2401	dresden.are	5720	Heartseaker	weapon	50	90000000	get	the floor
+1796339107	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	get	all	You get corpse of a citizen of Dresden. // You get the brains of a citizen of Dresden. // You get the Crystalline Royal Cloak.	-	+
+1796339109	cmd	Astarte	51	2401	dresden.are	standing	95	0	-	wear	heart	Heartseaker rejects you: it is for the dark (Ruthless or darker), and you are Balanced.	-	-
+1796339119	cmd	Astarte	51	4649	dresden.are	standing	95	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796339120	area	Astarte	51	39800	dungeon.are	dresden.are	dungeon.are	52	east
+1796339120	cmd	Astarte	51	39800	dungeon.are	standing	95	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796339122	cmd	Astarte	51	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: //      (Red Aura) (Magical) Heartseaker //      (Red Aura) a big red face	-	+
+1796339130	cmd	Astarte	51	39800	dungeon.are	standing	95	0	-	wear	dag	Heartseaker rejects you: it is for the dark (Ruthless or darker), and you are Balanced.	-	-
+1796339135	cmd	Astarte	51	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      (Red Aura) (Magical) Heartseaker //      (Red Aura) a big red face	-	+
