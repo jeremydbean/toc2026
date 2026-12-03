@@ -3326,6 +3326,11 @@ struct  obj_data
     int                 kill_vnum;
     int                 kill_level;
     const char *        drop_source;
+    /* What a creature's corpse held when it rotted on a dungeon floor,
+       left lying there (update.c): it goes with the floor, not out to
+       the hall (dungeon_free_floor). Cleared when it leaves the floor.
+       Memory only; a dungeon never outlives a boot. */
+    bool                dungeon_spill;
     char * owner;
     char * name;
     char * short_descr;

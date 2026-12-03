@@ -1949,6 +1949,13 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
         for ( obj = room->contents; obj != NULL; obj = obj_next )
         {
             obj_next = obj->next_content;
+            /* What a rotted creature's corpse left lying (update.c) goes
+               with the floor, as the corpse would have. */
+            if ( obj->dungeon_spill )
+            {
+                extract_obj( obj );
+                continue;
+            }
             if ( obj->item_type == ITEM_CORPSE_NPC
             ||   ( obj->pIndexData != NULL && obj->pIndexData->vnum >= DUNGEON_TEMPLATE_LO
                 && obj->pIndexData->vnum <= DUNGEON_TEMPLATE_HI

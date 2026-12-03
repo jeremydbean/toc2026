@@ -2889,7 +2889,16 @@ free_string(obj->description);
 	     else
 	       message = "A puff of smoke appears as $p shatters.";
 	break;
-	case ITEM_CORPSE_NPC: message = "$p decays into dust."; break;
+	case ITEM_CORPSE_NPC:
+	     /* A dungeon creature's corpse leaves what nobody looted on the
+	        floor, to lie there until the floor is gone (owner, Dec 3,
+	        2026); elsewhere it goes with the corpse, as ever. */
+	     if ( obj->contains != NULL && obj->in_room != NULL
+	     &&   dungeon_room( obj->in_room ) )
+	         message = "$p decays into dust, leaving what it held on the ground.";
+	     else
+	         message = "$p decays into dust.";
+	     break;
 	case ITEM_CORPSE_PC:  message = "$p decays into dust."; break;
 	case ITEM_FOOD:       message = "$p decomposes.";	break;
 	case ITEM_POTION:     message = "$p has evaporated from disuse.";
@@ -2957,6 +2966,20 @@ free_string(obj->description);
 	    REMOVE_BIT(ch->affected_by, AFF_FLYING);
 	  }
 	  } /* end if (ch != NULL) */
+	}
+
+	if ( obj->item_type == ITEM_CORPSE_NPC && obj->contains != NULL
+	&&   obj->in_room != NULL && dungeon_room( obj->in_room ) )
+	{
+	    OBJ_DATA *t_obj, *next_obj;
+
+	    for ( t_obj = obj->contains; t_obj != NULL; t_obj = next_obj )
+	    {
+		next_obj = t_obj->next_content;
+		obj_from_obj( t_obj );
+		obj_to_room( t_obj, obj->in_room );
+		t_obj->dungeon_spill = true;
+	    }
 	}
 
 	/* A player's corpse at the end of its week: what it held is kept in

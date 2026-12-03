@@ -2860,6 +2860,7 @@ void obj_from_room( OBJ_DATA *obj )
 
     obj->in_room      = NULL;
     obj->next_content = NULL;
+    obj->dungeon_spill = false;     /* picked up: a player's thing now */
     return;
 }
 
