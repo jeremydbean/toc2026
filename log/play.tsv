@@ -59865,3 +59865,19 @@
 1796339600	cmd	Astarte	51	40006	dungeon.are	standing	100	0	-	east		A corridor of loose flagstones //   Light falls in green shafts through holes in the broken roof.  The stones // here are carved with a calendar that ends in a picture of fangs.  Some of	-	+
 1796339602	cmd	Astarte	51	40007	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A sunken offering pool	-	+
 1796339606	cmd	Astarte	51	40017	dungeon.are	standing	99	0	-	south		A root-split chamber //   Light falls in green shafts through holes in the broken roof.  Roots as // thick as a man have split the floor stones apart.	-	+
+1796339610	coin	Astarte	51	40017	dungeon.are	+1	loot	autoloot	corpse of the High Priest	1216626836
+1796339613	refused	Astarte	51	40017	dungeon.are	fighting	100	0	fight	bs	dem	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796339616	got	Astarte	51	40017	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the guardian demon
+1796339616	coin	Astarte	51	40017	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	1216626837
+1796339622	cmd	Astarte	51	40007	dungeon.are	standing	100	0	-	north		A sunken offering pool //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Thick vines hang from the ceiling, and some of them are moving.	-	+
+1796339623	cmd	Astarte	51	40006	dungeon.are	standing	100	0	-	west		A corridor of loose flagstones //   Light falls in green shafts through holes in the broken roof.  The stones // here are carved with a calendar that ends in a picture of fangs.  Some of	-	+
+1796339623	cmd	Astarte	51	40005	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A gallery of jade masks	-	+
+1796339623	cmd	Astarte	51	40004	dungeon.are	standing	99	0	-	west		A root-split chamber //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339623	cmd	Astarte	51	40003	dungeon.are	standing	99	0	-	south		A hall of carved serpents //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1796339627	cmd	Astarte	51	40016	dungeon.are	standing	99	0	-	west		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1796339630	cmd	Astarte	51	40016	dungeon.are	fighting	99	0	fight	get	all chest	The chest is closed.	-	-
+1796339632	cmd	Astarte	51	40016	dungeon.are	fighting	100	0	fight	unlock	chest	You can't do that, you're fighting!	-	-
+1796339633	refused	Astarte	51	40016	dungeon.are	fighting	100	0	fight	(unknown)		Huh? Did you mean OPEN?	refusal:unknown-command	-
+1796339640	coin	Astarte	51	40016	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	1216626838
+1796339642	cmd	Astarte	51	40016	dungeon.are	standing	100	0	-	look		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1796339645	cmd	Astarte	51	40016	dungeon.are	standing	100	0	-	unlock	chest	It's already unlocked.	-	-
