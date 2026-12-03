@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796339530
+LogO 1796339601
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,21 +48,21 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 660267
+Plyd 660338
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 2247 9 51
-MeleeRatio 1466 9
+SkillDamage 1476 13 51
+MeleeRatio 1380 13
 Scro 22
 Room 39800
-Dungeon 3 1796340407 0 0 0
-DRenown 0 0 0 0 0 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 1 1 20 0 -
+Dungeon 3 1796340407 20790 50 0
+DRenown 4 4 0 20790 4 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 1 1 20 1 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 130
-NewSilv 67
+NewCopp 135
+NewSilv 100067
 BankCP 0
 IntTime 1796272891
 IntTotal 0
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 20
+AchKills 25
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -106,11 +106,12 @@ Achv weapons-1 1796339037
 Achv crystalline-sword 1796339037
 Achv crystalline-cloak 1796339037
 Achv loot-magic 1796339281
+AchCount dungeon-floors 1
 AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796339530
+LastOut  1796339601
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1790843341
@@ -121,9 +122,9 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 90
+QuestPnts 140
 QuestStrk 2
-Exp  115002
+Exp  115152
 Act  131288
 AfBy 3678908
 AfBy2 4106
@@ -229,37 +230,37 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'giant strength'  34   1  15   1          0          0
-AffD 'divine protection'  30   1   0   0          0       4096
-AffD 'fire shield'  46   1   0   0          0          8
-AffD 'protection evil'  39   1   0   0       8192          0
-AffD 'pass door'  44   1   0   0    1048576          0
-AffD 'fly'  46   1   0   0     524288          0
-AffD 'haste'  33   1   4   2    2097152          0
-AffD 'sanctuary'  32   1   0   0        128          0
-AffD 'power gloves'  31   1  14  19          0          0
-AffD 'detect evil'  46   1   0   0          4          0
-AffD 'detect good'  41   1   0   0          0          2
-AffD 'detect magic'  42   1   0   0         16          0
-AffD 'detect hidden'  41   1   0   0         32          0
-AffD 'detect invis'  35   1   0   0          8          0
-AffD 'major globe'  44   1 -131  17          0          0
-AffD 'frenzy'  37   1 110  17          0          0
-AffD 'frenzy'  43   1  11  19          0          0
-AffD 'frenzy'  42   1  11  18          0          0
-AffD 'giant strength'  21   1   4   1          0          0
-AffD 'divine protection'  23   1   0   0          0       4096
-AffD 'fire shield'  44   1   0   0          0          8
-AffD 'protection evil'  39   1   0   0       8192          0
-AffD 'pass door'  46   1   0   0    1048576          0
-AffD 'fly'  47   1   0   0     524288          0
-AffD 'haste'  46   1   4   2    2097152          0
-AffD 'sanctuary'   0   1   0   0        128          0
-AffD 'stone skin'   0   1 -40  17          0          0
-AffD 'shield'  33   1 -20  17          0          0
-AffD 'bless'   0   1  -8  24          0          0
-AffD 'bless'   0   1   8  18          0          0
-AffD 'armor'   0   1 -20  17          0          0
+AffD 'giant strength'  34   0  15   1          0          0
+AffD 'divine protection'  30   0   0   0          0       4096
+AffD 'fire shield'  46   0   0   0          0          8
+AffD 'protection evil'  39   0   0   0       8192          0
+AffD 'pass door'  44   0   0   0    1048576          0
+AffD 'fly'  46   0   0   0     524288          0
+AffD 'haste'  33   0   4   2    2097152          0
+AffD 'sanctuary'  32   0   0   0        128          0
+AffD 'power gloves'  31   0  14  19          0          0
+AffD 'detect evil'  46   0   0   0          4          0
+AffD 'detect good'  41   0   0   0          0          2
+AffD 'detect magic'  42   0   0   0         16          0
+AffD 'detect hidden'  41   0   0   0         32          0
+AffD 'detect invis'  35   0   0   0          8          0
+AffD 'major globe'  44   0 -131  17          0          0
+AffD 'frenzy'  37   0 110  17          0          0
+AffD 'frenzy'  43   0  11  19          0          0
+AffD 'frenzy'  42   0  11  18          0          0
+AffD 'giant strength'  20   0   4   1          0          0
+AffD 'divine protection'  23   0   0   0          0       4096
+AffD 'fire shield'  44   0   0   0          0          8
+AffD 'protection evil'  39   0   0   0       8192          0
+AffD 'pass door'  45   0   0   0    1048576          0
+AffD 'fly'  47   0   0   0     524288          0
+AffD 'haste'  46   0   4   2    2097152          0
+AffD 'sanctuary'   0   0   0   0        128          0
+AffD 'stone skin'   0   0 -40  17          0          0
+AffD 'shield'  32   0 -20  17          0          0
+AffD 'bless'   0   0  -8  24          0          0
+AffD 'bless'   0   0   8  18          0          0
+AffD 'armor'   0   0 -20  17          0          0
 End
 
 #O
@@ -947,6 +948,74 @@ Val  9 9 9 9 0
 ExDe cracked coif junk provenance~ a Cracked coif, item level 51.
 Quality: junk; made for a thief.
 Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339421000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed jerkin junk~
+ShD  a Frayed jerkin~
+Desc A Frayed jerkin lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339540000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sound ring common~
+ShD  a Sound ring~
+Desc A Sound ring lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+ExDe sound ring common provenance~ a Sound ring, item level 51.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339207000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 51.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339595000.
 ~
 End
 
