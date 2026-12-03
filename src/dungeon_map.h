@@ -73,4 +73,11 @@ void  dungeon_map_item_strip_char ( CHAR_DATA *ch );
 /* LOOK and READ (hyrule_look_tool): the floor drawn; true when handled. */
 bool  dungeon_map_item_look  ( CHAR_DATA *ch, char *argument );
 
+/* ------------------------------------- phase 3b: dungeon items in GMCP */
+/* dungeon_gmcp.c: a dungeon item's ,"dungeon":{...} for its Char.Items
+   entry (quality, binding, sockets and gems, a legendary's power; a gem's
+   name and grade), for a client that takes the maps (d->gmcp_dungeon).
+   Nothing for an ordinary item; false only when out refused the text. */
+bool  dungeon_item_gmcp      ( const OBJ_DATA *obj, struct dstring *out );
+
 #endif /* DUNGEON_MAP_H */

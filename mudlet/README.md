@@ -286,6 +286,15 @@ be revisited. Map data belongs to the Mudlet profile, not to a ToC character
 file. Release notes above this section are a dated history of the package,
 not a description of the current one.
 
+### Dungeon items in colour
+
+Package 1.5.22 (2026-12-02). With `"Dungeon 1"` in `Core.Supports`, the game
+adds a `dungeon` field to each dungeon item in `Char.Items` (quality, binding,
+sockets and gems, a legendary's power; a gem's name and grade). The Items pane
+draws a dungeon piece in its quality's colour -- junk grey, common white, magic
+blue, rare yellow, epic purple, legendary orange -- with its gems, `bound` and
+power after it. Format: `wiki/game-client-guide.md`, "Random Dungeon Floors".
+
 ### Random dungeon floors
 
 Package 1.5.21 (2026-12-02). A random dungeon's floor is drawn as it is

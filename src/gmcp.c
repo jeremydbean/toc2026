@@ -14,7 +14,7 @@
 #include "telnet_proto.h"
 #include "dungeon_map.h"
 
-#define TOC_MUDLET_PACKAGE_VERSION "1.5.21"
+#define TOC_MUDLET_PACKAGE_VERSION "1.5.22"
 #define TOC_MUDLET_PACKAGE_URL \
     "https://raw.githubusercontent.com/jeremydbean/toc2026/main/mudlet/TimesOfChaos.mpackage"
 #define TOC_MUDLET_MAP_URL \
@@ -1491,13 +1491,19 @@ void gmcp_send_chars( DESCRIPTOR_DATA *d )
  * invisible thing appearing when DETECT INVIS lands, or going when it
  * wears off, sends the list again.
  */
-static uint32_t gmcp_items_signature( CHAR_DATA *ch )
+static uint32_t gmcp_items_signature( const DESCRIPTOR_DATA *d, CHAR_DATA *ch )
 {
     OBJ_DATA *obj;
     const unsigned char *name;
     uint32_t sig = 2166136261u;
     uint32_t count = 0;
+    DString extra;
 
+    /* Phase 3b: a dungeon item's own field (quality, sockets, binding) for
+       a client that takes it; hashed as sent, so a stone set or a piece
+       bound sends the list again, and so does taking up "Dungeon 1". */
+    dstring_init( &extra );
+    sig = ( sig ^ ( d->gmcp_dungeon ? 0x3du : 0xc2u ) ) * 16777619u;
     for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
     {
         count++;
@@ -1510,7 +1516,16 @@ static uint32_t gmcp_items_signature( CHAR_DATA *ch )
               *name != '\0'; ++name )
             sig = ( sig ^ (uint32_t)*name ) * 16777619u;
         sig = ( sig ^ 0xffu ) * 16777619u;     /* where one name ends */
+        if ( d->gmcp_dungeon )
+        {
+            dstring_clear( &extra );
+            if ( dungeon_item_gmcp( obj, &extra ) )
+                for ( name = (const unsigned char *) dstring_cstr( &extra );
+                      *name != '\0'; ++name )
+                    sig = ( sig ^ (uint32_t)*name ) * 16777619u;
+        }
     }
+    dstring_free( &extra );
 
     return sig ^ count;
 }
@@ -1537,14 +1552,17 @@ static uint32_t gmcp_items_signature( CHAR_DATA *ch )
 #define GMCP_ITEMS_WORN_BYTES   ( 8 * 1024 )
 #define GMCP_ITEMS_TRAILER      192     /* the counts and the closing */
 
-/* One object as the pane shows it: {"name":"..."}, and its slot if worn. */
-static bool gmcp_items_entry( DString *entry, const OBJ_DATA *obj, bool worn )
+/* One object as the pane shows it: {"name":"..."}, and its slot if worn;
+   a dungeon item's "dungeon" field for a client that takes it (phase 3b). */
+static bool gmcp_items_entry( DString *entry, const OBJ_DATA *obj, bool worn,
+                              bool dungeon )
 {
     dstring_clear( entry );
     return dstring_append_cstr( entry, "{\"name\":" )
         && gmcp_dstring_append_quoted( entry,
                obj->short_descr != NULL ? obj->short_descr : "something" )
         && ( !worn || dstring_printf( entry, ",\"slot\":%d", obj->wear_loc ) )
+        && ( !dungeon || dungeon_item_gmcp( obj, entry ) )
         && dstring_append_char( entry, '}' );
 }
 
@@ -1567,7 +1585,7 @@ void gmcp_send_items( DESCRIPTOR_DATA *d )
     if ( ch == NULL )
         return;
 
-    sig = gmcp_items_signature( ch );
+    sig = gmcp_items_signature( d, ch );
     if ( d->gmcp_items_valid && d->gmcp_last_items_sig == sig )
         return;
 
@@ -1582,7 +1600,7 @@ void gmcp_send_items( DESCRIPTOR_DATA *d )
         if ( obj->wear_loc == WEAR_NONE || !can_see_obj( ch, obj ) )
             continue;
         worn_total++;
-        if ( !full && gmcp_items_entry( &entry, obj, true )
+        if ( !full && gmcp_items_entry( &entry, obj, true, d->gmcp_dungeon )
           && dstring_fits( &worn, dstring_length( &entry ) + 2 ) )
         {
             if ( worn_shown > 0 )
@@ -1604,7 +1622,7 @@ void gmcp_send_items( DESCRIPTOR_DATA *d )
             continue;
         carried_total++;
         if ( !full && carried_shown < GMCP_ITEMS_MAX_ENTRIES
-          && gmcp_items_entry( &entry, obj, false )
+          && gmcp_items_entry( &entry, obj, false, d->gmcp_dungeon )
           && dstring_fits( &out, dstring_length( &entry ) + 1
                                  + dstring_length( &worn ) + GMCP_ITEMS_TRAILER ) )
         {

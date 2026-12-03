@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.21"
+tocMudlet.version = "1.5.22"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -1442,6 +1442,37 @@ local WEAR_SLOT = {
   [17] = "held",
 }
 
+-- A dungeon item's quality colour (1.5.22): Char.Items carries a "dungeon"
+-- field for a client that sent "Dungeon 1" -- the quality, binding, sockets
+-- and a legendary's power. Junk grey, common white, magic blue, rare
+-- yellow, epic purple, legendary orange, as in the game's own lists.
+local QUALITY_COLOUR = {
+  junk = "#9d9d9d", common = "#ffffff", magic = "#6c8cff",
+  rare = "#ffd23f", epic = "#b36bff", legendary = "#ff8c1a",
+}
+
+function tocMudlet.itemColour(item)
+  local d = type(item) == "table" and type(item.dungeon) == "table" and item.dungeon
+  return d and QUALITY_COLOUR[tostring(d.quality or "")] or P.text
+end
+
+function tocMudlet.itemNote(item)
+  local d = type(item) == "table" and type(item.dungeon) == "table" and item.dungeon
+  if not d then return "" end
+  local bits = {}
+  if type(d.sockets) == "table" and #d.sockets > 0 then
+    local filled = 0
+    for _, gem in ipairs(d.sockets) do
+      if type(gem) == "string" and gem ~= "" then filled = filled + 1 end
+    end
+    bits[#bits + 1] = string.format("%d/%d gems", filled, #d.sockets)
+  end
+  if d.bound == true then bits[#bits + 1] = "bound" end
+  if type(d.power) == "string" and d.power ~= "" then bits[#bits + 1] = d.power end
+  if #bits == 0 then return "" end
+  return " (" .. table.concat(bits, ", "):gsub("<", "(") .. ")"
+end
+
 function tocMudlet.onItems()
   local payload = gmcp and gmcp.Char and gmcp.Char.Items
   if type(payload) ~= "table" or not tocMudlet.ui.items then return end
@@ -1456,9 +1487,10 @@ function tocMudlet.onItems()
       rgbOf(P.border)))
   end
   for _, item in ipairs(worn) do
-    tocMudlet.ui.items:decho(string.format("<%s>  %-8s <%s>%s\n",
+    tocMudlet.ui.items:decho(string.format("<%s>  %-8s <%s>%s<%s>%s\n",
       rgbOf(P.muted), WEAR_SLOT[tonumber(item.slot) or -1] or "worn",
-      rgbOf(P.text), tostring(item.name or "?"):gsub("<", "(")))
+      rgbOf(tocMudlet.itemColour(item)), (tostring(item.name or "?"):gsub("<", "(")),
+      rgbOf(P.muted), tocMudlet.itemNote(item)))
   end
   local wornMissing = math.max(0, tonumber(payload.equipment_truncated) or 0)
   if wornMissing > 0 then
@@ -1480,8 +1512,9 @@ function tocMudlet.onItems()
       rgbOf(P.border)))
   end
   for _, item in ipairs(carried) do
-    tocMudlet.ui.items:decho(string.format("<%s>  %s\n",
-      rgbOf(P.text), tostring(item.name or "?"):gsub("<", "(")))
+    tocMudlet.ui.items:decho(string.format("<%s>  %s<%s>%s\n",
+      rgbOf(tocMudlet.itemColour(item)), (tostring(item.name or "?"):gsub("<", "(")),
+      rgbOf(P.muted), tocMudlet.itemNote(item)))
   end
   if missing > 0 then
     tocMudlet.ui.items:decho(string.format(
