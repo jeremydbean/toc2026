@@ -26,8 +26,9 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     one character from each connection.
   - Four floors of 20 to 30 rooms.  Each floor is made when you first
     reach it, at the level of the highest of you then, so the dungeon
-    grows with you.  A guardian holds the stair down, which is one way;
-    the boss waits at the bottom.  Vaults want a key, shrines bless,
+    grows with you.  A (Guardian) holds the stair down, which is one way:
+    at its death you are told where the stair is, and DUNGEON tells you
+    again.  The boss waits at the bottom.  Vaults want a key, shrines bless,
     some corridors are trapped.
   - More waits below (HELP DUNGEON EVENTS): champion packs and rare
     elites, patrols and ambushes, chests that are mimics or cursed, a
@@ -90,10 +91,10 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     the search skill helps, detect hidden always finds it).  Each holds a
     treasure cache (coin and a roll for each of you) or a shrine.  The
     Mudlet map shows it once found; the tattered map shows it at once.
-  - Now and then a floor has a side passage DOWN to a hidden vault level:
+  - Now and then a floor has a side crawlway to a hidden vault level:
     a few creatures (no experience) guard a hoard, coin and a roll for
-    each of you.  It is never in your way: UP climbs back, and it goes
-    when its floor does.
+    each of you.  It is never in your way: the crawlway leads back, and
+    it goes when its floor does.  Inside, only the stair goes DOWN.
   - A floor may have a modifier, more often in Hard mode, told as you
     arrive and by DUNGEON: Darkness (dark rooms: carry a light, or have
     infravision), Bountiful (more creatures and drops), Cursed (creatures

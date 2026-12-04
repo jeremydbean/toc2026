@@ -608,7 +608,7 @@ void dungeon_log_simulate( CHAR_DATA *ch, char *argument )
         snprintf( buf, sizeof(buf), "    shape %s, %d secret room%s, modifier %s%s\n\r",
                   dshape_key( layout.shape ), layout.secrets, layout.secrets == 1 ? "" : "s",
                   dmod_key( dmod_roll( tu, seed, f, false ) ),
-                  f == bonus ? ", a side passage down to a vault level" : "" );
+                  f == bonus ? ", a side passage to a vault level" : "" );
         send_to_char( buf, ch );
     }
     snprintf( buf, sizeof(buf), "  hit points at level %d: foe %ld, guardian %ld, boss %ld (before "

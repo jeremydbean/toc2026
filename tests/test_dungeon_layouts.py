@@ -406,21 +406,25 @@ class LiveVaultLevelTests(unittest.TestCase):
                     run = run_of(staff)
                     text = stat(staff, run)
                     f1 = floor_of(text, 1)
-                    self.assertIn("a side passage down to the vault level", text)
+                    self.assertIn("a side passage to the vault level", text)
                     self.assertIn("Vault level below floor 1: not made yet.", text)
-                    passage = int(re.search(r"Side passage in room (\d+)", text).group(1))
+                    m = re.search(r"Side passage in room (\d+), (north|east|south|west)", text)
+                    passage, way = int(m.group(1)), m.group(2)
+                    back = {"north": "south", "south": "north", "east": "west",
+                            "west": "east"}[way]
                     self.assertNotIn(passage, (f1["entry"], f1["stairs"]))
                     staff.sync(f"goto {f1['entry']}")
                     staff.must("dungeon clear", "slain")
                     staff.sync(f"goto {HALL}")
                     staff.sync(f"transfer zlvmort {passage}")
                     look = mort.sync("look")
-                    self.assertIn("crawlway slopes steeply DOWN", flat(look))
-                    self.assertIn("down", exits_of(look))
+                    self.assertIn(f"crawlway leads {way} into the dark", flat(look))
+                    self.assertIn(way, exits_of(look))
+                    self.assertNotIn("down", exits_of(look), "no DOWN but the stair")
 
                     # Down: the vault level is made, its own map area.
                     mark = len(messages(mort))
-                    mort.must("down", "You squeeze down the crawlway into a hidden vault level")
+                    mort.must(way, "You squeeze along the crawlway into a hidden vault level")
                     text = stat(staff, run)
                     m = re.search(r"Vault level below floor 1: level 20, (\d+) rooms \(entry (\d+), "
                                   r"hoard (\d+)\), shape (\w+), layout [0-9a-f]{8}, trash 0/(\d+)",
@@ -436,18 +440,20 @@ class LiveVaultLevelTests(unittest.TestCase):
                     self.assertEqual(sent[0][1]["reason"], "floor")
                     self.assertEqual(sent[1][1]["area"], f"Dungeon {run}-6")
                     self.assertEqual([r["num"] for r in sent[1][1]["rooms"] if r["visited"]], [entry])
-                    self.assertIn("hidden vault level below floor 1",
+                    self.assertIn(f"hidden vault level off floor 1: {back} from",
                                   mort.must("dungeon status", "floor 1"))
 
-                    # Up: floor 1 again, with what was walked of it.
+                    # Back along the crawlway: floor 1 again, with what was
+                    # walked of it. No UP: a compass way.
+                    self.assertNotIn("up", exits_of(mort.sync("look")))
                     mark = len(messages(mort))
-                    mort.sync("up")
+                    mort.sync(back)
                     self.assertEqual(room_of(staff, "Zlvmort"), passage)
                     back = since(mort, mark, "Dungeon.Map")[-1][1]
                     self.assertEqual(back["area"], f"Dungeon {run}-1")
                     self.assertTrue({f1["entry"], passage} <=
                                     {r["num"] for r in back["rooms"] if r["visited"]})
-                    said = mort.sync("down")
+                    said = mort.sync(way)
                     self.assertNotIn("You squeeze", said, "told once")
                     self.assertEqual(room_of(staff, "Zlvmort"), entry)
 

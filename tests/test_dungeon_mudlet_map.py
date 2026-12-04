@@ -213,14 +213,17 @@ class LiveTests(unittest.TestCase):
                 for r in floor["rooms"]:
                     if not r["visited"]:
                         self.assertIn(r["kind"], SPECIAL, r)
-                        self.assertNotIn("exits", r)
+                        # Seen, not entered: only its ways back to rooms
+                        # entered, so the line runs both ways (Dec 3).
+                        self.assertLessEqual(set(r.get("exits", {}).values()),
+                                             {v["num"] for v in visited}, r)
                 entry = visited[0]
                 self.assertTrue(set(entry["exits"]) <= set(COMPASS), entry)
                 # Room.Info places the room stood in on the same square.
                 info = [d for p, d in since(mort, mark, "Room.Info") if d.get("num") == f1["entry"]]
                 self.assertEqual(info[-1]["map"], {"area": area, "x": entry["x"],
                                                   "y": entry["y"], "z": 0})
-                self.assertNotEqual(info[-1]["area"], area, "Room.Info's area stays the game's")
+                self.assertEqual(info[-1]["area"], area, "each floor its own area (Dec 3)")
 
                 # Staff clear the trash (the guardian stays) so the walk is quiet.
                 # CLEAR leaves a floor's named unique standing, and it is
@@ -338,8 +341,8 @@ class LiveTests(unittest.TestCase):
                 ends = since(mort, mark, "Dungeon.End")
                 self.assertEqual([(d["area"], d["reason"]) for _, d in ends], [(area2, "ended")])
 
-                # A client that never asked: GMCP but no Dungeon messages and
-                # no map square in Room.Info; one without GMCP: no GMCP at all.
+                # A client that never asked: GMCP but no Dungeon messages; one
+                # without GMCP: no GMCP at all.
                 staff.must("dungeon start test 12", "Mind the stairs")
                 test_run = run_of(staff)
                 entry = floor_of(staff.must(f"dungeon stat {test_run}", "Run #"), 1)["entry"]
@@ -350,7 +353,11 @@ class LiveTests(unittest.TestCase):
                 got = since(bare, mark)
                 self.assertTrue(any(p == "Room.Info" and d.get("num") == entry for p, d in got))
                 self.assertFalse([p for p, _ in got if p.startswith("Dungeon.")], got)
-                self.assertFalse([d for p, d in got if p == "Room.Info" and "map" in d])
+                # Its place on the map, though, and its floor's own area: another
+                # mapper stacked each run on the last (map audit, Dec 3).
+                placed = [d for p, d in got if p == "Room.Info" and d.get("num") == entry]
+                self.assertEqual(placed[-1]["area"], f"Dungeon {test_run}-1", placed)
+                self.assertEqual(placed[-1]["map"]["area"], f"Dungeon {test_run}-1", placed)
                 self.assertEqual(staff.subnegotiations(TELOPT_GMCP), [],
                                  "no GMCP to a client that never negotiated it")
                 staff.must("dungeon close", "closed")

@@ -52,6 +52,7 @@ void  dungeon_update         ( void );  /* each tick (update.c) */
 /* Where things are. */
 bool  dungeon_vnum           ( int vnum );   /* the runtime range */
 bool  dungeon_room           ( const ROOM_INDEX_DATA *room );
+bool  dungeon_guardian_mob   ( const CHAR_DATA *ch );     /* shown (Guardian) */
 int   dungeon_saved_room     ( CHAR_DATA *ch, int vnum );   /* save.c */
 int   dungeon_loaded_room    ( int vnum );                  /* save.c */
 ROOM_INDEX_DATA *dungeon_corpse_room ( int vnum );          /* corpses.c */

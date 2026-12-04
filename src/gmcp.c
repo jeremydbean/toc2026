@@ -13,6 +13,7 @@
 #include "dstring.h"
 #include "telnet_proto.h"
 #include "dungeon_map.h"
+#include "dungeon.h"
 
 #define TOC_MUDLET_PACKAGE_VERSION "1.5.22"
 #define TOC_MUDLET_PACKAGE_URL \
@@ -1827,8 +1828,19 @@ void gmcp_send_room( DESCRIPTOR_DATA *d )
     snprintf( json, sizeof(json), "{\"num\":%d,\"name\":", room->vnum );
     gmcp_json_append_quoted( json, sizeof(json), room->name );
     toc_strlcat( json, ",\"area\":", sizeof(json) );
-    gmcp_json_append_quoted( json, sizeof(json),
-        room->area != NULL ? gmcp_area_name(room->area->name) : "Unknown Area" );
+    {
+        /* A random dungeon's room: its floor's own area, "Dungeon
+           <run>-<floor>", so a mapper keeps each floor of each run apart
+           (map audit, Dec 3, 2026). */
+        char floor_area[48];
+        int fx, fy, fz;
+        bool fwhole = false;
+
+        gmcp_json_append_quoted( json, sizeof(json),
+            dungeon_map_place( d, room, floor_area, sizeof(floor_area), &fx, &fy, &fz, &fwhole )
+                ? floor_area
+                : room->area != NULL ? gmcp_area_name(room->area->name) : "Unknown Area" );
+    }
     toc_strlcat( json, ",\"environment\":", sizeof(json) );
     gmcp_json_append_quoted( json, sizeof(json),
         room->sector_type >= 0 && room->sector_type < SECT_MAX
@@ -1841,7 +1853,10 @@ void gmcp_send_room( DESCRIPTOR_DATA *d )
         exit_data = room->exit[direction];
         if ( exit_data == NULL || exit_data->u1.to_room == NULL
           || IS_SET(exit_data->exit_info, EX_SECRET)
-          || !can_see_room(ch, exit_data->u1.to_room) )
+          || !can_see_room(ch, exit_data->u1.to_room)
+          /* A dungeon's compass way not yet made (the side passage, until
+             first taken) leads back to its own room: a loop on the map. */
+          || ( exit_data->u1.to_room == room && direction < 4 && dungeon_room( room ) ) )
             continue;
 
         if ( !first_exit )

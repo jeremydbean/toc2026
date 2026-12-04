@@ -116,9 +116,12 @@ typedef struct dungeon_floor
     bool   mini_dead, boss_dead;
     time_t entered;
     /* Dec 2026: the floor's modifier (DMOD_), and the room of its side
-       passage down to the vault level (-1: none). */
+       passage to the vault level (-1: none), and its compass way out of
+       that room: no UP or DOWN but the stair in a random dungeon (owner,
+       Dec 3, 2026). */
     int    modifier;
     int    passage;
+    int    passage_dir;
 } DUNGEON_FLOOR;
 
 typedef struct dungeon_run
@@ -215,6 +218,7 @@ static void dungeon_floor_kill    ( DUNGEON_RUN *run, int f, CHAR_DATA *victim,
 static bool dungeon_bonus_descend ( DUNGEON_RUN *run, int f, CHAR_DATA *ch );
 static bool dungeon_bonus_occupied( DUNGEON_RUN *run, int f );
 static void dungeon_floor_status  ( DUNGEON_RUN *run, CHAR_DATA *ch );
+static void dungeon_stair_way     ( DUNGEON_RUN *run, int f, CHAR_DATA *ch );
 static void dungeon_stat_floor    ( CHAR_DATA *ch, DUNGEON_RUN *run, int f );
 static int  dungeon_floor_number  ( const DUNGEON_RUN *run, int f );
 static void dungeon_modifier_staff( CHAR_DATA *ch, char *argument );
@@ -277,6 +281,15 @@ static DUNGEON_RUN *dungeon_run_at( const ROOM_INDEX_DATA *room, int *floor, int
 bool dungeon_room( const ROOM_INDEX_DATA *room )
 {
     return dungeon_run_at( room, NULL, NULL ) != NULL;
+}
+
+/* A floor's guardian, the one to kill for the stair down: shown
+   "(Guardian)" in the room (act_info.c; owner, Dec 3, 2026). A named
+   unique holds no stair. */
+bool dungeon_guardian_mob( const CHAR_DATA *ch )
+{
+    return ch != NULL && IS_NPC(ch) && ch->dungeon_tag != 0
+        && DTAG_ROLE( ch->dungeon_tag ) == DROLE_MINI && !dungeon_unique_mob( ch );
 }
 
 static DUNGEON_RUN *dungeon_run_by_id( int id )
@@ -1606,6 +1619,7 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
     if ( f < 0 || f >= run->floors || fl->made )
         return false;
     fl->passage = -1;
+    fl->passage_dir = -1;
     dlayout_params_of( tu, &p );    /* Dec 2026: shapes and secret rooms too */
     if ( !dlayout_generate( &fl->layout, run->seed, f, last, &p )
     ||   !dlayout_reachable( &fl->layout ) )
@@ -2579,6 +2593,20 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
             if ( stairs != NULL && stairs->exit[DIR_DOWN] == NULL )
                 dungeon_exit_new( stairs, DIR_DOWN, stairs, false );
             dungeon_to_party( run, "{0CWith the guardian fallen, the stair down lies open.{00\n\r" );
+            /* And where it is, to each on the floor (owner, Dec 3, 2026). */
+            {
+                int k, g;
+
+                for ( k = 0; k < run->nmembers; k++ )
+                {
+                    CHAR_DATA *mch;
+
+                    if ( run->member[k].active
+                    &&   ( mch = dungeon_member_char( &run->member[k] ) ) != NULL
+                    &&   dungeon_run_at( mch->in_room, &g, NULL ) == run && g == f )
+                        dungeon_stair_way( run, f, mch );
+                }
+            }
         }
         break;
     case DROLE_BOSS:
@@ -2629,8 +2657,8 @@ bool dungeon_move_refused( CHAR_DATA *ch, int door )
     if ( ch == NULL || ( run = dungeon_run_at( ch->in_room, &f, &idx ) ) == NULL )
         return false;
     fl = &run->floor[f];
-    /* Dec 2026: the side passage down to the vault level. */
-    if ( door == DIR_DOWN && f < run->floors && idx == fl->passage )
+    /* Dec 2026: the side passage to the vault level, a compass way. */
+    if ( fl->passage >= 0 && door == fl->passage_dir && f < run->floors && idx == fl->passage )
         return dungeon_bonus_descend( run, f, ch );
     /* Into a vault or out of one through its locked door: only the key.
        Staff, as everywhere, pass. */
@@ -2668,13 +2696,6 @@ bool dungeon_move_refused( CHAR_DATA *ch, int door )
         if ( ( m = dungeon_member_of( run, ch ) ) != NULL )
             dungeon_floor_arrive( run, m, ch, f + 1 );     /* Dec 2026: told its modifier */
         return false;
-    }
-    /* Up the shaft of light, home. */
-    if ( door == DIR_UP && run->complete && f == run->floors - 1 && idx == fl->layout.stairs
-    &&   !IS_NPC(ch) )
-    {
-        do_dungeon( ch, "leave" );
-        return true;
     }
     return false;
 }
@@ -5481,6 +5502,35 @@ static int dungeon_floor_more( DUNGEON_RUN *run, int f, const DUNGEON_THEME *th,
     return placed;
 }
 
+/* The side passage's way out of room p (owner, Dec 3, 2026: north, south,
+   east or west, never DOWN): a side of p with no exit and no room beyond
+   it on the floor's plan, whose opposite side of the vault level's first
+   room is as free, so neither map draws the crawlway over a room. The
+   sides are tried from one the room's number picks. -1: none. */
+static int dungeon_passage_dir( const DLAYOUT *l, int p, const DLAYOUT *below )
+{
+    static const int ddx[4] = { 0, 1, 0, -1 }, ddy[4] = { -1, 0, 1, 0 };   /* as the plan's */
+    const DLAYOUT_ROOM *from = &l->room[p], *to = &below->room[below->entry];
+    int n, d, k;
+
+    for ( n = 0; n < 4; n++ )
+    {
+        bool taken;
+
+        d = ( p + n ) % 4;
+        taken = from->exits[d] >= 0 || to->exits[rev_dir[d]] >= 0;
+        for ( k = 0; k < l->count && !taken; k++ )
+            if ( l->room[k].x == from->x + ddx[d] && l->room[k].y == from->y + ddy[d] )
+                taken = true;
+        for ( k = 0; k < below->count && !taken; k++ )
+            if ( below->room[k].x == to->x - ddx[d] && below->room[k].y == to->y - ddy[d] )
+                taken = true;
+        if ( !taken )
+            return d;
+    }
+    return -1;
+}
+
 /* The secret rooms' ways shut and hidden, their hosts' hint, and what each
    holds; the side passage; then the floor's modifier. */
 static void dungeon_floor_extras( DUNGEON_RUN *run, int f, int level, int foe, int party,
@@ -5531,16 +5581,40 @@ static void dungeon_floor_extras( DUNGEON_RUN *run, int f, int level, int foe, i
         }
     }
 
-    /* The side passage, on the floor the seed chose for it. */
+    /* The side passage, on the floor the seed chose for it: from the room
+       the seed drew, or the next plain room on, that has a side free to
+       take it (dungeon_passage_dir). */
     if ( f == run->bonus_parent && f < run->floors - 1
-    &&   ( fl->passage = dbonus_passage( &fl->layout, run->seed, f ) ) >= 0 )
+    &&   ( i = dbonus_passage( &fl->layout, run->seed, f ) ) >= 0 )
     {
-        ROOM_INDEX_DATA *room = fl->room[fl->passage];
+        DLAYOUT below;
+        int k;
 
-        /* It leads nowhere until a member takes it (dungeon_bonus_descend),
-           as the stair does. */
-        dungeon_exit_new( room, DIR_DOWN, room, false );
-        dungeon_room_add_line( room, "A narrow crawlway slopes steeply DOWN into the dark here." );
+        fl->passage = -1;
+        if ( dbonus_generate( &below, tu, run->seed, f ) )
+            for ( k = 0; k < fl->layout.count && fl->passage < 0; k++ )
+            {
+                int c = ( i + k ) % fl->layout.count, d;
+
+                if ( fl->layout.room[c].feature == DFEAT_NONE
+                &&   ( d = dungeon_passage_dir( &fl->layout, c, &below ) ) >= 0 )
+                {
+                    fl->passage = c;
+                    fl->passage_dir = d;
+                }
+            }
+        if ( fl->passage >= 0 )
+        {
+            ROOM_INDEX_DATA *room = fl->room[fl->passage];
+            char line[120];
+
+            /* It leads nowhere until a member takes it (dungeon_bonus_descend),
+               as the stair does. */
+            dungeon_exit_new( room, fl->passage_dir, room, false );
+            snprintf( line, sizeof(line), "A narrow crawlway leads %s into the dark here.",
+                      dir_name[fl->passage_dir] );
+            dungeon_room_add_line( room, line );
+        }
     }
 
     fl->modifier = dungeon_floor_modifier( run, f );
@@ -5636,6 +5710,14 @@ static void dungeon_floor_fields( DUNGEON_RUN *run, int f, char *fields, size_t 
 
 /* What a member is told reaching a floor the first time: its modifier;
    the vault level, what it is. */
+/* The way back from the vault level's first room, as a word. */
+static const char *dungeon_crawlway_back( const DUNGEON_RUN *run )
+{
+    int d = run->bonus_parent >= 0 ? run->floor[run->bonus_parent].passage_dir : -1;
+
+    return d >= 0 && d < 4 ? dir_name[rev_dir[d]] : "the way";
+}
+
 static void dungeon_floor_arrive( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA *ch, int f )
 {
     char buf[400];
@@ -5645,13 +5727,31 @@ static void dungeon_floor_arrive( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA
     if ( !m->on_floor[f] && ch != NULL && !IS_NPC(ch) )
     {
         if ( f == DUNGEON_BONUS_FLOOR )
-            send_to_char( "{0CYou squeeze down the crawlway into a hidden vault level.  Its hoard "
-                          "lies at the far end; UP from where you came in climbs back.{00\n\r", ch );
-        else if ( run->floor[f].modifier != DMOD_NONE )
         {
-            snprintf( buf, sizeof(buf), "{0BFloor %d is %s.  %s{00\n\r", f + 1,
-                      dmod_name( run->floor[f].modifier ), dmod_says( run->floor[f].modifier ) );
+            snprintf( buf, sizeof(buf), "{0CYou squeeze along the crawlway into a hidden vault "
+                      "level.  Its hoard lies at the far end; %s from where you came in leads "
+                      "back.{00\n\r", dungeon_crawlway_back( run ) );
             send_to_char( buf, ch );
+        }
+        else
+        {
+            /* Which floor, and the way on (owner, Dec 3, 2026): the stair
+               down from a floor was a strange dead end with nothing said. */
+            if ( f < run->floors - 1 )
+                snprintf( buf, sizeof(buf), "{0CFloor %d of %d.  There is no way back up.  Slay "
+                          "this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes "
+                          "you out to the hall.{00\n\r", f + 1, run->floors );
+            else
+                snprintf( buf, sizeof(buf), "{0CFloor %d of %d, the last: %s waits here.  Slay it "
+                          "and the way home opens.  DUNGEON LEAVE takes you out to the hall.{00\n\r",
+                          f + 1, run->floors, run->boss_name );
+            send_to_char( buf, ch );
+            if ( run->floor[f].modifier != DMOD_NONE )
+            {
+                snprintf( buf, sizeof(buf), "{0BFloor %d is %s.  %s{00\n\r", f + 1,
+                          dmod_name( run->floor[f].modifier ), dmod_says( run->floor[f].modifier ) );
+                send_to_char( buf, ch );
+            }
         }
     }
     m->on_floor[f] = true;
@@ -5673,6 +5773,7 @@ static bool dungeon_make_bonus( DUNGEON_RUN *run, int parent )
         return false;
     fl->level = up->level;
     fl->passage = -1;
+    fl->passage_dir = -1;
     fl->modifier = DMOD_NONE;
     foe = fl->level + ( run->hard ? tu->hard_levels : 0 );
     drng_seed( &r, run->seed, DRNG_BONUS, 200u + (uint32_t) parent );
@@ -5691,10 +5792,18 @@ static bool dungeon_make_bonus( DUNGEON_RUN *run, int parent )
         for ( d = 0; d < 4; d++ )
             if ( fl->layout.room[i].exits[d] >= 0 )
                 dungeon_exit_new( fl->room[i], d, fl->room[fl->layout.room[i].exits[d]], false );
-    /* Up the crawlway to the passage's room; the hoard at the far end. */
-    dungeon_exit_new( fl->room[fl->layout.entry], DIR_UP, up->room[up->passage], false );
-    dungeon_room_retext( run, fl->room[fl->layout.entry], DFEAT_NONE, "The foot of a crawlway",
-                         "A narrow crawlway climbs back UP to the floor above.", &r );
+    /* Back along the crawlway to the passage's room; the hoard at the far
+       end. */
+    dungeon_exit_new( fl->room[fl->layout.entry], rev_dir[up->passage_dir],
+                      up->room[up->passage], false );
+    {
+        char line[120];
+
+        snprintf( line, sizeof(line), "A narrow crawlway leads back %s to the floor above.",
+                  dir_name[rev_dir[up->passage_dir]] );
+        dungeon_room_retext( run, fl->room[fl->layout.entry], DFEAT_NONE, "The end of a crawlway",
+                             line, &r );
+    }
     dungeon_room_retext( run, fl->room[fl->layout.stairs], DFEAT_VAULT, NULL,
                          "Coin and treasure lie heaped about it: someone hid a hoard here.", &r );
     {
@@ -5736,8 +5845,8 @@ static bool dungeon_bonus_descend( DUNGEON_RUN *run, int f, CHAR_DATA *ch )
             send_to_char( "The crawlway is choked with fallen stone.\n\r", ch );
             return true;
         }
-        if ( up->room[up->passage]->exit[DIR_DOWN] != NULL )
-            up->room[up->passage]->exit[DIR_DOWN]->u1.to_room =
+        if ( up->room[up->passage]->exit[up->passage_dir] != NULL )
+            up->room[up->passage]->exit[up->passage_dir]->u1.to_room =
                 fl->room[fl->layout.entry];
     }
     else if ( fl->freed )
@@ -5837,8 +5946,8 @@ static void dungeon_floor_status( DUNGEON_RUN *run, CHAR_DATA *ch )
         f = run->current;
     if ( f == DUNGEON_BONUS_FLOOR )
     {
-        snprintf( buf, sizeof(buf), "You are in a hidden vault level below floor %d: UP from its "
-                  "first room climbs back.\n\r", run->bonus_parent + 1 );
+        snprintf( buf, sizeof(buf), "You are in a hidden vault level off floor %d: %s from its "
+                  "first room leads back.\n\r", run->bonus_parent + 1, dungeon_crawlway_back( run ) );
         send_to_char( buf, ch );
         return;
     }
@@ -5848,6 +5957,75 @@ static void dungeon_floor_status( DUNGEON_RUN *run, CHAR_DATA *ch )
                   dmod_name( run->floor[f].modifier ), dmod_says( run->floor[f].modifier ) );
         send_to_char( buf, ch );
     }
+    if ( f >= 0 && f < run->floors - 1 && run->floor[f].made && !run->floor[f].freed )
+    {
+        if ( run->floor[f].stairs_open )
+            dungeon_stair_way( run, f, ch );
+        else
+            send_to_char( "This floor's (Guardian) still holds the stair down.\n\r", ch );
+    }
+}
+
+/* The way to floor f's stair down from where ch stands: a walk of the
+   floor's own exits, by no secret way not yet found. The distance in
+   rooms, the first step in *first; -1 if ch is not on the floor or
+   no way is known. */
+static int dungeon_stair_steps( DUNGEON_RUN *run, int f, const CHAR_DATA *ch, int *first )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    int dist[DLAYOUT_MAX_ROOMS], step[DLAYOUT_MAX_ROOMS], queue[DLAYOUT_MAX_ROOMS];
+    int head = 0, tail = 0, start, i, d, g, j;
+
+    if ( dungeon_run_at( ch->in_room, &g, &start ) != run || g != f )
+        return -1;
+    for ( i = 0; i < fl->layout.count; i++ )
+        dist[i] = -1;
+    dist[start] = 0;
+    step[start] = -1;
+    queue[tail++] = start;
+    while ( head < tail )
+    {
+        i = queue[head++];
+        if ( i == fl->layout.stairs )
+        {
+            *first = step[i];
+            return dist[i];
+        }
+        for ( d = 0; d < 4; d++ )
+        {
+            const EXIT_DATA *ex = fl->room[i]->exit[d];
+
+            if ( ex == NULL || ex->u1.to_room == NULL || IS_SET(ex->exit_info, EX_SECRET)
+            ||   dungeon_run_at( ex->u1.to_room, &g, &j ) != run || g != f || dist[j] >= 0 )
+                continue;
+            dist[j] = dist[i] + 1;
+            step[j] = i == start ? d : step[i];
+            queue[tail++] = j;
+        }
+    }
+    return -1;
+}
+
+/* Where the open stair down is, told to ch (owner, Dec 3, 2026). */
+static void dungeon_stair_way( DUNGEON_RUN *run, int f, CHAR_DATA *ch )
+{
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    char buf[400];
+    int first = -1, n;
+
+    if ( IS_NPC(ch) || f < 0 || f >= run->floors - 1 || !fl->made || fl->freed || !fl->stairs_open )
+        return;
+    n = dungeon_stair_steps( run, f, ch, &first );
+    if ( n == 0 )
+        snprintf( buf, sizeof(buf), "{0CThe stair down is right here: go DOWN.{00\n\r" );
+    else if ( n > 0 && first >= 0 )
+        snprintf( buf, sizeof(buf), "{0CThe stair down is in %s, %d room%s away: head %s from "
+                  "here, then go DOWN.{00\n\r", fl->room[fl->layout.stairs]->name, n,
+                  n == 1 ? "" : "s", dir_name[first] );
+    else
+        snprintf( buf, sizeof(buf), "{0CThe stair down is in %s: go DOWN there.{00\n\r",
+                  fl->room[fl->layout.stairs]->name );
+    send_to_char( buf, ch );
 }
 
 /* DUNGEON STAT: a floor's shape, modifier, secret rooms and side passage;
@@ -5878,7 +6056,7 @@ static void dungeon_stat_floor( CHAR_DATA *ch, DUNGEON_RUN *run, int f )
     snprintf( buf, sizeof(buf), "    Shape %s (%s); modifier %s; %d secret room%s%s\n\r",
               dshape_key( fl->layout.shape ), dshape_name( fl->layout.shape ),
               dmod_name( fl->modifier ), fl->layout.secrets, fl->layout.secrets == 1 ? "" : "s",
-              fl->passage >= 0 && !fl->freed ? "; a side passage down to the vault level" : "" );
+              fl->passage >= 0 && !fl->freed ? "; a side passage to the vault level" : "" );
     send_to_char( buf, ch );
     for ( i = 0; i < fl->layout.count && !fl->freed; i++ )
     {
@@ -5896,7 +6074,8 @@ static void dungeon_stat_floor( CHAR_DATA *ch, DUNGEON_RUN *run, int f )
     }
     if ( fl->passage >= 0 && !fl->freed )
     {
-        snprintf( buf, sizeof(buf), "    Side passage in room %d\n\r", fl->room[fl->passage]->vnum );
+        snprintf( buf, sizeof(buf), "    Side passage in room %d, %s\n\r", fl->room[fl->passage]->vnum,
+                  fl->passage_dir >= 0 ? dir_name[fl->passage_dir] : "?" );
         send_to_char( buf, ch );
     }
 }

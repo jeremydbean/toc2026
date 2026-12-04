@@ -227,7 +227,12 @@ static const EXIT_DATA *dmap_exit( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECOR
 {
     const EXIT_DATA *pexit = room->exit[d];
 
-    if ( pexit == NULL || pexit->u1.to_room == NULL || IS_SET(pexit->exit_info, EX_SECRET) )
+    /* A compass way to the room itself is a way not yet made (the side
+       passage, until first taken): drawn, it was a loop on the map. The
+       stair's DOWN stays: a mark on the room, not a line. */
+    if ( pexit == NULL || pexit->u1.to_room == NULL
+    ||   ( pexit->u1.to_room == room && d < 4 )
+    ||   IS_SET(pexit->exit_info, EX_SECRET) )
         return NULL;
     if ( d == DIR_DOWN && dmap_is_stairs( fl, i ) && !rec->stairs_found && !rec->whole )
         return NULL;
@@ -272,6 +277,26 @@ static bool dmap_room_json( DString *out, const DUNGEON_MAP_FLOOR *fl,
             ok = dstring_printf( out, "%s\"%s\":\"%s\"", first ? "" : ",", dmap_dir[d],
                                  IS_SET(pexit->exit_info, EX_LOCKED) ? "locked"
                                  : IS_SET(pexit->exit_info, EX_CLOSED) ? "closed" : "open" );
+            first = false;
+        }
+        ok = ok && dstring_append_char( out, '}' );
+    }
+    else if ( ok )
+    {
+        /* A room seen through a door but not entered (a vault, the boss's
+           chamber, a secret room found): its ways back to rooms entered,
+           so the line on the map runs both ways (map audit, Dec 3, 2026). */
+        ok = dstring_append_cstr( out, ",\"exits\":{" );
+        for ( first = true, d = 0; ok && d < 4; d++ )
+        {
+            const EXIT_DATA *pexit = dmap_exit( fl, rec, room, i, d );
+            int to = lr->exits[d];
+
+            if ( pexit == NULL || to < 0 || to >= fl->layout->count
+            ||   ( dmap_visited( fl, rec ) & dmap_bit( to ) ) == 0 )
+                continue;
+            ok = dstring_printf( out, "%s\"%s\":%d", first ? "" : ",", dmap_dir[d],
+                                 pexit->u1.to_room->vnum );
             first = false;
         }
         ok = ok && dstring_append_char( out, '}' );
@@ -372,7 +397,11 @@ bool dungeon_map_place( const DESCRIPTOR_DATA *d, const ROOM_INDEX_DATA *room,
     DUNGEON_MAP_FLOOR fl;
     char name[48];
 
-    if ( !dmap_client( d ) || area == NULL || size == 0 || x == NULL || y == NULL || z == NULL
+    /* Every GMCP client, not only one that takes the floor maps: without it
+       another mapper put each run's rooms (their numbers reused run after
+       run) on the last run's squares, floors stacked (map audit, Dec 3). */
+    if ( d == NULL || !d->gmcp_enabled || d->connected != CON_PLAYING
+    ||   area == NULL || size == 0 || x == NULL || y == NULL || z == NULL
     ||   whole == NULL || !dungeon_map_floor( room, &fl ) )
         return false;
     *whole = d->character != NULL && dmap_holds( d->character, fl.run_id );

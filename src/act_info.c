@@ -272,6 +272,10 @@ void show_char_to_char_0( CHAR_DATA *victim, CHAR_DATA *ch )
         ch->questmob )
         toc_strlcat( buf, "[TARGET] ", sizeof(buf) );
 
+    /* The floor's guardian: kill it for the stair down (owner, Dec 3, 2026). */
+    if ( dungeon_guardian_mob( victim ) )
+        toc_strlcat( buf, "(Guardian) ", sizeof(buf) );
+
 if(!scan)
   {
     if ( !IS_NPC(victim) && !victim->desc )

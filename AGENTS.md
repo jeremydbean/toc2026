@@ -9179,3 +9179,9 @@ Owner: "make this more valuable for players." Two systems, each in a file of its
 
 ## Dungeon corpse spill (Dec 3, 2026)
 - A creature's corpse that rots on a dungeon floor drops its contents there (`update.c`, obj_update), marked `obj->dungeon_spill` (memory only). `dungeon_free_floor` extracts marked objects with the floor instead of carrying them to the hall; `obj_from_room` clears the mark, so a picked-up item is a player's again. Elsewhere a rotting NPC corpse still destroys its contents. Test: `tests/test_dungeon_corpse_spill.py`.
+
+## Dungeon floors told plainly; up/down only for the stair; map for every client (Dec 3, 2026)
+- `dungeon_guardian_mob()` (dungeon.c): a floor's guardian (DROLE_MINI, not a named unique) shows `(Guardian) ` in front in the room (act_info.c show_char_to_char_0).
+- Guardian death tells each member on that floor where the stair is (`dungeon_stair_way`: BFS over the floor's compass exits, skipping EX_SECRET); DUNGEON repeats it or says the guardian still holds it. `dungeon_floor_arrive` always says "Floor N of M" and the way on.
+- Owner rule: inside a random dungeon only N/S/E/W, plus DOWN for the stair to the next floor. The vault level's crawlway is a compass exit (`fl->passage_dir`, picked by `dungeon_passage_dir` on a side with no room beyond it on either plan; the vault entry leads back the opposite way). No UP in the boss room; DUNGEON LEAVE goes home. Test: `tests/test_dungeon_floor_way.py`.
+- Mudlet map audit (layouts are clean: no overlaps, every exit a reciprocal grid neighbour). Fixes: Room.Info sends the floor's own area ("Dungeon R-F") and its `map` square to every GMCP client, not only "Dungeon 1" ones (room vnums are reused across runs, so other mappers stacked runs); a compass exit to its own room (an untaken crawlway) is never sent; a room seen but not entered carries its exits back to entered rooms.
