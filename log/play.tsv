@@ -59989,3 +59989,8 @@
 1796350409	cmd	Astarte	51	40007	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A cavern of broken columns	-	+
 1796350409	cmd	Astarte	51	40007	dungeon.are	standing	99	0	-	look		A cavern of broken columns //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
 1796350420	coin	Astarte	51	40007	dungeon.are	+1	loot	autoloot	corpse of a Giant	1226626847
+1796350493	cmd	Astarte	51	40007	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a Battleworn jerkin //      Fine leggings	-	+
+1796350495	cmd	Astarte	51	40007	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the East. // An iron golem                      -to the far East.	-	-
+1796350498	cmd	Astarte	51	40008	dungeon.are	standing	100	0	-	east		A cramped side passage //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1796350498	coin	Astarte	51	40008	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626848
+1796350498	cmd	Astarte	51	40008	dungeon.are	standing	100	1	-	bs	gol	Your backstab does UNSPEAKABLE things to An iron golem! [-1699] // Your backstab does UNSPEAKABLE things to An iron golem! [-2048] // An iron golem is DEAD!!	-	+
