@@ -1874,15 +1874,13 @@
         hideRoomCard();
         if (!data.rooms.length) return;
         const roomByVnum = new Map(data.rooms.map((room) => [room.vnum, room]));
-        // Graph paper (owner, Dec 3, 2026): a 12px square grid, a bolder
-        // line every 96px (one room's square), rooms drawn on it in ink
-        // and their exits in pencil. Room edges land on grid lines.
-        const cell = 12;
-        const spacing = cell * 8;
-        // Rooms are squares four grid cells a side, centred on a major
-        // square, so every edge traces a grid line (owner, Dec 3, 2026).
-        const roomWidth = cell * 4;
-        const roomHeight = cell * 4;
+        // One grid square is one room (owner, Dec 3, 2026): the paper is
+        // ruled at room size, each room fills one square, and the square
+        // between two rooms carries their exit.
+        const cell = 48;
+        const spacing = cell * 2;
+        const roomWidth = cell;
+        const roomHeight = cell;
         const xs = data.rooms.map((room) => room.x * spacing);
         const ys = data.rooms.map((room) => room.y * spacing);
         const minX = Math.min(...xs) - spacing;
@@ -1892,18 +1890,16 @@
         svg.setAttribute("viewBox", `${minX} ${minY} ${width} ${height}`);
 
         const defs = svgNode("defs");
-        const minor = svgNode("pattern", { id: "graph-minor", width: cell, height: cell, patternUnits: "userSpaceOnUse" });
-        minor.append(svgNode("path", { class: "graph-line", d: `M ${cell} 0 L 0 0 0 ${cell}` }));
-        const major = svgNode("pattern", { id: "graph-major", width: spacing, height: spacing, patternUnits: "userSpaceOnUse", x: spacing / 2, y: spacing / 2 });
-        major.append(svgNode("rect", { width: spacing, height: spacing, fill: "url(#graph-minor)" }));
-        major.append(svgNode("path", { class: "graph-line-major", d: `M ${spacing} 0 L 0 0 0 ${spacing}` }));
-        defs.append(minor, major);
+        // Lines fall half a square off the room centres, on each room's edges.
+        const grid = svgNode("pattern", { id: "graph-grid", width: cell, height: cell, patternUnits: "userSpaceOnUse", x: cell / 2, y: cell / 2 });
+        grid.append(svgNode("path", { class: "graph-line", d: `M ${cell} 0 L 0 0 0 ${cell}` }));
+        defs.append(grid);
         svg.append(defs);
         // The sheet reaches well past the rooms, so panning stays on paper.
         const pad = spacing * 40;
         svg.append(svgNode("rect", { class: "graph-paper", x: minX - pad, y: minY - pad, width: width + pad * 2, height: height + pad * 2 }));
-        svg.append(svgNode("rect", { class: "graph-grid", x: minX - pad, y: minY - pad, width: width + pad * 2, height: height + pad * 2, fill: "url(#graph-major)" }));
-        const label = svgNode("text", { class: "graph-title", x: minX + cell * 2, y: minY + cell * 3 });
+        svg.append(svgNode("rect", { class: "graph-grid", x: minX - pad, y: minY - pad, width: width + pad * 2, height: height + pad * 2, fill: "url(#graph-grid)" }));
+        const label = svgNode("text", { class: "graph-title", x: minX + cell / 2, y: minY + cell * 0.75 });
         label.textContent = `${stripMudColor(data.area_name)}  --  ${formatNumber(data.rooms.length)} rooms`;
         svg.append(label);
 

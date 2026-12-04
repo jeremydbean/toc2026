@@ -1716,15 +1716,8 @@ label textarea {
 .graph-line {
     fill: none;
     shape-rendering: crispEdges;
-    stroke: #c9dcea;
-    stroke-width: 0.6;
-}
-
-.graph-line-major {
-    fill: none;
-    shape-rendering: crispEdges;
-    stroke: #8fb6d4;
-    stroke-width: 1.1;
+    stroke: #a9c6dd;
+    stroke-width: 0.9;
 }
 
 .graph-title {
