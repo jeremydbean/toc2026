@@ -9212,3 +9212,77 @@ Owner playtest feedback, all in one change (`tests/test_dungeon_arrival.py`):
 - **Luck on everything else** (owner: "almost all things chance ... drops, resisting bad things", messages "just ... when it's a luck that matters", green like the clover's): `luck_chance` (+2% of a chance a point above neutral, -1% below; a sure chance stays sure, luck never makes one) on dungeon trash and gem drops; `dl_lucky_tier` (1% a point, up a tier, never into legendary); `luck_kill_find` (0.5% a point per NPC kill, a kill's worth of coin, before make_corpse); `luck_rescue` (1% a point, never below neutral) in `trapped()`, dungeon `dev_trap` (row `how=luck`), `saves_spell_luck` for blindness/curse/plague/poison/sleep/weaken, `destroy()` and the shield buckle; `luck_skill_rescue` (0.5% a point, silent) inside `skill_roll_missed`/`skill_roll_landed`, so every skill and spell that rolls through them. Recall misfires and disaster dodges keep their clover steps and now say so when luck was the difference. Fight hits/misses are untouched. `luck_tell` says "{0ALuck is with you: ...{00" at most once every `LUCK_TELL_SECONDS` (30, `pcdata->luck_told_at`, memory only); traps tell every time (a bare "Oops." would mislead).
 - **New luck hooks:** take an existing helper, don't roll luck by hand. A good chance: `luck_chance_roll(ch, chance, full, &by_luck)` (same RNG draws as `number_range(1, full) <= chance`). Something bad to a player: `luck_rescue(victim, "what passed them by.")`. Keep the steps in merc.h; `test_luck_everywhere.test_luck_is_reasonable` caps them.
 - **Tests:** `tests/test_luck_stat.py` (six columns, creation roll, a five-number file with an old luck affect loads at 10(16), held Valhalla clover +1, SET CHAR LCK, saved six), `tests/test_luck_everywhere.py` (hooks by source, the caps, a lucky kill's purse told once in 30 s, nothing at neutral).
+
+## Code review fixes, four waves (Dec 4, 2026)
+
+A review of main at 3915fc345 found these; each has a regression test.
+
+**Wave 1 (dungeon and LCK, `tests/test_review_dec4_wave1.py`, `tests/test_luck_untrained.py`)**
+- Luck never rescues an untrained skill. Every `skill_roll_*` caller whose skill can be 0% checks it first: doorbash, pick lock, sneak, stealth, hide, rescue, steal, and sleight of hand in get/put. `TOC_LUCK_RESCUE=always` (luck.c) makes `luck_skill_rescue` land every failed roll above neutral luck, for tests only.
+- `MAX_COOLDOWNS` is 32. A `_Static_assert` in abilities_round.c fails the build if the cooldown table outgrows it.
+- `affect_is_unsaved()` (handler.c) is the single rule for affects that are never written: round effects and a worn set's bonus. `affect_bits_for_save` and the AffD writer both use it, so a set's bits no longer leak into AfBy.
+- `dungeon_free_floor` destroys only run fixtures (`dungeon_is_fixture`: 39800-39804, 39870-39875) and untouched loot. Untouched loot is anything with `obj->dungeon_spill`: set by `dl_place` for floor/NPC loot and by merchant stock, cleared when a player takes it (`obj_to_char` for a PC, `obj_from_obj`). A player's gear, gems and draughts left on a floor go to the hall.
+- Every place that scales a dungeon creature's blow also sets `damroll` (dev_scale, dev_affixes_made, cursed modifier).
+- Ascendance and set round strikes need an awake fighter outside a ROOM_SAFE room. They run after the dummy's round limit and the safe-room stop in `violence_update`.
+- Nightmare tiers: the XP gap subtracts `dungeon_tier_levels`; a re-stood guardian and bonus-floor foes add them.
+- `dungeon_set_saved_pools` takes the carry pointers too.
+- Bounties: an elite kill counts once (no DB_KILLS), and a named unique standing as a mini is credited as trash.
+- Smaller fixes:
+  - the jeweler refuses before the fee when sockets are off;
+  - REMORT revokes the full kit before LEGACY reads skills;
+  - GMCP off clears `gmcp_dungeon`.
+
+**Wave 2 (webadmin and client, `tests/test_webadmin_ui_review.py`, `tests/test_prepush_linux.py`)**
+- theme panel rule;
+- the operations page resets to page 1;
+- `loadChanges` uses auth;
+- Cancel buttons are `type="button"` with real handlers;
+- session durations use `formatSessionDuration`;
+- the Nightmare tier shows as "nightmare N";
+- mudlet keeps old exits/doors;
+- toc-restore enables the autotune timer;
+- prepush argument loop.
+
+**Wave 3 (engine, `tests/test_review_dec4_core.py`)**
+- Output:
+  - `show_string` writes out and restarts its buffer when a page outgrows it.
+  - The battle prompt grows `outbuf` only to 32000. Past that it writes directly.
+  - `act_new` keeps a trailing `$`.
+- `fread_string_dup` (db.c): a string longer than alloc_mem's largest block is `fread_malformed`, so the load traps refuse the file instead of the game exiting.
+- `snapshot_read_stash` now arms `fread_aside_trap`, like `read_objects_aside`.
+- New rule for anything that strikes a room: save `room = ch->in_room` first. After each `damage()`, stop on `gone_after_blow(ch, room)`, and before following a saved `vch_next`, check `still_in_room(vch_next, room)` (fight.c, pointer compare only). Applied to:
+  - magic.c: call lightning, earthquake, holy word, dispel/gas breath, blizzard;
+  - magic2.c: mindblast, meteor swarm;
+  - fight.c: crane dance, shoot.
+- do_cast / obj_cast_spell return on `gone_after_blow(ch, cast_room)`, and find the victim in the room before reading `victim->master`.
+- ZAP refuses `obj == wand`. ZAP and BRANDISH stop when the caster is gone or the device is no longer held (`get_eq_char(ch, WEAR_HOLD) != wand`) before `hyrule_after_zap`, a charge or extract.
+- Login and guard:
+  - CON_GET_OLD_PASSWORD checks `login_lock_remaining` before the password.
+  - A player's (unwatched) address may hold `GUARD_TRUSTED_PENDING` (16, `TOC_GUARD_TRUSTED_PENDING`) connections at the prompts.
+  - An MSSP poll is strike-free only if nothing was typed, and only `GUARD_MSSP_FREE` (12, `TOC_GUARD_MSSP_FREE`) times per strike window.
+- Persistence and memory:
+  - corpse_record_path accepts only alphanumeric ids and alphabetic owners;
+  - fread_obj's `make_new` reads pIndexData before extract and moves the nest slot;
+  - Values guards a NULL pIndexData;
+  - fread_pet's no-match fallback sits after the switch;
+  - `affect_to_char`/`affect_to_obj` copy `level` and free a refused affect;
+  - resurrect nulls extracted coins;
+  - free_char frees hates, a draft note (`note_discard`, now public) and gen_data;
+  - select EINTR continues;
+  - the archive dir is synced before player/.
+
+**Wave 4 (gameplay, same test file)**
+- Protected NPCs and bottles:
+  - `is_protected_npc` includes `is_unfindable_mob` (dealer, goblin, cartographer) and the dungeon herald. CONSIDER still rates the goblin.
+  - A soul bottle holding any of those four, or a Hyrule native, releases nothing.
+- Farslay, steal and spells:
+  - Farslay is refused for NPC or charmed readers.
+  - STEAL refuses charmed or pet thieves and pet or charmie victims; an NPC thief's roll now counts.
+  - Call lightning asks `is_safe_spell`.
+  - Teleport leaves protected NPCs and dungeon creatures where they are.
+- Movement and guards:
+  - ENTER refuses while fighting, below standing, or in a bladestorm.
+  - ENTER and PRAY call `release_mount`.
+  - `do_bounce` never lands in a dungeon creature's, pet's, charmie's or protected NPC's inventory, and scatters with `random_scatter_room(NULL)`.
+  - Castle guards must be awake, not fighting or charmed, and able to see their target.
+  - ORACLE BAN/ALLOW obeys `victim_outranks` (now public).

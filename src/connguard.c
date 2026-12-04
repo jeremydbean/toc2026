@@ -118,12 +118,23 @@
 #define GUARD_TRUST_FILE_MAX 20000    /* lines before the file is rewritten */
 #define GUARD_STRIKES           6
 #define GUARD_STRIKE_WINDOW  ( 6 * 3600 )
+/* MSSP polls an address may close without a strike in a strike window: a
+   listing crawler asks a few times a day; a script that sent MSSP first
+   to make every connection free of strikes is held to this (review,
+   Dec 4, 2026). */
+#define GUARD_MSSP_FREE        12
 #define GUARD_BURST            20
 #define GUARD_BLOCK_BASE     ( 6 * 3600 )
 #define GUARD_BLOCK_MAX      ( 30 * 86400 )
 #define GUARD_FLOOD            60
 #define GUARD_FLOOD_SECS     3600
 #define GUARD_PENDING_MAX       8
+/* A player's address is never paused, but it may hold only so many
+   connections at the login prompts at once (review, Dec 4, 2026): a
+   character made once made the address trusted, and then nothing capped
+   the guesses it could have waiting. Generous: a household behind one
+   address logs in a few at a time. */
+#define GUARD_TRUSTED_PENDING  16
 #define GUARD_GLOBAL_PENDING  200   /* not playing yet, from every address */
 #define GUARD_REPORT_SECS    3600
 #define GUARD_NOTICE_SECS     600
@@ -164,6 +175,8 @@ typedef struct guard_entry
     int      held_first;     /* the strike number of the first of them */
     uint32_t held_prompt;    /* bit i: held line i closed before a password prompt */
     bool     pause_due;      /* the strike limit came while the name was asked */
+    time_t   mssp_start;     /* the window its free MSSP polls count in */
+    int      mssp_polls;     /* free MSSP polls in that window */
     char     text[NET_ADDR_TEXT];   /* the address last seen for this key */
 } GUARD_ENTRY;
 
@@ -749,8 +762,26 @@ const char *conn_guard_admit( DESCRIPTOR_DATA *d, char *buf, size_t size )
     int pending = 0;
     int everyone = 0;
 
-    if ( d == NULL || !guard_watches( d->ip, d ) )
+    if ( d == NULL )
         return NULL;
+    if ( !guard_watches( d->ip, d ) )
+    {
+        if ( guard_applies( d->ip ) && !guard_is_monitor( d->ip ) )
+        {
+            for ( od = descriptor_list; od != NULL; od = od->next )
+                if ( od != d && od->ip == d->ip && od->connected != CON_PLAYING
+                &&   !descriptor_hung_up( od ) )
+                    pending++;
+            if ( pending >= guard_limit( "TOC_GUARD_TRUSTED_PENDING", GUARD_TRUSTED_PENDING ) )
+            {
+                guard_refused++;
+                snprintf( buf, size,
+                          "Too many connections from your address are waiting to log in.\n\r" );
+                return buf;
+            }
+        }
+        return NULL;
+    }
     e = guard_find( d->ip, true );
     e->last_seen = current_time;
     toc_strlcpy( e->text, d->addr_text, sizeof(e->text) );
@@ -875,6 +906,24 @@ const char *conn_guard_admit( DESCRIPTOR_DATA *d, char *buf, size_t size )
     return NULL;
 }
 
+/* An MSSP poll that closes without a strike: only a pure poll -- nothing
+   typed, so no login guess rode on it -- and only so many an address in a
+   window (GUARD_MSSP_FREE). */
+static bool guard_mssp_free( DESCRIPTOR_DATA *d )
+{
+    GUARD_ENTRY *e;
+
+    if ( !d->guard_mssp || d->first_line_read )
+        return false;
+    e = guard_find( d->ip, true );
+    if ( e->mssp_start == 0 || current_time - e->mssp_start > GUARD_STRIKE_WINDOW )
+    {
+        e->mssp_start = current_time;
+        e->mssp_polls = 0;
+    }
+    return ++e->mssp_polls <= guard_limit( "TOC_GUARD_MSSP_FREE", GUARD_MSSP_FREE );
+}
+
 /*
  * A connection closed. One that went nowhere -- no password prompt reached
  * -- is a strike against its address, unless it is one a player's client
@@ -909,7 +958,7 @@ void conn_guard_closed( DESCRIPTOR_DATA *d )
        when it does not count. */
     if ( d->guard_idle_closed )
         exempt = "timed out at the prompt";
-    else if ( d->guard_mssp )
+    else if ( guard_mssp_free( d ) )
         exempt = "an MSSP poll";
     else if ( d->guard_proxied )
         exempt = "the web client";

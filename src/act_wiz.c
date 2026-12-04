@@ -120,7 +120,8 @@ extern	char 	*initial	args( ( const char *str ) );
  * 2026-12-01). A mobile nobody is in is never shielded, and neither is
  * the caller's own body.
  */
-static bool victim_outranks( CHAR_DATA *ch, CHAR_DATA *victim )
+/* Also ORACLE BAN and ALLOW (oracle.c). */
+bool victim_outranks( CHAR_DATA *ch, CHAR_DATA *victim )
 {
     CHAR_DATA *who;
     CHAR_DATA *me;

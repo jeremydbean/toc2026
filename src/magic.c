@@ -596,6 +596,7 @@ void do_cast( CHAR_DATA *ch, char *argument )
     char arg2[MAX_INPUT_LENGTH];
     CHAR_DATA *victim, *vch = NULL, *vch_next = NULL;
     OBJ_DATA *obj;
+    ROOM_INDEX_DATA *cast_room;
     void *vo;
     int mana;
     int sn;
@@ -1066,6 +1067,7 @@ void do_cast( CHAR_DATA *ch, char *argument )
     if(!IS_IMMORTAL(ch) )
       WAIT_STATE( ch, skill_table[sn].beats );
 
+    cast_room = ch->in_room;
     if ( !IS_NPC(ch)
     &&   skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[sn] ) )
     {
@@ -1077,13 +1079,20 @@ void do_cast( CHAR_DATA *ch, char *argument )
     {
 	ch->mana -= mana;
 	(*skill_table[sn].spell_fun) ( sn, ch->level, ch, vo );
+	/* A caster the spell killed or carried off (a reflection, a
+	   teleport) is done here: ch->in_room may be gone, and the victim
+	   with it (review, Dec 4, 2026). */
+	if ( gone_after_blow( ch, cast_room ) )
+	    return;
 	check_improve(ch,sn,true,1);
     }
 
+    /* The victim is looked for among those still here before anything of
+       it is read: one the spell killed has been extracted, and its
+       master was read from freed memory. */
     if ( skill_table[sn].target == TAR_CHAR_OFFENSIVE
     &&   victim != NULL
-    &&   victim != ch
-    &&   victim->master != ch)
+    &&   victim != ch )
     {
         for ( vch = ch->in_room->people; vch; vch = vch_next )
         {
@@ -1095,9 +1104,12 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	       back at the caster flagged them instead. */
 	    if ( victim == vch )
 	    {
-		check_killer( ch, victim );
-		if ( victim->fighting == NULL )
-		    multi_hit( victim, ch, TYPE_UNDEFINED );
+		if ( victim->master != ch && victim->position > POS_DEAD )
+		{
+		    check_killer( ch, victim );
+		    if ( victim->fighting == NULL )
+			multi_hit( victim, ch, TYPE_UNDEFINED );
+		}
 		break;
 	    }
 	}
@@ -1181,14 +1193,19 @@ void obj_cast_spell( int sn, int level, CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DA
     }
 
     target_name = "";
-    (*skill_table[sn].spell_fun) ( sn, level, ch, vo );
+    {
+	ROOM_INDEX_DATA *cast_room = ch->in_room;
 
-    /* Guard: if ch or victim died during the spell, skip retaliation logic */
+	(*skill_table[sn].spell_fun) ( sn, level, ch, vo );
+	/* If ch died or was carried off during the spell, nothing more: the
+	   victim, perhaps extracted, is never read (review, Dec 4, 2026:
+	   victim->in_room was read from freed memory). */
+	if ( gone_after_blow( ch, cast_room ) )
+	    return;
+    }
+
     if ( skill_table[sn].target == TAR_CHAR_OFFENSIVE
-    &&   victim != ch
-    &&   victim->in_room != NULL  /* victim survived */
-    &&   ch->in_room != NULL      /* ch survived */
-    &&   victim->master != ch )
+    &&   victim != ch )
     {
 	CHAR_DATA *vch;
 	CHAR_DATA *vch_next;
@@ -1196,6 +1213,9 @@ void obj_cast_spell( int sn, int level, CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DA
 	for ( vch = ch->in_room->people; vch; vch = vch_next )
 	{
 	    vch_next = vch->next_in_room;
+	    /* Still here (so not extracted) before anything of it is read. */
+	    if ( victim == vch && ( victim->master == ch || victim->position <= POS_DEAD ) )
+		break;
 	    if ( victim == vch )
 	    {
 		/*
@@ -1411,6 +1431,7 @@ void spell_call_lightning( int sn, int level, CHAR_DATA *ch, void *vo )
 {
     UNUSED_PARAM(vo);
     CHAR_DATA *vch;
+    ROOM_INDEX_DATA *room = ch->in_room;
     int dam;
     LIST_ITERATOR iter;
 
@@ -1436,15 +1457,24 @@ void spell_call_lightning( int sn, int level, CHAR_DATA *ch, void *vo )
     {
 	if ( vch->in_room == NULL )
 	    continue;
-	if ( vch->in_room == ch->in_room )
+	if ( vch->in_room == room )
 	{
-	    if ( vch != ch && ( IS_NPC(ch) ? !IS_NPC(vch) : IS_NPC(vch) ) )
+	    /* is_safe_spell too: a safe room, a pet or a protected mobile
+	       was struck like any other (review, Dec 4, 2026). */
+	    if ( vch != ch && ( IS_NPC(ch) ? !IS_NPC(vch) : IS_NPC(vch) )
+	    &&   !is_safe_spell( ch, vch, true ) )
+	    {
 		damage( ch, vch, saves_spell( level,vch ) ? dam / 2 : dam, sn,
 			DAM_LIGHTNING );
+	/* The caster killed or moved by a blow (a reflection, a damage
+	   shield) stops the storm: its room is gone (review, Dec 4, 2026). */
+		if ( gone_after_blow( ch, room ) )
+		    break;
+	    }
 	    continue;
 	}
 
-	if ( vch->in_room->area == ch->in_room->area
+	if ( vch->in_room->area == room->area
 	&&   IS_OUTSIDE(vch)
 	&&   IS_AWAKE(vch) )
 	    send_to_char( "Lightning flashes in the sky.\n\r", vch );
@@ -2792,6 +2822,7 @@ void spell_earthquake( int sn, int level, CHAR_DATA *ch, void *vo )
 {
     UNUSED_PARAM(vo);
     CHAR_DATA *vch;
+    ROOM_INDEX_DATA *room = ch->in_room;
     LIST_ITERATOR iter;
 
     send_to_char( "The earth trembles beneath your feet!\n\r", ch );
@@ -2801,19 +2832,23 @@ void spell_earthquake( int sn, int level, CHAR_DATA *ch, void *vo )
     {
 	if ( vch->in_room == NULL )
 	    continue;
-	if ( vch->in_room == ch->in_room )
+	if ( vch->in_room == room )
 	{
 	    if ( vch != ch && !is_safe_spell(ch,vch,true)) {
 		if (IS_AFFECTED(vch,AFF_FLYING))
 		    damage(ch,vch,0,sn,DAM_BASH);
 		else
 		    damage( ch, vch, level + dice(2, 8), sn, DAM_BASH );
+	/* The caster killed or moved by a blow (a reflection, a damage
+	   shield) stops the storm: its room is gone (review, Dec 4, 2026). */
+		if ( gone_after_blow( ch, room ) )
+		    break;
 	    }
 
 	    continue;
 	}
 
-	if ( vch->in_room->area == ch->in_room->area )
+	if ( vch->in_room->area == room->area )
 	    send_to_char( "The earth trembles and shivers.\n\r", vch );
     }
 
@@ -4012,6 +4047,7 @@ void spell_holy_word(int sn, int level, CHAR_DATA *ch, void *vo)
     CHAR_DATA *vch_next;
     int dam;
     int bless_num, curse_num, frenzy_num;
+    ROOM_INDEX_DATA *room = ch->in_room;
 
     bless_num = skill_lookup("bless");
     curse_num = skill_lookup("curse");
@@ -4042,6 +4078,12 @@ void spell_holy_word(int sn, int level, CHAR_DATA *ch, void *vo)
 	    send_to_char("You are struck down!\n\r",vch);
 	    dam = dice(level,6);
 	    damage(ch,vch,dam,sn,DAM_ENERGY);
+	    /* The caster gone with a blow, or the next one in the room
+	       with it: the word ends here (review, Dec 4, 2026). */
+	    if ( gone_after_blow( ch, room ) )
+		return;
+	    if ( vch_next != NULL && !still_in_room( vch_next, room ) )
+		break;
 	  }
 	}
 
@@ -4053,6 +4095,10 @@ void spell_holy_word(int sn, int level, CHAR_DATA *ch, void *vo)
 	    send_to_char("You are struck down!\n\r",vch);
 	    dam = dice(level,4);
 	    damage(ch,vch,dam,sn,DAM_ENERGY);
+	    if ( gone_after_blow( ch, room ) )
+		return;
+	    if ( vch_next != NULL && !still_in_room( vch_next, room ) )
+		break;
 	  }
 	}
     }
@@ -5350,6 +5396,19 @@ void spell_teleport( int sn, int level, CHAR_DATA *ch, void *vo )
 	return;
     }
 
+    /* A shopkeeper, a trainer, the dummy, a wanderer or the herald sent
+       elsewhere left its post empty -- or, a unique one, carried it out
+       of reach for good -- and a dungeon run's creature left its floor
+       (review, Dec 4, 2026). */
+    if ( victim != ch && IS_NPC(victim) && is_protected_npc( victim ) )
+    {
+	send_to_char( "You failed.\n\r", ch );
+	return;
+    }
+    if ( victim != ch && dungeon_creature_kept( ch, victim,
+	   "$N is bound to the dungeon; the spell slides off." ) )
+	return;
+
     {
 	int attempts;
 	pRoomIndex = NULL;
@@ -5606,6 +5665,7 @@ void spell_dispel_breath( int sn, int level, CHAR_DATA *ch, void *vo )
     CHAR_DATA *vch_next;
     int dam, sn2;
     int hpch;
+    ROOM_INDEX_DATA *room = ch->in_room;
 
     sn2 = skill_lookup("dispel magic");
     if ( sn2 < 0 )
@@ -5624,6 +5684,12 @@ void spell_dispel_breath( int sn, int level, CHAR_DATA *ch, void *vo )
             vo = (void *)vch;
 	    (*skill_table[sn2].spell_fun) ( sn2, ch->level, ch, vo );
 	    damage( ch, vch, dam, sn, DAM_ENERGY );
+	    /* The breather gone with a blow, or the next one in the room
+	       with it: the breath ends here (review, Dec 4, 2026). */
+	    if ( gone_after_blow( ch, room ) )
+		return;
+	    if ( vch_next != NULL && !still_in_room( vch_next, room ) )
+		break;
 	}
     }
     return;
@@ -5796,6 +5862,7 @@ void spell_gas_breath( int sn, int level, CHAR_DATA *ch, void *vo )
     CHAR_DATA *vch_next;
     int dam;
     int hpch;
+    ROOM_INDEX_DATA *room = ch->in_room;
 
     for ( vch = ch->in_room->people; vch != NULL; vch = vch_next )
     {
@@ -5807,6 +5874,11 @@ void spell_gas_breath( int sn, int level, CHAR_DATA *ch, void *vo )
 	    if ( saves_spell( level, vch ) )
 		dam /= 2;
 	    damage( ch, vch, dam, sn, DAM_POISON );
+	    /* As the dispel breath (review, Dec 4, 2026). */
+	    if ( gone_after_blow( ch, room ) )
+		return;
+	    if ( vch_next != NULL && !still_in_room( vch_next, room ) )
+		break;
 	}
     }
     return;
@@ -5870,6 +5942,7 @@ void spell_blizzard( int sn, int level, CHAR_DATA *ch, void *vo )
 	112, 114, 116, 118, 120,	122, 124, 126, 128, 130
     };
     int dam;
+    ROOM_INDEX_DATA *room = ch->in_room;
 
     level	= UMIN(level, (int)(sizeof(dam_each)/sizeof(dam_each[0]) - 1));
     level	= UMAX(0, level);
@@ -5879,19 +5952,23 @@ void spell_blizzard( int sn, int level, CHAR_DATA *ch, void *vo )
     {
 	if ( vch->in_room == NULL )
 	    continue;
-	if ( vch->in_room == ch->in_room )
+	if ( vch->in_room == room )
 	{
 	    if ( vch != ch && !is_safe_spell(ch,vch,true)) {
 		if ( saves_spell( level, vch ) )
 		    damage(ch,vch,dam/2,sn,DAM_COLD);
 		else
 		    damage( ch, vch, dam, sn, DAM_COLD );
+	/* The caster killed or moved by a blow (a reflection, a damage
+	   shield) stops the storm: its room is gone (review, Dec 4, 2026). */
+		if ( gone_after_blow( ch, room ) )
+		    break;
 	    }
 
 	    continue;
 	}
 
-	if ( vch->in_room->area == ch->in_room->area )
+	if ( vch->in_room->area == room->area )
 	  send_to_char( "A cold breeze blows by, dropping a snowflake on your nose.\n\r", vch );
     }
 

@@ -5494,6 +5494,17 @@ void free_char( CHAR_DATA *ch )
         paf_next = paf->next;
         affect_remove( ch, paf );
     }
+
+    /* A mobile's hates, a note left unsent and a creation left part way
+       were never freed with their character (review, Dec 4, 2026). */
+    remove_all_hates( ch );
+    if ( ch->pnote != NULL )
+        note_discard( ch );
+    if ( ch->gen_data != NULL )
+    {
+        free_mem( ch->gen_data, sizeof(*ch->gen_data) );
+        ch->gen_data = NULL;
+    }
  
     /* Named for the quarantine while the name is still readable: a stale
        pointer found later is reported by this label (recycle.c). */
@@ -5715,6 +5726,20 @@ static void fread_malformed( const char *what )
     if ( fread_aside_trap != NULL )
         longjmp( *fread_aside_trap, 1 );
     exit( 1 );
+}
+
+/* A string read after boot is str_dup'd, and alloc_mem's largest block
+   is 32768-64 (rgSizeList): a longer one in a player or corpse file
+   aborted the game there, past the load traps above. Malformed instead,
+   so the traps answer it (review, Dec 4, 2026). */
+static char *fread_string_dup( const char *text )
+{
+    if ( strlen( text ) + 1u > (size_t) ( 32768 - 64 ) )
+    {
+        fread_malformed( "Fread_string: a string too long to keep." );
+        return &str_empty[0];
+    }
+    return str_dup( text );
 }
 
 /*
@@ -6039,7 +6064,7 @@ char *fread_string( FILE *fp )
                 }
                 else
                 {
-                    return str_dup( top_string + sizeof(char *) );
+                    return fread_string_dup( top_string + sizeof(char *) );
                 }
             }
         }
@@ -6144,7 +6169,7 @@ char *fread_string_eol( FILE *fp )
 		}
                 else
                 {
-                    return str_dup( top_string + sizeof(char *) );
+                    return fread_string_dup( top_string + sizeof(char *) );
                 }
             }
         }

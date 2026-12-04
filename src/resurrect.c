@@ -475,6 +475,8 @@ void do_accept( CHAR_DATA *ch, char *argument )
             obj_from_char( obj );
             adjust_coin_balance( ch, obj->value[0], obj->value[1] );
             extract_obj( obj );
+            /* Gone: the loop below read it again (review, Dec 4, 2026). */
+            moved[i] = NULL;
         }
         else
             kept++;
@@ -489,7 +491,7 @@ void do_accept( CHAR_DATA *ch, char *argument )
     for ( i = 0; i < given && kept > 0; i++ )
     {
         obj = moved[i];
-        if ( obj->item_type == ITEM_MONEY && obj->carried_by == ch )
+        if ( obj != NULL && obj->item_type == ITEM_MONEY && obj->carried_by == ch )
         {
             obj_from_char( obj );
             obj_to_room( obj, to );

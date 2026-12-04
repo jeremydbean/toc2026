@@ -2355,9 +2355,18 @@ void do_open( CHAR_DATA *ch, char *argument )
             /* A bottle filled before Hyrule refused the spell (review,
                2026-11-10) let a guardian loose anywhere, and after the
                next reset there were two. Hyrule takes its own back. */
-            if ( hyrule_native_vnum( pMobIndex->vnum ) )
+            /* So does a wanderer or the herald, one of a kind each,
+               bottled before the trap refused them (review, Dec 4,
+               2026): the one in the world stays the only one. */
+            if ( hyrule_native_vnum( pMobIndex->vnum )
+            ||   pMobIndex->vnum == MOB_VNUM_TREASURE_GOBLIN
+            ||   pMobIndex->vnum == MOB_VNUM_CARTOGRAPHER
+            ||   pMobIndex->vnum == MOB_VNUM_BLACK_MARKET
+            ||   pMobIndex->vnum == MOB_VNUM_DUNGEON_HERALD )
             {
-                act( "The essence in $p slips free and is gone, back to Hyrule.",
+                act( hyrule_native_vnum( pMobIndex->vnum )
+                     ? "The essence in $p slips free and is gone, back to Hyrule."
+                     : "The essence in $p slips free and is gone.",
                      ch, obj, NULL, TO_CHAR );
                 act( "Something slips out of $p and is gone.", ch, obj, NULL, TO_ROOM );
                 extract_obj( obj );
@@ -4673,6 +4682,20 @@ void do_enter( CHAR_DATA *ch, char *argument )
    if ( jail_refuses( ch ) )
      return;
 
+   /* Nor a fight, a body that cannot stand, or a bladestorm: a portal
+      was the way out of each that walking and recall refuse (review,
+      Dec 4, 2026). */
+   if ( ch->fighting != NULL )
+   {
+     send_to_char("You are too busy fighting to step through anything.\n\r",ch);
+     return;
+   }
+   if ( ch->position < POS_STANDING || bladestorm_holds( ch ) )
+   {
+     send_to_char("You cannot get there from here just now.\n\r",ch);
+     return;
+   }
+
    if ( ( obj = get_obj_here( ch, arg ) ) == NULL )
    {
      send_to_char("You do not see that here.\n\r",ch);
@@ -4797,6 +4820,9 @@ void do_enter( CHAR_DATA *ch, char *argument )
      /* Hyrule's owl meets whoever comes out of a dungeon they have won. */
      ROOM_INDEX_DATA *left = ch->in_room;
 
+     /* The mount stays on this side: the rider comes down, or it stayed
+        "ridden" and stuck where it stood (review, Dec 4, 2026). */
+     release_mount( ch );
      char_from_room( ch );
      char_to_room( ch, to_room );
      act("$n materializes out of nowhere.",ch,NULL,NULL,TO_ROOM);

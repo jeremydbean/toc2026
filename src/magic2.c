@@ -858,6 +858,7 @@ void do_mindblast( CHAR_DATA *ch, char *argument )
 {
     char arg[MAX_INPUT_LENGTH];
     CHAR_DATA *vch;
+    ROOM_INDEX_DATA *room;
     bool found = false;
     LIST_ITERATOR iter;
     int chance;
@@ -911,6 +912,7 @@ void do_mindblast( CHAR_DATA *ch, char *argument )
 		 return;
 
     level = ch->level;
+    room = ch->in_room;
 
     FOR_EACH_CHARACTER( iter, vch )
     {
@@ -921,7 +923,7 @@ void do_mindblast( CHAR_DATA *ch, char *argument )
         if ( IS_AFFECTED2(vch, AFF2_GHOST ) )
             continue;
 
-	if ( vch->in_room == ch->in_room )
+	if ( vch->in_room == room )
 	{
 	if ( vch != ch && !is_safe_spell(ch,vch,true) )
 	{
@@ -934,11 +936,19 @@ void do_mindblast( CHAR_DATA *ch, char *argument )
 	 act("Blood oozes from $N's ears.",ch,NULL,vch,TO_CHAR);
 	 damage( ch, vch, dam, gsn_mindblast, DAM_MENTAL );
 	 found = true;
+	 /* The psionic killed or moved by a blow (a reflection, a damage
+	    shield): the blast and the rest of this end here, its room
+	    gone (review, Dec 4, 2026). */
+	 if ( gone_after_blow( ch, room ) )
+	 {
+	     WAIT_STATE(ch,skill_table[gsn_mindblast].beats);
+	     return;
+	 }
         }
 	 continue;
 	}
 
-	if ( vch->in_room->area == ch->in_room->area )
+	if ( vch->in_room->area == room->area )
 	 send_to_char( "A wave of vertigo hits you, then slowly passes.\n\r", vch );
     }
 
@@ -3810,6 +3820,15 @@ void spell_vengence( int sn, int level, CHAR_DATA *ch, void *vo )
     if(victim == NULL)
       return;
 
+    /* Only a player pays Farslayer's price: a mobile reading it (a
+       charmie ordered to, a switched body) killed anywhere in the world
+       for nothing (review, Dec 4, 2026). */
+    if ( IS_NPC(ch) )
+    {
+      send_to_char("Farslayer answers no mobile's call.\n\r",ch);
+      return;
+    }
+
     if(victim == ch)
     {
       send_to_char("You can not kills yourself with Farslayer.\n\r",ch);
@@ -4992,9 +5011,17 @@ void spell_meteor_swarm( int sn, int level, CHAR_DATA *ch, void *vo )
              count3--;
              if ( gone_after_blow( gch, struck_in ) )
                break;
+             /* The caster gone with the blow (a reflection, a damage
+                shield): no more meteors (review, Dec 4, 2026). */
+             if ( gone_after_blow( ch, struck_in ) )
+               return;
            }
 
            if (count3 < 1)
+             break;
+
+           /* The next in the room may have gone with the meteors. */
+           if ( gch_next != NULL && !still_in_room( gch_next, struck_in ) )
              break;
 
            count2 = 0;

@@ -3797,6 +3797,7 @@ bool    is_protected_npc        ( CHAR_DATA *victim );
 const char *class_race_refusal  ( int iClass, int race );
 void    spill_corpse            ( OBJ_DATA *corpse );
 bool    gone_after_blow         ( CHAR_DATA *ch, ROOM_INDEX_DATA *room );
+bool    still_in_room           ( const CHAR_DATA *who, const ROOM_INDEX_DATA *room );
 void    record_player_kill      ( CHAR_DATA *ch, CHAR_DATA *victim );
 #define TRAVEL_GATE    0   /* gate, earth travel */
 #define TRAVEL_PORTAL  1   /* the portal spell */
@@ -4107,6 +4108,7 @@ void    watch_log       ( CHAR_DATA *ch, const char *fmt, ... );
 bool    room_hides_from_log ( ROOM_INDEX_DATA *room );
 bool    save_notes      ( void );
 void    note_unpost     ( NOTE_DATA *pnote );
+void    note_discard    ( CHAR_DATA *ch );
 /* A note's place is (date_stamp, seq); a cursor's seq of NOTE_SEQ_ALL,
    from a player file saved before seq, reads everything at its stamp. */
 #define NOTE_SEQ_ALL    LONG_MAX
@@ -4615,6 +4617,7 @@ int     get_trust       ( const CHAR_DATA *ch );
 bool    is_staff        ( const CHAR_DATA *ch );
 int     staff_trust     ( const CHAR_DATA *ch );
 bool    rank_protects   ( CHAR_DATA *ch, CHAR_DATA *victim );
+bool    victim_outranks ( CHAR_DATA *ch, CHAR_DATA *victim );  /* act_wiz.c */
 bool    flags_from_argument ( const char *argument, int current, int *result );
 
 /*

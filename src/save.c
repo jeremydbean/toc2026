@@ -2605,8 +2605,11 @@ void player_archive_dormant( void )
     closedir( dir );
     if ( moved > 0 )
     {
-        durable_dir_sync( PLAYER_DIR );
+        /* The archive's new entries reach the disk before player/'s
+           removals do: the other order left a window where a crash kept
+           neither name (review, Dec 4, 2026). */
         durable_dir_sync( PLAYER_ARCHIVE_DIR );
+        durable_dir_sync( PLAYER_DIR );
     }
     if ( moved + failed > 0 )
     {
@@ -3911,6 +3914,72 @@ static void discard_stash_list( OBJ_DATA *list )
 }
 
 /*
+ * The #STASH section's objects, read under a trap: a value the dry run
+ * passed and the reader cannot take (a string past the string space)
+ * refuses this restore, never ends the game from a staff command (review,
+ * Dec 4, 2026), as read_objects_aside does. Its own function so the trap's
+ * frame holds nothing of the section scan (-Wclobbered). False if the
+ * section did not read cleanly.
+ */
+static bool snapshot_read_stash_objects( CHAR_DATA *ch, FILE *fp )
+{
+    volatile bool clean = true;
+    jmp_buf trap;
+    jmp_buf *player_trap = fread_player_trap;
+    jmp_buf *aside_trap = fread_aside_trap;
+
+    fread_obj_unfinished = NULL;
+    fread_player_trap = NULL;
+    if ( setjmp( trap ) != 0 )
+    {
+        clean = false;
+        fread_obj_release_unfinished();
+        goto read_done;
+    }
+    fread_aside_trap = &trap;
+
+    for ( ; ; )
+    {
+        char letter;
+        char *word;
+
+        if ( feof( fp ) )
+        {
+            clean = false;
+            break;
+        }
+        letter = fread_letter( fp );
+        if ( letter == '*' )
+        {
+            fread_to_eol( fp );
+            continue;
+        }
+        if ( letter != '#' )
+        {
+            bug( "stash_restore_from_file: # not found.", 0 );
+            clean = false;
+            break;
+        }
+
+        word = fread_word( fp );
+        if      ( !str_cmp( word, "O"      ) ) fread_obj( ch, fp );
+        else if ( !str_cmp( word, "OBJECT" ) ) fread_obj( ch, fp );
+        else if ( !str_cmp( word, "END"    ) ) break;
+        else
+        {
+            bug( "stash_restore_from_file: bad section.", 0 );
+            clean = false;
+            break;
+        }
+    }
+
+read_done:
+    fread_aside_trap = aside_trap;
+    fread_player_trap = player_trap;
+    return clean;
+}
+
+/*
  * Put the stash a saved file holds into a character's stash, and change
  * nothing else about them. PRESTORE <player> <n> STASH uses it on a
  * snapshot: a death snapshot is taken before the dead character is
@@ -3945,7 +4014,7 @@ int snapshot_read_stash( CHAR_DATA *ch, const char *path,
     long section;
     sh_int live_version;
     bool found = false;
-    bool clean = true;
+    bool clean;
     OBJ_DATA *live_stash;
     OBJ_DATA *restored;
     OBJ_DATA *obj;
@@ -4023,42 +4092,7 @@ int snapshot_read_stash( CHAR_DATA *ch, const char *path,
     live_stash = ch->pcdata->stash;
     ch->pcdata->stash = NULL;
     fread_to_stash = true;
-
-    for ( ; ; )
-    {
-        char letter;
-        char *word;
-
-        if ( feof( fp ) )
-        {
-            clean = false;
-            break;
-        }
-        letter = fread_letter( fp );
-        if ( letter == '*' )
-        {
-            fread_to_eol( fp );
-            continue;
-        }
-        if ( letter != '#' )
-        {
-            bug( "stash_restore_from_file: # not found.", 0 );
-            clean = false;
-            break;
-        }
-
-        word = fread_word( fp );
-        if      ( !str_cmp( word, "O"      ) ) fread_obj( ch, fp );
-        else if ( !str_cmp( word, "OBJECT" ) ) fread_obj( ch, fp );
-        else if ( !str_cmp( word, "END"    ) ) break;
-        else
-        {
-            bug( "stash_restore_from_file: bad section.", 0 );
-            clean = false;
-            break;
-        }
-    }
-
+    clean = snapshot_read_stash_objects( ch, fp );
     fread_to_stash = false;
     ch->version = live_version;
     fclose( fp );
@@ -5841,13 +5875,15 @@ void fread_pet( CHAR_DATA *ch, FILE *fp )
     	    KEY( "Sex",		pet->sex,		(sh_int)(fread_number(fp)));
 	    KEYS( "ShD",		pet->short_descr );
     	    break;
+    	}
 
+	/* After the switch: inside it, behind case 'S''s break, this never
+	   ran, so an unknown key's values were read as the next keys
+	   (review, Dec 4, 2026). */
     	if ( !fMatch )
     	{
     	    bug("Fread_pet: no match.",0);
     	    fread_to_eol(fp);
-    	}
-
     	}
     }
 
@@ -6196,12 +6232,20 @@ void fread_obj( CHAR_DATA *ch, FILE *fp )
 		    if (make_new)
 		    {
 			int wear;
+			/* Read before the old copy is freed, and the nest
+			   slot moved to the new one: its contents, read next,
+			   went into freed memory (review, Dec 4, 2026). */
+			OBJ_INDEX_DATA *pIndex = obj->pIndexData;
+			OBJ_DATA *old = obj;
 
 			wear = obj->wear_loc;
 			extract_obj(obj);
 
-			obj = create_object(obj->pIndexData,0);
+			obj = create_object(pIndex,0);
 			obj->wear_loc = (sh_int)(wear);
+			if ( fNest && iNest >= 0 && iNest < MAX_NEST
+			&&   rgObjNest[iNest] == old )
+			    rgObjNest[iNest] = obj;
 		    }
                     /* A nested object whose container did not load (a
                        vanished vnum) is kept loose rather than lost. */
@@ -6372,7 +6416,9 @@ void fread_obj( CHAR_DATA *ch, FILE *fp )
 		obj->value[1]	= fread_number( fp );
 		obj->value[2]	= fread_number( fp );
 		obj->value[3]	= fread_number( fp );
-		if (obj->item_type == ITEM_WEAPON && obj->value[0] == 0)
+		/* A Vnum may not have come first, or matched nothing. */
+		if (obj->item_type == ITEM_WEAPON && obj->value[0] == 0
+		&&  obj->pIndexData != NULL)
 		   obj->value[0] = obj->pIndexData->value[0];
 		fMatch		= true;
 		break;

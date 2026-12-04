@@ -1831,6 +1831,9 @@ void affect_to_char( CHAR_DATA *ch, AFFECT_DATA *paf )
     paf_new->duration       =  paf->duration;
     paf_new->bitvector      =  paf->bitvector;
     paf_new->bitvector2     =  paf->bitvector2;
+    /* The caster's level too: dispel and cancellation read it, and every
+       affect given this way had level 0 (review, Dec 4, 2026). */
+    paf_new->level          =  paf->level;
     if ((paf_new->bitvector != 0) && (paf_new->bitvector2 != 0)) {
       snprintf(buf, sizeof(buf), "Trying to add: %s AND %s as bitvectors to %s\n\r",
                affect_bit_name(paf_new->bitvector),
@@ -1839,6 +1842,7 @@ void affect_to_char( CHAR_DATA *ch, AFFECT_DATA *paf )
       log_string(buf);
       send_to_char("Something went wrong, it got logged, report to wiz\n\r",ch);
       send_to_char("So we know we have to debug.\n\r",ch);
+      free_affect( paf_new );   /* refused: not leaked */
       return;
     }
     paf_new->next       = ch->affected;
@@ -1862,12 +1866,16 @@ void affect_to_obj(OBJ_DATA *obj, AFFECT_DATA *paf)
     paf_new->duration       =  paf->duration;
     paf_new->bitvector      =  paf->bitvector;
     paf_new->bitvector2     =  paf->bitvector2;
+    /* The caster's level too: dispel and cancellation read it, and every
+       affect given this way had level 0 (review, Dec 4, 2026). */
+    paf_new->level          =  paf->level;
     if ((paf_new->bitvector != 0) && (paf_new->bitvector2 != 0)) {
       snprintf(buf, sizeof(buf), "Trying to add: %s AND %s as bitvectors to object %s\n\r",
                affect_bit_name(paf_new->bitvector),
                affect_bit_name(paf_new->bitvector2),
                obj->name);
       log_string(buf);
+      free_affect( paf_new );   /* refused: not leaked */
       return;
     }
     paf_new->next       = obj->affected;

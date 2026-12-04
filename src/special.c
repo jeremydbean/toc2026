@@ -2879,13 +2879,20 @@ bool spec_castle_guard_agg( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *ar
  
     if (my_castle == -1)
 	return false;
+
+    /* A sleeping, charmed or already-fighting guard does not cry the
+       alarm and charge, nor at somebody it cannot see (review, Dec 4,
+       2026): it struck from its sleep and through invisibility. */
+    if ( mob->in_room == NULL || !IS_AWAKE(mob) || mob->fighting != NULL
+    ||   IS_AFFECTED(mob, AFF_CHARM) )
+	return false;
  
     for ( victim = mob->in_room->people; victim != NULL; victim = v_next )
     {
 	v_next = victim->next_in_room;
  
 	if ( !IS_NPC(victim) && victim->pcdata->castle != my_castle
-	&& !IS_IMMORTAL(victim) )
+	&& !IS_IMMORTAL(victim) && can_see( mob, victim ) )
 	    break;
     }
  

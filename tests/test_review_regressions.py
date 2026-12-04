@@ -125,7 +125,7 @@ class SourceTests(unittest.TestCase):
 
     def test_victim_outranks_is_rank_protects(self) -> None:
         wiz = (ROOT / "src" / "act_wiz.c").read_text(encoding="latin-1")
-        body = function_body(wiz, "static bool victim_outranks(")
+        body = function_body(wiz, "bool victim_outranks(")
         self.assertIn("return rank_protects( ch, who );", body)
         self.assertNotIn(">", body.replace("->", ""))
 

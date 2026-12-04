@@ -3692,7 +3692,9 @@ void do_consider( CHAR_DATA *ch, char *argument )
        so a CONSIDER in the Temple answered "Not in the temple my dear."
        and then "Don't even think about it." (play journal, 2026-10-24).
        A player is still is_safe's to answer, and it says why. */
-    if ( IS_NPC(victim) ? is_protected_npc( victim )
+    /* The treasure goblin is protected from the bottle and the rite, not
+       from a fight: he is still rated. */
+    if ( IS_NPC(victim) ? is_protected_npc( victim ) && !is_treasure_goblin( victim )
                         : ( victim != ch && is_safe( ch, victim ) ) )
     {
 	if ( IS_NPC(victim) )

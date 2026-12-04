@@ -32,6 +32,7 @@
  * and what is written is what lay there (corpse_registry_flush_all).
  ***************************************************************************/
 
+#include <ctype.h>
 #include <dirent.h>
 #include <errno.h>
 #include <stdio.h>
@@ -621,7 +622,9 @@ void corpse_registry_touched( OBJ_DATA *corpse, const char *why )
 void corpse_registry_moved( OBJ_DATA *corpse )
 {
     CORPSE_TRACK *t;
-    char owner[16];
+    /* Sized like any argument: a lootable corpse's first keyword is not
+       bounded by a player's name (review, Dec 4, 2026). */
+    char owner[MAX_INPUT_LENGTH];
     char buf[MAX_STRING_LENGTH];
     int i;
 
@@ -1797,6 +1800,17 @@ bool corpse_record_path( const char *owner, const char *id, char *path, size_t s
     int i;
 
     *live = false;
+    /* The id and the owner name a file under the corpse directories: only
+       letters and digits, so neither can climb out of them (review,
+       Dec 4, 2026). An id is c and hex digits (corpse_new_id). */
+    if ( idlen == 0 || idlen > 32 || owner[0] == '\0' )
+        return false;
+    for ( i = 0; id[i] != '\0'; i++ )
+        if ( !isalnum( (unsigned char) id[i] ) )
+            return false;
+    for ( i = 0; owner[i] != '\0'; i++ )
+        if ( !isalpha( (unsigned char) owner[i] ) )
+            return false;
     for ( i = 0; i < track_count; i++ )
         if ( !str_cmp( tracks[i].rec.id, id ) && !str_cmp( tracks[i].rec.owner, owner ) )
             *live = true;

@@ -4822,6 +4822,15 @@ void do_recite( CHAR_DATA *ch, char *argument )
           || scroll->value[3] == farslay_sn );
     added_holylight = false;
 
+    /* Farslay is a player's own vengeance, and its price theirs: a
+       mobile or a charmed one ordered to read it is refused before the
+       scroll is spent (review, Dec 4, 2026). */
+    if ( farslay_scroll && ( IS_NPC(ch) || IS_AFFECTED(ch, AFF_CHARM) ) )
+    {
+	send_to_char( "The words of the Farslay scroll will not come to you.\n\r", ch );
+	return;
+    }
+
     obj = NULL;
     if ( farslay_scroll && arg2[0] == '\0' )
     {
@@ -4993,6 +5002,7 @@ void do_brandish( CHAR_DATA *ch, char *argument )
     CHAR_DATA *vch;
     CHAR_DATA *vch_next;
     OBJ_DATA *staff;
+    ROOM_INDEX_DATA *room;
     int sn;
     int chance;
 
@@ -5029,6 +5039,7 @@ void do_brandish( CHAR_DATA *ch, char *argument )
 
     WAIT_STATE( ch, 2 * PULSE_VIOLENCE );
 
+    room = ch->in_room;
     if ( staff->value[2] > 0 )
     {
 	act( "$n brandishes $p.", ch, staff, NULL, TO_ROOM );
@@ -5078,8 +5089,25 @@ void do_brandish( CHAR_DATA *ch, char *argument )
 	    }
 
 	    obj_cast_spell( staff->value[3], staff->value[0], ch, vch, NULL );
-	    if ( ch->in_room == NULL ) return;  /* ch died (e.g. spell reflect) */
+	    /* ch died or was moved (a reflection, a teleport), or the staff
+	       is no longer in hand (burnt, shattered, disarmed): stop before
+	       reading it or the room again (review, Dec 4, 2026). The next
+	       in the room may have gone with the blow too. */
+	    if ( gone_after_blow( ch, room ) )
+		return;
+	    if ( get_eq_char( ch, WEAR_HOLD ) != staff )
+		return;
 	    check_improve(ch,gsn_staves,true,2);
+	    if ( vch_next != NULL )
+	    {
+		CHAR_DATA *here;
+
+		for ( here = room->people; here != NULL; here = here->next_in_room )
+		    if ( here == vch_next )
+			break;
+		if ( here == NULL )
+		    vch_next = NULL;
+	    }
 	}
     }
 
@@ -5100,6 +5128,7 @@ void do_zap( CHAR_DATA *ch, char *argument )
     CHAR_DATA *victim;
     OBJ_DATA *wand;
     OBJ_DATA *obj;
+    ROOM_INDEX_DATA *room;
 
     one_argument( argument, arg );
     if ( arg[0] == '\0' && ch->fighting == NULL )
@@ -5126,6 +5155,7 @@ void do_zap( CHAR_DATA *ch, char *argument )
 	return;
 
     obj = NULL;
+    victim = NULL;
     if ( arg[0] == '\0' )
     {
 	if ( ch->fighting != NULL )
@@ -5148,6 +5178,14 @@ void do_zap( CHAR_DATA *ch, char *argument )
 	}
     }
 
+    /* A wand turned on itself would be freed by the spell it is casting
+       (review, Dec 4, 2026). */
+    if ( obj == wand )
+    {
+	send_to_char( "You cannot zap a wand with itself.\n\r", ch );
+	return;
+    }
+
     /* Refused from a Divine Refuge before the lag or a charge
        (abilities_hero.c). */
     if ( hero_item_spell_refuses( ch, wand ) )
@@ -5155,6 +5193,7 @@ void do_zap( CHAR_DATA *ch, char *argument )
 
     WAIT_STATE( ch, 2 * PULSE_VIOLENCE );
 
+    room = ch->in_room;
     if ( wand->value[2] > 0 )
     {
 	if ( victim != NULL )
@@ -5181,7 +5220,12 @@ void do_zap( CHAR_DATA *ch, char *argument )
 	else
 	{
 	    obj_cast_spell( wand->value[3], wand->value[0], ch, victim, obj );
-	    if ( ch->in_room == NULL ) return;  /* ch died (e.g. spell reflect) */
+	    /* ch died or was moved, or the wand left the hand (burnt,
+	       shattered, disarmed): nothing more of it is read. */
+	    if ( gone_after_blow( ch, room ) )
+		return;
+	    if ( get_eq_char( ch, WEAR_HOLD ) != wand )
+		return;
 	    check_improve(ch,gsn_wands,true,2);
 	    /* Hyrule's Rod, with the Magic Book: the blast bursts into flame. */
 	    hyrule_after_zap( ch, victim, wand );
@@ -5247,6 +5291,20 @@ void do_steal( CHAR_DATA *ch, char *argument )
     if (is_safe(ch,victim))
 	return;
 
+    /* A charmie or a pet ordered to steal never failed its roll, and one
+       stolen from was robbing its master (review, Dec 4, 2026). */
+    if ( IS_AFFECTED(ch, AFF_CHARM) || ( IS_NPC(ch) && IS_SET(ch->act, ACT_PET) ) )
+    {
+	send_to_char( "You are in no state to steal from anybody.\n\r", ch );
+	return;
+    }
+    if ( IS_NPC(victim)
+    &&   ( IS_AFFECTED(victim, AFF_CHARM) || IS_SET(victim->act, ACT_PET) ) )
+    {
+	act( "$N's things are $S master's; leave them be.", ch, NULL, victim, TO_CHAR );
+	return;
+    }
+
     /* Hyrule's keys and treasure are won, not lifted: a guardian's key
        stolen opened its treasure door and chest with the guardian alive
        (audit, 2026-11-10). A refusal, before the roll, costing nothing. */
@@ -5281,8 +5339,9 @@ void do_steal( CHAR_DATA *ch, char *argument )
 
     if ( ch->level + 5 < victim->level
     ||   victim->position == POS_FIGHTING
-    || ( !IS_NPC(ch) && ( chance <= 0                 /* untrained: no luck */
-                      || skill_roll_missed( ch, percent > chance ) ) ) )
+    /* A mobile's roll counts too: behind !IS_NPC(ch) it never failed. */
+    ||   chance <= 0                                   /* untrained: no luck */
+    ||   skill_roll_missed( ch, percent > chance ) )
     {
 	/* A victim too far above you is never a matter of luck: say so,
 	   rather than a fumble that invites another try. The attempt still
@@ -6114,9 +6173,18 @@ void do_bounce( OBJ_DATA *obj )
 
                     FOR_EACH_CHARACTER( iter, victim )
                     {
+                        /* Not into a dungeon run (its floor is freed with
+                           the run), a pet's or a charmie's pack (a
+                           master's), or a protected mobile's -- a
+                           shopkeeper sells it, a wanderer carries it out
+                           of reach (review, Dec 4, 2026). */
                         if ( IS_NPC(victim)
                         &&   victim->in_room != NULL
-                        &&   (pMobIndex == victim->pIndexData ) )
+                        &&   (pMobIndex == victim->pIndexData )
+                        &&   !dungeon_creature( victim )
+                        &&   !IS_SET(victim->act, ACT_PET)
+                        &&   !IS_AFFECTED(victim, AFF_CHARM)
+                        &&   !is_protected_npc( victim ) )
                         {
                             found = true;
                             break;
@@ -6139,11 +6207,10 @@ void do_bounce( OBJ_DATA *obj )
 	   }
 	   else
 	   {
-		   int fb_try; ROOM_INDEX_DATA *fb_room = NULL;
-		   for (fb_try = 0; fb_try < 200; fb_try++) {
-			   fb_room = random_room_index( );
-			   if (fb_room != NULL) break;
-		   }
+		   /* random_scatter_room: never a private, staff or pocket
+		      room, as random_room_index could give (review, Dec 4,
+		      2026). */
+		   ROOM_INDEX_DATA *fb_room = random_scatter_room( NULL );
 		   if (fb_room == NULL) fb_room = get_room_index(ROOM_VNUM_TEMPLE);
 		   if (obj->carried_by != NULL) obj_from_char(obj);
 		   else if (obj->in_obj != NULL) obj_from_obj(obj);
@@ -6154,17 +6221,10 @@ void do_bounce( OBJ_DATA *obj )
 	 }
     else
 	 {
-	  {
-		int attempts;
-		for ( attempts = 0; attempts < 200; attempts++ )
-		{
-		    pRoomIndex = random_room_index( );
-		    if ( pRoomIndex != NULL )
-			break;
-		}
-		if ( pRoomIndex == NULL )
-		    pRoomIndex = get_room_index( ROOM_VNUM_TEMPLE );
-	  }
+	  /* As above: random_scatter_room's rooms only. */
+	  pRoomIndex = random_scatter_room( NULL );
+	  if ( pRoomIndex == NULL )
+	      pRoomIndex = get_room_index( ROOM_VNUM_TEMPLE );
 
 		if( obj->in_obj != NULL )
 		{

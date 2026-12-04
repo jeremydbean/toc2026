@@ -2858,7 +2858,12 @@ bool is_protected_npc( CHAR_DATA *victim )
         || is_oracle_mob(victim)
         || is_hyrule_bystander(victim)
         || is_training_dummy(victim)
-        || is_divinely_warded(victim);
+        || is_divinely_warded(victim)
+        /* The wanderers -- the dealer, the goblin, the cartographer --
+           and the dungeon's herald: each one of a kind, bottled or struck
+           from across the world they were gone (review, Dec 4, 2026). */
+        || is_unfindable_mob(victim)
+        || dungeon_herald_mob(victim);
 }
 
 /*
@@ -2942,6 +2947,21 @@ bool gone_after_blow( CHAR_DATA *ch, ROOM_INDEX_DATA *room )
 {
     return ch->in_room == NULL || ch->in_room != room
         || ch->position == POS_DEAD;
+}
+
+/* Whether who is still among room's people. Only the pointer is
+   compared, so a saved next-in-room an area blow may have extracted can
+   be checked before it is followed (review, Dec 4, 2026). */
+bool still_in_room( const CHAR_DATA *who, const ROOM_INDEX_DATA *room )
+{
+    const CHAR_DATA *here;
+
+    if ( who == NULL || room == NULL )
+        return false;
+    for ( here = room->people; here != NULL; here = here->next_in_room )
+        if ( here == who )
+            return true;
+    return false;
 }
 
 bool is_safe_spell(CHAR_DATA *ch, CHAR_DATA *victim, bool area )
@@ -7011,6 +7031,10 @@ void do_shoot( CHAR_DATA *ch, char *argument )
       damage( ch, victim, dice(2,4), gsn_archery, DAM_PIERCE );
       if ( gone_after_blow( victim, target_room ) )
           return;
+      /* The archer killed by the blow's answer (a damage shield) is not
+         read again (review, Dec 4, 2026). */
+      if ( gone_after_blow( ch, was_in_room ) )
+          return;
       if ( ch->fighting == victim )
           stop_fighting( ch, false );
       if ( victim->fighting == ch )
@@ -7151,6 +7175,7 @@ void do_crane_dance( CHAR_DATA *ch, char *argument )
     char arg[MAX_INPUT_LENGTH];
     CHAR_DATA *vch;
     OBJ_DATA *obj;
+    ROOM_INDEX_DATA *room;
     bool hit = false;
     int dam = 0;
     LIST_ITERATOR iter;
@@ -7198,6 +7223,7 @@ void do_crane_dance( CHAR_DATA *ch, char *argument )
     act( "$n begins a deadly dance.",ch,NULL
 	  ,NULL, TO_ROOM );
 
+    room = ch->in_room;
     FOR_EACH_CHARACTER( iter, vch )
     {
 
@@ -7207,7 +7233,7 @@ void do_crane_dance( CHAR_DATA *ch, char *argument )
 	if( skill_roll_missed( ch, number_percent () > get_skill(ch, gsn_crane_dance) - 1 ) )
 	  continue;
 
-	if( vch->in_room == ch->in_room )
+	if( vch->in_room == room )
 	{
 	  if( vch != ch && !is_safe_spell(ch,vch,true) )
 	  {
@@ -7225,11 +7251,19 @@ void do_crane_dance( CHAR_DATA *ch, char *argument )
 
             act( "You are mesmerized by $n's grace, then the strike hits.",ch,NULL,vch, TO_VICT );
             damage( ch, vch, dam, gsn_crane_dance, DAM_BASH );
+            /* The dancer killed or moved by a blow (a damage shield):
+               the dance and its cost end here, its room gone (review,
+               Dec 4, 2026). */
+            if ( gone_after_blow( ch, room ) )
+            {
+              WAIT_STATE( ch, skill_table[gsn_crane_dance].beats );
+              return;
+            }
           }
           continue;
         }
 
-        if( vch->in_room->area == ch->in_room->area )
+        if( vch->in_room->area == room->area )
         send_to_char("You hear the cries of a thousand cranes as they take flight.\n\r",vch);
     }
 

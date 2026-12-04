@@ -1140,6 +1140,11 @@ void game_loop_unix( int control )
 
 	if ( select( maxdesc+1, &in_set, &out_set, &exc_set, &null_time ) < 0 )
 	{
+	    /* A signal (a debugger, a child's SIGCHLD) is no reason to end
+	       the game: the sets are rebuilt next pulse (review, Dec 4,
+	       2026). */
+	    if ( errno == EINTR )
+		continue;
 	    perror( "Game_loop: select: poll" );
 	    exit( 1 );
 	}
@@ -2645,8 +2650,12 @@ bool process_output( DESCRIPTOR_DATA *d, bool fPrompt )
             buf[2] = UPPER(buf[2]);
             blen = (int)strlen(buf);
 
-            /* Expand buffer if needed before shifting */
-            while ( d->outtop + blen >= d->outsize )
+            /* Expand buffer if needed before shifting -- but never past
+               32000, as write_to_buffer: alloc_mem's largest block is
+               32704, and a full buffer doubled to 64000 and aborted the
+               game (review, Dec 4, 2026). A buffer that full sends the
+               battle prompt straight out, ahead of what is queued. */
+            while ( d->outtop + blen >= d->outsize && d->outsize < 32000 )
             {
                 char *outbuf = alloc_mem( 2 * d->outsize );
                 strncpy( outbuf, d->outbuf, (size_t)d->outtop );
@@ -2654,11 +2663,22 @@ bool process_output( DESCRIPTOR_DATA *d, bool fPrompt )
                 d->outbuf  = outbuf;
                 d->outsize *= 2;
             }
-            /* Shift existing content right, insert battle prompt at front */
-            memmove( d->outbuf + blen, d->outbuf, (size_t)d->outtop );
-            memcpy( d->outbuf, buf, (size_t)blen );
-            d->outtop += blen;
-            d->outbuf[d->outtop] = '\0';
+            if ( d->outtop + blen >= d->outsize )
+            {
+                if ( !write_to_descriptor( d, buf, blen ) )
+                {
+                    d->outtop = 0;
+                    return FALSE;
+                }
+            }
+            else
+            {
+                /* Shift existing content right, insert battle prompt at front */
+                memmove( d->outbuf + blen, d->outbuf, (size_t)d->outtop );
+                memcpy( d->outbuf, buf, (size_t)blen );
+                d->outtop += blen;
+                d->outbuf[d->outtop] = '\0';
+            }
         }
 
 
@@ -3892,6 +3912,19 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	write_to_buffer( d, "\n\r", 2 );
 #endif
 
+	/* A lockout that began while this connection sat at the prompt
+	   holds here too: connections opened before it each had a guess
+	   left (review, Dec 4, 2026). */
+	if ( login_lock_remaining( d ) > 0 )
+	{
+	    char lock_buf[MAX_STRING_LENGTH];
+
+	    login_lock_refusal( d, lock_buf, sizeof(lock_buf) );
+	    write_to_buffer( d, lock_buf, 0 );
+	    close_socket( d );
+	    return;
+	}
+
 	if ( !password_matches( argument, ch->pcdata->pwd ) )
 	{
 	    login_wrong_password( d, ch );
@@ -5015,6 +5048,15 @@ void show_string(struct descriptor_data *d, char *input)
 
     for (scan = buffer; ; scan++, d->showstr_point++)
     {
+	/* A page longer than the buffer goes out in pieces: showstr_head
+	   holds up to twice what buffer does, and a page with no line
+	   breaks (or LINES 0) ran off its end (review, Dec 4, 2026). */
+	if ( scan >= buffer + sizeof(buffer) - 1 )
+	{
+	    *scan = '\0';
+	    write_to_buffer( d, buffer, strlen_to_int( buffer ) );
+	    scan = buffer;
+	}
 	if (((*scan = *d->showstr_point) == '\n' || *scan == '\r')
 	    && (toggle = -toggle) < 0)
 	    lines++;
@@ -5225,6 +5267,14 @@ void act_new( const DString *format, CHAR_DATA *ch, const void *arg1,
                 continue;
             }
             ++str;
+            /* A '$' that ends the text (a PMOTE or an AFK message ending
+               in one) is a plain '$': the ++str after the switch stepped
+               past the end into the heap (review, Dec 4, 2026). */
+            if ( *str == '\0' )
+            {
+                dstring_append_char( &buf, '$' );
+                break;
+            }
 
             switch ( *str )
             {

@@ -74,8 +74,13 @@ class GuardSourceTests(unittest.TestCase):
         self.assertIn("d->guard_mssp = TRUE;", mssp)
         guard = (ROOT / "src" / "connguard.c").read_text(encoding="latin-1")
         closed = guard.split("void conn_guard_closed( DESCRIPTOR_DATA *d )", 1)[1].split("\n}\n", 1)[0]
-        for flag in ("guard_named", "guard_idle_closed", "guard_mssp", "guard_proxied"):
+        for flag in ("guard_named", "guard_idle_closed", "guard_proxied"):
             self.assertIn(f"d->{flag}", closed)
+        # An MSSP poll, through guard_mssp_free: only so many a window, and
+        # only one that typed nothing (review, Dec 4, 2026).
+        self.assertIn("guard_mssp_free( d )", closed)
+        free = guard.split("static bool guard_mssp_free( DESCRIPTOR_DATA *d )", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("d->guard_mssp", free)
         # Both password prompts mark a connection as having got somewhere.
         self.assertEqual(comm.count("d->guard_named = TRUE;"), 2)
 

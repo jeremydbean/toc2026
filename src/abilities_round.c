@@ -113,9 +113,10 @@ void affect_to_char_rounds( CHAR_DATA *ch, AFFECT_DATA *paf, int rounds )
     AFFECT_DATA *before = ch->affected;
 
     affect_to_char( ch, paf );
-    /* affect_to_char puts the new affect first, or refuses it. It does not
-       copy the level; a round effect keeps its caster's (review,
-       2026-12-01). */
+    /* affect_to_char puts the new affect first, or refuses it. It now
+       copies the level as well (review, Dec 4, 2026); set here still, so a
+       round effect keeps its caster's whatever affect_to_char does
+       (review, 2026-12-01). */
     if ( ch->affected != NULL && ch->affected != before )
     {
         ch->affected->rounds = sh_int_clamp( rounds < 1 ? 1 : rounds );

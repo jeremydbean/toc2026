@@ -1940,6 +1940,7 @@ void do_pray( CHAR_DATA *ch, char *argument )
             if ( IS_NPC(vch) || IS_IMMORTAL(vch) || temple == NULL )
                 continue;
             send_to_char( "The sanctum dims, and you find yourself elsewhere.\n\r", vch );
+            release_mount( vch );
             char_from_room( vch );
             char_to_room( vch, temple );
             do_look( vch, "auto" );
@@ -1954,7 +1955,10 @@ void do_pray( CHAR_DATA *ch, char *argument )
         ch, NULL, NULL, TO_ROOM );
 
     /* Move the supplicant before the globals are set, so the departure hook
-       in char_from_room has nothing to act on. */
+       in char_from_room has nothing to act on. A mount is left behind:
+       the rider comes down, or it stood "ridden" where it was left
+       (review, Dec 4, 2026). */
+    release_mount( ch );
     char_from_room( ch );
     char_to_room( ch, sanctum );
     oracle_set_way_out( origin );
@@ -2098,6 +2102,13 @@ void do_oracle( CHAR_DATA *ch, char *argument )
         if ( IS_NPC(victim) || victim->pcdata == NULL )
         {
             send_to_char( "Only players can be barred.\n\r", ch );
+            return;
+        }
+        /* The rule DISCONNECT and TRANSFER keep: no barring one's equal
+           or better (review, Dec 4, 2026). */
+        if ( victim_outranks( ch, victim ) )
+        {
+            send_to_char( "You cannot bar or restore someone of your rank or above.\n\r", ch );
             return;
         }
 

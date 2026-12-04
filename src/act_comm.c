@@ -2614,7 +2614,9 @@ static void note_start( CHAR_DATA *ch )
 }
 
 
-static void note_discard( CHAR_DATA *ch )
+/* Also from free_char: a draft a player quit with was never freed
+   (review, Dec 4, 2026). */
+void note_discard( CHAR_DATA *ch )
 {
     NOTE_DATA *pnote = ch->pnote;
 
