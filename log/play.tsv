@@ -30081,3 +30081,9 @@
 1796351471	laid	-	0	0	-	952	component	54	eye of newt	17238	highland.are	scatter
 1796351522	laid	-	0	0	-	953	herb	47	a sprig of saffron	9563	newthalo.are	scatter
 1796351522	laid	-	0	0	-	954	component	68	a gorgon's horn	29017	korzath1.are	scatter
+1796351544	census	-	0	0	-	herbs=26/150 components=13/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=28 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1796351573	cmd	Astarte	51	40033	dungeon.are	standing	100	0	-	look		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1796351574	cmd	Astarte	51	40033	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the East. // a goblin captain                   -to the far East.	-	-
+1796351577	cmd	Astarte	51	40034	dungeon.are	standing	100	0	-	east		A narrow crawlway //   The rock sweats, and the air tastes of iron and earth.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1796351577	coin	Astarte	51	40034	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626862
+1796351577	cmd	Astarte	51	40034	dungeon.are	standing	100	2	-	bs	gol	Your backstab does UNSPEAKABLE things to An iron golem! [-1862] // Your backstab does UNSPEAKABLE things to An iron golem! [-2015] // An iron golem is DEAD!!	-	+
