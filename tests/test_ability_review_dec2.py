@@ -29,6 +29,8 @@ import unittest
 from live_mud import LiveMud, advance, login, patch_player_file, skip_reason
 from test_new_abilities_phase1 import body, make, src, until, PW
 
+# Long module: its worlds serve each line at once (LiveMud(fast_input=True));
+# none of its tests leans on a pulse between one client's commands (CI phase 2).
 SKIP = skip_reason()
 FLOOR = 32700           # fixture world: the sparring floor, north to the gallery
 GALLERY = 32701
@@ -108,7 +110,7 @@ class SoulExchangeTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_soul_exchange_turns_every_attacker(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvxstaff", Levl=70, Room=FLOOR)
             make(mud, "Zrvxnec", Cla=NECRO, Gui=NECRO, Levl=58, Room=FLOOR, Wimpy=0)
             with mud.connect(timeout=120) as st, mud.connect(timeout=120) as nec:
@@ -154,7 +156,7 @@ class MindCrowdTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_scream_and_storm_reach_every_target(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvmstaff", Levl=70, Room=GALLERY)
             make(mud, "Zrvmpsi", Cla=WARRIOR, Gui=WARRIOR, Levl=50, NumRemorts=5,
                  ListRemorts="0 0  2 2  1 1  4  5 ~", Room=GALLERY, AbilVer=4, Wimpy=0)
@@ -217,7 +219,7 @@ class KarmaTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_the_reflection_passes_relics_aegis_and_mana_ward(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvkstaff", Levl=70, Room=ARENA)
             make(mud, "Zrvkmonk", Cla=MONK, Gui=MONK, Levl=58, Room=ARENA, Wimpy=0)
             make(mud, "Zrvkmage", Cla=MAGE, Gui=MAGE, Levl=58, Room=ARENA, Wimpy=0)
@@ -315,7 +317,7 @@ class HostileRoomSpellTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_shelter_holds_and_refuge_forbids_them(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvhstaff", Levl=70, Room=FLOOR)
             make(mud, "Zrvhclr", Cla=CLERIC, Gui=CLERIC, Levl=58, Room=FLOOR, Wimpy=0)
             make(mud, "Zrvhthief", Cla=THIEF, Gui=THIEF, Levl=59, Room=FLOOR, Wimpy=0)
@@ -359,7 +361,7 @@ class HostileRoomSpellTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_casting_one_ends_the_grace_and_vanish(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvgstaff", Levl=70, Room=FLOOR)
             thieves = {"Zrvgcalm": "calm", "Zrvgfog": "faerie fog", "Zrvgsmoke": "smoke cloud"}
             for name in thieves:
@@ -397,7 +399,7 @@ class HostileRoomSpellTests(unittest.TestCase):
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_no_hostile_effect_on_a_player_inside_a_dungeon(self) -> None:
         env = {"TOC_DUNGEON_ANY_ADDRESS": "1"}
-        with LiveMud(clock="freeze", extra_env=env) as mud:
+        with LiveMud(fast_input=True, clock="freeze", extra_env=env) as mud:
             make(mud, "Zrvdstaff", Levl=70, Room=HALL)
             make(mud, "Zrvdcaster", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
             make(mud, "Zrvdtarget", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
@@ -470,7 +472,7 @@ class ObjectHostileRoomSpellTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_refuge_refuses_every_item_and_keeps_it(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvostaff", Levl=70, Room=FLOOR)
             make(mud, "Zrvoclr", Cla=CLERIC, Gui=CLERIC, Levl=58, Room=FLOOR, Wimpy=0)
             with mud.connect(timeout=120) as st, mud.connect(timeout=120) as clr:
@@ -549,7 +551,7 @@ class ObjectHostileRoomSpellTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_a_pellet_outside_the_refuge_ends_the_grace_and_vanish(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvqstaff", Levl=70, Room=FLOOR)
             make(mud, "Zrvqthief", Cla=THIEF, Gui=THIEF, Levl=58, Room=FLOOR, Wimpy=0)
             with mud.connect(timeout=120) as st, mud.connect(timeout=120) as c:
@@ -579,7 +581,7 @@ class ObjectHostileRoomSpellTests(unittest.TestCase):
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_a_pellet_in_a_dungeon_spares_the_other_player(self) -> None:
         env = {"TOC_DUNGEON_ANY_ADDRESS": "1"}
-        with LiveMud(clock="freeze", extra_env=env) as mud:
+        with LiveMud(fast_input=True, clock="freeze", extra_env=env) as mud:
             make(mud, "Zrvestaff", Levl=70, Room=HALL)
             make(mud, "Zrvecaster", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
             make(mud, "Zrvetarget", Cla=THIEF, Gui=THIEF, Levl=30, Room=HALL, Wimpy=0)
@@ -624,7 +626,7 @@ class SmokePetPolicyTests(unittest.TestCase):
 
     @unittest.skipIf(SKIP is not None, SKIP or "")
     def test_a_pet_has_its_masters_protection(self) -> None:
-        with LiveMud(fixtures=True, clock="freeze") as mud:
+        with LiveMud(fast_input=True, fixtures=True, clock="freeze") as mud:
             make(mud, "Zrvpstaff", Levl=70, Room=FLOOR)
             make(mud, "Zrvpthief", Cla=THIEF, Gui=THIEF, Levl=30, Room=FLOOR, Wimpy=0)
             make(mud, "Zrvpsafe", Cla=MAGE, Gui=MAGE, Levl=30, Room=FLOOR, Wimpy=0)

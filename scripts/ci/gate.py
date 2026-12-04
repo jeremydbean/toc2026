@@ -89,7 +89,7 @@ def allowed(rules: list[dict], module: str, test_id: str, reason: str) -> bool:
 # the plan did not ask for may be skipped; one it asked for must succeed;
 # plan and quick always run.
 PLAN_JOBS = {
-    "build": ("build",),
+    "build": ("build", "build-cmake"),
     "tests": ("tests",),
     "serial": ("tests-serial",),
     "sanitize": ("build-sanitize", "sanitize-tests"),

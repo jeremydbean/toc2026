@@ -68,6 +68,54 @@ class NeverInProductionTests(unittest.TestCase):
             self.assertNotIn("TOC_TEST_CLOCK", path.read_text(encoding="latin-1"), name)
 
 
+class FastInputNeverInProductionTests(unittest.TestCase):
+    """TOC_TEST_FAST_INPUT=1 (comm.c, loop_stall) serves a test's commands
+    between pulses. tests/live_mud.py sets it for a world that asks
+    (LiveMud(fast_input=True)); nothing that starts a real game may
+    (Dec 4, 2026)."""
+
+    ALLOWED = ("src/comm.c", "tests/")
+
+    def test_nothing_that_starts_the_game_sets_it(self) -> None:
+        files = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True,
+                               text=True, check=True).stdout.split()
+        offenders = []
+        for name in files:
+            if name.startswith(self.ALLOWED) or name.endswith(".md"):
+                continue
+            path = ROOT / name
+            if not path.is_file() or path.is_symlink():
+                continue
+            try:
+                text = path.read_bytes().decode("latin-1")
+            except OSError:
+                continue
+            if "TOC_TEST_FAST_INPUT" in text:
+                offenders.append(name)
+        self.assertEqual(offenders, [], "only tests may start a server serving between pulses")
+        harness = (ROOT / "tests" / "live_mud.py").read_text(encoding="utf-8")
+        # Only a world that asks: never inherited, never the default.
+        self.assertIn('env.pop("TOC_TEST_FAST_INPUT", None)', harness)
+        self.assertIn("fast_input: bool = False", harness)
+
+    def test_between_pulses_nothing_moves_but_the_command(self) -> None:
+        comm = src("comm.c")
+        stall = comm.split("static void loop_stall(", 1)[1].split("\n}\n", 1)[0]
+        # Input, commands and output -- never the world's update.
+        self.assertNotIn("update_handler", stall)
+        self.assertIn("loop_run_commands( TRUE )", stall)
+        ready = comm.split("static bool loop_line_ready(", 1)[1].split("\n}\n", 1)[0]
+        # A lagged line waits for the pulses, which count its lag down.
+        self.assertIn("d->character->wait > 0", ready)
+        runner = comm.split("static int loop_run_commands(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("if ( fast && !loop_line_ready( d ) )", runner)
+        # Off in a real game and by default: only TOC_TEST_FAST_INPUT=1.
+        switch = comm.split("static bool loop_fast_input(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn('getenv( "TOC_TEST_FAST_INPUT" )', switch)
+        self.assertIn('!strcmp( env, "1" )', switch)
+        self.assertNotIn("testclock", switch)
+
+
 class SourceTests(unittest.TestCase):
     def test_no_command_table_row_and_a_hook_before_the_lookup(self) -> None:
         interp = src("interp.c")

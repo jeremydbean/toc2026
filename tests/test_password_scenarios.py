@@ -33,6 +33,8 @@ from live_mud import (LiveMud, _enter_game, create_character, login, patch_playe
                       skip_reason)
 from test_password import des_hash, set_pass, stored_pass
 
+# Long module: its worlds serve each line at once (LiveMud(fast_input=True));
+# none of its tests leans on a pulse between one client's commands (CI phase 2).
 SKIP = skip_reason()
 NOTICE = "now kept with stronger encryption"
 
@@ -104,7 +106,7 @@ class PasswordScenarioTests(unittest.TestCase):
 
     def test_failures_and_a_lockout_before_and_after_the_move(self) -> None:
         env = {"TOC_THROTTLE_LOOPBACK": "1", "TOC_LOGIN_LOCK_SECS": "2"}
-        with LiveMud(extra_env=env) as mud:
+        with LiveMud(fast_input=True, extra_env=env) as mud:
             des = make_legacy(mud, "Zscfail", "Zfailpassw0rd")
 
             # Wrong, then nothing at all: refused, counted, nothing moved.
@@ -141,7 +143,7 @@ class PasswordScenarioTests(unittest.TestCase):
             self.assertTrue(stored_pass(mud, "Zsclock").startswith("$6$.8"))
 
     def test_disconnects_reconnects_and_quitting_at_once(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             des = make_legacy(mud, "Zscdrop", "Zdroppassword")
 
             # Dropped at the MOTD, before the game: nothing is saved.
@@ -212,7 +214,7 @@ class PasswordScenarioTests(unittest.TestCase):
             self.assertEqual(stored_pass(mud, "Zscdrop"), moved)
 
     def test_connect_anyway_and_two_logins_racing(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make_legacy(mud, "Zscdual", "Zdualpassw0rd")
 
             # Playing on one connection; another says "connect anyway".
@@ -291,7 +293,7 @@ class PasswordScenarioTests(unittest.TestCase):
             self.assertEqual(try_password(mud, "Zscmotd", "Zmotdpaz"), "wrong")
 
     def test_commands_that_ask_for_the_password(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             # PKILL and PASSWORD take the old password as DES did.
             make_legacy(mud, "Zsccmd", "Zcmdpassword1", Levl=15)
             with mud.connect() as client:
@@ -338,7 +340,7 @@ class PasswordScenarioTests(unittest.TestCase):
             self.assertNotIn(NOTICE, login_and_quit(mud, "Zscreset", "Zbrandnew99"))
 
     def test_spaces_and_symbols_read_as_they_always_were(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make_legacy(mud, "Zscspace", "Zab cd efgh")
             self.assertIn(NOTICE, login_and_quit(mud, "Zscspace", "Zab cd efgh"))
             self.assertEqual(try_password(mud, "Zscspace", "Zab cd e"), "in")

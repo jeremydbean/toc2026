@@ -491,8 +491,16 @@ class LiveMud:
 
     def __init__(self, extra_env: dict[str, str] | None = None,
                  expect_crash: bool = False, fixtures: bool = False,
-                 clock: bool | str = False):
+                 clock: bool | str = False, fast_input: bool = False):
         self.extra_env = dict(extra_env or {})
+        # fast_input=True: a line the test sends runs as soon as it arrives,
+        # not at the next quarter-second pulse (comm.c, loop_stall); the
+        # pulses, lag and every world update keep the wall clock's pace.
+        # Opt-in, for long modules that do not lean on what a real game
+        # guarantees -- a pulse between two of one connection's commands
+        # (a deferred write, a second ticking over). On for every test
+        # world, 9 of 167 modules failed (CI phase 2, Dec 4, 2026).
+        self.fast_input = fast_input
         # clock=True starts the server with the test clock (src/testclock.c,
         # advance() below); clock="freeze" starts it frozen, so combat
         # rounds, ticks, aggression, mobile updates and every other
@@ -615,6 +623,11 @@ class LiveMud:
         # DUNGEON MODIFIER still sets one. Pass
         # extra_env={"TOC_NO_DUNGEON_MODIFIERS": None} to roll them.
         env.setdefault("TOC_NO_DUNGEON_MODIFIERS", "1")
+        # Fast input only where the test asked (fast_input above); never
+        # from the caller's environment, so a run is the same everywhere.
+        env.pop("TOC_TEST_FAST_INPUT", None)
+        if self.fast_input:
+            env["TOC_TEST_FAST_INPUT"] = "1"
         env.update(self.extra_env)
         for key, value in self.extra_env.items():
             if value is None:

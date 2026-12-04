@@ -19,6 +19,8 @@ from pathlib import Path
 from live_mud import CREATION_STEPS, LiveMud, create_character, login, patch_player_file, skip_reason
 
 ROOT = Path(__file__).resolve().parents[1]
+# Long module: its worlds serve each line at once (LiveMud(fast_input=True));
+# none of its tests leans on a pulse between one client's commands (CI phase 2).
 SKIP = skip_reason()
 
 
@@ -69,7 +71,7 @@ def first_vnum(mud: LiveMud, name: str) -> int:
 class PlayerFileRefusalTests(unittest.TestCase):
 
     def test_a_malformed_number_refuses_one_character_not_the_game(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zbadfile", "Zbadpass11")
             make(mud, "Zbadpet", "Zbadpass11")
             make(mud, "Zgoodfile", "Zgoodpass1")
@@ -138,7 +140,7 @@ class UnreadableNameTests(unittest.TestCase):
         # player-open fails the open as a permission error would, so the
         # test runs as root too; player-read fails the read part way.
         env = {"TOC_FAULT": "player-open-Zpermheld player-read-Zreadfail"}
-        with LiveMud(extra_env=env) as mud:
+        with LiveMud(fast_input=True, extra_env=env) as mud:
             make(mud, "Zpermheld", "Zpermpass1", Levl=20)
             make(mud, "Zreadfail", "Zreadpass1")
             held = identity(mud, "Zpermheld")
@@ -195,7 +197,7 @@ class UnreadableNameTests(unittest.TestCase):
 
     @unittest.skipIf(os.geteuid() == 0, "root opens a mode-000 file; CI's runner is not root")
     def test_a_mode_000_file_is_refused_never_replaced(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zpermheld", "Zpermpass1", Levl=20)
             path = mud.player_dir / "Zpermheld"
             held = identity(mud, "Zpermheld")
@@ -223,7 +225,7 @@ class DamagedStructureTests(unittest.TestCase):
     is all there: known sections, and #END."""
 
     def test_damaged_files_are_refused_whole_ones_load(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             names = ["Zsection", "Zcutend", "Zcutobj", "Zcutstash", "Zstraynote", "Zwholeone"]
             for name in names:
                 make(mud, name, "Zdamaged11")
@@ -274,7 +276,7 @@ class UnfinishedObjectTests(unittest.TestCase):
     attempt left one more object in the world, owned by nobody."""
 
     def test_refused_loads_leave_nothing_in_the_world(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zorphan", "Zorphpass1")
             make(mud, "Zorphstaff", "Zstaffpw11", Levl=70)
             vnum = first_vnum(mud, "Zorphan")
@@ -324,7 +326,7 @@ class DamagedObjectRecordTests(unittest.TestCase):
     move. A vanished prototype is still the old, kept case."""
 
     def test_identity_and_whole_records(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             names = ["Zdupevnum", "Zdupevalid", "Znonest"]
             for name in names + ["Zvanished", "Zafterone"]:
                 make(mud, name, "Zobjpass11")
@@ -383,7 +385,7 @@ class RepeatedNestTests(unittest.TestCase):
     another player throughout."""
 
     def test_two_nests_refuse_the_character_and_the_game_answers(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             names = ["Ztwonest", "Ztwostash"]
             for name in names:
                 make(mud, name, "Zobjpass11")

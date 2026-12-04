@@ -189,8 +189,14 @@ class EngineSourceTests(unittest.TestCase):
         for want in ("remove_all_hates( ch );", "note_discard( ch );",
                      "free_mem( ch->gen_data, sizeof(*ch->gen_data) );"):
             self.assertIn(want, free)
-        loop = body(src("comm.c"), "void game_loop_unix(")
-        self.assertRegex(loop, r"if \( errno == EINTR \)\s*continue;")
+        # A signal interrupting the poll retries the pass, never ends the
+        # game: the poll (loop_poll_input since phase 2 of the CI speedup)
+        # answers FALSE on EINTR and the loop goes round again.
+        comm = src("comm.c")
+        poll = body(comm, "static bool loop_poll_input(")
+        self.assertRegex(poll, r"if \( errno == EINTR \)\s*return FALSE;")
+        loop = body(comm, "void game_loop_unix(")
+        self.assertRegex(loop, r"if \( !loop_poll_input\( control, &out_set \) \)\s*continue;")
         archive = body(save, "void player_archive_dormant(")
         # durable_dir_sync flushes the directory a path is in: each
         # directory is named by a "." inside it, the archive first.
@@ -358,12 +364,24 @@ class EngineLiveTests(unittest.TestCase):
         env = {"TOC_GUARD_LOOPBACK": "1", "TOC_GUARD_STRIKES": "3",
                "TOC_GUARD_MSSP_FREE": "2", "TOC_GUARD_BURST": "50"}
         with LiveMud(extra_env=env) as mud:
+            # The harness's wait for the port is strike 1, two polls are
+            # free, the next two are strikes 2 and 3: paused. A fifth probe
+            # may be refused already -- a server serving input between
+            # pulses (TOC_TEST_FAST_INPUT) has read the fourth one's close
+            # before the fifth connects -- or greeted, by a slower one.
+            greeted = 0
             for _ in range(5):
                 with mud.connect(timeout=30) as probe:
-                    got = probe.expect("by what name", "name:", timeout=20)
+                    try:
+                        got = probe.expect("by what name", "name:", timeout=20)
+                    except AssertionError as refused:
+                        self.assertIn("hung up", str(refused))
+                        break
+                    greeted += 1
                     self.assertIn(got, ("by what name", "name:"))
                     probe.send_raw(bytes([IAC, DO, TELOPT_MSSP]))
                     probe.drain(1.0)
+            self.assertGreaterEqual(greeted, 4, "every probe before the pause is greeted")
             self.assertTrue(wait_for_log(mud, "Connection guard: 127.0.0.1 paused"),
                             "past its free polls, an MSSP poll is a strike")
             log = (mud.root / "log" / "toc.log").read_text(encoding="latin-1")

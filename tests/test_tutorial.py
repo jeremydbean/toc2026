@@ -37,6 +37,8 @@ from live_mud import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
+# Long module: its worlds serve each line at once (LiveMud(fast_input=True));
+# none of its tests leans on a pulse between one client's commands (CI phase 2).
 SKIP = skip_reason()
 PW = "Ztutpass1"
 TEMPLE = 4207
@@ -166,7 +168,7 @@ class TutorialSourceTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class TutorialLiveTests(unittest.TestCase):
     def test_creation_help_first_entry_hints_and_persistence(self) -> None:
-        with LiveMud(extra_env=TUTORIAL_ON) as mud:
+        with LiveMud(fast_input=True, extra_env=TUTORIAL_ON) as mud:
             with mud.connect(timeout=120) as client:
                 client.expect("by what name", "name:", "what is your name")
                 client.send("Ztutnew")
@@ -289,7 +291,7 @@ class TutorialLiveTests(unittest.TestCase):
             self.assertIn("move=", census[-1])
 
     def test_guild_choice_levels_and_pk(self) -> None:
-        with LiveMud(extra_env=TUTORIAL_ON) as mud:
+        with LiveMud(fast_input=True, extra_env=TUTORIAL_ON) as mud:
             make(mud, "Ztutstaff", Levl=70, Room=TEMPLE)
             make(mud, "Ztutwar", Room=TEMPLE)                       # a warrior
             make(mud, "Ztutmonk", Room=TEMPLE, Cla=4)
@@ -350,7 +352,7 @@ class TutorialLiveTests(unittest.TestCase):
                 staff.wait_closed()
 
     def test_no_hint_mid_fight_death_and_remort(self) -> None:
-        with LiveMud(fixtures=True, extra_env=TUTORIAL_ON) as mud:
+        with LiveMud(fast_input=True, fixtures=True, extra_env=TUTORIAL_ON) as mud:
             make(mud, "Ztutgod", Levl=70, Room=TEMPLE)
             make(mud, "Ztutfight", Levl=20, Room=TEMPLE,
                  HMV="20000 20000 500 500 500 500", HMVP="20000 500 500")
@@ -460,7 +462,7 @@ class TutorialReviewSourceTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class TutorialReviewLiveTests(unittest.TestCase):
     def test_school_steps_at_a_run_on_return_and_after_a_reconnect(self) -> None:
-        with LiveMud(extra_env=TUTORIAL_ON) as mud:
+        with LiveMud(fast_input=True, extra_env=TUTORIAL_ON) as mud:
             make(mud, "Zrevstaff", Levl=70, Room=TEMPLE)
             make(mud, "Zrevrun", Room=3700, Tutorial=f"1 {mask('move', 'consider')}",
                  TutSchool=0, TutPending=0)
@@ -499,7 +501,7 @@ class TutorialReviewLiveTests(unittest.TestCase):
                 self.assertTrue(hero.wait_closed())
 
     def test_every_milestone_waits_across_a_quit(self) -> None:
-        with LiveMud(extra_env=QUIET) as mud:
+        with LiveMud(fast_input=True, extra_env=QUIET) as mud:
             make(mud, "Zrevgod", Levl=70, Room=TEMPLE)
             make(mud, "Zrevfull", Room=TEMPLE, Tutorial="1 0", TutSchool=ALL_SCHOOL, TutPending=0)
             with mud.connect(timeout=120) as staff:
@@ -529,7 +531,7 @@ class TutorialReviewLiveTests(unittest.TestCase):
                 staff.wait_closed()
 
     def test_turning_it_on_reads_where_you_stand(self) -> None:
-        with LiveMud(extra_env=QUIET) as mud:
+        with LiveMud(fast_input=True, extra_env=QUIET) as mud:
             make(mud, "Zrevkeeper", Levl=70, Room=TEMPLE)
             make(mud, "Zrevlate", Room=TEMPLE, Levl=5)                 # warrior, no guild
             make(mud, "Zrevchose", Room=TEMPLE, Levl=5,
@@ -584,7 +586,7 @@ class TutorialReviewLiveTests(unittest.TestCase):
                 staff.wait_closed()
 
     def test_only_a_command_that_worked_counts_as_learned(self) -> None:
-        with LiveMud(extra_env=QUIET) as mud:
+        with LiveMud(fast_input=True, extra_env=QUIET) as mud:
             make(mud, "Zrevadmin", Levl=70, Room=TEMPLE)
             make(mud, "Zrevtry", Room=TEMPLE, Tutorial="1 0", TutSchool=ALL_SCHOOL, TutPending=0)
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as hero:
@@ -626,7 +628,7 @@ class TutorialReviewLiveTests(unittest.TestCase):
 
     def test_schooled_comes_once_before_or_after_level_fifteen(self) -> None:
         everything_but = sum(1 << b for b in range(21)) & ~mask("oracle", "pkill")
-        with LiveMud(extra_env=QUIET) as mud:
+        with LiveMud(fast_input=True, extra_env=QUIET) as mud:
             make(mud, "Zrevjudge", Levl=70, Room=TEMPLE)
             make(mud, "Zrevdone", Room=TEMPLE, Levl=10, Tutorial=f"1 {everything_but}",
                  TutSchool=ALL_SCHOOL, TutPending=0)
@@ -659,7 +661,7 @@ class TutorialSecondReviewLiveTests(unittest.TestCase):
         """CLAIRVOYANCE points in_room at the far room for its LOOK: that
         room's Mud School station and the altar's stash hint were shown to,
         and marked seen for, somebody who never went there."""
-        with LiveMud(extra_env={**TUTORIAL_ON, "TOC_TUTORIAL_GAP": "0"}) as mud:
+        with LiveMud(fast_input=True, extra_env={**TUTORIAL_ON, "TOC_TUTORIAL_GAP": "0"}) as mud:
             make(mud, "Zrevgod", Levl=70, Room=TEMPLE)
             make(mud, "Zrevpeek", Room=TEMPLE, Levl=20,
                  Tutorial=f"1 {ALL_STEPS & ~mask('stash')}", TutSchool=0, TutPending=0)
@@ -686,7 +688,7 @@ class TutorialSecondReviewLiveTests(unittest.TestCase):
                 self.assertEqual(TEMPLE, room_of(staff, "Zrevpeek"))
 
     def test_only_an_unknown_word_asks_for_help(self) -> None:
-        with LiveMud(extra_env={**TUTORIAL_ON, "TOC_TUTORIAL_GAP": "0"}) as mud:
+        with LiveMud(fast_input=True, extra_env={**TUTORIAL_ON, "TOC_TUTORIAL_GAP": "0"}) as mud:
             make(mud, "Zrevsleep", Room=TEMPLE, Tutorial=f"1 {ALL_STEPS & ~mask('help')}",
                  TutSchool=ALL_SCHOOL, TutPending=0)
             with mud.connect(timeout=120) as hero:
@@ -704,7 +706,7 @@ class TutorialSecondReviewLiveTests(unittest.TestCase):
                               wait_for(hero, "When a word does not work", 10, mark=mark))
 
     def test_bits_no_step_names_are_dropped_at_load(self) -> None:
-        with LiveMud(extra_env=QUIET) as mud:
+        with LiveMud(fast_input=True, extra_env=QUIET) as mud:
             make(mud, "Zrevbits", Room=TEMPLE, Tutorial=f"1 {ALL_STEPS | (1 << 25)}",
                  TutSchool=ALL_SCHOOL | (1 << 20), TutPending=(1 << 25) | (1 << 28))
             with mud.connect(timeout=120) as hero:
@@ -718,7 +720,7 @@ class TutorialSecondReviewLiveTests(unittest.TestCase):
             self.assertFalse(done & (1 << 25), done)
 
     def test_a_new_character_hears_what_the_hints_are_first(self) -> None:
-        with LiveMud(extra_env={**TUTORIAL_ON, "TOC_TUTORIAL_GAP": "0"}) as mud:
+        with LiveMud(fast_input=True, extra_env={**TUTORIAL_ON, "TOC_TUTORIAL_GAP": "0"}) as mud:
             with mud.connect(timeout=120) as client:
                 create_character(client, "Zrevfresh", PW)
                 said = wait_for(client, "Mud School, step 1", 10, mark=0)

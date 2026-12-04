@@ -236,7 +236,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install system dependencies
-        run: scripts/ci/install_deps.sh build-essential cmake libcrypt-dev zlib1g-dev ccache
+        run: scripts/ci/install_deps.sh build-essential libcrypt-dev zlib1g-dev ccache
 
       - name: Cache compiled objects
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -256,15 +256,6 @@ jobs:
           TOC_STRICT_CONVERSION: "1"
         run: bash scripts/validate.sh build
 
-      # Both trees are C17; they differ in warning flags and definitions,
-      # so both builds have to compile on every change (see AGENTS.md).
-      - name: Strict C17 CMake build and world load
-        run: |
-          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER_LAUNCHER=ccache \
-            -DTOC_STRICT_CONVERSION=ON
-          cmake --build build --parallel
-          cd area && ../bin/rom --check-area
-
       - name: Hand the tested binary to the test jobs
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -272,6 +263,36 @@ jobs:
           path: merc
           retention-days: 3
           if-no-files-found: error
+
+  # Both trees are C17; they differ in warning flags and definitions, so
+  # both builds have to compile on every change (see AGENTS.md). The CMake
+  # one is a job of its own beside build, not a step after it: the test
+  # shards wait only for merc, and deploy-gate needs this too (Dec 4, 2026).
+  build-cmake:
+    needs: plan
+    if: needs.plan.outputs.build == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install system dependencies
+        run: scripts/ci/install_deps.sh build-essential cmake libcrypt-dev zlib1g-dev ccache
+
+      - name: Cache compiled objects
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ccache
+          key: ccache-cmake-${{ github.sha }}
+          restore-keys: ccache-cmake-
+
+      - name: Strict C17 CMake build and world load
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER_LAUNCHER=ccache \
+            -DTOC_STRICT_CONVERSION=ON
+          cmake --build build --parallel
+          cd area && ../bin/rom --check-area
 
   build-sanitize:
     needs: plan
@@ -599,7 +620,7 @@ jobs:
   # the plan did not ask for it; GitHub calls a skipped job a success, so
   # the job results alone would prove nothing.
   deploy-gate:
-    needs: [plan, quick, build, build-sanitize, tests, tests-serial, sanitize-tests]
+    needs: [plan, quick, build, build-cmake, build-sanitize, tests, tests-serial, sanitize-tests]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 10

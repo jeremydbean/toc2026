@@ -1059,82 +1059,29 @@ long monotonic_ms( void )
     return (long) tv.tv_sec * 1000L + (long) ( tv.tv_usec / 1000 );
 }
 
-void game_loop_unix( int control )
+/*
+ * The game loop's passes over the connections. A pulse runs them in
+ * order -- poll and read, commands, update_handler, output -- and on a
+ * frozen test clock loop_stall runs the same passes, without the update,
+ * for a command that arrives between pulses.
+ */
+
+/* Poll every connection: new ones accepted, broken ones closed, what
+   arrived read into their buffers; out_set says which may be written to.
+   FALSE when a signal interrupted the poll: the caller tries again. */
+static bool loop_poll_input( int control, fd_set *out_set )
 {
     static struct timeval null_time;
-    struct timeval last_time;
-    struct sigaction shutdown_action;
-    long last_watchdog_ms;
-    int webadmin_pulse = PULSE_PER_SECOND - 1;  /* the first pass reads it */
-
-    signal( SIGPIPE, SIG_IGN );
-    memset( &shutdown_action, 0, sizeof(shutdown_action) );
-    shutdown_action.sa_handler = handle_shutdown_signal;
-    sigemptyset( &shutdown_action.sa_mask );
-    sigaction( SIGTERM, &shutdown_action, NULL );
-    sigaction( SIGINT, &shutdown_action, NULL );
-    loop_clock( &last_time );
-    time( &current_time );
-    last_watchdog_ms = monotonic_ms();
-
-    /* Main loop */
-    while ( !merc_down )
-    {
-        fd_set in_set;
-        fd_set out_set;
-        fd_set exc_set;
-        DESCRIPTOR_DATA *d;
-        int maxdesc;
-
-        process_shutdown_signal();
-        if ( merc_down )
-            break;
-        /* A pulse that runs past its quarter second is written down with
-           where it went (playlog.c: input, update_handler's phases,
-           output, the slowest command). */
-        playlog_pulse_begin( );
-        dns_collect( );
-        login_idle_sweep( );
-        conn_guard_tick( );
-
-        if ( monotonic_ms() - last_watchdog_ms >= 10000L )
-        {
-            notify_systemd( "WATCHDOG=1" );
-            last_watchdog_ms = monotonic_ms();
-        }
-
-#if defined(MALLOC_DEBUG)
-        if ( malloc_verify( ) != 1 )
-            abort( );
-#endif
-
-        /*
-         * Reclaim list nodes that were removed while an iteration was walking
-         * them. Safe here and only here: no FOR_EACH_CHARACTER/FOR_EACH_OBJECT
-         * walk spans a pass of this loop.
-         */
-        flush_container_lists();
-        recycle_flush();
-
-        /*
-         * Process any queued web-admin actions before polling descriptors:
-         * once a second, not every pulse (performance pass, Dec 4, 2026:
-         * the stat() of an empty queue was four a second). Every writer
-         * waits seconds for an action to be picked up.
-         */
-        if ( ++webadmin_pulse >= PULSE_PER_SECOND )
-        {
-            webadmin_pulse = 0;
-            process_web_admin_queue();
-        }
-        oracle_process_queries();
-
+    fd_set in_set;
+    fd_set exc_set;
+    DESCRIPTOR_DATA *d;
+    int maxdesc;
 
         /*
          * Poll all active descriptors.
          */
         FD_ZERO( &in_set  );
-        FD_ZERO( &out_set );
+        FD_ZERO( out_set );
 	FD_ZERO( &exc_set );
 	FD_SET( control, &in_set );
 	maxdesc = control;
@@ -1142,17 +1089,17 @@ void game_loop_unix( int control )
 	{
 	    maxdesc = UMAX( maxdesc, d->descriptor );
 	    FD_SET( d->descriptor, &in_set  );
-	    FD_SET( d->descriptor, &out_set );
+	    FD_SET( d->descriptor, out_set );
 	    FD_SET( d->descriptor, &exc_set );
 	}
 
-	if ( select( maxdesc+1, &in_set, &out_set, &exc_set, &null_time ) < 0 )
+	if ( select( maxdesc+1, &in_set, out_set, &exc_set, &null_time ) < 0 )
 	{
 	    /* A signal (a debugger, a child's SIGCHLD) is no reason to end
 	       the game: the sets are rebuilt next pulse (review, Dec 4,
 	       2026). */
 	    if ( errno == EINTR )
-		continue;
+		return FALSE;
 	    perror( "Game_loop: select: poll" );
 	    exit( 1 );
 	}
@@ -1172,7 +1119,7 @@ void game_loop_unix( int control )
 	    if ( FD_ISSET( d->descriptor, &exc_set ) )
 	    {
 		FD_CLR( d->descriptor, &in_set  );
-		FD_CLR( d->descriptor, &out_set );
+		FD_CLR( d->descriptor, out_set );
 		save_dropped_player( d );
 		d->outtop       = 0;
 		close_socket( d );
@@ -1193,7 +1140,7 @@ void game_loop_unix( int control )
                     d->character->timer = 0;
                 if ( !read_from_descriptor( d ) )
 		{
-		    FD_CLR( d->descriptor, &out_set );
+		    FD_CLR( d->descriptor, out_set );
 		    save_dropped_player( d );
 		    d->outtop   = 0;
                     close_socket( d );
@@ -1208,6 +1155,34 @@ void game_loop_unix( int control )
                 close_socket(d);
             }
         }
+    return TRUE;
+}
+
+/* A line a pass between pulses may run now: a whole line is waiting, and
+   no lag holds it (lag counts down a pulse at a time, so a lagged line
+   waits for the pulses as it always has). */
+static bool loop_line_ready( const DESCRIPTOR_DATA *d )
+{
+    const char *p;
+
+    if ( d->connected == CON_PLAYING && d->character != NULL
+    &&   d->character->wait > 0 && !IS_IMMORTAL( d->character ) )
+        return FALSE;
+    if ( d->incomm[0] != '\0' )
+        return TRUE;
+    for ( p = d->inbuf; *p != '\0'; p++ )
+        if ( *p == '\n' || *p == '\r' )
+            return TRUE;
+    return FALSE;
+}
+
+/* Each connection's next waiting line, run: one a connection a pass.
+   fast, between pulses: only lines loop_line_ready allows. Returns how
+   many lines ran. */
+static int loop_run_commands( bool fast )
+{
+    DESCRIPTOR_DATA *d;
+    int served = 0;
 
         /*
          * Process pending input lines.
@@ -1218,6 +1193,10 @@ void game_loop_unix( int control )
 
             d_next = d->next;
 
+            /* Between pulses, only a line that runs now (loop_stall). */
+            if ( fast && !loop_line_ready( d ) )
+                continue;
+
             if ( d->gmcp_login_state == 3 )
                 gmcp_login_start( d );      /* a Mudlet login's name */
             if ( !read_from_buffer( d ) )
@@ -1227,6 +1206,7 @@ void game_loop_unix( int control )
                 continue;
 
             d->fcommand = TRUE;
+            served++;
             /* Typed before the prompt now on screen: the client's echo is
                above that prompt, so the answer needs a line of its own. */
             d->answer_newline = d->prompts_at_input != d->prompts_sent;
@@ -1329,16 +1309,15 @@ void game_loop_unix( int control )
             d->incomm[0] = '\0';
             d->incomm_from_alias = FALSE;
         }
+    return served;
+}
 
-        /*
-         * Autonomous game motion.
-         */
-        update_handler( );
+/* Whatever each connection has waiting, written out (with its prompt
+   after a command). */
+static void loop_write_output( fd_set *out_set )
+{
+    DESCRIPTOR_DATA *d;
 
-	/*
-	 * Output.
-	 */
-	playlog_phase_enter( "output" );
 	for ( d = descriptor_list; d != NULL; d = d_next )
 	{
 	    d_next = d->next;
@@ -1361,7 +1340,7 @@ void game_loop_unix( int control )
 	    }
 
 	    if ( ( d->fcommand || d->outtop > 0 )
-	    &&   FD_ISSET( d->descriptor, &out_set ) )
+	    &&   FD_ISSET( d->descriptor, out_set ) )
 	    {
 		if ( !process_output( d, TRUE ) )
 		{
@@ -1371,6 +1350,190 @@ void game_loop_unix( int control )
 		}
 	    }
 	}
+}
+
+/* Whether the wait between pulses serves commands (loop_stall): only in
+   a server started with TOC_TEST_FAST_INPUT=1, which tests/live_mud.py
+   sets for a test world that asks for it (LiveMud(fast_input=True)) and
+   nothing else does (tests/test_test_clock.py holds every start script,
+   unit and deploy file to that). Off by default, even for tests: a real
+   game never runs two of one connection's commands without a pulse
+   between, and most tests were written against that (CI phase 2, Dec 4,
+   2026: on for every test world, 9 of 167 modules failed). */
+static bool loop_fast_input( void )
+{
+    static int mode = -1;       /* -1 unread, 0 off, 1 on */
+
+    if ( mode < 0 )
+    {
+        const char *env = getenv( "TOC_TEST_FAST_INPUT" );
+
+        mode = env != NULL && !strcmp( env, "1" );
+        if ( mode == 1 )
+            log_string( "TEST: commands are served between pulses (TOC_TEST_FAST_INPUT=1)" );
+    }
+    return mode == 1;
+}
+
+/*
+ * The wait until the next pulse in a test world that asked for it
+ * (loop_fast_input: TOC_TEST_FAST_INPUT=1). Waiting the whole quarter
+ * second, a line a test sent sat until the next pulse: every command and every SYNC barrier
+ * cost a pulse's wait, and the live suite spent most of its hours there
+ * (CI audit, Dec 4, 2026). Here the wait watches the connections instead,
+ * and a whole line that no lag holds runs at once: input, commands and
+ * output as a pulse runs them, but no update_handler, so the pulses
+ * themselves -- lag counting down, walking, the per-second bookkeeping,
+ * Hyrule's crumbling floors -- and every update the world makes come at
+ * the wall clock's pace exactly as before; a command only stops waiting
+ * for the next one to begin. Never in a live game: neither switch is set
+ * there.
+ */
+static void loop_stall( int control, const struct timeval *until )
+{
+    bool look_for_lines = TRUE;
+
+    for ( ;; )
+    {
+        struct timeval now;
+        struct timeval left;
+        DESCRIPTOR_DATA *d;
+        bool ready = FALSE;
+
+        loop_clock( &now );
+        left.tv_sec  = until->tv_sec  - now.tv_sec;
+        left.tv_usec = until->tv_usec - now.tv_usec;
+        while ( left.tv_usec < 0 )
+        {
+            left.tv_usec += 1000000;
+            left.tv_sec  -= 1;
+        }
+        if ( left.tv_sec < 0 || ( left.tv_sec == 0 && left.tv_usec == 0 ) )
+            return;
+
+        if ( look_for_lines )
+            for ( d = descriptor_list; d != NULL && !ready; d = d->next )
+                ready = loop_line_ready( d );
+
+        if ( !ready )
+        {
+            fd_set in_set;
+            int maxdesc = control;
+            int found;
+
+            FD_ZERO( &in_set );
+            FD_SET( control, &in_set );
+            for ( d = descriptor_list; d != NULL; d = d->next )
+            {
+                maxdesc = UMAX( maxdesc, d->descriptor );
+                FD_SET( d->descriptor, &in_set );
+            }
+            found = select( maxdesc + 1, &in_set, NULL, NULL, &left );
+            if ( found < 0 )
+            {
+                if ( errno == EINTR )
+                    return;         /* a signal: the loop's top reads it */
+                perror( "Game_loop: select: stall" );
+                exit( 1 );
+            }
+            if ( found == 0 )
+                return;             /* the pulse is due */
+        }
+
+        {
+            fd_set out_set;
+
+            time( &current_time );
+            if ( !loop_poll_input( control, &out_set ) )
+                return;
+            /* Lines that would not run (lag, half a line) wait for the
+               pulse or for more input; the select above, not a spin. */
+            look_for_lines = loop_run_commands( TRUE ) > 0;
+            loop_write_output( &out_set );
+        }
+    }
+}
+
+void game_loop_unix( int control )
+{
+    struct timeval last_time;
+    struct sigaction shutdown_action;
+    long last_watchdog_ms;
+    int webadmin_pulse = PULSE_PER_SECOND - 1;  /* the first pass reads it */
+
+    signal( SIGPIPE, SIG_IGN );
+    memset( &shutdown_action, 0, sizeof(shutdown_action) );
+    shutdown_action.sa_handler = handle_shutdown_signal;
+    sigemptyset( &shutdown_action.sa_mask );
+    sigaction( SIGTERM, &shutdown_action, NULL );
+    sigaction( SIGINT, &shutdown_action, NULL );
+    loop_clock( &last_time );
+    time( &current_time );
+    last_watchdog_ms = monotonic_ms();
+
+    /* Main loop */
+    while ( !merc_down )
+    {
+        fd_set out_set;
+
+        process_shutdown_signal();
+        if ( merc_down )
+            break;
+        /* A pulse that runs past its quarter second is written down with
+           where it went (playlog.c: input, update_handler's phases,
+           output, the slowest command). */
+        playlog_pulse_begin( );
+        dns_collect( );
+        login_idle_sweep( );
+        conn_guard_tick( );
+
+        if ( monotonic_ms() - last_watchdog_ms >= 10000L )
+        {
+            notify_systemd( "WATCHDOG=1" );
+            last_watchdog_ms = monotonic_ms();
+        }
+
+#if defined(MALLOC_DEBUG)
+        if ( malloc_verify( ) != 1 )
+            abort( );
+#endif
+
+        /*
+         * Reclaim list nodes that were removed while an iteration was walking
+         * them. Safe here and only here: no FOR_EACH_CHARACTER/FOR_EACH_OBJECT
+         * walk spans a pass of this loop.
+         */
+        flush_container_lists();
+        recycle_flush();
+
+        /*
+         * Process any queued web-admin actions before polling descriptors:
+         * once a second, not every pulse (performance pass, Dec 4, 2026:
+         * the stat() of an empty queue was four a second). Every writer
+         * waits seconds for an action to be picked up.
+         */
+        if ( ++webadmin_pulse >= PULSE_PER_SECOND )
+        {
+            webadmin_pulse = 0;
+            process_web_admin_queue();
+        }
+        oracle_process_queries();
+
+
+        if ( !loop_poll_input( control, &out_set ) )
+            continue;
+        loop_run_commands( FALSE );
+
+        /*
+         * Autonomous game motion.
+         */
+        update_handler( );
+
+	/*
+	 * Output.
+	 */
+	playlog_phase_enter( "output" );
+	loop_write_output( &out_set );
 
 	playlog_pulse_end( );
 
@@ -1402,7 +1565,12 @@ void game_loop_unix( int control )
                 stall_time.tv_sec  -= 1;
             }
 
-            if ( stall_time.tv_sec > 0 || ( stall_time.tv_sec == 0 && stall_time.tv_usec > 0 ) )
+            if ( ( stall_time.tv_sec > 0 || ( stall_time.tv_sec == 0 && stall_time.tv_usec > 0 ) )
+            &&   loop_fast_input() )
+            {
+                loop_stall( control, &next_time );
+            }
+            else if ( stall_time.tv_sec > 0 || ( stall_time.tv_sec == 0 && stall_time.tv_usec > 0 ) )
             {
                 if ( select( 0, NULL, NULL, NULL, &stall_time ) < 0 && errno != EINTR )
                 {

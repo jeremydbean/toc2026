@@ -24,17 +24,18 @@ from __future__ import annotations
 import datetime
 import re
 import sys
-import time
 import unittest
 from pathlib import Path
 
-from live_mud import (LiveMud, create_character, login, patch_player_file,
+from live_mud import (LiveMud, advance, create_character, login, patch_player_file,
                       skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import log_report  # noqa: E402
 
+# Long module: its worlds serve each line at once (LiveMud(fast_input=True));
+# none of its tests leans on a pulse between one client's commands (CI phase 2).
 SKIP = skip_reason()
 PW = "Zrvpass1"
 TEMPLE = 4207
@@ -59,7 +60,9 @@ def immune_line(stat: str) -> str:
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class ImmunityTests(unittest.TestCase):
     def test_an_immunity_wearing_off_keeps_what_the_mobile_was_born_with(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        # clock=True: the world keeps the wall clock; the wait for the skin
+        # to wear off is whole ticks run at once (advance) instead.
+        with LiveMud(fast_input=True, fixtures=True, clock=True) as mud:
             make(mud, "Zrvstaff", Levl=70, Room=QUIET)
             with mud.connect(timeout=120) as staff:
                 login(staff, "Zrvstaff", PW)
@@ -80,13 +83,12 @@ class ImmunityTests(unittest.TestCase):
                     staff.must(f"load mob {STATUE}", "You create")
                 else:
                     self.fail("iron skin never drew an immunity")
-                # It lasts a tick or two: wait it out.
-                deadline = time.time() + 240
-                while time.time() < deadline:
+                # It lasts a tick or two (dice(1,2)): wait it out.
+                for _ in range(IRON_SKIN_TICKS):
                     stat = staff.must("stat mob statue", "Immune:")
                     if "'iron skin'" not in stat:
                         break
-                    staff.drain(5)
+                    advance(staff, ticks=1)
                 else:
                     self.fail("iron skin never wore off")
                 after = immune_line(stat)
@@ -96,6 +98,7 @@ class ImmunityTests(unittest.TestCase):
             self.assertIn(word, after, f"born immune to {word}, still immune after: {after}")
 
 
+IRON_SKIN_TICKS = 6             # it lasts dice(1,2) ticks (src/fight.c); room to spare
 ARENA = 32706                   # fixture: joined to nothing, so nobody flees
 GUARD = 32700
 
@@ -105,7 +108,7 @@ class ReportedFixesInPlayTests(unittest.TestCase):
     """Trentlin's reports of 2026-11-21, played after the fix (57a0c360)."""
 
     def test_each_fist_names_the_element_the_foe_shrugs_off(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        with LiveMud(fast_input=True, fixtures=True) as mud:
             make(mud, "Zrvstaff", Levl=70, Room=TEMPLE)
             make(mud, "Zrvmonk", Levl=50, Cla=4, Room=TEMPLE,
                  HMV="30000 30000 900 900 900 900", HMVP="30000 900 900")
@@ -140,7 +143,9 @@ class ReportedFixesInPlayTests(unittest.TestCase):
         self.assertRegex(said, r"Your (blazing|frost-wreathed|crackling|acid-slick) fists of fury")
 
     def test_iron_skin_says_what_it_turns_and_leaves_in_a_fight(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        # clock=True: the fight runs on the wall clock; the ticks that wear
+        # the skin off are run at once (advance) instead of waited for.
+        with LiveMud(fast_input=True, fixtures=True, clock=True) as mud:
             make(mud, "Zrvstaff", Levl=70, Room=TEMPLE)
             make(mud, "Zrviron", Levl=50, Cla=4, Room=TEMPLE,
                  HMV="30000 30000 900 900 900 900", HMVP="30000 900 900")
@@ -172,12 +177,12 @@ class ReportedFixesInPlayTests(unittest.TestCase):
                 staff.must("set char sparring hp 30000", "")
                 staff.sync("restore sparring")
                 hero.sync("kill sparring")
-                deadline = time.time() + 240
-                while time.time() < deadline:
+                for _ in range(IRON_SKIN_TICKS):
                     stat = staff.must("stat zrviron", "Fighting:")
                     if "'iron skin'" not in stat:
                         break
-                    hero.drain(5)
+                    advance(staff, ticks=1)
+                    hero.drain(0.5)
                 else:
                     self.fail("iron skin never wore off")
                 fighting = "Fighting: a sparring guard" in stat or "sparring" in stat
@@ -194,7 +199,7 @@ class RepliesAndWordsTests(unittest.TestCase):
     def test_replies_are_matched_whole_and_dated_strictly(self) -> None:
         today = datetime.date.today()
         ahead = (today + datetime.timedelta(days=3)).isoformat()
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zrvreporter", Levl=10, Room=TEMPLE)
             with mud.connect(timeout=120) as hero:
                 login(hero, "Zrvreporter", PW)
@@ -227,7 +232,7 @@ class RepliesAndWordsTests(unittest.TestCase):
         self.assertIn("entry 'zt-badday' is malformed", log)
 
     def test_immortals_is_no_name_and_drink_and_help_say_what_works(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             with mud.connect(timeout=120) as client:
                 client.expect("By what name", timeout=60)
                 client.send("Immortals")
@@ -259,7 +264,7 @@ class RepliesAndWordsTests(unittest.TestCase):
 class LogTrimTests(unittest.TestCase):
     def test_a_trimmed_log_is_summed_first_and_names_no_address(self) -> None:
         limit = 65536
-        with LiveMud(extra_env={"TOC_LOG_TRIM_BYTES": str(limit)}) as mud:
+        with LiveMud(fast_input=True, extra_env={"TOC_LOG_TRIM_BYTES": str(limit)}) as mud:
             logs = mud.root / "log"
             stamp = "Sat Nov 21 10:00:00 2026"
             lines = []
@@ -300,7 +305,7 @@ class LogTrimTests(unittest.TestCase):
         # renamed. It used to be tried again (the whole log read, a notice
         # written) every 256 lines -- under the test limit, every line.
         limit = 65536
-        with LiveMud(extra_env={"TOC_LOG_TRIM_BYTES": str(limit)}) as mud:
+        with LiveMud(fast_input=True, extra_env={"TOC_LOG_TRIM_BYTES": str(limit)}) as mud:
             logs = mud.root / "log"
             (logs / "toc-summary.tsv").mkdir()
             stamp = "Sat Nov 21 10:00:00 2026"

@@ -9428,3 +9428,58 @@ Answers are unchanged (same JSON and HTML); only where the work runs and how oft
 - **test_balance_cache's hang.** Its wait for the parse is bounded (10 s), and a request
   that ends before the parse starts fails the test at once with its own error instead of
   sitting until the 1,200 s module timeout (CI run 47383976688).
+
+## CI speed, phase 2 (Dec 4, 2026)
+
+- **Fast input for tests: opt-in (`LiveMud(fast_input=True)`).** The game loop sleeps out
+  each 250 ms pulse, so a test's command waits up to a pulse to run. A world started with
+  `fast_input=True` (it sets `TOC_TEST_FAST_INPUT=1`) waits in `src/comm.c`'s `loop_stall`
+  on `select` instead, and runs a complete line the moment it arrives
+  (`loop_run_commands(TRUE)`: a lagged player still waits the lag out). Between pulses it
+  never calls `update_handler`: rounds, ticks, lag and every world update keep the wall
+  clock's pace -- only the reply comes sooner. **Off by default, on purpose.** A real game
+  never runs two of one connection's commands without a pulse between them; with fast
+  input on for every test world, 9 of 167 modules failed on exactly that (a deferred
+  corpse write landing two to a pass, a dungeon begun and cleared inside one second, a
+  close the guard counted before the test read the log). On only in the seven long-pole
+  modules that pass with it: `test_ability_review_dec2`, `test_tutorial`,
+  `test_password_scenarios`, `test_player_file_refusal`, `test_holiday_lifecycle`,
+  `test_hyrule_guardian_keys`, `test_review_nov22`. Opt a module in only if it is long and
+  passes with it, and never in a test that needs a pulse between one client's commands
+  (use `advance(staff, pulses=1)` there instead). The caller's environment never turns it
+  on (`live_mud.py` drops the variable), and `tests/test_test_clock.py`'s
+  `FastInputNeverInProductionTests` fails if anything outside `src/comm.c` and `tests/`
+  names it, if it is on by default, or if `loop_stall` ever calls `update_handler`.
+- **What fast input turned up, fixed for every mode.** `dungeon_complete` records a clear's
+  time as at least one second: `dungeon_best` 0 means "never cleared", so a clear inside
+  one wall-clock second left Hard mode shut. `test_connection_guard` reads the log before
+  its last client hangs up (that hang-up is a strike of its own), and
+  `test_review_dec4_core`'s MSSP test lets the probe after the pause be refused: both had
+  only passed because the server was slow to notice a close. `run_tests.py`'s
+  `kill_group` takes EPERM from an empty process group (macOS) as "nothing left", as it
+  already took ESRCH. Write tests that assert on what happened before a close you are not
+  testing, and never count on the server being slow.
+- **Waits are game time, not sleep.** `test_hyrule_guardian_keys` (Ganon's phase) and
+  `test_review_nov22` (iron skin wearing off) used `time.sleep(6)` and 240 s wall-clock
+  polls. They now boot `LiveMud(clock=True)` (the wall clock still runs the world) and
+  wait with `advance(staff, pulses=24)` / `advance(staff, ticks=1)` -- exact game time,
+  run at once. Use that pattern, not sleep, for anything that waits for a pulse or a tick.
+- **CMake is its own job.** The strict C17 CMake build and world load moved out of `build`
+  into `build-cmake`, which runs beside it; `deploy-gate` needs it, and `gate.py` counts
+  it under "build".
+- **Unmeasured modules are guessed high.** A module with no entry in
+  `tests/ci_durations.json` used to plan at the median of the measured ones (52 s).
+  `run_tests.py`'s `estimate` now guesses a module whose source boots a server
+  (`LiveMud(`, `find_binary`, `TOC_SERVER_BINARY`) at the 90th percentile of all measured
+  modules, and any other at the 25th, so a new live module no longer piles onto a shard
+  and makes it the long pole (Validate 47383634040: 90 unmeasured modules took 14,176 s).
+- **Durations refresh.** After a full CI run on main, with an authenticated `gh`:
+  `gh run download RUN_ID -p 'ci-durations*' -D /tmp/durations && python3 scripts/ci/refresh_durations.py /tmp/durations`,
+  then commit `tests/ci_durations.json`. The artifact download needs a token; the
+  public API does not serve it.
+- **Considered and skipped.** Symlinking the read-only `.are` files in LiveMud saves about
+  20 ms a boot (copying takes 50 ms, links 29 ms), about 20 s a run, and a test that writes
+  an area file would write through into the repository: not worth it. Skipping `pip` on
+  shards with no web tests: every shard plan has web modules, so no shard would skip.
+  A shared server per module: a boot is 0.3-0.4 s, so it would save seconds and cost
+  isolation between tests.

@@ -30,13 +30,15 @@ Silver Arrow finishes (confirmed live). It is his own marker now.
 from __future__ import annotations
 
 import re
-import time
 import unittest
 
-from live_mud import (SPARRING_FLOOR, SPARRING_GUARD, LiveMud, create_character,
+from live_mud import (SPARRING_FLOOR, SPARRING_GUARD, LiveMud, advance, create_character,
                       login, patch_player_file, room_of, skip_reason)
 
+# Long module: its worlds serve each line at once (LiveMud(fast_input=True));
+# none of its tests leans on a pulse between one client's commands (CI phase 2).
 SKIP = skip_reason()
+SIX_SECONDS = 6 * 4     # pulses: PULSE_PER_SECOND is 4
 PW = "Zkeyspass11"
 SIGHT = 8 | 32 | 512            # detect invis, detect hidden, infravision
 TEMPLE = 4207
@@ -130,7 +132,7 @@ class ClaimSourceTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class GroupKeyTests(unittest.TestCase):
     def test_a_group_kill_keys_each_and_the_chest_serves_only_key_holders(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=TEMPLE, AfBy=0)
             for name in ("Zkeyone", "Zkeytwo", "Zkeyby"):
                 make(mud, name, Levl=58, Room=TEMPLE, objects=obj(BAG))
@@ -211,7 +213,7 @@ class LateJoinerTests(unittest.TestCase):
     guardian falls; one who struck it and left the room does not."""
 
     def test_a_late_fighter_in_the_room_is_keyed_and_one_who_left_is_not(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=TEMPLE, AfBy=0)
             for name in ("Zkeylead", "Zkeylate", "Zkeygone"):
                 make(mud, name, Levl=58, Room=TEMPLE)
@@ -247,7 +249,7 @@ class LateJoinerTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class LendingTests(unittest.TestCase):
     def test_no_key_or_tool_can_be_lent(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=TEMPLE, AfBy=0)
             make(mud, "Zkeydonor", Levl=59, Room=TEMPLE,
                  objects="".join(obj(v, 1) for v in KEYS + [GOLDEN_KEY, SILVER])
@@ -279,7 +281,7 @@ class LendingTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class PetCreditTests(unittest.TestCase):
     def test_a_pets_kill_keys_its_master(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        with LiveMud(fast_input=True, fixtures=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=SPARRING_FLOOR, AfBy=0)
             make(mud, "Zkeymaster", Levl=59, Room=SPARRING_FLOOR, Cla=0,
                  skills=("charm person",))
@@ -312,7 +314,7 @@ class PetCreditTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class GanonChestTests(unittest.TestCase):
     def test_the_piece_and_the_sword_in_either_order(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=TEMPLE, AfBy=0)
             orders = {"Zkeypiece": ("get piece chest", "get sword chest"),
                       "Zkeysword": ("get sword chest", "get piece chest"),
@@ -358,7 +360,7 @@ class CorpseRecoveryTests(unittest.TestCase):
         # to a container in the corpse as well as to the corpse.
         nested = ("#O\nVnum %d\nNest 0\nWear -1\nLev 1\nCond 100\nEnd\n\n"
                   "#O\nVnum 30200\nNest 1\nWear -1\nLev 58\nCond 100\nEnd\n\n" % BAG)
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=TEMPLE, AfBy=0)
             make(mud, "Zkeyfallen", Levl=59, Room=TREASURE, objects=obj(KEYS[0]) + nested)
             make(mud, "Zkeyother", Levl=59, Room=TREASURE)
@@ -427,7 +429,7 @@ class CreatureLaunderingTests(unittest.TestCase):
     SQUARE = 2401
 
     def test_a_charmed_creature_cannot_carry_a_prize_out(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        with LiveMud(fast_input=True, fixtures=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=TEMPLE, AfBy=0)
             make(mud, "Zkeycharm", Levl=59, Room=TREASURE, Cla=0, skills=("charm person",))
             staff, charmer = connect(mud, "Zkeystaff", "Zkeycharm")
@@ -492,7 +494,7 @@ class SilverArrowFightTests(unittest.TestCase):
         end of the fight - not do any abnormally high damage during the
         fight". Each landed blow took a thirty-fifth of his hit points (about
         1,928 of the 67,500 he had then); now it is the weapon's own damage."""
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zarrowstaff", Levl=70, Room=TEMPLE, AfBy=0)
             make(mud, "Zarrowmonk", Levl=59, Room=TEMPLE, Cla=4, Gui=4,
                  objects=obj(SILVER, 54))
@@ -532,7 +534,9 @@ class SilverArrowFightTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class GanonPhaseTests(unittest.TestCase):
     def test_ordinary_debuffs_never_finish_him_and_real_combat_does(self) -> None:
-        with LiveMud() as mud:
+        # clock=True: the world runs on the wall clock as usual, and the
+        # waits below are exact pulses run at once instead of sleeps.
+        with LiveMud(fast_input=True, clock=True) as mud:
             make(mud, "Zkeystaff", Levl=70, Room=TEMPLE, AfBy=0)
             make(mud, "Zkeymonk", Levl=59, Room=TEMPLE, Cla=4, Gui=4,
                  skills=("nerve damage",), objects=obj(SILVER, 54))
@@ -554,7 +558,7 @@ class GanonPhaseTests(unittest.TestCase):
                             break
                     staff.sync(f"at {GANON_LAIR} peace")
                     staff.must(f"transfer {client.name.lower()} {TEMPLE}", "")
-                time.sleep(6)       # a mobile pulse and more
+                advance(staff, pulses=SIX_SECONDS)   # a mobile pulse and more
                 debuffed = mob_stat(staff, GANON_LAIR, "ganon")
                 out["debuffed"] = hp_of(debuffed)
                 out["sleepless"] = "sleepless" in debuffed
@@ -573,7 +577,7 @@ class GanonPhaseTests(unittest.TestCase):
                 out["collapsed"] = hp_of(mob_stat(staff, GANON_LAIR, "ganon"))
                 # A heal does not lift him out of it.
                 staff.must(f"at {GANON_LAIR} restore ganon", "")
-                time.sleep(6)
+                advance(staff, pulses=SIX_SECONDS)
                 out["healed"] = hp_of(mob_stat(staff, GANON_LAIR, "ganon"))
                 monk.sync("wield arrow", timeout=60)
                 out["finish"] = monk.sync("shoot ganon", timeout=60)

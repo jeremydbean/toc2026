@@ -151,6 +151,21 @@ class ShardPlanTests(unittest.TestCase):
         self.assertLess(max(loads) - min(loads), max(durations.values()),
                         "balanced to within one module")
 
+    def test_an_unmeasured_live_module_is_guessed_high(self) -> None:
+        """Validate 47383634040: 79 unmeasured live modules took 14,176 s,
+        one 929 s, each guessed at the median (52 s)."""
+        runner = load(RUNNER, "toc_run_tests_guess")
+        with tempfile.TemporaryDirectory() as tmp:
+            tests = Path(tmp)
+            (tests / "test_new_live.py").write_text("from live_mud import LiveMud\nLiveMud()\n")
+            (tests / "test_new_text.py").write_text("import unittest\n")
+            durations = {f"test_m{n:03d}": float(n) for n in range(100)}
+            cost = runner.estimate(durations, tests)
+            self.assertEqual(cost("test_new_live"), 90.0)
+            self.assertEqual(cost("test_new_text"), 25.0)
+            self.assertEqual(cost("test_m050"), 50.0)
+            self.assertEqual(cost("test_m000"), runner.MIN_MODULE_COST)
+
     def test_tiny_modules_are_spread_not_piled(self) -> None:
         """Forty modules measured at 0 s once all landed on one shard."""
         runner = load(RUNNER, "toc_run_tests")

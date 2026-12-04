@@ -129,7 +129,7 @@ class DecideTests(unittest.TestCase):
             self.assertIsNone(RERUN.TEST_STEP.match(name))
 
     def test_never_a_build_quick_or_plan_failure(self) -> None:
-        for job in ("build", "quick", "plan", "build-sanitize"):
+        for job in ("build", "build-cmake", "quick", "plan", "build-sanitize"):
             ok, why, _ = self.decide(run(), jobs("tests (1)", job, "deploy-gate"))
             self.assertFalse(ok, job)
             self.assertIn(job, why)
@@ -319,10 +319,17 @@ class RerunArtifactTests(unittest.TestCase):
 
     def test_the_parser_sees_the_jobs(self) -> None:
         jobs_ = workflow_jobs(VALIDATE_YML.read_text())
-        for job in ("plan", "quick", "build", "build-sanitize", "tests", "tests-serial",
-                    "sanitize-tests", "deploy-gate"):
+        for job in ("plan", "quick", "build", "build-cmake", "build-sanitize", "tests",
+                    "tests-serial", "sanitize-tests", "deploy-gate"):
             self.assertIn(job, jobs_)
         self.assertEqual(job_needs(jobs_["build"]), ["plan"])
+        self.assertEqual(job_needs(jobs_["build-cmake"]), ["plan"])
+        # The shards wait for merc alone, never the CMake build; the gate
+        # waits for both.
+        for job in ("tests", "tests-serial"):
+            self.assertNotIn("build-cmake", job_needs(jobs_[job]))
+        self.assertIn("build-cmake", job_needs(jobs_["deploy-gate"]))
+        self.assertNotIn("cmake", jobs_["build"])
         self.assertEqual(upload_names(jobs_["plan"]), ["ci-plan"])
 
     def test_the_refresh_reads_the_newest_attempts_durations(self) -> None:

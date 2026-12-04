@@ -86,12 +86,41 @@ def load_durations(path: Path) -> dict[str, float]:
 MIN_MODULE_COST = 2.0
 
 
-def estimate(durations: dict[str, float]):
+# A module tests/ci_durations.json has no time for yet is guessed from the
+# ones it has. One that boots game servers is guessed high, at this
+# percentile: Validate 47383634040 ran 90 unmeasured modules, 79 of them
+# live, which took 14,176 s between them (one alone 929 s) where the
+# median guess gave each 52 s, and the shard they piled onto set the run's
+# length. One that boots none is guessed low.
+UNMEASURED_LIVE_PERCENTILE = 0.90
+UNMEASURED_OTHER_PERCENTILE = 0.25
+SERVER_MARKERS = ("LiveMud(", "find_binary", "TOC_SERVER_BINARY")
+
+
+def boots_servers(module: str, tests: Path | None = None) -> bool:
+    try:
+        text = ((tests or TESTS) / f"{module}.py").read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return True             # unreadable: assume the costly kind
+    return any(marker in text for marker in SERVER_MARKERS)
+
+
+def estimate(durations: dict[str, float], tests: Path | None = None):
     known = sorted(durations.values())
-    default = known[len(known) // 2] if known else 30.0
+
+    def percentile(q: float, fallback: float) -> float:
+        return known[min(len(known) - 1, int(q * len(known)))] if known else fallback
+
+    live_guess = percentile(UNMEASURED_LIVE_PERCENTILE, 30.0)
+    other_guess = percentile(UNMEASURED_OTHER_PERCENTILE, 30.0)
+    guesses: dict[str, float] = {}
 
     def cost(module: str) -> float:
-        return max(MIN_MODULE_COST, durations.get(module, default))
+        if module in durations:
+            return max(MIN_MODULE_COST, durations[module])
+        if module not in guesses:
+            guesses[module] = live_guess if boots_servers(module, tests) else other_guess
+        return max(MIN_MODULE_COST, guesses[module])
     return cost
 
 
@@ -150,10 +179,12 @@ class Runner:
             except subprocess.TimeoutExpired:
                 continue
             # The leader is gone; anything else in the group is a stray
-            # server. A plain SIGKILL to the group finishes it.
+            # server. A plain SIGKILL to the group finishes it. An empty
+            # group is ESRCH on Linux and can be EPERM on macOS (only the
+            # reaped leader's zombie entry left): both mean nothing is left.
             try:
                 os.killpg(proc.pid, signal.SIGKILL)
-            except ProcessLookupError:
+            except (ProcessLookupError, PermissionError):
                 pass
             return
 

@@ -356,7 +356,7 @@ class GatePlanTests(unittest.TestCase):
 
     def needs(self, **override):
         base = {"plan": "success", "quick": "success", "build": "success",
-                "build-sanitize": "skipped", "tests": "success", "tests-serial": "skipped",
+                "build-cmake": "success", "build-sanitize": "skipped", "tests": "success", "tests-serial": "skipped",
                 "sanitize-tests": "skipped"}
         base.update(override)
         return {k: {"result": v} for k, v in base.items()}
@@ -387,6 +387,11 @@ class GatePlanTests(unittest.TestCase):
                             self.evaluate(runs, self.partial(), self.needs(tests="cancelled"))))
         self.assertTrue(any("`quick`" in p for p in
                             self.evaluate(runs, self.partial(), self.needs(quick="skipped"))))
+        # The CMake build is its own job now; a plan that builds needs it.
+        for result in ("failure", "skipped", "cancelled"):
+            self.assertTrue(any("`build-cmake`" in p for p in
+                                self.evaluate(runs, self.partial(),
+                                              self.needs(**{"build-cmake": result}))), result)
         # A job the plan did not need, and that ran and failed, still fails.
         self.assertTrue(any("`build-sanitize`" in p for p in
                             self.evaluate(runs, self.partial(),

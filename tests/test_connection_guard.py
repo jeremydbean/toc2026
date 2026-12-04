@@ -335,8 +335,14 @@ class GuardLiveTests(unittest.TestCase):
                 client.expect("by what name", "name:")
                 client.send("Zguardfresh")
                 client.expect("Did I get", timeout=20)
-            log = (mud.root / "log" / "toc.log").read_text(encoding="latin-1")
+                # Read while it is still connected: hanging up at "Did I
+                # get that right?" is a strike of its own ("closed before
+                # a password prompt"), and a server that serves input
+                # between pulses (TOC_TEST_FAST_INPUT) logs it before a
+                # read after the close.
+                log = (mud.root / "log" / "toc.log").read_text(encoding="latin-1")
         self.assertNotIn("Connection guard: 127.0.0.1 paused", log)
+        self.assertEqual(log.count("timed out at the prompt; not counted"), 3, log[-1500:])
 
     def test_a_player_address_is_never_blocked(self) -> None:
         env = {"TOC_GUARD_LOOPBACK": "1", "TOC_GUARD_STRIKES": "3"}

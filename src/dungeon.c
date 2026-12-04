@@ -2427,7 +2427,11 @@ static void dungeon_complete( DUNGEON_RUN *run )
 {
     int i, f = run->floors - 1, present = 0;
     bool deathless = true, shrine = false, full = true;
-    long secs = (long) ( current_time - run->started );
+    /* At least a second: a clear's time is also its "has cleared" mark
+       (dungeon_best 0 is "never", which keeps Hard mode shut), and a run
+       begun and cleared inside one wall-clock second -- a test server
+       answering between pulses -- would otherwise record none. */
+    long secs = UMAX( 1L, (long) ( current_time - run->started ) );
     OBJ_INDEX_DATA *plight = get_obj_index( OBJ_VNUM_DUNGEON_LIGHT );
 
     if ( run->complete )

@@ -39,6 +39,8 @@ from pathlib import Path
 
 from live_mud import LiveMud, SPARRING_GUARD, create_character, login, patch_player_file, skip_reason
 
+# Long module: its worlds serve each line at once (LiveMud(fast_input=True));
+# none of its tests leans on a pulse between one client's commands (CI phase 2).
 SKIP = skip_reason()
 PW = "Zholpass1"
 SQUARE, TEMPLE, FLOOR = 2401, 4207, 32700
@@ -191,7 +193,7 @@ class CalendarSpecTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class HolidayCalendarMatrixLiveTests(unittest.TestCase):
     def test_holidays_on_answers_every_boundary(self) -> None:
-        with LiveMud() as mud:
+        with LiveMud(fast_input=True) as mud:
             make(mud, "Zholmatrix", Levl=20, Room=TEMPLE)
             with mud.connect(timeout=120) as client:
                 login(client, "Zholmatrix", PW)
@@ -225,7 +227,7 @@ class HolidayVendorLifecycleLiveTests(unittest.TestCase):
             date_file = Path(tmp) / "today"
             date_file.write_text(LOVE + "\n", encoding="ascii")
             env = {"TOC_SEASON": None, "TOC_DATE_FILE": str(date_file)}
-            with LiveMud(extra_env=env, fixtures=True) as mud:
+            with LiveMud(fast_input=True, extra_env=env, fixtures=True) as mud:
                 make(mud, "Zholstaff", Levl=70, Room=SQUARE)
                 with mud.connect(timeout=120) as staff:
                     login(staff, "Zholstaff", PW)
@@ -305,7 +307,7 @@ class HolidayVendorLifecycleLiveTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class EventBossLifecycleLiveTests(unittest.TestCase):
     def test_boss_identity_removal_defeat_and_room_messages(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        with LiveMud(fast_input=True, fixtures=True) as mud:
             make(mud, "Zholstaff", Levl=70, Room=SQUARE)
             make(mud, "Zholwatcher", Levl=20, Room=SQUARE)
             make(mud, "Zholherald", Levl=20, Room=TEMPLE)
@@ -385,7 +387,7 @@ class EggHuntLiveTests(unittest.TestCase):
             date_file = Path(tmp) / "today"
             date_file.write_text(NOBLEGARDEN + "\n", encoding="ascii")
             env = {"TOC_SEASON": None, "TOC_DATE_FILE": str(date_file)}
-            with LiveMud(extra_env=env, fixtures=True) as mud:
+            with LiveMud(fast_input=True, extra_env=env, fixtures=True) as mud:
                 make(mud, "Zholstaff", Levl=70, Room=FLOOR)
                 with mud.connect(timeout=120) as staff:
                     login(staff, "Zholstaff", PW)
@@ -420,7 +422,7 @@ class EggHuntLiveTests(unittest.TestCase):
             date_file = Path(tmp) / "today"
             date_file.write_text(NOTHING + "\n", encoding="ascii")
             env = {"TOC_SEASON": None, "TOC_DATE_FILE": str(date_file)}
-            with LiveMud(extra_env=env, fixtures=True) as mud:
+            with LiveMud(fast_input=True, extra_env=env, fixtures=True) as mud:
                 make(mud, "Zholstaff", Levl=70, Room=FLOOR)
                 make(mud, "Zholkeeper", Levl=20, Room=TEMPLE)
                 with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as keeper:
