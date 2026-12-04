@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796350129
+LogO 1796350167
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 660942
+Plyd 660980
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 874 18 51
-MeleeRatio 1380 18
+SkillDamage 787 19 51
+MeleeRatio 1642 19
 Scro 22
 Room 39800
 Dungeon 4 1796351329 20790 50 0
-DRenown 4 4 0 20790 4 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 1 1 20 1 -
+DRenown 4 4 0 20790 4 0 0 0 0 20791 2970 0 4 1 0 1 5 0 6 1 0 1 20 1 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 140
+NewCopp 141
 NewSilv 200067
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 30
+AchKills 31
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -112,7 +112,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796350129
+LastOut  1796350167
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796339037
@@ -125,8 +125,8 @@ SesDead  0
 SesQuest 0
 QuestPnts 140
 QuestStrk 2
-Exp  115315
-Act  131288
+Exp  115350
+Act  132312
 AfBy 512
 Comm 24576
 Mounted 0
@@ -158,12 +158,12 @@ Pos  8
 Tutorial 0 8
 Save  -7
 Alig  -950
-Hit   45
+Hit   42
 Dam   17
-ACs -81 -81 -95 -39
+ACs -76 -76 -90 -34
 Wimp  150
 Attr 20 16 18 18 19
-AMod 3 3 -1 -1 -1
+AMod 3 3 -1 2 -1
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -832,7 +832,7 @@ End
 #O
 Vnum 5720
 Nest 0
-Wear -1
+Wear 16
 Lev  50
 Cost 90000000
 Cond 100
@@ -856,7 +856,7 @@ Name keen dirk magic~
 ShD  a Keen dirk~
 Desc A Keen dirk lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  51
 Cost 27581004
 Cond 100

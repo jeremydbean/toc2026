@@ -59939,3 +59939,15 @@
 1796350129	cmd	Astarte	51	40000	dungeon.are	standing	100	16	-	dungeon	start	Found for you: Doombinding of Devota. // About the same as the Girth of Real Heroism. // Hollis Vane unlocks the grille.  "The Grey Warrens," he says.	-	+
 1796350130	cmd	Astarte	51	40000	dungeon.are	standing	100	0	-	look		The foot of the scree //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.  The way you came in is a slope of	-	+
 1796350132	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	east		A miners' shrine //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.  A cairn of pale stone	-	+
+1796350140	refused	Astarte	51	40001	dungeon.are	fighting	99	1	fight	(unknown)		Huh?	refusal:unknown-command	-
+1796350143	cmd	Astarte	51	40001	dungeon.are	fighting	99	0	fight	damagenumbers		Actual Damage Numbers will appear.	-	-
+1796350155	cmd	Astarte	51	40001	dungeon.are	fighting	97	0	fight	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    (Glowing) the Ring of Real Heroism	-	+
+1796350157	cmd	Astarte	51	40001	dungeon.are	fighting	96	0	fight	inventory		You are carrying: //      a Battleworn jerkin //      Fine leggings	-	+
+1796350159	cmd	Astarte	51	40001	dungeon.are	fighting	96	0	fight	wear	dag	You stop using a Keen dirk. // You wield Heartseaker. // Heartseaker feels like a part of you!	-	-
+1796350163	cmd	Astarte	51	40001	dungeon.are	fighting	100	0	fight	wear	cry	The Crystalline Royal Cloak rejects you: it is for the light (Kind or brighter), and you are Fiend.	-	-
+1796350165	coin	Astarte	51	40001	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1226626841
+1796350167	laid	-	0	0	-	863	herb	34	an amaranth plant	20544	emerald.are	scatter
+1796350167	laid	-	0	0	-	864	herb	53	a huckleberry	20585	emerald.are	scatter
+1796350167	laid	-	0	0	-	865	component	73	a roper's tentacle	18019	icekeep.are	scatter
+1796350168	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	look		A miners' shrine //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.  A cairn of pale stone	-	+
+1796350172	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	look	in cor	Corpse of a goblin captain contains: //      Nothing.	-	-
