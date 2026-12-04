@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796353623
+LogO 1796353690
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 664436
+Plyd 664503
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 278 36 51
-MeleeRatio 1321 36
+SkillDamage 637 39 51
+MeleeRatio 1445 39
 Scro 22
 Room 39800
-Dungeon 4 1796351329 20790 50 0
-DRenown 4 4 0 20790 4 0 0 0 0 20791 2970 0 4 1 0 1 5 0 6 1 0 1 20 1 -
+Dungeon 4 1796351329 20791 50 0
+DRenown 8 8 0 20791 4 0 0 0 0 20791 2970 0 4 1 0 1 5 1 6 1 0 1 20 2 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 179
+NewCopp 182
 NewSilv 300067
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 69
+AchKills 72
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -109,12 +109,12 @@ Achv loot-magic 1796339281
 Achv gem-first 1796350726
 Achv gem-perfect 1796350726
 Achv mimic 1796339664
-AchCount dungeon-floors 1
+AchCount dungeon-floors 2
 AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796353623
+LastOut  1796353690
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796339037
@@ -125,9 +125,9 @@ SesKill  29
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 140
+QuestPnts 190
 QuestStrk 2
-Exp  117258
+Exp  118177
 Act  132312
 AfBy 512
 Comm 24576
@@ -160,8 +160,8 @@ Pos  8
 Tutorial 0 8
 Save  -7
 Alig  -950
-Hit   42
-Dam   17
+Hit   49
+Dam   21
 ACs -91 -91 -105 -49
 Wimp  150
 Attr 20 16 18 18 19
@@ -232,6 +232,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
+AffD 'bless'   0   9   4  19          0          0
+AffD 'bless'   0   9   7  18          0          0
 End
 
 #O
@@ -1152,6 +1154,43 @@ Cond 100
 Repd 0
 Val  51 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound cuff common~
+ShD  a Sound cuff~
+Desc A Sound cuff lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound cuff common provenance~ a Sound cuff, item level 51.
+Quality: common; made for a thief.
+Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796353630000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name rusted sash junk~
+ShD  a Rusted sash~
+Desc A Rusted sash lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe rusted sash junk provenance~ a Rusted sash, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 3 of The Grey Warrens (run 4), 2026-12-04; serial 1796353654000.
+~
 End
 
 #END
