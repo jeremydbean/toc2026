@@ -59980,3 +59980,11 @@
 1796350275	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	scan		a Giant                            -to the North.	-	-
 1796350278	laid	-	0	0	-	878	herb	45	a sarsaparilla vine	4655	dresden.are	scatter
 1796350345	laid	-	0	0	-	879	component	70	a dragon tooth	9910	valhalla.are	scatter
+1796350392	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	look		A bat-haunted gallery //   Pale fungus glows faintly in the seams of the rock.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1796350393	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	scan		a Giant                            -to the North.	-	-
+1796350397	cmd	Astarte	51	40006	dungeon.are	standing	100	0	-	north		A treacherous passage //   The ceiling drops so low here that you must stoop.  Pale fungus glows // faintly in the seams of the rock.  The ledge here is undercut and the	-	+
+1796350397	coin	Astarte	51	40006	dungeon.are	+1	loot	autoloot	corpse of a Giant	1226626846
+1796350397	cmd	Astarte	51	40006	dungeon.are	standing	99	1	-	bs	gia	Your backstab does UNSPEAKABLE things to a Giant! [-2015] // Your backstab does UNSPEAKABLE things to a Giant! [-1951] // A Giant is DEAD!!	-	+
+1796350404	laid	-	0	0	-	882	herb	50	a head of cabbage	12023	froboz.are	scatter
+1796350409	cmd	Astarte	51	40007	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A cavern of broken columns	-	+
+1796350409	cmd	Astarte	51	40007	dungeon.are	standing	99	0	-	look		A cavern of broken columns //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+

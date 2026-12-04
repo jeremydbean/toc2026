@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796350345
+LogO 1796350404
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 661158
+Plyd 661217
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -61,7 +61,7 @@ DRenown 4 4 0 20790 4 0 0 0 0 20791 2970 0 4 1 0 1 5 0 6 1 0 1 20 1 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 145
+NewCopp 146
 NewSilv 200067
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 35
+AchKills 36
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -112,7 +112,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796350345
+LastOut  1796350404
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796339037
@@ -125,7 +125,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 140
 QuestStrk 2
-Exp  115462
+Exp  115482
 Act  132312
 AfBy 512
 Comm 24576
@@ -230,8 +230,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'bless'   0   7   4  19          0          0
-AffD 'bless'   0   7   7  18          0          0
+AffD 'bless'   0   6   4  19          0          0
+AffD 'bless'   0   6   7  18          0          0
 End
 
 #O
