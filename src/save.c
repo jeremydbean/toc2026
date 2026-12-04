@@ -5877,7 +5877,7 @@ void fread_pet( CHAR_DATA *ch, FILE *fp )
     	    KEY( "Sex",		pet->sex,		(sh_int)(fread_number(fp)));
 	    KEYS( "ShD",		pet->short_descr );
     	    break;
-    	}
+	}
 
 	/* After the switch: inside it, behind case 'S''s break, this never
 	   ran, so an unknown key's values were read as the next keys
