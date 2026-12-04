@@ -36,9 +36,10 @@ void	say_spell	args( ( CHAR_DATA *ch, int sn ) );
 
 
 /*
- * Lookup a skill by name.
+ * Lookup a skill by name: the first skill (table order) the name is a
+ * prefix of, case aside.
  */
-int skill_lookup( const char *name )
+static int skill_lookup_scan( const char *name )
 {
     int sn;
 
@@ -52,6 +53,72 @@ int skill_lookup( const char *name )
     }
 
     return -1;
+}
+
+/* Performance pass (Dec 4, 2026): combat and tick code asks skill_lookup
+   for the same few names many times a second, and each ask was a scan of
+   the whole table. skill_table is const, and the scan's answer depends
+   only on the name with LOWER() applied to each letter (str_prefix and the
+   first-letter check both compare LOWER'd letters), so the answer is
+   remembered by that folded name. Prefix semantics are the scan's own: an
+   ask the memo has not seen runs the scan. Player-typed names reach here
+   too (CAST), so the memo is bounded: names longer than the key, and any
+   ask once the memo is full, just scan; misses stop being remembered once
+   it is half full, so junk cannot crowd out real names. */
+#define SKILL_MEMO_SLOTS	4096	/* power of two */
+#define SKILL_MEMO_MAX		3072
+#define SKILL_MEMO_KEY		40
+
+struct skill_memo
+{
+    char	key[SKILL_MEMO_KEY];
+    int		sn;			/* SKILL_MEMO_EMPTY: unused slot */
+};
+
+#define SKILL_MEMO_EMPTY	(-2)
+
+static struct skill_memo skill_memo_table[SKILL_MEMO_SLOTS];
+static int skill_memo_used = -1;	/* -1: slots not yet marked empty */
+
+int skill_lookup( const char *name )
+{
+    char key[SKILL_MEMO_KEY];
+    unsigned long hash = 2166136261UL;
+    size_t len, slot;
+    int sn;
+
+    for ( len = 0; name[len] != '\0'; len++ )
+    {
+	if ( len + 1 >= sizeof(key) )
+	    return skill_lookup_scan( name );
+	key[len] = LOWER(name[len]);
+	hash = ( ( hash ^ (unsigned char) key[len] ) * 16777619UL ) & 0xffffffffUL;
+    }
+    key[len] = '\0';
+
+    if ( skill_memo_used < 0 )
+    {
+	for ( slot = 0; slot < SKILL_MEMO_SLOTS; slot++ )
+	    skill_memo_table[slot].sn = SKILL_MEMO_EMPTY;
+	skill_memo_used = 0;
+    }
+
+    for ( slot = hash & ( SKILL_MEMO_SLOTS - 1 );
+	  skill_memo_table[slot].sn != SKILL_MEMO_EMPTY;
+	  slot = ( slot + 1 ) & ( SKILL_MEMO_SLOTS - 1 ) )
+    {
+	if ( !strcmp( skill_memo_table[slot].key, key ) )
+	    return skill_memo_table[slot].sn;
+    }
+
+    sn = skill_lookup_scan( name );
+    if ( skill_memo_used >= SKILL_MEMO_MAX
+    ||   ( sn < 0 && skill_memo_used >= SKILL_MEMO_MAX / 2 ) )
+	return sn;
+    memcpy( skill_memo_table[slot].key, key, len + 1 );
+    skill_memo_table[slot].sn = sn;
+    skill_memo_used++;
+    return sn;
 }
 
 

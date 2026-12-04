@@ -1065,6 +1065,7 @@ void game_loop_unix( int control )
     struct timeval last_time;
     struct sigaction shutdown_action;
     long last_watchdog_ms;
+    int webadmin_pulse = PULSE_PER_SECOND - 1;  /* the first pass reads it */
 
     signal( SIGPIPE, SIG_IGN );
     memset( &shutdown_action, 0, sizeof(shutdown_action) );
@@ -1116,9 +1117,16 @@ void game_loop_unix( int control )
         recycle_flush();
 
         /*
-         * Process any queued web-admin actions before polling descriptors.
+         * Process any queued web-admin actions before polling descriptors:
+         * once a second, not every pulse (performance pass, Dec 4, 2026:
+         * the stat() of an empty queue was four a second). Every writer
+         * waits seconds for an action to be picked up.
          */
-        process_web_admin_queue();
+        if ( ++webadmin_pulse >= PULSE_PER_SECOND )
+        {
+            webadmin_pulse = 0;
+            process_web_admin_queue();
+        }
         oracle_process_queries();
 
 
@@ -5679,7 +5687,7 @@ void process_web_admin_queue(void)
     struct flock lock;
 #endif
 
-    /* Leave an empty queue alone; this check runs every game-loop pulse. */
+    /* Leave an empty queue alone; this check runs once a second. */
     if (stat(QUEUE_FILE, &fst) == -1 || fst.st_size == 0)
         return;
 

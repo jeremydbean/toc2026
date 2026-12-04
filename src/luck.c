@@ -226,18 +226,25 @@ bool luck_second_chance( CHAR_DATA *ch, const char *what )
  */
 
 /* Tests: TOC_LUCK_ROLLS=always lands every luck roll while any luck is
-   held (as luck_roll does); =never lands none. */
+   held (as luck_roll does); =never lands none. Read once, on the first
+   roll: tests set it before the game starts and nothing changes it after
+   (performance pass, Dec 4, 2026: no getenv on every roll). */
 static int luck_forced( void )
 {
-    const char *how = getenv( "TOC_LUCK_ROLLS" );
+    static int forced = 2;      /* 2: not read yet */
 
-    if ( how == NULL )
-        return 0;
-    if ( !strcmp( how, "always" ) )
-        return 1;
-    if ( !strcmp( how, "never" ) )
-        return -1;
-    return 0;
+    if ( forced == 2 )
+    {
+        const char *how = getenv( "TOC_LUCK_ROLLS" );
+
+        if ( how != NULL && !strcmp( how, "always" ) )
+            forced = 1;
+        else if ( how != NULL && !strcmp( how, "never" ) )
+            forced = -1;
+        else
+            forced = 0;
+    }
+    return forced;
 }
 
 int luck_chance( CHAR_DATA *ch, int chance, int full )
@@ -299,9 +306,16 @@ bool luck_skill_rescue( CHAR_DATA *ch )
     int bonus;
 
     /* A player's own roll: a pet's skills are its own. The tests' forced
-       luck is left out, so a lucky test character's skills still miss. */
-    const char *forced = getenv( "TOC_LUCK_RESCUE" );
+       luck is left out, so a lucky test character's skills still miss.
+       The switch is read once, on the first call (set before boot). */
+    static const char *forced = NULL;
+    static bool forced_read = false;
 
+    if ( !forced_read )
+    {
+        forced = getenv( "TOC_LUCK_RESCUE" );
+        forced_read = true;
+    }
     if ( ch == NULL || IS_NPC(ch) || luck_forced() < 0 )
         return false;
     bonus = luck_bonus( ch );
