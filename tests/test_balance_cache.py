@@ -310,6 +310,30 @@ class BalanceCacheTests(unittest.TestCase):
         self.assertEqual(balance.seen_drops(loaded), balance.seen_drops(self.path))
 
 
+async def wait_for_start(task: "asyncio.Task", started: threading.Event,
+                         timeout: float = 10.0) -> None:
+    """Wait until started is set while task runs. Bounded: CI run
+    47383976688 waited here until the 1,200 s module kill because the
+    request failed before the parse began. A task that ends first is
+    awaited, so its own exception is what the test reports; one that
+    answers instead fails with its reply; past the deadline the task is
+    cancelled and awaited."""
+    deadline = time.perf_counter() + timeout
+    while not started.is_set():
+        if task.done():
+            response = await task          # re-raises the request's own error
+            raise AssertionError(f"the request answered {response.status_code} before the "
+                                 f"parse began: {response.text[:500]}")
+        if time.perf_counter() > deadline:
+            task.cancel()
+            try:
+                await task
+            except BaseException:          # its cancel, or whatever it raised
+                pass
+            raise AssertionError(f"the parse did not begin within {timeout:g} s")
+        await asyncio.sleep(0.01)
+
+
 @unittest.skipIf(WEB_SKIP is not None, WEB_SKIP or "")
 class BalanceOffTheEventLoopTests(unittest.TestCase):
     def test_a_fast_route_answers_while_the_feed_is_parsed(self) -> None:
@@ -331,8 +355,7 @@ class BalanceOffTheEventLoopTests(unittest.TestCase):
             transport = httpx.ASGITransport(app=server.app)
             async with httpx.AsyncClient(transport=transport, base_url="http://test") as client:
                 leveling = asyncio.create_task(client.get("/api/leveling", params={"level": 20}))
-                while not started.is_set():
-                    await asyncio.sleep(0.01)
+                await wait_for_start(leveling, started)
                 health = await client.get("/api/health")
                 # From the parse starting to the other route's answer: on
                 # the event loop, the parse's whole 1.5 s.
@@ -350,6 +373,59 @@ class BalanceOffTheEventLoopTests(unittest.TestCase):
         self.assertEqual(health.status_code, 200)
         self.assertLess(fast, 0.75, "the health check waited on the parse")
         self.assertEqual(leveling.status_code, 200)
+
+
+class WaitForStartTests(unittest.TestCase):
+    """The bounded wait itself, without a web stack: each way the request
+    can end before the parse begins fails in well under a second."""
+
+    def run_wait(self, body, timeout=10.0):
+        started = threading.Event()
+
+        async def scenario():
+            task = asyncio.create_task(body(started))
+            began = time.perf_counter()
+            try:
+                await wait_for_start(task, started, timeout)
+            finally:
+                self.elapsed = time.perf_counter() - began
+        asyncio.run(scenario())
+
+    def test_a_request_that_raises_first_reports_its_own_error(self) -> None:
+        async def body(_started):
+            raise RuntimeError("synthetic: the route failed before the parse")
+        with self.assertRaisesRegex(RuntimeError, "synthetic: the route failed"):
+            self.run_wait(body)
+        self.assertLess(self.elapsed, 1.0)
+
+    def test_a_request_that_answers_first_fails_with_the_answer(self) -> None:
+        from types import SimpleNamespace
+
+        async def body(_started):
+            return SimpleNamespace(status_code=500, text="Internal Server Error")
+        with self.assertRaisesRegex(AssertionError, "answered 500 before the parse began"):
+            self.run_wait(body)
+        self.assertLess(self.elapsed, 1.0)
+
+    def test_a_parse_that_never_starts_times_out_and_cancels(self) -> None:
+        cancelled = []
+
+        async def body(_started):
+            try:
+                await asyncio.sleep(60)
+            except asyncio.CancelledError:
+                cancelled.append(True)
+                raise
+        with self.assertRaisesRegex(AssertionError, "did not begin within 0.2 s"):
+            self.run_wait(body, timeout=0.2)
+        self.assertEqual(cancelled, [True])
+        self.assertLess(self.elapsed, 2.0)
+
+    def test_a_started_parse_returns(self) -> None:
+        async def body(started):
+            started.set()
+            await asyncio.sleep(0.05)
+        self.run_wait(body)
 
 
 if __name__ == "__main__":

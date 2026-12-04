@@ -98,12 +98,14 @@ modules=($(printf '%s\n' "${modules[@]}" | sort -u))
 # ---- the image: CI's runner, ubuntu-24.04 with what validate.yml installs --
 # build: build-essential cmake libcrypt-dev zlib1g-dev ccache; tests: gcc
 # gdb lua5.4; the runner image's own git, rsync, util-linux (flock,
-# unshare), sudo, node and Python 3.12 with the two requirements files.
+# unshare), sudo, node and Python 3.12 with the two requirements files,
+# pinned by ci-constraints.txt as CI pins them.
 # CI runs as an unprivileged user with passwordless sudo, and so does this:
 # some tests behave differently as root.
 build_dir=$(mktemp -d "${TMPDIR:-/tmp}/toc-prepush-image.XXXXXX")
 trap 'rm -rf "$build_dir"' EXIT
 cat webadmin/requirements.txt scripts/requirements.txt > "$build_dir/requirements.txt"
+cp ci-constraints.txt "$build_dir/constraints.txt"
 cat > "$build_dir/Dockerfile" <<'DOCKERFILE'
 FROM ubuntu:24.04
 ENV DEBIAN_FRONTEND=noninteractive
@@ -114,9 +116,9 @@ RUN apt-get update \
     python3 python3-venv nodejs \
  && ln -s /usr/bin/lua5.4 /usr/local/bin/lua \
  && rm -rf /var/lib/apt/lists/*
-COPY requirements.txt /tmp/requirements.txt
+COPY requirements.txt constraints.txt /tmp/
 RUN python3 -m venv /opt/venv \
- && /opt/venv/bin/pip install --no-cache-dir -r /tmp/requirements.txt
+ && /opt/venv/bin/pip install --no-cache-dir -c /tmp/constraints.txt -r /tmp/requirements.txt
 RUN useradd --create-home --uid 1001 --shell /bin/bash runner \
  && echo 'runner ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/runner \
  && mkdir -p /ccache /work /out && chown runner:runner /ccache /work /out
@@ -124,7 +126,7 @@ ENV PATH=/opt/venv/bin:$PATH CCACHE_DIR=/ccache PYTHONUNBUFFERED=1
 USER runner
 DOCKERFILE
 sha256() { if command -v sha256sum >/dev/null; then sha256sum; else shasum -a 256; fi; }
-tag="toc-prepush:$({ cat "$build_dir/Dockerfile" "$build_dir/requirements.txt"
+tag="toc-prepush:$({ cat "$build_dir/Dockerfile" "$build_dir/requirements.txt" "$build_dir/constraints.txt"
                     echo "${PREPUSH_PLATFORM:-native}"; } | sha256 | cut -c1-12)"
 platform_args=()
 [ -n "${PREPUSH_PLATFORM:-}" ] && platform_args=(--platform "$PREPUSH_PLATFORM")

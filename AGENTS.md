@@ -9387,3 +9387,44 @@ Answers are unchanged (same JSON and HTML); only where the work runs and how oft
   - `test_large_answers_are_gzipped_and_websockets_are_untouched`
 
   They use `os.utime(ns=...)` so a same-size rewrite always gets a new stamp, however coarse the clock is.
+
+## CI reliability, phase 1 (Dec 4, 2026)
+
+- **Pinned Python packages.** `ci-constraints.txt` pins every package, direct and
+  transitive, that `webadmin/requirements.txt` and `scripts/requirements.txt` resolve to
+  on Python 3.12 / Linux. CI (quick, tests, tests-serial), `scripts/prepush-linux.sh`,
+  `docker/Dockerfile`, `deploy/toc-restore` and `scripts/toc_native.sh` install with
+  `-c ci-constraints.txt` (the last two fall back to the ranges, with a warning, on a
+  Python the pins do not fit). The requirements files stay ranges for people and
+  Dependabot. **Refresh with one command** (needs Docker), then commit the file:
+  `scripts/ci/refresh-constraints.sh`. A Dependabot bump past a pin fails CI's install
+  until the refresh is run in its PR -- that is the point. Why: Validate 47388068088,
+  opentelemetry-api 1.46 broke every FastAPI request with no change of ours.
+- **Dashboard request smoke.** The quick job runs `scripts/ci/web_smoke.py`: real
+  requests through FastAPI and every middleware, seconds after install, so a broken
+  dependency set fails there and not in every web test of every shard.
+- **Doc contracts.** `scripts/ci/classify.py`'s `doc_contract_modules` no longer does a
+  substring search. A test module is a contract for a document only when its code reads
+  the repository's copy: a string that is the whole repo-relative path
+  (`read("wiki/x.md")`), or a join from `ROOT`/`REPO`/`REPO_ROOT` (or a name assigned one).
+  Comments, docstrings, dict keys (fixture repos) and joins from a temp dir do not count.
+  Name throwaway fixture files however you like now, AGENTS.md included.
+- **In-job retry.** `scripts/ci/run_tests.py --retries N` (CI passes 1 for normal, serial
+  and sanitizer shards; 0 locally, or `TOC_TEST_RETRIES`). A failed or errored module runs
+  again at once in the same job. A pass on retry counts, but the record keeps `retried`,
+  `attempts` and `first_failure`, the failed attempt's log stays as
+  `logs/<module>.attemptN.log`, and the step summary and the deploy gate's summary list it
+  under "Flaky modules (passed on retry)". Never retried: a timeout, a cancel, or any
+  module whose record, log or artifacts show a sanitizer report (the gate also refuses a
+  retried record whose first failure names one).
+- **Job-level re-runs only for setup faults.** `scripts/ci/rerun_flakes.py` re-runs a failed
+  shard once (was twice), and only when every failed shard failed in a setup step
+  (checkout, install, a download). A failed, hung or cancelled test step is never re-run:
+  its modules already had their retry.
+- **Local pre-push hook.** `git config core.hooksPath .githooks` once per clone. Before a
+  push it runs, in a few seconds, `git diff --check` and `scripts/check_changes_entry.sh`
+  over what the remote lacks, and `tests.test_ci_classify` when `tests/` or `scripts/ci/`
+  changed. Skip once with `git push --no-verify` or `TOC_SKIP_PRE_PUSH=1`.
+- **test_balance_cache's hang.** Its wait for the parse is bounded (10 s), and a request
+  that ends before the parse starts fails the test at once with its own error instead of
+  sitting until the 1,200 s module timeout (CI run 47383976688).

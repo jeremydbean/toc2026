@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# A few seconds of CI's cheapest checks before a push leaves this machine,
+# so a stray tab or a missing changes entry fails here instead of in
+# Validate's quick job half an hour later. Enable once per clone:
+#
+#   git config core.hooksPath .githooks
+#
+# Checks the commits being pushed, from what the remote has (or origin/main
+# when the remote's tip is not here):
+#   * git diff --check, as scripts/validate.sh's whitespace check does it;
+#   * scripts/check_changes_entry.sh (area/changes.dat for game changes);
+#   * tests/test_ci_classify, when tests/ or scripts/ci/ changed.
+# Skip once with git push --no-verify, or TOC_SKIP_PRE_PUSH=1.
+set -u
+[ "${TOC_SKIP_PRE_PUSH:-0}" = "1" ] && exit 0
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+zero=0000000000000000000000000000000000000000
+status=0
+while read -r _local_ref local_sha _remote_ref remote_sha; do
+  [ -z "${local_sha:-}" ] && continue
+  [ "${local_sha//0/}" = "" ] && continue            # deleting a ref
+  base=""
+  if [ "${remote_sha//0/}" != "" ] && git cat-file -e "${remote_sha}^{commit}" 2>/dev/null; then
+    base=$remote_sha
+  elif git rev-parse -q --verify origin/main >/dev/null; then
+    base=$(git merge-base origin/main "$local_sha" 2>/dev/null || true)
+  fi
+  if [ -z "$base" ]; then
+    echo "pre-push: no base to compare ${local_sha:0:9} with; skipped"
+    continue
+  fi
+  [ "$base" = "$local_sha" ] && continue
+
+  if ! git diff --check "$base" "$local_sha" -- . ':(exclude)log' ':(exclude)player' \
+       ':(exclude)gods' ':(exclude)heroes' ':(exclude,glob)area/*.txt'; then
+    echo "pre-push: whitespace errors above (Validate quick would fail)" >&2
+    status=1
+  fi
+  if ! out=$(scripts/check_changes_entry.sh "$base" "$local_sha" 2>&1); then
+    printf '%s\n' "$out" >&2
+    echo "pre-push: add an area/changes.dat entry, or [no changes entry] in a commit message" >&2
+    status=1
+  fi
+  if git diff --name-only "$base" "$local_sha" -- tests scripts/ci | grep -q .; then
+    if ! out=$(python3 -m unittest tests.test_ci_classify 2>&1); then
+      printf '%s\n' "$out" | tail -30 >&2
+      echo "pre-push: tests.test_ci_classify failed" >&2
+      status=1
+    fi
+  fi
+done
+[ "$status" -ne 0 ] && echo "pre-push: push stopped (git push --no-verify to override)" >&2
+exit "$status"

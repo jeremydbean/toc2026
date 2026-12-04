@@ -32,11 +32,17 @@ import argparse
 import fnmatch
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 TESTS = Path(os.environ.get("TOC_TESTS_DIR") or ROOT / "tests")
+# run_tests.py's, which tests/test_ci_runner.py holds equal to this.
+SANITIZER_REPORT_RE = re.compile(
+    r"ERROR: (?:AddressSanitizer|LeakSanitizer|MemorySanitizer|ThreadSanitizer)"
+    r"|SUMMARY: (?:AddressSanitizer|UndefinedBehaviorSanitizer)"
+    r"|runtime error: ")
 
 
 def load_runs(directory: Path) -> list[dict]:
@@ -140,6 +146,7 @@ def evaluate(runs: list[dict], needs: dict, expected: list[str], serial: list[st
             problems.append(f"results `{run['_file']}` do not say which commit they tested")
 
     seen: dict[str, list[str]] = {}
+    flaky: list[tuple[str, str, dict]] = []
     sanitized: dict[str, list[str]] = {}
     records: dict[str, dict] = {}
     for run in runs:
@@ -148,6 +155,13 @@ def evaluate(runs: list[dict], needs: dict, expected: list[str], serial: list[st
             target.setdefault(module, []).append(run["_file"])
             if run["kind"] != "sanitize":
                 records[module] = record
+            if record.get("retried"):
+                flaky.append((run.get("label") or run["_file"], module, record))
+                first = json.dumps(record.get("first_failure") or {})
+                # run_tests.py never retries a sanitizer report; if one was,
+                # its pass does not count.
+                if record.get("sanitizer_report") or SANITIZER_REPORT_RE.search(first):
+                    problems.append(f"module `{module}` was retried past a sanitizer report")
             if record.get("status") != "pass":
                 where = "sanitizer " if run["kind"] == "sanitize" else ""
                 detail = record.get("error") or next(
@@ -183,7 +197,7 @@ def evaluate(runs: list[dict], needs: dict, expected: list[str], serial: list[st
         for test in record.get("tests", []):
             totals[test["outcome"]] = totals.get(test["outcome"], 0) + 1
     stats = {"modules": len(seen), "sanitized": len(sanitized), "tests": totals,
-             "records": records, "omitted": len(inventory) - len(expected),
+             "records": records, "omitted": len(inventory) - len(expected), "flaky": flaky,
              "scope": (plan or {}).get("scope", "full"), "class": (plan or {}).get("class", "full"),
              "omitted_reason": (plan or {}).get("omitted_reason", "")}
     return problems, stats
@@ -211,6 +225,18 @@ def write_summary(out, problems: list[str], stats: dict, runs: list[dict], needs
         print("| Problem |\n| --- |", file=out)
         for p in problems[:200]:
             print(f"| {p.replace('|', chr(92) + '|')} |", file=out)
+        print("", file=out)
+    flaky = stats.get("flaky") or []
+    if flaky:
+        print(f"### Flaky modules (passed on retry): {len(flaky)}\n\n"
+              "Each failed once and passed when its job ran it again. They count as\n"
+              "passed; the first failures are real and want fixing.\n\n"
+              "| Job | Module | Final | First failure |\n| --- | --- | --- | --- |", file=out)
+        for job, module, record in flaky:
+            first = record.get("first_failure") or {}
+            text = " ".join(str(first.get("first", "")).split()).replace("|", chr(92) + "|")[:200]
+            print(f"| {job} | {module} | {record.get('status')} | {first.get('status')}: {text} |",
+                  file=out)
         print("", file=out)
     print("| Job | Kind | Modules | Wall (min) | Utilization |\n| --- | --- | ---: | ---: | ---: |",
           file=out)

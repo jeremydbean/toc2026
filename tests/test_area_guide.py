@@ -34,13 +34,7 @@ if str(ROOT) not in sys.path:
 
 from webadmin.area_reader import parse_area_text  # noqa: E402
 
-# The name is put together rather than written whole: scripts/ci/classify.py
-# picks a document's contract tests by a substring search for its file name,
-# so naming this guide here would also select this module for the separate
-# in-game building guide, whose name ends the same way (test_ci_classify
-# pins that it selects nothing). The nightly and every full run still run
-# this module.
-GUIDE = ROOT / "wiki" / ("area-building-guide" + ".md")
+GUIDE = ROOT / "wiki" / "area-building-guide.md"
 MERC_H = ROOT / "src" / "merc.h"
 CONST_C = ROOT / "src" / "const.c"
 SPECIAL_C = ROOT / "src" / "special.c"

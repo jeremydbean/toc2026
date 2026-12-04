@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Re-run a failed Validate run's failed test shards, once.
+"""Re-run a failed Validate run's failed test shards, once, when what failed
+was the machine and not the tests.
 
     python3 scripts/ci/rerun_flakes.py --repo OWNER/NAME --run-id ID
 
@@ -9,7 +10,7 @@ shard, and a whole new round of CI cost 30-40 minutes; "re-run failed jobs"
 runs that one shard again (and deploy-gate, which needs it) in the same
 run. It does so only when all of this holds, and otherwise does nothing:
 
-* it is the run's first or second attempt (three failures are no flake);
+* it is the run's first attempt: one re-run at most;
 * the run is for a push to main, or a pull request from this repository;
 * no newer Validate run exists for the branch: a newer push supersedes
   it, and a re-run of the old run would join the workflow's concurrency
@@ -21,6 +22,16 @@ run. It does so only when all of this holds, and otherwise does nothing:
   sanitize-tests (N) -- apart from deploy-gate, which fails whenever one
   does. A failed plan, quick, build or build-sanitize job is never re-run:
   that is broken code, not a flake.
+* every failed shard failed in a setup step -- checkout, installing,
+  fetching the plan or the binary, keeping the results: a network or
+  runner fault. A shard whose test step failed is never re-run (Dec 4,
+  2026). Its modules already had their retry inside the job
+  (scripts/ci/run_tests.py --retries 1), so a module that failed twice
+  there failed for a reason: Validate 47388068088 re-ran FastAPI's
+  telemetry TypeError, a dependency break, through three attempts and kept
+  the fix's run queued behind it. A test step that timed out or was
+  cancelled is not re-run either: a hang is a bug. A job whose steps
+  cannot be read is not re-run.
 
 What it re-ran, or why it did not, goes to the step summary, so a flake
 that a re-run hid is still on the record.
@@ -39,8 +50,14 @@ WORKFLOW = "Validate"
 SHARD = re.compile(r"^(?:tests \(\d+\)|tests-serial|sanitize-tests \(\d+\))$")
 # Fails whenever anything above it did; re-run with them by GitHub itself.
 FOLLOWER = "deploy-gate"
-# Attempts after which a failed run may still be re-run (so 3 in all).
-MAX_RERUNS = 2
+# Attempts after which a failed run may still be re-run (so 2 in all).
+MAX_RERUNS = 1
+# The step that runs a shard's modules (validate.yml). Its failure is the
+# tests', already retried once per module inside the job.
+TEST_STEP = re.compile(r"^(?:Run shard |Run the timing-sensitive modules|Play real sessions)")
+# A step whose failure is the code's, not the machine's.
+DETERMINISTIC_STEP = re.compile(r"^Require the binary$")
+FAILED_STEP = {"failure", "cancelled", "timed_out"}
 PASSED = {"success", "skipped", "neutral"}
 
 
@@ -51,10 +68,11 @@ def decide(run: dict, jobs: list[dict], tip: str | None,
         return False, f"not a {WORKFLOW} run", []
     if run.get("status") != "completed" or run.get("conclusion") != "failure":
         return False, f"the run is {run.get('status')}/{run.get('conclusion')}, not failed", []
-    # Two re-runs at most (2026-12-02): with ~430 live modules a different
-    # shard can lose a race on each attempt; a real failure fails all three.
+    # One re-run at most (Dec 4, 2026; two before): flaky modules are
+    # retried inside their job now, so a second job-level re-run only
+    # replays a real failure and holds up the next push's run.
     if not 1 <= int(run.get("run_attempt") or 0) <= MAX_RERUNS:
-        return False, f"attempt {run.get('run_attempt')}: a shard is re-run {MAX_RERUNS} times at most", []
+        return False, f"attempt {run.get('run_attempt')}: a shard is re-run once at most", []
     event = run.get("event")
     if event == "push":
         if run.get("head_branch") != "main":
@@ -78,7 +96,27 @@ def decide(run: dict, jobs: list[dict], tip: str | None,
         return False, "not only test shards failed: " + ", ".join(others), shards
     if not shards:
         return False, "no test shard failed", []
-    return True, "only test shards failed", shards
+    for job in failed:
+        if not SHARD.match(job.get("name", "")):
+            continue
+        step = failed_step(job)
+        if step is None:
+            return False, f"`{job['name']}`: could not tell which step failed", shards
+        if TEST_STEP.match(step) or DETERMINISTIC_STEP.match(step):
+            return False, (f"`{job['name']}` failed in \"{step}\": its tests failed (each "
+                           f"failed module was already retried once in the job), not the "
+                           f"machine"), shards
+    return True, "only test shards failed, each in a setup step", shards
+
+
+def failed_step(job: dict) -> str | None:
+    """The name of the first step of a job that failed, was cancelled or
+    timed out; None when the job's steps are not there to read."""
+    steps = job.get("steps")
+    if not steps:
+        return None
+    return next((st.get("name", "?") for st in steps
+                 if st.get("conclusion") in FAILED_STEP), None)
 
 
 def gh_json(path: str) -> object:
@@ -98,7 +136,7 @@ def gh_jobs(repo: str, run_id: str, attempt: int = 1) -> list[dict]:
     out = subprocess.run(
         ["gh", "api", "--paginate",
          jobs_path(repo, run_id, attempt),
-         "--jq", ".jobs[] | {name, status, conclusion}"],
+         "--jq", ".jobs[] | {name, status, conclusion, steps: [(.steps // [])[] | {name, conclusion}]}"],
         capture_output=True, text=True, check=True)
     return [json.loads(line) for line in out.stdout.splitlines() if line.strip()]
 
@@ -168,8 +206,8 @@ def main() -> int:
         summary([f"### Not re-run: {head}", "", "superseded while deciding"])
         return 0
     summary([f"### Re-running {len(shards)} failed test shard(s) of {head}", "",
-             "Each failed once and is run once more; a pass on the second attempt is a "
-             "flake to fix, not a fix:", ""] + [f"- `{s}`" for s in shards])
+             "Each failed in a setup step (a runner or network fault, not a test) and is "
+             "run once more:", ""] + [f"- `{s}`" for s in shards])
     if args.dry_run:
         return 0
     subprocess.run(["gh", "run", "rerun", str(args.run_id), "--failed", "--repo", args.repo],

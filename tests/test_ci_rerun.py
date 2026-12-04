@@ -40,10 +40,33 @@ def run(**over) -> dict:
     return base
 
 
+def steps(failed_at: str | None) -> list:
+    """A shard job's steps, failing at failed_at (None: all passed)."""
+    names = ["Check out repository", "Fetch the plan", "Install Python dependencies",
+             "Fetch the tested binary", "Run shard 1 of 8", "Keep the results"]
+    if failed_at and failed_at not in names:
+        names.insert(4, failed_at)
+    out, failing = [], False
+    for name in names:
+        if name == failed_at:
+            out.append({"name": name, "conclusion": "failure"})
+            failing = True
+        else:
+            out.append({"name": name, "conclusion": "skipped" if failing and name != "Keep the results"
+                        else "success"})
+    return out
+
+
+# A shard that failed at setup: the machine's fault, the one kind re-run.
+SETUP = "Fetch the tested binary"
+
+
 def jobs(*failed: str, passed=("plan", "quick", "build", "build-sanitize", "tests (1)",
-                               "tests (2)", "tests-serial", "sanitize-tests (1)")) -> list:
+                               "tests (2)", "tests-serial", "sanitize-tests (1)"),
+         at: str | None = SETUP) -> list:
     out = [{"name": n, "conclusion": "success"} for n in passed if n not in failed]
-    return out + [{"name": n, "conclusion": "failure"} for n in failed]
+    return out + [{"name": n, "conclusion": "failure",
+                   **({"steps": steps(at)} if RERUN.SHARD.match(n) else {})} for n in failed]
 
 
 class DecideTests(unittest.TestCase):
@@ -57,10 +80,53 @@ class DecideTests(unittest.TestCase):
         ok, _, shards = self.decide(run(), jobs("tests-serial", "deploy-gate"))
         self.assertTrue(ok)
         self.assertEqual(shards, ["tests-serial"])
-        # A timed-out or cancelled shard in a failed run counts as failed.
-        js = jobs() + [{"name": "tests (9)", "conclusion": "cancelled"},
+        # A shard cancelled while setting up counts as failed at setup.
+        js = jobs() + [{"name": "tests (9)", "conclusion": "cancelled",
+                        "steps": [{"name": "Install Python dependencies", "conclusion": "cancelled"}]},
                        {"name": "deploy-gate", "conclusion": "failure"}]
         self.assertTrue(self.decide(run(), js)[0])
+
+    def test_a_failed_test_step_is_never_re_run(self) -> None:
+        # Validate 47388068088: FastAPI's telemetry raised in every web test,
+        # a dependency break, and job-level re-runs replayed it to attempt 3.
+        # A module that fails is retried once inside its job; what fails the
+        # test step after that is real.
+        for step in ("Run shard 3 of 8", "Run the timing-sensitive modules alone",
+                     "Play real sessions under sanitizers (shard 1 of 2)", "Require the binary"):
+            name = {"Run the": "tests-serial", "Play rea": "sanitize-tests (1)"}.get(step[:8], "tests (2)")
+            ok, why, shards = self.decide(run(), jobs(name, "deploy-gate", at=step))
+            self.assertFalse(ok, step)
+            self.assertIn(step, why)
+            self.assertEqual(shards, [name])
+        # One shard's tests failing holds back a re-run of another's setup fault.
+        js = jobs("tests (1)", "deploy-gate") + [
+            {"name": "tests (2)", "conclusion": "failure", "steps": steps("Run shard 2 of 8")}]
+        js = [j for j in js if j.get("conclusion") != "success" or j["name"] != "tests (2)"]
+        self.assertFalse(self.decide(run(), js)[0])
+
+    def test_a_hung_test_step_is_not_re_run(self) -> None:
+        js = jobs() + [{"name": "tests (4)", "conclusion": "failure",
+                        "steps": [{"name": "Fetch the tested binary", "conclusion": "success"},
+                                  {"name": "Run shard 4 of 8", "conclusion": "cancelled"}]}]
+        ok, why, _ = self.decide(run(), js)
+        self.assertFalse(ok)
+        self.assertIn("Run shard 4 of 8", why)
+
+    def test_unreadable_steps_are_not_re_run(self) -> None:
+        js = jobs() + [{"name": "tests (4)", "conclusion": "failure"}]
+        ok, why, _ = self.decide(run(), js)
+        self.assertFalse(ok)
+        self.assertIn("could not tell", why)
+
+    def test_the_step_names_are_validates(self) -> None:
+        text = VALIDATE_YML.read_text()
+        steps_ = re.findall(r"^      - name: (.+)$", text, re.M)
+        tests_steps = [n for n in steps_ if RERUN.TEST_STEP.match(n)]
+        self.assertEqual(len(tests_steps), 3, tests_steps)
+        self.assertIn("Require the binary", steps_)
+        for name in ("Install Python dependencies", "Fetch the tested binary", "Check out repository"):
+            self.assertIn(name, steps_)
+            self.assertIsNone(RERUN.TEST_STEP.match(name))
 
     def test_never_a_build_quick_or_plan_failure(self) -> None:
         for job in ("build", "quick", "plan", "build-sanitize"):
@@ -69,7 +135,8 @@ class DecideTests(unittest.TestCase):
             self.assertIn(job, why)
 
     def test_once_only_and_only_a_failed_run(self) -> None:
-        self.assertTrue(self.decide(run(run_attempt=2), jobs("tests (1)"))[0])
+        self.assertTrue(self.decide(run(run_attempt=1), jobs("tests (1)"))[0])
+        self.assertFalse(self.decide(run(run_attempt=2), jobs("tests (1)"))[0])
         self.assertFalse(self.decide(run(run_attempt=3), jobs("tests (1)"))[0])
         self.assertFalse(self.decide(run(conclusion="cancelled"), jobs("tests (1)"))[0])
         self.assertFalse(self.decide(run(conclusion="success"), jobs())[0])
@@ -116,7 +183,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertNotIn("pull_request", on, "no trigger runs a pull request's code here")
         guard = self.text[self.text.index("    if: >-"):self.text.index("    runs-on:")]
         self.assertIn("github.event.workflow_run.conclusion == 'failure'", guard)
-        self.assertIn("github.event.workflow_run.run_attempt <= 2", guard)
+        self.assertIn("github.event.workflow_run.run_attempt <= 1", guard)
         self.assertIn("github.event.workflow_run.event == 'push'", guard)
         # Validate's name, which the trigger and the script both rely on.
         self.assertRegex(VALIDATE_YML.read_text(), r"\Aname: Validate\n")
@@ -377,13 +444,13 @@ class AttemptJobsTests(unittest.TestCase):
         self.assertTrue(any("/attempts/2/jobs" in a for a in calls[0]), calls)
 
     def test_failures_that_change_between_attempts(self) -> None:
-        """Attempt 1: tests (3) and tests (5) failed. Attempt 2 re-ran them:
-        tests (3) passed, tests (5) failed again, deploy-gate failed. The
-        third attempt re-runs only tests (5) and names only it."""
+        """Attempt 1: tests (3) and tests (5) failed at setup and were re-run.
+        Attempt 2: tests (5) failed again. There is no third attempt (one
+        re-run at most since Dec 4, 2026); the failure stands and names it."""
         attempt2 = jobs("tests (5)", "deploy-gate")
         ok, why, shards = RERUN.decide(run(run_attempt=2), attempt2, SHA, REPO)
-        self.assertTrue(ok, why)
-        self.assertEqual(shards, ["tests (5)"])
+        self.assertFalse(ok, why)
+        self.assertIn("attempt 2", why)
 
     def test_only_deploy_gate_failing_on_attempt_2_is_not_retried(self) -> None:
         """Both shards passed on attempt 2 and deploy-gate alone failed: no
@@ -392,8 +459,8 @@ class AttemptJobsTests(unittest.TestCase):
         self.assertFalse(ok)
         self.assertEqual(shards, [])
 
-    def test_a_build_failure_on_attempt_2_is_never_retried(self) -> None:
-        ok, why, _ = RERUN.decide(run(run_attempt=2), jobs("tests (2)", "build", "deploy-gate"),
+    def test_a_build_failure_is_never_retried(self) -> None:
+        ok, why, _ = RERUN.decide(run(run_attempt=1), jobs("tests (2)", "build", "deploy-gate"),
                                   SHA, REPO)
         self.assertFalse(ok)
         self.assertIn("build", why)

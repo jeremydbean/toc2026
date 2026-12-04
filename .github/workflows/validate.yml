@@ -193,6 +193,21 @@ jobs:
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            webadmin/requirements.txt
+            scripts/requirements.txt
+            ci-constraints.txt
+
+      # The test shards' packages, pinned the same way.
+      - name: Install Python dependencies
+        run: python -m pip install -c ci-constraints.txt -r webadmin/requirements.txt -r scripts/requirements.txt
+
+      # Real requests through FastAPI and every middleware, in seconds: a
+      # broken dependency set (Validate 47388068088, opentelemetry-api 1.46)
+      # fails here instead of in every web test of every shard.
+      - name: Dashboard request smoke
+        run: python3 scripts/ci/web_smoke.py
 
       # The whitespace check looks at what this push committed, so it
       # needs the commit the branch pointed at before it. Depth 1 is
@@ -373,9 +388,13 @@ jobs:
           cache-dependency-path: |
             webadmin/requirements.txt
             scripts/requirements.txt
+            ci-constraints.txt
 
       - name: Install Python dependencies
-        run: python -m pip install -r webadmin/requirements.txt -r scripts/requirements.txt
+        # -c: every package pinned (ci-constraints.txt), so a new upstream
+        # release cannot break main untested; refresh with
+        # scripts/ci/refresh-constraints.sh.
+        run: python -m pip install -c ci-constraints.txt -r webadmin/requirements.txt -r scripts/requirements.txt
 
       - name: Fetch the tested binary
         if: needs.plan.outputs.build == 'true'
@@ -395,7 +414,7 @@ jobs:
         run: |
           python3 scripts/ci/run_tests.py --plan-file ci-plan/plan.json \
             --shard "${{ matrix.shard }}/${{ needs.plan.outputs.shard_count }}" \
-            --serial "$SERIAL_MODULES" --serial-mode exclude --jobs 4 \
+            --serial "$SERIAL_MODULES" --serial-mode exclude --jobs 4 --retries 1 \
             --kind normal --label "tests ${{ matrix.shard }}/${{ needs.plan.outputs.shard_count }}" \
             --results "ci-results/normal-${{ matrix.shard }}.json" \
             --artifacts ci-artifacts --step-summary
@@ -452,9 +471,13 @@ jobs:
           cache-dependency-path: |
             webadmin/requirements.txt
             scripts/requirements.txt
+            ci-constraints.txt
 
       - name: Install Python dependencies
-        run: python -m pip install -r webadmin/requirements.txt -r scripts/requirements.txt
+        # -c: every package pinned (ci-constraints.txt), so a new upstream
+        # release cannot break main untested; refresh with
+        # scripts/ci/refresh-constraints.sh.
+        run: python -m pip install -c ci-constraints.txt -r webadmin/requirements.txt -r scripts/requirements.txt
 
       - name: Fetch the tested binary
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -470,7 +493,7 @@ jobs:
         run: |
           python3 scripts/ci/run_tests.py --plan-file ci-plan/plan.json \
             --serial "$SERIAL_MODULES" --serial-mode only \
-            --jobs 1 --kind serial --label "tests (serial)" \
+            --jobs 1 --retries 1 --kind serial --label "tests (serial)" \
             --results ci-results/serial.json --artifacts ci-artifacts --step-summary
 
       - name: Keep the results
@@ -544,7 +567,7 @@ jobs:
         run: |
           python3 scripts/ci/run_tests.py --plan-file ci-plan/plan.json \
             --shard "${{ matrix.shard }}/${{ needs.plan.outputs.sanitize_shard_count }}" \
-            --serial "" --jobs 2 --kind sanitize \
+            --serial "" --jobs 2 --retries 1 --kind sanitize \
             --label "sanitizer ${{ matrix.shard }}/${{ needs.plan.outputs.sanitize_shard_count }}" \
             --results "ci-results/sanitize-${{ matrix.shard }}.json" \
             --artifacts ci-artifacts --step-summary

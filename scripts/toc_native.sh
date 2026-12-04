@@ -91,7 +91,7 @@ toc_native_venv() {
         echo "Python 3.10 or newer is required for the web client and dashboard." >&2
         return 1
     }
-    want="$(cksum < "$TOC_REPO_ROOT/webadmin/requirements.txt")"
+    want="$(cat "$TOC_REPO_ROOT/webadmin/requirements.txt" "$TOC_REPO_ROOT/ci-constraints.txt" 2>/dev/null | cksum)"
     stamp="$state/venv/.requirements"
     if [ -x "$state/venv/bin/python" ] && [ "$(cat "$stamp" 2>/dev/null)" = "$want" ]; then
         return 0
@@ -99,7 +99,12 @@ toc_native_venv() {
     echo "Installing the web client's Python packages..."
     [ -x "$state/venv/bin/python" ] || "$python" -m venv "$state/venv"
     "$state/venv/bin/python" -m pip install --quiet --upgrade pip >/dev/null 2>&1 || true
-    "$state/venv/bin/python" -m pip install --quiet -r "$TOC_REPO_ROOT/webadmin/requirements.txt"
+    # CI's tested versions where this Python takes them; else the ranges.
+    if ! "$state/venv/bin/python" -m pip install --quiet -c "$TOC_REPO_ROOT/ci-constraints.txt" \
+            -r "$TOC_REPO_ROOT/webadmin/requirements.txt" 2>/dev/null; then
+        echo "CI's pinned versions do not fit this Python; installing the newest in range."
+        "$state/venv/bin/python" -m pip install --quiet -r "$TOC_REPO_ROOT/webadmin/requirements.txt"
+    fi
     printf '%s\n' "$want" > "$stamp"
 }
 

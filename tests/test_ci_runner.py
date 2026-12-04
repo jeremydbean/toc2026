@@ -21,6 +21,7 @@ against throwaway test modules (TOC_TESTS_DIR), never the real suite:
 from __future__ import annotations
 
 import importlib.util
+import io
 import json
 import os
 import signal
@@ -79,6 +80,28 @@ FIXTURES = {
     ''',
     "test_empty": '''
         X = 1
+    ''',
+    # Fails its first run and passes its second: a flake.
+    "test_flaky": '''
+        import os, unittest
+        from pathlib import Path
+        MARK = Path(os.environ["PID_FILE"]).with_name("flaky.mark")
+        class Flaky(unittest.TestCase):
+            def test_once(self):
+                if not MARK.exists():
+                    MARK.write_text("x")
+                    self.fail("lost a race with the runner")
+    ''',
+    # A sanitizer's report in its failure: never retried.
+    "test_asan": '''
+        import os, unittest
+        from pathlib import Path
+        RUNS = Path(os.environ["PID_FILE"]).with_name("asan.runs")
+        class Asan(unittest.TestCase):
+            def test_server(self):
+                RUNS.write_text(RUNS.read_text() + "x" if RUNS.exists() else "x")
+                print("==7==ERROR: AddressSanitizer: heap-use-after-free on address 0x1")
+                self.fail("the server stopped")
     ''',
     "test_hang": '''
         import os, subprocess, sys, time, unittest
@@ -161,6 +184,52 @@ class RunnerTests(FixtureMixin, unittest.TestCase):
         self.assertNotEqual("pass", mods["test_empty"]["status"],
                             "a module that ran no tests did not pass")
         self.assertIn("1 test(s) skipped", proc.stdout)
+
+    def test_a_failed_module_is_retried_once_and_a_flake_is_loud(self) -> None:
+        tests = self.make_tests(["test_good", "test_flaky", "test_bad", "test_asan"])
+        summary = self.tmp / "summary.md"
+        proc, record = self.run_runner(tests, "--jobs", "2", "--serial", "", "--retries", "1",
+                                       "--step-summary", GITHUB_STEP_SUMMARY=str(summary))
+        self.assertEqual(1, proc.returncode, proc.stdout + proc.stderr)
+        mods = record["modules"]
+        flaky = mods["test_flaky"]
+        self.assertEqual("pass", flaky["status"])
+        self.assertTrue(flaky["retried"])
+        self.assertEqual("fail", flaky["first_failure"]["status"])
+        self.assertIn("lost a race with the runner", flaky["first_failure"]["first"])
+        self.assertTrue((self.tmp / "art" / flaky["first_failure"]["log"]).exists(),
+                        "the failed attempt's log is kept")
+        self.assertEqual(["test_flaky"], record["flaky"])
+        # A failure that repeats is a failure, retried or not.
+        self.assertEqual("fail", mods["test_bad"]["status"])
+        self.assertTrue(mods["test_bad"]["retried"])
+        self.assertEqual(2, mods["test_bad"]["attempts"])
+        # A sanitizer's report is a bug: one run, no retry.
+        self.assertEqual("fail", mods["test_asan"]["status"])
+        self.assertNotIn("retried", mods["test_asan"])
+        self.assertIn("AddressSanitizer", mods["test_asan"]["sanitizer_report"])
+        self.assertEqual("x", (self.tmp / "asan.runs").read_text())
+        self.assertNotIn("retried", mods["test_good"])
+        self.assertIn("FLKY  test_flaky", proc.stdout)
+        self.assertIn("1 FLAKY module(s) passed on retry", proc.stdout)
+        text = summary.read_text()
+        self.assertIn("### Flaky modules (passed on retry)", text)
+        self.assertIn("| test_flaky | fail |", text)
+
+    def test_no_retry_unless_asked(self) -> None:
+        tests = self.make_tests(["test_flaky"])
+        proc, record = self.run_runner(tests, "--jobs", "1", "--serial", "")
+        self.assertEqual(1, proc.returncode)
+        self.assertEqual("fail", record["modules"]["test_flaky"]["status"])
+        self.assertNotIn("retried", record["modules"]["test_flaky"])
+
+    def test_the_runner_and_the_gate_know_one_sanitizer_report(self) -> None:
+        runner = load(RUNNER, "toc_runner_regex")
+        gate = load(GATE, "toc_gate_regex")
+        sys.path.insert(0, str(ROOT / "tests"))
+        import live_mud
+        self.assertEqual(runner.SANITIZER_REPORT_RE.pattern, live_mud.SANITIZER_REPORT_RE.pattern)
+        self.assertEqual(gate.SANITIZER_REPORT_RE.pattern, live_mud.SANITIZER_REPORT_RE.pattern)
 
     def test_a_hung_module_is_killed_with_its_children(self) -> None:
         tests = self.make_tests(["test_hang", "test_good"])
@@ -249,6 +318,27 @@ class GateTests(unittest.TestCase):
 
     def test_everything_green_passes(self) -> None:
         self.assertEqual([], self.evaluate(self.good_runs()))
+
+    def test_a_pass_on_retry_counts_and_is_listed(self) -> None:
+        runs = self.good_runs()
+        runs[1]["modules"]["test_b"].update(
+            retried=True, attempts=2,
+            first_failure={"status": "fail", "first": "m.T.test_a: lost a race"})
+        problems, stats = self.gate.evaluate(runs, self.ok_needs, ["test_a", "test_b",
+                                             "test_live_gameplay"], ["test_live_gameplay"],
+                                             ["test_a"], [])
+        self.assertEqual([], problems)
+        out = io.StringIO()
+        self.gate.write_summary(out, problems, stats, runs, self.ok_needs)
+        self.assertIn("### Flaky modules (passed on retry): 1", out.getvalue())
+        self.assertIn("lost a race", out.getvalue())
+
+    def test_a_retry_past_a_sanitizer_report_fails_the_gate(self) -> None:
+        runs = self.good_runs()
+        runs[3]["modules"]["test_a"].update(
+            retried=True, first_failure={"status": "fail",
+                                         "first": "==1==ERROR: AddressSanitizer: stack-overflow"})
+        self.assertTrue(any("sanitizer report" in p for p in self.evaluate(runs)))
 
     def test_a_job_that_did_not_succeed_fails_the_gate(self) -> None:
         for result in ("failure", "cancelled", "skipped", None):

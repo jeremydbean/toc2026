@@ -48,13 +48,17 @@ ancestor, or that is missing any result the plan asked for.
 from __future__ import annotations
 
 import argparse
+import ast
 import fnmatch
+import functools
 import hashlib
+import io
 import json
 import os
 import re
 import subprocess
 import sys
+import tokenize
 import urllib.request
 from pathlib import Path
 
@@ -82,7 +86,8 @@ ALWAYS_FULL_GLOBS = [
     "tests/live_mud.py", "tests/fixtures/**", "tests/fuzz/**", "tests/ci_*.json",
     "tests/*.c", "tests/*.lua", "scripts/ci/**", "scripts/test-parallel.sh",
     "scripts/validate.sh", ".github/**", "deploy/**", "webadmin/requirements.txt",
-    "scripts/requirements.txt", "requirements*.txt", "Makefile", "CMakeLists.txt",
+    "scripts/requirements.txt", "requirements*.txt", "ci-constraints.txt",
+    "Makefile", "CMakeLists.txt",
     "docker/**", ".dockerignore", ".gitattributes", ".gitignore",
 ]
 
@@ -188,9 +193,87 @@ def mentioning(name: str, tests: Path = TESTS) -> list[str]:
             if m not in MENTION_SCAN_EXCLUDE and name in module_text(m, tests)]
 
 
+# What tests call the repository's root when they join a path onto it
+# (ROOT / "wiki" / "x.md").
+ROOT_ANCHORS = frozenset({"ROOT", "REPO", "REPO_ROOT"})
+
+
+def _string_value(token: str) -> str | None:
+    try:
+        value = ast.literal_eval(token)
+    except (ValueError, SyntaxError):
+        return None
+    return value if isinstance(value, str) else None
+
+
+@functools.lru_cache(maxsize=4096)
+def repo_paths_named(text: str) -> frozenset[str]:
+    """The repository paths a test module's code reads, by the two ways the
+    suite names one:
+
+      * a string that is the whole repo-relative path, as an argument or a
+        value, not in a join: read("wiki/hosting-guide.md"),
+        _GUIDE = "wiki/x.md";
+      * a join from the repository root: ROOT / "wiki" / "x.md", or from a
+        name assigned such a join (GUIDES = ROOT / "wiki"; GUIDES / "x.md").
+
+    Not counted, since none of them reads the repository's copy: comments,
+    docstrings and other prose (a string that merely contains the path),
+    a dict key (a fixture repository's {"README.md": "hi"}), and a join
+    from anything else (Path(tmp) / "AGENTS.md"). Before Dec 2026 this
+    was a substring search for the file's name, and every fixture or
+    comment that named AGENTS.md or README.md made its module a contract
+    for it (Validate 47383634040, commits 7b7afcd40 and e9f04c7db)."""
+    try:
+        tokens = [t for t in tokenize.generate_tokens(io.StringIO(text).readline)
+                  if t.type not in (tokenize.COMMENT, tokenize.NL)]
+    except (tokenize.TokenError, IndentationError, SyntaxError):
+        return frozenset()
+    found: set[str] = set()
+    anchors = {name: "" for name in ROOT_ANCHORS}
+    brackets: list[str] = []
+    for i, tok in enumerate(tokens):
+        if tok.type == tokenize.OP and tok.string in "([{":
+            brackets.append(tok.string)
+        elif tok.type == tokenize.OP and tok.string in ")]}":
+            if brackets:
+                brackets.pop()
+        elif tok.type == tokenize.STRING:
+            value = _string_value(tok.string)
+            after = tokens[i + 1] if i + 1 < len(tokens) else None
+            is_key = (after is not None and after.string == ":"
+                      and bool(brackets) and brackets[-1] == "{")
+            # A join's piece is placed by its anchor, below, not read alone.
+            in_join = ((i > 0 and tokens[i - 1].string == "/")
+                       or (after is not None and after.string == "/"))
+            if value and not is_key and not in_join:
+                found.add(value[2:] if value.startswith("./") else value)
+        elif tok.type == tokenize.NAME and tok.string in anchors:
+            parts = [anchors[tok.string]] if anchors[tok.string] else []
+            j = i + 1
+            while (j + 1 < len(tokens) and tokens[j].string == "/"
+                   and tokens[j + 1].type == tokenize.STRING):
+                value = _string_value(tokens[j + 1].string)
+                if value is None:
+                    break
+                parts.append(value.strip("/"))
+                j += 2
+            if len(parts) > (1 if anchors[tok.string] else 0):
+                joined = "/".join(p for p in parts if p)
+                found.add(joined)
+                # NAME = ROOT / "wiki" makes NAME an anchor for later joins.
+                if (i >= 2 and tokens[i - 1].string == "="
+                        and tokens[i - 2].type == tokenize.NAME
+                        and j < len(tokens) and tokens[j].type == tokenize.NEWLINE):
+                    anchors[tokens[i - 2].string] = joined
+    return frozenset(found)
+
+
 def doc_contract_modules(path: str, tests: Path = TESTS) -> list[str]:
-    """Test modules that read a document by name and hold it to the code."""
-    return mentioning(Path(path).name, tests)
+    """Test modules that read a document from the repository and hold it to
+    the code (repo_paths_named): the ones a change to it must run."""
+    return [m for m in test_modules(tests)
+            if m not in MENTION_SCAN_EXCLUDE and path in repo_paths_named(module_text(m, tests))]
 
 
 def classify_path(path: str, tests: Path = TESTS) -> tuple[str, list[str], str]:

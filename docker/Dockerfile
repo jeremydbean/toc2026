@@ -44,9 +44,10 @@ ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
  && apt-get install -y --no-install-recommends python3 python3-venv \
  && rm -rf /var/lib/apt/lists/*
-COPY webadmin/requirements.txt /tmp/requirements.txt
+COPY webadmin/requirements.txt ci-constraints.txt /tmp/
+# Ubuntu 24.04's Python is CI's 3.12, so CI's pins apply as they are.
 RUN python3 -m venv /opt/venv \
- && /opt/venv/bin/pip install --no-cache-dir -r /tmp/requirements.txt
+ && /opt/venv/bin/pip install --no-cache-dir -c /tmp/ci-constraints.txt -r /tmp/requirements.txt
 
 # ---- runtime --------------------------------------------------------------
 FROM ${BASE_IMAGE} AS runtime

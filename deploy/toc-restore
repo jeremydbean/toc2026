@@ -432,7 +432,13 @@ done
 if [ ! -x "$TOC_PREFIX/venv/bin/python" ]; then
     if python3 -m venv "$TOC_PREFIX/venv" 2>/dev/null; then
         "$TOC_PREFIX/venv/bin/pip" install --quiet --upgrade pip || true
-        "$TOC_PREFIX/venv/bin/pip" install --quiet -r "$BUILD/webadmin/requirements.txt" || true
+        # CI's tested versions (ci-constraints.txt); a Python they do not
+        # fit falls back to the ranges, and says so.
+        "$TOC_PREFIX/venv/bin/pip" install --quiet -c "$BUILD/ci-constraints.txt" \
+            -r "$BUILD/webadmin/requirements.txt" \
+          || { echo "   WARN: CI's pinned versions did not install; using the ranges" >&2
+               "$TOC_PREFIX/venv/bin/pip" install --quiet -r "$BUILD/webadmin/requirements.txt"; } \
+          || true
     else
         echo "   WARN: no python3-venv; dashboard will not start until a venv exists at $TOC_PREFIX/venv" >&2
     fi

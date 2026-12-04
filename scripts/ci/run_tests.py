@@ -23,6 +23,16 @@ skip reason. That buys three things the old shell loop could not:
   The CI report job reads these to prove nothing went missing, and
   tests/ci_durations.json, refreshed from them, balances the shards.
 
+A retry (--retries N, CI's shards pass 1). A module that fails or errors
+runs again at once, in the same job, instead of failing a half-hour run
+and waiting on rerun-flakes.yml's fresh machine. A pass on retry counts as
+a pass, but never quietly: the record keeps "retried" and the first
+attempt's "first_failure", each failed attempt's log is kept as
+<module>.attemptN.log (and its artifacts as modules/<module>.attemptN), and
+the summaries list it under "Flaky modules (passed on retry)". A timeout
+or a cancel is not retried, and neither is anything a sanitizer reported:
+an AddressSanitizer or UBSan finding is a bug, never a flake.
+
 Timing-sensitive modules (SERIAL, default test_login_throttle: a login
 throttle measured against the wall clock) run on their own. Locally that
 is after everything else; CI gives them a job of their own instead of a
@@ -33,6 +43,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import signal
 import shutil
 import subprocess
@@ -47,6 +58,15 @@ TESTS = Path(os.environ.get("TOC_TESTS_DIR") or ROOT / "tests")
 RUN_MODULE = Path(__file__).resolve().parent / "run_module.py"
 DURATIONS = TESTS / "ci_durations.json"
 DEFAULT_SERIAL = "test_login_throttle"
+
+# A sanitizer's report (tests/live_mud.py's SANITIZER_REPORT_RE, which fails
+# the test on one): a module that shows one is never retried.
+SANITIZER_REPORT_RE = re.compile(
+    r"ERROR: (?:AddressSanitizer|LeakSanitizer|MemorySanitizer|ThreadSanitizer)"
+    r"|SUMMARY: (?:AddressSanitizer|UndefinedBehaviorSanitizer)"
+    r"|runtime error: ")
+# How much of a failed module's artifacts the sanitizer check reads.
+SANITIZER_SCAN_BYTES = 64 * 1024 * 1024
 
 
 def all_modules() -> list[str]:
@@ -99,6 +119,9 @@ class Runner:
         self.artifacts = args.artifacts
         self.running: dict[str, tuple[subprocess.Popen, float, Path]] = {}
         self.results: dict[str, dict] = {}
+        # module -> its failed first attempt, while the retry runs.
+        self.first_attempts: dict[str, dict] = {}
+        self.attempts: dict[str, int] = {}
         self.stopping = False
 
     # -- one module ---------------------------------------------------------
@@ -136,6 +159,7 @@ class Runner:
 
     def finish(self, module: str, timed_out: bool = False, cancelled: bool = False) -> None:
         proc, started, log = self.running.pop(module)
+        self.attempts[module] = self.attempts.get(module, 0) + 1
         elapsed = time.monotonic() - started
         record_path = self.work / f"{module}.json"
         try:
@@ -157,16 +181,96 @@ class Runner:
         tail = log.read_bytes()[-6000:].decode("utf-8", "replace") if log.exists() else ""
         if record["status"] != "pass":
             record["log_tail"] = tail
+        if self.should_retry(module, record, log):
+            self.retry(module, record, log, elapsed)
+            return
+        first = self.first_attempts.pop(module, None)
+        if first is not None:
+            record["retried"] = True
+            record["attempts"] = self.attempts[module]
+            record["first_failure"] = first
         self.results[module] = record
         mark = {"pass": "ok  ", "timeout": "TIME", "cancelled": "STOP"}.get(record["status"], "FAIL")
         skipped = record.get("counts", {}).get("skip", 0)
         extra = f", {skipped} skipped" if skipped else ""
+        if record.get("retried") and record["status"] == "pass":
+            mark, extra = "FLKY", extra + ", passed on retry"
         print(f"  {mark}  {module} ({elapsed:.0f}s{extra})", flush=True)
         if record["status"] not in ("pass", "cancelled"):
             announce_failure(module, record, self.args.label)
+        elif record.get("retried"):
+            announce_flake(module, record, self.args.label)
         # Artifacts of a passing module are noise; keep what a failure left.
         if record["status"] == "pass" and self.artifacts:
             shutil.rmtree(self.artifacts / "modules" / module, ignore_errors=True)
+
+    # -- one retry ----------------------------------------------------------
+    def should_retry(self, module: str, record: dict, log: Path) -> bool:
+        if (self.stopping or record["status"] not in ("fail", "error")
+                or self.attempts.get(module, 0) > self.args.retries):
+            return False
+        found = self.sanitizer_report(module, record, log)
+        if found:
+            record["sanitizer_report"] = found
+            print(f"  ...   {module}: a sanitizer reported ({found[:120]}); not retried",
+                  flush=True)
+            return False
+        return True
+
+    def sanitizer_report(self, module: str, record: dict, log: Path) -> str | None:
+        """The first sanitizer report line in what the failed attempt left:
+        its result record, its log and its artifacts."""
+        texts = [json.dumps(record)]
+        if log.exists():
+            texts.append(log.read_bytes().decode("utf-8", "replace"))
+        budget = SANITIZER_SCAN_BYTES
+        if self.artifacts:
+            for path in sorted((self.artifacts / "modules" / module).rglob("*")):
+                if budget <= 0:
+                    break
+                if path.is_file() and not path.is_symlink():
+                    try:
+                        data = path.read_bytes()[:budget]
+                    except OSError:
+                        continue
+                    budget -= len(data)
+                    texts.append(data.decode("utf-8", "replace"))
+        for text in texts:
+            found = SANITIZER_REPORT_RE.search(text)
+            if found:
+                # From the report to its line's end (a record's JSON escapes
+                # its newlines).
+                line = text[found.start():found.start() + 400]
+                return re.split(r"\n|\\n", line, maxsplit=1)[0].strip()[:300]
+        return None
+
+    def retry(self, module: str, record: dict, log: Path, elapsed: float) -> None:
+        """Keep the failed attempt's evidence aside and start the module again."""
+        attempt = self.attempts[module]
+        kept_log = log.with_name(f"{module}.attempt{attempt}.log")
+        try:
+            log.replace(kept_log)
+        except OSError:
+            kept_log = log
+        if self.artifacts:
+            evidence = self.artifacts / "modules" / module
+            if evidence.exists():
+                evidence.replace(evidence.with_name(f"{module}.attempt{attempt}"))
+        first = next((f"{t['id']}: {f['message']}" for t in record.get("tests", [])
+                      for f in t.get("failures", [])), record.get("error") or "")
+        self.first_attempts.setdefault(module, {
+            "status": record["status"],
+            "error": record.get("error"),
+            "first": str(first)[:3000],
+            "counts": record.get("counts"),
+            "wall": round(elapsed, 2),
+            "log": str(kept_log.relative_to(self.artifacts)) if self.artifacts else str(kept_log),
+            "log_tail": record.get("log_tail", "")[-3000:],
+        })
+        print(f"  RTRY  {module} ({elapsed:.0f}s, {record['status']}; running it once more)",
+              flush=True)
+        announce_retry(module, record, self.args.label)
+        self.start(module)
 
     # -- the pool -----------------------------------------------------------
     def poll(self) -> None:
@@ -209,7 +313,8 @@ class Runner:
             if not self.stopping:
                 self.run_pool([module], 1)
         wall = time.monotonic() - start
-        busy = sum(r.get("wall", 0.0) for r in self.results.values())
+        busy = sum(r.get("wall", 0.0) + (r.get("first_failure") or {}).get("wall", 0.0)
+                   for r in self.results.values())
         summary = {
             # Which commit and run these results are for: the gate refuses
             # any that name another (scripts/ci/gate.py).
@@ -226,6 +331,9 @@ class Runner:
             "busy": round(busy, 1),
             "utilization": round(busy / (wall * jobs), 3) if wall > 0 and jobs else None,
             "cancelled": self.stopping,
+            "retries": self.args.retries,
+            "flaky": sorted(m for m, r in self.results.items()
+                            if r.get("retried") and r["status"] == "pass"),
             "modules": self.results,
         }
         if self.args.results:
@@ -264,6 +372,41 @@ def announce_failure(module: str, record: dict, label: str) -> None:
         print(f"     {test_id}: {message}", flush=True)
 
 
+def first_failure_of(record: dict) -> tuple[str, str]:
+    first = next(((t["id"], f["message"]) for t in record.get("tests", [])
+                  for f in t.get("failures", [])), None)
+    return first if first else ("", str(record.get("error") or record["status"]))
+
+
+def annotate(level: str, title: str, text: str) -> None:
+    if os.environ.get("GITHUB_ACTIONS"):
+        title = title.replace(":", " ").replace(",", " ")
+        text = text.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+        print(f"::{level} title={title}::{text}", flush=True)
+    else:
+        print(f"     {text}", flush=True)
+
+
+def announce_retry(module: str, record: dict, label: str) -> None:
+    test_id, message = first_failure_of(record)
+    message = " ".join(str(message).split())[:400]
+    annotate("warning", f"{module} {record['status']}; retrying once",
+             f"{test_id or module}: {message} ({label or 'this job'})")
+
+
+def announce_flake(module: str, record: dict, label: str) -> None:
+    """A pass on the second try is a flake to fix: say so where it shows."""
+    first = record.get("first_failure") or {}
+    message = " ".join(str(first.get("first", "")).split())[:500]
+    annotate("warning", f"FLAKY {module} passed on retry",
+             f"first attempt {first.get('status')}: {message} ({label or 'this job'}; "
+             f"its log: {first.get('log')})")
+
+
+def flaky_modules(results: dict) -> dict:
+    return {m: r for m, r in results.items() if r.get("retried") and r["status"] == "pass"}
+
+
 def report(summary: dict, out) -> None:
     results = summary["modules"]
     wall = summary["wall"]
@@ -279,9 +422,17 @@ def report(summary: dict, out) -> None:
             reasons[t.get("reason", "")] = reasons.get(t.get("reason", ""), 0) + 1
         for reason, n in sorted(reasons.items(), key=lambda kv: -kv[1]):
             print(f"  {n:4d}  {reason}", file=out)
+    flaky = flaky_modules(results)
+    if flaky:
+        print(f"\n{len(flaky)} FLAKY module(s) passed on retry -- fix them:", file=out)
+        for module, record in flaky.items():
+            first = record.get("first_failure") or {}
+            print(f"  {module}: first attempt {first.get('status')}: "
+                  f"{' '.join(str(first.get('first', '')).split())[:300]}", file=out)
+            print(f"    log of that attempt: {first.get('log')}", file=out)
     failed = {m: r for m, r in results.items() if r["status"] != "pass"}
     if not failed:
-        print("ALL PASS", file=out)
+        print("ALL PASS" + (" (with flakes, above)" if flaky else ""), file=out)
         return
     print("\n===== failures =====", file=out)
     for module, record in failed.items():
@@ -317,6 +468,18 @@ def markdown(summary: dict, out) -> None:
             first = first.replace("|", "\\|").replace("\n", " ")[:200]
             print(f"| {module} | {record['status']} | {first} |", file=out)
         print("", file=out)
+    flaky = flaky_modules(results)
+    if flaky:
+        print("### Flaky modules (passed on retry)\n\n"
+              "Each failed once and passed when run again in this job. The run counts\n"
+              "them as passed; the failures are real and want fixing.\n\n"
+              "| Module | First attempt | First failure | Its log |\n| --- | --- | --- | --- |",
+              file=out)
+        for module, record in flaky.items():
+            first = record.get("first_failure") or {}
+            text = " ".join(str(first.get("first", "")).split()).replace("|", "\\|")[:200]
+            print(f"| {module} | {first.get('status')} | {text} | {first.get('log')} |", file=out)
+        print("", file=out)
     slow = sorted(results.items(), key=lambda kv: -kv[1].get("wall", 0))[:10]
     print("<details><summary>Slowest modules</summary>\n\n| Module | Seconds |\n| --- | ---: |",
           file=out)
@@ -342,6 +505,9 @@ def main() -> int:
                              "out (CI shards); only: run nothing else (CI's serial job)")
     parser.add_argument("--module-timeout", type=float,
                         default=float(os.environ.get("TOC_MODULE_TIMEOUT", "1200")))
+    parser.add_argument("--retries", type=int, default=int(os.environ.get("TOC_TEST_RETRIES") or 0),
+                        help="run a failed or errored module again up to N times in this job "
+                             "(never a timeout, a cancel or a sanitizer report); CI passes 1")
     parser.add_argument("--results", type=Path, help="write the run's JSON record here")
     parser.add_argument("--artifacts", type=Path, help="keep logs and failure artifacts here")
     parser.add_argument("--label", default="", help="a name for the summary")

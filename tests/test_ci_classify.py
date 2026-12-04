@@ -103,6 +103,51 @@ class PathClassTests(unittest.TestCase):
         self.assertIn("test_achievements", modules)
         self.assertIn("test_oracle", modules)
 
+    def test_only_code_that_reads_a_document_makes_a_contract(self) -> None:
+        # Commits 7b7afcd40 and e9f04c7db: a fixture or a comment that named
+        # AGENTS.md made its module a contract for the agent notes, and
+        # test_the_agent_notes_alone_select_no_module failed CI. A module is
+        # a contract only when its code reads the repository's copy.
+        readers = {
+            "test_joins": 'from pathlib import Path\nROOT = Path(__file__).parents[1]\n'
+                          'text = (ROOT / "AGENTS.md").read_text()\n',
+            "test_whole_path": 'def read(rel):\n    return rel\nread("AGENTS.md")\n',
+            "test_by_anchor": 'from pathlib import Path\nROOT = Path(".")\n'
+                              'NOTES = ROOT / "wiki"\nguide = NOTES / "guide.md"\n',
+        }
+        bystanders = {
+            "test_comment": '# Edits AGENTS.md like the notes say.\nx = 1\n',
+            "test_docstring": '"""Held to AGENTS.md, section 3."""\nx = 1\n',
+            "test_inline": 'x = 1  # see "AGENTS.md"\n',
+            "test_fixture_key": 'files = {"AGENTS.md": "notes\\n", "README.md": "x"}\n',
+            "test_fixture_tmp": 'import tempfile\nfrom pathlib import Path\n'
+                                'tmp = Path(tempfile.mkdtemp())\n(tmp / "AGENTS.md").write_text("x")\n',
+            "test_prose": 'MESSAGE = "update AGENTS.md before pushing"\n',
+            "test_fstring": 'name = "x"\nlabel = f"{name}/AGENTS.md"\n',
+            "test_other_dir": 'from pathlib import Path\nROOT = Path(".")\n'
+                              'p = ROOT / "notes" / "AGENTS.md"\n',
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            tests = Path(tmp)
+            for name, body in {**readers, **bystanders}.items():
+                (tests / f"{name}.py").write_text(body, encoding="utf-8")
+            self.assertEqual(C.doc_contract_modules("AGENTS.md", tests),
+                             ["test_joins", "test_whole_path"])
+            self.assertEqual(C.doc_contract_modules("wiki/guide.md", tests), ["test_by_anchor"])
+            self.assertEqual(C.doc_contract_modules("notes/AGENTS.md", tests), ["test_other_dir"])
+            # A file with the same name elsewhere is a different document.
+            self.assertEqual(C.doc_contract_modules("wiki/AGENTS.md", tests), [])
+
+    def test_the_real_suites_doc_contracts(self) -> None:
+        # Pinned so a change to the detector shows what it gains or drops.
+        self.assertEqual(C.doc_contract_modules("wiki/area-building-guide.md"), ["test_area_guide"])
+        self.assertEqual(C.doc_contract_modules("wiki/building-guide.md"), [])
+        self.assertEqual(C.doc_contract_modules("README.md"),
+                         ["test_achievement_expansion", "test_achievements",
+                          "test_installation_assets"])
+        self.assertEqual(C.doc_contract_modules("mudlet/README.md"), [])
+        self.assertIn("test_dungeon_core", C.doc_contract_modules("wiki/dungeon-design.md"))
+
     def test_the_oracles_wiki_pages_are_web_backend(self) -> None:
         docs = C.oracle_docs()
         self.assertIn("wiki/player-guide.md", docs)
