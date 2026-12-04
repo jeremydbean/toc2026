@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark">
     <title>Times of Chaos Admin</title>
-    <link rel="stylesheet" href="/static/app.css?v=21">
+    <link rel="stylesheet" href="/static/app.css?v=22">
     <link rel="stylesheet" href="/static/theme-dragon.css?v=2">
     <script src="/static/command-sequence.js?v=2" defer></script>
     <script src="/static/console-output.js?v=3" defer></script>
@@ -22,15 +22,17 @@
             </div>
 
             <nav class="primary-nav" aria-label="Admin sections">
+                <span class="nav-group">Game</span>
                 <button class="nav-item is-active" type="button" data-view="overview">Overview</button>
                 <button class="nav-item" type="button" data-view="world">World database</button>
                 <button class="nav-item" type="button" data-view="areas">Areas and health</button>
-                <button class="nav-item" type="button" data-admin data-view="players">Players</button>
                 <button class="nav-item" type="button" data-view="gear">Gear finder</button>
                 <button class="nav-item" type="button" data-view="leveling">Leveling</button>
                 <button class="nav-item" type="button" data-view="routes">Directions</button>
                 <button class="nav-item" type="button" data-view="changes">Changes</button>
                 <button class="nav-item" type="button" data-view="records">Dungeon records</button>
+                <span class="nav-group" data-admin>Admin</span>
+                <button class="nav-item" type="button" data-admin data-view="players">Players</button>
                 <button class="nav-item" type="button" data-admin data-view="console">Game console</button>
                 <button class="nav-item" type="button" data-admin data-view="logins">Logins</button>
                 <button class="nav-item" type="button" data-admin data-view="chat">Chat</button>

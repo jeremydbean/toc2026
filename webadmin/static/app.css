@@ -170,18 +170,39 @@ code {
     font-size: 0.72rem;
 }
 
+/* The list scrolls inside the sidebar: with every admin section shown it
+   is taller than a laptop screen, and the fixed sidebar cut the last ones
+   (and the sign-in button) off (owner, Dec 3, 2026). */
 .primary-nav {
     display: flex;
-    flex: 1;
+    flex: 1 1 auto;
+    min-height: 0;
     flex-direction: column;
-    gap: 2px;
-    padding: 14px 10px;
+    gap: 1px;
+    padding: 10px 10px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+}
+
+.nav-group {
+    padding: 10px 11px 4px;
+    color: var(--muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.nav-group:first-child {
+    padding-top: 2px;
 }
 
 .nav-item {
+    flex: 0 0 auto;
     width: 100%;
-    min-height: 40px;
-    padding: 8px 11px;
+    min-height: 34px;
+    padding: 6px 11px;
     border: 0;
     border-left: 3px solid transparent;
     border-radius: 3px;
@@ -203,6 +224,7 @@ code {
 }
 
 .sidebar-footer {
+    flex: 0 0 auto;
     padding: 12px 10px 14px;
     border-top: 1px solid var(--border);
 }
