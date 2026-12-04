@@ -17,7 +17,7 @@ import time
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, login, patch_player_file, skip_reason
+from live_mud import LiveMud, advance, login, patch_player_file, skip_reason
 from test_new_abilities_phase1 import body, make, skill_rows, src, until, PW, GALLERY
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -539,8 +539,11 @@ class EscapeTests(unittest.TestCase):
         own = {"Zesmage": "frozen tomb", "Zesclr": "divine refuge", "Zesthief": "vanish",
                "Zesmonk": "feign death", "Zesnec": "soul exchange"}
         # A tomb and a refuge of five rounds, to look at them on a loaded
-        # machine; the grace after them is the same two rounds.
-        with LiveMud(fixtures=True, extra_env={"TOC_SHELTER_ROUNDS": "5"}) as mud:
+        # machine; the grace after them is the same two rounds. The test
+        # clock runs (not frozen): the graces are timed on the wall clock,
+        # and only the attack after VISIBLE is driven by TESTCLOCK AGGR.
+        with LiveMud(fixtures=True, clock=True,
+                     extra_env={"TOC_SHELTER_ROUNDS": "5"}) as mud:
             make(mud, "Zesstaff", Levl=70, Room=GALLERY)
             for name, cls in heroes:
                 make(mud, name, Cla=cls, Gui=cls, Levl=58, Room=GALLERY, Wimpy=0)
@@ -630,10 +633,19 @@ class EscapeTests(unittest.TestCase):
                     thief.drain(6)
                     self.assertNotEqual(fighting(st, "troll").lower(), "zesthief")
                     self.assertIn("step out of the shadows you vanished into", thief.sync("visible"))
-                    deadline = time.monotonic() + 40
-                    while fighting(st, "troll").lower() != "zesthief":
-                        self.assertLess(time.monotonic(), deadline, "never attacked after VISIBLE")
-                        thief.drain(0.5)
+                    # Aggression passes by the test clock, not 40 seconds of
+                    # wall clock: on a loaded CI runner the troll had not
+                    # attacked when 40 seconds ran out (2026-12-04). Each
+                    # pass attacks about half the time; forty is a count,
+                    # however slow the machine. A miss says where things stood.
+                    for _ in range(40):
+                        if fighting(st, "troll").lower() == "zesthief":
+                            break
+                        advance(st, aggr=1)
+                    else:
+                        self.fail("never attacked after VISIBLE in 40 aggression passes:\n"
+                                  + st.sync("stat mob troll")[-1500:]
+                                  + thief.sync("affects")[-800:])
                     done("Zesthief")
 
                     # Soul Exchange: the servant takes the fight.

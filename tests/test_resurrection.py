@@ -203,8 +203,12 @@ class LiveTests(unittest.TestCase):
         practices, at the missionary of Devota could neither PRACTICE nor
         cast it -- PRACTICE needs the spell held at 1%, and only the cleric
         guild's group gave that. It is the cleric class's own now. No spell
-        is put in these files: what the class gives is what is tested."""
-        with LiveMud() as mud:
+        is put in these files: what the class gives is what is tested.
+
+        The clock is frozen: David wanders Dresden, and on a CI runner he
+        walked on between LOOK and PRACTICE ("no one here to teach you",
+        2026-12-04). Frozen, no mobile moves unless the test says so."""
+        with LiveMud(clock="freeze") as mud:
             make(mud, "Zrisestaff", Levl=70, Room=TEMPLE)
             make(mud, "Zrisemg", Levl=45, Room=TEMPLE, Cla=1, Gui=0, Prac=6,
                  HMV="900 900 2000 2000 500 500", HMVP="900 2000 500")
@@ -220,16 +224,11 @@ class LiveTests(unittest.TestCase):
                     with mud.connect(timeout=120) as pc:
                         login(pc, name, PW)
                         run(pc, "scroll 0", 0.6)
-                        # David wanders Dresden: follow him to wherever he
-                        # is now, bring the character there, and try again
-                        # if he walked on in between (CI, 2026-11-30).
-                        here = ""
-                        for _ in range(5):
-                            run(staff, "goto david", 2.0)
-                            run(staff, "transfer " + name.lower(), 1.5)
-                            here = run(pc, "look", 1.4)
-                            if "David" in here:
-                                break
+                        # Go to wherever David stood when the clock froze
+                        # and bring the character there; frozen, he stays.
+                        run(staff, "goto david", 2.0)
+                        run(staff, "transfer " + name.lower(), 1.5)
+                        here = run(pc, "look", 1.4)
                         self.assertIn("David", here, name)
                         listed = run(pc, "practice", 3.0)
                         tried = run(pc, "practice resurrection", 1.6)

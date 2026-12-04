@@ -9335,3 +9335,11 @@ A review of main at 3915fc345 found these; each has a regression test.
   - Hyrule takes `data/hyrule_first_quest.json`: the 16 x 8 overworld screens and each dungeon's grid, two map squares per plan square. Each dungeon is its own labelled block under the overworld. Rooms the plan leaves out (caves, shops, stairways) are walked out from the room they connect to.
   - Other areas are walked from their first room as before. A collision now takes the nearest free square instead of the old spiral.
 - The map endpoint adds `labels` and a per-exit `far` flag. `far_exit` is true for exits between blocks and, on a planned map, for warps longer than two plan squares. The page skips far exits and draws the labels. `tests/test_web_area_layout.py`.
+
+## Post-fix audit 2 (Dec 4, 2026): four flaky tests
+- These were test-fixture fixes only; no gameplay changed.
+- `test_resurrection` (the missionary test): David wanders Dresden and could walk off between LOOK and PRACTICE. The test now uses `LiveMud(clock="freeze")`, so no mobile moves, and the retry loop is gone. The level-40 refusal is still asserted.
+- `test_noted_leftovers` (the Drain test): the drain starts a fight, and a combat round's melee could land between CAST, PEACE and STAT. The test now uses `clock="freeze"`, so the guard's loss is the spell alone.
+- `test_new_abilities_stage3a` (the Vanish bout): in CI run 47223157480 the troll hadn't attacked when the 40-second wall-clock wait after VISIBLE ran out. Which of alive, present or engaged applied wasn't in the annotation. The test now runs with `clock=True` (not frozen; the graces stay wall-clock) and drives up to 40 `advance(st, aggr=1)` passes. A failure prints the troll's STAT and the thief's AFFECTS.
+- `test_afk_escape` (the cost test): CI run 47259541470 was four XP up after the no-recall attack. `check_improve` pays `2 * rating` XP, and a probe reproduced +4 per sword or shield-block improvement. A level 2 worker's kill pays a level 20 player 0 XP. The test now sets `set skill zafkpc all 100`, since nothing improves at 100%, and the no-recall step uses `rounds=0`.
+- Rule: a test that compares experience across combat must pin skills at 100% (or 0), or the improvements will move the number.

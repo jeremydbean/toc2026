@@ -195,6 +195,11 @@ class AfkEscapeCostTests(Attacks, unittest.TestCase):
                 login(pc, "Zafkpc", PW)
                 warden.sync("scroll 0")
                 pc.sync("scroll 0")
+                # Every skill at 100%: a skill that improves pays experience
+                # (check_improve: twice its rating), and a parry or a sword
+                # stroke that improved mid-fight would move the numbers
+                # these steps compare. At 100% nothing improves.
+                warden.must("set skill zafkpc all 100", "skills set to 100")
                 pc.sync("wimpy afk recall")
                 pc.sync("afk")
 
@@ -213,10 +218,15 @@ class AfkEscapeCostTests(Attacks, unittest.TestCase):
                 self.assertIn("You lose 25 exps.", said, said)
                 self.assertEqual(before - exp_saved(mud, warden), 25)
 
-                # A no-recall room: refused, no escape claimed, still there.
+                # A no-recall room: refused, no escape claimed, still there,
+                # and nothing charged. The first swing alone, no round after
+                # it: in two rounds the player struck back, and in CI
+                # (2026-12-04) came out four experience up -- a skill
+                # improving mid-fight, by the source; a level 2 worker's
+                # death pays a level 20 player nothing.
                 self.reset(warden, pc, NO_RECALL)
                 before = exp_saved(mud, warden)
-                said = self.attacked(warden, pc, room=NO_RECALL)
+                said = self.attacked(warden, pc, rounds=0, room=NO_RECALL)
                 self.assertIn("The Gods have forsaken you.", said, said)
                 self.assertNotIn(RECALLED, said, said)
                 self.assertIn(STUCK, said, said)

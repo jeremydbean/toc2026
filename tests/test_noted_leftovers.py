@@ -188,7 +188,11 @@ class SourceTests(unittest.TestCase):
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class LiveTests(unittest.TestCase):
     def test_drain_hurts_a_low_victim_and_a_cleric_knows_the_shields(self) -> None:
-        with LiveMud(fixtures=True) as mud:
+        # Frozen clock: the drain starts a fight, and on a CI runner a
+        # combat round's melee landed between CAST, PEACE and STAT, so the
+        # guard's loss was more than the spell's (2026-12-04). Frozen, no
+        # round runs, and what the guard loses is the drain alone.
+        with LiveMud(fixtures=True, clock="freeze") as mud:
             for name, fields in (("Znotedgod", dict(Levl=70, Room=4207)),
                                  ("Znotedcleric", dict(Levl=51, Cla=1, Room=4207))):
                 with mud.connect(timeout=120) as c:
