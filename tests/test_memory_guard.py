@@ -121,10 +121,13 @@ class MemoryGuardSourceTests(unittest.TestCase):
         self.assertIn("memguard_hunter_slot_ok( i )", body("update.c", "void hunting_update( void )"))
         reply = body("act_comm.c", "void do_reply( CHAR_DATA *ch, char *argument )")
         self.assertLess(reply.index("memguard_reply_ok( ch );"), reply.index("victim = ch->reply"))
-        comm = source("comm.c")
-        output = comm[comm.index('playlog_phase_enter( "output" );'):]
+        # The output pass is loop_write_output since CI phase 2 (the game
+        # loop split up); the main loop enters the "output" phase and runs it.
+        output = body("comm.c", "static void loop_write_output(")
         self.assertLess(output.index("memguard_descriptor_ok( d );"),
                         output.index("if ( d->write_failed )"))
+        loop = body("comm.c", "void game_loop_unix(")
+        self.assertRegex(loop, r'playlog_phase_enter\( "output" \);\s*loop_write_output\(')
 
     def test_the_crash_handler_writes_a_backtrace(self) -> None:
         playlog = source("playlog.c")

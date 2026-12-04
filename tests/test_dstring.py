@@ -18,6 +18,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -25,6 +26,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
 CC = os.environ.get("CC", "cc").split()[-1]
+
+
+# LeakSanitizer is Linux's: macOS's AddressSanitizer refuses detect_leaks=1
+# and aborts before a check runs.
+LEAKS = "detect_leaks=1:" if sys.platform.startswith("linux") else ""
 
 
 def build(binary: Path, sanitize: bool) -> subprocess.CompletedProcess:
@@ -46,7 +52,7 @@ class DStringHarnessTests(unittest.TestCase):
                 # No sanitizer runtime here: the checks still run plain.
                 made = build(binary, sanitize=False)
             self.assertEqual(made.returncode, 0, made.stderr)
-            env = dict(os.environ, ASAN_OPTIONS="detect_leaks=1:halt_on_error=1",
+            env = dict(os.environ, ASAN_OPTIONS=LEAKS + "halt_on_error=1",
                        UBSAN_OPTIONS="halt_on_error=1:print_stacktrace=1")
             run = subprocess.run([str(binary)], capture_output=True, text=True,
                                  timeout=120, env=env)
