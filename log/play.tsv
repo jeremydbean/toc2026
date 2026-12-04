@@ -30317,3 +30317,19 @@
 1796391789	cmd	Astarte	51	40000	dungeon.are	standing	100	23	-	dungeon	start	Found for you: Rusted boots. // Not an upgrade: -3% toughness over a pair of mithril boots. // Found for you: Frayed armguards.	-	+
 1796391790	cmd	Astarte	51	40000	dungeon.are	standing	100	0	-	look		The edge of the rift //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.  The way you came is	-	+
 1796391792	cmd	Astarte	51	40003	dungeon.are	standing	100	0	-	north		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1796391799	cmd	Astarte	51	40003	dungeon.are	standing	90	0	-	south		The Guardian lunges into your path before you can get away! // You block The Guardian's attack with your shield.	-	-
+1796391802	cmd	Astarte	51	40003	dungeon.are	fighting	90	0	fight	look		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1796391805	coin	Astarte	51	40003	dungeon.are	+1	loot	autoloot	corpse of The Guardian	1236626887
+1796391808	cmd	Astarte	51	40003	dungeon.are	standing	99	0	-	inventory		You are carrying: // ( 3) a draught of second wind //      a Rusted sash	-	+
+1796391809	cmd	Astarte	51	40003	dungeon.are	standing	99	0	-	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    (Glowing) the Ring of Real Heroism	-	+
+1796391812	cmd	Astarte	51	40003	dungeon.are	standing	99	0	-	inventory		You are carrying: // ( 3) a draught of second wind //      a Rusted sash	-	+
+1796391814	cmd	Astarte	51	40003	dungeon.are	standing	99	0	-	look		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1796391815	cmd	Astarte	51	40006	dungeon.are	standing	99	0	-	north		A shard of drifting rock //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
+1796391817	cmd	Astarte	51	40006	dungeon.are	standing	99	0	-	bs	sha	Your backstab does UNSPEAKABLE things to A Black Guardian! [-1444] // Your backstab does UNSPEAKABLE things to A Black Guardian! [-1649]	-	-
+1796391823	got	Astarte	51	40006	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1796391823	cmd	Astarte	51	40006	dungeon.are	fighting	99	0	fight	get	key	You get a tarnished vault key.	-	-
+1796391825	laid	-	0	0	-	861	herb	45	a sarsaparilla vine	24521	abyss.are	scatter
+1796391825	laid	-	0	0	-	862	herb	45	a sarsaparilla vine	24547	abyss.are	scatter
+1796391829	got	Astarte	51	40006	dungeon.are	39820	a Keen dagger	weapon	51	27581004	autoloot	corpse of A Black Guardian
+1796391829	got	Astarte	51	40006	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of A Black Guardian
+1796391829	coin	Astarte	51	40006	dungeon.are	+1	loot	autoloot	corpse of A Black Guardian	1236626888
