@@ -30146,3 +30146,22 @@
 1796352052	cmd	Astarte	51	40042	dungeon.are	fighting	100	0	fight	get	all chest	I see no chest here.	-	-
 1796352054	coin	Astarte	51	40042	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626870
 1796352054	cmd	Astarte	51	40042	dungeon.are	standing	100	0	-	open	chest	I see no chest here.	-	-
+1796352059	cmd	Astarte	51	40042	dungeon.are	standing	100	0	-	look		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.  The ledge here is undercut and the	-	+
+1796352061	cmd	Astarte	51	40043	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A wide grotto //   The walls are scored with claw marks, some of them fresh.  Pale fungus	-	+
+1796352072	coin	Astarte	51	40043	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1226626871
+1796352073	cmd	Astarte	51	40043	dungeon.are	standing	99	0	-	unlock	south	*Click*	-	-
+1796352077	cmd	Astarte	51	40043	dungeon.are	standing	99	0	-	open	south	Ok.	-	-
+1796352077	cmd	Astarte	51	40044	dungeon.are	standing	99	0	-	south		A sealed hoard-hole //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.  A chest sits on a ledge, half	-	+
+1796352080	cmd	Astarte	51	40044	dungeon.are	standing	99	0	-	open	chest	It's already open.	-	-
+1796352082	got	Astarte	51	40044	dungeon.are	39829	a Fine buckler	armor	51	13790502	get	an iron-bound chest
+1796352082	coin	Astarte	51	40044	dungeon.are	+10000000	loot	get	an iron-bound chest	1236626871
+1796352082	cmd	Astarte	51	40044	dungeon.are	standing	99	0	-	get	all chest	You get a Fine buckler from an iron-bound chest. // About the same as a Sound kite shield. // You get 100000 silver coins from an iron-bound chest.	-	-
+1796352089	cmd	Astarte	51	40044	dungeon.are	standing	99	0	-	inventory		You are carrying: //      a Fine buckler //      a Cracked band	-	+
+1796352106	cmd	Astarte	51	40044	dungeon.are	standing	99	0	-	look		A sealed hoard-hole //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.  A chest sits on a ledge, half	-	+
+1796352107	cmd	Astarte	51	40043	dungeon.are	standing	99	0	-	north		A wide grotto //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1796352111	cmd	Astarte	51	40042	dungeon.are	standing	99	0	-	east		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.  The ledge here is undercut and the	-	+
+1796352111	cmd	Astarte	51	40041	dungeon.are	standing	99	0	-	south		You choke and gag on noxious fumes that fill the air. // A cramped side passage //   The rock sweats, and the air tastes of iron and earth.  Somewhere water	-	+
+1796352111	cmd	Astarte	51	40040	dungeon.are	standing	99	0	-	south		A low winding tunnel //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1796352115	cmd	Astarte	51	40045	dungeon.are	standing	99	0	-	south		A narrow crawlway //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.  A faint draught stirs along one wall.	-	+
+1796352122	laid	-	0	0	-	992	herb	50	a head of cabbage	29063	korzath1.are	scatter
+1796352122	laid	-	0	0	-	993	component	63	a phoenix feather	7531	astral.are	scatter
