@@ -1897,7 +1897,8 @@
         const roomWidth = cell;
         const roomHeight = cell;
         const xs = data.rooms.map((room) => room.x * spacing);
-        const ys = data.rooms.map((room) => room.y * spacing);
+        const ys = data.rooms.map((room) => room.y * spacing)
+            .concat((data.labels || []).map((block) => block.y * spacing));
         const minX = Math.min(...xs) - spacing;
         const minY = Math.min(...ys) - spacing;
         const width = Math.max(384, Math.max(...xs) - minX + spacing * 2);
@@ -1922,7 +1923,9 @@
         data.rooms.forEach((room) => {
             for (const exit of room.exits || []) {
                 const target = roomByVnum.get(exit.to_room);
-                if (!target || room.vnum > target.vnum) continue;
+                // A far exit joins two blocks of a plan (a dungeon's door on
+                // Hyrule's overworld): its block's label says where it is.
+                if (!target || exit.far || room.vnum > target.vnum) continue;
                 // Edge to edge: the rooms are drawn on the paper, not over
                 // it, so a line through one would cross its name.
                 const x1 = room.x * spacing;
@@ -1942,6 +1945,14 @@
             }
         });
         svg.append(exits);
+
+        // A plan's blocks (Hyrule's overworld and each dungeon) are named
+        // above their rooms.
+        for (const block of data.labels || []) {
+            const text = svgNode("text", { class: "graph-title map-section-label", x: block.x * spacing - roomWidth / 2, y: block.y * spacing });
+            text.textContent = block.text;
+            svg.append(text);
+        }
 
         const rooms = svgNode("g");
         data.rooms.forEach((room) => {

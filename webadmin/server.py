@@ -349,6 +349,7 @@ try:
     from webadmin import hunting
     from webadmin import host_actions
     from webadmin import ops_status
+    from webadmin import area_layout
 except ImportError:
     from area_health import build_area_health
     from area_parser import AreaParser, APPLY_LOCATIONS
@@ -364,6 +365,7 @@ except ImportError:
     import hunting
     import host_actions
     import ops_status
+    import area_layout
 
 # Default paths
 QUEUE_PATH: Path = Path(os.getenv("QUEUE_PATH", "area/webadmin.queue"))
@@ -4905,79 +4907,11 @@ async def get_area_map(filename: str) -> Dict[str, Any]:
     if not area_rooms:
         raise HTTPException(status_code=404, detail="No rooms found in area")
     
-    # Build adjacency and calculate positions using BFS
-    # Direction offsets: 0=north(y-1), 1=east(x+1), 2=south(y+1), 3=west(x-1), 4=up, 5=down
-    DIR_OFFSETS = {
-        0: (0, -1),   # north
-        1: (1, 0),    # east
-        2: (0, 1),    # south
-        3: (-1, 0),   # west
-        4: (0, 0),    # up (same visual position, noted differently)
-        5: (0, 0),    # down (same visual position)
-    }
-    
-    room_vnums = {r.vnum for r in area_rooms}
-    positions = {}
-    occupied_positions = set()
-    visited = set()
-    
-    # Start BFS from first room
-    from collections import deque
-    queue = deque()
-    start_room = area_rooms[0]
-    positions[start_room.vnum] = (0, 0)
-    occupied_positions.add((0, 0))
-    visited.add(start_room.vnum)
-    queue.append(start_room.vnum)
-    
-    while queue:
-        current_vnum = queue.popleft()
-        current_pos = positions[current_vnum]
-        current_room = parser.rooms.get(current_vnum)
-        
-        if not current_room:
-            continue
-            
-        for ex in current_room.exits:
-            if ex.to_room in room_vnums and ex.to_room not in visited:
-                dx, dy = DIR_OFFSETS.get(ex.direction, (0, 0))
-                
-                # For up/down, try to find a free adjacent spot
-                if ex.direction in (4, 5):
-                    # Try to place near current room
-                    for test_dx, test_dy in [(1, 0), (-1, 0), (0, 1), (0, -1), (1, 1), (-1, -1)]:
-                        test_pos = (current_pos[0] + test_dx, current_pos[1] + test_dy)
-                        if test_pos not in occupied_positions:
-                            dx, dy = test_dx, test_dy
-                            break
-                
-                new_pos = (current_pos[0] + dx, current_pos[1] + dy)
-                
-                # Handle collisions - find nearest free spot
-                attempts = 0
-                while new_pos in occupied_positions and attempts < 50:
-                    # Spiral outward to find free spot
-                    attempts += 1
-                    spiral_x = (attempts % 7) - 3
-                    spiral_y = (attempts // 7) - 3
-                    new_pos = (current_pos[0] + dx + spiral_x, current_pos[1] + dy + spiral_y)
-                
-                positions[ex.to_room] = new_pos
-                occupied_positions.add(new_pos)
-                visited.add(ex.to_room)
-                queue.append(ex.to_room)
-    
-    # Handle disconnected rooms (place them in a row below)
-    max_y = max(p[1] for p in positions.values()) if positions else 0
-    disconnected_x = 0
-    for room in area_rooms:
-        if room.vnum not in positions:
-            while (disconnected_x, max_y + 2) in occupied_positions:
-                disconnected_x += 1
-            positions[room.vnum] = (disconnected_x, max_y + 2)
-            occupied_positions.add((disconnected_x, max_y + 2))
-            disconnected_x += 1
-    
+    # Room squares: a walk of the exits, or for Hyrule its known plan
+    # (webadmin/area_layout.py).
+    layout = area_layout.layout_area(filename, area_rooms)
+    positions = layout["positions"]
+
     # Build result
     result_rooms = []
     for room in area_rooms:
@@ -5002,7 +4936,12 @@ async def get_area_map(filename: str) -> Dict[str, Any]:
             "description": room.description,
             "x": pos[0],
             "y": pos[1],
-            "exits": [{"direction": ex.direction, "to_room": ex.to_room, "keyword": ex.keyword} for ex in room.exits],
+            # "far": an exit the map does not draw -- between two blocks of
+            # a plan (a dungeon's door on Hyrule's overworld) or a warp
+            # across it (area_layout.far_exit).
+            "exits": [{"direction": ex.direction, "to_room": ex.to_room, "keyword": ex.keyword,
+                       "far": area_layout.far_exit(layout, room.vnum, ex.to_room)}
+                      for ex in room.exits],
             "mob_count": len(room.mobs),
             "obj_count": len(room.objects),
             "mob_names": mob_names[:3],  # Limit to first 3
@@ -5012,7 +4951,8 @@ async def get_area_map(filename: str) -> Dict[str, Any]:
     map_result = {
         "area_name": area.name,
         "filename": filename,
-        "rooms": result_rooms
+        "rooms": result_rooms,
+        "labels": layout["labels"],
     }
 
     AREA_MAP_CACHE[filename] = map_result
