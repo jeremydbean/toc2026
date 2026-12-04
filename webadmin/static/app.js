@@ -1871,30 +1871,62 @@
     function renderAreaMap(data) {
         const svg = byId("area-map");
         svg.replaceChildren();
+        hideRoomCard();
         if (!data.rooms.length) return;
         const roomByVnum = new Map(data.rooms.map((room) => [room.vnum, room]));
-        const spacing = 96;
-        const roomWidth = 76;
-        const roomHeight = 42;
+        // Graph paper (owner, Dec 3, 2026): a 12px square grid, a bolder
+        // line every 96px (one room's square), rooms drawn on it in ink
+        // and their exits in pencil. Room edges land on grid lines.
+        const cell = 12;
+        const spacing = cell * 8;
+        // Rooms are squares four grid cells a side, centred on a major
+        // square, so every edge traces a grid line (owner, Dec 3, 2026).
+        const roomWidth = cell * 4;
+        const roomHeight = cell * 4;
         const xs = data.rooms.map((room) => room.x * spacing);
         const ys = data.rooms.map((room) => room.y * spacing);
-        const minX = Math.min(...xs) - 80;
-        const minY = Math.min(...ys) - 80;
-        const width = Math.max(320, Math.max(...xs) - minX + 160);
-        const height = Math.max(240, Math.max(...ys) - minY + 160);
+        const minX = Math.min(...xs) - spacing;
+        const minY = Math.min(...ys) - spacing;
+        const width = Math.max(384, Math.max(...xs) - minX + spacing * 2);
+        const height = Math.max(288, Math.max(...ys) - minY + spacing * 2);
         svg.setAttribute("viewBox", `${minX} ${minY} ${width} ${height}`);
+
+        const defs = svgNode("defs");
+        const minor = svgNode("pattern", { id: "graph-minor", width: cell, height: cell, patternUnits: "userSpaceOnUse" });
+        minor.append(svgNode("path", { class: "graph-line", d: `M ${cell} 0 L 0 0 0 ${cell}` }));
+        const major = svgNode("pattern", { id: "graph-major", width: spacing, height: spacing, patternUnits: "userSpaceOnUse", x: spacing / 2, y: spacing / 2 });
+        major.append(svgNode("rect", { width: spacing, height: spacing, fill: "url(#graph-minor)" }));
+        major.append(svgNode("path", { class: "graph-line-major", d: `M ${spacing} 0 L 0 0 0 ${spacing}` }));
+        defs.append(minor, major);
+        svg.append(defs);
+        // The sheet reaches well past the rooms, so panning stays on paper.
+        const pad = spacing * 40;
+        svg.append(svgNode("rect", { class: "graph-paper", x: minX - pad, y: minY - pad, width: width + pad * 2, height: height + pad * 2 }));
+        svg.append(svgNode("rect", { class: "graph-grid", x: minX - pad, y: minY - pad, width: width + pad * 2, height: height + pad * 2, fill: "url(#graph-major)" }));
+        const label = svgNode("text", { class: "graph-title", x: minX + cell * 2, y: minY + cell * 3 });
+        label.textContent = `${stripMudColor(data.area_name)}  --  ${formatNumber(data.rooms.length)} rooms`;
+        svg.append(label);
 
         const exits = svgNode("g", { "aria-hidden": "true" });
         data.rooms.forEach((room) => {
             for (const exit of room.exits || []) {
                 const target = roomByVnum.get(exit.to_room);
                 if (!target || room.vnum > target.vnum) continue;
+                // Edge to edge: the rooms are drawn on the paper, not over
+                // it, so a line through one would cross its name.
+                const x1 = room.x * spacing;
+                const y1 = room.y * spacing;
+                const dx = target.x * spacing - x1;
+                const dy = target.y * spacing - y1;
+                const out = Math.min(dx ? (roomWidth / 2) / Math.abs(dx) : Infinity,
+                                     dy ? (roomHeight / 2) / Math.abs(dy) : Infinity);
+                if (!Number.isFinite(out) || out >= 0.5) continue;
                 exits.append(svgNode("line", {
                     class: "map-exit",
-                    x1: room.x * spacing,
-                    y1: room.y * spacing,
-                    x2: target.x * spacing,
-                    y2: target.y * spacing,
+                    x1: x1 + dx * out,
+                    y1: y1 + dy * out,
+                    x2: x1 + dx * (1 - out),
+                    y2: y1 + dy * (1 - out),
                 }));
             }
         });
@@ -1911,16 +1943,27 @@
                 tabindex: "0",
                 role: "button",
             });
-            group.append(svgNode("rect", { width: roomWidth, height: roomHeight, rx: 4 }));
-            const title = svgNode("title");
-            title.textContent = `#${room.vnum} ${stripMudColor(room.name)}`;
-            group.append(title);
-            const name = svgNode("text", { x: roomWidth / 2, y: 17, "text-anchor": "middle" });
             const cleanName = stripMudColor(room.name);
-            name.textContent = cleanName.length > 13 ? `${cleanName.slice(0, 11)}..` : cleanName;
-            const vnum = svgNode("text", { class: "map-vnum", x: roomWidth / 2, y: 32, "text-anchor": "middle" });
-            vnum.textContent = `#${room.vnum}`;
-            group.append(name, vnum);
+            group.setAttribute("aria-label", `#${room.vnum} ${cleanName}`);
+            // The hit area, then the box in blue pen: each side its own
+            // stroke, a little off true and past the corners, the same for
+            // a room every time (seeded by its vnum).
+            group.append(svgNode("rect", { class: "map-hit", width: roomWidth, height: roomHeight }));
+            if (room.obj_count) group.append(highlighterMark(room.vnum, roomWidth, roomHeight));
+            group.append(svgNode("path", { class: "map-pen", d: penBox(room.vnum, roomWidth, roomHeight) }));
+            if (room.mob_count) {
+                const r = seededRandom(room.vnum * 7 + 3);
+                group.append(svgNode("path", {
+                    class: "map-pen-mark",
+                    d: `M ${roomWidth - 11 + r()} ${5 + r()} l 5 5 m 0 -5 l -5 5`,
+                }));
+            }
+            const show = (event) => showRoomCard(room, cleanName, event);
+            group.addEventListener("mouseenter", show);
+            group.addEventListener("mousemove", show);
+            group.addEventListener("mouseleave", hideRoomCard);
+            group.addEventListener("focus", () => showRoomCard(room, cleanName, null, group));
+            group.addEventListener("blur", hideRoomCard);
             const open = () => {
                 byId("map-dialog").close();
                 void openWorldDetail("rooms", room.vnum);
@@ -1935,6 +1978,97 @@
             rooms.append(group);
         });
         svg.append(rooms);
+    }
+
+    // A small generator from a seed: a room's pen wobble is its own and
+    // the same each time the map is drawn.
+    function seededRandom(seed) {
+        let a = (seed * 2654435761) >>> 0;
+        return () => {
+            a = (a + 0x6D2B79F5) >>> 0;
+            let t = a;
+            t = Math.imul(t ^ (t >>> 15), t | 1);
+            t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+            return (((t ^ (t >>> 14)) >>> 0) / 4294967296) * 2 - 1;   // -1..1
+        };
+    }
+
+    // A box drawn by hand in four strokes: corners a touch off, each
+    // stroke running a little past them, with a slight bow.
+    function penBox(seed, w, h) {
+        const r = seededRandom(seed);
+        const j = 0.6;
+        const c = [[0, 0], [w, 0], [w, h], [0, h]].map(([x, y]) => [x + r() * j, y + r() * j]);
+        let d = "";
+        for (let i = 0; i < 4; i += 1) {
+            const [x1, y1] = c[i];
+            const [x2, y2] = c[(i + 1) % 4];
+            const len = Math.hypot(x2 - x1, y2 - y1) || 1;
+            const ux = (x2 - x1) / len;
+            const uy = (y2 - y1) / len;
+            const o1 = 1 + Math.abs(r()) * 2.2;
+            const o2 = 1 + Math.abs(r()) * 2.2;
+            const bow = r() * 0.7;
+            const sx = x1 - ux * o1;
+            const sy = y1 - uy * o1;
+            const ex = x2 + ux * o2;
+            const ey = y2 + uy * o2;
+            const mx = (sx + ex) / 2 - uy * bow;
+            const my = (sy + ey) / 2 + ux * bow;
+            d += `M ${sx.toFixed(2)} ${sy.toFixed(2)} Q ${mx.toFixed(2)} ${my.toFixed(2)} ${ex.toFixed(2)} ${ey.toFixed(2)} `;
+        }
+        return d.trim();
+    }
+
+    // A highlighter's swipe across a room with items: a band a little
+    // inside the box and not quite straight.
+    function highlighterMark(seed, w, h) {
+        const r = seededRandom(seed * 13 + 1);
+        const x = 3 + r();
+        const y = 3 + r();
+        return svgNode("rect", {
+            class: "map-highlight",
+            x, y, width: w - 6 + r(), height: h - 6 + r(),
+            transform: `rotate(${(r() * 1.2).toFixed(2)} ${w / 2} ${h / 2})`,
+        });
+    }
+
+    function showRoomCard(room, name, event, anchor) {
+        const canvas = byId("map-canvas");
+        let card = byId("map-card");
+        if (!card) {
+            card = node("div", { className: "map-card", attrs: { id: "map-card", role: "tooltip" } });
+            canvas.append(card);
+        }
+        const bits = [];
+        if (room.mob_count) bits.push(`${formatNumber(room.mob_count)} creature${room.mob_count === 1 ? "" : "s"}`);
+        if (room.obj_count) bits.push(`${formatNumber(room.obj_count)} item${room.obj_count === 1 ? "" : "s"}`);
+        card.replaceChildren(
+            node("strong", {}, [name || "(unnamed room)"]),
+            node("span", { className: "map-card-vnum" }, [`#${room.vnum}`]),
+            ...(bits.length ? [node("span", { className: "map-card-bits" }, [bits.join(", ")])] : []),
+        );
+        const box = canvas.getBoundingClientRect();
+        let x;
+        let y;
+        if (event) {
+            x = event.clientX - box.left + 14;
+            y = event.clientY - box.top + 14;
+        } else {
+            const at = anchor.getBoundingClientRect();
+            x = at.right - box.left + 8;
+            y = at.top - box.top;
+        }
+        card.hidden = false;
+        x = Math.min(x, box.width - card.offsetWidth - 8);
+        y = Math.min(y, box.height - card.offsetHeight - 8);
+        card.style.left = `${Math.max(8, x)}px`;
+        card.style.top = `${Math.max(8, y)}px`;
+    }
+
+    function hideRoomCard() {
+        const card = byId("map-card");
+        if (card) card.hidden = true;
     }
 
     function applyMapTransform() {

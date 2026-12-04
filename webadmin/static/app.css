@@ -1660,15 +1660,40 @@ label textarea {
     font-size: 0.74rem;
 }
 
+.map-legend {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.map-key {
+    display: inline-block;
+    width: 14px;
+    height: 9px;
+    border: 1.5px solid #1d3fa8;
+    background: #fffffc;
+}
+
+.map-key-mob {
+    border-color: #1d3fa8;
+    background: linear-gradient(45deg, transparent 42%, #c0281f 42%, #c0281f 58%, transparent 58%),
+                linear-gradient(-45deg, transparent 42%, #c0281f 42%, #c0281f 58%, transparent 58%), #fffffc;
+}
+
+.map-key-obj {
+    background: rgba(255, 226, 64, 0.55);
+    margin-left: 8px;
+}
+
 .map-canvas {
     position: relative;
     width: 100%;
     height: min(72vh, 760px);
     overflow: hidden;
     cursor: grab;
-    background-color: #0b0e10;
-    background-image: linear-gradient(#1c2226 1px, transparent 1px), linear-gradient(90deg, #1c2226 1px, transparent 1px);
-    background-size: 32px 32px;
+    /* Graph paper (Dec 3, 2026): the sheet itself is drawn in the SVG so
+       it pans and zooms with the rooms; this is only what shows past it. */
+    background-color: #f6f3e8;
 }
 
 .map-canvas.is-dragging {
@@ -1684,43 +1709,112 @@ label textarea {
     user-select: none;
 }
 
-.map-room rect {
-    fill: #1b2527;
-    stroke: #4f8983;
+.graph-paper {
+    fill: #f6f3e8;
+}
+
+.graph-line {
+    fill: none;
+    shape-rendering: crispEdges;
+    stroke: #c9dcea;
+    stroke-width: 0.6;
+}
+
+.graph-line-major {
+    fill: none;
+    shape-rendering: crispEdges;
+    stroke: #8fb6d4;
+    stroke-width: 1.1;
+}
+
+.graph-title {
+    fill: #3a4a63;
+    font-family: "Cascadia Mono", "SFMono-Regular", Consolas, "Courier New", monospace;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.map-room {
+    cursor: pointer;
+}
+
+.map-room:focus {
+    outline: none;
+}
+
+/* The hit area: clear, so the paper shows; it still takes the pointer. */
+.map-hit {
+    fill: rgba(255, 255, 255, 0.01);
+    stroke: none;
+}
+
+/* Blue ballpoint (owner, Dec 3, 2026). */
+.map-pen {
+    fill: none;
+    stroke: #1d3fa8;
     stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.88;
 }
 
-.map-room.has-mob rect {
-    fill: #322223;
-    stroke: #9b5b5b;
+.map-pen-mark {
+    fill: none;
+    stroke: #c0281f;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    opacity: 0.9;
 }
 
-.map-room.has-object rect {
-    fill: #20293a;
-    stroke: #587fb4;
+.map-highlight {
+    fill: rgba(255, 226, 64, 0.38);
+    stroke: none;
 }
 
-.map-room:hover rect {
-    stroke: #e8c676;
-    stroke-width: 2.5;
+.map-room:hover .map-pen,
+.map-room:focus .map-pen {
+    stroke: #0b2a8a;
+    stroke-width: 2.4;
+    opacity: 1;
 }
 
-.map-room text {
+.map-card {
+    position: absolute;
+    z-index: 3;
+    display: grid;
+    gap: 2px;
+    max-width: 260px;
+    padding: 7px 10px;
+    border: 1.5px solid #1d3fa8;
+    background: #fffef6;
+    box-shadow: 3px 3px 0 rgba(29, 63, 168, 0.22);
+    color: #1b2340;
+    font-family: "Cascadia Mono", "SFMono-Regular", Consolas, "Courier New", monospace;
+    font-size: 12px;
+    line-height: 1.35;
     pointer-events: none;
-    fill: #d8dfe2;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-size: 9px;
 }
 
-.map-room .map-vnum {
-    fill: #8a969e;
-    font-family: "Cascadia Mono", Consolas, monospace;
-    font-size: 7px;
+.map-card[hidden] {
+    display: none;
+}
+
+.map-card-vnum {
+    color: #1d3fa8;
+}
+
+.map-card-bits {
+    color: #6b6457;
+    font-size: 11px;
 }
 
 .map-exit {
-    stroke: #5e6971;
-    stroke-width: 2;
+    stroke: #4d5a78;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-dasharray: 5 2 9 2;
 }
 
 .toast-region {

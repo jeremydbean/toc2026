@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark">
     <title>Times of Chaos Admin</title>
-    <link rel="stylesheet" href="/static/app.css?v=22">
+    <link rel="stylesheet" href="/static/app.css?v=25">
     <link rel="stylesheet" href="/static/theme-dragon.css?v=3">
     <link rel="icon" type="image/png" sizes="32x32" href="/static/toc-icon-32.png">
     <link rel="icon" type="image/png" sizes="64x64" href="/static/toc-icon-64.png">
     <link rel="apple-touch-icon" href="/static/toc-icon-180.png">
     <script src="/static/command-sequence.js?v=2" defer></script>
     <script src="/static/console-output.js?v=3" defer></script>
-    <script src="/static/app.js?v=32" defer></script>
+    <script src="/static/app.js?v=36" defer></script>
 </head>
 <body>
     <div class="app-shell">
@@ -781,7 +781,7 @@
 
     <dialog id="map-dialog" class="dialog map-dialog">
         <div class="dialog-heading"><div><span class="eyebrow">Area layout</span><h2 id="map-title">Area map</h2></div><button class="icon-button" id="map-close" type="button" aria-label="Close" title="Close">x</button></div>
-        <div class="map-meta"><span id="map-room-count">0 rooms</span></div>
+        <div class="map-meta"><span id="map-room-count">0 rooms</span><span class="map-legend"><span class="map-key map-key-mob"></span>creatures <span class="map-key map-key-obj"></span>items &middot; hover a room for its name &middot; drag to pan, scroll to zoom</span></div>
         <div class="map-canvas" id="map-canvas"><svg id="area-map" role="img" aria-label="Area room map"></svg></div>
     </dialog>
 
