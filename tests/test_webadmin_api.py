@@ -306,6 +306,39 @@ class WebAdminApiTests(unittest.TestCase):
 
             self.assertGreater(len(server.parser.rooms), 7000)
 
+    def test_area_health_page_hides_disconnected_and_exitless_rooms(self) -> None:
+        # Owner, 2026-12-04: the website's area warnings leave out rooms cut
+        # off from their area and exits with no destination; area_lint keeps them.
+        def issue(severity: str, code: str) -> dict:
+            return {"severity": severity, "code": code, "area_file": "z.are", "message": code}
+
+        report = {
+            "summary": {"areas": 1, "issues": 5,
+                        "by_severity": {"critical": 0, "warning": 3, "info": 2}},
+            "issues": [
+                issue("warning", "disconnected-area-rooms"),
+                issue("info", "restricted-isolated-rooms"),
+                issue("info", "exit-placeholder"),
+                issue("warning", "area-has-no-content"),
+                issue("warning", "exit-target-missing"),
+            ],
+        }
+        with self.webadmin_client() as (server, client, _):
+            original = server.AREA_HEALTH_CACHE
+            server.AREA_HEALTH_CACHE = report
+            try:
+                full = client.get("/api/area_health").json()
+                summary = client.get("/api/area_health?include_issues=false").json()
+            finally:
+                server.AREA_HEALTH_CACHE = original
+        self.assertEqual([i["code"] for i in full["issues"]],
+                         ["area-has-no-content", "exit-target-missing"])
+        for shown in (full, summary):
+            self.assertEqual(shown["summary"]["issues"], 2)
+            self.assertEqual(shown["summary"]["by_severity"],
+                             {"critical": 0, "warning": 2, "info": 0})
+        self.assertEqual(len(report["issues"]), 5, "the cached report itself is untouched")
+
     def test_log_and_event_views_page_instead_of_capping(self) -> None:
         """Both count back from the newest entry, so offset 0 is current."""
         with self.webadmin_client() as (server, client, temp_root):

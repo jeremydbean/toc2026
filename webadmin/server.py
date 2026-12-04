@@ -2528,6 +2528,31 @@ def current_area_health() -> Dict[str, Any]:
     return AREA_HEALTH_CACHE
 
 
+# Area-health findings the website does not list (owner, 2026-12-04): rooms
+# cut off from the rest of their area and exits with no destination are
+# known and deliberate in the old areas. scripts/area_lint.py and
+# validate.sh still report them; only the page and its counts leave them out.
+WEB_HIDDEN_AREA_ISSUES = frozenset({
+    "disconnected-area-rooms",
+    "restricted-isolated-rooms",
+    "exit-placeholder",
+})
+
+
+def web_area_health(report: Dict[str, Any]) -> Dict[str, Any]:
+    """The area-health report as the website shows it, without the hidden codes."""
+    issues = [issue for issue in report.get("issues", [])
+              if issue.get("code") not in WEB_HIDDEN_AREA_ISSUES]
+    severities = {"critical": 0, "warning": 0, "info": 0}
+    for issue in issues:
+        if issue.get("severity") in severities:
+            severities[issue["severity"]] += 1
+    summary = dict(report.get("summary", {}))
+    summary["issues"] = len(issues)
+    summary["by_severity"] = severities
+    return {"summary": summary, "issues": issues}
+
+
 # Telnet bytes needed to ask the game for MSSP. The game sends WILL MSSP
 # on connect and answers a DO with its status block.
 _IAC, _SE, _SB, _DO = 255, 240, 250, 253
@@ -4694,7 +4719,7 @@ async def get_stats() -> Dict[str, int]:
 
 @app.get("/api/area_health")
 async def get_area_health(include_issues: bool = True) -> Dict[str, Any]:
-    report = await asyncio.to_thread(current_area_health)
+    report = web_area_health(await asyncio.to_thread(current_area_health))
     if include_issues:
         return report
     return {"summary": report["summary"]}

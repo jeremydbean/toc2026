@@ -9287,3 +9287,6 @@ A review of main at 3915fc345 found these; each has a regression test.
   - `do_bounce` never lands in a dungeon creature's, pet's, charmie's or protected NPC's inventory, or with any mob standing in a run room. It scatters with `random_scatter_room(NULL)`; run rooms are never in that list.
   - Castle guards must be awake, not fighting or charmed, and able to see their target.
   - ORACLE BAN/ALLOW obeys `victim_outranks` (now public).
+
+## Area warnings on the website (Dec 4, 2026)
+- The web admin's area-health page and its warning counts leave out `disconnected-area-rooms`, `restricted-isolated-rooms` and `exit-placeholder` (owner request). The set is `WEB_HIDDEN_AREA_ISSUES` in `webadmin/server.py`, applied by `web_area_health()` in `/api/area_health` only. The cached report, `scripts/area_lint.py` and `validate.sh` still list them. Test: `test_webadmin_api.test_area_health_page_hides_disconnected_and_exitless_rooms`.
