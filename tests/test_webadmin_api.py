@@ -1010,8 +1010,8 @@ class WebAdminApiTests(unittest.TestCase):
             (area / "dungeon_switch.txt").write_text("open\n", encoding="ascii")
             (area / "dungeon_runs.txt").write_text(
                 "next 9\nopen 7 1796247009 14591626 0 54 4 133148 140022\n"
-                "mode 7 hard cave\nopen 8 1796247100 99 1 20 4 133148\n"
-                "crashed 3 1796240000\n", encoding="ascii")
+                "mode 7 hard cave\ntier 7 3\nopen 8 1796247100 99 1 20 4 133148\n"
+                "tier 8 0\ntier 42 5\ncrashed 3 1796240000\n", encoding="ascii")
             (area / "dungeon" / "tuning.dat").write_text(
                 "# defaults\nversion 12\nfloors            normal 4 hard 5\n"
                 "timers            start_cooldown 20 limit_normal 90\n", encoding="ascii")
@@ -1028,7 +1028,10 @@ class WebAdminApiTests(unittest.TestCase):
                 "%d\tend\trun=6\treason=wipe mode=hard theme=ember affixes=fire seed=2 "
                 "level=30 floors=2/5 secs=900 xp=10 qp=0 levels=0.10 "
                 "party=140022:mage:30>30:+0.10:died tuning=12/1 overrides=0/2\n"
-                % (now - 300, now - 290, now - 200, now - 100), encoding="latin-1")
+                "%d\tend\trun=7\treason=boss mode=nightmare tier=3 theme=cave affixes=none "
+                "seed=3 level=54 floors=5/5 secs=1800 xp=50 qp=9 levels=0.20 "
+                "party=133148:thief:54>54:+0.20 tuning=12/1 overrides=0/2\n"
+                % (now - 300, now - 290, now - 200, now - 100, now - 50), encoding="latin-1")
             with patch.object(server, "AREA_PATH", area):
                 self.assertEqual(client.get("/api/dungeons").status_code, 403)
                 self.assertEqual(client.get("/api/dungeons/report").status_code, 403)
@@ -1039,13 +1042,19 @@ class WebAdminApiTests(unittest.TestCase):
             self.assertEqual((runs[0]["mode"], runs[0]["theme"], runs[0]["members"]),
                              ("hard", "cave", [133148, 140022]))
             self.assertTrue(runs[1]["test"])
+            # Nightmare tiers: the journal's "tier <id> <n>" line (src/
+            # dungeon_tiers.c), on its open run only, and 0 for any other.
+            self.assertEqual([r["tier"] for r in runs], [3, 0])
             self.assertEqual(data["journal"]["next"], 9)
             self.assertEqual(data["journal"]["crashed"], [{"run": 3, "time": 1796240000}])
-            self.assertEqual([r["run"] for r in data["recent"]], ["6", "5"], "newest first")
-            self.assertEqual(data["recent"][0]["reason"], "wipe")
-            self.assertEqual(data["recent"][1]["party"], "133148:thief:12>16:+4.40")
-            self.assertEqual(data["today"]["ends_today"], 2)
-            self.assertEqual(data["today"]["reasons_today"], {"boss": 1, "wipe": 1})
+            self.assertEqual([r["run"] for r in data["recent"]], ["7", "6", "5"], "newest first")
+            self.assertEqual((data["recent"][0]["mode"], data["recent"][0]["tier"]),
+                             ("nightmare", "3"))
+            self.assertEqual(data["recent"][1]["tier"], "")
+            self.assertEqual(data["recent"][1]["reason"], "wipe")
+            self.assertEqual(data["recent"][2]["party"], "133148:thief:12>16:+4.40")
+            self.assertEqual(data["today"]["ends_today"], 3)
+            self.assertEqual(data["today"]["reasons_today"], {"boss": 2, "wipe": 1})
             self.assertEqual([e["kind"] for e in data["events"]], ["switch"])
             rows = {r["key"]: r for r in data["tuning"]["rows"]}
             self.assertEqual(rows["timers"]["default"], "start_cooldown 20 limit_normal 90")
@@ -1064,7 +1073,7 @@ class WebAdminApiTests(unittest.TestCase):
                 "1796247100000\tfloor\tfloor=1 kills=20/22 secs=600\n", encoding="latin-1")
             report = client.get("/api/dungeons/report", headers=headers).json()
             self.assertTrue(report["available"], report)
-            self.assertEqual(report["finished"], 2)
+            self.assertEqual(report["finished"], 3)
             self.assertEqual(report["runs_read"], 1)
             self.assertFalse(report["partial"])
             self.assertTrue(any("wipes" in f for f in report["flags"]), report["flags"])
@@ -1081,6 +1090,10 @@ class WebAdminApiTests(unittest.TestCase):
         self.assertIn('<section class="view" data-admin id="dungeons-view"', markup)
         self.assertRegex(script, r'const ADMIN_VIEWS = new Set\(\[[^\]]*"dungeons"')
         self.assertIn('api("/api/dungeons?limit=50", { auth: true })', script)
+        # The page shows a run's Nightmare tier, open or ended.
+        self.assertIn("return n > 0 ? `nightmare ${n}` : mode;", script)
+        self.assertIn('dungeonModeLabel(r.mode || "?", r.tier)', script)
+        self.assertIn('dungeonModeLabel(r.mode || "normal", r.tier)', script)
 
 if __name__ == "__main__":
     unittest.main()

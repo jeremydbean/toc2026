@@ -870,6 +870,10 @@
 
     function saveAlias(event) {
         event.preventDefault();
+        if (event.submitter?.value === "cancel") {
+            byId("alias-dialog").close("cancel");
+            return;
+        }
         const original = byId("alias-original").value;
         const key = byId("alias-key").value.trim();
         const command = byId("alias-command").value.trim();
@@ -985,6 +989,10 @@
 
     async function unlockAdmin(event) {
         event.preventDefault();
+        if (event.submitter?.value === "cancel") {
+            byId("auth-dialog").close("cancel");
+            return;
+        }
         const token = byId("auth-token").value;
         if (!token) return;
         state.token = token;
@@ -1394,6 +1402,16 @@
 
         byId("add-alias").addEventListener("click", () => openAliasDialog());
         byId("alias-form").addEventListener("submit", saveAlias);
+        // The x and Cancel in the alias and token dialogs close without
+        // validating the required fields or saving/unlocking.
+        ["alias-dialog", "auth-dialog"].forEach((id) => {
+            byId(id).querySelectorAll("[value=cancel]").forEach((button) => {
+                button.addEventListener("click", (event) => {
+                    event.preventDefault();
+                    byId(id).close("cancel");
+                });
+            });
+        });
         byId("admin-unlock").addEventListener("click", openAuthDialog);
         byId("auth-form").addEventListener("submit", (event) => void unlockAdmin(event));
         byId("admin-lock").addEventListener("click", () => void lockAdmin());

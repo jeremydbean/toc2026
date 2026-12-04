@@ -250,6 +250,19 @@ check("and the way to it linked", rooms[40161].exits.s == 40162)
 check("a room seen is not given exits", rooms[40162] and next(rooms[40162].exits) == nil)
 check("the north stub stays unexplored", rooms[40160].stubs.n and rooms[40163] == nil)
 
+-- A later message that has the hall as not entered (a room seen, sent only
+-- its ways back to rooms entered): it stays entered, with the exits and
+-- doors mapped on entering, not the partial set (review, Dec 4, 2026).
+gmcp.Dungeon = { Room = { run = 7, floor = 1, area = "Dungeon 7-1", here = 40160, rooms = {
+  { num = 40161, name = "A narrow hall", x = 3, y = -3, z = 0, environment = "inside",
+    kind = "room", visited = false, exits = { w = 40160 } } } } }
+tocMudlet.onDungeonRoom()
+local hall = tocMudlet.dungeon.rooms[40161]
+check("a room entered stays entered", hall and hall.visited == true)
+check("and keeps the exits mapped on entering", hall and hall.exits.s == 40162
+  and rooms[40161].exits.s == 40162 and rooms[40161].exits.w == 40160)
+check("and its doors", hall and hall.doors.s == "locked" and rooms[40161].doors.s == 3)
+
 -- The fog never takes a dungeon room, whatever Map.Known leaves out.
 gmcp.Map = { Known = { part = 1, parts = 1, all = false, rooms = { {1, 1}, {39800, 39800} } } }
 tocMudlet.lastRoom = 1

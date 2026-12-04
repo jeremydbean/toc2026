@@ -6,13 +6,13 @@
     <meta name="color-scheme" content="dark">
     <title>Times of Chaos Client</title>
     <link rel="stylesheet" href="/static/client.css?v=14">
-    <link rel="stylesheet" href="/static/theme-dragon.css?v=3">
+    <link rel="stylesheet" href="/static/theme-dragon.css?v=4">
     <link rel="icon" type="image/png" sizes="32x32" href="/static/toc-icon-32.png">
     <link rel="icon" type="image/png" sizes="64x64" href="/static/toc-icon-64.png">
     <link rel="apple-touch-icon" href="/static/toc-icon-180.png">
     <script src="/static/command-sequence.js?v=2" defer></script>
     <script src="/static/console-output.js?v=3" defer></script>
-    <script src="/static/client.js?v=13" defer></script>
+    <script src="/static/client.js?v=14" defer></script>
 </head>
 <body>
     <div class="client-app">
@@ -296,23 +296,23 @@
 
     <dialog class="dialog" id="auth-dialog">
         <form method="dialog" id="auth-form">
-            <div class="dialog-heading"><div><span class="eyebrow">Administration</span><h2>Admin token</h2></div><button class="icon-button" value="cancel" aria-label="Close" title="Close">x</button></div>
+            <div class="dialog-heading"><div><span class="eyebrow">Administration</span><h2>Admin token</h2></div><button class="icon-button" type="button" value="cancel" aria-label="Close" title="Close">x</button></div>
             <label>WEB_ADMIN_TOKEN<input id="auth-token" type="password" autocomplete="current-password" required></label>
             <label class="toggle-row"><span>Remember on this browser</span><input id="auth-remember" type="checkbox"></label>
             <p class="form-error" id="auth-error" role="alert"></p>
-            <div class="dialog-actions"><button class="button button-secondary" value="cancel">Cancel</button><button class="button button-primary" id="auth-submit" type="submit" value="default">Unlock</button></div>
+            <div class="dialog-actions"><button class="button button-secondary" type="button" value="cancel">Cancel</button><button class="button button-primary" id="auth-submit" type="submit" value="default">Unlock</button></div>
         </form>
     </dialog>
 
     <dialog class="dialog" id="alias-dialog">
         <form method="dialog" id="alias-form">
-            <div class="dialog-heading"><div><span class="eyebrow">Command shortcut</span><h2 id="alias-dialog-title">New alias</h2></div><button class="icon-button" value="cancel" aria-label="Close" title="Close">x</button></div>
+            <div class="dialog-heading"><div><span class="eyebrow">Command shortcut</span><h2 id="alias-dialog-title">New alias</h2></div><button class="icon-button" type="button" value="cancel" aria-label="Close" title="Close">x</button></div>
             <input id="alias-original" type="hidden">
             <label>Alias<input id="alias-key" maxlength="24" pattern="[A-Za-z0-9_-]+" autocomplete="off" required></label>
             <label>Command<input id="alias-command" maxlength="255" autocomplete="off" placeholder="cast 'armor' {args}" required></label>
             <label class="toggle-row"><span>Pin above command line</span><input id="alias-pinned" type="checkbox"></label>
             <p class="form-error" id="alias-error" role="alert"></p>
-            <div class="dialog-actions"><button class="button button-secondary" value="cancel">Cancel</button><button class="button button-primary" type="submit" value="default">Save</button></div>
+            <div class="dialog-actions"><button class="button button-secondary" type="button" value="cancel">Cancel</button><button class="button button-primary" type="submit" value="default">Save</button></div>
         </form>
     </dialog>
 

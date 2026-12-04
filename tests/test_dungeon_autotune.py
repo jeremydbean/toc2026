@@ -338,6 +338,26 @@ class UnitAndListTests(unittest.TestCase):
                       deploy)
         self.assertIn("toc-dungeon-autotune.timer", (ROOT / "deploy" / "toc-restore").read_text())
 
+    def test_a_bare_box_restore_enables_and_verifies_it(self) -> None:
+        """Review, Dec 4 2026: toc-restore installed the timer but never
+        enabled it, so toc-install-units' first run recorded it as one a
+        person had switched off and it stayed off for good. It is enabled
+        as the heartbeat is, before toc-install-units, and is among the
+        units the restore verifies (wanted, after the --)."""
+        restore = (ROOT / "deploy" / "toc-restore").read_text()
+        services = restore.split('say "wiring up the services"', 1)[1]
+        enable = ('systemctl enable --now toc-dungeon-autotune.timer || '
+                  'not_enabled="$not_enabled toc-dungeon-autotune.timer"')
+        self.assertIn(enable, services)
+        self.assertLess(services.index(enable),
+                        services.index('sh "$BUILD/deploy/windows-vm/toc-install-units"'))
+        self.assertLess(services.index("systemctl enable --now toc-heartbeat.timer"),
+                        services.index(enable))
+        verify = services.split("verify_all toc-game.service", 1)[1].split("verified=$?", 1)[0]
+        wanted = verify.split(" -- ", 1)[1].replace("\\\n", " ").split()
+        self.assertIn("toc-dungeon-autotune.timer", wanted)
+        self.assertIn("toc-heartbeat.timer", wanted)
+
     def test_the_switch_is_state_never_deployed(self) -> None:
         sys.path.insert(0, str(ROOT / "scripts" / "ci"))
         import classify  # noqa: E402

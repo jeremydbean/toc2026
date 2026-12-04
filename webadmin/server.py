@@ -3709,9 +3709,17 @@ def _dungeon_fields(text: str) -> Dict[str, str]:
     return out
 
 
+# A Nightmare tier's bounds (src/dungeon_tiers_rules.h DTIER_MAX_CAP).
+DUNGEON_TIER_MAX = 25
+
+
 def dungeon_journal(area: Path) -> Dict[str, Any]:
-    """The open runs, the next run id and the runs a crash closed."""
+    """The open runs, the next run id and the runs a crash closed. A run
+    at a Nightmare tier has a "tier <id> <n>" line after its "mode" line
+    (src/dungeon_tiers.c dungeon_tier_journal); its "tier" is that n, and
+    0 for any other run."""
     runs: Dict[int, Dict[str, Any]] = {}
+    tiers: Dict[int, int] = {}
     crashed = []
     next_id = None
     for line in _dungeon_read(area / "dungeon_runs.txt").splitlines():
@@ -3727,14 +3735,21 @@ def dungeon_journal(area: Path) -> Dict[str, Any]:
                     "run": rid, "started": int(words[2]), "seed": int(words[3]),
                     "test": words[4] == "1", "level": int(words[5]), "floors": int(words[6]),
                     "members": [int(w) for w in words[7:11] if w.isdigit()],
-                    "mode": "", "theme": "",
+                    "mode": "", "theme": "", "tier": 0,
                 }
             elif words[0] == "mode" and len(words) >= 4 and int(words[1]) in runs:
                 runs[int(words[1])].update(mode=words[2][:16], theme=words[3][:16])
+            elif words[0] == "tier" and len(words) >= 3:
+                tier = int(words[2])
+                if 1 <= tier <= DUNGEON_TIER_MAX:
+                    tiers[int(words[1])] = tier
             elif words[0] == "crashed" and len(words) >= 3:
                 crashed.append({"run": int(words[1]), "time": int(words[2])})
         except ValueError:
             continue
+    for rid, tier in tiers.items():
+        if rid in runs:
+            runs[rid]["tier"] = tier
     return {"open": sorted(runs.values(), key=lambda r: r["run"]), "next": next_id,
             "crashed": crashed[-20:]}
 
@@ -3787,8 +3802,8 @@ def dungeon_overview(limit: int = 30) -> Dict[str, Any]:
                 reason = fields.get("reason", "?")
                 counts["reasons_today"][reason] = counts["reasons_today"].get(reason, 0) + 1
             ends.append({"time": when, "run": rid, **{k: fields.get(k, "") for k in (
-                "reason", "mode", "theme", "affixes", "level", "floors", "secs", "xp", "qp",
-                "levels", "party", "tuning", "overrides")}})
+                "reason", "mode", "tier", "theme", "affixes", "level", "floors", "secs", "xp",
+                "qp", "levels", "party", "tuning", "overrides")}})
         elif kind in DUNGEON_EVENT_KINDS:
             events.append({"time": when, "kind": kind, "run": rid,
                            "fields": parts[3][:300]})

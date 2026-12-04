@@ -2347,9 +2347,12 @@ local function drawDungeonRoom(state, r)
   end
   if setRoomChar then pcall(setRoomChar, roomId, DUNGEON_MARK[r.kind] or "") end
   local old = state.rooms[roomId]
-  -- A room once entered stays entered, whatever a later message says.
+  -- A room once entered stays entered, whatever a later message says. Its
+  -- exits and doors stay those mapped on entering: a room not entered is
+  -- sent only its ways back to rooms entered (often none, an empty table),
+  -- which must not replace the whole set.
   if old and old.visited and not r.visited then
-    r.visited, r.exits, r.doors = true, r.exits or old.exits, r.doors or old.doors
+    r.visited, r.exits, r.doors = true, old.exits or r.exits, old.doors or r.doors
   end
   state.rooms[roomId] = r
 end

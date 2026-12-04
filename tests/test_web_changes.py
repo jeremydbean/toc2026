@@ -154,7 +154,9 @@ class PageTests(unittest.TestCase):
         self.assertIn('data-view="changes"', html)
         self.assertIn('id="changes-view"', html)
         script = (ROOT / "webadmin" / "static" / "app.js").read_text(encoding="utf-8")
-        self.assertIn('api("/api/changes")', script)
+        # With auth: a token-unlocked admin is sent the staff entries too
+        # (api() adds the header only when a token is held).
+        self.assertIn('api("/api/changes", { auth: true })', script)
         # A Changes button shown to everybody: not an admin-only view.
         self.assertNotRegex(html, r'data-admin data-view="changes"')
 

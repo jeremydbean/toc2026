@@ -343,18 +343,60 @@ code {
 
 /* --------------------------------------------------------------- panels -- */
 
-[class$="-panel"],
+/* Panels are named one by one. A blanket [class$="-panel"] used to catch
+   the /client utility drawer and its close button too, and its
+   position: relative beat the drawer's position: fixed under 980px, so
+   the drawer was pushed off-screen. Never set position on .utility-panel
+   or on modal dialogs here: both are positioned by their own stylesheets. */
+.status-panel,
+.health-panel,
+.operator-summary-panel,
+.quick-panel,
+.host-panel,
+.resource-monitor-panel,
+.host-summary-panel,
+.operation-status-panel,
+.host-actions-panel,
+.activity-panel,
+.backup-panel,
 .dialog,
 .detail-dialog,
 .empty-state,
 .form-panel,
 .activity-feed,
 .mudlet-card {
-    position: relative;
     border: 1px dashed var(--toc-rule-strong);
     border-radius: 0;
     background: rgba(12, 12, 13, 0.92);
     box-shadow: none;
+}
+
+/* Anchors the corner ticks below. Dialogs are modal (top layer) and so
+   are already positioned. */
+.status-panel,
+.health-panel,
+.operator-summary-panel,
+.quick-panel,
+.host-panel,
+.resource-monitor-panel,
+.host-summary-panel,
+.operation-status-panel,
+.host-actions-panel,
+.activity-panel,
+.backup-panel,
+.empty-state,
+.form-panel,
+.activity-feed,
+.mudlet-card {
+    position: relative;
+}
+
+/* The /client side panel is a column on desktop and a fixed drawer at
+   980px and below (client.css). Theme its colours only. */
+.utility-panel {
+    border-left-style: dashed;
+    border-left-color: var(--toc-rule-strong);
+    background: rgba(12, 12, 13, 0.92);
 }
 
 .mudlet-card {
@@ -364,7 +406,18 @@ code {
 }
 
 /* + at each corner, as an ASCII box draws it */
-[class$="-panel"]::before,
+.status-panel::before,
+.health-panel::before,
+.operator-summary-panel::before,
+.quick-panel::before,
+.host-panel::before,
+.resource-monitor-panel::before,
+.host-summary-panel::before,
+.operation-status-panel::before,
+.host-actions-panel::before,
+.form-panel::before,
+.activity-panel::before,
+.backup-panel::before,
 .dialog::before,
 .mudlet-card::before {
     content: "";

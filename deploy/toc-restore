@@ -473,6 +473,10 @@ printf '%s %s\n' "$(git -C "$BUILD" rev-parse HEAD)" \
 systemctl enable --now toc-auto-deploy.timer || not_enabled="$not_enabled toc-auto-deploy.timer"
 # The operations summary and heartbeat.
 systemctl enable --now toc-heartbeat.timer || not_enabled="$not_enabled toc-heartbeat.timer"
+# The dungeons' nightly tuning (review, 2026-12-04): installed above but never
+# enabled, so toc-install-units' first run, just below, took it for one a
+# person had switched off and left it off for good.
+systemctl enable --now toc-dungeon-autotune.timer || not_enabled="$not_enabled toc-dungeon-autotune.timer"
 # Every support unit, proved loaded from what was just installed.
 sh "$BUILD/deploy/windows-vm/toc-install-units" "$BUILD/deploy/windows-vm" ||
     echo "   WARN: support units not verified; run toc-ops-summary" >&2
@@ -488,7 +492,8 @@ verified=0
 sync_once
 verify_all toc-game.service toc-state-sync.timer toc-state-sync.path \
         toc-state-sync-check.timer toc-game-recovery.timer \
-        -- toc-web.service toc-auto-deploy.timer toc-heartbeat.timer toc-host-action.path ||
+        -- toc-web.service toc-auto-deploy.timer toc-heartbeat.timer toc-host-action.path \
+        toc-dungeon-autotune.timer ||
     verified=$?
 if [ "$verified" != 0 ] && [ "$verified" != 3 ]; then
     say "RESTORE NOT COMPLETE -- the tree is in place, but the units named above are not running"

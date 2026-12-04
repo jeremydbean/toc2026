@@ -63,10 +63,12 @@ for arg in "$@"; do
     --only) only=1 ;;
     -h|--help) sed -n '2,50p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
     -*) printf 'unknown option: %s\n' "$arg" >&2; exit 2 ;;
-    *) extra+=("${arg%.py}") ;;
+    # The directory is dropped here, one argument at a time: an expansion
+    # of the whole array after the loop aborted under set -u on macOS's
+    # Bash 3.2 when no module was given (an empty array is "unbound").
+    *) arg="${arg##*/}"; extra+=("${arg%.py}") ;;
   esac
 done
-extra=("${extra[@]##*/}")
 
 if ! command -v docker >/dev/null 2>&1; then
   echo "prepush: docker is not installed" >&2; exit 2

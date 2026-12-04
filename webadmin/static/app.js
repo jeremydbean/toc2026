@@ -267,6 +267,10 @@
 
     async function submitAuth(event) {
         event.preventDefault();
+        if (event.submitter?.value === "cancel") {
+            byId("auth-dialog").close("cancel");
+            return;
+        }
         const token = byId("auth-token").value.trim();
         const remember = byId("auth-remember").checked;
         const submit = byId("auth-submit");
@@ -368,6 +372,12 @@
     function emptyRow(text, span) {
         return node("tr", {}, [node("td", { className: "empty-state", text, attrs: { colspan: span } })]);
     }
+    // A run at a Nightmare tier (its journal's "tier <id> <n>" line, or
+    // "mode=nightmare tier=<n>" in its end row) reads "nightmare <n>".
+    function dungeonModeLabel(mode, tier) {
+        const n = Number(tier) || 0;
+        return n > 0 ? `nightmare ${n}` : mode;
+    }
     async function loadDungeons() {
         if (!await ensureAuth()) return;
         if (!dungeonsWired) {
@@ -393,7 +403,7 @@
         byId("dungeons-open").querySelector("tbody").replaceChildren(...(open.length ? open.map((r) => node("tr", {}, [
             node("td", { text: `#${r.run}${r.test ? " (test)" : ""}` }),
             node("td", { text: new Date(r.started * 1000).toLocaleString() }),
-            node("td", { text: r.mode || "?" }),
+            node("td", { text: dungeonModeLabel(r.mode || "?", r.tier) }),
             node("td", { text: r.theme || "?" }),
             node("td", { text: String(r.level) }),
             node("td", { text: String(r.floors) }),
@@ -404,7 +414,7 @@
             node("td", { text: new Date(r.time * 1000).toLocaleString() }),
             node("td", { text: `#${r.run}` }),
             node("td", { text: r.reason }),
-            node("td", { text: r.mode || "normal" }),
+            node("td", { text: dungeonModeLabel(r.mode || "normal", r.tier) }),
             node("td", { text: r.theme || "crypt" }),
             node("td", { text: r.level }),
             node("td", { text: r.floors }),
@@ -544,7 +554,9 @@
         if (changesState.data && changesState.staff === staffNow) { renderChanges(); return; }
         changesState.loading = true;
         try {
-            changesState.data = await api("/api/changes");
+            // auth: a token-unlocked admin sees the staff entries too. The
+            // header is sent only when a token is held, so this stays public.
+            changesState.data = await api("/api/changes", { auth: true });
             changesState.staff = staffNow;
         } catch (error) {
             byId("changes-results").replaceChildren(
@@ -837,7 +849,10 @@
     // A session only has a length once it ends, and the game records that
     // length itself. One still open, or one whose end was lost to a hard
     // crash, has none -- say so rather than show a guess.
-    function formatDuration(seconds) {
+    // Session lengths and play time, to the second ("4m 07s", "12h 03m").
+    // Named apart from formatDuration above (uptimes, "3d 4h"): sharing the
+    // name let this later declaration replace that one everywhere.
+    function formatSessionDuration(seconds) {
         if (seconds === null || seconds === undefined) return "-";
         const total = Math.max(0, Math.floor(seconds));
         const hours = Math.floor(total / 3600);
@@ -955,7 +970,7 @@
         const rows = sessions.map((session) => node("tr", {}, [
             tableCell(formatWhen(session.login)),
             tableCell(session.name || "-"),
-            tableCell(formatDuration(session.duration), "numeric"),
+            tableCell(formatSessionDuration(session.duration), "numeric"),
             tableCell(session.event || "-"),
             tableCell(session.ended || (session.login ? "still connected" : "-")),
             tableCell(session.host || "-", "mono"),
@@ -979,8 +994,8 @@
         playtimeBody.replaceChildren(...(players.length ? players.map(([name, player]) => node("tr", {}, [
             tableCell(name),
             tableCell(player.level ?? "-", "numeric"),
-            tableCell(formatDuration(player.played), "numeric"),
-            tableCell(formatDuration(player.last_session), "numeric"),
+            tableCell(formatSessionDuration(player.played), "numeric"),
+            tableCell(formatSessionDuration(player.last_session), "numeric"),
             tableCell(formatWhen(player.last_login)),
         ])) : [node("tr", {}, [
             node("td", { className: "empty-state", text: "No characters found.", attrs: { colspan: 5 } }),
@@ -1099,7 +1114,7 @@
     }
 
     function clearProtectedOperations() {
-        state.operations = { status: null, backups: [], showAllBackups: false, events: [] };
+        state.operations = { status: null, backups: [], showAllBackups: false, events: [], page: 1 };
         clearProtectedHost();
         renderOverviewOperations(null);
         byId("operations-game").textContent = "Locked";
@@ -1496,7 +1511,7 @@
             return;
         }
         results.replaceChildren(...snapshot.results.map((result, index) => {
-            const took = result.finished && result.started ? ` in ${formatDuration(result.finished - result.started)}` : "";
+            const took = result.finished && result.started ? ` in ${formatSessionDuration(result.finished - result.started)}` : "";
             const summary = node("summary", {
                 text: `${result.title}: ${result.state}${result.exit !== null && result.state !== "running" ? ` (exit ${result.exit})` : ""}, ${hostActionWhen(result.started)}${took}`,
             });
@@ -2585,7 +2600,9 @@
         });
         const newestFirst = matching.slice().reverse();
         const pages = Math.max(1, Math.ceil(newestFirst.length / PAGE_SIZE));
-        if (state.operations.page > pages) state.operations.page = pages;
+        // Clamped both ways: a page left unset (or past the end after a
+        // filter) read "Page undefined of N" and showed an empty feed.
+        state.operations.page = Math.max(1, Math.min(pages, Number(state.operations.page) || 1));
         const start = (state.operations.page - 1) * PAGE_SIZE;
         const visible = newestFirst.slice(start, start + PAGE_SIZE);
 
@@ -2712,9 +2729,13 @@
         byId("auth-button").addEventListener("click", openAuthDialog);
         byId("auth-form").addEventListener("submit", submitAuth);
         byId("auth-clear").addEventListener("click", clearAuth);
-        byId("auth-dialog").querySelector("[value=cancel]").addEventListener("click", (event) => {
-            event.preventDefault();
-            byId("auth-dialog").close();
+        // Both the x and Cancel: type="button", so neither validates the
+        // required token field nor submits the form.
+        byId("auth-dialog").querySelectorAll("[value=cancel]").forEach((button) => {
+            button.addEventListener("click", (event) => {
+                event.preventDefault();
+                byId("auth-dialog").close("cancel");
+            });
         });
         byId("detail-close").addEventListener("click", () => byId("detail-dialog").close());
         byId("map-close").addEventListener("click", () => byId("map-dialog").close());
