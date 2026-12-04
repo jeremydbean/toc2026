@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796408539
+LogO 1796408619
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 670267
+Plyd 670347
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -58,7 +58,7 @@ Scro 22
 Room 1
 Dungeon 6 1796409509 20791 50 0
 DRenown 8 8 0 20791 4 0 0 0 0 20791 2970 0 4 1 0 1 5 1 6 1 0 1 20 2 -
-HMV  1022 2068 567 567 910 910
+HMV  1040 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
 NewCopp 188
@@ -115,14 +115,14 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796408539
+LastOut  1796408619
 Rested 4775 0
 Daily 0 0 0 0 0
-SesLogin 1796391774
-SesDur   3264
-SesExpG  400
+SesLogin 1796408297
+SesDur   322
+SesExpG  0
 SesLvlG  0
-SesKill  2
+SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
@@ -233,8 +233,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'bless'  50   6   4  19          0          0
-AffD 'bless'  50   6   7  18          0          0
+AffD 'bless'  50   5   4  19          0          0
+AffD 'bless'  50   5   7  18          0          0
 End
 
 #O
