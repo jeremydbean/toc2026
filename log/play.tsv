@@ -30360,3 +30360,11 @@
 1796408329	cmd	Astarte	51	40001	dungeon.are	fighting	64	0	fight	get	all	You can't take that.	-	-
 1796408330	cmd	Astarte	51	40001	dungeon.are	fighting	64	0	fight	look	shrine	A waist-high block of pale stone, its top worn hollow by many hands.  A // faint light rises from it.  DUNGEON SHRINE asks its blessing, once.	-	-
 1796408334	cmd	Astarte	51	40001	dungeon.are	fighting	64	0	fight	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1796408347	cmd	Astarte	51	40001	dungeon.are	fighting	52	0	fight	look		A frost-touched shrine //   A low wind moans through the passages, bitterly cold.  Snow has drifted // in through cracks above and lies knee deep.  A shrine of pale stone glows	-	+
+1796408349	cmd	Astarte	51	40001	dungeon.are	fighting	52	0	fight	flee		PANIC! You couldn't escape!	-	-
+1796408351	cmd	Astarte	51	40001	dungeon.are	fighting	52	0	fight	flee		PANIC! You couldn't escape!	-	-
+1796408352	cmd	Astarte	51	40001	dungeon.are	fighting	52	0	fight	flee		PANIC! You couldn't escape!	-	-
+1796408353	laid	-	0	0	-	855	herb	38	a foxglove flower	2019	catacomb.are	scatter
+1796408353	laid	-	0	0	-	856	herb	48	an alfalfa sprout	2011	catacomb.are	scatter
+1796408353	area	Astarte	51	1	limbo.are	dungeon.are	limbo.are	56	goto
+1796408353	cmd	Astarte	51	1	limbo.are	fighting	46	0	fight	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
