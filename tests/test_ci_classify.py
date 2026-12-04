@@ -132,6 +132,14 @@ class PlanTests(unittest.TestCase):
                                      "sanitize": False})
         self.assertGreater(p["omitted"], 100)
 
+    def test_the_agent_notes_alone_select_no_module(self) -> None:
+        # Validate 47383634040: a test that named AGENTS.md as a throwaway
+        # fixture file was taken for a contract on it. A fixture names a
+        # file no test holds to the code instead.
+        p = plan(["AGENTS.md"])
+        self.assertEqual((p["scope"], p["class"]), ("partial", "docs"))
+        self.assertEqual(p["modules"], [], "a test names AGENTS.md; use another fixture name")
+
     def test_a_mixed_change_takes_the_widest_class(self) -> None:
         self.assertEqual(plan(["wiki/x.md", "src/fight.c"])["scope"], "full")
         p = plan(["wiki/x.md", "webadmin/static/client.css"])

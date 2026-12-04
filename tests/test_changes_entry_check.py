@@ -68,7 +68,7 @@ class ChangesEntryCheckTests(unittest.TestCase):
         self.assertEqual(self.run_check().returncode, 0)
 
     def test_tests_and_docs_alone_need_nothing(self) -> None:
-        self.commit({"tests/test_z.py": "x = 2\n", "AGENTS.md": "notes\n"}, "Docs")
+        self.commit({"tests/test_z.py": "x = 2\n", "notes/z.txt": "notes\n"}, "Docs")
         self.assertEqual(self.run_check().returncode, 0)
 
     def test_no_base_checks_nothing(self) -> None:
