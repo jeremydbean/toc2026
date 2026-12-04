@@ -132,8 +132,11 @@ class SourceTests(unittest.TestCase):
         setf = body(fight, "void set_fighting(")
         self.assertIn("trick_fight_started( ch );", setf)
         self.assertIn("trick_fight_started( victim );", setf)
-        self.assertIn("smoke_fills( was_in ) ? smoke_flee_door( ch, was_in ) : number_door( )",
-                      body(fight, "void do_flee("))
+        # Smoke picks the flee door (a dungeon room does too since d9a21d0f6):
+        # the condition may grow, the choice may not change.
+        self.assertRegex(body(fight, "void do_flee("),
+                         r"smoke_fills\( was_in \)[^;?]*\?\s*smoke_flee_door\( ch, was_in \)"
+                         r"\s*:\s*number_door\( \)")
         violence = body(fight, "void violence_update( void )")
         self.assertLess(violence.index("round_effects_pulse( );"), violence.index("smoke_rooms_pulse( );"))
         self.assertIn("lure_whistle_zap( ch, wand, argument )", body(src("act_obj.c"), "void do_zap("))
