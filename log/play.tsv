@@ -30092,3 +30092,21 @@
 1796351590	laid	-	0	0	-	958	component	66	a strand of hair	5933	mid_ruin.are	scatter
 1796351594	coin	Astarte	51	40035	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1226626863
 1796351597	cmd	Astarte	51	40035	dungeon.are	standing	100	0	-	scan		a goblin captain                   -to the East.	-	-
+1796351601	cmd	Astarte	51	40036	dungeon.are	standing	100	0	-	east		A sloping shaft of loose scree //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
+1796351601	coin	Astarte	51	40036	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1226626864
+1796351601	cmd	Astarte	51	40036	dungeon.are	standing	100	1	-	bs	gob	Your backstab does UNSPEAKABLE things to a goblin captain! [-2211] // Your backstab does UNSPEAKABLE things to a goblin captain! [-1785] // A goblin captain is DEAD!!	-	+
+1796351609	cmd	Astarte	51	40036	dungeon.are	standing	100	0	-	scan		The nasty, old troll               -to the South. // a goblin captain                   -to the far South.	-	-
+1796351610	cmd	Astarte	51	40036	dungeon.are	standing	100	0	-	run	e	You slam into a wall!.	-	-
+1796351611	cmd	Astarte	51	40036	dungeon.are	resting	100	0	-	wake		You stand up.	-	-
+1796351612	cmd	Astarte	51	40037	dungeon.are	standing	100	0	-	run	s	A muddy stream bank // [Exits: north south] // A plate sinks underfoot, and fire roars up around you!	-	+
+1796351615	cmd	Astarte	51	40037	dungeon.are	fighting	96	0	fight	wake		You are already fighting!	-	-
+1796351617	cmd	Astarte	51	40037	dungeon.are	fighting	96	0	fight	look		A muddy stream bank //   A cold wind breathes out of a crack too narrow to follow.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1796351618	got	Astarte	51	40037	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of The nasty, old troll
+1796351618	coin	Astarte	51	40037	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1226626865
+1796351621	got	Astarte	51	40037	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1796351621	cmd	Astarte	51	40037	dungeon.are	standing	98	0	-	get	key	You get a tarnished vault key.	-	-
+1796351622	cmd	Astarte	51	40037	dungeon.are	standing	98	0	-	look		A muddy stream bank //   A cold wind breathes out of a crack too narrow to follow.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1796351623	cmd	Astarte	51	40038	dungeon.are	standing	98	0	-	south		A muddy stream bank //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.	-	+
+1796351630	got	Astarte	51	40038	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of a goblin captain
+1796351630	coin	Astarte	51	40038	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1226626866
+1796351638	laid	-	0	0	-	967	component	68	a gorgon's horn	17726	landoz.are	scatter
