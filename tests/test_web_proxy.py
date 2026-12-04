@@ -371,7 +371,11 @@ class HostConfigurationTests(unittest.TestCase):
         self.assertIn('for u in toc-web.service toc-game.service; do', deploy)
         self.assertIn('install -m 0644 "$BUILD/deploy/windows-vm/$u" "/etc/systemd/system/$u"', deploy)
         self.assertIn("toc-web.service", restore)
-        self.assertIn('install -m 0644 "$BUILD/deploy/windows-vm/$u" /etc/systemd/system/', restore)
+        # Under $SYSROOT: empty on a real box, a scratch tree in
+        # toc-restore's own test (TOC_RESTORE_SYSROOT).
+        self.assertIn('install -m 0644 "$BUILD/deploy/windows-vm/$u" "$SYSROOT/etc/systemd/system/"',
+                      restore)
+        self.assertIn('SYSROOT="${TOC_RESTORE_SYSROOT:-}"', restore)
         self.assertIn('SRC="$BUILD/deploy/windows-vm"', script)
         self.assertIn('"$SRC/toc-web.service" "$UNIT_DIR/toc-web.service"', script)
         # Both keep checking the dashboard where it still answers.

@@ -206,8 +206,15 @@ class SourceTests(unittest.TestCase):
         text = src("dungeon.c")
         free = body(text, "static void dungeon_free_floor(")
         # Three carried-out things, and (2026-12-02) anybody carried out
-        # of the run altogether.
-        self.assertEqual(free.count("dungeon_strip_keys("), 4)
+        # of the run altogether; and (Dec 4, 2026) a player's thing taken
+        # out of a corpse, chest or spilled bag the floor destroys, at any
+        # depth, which dungeon_free_rescue strips on its way out.
+        self.assertEqual(free.count("dungeon_strip_keys("), 3)
+        self.assertIn("dungeon_free_rescue( obj, dest );", free)
+        rescue = body(text, "static void dungeon_free_rescue(")
+        self.assertIn("dungeon_strip_keys( in->contains );", rescue)
+        self.assertLess(rescue.index("dungeon_strip_keys( in->contains );"),
+                        rescue.index("obj_to_room( in, dest );"))
         login_fn = body(text, "void dungeon_login( CHAR_DATA *ch )")
         # The character and whatever follows them (test_dungeon_vaults).
         self.assertLess(login_fn.index("dungeon_strip_party_keys( ch );"),
