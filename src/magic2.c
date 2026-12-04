@@ -941,7 +941,9 @@ void do_mindblast( CHAR_DATA *ch, char *argument )
 	    gone (review, Dec 4, 2026). */
 	 if ( gone_after_blow( ch, room ) )
 	 {
-	     WAIT_STATE(ch,skill_table[gsn_mindblast].beats);
+	     /* A mobile's death released it: nothing of it is written. */
+	     if ( !char_data_released( ch ) )
+		 WAIT_STATE(ch,skill_table[gsn_mindblast].beats);
 	     return;
 	 }
         }

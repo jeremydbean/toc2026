@@ -5229,7 +5229,10 @@ void do_zap( CHAR_DATA *ch, char *argument )
 	    check_improve(ch,gsn_wands,true,2);
 	    /* Hyrule's Rod, with the Magic Book: the blast bursts into flame. */
 	    hyrule_after_zap( ch, victim, wand );
-	    if ( ch->in_room == NULL ) return;
+	    /* The flame may kill or move its user, or take the rod. */
+	    if ( gone_after_blow( ch, room )
+	    ||   get_eq_char( ch, WEAR_HOLD ) != wand )
+		return;
 	}
     }
 

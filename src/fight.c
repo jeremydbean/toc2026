@@ -6166,7 +6166,8 @@ void do_kick( CHAR_DATA *ch, char *argument )
 
     WAIT_STATE( ch, skill_table[gsn_kick].beats );
     if ( IS_NPC(ch)
-    ||   skill_roll_landed( ch, number_percent( ) < ch->pcdata->learned[gsn_kick] ) )
+    ||   ( !skill_untrained( ch, ch->pcdata->learned[gsn_kick] )
+           && skill_roll_landed( ch, number_percent( ) < ch->pcdata->learned[gsn_kick] ) ) )
     {
 	damage( ch, victim, number_range( 1, ch->level ), gsn_kick,DAM_NONE );
 	check_improve(ch,gsn_kick,true,1);
@@ -7256,7 +7257,10 @@ void do_crane_dance( CHAR_DATA *ch, char *argument )
                Dec 4, 2026). */
             if ( gone_after_blow( ch, room ) )
             {
-              WAIT_STATE( ch, skill_table[gsn_crane_dance].beats );
+              /* A mobile's death released it (spec_monk dances too):
+                 nothing of it is written then. */
+              if ( !char_data_released( ch ) )
+                WAIT_STATE( ch, skill_table[gsn_crane_dance].beats );
               return;
             }
           }

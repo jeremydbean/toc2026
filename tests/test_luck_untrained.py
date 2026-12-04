@@ -4,7 +4,7 @@ Dec 4, 2026).
 skill_roll_landed/missed give a lucky player's failed roll a second
 chance (luck_skill_rescue). A caller whose skill is 0% must not reach
 them at all, or high LCK alone lets anyone sneak, hide, pick, bash,
-steal, rescue or palm things they never learned.
+steal, rescue, kick or palm things they never learned.
 
 - Source: every caller the review found unguarded now checks the skill
   (or its chance) with skill_untrained() before the luck-backed roll;
@@ -67,8 +67,11 @@ class SourceTests(unittest.TestCase):
         self.assertIn("!skill_untrained( ch, chance ) && skill_roll_landed", body(move, "void do_sneak("))
         self.assertIn("!skill_untrained( ch, chance ) && skill_roll_landed", body(move, "void do_stealth("))
         self.assertIn("!skill_untrained( ch, ch->pcdata->learned[gsn_hide] )", body(move, "void do_hide("))
+        fight = src("fight.c")
         self.assertIn("skill_untrained( ch, ch->pcdata->learned[gsn_rescue] )",
-                      body(src("fight.c"), "void do_rescue("))
+                      body(fight, "void do_rescue("))
+        self.assertIn("!skill_untrained( ch, ch->pcdata->learned[gsn_kick] )\n"
+                      "           && skill_roll_landed", body(fight, "void do_kick("))
         obj = src("act_obj.c")
         self.assertIn("skill_untrained( ch, chance )", body(obj, "void do_steal("))
         self.assertIn("!skill_untrained( ch, chance ) && skill_roll_landed", body(obj, "void get_obj("))

@@ -124,12 +124,17 @@ class EngineSourceTests(unittest.TestCase):
                      "void spell_gas_breath("):
             self.assertIn("still_in_room( vch_next, room )", body(magic, head), head)
         magic2 = src("magic2.c")
-        self.assertIn("gone_after_blow( ch, room )", body(magic2, "void do_mindblast("))
+        mind = body(magic2, "void do_mindblast(")
+        self.assertIn("gone_after_blow( ch, room )", mind)
+        # A mobile the blow released is not written to (post-fix audit).
+        self.assertIn("if ( !char_data_released( ch ) )\n\t\t WAIT_STATE", mind)
         meteor = body(magic2, "void spell_meteor_swarm(")
         self.assertIn("gone_after_blow( ch, struck_in )", meteor)
         self.assertIn("still_in_room( gch_next, struck_in )", meteor)
         fight = src("fight.c")
-        self.assertIn("gone_after_blow( ch, room )", body(fight, "void do_crane_dance("))
+        crane = body(fight, "void do_crane_dance(")
+        self.assertIn("gone_after_blow( ch, room )", crane)
+        self.assertIn("if ( !char_data_released( ch ) )\n                WAIT_STATE", crane)
         self.assertIn("gone_after_blow( ch, was_in_room )", body(fight, "void do_shoot("))
         self.assertIn("bool still_in_room(", fight)
 
@@ -148,6 +153,9 @@ class EngineSourceTests(unittest.TestCase):
         self.assertIn("get_eq_char( ch, WEAR_HOLD ) != wand", zap)
         self.assertLess(zap.index("get_eq_char( ch, WEAR_HOLD ) != wand"),
                         zap.index("hyrule_after_zap( ch, victim, wand )"))
+        after = zap[zap.index("hyrule_after_zap( ch, victim, wand )"):]
+        self.assertIn("if ( gone_after_blow( ch, room )\n\t    ||   get_eq_char( ch, WEAR_HOLD ) != wand )", after)
+        self.assertNotIn("if ( ch->in_room == NULL ) return;", zap)
         brandish = body(obj, "void do_brandish(")
         self.assertIn("get_eq_char( ch, WEAR_HOLD ) != staff", brandish)
         self.assertIn("gone_after_blow( ch, room )", brandish)
