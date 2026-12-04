@@ -92,6 +92,18 @@ FIXTURES = {
                     MARK.write_text("x")
                     self.fail("lost a race with the runner")
     ''',
+    # Fails its first run (a result record written), then dies without one.
+    "test_crash_on_retry": '''
+        import os, unittest
+        from pathlib import Path
+        MARK = Path(os.environ["PID_FILE"]).with_name("crash.mark")
+        class Crash(unittest.TestCase):
+            def test_dies_the_second_time(self):
+                if MARK.exists():
+                    os._exit(3)
+                MARK.write_text("x")
+                self.fail("the first attempt failed")
+    ''',
     # A sanitizer's report in its failure: never retried.
     "test_asan": '''
         import os, unittest
@@ -230,6 +242,21 @@ class RunnerTests(FixtureMixin, unittest.TestCase):
         text = summary.read_text()
         self.assertIn("### Flaky modules (passed on retry)", text)
         self.assertIn("| test_flaky | fail |", text)
+
+    def test_a_retry_that_dies_is_not_reported_as_the_first_attempt(self) -> None:
+        # Each attempt starts with no result record: a retry that crashed or
+        # was killed used to be read from the first attempt's (review,
+        # Dec 4, 2026).
+        tests = self.make_tests(["test_crash_on_retry"])
+        proc, record = self.run_runner(tests, "--jobs", "1", "--serial", "", "--retries", "1")
+        self.assertEqual(1, proc.returncode, proc.stdout + proc.stderr)
+        mod = record["modules"]["test_crash_on_retry"]
+        self.assertEqual("error", mod["status"])
+        self.assertEqual("no result record (crashed or killed)", mod["error"])
+        self.assertEqual([], mod["tests"])
+        self.assertEqual(2, mod["attempts"])
+        self.assertEqual("fail", mod["first_failure"]["status"])
+        self.assertIn("the first attempt failed", mod["first_failure"]["first"])
 
     def test_no_retry_unless_asked(self) -> None:
         tests = self.make_tests(["test_flaky"])

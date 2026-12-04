@@ -157,6 +157,10 @@ class Runner:
     def start(self, module: str) -> None:
         log = (self.artifacts / "logs" if self.artifacts else self.work) / f"{module}.log"
         log.parent.mkdir(parents=True, exist_ok=True)
+        # No record left from an earlier attempt: a retry that crashes or is
+        # killed before writing its own must read as that, not as the
+        # first attempt's result (review, Dec 4, 2026).
+        (self.work / f"{module}.json").unlink(missing_ok=True)
         env = dict(os.environ)
         if self.artifacts:
             env["TOC_TEST_ARTIFACTS"] = str(self.artifacts / "modules" / module)
@@ -431,7 +435,7 @@ def announce_flake(module: str, record: dict, label: str) -> None:
     message = " ".join(str(first.get("first", "")).split())[:500]
     annotate("warning", f"FLAKY {module} passed on retry",
              f"first attempt {first.get('status')}: {message} ({label or 'this job'}; "
-             f"its log: {first.get('log')})")
+             f"its log: {first.get('log')}, in the retried-* artifact)")
 
 
 def flaky_modules(results: dict) -> dict:

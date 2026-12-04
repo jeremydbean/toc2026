@@ -383,7 +383,17 @@ def skills_in_file(mud, name: str) -> dict:
 
 
 def fighting(st, mob: str) -> str:
-    found = re.search(r"Fighting: (\S+)", st.sync(f"stat mob {mob}"))
+    """Whom the mobile fights, from the staff's STAT. STAT looks in the
+    staff's room first and then the whole world, so the fixture troll is
+    checked by its vnum: once it was gone (a fatality killed it), STAT
+    found a magma troll in the Ashen Wastes and read "(none)" from it
+    (Validate 47431680571, Dec 4, 2026)."""
+    said = st.sync(f"stat mob {mob}")
+    if mob == "troll" and f"Vnum: {TROLL} " not in said:
+        raise AssertionError(
+            "the fixture troll (vnum %d) is not in the staff's room: STAT found\n%s\n"
+            "the room:\n%s" % (TROLL, said[-500:], st.sync("look")[-900:]))
+    found = re.search(r"Fighting: (\S+)", said)
     assert found, mob
     return found.group(1)
 
@@ -558,6 +568,12 @@ class EscapeTests(unittest.TestCase):
                         st.must(f"set skill {n} all 100", "skills set to 100")
                         # SET SKILL ALL stops at level 51.
                         st.must(f"set skill {n} '{own[name]}' 100", "skill set to 100")
+                        # No fatality: a thief's backstab could kill the
+                        # 55,000-hp troll outright, 5-7% a stab, and it stabs
+                        # when the troll's aggression engages it (aggrostab).
+                        # At 1% the chance is none (fight.c); these bouts are
+                        # about the escapes, not the kill.
+                        st.must(f"set skill {n} fatality 1", "skill set to 1")
                         st.sync(f"set char {n} hp 8000")
                         st.sync(f"set char {n} mana 4000")
                         st.sync(f"restore {n}")
@@ -569,8 +585,12 @@ class EscapeTests(unittest.TestCase):
                         st.sync(f"transfer {name.lower()} 32701")
                         st.sync("goto 32701")
                         st.must(f"load mob {TROLL}", "You create")
-                        c.sync("kill troll")
-                        self.assertEqual(fighting(st, "troll").lower(), name.lower())
+                        reply = c.sync("kill troll")
+                        who = fighting(st, "troll")
+                        if who.lower() != name.lower():
+                            self.fail("%s's KILL TROLL did not start the fight (the troll "
+                                      "fights %s); KILL said:\n%s\n%s's screen:\n%s"
+                                      % (name, who, reply[-600:], name, c.transcript[-900:]))
                         mark = escape(c, command, landed, missed)
                         self.assertIn("is aggressive: it will attack again if you stay.",
                                       c.transcript[mark:])

@@ -461,6 +461,21 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
+      # A module that failed and then passed on retry leaves the job green,
+      # so the step above does not run: keep that first attempt's log and
+      # artifacts (run_tests.py's <module>.attemptN), to diagnose the flake
+      # from what it did, not from a retry that passed (Dec 4, 2026).
+      - name: Keep what retried modules' first attempts left
+        if: success()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: retried-normal-${{ matrix.shard }}-a${{ github.run_attempt }}
+          path: |
+            ci-artifacts/logs/*.attempt*.log
+            ci-artifacts/modules/*.attempt*/
+          retention-days: 14
+          if-no-files-found: ignore
+
   tests-serial:
     needs: [plan, quick, build]
     if: >-
@@ -532,6 +547,21 @@ jobs:
         with:
           name: failures-serial-a${{ github.run_attempt }}
           path: ci-artifacts/
+          retention-days: 14
+          if-no-files-found: ignore
+
+      # A module that failed and then passed on retry leaves the job green,
+      # so the step above does not run: keep that first attempt's log and
+      # artifacts (run_tests.py's <module>.attemptN), to diagnose the flake
+      # from what it did, not from a retry that passed (Dec 4, 2026).
+      - name: Keep what retried modules' first attempts left
+        if: success()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: retried-serial-a${{ github.run_attempt }}
+          path: |
+            ci-artifacts/logs/*.attempt*.log
+            ci-artifacts/modules/*.attempt*/
           retention-days: 14
           if-no-files-found: ignore
 
@@ -608,6 +638,21 @@ jobs:
         with:
           name: failures-sanitize-${{ matrix.shard }}-a${{ github.run_attempt }}
           path: ci-artifacts/
+          retention-days: 14
+          if-no-files-found: ignore
+
+      # A module that failed and then passed on retry leaves the job green,
+      # so the step above does not run: keep that first attempt's log and
+      # artifacts (run_tests.py's <module>.attemptN), to diagnose the flake
+      # from what it did, not from a retry that passed (Dec 4, 2026).
+      - name: Keep what retried modules' first attempts left
+        if: success()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: retried-sanitize-${{ matrix.shard }}-a${{ github.run_attempt }}
+          path: |
+            ci-artifacts/logs/*.attempt*.log
+            ci-artifacts/modules/*.attempt*/
           retention-days: 14
           if-no-files-found: ignore
 

@@ -28,7 +28,9 @@ Commands:
           the nightly auto-balancer (phase 4; toc-dungeon-autotune.timer).
           Does nothing at all while area/dungeon_autotune.txt is not "on"
           (DUNGEON AUTOTUNE ON|OFF in the game; OFF by default). Otherwise
-          it measures the runs played under the tuning in force and moves
+          it measures the runs played under the tuning in force (the
+          version and the effective values' hash the game stamps on each
+          run, so an edit that kept the version is not pooled) and moves
           only the keys in AUTOTUNE_LIMITS toward their targets: at most 5%
           a night, never outside those limits, and only for a measure with
           30 runs or more behind it that is outside its band. The result
@@ -43,7 +45,8 @@ Commands:
           AUTOTUNE ON/OFF): there the switch and tuning.live.dat are read
           again, and if the switch is no longer on or the file is not the
           one measured, nothing is written. Exit 0 (done, or nothing to
-          do), 2 (refused by the game's check), 3 (cannot write), 4 (no
+          do), 2 (refused by the game's check, the proposal or the tuning
+          in force), 3 (cannot write), 4 (no
           game binary to check with), 5 (staff changed the switch or the
           tuning during the run: refused, logged result=conflict).
 
@@ -522,14 +525,23 @@ def tune_number(x: float) -> str:
     return str(int(x)) if x == int(x) else f"{x:.3f}".rstrip("0").rstrip(".")
 
 
-def autotune_measures(summary, runs, dver: str, over: str, effective: dict) -> list[dict]:
+def ended_under(summary, dver: str, over: str) -> list[dict]:
+    """The runs ended under these tuning.dat and tuning.live.dat versions."""
+    return [r for r in ended(summary)
+            if r.get("tuning", "").partition("/")[0] == dver
+            and r.get("overrides", "").partition("/")[0] == over]
+
+
+def autotune_measures(summary, runs, dver: str, over: str, effective: dict,
+                      tune_hash: str | None = None) -> list[dict]:
     """Each measure: name, n, value, band, the factor that would bring it
-    to target, and the fields it moves (empty: reported only)."""
+    to target, and the fields it moves (empty: reported only). tune_hash,
+    when given, is the effective tuning's hash as the game stamps it on a
+    run (tuning=VERSION/HASH): only runs under exactly these values count."""
     # Nightmare runs (mode=nightmare tier=N) are harder on purpose: their
     # deaths, wipes and floor times must never ease the base rows.
-    ends = [r for r in ended(summary)
-            if r.get("tuning", "").partition("/")[0] == dver
-            and r.get("overrides", "").partition("/")[0] == over
+    ends = [r for r in ended_under(summary, dver, over)
+            if (tune_hash is None or r.get("tuning", "").partition("/")[2] == tune_hash)
             and r.get("reason") in COUNTED_ENDS
             and r.get("mode") != "nightmare"]
     out = [{"name": "runs under the tuning in force", "n": len(ends), "value": len(ends),
@@ -830,9 +842,26 @@ def cmd_autotune(args) -> int:
     measured = read_bytes_or_none(live)
     over, over_rows = tuning_parse((measured or b"").decode("latin-1"))
     effective = {"defaults": defaults, "rows": tuning_layer(defaults, over_rows)}
+    # The runs measured are the ones under exactly the values in force. The
+    # game stamps each run with its effective tuning's hash, and its own
+    # check gives that hash for these files. A version alone is not enough:
+    # values changed in tuning.dat without a version bump (d9a21d0f6, Dec 4,
+    # 2026, version 16 before and after) pooled runs before and after the
+    # change (review, Dec 4, 2026). With no runs under these versions there
+    # is nothing to tell apart, and the check is not run.
     summary = read_summary(root / "log" / "dungeons.tsv")
     runs = read_runs(root / "log" / "dungeons")
-    measures = autotune_measures(summary, runs, dver, over, effective)
+    tune_hash = None
+    if ended_under(summary, dver, over):
+        ok, said = autotune_check(merc, defaults_path, (measured or b"").decode("latin-1"))
+        if not ok:
+            print(f"autotune: the game's check refused the tuning in force: {said}",
+                  file=sys.stderr)
+            if not args.dry_run:
+                autotune_log(root, f"result=refused why={said.replace(chr(9), ' ')[:300]}")
+            return 2
+        tune_hash = said.splitlines()[0].split()[2]
+    measures = autotune_measures(summary, runs, dver, over, effective, tune_hash)
     print(f"Dungeon auto-balancer: {'ON' if on else 'OFF'}{' (dry run)' if args.dry_run else ''}; "
           f"tuning.dat version {dver}, tuning.live.dat version {over}.")
     for m in measures:

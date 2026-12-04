@@ -22,8 +22,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, advance, create_character, login, patch_player_file, room_of, \
-    skip_reason, dungeon_bounties_paid
+from live_mud import LiveMud, advance, create_character, find_binary, login, patch_player_file, \
+    room_of, skip_reason, dungeon_bounties_paid
 
 ROOT = Path(__file__).resolve().parents[1]
 CC = os.environ.get("CC", "cc").split()[-1]
@@ -498,6 +498,16 @@ class RunTests(unittest.TestCase):
                 self.assertEqual(len(ends), 1, log_rows(mud, "end"))
                 self.assertIn("reason=close", ends[0])
                 self.assertIn("tuning=16/", ends[0])
+                # The hash on the row is the one the auto-balancer matches
+                # runs by: the game's check gives the same for these files.
+                live = mud.root / "area" / "dungeon" / "tuning.live.dat"
+                said = subprocess.run(
+                    [str(find_binary()), "--dungeon-tune-check",
+                     str(mud.root / "area" / "dungeon" / "tuning.dat"),
+                     str(live) if live.exists() else "/dev/null"],
+                    capture_output=True, text=True, timeout=60).stdout.split()
+                self.assertEqual(said[0], "ok")
+                self.assertRegex(ends[0], r"tuning=16/%s " % re.escape(said[2]))
                 # Players are logged by serial, never by name.
                 self.assertNotIn("Zdgr", (mud.root / "log" / "dungeons.tsv").read_text())
 

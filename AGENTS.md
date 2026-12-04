@@ -9519,3 +9519,31 @@ which skips on a Mac). The pre-push hook now runs them.
   newest runs next; cancelling would let pushes closer together than a run's length
   (about 27 minutes) cancel each other forever, and nothing would pass the gate or
   deploy. Shorter runs (CI phase 2) are the fix for the wait.
+
+## Combined Gemini/Codex review fixes (Dec 4, 2026)
+
+- **`test_new_abilities_stage3a` escape test flake: a fatality.** In Validate 47431680571
+  the thief's bout read `Fighting: (none)` right after `kill troll`. Repeated local runs
+  (24, with diagnostics) caught it: the aggressive fixture troll engages the thief,
+  `aggrostab` (about 47% at these levels) makes the thief backstab, and with fatality at
+  100 each backstab is a 5-7% instant kill of the 55,000-hp troll. `stat mob troll` then
+  falls through to the world and reads a magma troll in the Ashen Wastes. The bout now
+  sets the heroes' fatality to 1 (a 0% chance), and `fighting()` checks the vnum it read,
+  failing with the staff's room and the KILL reply instead of a wrong troll's "(none)".
+  STAT, `get_char_world` and friends look in the room first, then the whole world:
+  a test that reads a mob by keyword should check it read the right one.
+- **`loop_stall` (fast input only):** a lagged player's held line (`incomm`) with more
+  input behind it woke the select at once, every time, until the pulse -- 2.9 s of CPU in
+  3 s, measured. Held descriptors are no longer watched for input. Output with no command
+  behind it (a new connection's greeting) is written when the socket takes it: time to the
+  greeting fell from a 112 ms median to 0.3 ms. A SHUTDOWN typed between pulses ends the
+  wait. `tests/test_test_clock.py` `FastInputLiveTests` holds the spin.
+- **`loop_run_commands`:** after `nanny` or a command, `desc_is_live( d )` before touching
+  `d`: a wrong password's last try or QUIT has released it.
+- **`run_tests.py`:** each attempt starts with no `<module>.json`; a retry that crashed
+  used to report the first attempt's record. CI also uploads the first attempt's log and
+  artifacts of a module that passed on retry (`retried-*`, on a green job); before, the
+  evidence of a flake was only the assertion line.
+- **Dungeon auto-balancer:** runs are matched on the effective tuning's hash, from the
+  game's own `--dungeon-tune-check`, as well as the version; a value-only edit of
+  tuning.dat (d9a21d0f6 kept version 16) used to pool runs from before and after it.

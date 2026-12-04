@@ -9,7 +9,10 @@ disposable world.
 """
 from __future__ import annotations
 
+import os
+import re
 import subprocess
+import time
 import unittest
 from pathlib import Path
 
@@ -27,6 +30,20 @@ def make(mud, name: str, **fields) -> None:
         c.send("quit")
         assert c.wait_closed(), name
     patch_player_file(mud, name, **fields)
+
+
+def cpu_seconds(pid: int) -> float:
+    """User and system CPU a process has used: /proc on Linux, ps elsewhere."""
+    stat = Path(f"/proc/{pid}/stat")
+    if stat.exists():
+        fields = stat.read_text().rsplit(")", 1)[1].split()
+        return (int(fields[11]) + int(fields[12])) / os.sysconf("SC_CLK_TCK")
+    said = subprocess.run(["ps", "-o", "cputime=", "-p", str(pid)], capture_output=True,
+                          text=True, check=True).stdout.strip()      # [[dd-]hh:]mm:ss.cc
+    secs = 0.0
+    for part in said.split("-")[-1].split(":"):
+        secs = secs * 60 + float(part)
+    return secs
 
 
 def src(name: str) -> str:
@@ -114,6 +131,52 @@ class FastInputNeverInProductionTests(unittest.TestCase):
         self.assertIn('getenv( "TOC_TEST_FAST_INPUT" )', switch)
         self.assertIn('!strcmp( env, "1" )', switch)
         self.assertNotIn("testclock", switch)
+        # A line held by lag (incomm) is not read past: its socket is not
+        # watched, or more input would wake the select at once, every time.
+        self.assertRegex(stall, r"if \( d->incomm\[0\] == '\\0' \)\s*FD_SET\( d->descriptor, &in_set \);")
+        # Output with no command behind it (a new connection's greeting) is
+        # written when the socket takes it, and a SHUTDOWN typed between
+        # pulses ends the wait.
+        self.assertIn("FD_SET( d->descriptor, &wait_out );", stall)
+        self.assertIn("select( maxdesc + 1, &in_set, &wait_out, NULL, &left )", stall)
+        self.assertRegex(stall, r"loop_write_output\( &out_set \);\s*/\*[^*]*\*/\s*if \( merc_down \)\s*return;")
+        # nanny or a command may close the connection: nothing of a released
+        # descriptor is touched after.
+        self.assertEqual(runner.count("if ( !desc_is_live( d ) )"), 2)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class FastInputLiveTests(unittest.TestCase):
+    """What loop_stall does with input it may not run yet (review, Dec 4,
+    2026): a line held by lag, with more typed behind it, must wait without
+    the wait between pulses spinning on the socket; and the next lines run
+    in order once the lag is out."""
+
+    def test_a_lagged_line_with_more_behind_it_waits_without_a_spin(self) -> None:
+        with LiveMud(fast_input=True) as mud:
+            make(mud, "Zfaststaff", Levl=70, Room=4207)
+            make(mud, "Zfastthief", Cla=2, Gui=2, Levl=50, Room=4207)
+            log = (mud.root / "server-output.log").read_text(encoding="latin-1")
+            self.assertIn("TEST: commands are served between pulses", log)
+            with mud.connect(timeout=120) as st, mud.connect(timeout=120) as t:
+                login(st, "Zfaststaff", PW)
+                login(t, "Zfastthief", PW)
+                st.must("set skill zfastthief search 100", "skill set to 100")
+                t.sync("look")
+                # SEARCH's lag is 24 pulses: six seconds.
+                t.send("search north")
+                t.send("say one")
+                time.sleep(1.0)     # a pulse has taken SAY ONE in; the lag holds it
+                before = cpu_seconds(mud.proc.pid)
+                t.send("say two")   # more input behind the held line
+                time.sleep(3.0)
+                spent = cpu_seconds(mud.proc.pid) - before
+                self.assertNotIn("You say 'one'", t.transcript, "the lag held it")
+                self.assertLess(spent, 1.0, "the wait between pulses spun on the socket "
+                                "for %.2f s of three" % spent)
+                t.expect("You say 'two'", timeout=30)
+                said = re.sub(r"\x1b\[[0-9;]*m|\{[0-9A-F]{2}", "", t.transcript)
+                self.assertLess(said.index("You say 'one'"), said.index("You say 'two'"))
 
 
 class SourceTests(unittest.TestCase):

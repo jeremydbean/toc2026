@@ -51,14 +51,25 @@ LIVE = "area/dungeon/tuning.live.dat"
 DVER = dungeon_report.tuning_read(ROOT / "area" / "dungeon" / "tuning.dat")[0]
 
 
+def effective_hash(root: Path) -> str:
+    """The effective tuning's hash for the tree at root, as the game stamps
+    it on a run (tuning=VERSION/HASH) and its check prints it."""
+    live = root / LIVE
+    text = live.read_text(encoding="latin-1") if live.exists() else ""
+    ok, said = dungeon_report.autotune_check(MERC, root / "area" / "dungeon" / "tuning.dat", text)
+    assert ok, said
+    return said.splitlines()[0].split()[2]
+
+
 def end_row(run: int, *, mode: str = "normal", reason: str = "boss", died: bool = False,
-            gain: float = 4.4, overrides: str = "0", secs: int = 3000) -> str:
+            gain: float = 4.4, overrides: str = "0", secs: int = 3000,
+            tuning_hash: str = "0000abcd") -> str:
     party = f"{100 + run}:warrior:20>24:{gain:+.2f},{200 + run}:mage:21>25:{gain:+.2f}"
     if died:
         party += ":died"
     return (f"{1764633600 + run}\tend\trun={run}\treason={reason} mode={mode} theme=crypt "
             f"affixes=- seed={run} level=20 floors=4/4 secs={secs} xp=1000 qp=100 "
-            f"levels={gain:.2f} party={party} tuning={DVER}/0000abcd "
+            f"levels={gain:.2f} party={party} tuning={DVER}/{tuning_hash} "
             f"overrides={overrides}/00000000\n")
 
 
@@ -76,6 +87,8 @@ class World:
         (root / "log" / "dungeons.tsv").write_text("")
 
     def runs(self, n: int, start: int = 1, **kw) -> None:
+        """Runs played under the tuning this tree has now, unless told."""
+        kw.setdefault("tuning_hash", effective_hash(self.root))
         with open(self.root / "log" / "dungeons.tsv", "a") as f:
             for i in range(start, start + n):
                 f.write(end_row(i, **kw))
@@ -144,9 +157,35 @@ class ToolTests(unittest.TestCase):
         self.w.runs(40, start=100, died=True, overrides="7")
         with open(self.w.root / "log" / "dungeons.tsv", "a") as f:
             for i in range(200, 240):
-                f.write(end_row(i, died=True).replace(f"tuning={DVER}/", f"tuning={DVER}+t1/"))
+                f.write(end_row(i, died=True, tuning_hash=effective_hash(self.w.root))
+                        .replace(f"tuning={DVER}/", f"tuning={DVER}+t1/"))
         self.assertEqual(self.w.tool().returncode, 0)
         self.assertFalse((self.w.root / LIVE).exists())
+
+    def test_runs_under_other_values_of_the_same_version_are_not_evidence(self) -> None:
+        # tuning.dat's values changed and its version did not (d9a21d0f6,
+        # Dec 4, 2026: role.dmg trash 1.0 -> 0.85, still version 16). The
+        # runs before the change carry the old values' hash, and must not be
+        # pooled with the runs after it.
+        dat = self.w.root / "area" / "dungeon" / "tuning.dat"
+        shipped = dat.read_text(encoding="latin-1")
+        self.assertIn("role.dmg          trash 0.85 ", shipped)
+        dat.write_text(shipped.replace("role.dmg          trash 0.85 ",
+                                       "role.dmg          trash 1.0 "), encoding="latin-1")
+        before = effective_hash(self.w.root)
+        dat.write_text(shipped, encoding="latin-1")
+        self.assertNotEqual(before, effective_hash(self.w.root))
+        self.w.runs(40, died=True, tuning_hash=before)
+        done = self.w.tool()
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertFalse((self.w.root / LIVE).exists())
+        self.assertIn("result=hold runs=0", self.w.log_rows()[-1])
+        # The same evidence under the values in force moves the tuning.
+        self.w.runs(40, start=100, died=True)
+        done = self.w.tool()
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertIn("role.dmg", self.w.live())
+        self.assertIn("over 40 runs", done.stdout)
 
     def test_a_clear_trend_moves_at_most_five_percent_toward_target(self) -> None:
         tuning_dat = (self.w.root / "area" / "dungeon" / "tuning.dat").read_bytes()
@@ -213,9 +252,9 @@ class ToolTests(unittest.TestCase):
         # A defaults file the game refuses (a negative jeweler fee): any
         # layering over it is refused, so nothing may be written.
         dat = self.w.root / "area" / "dungeon" / "tuning.dat"
+        self.w.runs(40, died=True)
         dat.write_text(re.sub(r"(?m)^jeweler(\s+)unsocket 5", r"jeweler\1unsocket -5",
                               dat.read_text()))
-        self.w.runs(40, died=True)
         done = self.w.tool()
         self.assertEqual(done.returncode, 2, done.stdout + done.stderr)
         self.assertIn("refused", done.stderr)
@@ -412,9 +451,10 @@ class GameTests(unittest.TestCase):
                 login(staff, "Zdatstaff", PW)
                 staff.must("dungeon autotune status", "auto-balancer is ON")
                 # The tool on this world, as the timer runs it.
+                stamp = effective_hash(mud.root)
                 with open(mud.root / "log" / "dungeons.tsv", "a") as f:
                     for i in range(1, 41):
-                        f.write(end_row(9000 + i, died=True))
+                        f.write(end_row(9000 + i, died=True, tuning_hash=stamp))
                 done = subprocess.run([sys.executable, str(TOOL), "--autotune", "--root",
                                        str(mud.root), "--merc", str(MERC)],
                                       capture_output=True, text=True, timeout=120)
@@ -667,9 +707,10 @@ class RaceAndOldRowGameTests(unittest.TestCase):
             make(mud, "Zdatrace", Levl=70, Room=HALL)
             live = mud.root / LIVE
             hold = mud.root / "log" / "autotune.hold"
+            stamp = effective_hash(mud.root)
             with open(mud.root / "log" / "dungeons.tsv", "a") as f:
                 for i in range(1, 41):
-                    f.write(end_row(9000 + i, died=True))
+                    f.write(end_row(9000 + i, died=True, tuning_hash=stamp))
             with mud.connect(timeout=120) as staff:
                 login(staff, "Zdatrace", PW)
                 staff.must("dungeon autotune on", "auto-balancer is ON")

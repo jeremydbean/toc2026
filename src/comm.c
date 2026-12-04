@@ -1216,19 +1216,15 @@ static int loop_run_commands( bool fast )
             if ( d->connected != CON_PLAYING )
             {
                 nanny( d, d->incomm );
-                /* A Mudlet login under way types its next line, or says
-                   how it ended -- if the connection is still there. */
+                /* nanny may have closed the connection (a wrong password's
+                   last try, QUIT at a prompt): close_socket released d, so
+                   nothing of it is read or written after (review, Dec 4,
+                   2026). A Mudlet login under way types its next line, or
+                   says how it ended. */
+                if ( !desc_is_live( d ) )
+                    continue;
                 if ( d->gmcp_login_state != 0 )
-                {
-                    DESCRIPTOR_DATA *live;
-
-                    for ( live = descriptor_list; live != NULL; live = live->next )
-                        if ( live == d )
-                        {
-                            gmcp_login_after_nanny( d );
-                            break;
-                        }
-                }
+                    gmcp_login_after_nanny( d );
                 d->incomm[0] = '\0';
                 d->incomm_from_alias = FALSE;
                 continue;
@@ -1306,6 +1302,10 @@ static int loop_run_commands( bool fast )
                     interp_from_alias = FALSE;
                 }
             }
+            /* QUIT, a deny or a reconnect elsewhere closes the connection
+               it was typed on: d is released then, and left alone. */
+            if ( !desc_is_live( d ) )
+                continue;
             d->incomm[0] = '\0';
             d->incomm_from_alias = FALSE;
         }
@@ -1418,17 +1418,31 @@ static void loop_stall( int control, const struct timeval *until )
         if ( !ready )
         {
             fd_set in_set;
+            fd_set wait_out;
             int maxdesc = control;
             int found;
 
             FD_ZERO( &in_set );
+            FD_ZERO( &wait_out );
             FD_SET( control, &in_set );
             for ( d = descriptor_list; d != NULL; d = d->next )
             {
                 maxdesc = UMAX( maxdesc, d->descriptor );
-                FD_SET( d->descriptor, &in_set );
+                /* A line already taken in (incomm) and held by lag:
+                   read_from_descriptor reads nothing more until it runs,
+                   so more input on the socket would wake this select at
+                   once, every time, until the pulse -- a spin (review,
+                   Dec 4, 2026). The pulse runs it. */
+                if ( d->incomm[0] == '\0' )
+                    FD_SET( d->descriptor, &in_set );
+                /* Output waiting with no command to bring it -- a new
+                   connection's greeting, written after this pass's poll
+                   had already picked the writable sockets: written as
+                   soon as the socket takes it, not at the next pulse. */
+                if ( d->outtop > 0 )
+                    FD_SET( d->descriptor, &wait_out );
             }
-            found = select( maxdesc + 1, &in_set, NULL, NULL, &left );
+            found = select( maxdesc + 1, &in_set, &wait_out, NULL, &left );
             if ( found < 0 )
             {
                 if ( errno == EINTR )
@@ -1450,6 +1464,10 @@ static void loop_stall( int control, const struct timeval *until )
                pulse or for more input; the select above, not a spin. */
             look_for_lines = loop_run_commands( TRUE ) > 0;
             loop_write_output( &out_set );
+            /* A SHUTDOWN or REBOOT just typed: the loop's top ends the
+               game now, not after more commands between pulses. */
+            if ( merc_down )
+                return;
         }
     }
 }
