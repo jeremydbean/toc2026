@@ -30114,3 +30114,18 @@
 1796351681	laid	-	0	0	-	969	component	78	a vial of demons blood	2923	firenewt.are	scatter
 1796351799	laid	-	0	0	-	970	herb	40	a clove	4536	dresden.are	scatter
 1796351799	laid	-	0	0	-	971	component	66	a strand of hair	7819	valley.are	scatter
+1796351835	cmd	Astarte	51	40038	dungeon.are	standing	100	0	-	look		A muddy stream bank //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.	-	+
+1796351837	cmd	Astarte	51	40038	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the East. // a Giant                            -to the far East.	-	-
+1796351838	cmd	Astarte	51	40038	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) a draught of second wind //      a tarnished vault key	-	+
+1796351844	cmd	Astarte	51	40038	dungeon.are	standing	100	0	-	quaff	wind	You quaff a draught of second wind. // You feel fully refreshed!	-	-
+1796351846	cmd	Astarte	51	40038	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the East. // a Giant                            -to the far East.	-	-
+1796351850	cmd	Astarte	51	40039	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
+1796351850	cmd	Astarte	51	40039	dungeon.are	standing	100	0	-	bs	gol	Your backstab does UNSPEAKABLE things to An iron golem! [-1828] // Your backstab does UNSPEAKABLE things to An iron golem! [-1956]	-	-
+1796351853	coin	Astarte	51	40039	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626867
+1796351860	cmd	Astarte	51	40039	dungeon.are	standing	100	0	-	scan		a Giant                            -to the East.	-	-
+1796351864	cmd	Astarte	51	40040	dungeon.are	standing	100	0	-	east		A low winding tunnel //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1796351864	cmd	Astarte	51	40040	dungeon.are	standing	100	0	-	bs	gia	Your backstab does UNSPEAKABLE things to a Giant! [-1965] // Your backstab does UNSPEAKABLE things to a Giant! [-2645]	-	-
+1796351865	got	Astarte	51	40040	dungeon.are	39833	a Cracked band	armor	51	13790502	autoloot	corpse of a Giant
+1796351865	coin	Astarte	51	40040	dungeon.are	+1	loot	autoloot	corpse of a Giant	1226626868
+1796351874	laid	-	0	0	-	976	herb	48	an alfalfa sprout	8840	kerofk.are	scatter
+1796351874	laid	-	0	0	-	977	component	81	a vial of squid ink	2505	dresden.are	scatter
