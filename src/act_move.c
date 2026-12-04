@@ -74,6 +74,7 @@ char *  const   sector_type     []              =
 int	find_door	args( ( CHAR_DATA *ch, char *argument ) );
 bool	has_key		args( ( CHAR_DATA *ch, int key ) );
 void    do_search       args( ( CHAR_DATA *ch, char * argument ) );
+static bool recall_misfires( CHAR_DATA *ch, int chance, bool fated, bool sure );
 void    trapped         args( ( CHAR_DATA *ch, OBJ_DATA *obj, int trap ) );
 void    do_riding       args( ( CHAR_DATA *ch, int door, bool skip_special_check) );
 void    show_list_to_char       args( ( OBJ_DATA *list, CHAR_DATA *ch,
@@ -3986,7 +3987,7 @@ static void recall_travel( CHAR_DATA *ch, ROOM_INDEX_DATA *home,
              achievement_record_event( ch, ACHIEVEMENT_EVENT_RECALL_LOW_HP, true );
              diary_close_call( ch, "recalled out of a fight near death" );
           }
-          if ((fated || chance < recall_misfire_odds(ch)) && !sure)
+          if ( recall_misfires( ch, chance, fated, sure ) )
           {
              location = own_prayer ? fate_take_misrecall(ch) : get_random_room(ch);
              send_to_char("Something is very wrong!\n\r",ch);
@@ -4037,7 +4038,7 @@ static void recall_travel( CHAR_DATA *ch, ROOM_INDEX_DATA *home,
 
    if (chance < skill)
    {
-      if ((fated || chance < recall_misfire_odds(ch)) && !sure)
+      if ( recall_misfires( ch, chance, fated, sure ) )
       {
          location = own_prayer ? fate_take_misrecall(ch) : get_random_room(ch);
          send_to_char("Something is very wrong!\n\r",ch);
@@ -4084,7 +4085,22 @@ static void recall_travel( CHAR_DATA *ch, ROOM_INDEX_DATA *home,
    a clover's luck (holiday.c). The creator's FATE MISRECALL is apart. */
 int recall_misfire_odds( CHAR_DATA *ch )
 {
-    return UMAX( 0, 5 - CLOVER_RECALL_STEP * clover_luck( ch ) );
+    return UMAX( 0, RECALL_MISFIRE_BASE - CLOVER_RECALL_STEP * clover_luck( ch ) );
+}
+
+/* Whether a prayer that worked misfires: always when fated, never when
+   sure, else at recall_misfire_odds. A misfire that only luck turned
+   aside is told (luck.c). A fated misrecall misfires whatever luck the
+   player holds. */
+static bool recall_misfires( CHAR_DATA *ch, int chance, bool fated, bool sure )
+{
+    if ( sure )
+        return false;
+    if ( fated || chance < recall_misfire_odds( ch ) )
+        return true;
+    if ( chance < RECALL_MISFIRE_BASE )
+        luck_tell( ch, "your prayer nearly went astray, but it carries you true." );
+    return false;
 }
 
 /* Being sent home by something other than your own prayer. */
@@ -4819,6 +4835,14 @@ void trapped( CHAR_DATA *ch, OBJ_DATA *obj, int find_trap )
 
    send_to_char("Oops.\n\r",ch);
    act("$n set off a trap!",ch,NULL,NULL,TO_ROOM);
+
+   /* A lucky player's trap fails them (luck.c): nothing happens. Told
+      every time, since "Oops." alone would leave them wondering. */
+   if ( luck_rescue( ch, NULL ) )
+   {
+      send_to_char( "{0ALuck is with you: the trap catches, sputters, and does nothing.{00\n\r", ch );
+      return;
+   }
 
     switch( find_trap )
     {

@@ -1427,6 +1427,19 @@ static const char *dl_any( const DL_WORDS_LIST *list )
     return list->n > 0 ? list->w[number_range( 0, list->n - 1 )] : "";
 }
 
+/* A lucky receiver's find, a tier finer: LUCK_QUALITY_STEP in a hundred a
+   point of luck above neutral (luck.c), and told. Nobody else's draws a
+   number, so the dice run as they did for everyone else. */
+static bool dl_lucky_tier( CHAR_DATA *receiver )
+{
+    int bonus = luck_bonus( receiver );
+
+    if ( bonus <= 0 || number_percent() > LUCK_QUALITY_STEP * bonus )
+        return false;
+    luck_tell( receiver, "what you turn up is finer than it might have been." );
+    return true;
+}
+
 /* A quality for a source: tuning's loot.trash and tier.* rows. */
 static int dl_roll_quality( int source )
 {
@@ -2139,12 +2152,17 @@ OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int qua
     if ( quality < 0 )
     {
         /* Theme mastery: more finds in a theme the receiver has mastered. */
+        /* And luck (luck.c): a lucky receiver's chance, a little more. */
         if ( source == DLOOT_TRASH
-        &&   number_range( 1, 10000 ) > (int) ( 100 * dl_field( "loot.trash", "chance", 0, 13.0 )
-                                                * dungeon_mastery_loot_factor( receiver,
-                                                                               dl_ctx_run ) ) )
+        &&   !luck_chance_roll( receiver,
+                                (int) ( 100 * dl_field( "loot.trash", "chance", 0, 13.0 )
+                                        * dungeon_mastery_loot_factor( receiver, dl_ctx_run ) ),
+                                10000, NULL ) )
             return NULL;
         quality = dl_roll_quality( source );
+        /* Luck, now and then, a tier finer -- never into legendary. */
+        if ( quality < DQUALITY_EPIC && dl_lucky_tier( receiver ) )
+            quality++;
         /* No legendary below level 10 (the tier tables' note). */
         if ( quality == DQUALITY_LEGENDARY && level < 10 )
             quality = DQUALITY_EPIC;
@@ -2259,7 +2277,7 @@ OBJ_DATA *dungeon_roll_gem( CHAR_DATA *receiver, int level, int source )
     OBJ_DATA *gem;
 
     dl_load();
-    if ( number_range( 1, 10000 ) > (int) ( chance * 100 ) )
+    if ( !luck_chance_roll( receiver, (int) ( chance * 100 ), 10000, NULL ) )
         return NULL;
     type = dl_roll_gem_type( cls, source == DLOOT_BOSS, dl_field( "aim.gem", "class", 0, 70.0 ),
                              &aimed );

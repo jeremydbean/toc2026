@@ -3279,7 +3279,9 @@ bool check_shield_block( CHAR_DATA *ch, CHAR_DATA *victim )
     if ( number_percent( ) >= chance + victim->level - ch->level )
 	return false;
 
-    if(obj->item_type != ITEM_WEAPON && number_range (1,200) == 1 )
+    /* A lucky blocker's shield takes it without harm (luck.c). */
+    if(obj->item_type != ITEM_WEAPON && number_range (1,200) == 1
+    && !luck_rescue( victim, "your shield takes the blow without a mark." ) )
     {
       if(number_percent () == 1)
       {
@@ -4110,6 +4112,8 @@ static void raw_kill_internal( CHAR_DATA *ch, CHAR_DATA *victim,
       /* A four-leaf clover's pot of gold, into the purse the corpse
          takes its coin from. */
       holiday_kill( ch, victim );
+      /* And now and then a lucky killer's extra coin (luck.c). */
+      luck_kill_find( ch, victim );
       if ( IS_NPC(victim) )
       {
         hylog_guardian_down( ch, victim );          /* log/hyrule.tsv */
@@ -6590,6 +6594,10 @@ bool destroy(CHAR_DATA *ch, CHAR_DATA *victim)
 
     if ( ( obj = get_eq_char( victim, WEAR_WIELD ) ) == NULL
 	|| get_eq_char(ch,WEAR_WIELD) == NULL)
+	return false;
+
+    /* A lucky victim's weapon holds (luck.c). */
+    if ( luck_rescue( victim, "your weapon rings under the blow, and holds." ) )
 	return false;
 
     act( "$n hits your $p and it SHATTERS into a thousand pieces!",

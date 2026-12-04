@@ -3113,6 +3113,8 @@ struct  pc_data
     time_t              blow_last_at;
     int                 blow_big_dam, blow_big_dt, blow_big_from;
     time_t              blow_big_at;
+    /* When "Luck is with you" was last said (luck_tell). Memory only. */
+    time_t              luck_told_at;
     /* Hit points taken in the ten seconds before the latest blow, for the
        death row: a death from three foes at once read as one blow of 97 at
        -8 hit points, with nothing to say where the rest went. Memory only. */
@@ -5015,6 +5017,7 @@ int     name_nearness   ( const char *line, const char *name );
 bool    words_abbreviate( const char *asked, const char *name );
 int     slot_lookup     ( int slot );
 bool    saves_spell     ( int level, CHAR_DATA *victim );
+bool    saves_spell_luck( int level, CHAR_DATA *victim, const char *what );
 void    obj_cast_spell  ( int sn, int level, CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DATA *obj );
 
 
@@ -5327,6 +5330,24 @@ int         luck_timed              ( CHAR_DATA *ch );
 void        luck_affect_upgrade     ( AFFECT_DATA *paf );
 void        luck_grant              ( CHAR_DATA *ch, int amount, int hours, bool add );
 void        luck_remove             ( CHAR_DATA *ch );
+/* Luck on everything else (luck.c): percent of a good chance a point
+   above neutral, and below; percent a point that something bad passes a
+   player by (half that, unspoken, for their own skills and spells); in a
+   thousand a point, a lucky purse on a kill; a point of dungeon-loot
+   quality, in a hundred a point; and how often "Luck is with you" may be
+   said. */
+#define LUCK_GOOD_STEP          2
+#define LUCK_LOW_STEP           1
+#define LUCK_RESCUE_STEP        1
+#define LUCK_FIND_STEP          5
+#define LUCK_QUALITY_STEP       1
+#define LUCK_TELL_SECONDS      30
+int         luck_chance             ( CHAR_DATA *ch, int chance, int full );
+bool        luck_chance_roll        ( CHAR_DATA *ch, int chance, int full, bool *by_luck );
+bool        luck_rescue             ( CHAR_DATA *ch, const char *what );
+bool        luck_skill_rescue       ( CHAR_DATA *ch );
+void        luck_tell               ( CHAR_DATA *ch, const char *what );
+void        luck_kill_find          ( CHAR_DATA *ch, CHAR_DATA *victim );
 int         luck_hours              ( CHAR_DATA *ch );
 bool        luck_roll               ( CHAR_DATA *ch, int step );
 bool        luck_second_chance      ( CHAR_DATA *ch, const char *what );
@@ -5350,6 +5371,7 @@ bool        luck_second_chance      ( CHAR_DATA *ch, const char *what );
 #define CLOVER_FATALITY_STEP    2
 #define CLOVER_FARSLAY_STEP    10
 #define CLOVER_RECALL_STEP      2
+#define RECALL_MISFIRE_BASE     5   /* in a hundred, with no luck */
 #define CLOVER_DISASTER_STEP   15
 void        holiday_login_notice    ( CHAR_DATA *ch );
 void        holiday_shop_flavour    ( CHAR_DATA *keeper, CHAR_DATA *ch );

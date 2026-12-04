@@ -1941,6 +1941,18 @@ static void dev_trap( const DEVENT_FLOOR *fi, DEV_FLOOR *df, CHAR_DATA *ch, int 
         dev_row( fi->run_id, fields );
         return;
     }
+    /* Luck (luck.c): now and then a lucky step finds the trap's trigger
+       dead. */
+    if ( luck_rescue( ch, NULL ) )
+    {
+        snprintf( buf, sizeof(buf), "{0ALuck is with you: %s %s trap clicks underfoot and does "
+                  "nothing.{00\n\r", dev_trap_a[kind], word );
+        send_to_char( buf, ch );
+        snprintf( fields, sizeof(fields), "kind=trap action=avoided how=luck trap=%s floor=%d "
+                  "member=%d", word, fi->floor + 1, player_serial( ch ) );
+        dev_row( fi->run_id, fields );
+        return;
+    }
     if ( kind == DTRAP_ALARM )
     {
         int g = dev_group_new( df, DEV_ALARM, idx ), n, i, level, made = 0;

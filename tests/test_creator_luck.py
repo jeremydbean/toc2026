@@ -251,7 +251,7 @@ class CreatorLuckSourceTests(unittest.TestCase):
             "special.c": "CLOVER_HERBIE_STEP * clover_luck( most_hurt )",
             "fight.c": "map_corpse_drop_lucky( corpse, victim, kill_luck )",
             "magic2.c": "CLOVER_FARSLAY_STEP * ( clover_luck( ch ) - clover_luck( victim ) )",
-            "act_move.c": "5 - CLOVER_RECALL_STEP * clover_luck( ch )",
+            "act_move.c": "RECALL_MISFIRE_BASE - CLOVER_RECALL_STEP * clover_luck( ch )",
         }
         fight = (ROOT / "src" / "fight.c").read_text(encoding="latin-1")
         self.assertIn("CLOVER_FATALITY_STEP", fight)
@@ -259,7 +259,9 @@ class CreatorLuckSourceTests(unittest.TestCase):
         self.assertEqual(disaster.count("CLOVER_DISASTER_STEP * clover_luck( vch )"), 2)
         # A fated misrecall misfires whatever luck the player holds.
         act_move = (ROOT / "src" / "act_move.c").read_text(encoding="latin-1")
-        self.assertEqual(act_move.count("(fated || chance < recall_misfire_odds(ch)) && !sure"), 2)
+        self.assertEqual(act_move.count("if ( recall_misfires( ch, chance, fated, sure ) )"), 2)
+        misfires = act_move[act_move.index("static bool recall_misfires( CHAR_DATA *ch, int chance, bool fated, bool sure )\n{"):]
+        self.assertIn("if ( fated || chance < recall_misfire_odds( ch ) )", misfires[:misfires.index("\n}\n")])
         for name, needle in reads.items():
             self.assertIn(needle, (ROOT / "src" / name).read_text(encoding="latin-1"), name)
         fight = (ROOT / "src" / "fight.c").read_text(encoding="latin-1")

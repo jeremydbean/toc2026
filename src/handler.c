@@ -460,16 +460,18 @@ bool skill_roll_sure( CHAR_DATA *ch )
     return !IS_NPC(who) && who->level >= LEVEL_IMMORTAL;
 }
 
-/* A skill roll that landed -- or would have, for staff. */
+/* A skill roll that landed -- or would have, for staff. A lucky player's
+   miss now and then lands anyway (luck_skill_rescue; never said). */
 bool skill_roll_landed( CHAR_DATA *ch, bool landed )
 {
-    return landed || skill_roll_sure( ch );
+    return landed || skill_roll_sure( ch ) || luck_skill_rescue( ch );
 }
 
-/* A skill roll that missed -- never, for staff. */
+/* A skill roll that missed -- never, for staff; now and then not, for the
+   lucky. */
 bool skill_roll_missed( CHAR_DATA *ch, bool missed )
 {
-    return missed && !skill_roll_sure( ch );
+    return missed && !skill_roll_sure( ch ) && !luck_skill_rescue( ch );
 }
 
 /* for returning weapon information */

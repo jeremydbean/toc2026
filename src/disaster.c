@@ -200,10 +200,27 @@ static bool strike_sure = false;
 /* A victim's saving throw against a disaster, unless the strike is sure. */
 static bool disaster_saves( CHAR_DATA *vch )
 {
-    /* A clover's luck is an extra chance to come through (holiday.c). */
-    return !strike_sure
-        && ( saves_spell( vch->level, vch )
-          || number_percent() <= CLOVER_DISASTER_STEP * clover_luck( vch ) );
+    /* Luck is an extra chance to come through (luck.c), and is told when
+       it was the luck that did it. */
+    if ( strike_sure )
+        return false;
+    if ( saves_spell( vch->level, vch ) )
+        return true;
+    if ( number_percent() <= CLOVER_DISASTER_STEP * clover_luck( vch ) )
+    {
+        luck_tell( vch, "the worst of it passes you by." );
+        return true;
+    }
+    return false;
+}
+
+/* Out of the flood's path on luck alone (luck.c), and told so. */
+static bool flood_lucky_dodge( CHAR_DATA *vch )
+{
+    if ( number_percent() > CLOVER_DISASTER_STEP * clover_luck( vch ) )
+        return false;
+    luck_tell( vch, "you find your feet just in time." );
+    return true;
 }
 
 /* A kind by its word (or a prefix of it), 0 for none: for FATE. */
@@ -324,7 +341,7 @@ static void disaster_strike_char( CHAR_DATA *vch, int type )
         if ( IS_AFFECTED(vch, AFF_FLYING)
           || ( sector != SECT_UNDERGROUND && !strike_sure
             && ( dice( 3, 8 ) <= get_curr_stat( vch, STAT_DEX ) - 5
-              || number_percent() <= CLOVER_DISASTER_STEP * clover_luck( vch ) ) ) )
+              || flood_lucky_dodge( vch ) ) ) )
         {
             send_to_char( "and you get yourself out of the water's path just in time!\n\r", vch );
             return;

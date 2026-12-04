@@ -453,6 +453,14 @@ bool saves_spell( int level, CHAR_DATA *victim )
        return number_percent( ) < save;
 }
 
+/* A saving throw against something that would harm a player -- a curse,
+   poison, blindness, sleep, the plague, weakness -- with luck's second
+   chance (luck.c), told as `what` when it is the luck that saves them. */
+bool saves_spell_luck( int level, CHAR_DATA *victim, const char *what )
+{
+    return saves_spell( level, victim ) || luck_rescue( victim, what );
+}
+
 /* RT save for dispels */
 
 bool saves_dispel( int dis_level, int spell_level, int duration)
@@ -1356,7 +1364,7 @@ void spell_blindness( int sn, int level, CHAR_DATA *ch, void *vo )
 	  return;
 	}
 
-    if ( IS_AFFECTED(victim, AFF_BLIND) || saves_spell( level, victim ) )
+    if ( IS_AFFECTED(victim, AFF_BLIND) || saves_spell_luck( level, victim, "the darkness slides off your eyes." ) )
 	return;
 
     af.type      = (sh_int)(sn);
@@ -2333,7 +2341,7 @@ void spell_curse( int sn, int level, CHAR_DATA *ch, void *vo )
 	  return;
 	}
 
-    if ( IS_AFFECTED(victim, AFF_CURSE) || saves_spell( level, victim ) )
+    if ( IS_AFFECTED(victim, AFF_CURSE) || saves_spell_luck( level, victim, "the curse finds no hold on you." ) )
 	return;
     af.type      = (sh_int)(sn);
     af.level     = (sh_int)(level);
@@ -4669,7 +4677,7 @@ void spell_plague( int sn, int level, CHAR_DATA *ch, void *vo )
 	  return;
 	}
 
-    if (saves_spell(level,victim) ||
+    if (saves_spell_luck( level, victim, "the sickness passes you by." ) ||
         (IS_NPC(victim) && IS_SET(victim->act,ACT_UNDEAD)))
     {
 	if (ch == victim)
@@ -4705,7 +4713,7 @@ void spell_poison( int sn, int level, CHAR_DATA *ch, void *vo )
 	  return;
 	}
 
-    if ( saves_spell( level, victim ) )
+    if ( saves_spell_luck( level, victim, "the poison does not take." ) )
     {
 	act("$n turns slightly green, but it passes.",victim,NULL,NULL,TO_ROOM);
 	send_to_char("You feel momentarily ill, but it passes.\n\r",victim);
@@ -5074,7 +5082,7 @@ void spell_sleep( int sn, int level, CHAR_DATA *ch, void *vo )
     if ( IS_AFFECTED(victim, AFF_SLEEP)
     ||   (IS_NPC(victim) && IS_SET(victim->act,ACT_UNDEAD))
     ||   level < victim->level
-    ||   saves_spell( level, victim ) )
+    ||   saves_spell_luck( level, victim, "you shake off the drowsiness." ) )
 	return;
 
     af.type      = (sh_int)(sn);
@@ -5400,7 +5408,7 @@ void spell_weaken( int sn, int level, CHAR_DATA *ch, void *vo )
 	  return;
 	}
 
-    if ( is_affected( victim, sn ) || saves_spell( level, victim ) )
+    if ( is_affected( victim, sn ) || saves_spell_luck( level, victim, "your strength holds." ) )
 	return;
     af.type      = (sh_int)(sn);
     af.level     = (sh_int)(level);

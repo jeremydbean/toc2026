@@ -174,3 +174,129 @@ bool luck_second_chance( CHAR_DATA *ch, const char *what )
     send_to_char( buf, ch );
     return true;
 }
+
+/* ------------------------------------------------ luck on everything else
+ *
+ * Owner, 2026-12-03: "luck should affect almost all things chance ...
+ * including drops, resisting bad things happening", reasonably ("we need
+ * elements of chance"), and told only "when it's a luck that matters".
+ *
+ *   luck_chance()        a good chance (a drop, a find) scaled: more by
+ *                        LUCK_GOOD_STEP percent of itself a point above
+ *                        neutral, less by LUCK_LOW_STEP a point below. A
+ *                        sure thing stays sure; luck never makes one.
+ *   luck_rescue()        something bad about to happen to a player -- a
+ *                        trap, a curse, poison, blindness, sleep, a weapon
+ *                        or shield breaking -- gets a second chance,
+ *                        LUCK_RESCUE_STEP percent a point above neutral.
+ *                        Low luck never makes it worse.
+ *   luck_skill_rescue()  a player's own failed skill or spell roll:
+ *                        half that, and never told.
+ *   luck_tell()          "Luck is with you: ..." in luck's green, at most
+ *                        once every LUCK_TELL_SECONDS.
+ *
+ * Fights' hits and misses are left to chance.
+ */
+
+/* Tests: TOC_LUCK_ROLLS=always lands every luck roll while any luck is
+   held (as luck_roll does); =never lands none. */
+static int luck_forced( void )
+{
+    const char *how = getenv( "TOC_LUCK_ROLLS" );
+
+    if ( how == NULL )
+        return 0;
+    if ( !strcmp( how, "always" ) )
+        return 1;
+    if ( !strcmp( how, "never" ) )
+        return -1;
+    return 0;
+}
+
+int luck_chance( CHAR_DATA *ch, int chance, int full )
+{
+    long scaled;
+    int bonus = luck_bonus( ch );
+
+    if ( chance <= 0 || chance >= full || bonus == 0 )
+        return chance;
+    scaled = (long) chance
+           + (long) chance * ( bonus > 0 ? LUCK_GOOD_STEP : LUCK_LOW_STEP ) * bonus / 100;
+    if ( bonus > 0 )
+        return (int) URANGE( (long) chance, scaled, (long) full - 1 );
+    return (int) URANGE( 0L, scaled, (long) chance );
+}
+
+/* A good chance in `full` rolled with luck. *by_luck, when asked, says it
+   landed only for the luck (for a message). */
+bool luck_chance_roll( CHAR_DATA *ch, int chance, int full, bool *by_luck )
+{
+    int roll = number_range( 1, UMAX( 1, full ) );
+    int lucky = luck_chance( ch, chance, full );
+
+    if ( by_luck != NULL )
+        *by_luck = roll > chance && roll <= lucky;
+    return roll <= lucky;
+}
+
+void luck_tell( CHAR_DATA *ch, const char *what )
+{
+    char buf[MAX_STRING_LENGTH];
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || what == NULL )
+        return;
+    if ( ch->pcdata->luck_told_at != 0
+    &&   current_time - ch->pcdata->luck_told_at < LUCK_TELL_SECONDS )
+        return;
+    ch->pcdata->luck_told_at = current_time;
+    snprintf( buf, sizeof(buf), "{0ALuck is with you: %s{00\n\r", what );
+    send_to_char( buf, ch );
+}
+
+bool luck_rescue( CHAR_DATA *ch, const char *what )
+{
+    int bonus = luck_bonus( ch );
+    int forced = luck_forced();
+
+    if ( bonus <= 0 || forced < 0 )
+        return false;
+    if ( forced == 0 && number_percent() > LUCK_RESCUE_STEP * bonus )
+        return false;
+    if ( what != NULL )
+        luck_tell( ch, what );
+    return true;
+}
+
+bool luck_skill_rescue( CHAR_DATA *ch )
+{
+    int bonus;
+
+    /* A player's own roll: a pet's skills are its own. The tests' forced
+       luck is left out, so a lucky test character's skills still miss. */
+    if ( ch == NULL || IS_NPC(ch) || luck_forced() < 0 )
+        return false;
+    bonus = luck_bonus( ch );
+    return bonus > 0 && number_range( 1, 200 ) <= LUCK_RESCUE_STEP * bonus;
+}
+
+/* raw_kill, before the corpse is made: now and then a lucky killer finds
+   more coin on what they slew, LUCK_FIND_STEP in a thousand a point above
+   neutral -- a kill's worth, into the purse the corpse takes its coin
+   from. A charmed pet's kill is its master's luck and its master's find. */
+void luck_kill_find( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    CHAR_DATA *who;
+    int bonus, forced = luck_forced();
+
+    if ( ch == NULL || victim == NULL || !IS_NPC(victim) || ch == victim )
+        return;
+    if ( ( who = luck_holder( ch ) ) == NULL || who == victim )
+        return;
+    bonus = luck_bonus( who );
+    if ( bonus <= 0 || forced < 0 )
+        return;
+    if ( forced == 0 && number_range( 1, 1000 ) > LUCK_FIND_STEP * bonus )
+        return;
+    gain_copper( victim, black_market_kill_value( victim->level ) );
+    luck_tell( who, "there is more coin on this kill than it looked." );
+}
