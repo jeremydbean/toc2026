@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796340188
+LogO 1796350117
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -39,7 +39,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown mindbar,project,pyrotechnics,telekinesis~
 ChangesSeen ~
-UpdateSeen 2026-12-abilities
+UpdateSeen 2026-12-dungeons
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
 AbilVer 4
 KitVer 1
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 660925
+Plyd 660930
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -56,7 +56,7 @@ SkillDamage 874 18 51
 MeleeRatio 1380 18
 Scro 22
 Room 39800
-Dungeon 3 1796340407 20790 50 0
+Dungeon 0 1796340407 20790 50 0
 DRenown 4 4 0 20790 4 0 0 0 0 20790 2970 0 7 5 0 5 1 0 3 2 1 1 20 1 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
@@ -112,7 +112,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796340188
+LastOut  1796350117
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796339037
@@ -374,8 +374,8 @@ Lev  45
 Cost 32500000
 Cond 100
 Repd 0
-AffD 'enchant weapon' 51 -1 6 19 0 0
 AffD 'enchant weapon' 51 -1 6 18 0 0
+AffD 'enchant weapon' 51 -1 6 19 0 0
 End
 
 #O
