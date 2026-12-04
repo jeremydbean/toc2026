@@ -2285,7 +2285,9 @@ def parse_player_file(name: str) -> dict | None:
         "mana_cur": 0, "mana_max": 0,
         "mv_cur": 0, "mv_max": 0,
         "str_base": 13, "int_base": 13, "wis_base": 13, "dex_base": 13, "con_base": 13,
+        "lck_base": 10,
         "str_mod": 0,  "int_mod": 0,  "wis_mod": 0,  "dex_mod": 0,  "con_mod": 0,
+        "lck_mod": 0,
         "ac_pierce": 0, "ac_slash": 0, "ac_bash": 0, "ac_exotic": 0,
         "hitroll": 0, "damroll": 0, "exp": 0,
         "practices": 0, "trains": 0, "quest_points": 0,
@@ -2411,10 +2413,14 @@ def parse_player_file(name: str) -> dict | None:
                     data["str_base"] = int(parts[1]); data["int_base"] = int(parts[2])
                     data["wis_base"] = int(parts[3]); data["dex_base"] = int(parts[4])
                     data["con_base"] = int(parts[5])
+                    # Luck, the sixth (2026-12-03); older files have five
+                    # and load at the neutral 10.
+                    if len(parts) >= 7: data["lck_base"] = int(parts[6])
                 elif k == "AMod"      and len(parts) >= 6:
                     data["str_mod"]  = int(parts[1]); data["int_mod"]  = int(parts[2])
                     data["wis_mod"]  = int(parts[3]); data["dex_mod"]  = int(parts[4])
                     data["con_mod"]  = int(parts[5])
+                    if len(parts) >= 7: data["lck_mod"] = int(parts[6])
                 elif k == "ACs"       and len(parts) >= 5:
                     data["ac_pierce"] = int(parts[1]); data["ac_slash"]  = int(parts[2])
                     data["ac_bash"]   = int(parts[3]); data["ac_exotic"] = int(parts[4])
@@ -2473,6 +2479,7 @@ def parse_player_file(name: str) -> dict | None:
     data["wis_total"] = data["wis_base"] + data["wis_mod"]
     data["dex_total"] = data["dex_base"] + data["dex_mod"]
     data["con_total"] = data["con_base"] + data["con_mod"]
+    data["lck_total"] = data["lck_base"] + data["lck_mod"]
 
     # Enrich equipment items with area parser data
     for item in data["equipment"]:

@@ -2016,7 +2016,7 @@ void do_mstat( CHAR_DATA *ch, char *argument )
     }
 
     snprintf( buf, sizeof(buf),
-        "Str: %d(%d)  Int: %d(%d)  Wis: %d(%d)  Dex: %d(%d)  Con: %d(%d)\n\r",
+        "Str: %d(%d)  Int: %d(%d)  Wis: %d(%d)  Dex: %d(%d)  Con: %d(%d)  Lck: %d(%d)\n\r",
         victim->perm_stat[STAT_STR],
         get_curr_stat(victim,STAT_STR),
         victim->perm_stat[STAT_INT],
@@ -2026,7 +2026,9 @@ void do_mstat( CHAR_DATA *ch, char *argument )
 	victim->perm_stat[STAT_DEX],
 	get_curr_stat(victim,STAT_DEX),
         victim->perm_stat[STAT_CON],
-        get_curr_stat(victim,STAT_CON) );
+        get_curr_stat(victim,STAT_CON),
+        victim->perm_stat[STAT_LCK],
+        get_curr_stat(victim,STAT_LCK) );
     send_to_char( buf, ch );
 
     snprintf( buf, sizeof(buf), "Hp: %d/%d  Mana: %d/%d  End: %d/%d  Practices: %d\n\r",
@@ -4700,7 +4702,8 @@ static bool mset_field_is_numeric( const char *field )
     static const struct { const char *name; bool prefix; bool numeric; } fields[] =
     {
 	{ "str", false, true }, { "int", false, true }, { "wis", false, true },
-	{ "dex", false, true }, { "con", false, true }, { "sex", true, true },
+	{ "dex", false, true }, { "con", false, true }, { "lck", false, true },
+	{ "luck", false, true }, { "sex", true, true },
 	{ "class", true, false }, { "guild", true, false },
 	{ "castle", true, false }, { "castlehead", true, false },
 	{ "level", true, true }, { "copper", true, true }, { "silver", true, true },
@@ -4746,7 +4749,7 @@ void do_mset( CHAR_DATA *ch, char *argument )
 	send_to_char("Syntax:\n\r",ch);
 	send_to_char("  set char <name> <field> <value>\n\r",ch);
 	send_to_char( "  Field being one of:\n\r",                      ch );
-	send_to_char( "    str int wis dex con sex class level\n\r",    ch );
+	send_to_char( "    str int wis dex con lck sex class level\n\r",    ch );
 	send_to_char( "    race platinum gold silver copper hp mana end practice align\n\r",  ch );
 	send_to_char( "    train thirst drunk hunger timer hunt annoy\n\r",ch );
 	send_to_char( "    guild castle castlehead mountable were\n\r",	ch );
@@ -4889,6 +4892,26 @@ void do_mset( CHAR_DATA *ch, char *argument )
 	  snprintf(buf, sizeof(buf),"Constitution value on %s now set to %d.\n\r",IS_NPC(victim) ? victim->short_descr : victim->name,value);
 	else
 	  snprintf(buf, sizeof(buf),"Your Constitution is now %d.\n\r",value);
+	send_to_char(buf,ch);
+	return;
+    }
+
+    if ( !str_cmp( arg2, "lck" ) || !str_cmp( arg2, "luck" ) )
+    {
+	if ( value < 3 || value > get_max_train(victim,STAT_LCK) )
+	{
+	    snprintf(buf, sizeof(buf),
+		"Luck range is 3 to %d.\n\r",
+		get_max_train(victim,STAT_LCK));
+	    send_to_char( buf, ch );
+	    return;
+	}
+
+   victim->perm_stat[STAT_LCK] = clamp_sh_int( value );
+	if(victim != ch)
+	  snprintf(buf, sizeof(buf),"Luck value on %s now set to %d.\n\r",IS_NPC(victim) ? victim->short_descr : victim->name,value);
+	else
+	  snprintf(buf, sizeof(buf),"Your Luck is now %d.\n\r",value);
 	send_to_char(buf,ch);
 	return;
     }

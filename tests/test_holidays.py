@@ -21,7 +21,7 @@ import time
 import unittest
 from pathlib import Path
 
-from live_mud import (LiveMud, SPARRING_GUARD, create_character, login, patch_player_file,
+from live_mud import (LiveMud, pin_luck, SPARRING_GUARD, create_character, login, patch_player_file,
                       room_of, skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,6 +37,7 @@ def make(mud: LiveMud, name: str, **fields) -> None:
         if not client.wait_closed():
             raise AssertionError(f"{name} did not leave the world")
     patch_player_file(mud, name, **fields)
+    pin_luck(mud, name)       # neutral: a clover's +3 is then a step
 
 
 def plain(text: str) -> str:
@@ -189,14 +190,14 @@ class HolidayFairLiveTests(unittest.TestCase):
                 self.assertIn("St. Patrick's Day", hero.sync("holidays"))
                 self.assertNotIn("'luck'", hero.sync("affects"))
 
-                # The first kill drops a clover; eaten, it is a point of luck.
+                # The first kill drops a clover; eaten, it is +3 luck (a step).
                 self.assertIn("You get a four-leaf clover",
                               slay_weak_guard(staff, hero, "zholhero"))
                 eaten = plain(hero.sync("eat clover"))
-                self.assertIn("You have 1 point of luck (at most 3) for the next 30 hours", eaten)
+                self.assertIn("Your luck is +3 (at most +9) for the next 30 hours", eaten)
                 # 30 hours, or 29 if a tick fell between (CI run 47053211298).
                 self.assertRegex(plain(hero.sync("affects")),
-                                 r"Spell: 'luck' -- 1 point of luck \(at most 3\), for (30|29) more hours")
+                                 r"Spell: 'luck' -- \+3 luck \(at most \+9\), for (30|29) more hours")
                 staff.must("purge", "")
                 slain = plain(slay_weak_guard(staff, hero, "zholhero"))
                 self.assertIn("pot of gold tumbles out", slain)
@@ -206,16 +207,16 @@ class HolidayFairLiveTests(unittest.TestCase):
                 # Nothing spends luck: the next kill spills one too.
                 staff.must("purge", "")
                 self.assertIn("pot of gold", plain(slay_weak_guard(staff, hero, "zholhero")))
-                self.assertIn("1 point of luck", plain(hero.sync("affects")))
+                self.assertIn("+3 luck", plain(hero.sync("affects")))
 
-                # Clovers add up to three and start the time again.
+                # Clovers add up to +9 and start the time again.
                 for _ in range(3):
                     staff.must("load obj 29822", "")
                     staff.must("give clover zholhero", "")
                     hero.sync("eat clover")
                 # 30 hours, or 29 if a tick fell between (CI run 47053211298).
                 self.assertRegex(plain(hero.sync("affects")),
-                                 r"Spell: 'luck' -- 3 points of luck \(at most 3\), for (30|29) more hours")
+                                 r"Spell: 'luck' -- \+9 luck \(at most \+9\), for (30|29) more hours")
 
                 # It is saved with them, as a spell is.
                 hero.send("quit")

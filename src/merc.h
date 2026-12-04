@@ -972,12 +972,13 @@ struct  shop_data
 
 /* Per-class stuff. */
 #define MAX_GUILD       6
-#define MAX_STATS       5
+#define MAX_STATS       6
 #define STAT_STR        0
 #define STAT_INT        1
 #define STAT_WIS        2
 #define STAT_DEX        3
 #define STAT_CON        4
+#define STAT_LCK        5   /* luck (owner, 2026-12-03): see LUCK_NEUTRAL */
 #define MAX_STAT        30
 
 #define CLASS_ANY       -1
@@ -2156,6 +2157,7 @@ typedef struct hyrule_dungeon_gate
 #define APPLY_SAVING_BREATH          23
 #define APPLY_SAVING_SPELL           24
 #define APPLY_IMMUNITY               25  /* modifier = IMM_* flag bit to grant */
+#define APPLY_LCK                    26  /* luck, the sixth stat */
 
 /* Values for containers */
 #define CONT_CLOSEABLE                1
@@ -4690,6 +4692,7 @@ bool    is_name         ( const char *str, const char *namelist );
 bool    is_full_name    ( char *str, char *namelist );
 OBJ_DATA *get_manipulation_here( CHAR_DATA *ch, char *arg );
 void    affect_to_char  ( CHAR_DATA *ch, AFFECT_DATA *paf );
+void    affect_modify   ( CHAR_DATA *ch, AFFECT_DATA *paf, bool fAdd );
 void    affect_to_obj   ( OBJ_DATA *obj, AFFECT_DATA *paf );
 void    affect_remove   ( CHAR_DATA *ch, AFFECT_DATA *paf );
 /* What grants a character each immunity now: race or prototype, immunity
@@ -5297,17 +5300,32 @@ bool        holiday_snack           ( OBJ_DATA *obj );
 bool        holiday_given           ( CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DATA *obj );
 bool        holiday_dropped         ( CHAR_DATA *ch, OBJ_DATA *obj );
 void        holiday_kill            ( CHAR_DATA *ch, CHAR_DATA *victim );
-int         clover_luck             ( CHAR_DATA *ch );
-/* Luck is one timed affect, 'luck' (owner, 2026-11-20: "luck as a
-   spell/flag that affects all things where luck is involved"): its
-   modifier is the points held, 1 to LUCK_MAX, and its duration ticks down
-   like any spell's. A four-leaf clover adds a point and sets the time to
-   CLOVER_LUCK_HOURS; the creator's FATE <player> LUCK sets both. Every
-   luck roll reads clover_luck(). */
-#define LUCK_MAX                3
+/* luck.c: luck is the sixth stat, LCK (owner, 2026-12-03). LUCK_NEUTRAL
+   is where it does nothing either way, and where a player file from
+   before the stat loads; new characters roll LUCK_ROLL_MIN to
+   LUCK_ROLL_MAX. The dice read luck_bonus() (LCK less neutral, held to
+   LUCK_BONUS_MIN .. LUCK_BONUS_MAX), and the rolls from before the stat
+   read clover_luck(): a point a LUCK_PER_POINT of bonus, at most
+   LUCK_MAX. A four-leaf clover lends CLOVER_LUCK_STAT more LCK for
+   CLOVER_LUCK_HOURS as the timed 'luck' affect (APPLY_LCK), held to
+   LUCK_TIMED_MAX; the creator's FATE <player> LUCK sets it. */
+#define LUCK_NEUTRAL           10
+#define LUCK_ROLL_MIN           3
+#define LUCK_ROLL_MAX          10
+#define LUCK_BONUS_MIN         -7
+#define LUCK_BONUS_MAX         12
+#define LUCK_PER_POINT          3
+#define LUCK_MAX                4
+#define LUCK_TIMED_MAX          9
+#define CLOVER_LUCK_STAT        3
 #define CLOVER_LUCK_HOURS      30
 #define LUCK_MAX_HOURS      10080
-void        luck_grant              ( CHAR_DATA *ch, int points, int hours, bool add );
+int         luck_bonus              ( CHAR_DATA *ch );
+int         clover_luck             ( CHAR_DATA *ch );
+int         luck_creation_roll      ( void );
+int         luck_timed              ( CHAR_DATA *ch );
+void        luck_affect_upgrade     ( AFFECT_DATA *paf );
+void        luck_grant              ( CHAR_DATA *ch, int amount, int hours, bool add );
 void        luck_remove             ( CHAR_DATA *ch );
 int         luck_hours              ( CHAR_DATA *ch );
 bool        luck_roll               ( CHAR_DATA *ch, int step );

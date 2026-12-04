@@ -2126,7 +2126,7 @@
             ])),
             profileSection("Attributes", definitionList([
                 ["Strength", player.str_total], ["Intelligence", player.int_total], ["Wisdom", player.wis_total],
-                ["Dexterity", player.dex_total], ["Constitution", player.con_total], ["Hitroll", player.hitroll],
+                ["Dexterity", player.dex_total], ["Constitution", player.con_total], ["Luck", player.lck_total], ["Hitroll", player.hitroll],
                 ["Damroll", player.damroll], ["Alignment", player.alignment],
             ])),
             profileSection("Active affects", tagList((player.affects || []).map((affect) => `${affect.spell}${affect.duration !== undefined ? ` (${affect.duration})` : ""}`))),

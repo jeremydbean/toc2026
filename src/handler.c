@@ -708,6 +708,7 @@ void reset_char(CHAR_DATA *ch)
 		case APPLY_INT:         ch->mod_stat[STAT_INT]  += mod; break;
 		case APPLY_WIS:         ch->mod_stat[STAT_WIS]  += mod; break;
 		case APPLY_CON:         ch->mod_stat[STAT_CON]  += mod; break;
+		case APPLY_LCK:         ch->mod_stat[STAT_LCK]  += mod; break;
 
 		case APPLY_SEX:         ch->sex = sh_int_clamp( (long long) ch->sex + mod ); break;
 		case APPLY_MANA:
@@ -739,6 +740,7 @@ void reset_char(CHAR_DATA *ch)
 		case APPLY_INT:         ch->mod_stat[STAT_INT]  += mod; break;
 		case APPLY_WIS:         ch->mod_stat[STAT_WIS]  += mod; break;
 		case APPLY_CON:         ch->mod_stat[STAT_CON]  += mod; break;
+		case APPLY_LCK:         ch->mod_stat[STAT_LCK]  += mod; break;
 
 		case APPLY_SEX:         ch->sex = sh_int_clamp( (long long) ch->sex + mod ); break;
 		case APPLY_MANA:
@@ -772,6 +774,7 @@ void reset_char(CHAR_DATA *ch)
 		case APPLY_INT:         ch->mod_stat[STAT_INT]  += mod; break;
 		case APPLY_WIS:         ch->mod_stat[STAT_WIS]  += mod; break;
 		case APPLY_CON:         ch->mod_stat[STAT_CON]  += mod; break;
+		case APPLY_LCK:         ch->mod_stat[STAT_LCK]  += mod; break;
 
 		case APPLY_SEX:         ch->sex = sh_int_clamp( (long long) ch->sex + mod ); break;
 		case APPLY_MANA:
@@ -1191,7 +1194,7 @@ int get_curr_stat( CHAR_DATA *ch, int stat )
 int get_level_stat( CHAR_DATA *ch, int stat )
 {
     static const int loc_of[MAX_STATS] =
-	{ APPLY_STR, APPLY_INT, APPLY_WIS, APPLY_DEX, APPLY_CON };
+	{ APPLY_STR, APPLY_INT, APPLY_WIS, APPLY_DEX, APPLY_CON, APPLY_LCK };
     OBJ_DATA *obj;
     AFFECT_DATA *paf;
     int gear = 0;
@@ -1728,6 +1731,7 @@ void affect_modify( CHAR_DATA *ch, AFFECT_DATA *paf, bool fAdd )
     case APPLY_INT:           ch->mod_stat[STAT_INT]    += mod; break;
     case APPLY_WIS:           ch->mod_stat[STAT_WIS]    += mod; break;
     case APPLY_CON:           ch->mod_stat[STAT_CON]    += mod; break;
+    case APPLY_LCK:           ch->mod_stat[STAT_LCK]    += mod; break;
     case APPLY_SEX:
 	ch->sex = sh_int_clamp( (long long) ch->sex + mod );
 	/* An affect that wears off after the base sex was changed under
@@ -4307,6 +4311,7 @@ char *affect_loc_name( int location )
     case APPLY_INT:             return "intelligence";
     case APPLY_WIS:             return "wisdom";
     case APPLY_CON:             return "constitution";
+    case APPLY_LCK:             return "luck";
     case APPLY_SEX:             return "sex";
     case APPLY_CLASS:           return "class";
     case APPLY_LEVEL:           return "level";

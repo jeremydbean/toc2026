@@ -24,6 +24,7 @@ from live_mud import (
     create_character,
     login,
     patch_player_file,
+    pin_luck,
     place_sparring_guard,
     room_of,
     skip_reason,
@@ -45,6 +46,7 @@ def make(mud, name, **fields) -> None:
         if not client.wait_closed():
             raise AssertionError(f"{name} did not leave the world")
     patch_player_file(mud, name, **fields)
+    pin_luck(mud, name)       # neutral: a clover's +3 is then a step
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
@@ -188,13 +190,13 @@ class LuckAffectTests(unittest.TestCase):
                 login(hero, "Zlucky", PW)
                 self.assertIn("Huh?", impl.sync("fate zlucky luck 20"))
                 self.assertIn("Syntax: fate <player> luck", god.sync("fate zlucky luck soon"))
-                god.must("fate zlucky luck 20 2", "lucky: 2 points for 20 hours")
+                god.must("fate zlucky luck 20 6", "lucky: +6 luck for 20 hours")
                 # A tick can fall between the grant and the look, and takes
                 # an hour off: a slow runner read 14 of 15 (CI, 2026-11-22).
                 self.assertRegex(god.sync("fate zlucky"),
-                                 r"They are lucky: 2 points for (19|20) more hours")
+                                 r"They are lucky: \+6 luck for (19|20) more hours")
                 self.assertRegex(hero.sync("affects"),
-                                 r"Spell: 'luck' -- 2 points of luck \(at most 3\), for (19|20) more hours")
+                                 r"Spell: 'luck' -- \+6 luck \(at most \+9\), for (19|20) more hours")
 
                 # A losing spin goes again; luck never makes a play cost twice.
                 god.must("set char zlucky gold 100", "")
@@ -213,18 +215,18 @@ class LuckAffectTests(unittest.TestCase):
                 spun = hero.sync("roulette 1 17", timeout=30)
                 self.assertNotIn("Luck is with you", spun)
                 log = (mud.root / "log" / "toc.log").read_text(encoding="latin-1", errors="replace")
-                self.assertIn("Fate: Killuminati fated Zlucky luck of 2 points for 20 hours.", log)
+                self.assertIn("Fate: Killuminati fated Zlucky luck of +6 for 20 hours.", log)
                 hero.send("quit")
                 self.assertTrue(hero.wait_closed())
 
             # Offline: given, saved, and in their AFFECTS when they come back.
             with mud.connect(timeout=120) as god:
                 login(god, "Killuminati", PW)
-                god.must("fate zlucky luck 15", "lucky: 3 points for 15 hours", "waits for them")
+                god.must("fate zlucky luck 15", "lucky: +9 luck for 15 hours", "waits for them")
             with mud.connect(timeout=120) as hero:
                 login(hero, "Zlucky", PW)
                 self.assertRegex(hero.sync("affects"),
-                                 r"3 points of luck \(at most 3\), for (14|15) more hours")
+                                 r"\+9 luck \(at most \+9\), for (14|15) more hours")
 
 
 class CreatorLuckSourceTests(unittest.TestCase):
@@ -266,10 +268,15 @@ class CreatorLuckSourceTests(unittest.TestCase):
                         fight.index("holiday_kill( ch, victim );"))
 
     def test_luck_is_one_affect_read_everywhere(self) -> None:
-        holiday = (ROOT / "src" / "holiday.c").read_text(encoding="latin-1")
-        luck = holiday[holiday.index("int clover_luck( CHAR_DATA *ch )"):]
+        # Luck is the LCK stat now (2026-12-03): the old points are read
+        # from it, and the timed 'luck' affect lends it through APPLY_LCK.
+        source = (ROOT / "src" / "luck.c").read_text(encoding="latin-1")
+        luck = source[source.index("int clover_luck( CHAR_DATA *ch )"):]
         luck = luck[:luck.index("\n}\n")]
-        self.assertIn("paf->type == gsn_luck", luck)
+        self.assertIn("luck_bonus( ch ) / LUCK_PER_POINT", luck)
+        bonus = source[source.index("int luck_bonus( CHAR_DATA *ch )"):]
+        self.assertIn("get_curr_stat( who, STAT_LCK )", bonus[:bonus.index("\n}\n")])
+        self.assertIn("af.location  = APPLY_LCK;", source)
         self.assertNotIn("holiday_luck", (ROOT / "src" / "merc.h").read_text(encoding="latin-1"))
         act_obj = (ROOT / "src" / "act_obj.c").read_text(encoding="latin-1")
         for game in ("the slot machine", "the throw", "the wheel", "the old man's game"):

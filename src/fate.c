@@ -11,10 +11,10 @@
  *                                  map of its area (where a map can drop)
  * FATE <player> DISASTER <kind>    a sure strike the first time they stand
  *                                  where that kind can reach them
- * FATE <player> LUCK <hours> [<points>]
+ * FATE <player> LUCK <hours> [<amount>]
  *                                  lucky for that long: the 'luck' affect
- *                                  a four-leaf clover gives, at <points>
- *                                  (default LUCK_MAX); LUCK OFF ends it
+ *                                  a four-leaf clover gives, +<amount> LCK
+ *                                  (default LUCK_TIMED_MAX); LUCK OFF ends it
  * FATE <player> CLEAR              nothing fated (luck is left alone)
  *
  * Each is spent by the roll it replaces, in the code that makes that roll
@@ -102,15 +102,15 @@ static void fate_show( CHAR_DATA *ch, CHAR_DATA *victim )
         send_to_char( buf, ch );
         any = true;
     }
-    if ( clover_luck( victim ) > 0 )
+    if ( luck_timed( victim ) > 0 )
     {
         AFFECT_DATA *paf;
 
         for ( paf = victim->affected; paf != NULL; paf = paf->next )
             if ( paf->type == gsn_luck )
             {
-                snprintf( buf, sizeof(buf), "  They are lucky: %d point%s for %d more hour%s.\n\r",
-                          paf->modifier, paf->modifier == 1 ? "" : "s",
+                snprintf( buf, sizeof(buf), "  They are lucky: %+d luck for %d more hour%s.\n\r",
+                          paf->modifier,
                           paf->duration, paf->duration == 1 ? "" : "s" );
                 send_to_char( buf, ch );
                 any = true;
@@ -294,7 +294,7 @@ void do_fate( CHAR_DATA *ch, char *argument )
     {
         char hours_arg[MAX_INPUT_LENGTH];
         char points_arg[MAX_INPUT_LENGTH];
-        int hours = 0, points = LUCK_MAX;
+        int hours = 0, points = LUCK_TIMED_MAX;
 
         argument = one_argument( argument, hours_arg );
         one_argument( argument, points_arg );
@@ -306,11 +306,11 @@ void do_fate( CHAR_DATA *ch, char *argument )
             send_to_char( buf, ch );
         }
         else if ( !parse_int( hours_arg, 1, LUCK_MAX_HOURS, &hours )
-             ||   ( points_arg[0] != '\0' && !parse_int( points_arg, 1, LUCK_MAX, &points ) ) )
+             ||   ( points_arg[0] != '\0' && !parse_int( points_arg, 1, LUCK_TIMED_MAX, &points ) ) )
         {
-            snprintf( buf, sizeof(buf), "Syntax: fate <player> luck <hours 1-%d> [<points 1-%d>] | luck off\n\r"
+            snprintf( buf, sizeof(buf), "Syntax: fate <player> luck <hours 1-%d> [<luck 1-%d>] | luck off\n\r"
                       "An hour is a tick, about a minute of play; it counts down only while they play.\n\r",
-                      LUCK_MAX_HOURS, LUCK_MAX );
+                      LUCK_MAX_HOURS, LUCK_TIMED_MAX );
             send_to_char( buf, ch );
             if ( loaded )
                 extract_char( victim, true );
@@ -319,11 +319,10 @@ void do_fate( CHAR_DATA *ch, char *argument )
         else
         {
             luck_grant( victim, points, hours, false );
-            snprintf( buf, sizeof(buf), "luck of %d point%s for %d hours", points,
-                      points == 1 ? "" : "s", hours );
+            snprintf( buf, sizeof(buf), "luck of %+d for %d hours", points, hours );
             fate_note( ch, victim, buf );
-            snprintf( buf, sizeof(buf), "%s is lucky: %d point%s for %d hours (AFFECTS shows it to them).\n\r",
-                      victim->name, points, points == 1 ? "" : "s", hours );
+            snprintf( buf, sizeof(buf), "%s is lucky: %+d luck for %d hours (AFFECTS shows it to them).\n\r",
+                      victim->name, points, hours );
             send_to_char( buf, ch );
         }
     }

@@ -1346,7 +1346,7 @@ static const struct build_flag apply_names[] =
     { "save_para",    APPLY_SAVING_PARA   }, { "save_rod",     APPLY_SAVING_ROD   },
     { "save_petri",   APPLY_SAVING_PETRI  }, { "save_breath",  APPLY_SAVING_BREATH },
     { "age",          APPLY_AGE           }, { "weight",       APPLY_WEIGHT       },
-    { "height",       APPLY_HEIGHT        },
+    { "height",       APPLY_HEIGHT        }, { "luck",         APPLY_LCK          },
     { NULL, 0 }
 };
 

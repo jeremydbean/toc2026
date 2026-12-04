@@ -4213,6 +4213,13 @@ static bool train_once( CHAR_DATA *ch, char *argument )
 	pOutput     = "constitution";
     }
 
+    else if ( !str_cmp( argument, "lck" ) || !str_cmp( argument, "luck" ) )
+    {
+	/* A session a point, like every stat. */
+	stat	    = STAT_LCK;
+	pOutput     = "luck";
+    }
+
     else if ( !str_cmp(argument, "hp" ) )
 	cost = 1;
 
@@ -4232,6 +4239,8 @@ static bool train_once( CHAR_DATA *ch, char *argument )
             toc_strlcat( buf, " dex", sizeof(buf) );
         if ( ch->perm_stat[STAT_CON] < get_max_train(ch,STAT_CON))
             toc_strlcat( buf, " con", sizeof(buf) );
+        if ( ch->perm_stat[STAT_LCK] < get_max_train(ch,STAT_LCK))
+            toc_strlcat( buf, " lck", sizeof(buf) );
         toc_strlcat( buf, " hp mana", sizeof(buf));
 
         if ( buf[strlen(buf)-1] != ':' )

@@ -1825,6 +1825,10 @@ void do_score( CHAR_DATA *ch, char *argument )
     tbox_cell( box, "Con:", "%d (%d)", ch->perm_stat[STAT_CON], get_curr_stat(ch,STAT_CON) );
     tbox_cell( box, "", "%s", "" );
     tbox_cell( box, "", "%s", "" );
+    tbox_row( box );
+    tbox_cell( box, "Lck:", "%d (%d)", ch->perm_stat[STAT_LCK], get_curr_stat(ch,STAT_LCK) );
+    tbox_cell( box, "", "%s", "" );
+    tbox_cell( box, "", "%s", "" );
 
     /* The bank and what interest has earned, each a row of its own: all
        four denominations, and a running total, since interest lands while
@@ -1992,7 +1996,7 @@ void do_attribute( CHAR_DATA *ch, char *argument )
     char buf[MAX_STRING_LENGTH];
 
     snprintf(buf, sizeof(buf),
-	"Str: %d(%d)  Int: %d(%d)  Wis: %d(%d)  Dex: %d(%d)  Con: %d(%d)\n\r",
+	"Str: %d(%d)  Int: %d(%d)  Wis: %d(%d)  Dex: %d(%d)  Con: %d(%d)  Lck: %d(%d)\n\r",
 	    ch->perm_stat[STAT_STR],
 	    get_curr_stat(ch,STAT_STR),
 	    ch->perm_stat[STAT_INT],
@@ -2002,7 +2006,9 @@ void do_attribute( CHAR_DATA *ch, char *argument )
 	    ch->perm_stat[STAT_DEX],
 	    get_curr_stat(ch,STAT_DEX),
 	    ch->perm_stat[STAT_CON],
-	    get_curr_stat(ch,STAT_CON) );
+	    get_curr_stat(ch,STAT_CON),
+	    ch->perm_stat[STAT_LCK],
+	    get_curr_stat(ch,STAT_LCK) );
 	send_to_char( buf, ch);
 
     return;
@@ -2116,12 +2122,12 @@ void do_affect( CHAR_DATA *ch, char *argument)
 		{
 			if ( paf->duration == -1 )
 				snprintf( buf, sizeof(buf),
-				    "Spell: 'luck' -- %d point%s of luck (at most %d), for good.\n\r",
-				    paf->modifier, paf->modifier == 1 ? "" : "s", LUCK_MAX );
+				    "Spell: 'luck' -- %+d luck (at most %+d), for good.\n\r",
+				    paf->modifier, LUCK_TIMED_MAX );
 			else
 				snprintf( buf, sizeof(buf),
-				    "Spell: 'luck' -- %d point%s of luck (at most %d), for %d more hour%s.\n\r",
-				    paf->modifier, paf->modifier == 1 ? "" : "s", LUCK_MAX,
+				    "Spell: 'luck' -- %+d luck (at most %+d), for %d more hour%s.\n\r",
+				    paf->modifier, LUCK_TIMED_MAX,
 				    paf->duration, paf->duration == 1 ? "" : "s" );
 			send_to_char( buf, ch );
 			continue;
@@ -5901,7 +5907,11 @@ void do_remort( CHAR_DATA *ch, char *arg)
    old_level    = ch->level;   /* the life being left behind, for the bag name */
    ch->level    = 3;
    ch->pcdata->points = sh_int_clamp( ch->pcdata->points + 2500 );
-   for (i=0;i<MAX_STATS;i++) ch->perm_stat[i] = 13;
+   /* Every stat but luck starts the new life at 13; luck is the
+      character's, not the life's, and is kept (2026-12-03). */
+   for (i=0;i<MAX_STATS;i++)
+      if ( i != STAT_LCK )
+         ch->perm_stat[i] = 13;
    ch->pcdata->num_remorts += 1;
    free_string(ch->pcdata->list_remorts);
    ch->pcdata->list_remorts = str_dup(saveclass);

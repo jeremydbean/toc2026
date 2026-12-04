@@ -570,6 +570,7 @@ static void gear_apply_affect( GEAR_LOADOUT *loadout, AFFECT_DATA *paf,
     case APPLY_INT:     loadout->raw_stat[STAT_INT] += modifier; break;
     case APPLY_WIS:     loadout->raw_stat[STAT_WIS] += modifier; break;
     case APPLY_CON:     loadout->raw_stat[STAT_CON] += modifier; break;
+    case APPLY_LCK:     loadout->raw_stat[STAT_LCK] += modifier; break;
     case APPLY_MANA:    loadout->max_mana += modifier; break;
     case APPLY_HIT:     loadout->max_hit += modifier; break;
     case APPLY_MOVE:    loadout->max_move += modifier; break;
@@ -1343,7 +1344,7 @@ static void gear_send_changes( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
                                const GEAR_RESULT *a, const GEAR_RESULT *b )
 {
     static const char *stat_names[MAX_STATS] = {
-        "STR", "INT", "WIS", "DEX", "CON"
+        "STR", "INT", "WIS", "DEX", "CON", "LCK"
     };
     char line[MAX_STRING_LENGTH];
     char part[64];

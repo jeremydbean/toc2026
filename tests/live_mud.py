@@ -931,6 +931,25 @@ def patch_player_file(mud: "LiveMud", name: str, **fields: object) -> None:
     path.write_text("\n".join(lines), encoding="latin-1", newline="")
 
 
+def pin_luck(mud: "LiveMud", name: str, luck: int = 10) -> None:
+    """Set a saved character's luck (LCK, the sixth number on Attr).
+
+    A new character's luck is rolled at random, 3 to 10 (src/luck.c); a test
+    that counts on what a clover or FATE ... LUCK adds pins it first. 10 is
+    neutral: what a character made before luck was a stat holds.
+    """
+    path = mud.player_dir / name
+    lines = path.read_text(encoding="latin-1").split("\n")
+    for i, line in enumerate(lines):
+        parts = line.split()
+        if parts and parts[0] == "Attr":
+            lines[i] = " ".join(["Attr"] + parts[1:6] + [str(luck)])
+            break
+    else:
+        raise AssertionError("no Attr line for " + name)
+    path.write_text("\n".join(lines), encoding="latin-1", newline="")
+
+
 def default_pools(level: int) -> tuple[int, int, int]:
     """Hit points, mana and movement typical of a character at `level`:
     a fresh character's 20/100/100 plus about what a level gives

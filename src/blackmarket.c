@@ -347,7 +347,7 @@ static double bm_gear_score( OBJ_INDEX_DATA *pObj )
         case APPLY_DAMROLL: score += 3.0 * paf->modifier; break;
         case APPLY_HITROLL: score += 2.0 * paf->modifier; break;
         case APPLY_STR: case APPLY_DEX: case APPLY_INT:
-        case APPLY_WIS: case APPLY_CON:
+        case APPLY_WIS: case APPLY_CON: case APPLY_LCK:
                             score += 2.0 * paf->modifier; break;
         case APPLY_HIT:     score += paf->modifier / 5.0; break;
         case APPLY_MANA:    score += paf->modifier / 10.0; break;

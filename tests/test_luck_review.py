@@ -20,7 +20,7 @@ from __future__ import annotations
 import re
 import unittest
 
-from live_mud import LiveMud, create_character, login, patch_player_file, skip_reason
+from live_mud import pin_luck, LiveMud, create_character, login, patch_player_file, skip_reason
 
 SKIP = skip_reason()
 PW = "Zluckpass1"
@@ -37,6 +37,7 @@ def make(mud, name, **fields) -> None:
         client.send("quit")
         assert client.wait_closed(), name
     patch_player_file(mud, name, **fields)
+    pin_luck(mud, name)       # neutral: a clover's +3 is then a step
 
 
 def give_clover(god, hero_name: str) -> None:
@@ -55,7 +56,7 @@ class LuckReviewTests(unittest.TestCase):
             make(mud, "Zgambler", Levl=30, Room=QUESTMASTER, QuestGmbl=10)
             with mud.connect(timeout=120) as god:
                 login(god, "Killuminati", PW)
-                god.must("fate zgambler luck 50 3", "lucky: 3 points")
+                god.must("fate zgambler luck 50 9", "lucky: +9 luck")
                 with mud.connect(timeout=120) as hero:
                     login(hero, "Zgambler", PW)
                     offer = hero.sync("aquest gamble")
@@ -96,16 +97,16 @@ class LuckReviewTests(unittest.TestCase):
                     login(hero, "Zclover", PW)
                     # A creator's hundred hours at one point; a clover adds a
                     # point and leaves the hundred.
-                    god.must("fate zclover luck 100 1", "lucky: 1 point for 100 hours")
+                    god.must("fate zclover luck 100 1", "lucky: +1 luck for 100 hours")
                     give_clover(god, "zclover")
                     said = hero.sync("eat clover")
-                    self.assertRegex(said, r"You have 2 points of luck \(at most 3\) for the next (99|100) hours")
+                    self.assertRegex(said, r"Your luck is \+4 \(at most \+9\) for the next (99|100) hours")
                     give_clover(god, "zclover")
                     hero.sync("eat clover")
                     give_clover(god, "zclover")
                     hero.sync("eat clover")                       # past the cap
                     self.assertRegex(hero.sync("affects"),
-                                     r"3 points of luck \(at most 3\), for (99|100) more hours")
+                                     r"\+9 luck \(at most \+9\), for (99|100) more hours")
                     hero.send("quit")
                     self.assertTrue(hero.wait_closed())
 
@@ -116,17 +117,17 @@ class LuckReviewTests(unittest.TestCase):
                     login(hero, "Zclover", PW)
                     # Saved and back: the same luck.
                     self.assertRegex(hero.sync("affects"),
-                                     r"3 points of luck \(at most 3\), for (9[89]|100) more hours")
+                                     r"\+9 luck \(at most \+9\), for (9[89]|100) more hours")
                     # A shorter time is raised to a clover's thirty.
-                    god.must("fate zclover luck 5 1", "lucky: 1 point for 5 hours")
+                    god.must("fate zclover luck 5 1", "lucky: +1 luck for 5 hours")
                     give_clover(god, "zclover")
-                    self.assertIn("2 points of luck (at most 3) for the next 30 hours",
+                    self.assertIn("Your luck is +4 (at most +9) for the next 30 hours",
                                   hero.sync("eat clover"))
                     god.must("fate zclover luck off", "luck is ended")
                     self.assertNotIn("'luck'", hero.sync("affects"))
 
                     # One hour runs out within two ticks, and says so.
-                    god.must("fate zclover luck 1 1", "lucky: 1 point for 1 hours")
+                    god.must("fate zclover luck 1 1", "lucky: +1 luck for 1 hours")
                     hero.expect("Your luck runs out.", timeout=200)
                     self.assertNotIn("'luck'", hero.sync("affects"))
 
@@ -178,7 +179,7 @@ class LuckReviewTests(unittest.TestCase):
                 self.assertNotIn("pot of gold", seen)
 
                 # Lucky: the pet's kill spills its master's pot of gold.
-                god.must("fate zpetmaster luck 30 3", "lucky: 3 points")
+                god.must("fate zpetmaster luck 30 9", "lucky: +9 luck")
                 rabbit()
                 mark = len(hero.transcript)
                 hero.sync("order sparring kill rabbit")

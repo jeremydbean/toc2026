@@ -568,20 +568,17 @@ void holiday_eaten( CHAR_DATA *ch, int vnum )
     case OBJ_VNUM_FOUR_LEAF_CLOVER:
         if ( IS_NPC(ch) )
             return;
-        /* A point of luck, to LUCK_MAX, and the time set afresh: a clover
-           eaten at the most luck there is still renews it. */
-        luck_grant( ch, 1, CLOVER_LUCK_HOURS, true );
+        /* CLOVER_LUCK_STAT more LCK, to LUCK_TIMED_MAX, and the time set
+           afresh: a clover eaten at the most there is still renews it. */
+        luck_grant( ch, CLOVER_LUCK_STAT, CLOVER_LUCK_HOURS, true );
         snprintf( buf, sizeof(buf),
                   "{0AA warm, green luck settles over you.{00\n\r"
-                  "You have %d point%s of luck (at most %d) for the next %d hours: AFFECTS "
-                  "shows it.\n\r"
-                  "While it lasts, luck leans your way: pots of gold and rare drops from "
-                  "your kills,\n\r"
-                  "rush quests, the quest gamble and the casino, Herbie, fatalities, "
-                  "Farslay, recalls\n\r"
-                  "and disasters.  HELP LUCK says how.\n\r",
-                  clover_luck( ch ), clover_luck( ch ) == 1 ? "" : "s", LUCK_MAX,
-                  luck_hours( ch ) );
+                  "Your luck is %+d (at most %+d) for the next %d hours: SCORE and AFFECTS "
+                  "show it.\n\r"
+                  "Luck leans things your way: drops and rare finds, the quest gamble and "
+                  "the casino,\n\r"
+                  "traps, curses, recalls and disasters.  HELP LUCK says how.\n\r",
+                  luck_timed( ch ), LUCK_TIMED_MAX, luck_hours( ch ) );
         send_to_char( buf, ch );
         return;
 
@@ -718,113 +715,6 @@ bool holiday_dropped( CHAR_DATA *ch, OBJ_DATA *obj )
             continue;
         send_to_char( buf, who );
     }
-    return true;
-}
-
-/* Luck, as the dice read it: the points of the 'luck' affect a player
-   holds (one to LUCK_MAX), or their master's for a charmed pet or servant;
-   0 for anybody else. While it lasts it bends rare rolls their way (owner,
-   2026-11-17 and 2026-11-20): a map in a kill's corpse (maps.c), a pot of
-   gold from a kill (holiday_kill), the treasure goblin's and the black
-   dragon's rarities, the questmaster's rush and emergency contracts
-   (quest.c), a second chance at a losing quest gamble, casino play or
-   Hyrule coin sign (luck_second_chance), Herbie's visit (special.c), a
-   backstab's fatality and the Farslay rite (the victim's luck pushing
-   back), the recall misfire (act_move.c) and a disaster's blow
-   (disaster.c). The steps are in merc.h. Nothing spends it: it lasts its
-   time. */
-int clover_luck( CHAR_DATA *ch )
-{
-    AFFECT_DATA *paf;
-
-    if ( ch != NULL && IS_NPC(ch) && ch->master != NULL && IS_AFFECTED(ch, AFF_CHARM) )
-        ch = ch->master;
-    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || gsn_luck <= 0 )
-        return 0;
-    for ( paf = ch->affected; paf != NULL; paf = paf->next )
-        if ( paf->type == gsn_luck )
-            return URANGE( 0, paf->modifier, LUCK_MAX );
-    return 0;
-}
-
-/* Gives luck: `points` more (add) or exactly `points`, held to 1 to
-   LUCK_MAX, for `hours` from now (held to LUCK_MAX_HOURS). Adding never
-   shortens what is held: a clover's 30 hours on top of a creator's longer
-   grant leaves the longer time (review, 2026-11-20); setting (FATE ...
-   LUCK) is exact. A spell's affect, with no location: it changes no stat,
-   ticks down in char_update and is saved with the character. */
-void luck_grant( CHAR_DATA *ch, int points, int hours, bool add )
-{
-    AFFECT_DATA *paf;
-    AFFECT_DATA af;
-
-    if ( ch == NULL || IS_NPC(ch) || gsn_luck <= 0 )
-        return;
-    hours = URANGE( 1, hours, LUCK_MAX_HOURS );
-    for ( paf = ch->affected; paf != NULL; paf = paf->next )
-        if ( paf->type == gsn_luck )
-        {
-            paf->modifier = URANGE( 1, ( add ? paf->modifier : 0 ) + points, LUCK_MAX );
-            if ( !add || paf->duration < hours )
-                paf->duration = (sh_int) hours;
-            return;
-        }
-    memset( &af, 0, sizeof(af) );
-    af.type      = gsn_luck;
-    af.level     = (sh_int) UMIN( ch->level, MAX_LEVEL );
-    af.duration  = (sh_int) hours;
-    af.location  = APPLY_NONE;
-    af.modifier  = URANGE( 1, points, LUCK_MAX );
-    af.bitvector = 0;
-    affect_to_char( ch, &af );
-}
-
-/* The hours of luck left, or 0. */
-int luck_hours( CHAR_DATA *ch )
-{
-    AFFECT_DATA *paf;
-
-    if ( ch == NULL || gsn_luck <= 0 )
-        return 0;
-    for ( paf = ch->affected; paf != NULL; paf = paf->next )
-        if ( paf->type == gsn_luck )
-            return paf->duration;
-    return 0;
-}
-
-void luck_remove( CHAR_DATA *ch )
-{
-    if ( ch != NULL && gsn_luck > 0 )
-        affect_strip( ch, gsn_luck );
-}
-
-/* A luck roll of `step` percent a point. TOC_LUCK_ROLLS=always (tests
-   only) makes every one land while there is any luck. */
-bool luck_roll( CHAR_DATA *ch, int step )
-{
-    int luck = clover_luck( ch );
-    const char *always;
-
-    if ( luck <= 0 )
-        return false;
-    always = getenv( "TOC_LUCK_ROLLS" );
-    if ( always != NULL && !strcmp( always, "always" ) )
-        return true;
-    return number_percent() <= step * luck;
-}
-
-/* A losing roll -- the quest gamble, a casino play, the old man's coin
-   sign -- is played once more, LUCK_RETRY_STEP percent a point (owner,
-   2026-11-20: "it's fine to let a player profit ... a rare effect"). The
-   player is told; `what` names what goes again. */
-bool luck_second_chance( CHAR_DATA *ch, const char *what )
-{
-    char buf[MAX_STRING_LENGTH];
-
-    if ( !luck_roll( ch, LUCK_RETRY_STEP ) )
-        return false;
-    snprintf( buf, sizeof(buf), "{0ALuck is with you: %s goes again!{00\n\r", what );
-    send_to_char( buf, ch );
     return true;
 }
 

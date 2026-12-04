@@ -461,7 +461,7 @@ const   struct  pc_race_type    pc_race_table   []      =
     { "null race", "", 0,
     { 100, 100, 100, 100, 100, 100 },
     { 100, 100, 100, 100, 100, 100 },
-      { "" }, { 13, 13, 13, 13, 13 }, { 18, 18, 18, 18, 18 }, 0 },
+      { "" }, { 13, 13, 13, 13, 13, 10 }, { 18, 18, 18, 18, 18, 18 }, 0 },
 
 /*
     {
@@ -470,6 +470,10 @@ const   struct  pc_race_type    pc_race_table   []      =
 	{ additional xp for guild/race }
 	{ bonus skills },
 	{ base stats },         { max stats },          size
+	The sixth stat is luck (LCK): new characters roll it at random
+	(LUCK_ROLL_MIN to LUCK_ROLL_MAX), so its base here is only the
+	neutral value; its max is what TRAIN reaches. Hobbits are the lucky
+	folk (owner, 2026-12-03).
     },
 */
 
@@ -478,7 +482,7 @@ const   struct  pc_race_type    pc_race_table   []      =
 	{ 0, 0, 0, 0, 75, 0 },
 	{ 0, 0, 0, 0, 75, 0 },
 	{ "" },
-	{ 13, 13, 13, 13, 13 }, { 18, 18, 18, 18, 18 }, SIZE_MEDIUM
+	{ 13, 13, 13, 13, 13, 10 }, { 18, 18, 18, 18, 18, 18 }, SIZE_MEDIUM
     },
 
     {                                 /*5*/
@@ -486,7 +490,7 @@ const   struct  pc_race_type    pc_race_table   []      =
 	{ 100, 125, 150, 200, 0, 150 },
 	{ 100, 125, 150, 200, 0, 150 },
 	{ "sneak" },
-	{ 12, 15, 13, 14, 11 }, { 17, 19, 18, 18, 18 }, SIZE_MEDIUM
+	{ 12, 15, 13, 14, 11, 10 }, { 17, 19, 18, 18, 18, 18 }, SIZE_MEDIUM
     },
 
     {                                 /*8*/
@@ -494,7 +498,7 @@ const   struct  pc_race_type    pc_race_table   []      =
 	{ 200, 150, 150, 125, 150, 0 },
 	{ 200, 150, 150, 125, 150, 0 },
 	{ "bash" },  /* berserk */
-	{ 14, 13, 12, 12, 15 }, { 20, 16, 18, 16, 19 }, SIZE_MEDIUM
+	{ 14, 13, 12, 12, 15, 10 }, { 20, 16, 18, 16, 19, 18 }, SIZE_MEDIUM
     },
 
     {                                  /*3*/
@@ -502,7 +506,7 @@ const   struct  pc_race_type    pc_race_table   []      =
 	{ 200, 150, 125, 150, 0, 0 },
 	{ 200, 150, 125, 150, 0, 0 },
 	{ "hide" },
-	{ 10, 13, 14, 16, 12 }, { 16, 18, 18, 19, 17 }, SIZE_SMALL
+	{ 10, 13, 14, 16, 12, 10 }, { 16, 18, 18, 19, 17, 20 }, SIZE_SMALL
     },
 
     {
@@ -510,7 +514,7 @@ const   struct  pc_race_type    pc_race_table   []      =
 	{ 200, 150, 250, 200, 0, 0 },
 	{ 200, 150, 250, 200, 0, 0 },
 	{ "" },
-	{ 14, 12, 12, 13, 13 }, { 17, 18, 18, 17, 18 }, SIZE_MEDIUM
+	{ 14, 12, 12, 13, 13, 10 }, { 17, 18, 18, 17, 18, 18 }, SIZE_MEDIUM
     }
 };
 

@@ -1213,6 +1213,7 @@ Used with `A` sections; format: `A\n<type> <value>`
 | 23 | APPLY_SAVING_BREATH | Modifies saving throw vs breath (**use sparingly**) |
 | 24 | APPLY_SAVING_SPELL | Modifies saving throw vs spell (**use sparingly**) |
 | 25 | APPLY_IMMUNITY | Grants immunity to a damage type |
+| 26 | APPLY_LCK | Modifies luck (LCK), the sixth stat. Keep it small: +1 or +2 on a piece is a real gift (the Valhalla clovers are +1 and +2); see `src/luck.c` for what luck does |
 
 **Balance rule:** For every bonus there should be a roughly equal penalty. Objects with strong stats (+5 damroll, +5 hitroll) will be carefully scrutinized by the IMP.
 

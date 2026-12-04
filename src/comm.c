@@ -4141,6 +4141,9 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	/* initialize stats */
 	for (i = 0; i < MAX_STATS; i++)
 	    ch->perm_stat[i] = pc_race_table[race].stats[i];
+	/* Luck is no race's: low, and nothing but chance (owner,
+	   2026-12-03). */
+	ch->perm_stat[STAT_LCK] = (sh_int) luck_creation_roll();
         ch->affected_by |= (int)race_table[race].aff;
 	ch->imm_flags	= ch->imm_flags|race_table[race].imm;
 	ch->res_flags	= ch->res_flags|race_table[race].res;

@@ -47,6 +47,30 @@ extern const WERE_FORM were_types[];
    objects after it land in the stash rather than in inventory. A
    file-static beside rgObjNest, which works the same way. */
 static bool fread_to_stash = false;
+
+/* An Attr or AMod line: up to MAX_STATS numbers, as many as the line has.
+   A file from before luck (2026-12-03) has five; reading a sixth with
+   fread_number would eat the next line's key. Returns how many were read. */
+static int fread_stat_line( FILE *fp, int *out )
+{
+    int n, c;
+
+    for ( n = 0; n < MAX_STATS; n++ )
+    {
+        do
+            c = getc( fp );
+        while ( c == ' ' || c == '\t' );
+        if ( c == EOF || c == '\n' || c == '\r' )
+        {
+            if ( c != EOF )
+                ungetc( c, fp );
+            break;
+        }
+        ungetc( c, fp );
+        out[n] = fread_number( fp );
+    }
+    return n;
+}
 /* Set while a corpse is written, so fwrite_obj leaves nothing out. */
 static bool fwrite_obj_everything = false;
 static	OBJ_DATA *	rgObjNest	[MAX_NEST];
@@ -1605,19 +1629,21 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	fprintf( fp, "Wimp  %d\n",	ch->wimpy	);
     if ( ch->pcdata != NULL && ch->pcdata->afk_escape != 0 )
 	fprintf( fp, "WimpAfk %d\n", ch->pcdata->afk_escape );
-    fprintf( fp, "Attr %d %d %d %d %d\n",
+    fprintf( fp, "Attr %d %d %d %d %d %d\n",
 	ch->perm_stat[STAT_STR],
 	ch->perm_stat[STAT_INT],
 	ch->perm_stat[STAT_WIS],
 	ch->perm_stat[STAT_DEX],
-	ch->perm_stat[STAT_CON] );
+	ch->perm_stat[STAT_CON],
+	ch->perm_stat[STAT_LCK] );
 
-    fprintf (fp, "AMod %d %d %d %d %d\n",
+    fprintf (fp, "AMod %d %d %d %d %d %d\n",
 	ch->mod_stat[STAT_STR],
 	ch->mod_stat[STAT_INT],
 	ch->mod_stat[STAT_WIS],
 	ch->mod_stat[STAT_DEX],
-	ch->mod_stat[STAT_CON] );
+	ch->mod_stat[STAT_CON],
+	ch->mod_stat[STAT_LCK] );
 
     if ( IS_NPC(ch) )
     {
@@ -1861,10 +1887,10 @@ void fwrite_pet( CHAR_DATA *pet, FILE *fp)
 	fprintf(fp, "Dam  %d\n", pet->damroll);
     fprintf(fp, "ACs  %d %d %d %d\n",
 	pet->armor[0],pet->armor[1],pet->armor[2],pet->armor[3]);
-    fprintf(fp, "Attr %d %d %d %d %d\n",
+    fprintf(fp, "Attr %d %d %d %d %d %d\n",
 	pet->perm_stat[STAT_STR], pet->perm_stat[STAT_INT],
 	pet->perm_stat[STAT_WIS], pet->perm_stat[STAT_DEX],
-	pet->perm_stat[STAT_CON]);
+	pet->perm_stat[STAT_CON], pet->perm_stat[STAT_LCK]);
     {
 	/* Less what a round affect lends (a hamstring's DEX): the affect is
 	   not saved, and a pet's stat bonuses are read back as written, with
@@ -1884,11 +1910,12 @@ void fwrite_pet( CHAR_DATA *pet, FILE *fp)
 	    case APPLY_WIS: amod[STAT_WIS] -= paf->modifier; break;
 	    case APPLY_DEX: amod[STAT_DEX] -= paf->modifier; break;
 	    case APPLY_CON: amod[STAT_CON] -= paf->modifier; break;
+	    case APPLY_LCK: amod[STAT_LCK] -= paf->modifier; break;
 	    }
 	}
-	fprintf(fp, "AMod %d %d %d %d %d\n",
+	fprintf(fp, "AMod %d %d %d %d %d %d\n",
 	    amod[STAT_STR], amod[STAT_INT], amod[STAT_WIS], amod[STAT_DEX],
-	    amod[STAT_CON]);
+	    amod[STAT_CON], amod[STAT_LCK]);
     }
 
     for ( paf = pet->affected; paf != NULL; paf = paf->next )
@@ -3149,6 +3176,8 @@ bool load_char_obj( DESCRIPTOR_DATA *d, char *name )
     ch->pcdata->num_remorts             = 0;
     for (stat =0; stat < MAX_STATS; stat++)
 	ch->perm_stat[stat]		= 13;
+    /* Luck came later (2026-12-03): a file without it loads neutral. */
+    ch->perm_stat[STAT_LCK]		= LUCK_NEUTRAL;
     ch->pcdata->perm_hit		= 0;
     ch->pcdata->perm_mana		= 0;
     ch->pcdata->perm_move		= 0;
@@ -4709,6 +4738,7 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 		paf->location	= (sh_int)(fread_number( fp ));
 		paf->bitvector	= fread_number( fp );
 		paf->bitvector2 = fread_number( fp );
+		luck_affect_upgrade( paf );
 		fMatch = true;
 		break;
 	    }
@@ -4745,19 +4775,23 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 
 	    if ( !str_cmp( word, "AttrMod"  ) || !str_cmp(word,"AMod"))
 	    {
-		int stat;
-		for (stat = 0; stat < MAX_STATS; stat ++)
-		   ch->mod_stat[stat] = fread_number(fp);
+		int amod[MAX_STATS], stat, n;
+		n = fread_stat_line( fp, amod );
+		for (stat = 0; stat < n; stat ++)
+		   ch->mod_stat[stat] = amod[stat];
 		fMatch = true;
 		break;
 	    }
 
 	    if ( !str_cmp( word, "AttrPerm" ) || !str_cmp(word,"Attr"))
 	    {
-		int stat;
+		int attr[MAX_STATS], stat, n;
 
-		for (stat = 0; stat < MAX_STATS; stat++)
-		    ch->perm_stat[stat] = (sh_int)(fread_number(fp));
+		/* A file from before luck has five: LCK keeps LUCK_NEUTRAL,
+		   set where the character was made ready to load. */
+		n = fread_stat_line( fp, attr );
+		for (stat = 0; stat < n; stat++)
+		    ch->perm_stat[stat] = (sh_int)(attr[stat]);
 		fMatch = true;
 		break;
 	    }
@@ -5680,20 +5714,22 @@ void fread_pet( CHAR_DATA *ch, FILE *fp )
 
     	    if (!str_cmp(word,"AMod"))
     	    {
-    	     	int stat;
+    	     	int amod[MAX_STATS], stat, n;
 
-    	     	for (stat = 0; stat < MAX_STATS; stat++)
-                    pet->mod_stat[stat] = fread_number(fp);
+    	     	n = fread_stat_line( fp, amod );
+    	     	for (stat = 0; stat < n; stat++)
+                    pet->mod_stat[stat] = amod[stat];
     	     	fMatch = true;
     	     	break;
     	    }
 
     	    if (!str_cmp(word,"Attr"))
     	    {
-    	         int stat;
+    	         int attr[MAX_STATS], stat, n;
 
-    	         for (stat = 0; stat < MAX_STATS; stat++)
-    	             pet->perm_stat[stat] = (sh_int)(fread_number(fp));
+    	         n = fread_stat_line( fp, attr );
+    	         for (stat = 0; stat < n; stat++)
+    	             pet->perm_stat[stat] = (sh_int)(attr[stat]);
     	         fMatch = true;
 		 break;
     	    }
