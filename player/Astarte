@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796352122
+LogO 1796352170
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,12 +48,12 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 662935
+Plyd 662983
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 467 31 51
-MeleeRatio 1574 31
+SkillDamage 342 34 51
+MeleeRatio 1525 34
 Scro 22
 Room 39800
 Dungeon 4 1796351329 20790 50 0
@@ -61,7 +61,7 @@ DRenown 4 4 0 20790 4 0 0 0 0 20791 2970 0 4 1 0 1 5 0 6 1 0 1 20 1 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 171
+NewCopp 177
 NewSilv 300067
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 61
+AchKills 67
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796352122
+LastOut  1796352170
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796339037
@@ -127,7 +127,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 140
 QuestStrk 2
-Exp  117003
+Exp  117202
 Act  132312
 AfBy 512
 Comm 24576
@@ -1122,6 +1122,21 @@ ExDe fine buckler common provenance~ a Fine buckler, item level 51.
 Quality: common; made for a necromancer.
 Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796350695000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
