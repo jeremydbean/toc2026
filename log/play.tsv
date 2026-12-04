@@ -59951,3 +59951,14 @@
 1796350167	laid	-	0	0	-	865	component	73	a roper's tentacle	18019	icekeep.are	scatter
 1796350168	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	look		A miners' shrine //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.  A cairn of pale stone	-	+
 1796350172	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	look	in cor	Corpse of a goblin captain contains: //      Nothing.	-	-
+1796350175	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	get	stone	You can't take that.	-	-
+1796350179	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	look	shrine	A waist-high block of pale stone, its top worn hollow by many hands.  A // faint light rises from it.  DUNGEON SHRINE asks its blessing, once.	-	-
+1796350184	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1796350186	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	affect		You are affected by: // Spell: 'bless' modifies damage roll by 4 for 10 hours. // Spell: 'bless' modifies hit roll by 7 for 10 hours.	-	-
+1796350189	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	dungeon	shrine	The shrine is dark: its blessing is spent.	-	-
+1796350190	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the North. // An iron golem                      -to the far North.	-	-
+1796350194	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	north		A cramped side passage //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1796350194	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	bs	iron	Your backstab does UNSPEAKABLE things to An iron golem! [-1747] // Your backstab does UNSPEAKABLE things to An iron golem! [-2259]	-	-
+1796350195	coin	Astarte	51	40002	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626842
+1796350205	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	look	in cor	Corpse of An iron golem contains: //      Nothing.	-	-
+1796350205	cmd	Astarte	51	40002	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the North.	-	-
