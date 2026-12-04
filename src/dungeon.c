@@ -4849,6 +4849,7 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
             if ( !dungeon_tier_parse( ch, argument, &tier ) || dungeon_hold_refuses( ch ) )
                 return;
             dungeon_start( ch, false, 0, true, tier );
+            dungeon_hold_release();     /* journalled: the deployer may count */
             return;
         }
         if ( word[0] != '\0' && str_cmp( word, "hard" ) && str_cmp( word, "normal" ) )
@@ -4860,6 +4861,7 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
         if ( dungeon_hold_refuses( ch ) )     /* deploy hold (dungeon_hold.c) */
             return;
         dungeon_start( ch, false, 0, !str_cmp( word, "hard" ), 0 );
+        dungeon_hold_release();         /* journalled: the deployer may count */
         return;
     }
     if ( !str_cmp( arg, "join" ) )
@@ -4872,6 +4874,7 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
         if ( dungeon_hold_refuses( ch ) )     /* deploy hold (dungeon_hold.c) */
             return;
         dungeon_join( ch, argument );
+        dungeon_hold_release();         /* journalled: the deployer may count */
         return;
     }
     if ( !str_cmp( arg, "leave" ) )

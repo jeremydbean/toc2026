@@ -559,7 +559,7 @@ class LiveMud:
                 "dungeon_autotune.txt", "dungeon_autotune.txt.tmp",
                 "dungeon_top.txt", "dungeon_top.txt.tmp",
                 # Nor a deploy's hold on new runs (toc-auto-deploy).
-                "deploy_pending.txt", "deploy_pending.txt.tmp",
+                "deploy_pending.txt", "deploy_pending.txt.tmp", "deploy_pending.lock",
                 "tuning.live.dat", "tuning.live.dat.tmp"))
         for name in ("player", "gods", "heroes", "corpse", "backups", "log"):
             (self.root / name).mkdir()

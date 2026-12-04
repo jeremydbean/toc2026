@@ -38,6 +38,7 @@ mkdir -p "$dst"
 # tens of megabytes; reading it is nothing beside a restart.
 rsync -a --checksum --delete \
   --exclude '/shutdown' --exclude '/webadmin.queue' \
+  --exclude '/deploy_pending.lock' \
   --exclude '/oracle.ask' --exclude '/oracle.answer' \
   --exclude '/oracle.query' --exclude '/oracle.queryresult' \
   --exclude '/*.txt' \

@@ -734,5 +734,198 @@ class RaceAndOldRowGameTests(unittest.TestCase):
                 self.assertIn("overrides version 8", staff.must("dungeon tune show", "Tuning"))
 
 
+FAKE_SYSTEMD = r"""#!/bin/sh
+# Unit state in $SD (<unit>.enabled, <unit>.active); unit files in $UD.
+echo "systemctl $*" >> "${SD:?}/calls"
+cmd=$1; shift
+quiet=0
+[ "${1:-}" = --quiet ] && { quiet=1; shift; }
+case "$cmd" in
+daemon-reload) exit 0 ;;
+enable) now=0; [ "$1" = --now ] && { now=1; shift; }
+        rc=0
+        for u in "$@"; do
+            [ -f "$UD/$u" ] || { rc=1; continue; }
+            touch "${SD:?}/$u.enabled"; [ "$now" = 1 ] && touch "${SD:?}/$u.active"
+        done
+        exit $rc ;;
+disable) for u in "$@"; do rm -f "${SD:?}/${u:?}.enabled"; done ;;
+start|restart) for u in "$@"; do touch "${SD:?}/$u.active"; done ;;
+stop) for u in "$@"; do rm -f "${SD:?}/${u:?}.active"; done ;;
+is-active) if [ -f "${SD:?}/$1.active" ]; then [ "$quiet" = 1 ] || echo active; exit 0; fi
+           [ "$quiet" = 1 ] || echo inactive; exit 3 ;;
+is-enabled) if [ -f "${SD:?}/$1.enabled" ]; then [ "$quiet" = 1 ] || echo enabled; exit 0; fi
+            [ "$quiet" = 1 ] || echo disabled; exit 1 ;;
+show) u=$1
+      if [ -f "$UD/$u" ]; then echo LoadState=loaded; echo "FragmentPath=$UD/$u"
+      else echo LoadState=not-found; echo FragmentPath=; fi
+      echo NeedDaemonReload=no
+      if [ -f "${SD:?}/$u.active" ]; then echo ActiveState=active; else echo ActiveState=inactive; fi ;;
+esac
+exit 0
+"""
+
+
+@unittest.skipIf(any(shutil.which(t) is None for t in ("git", "make", "rsync", "openssl")),
+                 "needs git, make, rsync and openssl")
+class RestoreRebootTests(unittest.TestCase):
+    """Post-fix audit 2 (Dec 4 2026): the source fix that has toc-restore
+    enable toc-dungeon-autotune.timer, verified end to end rather than by
+    reading the script. A disposable bare-box restore -- deploy/toc-restore
+    with its services part, every host path under TOC_RESTORE_SYSROOT and a
+    stand-in systemd -- of a synthetic repository whose state has the
+    switch ON; then a simulated reboot, and toc-install-units as the next
+    toc-deploy runs it (with a changed timer, the case that used to leave it
+    off). The timer is enabled and running throughout; with the switch ON
+    the service acts, and with it OFF the timer stays enabled and the
+    service changes nothing."""
+
+    TIMER = "toc-dungeon-autotune.timer"
+
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        root = self.root = Path(self._tmp.name)
+        repo = self.repo = root / "repo"
+        for d in ("player", "gods", "heroes", "log/dungeons", "corpse", "area/dungeon"):
+            (repo / d).mkdir(parents=True)
+        (repo / "player" / "Zrestored").write_text("#PLAYER\nName Zrestored~\n")
+        (repo / "gods" / "Zgod").write_text("god\n")
+        (repo / "heroes" / "Zrestored").write_text("hero\n")
+        (repo / "corpse" / ".keep").write_text("")
+        (repo / "log" / "dungeons.tsv").write_text("")
+        (repo / "log" / "dungeons" / ".keep").write_text("")
+        (repo / "area" / "limbo.are").write_text("#AREA\n")
+        shutil.copy2(ROOT / "area" / "dungeon" / "tuning.dat", repo / "area" / "dungeon")
+        (repo / SWITCH).write_text("on\n")      # the state sync carried it ON
+        shutil.copytree(VM, repo / "deploy" / "windows-vm")
+        (repo / "Makefile").write_text(
+            "merc:\n\tprintf '#!/bin/sh\\necho world ok\\n' > merc && chmod +x merc\n"
+            "clean:\n\trm -f merc\n")
+
+        def git(*a: str) -> None:
+            subprocess.run(["git", "-C", str(repo), *a], check=True, capture_output=True)
+        git("init", "-q", "-b", "main")
+        git("add", "-A")
+        git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "synthetic")
+
+        self.prefix = root / "srv"
+        self.current = self.prefix / "current"
+        self.sysroot = root / "sys"
+        self.units = self.sysroot / "etc" / "systemd" / "system"
+        self.sd = root / "systemd-state"
+        self.sd.mkdir()
+        # A fresh box's dashboard venv, made here so nothing is installed.
+        venv = self.prefix / "venv" / "bin"
+        venv.mkdir(parents=True)
+        (venv / "python").write_text("#!/bin/sh\nexit 0\n")
+        (venv / "python").chmod(0o755)
+        self.bin = root / "bin"
+        self.bin.mkdir()
+        (self.bin / "systemctl").write_text(FAKE_SYSTEMD)
+        for name in ("useradd", "chown"):
+            (self.bin / name).write_text("#!/bin/sh\nexit 0\n")
+        if shutil.which("flock") is None:
+            from test_auto_deploy import FLOCK_STANDIN
+            (self.bin / "flock").write_text(FLOCK_STANDIN)
+        for f in self.bin.iterdir():
+            f.chmod(0o755)
+        self.env = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}",
+                        SD=str(self.sd), UD=str(self.units),
+                        TOC_UNIT_DIR=str(self.units),
+                        TOC_UNITS_INTRODUCED=str(self.sysroot / "var/lib/toc/units-introduced"))
+
+    def tearDown(self) -> None:
+        self._tmp.cleanup()
+
+    def restore(self) -> subprocess.CompletedProcess:
+        env = dict(self.env, REPO=str(self.repo), TOC_PREFIX=str(self.prefix),
+                   TOC_RESTORE_DRILL="0", TOC_RESTORE_SYSROOT=str(self.sysroot),
+                   TOC_DEPLOY_LOCK=str(self.root / "deploy.lock"),
+                   TOC_RESTORE_BACKUP_CHECK="0", TOC_RESTORE_SPACE_CHECK="0",
+                   TOC_RESTORE_VERIFY_WAIT="0", TOC_PROC=str(self.root / "no-proc"))
+        return subprocess.run(["sh", str(ROOT / "deploy" / "toc-restore")], env=env,
+                              capture_output=True, text=True, timeout=300)
+
+    def state(self, unit: str) -> tuple[bool, bool]:
+        return ((self.sd / f"{unit}.enabled").exists(), (self.sd / f"{unit}.active").exists())
+
+    def reboot(self) -> None:
+        """Nothing runs after a power cycle but what is enabled."""
+        for f in self.sd.glob("*.active"):
+            f.unlink()
+        for f in self.sd.glob("*.enabled"):
+            (self.sd / (f.name[:-len(".enabled")] + ".active")).touch()
+
+    def next_deploy(self, src: Path) -> subprocess.CompletedProcess:
+        return subprocess.run(["sh", str(src / "toc-install-units"), str(src)], env=self.env,
+                              capture_output=True, text=True, timeout=60)
+
+    def service(self) -> subprocess.CompletedProcess:
+        """The unit's own ExecStart, its paths pointed at the restored tree."""
+        exe = [w for line in (VM / "toc-dungeon-autotune.service").read_text().splitlines()
+               if line.startswith("ExecStart=") for w in line.split("=", 1)[1].split()]
+        exe = [w.replace("/srv/toc/current", str(self.current)) for w in exe]
+        self.assertEqual(Path(exe[1]).name, "dungeon_report.py")
+        # The tool as this checkout has it: the synthetic tree has no tools/.
+        exe[0:2] = [sys.executable, str(TOOL)]
+        return subprocess.run(exe, capture_output=True, text=True, timeout=120)
+
+    def snapshot(self) -> dict[str, str]:
+        return {str(p.relative_to(self.current)): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in sorted(self.current.rglob("*")) if p.is_file()}
+
+    def test_a_fresh_restore_and_a_reboot_keep_the_timer_on(self) -> None:
+        done = self.restore()
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertEqual((self.current / SWITCH).read_text(), "on\n", "the switch is restored ON")
+        self.assertEqual((self.units / self.TIMER).read_text(), (VM / self.TIMER).read_text())
+        self.assertEqual(self.state(self.TIMER), (True, True), "enabled and running")
+        self.assertIn(f"running {self.TIMER}", done.stdout, "verified by the restore")
+        self.assertNotIn(self.TIMER, done.stderr)
+        self.assertIn(self.TIMER, (self.sysroot / "var/lib/toc/units-introduced").read_text()
+                      .split(), "toc-install-units now owns it as one it set up")
+
+        self.reboot()
+        self.assertEqual(self.state(self.TIMER), (True, True), "back after the reboot")
+        # The next deploy ships a changed timer: an enabled one is
+        # restarted, not taken for one a person switched off.
+        src = self.root / "next-units"
+        shutil.copytree(self.prefix / "build" / "deploy" / "windows-vm", src)
+        timer = src / self.TIMER
+        timer.write_text(timer.read_text().replace("04:20:00", "04:25:00"))
+        again = self.next_deploy(src)
+        self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
+        self.assertIn(f"restarted {self.TIMER}", again.stdout)
+        self.assertNotIn("left disabled", again.stdout)
+        self.assertEqual(self.state(self.TIMER), (True, True))
+
+        # Switch ON: the night's run acts (holds, on no evidence, and says so).
+        ran = self.service()
+        self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
+        self.assertIn("Dungeon auto-balancer: ON", ran.stdout)
+        rows = [r for r in (self.current / "log" / "dungeons.tsv").read_text().splitlines()
+                if "\tautotune\t" in r]
+        self.assertEqual(len(rows), 1, rows)
+        self.assertIn("result=hold", rows[0])
+
+        # Switch OFF (DUNGEON AUTOTUNE OFF): the timer stays enabled through
+        # another reboot and deploy, and its service changes nothing.
+        (self.current / SWITCH).write_text("off\n")
+        self.reboot()
+        again = self.next_deploy(self.prefix / "build" / "deploy" / "windows-vm")
+        self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
+        self.assertEqual(self.state(self.TIMER), (True, True), "still enabled with the switch OFF")
+        before = self.snapshot()
+        ran = self.service()
+        self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
+        self.assertIn("OFF", ran.stdout)
+        self.assertEqual(self.snapshot(), before, "nothing written")
+        self.assertFalse((self.current / LIVE).exists())
+        calls = (self.sd / "calls").read_text().splitlines()
+        self.assertFalse([c for c in calls if c.startswith("systemctl disable")], calls)
+        self.assertFalse([c for c in calls if "toc-dungeon-autotune.service" in c
+                          and c.split()[1] in ("start", "restart", "enable")], calls)
+
+
 if __name__ == "__main__":
     unittest.main()

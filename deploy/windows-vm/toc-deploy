@@ -108,6 +108,7 @@ sync_code() {
       --exclude 'player/' --exclude 'gods/' --exclude 'heroes/' \
       --exclude 'backups/' --exclude 'corpse/' --exclude 'log/' --exclude 'notes/' \
       --exclude 'area/shutdown' --exclude 'area/webadmin.queue' \
+      --exclude 'area/deploy_pending.lock' \
       --exclude 'area/oracle.ask' --exclude 'area/oracle.answer' \
       --exclude 'area/oracle.query' --exclude 'area/oracle.queryresult' \
       --exclude 'area/*.txt' \

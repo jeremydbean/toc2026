@@ -31,6 +31,35 @@ RESTORE = ROOT / "deploy" / "toc-restore"
 PROBE = ROOT / "deploy" / "windows-vm" / "toc-game-probe"
 
 NEEDS = ("sh", "git", "flock", "python3")
+
+# A stand-in for util-linux flock(1), where it is not installed (macOS),
+# that really locks: flock(2) on the descriptor the shell passes it by
+# number, as flock -n FD, flock -w SECS FD and flock -u FD do. The lock
+# belongs to the open file the shell holds, so it outlives this process,
+# as the real one's does. The barrier tests need a lock that holds.
+FLOCK_STANDIN = """#!/usr/bin/env python3
+import fcntl, sys, time
+args, nb, wait, unlock = sys.argv[1:], False, None, False
+while args and args[0].startswith("-"):
+    a = args.pop(0)
+    if a == "-n": nb = True
+    elif a == "-w": wait = float(args.pop(0))
+    elif a == "-u": unlock = True
+    else: sys.exit(64)
+if len(args) != 1 or not args[0].isdigit():
+    sys.exit(64)
+fd = int(args[0])
+if unlock:
+    fcntl.flock(fd, fcntl.LOCK_UN); sys.exit(0)
+deadline = None if wait is None else time.time() + wait
+while True:
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB); sys.exit(0)
+    except BlockingIOError:
+        if nb or (deadline is not None and time.time() >= deadline):
+            sys.exit(1)
+        time.sleep(0.02)
+"""
 MISSING = [tool for tool in NEEDS if shutil.which(tool) is None]
 SKIP = f"needs {', '.join(MISSING)}" if MISSING else None
 
@@ -86,11 +115,11 @@ class AutoDeployHarness(unittest.TestCase):
         (self.bin / "toc-deploy").write_text(
             "#!/bin/sh\necho \"$TOC_DEPLOY_REF $TOC_DEPLOY_ROLLBACK\" >> " + str(self.calls) +
             "\n[ -z \"$FAKE_DEPLOY_FAILS\" ]\n")
-        # The lock is not what these tests are about; where flock is not
-        # installed (macOS) a stand-in that always gets it lets the hold
-        # tests run there too. The decision tests below still skip.
+        # Where flock is not installed (macOS) a stand-in that really
+        # locks lets the hold and barrier tests run there too. The
+        # decision tests below still skip.
         if shutil.which("flock") is None:
-            (self.bin / "flock").write_text("#!/bin/sh\nexit 0\n")
+            (self.bin / "flock").write_text(FLOCK_STANDIN)
         for f in self.bin.iterdir():
             f.chmod(0o755)
         self.mark_live(self.live)
@@ -131,9 +160,9 @@ class AutoDeployHarness(unittest.TestCase):
             jobs.append({"name": "deploy-gate", "status": gate_status, "conclusion": gate})
         return json.dumps({"jobs": jobs})
 
-    def run_script(self, fake_ci: str = "", deploy_fails: bool = False,
-                   players: str = "0", fake_jobs: str | None = None, **extra: str) -> str:
-        env = dict(os.environ, **extra,
+    def script_env(self, fake_ci: str = "", deploy_fails: bool = False,
+                   players: str = "0", fake_jobs: str | None = None, **extra: str) -> dict:
+        return dict(os.environ, **extra,
                    PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}",
                    BUILD=str(self.build), CURRENT=str(self.current),
                    STATE_DIR=str(self.state), TOC_DEPLOY_LOCK=str(self.tmp / "lock"),
@@ -142,7 +171,19 @@ class AutoDeployHarness(unittest.TestCase):
                    FAKE_JOBS=self.jobs() if fake_jobs is None else fake_jobs,
                    TOC_PLAYERS_PROBE=str(self.bin / "players"), FAKE_PLAYERS=players,
                    TOC_PLAYERS_WARN_SECONDS="0")
+
+    def run_script(self, fake_ci: str = "", deploy_fails: bool = False,
+                   players: str = "0", fake_jobs: str | None = None, **extra: str) -> str:
+        env = self.script_env(fake_ci, deploy_fails, players, fake_jobs, **extra)
         self.last = subprocess.run(["sh", str(SCRIPT)], env=env, capture_output=True, text=True)
+        return self.status()
+
+    def start_script(self, fake_ci: str = "", **extra: str) -> subprocess.Popen:
+        """The script in the background, for the tests that act while it runs."""
+        return subprocess.Popen(["sh", str(SCRIPT)], env=self.script_env(fake_ci, **extra),
+                                stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+
+    def status(self) -> str:
         return (self.current / "log" / "auto-deploy.status").read_text() \
             if (self.current / "log" / "auto-deploy.status").exists() else ""
 
@@ -693,11 +734,160 @@ class DungeonHoldTests(AutoDeployHarness):
                 self.assert_deferred(self.run_script(green), "is malformed")
                 self.assertIn("a bad tier line", self.run_script(green))
 
-    def test_an_empty_journal_is_no_runs(self) -> None:
-        code, green = self.green_commit("6")
+    def test_an_empty_journal_defers_while_the_game_runs(self) -> None:
+        """Post-fix audit 2 (Dec 4 2026): a zero-byte journal read as no
+        runs. The game always writes "next <id>" first, so an empty one is
+        one cut short -- here, under a run the last tick saw open. It
+        defers with a WIZINFO, keeps the dungeons closed, and ships once
+        the game writes a journal that says the run is over."""
+        queue = self.current / "area" / "webadmin.queue"
+        queue.write_text("")
+        _, green = self.green_commit("6")
+        self.open_run()
+        self.assertIn("waiting: 1 dungeon run(s) in progress", self.run_script(green))
+        # The capped wait that tick began is neither used nor reset by
+        # the unknown one; tested here, the rest of assert_deferred below.
+        waited = (self.state / "dungeon-wait").read_text()
         self.journal.write_text("")
+        status = self.run_script(green)
+        self.assertEqual(waited, (self.state / "dungeon-wait").read_text())
+        (self.state / "dungeon-wait").unlink()
+        self.assert_deferred(status, "is malformed")
+        self.assertIn("it is empty", status)
+        self.assertTrue(self.marker.exists(), "the dungeons stay closed to new runs")
+        told = self.wizinfo()
+        self.assertEqual(1, len(told), told)
+        self.assertIn("it is empty", told[0])
+        self.assertIn("cannot tell whether a dungeon run is open", told[0])
+        # [deploy with players] does not lift it either.
+        tip = self.commit("ship\n\n[deploy with players]", {"README.md": "y\n"})
+        self.assert_deferred(self.run_script(green, players="2"), "it is empty")
+        self.assertNotIn("announce|", queue.read_text(), "no restart warning")
+        # A stopped game has no run to protect: the code ships, pinned to the tip.
+        self.assertIn("deployed", self.run_script(green, players="down"))
+        self.assertEqual([f"{tip} 1"], self.deploys())
+
+    # -- The barrier (post-fix audit 2, Dec 4 2026): a START that looked
+    # -- for the marker before the deployer wrote it could journal its run
+    # -- after the deployer counted. The game holds area/deploy_pending.lock
+    # -- (flock, never waiting) from its marker check to the journalled
+    # -- run; the deployer takes it, waiting, after the marker, around the
+    # -- count. Here a Python flock stands in for the game.
+
+    def game_lock(self):
+        """The game's side of the barrier, taken: an open file holding the
+        flock dungeon_hold.c takes, closed (let go) by the caller."""
+        import fcntl
+        f = open(self.current / "area" / "deploy_pending.lock", "a")
+        fcntl.flock(f.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        return f
+
+    def wait_for(self, what, timeout: float = 20.0) -> None:
+        deadline = time.time() + timeout
+        while not what():
+            self.assertLess(time.time(), deadline, "timed out")
+            time.sleep(0.02)
+
+    def test_a_start_between_the_marker_and_the_count_is_counted(self) -> None:
+        """The race: the game has found no marker and is mid-START when the
+        deployer writes the marker. The deployer waits for the START to
+        let go, counts the run it journalled, and waits for it."""
+        code, green = self.green_commit("b1")
+        game = self.game_lock()     # mid-START: checked, not journalled yet
+        try:
+            proc = self.start_script(green)
+            self.wait_for(self.marker.exists)
+            time.sleep(0.5)
+            self.assertIsNone(proc.poll(), "the deployer waits on the barrier")
+            self.open_run()         # the START journals its run ...
+        finally:
+            game.close()            # ... and lets go
+        out, err = proc.communicate(timeout=60)
+        self.assertEqual(0, proc.returncode, out + err)
+        self.assertIn("waiting: 1 dungeon run(s) in progress", self.status())
+        self.assertEqual([], self.deploys(), "the run is not cut off")
+        self.assertTrue(self.marker.exists())
+        self.close_runs()
         self.assertIn("deployed", self.run_script(green))
         self.assertEqual([f"{code} 1"], self.deploys())
+
+    def test_the_barrier_is_let_go_after_the_count(self) -> None:
+        """The deployer holds the barrier only around its count: once it
+        has decided, the game can take it again (and then sees the
+        marker), and the game never waits for it."""
+        import fcntl
+        _, green = self.green_commit("b2")
+        self.open_run()
+        self.assertIn("waiting: 1 dungeon run(s)", self.run_script(green))
+        with open(self.current / "area" / "deploy_pending.lock", "a") as f:
+            fcntl.flock(f.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)   # raises if still held
+
+    def test_a_barrier_the_game_never_lets_go_defers(self) -> None:
+        """A game hung mid-START: the count cannot be trusted, so the
+        commit defers like any unknown, staff told once."""
+        (self.current / "area" / "webadmin.queue").write_text("")
+        _, green = self.green_commit("b3")
+        game = self.game_lock()
+        try:
+            status = self.run_script(green, TOC_DEPLOY_PENDING_LOCK_WAIT="1")
+        finally:
+            game.close()
+        self.assert_deferred(status, "could not be made final")
+        self.assertIn("was not let go by the game in 1s", status)
+        self.assertTrue(self.marker.exists(), "the dungeons stay closed")
+        self.assertIn("deploy_pending.lock", self.wizinfo()[0])
+
+    def test_deploy_now_ignores_the_barrier(self) -> None:
+        """[deploy now] is the emergency: it neither writes the marker nor
+        waits on the barrier, even one a hung game holds."""
+        code = self.commit("hotfix\n\n[deploy now]", {"src/game.c": "int b4;\n"})
+        game = self.game_lock()
+        try:
+            started = time.time()
+            status = self.run_script(fake_ci="", TOC_DEPLOY_PENDING_LOCK_WAIT="30")
+        finally:
+            game.close()
+        self.assertIn("deployed", status)
+        self.assertLess(time.time() - started, 25, "it did not wait on the barrier")
+        self.assertEqual([f"{code} 1"], self.deploys())
+        self.assertFalse(self.marker.exists())
+
+    def test_the_marker_goes_before_the_deploy_lock_is_let_go(self) -> None:
+        """Post-fix audit 2: the EXIT trap let the deploy lock go, handed
+        over host requests, and only then removed the marker -- so a later
+        invocation that took the lock in between and wrote the marker it
+        waits under lost it. Here the first invocation has nothing to ship
+        (it removes the marker) and is slowed after the lock (a git that
+        dawdles over the host-request file); the test plays the later
+        invocation, taking the lock the moment it is free and writing its
+        marker. That marker must survive the first one's exit."""
+        import fcntl
+        real_git = shutil.which("git")
+        fetching = self.tmp / "fetching"
+        (self.bin / "git").write_text(
+            "#!/bin/sh\n"
+            f"case \"$*\" in *' fetch '*) touch {fetching}; sleep 1 ;;\n"
+            "  *' show origin/main:'*) sleep 2 ;; esac\n"
+            f"exec {real_git} \"$@\"\n")
+        (self.bin / "git").chmod(0o755)
+        results = self.tmp / "host-action-results"
+        results.mkdir()
+        self.marker.write_text("old 2026-12-02T00:00:00Z\n")
+        lock = self.tmp / "lock"
+        lock.write_text("")
+        proc = self.start_script(TOC_HOST_ACTION_RESULTS=str(results),
+                                 TOC_HOST_ACTION_REQUESTS=str(self.tmp / "host-action-requests"))
+        # The first holds the deploy lock while it fetches; the later one
+        # takes it the moment it is let go, and writes its marker.
+        self.wait_for(fetching.exists)
+        with open(lock, "a") as f:
+            fcntl.flock(f.fileno(), fcntl.LOCK_EX)
+            self.marker.write_text("later 2026-12-04T00:00:00Z\n")
+            out, err = proc.communicate(timeout=60)
+        self.assertEqual(0, proc.returncode, out + err)
+        self.assertTrue(self.marker.exists(), "the later invocation's marker was removed")
+        self.assertEqual("later 2026-12-04T00:00:00Z\n", self.marker.read_text(),
+                         "the later invocation's marker is not taken away")
 
     def test_the_marker_is_written_whole(self) -> None:
         code, green = self.green_commit("7")
@@ -841,6 +1031,12 @@ class DungeonHoldTests(AutoDeployHarness):
                       workflow[workflow.index("paths-ignore:"):workflow.index("pull_request:")])
         self.assertIn("area/deploy_pending.txt", (ROOT / ".gitignore").read_text().split())
         self.assertIn('"deploy_pending.txt"', (ROOT / "tests" / "live_mud.py").read_text())
+        # The barrier's lock file beside it: host-only, never copied or committed.
+        self.assertIn("area/deploy_pending.lock", (ROOT / ".gitignore").read_text().split())
+        self.assertIn("--exclude 'area/deploy_pending.lock'", DEPLOY.read_text())
+        self.assertIn("--exclude '/deploy_pending.lock'",
+                      (ROOT / "scripts" / "toc_sync_area.sh").read_text())
+        self.assertIn('"deploy_pending.lock"', (ROOT / "tests" / "live_mud.py").read_text())
 
 
 try:
@@ -975,6 +1171,51 @@ class DungeonHoldLiveTests(unittest.TestCase):
                 late.must("dungeon start", self.REFUSED)
                 marker.unlink()
                 late.must("dungeon start", "Mind the stairs")
+
+    def test_a_start_mid_count_waits_and_lets_go(self) -> None:
+        """Post-fix audit 2 (Dec 4 2026), the game's half of the barrier:
+        while the deployer holds area/deploy_pending.lock (between its
+        marker and its count) START and JOIN are refused at once -- the
+        game never waits -- though no marker is there yet; once it is let
+        go they work, and a START that went ahead has let the lock go by
+        the time the player sees its result."""
+        import fcntl
+        from live_mud import login, room_of
+        with LiveMud(extra_env={"TOC_DUNGEON_ANY_ADDRESS": "1"}) as mud:
+            self.make(mud, "Zdbstaff", Levl=70, Room=self.HALL)
+            for name in ("Zdbmort", "Zdbpal"):
+                self.make(mud, name, Levl=12, Room=self.HALL, Wimpy=0)
+            lockfile = mud.root / "area" / "deploy_pending.lock"
+            marker = mud.root / "area" / "deploy_pending.txt"
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort, \
+                    mud.connect(timeout=120) as pal:
+                login(staff, "Zdbstaff", self.PW)
+                login(mort, "Zdbmort", self.PW)
+                login(pal, "Zdbpal", self.PW)
+                staff.must("dungeon on", "OPEN")
+                self.assertFalse(marker.exists())
+                pal.must("follow zdbmort", "")
+                mort.must("group zdbpal", "")
+                with open(lockfile, "a") as deployer:
+                    fcntl.flock(deployer.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    mort.must("dungeon start", self.REFUSED)
+                    self.assertEqual(room_of(staff, "Zdbmort"), self.HALL)
+                    fcntl.flock(deployer.fileno(), fcntl.LOCK_UN)
+                mort.must("dungeon start", "Mind the stairs")
+                inside = room_of(staff, "Zdbmort")
+                self.assertTrue(self.LO <= inside <= self.HI, inside)
+                pal.must("dungeon leave", "warden's hall")
+                with open(lockfile, "a") as deployer:
+                    # The START let it go: the deployer's count can go ahead.
+                    fcntl.flock(deployer.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    pal.must("dungeon join zdbmort", self.REFUSED)
+                    fcntl.flock(deployer.fileno(), fcntl.LOCK_UN)
+                self.assertEqual(room_of(staff, "Zdbpal"), self.HALL)
+                # Past the barrier now, to JOIN's own rules (a LEAVE's wait).
+                pal.must("dungeon join zdbmort", "must wait")
+                with open(lockfile, "a") as deployer:
+                    # And the JOIN let it go too.
+                    fcntl.flock(deployer.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
 
 
 class GameProbeTests(unittest.TestCase):

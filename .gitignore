@@ -96,6 +96,8 @@ area/dungeon_autotune.txt
 area/dungeon_top.txt
 # toc-auto-deploy's marker while a deploy waits for dungeon runs (host only).
 area/deploy_pending.txt
+# The barrier the game and toc-auto-deploy share around it (dungeon_hold.c).
+area/deploy_pending.lock
 area/dungeon/tuning.live.dat
 area/*.txt.tmp
 area/dungeon/*.tmp

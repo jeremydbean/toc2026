@@ -395,8 +395,19 @@ fi
 
 # ------------------------------------------------------------- services
 say "wiring up the services"
+# TOC_RESTORE_SYSROOT puts every host path below under a scratch directory
+# -- the tests' way to run this part, with a stand-in systemctl, as a
+# fresh restore and a reboot after it (post-fix audit 2, 2026-12-04).
+# Empty, the default, is the host itself.
+SYSROOT="${TOC_RESTORE_SYSROOT:-}"
+if [ -n "$SYSROOT" ]; then
+    mkdir -p "$SYSROOT/etc/systemd/system" "$SYSROOT/usr/local/sbin" "$SYSROOT/var/lib/toc"
+    export TOC_UNIT_DIR="$SYSROOT/etc/systemd/system"
+    export TOC_UNITS_INTRODUCED="$SYSROOT/var/lib/toc/units-introduced"
+    export TOC_JOURNALD_DROPIN="$SYSROOT/etc/systemd/journald.conf.d/toc.conf"
+fi
 id -u toc >/dev/null 2>&1 || useradd --system --home "$TOC_PREFIX" --shell /usr/sbin/nologin toc
-mkdir -p /etc/toc /var/log/toc /var/backups/toc
+mkdir -p "$SYSROOT/etc/toc" "$SYSROOT/var/log/toc" "$SYSROOT/var/backups/toc"
 
 # Every unit, not just the sync. The game and dashboard units are in the
 # repository now, so a bare-box restore brings up a *running* game rather
@@ -410,11 +421,11 @@ for u in toc-game.service toc-web.service \
          toc-host-action.service toc-host-action.path \
          toc-heartbeat.service toc-heartbeat.timer \
          toc-dungeon-autotune.service toc-dungeon-autotune.timer; do
-    [ -f "$BUILD/deploy/windows-vm/$u" ] && install -m 0644 "$BUILD/deploy/windows-vm/$u" /etc/systemd/system/
+    [ -f "$BUILD/deploy/windows-vm/$u" ] && install -m 0644 "$BUILD/deploy/windows-vm/$u" "$SYSROOT/etc/systemd/system/"
 done
 for s in toc-deploy toc-state-sync toc-state-sync-check toc-game-recovery toc-auto-deploy \
          toc-game-probe toc-host-action toc-ops-summary; do
-    [ -f "$BUILD/deploy/windows-vm/$s" ] && install -m 0755 "$BUILD/deploy/windows-vm/$s" /usr/local/sbin/
+    [ -f "$BUILD/deploy/windows-vm/$s" ] && install -m 0755 "$BUILD/deploy/windows-vm/$s" "$SYSROOT/usr/local/sbin/"
 done
 
 # The dashboard's virtualenv.
@@ -430,7 +441,7 @@ fi
 # A fresh web-admin token, generated here so the value never leaves the
 # host -- but only when none is already present, never clobbering a live
 # one. Nothing in the game depends on the old value.
-if [ ! -f /etc/toc/web.env ]; then
+if [ ! -f "$SYSROOT/etc/toc/web.env" ]; then
     ( umask 077
       {
         printf 'WEB_ADMIN_TOKEN=%s\n' "$(openssl rand -hex 32)"
@@ -439,10 +450,10 @@ if [ ! -f /etc/toc/web.env ]; then
         printf 'TOC_HOST_SERVICE_UNITS=toc-game.service toc-web.service toc-state-sync.service toc-state-sync-check.service toc-game-recovery.service\n'
         printf 'TOC_HOST_TIMER_UNITS=toc-state-sync.timer toc-state-sync-check.timer toc-game-recovery.timer\n'
         printf 'TOC_HOST_JOURNAL_UNITS=toc-game.service toc-web.service toc-state-sync.service\n'
-      } > /etc/toc/web.env )
+      } > "$SYSROOT/etc/toc/web.env" )
 fi
 
-chown -R toc:toc "$TOC_PREFIX" /var/log/toc /var/backups/toc
+chown -R toc:toc "$TOC_PREFIX" "$SYSROOT/var/log/toc" "$SYSROOT/var/backups/toc"
 
 # Review, 2026-11-24: every enable here ended `|| true` and the script said
 # the game was up whatever happened. A failure is now kept, and the game and
@@ -458,7 +469,7 @@ systemctl enable --now toc-state-sync.timer toc-state-sync.path toc-state-sync-c
     not_enabled="$not_enabled the-backup-units"
 # The admin website's maintenance actions (deploy/windows-vm/toc-host-action):
 # results in root's directory, readable by the dashboard's group.
-install -d -m 0750 -o root -g toc /var/lib/toc-host-actions 2>/dev/null || true
+install -d -m 0750 -o root -g toc "$SYSROOT/var/lib/toc-host-actions" 2>/dev/null || true
 systemctl enable --now toc-host-action.path || not_enabled="$not_enabled toc-host-action.path"
 # The restore is the first deploy: record it, so toc-auto-deploy has a
 # live commit to compare main against, then let it take over.

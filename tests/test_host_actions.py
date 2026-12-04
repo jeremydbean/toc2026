@@ -338,7 +338,12 @@ class GitRequestTests(unittest.TestCase):
         self.assertNotIn("auto-deploy", listed)
         # Handed over on the way out, after the deploy lock is let go: the
         # sync the helper starts skips a run made while a deploy holds it.
-        trap = source.index("trap 'rc=$?; exec 9>&-; hand_over_git_requests")
+        # The marker goes first, while the lock is still held (post-fix
+        # audit 2, Dec 4 2026), then the locks, then the hand-over.
+        trap = source.index("trap 'rc=$?; ")
+        line = source[trap:source.index("\n", trap)]
+        self.assertLess(line.index('rm -f "$DEPLOY_PENDING"'), line.index("exec 8>&- 9>&-"))
+        self.assertLess(line.index("exec 8>&- 9>&-"), line.index("hand_over_git_requests"))
         self.assertGreater(trap, source.index('if ! flock -n 9; then'))
         self.assertLess(trap, source.index('git -C "$BUILD" fetch --quiet origin main'))
         self.assertTrue((ROOT / "ops" / "host-requests.txt").exists())
