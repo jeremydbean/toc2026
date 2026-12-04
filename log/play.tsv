@@ -30353,3 +30353,10 @@
 1796408305	cmd	Astarte	51	39800	dungeon.are	standing	69	0	-	dungeon	enter	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
 1796408309	cmd	Astarte	51	40000	dungeon.are	standing	70	17	-	dungeon	start	Found for you: a Plain girdle. // Not an upgrade: -3% toughness over the Girth of Real Heroism. // Found for you: a Lucky mantle.	-	+
 1796408312	cmd	Astarte	51	40000	dungeon.are	standing	70	0	-	look		The foot of the ice stair //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.  The ice stair you came down	-	+
+1796408316	cmd	Astarte	51	40000	dungeon.are	standing	70	0	-	inventory		You are carrying: // ( 3) a draught of deep healing // ( 3) a draught of second wind	-	+
+1796408321	cmd	Astarte	51	40000	dungeon.are	standing	70	0	-	look		The foot of the ice stair //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.  The ice stair you came down	-	+
+1796408322	cmd	Astarte	51	40001	dungeon.are	standing	70	0	-	east		A frost-touched shrine //   A low wind moans through the passages, bitterly cold.  Snow has drifted // in through cracks above and lies knee deep.  A shrine of pale stone glows	-	+
+1796408324	cmd	Astarte	51	40001	dungeon.are	standing	70	0	-	bs	gi	Your backstab DISEMBOWELS a Storm Giant! [-41] // Your backstab === OBLITERATES === a Storm Giant! [-130]	-	-
+1796408329	cmd	Astarte	51	40001	dungeon.are	fighting	64	0	fight	get	all	You can't take that.	-	-
+1796408330	cmd	Astarte	51	40001	dungeon.are	fighting	64	0	fight	look	shrine	A waist-high block of pale stone, its top worn hollow by many hands.  A // faint light rises from it.  DUNGEON SHRINE asks its blessing, once.	-	-
+1796408334	cmd	Astarte	51	40001	dungeon.are	fighting	64	0	fight	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
