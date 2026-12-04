@@ -183,7 +183,7 @@ fi
     --label prepush --results /out/results.json --artifacts /out/artifacts "$@" \
     > /out/tests.log 2>&1
   python3 - "$@" <<'PY' || failed+=("tests")
-import json, re, sys
+import json, os, re, sys
 sys.path.insert(0, "scripts/ci")
 from gate import allowed
 rules = json.load(open("tests/ci_allowed_skips.json"))["allowed"]
@@ -206,11 +206,17 @@ for module in sys.argv[1:]:
              and not allowed(rules, module, t["id"], t.get("reason", ""))]
     na = [t for t in skips if any(n in t.get("reason", "") for n in NOT_HERE)]
     skips = [t for t in skips if t not in na]
+    # The pre-push hook's quick pass asked for no game servers
+    # (TOC_SKIP_LIVE=1): those skips are the point, not a gap.
+    live = [t for t in skips if os.environ.get("TOC_SKIP_LIVE") == "1"
+            and t.get("reason", "").startswith("TOC_SKIP_LIVE=1")]
+    skips = [t for t in skips if t not in live]
     def notes():
         for t in na:
             print(f"    n/a   {t['id']}: {t.get('reason', '')}  (CI has it; this image does not)")
     if rec["status"] == "pass" and not skips:
-        print(f"    ok    {module} ({rec.get('wall', 0):.0f}s, {len(tests)} tests)")
+        quick = f", {len(live)} live skipped" if live else ""
+        print(f"    ok    {module} ({rec.get('wall', 0):.0f}s, {len(tests)} tests{quick})")
         notes()
         continue
     bad += 1
@@ -257,6 +263,7 @@ git ls-files -z -co --exclude-standard \
       --cap-add SYS_ADMIN --cap-add SYS_PTRACE \
       --security-opt seccomp=unconfined --security-opt apparmor=unconfined \
       -e PREPUSH_JOBS="${PREPUSH_JOBS:-}" -e OUT_SHOWN="$out" \
+      -e TOC_SKIP_LIVE="${TOC_SKIP_LIVE:-}" \
       -v toc-prepush-ccache:/ccache -v "$out":/out \
       "$tag" bash -c "$inner" prepush "${modules[@]}"
 status=${PIPESTATUS[3]}

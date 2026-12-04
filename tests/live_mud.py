@@ -23,6 +23,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import unittest
 from pathlib import Path
 
 
@@ -95,8 +96,16 @@ def find_binary() -> Path | None:
     return None
 
 
+LIVE_SKIPPED = "TOC_SKIP_LIVE=1: no game servers in this run (the pre-push hook's quick pass)"
+
+
 def skip_reason() -> str | None:
     """Why a live test cannot run here, or None if it can."""
+    if os.environ.get("TOC_SKIP_LIVE") == "1":
+        # The pre-push hook's quick pass (scripts/ci/affected.py): source
+        # checks only. CI never sets it, and its gate fails a skip it
+        # cannot explain.
+        return LIVE_SKIPPED
     if sys.platform.startswith("win"):
         return (
             "the game is POSIX-only; run these tests from WSL, Linux, or macOS"
@@ -532,6 +541,8 @@ class LiveMud:
         return self.root / "player"
 
     def __enter__(self) -> "LiveMud":
+        if os.environ.get("TOC_SKIP_LIVE") == "1":
+            raise unittest.SkipTest(LIVE_SKIPPED)
         self.tmp = tempfile.TemporaryDirectory(prefix="toc-live-")
         self.root = Path(self.tmp.name)
 

@@ -184,7 +184,7 @@ def uses_server(module: str, tests: Path = TESTS) -> bool:
 
 
 # The policy's own tests name paths as data; that is not reading them.
-MENTION_SCAN_EXCLUDE = {"test_ci_classify"}
+MENTION_SCAN_EXCLUDE = {"test_ci_classify", "test_ci_affected"}
 
 
 def mentioning(name: str, tests: Path = TESTS) -> list[str]:

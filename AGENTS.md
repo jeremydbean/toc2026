@@ -9483,3 +9483,39 @@ Answers are unchanged (same JSON and HTML); only where the work runs and how oft
   shards with no web tests: every shard plan has web modules, so no shard would skip.
   A shared server per module: a boot is 0.3-0.4 s, so it would save seconds and cost
   isolation between tests.
+
+## Pushing without breaking main (Dec 4, 2026)
+
+Three of Dec 4's red Validate runs were checks nobody ran before pushing: a source check
+on `src/fight.c` (`test_new_abilities_stage3b`), a source check on `src/comm.c`
+(`test_review_dec4_core`), and a Linux-only deploy test (`test_deploy_rollback_identity`,
+which skips on a Mac). The pre-push hook now runs them.
+
+- **Turn the hook on in every clone you push from:** `git config core.hooksPath .githooks`.
+  The push loop rebases first, so the hook checks your commits on top of everyone
+  else's: the integration check comes free.
+- **What it runs**, besides whitespace, the changes entry and `test_ci_classify`:
+  `scripts/ci/affected.py BASE HEAD` lists the test modules that read what you changed --
+  any module whose source names a changed file as a whole quoted string (`"fight.c"`,
+  `'toc-auto-deploy'`; `act_comm.c` is not `comm.c`, and a comment is no read), the
+  modules `classify.py` picks for docs and the dashboard, and changed test modules. They
+  run with `TOC_SKIP_LIVE=1`: every live test skips (`skip_reason()` and `LiveMud` both
+  honour it), so only source checks and other server-free tests run -- under a minute for
+  a `fight.c` change (93 modules). Of those, the Linux-only ones (`flock`, `rsync`,
+  `unshare`) run in `scripts/prepush-linux.sh --only ...`, also with `TOC_SKIP_LIVE=1`
+  (the script passes it into the container), when Docker is running; without Docker the
+  hook warns and goes on.
+- **Skips:** `TOC_PRE_PUSH_QUICK=1` skips the module runs; `TOC_SKIP_PRE_PUSH=1` or
+  `git push --no-verify` skips the hook. CI never sets `TOC_SKIP_LIVE`, and its gate fails
+  any skip `tests/ci_allowed_skips.json` does not name, so a leaked switch cannot turn CI
+  green (`tests/test_ci_affected.py` holds both).
+- **A Mac-only red, gone:** `test_audit_saves`'s rsave/resetpwd test needs `/dev/full`
+  (the reply it checks comes after a failed write, not a failed open) and now skips
+  without it, as `test_audit_leads` already did. A local run that is red only on a Mac
+  teaches people to ignore red; mark such a test `skipUnless` with the reason, and let
+  Linux CI run it.
+- **Considered and not done:** cancelling an in-progress Validate when a newer push
+  lands. GitHub already keeps only the newest pending run, so every run finishes and the
+  newest runs next; cancelling would let pushes closer together than a run's length
+  (about 27 minutes) cancel each other forever, and nothing would pass the gate or
+  deploy. Shorter runs (CI phase 2) are the fix for the wait.

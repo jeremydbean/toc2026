@@ -9,8 +9,17 @@
 # when the remote's tip is not here):
 #   * git diff --check, as scripts/validate.sh's whitespace check does it;
 #   * scripts/check_changes_entry.sh (area/changes.dat for game changes);
-#   * tests/test_ci_classify, when tests/ or scripts/ci/ changed.
-# Skip once with git push --no-verify, or TOC_SKIP_PRE_PUSH=1.
+#   * tests/test_ci_classify, when tests/ or scripts/ci/ changed;
+#   * the test modules that read what changed (scripts/ci/affected.py: a
+#     source check on src/fight.c, a deploy test that runs toc-auto-deploy,
+#     a changed test module), with TOC_SKIP_LIVE=1 -- no game servers, so
+#     seconds to a minute. Needs a built server only for modules that
+#     import one; live behaviour stays CI's job;
+#   * of those, the Linux-only ones (flock, rsync, unshare: they skip on a
+#     Mac) in scripts/prepush-linux.sh when Docker is running, also with
+#     TOC_SKIP_LIVE=1, or a warning when it is not.
+# Skip once with git push --no-verify, or TOC_SKIP_PRE_PUSH=1; skip just
+# the module runs with TOC_PRE_PUSH_QUICK=1.
 set -u
 [ "${TOC_SKIP_PRE_PUSH:-0}" = "1" ] && exit 0
 cd "$(git rev-parse --show-toplevel)" || exit 1
@@ -47,6 +56,38 @@ while read -r _local_ref local_sha _remote_ref remote_sha; do
       printf '%s\n' "$out" | tail -30 >&2
       echo "pre-push: tests.test_ci_classify failed" >&2
       status=1
+    fi
+  fi
+  [ "${TOC_PRE_PUSH_QUICK:-0}" = "1" ] && continue
+
+  # The modules that read what changed, source checks only. Off Linux the
+  # Linux-only ones are left to the container below: here they skip, or
+  # crawl through deploy scripts built for another system.
+  which=""
+  [ "$(uname -s)" != "Linux" ] && which="--no-linux"
+  modules=$(python3 scripts/ci/affected.py $which "$base" "$local_sha" 2>/dev/null | tr '\n' ' ')
+  if [ -n "${modules// /}" ]; then
+    echo "pre-push: $(wc -w <<<"$modules" | tr -d ' ') module(s) read what changed; their source checks (TOC_SKIP_LIVE=1)..."
+    # shellcheck disable=SC2086
+    if ! out=$(TOC_SKIP_LIVE=1 TOC_TEST_RETRIES=0 python3 scripts/ci/run_tests.py --serial "" $modules 2>&1); then
+      printf '%s\n' "$out" | grep -E "^\s+(FAIL|TIME)|^\s{6,}\S" | head -40 >&2
+      echo "pre-push: a module that reads what you changed fails (run it: python3 scripts/ci/run_tests.py MODULE)" >&2
+      status=1
+    fi
+  fi
+  # The Linux-only ones skip on a Mac: run them where they run.
+  linux=$(python3 scripts/ci/affected.py --linux "$base" "$local_sha" 2>/dev/null | tr '\n' ' ')
+  if [ -n "${linux// /}" ] && [ "$(uname -s)" != "Linux" ]; then
+    if command -v docker >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
+      echo "pre-push: Linux-only modules read what changed; scripts/prepush-linux.sh --only $linux"
+      # shellcheck disable=SC2086
+      if ! TOC_SKIP_LIVE=1 scripts/prepush-linux.sh --only $linux >&2; then
+        echo "pre-push: a Linux-only module fails (scripts/prepush-linux.sh --only $linux)" >&2
+        status=1
+      fi
+    else
+      echo "pre-push: warning: Docker is not running, so these Linux-only modules were not run: $linux" >&2
+      echo "pre-push:          CI will run them; scripts/prepush-linux.sh --only $linux runs them here" >&2
     fi
   fi
 done

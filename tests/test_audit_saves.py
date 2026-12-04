@@ -287,6 +287,11 @@ class WornAtLoginTests(unittest.TestCase):
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class FailedWriteTests(unittest.TestCase):
+    # Without /dev/full (macOS) the temp file cannot even be opened, so the
+    # game answers "Failed to open temp file" before the write this test is
+    # about: the old file is still kept, but the reply is another one.
+    @unittest.skipUnless(os.path.exists("/dev/full"),
+                         "needs /dev/full to fail a write as a full disk does (Linux CI has it)")
     def test_rsave_and_resetpwd_keep_the_old_file(self) -> None:
         with LiveMud() as mud:
             make(mud, "Zimp", "Zvictim")
