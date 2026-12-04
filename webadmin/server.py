@@ -19,6 +19,7 @@ import time
 from collections import deque
 from contextlib import asynccontextmanager
 from pathlib import Path
+from stat import S_ISREG
 from typing import Optional, Dict, Any, Tuple
 from urllib.parse import urlparse
 
@@ -27,6 +28,7 @@ from starlette.datastructures import Address
 from starlette.requests import HTTPConnection
 from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.middleware.gzip import GZipMiddleware
 from pydantic import BaseModel
 
 # Shared-secret authentication for operational endpoints. An unset token
@@ -1925,6 +1927,25 @@ app = FastAPI(
 app.mount("/static", StaticFiles(directory=STATIC_PATH), name="static")
 
 
+# Compress answers of GZIP_MINIMUM_SIZE bytes or more for a browser that
+# asks (Accept-Encoding: gzip): the catalogues and maps are JSON in the
+# megabytes. Caddy (deploy/windows-vm/Caddyfile) has no `encode`, so
+# nothing compressed them before; were one added, Caddy leaves a response
+# that already has a Content-Encoding alone. Starlette's middleware only
+# touches "http" scopes, so the WebSockets (/ws, /ws/logs, /ws/events) pass
+# straight through, and it never compresses text/event-stream; the site
+# has no Server-Sent Events or other streamed answers anyway. The level is
+# 5, not Starlette's 9: compression runs on the event loop, and 5 is most
+# of the saving for a fraction of the time on a large JSON. Added before
+# add_security_headers so it sits inside it: that BaseHTTPMiddleware hands
+# every body on as a stream, and outside it GZip saw a stream and
+# compressed even a 20-byte answer, ignoring minimum_size.
+GZIP_MINIMUM_SIZE = 1000
+GZIP_LEVEL = 5
+app.add_middleware(GZipMiddleware, minimum_size=GZIP_MINIMUM_SIZE,
+                   compresslevel=GZIP_LEVEL)
+
+
 @app.middleware("http")
 async def add_security_headers(request, call_next):
     response = await call_next(request)
@@ -3539,7 +3560,15 @@ async def logins(
     Pairing has to run over the whole journal before any window is taken, or
     a session whose start and end straddle the page boundary loses its
     duration. So read everything, pair it, then slice.
+
+    In a thread: the journal and every save file are read from disk, and on
+    the event loop that held up the /client WebSocket.
     """
+    return await asyncio.to_thread(login_history, limit, offset)
+
+
+def login_history(limit: int, offset: int) -> Dict[str, Any]:
+    """/api/logins's body; blocking disk reads, so run it in a thread."""
     rows = parse_login_journal(LOGIN_JOURNAL)
     sessions = pair_login_sessions(rows)
     window = sessions[offset:offset + limit]
@@ -3816,7 +3845,42 @@ def dungeon_tuning_rows(path: Path) -> Tuple[str, Dict[str, str]]:
     return version, rows
 
 
+# The last /api/dungeons and /api/dungeons/report answers, each with the
+# key it was built for. Both are replaced whole, never changed in place, so
+# the to_thread workers read them unlocked; the lock only orders writers.
+_DUNGEON_OVERVIEW_CACHE: Optional[Tuple[Any, Dict[str, Any]]] = None
+_DUNGEON_REPORT_CACHE: Optional[Tuple[Any, Dict[str, Any]]] = None
+_DUNGEON_CACHE_LOCK = threading.Lock()
+
+
+def _dungeon_overview_key(limit: int) -> Tuple[Any, ...]:
+    """Everything dungeon_overview's answer depends on: its inputs' paths
+    and (mtime_ns, size) stamps (None for a missing file), the limit, and
+    the UTC day the "today" counts are for."""
+    area = AREA_PATH
+    summary = _dungeon_log_dir() / "dungeons.tsv"
+    files = (area / "dungeon_switch.txt", area / "dungeon" / "tuning.dat",
+             area / "dungeon" / "tuning.live.dat", area / "dungeon_runs.txt",
+             area / "dungeon_top.txt", summary)
+    return (limit, int(time.time()) // 86400,
+            tuple((str(f), file_stamp(f)) for f in files))
+
+
 def dungeon_overview(limit: int = 30) -> Dict[str, Any]:
+    """The staff Dungeons page, rebuilt only when one of its files changes
+    (or the day turns over); the answer is shared, so never change it."""
+    global _DUNGEON_OVERVIEW_CACHE
+    key = _dungeon_overview_key(limit)
+    cached = _DUNGEON_OVERVIEW_CACHE
+    if cached is not None and cached[0] == key:
+        return cached[1]
+    result = _build_dungeon_overview(limit)
+    with _DUNGEON_CACHE_LOCK:
+        _DUNGEON_OVERVIEW_CACHE = (key, result)
+    return result
+
+
+def _build_dungeon_overview(limit: int) -> Dict[str, Any]:
     area = AREA_PATH
     switch_text = _dungeon_read(area / "dungeon_switch.txt", 4096)
     default_version, defaults = dungeon_tuning_rows(area / "dungeon" / "tuning.dat")
@@ -3946,31 +4010,54 @@ def _dungeon_report_module():
     return module
 
 
+def _dungeon_run_files(run_dir: Path) -> list:
+    """log/dungeons/*.tsv as (path, stat), newest first; none at all if
+    one cannot be stat'd (as the sort on st_mtime always did)."""
+    if not run_dir.is_dir():
+        return []
+    try:
+        found = [(f, f.stat()) for f in run_dir.glob("*.tsv")]
+    except OSError:
+        return []
+    return sorted(found, key=lambda item: item[1].st_mtime, reverse=True)
+
+
 def dungeon_report() -> Dict[str, Any]:
     """tools/dungeon_report.py's flags and drift, as it reads the logs.
     The run files are read newest first up to DUNGEON_REPORT_BYTES, so a
-    full log/dungeons/ (300 MB) cannot stall the page."""
+    full log/dungeons/ (300 MB) cannot stall the page.
+
+    Cached on the (mtime_ns, size) of the tool, log/dungeons.tsv and every
+    run file (a stat each, not a read): a repeat visit with nothing new
+    re-reads none of the up to 64 MB. The answer is shared, so never
+    change it; an unavailable answer is not kept."""
+    global _DUNGEON_REPORT_CACHE
+    folder = _dungeon_log_dir()
+    files = _dungeon_run_files(folder / "dungeons")
+    key = (str(folder), DUNGEON_REPORT_BYTES,
+           file_stamp(REPOSITORY_ROOT / "tools" / "dungeon_report.py"),
+           file_stamp(folder / "dungeons.tsv"),
+           tuple((str(f), st.st_mtime_ns, st.st_size) for f, st in files))
+    cached = _DUNGEON_REPORT_CACHE
+    if cached is not None and cached[0] == key:
+        return cached[1]
+    result = _build_dungeon_report(folder, files)
+    if result.get("available"):
+        with _DUNGEON_CACHE_LOCK:
+            _DUNGEON_REPORT_CACHE = (key, result)
+    return result
+
+
+def _build_dungeon_report(folder: Path, files: list) -> Dict[str, Any]:
     try:
         report = _dungeon_report_module()
     except Exception as exc:  # the tool missing or broken
         return {"available": False, "error": type(exc).__name__}
-    folder = _dungeon_log_dir()
     summary = report.read_summary(folder / "dungeons.tsv")
     runs: Dict[str, list] = {}
-    files = []
-    run_dir = folder / "dungeons"
-    if run_dir.is_dir():
-        try:
-            files = sorted(run_dir.glob("*.tsv"), key=lambda f: f.stat().st_mtime,
-                           reverse=True)
-        except OSError:
-            files = []
     used, partial = 0, False
-    for path in files:
-        try:
-            size = path.stat().st_size
-        except OSError:
-            continue
+    for path, st in files:
+        size = st.st_size
         if used + size > DUNGEON_REPORT_BYTES:
             partial = True
             break
@@ -4037,6 +4124,27 @@ LOGIN_EVENTS_START = {"connect", "new", "reconnect"}
 LOGIN_EVENTS_END = {"quit", "linkdead", "shutdown"}
 
 
+def file_stamp(path: Path) -> Optional[Tuple[int, int]]:
+    """(st_mtime_ns, st_size) of a file, or None when it cannot be stat'd.
+
+    The key the read caches below compare: a file the game appends to or
+    rewrites changes one or the other, so an unchanged stamp means the
+    parse from last time still holds.
+    """
+    try:
+        st = path.stat()
+    except OSError:
+        return None
+    return (st.st_mtime_ns, st.st_size)
+
+
+# parse_login_journal's last parse: (str(path), stamp, rows). Replaced whole,
+# never changed in place, so threads (asyncio.to_thread) read it unlocked;
+# the lock only keeps two writers from interleaving.
+_LOGIN_JOURNAL_CACHE: Optional[Tuple[str, Tuple[int, int], list]] = None
+_LOGIN_JOURNAL_LOCK = threading.Lock()
+
+
 def parse_login_journal(path: Path, limit: Optional[int] = None) -> list[Dict[str, Any]]:
     """Read the game's login journal into rows, in file order: oldest first.
 
@@ -4044,11 +4152,35 @@ def parse_login_journal(path: Path, limit: Optional[int] = None) -> list[Dict[st
     fifth `duration` column on the rows that end a session. Anything
     malformed is skipped rather than failing the whole listing: this is an
     append-only file a crash can truncate mid-row.
+
+    Cached on the file's (mtime_ns, size): the Logins page and the status
+    snapshot both read it, and it only changes when somebody logs in or
+    out. The rows are shared between callers -- read them, never change
+    them. The stamp is taken before the read, so a row appended during it
+    leaves the cache one stamp behind and the next call reads again.
     """
+    global _LOGIN_JOURNAL_CACHE
+    stamp = file_stamp(path)
+    if stamp is None:
+        return []
+    key = str(path)
+    cached = _LOGIN_JOURNAL_CACHE
+    if cached is not None and cached[0] == key and cached[1] == stamp:
+        rows = cached[2]
+        return rows[-limit:] if limit else list(rows)
+    rows = _read_login_journal(path)
+    if rows is None:  # unreadable: nothing, and nothing kept
+        return []
+    with _LOGIN_JOURNAL_LOCK:
+        _LOGIN_JOURNAL_CACHE = (key, stamp, rows)
+    return rows[-limit:] if limit else list(rows)
+
+
+def _read_login_journal(path: Path) -> Optional[list[Dict[str, Any]]]:
     try:
         raw = path.read_text(encoding="latin-1", errors="replace")
     except (OSError, ValueError):
-        return []
+        return None
 
     rows: list[Dict[str, Any]] = []
     for line in raw.splitlines():
@@ -4075,7 +4207,7 @@ def parse_login_journal(path: Path, limit: Optional[int] = None) -> list[Dict[st
         })
 
     rows.sort(key=lambda row: row["when"])
-    return rows[-limit:] if limit else rows
+    return rows
 
 
 def pair_login_sessions(rows: list[Dict[str, Any]]) -> list[Dict[str, Any]]:
@@ -4136,45 +4268,80 @@ def player_playtime_totals() -> Dict[str, Dict[str, Any]]:
     history of the character, and `SesDur` is the last completed session as
     the game itself recorded it.
     """
+    global _PLAYTIME_CACHE
     totals: Dict[str, Dict[str, Any]] = {}
     try:
         entries = sorted(PLAYER_PATH.iterdir())
     except OSError:
         return totals
 
+    previous = _PLAYTIME_CACHE
+    kept: Dict[str, Tuple[Tuple[int, int], Dict[str, Any]]] = {}
     for entry in entries:
-        if not entry.is_file() or not PLAYER_NAME_RE.fullmatch(entry.name):
+        if not PLAYER_NAME_RE.fullmatch(entry.name):
             continue
-        record: Dict[str, Any] = {"played": None, "last_session": None,
-                                  "last_login": None, "level": None}
         try:
-            with entry.open("r", encoding="latin-1", errors="replace") as handle:
-                for index, line in enumerate(handle):
-                    # The character's own fields run to the first object; every
-                    # #O section after it carries its own Levl and Room.
-                    if index and line.startswith("#"):
-                        break
-                    key, _, value = line.partition(" ")
-                    # "SesDur" is written with padding, so split on the first
-                    # space and strip rather than assuming one separator.
-                    value = value.strip()
-                    try:
-                        if key == "Plyd":
-                            record["played"] = int(value)
-                        elif key == "SesDur":
-                            record["last_session"] = int(value)
-                        elif key == "SesLogin":
-                            record["last_login"] = int(value)
-                        elif key == "Levl":
-                            record["level"] = int(value)
-                        elif key == "LogO":
-                            record["logout"] = int(value)
-                    except ValueError:
-                        continue
+            st = entry.stat()
         except OSError:
             continue
-        totals[entry.name] = record
+        if not S_ISREG(st.st_mode):  # what entry.is_file() tested
+            continue
+        stamp = (st.st_mtime_ns, st.st_size)
+        key = str(entry)
+        hit = previous.get(key)
+        if hit is not None and hit[0] == stamp:
+            kept[key] = hit
+            totals[entry.name] = dict(hit[1])
+            continue
+        record = _read_playtime_record(entry)
+        if record is None:
+            continue
+        kept[key] = (stamp, record)
+        totals[entry.name] = dict(record)
+    # Replaced whole (files gone since are dropped), never changed in place.
+    with _PLAYTIME_LOCK:
+        _PLAYTIME_CACHE = kept
     return totals
+
+
+# player_playtime_totals' per-file reads: str(path) -> ((mtime_ns, size),
+# record). A save rewrites the file, so an unchanged stamp is the same
+# record; the Logins page no longer opens every player file each time.
+_PLAYTIME_CACHE: Dict[str, Tuple[Tuple[int, int], Dict[str, Any]]] = {}
+_PLAYTIME_LOCK = threading.Lock()
+
+
+def _read_playtime_record(entry: Path) -> Optional[Dict[str, Any]]:
+    """One save file's playtime fields, or None when it cannot be read."""
+    record: Dict[str, Any] = {"played": None, "last_session": None,
+                              "last_login": None, "level": None}
+    try:
+        with entry.open("r", encoding="latin-1", errors="replace") as handle:
+            for index, line in enumerate(handle):
+                # The character's own fields run to the first object; every
+                # #O section after it carries its own Levl and Room.
+                if index and line.startswith("#"):
+                    break
+                key, _, value = line.partition(" ")
+                # "SesDur" is written with padding, so split on the first
+                # space and strip rather than assuming one separator.
+                value = value.strip()
+                try:
+                    if key == "Plyd":
+                        record["played"] = int(value)
+                    elif key == "SesDur":
+                        record["last_session"] = int(value)
+                    elif key == "SesLogin":
+                        record["last_login"] = int(value)
+                    elif key == "Levl":
+                        record["level"] = int(value)
+                    elif key == "LogO":
+                        record["logout"] = int(value)
+                except ValueError:
+                    continue
+    except OSError:
+        return None
+    return record
 
 
 def read_tail_block(handle: Any, lines: int) -> tuple[bytes, int]:
@@ -4751,6 +4918,11 @@ async def get_area_health(include_issues: bool = True) -> Dict[str, Any]:
 async def list_players(_: None = Depends(verify_token)) -> list[str]:
     """Return sorted list of all player names (extension-less files only),
     the archived ones too: opening one says it is archived."""
+    return await asyncio.to_thread(player_names)
+
+
+def player_names() -> list[str]:
+    """/api/players's body: a stat of every player file, so in a thread."""
     live = _player_names_in(PLAYER_PATH)
     known = {n.casefold() for n in live}
     archived = [n for n in _player_names_in(PLAYER_PATH / PLAYER_ARCHIVE_SUBDIR)
@@ -4763,7 +4935,7 @@ async def get_player(name: str, _: None = Depends(verify_token)) -> Dict[str, An
     """Return full parsed player profile."""
     if not PLAYER_NAME_RE.fullmatch(name):
         raise HTTPException(status_code=400, detail="Invalid player name")
-    data = parse_player_file(name)
+    data = await asyncio.to_thread(parse_player_file, name)
     if data is None:
         raise HTTPException(status_code=404, detail=f"Player '{name}' not found")
     return data

@@ -9364,3 +9364,26 @@ A review of main at 3915fc345 found these; each has a regression test.
 - **`skill_lookup()` memo (`src/magic.c`):** the old linear scan is `skill_lookup_scan()`, and `skill_lookup()` keeps its answers in a 4096-slot open-addressing table keyed by the name after `LOWER()` on each letter. The scan's answer depends only on that folded name (`str_prefix` and the first-letter check both compare `LOWER`'d letters), and `skill_table` is `const`. So prefix semantics are unchanged: an earlier skill whose name starts with the query still wins, and any name the memo has not seen runs the scan. It is bounded because CAST passes player-typed names. Names of 40+ characters always scan, misses stop being stored at 1536 entries, and nothing is stored past 3072. Measured outside the game (341 names): 117 ns a scan, 11 ns a memo hit. Checked equal to the scan on every prefix of every skill name in three letter-cases (11,463 queries). Callers need no `static int sn` caches for speed any more, but the existing ones (`dungeon_unique.c`) are harmless.
 - **Web admin queue (`src/comm.c`):** `game_loop_unix` calls `process_web_admin_queue()` once a second (every `PULSE_PER_SECOND` passes, starting on the first pass) instead of every 250 ms pulse. Every writer (tests, `toc-deploy`, `toc_common.sh`, the web admin) already waits seconds, so the most an action waits goes from 0.25 s to 1 s.
 - **`memguard_sweep()` skip: not done.** A "nothing released since the last clean sweep and the quarantine is empty" skip would not be equivalent. The sweep also catches things that involve no release into quarantine: a stand-in's address kept after `mem_standin_end` (a block that was never ours reads as freed), a field written raw without `SET_*_REF` (logged and counted as "unverified"), a stale pointer copied into a swept field from somewhere unswept, and the `MEMCHECK SELFTEST REUSE` case (`memtrack_forget` + `memtrack_alive`, no release; `test_memory_serials` expects the next sweep to catch it). The sweep also retires the self-test mobile, reports leaked stand-ins, and refreshes MEMCHECK's live counts. `src/recycle.c` is unchanged.
+
+## Performance pass (Dec 4, 2026): web admin
+
+Answers are unchanged (same JSON and HTML); only where the work runs and how often it is redone.
+
+- **Off the event loop:** `/api/logins` (body now `login_history()`), `/api/players` (`player_names()`) and `/api/player/{name}` (`parse_player_file`) run through `asyncio.to_thread`. They read logins.tsv and every save file on the loop and held up the `/client` WebSocket. `/api/dungeons` and `/api/dungeons/report` already used `to_thread`.
+- **Stamp caches, `(st_mtime_ns, st_size)`, helper `file_stamp()`:**
+  - `parse_login_journal` keeps its last parse (`_LOGIN_JOURNAL_CACHE`). Every caller gets a new list, but the row dicts are shared: read them, never change them. `players_online` (the status snapshot) uses the same cache.
+  - `player_playtime_totals` caches per save file (`_PLAYTIME_CACHE`, path to stamp and record, `_read_playtime_record`). Files gone since are dropped. Each caller gets copies.
+  - `dungeon_overview` (`_DUNGEON_OVERVIEW_CACHE`) keys on its six files (switch, tuning.dat, tuning.live.dat, dungeon_runs.txt, dungeon_top.txt, log/dungeons.tsv), the limit and the UTC day, because the "today" counts depend on the day.
+  - `dungeon_report` (`_DUNGEON_REPORT_CACHE`) keys on tools/dungeon_report.py, log/dungeons.tsv and every log/dungeons/*.tsv. Each run file costs one stat, not a read. An `available: false` answer is not kept.
+  - The caches are single tuples or dicts replaced whole, never changed in place. Worker threads read them unlocked, and a lock orders the writers. A stamp is taken before the read, so a write during the read leaves the cache a stamp behind and the next call reads again. An unreadable file is never cached.
+- **GZip:** `GZipMiddleware(minimum_size=GZIP_MINIMUM_SIZE=1000, compresslevel=GZIP_LEVEL=5)`. The Caddyfile has no `encode`, so nothing compressed before. /api/objects goes from 2.9 MB to 0.39 MB and /api/rooms from 3.7 MB to 0.64 MB.
+  - Compression runs on the event loop, about 50-70 ms for a 3 MB answer at level 5. Level 9 is only about 6% smaller and takes up to twice as long. Level 1 is a little faster but about 25% larger.
+  - It must be added *before* the `@app.middleware("http")` security-headers layer so it sits inside it. That BaseHTTPMiddleware re-streams every body, and outside it GZip compressed even 20-byte answers.
+  - WebSockets (`/ws`, `/ws/logs`, `/ws/events`) are not "http" scopes and pass through. The site has no SSE or streamed answers, and Starlette skips `text/event-stream` anyway.
+- **Tests** in `tests/test_webadmin_api.py`:
+  - `test_login_journal_and_playtime_reads_are_cached_by_stamp`
+  - `test_login_and_player_routes_read_disk_in_a_thread`
+  - `test_dungeon_pages_are_cached_by_their_files_stamps`
+  - `test_large_answers_are_gzipped_and_websockets_are_untouched`
+
+  They use `os.utime(ns=...)` so a same-size rewrite always gets a new stamp, however coarse the clock is.

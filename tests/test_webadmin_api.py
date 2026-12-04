@@ -1140,5 +1140,186 @@ class WebAdminApiTests(unittest.TestCase):
         self.assertIn('dungeonModeLabel(r.mode || "?", r.tier)', script)
         self.assertIn('dungeonModeLabel(r.mode || "normal", r.tier)', script)
 
+    # ---------------------------------------- performance pass (2026-12-04)
+
+    @staticmethod
+    def _bump_mtime(path: Path, step_ns: int = 5_000_000_000) -> None:
+        """Move a file's mtime on by `step_ns` whatever the clock's
+        resolution, so a same-size rewrite still has a new stamp."""
+        st = path.stat()
+        os.utime(path, ns=(st.st_atime_ns, st.st_mtime_ns + step_ns))
+
+    def test_login_journal_and_playtime_reads_are_cached_by_stamp(self) -> None:
+        """/api/logins reads logins.tsv and every save file; a repeat visit
+        with nothing changed reads neither again, and the answer is the
+        same. A changed size or mtime reads that one file again."""
+        with self.webadmin_client() as (server, client, temp_root):
+            headers = {"X-Admin-Token": "secret"}
+            journal = temp_root / "logins.tsv"
+            journal.write_text("1700000000\tMixed\t10.0.0.5\tconnect\n"
+                               "1700003600\tMixed\t10.0.0.5\tquit\t3600\n",
+                               encoding="latin-1")
+            players = temp_root / "players"
+            (players / "Other").write_text("#PLAYER\nName Other~\nLevl 3\nPlyd 60\n#END\n",
+                                           encoding="latin-1")
+            journal_reads = Mock(wraps=server._read_login_journal)
+            save_reads = Mock(wraps=server._read_playtime_record)
+            with patch.object(server, "LOGIN_JOURNAL", journal), \
+                    patch.object(server, "_read_login_journal", journal_reads), \
+                    patch.object(server, "_read_playtime_record", save_reads):
+                first = client.get("/api/logins", headers=headers).json()
+                self.assertEqual((journal_reads.call_count, save_reads.call_count), (1, 2))
+                second = client.get("/api/logins", headers=headers).json()
+                self.assertEqual((journal_reads.call_count, save_reads.call_count), (1, 2),
+                                 "an unchanged journal and saves are not read again")
+                first.pop("generated")
+                second.pop("generated")
+                self.assertEqual(first, second)
+                self.assertEqual(second["players"]["Other"],
+                                 {"played": 60, "last_session": None, "last_login": None,
+                                  "level": 3})
+                self.assertEqual(second["players"]["MiXeD"]["logout"], 1700050000)
+
+                # An appended row: a new size, so the journal is read again.
+                with journal.open("a", encoding="latin-1") as fh:
+                    fh.write("1700010000\tOther\t10.0.0.9\tnew\n")
+                third = client.get("/api/logins", headers=headers).json()
+                self.assertEqual(journal_reads.call_count, 2)
+                self.assertEqual(third["total"], 2)
+                self.assertEqual(save_reads.call_count, 2)
+
+                # Same size, new mtime: only that save file is read again.
+                (players / "Other").write_text("#PLAYER\nName Other~\nLevl 4\nPlyd 90\n#END\n",
+                                               encoding="latin-1")
+                self._bump_mtime(players / "Other")
+                fourth = client.get("/api/logins", headers=headers).json()
+                self.assertEqual(save_reads.call_count, 3)
+                self.assertEqual(save_reads.call_args.args[0].name, "Other")
+                self.assertEqual((fourth["players"]["Other"]["level"],
+                                  fourth["players"]["Other"]["played"]), (4, 90))
+
+                # A removed file drops out, a cached answer is not reused.
+                (players / "Other").unlink()
+                self.assertNotIn("Other", client.get("/api/logins", headers=headers).json()["players"])
+
+            # The rows parse_login_journal hands out are copies of the list:
+            # a caller slicing or appending cannot change the cache.
+            rows = server.parse_login_journal(journal)
+            rows.append({"when": 0})
+            self.assertEqual(len(server.parse_login_journal(journal)), 3)
+            self.assertEqual(len(server.parse_login_journal(journal, limit=1)), 1)
+            self.assertEqual(server.parse_login_journal(temp_root / "missing.tsv"), [])
+
+    def test_login_and_player_routes_read_disk_in_a_thread(self) -> None:
+        """The blocking reads behind /api/logins, /api/players and
+        /api/player/{name} go through asyncio.to_thread, not the loop."""
+        with self.webadmin_client() as (server, client, _):
+            headers = {"X-Admin-Token": "secret"}
+            real = server.asyncio.to_thread
+            seen = []
+
+            async def spy(fn, *args, **kwargs):
+                seen.append(getattr(fn, "__name__", repr(fn)))
+                return await real(fn, *args, **kwargs)
+
+            with patch.object(server.asyncio, "to_thread", spy):
+                self.assertEqual(client.get("/api/logins", headers=headers).status_code, 200)
+                self.assertEqual(client.get("/api/players", headers=headers).json(), ["MiXeD"])
+                self.assertEqual(client.get("/api/player/MiXeD", headers=headers).json()["name"],
+                                 "MiXeD")
+                self.assertEqual(client.get("/api/player/Nobody", headers=headers).status_code, 404)
+            for name in ("login_history", "player_names", "parse_player_file"):
+                self.assertIn(name, seen)
+
+    def test_dungeon_pages_are_cached_by_their_files_stamps(self) -> None:
+        """/api/dungeons and /api/dungeons/report rebuild only when a file
+        they read changes: log/dungeons.tsv, the area files, a run file."""
+        with self.webadmin_client() as (server, client, temp_root):
+            headers = {"X-Admin-Token": "secret"}
+            area = temp_root / "area"
+            (area / "dungeon").mkdir(parents=True)
+            (area / "dungeon_switch.txt").write_text("open\n", encoding="ascii")
+            now = int(server.time.time())
+            summary = temp_root / "dungeons.tsv"
+            summary.write_text(
+                "%d\tend\trun=5\treason=wipe mode=normal theme=crypt level=12 floors=1/4 "
+                "secs=60 party=133148:thief:12>12:+0.00:died\n" % (now - 60),
+                encoding="latin-1")
+            runs = temp_root / "dungeons"
+            runs.mkdir()
+            run_file = runs / "20261204-5.tsv"
+            run_file.write_text("1796247009000\trun\tseed=1 members=133148:12:thief:0:10:100:5:4:6:0.5\n",
+                                encoding="latin-1")
+            overview_builds = Mock(wraps=server._build_dungeon_overview)
+            report_loads = Mock(wraps=server._dungeon_report_module)
+            with patch.object(server, "AREA_PATH", area), \
+                    patch.object(server, "_build_dungeon_overview", overview_builds), \
+                    patch.object(server, "_dungeon_report_module", report_loads):
+                first = client.get("/api/dungeons", headers=headers).json()
+                report = client.get("/api/dungeons/report", headers=headers).json()
+                self.assertTrue(report["available"], report)
+                self.assertEqual(client.get("/api/dungeons", headers=headers).json(), first)
+                self.assertEqual(client.get("/api/dungeons/report", headers=headers).json(), report)
+                self.assertEqual((overview_builds.call_count, report_loads.call_count), (1, 1),
+                                 "nothing changed, nothing rebuilt")
+
+                # Another limit is another answer.
+                client.get("/api/dungeons?limit=5", headers=headers)
+                self.assertEqual(overview_builds.call_count, 2)
+
+                # A new row in log/dungeons.tsv: both are rebuilt.
+                with summary.open("a", encoding="latin-1") as fh:
+                    fh.write("%d\tend\trun=6\treason=boss mode=normal theme=crypt level=12 "
+                             "floors=4/4 secs=60 party=133148:thief:12>13:+1.00\n" % (now - 30))
+                after = client.get("/api/dungeons?limit=5", headers=headers).json()
+                self.assertEqual([r["run"] for r in after["recent"]], ["6", "5"])
+                self.assertEqual(client.get("/api/dungeons/report", headers=headers)
+                                 .json()["finished"], 2)
+                self.assertEqual((overview_builds.call_count, report_loads.call_count), (3, 2))
+
+                # A run file rewritten at the same size: only the report.
+                run_file.write_text(run_file.read_text(encoding="latin-1"), encoding="latin-1")
+                self._bump_mtime(run_file)
+                client.get("/api/dungeons?limit=5", headers=headers)
+                client.get("/api/dungeons/report", headers=headers)
+                self.assertEqual((overview_builds.call_count, report_loads.call_count), (3, 3))
+
+                # An area file the overview reads (the switch): only it.
+                (area / "dungeon_switch.txt").write_text("shut\n", encoding="ascii")
+                self._bump_mtime(area / "dungeon_switch.txt")
+                self.assertFalse(client.get("/api/dungeons?limit=5", headers=headers)
+                                 .json()["switch"]["open"])
+                client.get("/api/dungeons/report", headers=headers)
+                self.assertEqual((overview_builds.call_count, report_loads.call_count), (4, 3))
+
+    def test_large_answers_are_gzipped_and_websockets_are_untouched(self) -> None:
+        """GZipMiddleware: a large JSON answer is compressed for a client
+        that asks, the decoded body is the same, a small one or a client
+        that does not ask gets it plain, and the WebSockets still work."""
+        with self.webadmin_client() as (server, client, _):
+            plain = client.get("/api/objects", headers={"Accept-Encoding": "identity"})
+            self.assertEqual(plain.status_code, 200)
+            self.assertNotIn("content-encoding", plain.headers)
+            self.assertGreater(len(plain.content), server.GZIP_MINIMUM_SIZE)
+            packed = client.get("/api/objects", headers={"Accept-Encoding": "gzip"})
+            self.assertEqual(packed.headers.get("content-encoding"), "gzip")
+            self.assertIn("Accept-Encoding", packed.headers.get("vary", ""))
+            self.assertEqual(packed.json(), plain.json())
+            # The security headers are still set on a compressed answer.
+            self.assertEqual(packed.headers.get("x-frame-options"), "DENY")
+
+            small = client.get("/api/auth/check", headers={"X-Admin-Token": "secret",
+                                                           "Accept-Encoding": "gzip"})
+            self.assertEqual(small.status_code, 200)
+            self.assertNotIn("content-encoding", small.headers)
+
+            with client.websocket_connect("/ws/logs", headers={"Accept-Encoding": "gzip"}) as ws:
+                ws.send_json({"type": "auth", "token": "secret"})
+                self.assertIn("third line", ws.receive_text())
+                ws.send_json({"type": "close"})
+            with patch.object(server.asyncio, "open_connection", side_effect=ConnectionRefusedError):
+                with client.websocket_connect("/ws", headers={"Accept-Encoding": "gzip"}) as ws:
+                    self.assertEqual(ws.receive_text(), "\0TOC_ERROR:Game server is unavailable.")
+
 if __name__ == "__main__":
     unittest.main()
