@@ -9290,3 +9290,12 @@ A review of main at 3915fc345 found these; each has a regression test.
 
 ## Area warnings on the website (Dec 4, 2026)
 - The web admin's area-health page and its warning counts leave out `disconnected-area-rooms`, `restricted-isolated-rooms` and `exit-placeholder` (owner request). The set is `WEB_HIDDEN_AREA_ISSUES` in `webadmin/server.py`, applied by `web_area_health()` in `/api/area_health` only. The cached report, `scripts/area_lint.py` and `validate.sh` still list them. Test: `test_webadmin_api.test_area_health_page_hides_disconnected_and_exitless_rooms`.
+
+## Champion packs eased on floor 1, and "(rare)" in colour (Dec 4, 2026, tuning version 16)
+- **Why:** a level 51 thief, fully geared (gear factor 1.0, so floor mobs at ×1.4 HP and ×1.25 damage), met a floor-1 champion pack of three vampiric guardian demons (~7,200 HP each, all hitting at once). They went from 93% to 24% HP in about ten rounds and the owner called it too hard for floor 1 of a normal run.
+- **What:**
+  - `event.size champion_first 2 3` is a run's first floor's pack size (`fi->floor == 0` in `dev_make_pack`). Deeper floors keep `champion 3 5`.
+  - `event.power champion_dmg 0.85` scales every champion's blow through `dev_scale`; it used to be a fixed 1.0.
+  - Rough damage a pack deals before it dies, as a multiple of one trash mob: about hp × dmg × n(n+1)/2. Floor 1 went from an average of ~15.5 (n 3–5) to ~5.7 (n 2–3); deeper floors from ~15.5 to ~13.2.
+  - With colour on, `dungeon_event_list_name` puts `(rare) ` ahead of a champion's or rare elite's line, inside its colour. Colour off still shows `[Champion]`/`[Elite]`, and screen readers still get `(champion)`/`(elite)`.
+- Tests: `test_dungeon_events` (`test_floor_one_packs_are_smaller_and_lighter`, the floor-1 pack size, and the coloured lines). The version 16 block in `wiki/dungeon-design.md` mirrors `tuning.dat` (`test_dungeon_core`).

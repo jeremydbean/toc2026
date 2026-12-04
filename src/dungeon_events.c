@@ -92,8 +92,8 @@ static const char *const dev_bless_word[DBLESS_N] =
 static const char devent_builtin_rows[] =
     "event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35\n"
     "event.room        ambush 10 trap 10 ambush_max 2 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50\n"
-    "event.size        champion 3 5 elite 2 4 patrol 2 3 ambush 2 4 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4\n"
-    "event.power       lesser 0.5 elite 0.75 champion_hp 1.5 elite_hp 3 elite_dmg 1.2 elite_affixes 2 3 mimic_hp 2.5 runner_hp 2 challenge_hp 0.6\n"
+    "event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4\n"
+    "event.power       lesser 0.5 elite 0.75 champion_hp 1.5 champion_dmg 0.85 elite_hp 3 elite_dmg 1.2 elite_affixes 2 3 mimic_hp 2.5 runner_hp 2 challenge_hp 0.6\n"
     "event.timers      runner 8 merchant 100 challenge 30 wave 20 patrol 4 blessing 10\n"
     "event.reward      champion 35 runner 6 mimic 3 chest 2 challenge 3 price 2\n"
     "event.shrine      bless 2 speed 1 protection 1 power 1 fortune 1 fortune_kills 1\n";
@@ -106,10 +106,10 @@ typedef struct devent_tuning
     double ambush, trap, ambush_max, trap_max, chest_mimic, chest_cursed;
     double trap_damage, trap_floor, trap_spot;
     /* event.size: least and most */
-    double s_champion[2], s_elite[2], s_patrol[2], s_ambush[2], s_wave[2];
+    double s_champion[2], s_champion_first[2], s_elite[2], s_patrol[2], s_ambush[2], s_wave[2];
     double s_challenge[2], s_alarm[2], s_merchant[2];
     /* event.power */
-    double lesser, elite_strength, champion_hp, elite_hp, elite_dmg;
+    double lesser, elite_strength, champion_hp, champion_dmg, elite_hp, elite_dmg;
     double elite_affixes[2], mimic_hp, runner_hp, challenge_hp;
     /* event.timers: rounds, but blessing in ticks */
     double t_runner, t_merchant, t_challenge, t_wave, t_patrol, t_blessing;
@@ -151,6 +151,7 @@ static const DEV_FIELD dev_fields[] =
     DF( "event.room", "trap_floor", 1, 1, 100, false, trap_floor ),
     DF( "event.room", "trap_spot", 1, 0, 100, false, trap_spot ),
     DF( "event.size", "champion", 2, 1, 8, true, s_champion ),
+    DF( "event.size", "champion_first", 2, 1, 8, true, s_champion_first ),
     DF( "event.size", "elite", 2, 0, 8, true, s_elite ),
     DF( "event.size", "patrol", 2, 1, 8, true, s_patrol ),
     DF( "event.size", "ambush", 2, 1, 8, true, s_ambush ),
@@ -161,6 +162,7 @@ static const DEV_FIELD dev_fields[] =
     DF( "event.power", "lesser", 1, 0, 1, false, lesser ),
     DF( "event.power", "elite", 1, 0, 1, false, elite_strength ),
     DF( "event.power", "champion_hp", 1, 0.1, 10, false, champion_hp ),
+    DF( "event.power", "champion_dmg", 1, 0.1, 5, false, champion_dmg ),
     DF( "event.power", "elite_hp", 1, 0.1, 20, false, elite_hp ),
     DF( "event.power", "elite_dmg", 1, 0.1, 5, false, elite_dmg ),
     DF( "event.power", "elite_affixes", 2, 0, DAFFIX_N, true, elite_affixes ),
@@ -799,7 +801,12 @@ static void dev_make_pack( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, int r
 
     if ( g < 0 )
         return;
-    n = drng_range( r, (int) tu->s_champion[0], (int) tu->s_champion[1] );
+    /* A run's first floor meets a smaller pack (owner, 2026-12-04: three
+       at full strength nearly killed a well-geared thief on floor 1). */
+    if ( fi->floor == 0 )
+        n = drng_range( r, (int) tu->s_champion_first[0], (int) tu->s_champion_first[1] );
+    else
+        n = drng_range( r, (int) tu->s_champion[0], (int) tu->s_champion[1] );
     level = fi->foe + drng_range( r, -2, 0 );
     look = dungeon_event_look( fi->run_id, r, level );
     /* One affix the pack shares: never the summoner's (four of them). */
@@ -817,7 +824,7 @@ static void dev_make_pack( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, int r
         int k, got = dev_members( fi, g, pack, 8 );
 
         for ( k = 0; k < got; k++ )
-            dev_scale( pack[k], tu->champion_hp, 1.0 );
+            dev_scale( pack[k], tu->champion_hp, tu->champion_dmg );
     }
     dev_affix_keys( affix, keys, sizeof(keys) );
     snprintf( fields, sizeof(fields), "kind=champion floor=%d room=%d n=%d level=%d affixes=%s",
@@ -2687,7 +2694,7 @@ const char *dungeon_event_list_name( CHAR_DATA *viewer, const CHAR_DATA *victim,
     /* The line's own ending is kept after the tag or colour. */
     for ( body = len; body > 0 && ( plain[body - 1] == '\n' || plain[body - 1] == '\r' ); body-- )
         ;
-    if ( body == 0 || len + 32 >= size )
+    if ( body == 0 || len + 48 >= size )
         return plain;
     out[0] = '\0';
     if ( viewer->pcdata != NULL && viewer->pcdata->screenreader )
@@ -2708,7 +2715,10 @@ const char *dungeon_event_list_name( CHAR_DATA *viewer, const CHAR_DATA *victim,
     }
     else
     {
+        /* "(rare) " ahead in its colour, so the colour is not the only
+           sign (owner, 2026-12-04). */
         toc_strlcpy( out, colour, size );
+        toc_strlcat( out, "(rare) ", size );
         len = strlen( out );
         memcpy( out + len, plain, body );
         out[len + body] = '\0';

@@ -1,9 +1,10 @@
 """Random dungeons: encounters and events (src/dungeon_events.c, HELP
 DUNGEON EVENTS).
 
-Champion packs (one shared boss affix at lesser strength, cyan/[Champion]/
-"(champion)"), rare elites (a named leader with two or three affixes and
-followers, yellow/[Elite]/"(elite)"), patrols that walk their floor,
+Champion packs (one shared boss affix at lesser strength, cyan "(rare) "/
+[Champion]/"(champion)"; two or three on a run's first floor, their blows
+scaled by event.power champion_dmg), rare elites (a named leader with two
+or three affixes and followers, yellow "(rare) "/[Elite]/"(elite)"), patrols that walk their floor,
 ambushes that fire once, mimic and cursed chests, the treasure runner,
 blessing shrines, corridor traps (DETECT TRAPS and SEARCH), the wandering
 merchant, lore books and the challenge room; their tuning rows refused
@@ -118,6 +119,21 @@ def hp_of(staff, name: str) -> tuple[int, int]:
 
 
 class SourceTests(unittest.TestCase):
+    def test_floor_one_packs_are_smaller_and_lighter(self) -> None:
+        # Owner, 2026-12-04: a floor-1 pack of three at full strength took a
+        # well-geared level 51 thief from 93% to 24% in ten rounds.
+        events_c = src("dungeon_events.c")
+        pack = events_c[events_c.index("static void dev_make_pack("):]
+        pack = pack[:pack.index("\n}\n")]
+        self.assertIn("if ( fi->floor == 0 )", pack)
+        self.assertIn("tu->s_champion_first[0]", pack)
+        self.assertIn("dev_scale( pack[k], tu->champion_hp, tu->champion_dmg );", pack)
+        shipped = (ROOT / "area" / "dungeon" / "tuning.dat").read_text(encoding="latin-1")
+        self.assertIn(" champion_first 2 3 ", shipped)
+        self.assertIn(" champion_dmg 0.85 ", shipped)
+        label = events_c[events_c.index("const char *dungeon_event_list_name("):]
+        self.assertIn('toc_strlcat( out, "(rare) ", size );', label[:label.index("\n}\n")])
+
     def test_builtin_rows_are_the_shipped_rows(self) -> None:
         events_c = src("dungeon_events.c")
         block = events_c[events_c.index("devent_builtin_rows[] ="):]
@@ -261,7 +277,8 @@ class RolledFloorTests(unittest.TestCase):
 
                 # The champions share one affix; the elite leads 2-4 more.
                 pack = of_kind(groups, "champion")[0]
-                self.assertTrue(3 <= pack["made"] <= 5, pack)
+                # Floor 1's pack is the smaller one (event.size champion_first).
+                self.assertTrue(2 <= pack["made"] <= 3, pack)
                 self.assertEqual(len(pack["affixes"].split(",")), 1, pack)
                 elite = of_kind(groups, "elite")[0]
                 self.assertTrue(3 <= elite["made"] <= 5, elite)
@@ -274,7 +291,7 @@ class RolledFloorTests(unittest.TestCase):
                 self.assertEqual(len(shared), 1, shared)
                 staff.must("color on", "")
                 on = raw_sync(staff, "look")
-                self.assertIn(CYAN + "A champion ", on)
+                self.assertIn(CYAN + "(rare) A champion ", on)
                 staff.must("color off", "")
                 off = raw_sync(staff, "look")
                 self.assertNotIn("\x1b[", off)
@@ -290,7 +307,7 @@ class RolledFloorTests(unittest.TestCase):
                                       r"band here\.")
                 self.assertEqual(off.count("follows its leader here"), elite["made"] - 1, off)
                 staff.must("color on", "")
-                self.assertIn(GOLD, raw_sync(staff, "look"))
+                self.assertIn(GOLD + "(rare) ", raw_sync(staff, "look"))
 
                 # The patrol walks, a step at a time, only on its floor.
                 staff.sync(f"goto {f1['entry']}")
