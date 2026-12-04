@@ -1063,6 +1063,72 @@ bool dtune_parse( DTUNE_TABLE *t, const char *text, char *err, size_t errsz )
     return true;
 }
 
+/* A row of named fields ("name n [n ...] name n ..."): the index of each
+   name in its words, -1 ended; false when it is not one -- a value first,
+   a name with no number after it, a name twice, or more fields than fit. */
+static bool dtune_named_fields( const DTUNE_ROW *r, int *at, int max )
+{
+    int i = 0, n = 0, k;
+
+    while ( i < r->ntok )
+    {
+        if ( is_number_token( r->tok[i] ) || n + 1 >= max )
+            return false;
+        for ( k = 0; k < n; k++ )
+            if ( !strcmp( r->tok[at[k]], r->tok[i] ) )
+                return false;
+        at[n++] = i++;
+        if ( i >= r->ntok || !is_number_token( r->tok[i] ) )
+            return false;
+        while ( i < r->ntok && is_number_token( r->tok[i] ) )
+            i++;
+    }
+    at[n] = -1;
+    return n > 0;
+}
+
+/* An event.* override is laid over its default field by field (post-fix
+   audit 2, 2026-12-04): a whole row TUNE SAVE wrote before a field was
+   added (event.size champion_first, event.power champion_dmg, both Dec 4)
+   keeps every staff value and takes the default's for each field it
+   lacks, instead of failing the whole table and with it unrelated staff
+   tuning. A row that is not plain named fields -- a name twice, a value
+   with no name -- is laid whole, so the events' check refuses it as
+   before; so is a field the default lacks. out holds the default's row. */
+static void dtune_merge_fields( DTUNE_ROW *out, const DTUNE_ROW *o )
+{
+    int dat[DTUNE_MAX_TOKENS + 1], oat[DTUNE_MAX_TOKENS + 1];
+    DTUNE_ROW merged;
+    int f, k;
+
+    if ( !dtune_named_fields( out, dat, DTUNE_MAX_TOKENS + 1 )
+    ||   !dtune_named_fields( o, oat, DTUNE_MAX_TOKENS + 1 ) )
+    {
+        memcpy( out, o, sizeof(*out) );
+        return;
+    }
+    memcpy( &merged, o, sizeof(merged) );
+    for ( f = 0; dat[f] >= 0; f++ )
+    {
+        int from = dat[f], to = dat[f + 1] >= 0 ? dat[f + 1] : out->ntok;
+        bool have = false;
+
+        for ( k = 0; oat[k] >= 0; k++ )
+            if ( !strcmp( o->tok[oat[k]], out->tok[from] ) )
+                have = true;
+        if ( have )
+            continue;
+        if ( merged.ntok + ( to - from ) > DTUNE_MAX_TOKENS )
+        {
+            memcpy( out, o, sizeof(*out) );
+            return;
+        }
+        for ( k = from; k < to; k++ )
+            memcpy( merged.tok[merged.ntok++], out->tok[k], sizeof(merged.tok[0]) );
+    }
+    memcpy( out, &merged, sizeof(*out) );
+}
+
 void dtune_layer( DTUNE_TABLE *out, const DTUNE_TABLE *defaults,
                   const DTUNE_TABLE *overrides, char *dropped, size_t dsz )
 {
@@ -1090,7 +1156,10 @@ void dtune_layer( DTUNE_TABLE *out, const DTUNE_TABLE *defaults,
             }
             continue;
         }
-        memcpy( d, o, sizeof(*d) );
+        if ( !strncmp( o->key, "event.", 6 ) )
+            dtune_merge_fields( d, o );
+        else
+            memcpy( d, o, sizeof(*d) );
     }
 }
 

@@ -37,17 +37,26 @@ Commands:
           never tuning.dat -- with a "# autotune-why" line a change, then
           an `autotune` row goes to log/dungeons.tsv. The game reloads it
           at its next tick and names each change on WIZINFO. --dry-run
-          prints the proposal and writes nothing, switch or not. Exit 0
-          (done, or nothing to do), 2 (refused by the game's check), 3
-          (cannot write), 4 (no game binary to check with).
+          prints the proposal and writes nothing, switch or not. The
+          commit is under the tuning writers' lock (an flock on
+          area/dungeon, which the game takes for TUNE SAVE/RESET and
+          AUTOTUNE ON/OFF): there the switch and tuning.live.dat are read
+          again, and if the switch is no longer on or the file is not the
+          one measured, nothing is written. Exit 0 (done, or nothing to
+          do), 2 (refused by the game's check), 3 (cannot write), 4 (no
+          game binary to check with), 5 (staff changed the switch or the
+          tuning during the run: refused, logged result=conflict).
 
 Players appear by serial only; nothing here names anyone.
 """
 from __future__ import annotations
 
 import argparse
+import errno
+import fcntl
 import math
 import os
+import re
 import statistics
 import subprocess
 import sys
@@ -399,6 +408,9 @@ AUTOTUNE_STEP = 0.05        # at most 5% of a value a night
 AUTOTUNE_SWITCH = "area/dungeon_autotune.txt"
 AUTOTUNE_DEFAULTS = "area/dungeon/tuning.dat"
 AUTOTUNE_OVERRIDES = "area/dungeon/tuning.live.dat"
+AUTOTUNE_LOCK_WAIT = 30         # seconds for the tuning writers' lock (the game holds it ms)
+AUTOTUNE_HOLD_WAIT = 300        # seconds a test's TOC_AUTOTUNE_HOLD may pause the commit
+TUNE_MAX_TOKENS = 40            # dungeon_rules.h DTUNE_MAX_TOKENS
 # The only fields it may move, and the absolute range each stays inside.
 AUTOTUNE_LIMITS = {
     ("xp.run.levels", "normal"): (3.5, 4.95), ("xp.run.levels", "hard"): (3.5, 4.95),
@@ -418,12 +430,10 @@ LOOT_A_RUN = {3: 1.4, 4: 0.28, 5: 0.07}  # rare, epic, legendary a member a run
 COUNTED_ENDS = ("boss", "wipe", "empty", "limit")   # not staff CLOSE, not crash
 
 
-def tuning_read(path: Path) -> tuple[str, dict[str, list[str]]]:
-    """(version, key -> words) as dtune_parse reads it; ({}, "0") if none."""
+def tuning_parse(text: str) -> tuple[str, dict[str, list[str]]]:
+    """(version, key -> words) as dtune_parse reads it."""
     version, rows = "0", {}
-    if not path.exists():
-        return version, rows
-    for line in path.read_text(encoding="latin-1").splitlines():
+    for line in text.splitlines():
         words = line.split("#", 1)[0].split()
         if len(words) < 2:
             continue
@@ -432,6 +442,68 @@ def tuning_read(path: Path) -> tuple[str, dict[str, list[str]]]:
         else:
             rows[words[0]] = words[1:]
     return version, rows
+
+
+def tuning_read(path: Path) -> tuple[str, dict[str, list[str]]]:
+    """(version, key -> words) as dtune_parse reads it; ({}, "0") if none."""
+    if not path.exists():
+        return "0", {}
+    return tuning_parse(path.read_text(encoding="latin-1"))
+
+
+# What strtod reads whole from a tuning word (letters, digits, "._-+").
+STRTOD_WORD = re.compile(r"[+-]?(?:(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?"
+                         r"|0[xX](?:[0-9a-fA-F]+\.?[0-9a-fA-F]*|\.[0-9a-fA-F]+)(?:[pP][+-]?\d+)?"
+                         r"|(?i:inf|infinity|nan))")
+
+
+def is_number(word: str) -> bool:
+    """dungeon_rules.c's is_number_token: a word strtod reads whole."""
+    return STRTOD_WORD.fullmatch(word) is not None
+
+
+def named_fields(words: list[str]) -> list[tuple[str, list[str]]] | None:
+    """A row of named fields as (name, values), or None when it is not one
+    (a value first, a name with no number, a name twice): dtune_named_fields."""
+    out: list[tuple[str, list[str]]] = []
+    i = 0
+    while i < len(words):
+        name = words[i]
+        if is_number(name) or any(n == name for n, _ in out):
+            return None
+        i += 1
+        start = i
+        while i < len(words) and is_number(words[i]):
+            i += 1
+        if i == start:
+            return None
+        out.append((name, words[start:i]))
+    return out or None
+
+
+def tuning_layer(defaults: dict[str, list[str]],
+                 over_rows: dict[str, list[str]]) -> dict[str, list[str]]:
+    """The overrides laid over the defaults as dtune_layer does: a key the
+    defaults lack is dropped, a row replaces the default's whole, except an
+    event.* row, laid field by field -- a field an older save's row lacks
+    keeps the default's value (dtune_merge_fields)."""
+    rows = dict(defaults)
+    for key, words in over_rows.items():
+        if key not in defaults:
+            continue
+        if key.startswith("event."):
+            d, o = named_fields(defaults[key]), named_fields(words)
+            if d is not None and o is not None:
+                have = {name for name, _ in o}
+                merged = list(words)
+                for name, values in d:
+                    if name not in have:
+                        merged += [name, *values]
+                if len(merged) <= TUNE_MAX_TOKENS:
+                    rows[key] = merged
+                    continue
+        rows[key] = list(words)
+    return rows
 
 
 def tune_field(words: list[str], field: str) -> int | None:
@@ -664,12 +736,82 @@ def autotune_log(root: Path, fields: str) -> None:
         print(f"autotune: could not log to log/dungeons.tsv: {e}", file=sys.stderr)
 
 
+def switch_on(switch: Path) -> bool:
+    """As the game reads it (dungeon_autotune.c, at_load): "on" first, alone."""
+    try:
+        text = switch.read_text(encoding="latin-1")
+    except FileNotFoundError:
+        text = ""
+    return text.startswith("on") and text[2:3] in ("", " ", "\r", "\n")
+
+
+def read_bytes_or_none(path: Path) -> bytes | None:
+    try:
+        return path.read_bytes()
+    except FileNotFoundError:
+        return None
+
+
+def autotune_hold() -> None:
+    """Tests only: TOC_AUTOTUNE_HOLD=<file> pauses here, past the check and
+    before the commit, while <file> exists (<file>.waiting says it got
+    here), so staff can act mid-run."""
+    hold = os.environ.get("TOC_AUTOTUNE_HOLD")
+    if not hold:
+        return
+    Path(hold + ".waiting").write_text("waiting\n")
+    deadline = time.monotonic() + AUTOTUNE_HOLD_WAIT
+    while os.path.exists(hold) and time.monotonic() < deadline:
+        time.sleep(0.05)
+
+
+def autotune_lock(folder: Path) -> tuple[int | None, str]:
+    """The tuning writers' lock: an exclusive flock on area/dungeon, the one
+    dungeon_tune_lock takes in the game. (fd, "") held; (None, "") when the
+    file system has no flock (the re-check alone stands); (None, why) busy."""
+    fd = os.open(folder, os.O_RDONLY)
+    deadline = time.monotonic() + AUTOTUNE_LOCK_WAIT
+    while True:
+        try:
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            return fd, ""
+        except OSError as e:
+            if e.errno not in (errno.EWOULDBLOCK, errno.EAGAIN, errno.EINTR):
+                os.close(fd)
+                return None, ""
+        if time.monotonic() >= deadline:
+            os.close(fd)
+            return None, f"the tuning lock on {folder} stayed busy {AUTOTUNE_LOCK_WAIT}s"
+        time.sleep(0.05)
+
+
+def autotune_commit(root: Path, live: Path, tmp: Path, measured: bytes | None) -> str:
+    """tmp put in place of live under the lock, unless the switch is no
+    longer on or live is not the file measured: "" done, else the conflict.
+    An OSError from the rename goes to the caller."""
+    try:
+        fd, busy = autotune_lock(live.parent)
+    except OSError as e:
+        return f"cannot take the tuning lock: {e}"
+    if busy:
+        return busy
+    try:
+        if not switch_on(root / AUTOTUNE_SWITCH):
+            return "DUNGEON AUTOTUNE was turned OFF while this run measured and checked"
+        if read_bytes_or_none(live) != measured:
+            return ("tuning.live.dat changed while this run measured and checked "
+                    "(a staff TUNE SAVE or RESET); it is kept")
+        os.replace(tmp, live)
+        return ""
+    finally:
+        if fd is not None:
+            os.close(fd)
+
+
 def cmd_autotune(args) -> int:
     root = Path(args.root)
     switch = root / AUTOTUNE_SWITCH
-    # As the game reads it (dungeon_autotune.c, at_load): "on" first, alone.
-    text = switch.read_text(encoding="latin-1") if switch.exists() else ""
-    on = text.startswith("on") and text[2:3] in ("", " ", "\r", "\n")
+    on = switch_on(switch)
     if not on and not args.dry_run:
         print("The dungeon auto-balancer is OFF (DUNGEON AUTOTUNE ON in the game); nothing done.")
         return 0
@@ -684,10 +826,10 @@ def cmd_autotune(args) -> int:
         print(f"autotune: cannot write {live}; nothing done.", file=sys.stderr)
         return 3
     dver, defaults = tuning_read(defaults_path)
-    over, over_rows = tuning_read(live)
-    rows = dict(defaults)
-    rows.update({k: v for k, v in over_rows.items() if k in defaults})
-    effective = {"defaults": defaults, "rows": rows}
+    # The very bytes measured: the commit refuses if the file is not these.
+    measured = read_bytes_or_none(live)
+    over, over_rows = tuning_parse((measured or b"").decode("latin-1"))
+    effective = {"defaults": defaults, "rows": tuning_layer(defaults, over_rows)}
     summary = read_summary(root / "log" / "dungeons.tsv")
     runs = read_runs(root / "log" / "dungeons")
     measures = autotune_measures(summary, runs, dver, over, effective)
@@ -717,13 +859,14 @@ def cmd_autotune(args) -> int:
     if args.dry_run:
         print("Dry run: tuning.live.dat would be --\n" + text, end="")
         return 0
+    autotune_hold()
     tmp = live.with_name(live.name + ".autotune.tmp")
     try:
         with open(tmp, "w", encoding="latin-1") as f:
             f.write(text)
             f.flush()
             os.fsync(f.fileno())
-        os.replace(tmp, live)
+        conflict = autotune_commit(root, live, tmp, measured)
     except OSError as e:
         try:
             tmp.unlink()
@@ -731,6 +874,15 @@ def cmd_autotune(args) -> int:
             pass
         print(f"autotune: cannot write {live}: {e}; nothing done.", file=sys.stderr)
         return 3
+    if conflict:
+        try:
+            tmp.unlink()
+        except OSError:
+            pass
+        print(f"autotune: refused, nothing written: {conflict}.", file=sys.stderr)
+        autotune_log(root, f"result=conflict stamp={stamp} overrides={over} "
+                           f"keys={','.join(changed)} why={conflict}")
+        return 5
     new_version = text.split("\nversion ", 1)[1].split("\n", 1)[0]
     autotune_log(root, f"result=changed stamp={stamp} overrides={over}>{new_version} "
                        f"keys={','.join(changed)} why=" + " | ".join(reasons))

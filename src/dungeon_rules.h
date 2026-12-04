@@ -266,7 +266,9 @@ typedef struct dungeon_tuning
    key, a character no key or value has. */
 bool     dtune_parse    ( DTUNE_TABLE *t, const char *text, char *err, size_t errsz );
 /* The overrides laid over the defaults into out. A key the defaults no
-   longer have is left out and named in dropped (space-separated). */
+   longer have is left out and named in dropped (space-separated). An
+   event.* row is laid field by field: a field the override lacks (an
+   older save's whole row) keeps the default's value. */
 void     dtune_layer    ( DTUNE_TABLE *out, const DTUNE_TABLE *defaults,
                           const DTUNE_TABLE *overrides, char *dropped, size_t dsz );
 /* Every range checked; the numbers into tu. False with why in err. */

@@ -12,8 +12,10 @@ WorkingDirectory=/srv/toc/current
 # says "on" (DUNGEON AUTOTUNE ON in the game; OFF when the file is missing).
 # When on, it writes only area/dungeon/tuning.live.dat (checked first by
 # merc --dungeon-tune-check) and one row of log/dungeons.tsv; the game loads
-# the file at its next tick. Exit 2 (the check refused), 3 (cannot write) or
-# 4 (no game binary) fail the unit and change nothing.
+# the file at its next tick. Exit 2 (the check refused), 3 (cannot write),
+# 4 (no game binary) or 5 (staff turned it OFF or saved tuning while it ran:
+# its commit, under the flock on area/dungeon the game also takes, saw the
+# change) fail the unit and change nothing.
 ExecStart=/usr/bin/python3 /srv/toc/current/tools/dungeon_report.py --autotune --root /srv/toc/current
 Nice=19
 IOSchedulingClass=idle

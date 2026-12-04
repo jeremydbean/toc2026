@@ -26,11 +26,38 @@
  * The switch file also keeps the last stamp announced, so a reboot does
  * not say the same change twice. It is runtime state like
  * dungeon_switch.txt: in toc-state-sync's STATE_FILES, never deployed over.
+ *
+ * Writes are coordinated (post-fix audit 2, 2026-12-04: the tool could
+ * replace tuning.live.dat after staff turned it OFF or saved tuning while
+ * its check ran). Everyone who writes tuning.live.dat or turns the switch
+ * takes an exclusive flock(2) on the area/dungeon directory itself (no
+ * new runtime file for the deploy and state lists to know):
+ * dungeon_tune_lock below, for TUNE SAVE/RESET and AUTOTUNE ON/OFF, and
+ * the tool around its commit only. Under the lock the tool reads the
+ * switch and tuning.live.dat again and refuses (exit 5, a
+ * `result=conflict` row) if the switch is no longer on or the file is
+ * not the one it measured. The game never waits more than half a second
+ * for it; a busy lock refuses the staff command with "try again".
  */
 
+/* flock, nanosleep and open under the strict C17 builds; macOS hides
+   flock (sys/file.h) under _POSIX_C_SOURCE without its full set (as
+   update.c does). Before any header. */
+#define _DEFAULT_SOURCE
+#define _POSIX_C_SOURCE 200809L
+#if defined(__APPLE__)
+#define _DARWIN_C_SOURCE
+#endif
+
+#include <sys/types.h>
+#include <sys/file.h>
+#include <errno.h>
+#include <fcntl.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <time.h>
+#include <unistd.h>
 
 #include "merc.h"
 #include "interp.h"
@@ -46,6 +73,8 @@
 #define AUTOTUNE_WHY_MAX    12
 #define AUTOTUNE_WHY_LEN    240
 #define AUTOTUNE_FILE_MAX   ( 1L << 20 )
+#define AUTOTUNE_LOCK_DIR   "../area/dungeon"
+#define AUTOTUNE_LOCK_TRIES 20          /* 25 ms apart: half a second */
 
 typedef struct autotune_note
 {
@@ -124,6 +153,49 @@ static void at_word( const char *s, char *out, size_t size )
                           ||  ( *s >= 'A' && *s <= 'Z' ) || *s == '.' || *s == '-' || *s == '_' ) )
         out[n++] = *s++;
     out[n] = '\0';
+}
+
+/* ============================================================ the lock */
+
+/* The tuning writers' lock: an exclusive flock on area/dungeon, which the
+   nightly tool (tools/dungeon_report.py, autotune_commit) takes around its
+   re-check and rename. False only when it stayed busy; *fd is -1 when no
+   lock could be taken at all (no flock on this file system), and the
+   write goes on, the tool's re-check still standing. */
+bool dungeon_tune_lock( int *fd )
+{
+    int i;
+
+    *fd = open( AUTOTUNE_LOCK_DIR, O_RDONLY );
+    if ( *fd < 0 )
+        return true;
+    for ( i = 0; i < AUTOTUNE_LOCK_TRIES; i++ )
+    {
+        struct timespec pause;
+
+        if ( flock( *fd, LOCK_EX | LOCK_NB ) == 0 )
+            return true;
+        if ( errno != EWOULDBLOCK && errno != EAGAIN && errno != EINTR )
+        {
+            close( *fd );
+            *fd = -1;
+            return true;
+        }
+        pause.tv_sec = 0;
+        pause.tv_nsec = 25L * 1000L * 1000L;
+        nanosleep( &pause, NULL );
+    }
+    close( *fd );
+    *fd = -1;
+    return false;
+}
+
+void dungeon_tune_unlock( int fd )
+{
+    if ( fd < 0 )
+        return;
+    flock( fd, LOCK_UN );
+    close( fd );
 }
 
 /* ============================================================ the switch */
@@ -318,9 +390,19 @@ void dungeon_autotune_command( CHAR_DATA *ch, char *argument )
     one_argument( argument, arg );
     if ( !str_cmp( arg, "on" ) || !str_cmp( arg, "off" ) )
     {
+        int lock;
+
         if ( get_trust( ch ) < L5 )
         {
             send_to_char( "The auto-balancer's switch wants trust 65.\n\r", ch );
+            return;
+        }
+        /* Under the tuning lock: a nightly run past its check sees OFF
+           when it commits, or has committed before this. */
+        if ( !dungeon_tune_lock( &lock ) )
+        {
+            send_to_char( "The auto-balancer is writing tuning.live.dat this moment; nothing "
+                          "changed.  Try again.\n\r", ch );
             return;
         }
         at_on = !str_cmp( arg, "on" );
@@ -328,6 +410,7 @@ void dungeon_autotune_command( CHAR_DATA *ch, char *argument )
         if ( !at_save() )
             send_to_char( "Could not write area/dungeon_autotune.txt: it holds until the "
                           "next reboot only.\n\r", ch );
+        dungeon_tune_unlock( lock );
         snprintf( buf, sizeof(buf), "The dungeon auto-balancer is %s.\n\r",
                   at_on ? "ON: the nightly run may move its few keys"
                         : "OFF: the nightly run does nothing" );

@@ -27,6 +27,14 @@ void  dungeon_autotune_reloaded ( CHAR_DATA *ch );  /* after a staff RELOAD */
    returns true, or prints "refused: <why>" to stderr and returns false. */
 bool  dungeon_tune_check_files  ( const char *defaults, const char *overrides );
 
+/* The tuning writers' lock (an flock on area/dungeon, shared with the
+   nightly tool's commit): taken around every write of tuning.live.dat and
+   of the switch's ON/OFF. False when it stayed busy for half a second --
+   refuse and say try again; *fd is -1 when no lock could be had at all
+   (write anyway). dungeon_tune_unlock(-1) does nothing. */
+bool  dungeon_tune_lock         ( int *fd );
+void  dungeon_tune_unlock       ( int fd );
+
 /* dungeon.c (its phase 4 hook): reload the tuning as RELOAD does. 1 loaded,
    0 refused (the old table kept), -1 held because an unsaved TUNE
    experiment is in force; why says which. */

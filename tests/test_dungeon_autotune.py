@@ -19,6 +19,7 @@ every state and deploy-exclude list.
 """
 from __future__ import annotations
 
+import fcntl
 import fnmatch
 import hashlib
 import os
@@ -27,6 +28,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -468,6 +470,268 @@ class GameTests(unittest.TestCase):
             self.assertTrue(any("who=staff on=1" in r for r in rows), rows)
             self.assertTrue(any("result=loaded" in r and "how=reload" in r for r in rows), rows)
             self.assertTrue(any("result=loaded" in r and "how=tick" in r for r in rows), rows)
+
+
+# ------------------------------------------- post-fix audit 2 (Dec 4, 2026)
+
+def _shipped_row(key: str) -> str:
+    return next(line for line in (ROOT / "area" / "dungeon" / "tuning.dat")
+                .read_text(encoding="latin-1").splitlines() if line.split()[:1] == [key])
+
+
+def old_event_rows() -> tuple[str, str]:
+    """event.size and event.power as a TUNE SAVE wrote them before Dec 4's
+    champion_first and champion_dmg, with staff values in them."""
+    size = re.sub(r" champion_first \S+ \S+", "", _shipped_row("event.size"))
+    power = re.sub(r" champion_dmg \S+", "", _shipped_row("event.power"))
+    size = re.sub(r"(?<=event\.size)(\s+)champion \S+ \S+", r"\1champion 4 6", size)
+    power = re.sub(r"lesser \S+", "lesser 0.4", power)
+    assert "champion_first" not in size and "champion_dmg" not in power
+    return " ".join(size.split()), " ".join(power.split())
+
+
+def old_overrides(version: int) -> str:
+    size, power = old_event_rows()
+    return f"version {version}\nfloors normal 3 hard 5\n{size}\n{power}\n"
+
+
+def hold_tool(root: Path, hold: Path) -> subprocess.Popen:
+    """The tool, paused past its check and before its commit until `hold`
+    goes (TOC_AUTOTUNE_HOLD); returns once it is there."""
+    hold.write_text("hold\n")
+    proc = subprocess.Popen([sys.executable, str(TOOL), "--autotune", "--root", str(root),
+                             "--merc", str(MERC)], stdout=subprocess.PIPE,
+                            stderr=subprocess.PIPE, text=True,
+                            env={**os.environ, "TOC_AUTOTUNE_HOLD": str(hold)})
+    waiting = Path(str(hold) + ".waiting")
+    deadline = time.monotonic() + 120
+    while not waiting.exists():
+        if proc.poll() is not None or time.monotonic() > deadline:
+            out, err = proc.communicate()
+            raise AssertionError(f"the tool never reached its commit: {out}{err}")
+        time.sleep(0.05)
+    waiting.unlink()
+    return proc
+
+
+def release(proc: subprocess.Popen, hold: Path) -> tuple[int, str]:
+    hold.unlink()
+    out, err = proc.communicate(timeout=120)
+    return proc.returncode, out + err
+
+
+class DirLock:
+    """The tuning writers' lock, held by the test (as the game holds it)."""
+
+    def __init__(self, folder: Path) -> None:
+        self.folder = folder
+
+    def __enter__(self) -> "DirLock":
+        self.fd = os.open(self.folder, os.O_RDONLY)
+        fcntl.flock(self.fd, fcntl.LOCK_EX)
+        return self
+
+    def __exit__(self, *exc) -> None:
+        os.close(self.fd)
+
+
+@unittest.skipIf(MERC is None, "no built server binary (the game's check is the merc binary)")
+class CommitRaceTests(unittest.TestCase):
+    """Staff acting while the tool measures and checks: its commit, under
+    the lock, sees the change and writes nothing (exit 5, result=conflict)."""
+
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.w = World(Path(self._tmp.name) / "world")
+        self.hold = Path(self._tmp.name) / "hold"
+
+    def tearDown(self) -> None:
+        self._tmp.cleanup()
+
+    def test_staff_off_while_the_check_runs_is_not_overridden(self) -> None:
+        self.w.runs(40, died=True)
+        proc = hold_tool(self.w.root, self.hold)
+        (self.w.root / SWITCH).write_text("off\nannounced 5\n")    # DUNGEON AUTOTUNE OFF
+        code, said = release(proc, self.hold)
+        self.assertEqual(code, 5, said)
+        self.assertIn("turned OFF", said)
+        self.assertFalse((self.w.root / LIVE).exists())
+        self.assertFalse(list((self.w.root / "area" / "dungeon").glob("*.tmp")))
+        self.assertIn("result=conflict", self.w.log_rows()[-1])
+        self.assertIn("turned OFF", self.w.log_rows()[-1])
+
+    def test_staff_tuning_saved_while_the_check_runs_is_kept(self) -> None:
+        (self.w.root / LIVE).write_text("version 3\nfloors normal 3 hard 5\n")
+        self.w.runs(40, died=True, overrides="3")
+        proc = hold_tool(self.w.root, self.hold)
+        saved = "version 4\nfloors normal 2 hard 5\n"                  # DUNGEON TUNE SAVE
+        (self.w.root / LIVE).write_text(saved)
+        code, said = release(proc, self.hold)
+        self.assertEqual(code, 5, said)
+        self.assertIn("tuning.live.dat changed", said)
+        self.assertEqual((self.w.root / LIVE).read_text(), saved, "staff's save kept")
+        self.assertIn("result=conflict", self.w.log_rows()[-1])
+        # An announcement-only rewrite of the switch (still on), and the
+        # file rewritten with the same bytes, are no conflict.
+        self.w.runs(40, start=100, died=True, overrides="4")
+        proc = hold_tool(self.w.root, self.hold)
+        (self.w.root / SWITCH).write_text("on\nannounced 9\n")
+        (self.w.root / LIVE).write_text(saved)
+        code, said = release(proc, self.hold)
+        self.assertEqual(code, 0, said)
+        self.assertIn("role.dmg", self.w.live())
+
+    def test_the_commit_waits_for_the_lock(self) -> None:
+        self.w.runs(40, died=True)
+        proc = hold_tool(self.w.root, self.hold)
+        with DirLock(self.w.root / "area" / "dungeon"):
+            self.hold.unlink()
+            time.sleep(1.0)
+            self.assertIsNone(proc.poll(), "waits while the game holds the lock")
+            self.assertFalse((self.w.root / LIVE).exists())
+            # What the game writes under the lock, the tool sees after it.
+            (self.w.root / LIVE).write_text("version 1\nfloors normal 3 hard 5\n")
+        out, err = proc.communicate(timeout=120)
+        self.assertEqual(proc.returncode, 5, out + err)
+        self.assertEqual((self.w.root / LIVE).read_text(), "version 1\nfloors normal 3 hard 5\n")
+
+
+@unittest.skipIf(MERC is None, "no built server binary (the game's check is the merc binary)")
+class OldEventRowTests(unittest.TestCase):
+    """An overrides file saved before event.size champion_first and
+    event.power champion_dmg: the missing fields take the default, the
+    staff values stay, a bad or doubled field is still refused."""
+
+    DAT = ROOT / "area" / "dungeon" / "tuning.dat"
+
+    def check(self, text: str) -> tuple[bool, str]:
+        return dungeon_report.autotune_check(MERC, self.DAT, text)
+
+    def test_tune_check_takes_an_old_row_and_refuses_bad_fields(self) -> None:
+        ok, said = self.check(old_overrides(7))
+        self.assertTrue(ok, said)
+        self.assertRegex(said, r"^ok 7 [0-9a-f]{8}$")
+        size, power = old_event_rows()
+        for bad, why in ((size.replace("champion 4 6", "champion 4 6 champion 4 6"),
+                          "event.size: champion twice"),
+                         (power + " bogus 1", "no field bogus"),
+                         (power.replace("lesser 0.4", "lesser 7"), "lesser must be"),
+                         (size.replace("champion 4 6", "champion 6 4"), "least is above"),
+                         (power.replace("lesser 0.4", "lesser"), "lesser"),
+                         ("event.size 3 5", "no field 3")):
+            with self.subTest(bad=bad):
+                ok, said = self.check(f"version 7\nfloors normal 3 hard 5\n{bad}\n")
+                self.assertFalse(ok, bad)
+                self.assertIn(why, said)
+
+    def test_the_tools_layering_is_the_games(self) -> None:
+        defaults = dungeon_report.tuning_read(self.DAT)[1]
+        rows = dungeon_report.tuning_layer(defaults,
+                                           dungeon_report.tuning_parse(old_overrides(7))[1])
+        self.assertEqual(rows["floors"], ["normal", "3", "hard", "5"])
+        size, power = rows["event.size"], rows["event.power"]
+        self.assertEqual(size[:3], ["champion", "4", "6"], "staff's value")
+        self.assertEqual(size[size.index("champion_first") + 1:][:2],
+                         defaults["event.size"][defaults["event.size"].index("champion_first")
+                                                + 1:][:2])
+        self.assertEqual(power[power.index("lesser") + 1], "0.4")
+        self.assertEqual(power[power.index("champion_dmg") + 1],
+                         defaults["event.power"][defaults["event.power"].index("champion_dmg")
+                                                 + 1])
+        # A doubled field is laid whole, for the game's check to refuse.
+        doubled = ["champion", "4", "6", "champion", "4", "6"]
+        self.assertEqual(dungeon_report.tuning_layer(defaults, {"event.size": doubled})
+                         ["event.size"], doubled)
+
+    def test_auto_tune_over_an_old_row_keeps_it(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            w = World(Path(tmp))
+            (w.root / LIVE).write_text(old_overrides(3))
+            w.runs(40, died=True, overrides="3")
+            done = w.tool()
+            self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+            live = w.live()
+            size, power = old_event_rows()
+            self.assertEqual(" ".join(["event.size"] + live["event.size"]), size)
+            self.assertEqual(" ".join(["event.power"] + live["event.power"]), power)
+            self.assertEqual(live["floors"], ["normal", "3", "hard", "5"])
+            self.assertIn("role.dmg", live)
+            ok, said = self.check((w.root / LIVE).read_text())
+            self.assertTrue(ok, said)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class RaceAndOldRowGameTests(unittest.TestCase):
+    def test_staff_off_and_save_beat_a_paused_run_and_old_rows_load(self) -> None:
+        with LiveMud(clock="freeze", extra_env=ENV) as mud:
+            make(mud, "Zdatrace", Levl=70, Room=HALL)
+            live = mud.root / LIVE
+            hold = mud.root / "log" / "autotune.hold"
+            with open(mud.root / "log" / "dungeons.tsv", "a") as f:
+                for i in range(1, 41):
+                    f.write(end_row(9000 + i, died=True))
+            with mud.connect(timeout=120) as staff:
+                login(staff, "Zdatrace", PW)
+                staff.must("dungeon autotune on", "auto-balancer is ON")
+                # Staff OFF while the tool is past its check.
+                proc = hold_tool(mud.root, hold)
+                staff.must("dungeon autotune off", "auto-balancer is OFF")
+                code, said = release(proc, hold)
+                self.assertEqual(code, 5, said)
+                self.assertFalse(live.exists())
+                # Staff TUNE SAVE while the tool is past its check.
+                staff.must("dungeon autotune on", "auto-balancer is ON")
+                proc = hold_tool(mud.root, hold)
+                staff.must("dungeon tune set floors normal 3", "Tuning now")
+                staff.must("dungeon tune save", "Saved to tuning.live.dat as overrides version 1")
+                code, said = release(proc, hold)
+                self.assertEqual(code, 5, said)
+                self.assertIn("floors normal 3", live.read_text())
+                self.assertNotIn("# autotune", live.read_text())
+                # The game takes the same lock: while it is held, both wait
+                # half a second and refuse, changing nothing.
+                with DirLock(mud.root / "area" / "dungeon"):
+                    self.assertIn("Try again", staff.must("dungeon autotune off", "Try again"))
+                    staff.must("dungeon tune set floors normal 2", "Tuning now")
+                    staff.must("dungeon tune save", "Not saved: the auto-balancer is writing")
+                self.assertIn("floors normal 3", live.read_text())
+                staff.must("dungeon autotune", "auto-balancer is ON")
+                staff.must("dungeon tune save", "Saved to tuning.live.dat as overrides version 2")
+                staff.must("dungeon autotune off", "auto-balancer is OFF")
+            rows = [r for r in (mud.root / "log" / "dungeons.tsv").read_text().splitlines()
+                    if "\tautotune\t" in r]
+            self.assertEqual(sum("result=conflict" in r for r in rows), 2, rows)
+            self.assertFalse(any("result=changed" in r for r in rows), rows)
+
+            # Old event rows: across a boot, a RELOAD, the check and TUNE SET.
+            live.write_text(old_overrides(7))
+            ok, said = dungeon_report.autotune_check(MERC, mud.root / "area" / "dungeon" /
+                                                     "tuning.dat", old_overrides(7))
+            self.assertTrue(ok, said)
+            want_hash = said.split()[2]
+            mud.restart()
+            with mud.connect(timeout=120) as staff:
+                login(staff, "Zdatrace", PW)
+                shown = staff.must("dungeon tune show", "Tuning")
+                self.assertIn(f"({want_hash}); overrides version 7", shown,
+                              "staff's tuning kept at boot, as the check laid it")
+                self.assertIn("floors normal 3 hard 5", shown)
+                # TUNE SET writes the whole row back, the default filled in.
+                said = staff.must("dungeon tune set event.power lesser 0.45", "Tuning now")
+                self.assertRegex(said, r"event\.power lesser 0\.45 .*champion_dmg 0\.85")
+                staff.must("dungeon tune reset event.power", "cleared")
+                # RELOAD of another old file; a doubled field is refused and
+                # the table in force kept.
+                live.write_text(old_overrides(8))
+                said = staff.must("dungeon reload", "Tuning reloaded", "Refused")
+                self.assertIn("Tuning reloaded", said)
+                self.assertIn("overrides version 8", staff.must("dungeon tune show", "Tuning"))
+                size, _ = old_event_rows()
+                live.write_text("version 9\n" + size.replace("champion 4 6",
+                                                             "champion 4 6 champion 4 6") + "\n")
+                said = staff.must("dungeon reload", "Tuning reloaded", "Refused")
+                self.assertIn("champion twice", said)
+                self.assertIn("overrides version 8", staff.must("dungeon tune show", "Tuning"))
 
 
 if __name__ == "__main__":

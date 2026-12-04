@@ -844,15 +844,24 @@ int dungeon_tuning_autoload( char *why, size_t whysz )
    (TOC_FAULT_FILE). */
 static bool dungeon_overrides_write( DTUNE_TABLE *table, char *err, size_t errsz )
 {
-    FILE *fp = fopen( DUNGEON_OVERRIDES_FILE ".tmp", "w" );
+    FILE *fp;
     char line[DTUNE_TOKEN * ( DTUNE_MAX_TOKENS + 2 )];
     long was = strtol( over_version, NULL, 10 );
     /* A hand-edited version word ("99999999999", "x") must not overflow. */
-    int i, version = was > 0 && was < INT_MAX - 1 ? (int) was + 1 : 1;
+    int i, lock, version = was > 0 && was < INT_MAX - 1 ? (int) was + 1 : 1;
     bool closed;
 
-    if ( fp == NULL )
+    /* The nightly auto-balancer's commit takes the same lock, and refuses
+       once it sees the file changed under it (post-fix audit 2). */
+    if ( !dungeon_tune_lock( &lock ) )
     {
+        snprintf( err, errsz, "the auto-balancer is writing tuning.live.dat this moment; "
+                  "try again" );
+        return false;
+    }
+    if ( ( fp = fopen( DUNGEON_OVERRIDES_FILE ".tmp", "w" ) ) == NULL )
+    {
+        dungeon_tune_unlock( lock );
         snprintf( err, errsz, "cannot write " DUNGEON_OVERRIDES_FILE );
         return false;
     }
@@ -870,9 +879,11 @@ static bool dungeon_overrides_write( DTUNE_TABLE *table, char *err, size_t errsz
     ||   rename( DUNGEON_OVERRIDES_FILE ".tmp", DUNGEON_OVERRIDES_FILE ) != 0 )
     {
         remove( DUNGEON_OVERRIDES_FILE ".tmp" );
+        dungeon_tune_unlock( lock );
         snprintf( err, errsz, "cannot replace " DUNGEON_OVERRIDES_FILE );
         return false;
     }
+    dungeon_tune_unlock( lock );
     snprintf( table->version, sizeof(table->version), "%d", version );
     return true;
 }
