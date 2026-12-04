@@ -30046,3 +30046,10 @@
 1796350726	coin	Astarte	51	40032	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626859
 1796350742	cmd	Astarte	51	40032	dungeon.are	standing	100	0	-	look		A low winding tunnel //   A cold wind breathes out of a crack too narrow to follow.  A crude fire // pit holds ashes that are not quite cold.	-	+
 1796350744	cmd	Astarte	51	40032	dungeon.are	standing	100	0	-	scan		a giant spider                     -to the East. // An iron golem                      -to the East. // An iron golem                      -to the far East.	-	-
+1796350747	laid	-	0	0	-	924	herb	43	a sprig of hyssop	7808	valley.are	scatter
+1796350747	laid	-	0	0	-	925	herb	44	a sprig of aconite	7875	valley.are	scatter
+1796350747	laid	-	0	0	-	926	component	62	a nightmare's hoof clipping	15087	campus.are	scatter
+1796350750	cmd	Astarte	51	40033	dungeon.are	standing	100	0	-	east		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1796350751	refused	Astarte	51	40033	dungeon.are	fighting	98	0	fight	bs	spi	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796350753	coin	Astarte	51	40033	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1226626860
+1796350756	cmd	Astarte	51	40033	dungeon.are	standing	100	0	-	get	book	You can't take that.	-	-
