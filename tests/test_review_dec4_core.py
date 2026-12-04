@@ -166,7 +166,7 @@ class EngineSourceTests(unittest.TestCase):
         pet = body(save, "void fread_pet(")
         # The no-match fallback is reached: after the switch, not inside it.
         tail = pet[pet.index('KEYS( "ShD"'):]
-        self.assertLess(tail.index("\n    \t}\n"), tail.index('bug("Fread_pet: no match.",0);'))
+        self.assertLess(tail.index("\n\t}\n"), tail.index('bug("Fread_pet: no match.",0);'))
         self.assertIn("snapshot_read_stash_objects( ch, fp )", body(save, "int snapshot_read_stash("))
         stash = body(save, "static bool snapshot_read_stash_objects(")
         self.assertIn("fread_aside_trap = &trap;", stash)
