@@ -59968,3 +59968,10 @@
 1796350224	cmd	Astarte	51	40003	dungeon.are	standing	100	0	-	scan		a Giant                            -to the West. // a Giant                            -to the far West.	-	-
 1796350233	laid	-	0	0	-	872	herb	34	an amaranth plant	1390	htower.are	scatter
 1796350233	laid	-	0	0	-	873	component	82	a vial of purple worm stinger poison	24226	crypt.are	scatter
+1796350249	cmd	Astarte	51	40004	dungeon.are	standing	100	0	-	west		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1796350249	coin	Astarte	51	40004	dungeon.are	+1	loot	autoloot	corpse of a Giant	1226626844
+1796350249	cmd	Astarte	51	40004	dungeon.are	standing	100	1	-	bs	gia	Your backstab does UNSPEAKABLE things to a Giant! [-2253] // Your backstab does UNSPEAKABLE things to a Giant! [-2252] // A Giant is DEAD!!	-	+
+1796350259	cmd	Astarte	51	40005	dungeon.are	standing	100	0	-	west		A bat-haunted gallery //   Pale fungus glows faintly in the seams of the rock.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1796350259	got	Astarte	51	40005	dungeon.are	39829	a Sound kite shield	armor	51	13790502	autoloot	corpse of a Giant
+1796350259	coin	Astarte	51	40005	dungeon.are	+1	loot	autoloot	corpse of a Giant	1226626845
+1796350259	cmd	Astarte	51	40005	dungeon.are	standing	100	2	-	bs	gia	Your backstab does UNSPEAKABLE things to a Giant! [-1924] // Your backstab does UNSPEAKABLE things to a Giant! [-2333] // A Giant is DEAD!!	-	+
