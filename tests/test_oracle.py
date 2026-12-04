@@ -973,9 +973,9 @@ class OracleUpdateGuideTests(unittest.TestCase):
         self.assertIn("the first 1,000 a day", guide)
         self.assertEqual((field("xp.run.levels", "normal"), field("xp.run.hero", "normal"),
                           tuning["xp.cap.levels"][0]),
-                         ("4.6", "7250", "5"))
+                         ("4.6", "9500", "5"))
         self.assertIn("about 4.6 levels", guide)
-        self.assertIn("about 7,250 experience", guide)
+        self.assertIn("about 9,500 experience", guide)
         self.assertEqual(field("jeweler", "unsocket"), "5")
         self.assertIn("five kills' worth", guide)
         self.assertEqual(tuning["ceiling"], ["junk", "30", "55", "common", "55", "72", "magic",

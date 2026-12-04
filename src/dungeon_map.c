@@ -507,6 +507,39 @@ void dungeon_map_item_place( int run_id, uint32_t seed, ROOM_INDEX_DATA *const *
             }
 }
 
+/* The first floor's map is out by a kill about halfway through its
+   creatures (dungeon.c's map_at): whoever still carries it hands it to
+   that kill (owner, Dec 3, 2026: a floor was cleared, three in four of
+   its creatures, and the one carrier was among the quarter left alive).
+   Nothing moves once the map is out of the creatures' hands. */
+void dungeon_map_item_claim( CHAR_DATA *victim, int run_id, ROOM_INDEX_DATA *const *rooms,
+                             int count )
+{
+    CHAR_DATA *mob;
+    OBJ_DATA *obj;
+    int i;
+
+    if ( victim == NULL || !IS_NPC(victim) || rooms == NULL )
+        return;
+    for ( obj = victim->carrying; obj != NULL; obj = obj->next_content )
+        if ( dungeon_map_item_is( obj ) && obj->value[1] == run_id )
+            return;                         /* the carrier itself */
+    for ( i = 0; i < count; i++ )
+        for ( mob = rooms[i] != NULL ? rooms[i]->people : NULL; mob != NULL;
+              mob = mob->next_in_room )
+        {
+            if ( mob == victim || !IS_NPC(mob) )
+                continue;
+            for ( obj = mob->carrying; obj != NULL; obj = obj->next_content )
+                if ( dungeon_map_item_is( obj ) && obj->value[1] == run_id )
+                {
+                    obj_from_char( obj );
+                    obj_to_char( obj, victim );
+                    return;
+                }
+        }
+}
+
 void dungeon_map_item_found( CHAR_DATA *victim, CHAR_DATA *receiver )
 {
     OBJ_DATA *obj;

@@ -450,12 +450,14 @@ class RunTests(unittest.TestCase):
                                           fail_on=DEATH)
                 xp = [int(x) for x in re.findall(r"You receive (\d+) experience points", said)]
                 self.assertTrue(xp, said[-1500:])
-                # The guardian: about half a level of the killer's own.
-                self.assertTrue(700 <= xp[0] <= 2000, xp)
+                # The guardian: about an eighth of a level of the killer's
+                # own (xp.weight mini 3 since Dec 3, 2026; half a level at 6
+                # of the old 0.2/6/10).
+                self.assertTrue(150 <= xp[0] <= 600, xp)
                 qp = re.search(r"You earn (\d+) quest points? \(floor 1 cleared\)", said)
                 self.assertTrue(qp, said[-1500:])
                 levels = member_levels(stat(staff, run), "Zdgrmort")
-                self.assertGreater(levels, 0.3)
+                self.assertGreater(levels, 0.06)
                 self.assertAlmostEqual(int(qp.group(1)), 105 * levels, delta=2)
 
                 # Floor 2 is made at the highest member's level then.

@@ -113,6 +113,7 @@ typedef struct dungeon_floor
     DLAYOUT layout;
     ROOM_INDEX_DATA *room[DLAYOUT_MAX_ROOMS];
     int    trash_total, trash_dead;
+    int    map_at;          /* floor 1: the kill by which the map is out (Dec 3, 2026) */
     bool   mini_dead, boss_dead;
     time_t entered;
     /* Dec 2026: the floor's modifier (DMOD_), and the room of its side
@@ -281,6 +282,34 @@ static DUNGEON_RUN *dungeon_run_at( const ROOM_INDEX_DATA *room, int *floor, int
 bool dungeon_room( const ROOM_INDEX_DATA *room )
 {
     return dungeon_run_at( room, NULL, NULL ) != NULL;
+}
+
+/* Walking into a dungeon room, a player has a few seconds before its
+   creatures strike first -- time to look and to backstab (owner, Dec 3,
+   2026: "the mobs attack you instantly when walking in, you don't even
+   have time to backstab"). Set on every arrival in a dungeon room
+   (char_to_room), counted down once an aggression pass (aggr_update,
+   one a second), read by the passes and the running ambush (act_move).
+   A fight the player starts is not held back; an event's ambush is its
+   own and not held back either. */
+#define DUNGEON_ARRIVE_GRACE    5       /* passes: about four seconds */
+
+void dungeon_arrival_mark( CHAR_DATA *ch, const ROOM_INDEX_DATA *room )
+{
+    if ( ch != NULL && !IS_NPC(ch) )
+        ch->dungeon_arrive = dungeon_room( room ) ? DUNGEON_ARRIVE_GRACE : 0;
+}
+
+void dungeon_arrival_tick( CHAR_DATA *ch )
+{
+    if ( ch != NULL && ch->dungeon_arrive > 0 )
+        ch->dungeon_arrive--;
+}
+
+bool dungeon_arrival_grace( const CHAR_DATA *mob, const CHAR_DATA *victim )
+{
+    return mob != NULL && victim != NULL && IS_NPC(mob) && !IS_NPC(victim)
+        && mob->dungeon_tag != 0 && victim->dungeon_arrive > 0;
 }
 
 /* A floor's guardian, the one to kill for the stair down: shown
@@ -1373,6 +1402,65 @@ static const char *dungeon_milli( char *buf, size_t size, double v )
     return buf;
 }
 
+/* A guardian's own name: one of a long list of names and one of a list
+   of titles, drawn from the run's seed for its floor (owner, Dec 3, 2026:
+   "the guardian is just named 'a giant'? the guardian needs to be a named
+   mob"). A floor's name never repeats the floor above's in a run. */
+static const char *const dguardian_names[] =
+{
+    "Aldric", "Ambrose", "Arnulf", "Ashgar", "Ashka", "Askel", "Bastok", "Belisar", "Brakka",
+    "Brannoch", "Bregor", "Bryndis", "Caedmon", "Calloway", "Cassius", "Cinder", "Corvin",
+    "Crovan", "Dagmar", "Desmond", "Dravna", "Draxil", "Drogo", "Drusilla", "Durnak", "Eamon",
+    "Ebon", "Edda", "Eldrith", "Erebus", "Esker", "Faelan", "Faust", "Fengar", "Fenwick",
+    "Fyrsta", "Galdur", "Garrick", "Gormund", "Gorrim", "Grimald", "Grisel", "Gunnhild",
+    "Hadrik", "Halvard", "Harrow", "Helka", "Hestra", "Hroth", "Hulda", "Ilsabet", "Ingrith",
+    "Ishmar", "Isolt", "Ivar", "Ivo", "Jago", "Jarnek", "Jessamine", "Jorund", "Kaelith",
+    "Katla", "Kesh", "Kolbra", "Korvath", "Kragg", "Krull", "Leofric", "Lorcan", "Lothar",
+    "Lucan", "Lysander", "Mabon", "Magda", "Malgorn", "Maugrim", "Mirka", "Mordreth",
+    "Morvane", "Morwen", "Nerys", "Nestor", "Nimue", "Nokk", "Norrin", "Nyxa", "Obrecht",
+    "Oriel", "Orla", "Orsk", "Ossian", "Ostrava", "Pellam", "Percival", "Peregrin", "Prydd",
+    "Pyke", "Quillon", "Quorra", "Ragnor", "Revna", "Rhosk", "Roderick", "Rurik", "Rusk",
+    "Sabeth", "Saskia", "Selvane", "Sigrun", "Skarn", "Sorrel", "Stavros", "Sythra", "Tamsin",
+    "Tarnwick", "Thane", "Thessaly", "Thorne", "Torvin", "Tybalt", "Ulfric", "Ulmo", "Ulreth",
+    "Urgal", "Ursel", "Uther", "Varga", "Varnak", "Vashti", "Velka", "Velkor", "Vesper",
+    "Vidar", "Vorgath", "Warrick", "Wendel", "Wilhelmina", "Wulfgar", "Wystan", "Xandor",
+    "Xerxa", "Yngvar", "Yorick", "Yrsa", "Ysolde", "Yvaine", "Zaleth", "Zephra", "Zoltan",
+    "Zorvek", "Zuriel",
+};
+static const char *const dguardian_titles[] =
+{
+    "the Unyielding", "the Stairwarden", "Keeper of the Deep Stair", "the Gatekeeper",
+    "the Ironbound", "the Watchful", "the Grim", "the Unbroken", "the Sleepless",
+    "the Hollow-Eyed", "Warden of the Dark", "the Old Sentinel", "the Last Door",
+    "Stair-Holder", "the Patient", "the Unbending", "the Scarred", "the Bloodsworn",
+    "the Stonehearted", "Holder of the Way Down", "the Grey Ward", "the Oathbound",
+    "the Ever-Watching", "the Pitiless", "the Doorbreaker", "the Unsleeping",
+    "the Long-Toothed", "Bane of Delvers", "the Ashen", "the Cold", "the Wrathful",
+    "the Silent", "Keeper of Keys", "the Stair-Sworn", "the Black Warden", "the Undying",
+    "the Gaunt", "the Vigilant", "Shield of the Deep", "the Merciless", "the Twice-Slain",
+    "the Iron Warden", "the Bone Warden", "the Barred Way", "the Stubborn", "the Hungry",
+    "the Forsaken", "Watcher Below", "the Chained", "the Faithful", "the Cruel",
+    "Lord of the Landing", "the Stair-Bound", "the Bitter", "the Deep Warden",
+    "the Last Guard",
+};
+#define DGUARD_NAMES    ( (int) ( sizeof(dguardian_names) / sizeof(dguardian_names[0]) ) )
+#define DGUARD_TITLES   ( (int) ( sizeof(dguardian_titles) / sizeof(dguardian_titles[0]) ) )
+
+static void dungeon_guardian_name( const DUNGEON_RUN *run, int f, char *buf, size_t size )
+{
+    DRNG gr;
+    int n, t;
+
+    drng_seed( &gr, run->seed, DRNG_ENEMIES, 700 );
+    n = drng_range( &gr, 0, DGUARD_NAMES - 1 );
+    t = drng_range( &gr, 0, DGUARD_TITLES - 1 );
+    /* Floor by floor along the lists, by steps prime to their lengths'
+       usual sizes: never the same name twice in a run. */
+    n = ( n + f * 37 ) % DGUARD_NAMES;
+    t = ( t + f * 11 ) % DGUARD_TITLES;
+    snprintf( buf, size, "%s %s", dguardian_names[n], dguardian_titles[t] );
+}
+
 /* Five more themes: the named unique the next dungeon_mob_new makes (a
    guardian made from its own template, in its own words), or NULL. */
 static const DUNIQUE *dungeon_mob_unique;
@@ -1429,11 +1517,16 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
         }
         else if ( role == DROLE_MINI )
         {
-            snprintf( buf, sizeof(buf), "guardian foe %s", look->player_name );
+            /* A name of its own, and what it is after it (owner, Dec 3,
+               2026): "Vorgath the Grim, a giant, stands guard here". */
+            char gname[96];
+
+            dungeon_guardian_name( run, f, gname, sizeof(gname) );
+            snprintf( buf, sizeof(buf), "guardian foe %s %s", gname, look->player_name );
             mob->name = str_dup( buf );
-            mob->short_descr = str_dup( look->short_descr );
-            snprintf( buf, sizeof(buf), "%s stands guard here, larger and grimmer than the rest.\n\r",
-                      capitalize( look->short_descr ) );
+            mob->short_descr = str_dup( gname );
+            snprintf( buf, sizeof(buf), "%s, %s, stands guard here, larger and grimmer than the rest.\n\r",
+                      gname, look->short_descr );
             mob->long_descr = str_dup( buf );
         }
         else
@@ -1471,7 +1564,14 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
     mob->damage[DICE_TYPE] = 6;
     mob->damage[DICE_BONUS] = sh_int_clamp( (long long) UMAX( 0.0, blow - n * 3.5 ) );
     mob->hitroll = level / 3;
-    mob->damroll = 0;
+    /* The blow's bonus is damroll: one_hit adds GET_DAMROLL to a mobile's
+       dice and never reads damage[DICE_BONUS], which create_mobile only
+       copies into damroll. Set to 0 here, every dungeon creature struck
+       for its dice alone -- about 21 a blow at level 51 against the 133
+       meant (owner, Dec 3, 2026: "he's barely being hit by these mobs
+       that are supposedly his level"). The mob row's dmg= was always the
+       meant blow, so the logs never showed it. */
+    mob->damroll = mob->damage[DICE_BONUS];
     for ( i = 0; i < 4; i++ )
         mob->armor[i] = 100 - 6 * level;
     if ( role == DROLE_BOSS && dungeon_has_affix( run, DAFFIX_STONESKIN ) )
@@ -1733,7 +1833,17 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
     fl->trash_total = placed;
     fl->trash_dead = 0;
     if ( f == 0 )   /* phase 3a: the tattered map, to one of them */
+    {
+        DRNG mr;
+
         dungeon_map_item_place( run->id, run->seed, fl->room, fl->layout.count );
+        /* And out by a kill somewhere about halfway through the floor's
+           creatures, whoever carried it (owner, Dec 3, 2026): before the
+           three in four that clear it. */
+        drng_seed( &mr, run->seed, DRNG_MAP, 1 );
+        fl->map_at = placed > 0 ? drng_range( &mr, UMAX( 1, placed * 35 / 100 ),
+                                              UMAX( 1, placed * 55 / 100 ) ) : 0;
+    }
 
     /* The guardian holds the stair (or the boss's door), and may carry the
        vault key; otherwise it lies somewhere on the floor. */
@@ -2421,6 +2531,8 @@ static long dungeon_level_cost( CHAR_DATA *ch )
     return cost > 0 ? cost : 10000;
 }
 
+#define DUNGEON_XP_KILL_FLOOR   100.0   /* experience: the least a kill pays */
+
 bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
 {
     DUNGEON_RUN *run;
@@ -2458,6 +2570,14 @@ bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
     else
         offered = units * ( ( run->hard ? tu->run_levels_hard : tu->run_levels_normal )
                             / dungeon_units_per_run( run ) ) * gap;
+    /* Every kill at least DUNGEON_XP_KILL_FLOOR experience (owner, Dec 3,
+       2026: "every kill should at least give 100 experience", "100+ seems
+       to be something players look for in their leveling"): an ordinary
+       creature drawn a few levels under you paid as little as 12. Still
+       under the run's cap and taper below. A summoner's add and a kill
+       with no level gap weight (far beneath you) pay nothing, as before. */
+    if ( gap > 0.0 && offered < DUNGEON_XP_KILL_FLOOR / cost )
+        offered = DUNGEON_XP_KILL_FLOOR / cost;
     paid = dxp_after_cap( offered, m->levels, tu->kill_max, tu->cap_levels, tu->cap_taper, &cut );
     xp = (int) UMIN( paid * cost + 0.5, (double) INT_MAX / 4 );
     /* Rested experience only well below the taper, so the cap never takes
@@ -2546,6 +2666,8 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
 
         if ( receiver != NULL && IS_NPC(receiver) && receiver->master != NULL )
             receiver = receiver->master;
+        if ( f == 0 && role == DROLE_TRASH && fl->trash_dead + 1 == fl->map_at )
+            dungeon_map_item_claim( victim, run->id, fl->room, fl->layout.count );
         dungeon_map_item_found( victim, receiver );     /* phase 3a */
         {
             /* Wave B: the kill, by the killer's serial. */
@@ -2647,6 +2769,57 @@ bool dungeon_vault_lock( const ROOM_INDEX_DATA *room, const EXIT_DATA *pexit )
         && dungeon_room( room );
 }
 
+/* Walking out past a creature is not leaving it behind (owner, Dec 3,
+   2026: "we don't want players able to just run through the dungeon and
+   farm the guardians only"). A player who tries to leave a room by a real
+   way while one of its creatures that would strike first stands idle --
+   the arrival grace or the luck of the aggression roll kept it back --
+   may be caught: it lunges into the way and the fight begins there. A
+   chance, not a wall (owner: "not every single one forcing you to fight
+   if you're quick", "it can also look at luck"): one roll a try, half
+   the time, less by DUNGEON_SLIP_LUCK for each point of luck held
+   (clover_luck), and a slip that only luck made says so. Staff, a fight
+   already on, a ghost and an escape's grace (abilities_hero.c) pass, and
+   a creature that cannot see you does not lunge. */
+#define DUNGEON_HELD_PCT        50
+#define DUNGEON_SLIP_LUCK       12      /* luck 3: 14 in a hundred */
+
+static bool dungeon_held_back( CHAR_DATA *ch, int door )
+{
+    EXIT_DATA *pexit;
+    CHAR_DATA *mob;
+    int chance;
+
+    if ( IS_NPC(ch) || is_staff( ch ) || ch->fighting != NULL || IS_AFFECTED2(ch, AFF2_GHOST)
+    ||   escape_grace_holds( ch ) || door < 0 || door > DIR_SOUTHWEST
+    ||   ( pexit = ch->in_room->exit[door] ) == NULL || pexit->u1.to_room == NULL
+    ||   IS_SET(pexit->exit_info, EX_SECRET) )
+        return false;
+    for ( mob = ch->in_room->people; mob != NULL; mob = mob->next_in_room )
+        if ( IS_NPC(mob) && mob->dungeon_tag != 0 && IS_SET(mob->act, ACT_AGGRESSIVE)
+        &&   mob->fighting == NULL && IS_AWAKE(mob) && !IS_AFFECTED(mob, AFF_CALM)
+        &&   !IS_AFFECTED(mob, AFF_CHARM) && !is_cowering( mob ) && can_see( mob, ch ) )
+        {
+            int roll = number_percent( );
+
+            chance = DUNGEON_HELD_PCT - DUNGEON_SLIP_LUCK * clover_luck( ch );
+            if ( roll > chance )
+            {
+                /* Luck alone saved it: say so (owner, Dec 3, 2026). */
+                if ( roll <= DUNGEON_HELD_PCT )
+                    act( "{0ALuck is with you: you slip past $N before it can lunge.{00",
+                         ch, NULL, mob, TO_CHAR );
+                return false;           /* quick, or lucky: away */
+            }
+            act( "$N lunges into your path before you can get away!", ch, NULL, mob, TO_CHAR );
+            act( "$N lunges into $n's path.", ch, NULL, mob, TO_ROOM );
+            ch->dungeon_arrive = 0;
+            multi_hit( mob, ch, TYPE_UNDEFINED );
+            return true;
+        }
+    return false;
+}
+
 bool dungeon_move_refused( CHAR_DATA *ch, int door )
 {
     DUNGEON_RUN *run;
@@ -2656,6 +2829,8 @@ bool dungeon_move_refused( CHAR_DATA *ch, int door )
 
     if ( ch == NULL || ( run = dungeon_run_at( ch->in_room, &f, &idx ) ) == NULL )
         return false;
+    if ( dungeon_held_back( ch, door ) )
+        return true;
     fl = &run->floor[f];
     /* Dec 2026: the side passage to the vault level, a compass way. */
     if ( fl->passage >= 0 && door == fl->passage_dir && f < run->floors && idx == fl->passage )

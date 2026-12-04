@@ -2250,6 +2250,7 @@ void char_to_room( CHAR_DATA *ch, ROOM_INDEX_DATA *pRoomIndex )
     ch->in_room         = pRoomIndex;
     ch->next_in_room    = pRoomIndex->people;
     pRoomIndex->people  = ch;
+    dungeon_arrival_mark( ch, pRoomIndex );     /* a few seconds' grace */
 
     /* A portal, a teleport or a recall ring moves a character with no
        command to show for it, so every arrival is written down. After the

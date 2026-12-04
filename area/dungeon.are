@@ -34,11 +34,15 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     elites, patrols and ambushes, chests that are mimics or cursed, a
     treasure runner, a wandering merchant, lore books, shrines with
     other blessings, more traps and challenge rooms.
-  - Most experience comes from the guardians and the boss, and a run
-    gives at most five levels.  Below level 50, clearing a floor (its
-    guardian and three in four of its creatures) pays quest points for
-    the levels you gained there; at 50 and above it pays 50, and the
-    boss 80, up to a daily limit.
+  - Every creature pays its share of experience, at least a hundred a
+    kill, and a run gives at most five levels.  Below
+    level 50, clearing a floor (its guardian and three in four of its
+    creatures) pays quest points for the levels you gained there; at 50
+    and above it pays 50, and the boss 80, up to a daily limit.
+  - Walking into a room, you have a few seconds before its creatures
+    strike: time to look, or to backstab.  Try to walk out past them,
+    though, and one may lunge into your way and start the fight; luck
+    helps you slip by.
   - No recall and no player killing inside.  Death is an ordinary
     death: DUNGEON RETURN takes you back, from anywhere a recall would
     work.  If everyone is out, the dungeon collapses in five minutes; a
@@ -55,10 +59,12 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     takes you back to the very room you left, once.  Vault keys and the
     tattered map stay behind in that room.  No portal once the boss is
     dead: the light home is open.
-  - One creature of the first floor carries a tattered dungeon map, found
-    for whoever kills it.  Held, it shows every floor of its run whole on
-    the Mudlet map; LOOK MAP or READ MAP draws the floor you stand on.  It
-    stays in its run: it crumbles when you leave, die there, or log out.
+  - A creature of the first floor carries a tattered dungeon map, found
+    for whoever kills it, and it is found by the time about half the
+    floor's creatures are slain.  Held, it shows every floor of its run
+    whole on the Mudlet map; LOOK MAP or READ MAP draws the floor you
+    stand on.  It stays in its run: it crumbles when you leave, die
+    there, or log out.
   - Ten kinds of dungeon, drawn for each run, each with its own creatures
     and its own bosses:
       crypt     a sunken crypt of the restless dead
@@ -183,7 +189,8 @@ Each floor rolls its own when it is made; no two alike.
     guardian's pieces.
   - A wandering merchant sells a few draughts and scrolls (LIST, BUY) and
     leaves a while after you find him.  Nobody may harm him.
-  - Lore books: READ BOOK.
+  - Lore books: READ BOOK.  Someone scrawled in the margin who holds
+    the way on, and which way to go from the book to reach it.
   - Shrines (DUNGEON SHRINE) may bless with speed, protection (armour),
     power (strength and damroll) or fortune (coin on every kill) for ten
     minutes instead; each still works once.

@@ -5710,6 +5710,23 @@ void do_smite( CHAR_DATA *ch, char *argument )
 }
 
 
+/* A backstab that kills leaves a second's pause, not the skill's six
+   (owner, Dec 3, 2026: "the wait after a backstab when it kills is too
+   long"): the fight is over, and the next victim is the point. A miss or
+   a blow that leaves the victim standing keeps the full wait. */
+#define BACKSTAB_KILL_WAIT      PULSE_PER_SECOND
+
+static void backstab_kill_wait( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    if ( IS_NPC(ch) || ch->fighting != NULL )
+        return;
+    /* Dead: a mobile is extracted (its memory on the free list), a
+       player is moved to the altar. */
+    if ( !char_is_live( victim ) || victim->position == POS_DEAD
+    ||   victim->in_room != ch->in_room )
+        ch->wait = UMIN( ch->wait, BACKSTAB_KILL_WAIT );
+}
+
 void do_backstab( CHAR_DATA *ch, char *argument )
 {
     char arg[MAX_INPUT_LENGTH];
@@ -5862,6 +5879,7 @@ void do_backstab( CHAR_DATA *ch, char *argument )
     if ((chance >= number_percent()) && chance !=0)
     {
       fatality(ch,victim);
+      backstab_kill_wait( ch, victim );
       return;
     }
 
@@ -5876,6 +5894,7 @@ void do_backstab( CHAR_DATA *ch, char *argument )
     {
 	check_improve(ch,gsn_backstab,true,1);
 	multi_hit( ch, victim, gsn_backstab );
+	backstab_kill_wait( ch, victim );
     }
     else
     {

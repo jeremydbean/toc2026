@@ -418,18 +418,21 @@ herald walks Dresden telling newcomers the way (HELP DUNGEON HERALD).
 ## Dungeons: how much experience (XP) a run gives, the five-level cap and the taper
 
 Dungeon XP (experience) is a share of your own level, so being carried by stronger friends
-gains nothing extra. Most of it comes from guardians and the boss.
+gains nothing extra. Most of it comes from the ordinary creatures (since Dec 3, 2026;
+before then from the guardians and the boss).
 
 - A Normal run is worth about 4.6 levels below level 50. At your own level an
-  ordinary creature is worth about 0.02 of a level (a floor's creatures
-  together about 0.4), a guardian about 0.53 and the boss about 0.88.
+  ordinary creature is worth about 0.04 of a level, and every kill pays at
+  least 100 experience (a floor's creatures together about 0.9), a guardian
+  about 0.125 and the boss about 0.33.
   Creatures below you pay less, ones above you more (up to 1.5 times).
 - No single kill pays more than 1.0 level.
 - The cap is 5 levels a run. From 4 levels gained in a run each kill pays less
   and less, so a run never quite reaches 5. Rested experience is added only
   while you are well below 4 levels gained.
-- Heroes (51 and up) earn about 7,250 experience a full run: a guardian about
-  840, the boss about 1,390.
+- Heroes (51 and up) earn about 9,500 experience a full run: an ordinary
+  creature about 86 (over 120 at your own level), a guardian about 260, the
+  boss about 690.
 - At level 50 you earn no experience (as anywhere at 50), nor at the highest
   level your remorts allow (54 plus remorts).
 

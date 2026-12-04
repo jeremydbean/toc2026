@@ -67,6 +67,8 @@ void  dungeon_map_item_place ( int run_id, uint32_t seed, ROOM_INDEX_DATA *const
                                int count );
 /* dungeon_death: the carrier's map is the killer's to take. */
 void  dungeon_map_item_found ( CHAR_DATA *victim, CHAR_DATA *receiver );
+void  dungeon_map_item_claim ( CHAR_DATA *victim, int run_id, ROOM_INDEX_DATA *const *rooms,
+                               int count );
 /* A map crumbles (with a line to whoever holds it) and is extracted; true
    when obj was one. dungeon_strip_keys asks it of everything it strips. */
 bool  dungeon_map_item_strip ( OBJ_DATA *obj );

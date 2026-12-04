@@ -1124,18 +1124,100 @@ static const char *dev_lore_page( const char *theme, DRNG *r )
     return "The pages have rotted past reading.\n\r";
 }
 
+/* A lore book's margin: who holds the way on, and the first step towards
+   it from the book's own room (owner, Dec 3, 2026: "make them have a
+   hint or something"). The floor's walk, as DUNGEON's (compass ways, no
+   secret ones); the keeper read from the room it stands in, so a named
+   guardian or boss is named as the room shows it. Empty if none. */
+static void dev_lore_hint( const DEVENT_FLOOR *fi, int from, char *buf, size_t size )
+{
+    int dist[DLAYOUT_MAX_ROOMS], step[DLAYOUT_MAX_ROOMS], queue[DLAYOUT_MAX_ROOMS];
+    int head = 0, tail = 0, i, d, j, n = -1, first = -1;
+    bool last = fi->floor >= fi->floors - 1;
+    const char *keeper = NULL;
+    CHAR_DATA *mob;
+
+    buf[0] = '\0';
+    if ( from < 0 || fi->stairs < 0 || fi->stairs >= fi->count || fi->room[fi->stairs] == NULL )
+        return;
+    for ( i = 0; i < fi->count; i++ )
+        dist[i] = -1;
+    dist[from] = 0;
+    step[from] = -1;
+    queue[tail++] = from;
+    while ( head < tail )
+    {
+        i = queue[head++];
+        if ( i == fi->stairs )
+        {
+            n = dist[i];
+            first = step[i];
+            break;
+        }
+        for ( d = 0; d < 4; d++ )
+        {
+            const EXIT_DATA *ex = fi->room[i] != NULL ? fi->room[i]->exit[d] : NULL;
+
+            if ( ex == NULL || ex->u1.to_room == NULL || IS_SET(ex->exit_info, EX_SECRET)
+            ||   ( j = dev_room_index( fi, ex->u1.to_room ) ) < 0 || dist[j] >= 0 )
+                continue;
+            dist[j] = dist[i] + 1;
+            step[j] = i == from ? d : step[i];
+            queue[tail++] = j;
+        }
+    }
+    for ( mob = fi->room[fi->stairs]->people; mob != NULL; mob = mob->next_in_room )
+        if ( IS_NPC(mob) && mob->dungeon_tag != 0
+        &&   ( last ? !dungeon_guardian_mob( mob ) : dungeon_guardian_mob( mob ) ) )
+        {
+            keeper = mob->short_descr;
+            break;
+        }
+    if ( n < 0 )
+        return;
+    if ( last )
+    {
+        if ( n == 0 )
+            snprintf( buf, size, "\"%s waits right here, at the bottom of it all.\"",
+                      keeper != NULL ? keeper : "The last of them" );
+        else
+            snprintf( buf, size, "\"%s waits at the bottom of it all.  From this page go %s: "
+                      "%d room%s on.  Go carefully.\"", keeper != NULL ? keeper : "The last of them",
+                      first >= 0 ? dir_name[first] : "on", n, n == 1 ? "" : "s" );
+    }
+    else if ( n == 0 )
+        snprintf( buf, size, "\"%s holds the stair down, and it is right here.\"",
+                  keeper != NULL ? keeper : "Its guardian" );
+    else
+        snprintf( buf, size, "\"%s holds the stair down.  From this page go %s: it is %d "
+                  "room%s on.\"", keeper != NULL ? keeper : "Its guardian",
+                  first >= 0 ? dir_name[first] : "on", n, n == 1 ? "" : "s" );
+}
+
 static void dev_make_lore( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, int room )
 {
     OBJ_DATA *book = dev_object( OBJ_VNUM_DEVENT_LORE, fi->level, fi->room[room] );
     EXTRA_DESCR_DATA *ed;
-    char fields[120];
+    char fields[120], hint[400], text[MAX_STRING_LENGTH];
+    const char *page;
 
     if ( book == NULL )
         return;
     dev_group_new( df, DEVG_LORE, room );
     ed = extra_descr_new();
     ed->keyword = str_dup( "book lore crumbling pages" );
-    ed->description = str_dup( dev_lore_page( fi->theme, r ) );
+    page = dev_lore_page( fi->theme, r );
+    dev_lore_hint( fi, room, hint, sizeof(hint) );
+    if ( hint[0] != '\0' )
+    {
+        size_t len = strlen( page );
+
+        snprintf( text, sizeof(text), "%s%s\n\rScrawled in the margin, in a hurried hand:\n\r"
+                  "  %s\n\r", page, len > 0 && page[len - 1] == '\n' ? "" : "\n\r", hint );
+        ed->description = str_dup( text );
+    }
+    else
+        ed->description = str_dup( page );
     ed->next = book->extra_descr;
     book->extra_descr = ed;
     snprintf( fields, sizeof(fields), "kind=lore floor=%d room=%d", fi->floor + 1,

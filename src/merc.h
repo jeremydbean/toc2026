@@ -2689,6 +2689,10 @@ struct  char_data
     /* Dungeon events: what event a dungeon creature belongs to -- kind,
        group and affixes (dungeon_events.h DEV_MAKE); 0 for none. */
     int                 dungeon_event;
+    /* A player's arrival grace in a dungeon room: aggression passes left
+       before its creatures may strike first (dungeon_arrival_grace;
+       owner, Dec 3, 2026). Not saved. */
+    sh_int              dungeon_arrive;
 };
 
 /* Hate data */

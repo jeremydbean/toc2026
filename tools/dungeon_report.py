@@ -60,7 +60,7 @@ HOST_LOG = "/srv/toc/current/log"
 
 # Targets (section 9's list).
 LEVELS_A_RUN = (3.5, 5.0)
-HERO_XP = 7250
+HERO_XP = 9500
 HERO_XP_SLACK = 0.15
 DEATHS_A_RUN = 0.3
 WIPE_SHARE = 0.15
@@ -402,7 +402,7 @@ AUTOTUNE_OVERRIDES = "area/dungeon/tuning.live.dat"
 # The only fields it may move, and the absolute range each stays inside.
 AUTOTUNE_LIMITS = {
     ("xp.run.levels", "normal"): (3.5, 4.95), ("xp.run.levels", "hard"): (3.5, 4.95),
-    ("xp.run.hero", "normal"): (5000, 10000), ("xp.run.hero", "hard"): (6000, 12000),
+    ("xp.run.hero", "normal"): (6500, 11000), ("xp.run.hero", "hard"): (7800, 13200),
     ("role.hp", "trash"): (0.5, 1.2), ("role.hp", "boss"): (4, 8),
     ("role.dmg", "trash"): (0.7, 1.3), ("role.dmg", "mini"): (0.9, 1.7),
     ("role.dmg", "boss"): (1.0, 2.0),

@@ -3372,6 +3372,9 @@ void aggr_update( void )
 	||   wch->in_room->area->empty)
 	    continue;
 
+	/* One pass less of a dungeon arrival's grace (dungeon.c). */
+	dungeon_arrival_tick( wch );
+
 	for ( ch = wch->in_room->people; ch != NULL; ch = ch_next )
 	{
 	    int count;
@@ -3410,6 +3413,8 @@ if ( !IS_NPC(ch)
 		/* An escape's grace: no aggressive mobile attacks of
 		   its own accord for a few rounds (abilities_hero.c). */
 		&&   !escape_grace_holds( vch )
+		/* Just walked into a dungeon room: a few seconds to act. */
+		&&   !dungeon_arrival_grace( ch, vch )
 		&&   can_see( ch, vch ) )
 		{
 		    if ( number_range( 0, count ) == 0 )

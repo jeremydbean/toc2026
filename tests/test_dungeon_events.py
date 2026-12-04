@@ -510,6 +510,10 @@ class EncounterTests(unittest.TestCase):
                 lines = [line.strip() for line in lore.splitlines()
                          if len(line.strip()) > 30 and not line.startswith("#")]
                 self.assertTrue(any(line in page for line in lines), page)
+                # Its margin: who holds the way on, and the first step to it
+                # (owner, Dec 3, 2026: "make them have a hint or something").
+                self.assertIn("Scrawled in the margin, in a hurried hand:", page)
+                self.assertRegex(page, r'"[^"]+ (holds the stair down|waits)[^"]*"')
 
                 # Shrines: speed once; fortune, and coin on a kill.
                 staff.sync(f"goto {beside}")

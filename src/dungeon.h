@@ -53,6 +53,9 @@ void  dungeon_update         ( void );  /* each tick (update.c) */
 bool  dungeon_vnum           ( int vnum );   /* the runtime range */
 bool  dungeon_room           ( const ROOM_INDEX_DATA *room );
 bool  dungeon_guardian_mob   ( const CHAR_DATA *ch );     /* shown (Guardian) */
+void  dungeon_arrival_mark   ( CHAR_DATA *ch, const ROOM_INDEX_DATA *room );
+void  dungeon_arrival_tick   ( CHAR_DATA *ch );
+bool  dungeon_arrival_grace  ( const CHAR_DATA *mob, const CHAR_DATA *victim );
 int   dungeon_saved_room     ( CHAR_DATA *ch, int vnum );   /* save.c */
 int   dungeon_loaded_room    ( int vnum );                  /* save.c */
 ROOM_INDEX_DATA *dungeon_corpse_room ( int vnum );          /* corpses.c */

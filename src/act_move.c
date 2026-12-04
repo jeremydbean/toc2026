@@ -1779,6 +1779,7 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
                 !IS_AFFECTED(fch, AFF_CHARM) &&
                 !is_cowering(fch) &&           /* Intimidating Roar */
                 !escape_grace_holds(ch) &&     /* abilities_hero.c */
+                !dungeon_arrival_grace(fch, ch) &&     /* dungeon.c */
                 IS_AWAKE(fch) )
 		 {
 		   if ( ch->level < LEVEL_IMMORTAL

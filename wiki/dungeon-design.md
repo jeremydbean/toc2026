@@ -100,14 +100,18 @@ Every file:line refers to the tree at ~/toc2026-live as read on 2026-12-01. Meas
 - Below 50 the owner's 5-level cap decides. The budget sits just under it at **4.6 levels a Normal run (4.9 Hard)**, so the cap is a safety net. For heroes the 75% target decides.
 - Levelling 10 to 50 purely in dungeons takes about **7.3 hours**, against about 6 hours average in the world (remorted, measured) and about 3 hours at the best spots.
 
-**XP weights:** ordinary enemy 0.2, mini-boss 6, boss 10. One Normal run is 88×0.2 + 4×6 + 10 = 51.6 units, so **one unit is about 0.089 of a level** below 50, or **140 XP** for heroes.
+**XP weights (rebalanced Dec 3, 2026):** ordinary enemy 1, mini-boss (guardian) 3, boss 8. Ordinary kills paid about 30 XP each, which felt like nothing (owner: 100+ is what players look for in levelling), so the guardians and the boss give up most of their share to the ordinary kills. One Normal run is 88×1 + 4×3 + 8 = 108 units (110 by the tuning's nominal 90 creatures), so **one unit is about 0.042 of a level** below 50, or **86 XP** for heroes. Hero XP a run went from 7,250 to **9,500** (Hard 8,700 to 11,400), about the best spots' rate, so an ordinary kill at your own level pays well over 100.
 
 | Kill (below 50, as a fraction of your own level) | Normal | XP at 2,300 a level | Hero (51-59) |
 |---|---|---|---|
-| Ordinary enemy | 0.018 (about 2% of a level) | ~41 | ~28 |
-| Mini-boss | 0.53 | ~1,230 | ~840 |
-| Boss | 0.89 | ~2,050 | ~1,400 |
-| Whole run | **4.6** (Hard 4.9) | | **7,250** (Hard 8,700) |
+| Ordinary enemy (average of the band; at your own level x1.43) | 0.042 | ~96 (~138 at your level) | ~86 (~124 at your level) |
+| Mini-boss | 0.125 | ~290 | ~260 |
+| Boss | 0.33 | ~770 | ~690 |
+| Whole run | **4.6** (Hard 4.9) | | **9,500** (Hard 11,400) |
+
+Every kill also pays at least **100 XP** (`DUNGEON_XP_KILL_FLOOR`, still under the run's cap), so a creature drawn a few levels under you is never a 12-XP kill.
+
+Before Dec 3, 2026 the weights were 0.2 / 6 / 10 (ordinary ~41 XP below 50, ~28 hero; guardian 0.53 of a level; boss 0.89) and heroes 7,250 a run (Hard 8,700).
 
 - Kills at lower levels are weighted by `xp_compute`'s level-gap table (fight.c:4270-4290) and normalised.
 - Extra enemies from party scaling share the floor's ordinary-enemy XP, so groups cannot multiply it.
@@ -462,7 +466,7 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 - Per-run summary and aggregates by band, theme, mode, party size and tuning version.
 - Flags anything outside its target:
   - levels a run outside 3.5-5
-  - hero XP a run off 7,250 by more than 15%
+  - hero XP a run off 9,500 (7,250 before Dec 3, 2026) by more than 15%
   - more than 0.3 deaths per run, or wipes over 15%
   - quality or gem rates off target by more than 3 standard deviations
   - per class: the share of tradeable drops made for the receiver off 90%, any bound drop not made for its receiver, a ratio outside its quality's share for the aim's class, or a gem type socketed by a class whose table never names it
@@ -485,9 +489,9 @@ role.dmg          trash 1.0 mini 1.3 boss 1.5
 party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
 hard              levels 3 hp 1.4 qp 1.15
 rescale           per_floor 1
-xp.weight         trash 0.2 mini 6 boss 10
+xp.weight         trash 1 mini 3 boss 8
 xp.run.levels     normal 4.6 hard 4.9
-xp.run.hero       normal 7250 hard 8700
+xp.run.hero       normal 9500 hard 11400
 xp.kill.max       1.0
 xp.cap.levels     5
 xp.cap.taper      0.8
@@ -636,7 +640,7 @@ event.shrine      bless 2 speed 1 protection 1 power 1 fortune 1 fortune_kills 1
 2. Command DUNGEON with no alias. "dun" is unambiguous, and "del" already lands on DELETE.
 3. Levels 5-59, a 5-level entry band, re-checked per floor as a warning. Rewards are own-level fractions, so carrying gains nothing.
 4. Normal 4×20-30 rooms, Hard 5 floors, limits 90 and 110 minutes, floors generated on arrival, one-way stairs. Large, keeps pace with the party, and keeps memory flat.
-5. XP weights 0.2 / 6 / 10, 4.6 levels a run below 50 with a smooth taper to the 5-level cap; heroes 7,250 a run (75% of the best spots). Steady progress, big boss moments, no overshoot.
+5. XP weights 1 / 3 / 8 (0.2 / 6 / 10 until Dec 3, 2026, when ordinary kills paid ~30 XP), 4.6 levels a run below 50 with a smooth taper to the 5-level cap; heroes 9,500 a run (7,250 until Dec 3, about 75% of the best spots then, about the best spots' rate now). Every kill feels worth it, no overshoot.
 6. Below 50, 105 quest points per level gained; at 50+, 280 a run. Players arrive at 50 with 60-67% of their hero price, and level 50+ is 30% faster than AQUEST.
 7. Six qualities with epic at 90-96% and per-run rates of about 1.4 rare, 0.28 epic and 0.07 legendary. Excitement without flooding the top.
 8. **[RISK, hard to undo]** Epics and legendaries bind on pickup. Binding can't be added later to items already handed around.
