@@ -5714,10 +5714,10 @@ void fread_pet( CHAR_DATA *ch, FILE *fp )
 
     	    if (!str_cmp(word,"AMod"))
     	    {
-    	     	int amod[MAX_STATS], stat, n;
+                int amod[MAX_STATS], stat, n;
 
-    	     	n = fread_stat_line( fp, amod );
-    	     	for (stat = 0; stat < n; stat++)
+                n = fread_stat_line( fp, amod );
+                for (stat = 0; stat < n; stat++)
                     pet->mod_stat[stat] = amod[stat];
     	     	fMatch = true;
     	     	break;
@@ -5725,11 +5725,11 @@ void fread_pet( CHAR_DATA *ch, FILE *fp )
 
     	    if (!str_cmp(word,"Attr"))
     	    {
-    	         int attr[MAX_STATS], stat, n;
+                 int attr[MAX_STATS], stat, n;
 
-    	         n = fread_stat_line( fp, attr );
-    	         for (stat = 0; stat < n; stat++)
-    	             pet->perm_stat[stat] = (sh_int)(attr[stat]);
+                 n = fread_stat_line( fp, attr );
+                 for (stat = 0; stat < n; stat++)
+                     pet->perm_stat[stat] = (sh_int)(attr[stat]);
     	         fMatch = true;
 		 break;
     	    }
