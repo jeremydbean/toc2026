@@ -30137,3 +30137,12 @@
 1796351943	laid	-	0	0	-	981	herb	34	an amaranth plant	10067	glitter.are	scatter
 1796351943	laid	-	0	0	-	982	component	73	a roper's tentacle	7844	valley.are	scatter
 1796352007	laid	-	0	0	-	983	component	55	a unicorn horn	18143	icekeep.are	scatter
+1796352044	cmd	Astarte	51	40041	dungeon.are	standing	100	0	-	scan		An iron golem                      -to the North. // a giant spider                     -to the far South.	-	-
+1796352046	cmd	Astarte	51	40040	dungeon.are	standing	100	0	-	south		A low winding tunnel //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1796352047	cmd	Astarte	51	40041	dungeon.are	standing	100	0	-	north		A cramped side passage //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1796352048	cmd	Astarte	51	40042	dungeon.are	standing	100	0	-	north		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.  The ledge here is undercut and the	-	+
+1796352048	laid	-	0	0	-	985	herb	44	a sprig of aconite	4508	dresden.are	scatter
+1796352048	laid	-	0	0	-	986	herb	40	a clove	2435	dresden.are	scatter
+1796352052	cmd	Astarte	51	40042	dungeon.are	fighting	100	0	fight	get	all chest	I see no chest here.	-	-
+1796352054	coin	Astarte	51	40042	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626870
+1796352054	cmd	Astarte	51	40042	dungeon.are	standing	100	0	-	open	chest	I see no chest here.	-	-
