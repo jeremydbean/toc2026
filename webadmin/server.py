@@ -2532,17 +2532,37 @@ def current_area_health() -> Dict[str, Any]:
 # cut off from the rest of their area and exits with no destination are
 # known and deliberate in the old areas. scripts/area_lint.py and
 # validate.sh still report them; only the page and its counts leave them out.
+# Owner, 2026-12-04: the website's area warnings leave out everything
+# about rooms and items (area_lint still reports them all).
 WEB_HIDDEN_AREA_ISSUES = frozenset({
+    # Rooms and their exits.
     "disconnected-area-rooms",
     "restricted-isolated-rooms",
     "exit-placeholder",
+    "exit-target-missing",
+    "exit-target-invalid",
+    "one-way-exit",
+    "area-has-no-rooms",
+    # Items.
+    "object-has-no-source",
 })
+# A vnum defined twice is hidden too when it is a room's or an item's.
+WEB_HIDDEN_DUPLICATE_SECTIONS = frozenset({"rooms", "objects"})
+
+
+def web_hides_area_issue(issue: Dict[str, Any]) -> bool:
+    if issue.get("code") in WEB_HIDDEN_AREA_ISSUES:
+        return True
+    if issue.get("code") == "duplicate-vnum":
+        section = str((issue.get("detail") or {}).get("section", "")).strip("#").lower()
+        return section in WEB_HIDDEN_DUPLICATE_SECTIONS
+    return False
 
 
 def web_area_health(report: Dict[str, Any]) -> Dict[str, Any]:
     """The area-health report as the website shows it, without the hidden codes."""
     issues = [issue for issue in report.get("issues", [])
-              if issue.get("code") not in WEB_HIDDEN_AREA_ISSUES]
+              if not web_hides_area_issue(issue)]
     severities = {"critical": 0, "warning": 0, "info": 0}
     for issue in issues:
         if issue.get("severity") in severities:

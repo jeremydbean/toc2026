@@ -9299,3 +9299,11 @@ A review of main at 3915fc345 found these; each has a regression test.
   - Rough damage a pack deals before it dies, as a multiple of one trash mob: about hp × dmg × n(n+1)/2. Floor 1 went from an average of ~15.5 (n 3–5) to ~5.7 (n 2–3); deeper floors from ~15.5 to ~13.2.
   - With colour on, `dungeon_event_list_name` puts `(rare) ` ahead of a champion's or rare elite's line, inside its colour. Colour off still shows `[Champion]`/`[Elite]`, and screen readers still get `(champion)`/`(elite)`.
 - Tests: `test_dungeon_events` (`test_floor_one_packs_are_smaller_and_lighter`, the floor-1 pack size, and the coloured lines). The version 16 block in `wiki/dungeon-design.md` mirrors `tuning.dat` (`test_dungeon_core`).
+
+## Every game change gets a CHANGES entry (Dec 4, 2026)
+
+- `area/changes.dat` feeds both CHANGES in the game and the website's changes page. Luck as the sixth stat and the Dec 3 dungeon work shipped without entries, so the website never showed them (entries added Dec 4).
+- `scripts/check_changes_entry.sh`, run by `validate.sh quick` (CI's quick job, over the push's range via `TOC_WHITESPACE_BASE`), fails a push that changes `src/*.c|h`, `area/*.are` or `area/dungeon/` without touching `area/changes.dat`. For fixes, tests or refactors players won't notice, put `[no changes entry]` in a commit message. Run `TOC_WHITESPACE_BASE=origin/main bash scripts/validate.sh quick` before pushing to catch it locally.
+- Write entries for players: newest first, a first sentence under 59 characters (it's the headline), ending on its HELP topic. `tests/test_changes.py` checks the format.
+- The website's area health page (`web_area_health` in `webadmin/server.py`) now also hides every room and item finding: exits, one-way exits, area-has-no-rooms, object-has-no-source, and duplicate room/object vnums. Mobile and area-level findings stay. `area_lint` still reports everything.
+- Post-fix audit (same day): `do_crane_dance`/`do_mindblast` skip `WAIT_STATE` on a released mobile caster, `do_kick` uses `skill_untrained`, and `do_zap` rechecks `gone_after_blow` and the held rod after `hyrule_after_zap`.

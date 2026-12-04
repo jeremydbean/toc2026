@@ -219,6 +219,13 @@ check "Git whitespace check" \
   whitespace_check
 fi
 
+if want quick; then
+# The same range as the whitespace check: CI passes the push's "before".
+check "Changes entry for game changes" \
+  "add an entry to area/changes.dat, or [no changes entry] in a commit message" \
+  scripts/check_changes_entry.sh "${TOC_WHITESPACE_BASE:-}"
+fi
+
 if [ "${#failures[@]}" -eq 0 ]; then
   printf '\nValidation complete.\n'
   if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
