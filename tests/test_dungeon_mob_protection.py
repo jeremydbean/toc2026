@@ -234,7 +234,10 @@ class ProtectionLiveTests(unittest.TestCase):
                     staff.must("set obj wand v0 60", "V0 on")
                     staff.must("give wand zdmpmage", "You give")
                     mage.must("hold wand", "You hold")
-                    said = mage.sync("zap guardian")
+                    for _ in range(4):              # a wand fizzles 1 time in 100
+                        said = mage.sync("zap guardian")
+                        if "smoke and sparks" not in said:
+                            break
                     self.assertIn(refusal, said)
                     mage.sync("remove wand")
                     mage.must("junk wand", "")
