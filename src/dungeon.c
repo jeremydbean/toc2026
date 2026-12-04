@@ -1520,13 +1520,20 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
             /* A name of its own, and what it is after it (owner, Dec 3,
                2026): "Vorgath the Grim, a giant, stands guard here". */
             char gname[96];
+            char what[MAX_INPUT_LENGTH];
 
             dungeon_guardian_name( run, f, gname, sizeof(gname) );
             snprintf( buf, sizeof(buf), "guardian foe %s %s", gname, look->player_name );
             mob->name = str_dup( buf );
             mob->short_descr = str_dup( gname );
+            /* The look's short is written to start a sentence ("An evil
+               night hag"); mid-sentence its article goes lower case. */
+            snprintf( what, sizeof(what), "%s", look->short_descr );
+            if ( !str_prefix( "a ", what ) || !str_prefix( "an ", what )
+              || !str_prefix( "the ", what ) || !str_prefix( "some ", what ) )
+                what[0] = LOWER( what[0] );
             snprintf( buf, sizeof(buf), "%s, %s, stands guard here, larger and grimmer than the rest.\n\r",
-                      gname, look->short_descr );
+                      gname, what );
             mob->long_descr = str_dup( buf );
         }
         else
