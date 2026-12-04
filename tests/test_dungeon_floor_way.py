@@ -41,6 +41,16 @@ def make(mud, name: str, **fields) -> None:
     patch_player_file(mud, name, **fields)
 
 
+def goto_guardian(staff) -> None:
+    """To the floor's stair room, where its guardian keeps its post.  Not
+    `goto guardian`: any creature in the world answering to that word
+    (a world mob reset in later, a look borrowed from one) can win."""
+    run = re.findall(r"^#(\d+)", staff.must("dungeon list", "Dungeons are"), re.M)[-1]
+    stat = staff.must(f"dungeon stat {run}", "Run #")
+    stairs = re.search(r"Floor 1: level \d+, \d+ rooms \(entry \d+, stairs (\d+)\)", stat).group(1)
+    staff.sync(f"goto {stairs}")
+
+
 def room_of(staff, who: str) -> int:
     return int(re.search(r"Room: (\d+)", staff.must(f"stat char {who}", "Room:")).group(1))
 
@@ -87,7 +97,7 @@ class LiveTests(unittest.TestCase):
                 staff.must("restore zdfwmort", "restored.")
 
                 # The guardian, tagged; nothing else is.
-                staff.sync("goto guardian")
+                goto_guardian(staff)
                 look = staff.sync("look")
                 tagged = [ln for ln in look.splitlines() if "(Guardian)" in ln]
                 self.assertEqual(len(tagged), 1, look)
