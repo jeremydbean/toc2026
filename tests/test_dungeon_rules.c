@@ -670,12 +670,30 @@ static void test_party( void )
 
     dtune_builtin( &tu );
     dscale_enemy( &tu, DROLE_BOSS, 4, 1.0, false, &hp, &dmg );
-    ok = near( hp, 2.8 * 1.4 ) && near( dmg, 1.3 * 1.25 );
+    ok = near( hp, 2.8 * 1.15 ) && near( dmg, 1.3 * 1.10 );
     dscale_enemy( &tu, DROLE_TRASH, 2, 0.5, true, &hp, &dmg );
-    ok &= near( hp, 1.4 * 1.2 * 1.4 ) && near( dmg, 1.0 * 1.125 );
+    ok &= near( hp, 1.4 * 1.075 * 1.4 ) && near( dmg, 1.0 * 1.05 );
     dscale_enemy( &tu, DROLE_ADD, 1, 3.0, false, &hp, &dmg );   /* g past 1 held at 1 */
-    ok &= near( hp, 1.4 ) && near( dmg, 1.25 );
+    ok &= near( hp, 1.15 ) && near( dmg, 1.10 );
     check( ok, "party scaling composed with gear scaling and Hard mode", "wrong product" );
+
+    /* A normal run's first floor is plain; Hard's and deeper floors still
+       roll (owner, Dec 4, 2026). */
+    {
+        int s, plain = 1, hard_any = 0, later_any = 0;
+
+        for ( s = 1; s <= 400; s++ )
+        {
+            if ( dmod_roll( &tu, (uint32_t) s, 0, false ) != DMOD_NONE )
+                plain = 0;
+            if ( dmod_roll( &tu, (uint32_t) s, 0, true ) != DMOD_NONE )
+                hard_any = 1;
+            if ( dmod_roll( &tu, (uint32_t) s, 1, false ) != DMOD_NONE )
+                later_any = 1;
+        }
+        check( plain && hard_any && later_any, "a normal run's first floor rolls no modifier",
+               "rolled one" );
+    }
 }
 
 /* The new keys are checked like the old: finite, in range, in order. */

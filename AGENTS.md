@@ -9343,3 +9343,17 @@ A review of main at 3915fc345 found these; each has a regression test.
 - `test_new_abilities_stage3a` (the Vanish bout): in CI run 47223157480 the troll hadn't attacked when the 40-second wall-clock wait after VISIBLE ran out. Which of alive, present or engaged applied wasn't in the annotation. The test now runs with `clock=True` (not frozen; the graces stay wall-clock) and drives up to 40 `advance(st, aggr=1)` passes. A failure prints the troll's STAT and the thief's AFFECTS.
 - `test_afk_escape` (the cost test): CI run 47259541470 was four XP up after the no-recall attack. `check_improve` pays `2 * rating` XP, and a probe reproduced +4 per sword or shield-block improvement. A level 2 worker's kill pays a level 20 player 0 XP. The test now sets `set skill zafkpc all 100`, since nothing improves at 100%, and the no-recall step uses `rounds=0`.
 - Rule: a test that compares experience across combat must pin skills at 100% (or 0), or the improvements will move the number.
+
+## Regular dungeon runs eased (Dec 4, 2026, tuning still version 16)
+
+- Why: six solo normal runs, and none finished. The best cleared 3 of 4 floors in the 90-minute limit. A Frenzied floor 1 (every creature hasted) beat a geared level 51 thief at the first door, and his flee failed three times from a one-exit room.
+- Changes:
+  - `tuning.dat` values: `trash per_room 0.7` (was 0.9), `role.hp trash 0.55` (was 0.8), `role.dmg trash 0.85` (was 1.0), `gearscale hp 0.15 dmg 0.10` (was 0.40 and 0.25).
+  - The built-in defaults in `dungeon_rules.c` and the wiki block match the new values.
+  - `dmod_roll` gives a normal run's floor 0 no modifier. Hard keeps its odds, and staff's `DUNGEON MODIFIER` still forces one.
+  - `do_flee` uses `smoke_flee_door` in any `dungeon_room`, so every try is a real exit.
+- Effect on a geared player's trash, roughly: kill time down 45%, damage taken per fight down 55%, about 22% fewer fights. Hard trash eases the same way, since `hard hp 1.4` multiplies `role.hp`.
+- Tests:
+  - `tests/test_dungeon_regular_balance.py`.
+  - A rules-harness check that floor 0 of a normal run is plain.
+  - `test_dungeon_scaling`, `test_dungeon_autotune` and `test_dungeon_layouts` now expect the new numbers.

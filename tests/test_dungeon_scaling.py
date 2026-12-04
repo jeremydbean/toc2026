@@ -4,7 +4,7 @@ wave B compare, scaling, logging").
 Each member's worn gear is scored with the Gear Finder's model for their
 class and placed between the world's median and best gear at their level:
 g = 0 at median gear or worse, 1 at the best in every slot. A floor's
-enemies get HP x (1 + 0.40 g) and damage x (1 + 0.25 g), within
+enemies get HP x (1 + 0.15 g) and damage x (1 + 0.10 g), within
 `gearscale`'s cap; rewards never move with it. Synthetic characters only.
 """
 from __future__ import annotations
@@ -155,7 +155,7 @@ class SourceTests(unittest.TestCase):
         for fn in ("bool dungeon_award_kill(", "static void dungeon_pay_qp(",
                    "static void dungeon_floor_clear("):
             self.assertNotIn("gear", body(dungeon, fn), fn)
-        self.assertIn("gearscale         hp 0.40 dmg 0.25 floor 0 cap 1",
+        self.assertIn("gearscale         hp 0.15 dmg 0.10 floor 0 cap 1",
                       (ROOT / "area" / "dungeon" / "tuning.dat").read_text())
 
     def test_factor_is_clamped(self) -> None:
@@ -288,10 +288,10 @@ class ScalingLive(unittest.TestCase):
                             staff.must("dungeon tune reset", "")
                 (_, hp0, gen0, lv0), (_, hp1, gen1, lv1), (_, hp2, gen2, lv2) = results
                 self.assertIn("g=0.000 hp_scale=1.000 dmg_scale=1.000", gen0)
-                self.assertIn("g=1.000 hp_scale=1.400 dmg_scale=1.250", gen1)
-                self.assertIn("g=0.500 hp_scale=1.200 dmg_scale=1.125", gen2)
-                self.assertAlmostEqual(hp1 / hp0, 1.4, delta=0.01)
-                self.assertAlmostEqual(hp2 / hp0, 1.2, delta=0.01)
+                self.assertIn("g=1.000 hp_scale=1.150 dmg_scale=1.100", gen1)
+                self.assertIn("g=0.500 hp_scale=1.075 dmg_scale=1.050", gen2)
+                self.assertAlmostEqual(hp1 / hp0, 1.15, delta=0.01)
+                self.assertAlmostEqual(hp2 / hp0, 1.075, delta=0.01)
                 # The same kill pays the same, however geared.
                 self.assertEqual(lv0, lv1)
                 self.assertEqual(lv0, lv2)

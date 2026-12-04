@@ -155,10 +155,10 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
         live = self.w.live()
         self.assertEqual(set(live), {"role.dmg"}, "only the key the trend names")
-        self.assertEqual(live["role.dmg"], ["trash", "0.95", "mini", "1.235", "boss", "1.425"])
+        self.assertEqual(live["role.dmg"], ["trash", "0.808", "mini", "1.235", "boss", "1.425"])
         text = (self.w.root / LIVE).read_text()
         self.assertRegex(text, r"(?m)^# autotune \d+ ")
-        self.assertRegex(text, r"(?m)^# autotune-why role\.dmg trash 1\.0 -> 0\.95, mini 1\.3 -> "
+        self.assertRegex(text, r"(?m)^# autotune-why role\.dmg trash 0\.85 -> 0\.808, mini 1\.3 -> "
                                r"1\.235, boss 1\.5 -> 1\.425: deaths a run .* over 40 runs$")
         self.assertRegex(text, r"(?m)^version 1$")
         self.assertEqual((self.w.root / "area" / "dungeon" / "tuning.dat").read_bytes(), tuning_dat,
@@ -181,7 +181,7 @@ class ToolTests(unittest.TestCase):
         self.w.runs(40, start=300, died=True, overrides="1")
         self.assertEqual(self.w.tool().returncode, 0)
         self.assertEqual(self.w.live()["role.dmg"],
-                         ["trash", "0.903", "mini", "1.174", "boss", "1.354"])
+                         ["trash", "0.768", "mini", "1.174", "boss", "1.354"])
         self.assertIn("version 2", (self.w.root / LIVE).read_text())
 
     def test_limits_hold_and_staff_values_outside_them_are_left(self) -> None:
@@ -198,7 +198,7 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(field(live["role.dmg"], "boss"), 3.0, "outside its limits: staff's")
         self.assertIn("left to staff", done.stdout)
         # Floor times from the run files: too long, so trash hit points
-        # come down 5% (0.8 -> 0.76).
+        # come down 5% (0.55 -> 0.523).
         self.w.runs(35, start=500, overrides="4")
         for run in range(500, 535):
             (self.w.root / "log" / "dungeons" / f"20261202-{run}.tsv").write_text(
@@ -206,7 +206,7 @@ class ToolTests(unittest.TestCase):
                         for f in range(1, 5)))
         done = self.w.tool()
         self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
-        self.assertEqual(field(self.w.live()["role.hp"], "trash"), 0.76)
+        self.assertEqual(field(self.w.live()["role.hp"], "trash"), 0.523)
         self.assertEqual(field(self.w.live()["role.hp"], "boss"), 6)
 
     def test_a_proposal_the_game_refuses_is_not_written(self) -> None:
@@ -241,7 +241,7 @@ class ToolTests(unittest.TestCase):
                 done = self.w.tool("--dry-run")
                 self.assertEqual(done.returncode, 0, done.stderr)
                 self.assertIn("Dry run", done.stdout)
-                self.assertIn("role.dmg trash 0.95", done.stdout)
+                self.assertIn("role.dmg trash 0.808", done.stdout)
                 self.assertEqual(self.w.snapshot(), before)
 
     @unittest.skipIf(hasattr(os, "geteuid") and os.geteuid() == 0, "root writes anywhere")
@@ -424,7 +424,7 @@ class GameTests(unittest.TestCase):
                 said = staff.must("dungeon reload", "Dungeon auto-balancer: role.dmg")
                 self.assertIn("Tuning reloaded", said)
                 self.assertRegex(said, r"\[WIZINFO\] Dungeon auto-balancer: role\.dmg trash "
-                                       r"1\.0 -> 0\.95.*deaths a run")
+                                       r"0\.85 -> 0\.808.*deaths a run")
                 self.assertIn("role.dmg", staff.must("dungeon tune show", "Tuning"))
                 self.assertIn("loaded", staff.must("dungeon autotune status", "last change"))
                 stamp = re.search(r"(?m)^# autotune (\d+)", live.read_text()).group(1)

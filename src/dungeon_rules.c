@@ -1188,13 +1188,13 @@ static const DTUNE_FIELD dtune_fields[] =
     TI( "features", "shrine", 0, 0, 100, 50, shrine_pct ),
     TI( "features", "traps", 0, 0, 6, 1, traps_min ),
     TI( "features", "traps", 1, 0, 6, 2, traps_max ),
-    TD( "trash", "per_room", 0, 0, 3, 0.9, trash_per_room ),
+    TD( "trash", "per_room", 0, 0, 3, 0.7, trash_per_room ),
     TI( "trash", "levels", 0, -10, 0, -4, trash_levels_lo ),
     TI( "trash", "levels", 1, -10, 0, 0, trash_levels_hi ),
-    TD( "role.hp", "trash", 0, 0.1, 20, 0.8, hp_trash ),
+    TD( "role.hp", "trash", 0, 0.1, 20, 0.55, hp_trash ),
     TD( "role.hp", "mini", 0, 0.1, 20, 2.5, hp_mini ),
     TD( "role.hp", "boss", 0, 0.1, 20, 6, hp_boss ),
-    TD( "role.dmg", "trash", 0, 0.1, 10, 1.0, dmg_trash ),
+    TD( "role.dmg", "trash", 0, 0.1, 10, 0.85, dmg_trash ),
     TD( "role.dmg", "mini", 0, 0.1, 10, 1.3, dmg_mini ),
     TD( "role.dmg", "boss", 0, 0.1, 10, 1.5, dmg_boss ),
     TD( "party", "trash_hp", 0, 0, 3, 0.4, party_trash_hp ),
@@ -1228,8 +1228,8 @@ static const DTUNE_FIELD dtune_fields[] =
     TI( "band", "width", 0, 0, 59, 5, band_width ),
     TI( "band", "width_low", 0, 0, 59, 3, band_width_low ),
     TI( "band", "min_level", 0, 1, 59, 5, band_min_level ),
-    TD( "gearscale", "hp", 0, 0, 2, 0.40, gs_hp ),
-    TD( "gearscale", "dmg", 0, 0, 2, 0.25, gs_dmg ),
+    TD( "gearscale", "hp", 0, 0, 2, 0.15, gs_hp ),
+    TD( "gearscale", "dmg", 0, 0, 2, 0.10, gs_dmg ),
     TD( "gearscale", "floor", 0, 0, 1, 0, gs_floor ),
     TD( "gearscale", "cap", 0, 0, 1, 1, gs_cap ),
     TI( "loot.level_offset", "junk", 0, 0, 5, 0, level_offset[0] ),
@@ -2818,6 +2818,12 @@ int dmod_roll( const DUNGEON_TUNING *tu, uint32_t seed, int floor, bool hard )
     int pct, total = 0, k, roll;
 
     if ( tu == NULL || floor < 0 )
+        return DMOD_NONE;
+    /* A normal run's first floor is plain (owner, Dec 4, 2026: a Frenzied
+       floor 1, every creature hasted, beat a geared solo player at the
+       first door). Hard keeps its odds; staff's DUNGEON MODIFIER still
+       sets one. */
+    if ( floor == 0 && !hard )
         return DMOD_NONE;
     pct = hard ? tu->mod_pct_hard : tu->mod_pct_normal;
     for ( k = DMOD_NONE + 1; k < DMOD_N; k++ )

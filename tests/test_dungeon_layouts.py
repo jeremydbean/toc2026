@@ -646,7 +646,12 @@ class LiveSeedTests(unittest.TestCase):
                 login(staff, "Zlrstaff", PW)
                 staff.must("dungeon on", "OPEN")
                 seen = set()
-                for wanted in (lambda f: f["modifier"] != "none", lambda f: f["modifier"] == "none",
+                # A normal run's first floor never rolls a modifier (Dec 4,
+                # 2026); its later floors still do, and SIMULATE says so.
+                sims = [simulated(staff, s) for s in range(1, 41)]
+                self.assertEqual({f[0]["modifier"] for f in sims}, {"none"})
+                self.assertTrue(any(f[1]["modifier"] != "none" for f in sims if len(f) > 1))
+                for wanted in (lambda f: f["modifier"] == "none",
                                lambda f: f["shape"] not in seen):
                     seed = seed_where(staff, wanted)
                     sim = simulated(staff, seed)[0]

@@ -5,6 +5,13 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261204regularruns 2026-12-04
+Regular dungeon runs are much easier to finish.  Floors have fewer
+creatures, and the ordinary ones have less health and hit softer; good
+gear no longer makes them much tougher.  A normal run's first floor never
+has a modifier, and FLEE in a dungeon always tries a real way out.
+HELP DUNGEON.
+
 @ 20261204champions 2026-12-04
 Floor-one champion packs are smaller and softer.  On a run's first floor
 a pack is two or three champions instead of three to five, and champions

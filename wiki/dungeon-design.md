@@ -483,9 +483,9 @@ version 16
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
-trash             per_room 0.9  levels -4 0
-role.hp           trash 0.8 mini 2.5 boss 6
-role.dmg          trash 1.0 mini 1.3 boss 1.5
+trash             per_room 0.7  levels -4 0
+role.hp           trash 0.55 mini 2.5 boss 6
+role.dmg          trash 0.85 mini 1.3 boss 1.5
 party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
 hard              levels 3 hp 1.4 qp 1.15
 rescale           per_floor 1
@@ -512,7 +512,7 @@ qp.below50        per_level 105 remort 0.71
 qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
 timers            start_cooldown 20 limit_normal 90 limit_hard 110 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
-gearscale         hp 0.40 dmg 0.25 floor 0 cap 1
+gearscale         hp 0.15 dmg 0.10 floor 0 cap 1
 loot.level_offset junk 0 common 0 magic 0 rare 0
 weights.warrior     hitroll 4 damroll 4 str 2.5 dex 1 saves 0.4 con 0.3 hp 0.2 wis 0.1 int 0.1 mana 0
 weights.thief       hitroll 4 damroll 3 dex 3 str 1.8 saves 0.4 con 0.3 hp 0.2 int 0.2 wis 0.2 mana 0

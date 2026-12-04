@@ -5976,8 +5976,12 @@ void do_flee( CHAR_DATA *ch, char *argument )
 	EXIT_DATA *pexit;
 	int door;
 
-	/* In a smoke cloud every try is a real way out (abilities_trick.c). */
-	door = smoke_fills( was_in ) ? smoke_flee_door( ch, was_in ) : number_door( );
+	/* In a smoke cloud, and in a dungeon (rooms of one or two compass
+	   exits, where eight random tries of ten failed a flee from a dead
+	   end two times in five: owner, Dec 4, 2026), every try is a real
+	   way out (abilities_trick.c). */
+	door = ( smoke_fills( was_in ) || dungeon_room( was_in ) )
+	     ? smoke_flee_door( ch, was_in ) : number_door( );
 	if ( ( pexit = was_in->exit[door] ) == 0
 	||   pexit->u1.to_room == NULL
 	||   IS_SET(pexit->exit_info, EX_CLOSED)
