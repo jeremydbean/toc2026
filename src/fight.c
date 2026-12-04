@@ -6101,7 +6101,7 @@ void do_rescue( CHAR_DATA *ch, char *argument )
 
     WAIT_STATE( ch, skill_table[gsn_rescue].beats );
     if ( !IS_NPC(ch)
-    &&   ( ch->pcdata->learned[gsn_rescue] <= 0    /* untrained: no luck */
+    &&   ( skill_untrained( ch, ch->pcdata->learned[gsn_rescue] )
         || skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_rescue] ) ) )
     {
 	send_to_char( "You fail the rescue.\n\r", ch );

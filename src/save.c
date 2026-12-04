@@ -2607,9 +2607,11 @@ void player_archive_dormant( void )
     {
         /* The archive's new entries reach the disk before player/'s
            removals do: the other order left a window where a crash kept
-           neither name (review, Dec 4, 2026). */
-        durable_dir_sync( PLAYER_ARCHIVE_DIR );
-        durable_dir_sync( PLAYER_DIR );
+           neither name. durable_dir_sync flushes the directory a path is
+           in, so each is named by a "." inside it: given the directory
+           itself, it flushed the one above (review, Dec 4, 2026). */
+        durable_dir_sync( PLAYER_ARCHIVE_DIR "." );
+        durable_dir_sync( PLAYER_DIR "." );
     }
     if ( moved + failed > 0 )
     {

@@ -224,9 +224,9 @@ class LoginLockSourceTests(unittest.TestCase):
         self.assertNotIn('"Wrong password.\\n\\r"', comm)
         # Before the greeting, after a PROXY header, and before "connect
         # anyway" takes a character (review, 2026-11-09); and at the password
-        # prompt, for a lockout that began while it waited (review, Dec 4,
-        # 2026).
-        self.assertEqual(comm.count("login_lock_refusal( "), 4)
+        # and name prompts, for a lockout that began while they waited
+        # (review, Dec 4, 2026).
+        self.assertEqual(comm.count("login_lock_refusal( "), 5)
         lock = (ROOT / "src" / "loginlock.c").read_text(encoding="latin-1")
         self.assertIn("{ 900, 3600, 6 * 3600, 86400, 7 * 86400 }", lock)
         self.assertIn("#define LOCK_TRUSTED_MAX    3600", lock)

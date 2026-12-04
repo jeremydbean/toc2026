@@ -2803,7 +2803,7 @@ void do_doorbash( CHAR_DATA *ch, char *argument )
 
         WAIT_STATE( ch, skill_table[gsn_doorbash].beats );
         /* Untrained is never rescued by luck (review, Dec 4, 2026). */
-        if ( ch->pcdata->learned[gsn_doorbash] <= 0
+        if ( skill_untrained( ch, ch->pcdata->learned[gsn_doorbash] )
         ||   skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_doorbash] ) )
         {
             send_to_char( "You slam into the door but it refuses to budge.\n\r", ch);
@@ -2973,7 +2973,7 @@ static bool pick_lock_roll_fails( CHAR_DATA *ch )
     if ( IS_NPC(ch) )
 	return false;
     /* Untrained is never rescued by luck (review, Dec 4, 2026). */
-    if ( ch->pcdata->learned[gsn_pick_lock] <= 0
+    if ( skill_untrained( ch, ch->pcdata->learned[gsn_pick_lock] )
     ||   skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_pick_lock] ) )
     {
 	send_to_char( fumble[number_range( 0, 4 )], ch );
@@ -3415,7 +3415,7 @@ void do_sneak( CHAR_DATA *ch, char *argument )
     affect_strip( ch, gsn_sneak );
 
     /* Untrained is never rescued by luck (review, Dec 4, 2026). */
-    if ( IS_NPC(ch) || ( chance > 0 && skill_roll_landed( ch, number_percent( ) < chance ) ) )
+    if ( IS_NPC(ch) || ( !skill_untrained( ch, chance ) && skill_roll_landed( ch, number_percent( ) < chance ) ) )
     {
 	check_improve(ch,gsn_sneak,true,3);
 	af.type      = gsn_sneak;
@@ -3593,7 +3593,7 @@ void do_hide( CHAR_DATA *ch, char *argument )
        left a thief at 1% typing HIDE thirteen times running, hidden in
        none of them (October 2026). AFFECTS shows it either way. */
     if ( IS_NPC(ch)
-    ||   ( ch->pcdata->learned[gsn_hide] > 0       /* untrained: no luck */
+    ||   ( !skill_untrained( ch, ch->pcdata->learned[gsn_hide] )
         && skill_roll_landed( ch, number_percent( ) < ch->pcdata->learned[gsn_hide] ) ) )
     {
 	SET_BIT(ch->affected_by, AFF_HIDE);
@@ -4690,7 +4690,7 @@ void do_enter( CHAR_DATA *ch, char *argument )
      send_to_char("You are too busy fighting to step through anything.\n\r",ch);
      return;
    }
-   if ( ch->position < POS_STANDING || bladestorm_holds( ch ) )
+   if ( ch->position < POS_STANDING || is_held( ch ) || bladestorm_holds( ch ) )
    {
      send_to_char("You cannot get there from here just now.\n\r",ch);
      return;
@@ -5798,7 +5798,7 @@ void do_stealth( CHAR_DATA *ch, char *argument )
     affect_strip( ch, gsn_stealth );
 
     /* Untrained is never rescued by luck (review, Dec 4, 2026). */
-    if ( IS_NPC(ch) || ( chance > 0 && skill_roll_landed( ch, number_percent( ) < chance ) ) )
+    if ( IS_NPC(ch) || ( !skill_untrained( ch, chance ) && skill_roll_landed( ch, number_percent( ) < chance ) ) )
     {
 	check_improve(ch,gsn_stealth,true,4);
 	af.type      = gsn_stealth;

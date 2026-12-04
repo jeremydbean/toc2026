@@ -474,6 +474,15 @@ bool skill_roll_missed( CHAR_DATA *ch, bool missed )
     return missed && !skill_roll_sure( ch ) && !luck_skill_rescue( ch );
 }
 
+/* A skill the character never trained: their luck cannot stand in for it
+   (review, Dec 4, 2026), so its callers fail it before the luck-backed
+   roll above. Staff are the exception -- they never miss a skill's roll,
+   trained or not (owner, 2026-11-10). */
+bool skill_untrained( CHAR_DATA *ch, int learned )
+{
+    return learned <= 0 && !skill_roll_sure( ch );
+}
+
 /* for returning weapon information */
 int get_weapon_sn(CHAR_DATA *ch)
 {

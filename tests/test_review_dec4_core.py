@@ -184,14 +184,19 @@ class EngineSourceTests(unittest.TestCase):
         loop = body(src("comm.c"), "void game_loop_unix(")
         self.assertRegex(loop, r"if \( errno == EINTR \)\s*continue;")
         archive = body(save, "void player_archive_dormant(")
-        self.assertLess(archive.index("durable_dir_sync( PLAYER_ARCHIVE_DIR );"),
-                        archive.index("durable_dir_sync( PLAYER_DIR );"))
+        # durable_dir_sync flushes the directory a path is in: each
+        # directory is named by a "." inside it, the archive first.
+        self.assertLess(archive.index('durable_dir_sync( PLAYER_ARCHIVE_DIR "." );'),
+                        archive.index('durable_dir_sync( PLAYER_DIR "." );'))
 
     def test_login_lock_and_guard_limits(self) -> None:
         comm = src("comm.c")
         old = comm[comm.index("case CON_GET_OLD_PASSWORD:"):]
         self.assertLess(old.index("login_lock_remaining( d ) > 0"),
                         old.index("password_matches( argument, ch->pcdata->pwd )"))
+        name = comm[comm.index("case CON_GET_NAME:"):]
+        self.assertLess(name.index("login_lock_remaining( d ) > 0"),
+                        name.index("check_parse_name( argument )"))
         guard = src("connguard.c")
         self.assertIn('"TOC_GUARD_TRUSTED_PENDING", GUARD_TRUSTED_PENDING', guard)
         self.assertIn("else if ( guard_mssp_free( d ) )", guard)
@@ -232,13 +237,15 @@ class GameplaySourceTests(unittest.TestCase):
         enter = body(src("act_move.c"), "void do_enter(")
         self.assertIn("ch->fighting != NULL", enter)
         self.assertIn("bladestorm_holds( ch )", enter)
+        self.assertIn("is_held( ch )", enter)
         self.assertLess(enter.index("release_mount( ch );"), enter.index("char_from_room( ch );"))
         oracle = src("oracle.c")
         pray = body(oracle, "void do_pray(")
         self.assertEqual(pray.count("release_mount("), 2)
         self.assertIn("victim_outranks( ch, victim )", body(oracle, "void do_oracle("))
         bounce = body(src("act_obj.c"), "void do_bounce(")
-        for want in ("!dungeon_creature( victim )", "!IS_SET(victim->act, ACT_PET)",
+        for want in ("!dungeon_creature( victim )", "!dungeon_room( victim->in_room )",
+                     "!IS_SET(victim->act, ACT_PET)",
                      "!IS_AFFECTED(victim, AFF_CHARM)", "!is_protected_npc( victim )",
                      "random_scatter_room( NULL )"):
             self.assertIn(want, bounce)

@@ -4606,6 +4606,7 @@ void    duel_check      ( CHAR_DATA *ch );
 bool    duel_pair       ( const CHAR_DATA *ch, const CHAR_DATA *victim );
 bool    skill_roll_landed ( CHAR_DATA *ch, bool landed );
 bool    skill_roll_missed ( CHAR_DATA *ch, bool missed );
+bool    skill_untrained ( CHAR_DATA *ch, int learned );
 int     get_weapon_sn   ( CHAR_DATA *ch );
 int     get_weapon_skill ( CHAR_DATA *ch, int sn );
 int     get_age         ( CHAR_DATA *ch );

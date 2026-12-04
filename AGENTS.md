@@ -9218,7 +9218,7 @@ Owner playtest feedback, all in one change (`tests/test_dungeon_arrival.py`):
 A review of main at 3915fc345 found these; each has a regression test.
 
 **Wave 1 (dungeon and LCK, `tests/test_review_dec4_wave1.py`, `tests/test_luck_untrained.py`)**
-- Luck never rescues an untrained skill. Every `skill_roll_*` caller whose skill can be 0% checks it first: doorbash, pick lock, sneak, stealth, hide, rescue, steal, and sleight of hand in get/put. `TOC_LUCK_RESCUE=always` (luck.c) makes `luck_skill_rescue` land every failed roll above neutral luck, for tests only.
+- Luck never rescues an untrained skill. Every `skill_roll_*` caller whose skill can be 0% checks it first with `skill_untrained(ch, learned)` (handler.c): doorbash, pick lock, sneak, stealth, hide, rescue, steal, and sleight of hand in get/put. The helper keeps the owner's 2026-11-10 rule that staff never miss a skill's roll, trained or not (`skill_roll_sure`); a bare `learned <= 0` check broke that, and `test_direction_abbrev_and_staff_rolls` caught it. `TOC_LUCK_RESCUE=always` (luck.c) makes `luck_skill_rescue` land every failed roll above neutral luck, for tests only.
 - `MAX_COOLDOWNS` is 32. A `_Static_assert` in abilities_round.c fails the build if the cooldown table outgrows it.
 - `affect_is_unsaved()` (handler.c) is the single rule for affects that are never written: round effects and a worn set's bonus. `affect_bits_for_save` and the AffD writer both use it, so a set's bits no longer leak into AfBy.
 - `dungeon_free_floor` destroys only run fixtures (`dungeon_is_fixture`: 39800-39804, 39870-39875) and untouched loot. Untouched loot is anything with `obj->dungeon_spill`: set by `dl_place` for floor/NPC loot and by merchant stock, cleared when a player takes it (`obj_to_char` for a PC, `obj_from_obj`). A player's gear, gems and draughts left on a floor go to the hall.
@@ -9257,7 +9257,7 @@ A review of main at 3915fc345 found these; each has a regression test.
 - do_cast / obj_cast_spell return on `gone_after_blow(ch, cast_room)`, and find the victim in the room before reading `victim->master`.
 - ZAP refuses `obj == wand`. ZAP and BRANDISH stop when the caster is gone or the device is no longer held (`get_eq_char(ch, WEAR_HOLD) != wand`) before `hyrule_after_zap`, a charge or extract.
 - Login and guard:
-  - CON_GET_OLD_PASSWORD checks `login_lock_remaining` before the password.
+  - CON_GET_NAME and CON_GET_OLD_PASSWORD both check `login_lock_remaining`, so a lockout that starts while a connection waits at either prompt applies there.
   - A player's (unwatched) address may hold `GUARD_TRUSTED_PENDING` (16, `TOC_GUARD_TRUSTED_PENDING`) connections at the prompts.
   - An MSSP poll is strike-free only if nothing was typed, and only `GUARD_MSSP_FREE` (12, `TOC_GUARD_MSSP_FREE`) times per strike window.
 - Persistence and memory:
@@ -9270,6 +9270,7 @@ A review of main at 3915fc345 found these; each has a regression test.
   - free_char frees hates, a draft note (`note_discard`, now public) and gen_data;
   - select EINTR continues;
   - the archive dir is synced before player/.
+  - `durable_dir_sync(path)` syncs the directory that *contains* path. To sync a directory itself, pass `DIR "."`. Passing the bare directory synced its parent.
 
 **Wave 4 (gameplay, same test file)**
 - Protected NPCs and bottles:
@@ -9281,8 +9282,8 @@ A review of main at 3915fc345 found these; each has a regression test.
   - Call lightning asks `is_safe_spell`.
   - Teleport leaves protected NPCs and dungeon creatures where they are.
 - Movement and guards:
-  - ENTER refuses while fighting, below standing, or in a bladestorm.
+  - ENTER refuses while fighting, below standing, held (`is_held`), or in a bladestorm.
   - ENTER and PRAY call `release_mount`.
-  - `do_bounce` never lands in a dungeon creature's, pet's, charmie's or protected NPC's inventory, and scatters with `random_scatter_room(NULL)`.
+  - `do_bounce` never lands in a dungeon creature's, pet's, charmie's or protected NPC's inventory, or with any mob standing in a run room. It scatters with `random_scatter_room(NULL)`; run rooms are never in that list.
   - Castle guards must be awake, not fighting or charmed, and able to see their target.
   - ORACLE BAN/ALLOW obeys `victim_outranks` (now public).

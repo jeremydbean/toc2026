@@ -3747,6 +3747,19 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 
 	d->login_attempts = 0;
 
+	/* A lockout that began while this connection sat at the name prompt
+	   holds here too, before a name is looked up (review, Dec 4, 2026);
+	   the password prompt asks again. */
+	if ( login_lock_remaining( d ) > 0 )
+	{
+	    char lock_buf[MAX_STRING_LENGTH];
+
+	    login_lock_refusal( d, lock_buf, sizeof(lock_buf) );
+	    write_to_buffer( d, lock_buf, 0 );
+	    close_socket( d );
+	    return;
+	}
+
 	argument[0] = UPPER(argument[0]);
 	if ( !check_parse_name( argument ) )
 	{

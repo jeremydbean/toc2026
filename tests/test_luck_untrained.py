@@ -7,7 +7,8 @@ them at all, or high LCK alone lets anyone sneak, hide, pick, bash,
 steal, rescue or palm things they never learned.
 
 - Source: every caller the review found unguarded now checks the skill
-  (or its chance) is above 0 before the luck-backed roll.
+  (or its chance) with skill_untrained() before the luck-backed roll;
+  staff still never miss, trained or not (owner, 2026-11-10).
 - Live: with TOC_LUCK_RESCUE=always (every failed roll rescued while luck
   is above neutral), a 0% hide still fails and a 0% sneak gives no sneak,
   while a 1% hide lands, so the switch is known to work.
@@ -59,16 +60,25 @@ def make(mud, name: str, skills: dict, luck: int) -> None:
 class SourceTests(unittest.TestCase):
     def test_every_unguarded_caller_checks_the_skill_first(self) -> None:
         move = src("act_move.c")
-        self.assertIn("learned[gsn_doorbash] <= 0", body(move, "void do_doorbash("))
-        self.assertIn("learned[gsn_pick_lock] <= 0", body(move, "static bool pick_lock_roll_fails("))
-        self.assertIn("chance > 0 && skill_roll_landed", body(move, "void do_sneak("))
-        self.assertIn("chance > 0 && skill_roll_landed", body(move, "void do_stealth("))
-        self.assertIn("learned[gsn_hide] > 0", body(move, "void do_hide("))
-        self.assertIn("learned[gsn_rescue] <= 0", body(src("fight.c"), "void do_rescue("))
+        self.assertIn("skill_untrained( ch, ch->pcdata->learned[gsn_doorbash] )",
+                      body(move, "void do_doorbash("))
+        self.assertIn("skill_untrained( ch, ch->pcdata->learned[gsn_pick_lock] )",
+                      body(move, "static bool pick_lock_roll_fails("))
+        self.assertIn("!skill_untrained( ch, chance ) && skill_roll_landed", body(move, "void do_sneak("))
+        self.assertIn("!skill_untrained( ch, chance ) && skill_roll_landed", body(move, "void do_stealth("))
+        self.assertIn("!skill_untrained( ch, ch->pcdata->learned[gsn_hide] )", body(move, "void do_hide("))
+        self.assertIn("skill_untrained( ch, ch->pcdata->learned[gsn_rescue] )",
+                      body(src("fight.c"), "void do_rescue("))
         obj = src("act_obj.c")
-        self.assertIn("chance <= 0", body(obj, "void do_steal("))
-        self.assertIn("chance > 0 && skill_roll_landed", body(obj, "void get_obj("))
-        self.assertEqual(body(obj, "void do_put(").count("chance > 0 && skill_roll_landed"), 2)
+        self.assertIn("skill_untrained( ch, chance )", body(obj, "void do_steal("))
+        self.assertIn("!skill_untrained( ch, chance ) && skill_roll_landed", body(obj, "void get_obj("))
+        self.assertEqual(body(obj, "void do_put(").count("!skill_untrained( ch, chance ) && skill_roll_landed"), 2)
+
+    def test_staff_still_never_miss_an_untrained_roll(self) -> None:
+        # Staff never miss a skill's roll, trained or not (owner,
+        # 2026-11-10; test_direction_abbrev_and_staff_rolls runs it live).
+        helper = body(src("handler.c"), "bool skill_untrained(")
+        self.assertIn("learned <= 0 && !skill_roll_sure( ch )", helper)
 
     def test_the_test_switch_is_only_for_failed_rolls_above_neutral(self) -> None:
         rescue = body(src("luck.c"), "bool luck_skill_rescue(")

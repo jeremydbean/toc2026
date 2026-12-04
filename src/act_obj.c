@@ -394,7 +394,7 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 
     chance = get_skill(ch,gsn_sleight_of_hand);
     /* Untrained is never rescued by luck (review, Dec 4, 2026). */
-    if( ( chance > 0 && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL(ch) ) {
+    if( ( !skill_untrained( ch, chance ) && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL(ch) ) {
       check_improve( ch, gsn_sleight_of_hand, true, 8 );
       hidden = true;
     }
@@ -2325,7 +2325,7 @@ void do_put( CHAR_DATA *ch, char *argument )
 	}
 
 	chance = get_skill(ch,gsn_sleight_of_hand);
-	if( ( chance > 0 && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL (ch) )
+	if( ( !skill_untrained( ch, chance ) && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL (ch) )
         {
 	   hidden = true;
           check_improve(ch,gsn_sleight_of_hand,true,8);
@@ -2366,7 +2366,7 @@ void do_put( CHAR_DATA *ch, char *argument )
 		found = true;
 		hidden = false;
 		chance = get_skill(ch,gsn_sleight_of_hand);
-		if( ( chance > 0 && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL (ch) )
+		if( ( !skill_untrained( ch, chance ) && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL (ch) )
 		{
 		  hidden = true;
 		  check_improve(ch,gsn_sleight_of_hand,true,8);
@@ -5340,7 +5340,7 @@ void do_steal( CHAR_DATA *ch, char *argument )
     if ( ch->level + 5 < victim->level
     ||   victim->position == POS_FIGHTING
     /* A mobile's roll counts too: behind !IS_NPC(ch) it never failed. */
-    ||   chance <= 0                                   /* untrained: no luck */
+    ||   skill_untrained( ch, chance )
     ||   skill_roll_missed( ch, percent > chance ) )
     {
 	/* A victim too far above you is never a matter of luck: say so,
@@ -6182,6 +6182,7 @@ void do_bounce( OBJ_DATA *obj )
                         &&   victim->in_room != NULL
                         &&   (pMobIndex == victim->pIndexData )
                         &&   !dungeon_creature( victim )
+                        &&   !dungeon_room( victim->in_room )
                         &&   !IS_SET(victim->act, ACT_PET)
                         &&   !IS_AFFECTED(victim, AFF_CHARM)
                         &&   !is_protected_npc( victim ) )
