@@ -2975,10 +2975,16 @@ free_string(obj->description);
 
 	    for ( t_obj = obj->contains; t_obj != NULL; t_obj = next_obj )
 	    {
+		/* Untouched as it lay in the corpse (dungeon_corpse_untouched)
+		   or a player's, put in since: obj_from_obj clears the mark,
+		   so it is kept across the spill. A player's goes out with
+		   the floor's end, untouched loot with the floor. */
+		bool untouched = t_obj->dungeon_spill;
+
 		next_obj = t_obj->next_content;
 		obj_from_obj( t_obj );
 		obj_to_room( t_obj, obj->in_room );
-		t_obj->dungeon_spill = true;
+		t_obj->dungeon_spill = untouched;
 	    }
 	}
 

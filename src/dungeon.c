@@ -144,7 +144,7 @@ typedef struct dungeon_run
     bool   hard;
     int    affix[DAFFIX_N], naffix;
     int    boss_rounds;                     /* rounds the boss has fought */
-    int    boss_hp_seen;                    /* its hit points at the last round */
+    int    boss_hp_before;                  /* what Farslay found before it set one, or 0 */
     int    mobs;                            /* creatures made, for the mob rows */
     /* Five more themes: the boss's #BOSSES entry (-1: an older theme's
        #BOSSNAME and #EPITHET), and the named uniques met -- which entries
@@ -1596,7 +1596,7 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
     mob->dungeon_tag = DTAG( run->id, f, role );
     char_to_room( mob, room );
     if ( role == DROLE_BOSS )
-        run->boss_hp_seen = mob->hit;
+        run->boss_hp_before = 0;
     {
         /* Phase 2a: the mob row (section 9) -- the look it borrowed, its
            level, hit points, average blow and multipliers. */
@@ -2046,6 +2046,55 @@ static bool dungeon_free_keeps( const OBJ_DATA *obj )
     return obj->pIndexData != NULL && !dungeon_is_fixture( obj ) && !obj->dungeon_spill;
 }
 
+/* What a floor's end destroys -- a creature's corpse, a vault's chest,
+   loot nobody took -- may hold a player's thing put into it since: PUT
+   into a spilled bag, a corpse or a chest (review, Dec 4, 2026: a
+   rotted corpse's spilled container took the gear a player put in it
+   with the floor). Whatever is not a fixture and not still marked
+   untouched (dungeon_spill) goes out to dest first, at any depth, less
+   any run key; coins and untouched loot stay and go with it. */
+static void dungeon_free_rescue( OBJ_DATA *container, ROOM_INDEX_DATA *dest )
+{
+    OBJ_DATA *in, *in_next;
+
+    for ( in = container->contains; in != NULL; in = in_next )
+    {
+        in_next = in->next_content;
+        if ( in->item_type != ITEM_MONEY && dungeon_free_keeps( in ) )
+        {
+            dungeon_strip_keys( in->contains );
+            obj_from_obj( in );
+            obj_to_room( in, dest );
+        }
+        else if ( in->contains != NULL )
+            dungeon_free_rescue( in, dest );
+    }
+}
+
+/* A creature that dies on a dungeon floor: everything its corpse holds
+   -- its loot, its coins, a map a kill's luck put there -- is untouched
+   until a player takes it out, at any depth, so a rot that spills it
+   (update.c) and the floor's end can tell it from what a player puts in
+   (fight.c, after the corpse is filled). */
+static void dungeon_mark_untouched( OBJ_DATA *list )
+{
+    OBJ_DATA *obj;
+
+    for ( obj = list; obj != NULL; obj = obj->next_content )
+    {
+        obj->dungeon_spill = true;
+        if ( obj->contains != NULL )
+            dungeon_mark_untouched( obj->contains );
+    }
+}
+
+void dungeon_corpse_untouched( OBJ_DATA *corpse )
+{
+    if ( corpse != NULL && corpse->item_type == ITEM_CORPSE_NPC
+    &&   corpse->in_room != NULL && dungeon_room( corpse->in_room ) )
+        dungeon_mark_untouched( corpse->contains );
+}
+
 static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                                 const char *why )
 {
@@ -2106,31 +2155,13 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
         {
             obj_next = obj->next_content;
             /* What a rotted creature's corpse left lying (update.c) goes
-               with the floor, as the corpse would have. */
-            if ( obj->dungeon_spill )
-            {
-                extract_obj( obj );
-                continue;
-            }
-            if ( obj->item_type == ITEM_CORPSE_NPC
+               with the floor, as the corpse would have; a creature's
+               corpse and a run's fixture too. A player's thing put in
+               any of them goes out first. */
+            if ( obj->dungeon_spill || obj->item_type == ITEM_CORPSE_NPC
             ||   ( dungeon_is_fixture( obj ) && obj->item_type != ITEM_CORPSE_PC ) )
             {
-                /* A player's thing put in a vault's chest goes out first. */
-                if ( obj->item_type != ITEM_CORPSE_NPC )
-                {
-                    OBJ_DATA *in, *in_next;
-
-                    for ( in = obj->contains; in != NULL; in = in_next )
-                    {
-                        in_next = in->next_content;
-                        if ( in->item_type != ITEM_MONEY && dungeon_free_keeps( in ) )
-                        {
-                            dungeon_strip_keys( in->contains );
-                            obj_from_obj( in );
-                            obj_to_room( in, dest );
-                        }
-                    }
-                }
+                dungeon_free_rescue( obj, dest );
                 extract_obj( obj );
                 continue;
             }
@@ -2815,20 +2846,41 @@ bool dungeon_vault_lock( const ROOM_INDEX_DATA *room, const EXIT_DATA *pexit )
    the time, less by DUNGEON_SLIP_LUCK for each point of luck held
    (clover_luck), and a slip that only luck made says so. Staff, a fight
    already on, a ghost and an escape's grace (abilities_hero.c) pass, and
-   a creature that cannot see you does not lunge. */
+   a creature that cannot see you does not lunge. Only a way that would
+   let you through: a shut door, a vault's locked one, a wizard's lock, a
+   way you cannot see or the stair its guardian still holds refuses the
+   step on its own, and a try at one is no walking out (review, Dec 4,
+   2026: a try at a locked vault door drew the lunge, then was refused). */
 #define DUNGEON_HELD_PCT        50
 #define DUNGEON_SLIP_LUCK       12      /* luck 3: 14 in a hundred */
 
-static bool dungeon_held_back( CHAR_DATA *ch, int door )
+static bool dungeon_way_passable( CHAR_DATA *ch, int door, DUNGEON_RUN *run, int f, int idx )
 {
-    EXIT_DATA *pexit;
+    DUNGEON_FLOOR *fl = &run->floor[f];
+    EXIT_DATA *pexit = ch->in_room->exit[door];
+
+    if ( pexit == NULL || pexit->u1.to_room == NULL || IS_SET(pexit->exit_info, EX_SECRET)
+    ||   IS_SET(pexit->exit_info, EX_WIZLOCKED) || !can_see_room( ch, pexit->u1.to_room ) )
+        return false;
+    if ( IS_SET(pexit->exit_info, EX_CLOSED)
+    &&   ( !IS_AFFECTED(ch, AFF_PASS_DOOR) || dungeon_vault_lock( ch->in_room, pexit ) ) )
+        return false;
+    if ( door == DIR_DOWN && idx == fl->layout.stairs && f < run->floors - 1 && !fl->mini_dead )
+        return false;
+    if ( fl->passage >= 0 && door == fl->passage_dir && f < run->floors && idx == fl->passage
+    &&   run->floor[DUNGEON_BONUS_FLOOR].made && run->floor[DUNGEON_BONUS_FLOOR].freed )
+        return false;
+    return true;
+}
+
+static bool dungeon_held_back( CHAR_DATA *ch, int door, DUNGEON_RUN *run, int f, int idx )
+{
     CHAR_DATA *mob;
     int chance;
 
     if ( IS_NPC(ch) || is_staff( ch ) || ch->fighting != NULL || IS_AFFECTED2(ch, AFF2_GHOST)
     ||   escape_grace_holds( ch ) || door < 0 || door > DIR_SOUTHWEST
-    ||   ( pexit = ch->in_room->exit[door] ) == NULL || pexit->u1.to_room == NULL
-    ||   IS_SET(pexit->exit_info, EX_SECRET) )
+    ||   !dungeon_way_passable( ch, door, run, f, idx ) )
         return false;
     for ( mob = ch->in_room->people; mob != NULL; mob = mob->next_in_room )
         if ( IS_NPC(mob) && mob->dungeon_tag != 0 && IS_SET(mob->act, ACT_AGGRESSIVE)
@@ -2864,7 +2916,7 @@ bool dungeon_move_refused( CHAR_DATA *ch, int door )
 
     if ( ch == NULL || ( run = dungeon_run_at( ch->in_room, &f, &idx ) ) == NULL )
         return false;
-    if ( dungeon_held_back( ch, door ) )
+    if ( dungeon_held_back( ch, door, run, f, idx ) )
         return true;
     fl = &run->floor[f];
     /* Dec 2026: the side passage to the vault level, a compass way. */
@@ -4948,7 +5000,7 @@ void dungeon_boss_round( CHAR_DATA *ch )
     ||   victim->in_room != room || ch->position <= POS_STUNNED )
         return;
     run->boss_rounds++;
-    run->boss_hp_seen = ch->hit;
+    run->boss_hp_before = 0;            /* nothing an instant kill set is pending */
     if ( run->naffix == 0 )
         return;
     dungeon_affixes_act( run, ch, run->affix, run->naffix, run->boss_rounds, 1.0 );
@@ -5083,36 +5135,55 @@ static void dungeon_affixes_act( DUNGEON_RUN *run, CHAR_DATA *ch, const int *aff
  * An instant kill -- a fatality, Farslay, a death ray -- is one hard blow
  * to a dungeon boss, a tenth of its hit points, never its death unless
  * that blow is enough (section 2, "Bosses"; raw_kill asks this first, as
- * it asks the goblin). Farslay sets its victim to one hit point before it
- * kills, so the blow is taken from what the boss had after the last blow
- * that landed on it -- damage() keeps that (dungeon_boss_struck) as well
- * as its rounds. It once was only its last round's, so every blow landed
- * since came back with the instant kill (review, Dec 3, 2026). A heal
- * since then counts: the greater of the two. Staff kill outright, as
+ * it asks the goblin). The tenth comes off the hit points the boss really
+ * has: whatever took them -- a blow, a fire or frost shield's reflection,
+ * a trap, a heal -- they are its own, and the conversion never raises
+ * them. It once took the greater of those and what it had at its last
+ * round (or last landed blow), so a shield's reflection, which never
+ * passes damage(), came back with the instant kill (review, Dec 4, 2026).
+ * Farslay alone sets them, to one, before it kills: it asks
+ * dungeon_boss_before_instant_kill first, and the tenth comes off what
+ * the boss had then -- honoured only while it still stands at that one,
+ * and forgotten at its next blow or round. Staff kill outright, as
  * everywhere.
  */
+void dungeon_boss_before_instant_kill( const CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run = dungeon_boss_run( ch );
+
+    if ( run != NULL )
+        run->boss_hp_before = UMAX( 1, ch->hit );
+}
+
+/* damage(): a blow landed on the boss, so nothing Farslay noted before
+   it is still pending. */
 void dungeon_boss_struck( const CHAR_DATA *ch )
 {
     DUNGEON_RUN *run = dungeon_boss_run( ch );
 
-    if ( run != NULL && ch->hit > 0 )
-        run->boss_hp_seen = ch->hit;
+    if ( run != NULL )
+        run->boss_hp_before = 0;
 }
 
 bool dungeon_boss_cheats_death( CHAR_DATA *killer, CHAR_DATA *victim )
 {
     DUNGEON_RUN *run = dungeon_boss_run( victim );
-    int had, share;
+    int had, share, before;
 
-    if ( run == NULL || victim->position == POS_DEAD
+    if ( run == NULL )
+        return false;
+    before = run->boss_hp_before;
+    run->boss_hp_before = 0;
+    if ( victim->position == POS_DEAD
     ||   ( killer != NULL && !IS_NPC(killer) && is_staff( killer ) ) )
         return false;
-    had = UMAX( victim->hit, UMIN( run->boss_hp_seen, victim->max_hit ) );
+    had = victim->hit;
+    if ( before > 0 && victim->hit <= 1 )
+        had = UMIN( before, victim->max_hit );  /* what Farslay found */
     share = UMAX( 1, victim->max_hit / 10 );
     if ( had - share < 1 )
         return false;
     victim->hit = had - share;
-    run->boss_hp_seen = victim->hit;
     if ( victim->position <= POS_STUNNED )
         victim->position = victim->fighting != NULL ? POS_FIGHTING : POS_STANDING;
     act( "$n reels from the blow, but will not fall to it: $e must be worn down.",

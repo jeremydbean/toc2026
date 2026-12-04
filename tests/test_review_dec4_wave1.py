@@ -81,7 +81,11 @@ class SourceTests(unittest.TestCase):
         self.assertIn("OBJ_VNUM_DEVENT_CHEST && vnum <= OBJ_VNUM_DEVENT_PRIZE", fixture)
         free = body(dungeon, "static void dungeon_free_floor(")
         self.assertNotIn("DUNGEON_TEMPLATE_HI", free)
-        self.assertEqual(free.count("dungeon_free_keeps("), 2)
+        # A creature's carried things; the rest at any depth in what the
+        # floor destroys (dungeon_free_rescue, Dec 4 post-fix audit).
+        self.assertEqual(free.count("dungeon_free_keeps("), 1)
+        self.assertIn("dungeon_free_rescue( obj, dest );", free)
+        self.assertIn("dungeon_free_keeps( in )", body(dungeon, "static void dungeon_free_rescue("))
         self.assertIn("obj->dungeon_spill = true", body(src("dungeon_loot.c"), "static void dl_place("))
         self.assertIn("obj->dungeon_spill = true", body(src("dungeon_events.c"),
                                                         "static void dev_make_merchant("))

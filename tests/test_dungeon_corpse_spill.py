@@ -44,11 +44,15 @@ def make(mud, name: str, **fields) -> None:
 class SourceTests(unittest.TestCase):
     def test_the_spill_and_the_floor(self) -> None:
         update = src("update.c")
-        self.assertIn("t_obj->dungeon_spill = true;", update)
+        # Kept across the spill: untouched loot (marked at the death,
+        # dungeon_corpse_untouched) or a player's (Dec 4 post-fix audit).
+        self.assertIn("t_obj->dungeon_spill = untouched;", update)
+        self.assertIn("dungeon_corpse_untouched( corpse );", src("fight.c"))
         self.assertIn("dungeon_room( obj->in_room )", update)
         free = src("dungeon.c")
         free = free[free.index("static void dungeon_free_floor("):]
-        self.assertIn("if ( obj->dungeon_spill )", free[:free.index("\n}\n")])
+        self.assertIn("if ( obj->dungeon_spill || obj->item_type == ITEM_CORPSE_NPC",
+                      free[:free.index("\n}\n")])
         handler = src("handler.c")
         from_room = handler[handler.index("void obj_from_room("):]
         self.assertIn("obj->dungeon_spill = false;", from_room[:from_room.index("\n}\n")])

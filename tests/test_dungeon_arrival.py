@@ -88,7 +88,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn("!dungeon_arrival_grace(fch, ch)", src("act_move.c"))
         self.assertIn("dungeon_arrival_mark( ch, pRoomIndex );", src("handler.c"))
         refused = src("dungeon.c").split("bool dungeon_move_refused( CHAR_DATA *ch, int door )", 1)[1]
-        self.assertIn("if ( dungeon_held_back( ch, door ) )", refused.split("\n}\n", 1)[0])
+        self.assertIn("if ( dungeon_held_back( ch, door, run, f, idx ) )", refused.split("\n}\n", 1)[0])
         held = src("dungeon.c").split("static bool dungeon_held_back(", 1)[1].split("\n}\n", 1)[0]
         self.assertIn("clover_luck( ch )", held)
         self.assertIn("Luck is with you: you slip past $N", held)

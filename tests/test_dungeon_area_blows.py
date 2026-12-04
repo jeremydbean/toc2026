@@ -11,8 +11,10 @@ the December 3 update, Dec 3, 2026).
 
 2. An instant kill on a boss took its tenth from the greater of the boss's
    hit points and what it had at its last round, so every blow landed since
-   that round came back with it. damage() now keeps the boss's hit points
-   after each blow that lands (dungeon_boss_struck).
+   that round came back with it. Since Dec 4 the tenth comes off the
+   boss's own hit points, whatever took them (a shield's reflection
+   included), and only Farslay's set-to-one is read from before it
+   (tests/test_review_dec4_postfix2.py).
 
 Live tests boot a disposable world on a frozen test clock with synthetic
 Z characters.
@@ -97,8 +99,10 @@ class SourceTests(unittest.TestCase):
         fight = src("fight.c")
         blow = fight[fight.index("\tvictim->hit -= dam;"):]
         self.assertLess(blow.index("dungeon_boss_struck( victim )"), blow.index("enc_taken"))
-        self.assertIn("run->boss_hp_seen = ch->hit",
-                      body(src("dungeon.c"), "void dungeon_boss_struck("))
+        # The tenth comes off what the boss has now: nothing to keep but
+        # what Farslay noted, which a landed blow makes stale.
+        self.assertIn("run->boss_hp_before = 0;", body(src("dungeon.c"), "void dungeon_boss_struck("))
+        self.assertIn("had = victim->hit;", body(src("dungeon.c"), "bool dungeon_boss_cheats_death("))
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")

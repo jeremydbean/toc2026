@@ -97,8 +97,13 @@ bool  dungeon_boss_cheats_death ( CHAR_DATA *killer, CHAR_DATA *victim );
 /* Whom a dungeon creature's blow on the whole room passes over: not a
    member of its run, whatever the levels (dungeon.c). */
 bool  dungeon_area_spares    ( CHAR_DATA *ch, CHAR_DATA *vch );
-/* damage(): a dungeon boss's hit points after a blow that landed. */
+/* damage(): a blow landed on a dungeon boss (what Farslay noted is stale);
+   Farslay, before it sets a boss's hit points to one: what it had. */
 void  dungeon_boss_struck    ( const CHAR_DATA *ch );
+void  dungeon_boss_before_instant_kill ( const CHAR_DATA *ch );
+/* raw_kill: a creature's corpse on a dungeon floor holds only untouched
+   things (dungeon_spill) until a player takes them out. */
+void  dungeon_corpse_untouched ( OBJ_DATA *corpse );
 bool  dungeon_run_hard       ( int run_id );
 
 /* ---------------------------------------------------- wave B's stubs */

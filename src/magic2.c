@@ -3956,6 +3956,7 @@ void spell_vengence( int sn, int level, CHAR_DATA *ch, void *vo )
     act("Farslayer does UNSPEAKABLE things to you!",victim,NULL,NULL,TO_CHAR);
     act( "$n is DEAD!!", victim, NULL, NULL, TO_ROOM );
     send_to_char( "You have been KILLED!!\n\r\n\r", victim );
+    dungeon_boss_before_instant_kill( victim ); /* a boss's tenth: of this */
     victim->hit = 1;
     victim->mana = 1;
     victim->move = 1;
@@ -5968,6 +5969,7 @@ void do_farslay( CHAR_DATA *ch, char *argument )
         act( "$n is DEAD!!", victim, NULL, NULL, TO_ROOM );
         send_to_char( "You have been KILLED!!\n\r\n\r", victim );
     }
+    dungeon_boss_before_instant_kill( victim ); /* a boss's tenth: of this */
     victim->hit = 1;
     victim->mana = 1;
     victim->move = 1;

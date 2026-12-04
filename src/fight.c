@@ -2196,10 +2196,10 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
     &&   !is_invulnerable( victim ) )
     {
 	victim->hit -= dam;
-	/* A dungeon boss's hit points as this blow left them, so an instant
-	   kill takes its share from those and not from what it had at its
-	   last round (dungeon_boss_cheats_death). */
-	if ( IS_NPC(victim) && victim->dungeon_tag != 0 && victim->hit > 0 )
+	/* A blow landed on a dungeon boss: whatever Farslay noted before
+	   it is stale (dungeon_boss_cheats_death reads the boss's own hit
+	   points, which this blow just set). */
+	if ( IS_NPC(victim) && victim->dungeon_tag != 0 )
 	    dungeon_boss_struck( victim );
 	/* Each side of a mobile's encounter (log/progress.tsv): the hit
 	   points that came off it -- never the overkill -- and of them a
@@ -4157,6 +4157,8 @@ static void raw_kill_internal( CHAR_DATA *ch, CHAR_DATA *victim,
           hyrule_note_kill( ch, victim );
           /* What the kill left to take, for balance (log/progress.tsv). */
           progress_drop( ch, victim, corpse );
+          /* On a dungeon floor: untouched until taken out (dungeon.c). */
+          dungeon_corpse_untouched( corpse );
         }
       }
     }
