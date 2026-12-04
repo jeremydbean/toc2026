@@ -30017,3 +30017,10 @@
 1796350588	cmd	Astarte	51	40022	dungeon.are	standing	90	0	-	north		A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
 1796350594	coin	Astarte	51	40022	dungeon.are	+1	loot	autoloot	corpse of a Giant	1226626853
 1796350598	laid	-	0	0	-	902	component	62	a nightmare's hoof clipping	25205	mushroom.are	scatter
+1796350604	cmd	Astarte	51	40022	dungeon.are	standing	100	0	-	scan		a Giant                            -to the East.	-	-
+1796350606	cmd	Astarte	51	40023	dungeon.are	standing	100	0	-	east		A cavern of broken columns //   The rock sweats, and the air tastes of iron and earth.  The ceiling drops // so low here that you must stoop.	-	+
+1796350608	cmd	Astarte	51	40023	dungeon.are	fighting	100	0	fight	scan		An iron golem                      -to the North.	-	-
+1796350615	coin	Astarte	51	40023	dungeon.are	+1	loot	autoloot	corpse of a Giant	1226626854
+1796350620	cmd	Astarte	51	40024	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1796350620	cmd	Astarte	51	40024	dungeon.are	standing	100	0	-	bs	gol	Your backstab does UNSPEAKABLE things to An iron golem! [-1790] // Your backstab does UNSPEAKABLE things to An iron golem! [-1510]	-	-
+1796350621	coin	Astarte	51	40024	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1226626855
