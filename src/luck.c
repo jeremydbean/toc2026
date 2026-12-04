@@ -15,10 +15,20 @@
  *   luck_bonus()   LCK above LUCK_NEUTRAL, held to LUCK_BONUS_MIN ..
  *                  LUCK_BONUS_MAX; 0 for anybody but a player (or a
  *                  charmed pet's or servant's master).
- *   clover_luck()  the old 0..LUCK_MAX "points" every pre-stat luck roll
- *                  multiplies its step by: one a LUCK_PER_POINT of bonus,
- *                  so a character at LUCK_NEUTRAL who eats three clovers
- *                  (+9) holds exactly the three points they held before.
+ *   clover_luck()  the old 0..LUCK_MAX "points" the pre-stat luck rolls
+ *                  that protect or find (maps, rarities, rush contracts,
+ *                  Herbie, fatality and Farslay, recall, disasters, the
+ *                  dungeon lunge) multiply their step by: one a
+ *                  LUCK_PER_POINT of bonus, so a character at LUCK_NEUTRAL
+ *                  who eats three clovers (+9) holds exactly the three
+ *                  points they held before.
+ *   luck_clover_points()  the jackpots -- the casino's and the quest
+ *                  gamble's second chance, and the pot of gold -- read
+ *                  only the timed luck a clover or FATE gives, a point a
+ *                  LUCK_PER_POINT, as they did before the stat (owner,
+ *                  2026-12-03: "clover only"). Trained luck there made
+ *                  every gamble pay: roulette's even bet at 51% from LCK
+ *                  13, a pot of gold on a fifth of all kills at 16.
  */
 
 #include <stdio.h>
@@ -54,6 +64,18 @@ int luck_bonus( CHAR_DATA *ch )
 int clover_luck( CHAR_DATA *ch )
 {
     return URANGE( 0, luck_bonus( ch ) / LUCK_PER_POINT, LUCK_MAX );
+}
+
+/* The jackpots' points: the timed 'luck' affect alone (a pet's master's),
+   0 to LUCK_CLOVER_POINTS, the same for a character who rolled 3 as for
+   one at neutral. */
+int luck_clover_points( CHAR_DATA *ch )
+{
+    CHAR_DATA *who = luck_holder( ch );
+
+    if ( who == NULL )
+        return 0;
+    return URANGE( 0, luck_timed( who ) / LUCK_PER_POINT, LUCK_CLOVER_POINTS );
 }
 
 /* A new character's luck: low, and nothing but chance. */
@@ -145,17 +167,20 @@ void luck_affect_upgrade( AFFECT_DATA *paf )
     paf->modifier = URANGE( 1, paf->modifier * LUCK_PER_POINT, LUCK_TIMED_MAX );
 }
 
-/* A luck roll of `step` percent a point. TOC_LUCK_ROLLS=always (tests
-   only) makes every one land while there is any luck. */
+/* A jackpot's luck roll (the pot of gold, the second chance at a losing
+   gamble): `step` percent a point of clover luck (luck_clover_points), not
+   the stat. TOC_LUCK_ROLLS=always (tests only) lands every one while there
+   is any; =never, none. */
+static int luck_forced( void );
+
 bool luck_roll( CHAR_DATA *ch, int step )
 {
-    int luck = clover_luck( ch );
-    const char *always;
+    int luck = luck_clover_points( ch );
+    int forced = luck_forced();
 
-    if ( luck <= 0 )
+    if ( luck <= 0 || forced < 0 )
         return false;
-    always = getenv( "TOC_LUCK_ROLLS" );
-    if ( always != NULL && !strcmp( always, "always" ) )
+    if ( forced > 0 )
         return true;
     return number_percent() <= step * luck;
 }
@@ -195,7 +220,9 @@ bool luck_second_chance( CHAR_DATA *ch, const char *what )
  *   luck_tell()          "Luck is with you: ..." in luck's green, at most
  *                        once every LUCK_TELL_SECONDS.
  *
- * Fights' hits and misses are left to chance.
+ * A fight's ordinary hits and misses (one_hit, dodge, parry) are left to
+ * chance; a fighting skill that rolls through skill_roll_landed/missed
+ * (kick, bash, backstab, steal ...) gets luck_skill_rescue like any skill.
  */
 
 /* Tests: TOC_LUCK_ROLLS=always lands every luck roll while any luck is

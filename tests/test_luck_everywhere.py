@@ -6,6 +6,8 @@ happening", told "just ... when it's a luck that matters", in green).
   a point above neutral, a little less below, never making a sure thing
   of what was not, and a lucky find may come out a tier finer.
 - A kill now and then holds a lucky purse (luck_kill_find), told.
+- The jackpots (casino and quest-gamble second chances, the pot of gold)
+  read clover luck only, never the stat.
 - Bad things -- traps, curses, poison, blindness, sleep, the plague,
   weakness, a weapon or shield breaking -- get luck's second chance
   (luck_rescue); a player's own failed skills and spells get half of it,
@@ -27,6 +29,7 @@ SKIP = skip_reason()
 ROOT = Path(__file__).resolve().parents[1]
 PW = "Zluckpass1"
 SQUARE, FLOOR = 2401, 32700
+QUESTMASTER = 2497
 SPARRING_GUARD = 32700
 PURSE = "Luck is with you: there is more coin on this kill than it looked."
 
@@ -101,12 +104,37 @@ class LuckEverywhereSourceTest(unittest.TestCase):
         self.assertIn("(long) full - 1", chance)
         # Low luck never makes a bad thing likelier.
         self.assertIn("if ( bonus <= 0 || forced < 0 )", body(luck, "bool luck_rescue("))
+        # The jackpots are clover luck's alone (owner, 2026-12-03).
+        self.assertIn("luck_clover_points( ch )", body(luck, "bool luck_roll("))
+        self.assertIn("luck_timed( who ) / LUCK_PER_POINT", body(luck, "int luck_clover_points("))
+        self.assertIn("luck_clover_points(ch)", src("quest.c"))
         # Green, as the clover's message is.
         self.assertIn('"{0ALuck is with you: %s{00\\n\\r"', body(luck, "void luck_tell("))
 
 
 @unittest.skipIf(SKIP, SKIP or "")
 class LuckEverywhereLiveTest(unittest.TestCase):
+    def test_trained_luck_wins_no_jackpot(self) -> None:
+        # LCK 22 and no clover: the quest gamble's odds are the coin's, and
+        # a kill spills no pot of gold, even with every luck roll forced.
+        # The creator (FATE is theirs alone) is a synthetic Killuminati.
+        env = {"TOC_LUCK_ROLLS": "always"}
+        with LiveMud(extra_env=env, fixtures=True) as mud:
+            make(mud, "Killuminati", 10, Levl=70, Room=SQUARE)
+            make(mud, "Zluckyhero", 22, Levl=30, Room=QUESTMASTER, QuestGmbl=10,
+                 HMV="300 300 300 300 300 300")
+            with mud.connect(timeout=120) as god, mud.connect(timeout=120) as hero:
+                login(god, "Killuminati", PW)
+                login(hero, "Zluckyhero", PW)
+                offer = hero.sync("aquest gamble")
+                self.assertIn("(50.0% chance)", offer, offer)
+                # A clover's luck is a jackpot's step, whatever the stat.
+                god.must("fate zluckyhero luck 20 3", "lucky: +3 luck")
+                self.assertIn("(52.5% chance, with your luck)", hero.sync("aquest gamble"))
+                god.must("fate zluckyhero luck off", "luck is ended")
+                slain = slay_weak_guard(god, hero, "zluckyhero")
+                self.assertNotIn("pot of gold", slain, slain)
+
     def test_a_lucky_kill_finds_a_purse_and_says_so_once(self) -> None:
         env = {"TOC_LUCK_ROLLS": "always"}
         with LiveMud(extra_env=env, fixtures=True) as mud:

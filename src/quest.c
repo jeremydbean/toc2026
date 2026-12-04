@@ -1271,10 +1271,10 @@ void do_quest(CHAR_DATA *ch, char *argument)
         {
             send_to_char(
 		"{09.-[ Double-or-Nothing Gamble ]-------------------------------.{00\n\r", ch);
-            /* Luck tosses a lost gamble once more (holiday.c): a loss
-               (half) is retossed at LUCK_RETRY_STEP a point, and the
+            /* Clover luck tosses a lost gamble once more (luck.c): a
+               loss (half) is retossed at LUCK_RETRY_STEP a point, and the
                retoss wins half the time -- in tenths of a percent. */
-            int win = 500 + 25 * LUCK_RETRY_STEP * clover_luck(ch) / 10;
+            int win = 500 + 25 * LUCK_RETRY_STEP * luck_clover_points(ch) / 10;
 
             snprintf(buf, sizeof(buf),
                 "{09|{00 {04Wager:{00 {0D%d{00 quest points\n\r"

@@ -5320,11 +5320,13 @@ void        holiday_kill            ( CHAR_DATA *ch, CHAR_DATA *victim );
 #define LUCK_PER_POINT          3
 #define LUCK_MAX                4
 #define LUCK_TIMED_MAX          9
+#define LUCK_CLOVER_POINTS      3   /* the jackpots' points, clover luck only */
 #define CLOVER_LUCK_STAT        3
 #define CLOVER_LUCK_HOURS      30
 #define LUCK_MAX_HOURS      10080
 int         luck_bonus              ( CHAR_DATA *ch );
 int         clover_luck             ( CHAR_DATA *ch );
+int         luck_clover_points      ( CHAR_DATA *ch );
 int         luck_creation_roll      ( void );
 int         luck_timed              ( CHAR_DATA *ch );
 void        luck_affect_upgrade     ( AFFECT_DATA *paf );

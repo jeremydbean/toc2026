@@ -4841,6 +4841,8 @@ void trapped( CHAR_DATA *ch, OBJ_DATA *obj, int find_trap )
    if ( luck_rescue( ch, NULL ) )
    {
       send_to_char( "{0ALuck is with you: the trap catches, sputters, and does nothing.{00\n\r", ch );
+      snprintf( buf, sizeof(buf), "%s set off a trap, and luck foiled it.", ch->name );
+      wizinfo( buf, LEVEL_IMMORTAL );
       return;
    }
 

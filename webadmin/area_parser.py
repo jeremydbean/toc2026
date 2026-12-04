@@ -53,6 +53,7 @@ APPLY_LOCATIONS = {
     23: 'save vs breath',
     24: 'save vs spell',
     25: 'spell affect',
+    26: 'luck',
 }
 
 # Item type mappings
