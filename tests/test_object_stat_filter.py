@@ -82,7 +82,7 @@ class StatFilterTests(unittest.TestCase):
             response = self.count(f"hitroll{op}5")
             self.assertEqual(response.status_code, 400, op)
             self.assertIn("supports only '>'", response.json()["detail"])
-        response = self.count("luck>2")
+        response = self.count("beauty>2")
         self.assertEqual(response.status_code, 400)
         self.assertIn("names no stat", response.json()["detail"])
         self.assertIn("hitroll", response.json()["detail"], "it lists what is supported")
