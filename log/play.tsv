@@ -30241,3 +30241,12 @@
 1796353826	laid	-	0	0	-	1062	component	82	a vial of purple worm stinger poison	11042	ancala.are	scatter
 1796353938	laid	-	0	0	-	1063	herb	49	a pomegranate	6403	sea.are	scatter
 1796353938	laid	-	0	0	-	1064	herb	47	a sprig of saffron	6402	sea.are	scatter
+1796353952	cmd	Astarte	51	40062	dungeon.are	standing	100	0	-	look		A bat-haunted gallery //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1796353954	cmd	Astarte	51	40062	dungeon.are	standing	100	0	-	scan		a Black Troll                      -to the North. // a giant spider                     -to the far North.	-	-
+1796353956	cmd	Astarte	51	40063	dungeon.are	standing	100	0	-	north		A wide grotto //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.	-	+
+1796353962	refused	Astarte	51	40063	dungeon.are	fighting	90	0	fight	bs	tro	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796353970	got	Astarte	51	40063	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of a Black Troll
+1796353970	coin	Astarte	51	40063	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	1236626883
+1796353974	cmd	Astarte	51	40063	dungeon.are	standing	98	0	-	look		A wide grotto //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.	-	+
+1796353975	cmd	Astarte	51	40064	dungeon.are	standing	98	0	-	north		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1796353980	cmd	Astarte	51	40064	dungeon.are	fighting	100	0	fight	look	book	The ink has run, but a few lines can still be made out: //   "Third day below.  The stair we came down is gone -- not fallen, gone, //   as if it had never been cut.  Marrek says the deep remakes itself	-	+

@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796353938
+LogO 1796353980
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,12 +48,12 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 664751
+Plyd 664793
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 637 39 51
-MeleeRatio 1445 39
+SkillDamage 574 40 51
+MeleeRatio 1380 40
 Scro 22
 Room 39800
 Dungeon 4 1796351329 20791 50 0
@@ -61,7 +61,7 @@ DRenown 8 8 0 20791 4 0 0 0 0 20791 2970 0 4 1 0 1 5 1 6 1 0 1 20 2 -
 HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 182
+NewCopp 183
 NewSilv 300067
 BankCP 0
 IntTime 1796272891
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 72
+AchKills 73
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2405 2419 2433 4201-4202 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796353938
+LastOut  1796353980
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796339037
@@ -127,7 +127,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 190
 QuestStrk 2
-Exp  118177
+Exp  118191
 Act  132312
 AfBy 512
 Comm 24576
@@ -232,8 +232,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'bless'   0   5   4  19          0          0
-AffD 'bless'   0   5   7  18          0          0
+AffD 'bless'   0   4   4  19          0          0
+AffD 'bless'   0   4   7  18          0          0
 End
 
 #O
@@ -1191,6 +1191,21 @@ ExDe rusted sash junk provenance~ a Rusted sash, item level 51.
 Quality: junk; made for a thief.
 Found by Astarte on floor 3 of The Grey Warrens (run 4), 2026-12-04; serial 1796353654000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
