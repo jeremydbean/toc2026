@@ -1,107 +1,85 @@
 /*
- * Times of Chaos -- high fantasy theme.
+ * Times of Chaos -- the terminal theme (owner, Dec 3, 2026: "I like the
+ * telnet looking font and ascii art, lean on that").
  *
- * Loaded after app.css / client.css and works purely by overriding the design
- * tokens those sheets already expose, plus a layer of ornament. Nothing here
- * depends on markup changes, so the dashboard and the browser client keep
- * their structure and only change their skin.
- *
- * The hero art is /static/dragon-hero.jpg (cropped above the wordmark, so the
- * page supplies its own headings). If that file is absent every rule
- * below still renders -- the gradients carry the look on their own -- so the
- * theme degrades to "dark gold" rather than breaking.
+ * The look comes from the logo (/static/toc-logo.webp): ember red and
+ * hammered silver on black, ASCII rules like >---<---<, and a typewriter
+ * monospace. This sheet loads after app.css / client.css and re-skins them
+ * through their design tokens plus a layer of ornament, so the dashboard
+ * and the browser client keep their structure. (The file keeps its old
+ * name so every page and test that links it still does.)
  */
 
 :root {
-    /* forge palette */
-    --toc-ink:            #0a0705;
-    --toc-stone:          #130d08;
-    --toc-panel:          #1c1409;
-    --toc-panel-hi:       #261b0e;
-    --toc-gold:           #c9a961;
-    --toc-gold-bright:    #f4e0a6;
-    --toc-gold-dim:       #8a6c2c;
-    --toc-bronze:         #6d5423;
-    --toc-ember:          #e0701f;
-    --toc-ember-bright:   #ffab4a;
-    --toc-parchment:      #ecdfbe;
-    --toc-blood:          #7e2b20;
+    --toc-black:        #060606;
+    --toc-panel:        #0c0c0d;
+    --toc-panel-hi:     #121213;
+    --toc-ember:        #e8452c;
+    --toc-ember-bright: #ff6b45;
+    --toc-flame:        #ff8f3f;
+    --toc-ember-dim:    #7a2618;
+    --toc-silver:       #ddd8d2;
+    --toc-silver-dim:   #8f8984;
+    --toc-rule:         #2d2523;
+    --toc-rule-strong:  #5b241b;
 
-    /* remap the base sheets' tokens onto the palette */
-    --bg:             var(--toc-ink);
+    --toc-mono: "JetBrains Mono", "IBM Plex Mono", "Cascadia Mono", "SF Mono",
+                ui-monospace, Menlo, Consolas, "Liberation Mono", monospace;
+
+    /* the base sheets' tokens */
+    --bg:             var(--toc-black);
     --surface:        var(--toc-panel);
-    --terminal-bg:    #080503;
-    --border:         #4a3a18;
-    --border-strong:  var(--toc-gold-dim);
-    --text:           #f0e6d2;
-    --muted:          #b6a586;
-    --faint:          #8a7c63;
-    --teal:           var(--toc-gold);
-    --teal-dark:      var(--toc-bronze);
-    --blue:           #b9935a;
-    --green:          #86c06a;
-    --amber:          var(--toc-ember-bright);
-    --red:            #e07a5f;
-    --red-dark:       var(--toc-blood);
-    --radius:         3px;
+    --surface-2:      #141415;
+    --surface-3:      #1b1b1c;
+    --terminal-bg:    #030303;
+    --border:         var(--toc-rule);
+    --border-strong:  var(--toc-rule-strong);
+    --text:           #e9e4de;
+    --muted:          #a59f99;
+    --faint:          #6f6a65;
+    --teal:           var(--toc-ember);
+    --teal-dark:      var(--toc-ember-dim);
+    --blue:           var(--toc-flame);
+    --green:          #8bd17c;
+    --amber:          #ffb84d;
+    --red:            #ff5a45;
+    --red-dark:       #5a1a12;
+    --radius:         0px;
 
-    --toc-frame-shadow:
-        inset 0 0 0 1px rgba(201, 169, 97, 0.30),
-        inset 0 1px 0 rgba(244, 224, 166, 0.16),
-        0 10px 26px rgba(0, 0, 0, 0.62);
+    font-family: var(--toc-mono);
+    font-size: 14px;
+
+    /* >---<---< drawn as type, for rules (ember, and a dim one) */
+    --toc-rule-ascii: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='67.2' height='14'%3E%3Ctext x='0' y='11' font-family='Menlo,Consolas,monospace' font-size='14' fill='%23e8452c' fill-opacity='0.75' xml:space='preserve'%3E%3E---%3C---%3C/text%3E%3C/svg%3E");
+    --toc-rule-ascii-dim: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='67.2' height='14'%3E%3Ctext x='0' y='11' font-family='Menlo,Consolas,monospace' font-size='14' fill='%23ddd8d2' fill-opacity='0.22' xml:space='preserve'%3E%3E---%3C---%3C/text%3E%3C/svg%3E");
 }
 
 /* ---------------------------------------------------------------- ground -- */
 
 body {
-    background-color: var(--toc-ink);
-    /* fine leather grain over a warm vignette */
+    background-color: var(--toc-black);
+    /* a faint pixel grid, as the logo's stones are laid, and an ember
+       glow from the top */
     background-image:
-        repeating-linear-gradient(
-            122deg,
-            rgba(255, 233, 180, 0.016) 0 2px,
-            rgba(0, 0, 0, 0) 2px 5px),
-        repeating-linear-gradient(
-            32deg,
-            rgba(0, 0, 0, 0.16) 0 3px,
-            rgba(0, 0, 0, 0) 3px 7px),
-        radial-gradient(120% 90% at 50% -10%, #2a1d0e 0%, #140d07 45%, #080503 100%);
+        linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+        radial-gradient(110% 70% at 50% -12%, rgba(232, 69, 44, 0.16) 0%, rgba(90, 26, 18, 0.08) 40%, transparent 72%);
+    background-size: 6px 6px, 6px 6px, auto;
     color: var(--text);
 }
 
-/*
- * The dragon sits behind the whole interface: fixed, dim, and desaturated so
- * it reads as atmosphere rather than competing with the content on top.
- */
-body::before {
+/* CRT scanlines over everything, very faint. */
+body::after {
     content: "";
     position: fixed;
     inset: 0;
     z-index: 0;
     pointer-events: none;
-    background-image: url("/static/dragon-hero.jpg");
-    background-repeat: no-repeat;
-    background-position: center 12%;
-    background-size: cover;
-    opacity: 0.21;
-    filter: saturate(0.72) contrast(1.05);
-    mask-image: radial-gradient(130% 95% at 50% 18%, #000 25%, transparent 78%);
-    -webkit-mask-image: radial-gradient(130% 95% at 50% 18%, #000 25%, transparent 78%);
-}
-
-/* ember haze across the top */
-body::after {
-    content: "";
-    position: fixed;
-    inset: 0 0 auto 0;
-    height: 420px;
-    z-index: 0;
-    pointer-events: none;
-    background: linear-gradient(
+    background: repeating-linear-gradient(
         to bottom,
-        rgba(224, 112, 31, 0.13) 0%,
-        rgba(126, 43, 32, 0.07) 38%,
-        transparent 100%);
+        rgba(0, 0, 0, 0) 0,
+        rgba(0, 0, 0, 0) 2px,
+        rgba(0, 0, 0, 0.16) 3px);
 }
 
 .app-shell,
@@ -110,29 +88,88 @@ body::after {
     z-index: 1;
 }
 
+body,
+button,
+input,
+select,
+textarea,
+code,
+pre,
+.terminal,
+.mono {
+    font-family: var(--toc-mono);
+}
+
+::selection {
+    background: var(--toc-ember);
+    color: #fff;
+}
+
 /* ------------------------------------------------------------ typography -- */
 
 h1, h2, h3,
 .dialog-heading,
 .section-heading,
 #page-title,
-.brand strong,
 .client-brand {
-    font-family: "Trajan Pro", "Cinzel", Georgia, "Times New Roman", serif;
-    letter-spacing: 0.045em;
-    color: var(--toc-gold-bright);
-    text-shadow: 0 1px 0 #000, 0 0 16px rgba(224, 112, 31, 0.22);
+    font-family: var(--toc-mono);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--toc-silver);
+    text-shadow: 0 0 14px rgba(232, 69, 44, 0.18);
+}
+
+h2 {
+    font-size: 1.28rem;
+    text-transform: uppercase;
+}
+
+/* a prompt before each section's heading */
+h2::before {
+    content: "> ";
+    color: var(--toc-ember);
+    text-shadow: 0 0 10px rgba(232, 69, 44, 0.55);
+}
+
+h3 {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
 }
 
 #page-title {
-    font-size: 1.42rem;
+    font-size: 1.2rem;
     text-transform: uppercase;
+    letter-spacing: 0.14em;
+}
+
+/* the cursor after the page's name */
+#page-title::after,
+.cursor {
+    content: "_";
+    margin-left: 0.1em;
+    color: var(--toc-ember);
+    animation: toc-blink 1.1s steps(1, end) infinite;
+}
+
+@keyframes toc-blink {
+    50% { opacity: 0; }
 }
 
 .eyebrow {
-    color: var(--toc-gold-dim);
-    letter-spacing: 0.22em;
+    color: var(--toc-silver-dim);
+    font-size: 0.68rem;
+    letter-spacing: 0.32em;
     text-transform: uppercase;
+}
+
+.eyebrow::before {
+    content: "// ";
+    color: var(--toc-ember-dim);
+}
+
+code {
+    color: var(--toc-flame);
 }
 
 /* ---------------------------------------------------------------- chrome -- */
@@ -140,16 +177,13 @@ h1, h2, h3,
 .sidebar,
 .client-bar,
 .topbar {
-    background:
-        linear-gradient(180deg, var(--toc-panel-hi) 0%, var(--toc-stone) 100%);
-    border-color: var(--toc-bronze);
-    box-shadow: var(--toc-frame-shadow);
+    background: rgba(6, 6, 6, 0.94);
+    border-color: var(--toc-rule);
+    box-shadow: none;
 }
 
-/* the gold rule that separates chrome from content */
-.topbar,
-.client-bar {
-    border-bottom: 1px solid var(--toc-bronze);
+.sidebar {
+    border-right: 1px dashed var(--toc-rule-strong);
 }
 
 /* The ::after below is absolutely positioned and needs a positioned
@@ -163,24 +197,148 @@ h1, h2, h3,
 .client-bar {
     position: relative;
 }
+
+/* the bar's lower edge is an ASCII rule */
+.topbar,
+.client-bar {
+    border-bottom: 0;
+}
 .topbar::after,
 .client-bar::after {
     content: "";
     position: absolute;
-    left: 0; right: 0; bottom: -1px;
-    height: 1px;
-    background: linear-gradient(
-        to right,
-        transparent 0%,
-        var(--toc-gold) 18%,
-        var(--toc-gold-bright) 50%,
-        var(--toc-gold) 82%,
-        transparent 100%);
-    opacity: 0.75;
+    left: 0; right: 0; bottom: -7px;
+    height: 14px;
+    background: var(--toc-rule-ascii) left center / 67.2px 14px repeat-x;
+    pointer-events: none;
 }
 
-.sidebar {
-    border-right: 1px solid var(--toc-bronze);
+/* ----------------------------------------------------------------- brand -- */
+
+.brand {
+    justify-content: center;
+    padding: 8px 10px;
+    border-bottom: 1px dashed var(--toc-rule-strong);
+}
+
+.brand-logo {
+    display: block;
+    width: 100%;
+    max-width: 204px;
+    height: auto;
+}
+
+.client-brand {
+    min-width: 0;
+    gap: 6px;
+    color: var(--toc-silver-dim);
+    text-shadow: none;
+}
+
+.client-brand .brand-logo {
+    width: auto;
+    height: 40px;
+    max-width: none;
+}
+
+.client-brand small {
+    margin: 0;
+    color: var(--toc-silver-dim);
+    font-size: 0.66rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+/* ------------------------------------------------------- the logo, large -- */
+
+.logo-hero {
+    position: relative;
+    margin: 0 0 26px;
+    padding: 8px 0 18px;
+    text-align: center;
+}
+
+.logo-hero::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 14px;
+    background: var(--toc-rule-ascii-dim) center / 67.2px 14px repeat-x;
+}
+
+.logo-hero-art {
+    display: block;
+    width: 100%;
+    max-width: 980px;
+    height: auto;
+    margin: 0 auto;
+    filter: drop-shadow(0 0 28px rgba(232, 69, 44, 0.12));
+}
+
+.logo-hero-prompt {
+    margin: 4px 0 0;
+    color: var(--toc-silver-dim);
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+}
+
+.logo-hero-prompt code {
+    color: var(--toc-silver);
+}
+
+.prompt-mark {
+    color: var(--toc-ember);
+    font-weight: 700;
+}
+
+/* ------------------------------------------------------------ navigation -- */
+
+.nav-group {
+    color: var(--toc-silver-dim);
+    letter-spacing: 0.24em;
+}
+.nav-group::before { content: "-- "; color: var(--toc-ember-dim); }
+.nav-group::after  { content: " --"; color: var(--toc-ember-dim); }
+
+.primary-nav a,
+.primary-nav button {
+    position: relative;
+    padding-left: 24px;
+    border-left: 0;
+    border-radius: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    transition: background 120ms ease, color 120ms ease;
+}
+.primary-nav a::before,
+.primary-nav button::before {
+    content: ">";
+    position: absolute;
+    left: 10px;
+    color: var(--toc-ember);
+    opacity: 0;
+}
+.primary-nav a:hover,
+.primary-nav button:hover {
+    background: rgba(232, 69, 44, 0.08);
+    color: var(--toc-silver);
+}
+.primary-nav a:hover::before,
+.primary-nav button:hover::before {
+    opacity: 0.5;
+}
+.primary-nav a.is-active,
+.primary-nav button.is-active,
+.primary-nav .is-active {
+    background: linear-gradient(90deg, rgba(232, 69, 44, 0.20), transparent 85%);
+    border-left: 0;
+    color: #fff;
+    font-weight: 700;
+}
+.primary-nav .is-active::before {
+    opacity: 1;
+    text-shadow: 0 0 8px rgba(232, 69, 44, 0.8);
 }
 
 /* --------------------------------------------------------------- panels -- */
@@ -190,112 +348,97 @@ h1, h2, h3,
 .detail-dialog,
 .empty-state,
 .form-panel,
-.activity-feed {
-    background:
-        linear-gradient(180deg, var(--toc-panel-hi) 0%, var(--toc-panel) 62%, #15100a 100%);
-    border: 1px solid var(--toc-bronze);
-    border-radius: var(--radius);
-    box-shadow: var(--toc-frame-shadow);
+.activity-feed,
+.mudlet-card {
     position: relative;
+    border: 1px dashed var(--toc-rule-strong);
+    border-radius: 0;
+    background: rgba(12, 12, 13, 0.92);
+    box-shadow: none;
 }
 
-/* corner flourishes: four small gold brackets, drawn with gradients only */
+.mudlet-card {
+    background:
+        radial-gradient(110% 140% at 0% 0%, rgba(232, 69, 44, 0.10) 0%, transparent 55%),
+        rgba(12, 12, 13, 0.92);
+}
+
+/* + at each corner, as an ASCII box draws it */
 [class$="-panel"]::before,
-.dialog::before {
+.dialog::before,
+.mudlet-card::before {
     content: "";
     position: absolute;
-    inset: 4px;
+    inset: -1px;
     pointer-events: none;
-    border-radius: 2px;
     background:
-        linear-gradient(var(--toc-gold), var(--toc-gold)) left top / 14px 1px no-repeat,
-        linear-gradient(var(--toc-gold), var(--toc-gold)) left top / 1px 14px no-repeat,
-        linear-gradient(var(--toc-gold), var(--toc-gold)) right top / 14px 1px no-repeat,
-        linear-gradient(var(--toc-gold), var(--toc-gold)) right top / 1px 14px no-repeat,
-        linear-gradient(var(--toc-gold), var(--toc-gold)) left bottom / 14px 1px no-repeat,
-        linear-gradient(var(--toc-gold), var(--toc-gold)) left bottom / 1px 14px no-repeat,
-        linear-gradient(var(--toc-gold), var(--toc-gold)) right bottom / 14px 1px no-repeat,
-        linear-gradient(var(--toc-gold), var(--toc-gold)) right bottom / 1px 14px no-repeat;
-    opacity: 0.40;
+        linear-gradient(var(--toc-ember), var(--toc-ember)) left top / 9px 1px no-repeat,
+        linear-gradient(var(--toc-ember), var(--toc-ember)) left top / 1px 9px no-repeat,
+        linear-gradient(var(--toc-ember), var(--toc-ember)) right top / 9px 1px no-repeat,
+        linear-gradient(var(--toc-ember), var(--toc-ember)) right top / 1px 9px no-repeat,
+        linear-gradient(var(--toc-ember), var(--toc-ember)) left bottom / 9px 1px no-repeat,
+        linear-gradient(var(--toc-ember), var(--toc-ember)) left bottom / 1px 9px no-repeat,
+        linear-gradient(var(--toc-ember), var(--toc-ember)) right bottom / 9px 1px no-repeat,
+        linear-gradient(var(--toc-ember), var(--toc-ember)) right bottom / 1px 9px no-repeat;
+    opacity: 0.85;
 }
 
 /* --------------------------------------------------------------- buttons -- */
 
 .button {
-    font-family: Georgia, "Times New Roman", serif;
-    letter-spacing: 0.06em;
-    border-radius: 2px;
-    border: 1px solid var(--toc-bronze);
-    background: linear-gradient(180deg, #33250f 0%, #1d1509 100%);
-    color: var(--toc-parchment);
-    box-shadow:
-        inset 0 1px 0 rgba(244, 224, 166, 0.16),
-        0 2px 6px rgba(0, 0, 0, 0.5);
-    transition: box-shadow 140ms ease, border-color 140ms ease, color 140ms ease;
+    border: 1px solid var(--toc-silver-dim);
+    border-radius: 0;
+    background: #0d0d0e;
+    color: var(--toc-silver);
+    font-family: var(--toc-mono);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: 3px 3px 0 #000, 3px 3px 0 1px var(--toc-rule);
+    transition: background 120ms ease, color 120ms ease, border-color 120ms ease,
+                transform 80ms ease, box-shadow 80ms ease;
 }
 
 .button:hover:not(:disabled) {
-    border-color: var(--toc-gold);
-    color: var(--toc-gold-bright);
-    box-shadow:
-        inset 0 1px 0 rgba(244, 224, 166, 0.28),
-        0 0 16px rgba(224, 112, 31, 0.42);
+    border-color: var(--toc-ember-bright);
+    color: #fff;
+    background: rgba(232, 69, 44, 0.12);
+}
+
+.button:active:not(:disabled) {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 #000;
 }
 
 .button-primary {
-    background: linear-gradient(180deg, #8a5a17 0%, #5c3a0d 100%);
-    border-color: var(--toc-gold-dim);
-    color: #fff4d8;
+    border-color: var(--toc-ember-bright);
+    background: var(--toc-ember);
+    color: #fff;
+    box-shadow: 3px 3px 0 var(--toc-ember-dim);
 }
 .button-primary:hover:not(:disabled) {
-    background: linear-gradient(180deg, #a86c1c 0%, #6d4410 100%);
-    box-shadow:
-        inset 0 1px 0 rgba(255, 233, 180, 0.34),
-        0 0 20px rgba(255, 171, 74, 0.5);
+    background: var(--toc-ember-bright);
+    box-shadow: 3px 3px 0 var(--toc-ember-dim), 0 0 18px rgba(232, 69, 44, 0.45);
 }
 
 .button-danger {
-    background: linear-gradient(180deg, #7a2c20 0%, #4a1912 100%);
-    border-color: #9b4534;
+    border-color: #ff5a45;
+    background: #3a0f0a;
+    color: #ffd0c8;
 }
 
 .button:disabled { opacity: 0.42; }
 
-/* ----------------------------------------------------------------- brand -- */
-
-.brand-mark {
-    background:
-        radial-gradient(circle at 34% 28%, var(--toc-gold-bright) 0%, var(--toc-gold) 40%, var(--toc-bronze) 100%);
-    color: #241806;
-    border: 1px solid var(--toc-gold);
-    border-radius: 3px;
-    font-family: Georgia, serif;
-    font-weight: 700;
-    box-shadow:
-        inset 0 1px 0 rgba(255, 245, 214, 0.6),
-        0 0 14px rgba(224, 112, 31, 0.4);
+input,
+select,
+textarea {
+    border-radius: 0 !important;
 }
 
-/* ------------------------------------------------------------ navigation -- */
-
-.primary-nav a,
-.primary-nav button {
-    border-left: 2px solid transparent;
-    border-radius: 0;
-    color: var(--muted);
-    transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
-}
-.primary-nav a:hover,
-.primary-nav button:hover {
-    background: linear-gradient(90deg, rgba(224, 112, 31, 0.16), transparent 72%);
-    color: var(--toc-gold-bright);
-}
-.primary-nav a.is-active,
-.primary-nav button.is-active,
-.primary-nav .is-active {
-    background: linear-gradient(90deg, rgba(224, 112, 31, 0.26), transparent 78%);
-    border-left-color: var(--toc-gold);
-    color: var(--toc-gold-bright);
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline-color: var(--toc-ember);
 }
 
 /* -------------------------------------------------------------- terminal -- */
@@ -303,35 +446,42 @@ h1, h2, h3,
 .terminal,
 #terminal,
 pre {
-    background: #080503;
-    border: 1px solid var(--toc-bronze);
-    box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.8);
+    background: #030303;
+    border: 1px solid var(--toc-rule);
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.9);
 }
 
 /* --------------------------------------------------------------- tables --- */
 
 table thead th {
-    background: linear-gradient(180deg, #2b1f0f, #1a1309);
-    color: var(--toc-gold);
-    border-bottom: 1px solid var(--toc-bronze);
-    letter-spacing: 0.08em;
+    background: #0f0f10;
+    color: var(--toc-silver-dim);
+    border-bottom: 1px dashed var(--toc-rule-strong);
+    letter-spacing: 0.14em;
     text-transform: uppercase;
 }
-table tbody tr:hover { background: rgba(224, 112, 31, 0.08); }
+table tbody tr:hover { background: rgba(232, 69, 44, 0.07); }
 
 /* ---------------------------------------------------------------- status -- */
 
-.status-dot { box-shadow: 0 0 10px currentColor; }
+/* pixels, not dots */
+.status-dot {
+    border-radius: 0 !important;
+    box-shadow: 0 0 8px currentColor;
+}
 
 /* ------------------------------------------------------------ motion off -- */
 
 @media (prefers-reduced-motion: reduce) {
     .button { transition: none; }
+    #page-title::after,
+    .cursor { animation: none; }
 }
 
 /* ----------------------------------------------------------- small views -- */
 
 @media (max-width: 720px) {
-    body::before { opacity: 0.10; background-position: center 6%; }
-    body::after  { height: 240px; }
+    .logo-hero { margin-bottom: 18px; padding-bottom: 14px; }
+    .logo-hero-prompt { font-size: 0.8rem; letter-spacing: 0.04em; }
+    .client-brand .brand-logo { height: 32px; }
 }
