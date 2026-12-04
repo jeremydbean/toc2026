@@ -46,8 +46,8 @@ void   dungeon_sets_tick       ( void );
    dungeon_gear_score adds it). */
 double dungeon_set_worn_score  ( CHAR_DATA *ch );
 /* save.c: the pools to save, without what worn sets add (never saved). */
-void   dungeon_set_saved_pools ( CHAR_DATA *ch, int *hit, int *max_hit, int *mana,
-                                 int *max_mana );
+void   dungeon_set_saved_pools ( CHAR_DATA *ch, int *hit, int *max_hit, long long *carry_hit,
+                                 int *mana, int *max_mana, long long *carry_mana );
 /* A full set's spell, now and then in a fight (fight.c violence_update). */
 void   dungeon_set_round       ( CHAR_DATA *ch );
 /* The card's set lines: LOOK, EXAMINE (dloot_card) and COMPARE. */

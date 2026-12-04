@@ -367,7 +367,10 @@ typedef enum
 #define MAX_SOCIALS             512
 #define MAX_SKILL               290
 #define DMASTERY_MAX            16      /* themes a character's mastery holds (dungeon_mastery.c) */
-#define MAX_COOLDOWNS           12    /* abilities waiting at once (pcdata->cooldown) */
+/* Abilities waiting at once (pcdata->cooldown). Every ability with a
+   cooldown fits, with room to spare: at 12, a 5-remort warrior holding 14
+   had the newest forgiven (review, Dec 4, 2026; abilities_round.c checks). */
+#define MAX_COOLDOWNS           32
 #define LEGACY_LIVES            5     /* past lives a Legacy pick is kept from */
 #define AFK_ESCAPE_FLEE   1     /* WIMPY AFK FLEE */
 #define AFK_ESCAPE_RECALL 2     /* WIMPY AFK RECALL */
@@ -3807,6 +3810,7 @@ int     psionic_mental_reduce ( CHAR_DATA *victim, int amount );
 bool    psionic_remote_room_blocked ( CHAR_DATA *ch, ROOM_INDEX_DATA *room,
                                       bool block_safe, bool block_no_recall );
 void    reapply_innate_affects  ( CHAR_DATA *ch );
+bool    affect_is_unsaved       ( const AFFECT_DATA *paf );
 void    affect_bits_for_save    ( CHAR_DATA *ch, int *primary, int *secondary );
 void    release_mount           ( CHAR_DATA *ch );
 ROOM_INDEX_DATA *random_travel_room ( CHAR_DATA *ch, bool allow_safe );

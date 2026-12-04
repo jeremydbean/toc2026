@@ -179,10 +179,13 @@ class SourceTests(unittest.TestCase):
         self.assertIn("dungeon_set_refresh( ch, true );", body(dungeon, "void dungeon_login("))
         self.assertIn("dungeon_sets_staff( ch, arg, argument )", dungeon)
         save = src("save.c")
-        self.assertIn("if ( paf->type == gsn_dungeon_set && gsn_dungeon_set > 0 )", save)
+        # A set's bonus is never written: affect_is_unsaved (handler.c), the
+        # one rule for it and the round effects (review, Dec 4, 2026).
+        self.assertIn("if ( affect_is_unsaved( paf ) )", save)
+        self.assertIn("paf->type == gsn_dungeon_set", body(src("handler.c"), "bool affect_is_unsaved("))
         self.assertIn("dungeon_mastery_write( ch, fp );", save)
         self.assertIn('if ( !str_cmp( word, "DMastery" ) )', save)
-        self.assertIn("dungeon_set_saved_pools( ch, &s_hit, &s_max_hit, &s_mana, &s_max_mana );",
+        self.assertIn("dungeon_set_saved_pools( ch, &s_hit, &s_max_hit, &s_carry_hit,",
                       save)
         compare = src("dungeon_compare.c")
         self.assertIn("dungeon_set_worn_score( ch )", body(compare, "double dungeon_gear_score("))

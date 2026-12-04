@@ -137,8 +137,10 @@ class SourceTests(unittest.TestCase):
         update = src("update.c")
         self.assertIn("if ( round_affect_holds( ch, paf ) )\n\t\tcontinue;", update)
         save = src("save.c")
-        self.assertIn("if ( paf->rounds > 0 )\n\t    continue;", save)
-        self.assertIn("paf->rounds > 0)\n\t    continue;", save)
+        # Round effects and a set's bonus: affect_is_unsaved, one rule for
+        # the AffD writer and the AfBy bits (review, Dec 4, 2026).
+        self.assertIn("if ( affect_is_unsaved( paf ) )", save)
+        self.assertIn("paf->rounds > 0", body(src("handler.c"), "bool affect_is_unsaved("))
 
     def test_silence_stops_cast_and_every_mobile_caster(self) -> None:
         cast = body(src("magic.c"), "void do_cast(")

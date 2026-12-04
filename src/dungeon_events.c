@@ -612,6 +612,9 @@ static void dev_scale( CHAR_DATA *mob, double hp, double dmg )
     mob->max_hit = (int) URANGE( 10.0, h, (double) POOL_MAX );
     mob->hit = mob->max_hit;
     mob->damage[DICE_BONUS] = sh_int_clamp( (long long) ( mob->damage[DICE_BONUS] * dmg ) );
+    /* one_hit adds damroll, not damage[DICE_BONUS] (dungeon_mob_scale): a rare elite hit no
+       harder for it (review, Dec 4, 2026). */
+    mob->damroll = mob->damage[DICE_BONUS];
 }
 
 /* Strong and Stoneskin are set when a creature is made, as the boss's are,
@@ -623,8 +626,11 @@ static void dev_affixes_made( CHAR_DATA *mob, int mask, double strength )
     int i;
 
     if ( mask & ( 1 << DAFFIX_STRONG ) )
+    {
         mob->damage[DICE_BONUS] = sh_int_clamp( (long long) ( mob->damage[DICE_BONUS]
                                   * ( 1.0 + ( tu->affix_strong_dmg - 1.0 ) * strength ) ) );
+        mob->damroll = mob->damage[DICE_BONUS];     /* as dev_scale */
+    }
     if ( mask & ( 1 << DAFFIX_STONESKIN ) )
     {
         for ( i = 0; i < 4; i++ )
@@ -1002,7 +1008,10 @@ static void dev_make_merchant( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, i
                                         UMAX( 1, fi->level - 5 ), tu->r_price );
 
         if ( obj != NULL )
+        {
             obj_to_char( obj, mob );
+            obj->dungeon_spill = true;  /* stock, not a player's: goes with the floor */
+        }
     }
     snprintf( fields, sizeof(fields), "kind=merchant floor=%d room=%d stock=%d", fi->floor + 1,
               fi->room[room]->vnum, n );

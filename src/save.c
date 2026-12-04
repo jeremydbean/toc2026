@@ -1298,7 +1298,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     hero_saved_pools( ch, &s_hit, &s_max_hit, &s_carry_hit,
                       &s_mana, &s_max_mana, &s_carry_mana );
     /* Nor is what a worn item set adds (dungeon_sets.c). */
-    dungeon_set_saved_pools( ch, &s_hit, &s_max_hit, &s_mana, &s_max_mana );
+    dungeon_set_saved_pools( ch, &s_hit, &s_max_hit, &s_carry_hit,
+                             &s_mana, &s_max_mana, &s_carry_mana );
 
     fprintf( fp, "#%s\n", IS_NPC(ch) ? "MOB" : "PLAYER"	);
 
@@ -1514,8 +1515,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     if (ch->act2 != 0)
 	fprintf( fp, "Act2 %ld\n",   ch->act2           );
     {
-	/* Less what only a round affect gives: those are never saved
-	   (handler.c, affect_bits_for_save). */
+	/* Less what only an unsaved affect gives -- a round affect, a worn
+	   set's bonus (handler.c, affect_bits_for_save). */
 	int afby, afby2;
 
 	affect_bits_for_save( ch, &afby, &afby2 );
@@ -1748,12 +1749,11 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     {
 	if (paf->type < 0 || paf->type>= MAX_SKILL)
 	    continue;
-	/* A round-length affect lasts seconds; it is not kept. */
-	if ( paf->rounds > 0 )
-	    continue;
-	/* Nor a worn set's bonus: the next login makes it again from what is
-	   worn (dungeon_sets.c), and an older binary never reads one. */
-	if ( paf->type == gsn_dungeon_set && gsn_dungeon_set > 0 )
+	/* A round-length affect lasts seconds; nor is a worn set's bonus
+	   kept: the next login makes it again from what is worn
+	   (dungeon_sets.c), and an older binary never reads one. The same
+	   test leaves their bits out of AfBy (affect_bits_for_save). */
+	if ( affect_is_unsaved( paf ) )
 	    continue;
 
 	fprintf( fp, "AffD '%s' %3d %3d %3d %3d %10d %10d\n",

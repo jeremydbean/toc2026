@@ -136,7 +136,7 @@ class SourceTests(unittest.TestCase):
         # bounty credit, which can pay Marks, gems and quest points too.
         death = body(dungeon, "void dungeon_death(")
         self.assertGreater(death.index("dungeon_save_finished( run );"),
-                           death.index("dungeon_renown_kill( mch, role );"))
+                           death.index("dungeon_renown_kill( mch,"))
         self.assertGreater(death.index("dungeon_save_finished( run );"),
                            death.index("dungeon_complete( run );"))
         # Staff RECOVER FINISH, the other way a run is finished.

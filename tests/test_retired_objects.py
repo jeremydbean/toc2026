@@ -51,7 +51,8 @@ class BoughtItemTests(unittest.TestCase):
         from what a player already carries."""
         handler = (ROOT / "src" / "handler.c").read_text(encoding="latin-1").replace("\r\n", "\n")
         to_char = handler.split("void obj_to_char( OBJ_DATA *obj, CHAR_DATA *ch )", 1)[1].split("\n}\n", 1)[0]
-        self.assertIn("if ( !IS_NPC(ch) )\n\tREMOVE_BIT( obj->extra_flags, ITEM_INVENTORY );", to_char)
+        # In a block since Dec 4, 2026: the same hand-over clears dungeon_spill.
+        self.assertRegex(to_char, r"if \( !IS_NPC\(ch\) \)\s*\{?\s*REMOVE_BIT\( obj->extra_flags, ITEM_INVENTORY \);")
         # A bought item does not rot when its owner dies, either.
         obj_c = (ROOT / "src" / "act_obj.c").read_text(encoding="latin-1")
         buy = obj_c.split("obj = create_object( obj->pIndexData, -1 * obj->level );", 1)[1]

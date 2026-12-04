@@ -2020,6 +2020,32 @@ static void dungeon_move( CHAR_DATA *ch, ROOM_INDEX_DATA *to, const char *leave,
 
 /* Floor f leaves the world: players and anything of theirs to `dest`, the
    run's creatures and its own things gone, then the rooms freed. */
+/* A run's own fixture: the vault key, shrine, chest, light shaft and map,
+   and the events' chests, lore books and runes. A floor's end takes these
+   with it. Everything else from the dungeon's vnums -- gear, gems,
+   draughts, scrolls, the pamphlet, the Warden's tokens -- may be a
+   player's, and goes out to safety with them unless it is loot nobody has
+   touched yet (obj->dungeon_spill: on a creature, in a chest, spilled
+   from a rotted corpse). Before, a disarmed or dropped dungeon weapon, or
+   a gem set down to free a hand, went with the floor (review, Dec 4,
+   2026). */
+bool dungeon_is_fixture( const OBJ_DATA *obj )
+{
+    int vnum;
+
+    if ( obj == NULL || obj->pIndexData == NULL )
+        return false;
+    vnum = obj->pIndexData->vnum;
+    return ( vnum >= OBJ_VNUM_DUNGEON_KEY && vnum <= OBJ_VNUM_DUNGEON_MAP )
+        || ( vnum >= OBJ_VNUM_DEVENT_CHEST && vnum <= OBJ_VNUM_DEVENT_PRIZE );
+}
+
+/* What a floor's end carries out: not a fixture, and not untouched loot. */
+static bool dungeon_free_keeps( const OBJ_DATA *obj )
+{
+    return obj->pIndexData != NULL && !dungeon_is_fixture( obj ) && !obj->dungeon_spill;
+}
+
 static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                                 const char *why )
 {
@@ -2046,15 +2072,14 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
             ch_next = ch->next_in_room;
             if ( IS_NPC(ch) && ch->dungeon_tag != 0 )
             {
-                /* Anything not the dungeon's that it carries goes out. */
+                /* Anything it carries that was a player's goes out; its
+                   own loot, never handed over, goes with it. */
                 OBJ_DATA *carried, *carried_next;
 
                 for ( carried = ch->carrying; carried != NULL; carried = carried_next )
                 {
                     carried_next = carried->next_content;
-                    if ( carried->pIndexData != NULL
-                    &&   ( carried->pIndexData->vnum < DUNGEON_TEMPLATE_LO
-                        || carried->pIndexData->vnum > DUNGEON_TEMPLATE_HI ) )
+                    if ( dungeon_free_keeps( carried ) )
                     {
                         dungeon_strip_keys( carried->contains );
                         obj_from_char( carried );
@@ -2088,9 +2113,7 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                 continue;
             }
             if ( obj->item_type == ITEM_CORPSE_NPC
-            ||   ( obj->pIndexData != NULL && obj->pIndexData->vnum >= DUNGEON_TEMPLATE_LO
-                && obj->pIndexData->vnum <= DUNGEON_TEMPLATE_HI
-                && obj->item_type != ITEM_CORPSE_PC ) )
+            ||   ( dungeon_is_fixture( obj ) && obj->item_type != ITEM_CORPSE_PC ) )
             {
                 /* A player's thing put in a vault's chest goes out first. */
                 if ( obj->item_type != ITEM_CORPSE_NPC )
@@ -2100,9 +2123,7 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                     for ( in = obj->contains; in != NULL; in = in_next )
                     {
                         in_next = in->next_content;
-                        if ( in->pIndexData != NULL && in->item_type != ITEM_MONEY
-                        &&   ( in->pIndexData->vnum < DUNGEON_TEMPLATE_LO
-                            || in->pIndexData->vnum > DUNGEON_TEMPLATE_HI ) )
+                        if ( in->item_type != ITEM_MONEY && dungeon_free_keeps( in ) )
                         {
                             dungeon_strip_keys( in->contains );
                             obj_from_obj( in );
@@ -2113,8 +2134,8 @@ static void dungeon_free_floor( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *dest,
                 extract_obj( obj );
                 continue;
             }
-            /* A player's corpse, or anything a player dropped: carried out,
-               less any vault key in it -- a key that left a run opened every
+            /* A player's corpse, or anything a player dropped (dungeon
+               gear and gems included): carried out, less any vault key in it -- a key that left a run opened every
                vault of every run after (review, 2026-12-02). obj_to_room
                tells the corpse registry where it lies now. */
             dungeon_strip_keys( obj->contains );
@@ -2565,8 +2586,11 @@ bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
     units = dungeon_units( run, f, role );
     /* Hard mode's creatures stand hard_levels up; its budget is its own
        row (xp.run.*.hard), so the gap is judged from where they would
-       stand in Normal (phase 2a). */
-    gap = dxp_gap_weight( victim->level - ( run->hard ? tu->hard_levels : 0 ), gch->level, role );
+       stand in Normal (phase 2a). A Nightmare tier's levels come off
+       the same way: they inflated the pay up to half again (review,
+       Dec 4, 2026). */
+    gap = dxp_gap_weight( victim->level - ( run->hard ? tu->hard_levels : 0 )
+                          - dungeon_tier_levels( run->id ), gch->level, role );
     cost = (double) dungeon_level_cost( gch );
     if ( gch->level == 50 || gch->level >= 54 + gch->pcdata->num_remorts
     ||   gch->level >= LEVEL_IMMORTAL )
@@ -2755,8 +2779,12 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
         {
             CHAR_DATA *mch = run->member[i].active ? dungeon_member_char( &run->member[i] ) : NULL;
 
+            /* A named unique stands in a guardian's role but is not the
+               floor's guardian: a kill, not a guardian's (review, Dec 4,
+               2026). */
             if ( mch != NULL && dungeon_in_run( run, mch ) )
-                dungeon_renown_kill( mch, role );
+                dungeon_renown_kill( mch, role == DROLE_MINI && dungeon_unique_mob( victim )
+                                          ? DROLE_TRASH : role );
         }
     }
     if ( role == DROLE_BOSS && run->complete )
@@ -3122,7 +3150,8 @@ static bool dungeon_stand_again( DUNGEON_RUN *run, int f, int role )
     bool last = f == run->floors - 1;
     int at = role == DROLE_MINI && last && fl->layout.guard >= 0 ? fl->layout.guard
                                                                    : fl->layout.stairs;
-    int foe = fl->level + ( run->hard ? run->tune.hard_levels : 0 );
+    int foe = fl->level + ( run->hard ? run->tune.hard_levels : 0 )
+            + dungeon_tier_levels( run->id );       /* nightmare tiers, as the floor's own */
     OBJ_INDEX_DATA *pkey = get_obj_index( OBJ_VNUM_DUNGEON_KEY );
     CHAR_DATA *mob;
     DRNG r;
@@ -5865,6 +5894,8 @@ static void dungeon_floor_extras( DUNGEON_RUN *run, int f, int level, int foe, i
 
                     mob->damage[DICE_BONUS] = sh_int_clamp( (long long) UMAX( 0.0, blow * tu->cursed_dmg
                                                                                - die + 0.5 ) );
+                    /* one_hit adds damroll, not damage[DICE_BONUS] (dungeon_mob_scale): the curse never landed (review, Dec 4, 2026). */
+                    mob->damroll = mob->damage[DICE_BONUS];
                     if ( tu->cursed_regen )
                         SET_BIT( mob->affected_by, AFF_REGENERATION );
                 }
@@ -5957,7 +5988,8 @@ static bool dungeon_make_bonus( DUNGEON_RUN *run, int parent )
     fl->passage = -1;
     fl->passage_dir = -1;
     fl->modifier = DMOD_NONE;
-    foe = fl->level + ( run->hard ? tu->hard_levels : 0 );
+    foe = fl->level + ( run->hard ? tu->hard_levels : 0 )
+        + dungeon_tier_levels( run->id );           /* nightmare tiers, as the floor's own */
     drng_seed( &r, run->seed, DRNG_BONUS, 200u + (uint32_t) parent );
     for ( i = 0; i < fl->layout.count; i++ )
         if ( ( fl->room[i] = dungeon_room_new( run, DUNGEON_BONUS_FLOOR, i, &r, false ) ) == NULL )

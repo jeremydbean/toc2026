@@ -393,7 +393,8 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 	return;
 
     chance = get_skill(ch,gsn_sleight_of_hand);
-    if( skill_roll_landed( ch, number_percent () < chance - 5 ) || IS_IMMORTAL(ch) ) {
+    /* Untrained is never rescued by luck (review, Dec 4, 2026). */
+    if( ( chance > 0 && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL(ch) ) {
       check_improve( ch, gsn_sleight_of_hand, true, 8 );
       hidden = true;
     }
@@ -2324,7 +2325,7 @@ void do_put( CHAR_DATA *ch, char *argument )
 	}
 
 	chance = get_skill(ch,gsn_sleight_of_hand);
-	if( skill_roll_landed( ch, number_percent () < chance - 5 ) || IS_IMMORTAL (ch) )
+	if( ( chance > 0 && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL (ch) )
         {
 	   hidden = true;
           check_improve(ch,gsn_sleight_of_hand,true,8);
@@ -2365,7 +2366,7 @@ void do_put( CHAR_DATA *ch, char *argument )
 		found = true;
 		hidden = false;
 		chance = get_skill(ch,gsn_sleight_of_hand);
-		if( skill_roll_landed( ch, number_percent () < chance - 5 ) || IS_IMMORTAL (ch) )
+		if( ( chance > 0 && skill_roll_landed( ch, number_percent () < chance - 5 ) ) || IS_IMMORTAL (ch) )
 		{
 		  hidden = true;
 		  check_improve(ch,gsn_sleight_of_hand,true,8);
@@ -5280,7 +5281,8 @@ void do_steal( CHAR_DATA *ch, char *argument )
 
     if ( ch->level + 5 < victim->level
     ||   victim->position == POS_FIGHTING
-    || ( !IS_NPC(ch) && skill_roll_missed( ch, percent > chance ) ) )
+    || ( !IS_NPC(ch) && ( chance <= 0                 /* untrained: no luck */
+                      || skill_roll_missed( ch, percent > chance ) ) ) )
     {
 	/* A victim too far above you is never a matter of luck: say so,
 	   rather than a fumble that invites another try. The attempt still

@@ -191,7 +191,7 @@ class SourceTests(unittest.TestCase):
         for hook in ("dungeon_renown_floor_cleared( ch, run->id, run->hard, "
                      "dungeon_active_count( run ),",
                      "dungeon_renown_run_complete( ch, run->id, run->hard, present,",
-                     "dungeon_renown_kill( mch, role );",
+                     "dungeon_renown_kill( mch,",
                      "dungeon_renown_status( ch );",
                      "if ( dungeon_renown_command( ch, arg, argument ) )"):
             self.assertEqual(dungeon.count(hook), 1, hook)

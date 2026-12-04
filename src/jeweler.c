@@ -968,6 +968,13 @@ void do_add( CHAR_DATA *ch, char *argument )
         jeweler_say( jeweler, ch, buf, obj );
         return;
     }
+    /* Sockets need their skill entry (dloot_socket_add): without it the
+       fee was taken and no socket cut (review, Dec 4, 2026). */
+    if ( gsn_socket <= 0 )
+    {
+        jeweler_say( jeweler, ch, "My tools are not to hand today; come back another time.", obj );
+        return;
+    }
     if ( dungeon_renown_token_pays( ch, jeweler, obj ) )  /* renown: a socket token, not coin */
         return;
     fee = dloot_add_socket_fee( obj );

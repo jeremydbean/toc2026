@@ -2369,7 +2369,15 @@ static void dl_place( OBJ_DATA *obj, CHAR_DATA *to_char, OBJ_DATA *to_obj )
     else if ( to_obj != NULL )
         obj_to_obj( obj, to_obj );
     else
+    {
         extract_obj( obj );
+        return;
+    }
+    /* Loot on a creature or in a chest is nobody's until it is taken out
+       (obj_from_obj, obj_from_room clear this): a floor's end takes it
+       with the floor (dungeon_free_floor). */
+    if ( to_char == NULL || IS_NPC(to_char) )
+        obj->dungeon_spill = true;
 }
 
 void dungeon_drop( CHAR_DATA *receiver, int level, int gem_level, int source,

@@ -592,6 +592,7 @@ void gmcp_on_disabled( DESCRIPTOR_DATA *d )
     d->gmcp_media_default_sent = false;
     d->gmcp_discord = false;
     d->gmcp_login = false;
+    d->gmcp_dungeon = false;    /* re-asked for after GMCP comes back (review, Dec 4, 2026) */
     gmcp_reset_snapshots( d );
 }
 

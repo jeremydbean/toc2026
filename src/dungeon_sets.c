@@ -1137,7 +1137,21 @@ void dungeon_set_refresh( CHAR_DATA *ch, bool quiet )
     depth--;
 }
 
-void dungeon_set_saved_pools( CHAR_DATA *ch, int *hit, int *max_hit, int *mana, int *max_mana )
+/* A pool's maximum and its carry (what lies past POOL_MAX), less a set's
+   bonus, split again as hero_saved_pools stores them: the bonus came off
+   the carry first, never off a capped maximum while the carry kept it
+   (review, Dec 4, 2026). */
+static void dset_pool_less( int *max, long long *carry, long long bonus )
+{
+    long long wide = (long long) *max + *carry - bonus;
+    long long stored = wide > POOL_MAX ? POOL_MAX : wide < POOL_FLOOR ? POOL_FLOOR : wide;
+
+    *carry = wide - stored;
+    *max = (int) stored;
+}
+
+void dungeon_set_saved_pools( CHAR_DATA *ch, int *hit, int *max_hit, long long *carry_hit,
+                              int *mana, int *max_mana, long long *carry_mana )
 {
     const AFFECT_DATA *paf;
     long long hp = 0, mn = 0;
@@ -1154,12 +1168,16 @@ void dungeon_set_saved_pools( CHAR_DATA *ch, int *hit, int *max_hit, int *mana, 
         }
     if ( hp != 0 )
     {
-        *max_hit = (int) URANGE( 1LL, (long long) *max_hit - hp, (long long) INT_MAX );
+        dset_pool_less( max_hit, carry_hit, hp );
+        if ( *max_hit < 1 )
+            *max_hit = 1;
         *hit = UMIN( *hit, *max_hit );
     }
     if ( mn != 0 )
     {
-        *max_mana = (int) URANGE( 1LL, (long long) *max_mana - mn, (long long) INT_MAX );
+        dset_pool_less( max_mana, carry_mana, mn );
+        if ( *max_mana < 1 )
+            *max_mana = 1;
         if ( *mana > *max_mana )
             *mana = *max_mana;
     }
@@ -1184,8 +1202,11 @@ void dungeon_set_round( CHAR_DATA *ch )
     CHAR_DATA *victim;
     int n, i;
 
+    /* Awake and never in a safe room, as ascendance_round_strike (review,
+       Dec 4, 2026). */
     if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || ( victim = ch->fighting ) == NULL
-    ||   ch->in_room == NULL || victim->in_room != ch->in_room || ch->position <= POS_STUNNED )
+    ||   ch->in_room == NULL || victim->in_room != ch->in_room || !IS_AWAKE(ch)
+    ||   IS_SET(ch->in_room->room_flags, ROOM_SAFE) )
         return;
     n = dset_worn_sets( ch, w, DSET_MAX );
     for ( i = 0; i < n; i++ )

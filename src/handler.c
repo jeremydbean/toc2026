@@ -1405,7 +1405,19 @@ bool is_full_name ( char *str, char *namelist )
 }
 
 
-/* Every affect bit the race, the spells (but round affects when
+/* An affect a save leaves out: a round affect (it lasts seconds) and a
+   worn set's bonus (the next login makes it again from what is worn, if
+   the set's tier is still met; dungeon_sets.c). save.c skips writing one,
+   and the bits only it gives are left out of AfBy with it -- a set's
+   detect invis or flying written there came back for good (review,
+   Dec 4, 2026). */
+bool affect_is_unsaved( const AFFECT_DATA *paf )
+{
+    return paf->rounds > 0
+        || ( gsn_dungeon_set > 0 && paf->type == gsn_dungeon_set );
+}
+
+/* Every affect bit the race, the spells (but unsaved affects when
    skip_rounds) and the worn gear give. */
 static void granted_affect_bits( CHAR_DATA *ch, bool skip_rounds,
                                  int *primary, int *secondary )
@@ -1419,7 +1431,7 @@ static void granted_affect_bits( CHAR_DATA *ch, bool skip_rounds,
 
     for ( paf = ch->affected; paf != NULL; paf = paf->next )
     {
-        if ( skip_rounds && paf->rounds > 0 )
+        if ( skip_rounds && affect_is_unsaved( paf ) )
             continue;
         restore_primary |= paf->bitvector;
         restore_secondary |= paf->bitvector2;
@@ -1476,8 +1488,9 @@ static void restore_character_affect_bits( CHAR_DATA *ch,
  * affect is never saved (save.c), so a bit only it gives is left out too:
  * written, it came back with nothing to take it off -- a save mid-
  * hamstring left AFF2_HOLD for good, and the character never fled again
- * (review, 2026-12-01). A bit the race, the mobile's own index, the worn
- * gear or a saved affect also gives is kept.
+ * (review, 2026-12-01). So with a worn set's bonus (affect_is_unsaved).
+ * A bit the race, the mobile's own index, the worn gear or a saved
+ * affect also gives is kept.
  */
 void affect_bits_for_save( CHAR_DATA *ch, int *primary, int *secondary )
 {
@@ -1487,7 +1500,7 @@ void affect_bits_for_save( CHAR_DATA *ch, int *primary, int *secondary )
     *primary = ch->affected_by;
     *secondary = ch->affected_by2;
     for ( paf = ch->affected; paf != NULL; paf = paf->next )
-        if ( paf->rounds > 0 )
+        if ( affect_is_unsaved( paf ) )
         {
             round_primary |= paf->bitvector;
             round_secondary |= paf->bitvector2;
@@ -2391,7 +2404,10 @@ void obj_to_char( OBJ_DATA *obj, CHAR_DATA *ch )
        Whatever reaches a player -- bought, picked up, given -- is theirs.
        (fread_obj clears it on load too: it links items in directly.) */
     if ( !IS_NPC(ch) )
+    {
 	REMOVE_BIT( obj->extra_flags, ITEM_INVENTORY );
+	obj->dungeon_spill = false;     /* a dungeon's loot, a player's now */
+    }
 
     obj->next_content    = ch->carrying;
     ch->carrying         = obj;
@@ -2931,6 +2947,7 @@ void obj_from_obj( OBJ_DATA *obj )
     }
     /* Out of a player's corpse, at any depth: written again (corpses.c). */
     corpse_note_change( obj_from, obj, false );
+    obj->dungeon_spill = false;     /* taken out of a chest: a player's now */
 
     if ( obj == obj_from->contains )
     {

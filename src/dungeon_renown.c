@@ -799,7 +799,9 @@ void dungeon_renown_kill( CHAR_DATA *ch, int kind )
         drn_bounty_add( ch, DB_GUARDIANS, 1, NULL );
         break;
     case DRENOWN_KILL_ELITE:
-        drn_bounty_add( ch, DB_KILLS, 1, NULL );
+        /* The kill itself was counted already: an elite is a floor's
+           creature and dungeon_death passes it as DROLE_TRASH (review,
+           Dec 4, 2026: it counted twice). */
         drn_bounty_add( ch, DB_ELITES, 1, NULL );
         break;
     default:

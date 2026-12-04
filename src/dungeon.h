@@ -68,6 +68,7 @@ bool  dungeon_travel_refuses ( CHAR_DATA *ch, ROOM_INDEX_DATA *to );
 bool  dungeon_move_refused   ( CHAR_DATA *ch, int door );           /* move_char */
 /* A run's vault door, shut and locked: only its key (do_doorbash). */
 bool  dungeon_vault_lock     ( const ROOM_INDEX_DATA *room, const EXIT_DATA *pexit );
+bool  dungeon_is_fixture     ( const OBJ_DATA *obj );   /* run-bound: never leaves a floor */
 /* A vault key opens only the run that made it (has_key). */
 bool  dungeon_key_fits       ( const OBJ_DATA *key, const ROOM_INDEX_DATA *room );
 bool  dungeon_award_kill     ( CHAR_DATA *gch, CHAR_DATA *victim, int members );

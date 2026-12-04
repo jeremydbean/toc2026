@@ -300,9 +300,16 @@ bool luck_skill_rescue( CHAR_DATA *ch )
 
     /* A player's own roll: a pet's skills are its own. The tests' forced
        luck is left out, so a lucky test character's skills still miss. */
+    const char *forced = getenv( "TOC_LUCK_RESCUE" );
+
     if ( ch == NULL || IS_NPC(ch) || luck_forced() < 0 )
         return false;
     bonus = luck_bonus( ch );
+    /* Tests: TOC_LUCK_RESCUE=always rescues every failed roll of a player
+       above neutral, so a test can show what luck may and may not save
+       (an untrained skill never: review, Dec 4, 2026). */
+    if ( bonus > 0 && forced != NULL && !strcmp( forced, "always" ) )
+        return true;
     return bonus > 0 && number_range( 1, 200 ) <= LUCK_RESCUE_STEP * bonus;
 }
 

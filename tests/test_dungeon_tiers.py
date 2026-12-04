@@ -149,12 +149,17 @@ class SourceTests(unittest.TestCase):
         cmake = (ROOT / "CMakeLists.txt").read_text()
         for name in ("dungeon_tiers.c", "dungeon_tiers_rules.c", "dungeon_top.c"):
             self.assertIn("src/" + name, cmake)
-        # Rewards never read a tier: the experience and quest point paths
-        # have no tier call (a tier is quality, not runaway experience).
+        # Rewards never grow with a tier: the experience and quest point
+        # paths have no tier call (a tier is quality, not runaway
+        # experience), but for the kill's gap, which takes the tier's
+        # levels off again so a tier's creatures pay as Hard's do (review,
+        # Dec 4, 2026: they paid up to half again).
         for fn in ("bool dungeon_award_kill", "static void dungeon_pay_qp",
                    "static int dungeon_hero_amount", "static void dungeon_floor_clear"):
             body = dungeon[dungeon.index(fn):]
             body = body[:body.index("\n}\n")]
+            body = body.replace("- dungeon_tier_levels( run->id )", "")
+            body = re.sub(r"A Nightmare\s+tier's levels", "", body)
             self.assertNotIn("tier", body.replace("tier.", ""), fn)
         # Marks: the tier is told to dungeon_renown.c at the start, so every
         # floor and the run pay its percent more; no weak stand-in is left.

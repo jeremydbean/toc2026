@@ -2793,7 +2793,9 @@ void do_doorbash( CHAR_DATA *ch, char *argument )
             { send_to_char( "The vault's iron door wants its key, not your shoulder.\n\r", ch ); return; }
 
         WAIT_STATE( ch, skill_table[gsn_doorbash].beats );
-        if ( skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_doorbash] ) )
+        /* Untrained is never rescued by luck (review, Dec 4, 2026). */
+        if ( ch->pcdata->learned[gsn_doorbash] <= 0
+        ||   skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_doorbash] ) )
         {
             send_to_char( "You slam into the door but it refuses to budge.\n\r", ch);
             act( "$n slams into a door but nothing happens.", ch, NULL, NULL, TO_ROOM );
@@ -2961,7 +2963,9 @@ static bool pick_lock_roll_fails( CHAR_DATA *ch )
 
     if ( IS_NPC(ch) )
 	return false;
-    if ( skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_pick_lock] ) )
+    /* Untrained is never rescued by luck (review, Dec 4, 2026). */
+    if ( ch->pcdata->learned[gsn_pick_lock] <= 0
+    ||   skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_pick_lock] ) )
     {
 	send_to_char( fumble[number_range( 0, 4 )], ch );
 	send_to_char( "\n\r", ch );
@@ -3401,7 +3405,8 @@ void do_sneak( CHAR_DATA *ch, char *argument )
 
     affect_strip( ch, gsn_sneak );
 
-    if ( IS_NPC(ch) || skill_roll_landed( ch, number_percent( ) < chance ) )
+    /* Untrained is never rescued by luck (review, Dec 4, 2026). */
+    if ( IS_NPC(ch) || ( chance > 0 && skill_roll_landed( ch, number_percent( ) < chance ) ) )
     {
 	check_improve(ch,gsn_sneak,true,3);
 	af.type      = gsn_sneak;
@@ -3579,7 +3584,8 @@ void do_hide( CHAR_DATA *ch, char *argument )
        left a thief at 1% typing HIDE thirteen times running, hidden in
        none of them (October 2026). AFFECTS shows it either way. */
     if ( IS_NPC(ch)
-    ||   skill_roll_landed( ch, number_percent( ) < ch->pcdata->learned[gsn_hide] ) )
+    ||   ( ch->pcdata->learned[gsn_hide] > 0       /* untrained: no luck */
+        && skill_roll_landed( ch, number_percent( ) < ch->pcdata->learned[gsn_hide] ) ) )
     {
 	SET_BIT(ch->affected_by, AFF_HIDE);
 	send_to_char( "You slip into the shadows, hidden.\n\r", ch );
@@ -5765,7 +5771,8 @@ void do_stealth( CHAR_DATA *ch, char *argument )
 
     affect_strip( ch, gsn_stealth );
 
-    if ( IS_NPC(ch) || skill_roll_landed( ch, number_percent( ) < chance ) )
+    /* Untrained is never rescued by luck (review, Dec 4, 2026). */
+    if ( IS_NPC(ch) || ( chance > 0 && skill_roll_landed( ch, number_percent( ) < chance ) ) )
     {
 	check_improve(ch,gsn_stealth,true,4);
 	af.type      = gsn_stealth;

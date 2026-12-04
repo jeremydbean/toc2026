@@ -719,6 +719,29 @@ void violence_update( void )
 	   only for a character in a fight, which this is. */
 	round_effects_update( ch );
 
+	/* A player's fight ledger looks at their hit points every round, so
+	   a heal and a direct loss inside one round are not taken as one
+	   net change (playlog.c, log/progress.tsv). */
+	fight_ledger_observe( ch );
+
+	/* A benchmark run in the training yard ends itself after the
+	   number of rounds it was given.  Asked before any blow of the
+	   round -- the round's own strikes below included (review, Dec 4,
+	   2026) -- so the run is exactly that many rounds long and two
+	   readings are comparable. */
+	if ( dummy_round_limit( ch, victim ) )
+	    continue;
+
+	/* Carried into a safe room together -- a river, a flood -- two
+	   fighters went on fighting for ever, every blow refused. Before
+	   the round's strikes too: Ascendance and a set's spell landed in a
+	   safe room before this stopped the fight. */
+	if ( IS_SET(ch->in_room->room_flags, ROOM_SAFE) )
+	{
+	    stop_fighting( ch, false );
+	    continue;
+	}
+
 	/* Bladestorm sweeps once a round; what it kills ends the fight. */
 	hero_round_strikes( ch );
 	/* Ascendance's extra blow, through one_hit (abilities_mind.c). */
@@ -730,31 +753,11 @@ void violence_update( void )
 	if ( ( victim = ch->fighting ) == NULL || ch->in_room == NULL )
 	    continue;
 
-	/* A player's fight ledger looks at their hit points every round, so
-	   a heal and a direct loss inside one round are not taken as one
-	   net change (playlog.c, log/progress.tsv). */
-	fight_ledger_observe( ch );
-
-	/* A benchmark run in the training yard ends itself after the
-	   number of rounds it was given.  Asked before the swing, so
-	   the run is exactly that many rounds long and two readings
-	   are comparable. */
-	if ( dummy_round_limit( ch, victim ) )
-	    continue;
-
 	/* A training dummy told not to fight back stands and takes it:
 	   it stays in the fight, so the player's blows keep landing, but
 	   it never swings. */
 	if ( dummy_holds_fire( ch ) )
 	    continue;
-
-	/* Carried into a safe room together -- a river, a flood -- two
-	   fighters went on fighting for ever, every blow refused. */
-	if ( ch->in_room != NULL && IS_SET(ch->in_room->room_flags, ROOM_SAFE) )
-	{
-	    stop_fighting( ch, false );
-	    continue;
-	}
 
 	if ( IS_AWAKE(ch) && ch->in_room == victim->in_room )
 	{
@@ -6078,7 +6081,8 @@ void do_rescue( CHAR_DATA *ch, char *argument )
 
     WAIT_STATE( ch, skill_table[gsn_rescue].beats );
     if ( !IS_NPC(ch)
-    &&   skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_rescue] ) )
+    &&   ( ch->pcdata->learned[gsn_rescue] <= 0    /* untrained: no luck */
+        || skill_roll_missed( ch, number_percent( ) > ch->pcdata->learned[gsn_rescue] ) ) )
     {
 	send_to_char( "You fail the rescue.\n\r", ch );
 	check_improve(ch,gsn_rescue,false,1);

@@ -88,6 +88,11 @@ static const struct
     { NULL,                  0 }
 };
 
+/* Every ability above can be waiting at once without one being forgiven
+   (cooldown_set_ready drops a wait that finds no slot). */
+_Static_assert( MAX_COOLDOWNS >= sizeof( ability_cooldowns ) / sizeof( ability_cooldowns[0] ) - 1,
+                "MAX_COOLDOWNS must hold every ability with a cooldown" );
+
 int ability_cooldown_seconds( int sn )
 {
     int i;

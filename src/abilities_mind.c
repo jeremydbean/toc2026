@@ -112,9 +112,12 @@ void ascendance_round_strike( CHAR_DATA *ch )
 {
     CHAR_DATA *victim;
 
+    /* Awake, as multi_hit asks, and never in a safe room (review, Dec 4,
+       2026: a sleeping or stunned-awake ascendant struck on). */
     if ( ch == NULL || IS_NPC(ch) || ch->in_room == NULL || !ascendance_holds( ch )
     ||   ( victim = ch->fighting ) == NULL || victim->in_room != ch->in_room
-    ||   ch->position <= POS_STUNNED || victim->position == POS_DEAD )
+    ||   !IS_AWAKE(ch) || victim->position == POS_DEAD
+    ||   IS_SET(ch->in_room->room_flags, ROOM_SAFE) )
         return;
     one_hit( ch, victim, TYPE_UNDEFINED );
 }

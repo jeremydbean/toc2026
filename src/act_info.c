@@ -5901,7 +5901,11 @@ void do_remort( CHAR_DATA *ch, char *arg)
    /* LEGACY (legacy.c): what this life had of each of its class's own
       abilities, written down for the pick it now gives, and what the
       kept picks are at, to hand back after the wipe below. Before the
-      class, the remort count and the skills change. */
+      class, the remort count and the skills change. The immortal kit's
+      skills go back to what they were first (abilities.c) before that,
+      or the life's record and the kept picks were the kit's 100s
+      (review, Dec 4, 2026). */
+   full_kit_revoke( ch );
    legacy_remort_before( ch, kept_legacy );
 
    old_level    = ch->level;   /* the life being left behind, for the bag name */
@@ -5993,9 +5997,9 @@ void do_remort( CHAR_DATA *ch, char *arg)
    /* What the character had practised shadowmeld to. Every other skill
       goes, but this one is a remort gift, and taking a later remort must
       never be the thing that costs it. */
-   /* The immortal kit's skills back to what they were first (abilities.c),
-      so a shadowmeld only the kit gave is not kept as the remort gift. */
-   full_kit_revoke( ch );
+   /* The immortal kit's skills went back above (full_kit_revoke, before
+      LEGACY), so a shadowmeld only the kit gave is not kept as the remort
+      gift. */
    if ( gsn_shadowmeld > 0 )
       kept_meld = ch->pcdata->learned[gsn_shadowmeld];
 
