@@ -47,11 +47,11 @@
 #include <sys/time.h>
 #endif
 #include <ctype.h>
-#include <dirent.h>
 #include <errno.h>
 #include <limits.h>
 #include <fcntl.h>
 #include <signal.h>
+#include <stdarg.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -1728,28 +1728,17 @@ static void coin_summary( CHAR_DATA *ch, char *buf, size_t size )
 
 /*
  * The owner hears when a new player finishes playing, with what the
- * sitting came to (owner, 2026-12-04: "i want to know when new players
- * finish playing and a summary of their play").
- *
- * The game never touches the network. At the end of a new player's
- * sitting it writes one small file to notify/ in its working directory
- * (area/), written aside and renamed into place, so a reader never sees
- * half of one. The dashboard (webadmin/newplayer_notify.py) sends each
- * by email or webhook, as /etc/toc/web.env says, and removes it. With
- * nothing configured there, the files wait, at most NOTICE_MAX of them.
+ * sitting came to (owner, 2026-12-04). This decides whose sitting is told
+ * and what it says; newplayer.c writes it out for the dashboard to send.
  *
  * New: no remorts, not staff, and under TOC_NEWPLAYER_HOURS (default
  * NOTICE_HOURS) played before this sitting; 0 turns notices off. A lost
  * link is told at once; the autoquit half an hour later is told again
  * only if they came back and played on.
- *
- * notify/ is the owner's alone: it is in no state sync and the deploy's
- * rsync leaves it be (deploy/windows-vm/toc-deploy, toc_sync_area.sh).
  */
-#define NOTICE_DIR      "notify"
 #define NOTICE_HOURS    5
-#define NOTICE_MAX      200
 #define NOTICE_LINE     512
+#define NOTICE_TEXT     4096
 
 static int notice_hours( void )
 {
@@ -1782,26 +1771,24 @@ static bool notice_wanted( CHAR_DATA *ch, bool *continued )
     return true;
 }
 
-static int notice_waiting( void )
+/* One "key: value" line onto the notice, the value made printable. */
+static void notice_put( char *text, size_t size, const char *key,
+                        const char *fmt, ... )
 {
-    DIR *dir = opendir( NOTICE_DIR );
-    struct dirent *de;
-    int n = 0;
+    char buf[NOTICE_LINE], clean[NOTICE_LINE], line[NOTICE_LINE + 40];
+    va_list ap;
 
-    if ( dir == NULL )
-        return 0;
-    while ( ( de = readdir( dir ) ) != NULL )
-        if ( de->d_name[0] != '.' )
-            n++;
-    closedir( dir );
-    return n;
+    va_start( ap, fmt );
+    vsnprintf( buf, sizeof(buf), fmt, ap );
+    va_end( ap );
+    play_clean( clean, sizeof(clean), buf );
+    snprintf( line, sizeof(line), "%s: %s\n", key, clean );
+    toc_strlcat( text, line, size );
 }
 
 static void newplayer_notice( CHAR_DATA *ch, const char *how, const char *coin )
 {
-    static unsigned int seq;
-    static time_t full_said;
-    char path[256], temp[280], name[32], buf[NOTICE_LINE], clean[NOTICE_LINE];
+    char text[NOTICE_TEXT], name[32];
     char areas[NOTICE_LINE], unknown[NOTICE_LINE], ended[PLAY_TALLY_NAME];
     char steps_done[NOTICE_LINE / 2];
     char area_in[PLAY_TALLY_KINDS][PLAY_TALLY_NAME];
@@ -1809,28 +1796,11 @@ static void newplayer_notice( CHAR_DATA *ch, const char *how, const char *coin )
     const char *diploma;
     bool continued;
     int steps;
-    FILE *fp;
 
     if ( !notice_wanted( ch, &continued ) )
         return;
     ch->pcdata->newplayer_told_logon = ch->pcdata->session_logon;
     ch->pcdata->newplayer_told_cmds  = ch->pcdata->play_cmds;
-
-    if ( mkdir( NOTICE_DIR, 0700 ) != 0 && errno != EEXIST )
-    {
-        bug( "newplayer_notice: notify/ could not be made.", 0 );
-        return;
-    }
-    if ( notice_waiting() >= NOTICE_MAX )
-    {
-        if ( current_time - full_said > 3600 )
-        {
-            log_string( "newplayer_notice: notify/ is full; nothing is sending them "
-                        "(see webadmin/newplayer_notify.py)." );
-            full_said = current_time;
-        }
-        return;
-    }
 
     /* The areas of this sitting, the one they are in counted to now. */
     memcpy( area_in, ch->pcdata->play_area_in, sizeof(area_in) );
@@ -1849,49 +1819,38 @@ static void newplayer_notice( CHAR_DATA *ch, const char *how, const char *coin )
     tally_summary( area_in, area_secs, false, areas, sizeof(areas) );
     tally_summary( ch->pcdata->play_unknown_in, ch->pcdata->play_unknown, false,
                    unknown, sizeof(unknown) );
-
     play_clean( name, sizeof(name), ch->name );
-    snprintf( path, sizeof(path), NOTICE_DIR "/%ld-%s-%u.txt",
-              (long) current_time, name, seq );
-    snprintf( temp, sizeof(temp), NOTICE_DIR "/.%ld-%s-%u.tmp",
-              (long) current_time, name, seq );
-    seq++;
-    if ( ( fp = fopen( temp, "w" ) ) == NULL )
-    {
-        bug( "newplayer_notice: a notice could not be written.", 0 );
-        return;
-    }
 
-#define NOTICE_PUT( key, ... ) \
-    do { snprintf( buf, sizeof(buf), __VA_ARGS__ ); \
-         play_clean( clean, sizeof(clean), buf ); \
-         fprintf( fp, "%s: %s\n", key, clean ); } while ( 0 )
-
-    fprintf( fp, "TOC-NEWPLAYER 1\n" );
-    NOTICE_PUT( "name", "%s", name );
-    NOTICE_PUT( "when", "%ld", (long) current_time );
-    NOTICE_PUT( "how", "%s", how );
-    NOTICE_PUT( "link", "%s", ch->desc == NULL ? "lost" : "connected" );
-    NOTICE_PUT( "created", "%s", ch->pcdata->session_start_level <= 0 ? "yes" : "no" );
-    NOTICE_PUT( "continued", "%s", continued ? "yes" : "no" );
-    NOTICE_PUT( "class", "%s", class_table[ch->class].name );
-    NOTICE_PUT( "race", "%s", race_table[ch->race].name );
-    NOTICE_PUT( "level_from", "%d", UMAX( 1, ch->pcdata->session_start_level ) );
-    NOTICE_PUT( "level_to", "%d", (int) ch->level );
-    NOTICE_PUT( "session_secs", "%ld", (long) ( current_time - ch->pcdata->session_logon ) );
-    NOTICE_PUT( "played_secs", "%ld",
+    text[0] = '\0';
+    toc_strlcat( text, NEWPLAYER_HEADER "\n", sizeof(text) );
+    notice_put( text, sizeof(text), "name", "%s", name );
+    notice_put( text, sizeof(text), "when", "%ld", (long) current_time );
+    notice_put( text, sizeof(text), "how", "%s", how );
+    notice_put( text, sizeof(text), "link", "%s", ch->desc == NULL ? "lost" : "connected" );
+    notice_put( text, sizeof(text), "created", "%s",
+                ch->pcdata->session_start_level <= 0 ? "yes" : "no" );
+    notice_put( text, sizeof(text), "continued", "%s", continued ? "yes" : "no" );
+    notice_put( text, sizeof(text), "class", "%s", class_table[ch->class].name );
+    notice_put( text, sizeof(text), "race", "%s", race_table[ch->race].name );
+    notice_put( text, sizeof(text), "level_from", "%d",
+                UMAX( 1, ch->pcdata->session_start_level ) );
+    notice_put( text, sizeof(text), "level_to", "%d", (int) ch->level );
+    notice_put( text, sizeof(text), "session_secs", "%ld",
+                (long) ( current_time - ch->pcdata->session_logon ) );
+    notice_put( text, sizeof(text), "played_secs", "%ld",
                 (long) ch->played + (long) ( current_time - ch->logon ) );
-    NOTICE_PUT( "exp", "%+ld", ch->exp - ch->pcdata->session_start_exp );
-    NOTICE_PUT( "kills", "%d", ch->pcdata->session_kills );
-    NOTICE_PUT( "deaths", "%d", ch->pcdata->session_deaths );
-    NOTICE_PUT( "quests", "%d", ch->pcdata->session_quests );
-    NOTICE_PUT( "commands", "%d", ch->pcdata->play_cmds );
-    NOTICE_PUT( "refused", "%d", ch->pcdata->play_refused );
-    NOTICE_PUT( "unknown", "%s", unknown );
-    NOTICE_PUT( "areas", "%s", areas );
-    NOTICE_PUT( "ended_in", "%s", ended[0] != '\0' ? ended : "-" );
+    notice_put( text, sizeof(text), "exp", "%+ld", ch->exp - ch->pcdata->session_start_exp );
+    notice_put( text, sizeof(text), "kills", "%d", ch->pcdata->session_kills );
+    notice_put( text, sizeof(text), "deaths", "%d", ch->pcdata->session_deaths );
+    notice_put( text, sizeof(text), "quests", "%d", ch->pcdata->session_quests );
+    notice_put( text, sizeof(text), "commands", "%d", ch->pcdata->play_cmds );
+    notice_put( text, sizeof(text), "refused", "%d", ch->pcdata->play_refused );
+    notice_put( text, sizeof(text), "unknown", "%s", unknown );
+    notice_put( text, sizeof(text), "areas", "%s", areas );
+    notice_put( text, sizeof(text), "ended_in", "%s", ended[0] != '\0' ? ended : "-" );
     steps = tutorial_earned( ch, steps_done, sizeof(steps_done) );
-    NOTICE_PUT( "tutorial", "%d%s%s", steps, steps > 0 ? ": " : "", steps_done );
+    notice_put( text, sizeof(text), "tutorial", "%d%s%s", steps,
+                steps > 0 ? ": " : "", steps_done );
     switch ( tutorial_diploma_state( ch ) )
     {
     case DIPLOMA_HELD:     diploma = "held";     break;
@@ -1899,16 +1858,11 @@ static void newplayer_notice( CHAR_DATA *ch, const char *how, const char *coin )
     case DIPLOMA_STASHED:  diploma = "stashed";  break;
     default:               diploma = "none";     break;
     }
-    NOTICE_PUT( "diploma", "%s", diploma );
-    NOTICE_PUT( "achievement_points", "%d", achievement_points( ch ) );
-    NOTICE_PUT( "coin", "%s", coin );
-#undef NOTICE_PUT
+    notice_put( text, sizeof(text), "diploma", "%s", diploma );
+    notice_put( text, sizeof(text), "achievement_points", "%d", achievement_points( ch ) );
+    notice_put( text, sizeof(text), "coin", "%s", coin );
 
-    if ( temp_file_commit( fp, temp, path ) )
-    {
-        snprintf( buf, sizeof(buf), "New player notice: %s (%s).", name, how );
-        log_string( buf );
-    }
+    newplayer_spool( name, how, text );
 }
 
 /* ---------------------------------------------------------- a session */

@@ -1307,6 +1307,10 @@ void  playlog_bug            args( ( const char *message ) );
 void  playlog_report         args( ( CHAR_DATA *ch, const char *kind, const char *text ) );
 void  playlog_tick           args( ( CHAR_DATA *ch ) );
 void  playlog_session        args( ( CHAR_DATA *ch, const char *how ) );
+/* newplayer.c: a new player's sitting, spooled for the dashboard to send */
+#define NEWPLAYER_HEADER        "TOC-NEWPLAYER 1"
+void  newplayer_spool        args( ( const char *name, const char *how,
+                                     const char *text ) );
 void  playlog_result         args( ( CHAR_DATA *ch, const char *result, const char *reason ) );
 void  playlog_outcome        args( ( CHAR_DATA *ch, const char *op, const char *result,
                                      const char *reason, const char *op_id, const char *detail ) );
