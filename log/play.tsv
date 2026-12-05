@@ -30798,3 +30798,18 @@
 1796514474	laid	-	0	0	-	906	component	76	a vial of dragons blood	38	connect.are	scatter
 1796514478	cmd	Ravagger	11	40001	dungeon.are	standing	100	0	-	look		A narrow burial passage //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
 1796514479	cmd	Ravagger	11	40002	dungeon.are	standing	100	0	-	south		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1796514482	cmd	Ravagger	11	40002	dungeon.are	standing	100	0	-	consider	app	The dark apparition is a little below your level. // The dark apparition has about a third of your hit points. // Blow for blow, you would need about 4 rounds to bring the dark apparition down; it would need over a hundred rounds for you.	-	+
+1796514491	cmd	Ravagger	11	40002	dungeon.are	fighting	99	0	fight	kick		Your kick scratches the dark apparition.	-	-
+1796514494	cmd	Ravagger	11	40002	dungeon.are	fighting	99	0	fight	trip		Your trip misses the dark apparition.	-	-
+1796514494	coin	Ravagger	11	40002	dungeon.are	+1	loot	autoloot	corpse of the dark apparition	9445800
+1796514494	coin	Ravagger	11	40002	dungeon.are	+14	loot	(violence)	corpse of the dark apparition	9445814
+1796514502	cmd	Ravagger	11	40002	dungeon.are	standing	99	0	-	look		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1796514511	cmd	Ravagger	11	40002	dungeon.are	standing	99	0	-	scan		the Ghost                          -to the East.	-	-
+1796514516	cmd	Ravagger	11	40003	dungeon.are	standing	99	0	-	east		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1796514519	cmd	Ravagger	11	40003	dungeon.are	standing	99	0	-	consider	gh	The Ghost is a little below your level. // The Ghost has about half your hit points. // Blow for blow, you would need about 7 rounds to bring the Ghost down; it would need over a hundred rounds for you.	-	+
+1796514527	cmd	Ravagger	11	40003	dungeon.are	fighting	99	0	fight	kick		Your kick misses the Ghost.	-	-
+1796514529	cmd	Ravagger	11	40003	dungeon.are	fighting	99	0	fight	trip		You trip the Ghost and the Ghost goes down! // Your trip scratches the Ghost.	-	-
+1796514535	cmd	Ravagger	11	40003	dungeon.are	fighting	94	0	fight	kick		Your kick misses the Ghost.	-	-
+1796514538	cmd	Ravagger	11	40003	dungeon.are	fighting	94	0	fight	trip		Your trip misses the Ghost.	-	-
+1796514542	cmd	Ravagger	11	40003	dungeon.are	fighting	88	0	fight	kick		Your kick scratches the Ghost.	-	-
+1796514544	cmd	Ravagger	11	40003	dungeon.are	fighting	88	0	fight	trip		Your trip misses the Ghost.	-	-
