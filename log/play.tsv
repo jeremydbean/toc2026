@@ -30675,3 +30675,19 @@
 1796512673	cmd	Ravagger	10	1000	uargo.are	standing	100	0	-	north		A mountain path //   A fresh mountain breeze blows in your face. You walk on a small path,  // which winds its way up the Mount Ulmo. The grassy fields along the dusty 	-	+
 1796512676	cmd	Ravagger	10	1001	uargo.are	standing	100	0	-	north		A mountain path //   A steep climb lies ahead and your surroundings are filled with debris, // a few small boulders and various small stones, that have been chipped off	-	+
 1796512680	cmd	Ravagger	10	1002	uargo.are	standing	100	0	-	up		A mountain path //   After climbing up the steep path you are now able to see the Mt. Ulmo  // pass right ahead of you. From afar the pass looks more like a small crack	-	+
+1796512687	cmd	Ravagger	10	1002	uargo.are	standing	100	0	-	look	si	   | Upper Argo - North - 1 league         | //    | Mount Ulmo Peak - East - MANY Leagues |	-	-
+1796512694	cmd	Ravagger	10	1001	uargo.are	standing	100	0	-	down		A mountain path //   A steep climb lies ahead and your surroundings are filled with debris, // a few small boulders and various small stones, that have been chipped off	-	+
+1796512696	cmd	Ravagger	10	1000	uargo.are	standing	100	0	-	south		A mountain path //   A fresh mountain breeze blows in your face. You walk on a small path,  // which winds its way up the Mount Ulmo. The grassy fields along the dusty 	-	+
+1796512716	area	Ravagger	10	45	connect.are	uargo.are	connect.are	43	south
+1796512716	cmd	Ravagger	10	45	connect.are	standing	100	0	-	south		Base of Mount Ulmo //   Before you is a mountainous path, which leads upward into the clouds // overhead!	-	+
+1796512719	area	Ravagger	10	324	plains.are	connect.are	plains.are	3	south
+1796512719	cmd	Ravagger	10	324	plains.are	standing	100	0	-	south		The steep foothills //   You are walking in the steep foothills. It is rather hard to move here. // To the north you can see the mountains towering over you.  Pine trees	-	+
+1796512720	cmd	Ravagger	10	322	plains.are	standing	100	0	-	south		Grassy foothills //   You walk in the grassy foothills north of the plains. The wind is rough. // To the north you can see foothills and just behind them mountain peaks	-	+
+1796512722	cmd	Ravagger	10	320	plains.are	standing	100	0	-	south		Grassy plains //   You walk in some grassy plains. The wind is strong and rough. To the // north you can see the foothills and further on mountain peaks are visible.	-	+
+1796512725	cmd	Ravagger	10	305	plains.are	standing	100	0	-	east		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you watch the	-	+
+1796512726	cmd	Ravagger	10	321	plains.are	standing	100	0	-	east		Grassy plains //   You walk in the grassy plains. The wind is fairly strong. // [Exits: south west]	-	-
+1796512730	cmd	Ravagger	10	338	plains.are	standing	100	0	-	south		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. Far to the north you can see the foothills and further on	-	+
+1796512733	cmd	Ravagger	10	317	plains.are	standing	100	0	-	west		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. Far to the north you can see the foothills and further on	-	+
+1796512741	laid	-	0	0	-	873	component	82	a vial of purple worm stinger poison	9523	newthalo.are	scatter
+1796512743	cmd	Ravagger	10	345	plains.are	standing	100	0	-	south		Steep slope //   You try to climb down the slope. // You slip!	-	+
+1796512743	area	Ravagger	10	4208	dresden.are	plains.are	dresden.are	24	(room)
