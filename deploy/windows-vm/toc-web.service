@@ -22,6 +22,11 @@ Environment=WEB_ADMIN_LISTEN=0.0.0.0
 Environment=WEB_ADMIN_PROXY_HEADERS=0
 Environment=WEB_ADMIN_FORWARDED_ALLOW_IPS=127.0.0.1
 EnvironmentFile=/etc/toc/web.env
+# The SMTP password for new-player notices (webadmin/newplayer_notify.py),
+# kept encrypted by systemd-creds in /etc/credstore.encrypted/ and
+# decrypted by systemd for this service alone, never in web.env. With no
+# such file nothing is imported and the service starts as before.
+ImportCredential=toc-smtp-password
 # --log-file is the game's own log, log/toc.log, which merc writes as toc.
 # It used to be /var/log/toc/game.log, toc-game's stdout capture -- but
 # systemd opens an append: file as root before dropping to User=toc, so it

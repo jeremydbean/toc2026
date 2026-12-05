@@ -179,6 +179,41 @@ class SenderReadsAndSends(unittest.TestCase):
         finally:
             os.environ.update(saved)
 
+    def test_password_from_the_encrypted_credential(self):
+        # The owner, 2026-12-04: "can we not hide the smtp2go user password
+        # and store it somewhere encrypted". systemd decrypts the credential
+        # into $CREDENTIALS_DIRECTORY for toc-web alone (ImportCredential=).
+        creds = self.spool / "creds"
+        creds.mkdir()
+        (creds / notify.PASSWORD_CREDENTIAL).write_text("synthetic-pw", encoding="utf-8")
+        env = {"TOC_NOTIFY_SMTP_HOST": "smtp.example.test", "TOC_NOTIFY_EMAIL_TO": "a@example.test",
+               "TOC_NOTIFY_SMTP_USER": "user.example.test", "CREDENTIALS_DIRECTORY": str(creds)}
+        saved = {k: os.environ.pop(k) for k in list(os.environ)
+                 if k.startswith("TOC_NOTIFY_") or k == "CREDENTIALS_DIRECTORY"}
+        try:
+            os.environ.update(env)
+            self.assertEqual(notify._smtp_config()["password"], "synthetic-pw")
+            # web.env's own password, if any, wins.
+            os.environ["TOC_NOTIFY_SMTP_PASSWORD"] = "from-env"
+            self.assertEqual(notify._smtp_config()["password"], "from-env")
+            del os.environ["TOC_NOTIFY_SMTP_PASSWORD"]
+            # No credential imported (the file absent): no password, no error.
+            (creds / notify.PASSWORD_CREDENTIAL).unlink()
+            self.assertEqual(notify._smtp_config()["password"], "")
+            del os.environ["CREDENTIALS_DIRECTORY"]
+            self.assertEqual(notify._smtp_config()["password"], "")
+        finally:
+            for k in env:
+                os.environ.pop(k, None)
+            os.environ.update(saved)
+
+    def test_the_service_imports_the_credential(self):
+        unit = (Path(__file__).resolve().parents[1] / "deploy" / "windows-vm" /
+                "toc-web.service").read_text(encoding="utf-8")
+        self.assertIn("ImportCredential=%s\n" % notify.PASSWORD_CREDENTIAL, unit)
+        self.assertNotIn("LoadCredentialEncrypted", unit,
+                         "LoadCredential* fails the service when the file is missing")
+
     def test_webhook_shapes(self):
         import json
         r = notify.webhook_request("S", "B", "https://example.invalid/h", "discord")

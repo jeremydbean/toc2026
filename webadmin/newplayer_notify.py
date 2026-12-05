@@ -19,9 +19,17 @@ somewhere to send. Either or both:
     TOC_NOTIFY_SMTP_PORT=587
     TOC_NOTIFY_SMTP_SECURITY=starttls        # or ssl, or none
     TOC_NOTIFY_SMTP_USER=you@example.com
-    TOC_NOTIFY_SMTP_PASSWORD=app-password    # a Gmail app password, say
+    TOC_NOTIFY_SMTP_PASSWORD=app-password    # or the encrypted credential below
     TOC_NOTIFY_EMAIL_FROM=you@example.com    # default: the user
     TOC_NOTIFY_EMAIL_TO=you@example.com      # comma-separated for several
+
+  The password is better kept out of web.env: stored encrypted with
+  systemd-creds, systemd decrypts it for toc-web alone (ImportCredential= in
+  deploy/windows-vm/toc-web.service), and it is read from there when
+  TOC_NOTIFY_SMTP_PASSWORD is not set. Type it once, at a hidden prompt:
+    sudo mkdir -p /etc/credstore.encrypted
+    sudo systemd-ask-password -n "SMTP password:" | sudo systemd-creds encrypt \\
+        --name=toc-smtp-password - /etc/credstore.encrypted/toc-smtp-password
 
   A webhook, over HTTPS:
     TOC_NOTIFY_WEBHOOK_URL=https://discord.com/api/webhooks/...
@@ -35,6 +43,14 @@ Try it from the host without waiting for a player:
 
   sudo -u toc /srv/toc/venv/bin/python -m webadmin.newplayer_notify \\
       --env-file /etc/toc/web.env --test
+
+With the password as an encrypted credential, run the test the way the
+service runs, so systemd hands it the credential:
+
+  sudo systemd-run --pipe --wait --quiet -p User=toc \\
+      -p WorkingDirectory=/srv/toc/current -p EnvironmentFile=/etc/toc/web.env \\
+      -p ImportCredential=toc-smtp-password \\
+      /srv/toc/venv/bin/python -m webadmin.newplayer_notify --test
 
 Nothing here raises into the dashboard: every failure is logged and kept.
 """
@@ -62,12 +78,30 @@ TIMEOUT = 20
 _RETRY: Dict[str, Tuple[int, float]] = {}
 
 
+# The systemd credential holding the SMTP password (see above).
+PASSWORD_CREDENTIAL = "toc-smtp-password"
+
+
 def _env(name: str, default: str = "") -> str:
     return (os.environ.get(name) or default).strip()
 
 
 def configured() -> bool:
     return bool(_smtp_config() or _env("TOC_NOTIFY_WEBHOOK_URL"))
+
+
+def _smtp_password() -> str:
+    """TOC_NOTIFY_SMTP_PASSWORD if it is set; otherwise the encrypted
+    credential systemd decrypted for this service ($CREDENTIALS_DIRECTORY,
+    ImportCredential=toc-smtp-password), or nothing."""
+    password = os.environ.get("TOC_NOTIFY_SMTP_PASSWORD", "")
+    creds = os.environ.get("CREDENTIALS_DIRECTORY", "")
+    if password or not creds:
+        return password
+    try:
+        return (Path(creds) / PASSWORD_CREDENTIAL).read_text(encoding="utf-8").rstrip("\r\n")
+    except OSError:
+        return ""
 
 
 def _smtp_config() -> Optional[dict]:
@@ -84,7 +118,7 @@ def _smtp_config() -> Optional[dict]:
     user = _env("TOC_NOTIFY_SMTP_USER")
     return {
         "host": host, "port": port, "security": security, "user": user,
-        "password": os.environ.get("TOC_NOTIFY_SMTP_PASSWORD", ""),
+        "password": _smtp_password(),
         "from": _env("TOC_NOTIFY_EMAIL_FROM", user) or "toc@localhost",
         "to": to,
     }
