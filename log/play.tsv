@@ -30859,3 +30859,12 @@
 1796514719	coin	Ravagger	11	40006	dungeon.are	+1	loot	autoloot	corpse of the green bat	9445885
 1796514719	coin	Ravagger	11	40006	dungeon.are	+18	loot	(violence)	corpse of the green bat	9445903
 1796514721	cmd	Ravagger	11	40006	dungeon.are	standing	74	0	-	trip		But you aren't fighting anyone!	-	-
+1796514730	cmd	Ravagger	11	40006	dungeon.are	fighting	74	0	fight	kick		Your kick scratches the ghoul.	-	-
+1796514733	cmd	Ravagger	11	40006	dungeon.are	fighting	71	0	fight	trip		Your trip misses the ghoul.	-	-
+1796514736	got	Ravagger	11	40006	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of the ghoul
+1796514736	coin	Ravagger	11	40006	dungeon.are	+1	loot	autoloot	corpse of the ghoul	9445904
+1796514736	coin	Ravagger	11	40006	dungeon.are	+14	loot	kick	corpse of the ghoul	9445918
+1796514736	cmd	Ravagger	11	40006	dungeon.are	fighting	68	1	fight	kick		Your kick scratches the ghoul. // The ghoul is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1796514739	cmd	Ravagger	11	40006	dungeon.are	standing	68	0	-	trip		But you aren't fighting anyone!	-	-
+1796514740	cmd	Ravagger	11	40006	dungeon.are	standing	68	0	-	inventory		You are carrying: // ( 2) a pale healing draught //      Plain sandals	-	+
+1796514747	cmd	Ravagger	11	40006	dungeon.are	standing	77	0	-	compare	sand	A) Plain sandals [Common], item level 11 // B) a pair of sub issue boots, item level 0 (worn) //                        A            B	-	+
