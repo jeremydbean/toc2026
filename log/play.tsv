@@ -30374,3 +30374,19 @@
 1796408617	laid	-	0	0	-	859	component	62	a nightmare's hoof clipping	18012	icekeep.are	scatter
 1796408619	sightings	Astarte	51	1	limbo.are	mob	39801:1/0/0 39800:1/0/0 39810:1/1/0
 1796408619	session	Astarte	51	1	limbo.are	quit	322s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	17 commands	0 refused	coin: none	spent on: none	exp: none
+1796434127	area	Astarte	51	1	limbo.are	-	limbo.are	-1	login
+1796434128	cmd	Astarte	51	1	limbo.are	standing	50	0	-	who		[51 Dwarf   Hero  ] Astarte... the immortal mortal. // Players found: 1	-	-
+1796434129	cmd	Astarte	51	1	limbo.are	standing	50	0	-	look		The Void //   You are floating in nothing. // [Exits: none]	-	-
+1796434130	area	Astarte	51	4207	dresden.are	limbo.are	dresden.are	3	recall
+1796434130	cmd	Astarte	51	4207	dresden.are	standing	50	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796434132	cmd	Astarte	51	4202	dresden.are	standing	50	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796434132	cmd	Astarte	51	4203	dresden.are	standing	50	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796434134	cmd	Astarte	51	4202	dresden.are	standing	50	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796434135	cmd	Astarte	51	2427	dresden.are	standing	50	0	-	run	e	Entrance to the Temple of Devota. // [Exits: north east west] // Main Processional.	-	+
+1796434135	cmd	Astarte	51	2427	dresden.are	resting	50	0	-	wake		You stand up.	-	-
+1796434135	cmd	Astarte	51	2404	dresden.are	standing	50	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796434136	got	Astarte	51	2401	dresden.are	39805	a pamphlet about the dungeons	trash	0	0	north	-
+1796434136	cmd	Astarte	51	2401	dresden.are	standing	50	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796434142	cmd	Astarte	51	4649	dresden.are	standing	50	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796434143	area	Astarte	51	39800	dungeon.are	dresden.are	dungeon.are	13	east
+1796434143	cmd	Astarte	51	39800	dungeon.are	standing	50	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
