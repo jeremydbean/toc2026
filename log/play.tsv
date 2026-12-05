@@ -30632,3 +30632,12 @@
 1796512530	cmd	Ravagger	10	9202	canyon.are	standing	88	0	-	down		A Mountain Path //   You are on a rocky mountain path leading up and around a steep mountainside. // You sense a glow from the area beyond the mountain, which you cannot see yet.	-	+
 1796512530	laid	-	0	0	-	865	herb	51	a piece of kelp	17794	landoz.are	scatter
 1796512534	cmd	Ravagger	10	9202	canyon.are	standing	98	0	-	consider	cl	The mountain climber is well below your level. // The mountain climber has about a third of your hit points. // The mountain climber could barely scratch you; you would need about 2 rounds to bring him down.	-	+
+1796512543	cmd	Ravagger	10	9202	canyon.are	standing	98	0	-	kill	cl	Your punch injures the mountain climber. // Your punch hits the mountain climber.	-	-
+1796512545	got	Ravagger	10	9202	canyon.are	9231	anti-cyclops elixir	potion	0	100000	autoloot	corpse of the mountain climber
+1796512545	coin	Ravagger	10	9202	canyon.are	+1	loot	autoloot	corpse of the mountain climber	9445780
+1796512545	coin	Ravagger	10	9202	canyon.are	+6	loot	(violence)	corpse of the mountain climber	9445786
+1796512545	cmd	Ravagger	10	9202	canyon.are	standing	98	0	-	kick		You aren't fighting anyone.	-	-
+1796512552	cmd	Ravagger	10	9201	canyon.are	standing	98	0	-	down		A Mountain Path //   You are on a mountain path which ascends a steep mountainside.  The trail // curves around the mountain so that you cannot really see what lies ahead.	-	+
+1796512555	area	Ravagger	10	25	connect.are	canyon.are	connect.are	109	south
+1796512555	cmd	Ravagger	10	25	connect.are	standing	98	0	-	south		The Switchbacks //   You continue climbing a rocky path.  You need to scramble over boulders and // jump crevices to make any progress.  The path twists so often you can never	-	+
+1796512559	cmd	Ravagger	10	24	connect.are	standing	98	0	-	se		Crossing the Foothills //   The hills grow steadily steeper as you trudge up the narrow trails.  To the // northwest, the trail degenerates into a narrow series of switchbacks, 	-	+
