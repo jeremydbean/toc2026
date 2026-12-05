@@ -30421,3 +30421,8 @@
 1796434272	cmd	Astarte	51	40002	dungeon.are	fighting	100	0	fight	inventory		You are carrying: //      a pamphlet about the dungeons // ( 3) a draught of deep healing	-	+
 1796434283	cmd	Astarte	51	40002	dungeon.are	fighting	100	0	fight	look		A bend of rotting timbers //   Clusters of tiny luminous mushrooms make a field of faint green stars. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1796434288	laid	-	0	0	-	867	herb	44	a sprig of aconite	29489	world.are	scatter
+1796434308	coin	Astarte	51	40002	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	1236626890
+1796434309	cmd	Astarte	51	40002	dungeon.are	standing	91	0	-	look		A bend of rotting timbers //   Clusters of tiny luminous mushrooms make a field of faint green stars. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1796434311	cmd	Astarte	51	40001	dungeon.are	standing	91	0	-	north		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1796434314	refused	Astarte	51	40001	dungeon.are	fighting	91	0	fight	bs	dw	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796434323	coin	Astarte	51	40001	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	1236626892
