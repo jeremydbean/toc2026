@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796512378
+LogO 1796512426
 Vers 4
 Prom ~
 Race human~
@@ -21,21 +21,21 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 10
-Plyd 22277
+Plyd 22325
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 SkillDamage 11 59 10
 MeleeRatio 1101 59
 Scro 22
-Room 3759
-HMV  142 142 344 344 154 154
+Room 3776
+HMV  135 142 344 344 154 154
 NewGold 44
 NewPlat 9
 NewCopp 167
 NewSilv 56
 BankCP 0
-IntTime 1795922564
+IntTime 1796440964
 IntTotal 0
 Dcount 0
 SavedOnce 1
@@ -76,7 +76,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 804 2101 2104-2105 2107 2430-2431 3501 3702-3706 3709-3716 3720 3724 3738 3801 4452 4459 6600-6608 7002 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796512378
+LastOut  1796512426
 Rested 3225 0
 Daily 0 0 0 0 0
 SesLogin 1795995554
@@ -150,9 +150,9 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'   0  33  -7  24          0          0
-AffD 'bless'   0  33   7  18          0          0
-AffD 'armor'   0  40 -20  17          0          0
+AffD 'bless'   0  32  -7  24          0          0
+AffD 'bless'   0  32   7  18          0          0
+AffD 'armor'   0  39 -20  17          0          0
 End
 
 #O
@@ -256,7 +256,7 @@ Wear 0
 Cost 48
 Cond 100
 Repd 0
-Val  0 0 117 0 0
+Val  0 0 116 0 0
 End
 
 #O
