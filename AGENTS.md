@@ -9547,3 +9547,11 @@ which skips on a Mac). The pre-push hook now runs them.
 - **Dungeon auto-balancer:** runs are matched on the effective tuning's hash, from the
   game's own `--dungeon-tune-check`, as well as the version; a value-only edit of
   tuning.dat (d9a21d0f6 kept version 16) used to pool runs from before and after it.
+
+## Dungeons: healing rooms, Hermie's rescue, longer runs (Dec 5, 2026)
+
+Full write-up: wiki/dungeon-design.md section 14. In short:
+- **One healing room a floor**, `DFEAT_HEALING`, drawn by `dheal_pick` (dungeon_rules.c, own stream `DRNG_HEAL`) from the plain rooms among the nearest 15% by steps from the entry. A new feature value rather than a flag, so every placer that takes plain or listed rooms leaves it empty. A new placer must skip it too: check `dungeon_floor_open_rooms`, the `eligible` list in `dungeon_make_floor`, and `dev_walkable`/`dev_plain_room` in dungeon_events.c. Both regen flags; spring 39806, basket 39807, bread 39808 (dungeon.are); map `H`; DUNGEON STAT prints `Healing room <vnum>.`.
+- **`rest_room_ok` refuses every dungeon room** before the regen-flag test, so a healing room banks no rested XP.
+- **Hermie's rescue** runs each combat round (`dungeon_hermie_round`, update_round) in standard runs only (not hard, `dungeon_run_tier()==0`). Triggers: under 25% HP, `HERMIE_FLEES` (3) flights on the floor (`dungeon_note_flee` from do_flee), a death in the run, or a floor open over 30 minutes. Once per member per floor; never while asleep. Haste and sanctuary capped at 10 ticks. Logged as a `hermie` row. Live tests: `TOC_NO_DUNGEON_HERMIE` is set by live_mud.py; pass `extra_env={"TOC_NO_DUNGEON_HERMIE": None}` to enable her.
+- **Tuning version 17**: limit_normal 120, limit_hard 140, nightmare limit 130 / limit_min 90, role.hp mini 2.0; the C defaults match. Tests: tests/test_dungeon_healing_hermie.py, plus `test_healing_room` in tests/test_dungeon_rules.c (1000 seeds x 4 floors).

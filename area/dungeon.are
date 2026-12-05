@@ -46,7 +46,17 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
   - No recall and no player killing inside.  Death is an ordinary
     death: DUNGEON RETURN takes you back, from anywhere a recall would
     work.  If everyone is out, the dungeon collapses in five minutes; a
-    run lasts at most 90 minutes.  A vault key stays in its run.
+    run lasts at most 120 minutes.  A vault key stays in its run.
+  - Every floor has one Healing Room, a few steps from where you come in
+    (the map marks it H).  Nothing is placed to fight you there; resting
+    or sleeping heals hit points and mana twice as fast, a spring gives
+    water (DRINK SPRING, or FILL a waterskin), and a wicker basket holds
+    bread: one loaf is a full meal.
+  - In a Normal run, Hermie keeps an eye on you.  Hurt badly, fleeing
+    again and again, back after a death, or stuck on a floor for half an
+    hour, and she may fly down with haste and sanctuary and a word of
+    encouragement: once a floor, and never in Hard mode or a Nightmare
+    tier.
   - A dungeon's creatures leave it only by dying: no bottle, charm or
     bent mind takes one, nothing is stolen from one but coins, and
     Farslay reaches one only from inside its run.  A key the guardian
@@ -89,7 +99,7 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
   - Hard mode (DUNGEON START HARD) opens to each of you after your first
     Normal clear: five floors, creatures three levels up with more hit
     points, a little more experience, better odds of an epic or a
-    legendary from the boss, and 110 minutes.
+    legendary from the boss, and 140 minutes.
   - Floors come in six shapes: a maze of passages, winding corridors,
     open caverns, halls with side chambers, branching wings and a ring.
   - Secret rooms: up to two a floor, behind a hidden way.  A faint
@@ -149,8 +159,8 @@ you may go.
     a piece is no stronger for its tier.  Experience and quest points
     are Hard mode's at every tier; Dungeon Marks are 25% more a tier
     (HELP MARKS).
-  - A timer: 100 minutes at tier 1, three fewer each tier after, never
-    under 70.  If time runs out, or everyone dies or leaves, the run ends
+  - A timer: 130 minutes at tier 1, three fewer each tier after, never
+    under 90.  If time runs out, or everyone dies or leaves, the run ends
     and the tier opens nothing.
   - A party: every one of you must have the tier open, and nobody may
     JOIN a run deeper than they have opened.  Each of you who is there
@@ -856,6 +866,46 @@ A folded pamphlet, stamped with the Dungeon Warden's seal, reads:
     spend with the Warden.
 
   HELP DUNGEON tells everything.  PRAY to ask the Oracle.
+~
+#39806
+spring basin water clear healing~
+a clear spring~
+A clear spring wells up into a stone basin here.~
+stone~
+25 0 0
+0 0 0 0 0
+1 1000 0 P
+E
+spring basin water clear healing~
+Cold, clean water wells up through a crack in the floor and fills a basin
+of worn stone, then slips away somewhere below.  DRINK SPRING to drink, or
+FILL a waterskin from it.
+~
+#39807
+basket wicker bread~
+a wicker basket~
+A wicker basket of fresh bread sits beside the basin.~
+wood~
+15 0 0
+500 0 0 0 0
+1 1000 0 P
+E
+basket wicker bread~
+A sturdy wicker basket lined with a clean cloth.  Someone keeps it stocked
+with warm loaves for whoever makes it this far.  GET BREAD BASKET, then EAT
+BREAD: one loaf is a full meal.
+~
+#39808
+bread loaf hearth~
+a loaf of hearth bread~
+A loaf of hearth bread lies here.~
+food~
+19 0 A
+48 0 0 0 0
+1 1 0 P
+E
+bread loaf hearth~
+A round, crusty loaf, still faintly warm.  One is a full meal.
 ~
 #39820
 dungeon weapon~

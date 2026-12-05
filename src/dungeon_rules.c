@@ -1192,7 +1192,7 @@ static const DTUNE_FIELD dtune_fields[] =
     TI( "trash", "levels", 0, -10, 0, -4, trash_levels_lo ),
     TI( "trash", "levels", 1, -10, 0, 0, trash_levels_hi ),
     TD( "role.hp", "trash", 0, 0.1, 20, 0.55, hp_trash ),
-    TD( "role.hp", "mini", 0, 0.1, 20, 2.5, hp_mini ),
+    TD( "role.hp", "mini", 0, 0.1, 20, 2.0, hp_mini ),
     TD( "role.hp", "boss", 0, 0.1, 20, 6, hp_boss ),
     TD( "role.dmg", "trash", 0, 0.1, 10, 0.85, dmg_trash ),
     TD( "role.dmg", "mini", 0, 0.1, 10, 1.3, dmg_mini ),
@@ -1221,8 +1221,8 @@ static const DTUNE_FIELD dtune_fields[] =
     TI( "qp.hero", "daily_full", 0, 0, 100000, 1000, qp_daily_full ),
     TI( "qp.hero", "daily_half", 0, 0, 100000, 600, qp_daily_half ),
     TI( "timers", "start_cooldown", 0, 0, 1440, 20, start_cooldown ),
-    TI( "timers", "limit_normal", 0, 1, 600, 90, limit_normal ),
-    TI( "timers", "limit_hard", 0, 1, 600, 110, limit_hard ),
+    TI( "timers", "limit_normal", 0, 1, 600, 120, limit_normal ),
+    TI( "timers", "limit_hard", 0, 1, 600, 140, limit_hard ),
     TI( "timers", "collapse_boss", 0, 0, 120, 10, collapse_boss ),
     TI( "timers", "collapse_empty", 0, 0, 120, 5, collapse_empty ),
     TI( "band", "width", 0, 0, 59, 5, band_width ),
@@ -2723,6 +2723,59 @@ void dlayout_params_of( const DUNGEON_TUNING *tu, DLAYOUT_PARAMS *p )
     p->secret_pct = tu->secret_pct;
     p->secret_second_pct = tu->secret_second_pct;
     p->secret_cache_pct = tu->secret_cache_pct;
+}
+
+int dheal_pick( const DLAYOUT *l, uint32_t seed, int floor )
+{
+    int dist[DLAYOUT_MAX_ROOMS], queue[DLAYOUT_MAX_ROOMS], order[DLAYOUT_MAX_ROOMS];
+    int head = 0, tail = 0, n = 0, near, cand[DLAYOUT_MAX_ROOMS], nc = 0, i, d;
+    DRNG r;
+
+    if ( l == NULL || l->count <= 1 || l->entry < 0 || l->entry >= l->count )
+        return -1;
+    for ( i = 0; i < l->count; i++ )
+        dist[i] = -1;
+    /* Steps from the entry, breadth first: rooms come out nearest first. */
+    dist[l->entry] = 0;
+    queue[tail++] = l->entry;
+    while ( head < tail )
+    {
+        int at = queue[head++];
+
+        order[n++] = at;
+        for ( d = 0; d < 4; d++ )
+        {
+            int to = l->room[at].exits[d];
+
+            if ( to >= 0 && to < l->count && dist[to] < 0 )
+            {
+                dist[to] = dist[at] + 1;
+                queue[tail++] = to;
+            }
+        }
+    }
+    /* The nearest 15% of the floor's rooms (one at least), the entry not
+       counted; of those, the plain ones. */
+    near = ( l->count * DHEAL_NEAR_PCT + 99 ) / 100;
+    if ( near < 1 )
+        near = 1;
+    for ( i = 1; i < n && i <= near; i++ )
+    {
+        int k = order[i];
+
+        if ( l->room[k].feature == DFEAT_NONE && k != l->stairs && k != l->guard )
+            cand[nc++] = k;
+    }
+    /* None that near (a floor of dead ends and corridors): the nearest
+       plain room at all. */
+    for ( i = 1; i < n && nc == 0; i++ )
+        if ( l->room[order[i]].feature == DFEAT_NONE && order[i] != l->stairs
+        &&   order[i] != l->guard )
+            cand[nc++] = order[i];
+    if ( nc == 0 )
+        return -1;
+    drng_seed( &r, seed, DRNG_HEAL, (uint32_t) floor );
+    return cand[drng_range( &r, 0, nc - 1 )];
 }
 
 int dbonus_floor( const DUNGEON_TUNING *tu, uint32_t seed, int floors )

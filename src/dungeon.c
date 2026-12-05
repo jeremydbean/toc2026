@@ -104,6 +104,10 @@ typedef struct dungeon_member
     bool   active;
     bool   died;
     bool   shrine;
+    /* Hermie's rescue (owner, Dec 5, 2026): flights from a fight on each
+       floor, and whether she has come to them on it. */
+    int    flees[DUNGEON_FLOOR_SLOTS];
+    bool   hermie[DUNGEON_FLOOR_SLOTS];
 } DUNGEON_MEMBER;
 
 typedef struct dungeon_floor
@@ -238,6 +242,8 @@ static void dungeon_unique_place ( DUNGEON_RUN *run, int f, int foe, const int *
 static bool dungeon_unique_round ( CHAR_DATA *ch );
 static void dungeon_unique_stat  ( CHAR_DATA *ch, DUNGEON_RUN *run, int f );
 static void dungeon_theme_row    ( DUNGEON_RUN *run );
+static void dungeon_healing_room  ( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *room, int level,
+                                   int party );
 
 
 /* ============================================================ helpers */
@@ -1745,6 +1751,12 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         bug( "dungeon: floor %d could not be laid out.", f );
         return false;
     }
+    /* One healing room a floor, near the entry (owner, Dec 5, 2026); none on
+       the vault level. A feature of its own, so nothing is placed in it:
+       no creature, event, unique, key or crawlway (each takes plain or
+       listed rooms only). */
+    if ( f != DUNGEON_BONUS_FLOOR && ( i = dheal_pick( &fl->layout, run->seed, f ) ) >= 0 )
+        fl->layout.room[i].feature = DFEAT_HEALING;
     level = tu->rescale_per_floor ? dungeon_highest_level( run ) : run->level_start;
     level = URANGE( 1, level, LEVEL_HERO + 8 );
     fl->level = level;
@@ -1813,10 +1825,14 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         case DFEAT_TRAP:
             dungeon_trap( fl->room[i], level, &r );
             break;
+        case DFEAT_HEALING:
+            dungeon_healing_room( run, f, fl->room[i], level, party );
+            break;
         default:
             break;
         }
         if ( fl->layout.room[i].feature != DFEAT_ENTRY
+        &&   fl->layout.room[i].feature != DFEAT_HEALING
         &&   fl->layout.room[i].feature != DFEAT_VAULT
         &&   fl->layout.room[i].feature != DFEAT_STAIRS
         &&   fl->layout.room[i].feature != DFEAT_GUARD
@@ -3439,6 +3455,154 @@ static void dungeon_recover( CHAR_DATA *ch, char *argument )
 
 /* ======================================================= the clock */
 
+/* ================================================== Hermie's rescue */
+
+/*
+ * Hermie flies down to a member who is struggling in a standard run (owner,
+ * Dec 5, 2026): never Hard mode, never a Nightmare tier. Any sign counts --
+ * under a quarter of their hit points, three flights from a fight on the
+ * floor, a death in this run, or a floor that has taken over half an hour
+ * (the target is 6 to 20 minutes). She casts haste and sanctuary, says
+ * something encouraging about the dungeons and their gear, pats them on
+ * the head and flies off: once a member a floor, and never to someone
+ * asleep (they are mending already). Test worlds turn her off
+ * (TOC_NO_DUNGEON_HERMIE, set by tests/live_mud.py unless a test clears it).
+ */
+#define HERMIE_FLEES        3           /* flights on one floor */
+#define HERMIE_SLOW_SECS    ( 30 * 60 ) /* a floor taking this long */
+#define HERMIE_TICKS        10          /* how long her spells last */
+
+void dungeon_note_flee( CHAR_DATA *ch )
+{
+    DUNGEON_MEMBER *m = NULL;
+    DUNGEON_RUN *run;
+
+    if ( ch == NULL || IS_NPC(ch) || ( run = dungeon_run_of( ch, &m ) ) == NULL || m == NULL )
+        return;
+    if ( run->current >= 0 && run->current < DUNGEON_FLOOR_SLOTS )
+        m->flees[run->current]++;
+}
+
+/* Why this member is struggling on the run's floor now, or NULL. */
+static const char *dungeon_hermie_why( const DUNGEON_RUN *run, const DUNGEON_MEMBER *m,
+                                       const CHAR_DATA *ch )
+{
+    const DUNGEON_FLOOR *fl = &run->floor[run->current];
+
+    if ( ch->max_hit > 0 && ch->hit * 4 < ch->max_hit )
+        return "low-hp";
+    if ( m->flees[run->current] >= HERMIE_FLEES )
+        return "flees";
+    if ( m->died )
+        return "died";
+    if ( fl->entered > 0 && current_time - fl->entered > HERMIE_SLOW_SECS )
+        return "slow-floor";
+    return NULL;
+}
+
+/* Cast one of her spells on ch unless it is already on them, at most
+   HERMIE_TICKS long. True if it was cast. */
+static bool dungeon_hermie_cast( CHAR_DATA *ch, const char *spell, long aff )
+{
+    AFFECT_DATA *paf;
+    int sn = skill_lookup( spell );
+
+    if ( sn < 0 || skill_table[sn].spell_fun == NULL
+    ||   is_affected( ch, sn ) || IS_AFFECTED( ch, aff ) )
+        return false;
+    ( *skill_table[sn].spell_fun )( sn, UMAX( ch->level, 30 ), ch, (void *) ch );
+    for ( paf = ch->affected; paf != NULL; paf = paf->next )
+        if ( paf->type == sn && paf->duration > HERMIE_TICKS )
+            paf->duration = HERMIE_TICKS;
+    return is_affected( ch, sn );
+}
+
+static void dungeon_hermie_visit( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA *ch,
+                                  const char *why )
+{
+    static const char *const cheer[] =
+    {
+        "The dungeons are hard on everybody at first, sweetie.  Every floor you "
+        "clear drops gear made for your class -- keep going!",
+        "Don't you give up on me now!  The guardians and the vaults carry the good "
+        "pieces, and a few runs from now this will feel easy.",
+        "Chin up!  Each run makes you stronger: better gear, and gems for its "
+        "sockets.  Keep at it.",
+        "You're doing better than you think.  Finish the floor, grab what drops, "
+        "and you'll walk the next one taller.",
+    };
+    MOB_INDEX_DATA *idx = get_mob_index( MOB_VNUM_SPELLUP );
+    const char *name = idx != NULL && idx->short_descr != NULL && idx->short_descr[0] != '\0'
+                     ? idx->short_descr : "Hermie";
+    char buf[MAX_STRING_LENGTH], fields[200];
+    bool haste, sanc;
+
+    snprintf( buf, sizeof(buf), "{0CA flutter of wings: %s swoops down out of the dark and "
+              "lands beside you.{00\n\r", name );
+    send_to_char( buf, ch );
+    snprintf( buf, sizeof(buf), "{0CA flutter of wings: %s swoops down out of the dark and "
+              "lands beside $n.{00", name );
+    act( buf, ch, NULL, NULL, TO_ROOM );
+
+    haste = dungeon_hermie_cast( ch, "haste", AFF_HASTE );
+    sanc = dungeon_hermie_cast( ch, "sanctuary", AFF_SANCTUARY );
+
+    snprintf( buf, sizeof(buf), "%s says, '%s'", name,
+              cheer[number_range( 0, (int) ( sizeof(cheer) / sizeof(cheer[0]) ) - 1 )] );
+    act( buf, ch, NULL, NULL, TO_CHAR );
+    act( buf, ch, NULL, NULL, TO_ROOM );
+    snprintf( buf, sizeof(buf), "%s says, 'And there's a healing room near the start of "
+              "every floor: sleep there, eat and drink, then go get that gear!'", name );
+    act( buf, ch, NULL, NULL, TO_CHAR );
+    act( buf, ch, NULL, NULL, TO_ROOM );
+    snprintf( buf, sizeof(buf), "%s pats you on the head.", name );
+    act( buf, ch, NULL, NULL, TO_CHAR );
+    snprintf( buf, sizeof(buf), "%s pats $n on the head.", name );
+    act( buf, ch, NULL, NULL, TO_ROOM );
+    snprintf( buf, sizeof(buf), "{0C%s flutters back up into the dark and is gone.{00", name );
+    act( buf, ch, NULL, NULL, TO_CHAR );
+    act( buf, ch, NULL, NULL, TO_ROOM );
+
+    m->hermie[run->current] = true;
+    snprintf( fields, sizeof(fields), "member=%d floor=%d why=%s haste=%d sanctuary=%d",
+              m->serial, dungeon_floor_number( run, run->current ), why, haste ? 1 : 0,
+              sanc ? 1 : 0 );
+    dungeon_log_event( run->id, "hermie", fields );
+}
+
+void dungeon_hermie_round( void )
+{
+    int i, j;
+
+    if ( getenv( "TOC_NO_DUNGEON_HERMIE" ) != NULL )
+        return;
+    for ( i = 0; i < DUNGEON_MAX_RUNS; i++ )
+    {
+        DUNGEON_RUN *run = &dungeon_runs[i];
+
+        if ( !run->used || run->complete || run->hard || run->collapse_why != 0
+        ||   dungeon_run_tier( run->id ) != 0
+        ||   run->current < 0 || run->current >= DUNGEON_FLOOR_SLOTS
+        ||   !run->floor[run->current].made )
+            continue;
+        for ( j = 0; j < run->nmembers; j++ )
+        {
+            DUNGEON_MEMBER *m = &run->member[j];
+            CHAR_DATA *ch;
+            const char *why;
+            int floor = -1;
+
+            if ( !m->active || m->hermie[run->current]
+            ||   ( ch = dungeon_member_char( m ) ) == NULL || ch->in_room == NULL
+            ||   dungeon_run_at( ch->in_room, &floor, NULL ) != run || floor != run->current
+            ||   ch->position <= POS_SLEEPING || IS_AFFECTED2( ch, AFF2_GHOST )
+            ||   ( why = dungeon_hermie_why( run, m, ch ) ) == NULL )
+                continue;
+            dungeon_hermie_visit( run, m, ch, why );
+        }
+    }
+}
+
 void dungeon_update( void )
 {
     int i, f;
@@ -4267,6 +4431,13 @@ static void dungeon_stat( CHAR_DATA *ch, DUNGEON_RUN *run )
                   fl->cleared ? ", cleared" : "", fl->boss_dead ? ", boss dead" : "",
                   fl->freed ? ", freed" : "" );
         send_to_char( buf, ch );
+        /* The floor's healing room (Dec 5, 2026). */
+        for ( i = 0; i < fl->layout.count && !fl->freed; i++ )
+            if ( fl->layout.room[i].feature == DFEAT_HEALING )
+            {
+                snprintf( buf, sizeof(buf), "    Healing room %d.\n\r", fl->room[i]->vnum );
+                send_to_char( buf, ch );
+            }
         dungeon_unique_stat( ch, run, f );      /* five more themes */
         dungeon_stat_floor( ch, run, f );   /* Dec 2026: shape, modifier, secrets, passage */
         /* Each vault, and the room and way its iron door is reached by. */
@@ -5742,6 +5913,42 @@ static void dungeon_room_retext( DUNGEON_RUN *run, ROOM_INDEX_DATA *room, int fe
     room->description = str_dup( wrapped );
 }
 
+/* The floor's healing room (owner, Dec 5, 2026): named and worded as one,
+   both regeneration flags (twice the hit points and mana a tick, as any
+   healing room in the world), a spring to drink from and fill at, and a
+   basket of bread that fills whoever eats a loaf. Its own random stream,
+   so no other draw on the floor moves. */
+static void dungeon_healing_room( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *room, int level,
+                                  int party )
+{
+    OBJ_INDEX_DATA *pobj;
+    OBJ_DATA *basket = NULL;
+    DRNG hr;
+    int n;
+
+    if ( room == NULL )
+        return;
+    drng_seed( &hr, run->seed, DRNG_HEAL, 100u + (uint32_t) f );
+    dungeon_room_retext( run, room, DFEAT_NONE, "A Healing Room",
+        "This is a healing room.  Nothing is placed to hunt here, and the place "
+        "itself mends: resting or sleeping here heals body and mind twice as fast.  "
+        "Clear water wells into a stone basin (DRINK or FILL at the spring), and a "
+        "wicker basket of bread waits beside it.", &hr );
+    SET_BIT( room->room_flags, ROOM_HP_REGEN | ROOM_MANA_REGEN );
+    if ( ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_SPRING ) ) != NULL )
+        obj_to_room( create_object( pobj, -level ), room );
+    if ( ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_BASKET ) ) != NULL )
+    {
+        basket = create_object( pobj, -level );
+        obj_to_room( basket, room );
+    }
+    /* Two loaves a member and one over: a meal now and one before the
+       stair. */
+    if ( basket != NULL && ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_BREAD ) ) != NULL )
+        for ( n = 0; n < 2 * UMAX( 1, party ) + 1; n++ )
+            obj_to_obj( create_object( pobj, -level ), basket );
+}
+
 /* A chest of coin (kills' worth at the level) in a room. */
 static OBJ_DATA *dungeon_chest( ROOM_INDEX_DATA *room, int level, int kills )
 {
@@ -5769,7 +5976,8 @@ static int dungeon_floor_open_rooms( DUNGEON_FLOOR *fl, int *out, DRNG *r )
         int feat = fl->layout.room[i].feature;
 
         if ( feat != DFEAT_ENTRY && feat != DFEAT_VAULT && feat != DFEAT_STAIRS
-        &&   feat != DFEAT_GUARD && !dfeat_secret( feat ) && i != fl->layout.stairs )
+        &&   feat != DFEAT_GUARD && feat != DFEAT_HEALING && !dfeat_secret( feat )
+        &&   i != fl->layout.stairs )
             out[n++] = i;
     }
     for ( i = n - 1; i > 0; i-- )

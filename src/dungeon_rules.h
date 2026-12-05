@@ -35,6 +35,7 @@ typedef struct dungeon_rng
 #define DRNG_BONUS    24u   /* the side passage and its vault level */
 #define DRNG_MODIFIER 25u   /* a floor's modifier, and what it adds */
 #define DRNG_EVENTS   26u   /* dungeon events: a floor's encounters and events */
+#define DRNG_HEAL     27u   /* which room near the entry is the floor's healing room */
 
 void     drng_seed  ( DRNG *r, uint32_t seed, uint32_t stream, uint32_t floor );
 uint32_t drng_next  ( DRNG *r );
@@ -80,7 +81,10 @@ enum
     /* Secret rooms (Dec 2026), behind a hidden way SEARCH finds. 7 is the
        themes' boss text (DTHEME_BOSS), so these start at 8. */
     DFEAT_CACHE = 8,    /* a treasure cache */
-    DFEAT_HIDDEN_SHRINE /* a shrine */
+    DFEAT_HIDDEN_SHRINE,/* a shrine */
+    /* The floor's healing room (owner, Dec 5, 2026): set by dheal_pick
+       after the layout is made, on one plain room near the entry. */
+    DFEAT_HEALING
 };
 
 /* Whether a feature is a secret room's. */
@@ -446,6 +450,11 @@ void   dlayout_params_of ( const DUNGEON_TUNING *tu, DLAYOUT_PARAMS *p );
 int    dbonus_floor      ( const DUNGEON_TUNING *tu, uint32_t seed, int floors );
 /* The plain room of a floor the side passage opens in, or -1. */
 int    dbonus_passage    ( const DLAYOUT *l, uint32_t seed, int floor );
+/* The floor's healing room: a plain room (not the entry, the stair or the
+   guardian's) drawn at random from the nearest DHEAL_NEAR_PCT percent of
+   the floor's rooms by steps from the entry; -1 when there is none. */
+#define DHEAL_NEAR_PCT 15
+int    dheal_pick        ( const DLAYOUT *l, uint32_t seed, int floor );
 /* The vault level below floor `parent`: bonus rooms, no vault, shrine,
    trap or secret; its stairs room is the hoard. At most
    DLAYOUT_BONUS_ROOMS rooms. */

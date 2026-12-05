@@ -238,7 +238,7 @@ static void test_tuning( const char *path )
         return;
     }
     check( dtune_parse( defaults, text, err, sizeof(err) ), "the shipped tuning.dat reads", err );
-    check( !strcmp( defaults->version, "16" ), "its version is 16", defaults->version );
+    check( !strcmp( defaults->version, "17" ), "its version is 17", defaults->version );
     check( dtune_validate( defaults, &tu, err, sizeof(err) ), "the shipped tuning.dat is in range",
            err );
     dtune_builtin( &built );
@@ -1139,9 +1139,72 @@ static void test_unique_tuning( const char *path )
     free( cut );
 }
 
+/* The floor's healing room (Dec 5, 2026): always one, a plain room, never
+   the entry, the stair or the guardian's, among the nearest 15% of the
+   rooms by steps from the entry whenever a plain room is that near, and
+   the same for the same seed. */
+static void test_healing_room( void )
+{
+    DLAYOUT_PARAMS p = params();
+    char why[256] = "";
+    int seed, floor, bad = 0;
+
+    for ( seed = 1; seed <= 1000 && !bad; seed++ )
+        for ( floor = 0; floor < 4 && !bad; floor++ )
+        {
+            DLAYOUT l;
+            int dist[DLAYOUT_MAX_ROOMS], queue[DLAYOUT_MAX_ROOMS], order[DLAYOUT_MAX_ROOMS];
+            int head = 0, tail = 0, n = 0, i, d, near, h, rank = -1, plain_near = 0;
+
+            if ( !dlayout_generate( &l, (uint32_t) seed, floor, floor == 3, &p ) )
+                continue;
+            h = dheal_pick( &l, (uint32_t) seed, floor );
+            if ( h < 0 || h >= l.count || l.room[h].feature != DFEAT_NONE || h == l.entry
+            ||   h == l.stairs || h == l.guard || h != dheal_pick( &l, (uint32_t) seed, floor ) )
+            {
+                snprintf( why, sizeof(why), "seed %d floor %d: picked %d", seed, floor, h );
+                bad = 1;
+                break;
+            }
+            for ( i = 0; i < l.count; i++ )
+                dist[i] = -1;
+            dist[l.entry] = 0;
+            queue[tail++] = l.entry;
+            while ( head < tail )
+            {
+                int at = queue[head++];
+
+                order[n++] = at;
+                for ( d = 0; d < 4; d++ )
+                    if ( l.room[at].exits[d] >= 0 && dist[l.room[at].exits[d]] < 0 )
+                    {
+                        dist[l.room[at].exits[d]] = dist[at] + 1;
+                        queue[tail++] = l.room[at].exits[d];
+                    }
+            }
+            near = ( l.count * 15 + 99 ) / 100;
+            for ( i = 1; i < n; i++ )
+            {
+                if ( order[i] == h )
+                    rank = i;
+                if ( i <= near && l.room[order[i]].feature == DFEAT_NONE
+                &&   order[i] != l.stairs && order[i] != l.guard )
+                    plain_near++;
+            }
+            if ( plain_near > 0 && ( rank < 1 || rank > near ) )
+            {
+                snprintf( why, sizeof(why), "seed %d floor %d: room %d is %d of %d from the entry",
+                          seed, floor, h, rank, l.count );
+                bad = 1;
+            }
+        }
+    check( !bad, "healing room near the entry", why );
+}
+
 int main( int argc, char **argv )
 {
     test_layouts();
+    test_healing_room();
     test_reproduce();
     test_cap();
     test_qp();

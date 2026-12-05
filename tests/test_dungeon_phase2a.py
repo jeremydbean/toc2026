@@ -368,7 +368,7 @@ class LiveHardModeTests(unittest.TestCase):
                 stat = staff.must(f"dungeon stat {run}", "Run #")
                 self.assertRegex(stat, r"Theme \w+, Hard mode, 5 floors")
                 left = int(re.search(r"(\d+) s left", stat).group(1))
-                self.assertGreater(left, 100 * 60)        # 110 minutes, not 90
+                self.assertGreater(left, 130 * 60)        # 140 minutes, not 120
                 self.assertIn("[hard]", staff.must("dungeon list", "Dungeons are"))
                 self.assertIn("(Hard)", vet.must("dungeon", "floor 1 of 5"))
                 staff.sync(f"goto {HALL}")

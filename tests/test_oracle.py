@@ -959,8 +959,8 @@ class OracleUpdateGuideTests(unittest.TestCase):
             return row[row.index(name) + 1]
         self.assertEqual(field("timers", "start_cooldown"), "20")
         self.assertIn("One run every 20 minutes", guide)
-        self.assertEqual(field("timers", "limit_normal"), "90")
-        self.assertIn("at most 90 minutes", guide)
+        self.assertEqual(field("timers", "limit_normal"), "120")
+        self.assertIn("at most 120 minutes", guide)
         self.assertEqual((field("band", "width"), field("band", "width_low"),
                           field("band", "min_level")), ("5", "3", "5"))
         self.assertIn("Levels 5 to 59", guide)

@@ -34,12 +34,17 @@
 # role.dmg trash 1.0 -> 0.85) and gear no longer buys much tougher foes
 # (gearscale hp 0.40 -> 0.15, dmg 0.25 -> 0.10). A normal run's first floor
 # rolls no modifier (dmod_roll), and flee in a dungeon tries real exits.
-version 16
+# Dec 5, 2026 (version 17; owner: "increase the time for the dungeon
+# completion", and a level 51 solo thief ran out the 90 minutes on floor
+# 3 of 4, 24 of them on one guardian): normal runs 120 minutes (was 90),
+# hard 140 (110), nightmare 130 less 3 a tier, never under 90 (100, 70);
+# a guardian's hit points 2.0 times an ordinary creature's scale (2.5).
+version 17
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
 trash             per_room 0.7  levels -4 0
-role.hp           trash 0.55 mini 2.5 boss 6
+role.hp           trash 0.55 mini 2.0 boss 6
 role.dmg          trash 0.85 mini 1.3 boss 1.5
 party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
 hard              levels 3 hp 1.4 qp 1.15
@@ -65,7 +70,7 @@ gem.shop          chipped 5 flawed 3
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 105 remort 0.71
 qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
-timers            start_cooldown 20 limit_normal 90 limit_hard 110 collapse_boss 10 collapse_empty 5
+timers            start_cooldown 20 limit_normal 120 limit_hard 140 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
 gearscale         hp 0.15 dmg 0.10 floor 0 cap 1
 loot.level_offset junk 0 common 0 magic 0 rare 0
@@ -117,7 +122,7 @@ renown.marks      floor 4 run 10 hard 50 party 25 tier 25 first_day 15 daily_cap
 renown.shop       pouch 40 pouch_gems 3 token 150 scroll 30 cache 250 cache_epic 10 draught 10 draughts 3 title 100
 renown.reforge    marks 40 step 20 most 0 kills 2 floor_pct 50
 renown.bounty     marks 30 weekly 120 gems 1 weekly_gems 3 qp 10 weekly_qp 40 fast_minutes 35
-nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 100 limit_step 3 limit_min 70
+nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 130 limit_step 3 limit_min 90
 nightmare.loot    rare 0.12 epic 0.15 legendary 0.15 cap 2
 event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35
 event.room        ambush 10 trap 10 ambush_max 2 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50

@@ -479,12 +479,12 @@ A new category, `ACH_CAT_DUNGEON`, joins the list at achievements.c:22-33.
 
 **Tuning without code: `area/dungeon/tuning.dat`.**
 ```
-version 16
+version 17
 floors            normal 4 hard 5
 rooms             20 30
 features          vaults 1 2  shrine 50  traps 1 2
 trash             per_room 0.7  levels -4 0
-role.hp           trash 0.55 mini 2.5 boss 6
+role.hp           trash 0.55 mini 2.0 boss 6
 role.dmg          trash 0.85 mini 1.3 boss 1.5
 party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
 hard              levels 3 hp 1.4 qp 1.15
@@ -510,7 +510,7 @@ gem.shop          chipped 5 flawed 3
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 105 remort 0.71
 qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
-timers            start_cooldown 20 limit_normal 90 limit_hard 110 collapse_boss 10 collapse_empty 5
+timers            start_cooldown 20 limit_normal 120 limit_hard 140 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
 gearscale         hp 0.15 dmg 0.10 floor 0 cap 1
 loot.level_offset junk 0 common 0 magic 0 rare 0
@@ -562,7 +562,7 @@ renown.marks      floor 4 run 10 hard 50 party 25 tier 25 first_day 15 daily_cap
 renown.shop       pouch 40 pouch_gems 3 token 150 scroll 30 cache 250 cache_epic 10 draught 10 draughts 3 title 100
 renown.reforge    marks 40 step 20 most 0 kills 2 floor_pct 50
 renown.bounty     marks 30 weekly 120 gems 1 weekly_gems 3 qp 10 weekly_qp 40 fast_minutes 35
-nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 100 limit_step 3 limit_min 70
+nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 130 limit_step 3 limit_min 90
 nightmare.loot    rare 0.12 epic 0.15 legendary 0.15 cap 2
 event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35
 event.room        ambush 10 trap 10 ambush_max 2 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50
@@ -639,7 +639,7 @@ event.shrine      bless 2 speed 1 protection 1 power 1 fortune 1 fortune_kills 1
 1. **[RISK, hard to undo]** One currency with AQUEST (owner's call). The daily cap at 50+ starts at 1,000.
 2. Command DUNGEON with no alias. "dun" is unambiguous, and "del" already lands on DELETE.
 3. Levels 5-59, a 5-level entry band, re-checked per floor as a warning. Rewards are own-level fractions, so carrying gains nothing.
-4. Normal 4×20-30 rooms, Hard 5 floors, limits 90 and 110 minutes, floors generated on arrival, one-way stairs. Large, keeps pace with the party, and keeps memory flat.
+4. Normal 4×20-30 rooms, Hard 5 floors, limits 120 and 140 minutes (90 and 110 until Dec 5, 2026), floors generated on arrival, one-way stairs. Large, keeps pace with the party, and keeps memory flat.
 5. XP weights 1 / 3 / 8 (0.2 / 6 / 10 until Dec 3, 2026, when ordinary kills paid ~30 XP), 4.6 levels a run below 50 with a smooth taper to the 5-level cap; heroes 9,500 a run (7,250 until Dec 3, about 75% of the best spots then, about the best spots' rate now). Every kill feels worth it, no overshoot.
 6. Below 50, 105 quest points per level gained; at 50+, 280 a run. Players arrive at 50 with 60-67% of their hero price, and level 50+ is 30% faster than AQUEST.
 7. Six qualities with epic at 90-96% and per-run rates of about 1.4 rare, 0.28 epic and 0.07 legendary. Excitement without flooding the top.
@@ -654,3 +654,41 @@ event.shrine      bless 2 speed 1 protection 1 power 1 fortune 1 fortune_kills 1
 16. Gear scaling (owner, 2026-12-02): enemies gain up to +40% HP and +25% damage as the party's gear goes from the world's median to best in every slot, measured with the Gear Finder model per class; rewards unchanged.
 17. `loot.level_offset` (owner, 2026-12-02) ships off: junk to rare can roll 1-2 levels low, epics and legendaries never. Turned on only if the drift report shows dungeon gear more than 10% ahead of the world's for a week and the rare and epic shares have been tried first.
 18. Live tuning without a deploy (owner, 2026-12-02): repository defaults plus a host overrides file written by TUNE SAVE, backed up by toc-state-sync, untouched by deploys, stamped in every run. A nightly auto-balancer may come in phase 4, bounded and switchable.
+
+## 14. Healing rooms, Hermie's rescue and longer runs (Dec 5, 2026)
+
+A level 51 solo thief with weak gear kept running out of time without ever
+dying: 24 minutes on one guardian, 10- and 16-minute rests on the next floor,
+and the 90 minutes ran out on floor 3 of 4. The owner asked for more time, a
+healing room on each floor, and Hermie to help anyone struggling.
+
+- **Healing room.** One a floor, never on the vault level. `dheal_pick`
+  (dungeon_rules.c) walks the floor breadth first from the entry and draws,
+  on its own stream (`DRNG_HEAL`), one plain room among the nearest 15% of the
+  floor's rooms (`DHEAL_NEAR_PCT`), the entry not counted. If none of those
+  is plain, it takes the nearest plain room at all. It becomes
+  `DFEAT_HEALING`, so nothing that takes plain or listed rooms puts anything
+  there: no trash, extras, unique, vault key, crawlway, or event (event
+  creatures walk an allowlist that leaves it out). `dungeon_healing_room`
+  names it "A Healing Room" and gives it both regeneration flags (twice the
+  hit points and mana a tick, as any healing room in the world). It also
+  places a spring (fountain, obj 39806) and a wicker basket (39807) holding
+  two loaves (39808, 48 hours of food: a full meal) per member, plus one. The
+  map draws it `H` with a key line, the Mudlet map's kind is `healing`, and
+  DUNGEON STAT names its vnum. Quitting there banks no rested experience
+  (`rest_room_ok` refuses every dungeon room first).
+- **Hermie's rescue** (`dungeon_hermie_round`, every combat round). Standard
+  runs only: not Hard, not a Nightmare tier, not complete or collapsing.
+  Any sign of struggle counts: under a quarter of hit points, three flights
+  on the floor (`dungeon_note_flee`, from do_flee), a death in the run, or a
+  floor open over 30 minutes. She casts haste and sanctuary (whichever they
+  lack, at most 10 ticks), says one of four lines about the dungeons and
+  their gear, points to the healing room, pats them on the head and flies
+  off. Once a member a floor, never to someone asleep. Logged as a `hermie`
+  row (member, floor, why, what was cast). Tests turn her off with
+  `TOC_NO_DUNGEON_HERMIE` (tests/live_mud.py sets it unless a test clears
+  it).
+- **Tuning version 17.** limit_normal 90 -> 120, limit_hard 110 -> 140,
+  nightmare limit 100 -> 130 and limit_min 70 -> 90, and role.hp mini
+  2.5 -> 2.0. The built-in defaults in dungeon_rules.c and
+  dungeon_tiers_rules.c match.

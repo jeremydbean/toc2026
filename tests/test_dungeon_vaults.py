@@ -444,11 +444,11 @@ class TuneResetTests(unittest.TestCase):
             overrides = mud.root / "area" / "dungeon" / "tuning.live.dat"
             with mud.connect() as staff:
                 login(staff, "Zdvtstaff", PW)
-                staff.must("dungeon tune set timers collapse_empty 2", "Tuning now 16+t1")
+                staff.must("dungeon tune set timers collapse_empty 2", "Tuning now 17+t1")
                 staff.must("dungeon tune save", "Saved to tuning.live.dat")
                 saved = overrides.read_text()
-                staff.must("dungeon tune set timers collapse_boss 3", "Tuning now 16+t1")
-                staff.must("dungeon tune set features shrine 10", "Tuning now 16+t2")
+                staff.must("dungeon tune set timers collapse_boss 3", "Tuning now 17+t1")
+                staff.must("dungeon tune set features shrine 10", "Tuning now 17+t2")
                 before = staff.must("dungeon tune show", "Tuning")
                 self.assertIn("unsaved changes", before)
                 # A folder the game cannot write in (root writes anyway).

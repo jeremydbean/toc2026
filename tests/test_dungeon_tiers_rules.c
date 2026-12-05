@@ -143,10 +143,10 @@ int main( int argc, char **argv )
         check( good, "tier scaling grows and stays under its caps", why );
     }
 
-    /* The timer: 100 at tier 1, three fewer a tier, never under 70. */
+    /* The timer: 130 at tier 1, three fewer a tier, never under 90. */
     {
-        int good = dtier_limit( &tu, 1 ) == 100 && dtier_limit( &tu, 2 ) == 97
-                && dtier_limit( &tu, 10 ) == 73 && dtier_limit( &tu, 25 ) == 70;
+        int good = dtier_limit( &tu, 1 ) == 130 && dtier_limit( &tu, 2 ) == 127
+                && dtier_limit( &tu, 10 ) == 103 && dtier_limit( &tu, 25 ) == 90;
 
         snprintf( why, sizeof(why), "%d %d %d %d", dtier_limit( &tu, 1 ), dtier_limit( &tu, 2 ),
                   dtier_limit( &tu, 10 ), dtier_limit( &tu, 25 ) );

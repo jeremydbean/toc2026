@@ -369,7 +369,17 @@ herald walks Dresden telling newcomers the way (HELP DUNGEON HERALD).
   characters from the same connection cannot be in dungeons at once.
 - If you LEAVE and JOIN the same run again you take up your old place, with
   what you had already gained still counted.
-- A run lasts at most 90 minutes; DUNGEON STATUS shows the minutes left.
+- A run lasts at most 120 minutes (Hard mode 140); DUNGEON STATUS shows the
+  minutes left.
+- Every floor has one Healing Room a few steps from where you come in (the
+  map marks it H). Nothing is placed to fight you there; resting or sleeping
+  heals hit points and mana twice as fast, a spring gives water (DRINK SPRING,
+  or FILL a waterskin), and a wicker basket holds bread: one loaf is a full
+  meal.
+- In a Normal run Hermie keeps an eye on you: badly hurt, fleeing again and
+  again, back after a death, or stuck on one floor for half an hour, and she
+  may fly down with haste and sanctuary and a word of encouragement. Once a
+  floor; never in Hard mode or a Nightmare tier.
 
 ## Dungeons: floors, guardians, the boss, vaults and keys
 
@@ -650,7 +660,7 @@ refused.
 
 DUNGEON START HARD opens to each character after their own first Normal
 clear (every member, at START and at JOIN). A Hard run has five floors and a
-110-minute limit. Its creatures are three levels above the floor's level with
+140-minute limit. Its creatures are three levels above the floor's level with
 1.4 times the hit points (on top of party and gear scaling); the floor's
 level, and so your loot, gems and level band, stay your party's. It pays a
 little more experience (about 4.9 levels below 50; about 8,700 experience a
@@ -670,8 +680,8 @@ A Nightmare run is a Hard run (five floors, Hard's experience and quest
 points) with more on top, each tier: its creatures have 15% more hit points
 (at most 150% more), deal 8% more damage (at most 100% more) and stand one
 level higher (at most six), beside the party and gear scaling every run has.
-Its timer is 100 minutes at tier 1, three fewer each tier after, never under
-70. If time runs out, or everyone dies or leaves, the run ends and the tier
+Its timer is 130 minutes at tier 1, three fewer each tier after, never under
+90. If time runs out, or everyone dies or leaves, the run ends and the tier
 opens nothing new.
 
 In a party every member must have the tier open, at START and at JOIN; each

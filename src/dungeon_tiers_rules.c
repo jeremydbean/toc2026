@@ -4,7 +4,7 @@
  * Two rows of area/dungeon/tuning.dat:
  *
  *   nightmare       max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2
- *                   cap_levels 6 limit 100 limit_step 3 limit_min 70
+ *                   cap_levels 6 limit 130 limit_step 3 limit_min 90
  *   nightmare.loot  rare 0.12 epic 0.15 legendary 0.15 cap 2
  *
  * A tier multiplies on top of Hard mode, party and gear scaling (dungeon.c
@@ -58,9 +58,9 @@ void dtier_builtin( DTIER_TUNING *tu )
     tu->cap_hp = 2.5;
     tu->cap_dmg = 2.0;
     tu->cap_levels = 6;
-    tu->limit = 100;
+    tu->limit = 130;
     tu->limit_step = 3;
-    tu->limit_min = 70;
+    tu->limit_min = 90;
     tu->q_rare = 0.12;
     tu->q_epic = 0.15;
     tu->q_legendary = 0.15;

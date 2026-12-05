@@ -628,6 +628,9 @@ class LiveMud:
         # one hit point in CI (2026-11-03). Staff's HERBIE still works.
         # Pass extra_env={"TOC_NO_HERBIE": None} to allow the random visit.
         env.setdefault("TOC_NO_HERBIE", "1")
+        # Hermie's rescue in a standard dungeon run (dungeon.c) buffs a struggling
+        # member; off unless a test passes extra_env={"TOC_NO_DUNGEON_HERMIE": None}.
+        env.setdefault("TOC_NO_DUNGEON_HERMIE", "1")
         # A dungeon floor may roll a modifier (dungeon.c, Dec 2026): a dark
         # floor, more creatures, creatures drawn by a death cry. A test
         # world rolls none, so none lands in another test's way; staff's

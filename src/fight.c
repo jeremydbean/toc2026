@@ -6024,6 +6024,7 @@ void do_flee( CHAR_DATA *ch, char *argument )
 	    gain_exp( ch, -10 );
 	    progress_event( ch, "flee", victim );   /* log/progress.tsv */
 	    hylog_flee( ch, victim );               /* log/hyrule.tsv */
+	    dungeon_note_flee( ch );                /* Hermie's rescue (dungeon.c) */
 	}
 
 	if ( IS_NPC(ch) )                   /* a mobile's flight: log/progress.tsv */

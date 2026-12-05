@@ -145,7 +145,7 @@ class DataTests(unittest.TestCase):
 
     def test_tuning_ships_the_designs_block(self) -> None:
         design = (ROOT / "wiki" / "dungeon-design.md").read_text(encoding="utf-8")
-        block = design[design.index("```\nversion 16\n") + 4:]
+        block = design[design.index("```\nversion 17\n") + 4:]
         block = block[:block.index("```")]
         shipped = (ROOT / "area" / "dungeon" / "tuning.dat").read_text(encoding="latin-1")
         rows = [line for line in shipped.splitlines() if line and not line.startswith("#")]
@@ -497,7 +497,7 @@ class RunTests(unittest.TestCase):
                 ends = [row for row in log_rows(mud, "end") if "\trun=%s\t" % run in row]
                 self.assertEqual(len(ends), 1, log_rows(mud, "end"))
                 self.assertIn("reason=close", ends[0])
-                self.assertIn("tuning=16/", ends[0])
+                self.assertIn("tuning=17/", ends[0])
                 # The hash on the row is the one the auto-balancer matches
                 # runs by: the game's check gives the same for these files.
                 live = mud.root / "area" / "dungeon" / "tuning.live.dat"
@@ -507,7 +507,7 @@ class RunTests(unittest.TestCase):
                      str(live) if live.exists() else "/dev/null"],
                     capture_output=True, text=True, timeout=60).stdout.split()
                 self.assertEqual(said[0], "ok")
-                self.assertRegex(ends[0], r"tuning=16/%s " % re.escape(said[2]))
+                self.assertRegex(ends[0], r"tuning=17/%s " % re.escape(said[2]))
                 # Players are logged by serial, never by name.
                 self.assertNotIn("Zdgr", (mud.root / "log" / "dungeons.tsv").read_text())
 
@@ -545,11 +545,11 @@ class HeroAndTuningTests(unittest.TestCase):
                 self.assertIn("You earn 30 quest points (floor 1 cleared)", said)
 
                 # Tuning: an experiment first.
-                staff.must("dungeon tune set timers collapse_empty 0", "Tuning now 16+t1")
+                staff.must("dungeon tune set timers collapse_empty 0", "Tuning now 17+t1")
                 shown = staff.must("dungeon tune show", "default:")
-                self.assertIn("default: timers start_cooldown 20 limit_normal 90 limit_hard 110 "
+                self.assertIn("default: timers start_cooldown 20 limit_normal 120 limit_hard 140 "
                               "collapse_boss 10 collapse_empty 5", shown)
-                self.assertIn("live: timers start_cooldown 20 limit_normal 90 limit_hard 110 "
+                self.assertIn("live: timers start_cooldown 20 limit_normal 120 limit_hard 140 "
                               "collapse_boss 10 collapse_empty 0", shown)
                 self.assertFalse(overrides.exists())
                 staff.must("dungeon tune set features vaults 1", "Refused")
@@ -557,7 +557,7 @@ class HeroAndTuningTests(unittest.TestCase):
                 staff.must("dungeon tune save", "Saved to tuning.live.dat")
                 saved = overrides.read_text()
                 self.assertIn("version 1\n", saved)
-                self.assertIn("timers start_cooldown 20 limit_normal 90 limit_hard 110 "
+                self.assertIn("timers start_cooldown 20 limit_normal 120 limit_hard 140 "
                               "collapse_boss 10 collapse_empty 0\n", saved)
                 self.assertTrue(any("action=save" in row for row in log_rows(mud, "tune")))
                 # A run keeps the table it started with: the hero's run,
@@ -581,7 +581,7 @@ class HeroAndTuningTests(unittest.TestCase):
                 self.assertIn("collapse_empty 0", shown)
                 # A bad overrides file is refused whole; the table stays.
                 good = overrides.read_text()
-                overrides.write_text(good.replace("limit_normal 90", "limit_normal 9999"))
+                overrides.write_text(good.replace("limit_normal 120", "limit_normal 9999"))
                 staff.must("dungeon reload", "Refused, and the old table kept")
                 self.assertIn("collapse_empty 0", staff.must("dungeon tune show", "overrides"))
                 # A key the defaults lack is dropped, the rest kept.

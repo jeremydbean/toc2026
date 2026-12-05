@@ -31,7 +31,8 @@
  * R is {"num","name","x","y","z","environment","kind","visited"} and, for
  * a room entered, "exits" and "doors" as Room.Info names them. x and y are
  * the floor's grid (dungeon_rules.c's layout, north up), z 0; kind is
- * "room", "entry", "stairs", "vault", "shrine" or "boss".
+ * "room", "entry", "stairs", "vault", "shrine", "healing" (the floor's
+ * healing room, Dec 5, 2026) or "boss".
  *
  * Which rooms a character has entered is kept here by name, a record per
  * character, for the floor they are on: a link lost and found again, a
@@ -197,6 +198,8 @@ static const char *dmap_kind( const DUNGEON_MAP_FLOOR *fl, const DMAP_RECORD *re
     if ( fl->layout->room[i].feature == DFEAT_SHRINE
     ||   fl->layout->room[i].feature == DFEAT_HIDDEN_SHRINE )
         return "shrine";
+    if ( fl->layout->room[i].feature == DFEAT_HEALING )
+        return "healing";
     return "room";
 }
 
@@ -601,6 +604,8 @@ static char dmap_symbol( const DUNGEON_MAP_FLOOR *fl, int i, int here )
         return 'V';
     if ( fl->layout->room[i].feature == DFEAT_SHRINE )
         return 'S';
+    if ( fl->layout->room[i].feature == DFEAT_HEALING )
+        return 'H';
     return ' ';
 }
 
@@ -643,6 +648,7 @@ static void dmap_say( const DUNGEON_MAP_FLOOR *fl, DString *out )
                                                                   : "The stair down" )
                          : dmap_is_vault( fl, i ) ? "A vault"
                          : l->room[i].feature == DFEAT_SHRINE ? "A shrine"
+                         : l->room[i].feature == DFEAT_HEALING ? "The healing room"
                          : i == l->entry ? "The entry" : NULL;
 
         if ( what == NULL )
@@ -745,6 +751,17 @@ static void dmap_draw( const DUNGEON_MAP_FLOOR *fl, DString *out )
                     fl->bonus ? "V the hoard" : fl->last ? "B the boss" : "v the stair down" );
     if ( l->secrets > 0 )
         dstring_printf( out, "  ? a hidden room (SEARCH)\n\r" );
+    /* Its own line too, for the same 80 columns (Dec 5, 2026). */
+    {
+        int k;
+
+        for ( k = 0; k < l->count; k++ )
+            if ( l->room[k].feature == DFEAT_HEALING )
+            {
+                dstring_printf( out, "  H the healing room: rest or sleep there, eat and drink\n\r" );
+                break;
+            }
+    }
 }
 
 bool dungeon_map_item_look( CHAR_DATA *ch, char *argument )

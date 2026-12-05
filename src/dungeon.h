@@ -40,6 +40,11 @@
 #define OBJ_VNUM_DUNGEON_SHRINE 39801
 #define OBJ_VNUM_DUNGEON_CHEST  39802
 #define OBJ_VNUM_DUNGEON_LIGHT  39803
+/* A floor's healing room (owner, Dec 5, 2026): its spring, its basket and
+   the bread in it (dungeon.are). */
+#define OBJ_VNUM_DUNGEON_SPRING 39806
+#define OBJ_VNUM_DUNGEON_BASKET 39807
+#define OBJ_VNUM_DUNGEON_BREAD  39808
 /* Item template stubs for wave B's loot: 39820 weapon to 39836 stone. */
 #define OBJ_VNUM_DUNGEON_ITEM_LO 39820
 #define OBJ_VNUM_DUNGEON_ITEM_HI 39836
@@ -135,6 +140,11 @@ double    dungeon_gear_factor ( CHAR_DATA *ch );
 /* A row of a run's detail log, log/dungeons/<yyyymmdd>-<run>.tsv (section
    9). Wave A writes nothing; the public summary row is written anyway. */
 void      dungeon_log_event  ( int run_id, const char *kind, const char *fields );
+/* Hermie's rescue in a standard run (owner, Dec 5, 2026): a member's flight
+   counted (fight.c, do_flee), and the round's look for anyone struggling
+   (update.c, update_round). */
+void      dungeon_note_flee  ( CHAR_DATA *ch );
+void      dungeon_hermie_round ( void );
 
 /* ------------------------- wave B: compare, gear scaling and the logs */
 /* dungeon_compare.c (section 6 and the gear scaling of section 2) and

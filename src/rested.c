@@ -23,6 +23,7 @@
 #include <time.h>
 #include "merc.h"
 #include "interp.h"
+#include "dungeon.h"
 
 #define REST_PERCENT_PER_HOUR   5       /* of a level, per hour away */
 #define REST_CAP_PERCENT        150     /* a level and a half at most */
@@ -65,6 +66,10 @@ bool rest_room_ok( CHAR_DATA *ch, ROOM_INDEX_DATA *room )
     if ( ch == NULL || room == NULL )
         return false;
     if ( IS_SET( room->room_flags, ROOM_JAIL ) )
+        return false;
+    /* A dungeon's healing room heals like any other (Dec 5, 2026), but
+       quitting in a dungeon still banks nothing. */
+    if ( dungeon_room( room ) )
         return false;
     if ( IS_SET( room->room_flags, ROOM_SAFE )
     ||   IS_SET( room->room_flags, ROOM_HP_REGEN )

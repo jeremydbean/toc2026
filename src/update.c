@@ -3574,6 +3574,7 @@ void update_round( void )
     /* Random dungeons: patrols walk, the runner flees, the merchant and the
        timed waves count down (dungeon_events.c). */
     dungeon_events_round( );
+    dungeon_hermie_round( );    /* Hermie's rescue in a standard run (dungeon.c) */
 }
 
 void update_tick( void )

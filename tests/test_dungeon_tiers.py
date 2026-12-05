@@ -375,7 +375,7 @@ class LiveTierTests(unittest.TestCase):
                 self.assertIn("Nightmare 1: creatures +15% hit points, +8% damage, +1 level", status)
                 stat = staff.must(f"dungeon stat {run}", "Run #")
                 left = int(re.search(r"(\d+) s left", stat).group(1))
-                self.assertTrue(95 * 60 < left <= 100 * 60, left)     # tier 1: 100 minutes
+                self.assertTrue(125 * 60 < left <= 130 * 60, left)   # tier 1: 130 minutes
                 journal = (mud.root / "area" / "dungeon_runs.txt").read_text()
                 self.assertIn(f"tier {run} 1\n", journal)
                 self.assertIn(f"mode {run} hard ", journal)
@@ -392,7 +392,7 @@ class LiveTierTests(unittest.TestCase):
                     else:
                         self.assertEqual(m["level"], "34", m)
                 begin = [r for r in detail_rows(mud, run, "tier") if r["result"] == "begin"]
-                self.assertEqual(begin[0]["limit"], "100")
+                self.assertEqual(begin[0]["limit"], "130")
                 start = summary_rows(mud, "start", run)
                 self.assertTrue(start and "mode=nightmare tier=1 " in start[0], start)
 
@@ -424,7 +424,7 @@ class LiveTierTests(unittest.TestCase):
                 staff.sync(f"transfer ztvet {HALL}")
 
                 # Run out of time at tier 2: it ends, and opens nothing.
-                vet.must("dungeon start nightmare 2", "You have 97 minutes")
+                vet.must("dungeon start nightmare 2", "You have 127 minutes")
                 run = last_run(staff)
                 staff.must(f"dungeon timer {run} 0", f"Run #{run} now ends in 0 seconds")
                 vet.heard(len(vet.transcript))

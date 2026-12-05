@@ -34,7 +34,7 @@ def body(text: str, head: str) -> str:
 
 ROWS = {
     "trash": "per_room 0.7  levels -4 0",
-    "role.hp": "trash 0.55 mini 2.5 boss 6",
+    "role.hp": "trash 0.55 mini 2.0 boss 6",   # mini 2.5 -> 2.0 (Dec 5, 2026)
     "role.dmg": "trash 0.85 mini 1.3 boss 1.5",
     "gearscale": "hp 0.15 dmg 0.10 floor 0 cap 1",
 }
@@ -48,7 +48,7 @@ class RegularBalanceTests(unittest.TestCase):
             line = re.compile(r"(?m)^" + re.escape(key) + r" +" + re.escape(value) + r"$")
             self.assertRegex(tuning, line, key)
             self.assertRegex(wiki, line, key)
-        self.assertRegex(tuning, r"(?m)^version 16$")
+        self.assertRegex(tuning, r"(?m)^version 17$")   # 16 until Dec 5, 2026
         rules = src("dungeon_rules.c")
         for field in ('"trash", "per_room", 0, 0, 3, 0.7,', '"role.hp", "trash", 0, 0.1, 20, 0.55,',
                       '"role.dmg", "trash", 0, 0.1, 10, 0.85,', '"gearscale", "hp", 0, 0, 2, 0.15,',
