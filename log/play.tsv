@@ -30622,3 +30622,13 @@
 1796512499	cmd	Ravagger	10	9207	canyon.are	standing	88	0	-	south		Entrance to Elemental Canyon //   You are awed by the sounds and sights of great powers at works here. // Elemental servants bustle back and forth doing the biddings of the elemental	-	+
 1796512501	cmd	Ravagger	10	9209	canyon.are	standing	88	0	-	north		Elemental Gateway //   To the west a path dips and winds among some flowing firepits.  To the // northeast a path goes toward the river.  Beyond toward the northeast and	-	+
 1796512502	cmd	Ravagger	10	9207	canyon.are	standing	88	0	-	south		Entrance to Elemental Canyon //   You are awed by the sounds and sights of great powers at works here. // Elemental servants bustle back and forth doing the biddings of the elemental	-	+
+1796512506	cmd	Ravagger	10	9206	canyon.are	standing	88	0	-	up		The Overlook //   You see various elemental servants wandering around the canyon.  The noise of // humming coming from the canyon gets louder.  The path makes a steep descent	-	+
+1796512507	cmd	Ravagger	10	9205	canyon.are	standing	88	0	-	south		Vista //   This is a stunning vista overlooking a canyon.  There is a sign here that says: // BEHOLD -- ELEMENTAL CANYON	-	+
+1796512510	cmd	Ravagger	10	9204	canyon.are	standing	88	0	-	down		A Blind Curve on the Mountain Path. //   This looks like a normal mountain path, but it is NOT!  This section of the // path is habitated by a huge (and of course, man-eating) Cyclops.  The path	-	+
+1796512512	cmd	Ravagger	10	9203	canyon.are	standing	88	0	-	down		Mountainside Tombs //   There are a few stone heaps here and there, the tombs of those who did not // last the arduous journey up the mountain.  Curiously you notice a few	-	+
+1796512513	census	-	0	0	-	herbs=2/150 components=1/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=3 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=1 secs=900
+1796512516	cmd	Ravagger	10	9203	canyon.are	standing	88	0	-	list		[Lv Price] Item // [ 0    10g 50s] anti-cyclops elixir.	-	-
+1796512524	cmd	Ravagger	10	9203	canyon.are	standing	88	0	-	south		Alas, you cannot go that way.	-	-
+1796512530	cmd	Ravagger	10	9202	canyon.are	standing	88	0	-	down		A Mountain Path //   You are on a rocky mountain path leading up and around a steep mountainside. // You sense a glow from the area beyond the mountain, which you cannot see yet.	-	+
+1796512530	laid	-	0	0	-	865	herb	51	a piece of kelp	17794	landoz.are	scatter
+1796512534	cmd	Ravagger	10	9202	canyon.are	standing	98	0	-	consider	cl	The mountain climber is well below your level. // The mountain climber has about a third of your hit points. // The mountain climber could barely scratch you; you would need about 2 rounds to bring him down.	-	+
