@@ -30813,3 +30813,16 @@
 1796514538	cmd	Ravagger	11	40003	dungeon.are	fighting	94	0	fight	trip		Your trip misses the Ghost.	-	-
 1796514542	cmd	Ravagger	11	40003	dungeon.are	fighting	88	0	fight	kick		Your kick scratches the Ghost.	-	-
 1796514544	cmd	Ravagger	11	40003	dungeon.are	fighting	88	0	fight	trip		Your trip misses the Ghost.	-	-
+1796514551	got	Ravagger	11	40003	dungeon.are	39833	a Fine band	armor	11	56144	autoloot	corpse of the Ghost
+1796514551	coin	Ravagger	11	40003	dungeon.are	+1	loot	autoloot	corpse of the Ghost	9445815
+1796514551	coin	Ravagger	11	40003	dungeon.are	+18	loot	kick	corpse of the Ghost	9445833
+1796514551	cmd	Ravagger	11	40003	dungeon.are	fighting	92	1	fight	kick		Your kick grazes the Ghost. // The Ghost is DEAD!! // You receive 262 experience points (131 of them rested).	-	+
+1796514554	cmd	Ravagger	11	40003	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1796514559	cmd	Ravagger	11	40003	dungeon.are	standing	92	0	-	compare	band	A) a Fine band [Common], item level 11 // B) a pink ice ring, item level 3 (worn) //                        A            B	-	+
+1796514595	cmd	Ravagger	11	40003	dungeon.are	standing	92	0	-	wear	ring	You do not have that item.	-	-
+1796514597	cmd	Ravagger	11	40003	dungeon.are	standing	92	0	-	look		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1796514601	cmd	Ravagger	11	40003	dungeon.are	standing	92	0	-	look		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1796514603	laid	-	0	0	-	913	herb	42	a marjoram plant	11047	ancala.are	scatter
+1796514603	laid	-	0	0	-	914	herb	36	a belladonna plant	11039	ancala.are	scatter
+1796514603	laid	-	0	0	-	915	component	78	a vial of demons blood	7066	sewer.are	scatter
+1796514604	cmd	Ravagger	11	40003	dungeon.are	standing	100	0	-	look		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
