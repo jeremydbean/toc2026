@@ -30641,3 +30641,12 @@
 1796512555	area	Ravagger	10	25	connect.are	canyon.are	connect.are	109	south
 1796512555	cmd	Ravagger	10	25	connect.are	standing	98	0	-	south		The Switchbacks //   You continue climbing a rocky path.  You need to scramble over boulders and // jump crevices to make any progress.  The path twists so often you can never	-	+
 1796512559	cmd	Ravagger	10	24	connect.are	standing	98	0	-	se		Crossing the Foothills //   The hills grow steadily steeper as you trudge up the narrow trails.  To the // northwest, the trail degenerates into a narrow series of switchbacks, 	-	+
+1796512570	cmd	Ravagger	10	29	connect.are	standing	98	0	-	north		Steepened Path //   The path suddenly steepens here as you ascend into the mountains. // [Exits: north south]	-	-
+1796512574	cmd	Ravagger	10	24	connect.are	standing	98	0	-	south		Crossing the Foothills //   The hills grow steadily steeper as you trudge up the narrow trails.  To the // northwest, the trail degenerates into a narrow series of switchbacks, 	-	+
+1796512575	cmd	Ravagger	10	24	connect.are	standing	98	0	-	south		Alas, you cannot go that way.	-	-
+1796512575	area	Ravagger	10	323	plains.are	connect.are	plains.are	20	east
+1796512575	cmd	Ravagger	10	323	plains.are	standing	98	0	-	east		The steep foothills //   You walk in the steep foothills. It is rather hard to move here. // To the north you can see a grassy valley with wildflowers. To the west 	-	+
+1796512584	laid	-	0	0	-	869	herb	41	a sprig of mistletoe	2217	draconia.are	scatter
+1796512584	laid	-	0	0	-	870	component	69	a basilisks tongue	7811	valley.are	scatter
+1796512585	cmd	Ravagger	10	323	plains.are	standing	100	0	-	train		You can't do that here.	-	-
+1796512587	cmd	Ravagger	10	323	plains.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
