@@ -596,6 +596,14 @@ void dungeon_log_simulate( CHAR_DATA *ch, char *argument )
             send_to_char( buf, ch );
             continue;
         }
+        /* The floor's healing room, as dungeon_make_floor marks it (Dec 5,
+           2026): it is part of the layout's hash. */
+        {
+            int h = dheal_pick( &layout, seed, f );
+
+            if ( h >= 0 )
+                layout.room[h].feature = DFEAT_HEALING;
+        }
         snprintf( buf, sizeof(buf), "  floor %d: %d rooms on %dx%d, %d loops, %d vaults, %d shrines, "
                   "%d traps, about %d foes; layout %08x%s\n\r", f + 1, layout.count, layout.width,
                   layout.height, layout.loops, layout.vaults, layout.shrines, layout.traps,
