@@ -30925,3 +30925,23 @@
 1796514949	cmd	Ravagger	12	40011	dungeon.are	fighting	92	0	fight	kick		Your kick misses a shadow.	-	-
 1796514950	laid	-	0	0	-	941	herb	49	a pomegranate	24555	abyss.are	scatter
 1796514954	cmd	Ravagger	12	40011	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a shadow.	-	-
+1796514957	skill	Ravagger	12	40011	dungeon.are	trip	36	37	success	trip
+1796514957	cmd	Ravagger	12	40011	dungeon.are	fighting	95	0	fight	trip		You trip a shadow and a shadow goes down! // You have become better at trip! // Your trip scratches a shadow.	-	-
+1796514962	cmd	Ravagger	12	40011	dungeon.are	fighting	95	0	fight	kick		Your kick misses a shadow.	-	-
+1796514965	cmd	Ravagger	12	40011	dungeon.are	fighting	95	0	fight	trip		Your trip misses a shadow.	-	-
+1796514966	coin	Ravagger	12	40011	dungeon.are	+1	loot	autoloot	corpse of a shadow	9445964
+1796514966	coin	Ravagger	12	40011	dungeon.are	+20	loot	(violence)	corpse of a shadow	9445984
+1796514969	cmd	Ravagger	12	40011	dungeon.are	standing	88	0	-	kick		You aren't fighting anyone.	-	-
+1796514969	cmd	Ravagger	12	40011	dungeon.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
+1796514971	cmd	Ravagger	12	40011	dungeon.are	standing	88	0	-	look		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1796514981	cmd	Ravagger	12	40012	dungeon.are	standing	88	0	-	north		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1796514985	cmd	Ravagger	12	40012	dungeon.are	standing	88	0	-	kill	gh	Your punch wounds An insubstantial ghost. // Your punch grazes An insubstantial ghost.	-	-
+1796514988	cmd	Ravagger	12	40012	dungeon.are	fighting	88	0	fight	kick		Your kick misses An insubstantial ghost.	-	-
+1796514990	achieved	Ravagger	12	40012	dungeon.are	hundred-kills	10	185	(violence)
+1796514990	coin	Ravagger	12	40012	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	9445985
+1796514990	coin	Ravagger	12	40012	dungeon.are	+12	loot	(violence)	corpse of An insubstantial ghost	9445997
+1796514999	cmd	Ravagger	12	40012	dungeon.are	standing	88	0	-	look		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1796515003	cmd	Ravagger	12	40013	dungeon.are	standing	88	0	-	north		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1796515007	cmd	Ravagger	12	40013	dungeon.are	standing	88	0	-	kill	ce	Your punch injures the centipede. // Your punch grazes the centipede.	-	-
+1796515012	laid	-	0	0	-	948	component	86	an inert gelatinous cube	691	ofcol.are	scatter
+1796515016	cmd	Ravagger	12	40013	dungeon.are	fighting	93	0	fight	kick		Your kick scratches the centipede.	-	-
