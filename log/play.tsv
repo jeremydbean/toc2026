@@ -30826,3 +30826,12 @@
 1796514603	laid	-	0	0	-	914	herb	36	a belladonna plant	11039	ancala.are	scatter
 1796514603	laid	-	0	0	-	915	component	78	a vial of demons blood	7066	sewer.are	scatter
 1796514604	cmd	Ravagger	11	40003	dungeon.are	standing	100	0	-	look		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1796514606	cmd	Ravagger	11	40004	dungeon.are	standing	100	0	-	east		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1796514610	cmd	Ravagger	11	40004	dungeon.are	standing	100	0	-	consider	cent	A centipede is a little below your level. // A centipede has about half your hit points. // Blow for blow, you would need about 5 rounds to bring a centipede down; it would need over a hundred rounds for you.	-	+
+1796514623	coin	Ravagger	11	40004	dungeon.are	+1	loot	autoloot	corpse of a centipede	9445834
+1796514623	coin	Ravagger	11	40004	dungeon.are	+16	loot	(violence)	corpse of a centipede	9445850
+1796514637	cmd	Ravagger	11	40004	dungeon.are	standing	96	0	-	look		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1796514639	cmd	Ravagger	11	40005	dungeon.are	standing	96	0	-	south		A trapped corridor //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.	-	+
+1796514648	cmd	Ravagger	11	40005	dungeon.are	fighting	94	0	fight	kick		Your kick misses The vampire.	-	-
+1796514651	laid	-	0	0	-	920	component	85	a vial of crushed tarrasque scale	9208	canyon.are	scatter
+1796514651	cmd	Ravagger	11	40005	dungeon.are	fighting	99	0	fight	trip		You trip The vampire and The vampire goes down! // Your trip scratches The vampire.	-	-
