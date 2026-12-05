@@ -11,6 +11,7 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -161,6 +162,37 @@ class SenderReadsAndSends(unittest.TestCase):
             notify.poll_once(self.spool, sender=fail, now=now)
         self.assertFalse(p.exists())
         self.assertTrue((self.spool / "failed" / p.name).exists())
+
+    def test_a_retry_resends_only_the_way_that_failed(self):
+        """Review, Dec 5, 2026: the email went and the webhook failed, and
+        every retry sent the email again with the webhook."""
+        p = self.write()
+        calls = []
+
+        def sender(subject, body, skip=()):
+            # The email always goes; the webhook fails the first time only.
+            calls.append(frozenset(skip))
+            return ["webhook: HTTPError"] if len(calls) == 1 else []
+
+        now = 1000.0
+        self.assertEqual(notify.poll_once(self.spool, sender=sender, now=now), 0)
+        self.assertTrue(p.exists())
+        self.assertEqual(calls, [frozenset()])
+        self.assertEqual(notify.poll_once(self.spool, sender=sender,
+                                          now=now + notify.BACKOFF_MAX + 1), 1)
+        self.assertEqual(calls, [frozenset(), frozenset({"email"})])
+        self.assertFalse(p.exists())
+        self.assertNotIn(p.name, notify._RETRY)
+
+    def test_send_skips_a_channel_already_done(self):
+        sent = []
+        env = {"TOC_NOTIFY_SMTP_HOST": "smtp.invalid", "TOC_NOTIFY_EMAIL_TO": "z@example.invalid",
+               "TOC_NOTIFY_WEBHOOK_URL": "https://example.invalid/hook"}
+        with mock.patch.dict(os.environ, env), \
+             mock.patch.object(notify, "send_email", lambda *a: sent.append("email")), \
+             mock.patch.object(notify, "send_webhook", lambda *a: sent.append("webhook")):
+            self.assertEqual(notify.send("s", "b", skip={"email"}), [])
+            self.assertEqual(sent, ["webhook"])
 
     def test_temp_and_foreign_files(self):
         self.write(".1-x-0.tmp")

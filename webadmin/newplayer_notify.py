@@ -57,6 +57,7 @@ Nothing here raises into the dashboard: every failure is logged and kept.
 from __future__ import annotations
 
 import argparse
+import inspect
 import json
 import os
 import smtplib
@@ -66,7 +67,7 @@ import time
 import urllib.request
 from email.message import EmailMessage
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, FrozenSet, Iterable, List, Optional, Tuple
 
 HEADER = "TOC-NEWPLAYER 1"
 POLL_SECONDS = 30
@@ -74,8 +75,13 @@ MAX_ATTEMPTS = 12
 BACKOFF_MAX = 3600
 TIMEOUT = 20
 
-# file name -> (attempts so far, earliest next try)
-_RETRY: Dict[str, Tuple[int, float]] = {}
+# The ways a notice goes out; a problem send() reports starts with one.
+CHANNELS = ("email", "webhook")
+
+# file name -> (attempts so far, earliest next try, channels it already
+# went out on): a retry tries only the rest, so one way failing never
+# sends the other twice (review, Dec 5, 2026).
+_RETRY: Dict[str, Tuple[int, float, FrozenSet[str]]] = {}
 
 
 # The systemd credential holding the SMTP password (see above).
@@ -290,16 +296,18 @@ def send_webhook(subject: str, body: str, url: str, kind: str) -> None:
             raise RuntimeError("webhook answered %d" % resp.status)
 
 
-def send(subject: str, body: str) -> List[str]:
-    """Send everywhere configured; the problems, or [] when all went."""
+def send(subject: str, body: str, skip: Iterable[str] = ()) -> List[str]:
+    """Send everywhere configured but the channels in skip; the problems,
+    each "<channel>: <what>", or [] when all went."""
+    skip = frozenset(skip)
     problems: List[str] = []
-    cfg = _smtp_config()
+    cfg = _smtp_config() if "email" not in skip else None
     if cfg:
         try:
             send_email(subject, body, cfg)
         except Exception as exc:  # noqa: BLE001 - reported, never raised
             problems.append("email: %s" % exc.__class__.__name__)
-    url = _env("TOC_NOTIFY_WEBHOOK_URL")
+    url = _env("TOC_NOTIFY_WEBHOOK_URL") if "webhook" not in skip else ""
     if url:
         try:
             send_webhook(subject, body, url, _env("TOC_NOTIFY_WEBHOOK_KIND", "discord"))
@@ -314,6 +322,16 @@ def _log(message: str) -> None:
     print("newplayer_notify: %s" % message, file=sys.stderr, flush=True)
 
 
+def _takes_skip(sender) -> bool:
+    if sender is send:
+        return True
+    try:
+        params = inspect.signature(sender).parameters.values()
+    except (TypeError, ValueError):
+        return False
+    return any(p.name == "skip" or p.kind is p.VAR_KEYWORD for p in params)
+
+
 def poll_once(spool: Path, sender=send, now: Optional[float] = None) -> int:
     """Send what is waiting in spool/; return how many went."""
     if sender is send and not configured():
@@ -324,10 +342,12 @@ def poll_once(spool: Path, sender=send, now: Optional[float] = None) -> int:
                        if p.is_file() and not p.name.startswith("."))
     except OSError:
         return 0
+    # A sender of the old shape, (subject, body), is retried whole.
+    per_channel = _takes_skip(sender)
     sent = 0
     for name in names:
         path = Path(spool) / name
-        attempts, next_try = _RETRY.get(name, (0, 0.0))
+        attempts, next_try, done = _RETRY.get(name, (0, 0.0, frozenset()))
         if now < next_try:
             continue
         try:
@@ -338,7 +358,7 @@ def poll_once(spool: Path, sender=send, now: Optional[float] = None) -> int:
             _set_aside(path, "not a notice")
             continue
         subject, body = render(fields)
-        problems = sender(subject, body)
+        problems = sender(subject, body, skip=done) if per_channel else sender(subject, body)
         if not problems:
             try:
                 path.unlink()
@@ -348,11 +368,14 @@ def poll_once(spool: Path, sender=send, now: Optional[float] = None) -> int:
             sent += 1
             continue
         attempts += 1
+        failed = {p.split(":", 1)[0].strip() for p in problems}
+        if per_channel and failed <= set(CHANNELS):
+            done = done | frozenset(c for c in CHANNELS if c not in failed)
         if attempts >= MAX_ATTEMPTS:
             _RETRY.pop(name, None)
             _set_aside(path, "; ".join(problems))
         else:
-            _RETRY[name] = (attempts, now + min(BACKOFF_MAX, POLL_SECONDS * 2 ** attempts))
+            _RETRY[name] = (attempts, now + min(BACKOFF_MAX, POLL_SECONDS * 2 ** attempts), done)
             _log("%s not sent (%s); trying again later" % (name, "; ".join(problems)))
     return sent
 

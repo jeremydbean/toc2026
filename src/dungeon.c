@@ -2048,7 +2048,9 @@ static void dungeon_move( CHAR_DATA *ch, ROOM_INDEX_DATA *to, const char *leave,
 /* Floor f leaves the world: players and anything of theirs to `dest`, the
    run's creatures and its own things gone, then the rooms freed. */
 /* A run's own fixture: the vault key, shrine, chest, light shaft and map,
-   and the events' chests, lore books and runes. A floor's end takes these
+   a healing room's spring and basket (Dec 5, 2026: freed floors carried
+   them on to the next floor and at last into the hall), and the events'
+   chests, lore books and runes. A floor's end takes these
    with it. Everything else from the dungeon's vnums -- gear, gems,
    draughts, scrolls, the pamphlet, the Warden's tokens -- may be a
    player's, and goes out to safety with them unless it is loot nobody has
@@ -2064,6 +2066,7 @@ bool dungeon_is_fixture( const OBJ_DATA *obj )
         return false;
     vnum = obj->pIndexData->vnum;
     return ( vnum >= OBJ_VNUM_DUNGEON_KEY && vnum <= OBJ_VNUM_DUNGEON_MAP )
+        || vnum == OBJ_VNUM_DUNGEON_SPRING || vnum == OBJ_VNUM_DUNGEON_BASKET
         || ( vnum >= OBJ_VNUM_DEVENT_CHEST && vnum <= OBJ_VNUM_DEVENT_PRIZE );
 }
 
@@ -3476,11 +3479,17 @@ void dungeon_note_flee( CHAR_DATA *ch )
 {
     DUNGEON_MEMBER *m = NULL;
     DUNGEON_RUN *run;
+    int f = -1;
 
     if ( ch == NULL || IS_NPC(ch) || ( run = dungeon_run_of( ch, &m ) ) == NULL || m == NULL )
         return;
-    if ( run->current >= 0 && run->current < DUNGEON_FLOOR_SLOTS )
-        m->flees[run->current]++;
+    /* Only a flight inside the run, counted on the floor it happened on:
+       a member fleeing a fight in the world (out on a portal, back in the
+       hall) or on the vault level is not struggling on the run's floor. */
+    if ( ch->in_room == NULL || dungeon_run_at( ch->in_room, &f, NULL ) != run
+    ||   f < 0 || f >= DUNGEON_FLOOR_SLOTS )
+        return;
+    m->flees[f]++;
 }
 
 /* Why this member is struggling on the run's floor now, or NULL. */
@@ -5943,10 +5952,18 @@ static void dungeon_healing_room( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *room
         obj_to_room( basket, room );
     }
     /* Two loaves a member and one over: a meal now and one before the
-       stair. */
+       stair. Untouched (dungeon_spill) until taken out of the basket
+       (obj_from_obj clears it), so a floor's end takes the loaves left in
+       it with the basket; a loaf a player took and dropped goes out with
+       their things. */
     if ( basket != NULL && ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_BREAD ) ) != NULL )
         for ( n = 0; n < 2 * UMAX( 1, party ) + 1; n++ )
-            obj_to_obj( create_object( pobj, -level ), basket );
+        {
+            OBJ_DATA *bread = create_object( pobj, -level );
+
+            bread->dungeon_spill = true;
+            obj_to_obj( bread, basket );
+        }
 }
 
 /* A chest of coin (kills' worth at the level) in a room. */

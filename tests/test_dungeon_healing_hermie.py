@@ -36,12 +36,15 @@ import re
 import unittest
 from pathlib import Path
 
-from live_mud import LiveMud, advance, create_character, login, patch_player_file, skip_reason
+from live_mud import (LiveMud, advance, create_character, login, patch_player_file, room_of,
+                       skip_reason)
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = skip_reason()
 PW = "Zheal1234"
 HALL = 39800
+YARD = 2419                  # the training yard and its dummy, out in the world
+DUMMY = 2400
 ENV = {"TOC_DUNGEON_ANY_ADDRESS": "1"}
 ROOM_HP_REGEN = 1 << 19      # (T)
 ROOM_MANA_REGEN = 1 << 20    # (U)
@@ -64,9 +67,24 @@ def make(mud, name: str, **fields) -> None:
     patch_player_file(mud, name, **fields)
 
 
+def run_id(staff) -> str:
+    return re.findall(r"^#(\d+)", staff.must("dungeon list", "Dungeons are"), re.M)[-1]
+
+
 def run_stat(staff) -> str:
-    run = re.findall(r"^#(\d+)", staff.must("dungeon list", "Dungeons are"), re.M)[-1]
-    return staff.must(f"dungeon stat {run}", "Run #")
+    return staff.must(f"dungeon stat {run_id(staff)}", "Run #")
+
+
+def floor_rooms(stat: str, floor: int) -> tuple[int, int]:
+    """(entry, stairs) of a floor still standing, from DUNGEON STAT."""
+    m = re.search(rf"Floor {floor}: level \d+, \d+ rooms \(entry (\d+), stairs (\d+)\)", stat)
+    return int(m.group(1)), int(m.group(2))
+
+
+def objects_here(staff) -> list[str]:
+    """The first keyword of everything lying in staff's room (STAT ROOM)."""
+    line = staff.must("stat room", "Objects:").split("Objects:", 1)[1].split("\n", 1)[0]
+    return line.strip(" .\r").split()
 
 
 class SourceTests(unittest.TestCase):
@@ -167,6 +185,71 @@ class HealingRoomLiveTests(unittest.TestCase):
                 self.assertGreater(int(re.search(r"Full: (-?\d+)", full).group(1)), 40)
                 self.assertGreater(int(re.search(r"Thirst: (-?\d+)", full).group(1)), 0)
 
+    def test_the_spring_and_basket_go_with_their_floor(self) -> None:
+        """Review, Dec 5, 2026: the spring and basket were neither fixtures
+        nor untouched loot, so freeing a floor carried them -- the uneaten
+        bread with them -- into the next floor's entry room, and closing
+        the run into the Dungeon Hall. A loaf a member took out and dropped
+        is theirs, and still goes out with them."""
+        with LiveMud(clock="freeze", extra_env=ENV) as mud:
+            make(mud, "Zhealstaff", Levl=70, Room=HALL)
+            make(mud, "Zhealmort", Levl=20, Room=HALL, Wimpy=0)
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort:
+                login(staff, "Zhealstaff", PW)
+                login(mort, "Zhealmort", PW)
+                for c in (staff, mort):
+                    c.sync("scroll 0")
+                staff.must("dungeon on", "OPEN")
+                for key in ("timers start_cooldown 0", "floors normal 2"):
+                    staff.must(f"dungeon tune set {key}", "Tuning now")
+                mort.must("dungeon start", "Mind the stairs")
+                run = run_id(staff)
+                stat = run_stat(staff)
+                heal = int(re.findall(r"Healing room (\d+)\.", stat)[0])
+                _, stairs = floor_rooms(stat, 1)
+                staff.must("set char zhealmort hp 30000", "Hit Points")
+                staff.must("restore zhealmort", "restored.")
+
+                # One loaf out of the basket and dropped on the floor.
+                staff.must(f"transfer zhealmort {heal}", "")
+                mort.must("get bread basket", "loaf of hearth bread")
+                mort.must("drop bread", "You drop")
+                staff.sync(f"goto {heal}")
+                here = objects_here(staff)
+                self.assertEqual((here.count("spring"), here.count("basket"), here.count("bread")),
+                                 (1, 1, 1), here)
+
+                # Down to floor 2; floor 1 is freed once nobody is on it.
+                staff.sync(f"goto {stairs}")
+                staff.must("slay guardian", "")
+                staff.must("dungeon clear", "")
+                staff.sync(f"goto {HALL}")
+                staff.must(f"transfer zhealmort {stairs}", "")
+                self.assertIn("Floor 2 of 2", mort.sync("down"))
+                for _ in range(3):              # dungeon_update runs each tick
+                    advance(staff, ticks=1)
+                    stat = run_stat(staff)
+                    if re.search(r"Floor 1: .*, freed", stat):
+                        break
+                else:
+                    self.fail(f"floor 1 never freed: {stat}")
+                entry2, _ = floor_rooms(stat, 2)
+                self.assertEqual(room_of(staff, "zhealmort"), entry2)
+                staff.sync(f"goto {entry2}")
+                here = objects_here(staff)
+                self.assertNotIn("spring", here)
+                self.assertNotIn("basket", here)
+                self.assertEqual(here.count("bread"), 1, here)      # only the dropped loaf
+
+                # The run closed: floor 2 (its own healing room included) to the hall.
+                staff.sync(f"goto {HALL}")
+                staff.must(f"dungeon close {run}", "closed")
+                self.assertEqual(room_of(staff, "zhealmort"), HALL)
+                here = objects_here(staff)
+                self.assertNotIn("spring", here)
+                self.assertNotIn("basket", here)
+                self.assertEqual(here.count("bread"), 1, here)
+
 
 @unittest.skipIf(SKIP, SKIP)
 class HermieLiveTests(unittest.TestCase):
@@ -210,6 +293,47 @@ class HermieLiveTests(unittest.TestCase):
                 mark = len(mort.transcript)
                 advance(staff, rounds=3)
                 self.assertNotIn("pats you on the head", mort.heard(mark))   # once a floor
+
+    def test_only_flights_inside_the_run_count(self) -> None:
+        """Review, Dec 5, 2026: a flight was counted on the run's floor
+        wherever the member was -- out in the world on a break, three
+        flights from a training dummy, and Hermie came down to them on
+        their return. Three flights on the floor itself still bring her."""
+        env = dict(ENV, TOC_NO_DUNGEON_HERMIE=None)
+        with LiveMud(clock="freeze", extra_env=env) as mud:
+            staff, mort = self._start(mud, hard=False)
+            with staff, mort:
+                staff.must("set char zhermmort hp 30000", "Hit Points")
+                staff.must("restore zhermmort", "restored.")
+                entry, _ = floor_rooms(run_stat(staff), 1)
+
+                def flee_three(where: int) -> None:
+                    for _ in range(3):
+                        fled = ""
+                        for _ in range(30):
+                            staff.must(f"transfer zhermmort {where}", "")
+                            mort.sync("kill dummy")
+                            fled = mort.sync("flee")
+                            if "You flee from combat" in fled:
+                                break
+                        self.assertIn("You flee from combat", fled)
+                    staff.must("restore zhermmort", "restored.")
+
+                staff.must(f"transfer zhermmort {YARD}", "")
+                mort.sync("dummy fights no")
+                flee_three(YARD)
+                staff.must(f"transfer zhermmort {entry}", "")
+                mark = len(mort.transcript)
+                advance(staff, rounds=2)
+                self.assertNotIn("pats you on the head", mort.heard(mark))
+
+                staff.sync(f"goto {entry}")
+                staff.must(f"load mob {DUMMY}", "You create")
+                staff.sync(f"goto {HALL}")
+                flee_three(entry)
+                mark = len(mort.transcript)
+                advance(staff, rounds=2)
+                self.assertIn("pats you on the head", mort.heard(mark))
 
     def test_never_in_hard_mode(self) -> None:
         env = dict(ENV, TOC_NO_DUNGEON_HERMIE=None)

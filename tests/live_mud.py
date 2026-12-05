@@ -579,7 +579,10 @@ class LiveMud:
                 "dungeon_top.txt", "dungeon_top.txt.tmp",
                 # Nor a deploy's hold on new runs (toc-auto-deploy).
                 "deploy_pending.txt", "deploy_pending.txt.tmp", "deploy_pending.lock",
-                "tuning.live.dat", "tuning.live.dat.tmp"))
+                "tuning.live.dat", "tuning.live.dat.tmp",
+                # Nor the new-player notice spool (newplayer.c): a test
+                # world's notices are its own, and a host's are never read.
+                "notify"))
         for name in ("player", "gods", "heroes", "corpse", "backups", "log"):
             (self.root / name).mkdir()
         if self.fixtures:
