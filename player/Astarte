@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796434177
+LogO 1796434239
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 670398
+Plyd 670460
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -58,7 +58,7 @@ Scro 22
 Room 39800
 Dungeon 7 1796435345 20791 50 0
 DRenown 8 8 0 20791 4 0 0 0 0 20791 2970 0 4 1 0 1 5 1 6 1 0 1 20 2 -
-HMV  1545 2068 567 567 910 910
+HMV  248 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
 NewCopp 188
@@ -115,7 +115,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796434177
+LastOut  1796434239
 Rested 4775 0
 Daily 0 0 0 0 0
 SesLogin 1796408297
@@ -203,22 +203,22 @@ Sk 95 'archery'
 Sk 100 'backstab'
 Sk 100 'bash'
 Sk 78 'berserk'
-Sk 1 'danger sense'
-Sk 1 'dirt kicking'
-Sk 1 'disarm'
+Sk 80 'danger sense'
+Sk 80 'dirt kicking'
+Sk 80 'disarm'
 Sk 100 'dodge'
 Sk 100 'enhanced damage'
 Sk 2 'hand to hand'
-Sk 1 'kick'
+Sk 80 'kick'
 Sk 100 'parry'
-Sk 1 'rescue'
+Sk 80 'rescue'
 Sk 100 'second attack'
 Sk 80 'fast healing'
 Sk 100 'hide'
 Sk 69 'pick lock'
 Sk 20 'shove'
 Sk 100 'sneak'
-Sk 1 'search'
+Sk 80 'search'
 Sk 93 'steal'
 Sk 79 'recall'
 Sk 20 'hamstring'
@@ -234,8 +234,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'bless'  49   4   7  18          0          0
-AffD 'bless'  50   4   4  19          0          0
+AffD 'bless'  49   3   7  18          0          0
+AffD 'bless'  50   3   4  19          0          0
 End
 
 #O
@@ -728,7 +728,7 @@ Nest 0
 Wear 2
 Lev  51
 Cost 15000000
-Cond 100
+Cond 93
 Repd 0
 End
 
