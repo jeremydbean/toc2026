@@ -30390,3 +30390,8 @@
 1796434142	cmd	Astarte	51	4649	dresden.are	standing	50	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1796434143	area	Astarte	51	39800	dungeon.are	dresden.are	dungeon.are	13	east
 1796434143	cmd	Astarte	51	39800	dungeon.are	standing	50	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796434145	cmd	Astarte	51	40000	dungeon.are	standing	50	98	-	dungeon	start	Found for you: a Sound cape. // Not an upgrade: -6% toughness over a dark red tunic with blue rims. // Found for you: a Fine helm.	-	+
+1796434147	cmd	Astarte	51	40000	dungeon.are	standing	50	0	-	look		The foot of the root stair //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.  The roots	-	+
+1796434148	cmd	Astarte	51	40001	dungeon.are	standing	50	0	-	west		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1796434151	cmd	Astarte	51	40001	dungeon.are	standing	50	0	-	bs	dw	Your backstab === OBLITERATES === A Dwarven Miner! [-138] // Your backstab === OBLITERATES === A Dwarven Miner! [-134]	-	-
+1796434156	cmd	Astarte	51	40001	dungeon.are	fighting	38	0	fight	restore	self	Astarte restored.	-	-
