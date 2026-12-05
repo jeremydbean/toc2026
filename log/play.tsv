@@ -30691,3 +30691,14 @@
 1796512741	laid	-	0	0	-	873	component	82	a vial of purple worm stinger poison	9523	newthalo.are	scatter
 1796512743	cmd	Ravagger	10	345	plains.are	standing	100	0	-	south		Steep slope //   You try to climb down the slope. // You slip!	-	+
 1796512743	area	Ravagger	10	4208	dresden.are	plains.are	dresden.are	24	(room)
+1796512747	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796512750	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796512753	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	equipment		You are using: // <used as light>     a hooded brass lantern // <worn on finger>    a pink ice ring	-	+
+1796512757	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	inventory		You are carrying: //      anti-cyclops elixir //      a leather bracer	-	+
+1796512767	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	compare	br	A) a leather bracer (level 5) // B) a sub issue bracer (level 0), worn // Slot: wrist.  Your damage comes from weapons.	-	+
+1796512782	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	wear	br	You stop using a sub issue bracer. // You wear a leather bracer around your left wrist.	-	-
+1796512786	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	drop	sub	You drop a sub issue bracer. // A sub issue bracer burst into flames as it hits the ground.	-	-
+1796512793	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796512797	cmd	Ravagger	10	4208	dresden.are	standing	100	2	-	who		[10 Human   Monk  ] Ravagger the Novice Monk // Players found: 1	-	-
+1796512799	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796512803	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
