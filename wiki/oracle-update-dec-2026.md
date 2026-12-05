@@ -520,7 +520,7 @@ necromancer infravision or detect invisible. No legendary drops below level
 
 | Source | Junk | Common | Magic | Rare | Epic | Legendary | Gem |
 |---|---|---|---|---|---|---|---|
-| Ordinary creature (13% of kills drop gear) | 40% | 35% | 21.5% | 3% | 0.5% | 0% | 1.5% |
+| Ordinary creature (a quarter of kills drop gear) | 32% | 40% | 24.6% | 3% | 0.35% | 0.05% | 1.5% |
 | Guardian, one roll a member | 20% | 37% | 33% | 8% | 1.7% | 0.3% | 15% |
 | Vault, one roll a member | 20% | 37% | 33% | 8% | 1.7% | 0.3% | 25% |
 | Boss, one roll a member | 0% | 20% | 45% | 26% | 5% | 4% | always |

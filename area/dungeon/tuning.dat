@@ -39,6 +39,12 @@
 # 3 of 4, 24 of them on one guardian): normal runs 120 minutes (was 90),
 # hard 140 (110), nightmare 130 less 3 a tier, never under 90 (100, 70);
 # a guardian's hit points 2.0 times an ordinary creature's scale (2.5).
+# Dec 5, 2026, later (values only, still version 17; owner: "the dungeon
+# trash should drop items more often, more often non-rare, but
+# occasionally rare+"): ordinary creatures drop gear on 25% of kills (13),
+# less junk (32, was 40) and more common and magic (40 and 24.6, were 35
+# and 21.5); rare+ stays about 3.4% of a drop, so about 1 kill in 120
+# (was 1 in 220), and a legendary is now possible but very rare (0.05%).
 version 17
 floors            normal 4 hard 5
 rooms             20 30
@@ -55,7 +61,7 @@ xp.run.hero       normal 9500 hard 11400
 xp.kill.max       1.0
 xp.cap.levels     5
 xp.cap.taper      0.8
-loot.trash        chance 13 junk 40 common 35 magic 21.5 rare 3 epic 0.5 legendary 0
+loot.trash        chance 25 junk 32 common 40 magic 24.6 rare 3 epic 0.35 legendary 0.05
 loot.trash.extra  consumable 10 coin 1.0 gem 1.5
 tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
 tier.vault        same_as mini gem 25

@@ -146,7 +146,7 @@ Before Dec 3, 2026 the weights were 0.2 / 6 / 10 (ordinary ~41 XP below 50, ~28 
 
 | Source | Junk | Common | Magic | Rare | Epic | Legendary | Extras |
 |---|---|---|---|---|---|---|---|
-| Ordinary enemy (13% a kill drops gear) | 40 | 35 | 21.5 | 3 | 0.5 | 0 | 10% a consumable, normal coin, 1.5% a gem |
+| Ordinary enemy (25% a kill drops gear; 13% until Dec 5, 2026) | 32 | 40 | 24.6 | 3 | 0.35 | 0.05 | 10% a consumable, normal coin, 1.5% a gem |
 | Mini-boss / vault (1 a member) | 20 | 37 | 33 | 8 | 1.7 | 0.3 (from level 10) | 15% / 25% a gem |
 | Boss (1 a member) | 0 | 20 | 45 | 26 | 5 (Hard 7) | 4 (Hard 6) | 1 gem guaranteed |
 
@@ -495,7 +495,7 @@ xp.run.hero       normal 9500 hard 11400
 xp.kill.max       1.0
 xp.cap.levels     5
 xp.cap.taper      0.8
-loot.trash        chance 13 junk 40 common 35 magic 21.5 rare 3 epic 0.5 legendary 0
+loot.trash        chance 25 junk 32 common 40 magic 24.6 rare 3 epic 0.35 legendary 0.05
 loot.trash.extra  consumable 10 coin 1.0 gem 1.5
 tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
 tier.vault        same_as mini gem 25

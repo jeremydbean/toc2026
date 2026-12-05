@@ -80,7 +80,7 @@ DRIFT_LIMIT = 0.10
 DRIFT_DAYS = 7
 HERO_LEVEL = 51
 # The trash drop table's quality weights (tuning.dat loot.trash).
-TRASH_QUALITY = {0: 40, 1: 35, 2: 21.5, 3: 3, 4: 0.5, 5: 0}
+TRASH_QUALITY = {0: 32, 1: 40, 2: 24.6, 3: 3, 4: 0.35, 5: 0.05}
 QUALITY_NAMES = ["junk", "common", "magic", "rare", "epic", "legendary"]
 
 
