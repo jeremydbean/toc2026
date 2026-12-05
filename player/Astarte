@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796467474
+LogO 1796467544
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 672790
+Plyd 672860
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -58,7 +58,7 @@ Scro 22
 Room 39800
 Dungeon 8 1796468067 20791 50 0
 DRenown 8 8 0 20791 4 0 0 0 0 20792 2970 0 6 1 0 1 3 0 7 6 0 1 20 2 -
-HMV  1763 2068 567 567 910 910
+HMV  1775 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
 NewCopp 200
@@ -115,7 +115,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796467474
+LastOut  1796467544
 Rested 3975 0
 Daily 0 0 0 0 0
 SesLogin 1796434127
@@ -130,7 +130,7 @@ QuestPnts 190
 QuestStrk 2
 Exp  120244
 Act  132312
-AfBy 2097792
+AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -167,7 +167,7 @@ Dam   17
 ACs -96 -96 -110 -54
 Wimp  150
 Attr 20 16 18 18 19 10
-AMod 3 3 -1 3 -1 0
+AMod 3 3 -1 -1 -1 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -234,8 +234,6 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  47   0   0   0        128          0
-AffD 'haste'  49   0   4   2    2097152          0
 End
 
 #O
