@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796434145
+LogO 1796434177
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 670366
+Plyd 670398
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -58,7 +58,7 @@ Scro 22
 Room 39800
 Dungeon 7 1796435345 20791 50 0
 DRenown 8 8 0 20791 4 0 0 0 0 20791 2970 0 4 1 0 1 5 1 6 1 0 1 20 2 -
-HMV  1040 2068 567 567 443 910
+HMV  1545 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
 NewCopp 188
@@ -115,7 +115,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796434145
+LastOut  1796434177
 Rested 4775 0
 Daily 0 0 0 0 0
 SesLogin 1796408297
@@ -158,7 +158,7 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Tutorial 0 8
+Tutorial 0 32776
 HeraldPamphlet 1
 Save  -7
 Alig  -950
@@ -213,7 +213,7 @@ Sk 1 'kick'
 Sk 100 'parry'
 Sk 1 'rescue'
 Sk 100 'second attack'
-Sk 1 'fast healing'
+Sk 80 'fast healing'
 Sk 100 'hide'
 Sk 69 'pick lock'
 Sk 20 'shove'
@@ -234,8 +234,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'bless'  50   5   7  18          0          0
-AffD 'bless'  50   5   4  19          0          0
+AffD 'bless'  49   4   7  18          0          0
+AffD 'bless'  50   4   4  19          0          0
 End
 
 #O

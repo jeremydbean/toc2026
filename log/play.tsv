@@ -30395,3 +30395,10 @@
 1796434148	cmd	Astarte	51	40001	dungeon.are	standing	50	0	-	west		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
 1796434151	cmd	Astarte	51	40001	dungeon.are	standing	50	0	-	bs	dw	Your backstab === OBLITERATES === A Dwarven Miner! [-138] // Your backstab === OBLITERATES === A Dwarven Miner! [-134]	-	-
 1796434156	cmd	Astarte	51	40001	dungeon.are	fighting	38	0	fight	restore	self	Astarte restored.	-	-
+1796434161	cmd	Astarte	51	40001	dungeon.are	fighting	100	0	fight	skills		Level  1: dagger             100%      whip                20%       //           recall              79%       // Level  2: hide               100%      	-	+
+1796434170	cmd	Astarte	51	40001	dungeon.are	fighting	89	0	fight	set	skill self fast healing 80	Value must be numeric.	-	-
+1796434174	cmd	Astarte	51	40001	dungeon.are	fighting	79	0	fight	set	skill self fast 80	Your fast healing skill is now 80.	-	-
+1796434175	cmd	Astarte	51	40001	dungeon.are	fighting	79	0	fight	skills		Level  1: dagger             100%      whip                20%       //           recall              79%       // Level  2: hide               100%      	-	+
+1796434177	laid	-	0	0	-	863	herb	44	a sprig of aconite	16057	pirate.are	scatter
+1796434177	laid	-	0	0	-	864	component	63	a phoenix feather	24153	coven.are	scatter
+1796434182	cmd	Astarte	51	40001	dungeon.are	fighting	69	0	fight	set	skill self rescue 80	Your rescue skill is now 80.	-	-
