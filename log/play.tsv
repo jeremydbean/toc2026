@@ -30729,3 +30729,13 @@
 1796514011	cmd	Ravagger	10	4208	dresden.are	standing	100	0	-	help	dungeon	DUNGEON // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
 1796514038	cmd	Ravagger	10	4208	dresden.are	standing	98	0	-	eat	bre	You eat a pipeweed bread. // You are no longer hungry.	-	-
 1796514042	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796514095	cmd	Ravagger	10	4202	dresden.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796514097	cmd	Ravagger	10	4207	dresden.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796514098	cmd	Ravagger	10	4204	dresden.are	standing	100	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796514099	cmd	Ravagger	10	4211	dresden.are	standing	100	0	-	north		Entrance to the inner Sanctum. //   This door is guarded by a very large warrior dressed in white robes and // wielding a two-handed sword.	-	+
+1796514099	laid	-	0	0	-	878	herb	35	a sprig of angelica	1416	htower.are	scatter
+1796514099	laid	-	0	0	-	879	herb	48	an alfalfa sprout	1377	htower.are	scatter
+1796514099	laid	-	0	0	-	880	component	63	a phoenix feather	29313	korzath2.are	scatter
+1796514102	cmd	Ravagger	10	4204	dresden.are	standing	100	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796514103	cmd	Ravagger	10	4203	dresden.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796514104	cmd	Ravagger	10	4210	dresden.are	standing	100	0	-	north		Room of Peace and Healing. //   There are two cots in this room as well as a wash basin and a few towels. // [Exits: south]	-	-
