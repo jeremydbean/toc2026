@@ -565,8 +565,8 @@ renown.bounty     marks 30 weekly 120 gems 1 weekly_gems 3 qp 10 weekly_qp 40 fa
 nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 130 limit_step 3 limit_min 90
 nightmare.loot    rare 0.12 epic 0.15 legendary 0.15 cap 2
 event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35
-event.room        ambush 10 trap 10 ambush_max 2 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50
-event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4
+event.room        ambush 10 trap 10 ambush_max 2 ambush_near 3 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50
+event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 ambush_solo 1 2 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4
 event.power       lesser 0.5 elite 0.75 champion_hp 1.5 champion_dmg 0.85 elite_hp 3 elite_dmg 1.2 elite_affixes 2 3 mimic_hp 2.5 runner_hp 2 challenge_hp 0.6
 event.timers      runner 8 merchant 100 challenge 30 wave 20 patrol 4 blessing 10
 event.reward      champion 35 runner 6 mimic 3 chest 2 challenge 3 price 2
@@ -692,3 +692,12 @@ healing room on each floor, and Hermie to help anyone struggling.
   nightmare limit 100 -> 130 and limit_min 70 -> 90, and role.hp mini
   2.5 -> 2.0. The built-in defaults in dungeon_rules.c and
   dungeon_tiers_rules.c match.
+- **Ambushes kept off the start** (later Dec 5; owner, after a solo level
+  51 thief met four ambushers four seconds into a run). `event.room
+  ambush_near 3`: `dungeon_events_floor_made` rolls no ambush in a room
+  within 3 steps of the entry (`dev_steps`, breadth first by compass
+  ways). `event.size ambush_solo 1 2`: when an ambush springs and the run
+  has one member inside (`dungeon_event_members`), it drops 1-2, not 2-4;
+  the log row's `party=` says which. Still tuning version 17 (two fields
+  in rows it has). DUNGEON EVENTS lists each ambush room's steps in. A
+  staff-made ambush (DUNGEON EVENT AMBUSH) is placed where staff stand.

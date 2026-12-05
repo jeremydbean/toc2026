@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261205ambush 2026-12-05
+Dungeon ambushes no longer wait in the first few rooms of a floor, and a
+player exploring alone is ambushed by one or two creatures instead of two
+to four.
+
 @ 20261205trashloot 2026-12-05
 Ordinary dungeon creatures drop gear about twice as often, and less of it
 is junk: mostly common and magic pieces, with a rare or better now and

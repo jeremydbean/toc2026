@@ -134,6 +134,23 @@ class SourceTests(unittest.TestCase):
         label = events_c[events_c.index("const char *dungeon_event_list_name("):]
         self.assertIn('toc_strlcat( out, "(rare) ", size );', label[:label.index("\n}\n")])
 
+    def test_ambushes_keep_off_the_start_and_shrink_for_one(self) -> None:
+        """Owner, Dec 5, 2026: a solo level 51 thief met four ambushers
+        four seconds into a run. No ambush within event.room ambush_near
+        steps of the entry; one member inside meets event.size
+        ambush_solo."""
+        events_c = src("dungeon_events.c")
+        made = events_c[events_c.index("void dungeon_events_floor_made("):]
+        made = made[:made.index("\n}\n")]
+        self.assertIn("dev_steps( &fi, dist );", made)
+        self.assertIn("dist[i] > (int) tu->ambush_near", made)
+        spring = events_c[events_c.index("static void dev_ambush("):]
+        spring = spring[:spring.index("\n}\n")]
+        self.assertIn("size = party <= 1 ? tu->s_ambush_solo : tu->s_ambush;", spring)
+        tuning = (ROOT / "area" / "dungeon" / "tuning.dat").read_text(encoding="latin-1")
+        self.assertIn("ambush_max 2 ambush_near 3 ", tuning)
+        self.assertIn("ambush 2 4 ambush_solo 1 2 ", tuning)
+
     def test_builtin_rows_are_the_shipped_rows(self) -> None:
         events_c = src("dungeon_events.c")
         block = events_c[events_c.index("devent_builtin_rows[] ="):]
@@ -270,6 +287,9 @@ class RolledFloorTests(unittest.TestCase):
                     self.assertIn(kind, kinds, said)
                 self.assertTrue(kinds & {"chest", "mimic-chest", "cursed-chest"}, said)
                 self.assertRegex(said, r"ambush room \d+")
+                steps = [int(n) for n in re.findall(r"ambush room \d+, (-?\d+) steps in", said)]
+                self.assertTrue(steps, said)
+                self.assertTrue(all(n > 3 for n in steps), said)   # event.room ambush_near
                 self.assertRegex(said, r"trap room \d+, (dart|fire|pit|alarm)")
                 for g in groups:
                     self.assertTrue(f1["lo"] <= g["room"] <= f1["hi"], g)
@@ -394,7 +414,7 @@ class EncounterTests(unittest.TestCase):
                 staff.sync(f"goto {beside}")
                 groups, said = events(staff)
                 ambush = of_kind(groups, "ambush")[0]
-                self.assertTrue(2 <= ambush["made"] <= 4, ambush)
+                self.assertTrue(1 <= ambush["made"] <= 2, ambush)   # alone: ambush_solo
                 self.assertNotIn("ambush room", said)
                 staff.must("dungeon clear", "slain")
                 mort.sync(BACK[way])

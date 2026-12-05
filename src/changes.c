@@ -30,7 +30,7 @@
 #include "interp.h"
 
 #define CHANGES_FILE        "changes.dat"
-#define CHANGES_MAX         400
+#define CHANGES_MAX         2000   /* entry 401 went unread (Dec 5, 2026) */
 #define CHANGES_TEXT        2048
 #define CHANGES_ID          48     /* an id is read with %47s */
 #define CHANGES_FRESH_DAYS  14     /* older than this, only CHANGES ALL */
@@ -94,7 +94,10 @@ void changes_load( void )
         if ( line[0] == '@' )
         {
             if ( changes_count >= CHANGES_MAX )
+            {
+                bug( "load_changes: more than CHANGES_MAX entries; the oldest go unread", 0 );
                 break;
+            }
             cur = &changes[changes_count++];
             memset( cur, 0, sizeof(*cur) );
             gap = false;

@@ -91,8 +91,8 @@ static const char *const dev_bless_word[DBLESS_N] =
    numbers a table without them -- the built-in fallback -- uses. */
 static const char devent_builtin_rows[] =
     "event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35\n"
-    "event.room        ambush 10 trap 10 ambush_max 2 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50\n"
-    "event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4\n"
+    "event.room        ambush 10 trap 10 ambush_max 2 ambush_near 3 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50\n"
+    "event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 ambush_solo 1 2 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4\n"
     "event.power       lesser 0.5 elite 0.75 champion_hp 1.5 champion_dmg 0.85 elite_hp 3 elite_dmg 1.2 elite_affixes 2 3 mimic_hp 2.5 runner_hp 2 challenge_hp 0.6\n"
     "event.timers      runner 8 merchant 100 challenge 30 wave 20 patrol 4 blessing 10\n"
     "event.reward      champion 35 runner 6 mimic 3 chest 2 challenge 3 price 2\n"
@@ -103,10 +103,11 @@ typedef struct devent_tuning
     /* event.floor: the percent chance a floor has one */
     double champion, elite, patrol, runner, merchant, challenge, lore, chest;
     /* event.room */
-    double ambush, trap, ambush_max, trap_max, chest_mimic, chest_cursed;
+    double ambush, trap, ambush_max, ambush_near, trap_max, chest_mimic, chest_cursed;
     double trap_damage, trap_floor, trap_spot;
     /* event.size: least and most */
     double s_champion[2], s_champion_first[2], s_elite[2], s_patrol[2], s_ambush[2], s_wave[2];
+    double s_ambush_solo[2];
     double s_challenge[2], s_alarm[2], s_merchant[2];
     /* event.power */
     double lesser, elite_strength, champion_hp, champion_dmg, elite_hp, elite_dmg;
@@ -144,6 +145,7 @@ static const DEV_FIELD dev_fields[] =
     DF( "event.room", "ambush", 1, 0, 100, false, ambush ),
     DF( "event.room", "trap", 1, 0, 100, false, trap ),
     DF( "event.room", "ambush_max", 1, 0, 10, true, ambush_max ),
+    DF( "event.room", "ambush_near", 1, 0, 10, true, ambush_near ),
     DF( "event.room", "trap_max", 1, 0, 10, true, trap_max ),
     DF( "event.room", "chest_mimic", 1, 0, 100, false, chest_mimic ),
     DF( "event.room", "chest_cursed", 1, 0, 100, false, chest_cursed ),
@@ -155,6 +157,7 @@ static const DEV_FIELD dev_fields[] =
     DF( "event.size", "elite", 2, 0, 8, true, s_elite ),
     DF( "event.size", "patrol", 2, 1, 8, true, s_patrol ),
     DF( "event.size", "ambush", 2, 1, 8, true, s_ambush ),
+    DF( "event.size", "ambush_solo", 2, 1, 8, true, s_ambush_solo ),
     DF( "event.size", "wave", 2, 1, 8, true, s_wave ),
     DF( "event.size", "challenge", 2, 1, 12, true, s_challenge ),
     DF( "event.size", "alarm", 2, 1, 8, true, s_alarm ),
@@ -496,6 +499,40 @@ static int dev_ways( const DEVENT_FLOOR *fi, int i )
         if ( fi->room[i]->exit[d] != NULL && fi->room[i]->exit[d]->u1.to_room != NULL )
             n++;
     return n;
+}
+
+/* Each room's steps from the floor's entry by its compass ways, breadth
+   first; -1 for a room no way reaches. */
+static void dev_steps( const DEVENT_FLOOR *fi, int *dist )
+{
+    int queue[DLAYOUT_MAX_ROOMS], head = 0, tail = 0, i, d, k;
+
+    for ( i = 0; i < DLAYOUT_MAX_ROOMS; i++ )
+        dist[i] = -1;
+    if ( fi->entry < 0 || fi->entry >= fi->count || fi->room[fi->entry] == NULL )
+        return;
+    dist[fi->entry] = 0;
+    queue[tail++] = fi->entry;
+    while ( head < tail )
+    {
+        int at = queue[head++];
+
+        for ( d = 0; d < 4; d++ )
+        {
+            const ROOM_INDEX_DATA *to;
+
+            if ( fi->room[at]->exit[d] == NULL || ( to = fi->room[at]->exit[d]->u1.to_room ) == NULL )
+                continue;
+            for ( k = 0; k < fi->count; k++ )
+                if ( fi->room[k] == to )
+                    break;
+            if ( k < fi->count && dist[k] < 0 && tail < DLAYOUT_MAX_ROOMS )
+            {
+                dist[k] = dist[at] + 1;
+                queue[tail++] = k;
+            }
+        }
+    }
 }
 
 /* A way out of room i to a walkable room of the floor through no shut
@@ -1319,7 +1356,7 @@ void dungeon_events_floor_made( int run_id, int f )
     DEV_FLOOR *df;
     DRNG r;
     uint32_t used = 0;
-    int i, room, n;
+    int i, room, n, dist[DLAYOUT_MAX_ROOMS];
 
     if ( !dungeon_event_floor( run_id, f, &fi ) || ( df = dev_floor_of( &fi, true ) ) == NULL )
         return;
@@ -1359,11 +1396,15 @@ void dungeon_events_floor_made( int run_id, int f )
 
     /* Ambushes and corridor traps: ordinary rooms nothing else took, a
        trap only in a corridor (two ways), each at its chance, up to the
-       most a floor has. */
+       most a floor has. No ambush within event.room ambush_near steps of
+       the entry (owner, Dec 5, 2026: a solo level 51 thief met four
+       ambushers in his run's first seconds, and Hermie had to come). */
+    dev_steps( &fi, dist );
     n = 0;
     for ( i = 0; i < fi.count; i++ )
         if ( drng_range( &r, 1, 100 ) <= tu->ambush && n < (int) tu->ambush_max
-        &&   dev_plain_room( &fi, i ) && !( used & ( 1u << i ) ) )
+        &&   dev_plain_room( &fi, i ) && !( used & ( 1u << i ) )
+        &&   dist[i] > (int) tu->ambush_near )
         {
             df->ambush |= 1u << i;
             used |= 1u << i;
@@ -1899,13 +1940,18 @@ void dungeon_events_round( void )
 static void dev_ambush( const DEVENT_FLOOR *fi, DEV_FLOOR *df, CHAR_DATA *ch, int idx )
 {
     const DEVENT_TUNING *tu = dev_tuning();
-    int g = dev_group_new( df, DEV_AMBUSH, idx ), n, i, level, made = 0;
+    int g = dev_group_new( df, DEV_AMBUSH, idx ), n, i, level, made = 0, party;
+    CHAR_DATA *who[DUNGEON_MAX_PARTY];
+    const double *size;
     DRNG r;
-    char fields[160];
+    char fields[180];
 
     df->ambush &= ~( 1u << idx );
     drng_seed( &r, fi->seed, DEVENT_STREAM, (uint32_t) ( 100 + fi->floor * DLAYOUT_MAX_ROOMS + idx ) );
-    n = drng_range( &r, (int) tu->s_ambush[0], (int) tu->s_ambush[1] );
+    /* A member alone meets a smaller one (event.size ambush_solo). */
+    party = dungeon_event_members( fi->run_id, who, DUNGEON_MAX_PARTY );
+    size = party <= 1 ? tu->s_ambush_solo : tu->s_ambush;
+    n = drng_range( &r, (int) size[0], (int) size[1] );
     level = fi->foe + drng_range( &r, -3, -1 );
     send_to_char( "{0BAn ambush!  Shapes drop from the dark all around you.{00\n\r", ch );
     act( "{0BAn ambush!  Shapes drop from the dark all around $n.{00", ch, NULL, NULL, TO_ROOM );
@@ -1915,8 +1961,8 @@ static void dev_ambush( const DEVENT_FLOOR *fi, DEV_FLOOR *df, CHAR_DATA *ch, in
             made++;
     if ( g >= 0 )
         df->group[g].made = made;
-    snprintf( fields, sizeof(fields), "kind=ambush floor=%d room=%d n=%d level=%d member=%d",
-              fi->floor + 1, fi->room[idx]->vnum, made, level, player_serial( ch ) );
+    snprintf( fields, sizeof(fields), "kind=ambush floor=%d room=%d n=%d level=%d member=%d party=%d",
+              fi->floor + 1, fi->room[idx]->vnum, made, level, player_serial( ch ), party );
     dev_row( fi->run_id, fields );
 }
 
@@ -2495,7 +2541,7 @@ static void dev_staff_list( CHAR_DATA *ch )
     DEV_FLOOR *df;
     CHAR_DATA *m[16];
     char buf[MAX_STRING_LENGTH], line[300], keys[80];
-    int g, i, n;
+    int g, i, n, dist[DLAYOUT_MAX_ROOMS];
 
     if ( ch->in_room == NULL || !dungeon_event_floor_at( ch->in_room, &fi, NULL ) )
     {
@@ -2517,11 +2563,14 @@ static void dev_staff_list( CHAR_DATA *ch )
                   n > 0 && m[0]->in_room != NULL ? m[0]->in_room->vnum : 0, gr->clock );
         toc_strlcat( buf, line, sizeof(buf) );
     }
+    if ( df != NULL )
+        dev_steps( &fi, dist );
     for ( i = 0; df != NULL && i < fi.count; i++ )
     {
         if ( df->ambush & ( 1u << i ) )
         {
-            snprintf( line, sizeof(line), "  ambush room %d\n\r", fi.room[i]->vnum );
+            snprintf( line, sizeof(line), "  ambush room %d, %d steps in\n\r", fi.room[i]->vnum,
+                      dist[i] );
             toc_strlcat( buf, line, sizeof(buf) );
         }
         if ( df->trap & ( 1u << i ) )

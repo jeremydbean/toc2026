@@ -9555,3 +9555,9 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - **`rest_room_ok` refuses every dungeon room** before the regen-flag test, so a healing room banks no rested XP.
 - **Hermie's rescue** runs each combat round (`dungeon_hermie_round`, update_round) in standard runs only (not hard, `dungeon_run_tier()==0`). Triggers: under 25% HP, `HERMIE_FLEES` (3) flights on the floor (`dungeon_note_flee` from do_flee), a death in the run, or a floor open over 30 minutes. Once per member per floor; never while asleep. Haste and sanctuary capped at 10 ticks. Logged as a `hermie` row. Live tests: `TOC_NO_DUNGEON_HERMIE` is set by live_mud.py; pass `extra_env={"TOC_NO_DUNGEON_HERMIE": None}` to enable her.
 - **Tuning version 17**: limit_normal 120, limit_hard 140, nightmare limit 130 / limit_min 90, role.hp mini 2.0; the C defaults match. Tests: tests/test_dungeon_healing_hermie.py, plus `test_healing_room` in tests/test_dungeon_rules.c (1000 seeds x 4 floors).
+
+## Dungeon ambushes kept off the start (Dec 5, 2026)
+- `event.room ambush_near 3`: no ambush is rolled within 3 steps of a floor's entry (`dev_steps` in `src/dungeon_events.c`, breadth first by compass ways). `event.size ambush_solo 1 2`: a run with one member inside meets 1-2 ambushers, not 2-4 (the `kind=ambush` row's `party=`).
+- Still tuning version 17 (fields added to existing rows, as champion_first was). `devent_builtin_rows` must match tuning.dat (test_dungeon_events checks it). DUNGEON EVENTS prints `ambush room <vnum>, <n> steps in`.
+- Tests: tests/test_dungeon_events.py (placement live test checks the steps; the solo encounter expects 1-2).
+- Same day: `src/changes.c` CHANGES_MAX was 400 and load_changes stopped there silently, so the 401st entry in area/changes.dat went unread. Now 2000, with a bug line if reached; test_changes checks the file stays under half the cap.

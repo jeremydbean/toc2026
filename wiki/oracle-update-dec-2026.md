@@ -836,7 +836,8 @@ Each floor rolls its own encounters when it is made (HELP DUNGEON EVENTS).
 - Patrols: two or three creatures walking the floor together, a step every
   4 rounds; they stop to fight anyone they find.
 - Ambushes: up to two rooms a floor drop two to four creatures on whoever
-  walks in first, with a warning line. Once only; never the start, the
+  walks in first (one or two on a member alone, since Dec 5), with a
+  warning line. Once only; never within three steps of the start, the
   stair or the guardian's room.
 - Event creatures share the floor's experience like any creature: they add
   finds and fights, not experience.

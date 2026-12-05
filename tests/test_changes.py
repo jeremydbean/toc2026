@@ -61,6 +61,15 @@ ANSI = re.compile(r"\x1b\[[0-9;]*m")
 
 
 class SourceTests(unittest.TestCase):
+    def test_every_entry_fits_the_table(self) -> None:
+        """Dec 5, 2026: the 401st entry went unread -- load_changes stopped
+        at CHANGES_MAX (400) without a word. Room to spare, and a bug line
+        if it is ever reached."""
+        code = (ROOT / "src" / "changes.c").read_text(encoding="latin-1")
+        cap = int(re.search(r"#define CHANGES_MAX\s+(\d+)", code).group(1))
+        self.assertLess(len(re.findall(r"(?m)^@ ", DATA)) * 2, cap)
+        self.assertIn("more than CHANGES_MAX entries", code)
+
     def test_some_entry_has_a_second_paragraph(self) -> None:
         self.assertTrue(LATER_PARAGRAPHS, "the live check below would test nothing")
 
