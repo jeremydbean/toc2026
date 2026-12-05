@@ -1307,6 +1307,10 @@ void  playlog_bug            args( ( const char *message ) );
 void  playlog_report         args( ( CHAR_DATA *ch, const char *kind, const char *text ) );
 void  playlog_tick           args( ( CHAR_DATA *ch ) );
 void  playlog_session        args( ( CHAR_DATA *ch, const char *how ) );
+/* newplayer.c: a new player's sitting, spooled for the dashboard to send */
+#define NEWPLAYER_HEADER        "TOC-NEWPLAYER 1"
+void  newplayer_spool        args( ( const char *name, const char *how,
+                                     const char *text ) );
 void  playlog_result         args( ( CHAR_DATA *ch, const char *result, const char *reason ) );
 void  playlog_outcome        args( ( CHAR_DATA *ch, const char *op, const char *result,
                                      const char *reason, const char *op_id, const char *detail ) );
@@ -3110,6 +3114,17 @@ struct  pc_data
     long                play_spent[PLAY_TALLY_KINDS];
     char                play_exp_from[PLAY_TALLY_KINDS][PLAY_TALLY_NAME]; /* exp, by source */
     long                play_exp[PLAY_TALLY_KINDS];
+    /* A new player's sitting, for the owner's notice (playlog.c,
+       newplayer_notice, 2026-12-04): seconds in each area this session,
+       the words typed that no command knew, and the sitting last told of
+       (its logon and its command count then), so the autoquit after a
+       lost link is not told twice. Never saved. */
+    char                play_area_in[PLAY_TALLY_KINDS][PLAY_TALLY_NAME];
+    long                play_area_secs[PLAY_TALLY_KINDS];
+    char                play_unknown_in[PLAY_TALLY_KINDS][PLAY_TALLY_NAME];
+    long                play_unknown[PLAY_TALLY_KINDS];
+    time_t              newplayer_told_logon;
+    int                 newplayer_told_cmds;
     /* the last blow taken and the biggest in the last minute (playlog_blow),
        for the death row: never saved */
     int                 blow_last_dam, blow_last_dt, blow_last_hp, blow_last_from;
