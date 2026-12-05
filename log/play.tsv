@@ -30769,3 +30769,9 @@
 1796514274	cmd	Ravagger	10	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796514280	laid	-	0	0	-	892	component	65	a dragon's scale	7578	astral.are	scatter
 1796514287	cmd	Ravagger	10	39800	dungeon.are	standing	100	0	-	look	hollis	A spare, grey man in a long coat of faded green, with a ring of old iron // keys at his belt and a lantern that never seems to need oil.  He has // watched more people go down those stairs than he will say, and he counts	-	+
+1796514305	cmd	Ravagger	10	39800	dungeon.are	standing	100	0	-	bounty		Today's bounties (new ones at midnight UTC, in 0 h 14 min): //   1) Salvage 5 dungeon pieces at Mirabel's bench.         0/5 //   2) Complete a dungeon.                                  0/1	-	+
+1796514313	census	-	0	0	-	herbs=9/150 components=5/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=7 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=0 secs=900
+1796514337	cmd	Ravagger	10	39800	dungeon.are	standing	100	0	-	help	dungeon	DUNGEON // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
+1796514354	laid	-	0	0	-	893	herb	37	a sprig of catnip	615	ofcol.are	scatter
+1796514354	laid	-	0	0	-	894	component	85	a vial of crushed tarrasque scale	17149	highland.are	scatter
+1796514357	cmd	Ravagger	10	40000	dungeon.are	standing	100	13	-	dungeon	start	Found for you: a Cracked pendant. // About the same as a sub issue cloak. // Found for you: a Sound ring.	-	+
