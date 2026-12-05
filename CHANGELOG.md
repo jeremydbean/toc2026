@@ -8,6 +8,21 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
 
+### 2026-12-04 -- new-player notices for the owner
+
+- When a new player (no remorts, not staff, under `TOC_NEWPLAYER_HOURS`,
+  default 5, played before the sitting) quits or loses their link, the game
+  writes a summary of the sitting to `area/notify/` (`playlog.c`,
+  `newplayer_notice`): race, class, levels, time, experience, kills, deaths,
+  quests, areas with time in each, where they ended, commands and refusals,
+  the words the game did not know, tutorial steps, diploma, achievements and
+  coin. The autoquit after a lost link is not told twice.
+- The dashboard sends each by SMTP submission or webhook from
+  `/etc/toc/web.env` (`webadmin/newplayer_notify.py`,
+  `deploy/windows-vm/newplayer-notify.env.example`) and removes it; dormant
+  until configured. `area/notify/` is excluded from the deploy rsync and is
+  in no state sync, so the summaries stay off the public repository.
+
 ### 2026-12-02 -- CHANGES full again, CHANGES BRIEF to shorten
 
 - Plain CHANGES shows the ten newest player-visible changes in full every

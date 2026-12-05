@@ -352,6 +352,7 @@ try:
     from webadmin import host_actions
     from webadmin import ops_status
     from webadmin import area_layout
+    from webadmin import newplayer_notify
 except ImportError:
     from area_health import build_area_health
     from area_parser import AreaParser, APPLY_LOCATIONS
@@ -368,6 +369,7 @@ except ImportError:
     import host_actions
     import ops_status
     import area_layout
+    import newplayer_notify
 
 # Default paths
 QUEUE_PATH: Path = Path(os.getenv("QUEUE_PATH", "area/webadmin.queue"))
@@ -1888,6 +1890,23 @@ async def _hunting_loop():
         await asyncio.sleep(HUNTING_POLL_SECONDS)
 
 
+async def _newplayer_notify_loop():
+    """Send the game's new-player notices (area/notify/) by email or webhook.
+
+    Dormant until /etc/toc/web.env names somewhere to send them
+    (webadmin/newplayer_notify.py); never raises out.
+    """
+    spool = QUEUE_PATH.parent / "notify"
+    while True:
+        try:
+            await asyncio.to_thread(newplayer_notify.poll_once, spool)
+        except asyncio.CancelledError:
+            raise
+        except Exception:
+            pass
+        await asyncio.sleep(newplayer_notify.POLL_SECONDS)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     global AREA_HEALTH_CACHE, parser, queue_writer
@@ -1901,9 +1920,15 @@ async def lifespan(app: FastAPI):
         "ORACLE_USAGE", str(QUEUE_PATH.parent.parent / "log" / "oracle_usage.tsv"))
     oracle_task = asyncio.create_task(_oracle_poll_loop())
     hunting_task = asyncio.create_task(_hunting_loop())
+    notify_task = asyncio.create_task(_newplayer_notify_loop())
     try:
         yield
     finally:
+        notify_task.cancel()
+        try:
+            await notify_task
+        except asyncio.CancelledError:
+            pass
         hunting_task.cancel()
         try:
             await hunting_task

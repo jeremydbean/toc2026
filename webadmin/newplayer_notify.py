@@ -1,0 +1,405 @@
+"""Tell the owner when a new player finishes playing, with what they did.
+
+The owner, 2026-12-04: "i want to know when new players finish playing and
+a summary of their play".
+
+The game never touches the network. At the end of a new player's sitting
+(quit, a lost link, or a shutdown) it writes one small file to area/notify/
+(src/playlog.c, newplayer_notice): "key: value" lines under a
+"TOC-NEWPLAYER 1" header. This module, polled by the dashboard
+(server.py's lifespan), turns each file into a short message, sends it, and
+removes the file once it has gone.
+
+It is dormant until /etc/toc/web.env (the dashboard's EnvironmentFile) names
+somewhere to send. Either or both:
+
+  Email, over SMTP submission. Oracle Cloud blocks outbound port 25, so use
+  587 (STARTTLS, the default) or 465 (TLS from the start):
+    TOC_NOTIFY_SMTP_HOST=smtp.gmail.com
+    TOC_NOTIFY_SMTP_PORT=587
+    TOC_NOTIFY_SMTP_SECURITY=starttls        # or ssl, or none
+    TOC_NOTIFY_SMTP_USER=you@example.com
+    TOC_NOTIFY_SMTP_PASSWORD=app-password    # a Gmail app password, say
+    TOC_NOTIFY_EMAIL_FROM=you@example.com    # default: the user
+    TOC_NOTIFY_EMAIL_TO=you@example.com      # comma-separated for several
+
+  A webhook, over HTTPS:
+    TOC_NOTIFY_WEBHOOK_URL=https://discord.com/api/webhooks/...
+    TOC_NOTIFY_WEBHOOK_KIND=discord          # discord, slack, ntfy or json
+
+Unconfigured, the files wait (the game keeps at most 200) and are sent once
+something is set. A send that fails is tried again later, backing off to an
+hour; after MAX_ATTEMPTS a file is moved to notify/failed/ and left.
+
+Try it from the host without waiting for a player:
+
+  sudo -u toc /srv/toc/venv/bin/python -m webadmin.newplayer_notify \\
+      --env-file /etc/toc/web.env --test
+
+Nothing here raises into the dashboard: every failure is logged and kept.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import smtplib
+import ssl
+import sys
+import time
+import urllib.request
+from email.message import EmailMessage
+from pathlib import Path
+from typing import Dict, List, Optional, Tuple
+
+HEADER = "TOC-NEWPLAYER 1"
+POLL_SECONDS = 30
+MAX_ATTEMPTS = 12
+BACKOFF_MAX = 3600
+TIMEOUT = 20
+
+# file name -> (attempts so far, earliest next try)
+_RETRY: Dict[str, Tuple[int, float]] = {}
+
+
+def _env(name: str, default: str = "") -> str:
+    return (os.environ.get(name) or default).strip()
+
+
+def configured() -> bool:
+    return bool(_smtp_config() or _env("TOC_NOTIFY_WEBHOOK_URL"))
+
+
+def _smtp_config() -> Optional[dict]:
+    host = _env("TOC_NOTIFY_SMTP_HOST")
+    to = [a.strip() for a in _env("TOC_NOTIFY_EMAIL_TO").split(",") if a.strip()]
+    if not host or not to:
+        return None
+    security = _env("TOC_NOTIFY_SMTP_SECURITY", "starttls").lower()
+    default_port = "465" if security == "ssl" else "587"
+    try:
+        port = int(_env("TOC_NOTIFY_SMTP_PORT", default_port))
+    except ValueError:
+        port = int(default_port)
+    user = _env("TOC_NOTIFY_SMTP_USER")
+    return {
+        "host": host, "port": port, "security": security, "user": user,
+        "password": os.environ.get("TOC_NOTIFY_SMTP_PASSWORD", ""),
+        "from": _env("TOC_NOTIFY_EMAIL_FROM", user) or "toc@localhost",
+        "to": to,
+    }
+
+
+# ----------------------------------------------------------------- reading
+
+def parse(text: str) -> Optional[Dict[str, str]]:
+    """A notice's fields, or None for a file that is not one."""
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != HEADER:
+        return None
+    out: Dict[str, str] = {}
+    for line in lines[1:]:
+        key, sep, value = line.partition(":")
+        if sep:
+            out[key.strip()] = value.strip()
+    return out if out.get("name") else None
+
+
+def _int(fields: Dict[str, str], key: str) -> int:
+    try:
+        return int(fields.get(key, "0").lstrip("+"))
+    except ValueError:
+        return 0
+
+
+def duration(secs: int) -> str:
+    secs = max(0, secs)
+    if secs < 60:
+        return "%ds" % secs
+    minutes = secs // 60
+    if minutes < 60:
+        return "%dm" % minutes
+    return "%dh %02dm" % (minutes // 60, minutes % 60)
+
+
+def _areas(raw: str) -> str:
+    """'school 1500, midgaard 300' -> 'school 25m, midgaard 5m'."""
+    if not raw or raw == "none":
+        return "none"
+    parts = []
+    for item in raw.split(","):
+        bits = item.strip().rsplit(" ", 1)
+        if len(bits) == 2:
+            try:
+                parts.append("%s %s" % (bits[0], duration(int(bits[1].lstrip("+")))))
+                continue
+            except ValueError:
+                pass
+        parts.append(item.strip())
+    return ", ".join(parts)
+
+
+def _unknown(raw: str) -> str:
+    """'lok +3, inv +1' -> 'lok x3, inv'."""
+    if not raw or raw == "none":
+        return "none"
+    parts = []
+    for item in raw.split(","):
+        bits = item.strip().rsplit(" ", 1)
+        if len(bits) == 2 and bits[1].lstrip("+").isdigit():
+            n = int(bits[1].lstrip("+"))
+            parts.append(bits[0] if n == 1 else "%s x%d" % (bits[0], n))
+        else:
+            parts.append(item.strip())
+    return ", ".join(parts)
+
+
+def how_left(fields: Dict[str, str]) -> str:
+    how = fields.get("how", "?")
+    if how == "linkdead":
+        return "lost their connection"
+    if how == "shutdown":
+        return "was online when the game restarted"
+    if fields.get("link") == "lost":
+        return "timed out after losing their connection"
+    return "quit"
+
+
+def render(fields: Dict[str, str]) -> Tuple[str, str]:
+    """(subject, body) for one notice."""
+    name = fields.get("name", "?")
+    session = _int(fields, "session_secs")
+    lv_from, lv_to = _int(fields, "level_from"), _int(fields, "level_to")
+    level = ("level %d" % lv_to) if lv_from == lv_to else ("level %d to %d" % (lv_from, lv_to))
+    first = fields.get("created") == "yes"
+    subject = "ToC: %s %s %s (%s, %s)" % (
+        "new player" if first else "newer player", name,
+        "finished their first session" if first else "finished playing",
+        duration(session), level)
+
+    when = _int(fields, "when")
+    stamp = time.strftime("%a %b %d, %I:%M %p", time.localtime(when)) if when else "?"
+    lines = [
+        "%s %s %s." % (name, how_left(fields), stamp),
+        "",
+        "Character: %s %s, %s" % (fields.get("race", "?"), fields.get("class", "?"), level),
+        "This session: %s%s" % (duration(session),
+                                " (picked up again after a lost connection)"
+                                if fields.get("continued") == "yes" else ""),
+        "Total played: %s%s" % (duration(_int(fields, "played_secs")),
+                                ", created this session" if first else ""),
+        "Experience: %s" % fields.get("exp", "0"),
+        "Kills: %d   Deaths: %d   Quests: %d" % (
+            _int(fields, "kills"), _int(fields, "deaths"), _int(fields, "quests")),
+        "Areas: %s" % _areas(fields.get("areas", "")),
+        "Ended in: %s" % fields.get("ended_in", "-"),
+        "Commands: %d typed, %d refused" % (_int(fields, "commands"), _int(fields, "refused")),
+        "Words the game didn't know: %s" % _unknown(fields.get("unknown", "")),
+        "Tutorial steps done: %s" % (fields.get("tutorial") or "0"),
+        "Mud School diploma: %s" % fields.get("diploma", "none"),
+        "Achievement points: %d" % _int(fields, "achievement_points"),
+        "Coin: %s" % fields.get("coin", "none"),
+    ]
+    return subject, "\n".join(lines) + "\n"
+
+
+# ----------------------------------------------------------------- sending
+
+def send_email(subject: str, body: str, cfg: dict) -> None:
+    msg = EmailMessage()
+    msg["Subject"] = subject
+    msg["From"] = cfg["from"]
+    msg["To"] = ", ".join(cfg["to"])
+    msg.set_content(body)
+    context = ssl.create_default_context()
+    if cfg["security"] == "ssl":
+        server = smtplib.SMTP_SSL(cfg["host"], cfg["port"], timeout=TIMEOUT, context=context)
+    else:
+        server = smtplib.SMTP(cfg["host"], cfg["port"], timeout=TIMEOUT)
+    try:
+        if cfg["security"] == "starttls":
+            server.starttls(context=context)
+        if cfg["user"]:
+            server.login(cfg["user"], cfg["password"])
+        server.send_message(msg)
+    finally:
+        try:
+            server.quit()
+        except Exception:
+            pass
+
+
+def webhook_request(subject: str, body: str, url: str, kind: str) -> urllib.request.Request:
+    kind = (kind or "discord").lower()
+    if kind == "ntfy":
+        data = body.encode("utf-8")
+        headers = {"Title": subject.encode("ascii", "replace").decode("ascii"),
+                   "Content-Type": "text/plain; charset=utf-8"}
+    else:
+        text = "**%s**\n%s" % (subject, body) if kind == "discord" else "%s\n%s" % (subject, body)
+        if kind == "discord":
+            payload = {"content": text[:1990]}
+        elif kind == "slack":
+            payload = {"text": text}
+        else:
+            payload = {"subject": subject, "body": body}
+        data = json.dumps(payload).encode("utf-8")
+        headers = {"Content-Type": "application/json"}
+    headers["User-Agent"] = "toc-newplayer-notify/1"
+    return urllib.request.Request(url, data=data, headers=headers, method="POST")
+
+
+def send_webhook(subject: str, body: str, url: str, kind: str) -> None:
+    req = webhook_request(subject, body, url, kind)
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        if resp.status >= 300:
+            raise RuntimeError("webhook answered %d" % resp.status)
+
+
+def send(subject: str, body: str) -> List[str]:
+    """Send everywhere configured; the problems, or [] when all went."""
+    problems: List[str] = []
+    cfg = _smtp_config()
+    if cfg:
+        try:
+            send_email(subject, body, cfg)
+        except Exception as exc:  # noqa: BLE001 - reported, never raised
+            problems.append("email: %s" % exc.__class__.__name__)
+    url = _env("TOC_NOTIFY_WEBHOOK_URL")
+    if url:
+        try:
+            send_webhook(subject, body, url, _env("TOC_NOTIFY_WEBHOOK_KIND", "discord"))
+        except Exception as exc:  # noqa: BLE001
+            problems.append("webhook: %s" % exc.__class__.__name__)
+    return problems
+
+
+# ----------------------------------------------------------------- polling
+
+def _log(message: str) -> None:
+    print("newplayer_notify: %s" % message, file=sys.stderr, flush=True)
+
+
+def poll_once(spool: Path, sender=send, now: Optional[float] = None) -> int:
+    """Send what is waiting in spool/; return how many went."""
+    if sender is send and not configured():
+        return 0
+    now = time.time() if now is None else now
+    try:
+        names = sorted(p.name for p in Path(spool).iterdir()
+                       if p.is_file() and not p.name.startswith("."))
+    except OSError:
+        return 0
+    sent = 0
+    for name in names:
+        path = Path(spool) / name
+        attempts, next_try = _RETRY.get(name, (0, 0.0))
+        if now < next_try:
+            continue
+        try:
+            fields = parse(path.read_text(encoding="latin-1"))
+        except OSError:
+            continue
+        if fields is None:
+            _set_aside(path, "not a notice")
+            continue
+        subject, body = render(fields)
+        problems = sender(subject, body)
+        if not problems:
+            try:
+                path.unlink()
+            except OSError:
+                pass
+            _RETRY.pop(name, None)
+            sent += 1
+            continue
+        attempts += 1
+        if attempts >= MAX_ATTEMPTS:
+            _RETRY.pop(name, None)
+            _set_aside(path, "; ".join(problems))
+        else:
+            _RETRY[name] = (attempts, now + min(BACKOFF_MAX, POLL_SECONDS * 2 ** attempts))
+            _log("%s not sent (%s); trying again later" % (name, "; ".join(problems)))
+    return sent
+
+
+def _set_aside(path: Path, why: str) -> None:
+    failed = path.parent / "failed"
+    try:
+        failed.mkdir(mode=0o700, exist_ok=True)
+        path.rename(failed / path.name)
+        _log("%s set aside in failed/ (%s)" % (path.name, why))
+    except OSError:
+        pass
+
+
+# --------------------------------------------------------------------- cli
+
+SAMPLE = """TOC-NEWPLAYER 1
+name: Testplayer
+when: %d
+how: quit
+link: connected
+created: yes
+continued: no
+class: mage
+race: elf
+level_from: 1
+level_to: 3
+session_secs: 1940
+played_secs: 1940
+exp: +1450
+kills: 14
+deaths: 1
+quests: 0
+commands: 212
+refused: 9
+unknown: lok +3, inventroy +1
+areas: school +1500, midgaard +440
+ended_in: midgaard
+tutorial: 6: look, move, score, equipment, kill, level
+diploma: held
+achievement_points: 25
+coin: loot 2g 40s
+"""
+
+
+def load_env_file(path: str) -> None:
+    for line in Path(path).read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        value = value.strip().strip('"').strip("'")
+        os.environ.setdefault(key.strip(), value)
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--env-file", help="read TOC_NOTIFY_* from this file (e.g. /etc/toc/web.env)")
+    ap.add_argument("--test", action="store_true", help="send a sample notice now")
+    ap.add_argument("--spool", help="send what waits in this notify/ directory, once")
+    args = ap.parse_args(argv)
+    if args.env_file:
+        load_env_file(args.env_file)
+    if not configured():
+        print("Nothing configured: set TOC_NOTIFY_SMTP_HOST and TOC_NOTIFY_EMAIL_TO, "
+              "or TOC_NOTIFY_WEBHOOK_URL.", file=sys.stderr)
+        return 2
+    if args.test:
+        subject, body = render(parse(SAMPLE % int(time.time())) or {})
+        problems = send("[test] " + subject, body)
+        if problems:
+            print("Failed: " + "; ".join(problems), file=sys.stderr)
+            return 1
+        print("Sent: " + subject)
+        return 0
+    if args.spool:
+        print("Sent %d." % poll_once(Path(args.spool)))
+        return 0
+    ap.print_help()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

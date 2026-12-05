@@ -47,6 +47,7 @@
 #include <sys/time.h>
 #endif
 #include <ctype.h>
+#include <dirent.h>
 #include <errno.h>
 #include <limits.h>
 #include <fcntl.h>
@@ -182,6 +183,17 @@ static void play_clean( char *dest, size_t size, const char *src )
             dest[n++] = (char) c;
     }
     dest[n] = '\0';
+}
+
+/* An area by its file, less ".are": "school", "midgaard". */
+static void area_label( const AREA_DATA *area, char *dest, size_t size )
+{
+    char *dot;
+
+    play_clean( dest, size, area != NULL && area->file_name != NULL
+                            ? area->file_name : "-" );
+    if ( ( dot = strstr( dest, ".are" ) ) != NULL && dot[4] == '\0' )
+        *dot = '\0';
 }
 
 static void play_room( CHAR_DATA *ch, char *room, size_t rsize,
@@ -1068,6 +1080,30 @@ void playlog_end( CHAR_DATA *ch, const char *cmd_name, const char *shown,
         return;
     if ( refused && ch->pcdata != NULL && !play_hidden( ch ) )
         ch->pcdata->play_refused++;
+    /* A word no command knew, for a new player's notice: the first word,
+       letters only -- a password typed at the wrong prompt is rarely all
+       letters, and nothing else is kept. */
+    if ( refused && !secret && ch->pcdata != NULL && current_outcome[0] == '\0'
+    &&   cmd_name != NULL && !strcmp( cmd_name, "(unknown)" ) && shown != NULL )
+    {
+        char word[PLAY_TALLY_NAME];
+        size_t n = 0;
+        bool letters = true;
+        const char *p = shown;
+
+        while ( *p == ' ' )
+            p++;
+        for ( ; *p != '\0' && *p != ' ' && n + 1 < sizeof(word); p++ )
+        {
+            if ( !isalpha( (unsigned char) *p ) )
+                letters = false;
+            word[n++] = *p;
+        }
+        word[n] = '\0';
+        if ( n > 0 && letters )
+            tally_add( ch->pcdata->play_unknown_in, ch->pcdata->play_unknown,
+                       word, 1 );
+    }
 
     /* The line as it may be shown, less the command word. */
     space = strchr( shown, ' ' );
@@ -1540,6 +1576,15 @@ void playlog_moved( CHAR_DATA *ch )
     play_clean( was, sizeof(was), ch->pcdata->play_area != NULL
                                   ? ch->pcdata->play_area->file_name : "-" );
     play_clean( now, sizeof(now), area != NULL ? area->file_name : "-" );
+    /* The time in the area left, for a new player's notice. */
+    if ( ch->pcdata->play_area != NULL && ch->pcdata->play_area_since > 0 )
+    {
+        char label[PLAY_TALLY_NAME];
+
+        area_label( ch->pcdata->play_area, label, sizeof(label) );
+        tally_add( ch->pcdata->play_area_in, ch->pcdata->play_area_secs, label,
+                   (long) ( current_time - ch->pcdata->play_area_since ) );
+    }
     snprintf( fields, sizeof(fields), "%s\t%s\t%ld\t%s", was, now,
               ch->pcdata->play_area != NULL && ch->pcdata->play_area_since > 0
                   ? (long) ( current_time - ch->pcdata->play_area_since ) : -1L,
@@ -1679,6 +1724,193 @@ static void coin_summary( CHAR_DATA *ch, char *buf, size_t size )
         toc_strlcpy( buf, "none", size );
 }
 
+/* ------------------------------------------- a new player's sitting */
+
+/*
+ * The owner hears when a new player finishes playing, with what the
+ * sitting came to (owner, 2026-12-04: "i want to know when new players
+ * finish playing and a summary of their play").
+ *
+ * The game never touches the network. At the end of a new player's
+ * sitting it writes one small file to notify/ in its working directory
+ * (area/), written aside and renamed into place, so a reader never sees
+ * half of one. The dashboard (webadmin/newplayer_notify.py) sends each
+ * by email or webhook, as /etc/toc/web.env says, and removes it. With
+ * nothing configured there, the files wait, at most NOTICE_MAX of them.
+ *
+ * New: no remorts, not staff, and under TOC_NEWPLAYER_HOURS (default
+ * NOTICE_HOURS) played before this sitting; 0 turns notices off. A lost
+ * link is told at once; the autoquit half an hour later is told again
+ * only if they came back and played on.
+ *
+ * notify/ is the owner's alone: it is in no state sync and the deploy's
+ * rsync leaves it be (deploy/windows-vm/toc-deploy, toc_sync_area.sh).
+ */
+#define NOTICE_DIR      "notify"
+#define NOTICE_HOURS    5
+#define NOTICE_MAX      200
+#define NOTICE_LINE     512
+
+static int notice_hours( void )
+{
+    const char *env = getenv( "TOC_NEWPLAYER_HOURS" );
+    int hours;
+
+    if ( env != NULL && env[0] != '\0' && parse_int( env, 0, 100000, &hours ) )
+        return hours;
+    return NOTICE_HOURS;
+}
+
+/* Whether this sitting is a new player's, and not one already told. */
+static bool notice_wanted( CHAR_DATA *ch, bool *continued )
+{
+    int hours = notice_hours();
+
+    *continued = false;
+    if ( hours <= 0 || IS_NPC(ch) || ch->pcdata == NULL || IS_IMMORTAL(ch)
+    ||   play_hidden( ch ) || ch->pcdata->num_remorts > 0
+    ||   (long) ch->played >= (long) hours * 3600L )
+        return false;
+    if ( ch->pcdata->newplayer_told_logon == ch->pcdata->session_logon )
+    {
+        /* Told at the link loss; only playing on since earns another --
+           coming back to type QUIT is one command, and is not. */
+        if ( ch->pcdata->play_cmds <= ch->pcdata->newplayer_told_cmds + 1 )
+            return false;
+        *continued = true;
+    }
+    return true;
+}
+
+static int notice_waiting( void )
+{
+    DIR *dir = opendir( NOTICE_DIR );
+    struct dirent *de;
+    int n = 0;
+
+    if ( dir == NULL )
+        return 0;
+    while ( ( de = readdir( dir ) ) != NULL )
+        if ( de->d_name[0] != '.' )
+            n++;
+    closedir( dir );
+    return n;
+}
+
+static void newplayer_notice( CHAR_DATA *ch, const char *how, const char *coin )
+{
+    static unsigned int seq;
+    static time_t full_said;
+    char path[256], temp[280], name[32], buf[NOTICE_LINE], clean[NOTICE_LINE];
+    char areas[NOTICE_LINE], unknown[NOTICE_LINE], ended[PLAY_TALLY_NAME];
+    char steps_done[NOTICE_LINE / 2];
+    char area_in[PLAY_TALLY_KINDS][PLAY_TALLY_NAME];
+    long area_secs[PLAY_TALLY_KINDS];
+    const char *diploma;
+    bool continued;
+    int steps;
+    FILE *fp;
+
+    if ( !notice_wanted( ch, &continued ) )
+        return;
+    ch->pcdata->newplayer_told_logon = ch->pcdata->session_logon;
+    ch->pcdata->newplayer_told_cmds  = ch->pcdata->play_cmds;
+
+    if ( mkdir( NOTICE_DIR, 0700 ) != 0 && errno != EEXIST )
+    {
+        bug( "newplayer_notice: notify/ could not be made.", 0 );
+        return;
+    }
+    if ( notice_waiting() >= NOTICE_MAX )
+    {
+        if ( current_time - full_said > 3600 )
+        {
+            log_string( "newplayer_notice: notify/ is full; nothing is sending them "
+                        "(see webadmin/newplayer_notify.py)." );
+            full_said = current_time;
+        }
+        return;
+    }
+
+    /* The areas of this sitting, the one they are in counted to now. */
+    memcpy( area_in, ch->pcdata->play_area_in, sizeof(area_in) );
+    memcpy( area_secs, ch->pcdata->play_area_secs, sizeof(area_secs) );
+    ended[0] = '\0';
+    if ( ch->in_room != NULL && ch->in_room->area != NULL )
+        area_label( ch->in_room->area, ended, sizeof(ended) );
+    if ( ch->pcdata->play_area != NULL && ch->pcdata->play_area_since > 0 )
+    {
+        char label[PLAY_TALLY_NAME];
+
+        area_label( ch->pcdata->play_area, label, sizeof(label) );
+        tally_add( area_in, area_secs, label,
+                   (long) ( current_time - ch->pcdata->play_area_since ) );
+    }
+    tally_summary( area_in, area_secs, false, areas, sizeof(areas) );
+    tally_summary( ch->pcdata->play_unknown_in, ch->pcdata->play_unknown, false,
+                   unknown, sizeof(unknown) );
+
+    play_clean( name, sizeof(name), ch->name );
+    snprintf( path, sizeof(path), NOTICE_DIR "/%ld-%s-%u.txt",
+              (long) current_time, name, seq );
+    snprintf( temp, sizeof(temp), NOTICE_DIR "/.%ld-%s-%u.tmp",
+              (long) current_time, name, seq );
+    seq++;
+    if ( ( fp = fopen( temp, "w" ) ) == NULL )
+    {
+        bug( "newplayer_notice: a notice could not be written.", 0 );
+        return;
+    }
+
+#define NOTICE_PUT( key, ... ) \
+    do { snprintf( buf, sizeof(buf), __VA_ARGS__ ); \
+         play_clean( clean, sizeof(clean), buf ); \
+         fprintf( fp, "%s: %s\n", key, clean ); } while ( 0 )
+
+    fprintf( fp, "TOC-NEWPLAYER 1\n" );
+    NOTICE_PUT( "name", "%s", name );
+    NOTICE_PUT( "when", "%ld", (long) current_time );
+    NOTICE_PUT( "how", "%s", how );
+    NOTICE_PUT( "link", "%s", ch->desc == NULL ? "lost" : "connected" );
+    NOTICE_PUT( "created", "%s", ch->pcdata->session_start_level <= 0 ? "yes" : "no" );
+    NOTICE_PUT( "continued", "%s", continued ? "yes" : "no" );
+    NOTICE_PUT( "class", "%s", class_table[ch->class].name );
+    NOTICE_PUT( "race", "%s", race_table[ch->race].name );
+    NOTICE_PUT( "level_from", "%d", UMAX( 1, ch->pcdata->session_start_level ) );
+    NOTICE_PUT( "level_to", "%d", (int) ch->level );
+    NOTICE_PUT( "session_secs", "%ld", (long) ( current_time - ch->pcdata->session_logon ) );
+    NOTICE_PUT( "played_secs", "%ld",
+                (long) ch->played + (long) ( current_time - ch->logon ) );
+    NOTICE_PUT( "exp", "%+ld", ch->exp - ch->pcdata->session_start_exp );
+    NOTICE_PUT( "kills", "%d", ch->pcdata->session_kills );
+    NOTICE_PUT( "deaths", "%d", ch->pcdata->session_deaths );
+    NOTICE_PUT( "quests", "%d", ch->pcdata->session_quests );
+    NOTICE_PUT( "commands", "%d", ch->pcdata->play_cmds );
+    NOTICE_PUT( "refused", "%d", ch->pcdata->play_refused );
+    NOTICE_PUT( "unknown", "%s", unknown );
+    NOTICE_PUT( "areas", "%s", areas );
+    NOTICE_PUT( "ended_in", "%s", ended[0] != '\0' ? ended : "-" );
+    steps = tutorial_earned( ch, steps_done, sizeof(steps_done) );
+    NOTICE_PUT( "tutorial", "%d%s%s", steps, steps > 0 ? ": " : "", steps_done );
+    switch ( tutorial_diploma_state( ch ) )
+    {
+    case DIPLOMA_HELD:     diploma = "held";     break;
+    case DIPLOMA_CARRIED:  diploma = "carried";  break;
+    case DIPLOMA_STASHED:  diploma = "stashed";  break;
+    default:               diploma = "none";     break;
+    }
+    NOTICE_PUT( "diploma", "%s", diploma );
+    NOTICE_PUT( "achievement_points", "%d", achievement_points( ch ) );
+    NOTICE_PUT( "coin", "%s", coin );
+#undef NOTICE_PUT
+
+    if ( temp_file_commit( fp, temp, path ) )
+    {
+        snprintf( buf, sizeof(buf), "New player notice: %s (%s).", name, how );
+        log_string( buf );
+    }
+}
+
 /* ---------------------------------------------------------- a session */
 
 /* At QUIT and at link loss: what one sitting came to. */
@@ -1713,6 +1945,7 @@ void playlog_session( CHAR_DATA *ch, const char *how )
               ch->pcdata->session_quests, ch->pcdata->play_cmds,
               ch->pcdata->play_refused, coin, spent, exp );
     journal_write( "session", ch, fields );
+    newplayer_notice( ch, how, coin );
 }
 
 

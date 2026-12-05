@@ -737,6 +737,38 @@ sockets
 active mobiles, and backup schedule. The exact command set is trust-level
 dependent; see [Operator Guide](operator-guide.md).
 
+### New-Player Notices
+
+When a new player finishes a sitting -- QUIT, a lost connection, or a
+restart while they were on -- the game writes a summary to `area/notify/`
+and the dashboard sends it by email or webhook, then removes the file.
+"New" means no remorts, not staff, and under five hours played before the
+sitting (`TOC_NEWPLAYER_HOURS` in the game's environment; `0` turns it off).
+A lost link is told at once; the autoquit that follows is told only if they
+came back and played on.
+
+Each notice has the character's race, class and level change, session and
+total time, experience, kills, deaths, quests, the areas they were in and for
+how long, where they ended, commands typed and refused, the words the game did
+not know, tutorial steps done, the Mud School diploma, achievement points and
+coin by source.
+
+`area/notify/` is never pushed by the state sync and the deploy leaves it be.
+Until somewhere to send is configured the files wait (200 at most). Set it in
+`/etc/toc/web.env` -- see `deploy/windows-vm/newplayer-notify.env.example` --
+and restart `toc-web`. Oracle Cloud blocks outbound port 25, so email goes
+over submission (587 with STARTTLS, or 465); a webhook (Discord, Slack, ntfy
+or plain JSON) goes over HTTPS. To check without waiting for a player:
+
+```bash
+cd /srv/toc/current
+sudo -u toc /srv/toc/venv/bin/python -m webadmin.newplayer_notify \
+    --env-file /etc/toc/web.env --test
+```
+
+A send that fails is tried again, backing off to an hour; after twelve tries
+the file moves to `area/notify/failed/`.
+
 ## Updating A Running Host
 
 For an installed copy, `./toc.sh update` is the whole procedure: it refuses
