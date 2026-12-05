@@ -30900,3 +30900,22 @@
 1796514889	cmd	Ravagger	11	40009	dungeon.are	standing	100	0	-	drink	sp	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
 1796514894	cmd	Ravagger	11	40009	dungeon.are	standing	100	0	-	fill	ski	Your container is full.	-	-
 1796514899	cmd	Ravagger	11	40009	dungeon.are	standing	100	0	-	look	in bas	A wicker basket contains: // ( 3) a loaf of hearth bread	-	-
+1796514907	got	Ravagger	11	40009	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796514907	got	Ravagger	11	40009	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796514907	got	Ravagger	11	40009	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796514907	cmd	Ravagger	11	40009	dungeon.are	standing	100	0	-	get	all bas	You get a loaf of hearth bread from a wicker basket. // You get a loaf of hearth bread from a wicker basket. // You get a loaf of hearth bread from a wicker basket.	-	-
+1796514910	cmd	Ravagger	11	40009	dungeon.are	standing	100	0	-	eat	lo	You eat a loaf of hearth bread. // You are full.	-	-
+1796514912	cmd	Ravagger	11	40009	dungeon.are	standing	100	0	-	look		A Healing Room //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.  This	-	+
+1796514914	cmd	Ravagger	11	40009	dungeon.are	standing	100	0	-	scan		The vampire                        -to the South.	-	-
+1796514915	cmd	Ravagger	11	40010	dungeon.are	standing	100	0	-	south		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1796514920	cmd	Ravagger	11	40010	dungeon.are	fighting	100	0	fight	kill	va	You do the best you can!	-	-
+1796514923	cmd	Ravagger	11	40010	dungeon.are	fighting	100	0	fight	kick		Your kick grazes The vampire.	-	-
+1796514926	cmd	Ravagger	11	40010	dungeon.are	fighting	100	0	fight	trip		Your trip misses The vampire.	-	-
+1796514930	cmd	Ravagger	11	40010	dungeon.are	fighting	100	0	fight	kick		Your kick misses The vampire.	-	-
+1796514933	cmd	Ravagger	11	40010	dungeon.are	fighting	100	0	fight	trip		Your trip misses The vampire.	-	-
+1796514933	level	Ravagger	12	40010	dungeon.are	11	12	Monk 	0	25826	505	(violence)
+1796514933	got	Ravagger	12	40010	dungeon.are	39827	Moth-eaten gloves	armor	12	61248	autoloot	corpse of The vampire
+1796514933	coin	Ravagger	12	40010	dungeon.are	+1	loot	autoloot	corpse of The vampire	9445947
+1796514933	coin	Ravagger	12	40010	dungeon.are	+16	loot	(violence)	corpse of The vampire	9445963
+1796514937	cmd	Ravagger	12	40010	dungeon.are	standing	92	0	-	kick		You aren't fighting anyone.	-	-
+1796514937	cmd	Ravagger	12	40010	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-

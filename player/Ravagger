@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796514875
+LogO 1796514933
 Vers 4
 Prom ~
 Race human~
@@ -20,18 +20,18 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 11
-Plyd 24773
+Levl 12
+Plyd 24831
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
-SkillDamage 9 70 11
-MeleeRatio 929 70
+SkillDamage 9 71 11
+MeleeRatio 931 71
 Scro 22
 Room 39800
 Dungeon 9 1796515557 0 0 0
 DRenown 0 0 0 0 0 0 0 0 0 20792 2970 0 7 5 0 4 1 0 6 1 0 1 15 0 -
-HMV  152 152 395 395 160 160
+HMV  152 165 395 447 159 166
 NewGold 44
 NewPlat 9
 NewCopp 346
@@ -79,8 +79,8 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796514875
-Rested 2089 0
+LastOut  1796514933
+Rested 1989 0
 Daily 0 0 0 0 0
 SesLogin 1796512378
 SesDur   468
@@ -90,7 +90,7 @@ SesKill  2
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  25626
+Exp  25826
 Act  65788
 Comm 24608
 Mounted 0
@@ -119,8 +119,8 @@ Color 16 0
 Color 17 10
 Color 18 12
 Pos  8
-Prac 4
-Trai 2
+Prac 8
+Trai 3
 Tutorial 0 1081868
 Alig  96
 Hit   -3
@@ -128,12 +128,12 @@ ACs 82 79 81 93
 Attr 15 13 13 18 21 10
 AMod 2 10 11 0 10 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
-Titl  the Novice of Wind~
+Titl  the Novice of Water~
 Pnts 40
 TSex 1
 LLev 1
-HMVP 148 390 160
-Cond 0 10 9
+HMVP 161 442 166
+Cond 0 48 48
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -404,6 +404,26 @@ ExDe plain sandals common provenance~ Plain sandals, item level 11.
 Quality: common; made for a monk.
 Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-05; serial 1796514698000.
 ~
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #END
