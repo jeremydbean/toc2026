@@ -30426,3 +30426,11 @@
 1796434311	cmd	Astarte	51	40001	dungeon.are	standing	91	0	-	north		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
 1796434314	refused	Astarte	51	40001	dungeon.are	fighting	91	0	fight	bs	dw	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1796434323	coin	Astarte	51	40001	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	1236626892
+1796434326	cmd	Astarte	51	40001	dungeon.are	standing	75	0	-	look		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1796434329	cmd	Astarte	51	40002	dungeon.are	fighting	75	0	fight	flee		A bend of rotting timbers //   Clusters of tiny luminous mushrooms make a field of faint green stars. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1796434331	cmd	Astarte	51	40002	dungeon.are	standing	75	0	-	scan		A Dwarven Miner                    -to the North. // A Dwarven Miner                    -to the North. // A Dwarven Miner                    -to the South.	-	+
+1796434333	cmd	Astarte	51	40001	dungeon.are	standing	75	0	-	north		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1796434333	cmd	Astarte	51	40001	dungeon.are	standing	75	0	-	bs	min	Your backstab >>> ANNIHILATES <<< A Dwarven Miner! [-229] // Your backstab misses A Dwarven Miner. [-0]	-	-
+1796434334	laid	-	0	0	-	871	herb	34	an amaranth plant	20541	emerald.are	scatter
+1796434334	laid	-	0	0	-	872	herb	45	a sarsaparilla vine	20566	emerald.are	scatter
+1796434339	cmd	Astarte	51	40001	dungeon.are	fighting	70	0	fight	kick		Your kick scratches A Dwarven Miner. [-3]	-	-
