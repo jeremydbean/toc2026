@@ -30879,3 +30879,10 @@
 1796514798	cmd	Ravagger	11	40006	dungeon.are	standing	84	0	-	inventory		You are carrying: //      a tattered dungeon map //      a pale healing draught	-	+
 1796514800	cmd	Ravagger	11	40006	dungeon.are	standing	84	0	-	equipment		You are using: // <used as light>     a hooded brass lantern // <worn on finger>    a Fine band	-	+
 1796514808	laid	-	0	0	-	931	herb	37	a sprig of catnip	13011	lakes.are	scatter
+1796514814	cmd	Ravagger	11	40006	dungeon.are	standing	93	0	-	inventory		You are carrying: //      a tattered dungeon map //      a pale healing draught	-	+
+1796514821	cmd	Ravagger	11	40006	dungeon.are	standing	93	0	-	look		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1796514824	cmd	Ravagger	11	40007	dungeon.are	standing	93	0	-	west		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1796514836	coin	Ravagger	11	40007	dungeon.are	+1	loot	autoloot	corpse of the wraith knight	9445919
+1796514836	coin	Ravagger	11	40007	dungeon.are	+12	loot	(violence)	corpse of the wraith knight	9445931
+1796514840	cmd	Ravagger	11	40007	dungeon.are	standing	93	0	-	look		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1796514842	cmd	Ravagger	11	40007	dungeon.are	standing	93	0	-	scan		the centipede                      -to the North. // The vampire                        -to the West.	-	-
