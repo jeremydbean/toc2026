@@ -119,7 +119,7 @@ class WiringTests(unittest.TestCase):
         self.assertIn(line, auto)
         # Under the deploy lock, from the build tree at the live commit
         # (before the fetch moves anything).
-        self.assertLess(auto.index('if ! flock -n 9; then'), auto.index(line))
+        self.assertLess(auto.index('if ! flock -w "${TOC_AUTO_DEPLOY_LOCK_WAIT:-30}" 9; then'), auto.index(line))
         self.assertLess(auto.index(line), auto.index('git -C "$BUILD" fetch --quiet origin main'))
         self.assertTrue(os.access(SYNC, os.X_OK))
 

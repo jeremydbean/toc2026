@@ -344,7 +344,7 @@ class GitRequestTests(unittest.TestCase):
         line = source[trap:source.index("\n", trap)]
         self.assertLess(line.index('rm -f "$DEPLOY_PENDING"'), line.index("exec 8>&- 9>&-"))
         self.assertLess(line.index("exec 8>&- 9>&-"), line.index("hand_over_git_requests"))
-        self.assertGreater(trap, source.index('if ! flock -n 9; then'))
+        self.assertGreater(trap, source.index('if ! flock -w "${TOC_AUTO_DEPLOY_LOCK_WAIT:-30}" 9; then'))
         self.assertLess(trap, source.index('git -C "$BUILD" fetch --quiet origin main'))
         self.assertTrue((ROOT / "ops" / "host-requests.txt").exists())
 

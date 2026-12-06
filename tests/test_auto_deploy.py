@@ -220,6 +220,40 @@ class AutoDeployDecisionTests(AutoDeployHarness):
         self.assertIn("deployed", status)
         self.assertEqual([f"{code} 1"], self.deploys(), "pinned to the commit, rollback on")
 
+    def test_a_state_syncs_moment_on_the_lock_is_waited_out(self) -> None:
+        """The state sync holds the deploy lock shared for a few seconds of
+        most minutes while players are on; a tick that landed on them gave
+        up (twice running after the Dec 6 deploy, holding back the
+        Caddyfile it carried). It waits now; a deploy's long hold still
+        sends it away."""
+        import fcntl
+        import threading
+        code = self.commit("fix the game", {"src/game.c": "int w;\n"})
+        green = self.ci(code, "completed", "success")
+        lock = self.tmp / "lock"
+        lock.write_text("")
+        held = threading.Event()
+
+        def sync() -> None:
+            with open(lock, "a") as f:
+                fcntl.flock(f.fileno(), fcntl.LOCK_SH)
+                held.set()
+                time.sleep(1.5)
+        t = threading.Thread(target=sync)
+        t.start()
+        held.wait(5)
+        self.assertIn("deployed", self.run_script(green, TOC_AUTO_DEPLOY_LOCK_WAIT="10"))
+        t.join()
+        self.assertEqual([f"{code} 1"], self.deploys())
+
+        later = self.commit("fix more", {"src/game.c": "int x;\n"})
+        with open(lock, "a") as f:
+            fcntl.flock(f.fileno(), fcntl.LOCK_EX)          # a deploy by hand
+            self.run_script(self.ci(later, "completed", "success"),
+                            TOC_AUTO_DEPLOY_LOCK_WAIT="1")
+        self.assertIn("a deploy is already running", self.last.stdout)
+        self.assertEqual([f"{code} 1"], self.deploys())
+
     def test_a_state_sync_on_top_does_not_hide_the_code_commits_ci(self) -> None:
         code = self.commit("fix", {"src/game.c": "int c;\n"})
         sync = self.commit("State sync: 1 files [skip ci]", {"player/Zed": "x\n"})

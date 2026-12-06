@@ -478,9 +478,14 @@ status() {
 }
 
 # One deploy at a time. A deploy by hand holds this lock too; if one is
-# running, the next timer tick looks again.
+# running, the next timer tick looks again. Wait a little first: the state
+# sync holds this lock shared for a few seconds of every minute it has a
+# change to push (toc-state-sync, flock -s 8), which while players are on
+# is most minutes, and a tick landing on those seconds gave up -- twice
+# running after the Dec 6 deploy, holding back the Caddyfile it carried
+# (ten ticks lost in three days). A real deploy still holds it longer.
 exec 9>"$LOCK"
-if ! flock -n 9; then
+if ! flock -w "${TOC_AUTO_DEPLOY_LOCK_WAIT:-30}" 9; then
     echo "a deploy is already running"
     exit 0
 fi
