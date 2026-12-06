@@ -9566,7 +9566,7 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 ## Normal dungeon deaths and the warding shrine (Dec 6, 2026)
 - Cause: Normal deaths were all to 2-3 creatures at once. Trash blows were the world's median up to level 20 but about 2x it at 49-55 (the loader raises mob damroll to >= 3/4 level; compare with that, not raw .are dice).
 - Normal only (not hard, tier 0): trash blow capped at `dummy_typical_blow(level)` (dummy.c, median within a level) x `DUNGEON_TRASH_WORLD_BLOW` x dmg_mult in `dungeon_mob_new`.
-- Warding shrine obj 39809 (`OBJ_VNUM_DUNGEON_WARD`, fixture) in each Normal floor's entry: DUNGEON SHRINE = haste+sanc 30 ticks, once per member per floor (`ward[]`); `dungeon_ward_notice` tells arrivals (dungeon_move + move_char).
+- Warding shrine obj 39809 (`OBJ_VNUM_DUNGEON_WARD`, fixture) in each Normal floor's entry: DUNGEON SHRINE = haste+sanc 60 ticks (was 30), once per member per floor (`ward[]`); `dungeon_ward_notice` tells arrivals (dungeon_move + move_char).
 - Solo Normal: no ambushes (`dev_solo_normal`); event groups via `dev_size` with `event.size solo 1 2` (1 before floor 4, max 2 from floor 4); `dungeon_waits_turn` in `multi_hit` makes extra dungeon creatures hold blows on floors 1-3.
 - Staff test runs (`run->test`) are exempt from the solo rules so every event still shows at full size.
 - Don't add fields to main tuning rows casually: they are required, and an old `tuning.live.dat` would then fail to load. `event.*` rows layer per field and are safe.
@@ -9576,3 +9576,9 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - `deploy/windows-vm/Caddyfile` now reaches the host on its own: `toc-caddy-sync` (validate, keep `Caddyfile.previous`, install, `systemctl reload caddy`, put the old one back if the reload fails) runs from `toc-deploy` after a healthy deploy and from `toc-auto-deploy` on every run (build tree at the live commit, under the deploy lock). It does nothing if the file is unchanged or Caddy isn't set up/active (toc-web-proxy not run, or rolled back). It never touches Caddy's certificate storage.
 - Merged with this: `key_type p384` (PR #91) for Chrome's March 2027 change. Existing P-256 leaf certificates switch at Caddy's normal renewal (about 30 days before expiry); don't delete storage or revoke to force it.
 - Tests: tests/test_caddy_sync.py.
+
+## Normal dungeon finishable alone (Dec 6, 2026)
+- No boss had ever been killed. Test-world fights (synthetic level 10/14 monk, a player's toughness, one at a time): trash fine; guardian left a full-hp monk at 1 hp unwarded; the boss (6x hp, 1.5x curve blow, 1/2/3 affixes) killed him warded or not.
+- Normal only (`!run->hard && tier 0`, `dungeon_mob_new`): boss hp x `DUNGEON_NORMAL_BOSS_HP` 0.4 (2.4x a creature, guardian 2x); guardian and boss blow capped at `dummy_typical_blow` x `DUNGEON_NORMAL_BIG_BLOW` 1.15 x dmg_mult (x strong affix); boss affixes 0 below level 20, max 1 from 20 (`DUNGEON_NORMAL_AFFIX_LEVEL`, after `dboss_affix_roll`; staff test runs keep the count); ward 60 ticks.
+- Result: warded level-14 monk beat the boss 5/5 with 47-86 of 150 hp left. Level 51 Normal boss 25,650 -> 10,260 hp, blow 190 -> 67. Hard unchanged.
+- Constants, not tuning rows (`role.*` rows are shared with Hard; new main-row fields break old `tuning.live.dat`). Tests: tests/test_dungeon_ward.py (BossSourceTests, BossLiveTests). Design: wiki/dungeon-design.md 15a.

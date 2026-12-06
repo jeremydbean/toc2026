@@ -59,9 +59,18 @@
 /* Normal's ordinary creatures strike at most this times the world's
    typical blow at their level (dummy_typical_blow; Dec 6, 2026). */
 #define DUNGEON_TRASH_WORLD_BLOW    1.0
-/* The warding shrine's haste and sanctuary last this many ticks (minutes;
-   Dec 6, 2026). */
-#define DUNGEON_WARD_TICKS          30
+/* Normal's guardians and bosses strike at most this times the world's
+   typical blow, and a Normal boss has this share of the tuning's hit
+   points (Dec 6, 2026: no boss had ever been killed; see dungeon_mob_new). */
+#define DUNGEON_NORMAL_BIG_BLOW     1.15
+#define DUNGEON_NORMAL_BOSS_HP      0.4
+/* A Normal boss has no affix below this level and one at most from it
+   (Hard and Nightmare keep boss.affixes; Dec 6, 2026). */
+#define DUNGEON_NORMAL_AFFIX_LEVEL  20
+/* The warding shrine's haste and sanctuary last this many ticks (minutes):
+   an hour, so it still holds at the floor's guardian (Dec 6, 2026: half an
+   hour ran out before most floors' end). */
+#define DUNGEON_WARD_TICKS          60
 /* Normal, a member alone: from this floor two creatures may strike them at
    once; above it one at a time (dungeon_waits_turn; Dec 6, 2026). The
    events' groups follow the same floor (dungeon_events.c DEV_SOLO_PAIR_FLOOR). */
@@ -1507,6 +1516,7 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
     MOB_INDEX_DATA *tmpl = get_mob_index( vnum );
     CHAR_DATA *mob;
     double hp, blow, scale, hp_mult, dmg_mult;
+    bool normal;
     char buf[MAX_STRING_LENGTH];
     int i, n;
 
@@ -1586,6 +1596,16 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
     dscale_enemy( tu, role, party, gear, run->hard, &hp_mult, &dmg_mult );
     dungeon_tier_scale( run->id, &hp_mult, &dmg_mult );     /* nightmare tiers, capped */
     scale = role == DROLE_BOSS ? tu->hp_boss : role == DROLE_MINI ? tu->hp_mini : tu->hp_trash;
+    normal = !run->hard && dungeon_run_tier( run->id ) == 0;
+    /* A Normal boss: a little more than a guardian's hit points (2.4
+       times a world creature's where the guardian has 2), not 6. Nobody
+       had ever killed one: in the test world a level 14 monk with a
+       player's damage, warded, had a 1,224 hit point boss striking 31 at
+       a third of its life when he fell; a level 10, 882 at a fifth
+       (owner, Dec 6, 2026: "make sure the entry level normal dungeon is
+       completable by the players who have tried thusfar"). */
+    if ( role == DROLE_BOSS && normal )
+        scale *= DUNGEON_NORMAL_BOSS_HP;
     hp = (double) dummy_typical_hp( level ) * scale * hp_mult;
     if ( role == DROLE_ADD )
         hp *= tu->affix_summon_hp;
@@ -1604,10 +1624,23 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
        three times as hard as anything a player had met at that level,
        and every death since the curve took hold (Dec 3) was to two or
        three at once. Hard and Nightmare keep the curve. */
-    if ( role == DROLE_TRASH && !run->hard && dungeon_run_tier( run->id ) == 0 )
+    if ( role == DROLE_TRASH && normal )
     {
         double world = (double) dummy_typical_blow( level ) * DUNGEON_TRASH_WORLD_BLOW * dmg_mult;
 
+        if ( blow > world )
+            blow = world;
+    }
+    /* Its guardians and boss 1.15 times that, no more (the curve had a
+       level 51 guardian striking three times the world's blow, 165 to 55;
+       warded, the level 14 monk above then won five boss fights in five
+       with a third to a half of his life left). */
+    else if ( ( role == DROLE_MINI || role == DROLE_BOSS ) && normal )
+    {
+        double world = (double) dummy_typical_blow( level ) * DUNGEON_NORMAL_BIG_BLOW * dmg_mult;
+
+        if ( role == DROLE_BOSS && dungeon_has_affix( run, DAFFIX_STRONG ) )
+            world *= tu->affix_strong_dmg;
         if ( blow > world )
             blow = world;
     }
@@ -1956,6 +1989,10 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         /* The boss's affixes, from the seed (dboss_affix_roll; phase 2a):
            one below level 20, two from 20, three from 40, by default. */
         run->naffix = dboss_affix_roll( tu, run->seed, foe, run->affix );
+        /* Normal: none below level 20, one from it (Dec 6, 2026). Staff
+           test runs keep the tuning's count, as the events' do. */
+        if ( !run->hard && !run->test && dungeon_run_tier( run->id ) == 0 )
+            run->naffix = foe < DUNGEON_NORMAL_AFFIX_LEVEL ? 0 : UMIN( run->naffix, 1 );
         if ( dungeon_mob_new( run, f, DROLE_BOSS, foe, look, fl->room[fl->layout.stairs],
                               party, gear ) == NULL )
             fl->boss_dead = true;
@@ -4302,7 +4339,7 @@ static void dungeon_ward( CHAR_DATA *ch, DUNGEON_RUN *run, DUNGEON_MEMBER *m, OB
     haste = dungeon_ward_cast( ch, "haste", AFF_HASTE );
     sanc = dungeon_ward_cast( ch, "sanctuary", AFF_SANCTUARY );
     m->ward[f] = true;
-    send_to_char( "{07The ward will hold for half an hour.  Go carefully.{00\n\r", ch );
+    send_to_char( "{07The ward will hold for an hour.  Go carefully.{00\n\r", ch );
     snprintf( fields, sizeof(fields), "member=%d floor=%d haste=%d sanctuary=%d", m->serial,
               dungeon_floor_number( run, f ), haste ? 1 : 0, sanc ? 1 : 0 );
     dungeon_log_event( run->id, "ward", fields );

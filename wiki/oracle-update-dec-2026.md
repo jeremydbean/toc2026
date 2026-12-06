@@ -846,8 +846,12 @@ Each floor rolls its own encounters when it is made (HELP DUNGEON EVENTS).
   at most two on it. Ordinary creatures there hit no harder than the
   world's of their level.
 - A warding shrine stands where you come in on every Normal floor (since
-  Dec 6): DUNGEON SHRINE there gives haste and sanctuary for half an hour,
+  Dec 6): DUNGEON SHRINE there gives haste and sanctuary for an hour,
   once a floor for each player.
+- A Normal run can be finished alone (Dec 6): its boss has 0.4 of the hit
+  points it had, its guardians and boss strike at most 1.15 times the
+  world's typical blow, and its boss has no affix below level 20 and one
+  at most from it. Hard and Nightmare are unchanged.
 - Event creatures share the floor's experience like any creature: they add
   finds and fights, not experience.
 - Achievements: Feeling Blue (be there when a champion pack's last falls),

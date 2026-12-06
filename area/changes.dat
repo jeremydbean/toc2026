@@ -5,6 +5,14 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261206boss 2026-12-06
+A Normal dungeon can now be finished alone.  Its boss has well under half
+the hit points it had, and its guardians and boss hit only a little
+harder than the world's creatures of their level.  Bosses in a Normal run
+have no special power below level 20 and one at most above it.  The
+warding shrine now lasts an hour, long enough for a floor's guardian.
+Hard mode and the Nightmare tiers are unchanged.
+
 @ 20261206ward 2026-12-06
 Normal dungeons are kinder to players alone.  A warding shrine by the way
 in on every floor gives haste and sanctuary (DUNGEON SHRINE, once a

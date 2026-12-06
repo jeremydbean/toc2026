@@ -17,11 +17,23 @@ see it."
   strike at most the world's typical blow at their level
   (dummy_typical_blow: the median of the dice and bonus of every mobile
   within a level), times the party and gear multiplier. Hard, Nightmare,
-  guardians and bosses keep the curve.
+  guardians and bosses keep the curve (but see below).
 - A warding shrine stands in each Normal floor's entry: DUNGEON SHRINE
-  gives haste and sanctuary for 30 ticks, once a floor for each member,
+  gives haste and sanctuary for an hour (60 ticks; it was 30, and ran out
+  before most floors' guardian), once a floor for each member,
   and a bright line says so to every member who arrives there without it.
   Hard and Nightmare floors have none.
+
+Then (owner, same day: "we just need ot make sure the entry level normal
+dungeon is completable by the players who have tried thusfar"): no boss had
+ever been killed. In the test world a warded level 14 monk with a player's
+damage fell to a 1,224 hit point boss striking 31 at a third of its life.
+A Normal boss now has 0.4 of the tuning's hit points (2.4 times a world
+creature's; the guardian has 2), its guardians and boss strike at most
+1.15 times the world's typical blow, and its boss has no affix below
+level 20 and one at most from it. Warded, that monk then won five fights
+in five with a third to a half of his life left. Hard and Nightmare keep
+all of it.
 
 Live tests boot a disposable world on a frozen test clock with synthetic Z
 characters.
@@ -75,8 +87,8 @@ def trash_blows(mud, staff) -> list[tuple[int, int]]:
 class SourceTests(unittest.TestCase):
     def test_normal_trash_is_held_to_the_worlds_blow(self) -> None:
         made = body(src("dungeon.c"), "static CHAR_DATA *dungeon_mob_new(")
-        self.assertIn("role == DROLE_TRASH && !run->hard && dungeon_run_tier( run->id ) == 0",
-                      made)
+        self.assertIn("role == DROLE_TRASH && normal", made)
+        self.assertIn("normal = !run->hard && dungeon_run_tier( run->id ) == 0;", made)
         self.assertIn("dummy_typical_blow( level ) * DUNGEON_TRASH_WORLD_BLOW * dmg_mult", made)
         # Capped before the dice and damroll are set from it.
         self.assertLess(made.index("dummy_typical_blow"), made.index("mob->damroll ="))
@@ -168,6 +180,70 @@ class BlowLiveTests(unittest.TestCase):
             self.assertEqual(dmg, curve[level], normal)
 
 
+class BossSourceTests(unittest.TestCase):
+    def test_normal_bosses_and_guardians_are_eased(self) -> None:
+        dungeon = src("dungeon.c")
+        self.assertIn("#define DUNGEON_NORMAL_BIG_BLOW     1.15", dungeon)
+        self.assertIn("#define DUNGEON_NORMAL_BOSS_HP      0.4", dungeon)
+        self.assertIn("#define DUNGEON_WARD_TICKS          60", dungeon)
+        made = body(dungeon, "static CHAR_DATA *dungeon_mob_new(")
+        self.assertIn("normal = !run->hard && dungeon_run_tier( run->id ) == 0;", made)
+        self.assertIn("if ( role == DROLE_BOSS && normal )\n        scale *= DUNGEON_NORMAL_BOSS_HP;", made)
+        self.assertIn("( role == DROLE_MINI || role == DROLE_BOSS ) && normal", made)
+        self.assertLess(made.index("DUNGEON_NORMAL_BIG_BLOW"), made.index("mob->damroll ="))
+        self.assertIn("run->naffix = foe < DUNGEON_NORMAL_AFFIX_LEVEL ? 0 : UMIN( run->naffix, 1 );",
+                      dungeon)
+
+
+@unittest.skipIf(SKIP, SKIP)
+class BossLiveTests(unittest.TestCase):
+    """A one-floor run at level 51 (its boss made with the first floor)."""
+
+    def _big(self, level: int, hard: bool) -> dict[str, dict[str, str]]:
+        with LiveMud(clock="freeze", extra_env=ENV) as mud:
+            make(mud, "Zwardstaff", Levl=70, Room=HALL)
+            make(mud, "Zwardmort", Levl=level, Room=HALL, Wimpy=0, Dungeon="0 0 0 0 1500")
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort:
+                login(staff, "Zwardstaff", PW)
+                login(mort, "Zwardmort", PW)
+                for c in (staff, mort):
+                    c.sync("scroll 0")
+                staff.must("dungeon on", "OPEN")
+                staff.must("dungeon tune set timers start_cooldown 0", "Tuning now")
+                staff.must("dungeon tune set floors normal 1", "Tuning now")
+                staff.must("dungeon tune set floors hard 1", "Tuning now")
+                mort.must("dungeon start hard" if hard else "dungeon start", "Mind the stairs")
+                advance(staff, ticks=1)
+                found: dict[str, dict[str, str]] = {}
+                for path in sorted((mud.root / "log" / "dungeons").rglob("*.tsv")):
+                    for line in path.read_text(encoding="latin-1").splitlines():
+                        m = re.search(r"\tmob\t.*role=(mini|boss) (.*)", line)
+                        if m:
+                            found[m.group(1)] = dict(kv.split("=", 1) for kv in m.group(2).split())
+                self.assertEqual(set(found), {"mini", "boss"}, found)
+                return found
+
+    def test_a_normal_boss_can_be_beaten_and_hard_keeps_its_own(self) -> None:
+        normal = self._big(51, hard=False)
+        hard = self._big(51, hard=True)
+        # Hard: 6 times a creature's hit points (times 1.4), the curve's
+        # blow, three affixes from level 40.
+        self.assertGreaterEqual(int(hard["boss"]["dmg"]), 150, hard)
+        self.assertEqual(len(hard["boss"]["affixes"].split(",")), 3, hard)
+        # Normal: 2.4 times (the guardian's 2), the world's blow and a
+        # little, one affix at most.
+        boss, mini = normal["boss"], normal["mini"]
+        self.assertAlmostEqual(int(boss["hp"]) / int(mini["hp"]), 1.2, delta=0.02)
+        self.assertLess(int(boss["hp"]) * 3, int(hard["boss"]["hp"]), (normal, hard))
+        self.assertLessEqual(int(boss["dmg"]), 70, normal)
+        self.assertLessEqual(int(mini["dmg"]), 70, normal)
+        self.assertNotIn(",", boss["affixes"], normal)
+
+    def test_no_affix_below_level_twenty(self) -> None:
+        normal = self._big(14, hard=False)
+        self.assertEqual(normal["boss"]["affixes"], "-", normal)
+
+
 @unittest.skipIf(SKIP, SKIP)
 class WardLiveTests(unittest.TestCase):
     def test_haste_and_sanctuary_once_a_floor_and_told_on_arrival(self) -> None:
@@ -191,12 +267,12 @@ class WardLiveTests(unittest.TestCase):
                 self.assertIn("A warding shrine burns white by the stair: DUNGEON SHRINE for "
                               "haste and sanctuary.", look)
 
-                mort.must("dungeon shrine", "The ward will hold for half an hour")
+                mort.must("dungeon shrine", "The ward will hold for an hour")
                 affects = mort.must("affects", "")
                 self.assertIn("haste", affects.lower())
                 self.assertIn("sanctuary", affects.lower())
                 durations = [int(n) for n in re.findall(r"for\s+(\d+)\s+hours?", affects)]
-                self.assertTrue(durations and max(durations) >= 29, affects)
+                self.assertTrue(durations and max(durations) >= 59, affects)
                 mort.must("dungeon shrine", "once on this floor already")
 
                 # Taken: no more notice in that room.

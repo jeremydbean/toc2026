@@ -53,8 +53,9 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     water (DRINK SPRING, or FILL a waterskin), and a wicker basket holds
     bread: one loaf is a full meal.
   - In a Normal run, a warding shrine stands where you come in on every
-    floor: DUNGEON SHRINE there gives you haste and sanctuary for half an
-    hour, once a floor for each of you.  Take it before you go on.
+    floor: DUNGEON SHRINE there gives you haste and sanctuary for an
+    hour, once a floor for each of you.  Take it before you go on: it
+    holds through the floor's guardian.
   - In a Normal run alone, the creatures of floors 1 to 3 fight you one
     at a time: any other waits its turn until the one you are fighting
     falls.  From floor 4, two may come at you at once.  Hard mode and the
@@ -94,10 +95,13 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
       jungle    a jungle temple and the serpent cult that keeps it
       bandit    a robbers' fortress in the hills
       void      a place under the world where the stars went out
-    Every boss has an affix or more (more from levels 20 and 40), named as
-    you reach its floor: Extra Strong, Stoneskin, Fire Enchanted,
-    Vampiric, Summoner or Frenzied.  A bigger party meets tougher
-    creatures, and more of them.
+    A boss may have an affix, named as you reach its floor: Extra Strong,
+    Stoneskin, Fire Enchanted, Vampiric, Summoner or Frenzied.  In a
+    Normal run it has none below level 20 and one at most from it, and
+    its guardians and boss are meant to be beaten by one of you, warded;
+    in Hard mode and the Nightmare tiers every boss has one or more (more
+    from levels 20 and 40) and hits far harder.  A bigger party meets
+    tougher creatures, and more of them.
   - Now and then a floor holds a named unique, a creature of the theme
     with a name of its own and a trick of its own (a spell, a blast, a
     drain or a frenzy), announced as you reach the floor.  It is as tough
@@ -933,7 +937,7 @@ E
 shrine warding ward white stone~
 A pillar of white stone, warm to the touch, set by the stair where every
 delver passes.  Whoever lays a hand on it (DUNGEON SHRINE) is quickened and
-shielded by its light, haste and sanctuary for half an hour: once on each
+shielded by its light, haste and sanctuary for an hour: once on each
 floor, for each of you.
 ~
 #39820

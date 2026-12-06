@@ -734,7 +734,7 @@ about 2x at 49-55.
   refuse to load.
 - A warding shrine (obj 39809, `OBJ_VNUM_DUNGEON_WARD`, a fixture) stands
   in each floor's entry room (not the vault level). DUNGEON SHRINE there:
-  haste and sanctuary for `DUNGEON_WARD_TICKS` (30) ticks, once a floor
+  haste and sanctuary for `DUNGEON_WARD_TICKS` (60; first 30) ticks, once a floor
   for each member (`DUNGEON_MEMBER.ward[]`), lengthening a shorter one;
   it does not count as using a shrine for the no-shrine achievement. Each
   member arriving where one stands that has not warded them on that floor
@@ -756,3 +756,46 @@ about 2x at 49-55.
   sizes, ambushes and blows-at-once, so staff can still see every event.
 - Still tuning version 17: `solo` is a new field in an `event.*` row,
   which is laid over its default field by field.
+
+### 15a. A Normal run can be finished alone (Dec 6, 2026)
+
+No boss had ever been killed, and nobody had finished a run. The owner:
+"we just need ot make sure the entry level normal dungeon is completable by
+the players who have tried thusfar" (a monk who played it at levels 10 to
+14 and a level 51 thief; Hard and Nightmare stay as they are).
+
+Measured in the test world: a synthetic monk with a player's toughness and
+roughly a player's damage, Hermie off, fighting one at a time.
+
+- Ordinary creatures were fine one at a time: about 28 hit points of 150 a
+  fight at level 14, about 16 warded. Both monk deaths had been to two or
+  three at once, which section 15 ended.
+- The floor guardian (2x a creature's hit points, 1.3x the curve's blow)
+  left a full-health level 10 or 14 monk at 1 hit point unwarded; warded,
+  with a third to two thirds left. Half an hour of ward ran out before
+  most floors' guardian (floors took 16 to 49 minutes).
+- The boss (6x hit points, 1.5x the curve's blow, one affix below level
+  20, two from 20, three from 40) killed the monk every time, warded or
+  not: at level 14 a 1,224 hit point boss striking 31 was at two thirds
+  of its life when he fell.
+
+So, Normal only (`!run->hard && dungeon_run_tier == 0`, in
+`dungeon_mob_new`):
+
+- A boss has `DUNGEON_NORMAL_BOSS_HP` (0.4) of `role.hp boss`: 2.4x a
+  creature's hit points, the guardian 2.
+- Guardians and bosses strike at most `dummy_typical_blow(level)` x
+  `DUNGEON_NORMAL_BIG_BLOW` (1.15) x dmg_mult (x Extra Strong's for a
+  boss). At level 51: a guardian's blow 165 -> 67, the boss's 190 -> 67,
+  its hit points 25,650 -> 10,260.
+- A boss has no affix below `DUNGEON_NORMAL_AFFIX_LEVEL` (20) and one at
+  most from it (truncated after `dboss_affix_roll`, so no other draw
+  moves). Staff test runs keep `boss.affixes`, as they keep the events.
+- The ward lasts 60 ticks (an hour).
+
+Warded, the level 14 monk then beat the boss five fights in five with 47
+to 86 of 150 left; at level 10, 81 to 87 of 110; at level 12, 28 of 130.
+Unwarded the boss still beats a player with little gear, which is what the
+ward and Hermie are for. Constants, not tuning rows: `role.hp` and
+`role.dmg` are shared with Hard, and a new field in a main row would break
+an older `tuning.live.dat`.
