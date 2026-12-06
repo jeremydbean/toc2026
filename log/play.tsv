@@ -31218,3 +31218,10 @@
 1796517117	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	trip		But you aren't fighting anyone!	-	-
 1796517118	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	look		A dripping catacomb //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
 1796517120	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	compare	gl	A) Rusted gloves [Junk], item level 13 // B) comfortable leather gloves, item level 8 (worn) //                        A            B	-	+
+1796517126	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	look	in cof	You do not see that here.	-	-
+1796517142	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	drop	gl	You drop Rusted gloves.	-	-
+1796517143	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	look		A dripping catacomb //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1796517146	state	Ravagger	13	40036	dungeon.are	lvl=13 hp=73/178 mana=494/494 mv=172/172 align=96 exp=29146 coin=9701451 bank=0 qp=109 prac=12 train=4 stash=0/50 remorts=0
+1796517146	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	score		| Name:     Ravagger | Level:          13 | Class:      Monk | // | Played:    7 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796517148	laid	-	0	0	-	1035	herb	49	a pomegranate	3627	dkforest.are	scatter
+1796517148	laid	-	0	0	-	1036	herb	51	a piece of kelp	3630	dkforest.are	scatter
