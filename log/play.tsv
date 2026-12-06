@@ -31727,3 +31727,21 @@
 1796519938	cmd	Ravagger	14	40002	dungeon.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
 1796519939	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	look		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
 1796519941	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796519946	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	drink	sp	You take a sip from a clear spring, but your thirst is already quenched.	-	-
+1796519949	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	drink	sp	You take a sip from a clear spring, but your thirst is already quenched.	-	-
+1796519955	got	Ravagger	14	40002	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796519955	got	Ravagger	14	40002	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796519955	got	Ravagger	14	40002	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796519955	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	get	all bask	You get a loaf of hearth bread from a wicker basket. // You get a loaf of hearth bread from a wicker basket. // You get a loaf of hearth bread from a wicker basket.	-	-
+1796519959	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	eat	bre	You are too full to eat more.	-	-
+1796519961	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	look		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
+1796519963	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796519964	cmd	Ravagger	14	40018	dungeon.are	standing	100	0	-	south		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
+1796519968	cmd	Ravagger	14	40002	dungeon.are	standing	97	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison misses you. // A Healing Room	-	+
+1796519969	cmd	Ravagger	14	40002	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1796519973	state	Ravagger	14	40002	dungeon.are	lvl=14 hp=182/186 mana=544/544 mv=176/178 align=96 exp=30581 coin=9701757 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796519973	cmd	Ravagger	14	40002	dungeon.are	sleeping	97	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    8 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796519973	state	Ravagger	14	40002	dungeon.are	lvl=14 hp=182/186 mana=544/544 mv=176/178 align=96 exp=30581 coin=9701757 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796519973	cmd	Ravagger	14	40002	dungeon.are	sleeping	97	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    8 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796519975	laid	-	0	0	-	1146	herb	53	a huckleberry	8919	grove.are	scatter
+1796519975	laid	-	0	0	-	1147	herb	37	a sprig of catnip	8951	grove.are	scatter
