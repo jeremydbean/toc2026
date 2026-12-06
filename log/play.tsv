@@ -30998,3 +30998,10 @@
 1796515164	cmd	Ravagger	12	40017	dungeon.are	standing	75	0	-	unlock	s	You lack the key: it takes a tarnished vault key to unlock it.	-	-
 1796515165	laid	-	0	0	-	962	herb	34	an amaranth plant	4629	dresden.are	scatter
 1796515165	laid	-	0	0	-	963	component	56	a dragons claw	8843	kerofk.are	scatter
+1796515178	cmd	Ravagger	12	40017	dungeon.are	standing	83	0	-	compare	gl	A) Moth-eaten gloves [Junk], item level 12 // B) comfortable leather gloves, item level 8 (worn) //                        A            B	-	+
+1796515184	cmd	Ravagger	12	40017	dungeon.are	standing	83	0	-	drop	gl	You drop Moth-eaten gloves.	-	-
+1796515187	coin	Ravagger	12	40017	dungeon.are	+24	loot	sacrifice	-	9446131
+1796515187	cmd	Ravagger	12	40017	dungeon.are	standing	83	0	-	sacrifice	gl	The Gods give you 24 copper coins for your sacrifice.	-	-
+1796515196	cmd	Ravagger	12	40017	dungeon.are	standing	83	0	-	look		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1796515199	cmd	Ravagger	12	40018	dungeon.are	standing	83	0	-	west		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1796515205	cmd	Ravagger	12	40018	dungeon.are	standing	83	0	-	open	ch	Ok.	-	-
