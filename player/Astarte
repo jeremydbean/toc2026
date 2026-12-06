@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796581082
+LogO 1796581127
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 675796
+Plyd 675841
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 303 57 51
-MeleeRatio 1271 57
+SkillDamage 305 58 51
+MeleeRatio 1291 58
 Scro 22
 Room 39800
 Dungeon 12 1796581835 20791 50 0
-DRenown 8 8 0 20791 4 0 0 0 0 20793 2970 0 1 6 0 2 30 2 4 1 0 1 20 2 -
-HMV  1915 2068 567 567 910 910
+DRenown 8 8 0 20791 4 0 0 0 0 20793 2970 0 1 6 0 2 30 3 4 1 0 1 20 2 -
+HMV  1926 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 204
+NewCopp 205
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 90
+AchKills 91
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -116,8 +116,8 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796581082
-Rested 3711 0
+LastOut  1796581127
+Rested 3597 0
 Daily 0 0 0 0 0
 SesLogin 1796466863
 SesDur   3161
@@ -129,7 +129,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 190
 QuestStrk 2
-Exp  120772
+Exp  121000
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -235,8 +235,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  48  52   0   0        128          0
-AffD 'haste'  49  52   4   2    2097152          0
+AffD 'sanctuary'  48  51   0   0        128          0
+AffD 'haste'  49  51   4   2    2097152          0
 End
 
 #O
@@ -1286,6 +1286,24 @@ Affect -1 51 -1 2 2 0 0
 ExDe champions dirk fox magic provenance~ a Champion's dirk of the Fox, item level 51.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796580862000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name battleworn gauntlets junk~
+ShD  Battleworn gauntlets~
+Desc Battleworn gauntlets lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581118000.
 ~
 End
 

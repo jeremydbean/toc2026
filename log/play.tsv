@@ -32293,3 +32293,11 @@
 1796581071	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	eat	brea	You eat a loaf of hearth bread.	-	-
 1796581072	cmd	Astarte	51	40004	dungeon.are	standing	92	0	-	south		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.  Old pressure	-	+
 1796581074	cmd	Astarte	51	40004	dungeon.are	standing	92	0	-	bs	so	Your backstab <<< ERADICATES >>> the lost soul! [-197] // Your backstab does UNSPEAKABLE things to the lost soul! [-294] // Your backstab grazes the lost soul. [-6]	-	-
+1796581118	got	Astarte	51	40004	dungeon.are	39827	Battleworn gauntlets	armor	51	13790502	autoloot	corpse of the lost soul
+1796581118	coin	Astarte	51	40004	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1246626905
+1796581125	cmd	Astarte	51	40004	dungeon.are	standing	92	0	-	compare	gau	A) Battleworn gauntlets -- Junk, item level 51 // B) nothing -- the slot is empty //                        A            B	-	+
+1796581127	laid	-	0	0	-	883	herb	35	a sprig of angelica	29101	korzath1.are	scatter
+1796581127	laid	-	0	0	-	884	herb	50	a head of cabbage	29061	korzath1.are	scatter
+1796581129	cmd	Astarte	51	40004	dungeon.are	standing	93	0	-	south		Alas, you cannot go that way.	-	-
+1796581130	cmd	Astarte	51	40004	dungeon.are	standing	93	0	-	scan		the Death knight                   -to the far West.	-	-
+1796581131	cmd	Astarte	51	40005	dungeon.are	standing	93	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A sunken mourning chapel	-	+
