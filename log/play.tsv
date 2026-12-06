@@ -33113,3 +33113,6 @@
 1796596357	cmd	Astarte	52	40065	dungeon.are	standing	98	0	-	north		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
 1796596358	cmd	Astarte	52	40066	dungeon.are	standing	98	0	-	west		A cramped side passage //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
 1796596359	cmd	Astarte	52	40066	dungeon.are	standing	98	0	-	kill	foe	Your stab grazes a Giant. [-7] // A Giant parries your attack. // Your stab DISMEMBERS a Giant! [-47]	-	+
+1796596429	skill	Astarte	52	40066	dungeon.are	shield block	61	62	success	(violence)
+1796596438	coin	Astarte	52	40066	dungeon.are	+2	loot	autoloot	corpse of a Giant	1246627052
+1796596439	cmd	Astarte	52	40067	dungeon.are	standing	100	0	-	west		A cave of dripping stone //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
