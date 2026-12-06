@@ -31586,3 +31586,20 @@
 1796519146	laid	-	0	0	-	1112	herb	48	an alfalfa sprout	7838	valley.are	scatter
 1796519146	laid	-	0	0	-	1113	herb	36	a belladonna plant	7821	valley.are	scatter
 1796519146	laid	-	0	0	-	1114	component	71	a goblin's finger	1483	htower.are	scatter
+1796519184	cmd	Ravagger	14	4807	dresden.are	standing	100	0	-	look		The Training room //   The sounds of strenuous exercise come from a man at the center of this // room. Target dummies line the area, some with broken parts others shattered	-	+
+1796519186	cmd	Ravagger	14	4804	dresden.are	standing	100	0	-	east		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
+1796519192	cmd	Ravagger	14	4804	dresden.are	standing	100	0	-	look	in pit	The donation pit contains: //      Nothing.	-	-
+1796519195	cmd	Ravagger	14	4804	dresden.are	standing	100	0	-	equipment		You are using: // <used as light>     a hooded brass lantern // <worn on finger>    [Magic] a ring	-	+
+1796519198	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796519204	state	Ravagger	14	4207	dresden.are	lvl=14 hp=186/186 mana=544/544 mv=86/178 align=96 exp=30261 coin=9701672 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796519204	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    8 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796519209	cmd	Ravagger	14	4202	dresden.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796519212	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796519212	cmd	Ravagger	14	4204	dresden.are	standing	100	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796519213	laid	-	0	0	-	1115	herb	41	a sprig of mistletoe	4104	moria.are	scatter
+1796519214	cmd	Ravagger	14	4211	dresden.are	standing	100	0	-	north		Entrance to the inner Sanctum. //   This door is guarded by a very large warrior dressed in white robes and // wielding a two-handed sword.	-	+
+1796519215	cmd	Ravagger	14	4204	dresden.are	standing	100	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796519216	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	south		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796519217	cmd	Ravagger	14	4202	dresden.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796519217	cmd	Ravagger	14	4201	dresden.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1796519218	cmd	Ravagger	14	2427	dresden.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
