@@ -33138,3 +33138,17 @@
 1796596934	cmd	Astarte	52	40069	dungeon.are	standing	87	0	-	wear	dagger	You do not have that item.	-	-
 1796596978	cmd	Astarte	52	40069	dungeon.are	standing	88	0	-	inventory		You are carrying: // ( 6) a draught of deep healing //      Sound gloves	-	+
 1796596984	cmd	Astarte	52	40069	dungeon.are	standing	88	0	-	look	in met	A metallic pack contains: //      a pegleg //      a rib bone belt	-	+
+1796596986	cmd	Astarte	52	40069	dungeon.are	standing	88	0	-	get	all met	Pegleg: you can't carry that many items. // Belt: you can't carry that many items. // Crystal: you can't carry that many items.	-	+
+1796596989	cmd	Astarte	52	40069	dungeon.are	standing	88	0	-	look		A shaft going down //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.  A black shaft drops away	-	+
+1796596991	refused	Astarte	52	40069	dungeon.are	standing	88	1	-	(unknown)		Huh? Did you mean DUNGEON?	refusal:unknown-command	-
+1796596992	cmd	Astarte	52	40069	dungeon.are	standing	88	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (21/21 cleared), 31 min left. // The stair down is right here: go DOWN. // This run: +0.5 levels (cap 5), 7827 experience, 150 quest points.	-	+
+1796596998	cmd	Astarte	52	40069	dungeon.are	standing	88	0	-	look		A shaft going down //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.  A black shaft drops away	-	+
+1796596999	cmd	Astarte	52	40090	dungeon.are	standing	88	0	-	down		Found for you: Sound vambraces. // Not an upgrade: -3% toughness over bronze arm plates. // Grath the Bone-Gnawer waits on this floor: Vampiric.	-	+
+1796596999	cmd	Astarte	52	40091	dungeon.are	standing	88	0	-	east		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597000	cmd	Astarte	52	40091	dungeon.are	standing	88	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
+1796597007	cmd	Astarte	52	40091	dungeon.are	fighting	87	0	fight	peace		All is peaceful.	-	-
+1796597012	cmd	Astarte	52	40090	dungeon.are	standing	87	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.  The way you came in is a slope of	-	+
+1796597015	cmd	Astarte	52	39800	dungeon.are	standing	87	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1796597022	cmd	Astarte	52	39800	dungeon.are	standing	87	0	-	look	holl	A spare, grey man in a long coat of faded green, with a ring of old iron // keys at his belt and a lantern that never seems to need oil.  He has // watched more people go down those stairs than he will say, and he counts	-	+
+1796597024	laid	-	0	0	-	1153	herb	35	a sprig of angelica	15050	campus.are	scatter
+1796597028	cmd	Astarte	52	39800	dungeon.are	standing	88	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
