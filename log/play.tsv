@@ -32398,3 +32398,13 @@
 1796581767	cmd	Astarte	51	40022	dungeon.are	standing	99	0	-	bs	mu	Your backstab === OBLITERATES === An ominous mummy! [-127] // Your backstab <<< ERADICATES >>> An ominous mummy! [-178] // Your backstab === OBLITERATES === An ominous mummy! [-123]	-	-
 1796581773	cmd	Astarte	51	40022	dungeon.are	fighting	99	0	fight	look	book	A ledger, mostly coin counts.  The last entry is written in a shaking // hand: //   "Saw the little thief again, the one with the sack.  It had my brother's	-	+
 1796581793	laid	-	0	0	-	920	component	64	a manticore's spine	7201	sewer.are	scatter
+1796581811	achieved	Astarte	51	40022	dungeon.are	hundred-kills	10	490	(violence)
+1796581811	coin	Astarte	51	40022	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	1246626914
+1796581815	cmd	Astarte	51	40022	dungeon.are	standing	100	0	-	look		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1796581817	cmd	Astarte	51	40021	dungeon.are	standing	100	0	-	north		A row of empty niches //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1796581818	cmd	Astarte	51	40021	dungeon.are	standing	100	0	-	south		A Skeletal Warrior lunges into your path before you can get away! // You parry A Skeletal Warrior's attack.	-	-
+1796581819	refused	Astarte	51	40021	dungeon.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796581822	cmd	Astarte	51	40022	dungeon.are	fighting	100	0	fight	flee		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1796581823	cmd	Astarte	51	40022	dungeon.are	standing	100	0	-	scan		A Skeletal Warrior                 -to the North. // a lacedon                          -to the South. // a lacedon                          -to the far South.	-	-
+1796581827	cmd	Astarte	51	40021	dungeon.are	standing	100	0	-	north		A row of empty niches //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1796581828	cmd	Astarte	51	40021	dungeon.are	standing	100	0	-	north		A Skeletal Warrior lunges into your path before you can get away! // You dodge A Skeletal Warrior's attack.	-	-
