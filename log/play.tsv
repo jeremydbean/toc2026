@@ -31500,3 +31500,5 @@
 1796518662	cmd	Ravagger	14	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
 1796518668	cmd	Ravagger	14	2404	dresden.are	standing	100	0	-	south		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1796518684	cmd	Ravagger	14	2404	dresden.are	standing	100	0	-	read	pam	A folded pamphlet, stamped with the Dungeon Warden's seal, reads: //   THE DUNGEONS BENEATH THE HALL OF HEROES //   From the centre of Oak Tree Square go DOWN, then EAST, to the hall	-	+
+1796518701	laid	-	0	0	-	1098	component	85	a vial of crushed tarrasque scale	13224	solace.are	scatter
+1796518705	refused	Ravagger	14	2404	dresden.are	standing	100	0	-	(unknown)		Huh? Did you mean HELP?	refusal:unknown-command	-
