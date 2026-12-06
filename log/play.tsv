@@ -32613,3 +32613,6 @@
 1796584547	laid	-	0	0	-	1020	component	80	a glass encased wing of a fairy	5348	mirror.are	scatter
 1796584590	laid	-	0	0	-	1021	herb	34	an amaranth plant	7823	valley.are	scatter
 1796584622	cmd	Astarte	51	40035	dungeon.are	standing	100	0	-	look		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1796584625	cmd	Astarte	51	40036	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.	-	+
+1796584628	refused	Astarte	51	40036	dungeon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796584632	laid	-	0	0	-	1023	herb	50	a head of cabbage	16034	pirate.are	scatter
