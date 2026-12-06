@@ -33441,3 +33441,15 @@
 1796598446	item	Astarte	52	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	dungeon
 1796598446	item	Astarte	52	40101	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1796598446	cmd	Astarte	52	39800	dungeon.are	standing	76	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1796598451	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1796598455	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	inventory		You are carrying: //      a radiant emerald //      a clear emerald	-	+
+1796598456	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1796598461	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1796598461	refused	Astarte	52	39800	dungeon.are	standing	76	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1796598463	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796598465	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	inventory		You are carrying: //      a radiant emerald //      a clear emerald	-	+
+1796598468	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	socket		SOCKET <item> shows its sockets; SOCKET <gem> <item> [n] sets a stone, free. // UNSOCKET <item> [n] takes one out whole, for a fee.  COMBINE, SALVAGE, ADD SOCKET, // LIST and BUY too.  HELP JEWELER.	-	-
+1796598474	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    a Sturdy band	-	+
+1796598477	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	socket	helm	Mirabel Ashgrove, jewel-wright tells you 'Take a Stout helm off first; I do not work on a moving hand.'	-	-
+1796598477	laid	-	0	0	-	1223	component	62	a nightmare's hoof clipping	24372	chess.are	scatter
+1796598481	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	remove	helm	You stop using a Stout helm.	-	-
