@@ -33154,3 +33154,10 @@
 1796597028	cmd	Astarte	52	39800	dungeon.are	standing	88	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
 1796597036	cmd	Astarte	52	39800	dungeon.are	standing	88	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
 1796597070	laid	-	0	0	-	1154	component	87	a vial of grey ooze	1118	shire.are	scatter
+1796597098	cmd	Astarte	52	39800	dungeon.are	standing	89	0	-	salvage		SALVAGE <item> [CONFIRM] breaks a dungeon piece down for coin, and rare and finer for gems too; // SALVAGE ALL <junk|common|magic|rare> every piece carried of that quality or lower.  HELP SALVAGE.	-	-
+1796597105	item	Astarte	52	39800	dungeon.are	39825	Frayed greaves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796597105	item	Astarte	52	39800	dungeon.are	39833	a Frayed ring	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796597105	item	Astarte	52	39800	dungeon.are	39820	a Battleworn stiletto	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796597105	item	Astarte	52	39800	dungeon.are	39824	a Cracked coif	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796597105	coin	Astarte	52	39800	dungeon.are	+55973214	other	salvage	-	1302600272
+1796597105	cmd	Astarte	52	39800	dungeon.are	standing	89	0	-	salvage	all junk	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 55p 97g 32s 14c.	-	-
