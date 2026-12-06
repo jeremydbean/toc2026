@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796595016
+LogO 1796595076
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,20 +49,20 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 683631
+Plyd 683691
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 9 126 52
-MeleeRatio 1533 126
+SkillDamage 9 127 52
+MeleeRatio 1505 127
 Scro 22
 Room 39800
 Dungeon 13 1796592845 20793 160 0
 DRenown 50 50 0 20793 12 0 1 0 0 20793 2970 2 1 6 3 2 30 30 4 1 0 1 20 5 -
-HMV  1869 2097 592 592 916 916
+HMV  1952 2097 592 592 916 916
 NewGold 62
 NewPlat 1206
-NewCopp 312
+NewCopp 314
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -71,7 +71,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 159
+AchKills 160
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796595016
+LastOut  1796595076
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796582905
@@ -134,7 +134,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 350
 QuestStrk 2
-Exp  132780
+Exp  132880
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -242,8 +242,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  25  28   0   0        128          0
-AffD 'haste'  26  28   4   2    2097152          0
+AffD 'sanctuary'  25  27   0   0        128          0
+AffD 'haste'  26  27   4   2    2097152          0
 End
 
 #O
