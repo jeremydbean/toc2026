@@ -31266,3 +31266,21 @@
 1796517408	cmd	Ravagger	13	40037	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
 1796517414	laid	-	0	0	-	1044	herb	35	a sprig of angelica	4110	moria.are	scatter
 1796517416	skill	Ravagger	13	40037	dungeon.are	hand to hand	81	82	success	(violence)
+1796517420	cmd	Ravagger	13	40037	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a Lost Soul.	-	-
+1796517422	cmd	Ravagger	13	40037	dungeon.are	fighting	100	0	fight	trip		Your trip misses a Lost Soul.	-	-
+1796517426	cmd	Ravagger	13	40037	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a Lost Soul.	-	-
+1796517429	cmd	Ravagger	13	40037	dungeon.are	fighting	100	0	fight	trip		Your trip misses a Lost Soul.	-	-
+1796517433	cmd	Ravagger	13	40037	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a Lost Soul.	-	-
+1796517436	cmd	Ravagger	13	40037	dungeon.are	fighting	92	0	fight	trip		You trip a Lost Soul and a Lost Soul goes down! // Your trip scratches a Lost Soul.	-	-
+1796517437	coin	Ravagger	13	40037	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	9701452
+1796517437	coin	Ravagger	13	40037	dungeon.are	+26	loot	(violence)	corpse of a Lost Soul	9701478
+1796517441	cmd	Ravagger	13	40037	dungeon.are	standing	92	0	-	kick		You aren't fighting anyone.	-	-
+1796517442	cmd	Ravagger	13	40037	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1796517442	cmd	Ravagger	13	40037	dungeon.are	standing	92	0	-	look		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1796517449	cmd	Ravagger	13	40037	dungeon.are	standing	92	0	-	scan		the putrid zombie                  -to the East.	-	-
+1796517454	cmd	Ravagger	13	40037	dungeon.are	standing	92	0	-	consider	zom	They're not here.	-	-
+1796517455	cmd	Ravagger	13	40038	dungeon.are	standing	92	0	-	east		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1796517459	cmd	Ravagger	13	40038	dungeon.are	standing	82	0	-	kick	zo	You aren't fighting anyone.	-	-
+1796517467	laid	-	0	0	-	1047	herb	47	a sprig of saffron	18221	gelidia.are	scatter
+1796517467	laid	-	0	0	-	1048	herb	50	a head of cabbage	18210	gelidia.are	scatter
+1796517467	cmd	Ravagger	13	40038	dungeon.are	fighting	87	0	fight	kick	trip	Your kick misses the putrid zombie.	-	-
