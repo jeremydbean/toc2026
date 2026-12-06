@@ -31564,3 +31564,7 @@
 1796518902	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796518915	cmd	Ravagger	14	39801	dungeon.are	standing	100	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
 1796518917	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796518927	area	Ravagger	14	4207	dresden.are	dungeon.are	dresden.are	169	recall
+1796518927	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796518939	laid	-	0	0	-	1101	herb	42	a marjoram plant	605	ofcol.are	scatter
+1796518941	cmd	Ravagger	14	4207	dresden.are	standing	100	1	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
