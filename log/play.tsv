@@ -32519,3 +32519,13 @@
 1796582922	cmd	Astarte	51	40011	dungeon.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
 1796582922	cmd	Astarte	51	40011	dungeon.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
 1796582922	cmd	Astarte	51	40011	dungeon.are	standing	99	0	-	run		Specify a direction.	-	-
+1796582923	cmd	Astarte	51	40011	dungeon.are	standing	99	0	-	run		Specify a direction.	-	-
+1796582923	cmd	Astarte	51	40011	dungeon.are	standing	99	0	-	run		Specify a direction.	-	-
+1796582923	cmd	Astarte	51	40012	dungeon.are	standing	99	0	-	east		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1796582923	cmd	Astarte	51	40013	dungeon.are	standing	99	0	-	east		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1796582924	cmd	Astarte	51	40013	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1796582924	cmd	Astarte	51	40014	dungeon.are	standing	99	0	-	south		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.	-	+
+1796582926	cmd	Astarte	51	40015	dungeon.are	standing	99	0	-	south		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.	-	+
+1796582927	cmd	Astarte	51	40015	dungeon.are	standing	99	0	-	bs	dea	Your backstab ^^^ DESTROYS ^^^ the Death knight! [-109] // Your backstab <<< ERADICATES >>> the Death knight! [-189] // Your backstab === OBLITERATES === the Death knight! [-144]	-	-
+1796582933	got	Astarte	51	40015	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1796582933	cmd	Astarte	51	40015	dungeon.are	fighting	100	0	fight	get	key	You get a tarnished vault key.	-	-
