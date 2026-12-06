@@ -357,6 +357,8 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon stat <run>          one run in full
         dungeon goto <run>          to the start of a run's floor
         dungeon close <run>         collapse it now; its cooldowns refunded
+        dungeon waive <player>      end a player's wait for the next run
+                                    (trust 65; online players only)
         dungeon seed [number]       the next run's seed (one run), or yours
         dungeon off | on            close or open the dungeons to players
         dungeon runs [n]            the last runs from log/dungeons.tsv

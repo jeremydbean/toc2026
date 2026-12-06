@@ -380,6 +380,35 @@ class SwitchAndRebootTests(unittest.TestCase):
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
+class WaiveTests(unittest.TestCase):
+    """DUNGEON WAIVE <player> (trust 65; the owner, Dec 6, 2026) ends a
+    player's wait after a run, tells them, and refuses where there is none."""
+
+    def test_waive(self) -> None:
+        with LiveMud(clock="freeze", extra_env=ENV) as mud:
+            make(mud, "Zdgwstaff", Levl=70, Room=HALL)
+            make(mud, "Zdgwhelp", Levl=61, Room=HALL)
+            make(mud, "Zdgwmort", Levl=12, Room=HALL)
+            with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as low, \
+                    mud.connect(timeout=120) as mort:
+                login(staff, "Zdgwstaff", PW)
+                login(low, "Zdgwhelp", PW)
+                login(mort, "Zdgwmort", PW)
+                staff.must("dungeon on", "OPEN")
+                mort.must("dungeon start", "Mind the stairs")
+                mort.must("dungeon leave", "warden's hall")
+                mort.must("dungeon start", "must wait 20 more minutes")
+                low.must("dungeon waive zdgwmort", "wants trust 65")
+                staff.must("dungeon waive", "DUNGEON WAIVE <player>")
+                staff.must("dungeon waive nobodyhere", "No player by that name")
+                staff.must("dungeon waive zdgwstaff", "Zdgwstaff has no wait.")
+                staff.must("dungeon waive zdgwmort", "Zdgwmort's wait of 20 minutes is waived.")
+                mort.sync("look")
+                self.assertIn("waives your wait", mort.transcript)
+                mort.must("dungeon start", "Mind the stairs")
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
 class RunTests(unittest.TestCase):
     """A run with a mortal earning its experience and quest points; floors
     made at the party's level as they reach them; one-way stairs; a seed

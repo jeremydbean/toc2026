@@ -4973,6 +4973,39 @@ static bool dungeon_staff( CHAR_DATA *ch, const char *arg, char *argument )
             send_to_char( buf, ch );
         }
     }
+    else if ( !str_cmp( arg, "waive" ) )      /* the owner, Dec 6, 2026: end a wait */
+    {
+        CHAR_DATA *victim;
+        int left;
+
+        one_argument( argument, word );
+        if ( get_trust( ch ) < L5 )
+            send_to_char( "Waiving a wait wants trust 65.\n\r", ch );
+        else if ( word[0] == '\0' )
+            send_to_char( "DUNGEON WAIVE <player>: ends their wait for the next run.\n\r", ch );
+        else if ( ( victim = get_char_world( ch, word ) ) == NULL || IS_NPC(victim)
+             ||   victim->pcdata == NULL )
+            send_to_char( "No player by that name is on.\n\r", ch );
+        else if ( ( left = dungeon_cooldown_left( victim ) ) <= 0 )
+        {
+            snprintf( buf, sizeof(buf), "%s has no wait.\n\r", victim->name );
+            send_to_char( buf, ch );
+        }
+        else
+        {
+            victim->pcdata->dungeon_cooldown = 0;
+            save_char_obj( victim );
+            snprintf( buf, sizeof(buf), "%s's wait of %d minute%s is waived.\n\r", victim->name,
+                      ( left + 59 ) / 60, ( left + 59 ) / 60 == 1 ? "" : "s" );
+            send_to_char( buf, ch );
+            if ( victim != ch )
+                send_to_char( "Hollis Vane waives your wait: you may start another dungeon "
+                              "at once.\n\r", victim );
+            snprintf( buf, sizeof(buf), "dungeon: %s waived %s's wait (%d s left).", ch->name,
+                      victim->name, left );
+            log_string( buf );
+        }
+    }
     else if ( !str_cmp( arg, "timer" ) )      /* nightmare tiers: a run's time left */
     {
         char idw[MAX_INPUT_LENGTH];

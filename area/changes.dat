@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261206dungeonwaive 2026-12-06 staff
+DUNGEON WAIVE <player> ends a player's wait for their next dungeon run,
+after the run is over.  It needs trust 65 and the player must be online.
+
 @ 20261206wherecorpse 2026-12-06
 WHERE CORPSE tells you where your corpse lies, anywhere in the world.
 Dying in a dungeon now says where your corpse will be and that DUNGEON
