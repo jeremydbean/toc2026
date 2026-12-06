@@ -32301,3 +32301,12 @@
 1796581129	cmd	Astarte	51	40004	dungeon.are	standing	93	0	-	south		Alas, you cannot go that way.	-	-
 1796581130	cmd	Astarte	51	40004	dungeon.are	standing	93	0	-	scan		the Death knight                   -to the far West.	-	-
 1796581131	cmd	Astarte	51	40005	dungeon.are	standing	93	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A sunken mourning chapel	-	+
+1796581132	cmd	Astarte	51	40006	dungeon.are	standing	92	0	-	west		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1796581134	cmd	Astarte	51	40006	dungeon.are	standing	92	0	-	bs	dea	Your backstab >>> ANNIHILATES <<< the Death knight! [-219] // Your backstab misses the Death knight. [-0] // Your backstab === OBLITERATES === the Death knight! [-149]	-	-
+1796581166	got	Astarte	51	40006	dungeon.are	39820	a Cracked stiletto	weapon	51	13790502	autoloot	corpse of the Death knight
+1796581166	coin	Astarte	51	40006	dungeon.are	+1	loot	autoloot	corpse of the Death knight	1246626906
+1796581186	cmd	Astarte	51	40006	dungeon.are	standing	93	0	-	scan		The Demi-Lich                      -to the West. // the lost soul                      -to the far West.	-	-
+1796581188	cmd	Astarte	51	40007	dungeon.are	standing	93	0	-	west		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1796581188	cmd	Astarte	51	40007	dungeon.are	standing	93	0	-	bs	dem	Your backstab === OBLITERATES === The Demi-Lich! [-149] // Your backstab === OBLITERATES === The Demi-Lich! [-144] // Your backstab === OBLITERATES === The Demi-Lich! [-141]	-	-
+1796581193	laid	-	0	0	-	888	herb	37	a sprig of catnip	8307	marsh.are	scatter
+1796581193	laid	-	0	0	-	889	herb	38	a foxglove flower	8314	marsh.are	scatter
