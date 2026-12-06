@@ -31980,3 +31980,14 @@
 1796520878	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	compare	gloves	A) Grim gloves of the Hawk [Magic], item level 14 // B) Fine gauntlets [Common], item level 14 (worn) //                        A            B	-	+
 1796520895	laid	-	0	0	-	1185	herb	39	a chervil leaf	29488	world.are	scatter
 1796520895	laid	-	0	0	-	1186	component	60	a rakshasa's claw	5339	mirror.are	scatter
+1796520904	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	wear	glov	You stop using Fine gauntlets. // You wear Grim gloves of the Hawk on your hands.	-	-
+1796520914	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	commands	gau	put          run          speedwalk    buy          cast         cc            // -            castle       cgos         channels     donate       exits         // exchange     get          inventory    ignore       kill         look      	-	+
+1796520922	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	compare	gua	You do not have that item.	-	-
+1796520927	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	compare	gau	A) Fine gauntlets [Common], item level 14 // B) Grim gloves of the Hawk [Magic], item level 14 (worn) //                        A            B	-	+
+1796520945	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	drop	gau	You drop Fine gauntlets.	-	-
+1796520952	coin	Ravagger	14	39800	dungeon.are	+28	loot	sacrifice	-	9701922
+1796520952	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	sacrifice	gau	The Gods give you 28 copper coins for your sacrifice.	-	-
+1796520954	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	sacrifice	gau	There is nothing like that on the floor here.  (SACRIFICE takes only what lies on the floor.)	-	-
+1796520956	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796520958	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 6) a loaf of hearth bread //      a flawed ruby	-	+
+1796520965	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
