@@ -32250,3 +32250,7 @@
 1796580633	cmd	Astarte	51	39800	dungeon.are	standing	100	0	-	dungeon	star	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
 1796580635	cmd	Astarte	51	40000	dungeon.are	standing	100	25	-	dungeon	start	Found for you: greaves of Breas. // Not an upgrade: +4% toughness over etched steel leggings. // Hollis Vane unlocks the grille.  "Barrow of the Nameless," he says.	-	+
 1796580640	cmd	Astarte	51	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1796580642	cmd	Astarte	51	40000	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796580643	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1796580645	cmd	Astarte	51	40001	dungeon.are	standing	100	0	-	kill	zep	Your stab decimates Zephrine the Deathless! [-26] // Your stab === OBLITERATES === Zephrine the Deathless! [-124] // Zephrine the Deathless dodges your attack.	-	+
+1796580654	laid	-	0	0	-	864	component	66	a strand of hair	2049	catacomb.are	scatter
