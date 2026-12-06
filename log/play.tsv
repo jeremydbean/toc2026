@@ -31056,3 +31056,14 @@
 1796515351	cmd	Ravagger	13	40017	dungeon.are	standing	21	0	-	open	s	Ok.	-	-
 1796515353	cmd	Ravagger	13	40017	dungeon.are	standing	21	0	-	scan		You don't see anything near you.	-	-
 1796515354	cmd	Ravagger	13	40020	dungeon.are	standing	21	0	-	south		A sealed burial vault //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.  An iron-bound	-	+
+1796515360	cmd	Ravagger	13	40020	dungeon.are	standing	21	0	-	open	ch	It's already open.	-	-
+1796515363	cmd	Ravagger	13	40020	dungeon.are	standing	21	0	-	look	in ch	An iron-bound chest contains: //      [Junk] a Cracked pendant //      1531 silver coins	-	-
+1796515369	cmd	Ravagger	13	40020	dungeon.are	standing	21	0	-	get	all coins	I see no coins here.	-	-
+1796515373	cmd	Ravagger	13	40020	dungeon.are	standing	21	0	-	get	pen	I see no pen here.	-	-
+1796515379	got	Ravagger	13	40020	dungeon.are	39834	a Cracked pendant	armor	10	51040	get	an iron-bound chest
+1796515379	coin	Ravagger	13	40020	dungeon.are	+153100	loot	get	an iron-bound chest	9701276
+1796515379	cmd	Ravagger	13	40020	dungeon.are	standing	21	0	-	get	all che	You get a Cracked pendant from an iron-bound chest. // About the same as a sub issue cloak. // You get 1531 silver coins from an iron-bound chest.	-	-
+1796515381	cmd	Ravagger	13	40020	dungeon.are	standing	21	0	-	look		A sealed burial vault //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.  An iron-bound	-	+
+1796515382	cmd	Ravagger	13	40017	dungeon.are	standing	21	0	-	north		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1796515383	cmd	Ravagger	13	40018	dungeon.are	standing	21	0	-	west		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1796515385	cmd	Ravagger	13	40019	dungeon.are	standing	21	0	-	south		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.  A	-	+
