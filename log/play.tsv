@@ -32557,3 +32557,12 @@
 1796583535	laid	-	0	0	-	975	herb	47	a sprig of saffron	10020	glitter.are	scatter
 1796583535	laid	-	0	0	-	976	component	65	a dragon's scale	7626	ultima.are	scatter
 1796583537	cmd	Astarte	51	40017	dungeon.are	standing	99	0	-	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    (Glowing) the Ring of Real Heroism	-	+
+1796583552	cmd	Astarte	51	40017	dungeon.are	standing	99	0	-	look		A stair going down //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.  A narrow stair	-	+
+1796583554	cmd	Astarte	51	40030	dungeon.are	standing	99	0	-	down		Found for you: the Gravewarden's visor. // Upgrade: +3% damage per round over a Cracked coif. // Found for you: a Sound robe.	-	+
+1796583561	cmd	Astarte	51	40030	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1796583563	cmd	Astarte	51	40030	dungeon.are	standing	99	0	-	affect		You are affected by: // Spell: 'haste' modifies dexterity by 4 for 60 hours. // Spell: 'sanctuary' for 60 hours.	-	-
+1796583566	cmd	Astarte	51	40031	dungeon.are	standing	99	0	-	east		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1796583568	cmd	Astarte	51	40031	dungeon.are	standing	99	0	-	bs	bones	They aren't here.	-	-
+1796583570	refused	Astarte	51	40031	dungeon.are	fighting	99	0	fight	bs	ske	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796583604	laid	-	0	0	-	985	herb	34	an amaranth plant	8736	kerofk.are	scatter
+1796583604	laid	-	0	0	-	986	herb	44	a sprig of aconite	8708	kerofk.are	scatter
