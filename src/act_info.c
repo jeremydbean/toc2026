@@ -2579,6 +2579,19 @@ static HELP_DATA *help_find( CHAR_DATA *ch, char *asked, int first_pass, int las
     return NULL;
 }
 
+/* Whether `word` is the whole keyword of a help page ch may read: the
+   exact pass only, never a prefix. An unknown command that is one is
+   pointed at HELP (interp.c, command_not_found_hint). */
+bool help_word_is_keyword( CHAR_DATA *ch, const char *word )
+{
+    char asked[MAX_INPUT_LENGTH];
+
+    if ( word == NULL || word[0] == '\0' )
+        return FALSE;
+    toc_strlcpy( asked, word, sizeof(asked) );
+    return help_find( ch, asked, 0, 0 ) != NULL;
+}
+
 static void help_show( CHAR_DATA *ch, HELP_DATA *pHelp, const char *asked )
 {
     if ( pHelp->level >= 0 && str_cmp( asked, "imotd" ) )

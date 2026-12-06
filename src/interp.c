@@ -1121,6 +1121,23 @@ static void command_not_found_hint( CHAR_DATA *ch, const char *word, const char 
         }
     }
 
+    /* The whole keyword of a help page they may read (GUILDS, answered a
+       bare Huh?: play journal, 2026-12-05): point at the page. Only the
+       exact keyword -- a prefix is not enough -- and only the word, which
+       the play journal writes alone too. */
+    if ( help_word_is_keyword( ch, word ) )
+    {
+        char upper[MAX_INPUT_LENGTH];
+        int k;
+
+        toc_strlcpy( upper, word, sizeof(upper) );
+        for ( k = 0; upper[k] != '\0'; k++ )
+            upper[k] = UPPER( upper[k] );
+        snprintf( out, sizeof(out), "Huh? Try HELP %s.\n\r", upper );
+        send_to_char( out, ch );
+        return;
+    }
+
     /* Within a typo, nearest first: the commands this character can use
        -- never a skill command they lack -- the whole names of multi-word
        ones (MND LEECH), then their own spells (MAGCI MISILE), each

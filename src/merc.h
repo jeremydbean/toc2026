@@ -4222,6 +4222,7 @@ void    record_logout   ( const char *name, const char *host,
 /* act_info.c */
 void    set_title       ( CHAR_DATA *ch, char *title );
 void    set_class_title ( CHAR_DATA *ch, bool force );
+bool    help_word_is_keyword ( CHAR_DATA *ch, const char *word );
 
 /* achievements.c */
 void    achievement_check_state ( CHAR_DATA *ch, bool announce );

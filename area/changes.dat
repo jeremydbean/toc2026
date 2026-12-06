@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261206huhhelp 2026-12-06
+A word that is not a command but is the name of a help page now says
+so: GUILDS answers "Huh? Try HELP GUILDS." instead of a bare "Huh?".
+
 @ 20261206helpcost 2026-12-06
 HELP COST now explains the cost column in GAIN's list: it is paid in
 training sessions, which SCORE shows.
