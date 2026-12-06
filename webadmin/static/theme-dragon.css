@@ -639,12 +639,15 @@ table tbody tr:hover { background: rgba(232, 69, 44, 0.07); }
 }
 [data-theme="light"] input::placeholder,
 [data-theme="light"] textarea::placeholder { color: var(--faint); }
-/* Keep the silver-and-ember logo readable on the light background. */
-[data-theme="light"] .brand,
+/* The light theme has its own logo, dark iron and ember on transparency
+   (toc-logo-light.webp, made from the dark one by
+   scripts/make_light_logo.py), instead of the dark logo in a black box.
+   The light one is loading="lazy", so a dark page never fetches it. */
+.logo-for-light { display: none !important; }
+[data-theme="light"] .logo-for-dark { display: none !important; }
+[data-theme="light"] .logo-for-light { display: block !important; }
 [data-theme="light"] .logo-hero-art {
-    background: #09090a;
-    padding: 8px 12px;
-    border: 1px dashed #5b241b;
+    filter: drop-shadow(0 0 18px rgba(232, 69, 44, 0.10));
 }
 
 /* ============================================================= portal ui == */

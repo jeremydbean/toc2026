@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark">
     <title>Times of Chaos Admin</title>
     <link rel="stylesheet" href="/static/app.css?v=27">
-    <link rel="stylesheet" href="/static/theme-dragon.css?v=6">
+    <link rel="stylesheet" href="/static/theme-dragon.css?v=7">
     <link rel="icon" type="image/png" sizes="32x32" href="/static/toc-icon-32.png">
     <link rel="icon" type="image/png" sizes="64x64" href="/static/toc-icon-64.png">
     <link rel="apple-touch-icon" href="/static/toc-icon-180.png">
@@ -19,8 +19,10 @@
     <div class="app-shell">
         <aside class="sidebar" id="sidebar">
             <div class="brand">
-                <img class="brand-logo" src="/static/toc-logo-720.webp" width="720" height="240"
+                <img class="brand-logo logo-for-dark" src="/static/toc-logo-720.webp" width="720" height="240"
                      alt="Times of Chaos">
+                <img class="brand-logo logo-for-light" src="/static/toc-logo-720-light.webp" width="720" height="240"
+                     alt="Times of Chaos" loading="lazy">
             </div>
 
             <nav class="primary-nav" aria-label="Portal navigation">
@@ -97,8 +99,10 @@
 
             <section class="view is-active" id="overview-view" data-title="Overview">
                 <section class="logo-hero" aria-label="Times of Chaos">
-                    <img class="logo-hero-art" src="/static/toc-logo.webp" width="1600" height="533"
+                    <img class="logo-hero-art logo-for-dark" src="/static/toc-logo.webp" width="1600" height="533"
                          alt="Times of Chaos: may your stay be interesting...">
+                    <img class="logo-hero-art logo-for-light" src="/static/toc-logo-light.webp" width="1600" height="533"
+                         alt="Times of Chaos: may your stay be interesting..." loading="lazy">
                     <p class="logo-hero-prompt"><span class="prompt-mark" aria-hidden="true">&gt;</span>
                         telnet <code>timesofchaos.com</code> 9000<span class="cursor" aria-hidden="true">_</span></p>
                 </section>

@@ -125,6 +125,25 @@ class UtilityDrawerTests(unittest.TestCase):
         self.assertGreaterEqual(asset_version("client.html", "client.js"), 14)
 
 
+class LightLogoTests(unittest.TestCase):
+    """The light theme shows its own logo, dark iron on transparency, not the
+    dark logo in a black box (owner, Dec 6, 2026)."""
+
+    def test_each_logo_has_a_light_twin_swapped_by_the_theme(self) -> None:
+        static = Path(__file__).resolve().parents[1] / "webadmin" / "static"
+        for page in ("index.html", "client.html"):
+            html = read(page)
+            for dark in re.findall(r'<img class="[^"]*logo-for-dark[^"]*" src="/static/([^"]+)"', html):
+                light = dark.replace(".webp", "-light.webp")
+                self.assertIn(f'src="/static/{light}"', html, page)
+                self.assertTrue((static / light).is_file(), light)
+            self.assertIn("logo-for-light", html, page)
+            self.assertRegex(html, r'logo-for-light[^>]*loading="lazy"', page)
+        theme = read("theme-dragon.css")
+        self.assertIn('[data-theme="light"] .logo-for-dark { display: none !important; }', theme)
+        self.assertNotIn("background: #09090a;", theme)
+
+
 class DialogCancelTests(unittest.TestCase):
     # The dashboard's token dialog is gone (staff follows the account,
     # Dec 6, 2026); the game client keeps its own.
