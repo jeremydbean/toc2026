@@ -114,14 +114,25 @@ class MudletAssetTests(unittest.TestCase):
         package = BUILDER.build_package_bytes()
         with zipfile.ZipFile(io.BytesIO(package)) as archive:
             self.assertEqual(
-                set(archive.namelist()), {"config.lua", "TimesOfChaos.xml"}
+                set(archive.namelist()),
+                {"config.lua", "TimesOfChaos.xml", ".mudlet/Icon/toc-icon.png"},
             )
+            icon = archive.read(".mudlet/Icon/toc-icon.png")
+            config = archive.read("config.lua").decode("utf-8")
             self.assertTrue(all(
                 entry.compress_type == zipfile.ZIP_STORED
                 for entry in archive.infolist()
             ))
             root = ElementTree.fromstring(archive.read("TimesOfChaos.xml"))
         self.assertEqual(root.tag, "MudletPackage")
+        # The package manager's picture: the file config.lua names, a PNG,
+        # and the committed one byte for byte.
+        self.assertRegex(config, r'(?m)^icon = "toc-icon\.png"$')
+        self.assertTrue(icon.startswith(b"\x89PNG\r\n\x1a\n"))
+        self.assertEqual(
+            icon,
+            (ROOT / "mudlet" / "package" / ".mudlet" / "Icon" / "toc-icon.png").read_bytes(),
+        )
 
     def test_package_versions_match_server_advertisement(self) -> None:
         sources = (

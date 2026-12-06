@@ -19,7 +19,9 @@ PACKAGE_SOURCE = ROOT / "mudlet" / "package"
 PACKAGE_OUTPUT = ROOT / "mudlet" / "TimesOfChaos.mpackage"
 MAP_OUTPUT = ROOT / "mudlet" / "toc-world-map.xml"
 
-PACKAGE_FILES = ("config.lua", "TimesOfChaos.xml")
+# Mudlet's package manager shows the picture config.lua names in `icon`,
+# which it looks for under .mudlet/Icon/ inside the package.
+PACKAGE_FILES = ("config.lua", "TimesOfChaos.xml", ".mudlet/Icon/toc-icon.png")
 STARTER_ROOM_IDS = (frozenset(range(3700, 3723)) - {3706}) | {3757, 3758, 3759}
 DIRECTION_NAMES = (
     "north", "east", "south", "west", "up", "down",
