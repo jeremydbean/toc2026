@@ -31419,3 +31419,12 @@
 1796518032	cmd	Ravagger	14	3700	school.are	standing	100	0	-	down		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
 1796518033	cmd	Ravagger	14	3757	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
 1796518035	cmd	Ravagger	14	3758	school.are	standing	100	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1796518040	cmd	Ravagger	14	3758	school.are	standing	100	0	-	train		You have 5 training sessions. // You can train: str int wis lck hp mana.	-	-
+1796518043	state	Ravagger	14	3758	school.are	lvl=14 hp=186/186 mana=544/544 mv=173/178 align=96 exp=30261 coin=9701618 bank=0 qp=109 prac=16 train=5 stash=0/50 remorts=0
+1796518043	cmd	Ravagger	14	3758	school.are	standing	100	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    7 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796518062	cmd	Ravagger	14	3758	school.are	standing	100	0	-	train	st	You can train: str int wis lck hp mana.	-	-
+1796518071	cmd	Ravagger	14	3758	school.are	standing	100	0	-	train	st	You can train: str int wis lck hp mana.	-	-
+1796518076	cmd	Ravagger	14	3758	school.are	standing	100	0	-	train	str	Your strength increases!	-	-
+1796518078	cmd	Ravagger	14	3758	school.are	standing	100	0	-	train	str	Your strength increases!	-	-
+1796518079	cmd	Ravagger	14	3758	school.are	standing	100	0	-	train	str	(Tip: TRAIN <stat> <number> trains several at once.) // Your strength increases!	-	-
+1796518084	cmd	Ravagger	14	3758	school.are	standing	100	0	-	train	str	Your strength is already at maximum.	-	-
