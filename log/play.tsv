@@ -31835,3 +31835,11 @@
 1796520237	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796520242	cmd	Ravagger	14	39801	dungeon.are	standing	100	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
 1796520244	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796520250	refused	Ravagger	14	39800	dungeon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796520251	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	equipment		You are using: // Nothing.	-	-
+1796520253	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      Nothing.	-	-
+1796520263	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	help		SUMMARY // MOVEMENT                            GROUP // north south east west up down       follow group gtell split	-	+
+1796520291	laid	-	0	0	-	1170	herb	47	a sprig of saffron	7416	sewer.are	scatter
+1796520291	laid	-	0	0	-	1171	herb	37	a sprig of catnip	7211	sewer.are	scatter
+1796520291	laid	-	0	0	-	1172	component	83	a vial of thessalhydra venom	2244	draconia.are	scatter
+1796520296	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	help	gos	GOSSIP CHAT . // Syntax: gossip <message>       (or . <message>) //         gossip	-	+
