@@ -497,6 +497,15 @@ keep_pending=0
 trap 'rc=$?; [ "$keep_pending" = 1 ] || rm -f "$DEPLOY_PENDING"; exec 8>&- 9>&-; hand_over_git_requests || true; exit $rc' EXIT
 
 git -C "$BUILD" checkout --quiet -- . 2>/dev/null || true
+
+# The website's Caddyfile, from the build tree at the live commit (owner,
+# Dec 6, 2026): toc-deploy installs it after a healthy deploy, but the first
+# deploy to bring this is made by the toc-deploy before it, so every run
+# looks. Unchanged or Caddy not set up here, it does nothing.
+if [ "$(id -u)" = 0 ] && [ -f "$BUILD/deploy/windows-vm/toc-caddy-sync" ]; then
+    sh "$BUILD/deploy/windows-vm/toc-caddy-sync" "$BUILD/deploy/windows-vm/Caddyfile" || true
+fi
+
 git -C "$BUILD" fetch --quiet origin main
 # Keep the build tree packed, as the state sync keeps its clone: every
 # fetch brings the state sync's commits -- the logs, whole -- as loose

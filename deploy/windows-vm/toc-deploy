@@ -608,6 +608,13 @@ while [ $n -lt 30 ]; do
         fi
         sh "$BUILD/deploy/windows-vm/toc-install-units" "$BUILD/deploy/windows-vm" ||
             echo "   SUPPORT UNITS NOT VERIFIED; toc-ops-summary will say which" >&2
+        # The website's Caddyfile (owner, Dec 6, 2026): validated, the old
+        # one kept, a graceful reload, and put back if Caddy will not load
+        # it. Nothing when it is unchanged or Caddy is not set up here.
+        if [ -f "$BUILD/deploy/windows-vm/toc-caddy-sync" ]; then
+            sh "$BUILD/deploy/windows-vm/toc-caddy-sync" "$BUILD/deploy/windows-vm/Caddyfile" ||
+                echo "   CADDYFILE NOT INSTALLED; the website keeps the one it had" >&2
+        fi
         # The game and dashboard units too. Nothing installed them, so a
         # fix to either sat in git: the dashboard's --log-file pointed at a
         # root-only file for days (2026-10-06). The dashboard restarts on a

@@ -9571,3 +9571,8 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - Staff test runs (`run->test`) are exempt from the solo rules so every event still shows at full size.
 - Don't add fields to main tuning rows casually: they are required, and an old `tuning.live.dat` would then fail to load. `event.*` rows layer per field and are safe.
 - Tests: tests/test_dungeon_ward.py. Design notes: wiki/dungeon-design.md section 15.
+
+## Caddyfile follows the repo (Dec 6, 2026)
+- `deploy/windows-vm/Caddyfile` now reaches the host on its own: `toc-caddy-sync` (validate, keep `Caddyfile.previous`, install, `systemctl reload caddy`, put the old one back if the reload fails) runs from `toc-deploy` after a healthy deploy and from `toc-auto-deploy` on every run (build tree at the live commit, under the deploy lock). It does nothing if the file is unchanged or Caddy isn't set up/active (toc-web-proxy not run, or rolled back). It never touches Caddy's certificate storage.
+- Merged with this: `key_type p384` (PR #91) for Chrome's March 2027 change. Existing P-256 leaf certificates switch at Caddy's normal renewal (about 30 days before expiry); don't delete storage or revoke to force it.
+- Tests: tests/test_caddy_sync.py.

@@ -1,0 +1,68 @@
+#!/bin/sh
+# Keep the host's Caddyfile the repository's (owner, Dec 6, 2026: the P-384
+# certificate key change was merged, but only toc-web-proxy -- run once, by
+# hand -- ever installed the Caddyfile, so it sat in git. "If it doesn't do
+# that on its own then I want you to modify it to do that. This needs to be
+# the only thing I need to do").
+#
+#   toc-caddy-sync <the repository's Caddyfile>
+#
+# Called by toc-deploy after a healthy deploy, and by toc-auto-deploy on
+# every run (from the build tree at the live commit), so a merged Caddyfile
+# reaches the host within one timer tick of the deploy that carries it --
+# the first of those is run by the toc-deploy before this existed.
+#
+# Does nothing unless Caddy is set up here (toc-web-proxy has run:
+# $CADDY_DIR/Caddyfile exists, caddy is installed, caddy.service is active;
+# a --rollback stops Caddy, and this leaves it stopped) and the file
+# differs. Then, so the website is never left on a config Caddy refuses:
+#
+#   1. caddy validate the repository's file; refused, the live one stays;
+#   2. keep the live one as Caddyfile.previous;
+#   3. install the new one (0644, as the live one);
+#   4. systemctl reload caddy -- graceful: no dropped connections, and the
+#      game (plain Telnet on 9000) never passes through Caddy;
+#   5. if the reload fails, the previous file goes back and is reloaded.
+#
+# Certificates are Caddy's: this never touches its storage. Exit 0 when
+# there was nothing to do or the new file is loaded, 1 when it was refused
+# or rolled back (said on stdout and to syslog).
+set -u
+
+SRC=${1:?the repository Caddyfile}
+CADDY_DIR=${TOC_CADDY_DIR:-/etc/caddy}
+CADDY=${TOC_CADDY:-caddy}
+SYSTEMCTL=${TOC_SYSTEMCTL:-systemctl}
+LIVE="$CADDY_DIR/Caddyfile"
+
+say() {
+    printf '   %s\n' "$*"
+    logger -t toc-caddy-sync "$*" 2>/dev/null || true
+}
+
+[ -f "$SRC" ] && [ -f "$LIVE" ] || exit 0
+command -v "$CADDY" >/dev/null 2>&1 || exit 0
+"$SYSTEMCTL" is-active --quiet caddy 2>/dev/null || exit 0
+cmp -s "$SRC" "$LIVE" && exit 0
+
+if ! "$CADDY" validate --config "$SRC" --adapter caddyfile >/dev/null 2>&1; then
+    say "CADDYFILE REFUSED: caddy validate failed on $SRC; the live one is kept"
+    exit 1
+fi
+if ! cp -p "$LIVE" "$LIVE.previous"; then
+    say "CADDYFILE NOT INSTALLED: could not keep the live one; nothing changed"
+    exit 1
+fi
+if ! install -m 0644 "$SRC" "$LIVE"; then
+    cp -p "$LIVE.previous" "$LIVE" 2>/dev/null || true
+    say "CADDYFILE NOT INSTALLED: could not write $LIVE; the previous one is back"
+    exit 1
+fi
+if "$SYSTEMCTL" reload caddy >/dev/null 2>&1; then
+    say "installed the repository's Caddyfile; caddy reloaded (the old one is $LIVE.previous)"
+    exit 0
+fi
+cp -p "$LIVE.previous" "$LIVE" 2>/dev/null || true
+"$SYSTEMCTL" reload caddy >/dev/null 2>&1 || true
+say "CADDYFILE NOT LOADED: caddy would not reload it; the previous one is back"
+exit 1
