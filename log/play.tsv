@@ -31684,3 +31684,19 @@
 1796519719	laid	-	0	0	-	1136	herb	49	a pomegranate	3583	midennir.are	scatter
 1796519719	laid	-	0	0	-	1137	component	72	a minotaur's ear	29010	korzath1.are	scatter
 1796519722	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	eat	bre	You eat a loaf of hearth bread. // You are full.	-	-
+1796519729	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	drink	spr	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1796519731	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	look		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
+1796519739	refused	Ravagger	14	40002	dungeon.are	standing	100	0	-	(unknown)		Huh? Did you mean SCAN?	refusal:unknown-command	-
+1796519740	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	scan		the goblin                         -to the East. // the blue bat                       -to the South.	-	-
+1796519744	cmd	Ravagger	14	40018	dungeon.are	standing	100	0	-	south		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
+1796519753	cmd	Ravagger	14	40018	dungeon.are	fighting	93	0	fight	kick		Your kick grazes the blue bat.	-	-
+1796519756	skill	Ravagger	14	40018	dungeon.are	hand to hand	82	83	success	(violence)
+1796519756	cmd	Ravagger	14	40018	dungeon.are	fighting	93	0	fight	trip		Your trip misses the blue bat.	-	-
+1796519760	cmd	Ravagger	14	40018	dungeon.are	fighting	89	0	fight	kick		Your kick misses the blue bat.	-	-
+1796519761	laid	-	0	0	-	1139	herb	37	a sprig of catnip	7596	astral.are	scatter
+1796519762	coin	Ravagger	14	40018	dungeon.are	+1	loot	autoloot	corpse of the blue bat	9701712
+1796519762	coin	Ravagger	14	40018	dungeon.are	+20	loot	(violence)	corpse of the blue bat	9701732
+1796519763	cmd	Ravagger	14	40018	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1796519763	cmd	Ravagger	14	40018	dungeon.are	standing	93	0	-	kick		You aren't fighting anyone.	-	-
+1796519763	cmd	Ravagger	14	40018	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1796519764	cmd	Ravagger	14	40018	dungeon.are	standing	93	0	-	look		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+

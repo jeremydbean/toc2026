@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796519719
+LogO 1796519761
 Vers 4
 Prom ~
 Race human~
@@ -21,7 +21,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 14
-Plyd 29617
+Plyd 29659
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -31,7 +31,7 @@ Scro 22
 Room 39800
 Dungeon 10 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  186 186 544 544 178 178
+HMV  174 186 544 544 178 178
 NewGold 44
 NewPlat 9
 NewCopp 1011
@@ -83,7 +83,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 4468 4801 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796519719
+LastOut  1796519761
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796512378
@@ -95,7 +95,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 109
-Exp  30361
+Exp  30365
 Act  65788
 Comm 24608
 Mounted 0
@@ -139,7 +139,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 186 544 178
-Cond 0 14 14
+Cond 0 47 47
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -149,7 +149,7 @@ Sk 7 'spear'
 Sk 3 'sword'
 Sk 15 'whip'
 Sk 61 'dodge'
-Sk 82 'hand to hand'
+Sk 83 'hand to hand'
 Sk 65 'kick'
 Sk 24 'parry'
 Sk 38 'trip'
@@ -159,6 +159,8 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
+AffD 'poison'  14   1   0   0          0          0
+AffD 'poison'  14   1   0   0          0          0
 End
 
 #O
@@ -243,7 +245,7 @@ Wear 0
 Cost 48
 Cond 100
 Repd 0
-Val  0 0 7 0 0
+Val  0 0 6 0 0
 End
 
 #O
@@ -425,16 +427,6 @@ ExDe ring magic provenance~ a ring, item level 13.
 Quality: magic; made for a monk.
 Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-06; serial 1796515318000.
 ~
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
 End
 
 #O
