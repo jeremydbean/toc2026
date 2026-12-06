@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261206comcompare 2026-12-06
+COM <item> now compares that item with what you wear, as players
+expected; it used to list the commands.  COMM still lists them.
+
 @ 20261206huhhelp 2026-12-06
 A word that is not a command but is the name of a help page now says
 so: GUILDS answers "Huh? Try HELP GUILDS." instead of a bare "Huh?".

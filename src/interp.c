@@ -141,8 +141,11 @@ const	struct	cmd_type	cmd_table	[] =
     { "bug",		do_bug,		POS_DEAD,	 0,  LOG_NORMAL, 1 },
     { "changes",	do_changes,	POS_DEAD,	 0,  LOG_NORMAL, 1 },
     { "clairvoyance",   do_clairvoyance,POS_RESTING,    15,  LOG_NORMAL, 0 },
-    { "commands",	do_commands,	POS_DEAD,	 0,  LOG_NORMAL, 1 },
+    /* COMPARE before COMMANDS, so CO and COM compare: every COMMANDS in
+       the play journal was typed with an item after it (COM GAU,
+       2026-12-05). COMM still lists the commands. */
     { "compare",	do_compare,	POS_RESTING,	 0,  LOG_NORMAL, 1 },
+    { "commands",	do_commands,	POS_DEAD,	 0,  LOG_NORMAL, 1 },
     { "consider",	do_consider,	POS_RESTING,	 0,  LOG_NORMAL, 1 },
     { "concoct",	do_concoct,	POS_RESTING,	 0,  LOG_NORMAL, 1 },
     { "count",		do_count,	POS_SLEEPING,	 0,  LOG_NORMAL, 1 },
