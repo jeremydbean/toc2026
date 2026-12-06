@@ -31817,3 +31817,11 @@
 1796520194	item	Ravagger	14	40016	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	violence_update
 1796520194	death	Ravagger	14	40016	dungeon.are	mob 39810 the giant	killer_lvl=14 last=13 crush hp_before=-2 from=39810 age=0s big=13 crush from=39810 age=0s max_hp=186 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=19 burst_secs=3 cause=(violence)
 1796520194	area	Ravagger	14	4216	dresden.are	dungeon.are	dresden.are	625	death
+1796520202	cmd	Ravagger	14	4216	dresden.are	resting	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1796520213	refused	Ravagger	14	4216	dresden.are	resting	0	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1796520215	cmd	Ravagger	14	4216	dresden.are	resting	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1796520219	cmd	Ravagger	14	4216	dresden.are	resting	100	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1796520222	cmd	Ravagger	14	4208	dresden.are	resting	100	0	-	down		You stand up. // Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a	-	+
+1796520222	laid	-	0	0	-	1166	herb	39	a chervil leaf	5204	oldthalo.are	scatter
+1796520222	laid	-	0	0	-	1167	herb	39	a chervil leaf	5217	oldthalo.are	scatter
+1796520227	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+

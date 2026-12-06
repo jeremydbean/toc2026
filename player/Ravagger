@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796520194
+LogO 1796520222
 Vers 4
 Prom ~
 Race human~
@@ -14,24 +14,24 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ~
 ChangesSeen ~
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban restore:death:c6b14b90202abb5~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
 AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
 Levl 14
-Plyd 30092
+Plyd 30120
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 SkillDamage 11 98 14
 MeleeRatio 1069 98
 Scro 22
-Room 4216
+Room 4208
 Dungeon 10 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  1 186 544 544 175 178
+HMV  186 186 544 544 178 178
 NewGold 44
 NewPlat 9
 NewCopp 1142
@@ -84,7 +84,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 4468 4801 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796520194
+LastOut  1796520222
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796512378
@@ -124,7 +124,7 @@ Color 15 0
 Color 16 0
 Color 17 10
 Color 18 12
-Pos  5
+Pos  8
 Prac 16
 Tutorial 0 1081868
 HeraldPamphlet 1
@@ -138,7 +138,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 186 544 178
-Cond 0 41 44
+Cond 0 40 43
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
