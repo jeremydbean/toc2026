@@ -415,6 +415,7 @@ try:
     from webadmin import mailer
     from webadmin import mudpass
     from webadmin import portal_api
+    from webadmin import char_api
 except ImportError:
     from area_health import build_area_health
     from area_parser import AreaParser, APPLY_LOCATIONS
@@ -437,6 +438,7 @@ except ImportError:
     import mailer
     import mudpass
     import portal_api
+    import char_api
 
 # Default paths
 QUEUE_PATH: Path = Path(os.getenv("QUEUE_PATH", "area/webadmin.queue"))
@@ -6465,6 +6467,20 @@ app.include_router(
         get_area_path=lambda: AREA_PATH,
         best_gear=lambda **kw: get_best_gear(**kw),
         leveling=_armory_leveling,
+    )
+)
+
+app.include_router(
+    char_api.build_char_router(
+        get_store=lambda: account_store,
+        get_rate_limiter=lambda: auth_rate_limiter,
+        same_origin_check=same_origin_request,
+        get_session_user=get_authenticated_user,
+        client_key=accounts_api.client_key,
+        resolve_player_path=lambda name: resolve_player_path(name),
+        get_parser=lambda: parser,
+        get_area_path=lambda: AREA_PATH,
+        append_queue_action=append_queue_action,
     )
 )
 

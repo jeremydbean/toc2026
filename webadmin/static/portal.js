@@ -172,6 +172,7 @@
         syncCharDropdowns();
         // Staff access is this account's: app.js shows the views its rank allows.
         if (window.TocApp?.applyStaff) window.TocApp.applyStaff(data);
+        document.dispatchEvent(new CustomEvent("toc:portal-user", { detail: { user: P.user } }));
     }
 
     function staffLabel(user) {
@@ -428,6 +429,14 @@
             el("button", {
                 className: "roster-btn",
                 type: "button",
+                on: { click: () => window.TocApp?.navigate("create") },
+            }, [
+                el("strong", { text: "+ Create Character", style: "color:var(--toc-flame);" }),
+                el("span", { text: "Forge a new hero" }),
+            ]),
+            el("button", {
+                className: "roster-btn",
+                type: "button",
                 on: { click: () => openLinkCharDialog() },
             }, [
                 el("strong", { text: "+ Link Character", style: "color:var(--toc-ember-bright);" }),
@@ -442,9 +451,12 @@
             subtabs.hidden = true;
             header.replaceChildren(
                 el("span", { className: "eyebrow", text: "No Linked Characters" }),
-                el("h2", { text: "Link your first character" }),
-                el("p", { className: "muted", text: "Enter your character's name and in-game password once to prove it is yours and open its Armory." }),
-                el("button", { className: "button button-primary compact", type: "button", text: "+ Link Character", on: { click: () => openLinkCharDialog() } })
+                el("h2", { text: "Create or link your first character" }),
+                el("p", { className: "muted", text: "Forge a brand-new hero right here, or link an existing character with its in-game password to open its Armory and one-click Play." }),
+                el("div", { className: "portal-button-row" }, [
+                    el("button", { className: "button button-primary compact", type: "button", text: "+ Create Character", on: { click: () => window.TocApp?.navigate("create") } }),
+                    el("button", { className: "button button-secondary compact", type: "button", text: "+ Link Character", on: { click: () => openLinkCharDialog() } }),
+                ])
             );
             body.replaceChildren();
             return;
@@ -1530,6 +1542,18 @@
         await handleUrlTokens();
         refreshActivePortalView();
     }
+
+    window.TocPortal = {
+        getUser: () => P.user,
+        openAuth: (mode = "login") => openUserAuth(mode),
+        refreshUser: () => loadMe(false),
+        launchCharacter: (name) => launchCharacter(name),
+        openArmory: (name) => {
+            if (name) P.activeChar = name;
+            window.TocApp?.navigate("characters");
+        },
+        resendVerification: () => resendVerification(),
+    };
 
     void init();
 })();
