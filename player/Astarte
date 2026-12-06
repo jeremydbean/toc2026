@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796581989
+LogO 1796582036
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 676703
+Plyd 676750
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 287 69 51
-MeleeRatio 1391 69
+SkillDamage 280 70 51
+MeleeRatio 1390 70
 Scro 22
 Room 39800
 Dungeon 12 1796581835 20791 50 0
-DRenown 8 8 0 20791 4 0 0 0 0 20793 2970 0 1 6 0 2 30 14 4 1 0 1 20 2 -
-HMV  2047 2068 567 567 910 910
+DRenown 8 8 0 20791 4 0 0 0 0 20793 2970 0 1 6 0 2 30 15 4 1 0 1 20 2 -
+HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 216
+NewCopp 217
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 102
+AchKills 103
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -117,8 +117,8 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796581989
-Rested 2441 0
+LastOut  1796582036
+Rested 2341 0
 Daily 0 0 0 0 0
 SesLogin 1796466863
 SesDur   3161
@@ -130,7 +130,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 190
 QuestStrk 2
-Exp  123322
+Exp  123522
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -236,8 +236,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  47  37   0   0        128          0
-AffD 'haste'  45  37   4   2    2097152          0
+AffD 'sanctuary'  46  36   0   0        128          0
+AffD 'haste'  45  36   4   2    2097152          0
 End
 
 #O
@@ -1359,6 +1359,27 @@ Repd 0
 ExDe plain band common provenance~ a Plain band, item level 51.
 Quality: common; made for a thief.
 Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581526000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name superior greaves branani magic~
+ShD  Superior greaves of Branani~
+Desc Superior greaves of Branani lie here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 -3 24 0 0
+ExDe superior greaves branani magic provenance~ Superior greaves of Branani, item level 51.
+Quality: magic; made for a thief.
+Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796582009000.
 ~
 End
 
