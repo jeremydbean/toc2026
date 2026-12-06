@@ -32548,3 +32548,7 @@
 1796583341	laid	-	0	0	-	971	component	86	an inert gelatinous cube	9525	newthalo.are	scatter
 1796583405	census	-	0	0	-	herbs=40/150 components=19/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=4 secs=900
 1796583418	laid	-	0	0	-	972	herb	35	a sprig of angelica	1527	gnome.are	scatter
+1796583433	cmd	Astarte	51	40017	dungeon.are	fighting	99	0	fight	inventory		You are carrying: //      a tarnished vault key //      Superior greaves of Branani	-	+
+1796583460	refused	Astarte	51	40017	dungeon.are	fighting	100	1	fight	(unknown)		Huh? Did you mean EAST?	refusal:unknown-command	-
+1796583467	refused	Astarte	51	40017	dungeon.are	fighting	100	1	fight	(unknown)		Huh? Did you mean BESTIARY?	refusal:unknown-command	-
+1796583474	cmd	Astarte	51	40017	dungeon.are	fighting	100	0	fight	bestiary		Your bestiary: 0 of 85 areas complete, 2 of 2045 kinds slain. //  The Abandoned Cathedral       0/17    The Abyss                     0/29  //  Ancalador                     0/16    Arachnos                      0/18 	-	+
