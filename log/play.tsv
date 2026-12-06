@@ -31642,3 +31642,8 @@
 1796519515	laid	-	0	0	-	1122	herb	52	an asparagus shoot	1816	haven.are	scatter
 1796519515	laid	-	0	0	-	1123	component	55	a unicorn horn	6562	dwarves.are	scatter
 1796519527	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	help	oracle	ORACLE PRAY ASK SEER // Syntax: pray //         ask <question>       in her sanctum	-	+
+1796519565	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	pray	done	You are already in her sanctum.	-	-
+1796519567	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	look		The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the // world.  Candles gutter in the corners, their smoke mingling with the sweet	-	+
+1796519569	area	Ravagger	14	39800	dungeon.are	limbo.are	dungeon.are	101	down
+1796519569	cmd	Ravagger	14	39800	dungeon.are	standing	100	1	-	down		The world settles gently back around you. // The Oracle closes her eyes and fades from view. // The Dungeon Warden's Hall	-	+
+1796519577	cmd	Ravagger	14	40000	dungeon.are	standing	100	12	-	dungeon	start	Found for you: a Grim ring. // Upgrade: +3% damage per round over a ring [Magic]. // Found for you: a Plain girdle.	-	+
