@@ -14,6 +14,12 @@
 #
 # The game itself is plain Telnet on 9000 and does not pass through here.
 
+# New ACME certificates use P-384 keys. Already-issued certificates keep
+# serving until renewal; leave Caddy's certificate storage intact.
+{
+	key_type p384
+}
+
 timesofchaos.com {
 	# Nothing the dashboard accepts is larger than a command line.
 	request_body {
