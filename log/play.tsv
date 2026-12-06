@@ -31355,3 +31355,13 @@
 1796517802	state	Ravagger	13	40041	dungeon.are	lvl=13 hp=137/174 mana=494/494 mv=172/172 align=96 exp=30071 coin=9701572 bank=0 qp=109 prac=12 train=4 stash=0/50 remorts=0
 1796517802	cmd	Ravagger	13	40041	dungeon.are	sleeping	78	0	-	score		| Name:     Ravagger | Level:          13 | Class:      Monk | // | Played:    7 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
 1796517803	laid	-	0	0	-	1069	component	55	a unicorn horn	18081	icekeep.are	scatter
+1796517813	cmd	Ravagger	13	40041	dungeon.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
+1796517814	cmd	Ravagger	13	40041	dungeon.are	standing	100	0	-	look		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1796517816	cmd	Ravagger	13	40042	dungeon.are	standing	100	0	-	east		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1796517821	cmd	Ravagger	13	40042	dungeon.are	fighting	100	0	fight	kill	so	You do the best you can!	-	-
+1796517828	cmd	Ravagger	13	40042	dungeon.are	fighting	86	1	fight	kick		Your kick grazes a skeleton.	-	-
+1796517831	cmd	Ravagger	13	40042	dungeon.are	fighting	81	0	fight	trip		Your trip misses a skeleton.	-	-
+1796517835	cmd	Ravagger	13	40042	dungeon.are	fighting	72	0	fight	kick		Your kick grazes a skeleton.	-	-
+1796517838	cmd	Ravagger	13	40042	dungeon.are	fighting	63	0	fight	trip		Your trip misses a skeleton.	-	-
+1796517845	laid	-	0	0	-	1073	herb	37	a sprig of catnip	6605	daycare.are	scatter
+1796517845	laid	-	0	0	-	1074	component	54	eye of newt	4150	moria.are	scatter
