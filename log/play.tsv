@@ -31316,3 +31316,12 @@
 1796517585	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
 1796517587	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	compare	leg	A) Fine leggings [Common], item level 13 // B) a pair of sub issue leggings, item level 0 (worn) //                        A            B	-	+
 1796517602	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	wear	leg	You stop using a pair of sub issue leggings. // You wear Fine leggings on your legs.	-	-
+1796517606	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	drop	leg	You drop a pair of sub issue leggings. // A pair of sub issue leggings burst into flames as it hits the ground.	-	-
+1796517607	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	look		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1796517611	cmd	Ravagger	13	40041	dungeon.are	standing	71	0	-	east		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1796517617	got	Ravagger	13	40041	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1796517617	cmd	Ravagger	13	40041	dungeon.are	standing	71	0	-	get	key	You get a tarnished vault key.	-	-
+1796517621	laid	-	0	0	-	1061	herb	49	a pomegranate	778	camelot.are	scatter
+1796517621	laid	-	0	0	-	1062	component	56	a dragons claw	3787	school.are	scatter
+1796517623	cmd	Ravagger	13	40041	dungeon.are	fighting	65	0	fight	kick		Your kick misses a Lost Soul.	-	-
+1796517626	cmd	Ravagger	13	40041	dungeon.are	fighting	65	0	fight	trip		Your trip misses a Lost Soul.	-	-

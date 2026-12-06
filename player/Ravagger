@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796517558
+LogO 1796517621
 Vers 4
 Prom ~
 Race human~
@@ -21,20 +21,20 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 13
-Plyd 27456
+Plyd 27519
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
-SkillDamage 9 88 13
-MeleeRatio 1112 88
+SkillDamage 9 89 13
+MeleeRatio 1184 89
 Scro 22
 Room 39800
 Dungeon 9 1796515557 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  151 174 494 494 172 172
+HMV  114 174 494 494 172 172
 NewGold 44
 NewPlat 9
-NewCopp 822
+NewCopp 847
 NewSilv 2607
 BankCP 0
 IntTime 1796440964
@@ -43,7 +43,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 115
+AchKills 116
 AchQuests 0
 AchDeaths 2
 AchExplore 0
@@ -82,7 +82,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796517558
+LastOut  1796517621
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796512378
@@ -94,7 +94,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 109
-Exp  29845
+Exp  29958
 Act  65788
 Comm 24608
 Mounted 0
@@ -128,7 +128,7 @@ Trai 4
 Tutorial 0 1081868
 Alig  96
 Hit   -3
-ACs 73 72 72 84
+ACs 71 70 70 80
 Attr 15 13 13 18 21 10
 AMod 1 10 10 0 10 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
@@ -137,7 +137,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 174 494 172
-Cond 0 42 42
+Cond 0 41 41
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -189,15 +189,6 @@ Repd 0
 End
 
 #O
-Vnum 3707
-Nest 0
-Wear 7
-Cost 0
-Cond 99
-Repd 0
-End
-
-#O
 Vnum 3712
 Nest 0
 Wear 13
@@ -240,7 +231,7 @@ Wear 0
 Cost 48
 Cond 100
 Repd 0
-Val  0 0 30 0 0
+Val  0 0 29 0 0
 End
 
 #O
@@ -461,6 +452,25 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
+Wear 7
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine leggings common provenance~ Fine leggings, item level 13.
+Quality: common; made for a monk.
+Found by Ravagger on floor 2 of Vaults of the Last Vigil (run 9), 2026-12-06; serial 1796517581000.
+~
 End
 
 #END
