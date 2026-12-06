@@ -32341,3 +32341,10 @@
 1796581371	cmd	Astarte	51	40009	dungeon.are	standing	99	0	-	put	all met	You put Plain leggings in a metallic pack. // You put a Cracked stiletto in a metallic pack. // You put Battleworn gauntlets in a metallic pack.	-	+
 1796581372	cmd	Astarte	51	40009	dungeon.are	standing	99	0	-	inventory		You are carrying: //      a metallic pack	-	-
 1796581373	cmd	Astarte	51	40009	dungeon.are	standing	99	0	-	look	in met	A metallic pack contains: //      a pegleg //      a rib bone belt	-	+
+1796581381	cmd	Astarte	51	40009	dungeon.are	standing	99	0	-	look		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1796581383	cmd	Astarte	51	40009	dungeon.are	standing	99	0	-	scan		A Death Knight                     -to the North. // A Death Knight                     -to the far North.	-	-
+1796581385	cmd	Astarte	51	40010	dungeon.are	standing	99	0	-	north		A cold embalming room //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1796581387	cmd	Astarte	51	40010	dungeon.are	standing	99	0	-	bs	dea	Your backstab <<< ERADICATES >>> A Death Knight! [-194] // Your backstab <<< ERADICATES >>> A Death Knight! [-170] // Your backstab ^^^ DESTROYS ^^^ A Death Knight! [-92]	-	-
+1796581421	coin	Astarte	51	40010	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	1246626910
+1796581439	laid	-	0	0	-	902	herb	42	a marjoram plant	12027	froboz.are	scatter
+1796581439	laid	-	0	0	-	903	component	63	a phoenix feather	2060	catacomb.are	scatter

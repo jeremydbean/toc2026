@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796581369
+LogO 1796581439
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 676083
+Plyd 676153
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 300 62 51
-MeleeRatio 1350 62
+SkillDamage 308 63 51
+MeleeRatio 1353 63
 Scro 22
 Room 39800
 Dungeon 12 1796581835 20791 50 0
-DRenown 8 8 0 20791 4 0 0 0 0 20793 2970 0 1 6 0 2 30 7 4 1 0 1 20 2 -
-HMV  2056 2068 567 567 910 910
+DRenown 8 8 0 20791 4 0 0 0 0 20793 2970 0 1 6 0 2 30 8 4 1 0 1 20 2 -
+HMV  2068 2068 567 567 910 910
 NewGold 62
 NewPlat 1206
-NewCopp 209
+NewCopp 210
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 95
+AchKills 96
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -116,8 +116,8 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796581369
-Rested 3169 0
+LastOut  1796581439
+Rested 3069 0
 Daily 0 0 0 0 0
 SesLogin 1796466863
 SesDur   3161
@@ -129,7 +129,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 190
 QuestStrk 2
-Exp  121866
+Exp  122066
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -235,8 +235,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  47  47   0   0        128          0
-AffD 'haste'  47  47   4   2    2097152          0
+AffD 'sanctuary'  47  46   0   0        128          0
+AffD 'haste'  47  46   4   2    2097152          0
 End
 
 #O
@@ -421,21 +421,686 @@ Affect -1 50 -1 1 5 0 0
 End
 
 #O
-Vnum 16013
-Nest 0
+Vnum 39825
+Nest 1
+Name plain leggings common~
+ShD  Plain leggings~
+Desc Plain leggings lie here.~
 Wear -1
-Lev  41
-Cost 14980000
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain leggings common provenance~ Plain leggings, item level 51.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581226000.
+~
+End
+
+#O
+Vnum 39820
+Nest 1
+Name cracked stiletto junk~
+ShD  a Cracked stiletto~
+Desc A Cracked stiletto lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  2 5 6 2 0
+ExDe cracked stiletto junk provenance~ a Cracked stiletto, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581166000.
+~
+End
+
+#O
+Vnum 39827
+Nest 1
+Name battleworn gauntlets junk~
+ShD  Battleworn gauntlets~
+Desc Battleworn gauntlets lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581118000.
+~
+End
+
+#O
+Vnum 39820
+Nest 1
+Name champions dirk fox magic~
+ShD  a Champion's dirk of the Fox~
+Desc A Champion's dirk of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  2 5 9 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 2 2 0 0
+ExDe champions dirk fox magic provenance~ a Champion's dirk of the Fox, item level 51.
+Quality: magic; made for a thief.
+Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796580862000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39805
+Nest 1
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39831
+Nest 1
+Name rusted sash junk~
+ShD  a Rusted sash~
+Desc A Rusted sash lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe rusted sash junk provenance~ a Rusted sash, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 3 of The Grey Warrens (run 4), 2026-12-04; serial 1796353654000.
+~
+End
+
+#O
+Vnum 39832
+Nest 1
+Name sound cuff common~
+ShD  a Sound cuff~
+Desc A Sound cuff lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound cuff common provenance~ a Sound cuff, item level 51.
+Quality: common; made for a thief.
+Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796353630000.
+~
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39829
+Nest 1
+Name fine buckler common~
+ShD  a Fine buckler~
+Desc A Fine buckler lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine buckler common provenance~ a Fine buckler, item level 51.
+Quality: common; made for a necromancer.
+Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796350695000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name cracked band junk~
+ShD  a Cracked band~
+Desc A Cracked band lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+ExDe cracked band junk provenance~ a Cracked band, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796351865000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39915
+Nest 1
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 1
+Name frayed cape junk~
+ShD  a Frayed cape~
+Desc A Frayed cape lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed cape junk provenance~ a Frayed cape, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of The Grey Warrens (run 4), 2026-12-04; serial 1796350654000.
+~
+End
+
+#O
+Vnum 39823
+Nest 1
+Name battleworn jerkin junk~
+ShD  a Battleworn jerkin~
+Desc A Battleworn jerkin lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe battleworn jerkin junk provenance~ a Battleworn jerkin, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 2 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339922000.
+~
+End
+
+#O
+Vnum 39825
+Nest 1
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine leggings common provenance~ Fine leggings, item level 51.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339664000.
+~
+End
+
+#O
+Vnum 39826
+Nest 1
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 51.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339595000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name sound ring common~
+ShD  a Sound ring~
+Desc A Sound ring lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+ExDe sound ring common provenance~ a Sound ring, item level 51.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339207000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39823
+Nest 1
+Name frayed jerkin junk~
+ShD  a Frayed jerkin~
+Desc A Frayed jerkin lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 51.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339540000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 1
+Name keen dirk magic~
+ShD  a Keen dirk~
+Desc A Keen dirk lies here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  2 5 9 2 0
+Affect -1 51 -1 3 18 0 0
+ExDe keen dirk magic provenance~ a Keen dirk, item level 51.
+Quality: magic; made for a thief.
+Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339240000.
+~
+End
+
+#O
+Vnum 725
+Nest 1
+Wear -1
+Lev  46
+Cost 9500000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 5720
+Nest 1
+Wear -1
+Lev  50
+Cost 90000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 7649
+Nest 1
+Wear -1
+Lev  45
+Cost 9500000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 10004
+Nest 1
+ExtF 2100545
+Wear -1
+Lev  50
+Cost 30000000
+Cond 100
+Repd 0
+Affect -1 50 -1 -4 4 0 0
+End
+
+#O
+Vnum 28128
+Nest 1
+Wear -1
+Lev  45
+Cost 2450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 10006
+Nest 1
+ExtF 2100544
+Wear -1
+Lev  49
+Cost 40000000
+Cond 100
+Repd 0
+Affect -1 49 -1 -1 3 0 0
+End
+
+#O
+Vnum 724
+Nest 1
+Wear -1
+Lev  30
+Cost 5000000
+Cond 100
+Repd 0
+Affect -1 30 -1 -4 21 0 0
+End
+
+#O
+Vnum 717
+Nest 1
+Wear -1
+Lev  40
+Cost 4500000
+Cond 98
+Repd 0
+Affect -1 40 -1 4 22 0 0
+End
+
+#O
+Vnum 717
+Nest 1
+Wear -1
+Lev  40
+Cost 4500000
+Cond 100
+Repd 0
+Affect -1 40 -1 2 21 0 0
+End
+
+#O
+Vnum 725
+Nest 1
+Wear -1
+Lev  46
+Cost 9500000
+Cond 100
+Repd 0
+Affect -1 46 -1 1 23 0 0
+End
+
+#O
+Vnum 7651
+Nest 1
+ExtF 20
+Wear -1
+Lev  43
+Cost 9500000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3609
+Nest 1
+ExtF 21
+Wear -1
+Lev  30
+Cost 40000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29215
+Nest 1
+Wear -1
+Lev  51
+Cost 50000000
+Cond 100
+Repd 0
+Affect -1 51 -1 -11 13 0 0
+End
+
+#O
+Vnum 10004
+Nest 1
+ExtF 2100545
+Wear -1
+Lev  50
+Cost 30000000
 Cond 100
 Repd 0
 End
 
 #O
 Vnum 29206
-Nest 0
+Nest 1
 Wear -1
 Lev  50
 Cost 20000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 16013
+Nest 1
+Wear -1
+Lev  41
+Cost 14980000
 Cond 100
 Repd 0
 End
@@ -449,94 +1114,6 @@ Cost 15000000
 Cond 91
 Repd 0
 Val  0 0 -1 0 0
-End
-
-#O
-Vnum 10004
-Nest 0
-ExtF 2100545
-Wear -1
-Lev  50
-Cost 30000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29215
-Nest 0
-Wear -1
-Lev  51
-Cost 50000000
-Cond 100
-Repd 0
-Affect -1 51 -1 -11 13 0 0
-End
-
-#O
-Vnum 3609
-Nest 0
-ExtF 21
-Wear -1
-Lev  30
-Cost 40000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 7651
-Nest 0
-ExtF 20
-Wear -1
-Lev  43
-Cost 9500000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 725
-Nest 0
-Wear -1
-Lev  46
-Cost 9500000
-Cond 100
-Repd 0
-Affect -1 46 -1 1 23 0 0
-End
-
-#O
-Vnum 717
-Nest 0
-Wear -1
-Lev  40
-Cost 4500000
-Cond 100
-Repd 0
-Affect -1 40 -1 2 21 0 0
-End
-
-#O
-Vnum 717
-Nest 0
-Wear -1
-Lev  40
-Cost 4500000
-Cond 98
-Repd 0
-Affect -1 40 -1 4 22 0 0
-End
-
-#O
-Vnum 724
-Nest 0
-Wear -1
-Lev  30
-Cost 5000000
-Cond 100
-Repd 0
-Affect -1 30 -1 -4 21 0 0
 End
 
 #O
@@ -570,117 +1147,6 @@ Cost 0
 Cond 100
 Repd 0
 Affect -1 48 -1 1 3 0 0
-End
-
-#O
-Vnum 10006
-Nest 0
-ExtF 2100544
-Wear -1
-Lev  49
-Cost 40000000
-Cond 100
-Repd 0
-Affect -1 49 -1 -1 3 0 0
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
 End
 
 #O
@@ -775,16 +1241,6 @@ Repd 0
 End
 
 #O
-Vnum 28128
-Nest 0
-Wear -1
-Lev  45
-Cost 2450000
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 24580
 Nest 0
 Wear 13
@@ -815,68 +1271,6 @@ Repd 0
 End
 
 #O
-Vnum 10004
-Nest 0
-ExtF 2100545
-Wear -1
-Lev  50
-Cost 30000000
-Cond 100
-Repd 0
-Affect -1 50 -1 -4 4 0 0
-End
-
-#O
-Vnum 7649
-Nest 0
-Wear -1
-Lev  45
-Cost 9500000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 5720
-Nest 0
-Wear -1
-Lev  50
-Cost 90000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 725
-Nest 0
-Wear -1
-Lev  46
-Cost 9500000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name keen dirk magic~
-ShD  a Keen dirk~
-Desc A Keen dirk lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen dirk magic provenance~ a Keen dirk, item level 51.
-Quality: magic; made for a thief.
-Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339240000.
-~
-End
-
-#O
 Vnum 39834
 Nest 0
 Name sound torc common~
@@ -895,21 +1289,6 @@ ExDe sound torc common provenance~ a Sound torc, item level 51.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
 Vnum 39824
 Nest 0
 Name cracked coif junk~
@@ -924,111 +1303,6 @@ Val  9 9 9 9 0
 ExDe cracked coif junk provenance~ a Cracked coif, item level 51.
 Quality: junk; made for a thief.
 Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339421000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name frayed jerkin junk~
-ShD  a Frayed jerkin~
-Desc A Frayed jerkin lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 51.
-Quality: junk; made for a thief.
-Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339540000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound ring common~
-ShD  a Sound ring~
-Desc A Sound ring lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-ExDe sound ring common provenance~ a Sound ring, item level 51.
-Quality: common; made for a thief.
-Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339207000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 51.
-Quality: common; made for a warrior.
-Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339595000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 51.
-Quality: common; made for a thief.
-Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339664000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name battleworn jerkin junk~
-ShD  a Battleworn jerkin~
-Desc A Battleworn jerkin lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe battleworn jerkin junk provenance~ a Battleworn jerkin, item level 51.
-Quality: junk; made for a thief.
-Found by Astarte on floor 2 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339922000.
 ~
 End
 
@@ -1051,165 +1325,6 @@ ExDe sound kite shield common provenance~ a Sound kite shield, item level 51.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name frayed cape junk~
-ShD  a Frayed cape~
-Desc A Frayed cape lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed cape junk provenance~ a Frayed cape, item level 51.
-Quality: junk; made for a thief.
-Found by Astarte on floor 1 of The Grey Warrens (run 4), 2026-12-04; serial 1796350654000.
-~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked band junk~
-ShD  a Cracked band~
-Desc A Cracked band lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-ExDe cracked band junk provenance~ a Cracked band, item level 51.
-Quality: junk; made for a thief.
-Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796351865000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine buckler common~
-ShD  a Fine buckler~
-Desc A Fine buckler lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine buckler common provenance~ a Fine buckler, item level 51.
-Quality: common; made for a necromancer.
-Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796350695000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 51.
-Quality: common; made for a thief.
-Found by Astarte on floor 2 of The Grey Warrens (run 4), 2026-12-04; serial 1796353630000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name rusted sash junk~
-ShD  a Rusted sash~
-Desc A Rusted sash lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted sash junk provenance~ a Rusted sash, item level 51.
-Quality: junk; made for a thief.
-Found by Astarte on floor 3 of The Grey Warrens (run 4), 2026-12-04; serial 1796353654000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
 Vnum 39820
 Nest 0
 Name keen dagger magic~
@@ -1226,121 +1341,6 @@ Affect -1 51 -1 3 18 0 0
 ExDe keen dagger magic provenance~ a Keen dagger, item level 51.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of The Unlit Expanse (run 5), 2026-12-04; serial 1796391829000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39805
-Nest 0
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name champions dirk fox magic~
-ShD  a Champion's dirk of the Fox~
-Desc A Champion's dirk of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 2 2 0 0
-ExDe champions dirk fox magic provenance~ a Champion's dirk of the Fox, item level 51.
-Quality: magic; made for a thief.
-Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796580862000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gauntlets junk~
-ShD  Battleworn gauntlets~
-Desc Battleworn gauntlets lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 51.
-Quality: junk; made for a thief.
-Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581118000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cracked stiletto junk~
-ShD  a Cracked stiletto~
-Desc A Cracked stiletto lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  2 5 6 2 0
-ExDe cracked stiletto junk provenance~ a Cracked stiletto, item level 51.
-Quality: junk; made for a thief.
-Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581166000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain leggings common provenance~ Plain leggings, item level 51.
-Quality: common; made for a thief.
-Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796581226000.
 ~
 End
 
