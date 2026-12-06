@@ -32145,3 +32145,11 @@
 1796570791	laid	-	0	0	-	882	herb	41	a sprig of mistletoe	29284	korzath2.are	scatter
 1796570791	laid	-	0	0	-	883	component	78	a vial of demons blood	25109	underdrk.are	scatter
 1796570851	laid	-	0	0	-	884	herb	39	a chervil leaf	15079	campus.are	scatter
+1796570929	area	Misery	54	2401	dresden.are	dungeon.are	dresden.are	288	goto
+1796570929	cmd	Misery	54	2401	dresden.are	standing	100	0	-	goto	2401	Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796570930	cmd	Misery	54	2401	dresden.are	standing	100	0	-	gossip	Welcome to Times of Chaos!	You gossip 'Welcome to Times of Chaos!'	-	-
+1796570930	cmd	Misery	54	2401	dresden.are	standing	100	0	-	question	Where is Mud School?	You question 'Where is Mud School?'	-	-
+1796570930	cmd	Misery	54	2401	dresden.are	standing	100	0	-	who		[54 Dwarf   Kngt  ] [*Fors] Misery... the man, the myth, the legend.  // Players found: 1	-	-
+1796570930	cmd	Misery	54	2401	dresden.are	standing	100	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796570930	laid	-	0	0	-	885	herb	45	a sarsaparilla vine	8307	marsh.are	scatter
+1796570930	laid	-	0	0	-	886	herb	43	a sprig of hyssop	8307	marsh.are	scatter
