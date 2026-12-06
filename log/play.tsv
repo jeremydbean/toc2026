@@ -31394,3 +31394,8 @@
 1796517912	death	Ravagger	14	40042	dungeon.are	mob 39810 a skeleton	killer_lvl=13 last=15 stab hp_before=-3 from=39810 age=0s big=15 stab from=39810 age=0s max_hp=186 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=26 burst_secs=3 cause=(violence)
 1796517912	area	Ravagger	14	4216	dresden.are	dungeon.are	dresden.are	3768	death
 1796517913	census	-	0	0	-	herbs=63/150 components=38/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=27 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=10 secs=900
+1796517918	cmd	Ravagger	14	4216	dresden.are	resting	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1796517924	cmd	Ravagger	14	4208	dresden.are	resting	0	0	-	down		You stand up. // Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a	-	+
+1796517926	cmd	Ravagger	14	4208	dresden.are	standing	0	0	-	equipment		You are using: // Nothing.	-	-
+1796517928	cmd	Ravagger	14	4208	dresden.are	standing	0	0	-	inventory		You are carrying: //      Nothing.	-	-
+1796517939	cmd	Ravagger	14	4208	dresden.are	standing	0	0	-	help	dy	DYING DEATH CORPSE CORPSES // When you die you wake in the Death Room, just above the Temple altar, // resting, with your spells gone.  Your corpse stays where you fell with	-	+
