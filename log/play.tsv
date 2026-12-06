@@ -31901,3 +31901,8 @@
 1796520527	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look	hol	A spare, grey man in a long coat of faded green, with a ring of old iron // keys at his belt and a lantern that never seems to need oil.  He has // watched more people go down those stairs than he will say, and he counts	-	+
 1796520535	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	help	dun	HYRULE DUNGEONS // Hyrule lies inside the arcade cabinet in the Games Room on the university // campus: ENTER CABINET.  RECALL works on its open land, not in the nine	-	+
 1796520559	laid	-	0	0	-	1177	component	54	eye of newt	9422	mobfact.are	scatter
+1796520566	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	practice	or	But there is no one here to teach you!	-	-
+1796520571	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	practice	orc	But there is no one here to teach you!	-	-
+1796520576	area	Ravagger	14	8	limbo.are	dungeon.are	limbo.are	141	pray
+1796520576	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	pray		You bow your head in prayer.  The world falls away in a curl of incense, and you open your eyes somewhere else. // The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the	-	+
+1796520589	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	help	 oracle	ORACLE PRAY ASK SEER // Syntax: pray //         ask <question>       in her sanctum	-	+
