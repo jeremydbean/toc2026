@@ -31005,3 +31005,9 @@
 1796515196	cmd	Ravagger	12	40017	dungeon.are	standing	83	0	-	look		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
 1796515199	cmd	Ravagger	12	40018	dungeon.are	standing	83	0	-	west		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
 1796515205	cmd	Ravagger	12	40018	dungeon.are	standing	83	0	-	open	ch	Ok.	-	-
+1796515208	cmd	Ravagger	12	40018	dungeon.are	standing	83	0	-	look	in ch	An old chest contains: //      1020 silver coins //      [Junk] a Rusted kite shield	-	-
+1796515213	coin	Ravagger	12	40018	dungeon.are	+102000	loot	get	an old chest	9548131
+1796515213	got	Ravagger	12	40018	dungeon.are	39829	a Rusted kite shield	armor	12	61248	get	an old chest
+1796515213	cmd	Ravagger	12	40018	dungeon.are	standing	83	0	-	get	all ch	You get 1020 silver coins from an old chest. // You get a Rusted kite shield from an old chest. // About the same as an empty slot.	-	-
+1796515213	census	-	0	0	-	herbs=21/150 components=12/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=19 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=19 secs=900
+1796515218	cmd	Ravagger	12	40018	dungeon.are	standing	83	0	-	drop	shi	You drop a Rusted kite shield.	-	-
