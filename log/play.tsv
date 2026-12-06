@@ -31647,3 +31647,13 @@
 1796519569	area	Ravagger	14	39800	dungeon.are	limbo.are	dungeon.are	101	down
 1796519569	cmd	Ravagger	14	39800	dungeon.are	standing	100	1	-	down		The world settles gently back around you. // The Oracle closes her eyes and fades from view. // The Dungeon Warden's Hall	-	+
 1796519577	cmd	Ravagger	14	40000	dungeon.are	standing	100	12	-	dungeon	start	Found for you: a Grim ring. // Upgrade: +3% damage per round over a ring [Magic]. // Found for you: a Plain girdle.	-	+
+1796519584	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	east		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1796519586	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	kill	or	Your punch grazes the orc. // Your punch injures the orc.	-	-
+1796519591	cmd	Ravagger	14	40001	dungeon.are	fighting	100	0	fight	kick		Your kick grazes the orc.	-	-
+1796519593	cmd	Ravagger	14	40001	dungeon.are	fighting	100	0	fight	trip		Your trip misses the orc.	-	-
+1796519594	got	Ravagger	14	40001	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the orc
+1796519594	got	Ravagger	14	40001	dungeon.are	39827	Grim gloves of the Hawk	armor	14	142912	autoloot	corpse of the orc
+1796519594	coin	Ravagger	14	40001	dungeon.are	+1	loot	autoloot	corpse of the orc	9701673
+1796519594	coin	Ravagger	14	40001	dungeon.are	+22	loot	(violence)	corpse of the orc	9701695
+1796519608	laid	-	0	0	-	1132	herb	44	a sprig of aconite	2447	dresden.are	scatter
+1796519612	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	wear	gl	You stop using comfortable leather gloves. // You wear Grim gloves of the Hawk on your hands.	-	-
