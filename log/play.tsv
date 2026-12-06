@@ -31546,3 +31546,7 @@
 1796518796	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	wear	dipl	You do not have that item.	-	-
 1796518798	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 4) a loaf of hearth bread //      a flawed ruby	-	+
 1796518804	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796518811	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look	in cor	Corpse of Ravagger contains: //      Nothing.	-	-
+1796518813	census	-	0	0	-	herbs=73/150 components=44/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=16 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=0 secs=900
+1796518815	coin	Ravagger	14	39800	dungeon.are	+28	loot	sacrifice	-	9701646
+1796518815	cmd	Ravagger	14	39800	dungeon.are	standing	100	12	-	sacrifice	cor	The Gods give you 28 copper coins for your sacrifice.	-	-
