@@ -9561,3 +9561,13 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - Still tuning version 17 (fields added to existing rows, as champion_first was). `devent_builtin_rows` must match tuning.dat (test_dungeon_events checks it). DUNGEON EVENTS prints `ambush room <vnum>, <n> steps in`.
 - Tests: tests/test_dungeon_events.py (placement live test checks the steps; the solo encounter expects 1-2).
 - Same day: `src/changes.c` CHANGES_MAX was 400 and load_changes stopped there silently, so the 401st entry in area/changes.dat went unread. Now 2000, with a bug line if reached; test_changes checks the file stays under half the cap.
+
+
+## Normal dungeon deaths and the warding shrine (Dec 6, 2026)
+- Cause: Normal deaths were all to 2-3 creatures at once. Trash blows were the world's median up to level 20 but about 2x it at 49-55 (the loader raises mob damroll to >= 3/4 level; compare with that, not raw .are dice).
+- Normal only (not hard, tier 0): trash blow capped at `dummy_typical_blow(level)` (dummy.c, median within a level) x `DUNGEON_TRASH_WORLD_BLOW` x dmg_mult in `dungeon_mob_new`.
+- Warding shrine obj 39809 (`OBJ_VNUM_DUNGEON_WARD`, fixture) in each Normal floor's entry: DUNGEON SHRINE = haste+sanc 30 ticks, once per member per floor (`ward[]`); `dungeon_ward_notice` tells arrivals (dungeon_move + move_char).
+- Solo Normal: no ambushes (`dev_solo_normal`); event groups via `dev_size` with `event.size solo 1 2` (1 before floor 4, max 2 from floor 4); `dungeon_waits_turn` in `multi_hit` makes extra dungeon creatures hold blows on floors 1-3.
+- Staff test runs (`run->test`) are exempt from the solo rules so every event still shows at full size.
+- Don't add fields to main tuning rows casually: they are required, and an old `tuning.live.dat` would then fail to load. `event.*` rows layer per field and are safe.
+- Tests: tests/test_dungeon_ward.py. Design notes: wiki/dungeon-design.md section 15.

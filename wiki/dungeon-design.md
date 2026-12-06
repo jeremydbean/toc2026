@@ -566,7 +566,7 @@ nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_leve
 nightmare.loot    rare 0.12 epic 0.15 legendary 0.15 cap 2
 event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35
 event.room        ambush 10 trap 10 ambush_max 2 ambush_near 3 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50
-event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 ambush_solo 1 2 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4
+event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 ambush_solo 1 2 solo 1 2 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4
 event.power       lesser 0.5 elite 0.75 champion_hp 1.5 champion_dmg 0.85 elite_hp 3 elite_dmg 1.2 elite_affixes 2 3 mimic_hp 2.5 runner_hp 2 challenge_hp 0.6
 event.timers      runner 8 merchant 100 challenge 30 wave 20 patrol 4 blessing 10
 event.reward      champion 35 runner 6 mimic 3 chest 2 challenge 3 price 2
@@ -701,3 +701,58 @@ healing room on each floor, and Hermie to help anyone struggling.
   the log row's `party=` says which. Still tuning version 17 (two fields
   in rows it has). DUNGEON EVENTS lists each ambush room's steps in. A
   staff-made ambush (DUNGEON EVENT AMBUSH) is placed where staff stand.
+
+
+## 15. Why Normal players kept dying, and the warding shrine (Dec 6, 2026)
+
+Owner: "Just figure out why people keep dying so bad and fix that.  Let's
+just add haste and sanc to the shrine at the beginning and make sure people
+see it", then "maybe no ambushes unless in a group?", "or ambushes can
+happen in hard or nightmare", "the 2 creatures that attack you at the same
+time should only start appearing on floor 4".
+
+**What the logs showed.** Every Normal death since the Dec 3 damroll fix
+was to two or three creatures at once: a solo level 14 monk to a 2-creature
+ambush on top of the creature already in the room, then to a patrol of
+three that followed him through three flights (two minutes after Hermie's
+haste and sanctuary); a solo level 51 thief nearly died to four ambushers
+in his first seconds. One at a time, an ordinary creature was about a
+world creature's worth: hit points 0.55 of `dummy_typical_hp`, blow from
+`dungeon_curve_damage` x 0.85. Measured against the world (the loader
+raises every mobile's damage bonus to at least 3/4 of its level), that
+blow is the world's median up to level 20, but 1.4x at 30, 1.5x at 40 and
+about 2x at 49-55.
+
+**Changes (Normal only: not Hard, no Nightmare tier).**
+- Ordinary creatures (an event's too) strike at most
+  `dummy_typical_blow(level)` x `DUNGEON_TRASH_WORLD_BLOW` (1.0) x the
+  party/gear multiplier. `dummy_typical_blow` (dummy.c) is the median of
+  dice average plus bonus over every prototype within a level, as loaded,
+  cached per level. Guardians and bosses keep the curve. A code constant,
+  not a tuning field: main tuning rows require every field, so a new one
+  would make an older `tuning.live.dat` (the nightly auto-balancer's)
+  refuse to load.
+- A warding shrine (obj 39809, `OBJ_VNUM_DUNGEON_WARD`, a fixture) stands
+  in each floor's entry room (not the vault level). DUNGEON SHRINE there:
+  haste and sanctuary for `DUNGEON_WARD_TICKS` (30) ticks, once a floor
+  for each member (`DUNGEON_MEMBER.ward[]`), lengthening a shorter one;
+  it does not count as using a shrine for the no-shrine achievement. Each
+  member arriving where one stands that has not warded them on that floor
+  is told so in yellow (`dungeon_ward_notice`, from `dungeon_move` and
+  `move_char`). The log row is `ward`. Hermie now names it too.
+- A member alone (`dungeon_event_members` <= 1): no ambush rooms are
+  placed (the rolls are still drawn, so the floor's other rolls do not
+  move) and one that springs does nothing (`dev_solo_normal`). Groups,
+  Hard and Nightmare keep ambushes (solo Hard still `ambush_solo 1 2`).
+- Alone, patrols, champion packs, alarms and an elite's band are held by
+  `event.size solo 1 2` (`dev_size`): 1 on floors 1-3, at most 2 from
+  floor 4 (`DEV_SOLO_PAIR_FLOOR`); an elite counts in his band. One draw
+  either way.
+- Alone, on floors 1-3 and the vault level, only the creature the member
+  is fighting strikes them: any other dungeon creature on them holds its
+  blows (`dungeon_waits_turn`, checked at the top of `multi_hit`) until
+  that one falls (`DUNGEON_SOLO_PAIR_FLOOR` 4).
+- A staff test run (DUNGEON START TEST, `run->test`) keeps the old event
+  sizes, ambushes and blows-at-once, so staff can still see every event.
+- Still tuning version 17: `solo` is a new field in an `event.*` row,
+  which is laid over its default field by field.

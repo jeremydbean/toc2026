@@ -15,6 +15,7 @@
 
 #include <ctype.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 #include <time.h>
 
@@ -409,6 +410,63 @@ long dummy_typical_hp( int level )
     /* Nothing in the world at that level: give the curve rather than
        a zero, and say nothing false. */
     cache[level] = count > 0 ? total / count : (long)level * 20 + 20;
+    cached[level] = true;
+    return cache[level];
+}
+
+
+/*
+ * What a mobile of this level typically strikes for: the median of its
+ * damage dice and bonus (one_hit's blow before skills), over every
+ * mobile in the world within a level of it. A median, not a mean: a few
+ * quest and boss mobiles hit many times harder than their neighbours.
+ * The dungeons hold their ordinary creatures to it in Normal (owner,
+ * Dec 6, 2026: players kept dying to them; they struck about twice as
+ * hard as anything in the world of their level). Cached as above.
+ */
+static int dummy_cmp_long( const void *a, const void *b )
+{
+    long x = *(const long *) a, y = *(const long *) b;
+
+    return x < y ? -1 : x > y ? 1 : 0;
+}
+
+long dummy_typical_blow( int level )
+{
+    extern MOB_INDEX_DATA *mob_index_hash[MAX_KEY_HASH];
+    static long cache[MAX_LEVEL + 1];
+    static bool cached[MAX_LEVEL + 1];
+    static long seen[4096];
+    MOB_INDEX_DATA *proto;
+    int count = 0;
+    int bucket;
+
+    level = URANGE( 0, level, MAX_LEVEL );
+
+    if ( cached[level] )
+        return cache[level];
+
+    for ( bucket = 0; bucket < MAX_KEY_HASH; bucket++ )
+    {
+        for ( proto = mob_index_hash[bucket]; proto != NULL;
+              proto = proto->next )
+        {
+            if ( proto->level < level - 1 || proto->level > level + 1
+            ||   count >= (int) ( sizeof(seen) / sizeof(seen[0]) ) )
+                continue;
+            seen[count++] = (long)proto->damage[DICE_BONUS]
+                          + ( (long)proto->damage[DICE_NUMBER]
+                              * ( proto->damage[DICE_TYPE] + 1 ) ) / 2;
+        }
+    }
+
+    if ( count > 0 )
+    {
+        qsort( seen, (size_t) count, sizeof(seen[0]), dummy_cmp_long );
+        cache[level] = UMAX( 1, seen[count / 2] );
+    }
+    else
+        cache[level] = (long)level / 2 + 4;     /* nothing near: a plain curve */
     cached[level] = true;
     return cache[level];
 }

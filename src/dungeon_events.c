@@ -40,6 +40,7 @@
 #include "dungeon_loot.h"
 #include "dungeon_events.h"
 #include "dungeon_renown.h"     /* the champions-or-elites bounty */
+#include "dungeon_tiers.h"      /* Nightmare tiers: Normal's solo rules skip them */
 
 extern char * const dir_name[];      /* act_move.c */
 
@@ -92,7 +93,7 @@ static const char *const dev_bless_word[DBLESS_N] =
 static const char devent_builtin_rows[] =
     "event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35\n"
     "event.room        ambush 10 trap 10 ambush_max 2 ambush_near 3 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50\n"
-    "event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 ambush_solo 1 2 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4\n"
+    "event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 ambush_solo 1 2 solo 1 2 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4\n"
     "event.power       lesser 0.5 elite 0.75 champion_hp 1.5 champion_dmg 0.85 elite_hp 3 elite_dmg 1.2 elite_affixes 2 3 mimic_hp 2.5 runner_hp 2 challenge_hp 0.6\n"
     "event.timers      runner 8 merchant 100 challenge 30 wave 20 patrol 4 blessing 10\n"
     "event.reward      champion 35 runner 6 mimic 3 chest 2 challenge 3 price 2\n"
@@ -108,6 +109,7 @@ typedef struct devent_tuning
     /* event.size: least and most */
     double s_champion[2], s_champion_first[2], s_elite[2], s_patrol[2], s_ambush[2], s_wave[2];
     double s_ambush_solo[2];
+    double s_solo[2];       /* Normal, a member alone: a group's size at most (Dec 6, 2026) */
     double s_challenge[2], s_alarm[2], s_merchant[2];
     /* event.power */
     double lesser, elite_strength, champion_hp, champion_dmg, elite_hp, elite_dmg;
@@ -158,6 +160,7 @@ static const DEV_FIELD dev_fields[] =
     DF( "event.size", "patrol", 2, 1, 8, true, s_patrol ),
     DF( "event.size", "ambush", 2, 1, 8, true, s_ambush ),
     DF( "event.size", "ambush_solo", 2, 1, 8, true, s_ambush_solo ),
+    DF( "event.size", "solo", 2, 1, 8, true, s_solo ),
     DF( "event.size", "wave", 2, 1, 8, true, s_wave ),
     DF( "event.size", "challenge", 2, 1, 12, true, s_challenge ),
     DF( "event.size", "alarm", 2, 1, 8, true, s_alarm ),
@@ -828,6 +831,44 @@ static const char *const dev_elite_titles[] =
 
 /* ============================================================ making */
 
+/* A Normal run (not Hard, no Nightmare tier) with one member in it: no
+   ambushes, and every group smaller (owner, Dec 6, 2026: "Just figure out
+   why people keep dying so bad and fix that", "maybe no ambushes unless in
+   a group?", "or ambushes can happen in hard or nightmare"). Every death
+   in Normal since Dec 3 was to two or three creatures at once. A staff
+   test run (DUNGEON START TEST) still rolls every event at full size. */
+static bool dev_solo_normal( const DEVENT_FLOOR *fi )
+{
+    CHAR_DATA *who[DUNGEON_MAX_PARTY];
+
+    return !fi->hard && !fi->test && dungeon_run_tier( fi->run_id ) == 0
+        && dungeon_event_members( fi->run_id, who, DUNGEON_MAX_PARTY ) <= 1;
+}
+
+/* A group's size from its event.size row: for a member alone in Normal
+   held to event.size solo, less `less` (an elite counts in his band) --
+   its least on floors 1-3, and its most only from floor
+   DEV_SOLO_PAIR_FLOOR (owner, Dec 6, 2026: "the 2 creatures should only
+   start appearing on floor 4"). One draw either way, so the floor's other
+   rolls are unchanged. */
+#define DEV_SOLO_PAIR_FLOOR     4
+
+static int dev_size( const DEVENT_FLOOR *fi, DRNG *r, const double *size, int less )
+{
+    const DEVENT_TUNING *tu = dev_tuning();
+    int lo = (int) size[0], hi = (int) size[1];
+
+    if ( dev_solo_normal( fi ) )
+    {
+        int top = (int) ( fi->floor + 1 >= DEV_SOLO_PAIR_FLOOR ? tu->s_solo[1] : tu->s_solo[0] );
+
+        hi = UMIN( hi, UMAX( 0, top - less ) );
+        lo = UMIN( lo, UMAX( 0, (int) tu->s_solo[0] - less ) );
+        lo = UMIN( lo, hi );
+    }
+    return drng_range( r, lo, hi );
+}
+
 /* A champion pack; `force` an affix staff named, or -1. */
 static void dev_make_pack( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, int room, int force )
 {
@@ -841,9 +882,9 @@ static void dev_make_pack( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, int r
     /* A run's first floor meets a smaller pack (owner, 2026-12-04: three
        at full strength nearly killed a well-geared thief on floor 1). */
     if ( fi->floor == 0 )
-        n = drng_range( r, (int) tu->s_champion_first[0], (int) tu->s_champion_first[1] );
+        n = dev_size( fi, r, tu->s_champion_first, 0 );
     else
-        n = drng_range( r, (int) tu->s_champion[0], (int) tu->s_champion[1] );
+        n = dev_size( fi, r, tu->s_champion, 0 );
     level = fi->foe + drng_range( r, -2, 0 );
     look = dungeon_event_look( fi->run_id, r, level );
     /* One affix the pack shares: never the summoner's (four of them). */
@@ -907,7 +948,7 @@ static void dev_make_elite( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, int 
                   elite->description != NULL ? elite->description : "" );
         dev_set( &elite->description, buf );
     }
-    n = drng_range( r, (int) tu->s_elite[0], (int) tu->s_elite[1] );
+    n = dev_size( fi, r, tu->s_elite, 1 );     /* the elite and his band */
     for ( i = 0; i < n; i++ )
     {
         int ml = fi->foe + drng_range( r, -3, -1 );
@@ -932,7 +973,7 @@ static void dev_make_patrol( const DEVENT_FLOOR *fi, DEV_FLOOR *df, DRNG *r, int
 
     if ( g < 0 )
         return;
-    n = drng_range( r, (int) tu->s_patrol[0], (int) tu->s_patrol[1] );
+    n = dev_size( fi, r, tu->s_patrol, 0 );
     level = fi->foe + drng_range( r, -2, 0 );
     look = dungeon_event_look( fi->run_id, r, level );
     for ( i = 0; i < n; i++ )
@@ -1357,6 +1398,7 @@ void dungeon_events_floor_made( int run_id, int f )
     DRNG r;
     uint32_t used = 0;
     int i, room, n, dist[DLAYOUT_MAX_ROOMS];
+    bool solo;
 
     if ( !dungeon_event_floor( run_id, f, &fi ) || ( df = dev_floor_of( &fi, true ) ) == NULL )
         return;
@@ -1401,10 +1443,11 @@ void dungeon_events_floor_made( int run_id, int f )
        ambushers in his run's first seconds, and Hermie had to come). */
     dev_steps( &fi, dist );
     n = 0;
+    solo = dev_solo_normal( &fi );  /* Normal alone: none (Dec 6, 2026); the draws still made */
     for ( i = 0; i < fi.count; i++ )
         if ( drng_range( &r, 1, 100 ) <= tu->ambush && n < (int) tu->ambush_max
         &&   dev_plain_room( &fi, i ) && !( used & ( 1u << i ) )
-        &&   dist[i] > (int) tu->ambush_near )
+        &&   dist[i] > (int) tu->ambush_near && !solo )
         {
             df->ambush |= 1u << i;
             used |= 1u << i;
@@ -1940,13 +1983,18 @@ void dungeon_events_round( void )
 static void dev_ambush( const DEVENT_FLOOR *fi, DEV_FLOOR *df, CHAR_DATA *ch, int idx )
 {
     const DEVENT_TUNING *tu = dev_tuning();
-    int g = dev_group_new( df, DEV_AMBUSH, idx ), n, i, level, made = 0, party;
+    int g, n, i, level, made = 0, party;
     CHAR_DATA *who[DUNGEON_MAX_PARTY];
     const double *size;
     DRNG r;
     char fields[180];
 
     df->ambush &= ~( 1u << idx );
+    /* Normal alone: no ambush (a group's member who walked on alone, the
+       rest gone, since the floor was made with them). */
+    if ( dev_solo_normal( fi ) )
+        return;
+    g = dev_group_new( df, DEV_AMBUSH, idx );
     drng_seed( &r, fi->seed, DEVENT_STREAM, (uint32_t) ( 100 + fi->floor * DLAYOUT_MAX_ROOMS + idx ) );
     /* A member alone meets a smaller one (event.size ambush_solo). */
     party = dungeon_event_members( fi->run_id, who, DUNGEON_MAX_PARTY );
@@ -2025,7 +2073,7 @@ static void dev_trap( const DEVENT_FLOOR *fi, DEV_FLOOR *df, CHAR_DATA *ch, int 
         act( "{0BA wire snaps under $n, and an alarm bell clangs through the halls!{00", ch, NULL,
              NULL, TO_ROOM );
         drng_seed( &r, fi->seed, DEVENT_STREAM, (uint32_t) ( 300 + fi->floor * DLAYOUT_MAX_ROOMS + idx ) );
-        n = drng_range( &r, (int) tu->s_alarm[0], (int) tu->s_alarm[1] );
+        n = dev_size( fi, &r, tu->s_alarm, 0 );
         level = fi->foe + drng_range( &r, -3, -1 );
         for ( i = 0; i < n; i++ )
             if ( dev_spawn( fi, DEV_ALARM, g < 0 ? 31 : g, level,

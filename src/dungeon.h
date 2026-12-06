@@ -45,6 +45,9 @@
 #define OBJ_VNUM_DUNGEON_SPRING 39806
 #define OBJ_VNUM_DUNGEON_BASKET 39807
 #define OBJ_VNUM_DUNGEON_BREAD  39808
+/* Normal's warding shrine at each floor's entry: haste and sanctuary, once
+   a floor for each member (owner, Dec 6, 2026). */
+#define OBJ_VNUM_DUNGEON_WARD   39809
 /* Item template stubs for wave B's loot: 39820 weapon to 39836 stone. */
 #define OBJ_VNUM_DUNGEON_ITEM_LO 39820
 #define OBJ_VNUM_DUNGEON_ITEM_HI 39836
@@ -57,6 +60,8 @@ void  dungeon_update         ( void );  /* each tick (update.c) */
 /* Where things are. */
 bool  dungeon_vnum           ( int vnum );   /* the runtime range */
 bool  dungeon_room           ( const ROOM_INDEX_DATA *room );
+void  dungeon_ward_notice    ( CHAR_DATA *ch );      /* move_char: the entry's warding shrine */
+bool  dungeon_waits_turn     ( const CHAR_DATA *ch, const CHAR_DATA *victim );   /* multi_hit */
 bool  dungeon_guardian_mob   ( const CHAR_DATA *ch );     /* shown (Guardian) */
 void  dungeon_arrival_mark   ( CHAR_DATA *ch, const ROOM_INDEX_DATA *room );
 void  dungeon_arrival_tick   ( CHAR_DATA *ch );

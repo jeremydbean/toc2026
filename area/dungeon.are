@@ -52,6 +52,13 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     or sleeping heals hit points and mana twice as fast, a spring gives
     water (DRINK SPRING, or FILL a waterskin), and a wicker basket holds
     bread: one loaf is a full meal.
+  - In a Normal run, a warding shrine stands where you come in on every
+    floor: DUNGEON SHRINE there gives you haste and sanctuary for half an
+    hour, once a floor for each of you.  Take it before you go on.
+  - In a Normal run alone, the creatures of floors 1 to 3 fight you one
+    at a time: any other waits its turn until the one you are fighting
+    falls.  From floor 4, two may come at you at once.  Hard mode and the
+    Nightmare tiers keep every creature at your throat.
   - In a Normal run, Hermie keeps an eye on you.  Hurt badly, fleeing
     again and again, back after a death, or stuck on a floor for half an
     hour, and she may fly down with haste and sanctuary and a word of
@@ -191,7 +198,13 @@ Each floor rolls its own when it is made; no two alike.
   - Patrols: a few creatures that walk the floor's rooms together.
   - Ambushes: walking into some rooms drops two to four creatures on
     you, once (one or two if you are alone).  Never within three rooms
-    of the start, and never the stair or the guardian's room.
+    of the start, and never the stair or the guardian's room.  In a
+    Normal run there are none for anyone alone: only groups, Hard mode
+    and the Nightmare tiers meet them.
+  - Alone in a Normal run, patrols, champion packs and alarms bring one
+    creature on floors 1 to 3 and at most two on floor 4, and a rare
+    elite walks alone on floors 1 to 3 and with one follower at most on
+    floor 4.
   - Old chests: OPEN CHEST.  Some hold coin and a find; some are mimics
     that wake and fight (a vault's piece when slain); some are cursed and
     loose a wave of guardians: slay them within 20 rounds and the chest
@@ -907,6 +920,21 @@ food~
 E
 bread loaf hearth~
 A round, crusty loaf, still faintly warm.  One is a full meal.
+~
+#39809
+shrine warding ward white stone~
+a warding shrine~
+A warding shrine burns white by the stair: DUNGEON SHRINE for haste and sanctuary.~
+stone~
+12 0 0
+0 0 0 0 0
+1 1000 0 P
+E
+shrine warding ward white stone~
+A pillar of white stone, warm to the touch, set by the stair where every
+delver passes.  Whoever lays a hand on it (DUNGEON SHRINE) is quickened and
+shielded by its light, haste and sanctuary for half an hour: once on each
+floor, for each of you.
 ~
 #39820
 dungeon weapon~

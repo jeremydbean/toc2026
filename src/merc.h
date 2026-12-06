@@ -4343,6 +4343,7 @@ bool    dummy_holds_fire   ( CHAR_DATA *ch );
 void    dummy_left_yard    ( CHAR_DATA *ch );
 bool    dummy_blocks_improve( CHAR_DATA *ch );
 long    dummy_typical_hp   ( int level );
+long    dummy_typical_blow ( int level );
 void    gmcp_send_affects  ( DESCRIPTOR_DATA *d );
 void    gmcp_send_quest    ( DESCRIPTOR_DATA *d );
 void    gmcp_send_target   ( DESCRIPTOR_DATA *d );

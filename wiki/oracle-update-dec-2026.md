@@ -838,7 +838,16 @@ Each floor rolls its own encounters when it is made (HELP DUNGEON EVENTS).
 - Ambushes: up to two rooms a floor drop two to four creatures on whoever
   walks in first (one or two on a member alone, since Dec 5), with a
   warning line. Once only; never within three steps of the start, the
-  stair or the guardian's room.
+  stair or the guardian's room. Since Dec 6 a player alone in a Normal run
+  is never ambushed; groups, Hard and Nightmare still are.
+- Alone in a Normal run (since Dec 6): creatures on floors 1-3 fight you
+  one at a time (others wait their turn); from floor 4 two may at once.
+  Patrols, champion packs and alarms bring one creature before floor 4 and
+  at most two on it. Ordinary creatures there hit no harder than the
+  world's of their level.
+- A warding shrine stands where you come in on every Normal floor (since
+  Dec 6): DUNGEON SHRINE there gives haste and sanctuary for half an hour,
+  once a floor for each player.
 - Event creatures share the floor's experience like any creature: they add
   finds and fights, not experience.
 - Achievements: Feeling Blue (be there when a champion pack's last falls),

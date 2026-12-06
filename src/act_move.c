@@ -1750,6 +1750,7 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
     dungeon_events_entered( ch );
     if ( gone_after_blow( ch, to_room ) )
         return;
+    dungeon_ward_notice( ch );      /* Normal: the entry's warding shrine */
 
     /* The dungeon herald rings his bell and hands a newcomer his
        pamphlet, once a character (dungeon_herald.c). */

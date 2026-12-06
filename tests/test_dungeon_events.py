@@ -126,7 +126,7 @@ class SourceTests(unittest.TestCase):
         pack = events_c[events_c.index("static void dev_make_pack("):]
         pack = pack[:pack.index("\n}\n")]
         self.assertIn("if ( fi->floor == 0 )", pack)
-        self.assertIn("tu->s_champion_first[0]", pack)
+        self.assertIn("dev_size( fi, r, tu->s_champion_first, 0 )", pack)
         self.assertIn("dev_scale( pack[k], tu->champion_hp, tu->champion_dmg );", pack)
         shipped = (ROOT / "area" / "dungeon" / "tuning.dat").read_text(encoding="latin-1")
         self.assertIn(" champion_first 2 3 ", shipped)
@@ -404,21 +404,18 @@ class EncounterTests(unittest.TestCase):
                 beside = room_of(staff, "Zdevboss")
                 self.assertTrue(f1["lo"] <= beside <= f1["hi"])
 
-                # An ambush, once: in, and the shapes drop; out and in again,
-                # nothing.
+                # An ambush room, but alone in a Normal run nothing drops on
+                # them (owner, Dec 6, 2026: "maybe no ambushes unless in a
+                # group?"), and the room is spent.
                 staff.must("dungeon event ambush", "Done")
                 self.assertIn(f"ambush room {beside}", events(staff)[1])
                 staff.sync(f"goto {HALL}")
                 said = mort.sync(way)
-                self.assertIn("An ambush!", said)
+                self.assertNotIn("An ambush!", said)
                 staff.sync(f"goto {beside}")
                 groups, said = events(staff)
-                ambush = of_kind(groups, "ambush")[0]
-                self.assertTrue(1 <= ambush["made"] <= 2, ambush)   # alone: ambush_solo
+                self.assertEqual(of_kind(groups, "ambush"), [], said)
                 self.assertNotIn("ambush room", said)
-                staff.must("dungeon clear", "slain")
-                mort.sync(BACK[way])
-                self.assertNotIn("An ambush!", mort.sync(way))
                 mort.sync(BACK[way])
                 staff.must("restore zdevmort", "restored")
 
@@ -465,7 +462,9 @@ class EncounterTests(unittest.TestCase):
                 staff.sync(f"goto {HALL}")
                 self.assertIn("an alarm bell clangs", mort.sync(way))
                 staff.sync(f"goto {beside}")
-                self.assertGreaterEqual(of_kind(events(staff)[0], "alarm")[0]["standing"], 2)
+                # Alone on floor 1 of a Normal run, an alarm brings one
+                # (event.size solo; owner, Dec 6, 2026).
+                self.assertEqual(of_kind(events(staff)[0], "alarm")[0]["standing"], 1)
                 staff.must("dungeon clear", "slain")
                 mort.sync(BACK[way])
                 staff.must("restore zdevmort", "restored")
@@ -563,6 +562,8 @@ class EncounterTests(unittest.TestCase):
                 staff.sync(f"goto {entry}")
                 staff.must("dungeon event shrine fortune", "Done")
                 staff.sync(f"goto {HALL}")
+                # The entry's warding shrine first (Dec 6, 2026), then this one.
+                self.assertIn("The ward will hold", mort.sync("dungeon shrine"))
                 self.assertIn("fortune favours your kills", mort.sync("dungeon shrine"))
                 self.assertIn("Fortune favours your kills for about 10 more minutes",
                               mort.sync("dungeon"))
@@ -646,7 +647,9 @@ class EncounterTests(unittest.TestCase):
                 self.assertIn("challenge is won", mort.sync("dungeon challenge"))
 
                 rows = event_rows(mud, staff)
-                for want in ("kind=ambush ", "kind=trap action=sprung trap=fire",
+                # Alone in Normal no ambush sprang, and none is logged.
+                self.assertFalse([r for r in rows if "kind=ambush " in r], rows)
+                for want in ("kind=trap action=sprung trap=fire",
                              "kind=trap action=sprung trap=pit", "kind=trap action=avoided how=detect",
                              "kind=trap action=disarmed trap=alarm", "kind=trap action=sprung trap=alarm",
                              "kind=runner action=seen", "kind=runner action=fled",

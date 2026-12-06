@@ -1012,6 +1012,11 @@ void multi_hit( CHAR_DATA *ch, CHAR_DATA *victim, int dt )
     if ( is_treasure_goblin( ch ) || dungeon_event_harmless( ch ) )
 	return;
 
+    /* A Normal dungeon's member alone on floors 1-3 is struck by one
+       creature at a time; the rest wait their turn (dungeon.c). */
+    if ( dungeon_waits_turn( ch, victim ) )
+	return;
+
     if( IS_AFFECTED2(ch, AFF2_STUNNED) )
     {
 	 if( !check_recover(ch) )

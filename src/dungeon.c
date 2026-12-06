@@ -56,6 +56,17 @@
 #include "dungeon_mastery.h"
 #include "db.h"
 
+/* Normal's ordinary creatures strike at most this times the world's
+   typical blow at their level (dummy_typical_blow; Dec 6, 2026). */
+#define DUNGEON_TRASH_WORLD_BLOW    1.0
+/* The warding shrine's haste and sanctuary last this many ticks (minutes;
+   Dec 6, 2026). */
+#define DUNGEON_WARD_TICKS          30
+/* Normal, a member alone: from this floor two creatures may strike them at
+   once; above it one at a time (dungeon_waits_turn; Dec 6, 2026). The
+   events' groups follow the same floor (dungeon_events.c DEV_SOLO_PAIR_FLOOR). */
+#define DUNGEON_SOLO_PAIR_FLOOR     4
+
 extern char * const dir_name[];      /* act_move.c */
 extern const int16_t rev_dir[];
 
@@ -108,6 +119,9 @@ typedef struct dungeon_member
        floor, and whether she has come to them on it. */
     int    flees[DUNGEON_FLOOR_SLOTS];
     bool   hermie[DUNGEON_FLOOR_SLOTS];
+    /* The warding shrine at each floor's entry (Normal; owner, Dec 6,
+       2026): taken on that floor. */
+    bool   ward[DUNGEON_FLOOR_SLOTS];
 } DUNGEON_MEMBER;
 
 typedef struct dungeon_floor
@@ -1580,6 +1594,23 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
          * dmg_mult;
     if ( role == DROLE_BOSS && dungeon_has_affix( run, DAFFIX_STRONG ) )
         blow *= tu->affix_strong_dmg;
+    /* Normal's ordinary creatures strike no harder than the world's own
+       creatures of their level (dummy_typical_blow), times the party and
+       gear multiplier (owner, Dec 6, 2026: "figure out why people keep
+       dying so bad and fix that"). The curve above had them striking 1.5
+       times the world's blow at level 10 and 2.5 times it at 50, on 0.55
+       of its hit points: one at a time about a world creature's worth,
+       but a patrol of three, an ambush or an alarm's pair struck two and
+       three times as hard as anything a player had met at that level,
+       and every death since the curve took hold (Dec 3) was to two or
+       three at once. Hard and Nightmare keep the curve. */
+    if ( role == DROLE_TRASH && !run->hard && dungeon_run_tier( run->id ) == 0 )
+    {
+        double world = (double) dummy_typical_blow( level ) * DUNGEON_TRASH_WORLD_BLOW * dmg_mult;
+
+        if ( blow > world )
+            blow = world;
+    }
     mob->level = (sh_int) level;
     mob->max_hit = (int) URANGE( 10.0, hp, (double) POOL_MAX );
     mob->hit = mob->max_hit;
@@ -1828,6 +1859,14 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
         case DFEAT_HEALING:
             dungeon_healing_room( run, f, fl->room[i], level, party );
             break;
+        case DFEAT_ENTRY:
+            /* Normal's warding shrine by the way in (owner, Dec 6, 2026:
+               "add haste and sanc to the shrine at the beginning and make
+               sure people see it"). Hard and Nightmare go without. */
+            if ( !run->hard && dungeon_run_tier( run->id ) == 0 && f != DUNGEON_BONUS_FLOOR
+            &&   ( pobj = get_obj_index( OBJ_VNUM_DUNGEON_WARD ) ) != NULL )
+                obj_to_room( create_object( pobj, -level ), fl->room[i] );
+            break;
         default:
             break;
         }
@@ -2043,6 +2082,7 @@ static void dungeon_move( CHAR_DATA *ch, ROOM_INDEX_DATA *to, const char *leave,
         char_to_room( pet, to );
     }
     do_look( ch, "auto" );
+    dungeon_ward_notice( ch );
 }
 
 /* Floor f leaves the world: players and anything of theirs to `dest`, the
@@ -2067,6 +2107,7 @@ bool dungeon_is_fixture( const OBJ_DATA *obj )
     vnum = obj->pIndexData->vnum;
     return ( vnum >= OBJ_VNUM_DUNGEON_KEY && vnum <= OBJ_VNUM_DUNGEON_MAP )
         || vnum == OBJ_VNUM_DUNGEON_SPRING || vnum == OBJ_VNUM_DUNGEON_BASKET
+        || vnum == OBJ_VNUM_DUNGEON_WARD
         || ( vnum >= OBJ_VNUM_DEVENT_CHEST && vnum <= OBJ_VNUM_DEVENT_PRIZE );
 }
 
@@ -3560,8 +3601,9 @@ static void dungeon_hermie_visit( DUNGEON_RUN *run, DUNGEON_MEMBER *m, CHAR_DATA
               cheer[number_range( 0, (int) ( sizeof(cheer) / sizeof(cheer[0]) ) - 1 )] );
     act( buf, ch, NULL, NULL, TO_CHAR );
     act( buf, ch, NULL, NULL, TO_ROOM );
-    snprintf( buf, sizeof(buf), "%s says, 'And there's a healing room near the start of "
-              "every floor: sleep there, eat and drink, then go get that gear!'", name );
+    snprintf( buf, sizeof(buf), "%s says, 'Take the warding shrine by every floor's "
+              "stair, and there's a healing room near the start of every floor: sleep there, "
+              "eat and drink, then go get that gear!'", name );
     act( buf, ch, NULL, NULL, TO_CHAR );
     act( buf, ch, NULL, NULL, TO_ROOM );
     snprintf( buf, sizeof(buf), "%s pats you on the head.", name );
@@ -4206,6 +4248,106 @@ static void dungeon_return( CHAR_DATA *ch )
     dungeon_vaults_owed( run, m, ch );
 }
 
+/* The warding shrine's haste or sanctuary on ch for DUNGEON_WARD_TICKS:
+   cast if they lack it, lengthened if a shorter one is on them. True if
+   they have it after. */
+static bool dungeon_ward_cast( CHAR_DATA *ch, const char *spell, long aff )
+{
+    AFFECT_DATA *paf;
+    int sn = skill_lookup( spell );
+
+    if ( sn < 0 || skill_table[sn].spell_fun == NULL )
+        return false;
+    if ( !is_affected( ch, sn ) )
+    {
+        if ( IS_AFFECTED( ch, aff ) )
+            return true;            /* from their gear: nothing to add */
+        ( *skill_table[sn].spell_fun )( sn, UMAX( ch->level, 30 ), ch, (void *) ch );
+    }
+    for ( paf = ch->affected; paf != NULL; paf = paf->next )
+        if ( paf->type == sn && paf->duration >= 0 && paf->duration < DUNGEON_WARD_TICKS )
+            paf->duration = DUNGEON_WARD_TICKS;
+    return is_affected( ch, sn ) || IS_AFFECTED( ch, aff );
+}
+
+/* The room's warding shrine, or NULL. */
+static OBJ_DATA *dungeon_ward_here( const ROOM_INDEX_DATA *room )
+{
+    OBJ_DATA *obj;
+
+    for ( obj = room != NULL ? room->contents : NULL; obj != NULL; obj = obj->next_content )
+        if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_WARD )
+            return obj;
+    return NULL;
+}
+
+/* DUNGEON SHRINE at a floor's warding shrine: haste and sanctuary for
+   whoever asks, once a floor each (a party's members arrive apart). */
+static void dungeon_ward( CHAR_DATA *ch, DUNGEON_RUN *run, DUNGEON_MEMBER *m, OBJ_DATA *obj )
+{
+    char fields[160];
+    bool haste, sanc;
+    int f = -1;
+
+    if ( dungeon_run_at( ch->in_room, &f, NULL ) != run || f < 0 || f >= DUNGEON_FLOOR_SLOTS )
+        return;
+    if ( m->ward[f] )
+    {
+        send_to_char( "The shrine has warded you once on this floor already; the next floor's "
+                      "will ward you again.\n\r", ch );
+        return;
+    }
+    act( "You lay a hand on $p.  Its light wraps around you.", ch, obj, NULL, TO_CHAR );
+    act( "$n lays a hand on $p, and its light wraps around $m.", ch, obj, NULL, TO_ROOM );
+    haste = dungeon_ward_cast( ch, "haste", AFF_HASTE );
+    sanc = dungeon_ward_cast( ch, "sanctuary", AFF_SANCTUARY );
+    m->ward[f] = true;
+    send_to_char( "{07The ward will hold for half an hour.  Go carefully.{00\n\r", ch );
+    snprintf( fields, sizeof(fields), "member=%d floor=%d haste=%d sanctuary=%d", m->serial,
+              dungeon_floor_number( run, f ), haste ? 1 : 0, sanc ? 1 : 0 );
+    dungeon_log_event( run->id, "ward", fields );
+}
+
+/* Normal, a member alone, floors 1-3: only the creature they are fighting
+   strikes them; any other dungeon creature on them waits its turn (owner,
+   Dec 6, 2026: "the 2 creatures that attack you at the same time should
+   only start appearing on floor 4"; every death in Normal since Dec 3 was
+   to two or three at once). True if ch holds its blows this round. */
+bool dungeon_waits_turn( const CHAR_DATA *ch, const CHAR_DATA *victim )
+{
+    const CHAR_DATA *foe;
+    DUNGEON_RUN *run;
+    int f;
+
+    if ( ch == NULL || victim == NULL || !IS_NPC(ch) || ch->dungeon_tag == 0 || IS_NPC(victim)
+    ||   ( foe = victim->fighting ) == NULL || foe == ch || !IS_NPC(foe) || foe->dungeon_tag == 0
+    ||   foe->in_room != victim->in_room
+    ||   ( run = dungeon_run_by_id( DTAG_ID( ch->dungeon_tag ) ) ) == NULL
+    ||   run->hard || run->test || dungeon_run_tier( run->id ) != 0
+    ||   dungeon_member_of( run, victim ) == NULL || dungeon_party_size( run ) > 1 )
+        return false;
+    f = DTAG_FLOOR( ch->dungeon_tag );
+    return f == DUNGEON_BONUS_FLOOR || f + 1 < DUNGEON_SOLO_PAIR_FLOOR;
+}
+
+/* Arriving where a warding shrine stands that has not warded you on this
+   floor: say so, bright, every time (owner: "make sure people see it"). */
+void dungeon_ward_notice( CHAR_DATA *ch )
+{
+    DUNGEON_RUN *run;
+    DUNGEON_MEMBER *m;
+    int f = -1;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->in_room == NULL || !dungeon_room( ch->in_room )
+    ||   ( run = dungeon_run_at( ch->in_room, &f, NULL ) ) == NULL
+    ||   f < 0 || f >= DUNGEON_FLOOR_SLOTS
+    ||   ( m = dungeon_member_of( run, ch ) ) == NULL || m->ward[f]
+    ||   dungeon_ward_here( ch->in_room ) == NULL )
+        return;
+    send_to_char( "{07*** A warding shrine stands here.  Type {0FDUNGEON SHRINE{07 for haste and "
+                  "sanctuary before you go on. ***{00\n\r", ch );
+}
+
 static void dungeon_shrine( CHAR_DATA *ch )
 {
     DUNGEON_RUN *run;
@@ -4221,9 +4363,24 @@ static void dungeon_shrine( CHAR_DATA *ch )
         send_to_char( "There is no shrine here.\n\r", ch );
         return;
     }
-    for ( obj = ch->in_room->contents; obj != NULL; obj = obj->next_content )
-        if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_SHRINE )
-            break;
+    {
+        /* The warding shrine first; once it has warded them on this floor,
+           any other shrine in the room (staff may set one beside it). */
+        OBJ_DATA *ward = dungeon_ward_here( ch->in_room );
+        int wf = -1;
+
+        for ( obj = ch->in_room->contents; obj != NULL; obj = obj->next_content )
+            if ( obj->pIndexData != NULL && obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_SHRINE )
+                break;
+        if ( ward != NULL
+        &&   ( obj == NULL
+            || ( dungeon_run_at( ch->in_room, &wf, NULL ) == run && wf >= 0
+              && wf < DUNGEON_FLOOR_SLOTS && !m->ward[wf] ) ) )
+        {
+            dungeon_ward( ch, run, m, ward );
+            return;
+        }
+    }
     if ( obj == NULL )
     {
         send_to_char( "There is no shrine here.\n\r", ch );
