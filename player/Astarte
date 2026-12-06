@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796600886
+LogO 1796600929
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 689482
+Plyd 689525
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -131,7 +131,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796600886
+LastOut  1796600929
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796591636
@@ -186,7 +186,7 @@ Dam   37
 ACs -199 -198 -209 -166
 Wimp  150
 Attr 20 16 18 18 19 10
-AMod 17 18 14 22 14 0
+AMod 17 18 14 18 14 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -274,8 +274,6 @@ AffD 'fly'  70  -1   0   0     524288          0
 AffD 'haste'  70  -1   4   2    2097152          0
 AffD 'sanctuary'  70  -1   0   0        128          0
 AffD 'empower'  70  -1   0   0          0          0
-AffD 'haste'  36   0   4   2    2097152          0
-AffD 'sanctuary'  38   0   0   0        128          0
 End
 
 #O
