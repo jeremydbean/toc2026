@@ -31792,3 +31792,13 @@
 1796520114	cmd	Ravagger	14	40005	dungeon.are	fighting	15	0	fight	inventory		You are carrying: //      Fine gauntlets //      a Plain belt	-	+
 1796520117	cmd	Ravagger	14	40005	dungeon.are	fighting	13	0	fight	kick		Your kick misses the goblin.	-	-
 1796520123	cmd	Ravagger	14	40005	dungeon.are	fighting	11	0	fight	kick		Your kick scratches the goblin.	-	-
+1796520129	cmd	Ravagger	14	40005	dungeon.are	fighting	6	0	fight	kick		Your kick misses the goblin.	-	-
+1796520132	cmd	Ravagger	14	40005	dungeon.are	fighting	6	0	fight	trip		You trip the goblin and the goblin goes down! // Your trip scratches the goblin.	-	-
+1796520134	coin	Ravagger	14	40005	dungeon.are	+1	loot	autoloot	corpse of the goblin	9701814
+1796520134	coin	Ravagger	14	40005	dungeon.are	+28	loot	(violence)	corpse of the goblin	9701842
+1796520137	cmd	Ravagger	14	40005	dungeon.are	standing	6	0	-	kick		You aren't fighting anyone.	-	-
+1796520138	cmd	Ravagger	14	40005	dungeon.are	fighting	6	0	fight	trip		You trip the goblin and the goblin goes down! // Your trip scratches the goblin.	-	-
+1796520143	item	Ravagger	14	40005	dungeon.are	3031	a hooded brass lantern	type=light level=0 worn=1 nested=0 timer=0 cond=100 inside=0	char_update
+1796520143	cmd	Ravagger	14	40005	dungeon.are	fighting	9	0	fight	look		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.	-	+
+1796520144	cmd	Ravagger	14	40005	dungeon.are	fighting	9	0	fight	scan		the green kobold                   -to the East. // the rock wolf                      -to the South.	-	-
+1796520146	refused	Ravagger	14	40005	dungeon.are	fighting	9	0	fight	(unknown)		Huh?	refusal:unknown-command	-
