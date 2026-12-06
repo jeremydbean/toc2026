@@ -334,6 +334,13 @@ async def verify_token(request: Request, x_admin_token: str = Header(default="")
             if request.method.upper() not in SAFE_METHODS and not same_origin_request(request):
                 raise HTTPException(status_code=403, detail="Cross-site request refused")
             return
+    # A website account the owner ticked "Admin" on, while it holds a
+    # current link to an immortal and its sign-in is recent (accounts.py).
+    user = await asyncio.to_thread(get_authenticated_user, request)
+    if user is not None and user.get("admin_active"):
+        if request.method.upper() not in SAFE_METHODS and not same_origin_request(request):
+            raise HTTPException(status_code=403, detail="Cross-site request refused")
+        return
     raise HTTPException(status_code=403, detail="Forbidden")
 
 try:
@@ -353,6 +360,11 @@ try:
     from webadmin import ops_status
     from webadmin import area_layout
     from webadmin import newplayer_notify
+    from webadmin import accounts
+    from webadmin import accounts_api
+    from webadmin import mailer
+    from webadmin import mudpass
+    from webadmin import portal_api
 except ImportError:
     from area_health import build_area_health
     from area_parser import AreaParser, APPLY_LOCATIONS
@@ -370,6 +382,11 @@ except ImportError:
     import ops_status
     import area_layout
     import newplayer_notify
+    import accounts
+    import accounts_api
+    import mailer
+    import mudpass
+    import portal_api
 
 # Default paths
 QUEUE_PATH: Path = Path(os.getenv("QUEUE_PATH", "area/webadmin.queue"))
@@ -1907,6 +1924,33 @@ async def _newplayer_notify_loop():
         await asyncio.sleep(newplayer_notify.POLL_SECONDS)
 
 
+ACCOUNTS_BACKUP_KEEP = 14
+
+
+def backup_accounts_db() -> Optional[Path]:
+    """Today's copy of the website accounts database in the backup folder
+    (BACKUP_PATH, /var/backups/toc on the host), keeping two weeks. It
+    holds emails and password hashes, so it is written 0600 and never sits
+    anywhere the state sync carries to GitHub. None when there is nothing
+    to copy yet or nowhere to put it."""
+    if not account_store.db_path.is_file() or not BACKUP_PATH.is_dir():
+        return None
+    target = BACKUP_PATH / time.strftime("accounts-%Y%m%d.db", time.gmtime())
+    account_store.backup_to(target)
+    for old in sorted(BACKUP_PATH.glob("accounts-*.db"))[:-ACCOUNTS_BACKUP_KEEP]:
+        old.unlink(missing_ok=True)
+    return target
+
+
+async def _accounts_backup_loop() -> None:
+    while True:
+        try:
+            await asyncio.to_thread(backup_accounts_db)
+        except Exception as exc:  # a failed copy must not stop the dashboard
+            print(f"accounts backup failed: {exc.__class__.__name__}", flush=True)
+        await asyncio.sleep(6 * 3600)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     global AREA_HEALTH_CACHE, parser, queue_writer
@@ -1921,9 +1965,15 @@ async def lifespan(app: FastAPI):
     oracle_task = asyncio.create_task(_oracle_poll_loop())
     hunting_task = asyncio.create_task(_hunting_loop())
     notify_task = asyncio.create_task(_newplayer_notify_loop())
+    accounts_backup_task = asyncio.create_task(_accounts_backup_loop())
     try:
         yield
     finally:
+        accounts_backup_task.cancel()
+        try:
+            await accounts_backup_task
+        except asyncio.CancelledError:
+            pass
         notify_task.cancel()
         try:
             await notify_task
@@ -1940,6 +1990,64 @@ async def lifespan(app: FastAPI):
         except asyncio.CancelledError:
             pass
         queue_writer = None
+
+
+def character_info(name: str) -> Optional[Dict[str, Any]]:
+    """What an account link checks against: the fingerprint of the
+    character's saved password hash and its level. None if no such file."""
+    path = resolve_player_path(name)
+    if path is None:
+        return None
+    stored = mudpass.read_pass_hash(path)
+    level = 0
+    try:
+        with path.open(encoding="latin-1") as handle:
+            for raw in handle:
+                line = raw.strip()
+                if line.startswith("Levl "):
+                    level = int(line.split()[1])
+                    break
+                if line == "End":
+                    break
+    except (OSError, ValueError, IndexError):
+        pass
+    return {"fp": mudpass.pass_fingerprint(stored), "level": level}
+
+
+account_store: accounts.AccountStore = accounts.AccountStore(
+    character_info=lambda name: character_info(name))
+auth_rate_limiter: accounts.RateLimiter = accounts.RateLimiter()
+play_tickets: portal_api.PlayTicketRegistry = portal_api.PlayTicketRegistry()
+
+
+def get_authenticated_user(connection: HTTPConnection) -> Optional[Dict[str, Any]]:
+    """The signed-in website account, from its HttpOnly session cookie."""
+    raw = connection.cookies.get(accounts.USER_SESSION_COOKIE, "")
+    if not raw:
+        return None
+    return account_store.get_user_by_session(raw)
+
+
+def is_token_or_local_admin(request: Request, x_admin_token: str = "") -> bool:
+    """The shared admin token, or the loopback admin cookie."""
+    if _WEB_ADMIN_TOKEN and x_admin_token and secrets.compare_digest(x_admin_token, _WEB_ADMIN_TOKEN):
+        return True
+    if local_admin_request_allowed(request):
+        supplied = request.cookies.get(LOCAL_ADMIN_COOKIE, "")
+        expected = local_admin_session_value()
+        return bool(supplied and expected and secrets.compare_digest(supplied, expected))
+    return False
+
+
+def user_admin_websocket_authenticated(websocket: WebSocket) -> bool:
+    """A same-origin WebSocket from an active website admin's session."""
+    origin = websocket.headers.get("origin", "").strip().rstrip("/")
+    host = websocket.headers.get("host", "").strip()
+    scheme = "https" if websocket.url.scheme in ("wss", "https") else "http"
+    if not origin or not host or origin != f"{scheme}://{host}":
+        return False
+    user = get_authenticated_user(websocket)
+    return bool(user and user.get("admin_active"))
 
 
 app = FastAPI(
@@ -3545,6 +3653,8 @@ async def get_config(request: Request) -> Dict[str, Any]:
         "log_websocket_auth": "cookie-or-first-message",
         "event_websocket_auth": "cookie-or-first-message",
         "host_status_available": HOST_STATUS_ENABLED,
+        "accounts_enabled": True,
+        "smtp_configured": mailer.smtp_configured(),
     }
 
 
@@ -3569,9 +3679,27 @@ async def start_local_admin_session(request: Request, response: Response) -> Dic
 
 
 @app.post("/api/auth/logout")
-async def end_local_admin_session(response: Response) -> Dict[str, bool]:
+async def end_local_admin_session(request: Request, response: Response) -> Dict[str, bool]:
+    raw_user_session = request.cookies.get(accounts.USER_SESSION_COOKIE, "")
+    if raw_user_session:
+        await asyncio.to_thread(account_store.delete_session, raw_user_session)
     response.delete_cookie(key=LOCAL_ADMIN_COOKIE, path="/")
+    response.delete_cookie(key=accounts.USER_SESSION_COOKIE, path="/")
     return {"authenticated": False}
+
+
+app.include_router(
+    accounts_api.build_accounts_router(
+        get_store=lambda: account_store,
+        get_rate_limiter=lambda: auth_rate_limiter,
+        same_origin_check=same_origin_request,
+        verify_admin=verify_token,
+        get_session_user=get_authenticated_user,
+        resolve_player_path=lambda name: resolve_player_path(name),
+        request_is_staff=lambda request, token: request_is_staff(request, token),
+        is_token_or_local_admin=is_token_or_local_admin,
+    )
+)
 
 
 @app.get("/api/logins")
@@ -4606,10 +4734,14 @@ async def server_events(
 
 
 async def accept_admin_websocket(websocket: WebSocket) -> bool:
-    """Accept a protected WebSocket using a local session or shared token."""
-    local_session = local_admin_websocket_authenticated(websocket)
+    """Accept a protected WebSocket using a local session, an active website
+    admin's session, or the shared token."""
+    cookie_admin = (
+        local_admin_websocket_authenticated(websocket)
+        or await asyncio.to_thread(user_admin_websocket_authenticated, websocket)
+    )
     await websocket.accept()
-    if local_session:
+    if cookie_admin:
         return True
     try:
         auth_message = await asyncio.wait_for(websocket.receive_text(), timeout=5)
@@ -6179,6 +6311,65 @@ def leveling_guide(level: int, limit: int, bal: Dict[str, Any]) -> Dict[str, Any
     }
 
 
+def _armory_leveling(level: int) -> Dict[str, Any]:
+    try:
+        bal = balance.load(PROGRESS_LOG)
+    except Exception:
+        bal = {}
+    return leveling_guide(level, 40, bal)
+
+
+app.include_router(
+    portal_api.build_portal_router(
+        get_store=lambda: account_store,
+        get_play_tickets=lambda: play_tickets,
+        get_rate_limiter=lambda: auth_rate_limiter,
+        same_origin_check=same_origin_request,
+        verify_admin=verify_token,
+        get_session_user=get_authenticated_user,
+        request_is_staff=lambda request, token: request_is_staff(request, token),
+        resolve_player_path=lambda name: resolve_player_path(name),
+        parse_player_file=lambda name: parse_player_file(name),
+        get_parser=lambda: parser,
+        get_area_path=lambda: AREA_PATH,
+        best_gear=lambda **kw: get_best_gear(**kw),
+        leveling=_armory_leveling,
+    )
+)
+
+
+WEBLOGIN_SECRET_FILE = ".weblogin.secret"
+
+
+def read_weblogin_secret() -> str:
+    """The game's per-boot secret for password-free logins (comm.c writes
+    area/.weblogin.secret, mode 0600, at every boot)."""
+    try:
+        value = (AREA_PATH / WEBLOGIN_SECRET_FILE).read_text(encoding="ascii").strip()
+    except (OSError, UnicodeDecodeError):
+        return ""
+    return value if re.fullmatch(r"[0-9a-f]{64}", value) else ""
+
+
+async def weblogin_character(websocket: WebSocket) -> Optional[str]:
+    """The character a valid ?ticket= opens, checked once more against the
+    save file: a link gone stale since the ticket was issued opens nothing."""
+    raw = (websocket.query_params.get("ticket") or "").strip()
+    if not raw:
+        return None
+    user = await asyncio.to_thread(get_authenticated_user, websocket)
+    if user is None:
+        return None
+    name = play_tickets.consume(raw, user["id"])
+    if not name:
+        return None
+    owned = await asyncio.to_thread(account_store.owned_character, user["id"], name)
+    if owned is None or owned["stale"]:
+        return None
+    await asyncio.to_thread(account_store.record_character_launch, user["id"], owned["name"])
+    return owned["name"]
+
+
 def proxy_header_line(client: Optional[Address]) -> str:
     """The PROXY v1 line the bridge sends first, naming the real player.
 
@@ -6204,6 +6395,7 @@ async def websocket_endpoint(websocket: WebSocket) -> None:
     if not websocket_origin_allowed(websocket):
         await websocket.close(code=1008)
         return
+    weblogin_name = await weblogin_character(websocket)
     await websocket.accept()
     writer = None
     try:
@@ -6222,7 +6414,15 @@ async def websocket_endpoint(websocket: WebSocket) -> None:
         # very first line on a connection, so a bridged connection without
         # one would stay "loopback" -- unthrottled, and every such player
         # recorded as one address. IPv6 peers used to get none at all.
-        writer.write(proxy_header_line(websocket.client).encode("latin-1"))
+        header = proxy_header_line(websocket.client)
+        if weblogin_name:
+            # Right behind the header, as the next line: the game takes it at
+            # the name prompt only on a connection that sent a header, and
+            # only with this boot's secret.
+            secret = await asyncio.to_thread(read_weblogin_secret)
+            if secret:
+                header += f"WEBLOGIN {secret} {weblogin_name}\r\n"
+        writer.write(header.encode("latin-1"))
         await writer.drain()
 
         await websocket.send_text("\0TOC_CONNECTED")

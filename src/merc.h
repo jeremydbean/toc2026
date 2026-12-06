@@ -855,6 +855,11 @@ struct  descriptor_data
     bool                guard_idle_closed;
     bool                guard_mssp;
     bool                guard_proxied;
+    /* This login came with the website's one-time WEBLOGIN line: a
+       signed-in account that proved the character's password, sent by
+       the web bridge with this boot's secret (comm.c, weblogin_*). The
+       password prompt is passed; every other check still runs. */
+    bool                web_ticket;
     /* A login's move of an old DES password to SHA-512 (password.h):
        the hash the password was accepted against and the one replacing
        it, made while the typed password was in hand and applied only to

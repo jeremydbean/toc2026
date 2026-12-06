@@ -477,6 +477,123 @@ static void process_shutdown_signal( void )
 #endif
 
 
+/*
+ * Password-free play from the website (webadmin/portal_api.py). A signed-in
+ * account that proved a character's password asks for a single-use ticket;
+ * the web bridge then sends, right after its PROXY header,
+ *
+ *     WEBLOGIN <secret> <Name>
+ *
+ * where <secret> is 64 hex digits made fresh at every boot and written to
+ * area/.weblogin.secret (mode 0600, readable by the dashboard, which runs as
+ * the same user). It is honoured only on a connection that sent a PROXY
+ * header -- which the game takes only over loopback -- and only with this
+ * boot's secret; a wrong one is logged and the connection closed.
+ */
+#define WEBLOGIN_SECRET_FILE  ".weblogin.secret"
+#define WEBLOGIN_SECRET_BYTES 32
+#define WEBLOGIN_SECRET_HEX   ( WEBLOGIN_SECRET_BYTES * 2 )
+
+static char weblogin_secret[WEBLOGIN_SECRET_HEX + 1];
+
+static void weblogin_init_secret( void )
+{
+    static const char hex[] = "0123456789abcdef";
+    unsigned char raw[WEBLOGIN_SECRET_BYTES];
+    size_t got = 0;
+    size_t idx;
+    int fd;
+
+    weblogin_secret[0] = '\0';
+    fd = open( "/dev/urandom", O_RDONLY );
+    if ( fd < 0 )
+    {
+        bug( "weblogin_init_secret: cannot open /dev/urandom", 0 );
+        return;
+    }
+    while ( got < sizeof(raw) )
+    {
+        ssize_t n = read( fd, raw + got, sizeof(raw) - got );
+
+        if ( n <= 0 )
+            break;
+        got += (size_t) n;
+    }
+    close( fd );
+    if ( got != sizeof(raw) )
+    {
+        bug( "weblogin_init_secret: short read from /dev/urandom", 0 );
+        return;
+    }
+    for ( idx = 0; idx < WEBLOGIN_SECRET_BYTES; idx++ )
+    {
+        weblogin_secret[idx * 2]     = hex[( raw[idx] >> 4 ) & 0x0f];
+        weblogin_secret[idx * 2 + 1] = hex[raw[idx] & 0x0f];
+    }
+    weblogin_secret[WEBLOGIN_SECRET_HEX] = '\0';
+    memset( raw, 0, sizeof(raw) );
+
+    fd = open( WEBLOGIN_SECRET_FILE ".tmp", O_WRONLY | O_CREAT | O_TRUNC, 0600 );
+    if ( fd < 0 )
+    {
+        bug( "weblogin_init_secret: cannot write the secret file", 0 );
+        weblogin_secret[0] = '\0';
+        return;
+    }
+    if ( write( fd, weblogin_secret, WEBLOGIN_SECRET_HEX ) != (ssize_t) WEBLOGIN_SECRET_HEX
+      || write( fd, "\n", 1 ) != 1
+      || close( fd ) != 0
+      || rename( WEBLOGIN_SECRET_FILE ".tmp", WEBLOGIN_SECRET_FILE ) != 0 )
+    {
+        unlink( WEBLOGIN_SECRET_FILE ".tmp" );
+        weblogin_secret[0] = '\0';
+        bug( "weblogin_init_secret: cannot write the secret file", 0 );
+    }
+}
+
+/* Constant time, so the comparison says nothing about how much matched. */
+static bool weblogin_secret_matches( const char *supplied )
+{
+    unsigned char diff = 0;
+    size_t idx;
+
+    if ( supplied == NULL || weblogin_secret[0] == '\0'
+      || strlen( supplied ) != WEBLOGIN_SECRET_HEX )
+        return FALSE;
+    for ( idx = 0; idx < WEBLOGIN_SECRET_HEX; idx++ )
+        diff |= (unsigned char) ( supplied[idx] ^ weblogin_secret[idx] );
+    return diff == 0;
+}
+
+/*
+ * The name a WEBLOGIN line carries, into name_out, when its secret is this
+ * boot's; FALSE for a wrong secret or a line with no name.
+ */
+static bool weblogin_parse( const char *line, char *name_out, size_t name_size )
+{
+    char secret[WEBLOGIN_SECRET_HEX + 2];
+    size_t len = 0;
+
+    line += 9;  /* "WEBLOGIN " */
+    while ( *line == ' ' )
+        line++;
+    while ( line[len] != '\0' && line[len] != ' ' && len + 1 < sizeof(secret) )
+    {
+        secret[len] = line[len];
+        len++;
+    }
+    secret[len] = '\0';
+    line += len;
+    while ( *line == ' ' )
+        line++;
+    if ( !weblogin_secret_matches( secret ) || *line == '\0' )
+        return FALSE;
+    toc_strlcpy( name_out, line, name_size );
+    name_out[strcspn( name_out, " \r\n" )] = '\0';
+    return name_out[0] != '\0';
+}
+
+
 int main( int argc, char **argv )
 {
     time_t now_time;
@@ -591,6 +708,8 @@ int main( int argc, char **argv )
     dungeon_boot_recover( );
     /* Restores asked for through git (restores.c). */
     restores_boot( );
+    /* This boot's secret for password-free logins from the website. */
+    weblogin_init_secret( );
     snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "ROM is ready to rock on port %d.", port );
     log_string( log_buf );
     if ( notify_systemd( "READY=1\nSTATUS=Accepting MUD connections" ) < 0 )
@@ -3535,6 +3654,15 @@ static bool new_name_still_free( DESCRIPTOR_DATA *d )
     return FALSE;
 }
 
+/* The password check of a login: passed by a website ticket (web_ticket),
+   otherwise the typed password against the hash. */
+static bool login_password_ok( DESCRIPTOR_DATA *d, const char *typed, const char *stored )
+{
+    if ( d != NULL && d->web_ticket )
+        return TRUE;
+    return password_matches( typed, stored );
+}
+
 /*
  * The password is right and nobody has this character in the game: read
  * the file again before going in. The copy in hand was read at the name
@@ -3579,7 +3707,7 @@ static bool login_reload_character( DESCRIPTOR_DATA *d, const char *password )
         return FALSE;
     }
 
-    if ( !password_matches( password, ch->pcdata->pwd ) )
+    if ( !login_password_ok( d, password, ch->pcdata->pwd ) )
     {
         login_wrong_password( d, ch );   /* the file's own copy: the authority */
         close_socket( d );
@@ -3622,7 +3750,7 @@ static bool login_reload_character( DESCRIPTOR_DATA *d, const char *password )
  * TRUE when they are not, since login_reload_character then asks the
  * file itself.
  */
-static bool login_password_current( const char *name, const char *password )
+static bool login_password_current( DESCRIPTOR_DATA *d, const char *name, const char *password )
 {
     CHAR_DATA *live;
     LIST_ITERATOR iter;
@@ -3633,7 +3761,7 @@ static bool login_password_current( const char *name, const char *password )
             continue;
         if ( live->desc != NULL && live->desc->connected != CON_PLAYING )
             continue;           /* another login's copy, not the character */
-        return password_matches( password, live->pcdata->pwd );
+        return login_password_ok( d, password, live->pcdata->pwd );
     }
     return TRUE;
 }
@@ -3915,6 +4043,35 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
             connection_spoke( d );
         }
 
+        /* A website login that came back to the name prompt (a failed
+           reconnect, "connect anyway?" answered no) ends here: the ticket
+           was for one character, and never passes another's password. */
+        if ( d->web_ticket )
+        {
+            write_to_buffer( d, "Please play from the website again.\n\r", 0 );
+            close_socket( d );
+            return;
+        }
+
+        /* The website's one-time login (weblogin_parse, above main). */
+        if ( d->guard_proxied && d->character == NULL
+          && strncmp( argument, "WEBLOGIN ", 9 ) == 0 )
+        {
+            static char web_name[MAX_INPUT_LENGTH];
+
+            if ( !weblogin_parse( argument, web_name, sizeof(web_name) ) )
+            {
+                snprintf( log_buf, 2 * MAX_INPUT_LENGTH,
+                          "Refused a website login with a wrong secret from %s.", d->host );
+                log_string( log_buf );
+                write_to_buffer( d, "That website login has expired. Please try again.\n\r", 0 );
+                close_socket( d );
+                return;
+            }
+            d->web_ticket = TRUE;
+            argument = web_name;
+        }
+
 	if ( argument[0] == '\0' )
 	{
 	    /*
@@ -4041,9 +4198,26 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	{
 	    /* Old player */
 	    d->guard_named = TRUE;     /* a character's password prompt */
+	    if ( d->web_ticket )
+	    {
+		/* No prompt: straight to the password step, which the
+		   ticket passes, with every check after it unchanged. */
+		static char no_password[1];
+
+		d->connected = CON_GET_OLD_PASSWORD;
+		nanny( d, no_password );
+		return;
+	    }
 	    write_to_buffer( d, "Password: ", 0 );
 	    write_to_buffer( d, echo_off_str, 0 );
 	    d->connected = CON_GET_OLD_PASSWORD;
+	    return;
+	}
+	else if ( d->web_ticket )
+	{
+	    /* A ticket names a character that exists; never make one. */
+	    write_to_buffer( d, "That character no longer exists.\n\r", 0 );
+	    close_socket( d );
 	    return;
 	}
 	else
@@ -4132,7 +4306,7 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	    return;
 	}
 
-	if ( !password_matches( argument, ch->pcdata->pwd ) )
+	if ( !login_password_ok( d, argument, ch->pcdata->pwd ) )
 	{
 	    login_wrong_password( d, ch );
 	    close_socket( d );
@@ -4143,7 +4317,7 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	   then. While the character is in the game, theirs is the password
 	   that counts: a reconnect or "connect anyway" otherwise took over a
 	   character with a password changed since (review of f1388da0). */
-	if ( !login_password_current( ch->name, argument ) )
+	if ( !login_password_current( d, ch->name, argument ) )
 	{
 	    login_wrong_password( d, ch );
 	    close_socket( d );
@@ -4168,7 +4342,8 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	   hash it was accepted against (login_password_upgrade). */
 	d->pwd_upgrade_from[0] = '\0';
 	d->pwd_upgrade_to[0] = '\0';
-	if ( password_is_legacy( ch->pcdata->pwd )
+	if ( !d->web_ticket
+	  && password_is_legacy( ch->pcdata->pwd )
 	  && password_upgrade( argument, ch->pcdata->pwd,
 	                       d->pwd_upgrade_to, sizeof(d->pwd_upgrade_to) ) )
 	    toc_strlcpy( d->pwd_upgrade_from, ch->pcdata->pwd, sizeof(d->pwd_upgrade_from) );
@@ -4193,7 +4368,8 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	creator_arrives_unseen( ch );
 	login_note_success( d );       /* only now is it a login */
 
-        snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "%s@%s has connected.", ch->name, d->host );
+        snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "%s@%s has connected%s.", ch->name, d->host,
+                  d->web_ticket ? " from the website" : "" );
         log_string( log_buf );
         record_login( ch->name, d->host, "connect" );
         wizinfo( log_buf, staff_notice_level( ch, LEVEL_IMMORTAL ) );

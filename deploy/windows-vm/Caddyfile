@@ -21,9 +21,11 @@
 }
 
 timesofchaos.com {
-	# Nothing the dashboard accepts is larger than a command line.
+	# The largest thing the site accepts is a screenshot on a support
+	# ticket (5 MB, webadmin/accounts.py); the dashboard checks each
+	# upload's own size too.
 	request_body {
-		max_size 1MB
+		max_size 6MB
 	}
 	# Every path, the WebSockets (/ws, /ws/logs, /ws/events) included:
 	# reverse_proxy carries an Upgrade through as it is. The Host header

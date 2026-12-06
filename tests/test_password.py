@@ -118,7 +118,13 @@ class PasswordSourceTests(unittest.TestCase):
             code = re.sub(r"/\*.*?\*/", "", code, flags=re.S)
             self.assertNotRegex(code, r"\bcrypt\s*\(", path.name)
         comm = (ROOT / "src" / "comm.c").read_text(encoding="latin-1")
-        self.assertEqual(comm.count("password_matches( "), 4)
+        # Three logins check through login_password_ok, which skips the
+        # check only for a website login the bridge vouched for (WEBLOGIN,
+        # tests/test_weblogin_live.py); it and one other call the module.
+        self.assertEqual(comm.count("password_matches( "), 2)
+        self.assertEqual(comm.count("login_password_ok( d, "), 3)
+        ok = comm.split("static bool login_password_ok(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("d->web_ticket", ok)
         self.assertIn("password_hash( argument, ch->name", comm)
         self.assertIn("login_password_upgrade( d, who );", comm)
         info = (ROOT / "src" / "act_info.c").read_text(encoding="latin-1")

@@ -9585,3 +9585,24 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 
 ## Auto-deploy waits out the state sync's lock (Dec 6, 2026)
 - `toc-state-sync` holds `/run/toc-deploy.lock` shared (`flock -s 8`) for a few seconds of most minutes while players are on; `toc-auto-deploy` took it with `flock -n` and skipped the tick ("a deploy is already running") whenever it landed there: 10 ticks in 3 days, and the two right after the Dec 6 deploy held back the Caddyfile sync. Now `flock -w ${TOC_AUTO_DEPLOY_LOCK_WAIT:-30}`. Test: test_auto_deploy `test_a_state_syncs_moment_on_the_lock_is_waited_out` (Linux only: needs flock).
+
+## Website Accounts & Player Portal (Dec 6, 2026)
+
+- Built from Antigravity's three-stage design, rewritten with fixes. Full
+  reference: `wiki/website-accounts.md`.
+- **Accounts DB** is SQLite at `/var/lib/toc/accounts.db` (toc-web's
+  StateDirectory); `webadmin/.state/` locally (gitignored). Backed up to
+  `/var/backups/toc/accounts-*.db` every 6 h. Never put it where
+  toc-state-sync copies files.
+- **Stale links**: a character link stores a fingerprint of the save
+  file's `Pass` hash. A password change in game or a website reset by email
+  makes it stale, which blocks Armory, Play and website admin. Keep that
+  rule in any new feature that acts as a character.
+- **Website admin** = `is_admin` flag AND a current link to a level 60+
+  character AND sign-in under 12 h (`admin_active`). Don't widen it.
+- **WEBLOGIN** (`src/comm.c`): only after a loopback PROXY header, only
+  with this boot's `area/.weblogin.secret`. A `d->web_ticket` descriptor
+  must never return to the name prompt and take another name.
+- Email links use `TOC_PUBLIC_URL`, never the Host header.
+- Tests use synthetic names (Zyquorin, Vexmarra, Ostrelune, Quillabeth,
+  Brindlewick, Tessaravin) and hashes made in the test.

@@ -184,7 +184,7 @@ class PublicHostTests(unittest.TestCase):
             "mud_endpoint", "mud_endpoint_host", "client_path",
             "game_websocket_auth", "player_data_protected",
             "log_websocket_auth", "event_websocket_auth",
-            "host_status_available",
+            "host_status_available", "accounts_enabled", "smtp_configured",
         })
 
 

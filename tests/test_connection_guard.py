@@ -57,7 +57,7 @@ class GuardSourceTests(unittest.TestCase):
         # A login is noted only once it is one: after every check, and
         # after a creator is made unseen (review of f1388da0).
         password = comm.split("case CON_GET_OLD_PASSWORD:", 1)[1].split("case CON_BREAK_CONNECT:", 1)[0]
-        self.assertLess(password.index("login_password_current( ch->name, argument )"),
+        self.assertLess(password.index("login_password_current( d, ch->name, argument )"),
                         password.index("check_playing(d,ch->name)"))
         self.assertLess(password.index("login_reload_character( d, argument )"),
                         password.rindex("login_note_success( d );"))

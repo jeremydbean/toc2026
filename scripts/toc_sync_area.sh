@@ -41,7 +41,7 @@ rsync -a --checksum --delete \
   --exclude '/deploy_pending.lock' \
   --exclude '/oracle.ask' --exclude '/oracle.answer' \
   --exclude '/oracle.query' --exclude '/oracle.queryresult' \
-  --exclude '/notify/' \
+  --exclude '/notify/' --exclude '/.weblogin.secret' \
   --exclude '/*.txt' \
   --exclude '/pkilldata' --exclude '/wizlist' \
   --exclude '/offense' --exclude '/relics' --exclude '/not' \
