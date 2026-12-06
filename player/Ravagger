@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796517258
+LogO 1796517317
 Vers 4
 Prom ~
 Race human~
@@ -21,7 +21,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 13
-Plyd 27156
+Plyd 27215
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -82,7 +82,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796517258
+LastOut  1796517317
 Rested 344 0
 Daily 0 0 0 0 0
 SesLogin 1796512378
@@ -122,7 +122,7 @@ Color 15 0
 Color 16 0
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 12
 Trai 4
 Tutorial 0 1081868
@@ -137,7 +137,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 174 494 172
-Cond 0 8 19
+Cond 0 47 47
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -240,7 +240,7 @@ Wear 0
 Cost 48
 Cond 100
 Repd 0
-Val  0 0 36 0 0
+Val  0 0 35 0 0
 End
 
 #O
@@ -283,7 +283,7 @@ End
 #O
 Vnum 6601
 Nest 0
-Wear 2
+Wear -1
 Lev  3
 Cost 1400
 Cond 89
@@ -293,7 +293,7 @@ End
 #O
 Vnum 6601
 Nest 0
-Wear -1
+Wear 2
 Lev  3
 Cost 1400
 Cond 90
@@ -346,7 +346,7 @@ Nest 0
 Name fine band common~
 ShD  a Fine band~
 Desc A Fine band lies here.~
-Wear 1
+Wear -1
 Lev  11
 Cost 56144
 Cond 100
@@ -431,7 +431,7 @@ Name ring magic~
 ShD  a ring~
 Desc A ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  13
 Cost 132704
 Cond 100
@@ -441,16 +441,6 @@ ExDe ring magic provenance~ a ring, item level 13.
 Quality: magic; made for a monk.
 Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-06; serial 1796515318000.
 ~
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
 End
 
 #O
