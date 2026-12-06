@@ -32765,3 +32765,12 @@
 1796592268	cmd	Astarte	52	40001	dungeon.are	standing	100	0	-	east		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.  This is a healing room.	-	+
 1796592269	cmd	Astarte	52	40013	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.	-	+
 1796592270	cmd	Astarte	52	40013	dungeon.are	standing	100	0	-	kill	foe	An iron golem parries your attack. // Your stab *** DEVASTATES *** An iron golem! [-64] // An iron golem parries your attack.	-	-
+1796592320	skill	Astarte	52	40013	dungeon.are	shield block	59	60	success	(violence)
+1796592326	got	Astarte	52	40013	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of An iron golem
+1796592326	coin	Astarte	52	40013	dungeon.are	+2	loot	autoloot	corpse of An iron golem	1246626958
+1796592328	cmd	Astarte	52	40001	dungeon.are	standing	99	0	-	north		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.  This is a healing room.	-	+
+1796592329	cmd	Astarte	52	40002	dungeon.are	standing	99	0	-	west		A cramped side passage //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1796592329	laid	-	0	0	-	895	herb	53	a huckleberry	714	camelot.are	scatter
+1796592330	cmd	Astarte	52	40003	dungeon.are	standing	100	0	-	west		A den strewn with gnawed bones //   Pale fungus glows faintly in the seams of the rock.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1796592331	cmd	Astarte	52	40010	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1796592333	cmd	Astarte	52	40010	dungeon.are	standing	100	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a Giant! [-94] // A Giant parries your attack. // A Giant parries your attack.	-	-

@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796592252
+LogO 1796592329
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,12 +49,12 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 680867
+Plyd 680944
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 83 97 52
-MeleeRatio 1592 97
+SkillDamage 68 99 52
+MeleeRatio 1668 99
 Scro 22
 Room 39800
 Dungeon 13 1796592845 20793 60 0
@@ -62,7 +62,7 @@ DRenown 42 42 0 20793 4 0 1 0 0 20793 2970 2 1 6 1 2 30 30 4 1 0 1 20 3 -
 HMV  2080 2080 592 592 916 916
 NewGold 62
 NewPlat 1206
-NewCopp 254
+NewCopp 258
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -71,7 +71,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 130
+AchKills 132
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796592252
+LastOut  1796592329
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796582905
@@ -134,7 +134,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 250
 QuestStrk 2
-Exp  129049
+Exp  129285
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -203,7 +203,7 @@ Sk 100 'dagger'
 Sk 5 'flail'
 Sk 99 'mace'
 Sk 3 'polearm'
-Sk 59 'shield block'
+Sk 60 'shield block'
 Sk 5 'spear'
 Sk 100 'sword'
 Sk 20 'whip'
@@ -242,8 +242,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  36  15   0   0        128          0
-AffD 'haste'  34  15   4   2    2097152          0
+AffD 'sanctuary'  35  14   0   0        128          0
+AffD 'haste'  34  14   4   2    2097152          0
 End
 
 #O
@@ -1555,6 +1555,39 @@ ExDe frayed ring junk provenance~ a Frayed ring, item level 52.
 Quality: junk; made for a thief.
 Found by Astarte on floor 1 of The Echoing Deep (run 13), 2026-12-06; serial 1796592230000.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sturdy band common~
+ShD  a Sturdy band~
+Desc A Sturdy band lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe sturdy band common provenance~ a Sturdy band, item level 52.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of The Echoing Deep (run 13), 2026-12-06; serial 1796592266000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
 End
 
 #END
