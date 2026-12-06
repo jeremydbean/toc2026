@@ -31185,3 +31185,12 @@
 1796517018	laid	-	0	0	-	1026	herb	52	an asparagus shoot	2470	dresden.are	scatter
 1796517018	laid	-	0	0	-	1027	herb	45	a sarsaparilla vine	4321	dresden.are	scatter
 1796517019	cmd	Ravagger	13	40034	dungeon.are	standing	84	0	-	compare	cap	A) a Cracked cape [Junk], item level 12 // B) a Rusted cape [Junk], item level 13 (worn) //                        A            B	-	+
+1796517034	cmd	Ravagger	13	40034	dungeon.are	standing	84	0	-	wear	ca	You stop using a Rusted cape. // You wear a Cracked cape about your body.	-	-
+1796517038	cmd	Ravagger	13	40034	dungeon.are	standing	84	0	-	drop	ca	You drop a Rusted cape.	-	-
+1796517044	coin	Ravagger	13	40034	dungeon.are	+26	loot	sacrifice	-	9701403
+1796517044	cmd	Ravagger	13	40034	dungeon.are	standing	84	0	-	sacrifice	ca	The Gods give you 26 copper coins for your sacrifice.	-	-
+1796517045	cmd	Ravagger	13	40034	dungeon.are	standing	84	0	-	'		You say 'l'	-	-
+1796517047	cmd	Ravagger	13	40034	dungeon.are	standing	84	0	-	look		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1796517048	cmd	Ravagger	13	40035	dungeon.are	standing	84	0	-	east		A bone-lined gallery //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
+1796517052	cmd	Ravagger	13	40035	dungeon.are	standing	84	0	-	kill	va	They aren't here.	-	-
+1796517064	cmd	Ravagger	13	40035	dungeon.are	fighting	75	0	fight	kick		Your kick misses the white bat.	-	-
