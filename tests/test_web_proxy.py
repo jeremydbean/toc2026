@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import asyncio
 import importlib
+import json
 import os
 import pathlib
 import re
@@ -383,6 +384,12 @@ class HostConfigurationTests(unittest.TestCase):
         # A fresh box is told how to put the website back behind Caddy.
         self.assertTrue("toc-web-proxy" in restore, "toc-restore does not mention toc-web-proxy")
 
+    def test_caddy_requests_p384_keys(self) -> None:
+        caddyfile = CADDYFILE.read_text(encoding="utf-8")
+        self.assertRegex(caddyfile, r"(?m)^\{\n\tkey_type p384\n\}\n")
+        self.assertLess(caddyfile.index("key_type p384"),
+                        caddyfile.index("timesofchaos.com {"))
+
     def test_caddy_validates_the_caddyfile(self) -> None:
         caddy = os.environ.get("TOC_CADDY") or shutil.which("caddy")
         if not caddy:
@@ -393,6 +400,13 @@ class HostConfigurationTests(unittest.TestCase):
                 [caddy, "validate", "--config", str(CADDYFILE), "--adapter", "caddyfile"],
                 capture_output=True, text=True, env=env, timeout=60)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            adapted = subprocess.run(
+                [caddy, "adapt", "--config", str(CADDYFILE), "--adapter", "caddyfile"],
+                capture_output=True, text=True, env=env, timeout=60)
+            self.assertEqual(adapted.returncode, 0, adapted.stdout + adapted.stderr)
+            policies = json.loads(adapted.stdout)["apps"]["tls"]["automation"]["policies"]
+            self.assertTrue(any(policy.get("key_type") == "p384" for policy in policies),
+                            policies)
             formatted = subprocess.run([caddy, "fmt", str(CADDYFILE)], capture_output=True,
                                        text=True, env=env, timeout=60)
             if formatted.returncode == 0:
