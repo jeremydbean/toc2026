@@ -4233,25 +4233,12 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	{
 	    /* New player */
 	    /* Prevent new characters from taking an NPC's name. */
+	    if ( char_create_name_is_npc( argument ) )
 	    {
-		extern MOB_INDEX_DATA *mob_index_hash[MAX_KEY_HASH];
-		MOB_INDEX_DATA *pMobIndex;
-		int iHash;
-		for ( iHash = 0; iHash < MAX_KEY_HASH; iHash++ )
-		{
-		    for ( pMobIndex = mob_index_hash[iHash];
-			  pMobIndex != NULL;
-			  pMobIndex = pMobIndex->next )
-		    {
-			if ( is_name( argument, pMobIndex->player_name ) )
-			{
-			    write_to_buffer( d, "That name belongs to an NPC, try another.\n\rName: ", 0 );
-			    free_char( d->character );
-			    SET_CHAR_REF( d, character, NULL );
-			    return;
-			}
-		    }
-		}
+		write_to_buffer( d, "That name belongs to an NPC, try another.\n\rName: ", 0 );
+		free_char( d->character );
+		SET_CHAR_REF( d, character, NULL );
+		return;
 	    }
 	    if ( name_held_elsewhere( d, ch->name ) )
 	    {
@@ -4562,30 +4549,7 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	    break;
 	}
 
-        ch->race = (sh_int)race;
-	/* initialize stats */
-	for (i = 0; i < MAX_STATS; i++)
-	    ch->perm_stat[i] = pc_race_table[race].stats[i];
-	/* Luck is no race's: low, and nothing but chance (owner,
-	   2026-12-03). */
-	ch->perm_stat[STAT_LCK] = (sh_int) luck_creation_roll();
-        ch->affected_by |= (int)race_table[race].aff;
-	ch->imm_flags	= ch->imm_flags|race_table[race].imm;
-	ch->res_flags	= ch->res_flags|race_table[race].res;
-	ch->vuln_flags	= ch->vuln_flags|race_table[race].vuln;
-	ch->form	= race_table[race].form;
-	ch->parts	= race_table[race].parts;
-
-	/* add skills */
-	for (i = 0; i < 5; i++)
-	{
-	    if (pc_race_table[race].skills[i] == NULL)
-	 	break;
-	    group_add(ch,pc_race_table[race].skills[i],FALSE);
-	}
-	/* add cost */
-	ch->pcdata->points = pc_race_table[race].points;
-	ch->size = pc_race_table[race].size;
+	char_create_apply_race( ch, race );
 
         write_to_buffer( d, "What is your sex (M/F/N)? ", 0 );
         d->connected = CON_GET_NEW_SEX;
@@ -4595,9 +4559,9 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
     case CON_GET_NEW_SEX:
 	switch ( argument[0] )
 	{
-	case 'm': case 'M': ch->sex = SEX_MALE;    ch->pcdata->true_sex = SEX_MALE;    break;
-	case 'f': case 'F': ch->sex = SEX_FEMALE;  ch->pcdata->true_sex = SEX_FEMALE;  break;
-        case 'n': case 'N': ch->sex = SEX_NEUTRAL; ch->pcdata->true_sex = SEX_NEUTRAL; break;
+	case 'm': case 'M': char_create_apply_sex( ch, SEX_MALE );    break;
+	case 'f': case 'F': char_create_apply_sex( ch, SEX_FEMALE );  break;
+        case 'n': case 'N': char_create_apply_sex( ch, SEX_NEUTRAL ); break;
         default:
             write_to_buffer( d, "That is not a sex.\n\rWhat IS your sex? ", 0 );
             return;
@@ -4681,13 +4645,7 @@ case CON_GET_ALIGNMENT:
 
 	write_to_buffer(d,"\n\r",0);
 
-	group_add(ch,"rom basics",FALSE);
-	group_add(ch,class_table[ch->class].base_group,FALSE);
-	group_add(ch,class_table[ch->class].default_group,FALSE);
-	/* And the rest of what the class is written to give, including the
-	   weapon spread class_table has always described and that only
-	   do_remort ever read. */
-	apply_class_and_guild_skills(ch);
+	char_create_apply_class_skills( ch, ch->class, ch->alignment );
 	do_help(ch,"motd");
 	d->connected = CON_READ_MOTD;
 	break;
@@ -4855,18 +4813,7 @@ case CON_DEFAULT_CHOICE:
 
 	    if ( is_new_character )
 	    {
-	        ch->level   = 1;
-	        ch->exp     = 0;
-	        ch->hit     = ch->max_hit;
-	        ch->mana    = ch->max_mana;
-	        ch->move    = ch->max_move;
-	        ch->train    = 3;
-	        ch->practice = 5;
-                set_class_title( ch, true );
-	        do_outfit(ch,"");
-	        /* On for every character made from now (tutorial.c); after
-	           the outfit, so the starting kit is no "first thing". */
-	        tutorial_new_character( ch );
+	        char_create_finalize_level1( ch );
 	        char_to_room( ch, get_room_index( ROOM_VNUM_SCHOOL ) );
 	        send_to_char("\n\r",ch);
 	        {

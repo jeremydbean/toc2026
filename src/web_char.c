@@ -7,6 +7,7 @@
 #include <string.h>
 
 #include "merc.h"
+#include "interp.h"
 #include "magic.h"
 #include "web_char.h"
 
@@ -579,4 +580,94 @@ bool web_dump_creation_data( FILE *out )
 
     fputs( "}\n", out );
     return ferror( out ) == 0;
+}
+
+/*
+ * Shared character-creation helpers (used by both nanny() and web_create).
+ */
+
+bool char_create_name_is_npc( const char *name )
+{
+    extern MOB_INDEX_DATA *mob_index_hash[MAX_KEY_HASH];
+    MOB_INDEX_DATA *pMobIndex;
+    int iHash;
+
+    if ( name == NULL || name[0] == '\0' )
+        return false;
+
+    for ( iHash = 0; iHash < MAX_KEY_HASH; iHash++ )
+    {
+        for ( pMobIndex = mob_index_hash[iHash];
+              pMobIndex != NULL;
+              pMobIndex = pMobIndex->next )
+        {
+            if ( is_name( name, pMobIndex->player_name ) )
+                return true;
+        }
+    }
+    return false;
+}
+
+void char_create_apply_race( CHAR_DATA *ch, int race )
+{
+    int i;
+
+    ch->race = (sh_int) race;
+    for ( i = 0; i < MAX_STATS; i++ )
+        ch->perm_stat[i] = pc_race_table[race].stats[i];
+    /* Luck is no race's: low, and nothing but chance (owner, 2026-12-03). */
+    ch->perm_stat[STAT_LCK] = (sh_int) luck_creation_roll();
+    ch->affected_by |= (int) race_table[race].aff;
+    ch->imm_flags   = ch->imm_flags | race_table[race].imm;
+    ch->res_flags   = ch->res_flags | race_table[race].res;
+    ch->vuln_flags  = ch->vuln_flags | race_table[race].vuln;
+    ch->form        = race_table[race].form;
+    ch->parts       = race_table[race].parts;
+
+    for ( i = 0; i < 5; i++ )
+    {
+        if ( pc_race_table[race].skills[i] == NULL )
+            break;
+        group_add( ch, pc_race_table[race].skills[i], FALSE );
+    }
+    ch->pcdata->points = pc_race_table[race].points;
+    ch->size = pc_race_table[race].size;
+}
+
+void char_create_apply_sex( CHAR_DATA *ch, int sex )
+{
+    ch->sex = (sh_int) sex;
+    ch->pcdata->true_sex = (sh_int) sex;
+}
+
+void char_create_apply_class_skills( CHAR_DATA *ch, int iClass, int alignment )
+{
+    ch->class     = (sh_int) iClass;
+    ch->alignment = (sh_int) alignment;
+
+    group_add( ch, "rom basics", FALSE );
+    group_add( ch, class_table[ch->class].base_group, FALSE );
+    group_add( ch, class_table[ch->class].default_group, FALSE );
+    apply_class_and_guild_skills( ch );
+}
+
+void char_create_finalize_level1( CHAR_DATA *ch )
+{
+    char empty_arg[1] = "";
+
+    color_update_defaults( ch, false );
+    reset_char( ch );
+
+    ch->level    = 1;
+    ch->exp      = 0;
+    ch->hit      = ch->max_hit;
+    ch->mana     = ch->max_mana;
+    ch->move     = ch->max_move;
+    ch->train    = 3;
+    ch->practice = 5;
+    set_class_title( ch, true );
+    do_outfit( ch, empty_arg );
+    /* On for every character made from now (tutorial.c); after
+       the outfit, so the starting kit is no "first thing". */
+    tutorial_new_character( ch );
 }
