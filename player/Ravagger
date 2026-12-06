@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796521106
+LogO 1796521116
 Vers 4
 Prom ~
 Race human~
@@ -21,7 +21,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 14
-Plyd 31004
+Plyd 31012
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -85,16 +85,16 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 4468 4801 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796521106
+LastOut  1796521116
 Rested 0 1
 Daily 0 0 0 0 0
-SesLogin 1796512847
-SesDur   8259
-SesExpG  7467
-SesLvlG  4
-SesKill  38
+SesLogin 1796521113
+SesDur   3
+SesExpG  0
+SesLvlG  0
+SesKill  0
 SesPK    0
-SesDead  2
+SesDead  0
 SesQuest 0
 QuestPnts 109
 Exp  30957
@@ -425,10 +425,10 @@ Cost 142912
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 14 -1 1 18 0 0
-Affect -1 14 -1 1 2 0 0
 Affect -1 14 -1 1 19 0 0
+Affect -1 14 -1 1 2 0 0
+Affect -1 14 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe grim gloves hawk magic provenance~ Grim gloves of the Hawk, item level 14.
 Quality: magic; made for a monk.
 Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796519594000.
