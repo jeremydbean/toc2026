@@ -1066,11 +1066,7 @@ void do_compact(CHAR_DATA *ch, char *argument)
  * without anyone having to read comm.c.  Keep this in step with the switch
  * in write_prompt(); it is the only copy players ever see.
  */
-static const struct prompt_code
-{
-    const char *code;
-    const char *what;
-} prompt_codes[] =
+const struct prompt_code prompt_codes[] =
 {
     { "%h", "current hit points"     }, { "%H", "maximum hit points"    },
     { "%m", "current mana"           }, { "%M", "maximum mana"          },
@@ -1081,9 +1077,6 @@ static const struct prompt_code
     { "%c", "your regular colour"    }, { "%C", "your highlight colour" },
     { "%%", "a literal percent sign" }, { NULL, NULL                    }
 };
-
-/* Long enough for anything sensible; the old 50 cut formats in half. */
-#define PROMPT_MAX_LENGTH   160
 
 /* What `prompt room on' appends.  Removed verbatim by `prompt room off'. */
 #define PROMPT_ROOM_TOKEN   " [%R]"

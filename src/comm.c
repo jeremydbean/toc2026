@@ -76,6 +76,7 @@
 #include "dnsasync.h"
 #include "dungeon.h"
 #include "dungeon_autotune.h"
+#include "web_char.h"
 
 #ifndef NI_MAXHOST
 #define NI_MAXHOST 1025
@@ -633,6 +634,9 @@ int main( int argc, char **argv )
        (dungeon_autotune.c). Nothing is booted. */
     if ( argc == 4 && !strcmp( argv[1], "--dungeon-tune-check" ) )
         exit( dungeon_tune_check_files( argv[2], argv[3] ) ? 0 : 1 );
+
+    if ( argc == 2 && !strcmp( argv[1], "--dump-creation-data" ) )
+        exit( web_dump_creation_data( stdout ) ? 0 : 1 );
 
     /*
      * Get the port number.

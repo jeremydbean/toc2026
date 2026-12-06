@@ -1403,6 +1403,14 @@ bool  is_divinely_warded args( ( CHAR_DATA *ch ) );
 void  divine_ward_backfire args( ( CHAR_DATA *ch, CHAR_DATA *victim ) );
 const char *default_prompt_text args( ( void ) );
 
+#define PROMPT_MAX_LENGTH   160
+struct prompt_code
+{
+    const char *code;
+    const char *what;
+};
+extern const struct prompt_code prompt_codes[];
+
 /* RT ASCII conversions */
 #define A                       0x00000001
 #define B                       0x00000002
