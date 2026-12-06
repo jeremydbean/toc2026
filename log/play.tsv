@@ -31555,3 +31555,9 @@
 1796518832	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796518835	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look	ho	A spare, grey man in a long coat of faded green, with a ring of old iron // keys at his belt and a lantern that never seems to need oil.  He has // watched more people go down those stairs than he will say, and he counts	-	+
 1796518856	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look	mir	A small, sharp-eyed woman with a loupe pushed up into her greying hair. // Trays of rough stones sit at her elbow, sorted by a system only she // understands.  She sets stones in what the dungeons give and takes them	-	+
+1796518885	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
+1796518894	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	list	marks	Hollis Vane trades for Dungeon Marks; you have 4. // [Marks] Ware // [   40] pouch    a gem pouch: 3 gems of your level.	-	+
+1796518895	laid	-	0	0	-	1099	herb	39	a chervil leaf	1314	htower.are	scatter
+1796518895	laid	-	0	0	-	1100	component	70	a dragon tooth	17166	highland.are	scatter
+1796518900	state	Ravagger	14	39800	dungeon.are	lvl=14 hp=186/186 mana=544/544 mv=178/178 align=96 exp=30261 coin=9701672 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796518900	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    7 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
