@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796597364
+LogO 1796597417
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,20 +49,20 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 685979
+Plyd 686032
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 9 150 52
-MeleeRatio 1565 150
+SkillDamage 9 151 52
+MeleeRatio 1558 151
 Scro 22
 Room 39800
 Dungeon 13 1796592845 20793 210 0
 DRenown 54 54 0 20793 16 0 1 0 0 20793 2970 2 1 6 4 2 30 30 4 1 0 1 20 6 -
-HMV  1969 2047 542 542 916 916
+HMV  1994 2047 542 542 916 916
 NewGold 89
 NewPlat 1690
-NewCopp 144
+NewCopp 146
 NewSilv 75
 BankCP 0
 IntTime 1796532091
@@ -71,7 +71,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 183
+AchKills 184
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796597364
+LastOut  1796597417
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796582905
@@ -134,7 +134,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 400
 QuestStrk 2
-Exp  135673
+Exp  135835
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -242,8 +242,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  52  59   0   0        128          0
-AffD 'haste'  48  59   4   2    2097152          0
+AffD 'sanctuary'  52  58   0   0        128          0
+AffD 'haste'  48  58   4   2    2097152          0
 End
 
 #O
@@ -990,6 +990,21 @@ ExDe stout helm magic provenance~ a Stout helm, item level 52.
 Quality: magic; made for a thief.
 Found by Astarte on floor 2 of The Echoing Deep (run 13), 2026-12-06; serial 1796594729000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
 End
 
 #END
