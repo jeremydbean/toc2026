@@ -31700,3 +31700,26 @@
 1796519763	cmd	Ravagger	14	40018	dungeon.are	standing	93	0	-	kick		You aren't fighting anyone.	-	-
 1796519763	cmd	Ravagger	14	40018	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
 1796519764	cmd	Ravagger	14	40018	dungeon.are	standing	93	0	-	look		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
+1796519767	cmd	Ravagger	14	40002	dungeon.are	standing	93	0	-	north		You choke and gag on noxious fumes that fill the air. // A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere	-	+
+1796519769	cmd	Ravagger	14	40003	dungeon.are	standing	93	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1796519777	cmd	Ravagger	14	40003	dungeon.are	fighting	79	0	fight	kill	go	You do the best you can!	-	-
+1796519777	cmd	Ravagger	14	40003	dungeon.are	fighting	79	0	fight	kick		Your kick hits the goblin.	-	-
+1796519780	cmd	Ravagger	14	40003	dungeon.are	fighting	79	0	fight	kick		Your kick hits the goblin.	-	-
+1796519783	cmd	Ravagger	14	40003	dungeon.are	fighting	74	0	fight	trip		Your trip misses the goblin.	-	-
+1796519786	cmd	Ravagger	14	40003	dungeon.are	fighting	66	0	fight	kick		Your kick misses the goblin.	-	-
+1796519789	got	Ravagger	14	40003	dungeon.are	39830	a Rusted cloak	armor	14	71456	autoloot	corpse of the goblin
+1796519789	coin	Ravagger	14	40003	dungeon.are	+1	loot	autoloot	corpse of the goblin	9701733
+1796519789	coin	Ravagger	14	40003	dungeon.are	+24	loot	(violence)	corpse of the goblin	9701757
+1796519789	cmd	Ravagger	14	40003	dungeon.are	standing	66	0	-	trip		But you aren't fighting anyone!	-	-
+1796519792	cmd	Ravagger	14	40003	dungeon.are	standing	66	0	-	look		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1796519795	cmd	Ravagger	14	40003	dungeon.are	standing	66	0	-	compare	cl	A) a Rusted cloak [Junk], item level 14 // B) a Cracked cape [Junk], item level 12 (worn) //                        A            B	-	+
+1796519800	cmd	Ravagger	14	40002	dungeon.are	standing	66	0	-	west		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
+1796519802	cmd	Ravagger	14	40001	dungeon.are	standing	66	0	-	west		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1796519802	cmd	Ravagger	14	40000	dungeon.are	standing	66	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  A crude fire pit // holds ashes that are not quite cold.  The way you came in is a slope of	-	+
+1796519805	refused	Ravagger	14	40000	dungeon.are	standing	66	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796519806	cmd	Ravagger	14	40001	dungeon.are	standing	66	0	-	east		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1796519808	refused	Ravagger	14	40001	dungeon.are	standing	66	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796519809	cmd	Ravagger	14	40002	dungeon.are	standing	66	0	-	east		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
+1796519811	cmd	Ravagger	14	40002	dungeon.are	standing	66	0	-	sleep		You go to sleep.	-	-
+1796519814	refused	Ravagger	14	40002	dungeon.are	sleeping	66	0	-	east		In your dreams, or what?	refusal:position	-
+1796519817	cmd	Ravagger	14	40002	dungeon.are	sleeping	66	0	-	equipment		You are using: // <used as light>     a hooded brass lantern // <worn on finger>    [Magic] a ring	-	+
