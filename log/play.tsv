@@ -32348,3 +32348,9 @@
 1796581421	coin	Astarte	51	40010	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	1246626910
 1796581439	laid	-	0	0	-	902	herb	42	a marjoram plant	12027	froboz.are	scatter
 1796581439	laid	-	0	0	-	903	component	63	a phoenix feather	2060	catacomb.are	scatter
+1796581456	cmd	Astarte	51	40010	dungeon.are	standing	100	0	-	look		A cold embalming room //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1796581458	cmd	Astarte	51	40010	dungeon.are	standing	100	0	-	cast		Cast which what where?	-	-
+1796581459	cmd	Astarte	51	40010	dungeon.are	standing	100	0	-	scan		A Death Knight                     -to the North.	-	-
+1796581461	cmd	Astarte	51	40011	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1796581462	cmd	Astarte	51	40011	dungeon.are	standing	100	0	-	bs	dea	Your backstab === OBLITERATES === A Death Knight! [-144] // Your backstab === OBLITERATES === A Death Knight! [-123] // Your backstab does UNSPEAKABLE things to A Death Knight! [-263]	-	-
+1796581499	skill	Astarte	51	40011	dungeon.are	shield block	57	58	success	(violence)
