@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796597178
+LogO 1796597219
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 685793
+Plyd 685834
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -59,11 +59,11 @@ Scro 22
 Room 39800
 Dungeon 13 1796592845 20793 210 0
 DRenown 54 54 0 20793 16 0 1 0 0 20793 2970 2 1 6 4 2 30 30 4 1 0 1 20 6 -
-HMV  1851 2047 542 542 916 916
-NewGold 73
-NewPlat 1635
-NewCopp 36
-NewSilv 55
+HMV  1867 2047 542 542 916 916
+NewGold 31
+NewPlat 1663
+NewCopp 40
+NewSilv 65
 BankCP 0
 IntTime 1796532091
 IntTotal 0
@@ -121,7 +121,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796597178
+LastOut  1796597219
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796582905
@@ -242,8 +242,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  52   5   0   0        128          0
-AffD 'haste'  50   5   4   2    2097152          0
+AffD 'sanctuary'  52   4   0   0        128          0
+AffD 'haste'  49   4   4   2    2097152          0
 End
 
 #O
@@ -665,81 +665,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 16013
-Nest 0
-Wear -1
-Lev  41
-Cost 14980000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29206
-Nest 0
-Wear -1
-Lev  50
-Cost 20000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3609
-Nest 0
-ExtF 21
-Wear -1
-Lev  30
-Cost 40000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 7651
-Nest 0
-ExtF 20
-Wear -1
-Lev  43
-Cost 9500000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 717
-Nest 0
-Wear -1
-Lev  40
-Cost 4500000
-Cond 100
-Repd 0
-Affect -1 40 -1 2 21 0 0
-End
-
-#O
-Vnum 717
-Nest 0
-Wear -1
-Lev  40
-Cost 4500000
-Cond 98
-Repd 0
-Affect -1 40 -1 4 22 0 0
-End
-
-#O
-Vnum 724
-Nest 0
-Wear -1
-Lev  30
-Cost 5000000
-Cond 100
-Repd 0
-Affect -1 30 -1 -4 21 0 0
-End
-
-#O
 Vnum 16046
 Nest 0
 Wear -1
@@ -1003,64 +928,6 @@ Cond 100
 Repd 0
 Val  51 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name champions dirk fox magic~
-ShD  a Champion's dirk of the Fox~
-Desc A Champion's dirk of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 2 2 0 0
-ExDe champions dirk fox magic provenance~ a Champion's dirk of the Fox, item level 51.
-Quality: magic; made for a thief.
-Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796580862000.
-~
-End
-
-#O
-Vnum 10012
-Nest 0
-Wear -1
-Lev  50
-Cost 2770000
-Cond 96
-Repd 0
-Val  12 12 12 1 0
-Affect -1 50 -1 1 5 0 0
-End
-
-#O
-Vnum 700
-Nest 0
-ExtF 3146818
-Wear -1
-Lev  48
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 4502
-Enchanted
-Nest 0
-ExtF 67
-Wear -1
-Lev  45
-Cost 32500000
-Cond 100
-Repd 0
-AffD 'enchant weapon' 51 -1 6 19 0 0
-AffD 'enchant weapon' 51 -1 6 18 0 0
 End
 
 #O
