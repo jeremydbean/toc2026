@@ -2,7 +2,7 @@
 Name Killuminati~
 Id   30948
 Serial 15065367
-LogO 1796578002
+LogO 1796580619
 Vers 4
 Desc You see something very special about him.
 ~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast Valh
 Levl 70
 Tru  70
-Plyd 6737107
+Plyd 6737140
 ListRemorts ~
 NumRemorts 0
 Note 1794571056
 StashMax 500
 Scro 0
-Room 20181
-HMV  100150 100150 100100 100100 100000 100000
+Room 39800
+HMV  100150 100150 100100 100100 99998 100000
 NewGold 468
 NewPlat 1000
 NewCopp 913
@@ -121,11 +121,11 @@ AchSet psi-disciplines 3 ~
 AchSet map-areas 1807702998 ~
 AchSet bestiary-slain 10000 ~
 AchSet bestiary-seen 10000 ~
-LastOut  1796578002
-Rested 0 0
+LastOut  1796580619
+Rested 0 1
 Daily 0 0 0 0 0
-SesLogin 1796576591
-SesDur   3
+SesLogin 1796580588
+SesDur   31
 SesExpG  0
 SesLvlG  0
 SesKill  0
@@ -139,10 +139,9 @@ QuestStrk 3
 CasinoWon  102
 CasinoLost 204
 Exp  1927300
-Act  291020
+Act  274636
 AfBy 2097792
 Comm 155680
-Invi 72
 Mounted 0
 On_Quest 0
 Quest_Pause 0
@@ -900,10 +899,10 @@ Lev  59
 Cost 208860000
 Cond 100
 Repd 0
-Affect -1 59 -1 -4 20 0 0
-Affect -1 59 -1 14 14 0 0
-Affect -1 59 -1 4 21 0 0
 Affect -1 59 -1 -13 12 0 0
+Affect -1 59 -1 4 21 0 0
+Affect -1 59 -1 14 14 0 0
+Affect -1 59 -1 -4 20 0 0
 End
 
 #O
@@ -1382,8 +1381,8 @@ Lev  30
 Cost 40000000
 Cond 94
 Repd 1
-Affect -1 30 -1 -3 3 0 0
 Affect -1 30 -1 1 20 0 0
+Affect -1 30 -1 -3 3 0 0
 End
 
 #O
