@@ -32682,3 +32682,9 @@
 1796585205	census	-	0	0	-	herbs=69/150 components=36/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=7 secs=900
 1796585220	coin	Astarte	52	40043	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	1246626934
 1796585227	laid	-	0	0	-	1056	herb	42	a marjoram plant	8007	mega1.are	scatter
+1796585256	coin	Astarte	52	40043	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	1246626935
+1796585260	cmd	Astarte	52	40043	dungeon.are	standing	100	0	-	scan		An ominous mummy                   -to the North. // the Death knight                   -to the West.	-	-
+1796585264	cmd	Astarte	52	40044	dungeon.are	standing	100	0	-	north		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1796585264	cmd	Astarte	52	40044	dungeon.are	standing	100	0	-	bs	mumm	Your backstab <<< ERADICATES >>> An ominous mummy! [-170] // Your backstab misses An ominous mummy. [-0] // Your backstab <<< ERADICATES >>> An ominous mummy! [-161]	-	-
+1796585270	got	Astarte	52	40044	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1796585270	cmd	Astarte	52	40044	dungeon.are	fighting	100	0	fight	get	all	You get a tarnished vault key.	-	-
