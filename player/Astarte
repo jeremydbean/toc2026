@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796584255
+LogO 1796584295
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 678924
+Plyd 678964
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -117,7 +117,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796584255
+LastOut  1796584295
 Rested 1178 0
 Daily 0 0 0 0 0
 SesLogin 1796580627
@@ -236,8 +236,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'haste'  38  48   4   2    2097152          0
-AffD 'sanctuary'  42  48   0   0        128          0
+AffD 'haste'  38  47   4   2    2097152          0
+AffD 'sanctuary'  42  47   0   0        128          0
 End
 
 #O
