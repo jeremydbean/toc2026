@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796584723
+LogO 1796584800
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,20 +48,20 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 679392
+Plyd 679469
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 204 80 51
-MeleeRatio 1413 80
+SkillDamage 242 81 52
+MeleeRatio 1411 81
 Scro 22
 Room 39800
 Dungeon 12 1796581835 20793 50 0
-DRenown 12 12 0 20793 4 0 0 0 0 20793 2970 0 1 6 1 2 30 25 4 1 0 1 20 3 -
-HMV  2077 2080 570 592 916 916
+DRenown 12 12 0 20793 4 0 0 0 0 20793 2970 0 1 6 1 2 30 26 4 1 0 1 20 3 -
+HMV  2080 2080 575 592 916 916
 NewGold 62
 NewPlat 1206
-NewCopp 228
+NewCopp 229
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 113
+AchKills 114
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -117,8 +117,8 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796584723
-Rested 1058 0
+LastOut  1796584800
+Rested 958 0
 Daily 0 0 0 0 0
 SesLogin 1796580627
 SesDur   2233
@@ -130,7 +130,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 240
 QuestStrk 2
-Exp  126088
+Exp  126288
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -238,8 +238,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'haste'  36  39   4   2    2097152          0
-AffD 'sanctuary'  40  39   0   0        128          0
+AffD 'haste'  36  38   4   2    2097152          0
+AffD 'sanctuary'  40  38   0   0        128          0
 End
 
 #O
