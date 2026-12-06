@@ -3,14 +3,14 @@
 Players can make an account on the website, link their characters to it,
 and from there open an Armory page per character, play a character from
 the browser without typing its password, post on a community board, and
-file Help & Bugs tickets with screenshots. The owner can mark trusted
-accounts as website admins.
+file Help & Bugs tickets with screenshots. Staff on the website is the
+immortal an account links: no admin flag and no token box.
 
 ## Where things live
 
 | Piece | File |
 |---|---|
-| Accounts, sessions, links, admin flag (SQLite) | `webadmin/accounts.py` |
+| Accounts, sessions, links, staff rank (SQLite) | `webadmin/accounts.py` |
 | Sign-up / sign-in / profile / link / admin user routes | `webadmin/accounts_api.py` |
 | Board and tickets (same database) | `webadmin/portal_store.py` |
 | Armory, play tickets, board and ticket routes | `webadmin/portal_api.py` |
@@ -47,11 +47,38 @@ hours and keeps 14.
   link goes stale: no Armory, no Play, no admin until the player links it
   again with the current password. So taking over someone's email does not
   hand over their characters.
-* **Website admin** (the checkbox in Users, owner-only) is effective only
-  while the account holds a current link to a character of level 60+ and
-  its sign-in is under 12 hours old. The flag cannot be set without such a
-  link; admins cannot demote themselves; blocking signs an account out.
-  Mutating admin calls from a website session must be same-origin.
+* **Website staff follows the linked character** (Dec 6, 2026). An
+  account's staff rank is the highest game rank among its current links,
+  worked out the way the game does (`get_trust`): the creator 72, an
+  immortal (level 60+) its trust capped at 71, else its level; 0 for
+  mortals. It counts only while the email is confirmed, the account is not
+  blocked and the sign-in is under 12 hours old. There is no flag to tick
+  (the old `is_admin` PATCH answers 400); the `is_admin` column is only a
+  cached copy for board badges and News. The Users list shows each
+  account's rank. Mutating staff calls from a website session must be
+  same-origin.
+* **What each rank opens** is `STAFF_PERMISSIONS` in `webadmin/server.py`,
+  held to the levels of the matching game commands in `src/interp.c` by
+  `tests/test_web_staff_ranks.py`: dashboard, commands, WIZINFO, events
+  and moderation at 60; announce 64 (like ANNOUNCE); logins 63 (LASTLOG);
+  player files and backups 69 (PSTAT, BACKUP); the raw server log, the
+  host page, shutdown and website accounts at 72 (LOG, SHUTDOWN). The page
+  hides what your rank cannot use (`VIEW_PERMISSION` and `data-perm` in
+  `app.js` / `index.html`); the API refuses it regardless, saying which
+  rank it needs. Events and WIZINFO are shown up to your rank, and you can
+  send WIZINFO only up to it.
+* **Commands from the website** run as your linked immortal, at its rank:
+  `/api/command` queues `command_as|<id>|<account>/<character>|<rank>|<cmd>`
+  and the game runs it through `interpret()` as a stand-in at that rank
+  (`comm.c`, `run_web_command`), so it can do what you could in game and no
+  more. What it printed goes to `area/webcmd/<id>.txt` (not `log/`, which
+  is published) and `GET /api/command/<id>` gives it, once, to whoever sent
+  it. SWITCH, SNOOP, RETURN, QUIT, DELETE, PASSWORD and REMORT are refused
+  from the website. `tests/test_web_command_live.py` covers it.
+* **The shared `WEB_ADMIN_TOKEN`** still works for scripts (header
+  `X-Admin-Token`, creator rank, commands as `WebAdmin`), and the loopback
+  unlock still works for local development, but the dashboard has no token
+  box any more.
 * **Uploads**: PNG/JPEG/WebP checked by content, 2 MB avatars, 5 MB
   screenshots (Caddy's body limit is 6 MB), daily limits. Ticket
   screenshots are served only to their author and staff, `no-store`.

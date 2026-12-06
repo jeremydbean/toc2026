@@ -134,6 +134,8 @@ def build_accounts_router(
     resolve_player_path: Callable[[str], Optional[Path]],
     request_is_staff: Callable[[Request, str], Awaitable[bool]],
     is_token_or_local_admin: Callable[[Request, str], bool],
+    get_staff_rank: Optional[Callable[[Request, str], Awaitable[int]]] = None,
+    permissions_for: Optional[Callable[[int], Dict[str, bool]]] = None,
 ) -> APIRouter:
     router = APIRouter()
 
@@ -239,8 +241,11 @@ def build_accounts_router(
                 admin_mode = "token" if x_admin_token else "local"
             elif user and user.get("admin_active"):
                 admin_mode = "user"
+        rank = await get_staff_rank(request, x_admin_token) if get_staff_rank else 0
         return {"authenticated": user is not None, "user": user, "is_admin": staff,
-                "admin_mode": admin_mode, "smtp_configured": mailer.smtp_configured()}
+                "admin_mode": admin_mode, "staff_rank": rank,
+                "permissions": permissions_for(rank) if permissions_for else {},
+                "smtp_configured": mailer.smtp_configured()}
 
     # ------------------------------------------------------------- profile
 

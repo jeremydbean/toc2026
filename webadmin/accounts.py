@@ -33,6 +33,23 @@ ADMIN_SESSION_MAX_AGE = 12 * 3600
 VERIFY_TOKEN_TTL_SECONDS = 24 * 3600
 RESET_TOKEN_TTL_SECONDS = 30 * 60
 LEVEL_IMMORTAL = 60  # src/merc.h: MAX_LEVEL - 10
+MAX_LEVEL = 70       # src/merc.h
+LEVEL_TRUST_MAX = 71  # src/merc.h: MAX_LEVEL + 1
+LEVEL_CREATOR = 72   # src/merc.h: MAX_LEVEL + 2, the creator alone
+
+
+def staff_rank_from_save(name: str, level: int, trust: int, creator: bool) -> int:
+    """The rank a character holds on staff, as the game reckons it
+    (handler.c: is_staff, staff_trust and get_trust): the creator 72; an
+    immortal (level 60+) its trust, capped at 71, or else its level; 0 for
+    anyone else, whatever trust a mortal was given."""
+    if creator or name.casefold() == "killuminati":
+        return LEVEL_CREATOR
+    if level < LEVEL_IMMORTAL:
+        return 0
+    if trust:
+        return min(trust, LEVEL_TRUST_MAX)
+    return level
 
 USERNAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]{2,23}$")
 EMAIL_RE = re.compile(r"^[^@\s<>]{1,64}@[^@\s<>]{1,190}\.[^@\s<>]{2,63}$")
@@ -198,14 +215,16 @@ class AccountStore:
 
     # ---------------------------------------------------------------- users
 
-    def _character_state(self, name: str, pass_fp: str) -> Tuple[bool, int]:
-        """(stale, level) for one linked character, read from its save file."""
+    def _character_state(self, name: str, pass_fp: str) -> Tuple[bool, int, int]:
+        """(stale, level, staff rank) for one linked character, read from
+        its save file."""
         info = self.character_info(name) if self.character_info else None
         if not info:
-            return True, 0
+            return True, 0, 0
         level = int(info.get("level") or 0)
+        rank = int(info.get("rank") or 0)
         stale = not pass_fp or not hmac.compare_digest(str(info.get("fp") or ""), pass_fp)
-        return stale, level
+        return stale, level, rank
 
     def _serialize_user(self, conn: sqlite3.Connection, row: sqlite3.Row, *,
                         session_age: Optional[float] = None) -> Dict[str, Any]:
@@ -215,25 +234,40 @@ class AccountStore:
             "WHERE user_id = ? ORDER BY verified_at ASC, id ASC",
             (row["id"],),
         ).fetchall():
-            stale, level = self._character_state(r["char_name"], r["pass_fp"])
+            stale, level, rank = self._character_state(r["char_name"], r["pass_fp"])
             chars.append({
                 "name": r["char_name"],
                 "level": level,
+                "rank": rank,
                 "stale": stale,
                 "verified_at": r["verified_at"],
                 "last_launched_at": r["last_launched_at"],
             })
-        immortal = any(not c["stale"] and c["level"] >= LEVEL_IMMORTAL for c in chars)
-        admin_active = bool(row["is_admin"]) and not row["is_blocked"] and immortal
+        # Staff on the website follows the account's own characters (owner,
+        # Dec 6, 2026): the highest rank among its current links, while the
+        # account is confirmed and not blocked. No flag to tick.
+        staff_rank, staff_character = 0, ""
+        if row["email_verified"] and not row["is_blocked"]:
+            for c in chars:
+                if not c["stale"] and c["rank"] > staff_rank:
+                    staff_rank, staff_character = c["rank"], c["name"]
+        # is_admin keeps a copy, for the board's staff badges and News.
+        if bool(row["is_admin"]) != (staff_rank >= LEVEL_IMMORTAL):
+            conn.execute("UPDATE users SET is_admin = ? WHERE id = ?",
+                         (int(staff_rank >= LEVEL_IMMORTAL), row["id"]))
+        active_rank = staff_rank
         if session_age is not None and session_age > ADMIN_SESSION_MAX_AGE:
-            admin_active = False
+            active_rank = 0
         return {
             "id": row["id"],
             "username": row["username"],
             "email": row["email"],
             "email_verified": bool(row["email_verified"]),
-            "is_admin": bool(row["is_admin"]),
-            "admin_active": admin_active,
+            "is_admin": staff_rank >= LEVEL_IMMORTAL,
+            "admin_active": active_rank >= LEVEL_IMMORTAL,
+            "staff_rank": active_rank,
+            "linked_rank": staff_rank,
+            "staff_character": staff_character if staff_rank else "",
             "is_blocked": bool(row["is_blocked"]),
             "bio": row["bio"] or "",
             "theme": row["theme"] or "dark",
@@ -574,7 +608,7 @@ class AccountStore:
             ).fetchone()
         if row is None:
             return None
-        stale, level = self._character_state(row["char_name"], row["pass_fp"])
+        stale, level, _rank = self._character_state(row["char_name"], row["pass_fp"])
         return {"name": row["char_name"], "stale": stale, "level": level}
 
     def record_character_launch(self, user_id: int, char_name: str) -> None:
@@ -601,24 +635,19 @@ class AccountStore:
     def admin_update_user(self, user_id: int, *, is_admin: Optional[bool] = None,
                           is_blocked: Optional[bool] = None, email_verified: Optional[bool] = None,
                           acting_user_id: Optional[int] = None) -> Dict[str, Any]:
-        """Change the admin/blocked/confirmed flags. Admin needs a linked,
-        current character of immortal level; blocking signs the account out."""
+        """Block or confirm an account. Staff rank is not set here: it
+        follows the account's linked characters. Blocking signs it out."""
         self.ensure_initialized()
-        if acting_user_id is not None and acting_user_id == user_id:
-            if is_blocked:
-                raise AccountError("You cannot block your own account.", 400)
-            if is_admin is False:
-                raise AccountError("You cannot remove your own admin access.", 400)
+        if is_admin is not None:
+            raise AccountError(
+                "Website staff follows the characters an account links; there is no admin flag to set.", 400)
+        if acting_user_id is not None and acting_user_id == user_id and is_blocked:
+            raise AccountError("You cannot block your own account.", 400)
         with self._connect() as conn:
-            current = self._serialize_user(conn, self._user_row(conn, user_id))
-            if is_admin and not any(not c["stale"] and c["level"] >= LEVEL_IMMORTAL
-                                    for c in current["characters"]):
-                raise AccountError(
-                    "Link an immortal character first: website admin follows an immortal's account.", 400)
+            self._user_row(conn, user_id)
             updates: List[str] = []
             params: List[Any] = []
-            for column, value in (("is_admin", is_admin), ("is_blocked", is_blocked),
-                                  ("email_verified", email_verified)):
+            for column, value in (("is_blocked", is_blocked), ("email_verified", email_verified)):
                 if value is not None:
                     updates.append(f"{column} = ?")
                     params.append(int(bool(value)))

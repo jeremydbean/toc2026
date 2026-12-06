@@ -154,7 +154,7 @@ class WebAdminApiTests(unittest.TestCase):
             self.assertIn("consoleOutput.write(message)", script.text)
             self.assertIn("#game-terminal .ansi-fg-red", stylesheet.text)
             self.assertNotIn("innerHTML", console_output.text)
-            self.assertIn('type: "auth", token: state.token', script.text)
+            self.assertNotIn("state.token", script.text)
             self.assertIn('/api/auth/local', script.text)
             # The Raspberry Pi's "Update ToC" request is gone: the live
             # host deploys through toc-auto-deploy, never the dashboard.
@@ -876,9 +876,13 @@ class WebAdminApiTests(unittest.TestCase):
 
         # And the locked page must not be reachable into an admin view by hash.
         self.assertIn(
-            'if (ADMIN_VIEWS.has(view) && !state.authenticated) view = "overview";',
+            'if (ADMIN_VIEWS.has(view) && !canView(view)) view = "overview";',
             script,
         )
+        # Staff access is the signed-in account's rank: no token box.
+        self.assertNotIn('id="auth-button"', markup)
+        self.assertNotIn('id="auth-dialog"', markup)
+        self.assertIn('applyStaff(await api("/api/auth/me"))', script)
 
     def test_local_unlock_ignores_a_spoofed_loopback_host_header(self) -> None:
         """The unlock must read the connection, not the request.
@@ -935,7 +939,9 @@ class WebAdminApiTests(unittest.TestCase):
                 headers=headers,
             )
             self.assertEqual(accepted.status_code, 200)
-            self.assertIn("command|look", queue_path.read_text(encoding="utf-8"))
+            # The shared token runs at the creator's rank, as WebAdmin.
+            self.assertIn(f"command_as|{accepted.json()['id']}|WebAdmin|72|look",
+                          queue_path.read_text(encoding="utf-8"))
 
             original_queue = queue_path.read_text(encoding="utf-8")
             for invalid_command in ("look\nshutdown", "look|shutdown", "x" * 256):
@@ -976,9 +982,12 @@ class WebAdminApiTests(unittest.TestCase):
             self.assertEqual(backups.status_code, 200)
             self.assertEqual(backups.json(), [])
 
+            # With no token set on the server, a token opens nothing; staff
+            # then comes only from accounts (Dec 6, 2026), so it is 403, not
+            # the old "admin API disabled" 503.
             with patch.object(server, "_WEB_ADMIN_TOKEN", ""):
                 disabled = client.post("/api/backup", headers=headers)
-            self.assertEqual(disabled.status_code, 503)
+            self.assertEqual(disabled.status_code, 403)
 
             # The Pi's update request route is gone with the Pi.
             self.assertIn(client.post("/api/update", headers=headers).status_code, (404, 405))
@@ -1133,7 +1142,8 @@ class WebAdminApiTests(unittest.TestCase):
         self.assertIn('<button class="nav-item" type="button" data-admin data-view="dungeons">',
                       markup)
         self.assertIn('<section class="view" data-admin id="dungeons-view"', markup)
-        self.assertRegex(script, r'const ADMIN_VIEWS = new Set\(\[[^\]]*"dungeons"')
+        self.assertIn('dungeons: "dashboard"', script)
+        self.assertIn("const ADMIN_VIEWS = new Set(Object.keys(VIEW_PERMISSION));", script)
         self.assertIn('api("/api/dungeons?limit=50", { auth: true })', script)
         # The page shows a run's Nightmare tier, open or ended.
         self.assertIn("return n > 0 ? `nightmare ${n}` : mode;", script)

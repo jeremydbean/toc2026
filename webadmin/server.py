@@ -318,30 +318,80 @@ def same_origin_request(request: Request) -> bool:
     return bool(origin and host) and origin == f"{request.url.scheme}://{host}"
 
 
-async def verify_token(request: Request, x_admin_token: str = Header(default="")) -> None:
-    """Require the shared token or a valid loopback-only browser session."""
-    if not _WEB_ADMIN_TOKEN:
-        raise HTTPException(
-            status_code=503,
-            detail="Admin API disabled: configure WEB_ADMIN_TOKEN",
-        )
-    if x_admin_token and secrets.compare_digest(x_admin_token, _WEB_ADMIN_TOKEN):
-        return
+# What each part of the dashboard needs, as the game ranks staff (owner,
+# Dec 6, 2026: "if you are logging in as an immortal you should be able to
+# see and do commands from the web that you'd be able to do in game"). Each
+# mirrors the command in src/interp.c that does the same in game; tests/
+# test_web_staff_ranks.py holds them to it. A website account's rank is its
+# highest current linked character's (accounts.staff_rank_from_save); the
+# shared token and the loopback unlock count as the creator.
+RANK_IMMORTAL = 60     # IM: any immortal
+RANK_ANNOUNCE = 64     # announce, echo (L6)
+RANK_PLAYER_FILE = 69  # pstat (L1)
+RANK_BACKUP = 69       # backup (L1)
+RANK_LASTLOG = 63      # lastlog (L7): logins, with addresses
+RANK_CREATOR = 72      # shutdown, reboot, log, snoop, ban, wizlock (CR)
+STAFF_PERMISSIONS: Dict[str, int] = {
+    "dashboard": RANK_IMMORTAL,      # status, players online, areas, dungeons
+    "command": RANK_IMMORTAL,        # runs as your character, at its rank
+    "wizinfo": RANK_IMMORTAL,        # wizinfo (60), to your rank or below
+    "events": RANK_IMMORTAL,         # WIZINFO up to your rank
+    "moderate": RANK_IMMORTAL,       # the board and Help & Bugs tickets
+    "announce": RANK_ANNOUNCE,
+    "logins": RANK_LASTLOG,
+    "player_files": RANK_PLAYER_FILE,
+    "backup": RANK_BACKUP,
+    "server_log": RANK_CREATOR,      # the raw game log: addresses and all
+    "shutdown": RANK_CREATOR,
+    "host": RANK_CREATOR,            # the host's own maintenance actions
+    "accounts": RANK_CREATOR,        # website accounts
+}
+
+
+def staff_permissions(rank: int) -> Dict[str, bool]:
+    return {name: rank >= need for name, need in STAFF_PERMISSIONS.items()}
+
+
+async def staff_rank(request: Request, x_admin_token: str = "") -> int:
+    """The rank this request acts at: the creator's for the shared token or
+    the loopback unlock, a signed-in account's own staff rank, else 0. A
+    browser's change from the page must come from the page itself."""
+    unsafe = request.method.upper() not in SAFE_METHODS
+    if _WEB_ADMIN_TOKEN and x_admin_token and secrets.compare_digest(x_admin_token, _WEB_ADMIN_TOKEN):
+        return RANK_CREATOR
     if local_admin_request_allowed(request):
         supplied = request.cookies.get(LOCAL_ADMIN_COOKIE, "")
         expected = local_admin_session_value()
         if supplied and expected and secrets.compare_digest(supplied, expected):
-            if request.method.upper() not in SAFE_METHODS and not same_origin_request(request):
+            if unsafe and not same_origin_request(request):
                 raise HTTPException(status_code=403, detail="Cross-site request refused")
-            return
-    # A website account the owner ticked "Admin" on, while it holds a
-    # current link to an immortal and its sign-in is recent (accounts.py).
+            return RANK_CREATOR
     user = await asyncio.to_thread(get_authenticated_user, request)
-    if user is not None and user.get("admin_active"):
-        if request.method.upper() not in SAFE_METHODS and not same_origin_request(request):
-            raise HTTPException(status_code=403, detail="Cross-site request refused")
-        return
-    raise HTTPException(status_code=403, detail="Forbidden")
+    rank = int(user.get("staff_rank") or 0) if user else 0
+    if rank and unsafe and not same_origin_request(request):
+        raise HTTPException(status_code=403, detail="Cross-site request refused")
+    return rank
+
+
+def require_rank(need: int):
+    """A dependency that refuses a request below `need`, and gives the
+    route the rank it acts at."""
+    async def check(request: Request, x_admin_token: str = Header(default="")) -> int:
+        rank = await staff_rank(request, x_admin_token)
+        if rank < need:
+            if rank:
+                raise HTTPException(status_code=403,
+                                    detail=f"That needs staff rank {need}; yours is {rank}.")
+            raise HTTPException(status_code=403, detail="Forbidden")
+        return rank
+    return check
+
+
+async def verify_token(request: Request, x_admin_token: str = Header(default="")) -> None:
+    """Any immortal: the shared token, the loopback unlock, or a website
+    account whose linked character is one."""
+    await require_rank(RANK_IMMORTAL)(request, x_admin_token)
+
 
 try:
     from webadmin.area_health import build_area_health
@@ -1994,24 +2044,32 @@ async def lifespan(app: FastAPI):
 
 def character_info(name: str) -> Optional[Dict[str, Any]]:
     """What an account link checks against: the fingerprint of the
-    character's saved password hash and its level. None if no such file."""
+    character's saved password hash, its level, and its staff rank
+    (accounts.staff_rank_from_save). None if no such file."""
     path = resolve_player_path(name)
     if path is None:
         return None
     stored = mudpass.read_pass_hash(path)
-    level = 0
+    level = trust = 0
+    creator = False
     try:
         with path.open(encoding="latin-1") as handle:
             for raw in handle:
                 line = raw.strip()
-                if line.startswith("Levl "):
-                    level = int(line.split()[1])
-                    break
                 if line == "End":
                     break
+                key, _, rest = line.partition(" ")
+                value = rest.strip()
+                if key == "Levl":
+                    level = int(value.split()[0])
+                elif key == "Tru":
+                    trust = int(value.split()[0])
+                elif key == "Creator":
+                    creator = value.split()[0] != "0"
     except (OSError, ValueError, IndexError):
         pass
-    return {"fp": mudpass.pass_fingerprint(stored), "level": level}
+    return {"fp": mudpass.pass_fingerprint(stored), "level": level,
+            "rank": accounts.staff_rank_from_save(path.name, level, trust, creator)}
 
 
 account_store: accounts.AccountStore = accounts.AccountStore(
@@ -2039,15 +2097,19 @@ def is_token_or_local_admin(request: Request, x_admin_token: str = "") -> bool:
     return False
 
 
-def user_admin_websocket_authenticated(websocket: WebSocket) -> bool:
-    """A same-origin WebSocket from an active website admin's session."""
+def user_websocket_rank(websocket: WebSocket) -> int:
+    """A same-origin WebSocket's website account's staff rank, else 0."""
     origin = websocket.headers.get("origin", "").strip().rstrip("/")
     host = websocket.headers.get("host", "").strip()
     scheme = "https" if websocket.url.scheme in ("wss", "https") else "http"
     if not origin or not host or origin != f"{scheme}://{host}":
-        return False
+        return 0
     user = get_authenticated_user(websocket)
-    return bool(user and user.get("admin_active"))
+    return int(user.get("staff_rank") or 0) if user else 0
+
+
+def user_admin_websocket_authenticated(websocket: WebSocket) -> bool:
+    return user_websocket_rank(websocket) >= 60
 
 
 app = FastAPI(
@@ -3600,7 +3662,7 @@ async def admin_status(_: None = Depends(verify_token)) -> Dict[str, Any]:
 
 
 @app.get("/api/host/status")
-async def host_status(_: None = Depends(verify_token)) -> Dict[str, Any]:
+async def host_status(_: None = Depends(require_rank(RANK_CREATOR))) -> Dict[str, Any]:
     if not HOST_STATUS_ENABLED:
         raise HTTPException(status_code=503, detail="Host status is not enabled")
     return await asyncio.to_thread(host_status_snapshot)
@@ -3615,13 +3677,13 @@ class HostActionRequest(BaseModel):
 # root helper toc-host-action for one of a fixed list and reads its result;
 # it never runs a command itself. Both routes need the admin token.
 @app.get("/api/host/actions")
-async def host_actions_status(_: None = Depends(verify_token)) -> Dict[str, Any]:
+async def host_actions_status(_: None = Depends(require_rank(RANK_CREATOR))) -> Dict[str, Any]:
     return await asyncio.to_thread(host_actions.snapshot)
 
 
 @app.post("/api/host/actions")
 async def host_action_request(
-    body: HostActionRequest, _: None = Depends(verify_token)
+    body: HostActionRequest, _: None = Depends(require_rank(RANK_CREATOR))
 ) -> Dict[str, Any]:
     try:
         return await asyncio.to_thread(host_actions.submit, body.action, body.confirm)
@@ -3630,7 +3692,7 @@ async def host_action_request(
 
 
 @app.get("/api/host/resources")
-async def host_resources(_: None = Depends(verify_token)) -> Dict[str, Any]:
+async def host_resources(_: None = Depends(require_rank(RANK_CREATOR))) -> Dict[str, Any]:
     if not HOST_STATUS_ENABLED:
         raise HTTPException(status_code=503, detail="Host status is not enabled")
     return await asyncio.to_thread(host_resource_snapshot)
@@ -3693,11 +3755,14 @@ app.include_router(
         get_store=lambda: account_store,
         get_rate_limiter=lambda: auth_rate_limiter,
         same_origin_check=same_origin_request,
-        verify_admin=verify_token,
+        # Website accounts are the creator's to manage (STAFF_PERMISSIONS).
+        verify_admin=require_rank(RANK_CREATOR),
         get_session_user=get_authenticated_user,
         resolve_player_path=lambda name: resolve_player_path(name),
         request_is_staff=lambda request, token: request_is_staff(request, token),
         is_token_or_local_admin=is_token_or_local_admin,
+        get_staff_rank=lambda request, token: staff_rank(request, token),
+        permissions_for=staff_permissions,
     )
 )
 
@@ -3706,7 +3771,7 @@ app.include_router(
 async def logins(
     limit: int = Query(default=500, ge=1, le=100000),
     offset: int = Query(default=0, ge=0),
-    _: None = Depends(verify_token),
+    _: None = Depends(require_rank(RANK_LASTLOG)),
 ) -> Dict[str, Any]:
     """Login history and playtime. Token-gated: the rows carry player IPs.
 
@@ -4647,7 +4712,7 @@ def tail_server_events(path: Path, limit: int) -> list[Dict[str, Any]]:
 
 
 @app.get("/api/logs")
-async def tail_logs(lines: int = 200, _: None = Depends(verify_token)) -> PlainTextResponse:
+async def tail_logs(lines: int = 200, _: None = Depends(require_rank(RANK_CREATOR))) -> PlainTextResponse:
     lines = max(1, min(lines, 5000))
     if not DEFAULT_LOG.exists():
         return PlainTextResponse("Log file not found.", status_code=404)
@@ -4661,7 +4726,7 @@ async def tail_logs(lines: int = 200, _: None = Depends(verify_token)) -> PlainT
 async def log_page(
     limit: int = Query(default=50, ge=1, le=1000),
     offset: int = Query(default=0, ge=0),
-    _: None = Depends(verify_token),
+    _: None = Depends(require_rank(RANK_CREATOR)),
 ) -> Dict[str, Any]:
     """One page of the game log, counted back from the newest line.
 
@@ -4702,9 +4767,10 @@ async def server_events(
     limit: int = Query(default=200, ge=1, le=MAX_EVENT_HISTORY),
     offset: int = Query(default=0, ge=0),
     paged: bool = Query(default=False),
-    _: None = Depends(verify_token),
+    rank: int = Depends(require_rank(RANK_IMMORTAL)),
 ) -> Any:
-    """Server activity, newest first.
+    """Server activity, newest first: WIZINFO only up to your rank, as the
+    game sends it (comm.c, wizinfo_send).
 
     Returns a bare list by default because that is what the existing
     callers expect; `paged=1` asks for the envelope with a total, which is
@@ -4715,6 +4781,7 @@ async def server_events(
             tail_server_events, EVENT_LOG, MAX_EVENT_HISTORY)
     except OSError:
         raise HTTPException(status_code=500, detail="Error reading server activity")
+    every = [event for event in every if event_visible(event, rank)]
 
     # snapshot_server_events returns file order, oldest first. The bare-list
     # callers expect the newest `limit` in that order, so preserve it.
@@ -4733,16 +4800,23 @@ async def server_events(
     }
 
 
-async def accept_admin_websocket(websocket: WebSocket) -> bool:
-    """Accept a protected WebSocket using a local session, an active website
-    admin's session, or the shared token."""
-    cookie_admin = (
-        local_admin_websocket_authenticated(websocket)
-        or await asyncio.to_thread(user_admin_websocket_authenticated, websocket)
-    )
+def event_visible(event: Dict[str, Any], rank: int) -> bool:
+    level = event.get("level")
+    return level is None or int(level) <= rank
+
+
+async def accept_admin_websocket(websocket: WebSocket, need: int = RANK_IMMORTAL) -> int:
+    """Accept a protected WebSocket and give the rank it acts at: the
+    creator's for a local session or the shared token, a website account's
+    own staff rank for its session. 0, closed, when below `need`."""
+    rank = 0
+    if local_admin_websocket_authenticated(websocket):
+        rank = RANK_CREATOR
+    else:
+        rank = await asyncio.to_thread(user_websocket_rank, websocket)
     await websocket.accept()
-    if cookie_admin:
-        return True
+    if rank >= need:
+        return rank
     try:
         auth_message = await asyncio.wait_for(websocket.receive_text(), timeout=5)
         auth_payload = json.loads(auth_message)
@@ -4754,14 +4828,14 @@ async def accept_admin_websocket(websocket: WebSocket) -> bool:
             or not secrets.compare_digest(str(supplied_token), _WEB_ADMIN_TOKEN)
         ):
             await websocket.close(code=4003)
-            return False
+            return 0
     except (asyncio.TimeoutError, json.JSONDecodeError, WebSocketDisconnect):
         try:
             await websocket.close(code=4003)
         except RuntimeError:
             pass
-        return False
-    return True
+        return 0
+    return RANK_CREATOR
 
 
 async def follow_log(websocket: Any, path: Path, interval: float = 1.0) -> None:
@@ -4784,15 +4858,21 @@ async def follow_log(websocket: Any, path: Path, interval: float = 1.0) -> None:
             await websocket.send_text(new_text)
 
 
-async def follow_events(websocket: Any, path: Path, interval: float = 1.0) -> None:
+async def follow_events(websocket: Any, path: Path, interval: float = 1.0,
+                        rank: int = RANK_CREATOR) -> None:
     """Send a snapshot of server events, then each new one, until cancelled.
+    WIZINFO only up to `rank` (event_visible).
 
     A replaced or truncated file is sent as a fresh snapshot.
     """
     limit = min(300, MAX_EVENT_HISTORY)
     cursor = FollowedFile(path, whole_lines=True)
+
+    def visible(events: list) -> list:
+        return [event for event in events if event_visible(event, rank)]
+
     initial = await asyncio.to_thread(cursor.snapshot, limit)
-    await websocket.send_json({"type": "snapshot", "events": parse_server_events(initial, limit)})
+    await websocket.send_json({"type": "snapshot", "events": visible(parse_server_events(initial, limit))})
 
     while True:
         await asyncio.sleep(interval)
@@ -4800,9 +4880,9 @@ async def follow_events(websocket: Any, path: Path, interval: float = 1.0) -> No
         if new_text is None:
             rotated = await asyncio.to_thread(cursor.snapshot, limit)
             await websocket.send_json(
-                {"type": "snapshot", "events": parse_server_events(rotated, limit)})
+                {"type": "snapshot", "events": visible(parse_server_events(rotated, limit))})
         elif new_text:
-            parsed = parse_server_events(new_text, MAX_EVENT_HISTORY)
+            parsed = visible(parse_server_events(new_text, MAX_EVENT_HISTORY))
             if parsed:
                 await websocket.send_json({"type": "events", "events": parsed})
 
@@ -4812,7 +4892,7 @@ async def websocket_logs(websocket: WebSocket) -> None:
     if not websocket_origin_allowed(websocket):
         await websocket.close(code=1008)
         return
-    if not await accept_admin_websocket(websocket):
+    if not await accept_admin_websocket(websocket, RANK_CREATOR):
         return
 
     async def watch_disconnect() -> None:
@@ -4859,7 +4939,8 @@ async def websocket_events(websocket: WebSocket) -> None:
     if not websocket_origin_allowed(websocket):
         await websocket.close(code=1008)
         return
-    if not await accept_admin_websocket(websocket):
+    rank = await accept_admin_websocket(websocket)
+    if not rank:
         return
 
     async def watch_disconnect() -> None:
@@ -4877,7 +4958,7 @@ async def websocket_events(websocket: WebSocket) -> None:
 
     tasks = {
         asyncio.create_task(watch_disconnect()),
-        asyncio.create_task(follow_events(websocket, EVENT_LOG)),
+        asyncio.create_task(follow_events(websocket, EVENT_LOG, rank=rank)),
     }
     try:
         await asyncio.wait(tasks, return_when=asyncio.FIRST_COMPLETED)
@@ -4901,7 +4982,7 @@ async def websocket_events(websocket: WebSocket) -> None:
 
 @app.post("/api/announce")
 async def send_announcement(
-    request: AnnounceRequest, _: None = Depends(verify_token)
+    request: AnnounceRequest, _: None = Depends(require_rank(RANK_ANNOUNCE))
 ) -> str:
     """Send a framed message to every player who is online.
 
@@ -4915,39 +4996,89 @@ async def send_announcement(
 
 
 @app.post("/api/wizinfo")
-async def send_wizinfo(request: WizinfoRequest, _: None = Depends(verify_token)) -> str:
+async def send_wizinfo(request: WizinfoRequest,
+                       rank: int = Depends(require_rank(RANK_IMMORTAL))) -> str:
     message = validated_queue_payload(request.message, "Message", 4000)
     level = request.level if request.level is not None else 62
     if level < 1 or level > 70:
         raise HTTPException(status_code=400, detail="Level must be between 1 and 70")
+    if level > rank:
+        raise HTTPException(status_code=403, detail=f"You can send WIZINFO up to level {rank}.")
     append_queue_action(f"wizinfo|{level}|{message}")
     return "queued"
 
 
 @app.post("/api/command")
-async def run_command(request: CommandRequest, _: None = Depends(verify_token)) -> str:
-    command = validated_queue_payload(
-        request.command,
-        "Command",
-        COMMAND_MAX_LENGTH,
-    )
-    append_queue_action(f"command|{command}")
-    return "queued"
+async def run_command(body: CommandRequest, request: Request,
+                      x_admin_token: str = Header(default="")) -> Dict[str, Any]:
+    """Run a game command as your linked character, at its rank (comm.c,
+    run_web_command): what it could do in game, and no more. The game
+    writes what it printed to area/webcmd/<id>.txt; GET
+    /api/command/<id> fetches it."""
+    rank = await require_rank(RANK_IMMORTAL)(request, x_admin_token)
+    command = validated_queue_payload(body.command, "Command", COMMAND_MAX_LENGTH)
+    user = await asyncio.to_thread(get_authenticated_user, request)
+    if rank >= RANK_CREATOR and (user is None or not user.get("staff_rank")):
+        label = "WebAdmin"
+    else:
+        label = f"{user['username']}/{user['staff_character']}" if user else "WebAdmin"
+        label = re.sub(r"[^A-Za-z0-9_./-]", "", label)[:48] or "WebAdmin"
+    result_id = secrets.token_hex(16)
+    WEB_COMMAND_OWNERS[result_id] = (user["id"] if user else 0, time.time())
+    append_queue_action(f"command_as|{result_id}|{label}|{rank}|{command}")
+    return {"queued": True, "id": result_id, "rank": rank,
+            "character": user.get("staff_character") if user else "WebAdmin"}
+
+
+WEB_COMMAND_DIR_NAME = "webcmd"
+WEB_COMMAND_OWNERS: Dict[str, tuple] = {}
+
+
+@app.get("/api/command/{result_id}")
+async def command_result(result_id: str, request: Request,
+                         x_admin_token: str = Header(default="")) -> Dict[str, Any]:
+    """What a queued command printed, once the game has run it (it reads
+    the queue each second). Only to whoever sent it; read once."""
+    await require_rank(RANK_IMMORTAL)(request, x_admin_token)
+    if not re.fullmatch(r"[0-9a-f]{32}", result_id):
+        raise HTTPException(status_code=404, detail="No such command")
+    owner = WEB_COMMAND_OWNERS.get(result_id)
+    user = await asyncio.to_thread(get_authenticated_user, request)
+    if owner is None or owner[0] != (user["id"] if user else 0):
+        raise HTTPException(status_code=404, detail="No such command")
+    path = AREA_PATH / WEB_COMMAND_DIR_NAME / f"{result_id}.txt"
+    try:
+        text = await asyncio.to_thread(path.read_text, encoding="latin-1")
+    except FileNotFoundError:
+        if time.time() - owner[1] > 30:
+            WEB_COMMAND_OWNERS.pop(result_id, None)
+            return {"done": True, "output": "", "note": "The game did not answer in time."}
+        return {"done": False}
+    WEB_COMMAND_OWNERS.pop(result_id, None)
+    try:
+        path.unlink()
+    except OSError:
+        pass
+    # Drop the bookkeeping of commands nobody came back for.
+    cutoff = time.time() - 600
+    for key in [k for k, v in WEB_COMMAND_OWNERS.items() if v[1] < cutoff]:
+        WEB_COMMAND_OWNERS.pop(key, None)
+    return {"done": True, "output": text}
 
 
 @app.post("/api/backup")
-async def run_backup(_: None = Depends(verify_token)) -> str:
+async def run_backup(_: None = Depends(require_rank(RANK_BACKUP))) -> str:
     append_queue_action("backup")
     return "queued"
 
 
 @app.get("/api/backups")
-async def list_backups(_: None = Depends(verify_token)) -> list[Dict[str, Any]]:
+async def list_backups(_: None = Depends(require_rank(RANK_BACKUP))) -> list[Dict[str, Any]]:
     return (await asyncio.to_thread(backup_records))[:100]
 
 
 @app.post("/api/shutdown")
-async def run_shutdown(_: None = Depends(verify_token)) -> str:
+async def run_shutdown(_: None = Depends(require_rank(RANK_CREATOR))) -> str:
     append_queue_action("shutdown")
     return "queued"
 
@@ -5088,7 +5219,7 @@ def player_names() -> list[str]:
 
 
 @app.get("/api/player/{name}")
-async def get_player(name: str, _: None = Depends(verify_token)) -> Dict[str, Any]:
+async def get_player(name: str, _: None = Depends(require_rank(RANK_PLAYER_FILE))) -> Dict[str, Any]:
     """Return full parsed player profile."""
     if not PLAYER_NAME_RE.fullmatch(name):
         raise HTTPException(status_code=400, detail="Invalid player name")

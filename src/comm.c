@@ -356,7 +356,8 @@ static bool check_ban           ( DESCRIPTOR_DATA *d, int type );
 static int  weapon_lookup       ( const char *name );
 void    log_auth                ( DESCRIPTOR_DATA *d );
 void    process_web_admin_queue ( void );
-void    run_web_command         ( char *argument );
+static void run_web_command    ( char *argument, const char *label, int rank, const char *result_id );
+static bool web_capture_take   ( DESCRIPTOR_DATA *d, const char *txt, int length );
 static void process_web_admin_action ( char *line );
 void    write_prompt            ( DESCRIPTOR_DATA *d );
 static const char default_prompt[] = "%C<%hhp %mm %vmv>%c ";
@@ -3294,6 +3295,10 @@ void write_to_buffer( DESCRIPTOR_DATA *d, const char *txt, int length )
     int prefix_len = 0;
     const char *prefix = "";
 
+    /* The website's stand-in (run_web_command): kept for the page. */
+    if ( web_capture_take( d, txt, length ) )
+        return;
+
     /* A connection being dropped for a failed write takes nothing more,
        nor does one already closed (its buffer went with it). */
     if ( d->write_failed || d->outbuf == NULL )
@@ -5884,6 +5889,97 @@ void act( const char *format, CHAR_DATA *ch, const void *arg1, const void *arg2,
  */
 #define QUEUE_FILE "webadmin.queue"
 
+
+/*
+ * The website's commands (owner, Dec 6, 2026: "if you are logging in as an
+ * immortal you should be able to see and do commands from the web that you'd
+ * be able to do in game"). Each runs as a stand-in for the staff member's
+ * linked character, at that character's own rank: the dashboard sends the
+ * rank (webadmin/server.py, from the save file), the creator's included,
+ * which no trust value reaches -- web_actor_creator stands in for it in
+ * is_creator. What the command prints is caught on a private descriptor
+ * and written to webcmd/<id>.txt for the page to show.
+ */
+CHAR_DATA *web_actor = NULL;
+bool       web_actor_creator = FALSE;
+
+#define WEB_RESULT_DIR   "webcmd"
+#define WEB_CAPTURE_MAX  60000
+
+static DESCRIPTOR_DATA *web_capture_desc = NULL;
+/* Static: alloc_mem's largest block is under 32K (db.c rgSizeList). */
+static char    web_capture_store[WEB_CAPTURE_MAX];
+static char   *web_capture_buf = NULL;
+static size_t  web_capture_len = 0;
+static bool    web_capture_full = FALSE;
+
+/* Called first thing by write_to_buffer: output for the stand-in. */
+static bool web_capture_take( DESCRIPTOR_DATA *d, const char *txt, int length )
+{
+    size_t n;
+
+    if ( d == NULL || d != web_capture_desc )
+        return FALSE;
+    if ( txt == NULL || web_capture_buf == NULL || web_capture_full )
+        return TRUE;
+    n = length > 0 ? (size_t)length : strlen( txt );
+    /* Room is kept for the "[output cut short]" note. */
+    if ( web_capture_len + n >= WEB_CAPTURE_MAX - 64 )
+    {
+        n = WEB_CAPTURE_MAX - 64 - web_capture_len;
+        web_capture_full = TRUE;
+    }
+    memcpy( web_capture_buf + web_capture_len, txt, n );
+    web_capture_len += n;
+    web_capture_buf[web_capture_len] = '\0';
+    return TRUE;
+}
+
+/* What a stand-in may not do from the website: hand its connection to
+   another body, listen to someone else's, or end, delete, re-password or
+   remort a character. Checked by interpret before it dispatches. */
+bool web_command_refuses( const CHAR_DATA *ch, DO_FUN *fun )
+{
+    if ( ch == NULL || ch != web_actor )
+        return FALSE;
+    return fun == do_switch || fun == do_snoop || fun == do_return
+        || fun == do_quit   || fun == do_delete || fun == do_password
+        || fun == do_remort;
+}
+
+static bool web_result_id_ok( const char *id )
+{
+    size_t i, n;
+
+    if ( id == NULL )
+        return FALSE;
+    n = strlen( id );
+    if ( n < 16 || n > 64 )
+        return FALSE;
+    for ( i = 0; i < n; i++ )
+        if ( !( ( id[i] >= '0' && id[i] <= '9' ) || ( id[i] >= 'a' && id[i] <= 'f' ) ) )
+            return FALSE;
+    return TRUE;
+}
+
+static void web_result_write( const char *id, const char *text )
+{
+    char path[256], tmp[272];
+    FILE *fp;
+
+    if ( !web_result_id_ok( id ) )
+        return;
+    mkdir( WEB_RESULT_DIR, 0700 );
+    snprintf( path, sizeof(path), "%s/%s.txt", WEB_RESULT_DIR, id );
+    snprintf( tmp, sizeof(tmp), "%s.tmp", path );
+    fp = fopen( tmp, "w" );
+    if ( fp == NULL )
+        return;
+    fputs( text != NULL ? text : "", fp );
+    if ( fclose( fp ) != 0 || rename( tmp, path ) != 0 )
+        unlink( tmp );
+}
+
 /* Is this pointer still a character in the world? */
 static bool character_is_listed(CHAR_DATA *target) {
     LIST_ITERATOR iter;
@@ -5895,63 +5991,99 @@ static bool character_is_listed(CHAR_DATA *target) {
     return FALSE;
 }
 
-void run_web_command(char *argument) {
+static void run_web_command( char *argument, const char *label, int rank, const char *result_id )
+{
+    static DESCRIPTOR_DATA capture;
+    static char capture_out[16];
     CHAR_DATA *ch;
     ROOM_INDEX_DATA *room;
-    
-    /* Create a temporary mobile. We try to copy an existing mob or alloc new */
-    MOB_INDEX_DATA *pMobIndex = get_mob_index(MOB_VNUM_FIDO); // Default fallback
-    
-    if (!pMobIndex) {
-        /* If no mobs exist yet, we can't safely run commands that need a body */
-        /* Try to find any valid mob index */
-        int vnum;
-        for (vnum = 0; vnum <= top_vnum_mob; vnum++) {
-             if ((pMobIndex = get_mob_index(vnum)) != NULL) break;
-        }
-        if (!pMobIndex) return;
+    MOB_INDEX_DATA *pMobIndex = get_mob_index(MOB_VNUM_FIDO);
+    char shown[MAX_INPUT_LENGTH];
+    char line[MAX_STRING_LENGTH];
+
+    if ( rank < LEVEL_IMMORTAL || rank > LEVEL_CREATOR )
+    {
+        bug( "run_web_command: rank out of range.", 0 );
+        return;
     }
+    if ( !pMobIndex )
+    {
+        int vnum;
+        for (vnum = 0; vnum <= top_vnum_mob; vnum++)
+            if ((pMobIndex = get_mob_index(vnum)) != NULL)
+                break;
+        if (!pMobIndex)
+            return;
+    }
+    room = get_room_index(ROOM_VNUM_LIMBO);
+    if ( room == NULL )
+        room = get_room_index(ROOM_VNUM_SCHOOL);
+    if ( room == NULL )
+        room = get_room_index( 1 );
+    if ( room == NULL )
+        return;
+
+    toc_strlcpy( shown, label != NULL && label[0] != '\0' ? label : "WebAdmin", sizeof(shown) );
+    snprintf( line, sizeof(line), "Web command by %s (rank %d): %s", shown, rank, argument );
+    log_string( line );
 
     ch = create_mobile(pMobIndex);
-    
-    /* Rebrand the mobile as the WebAdmin */
     free_string(ch->name);
     ch->name = str_dup("WebAdmin");
     free_string(ch->short_descr);
-    ch->short_descr = str_dup("The Web Admin");
+    snprintf( line, sizeof(line), "%s (web)", shown );
+    ch->short_descr = str_dup( line );
     free_string(ch->long_descr);
     ch->long_descr = str_dup("The Web Interface Administrator is here.\n\r");
-    
-    /* Grant powers */
-    ch->level = MAX_LEVEL;
-    ch->trust = MAX_LEVEL;
-    
-    /* Put them in Limbo or a safe room to execute the command */
-    room = get_room_index(ROOM_VNUM_LIMBO);
-    if (!room) room = get_room_index(ROOM_VNUM_SCHOOL);
-    if (room) {
-        char_to_room(ch, room);
-        interpret(ch, argument);
-        /* Do NOT call char_from_room here: it sets ch->in_room = NULL, which
-           causes extract_char to bail early (NULL-room guard) and leak the mob.
-           extract_char handles removal from the current room internally. */
-    } else {
-        /* No room to place ch in means we can't run the command safely.
-           Place in limbo as a last resort so extract_char has a valid room. */
-        room = get_room_index( ROOM_VNUM_LIMBO );
-        if ( room == NULL )
-            room = get_room_index( 1 ); /* absolute fallback */
-        if ( room != NULL )
-            char_to_room( ch, room );
+    ch->level = (sh_int)UMIN( rank, MAX_LEVEL );
+    ch->trust = (sh_int)UMIN( rank, LEVEL_TRUST_MAX );
+    ch->lines = 0;
+
+    memset( &capture, 0, sizeof(capture) );
+    capture.descriptor = -1;
+    capture.connected  = CON_PLAYING;
+    capture.character  = ch;
+    capture.outbuf     = capture_out;
+    capture.outsize    = (int)sizeof(capture_out);
+    web_capture_buf    = web_capture_store;
+    web_capture_buf[0] = '\0';
+    web_capture_len    = 0;
+    web_capture_full   = FALSE;
+    web_capture_desc   = &capture;
+
+    ch->desc          = &capture;
+    web_actor         = ch;
+    web_actor_creator = rank >= LEVEL_CREATOR;
+
+    char_to_room(ch, room);
+    interpret(ch, argument);
+
+    web_actor         = NULL;
+    web_actor_creator = FALSE;
+    web_capture_desc  = NULL;
+    if ( capture.showstr_head != NULL )
+    {
+        free_mem( capture.showstr_head, clamp_size_to_int( strlen( capture.showstr_head ) + 1u ) );
+        capture.showstr_head = NULL;
     }
-    
-    /* Clean up -- extract_char calls char_from_room internally. Only if
-       the command left the stand-in alive: one that extracted it (PURGE
-       SELF did) has already released it (recycle.c frees it at the next
-       pass), and extracting it twice logged two "Extract_char: NULL"
-       bugs. */
+    capture.showstr_point = NULL;
+
+    if ( web_capture_full )
+        toc_strlcat( web_capture_buf, "\n[output cut short]\n", WEB_CAPTURE_MAX );
+    if ( result_id != NULL )
+        web_result_write( result_id, web_capture_buf );
+    web_capture_buf = NULL;
+
+    /* extract_char calls char_from_room itself. Only if the command left
+       the stand-in alive: one that extracted it (PURGE SELF did) has
+       already released it, and extracting it twice logged two
+       "Extract_char: NULL" bugs. */
     if (character_is_listed(ch))
+    {
+        if ( ch->desc == &capture )
+            ch->desc = NULL;
         extract_char(ch, TRUE);
+    }
 }
 
 static void process_web_admin_action(char *line)
@@ -5998,9 +6130,35 @@ static void process_web_admin_action(char *line)
     }
     else if (!strcmp(cmd, "command"))
     {
+        /* The shared token's commands: the owner's, at the creator's rank. */
         char *game_cmd = strtok(NULL, "|");
         if (game_cmd != NULL)
-            run_web_command(game_cmd);
+            run_web_command(game_cmd, "WebAdmin", LEVEL_CREATOR, NULL);
+    }
+    else if (!strcmp(cmd, "command_as"))
+    {
+        /* command_as|<result id>|<account/character>|<rank>|<command> */
+        char *id = strtok(NULL, "|");
+        char *label = strtok(NULL, "|");
+        char *rank_str = strtok(NULL, "|");
+        char *game_cmd = strtok(NULL, "|");
+        char *end = NULL;
+        long rank;
+
+        if (id == NULL || label == NULL || rank_str == NULL || game_cmd == NULL)
+        {
+            bug("process_web_admin_action: command_as needs id, label, rank and command.", 0);
+            return;
+        }
+        errno = 0;
+        rank = strtol(rank_str, &end, 10);
+        if (errno != 0 || end == rank_str || *end != '\0'
+          || rank < LEVEL_IMMORTAL || rank > LEVEL_CREATOR || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid command_as rank or id.", 0);
+            return;
+        }
+        run_web_command(game_cmd, label, (int)rank, id);
     }
     else if (!strcmp(cmd, "reply"))
     {

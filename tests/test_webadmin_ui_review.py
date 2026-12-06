@@ -126,8 +126,9 @@ class UtilityDrawerTests(unittest.TestCase):
 
 
 class DialogCancelTests(unittest.TestCase):
-    CASES = (("index.html", "auth-dialog"), ("client.html", "auth-dialog"),
-             ("client.html", "alias-dialog"))
+    # The dashboard's token dialog is gone (staff follows the account,
+    # Dec 6, 2026); the game client keeps its own.
+    CASES = (("client.html", "auth-dialog"), ("client.html", "alias-dialog"))
 
     def test_cancel_and_close_never_submit(self) -> None:
         for page, dialog in self.CASES:
@@ -138,10 +139,8 @@ class DialogCancelTests(unittest.TestCase):
 
     def test_every_cancel_is_bound_and_the_submit_handlers_refuse_one(self) -> None:
         app = read("app.js")
-        self.assertIn('byId("auth-dialog").querySelectorAll("[value=cancel]")', app)
         self.assertNotIn('querySelector("[value=cancel]")', app)
-        self.assertIn('event.submitter?.value === "cancel"',
-                      cut(app, "async function submitAuth(event)"))
+        self.assertNotIn("function submitAuth(event)", app)
         client = read("client.js")
         self.assertIn('["alias-dialog", "auth-dialog"].forEach', client)
         self.assertIn('querySelectorAll("[value=cancel]")', client)

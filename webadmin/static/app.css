@@ -229,37 +229,14 @@ code {
     border-top: 1px solid var(--border);
 }
 
-.auth-button {
-    display: flex;
-    width: 100%;
-    min-height: 38px;
-    align-items: center;
-    gap: 9px;
-    padding: 8px 10px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--surface);
-    text-align: left;
-}
-
-.auth-button:hover {
-    border-color: var(--border-strong);
-}
-
-/* Everything that only has data behind the admin token stays out of the
-   document until the token is accepted. This is presentation, not security:
+/* Everything only staff may see stays out of the document until the signed-in
+   account's linked immortal gives it a rank. This is presentation, not security:
    the API refuses these routes regardless. It exists so a visitor is not
    shown a console of panels that all read "Locked". */
 body:not(.admin-unlocked) [data-admin] {
     display: none !important;
 }
 
-/* Locked, the sign-in button is the only thing left to do on the page, so
-   it should not read as disabled chrome. */
-body:not(.admin-unlocked) .auth-button {
-    border-color: var(--teal-dark);
-    color: var(--text);
-}
 
 .version-label {
     display: block;
@@ -2409,3 +2386,23 @@ label textarea {
 .change-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--muted); font-size: 12px; }
 .change-staff { text-transform: uppercase; letter-spacing: .06em; font-size: 11px; padding: 2px 6px; border-radius: 4px; border: 1px solid var(--border-strong); color: var(--amber); }
 @media (max-width: 560px) { .change-entry { grid-template-columns: 1fr; } }
+
+/* Staff controls above the signed-in rank: hidden, not just disabled. */
+[data-perm][hidden],
+[data-view][hidden],
+[data-go-view][hidden] {
+    display: none !important;
+}
+
+.terminal.command-output {
+    height: auto;
+    min-height: 0;
+    max-height: 340px;
+    margin-top: 10px;
+    font-size: 0.8rem;
+    white-space: pre-wrap;
+}
+
+.terminal.command-output:empty {
+    display: none;
+}

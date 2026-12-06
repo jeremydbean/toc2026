@@ -1395,6 +1395,10 @@ void  oracle_daze_update args( ( void ) );
 bool  is_oracle_mob   args( ( CHAR_DATA *ch ) );
 DECLARE_SPEC_FUN( spec_oracle );   /* oracle.c, named in special.c's table */
 bool  is_killuminati  args( ( const CHAR_DATA *ch ) );
+/* The website's command stand-in (comm.c, run_web_command). */
+extern CHAR_DATA *web_actor;
+extern bool       web_actor_creator;
+bool  web_command_refuses args( ( const CHAR_DATA *ch, DO_FUN *fun ) );
 bool  is_divinely_warded args( ( CHAR_DATA *ch ) );
 void  divine_ward_backfire args( ( CHAR_DATA *ch, CHAR_DATA *victim ) );
 const char *default_prompt_text args( ( void ) );

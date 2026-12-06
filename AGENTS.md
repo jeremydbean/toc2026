@@ -9606,3 +9606,10 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - Email links use `TOC_PUBLIC_URL`, never the Host header.
 - Tests use synthetic names (Zyquorin, Vexmarra, Ostrelune, Quillabeth,
   Brindlewick, Tessaravin) and hashes made in the test.
+
+## Website staff follows the linked character (Dec 6, 2026)
+
+- The dashboard no longer has an admin token box. A website account's staff rank is the game rank (`get_trust`: creator 72, immortal trust capped at 71, else level) of its highest current linked character, while its email is confirmed, it is not blocked and the sign-in is under 12 hours old. `webadmin/accounts.py` (`staff_rank_from_save`, `_serialize_user`); there is no admin flag to set.
+- `STAFF_PERMISSIONS` in `webadmin/server.py` maps each page/action to a rank; `require_rank(n)` gates routes; `/api/auth/me` returns `staff_rank` and `permissions`. Keep the ranks equal to the matching `src/interp.c` command levels -- `tests/test_web_staff_ranks.py` enforces it. The page hides views by `VIEW_PERMISSION` / `data-perm` (`webadmin/static/app.js`).
+- Web commands run as a stand-in at the sender's rank: queue line `command_as|<id>|<label>|<rank>|<cmd>` (rank 60..72), `comm.c` `run_web_command`. `web_actor` makes `is_staff` true and, at 72, `is_creator`; `web_command_refuses` blocks switch/snoop/return/quit/delete/password/remort. Output is captured from `write_to_buffer` into a static 60 KB buffer (not `alloc_mem`: its largest block is under 32 KB) and written to `area/webcmd/<id>.txt`, which deploy and state sync exclude. Live test: `tests/test_web_command_live.py`.
+- `WEB_ADMIN_TOKEN` (header) and the loopback unlock still act at creator rank, for scripts and local work.

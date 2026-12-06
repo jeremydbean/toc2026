@@ -97,10 +97,6 @@
 
     async function req(url, options = {}) {
         const headers = new Headers(options.headers || {});
-        if (options.adminToken !== false && window.TocApp?.getToken) {
-            const tok = window.TocApp.getToken();
-            if (tok && !headers.has("X-Admin-Token")) headers.set("X-Admin-Token", tok);
-        }
         let body = options.body;
         if (options.json !== undefined) {
             headers.set("Content-Type", "application/json");
@@ -152,9 +148,11 @@
 
     /* =============================================================== AUTH & ME */
 
-    async function loadMe(syncAdmin = true) {
+    // Callers still pass true/false from the token days; it no longer matters.
+    async function loadMe() {
+        let data = null;
         try {
-            const data = await req("/api/auth/me");
+            data = await req("/api/auth/me");
             P.user = data.user || null;
             P.isAdmin = Boolean(data.is_admin);
             P.adminMode = data.admin_mode || null;
@@ -172,9 +170,14 @@
         renderOverviewCharacters();
         renderVerifyBanners();
         syncCharDropdowns();
-        if (syncAdmin && window.TocApp?.validateToken) {
-            await window.TocApp.validateToken(true);
-        }
+        // Staff access is this account's: app.js shows the views its rank allows.
+        if (window.TocApp?.applyStaff) window.TocApp.applyStaff(data);
+    }
+
+    function staffLabel(user) {
+        if (!user || !user.is_admin) return "";
+        const who = user.staff_character ? ` (${user.staff_character})` : "";
+        return user.admin_active ? `Staff rank ${user.staff_rank}${who}` : `Staff${who} - sign in again`;
     }
 
     function renderAccountChrome() {
@@ -186,13 +189,13 @@
             av.src = avatarSrc(P.user.avatar_url, P.user.username);
             nm.textContent = P.user.username;
             const flags = [];
-            if (P.user.is_admin) flags.push(P.user.admin_active ? "Admin" : "Admin (inactive)");
+            if (P.user.is_admin) flags.push(staffLabel(P.user));
             flags.push(P.user.email_verified ? "Verified" : "Unverified");
             sub.textContent = flags.join(` ${DOT} `);
         } else {
             av.src = monogramSvg("?");
             nm.textContent = "Sign in / Register";
-            sub.textContent = P.isAdmin ? "Admin token active" : "Website account";
+            sub.textContent = P.isAdmin ? "Local staff session" : "Website account";
         }
     }
 
@@ -1027,7 +1030,7 @@
         if (!P.user) return;
         byId("profile-avatar-img").src = avatarSrc(P.user.avatar_url, P.user.username);
         let label = P.user.username;
-        if (P.user.is_admin) label += P.user.admin_active ? " [ADMIN]" : " [ADMIN - inactive]";
+        if (P.user.is_admin) label += ` [${staffLabel(P.user)}]`;
         byId("profile-username-label").textContent = label;
         byId("profile-email-status").textContent = `${P.user.email} ${DOT} ${P.user.email_verified ? "Confirmed" : "Not confirmed"}`;
         byId("profile-resend-btn").hidden = Boolean(P.user.email_verified);
@@ -1059,17 +1062,8 @@
         });
 
         const rows = users.length ? users.map((u) => {
-            const adminChk = el("input", { type: "checkbox", checked: u.is_admin });
-            adminChk.addEventListener("change", async () => {
-                try {
-                    await req(`/api/admin/users/${u.id}`, { method: "PATCH", json: { is_admin: adminChk.checked } });
-                    toast(adminChk.checked ? `${u.username} is now a website admin.` : `Removed website admin from ${u.username}.`, "success");
-                    await loadAdminAccountsView();
-                } catch (err) {
-                    adminChk.checked = !adminChk.checked;
-                    toast(err.message, "error");
-                }
-            });
+            const top = (u.characters || []).filter((c) => !c.stale)
+                .reduce((best, c) => ((c.rank || 0) > best.rank ? { rank: c.rank || 0, name: c.name } : best), { rank: 0, name: "" });
             const charNames = (u.characters || []).map((c) => (c.stale ? `${c.name} (re-verify)` : c.name)).join(", ");
 
             return el("tr", {}, [
@@ -1083,12 +1077,14 @@
                 ]),
                 el("td", { className: "muted", text: charNames || "-" }),
                 el("td", {}, [
-                    el("label", { className: "admin-check-label", title: "Website admin: needs a linked immortal character and a sign-in under 12 hours old" }, [
-                        adminChk,
-                        el("span", { text: "Admin" }),
-                    ]),
-                    u.is_admin && !u.admin_active
-                        ? el("div", { className: "admin-inactive-note", text: "inactive", title: "Needs a linked, verified immortal character and a recent sign-in" })
+                    top.rank >= 60
+                        ? el("strong", { text: `Rank ${top.rank}`, title: "From the immortal this account links, as the game ranks it" })
+                        : el("span", { className: "muted", text: "Player" }),
+                    top.rank >= 60
+                        ? el("div", { className: "muted", style: "font-size:0.72rem;", text: top.name })
+                        : null,
+                    top.rank >= 60 && !u.is_admin
+                        ? el("div", { className: "admin-inactive-note", text: "inactive", title: "Needs a confirmed email and an account that is not blocked" })
                         : null,
                 ]),
                 el("td", {}, [
@@ -1122,7 +1118,7 @@
                 searchIn,
             ]),
             el("div", { className: "table-frame borderless" }, [
-                table(["User", "Email", "Linked Characters", "Website Admin", "Status", "Actions"], rows),
+                table(["User", "Email", "Linked Characters", "Staff Rank", "Status", "Actions"], rows),
             ]),
         ]));
     }
@@ -1161,7 +1157,13 @@
 
     async function loadAdminAccountsView() {
         if (!window.TocApp?.isAuthenticated?.()) return;
-        all("#admin-accounts-subtabs [data-atab]").forEach((b) => b.classList.toggle("is-active", b.dataset.atab === P.adminTab));
+        // Web accounts are the creator's (rank 72); tickets and the board are any immortal's.
+        const canAccounts = Boolean(window.TocApp?.can?.("accounts"));
+        if (!canAccounts && P.adminTab === "users") P.adminTab = "tickets";
+        all("#admin-accounts-subtabs [data-atab]").forEach((b) => {
+            b.classList.toggle("is-active", b.dataset.atab === P.adminTab);
+            if (b.dataset.atab === "users") b.hidden = !canAccounts;
+        });
         const body = byId("admin-accounts-body");
         body.replaceChildren(el("p", { className: "muted", text: "Loading..." }));
         try {
@@ -1475,7 +1477,6 @@
         byId("profile-link-char-btn")?.addEventListener("click", () => openLinkCharDialog());
         byId("profile-signout-btn")?.addEventListener("click", async () => {
             await req("/api/auth/logout", { method: "POST" }).catch(() => {});
-            if (window.TocApp?.clearAuth) await window.TocApp.clearAuth();
             P.armoryCache.clear();
             await loadMe(false);
             loadProfileView();

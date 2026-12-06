@@ -44,12 +44,15 @@ def sha512_hash(password: str, salt: str = "$6$fixtureSalt0001") -> str:
     return out
 
 
-def write_player(player_dir: Path, name: str, pass_hash: str, level: int = 25) -> None:
+def write_player(player_dir: Path, name: str, pass_hash: str, level: int = 25,
+                 trust: int = 0, creator: bool = False) -> None:
     (player_dir / name).write_text(
         "#PLAYER\n"
         f"Name {name}~\n"
         f"Pass {pass_hash}~\n"
         f"Levl {level}\n"
+        + (f"Tru  {trust}\n" if trust else "")
+        + ("Creator 1\n" if creator else "") +
         "Race human~\n"
         "Cla  3\n"
         "End\n"
@@ -270,55 +273,140 @@ class LinkTests(AccountTestCase):
 
 
 class AdminTests(AccountTestCase):
-    def promote(self, user_id: int, value: bool = True):
-        return self.client().patch(f"/api/admin/users/{user_id}", json={"is_admin": value}, headers=OWNER)
+    """Website staff follows the characters an account links (owner, Dec 6,
+    2026): the game's own rank for them -- trust, else level, 72 for the
+    creator -- with no flag to tick and no token to paste."""
 
-    def test_admin_needs_a_current_link_to_an_immortal(self) -> None:
+    def staff_client(self, username: str, name: str, password: str, **player):
+        write_player(self.player_dir, name, sha512_hash(password), **player)
+        c = self.client()
+        uid = self.register(c, username, f"{username}@example.com")["id"]
+        self.confirm(c)
+        self.link(c, name, password)
+        return c, uid
+
+    def me(self, c) -> dict:
+        return c.get("/api/auth/me").json()
+
+    def test_rank_follows_the_linked_character(self) -> None:
         write_player(self.player_dir, "Quillabeth", sha512_hash("mortal"), level=40)
         write_player(self.player_dir, "Tessaravin", sha512_hash("immortal"), level=60)
         c = self.client()
         uid = self.register(c, "trusted_mod", "mod@example.com")["id"]
+        self.confirm(c)
         self.assertEqual(c.get("/api/players").status_code, 403)
-        self.assertEqual(self.promote(uid).status_code, 400, "no characters linked")
+        self.assertEqual(self.me(c)["staff_rank"], 0)
         self.link(c, "Quillabeth", "mortal")
-        self.assertEqual(self.promote(uid).status_code, 400, "a mortal is not enough")
+        self.assertEqual(self.me(c)["staff_rank"], 0, "a mortal is not enough")
+        self.assertEqual(c.get("/api/players").status_code, 403)
         self.link(c, "Tessaravin", "immortal")
-        res = self.promote(uid)
-        self.assertEqual(res.status_code, 200, res.text)
-        self.assertTrue(res.json()["user"]["admin_active"])
-
-        me = c.get("/api/auth/me").json()
-        self.assertEqual((me["is_admin"], me["admin_mode"]), (True, "user"))
+        me = self.me(c)
+        self.assertEqual((me["is_admin"], me["admin_mode"], me["staff_rank"]), (True, "user", 60))
+        self.assertEqual(me["user"]["staff_character"], "Tessaravin")
+        self.assertTrue(me["permissions"]["command"])
+        self.assertFalse(me["permissions"]["announce"])
+        self.assertFalse(me["permissions"]["accounts"])
         self.assertEqual(c.get("/api/players").status_code, 200)
-        self.assertEqual(c.post("/api/command", json={"command": "who"}).status_code, 403, "cross-site")
-        self.assertEqual(c.post("/api/command", json={"command": "who"}, headers=SAME_ORIGIN).status_code, 200)
-        self.assertIn("who", self.queue_path.read_text(encoding="utf-8"))
+
+        # Above rank 60: refused, and the refusal says why.
+        res = c.post("/api/announce", json={"message": "hi"}, headers=SAME_ORIGIN)
+        self.assertEqual(res.status_code, 403)
+        self.assertIn("needs staff rank 64", res.text)
+        self.assertEqual(c.get("/api/admin/users").status_code, 403, "accounts are the creator's")
+        self.assertEqual(c.get("/api/logs").status_code, 403, "the raw log is the creator's")
+        self.assertEqual(c.get("/api/host/status").status_code, 403)
+        self.assertEqual(c.post("/api/wizinfo", json={"message": "x", "level": 61},
+                                headers=SAME_ORIGIN).status_code, 403)
+        self.assertEqual(c.post("/api/wizinfo", json={"message": "x", "level": 60},
+                                headers=SAME_ORIGIN).status_code, 200)
         cookie = c.cookies.get(accounts.USER_SESSION_COOKIE)
         with c.websocket_connect("ws://127.0.0.1:9001/ws/logs", headers={
                 "origin": "http://127.0.0.1:9001", "cookie": f"{accounts.USER_SESSION_COOKIE}={cookie}"}) as ws:
-            self.assertIn("second line", ws.receive_text())
-            ws.send_json({"type": "close"})
-        self.assertEqual(c.patch(f"/api/admin/users/{uid}", json={"is_admin": False},
-                                 headers=SAME_ORIGIN).status_code, 400, "cannot demote yourself")
+            ws.send_json({"type": "auth", "token": ""})
+            with self.assertRaises(Exception):
+                ws.receive_text()
 
-        # The immortal's password changes in game: the admin powers stop.
+        # There is no admin flag to set any more, for anyone.
+        self.assertEqual(self.client().patch(f"/api/admin/users/{uid}", json={"is_admin": False},
+                                             headers=OWNER).status_code, 400)
+
+        # The immortal's password changes in game: the staff rank goes.
         write_player(self.player_dir, "Tessaravin", sha512_hash("changed", "$6$otherSalt000001"), level=60)
-        self.assertFalse(c.get("/api/auth/me").json()["is_admin"])
+        self.assertFalse(self.me(c)["is_admin"])
         self.assertEqual(c.get("/api/players").status_code, 403)
         self.link(c, "Tessaravin", "changed")
         self.assertEqual(c.get("/api/players").status_code, 200)
 
-    def test_admin_powers_need_a_recent_sign_in(self) -> None:
+    def test_commands_run_as_your_character_and_come_back_to_you(self) -> None:
+        c, _uid = self.staff_client("cmd_mod", "Tessaravin", "immortal", level=60)
+        self.assertEqual(c.post("/api/command", json={"command": "who"}).status_code, 403, "cross-site")
+        res = c.post("/api/command", json={"command": "who"}, headers=SAME_ORIGIN)
+        self.assertEqual(res.status_code, 200, res.text)
+        body = res.json()
+        self.assertEqual((body["rank"], body["character"]), (60, "Tessaravin"))
+        self.assertRegex(body["id"], r"^[0-9a-f]{32}$")
+        self.assertIn(f"command_as|{body['id']}|cmd_mod/Tessaravin|60|who",
+                      self.queue_path.read_text(encoding="utf-8"))
+
+        with mock.patch.object(server, "AREA_PATH", self.root):
+            self.assertEqual(c.get(f"/api/command/{body['id']}").json(), {"done": False})
+            other, _ = self.staff_client("other_mod", "Ulvereth", "immortal2", level=61)
+            self.assertEqual(other.get(f"/api/command/{body['id']}").status_code, 404, "not yours")
+            out_dir = self.root / "webcmd"
+            out_dir.mkdir()
+            (out_dir / f"{body['id']}.txt").write_text("Players online: 1\n", encoding="latin-1")
+            self.assertEqual(c.get(f"/api/command/{body['id']}").json(),
+                             {"done": True, "output": "Players online: 1\n"})
+            self.assertFalse((out_dir / f"{body['id']}.txt").exists(), "read once")
+            self.assertEqual(c.get(f"/api/command/{body['id']}").status_code, 404)
+
+    def test_trust_and_the_creator_raise_the_rank(self) -> None:
+        trusted, _ = self.staff_client("trusted", "Brannoch", "trusted", level=60, trust=64)
+        me = self.me(trusted)
+        self.assertEqual(me["staff_rank"], 64)
+        self.assertTrue(me["permissions"]["announce"])
+        self.assertFalse(me["permissions"]["backup"])
+        self.assertEqual(trusted.post("/api/announce", json={"message": "hello"},
+                                      headers=SAME_ORIGIN).status_code, 200)
+
+        creator, _ = self.staff_client("maker", "Zorvane", "creator", level=70, creator=True)
+        me = self.me(creator)
+        self.assertEqual(me["staff_rank"], 72)
+        self.assertTrue(all(me["permissions"].values()), me["permissions"])
+        self.assertEqual(creator.get("/api/admin/users").status_code, 200)
+        users = {u["username"]: u for u in creator.get("/api/admin/users").json()["users"]}
+        self.assertEqual(users["trusted"]["linked_rank"], 64)
+        cookie = creator.cookies.get(accounts.USER_SESSION_COOKIE)
+        with creator.websocket_connect("ws://127.0.0.1:9001/ws/logs", headers={
+                "origin": "http://127.0.0.1:9001", "cookie": f"{accounts.USER_SESSION_COOKIE}={cookie}"}) as ws:
+            self.assertIn("second line", ws.receive_text())
+            ws.send_json({"type": "close"})
+
+    def test_an_unconfirmed_or_blocked_account_is_not_staff(self) -> None:
         write_player(self.player_dir, "Tessaravin", sha512_hash("immortal"), level=60)
         c = self.client()
-        uid = self.register(c, "old_session", "old@example.com")["id"]
+        uid = self.register(c, "unconfirmed", "unconfirmed@example.com")["id"]
         self.link(c, "Tessaravin", "immortal")
-        self.promote(uid)
+        self.assertEqual(self.me(c)["staff_rank"], 0)
+        self.assertEqual(c.get("/api/players").status_code, 403)
+        self.confirm(c)
+        self.assertEqual(self.me(c)["staff_rank"], 60)
+        self.assertEqual(self.client().patch(f"/api/admin/users/{uid}", json={"is_blocked": True},
+                                             headers=OWNER).status_code, 200)
+        self.assertEqual(c.get("/api/players").status_code, 403)
+
+    def test_events_are_shown_to_your_rank(self) -> None:
+        self.assertTrue(server.event_visible({"level": 60}, 60))
+        self.assertFalse(server.event_visible({"level": 64}, 63))
+        self.assertTrue(server.event_visible({"channel": "server"}, 60), "no level: any staff")
+
+    def test_admin_powers_need_a_recent_sign_in(self) -> None:
+        c, _uid = self.staff_client("old_session", "Tessaravin", "immortal", level=60)
         self.assertEqual(c.get("/api/players").status_code, 200)
         with sqlite3.connect(str(self.store.db_path)) as conn:
             conn.execute("UPDATE sessions SET created_at = ?", (int(time.time()) - 13 * 3600,))
         self.assertTrue(c.get("/api/auth/me").json()["authenticated"], "still signed in")
-        self.assertEqual(c.get("/api/players").status_code, 403, "but no longer an admin")
+        self.assertEqual(c.get("/api/players").status_code, 403, "but no longer staff")
 
     def test_block_and_admin_reset(self) -> None:
         c = self.client()

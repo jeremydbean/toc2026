@@ -2100,6 +2100,14 @@ static void interpret_body( CHAR_DATA *ch, char *argument )
     if (check_specials(ch, cmd_table[cmd].do_fun, argument))
 	return;
 
+    /* Not from the website: what would hand the stand-in's connection to
+       another body or end a character (web_command_refuses, comm.c). */
+    if ( web_command_refuses( ch, cmd_table[cmd].do_fun ) )
+    {
+        send_to_char( "That command cannot be used from the website.\n\r", ch );
+        return;
+    }
+
     /*
      * Dispatch the command, past the rest of its own name if typed.
      */

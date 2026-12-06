@@ -1,13 +1,19 @@
 (() => {
     "use strict";
 
+    // Older pages kept a pasted admin token here; it is cleared on load.
     const TOKEN_KEY = "toc_webadmin_token";
     const MAX_TERMINAL_CHARS = 250000;
     const ISSUE_PAGE_SIZE = 50;
-    // Views that cannot show anything without the admin token. Hidden while
-    // locked, and not reachable by hash either, so a stale #host bookmark
-    // lands on the overview rather than an empty page.
-    const ADMIN_VIEWS = new Set(["accounts", "players", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations"]);
+    // Staff views, and the permission (from /api/auth/me) each one needs.
+    // Your rank comes from the immortal your website account links, so a
+    // view is hidden, and not reachable by hash either, below its rank.
+    const VIEW_PERMISSION = {
+        accounts: "moderate", players: "dashboard", console: "dashboard", logins: "logins",
+        chat: "dashboard", oracle: "dashboard", dungeons: "dashboard", logs: "server_log",
+        host: "host", operations: "dashboard",
+    };
+    const ADMIN_VIEWS = new Set(Object.keys(VIEW_PERMISSION));
 
     const VIEW_NAMES = new Set([
         "overview", "characters", "board", "help", "profile", "accounts", "world", "areas", "players", "gear", "leveling", "routes", "changes", "records", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
@@ -16,8 +22,10 @@
 
     const state = {
         view: "overview",
-        token: "",
         authenticated: false,
+        rank: 0,
+        permissions: {},
+        staffCharacter: "",
         config: null,
         stats: null,
         areaHealth: null,
@@ -146,7 +154,6 @@
 
     async function request(path, options = {}) {
         const headers = new Headers(options.headers || {});
-        if (options.auth && state.token) headers.set("X-Admin-Token", state.token);
         if (options.body !== undefined && !(options.body instanceof FormData)) {
             headers.set("Content-Type", "application/json");
         }
@@ -190,121 +197,97 @@
         return (await request(path, options)).data;
     }
 
-    function loadSavedToken() {
-        const sessionToken = sessionStorage.getItem(TOKEN_KEY) || "";
-        const rememberedToken = localStorage.getItem(TOKEN_KEY) || "";
-        state.token = sessionToken || rememberedToken;
-        byId("auth-remember").checked = Boolean(rememberedToken);
-    }
-
-    function saveToken(token, remember) {
-        state.token = token.trim();
+    function forgetOldToken() {
         sessionStorage.removeItem(TOKEN_KEY);
         localStorage.removeItem(TOKEN_KEY);
-        if (state.token) {
-            (remember ? localStorage : sessionStorage).setItem(TOKEN_KEY, state.token);
+    }
+
+    function can(permission) {
+        return Boolean(state.permissions[permission]);
+    }
+
+    function canView(view) {
+        const permission = VIEW_PERMISSION[view];
+        return !permission || can(permission);
+    }
+
+    function applyPermissionVisibility() {
+        all("[data-view], [data-go-view]").forEach((item) => {
+            const view = item.dataset.view || item.dataset.goView;
+            if (VIEW_PERMISSION[view]) item.hidden = !canView(view);
+        });
+        all("[data-perm]").forEach((item) => {
+            item.hidden = !can(item.dataset.perm);
+        });
+    }
+
+    // Staff access follows the website account: the rank of the immortal it
+    // links (or the creator's on the local unlock). There is no token box.
+    function applyStaff(me) {
+        const rank = Number(me?.staff_rank) || 0;
+        const permissions = (me && typeof me.permissions === "object" && me.permissions) || {};
+        const character = me?.user?.staff_character || "";
+        const changed = rank !== state.rank || JSON.stringify(permissions) !== JSON.stringify(state.permissions);
+        state.rank = rank;
+        state.permissions = rank ? permissions : {};
+        state.staffCharacter = character;
+        state.authenticated = rank > 0;
+        document.body.classList.toggle("admin-unlocked", state.authenticated);
+        applyPermissionVisibility();
+        const label = state.authenticated
+            ? `Staff rank ${rank}${character ? ` (${character})` : ""}`
+            : "Sign in with an immortal's account";
+        byId("topbar-eyebrow").textContent = state.authenticated ? "Operations console" : "Times of Chaos";
+        byId("runtime-auth").textContent = state.authenticated ? label : "Locked";
+        byId("players-lock-note").textContent = label;
+        byId("operations-lock-note").textContent = label;
+        byId("host-lock-note").textContent = state.authenticated ? `${label} - read only` : label;
+        const level = byId("broadcast-level");
+        if (level) {
+            level.max = String(Math.max(1, Math.min(rank || 70, 72)));
+            if (Number(level.value) > Number(level.max)) level.value = level.max;
+        }
+        if (!state.authenticated) clearProtectedOperations();
+        if (ADMIN_VIEWS.has(state.view) && !canView(state.view)) navigate("overview");
+        const opsBar = byId("ops-hub-bar");
+        if (opsBar) opsBar.hidden = !(OPS_HUB_VIEWS.has(state.view) && state.authenticated);
+        if (changed) {
+            document.dispatchEvent(new CustomEvent("toc:auth-changed", { detail: { authenticated: state.authenticated, rank } }));
         }
     }
 
     function setAuthenticated(value) {
-        state.authenticated = Boolean(value);
-        document.body.classList.toggle("admin-unlocked", state.authenticated);
-        byId("auth-dot").className = `status-dot ${value ? "status-unlocked" : "status-locked"}`;
-        byId("auth-label").textContent = value ? "Admin unlocked" : "Admin login";
-        byId("topbar-eyebrow").textContent = value ? "Operations console" : "Times of Chaos";
-        byId("runtime-auth").textContent = value
-            ? "Authenticated"
-            : state.config?.admin_token_configured ? "Locked" : "Disabled";
-        byId("players-lock-note").textContent = value ? "Authenticated" : "Admin token required";
-        byId("operations-lock-note").textContent = value ? "Authenticated" : "Admin token required";
-        byId("host-lock-note").textContent = value ? "Authenticated - read only" : "Admin token required";
-        if (!value) {
-            clearProtectedOperations();
-            if (ADMIN_VIEWS.has(state.view)) navigate("overview");
-        }
-        const opsBar = byId("ops-hub-bar");
-        if (opsBar) opsBar.hidden = !(OPS_HUB_VIEWS.has(state.view) && state.authenticated);
-        document.dispatchEvent(new CustomEvent("toc:auth-changed", { detail: { authenticated: state.authenticated } }));
+        if (!value) applyStaff(null);
     }
 
-    async function validateToken(silent = false) {
+    async function refreshStaff() {
         try {
-            await api("/api/auth/check", { auth: Boolean(state.token) });
-            setAuthenticated(true);
-            return true;
-        } catch (error) {
-            setAuthenticated(false);
-            if (!silent && error.status !== 403) toast(error.message, "error");
-            return false;
+            applyStaff(await api("/api/auth/me"));
+        } catch (_error) {
+            applyStaff(null);
         }
+        return state.authenticated;
     }
 
     async function unlockLocalAdmin() {
         if (!state.config?.local_admin_unlock) return false;
         try {
             await api("/api/auth/local", { method: "POST" });
-            return await validateToken(true);
+            return await refreshStaff();
         } catch (_error) {
-            setAuthenticated(false);
             return false;
         }
     }
 
-    async function ensureAuth() {
-        if (state.authenticated) return true;
-        if (await validateToken(true)) return true;
-        if (await unlockLocalAdmin()) return true;
-        openAuthDialog();
+    async function ensureAuth(permission = "") {
+        if (state.authenticated && (!permission || can(permission))) return true;
+        if (!state.authenticated && (await refreshStaff() || await unlockLocalAdmin())) {
+            if (!permission || can(permission)) return true;
+        }
+        toast(state.authenticated
+            ? `That needs a higher staff rank than ${state.rank}.`
+            : "Sign in with a website account that links an immortal character.", "warning");
         return false;
-    }
-
-    function openAuthDialog() {
-        const dialog = byId("auth-dialog");
-        byId("auth-token").value = state.token;
-        byId("auth-error").textContent = state.config?.admin_token_configured === false
-            ? "WEB_ADMIN_TOKEN is not configured on the server."
-            : "";
-        if (!dialog.open) dialog.showModal();
-        window.setTimeout(() => byId("auth-token").focus(), 0);
-    }
-
-    async function submitAuth(event) {
-        event.preventDefault();
-        if (event.submitter?.value === "cancel") {
-            byId("auth-dialog").close("cancel");
-            return;
-        }
-        const token = byId("auth-token").value.trim();
-        const remember = byId("auth-remember").checked;
-        const submit = byId("auth-submit");
-        submit.disabled = true;
-        byId("auth-error").textContent = "";
-        saveToken(token, remember);
-        const valid = await validateToken(true);
-        submit.disabled = false;
-        if (!valid) {
-            byId("auth-error").textContent = state.config?.admin_token_configured === false
-                ? "Admin operations are disabled until WEB_ADMIN_TOKEN is configured."
-                : "The token was rejected.";
-            return;
-        }
-        byId("auth-dialog").close();
-        toast("Admin access unlocked.", "success");
-        await refreshCurrentView();
-    }
-
-    async function clearAuth() {
-        try {
-            await api("/api/auth/logout", { method: "POST" });
-        } catch (_error) {
-            // Local cookie cleanup is best effort; browser token storage is cleared below.
-        }
-        saveToken("", false);
-        setAuthenticated(false);
-        stopLogs();
-        byId("auth-token").value = "";
-        byId("auth-dialog").close();
-        toast("Admin access locked.", "success");
     }
 
     function closeNavigation() {
@@ -316,7 +299,7 @@
 
     function navigate(view, updateHash = true) {
         if (!VIEW_NAMES.has(view)) view = "overview";
-        if (ADMIN_VIEWS.has(view) && !state.authenticated) view = "overview";
+        if (ADMIN_VIEWS.has(view) && !canView(view)) view = "overview";
         const viewChanged = state.view !== view;
         if (state.view === "logs" && view !== "logs") stopLogs();
         if (state.view === "host" && view !== "host") stopHostMonitor();
@@ -965,7 +948,7 @@
     }
 
     async function loadLogins(page = 1) {
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("logins")) return;
         const sessionBody = byId("logins-table").querySelector("tbody");
         const playtimeBody = byId("playtime-table").querySelector("tbody");
         state.loginsPage = Math.max(1, page);
@@ -1060,7 +1043,7 @@
             const hostNavigation = document.querySelector('[data-view="host"]');
             if (hostNavigation) hostNavigation.hidden = !state.config.host_status_available;
             if (!state.authenticated) {
-                byId("runtime-auth").textContent = state.config.admin_token_configured ? "Locked" : "Disabled";
+                byId("runtime-auth").textContent = "Locked";
             }
         } catch (_) {
             state.config = null;
@@ -1407,7 +1390,7 @@
             byId("host-updated").textContent = "Host telemetry is not enabled on this server";
             return;
         }
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("host")) return;
         byId("host-updated").textContent = "Loading";
         try {
             renderHostStatus(await api("/api/host/status", { auth: true }));
@@ -1545,6 +1528,7 @@
     }
 
     async function loadHostActions() {
+        if (!can("host")) return;
         if (state.hostActions.timer) {
             window.clearTimeout(state.hostActions.timer);
             state.hostActions.timer = null;
@@ -1562,7 +1546,7 @@
     }
 
     async function runHostAction(action) {
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("host")) return;
         const confirmed = await confirmAction({
             title: action.title,
             message: action.description,
@@ -2130,7 +2114,7 @@
     }
 
     async function loadPlayer(name) {
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("player_files")) return;
         const profile = byId("player-profile");
         profile.replaceChildren(node("div", { className: "empty-state large", text: "Loading player..." }));
         try {
@@ -2472,16 +2456,13 @@
     }
 
     async function connectLogs() {
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("server_log")) return;
         stopLogs();
         state.logs.shouldReconnect = true;
         byId("log-status").textContent = "Connecting";
         const protocol = location.protocol === "https:" ? "wss:" : "ws:";
         const socket = new WebSocket(`${protocol}//${location.host}/ws/logs`);
         state.logs.socket = socket;
-        socket.addEventListener("open", () => {
-            socket.send(JSON.stringify({ type: "auth", token: state.token }));
-        });
         // stopLogs clears only onclose; these stay attached (review, 2026-11-27).
         const currentLog = () => state.logs.socket === socket;
         socket.addEventListener("message", (event) => {
@@ -2510,7 +2491,7 @@
     }
 
     async function readLatestLogs(page = 1) {
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("server_log")) return;
         state.logs.page = Math.max(1, page);
         const size = Math.max(1, Math.min(1000, Number(byId("log-lines").value) || PAGE_SIZE));
         const offset = (state.logs.page - 1) * size;
@@ -2562,7 +2543,8 @@
     }
 
     async function runOperation(type) {
-        if (!await ensureAuth()) return;
+        const needs = { backup: "backup", shutdown: "shutdown", reload: "dashboard" };
+        if (!await ensureAuth(needs[type] || "dashboard")) return;
         const descriptions = {
             backup: { title: "Create backup", message: "Queue a new server backup?", danger: false },
             reload: { title: "Refresh dashboard data", message: "Reparse area files for the dashboard? The running game is not reloaded.", danger: false },
@@ -2610,7 +2592,7 @@
     }
 
     async function loadBackups() {
-        if (!await ensureAuth()) return;
+        if (!can("backup")) return;
         setTableLoading("backups-table", 3);
         try {
             const backups = await api("/api/backups", { auth: true });
@@ -2666,7 +2648,7 @@
     }
 
     async function loadServerActivity() {
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("events")) return;
         byId("activity-status").textContent = "Loading";
         try {
             // Everything the server still holds, so the filters below have
@@ -2681,7 +2663,7 @@
 
     async function submitAnnouncement(event) {
         event.preventDefault();
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("announce")) return;
         const message = byId("announce-message").value.trim();
         if (!message) return;
         if (!await confirmAction({
@@ -2700,7 +2682,7 @@
 
     async function submitBroadcast(event) {
         event.preventDefault();
-        if (!await ensureAuth()) return;
+        if (!await ensureAuth("wizinfo")) return;
         const message = byId("broadcast-message").value.trim();
         const level = Number(byId("broadcast-level").value);
         if (!message) return;
@@ -2714,19 +2696,39 @@
         }
     }
 
+    // Runs as your linked immortal, at its rank, like typing it in game;
+    // what the game printed comes back once it has run (each second).
+    const ANSI_ESCAPES = /\x1b\[[0-9;]*[A-Za-z]/g;
+
     async function submitAdminCommand(event) {
         event.preventDefault();
-        if (!await ensureAuth()) return;
-        const command = byId("admin-command").value.trim();
+        if (!await ensureAuth("command")) return;
+        const input = byId("admin-command");
+        const command = input.value.trim();
         if (!command) return;
-        if (!await confirmAction({ title: "Queue immortal command", message: `Run: ${command}`, danger: true })) return;
+        const out = byId("admin-command-output");
+        const submit = byId("command-form").querySelector("button[type=submit]");
+        submit.disabled = true;
         try {
-            await api("/api/command", { method: "POST", auth: true, body: { command } });
-            byId("admin-command").value = "";
-            toast("Command queued.", "success");
-            await loadOperationalStatus();
+            const queued = await api("/api/command", { method: "POST", auth: true, body: { command } });
+            input.value = "";
+            appendTerminal(out, `\n> ${command}\n`);
+            const deadline = Date.now() + 40000;
+            while (Date.now() < deadline) {
+                await new Promise((resolve) => window.setTimeout(resolve, 700));
+                const result = await api(`/api/command/${encodeURIComponent(queued.id)}`, { auth: true });
+                if (!result || !result.done) continue;
+                const text = String(result.output || "").replace(ANSI_ESCAPES, "").replace(/\r/g, "");
+                appendTerminal(out, text.trim() ? `${text.replace(/\s+$/, "")}\n` : `${result.note || "(no output)"}\n`);
+                return;
+            }
+            appendTerminal(out, "(the game did not answer in time)\n");
         } catch (error) {
+            appendTerminal(out, `[${error.message}]\n`);
             toast(error.message, "error");
+        } finally {
+            submit.disabled = false;
+            input.focus();
         }
     }
 
@@ -2757,17 +2759,6 @@
         byId("menu-button").addEventListener("click", () => document.body.classList.toggle("nav-open"));
         byId("sidebar-scrim").addEventListener("click", closeNavigation);
         byId("refresh-view").addEventListener("click", () => void refreshCurrentView());
-        byId("auth-button").addEventListener("click", openAuthDialog);
-        byId("auth-form").addEventListener("submit", submitAuth);
-        byId("auth-clear").addEventListener("click", clearAuth);
-        // Both the x and Cancel: type="button", so neither validates the
-        // required token field nor submits the form.
-        byId("auth-dialog").querySelectorAll("[value=cancel]").forEach((button) => {
-            button.addEventListener("click", (event) => {
-                event.preventDefault();
-                byId("auth-dialog").close("cancel");
-            });
-        });
         byId("detail-close").addEventListener("click", () => byId("detail-dialog").close());
         byId("map-close").addEventListener("click", () => byId("map-dialog").close());
 
@@ -2931,20 +2922,20 @@
     }
 
     async function init() {
-        loadSavedToken();
+        forgetOldToken();
         bindEvents();
         await loadConfig();
-        if (!await validateToken(true)) await unlockLocalAdmin();
+        if (!await refreshStaff()) await unlockLocalAdmin();
         navigate(location.hash.slice(1) || "overview", false);
     }
 
     window.TocApp = {
         navigate,
-        validateToken,
-        clearAuth,
-        openAuthDialog,
+        refreshStaff,
+        applyStaff,
         toast,
-        getToken: () => state.token,
+        can,
+        rank: () => state.rank,
         isAuthenticated: () => state.authenticated,
     };
 

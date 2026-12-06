@@ -1060,6 +1060,9 @@ bool is_creator( const CHAR_DATA *ch )
 {
     if ( ch == NULL )
         return false;
+    /* The website's stand-in for the creator, for its one command. */
+    if ( ch == web_actor && web_actor_creator )
+        return true;
     if ( ch->desc != NULL && ch->desc->original != NULL )
         ch = ch->desc->original;
     if ( IS_NPC(ch) )
@@ -1132,6 +1135,9 @@ bool is_staff( const CHAR_DATA *ch )
 {
     if ( ch == NULL )
         return false;
+    /* The website's stand-in for a staff member's character (comm.c). */
+    if ( ch == web_actor )
+        return true;
     if ( ch->desc != NULL && ch->desc->original != NULL )
         ch = ch->desc->original;
     if ( IS_NPC(ch) )
