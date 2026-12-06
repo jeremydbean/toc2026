@@ -31348,3 +31348,7 @@
 1796517731	laid	-	0	0	-	1066	herb	47	a sprig of saffron	8742	kerofk.are	scatter
 1796517731	laid	-	0	0	-	1067	herb	36	a belladonna plant	8820	kerofk.are	scatter
 1796517731	laid	-	0	0	-	1068	component	57	a trolls fingernail	25015	mountain.are	scatter
+1796517756	cmd	Ravagger	13	40041	dungeon.are	resting	78	0	-	sleep		You go to sleep.	-	-
+1796517760	cmd	Ravagger	13	40041	dungeon.are	sleeping	78	0	-	inventory		You are carrying: // ( 2) a tarnished vault key // ( 4) a loaf of hearth bread	-	+
+1796517764	state	Ravagger	13	40041	dungeon.are	lvl=13 hp=137/174 mana=494/494 mv=172/172 align=96 exp=30071 coin=9701572 bank=0 qp=109 prac=12 train=4 stash=0/50 remorts=0
+1796517764	cmd	Ravagger	13	40041	dungeon.are	sleeping	78	0	-	score		| Name:     Ravagger | Level:          13 | Class:      Monk | // | Played:    7 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
