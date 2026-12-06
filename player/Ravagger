@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796515540
+LogO 1796515601
 Vers 4
 Prom ~
 Race human~
@@ -21,7 +21,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 13
-Plyd 25438
+Plyd 25499
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -31,7 +31,7 @@ Scro 22
 Room 39800
 Dungeon 9 1796515557 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  51 178 461 494 172 172
+HMV  55 178 464 494 172 172
 NewGold 44
 NewPlat 9
 NewCopp 625
@@ -82,7 +82,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796515540
+LastOut  1796515601
 Rested 818 0
 Daily 0 0 0 0 0
 SesLogin 1796512378
@@ -128,7 +128,7 @@ Prac 12
 Trai 4
 Tutorial 0 1081868
 Alig  96
-Hit   -3
+Dam   1
 ACs 76 75 75 87
 Attr 15 13 13 18 21 10
 AMod 2 10 10 3 10 0
@@ -138,7 +138,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 174 494 172
-Cond 0 38 38
+Cond 0 37 37
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -158,8 +158,10 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'  30   2   0   0        128          0
-AffD 'haste'  30   6   3   2    2097152          0
+AffD 'bless'  12   9   1  19          0          0
+AffD 'bless'  12   9   3  18          0          0
+AffD 'sanctuary'  30   1   0   0        128          0
+AffD 'haste'  30   5   3   2    2097152          0
 End
 
 #O
@@ -243,7 +245,7 @@ Wear 0
 Cost 48
 Cond 100
 Repd 0
-Val  0 0 66 0 0
+Val  0 0 65 0 0
 End
 
 #O

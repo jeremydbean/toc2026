@@ -31103,3 +31103,11 @@
 1796515540	laid	-	0	0	-	988	component	78	a vial of demons blood	16013	pirate.are	scatter
 1796515546	cmd	Ravagger	13	40030	dungeon.are	standing	28	0	-	look		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1796515554	cmd	Ravagger	13	40031	dungeon.are	standing	28	0	-	west		A forgotten shrine //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  A shrine of	-	+
+1796515569	cmd	Ravagger	13	40031	dungeon.are	standing	28	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1796515582	refused	Ravagger	13	40031	dungeon.are	standing	28	0	-	(unknown)		Huh? Did you mean SCAN?	refusal:unknown-command	-
+1796515584	cmd	Ravagger	13	40031	dungeon.are	standing	28	0	-	look		A forgotten shrine //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  A shrine of	-	+
+1796515585	cmd	Ravagger	13	40032	dungeon.are	standing	28	0	-	north		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1796515589	cmd	Ravagger	13	40032	dungeon.are	standing	28	0	-	consider	kn	The wraith knight is about your level. // The wraith knight has about half your hit points. // Blow for blow, you would need about 6 rounds to bring the wraith knight down; it would need about 25 rounds for you.	-	+
+1796515594	cmd	Ravagger	13	40032	dungeon.are	fighting	28	0	fight	kick		Your kick misses the wraith knight.	-	-
+1796515596	refused	Ravagger	13	40032	dungeon.are	fighting	28	0	fight	(unknown)		Huh?	refusal:unknown-command	-
+1796515605	cmd	Ravagger	13	40032	dungeon.are	fighting	29	0	fight	kick		Your kick misses the wraith knight.	-	-
