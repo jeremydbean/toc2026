@@ -32032,3 +32032,12 @@
 1796521075	got	Ravagger	14	3241	school.are	3716	a war banner	light	0	2	buy	a waitress
 1796521075	cmd	Ravagger	14	3241	school.are	standing	100	0	-	buy	ban	You buy a war banner.	-	-
 1796521078	cmd	Ravagger	14	3241	school.are	standing	100	0	-	wear	ban	You light a war banner and hold it.	-	-
+1796521084	cmd	Ravagger	14	3772	school.are	standing	100	0	-	south		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1796521087	cmd	Ravagger	14	3700	school.are	standing	100	0	-	down		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796521094	area	Ravagger	14	4207	dresden.are	school.are	dresden.are	48	down
+1796521094	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796521096	cmd	Ravagger	14	4208	dresden.are	standing	100	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796521101	cmd	Ravagger	14	4208	dresden.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1796521106	sightings	Ravagger	14	4208	dresden.are	mob	4201:1/0/0 4202:1/0/0 4200:1/0/0 4458:2/0/0 2434:4/0/0 2435:3/0/0 4446:1/0/0 39801:1/0/0 39800:1/0/0 39810:42/42/29 39811:1/1/1 3762:1/0/0 3718:1/0/0 3719:1/0/0 2411:1/0/0 4468:1/0/0 53:1/0/0 4801:1/0/0 4802:1/0/0 4803:1/0/0 2400:1/0/0 97:2/0/0 58:1/0/0 10:1/0/0
+1796521106	sightings	Ravagger	14	4208	dresden.are	item	15:1/0 16:7/0 14:5/0 12:1/0 13:2/0 39827:1/0 39800:1/1 4446:1/0
+1796521106	session	Ravagger	14	4208	dresden.are	quit	8259s	+4 levels	+7467 exp	+256134 copper	38 kills	2 deaths	0 quests	903 commands	26 refused	coin: loot 25g 61s 36c, spent 2c	spent on: buy 2c	exp: dungeon +7526, skilluse +38, death -67, flee -30
