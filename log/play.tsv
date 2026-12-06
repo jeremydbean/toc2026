@@ -31762,3 +31762,20 @@
 1796520056	cmd	Ravagger	14	40005	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.	-	+
 1796520059	cmd	Ravagger	14	40005	dungeon.are	standing	100	0	-	kick	gu	You aren't fighting anyone.	-	-
 1796520062	cmd	Ravagger	14	40005	dungeon.are	standing	100	0	-	kill	gu	An Orc guard dodges your attack. // Your punch mauls an Orc guard.	-	-
+1796520068	cmd	Ravagger	14	40005	dungeon.are	fighting	100	0	fight	kick		Your kick misses an Orc guard.	-	-
+1796520070	cmd	Ravagger	14	40005	dungeon.are	fighting	100	0	fight	trip		Your trip misses an Orc guard.	-	-
+1796520074	cmd	Ravagger	14	40005	dungeon.are	fighting	94	0	fight	kick		Your kick hits an Orc guard.	-	-
+1796520077	cmd	Ravagger	14	40005	dungeon.are	fighting	74	0	fight	trip		Your trip misses an Orc guard.	-	-
+1796520081	cmd	Ravagger	14	40005	dungeon.are	fighting	34	0	fight	kick		Your kick scratches an Orc guard.	-	-
+1796520083	got	Ravagger	14	40005	dungeon.are	39831	a Plain belt	armor	14	71456	autoloot	corpse of an Orc guard
+1796520083	coin	Ravagger	14	40005	dungeon.are	+1	loot	autoloot	corpse of an Orc guard	9701758
+1796520083	coin	Ravagger	14	40005	dungeon.are	+26	loot	(violence)	corpse of an Orc guard	9701784
+1796520083	cmd	Ravagger	14	40005	dungeon.are	standing	24	0	-	trip		But you aren't fighting anyone!	-	-
+1796520084	cmd	Ravagger	14	40005	dungeon.are	standing	24	0	-	kick		You aren't fighting anyone.	-	-
+1796520084	cmd	Ravagger	14	40005	dungeon.are	standing	24	0	-	trip		But you aren't fighting anyone!	-	-
+1796520089	cmd	Ravagger	14	40005	dungeon.are	fighting	23	0	fight	kick		Your kick misses the goblin.	-	-
+1796520092	cmd	Ravagger	14	40005	dungeon.are	fighting	23	0	fight	trip		Your trip misses the goblin.	-	-
+1796520092	laid	-	0	0	-	1156	herb	49	a pomegranate	9180	dylan.are	scatter
+1796520092	laid	-	0	0	-	1157	herb	47	a sprig of saffron	9111	dylan.are	scatter
+1796520092	laid	-	0	0	-	1158	component	61	a mummy's wrapping	5354	mirror.are	scatter
+1796520096	cmd	Ravagger	14	40005	dungeon.are	fighting	25	0	fight	kick		Your kick scratches the goblin.	-	-

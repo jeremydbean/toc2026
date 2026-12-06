@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796520024
+LogO 1796520092
 Vers 4
 Prom ~
 Race human~
@@ -21,20 +21,20 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 14
-Plyd 29922
+Plyd 29990
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
-SkillDamage 12 95 14
-MeleeRatio 1164 95
+SkillDamage 12 96 14
+MeleeRatio 1158 96
 Scro 22
 Room 39800
 Dungeon 10 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  186 186 544 544 178 178
+HMV  48 186 544 544 178 178
 NewGold 44
 NewPlat 9
-NewCopp 1057
+NewCopp 1084
 NewSilv 2607
 BankCP 0
 IntTime 1796440964
@@ -43,7 +43,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 122
+AchKills 123
 AchQuests 0
 AchDeaths 3
 AchExplore 0
@@ -83,7 +83,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4446 4452 4458-4459 4468 4801 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796520024
+LastOut  1796520092
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796512378
@@ -95,8 +95,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 109
-Exp  30581
+Exp  30720
 Act  65788
+AfBy 2097280
 Comm 24608
 Mounted 0
 On_Quest 0
@@ -123,7 +124,7 @@ Color 15 0
 Color 16 0
 Color 17 10
 Color 18 12
-Pos  5
+Pos  8
 Prac 16
 Tutorial 0 1081868
 HeraldPamphlet 1
@@ -132,14 +133,14 @@ Hit   -2
 Dam   1
 ACs 72 69 69 76
 Attr 18 15 13 18 21 10
-AMod 0 10 10 1 10 0
+AMod 0 10 10 4 10 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
 Titl  the Novice of Fire~
 Pnts 40
 TSex 1
 LLev 1
 HMVP 186 544 178
-Cond 0 43 46
+Cond 0 42 45
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -159,8 +160,8 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'poison'  13   0   0   0          0          0
-AffD 'poison'  14   0   0   0          0          0
+AffD 'sanctuary'  30   7   0   0        128          0
+AffD 'haste'  30   9   3   2    2097152          0
 End
 
 #O
@@ -245,7 +246,7 @@ Wear 0
 Cost 48
 Cond 100
 Repd 0
-Val  0 0 2 0 0
+Val  0 0 1 0 0
 End
 
 #O
@@ -527,6 +528,24 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name plain belt common~
+ShD  a Plain belt~
+Desc A Plain belt lies here.~
+Wear -1
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe plain belt common provenance~ a Plain belt, item level 14.
+Quality: common; made for a monk.
+Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796520083000.
+~
 End
 
 #END
