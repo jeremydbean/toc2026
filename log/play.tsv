@@ -32137,3 +32137,10 @@
 1796570763	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	look		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1796570765	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	north		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
 1796570766	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	north		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  This is a healing room.	-	+
+1796570773	state	Misery	54	40003	dungeon.are	lvl=54 hp=2368/2368 mana=985/985 mv=362/368 align=-1000 exp=177312 coin=7501588389 bank=1185016875440 qp=347 prac=0 train=0 stash=0/50 remorts=0
+1796570773	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	score		| Name:        Misery | Level:           54 | Class:      Thief | // | Played:   468 hours | Sex:         Female | Guild:      Thief | // | Age:       40 years | Race:         Dwarf | Castle:      Fors |	-	+
+1796570774	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	look		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  This is a healing room.	-	+
+1796570784	census	-	0	0	-	herbs=2/150 components=0/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=2 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=7 secs=900
+1796570791	laid	-	0	0	-	881	herb	39	a chervil leaf	29228	korzath2.are	scatter
+1796570791	laid	-	0	0	-	882	herb	41	a sprig of mistletoe	29284	korzath2.are	scatter
+1796570791	laid	-	0	0	-	883	component	78	a vial of demons blood	25109	underdrk.are	scatter
