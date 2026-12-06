@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796584680
+LogO 1796584688
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -46,19 +46,19 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 51
+Levl 52
 Tru  69
-Plyd 679349
+Plyd 679357
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 226 79 51
-MeleeRatio 1403 79
+SkillDamage 204 80 51
+MeleeRatio 1413 80
 Scro 22
 Room 39800
 Dungeon 12 1796581835 20793 50 0
 DRenown 12 12 0 20793 4 0 0 0 0 20793 2970 0 1 6 1 2 30 24 4 1 0 1 20 3 -
-HMV  2057 2068 567 567 910 910
+HMV  2068 2080 567 592 910 916
 NewGold 62
 NewPlat 1206
 NewCopp 227
@@ -117,8 +117,8 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796584680
-Rested 1178 0
+LastOut  1796584688
+Rested 1058 0
 Daily 0 0 0 0 0
 SesLogin 1796580627
 SesDur   2233
@@ -130,7 +130,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 240
 QuestStrk 2
-Exp  125848
+Exp  126088
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -160,6 +160,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
+Prac 2
+Trai 1
 Tutorial 0 32776
 HeraldPamphlet 1
 Save  -7
@@ -173,11 +175,11 @@ AMod 3 3 -1 3 -1 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
-Titl ... the immortal mortal.~
+Titl  the Hero of the Fourth Order~
 Pnts 40
 TSex 1
 LLev 174
-HMVP 1593 477 400
+HMVP 1605 502 406
 Cond 0 24 24
 Alias / who~
 Alias f flee~
