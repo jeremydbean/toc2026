@@ -31843,3 +31843,27 @@
 1796520291	laid	-	0	0	-	1171	herb	37	a sprig of catnip	7211	sewer.are	scatter
 1796520291	laid	-	0	0	-	1172	component	83	a vial of thessalhydra venom	2244	draconia.are	scatter
 1796520296	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	help	gos	GOSSIP CHAT . // Syntax: gossip <message>       (or . <message>) //         gossip	-	+
+1796520318	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	gossip	anyone here?	You gossip 'anyone here?'	-	-
+1796520321	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796520323	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796520325	area	Ravagger	14	4649	dresden.are	dungeon.are	dresden.are	88	west
+1796520325	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796520329	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	where	corpse	You didn't find any corpse.	-	-
+1796520330	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	look		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796520338	area	Ravagger	14	39800	dungeon.are	dresden.are	dungeon.are	13	east
+1796520338	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796520341	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	enter		Enter what?	-	-
+1796520344	cmd	Ravagger	14	39801	dungeon.are	standing	100	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
+1796520345	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796520349	area	Ravagger	14	4649	dresden.are	dungeon.are	dresden.are	11	west
+1796520349	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796520351	area	Ravagger	14	2419	dummy.are	dresden.are	dummy.are	2	south
+1796520351	cmd	Ravagger	14	2419	dummy.are	standing	100	0	-	south		The Training Yard //   A square of hard-packed earth beneath the great oak, south of the // entrance to the Hall of Heroes, walled on every side and with room in it	-	+
+1796520355	area	Ravagger	14	4649	dresden.are	dummy.are	dresden.are	4	north
+1796520355	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	north		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796520356	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	equipment		You are using: // Nothing.	-	-
+1796520357	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	inventory		You are carrying: //      Nothing.	-	-
+1796520358	area	Ravagger	14	39800	dungeon.are	dresden.are	dungeon.are	3	east
+1796520358	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796520362	laid	-	0	0	-	1173	herb	36	a belladonna plant	6549	dwarves.are	scatter
+1796520362	laid	-	0	0	-	1174	component	82	a vial of purple worm stinger poison	28128	azeroth.are	scatter
