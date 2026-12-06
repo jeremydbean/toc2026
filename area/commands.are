@@ -3608,7 +3608,7 @@ GTELL and SPLIT; AUTOASSIST makes you join a fight one of them is in.
 See also: GTELL, SPLIT, NOFOLLOW, AUTOASSIST
 ~
 
-0 GAIN~
+0 GAIN COST COSTS~
 Syntax: gain list
         gain <skill or group>
         gain convert
@@ -3619,6 +3619,10 @@ training sessions, not practices.
   gain list      what that trainer sells you, and the cost of each
   gain <name>    learn a skill or spell group at the listed cost
   gain convert   turn 10 practices into one training session
+
+The cost is paid in training sessions ("trains"), the same ones TRAIN
+spends.  SCORE shows how many you have; each level brings one, sometimes
+two below level 20.
 
 Spells are sold only as whole groups.  A skill you gain starts at 1%;
 PRACTICE raises it.  The help for each skill and group shows the level
