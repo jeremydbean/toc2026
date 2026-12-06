@@ -31972,3 +31972,11 @@
 1796520838	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 6) a loaf of hearth bread //      [Magic] Grim gloves of the Hawk	-	+
 1796520841	laid	-	0	0	-	1183	herb	46	a juniper berry	7806	valley.are	scatter
 1796520844	refused	Ravagger	14	39800	dungeon.are	standing	100	1	-	(unknown)		Huh? Did you mean COMPARE?	refusal:unknown-command	-
+1796520853	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	compare	cape	A) a Cracked cape [Junk], item level 12 // B) a Rusted cloak [Junk], item level 14 (worn) //                        A            B	-	+
+1796520863	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	drop	cape	You drop a Cracked cape.	-	-
+1796520867	coin	Ravagger	14	39800	dungeon.are	+24	loot	sacrifice	-	9701894
+1796520867	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	sacrifice	cape	The Gods give you 24 copper coins for your sacrifice.	-	-
+1796520868	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 6) a loaf of hearth bread //      [Magic] Grim gloves of the Hawk	-	+
+1796520878	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	compare	gloves	A) Grim gloves of the Hawk [Magic], item level 14 // B) Fine gauntlets [Common], item level 14 (worn) //                        A            B	-	+
+1796520895	laid	-	0	0	-	1185	herb	39	a chervil leaf	29488	world.are	scatter
+1796520895	laid	-	0	0	-	1186	component	60	a rakshasa's claw	5339	mirror.are	scatter
