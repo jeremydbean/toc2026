@@ -31204,3 +31204,17 @@
 1796517084	cmd	Ravagger	13	40036	dungeon.are	fighting	58	0	fight	kick		Your kick scratches the shadow.	-	-
 1796517085	laid	-	0	0	-	1032	herb	42	a marjoram plant	614	ofcol.are	scatter
 1796517087	cmd	Ravagger	13	40036	dungeon.are	fighting	62	0	fight	trip		Your trip misses the shadow.	-	-
+1796517092	cmd	Ravagger	13	40036	dungeon.are	fighting	57	0	fight	kick		Your kick scratches the shadow.	-	-
+1796517094	skill	Ravagger	13	40036	dungeon.are	trip	37	38	mistake	trip
+1796517094	cmd	Ravagger	13	40036	dungeon.are	fighting	50	0	fight	trip		Your trip misses the shadow. // You learn from your mistakes, and your trip skill improves.	-	-
+1796517102	cmd	Ravagger	13	40036	dungeon.are	fighting	44	0	fight	kick		Your kick scratches the shadow.	-	-
+1796517105	cmd	Ravagger	13	40036	dungeon.are	fighting	44	0	fight	trip		Your trip misses the shadow.	-	-
+1796517109	cmd	Ravagger	13	40036	dungeon.are	fighting	44	0	fight	kick		Your kick misses the shadow.	-	-
+1796517111	cmd	Ravagger	13	40036	dungeon.are	fighting	44	0	fight	trip		You trip the shadow and the shadow goes down! // Your trip scratches the shadow.	-	-
+1796517113	got	Ravagger	13	40036	dungeon.are	39827	Rusted gloves	armor	13	66352	autoloot	corpse of the shadow
+1796517113	coin	Ravagger	13	40036	dungeon.are	+1	loot	autoloot	corpse of the shadow	9701427
+1796517113	coin	Ravagger	13	40036	dungeon.are	+24	loot	(violence)	corpse of the shadow	9701451
+1796517117	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	kick		You aren't fighting anyone.	-	-
+1796517117	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	trip		But you aren't fighting anyone!	-	-
+1796517118	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	look		A dripping catacomb //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1796517120	cmd	Ravagger	13	40036	dungeon.are	standing	41	0	-	compare	gl	A) Rusted gloves [Junk], item level 13 // B) comfortable leather gloves, item level 8 (worn) //                        A            B	-	+
