@@ -31167,3 +31167,15 @@
 1796516734	laid	-	0	0	-	1020	component	88	a vial of green slime	8713	kerofk.are	scatter
 1796516785	laid	-	0	0	-	1021	component	56	a dragons claw	18045	icekeep.are	scatter
 1796516944	laid	-	0	0	-	1022	herb	49	a pomegranate	8310	marsh.are	scatter
+1796516950	cmd	Ravagger	13	40033	dungeon.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
+1796516953	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	look		A Healing Room //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.  This is a	-	+
+1796516955	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	scan		a mysterious wraith                -to the North.	-	-
+1796516958	cmd	Ravagger	13	40034	dungeon.are	standing	100	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1796516961	cmd	Ravagger	13	40034	dungeon.are	standing	100	0	-	kill	w	Your punch misses a mysterious wraith. // Your punch scratches a mysterious wraith.	-	-
+1796516965	cmd	Ravagger	13	40034	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a mysterious wraith.	-	-
+1796516968	cmd	Ravagger	13	40034	dungeon.are	fighting	100	0	fight	trip		Your trip misses a mysterious wraith.	-	-
+1796516982	cmd	Ravagger	13	40034	dungeon.are	fighting	86	0	fight	kick		Your kick misses a mysterious wraith.	-	-
+1796516985	cmd	Ravagger	13	40034	dungeon.are	fighting	80	0	fight	trip		Your trip misses a mysterious wraith.	-	-
+1796516990	got	Ravagger	13	40034	dungeon.are	39830	a Rusted cape	armor	13	66352	autoloot	corpse of a mysterious wraith
+1796516990	coin	Ravagger	13	40034	dungeon.are	+1	loot	autoloot	corpse of a mysterious wraith	9701353
+1796516990	coin	Ravagger	13	40034	dungeon.are	+24	loot	(violence)	corpse of a mysterious wraith	9701377
