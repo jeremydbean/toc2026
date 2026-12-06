@@ -32366,3 +32366,14 @@
 1796581614	laid	-	0	0	-	911	component	63	a phoenix feather	25103	underdrk.are	scatter
 1796581615	cmd	Astarte	51	40012	dungeon.are	standing	100	0	-	east		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
 1796581616	cmd	Astarte	51	40012	dungeon.are	standing	100	0	-	bs	soul	Your backstab === OBLITERATES === the lost soul! [-124] // Your backstab ^^^ DESTROYS ^^^ the lost soul! [-102] // Your backstab >>> ANNIHILATES <<< the lost soul! [-224]	-	-
+1796581636	cmd	Astarte	51	40012	dungeon.are	fighting	99	0	fight	look		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1796581644	cmd	Astarte	51	40012	dungeon.are	fighting	100	0	fight	scan		A Skeletal Warrior                 -to the East.	-	-
+1796581646	got	Astarte	51	40012	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the lost soul
+1796581646	coin	Astarte	51	40012	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1246626912
+1796581649	cmd	Astarte	51	40013	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1796581650	cmd	Astarte	51	40013	dungeon.are	standing	100	0	-	bs	war	Your backstab <<< ERADICATES >>> A Skeletal Warrior! [-172] // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior! [-208] // Your backstab maims A Skeletal Warrior! [-36]	-	-
+1796581655	cmd	Astarte	51	40013	dungeon.are	fighting	100	0	fight	affect		You are affected by: // Spell: 'sanctuary' for 43 hours. // Spell: 'haste' modifies dexterity by 4 for 43 hours.	-	-
+1796581657	cmd	Astarte	51	40013	dungeon.are	fighting	100	0	fight	inventory		You are carrying: //      a tattered dungeon map //      a Plain band	-	+
+1796581662	cmd	Astarte	51	40013	dungeon.are	fighting	100	0	fight	look	map	A tattered map of floor 1 of 4 of Barrow of the Nameless: //   [ ]-[ ]-[ ]-[@] [E]-[ ] //   [ ] [ ] [V] [ ] [v] [ ]	-	+
+1796581679	coin	Astarte	51	40013	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1246626913
+1796581681	laid	-	0	0	-	917	herb	49	a pomegranate	7420	sewer.are	scatter
