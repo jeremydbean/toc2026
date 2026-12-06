@@ -32022,3 +32022,13 @@
 1796521034	cmd	Ravagger	14	2427	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1796521035	cmd	Ravagger	14	4201	dresden.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
 1796521038	cmd	Ravagger	14	4202	dresden.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796521041	cmd	Ravagger	14	4207	dresden.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796521046	area	Ravagger	14	3700	school.are	dresden.are	school.are	63	up
+1796521046	cmd	Ravagger	14	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796521050	cmd	Ravagger	14	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1796521055	cmd	Ravagger	14	3241	school.are	standing	100	0	-	north		The Train Cafe. //   It has a nice relaxing atmosphere.  Candles burn on the tables and the // bar giving the Cafe its only light.  The tables are spaced moderately	-	+
+1796521058	cmd	Ravagger	14	3241	school.are	standing	100	0	-	list		[Lv Price] Item // [ 1         2c] a slice of cheesecake. // [ 5        16c] a bowl of grits.	-	+
+1796521075	coin	Ravagger	14	3241	school.are	-2	spent	buy	a waitress	9701920
+1796521075	got	Ravagger	14	3241	school.are	3716	a war banner	light	0	2	buy	a waitress
+1796521075	cmd	Ravagger	14	3241	school.are	standing	100	0	-	buy	ban	You buy a war banner.	-	-
+1796521078	cmd	Ravagger	14	3241	school.are	standing	100	0	-	wear	ban	You light a war banner and hold it.	-	-
