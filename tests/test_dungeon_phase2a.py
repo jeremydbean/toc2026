@@ -422,7 +422,7 @@ class LiveBossAffixTests(unittest.TestCase):
     def test_affixes_roll_within_tuning_and_apply(self) -> None:
         with LiveMud(clock="freeze", extra_env=ENV) as mud:
             make(mud, "Zpbastaff", Levl=70, Room=HALL)
-            make(mud, "Zpbamort", Levl=45, Room=HALL, Wimpy=0)
+            make(mud, "Zpbamort", Levl=45, Room=HALL, Wimpy=0, Dungeon="0 0 0 0 1500")
             with mud.connect() as staff, mud.connect() as mort:
                 login(staff, "Zpbastaff", PW)
                 login(mort, "Zpbamort", PW)
@@ -464,15 +464,17 @@ class LiveBossAffixTests(unittest.TestCase):
                 staff.must(f"dungeon close {run}", "closed")
 
                 # The four that act in the fight: a mortal's run, its boss
-                # fought for a dozen rounds.
+                # fought for a dozen rounds. Hard: a Normal boss has one
+                # affix at most (Dec 6, 2026).
                 for a in ("stoneskin", "fire", "vampiric", "summoner", "frenzied"):
                     staff.must(f"dungeon tune set boss.affix.weight {a} "
                                f"{0 if a == 'stoneskin' else 1}", "Tuning now")
                 staff.must("dungeon tune set boss.affixes count 1 2 4", "Tuning now")
                 staff.must("dungeon tune set timers start_cooldown 0", "Tuning now")
                 staff.must("dungeon on", "OPEN")
+                staff.must("dungeon tune set floors hard 1", "Tuning now")
                 staff.must("dungeon theme ember", "next run")
-                said = mort.must("dungeon start", "Mind the stairs")
+                said = mort.must("dungeon start hard", "Mind the stairs")
                 self.assertRegex(said, r"waits on this floor: .*Fire Enchanted")
                 run = last_run(staff)
                 staff.must(f"dungeon goto {run}", "")
