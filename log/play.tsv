@@ -32081,3 +32081,50 @@
 1796570700	cmd	Misery	54	40002	dungeon.are	standing	100	0	-	affect		You are affected by: // Spell: 'sanctuary' from the Red Ring of Hyrule, for as long as it is worn. // Power: 'holylight' at level 54, until you turn it off.	-	+
 1796570701	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
 1796570704	cmd	Misery	54	40008	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity	-	+
+1796570706	coin	Misery	54	40008	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1192518463825
+1796570706	cmd	Misery	54	40008	dungeon.are	standing	100	1	-	bs	so	Your backstab does UNSPEAKABLE things to the lost soul! // Your backstab does UNSPEAKABLE things to the lost soul! // The lost soul is DEAD!!	-	+
+1796570711	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	west		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1796570711	cmd	Misery	54	40008	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity	-	+
+1796570712	cmd	Misery	54	40008	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796570713	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	west		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1796570713	cmd	Misery	54	40002	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it.	-	+
+1796570714	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	west		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570715	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	north		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  This is a healing room.	-	+
+1796570716	cmd	Misery	54	40006	dungeon.are	standing	100	0	-	north		A crumbling causeway //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.  The stones here crumble	-	+
+1796570716	cmd	Misery	54	40006	dungeon.are	standing	100	0	-	north		The vault's iron door is bound shut: only its key opens it.	-	-
+1796570717	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot	-	+
+1796570717	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	south		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570718	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	south		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1796570718	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1796570718	cmd	Misery	54	40004	dungeon.are	standing	100	0	-	south		The Guardian lunges into your path before you can get away! // You dodge The Guardian's attack.	-	-
+1796570718	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570719	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570719	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570719	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570719	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570720	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570720	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570720	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570722	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570724	refused	Misery	54	40004	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570724	coin	Misery	54	40004	dungeon.are	+1	loot	autoloot	corpse of The Guardian	1192518463826
+1796570726	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	north		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1796570726	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	north		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570726	cmd	Misery	54	40002	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1796570726	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1796570727	cmd	Misery	54	40008	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity	-	+
+1796570728	cmd	Misery	54	40012	dungeon.are	standing	100	0	-	north		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1796570728	cmd	Misery	54	40012	dungeon.are	standing	100	0	-	north		A Night Gaunt lunges into your path before you can get away! // You dodge A Night Gaunt's attack.	-	-
+1796570728	refused	Misery	54	40012	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570729	refused	Misery	54	40012	dungeon.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796570730	coin	Misery	54	40012	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	1192518463827
+1796570731	cmd	Misery	54	40008	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
+1796570731	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	west		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1796570731	cmd	Misery	54	40002	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it.	-	+
+1796570731	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	west		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570732	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	north		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  This is a healing room.	-	+
+1796570732	cmd	Misery	54	40006	dungeon.are	standing	100	0	-	north		A crumbling causeway //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.  The stones here crumble	-	+
+1796570734	cmd	Misery	54	40006	dungeon.are	standing	100	0	-	north		The vault's iron door is bound shut: only its key opens it.	-	-
+1796570737	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A Healing Room	-	+
+1796570738	cmd	Misery	54	40000	dungeon.are	standing	99	0	-	south		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570740	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	south		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
