@@ -33453,3 +33453,20 @@
 1796598477	cmd	Astarte	52	39800	dungeon.are	standing	76	0	-	socket	helm	Mirabel Ashgrove, jewel-wright tells you 'Take a Stout helm off first; I do not work on a moving hand.'	-	-
 1796598477	laid	-	0	0	-	1223	component	62	a nightmare's hoof clipping	24372	chess.are	scatter
 1796598481	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	remove	helm	You stop using a Stout helm.	-	-
+1796598483	cmd	Astarte	52	39800	dungeon.are	standing	78	0	-	socket	helm	A Stout helm has no sockets.	-	-
+1796598488	cmd	Astarte	52	39800	dungeon.are	standing	78	0	-	wear	helm	You wear a Stout helm on your head.	-	-
+1796598490	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	look	helm	a Stout helm, item level 52. // Quality: magic; made for a thief. // Found by Astarte on floor 2 of The Echoing Deep, 2026-12-06.	-	+
+1796598493	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	look	cam	You do not see that here.	-	-
+1796598495	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	look	arm	Champion's armguards of Draga, item level 52. // Quality: magic; made for a thief. // Found by Astarte on floor 4 of The Echoing Deep, 2026-12-06.	-	+
+1796598501	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	remove	arm	You stop using Champion's armguards of Draga.	-	-
+1796598504	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	socket	arm	Champion's armguards of Draga has 1 socket: //   1) empty	-	-
+1796598508	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	socket		SOCKET <item> shows its sockets; SOCKET <gem> <item> [n] sets a stone, free. // UNSOCKET <item> [n] takes one out whole, for a fee.  COMBINE, SALVAGE, ADD SOCKET, // LIST and BUY too.  HELP JEWELER.	-	-
+1796598515	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	inventory		You are carrying: //      a radiant emerald //      Champion's armguards of Draga	-	+
+1796598523	item	Astarte	52	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1796598523	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	socket	radi arm	Mirabel sets a radiant emerald with a few quick turns of her pliers. // Champion's armguards of Draga has 1 socket: //   1) a radiant emerald	-	-
+1796598525	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	wear	arm	You wear Champion's armguards of Draga on your arms.	-	-
+1796598527	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796598530	cmd	Astarte	52	39800	dungeon.are	standing	77	0	-	who		[52 Dwarf   Hero  ] Astarte the Hero of the Fourth Order // Players found: 1	-	-
+1796598531	sightings	Astarte	52	39800	dungeon.are	mob	39801:1/0/0 39800:1/0/0 39810:64/64/5 39811:4/4/0 39812:1/1/0
+1796598531	sightings	Astarte	52	39800	dungeon.are	item	15:2/0 17:2/0 14:1/0 12:2/0 39831:1/0 39837:1/0 10004:2/0 10006:1/0 10001:1/0 5720:1/0 28128:1/0 725:2/0 29215:1/0 39804:1/1 39800:1/1 13:1/0
+1796598531	session	Astarte	52	39800	dungeon.are	quit	6895s	+0 levels	+9874 exp	+444270721 copper	69 kills	0 deaths	0 quests	401 commands	5 refused	coin: loot 2s 35c, other 444p 27g 4s 86c	spent on: none	exp: dungeon +9844, skilluse +30
