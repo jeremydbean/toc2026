@@ -33298,3 +33298,32 @@
 1796597219	coin	Astarte	52	39800	dungeon.are	+27581004	other	salvage	-	1663316540
 1796597219	cmd	Astarte	52	39800	dungeon.are	standing	90	0	-	salvage	dirk	Mirabel breaks a Champion's dirk of the Fox down at her bench. // 1 piece: 27p 58g 10s 4c.	-	-
 1796597223	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	compare	dirk	A) a Keen dirk -- Magic, item level 51 // B) a Keen dagger -- Magic, item level 51 (worn) //                        A            B	-	+
+1796597227	item	Astarte	52	39800	dungeon.are	39820	a Keen dirk	type=weapon level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796597227	coin	Astarte	52	39800	dungeon.are	+27581004	other	salvage	-	1690897544
+1796597227	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	salvage	dirk	Mirabel breaks a Keen dirk down at her bench. // 1 piece: 27p 58g 10s 4c.	-	-
+1796597230	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	compare	gre	A) Superior greaves of Branani -- Magic, item level 51 // B) Battleworn greaves -- Junk, item level 52 (worn) //                        A            B	-	+
+1796597232	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	wear	gra	You do not have that item.	-	-
+1796597234	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	wear	gra	You do not have that item.	-	-
+1796597236	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	wear	gre	You stop using Battleworn greaves. // You wear Superior greaves of Branani on your legs.	-	-
+1796597240	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	drop	bat	You drop Battleworn greaves.	-	-
+1796597242	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	purge		Room purged.	-	-
+1796597242	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	inventory		You are carrying: //      some poison pills // ( 6) a potion of flying	-	+
+1796597245	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	drop	leg	You can't let go of etched steel leggings.	-	-
+1796597248	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	drop	pam	You drop a pamphlet about the dungeons.	-	-
+1796597253	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	drop	ca	You drop a half-eaten carcass.	-	-
+1796597255	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	purge		Room purged.	-	-
+1796597257	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	put	all met	You put some poison pills in a metallic pack. // You put a potion of flying in a metallic pack. // You put a potion of flying in a metallic pack.	-	+
+1796597262	cmd	Astarte	52	39800	dungeon.are	standing	91	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (0/15 cleared), 27 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Grath the Bone-Gnawer: Vampiric.	-	+
+1796597266	cmd	Astarte	52	40090	dungeon.are	standing	91	0	-	dungeon	return	You step back through your portal. // The foot of the scree //   Veins of pale quartz catch what little light there is.  Old bones lie in	-	+
+1796597268	cmd	Astarte	52	40090	dungeon.are	standing	91	0	-	autoloot		Autolooting removed.	-	-
+1796597269	cmd	Astarte	52	40090	dungeon.are	standing	91	0	-	autogold		Autogold removed.	-	-
+1796597269	cmd	Astarte	52	40090	dungeon.are	standing	91	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (0/15 cleared), 27 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Grath the Bone-Gnawer: Vampiric.	-	+
+1796597269	cmd	Astarte	52	40090	dungeon.are	standing	91	0	-	autoloot		Automatic corpse looting set.	-	-
+1796597269	cmd	Astarte	52	40090	dungeon.are	standing	91	0	-	autogold		Automatic gold looting set.	-	-
+1796597271	cmd	Astarte	52	40090	dungeon.are	standing	91	0	-	dungeon	return	You are in it already.	-	-
+1796597275	cmd	Astarte	52	40091	dungeon.are	standing	91	0	-	east		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597276	cmd	Astarte	52	40091	dungeon.are	standing	91	0	-	kill	foe	Your stab *** DEVASTATES *** a Black Troll! [-77] // A Black Troll parries your attack. // A Black Troll parries your attack.	-	-
+1796597279	cmd	Astarte	52	40091	dungeon.are	fighting	91	0	fight	autoloot		Autolooting removed.	-	-
+1796597279	cmd	Astarte	52	40091	dungeon.are	fighting	91	0	fight	autoloot		Automatic corpse looting set.	-	-
+1796597283	cmd	Astarte	52	40091	dungeon.are	fighting	92	0	fight	autoloot		Autolooting removed.	-	-
+1796597283	cmd	Astarte	52	40091	dungeon.are	fighting	92	0	fight	autoloot		Automatic corpse looting set.	-	-
