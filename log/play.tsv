@@ -31575,3 +31575,8 @@
 1796519026	cmd	Ravagger	14	4807	dresden.are	standing	100	0	-	west		The Training room //   The sounds of strenuous exercise come from a man at the center of this // room. Target dummies line the area, some with broken parts others shattered	-	+
 1796519029	cmd	Ravagger	14	4807	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // blinding fists     3     crane dance        5     fists of fury      4     	-	+
 1796519038	cmd	Ravagger	14	4807	dresden.are	standing	100	0	-	help	group	FOLLOW GROUP // Syntax: follow <character> //         follow self	-	+
+1796519054	cmd	Ravagger	14	4807	dresden.are	standing	100	0	-	help	cost	No help on that word.  Did you mean: CAST?	-	-
+1796519057	cmd	Ravagger	14	4807	dresden.are	standing	100	0	-	help		SUMMARY // MOVEMENT                            GROUP // north south east west up down       follow group gtell split	-	+
+1796519068	cmd	Ravagger	14	4807	dresden.are	standing	100	0	-	help	guild	TRAINERS GUILDMASTERS // Who teaches what, and how to find them: //   walkto trainers       every guildmaster and trainer, by where they stand	-	+
+1796519083	laid	-	0	0	-	1110	herb	45	a sarsaparilla vine	7528	astral.are	scatter
+1796519083	laid	-	0	0	-	1111	herb	40	a clove	7582	astral.are	scatter
