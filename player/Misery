@@ -2,7 +2,7 @@
 Name Misery~
 Id   59089
 Serial 133148
-LogO 1796341505
+LogO 1796570645
 Vers 4
 Desc .                       //:::::::::::::::::::::::::::::::::::::::::::::\\
 
@@ -118,17 +118,17 @@ AbilRel 30
 Cast Fors
 Levl 54
 Tru  70
-Plyd 1685712
+Plyd 1685727
 ListRemorts ~
 NumRemorts 0
 Note 1792619733
 SkillDamage 2071 10 54
 MeleeRatio 1537 4
 Scro 22
-Room 2401
-Dungeon 0 1796328212 0 0 0
+Room 39800
+Dungeon 11 1796571845 0 0 0
 DRenown 0 0 0 0 0 0 0 0 0 20790 2970 0 4 1 0 9 3 0 1 3 0 1 15 0 -
-HMV  2368 2368 985 985 368 368
+HMV  2368 2368 985 985 366 368
 NewGold 58
 NewPlat 7481
 NewCopp 82
@@ -201,8 +201,8 @@ AchSet areas 197071549 1257795624 1266480763 1368665472 1674073230 1924732122 ~
 AchSet rooms 1047 2401-2404 2410-2411 2414 2420-2423 2427 2494 2497 2507 4015 4201-4202 4207-4208 4649 10176 17109 30607 ~
 AchSet psi-disciplines 3 ~
 AchSet bestiary-seen 2435 4001 4004 30225 ~
-LastOut  1796341505
-Rested 0 1
+LastOut  1796570645
+Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796336403
 SesDur   5102
@@ -248,13 +248,14 @@ Color 17 10
 Color 18 12
 Pos  8
 Tutorial 0 32776
+HeraldPamphlet 1
 Save  -8
 Alig  -1000
 Hit   68
 Dam   47
 ACs -194 -197 -203 -125
-Attr 20 16 18 18 19
-AMod 26 12 17 33 19
+Attr 20 16 18 18 19 10
+AMod 26 12 17 33 19 2
 Pass $6$.8p1Nq8Pjy.VJkh0$J2y7eWvH56QuwSxLoFuPmjyP3SxgTVJYdm2usAn.a6p2ygAO0YFkssP.TPCMqrK.IGGEt1QSQKHZgzo64G.pH0~
 Ariv $n lets an arrow fly to $T.~
 Dprt $n lets an arrow fly to $T.~
@@ -337,23 +338,23 @@ Gr 'thief default'
 Gr 'monk default'
 Gr 'thief guild'
 Gr 'smokecraft'
-AffD 'empower'   0  -1   0   0          0          0
-AffD 'sanctuary'   0  -1   0   0        128          0
-AffD 'haste'   0  -1   4   2    2097152          0
-AffD 'fly'   0  -1   0   0     524288          0
-AffD 'pass door'   0  -1   0   0    1048576          0
-AffD 'protection evil'   0  -1   0   0       8192          0
-AffD 'fire shield'   0  -1   0   0          0          8
-AffD 'divine protection'   0  -1   0   0          0       4096
-AffD 'giant strength'   0  -1  15   1          0          0
-AffD 'empower'   0  -1  15   3          0          0
-AffD 'empower'   0  -1  15   4          0          0
-AffD 'empower'   0  -1  11   2          0          0
-AffD 'empower'   0  -1  15   5          0          0
-AffD 'empower'   0  -1  20  18          0          0
-AffD 'empower'   0  -1  20  19          0          0
-AffD 'empower'   0  -1 -100  17          0          0
 AffD 'empower'   0  -1  50  16          0          0
+AffD 'empower'   0  -1 -100  17          0          0
+AffD 'empower'   0  -1  20  19          0          0
+AffD 'empower'   0  -1  20  18          0          0
+AffD 'empower'   0  -1  15   5          0          0
+AffD 'empower'   0  -1  11   2          0          0
+AffD 'empower'   0  -1  15   4          0          0
+AffD 'empower'   0  -1  15   3          0          0
+AffD 'giant strength'   0  -1  15   1          0          0
+AffD 'divine protection'   0  -1   0   0          0       4096
+AffD 'fire shield'   0  -1   0   0          0          8
+AffD 'protection evil'   0  -1   0   0       8192          0
+AffD 'pass door'   0  -1   0   0    1048576          0
+AffD 'fly'   0  -1   0   0     524288          0
+AffD 'haste'   0  -1   4   2    2097152          0
+AffD 'sanctuary'   0  -1   0   0        128          0
+AffD 'empower'   0  -1   0   0          0          0
 End
 
 #O
@@ -511,8 +512,8 @@ Lev  51
 Cost 5000000
 Cond 100
 Repd 0
-Affect -1 51 -1 -8 17 0 0
 Affect -1 51 -1 4 24 0 0
+Affect -1 51 -1 -8 17 0 0
 End
 
 #O
@@ -1733,8 +1734,8 @@ Cost 29203416
 Cond 100
 Repd 0
 Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 54 -1 3 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe champions armband draga magic provenance~ a Champion's armband of Draga, item level 54.
 Quality: magic; made for a thief.
 Found by Misery on floor 1 of Vaults of the Last Vigil (run 1), 2026-12-02; serial 1796247009001.
@@ -1754,8 +1755,8 @@ Cost 29203416
 Cond 100
 Repd 0
 Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 54 -1 2 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe superior gauntlets fox magic provenance~ Superior gauntlets of the Fox, item level 54.
 Quality: magic; made for a thief.
 Found by Misery on floor 1 of Vaults of the Last Vigil (run 1), 2026-12-02; serial 1796247994000.
@@ -1785,6 +1786,15 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 0
 Spell 1 'heal'
+End
+
+#O
+Vnum 39805
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #END
