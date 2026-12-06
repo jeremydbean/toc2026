@@ -32708,3 +32708,11 @@
 1796591638	cmd	Astarte	52	39800	dungeon.are	standing	100	0	-	who		[52 Dwarf   Hero  ] Astarte the Hero of the Fourth Order // Players found: 1	-	-
 1796591640	cmd	Astarte	52	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796591645	cmd	Astarte	52	40000	dungeon.are	standing	100	28	-	dungeon	start	Found for you: a Grim kite shield of the Oak. // Upgrade: +4% damage per round over a Sound kite shield. // Hollis Vane unlocks the grille.  "The Echoing Deep," he says.	-	+
+1796591650	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autoloot		Autolooting removed.	-	-
+1796591650	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autogold		Autogold removed.	-	-
+1796591651	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 52 (0/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1796591651	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autoloot		Automatic corpse looting set.	-	-
+1796591651	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autogold		Automatic gold looting set.	-	-
+1796591652	cmd	Astarte	52	40009	dungeon.are	standing	100	0	-	north		A narrow crawlway //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1796591654	cmd	Astarte	52	40009	dungeon.are	standing	100	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a champion nasty, old troll! [-89] // Your stab MASSACRES a champion nasty, old troll! [-49] // A champion nasty, old troll dodges your attack.	-	+
+1796591661	cmd	Astarte	52	40009	dungeon.are	fighting	100	0	fight	affect		You are affected by: // Spell: 'sanctuary' for 26 hours. // Spell: 'haste' modifies dexterity by 4 for 26 hours.	-	-
