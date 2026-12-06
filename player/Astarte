@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796600074
+LogO 1796600129
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 688670
+Plyd 688725
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -131,7 +131,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796600074
+LastOut  1796600129
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796591636
@@ -274,8 +274,8 @@ AffD 'fly'  70  -1   0   0     524288          0
 AffD 'haste'  70  -1   4   2    2097152          0
 AffD 'sanctuary'  70  -1   0   0        128          0
 AffD 'empower'  70  -1   0   0          0          0
-AffD 'haste'  41  14   4   2    2097152          0
-AffD 'sanctuary'  43  14   0   0        128          0
+AffD 'haste'  40  13   4   2    2097152          0
+AffD 'sanctuary'  43  13   0   0        128          0
 End
 
 #O
