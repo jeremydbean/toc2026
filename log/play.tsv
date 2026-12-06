@@ -31802,3 +31802,14 @@
 1796520143	cmd	Ravagger	14	40005	dungeon.are	fighting	9	0	fight	look		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.	-	+
 1796520144	cmd	Ravagger	14	40005	dungeon.are	fighting	9	0	fight	scan		the green kobold                   -to the East. // the rock wolf                      -to the South.	-	-
 1796520146	refused	Ravagger	14	40005	dungeon.are	fighting	9	0	fight	(unknown)		Huh?	refusal:unknown-command	-
+1796520148	cmd	Ravagger	14	40006	dungeon.are	fighting	9	0	fight	flee		A cramped side passage //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1796520153	cmd	Ravagger	14	40006	dungeon.are	fighting	6	0	fight	scan		the hobgoblin soldier              -to the East. // the hill giant                     -to the South.	-	-
+1796520157	refused	Ravagger	14	40006	dungeon.are	fighting	6	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796520160	achieved	Ravagger	14	40015	dungeon.are	close-call-flee	10	210	flee
+1796520160	cmd	Ravagger	14	40015	dungeon.are	fighting	3	1	fight	flee	w	A cramped side passage //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.	-	+
+1796520165	cmd	Ravagger	14	40015	dungeon.are	standing	3	0	-	south		The hill giant lunges into your path before you can get away! // You parry the hill giant's attack.	-	-
+1796520166	refused	Ravagger	14	40015	dungeon.are	fighting	3	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796520167	refused	Ravagger	14	40015	dungeon.are	fighting	3	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796520169	cmd	Ravagger	14	40016	dungeon.are	fighting	2	0	fight	flee		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1796520176	cmd	Ravagger	14	40016	dungeon.are	fighting	2	0	fight	eat	ber	You do not have that item.	-	-
+1796520179	cmd	Ravagger	14	40016	dungeon.are	fighting	2	0	fight	inventory		You are carrying: //      Fine gauntlets //      a Plain belt	-	+
