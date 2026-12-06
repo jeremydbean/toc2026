@@ -31116,3 +31116,23 @@
 1796515614	cmd	Ravagger	13	40032	dungeon.are	fighting	25	0	fight	trip		Your trip misses the wraith knight.	-	-
 1796515618	cmd	Ravagger	13	40032	dungeon.are	fighting	25	0	fight	kick		Your kick scratches the wraith knight.	-	-
 1796515621	cmd	Ravagger	13	40032	dungeon.are	fighting	25	0	fight	trip		You trip the wraith knight and the wraith knight goes down! // Your trip scratches the wraith knight.	-	-
+1796515626	coin	Ravagger	13	40032	dungeon.are	+1	loot	autoloot	corpse of the wraith knight	9701326
+1796515626	coin	Ravagger	13	40032	dungeon.are	+26	loot	(violence)	corpse of the wraith knight	9701352
+1796515627	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	kick		You aren't fighting anyone.	-	-
+1796515627	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	trip		But you aren't fighting anyone!	-	-
+1796515627	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	kick		You aren't fighting anyone.	-	-
+1796515627	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	trip		But you aren't fighting anyone!	-	-
+1796515628	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	kick		You aren't fighting anyone.	-	-
+1796515628	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	trip		But you aren't fighting anyone!	-	-
+1796515635	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	;		(withheld)	-	-
+1796515638	cmd	Ravagger	13	40032	dungeon.are	standing	25	0	-	look		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1796515640	cmd	Ravagger	13	40033	dungeon.are	standing	25	0	-	north		A Healing Room //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.  This is a	-	+
+1796515647	cmd	Ravagger	13	40033	dungeon.are	standing	25	0	-	drink	sp	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1796515656	got	Ravagger	13	40033	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796515656	got	Ravagger	13	40033	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796515656	got	Ravagger	13	40033	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796515656	cmd	Ravagger	13	40033	dungeon.are	standing	25	0	-	get	all baske	You get a loaf of hearth bread from a wicker basket. // You get a loaf of hearth bread from a wicker basket. // You get a loaf of hearth bread from a wicker basket.	-	-
+1796515664	cmd	Ravagger	13	40033	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
+1796515667	refused	Ravagger	13	40033	dungeon.are	sleeping	25	0	-	(unknown)		Huh? Did you mean QUIET or QUIT?	refusal:unknown-command	-
+1796515681	laid	-	0	0	-	991	herb	51	a piece of kelp	5960	mid_ruin.are	scatter
+1796515681	laid	-	0	0	-	992	herb	45	a sarsaparilla vine	5942	mid_ruin.are	scatter
