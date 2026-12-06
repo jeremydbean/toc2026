@@ -31754,3 +31754,11 @@
 1796520024	laid	-	0	0	-	1148	herb	41	a sprig of mistletoe	1300	htower.are	scatter
 1796520024	laid	-	0	0	-	1149	herb	53	a huckleberry	1446	htower.are	scatter
 1796520024	laid	-	0	0	-	1150	component	65	a dragon's scale	25021	mountain.are	scatter
+1796520045	cmd	Ravagger	14	40002	dungeon.are	resting	100	0	-	stand		You stand up.	-	-
+1796520046	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	look		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
+1796520047	cmd	Ravagger	14	40003	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1796520049	cmd	Ravagger	14	40004	dungeon.are	standing	100	0	-	east		A muddy stream bank //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1796520051	cmd	Ravagger	14	40004	dungeon.are	standing	100	0	-	scan		an Orc guard                       -to the East. // the goblin                         -to the South. // the goblin                         -to the South.	-	+
+1796520056	cmd	Ravagger	14	40005	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.	-	+
+1796520059	cmd	Ravagger	14	40005	dungeon.are	standing	100	0	-	kick	gu	You aren't fighting anyone.	-	-
+1796520062	cmd	Ravagger	14	40005	dungeon.are	standing	100	0	-	kill	gu	An Orc guard dodges your attack. // Your punch mauls an Orc guard.	-	-
