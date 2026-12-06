@@ -31387,3 +31387,10 @@
 1796517897	cmd	Ravagger	14	40042	dungeon.are	fighting	13	0	fight	trip		Your trip misses a skeleton.	-	-
 1796517901	cmd	Ravagger	14	40042	dungeon.are	fighting	12	0	fight	kick		Your kick scratches a skeleton.	-	-
 1796517904	cmd	Ravagger	14	40042	dungeon.are	fighting	4	0	fight	trip		You trip a skeleton and a skeleton goes down! // Your trip grazes a skeleton.	-	-
+1796517910	refused	Ravagger	14	40042	dungeon.are	incap	-1	0	-	kick		You are hurt far too bad for that.	refusal:position	-
+1796517910	refused	Ravagger	14	40042	dungeon.are	incap	-1	0	-	trip		You are hurt far too bad for that.	refusal:position	-
+1796517910	refused	Ravagger	14	40042	dungeon.are	incap	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1796517912	item	Ravagger	14	40042	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	violence_update
+1796517912	death	Ravagger	14	40042	dungeon.are	mob 39810 a skeleton	killer_lvl=13 last=15 stab hp_before=-3 from=39810 age=0s big=15 stab from=39810 age=0s max_hp=186 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=26 burst_secs=3 cause=(violence)
+1796517912	area	Ravagger	14	4216	dresden.are	dungeon.are	dresden.are	3768	death
+1796517913	census	-	0	0	-	herbs=63/150 components=38/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=27 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=10 secs=900
