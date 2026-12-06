@@ -31073,3 +31073,16 @@
 1796515426	laid	-	0	0	-	978	herb	49	a pomegranate	9937	valhalla.are	scatter
 1796515432	cmd	Ravagger	13	40030	dungeon.are	standing	25	0	-	compare	pen	A) a Cracked pendant [Junk], item level 10 // B) a sub issue cloak, item level 0 (worn) //                        A            B	-	+
 1796515443	cmd	Ravagger	13	40030	dungeon.are	standing	25	0	-	drop	pen	You drop a Cracked pendant.	-	-
+1796515448	cmd	Ravagger	13	40030	dungeon.are	standing	25	0	-	sacrifice		The Gods appreciate your offer and may accept it later.	-	-
+1796515452	coin	Ravagger	13	40030	dungeon.are	+20	loot	sacrifice	-	9701296
+1796515452	cmd	Ravagger	13	40030	dungeon.are	standing	25	0	-	sacrifice	pen	The Gods give you 20 copper coins for your sacrifice.	-	-
+1796515453	cmd	Ravagger	13	40030	dungeon.are	standing	25	0	-	look		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1796515455	cmd	Ravagger	13	40031	dungeon.are	standing	25	0	-	west		A forgotten shrine //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  A shrine of	-	+
+1796515469	cmd	Ravagger	13	40031	dungeon.are	fighting	23	0	fight	kick		Your kick misses a black bat.	-	-
+1796515470	coin	Ravagger	13	40031	dungeon.are	+1	loot	autoloot	corpse of a black bat	9701297
+1796515470	coin	Ravagger	13	40031	dungeon.are	+22	loot	(violence)	corpse of a black bat	9701319
+1796515473	cmd	Ravagger	13	40030	dungeon.are	standing	20	0	-	east		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1796515474	laid	-	0	0	-	982	herb	42	a marjoram plant	8028	mega1.are	scatter
+1796515474	laid	-	0	0	-	983	herb	53	a huckleberry	8021	mega1.are	scatter
+1796515474	laid	-	0	0	-	984	component	87	a vial of grey ooze	29366	voyage.are	scatter
+1796515478	cmd	Ravagger	13	40030	dungeon.are	standing	24	0	-	up		Alas, you cannot go that way.	-	-
