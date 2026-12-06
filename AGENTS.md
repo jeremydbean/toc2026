@@ -9619,3 +9619,9 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - `where corpse` (any word starting `corps`) lists the player's own `ITEM_CORPSE_PC` objects anywhere in the world (owner field, or the name `<Name> corpse` for a WANTED death), naming the dungeon and floor via `dungeon_room_where()` (`act_info.c` `where_corpses`, `dungeon.c`).
 - A player's death inside a run now tells them their corpse stays there, DUNGEON RETURN takes them back, and where the corpse goes when the party moves on (their floor's start) or the run ends (the Warden's Hall) (`dungeon_death`). Help DEATH and WHERE say the same. `tests/test_dungeon_core.py` checks it.
 - `tests/test_changes.py` now matches an entry's last 90 characters (`TAIL`), not 50: two entries ending in the same 50 made one count as the other.
+
+## timesofchaos.com login notice (Dec 6, 2026)
+
+- `web_notice_login` (`src/changes.c`, called in `comm.c` right after `update_alert_login`) shows a small box pointing at the website's accounts, Armory, Play button, board and Help & Bugs. Every character, new ones included, sees it at its first `WEB_NOTICE_TIMES` (3) logins, then never; the count is `pcdata->web_notice`, saved as `WebNotice` (`save.c`). Nothing to clear, no command.
+- HELP WEBSITE (`area/commands.are`) has the details; HELP ACCOUNT points to it and still opens "There are no accounts here in the game" (`tests/test_help_keywords.py` expects that phrase). After adding a help page run `tools/help_audit.py --write-keywords`.
+- Live test: `tests/test_web_notice.py`.

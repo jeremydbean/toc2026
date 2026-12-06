@@ -515,6 +515,37 @@ void update_alert_login( CHAR_DATA *ch, bool new_character )
 }
 
 /*
+ * The website notice (owner, Dec 6, 2026): a small box at login pointing
+ * players at timesofchaos.com's accounts, Armory, Play button, board and
+ * Help & Bugs. Every character is shown it -- new ones too, since the
+ * website is for them as much -- at its first WEB_NOTICE_TIMES logins
+ * from now, and never after; nothing to clear. HELP WEBSITE has the rest.
+ */
+#define WEB_NOTICE_TIMES    3
+
+void web_notice_login( CHAR_DATA *ch )
+{
+    TEXT_BOX *box;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL
+    ||   ch->pcdata->web_notice >= WEB_NOTICE_TIMES )
+        return;
+    if ( ( box = tbox_new( ) ) == NULL )
+        return;
+    ch->pcdata->web_notice++;
+    tbox_rule( box );
+    tbox_text( box, "{0FNEW:{00 make an account at {0Ftimesofchaos.com{00" );
+    tbox_text( box, "Link your characters to see each one's Armory: gear," );
+    tbox_text( box, "stats, achievements and upgrades for your level." );
+    tbox_text( box, "Press Play to go straight in from your browser." );
+    tbox_text( box, "Plus a message board, and Help & Bugs with replies." );
+    tbox_text( box, "{0FHELP WEBSITE{00 for more." );
+    tbox_rule( box );
+    send_to_char( "\n\r", ch );
+    tbox_send( box, ch );
+}
+
+/*
  * UPDATE         the page (HELP UPDATE).
  * UPDATE CLEAR   no more login alert for this update; UPDATE OK the same.
  */

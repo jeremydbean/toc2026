@@ -2814,6 +2814,9 @@ struct  pc_data
     /* The big update whose login alert this character cleared (UPDATE
        CLEAR; changes.c, BIG_UPDATE_ID). Saved as UpdateSeen, case 'U'. */
     char   update_seen[BIG_UPDATE_ID_SIZE];
+    /* Logins that have shown the timesofchaos.com notice (changes.c,
+       WEB_NOTICE_TIMES). Saved as WebNotice, case 'W'. */
+    sh_int web_notice;
     /* Not saved: a tell scrollback for the length of the session. */
     char * tell_history [TELL_HISTORY_LINES];
     time_t              tell_history_when [TELL_HISTORY_LINES];
@@ -5233,6 +5236,7 @@ void    jail_term_text   ( const CHAR_DATA *ch, char *buf, size_t size );
 void    walkto_load      ( void );
 void    changes_load     ( void );
 void    update_alert_login( CHAR_DATA *ch, bool new_character );
+void    web_notice_login    ( CHAR_DATA *ch );
 const char *big_update_id( void );
 void    bug_replies_post ( void );   /* bugreply.c: notes answering reports */
 bool    bug_reply_now ( CHAR_DATA *staff, const char *given_id, const char *player,

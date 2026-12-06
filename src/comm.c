@@ -4965,6 +4965,9 @@ case CON_DEFAULT_CHOICE:
 	    /* The big update's alert, each login until UPDATE CLEAR; a
 	       new character is only marked (changes.c). */
 	    update_alert_login( ch, is_new_character );
+	    /* timesofchaos.com: a small box at a character's first three
+	       logins from Dec 6, 2026, then never (changes.c). */
+	    web_notice_login( ch );
 	    /* The immortal full kit: every skill and spell at 100% from
 	       level 66, by level (handler.c), and put back below it; a file
 	       from before its snapshots gets one (abilities.c). */
