@@ -31674,3 +31674,13 @@
 1796519701	cmd	Ravagger	14	40000	dungeon.are	standing	100	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  A crude fire pit // holds ashes that are not quite cold.  The way you came in is a slope of	-	+
 1796519702	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	east		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
 1796519703	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	east		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
+1796519706	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1796519708	refused	Ravagger	14	40002	dungeon.are	sleeping	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796519710	state	Ravagger	14	40002	dungeon.are	lvl=14 hp=186/186 mana=544/544 mv=175/178 align=96 exp=30361 coin=9701711 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796519710	cmd	Ravagger	14	40002	dungeon.are	sleeping	100	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    8 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796519713	census	-	0	0	-	herbs=85/150 components=50/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=18 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=1 secs=900
+1796519714	cmd	Ravagger	14	40002	dungeon.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
+1796519715	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a tattered dungeon map // ( 4) a loaf of hearth bread	-	+
+1796519719	laid	-	0	0	-	1136	herb	49	a pomegranate	3583	midennir.are	scatter
+1796519719	laid	-	0	0	-	1137	component	72	a minotaur's ear	29010	korzath1.are	scatter
+1796519722	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	eat	bre	You eat a loaf of hearth bread. // You are full.	-	-
