@@ -31304,3 +31304,15 @@
 1796517559	cmd	Ravagger	13	40039	dungeon.are	standing	86	0	-	look		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
 1796517560	cmd	Ravagger	13	40039	dungeon.are	standing	86	0	-	look		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
 1796517562	cmd	Ravagger	13	40040	dungeon.are	standing	86	0	-	east		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1796517564	cmd	Ravagger	13	40040	dungeon.are	standing	86	0	-	kill	ba	Your punch injures the green bat. // Your punch misses the green bat.	-	-
+1796517570	cmd	Ravagger	13	40040	dungeon.are	fighting	86	0	fight	kick		Your kick misses the green bat.	-	-
+1796517572	cmd	Ravagger	13	40040	dungeon.are	fighting	86	0	fight	trip		You trip the green bat and the green bat goes down! // Your trip scratches the green bat.	-	-
+1796517578	cmd	Ravagger	13	40040	dungeon.are	fighting	77	0	fight	kick		Your kick misses the green bat.	-	-
+1796517581	cmd	Ravagger	13	40040	dungeon.are	fighting	71	0	fight	trip		Your trip misses the green bat.	-	-
+1796517581	got	Ravagger	13	40040	dungeon.are	39825	Fine leggings	armor	13	66352	autoloot	corpse of the green bat
+1796517581	coin	Ravagger	13	40040	dungeon.are	+1	loot	autoloot	corpse of the green bat	9701523
+1796517581	coin	Ravagger	13	40040	dungeon.are	+24	loot	(violence)	corpse of the green bat	9701547
+1796517585	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	kick		You aren't fighting anyone.	-	-
+1796517585	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
+1796517587	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	compare	leg	A) Fine leggings [Common], item level 13 // B) a pair of sub issue leggings, item level 0 (worn) //                        A            B	-	+
+1796517602	cmd	Ravagger	13	40040	dungeon.are	standing	71	0	-	wear	leg	You stop using a pair of sub issue leggings. // You wear Fine leggings on your legs.	-	-
