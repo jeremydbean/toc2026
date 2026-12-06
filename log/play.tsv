@@ -31621,3 +31621,13 @@
 1796519313	cmd	Ravagger	14	39801	dungeon.are	standing	100	0	-	look		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
 1796519314	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796519325	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	help	dun	HYRULE DUNGEONS // Hyrule lies inside the arcade cabinet in the Games Room on the university // campus: ENTER CABINET.  RECALL works on its open land, not in the nine	-	+
+1796519355	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796519358	area	Ravagger	14	4649	dresden.are	dungeon.are	dresden.are	123	west
+1796519358	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796519360	area	Ravagger	14	2419	dummy.are	dresden.are	dummy.are	2	south
+1796519360	cmd	Ravagger	14	2419	dummy.are	standing	100	0	-	south		The Training Yard //   A square of hard-packed earth beneath the great oak, south of the // entrance to the Hall of Heroes, walled on every side and with room in it	-	+
+1796519361	area	Ravagger	14	4649	dresden.are	dummy.are	dresden.are	1	north
+1796519361	cmd	Ravagger	14	4649	dresden.are	standing	100	0	-	north		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796519363	laid	-	0	0	-	1119	component	58	some pixie dust	29252	korzath2.are	scatter
+1796519364	area	Ravagger	14	39800	dungeon.are	dresden.are	dungeon.are	3	east
+1796519364	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
