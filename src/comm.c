@@ -6042,7 +6042,7 @@ static void run_web_command( char *argument, const char *label, int rank, const 
     memset( &capture, 0, sizeof(capture) );
     capture.descriptor = -1;
     capture.connected  = CON_PLAYING;
-    capture.character  = ch;
+    SET_CHAR_REF( (&capture), character, ch );
     capture.outbuf     = capture_out;
     capture.outsize    = (int)sizeof(capture_out);
     web_capture_buf    = web_capture_store;
@@ -6051,7 +6051,7 @@ static void run_web_command( char *argument, const char *label, int rank, const 
     web_capture_full   = FALSE;
     web_capture_desc   = &capture;
 
-    ch->desc          = &capture;
+    SET_DESC_REF( ch, desc, &capture );
     web_actor         = ch;
     web_actor_creator = rank >= LEVEL_CREATOR;
 
@@ -6081,7 +6081,7 @@ static void run_web_command( char *argument, const char *label, int rank, const 
     if (character_is_listed(ch))
     {
         if ( ch->desc == &capture )
-            ch->desc = NULL;
+            SET_DESC_REF( ch, desc, NULL );
         extract_char(ch, TRUE);
     }
 }
