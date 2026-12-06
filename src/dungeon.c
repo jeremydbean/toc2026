@@ -2820,6 +2820,15 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
             dungeon_map_item_strip_char( victim );  /* phase 3a: it never leaves */
             snprintf( fields, sizeof(fields), "member=%d floor=%d", m->serial, run->current + 1 );
             dungeon_log_event( run->id, "death", fields );
+            /* Owner, Dec 6, 2026: a player died twice on his first night
+               in the dungeons and spent a quarter of an hour looking for
+               his corpse, then started a new run, not knowing DUNGEON
+               RETURN would have taken him back. Say both as it happens. */
+            send_to_char( "Your corpse stays here with what you carried.  DUNGEON RETURN takes\n\r"
+                          "you back down to your party while the run lasts.  If the party moves\n\r"
+                          "on, your corpse is carried down to their floor; when the run ends, out\n\r"
+                          "to the Dungeon Warden's Hall.  WHERE CORPSE tells you where it lies.\n\r",
+                          victim );
         }
         return;
     }
@@ -3138,6 +3147,21 @@ const char *dungeon_where_text( CHAR_DATA *viewer, CHAR_DATA *victim )
     if ( ( run = dungeon_run_at( victim->in_room, &f, NULL ) ) == NULL
     ||   ( viewer != NULL && dungeon_run_at( viewer->in_room, NULL, NULL ) == run ) )
         return victim->in_room->name;
+    snprintf( buf, sizeof(buf), "in a dungeon (%.60s%s, floor %d)", run->name,
+              run->hard ? ", Hard" : "", dungeon_floor_number( run, f ) );
+    return buf;
+}
+
+/* WHERE CORPSE: "in a dungeon (Name, floor N)" for a room on a run's
+   floor, NULL anywhere else (act_info.c). */
+const char *dungeon_room_where( const ROOM_INDEX_DATA *room )
+{
+    static char buf[160];
+    DUNGEON_RUN *run;
+    int f;
+
+    if ( room == NULL || ( run = dungeon_run_at( room, &f, NULL ) ) == NULL )
+        return NULL;
     snprintf( buf, sizeof(buf), "in a dungeon (%.60s%s, floor %d)", run->name,
               run->hard ? ", Hard" : "", dungeon_floor_number( run, f ) );
     return buf;

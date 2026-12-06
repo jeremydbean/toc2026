@@ -3170,6 +3170,53 @@ void do_credits( CHAR_DATA *ch, char *argument )
     return;
 }
 
+/* WHERE CORPSE: where each of your corpses lies (owner, Dec 6, 2026,
+   after a player tried WHERE CORPSE five times on his first night in the
+   dungeons and only the Oracle could tell him). */
+static void where_corpses( CHAR_DATA *ch )
+{
+    char buf[MAX_STRING_LENGTH];
+    char mine[MAX_INPUT_LENGTH];
+    OBJ_DATA *obj;
+    LIST_ITERATOR iter;
+    int found = 0;
+
+    if ( IS_NPC(ch) )
+    {
+        send_to_char( "You leave no corpse to look for.\n\r", ch );
+        return;
+    }
+    snprintf( mine, sizeof(mine), "%s corpse", ch->name );
+    FOR_EACH_OBJECT( iter, obj )
+    {
+        OBJ_DATA *top = obj;
+        const char *dungeon;
+
+        if ( obj->item_type != ITEM_CORPSE_PC )
+            continue;
+        if ( !( ( obj->owner != NULL && !str_cmp( obj->owner, ch->name ) )
+             || ( obj->name != NULL && !str_cmp( obj->name, mine ) ) ) )
+            continue;
+        while ( top->in_obj != NULL )
+            top = top->in_obj;
+        if ( top->carried_by != NULL )
+            snprintf( buf, sizeof(buf), "Your corpse is carried by %s.\n\r",
+                      PERS( top->carried_by, ch ) );
+        else if ( top->in_room != NULL )
+        {
+            dungeon = dungeon_room_where( top->in_room );
+            snprintf( buf, sizeof(buf), "Your corpse lies in %s%s%s.\n\r", top->in_room->name,
+                      dungeon != NULL ? ", " : "", dungeon != NULL ? dungeon : "" );
+        }
+        else
+            continue;
+        send_to_char( buf, ch );
+        found++;
+    }
+    if ( found == 0 )
+        send_to_char( "You have no corpse lying anywhere.\n\r", ch );
+}
+
 void do_where( CHAR_DATA *ch, char *argument )
 {
     char buf[MAX_STRING_LENGTH];
@@ -3180,6 +3227,13 @@ void do_where( CHAR_DATA *ch, char *argument )
     LIST_ITERATOR iter;
 
     one_argument( argument, arg );
+
+    /* "where corpse", "where corpses", "where corpse?" */
+    if ( arg[0] != '\0' && !str_prefix( "corps", arg ) )
+    {
+        where_corpses( ch );
+        return;
+    }
 
     if ( arg[0] == '\0' )
     {

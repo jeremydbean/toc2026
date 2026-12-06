@@ -9613,3 +9613,9 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - `STAFF_PERMISSIONS` in `webadmin/server.py` maps each page/action to a rank; `require_rank(n)` gates routes; `/api/auth/me` returns `staff_rank` and `permissions`. Keep the ranks equal to the matching `src/interp.c` command levels -- `tests/test_web_staff_ranks.py` enforces it. The page hides views by `VIEW_PERMISSION` / `data-perm` (`webadmin/static/app.js`).
 - Web commands run as a stand-in at the sender's rank: queue line `command_as|<id>|<label>|<rank>|<cmd>` (rank 60..72), `comm.c` `run_web_command`. `web_actor` makes `is_staff` true and, at 72, `is_creator`; `web_command_refuses` blocks switch/snoop/return/quit/delete/password/remort. Output is captured from `write_to_buffer` into a static 60 KB buffer (not `alloc_mem`: its largest block is under 32 KB) and written to `area/webcmd/<id>.txt`, which deploy and state sync exclude. Live test: `tests/test_web_command_live.py`.
 - `WEB_ADMIN_TOKEN` (header) and the loopback unlock still act at creator rank, for scripts and local work.
+
+## WHERE CORPSE and the dungeon death message (Dec 6, 2026)
+
+- `where corpse` (any word starting `corps`) lists the player's own `ITEM_CORPSE_PC` objects anywhere in the world (owner field, or the name `<Name> corpse` for a WANTED death), naming the dungeon and floor via `dungeon_room_where()` (`act_info.c` `where_corpses`, `dungeon.c`).
+- A player's death inside a run now tells them their corpse stays there, DUNGEON RETURN takes them back, and where the corpse goes when the party moves on (their floor's start) or the run ends (the Warden's Hall) (`dungeon_death`). Help DEATH and WHERE say the same. `tests/test_dungeon_core.py` checks it.
+- `tests/test_changes.py` now matches an entry's last 90 characters (`TAIL`), not 50: two entries ending in the same 50 made one count as the other.

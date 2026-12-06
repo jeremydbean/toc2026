@@ -138,13 +138,19 @@ def headline(entry_id: str, staff: bool = False) -> str:
     return cut.rstrip() + "..."
 
 
+# How much of an entry's end must be on screen to count it shown. 50 was
+# not enough: "boss" and "ward" (Dec 6, 2026) end in the same 50
+# characters, so one shown counted the other.
+TAIL = 90
+
+
 def ids_in_full(text: str) -> set[str]:
     """The entries shown in full: their last line is there."""
     flat = " ".join(text.split())
     found = set()
     for entry_id, _date, _first in ENTRIES:
         body = entry_text(entry_id)
-        if len(body) > 120 and body[-50:] in flat:
+        if len(body) > 120 and body[-TAIL:] in flat:
             found.add(entry_id)
     return found
 
@@ -157,7 +163,7 @@ NEWEST = {entry_id for entry_id, _date, _first in ENTRIES[:10]
 
 def ids_headlined(text: str) -> set[str]:
     return {entry_id for entry_id, _date, _first in ENTRIES
-            if headline(entry_id) in text and entry_text(entry_id)[-50:] not in " ".join(text.split())}
+            if headline(entry_id) in text and entry_text(entry_id)[-TAIL:] not in " ".join(text.split())}
 
 
 class HeadlineTests(unittest.TestCase):
@@ -322,7 +328,7 @@ class LiveTests(unittest.TestCase):
                 said += mortal.command("changes", settle=3.0)
                 for entry_id, _date, _first in STAFF:
                     self.assertNotIn(headline(entry_id, staff=True), said)
-                    self.assertNotIn(entry_text(entry_id)[-50:], " ".join(said.split()))
+                    self.assertNotIn(entry_text(entry_id)[-TAIL:], " ".join(said.split()))
                 self.assertNotIn("(staff", said)
                 self.assertIn(headline(ENTRIES[0][0]), said)
                 seen = re.sub(r"\x1b\[[0-9;]*m", "", imm.command("changes all", settle=3.0))

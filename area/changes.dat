@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261206wherecorpse 2026-12-06
+WHERE CORPSE tells you where your corpse lies, anywhere in the world.
+Dying in a dungeon now says where your corpse will be and that DUNGEON
+RETURN takes you back down to your party.
+
 @ 20261206webstaff 2026-12-06 staff
 Staff use the website through their own account now, with no admin token.
 Sign in, confirm your email and link your immortal: the website gives you

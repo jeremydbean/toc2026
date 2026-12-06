@@ -1174,7 +1174,11 @@ See also: DAMAGENUMBERS, CONSIDER, WIMPY
 When you die you wake in the Death Room, just above the Temple altar,
 resting, with your spells gone.  Your corpse stays where you fell with
 everything you carried; your coin stays with you.  Go back and GET ALL
-CORPSE.
+CORPSE.  WHERE CORPSE tells you where it lies.
+
+In a dungeon, DUNGEON RETURN takes you back down to your party while the
+run lasts.  If the party moves on, your corpse is carried down to their
+floor; when the run ends, out to the Dungeon Warden's Hall.
 
   - A death to a monster or to your own doing costs a sixteenth of the
     experience you have earned into your level (a FATALITY, half).  A

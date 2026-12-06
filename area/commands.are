@@ -4454,10 +4454,12 @@ See also: HIDE, SNEAK, STEALTH, SHADOWMELD
 0 WHERE~
 Syntax: where
         where <character>
+        where corpse
 
 WHERE alone lists the players you can see in your area, and where each
 is.  WHERE <name> finds one character with that name in your area,
-creatures included.
+creatures included.  WHERE CORPSE tells you where each of your corpses
+lies, anywhere in the world -- in a dungeon, which one and which floor.
 
 See also: WHO, SCAN, AREAS
 ~

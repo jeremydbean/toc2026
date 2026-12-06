@@ -70,6 +70,7 @@ int   dungeon_saved_room     ( CHAR_DATA *ch, int vnum );   /* save.c */
 int   dungeon_loaded_room    ( int vnum );                  /* save.c */
 ROOM_INDEX_DATA *dungeon_corpse_room ( int vnum );          /* corpses.c */
 const char *dungeon_where_text ( CHAR_DATA *viewer, CHAR_DATA *victim );
+const char *dungeon_room_where ( const ROOM_INDEX_DATA *room );
 bool  dungeon_where_hidden   ( CHAR_DATA *viewer, CHAR_DATA *victim );
 
 /* Rules the rest of the game asks. */

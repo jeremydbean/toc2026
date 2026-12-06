@@ -476,6 +476,12 @@ class RunTests(unittest.TestCase):
                 staff.sync(f"goto {f1['stairs']}")
                 staff.sync("slay zdgrmort")
                 self.assertFalse(LO <= room_of(staff, "Zdgrmort") <= HI)
+                # The death says where the corpse is and how to get back,
+                # and WHERE CORPSE finds it (owner, Dec 6, 2026).
+                mort.expect("WHERE CORPSE tells you where it lies")
+                self.assertIn("DUNGEON RETURN takes", mort.transcript)
+                self.assertRegex(mort.sync("where corpse"),
+                                 r"Your corpse lies in .*, in a dungeon \(.*floor 1\)\.")
                 staff.sync(f"goto {HALL}")
                 # Nobody is on floor 1 now: a tick clears it away, and the
                 # corpse is carried down to floor 2's start.
@@ -483,6 +489,7 @@ class RunTests(unittest.TestCase):
                 self.assertIn("freed", stat(staff, run))
                 staff.sync(f"goto {f2['entry']}")
                 self.assertIn("corpse of Zdgrmort", staff.sync("look"))
+                self.assertRegex(mort.sync("where corpses"), r"in a dungeon \(.*floor 2\)")
                 staff.sync(f"goto {HALL}")
                 mort.sync("stand")
                 mort.must("dungeon return", "back down")
@@ -494,6 +501,9 @@ class RunTests(unittest.TestCase):
                 self.assertEqual(room_of(staff, "Zdgrmort"), HALL)
                 self.assertEqual(room_of(staff, "Zdgrpal"), HALL)
                 self.assertIn("corpse of Zdgrmort", staff.sync("look"))
+                self.assertIn("Your corpse lies in The Dungeon Warden's Hall.",
+                              mort.sync("where corpse"))
+                self.assertIn("You have no corpse lying anywhere.", staff.sync("where corpse"))
                 ends = [row for row in log_rows(mud, "end") if "\trun=%s\t" % run in row]
                 self.assertEqual(len(ends), 1, log_rows(mud, "end"))
                 self.assertIn("reason=close", ends[0])
