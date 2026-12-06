@@ -32275,3 +32275,21 @@
 1796580962	cmd	Astarte	51	40002	dungeon.are	standing	93	0	-	south		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.	-	+
 1796580964	cmd	Astarte	51	40002	dungeon.are	standing	93	0	-	bs	sa	Your backstab === OBLITERATES === a lacedon! [-127] // Your backstab <<< ERADICATES >>> a lacedon! [-163] // Your backstab <<< ERADICATES >>> a lacedon! [-196]	-	-
 1796581009	laid	-	0	0	-	878	component	63	a phoenix feather	29359	voyage.are	scatter
+1796581024	coin	Astarte	51	40002	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1246626904
+1796581038	cmd	Astarte	51	40002	dungeon.are	standing	92	0	-	look		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.	-	+
+1796581040	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	south		A Healing Room //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.  This	-	+
+1796581043	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	drink	spr	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1796581050	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	get	bread	You can't take that.	-	-
+1796581052	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	eat	bread	You do not have that item.	-	-
+1796581056	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	look	in bask	A wicker basket contains: // ( 3) a loaf of hearth bread	-	-
+1796581061	got	Astarte	51	40003	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796581061	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	get	bread bas	You get a loaf of hearth bread from a wicker basket.	-	-
+1796581063	got	Astarte	51	40003	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796581063	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	get	bread bas	You get a loaf of hearth bread from a wicker basket.	-	-
+1796581064	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	eat	bre	You eat a loaf of hearth bread.	-	-
+1796581065	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	eat	bre	You eat a loaf of hearth bread.	-	-
+1796581069	got	Astarte	51	40003	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1796581069	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	get	bread bas	You get a loaf of hearth bread from a wicker basket.	-	-
+1796581071	cmd	Astarte	51	40003	dungeon.are	standing	92	0	-	eat	brea	You eat a loaf of hearth bread.	-	-
+1796581072	cmd	Astarte	51	40004	dungeon.are	standing	92	0	-	south		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.  Old pressure	-	+
+1796581074	cmd	Astarte	51	40004	dungeon.are	standing	92	0	-	bs	so	Your backstab <<< ERADICATES >>> the lost soul! [-197] // Your backstab does UNSPEAKABLE things to the lost soul! [-294] // Your backstab grazes the lost soul. [-6]	-	-
