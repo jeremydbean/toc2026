@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796597135
+LogO 1796597178
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 685750
+Plyd 685793
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -59,7 +59,7 @@ Scro 22
 Room 39800
 Dungeon 13 1796592845 20793 210 0
 DRenown 54 54 0 20793 16 0 1 0 0 20793 2970 2 1 6 4 2 30 30 4 1 0 1 20 6 -
-HMV  1835 2047 542 542 916 916
+HMV  1851 2047 542 542 916 916
 NewGold 73
 NewPlat 1635
 NewCopp 36
@@ -121,7 +121,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796597135
+LastOut  1796597178
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796582905
@@ -242,8 +242,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  52   6   0   0        128          0
-AffD 'haste'  51   6   4   2    2097152          0
+AffD 'sanctuary'  52   5   0   0        128          0
+AffD 'haste'  50   5   4   2    2097152          0
 End
 
 #O
@@ -685,28 +685,6 @@ Repd 0
 End
 
 #O
-Vnum 10004
-Nest 0
-ExtF 2100545
-Wear -1
-Lev  50
-Cost 30000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29215
-Nest 0
-Wear -1
-Lev  51
-Cost 50000000
-Cond 100
-Repd 0
-Affect -1 51 -1 -11 13 0 0
-End
-
-#O
 Vnum 3609
 Nest 0
 ExtF 21
@@ -726,17 +704,6 @@ Lev  43
 Cost 9500000
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 725
-Nest 0
-Wear -1
-Lev  46
-Cost 9500000
-Cond 100
-Repd 0
-Affect -1 46 -1 1 23 0 0
 End
 
 #O
@@ -773,18 +740,6 @@ Affect -1 30 -1 -4 21 0 0
 End
 
 #O
-Vnum 10006
-Nest 0
-ExtF 2100544
-Wear -1
-Lev  49
-Cost 40000000
-Cond 100
-Repd 0
-Affect -1 49 -1 -1 3 0 0
-End
-
-#O
 Vnum 16046
 Nest 0
 Wear -1
@@ -881,28 +836,6 @@ Cost 110000
 Cond 100
 Repd 0
 Spell 3 'refresh'
-End
-
-#O
-Vnum 28128
-Nest 0
-Wear -1
-Lev  45
-Cost 2450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 10004
-Nest 0
-ExtF 2100545
-Wear -1
-Lev  50
-Cost 30000000
-Cond 100
-Repd 0
-Affect -1 50 -1 -4 4 0 0
 End
 
 #O
@@ -910,26 +843,6 @@ Vnum 7649
 Nest 0
 Wear -1
 Lev  45
-Cost 9500000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 5720
-Nest 0
-Wear -1
-Lev  50
-Cost 90000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 725
-Nest 0
-Wear -1
-Lev  46
 Cost 9500000
 Cond 100
 Repd 0
@@ -1123,18 +1036,6 @@ Cond 96
 Repd 0
 Val  12 12 12 1 0
 Affect -1 50 -1 1 5 0 0
-End
-
-#O
-Vnum 10001
-Nest 0
-ExtF 2100544
-Wear -1
-Lev  50
-Cost 40000000
-Cond 100
-Repd 0
-Affect -1 50 -1 4 20 0 0
 End
 
 #O
