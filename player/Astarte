@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796592120
+LogO 1796592175
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,20 +49,20 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 680735
+Plyd 680790
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 102 95 52
-MeleeRatio 1541 95
+SkillDamage 92 96 52
+MeleeRatio 1556 96
 Scro 22
 Room 39800
 Dungeon 13 1796592845 20793 60 0
 DRenown 42 42 0 20793 4 0 1 0 0 20793 2970 2 1 6 1 2 30 30 4 1 0 1 20 3 -
-HMV  1970 2080 592 592 916 916
+HMV  2057 2080 592 592 916 916
 NewGold 62
 NewPlat 1206
-NewCopp 250
+NewCopp 252
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -71,7 +71,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 128
+AchKills 129
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796592120
+LastOut  1796592175
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796582905
@@ -134,7 +134,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 250
 QuestStrk 2
-Exp  128755
+Exp  128902
 Act  132312
 AfBy 2097792
 Comm 24576
@@ -242,8 +242,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  36  17   0   0        128          0
-AffD 'haste'  34  17   4   2    2097152          0
+AffD 'sanctuary'  36  16   0   0        128          0
+AffD 'haste'  34  16   4   2    2097152          0
 End
 
 #O
@@ -1518,6 +1518,25 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 0
 Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound coif common~
+ShD  a Sound coif~
+Desc A Sound coif lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound coif common provenance~ a Sound coif, item level 52.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of The Echoing Deep (run 13), 2026-12-06; serial 1796592161000.
+~
 End
 
 #END
