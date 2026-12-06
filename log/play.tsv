@@ -31237,3 +31237,11 @@
 1796517210	laid	-	0	0	-	1038	herb	41	a sprig of mistletoe	17713	landoz.are	scatter
 1796517258	laid	-	0	0	-	1039	herb	50	a head of cabbage	2113	hood.are	scatter
 1796517258	laid	-	0	0	-	1040	component	83	a vial of thessalhydra venom	2208	draconia.are	scatter
+1796517270	cmd	Ravagger	13	40033	dungeon.are	sleeping	100	0	-	sleep		You are already sleeping.	-	-
+1796517277	cmd	Ravagger	13	40033	dungeon.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
+1796517283	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	drink	sp	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1796517286	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	fill	sk	Your container is full.	-	-
+1796517292	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	eat	bre	You eat a loaf of hearth bread. // You are full.	-	-
+1796517294	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	look		A Healing Room //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.  This is a	-	+
+1796517295	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 4) a loaf of hearth bread //      [Magic] a ring	-	+
+1796517301	cmd	Ravagger	13	40033	dungeon.are	standing	100	0	-	wear	ring	You stop using a Fine band. // You wear a ring on your left finger.	-	-
