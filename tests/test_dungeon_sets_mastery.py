@@ -213,7 +213,7 @@ class SourceTests(unittest.TestCase):
         area = (ROOT / "area" / "dungeon.are").read_text(encoding="latin-1")
         self.assertIn("\n0 SETS 'ITEM SETS' 'SET PIECES' 'DUNGEON SETS'~\n", area)
         self.assertIn("\n0 MASTERY 'DUNGEON MASTERY' 'THEME MASTERY'~\n", area)
-        dungeon_help = area[area.index("0 DUNGEON~"):area.index("\n~\n", area.index("0 DUNGEON~"))]
+        dungeon_help = area[area.index("0 DUNGEON DUNGEONS~"):area.index("\n~\n", area.index("0 DUNGEON DUNGEONS~"))]
         self.assertIn("HELP SETS", dungeon_help)
         self.assertIn("HELP MASTERY", dungeon_help)
         skills = (ROOT / "area" / "skills.are").read_text(encoding="latin-1")

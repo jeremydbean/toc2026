@@ -249,7 +249,7 @@ class SourceTests(unittest.TestCase):
 
     def test_help_and_guide_say_so(self) -> None:
         area = (ROOT / "area" / "dungeon.are").read_text(encoding="latin-1")
-        public = area.split("0 DUNGEON~", 1)[1].split("\n~\n", 1)[0]
+        public = area.split("0 DUNGEON DUNGEONS~", 1)[1].split("\n~\n", 1)[0]
         for words in ("six shapes", "SEARCH", "faint", "detect hidden", "vault level",
                       "tattered map") + tuple(MODS.values()):
             self.assertIn(words, public)

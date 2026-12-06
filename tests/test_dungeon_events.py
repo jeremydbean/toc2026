@@ -216,7 +216,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn("#SHOPS\n39870 0 0 0 0 0 100 0 0 23", are)
         helps = are[:are.index("#MOBILES")]
         self.assertIn("0 'DUNGEON EVENTS'", helps)
-        self.assertIn("DUNGEON EVENTS", helps[helps.index("0 DUNGEON~"):helps.index("0 'DUNGEON EVENTS'")])
+        self.assertIn("DUNGEON EVENTS", helps[helps.index("0 DUNGEON DUNGEONS~"):helps.index("0 'DUNGEON EVENTS'")])
         self.assertIn("dungeon events", helps[helps.index("'DUNGEON STAFF'"):])
         # The three chests look alike: the mimic and the curse are a surprise.
         chests = [objs[objs.index("#%d\n" % v):objs.index("#%d\n" % (v + 1))] for v in (39870, 39871, 39872)]

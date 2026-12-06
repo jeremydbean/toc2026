@@ -390,7 +390,7 @@ class MapItemSourceTests(unittest.TestCase):
         self.assertIn("dungeon_map_item_is( obj )", src("dungeon_loot.c"))
         look = src("hyrule.c").split("bool hyrule_look_tool(", 1)[1].split("\n}\n", 1)[0]
         self.assertIn("dungeon_map_item_look( ch, argument )", look)
-        help_text = are.split("0 DUNGEON~", 1)[1].split("\n~\n", 1)[0]
+        help_text = are.split("0 DUNGEON DUNGEONS~", 1)[1].split("\n~\n", 1)[0]
         self.assertIn("tattered dungeon map", help_text)
 
 
