@@ -18,6 +18,7 @@ import ctypes
 import ctypes.util
 import hashlib
 import hmac
+import secrets
 import threading
 from pathlib import Path
 from typing import Optional
@@ -173,6 +174,24 @@ def read_pass_hash(player_file: Path) -> Optional[str]:
                 value = value[:-1]
             return value or None
     return None
+
+
+def make_sha512_hash(password: str) -> str:
+    """Create a fresh SHA-512 crypt hash matching src/password.c's password_hash().
+
+    Salt is 16 random itoa64 chars and never starts with '.' (which marks legacy
+    moved DES hashes in src/password.c).
+    """
+    if not password or "\x00" in password or "~" in password:
+        raise ValueError("Invalid password characters")
+    first_pool = _ITOA64[2:]  # '0'..'z', never '.' or '/'
+    salt = secrets.choice(first_pool) + "".join(
+        secrets.choice(_ITOA64) for _ in range(SHA_SALT_MAX - 1)
+    )
+    hashed = sha512_crypt(password.encode("latin-1"), f"$6${salt}")
+    if not hashed or "~" in hashed:
+        raise RuntimeError("SHA-512 crypt hash generation failed")
+    return hashed
 
 
 def pass_fingerprint(stored_hash: Optional[str]) -> str:

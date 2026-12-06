@@ -5901,7 +5901,7 @@ bool web_command_refuses( const CHAR_DATA *ch, DO_FUN *fun )
         || fun == do_remort;
 }
 
-static bool web_result_id_ok( const char *id )
+bool web_result_id_ok( const char *id )
 {
     size_t i, n;
 
@@ -5916,7 +5916,7 @@ static bool web_result_id_ok( const char *id )
     return TRUE;
 }
 
-static void web_result_write( const char *id, const char *text )
+void web_result_write( const char *id, const char *text )
 {
     char path[256], tmp[272];
     FILE *fp;
@@ -5932,6 +5932,28 @@ static void web_result_write( const char *id, const char *text )
     fputs( text != NULL ? text : "", fp );
     if ( fclose( fp ) != 0 || rename( tmp, path ) != 0 )
         unlink( tmp );
+}
+
+bool web_name_held_elsewhere( const char *name )
+{
+    return name_held_elsewhere( NULL, name );
+}
+
+bool web_host_banned_newbies( const char *host )
+{
+    DESCRIPTOR_DATA fake;
+
+    if ( host == NULL || host[0] == '\0' )
+        return FALSE;
+    memset( &fake, 0, sizeof(fake) );
+    net_addr_parse( host, &fake.addr );
+    fake.host = str_dup( host );
+    fake.host_resolved = TRUE;
+    {
+        bool banned = check_ban( &fake, BAN_NEWBIES );
+        free_string( fake.host );
+        return banned;
+    }
 }
 
 /* Is this pointer still a character in the world? */
@@ -6135,6 +6157,19 @@ static void process_web_admin_action(char *line)
                      id, who, why);
             log_string(said);
         }
+    }
+    else if (!strcmp(cmd, "web_create"))
+    {
+        /* web_create|<result id>|<hex payload> */
+        char *id = strtok(NULL, "|");
+        char *hex_payload = strtok(NULL, "|");
+
+        if (id == NULL || hex_payload == NULL || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid web_create id or payload.", 0);
+            return;
+        }
+        web_action_create(id, hex_payload);
     }
     else if (!strcmp(cmd, "backup"))
     {

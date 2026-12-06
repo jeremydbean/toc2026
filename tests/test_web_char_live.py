@@ -1,17 +1,44 @@
 """Tests for shared character creation helpers and web character queue actions."""
 from __future__ import annotations
 
+import json
 import re
+import secrets
 import sys
+import time
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from live_mud import LiveMud, create_character, skip_reason  # noqa: E402
+from live_mud import LiveMud, create_character, login, skip_reason  # noqa: E402
+from webadmin import mudpass  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = skip_reason()
+
+
+def encode_kv_hex(fields: dict[str, str]) -> str:
+    lines = [f"{k}={v}" for k, v in fields.items()]
+    return ("\n".join(lines) + "\n").encode("ascii").hex()
+
+
+def send_web_action(mud: LiveMud, action: str, fields: dict[str, str], wait: float = 20.0) -> dict:
+    rid = secrets.token_hex(16)
+    payload_hex = encode_kv_hex(fields)
+    queue = mud.root / "area" / "webadmin.queue"
+    with queue.open("a", encoding="ascii") as handle:
+        handle.write(f"{action}|{rid}|{payload_hex}\n")
+    result_path = mud.root / "area" / "webcmd" / f"{rid}.txt"
+    deadline = time.time() + wait
+    while time.time() < deadline:
+        if result_path.exists():
+            text = result_path.read_text(encoding="utf-8")
+            result_path.unlink()
+            return json.loads(text)
+        time.sleep(0.15)
+    raise AssertionError(f"Timed out waiting for {action} result {rid}")
 
 
 def normalize_pfile(text: str) -> str:
@@ -36,6 +63,8 @@ def normalize_pfile(text: str) -> str:
             out.append("SesLogin <TIME>")
         elif line.startswith("SesDur "):
             out.append("SesDur <DUR>")
+        elif line.startswith("SesLvlG "):
+            out.append("SesLvlG <LVLG>")
         elif line.startswith("Plyd "):
             out.append("Plyd <PLAYED>")
         elif line.startswith("Pass "):
@@ -92,6 +121,145 @@ class SharedCreationLiveTests(unittest.TestCase):
             self.assertIn("Room 3700", p1)
             self.assertIn("Levl 1", p1)
             self.assertIn("Race human~", p1)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class WebCreateLiveTests(unittest.TestCase):
+    def test_web_create_matches_telnet_and_can_login(self) -> None:
+        self.maxDiff = None
+        pw = "Zwizpass99"
+        pw_hash = mudpass.make_sha512_hash(pw)
+
+        with LiveMud() as mud:
+            # 1. Create a reference character via telnet (human male warrior neutral)
+            with mud.connect() as c_tel:
+                create_character(c_tel, "Ztelrefa", "Ztelpass1")
+                c_tel.send("quit")
+                c_tel.expect("good things", "reconsider", timeout=10)
+
+            # 2. Create a matching character via web_create
+            res = send_web_action(mud, "web_create", {
+                "name": "Zwebrefa",
+                "pwdhash": pw_hash,
+                "race": "human",
+                "sex": "m",
+                "class": "warrior",
+                "align": "n",
+                "actor": "testacct",
+                "host": "203.0.113.10",
+            })
+            self.assertEqual(res, {"ok": True})
+
+            # Log line must record creation without leaking the password hash
+            server_log = mud.server_output()
+            self.assertIn("Web character created: Zwebrefa (human warrior) by account testacct.", server_log)
+            self.assertNotIn(pw_hash, server_log)
+            self.assertNotIn(pw, server_log)
+
+            # 3. Log in as the web-created character, verify Mud School & outfit, then quit
+            with mud.connect() as c_web:
+                login(c_web, "Zwebrefa", pw)
+                c_web.buffer = ""
+                c_web.send("look")
+                c_web.expect("mud school", "entrance to mud school", "classroom", timeout=10)
+                c_web.buffer = ""
+                c_web.send("equipment")
+                c_web.expect("sub issue", timeout=10)
+                c_web.send("quit")
+                c_web.expect("good things", "reconsider", timeout=10)
+
+            p_tel = (mud.root / "player" / "Ztelrefa").read_text(encoding="latin-1")
+            p_web = (mud.root / "player" / "Zwebrefa").read_text(encoding="latin-1")
+            self.assertEqual(normalize_pfile(p_tel), normalize_pfile(p_web))
+
+    def test_web_create_applies_options_and_tutorial(self) -> None:
+        pw_hash = mudpass.make_sha512_hash("Zwizopt55")
+        with LiveMud(extra_env={"TOC_NO_TUTORIAL": "0"}) as mud:
+            res = send_web_action(mud, "web_create", {
+                "name": "Zwebopts",
+                "pwdhash": pw_hash,
+                "race": "elf",
+                "sex": "f",
+                "class": "necromancer",
+                "align": "e",
+                "brief": "1",
+                "compact": "1",
+                "damagenumbers": "1",
+                "noloot": "0",
+                "color": "0",
+                "screenreader": "1",
+                "combat": "quiet",
+                "scroll": "30",
+                "wimpy": "5",
+                "tutorial": "1",
+                "prompt": "<%h/%H %m/%M> ",
+            })
+            self.assertEqual(res, {"ok": True})
+            pfile = (mud.root / "player" / "Zwebopts").read_text(encoding="latin-1")
+            self.assertIn("Race elf~", pfile)
+            self.assertIn("Sex  2", pfile)
+            self.assertIn("Cla  5", pfile)
+            self.assertIn("Alig  -750", pfile)
+            self.assertIn("Scro 28", pfile)
+            self.assertIn("Wimp  5", pfile)
+            self.assertIn("ColFlag 0", pfile)
+            self.assertIn("ScreenReader 1", pfile)
+            self.assertIn("CombatVerb 2", pfile)
+            self.assertIn("Tutorial 1 0", pfile)
+            self.assertIn("Prom <%h/%H %m/%M> %c~", pfile)
+
+    def test_web_create_refusals(self) -> None:
+        good_hash = mudpass.make_sha512_hash("Zwizref11")
+        with LiveMud() as mud:
+            # First create one valid character to test taken-name refusal
+            ok = send_web_action(mud, "web_create", {
+                "name": "Ztakenone",
+                "pwdhash": good_hash,
+                "race": "dwarf",
+                "sex": "m",
+                "class": "monk",
+                "align": "g",
+            })
+            self.assertEqual(ok, {"ok": True})
+
+            cases = [
+                # Bad names
+                ("too short", {"name": "Z", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("too long", {"name": "Zabcdefghijkl", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("digits", {"name": "Zbad1", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("adjacent caps", {"name": "ZABcd", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("only i/l", {"name": "Illi", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                # Reserved words
+                ("reserved all", {"name": "all", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("reserved immortal", {"name": "immortal", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("reserved someone", {"name": "someone", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                # NPC name
+                ("npc fido", {"name": "fido", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                # Taken name
+                ("taken", {"name": "Ztakenone", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                # Race/class refusals
+                ("elf monk", {"name": "Zelfmonk", "pwdhash": good_hash, "race": "elf", "sex": "m", "class": "monk", "align": "n"}),
+                ("dwarf necro", {"name": "Zdwarfnecro", "pwdhash": good_hash, "race": "dwarf", "sex": "m", "class": "necromancer", "align": "n"}),
+                ("saurian monk", {"name": "Zsaurmonk", "pwdhash": good_hash, "race": "saurian", "sex": "m", "class": "monk", "align": "n"}),
+                ("hobbit necro", {"name": "Zhobnecro", "pwdhash": good_hash, "race": "hobbit", "sex": "m", "class": "necromancer", "align": "n"}),
+                # Bad password hashes
+                ("plaintext password", {"name": "Zbadhasha", "pwdhash": "plaintextpw", "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("wrong prefix", {"name": "Zbadhashb", "pwdhash": "$5$saltsaltsalt$" + "a" * 86, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("legacy .8 salt", {"name": "Zbadhashc", "pwdhash": "$6$.8abcdef123456$" + "a" * 86, "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                ("short digest", {"name": "Zbadhashd", "pwdhash": "$6$saltsalt$short", "race": "human", "sex": "m", "class": "warrior", "align": "n"}),
+                # Invalid race / class / align
+                ("bad race", {"name": "Zbadrace", "pwdhash": good_hash, "race": "dragon", "sex": "m", "class": "warrior", "align": "n"}),
+                ("bad class", {"name": "Zbadclass", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "paladin", "align": "n"}),
+                ("bad align", {"name": "Zbadalign", "pwdhash": good_hash, "race": "human", "sex": "m", "class": "warrior", "align": "x"}),
+            ]
+            for label, fields in cases:
+                res = send_web_action(mud, "web_create", fields)
+                self.assertFalse(res.get("ok"), f"{label}: expected failure, got {res}")
+                self.assertTrue(res.get("error"), f"{label}: expected error message")
+
+            # None of the refused names should have created a file
+            for refused in ("Zelfmonk", "Zdwarfnecro", "Zbadhasha", "Zbadrace", "Fido"):
+                self.assertFalse((mud.root / "player" / refused).exists(), refused)
 
 
 if __name__ == "__main__":

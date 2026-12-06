@@ -2,6 +2,7 @@
  * Website character creation, options, prompt, and password helpers.
  */
 #include <ctype.h>
+#include <errno.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -9,6 +10,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "magic.h"
+#include "password.h"
 #include "web_char.h"
 
 static const char *const stat_keys[MAX_STATS] =
@@ -670,4 +672,675 @@ void char_create_finalize_level1( CHAR_DATA *ch )
     /* On for every character made from now (tutorial.c); after
        the outfit, so the starting kit is no "first thing". */
     tutorial_new_character( ch );
+}
+
+/* ------------------------------------------------------------------ */
+/* Web queue payload decoding, result JSON, and validation helpers.    */
+/* ------------------------------------------------------------------ */
+
+static void json_escape_into( char *dst, size_t dst_size, const char *src )
+{
+    size_t pos = 0;
+    const unsigned char *p;
+
+    if ( dst == NULL || dst_size == 0 )
+        return;
+    if ( src == NULL )
+    {
+        dst[0] = '\0';
+        return;
+    }
+
+    for ( p = (const unsigned char *) src; *p != '\0' && pos + 2 < dst_size; p++ )
+    {
+        if ( *p == '"' || *p == '\\' )
+        {
+            if ( pos + 3 >= dst_size )
+                break;
+            dst[pos++] = '\\';
+            dst[pos++] = (char) *p;
+        }
+        else if ( *p == '\n' || *p == '\r' || *p == '\t' )
+        {
+            dst[pos++] = ' ';
+        }
+        else if ( *p >= 0x20 && *p < 0x7f )
+        {
+            dst[pos++] = (char) *p;
+        }
+    }
+    dst[pos] = '\0';
+}
+
+void web_result_ok( const char *id )
+{
+    web_result_write( id, "{\"ok\":true}\n" );
+}
+
+void web_result_error( const char *id, const char *message )
+{
+    char escaped[512];
+    char body[640];
+
+    json_escape_into( escaped, sizeof(escaped),
+                      message != NULL && message[0] != '\0' ? message : "Request failed." );
+    snprintf( body, sizeof(body), "{\"ok\":false,\"error\":\"%s\"}\n", escaped );
+    web_result_write( id, body );
+}
+
+static int hex_nibble( char c )
+{
+    if ( c >= '0' && c <= '9' ) return c - '0';
+    if ( c >= 'a' && c <= 'f' ) return 10 + ( c - 'a' );
+    if ( c >= 'A' && c <= 'F' ) return 10 + ( c - 'A' );
+    return -1;
+}
+
+bool web_hex_decode( const char *hex, char *out, size_t out_size )
+{
+    size_t len, i, pos = 0;
+
+    if ( hex == NULL || out == NULL || out_size == 0 )
+        return false;
+
+    len = strlen( hex );
+    if ( ( len & 1u ) != 0 || ( len / 2u ) >= out_size )
+        return false;
+
+    for ( i = 0; i < len; i += 2u )
+    {
+        int hi = hex_nibble( hex[i] );
+        int lo = hex_nibble( hex[i + 1u] );
+        unsigned char byte;
+
+        if ( hi < 0 || lo < 0 )
+            return false;
+        byte = (unsigned char) ( ( hi << 4 ) | lo );
+        if ( byte == '\0' )
+            return false;
+        out[pos++] = (char) byte;
+    }
+    out[pos] = '\0';
+    return true;
+}
+
+bool web_kv_get( const char *payload, const char *key, char *out, size_t out_size )
+{
+    size_t klen;
+    const char *p;
+
+    if ( out != NULL && out_size > 0 )
+        out[0] = '\0';
+    if ( payload == NULL || key == NULL || key[0] == '\0' || out == NULL || out_size == 0 )
+        return false;
+
+    klen = strlen( key );
+    p = payload;
+    while ( *p != '\0' )
+    {
+        const char *eol = strchr( p, '\n' );
+        size_t line_len = eol != NULL ? (size_t) ( eol - p ) : strlen( p );
+
+        if ( line_len > klen && p[klen] == '=' && strncmp( p, key, klen ) == 0 )
+        {
+            const char *val = p + klen + 1u;
+            size_t vlen = line_len - klen - 1u;
+
+            if ( vlen > 0 && val[vlen - 1u] == '\r' )
+                vlen--;
+            if ( vlen >= out_size )
+                return false;
+            memcpy( out, val, vlen );
+            out[vlen] = '\0';
+            return true;
+        }
+
+        if ( eol == NULL )
+            break;
+        p = eol + 1;
+    }
+    return false;
+}
+
+static bool is_itoa64_char( char c )
+{
+    return ( c >= '0' && c <= '9' )
+        || ( c >= 'A' && c <= 'Z' )
+        || ( c >= 'a' && c <= 'z' )
+        || c == '.' || c == '/';
+}
+
+/*
+ * Strict SHA-512 crypt hash check: "$6$[rounds=N$]<salt>$<86-char digest>".
+ * Refuses plaintext, DES, legacy ".8" salts, bad characters, and tildes.
+ */
+bool web_pwdhash_valid( const char *hash )
+{
+    const char *p;
+    size_t total_len, salt_len = 0, digest_len = 0;
+
+    if ( hash == NULL )
+        return false;
+    total_len = strlen( hash );
+    if ( total_len < 92 || total_len >= PASSWORD_HASH_MAX )
+        return false;
+    if ( strchr( hash, '~' ) != NULL )
+        return false;
+    if ( strncmp( hash, "$6$", 3 ) != 0 )
+        return false;
+
+    p = hash + 3;
+    if ( strncmp( p, "rounds=", 7 ) == 0 )
+    {
+        char *end = NULL;
+        unsigned long rounds;
+
+        if ( !isdigit( (unsigned char) p[7] ) )
+            return false;
+        errno = 0;
+        rounds = strtoul( p + 7, &end, 10 );
+        if ( errno != 0 || end == NULL || *end != '$'
+          || rounds < 1000UL || rounds > 999999999UL )
+            return false;
+        p = end + 1;
+    }
+
+    /* Salt: 1..16 itoa64 chars, never starting with '.' (reserved for legacy DES). */
+    if ( *p == '.' || *p == '$' || *p == '\0' )
+        return false;
+    while ( *p != '\0' && *p != '$' )
+    {
+        if ( !is_itoa64_char( *p ) )
+            return false;
+        salt_len++;
+        p++;
+    }
+    if ( salt_len < 1 || salt_len > 16 || *p != '$' )
+        return false;
+    p++;
+
+    /* Digest: exactly 86 itoa64 chars. */
+    while ( *p != '\0' )
+    {
+        if ( !is_itoa64_char( *p ) )
+            return false;
+        digest_len++;
+        p++;
+    }
+    return digest_len == 86;
+}
+
+bool web_prompt_apply( CHAR_DATA *ch, const char *format, char *err, size_t err_size )
+{
+    char buf[MAX_INPUT_LENGTH];
+    const unsigned char *p;
+
+    if ( ch == NULL || format == NULL )
+    {
+        if ( err != NULL && err_size > 0 )
+            toc_strlcpy( err, "Invalid prompt.", err_size );
+        return false;
+    }
+
+    if ( strlen( format ) > PROMPT_MAX_LENGTH )
+    {
+        if ( err != NULL && err_size > 0 )
+            snprintf( err, err_size, "Prompt cannot exceed %d characters.", PROMPT_MAX_LENGTH );
+        return false;
+    }
+
+    for ( p = (const unsigned char *) format; *p != '\0'; p++ )
+    {
+        if ( *p < 0x20 || *p >= 0x7f )
+        {
+            if ( err != NULL && err_size > 0 )
+                toc_strlcpy( err, "Prompt may only contain printable ASCII characters.", err_size );
+            return false;
+        }
+    }
+
+    if ( format[0] == '\0' )
+    {
+        free_string( ch->prompt );
+        ch->prompt = str_dup( "" );
+        return true;
+    }
+
+    toc_strlcpy( buf, format, sizeof(buf) );
+    smash_tilde( buf );
+    if ( buf[0] != '\0' && str_suffix( "%c", buf ) )
+        toc_strlcat( buf, "%c", sizeof(buf) );
+
+    free_string( ch->prompt );
+    ch->prompt = str_dup( buf );
+    return true;
+}
+
+static bool parse_bool_flag( const char *val, bool *out )
+{
+    if ( !strcmp( val, "1" ) || !str_cmp( val, "true" ) || !str_cmp( val, "on" ) )
+    {
+        *out = true;
+        return true;
+    }
+    if ( !strcmp( val, "0" ) || !str_cmp( val, "false" ) || !str_cmp( val, "off" ) )
+    {
+        *out = false;
+        return true;
+    }
+    return false;
+}
+
+static bool apply_act_option( CHAR_DATA *ch, const char *payload, const char *key,
+                              long bit, bool invert, char *err, size_t err_size )
+{
+    char val[32];
+    bool on;
+
+    if ( !web_kv_get( payload, key, val, sizeof(val) ) )
+        return true;
+    if ( !parse_bool_flag( val, &on ) )
+    {
+        snprintf( err, err_size, "Invalid value for option %s.", key );
+        return false;
+    }
+    if ( invert )
+        on = !on;
+    if ( on )
+        SET_BIT( ch->act, bit );
+    else
+        REMOVE_BIT( ch->act, bit );
+    return true;
+}
+
+static bool apply_comm_option( CHAR_DATA *ch, const char *payload, const char *key,
+                               long bit, char *err, size_t err_size )
+{
+    char val[32];
+    bool on;
+
+    if ( !web_kv_get( payload, key, val, sizeof(val) ) )
+        return true;
+    if ( !parse_bool_flag( val, &on ) )
+    {
+        snprintf( err, err_size, "Invalid value for option %s.", key );
+        return false;
+    }
+    if ( on )
+        SET_BIT( ch->comm, bit );
+    else
+        REMOVE_BIT( ch->comm, bit );
+    return true;
+}
+
+bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t err_size )
+{
+    char val[MAX_INPUT_LENGTH];
+    bool on;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || payload == NULL )
+        return false;
+
+    if ( !apply_act_option( ch, payload, "autoassist",    PLR_AUTOASSIST,    false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autoexit",      PLR_AUTOEXIT,      false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autogold",      PLR_AUTOGOLD,      false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autoloot",      PLR_AUTOLOOT,      false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autosac",       PLR_AUTOSAC,       false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autosplit",     PLR_AUTOSPLIT,     false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "nosummon",      PLR_NOSUMMON,      false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "nofollow",      PLR_NOFOLLOW,      false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "damagenumbers", PLR_DAMAGE_NUMBERS, false, err, err_size ) ) return false;
+    /* noloot ON means PLR_CANLOOT is cleared (corpse protected). */
+    if ( !apply_act_option( ch, payload, "noloot",        PLR_CANLOOT,       true,  err, err_size ) ) return false;
+
+    if ( !apply_comm_option( ch, payload, "brief",     COMM_BRIEF,   err, err_size ) ) return false;
+    if ( !apply_comm_option( ch, payload, "compact",   COMM_COMPACT, err, err_size ) ) return false;
+    if ( !apply_comm_option( ch, payload, "combine",   COMM_COMBINE, err, err_size ) ) return false;
+    if ( !apply_comm_option( ch, payload, "prompt_on", COMM_PROMPT,  err, err_size ) ) return false;
+
+    if ( web_kv_get( payload, "color", val, sizeof(val) ) )
+    {
+        if ( !parse_bool_flag( val, &on ) )
+        {
+            toc_strlcpy( err, "Invalid value for option color.", err_size );
+            return false;
+        }
+        ch->pcdata->color = on;
+    }
+
+    if ( web_kv_get( payload, "screenreader", val, sizeof(val) ) )
+    {
+        if ( !parse_bool_flag( val, &on ) )
+        {
+            toc_strlcpy( err, "Invalid value for option screenreader.", err_size );
+            return false;
+        }
+        ch->pcdata->screenreader = on;
+    }
+
+    if ( web_kv_get( payload, "combat", val, sizeof(val) ) )
+    {
+        if ( !str_cmp( val, "full" ) )
+            ch->pcdata->combat_verbosity = 0;
+        else if ( !str_cmp( val, "brief" ) )
+            ch->pcdata->combat_verbosity = 1;
+        else if ( !str_cmp( val, "quiet" ) )
+            ch->pcdata->combat_verbosity = 2;
+        else
+        {
+            toc_strlcpy( err, "Combat verbosity must be full, brief, or quiet.", err_size );
+            return false;
+        }
+    }
+
+    if ( web_kv_get( payload, "scroll", val, sizeof(val) ) )
+    {
+        int lines = 0;
+        if ( !parse_int( val, 0, 100, &lines ) || ( lines != 0 && lines < 10 ) )
+        {
+            toc_strlcpy( err, "Scroll lines must be 0 (off) or between 10 and 100.", err_size );
+            return false;
+        }
+        ch->lines = ( lines == 0 ) ? 0 : ( lines - 2 );
+    }
+
+    if ( web_kv_get( payload, "wimpy", val, sizeof(val) ) )
+    {
+        int wimpy = 0;
+        int max_wimpy = ch->max_hit / 2;
+        if ( !parse_int( val, 0, 100000, &wimpy ) || wimpy > max_wimpy )
+        {
+            snprintf( err, err_size, "Wimpy must be between 0 and %d.", max_wimpy );
+            return false;
+        }
+        ch->wimpy = wimpy;
+    }
+
+    if ( web_kv_get( payload, "tutorial", val, sizeof(val) ) )
+    {
+        if ( !parse_bool_flag( val, &on ) )
+        {
+            toc_strlcpy( err, "Invalid value for option tutorial.", err_size );
+            return false;
+        }
+        ch->pcdata->tutorial_on = on;
+    }
+
+    if ( web_kv_get( payload, "prompt", val, sizeof(val) ) )
+    {
+        if ( !web_prompt_apply( ch, val, err, err_size ) )
+            return false;
+    }
+
+    return true;
+}
+
+static void sanitize_log_label( const char *src, char *dst, size_t dst_size )
+{
+    size_t pos = 0;
+    const char *p;
+
+    if ( src == NULL || src[0] == '\0' )
+    {
+        toc_strlcpy( dst, "website", dst_size );
+        return;
+    }
+    for ( p = src; *p != '\0' && pos + 1 < dst_size; p++ )
+    {
+        if ( isalnum( (unsigned char) *p ) || *p == '_' || *p == '-' || *p == '.' )
+            dst[pos++] = *p;
+    }
+    dst[pos] = '\0';
+    if ( dst[0] == '\0' )
+        toc_strlcpy( dst, "website", dst_size );
+}
+
+void web_action_create( const char *id, const char *hex_payload )
+{
+    extern bool newlock;
+    char payload[2048];
+    char raw_name[64];
+    char pwdhash[PASSWORD_HASH_MAX + 8];
+    char race_str[32];
+    char sex_str[16];
+    char class_str[32];
+    char align_str[16];
+    char actor_raw[64];
+    char actor[64];
+    char host[128];
+    char renamed_to[MAX_INPUT_LENGTH];
+    char err[256];
+    char logline[MAX_STRING_LENGTH];
+    int race, iClass, sex, alignment;
+    int presence;
+    const char *refusal;
+    DESCRIPTOR_DATA standin;
+    CHAR_DATA *ch;
+    ROOM_INDEX_DATA *school;
+    bool found;
+
+    if ( !web_hex_decode( hex_payload, payload, sizeof(payload) ) )
+    {
+        web_result_error( id, "Malformed character creation request." );
+        return;
+    }
+
+    if ( !web_kv_get( payload, "name",    raw_name,  sizeof(raw_name) )
+      || !web_kv_get( payload, "pwdhash", pwdhash,   sizeof(pwdhash) )
+      || !web_kv_get( payload, "race",    race_str,  sizeof(race_str) )
+      || !web_kv_get( payload, "sex",     sex_str,   sizeof(sex_str) )
+      || !web_kv_get( payload, "class",   class_str, sizeof(class_str) )
+      || !web_kv_get( payload, "align",   align_str, sizeof(align_str) ) )
+    {
+        web_result_error( id, "Missing required character creation field." );
+        return;
+    }
+
+    web_kv_get( payload, "actor", actor_raw, sizeof(actor_raw) );
+    sanitize_log_label( actor_raw, actor, sizeof(actor) );
+    web_kv_get( payload, "host", host, sizeof(host) );
+
+    /* Password hash must be a valid SHA-512 crypt string (never plaintext). */
+    if ( !web_pwdhash_valid( pwdhash ) )
+    {
+        web_result_error( id, "Invalid password hash format." );
+        return;
+    }
+
+    /* Name validation: exact same checks as nanny() CON_GET_NAME + new_name_still_free. */
+    if ( raw_name[0] == '\0' )
+    {
+        web_result_error( id, "Name is required." );
+        return;
+    }
+    raw_name[0] = (char) UPPER( (unsigned char) raw_name[0] );
+    if ( !check_parse_name( raw_name ) )
+    {
+        web_result_error( id, "Illegal character name. Use 2-12 letters, no reserved words or adjacent capitals." );
+        return;
+    }
+    if ( !rename_ledger_known() )
+    {
+        web_result_error( id, "Names cannot be checked right now; please try again shortly." );
+        return;
+    }
+    if ( rename_retired( raw_name )
+      || rename_current_name( raw_name, renamed_to, sizeof(renamed_to) ) )
+    {
+        web_result_error( id, "That name is not available; choose another." );
+        return;
+    }
+    presence = player_file_presence( raw_name );
+    if ( presence == PLAYER_FILE_PRESENT )
+    {
+        web_result_error( id, "That name is already taken." );
+        return;
+    }
+    if ( presence != PLAYER_FILE_ABSENT )
+    {
+        web_result_error( id, "Could not verify that name right now; try again." );
+        return;
+    }
+    if ( char_create_name_is_npc( raw_name ) )
+    {
+        web_result_error( id, "That name belongs to an NPC; choose another." );
+        return;
+    }
+    if ( web_name_held_elsewhere( raw_name ) )
+    {
+        web_result_error( id, "That name is currently in use; choose another." );
+        return;
+    }
+    if ( newlock )
+    {
+        web_result_error( id, "The game is currently newlocked; new characters cannot be created right now." );
+        return;
+    }
+    if ( host[0] != '\0' && web_host_banned_newbies( host ) )
+    {
+        web_result_error( id, "New characters are not allowed from your address." );
+        return;
+    }
+
+    /* Race, sex, class, race x class refusal, alignment. */
+    race = race_lookup( race_str );
+    if ( race <= 0 || race >= MAX_PC_RACE || !race_table[race].pc_race )
+    {
+        web_result_error( id, "Invalid race." );
+        return;
+    }
+
+    if ( !str_cmp( sex_str, "m" ) || !str_cmp( sex_str, "male" ) )
+        sex = SEX_MALE;
+    else if ( !str_cmp( sex_str, "f" ) || !str_cmp( sex_str, "female" ) )
+        sex = SEX_FEMALE;
+    else if ( !str_cmp( sex_str, "n" ) || !str_cmp( sex_str, "neutral" ) )
+        sex = SEX_NEUTRAL;
+    else
+    {
+        web_result_error( id, "Invalid sex." );
+        return;
+    }
+
+    iClass = class_lookup( class_str );
+    if ( iClass < 0 || iClass >= MAX_CLASS )
+    {
+        web_result_error( id, "Invalid class." );
+        return;
+    }
+
+    refusal = class_race_refusal( iClass, race );
+    if ( refusal != NULL )
+    {
+        web_result_error( id, refusal );
+        return;
+    }
+
+    if ( !str_cmp( align_str, "g" ) || !str_cmp( align_str, "good" ) )
+        alignment = 750;
+    else if ( !str_cmp( align_str, "n" ) || !str_cmp( align_str, "neutral" ) )
+        alignment = 0;
+    else if ( !str_cmp( align_str, "e" ) || !str_cmp( align_str, "evil" ) )
+        alignment = -750;
+    else
+    {
+        web_result_error( id, "Invalid alignment." );
+        return;
+    }
+
+    /* Allocate fresh character through load_char_obj with a registered stand-in desc. */
+    memset( &standin, 0, sizeof(standin) );
+    mem_standin_begin( &standin, MEMTRACK_KIND_DESC );
+    found = load_char_obj( &standin, raw_name );
+    ch = standin.character;
+    if ( found || ch == NULL || ch->pcdata == NULL )
+    {
+        if ( ch != NULL )
+        {
+            SET_DESC_REF( ch, desc, NULL );
+            free_char( ch );
+        }
+        SET_CHAR_REF( (&standin), character, NULL );
+        mem_standin_end( &standin );
+        web_result_error( id, found ? "That name is already taken." : "Could not allocate character." );
+        return;
+    }
+
+    /* Store the pre-hashed SHA-512 password; wipe stack copy after duplicating. */
+    free_string( ch->pcdata->pwd );
+    ch->pcdata->pwd = str_dup( pwdhash );
+    memset( pwdhash, 0, sizeof(pwdhash) );
+    memset( payload, 0, sizeof(payload) );
+
+    /* Re-decode non-secret options cleanly? Keep options from before wipe:
+       we decode options BEFORE wiping payload! Let's apply setup first,
+       then options, then wipe. Re-decode from hex_payload for options. */
+    char_create_apply_race( ch, race );
+    char_create_apply_sex( ch, sex );
+    char_create_apply_class_skills( ch, iClass, alignment );
+    char_create_finalize_level1( ch );
+
+    school = get_room_index( ROOM_VNUM_SCHOOL );
+    ch->in_room = school != NULL ? school : get_room_index( ROOM_VNUM_TEMPLE );
+
+    if ( web_hex_decode( hex_payload, payload, sizeof(payload) ) )
+    {
+        err[0] = '\0';
+        if ( !web_apply_options_kv( ch, payload, err, sizeof(err) ) )
+        {
+            memset( payload, 0, sizeof(payload) );
+            ch->in_room = NULL;
+            SET_DESC_REF( ch, desc, NULL );
+            SET_CHAR_REF( (&standin), character, NULL );
+            mem_standin_end( &standin );
+            free_char( ch );
+            web_result_error( id, err[0] != '\0' ? err : "Invalid character option." );
+            return;
+        }
+        memset( payload, 0, sizeof(payload) );
+    }
+
+    SET_DESC_REF( ch, desc, NULL );
+    SET_CHAR_REF( (&standin), character, NULL );
+    mem_standin_end( &standin );
+
+    /* Final race check right before saving, matching new_name_still_free(). */
+    if ( web_name_held_elsewhere( ch->name )
+      || rename_retired( ch->name )
+      || player_file_presence( ch->name ) != PLAYER_FILE_ABSENT )
+    {
+        ch->in_room = NULL;
+        free_char( ch );
+        web_result_error( id, "That name was taken while creating your character." );
+        return;
+    }
+
+    /* New-character identity & release markers (matches CON_READ_MOTD). */
+    recovery_player_login( ch, true );
+    player_identity_login( ch, true );
+    player_fixes_login( ch, true );
+    abilities_launch_login( ch, true );
+    bestiary_login( ch, true );
+    update_alert_login( ch, true );
+    full_kit_login( ch, true );
+
+    if ( !save_char_obj( ch ) )
+    {
+        ch->in_room = NULL;
+        free_char( ch );
+        web_result_error( id, "Could not save the new character; please try again." );
+        return;
+    }
+
+    snprintf( logline, sizeof(logline),
+              "Web character created: %s (%s %s) by account %s.",
+              ch->name, pc_race_table[ch->race].name,
+              class_table[ch->class].name, actor );
+    log_string( logline );
+    wizinfo( logline, LEVEL_IMMORTAL );
+    record_login( ch->name, host[0] != '\0' ? host : "website", "new" );
+
+    ch->in_room = NULL;
+    free_char( ch );
+    web_result_ok( id );
 }
