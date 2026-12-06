@@ -32128,3 +32128,12 @@
 1796570737	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A Healing Room	-	+
 1796570738	cmd	Misery	54	40000	dungeon.are	standing	99	0	-	south		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
 1796570740	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	south		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1796570748	achieved	Misery	54	40001	dungeon.are	champion-pack	10	960	(violence)
+1796570748	coin	Misery	54	40001	dungeon.are	+1	loot	autoloot	corpse of a champion Night Gaunt	1192518463828
+1796570751	coin	Misery	54	40001	dungeon.are	+1	loot	autoloot	corpse of The Guardian	1192518463829
+1796570755	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	look		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1796570757	state	Misery	54	40001	dungeon.are	lvl=54 hp=2368/2368 mana=985/985 mv=364/368 align=-1000 exp=177312 coin=7501588389 bank=1185016875440 qp=347 prac=0 train=0 stash=0/50 remorts=0
+1796570757	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	score		| Name:        Misery | Level:           54 | Class:      Thief | // | Played:   468 hours | Sex:         Female | Guild:      Thief | // | Age:       40 years | Race:         Dwarf | Castle:      Fors |	-	+
+1796570763	cmd	Misery	54	40001	dungeon.are	standing	100	0	-	look		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1796570765	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	north		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570766	cmd	Misery	54	40003	dungeon.are	standing	100	0	-	north		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  This is a healing room.	-	+
