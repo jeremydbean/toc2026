@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796582860
+LogO 1796582917
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  69
-Plyd 677574
+Plyd 677586
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -117,7 +117,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796582860
+LastOut  1796582917
 Rested 2109 0
 Daily 0 0 0 0 0
 SesLogin 1796580627
@@ -236,8 +236,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  46  21   0   0        128          0
-AffD 'haste'  40  21   4   2    2097152          0
+AffD 'haste'  40  20   4   2    2097152          0
+AffD 'sanctuary'  46  20   0   0        128          0
 End
 
 #O
@@ -382,8 +382,8 @@ Lev  45
 Cost 32500000
 Cond 100
 Repd 0
-AffD 'enchant weapon' 51 -1 6 19 0 0
 AffD 'enchant weapon' 51 -1 6 18 0 0
+AffD 'enchant weapon' 51 -1 6 19 0 0
 End
 
 #O
@@ -489,8 +489,8 @@ Cost 27581004
 Cond 100
 Repd 0
 Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 51 -1 2 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe champions dirk fox magic provenance~ a Champion's dirk of the Fox, item level 51.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796580862000.
@@ -1375,8 +1375,8 @@ Cost 27581004
 Cond 100
 Repd 0
 Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 51 -1 -3 24 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe superior greaves branani magic provenance~ Superior greaves of Branani, item level 51.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796582009000.
