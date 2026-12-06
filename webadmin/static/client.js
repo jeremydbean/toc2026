@@ -1,6 +1,15 @@
 (() => {
     "use strict";
 
+    // Honour the Dark (default) / Light / System choice made on the portal.
+    try {
+        const savedTheme = localStorage.getItem("toc_theme") || "dark";
+        const resolved = savedTheme === "system"
+            ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+            : savedTheme;
+        document.documentElement.setAttribute("data-theme", resolved === "light" ? "light" : "dark");
+    } catch (_) { /* ignore */ }
+
     const TOKEN_KEY = "toc_webadmin_token";
     const SETTINGS_KEY = "toc_client_settings_v1";
     const ALIASES_KEY = "toc_client_aliases_v1";
@@ -237,7 +246,22 @@
         setConnectionState("pending", "Connecting");
 
         const protocol = location.protocol === "https:" ? "wss:" : "ws:";
-        const socket = new WebSocket(`${protocol}//${location.host}/ws`);
+        // A single-use play ticket from the portal's Play button logs the
+        // linked character in without a password. It is used once: taken
+        // out of the address bar here, so a reconnect or reload asks again.
+        const params = new URLSearchParams(location.search);
+        const ticket = params.get("ticket");
+        if (ticket) {
+            params.delete("ticket");
+            const qs = params.toString();
+            const cleanUrl = location.pathname + (qs ? `?${qs}` : "") + location.hash;
+            try {
+                window.history.replaceState(null, "", cleanUrl);
+            } catch (_) { /* ignore */ }
+        }
+        const socket = ticket
+            ? new WebSocket(`${protocol}//${location.host}/ws?ticket=${encodeURIComponent(ticket)}`)
+            : new WebSocket(`${protocol}//${location.host}/ws`);
         state.socket = socket;
         // Only the current socket speaks for the connection (review,
         // 2026-11-27): a socket still closing is replaced above, and its

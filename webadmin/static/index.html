@@ -6,13 +6,14 @@
     <meta name="color-scheme" content="dark">
     <title>Times of Chaos Admin</title>
     <link rel="stylesheet" href="/static/app.css?v=26">
-    <link rel="stylesheet" href="/static/theme-dragon.css?v=4">
+    <link rel="stylesheet" href="/static/theme-dragon.css?v=6">
     <link rel="icon" type="image/png" sizes="32x32" href="/static/toc-icon-32.png">
     <link rel="icon" type="image/png" sizes="64x64" href="/static/toc-icon-64.png">
     <link rel="apple-touch-icon" href="/static/toc-icon-180.png">
     <script src="/static/command-sequence.js?v=2" defer></script>
     <script src="/static/console-output.js?v=3" defer></script>
-    <script src="/static/app.js?v=38" defer></script>
+    <script src="/static/app.js?v=39" defer></script>
+    <script src="/static/portal.js?v=2" defer></script>
 </head>
 <body>
     <div class="app-shell">
@@ -22,29 +23,35 @@
                      alt="Times of Chaos">
             </div>
 
-            <nav class="primary-nav" aria-label="Admin sections">
-                <span class="nav-group">Game</span>
+            <nav class="primary-nav" aria-label="Portal navigation">
+                <span class="nav-group">Player</span>
                 <button class="nav-item is-active" type="button" data-view="overview">Overview</button>
-                <button class="nav-item" type="button" data-view="world">World database</button>
-                <button class="nav-item" type="button" data-view="areas">Areas and health</button>
-                <button class="nav-item" type="button" data-view="gear">Gear finder</button>
-                <button class="nav-item" type="button" data-view="leveling">Leveling</button>
-                <button class="nav-item" type="button" data-view="routes">Directions</button>
-                <button class="nav-item" type="button" data-view="changes">Changes</button>
-                <button class="nav-item" type="button" data-view="records">Dungeon records</button>
+                <button class="nav-item" type="button" data-view="characters">My Characters</button>
+                <button class="nav-item" type="button" data-view="board">Message Board</button>
+                <button class="nav-item" type="button" data-view="help">Help &amp; Bugs</button>
+                <button class="nav-item" type="button" data-view="profile">Profile</button>
+
+                <span class="nav-group">World</span>
+                <button class="nav-item" type="button" data-hub="world" data-view="world">World Compendium</button>
+
                 <span class="nav-group" data-admin>Admin</span>
-                <button class="nav-item" type="button" data-admin data-view="players">Players</button>
-                <button class="nav-item" type="button" data-admin data-view="console">Game console</button>
-                <button class="nav-item" type="button" data-admin data-view="logins">Logins</button>
-                <button class="nav-item" type="button" data-admin data-view="chat">Chat</button>
-                <button class="nav-item" type="button" data-admin data-view="oracle">Oracle</button>
-                <button class="nav-item" type="button" data-admin data-view="dungeons">Dungeons</button>
-                <button class="nav-item" type="button" data-admin data-view="logs">Live logs</button>
-                <button class="nav-item" type="button" data-admin data-view="host">Host status</button>
-                <button class="nav-item" type="button" data-admin data-view="operations">Operations</button>
+                <button class="nav-item" type="button" data-admin data-view="accounts">Accounts &amp; Tickets</button>
+                <button class="nav-item" type="button" data-admin data-hub="ops" data-view="players">Game Ops</button>
             </nav>
 
             <div class="sidebar-footer">
+                <button id="portal-account-btn" class="portal-account-box" type="button" title="Sign in or open profile">
+                    <img id="portal-sidebar-avatar" class="portal-avatar" alt="">
+                    <span class="portal-account-meta">
+                        <span id="portal-sidebar-name" class="portal-account-name">Sign in / Register</span>
+                        <span id="portal-sidebar-sub" class="portal-account-sub">Website account</span>
+                    </span>
+                </button>
+                <div class="portal-theme-bar" role="group" aria-label="Theme">
+                    <button class="portal-theme-btn is-active" type="button" data-theme-choice="dark">Dark</button>
+                    <button class="portal-theme-btn" type="button" data-theme-choice="light">Light</button>
+                    <button class="portal-theme-btn" type="button" data-theme-choice="system">Sys</button>
+                </div>
                 <button id="auth-button" class="auth-button" type="button" title="Sign in with the admin token">
                     <span class="status-dot status-locked" id="auth-dot"></span>
                     <span id="auth-label">Admin login</span>
@@ -58,7 +65,7 @@
                 <span></span><span></span><span></span>
             </button>
             <div class="page-heading">
-                <span class="eyebrow" id="topbar-eyebrow">Operations console</span>
+                <span class="eyebrow" id="topbar-eyebrow">Times of Chaos</span>
                 <h1 id="page-title">Overview</h1>
             </div>
             <a class="button button-primary compact client-link" href="/client">Play</a>
@@ -70,12 +77,39 @@
         </header>
 
         <main class="workspace" id="workspace">
+            <nav class="portal-hub-bar" id="world-hub-bar" aria-label="World compendium sections" hidden>
+                <button class="nav-item" type="button" data-view="world">World DB</button>
+                <button class="nav-item" type="button" data-view="areas">Areas &amp; Health</button>
+                <button class="nav-item" type="button" data-view="gear">Gear Finder</button>
+                <button class="nav-item" type="button" data-view="leveling">Leveling</button>
+                <button class="nav-item" type="button" data-view="routes">Directions</button>
+                <button class="nav-item" type="button" data-view="changes">Changes</button>
+                <button class="nav-item" type="button" data-view="records">Dungeon Records</button>
+            </nav>
+
+            <nav class="portal-hub-bar" id="ops-hub-bar" aria-label="Game operations sections" data-admin hidden>
+                <button class="nav-item" type="button" data-admin data-view="players">Players</button>
+                <button class="nav-item" type="button" data-admin data-view="console">Game Console</button>
+                <button class="nav-item" type="button" data-admin data-view="logins">Logins</button>
+                <button class="nav-item" type="button" data-admin data-view="chat">Chat</button>
+                <button class="nav-item" type="button" data-admin data-view="oracle">Oracle</button>
+                <button class="nav-item" type="button" data-admin data-view="dungeons">Dungeons</button>
+                <button class="nav-item" type="button" data-admin data-view="logs">Live Logs</button>
+                <button class="nav-item" type="button" data-admin data-view="host">Host Status</button>
+                <button class="nav-item" type="button" data-admin data-view="operations">Operations</button>
+            </nav>
+
             <section class="view is-active" id="overview-view" data-title="Overview">
                 <section class="logo-hero" aria-label="Times of Chaos">
                     <img class="logo-hero-art" src="/static/toc-logo.webp" width="1600" height="533"
                          alt="Times of Chaos: may your stay be interesting...">
                     <p class="logo-hero-prompt"><span class="prompt-mark" aria-hidden="true">&gt;</span>
                         telnet <code>timesofchaos.com</code> 9000<span class="cursor" aria-hidden="true">_</span></p>
+                </section>
+                <section class="portal-panel" id="overview-characters-card" hidden>
+                    <span class="eyebrow">One-Click Entry</span>
+                    <h2>Your Linked Characters</h2>
+                    <div id="overview-characters-list"></div>
                 </section>
                 <section class="mudlet-card" aria-labelledby="mudlet-card-title">
                     <div class="mudlet-card-art" aria-hidden="true">
@@ -756,6 +790,198 @@
                     </div>
                 </section>
             </section>
+
+            <!-- ==================== PORTAL: MY CHARACTERS ==================== -->
+            <section class="view" id="characters-view" data-title="My Characters">
+                <div id="characters-signed-out" class="portal-panel" hidden>
+                    <span class="eyebrow">Character Armory</span>
+                    <h2>Sign in to link your characters</h2>
+                    <p class="muted">Create a website account, prove you own your characters with their in-game passwords, and get gear upgrades, leveling advice, stats, the bestiary and one-click play.</p>
+                    <button class="button button-primary" id="chars-signin-btn" type="button">Sign in / Create Account</button>
+                </div>
+                <div id="characters-signed-in" hidden>
+                    <div class="roster-bar" id="char-roster-bar"></div>
+                    <section class="portal-panel" id="char-header-panel"></section>
+                    <div class="portal-hub-bar" id="char-subtabs">
+                        <button class="portal-hub-tab is-active" type="button" data-ctab="gear">Gear &amp; Upgrades</button>
+                        <button class="portal-hub-tab" type="button" data-ctab="leveling">Next Steps &amp; Leveling</button>
+                        <button class="portal-hub-tab" type="button" data-ctab="stats">Stats &amp; Achievements</button>
+                        <button class="portal-hub-tab" type="button" data-ctab="bestiary">Bestiary &amp; Inventory</button>
+                    </div>
+                    <div id="char-tab-body"></div>
+                </div>
+            </section>
+
+            <!-- ==================== PORTAL: MESSAGE BOARD ==================== -->
+            <section class="view" id="board-view" data-title="Message Board">
+                <div class="portal-notice" id="board-verify-banner" hidden>
+                    <span>Confirm your email address to post, comment and vote.</span>
+                    <button class="button button-secondary compact" type="button" data-resend-verify>Resend Confirmation</button>
+                </div>
+                <div class="board-layout">
+                    <div>
+                        <div id="board-feed-wrap">
+                            <div class="board-toolbar">
+                                <div class="board-group" id="board-sort-group">
+                                    <button class="chip-btn is-active" type="button" data-bsort="hot">Hot</button>
+                                    <button class="chip-btn" type="button" data-bsort="new">New</button>
+                                    <button class="chip-btn" type="button" data-bsort="top">Top</button>
+                                </div>
+                                <div class="board-group" id="board-flair-group">
+                                    <button class="chip-btn is-active" type="button" data-bflair="all">All</button>
+                                    <button class="chip-btn" type="button" data-bflair="LFG">[LFG]</button>
+                                    <button class="chip-btn" type="button" data-bflair="Trade">[Trade]</button>
+                                    <button class="chip-btn" type="button" data-bflair="Guides">[Guides]</button>
+                                    <button class="chip-btn" type="button" data-bflair="News">[News]</button>
+                                </div>
+                                <button class="button button-primary compact" id="board-new-post-btn" type="button">+ New Post</button>
+                            </div>
+                            <div class="post-feed" id="board-post-list"></div>
+                        </div>
+                        <div id="board-detail-wrap" hidden></div>
+                    </div>
+                    <aside>
+                        <section class="portal-panel">
+                            <span class="eyebrow">Tavern Board</span>
+                            <h3>Community Forum</h3>
+                            <p class="muted">Group calls, trade offers, leveling guides and patch talk. Your linked characters can appear beside your name.</p>
+                            <button class="button button-primary compact" id="board-sidebar-new-btn" type="button">Create Post</button>
+                        </section>
+                        <section class="portal-panel">
+                            <span class="eyebrow">Etiquette</span>
+                            <h3>Board Rules</h3>
+                            <div class="muted">
+                                <div>01. Tag LFG posts with target level &amp; time.</div>
+                                <div>02. Include exact item names for Trade offers.</div>
+                                <div>03. Submit bug screenshots in Help &amp; Bugs.</div>
+                            </div>
+                        </section>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- ==================== PORTAL: HELP & BUGS ==================== -->
+            <section class="view" id="help-view" data-title="Help &amp; Bugs">
+                <div id="help-signed-out" class="portal-panel" hidden>
+                    <span class="eyebrow">Player Support</span>
+                    <h2>Sign in to send feedback or bug reports</h2>
+                    <p class="muted">Attach screenshots, tag your character, and get an email when staff reply.</p>
+                    <button class="button button-primary" id="help-signin-btn" type="button">Sign in / Create Account</button>
+                </div>
+                <div class="portal-notice" id="help-verify-banner" hidden>
+                    <span>Confirm your email address to send tickets and screenshots.</span>
+                    <button class="button button-secondary compact" type="button" data-resend-verify>Resend Confirmation</button>
+                </div>
+                <div id="help-signed-in" class="portal-grid-2" hidden>
+                    <section class="portal-panel">
+                        <span class="eyebrow">Player Support</span>
+                        <h2>Submit Bug or Feedback</h2>
+                        <form id="ticket-form">
+                            <label>Category
+                                <select id="ticket-cat">
+                                    <option value="Bug Report">Bug Report</option>
+                                    <option value="Gameplay Feedback">Gameplay Feedback</option>
+                                    <option value="Account / Character Help">Account / Character Help</option>
+                                    <option value="Typo / Area Issue">Typo / Area Issue</option>
+                                </select>
+                            </label>
+                            <label>Character
+                                <select id="ticket-char"></select>
+                            </label>
+                            <label>Summary
+                                <input id="ticket-title" type="text" maxlength="160" placeholder="Short description of the issue or idea" required>
+                            </label>
+                            <label>Details
+                                <textarea id="ticket-body" rows="5" maxlength="8000" placeholder="Include the room name, what you typed, and what happened..." required></textarea>
+                            </label>
+                            <div class="ticket-upload-wrap">
+                                <div class="upload-zone" id="ticket-upload-zone">
+                                    &gt; Click to attach screenshots (PNG, JPG, WebP; up to 3 files, 5 MB each)
+                                </div>
+                                <input id="ticket-file-input" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden>
+                                <div class="thumb-grid" id="ticket-thumbs"></div>
+                            </div>
+                            <button class="button button-primary" type="submit">Submit Ticket</button>
+                        </form>
+                    </section>
+                    <section>
+                        <div class="section-heading">
+                            <div><span class="eyebrow">Your Submissions</span><h2>Ticket History</h2></div>
+                        </div>
+                        <div id="user-ticket-list"></div>
+                    </section>
+                </div>
+            </section>
+
+            <!-- ==================== PORTAL: PROFILE & SETTINGS ==================== -->
+            <section class="view" id="profile-view" data-title="Profile &amp; Settings">
+                <div id="profile-signed-out" class="portal-panel" hidden>
+                    <span class="eyebrow">Website Account</span>
+                    <h2>Sign in or create an account</h2>
+                    <p class="muted">A website account holds your profile photo, theme, linked characters, board posts and support tickets.</p>
+                    <div class="portal-button-row">
+                        <button class="button button-primary" id="prof-signin-btn" type="button">Sign in</button>
+                        <button class="button button-secondary" id="prof-register-btn" type="button">Create Account</button>
+                        <button class="button button-secondary" id="prof-reset-btn" type="button">Reset Password</button>
+                    </div>
+                </div>
+                <div id="profile-signed-in" class="portal-grid-2" hidden>
+                    <section class="portal-panel">
+                        <span class="eyebrow">Profile</span>
+                        <h2>Account &amp; Photo</h2>
+                        <div class="profile-head">
+                            <img id="profile-avatar-img" class="portal-avatar portal-avatar-lg" alt="Profile photo">
+                            <div>
+                                <strong id="profile-username-label"></strong>
+                                <div id="profile-email-status" class="muted profile-email"></div>
+                                <div class="portal-button-row">
+                                    <button class="button compact" id="profile-avatar-btn" type="button">Upload Photo</button>
+                                    <button class="button button-secondary compact" id="profile-resend-btn" type="button" data-resend-verify hidden>Resend Confirmation</button>
+                                </div>
+                                <input id="profile-avatar-input" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+                            </div>
+                        </div>
+                        <form id="profile-form">
+                            <label>Board Signature Character
+                                <select id="profile-default-char"></select>
+                            </label>
+                            <label>Bio
+                                <textarea id="profile-bio" rows="3" maxlength="500" placeholder="Tell other players about yourself..."></textarea>
+                            </label>
+                            <label class="checkbox-row"><input id="profile-notify-board" type="checkbox"><span>Email me board replies</span></label>
+                            <label class="checkbox-row"><input id="profile-notify-tickets" type="checkbox"><span>Email me support ticket updates</span></label>
+                            <div class="portal-button-row">
+                                <button class="button button-primary compact" type="submit">Save Profile</button>
+                                <button class="button button-secondary compact" id="profile-signout-btn" type="button">Sign Out</button>
+                            </div>
+                        </form>
+                    </section>
+                    <section class="portal-panel">
+                        <span class="eyebrow">Appearance &amp; Security</span>
+                        <h2>Theme &amp; Credentials</h2>
+                        <p class="muted">Dark is the default. Switch to Light or System any time.</p>
+                        <div class="portal-theme-bar portal-theme-bar-wide">
+                            <button class="portal-theme-btn is-active" type="button" data-theme-choice="dark">Dark</button>
+                            <button class="portal-theme-btn" type="button" data-theme-choice="light">Light</button>
+                            <button class="portal-theme-btn" type="button" data-theme-choice="system">System</button>
+                        </div>
+                        <div class="portal-button-row">
+                            <button class="button button-secondary compact" id="profile-pw-reset-btn" type="button">Email Password Reset Link</button>
+                            <button class="button button-secondary compact" id="profile-link-char-btn" type="button">+ Link Character</button>
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <!-- ==================== ADMIN: ACCOUNTS, TICKETS & MODERATION ==================== -->
+            <section class="view" data-admin id="accounts-view" data-title="Accounts &amp; Tickets">
+                <div class="portal-hub-bar" id="admin-accounts-subtabs">
+                    <button class="portal-hub-tab is-active" type="button" data-atab="users">Web Accounts</button>
+                    <button class="portal-hub-tab" type="button" data-atab="tickets">Bug &amp; Help Tickets</button>
+                    <button class="portal-hub-tab" type="button" data-atab="mod">Board Moderation</button>
+                </div>
+                <div id="admin-accounts-body"></div>
+            </section>
         </main>
         <!-- Inside the shell, not after it: the dragon theme makes the shell
              its own stacking context (position: relative; z-index: 1), so a
@@ -792,6 +1018,95 @@
             <label id="confirm-phrase-row" hidden>Type <strong id="confirm-phrase-label"></strong><input id="confirm-phrase" autocomplete="off"></label>
             <div class="dialog-actions"><button class="button button-secondary" value="cancel">Cancel</button><button class="button button-danger" id="confirm-submit" value="confirm">Confirm</button></div>
         </form>
+    </dialog>
+
+    <!-- ==================== PORTAL DIALOGS ==================== -->
+    <dialog id="user-auth-dialog" class="dialog compact-dialog">
+        <div class="dialog-heading">
+            <div><span class="eyebrow">Website Account</span><h2 id="uauth-title">Sign In</h2></div>
+            <button class="icon-button" type="button" id="uauth-close" aria-label="Close" title="Close">x</button>
+        </div>
+        <div class="portal-hub-bar" id="uauth-tabs">
+            <button class="portal-hub-tab is-active" type="button" data-uauth="login">Sign In</button>
+            <button class="portal-hub-tab" type="button" data-uauth="register">Create Account</button>
+            <button class="portal-hub-tab" type="button" data-uauth="forgot">Reset Password</button>
+        </div>
+        <form id="uauth-login-form">
+            <label>Username or Email<input id="uauth-login-id" type="text" autocomplete="username" required></label>
+            <label>Password<input id="uauth-login-pw" type="password" autocomplete="current-password" required></label>
+            <p class="form-error" id="uauth-login-err" role="alert"></p>
+            <div class="dialog-actions"><button class="button button-primary" type="submit">Sign In</button></div>
+        </form>
+        <form id="uauth-register-form" hidden>
+            <label>Username (3-24 characters)<input id="uauth-reg-user" type="text" autocomplete="username" required></label>
+            <label>Email Address (we send a confirmation link)<input id="uauth-reg-email" type="email" autocomplete="email" required></label>
+            <label>Password (8+ characters)<input id="uauth-reg-pw" type="password" autocomplete="new-password" required></label>
+            <p class="form-error" id="uauth-reg-err" role="alert"></p>
+            <div class="dialog-actions"><button class="button button-primary" type="submit">Create Account</button></div>
+        </form>
+        <form id="uauth-forgot-form" hidden>
+            <p class="muted dialog-note">Enter your account email or username and we will email a single-use reset link.</p>
+            <label>Email or Username<input id="uauth-forgot-id" type="text" required></label>
+            <p class="form-error" id="uauth-forgot-err" role="alert"></p>
+            <div class="dialog-actions"><button class="button button-primary" type="submit">Send Reset Email</button></div>
+        </form>
+        <form id="uauth-reset-form" hidden>
+            <p class="muted dialog-note">Choose a new password for your website account. Linked characters will need their in-game password once more before Play works again.</p>
+            <input id="uauth-reset-token" type="hidden">
+            <label>New Password (8+ characters)<input id="uauth-reset-pw" type="password" autocomplete="new-password" required></label>
+            <p class="form-error" id="uauth-reset-err" role="alert"></p>
+            <div class="dialog-actions"><button class="button button-primary" type="submit">Update Password</button></div>
+        </form>
+    </dialog>
+
+    <dialog id="link-char-dialog" class="dialog compact-dialog">
+        <div class="dialog-heading">
+            <div><span class="eyebrow">Ownership Check</span><h2 id="link-char-title">Link Character</h2></div>
+            <button class="icon-button" type="button" id="link-char-close" aria-label="Close">x</button>
+        </div>
+        <p class="muted dialog-note">Enter the character's name and in-game password once to prove it is yours. The password is checked and never stored.</p>
+        <form id="link-char-form">
+            <label>Character Name<input id="link-char-name" type="text" required></label>
+            <label>In-Game Password<input id="link-char-pass" type="password" autocomplete="off" required></label>
+            <p class="form-error" id="link-char-err" role="alert"></p>
+            <div class="dialog-actions">
+                <button class="button button-secondary" type="button" id="link-char-cancel">Cancel</button>
+                <button class="button button-primary" type="submit">Verify &amp; Link</button>
+            </div>
+        </form>
+    </dialog>
+
+    <dialog id="new-post-dialog" class="dialog compact-dialog">
+        <div class="dialog-heading">
+            <div><span class="eyebrow">Tavern Board</span><h2>Create Post</h2></div>
+            <button class="icon-button" type="button" id="new-post-close" aria-label="Close">x</button>
+        </div>
+        <form id="new-post-form">
+            <label>Flair
+                <select id="new-post-flair">
+                    <option value="LFG">[LFG]</option>
+                    <option value="Trade">[Trade]</option>
+                    <option value="Guides">[Guides]</option>
+                    <option value="News">[News]</option>
+                </select>
+            </label>
+            <label>Character Badge<select id="new-post-char"></select></label>
+            <label>Title<input id="new-post-title" type="text" maxlength="160" required></label>
+            <label>Body<textarea id="new-post-body" rows="5" maxlength="10000" required></textarea></label>
+            <p class="form-error" id="new-post-err" role="alert"></p>
+            <div class="dialog-actions">
+                <button class="button button-secondary" type="button" id="new-post-cancel">Cancel</button>
+                <button class="button button-primary" type="submit">Publish</button>
+            </div>
+        </form>
+    </dialog>
+
+    <dialog id="image-lightbox-dialog" class="dialog detail-dialog">
+        <div class="dialog-heading">
+            <div><span class="eyebrow">Attachment</span><h2>Screenshot</h2></div>
+            <button class="icon-button" type="button" id="lightbox-close" aria-label="Close">x</button>
+        </div>
+        <img id="lightbox-img" class="lightbox-img" alt="Screenshot attachment">
     </dialog>
 
     <div class="toast-region" id="toast-region" aria-live="polite"></div>

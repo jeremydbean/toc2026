@@ -7,10 +7,10 @@
     // Views that cannot show anything without the admin token. Hidden while
     // locked, and not reachable by hash either, so a stale #host bookmark
     // lands on the overview rather than an empty page.
-    const ADMIN_VIEWS = new Set(["players", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations"]);
+    const ADMIN_VIEWS = new Set(["accounts", "players", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations"]);
 
     const VIEW_NAMES = new Set([
-        "overview", "world", "areas", "players", "gear", "leveling", "routes", "changes", "records", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
+        "overview", "characters", "board", "help", "profile", "accounts", "world", "areas", "players", "gear", "leveling", "routes", "changes", "records", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
     ]);
     const SVG_NS = "http://www.w3.org/2000/svg";
 
@@ -222,6 +222,9 @@
             clearProtectedOperations();
             if (ADMIN_VIEWS.has(state.view)) navigate("overview");
         }
+        const opsBar = byId("ops-hub-bar");
+        if (opsBar) opsBar.hidden = !(OPS_HUB_VIEWS.has(state.view) && state.authenticated);
+        document.dispatchEvent(new CustomEvent("toc:auth-changed", { detail: { authenticated: state.authenticated } }));
     }
 
     async function validateToken(silent = false) {
@@ -308,6 +311,9 @@
         document.body.classList.remove("nav-open");
     }
 
+    const WORLD_HUB_VIEWS = new Set(["world", "areas", "gear", "leveling", "routes", "changes", "records"]);
+    const OPS_HUB_VIEWS = new Set(["players", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations"]);
+
     function navigate(view, updateHash = true) {
         if (!VIEW_NAMES.has(view)) view = "overview";
         if (ADMIN_VIEWS.has(view) && !state.authenticated) view = "overview";
@@ -316,13 +322,27 @@
         if (state.view === "host" && view !== "host") stopHostMonitor();
         state.view = view;
         all(".view").forEach((item) => item.classList.toggle("is-active", item.id === `${view}-view`));
-        all(".nav-item").forEach((item) => item.classList.toggle("is-active", item.dataset.view === view));
+        all(".nav-item").forEach((item) => {
+            const v = item.dataset.view;
+            const activeNav = v === view
+                || (item.dataset.hub === "world" && WORLD_HUB_VIEWS.has(view))
+                || (item.dataset.hub === "ops" && OPS_HUB_VIEWS.has(view));
+            item.classList.toggle("is-active", activeNav);
+        });
+        all(".portal-hub-tab").forEach((tab) => {
+            if (tab.dataset.view) tab.classList.toggle("is-active", tab.dataset.view === view);
+        });
+        const worldBar = byId("world-hub-bar");
+        if (worldBar) worldBar.hidden = !WORLD_HUB_VIEWS.has(view);
+        const opsBar = byId("ops-hub-bar");
+        if (opsBar) opsBar.hidden = !(OPS_HUB_VIEWS.has(view) && state.authenticated);
         const active = byId(`${view}-view`);
         byId("page-title").textContent = active?.dataset.title || "Web Admin";
         closeNavigation();
         if (viewChanged) window.scrollTo({ top: 0, left: 0, behavior: "auto" });
         if (updateHash && location.hash !== `#${view}`) history.replaceState(null, "", `#${view}`);
         void loadView(view);
+        document.dispatchEvent(new CustomEvent("toc:view-changed", { detail: { view: state.view } }));
     }
 
     let oracleWired = false;
@@ -2917,6 +2937,16 @@
         if (!await validateToken(true)) await unlockLocalAdmin();
         navigate(location.hash.slice(1) || "overview", false);
     }
+
+    window.TocApp = {
+        navigate,
+        validateToken,
+        clearAuth,
+        openAuthDialog,
+        toast,
+        getToken: () => state.token,
+        isAuthenticated: () => state.authenticated,
+    };
 
     void init();
 })();
