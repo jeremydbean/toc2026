@@ -32318,3 +32318,14 @@
 1796581235	cmd	Astarte	51	40008	dungeon.are	standing	93	0	-	bs	soukl	They aren't here.	-	-
 1796581237	cmd	Astarte	51	40008	dungeon.are	standing	93	0	-	bs	so	Your backstab === OBLITERATES === the lost soul! [-142] // Your backstab ^^^ DESTROYS ^^^ the lost soul! [-111] // Your backstab *** DEVASTATES *** the lost soul! [-72]	-	-
 1796581257	laid	-	0	0	-	892	herb	39	a chervil leaf	24130	coven.are	scatter
+1796581276	state	Astarte	51	40008	dungeon.are	lvl=51 hp=1970/2068 mana=567/567 mv=910/910 align=-950 exp=121410 coin=1246626907 bank=0 qp=190 prac=0 train=0 stash=0/50 remorts=0
+1796581276	cmd	Astarte	51	40008	dungeon.are	fighting	95	0	fight	score		| Name:       Astarte | Level:           51 | Class:       Thief | // | Played:   187 hours | Sex:           Male | Guild:     Warrior | // | Age:       26 years | Race:         Dwarf | Castle:       None |	-	+
+1796581284	cmd	Astarte	51	40008	dungeon.are	fighting	95	0	fight	wizhelp		127 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
+1796581292	state	Astarte	51	40008	dungeon.are	lvl=51 hp=1991/2068 mana=567/567 mv=910/910 align=-950 exp=121410 coin=1246626907 bank=0 qp=190 prac=0 train=0 stash=0/50 remorts=0
+1796581292	cmd	Astarte	51	40008	dungeon.are	fighting	96	0	fight	score		| Name:       Astarte | Level:           51 | Class:       Thief | // | Played:   187 hours | Sex:           Male | Guild:     Warrior | // | Age:       26 years | Race:         Dwarf | Castle:       None |	-	+
+1796581298	coin	Astarte	51	40008	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1246626908
+1796581302	laid	-	0	0	-	894	herb	51	a piece of kelp	1821	haven.are	scatter
+1796581302	laid	-	0	0	-	895	herb	46	a juniper berry	1818	haven.are	scatter
+1796581303	cmd	Astarte	51	40008	dungeon.are	standing	96	0	-	inventory		You are carrying: //      Plain leggings //      a Cracked stiletto	-	+
+1796581305	cmd	Astarte	51	40008	dungeon.are	standing	96	0	-	look		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  The floor // slopes gently downward, worn smooth by a thousand funerals.  A faint	-	+
+1796581307	cmd	Astarte	51	40007	dungeon.are	standing	96	0	-	east		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
