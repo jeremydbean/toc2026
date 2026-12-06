@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796597219
+LogO 1796597297
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 685834
+Plyd 685912
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -59,11 +59,11 @@ Scro 22
 Room 39800
 Dungeon 13 1796592845 20793 210 0
 DRenown 54 54 0 20793 16 0 1 0 0 20793 2970 2 1 6 4 2 30 30 4 1 0 1 20 6 -
-HMV  1867 2047 542 542 916 916
-NewGold 31
-NewPlat 1663
-NewCopp 40
-NewSilv 65
+HMV  1939 2047 542 542 916 916
+NewGold 89
+NewPlat 1690
+NewCopp 44
+NewSilv 75
 BankCP 0
 IntTime 1796532091
 IntTotal 0
@@ -121,7 +121,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796597219
+LastOut  1796597297
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796582905
@@ -168,11 +168,11 @@ Prac 2
 Trai 1
 Tutorial 0 32776
 HeraldPamphlet 1
-Save  -7
+Save  -10
 Alig  -950
 Hit   32
 Dam   14
-ACs -108 -108 -120 -69
+ACs -110 -110 -122 -71
 Wimp  150
 Attr 20 16 18 18 19 10
 AMod 3 3 -1 5 -1 0
@@ -242,8 +242,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'sanctuary'  52   4   0   0        128          0
-AffD 'haste'  49   4   4   2    2097152          0
+AffD 'sanctuary'  52   3   0   0        128          0
+AffD 'haste'  48   3   4   2    2097152          0
 End
 
 #O
@@ -253,6 +253,472 @@ Wear -1
 Lev  29
 Cost 5000000
 Cond 80
+Repd 0
+End
+
+#O
+Vnum 29274
+Nest 1
+Wear -1
+Lev  51
+Cost 10000000
+Cond 100
+Repd 0
+Spell 3 'giant strength'
+End
+
+#O
+Vnum 3091
+Nest 1
+Wear -1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'fly'
+End
+
+#O
+Vnum 3091
+Nest 1
+Wear -1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'fly'
+End
+
+#O
+Vnum 3091
+Nest 1
+Wear -1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'fly'
+End
+
+#O
+Vnum 3091
+Nest 1
+Wear -1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'fly'
+End
+
+#O
+Vnum 3091
+Nest 1
+Wear -1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'fly'
+End
+
+#O
+Vnum 3091
+Nest 1
+Wear -1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'fly'
+End
+
+#O
+Vnum 7204
+Nest 1
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+Spell 1 'cure critical'
+Spell 2 'invis'
+Spell 3 'word of recall'
+End
+
+#O
+Vnum 7204
+Nest 1
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+Spell 1 'cure critical'
+Spell 2 'invis'
+Spell 3 'word of recall'
+End
+
+#O
+Vnum 4717
+Nest 1
+Wear -1
+Lev  10
+Cost 1500000
+Cond 100
+Repd 0
+Spell 1 'shroud'
+Spell 2 'blindness'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39915
+Nest 1
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 7649
+Nest 1
+Wear -1
+Lev  45
+Cost 9500000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 16046
+Nest 1
+Wear -1
+Lev  9
+Cost 110000
+Cond 100
+Repd 0
+Spell 3 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39914
+Nest 1
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 0
+Spell 1 'heal'
+End
+
+#O
+Vnum 39915
+Nest 1
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 24581
+Nest 1
+Wear -1
+Lev  51
+Cost 15000000
+Cond 95
 Repd 0
 End
 
@@ -347,16 +813,6 @@ Wear 2
 Lev  51
 Cost 15000000
 Cond 93
-Repd 0
-End
-
-#O
-Vnum 24581
-Nest 0
-Wear -1
-Lev  51
-Cost 15000000
-Cond 95
 Repd 0
 End
 
@@ -484,7 +940,7 @@ Name superior greaves branani magic~
 ShD  Superior greaves of Branani~
 Desc Superior greaves of Branani lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  51
 Cost 27581004
 Cond 100
@@ -496,46 +952,6 @@ ExDe superior greaves branani magic provenance~ Superior greaves of Branani, ite
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796582009000.
 ~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 0
-Spell 1 'heal'
 End
 
 #O
@@ -557,79 +973,6 @@ ExDe sturdy band common provenance~ a Sturdy band, item level 52.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn greaves junk~
-ShD  Battleworn greaves~
-Desc Battleworn greaves lie here.~
-Wear 7
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 52.
-Quality: junk; made for a cleric.
-Found by Astarte on floor 1 of The Echoing Deep (run 13), 2026-12-06; serial 1796592738000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
 Vnum 39824
 Nest 0
 Name stout helm magic~
@@ -647,409 +990,6 @@ ExDe stout helm magic provenance~ a Stout helm, item level 52.
 Quality: magic; made for a thief.
 Found by Astarte on floor 2 of The Echoing Deep (run 13), 2026-12-06; serial 1796594729000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 16046
-Nest 0
-Wear -1
-Lev  9
-Cost 110000
-Cond 100
-Repd 0
-Spell 3 'refresh'
-End
-
-#O
-Vnum 7649
-Nest 0
-Wear -1
-Lev  45
-Cost 9500000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name keen dirk magic~
-ShD  a Keen dirk~
-Desc A Keen dirk lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen dirk magic provenance~ a Keen dirk, item level 51.
-Quality: magic; made for a thief.
-Found by Astarte on floor 1 of The Sunken Sanctum of Itzal (run 3), 2026-12-03; serial 1796339240000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 0
-Spell 1 'heal'
-End
-
-#O
-Vnum 39805
-Nest 0
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 4717
-Nest 0
-Wear -1
-Lev  10
-Cost 1500000
-Cond 100
-Repd 0
-Spell 1 'shroud'
-Spell 2 'blindness'
-End
-
-#O
-Vnum 7204
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-Spell 1 'cure critical'
-Spell 2 'invis'
-Spell 3 'word of recall'
-End
-
-#O
-Vnum 24223
-Nest 0
-ExtF 0
-Wear -1
-Lev  26
-Cost 0
-Cond 100
-Repd 0
-Val  7 9 5 3 0
-Affect -1 26 -1 -4 2 0 0
-End
-
-#O
-Vnum 7204
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-Spell 1 'cure critical'
-Spell 2 'invis'
-Spell 3 'word of recall'
-End
-
-#O
-Vnum 3091
-Nest 0
-Wear -1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'fly'
-End
-
-#O
-Vnum 3091
-Nest 0
-Wear -1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'fly'
-End
-
-#O
-Vnum 3091
-Nest 0
-Wear -1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'fly'
-End
-
-#O
-Vnum 3091
-Nest 0
-Wear -1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'fly'
-End
-
-#O
-Vnum 3091
-Nest 0
-Wear -1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'fly'
-End
-
-#O
-Vnum 3091
-Nest 0
-Wear -1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'fly'
-End
-
-#O
-Vnum 29274
-Nest 0
-Wear -1
-Lev  51
-Cost 10000000
-Cond 100
-Repd 0
-Spell 3 'giant strength'
 End
 
 #END
