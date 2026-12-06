@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796584688
+LogO 1796584723
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -48,7 +48,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 679357
+Plyd 679392
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -57,11 +57,11 @@ MeleeRatio 1413 80
 Scro 22
 Room 39800
 Dungeon 12 1796581835 20793 50 0
-DRenown 12 12 0 20793 4 0 0 0 0 20793 2970 0 1 6 1 2 30 24 4 1 0 1 20 3 -
-HMV  2068 2080 567 592 910 916
+DRenown 12 12 0 20793 4 0 0 0 0 20793 2970 0 1 6 1 2 30 25 4 1 0 1 20 3 -
+HMV  2077 2080 570 592 916 916
 NewGold 62
 NewPlat 1206
-NewCopp 227
+NewCopp 228
 NewSilv 400067
 BankCP 0
 IntTime 1796532091
@@ -70,7 +70,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 112
+AchKills 113
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796584688
+LastOut  1796584723
 Rested 1058 0
 Daily 0 0 0 0 0
 SesLogin 1796580627
@@ -238,8 +238,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'haste'  36  40   4   2    2097152          0
-AffD 'sanctuary'  40  40   0   0        128          0
+AffD 'haste'  36  39   4   2    2097152          0
+AffD 'sanctuary'  40  39   0   0        128          0
 End
 
 #O
