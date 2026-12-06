@@ -31662,3 +31662,15 @@
 1796519658	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	compare	glo	A) Grim gloves of the Hawk [Magic], item level 14 // B) comfortable leather gloves, item level 8 (worn) //                        A            B	-	+
 1796519663	laid	-	0	0	-	1133	herb	38	a foxglove flower	13530	hell.are	scatter
 1796519663	laid	-	0	0	-	1134	component	64	a manticore's spine	1806	haven.are	scatter
+1796519669	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	wear	glo	You stop using comfortable leather gloves. // You wear Grim gloves of the Hawk on your hands.	-	-
+1796519677	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	drop	gl	You drop comfortable leather gloves.	-	-
+1796519680	coin	Ravagger	14	40001	dungeon.are	+16	loot	sacrifice	-	9701711
+1796519680	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	sacrifice	glo	The Gods give you 16 copper coins for your sacrifice.	-	-
+1796519681	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	look		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1796519687	refused	Ravagger	14	40001	dungeon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796519692	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	open	s	It's locked.	-	-
+1796519695	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	unlock	s	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1796519697	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	look		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1796519701	cmd	Ravagger	14	40000	dungeon.are	standing	100	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  A crude fire pit // holds ashes that are not quite cold.  The way you came in is a slope of	-	+
+1796519702	cmd	Ravagger	14	40001	dungeon.are	standing	100	0	-	east		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1796519703	cmd	Ravagger	14	40002	dungeon.are	standing	100	0	-	east		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
