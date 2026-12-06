@@ -31635,3 +31635,9 @@
 1796519378	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	help	dung	HYRULE DUNGEONS // Hyrule lies inside the arcade cabinet in the Games Room on the university // campus: ENTER CABINET.  RECALL works on its open land, not in the nine	-	+
 1796519410	cmd	Ravagger	14	39800	dungeon.are	standing	100	0	-	read	pam	A folded pamphlet, stamped with the Dungeon Warden's seal, reads: //   THE DUNGEONS BENEATH THE HALL OF HEROES //   From the centre of Oak Tree Square go DOWN, then EAST, to the hall	-	+
 1796519440	laid	-	0	0	-	1120	herb	40	a clove	1612	wyvern.are	scatter
+1796519468	area	Ravagger	14	8	limbo.are	dungeon.are	limbo.are	104	pray
+1796519468	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	pray		You bow your head in prayer.  The world falls away in a curl of incense, and you open your eyes somewhere else. // The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the	-	+
+1796519501	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	pray	for battle	You are already in her sanctum.	-	-
+1796519503	cmd	Ravagger	14	8	limbo.are	standing	100	0	-	look		The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the // world.  Candles gutter in the corners, their smoke mingling with the sweet	-	+
+1796519515	laid	-	0	0	-	1122	herb	52	an asparagus shoot	1816	haven.are	scatter
+1796519515	laid	-	0	0	-	1123	component	55	a unicorn horn	6562	dwarves.are	scatter
