@@ -63,7 +63,7 @@ int main( void )
 
     /* The basics. */
     {
-        int x;
+        int x = 0;
 
         expect( memtrack_state( NULL, 1 ) == MEMTRACK_UNKNOWN, "NULL unknown", 0 );
         expect( memtrack_state( &x, 1 ) == MEMTRACK_UNKNOWN, "stack unknown", 0 );
@@ -89,7 +89,7 @@ int main( void )
 
     /* Serials: what tells a reused address from the one a pointer named. */
     {
-        int x, y;
+        int x = 0, y = 0;
         uint64_t s1, s2, s3, got;
 
         expect( memtrack_serial( &x, 1 ) == 0, "no serial unregistered", 0 );
@@ -121,7 +121,7 @@ int main( void )
 
     /* Stand-ins: live while in use, never released, gone after. */
     {
-        int s;
+        int s = 0;      /* only its address is used; clang 21 warns on an uninitialised const pointer */
         size_t now;
         uint64_t ever;
 
