@@ -33329,3 +33329,43 @@
 1796597283	cmd	Astarte	52	40091	dungeon.are	fighting	92	0	fight	autoloot		Automatic corpse looting set.	-	-
 1796597297	laid	-	0	0	-	1179	component	88	a vial of green slime	4368	dresden.are	scatter
 1796597298	cmd	Astarte	52	40091	dungeon.are	fighting	94	0	fight	look		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597302	cmd	Astarte	52	40091	dungeon.are	fighting	94	0	fight	peace		All is peaceful.	-	-
+1796597303	cmd	Astarte	52	40091	dungeon.are	standing	94	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (0/15 cleared), 26 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Grath the Bone-Gnawer: Vampiric.	-	+
+1796597304	cmd	Astarte	52	40091	dungeon.are	standing	94	0	-	kill	foe	A Black Troll dodges your attack. // A Black Troll dodges your attack. // A Black Troll dodges your attack.	-	+
+1796597306	refused	Astarte	52	40091	dungeon.are	fighting	94	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796597307	cmd	Astarte	52	40091	dungeon.are	fighting	94	0	fight	peace		All is peaceful.	-	-
+1796597307	cmd	Astarte	52	40091	dungeon.are	standing	94	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (0/15 cleared), 26 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Grath the Bone-Gnawer: Vampiric.	-	+
+1796597308	cmd	Astarte	52	40090	dungeon.are	standing	94	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.  The way you came in is a slope of	-	+
+1796597308	cmd	Astarte	52	40090	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1796597310	cmd	Astarte	52	40091	dungeon.are	standing	94	0	-	east		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597310	cmd	Astarte	52	40091	dungeon.are	standing	94	0	-	get	all	I see nothing here.	-	-
+1796597311	cmd	Astarte	52	40091	dungeon.are	standing	94	0	-	kill	foe	A Black Troll dodges your attack. // Your stab mauls a Black Troll. [-24] // A Black Troll dodges your attack.	-	+
+1796597314	cmd	Astarte	52	40091	dungeon.are	fighting	95	0	fight	look		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597315	coin	Astarte	52	40091	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	1690897546
+1796597315	cmd	Astarte	52	40091	dungeon.are	standing	95	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (1/15 cleared), 26 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Grath the Bone-Gnawer: Vampiric.	-	+
+1796597316	cmd	Astarte	52	40092	dungeon.are	standing	95	0	-	east		A Healing Room //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.  This is a healing room.  Nothing	-	+
+1796597317	cmd	Astarte	52	40093	dungeon.are	standing	95	0	-	east		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1796597319	cmd	Astarte	52	40093	dungeon.are	standing	95	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // An iron golem parries your attack.	-	+
+1796597323	cmd	Astarte	52	40093	dungeon.are	fighting	95	0	fight	peace		All is peaceful.	-	-
+1796597323	cmd	Astarte	52	40093	dungeon.are	standing	95	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (1/15 cleared), 26 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Grath the Bone-Gnawer: Vampiric.	-	+
+1796597324	cmd	Astarte	52	40093	dungeon.are	standing	95	0	-	look		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1796597325	cmd	Astarte	52	40092	dungeon.are	standing	95	0	-	west		A Healing Room //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.  This is a healing room.  Nothing	-	+
+1796597326	cmd	Astarte	52	40091	dungeon.are	standing	95	0	-	west		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597327	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.  The way you came in is a slope of	-	+
+1796597329	got	Astarte	52	40090	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1796597329	got	Astarte	52	40090	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1796597329	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key. // You can't take that.	-	-
+1796597329	cmd	Astarte	52	40091	dungeon.are	standing	95	0	-	east		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597331	cmd	Astarte	52	40091	dungeon.are	standing	95	0	-	look	in cor	Corpse of a Black Troll contains: //      Nothing.	-	-
+1796597333	coin	Astarte	52	40091	dungeon.are	+98	loot	sacrifice	-	1690897644
+1796597333	cmd	Astarte	52	40091	dungeon.are	standing	95	0	-	sacrifice	cor	The Gods give you 98 copper coins for your sacrifice.	-	-
+1796597334	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.  The way you came in is a slope of	-	+
+1796597337	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	autoloot		Autolooting removed.	-	-
+1796597337	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	autogold		Autogold removed.	-	-
+1796597337	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (1/15 cleared), 26 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Grath the Bone-Gnawer: Vampiric.	-	+
+1796597337	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	autoloot		Automatic corpse looting set.	-	-
+1796597338	cmd	Astarte	52	40090	dungeon.are	standing	95	0	-	autogold		Automatic gold looting set.	-	-
+1796597339	cmd	Astarte	52	40091	dungeon.are	standing	95	0	-	east		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1796597340	cmd	Astarte	52	40092	dungeon.are	standing	95	0	-	east		A Healing Room //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.  This is a healing room.  Nothing	-	+
+1796597341	cmd	Astarte	52	40093	dungeon.are	standing	95	0	-	east		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1796597343	cmd	Astarte	52	40093	dungeon.are	standing	95	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An iron golem! [-116] // An iron golem dodges your attack. // Your stab injures An iron golem. [-15]	-	-
