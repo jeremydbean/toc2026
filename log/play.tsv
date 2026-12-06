@@ -32054,3 +32054,20 @@
 1796570641	area	Misery	54	39800	dungeon.are	dresden.are	dungeon.are	10	east
 1796570641	cmd	Misery	54	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796570645	cmd	Misery	54	40000	dungeon.are	standing	100	30	-	dungeon	start	Found for you: a Plain breastplate. // Not an upgrade: -6% toughness over the Hero's Tunic. // Found for you: Sound boots.	-	+
+1796570647	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	look		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570649	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	who		[54 Dwarf   Kngt  ] [*Fors] Misery... the man, the myth, the legend.  // Players found: 1	-	-
+1796570650	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	who		[54 Dwarf   Kngt  ] [*Fors] Misery... the man, the myth, the legend.  // Players found: 1	-	-
+1796570650	state	Misery	54	40000	dungeon.are	lvl=54 hp=2368/2368 mana=985/985 mv=366/368 align=-1000 exp=177312 coin=7501588382 bank=1179121269096 qp=347 prac=0 train=0 stash=0/50 remorts=0
+1796570650	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	score		| Name:        Misery | Level:           54 | Class:      Thief | // | Played:   468 hours | Sex:         Female | Guild:      Thief | // | Age:       40 years | Race:         Dwarf | Castle:      Fors |	-	+
+1796570654	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	look		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1796570661	cmd	Misery	54	40000	dungeon.are	standing	100	0	-	who		That's not a valid race or class.	-	-
+1796570675	cmd	Misery	54	40002	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1796570676	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1796570677	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	east		A towering, black scaled demon lunges into your path before you can get away! // You dodge A towering, black scaled demon's attack.	-	-
+1796570678	coin	Misery	54	40005	dungeon.are	+5895606344	bank	interest	bank	1192518463822
+1796570678	laid	-	0	0	-	861	herb	41	a sprig of mistletoe	6321	arac.are	scatter
+1796570678	laid	-	0	0	-	862	herb	40	a clove	6328	arac.are	scatter
+1796570678	coin	Misery	54	40005	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	1192518463823
+1796570679	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796570681	cmd	Misery	54	40005	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796570682	cmd	Misery	54	40002	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it.	-	+
