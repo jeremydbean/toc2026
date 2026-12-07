@@ -33581,3 +33581,12 @@
 1796602007	laid	-	0	0	-	1311	herb	52	an asparagus shoot	8804	kerofk.are	scatter
 1796602099	cmd	Astarte	52	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796602100	laid	-	0	0	-	1312	component	81	a vial of squid ink	24510	abyss.are	scatter
+1796602107	cmd	Astarte	52	40000	dungeon.are	standing	100	8	-	dungeon	start hard	Found for you: Fine leggings. // About the same as Superior greaves of Branani. // Found for you: Fine leggings.	-	+
+1796602110	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autoloot		Autolooting removed.	-	-
+1796602111	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autogold		Autogold removed.	-	-
+1796602111	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	dungeon		Fort Ransom (Hard), floor 1 of 5 at level 52 (0/19 cleared), 140 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1796602111	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autoloot		Automatic corpse looting set.	-	-
+1796602111	cmd	Astarte	52	40000	dungeon.are	standing	100	0	-	autogold		Automatic gold looting set.	-	-
+1796602113	cmd	Astarte	52	40021	dungeon.are	standing	100	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1796602114	cmd	Astarte	52	40021	dungeon.are	standing	100	0	-	kill	foe	The Lookout dodges your attack. // The Lookout parries your attack. // The Lookout dodges your attack.	-	-
+1796602117	cmd	Astarte	52	40021	dungeon.are	fighting	100	0	fight	affect		You are affected by: // Spell: 'titanic' modifies experience by 50 for permanent. // Spell: 'titanic' modifies moves by 3664 for permanent.	-	+
