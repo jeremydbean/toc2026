@@ -120,7 +120,8 @@ See also: MUDLET, WALK, WALKTO, EXITS, SEARCH, MAPS
 Mudlet is the recommended desktop client.  Make a profile for
 timesofchaos.com, port 9000, and leave "Enable GMCP" and "Allow server to
 install script packages" on: the game installs its interface and world map
-and offers updates by itself.
+and offers updates by itself.  For an encrypted connection, use port 9443
+instead and tick Secure in the profile; everything else is the same.
 
 Mudlet commands (local aliases; they do nothing in other clients):
   tocgui status          package version, GMCP state and these commands

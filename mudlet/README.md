@@ -18,7 +18,8 @@ names `mudlet/toc-world-map.xml` on GitHub. The package provides:
 
 Players normally do not need to install anything manually. In Mudlet, leave
 **Enable GMCP** and **Allow server to install script packages** enabled, create
-a profile for `timesofchaos.com` port `9000`, and connect. The local Mudlet
+a profile for `timesofchaos.com` port `9000`, and connect (or port `9443`
+with **Secure** ticked for TLS). The local Mudlet
 alias `tocgui off` hides the interface and `tocgui on` restores it.
 `tocgui status` (or `tocgui` alone) reports the installed package version and
 whether GMCP data is active, and lists the other commands: `tocgui levels`,

@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261207tlsport 2026-12-07
+You can now connect securely (TLS) on port 9443: in Mudlet, use
+timesofchaos.com port 9443 and tick Secure.  Port 9000 works as before.
+
 @ 20261207mudletgauge 2026-12-07
 Mudlet package 1.5.23: the hit point gauge no longer throws a Lua error
 on every update, and turns red again at a quarter health or less.

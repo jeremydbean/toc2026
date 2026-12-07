@@ -9665,3 +9665,10 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - Sleep: `room_regen_factor` (update.c) doubles regeneration asleep in any dungeon room and makes it six times in a floor's Healing Room (which has both regen flags); elsewhere a regen room is still twice.
 - Creature hit points: `dscale_level_taper` (dungeon_rules.c) tapers them from level 30 (unchanged) to 50+ (trash 0.55, guardians and bosses 0.70); Hard alone uses `DSCALE_HARD_SOLO_HP` (1.1) for hard.hp. Evidence: a level 53 thief of median gear took 60-85 s per ordinary fight and up to 7 minutes per guardian (log/play.tsv, runs 13-16).
 - DUNGEON ENTER is DUNGEON START.
+
+## TLS player port live (Dec 7, 2026)
+- `timesofchaos.com:9443` (Mudlet Secure) is live: nginx stream (`/etc/nginx/toc-stream.d/toc-tls.conf`, from `deploy/windows-vm/toc-tls.conf`) terminates TLS 1.2/1.3 and sends PROXY v1 from 127.0.0.2 to the game's loopback backend `127.0.0.1:9002`. Port 9000 is unchanged.
+- Host config: `/etc/toc/game.env` (root 0600, read by `toc-game.service` via `EnvironmentFile=-`) holds `TOC_TLS_BACKEND_PORT=9002` and `TOC_MSSP_TLS_PORT=9443` (MSSP sends `TLS 9443`). Changing it needs a game restart.
+- Certificates are Caddy's, copied by `toc-tls-cert-sync` (daily timer, fingerprint change only, rollback on failure); `toc-tls-check` (daily) reports health. Ubuntu's default nginx site is disabled (Caddy owns 80/443); `toc-tls-setup --rollback` undoes the nginx side.
+- Installing nginx on a host where Caddy holds port 80: block service start during `apt-get install` (temporary `/usr/sbin/policy-rc.d` that exits 101), or the package's postinst fails to start nginx and dpkg errors.
+- Firewall: iptables INPUT ACCEPT for TCP 9443 sits before the final REJECT (saved with `netfilter-persistent`), and the OCI security list allows TCP 9443.

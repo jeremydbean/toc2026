@@ -34,7 +34,8 @@ Mudlet's reviewers tested the package and asked for two things:
   `tocMudlet.core`; `tests/mudlet_ui_spec.lua` covers it.
 - **Banner:** `mudlet/toc-banner-480x120.png` (480x120 PNG), built from the
   icon by `tools/build_mudlet_banner.py`.
-- Optional, not done: a TLS port (see "Secure (TLS) port" below).
+- **TLS port:** live on 2026-12-07 at `timesofchaos.com:9443` (tick
+  Secure); MSSP advertises `TLS 9443`.
 
 ## Status: 2026-11-07
 
@@ -49,7 +50,7 @@ page asks for is in place; two steps are the owner's.
 | Vitals along the top | HP, mana, moves and experience gauges |
 | Tabbed chat | Chat, Tells, Here and Items tabs, fed by Comm.Channel |
 | Interface can be turned off, said at creation | TOCGUI OFF / ON, named to every new character |
-| Secure (TLS) port | not yet -- planned, on hold (`.github/SECURITY.md`) |
+| Secure (TLS) port | `timesofchaos.com:9443`, live 2026-12-07; MSSP sends `TLS 9443` (`.github/SECURITY.md`) |
 
 What the game speaks to Mudlet beyond that (2026-11-07):
 

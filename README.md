@@ -132,13 +132,15 @@ To reach the live public server instead of a local copy, use
 `https://timesofchaos.com/` for the dashboard (Caddy serves the website on
 the standard ports there; the dashboard itself listens on the host's
 loopback). The game itself is `timesofchaos.com` port `9000` for any MUD
-client.
+client, or port `9443` for TLS (Mudlet's **Secure** box, or any client that
+speaks TLS).
 
 ### Mudlet (Recommended Desktop Client)
 
 Leave **Enable GMCP** and **Allow server to install script packages** enabled,
 then connect to `timesofchaos.com` port `9000` (or `localhost:9000` for a
-local server). The server automatically supplies the official package and its
+local server). For an encrypted connection use port `9443` and tick
+**Secure**. The server automatically supplies the official package and its
 world atlas (7,515 rooms in 91 map areas, recounted 2026-11-30). The interface
 includes live health, mana, movement, and experience gauges plus an embedded
 mapper. The atlas sits under a discovery fog: the map shows only the rooms the

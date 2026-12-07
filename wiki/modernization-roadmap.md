@@ -2393,7 +2393,7 @@ Command boundary:
 
 | capability | plain Telnet (port 9000) | Mudlet (9000; Secure box planned) | browser (`/client`, 9001 WebSocket bridge) |
 | --- | --- | --- | --- |
-| transport security | none | none today; TLS port planned and on hold (`.github/SECURITY.md` "Planned: A TLS Player Port", nginx stream + PROXY v1, outside the game loop) | plain HTTP/WS on the live host today; HTTPS is a separate project |
+| transport security | none | TLS on port 9443 since 2026-12-07 (`.github/SECURITY.md` "Planned: A TLS Player Port", nginx stream + PROXY v1, outside the game loop); 9000 stays plain | plain HTTP/WS on the live host today; HTTPS is a separate project |
 | colour | COLOR ON/OFF, 16/256/true colour downgraded by MTTS | same; palette names mirrored in `GAME_COLOUR` | same; themes draw 0-15, exact 256/true colour |
 | output charset | ASCII | ASCII | ASCII (decoded as Latin-1) |
 | input charset | high bytes dropped today (P9.3) | same | Latin-1 with `?` replacement, then dropped (P9.3) |

@@ -486,9 +486,20 @@ back; [disaster-recovery.md](../wiki/disaster-recovery.md) "The website".
 
 ## Planned: A TLS Player Port For Mudlet's Secure Box
 
-**Status: approved, not built yet** (owner, 2026-12-07: take it off hold;
-the public TLS port is **9443**, the game's loopback backend **9002**).
-Earlier: on hold since 2026-11-07. **Certificates come from Caddy**, not
+**Status: built and live, 2026-12-07** at `timesofchaos.com:9443`
+(Mudlet's Secure box). nginx (1.24, Ubuntu's `nginx` and
+`libnginx-mod-stream`) terminates TLS 1.2/1.3 on 9443 and sends PROXY v1
+to the game's loopback-only backend on `127.0.0.1:9002`;
+`/etc/toc/game.env` (root, 0600) sets `TOC_TLS_BACKEND_PORT=9002` and
+`TOC_MSSP_TLS_PORT=9443`, so MSSP advertises `TLS 9443`. Installed with
+`toc-tls-setup --disable-default-site`; `toc-tls-cert-sync` and
+`toc-tls-check` run on daily timers; iptables INPUT and the OCI security
+list both accept TCP 9443. Verified: certificate and hostname check, TLS
+1.1 refused, plain TCP gets no game output, `nginx` reload keeps open
+sessions, and a Mudlet Secure login shows `(tls)` with the player's own
+address in SOCKETS and DNS LIST. Decided by the owner on 2026-12-07 (off
+hold; public port **9443**, backend **9002**); on hold 2026-11-07 to
+2026-12-07. **Certificates come from Caddy**, not
 certbot: since 2026-11-12 Caddy holds ports 80 and 443 for the website and
 already gets and renews the Let's Encrypt certificate for
 `timesofchaos.com` (under
@@ -498,9 +509,8 @@ changes and publishes it to nginx with the release/rollback steps of the
 deploy hook below; certbot, the port-80 nginx server and the ACME webroot
 described below are not needed. Host survey (2026-12-07): Ubuntu 24.04
 aarch64; nginx and `libnginx-mod-stream` 1.24 available, not installed;
-nothing on 9443 or 9002; `unattended-upgrades` active. Until this ships,
-port 9000 stays the only native-client port and nothing advertises
-another.
+nothing on 9443 or 9002; `unattended-upgrades` active. Port 9000 stays
+open as before; 9443 is an addition, not a replacement.
 
 Every claim below is marked one of three ways:
 
@@ -1252,9 +1262,9 @@ legacy compatibility when implemented carefully:
 
 1. Argon2id password hashes (SHA-512 crypt with login migration from DES is
    done, 2026-11-07).
-2. A TLS-capable player endpoint. Planned and on hold (owner, 2026-11-07:
-   "keep it on the table for a future project"); the implementation-ready
-   plan is "Planned: A TLS Player Port For Mudlet's Secure Box" above.
+2. A TLS-capable player endpoint. Done: live on port 9443 since
+   2026-12-07; see "Planned: A TLS Player Port For Mudlet's Secure Box"
+   above (the heading keeps its name so references still find it).
 3. Authentication and authorization for every dashboard route, especially the
    MUD WebSocket bridge and detailed world data.
 4. CSRF protection where applicable (done for cookie-authenticated
