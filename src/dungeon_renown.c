@@ -1061,6 +1061,7 @@ static OBJ_DATA *drn_draught( int level )
     obj->value[1] = sn;
     obj->value[2] = -1;
     obj->value[3] = -1;
+    obj->value[4] = DRAUGHT_HEAL;
     obj->name = str_dup( "draught potion healing" );
     obj->short_descr = str_dup( name );
     snprintf( buf, sizeof(buf), "%s lies here.", name );

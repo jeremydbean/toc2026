@@ -2303,31 +2303,42 @@ static OBJ_DATA *dl_roll_consumable( int level )
     OBJ_INDEX_DATA *p;
     OBJ_DATA *obj;
     const char *spell, *name, *keys;
-    int sn, roll = number_range( 1, 100 );
+    int sn, kind = 0, roll = number_range( 1, 100 );
     bool scroll = false;
 
     if ( number_range( 1, 1000 ) > (int) ( 10 * dl_field( "loot.trash.extra", "consumable", 0, 10.0 ) ) )
         return NULL;
-    if ( roll <= 15 )
+    /* Healing and mana draughts most of the time, as Diablo drops its
+       potions (owner, Dec 6, 2026). */
+    if ( roll <= 8 )
     {
         spell = "identify";
         name = "a scroll of plain sight";
         keys = "scroll plain sight";
         scroll = true;
     }
-    else if ( roll <= 35 )
+    else if ( roll <= 15 )
     {
         spell = "refresh";
         name = "a draught of second wind";
         keys = "draught potion second wind";
     }
-    else
+    else if ( roll <= 60 )
     {
         spell = level < 15 ? "cure light" : level < 30 ? "cure serious"
               : level < 45 ? "cure critical" : "heal";
         name = level < 15 ? "a pale healing draught" : level < 30 ? "a healing draught"
              : level < 45 ? "a strong healing draught" : "a draught of deep healing";
         keys = "draught potion healing";
+        kind = DRAUGHT_HEAL;
+    }
+    else
+    {
+        spell = "restore mana";
+        name = level < 15 ? "a pale mana draught" : level < 30 ? "a mana draught"
+             : level < 45 ? "a strong mana draught" : "a draught of deep mana";
+        keys = "draught potion mana";
+        kind = DRAUGHT_MANA;
     }
     if ( ( sn = skill_lookup( spell ) ) <= 0
     ||   ( p = get_obj_index( scroll ? OBJ_VNUM_DUNGEON_SCROLL : OBJ_VNUM_DUNGEON_POTION ) ) == NULL )
@@ -2338,6 +2349,7 @@ static OBJ_DATA *dl_roll_consumable( int level )
     obj->value[1] = sn;
     obj->value[2] = -1;
     obj->value[3] = -1;
+    obj->value[4] = kind;
     obj->name = str_dup( keys );
     obj->short_descr = str_dup( name );
     {
@@ -2349,6 +2361,30 @@ static OBJ_DATA *dl_roll_consumable( int level )
     }
     obj->cost = dloot_kill_value( level ) / 2;
     return obj;
+}
+
+/* A healing or mana draught drunk: a share of the most back on top of
+   its spell (owner, Dec 6, 2026). */
+void dungeon_draught_quaffed( CHAR_DATA *ch, int kind )
+{
+    int pct = (int) dl_field( "loot.draught", "restore", 0, 30.0 );
+    int gain;
+
+    if ( ch == NULL || ch->in_room == NULL || IS_NPC(ch) )
+        return;
+    if ( kind == DRAUGHT_HEAL && ch->hit < ch->max_hit )
+    {
+        gain = UMIN( ch->max_hit - ch->hit, UMAX( 1, ch->max_hit * pct / 100 ) );
+        ch->hit += gain;
+        update_pos( ch );
+        send_to_char( "Warmth floods through you and your wounds close.\n\r", ch );
+    }
+    else if ( kind == DRAUGHT_MANA && ch->mana < ch->max_mana )
+    {
+        gain = UMIN( ch->max_mana - ch->mana, UMAX( 1, ch->max_mana * pct / 100 ) );
+        ch->mana += gain;
+        send_to_char( "Your mind clears as power wells back into you.\n\r", ch );
+    }
 }
 
 void dungeon_loot_context( int run_id, int floor, const char *where )

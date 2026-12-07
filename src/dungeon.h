@@ -48,6 +48,12 @@
 /* Normal's warding shrine at each floor's entry: haste and sanctuary, once
    a floor for each member (owner, Dec 6, 2026). */
 #define OBJ_VNUM_DUNGEON_WARD   39809
+/* A draught's kind, in its value[4] (owner, Dec 6, 2026): healing and
+   mana draughts give back a share of the drinker's most hit points or
+   mana as well as casting their spell, Diablo's potions in ToC. */
+#define DRAUGHT_HEAL 1
+#define DRAUGHT_MANA 2
+void  dungeon_draught_quaffed ( CHAR_DATA *ch, int kind );   /* do_quaff */
 /* Item template stubs for wave B's loot: 39820 weapon to 39836 stone. */
 #define OBJ_VNUM_DUNGEON_ITEM_LO 39820
 #define OBJ_VNUM_DUNGEON_ITEM_HI 39836

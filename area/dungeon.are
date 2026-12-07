@@ -5,6 +5,7 @@
 Syntax: dungeon                 how your run stands, or whether you may start
         dungeon start [hard]    start a run, with your group in the hall
         dungeon start nightmare <tier>   a Nightmare tier (HELP NIGHTMARE)
+        dungeon enter [hard]    the same as DUNGEON START
         dungeon join <leader>   join your group leader's run
         dungeon leave           leave the run, and go back to the hall
         dungeon return          back to the start of your run's floor
@@ -48,11 +49,16 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     death: DUNGEON RETURN takes you back, from anywhere a recall would
     work.  If everyone is out, the dungeon collapses in five minutes; a
     run lasts at most 120 minutes.  A vault key stays in its run.
-  - Every floor has one Healing Room, a few steps from where you come in
-    (the map marks it H).  Nothing is placed to fight you there; resting
-    or sleeping heals hit points and mana twice as fast, a spring gives
+  - Sleeping anywhere in a dungeon heals hit points and mana twice as
+    fast, as a healing room does.  Every floor has one Healing Room, a
+    few steps from where you come in (the map marks it H).  Nothing is
+    placed to fight you there; sleeping there heals three times as fast
+    as elsewhere in the dungeon (resting, twice as fast), a spring gives
     water (DRINK SPRING, or FILL a waterskin), and a wicker basket holds
     bread: one loaf is a full meal.
+  - Creatures often drop healing and mana draughts: QUAFF HEALING or
+    QUAFF MANA gives back almost a third of your most hit points or mana
+    at once, in a fight or out of one.
   - In a Normal run, a warding shrine stands where you come in on every
     floor: DUNGEON SHRINE there gives you haste and sanctuary for an
     hour, once a floor for each of you.  Take it before you go on: it

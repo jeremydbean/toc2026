@@ -4750,8 +4750,13 @@ void do_quaff( CHAR_DATA *ch, char *argument )
 	int sn3    = obj->value[3];
 	int olevel = obj->value[0];
 	int vnum   = obj->pIndexData != NULL ? obj->pIndexData->vnum : 0;
+	int kind   = obj->value[4];
 
 	extract_obj( obj );
+
+	/* A dungeon's healing or mana draught: its share first (dungeon.h). */
+	if ( vnum == OBJ_VNUM_DUNGEON_POTION )
+	    dungeon_draught_quaffed( ch, kind );
 
 	obj_cast_spell( sn1, olevel, ch, ch, NULL );
 	if ( ch->in_room == NULL ) return;

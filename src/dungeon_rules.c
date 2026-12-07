@@ -1383,6 +1383,7 @@ static const DTUNE_LOOT_FIELD dtune_loot_fields[] =
     { "loot.trash.extra", "consumable", 1, 'd', 0, 100 },
     { "loot.trash.extra", "coin", 1, 'd', 0, 100 },
     { "loot.trash.extra", "gem", 1, 'd', 0, 100 },
+    { "loot.draught", "restore", 1, 'd', 0, 100 },
     DT_QUALITIES( "tier.mini", 1, 'd', 0, DT_WEIGHT_MAX ),
     { "tier.mini", "gem", 1, 'd', 0, 100 },
     { "tier.vault", "gem", 1, 'd', 0, 100 },

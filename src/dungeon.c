@@ -5261,7 +5261,8 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
     }
     if ( dungeon_staff( ch, arg, argument ) )
         return;
-    if ( !str_cmp( arg, "start" ) )
+    /* DUNGEON ENTER is DUNGEON START (owner, Dec 6, 2026). */
+    if ( !str_cmp( arg, "start" ) || !str_cmp( arg, "enter" ) )
     {
         char word[MAX_INPUT_LENGTH];
 
@@ -6216,7 +6217,8 @@ static void dungeon_healing_room( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *room
     drng_seed( &hr, run->seed, DRNG_HEAL, 100u + (uint32_t) f );
     dungeon_room_retext( run, room, DFEAT_NONE, "A Healing Room",
         "This is a healing room.  Nothing is placed to hunt here, and the place "
-        "itself mends: resting or sleeping here heals body and mind twice as fast.  "
+        "itself mends: resting here heals body and mind twice as fast, and sleeping "
+        "here three times as fast as anywhere else in the dungeon.  "
         "Clear water wells into a stone basin (DRINK or FILL at the spring), and a "
         "wicker basket of bread waits beside it.", &hr );
     SET_BIT( room->room_flags, ROOM_HP_REGEN | ROOM_MANA_REGEN );

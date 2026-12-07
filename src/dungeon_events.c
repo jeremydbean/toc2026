@@ -1062,6 +1062,7 @@ static OBJ_DATA *dev_consumable( int what, int level, double price )
     obj->value[1] = sn;
     obj->value[2] = -1;
     obj->value[3] = -1;
+    obj->value[4] = what == 0 ? DRAUGHT_HEAL : 0;
     dev_set( &obj->name, ky );
     dev_set( &obj->short_descr, nm );
     snprintf( buf, sizeof(buf), "%s lies here.", nm );

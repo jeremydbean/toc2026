@@ -835,6 +835,23 @@ void gain_exp( CHAR_DATA *ch, int gain )
 /*
  * Regeneration stuff.
  */
+/* What a room multiplies a player's regeneration by: a regeneration room
+   (ROOM_HP_REGEN, ROOM_MANA_REGEN) twice. Asleep in a dungeon (owner,
+   Dec 6, 2026), anywhere there is as good as a regeneration room, and a
+   floor's Healing Room, which has both flags, three times that. */
+static int room_regen_factor( CHAR_DATA *ch, long flag )
+{
+    ROOM_INDEX_DATA *room = ch->in_room;
+    bool regen;
+
+    if ( IS_NPC(ch) || room == NULL )
+	return 1;
+    regen = IS_SET( room->room_flags, flag );
+    if ( ch->position == POS_SLEEPING && dungeon_room( room ) )
+	return regen ? 6 : 2;
+    return regen ? 2 : 1;
+}
+
 int hit_gain( CHAR_DATA *ch )
 {
     int gain;
@@ -904,8 +921,7 @@ int hit_gain( CHAR_DATA *ch )
     if (IS_AFFECTED(ch,AFF_HASTE))
 	gain /=2;
 
-    if (!IS_NPC(ch) && ch->in_room != NULL && IS_SET(ch->in_room->room_flags, ROOM_HP_REGEN) )
-	gain *= 2;
+    gain *= room_regen_factor( ch, ROOM_HP_REGEN );
 
     gain = alignment_regen( ch, gain );     /* the light heals faster */
 
@@ -990,8 +1006,7 @@ int mana_gain( CHAR_DATA *ch )
     if (IS_AFFECTED(ch,AFF_HASTE))
 	gain /=2 ;
 
-    if (!IS_NPC(ch) && ch->in_room != NULL && IS_SET(ch->in_room->room_flags, ROOM_MANA_REGEN) )
-	gain *= 2;
+    gain *= room_regen_factor( ch, ROOM_MANA_REGEN );
 
     return UMIN(gain, ch->max_mana - ch->mana);
 }
