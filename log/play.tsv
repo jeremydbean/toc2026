@@ -35415,3 +35415,29 @@
 1796619599	cmd	Luciano	11	40167	dungeon.are	standing	100	0	-	east		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
 1796619601	cmd	Luciano	11	40167	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands injures a wolf. [-16]	-	-
 1796619603	cmd	Luciano	11	40167	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands grazes a wolf. [-8]	-	-
+1796619606	cmd	Luciano	11	40167	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796619609	cmd	Luciano	11	40167	dungeon.are	fighting	97	0	fight	set	skill self 'giant strength' 80	Your giant strength skill is now 80.	-	-
+1796619609	cmd	Luciano	11	40167	dungeon.are	fighting	97	0	fight	cast	'burning hands'	Your burning hands grazes a wolf. [-5]	-	-
+1796619612	cmd	Luciano	11	40167	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands injures a wolf. [-13]	-	-
+1796619615	coin	Luciano	11	40167	dungeon.are	+2	loot	autoloot	corpse of a wolf	3267
+1796619615	coin	Luciano	11	40167	dungeon.are	+18	loot	cast	corpse of a wolf	3285
+1796619615	cmd	Luciano	11	40167	dungeon.are	fighting	95	1	fight	cast	'burning hands'	Your burning hands injures a wolf. [-15] // A wolf is DEAD!! // You receive 101 experience points.	-	+
+1796619618	cmd	Luciano	11	40167	dungeon.are	standing	95	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (4/21 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 483 experience, 0 quest points.	-	+
+1796619618	cmd	Luciano	11	40174	dungeon.are	standing	95	0	-	north		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1796619618	cmd	Luciano	11	40174	dungeon.are	standing	95	0	-	north		Alas, you cannot go that way.	-	-
+1796619619	cmd	Luciano	11	40174	dungeon.are	standing	95	0	-	cast	'burning hands' foe	Your burning hands scratches an ice viper. [-3]	-	-
+1796619622	cmd	Luciano	11	40174	dungeon.are	fighting	94	0	fight	cast	'burning hands'	Your burning hands mauls an ice viper. [-23]	-	-
+1796619625	cmd	Luciano	11	40174	dungeon.are	fighting	92	0	fight	cast	'burning hands'	Your burning hands grazes an ice viper. [-6]	-	-
+1796619627	cmd	Luciano	11	40174	dungeon.are	fighting	92	0	fight	cast	'burning hands'	Your burning hands injures an ice viper. [-16]	-	-
+1796619630	cmd	Luciano	11	40174	dungeon.are	fighting	90	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796619633	cmd	Luciano	11	40174	dungeon.are	fighting	90	0	fight	cast	'burning hands'	Your burning hands hits an ice viper. [-10]	-	-
+1796619634	laid	-	0	0	-	1119	herb	49	a pomegranate	7862	valley.are	scatter
+1796619634	laid	-	0	0	-	1120	herb	41	a sprig of mistletoe	7860	valley.are	scatter
+1796619634	laid	-	0	0	-	1121	component	67	a beholder's eye	17228	highland.are	scatter
+1796619636	got	Luciano	11	40174	dungeon.are	39827	Sturdy gloves	armor	11	56144	autoloot	corpse of an ice viper
+1796619636	coin	Luciano	11	40174	dungeon.are	+2	loot	autoloot	corpse of an ice viper	3287
+1796619636	coin	Luciano	11	40174	dungeon.are	+20	loot	cast	corpse of an ice viper	3307
+1796619636	cmd	Luciano	11	40174	dungeon.are	fighting	91	1	fight	cast	'burning hands'	Your burning hands MASSACRES an ice viper! [-52] // An ice viper is DEAD!! // You receive 121 experience points.	-	+
+1796619639	cmd	Luciano	11	40174	dungeon.are	standing	91	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (5/21 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 604 experience, 0 quest points.	-	+
+1796619639	cmd	Luciano	11	40167	dungeon.are	standing	91	0	-	south		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1796619639	cmd	Luciano	11	40177	dungeon.are	standing	91	0	-	south		A tunnel of blue ice //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
