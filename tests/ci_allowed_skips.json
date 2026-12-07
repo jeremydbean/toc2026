@@ -6,6 +6,12 @@
    "test": "*test_a_crash_leaves_the_last_commands",
    "reason_contains": "a sanitizer build reports crashes itself",
    "why": "Under ASan the crash handler is not installed (ASan's report is worth more); the same test runs in the normal shards against the Make binary."
+  },
+  {
+   "module": "test_mudlet_autopilot",
+   "test": "*LiveRunTests.test_a_run_on_its_own",
+   "reason_contains": "TOC_AUTOPILOT_LIVE=1 runs the live autopilot",
+   "why": "The live autopilot run plays a whole dungeon (many minutes), so it is opt-in; the Lua spec in the same module runs on every shard that installs lua."
   }
  ]
 }
