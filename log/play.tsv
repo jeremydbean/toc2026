@@ -35581,3 +35581,16 @@
 1796620436	coin	Luciano	11	40183	dungeon.are	+2	loot	autoloot	corpse of the wolf	3478
 1796620436	coin	Luciano	11	40183	dungeon.are	+18	loot	cast	corpse of the wolf	3496
 1796620436	cmd	Luciano	11	40183	dungeon.are	fighting	85	1	fight	cast	'burning hands'	Your burning hands MASSACRES the wolf! [-49] // The wolf is DEAD!! // You receive 101 experience points.	-	+
+1796620439	cmd	Luciano	11	40183	dungeon.are	standing	85	0	-	cast	'burning hands'	Cast the spell on whom?	-	-
+1796620439	cmd	Luciano	11	40183	dungeon.are	standing	85	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (15/21 cleared), 102 min left. // The stair down is in A frozen stair going down, 8 rooms away: head north from here, then go DOWN. // This run: +0.8 levels (cap 5), 1864 experience, 0 que	-	+
+1796620439	cmd	Luciano	11	40184	dungeon.are	standing	85	0	-	east		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1796620441	cmd	Luciano	11	40184	dungeon.are	standing	85	0	-	kill	foe	Your pierce scratches the cryohydra. [-2] // Your pierce scratches the cryohydra. [-2] // Your pierce scratches the cryohydra. [-2]	-	-
+1796620443	cmd	Luciano	11	40184	dungeon.are	fighting	85	0	fight	cast	'burning hands'	Your burning hands wounds the cryohydra. [-20]	-	-
+1796620446	level	Luciano	12	40184	dungeon.are	11	12	M	0	26426	1551	cast
+1796620446	coin	Luciano	12	40184	dungeon.are	+2	loot	autoloot	corpse of the cryohydra	3498
+1796620446	coin	Luciano	12	40184	dungeon.are	+14	loot	cast	corpse of the cryohydra	3512
+1796620446	cmd	Luciano	12	40184	dungeon.are	fighting	85	29	fight	cast	'burning hands'	Your burning hands DISEMBOWELS the cryohydra! [-41] // The cryohydra is DEAD!! // You receive 100 experience points.	-	+
+1796620449	cmd	Luciano	12	40184	dungeon.are	standing	81	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (16/21 cleared), 102 min left. // The stair down is in A frozen stair going down, 9 rooms away: head west from here, then go DOWN. // This run: +0.9 levels (cap 5), 1964 experience, 94 que	-	+
+1796620449	cmd	Luciano	12	40184	dungeon.are	standing	81	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                10 mana   // Level  4: chill touch          12 mana  	-	+
+1796620450	cmd	Luciano	12	40183	dungeon.are	standing	81	0	-	west		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796620451	cmd	Luciano	12	40182	dungeon.are	standing	81	0	-	north		A drift-choked corridor //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
