@@ -33959,3 +33959,7 @@
 1796607668	cmd	Astarte	53	40005	dungeon.are	standing	58	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (4/28 cleared), 130 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1796607669	cmd	Astarte	53	40005	dungeon.are	standing	58	0	-	sleep		You go to sleep.	-	-
 1796608016	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1796608072	cmd	Astarte	53	40005	dungeon.are	sleeping	71	0	-	restore	self		-	-
+1796608072	cmd	Astarte	53	40005	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796608074	cmd	Astarte	53	40006	dungeon.are	standing	100	0	-	south		A hall of cold anvils //   Heat breathes up through grates in the floor from fires far below.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1796608075	cmd	Astarte	53	40006	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Magma Troll! [-182] // Your backstab <<< ERADICATES >>> A Magma Troll! [-185] // Your backstab *** DEVASTATES *** A Magma Troll! [-78]	-	-
