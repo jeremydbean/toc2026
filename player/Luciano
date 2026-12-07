@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796620514
+LogO 1796620542
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 3813
+Plyd 3841
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -36,11 +36,11 @@ Room 39800
 Dungeon 0 1796620541 0 0 2027
 DRenown 101 101 0 20794 41 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 83 -
 DMastery forge 1
-HMV  166 197 75 412 166 166
-NewGold 0
+HMV  197 197 412 412 166 166
+NewGold 34
 NewPlat 0
-NewCopp 1134
-NewSilv 24
+NewCopp 70
+NewSilv 40
 BankCP 0
 IntTime 1796616755
 IntTotal 0
@@ -78,14 +78,14 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796620514
-Rested 0 0
+LastOut  1796620542
+Rested 0 1
 Daily 0 0 0 0 0
-SesLogin 1796616675
-SesDur   16
-SesExpG  0
-SesLvlG  0
-SesKill  0
+SesLogin 1796616719
+SesDur   3823
+SesExpG  26527
+SesLvlG  11
+SesKill  83
 SesPK    0
 SesDead  0
 SesQuest 0
@@ -138,7 +138,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 182 397 166
-Cond 0 45 45
+Cond 0 100 100
 Alias / who~
 Alias ] recall~
 Sk 70 'armor'
@@ -235,42 +235,6 @@ Cond 100
 Repd 0
 Val  5 35 -1 -1 0
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name frayed hauberk junk~
-ShD  a Frayed hauberk~
-Desc A Frayed hauberk lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 5.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617041000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name rusted sash junk~
-ShD  a Rusted sash~
-Desc A Rusted sash lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted sash junk provenance~ a Rusted sash, item level 5.
-Quality: junk; made for a necromancer.
-Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617153000.
-~
 End
 
 #O
@@ -464,24 +428,6 @@ ExDe arcane belt owl magic provenance~ an Arcane belt of the Owl, item level 8.
 End
 
 #O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 9.
-Quality: junk; made for a mage.
-Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618208000.
-~
-End
-
-#O
 Vnum 39920
 Nest 0
 Wear -1
@@ -506,24 +452,6 @@ Val  1 1 1 1 0
 ExDe fine sleeves common provenance~ Fine sleeves, item level 9.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618208001.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name cracked leggings junk~
-ShD  Cracked leggings~
-Desc Cracked leggings lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe cracked leggings junk provenance~ Cracked leggings, item level 9.
-Quality: junk; made for a mage.
-Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618477000.
 ~
 End
 
@@ -574,24 +502,6 @@ AffD 'socket' 70 -1 2 12 0 0
 ExDe fine hood common provenance~ a Fine hood, item level 9.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618550000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gauntlets common~
-ShD  Fine gauntlets~
-Desc Fine gauntlets lie here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine gauntlets common provenance~ Fine gauntlets, item level 8.
-Quality: common; made for a mage.
-Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617992000.
 ~
 End
 
@@ -761,60 +671,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name rusted robe junk~
-ShD  a Rusted robe~
-Desc A Rusted robe lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe rusted robe junk provenance~ a Rusted robe, item level 11.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796619391000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound armband common~
-ShD  a Sound armband~
-Desc A Sound armband lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound armband common provenance~ a Sound armband, item level 11.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796619410000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 11.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796619636000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -827,23 +683,6 @@ Cond 100
 Repd 0
 Val  11 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 11.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796619816000.
-~
 End
 
 #O
@@ -872,24 +711,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 11.
-Quality: common; made for a necromancer.
-Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796620395000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -902,23 +723,6 @@ Cond 100
 Repd 0
 Val  11 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn belt junk~
-ShD  a Battleworn belt~
-Desc A Battleworn belt lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-ExDe battleworn belt junk provenance~ a Battleworn belt, item level 11.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796620436000.
-~
 End
 
 #O
