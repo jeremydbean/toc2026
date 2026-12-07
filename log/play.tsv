@@ -33909,3 +33909,11 @@
 1796607116	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=2 secs=900
 1796607178	coin	Astarte	53	40001	dungeon.are	+2	loot	autoloot	corpse of An iron golem	1710897713
 1796607179	cmd	Astarte	53	40001	dungeon.are	standing	75	0	-	kill	foe	Your stab MASSACRES A Cinder Stalker! [-49] // A Cinder Stalker dodges your attack. // Your stab grazes A Cinder Stalker. [-6]	-	+
+1796607248	cmd	Astarte	53	40001	dungeon.are	fighting	80	0	fight	autolist		   action     status // autoassist     OFF // autoexit       ON	-	+
+1796607248	cmd	Astarte	53	40001	dungeon.are	fighting	80	0	fight	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (1/28 cleared), 137 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796607259	coin	Astarte	53	40001	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	1710897715
+1796607259	cmd	Astarte	53	40001	dungeon.are	standing	80	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (2/28 cleared), 137 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796607260	cmd	Astarte	53	40001	dungeon.are	standing	80	0	-	dungeon	shrine	There is no shrine here.	-	-
+1796607261	cmd	Astarte	53	40002	dungeon.are	standing	80	0	-	north		A Healing Room //   Heat breathes up through grates in the floor from fires far below.  Runes // of oath and warning are cut deep into the stone above the doors.  This is	-	+
+1796607263	cmd	Astarte	53	40004	dungeon.are	standing	80	0	-	east		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1796607264	cmd	Astarte	53	40004	dungeon.are	standing	80	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Magma Troll! [-209] // Your backstab >>> ANNIHILATES <<< A Magma Troll! [-219] // Your backstab ^^^ DESTROYS ^^^ A Magma Troll! [-86]	-	-
