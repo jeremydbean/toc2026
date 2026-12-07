@@ -235,7 +235,11 @@ class BossLiveTests(unittest.TestCase):
         boss, mini = normal["boss"], normal["mini"]
         self.assertAlmostEqual(int(boss["hp"]) / int(mini["hp"]), 1.2, delta=0.02)
         self.assertLess(int(boss["hp"]) * 3, int(hard["boss"]["hp"]), (normal, hard))
-        self.assertLessEqual(int(boss["dmg"]), 70, normal)
+        # The seed comes from number_range, so a change that draws one more
+        # random number can roll "strong" (affix.strong dmg 1.3, the boss's
+        # blow only): allow for it rather than for one lucky seed.
+        limit = 70 * (1.3 if "strong" in boss["affixes"].split(",") else 1)
+        self.assertLessEqual(int(boss["dmg"]), limit, normal)
         self.assertLessEqual(int(mini["dmg"]), 70, normal)
         self.assertNotIn(",", boss["affixes"], normal)
 
