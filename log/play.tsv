@@ -35233,3 +35233,23 @@
 1796618867	laid	-	0	0	-	1081	herb	51	a piece of kelp	8756	kerofk.are	scatter
 1796618867	laid	-	0	0	-	1082	component	76	a vial of dragons blood	3716	school.are	scatter
 1796618869	cmd	Luciano	10	40113	dungeon.are	fighting	69	0	fight	cast	'chill touch'	Kessa Coalheart the Furnace Queen turns blue and shivers. // Your chilling touch wounds Kessa Coalheart the Furnace Queen. [-19]	-	-
+1796618895	level	Luciano	11	40113	dungeon.are	10	11	M	0	24456	223	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	dungeon-first	5	55	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	boss-first	5	60	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	theme-forge	10	70	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	deathless	15	85	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	solo	20	105	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	grew-down	15	120	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	no-shrine	10	130	(violence)
+1796618895	achieved	Luciano	11	40113	dungeon.are	top-of-the-board	30	160	(violence)
+1796618895	got	Luciano	11	40113	dungeon.are	39950	a chipped gloomstone	treasure	1	1	(violence)	-
+1796618895	got	Luciano	11	40113	dungeon.are	39827	gauntlets of the Sage	armor	11	112288	autoloot	corpse of Kessa Coalheart the Furnace Queen
+1796618895	got	Luciano	11	40113	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	autoloot	corpse of Kessa Coalheart the Furnace Queen
+1796618895	coin	Luciano	11	40113	dungeon.are	+2	loot	autoloot	corpse of Kessa Coalheart the Furnace Queen	3183
+1796618895	coin	Luciano	11	40113	dungeon.are	+18	loot	(violence)	corpse of Kessa Coalheart the Furnace Queen	3201
+1796618895	cmd	Luciano	11	40113	dungeon.are	standing	65	0	-	dungeon		The Forgotten Foundry, floor 4 of 4 at level 9 (8/26 cleared), 87 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +4.3 levels (cap 5), 13905 experience, 327 quest points.	-	+
+1796618895	cmd	Luciano	11	40113	dungeon.are	standing	65	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                10 mana   // Level  4: chill touch          12 mana  	-	+
+1796618896	item	Luciano	11	40113	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=54 cond=100 inside=0	dungeon
+1796618896	item	Luciano	11	40113	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=35 cond=100 inside=0	dungeon
+1796618896	item	Luciano	11	40113	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=1 nested=0 timer=0 cond=100 inside=0	dungeon
+1796618896	cmd	Luciano	11	39800	dungeon.are	standing	65	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+

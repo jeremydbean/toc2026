@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796618867
+LogO 1796618896
 Vers 4
 Prom ~
 Race elf~
@@ -22,23 +22,24 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 10
+Levl 11
 Tru  70
-Plyd 2166
+Plyd 2195
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 112 54 10
-MeleeRatio 968 54
+SkillDamage 108 55 10
+MeleeRatio 967 55
 Scro 22
 Room 39800
-Dungeon 18 1796618068 0 0 0
-DRenown 42 42 0 20794 12 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 65 -
-HMV  198 280 13 1188 650 650
+Dungeon 0 1796618068 0 0 2027
+DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 66 -
+DMastery forge 1
+HMV  187 285 1 1215 650 656
 NewGold 0
 NewPlat 0
-NewCopp 781
+NewCopp 801
 NewSilv 24
 BankCP 0
 IntTime 1796616755
@@ -47,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 65
+AchKills 66
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -58,15 +59,25 @@ Achv level-5 1796616784
 Achv level-10 1796618672
 Achv first-kill 1796616918
 Achv visit-mud-school 1796616675
+Achv dungeon-first 1796618895
+Achv boss-first 1796618895
+Achv deathless 1796618895
+Achv solo 1796618895
+Achv no-shrine 1796618895
+Achv grew-down 1796618895
 Achv loot-magic 1796617949
 Achv gem-first 1796617477
+Achv theme-forge 1796618895
 Achv bounty-first 1796617477
+Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
+AchCount dungeon-runs 1
 AchCount dungeon-floors 3
-AchCount dungeon-bounties 1
+AchCount dungeon-bosses 1
+AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796618867
+LastOut  1796618896
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -77,8 +88,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 337
-Exp  23424
+QuestPnts 347
+Exp  24456
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -108,8 +119,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 15
-Trai 13
+Prac 16
+Trai 14
 Tutorial 1 694079
 TutSchool 1
 HeraldPamphlet 1
@@ -121,11 +132,11 @@ ACs 73 73 73 73
 Attr 12 15 13 14 11 9
 AMod 0 0 1 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
-Titl  the Abjurer~
+Titl  the Invoker~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 79 343 154
+HMVP 84 370 160
 Cond 0 44 44
 Alias / who~
 Sk 70 'armor'
@@ -719,6 +730,46 @@ ExDe lucky gauntlets sage magic provenance~ Lucky gauntlets of the Sage, item le
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798001.
 ~
+End
+
+#O
+Vnum 39950
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gauntlets sage magic~
+ShD  gauntlets of the Sage~
+Desc Gauntlets of the Sage lie here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 11 -1 1 3 0 0
+ExDe gauntlets sage magic provenance~ gauntlets of the Sage, item level 11.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618895000.
+~
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #END
