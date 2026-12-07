@@ -33923,3 +33923,12 @@
 1796607415	cmd	Astarte	53	40005	dungeon.are	fighting	55	0	fight	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (2/28 cleared), 134 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1796607421	cmd	Astarte	53	40005	dungeon.are	fighting	55	0	fight	autolist		   action     status // autoassist     OFF // autoexit       ON	-	+
 1796607422	cmd	Astarte	53	40005	dungeon.are	fighting	55	0	fight	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (2/28 cleared), 134 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796607433	got	Astarte	53	40005	dungeon.are	39823	a Champion's hauberk	armor	53	28662612	autoloot	corpse of The Tidy Dwarf
+1796607433	coin	Astarte	53	40005	dungeon.are	+2	loot	autoloot	corpse of The Tidy Dwarf	1710897717
+1796607433	cmd	Astarte	53	40005	dungeon.are	standing	49	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (3/28 cleared), 134 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796607434	cmd	Astarte	53	40005	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1796607437	cmd	Astarte	53	40005	dungeon.are	sleeping	49	0	-	inventory		You are carrying: //      a Champion's hauberk //      a Plain girdle	-	+
+1796607440	achieved	Astarte	53	40005	dungeon.are	funny-sleepwalk	5	615	compare
+1796607440	refused	Astarte	53	40005	dungeon.are	sleeping	51	0	-	compare	hau	In your dreams, or what? //                     ACHIEVEMENT EARNED // Sleepwalker  +5 points	refusal:position	+
+1796607444	cmd	Astarte	53	40005	dungeon.are	sleeping	51	0	-	wake		You wake and stand up.	-	-
+1796607445	cmd	Astarte	53	40005	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
