@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796618809
+LogO 1796618867
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 2108
+Plyd 2166
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -35,7 +35,7 @@ Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
 DRenown 42 42 0 20794 12 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 65 -
-HMV  223 280 281 1188 649 650
+HMV  198 280 13 1188 650 650
 NewGold 0
 NewPlat 0
 NewCopp 781
@@ -66,7 +66,7 @@ AchCount dungeon-floors 3
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796618809
+LastOut  1796618867
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -126,7 +126,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 79 343 154
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 70 'armor'
 Sk 83 'burning hands'
@@ -158,9 +158,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'   4   5 -20  17          0          0
-AffD 'sanctuary'  19  25   0   0        128          0
-AffD 'haste'  23  25   3   2    2097152          0
+AffD 'armor'   4   4 -20  17          0          0
+AffD 'sanctuary'  19  24   0   0        128          0
+AffD 'haste'  23  24   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -174,7 +174,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 163 0 0
+Val  0 0 162 0 0
 End
 
 #O
