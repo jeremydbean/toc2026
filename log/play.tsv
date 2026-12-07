@@ -34796,3 +34796,14 @@
 1796617963	cmd	Luciano	8	40036	dungeon.are	standing	93	0	-	wear	oak	You wear Grim gauntlets of the Oak on your hands.	-	-
 1796617964	cmd	Luciano	8	40033	dungeon.are	standing	90	0	-	south		A furnace-warm passage //   Runes of oath and warning are cut deep into the stone above the doors. // Rails for ore carts run along the floor and vanish into the dark.	-	+
 1796617965	cmd	Luciano	8	40033	dungeon.are	standing	90	0	-	cast	'burning hands' foe	You lost your concentration. // The chief gnome misses you.	-	-
+1796617968	cmd	Luciano	8	40033	dungeon.are	fighting	91	0	fight	cast	'burning hands'	Your burning hands maims the chief gnome!	-	-
+1796617970	got	Luciano	8	40033	dungeon.are	39833	a Superior band	armor	8	1632	autoloot	corpse of the chief gnome
+1796617970	coin	Luciano	8	40033	dungeon.are	+2	loot	autoloot	corpse of the chief gnome	327
+1796617970	coin	Luciano	8	40033	dungeon.are	+10	loot	cast	corpse of the chief gnome	337
+1796617970	cmd	Luciano	8	40033	dungeon.are	fighting	91	1	fight	cast	'burning hands'	Your burning hands injures the chief gnome. // The chief gnome is DEAD!! // You receive 108 experience points.	-	+
+1796617973	cmd	Luciano	8	40033	dungeon.are	standing	91	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (15/16 cleared), 102 min left. // The stair down is in A cart ramp going down, 7 rooms away: head north from here, then go DOWN. // This run: +2.3 levels (cap 5), 7369 experience, 228 quest po	-	+
+1796617974	cmd	Luciano	8	40033	dungeon.are	standing	91	0	-	wear	band	You wear a Superior band on your left finger.	-	-
+1796617974	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	south		A hall of cold anvils //   Heat breathes up through grates in the floor from fires far below.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1796617974	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	set	skill self detect 60	Your detect evil skill is now 60.	-	-
+1796617975	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	kill	foe	Your pierce scratches a gnome guard. // Your pierce scratches a gnome guard. // Your pierce scratches a gnome guard.	-	-
+1796617978	cmd	Luciano	8	40039	dungeon.are	fighting	91	0	fight	cast	'burning hands'	You lost your concentration.	-	-
