@@ -885,7 +885,11 @@ bool web_prompt_apply( CHAR_DATA *ch, const char *format, char *err, size_t err_
     if ( strlen( format ) > PROMPT_MAX_LENGTH )
     {
         if ( err != NULL && err_size > 0 )
-            snprintf( err, err_size, "Prompt cannot exceed %d characters.", PROMPT_MAX_LENGTH );
+        {
+            char msg[128];
+            snprintf( msg, sizeof(msg), "Prompt cannot exceed %d characters.", PROMPT_MAX_LENGTH );
+            toc_strlcpy( err, msg, err_size );
+        }
         return false;
     }
 
@@ -941,7 +945,9 @@ static bool apply_act_option( CHAR_DATA *ch, const char *payload, const char *ke
         return true;
     if ( !parse_bool_flag( val, &on ) )
     {
-        snprintf( err, err_size, "Invalid value for option %s.", key );
+        char msg[128];
+        snprintf( msg, sizeof(msg), "Invalid value for option %.32s.", key );
+        toc_strlcpy( err, msg, err_size );
         return false;
     }
     if ( invert )
@@ -963,7 +969,9 @@ static bool apply_comm_option( CHAR_DATA *ch, const char *payload, const char *k
         return true;
     if ( !parse_bool_flag( val, &on ) )
     {
-        snprintf( err, err_size, "Invalid value for option %s.", key );
+        char msg[128];
+        snprintf( msg, sizeof(msg), "Invalid value for option %.32s.", key );
+        toc_strlcpy( err, msg, err_size );
         return false;
     }
     if ( on )
@@ -1050,7 +1058,9 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
         int max_wimpy = ch->max_hit / 2;
         if ( !parse_int( val, 0, 100000, &wimpy ) || wimpy > max_wimpy )
         {
-            snprintf( err, err_size, "Wimpy must be between 0 and %d.", max_wimpy );
+            char msg[128];
+            snprintf( msg, sizeof(msg), "Wimpy must be between 0 and %d.", max_wimpy );
+            toc_strlcpy( err, msg, err_size );
             return false;
         }
         ch->wimpy = wimpy;
