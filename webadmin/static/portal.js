@@ -437,6 +437,14 @@
             el("button", {
                 className: "roster-btn",
                 type: "button",
+                on: { click: () => window.TocApp?.navigate("prompt") },
+            }, [
+                el("strong", { text: "Prompt Builder" }),
+                el("span", { text: "Customize your status line" }),
+            ]),
+            el("button", {
+                className: "roster-btn",
+                type: "button",
                 on: { click: () => openLinkCharDialog() },
             }, [
                 el("strong", { text: "+ Link Character", style: "color:var(--toc-ember-bright);" }),

@@ -16,7 +16,7 @@
     const ADMIN_VIEWS = new Set(Object.keys(VIEW_PERMISSION));
 
     const VIEW_NAMES = new Set([
-        "overview", "characters", "create", "board", "help", "profile", "accounts", "world", "areas", "players", "gear", "leveling", "routes", "changes", "records", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
+        "overview", "characters", "create", "prompt", "board", "help", "profile", "accounts", "world", "areas", "players", "gear", "leveling", "routes", "changes", "records", "console", "logins", "chat", "oracle", "dungeons", "logs", "host", "operations",
     ]);
     const SVG_NS = "http://www.w3.org/2000/svg";
 

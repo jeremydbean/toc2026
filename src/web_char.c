@@ -1451,3 +1451,98 @@ void web_action_options( const char *id, const char *hex_payload )
         extract_char( target, true );
     web_result_ok( id );
 }
+
+void web_action_prompt( const char *id, const char *hex_payload )
+{
+    char payload[2048];
+    char raw_name[64];
+    char cap_name[64];
+    char prompt_str[MAX_INPUT_LENGTH];
+    char actor_raw[64];
+    char actor[64];
+    char err[256];
+    char logline[MAX_STRING_LENGTH];
+    CHAR_DATA *target;
+    DESCRIPTOR_DATA offline_desc;
+    const char *why = NULL;
+    bool logging_in = false;
+    bool offline = false;
+
+    if ( !web_hex_decode( hex_payload, payload, sizeof(payload) ) )
+    {
+        web_result_error( id, "Malformed prompt request." );
+        return;
+    }
+
+    if ( !web_kv_get( payload, "name", raw_name, sizeof(raw_name) )
+      || !web_valid_player_name( raw_name ) )
+    {
+        web_result_error( id, "Invalid character name." );
+        return;
+    }
+    if ( !web_kv_get( payload, "prompt", prompt_str, sizeof(prompt_str) ) )
+    {
+        web_result_error( id, "Missing prompt field." );
+        return;
+    }
+    toc_strlcpy( cap_name, capitalize( raw_name ), sizeof(cap_name) );
+
+    web_kv_get( payload, "actor", actor_raw, sizeof(actor_raw) );
+    sanitize_log_label( actor_raw, actor, sizeof(actor) );
+
+    target = player_in_game( cap_name, &logging_in );
+    if ( logging_in )
+    {
+        web_result_error( id, "That character is logging in right now; try again in a moment." );
+        return;
+    }
+    if ( target == NULL )
+    {
+        player_unarchive( cap_name );
+        target = offline_player_load( &offline_desc, cap_name, &why );
+        if ( target == NULL )
+        {
+            web_result_error( id, why != NULL ? why : "Character not found." );
+            return;
+        }
+        offline = true;
+    }
+
+    if ( IS_NPC(target) || target->pcdata == NULL )
+    {
+        if ( offline )
+            extract_char( target, true );
+        web_result_error( id, "Character prompt cannot be updated." );
+        return;
+    }
+
+    err[0] = '\0';
+    if ( !web_prompt_apply( target, prompt_str, err, sizeof(err) ) )
+    {
+        if ( offline )
+            extract_char( target, true );
+        web_result_error( id, err[0] != '\0' ? err : "Invalid prompt." );
+        return;
+    }
+
+    if ( !save_char_obj( target ) )
+    {
+        if ( offline )
+            extract_char( target, true );
+        web_result_error( id, "Could not save prompt right now." );
+        return;
+    }
+
+    if ( !offline && target->desc != NULL )
+        send_to_char( "Your prompt was updated from the website.\n\r", target );
+
+    snprintf( logline, sizeof(logline),
+              "Web prompt updated for %s (%s) by account %s.",
+              target->name, offline ? "offline" : "online", actor );
+    log_string( logline );
+    wizinfo( logline, LEVEL_IMMORTAL );
+
+    if ( offline )
+        extract_char( target, true );
+    web_result_ok( id );
+}

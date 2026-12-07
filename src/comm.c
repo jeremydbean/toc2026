@@ -6184,6 +6184,19 @@ static void process_web_admin_action(char *line)
         }
         web_action_options(id, hex_payload);
     }
+    else if (!strcmp(cmd, "web_prompt"))
+    {
+        /* web_prompt|<result id>|<hex payload> */
+        char *id = strtok(NULL, "|");
+        char *hex_payload = strtok(NULL, "|");
+
+        if (id == NULL || hex_payload == NULL || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid web_prompt id or payload.", 0);
+            return;
+        }
+        web_action_prompt(id, hex_payload);
+    }
     else if (!strcmp(cmd, "backup"))
     {
         do_backup();

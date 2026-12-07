@@ -6,15 +6,16 @@
     <meta name="color-scheme" content="dark">
     <title>Times of Chaos Admin</title>
     <link rel="stylesheet" href="/static/app.css?v=27">
-    <link rel="stylesheet" href="/static/theme-dragon.css?v=9">
+    <link rel="stylesheet" href="/static/theme-dragon.css?v=10">
     <link rel="icon" type="image/png" sizes="32x32" href="/static/toc-icon-32.png">
     <link rel="icon" type="image/png" sizes="64x64" href="/static/toc-icon-64.png">
     <link rel="apple-touch-icon" href="/static/toc-icon-180.png">
     <script src="/static/command-sequence.js?v=2" defer></script>
     <script src="/static/console-output.js?v=3" defer></script>
-    <script src="/static/app.js?v=41" defer></script>
-    <script src="/static/portal.js?v=4" defer></script>
-    <script src="/static/wizard.js?v=2" defer></script>
+    <script src="/static/app.js?v=42" defer></script>
+    <script src="/static/portal.js?v=5" defer></script>
+    <script src="/static/prompt-builder.js?v=1" defer></script>
+    <script src="/static/wizard.js?v=3" defer></script>
 </head>
 <body>
     <div class="app-shell">
@@ -31,6 +32,7 @@
                 <button class="nav-item is-active" type="button" data-view="overview">Overview</button>
                 <button class="nav-item" type="button" data-view="characters">My Characters</button>
                 <button class="nav-item" type="button" data-view="create">Create Character</button>
+                <button class="nav-item" type="button" data-view="prompt">Prompt Builder</button>
                 <button class="nav-item" type="button" data-view="board">Message Board</button>
                 <button class="nav-item" type="button" data-view="help">Help &amp; Bugs</button>
                 <button class="nav-item" type="button" data-view="profile">Profile</button>
@@ -827,6 +829,17 @@
                     </div>
                 </div>
                 <div id="create-wizard-root" hidden></div>
+            </section>
+
+            <!-- ==================== PORTAL: PROMPT BUILDER ==================== -->
+            <section class="view" id="prompt-view" data-title="Prompt Builder">
+                <div id="prompt-signed-out" class="portal-panel" hidden>
+                    <span class="eyebrow">Gameplay Status Line</span>
+                    <h2>Sign in to customize your prompt</h2>
+                    <p class="muted">Design a custom prompt with live stat previews and apply it to one or all of your linked characters.</p>
+                    <button class="button button-primary" id="prompt-signin-btn" type="button">Sign in / Create Account</button>
+                </div>
+                <div id="prompt-builder-root" hidden></div>
             </section>
 
             <!-- ==================== PORTAL: MESSAGE BOARD ==================== -->

@@ -311,6 +311,78 @@ class WebCreateLiveTests(unittest.TestCase):
             self.assertIn("ScreenReader 1", p_on)
             self.assertIn("CombatVerb 1", p_on)
 
+    def test_web_prompt_online_offline_and_renders(self) -> None:
+        pw = "Zpromptpw1"
+        pw_hash = mudpass.make_sha512_hash(pw)
+        with LiveMud() as mud:
+            self.assertEqual(
+                send_web_action(mud, "web_create", {
+                    "name": "Zpromptliv",
+                    "pwdhash": pw_hash,
+                    "race": "human",
+                    "sex": "m",
+                    "class": "warrior",
+                    "align": "n",
+                }),
+                {"ok": True},
+            )
+
+            # Offline prompt update (tilde smashed, %c appended)
+            self.assertEqual(
+                send_web_action(mud, "web_prompt", {
+                    "name": "Zpromptliv",
+                    "prompt": "OFFLINE[%h/%H~] ",
+                    "actor": "testacct",
+                }),
+                {"ok": True},
+            )
+            p_off = (mud.root / "player" / "Zpromptliv").read_text(encoding="latin-1")
+            self.assertIn("Prom OFFLINE[%h/%H-] %c~", p_off)
+
+            # Log in and verify rendered prompt shows substituted HP
+            with mud.connect() as c:
+                login(c, "Zpromptliv", pw)
+                c.buffer = ""
+                c.send("score")
+                c.expect("offline[20/20-]", timeout=10)
+
+                # Online prompt update while playing
+                self.assertEqual(
+                    send_web_action(mud, "web_prompt", {
+                        "name": "Zpromptliv",
+                        "prompt": "ONLINE<%h|%m|%v> ",
+                        "actor": "testacct",
+                    }),
+                    {"ok": True},
+                )
+                c.expect("prompt was updated", timeout=10)
+                c.buffer = ""
+                c.send("time")
+                c.expect("online<20|100|100>", timeout=10)
+
+                # Reset to default (empty string)
+                self.assertEqual(
+                    send_web_action(mud, "web_prompt", {
+                        "name": "Zpromptliv",
+                        "prompt": "",
+                        "actor": "testacct",
+                    }),
+                    {"ok": True},
+                )
+                c.expect("prompt was updated", timeout=10)
+                c.send("quit")
+                c.expect("good things", "reconsider", timeout=10)
+
+            p_reset = (mud.root / "player" / "Zpromptliv").read_text(encoding="latin-1")
+            self.assertIn("Prom ~", p_reset)
+
+            # Over-length prompt refused (>160)
+            bad = send_web_action(mud, "web_prompt", {
+                "name": "Zpromptliv",
+                "prompt": "a" * 161,
+            })
+            self.assertFalse(bad.get("ok"))
+
 
 if __name__ == "__main__":
     unittest.main()

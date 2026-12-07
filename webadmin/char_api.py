@@ -227,6 +227,11 @@ class UpdateOptionsRequest(BaseModel):
     options: Dict[str, Any]
 
 
+class UpdatePromptRequest(BaseModel):
+    prompt: str
+    names: Union[str, List[str]] = "all"
+
+
 def build_char_router(
     *,
     get_store: Callable[[], accounts.AccountStore],
@@ -466,5 +471,84 @@ def build_char_router(
         if not reply.get("ok"):
             raise HTTPException(status_code=400, detail=str(reply.get("error") or "Could not update options."))
         return {"ok": True, "character": owned["name"]}
+
+    @router.post("/api/account/characters/prompt")
+    async def update_characters_prompt(
+        body: UpdatePromptRequest,
+        request: Request,
+        user: Dict[str, Any] = Depends(require_user),
+    ) -> Dict[str, Any]:
+        bundle = await asyncio.to_thread(load_creation_bundle)
+        max_len = int(bundle["prompt"]["max_length"])
+        prompt_text = body.prompt
+        if len(prompt_text) > max_len:
+            raise HTTPException(status_code=400, detail=f"Prompt cannot exceed {max_len} characters.")
+        if not prompt_text.isascii() or any(ord(c) < 32 or ord(c) == 127 for c in prompt_text):
+            raise HTTPException(status_code=400, detail="Prompt must use printable ASCII characters.")
+
+        store = get_store()
+        results: List[Dict[str, Any]] = []
+        targets: List[str] = []
+
+        if isinstance(body.names, str):
+            if body.names.strip().lower() != "all":
+                raise HTTPException(status_code=400, detail="names must be 'all' or a list of character names.")
+            linked = user.get("characters") or []
+            if not linked:
+                raise HTTPException(status_code=400, detail="You have no linked characters.")
+            for entry in linked:
+                if entry.get("stale"):
+                    results.append({"name": entry["name"], "ok": False, "stale": True, "error": STALE_LINK})
+                else:
+                    targets.append(entry["name"])
+            if not targets:
+                raise HTTPException(status_code=409, detail=STALE_LINK)
+        else:
+            if not body.names:
+                raise HTTPException(status_code=400, detail="Select at least one linked character.")
+            if len(body.names) > 25:
+                raise HTTPException(status_code=400, detail="Too many characters selected at once.")
+            seen_names = set()
+            for raw in body.names:
+                clean = str(raw or "").strip()
+                if not clean or clean.casefold() in seen_names:
+                    continue
+                seen_names.add(clean.casefold())
+                owned = await asyncio.to_thread(store.owned_character, user["id"], clean)
+                if owned is None:
+                    raise HTTPException(status_code=403, detail=f"'{clean}' is not linked to your account.")
+                if owned["stale"]:
+                    raise HTTPException(status_code=409, detail=STALE_LINK)
+                targets.append(owned["name"])
+            if not targets:
+                raise HTTPException(status_code=400, detail="Select at least one linked character.")
+
+        limiter = get_rate_limiter()
+        if not (
+            limiter.allow("web_prompt", f"{user['id']}:{client_key(request)}", limit=30, window_seconds=300)
+            and limiter.allow("web_prompt_addr", client_key(request), limit=60, window_seconds=300)
+        ):
+            raise HTTPException(status_code=429, detail="Too many prompt updates. Wait a moment.")
+
+        actor = re.sub(r"[^A-Za-z0-9_.-]", "", str(user.get("username", "")))[:48] or "website"
+        for char_name in targets:
+            reply = await dispatch_web_action(
+                "web_prompt",
+                {"name": char_name, "prompt": prompt_text, "actor": actor},
+            )
+            if reply.get("ok"):
+                results.append({"name": char_name, "ok": True})
+            else:
+                results.append({
+                    "name": char_name,
+                    "ok": False,
+                    "error": str(reply.get("error") or "Could not update prompt."),
+                })
+
+        return {
+            "ok": all(r["ok"] for r in results),
+            "prompt": prompt_text,
+            "results": results,
+        }
 
     return router

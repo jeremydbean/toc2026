@@ -40,5 +40,6 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
 /* Queue action handlers. */
 void web_action_create( const char *id, const char *hex_payload );
 void web_action_options( const char *id, const char *hex_payload );
+void web_action_prompt( const char *id, const char *hex_payload );
 
 #endif

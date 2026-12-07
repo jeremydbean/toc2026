@@ -374,6 +374,95 @@ class WebCharApiTestCase(unittest.TestCase):
         )
         self.assertEqual(r_stale.status_code, 409)
 
+    def test_prompt_endpoint_all_subset_and_stale_refusal(self) -> None:
+        self.assertEqual(
+            self.client.post(
+                "/api/account/characters/prompt",
+                json={"prompt": "<%hhp> ", "names": "all"},
+                headers=SAME_ORIGIN,
+            ).status_code,
+            401,
+        )
+
+        user = self._register_and_verify()
+        self.assertEqual(
+            self.client.post(
+                "/api/account/characters/prompt",
+                json={"prompt": "<%hhp> ", "names": "all"},
+                headers=CROSS_SITE,
+            ).status_code,
+            403,
+        )
+
+        h1 = mudpass.make_sha512_hash("Zpromptpw1")
+        h2 = mudpass.make_sha512_hash("Zpromptpw2")
+        write_player(self.player_dir, "Zproma", h1, level=10)
+        write_player(self.player_dir, "Zpromb", h2, level=12)
+        self.store.link_character(user["id"], "Zproma", mudpass.pass_fingerprint(h1))
+        self.store.link_character(user["id"], "Zpromb", mudpass.pass_fingerprint(h2))
+
+        # Prompt too long (>160) rejected with 400
+        too_long = self.client.post(
+            "/api/account/characters/prompt",
+            json={"prompt": "x" * 161, "names": ["Zproma"]},
+            headers=SAME_ORIGIN,
+        )
+        self.assertEqual(too_long.status_code, 400)
+
+        # Unlinked character refused with 403
+        unlinked = self.client.post(
+            "/api/account/characters/prompt",
+            json={"prompt": "<%hhp> ", "names": ["Zotherchar"]},
+            headers=SAME_ORIGIN,
+        )
+        self.assertEqual(unlinked.status_code, 403)
+
+        # Apply to "all" linked characters
+        applied: list[tuple[str, str]] = []
+
+        def handle_prompt(action: str, fields: dict[str, str]) -> dict:
+            self.assertEqual(action, "web_prompt")
+            applied.append((fields["name"], fields["prompt"]))
+            return {"ok": True}
+
+        stop, _ = self._start_queue_responder(handle_prompt)
+        try:
+            r_all = self.client.post(
+                "/api/account/characters/prompt",
+                json={"prompt": "<%h/%Hhp %m/%Mmn> ", "names": "all"},
+                headers=SAME_ORIGIN,
+            )
+            self.assertEqual(r_all.status_code, 200, r_all.text)
+            self.assertTrue(r_all.json()["ok"])
+            self.assertEqual(len(r_all.json()["results"]), 2)
+            self.assertEqual({n for n, _ in applied}, {"Zproma", "Zpromb"})
+
+            # Make Zpromb stale: explicit request for Zpromb -> 409 STALE_LINK
+            write_player(self.player_dir, "Zpromb", mudpass.make_sha512_hash("Zchanged9"), level=12)
+            r_stale_one = self.client.post(
+                "/api/account/characters/prompt",
+                json={"prompt": "<%hhp> ", "names": ["Zpromb"]},
+                headers=SAME_ORIGIN,
+            )
+            self.assertEqual(r_stale_one.status_code, 409)
+
+            # "all" skips stale Zpromb (reporting stale error) and updates fresh Zproma
+            applied.clear()
+            r_mixed = self.client.post(
+                "/api/account/characters/prompt",
+                json={"prompt": "", "names": "all"},
+                headers=SAME_ORIGIN,
+            )
+            self.assertEqual(r_mixed.status_code, 200, r_mixed.text)
+            self.assertFalse(r_mixed.json()["ok"])
+            by_name = {row["name"]: row for row in r_mixed.json()["results"]}
+            self.assertTrue(by_name["Zproma"]["ok"])
+            self.assertFalse(by_name["Zpromb"]["ok"])
+            self.assertTrue(by_name["Zpromb"].get("stale"))
+            self.assertEqual(applied, [("Zproma", "")])
+        finally:
+            stop.set()
+
 
 if __name__ == "__main__":
     unittest.main()

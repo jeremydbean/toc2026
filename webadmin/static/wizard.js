@@ -141,6 +141,7 @@
         { id: "name", label: "Name" },
         { id: "password", label: "Password" },
         { id: "options", label: "Game Options" },
+        { id: "prompt", label: "Prompt" },
         { id: "review", label: "Review & Forge" },
     ];
 
@@ -363,6 +364,11 @@
             const wimpy = Number(W.options.wimpy ?? 0);
             if (!Number.isInteger(wimpy) || wimpy < 0 || wimpy > 10) {
                 return "Level 1 wimpy threshold must be between 0 and 10.";
+            }
+        } else if (stepId === "prompt") {
+            const maxLen = Number(W.data?.prompt?.max_length || 160);
+            if (W.prompt.length > maxLen) {
+                return `Prompt cannot exceed ${maxLen} characters.`;
             }
         }
         return "";
@@ -1043,6 +1049,27 @@
         ]);
     }
 
+    function renderPromptStep() {
+        const mountEl = el("div", { id: "wiz-prompt-mount" });
+        const stepEl = el("div", { className: "wiz-step" }, [
+            el("div", { className: "wiz-step-intro" }, [
+                el("span", { className: "eyebrow", text: "Step 7 · Prompt (Optional)" }),
+                el("h2", { text: "Customize Your Prompt" }),
+                el("p", { className: "muted", text: "Leave blank to use the standard game prompt, or assemble a custom status bar below. You can change it anytime from the Prompt Builder or in game with PROMPT." }),
+            ]),
+            el("section", { className: "portal-panel" }, [mountEl]),
+        ]);
+        if (window.TocPromptBuilder?.mount) {
+            window.TocPromptBuilder.mount(mountEl, {
+                idPrefix: "wiz-pb",
+                promptMeta: W.data.prompt,
+                value: W.prompt,
+                onChange: (val) => { W.prompt = val; },
+            });
+        }
+        return stepEl;
+    }
+
     function renderReviewStep() {
         const user = getUser();
         const race = raceByName(W.race);
@@ -1095,6 +1122,7 @@
                     el("div", {}, [el("dt", { text: "Prime Stat" }), el("dd", { text: (STAT_LABELS[cls?.prime_stat] || "").toUpperCase() })]),
                     el("div", {}, [el("dt", { text: "In-Game Password" }), el("dd", { text: W.password ? "Set (SHA-512 hashed)" : "Not set" })]),
                     el("div", {}, [el("dt", { text: "Game Options" }), el("dd", { text: customOpts.length ? customOpts.join(", ") : "Standard game defaults" })]),
+                    el("div", {}, [el("dt", { text: "Prompt" }), el("dd", { className: "mono", text: W.prompt || `Default (${W.data.prompt?.default || ""})` })]),
                 ]),
             ]),
         ]);
@@ -1163,6 +1191,7 @@
         else if (step.id === "name") body = renderNameStep();
         else if (step.id === "password") body = renderPasswordStep();
         else if (step.id === "options") body = renderOptionsStep();
+        else if (step.id === "prompt") body = renderPromptStep();
         else body = renderReviewStep();
 
         const isLast = W.stepIndex === STEPS.length - 1;
