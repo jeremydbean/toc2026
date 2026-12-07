@@ -383,13 +383,14 @@ class LiveHardModeTests(unittest.TestCase):
                 self.assertEqual(gen["level"], "30")
                 self.assertEqual(gen["foe_level"], "33")
                 self.assertEqual(gen["mode"], "hard")
-                self.assertEqual(gen["boss_hp_mult"], "1.400")
+                # Hard alone: 1.1 hit points, not 1.4 (DSCALE_HARD_SOLO_HP, Dec 7, 2026).
+                self.assertEqual(gen["boss_hp_mult"], "1.100")
                 mobs = detail_rows(mud, run, "mob", False)
                 for m in mobs:
                     level = int(m["level"])
                     if m["role"] == "trash":
                         self.assertTrue(29 <= level <= 33, m)
-                        self.assertEqual(m["hp_mult"], "1.400")
+                        self.assertEqual(m["hp_mult"], "1.100")
                     else:
                         self.assertEqual(level, 33, m)
                 start = [r for r in summary_rows(mud, "start") if f"run={run}\t" in r + "\t"]

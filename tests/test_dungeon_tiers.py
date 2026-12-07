@@ -384,16 +384,16 @@ class LiveTierTests(unittest.TestCase):
                 journal = (mud.root / "area" / "dungeon_runs.txt").read_text()
                 self.assertIn(f"tier {run} 1\n", journal)
                 self.assertIn(f"mode {run} hard ", journal)
-                # Scaling: Hard's 1.4 hit points x 1.15, damage x 1.08, three
+                # Scaling: Hard's hit points (1.1 alone, Dec 7, 2026) x 1.15, damage x 1.08, three
                 # levels for Hard and one for the tier.
                 advance(staff, ticks=1)
                 gen = detail_rows(mud, run, "floor-gen")[0]
                 self.assertEqual((gen["mode"], gen["tier"], gen["level"], gen["foe_level"]),
                                  ("nightmare", "1", "30", "34"))
-                self.assertEqual((gen["boss_hp_mult"], gen["boss_dmg_mult"]), ("1.610", "1.080"))
+                self.assertEqual((gen["boss_hp_mult"], gen["boss_dmg_mult"]), ("1.265", "1.080"))
                 for m in detail_rows(mud, run, "mob"):
                     if m["role"] == "trash":
-                        self.assertEqual((m["hp_mult"], m["dmg_mult"]), ("1.610", "1.080"), m)
+                        self.assertEqual((m["hp_mult"], m["dmg_mult"]), ("1.265", "1.080"), m)
                     else:
                         self.assertEqual(m["level"], "34", m)
                 begin = [r for r in detail_rows(mud, run, "tier") if r["result"] == "begin"]

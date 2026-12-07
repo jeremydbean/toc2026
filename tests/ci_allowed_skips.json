@@ -9,9 +9,9 @@
   },
   {
    "module": "test_mudlet_autopilot",
-   "test": "*LiveRunTests.test_a_run_on_its_own",
+   "test": "*LiveRunTests.*",
    "reason_contains": "TOC_AUTOPILOT_LIVE=1 runs the live autopilot",
-   "why": "The live autopilot run plays a whole dungeon (many minutes), so it is opt-in; the Lua spec in the same module runs on every shard that installs lua."
+   "why": "The live autopilot runs (a whole dungeon, and a mage casting) play a whole dungeon (many minutes), so they are opt-in; the Lua spec in the same module runs on every shard that installs lua."
   }
  ]
 }
