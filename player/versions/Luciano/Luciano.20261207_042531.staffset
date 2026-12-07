@@ -1,0 +1,305 @@
+#PLAYER
+Name Luciano~
+Id   30864
+Serial 10906336
+LogO 1796617531
+Vers 4
+Prom ~
+Race elf~
+Sex  1
+Cla  0
+Gui  0
+Psionic  0
+PsiGrant 0
+PsiSpec ~
+PsiKnown ~
+ChangesSeen ~
+UpdateSeen 2026-12-dungeons
+WebNotice 2
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
+AbilVer 4
+KitVer 1
+BestVer 2
+AbilRel 30
+Cast none
+Levl 6
+Tru  70
+Plyd 830
+ListRemorts ~
+NumRemorts 0
+Note 1544841593
+NoteSeq 70
+SkillDamage 8 19 6
+MeleeRatio 859 19
+Scro 22
+Room 39800
+Dungeon 18 1796618068 0 0 0
+DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 21 -
+HMV  159 240 603 1067 622 626
+NewGold 0
+NewPlat 0
+NewCopp 187
+NewSilv 0
+BankCP 0
+IntTime 1796616755
+IntTotal 0
+Dcount 0
+SavedOnce 1
+PkRec 0
+PkGiv 0
+AchKills 21
+AchQuests 0
+AchDeaths 0
+AchExplore 0
+AchMaps 0
+AchCompass 0
+AchTriforce 0
+Achv level-5 1796616784
+Achv first-kill 1796616918
+Achv visit-mud-school 1796616675
+Achv gem-first 1796617477
+Achv bounty-first 1796617477
+AchCount dungeon-floors 1
+AchCount dungeon-bounties 1
+AchSet areas 1103516333 1674073230 ~
+AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
+LastOut  1796617531
+Rested 0 0
+Daily 0 0 0 0 0
+SesLogin 1796616675
+SesDur   16
+SesExpG  0
+SesLvlG  0
+SesKill  0
+SesPK    0
+SesDead  0
+SesQuest 0
+QuestPnts 126
+Exp  14757
+Act  65788
+AfBy 2097792
+Comm 24576
+Mounted 0
+On_Quest 0
+Quest_Pause 0
+Pk_State 0
+Jw_Timer 0
+ColFlag 1
+Color 0 0
+Color 1 8
+Color 2 5
+Color 3 14
+Color 4 11
+Color 5 3
+Color 6 2
+Color 7 4
+Color 8 5
+Color 9 14
+Color 10 4
+Color 11 0
+Color 12 12
+Color 13 7
+Color 14 11
+Color 15 6
+Color 16 6
+Color 17 10
+Color 18 12
+Pos  8
+Prac 11
+Trai 9
+Tutorial 1 661311
+TutSchool 1
+HeraldPamphlet 1
+Save  -1
+Alig  0
+Hit   2
+Dam   2
+ACs 91 91 91 92
+Attr 12 15 13 14 11 9
+AMod 0 0 0 3 0 0
+Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
+Titl  the Scribe of Magic~
+Pnts 0
+TSex 1
+LLev 0
+HMVP 52 235 130
+Cond 0 35 35
+Sk 1 'armor'
+Sk 1 'burning hands'
+Sk 1 'chill touch'
+Sk 1 'detect invis'
+Sk 1 'faerie fire'
+Sk 1 'fly'
+Sk 1 'giant strength'
+Sk 1 'identify'
+Sk 1 'lightning bolt'
+Sk 1 'locate object'
+Sk 80 'magic missile'
+Sk 1 'refresh'
+Sk 1 'shield'
+Sk 10 'axe'
+Sk 81 'dagger'
+Sk 7 'flail'
+Sk 5 'mace'
+Sk 3 'polearm'
+Sk 8 'spear'
+Sk 3 'sword'
+Sk 20 'whip'
+Sk 1 'sneak'
+Sk 1 'scrolls'
+Sk 1 'wands'
+Sk 50 'recall'
+Gr 'rom basics'
+Gr 'mage basics'
+Gr 'mage default'
+Gr 'mage guild'
+AffD 'poison'   6   1   0   0          0          0
+AffD 'sanctuary'  26  49   0   0        128          0
+AffD 'haste'  28  49   3   2    2097152          0
+AffD 'titanic'   5  -1  50  16          0          0
+AffD 'titanic'   5  -1 496  14          0          0
+AffD 'titanic'   5  -1 832  12          0          0
+AffD 'titanic'   5  -1 188  13          0          0
+End
+
+#O
+Vnum 3716
+Nest 0
+Wear 0
+Cost 0
+Cond 100
+Repd 0
+Val  0 0 187 0 0
+End
+
+#O
+Vnum 3704
+Nest 0
+Wear 11
+Cost 0
+Cond 99
+Repd 0
+End
+
+#O
+Vnum 3701
+Nest 0
+Wear 16
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked armband junk~
+ShD  a Cracked armband~
+Desc A Cracked armband lies here.~
+Wear 14
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked armband junk provenance~ a Cracked armband, item level 5.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796616918000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed hauberk junk~
+ShD  a Frayed hauberk~
+Desc A Frayed hauberk lies here.~
+Wear 5
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 5.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617041000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name rusted sash junk~
+ShD  a Rusted sash~
+Desc A Rusted sash lies here.~
+Wear 13
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe rusted sash junk provenance~ a Rusted sash, item level 5.
+Quality: junk; made for a necromancer.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617153000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy bracer common~
+ShD  a Sturdy bracer~
+Desc A Sturdy bracer lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 6.
+Quality: common; made for a cleric.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617396000.
+~
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#END
