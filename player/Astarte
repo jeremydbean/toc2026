@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796602798
+LogO 1796602847
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,21 +49,21 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 691394
+Plyd 691443
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 9 163 52
-MeleeRatio 1383 163
+SkillDamage 9 164 52
+MeleeRatio 1387 164
 Scro 22
 Room 39800
 Dungeon 15 1796603307 20793 300 6799
 DRenown 109 109 0 20794 0 20793 2 0 0 20794 2971 0 3 4 0 4 1 0 8 1 0 1 20 0 -
 DMastery cave 1
-HMV  5180 10035 2710 2710 4580 4580
+HMV  4698 10035 2710 2710 4580 4580
 NewGold 89
 NewPlat 1690
-NewCopp 169
+NewCopp 171
 NewSilv 75
 BankCP 0
 IntTime 1796532091
@@ -72,7 +72,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 196
+AchKills 197
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -131,7 +131,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796602798
+LastOut  1796602847
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796591636
@@ -144,7 +144,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 490
 QuestStrk 2
-Exp  138743
+Exp  138917
 Act  132312
 AfBy 512
 Comm 24576
@@ -213,7 +213,7 @@ Sk 100 'dagger'
 Sk 5 'flail'
 Sk 99 'mace'
 Sk 3 'polearm'
-Sk 63 'shield block'
+Sk 64 'shield block'
 Sk 5 'spear'
 Sk 100 'sword'
 Sk 20 'whip'
@@ -1115,6 +1115,24 @@ Cond 100
 Repd 0
 Val  52 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name cracked vambraces junk~
+ShD  Cracked vambraces~
+Desc Cracked vambraces lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe cracked vambraces junk provenance~ Cracked vambraces, item level 52.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of Fort Ransom (run 15), 2026-12-07; serial 1796602832000.
+~
 End
 
 #END
