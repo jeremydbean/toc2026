@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796607440
+LogO 1796607505
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 695470
+Plyd 695535
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -60,7 +60,7 @@ Room 39800
 Dungeon 16 1796608243 20794 57 6799
 DRenown 115 115 0 20794 6 20793 2 0 0 20794 2971 0 3 4 1 4 1 0 8 1 0 1 20 1 -
 DMastery cave 1
-HMV  1042 2021 568 568 922 922
+HMV  1076 2021 568 568 922 922
 NewGold 89
 NewPlat 1690
 NewCopp 217
@@ -109,6 +109,7 @@ Achv mastered-5 1796339037
 Achv weapons-1 1796339037
 Achv crystalline-sword 1796339037
 Achv crystalline-cloak 1796339037
+Achv funny-sleepwalk 1796607440
 Achv funny-flee-nothing 1796606192
 Achv dungeon-first 1796598444
 Achv boss-first 1796598444
@@ -132,7 +133,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796607440
+LastOut  1796607505
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796598551
@@ -180,11 +181,11 @@ Prac 6
 Trai 2
 Tutorial 0 32776
 HeraldPamphlet 1
-Save  -7
+Save  -10
 Alig  -950
 Hit   52
 Dam   37
-ACs -207 -206 -217 -174
+ACs -199 -198 -209 -166
 Wimp  150
 Attr 20 16 18 18 19 10
 AMod 17 18 14 18 14 0
@@ -968,7 +969,7 @@ Name superior greaves branani magic~
 ShD  Superior greaves of Branani~
 Desc Superior greaves of Branani lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  51
 Cost 27581004
 Cond 100
@@ -1268,7 +1269,7 @@ Nest 0
 Name fine leggings common~
 ShD  Fine leggings~
 Desc Fine leggings lie here.~
-Wear 7
+Wear -1
 Lev  52
 Cost 14060904
 Cond 100
