@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796614107
+LogO 1796614160
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,21 +49,21 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 702137
+Plyd 702190
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 65 214 53
-MeleeRatio 1253 214
+SkillDamage 59 215 53
+MeleeRatio 1271 215
 Scro 22
 Room 39800
-Dungeon 16 1796608243 20794 57 6799
-DRenown 115 115 0 20794 6 20793 2 0 0 20794 2971 0 3 4 1 4 1 0 8 1 0 1 20 1 -
+Dungeon 16 1796608243 20794 114 6799
+DRenown 121 121 0 20794 12 20793 2 0 0 20794 2971 0 3 4 2 4 1 0 8 1 0 1 20 2 -
 DMastery cave 1
-HMV  1574 1945 518 518 422 422
+HMV  1495 1945 518 518 422 422
 NewGold 89
 NewPlat 1690
-NewCopp 270
+NewCopp 272
 NewSilv 200075
 BankCP 0
 IntTime 1796532091
@@ -72,7 +72,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 247
+AchKills 248
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -126,14 +126,14 @@ Achv champion-pack 1796591720
 Achv rare-elite 1796580862
 Achv mimic 1796339664
 AchCount dungeon-runs 1
-AchCount dungeon-floors 7
+AchCount dungeon-floors 8
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796614107
+LastOut  1796614160
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796598551
@@ -144,9 +144,9 @@ SesKill  27
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 547
+QuestPnts 604
 QuestStrk 2
-Exp  145533
+Exp  145843
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -1491,6 +1491,34 @@ ExDe sturdy gloves common provenance~ Sturdy gloves, item level 53.
 Quality: common; made for a warrior.
 Found by Astarte on floor 1 of The Molten Holds (run 16), 2026-12-07; serial 1796613944000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn sash junk~
+ShD  a Battleworn sash~
+Desc A Battleworn sash lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe battleworn sash junk provenance~ a Battleworn sash, item level 53.
+Quality: junk; made for a thief.
+Found by Astarte on floor 1 of The Molten Holds (run 16), 2026-12-07; serial 1796614136000.
+~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
