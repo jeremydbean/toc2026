@@ -35105,3 +35105,24 @@
 1796618643	cmd	Luciano	9	40063	dungeon.are	standing	99	0	-	east		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
 1796618644	cmd	Luciano	9	40065	dungeon.are	standing	99	0	-	east		A collapsed smelting room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
 1796618645	cmd	Luciano	9	40080	dungeon.are	standing	99	0	-	east		A collapsed smelting room //   The air is hot and dry and tastes of iron and old coal smoke.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1796618646	cmd	Luciano	9	40065	dungeon.are	standing	99	0	-	west		A collapsed smelting room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1796618648	cmd	Luciano	9	40066	dungeon.are	standing	99	0	-	north		A soot-blackened gallery //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1796618649	cmd	Luciano	9	40071	dungeon.are	standing	99	0	-	north		A cart ramp going down //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
+1796618650	cmd	Luciano	9	40090	dungeon.are	standing	99	0	-	down		Found for you: a Cracked shield. // About the same as a sub issue shield. // Kessa Coalheart the Furnace Queen: She fed the great furnace with her own fire, and now it will not let her go.	-	+
+1796618651	cmd	Luciano	9	40091	dungeon.are	standing	99	0	-	east		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1796618653	cmd	Luciano	9	40091	dungeon.are	standing	99	0	-	cast	'burning hands' foe	Your burning hands devastates a gnome scientist!	-	-
+1796618655	cmd	Luciano	9	40091	dungeon.are	fighting	99	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618658	cmd	Luciano	9	40091	dungeon.are	fighting	97	0	fight	cast	'burning hands'	Your burning hands hits a gnome scientist.	-	-
+1796618661	cmd	Luciano	9	40091	dungeon.are	fighting	97	0	fight	cast	'burning hands'	Your burning hands injures a gnome scientist.	-	-
+1796618664	cmd	Luciano	9	40091	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618666	cmd	Luciano	9	40091	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618669	cmd	Luciano	9	40091	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618672	achieved	Luciano	10	40091	dungeon.are	level-10	5	50	cast
+1796618672	level	Luciano	10	40091	dungeon.are	9	10	M	0	22076	464	cast
+1796618672	coin	Luciano	10	40091	dungeon.are	+2	loot	autoloot	corpse of a gnome scientist	3058
+1796618672	coin	Luciano	10	40091	dungeon.are	+18	loot	cast	corpse of a gnome scientist	3076
+1796618672	cmd	Luciano	10	40091	dungeon.are	fighting	95	28	fight	cast	'burning hands'	Your burning hands injures a gnome scientist. // A gnome scientist is DEAD!! // You receive 113 experience points.	-	+
+1796618675	cmd	Luciano	10	40091	dungeon.are	standing	93	0	-	dungeon		The Forgotten Foundry, floor 4 of 4 at level 9 (1/26 cleared), 90 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kessa Coalheart the Furnace Queen.	-	+
+1796618676	cmd	Luciano	10	40091	dungeon.are	standing	93	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                11 mana   // Level  4: chill touch          12 mana  	-	+
+1796618676	cmd	Luciano	10	40105	dungeon.are	standing	93	0	-	north		A cart-track tunnel //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rails // for ore carts run along the floor and vanish into the dark.	-	+
+1796618677	cmd	Luciano	10	40105	dungeon.are	standing	93	0	-	cast	'burning hands' foe	Your burning hands MASSACRES a large elemental!	-	-
