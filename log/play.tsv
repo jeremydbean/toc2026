@@ -34939,3 +34939,9 @@
 1796618250	census	-	0	0	-	herbs=21/150 components=11/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=19 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=26 secs=900
 1796618277	laid	-	0	0	-	1021	herb	39	a chervil leaf	9781	newthalo.are	scatter
 1796618277	laid	-	0	0	-	1022	herb	44	a sprig of aconite	9549	newthalo.are	scatter
+1796618396	cmd	Luciano	9	40071	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796618398	cmd	Luciano	9	40071	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796618399	cmd	Luciano	9	40066	dungeon.are	standing	100	0	-	south		A soot-blackened gallery //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1796618400	cmd	Luciano	9	40069	dungeon.are	standing	100	0	-	west		A cart-track tunnel //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1796618401	cmd	Luciano	9	40069	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the chief gnome. // Your pierce misses the chief gnome. // Your pierce scratches the chief gnome.	-	-
+1796618404	cmd	Luciano	9	40069	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands grazes the chief gnome.	-	-
