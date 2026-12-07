@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617414
+LogO 1796617481
 Vers 4
 Prom ~
 Race elf~
@@ -24,21 +24,21 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 713
+Plyd 780
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 8 16 6
-MeleeRatio 857 16
+SkillDamage 8 18 6
+MeleeRatio 881 18
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 4 4 0 20794 4 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 18 2 150 18 -
-HMV  169 240 601 1067 626 626
+DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 20 -
+HMV  161 240 603 1067 626 626
 NewGold 0
 NewPlat 0
-NewCopp 151
+NewCopp 177
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 18
+AchKills 20
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -57,10 +57,13 @@ AchTriforce 0
 Achv level-5 1796616784
 Achv first-kill 1796616918
 Achv visit-mud-school 1796616675
+Achv gem-first 1796617477
+Achv bounty-first 1796617477
 AchCount dungeon-floors 1
+AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617414
+LastOut  1796617481
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -71,8 +74,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 116
-Exp  14033
+QuestPnts 126
+Exp  14556
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -120,7 +123,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 52 235 130
-Cond 0 36 36
+Cond 0 35 35
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -150,8 +153,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'sanctuary'  26  50   0   0        128          0
-AffD 'haste'  28  50   3   2    2097152          0
+AffD 'poison'   6   1   0   0          0          0
+AffD 'sanctuary'  26  49   0   0        128          0
+AffD 'haste'  28  49   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -165,7 +169,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 188 0 0
+Val  0 0 187 0 0
 End
 
 #O
@@ -286,6 +290,16 @@ ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 6.
 Quality: common; made for a cleric.
 Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617396000.
 ~
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #END
