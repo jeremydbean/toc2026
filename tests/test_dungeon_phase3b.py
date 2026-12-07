@@ -151,11 +151,13 @@ class SourceTests(unittest.TestCase):
             self.assertIn(title, guide)
         self.assertNotIn("Hard mode is not\nopen yet", guide)
         self.assertNotIn("Not in the game yet", guide)
-        for path, pattern in (("mudlet/package/config.lua", 'version = "1.5.22"'),
+        # 1.5.22 brought the quality colours; later versions keep them.
+        for path, pattern in (("mudlet/package/config.lua", r'version = "1\.5\.(\d+)"'),
                               ("mudlet/package/TimesOfChaos.xml",
-                               'tocMudlet.version = "1.5.22"'),
-                              ("src/gmcp.c", '#define TOC_MUDLET_PACKAGE_VERSION "1.5.22"')):
-            self.assertIn(pattern, (ROOT / path).read_text(encoding="latin-1"), path)
+                               r'tocMudlet\.version = "1\.5\.(\d+)"'),
+                              ("src/gmcp.c", r'#define TOC_MUDLET_PACKAGE_VERSION "1\.5\.(\d+)"')):
+            m = re.search(pattern, (ROOT / path).read_text(encoding="latin-1"))
+            self.assertTrue(m and int(m.group(1)) >= 22, path)
         client = (ROOT / "wiki" / "game-client-guide.md").read_text()
         self.assertIn("adds a `dungeon` field to each dungeon\nitem in `Char.Items`", client)
 

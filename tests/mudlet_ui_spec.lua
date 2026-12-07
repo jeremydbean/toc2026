@@ -521,6 +521,24 @@ do
     ev.lbl)
 end
 
+-- ------------------------------------------------ the HP gauge's danger colour
+-- (1.5.23: onVitals once called styleGauge before it was declared, so every
+-- Char.Vitals with an HP gauge threw "attempt to call global 'styleGauge'".)
+do
+  local sheets = {}
+  local part = function(key) return { setStyleSheet = function(_, css)
+    sheets[key] = css end } end
+  tocMudlet.ui.hp = { front = part("front"), back = part("back"), text = part("text"),
+    setValue = function() end }
+  gmcp.Char.Vitals = { hp = 10, maxhp = 100, mana = 1, maxmana = 1,
+    move = 1, maxmove = 1, exp = 1, maxexp = 2, tnl = 1, level = 10, exp_pct = 1 }
+  local ok, err = pcall(tocMudlet.onVitals)
+  check("vitals with an HP gauge restyle it without an error", ok, tostring(err))
+  check("and a quarter or less turns it red", (sheets.front or ""):find("#ff3b3b") ~= nil,
+    sheets.front)
+  tocMudlet.ui.hp = nil
+end
+
 -- ------------------------------------------------ the buffs pane
 do
   local b = console()

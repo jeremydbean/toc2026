@@ -24,6 +24,18 @@ Suggested short description:
 > player castles, a Zelda-inspired dungeon chain, and a guided Mud School
 > for new players.
 
+## Mudlet review: 2026-12-07
+
+Mudlet's reviewers tested the package and asked for two things:
+
+- **Fixed in 1.5.23:** `onVitals` called `styleGauge` before its
+  `local function` was declared, so every Char.Vitals threw "attempt to
+  call global 'styleGauge'". It is now declared near the top of
+  `tocMudlet.core`; `tests/mudlet_ui_spec.lua` covers it.
+- **Banner:** `mudlet/toc-banner-480x120.png` (480x120 PNG), built from the
+  icon by `tools/build_mudlet_banner.py`.
+- Optional, not done: a TLS port (see "Secure (TLS) port" below).
+
 ## Status: 2026-11-07
 
 Everything Mudlet's [Listing Your MUD](https://wiki.mudlet.org/w/Listing_Your_MUD)

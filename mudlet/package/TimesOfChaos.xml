@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.22"
+tocMudlet.version = "1.5.23"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -123,6 +123,11 @@ local ENVIRONMENT = {
   ["deep-water"] = 208, underwater = 209, air = 210,
   desert = 211, underground = 212,
 }
+
+-- Declared here, defined with the gauges below: onVitals (above them)
+-- restyles the HP gauge, and a later `local function` would leave it a nil
+-- global there (1.5.23; reported by Mudlet's reviewers, Dec 7, 2026).
+local styleGauge
 
 local function html(text)
   text = tostring(text or "")
@@ -1605,7 +1610,7 @@ function tocMudlet.onStatus()
     status.tier and (" · " .. html(status.tier)) or ""))
 end
 
-local function styleGauge(gauge, first, second)
+function styleGauge(gauge, first, second)   -- the local declared at the top
   gauge.front:setStyleSheet(string.format([[
     background: qlineargradient(x1:0,y1:0,x2:1,y2:0,stop:0 %s,stop:1 %s);
     border: 1px solid #090a10; border-radius: 4px;]], first, second))
