@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796618563
+LogO 1796618613
 Vers 4
 Prom ~
 Race elf~
@@ -24,21 +24,21 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 1862
+Plyd 1912
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 102 47 9
-MeleeRatio 1047 47
+SkillDamage 101 48 9
+MeleeRatio 1086 48
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 42 42 0 20794 12 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 56 -
-HMV  253 273 279 1153 644 644
+DRenown 42 42 0 20794 12 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 57 -
+HMV  271 273 1153 1153 631 644
 NewGold 0
 NewPlat 0
-NewCopp 644
+NewCopp 656
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 56
+AchKills 57
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -65,7 +65,7 @@ AchCount dungeon-floors 3
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796618563
+LastOut  1796618613
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -77,7 +77,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 337
-Exp  21754
+Exp  21907
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -125,10 +125,10 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 72 316 148
-Cond 0 46 46
+Cond 0 48 48
 Alias / who~
 Sk 70 'armor'
-Sk 77 'burning hands'
+Sk 78 'burning hands'
 Sk 81 'chill touch'
 Sk 60 'detect evil'
 Sk 60 'detect invis'
@@ -157,9 +157,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'   4   9 -20  17          0          0
-AffD 'sanctuary'  20  29   0   0        128          0
-AffD 'haste'  25  29   3   2    2097152          0
+AffD 'armor'   4   8 -20  17          0          0
+AffD 'sanctuary'  20  28   0   0        128          0
+AffD 'haste'  24  28   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -173,7 +173,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 167 0 0
+Val  0 0 166 0 0
 End
 
 #O
