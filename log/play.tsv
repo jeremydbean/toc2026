@@ -35271,3 +35271,24 @@
 1796618931	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Superior band	-	+
 1796618934	laid	-	0	0	-	1085	component	55	a unicorn horn	7592	astral.are	scatter
 1796618934	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	look	sash	a Stout sash of Devota, item level 7. // Quality: magic; made for a mage. // Found by Luciano on floor 2 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618939	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	look	jerk	a Fine jerkin, item level 7. // Quality: common; made for a mage. // Found by Luciano on floor 2 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618941	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	remove	jerk	You stop using a Fine jerkin.	-	-
+1796618945	item	Luciano	11	39800	dungeon.are	39950	a chipped gloomstone	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1796618945	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	socket	gloom jerk	Mirabel sets a chipped gloomstone with a few quick turns of her pliers. // A Fine jerkin has 1 socket: //   1) a chipped gloomstone	-	-
+1796618947	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	wear	jerk	You wear a Fine jerkin on your body.	-	-
+1796618948	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	inventory		You are carrying: //      gauntlets of the Sage //      Lucky gauntlets of the Sage	-	+
+1796618954	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	compare	hood	A) a Fine hood -- Common, item level 9 // B) nothing -- the slot is empty //                        A            B	-	+
+1796618956	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	wear	hood	You wear a Fine hood on your head.	-	-
+1796618958	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	wear	all	You wear a Plain signet on your right finger. // You wear a Sound torc around your neck. // You wear Fine sleeves on your arms.	-	-
+1796618960	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Superior band	-	+
+1796618979	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	look	torc	a Sound torc, item level 10. // Quality: common; made for a mage. // Found by Luciano on floor 4 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618981	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	look	hood	a Fine hood, item level 9. // Quality: common; made for a mage. // Found by Luciano on floor 3 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618983	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	remove	hood	You stop using a Fine hood.	-	-
+1796618987	item	Luciano	11	39800	dungeon.are	39960	a chipped diamond	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1796618987	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	socket	dia hood	Mirabel sets a chipped diamond with a few quick turns of her pliers. // A Fine hood has 1 socket: //   1) a chipped diamond	-	-
+1796618988	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	wear	hood	You wear a Fine hood on your head.	-	-
+1796618989	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	inventory		You are carrying: //      gauntlets of the Sage //      Lucky gauntlets of the Sage	-	+
+1796618990	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Superior band	-	+
+1796618993	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	look	brac	a Sturdy bracer, item level 6. // Quality: common; made for a cleric. // Found by Luciano on floor 1 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618996	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	dungeon	enter	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1796618999	laid	-	0	0	-	1086	component	83	a vial of thessalhydra venom	5811	mid_ruin.are	scatter

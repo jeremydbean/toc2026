@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796618934
+LogO 1796618999
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 2233
+Plyd 2298
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -36,7 +36,7 @@ Room 39800
 Dungeon 0 1796618068 0 0 2027
 DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 66 -
 DMastery forge 1
-HMV  191 286 6 1211 656 656
+HMV  195 287 11 1217 656 656
 NewGold 0
 NewPlat 0
 NewCopp 801
@@ -77,7 +77,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796618934
+LastOut  1796618999
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -124,11 +124,11 @@ Trai 14
 Tutorial 1 694079
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -4
 Alig  0
 Hit   2
 Dam   3
-ACs 71 71 71 71
+ACs 65 65 65 65
 Attr 12 15 13 14 11 9
 AMod 0 0 1 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
@@ -137,7 +137,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 84 370 160
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 70 'armor'
 Sk 83 'burning hands'
@@ -169,9 +169,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'   4   3 -20  17          0          0
-AffD 'sanctuary'  18  23   0   0        128          0
-AffD 'haste'  23  23   3   2    2097152          0
+AffD 'armor'   4   2 -20  17          0          0
+AffD 'sanctuary'  18  22   0   0        128          0
+AffD 'haste'  23  22   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -185,7 +185,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 161 0 0
+Val  0 0 160 0 0
 End
 
 #O
@@ -358,7 +358,9 @@ Cost 714
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 160 -1 1 13 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 60 -1 4 12 0 0
 ExDe fine jerkin common provenance~ a Fine jerkin, item level 7.
 Quality: common; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617836000.
@@ -497,7 +499,7 @@ Nest 0
 Name fine sleeves common~
 ShD  Fine sleeves~
 Desc Fine sleeves lie here.~
-Wear -1
+Wear 10
 Lev  9
 Cost 918
 Cond 100
@@ -563,27 +565,18 @@ Nest 0
 Name fine hood common~
 ShD  a Fine hood~
 Desc A Fine hood lies here.~
-Wear -1
+Wear 6
 Lev  9
 Cost 918
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 170 -1 -1 24 0 0
+AffD 'socket' 70 -1 2 12 0 0
 ExDe fine hood common provenance~ a Fine hood, item level 9.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618550000.
 ~
-End
-
-#O
-Vnum 39960
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #O
@@ -684,7 +677,7 @@ Nest 0
 Name sound torc common~
 ShD  a Sound torc~
 Desc A Sound torc lies here.~
-Wear -1
+Wear 3
 Lev  10
 Cost 51040
 Cond 100
@@ -701,7 +694,7 @@ Nest 0
 Name plain signet common~
 ShD  a Plain signet~
 Desc A Plain signet lies here.~
-Wear -1
+Wear 2
 Lev  10
 Cost 51040
 Cond 100
@@ -732,16 +725,6 @@ ExDe lucky gauntlets sage magic provenance~ Lucky gauntlets of the Sage, item le
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798001.
 ~
-End
-
-#O
-Vnum 39950
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #O
