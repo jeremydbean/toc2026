@@ -35088,3 +35088,20 @@
 1796618611	cmd	Luciano	9	40067	dungeon.are	standing	97	0	-	north		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1796618612	cmd	Luciano	9	40073	dungeon.are	standing	97	0	-	west		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1796618613	laid	-	0	0	-	1054	component	54	eye of newt	2169	hood.are	scatter
+1796618623	cmd	Luciano	9	40073	dungeon.are	standing	99	0	-	unlock	north	*Click*	-	-
+1796618625	cmd	Luciano	9	40073	dungeon.are	standing	99	0	-	open	north	Ok.	-	-
+1796618626	cmd	Luciano	9	40075	dungeon.are	standing	99	0	-	north		A sealed strongroom //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Heat breathes up through grates in the floor from fires far	-	+
+1796618626	cmd	Luciano	9	40075	dungeon.are	standing	99	0	-	open	north	I see no door north here.	-	-
+1796618630	got	Luciano	9	40075	dungeon.are	39960	a chipped diamond	treasure	1	1	get	an iron-bound chest
+1796618630	got	Luciano	9	40075	dungeon.are	39827	Fine gauntlets	armor	8	816	get	an iron-bound chest
+1796618630	coin	Luciano	9	40075	dungeon.are	+2400	loot	get	an iron-bound chest	3056
+1796618630	cmd	Luciano	9	40075	dungeon.are	standing	99	0	-	get	all chest	You get a chipped diamond from an iron-bound chest. // You get Fine gauntlets from an iron-bound chest. // Not an upgrade: -3% damage per round over Grim gauntlets of the Oak.	-	+
+1796618637	cmd	Luciano	9	40075	dungeon.are	standing	99	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796618637	cmd	Luciano	9	40075	dungeon.are	standing	99	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                12 mana   // Level  4: chill touch          14 mana  	-	+
+1796618637	cmd	Luciano	9	40075	dungeon.are	standing	99	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 8 (22/22 cleared), 91 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A cart ramp going down, 6 rooms away: head south	-	+
+1796618639	cmd	Luciano	9	40075	dungeon.are	standing	99	0	-	dungeon	shrine	There is no shrine here.	-	-
+1796618640	cmd	Luciano	9	40073	dungeon.are	standing	99	0	-	south		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1796618641	cmd	Luciano	9	40067	dungeon.are	standing	99	0	-	east		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1796618643	cmd	Luciano	9	40063	dungeon.are	standing	99	0	-	east		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1796618644	cmd	Luciano	9	40065	dungeon.are	standing	99	0	-	east		A collapsed smelting room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1796618645	cmd	Luciano	9	40080	dungeon.are	standing	99	0	-	east		A collapsed smelting room //   The air is hot and dry and tastes of iron and old coal smoke.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
