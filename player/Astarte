@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796602847
+LogO 1796602909
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 691443
+Plyd 691505
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -60,7 +60,7 @@ Room 39800
 Dungeon 15 1796603307 20793 300 6799
 DRenown 109 109 0 20794 0 20793 2 0 0 20794 2971 0 3 4 0 4 1 0 8 1 0 1 20 0 -
 DMastery cave 1
-HMV  4698 10035 2710 2710 4580 4580
+HMV  4300 10035 2710 2710 4580 4580
 NewGold 89
 NewPlat 1690
 NewCopp 171
@@ -131,7 +131,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796602847
+LastOut  1796602909
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796591636
@@ -740,7 +740,7 @@ Nest 0
 Wear 0
 Lev  45
 Cost 15000000
-Cond 91
+Cond 81
 Repd 0
 Val  0 0 -1 0 0
 End
@@ -1073,7 +1073,7 @@ ExtF 64
 Wear 10
 Lev  52
 Cost 28121808
-Cond 100
+Cond 92
 Repd 0
 Val  6 6 6 6 0
 Affect -1 52 -1 3 19 0 0
