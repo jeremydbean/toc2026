@@ -35469,3 +35469,20 @@
 1796619672	cmd	Luciano	11	40169	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
 1796619709	laid	-	0	0	-	1132	herb	51	a piece of kelp	723	camelot.are	scatter
 1796619709	laid	-	0	0	-	1133	herb	35	a sprig of angelica	749	camelot.are	scatter
+1796619757	cmd	Luciano	11	40169	dungeon.are	sleeping	94	0	-	restore	self		-	-
+1796619759	cmd	Luciano	11	40169	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796619760	cmd	Luciano	11	40169	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796619765	cmd	Luciano	11	40170	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1796619766	cmd	Luciano	11	40170	dungeon.are	standing	100	0	-	kill	foe	Your pierce misses a wolf. [-0] // A wolf parries your attack. // Your pierce misses a wolf. [-0]	-	-
+1796619769	cmd	Luciano	11	40170	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands mauls a wolf. [-22]	-	-
+1796619772	cmd	Luciano	11	40170	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands grazes a wolf. [-8]	-	-
+1796619774	got	Luciano	11	40170	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a wolf
+1796619774	coin	Luciano	11	40170	dungeon.are	+2	loot	autoloot	corpse of a wolf	3367
+1796619774	coin	Luciano	11	40170	dungeon.are	+16	loot	cast	corpse of a wolf	3383
+1796619774	cmd	Luciano	11	40170	dungeon.are	fighting	98	1	fight	cast	'burning hands'	Your burning hands MUTILATES a wolf! [-37] // A wolf is DEAD!! // You receive 100 experience points.	-	+
+1796619777	cmd	Luciano	11	40170	dungeon.are	standing	98	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (9/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 5), 1026 experience, 0 quest points.	-	+
+1796619778	cmd	Luciano	11	40171	dungeon.are	standing	98	0	-	east		A frozen stair going down //   Icicles as long as spears hang from the ceiling.  The floor is a sheet of // black ice, treacherous underfoot.  Steps cut into the ice spiral down	-	+
+1796619778	skill	Luciano	11	40171	dungeon.are	burning hands	86	87	success	cast
+1796619778	cmd	Luciano	11	40171	dungeon.are	standing	98	0	-	cast	'burning hands' foe	Your burning hands *** DEMOLISHES *** Helka the Forsaken! [-57] // You have become better at burning hands!	-	-
+1796619781	cmd	Luciano	11	40171	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands MASSACRES Helka the Forsaken! [-52]	-	-
+1796619784	cmd	Luciano	11	40171	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands maims Helka the Forsaken! [-34]	-	-
