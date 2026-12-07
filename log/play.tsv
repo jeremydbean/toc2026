@@ -35372,3 +35372,13 @@
 1796619359	cmd	Luciano	11	40163	dungeon.are	standing	100	0	-	cast	'burning hands' foe	You lost your concentration. // The large, grey wolf's bite scratches you. [-3]	-	-
 1796619361	cmd	Luciano	11	40163	dungeon.are	fighting	95	0	fight	cast	'burning hands'	Your burning hands grazes the large, grey wolf. [-8]	-	-
 1796619364	cmd	Luciano	11	40163	dungeon.are	fighting	94	0	fight	cast	'burning hands'	Your burning hands grazes the large, grey wolf. [-7]	-	-
+1796619367	cmd	Luciano	11	40163	dungeon.are	fighting	93	0	fight	cast	'burning hands'	Your burning hands grazes the large, grey wolf. [-6]	-	-
+1796619367	laid	-	0	0	-	1104	component	65	a dragon's scale	9330	galaxy.are	scatter
+1796619370	skill	Luciano	11	40163	dungeon.are	burning hands	83	86	mistake	cast
+1796619370	cmd	Luciano	11	40163	dungeon.are	fighting	94	0	fight	cast	'burning hands'	You lost your concentration. // You learn from your mistakes, and your burning hands skill improves.	-	-
+1796619372	cmd	Luciano	11	40163	dungeon.are	fighting	94	0	fight	cast	'burning hands'	Your burning hands scratches the large, grey wolf. [-2]	-	-
+1796619375	cmd	Luciano	11	40163	dungeon.are	fighting	94	0	fight	cast	'burning hands'	Your burning hands mauls the large, grey wolf. [-23]	-	-
+1796619378	got	Luciano	11	40163	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of the large, grey wolf
+1796619378	coin	Luciano	11	40163	dungeon.are	+2	loot	autoloot	corpse of the large, grey wolf	3203
+1796619378	coin	Luciano	11	40163	dungeon.are	+22	loot	cast	corpse of the large, grey wolf	3225
+1796619378	cmd	Luciano	11	40163	dungeon.are	fighting	93	1	fight	cast	'burning hands'	Your burning hands DISEMBOWELS the large, grey wolf! [-42] // The large, grey wolf is DEAD!! // You receive 141 experience points.	-	+
