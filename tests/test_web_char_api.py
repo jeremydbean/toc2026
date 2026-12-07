@@ -463,6 +463,117 @@ class WebCharApiTestCase(unittest.TestCase):
         finally:
             stop.set()
 
+    def test_password_reset_reauth_stale_fingerprint_email_and_no_plaintext(self) -> None:
+        self.assertEqual(
+            self.client.post(
+                "/api/account/characters/Zpwdchar/password",
+                json={"website_password": "x", "new_password": "newpass1"},
+                headers=SAME_ORIGIN,
+            ).status_code,
+            401,
+        )
+
+        web_pw = "WebAccountPass99!"
+        user = self._register_and_verify(password=web_pw)
+        old_hash = mudpass.make_sha512_hash("OldGamePw1")
+        write_player(self.player_dir, "Zpwdchar", old_hash, level=15)
+
+        # Cross-site refused
+        self.assertEqual(
+            self.client.post(
+                "/api/account/characters/Zpwdchar/password",
+                json={"website_password": web_pw, "new_password": "NewGamePw2"},
+                headers=CROSS_SITE,
+            ).status_code,
+            403,
+        )
+
+        # Unlinked character refused (403)
+        self.assertEqual(
+            self.client.post(
+                "/api/account/characters/Zpwdchar/password",
+                json={"website_password": web_pw, "new_password": "NewGamePw2"},
+                headers=SAME_ORIGIN,
+            ).status_code,
+            403,
+        )
+
+        # Link character
+        self.store.link_character(user["id"], "Zpwdchar", mudpass.pass_fingerprint(old_hash))
+
+        # Wrong website password -> 401
+        r_bad_web = self.client.post(
+            "/api/account/characters/Zpwdchar/password",
+            json={"website_password": "wrong-web-password", "new_password": "NewGamePw2"},
+            headers=SAME_ORIGIN,
+        )
+        self.assertEqual(r_bad_web.status_code, 401)
+
+        # Too-short new game password (<5) -> 400
+        r_short = self.client.post(
+            "/api/account/characters/Zpwdchar/password",
+            json={"website_password": web_pw, "new_password": "abcd"},
+            headers=SAME_ORIGIN,
+        )
+        self.assertEqual(r_short.status_code, 400)
+
+        # Successful reset: hashes before queue, updates fingerprint, emails notice
+        new_plain = "FreshSecretPw42!"
+
+        def handle_pwd(action: str, fields: dict[str, str]) -> dict:
+            self.assertEqual(action, "web_password")
+            self.assertEqual(fields["name"], "Zpwdchar")
+            self.assertTrue(fields["pwdhash"].startswith("$6$"))
+            self.assertTrue(mudpass.password_matches(new_plain, fields["pwdhash"]))
+            write_player(self.player_dir, "Zpwdchar", fields["pwdhash"], level=15)
+            return {"ok": True}
+
+        sent_before = len(self.sent)
+        stop, _ = self._start_queue_responder(handle_pwd)
+        try:
+            r_ok = self.client.post(
+                "/api/account/characters/Zpwdchar/password",
+                json={
+                    "website_password": web_pw,
+                    "new_password": new_plain,
+                    "new_password_confirm": new_plain,
+                },
+                headers=SAME_ORIGIN,
+            )
+        finally:
+            stop.set()
+
+        self.assertEqual(r_ok.status_code, 200, r_ok.text)
+        body = r_ok.json()
+        self.assertTrue(body["ok"])
+        self.assertTrue(body["email_sent"])
+
+        # Plaintext new password must NEVER touch webadmin.queue
+        queue_raw = self.queue_path.read_text(encoding="ascii")
+        self.assertNotIn(new_plain, queue_raw)
+        self.assertNotIn(new_plain.encode("ascii").hex(), queue_raw)
+
+        # Link remains current (NOT stale) because fingerprint was updated
+        chars = body["user"]["characters"]
+        entry = next(c for c in chars if c["name"] == "Zpwdchar")
+        self.assertFalse(entry["stale"])
+
+        # Notification email sent to account email using TOC_PUBLIC_URL
+        self.assertEqual(len(self.sent), sent_before + 1)
+        mail = self.sent[-1]
+        self.assertEqual(mail["to"], "zwiz@example.invalid")
+        self.assertIn("Zpwdchar", mail["subject"])
+        self.assertIn("Zpwdchar", mail["text"])
+
+        # Now make the link stale (external in-game change) -> 409 STALE_LINK
+        write_player(self.player_dir, "Zpwdchar", mudpass.make_sha512_hash("ExternalChange9"), level=15)
+        r_stale = self.client.post(
+            "/api/account/characters/Zpwdchar/password",
+            json={"website_password": web_pw, "new_password": "AnotherPw99"},
+            headers=SAME_ORIGIN,
+        )
+        self.assertEqual(r_stale.status_code, 409)
+
 
 if __name__ == "__main__":
     unittest.main()

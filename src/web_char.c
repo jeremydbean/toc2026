@@ -1546,3 +1546,147 @@ void web_action_prompt( const char *id, const char *hex_payload )
         extract_char( target, true );
     web_result_ok( id );
 }
+
+void web_action_password( const char *id, const char *hex_payload )
+{
+    char payload[2048];
+    char raw_name[64];
+    char cap_name[64];
+    char pwdhash[PASSWORD_HASH_MAX + 8];
+    char actor_raw[64];
+    char actor[64];
+    char fname[MAX_INPUT_LENGTH];
+    char tmpname[MAX_INPUT_LENGTH];
+    char linebuf[4096];
+    char logline[MAX_STRING_LENGTH];
+    FILE *fpin;
+    FILE *fpout;
+    bool logging_in = false;
+    bool found_pass = false;
+    bool pass_written = false;
+    bool read_ok;
+    bool write_ok;
+
+    if ( !web_hex_decode( hex_payload, payload, sizeof(payload) ) )
+    {
+        web_result_error( id, "Malformed password reset request." );
+        return;
+    }
+
+    if ( !web_kv_get( payload, "name", raw_name, sizeof(raw_name) )
+      || !web_valid_player_name( raw_name ) )
+    {
+        memset( payload, 0, sizeof(payload) );
+        web_result_error( id, "Invalid character name." );
+        return;
+    }
+
+    if ( !web_kv_get( payload, "pwdhash", pwdhash, sizeof(pwdhash) )
+      || !web_pwdhash_valid( pwdhash ) )
+    {
+        memset( pwdhash, 0, sizeof(pwdhash) );
+        memset( payload, 0, sizeof(payload) );
+        web_result_error( id, "Invalid password hash format." );
+        return;
+    }
+
+    web_kv_get( payload, "actor", actor_raw, sizeof(actor_raw) );
+    sanitize_log_label( actor_raw, actor, sizeof(actor) );
+    memset( payload, 0, sizeof(payload) );
+
+    toc_strlcpy( cap_name, capitalize( raw_name ), sizeof(cap_name) );
+
+    /* Must be offline, matching do_resetpwd(). */
+    if ( player_in_game( cap_name, &logging_in ) != NULL )
+    {
+        memset( pwdhash, 0, sizeof(pwdhash) );
+        web_result_error( id, logging_in
+            ? "That character is logging in right now. Try again in a moment."
+            : "That character is currently online. Log out in game first before resetting the password." );
+        return;
+    }
+
+    player_unarchive( cap_name );
+    snprintf( fname, sizeof(fname), "%s%s", PLAYER_DIR, cap_name );
+
+    /* Verify the file loads cleanly before rewriting (same guard as do_resetpwd). */
+    {
+        DESCRIPTOR_DATA offline_desc;
+        CHAR_DATA *loaded = offline_player_load( &offline_desc, cap_name, NULL );
+
+        if ( loaded == NULL )
+        {
+            memset( pwdhash, 0, sizeof(pwdhash) );
+            web_result_error( id, "That character could not be read; nothing was changed." );
+            return;
+        }
+        extract_char( loaded, true );
+    }
+
+    if ( ( fpin = fopen( fname, "r" ) ) == NULL )
+    {
+        memset( pwdhash, 0, sizeof(pwdhash) );
+        web_result_error( id, "No player by that name found." );
+        return;
+    }
+
+    snprintf( tmpname, sizeof(tmpname), "%s%s.tmp", PLAYER_DIR, cap_name );
+    if ( ( fpout = fopen( tmpname, "w" ) ) == NULL )
+    {
+        fclose( fpin );
+        memset( pwdhash, 0, sizeof(pwdhash) );
+        bug( "web_action_password: could not open temp file.", 0 );
+        web_result_error( id, "Could not update password file; try again later." );
+        return;
+    }
+
+    while ( fgets( linebuf, (int) sizeof(linebuf), fpin ) != NULL )
+    {
+        if ( !pass_written
+          && ( strncmp( linebuf, "Pass ", 5 ) == 0
+            || strncmp( linebuf, "Password ", 9 ) == 0 ) )
+        {
+            fprintf( fpout, "Pass %s~\n", pwdhash );
+            found_pass = true;
+            pass_written = true;
+        }
+        else
+        {
+            fputs( linebuf, fpout );
+        }
+    }
+
+    memset( pwdhash, 0, sizeof(pwdhash) );
+    read_ok = !ferror( fpin );
+    fclose( fpin );
+    write_ok = file_write_finished( fpout );
+    if ( !read_ok || !write_ok )
+    {
+        remove( tmpname );
+        bug( "web_action_password: failed to write updated player file.", 0 );
+        web_result_error( id, "Could not save the new password; the old password is unchanged." );
+        return;
+    }
+
+    if ( !found_pass )
+    {
+        remove( tmpname );
+        web_result_error( id, "Player save file had no password entry; nothing was changed." );
+        return;
+    }
+
+    if ( rename( tmpname, fname ) != 0 )
+    {
+        remove( tmpname );
+        bug( "web_action_password: rename failed.", 0 );
+        web_result_error( id, "Failed to replace the password file; try again later." );
+        return;
+    }
+
+    snprintf( logline, sizeof(logline),
+              "Web password reset for offline character %s by account %s.",
+              cap_name, actor );
+    log_string( logline );
+    wizinfo( logline, LEVEL_IMMORTAL );
+    web_result_ok( id );
+}

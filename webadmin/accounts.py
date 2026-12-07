@@ -583,6 +583,32 @@ class AccountStore:
             )
             return self._serialize_user(conn, self._user_row(conn, user_id))
 
+    def verify_user_password(self, user_id: int, password: str) -> bool:
+        """Fresh re-authentication check against the account's website password."""
+        self.ensure_initialized()
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT password_hash, is_blocked FROM users WHERE id = ?",
+                (user_id,),
+            ).fetchone()
+            if row is None or row["is_blocked"]:
+                return False
+            return verify_password(password, row["password_hash"])
+
+    def update_character_fingerprint(self, user_id: int, char_name: str, pass_fp: str) -> Dict[str, Any]:
+        """Update the stored password fingerprint for this account's link only."""
+        self.ensure_initialized()
+        now = int(time.time())
+        with self._connect() as conn:
+            cur = conn.execute(
+                "UPDATE linked_characters SET pass_fp = ?, verified_at = ? "
+                "WHERE user_id = ? AND char_name = ? COLLATE NOCASE",
+                (pass_fp, now, user_id, char_name),
+            )
+            if cur.rowcount == 0:
+                raise AccountError("Character is not linked to your account.", 404)
+            return self._serialize_user(conn, self._user_row(conn, user_id))
+
     def unlink_character(self, user_id: int, char_name: str) -> Dict[str, Any]:
         self.ensure_initialized()
         with self._connect() as conn:

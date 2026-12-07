@@ -383,6 +383,74 @@ class WebCreateLiveTests(unittest.TestCase):
             })
             self.assertFalse(bad.get("ok"))
 
+    def test_web_password_offline_and_refuses_online(self) -> None:
+        old_pw = "Zoldpass11"
+        new_pw = "Znewpass22"
+        old_hash = mudpass.make_sha512_hash(old_pw)
+        new_hash = mudpass.make_sha512_hash(new_pw)
+
+        with LiveMud() as mud:
+            self.assertEqual(
+                send_web_action(mud, "web_create", {
+                    "name": "Zpwdlive",
+                    "pwdhash": old_hash,
+                    "race": "human",
+                    "sex": "m",
+                    "class": "warrior",
+                    "align": "n",
+                }),
+                {"ok": True},
+            )
+
+            # While character is online, web_password must refuse
+            with mud.connect() as c:
+                login(c, "Zpwdlive", old_pw)
+                refused = send_web_action(mud, "web_password", {
+                    "name": "Zpwdlive",
+                    "pwdhash": new_hash,
+                    "actor": "testacct",
+                })
+                self.assertFalse(refused.get("ok"))
+                self.assertIn("online", refused.get("error", "").lower())
+                c.send("quit")
+                c.expect("good things", "reconsider", timeout=10)
+
+            # Bad hash (plaintext) refused even offline
+            bad_hash = send_web_action(mud, "web_password", {
+                "name": "Zpwdlive",
+                "pwdhash": "plaintextpw",
+                "actor": "testacct",
+            })
+            self.assertFalse(bad_hash.get("ok"))
+
+            # Offline reset succeeds
+            ok = send_web_action(mud, "web_password", {
+                "name": "Zpwdlive",
+                "pwdhash": new_hash,
+                "actor": "testacct",
+            })
+            self.assertEqual(ok, {"ok": True})
+
+            # Server log records the reset without leaking any password or hash
+            server_log = mud.server_output()
+            self.assertIn("Web password reset for offline character Zpwdlive by account testacct.", server_log)
+            self.assertNotIn(new_hash, server_log)
+            self.assertNotIn(new_pw, server_log)
+
+            # Old password no longer works
+            with mud.connect() as c_old:
+                c_old.expect("by what name", "name:")
+                c_old.send("Zpwdlive")
+                c_old.expect("password")
+                c_old.send(old_pw)
+                c_old.expect("wrong password", timeout=10)
+
+            # New password logs in cleanly
+            with mud.connect() as c_new:
+                login(c_new, "Zpwdlive", new_pw)
+                c_new.send("quit")
+                c_new.expect("good things", "reconsider", timeout=10)
+
 
 if __name__ == "__main__":
     unittest.main()

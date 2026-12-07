@@ -379,7 +379,7 @@
             el("h2", { text: name }),
             el("p", {
                 className: "muted",
-                text: message || "This character's password changed, or your website password was reset, since it was linked. Enter the in-game password again to use the Armory and Play.",
+                text: message || "This character's password changed, or your website password was reset, since it was linked. Relink first with the in-game password before using Armory, Play, Prompt Builder, or Reset Game Password.",
             }),
             el("div", { className: "portal-button-row" }, [
                 reverifyButton(name, false),
@@ -505,6 +505,18 @@
         return el("tr", {}, [el("td", { attrs: { colspan: cols }, className: "muted", text })]);
     }
 
+    function openResetCharPwdDialog(charName) {
+        const dlg = byId("reset-char-pwd-dialog");
+        if (!dlg) return;
+        byId("reset-char-pwd-title").textContent = `Reset Game Password — ${charName}`;
+        byId("reset-char-pwd-name").value = charName;
+        byId("reset-char-pwd-web").value = "";
+        byId("reset-char-pwd-new").value = "";
+        byId("reset-char-pwd-new2").value = "";
+        byId("reset-char-pwd-err").textContent = "";
+        dlg.showModal();
+    }
+
     function renderArmory(arm) {
         const header = byId("char-header-panel");
         header.replaceChildren(
@@ -527,6 +539,13 @@
                         text: `Play as ${arm.name}`,
                         title: "Opens the client already logged in as this character",
                         on: { click: () => void launchCharacter(arm.name) },
+                    }),
+                    el("button", {
+                        className: "button button-secondary compact",
+                        type: "button",
+                        text: "Reset Game Password",
+                        title: "Reset this character's in-game password (must be logged out in game)",
+                        on: { click: () => openResetCharPwdDialog(arm.name) },
                     }),
                     el("button", {
                         className: "button button-secondary compact",
@@ -1512,6 +1531,48 @@
         });
 
         closeOn("lightbox-close", "image-lightbox-dialog");
+        closeOn("reset-char-pwd-close", "reset-char-pwd-dialog");
+        closeOn("reset-char-pwd-cancel", "reset-char-pwd-dialog");
+        byId("reset-char-pwd-form")?.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const errEl = byId("reset-char-pwd-err");
+            const submitBtn = byId("reset-char-pwd-submit");
+            errEl.textContent = "";
+            const charName = byId("reset-char-pwd-name").value.trim();
+            const webPw = byId("reset-char-pwd-web").value;
+            const newPw = byId("reset-char-pwd-new").value;
+            const newPw2 = byId("reset-char-pwd-new2").value;
+            if (newPw.length < 5) {
+                errEl.textContent = "New in-game password must be at least 5 characters.";
+                return;
+            }
+            if (newPw.includes("~")) {
+                errEl.textContent = "In-game password cannot contain '~'.";
+                return;
+            }
+            if (newPw !== newPw2) {
+                errEl.textContent = "New passwords do not match.";
+                return;
+            }
+            submitBtn.disabled = true;
+            try {
+                await req(`/api/account/characters/${encodeURIComponent(charName)}/password`, {
+                    method: "POST",
+                    json: {
+                        website_password: webPw,
+                        new_password: newPw,
+                        new_password_confirm: newPw2,
+                    },
+                });
+                byId("reset-char-pwd-dialog").close();
+                await loadMe(false);
+                toast(`In-game password updated for ${charName}.`, "success");
+            } catch (err) {
+                errEl.textContent = err.message || "Could not reset game password.";
+            } finally {
+                submitBtn.disabled = false;
+            }
+        });
 
         // Follow app.js navigation and admin-auth changes.
         document.addEventListener("toc:view-changed", (e) => {

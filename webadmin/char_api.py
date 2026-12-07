@@ -232,6 +232,12 @@ class UpdatePromptRequest(BaseModel):
     names: Union[str, List[str]] = "all"
 
 
+class ResetCharacterPasswordRequest(BaseModel):
+    website_password: str
+    new_password: str
+    new_password_confirm: Optional[str] = None
+
+
 def build_char_router(
     *,
     get_store: Callable[[], accounts.AccountStore],
@@ -549,6 +555,81 @@ def build_char_router(
             "ok": all(r["ok"] for r in results),
             "prompt": prompt_text,
             "results": results,
+        }
+
+    @router.post("/api/account/characters/{char_name}/password")
+    async def reset_character_password(
+        char_name: str,
+        body: ResetCharacterPasswordRequest,
+        request: Request,
+        user: Dict[str, Any] = Depends(require_user),
+    ) -> Dict[str, Any]:
+        store = get_store()
+        owned = await asyncio.to_thread(store.owned_character, user["id"], char_name)
+        if owned is None:
+            raise HTTPException(status_code=403, detail="That character is not linked to your account.")
+        if owned["stale"]:
+            raise HTTPException(status_code=409, detail=STALE_LINK)
+
+        limiter = get_rate_limiter()
+        if not (
+            limiter.allow("char_pwd", f"{user['id']}:{client_key(request)}", limit=6, window_seconds=900)
+            and limiter.allow("char_pwd_name", owned["name"].casefold(), limit=6, window_seconds=3600)
+        ):
+            raise HTTPException(status_code=429, detail="Too many password reset attempts. Wait a while.")
+
+        # Fresh website password re-authentication
+        if not body.website_password or not await asyncio.to_thread(
+            store.verify_user_password, user["id"], body.website_password
+        ):
+            raise HTTPException(status_code=401, detail="Website account password is incorrect.")
+
+        if body.new_password_confirm is not None and body.new_password != body.new_password_confirm:
+            raise HTTPException(status_code=400, detail="New passwords do not match.")
+        _validate_game_password(body.new_password)
+
+        # Hash with SHA-512 crypt BEFORE touching the queue: never write plaintext to disk.
+        new_hash = await asyncio.to_thread(mudpass.make_sha512_hash, body.new_password)
+        actor = re.sub(r"[^A-Za-z0-9_.-]", "", str(user.get("username", "")))[:48] or "website"
+
+        reply = await dispatch_web_action(
+            "web_password",
+            {"name": owned["name"], "pwdhash": new_hash, "actor": actor},
+        )
+        if not reply.get("ok"):
+            raise HTTPException(
+                status_code=400,
+                detail=str(reply.get("error") or "Could not reset character password."),
+            )
+
+        # Store the new fingerprint for THIS account only so its link stays fresh.
+        try:
+            updated_user = await asyncio.to_thread(
+                store.update_character_fingerprint,
+                user["id"],
+                owned["name"],
+                mudpass.pass_fingerprint(new_hash),
+            )
+        except accounts.AccountError as exc:
+            raise HTTPException(status_code=exc.status, detail=exc.message) from None
+
+        email_sent = False
+        if user.get("email"):
+            try:
+                email_sent = await asyncio.to_thread(
+                    mailer.send_character_password_changed_email,
+                    user["email"],
+                    user["username"],
+                    owned["name"],
+                )
+            except Exception:
+                email_sent = False
+
+        return {
+            "ok": True,
+            "character": owned["name"],
+            "user": updated_user,
+            "email_sent": email_sent,
         }
 
     return router

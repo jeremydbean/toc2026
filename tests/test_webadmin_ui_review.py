@@ -118,11 +118,36 @@ class UtilityDrawerTests(unittest.TestCase):
             self.assertIn("." + classes.split()[-1], framed, classes)
 
     def test_the_theme_is_cache_busted_on_both_pages(self) -> None:
-        self.assertGreaterEqual(asset_version("index.html", "theme-dragon.css"), 4)
+        self.assertGreaterEqual(asset_version("index.html", "theme-dragon.css"), 10)
         self.assertEqual(asset_version("index.html", "theme-dragon.css"),
                          asset_version("client.html", "theme-dragon.css"))
-        self.assertGreaterEqual(asset_version("index.html", "app.js"), 38)
+        self.assertGreaterEqual(asset_version("index.html", "app.js"), 42)
+        self.assertGreaterEqual(asset_version("index.html", "portal.js"), 6)
+        self.assertGreaterEqual(asset_version("index.html", "prompt-builder.js"), 1)
+        self.assertGreaterEqual(asset_version("index.html", "wizard.js"), 3)
         self.assertGreaterEqual(asset_version("client.html", "client.js"), 14)
+
+    def test_wizard_prompt_and_password_views_exist_with_light_theme(self) -> None:
+        index_html = read("index.html")
+        app_js = read("app.js")
+        theme_css = read("theme-dragon.css")
+
+        for view_id, view_name in (("create-view", "create"), ("prompt-view", "prompt")):
+            self.assertIn(f'id="{view_id}"', index_html)
+            self.assertIn(f'"{view_name}"', app_js)
+
+        self.assertIn('id="reset-char-pwd-dialog"', index_html)
+        for btn in dialog_buttons("index.html", "reset-char-pwd-dialog"):
+            if btn.get("id") in ("reset-char-pwd-close", "reset-char-pwd-cancel"):
+                self.assertEqual(btn.get("type"), "button")
+
+        for light_sel in (
+            '[data-theme="light"] .wiz-card',
+            '[data-theme="light"] .wiz-opt-row',
+            '[data-theme="light"] .pb-token-btn',
+            '.pb-preview-light',
+        ):
+            self.assertIn(light_sel, theme_css)
 
 
 class LightLogoTests(unittest.TestCase):

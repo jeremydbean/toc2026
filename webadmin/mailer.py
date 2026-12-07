@@ -185,3 +185,22 @@ def send_ticket_update_email(to_email: str, username: str, ticket_code: str, tit
         + f"See your tickets at {public_base_url()}/#help\n"
     )
     return send_mail(to_email, f"Times of Chaos - ticket {ticket_code} {status.lower()}", text, None)
+
+
+def send_character_password_changed_email(to_email: str, username: str, char_name: str) -> bool:
+    url = f"{public_base_url()}/#characters"
+    text = (
+        f"Hi {username},\n\n"
+        f"The in-game password for your linked character {char_name} was changed from the Times of Chaos website.\n\n"
+        f"Your website link for {char_name} remains active. Review your characters at:\n"
+        f"  {url}\n\n"
+        "If you did not make this change, reset your website account password immediately and contact staff.\n"
+    )
+    page = _html_page(
+        f"Game password changed for {char_name}",
+        f"The in-game password for your linked character {char_name} was changed from your website account ({username}).",
+        "View My Characters",
+        url,
+        "If you did not make this change, reset your website password immediately and contact staff.",
+    )
+    return send_mail(to_email, f"Times of Chaos - password changed for {char_name}", text, page)
