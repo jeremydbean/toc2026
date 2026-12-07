@@ -36116,3 +36116,39 @@
 1796685604	cmd	Luciano	12	40022	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 12 (7/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 5), 1460 experience, 0 quest points.	-	+
 1796685605	cmd	Luciano	12	40023	dungeon.are	standing	100	0	-	south		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.	-	+
 1796685605	cmd	Luciano	12	40023	dungeon.are	standing	100	0	-	south		The snake lunges into your path before you can get away! // The snake's bite scratches you. [-2]	-	-
+1796685606	cmd	Luciano	12	40023	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands injures the snake. [-15]	-	-
+1796685609	cmd	Luciano	12	40023	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands maims the snake! [-33]	-	-
+1796685612	cmd	Luciano	12	40023	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands grazes the snake. [-8]	-	-
+1796685615	cmd	Luciano	12	40023	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands mauls the snake. [-22]	-	-
+1796685616	got	Luciano	12	40023	dungeon.are	39837	a pale mana draught	potion	12	30624	autoloot	corpse of the snake
+1796685616	coin	Luciano	12	40023	dungeon.are	+1	loot	autoloot	corpse of the snake	344210
+1796685616	coin	Luciano	12	40023	dungeon.are	+20	loot	(violence)	corpse of the snake	344230
+1796685618	cmd	Luciano	12	40023	dungeon.are	standing	95	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 12 (8/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 5), 1660 experience, 0 quest points.	-	+
+1796685619	cmd	Luciano	12	40023	dungeon.are	standing	95	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796685622	cmd	Luciano	12	40024	dungeon.are	standing	95	0	-	south		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
+1796685623	cmd	Luciano	12	40024	dungeon.are	standing	94	0	-	cast	'burning hands' foe	Your burning hands devastates the red bat! [-30]	-	-
+1796685626	cmd	Luciano	12	40024	dungeon.are	fighting	94	0	fight	cast	'burning hands'	Your burning hands DISEMBOWELS the red bat! [-43]	-	-
+1796685629	got	Luciano	12	40024	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the red bat
+1796685629	got	Luciano	12	40024	dungeon.are	39837	a pale healing draught	potion	12	30624	autoloot	corpse of the red bat
+1796685629	coin	Luciano	12	40024	dungeon.are	+1	loot	autoloot	corpse of the red bat	344231
+1796685629	coin	Luciano	12	40024	dungeon.are	+20	loot	cast	corpse of the red bat	344251
+1796685629	cmd	Luciano	12	40024	dungeon.are	fighting	94	1	fight	cast	'burning hands'	Your burning hands decimates the red bat! [-25] // The red bat is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1796685632	cmd	Luciano	12	40024	dungeon.are	standing	94	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 12 (9/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 5), 1860 experience, 0 quest points.	-	+
+1796685632	cmd	Luciano	12	40025	dungeon.are	standing	94	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A cave of dripping stone	-	+
+1796685632	cmd	Luciano	12	40025	dungeon.are	standing	93	0	-	west		Alas, you cannot go that way.	-	-
+1796685633	cmd	Luciano	12	40025	dungeon.are	standing	93	0	-	cast	'burning hands' foe	Your burning hands MUTILATES the bear! [-37]	-	-
+1796685636	cmd	Luciano	12	40025	dungeon.are	fighting	93	0	fight	cast	'burning hands'	Your burning hands hits the bear. [-10]	-	-
+1796685639	skill	Luciano	12	40025	dungeon.are	burning hands	90	93	mistake	cast
+1796685639	cmd	Luciano	12	40025	dungeon.are	fighting	91	0	fight	cast	'burning hands'	You lost your concentration. // You learn from your mistakes, and your burning hands skill improves.	-	-
+1796685642	cmd	Luciano	12	40025	dungeon.are	fighting	90	0	fight	cast	'burning hands'	Your burning hands injures the bear. [-14]	-	-
+1796685645	got	Luciano	12	40025	dungeon.are	39837	a draught of second wind	potion	12	30624	autoloot	corpse of the bear
+1796685645	coin	Luciano	12	40025	dungeon.are	+1	loot	autoloot	corpse of the bear	344252
+1796685645	coin	Luciano	12	40025	dungeon.are	+20	loot	cast	corpse of the bear	344272
+1796685645	cmd	Luciano	12	40025	dungeon.are	fighting	90	1	fight	cast	'burning hands'	Your burning hands MUTILATES the bear! [-40] // The bear is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1796685648	cmd	Luciano	12	40025	dungeon.are	standing	90	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 12 (10/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 5), 2060 experience, 0 quest points.	-	+
+1796685648	cmd	Luciano	12	40025	dungeon.are	standing	90	0	-	cast	'burning hands' foe	They aren't here.	-	-
+1796685650	cmd	Luciano	12	40026	dungeon.are	standing	90	0	-	north		A treacherous passage //   Veins of pale quartz catch what little light there is.  A crude fire pit // holds ashes that are not quite cold.  The ledge here is undercut and the	-	+
+1796685651	cmd	Luciano	12	40027	dungeon.are	standing	90	0	-	north		You choke and gag on noxious fumes that fill the air. // A shaft going down //   The rock sweats, and the air tastes of iron and earth.  The floor is	-	+
+1796685652	laid	-	0	0	-	900	component	78	a vial of demons blood	28026	pyramid.are	scatter
+1796685652	cmd	Luciano	12	40027	dungeon.are	standing	92	0	-	cast	'burning hands' foe	Your burning hands hits Ilsabet the Gatekeeper. [-10]	-	-
+1796685655	cmd	Luciano	12	40027	dungeon.are	fighting	88	0	fight	cast	'burning hands'	Your burning hands devastates Ilsabet the Gatekeeper! [-31]	-	-

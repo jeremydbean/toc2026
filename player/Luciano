@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796685574
+LogO 1796685652
 Vers 4
 Prom ~
 Race elf~
@@ -24,22 +24,22 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 4545
+Plyd 4623
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 211 73 12
-MeleeRatio 1020 73
+SkillDamage 234 78 12
+MeleeRatio 852 78
 Scro 22
 Room 39800
 Dungeon 20 1796686083 0 0 2027
-DRenown 101 101 0 20794 41 20794 2 0 0 20794 2971 5 6 1 1 9 5 2 2 20 20 2 150 88 -
+DRenown 101 101 0 20794 41 20794 2 0 0 20794 2971 5 6 1 1 9 5 2 2 20 20 2 150 93 -
 DMastery forge 1
-HMV  190 190 412 412 166 166
+HMV  175 190 143 412 166 166
 NewGold 34
 NewPlat 0
-NewCopp 173
+NewCopp 272
 NewSilv 40
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 88
+AchKills 93
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -79,8 +79,8 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796685574
-Rested 1433 0
+LastOut  1796685652
+Rested 933 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
 SesDur   5
@@ -91,7 +91,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 441
-Exp  27591
+Exp  28593
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -120,7 +120,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 12
 Trai 6
 Tutorial 1 956223
@@ -130,7 +130,7 @@ Save  -4
 Alig  0
 Hit   2
 Dam   2
-ACs 72 72 72 72
+ACs 52 52 52 52
 Attr 12 15 13 14 11 9
 AMod 1 1 1 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
@@ -140,11 +140,11 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 182 397 166
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Alias ] recall~
 Sk 70 'armor'
-Sk 90 'burning hands'
+Sk 93 'burning hands'
 Sk 81 'chill touch'
 Sk 60 'detect evil'
 Sk 60 'detect invis'
@@ -173,9 +173,10 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'giant strength'   7   1   1   1          0          0
-AffD 'sanctuary'  13  49   0   0        128          0
-AffD 'haste'  19  49   3   2    2097152          0
+AffD 'armor'  12  23 -20  17          0          0
+AffD 'giant strength'   7   0   1   1          0          0
+AffD 'sanctuary'  12  48   0   0        128          0
+AffD 'haste'  19  48   3   2    2097152          0
 End
 
 #O
@@ -185,7 +186,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 123 0 0
+Val  0 0 122 0 0
 End
 
 #O
@@ -773,6 +774,51 @@ ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 12.
 Quality: common; made for a mage.
 Found by Luciano on floor 1 of The Hollow Deeps (run 20), 2026-12-07; serial 1796684944000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
