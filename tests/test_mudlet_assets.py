@@ -125,6 +125,16 @@ class MudletAssetTests(unittest.TestCase):
             ))
             root = ElementTree.fromstring(archive.read("TimesOfChaos.xml"))
         self.assertEqual(root.tag, "MudletPackage")
+        # A script's event list makes Mudlet call a global function named
+        # after the script; none exists ("tocMudlet.core"), so every profile
+        # load logged "attempt to call a nil value" (Mudlet's reviewers,
+        # Dec 7, 2026, fixed in 1.5.24). The script runs install() itself.
+        for script in root.iter("Script"):
+            events = script.find("eventHandlerList")
+            self.assertEqual(
+                [e.text for e in events] if events is not None else [], [],
+                script.findtext("name"),
+            )
         # The package manager's picture: the file config.lua names, a PNG,
         # and the committed one byte for byte.
         self.assertRegex(config, r'(?m)^icon = "toc-icon\.png"$')

@@ -36,6 +36,11 @@ Mudlet's reviewers tested the package and asked for two things:
   icon by `tools/build_mudlet_banner.py`.
 - **TLS port:** live on 2026-12-07 at `timesofchaos.com:9443` (tick
   Secure); MSSP advertises `TLS 9443`.
+- **Fixed in 1.5.24** (reported with the listing PR, Mudlet/Mudlet#13297):
+  the `tocMudlet.core` script listed `sysLoadEvent` and `sysInstall`
+  handlers, so Mudlet called a missing global of that name on every
+  profile load. The list is gone; the script calls `tocMudlet.install()`
+  itself.
 
 ## Status: 2026-11-07
 

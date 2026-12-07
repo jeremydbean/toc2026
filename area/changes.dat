@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261207mudletload 2026-12-07
+Mudlet package 1.5.24: loading a profile no longer logs "attempt to call
+a nil value" in Mudlet's error console.
+
 @ 20261207tlsport 2026-12-07
 You can now connect securely (TLS) on port 9443: in Mudlet, use
 timesofchaos.com port 9443 and tick Secure.  Port 9000 works as before.

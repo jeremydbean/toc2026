@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.23"
+tocMudlet.version = "1.5.24"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -3271,10 +3271,7 @@ end
 
 tocMudlet.install()
 ]]></script>
-    <eventHandlerList>
-     <string>sysLoadEvent</string>
-     <string>sysInstall</string>
-    </eventHandlerList>
+    <eventHandlerList />
    </Script>
   </ScriptGroup>
  </ScriptPackage>
