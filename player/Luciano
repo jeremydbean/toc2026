@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617548
+LogO 1796617577
 Vers 4
 Prom ~
 Race elf~
@@ -24,21 +24,21 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 847
+Plyd 876
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 8 19 6
-MeleeRatio 859 19
+SkillDamage 8 21 6
+MeleeRatio 847 21
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 21 -
-HMV  159 240 581 1067 626 626
+DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 23 -
+HMV  156 240 420 1067 623 626
 NewGold 0
 NewPlat 0
-NewCopp 187
+NewCopp 205
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 21
+AchKills 23
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -63,7 +63,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617548
+LastOut  1796617577
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -75,7 +75,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 126
-Exp  14757
+Exp  15151
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -126,9 +126,9 @@ HMVP 52 235 130
 Cond 0 34 34
 Sk 1 'armor'
 Sk 1 'burning hands'
-Sk 40 'chill touch'
+Sk 41 'chill touch'
 Sk 1 'detect invis'
-Sk 1 'faerie fire'
+Sk 40 'faerie fire'
 Sk 1 'fly'
 Sk 1 'giant strength'
 Sk 1 'identify'

@@ -34615,3 +34615,27 @@
 1796617548	cmd	Luciano	6	40041	dungeon.are	fighting	66	13	fight	set	char self fae 40	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
 1796617548	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	A small elemental turns blue and shivers. // Your chilling touch scratches a small elemental.	-	-
 1796617551	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617554	skill	Luciano	6	40041	dungeon.are	chill touch	40	41	success	cast
+1796617554	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	A small elemental turns blue and shivers. // Your chilling touch scratches a small elemental. // You have become better at chill touch!	-	-
+1796617557	cmd	Luciano	6	40041	dungeon.are	fighting	65	0	fight	set	skill self fae 40	Your faerie fire skill is now 40.	-	-
+1796617557	cmd	Luciano	6	40041	dungeon.are	fighting	65	0	fight	cast	'chill touch'	A small elemental turns blue and shivers. // Your chilling touch scratches a small elemental.	-	-
+1796617558	coin	Luciano	6	40041	dungeon.are	+2	loot	autoloot	corpse of a small elemental	189
+1796617558	coin	Luciano	6	40041	dungeon.are	+10	loot	(violence)	corpse of a small elemental	199
+1796617560	cmd	Luciano	6	40041	dungeon.are	standing	65	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (4/16 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 5), 4492 experience, 116 quest points.	-	+
+1796617560	cmd	Luciano	6	40037	dungeon.are	standing	65	0	-	north		A furnace-warm passage //   Heat breathes up through grates in the floor from fires far below.  Rails // for ore carts run along the floor and vanish into the dark.	-	+
+1796617560	cmd	Luciano	6	40037	dungeon.are	standing	65	0	-	north		The dwarf lunges into your path before you can get away! // You block the dwarf's attack with your shield.	-	-
+1796617561	cmd	Luciano	6	40037	dungeon.are	fighting	65	0	fight	skills		Level  1: dagger              81%      recall              50%       // Level  2: wands                1%       // Level  3: scrolls              1%      	-	+
+1796617562	cmd	Luciano	6	40037	dungeon.are	fighting	65	0	fight	cast	'chill touch'	The dwarf turns blue and shivers. // Your chilling touch grazes the dwarf.	-	-
+1796617564	cmd	Luciano	6	40037	dungeon.are	fighting	65	0	fight	spells		Level  1: magic missile        14 mana   // Level  3: armor                20 mana   // Level  4: chill touch          25 mana  	-	+
+1796617565	cmd	Luciano	6	40037	dungeon.are	fighting	65	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617567	coin	Luciano	6	40037	dungeon.are	+2	loot	autoloot	corpse of the dwarf	201
+1796617567	coin	Luciano	6	40037	dungeon.are	+4	loot	(violence)	corpse of the dwarf	205
+1796617568	cmd	Luciano	6	40037	dungeon.are	standing	65	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (5/16 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 5), 4642 experience, 116 quest points.	-	+
+1796617568	cmd	Luciano	6	40046	dungeon.are	standing	65	0	-	north		A furnace-warm passage //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1796617570	cmd	Luciano	6	40049	dungeon.are	standing	65	0	-	north		A cart ramp going down //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.  A steep cart ramp	-	+
+1796617571	cmd	Luciano	6	40049	dungeon.are	standing	65	0	-	cast	'chill touch' foe	Draxil Keeper of the Deep Stair turns blue and shivers. // Your chilling touch grazes Draxil Keeper of the Deep Stair.	-	-
+1796617574	cmd	Luciano	6	40049	dungeon.are	fighting	65	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617577	cmd	Luciano	6	40049	dungeon.are	fighting	65	16	fight	set	char self armor 80	Luciano armour set to 80 (all four classes).	-	-
+1796617577	cmd	Luciano	6	40049	dungeon.are	fighting	65	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617580	cmd	Luciano	6	40049	dungeon.are	fighting	65	0	fight	set	skill self armor 70	Your armor skill is now 70.	-	-
+1796617580	cmd	Luciano	6	40049	dungeon.are	fighting	65	0	fight	cast	'chill touch'	You lost your concentration.	-	-
