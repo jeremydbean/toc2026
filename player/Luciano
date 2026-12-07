@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617162
+LogO 1796617181
 Vers 4
 Prom ~
 Race elf~
@@ -24,21 +24,21 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 461
+Plyd 480
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 1 10 5
-MeleeRatio 808 10
+SkillDamage 2 11 6
+MeleeRatio 807 11
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 11 2 150 11 -
-HMV  209 240 948 1067 615 626
+DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 13 2 150 13 -
+HMV  208 240 922 1067 626 626
 NewGold 0
 NewPlat 0
-NewCopp 88
+NewCopp 100
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 11
+AchKills 13
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -59,7 +59,7 @@ Achv first-kill 1796616918
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617162
+LastOut  1796617181
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -70,7 +70,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  12690
+Exp  12840
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -102,9 +102,8 @@ Color 18 12
 Pos  8
 Prac 11
 Trai 9
-Tutorial 1 657215
+Tutorial 1 661311
 TutSchool 1
-TutPending 4096
 HeraldPamphlet 1
 Save  -1
 Alig  0
@@ -119,7 +118,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 52 235 130
-Cond 0 41 41
+Cond 0 40 40
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -149,8 +148,8 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'sanctuary'  29  55   0   0        128          0
-AffD 'haste'  30  55   3   2    2097152          0
+AffD 'sanctuary'  29  54   0   0        128          0
+AffD 'haste'  30  54   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -164,16 +163,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 193 0 0
-End
-
-#O
-Vnum 3703
-Nest 0
-Wear -1
-Cost 0
-Cond 100
-Repd 0
+Val  0 0 192 0 0
 End
 
 #O
