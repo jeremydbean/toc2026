@@ -34245,3 +34245,37 @@
 1796615590	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	backstab	foe	They aren't here.	-	-
 1796615591	cmd	Astarte	53	39801	dungeon.are	standing	100	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
 1796615595	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796615598	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 3) a draught of second wind //      a Moth-eaten ring	-	+
+1796615604	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	salvage	all	SALVAGE ALL <junk|common|magic|rare>: every piece you carry of that quality or lower.	-	-
+1796615610	item	Astarte	53	39800	dungeon.are	39833	a Moth-eaten ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39832	a Cracked armband	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39825	Rusted legguards	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39831	a Battleworn sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39829	a Cracked kite shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39830	a Rusted cloak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39823	a Cracked hauberk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39828	Cracked vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	item	Astarte	53	39800	dungeon.are	39828	Rusted armguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615610	coin	Astarte	53	39800	dungeon.are	+127900146	other	salvage	-	1838797936
+1796615610	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	salvage	all junk	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 127p 90g 1s 46c.	-	-
+1796615614	item	Astarte	53	39800	dungeon.are	39831	a Sound girdle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39827	Sturdy gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39824	a Plain circlet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39825	Fine leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39831	a Plain girdle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39825	Sturdy leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39827	Sound gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39826	Sound boots	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	item	Astarte	53	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796615614	coin	Astarte	53	39800	dungeon.are	+127629744	other	salvage	-	1966427680
+1796615614	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	salvage	all common	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 127p 62g 97s 44c.	-	-
+1796615619	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 3) a draught of second wind // ( 5) a draught of deep healing	-	+
+1796615623	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 3) a draught of second wind // ( 5) a draught of deep healing	-	+
+1796615626	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    a Sturdy band	-	+
+1796615629	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	look	stout	a Stout helm, item level 52. // Quality: magic; made for a thief. // Found by Astarte on floor 2 of The Echoing Deep, 2026-12-06.	-	+
+1796615633	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	look	gre	Superior greaves of Branani, item level 51. // Quality: magic; made for a thief. // Found by Astarte on floor 1 of Barrow of the Nameless, 2026-12-06.	-	+
+1796615636	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	remove	gre	You stop using Superior greaves of Branani.	-	-
+1796615639	item	Astarte	53	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1796615639	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	socket	eme gre	Mirabel sets a flawless emerald with a few quick turns of her pliers. // Superior greaves of Branani has 1 socket: //   1) a flawless emerald	-	-
+1796615643	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	wear	gre	You wear Superior greaves of Branani on your legs.	-	-
+1796615645	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	look	gir	a girdle of Breas, item level 53. // Quality: magic; made for a thief. // Found by Astarte on floor 1 of The Molten Holds, 2026-12-07.	-	+
