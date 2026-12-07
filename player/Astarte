@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796605245
+LogO 1796605318
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 693841
+Plyd 693914
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -64,7 +64,7 @@ HMV  2021 2021 568 568 922 922
 NewGold 89
 NewPlat 1690
 NewCopp 201
-NewSilv 75
+NewSilv 100075
 BankCP 0
 IntTime 1796532091
 IntTotal 0
@@ -131,7 +131,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796605245
+LastOut  1796605318
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796591636
@@ -1221,6 +1221,24 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sound gauntlets common provenance~ Sound gauntlets, item level 52.
 Quality: common; made for a thief.
 Found by Astarte on floor 1 of Fort Ransom (run 15), 2026-12-07; serial 1796604496000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sturdy leggings common~
+ShD  Sturdy leggings~
+Desc Sturdy leggings lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe sturdy leggings common provenance~ Sturdy leggings, item level 52.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of Fort Ransom (run 15), 2026-12-07; serial 1796602107002.
 ~
 End
 
