@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796616868
+LogO 1796616903
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 167
+Plyd 202
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -32,7 +32,8 @@ NoteSeq 70
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-HMV  235 235 1040 1040 610 620
+DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 0 2 150 0 -
+HMV  235 235 1040 1040 620 620
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -55,7 +56,7 @@ Achv level-5 1796616784
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796616868
+LastOut  1796616903
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -68,7 +69,7 @@ SesDead  0
 SesQuest 0
 Exp  10500
 Act  65788
-AfBy 512
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -100,6 +101,7 @@ Prac 9
 Trai 8
 Tutorial 1 657159
 TutSchool 1
+TutPending 32
 HeraldPamphlet 1
 Save  -1
 Alig  0
@@ -107,14 +109,14 @@ Hit   2
 Dam   2
 ACs 95 95 95 99
 Attr 12 15 13 14 11 9
-AMod 0 0 0 0 0 0
+AMod 0 0 0 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  the Medium of Magic~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 47 208 124
-Cond 0 46 46
+Cond 0 45 45
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -142,6 +144,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
+AffD 'sanctuary'  29  59   0   0        128          0
+AffD 'haste'  30  59   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -155,7 +159,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 198 0 0
+Val  0 0 197 0 0
 End
 
 #O
