@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617721
+LogO 1796617774
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 1020
+Plyd 1073
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -35,7 +35,7 @@ Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
 DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 24 -
-HMV  155 247 19 1094 632 632
+HMV  247 247 1094 1094 632 632
 NewGold 0
 NewPlat 0
 NewCopp 218
@@ -63,7 +63,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617721
+LastOut  1796617774
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -107,14 +107,14 @@ Color 18 12
 Pos  4
 Prac 12
 Trai 10
-Tutorial 1 661311
+Tutorial 1 694079
 TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   2
 Dam   2
-ACs 78 78 78 78
+ACs 100 100 100 100
 Attr 12 15 13 14 11 9
 AMod 0 0 0 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
@@ -123,7 +123,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 59 262 136
-Cond 0 31 31
+Cond 0 48 48
 Sk 70 'armor'
 Sk 70 'burning hands'
 Sk 81 'chill touch'
@@ -153,8 +153,8 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'sanctuary'  25  45   0   0        128          0
-AffD 'haste'  27  45   3   2    2097152          0
+AffD 'sanctuary'  24  44   0   0        128          0
+AffD 'haste'  27  44   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -168,7 +168,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 183 0 0
+Val  0 0 182 0 0
 End
 
 #O
