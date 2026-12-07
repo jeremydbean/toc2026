@@ -33886,3 +33886,6 @@
 1796607034	cmd	Astarte	53	39800	dungeon.are	standing	28	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796607035	cmd	Astarte	53	39800	dungeon.are	standing	29	0	-	restore	self	Astarte restored.	-	-
 1796607039	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	dungeon	return	You are not in a dungeon.	-	-
+1796607043	cmd	Astarte	53	40000	dungeon.are	standing	100	7	-	dungeon	start hard	Found for you: Fine greaves. // About the same as Fine leggings. // Found for you: a signet of the Hawk.	-	+
+1796607049	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	alias		(withheld)	-	-
+1796607052	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	help	alias	ALIAS ALIASES UNALIAS // Syntax: alias                     list your aliases //         alias <word>              show one	-	+
