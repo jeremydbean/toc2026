@@ -35806,3 +35806,5 @@
 1796652584	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	goto	9988	Eclipse's Seat of Power. // [Room: 9988]     [Sector: Inside]     [Flags: Indoors Imp_Only] //   Before you is the largest skull you've ever seen.  It appears to be	-	+
 1796652589	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	recall	set	The Gods will not answer a prayer raised in this place.	-	-
 1796652600	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	help	recall	RECALL / // Syntax: recall            (or /) //         recall set        make this room your recall point	-	+
+1796652613	laid	-	0	0	-	877	herb	50	a head of cabbage	20549	emerald.are	scatter
+1796652616	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	stat	room 9988	Name: 'Eclipse's Seat of Power..' // Area: '70} Elrond  Valhalla'  Number: 99.   Disaster: 0 // Vnum: 9988.  Sector: 0.  Light: 0.	-	+
