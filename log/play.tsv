@@ -33948,3 +33948,8 @@
 1796607520	cmd	Astarte	53	40005	dungeon.are	sleeping	53	0	-	restore	self		-	-
 1796607521	cmd	Astarte	53	40005	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796607522	cmd	Astarte	53	40004	dungeon.are	standing	100	0	-	north		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1796607551	cmd	Astarte	53	40004	dungeon.are	fighting	86	0	fight	look		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1796607562	coin	Astarte	53	40004	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	1710897719
+1796607562	cmd	Astarte	53	40004	dungeon.are	standing	76	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (4/28 cleared), 132 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796607563	cmd	Astarte	53	40004	dungeon.are	standing	76	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Gearwright Pim! [-203] // Your backstab ^^^ DESTROYS ^^^ Gearwright Pim! [-108] // Your backstab === OBLITERATES === Gearwright Pim! [-128]	-	-
+1796607574	cmd	Astarte	53	40004	dungeon.are	fighting	72	0	fight	bounty		Today's bounties (new ones at midnight UTC, in 22 h 20 min): //   1) Slay 4 floor guardians.                              1/4 //   2) Complete a dungeon.                                  0/1	-	+
