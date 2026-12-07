@@ -34064,3 +34064,13 @@
 1796611266	cmd	Astarte	53	40022	dungeon.are	standing	58	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (22/30 cleared), 70 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1796611267	cmd	Astarte	53	40022	dungeon.are	standing	58	0	-	sleep		You go to sleep.	-	-
 1796611616	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=9 secs=900
+1796612475	cmd	Astarte	53	40022	dungeon.are	sleeping	99	0	-	restore	self		-	-
+1796612476	cmd	Astarte	53	40022	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796612477	cmd	Astarte	53	40023	dungeon.are	standing	100	0	-	west		A soot-blackened gallery //   Slag has run and set in black glassy puddles across the floor.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1796612487	cmd	Astarte	53	40023	dungeon.are	fighting	94	0	fight	who		[53 Dwarf   Hero  ] Astarte. // Players found: 1	-	-
+1796612493	cmd	Astarte	53	40023	dungeon.are	fighting	90	0	fight	worth		You have 1690 platinum, 89 gold, 200075 silver, 255 copper // and 144533 experience (16492 exp to level).	-	-
+1796612505	got	Astarte	53	40023	dungeon.are	39830	a Lucky cloak of the Hawk	armor	53	28662612	autoloot	corpse of A Scorched Giant
+1796612505	coin	Astarte	53	40023	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	1710897757
+1796612506	cmd	Astarte	53	40023	dungeon.are	standing	87	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (23/30 cleared), 49 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796612507	cmd	Astarte	53	40023	dungeon.are	standing	87	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ An iron golem! [-100] // Your backstab <<< ERADICATES >>> An iron golem! [-173] // Your backstab === OBLITERATES === An iron golem! [-136]	-	-
+1796612516	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
