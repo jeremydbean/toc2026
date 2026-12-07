@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796618449
+LogO 1796618505
 Vers 4
 Prom ~
 Race elf~
@@ -24,21 +24,21 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 1748
+Plyd 1804
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 66 39 9
-MeleeRatio 966 39
+SkillDamage 104 44 9
+MeleeRatio 981 44
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 38 38 0 20794 8 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 46 -
-HMV  263 273 858 1153 644 644
+DRenown 42 42 0 20794 12 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 52 -
+HMV  256 273 513 1153 644 644
 NewGold 0
 NewPlat 0
-NewCopp 508
+NewCopp 594
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 46
+AchKills 52
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -61,11 +61,11 @@ Achv loot-magic 1796617949
 Achv gem-first 1796617477
 Achv bounty-first 1796617477
 Achv champion-pack 1796618024
-AchCount dungeon-floors 2
+AchCount dungeon-floors 3
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796618449
+LastOut  1796618505
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -76,8 +76,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 238
-Exp  20232
+QuestPnts 337
+Exp  21154
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -125,7 +125,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 72 316 148
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 70 'armor'
 Sk 77 'burning hands'
@@ -157,9 +157,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'   4  11 -20  17          0          0
-AffD 'sanctuary'  20  31   0   0        128          0
-AffD 'haste'  25  31   3   2    2097152          0
+AffD 'armor'   4  10 -20  17          0          0
+AffD 'sanctuary'  20  30   0   0        128          0
+AffD 'haste'  25  30   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -173,7 +173,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 169 0 0
+Val  0 0 168 0 0
 End
 
 #O
@@ -494,6 +494,24 @@ Val  1 1 1 1 0
 ExDe fine sleeves common provenance~ Fine sleeves, item level 9.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618208001.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name cracked leggings junk~
+ShD  Cracked leggings~
+Desc Cracked leggings lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked leggings junk provenance~ Cracked leggings, item level 9.
+Quality: junk; made for a mage.
+Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618477000.
 ~
 End
 
