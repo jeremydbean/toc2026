@@ -35013,3 +35013,13 @@
 1796618508	cmd	Luciano	9	40067	dungeon.are	standing	93	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 8 (17/22 cleared), 93 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A cart ramp going down, 4 rooms away: head east 	-	+
 1796618508	cmd	Luciano	9	40073	dungeon.are	standing	93	0	-	west		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1796618509	cmd	Luciano	9	40073	dungeon.are	standing	93	0	-	kill	foe	Your pierce scratches the dwarven peon. // Your pierce misses the dwarven peon. // Your pierce scratches the dwarven peon.	-	-
+1796618512	cmd	Luciano	9	40073	dungeon.are	fighting	93	0	fight	cast	'burning hands'	Your burning hands hits the dwarven peon.	-	-
+1796618515	cmd	Luciano	9	40073	dungeon.are	fighting	93	0	fight	cast	'burning hands'	Your burning hands injures the dwarven peon.	-	-
+1796618516	got	Luciano	9	40073	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the dwarven peon
+1796618516	coin	Luciano	9	40073	dungeon.are	+2	loot	autoloot	corpse of the dwarven peon	596
+1796618516	coin	Luciano	9	40073	dungeon.are	+10	loot	(violence)	corpse of the dwarven peon	606
+1796618518	cmd	Luciano	9	40073	dungeon.are	standing	92	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 8 (18/22 cleared), 93 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A cart ramp going down, 5 rooms away: head east 	-	+
+1796618518	cmd	Luciano	9	40078	dungeon.are	standing	92	0	-	south		A hall of broken moulds //   Coal dust lies thick on every ledge, printed with heavy boots.  Runes of // oath and warning are cut deep into the stone above the doors.  A faint	-	+
+1796618519	cmd	Luciano	9	40078	dungeon.are	standing	92	0	-	kill	foe	Your pierce misses the chief gnome. // Your pierce scratches the chief gnome. // Your pierce misses the chief gnome.	-	-
+1796618522	cmd	Luciano	9	40078	dungeon.are	fighting	92	0	fight	cast	'burning hands'	Your burning hands injures the chief gnome.	-	-
+1796618525	cmd	Luciano	9	40078	dungeon.are	fighting	92	0	fight	cast	'burning hands'	Your burning hands hits the chief gnome.	-	-
