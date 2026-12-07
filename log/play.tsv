@@ -35783,3 +35783,9 @@
 1796652338	laid	-	0	0	-	874	herb	51	a piece of kelp	7007	sewer.are	scatter
 1796652338	laid	-	0	0	-	875	herb	37	a sprig of catnip	7225	sewer.are	scatter
 1796652343	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	read	a map of the city of Dresden	You do not see that here.	-	-
+1796652348	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	inventory		You are carrying: //      black, leather boots //      a black silk belt	-	+
+1796652353	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	stat	obj map	Name(s): map midgaard dresden // Vnum: 3162  Format: new  Type: map  Resets: 1 // Short description: a map of the city of Dresden	-	+
+1796652371	cmd	Eclipse	70	9988	valhalla.are	standing	100	8	-	stat	object dresden	Nothing by that name found anywhere.	-	-
+1796652383	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	stat	obj dresden	Name(s): map midgaard dresden // Vnum: 3162  Format: new  Type: map  Resets: 1 // Short description: a map of the city of Dresden	-	+
+1796652393	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	read	dresden	CITY OF DRESDEN //   (C) Made by Drakk & Soul. //   Sewers	-	+
+1796652399	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	maps		Your maps (HELP MAPS): //   Always known: City of Dresden, Limbo, Mud School, Training Dummy Yard //   You are an immortal: your map shows every room.	-	+
