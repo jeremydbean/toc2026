@@ -34705,3 +34705,17 @@
 1796617802	cmd	Luciano	7	40031	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands MUTILATES the dwarven worker! // The dwarven worker is DEAD!! // You receive 100 experience points.	-	+
 1796617805	cmd	Luciano	7	40031	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (9/16 cleared), 105 min left. // The stair down is in A cart ramp going down, 4 rooms away: head north from here, then go DOWN. // This run: +1.8 levels (cap 5), 5688 experience, 116 quest poi	-	+
 1796617805	cmd	Luciano	7	40030	dungeon.are	standing	100	0	-	south		The foot of the forge stair //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.  The	-	+
+1796617806	cmd	Luciano	7	40032	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Coal dust lies thick on every ledge, printed with heavy boots.  Slag has // run and set in black glassy puddles across the floor.	-	+
+1796617808	cmd	Luciano	7	40032	dungeon.are	standing	100	0	-	cast	'burning hands' foe	You lost your concentration. // Gearwright Pim's pierce scratches you.	-	-
+1796617810	cmd	Luciano	7	40032	dungeon.are	fighting	99	0	fight	cast	'burning hands'	Your burning hands scratches Gearwright Pim.	-	-
+1796617813	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands decimates Gearwright Pim!	-	-
+1796617816	skill	Luciano	7	40032	dungeon.are	burning hands	70	71	success	cast
+1796617816	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands wounds Gearwright Pim. // You have become better at burning hands!	-	-
+1796617819	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	/		The Gods have forsaken you.	-	-
+1796617819	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands injures Gearwright Pim.	-	-
+1796617820	laid	-	0	0	-	962	herb	44	a sprig of aconite	2105	hood.are	scatter
+1796617820	laid	-	0	0	-	963	herb	43	a sprig of hyssop	2101	hood.are	scatter
+1796617822	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	alias		(withheld)	-	-
+1796617822	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796617825	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	who		[ 7 Elf     M/M   ] Luciano the Seer // Players found: 1	-	-
+1796617825	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands mauls Gearwright Pim.	-	-
