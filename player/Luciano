@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796619314
+LogO 1796619341
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 2613
+Plyd 2640
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -32,11 +32,11 @@ NoteSeq 70
 SkillDamage 108 55 10
 MeleeRatio 967 55
 Scro 22
-Room 3759
-Dungeon 0 1796618068 0 0 2027
+Room 39800
+Dungeon 19 1796620541 0 0 2027
 DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 66 -
 DMastery forge 1
-HMV  189 189 385 385 80 160
+HMV  189 189 385 385 30 160
 NewGold 0
 NewPlat 0
 NewCopp 801
@@ -77,7 +77,8 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
-LastOut  1796619314
+AchSet bestiary-seen 2434 ~
+LastOut  1796619341
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -119,7 +120,7 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 12
+Prac 11
 Trai 5
 Tutorial 1 956223
 TutSchool 3
@@ -164,7 +165,7 @@ Sk 3 'sword'
 Sk 20 'whip'
 Sk 6 'sneak'
 Sk 16 'scrolls'
-Sk 1 'wands'
+Sk 16 'wands'
 Sk 50 'recall'
 Gr 'rom basics'
 Gr 'mage basics'

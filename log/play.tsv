@@ -35344,3 +35344,23 @@
 1796619315	cmd	Luciano	11	3759	school.are	standing	100	0	-	practice	wands	You practice wands.	-	-
 1796619316	cmd	Luciano	11	3759	school.are	standing	100	0	-	peace		All is peaceful.	-	-
 1796619319	cmd	Luciano	11	3759	school.are	standing	100	0	-	practice		magic missile       80%  chill touch         81%  detect invis        60%   // fly                 32%  faerie fire         40%  giant strength      32%   // scrolls             16%  burning hands       83%  wands               16%  	-	+
+1796619325	cmd	Luciano	11	3759	school.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796619327	cmd	Luciano	11	3759	school.are	standing	100	0	-	recall		You stumble over the words of your prayer, and nothing happens.	-	-
+1796619329	cmd	Luciano	11	3759	school.are	standing	100	0	-	recall		Your prayer goes up and comes back unanswered.	-	-
+1796619330	cmd	Luciano	11	3759	school.are	standing	100	0	-	run	e	You slam into a wall!.	-	-
+1796619330	cmd	Luciano	11	3759	school.are	resting	100	0	-	wake		You stand up.	-	-
+1796619331	area	Luciano	11	4207	dresden.are	school.are	dresden.are	51	recall
+1796619331	cmd	Luciano	11	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796619333	cmd	Luciano	11	2427	dresden.are	standing	100	0	-	run	e	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1796619334	cmd	Luciano	11	2427	dresden.are	resting	100	0	-	wake		You stand up.	-	-
+1796619334	cmd	Luciano	11	2404	dresden.are	standing	100	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796619335	cmd	Luciano	11	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796619335	cmd	Luciano	11	4649	dresden.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796619337	area	Luciano	11	39800	dungeon.are	dresden.are	dungeon.are	6	east
+1796619337	cmd	Luciano	11	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796619341	cmd	Luciano	11	40160	dungeon.are	standing	100	7	-	dungeon	start	Found for you: Fine leggings. // About the same as Fine legguards. // Found for you: Oakguard of Mahn-Tor.	-	+
+1796619341	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	wear	mahn-tor	You do not have that item.	-	-
+1796619343	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796619344	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                10 mana   // Level  4: chill touch          12 mana  	-	+
+1796619344	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (0/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1796619345	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
