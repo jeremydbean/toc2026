@@ -34945,3 +34945,30 @@
 1796618400	cmd	Luciano	9	40069	dungeon.are	standing	100	0	-	west		A cart-track tunnel //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
 1796618401	cmd	Luciano	9	40069	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the chief gnome. // Your pierce misses the chief gnome. // Your pierce scratches the chief gnome.	-	-
 1796618404	cmd	Luciano	9	40069	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands grazes the chief gnome.	-	-
+1796618407	cmd	Luciano	9	40069	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands grazes the chief gnome.	-	-
+1796618410	coin	Luciano	9	40069	dungeon.are	+2	loot	autoloot	corpse of the chief gnome	480
+1796618410	coin	Luciano	9	40069	dungeon.are	+12	loot	cast	corpse of the chief gnome	492
+1796618410	cmd	Luciano	9	40069	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands mauls the chief gnome. // The chief gnome is DEAD!! // You receive 100 experience points.	-	+
+1796618413	cmd	Luciano	9	40069	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 8 (10/22 cleared), 95 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A cart ramp going down, 2 rooms away: head east 	-	+
+1796618413	cmd	Luciano	9	40074	dungeon.are	standing	100	0	-	north		A slag-run corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1796618415	cmd	Luciano	9	40074	dungeon.are	standing	99	0	-	cast	'burning hands' foe	Your burning hands hits The dark dwarf.	-	-
+1796618417	cmd	Luciano	9	40074	dungeon.are	fighting	99	0	fight	cast	'burning hands'	Your burning hands scratches The dark dwarf.	-	-
+1796618420	cmd	Luciano	9	40074	dungeon.are	fighting	99	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618423	cmd	Luciano	9	40074	dungeon.are	fighting	99	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618426	cmd	Luciano	9	40074	dungeon.are	fighting	99	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618428	cmd	Luciano	9	40074	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands hits The dark dwarf.	-	-
+1796618431	coin	Luciano	9	40074	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	494
+1796618431	coin	Luciano	9	40074	dungeon.are	+14	loot	cast	corpse of The dark dwarf	508
+1796618431	cmd	Luciano	9	40074	dungeon.are	fighting	98	1	fight	cast	'burning hands'	Your burning hands injures The dark dwarf. // The dark dwarf is DEAD!! // You receive 100 experience points.	-	+
+1796618434	cmd	Luciano	9	40074	dungeon.are	standing	98	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 8 (11/22 cleared), 94 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A cart ramp going down, 3 rooms away: head south	-	+
+1796618434	cmd	Luciano	9	40076	dungeon.are	standing	98	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A collapsed smelting room	-	+
+1796618436	skill	Luciano	9	40076	dungeon.are	burning hands	75	77	mistake	cast
+1796618436	cmd	Luciano	9	40076	dungeon.are	standing	98	0	-	cast	'burning hands' foe	You lost your concentration. // You learn from your mistakes, and your burning hands skill improves. // A large elemental's pierce misses you.	-	-
+1796618438	cmd	Luciano	9	40076	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618441	cmd	Luciano	9	40076	dungeon.are	fighting	97	0	fight	cast	'burning hands'	Your burning hands grazes a large elemental.	-	-
+1796618444	cmd	Luciano	9	40076	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618447	cmd	Luciano	9	40076	dungeon.are	fighting	95	0	fight	cast	'burning hands'	Your burning hands mauls a large elemental.	-	-
+1796618450	cmd	Luciano	9	40076	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands mauls a large elemental.	-	-
+1796618453	coin	Luciano	9	40076	dungeon.are	+2	loot	autoloot	corpse of a large elemental	510
+1796618453	coin	Luciano	9	40076	dungeon.are	+16	loot	cast	corpse of a large elemental	526
+1796618453	cmd	Luciano	9	40076	dungeon.are	fighting	95	1	fight	cast	'burning hands'	Your burning hands decimates a large elemental! // A large elemental is DEAD!! // You receive 115 experience points.	-	+
