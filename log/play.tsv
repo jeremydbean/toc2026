@@ -34744,3 +34744,21 @@
 1796617871	cmd	Luciano	7	40032	dungeon.are	standing	94	0	-	wear	fine	You stop using a Frayed hauberk. // You wear a Fine jerkin on your body.	-	-
 1796617872	cmd	Luciano	7	40032	dungeon.are	standing	94	0	-	sleep		You go to sleep.	-	-
 1796617876	cmd	Luciano	7	40032	dungeon.are	sleeping	94	0	-	inventory		You are carrying: //      a flawed topaz //      a tarnished vault key	-	+
+1796617891	cmd	Luciano	7	40032	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1796617891	cmd	Luciano	7	40032	dungeon.are	standing	99	0	-	wear	bra	You wear a Sturdy bracer around your right wrist.	-	-
+1796617892	cmd	Luciano	7	40032	dungeon.are	standing	99	0	-	sleep		You go to sleep.	-	-
+1796617893	cmd	Luciano	7	40032	dungeon.are	sleeping	99	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on body>      a Fine jerkin	-	+
+1796617907	cmd	Luciano	7	40032	dungeon.are	sleeping	99	0	-	restore	self		-	-
+1796617908	cmd	Luciano	7	40032	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796617909	cmd	Luciano	7	40034	dungeon.are	standing	100	0	-	north		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1796617910	cmd	Luciano	7	40034	dungeon.are	standing	100	0	-	cast	'burning hands' foe	You lost your concentration. // A large elemental's pierce scratches you.	-	-
+1796617913	cmd	Luciano	7	40034	dungeon.are	fighting	99	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796617916	cmd	Luciano	7	40034	dungeon.are	fighting	99	0	fight	cast	'burning hands'	Your burning hands decimates a large elemental!	-	-
+1796617918	cmd	Luciano	7	40034	dungeon.are	fighting	99	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796617921	coin	Luciano	7	40034	dungeon.are	+2	loot	autoloot	corpse of a large elemental	277
+1796617921	coin	Luciano	7	40034	dungeon.are	+12	loot	cast	corpse of a large elemental	289
+1796617921	skill	Luciano	7	40034	dungeon.are	burning hands	72	73	success	cast
+1796617921	cmd	Luciano	7	40034	dungeon.are	fighting	98	1	fight	cast	'burning hands'	Your burning hands wounds a large elemental. // A large elemental is DEAD!! // You receive 161 experience points.	-	+
+1796617924	cmd	Luciano	7	40034	dungeon.are	standing	98	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (11/16 cleared), 103 min left. // The stair down is in A cart ramp going down, 5 rooms away: head north from here, then go DOWN. // This run: +2.0 levels (cap 5), 6603 experience, 116 quest po	-	+
+1796617924	cmd	Luciano	7	40038	dungeon.are	standing	98	0	-	north		A hall of cold anvils //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
+1796617925	laid	-	0	0	-	971	component	68	a gorgon's horn	1383	htower.are	scatter
