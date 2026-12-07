@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796619259
+LogO 1796619314
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 2558
+Plyd 2613
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -32,11 +32,11 @@ NoteSeq 70
 SkillDamage 108 55 10
 MeleeRatio 967 55
 Scro 22
-Room 39800
+Room 3759
 Dungeon 0 1796618068 0 0 2027
 DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 66 -
 DMastery forge 1
-HMV  99 99 31 385 160 160
+HMV  189 189 385 385 80 160
 NewGold 0
 NewPlat 0
 NewCopp 801
@@ -76,8 +76,8 @@ AchCount dungeon-floors 3
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796619259
+AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
+LastOut  1796619314
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -119,10 +119,10 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 16
-Trai 14
-Tutorial 1 694079
-TutSchool 1
+Prac 12
+Trai 5
+Tutorial 1 956223
+TutSchool 3
 HeraldPamphlet 1
 Save  -4
 Alig  0
@@ -136,17 +136,18 @@ Titl  the Invoker~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 84 370 160
-Cond 0 38 38
+HMVP 174 370 160
+Cond 0 48 48
 Alias / who~
+Alias ] recall~
 Sk 70 'armor'
 Sk 83 'burning hands'
 Sk 81 'chill touch'
 Sk 60 'detect evil'
 Sk 60 'detect invis'
 Sk 40 'faerie fire'
-Sk 1 'fly'
-Sk 1 'giant strength'
+Sk 32 'fly'
+Sk 32 'giant strength'
 Sk 1 'identify'
 Sk 1 'lightning bolt'
 Sk 1 'locate object'
@@ -161,16 +162,16 @@ Sk 3 'polearm'
 Sk 8 'spear'
 Sk 3 'sword'
 Sk 20 'whip'
-Sk 1 'sneak'
-Sk 1 'scrolls'
+Sk 6 'sneak'
+Sk 16 'scrolls'
 Sk 1 'wands'
 Sk 50 'recall'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'sanctuary'  18  18   0   0        128          0
-AffD 'haste'  23  18   3   2    2097152          0
+AffD 'sanctuary'  18  17   0   0        128          0
+AffD 'haste'  23  17   3   2    2097152          0
 End
 
 #O
@@ -180,7 +181,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 156 0 0
+Val  0 0 155 0 0
 End
 
 #O
