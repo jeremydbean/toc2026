@@ -1,0 +1,139 @@
+#!/bin/sh
+# Daily health check for the Times of Chaos TLS player port (timesofchaos.com:9443).
+#
+# Checks both:
+#   1. The served TLS certificate on 127.0.0.1:9443 verifies for timesofchaos.com
+#      and has at least a third of its lifetime remaining (warn < 1/3, crit < 1/6).
+#   2. A verified TLS MSSP probe returns a numeric PLAYERS count (proving nginx
+#      stream -> PROXY v1 -> 127.0.0.1:9002 -> game loop works end to end).
+#
+# Alerts go to stderr, syslog (daemon.err), /run/toc-tls.status, and staff
+# WIZINFO via webadmin.queue (never ANNOUNCE, never under /srv/toc/current/log).
+set -eu
+
+DOMAIN="${TOC_TLS_DOMAIN:-timesofchaos.com}"
+TLS_HOST="${TOC_TLS_HOST:-127.0.0.1}"
+TLS_PORT="${TOC_TLS_PORT:-9443}"
+MARKER="${TOC_TLS_MARKER:-/run/toc-tls.status}"
+QUEUE="${QUEUE:-/srv/toc/current/area/webadmin.queue}"
+WIZINFO_LEVEL="${WIZINFO_LEVEL:-60}"
+OPENSSL="${TOC_OPENSSL:-openssl}"
+PROBE="${TOC_GAME_PROBE:-/usr/local/sbin/toc-game-probe}"
+CAFILE="${TOC_TLS_CAFILE:-}"
+
+mkdir -p "$(dirname "$MARKER")" 2>/dev/null || true
+
+tell_staff() {
+    [ -f "$QUEUE" ] && [ -w "$QUEUE" ] || return 0
+    line="wizinfo|$WIZINFO_LEVEL|$1"
+    if command -v python3 >/dev/null 2>&1; then
+        python3 -c 'import fcntl, sys
+with open(sys.argv[1], "a", encoding="ascii", errors="replace") as f:
+    fcntl.lockf(f.fileno(), fcntl.LOCK_EX)
+    f.write(sys.argv[2] + "\n")' "$QUEUE" "$line" 2>/dev/null || true
+    else
+        printf '%s\n' "$line" >> "$QUEUE" 2>/dev/null || true
+    fi
+}
+
+problem=""
+severity="ok"
+cert_detail="cert=unknown"
+probe_detail="players=unknown"
+
+# 1. Verify served TLS certificate and check remaining fraction of lifetime.
+# Capture s_client separately so -verify_return_error's exit code is checked
+# (a pipeline in POSIX sh would hide s_client's non-zero exit status).
+cert_dates=""
+if [ -n "$CAFILE" ]; then
+    if s_out=$("$OPENSSL" s_client \
+        -connect "${TLS_HOST}:${TLS_PORT}" \
+        -servername "$DOMAIN" \
+        -verify_hostname "$DOMAIN" \
+        -verify_return_error \
+        -CAfile "$CAFILE" </dev/null 2>/dev/null); then
+        cert_dates=$(printf '%s\n' "$s_out" | "$OPENSSL" x509 -noout -dates 2>/dev/null || true)
+    fi
+else
+    if s_out=$("$OPENSSL" s_client \
+        -connect "${TLS_HOST}:${TLS_PORT}" \
+        -servername "$DOMAIN" \
+        -verify_hostname "$DOMAIN" \
+        -verify_return_error </dev/null 2>/dev/null); then
+        cert_dates=$(printf '%s\n' "$s_out" | "$OPENSSL" x509 -noout -dates 2>/dev/null || true)
+    fi
+fi
+
+if [ -z "$cert_dates" ]; then
+    severity="critical"
+    problem="TLS handshake or certificate verification failed on ${TLS_HOST}:${TLS_PORT}"
+else
+    eval_out=$(python3 -c 'import datetime, sys
+raw = sys.stdin.read()
+nb = na = None
+for line in raw.splitlines():
+    if line.startswith("notBefore="):
+        nb = line.split("=", 1)[1].strip()
+    elif line.startswith("notAfter="):
+        na = line.split("=", 1)[1].strip()
+if not nb or not na:
+    print("critical|could not parse certificate dates|cert=unparsed")
+    sys.exit(0)
+fmt = "%b %d %H:%M:%S %Y %Z"
+t0 = datetime.datetime.strptime(nb, fmt).replace(tzinfo=datetime.timezone.utc)
+t1 = datetime.datetime.strptime(na, fmt).replace(tzinfo=datetime.timezone.utc)
+now = datetime.datetime.now(datetime.timezone.utc)
+total = max(1.0, (t1 - t0).total_seconds())
+rem = (t1 - now).total_seconds()
+days = int(rem // 86400)
+frac = rem / total
+na_iso = t1.strftime("%Y-%m-%d")
+detail = f"days_left={days} notAfter={na_iso}"
+if rem <= 0:
+    print(f"critical|TLS certificate expired ({na})|{detail}")
+elif frac < (1.0 / 6.0):
+    print(f"critical|TLS certificate critically near expiry ({days}d left, <1/6 lifetime)|{detail}")
+elif frac < (1.0 / 3.0):
+    print(f"warning|TLS certificate renewal overdue ({days}d left, <1/3 lifetime)|{detail}")
+else:
+    print(f"ok||{detail}")' <<EOF
+$cert_dates
+EOF
+)
+    cert_sev=$(printf '%s' "$eval_out" | cut -d'|' -f1)
+    cert_msg=$(printf '%s' "$eval_out" | cut -d'|' -f2)
+    cert_detail=$(printf '%s' "$eval_out" | cut -d'|' -f3)
+    if [ "$cert_sev" != "ok" ]; then
+        severity="$cert_sev"
+        problem="$cert_msg"
+    fi
+fi
+
+# 2. Verify end-to-end TLS -> PROXY v1 -> game loop MSSP PLAYERS answer.
+if [ -n "$CAFILE" ]; then
+    players=$("$PROBE" --tls --sni "$DOMAIN" --cafile "$CAFILE" "$TLS_HOST" "$TLS_PORT" 2>/dev/null || echo unknown)
+else
+    players=$("$PROBE" --tls --sni "$DOMAIN" "$TLS_HOST" "$TLS_PORT" 2>/dev/null || echo unknown)
+fi
+probe_detail="players=${players}"
+
+case "$players" in
+    ''|*[!0-9]*)
+        severity="critical"
+        problem="${problem:+$problem; }TLS MSSP probe returned '$players' on ${TLS_HOST}:${TLS_PORT}"
+        ;;
+esac
+
+detail="${cert_detail} ${probe_detail}"
+if [ -z "$problem" ]; then
+    printf 'ok %s %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$detail" > "$MARKER" 2>/dev/null || true
+    printf 'TLS player port healthy: %s\n' "$detail"
+    exit 0
+fi
+
+printf 'FAILING %s severity=%s %s problem=%s\n' \
+    "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$severity" "$detail" "$problem" > "$MARKER" 2>/dev/null || true
+printf 'TLS PLAYER PORT %s: %s (%s)\n' "$severity" "$problem" "$detail" >&2
+logger -t toc-tls -p daemon.err "TLS player port ${severity}: ${problem} (${detail})" 2>/dev/null || true
+tell_staff "TLS player port (9443) ${severity}: ${problem}. Plain Telnet on 9000 is separate."
+exit 1

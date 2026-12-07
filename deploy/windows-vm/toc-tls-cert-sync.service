@@ -1,0 +1,7 @@
+[Unit]
+Description=Sync Caddy TLS certificate to nginx for Times of Chaos
+Documentation=https://github.com/jeremydbean/toc2026/blob/main/.github/SECURITY.md
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/toc-tls-cert-sync

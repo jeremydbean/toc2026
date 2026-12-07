@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily check of Times of Chaos TLS player port
+
+[Timer]
+OnCalendar=*-*-* 05:17:00
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

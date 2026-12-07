@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ask the running game how many people are playing.
 
-    toc-game-probe [host] [port]
+    toc-game-probe [--mortals] [--tls [--sni HOST] [--cafile PATH]] [host] [port]
 
 Prints exactly one word:
 
@@ -12,7 +12,8 @@ Prints exactly one word:
              so nobody is in it;
     unknown  something accepted the connection but no count came back in
              time -- a hung game loop, a half-started server, a network
-             fault. Nobody can say who is connected.
+             fault, or a failed TLS handshake/verification. Nobody can say
+             who is connected.
 
 It is the one probe both deploy scripts use: toc-auto-deploy reads it to
 decide whether a deploy would interrupt anybody, and toc-deploy reads it
@@ -22,23 +23,48 @@ zero -- it holds an automatic deploy and fails a health check.
 --mortals counts only players who are not staff (MSSP's MORTALS, owner
 2026-11-29: an automatic deploy need not wait for staff). A game too old
 to send MORTALS is answered with PLAYERS, so it is never taken for empty.
+--tls wraps the socket in verified TLS (>= TLS 1.2, SNI and hostname check
+against --sni, default timesofchaos.com, default port 9443).
 The question is the one webadmin's probe_game asks (IAC DO MSSP). It
 exits 0 whatever it prints; the word is the answer.
 """
 import socket
+import ssl
 import sys
 import time
 
 IAC, SB, SE, DO, MSSP = 255, 250, 240, 253, 70
 
 
-def probe(host: str, port: int, wait: float = 3.0, field: bytes = b"PLAYERS") -> str:
+def probe(
+    host: str,
+    port: int,
+    wait: float = 3.0,
+    field: bytes = b"PLAYERS",
+    use_tls: bool = False,
+    sni: str = "timesofchaos.com",
+    cafile: str | None = None,
+) -> str:
     try:
-        sock = socket.create_connection((host, port), timeout=wait)
+        raw_sock = socket.create_connection((host, port), timeout=wait)
     except ConnectionRefusedError:
         return "down"
     except OSError:
         return "unknown"
+
+    sock = raw_sock
+    try:
+        if use_tls:
+            ctx = ssl.create_default_context(cafile=cafile)
+            ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+            ctx.check_hostname = True
+            ctx.verify_mode = ssl.CERT_REQUIRED
+            raw_sock.settimeout(wait)
+            sock = ctx.wrap_socket(raw_sock, server_hostname=sni)
+    except OSError:
+        raw_sock.close()
+        return "unknown"
+
     with sock:
         try:
             sock.sendall(bytes([IAC, DO, MSSP]))
@@ -74,13 +100,32 @@ def probe(host: str, port: int, wait: float = 3.0, field: bytes = b"PLAYERS") ->
 if __name__ == "__main__":
     args = sys.argv[1:]
     field = b"PLAYERS"
-    if args and args[0] == "--mortals":
-        field = b"MORTALS"
-        args = args[1:]
-    host = args[0] if len(args) > 0 else "127.0.0.1"
+    use_tls = False
+    sni = "timesofchaos.com"
+    cafile = None
+    positional = []
+    i = 0
+    while i < len(args):
+        arg = args[i]
+        if arg == "--mortals":
+            field = b"MORTALS"
+        elif arg == "--tls":
+            use_tls = True
+        elif arg == "--sni" and i + 1 < len(args):
+            i += 1
+            sni = args[i]
+        elif arg == "--cafile" and i + 1 < len(args):
+            i += 1
+            cafile = args[i]
+        else:
+            positional.append(arg)
+        i += 1
+
+    host = positional[0] if len(positional) > 0 else "127.0.0.1"
+    default_port = 9443 if use_tls else 9000
     try:
-        port = int(args[1]) if len(args) > 1 else 9000
+        port = int(positional[1]) if len(positional) > 1 else default_port
     except ValueError:
         print("unknown")
         sys.exit(0)
-    print(probe(host, port, field=field))
+    print(probe(host, port, field=field, use_tls=use_tls, sni=sni, cafile=cafile))

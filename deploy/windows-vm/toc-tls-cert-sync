@@ -1,0 +1,301 @@
+#!/bin/sh
+# Sync Caddy's Let's Encrypt certificate for timesofchaos.com into nginx's
+# release directory, with atomic symlink switches, nginx validation, reload,
+# served-certificate verification, and automatic rollback on any failure.
+#
+#   toc-tls-cert-sync [--force] [--no-reload]
+#
+# Layout under $TOC_TLS_DIR (default /etc/nginx/toc-tls, mode 0700):
+#   r<UTC stamp>-<seq>/fullchain.pem  (0600)
+#   r<UTC stamp>-<seq>/privkey.pem    (0600)
+#   current  -> r<stamp>-<seq>
+#   previous -> r<older>-<seq>
+#
+# Private key material is never printed to stdout, stderr, or syslog.
+set -eu
+
+DOMAIN="${TOC_TLS_DOMAIN:-timesofchaos.com}"
+CADDY_CERT="${TOC_TLS_CADDY_CERT:-/var/lib/caddy/.local/share/caddy/certificates/acme-v02.api.letsencrypt.org-directory/${DOMAIN}/${DOMAIN}.crt}"
+CADDY_KEY="${TOC_TLS_CADDY_KEY:-/var/lib/caddy/.local/share/caddy/certificates/acme-v02.api.letsencrypt.org-directory/${DOMAIN}/${DOMAIN}.key}"
+TLS_DIR="${TOC_TLS_DIR:-/etc/nginx/toc-tls}"
+TLS_HOST="${TOC_TLS_HOST:-127.0.0.1}"
+TLS_PORT="${TOC_TLS_PORT:-9443}"
+LOCK_FILE="${TOC_TLS_LOCK:-/run/toc-tls.lock}"
+LOCK_WAIT="${TOC_TLS_LOCK_WAIT:-600}"
+KEEP_RELEASES="${TOC_TLS_KEEP_RELEASES:-3}"
+VERIFY_SERVED="${TOC_TLS_VERIFY_SERVED:-1}"
+QUEUE="${QUEUE:-/srv/toc/current/area/webadmin.queue}"
+WIZINFO_LEVEL="${WIZINFO_LEVEL:-60}"
+OPENSSL="${TOC_OPENSSL:-openssl}"
+NGINX="${TOC_NGINX:-nginx}"
+SYSTEMCTL="${TOC_SYSTEMCTL:-systemctl}"
+
+FORCE=0
+NO_RELOAD=0
+for arg in "$@"; do
+    case "$arg" in
+        --force) FORCE=1 ;;
+        --no-reload) NO_RELOAD=1 ;;
+        -h|--help)
+            sed -n '2,15p' "$0" | sed 's/^# \{0,1\}//'
+            exit 0 ;;
+        *)
+            echo "usage: $0 [--force] [--no-reload]" >&2
+            exit 2 ;;
+    esac
+done
+
+say() {
+    printf '%s\n' "$*"
+}
+
+alert() {
+    printf 'ERROR: %s\n' "$*" >&2
+    logger -t toc-tls-cert-sync -p daemon.err "$*" 2>/dev/null || true
+    if [ -f "$QUEUE" ] && [ -w "$QUEUE" ]; then
+        line="wizinfo|$WIZINFO_LEVEL|TLS certificate sync: $*"
+        if command -v python3 >/dev/null 2>&1; then
+            python3 -c 'import fcntl, sys
+with open(sys.argv[1], "a", encoding="ascii", errors="replace") as f:
+    fcntl.lockf(f.fileno(), fcntl.LOCK_EX)
+    f.write(sys.argv[2] + "\n")' "$QUEUE" "$line" 2>/dev/null || true
+        else
+            printf '%s\n' "$line" >> "$QUEUE" 2>/dev/null || true
+        fi
+    fi
+}
+
+# Serialize concurrent invocations (timer + manual run).
+if [ "${TOC_TLS_LOCKED:-0}" != 1 ]; then
+    mkdir -p "$(dirname "$LOCK_FILE")" 2>/dev/null || true
+    if command -v flock >/dev/null 2>&1; then
+        export TOC_TLS_LOCKED=1
+        exec flock -w "$LOCK_WAIT" "$LOCK_FILE" "$0" "$@" || {
+            alert "could not acquire lock $LOCK_FILE within ${LOCK_WAIT}s"
+            exit 1
+        }
+    elif command -v python3 >/dev/null 2>&1; then
+        export TOC_TLS_LOCKED=1
+        rc=0
+        python3 -c 'import fcntl, os, subprocess, sys, time
+lock_path, wait_s = sys.argv[1], float(sys.argv[2])
+fd = os.open(lock_path, os.O_CREAT | os.O_RDWR, 0o600)
+deadline = time.monotonic() + wait_s
+while True:
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        break
+    except BlockingIOError:
+        if time.monotonic() >= deadline:
+            sys.exit(99)
+        time.sleep(0.05)
+rc = subprocess.call(sys.argv[3:])
+os.close(fd)
+sys.exit(rc)' "$LOCK_FILE" "$LOCK_WAIT" "$0" "$@" || rc=$?
+        if [ "$rc" -eq 99 ]; then
+            alert "could not acquire lock $LOCK_FILE within ${LOCK_WAIT}s"
+            exit 1
+        fi
+        exit "$rc"
+    fi
+fi
+
+# Atomic symlink replacement via one rename(2).
+atomic_link() {
+    target=$1
+    dest=$2
+    tmp="${dest}.tmp.$$"
+    rm -f "$tmp"
+    ln -s "$target" "$tmp"
+    if mv -Tf "$tmp" "$dest" 2>/dev/null; then
+        return 0
+    fi
+    python3 -c 'import os, sys; os.replace(sys.argv[1], sys.argv[2])' "$tmp" "$dest"
+}
+
+release_is_whole() {
+    dir=$1
+    [ -d "$dir" ] && [ -s "$dir/fullchain.pem" ] && [ -s "$dir/privkey.pem" ]
+}
+
+cert_fingerprint() {
+    "$OPENSSL" x509 -in "$1" -noout -fingerprint -sha256 2>/dev/null | tr -d '\r'
+}
+
+cert_not_after() {
+    "$OPENSSL" x509 -in "$1" -noout -enddate 2>/dev/null | tr -d '\r'
+}
+
+umask 077
+mkdir -p "$TLS_DIR"
+chmod 0700 "$TLS_DIR"
+
+# Clean up any leftovers from an interrupted earlier run.
+for leftover in "$TLS_DIR"/*.partial "$TLS_DIR"/*.tmp "$TLS_DIR"/*.tmp.*; do
+    [ -e "$leftover" ] || [ -L "$leftover" ] || continue
+    rm -rf "$leftover"
+done
+
+# If current is broken but previous points to a whole release, repair it first.
+if [ -L "$TLS_DIR/current" ] || [ -e "$TLS_DIR/current" ]; then
+    if ! release_is_whole "$TLS_DIR/current"; then
+        if [ -L "$TLS_DIR/previous" ] && release_is_whole "$TLS_DIR/previous"; then
+            prev_target=$(readlink "$TLS_DIR/previous")
+            atomic_link "$prev_target" "$TLS_DIR/current"
+            alert "repaired broken current link back to $prev_target"
+        else
+            alert "current link in $TLS_DIR is broken and no whole previous release exists"
+        fi
+    fi
+fi
+
+if [ ! -r "$CADDY_CERT" ] || [ ! -r "$CADDY_KEY" ]; then
+    alert "Caddy certificate or key missing/unreadable ($CADDY_CERT)"
+    exit 1
+fi
+
+new_fp=$(cert_fingerprint "$CADDY_CERT")
+if [ -z "$new_fp" ]; then
+    alert "could not read X.509 fingerprint from $CADDY_CERT"
+    exit 1
+fi
+
+cur_fp=""
+if [ -r "$TLS_DIR/current/fullchain.pem" ]; then
+    cur_fp=$(cert_fingerprint "$TLS_DIR/current/fullchain.pem" || true)
+fi
+
+if [ "$FORCE" != 1 ] && [ -n "$cur_fp" ] && [ "$new_fp" = "$cur_fp" ]; then
+    say "certificate unchanged ($new_fp)"
+    exit 0
+fi
+
+# Pick a unique release directory name.
+stamp=$(date -u +%Y%m%dT%H%M%SZ)
+seq=1
+while [ -e "$TLS_DIR/r${stamp}-${seq}" ] || [ -e "$TLS_DIR/r${stamp}-${seq}.partial" ]; do
+    seq=$((seq + 1))
+done
+rel_name="r${stamp}-${seq}"
+partial="$TLS_DIR/${rel_name}.partial"
+release="$TLS_DIR/${rel_name}"
+
+mkdir -m 0700 "$partial"
+cleanup_partial() {
+    rm -rf "$partial" 2>/dev/null || true
+}
+
+cp "$CADDY_CERT" "$partial/fullchain.pem"
+cp "$CADDY_KEY" "$partial/privkey.pem"
+chmod 0600 "$partial/fullchain.pem" "$partial/privkey.pem"
+
+# Fsync both files before validation and rename.
+if command -v python3 >/dev/null 2>&1; then
+    python3 -c 'import os, sys
+for p in sys.argv[1:]:
+    fd = os.open(p, os.O_RDONLY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)' "$partial/fullchain.pem" "$partial/privkey.pem"
+fi
+
+# Validate expiry, hostname, and key-to-certificate match.
+if ! "$OPENSSL" x509 -in "$partial/fullchain.pem" -noout -checkend 0 >/dev/null 2>&1; then
+    cleanup_partial
+    alert "refused expired certificate from $CADDY_CERT"
+    exit 1
+fi
+if ! "$OPENSSL" x509 -in "$partial/fullchain.pem" -noout -checkhost "$DOMAIN" >/dev/null 2>&1; then
+    cleanup_partial
+    alert "refused certificate that does not match hostname $DOMAIN"
+    exit 1
+fi
+
+cert_pub=$("$OPENSSL" x509 -in "$partial/fullchain.pem" -noout -pubkey 2>/dev/null || true)
+key_pub=$("$OPENSSL" pkey -in "$partial/privkey.pem" -pubout 2>/dev/null || true)
+if [ -z "$cert_pub" ] || [ -z "$key_pub" ] || [ "$cert_pub" != "$key_pub" ]; then
+    cleanup_partial
+    alert "refused certificate pair: private key does not match certificate"
+    exit 1
+fi
+
+# Re-read fingerprint from the staged copy so it is pinned to what we publish.
+staged_fp=$(cert_fingerprint "$partial/fullchain.pem")
+staged_end=$(cert_not_after "$partial/fullchain.pem")
+if [ -z "$staged_fp" ]; then
+    cleanup_partial
+    alert "failed reading staged certificate fingerprint"
+    exit 1
+fi
+
+mv "$partial" "$release"
+
+old_target=""
+if [ -L "$TLS_DIR/current" ]; then
+    old_target=$(readlink "$TLS_DIR/current")
+fi
+
+if [ -n "$old_target" ]; then
+    atomic_link "$old_target" "$TLS_DIR/previous"
+fi
+atomic_link "$rel_name" "$TLS_DIR/current"
+
+rollback_to_old() {
+    reason=$1
+    if [ -n "$old_target" ]; then
+        atomic_link "$old_target" "$TLS_DIR/current"
+        if [ "$NO_RELOAD" != 1 ]; then
+            "$SYSTEMCTL" reload nginx >/dev/null 2>&1 || true
+        fi
+        alert "$reason; rolled current back to $old_target"
+    else
+        rm -f "$TLS_DIR/current"
+        alert "$reason; removed broken initial current link"
+    fi
+}
+
+if [ "$NO_RELOAD" != 1 ]; then
+    if ! "$NGINX" -t >/dev/null 2>&1; then
+        rollback_to_old "nginx -t failed after switching to $rel_name"
+        exit 1
+    fi
+
+    if ! "$SYSTEMCTL" reload nginx >/dev/null 2>&1; then
+        rollback_to_old "systemctl reload nginx failed for $rel_name"
+        exit 1
+    fi
+
+    if [ "$VERIFY_SERVED" = 1 ]; then
+        served_fp=""
+        if s_out=$("$OPENSSL" s_client \
+            -connect "${TLS_HOST}:${TLS_PORT}" \
+            -servername "$DOMAIN" \
+            -verify_hostname "$DOMAIN" \
+            -verify_return_error </dev/null 2>/dev/null); then
+            served_fp=$(printf '%s\n' "$s_out" | "$OPENSSL" x509 -noout -fingerprint -sha256 2>/dev/null | tr -d '\r' || true)
+        fi
+        if [ "$served_fp" != "$staged_fp" ]; then
+            rollback_to_old "served certificate fingerprint (${served_fp:-none}) did not match $rel_name ($staged_fp)"
+            exit 1
+        fi
+    fi
+fi
+
+# Retention: keep the newest $KEEP_RELEASES plus current and previous targets.
+cur_keep=$(readlink "$TLS_DIR/current" 2>/dev/null || true)
+prev_keep=$(readlink "$TLS_DIR/previous" 2>/dev/null || true)
+kept=0
+for entry in $(ls -1dt "$TLS_DIR"/r* 2>/dev/null || true); do
+    base=$(basename "$entry")
+    [ -d "$entry" ] || continue
+    case "$base" in *.partial) continue ;; esac
+    kept=$((kept + 1))
+    if [ "$kept" -le "$KEEP_RELEASES" ] || [ "$base" = "$cur_keep" ] || [ "$base" = "$prev_keep" ]; then
+        continue
+    fi
+    rm -rf "$entry"
+done
+
+say "published $rel_name ($staged_fp, $staged_end)"
+exit 0

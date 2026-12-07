@@ -1,0 +1,7 @@
+[Unit]
+Description=Check Times of Chaos TLS player port certificate and MSSP health
+Documentation=https://github.com/jeremydbean/toc2026/blob/main/.github/SECURITY.md
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/toc-tls-check

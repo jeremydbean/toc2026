@@ -1,0 +1,290 @@
+#!/bin/sh
+# Set up nginx stream TLS termination on port 9443 -> PROXY v1 -> 127.0.0.1:9002,
+# reusing Caddy's Let's Encrypt certificate via toc-tls-cert-sync.
+#
+#   sudo sh /srv/toc/build/deploy/windows-vm/toc-tls-setup [--dry-run] [--disable-default-site]
+#   sudo sh /srv/toc/build/deploy/windows-vm/toc-tls-setup --rollback
+#
+# Safe to run again (idempotent):
+#   - refuses if nginx or its stream/stream_ssl modules are missing;
+#   - refuses if an unrelated stream {} block already exists in nginx -T;
+#   - refuses if port 9443 is held by anything other than nginx, or 9002 by
+#     anything other than merc;
+#   - stages nginx.conf and toc-stream.d/toc-tls.conf aside, validates with
+#     `nginx -t`, and moves them into place only on success;
+#   - never touches Caddy, port 80/443, iptables, player/, gods/, heroes/,
+#     backups/, or log/.
+set -eu
+
+BUILD="${BUILD:-/srv/toc/build}"
+SRC="$BUILD/deploy/windows-vm"
+NGINX_DIR="${TOC_NGINX_DIR:-/etc/nginx}"
+NGINX_CONF="${TOC_NGINX_CONF:-$NGINX_DIR/nginx.conf}"
+STREAM_DIR="${TOC_STREAM_DIR:-$NGINX_DIR/toc-stream.d}"
+TLS_DIR="${TOC_TLS_DIR:-$NGINX_DIR/toc-tls}"
+SBIN_DIR="${TOC_SBIN_DIR:-/usr/local/sbin}"
+UNIT_DIR="${TOC_UNIT_DIR:-/etc/systemd/system}"
+STATE_DIR="${TOC_TLS_STATE:-/var/lib/toc-tls-setup}"
+ENABLED_FLAG="${TOC_TLS_ENABLED:-/etc/toc/tls.enabled}"
+LOCK_FILE="${TOC_TLS_LOCK:-/run/toc-tls.lock}"
+TLS_PORT="${TOC_TLS_PORT:-9443}"
+BACKEND_PORT="${TOC_TLS_BACKEND_PORT:-9002}"
+NGINX="${TOC_NGINX:-nginx}"
+SYSTEMCTL="${TOC_SYSTEMCTL:-systemctl}"
+SS_BIN="${TOC_SS:-ss}"
+
+INCLUDE_LINE="include ${STREAM_DIR}/*.conf;"
+
+MODE=apply
+DISABLE_DEFAULT=0
+for arg in "$@"; do
+    case "$arg" in
+        --dry-run) MODE=dry ;;
+        --rollback) MODE=rollback ;;
+        --disable-default-site) DISABLE_DEFAULT=1 ;;
+        -h|--help)
+            sed -n '2,18p' "$0" | sed 's/^# \{0,1\}//'
+            exit 0 ;;
+        *)
+            echo "usage: $0 [--dry-run] [--disable-default-site] | --rollback" >&2
+            exit 2 ;;
+    esac
+done
+
+say()  { printf '==> %s\n' "$*"; }
+note() { printf '   %s\n' "$*"; }
+warn() { printf '   WARNING: %s\n' "$*" >&2; }
+die()  { printf '   FAILED: %s\n' "$*" >&2; exit 1; }
+
+run() {
+    if [ "$MODE" = dry ]; then
+        printf '   would run: %s\n' "$*"
+        return 0
+    fi
+    "$@"
+}
+
+if [ "$(id -u)" != 0 ] && [ "${TOC_TLS_SETUP_ANY_USER:-0}" != 1 ]; then
+    die "run as root: sudo sh $0 $*"
+fi
+
+if [ "${TOC_TLS_LOCKED:-0}" != 1 ] && command -v flock >/dev/null 2>&1; then
+    mkdir -p "$(dirname "$LOCK_FILE")" 2>/dev/null || true
+    exec 9>"$LOCK_FILE"
+    flock -n 9 || die "another TLS setup or cert sync is running ($LOCK_FILE)"
+    export TOC_TLS_LOCKED=1
+fi
+
+# ------------------------------------------------------------------ rollback
+if [ "$MODE" = rollback ]; then
+    say "Rolling back nginx TLS stream setup"
+    if [ -f "$STATE_DIR/nginx.conf.before" ]; then
+        cp -p "$STATE_DIR/nginx.conf.before" "$NGINX_CONF"
+        note "restored $NGINX_CONF from $STATE_DIR/nginx.conf.before"
+    elif [ -f "$NGINX_CONF" ] && grep -Fq "$INCLUDE_LINE" "$NGINX_CONF"; then
+        tmp_rb="$NGINX_CONF.toc-rb.$$"
+        grep -Fv "$INCLUDE_LINE" "$NGINX_CONF" > "$tmp_rb"
+        mv -f "$tmp_rb" "$NGINX_CONF"
+        note "removed stream include from $NGINX_CONF"
+    fi
+    rm -f "$STREAM_DIR/toc-tls.conf"
+    if [ -f "$STATE_DIR/default-site.target" ]; then
+        orig_target=$(cat "$STATE_DIR/default-site.target")
+        if [ -n "$orig_target" ] && [ ! -e "$NGINX_DIR/sites-enabled/default" ]; then
+            mkdir -p "$NGINX_DIR/sites-enabled"
+            ln -s "$orig_target" "$NGINX_DIR/sites-enabled/default"
+            note "restored $NGINX_DIR/sites-enabled/default -> $orig_target"
+        fi
+        rm -f "$STATE_DIR/default-site.target"
+    fi
+    "$SYSTEMCTL" disable --now toc-tls-cert-sync.timer toc-tls-check.timer >/dev/null 2>&1 || true
+    rm -f "$ENABLED_FLAG"
+    if "$SYSTEMCTL" is-active --quiet nginx 2>/dev/null; then
+        if "$NGINX" -t >/dev/null 2>&1; then
+            "$SYSTEMCTL" reload nginx >/dev/null 2>&1 || true
+        else
+            "$SYSTEMCTL" stop nginx >/dev/null 2>&1 || true
+        fi
+    fi
+    say "Rollback complete (game port 9000, Caddy, and certificates left untouched)."
+    exit 0
+fi
+
+# ------------------------------------------------------------ preflight checks
+say "Preflight checks"
+
+command -v "$NGINX" >/dev/null 2>&1 || die "nginx is not installed (install nginx and libnginx-mod-stream first)"
+nginx_v=$("$NGINX" -V 2>&1 || true)
+printf '%s' "$nginx_v" | grep -q -- "--with-stream" || die "nginx lacks stream support (install libnginx-mod-stream)"
+printf '%s' "$nginx_v" | grep -q -- "--with-stream_ssl_module" || die "nginx lacks --with-stream_ssl_module"
+[ -f "$NGINX_CONF" ] || die "$NGINX_CONF not found"
+
+for required in toc-tls.conf toc-tls-cert-sync toc-tls-check toc-game-probe \
+                toc-tls-cert-sync.service toc-tls-cert-sync.timer \
+                toc-tls-check.service toc-tls-check.timer; do
+    [ -f "$SRC/$required" ] || die "missing $SRC/$required"
+done
+
+# Check port holders via ss -ltnp: refuse if 9443 held by non-nginx or 9002 by non-merc.
+holders=$("$SS_BIN" -ltnp 2>/dev/null || true)
+tls_holder=$(printf '%s\n' "$holders" | grep -E "[:.]${TLS_PORT}[[:space:]]" || true)
+if [ -n "$tls_holder" ] && ! printf '%s\n' "$tls_holder" | grep -q '"nginx"'; then
+    die "port ${TLS_PORT} is already held by another process: $tls_holder"
+fi
+backend_holder=$(printf '%s\n' "$holders" | grep -E "[:.]${BACKEND_PORT}[[:space:]]" || true)
+if [ -n "$backend_holder" ] && ! printf '%s\n' "$backend_holder" | grep -q '"merc"'; then
+    die "port ${BACKEND_PORT} is already held by another process: $backend_holder"
+fi
+
+# Check nginx -T for any existing stream {} block outside our own toc-tls.conf.
+dump=$("$NGINX" -T 2>/dev/null || true)
+if [ -n "$dump" ]; then
+    conflict=$(python3 -c 'import re, sys
+ours = sys.argv[1]
+cur = ""
+for line in sys.stdin:
+    m = re.match(r"^# configuration file (.+):$", line)
+    if m:
+        cur = m.group(1)
+        continue
+    if re.match(r"^\s*stream\s*\{", line) and cur != ours:
+        print(cur or "(unknown)")
+        sys.exit(0)' "$STREAM_DIR/toc-tls.conf" <<EOF
+$dump
+EOF
+)
+    if [ -n "$conflict" ]; then
+        die "nginx already has a stream {} block in $conflict (only one stream block is allowed)"
+    fi
+fi
+
+# Check stock Ubuntu sites-enabled/default which binds port 80 (held by Caddy).
+default_site="$NGINX_DIR/sites-enabled/default"
+if [ -L "$default_site" ] || [ -f "$default_site" ]; then
+    if [ "$DISABLE_DEFAULT" = 1 ]; then
+        note "will disable stock $default_site (Caddy holds port 80/443)"
+    else
+        warn "$default_site is present and likely listens on port 80 (held by Caddy); pass --disable-default-site to disable it"
+    fi
+fi
+
+if [ "$MODE" = dry ]; then
+    note "would install scripts to $SBIN_DIR and systemd units to $UNIT_DIR"
+    note "would run toc-tls-cert-sync --no-reload into $TLS_DIR"
+    note "would stage $STREAM_DIR/toc-tls.conf and add '$INCLUDE_LINE' to $NGINX_CONF"
+    note "would validate with 'nginx -t', move into place, reload/start nginx, and enable timers"
+    say "dry run: nothing was changed"
+    exit 0
+fi
+
+# ------------------------------------------------------- install tooling/units
+say "Installing scripts and systemd units"
+mkdir -p "$SBIN_DIR" "$UNIT_DIR" "$STATE_DIR" "$STREAM_DIR" "$(dirname "$ENABLED_FLAG")"
+chmod 0700 "$STATE_DIR"
+
+install -m 0755 "$SRC/toc-tls-cert-sync" "$SBIN_DIR/toc-tls-cert-sync"
+install -m 0755 "$SRC/toc-tls-check"     "$SBIN_DIR/toc-tls-check"
+install -m 0755 "$SRC/toc-game-probe"    "$SBIN_DIR/toc-game-probe"
+install -m 0644 "$SRC/toc-tls-cert-sync.service" "$UNIT_DIR/toc-tls-cert-sync.service"
+install -m 0644 "$SRC/toc-tls-cert-sync.timer"   "$UNIT_DIR/toc-tls-cert-sync.timer"
+install -m 0644 "$SRC/toc-tls-check.service"     "$UNIT_DIR/toc-tls-check.service"
+install -m 0644 "$SRC/toc-tls-check.timer"       "$UNIT_DIR/toc-tls-check.timer"
+
+# Sync Caddy's certificate into $TLS_DIR/current/ before nginx -t validates ssl_certificate.
+say "Publishing initial certificate from Caddy"
+TOC_TLS_DIR="$TLS_DIR" "$SBIN_DIR/toc-tls-cert-sync" --no-reload
+
+# Optionally disable stock default site (recording target for --rollback).
+if [ "$DISABLE_DEFAULT" = 1 ] && [ -L "$default_site" ]; then
+    readlink "$default_site" > "$STATE_DIR/default-site.target"
+    rm -f "$default_site"
+    note "disabled $default_site (saved target for --rollback)"
+fi
+
+# ----------------------------------------- stage nginx config, test, then swap
+say "Staging and validating nginx configuration"
+stage_dir=$(mktemp -d "${TMPDIR:-/tmp}/toc-tls-stage.XXXXXX")
+cleanup_stage() { rm -rf "$stage_dir" 2>/dev/null || true; }
+trap cleanup_stage EXIT
+
+# Render toc-tls.conf with configured paths/ports.
+sed -e "s|listen 9443 ssl|listen ${TLS_PORT} ssl|" \
+    -e "s|proxy_pass[[:space:]]*127\.0\.0\.1:9002;|proxy_pass            127.0.0.1:${BACKEND_PORT};|" \
+    -e "s|/etc/nginx/toc-tls/current/|${TLS_DIR}/current/|g" \
+    "$SRC/toc-tls.conf" > "$stage_dir/toc-tls.conf"
+
+# Prepare updated nginx.conf with main-level include (idempotent).
+python3 -c 'import re, sys
+src_path, dst_path, inc_line, test_inc, test_dst = sys.argv[1:6]
+text = open(src_path, encoding="utf-8").read()
+if inc_line in text:
+    final_text = text
+else:
+    lines = text.splitlines(keepends=True)
+    out = []
+    inserted = False
+    for line in lines:
+        out.append(line)
+        if not inserted and re.match(r"^\s*include\s+/etc/nginx/modules-enabled/\*\.conf;\s*$", line):
+            out.append(inc_line + "\n")
+            inserted = True
+    if not inserted:
+        out = []
+        for line in lines:
+            if not inserted and re.match(r"^\s*events\s*\{", line):
+                out.append(inc_line + "\n")
+                inserted = True
+            out.append(line)
+        if not inserted:
+            out.append("\n" + inc_line + "\n")
+    final_text = "".join(out)
+with open(dst_path, "w", encoding="utf-8") as f:
+    f.write(final_text)
+with open(test_dst, "w", encoding="utf-8") as f:
+    f.write(final_text.replace(inc_line, test_inc))' \
+    "$NGINX_CONF" "$stage_dir/nginx.conf.final" "$INCLUDE_LINE" \
+    "include ${stage_dir}/toc-tls.conf;" "$stage_dir/nginx.conf.test"
+
+if ! "$NGINX" -t -c "$stage_dir/nginx.conf.test" >/dev/null 2>&1; then
+    die "staged nginx configuration failed nginx -t; live nginx config untouched"
+fi
+
+# Save original nginx.conf once for rollback, then atomically move files into place.
+if [ ! -f "$STATE_DIR/nginx.conf.before" ]; then
+    cp -p "$NGINX_CONF" "$STATE_DIR/nginx.conf.before"
+fi
+prev_stream=""
+if [ -f "$STREAM_DIR/toc-tls.conf" ]; then
+    cp -p "$STREAM_DIR/toc-tls.conf" "$stage_dir/toc-tls.conf.prev"
+    prev_stream="$stage_dir/toc-tls.conf.prev"
+fi
+cp -p "$NGINX_CONF" "$stage_dir/nginx.conf.prev"
+
+install -m 0644 "$stage_dir/toc-tls.conf" "$STREAM_DIR/toc-tls.conf"
+cp "$stage_dir/nginx.conf.final" "$NGINX_CONF.toc-new.$$"
+chmod 0644 "$NGINX_CONF.toc-new.$$"
+mv -f "$NGINX_CONF.toc-new.$$" "$NGINX_CONF"
+
+if ! "$NGINX" -t >/dev/null 2>&1; then
+    cp -p "$stage_dir/nginx.conf.prev" "$NGINX_CONF"
+    if [ -n "$prev_stream" ]; then
+        cp -p "$prev_stream" "$STREAM_DIR/toc-tls.conf"
+    else
+        rm -f "$STREAM_DIR/toc-tls.conf"
+    fi
+    die "live nginx -t failed after install; restored previous configuration"
+fi
+
+say "Enabling nginx and TLS timers"
+"$SYSTEMCTL" daemon-reload
+"$SYSTEMCTL" enable nginx >/dev/null 2>&1 || true
+if "$SYSTEMCTL" is-active --quiet nginx 2>/dev/null; then
+    "$SYSTEMCTL" reload nginx
+else
+    "$SYSTEMCTL" start nginx
+fi
+"$SYSTEMCTL" enable --now toc-tls-cert-sync.timer toc-tls-check.timer
+: > "$ENABLED_FLAG"
+
+say "TLS stream setup complete (listen ${TLS_PORT} -> 127.0.0.1:${BACKEND_PORT})."
+exit 0
