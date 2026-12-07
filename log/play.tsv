@@ -33645,3 +33645,9 @@
 1796603587	laid	-	0	0	-	1364	herb	35	a sprig of angelica	1832	haven.are	scatter
 1796603633	cmd	Astarte	52	40014	dungeon.are	sleeping	26	0	-	affect		You are affected by: // Spell: 'titanic' modifies experience by 50 for permanent. // Spell: 'titanic' modifies moves by 3664 for permanent.	-	+
 1796603643	cmd	Astarte	52	40014	dungeon.are	sleeping	26	0	-	empower	self	You are filled with divine power -- all buffs applied, and 50% more experience! // Astarte has been permanently empowered.	-	-
+1796603646	cmd	Astarte	52	40014	dungeon.are	sleeping	26	0	-	titanic	self	Your titanic stature fades away. // Titanic removed from Astarte.	-	-
+1796603646	cmd	Astarte	52	40014	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796603647	cmd	Astarte	52	40015	dungeon.are	standing	100	0	-	south		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1796603648	laid	-	0	0	-	1366	herb	41	a sprig of mistletoe	6358	arac.are	scatter
+1796603648	laid	-	0	0	-	1367	herb	50	a head of cabbage	6304	arac.are	scatter
+1796603648	cmd	Astarte	52	40015	dungeon.are	standing	100	0	-	kill	foe	The Captain parries your attack. // Your stab *** DEVASTATES *** the Captain! [-71] // The Captain parries your attack.	-	+
