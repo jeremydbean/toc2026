@@ -43,11 +43,35 @@ AP.defaults = {
   pack_size = 2,            -- this many foes on us at once ...
   pack_flee_hp = 60,        -- ... below this hp %: flee, then rest
   combat_every = 3,
+  cast = true,              -- casters cast: the best known attack spell in a
+                            -- fight, buffs between fights, a cure when hurt
+  buff_above_mana = 50,     -- percent: buffs only with this much mana
+  heal_below_hp = 50,       -- percent: a cure spell in a fight below this
   loot = true,              -- turns AUTOLOOT and AUTOGOLD on (AUTOLIST first)
   stuck_after = 120,        -- seconds with no progress before a re-sweep
   poll_hall = 60,           -- seconds between DUNGEON checks while waiting
   sleep_in_hall = true,
 }
+
+-- Spells the autopilot casts, by the names SPELLS lists. Of the attack
+-- spells known and affordable, the one learned at the highest level goes
+-- (SPELLS' "Level N:" rows). None of these strikes a whole room: chain
+-- lightning and the like would reach the dungeon's friendly NPCs too.
+local ATTACK_SPELLS = {
+  ["magic missile"] = true, ["chill touch"] = true, ["burning hands"] = true,
+  ["shocking grasp"] = true, ["colour spray"] = true, ["lightning bolt"] = true,
+  ["water burst"] = true, ["dust devil"] = true, ["fireball"] = true,
+  ["icicle"] = true, ["acid blast"] = true, ["sunray"] = true, ["vortex"] = true,
+  ["geyser"] = true, ["blizzard"] = true, ["cause light"] = true,
+  ["cause serious"] = true, ["cause critical"] = true, ["flamestrike"] = true,
+  ["harm"] = true, ["spiritual hammer"] = true, ["energy drain"] = true,
+  ["vampiric touch"] = true,
+}
+-- Kept up between fights when Char.Affects shows them gone.
+local BUFF_SPELLS = { "armor", "shield", "stone skin", "giant strength",
+                      "bless", "haste", "sanctuary" }
+-- Best first: one of these on oneself when hurt in a fight.
+local HEAL_SPELLS = { "heal", "cure critical", "cure serious", "cure light" }
 
 local DIRS = { n = true, e = true, s = true, w = true, ne = true, nw = true,
                se = true, sw = true, u = true, d = true }
@@ -84,6 +108,11 @@ function AP:reset_all()
   self.recall_tries = 0
   self.runs = 0
   self.need_rest = false
+  self.spells = {}          -- name -> { level =, mana = } from SPELLS
+  self.spells_until = 0     -- SPELLS' rows are read until then
+  self.affects = nil        -- name -> true from Char.Affects (nil: none seen)
+  self.buff_tried = {}      -- name -> when last cast
+  self.no_mana_until = 0
   self:reset_run()
 end
 
@@ -168,6 +197,7 @@ function AP:start(mode)
     -- AUTOLOOT and AUTOGOLD toggle: ask first, and turn on only what is off.
     self:send("autolist")
   end
+  self:read_spells()
   self:send("dungeon")
   self:wait(2)
 end
@@ -191,6 +221,7 @@ function AP:status()
     s[#s + 1] = self.room == self.cfg.hall and "in the hall" or "outside"
   end
   s[#s + 1] = "hp " .. self:hp_pct() .. "%"
+  if self:attack_spell() then s[#s + 1] = "casting " .. self:attack_spell() end
   s[#s + 1] = self.runs .. " run(s) done"
   self.last_said = nil
   self:say(table.concat(s, ", "))
@@ -202,6 +233,11 @@ function AP:gmcp(name, data)
   if type(data) ~= "table" then return end
   if name == "Char.Status" then
     if type(data.class) == "string" then self.class = data.class:lower() end
+  elseif name == "Char.Affects" then
+    self.affects = {}
+    for _, a in ipairs(type(data.affects) == "table" and data.affects or {}) do
+      if type(a) == "table" and a.name then self.affects[tostring(a.name):lower()] = true end
+    end
   elseif name == "Char.Vitals" then
     self.hp = tonumber(data.hp) or self.hp
     self.maxhp = tonumber(data.maxhp) or self.maxhp
@@ -283,6 +319,76 @@ function AP:opener()
   if self.cfg.opener == false then return nil end
   if self.cfg.opener then return self.cfg.opener end
   if self.class == "thief" then return "backstab" end
+  local spell = self:attack_spell()
+  if spell then return "cast '" .. spell .. "'" end
+  return nil
+end
+
+-- ---------------------------------------------------------------- spells
+
+-- SPELLS: each row is the spells learned at a level, with what CAST
+-- charges ("magic missile        13 mana"), or n/a when not reached yet.
+function AP:read_spells()
+  self.spells = {}
+  self.spells_until = self:now() + 4
+  self.spells_level = nil
+  self:send("spells")
+end
+
+function AP:spell_row(text)
+  local lev, rest = string.match(text, "^%s*Level%s+(%d+):(.*)$")
+  if lev then
+    self.spells_level = tonumber(lev)
+  else
+    rest = string.match(text, "^%s*Staff:(.*)$")
+    if rest then self.spells_level = 999
+    elseif string.match(text, "^%s+%a") and self.spells_level then rest = text
+    else return false end
+  end
+  local found = lev ~= nil
+  for name, cost in string.gmatch(rest, "(%a[%a' %-]-)%s+(%d+) mana") do
+    self.spells[name:lower()] = { level = self.spells_level, mana = tonumber(cost) }
+    found = true
+  end
+  return found
+end
+
+function AP:can_cast(name)
+  local s = self.spells[name]
+  return s ~= nil and self.cfg.cast and (self.mana or 0) >= s.mana
+      and self:now() >= self.no_mana_until
+end
+
+-- The strongest attack spell known and affordable now, or nil.
+function AP:attack_spell()
+  local best, best_level
+  for name in pairs(ATTACK_SPELLS) do
+    local s = self.spells[name]
+    if s and self:can_cast(name) and (best == nil or s.level > best_level
+        or (s.level == best_level and name < best)) then
+      best, best_level = name, s.level
+    end
+  end
+  return best
+end
+
+function AP:heal_spell()
+  for _, name in ipairs(HEAL_SPELLS) do
+    if self:can_cast(name) then return name end
+  end
+  return nil
+end
+
+-- A buff that has worn off (Char.Affects) and is not just tried.
+function AP:buff_spell()
+  if not self.affects or self:mana_pct() < self.cfg.buff_above_mana then return nil end
+  local now = self:now()
+  for _, name in ipairs(BUFF_SPELLS) do
+    if not self.affects[name] and self:can_cast(name)
+        and now - (self.buff_tried[name] or -1e9) > 30 then
+      return name
+    end
+  end
   return nil
 end
 
@@ -326,6 +432,11 @@ local function has(text, s) return string.find(text, s, 1, true) ~= nil end
 
 function AP:line(text)
   if type(text) ~= "string" or text == "" then return end
+  if self:now() <= self.spells_until then
+    if self:spell_row(text) then return end
+    if has(text, "[Hit Return to continue]") then self:send("") return end
+  end
+  if has(text, "You raise a level!") then self:read_spells() end
   if has(text, "You have been KILLED!!") then
     self.dead = true
     self.fighting = false
@@ -429,6 +540,18 @@ function AP:line(text)
       self.kill_at = 0
       self.next_at = 0
     end
+  elseif has(text, "You don't have enough mana.") then
+    self.no_mana_until = self:now() + 10
+    self:spell_refused()
+  elseif has(text, "You don't know any spells of that name")
+      or has(text, "best go practice some more") then
+    self:spell_refused()
+  elseif has(text, "You lost your concentration.") then
+    -- Some mana spent and no fight begun: the opener may go again.
+    if self.kill_sent and not self.fighting then
+      self.opened[self.kill_sent] = nil
+      self.kill_at = 0
+    end
   elseif has(text, "In your dreams, or what?") or has(text, "You can't do that while sleeping")
       or has(text, "You are asleep") then
     self.sleeping = true
@@ -439,6 +562,15 @@ function AP:line(text)
   elseif has(text, "You are too exhausted") then
     self.tired = true
     self:move_failed(false)
+  end
+end
+
+-- CAST refused: the opener counts as tried, so KILL FOE goes next.
+function AP:spell_refused()
+  if self.kill_sent and not self.fighting then
+    self.opened[self.kill_sent] = true
+    self.kill_at = 0
+    self.next_at = 0
   end
 end
 
@@ -579,6 +711,12 @@ function AP:decide(now)
       self:send("flee")
       self.need_rest = true
       self:wait(2)
+    elseif self:hp_pct() < self.cfg.heal_below_hp and self:heal_spell() then
+      self:send("cast '" .. self:heal_spell() .. "'")
+      self:wait(self.cfg.combat_every)
+    elseif self:attack_spell() then
+      self:send("cast '" .. self:attack_spell() .. "'")
+      self:wait(self.cfg.combat_every)
     elseif self.cfg.combat_cmd and self.cfg.combat_cmd ~= "" then
       self:send(self.cfg.combat_cmd)
       self:wait(self.cfg.combat_every)
@@ -818,6 +956,16 @@ function AP:decide_dungeon(now)
     return
   end
 
+  -- Buffs worn off, between fights.
+  local buff = self:buff_spell()
+  if buff then
+    self.buff_tried[buff] = now
+    self:say("casting " .. buff .. ".")
+    self:send("cast '" .. buff .. "'")
+    self:wait(2)
+    return
+  end
+
   -- The floor is cleared (DUNGEON's count): straight to the stair, with
   -- no more walking of what is left.
   local last = self.floors and self.floor and self.floor >= self.floors
@@ -907,6 +1055,18 @@ function AP:command(arg)
     self.last_said = nil
     self:say("opener: " .. (self:opener() or "none (KILL FOE)")
              .. (self.cfg.opener == nil and " (by class)" or ""))
+  elseif verb == "cast" then
+    local w = rest:lower()
+    if w == "off" or w == "none" then self.cfg.cast = false
+    elseif w == "on" or w == "" then self.cfg.cast = true end
+    if self.cfg.cast and next(self.spells) == nil then self:read_spells() end
+    self.last_said = nil
+    local n = 0
+    for _ in pairs(self.spells) do n = n + 1 end
+    self:say("spells " .. (self.cfg.cast and "on" or "off") .. " (" .. n .. " known"
+             .. (self:attack_spell() and ("; attacks with " .. self:attack_spell()) or "") .. ")")
+  elseif verb == "spells" then
+    self:read_spells()
   elseif verb == "step" and tonumber(rest) then
     self.cfg.step_delay = tonumber(rest)
     self.last_said = nil
@@ -923,7 +1083,7 @@ function AP:command(arg)
     self:status()
   else
     self.last_said = nil
-    self:say("AP START [HARD], AP STOP, AP STATUS, AP OPENER <command>|NONE, AP COMBAT <command>, AP STEP <seconds>, "
+    self:say("AP START [HARD], AP STOP, AP STATUS, AP OPENER <command>|NONE, AP CAST ON|OFF, AP SPELLS, AP COMBAT <command>, AP STEP <seconds>, "
              .. "AP REST <hp%>, AP FLEE <hp%>")
   end
 end

@@ -9638,6 +9638,7 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
   - AUTOLIST's `autoloot OFF` / `autogold OFF` lines (AUTOLOOT and AUTOGOLD toggle, so it never sends them blind).
   - The backstab refusals in `fight.c`: a thief opens with `backstab foe` (class from `Char.Status`), and falls back to `kill foe` on these.
   - Normal floors have a warding shrine at the entry and Hard/Nightmare don't (`dungeon.c`). The bot sends DUNGEON SHRINE on arrival, before Dungeon.Map says which room is the entry.
+  - Casting reads SPELLS (`do_spells` in `skills.c`: `Level %2d:` rows of `%-18s  %3d mana  `, `n/a` when not reached), the `Char.Affects` names, and CAST's refusals in `magic.c` ("You don't have enough mana.", "You don't know any spells of that name", "You lost your concentration."). Its spell lists name spells as `const.c` does; it avoids room-wide spells, which would hit the dungeon's friendly NPCs.
 - `tests/test_mudlet_autopilot.py` runs `tests/autopilot_spec.lua` and `build.py --check` every time. With `TOC_AUTOPILOT_LIVE=1` it plays a synthetic mortal in a disposable world: floor 1 and down by default, `TOC_AUTOPILOT_FLOORS=99` for a whole run. It's slow, so it's off in CI.
 
 

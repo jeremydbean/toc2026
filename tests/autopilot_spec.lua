@@ -401,6 +401,110 @@ test("two foes at once below 60% hp: flees, then rests", function()
   eq(b.ap.need_rest, false)
 end)
 
+-- SPELLS' rows as skills.c writes them: "%-18s  %3d mana  ", two a row.
+local function spell_rows(b, rows)
+  for _, r in ipairs(rows) do
+    local line = r.level and string.format("Level %2d: ", r.level) or "          "
+    for _, sp in ipairs(r) do
+      line = line .. string.format("%-18s  ", sp[1])
+          .. (sp[2] and string.format("%3d mana  ", sp[2]) or "n/a      ")
+    end
+    b.ap:line(line)
+  end
+end
+
+local function mage()
+  local b = bot()
+  b.ap:command("start")
+  yes(has(b.take(), "spells"), "AP START reads SPELLS")
+  b.ap:gmcp("Char.Status", { name = "Zmage", class = "mage" })
+  spell_rows(b, {
+    { level = 1, { "magic missile", 15 }, { "ventriloquate", 15 } },
+    { level = 2, { "cure light", 10 } },
+    { level = 3, { "armor", 10 } },
+    { level = 7, { "burning hands", 20 } },
+    { { "chill touch", 14 } },                  -- a second row of level 7
+    { level = 20, { "shield", nil } },          -- not reached: n/a
+  })
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mana = 100, maxmana = 100 })
+  b.ap:gmcp("Dungeon.Map", { run = 7, floor = 1, floors = 4, rooms = {} })
+  b.ap.shrine_done = true
+  b.room(40001, {})
+  return b
+end
+
+test("SPELLS rows: names, costs and levels, n/a skipped, other text left alone", function()
+  local b = mage()
+  eq(b.ap.spells["magic missile"].mana, 15, "cost")
+  eq(b.ap.spells["chill touch"].level, 7, "a second row keeps its level")
+  eq(b.ap.spells["shield"], nil, "n/a is not castable")
+  eq(b.ap.spells["ventriloquate"].level, 1)
+  local b2 = bot()
+  b2.ap:command("start")
+  b2.ap:line("You are hungry.")
+  yes(b2.ap.hungry, "a line during SPELLS still reaches the rest")
+end)
+
+test("a mage opens with its best spell, casts in the fight, and melees when dry", function()
+  local b = mage()
+  b.ap:gmcp("Char.Affects", { affects = { { name = "armor" } } })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a ghoul", npc = true } } })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "cast 'burning hands' foe", "the highest level affordable")
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.ap:gmcp("Char.Vitals", { hp = 90, maxhp = 100, mana = 16, maxmana = 100 })
+  b.tick(3)
+  eq(b.take()[1], "cast 'chill touch'", "a cheaper one when short")
+  b.ap:gmcp("Char.Vitals", { hp = 40, maxhp = 100, mana = 16, maxmana = 100 })
+  b.tick(3)
+  eq(b.take()[1], "cast 'cure light'", "a cure when hurt")
+  b.ap:gmcp("Char.Vitals", { hp = 90, maxhp = 100, mana = 5, maxmana = 100 })
+  b.tick(3)
+  eq(#b.take(), 0, "out of mana: plain attacks")
+  b.ap:gmcp("Char.Target", { fighting = false })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a wight", npc = true } } })
+  b.take()
+  b.tick(3)
+  eq(b.take()[1], "kill foe", "no opener without mana")
+end)
+
+test("a refused cast falls back to KILL FOE; AP CAST OFF stops casting", function()
+  local b = mage()
+  b.ap:gmcp("Char.Affects", { affects = { { name = "armor" } } })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a ghoul", npc = true } } })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "cast 'burning hands' foe")
+  b.ap:line("You don't have enough mana.")
+  b.tick(0.25)
+  eq(b.take()[1], "kill foe", "refused: plain attack")
+  b.clock = b.clock + 20
+  b.ap:command("cast off")
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a wight", npc = true } } })
+  b.take()
+  b.tick(5)
+  eq(b.take()[1], "kill foe", "AP CAST OFF")
+end)
+
+test("between fights a mage puts a worn-off buff back up, once", function()
+  local b = mage()
+  b.room(40001, { e = 40002 })
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.ap:gmcp("Char.Affects", { affects = {} })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "cast 'armor'", "armor gone: cast it")
+  b.tick(3)
+  yes(not has(b.take(), "cast 'armor'"), "not again straight away")
+  b.ap:gmcp("Char.Affects", { affects = { { name = "armor" } } })
+  b.clock = b.clock + 60
+  b.tick(3)
+  yes(not has(b.take(), "cast 'armor'"), "not while it holds")
+  b.ap:line("You raise a level!!  Your gain is: 10/110 hp")
+  yes(has(b.take(), "spells"), "a new level reads SPELLS again")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

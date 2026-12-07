@@ -8,6 +8,9 @@ The owner's request (Dec 6, 2026) was a way to watch a real dungeon playthrough 
    - takes the warding shrine first, before moving (Normal only: Hard floors have none);
    - walks every room, breadth-first;
    - kills everything that answers to FOE, opening with a backstab for a thief;
+   - casts for a caster (a mage, a cleric): it reads SPELLS, opens and fights with the
+     strongest attack spell it can pay for, casts a cure below half hp, puts armor,
+     shield and other buffs back up between fights, and melees when out of mana;
    - flees and rests when two or more foes are on it below 60% hp;
    - rests in the floor's Healing Room, and eats and drinks there;
    - wears any dungeon piece the game calls an "Upgrade:";
@@ -30,6 +33,7 @@ Or use Package Manager, then Install. Mudlet keeps its own copy. To update it, u
 | `ap start` / `ap start hard` | Run Normal or Hard dungeons |
 | `ap stop` | Stop at once |
 | `ap status` | Where it is: floor, rooms walked, hp, runs done |
+| `ap cast off` | Stop casting (`ap cast on` turns it back on); `ap spells` re-reads SPELLS after practising |
 | `ap opener bs` | Open each fight with `bs foe` instead of `kill foe`; falls back to `kill foe` if refused. Thieves get `backstab` without asking; `ap opener none` turns it off, `ap opener` alone goes back to the class default |
 | `ap combat bash` | Send a skill every 3 seconds in fights (`ap combat` alone clears it) |
 | `ap step 0.5` | Seconds between moves (default 1) |
@@ -43,7 +47,7 @@ It writes one `[autopilot]` line at each change (floor, rest, death, run done) a
 
 - `autopilot.lua` is the brain. It is plain Lua with no Mudlet calls.
 - Its inputs:
-  - GMCP: `Room.Info` (exits, doors), `Room.Chars`, `Char.Status` (class), `Char.Vitals`, `Char.Target`, and `Dungeon.Map`/`Room`/`End` (room kinds: entry, healing, stairs).
+  - GMCP: `Room.Info` (exits, doors), `Room.Chars`, `Char.Status` (class), `Char.Affects` (buffs up), `Char.Vitals`, `Char.Target`, and `Dungeon.Map`/`Room`/`End` (room kinds: entry, healing, stairs).
   - Text cues: DUNGEON's status lines, the death line, and movement failures.
 - `mudlet_glue.lua` wires it to Mudlet's events, a line trigger, a 0.25 s timer and the `ap` alias.
 - `gen_paths.py` writes `hall_paths.lua`: each room's first step toward the hall, from the area files (seasonal copies and keyed doors left out). Rerun it when the area around Dresden changes.

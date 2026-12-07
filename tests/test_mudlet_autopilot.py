@@ -155,22 +155,42 @@ LIVE_SKIP = skip_reason() or (None if LIVE else "TOC_AUTOPILOT_LIVE=1 runs the l
 @unittest.skipIf(LUA is None or LIVE_SKIP is not None, LIVE_SKIP or "no lua")
 class LiveRunTests(unittest.TestCase):
     def test_a_run_on_its_own(self) -> None:
+        self.run_pilot({}, [], "kill foe")
+
+    def test_a_mage_casts(self) -> None:
+        # Cla 0 is the mage (const.c class_table); the spells a mage of 15
+        # would have learned, since the character was made a warrior.
+        spells = ["magic missile", "chill touch", "burning hands",
+                  "shocking grasp", "armor", "cure light"]
+        self.run_pilot({"Cla": 0}, spells, "cast 'shocking grasp' foe")
+
+    def run_pilot(self, extra: dict, spells: list, expect: str) -> None:
         floors = int(os.environ.get("TOC_AUTOPILOT_FLOORS", "1"))
         limit = float(os.environ.get("TOC_AUTOPILOT_MINUTES", "20")) * 60
+        mort_fields = {"Levl": 15, "Room": HALL,
+                       "HMV": "3000 3000 500 500 500 500",
+                       "HMVP": "3000 500 500",
+                       # a bare new character only scratches
+                       # dungeon enemies: give it a fighter's reach
+                       "Hit": 40, "Dam": 40,
+                       "Attr": "25 25 25 25 25"}
+        mort_fields.update(extra)
         with LiveMud(extra_env={"TOC_DUNGEON_ANY_ADDRESS": "1"}) as mud:
             for name, fields in (("Zapstaff", {"Levl": 70, "Room": HALL}),
-                                 ("Zapmort", {"Levl": 15, "Room": HALL,
-                                              "HMV": "3000 3000 500 500 500 500",
-                                              "HMVP": "3000 500 500",
-                                              # a bare new character only scratches
-                                              # dungeon enemies: give it a fighter's reach
-                                              "Hit": 40, "Dam": 40,
-                                              "Attr": "25 25 25 25 25"})):
+                                 ("Zapmort", mort_fields)):
                 with mud.connect(timeout=120) as c:
                     create_character(c, name, PW)
                     c.send("quit")
                     self.assertTrue(c.wait_closed())
                 patch_player_file(mud, name, **fields)
+            if spells:
+                path = mud.player_dir / "Zapmort"
+                text = path.read_text(encoding="latin-1")
+                learned = "".join("Sk 90 '%s'\n" % sp for sp in spells)
+                head, sep, tail = text.partition("\nEnd\n")
+                self.assertTrue(sep, "the player section's End")
+                path.write_text(head + "\n" + learned.rstrip("\n") + sep + tail,
+                                encoding="latin-1")
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort:
                 mort.send_raw(bytes([IAC, DO, TELOPT_GMCP]))
                 gmcp_send(mort, "Core.Hello", '{"client":"Mudlet","version":"4.19.1"}')
@@ -197,7 +217,7 @@ class LiveRunTests(unittest.TestCase):
                     sys.stderr.write("\n--- autopilot log ---\n" + "\n".join(pilot.logs) + "\n")
                     self.assertTrue(done, f"did not get past floor {floors}:\n{tail}\n"
                                     + mort.transcript[-3000:])
-                    self.assertIn("kill foe", pilot.sent)
+                    self.assertIn(expect, pilot.sent)
                 finally:
                     pilot.close()
                     keep = os.environ.get("TOC_AUTOPILOT_TRANSCRIPT")
