@@ -34807,3 +34807,30 @@
 1796617974	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	set	skill self detect 60	Your detect evil skill is now 60.	-	-
 1796617975	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	kill	foe	Your pierce scratches a gnome guard. // Your pierce scratches a gnome guard. // Your pierce scratches a gnome guard.	-	-
 1796617978	cmd	Luciano	8	40039	dungeon.are	fighting	91	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796617979	coin	Luciano	8	40039	dungeon.are	+2	loot	autoloot	corpse of a gnome guard	339
+1796617979	coin	Luciano	8	40039	dungeon.are	+4	loot	(violence)	corpse of a gnome guard	343
+1796617981	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (16/16 cleared), 102 min left. // The stair down is in A cart ramp going down, 8 rooms away: head north from here, then go DOWN. // This run: +2.3 levels (cap 5), 7519 experience, 228 quest po	-	+
+1796617981	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (16/16 cleared), 102 min left. // The stair down is in A cart ramp going down, 8 rooms away: head north from here, then go DOWN. // This run: +2.3 levels (cap 5), 7519 experience, 228 quest po	-	+
+1796617982	cmd	Luciano	8	40039	dungeon.are	standing	91	0	-	set	skill self 'detect invis' 60	Your detect invis skill is now 60.	-	-
+1796617982	cmd	Luciano	8	40033	dungeon.are	standing	91	0	-	north		A furnace-warm passage //   Runes of oath and warning are cut deep into the stone above the doors. // Rails for ore carts run along the floor and vanish into the dark.	-	+
+1796617983	cmd	Luciano	8	40032	dungeon.are	standing	91	0	-	east		A forge-lit corridor //   Coal dust lies thick on every ledge, printed with heavy boots.  Slag has // run and set in black glassy puddles across the floor.	-	+
+1796617985	cmd	Luciano	8	40030	dungeon.are	standing	91	0	-	east		The foot of the forge stair //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.  The	-	+
+1796617986	cmd	Luciano	8	40043	dungeon.are	standing	91	0	-	east		A Healing Room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1796617987	cmd	Luciano	8	40041	dungeon.are	standing	91	0	-	north		A furnace-warm passage //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1796617988	cmd	Luciano	8	40037	dungeon.are	standing	91	0	-	north		A furnace-warm passage //   Heat breathes up through grates in the floor from fires far below.  Rails // for ore carts run along the floor and vanish into the dark.	-	+
+1796617990	cmd	Luciano	8	40046	dungeon.are	standing	91	0	-	north		A furnace-warm passage //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1796617991	cmd	Luciano	8	40049	dungeon.are	standing	91	0	-	north		A cart ramp going down //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.  A steep cart ramp	-	+
+1796617992	cmd	Luciano	8	40060	dungeon.are	standing	91	0	-	down		Found for you: Fine gauntlets. // Not an upgrade: -3% damage per round over Grim gauntlets of the Oak. // Found for you: Champion's boots of Elestair.	-	+
+1796617993	cmd	Luciano	8	40061	dungeon.are	standing	91	0	-	east		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1796617995	cmd	Luciano	8	40061	dungeon.are	standing	91	0	-	cast	'burning hands' foe	Your burning hands scratches a champion tiny elemental.	-	-
+1796617998	cmd	Luciano	8	40061	dungeon.are	fighting	90	0	fight	cast	'burning hands'	Your burning hands hits a champion tiny elemental.	-	-
+1796618000	skill	Luciano	8	40061	dungeon.are	burning hands	73	74	success	cast
+1796618000	cmd	Luciano	8	40061	dungeon.are	fighting	90	0	fight	cast	'burning hands'	Your burning hands hits a champion tiny elemental. // You have become better at burning hands!	-	-
+1796618003	cmd	Luciano	8	40061	dungeon.are	fighting	90	0	fight	cast	'burning hands'	Your burning hands misses a champion tiny elemental.	-	-
+1796618006	cmd	Luciano	8	40061	dungeon.are	fighting	89	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796618009	cmd	Luciano	8	40061	dungeon.are	fighting	89	0	fight	cast	'burning hands'	Your burning hands scratches a champion tiny elemental.	-	-
+1796618011	cmd	Luciano	8	40061	dungeon.are	fighting	89	0	fight	cast	'burning hands'	Your burning hands hits a champion tiny elemental.	-	-
+1796618013	laid	-	0	0	-	993	herb	51	a piece of kelp	4336	dresden.are	scatter
+1796618013	laid	-	0	0	-	994	component	81	a vial of squid ink	14018	whouse.are	scatter
+1796618014	cmd	Luciano	8	40061	dungeon.are	fighting	89	0	fight	cast	'burning hands'	Your burning hands grazes a champion tiny elemental.	-	-
+1796618017	cmd	Luciano	8	40061	dungeon.are	fighting	88	0	fight	cast	'burning hands'	Your burning hands grazes a champion tiny elemental.	-	-
