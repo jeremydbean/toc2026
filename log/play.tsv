@@ -36004,3 +36004,7 @@
 1796670014	cmd	Mudtestvadi	1	3758	school.are	standing	100	0	-	look		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
 1796670017	cmd	Mudtestvadi	1	3758	school.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
 1796670021	cmd	Mudtestvadi	1	3758	school.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796670030	cmd	Mudtestvadi	1	3757	school.are	standing	100	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796670034	cmd	Mudtestvadi	1	3758	school.are	standing	100	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1796670037	state	Mudtestvadi	1	3758	school.are	lvl=1 hp=20/20 mana=100/100 mv=96/100 align=750 exp=0 coin=0 bank=0 qp=0 prac=5 train=3 stash=0/50 remorts=0
+1796670037	cmd	Mudtestvadi	1	3758	school.are	standing	100	0	-	score		| Name:     Mudtestvadi | Level:          1 | Class:     Warrior | // | Played:       0 hours | Sex:      Sexless | Guild:        None | // | Age:         17 years | Race:       Human | Castle:       None |	-	+
