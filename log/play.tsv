@@ -34719,3 +34719,24 @@
 1796617822	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	You lost your concentration.	-	-
 1796617825	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	who		[ 7 Elf     M/M   ] Luciano the Seer // Players found: 1	-	-
 1796617825	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands mauls Gearwright Pim.	-	-
+1796617828	cmd	Luciano	7	40032	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands grazes Gearwright Pim.	-	-
+1796617830	cmd	Luciano	7	40032	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands hits Gearwright Pim.	-	-
+1796617833	cmd	Luciano	7	40032	dungeon.are	fighting	96	0	fight	affect		You are affected by: // Spell: 'armor'. // Spell: 'sanctuary'.	-	+
+1796617833	skill	Luciano	7	40032	dungeon.are	burning hands	71	72	success	cast
+1796617833	cmd	Luciano	7	40032	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands hits Gearwright Pim. // You have become better at burning hands!	-	-
+1796617836	got	Luciano	7	40032	dungeon.are	39823	a Fine jerkin	armor	7	714	autoloot	corpse of Gearwright Pim
+1796617836	coin	Luciano	7	40032	dungeon.are	+1	loot	autoloot	corpse of Gearwright Pim	249
+1796617836	coin	Luciano	7	40032	dungeon.are	+12	loot	cast	corpse of Gearwright Pim	261
+1796617836	cmd	Luciano	7	40032	dungeon.are	fighting	96	1	fight	cast	'burning hands'	Your burning hands mauls Gearwright Pim. // Gearwright Pim is DEAD!! // You receive 289 experience points.	-	+
+1796617839	cmd	Luciano	7	40032	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands grazes the chief gnome.	-	-
+1796617842	cmd	Luciano	7	40032	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands scratches the chief gnome.	-	-
+1796617845	cmd	Luciano	7	40032	dungeon.are	fighting	95	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796617848	coin	Luciano	7	40032	dungeon.are	+2	loot	autoloot	corpse of the chief gnome	263
+1796617848	coin	Luciano	7	40032	dungeon.are	+12	loot	cast	corpse of the chief gnome	275
+1796617848	cmd	Luciano	7	40032	dungeon.are	fighting	94	1	fight	cast	'burning hands'	Your burning hands decimates the chief gnome! // The chief gnome is DEAD!! // You receive 161 experience points.	-	+
+1796617851	cmd	Luciano	7	40032	dungeon.are	standing	94	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (10/16 cleared), 104 min left. // The stair down is in A cart ramp going down, 6 rooms away: head north from here, then go DOWN. // This run: +2.0 levels (cap 5), 6362 experience, 116 quest po	-	+
+1796617852	cmd	Luciano	7	40032	dungeon.are	standing	94	0	-	sleep		You go to sleep.	-	-
+1796617852	cmd	Luciano	7	40032	dungeon.are	sleeping	94	0	-	inventory		You are carrying: //      a Fine jerkin //      a flawed topaz	-	+
+1796617857	cmd	Luciano	7	40032	dungeon.are	sleeping	94	0	-	wake		You wake and stand up.	-	-
+1796617857	cmd	Luciano	7	40032	dungeon.are	standing	94	0	-	compare	jerk	A) a Fine jerkin -- Common, item level 7 // B) a Frayed hauberk -- Junk, item level 5 (worn) //                        A            B	-	+
+1796617858	cmd	Luciano	7	40032	dungeon.are	standing	94	0	-	sleep		You go to sleep.	-	-
