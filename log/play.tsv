@@ -34379,3 +34379,17 @@
 1796616828	cmd	Luciano	5	4207	dresden.are	standing	57	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1796616834	cmd	Luciano	5	4207	dresden.are	standing	57	0	-	empower	self	You are filled with divine power -- all buffs applied, and 50% more experience! // Luciano has been permanently empowered.	-	-
 1796616835	cmd	Luciano	5	4207	dresden.are	standing	57	0	-	affect		You are affected by: // Spell: 'empower'. // Spell: 'empower'.	-	+
+1796616847	cmd	Luciano	5	4207	dresden.are	standing	57	0	-	titanic	self	Your body surges with titanic power -- HP, mana, and move five times over, and you gain 50% bonus experience! // Luciano made titanic permanently (+188 HP, +832 mana, +496 move, +50% exp).	-	-
+1796616850	cmd	Luciano	5	4207	dresden.are	standing	100	0	-	empower	self	The divine empowerment fades away. // Empowerment removed from Luciano.	-	-
+1796616855	cmd	Luciano	5	2427	dresden.are	standing	100	0	-	run	e	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1796616855	cmd	Luciano	5	2427	dresden.are	resting	100	0	-	wake		You stand up.	-	-
+1796616856	cmd	Luciano	5	2404	dresden.are	standing	100	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796616856	got	Luciano	5	2401	dresden.are	39805	a pamphlet about the dungeons	trash	0	0	north	-
+1796616856	cmd	Luciano	5	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796616857	cmd	Luciano	5	4649	dresden.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796616858	area	Luciano	5	39800	dungeon.are	dresden.are	dungeon.are	30	east
+1796616858	cmd	Luciano	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796616863	cmd	Luciano	5	39800	dungeon.are	standing	100	0	-	dungeon	enter	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1796616868	cmd	Luciano	5	40000	dungeon.are	standing	100	22	-	dungeon	start	Found for you: the Runescribe's robe. // Upgrade: +1% toughness over a sub issue vest. // Found for you: Bonemantle, a mantle.	-	+
+1796616868	cmd	Luciano	5	40000	dungeon.are	standing	100	0	-	wear	robe	You do not have that item.	-	-
+1796616868	cmd	Luciano	5	40000	dungeon.are	standing	100	0	-	wear	mantle	You do not have that item.	-	-
