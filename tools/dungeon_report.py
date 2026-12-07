@@ -72,6 +72,16 @@ HOST_LOG = "/srv/toc/current/log"
 
 # Targets (section 9's list).
 LEVELS_A_RUN = (3.5, 5.0)
+LEVELS_A_RUN_HARD = (4.4, 6.25)    # Hard's own cap, xp.cap.hard (Dec 6, 2026)
+
+
+def levels_band(mode: str) -> tuple:
+    """The levels a run a member should gain: Normal's band, Hard's, or
+    Hard's with a Nightmare tier's most (xp.nightmare cap 1.3) on top."""
+    if mode not in ("hard", "nightmare"):
+        return LEVELS_A_RUN
+    lo, hi = LEVELS_A_RUN_HARD
+    return (lo, round(hi * 1.3, 2)) if mode == "nightmare" else (lo, hi)
 HERO_XP = 9500
 HERO_XP_SLACK = 0.15
 DEATHS_A_RUN = 0.3
@@ -224,7 +234,7 @@ def flags(summary, runs) -> list[str]:
         for m in end_party(r.get("party", "")):
             if m["start"] >= HERO_LEVEL or m["start"] == 50:
                 continue
-            lo, hi = LEVELS_A_RUN
+            lo, hi = levels_band(r.get("mode", "normal"))
             if not lo <= m["levels"] <= hi:
                 out.append(f"run {r['_run']}: member {m['serial']} gained {m['levels']:.2f} "
                            f"levels (target {lo}-{hi})")
@@ -416,8 +426,9 @@ AUTOTUNE_HOLD_WAIT = 300        # seconds a test's TOC_AUTOTUNE_HOLD may pause t
 TUNE_MAX_TOKENS = 40            # dungeon_rules.h DTUNE_MAX_TOKENS
 # The only fields it may move, and the absolute range each stays inside.
 AUTOTUNE_LIMITS = {
-    ("xp.run.levels", "normal"): (3.5, 4.95), ("xp.run.levels", "hard"): (3.5, 4.95),
-    ("xp.run.hero", "normal"): (6500, 11000), ("xp.run.hero", "hard"): (7800, 13200),
+    # Hard pays 1.25x Normal's levels and 1.4x its hero XP (Dec 6, 2026).
+    ("xp.run.levels", "normal"): (3.5, 4.95), ("xp.run.levels", "hard"): (4.4, 6.2),
+    ("xp.run.hero", "normal"): (6500, 11000), ("xp.run.hero", "hard"): (9100, 15400),
     ("role.hp", "trash"): (0.5, 1.2), ("role.hp", "boss"): (4, 8),
     ("role.dmg", "trash"): (0.7, 1.3), ("role.dmg", "mini"): (0.9, 1.7),
     ("role.dmg", "boss"): (1.0, 2.0),
@@ -574,7 +585,7 @@ def autotune_measures(summary, runs, dver: str, over: str, effective: dict,
                 per.append(statistics.mean(gains))
         if per:
             v, target = statistics.mean(per), aim("xp.run.levels", mode, 4.6)
-            lo, hi = LEVELS_A_RUN
+            lo, hi = levels_band(mode)
             out.append({"name": f"levels a run ({mode})", "n": len(per), "value": v,
                         "band": (lo, hi), "factor": target / v if v > 0 else 1 + AUTOTUNE_STEP,
                         "fields": [("xp.run.levels", mode)]})

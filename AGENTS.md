@@ -9625,3 +9625,20 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - `web_notice_login` (`src/changes.c`, called in `comm.c` right after `update_alert_login`) shows a small box pointing at the website's accounts, Armory, Play button, board and Help & Bugs. Every character, new ones included, sees it at its first `WEB_NOTICE_TIMES` (3) logins, then never; the count is `pcdata->web_notice`, saved as `WebNotice` (`save.c`). Nothing to clear, no command.
 - HELP WEBSITE (`area/commands.are`) has the details; HELP ACCOUNT points to it and still opens "There are no accounts here in the game" (`tests/test_help_keywords.py` expects that phrase). After adding a help page run `tools/help_audit.py --write-keywords`.
 - Live test: `tests/test_web_notice.py`.
+
+## Mudlet dungeon autopilot (Dec 6, 2026)
+- `tools/mudlet-autopilot/` is a Mudlet package (`ToCAutopilot.xml`, built by `build.py`) that plays the logged-in character through the random dungeons on its own, so the owner can watch a real run. Start it with `ap start`; `ap` lists the commands. Owner's test mortal: Astarte.
+- `autopilot.lua` is the brain. It is pure Lua 5.1 with no Mudlet calls, fed GMCP (`Room.Info`, `Room.Chars`, `Char.Vitals`, `Char.Target`, `Dungeon.*`) and text cues. `mudlet_glue.lua` wires it to Mudlet; `harness.lua` drives it over pipes.
+- It leans on game behaviour; if any of this changes, update `autopilot.lua` and its spec:
+  - Every dungeon enemy answers to FOE.
+  - DUNGEON's status lines (cooldown minutes, "The boss is slain", "You are out of it").
+  - After a death, `Dungeon.End` comes before the KILLED line, and the character lies resting in 4216, so DUNGEON RETURN needs `stand` first.
+  - The "Found for you:" / "Upgrade:" lines.
+- `tests/test_mudlet_autopilot.py` runs `tests/autopilot_spec.lua` and `build.py --check` every time. With `TOC_AUTOPILOT_LIVE=1` it plays a synthetic mortal in a disposable world: floor 1 and down by default, `TOC_AUTOPILOT_FLOORS=99` for a whole run. It's slow, so it's off in CI.
+
+
+## Dungeons: more experience in Hard and Nightmare (Dec 6, 2026)
+
+- Owner: "increase the default xp in the hard and nightmare dungeons on a reasonable amount". `area/dungeon/tuning.dat` (still version 17): `xp.run.levels hard` 4.9 -> 5.75 (1.25x Normal), `xp.run.hero hard` 11400 -> 13300 (1.4x), new rows `xp.cap.hard 6.25` (Hard's own levels-a-run cap; Normal keeps `xp.cap.levels 5`) and `xp.nightmare per 0.03 cap 1.3`. The built-in defaults in `src/dungeon_rules.c` match (tests/test_dungeon_rules.c memcmp), and so does the tuning block in `wiki/dungeon-design.md` (tests/test_dungeon_core.py).
+- `src/dungeon.c`: `dungeon_xp_factor(run)` (1 + per x tier, capped; 1 with no tier) multiplies a kill's offered experience before the 100-XP floor; `dungeon_xp_cap(run)` (Hard or Normal cap x that factor) replaces `tune.cap_levels` in the cap/taper, the rested check, DUNGEON STATUS and the Oracle line. The kill's gap still subtracts Hard's and the tier's creature levels. Quest points stay tier-free (tests/test_dungeon_tiers.py).
+- `tools/dungeon_report.py`: autotune limits for hard are 4.4-6.2 levels and 9100-15400 hero XP; `levels_band(mode)` gives Hard 4.4-6.25 and Nightmare up to 1.3x that.

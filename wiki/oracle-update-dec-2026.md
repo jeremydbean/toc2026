@@ -680,7 +680,8 @@ A Nightmare run is a Hard run (five floors, Hard's experience and quest
 points) with more on top, each tier: its creatures have 15% more hit points
 (at most 150% more), deal 8% more damage (at most 100% more) and stand one
 level higher (at most six), beside the party and gear scaling every run has.
-Its timer is 130 minutes at tier 1, three fewer each tier after, never under
+It also pays 3% more experience than Hard each tier (30% more at tier 10),
+and its cap on levels a run rises by the same amount. Its timer is 130 minutes at tier 1, three fewer each tier after, never under
 90. If time runs out, or everyone dies or leaves, the run ends and the tier
 opens nothing new.
 
@@ -693,9 +694,8 @@ Each Nightmare tier makes rare finds 12% more likely and epic and legendary
 finds 15% more likely, from every drop (creatures, guardians, vaults and the
 boss), at most twice as likely. Only the odds change: a piece found at tier
 10 is no stronger than the same quality found anywhere else, held under the
-same ceiling. Each tier also pays 25% more Dungeon Marks (MARKS). Experience
-and quest points are Hard mode's at every tier, so a deeper tier gives better
-loot and more Marks, not more experience.
+same ceiling. Each tier also pays 25% more Dungeon Marks (MARKS) and 3% more
+experience; quest points are Hard mode's at every tier.
 
 ## Dungeon leaderboards: DUNGEON TOP
 

@@ -2704,6 +2704,27 @@ static long dungeon_level_cost( CHAR_DATA *ch )
 
 #define DUNGEON_XP_KILL_FLOOR   100.0   /* experience: the least a kill pays */
 
+/* A Nightmare tier's factor on experience: 1 + xp.nightmare per x tier, at
+   most its cap; 1 for no tier (owner, Dec 6, 2026: more experience in Hard
+   and Nightmare). */
+static double dungeon_xp_factor( const DUNGEON_RUN *run )
+{
+    int tier = dungeon_run_tier( run->id );
+    double f;
+
+    if ( tier <= 0 )
+        return 1.0;
+    f = 1.0 + run->tune.nm_xp_per * tier;
+    return f < run->tune.nm_xp_cap ? f : run->tune.nm_xp_cap;
+}
+
+/* The most levels a run pays: Hard's own cap (xp.cap.hard) or Normal's,
+   raised by a Nightmare tier's factor. */
+static double dungeon_xp_cap( const DUNGEON_RUN *run )
+{
+    return ( run->hard ? run->tune.cap_hard : run->tune.cap_levels ) * dungeon_xp_factor( run );
+}
+
 bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
 {
     DUNGEON_RUN *run;
@@ -2744,6 +2765,9 @@ bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
     else
         offered = units * ( ( run->hard ? tu->run_levels_hard : tu->run_levels_normal )
                             / dungeon_units_per_run( run ) ) * gap;
+    /* Nightmare pays more (dungeon_xp_factor), before the floor below
+       (owner, Dec 6, 2026). */
+    offered *= dungeon_xp_factor( run );
     /* Every kill at least DUNGEON_XP_KILL_FLOOR experience (owner, Dec 3,
        2026: "every kill should at least give 100 experience", "100+ seems
        to be something players look for in their leveling"): an ordinary
@@ -2752,11 +2776,12 @@ bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
        with no level gap weight (far beneath you) pay nothing, as before. */
     if ( gap > 0.0 && offered < DUNGEON_XP_KILL_FLOOR / cost )
         offered = DUNGEON_XP_KILL_FLOOR / cost;
-    paid = dxp_after_cap( offered, m->levels, tu->kill_max, tu->cap_levels, tu->cap_taper, &cut );
+    paid = dxp_after_cap( offered, m->levels, tu->kill_max, dungeon_xp_cap( run ), tu->cap_taper,
+                         &cut );
     xp = (int) UMIN( paid * cost + 0.5, (double) INT_MAX / 4 );
     /* Rested experience only well below the taper, so the cap never takes
        it: past that the pool is left alone (section 3). */
-    if ( xp > 0 && m->levels + 2.0 * paid <= tu->cap_levels * tu->cap_taper )
+    if ( xp > 0 && m->levels + 2.0 * paid <= dungeon_xp_cap( run ) * tu->cap_taper )
         rested = rest_xp_bonus( gch, xp );
     if ( cut > 0.0005 )
     {
@@ -4513,7 +4538,7 @@ static void dungeon_status( CHAR_DATA *ch )
             send_to_char( buf, ch );
         }
         snprintf( buf, sizeof(buf), "This run: %+.1f levels (cap %g), %ld experience, %d quest "
-                  "points.\n\r", m->levels, run->tune.cap_levels, m->xp, m->qp );
+                  "points.\n\r", m->levels, dungeon_xp_cap( run ), m->xp, m->qp );
         send_to_char( buf, ch );
         if ( run->complete )
             send_to_char( "The boss is slain: DUNGEON LEAVE goes home.\n\r", ch );
@@ -5880,7 +5905,7 @@ void dungeon_oracle_state( CHAR_DATA *ch, char *out, size_t size )
         {
             /* Tenths as whole numbers: a %f is up to 312 bytes to gcc. */
             int lv = (int) lround( URANGE( 0.0, m->levels, 1000.0 ) * 10.0 );
-            int cap = (int) lround( URANGE( 0.0, run->tune.cap_levels, 1000.0 ) * 10.0 );
+            int cap = (int) lround( URANGE( 0.0, dungeon_xp_cap( run ), 1000.0 ) * 10.0 );
 
             snprintf( part, sizeof(part), "|levels:%d.%d|cap:%d.%d|xp:%ld|qp:%d|complete:%d",
                       lv / 10, lv % 10, cap / 10, cap % 10, m->xp, m->qp,

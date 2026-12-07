@@ -250,6 +250,13 @@ static void test_tuning( const char *path )
            && fabs( tu.cap_levels - 5.0 ) < 1e-9 && tu.qp_per_level == 105
            && tu.qp_daily_full == 1000 && tu.start_cooldown == 20,
            "the design's numbers", "a number differs" );
+    /* Dec 6, 2026: Hard pays 1.25x Normal's levels under its own cap, and a
+       Nightmare tier 3% more, at most 1.3x. */
+    check( fabs( tu.run_levels_hard - 1.25 * tu.run_levels_normal ) < 1e-9
+           && fabs( tu.run_hero_hard - 1.4 * tu.run_hero_normal ) < 1e-9
+           && fabs( tu.cap_hard - 6.25 ) < 1e-9 && tu.cap_hard > tu.cap_levels
+           && fabs( tu.nm_xp_per - 0.03 ) < 1e-9 && fabs( tu.nm_xp_cap - 1.3 ) < 1e-9,
+           "Hard and Nightmare pay more", "a number differs" );
     check( dtune_find( defaults, "aim.power" ) != NULL && dtune_find( defaults, "weights.monk" ) != NULL,
            "wave B's rows are kept", "a row was lost" );
 

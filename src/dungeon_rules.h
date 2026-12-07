@@ -226,6 +226,8 @@ typedef struct dungeon_tuning
     double run_levels_normal, run_levels_hard;
     double run_hero_normal, run_hero_hard;
     double kill_max, cap_levels, cap_taper;
+    double cap_hard;                    /* xp.cap.hard: Hard's levels a run */
+    double nm_xp_per, nm_xp_cap;        /* xp.nightmare: + a tier, the most */
     int    qp_per_level;
     double qp_remort;
     int    qp_floor, qp_boss, qp_daily_full, qp_daily_half;

@@ -113,6 +113,8 @@ Every kill also pays at least **100 XP** (`DUNGEON_XP_KILL_FLOOR`, still under t
 
 Before Dec 3, 2026 the weights were 0.2 / 6 / 10 (ordinary ~41 XP below 50, ~28 hero; guardian 0.53 of a level; boss 0.89) and heroes 7,250 a run (Hard 8,700).
 
+**Hard and Nightmare experience (Dec 6, 2026; owner: "increase the default xp in the hard and nightmare dungeons on a reasonable amount").** Hard paid only 4.9 levels a run against Normal's 4.6 (+6.5%) and 11,400 hero XP against 9,500 (+20%), and its budget sat almost on the shared 5-level cap. Now Hard pays **5.75 levels** a run (1.25× Normal) and **13,300** hero XP (1.4×), under a cap of its own, **xp.cap.hard 6.25** (the taper starts at 5.0; Normal keeps xp.cap.levels 5). A Nightmare tier multiplies a kill's experience by **1 + 0.03 × tier, at most 1.3** (`xp.nightmare per 0.03 cap 1.3`), and that run's cap by the same factor (`dungeon.c` `dungeon_xp_factor`, `dungeon_xp_cap`). The kill's gap still takes Hard's and the tier's creature levels off, so a tier pays more only through this capped factor. `tools/dungeon_report.py`'s autotune limits and levels-a-run band follow (Hard 4.4-6.25; Nightmare's band up to 1.3× that).
+
 - Kills at lower levels are weighted by `xp_compute`'s level-gap table (fight.c:4270-4290) and normalised.
 - Extra enemies from party scaling share the floor's ordinary-enemy XP, so groups cannot multiply it.
 - **The cap is applied smoothly:**
@@ -490,11 +492,13 @@ party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
 hard              levels 3 hp 1.4 qp 1.15
 rescale           per_floor 1
 xp.weight         trash 1 mini 3 boss 8
-xp.run.levels     normal 4.6 hard 4.9
-xp.run.hero       normal 9500 hard 11400
+xp.run.levels     normal 4.6 hard 5.75
+xp.run.hero       normal 9500 hard 13300
 xp.kill.max       1.0
 xp.cap.levels     5
 xp.cap.taper      0.8
+xp.cap.hard       6.25
+xp.nightmare      per 0.03 cap 1.3
 loot.trash        chance 25 junk 32 common 40 magic 24.6 rare 3 epic 0.35 legendary 0.05
 loot.trash.extra  consumable 10 coin 1.0 gem 1.5
 tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15

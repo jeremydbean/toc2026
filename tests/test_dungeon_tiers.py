@@ -149,11 +149,16 @@ class SourceTests(unittest.TestCase):
         cmake = (ROOT / "CMakeLists.txt").read_text()
         for name in ("dungeon_tiers.c", "dungeon_tiers_rules.c", "dungeon_top.c"):
             self.assertIn("src/" + name, cmake)
-        # Rewards never grow with a tier: the experience and quest point
-        # paths have no tier call (a tier is quality, not runaway
-        # experience), but for the kill's gap, which takes the tier's
-        # levels off again so a tier's creatures pay as Hard's do (review,
-        # Dec 4, 2026: they paid up to half again).
+        # Quest points never grow with a tier, and experience grows only by
+        # dungeon_xp_factor (owner, Dec 6, 2026: more experience in Hard and
+        # Nightmare; xp.nightmare per/cap, at most 1.3x): the kill's gap
+        # still takes the tier's levels off again, so a tier's creatures
+        # pay no more through their level (review, Dec 4, 2026: that paid
+        # up to half again, uncapped).
+        award = dungeon[dungeon.index("bool dungeon_award_kill"):]
+        award = award[:award.index("\n}\n")]
+        self.assertIn("offered *= dungeon_xp_factor( run );", award)
+        self.assertIn("dungeon_xp_cap( run )", award)
         for fn in ("bool dungeon_award_kill", "static void dungeon_pay_qp",
                    "static int dungeon_hero_amount", "static void dungeon_floor_clear"):
             body = dungeon[dungeon.index(fn):]
