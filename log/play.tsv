@@ -34762,3 +34762,37 @@
 1796617924	cmd	Luciano	7	40034	dungeon.are	standing	98	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (11/16 cleared), 103 min left. // The stair down is in A cart ramp going down, 5 rooms away: head north from here, then go DOWN. // This run: +2.0 levels (cap 5), 6603 experience, 116 quest po	-	+
 1796617924	cmd	Luciano	7	40038	dungeon.are	standing	98	0	-	north		A hall of cold anvils //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
 1796617925	laid	-	0	0	-	971	component	68	a gorgon's horn	1383	htower.are	scatter
+1796617926	cmd	Luciano	7	40038	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands hits a tiny elemental.	-	-
+1796617928	cmd	Luciano	7	40038	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands injures a tiny elemental.	-	-
+1796617931	cmd	Luciano	7	40038	dungeon.are	fighting	99	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796617934	coin	Luciano	7	40038	dungeon.are	+2	loot	autoloot	corpse of a tiny elemental	291
+1796617934	coin	Luciano	7	40038	dungeon.are	+10	loot	cast	corpse of a tiny elemental	301
+1796617934	cmd	Luciano	7	40038	dungeon.are	fighting	98	1	fight	cast	'burning hands'	Your burning hands decimates a tiny elemental! // A tiny elemental is DEAD!! // You receive 134 experience points.	-	+
+1796617937	cmd	Luciano	7	40038	dungeon.are	standing	98	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (12/16 cleared), 103 min left. // The stair down is in A cart ramp going down, 4 rooms away: head north from here, then go DOWN. // This run: +2.1 levels (cap 5), 6804 experience, 116 quest po	-	+
+1796617937	cmd	Luciano	7	40040	dungeon.are	standing	98	0	-	north		A slag-run corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.  Molten	-	+
+1796617938	cmd	Luciano	7	40040	dungeon.are	standing	98	0	-	cast	'burning hands' foe	Your burning hands scratches a medium elemental.	-	-
+1796617941	cmd	Luciano	7	40040	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands grazes a medium elemental.	-	-
+1796617944	cmd	Luciano	7	40040	dungeon.are	fighting	98	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796617947	cmd	Luciano	7	40040	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands scratches a medium elemental.	-	-
+1796617949	got	Luciano	7	40040	dungeon.are	39831	a Stout sash of Devota	armor	7	1428	autoloot	corpse of a medium elemental
+1796617949	achieved	Luciano	7	40040	dungeon.are	loot-magic	5	35	autoloot
+1796617949	got	Luciano	7	40040	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of a medium elemental
+1796617949	coin	Luciano	7	40040	dungeon.are	+2	loot	autoloot	corpse of a medium elemental	303
+1796617949	coin	Luciano	7	40040	dungeon.are	+12	loot	cast	corpse of a medium elemental	315
+1796617949	cmd	Luciano	7	40040	dungeon.are	fighting	98	2	fight	cast	'burning hands'	Your burning hands devastates a medium elemental! // A medium elemental is DEAD!! // You receive 161 experience points.	-	+
+1796617952	cmd	Luciano	7	40040	dungeon.are	standing	98	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (13/16 cleared), 102 min left. // The stair down is in A cart ramp going down, 3 rooms away: head east from here, then go DOWN. // This run: +2.2 levels (cap 5), 7045 experience, 228 quest poi	-	+
+1796617953	cmd	Luciano	7	40040	dungeon.are	standing	98	0	-	wear	devota	You stop using a Rusted sash. // You wear a Stout sash of Devota about your waist.	-	-
+1796617953	cmd	Luciano	7	40038	dungeon.are	standing	96	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A hall of cold anvils	-	+
+1796617954	cmd	Luciano	7	40034	dungeon.are	standing	95	0	-	south		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1796617956	cmd	Luciano	7	40036	dungeon.are	standing	95	0	-	west		A collapsed smelting room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1796617957	cmd	Luciano	7	40036	dungeon.are	standing	95	0	-	cast	'burning hands' foe	Your burning hands hits a gnome scientist.	-	-
+1796617960	level	Luciano	8	40036	dungeon.are	7	8	M	0	17731	273	cast
+1796617960	got	Luciano	8	40036	dungeon.are	39827	Grim gauntlets of the Oak	armor	8	1632	autoloot	corpse of a gnome scientist
+1796617960	coin	Luciano	8	40036	dungeon.are	+2	loot	autoloot	corpse of a gnome scientist	317
+1796617960	coin	Luciano	8	40036	dungeon.are	+8	loot	cast	corpse of a gnome scientist	325
+1796617960	cmd	Luciano	8	40036	dungeon.are	fighting	95	32	fight	cast	'burning hands'	Your burning hands devastates a gnome scientist! // A gnome scientist is DEAD!! // You receive 108 experience points.	-	+
+1796617963	cmd	Luciano	8	40036	dungeon.are	standing	93	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (14/16 cleared), 102 min left. // The stair down is in A cart ramp going down, 6 rooms away: head east from here, then go DOWN. // This run: +2.2 levels (cap 5), 7207 experience, 228 quest poi	-	+
+1796617963	cmd	Luciano	8	40036	dungeon.are	standing	93	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                14 mana   // Level  4: chill touch          16 mana  	-	+
+1796617963	cmd	Luciano	8	40036	dungeon.are	standing	93	0	-	wear	oak	You wear Grim gauntlets of the Oak on your hands.	-	-
+1796617964	cmd	Luciano	8	40033	dungeon.are	standing	90	0	-	south		A furnace-warm passage //   Runes of oath and warning are cut deep into the stone above the doors. // Rails for ore carts run along the floor and vanish into the dark.	-	+
+1796617965	cmd	Luciano	8	40033	dungeon.are	standing	90	0	-	cast	'burning hands' foe	You lost your concentration. // The chief gnome misses you.	-	-
