@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796616993
+LogO 1796617003
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 292
+Plyd 302
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -35,7 +35,7 @@ Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
 DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 3 2 150 3 -
-HMV  219 235 1040 1040 619 620
+HMV  219 235 1040 1040 620 620
 NewGold 0
 NewPlat 0
 NewCopp 26
@@ -59,7 +59,7 @@ Achv first-kill 1796616918
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796616993
+LastOut  1796617003
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -118,7 +118,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 47 208 124
-Cond 0 44 44
+Cond 0 43 43
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -146,8 +146,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'sanctuary'  29  58   0   0        128          0
-AffD 'haste'  30  58   3   2    2097152          0
+AffD 'sanctuary'  29  57   0   0        128          0
+AffD 'haste'  30  57   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -161,7 +161,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 196 0 0
+Val  0 0 195 0 0
 End
 
 #O

@@ -34425,3 +34425,11 @@
 1796616986	cmd	Luciano	5	40003	dungeon.are	standing	93	0	-	east		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  Bellows // the size of a house sag against the wall, their leather cracked.  Molten	-	+
 1796616987	cmd	Luciano	5	40003	dungeon.are	standing	93	0	-	kill	foe	Your pierce scratches the dwarven worker. // Your pierce scratches the dwarven worker. // Your pierce misses the dwarven worker.	-	-
 1796616993	cmd	Luciano	5	40003	dungeon.are	fighting	93	12	fight	set	char self skill magic 80	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1796617002	laid	-	0	0	-	878	herb	39	a chervil leaf	4652	dresden.are	scatter
+1796617002	laid	-	0	0	-	879	herb	34	an amaranth plant	4339	dresden.are	scatter
+1796617003	cmd	Luciano	5	40003	dungeon.are	fighting	93	13	fight	set	char self skill 'magic missle' 80	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1796617008	coin	Luciano	5	40003	dungeon.are	+2	loot	autoloot	corpse of the dwarven worker	28
+1796617008	coin	Luciano	5	40003	dungeon.are	+4	loot	(violence)	corpse of the dwarven worker	32
+1796617009	cmd	Luciano	5	40003	dungeon.are	standing	92	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 5 (4/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 768 experience, 0 quest points.	-	+
+1796617010	cmd	Luciano	5	40004	dungeon.are	standing	92	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of cold anvils	-	+
+1796617011	cmd	Luciano	5	40004	dungeon.are	standing	91	0	-	kill	foe	Your pierce misses the dwarf. // Your pierce misses the dwarf. // Your pierce scratches the dwarf.	-	-
