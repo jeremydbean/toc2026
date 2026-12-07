@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796684883
+LogO 1796684887
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 3854
+Plyd 3858
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -36,7 +36,7 @@ Room 39800
 Dungeon 20 1796686083 0 0 2027
 DRenown 101 101 0 20794 41 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 83 -
 DMastery forge 1
-HMV  197 197 412 412 166 166
+HMV  190 190 412 412 166 166
 NewGold 34
 NewPlat 0
 NewCopp 70
@@ -79,7 +79,7 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796684883
+LastOut  1796684887
 Rested 1963 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -129,17 +129,17 @@ HeraldPamphlet 1
 Save  -4
 Alig  0
 Hit   2
-Dam   3
-ACs 54 54 54 55
+Dam   2
+ACs 53 53 53 54
 Attr 12 15 13 14 11 9
-AMod 0 0 1 3 0 0
+AMod 0 1 1 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  the Enchanter~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 182 397 166
-Cond 0 100 100
+Cond 0 48 48
 Alias / who~
 Alias ] recall~
 Sk 70 'armor'
@@ -172,9 +172,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'   7   8 -20  17          0          0
-AffD 'sanctuary'  14  40   0   0        128          0
-AffD 'haste'  21  40   3   2    2097152          0
+AffD 'armor'   7   7 -20  17          0          0
+AffD 'sanctuary'  14  39   0   0        128          0
+AffD 'haste'  20  39   3   2    2097152          0
 End
 
 #O
@@ -184,7 +184,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 135 0 0
+Val  0 0 134 0 0
 End
 
 #O
@@ -374,7 +374,7 @@ Name grim gauntlets oak magic~
 ShD  Grim gauntlets of the Oak~
 Desc Grim gauntlets of the Oak lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  8
 Cost 1632
 Cond 100
@@ -643,7 +643,7 @@ Name gauntlets sage magic~
 ShD  gauntlets of the Sage~
 Desc Gauntlets of the Sage lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  11
 Cost 112288
 Cond 100
