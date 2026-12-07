@@ -1347,6 +1347,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     /* Logins that showed the website notice (changes.c). */
     if ( ch->pcdata->web_notice > 0 )
         fprintf( fp, "WebNotice %d\n", ch->pcdata->web_notice );
+    if ( ch->pcdata->web_welcome )
+        fprintf( fp, "WebWelcome 1\n" );
     fprintf( fp, "Fixes %s~\n", ch->pcdata->fixes_done ? ch->pcdata->fixes_done : "" );
     /* The new-abilities launch grant this character has had, and the
        abilities still waiting out a cooldown, by name (abilities.c,
@@ -5534,6 +5536,12 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 		int value = fread_number( fp );
 
 		ch->pcdata->web_notice = (sh_int) URANGE( 0, value, 100 );
+		fMatch = true;
+		break;
+	    }
+	    if ( !str_cmp( word, "WebWelcome" ) )
+	    {
+		ch->pcdata->web_welcome = fread_number( fp ) != 0;
 		fMatch = true;
 		break;
 	    }

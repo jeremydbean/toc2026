@@ -53,9 +53,13 @@ OBJS := $(SRCS:.c=.o)
 DEPS     := $(OBJS:.o=.d)
 TARGET   := merc
 
-.PHONY: all clean hyrule-area hyrule-manifest test-hyrule seasonal-areas
+.PHONY: all clean creation-data hyrule-area hyrule-manifest test-hyrule seasonal-areas
 
 all: $(TARGET)
+
+creation-data: $(TARGET)
+	mkdir -p webadmin/static/data
+	./$(TARGET) --dump-creation-data > webadmin/static/data/creation.json
 
 hyrule-area: data/hyrule_first_quest.json data/hyrule_room_prose.json data/hyrule_mob_prose.json scripts/build_hyrule_area.py
 	$(PYTHON) scripts/build_hyrule_area.py

@@ -1,0 +1,156 @@
+{
+  "races": {
+    "human": {
+      "tagline": "Adaptable pioneers of Dresden and the borderlands",
+      "pitch": "Balanced in every discipline and barred from no calling, humans thrive as frontline knights, arcane scholars, or silent rogues alike. Their breadth makes them the most flexible foundation in the realm.",
+      "traits": [
+        "Every class is open, including Monk and Necromancer",
+        "No elemental or material vulnerabilities",
+        "Balanced attributes with steady growth across all stats"
+      ],
+      "emblem": "human"
+    },
+    "elf": {
+      "tagline": "Keen-eyed weavers of shadow and high sorcery",
+      "pitch": "Swift, sharp-minded, and naturally attuned to the unseen, elves excel where intellect, dexterity, and stealth decide the fight. They see cleanly in the dark and shrug off poison and hostile magic.",
+      "traits": [
+        "Highest starting intellect and strong dexterity",
+        "Natural infravision, sneak, and magic/poison resistance",
+        "Vulnerable to iron; cannot train as Monks"
+      ],
+      "emblem": "elf"
+    },
+    "dwarf": {
+      "tagline": "Stone-hearted veterans forged beneath the peaks",
+      "pitch": "Built to weather punishment that breaks lesser kin, dwarves pair unmatched constitution and raw strength with natural resistance to magic and disease. Few foes stand long against a dwarven charge.",
+      "traits": [
+        "Highest maximum strength (20) and constitution (19)",
+        "Natural infravision, bash, and magic/disease resistance",
+        "Vulnerable to drowning; cannot practice Necromancy"
+      ],
+      "emblem": "dwarf"
+    },
+    "hobbit": {
+      "tagline": "Nimble wanderers blessed with uncanny fortune",
+      "pitch": "Small in stature and deceptively hard to corner, hobbits boast the sharpest reflexes and highest maximum luck in the realm. Their quiet step and sturdy resistance to venom suit clever, agile play.",
+      "traits": [
+        "Highest starting dexterity (16) and maximum luck (20)",
+        "Small frame with natural hide and poison/disease resistance",
+        "Vulnerable to wind; cannot train as Monks or Necromancers"
+      ],
+      "emblem": "hobbit"
+    },
+    "saurian": {
+      "tagline": "Cold-blooded hunters of fang, scale, and flame",
+      "pitch": "Scaled predators who stalk the wilds with fierce strength and fiery resilience. Completely immune to poison and resistant to fire, saurians bring primal endurance to martial and arcane paths alike.",
+      "traits": [
+        "Complete poison immunity and fire resistance",
+        "Strong starting strength (14) and natural infravision",
+        "Vulnerable to cold; cannot train as Monks or Necromancers"
+      ],
+      "emblem": "saurian"
+    }
+  },
+  "classes": {
+    "mage": {
+      "tagline": "Master of elemental devastation and arcane utility",
+      "pitch": "Command fire, frost, lightning, and protective wards to bend every encounter to your will. Fragile in close quarters, a well-played mage controls the battlefield before steel ever lands.",
+      "roles": ["Caster", "Ranged", "Utility"],
+      "difficulty": 3,
+      "difficulty_label": "Moderate",
+      "guild_note": "Choose a guild from level 3 to expand into complementary magic or martial skills."
+    },
+    "cleric": {
+      "tagline": "Beacon of divine healing, wards, and holy wrath",
+      "pitch": "Sustain yourself and allies through the deadliest dungeons with potent heals, blessings, and resurrection. Clerics wear sturdy armor and call down righteous fire when the battle turns.",
+      "roles": ["Healer", "Support", "Durable"],
+      "difficulty": 2,
+      "difficulty_label": "Approachable",
+      "guild_note": "Choose a guild from level 3 to sharpen healing, casting, or frontline endurance."
+    },
+    "thief": {
+      "tagline": "Shadow-born striker of lethal openers and cunning tricks",
+      "pitch": "Slip past sentries unseen, open locked vaults, and open fights with devastating backstabs. Thieves reward positioning, timing, and swift evasive footwork.",
+      "roles": ["Melee", "Stealth", "Burst"],
+      "difficulty": 3,
+      "difficulty_label": "Moderate",
+      "guild_note": "Choose a guild from level 3 to blend stealth with warrior grit or arcane utility."
+    },
+    "warrior": {
+      "tagline": "Unbreakable vanguard of steel, shield, and raw force",
+      "pitch": "With the highest health growth, deepest weapon mastery, and punishing melee strikes, warriors anchor every fight. Straightforward to pick up and formidable at every tier.",
+      "roles": ["Tank", "Melee", "Frontline"],
+      "difficulty": 1,
+      "difficulty_label": "Beginner Friendly",
+      "guild_note": "Choose a guild from level 3 to double down on combat or add supportive spells."
+    },
+    "monk": {
+      "tagline": "Disciplined martial artist of bare hands and inner chi",
+      "pitch": "Forsaking heavy blades for unarmed strikes, nerve blows, and swift evasion, monks channel focus into both offence and resilience. Demands rhythm and careful resource management.",
+      "roles": ["Melee", "Unarmed", "Hybrid"],
+      "difficulty": 4,
+      "difficulty_label": "Technical",
+      "guild_note": "Monks walk their own monastic discipline rather than joining the four classic guilds."
+    },
+    "necromancer": {
+      "tagline": "Architect of bone, curses, and life-draining sorcery",
+      "pitch": "Raise undead servants from fallen foes, strip enemies with dark curses, and siphon vitality to fuel relentless spellcraft. A tactical class with immense late-game presence.",
+      "roles": ["Caster", "Summoner", "Dark Arts"],
+      "difficulty": 5,
+      "difficulty_label": "Challenging",
+      "guild_note": "Necromancers follow their own dark order rather than joining the four classic guilds."
+    }
+  },
+  "alignment_help": "Alignment shapes how divine and dark forces treat you, unlocks alignment-bound gear, and shifts naturally based on the foes you slay. You can also shift it later with DEVOTE at the Temple.",
+  "name_rules": [
+    "2 to 12 ASCII letters only (no numbers, spaces, hyphens, or apostrophes).",
+    "No adjacent capital letters (e.g. 'Alden' is fine, 'ALden' is refused).",
+    "Cannot consist only of 'i' and 'l', and cannot match reserved words or NPC names.",
+    "The game server has the final say when forging your character."
+  ],
+  "options_groups": [
+    {
+      "id": "looting",
+      "title": "Looting & Party Automation",
+      "options": [
+        {"key": "autoloot", "label": "Auto-loot", "type": "bool", "command": "autoloot", "help": "Automatically take items from slain foes' corpses."},
+        {"key": "autogold", "label": "Auto-gold", "type": "bool", "command": "autogold", "help": "Automatically collect coins from slain foes."},
+        {"key": "autosac", "label": "Auto-sacrifice", "type": "bool", "command": "autosac", "help": "Automatically sacrifice empty corpses to the gods for a small reward."},
+        {"key": "autosplit", "label": "Auto-split", "type": "bool", "command": "autosplit", "help": "Automatically split looted coins evenly with your group."},
+        {"key": "autoassist", "label": "Auto-assist", "type": "bool", "command": "autoassist", "help": "Automatically join combat when a groupmate is attacked."},
+        {"key": "autoexit", "label": "Auto-exit", "type": "bool", "command": "autoexit", "help": "Show available room exits automatically when you move or look."}
+      ]
+    },
+    {
+      "id": "protection",
+      "title": "Protection & Safety",
+      "options": [
+        {"key": "nosummon", "label": "No-summon", "type": "bool", "command": "nosummon", "help": "Block other players from magically summoning you."},
+        {"key": "noloot", "label": "Corpse protection (noloot)", "type": "bool", "command": "noloot", "help": "Prevent other players from looting your corpse if you fall."},
+        {"key": "nofollow", "label": "No-follow", "type": "bool", "command": "nofollow", "help": "Prevent other players from following you around the world."},
+        {"key": "wimpy", "label": "Wimpy threshold (HP)", "type": "int", "min": 0, "max": 10, "command": "wimpy <hp>", "help": "Automatically attempt to flee when HP drops below this number (0 = off; max 10 at level 1)."}
+      ]
+    },
+    {
+      "id": "display",
+      "title": "Display & Combat Output",
+      "options": [
+        {"key": "color", "label": "ANSI Colour", "type": "bool", "command": "color on|off", "help": "Display coloured rooms, combat text, and channels."},
+        {"key": "damagenumbers", "label": "Damage numbers", "type": "bool", "command": "damagenumbers", "help": "Show exact numeric damage values alongside combat hit descriptions."},
+        {"key": "combine", "label": "Combine identical items", "type": "bool", "command": "combine", "help": "Group identical items in inventory and room lists (e.g. '(3) a potion')."},
+        {"key": "brief", "label": "Brief room descriptions", "type": "bool", "command": "brief", "help": "Hide long room descriptions when walking; use LOOK to read them."},
+        {"key": "compact", "label": "Compact output", "type": "bool", "command": "compact", "help": "Remove extra blank lines above your prompt for denser output."},
+        {"key": "scroll", "label": "Page length (lines)", "type": "int", "min": 0, "max": 100, "command": "scroll <lines>", "help": "Lines shown before pausing long text (0 disables paging; otherwise 10-100)."}
+      ]
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessibility & Onboarding",
+      "options": [
+        {"key": "screenreader", "label": "Screen-reader mode", "type": "bool", "command": "screenreader", "help": "Strip ASCII borders, decorative rules, and colour codes for clean speech output."},
+        {"key": "combat", "label": "Combat verbosity", "type": "select", "choices": ["full", "brief", "quiet"], "command": "screenreader combat full|brief|quiet", "help": "Control how much combat text prints each round (full, brief, or quiet)."},
+        {"key": "tutorial", "label": "New-player tutorial hints", "type": "bool", "command": "tutorial on|off", "help": "Show contextual tips in Mud School and your early levels."}
+      ]
+    }
+  ]
+}

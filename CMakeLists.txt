@@ -118,6 +118,7 @@ set(SRC_FILES
     src/abilities_round.c
     src/abilities_hero.c
     src/abilities_trick.c
+    src/web_char.c
     src/abilities_mind.c
     src/legacy.c
     src/blackmarket.c

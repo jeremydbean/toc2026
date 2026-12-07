@@ -583,6 +583,67 @@ class AccountStore:
             )
             return self._serialize_user(conn, self._user_row(conn, user_id))
 
+    def verify_user_password(self, user_id: int, password: str) -> bool:
+        """Fresh re-authentication check against the account's website password."""
+        self.ensure_initialized()
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT password_hash, is_blocked FROM users WHERE id = ?",
+                (user_id,),
+            ).fetchone()
+            if row is None or row["is_blocked"]:
+                return False
+            return verify_password(password, row["password_hash"])
+
+    def update_character_fingerprint(self, user_id: int, char_name: str, pass_fp: str) -> Optional[Dict[str, Any]]:
+        """Update the stored password fingerprint for this account's link only.
+
+        Returns the serialized user, or None if the character is no longer
+        linked to this account (e.g. unlinked concurrently).
+        """
+        self.ensure_initialized()
+        now = int(time.time())
+        with self._connect() as conn:
+            cur = conn.execute(
+                "UPDATE linked_characters SET pass_fp = ?, verified_at = ? "
+                "WHERE user_id = ? AND char_name = ? COLLATE NOCASE",
+                (pass_fp, now, user_id, char_name),
+            )
+            if cur.rowcount == 0:
+                return None
+            return self._serialize_user(conn, self._user_row(conn, user_id))
+
+    def count_recent_character_creations(self, user_id: int, window_seconds: int = 86400) -> int:
+        """Count successful website character creations by this account within window_seconds."""
+        self.ensure_initialized()
+        cutoff = int(time.time()) - window_seconds
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT COUNT(*) AS n FROM character_creations "
+                "WHERE user_id = ? AND created_at > ?",
+                (user_id, cutoff),
+            ).fetchone()
+            return int(row["n"]) if row is not None else 0
+
+    def record_character_creation(self, user_id: int, char_name: str) -> None:
+        """Persist one successful website character creation for daily cap enforcement."""
+        self.ensure_initialized()
+        now = int(time.time())
+        with self._connect() as conn:
+            conn.execute(
+                "INSERT INTO character_creations (user_id, char_name, created_at) VALUES (?, ?, ?)",
+                (user_id, char_name, now),
+            )
+
+    def get_serialized_user(self, user_id: int) -> Optional[Dict[str, Any]]:
+        self.ensure_initialized()
+        with self._connect() as conn:
+            try:
+                row = self._user_row(conn, user_id)
+            except AccountError:
+                return None
+            return self._serialize_user(conn, row)
+
     def unlink_character(self, user_id: int, char_name: str) -> Dict[str, Any]:
         self.ensure_initialized()
         with self._connect() as conn:
@@ -775,4 +836,12 @@ CREATE TABLE IF NOT EXISTS ticket_attachments (
     created_at   INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_ticket_attachments_ticket ON ticket_attachments(ticket_id);
+
+CREATE TABLE IF NOT EXISTS character_creations (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    char_name  TEXT NOT NULL,
+    created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_char_creations_user_time ON character_creations(user_id, created_at);
 """

@@ -590,12 +590,14 @@ See also: HEAL, EMPOWER
 0 ACCOUNT ACCOUNTS LOGIN~
 There are no accounts here in the game: each character is its own
 login, its name and its password.  Make as many as you like.  A website
-account at timesofchaos.com is separate, and optional: link your
-characters to it for their Armory and the Play button (HELP WEBSITE).
+account at timesofchaos.com is separate, and optional: create new
+characters, customize your prompt, reset an offline linked character's
+game password, and open their Armory and Play button (HELP WEBSITE).
 
 PASSWORD changes the password of the character you are playing; every
-letter of a new one counts.  A forgotten password cannot be mailed to
-you: ask an immortal, who can reset it.  DELETE removes the character you
+letter of a new one counts.  If a character is linked to your website
+account, you can reset its game password on timesofchaos.com while it is
+offline; otherwise ask an immortal.  DELETE removes the character you
 are playing, for good.
 
 See also: PASSWORD, DELETE, WHO, WEBSITE
@@ -603,23 +605,24 @@ See also: PASSWORD, DELETE, WHO, WEBSITE
 
 0 WEBSITE TIMESOFCHAOS.COM ARMORY~
 The website, timesofchaos.com, has accounts of its own.  Sign up with an
-email address, confirm it, and link your characters with their in-game
-passwords.  Then, for each linked character:
+email address, confirm it, and create a new character with the guided
+wizard (races, classes, skills and options) or link existing characters
+with their in-game passwords.  For each linked character:
 
-  - its Armory: gear, stats, achievements and bestiary, with suggested
-    upgrades and good areas for your level;
-  - a Play button that takes you straight into the game from the
-    browser, with no password to type.
+  - Armory: gear, stats, achievements, bestiary, upgrades and areas;
+  - Play button: enter the game in the browser with no password to type;
+  - Prompt Builder: design a PROMPT with live preview for one or all;
+  - Reset Game Password: reset an offline character's in-game password.
 
-Anyone with an account can post on the message board, and send Help &
+Confirmed accounts can also post on the message board and send Help &
 Bugs reports with screenshots; staff reply by email.
 
 Your characters stay your own: a link needs the character's password,
 and changing that password in game undoes the link until you link it
-again.  A forgotten game password is still reset by an immortal; the
-website resets only the website's own password.
+again (and so does a website password reset).  Unlinked characters still
+need an immortal to reset a forgotten game password.
 
-See also: ACCOUNT, PASSWORD, WEB, MUDLET
+See also: ACCOUNT, PASSWORD, PROMPT, WEB, MUDLET
 ~
 
 62 REPORTS~
@@ -1501,7 +1504,11 @@ staff only.  Anything else prints as typed.
   prompt %C<%hhp %mm %vmv>%c      the default
   prompt <%h/%H hp %m/%M mana>    current and maximum together
 
-See also: COLOR, COMPACT, BRIEF
+You can also design a prompt with live preview and apply it to one or
+all of your linked characters using the Prompt Builder at
+timesofchaos.com (HELP WEBSITE).
+
+See also: COLOR, COMPACT, BRIEF, WEBSITE
 ~
 
 0 QUESTION~
@@ -3917,9 +3924,13 @@ five characters long, and every character counts.
   - At login you are told of failed attempts on your character since you
     were last on.  If they were not yours, change your password.
 
-A forgotten password cannot be mailed to you: an immortal can reset it.
+If a character is linked to your timesofchaos.com account (and the link
+is current), you can reset its in-game password from the website while
+the character is offline by re-entering your website account password.
+Otherwise, a forgotten password cannot be mailed to you: ask an immortal
+to reset it.
 
-See also: ACCOUNT, DELETE
+See also: ACCOUNT, DELETE, WEBSITE
 ~
 
 0 PRACTICE~

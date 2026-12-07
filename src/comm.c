@@ -76,6 +76,7 @@
 #include "dnsasync.h"
 #include "dungeon.h"
 #include "dungeon_autotune.h"
+#include "web_char.h"
 
 #ifndef NI_MAXHOST
 #define NI_MAXHOST 1025
@@ -633,6 +634,9 @@ int main( int argc, char **argv )
        (dungeon_autotune.c). Nothing is booted. */
     if ( argc == 4 && !strcmp( argv[1], "--dungeon-tune-check" ) )
         exit( dungeon_tune_check_files( argv[2], argv[3] ) ? 0 : 1 );
+
+    if ( argc == 2 && !strcmp( argv[1], "--dump-creation-data" ) )
+        exit( web_dump_creation_data( stdout ) ? 0 : 1 );
 
     /*
      * Get the port number.
@@ -4229,25 +4233,12 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	{
 	    /* New player */
 	    /* Prevent new characters from taking an NPC's name. */
+	    if ( char_create_name_is_npc( argument ) )
 	    {
-		extern MOB_INDEX_DATA *mob_index_hash[MAX_KEY_HASH];
-		MOB_INDEX_DATA *pMobIndex;
-		int iHash;
-		for ( iHash = 0; iHash < MAX_KEY_HASH; iHash++ )
-		{
-		    for ( pMobIndex = mob_index_hash[iHash];
-			  pMobIndex != NULL;
-			  pMobIndex = pMobIndex->next )
-		    {
-			if ( is_name( argument, pMobIndex->player_name ) )
-			{
-			    write_to_buffer( d, "That name belongs to an NPC, try another.\n\rName: ", 0 );
-			    free_char( d->character );
-			    SET_CHAR_REF( d, character, NULL );
-			    return;
-			}
-		    }
-		}
+		write_to_buffer( d, "That name belongs to an NPC, try another.\n\rName: ", 0 );
+		free_char( d->character );
+		SET_CHAR_REF( d, character, NULL );
+		return;
 	    }
 	    if ( name_held_elsewhere( d, ch->name ) )
 	    {
@@ -4558,30 +4549,7 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	    break;
 	}
 
-        ch->race = (sh_int)race;
-	/* initialize stats */
-	for (i = 0; i < MAX_STATS; i++)
-	    ch->perm_stat[i] = pc_race_table[race].stats[i];
-	/* Luck is no race's: low, and nothing but chance (owner,
-	   2026-12-03). */
-	ch->perm_stat[STAT_LCK] = (sh_int) luck_creation_roll();
-        ch->affected_by |= (int)race_table[race].aff;
-	ch->imm_flags	= ch->imm_flags|race_table[race].imm;
-	ch->res_flags	= ch->res_flags|race_table[race].res;
-	ch->vuln_flags	= ch->vuln_flags|race_table[race].vuln;
-	ch->form	= race_table[race].form;
-	ch->parts	= race_table[race].parts;
-
-	/* add skills */
-	for (i = 0; i < 5; i++)
-	{
-	    if (pc_race_table[race].skills[i] == NULL)
-	 	break;
-	    group_add(ch,pc_race_table[race].skills[i],FALSE);
-	}
-	/* add cost */
-	ch->pcdata->points = pc_race_table[race].points;
-	ch->size = pc_race_table[race].size;
+	char_create_apply_race( ch, race );
 
         write_to_buffer( d, "What is your sex (M/F/N)? ", 0 );
         d->connected = CON_GET_NEW_SEX;
@@ -4591,9 +4559,9 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
     case CON_GET_NEW_SEX:
 	switch ( argument[0] )
 	{
-	case 'm': case 'M': ch->sex = SEX_MALE;    ch->pcdata->true_sex = SEX_MALE;    break;
-	case 'f': case 'F': ch->sex = SEX_FEMALE;  ch->pcdata->true_sex = SEX_FEMALE;  break;
-        case 'n': case 'N': ch->sex = SEX_NEUTRAL; ch->pcdata->true_sex = SEX_NEUTRAL; break;
+	case 'm': case 'M': char_create_apply_sex( ch, SEX_MALE );    break;
+	case 'f': case 'F': char_create_apply_sex( ch, SEX_FEMALE );  break;
+        case 'n': case 'N': char_create_apply_sex( ch, SEX_NEUTRAL ); break;
         default:
             write_to_buffer( d, "That is not a sex.\n\rWhat IS your sex? ", 0 );
             return;
@@ -4677,13 +4645,7 @@ case CON_GET_ALIGNMENT:
 
 	write_to_buffer(d,"\n\r",0);
 
-	group_add(ch,"rom basics",FALSE);
-	group_add(ch,class_table[ch->class].base_group,FALSE);
-	group_add(ch,class_table[ch->class].default_group,FALSE);
-	/* And the rest of what the class is written to give, including the
-	   weapon spread class_table has always described and that only
-	   do_remort ever read. */
-	apply_class_and_guild_skills(ch);
+	char_create_apply_class_skills( ch, ch->class, ch->alignment );
 	do_help(ch,"motd");
 	d->connected = CON_READ_MOTD;
 	break;
@@ -4851,32 +4813,9 @@ case CON_DEFAULT_CHOICE:
 
 	    if ( is_new_character )
 	    {
-	        ch->level   = 1;
-	        ch->exp     = 0;
-	        ch->hit     = ch->max_hit;
-	        ch->mana    = ch->max_mana;
-	        ch->move    = ch->max_move;
-	        ch->train    = 3;
-	        ch->practice = 5;
-                set_class_title( ch, true );
-	        do_outfit(ch,"");
-	        /* On for every character made from now (tutorial.c); after
-	           the outfit, so the starting kit is no "first thing". */
-	        tutorial_new_character( ch );
+	        char_create_finalize_level1( ch );
 	        char_to_room( ch, get_room_index( ROOM_VNUM_SCHOOL ) );
-	        send_to_char("\n\r",ch);
-	        {
-	            int save_lines = ch->lines;
-	            ch->lines = 0; /* bypass pager -- player can't press Enter yet */
-	            do_help(ch,"NEWBIE INFO");
-	            ch->lines = save_lines;
-	        }
-	        /* Mudlet's listing asks that a game's interface be named at
-	           character creation with the way to turn it off (2026-11-07). */
-	        send_to_char( "\n\r{0E[Mudlet]{00 Playing in Mudlet? The Times of Chaos interface -- map,\n\r"
-	                      "gauges and chat -- installs itself. Type {0FTOCGUI OFF{00 to hide it and\n\r"
-	                      "{0FTOCGUI ON{00 to bring it back. HELP MUDLET says more.\n\r", ch );
-	        send_to_char("\n\r",ch);
+	        char_create_send_welcome( ch );
 	        save_char_obj( ch );
 	    }
 	    else if ( ch->in_room != NULL )
@@ -4885,6 +4824,12 @@ case CON_DEFAULT_CHOICE:
 	           a prisoner is held in it by char_to_room (jail.c). */
 	        jail_login_place( ch );
 	        char_to_room( ch, ch->in_room );
+	        if ( !IS_NPC(ch) && ch->pcdata != NULL && ch->pcdata->web_welcome )
+	        {
+	            ch->pcdata->web_welcome = false;
+	            char_create_send_welcome( ch );
+	            save_char_obj( ch );
+	        }
 	    }
 	    else if ( IS_IMMORTAL(ch) )
 	    {
@@ -5950,7 +5895,7 @@ bool web_command_refuses( const CHAR_DATA *ch, DO_FUN *fun )
         || fun == do_remort;
 }
 
-static bool web_result_id_ok( const char *id )
+bool web_result_id_ok( const char *id )
 {
     size_t i, n;
 
@@ -5965,7 +5910,7 @@ static bool web_result_id_ok( const char *id )
     return TRUE;
 }
 
-static void web_result_write( const char *id, const char *text )
+void web_result_write( const char *id, const char *text )
 {
     char path[256], tmp[272];
     FILE *fp;
@@ -5981,6 +5926,28 @@ static void web_result_write( const char *id, const char *text )
     fputs( text != NULL ? text : "", fp );
     if ( fclose( fp ) != 0 || rename( tmp, path ) != 0 )
         unlink( tmp );
+}
+
+bool web_name_held_elsewhere( const char *name )
+{
+    return name_held_elsewhere( NULL, name );
+}
+
+bool web_host_banned_newbies( const char *host )
+{
+    DESCRIPTOR_DATA fake;
+
+    if ( host == NULL || host[0] == '\0' )
+        return FALSE;
+    memset( &fake, 0, sizeof(fake) );
+    net_addr_parse( host, &fake.addr );
+    fake.host = str_dup( host );
+    fake.host_resolved = TRUE;
+    {
+        bool banned = check_ban( &fake, BAN_ALL ) || check_ban( &fake, BAN_NEWBIES );
+        free_string( fake.host );
+        return banned;
+    }
 }
 
 /* Is this pointer still a character in the world? */
@@ -6184,6 +6151,58 @@ static void process_web_admin_action(char *line)
                      id, who, why);
             log_string(said);
         }
+    }
+    else if (!strcmp(cmd, "web_create"))
+    {
+        /* web_create|<result id>|<hex payload> */
+        char *id = strtok(NULL, "|");
+        char *hex_payload = strtok(NULL, "|");
+
+        if (id == NULL || hex_payload == NULL || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid web_create id or payload.", 0);
+            return;
+        }
+        web_action_create(id, hex_payload);
+    }
+    else if (!strcmp(cmd, "web_options"))
+    {
+        /* web_options|<result id>|<hex payload> */
+        char *id = strtok(NULL, "|");
+        char *hex_payload = strtok(NULL, "|");
+
+        if (id == NULL || hex_payload == NULL || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid web_options id or payload.", 0);
+            return;
+        }
+        web_action_options(id, hex_payload);
+    }
+    else if (!strcmp(cmd, "web_prompt"))
+    {
+        /* web_prompt|<result id>|<hex payload> */
+        char *id = strtok(NULL, "|");
+        char *hex_payload = strtok(NULL, "|");
+
+        if (id == NULL || hex_payload == NULL || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid web_prompt id or payload.", 0);
+            return;
+        }
+        web_action_prompt(id, hex_payload);
+    }
+    else if (!strcmp(cmd, "web_password"))
+    {
+        /* web_password|<result id>|<hex payload> */
+        char *id = strtok(NULL, "|");
+        char *hex_payload = strtok(NULL, "|");
+
+        if (id == NULL || hex_payload == NULL || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid web_password id or payload.", 0);
+            return;
+        }
+        web_action_password(id, hex_payload);
     }
     else if (!strcmp(cmd, "backup"))
     {
