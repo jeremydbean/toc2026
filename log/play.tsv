@@ -35613,3 +35613,13 @@
 1796620506	item	Luciano	12	40175	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1796620506	cmd	Luciano	12	39800	dungeon.are	standing	82	14	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
 1796620508	cmd	Luciano	12	39800	dungeon.are	standing	82	0	-	inventory		You are carrying: // ( 8) a pale healing draught //      a Battleworn belt	-	+
+1796620514	laid	-	0	0	-	1176	herb	41	a sprig of mistletoe	18015	icekeep.are	scatter
+1796620515	cmd	Luciano	12	39800	dungeon.are	standing	84	0	-	compare	belt	A) a Battleworn belt -- Junk, item level 11 // B) a Stout sash of Devota -- Magic, item level 7 (worn) //                        A            B	-	+
+1796620522	item	Luciano	12	39800	dungeon.are	39831	a Battleworn belt	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796620522	item	Luciano	12	39800	dungeon.are	39823	a Rusted robe	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796620522	item	Luciano	12	39800	dungeon.are	39825	Cracked leggings	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796620522	item	Luciano	12	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796620522	item	Luciano	12	39800	dungeon.are	39831	a Rusted sash	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796620522	item	Luciano	12	39800	dungeon.are	39823	a Frayed hauberk	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796620522	coin	Luciano	12	39800	dungeon.are	+115144	other	salvage	-	118678
+1796620522	cmd	Luciano	12	39800	dungeon.are	standing	84	0	-	salvage	all junk	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 11g 51s 44c.	-	-
