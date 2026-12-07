@@ -36098,3 +36098,21 @@
 1796685574	laid	-	0	0	-	885	herb	36	a belladonna plant	4101	moria.are	scatter
 1796685576	cmd	Luciano	12	40018	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796685577	cmd	Luciano	12	40018	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1796685582	cmd	Luciano	12	40019	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   Pale fungus glows faintly in the seams of the rock.  The floor is slick // with mud and the droppings of bats.	-	+
+1796685583	cmd	Luciano	12	40019	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands grazes the orc. [-7]	-	-
+1796685586	cmd	Luciano	12	40019	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands decimates the orc! [-27]	-	-
+1796685589	cmd	Luciano	12	40019	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands wounds the orc. [-20]	-	-
+1796685591	coin	Luciano	12	40019	dungeon.are	+1	loot	autoloot	corpse of the orc	344174
+1796685591	coin	Luciano	12	40019	dungeon.are	+18	loot	cast	corpse of the orc	344192
+1796685591	cmd	Luciano	12	40019	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands MUTILATES the orc! [-37] // The orc is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1796685594	cmd	Luciano	12	40019	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 12 (6/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 5), 1260 experience, 0 quest points.	-	+
+1796685595	cmd	Luciano	12	40021	dungeon.are	standing	100	0	-	south		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1796685595	cmd	Luciano	12	40022	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1796685596	cmd	Luciano	12	40022	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands scratches the hobgoblin bodyguard. [-4]	-	-
+1796685599	cmd	Luciano	12	40022	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands devastates the hobgoblin bodyguard! [-29]	-	-
+1796685601	coin	Luciano	12	40022	dungeon.are	+1	loot	autoloot	corpse of the hobgoblin bodyguard	344193
+1796685601	coin	Luciano	12	40022	dungeon.are	+16	loot	cast	corpse of the hobgoblin bodyguard	344209
+1796685601	cmd	Luciano	12	40022	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands DISEMBOWELS the hobgoblin bodyguard! [-44] // The hobgoblin bodyguard is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1796685604	cmd	Luciano	12	40022	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 12 (7/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 5), 1460 experience, 0 quest points.	-	+
+1796685605	cmd	Luciano	12	40023	dungeon.are	standing	100	0	-	south		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1796685605	cmd	Luciano	12	40023	dungeon.are	standing	100	0	-	south		The snake lunges into your path before you can get away! // The snake's bite scratches you. [-2]	-	-
