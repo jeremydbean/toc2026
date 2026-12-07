@@ -34649,3 +34649,12 @@
 1796617602	laid	-	0	0	-	946	component	85	a vial of crushed tarrasque scale	1344	htower.are	scatter
 1796617603	cmd	Luciano	6	40049	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches Draxil Keeper of the Deep Stair.	-	-
 1796617606	cmd	Luciano	6	40049	dungeon.are	fighting	64	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617609	cmd	Luciano	6	40049	dungeon.are	fighting	64	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617612	cmd	Luciano	6	40049	dungeon.are	fighting	64	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617615	cmd	Luciano	6	40049	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Draxil Keeper of the Deep Stair turns blue and shivers. // Your chilling touch scratches Draxil Keeper of the Deep Stair.	-	-
+1796617618	skill	Luciano	6	40049	dungeon.are	chill touch	41	42	success	cast
+1796617618	cmd	Luciano	6	40049	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch scratches Draxil Keeper of the Deep Stair. // You have become better at chill touch!	-	-
+1796617620	cmd	Luciano	6	40049	dungeon.are	fighting	63	0	fight	set	skill self chill 80	Your chill touch skill is now 80.	-	-
+1796617621	skill	Luciano	6	40049	dungeon.are	chill touch	80	81	success	cast
+1796617621	cmd	Luciano	6	40049	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Draxil Keeper of the Deep Stair turns blue and shivers. // Your chilling touch hits Draxil Keeper of the Deep Stair. // You have become better at chill touch!	-	-
+1796617624	cmd	Luciano	6	40049	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Draxil Keeper of the Deep Stair turns blue and shivers. // Your chilling touch injures Draxil Keeper of the Deep Stair.	-	-
