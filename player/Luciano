@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796616903
+LogO 1796616947
 Vers 4
 Prom ~
 Race elf~
@@ -24,19 +24,21 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 202
+Plyd 246
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
+SkillDamage 0 2 5
+MeleeRatio 758 2
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 0 2 150 0 -
-HMV  235 235 1040 1040 620 620
+DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 2 2 150 2 -
+HMV  229 235 1040 1040 620 620
 NewGold 0
 NewPlat 0
-NewCopp 0
+NewCopp 14
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -45,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 0
+AchKills 2
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -53,10 +55,11 @@ AchMaps 0
 AchCompass 0
 AchTriforce 0
 Achv level-5 1796616784
+Achv first-kill 1796616918
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796616903
+LastOut  1796616947
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -67,7 +70,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  10500
+Exp  10866
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -99,9 +102,8 @@ Color 18 12
 Pos  8
 Prac 9
 Trai 8
-Tutorial 1 657159
+Tutorial 1 657199
 TutSchool 1
-TutPending 32
 HeraldPamphlet 1
 Save  -1
 Alig  0
@@ -116,7 +118,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 47 208 124
-Cond 0 45 45
+Cond 0 44 44
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -144,8 +146,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'sanctuary'  29  59   0   0        128          0
-AffD 'haste'  30  59   3   2    2097152          0
+AffD 'sanctuary'  29  58   0   0        128          0
+AffD 'haste'  30  58   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -159,7 +161,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 197 0 0
+Val  0 0 196 0 0
 End
 
 #O
@@ -196,6 +198,24 @@ Wear -1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked armband junk~
+ShD  a Cracked armband~
+Desc A Cracked armband lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked armband junk provenance~ a Cracked armband, item level 5.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796616918000.
+~
 End
 
 #END
