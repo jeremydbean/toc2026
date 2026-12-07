@@ -35544,3 +35544,40 @@
 1796620381	cmd	Luciano	11	40172	dungeon.are	standing	100	0	-	north		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.  A faint draught stirs along	-	+
 1796620382	cmd	Luciano	11	40172	dungeon.are	standing	100	0	-	kill	foe	The brown bear dodges your attack. // Your pierce scratches the brown bear. [-3] // Your pierce misses the brown bear. [-0]	-	-
 1796620385	cmd	Luciano	11	40172	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands DISMEMBERS the brown bear! [-46]	-	-
+1796620387	coin	Luciano	11	40172	dungeon.are	+2	loot	autoloot	corpse of the brown bear	3426
+1796620387	coin	Luciano	11	40172	dungeon.are	+16	loot	cast	corpse of the brown bear	3442
+1796620387	cmd	Luciano	11	40172	dungeon.are	fighting	97	1	fight	cast	'burning hands'	Your burning hands maims the brown bear! [-35] // The brown bear is DEAD!! // You receive 100 experience points.	-	+
+1796620390	cmd	Luciano	11	40172	dungeon.are	standing	97	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (12/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 6 rooms away: head south from here, then go DOWN. // This run: +0.7 levels (cap 5), 1563 experience, 0 que	-	+
+1796620391	cmd	Luciano	11	40173	dungeon.are	standing	97	0	-	north		A frozen gallery //   A low wind moans through the passages, bitterly cold.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1796620392	cmd	Luciano	11	40173	dungeon.are	standing	97	0	-	kill	foe	Your pierce misses the cryohydra. [-0] // Your pierce misses the cryohydra. [-0] // Your pierce scratches the cryohydra. [-1]	-	-
+1796620395	got	Luciano	11	40173	dungeon.are	39827	Sturdy gloves	armor	11	56144	autoloot	corpse of the cryohydra
+1796620395	coin	Luciano	11	40173	dungeon.are	+2	loot	autoloot	corpse of the cryohydra	3444
+1796620395	coin	Luciano	11	40173	dungeon.are	+14	loot	cast	corpse of the cryohydra	3458
+1796620395	cmd	Luciano	11	40173	dungeon.are	fighting	97	1	fight	cast	'burning hands'	Your burning hands MASSACRES the cryohydra! [-52] // The cryohydra is DEAD!! // You receive 100 experience points.	-	+
+1796620398	cmd	Luciano	11	40173	dungeon.are	standing	97	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (13/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 7 rooms away: head south from here, then go DOWN. // This run: +0.8 levels (cap 5), 1663 experience, 0 que	-	+
+1796620398	cmd	Luciano	11	40172	dungeon.are	standing	97	0	-	south		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.  A faint draught stirs along	-	+
+1796620399	cmd	Luciano	11	40164	dungeon.are	standing	97	0	-	south		A hall of icicles //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1796620401	cmd	Luciano	11	40163	dungeon.are	standing	97	0	-	west		A wind-scoured passage //   Every sound is muffled, as if the cold swallows it.  Blue light seeps // through the ice from somewhere far above.	-	+
+1796620402	cmd	Luciano	11	40182	dungeon.are	standing	97	0	-	south		A drift-choked corridor //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1796620404	cmd	Luciano	11	40182	dungeon.are	standing	97	0	-	kill	foe	Your pierce scratches the giant. [-1] // Your pierce misses the giant. [-0] // Your pierce scratches the giant. [-1]	-	-
+1796620406	skill	Luciano	11	40182	dungeon.are	burning hands	87	88	mistake	cast
+1796620406	cmd	Luciano	11	40182	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration. // You learn from your mistakes, and your burning hands skill improves.	-	-
+1796620409	cmd	Luciano	11	40182	dungeon.are	fighting	97	0	fight	cast	'burning hands'	Your burning hands devastates the giant! [-30]	-	-
+1796620412	cmd	Luciano	11	40182	dungeon.are	fighting	97	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796620415	cmd	Luciano	11	40182	dungeon.are	fighting	96	0	fight	cast	'burning hands'	Your burning hands hits the giant. [-9]	-	-
+1796620417	got	Luciano	11	40182	dungeon.are	39837	a draught of second wind	potion	11	28072	autoloot	corpse of the giant
+1796620417	coin	Luciano	11	40182	dungeon.are	+2	loot	autoloot	corpse of the giant	3460
+1796620417	coin	Luciano	11	40182	dungeon.are	+16	loot	cast	corpse of the giant	3476
+1796620417	cmd	Luciano	11	40182	dungeon.are	fighting	96	1	fight	cast	'burning hands'	Your burning hands MUTILATES the giant! [-40] // The giant is DEAD!! // You receive 100 experience points.	-	+
+1796620420	cmd	Luciano	11	40182	dungeon.are	standing	96	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (14/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 7 rooms away: head north from here, then go DOWN. // This run: +0.8 levels (cap 5), 1763 experience, 0 que	-	+
+1796620421	cmd	Luciano	11	40183	dungeon.are	standing	96	0	-	south		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796620428	cmd	Luciano	11	40183	dungeon.are	fighting	87	0	fight	cast	'burning hands' foe	Your burning hands grazes the wolf. [-6]	-	-
+1796620430	cmd	Luciano	11	40183	dungeon.are	fighting	87	0	fight	cast	'burning hands'	Your burning hands devastates the wolf! [-30]	-	-
+1796620431	laid	-	0	0	-	1167	herb	46	a juniper berry	2411	dresden.are	scatter
+1796620431	laid	-	0	0	-	1168	component	82	a vial of purple worm stinger poison	2439	dresden.are	scatter
+1796620433	cmd	Luciano	11	40183	dungeon.are	fighting	87	0	fight	cast	'burning hands'	Your burning hands devastates the wolf! [-32]	-	-
+1796620436	got	Luciano	11	40183	dungeon.are	39831	a Battleworn belt	armor	11	56144	autoloot	corpse of the wolf
+1796620436	got	Luciano	11	40183	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of the wolf
+1796620436	coin	Luciano	11	40183	dungeon.are	+2	loot	autoloot	corpse of the wolf	3478
+1796620436	coin	Luciano	11	40183	dungeon.are	+18	loot	cast	corpse of the wolf	3496
+1796620436	cmd	Luciano	11	40183	dungeon.are	fighting	85	1	fight	cast	'burning hands'	Your burning hands MASSACRES the wolf! [-49] // The wolf is DEAD!! // You receive 101 experience points.	-	+
