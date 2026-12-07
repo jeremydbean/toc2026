@@ -35441,3 +35441,22 @@
 1796619639	cmd	Luciano	11	40174	dungeon.are	standing	91	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (5/21 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 604 experience, 0 quest points.	-	+
 1796619639	cmd	Luciano	11	40167	dungeon.are	standing	91	0	-	south		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
 1796619639	cmd	Luciano	11	40177	dungeon.are	standing	91	0	-	south		A tunnel of blue ice //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
+1796619640	cmd	Luciano	11	40177	dungeon.are	standing	91	0	-	cast	'burning hands' foe	Your burning hands hits the brown bear. [-12]	-	-
+1796619643	coin	Luciano	11	40177	dungeon.are	+2	loot	autoloot	corpse of the brown bear	3309
+1796619643	coin	Luciano	11	40177	dungeon.are	+14	loot	cast	corpse of the brown bear	3323
+1796619643	cmd	Luciano	11	40177	dungeon.are	fighting	89	1	fight	cast	'burning hands'	Your burning hands DISEMBOWELS the brown bear! [-44] // The brown bear is DEAD!! // You receive 100 experience points.	-	+
+1796619646	cmd	Luciano	11	40177	dungeon.are	standing	89	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (6/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 704 experience, 0 quest points.	-	+
+1796619646	cmd	Luciano	11	40178	dungeon.are	standing	89	0	-	south		A narrow ice crevasse //   Somewhere ice cracks with a sound like a breaking bone.  A low wind moans // through the passages, bitterly cold.	-	+
+1796619647	cmd	Luciano	11	40178	dungeon.are	standing	89	0	-	south		Alas, you cannot go that way.	-	-
+1796619648	cmd	Luciano	11	40178	dungeon.are	standing	89	0	-	kill	foe	Your pierce scratches the giant. [-3] // Your pierce misses the giant. [-0] // The giant dodges your attack.	-	-
+1796619650	cmd	Luciano	11	40178	dungeon.are	fighting	87	0	fight	cast	'burning hands'	Your burning hands devastates the giant! [-29]	-	-
+1796619653	coin	Luciano	11	40178	dungeon.are	+2	loot	autoloot	corpse of the giant	3325
+1796619653	coin	Luciano	11	40178	dungeon.are	+20	loot	cast	corpse of the giant	3345
+1796619653	cmd	Luciano	11	40178	dungeon.are	fighting	87	1	fight	cast	'burning hands'	Your burning hands MANGLES the giant! [-55] // The giant is DEAD!! // You receive 121 experience points.	-	+
+1796619656	cmd	Luciano	11	40178	dungeon.are	standing	87	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (7/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 5), 825 experience, 0 quest points.	-	+
+1796619656	cmd	Luciano	11	40177	dungeon.are	standing	87	0	-	north		A tunnel of blue ice //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
+1796619657	cmd	Luciano	11	40167	dungeon.are	standing	87	0	-	north		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1796619658	cmd	Luciano	11	40166	dungeon.are	standing	87	0	-	west		A frozen gallery //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1796619659	cmd	Luciano	11	40169	dungeon.are	standing	87	0	-	north		A wind-scoured passage //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
+1796619661	cmd	Luciano	11	40169	dungeon.are	standing	87	0	-	cast	'burning hands' foe	Your burning hands maims the cryohydra! [-33]	-	-
+1796619664	cmd	Luciano	11	40169	dungeon.are	fighting	87	0	fight	cast	'burning hands'	You lost your concentration.	-	-
