@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796602417
+LogO 1796602460
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 691013
+Plyd 691056
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -60,7 +60,7 @@ Room 39800
 Dungeon 15 1796603307 20793 300 6799
 DRenown 109 109 0 20794 0 20793 2 0 0 20794 2971 0 3 4 0 4 1 0 8 1 0 1 20 0 -
 DMastery cave 1
-HMV  9756 10035 2710 2710 4580 4580
+HMV  9673 10035 2710 2710 4580 4580
 NewGold 89
 NewPlat 1690
 NewCopp 165
@@ -131,7 +131,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796602417
+LastOut  1796602460
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796591636
@@ -146,8 +146,7 @@ QuestPnts 490
 QuestStrk 2
 Exp  138428
 Act  132312
-AfBy 3678848
-AfBy2 4104
+AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -181,12 +180,12 @@ Tutorial 0 32776
 HeraldPamphlet 1
 Save  -10
 Alig  -950
-Hit   52
-Dam   37
-ACs -199 -198 -209 -166
+Hit   32
+Dam   17
+ACs -99 -98 -109 -66
 Wimp  150
 Attr 20 16 18 18 19 10
-AMod 17 18 14 18 14 0
+AMod 2 3 -1 3 -1 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -257,23 +256,6 @@ AffD 'titanic'  70  -1  50  16          0          0
 AffD 'titanic'  70  -1 3664  14          0          0
 AffD 'titanic'  70  -1 2168  12          0          0
 AffD 'titanic'  70  -1 8028  13          0          0
-AffD 'empower'  70  -1  50  16          0          0
-AffD 'empower'  70  -1 -100  17          0          0
-AffD 'empower'  70  -1  20  19          0          0
-AffD 'empower'  70  -1  20  18          0          0
-AffD 'empower'  70  -1  15   5          0          0
-AffD 'empower'  70  -1  11   2          0          0
-AffD 'empower'  70  -1  15   4          0          0
-AffD 'empower'  70  -1  15   3          0          0
-AffD 'giant strength'  70  -1  15   1          0          0
-AffD 'divine protection'  70  -1   0   0          0       4096
-AffD 'fire shield'  70  -1   0   0          0          8
-AffD 'protection evil'  70  -1   0   0       8192          0
-AffD 'pass door'  70  -1   0   0    1048576          0
-AffD 'fly'  70  -1   0   0     524288          0
-AffD 'haste'  70  -1   4   2    2097152          0
-AffD 'sanctuary'  70  -1   0   0        128          0
-AffD 'empower'  70  -1   0   0          0          0
 End
 
 #O
