@@ -15,10 +15,12 @@ immortal an account links: no admin flag and no token box.
 | Board and tickets (same database) | `webadmin/portal_store.py` |
 | Armory, play tickets, board and ticket routes | `webadmin/portal_api.py` |
 | Armory sheet builder | `webadmin/armory.py` |
+| Character creation, options, prompt & game password routes | `webadmin/char_api.py` |
+| Compiled creation tables & separate flavour | `webadmin/static/data/creation.json`, `creation_flavour.json` |
 | Email (SMTP2GO, same settings as new-player notices) | `webadmin/mailer.py` |
-| Checking an in-game password in Python | `webadmin/mudpass.py` |
-| Front end | `webadmin/static/portal.js`, `app.js`, `client.js` |
-| Password-free login in the game | `src/comm.c` (`weblogin_*`, `login_password_ok`) |
+| Checking and hashing in-game passwords in Python | `webadmin/mudpass.py` |
+| Front end | `webadmin/static/portal.js`, `wizard.js`, `prompt-builder.js`, `app.js`, `client.js` |
+| Password-free login & web character actions in the game | `src/comm.c`, `src/web_char.c` |
 
 The database is `$STATE_DIRECTORY/accounts.db` -- `/var/lib/toc/accounts.db`
 on the host (toc-web has `StateDirectory=toc`), `webadmin/.state/` when run
@@ -105,7 +107,40 @@ The secret file is in `.gitignore` and excluded from toc-deploy's
 `rsync --delete`. Because the secret is made at boot, a deploy of the C
 change needs a game restart before Play works.
 
+## Character creation, prompt builder & game password reset
+
+All character mutations go through the live game via narrow `area/webadmin.queue`
+actions (`<action>|<id>|<hex key=value payload>`) with JSON replies in
+`area/webcmd/<id>.txt`; the website never writes player save files directly and
+never puts a plaintext game password on disk.
+
+* **Create Character wizard (`/#create`, `POST /api/create`).** Driven by
+  `merc --dump-creation-data` -> `webadmin/static/data/creation.json` (plus
+  separate hand-written flavour in `creation_flavour.json`) and live skill help
+  via `/api/help/{topic}`. Requires a confirmed email address and enforces a
+  daily per-account limit (`TOC_WEB_CREATE_DAILY_LIMIT`, default 3). Passwords
+  are hashed with SHA-512 crypt before queueing. The game runs the exact same
+  name, ban, refusal, and level-1 setup code as telnet creation; on success, the
+  new character is linked to the account automatically.
+* **Game options (`POST /api/account/characters/{name}/options`, `web_options`).**
+  Chosen in the wizard (defaulting to the game's defaults) and optionally
+  updatable on verified linked characters.
+* **Prompt builder (`/#prompt`, `POST /api/account/characters/prompt`, `web_prompt`).**
+  Uses the compiled `prompt_codes` and `col_table` entries from `creation.json`
+  with presets, colour pickers, 160-character limit, and dark/light previews.
+  Applies to one, several, or all current (non-stale) linked characters, both
+  online and offline.
+* **Reset game password (`POST /api/account/characters/{name}/password`, `web_password`).**
+  Available on verified linked characters (stale links must be relinked first).
+  Requires re-entering the website account password and that the character be
+  offline in game. Hashes the new password with SHA-512 crypt before queueing,
+  rewrites the save file's `Pass` line atomically via temp file + rename,
+  updates the link fingerprint for that account only, and emails a confirmation
+  notice to the account holder.
+
 ## Tests
 
 `tests/test_web_accounts.py`, `tests/test_web_portal.py` (bridge against
-a stand-in game), `tests/test_weblogin_live.py` (the real game).
+a stand-in game), `tests/test_weblogin_live.py` (the real game),
+`tests/test_creation_data.py`, `tests/test_web_char_api.py`,
+`tests/test_web_char_live.py`, and `tests/test_webadmin_ui_review.py`.
