@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796620542
+LogO 1796660895
 Vers 4
 Prom ~
 Race elf~
@@ -15,7 +15,7 @@ PsiSpec ~
 PsiKnown ~
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
-WebNotice 2
+WebNotice 3
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
 AbilVer 4
 KitVer 1
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 3841
+Plyd 3846
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -58,6 +58,7 @@ AchTriforce 0
 Achv level-5 1796616784
 Achv level-10 1796618672
 Achv first-kill 1796616918
+Achv well-rested 1796660890
 Achv visit-mud-school 1796616675
 Achv dungeon-first 1796618895
 Achv boss-first 1796618895
@@ -78,14 +79,14 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796620542
-Rested 0 1
+LastOut  1796660895
+Rested 1232 1
 Daily 0 0 0 0 0
-SesLogin 1796616719
-SesDur   3823
-SesExpG  26527
-SesLvlG  11
-SesKill  83
+SesLogin 1796660890
+SesDur   5
+SesExpG  0
+SesLvlG  0
+SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
@@ -129,7 +130,7 @@ Save  -4
 Alig  0
 Hit   2
 Dam   3
-ACs 65 65 65 65
+ACs 54 54 54 55
 Attr 12 15 13 14 11 9
 AMod 0 0 1 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
@@ -171,9 +172,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'   7   8 -20  17          0          0
-AffD 'sanctuary'  14  40   0   0        128          0
 AffD 'haste'  21  40   3   2    2097152          0
+AffD 'sanctuary'  14  40   0   0        128          0
+AffD 'armor'   7   8 -20  17          0          0
 End
 
 #O
@@ -320,9 +321,9 @@ Cost 714
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 160 -1 1 13 0 0
-AffD 'socket' 160 -1 -1 24 0 0
 AffD 'socket' 60 -1 4 12 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 160 -1 1 13 0 0
 ExDe fine jerkin common provenance~ a Fine jerkin, item level 7.
 Quality: common; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617836000.
@@ -342,9 +343,9 @@ Cost 1428
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 7 -1 6 13 0 0
-Affect -1 7 -1 5 12 0 0
 Affect -1 7 -1 1 4 0 0
+Affect -1 7 -1 5 12 0 0
+Affect -1 7 -1 6 13 0 0
 ExDe stout sash devota magic provenance~ a Stout sash of Devota, item level 7.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617949000.
@@ -379,8 +380,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 8 -1 1 19 0 0
 Affect -1 8 -1 7 13 0 0
+Affect -1 8 -1 1 19 0 0
 ExDe grim gauntlets oak magic provenance~ Grim gauntlets of the Oak, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617960000.
@@ -419,8 +420,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 8 -1 7 12 0 0
 Affect -1 8 -1 1 4 0 0
+Affect -1 8 -1 7 12 0 0
 ExDe arcane belt owl magic provenance~ an Arcane belt of the Owl, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618024000.
@@ -497,8 +498,8 @@ Cost 918
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 170 -1 -1 24 0 0
 AffD 'socket' 70 -1 2 12 0 0
+AffD 'socket' 170 -1 -1 24 0 0
 ExDe fine hood common provenance~ a Fine hood, item level 9.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618550000.
@@ -536,9 +537,9 @@ Cost 51040
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 161 -1 1 13 0 0
-AffD 'socket' 161 -1 -1 24 0 0
 AffD 'socket' 61 -1 4 12 0 0
+AffD 'socket' 161 -1 -1 24 0 0
+AffD 'socket' 161 -1 1 13 0 0
 ExDe sturdy cape common provenance~ a Sturdy cape, item level 10.
 Quality: common; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618723000.
@@ -627,8 +628,8 @@ Cost 102080
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 10 -1 -1 24 0 0
 Affect -1 10 -1 1 3 0 0
+Affect -1 10 -1 -1 24 0 0
 ExDe lucky gauntlets sage magic provenance~ Lucky gauntlets of the Sage, item level 10.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798001.
