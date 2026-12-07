@@ -34144,3 +34144,7 @@
 1796613912	cmd	Astarte	53	40002	dungeon.are	standing	100	0	-	north		A Healing Room //   Heat breathes up through grates in the floor from fires far below.  Runes // of oath and warning are cut deep into the stone above the doors.  This is	-	+
 1796613914	cmd	Astarte	53	40004	dungeon.are	standing	100	0	-	east		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
 1796613915	cmd	Astarte	53	40004	dungeon.are	standing	100	0	-	kill	foe	Your stab decimates Gearwright Pim! [-26] // Gearwright Pim parries your attack. // Gearwright Pim parries your attack.	-	+
+1796613944	got	Astarte	53	40004	dungeon.are	39827	Sturdy gloves	armor	53	14331306	autoloot	corpse of Gearwright Pim
+1796613944	coin	Astarte	53	40004	dungeon.are	+1	loot	autoloot	corpse of Gearwright Pim	1710897768
+1796613944	cmd	Astarte	53	40004	dungeon.are	standing	89	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (28/30 cleared), 25 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796613945	cmd	Astarte	53	40004	dungeon.are	standing	89	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Cinder Stalker! [-281] // Your backstab DISMEMBERS A Cinder Stalker! [-48] // Your backstab === OBLITERATES === A Cinder Stalker! [-131]	-	-
