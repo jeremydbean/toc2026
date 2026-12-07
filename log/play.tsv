@@ -35364,3 +35364,11 @@
 1796619344	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                10 mana   // Level  4: chill touch          12 mana  	-	+
 1796619344	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (0/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
 1796619345	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1796619347	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1796619352	cmd	Luciano	11	40160	dungeon.are	standing	100	0	-	cast	'giant strength'	You lost your concentration.	-	-
+1796619355	cmd	Luciano	11	40161	dungeon.are	standing	100	0	-	east		A Healing Room //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  This is a healing room.  Nothing	-	+
+1796619356	cmd	Luciano	11	40162	dungeon.are	standing	100	0	-	east		A narrow ice crevasse //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1796619357	cmd	Luciano	11	40163	dungeon.are	standing	100	0	-	east		A wind-scoured passage //   Every sound is muffled, as if the cold swallows it.  Blue light seeps // through the ice from somewhere far above.	-	+
+1796619359	cmd	Luciano	11	40163	dungeon.are	standing	100	0	-	cast	'burning hands' foe	You lost your concentration. // The large, grey wolf's bite scratches you. [-3]	-	-
+1796619361	cmd	Luciano	11	40163	dungeon.are	fighting	95	0	fight	cast	'burning hands'	Your burning hands grazes the large, grey wolf. [-8]	-	-
+1796619364	cmd	Luciano	11	40163	dungeon.are	fighting	94	0	fight	cast	'burning hands'	Your burning hands grazes the large, grey wolf. [-7]	-	-
