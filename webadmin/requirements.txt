@@ -1,5 +1,5 @@
 fastapi>=0.162.0,<1.0
-uvicorn[standard]>=0.54.0,<1.0
+uvicorn[standard]>=0.55.0,<1.0
 pydantic>=2.14.3,<3.0
 # FastAPI 0.165's telemetry calls opentelemetry-api's get_logger with the
 # arguments of before 1.46, which changed it: every request raised (CI run
