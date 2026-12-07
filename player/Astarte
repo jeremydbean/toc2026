@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796607043
+LogO 1796607108
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,7 +49,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 695073
+Plyd 695138
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -60,7 +60,7 @@ Room 39800
 Dungeon 16 1796608243 20794 57 6799
 DRenown 115 115 0 20794 6 20793 2 0 0 20794 2971 0 3 4 1 4 1 0 8 1 0 1 20 1 -
 DMastery cave 1
-HMV  2021 2021 568 568 922 922
+HMV  1803 2021 568 568 922 922
 NewGold 89
 NewPlat 1690
 NewCopp 211
@@ -132,7 +132,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796607043
+LastOut  1796607108
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796598551
@@ -191,12 +191,13 @@ AMod 17 18 14 18 14 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
-Titl  the Hero of the Third Order~
+Titl .~
+TitleSet 1
 Pnts 40
 TSex 1
 LLev 174
 HMVP 1619 528 412
-Cond 0 100 100
+Cond 0 24 24
 Alias / who~
 Alias f flee~
 Alias ] recall~
@@ -206,7 +207,6 @@ Alias k bash~
 Alias tit1 title !  O==}-DEFENDER OF GOD-->~
 Alias 1 sneak~
 Alias 2 berserk~
-Alias kill bs~
 Sk 21 'mindbar'
 Sk 10 'project'
 Sk 83 'pyrotechnics'

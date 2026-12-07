@@ -33889,3 +33889,20 @@
 1796607043	cmd	Astarte	53	40000	dungeon.are	standing	100	7	-	dungeon	start hard	Found for you: Fine greaves. // About the same as Fine leggings. // Found for you: a signet of the Hawk.	-	+
 1796607049	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	alias		(withheld)	-	-
 1796607052	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	help	alias	ALIAS ALIASES UNALIAS // Syntax: alias                     list your aliases //         alias <word>              show one	-	+
+1796607058	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	alias		(withheld)	-	-
+1796607063	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	title		Ok.	-	-
+1796607066	refused	Astarte	53	40000	dungeon.are	standing	100	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1796607068	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	title	,	Ok.	-	-
+1796607069	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	title	.	Ok.	-	-
+1796607075	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	autoloot		Autolooting removed.	-	-
+1796607075	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	autogold		Autogold removed.	-	-
+1796607075	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (0/28 cleared), 140 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796607076	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	autoloot		Automatic corpse looting set.	-	-
+1796607076	cmd	Astarte	53	40000	dungeon.are	standing	100	0	-	autogold		Automatic gold looting set.	-	-
+1796607077	cmd	Astarte	53	40001	dungeon.are	standing	100	0	-	east		A chamber of silent bellows //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1796607078	cmd	Astarte	53	40001	dungeon.are	standing	100	0	-	kill	foe	An iron golem parries your attack. // Your stab *** DEMOLISHES *** An iron golem! [-57] // An iron golem dodges your attack.	-	-
+1796607089	cmd	Astarte	53	40001	dungeon.are	fighting	92	0	fight	worth		You have 1690 platinum, 89 gold, 200075 silver, 211 copper // and 142345 experience (18680 exp to level).	-	-
+1796607098	cmd	Astarte	53	40001	dungeon.are	fighting	87	0	fight	who		[53 Dwarf   Hero  ] Astarte. // Players found: 1	-	-
+1796607105	cmd	Astarte	53	40001	dungeon.are	fighting	88	0	fight	worth		You have 1690 platinum, 89 gold, 200075 silver, 211 copper // and 142345 experience (18680 exp to level).	-	-
+1796607109	state	Astarte	53	40001	dungeon.are	lvl=53 hp=1806/2021 mana=568/568 mv=922/922 align=-950 exp=142345 coin=1710897711 bank=0 qp=547 prac=6 train=2 stash=0/50 remorts=0
+1796607109	cmd	Astarte	53	40001	dungeon.are	fighting	89	0	fight	score		| Name:       Astarte | Level:           53 | Class:       Thief | // | Played:   193 hours | Sex:           Male | Guild:     Warrior | // | Age:       26 years | Race:         Dwarf | Castle:       None |	-	+
