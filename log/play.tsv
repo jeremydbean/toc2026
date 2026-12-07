@@ -35253,3 +35253,21 @@
 1796618896	item	Luciano	11	40113	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=35 cond=100 inside=0	dungeon
 1796618896	item	Luciano	11	40113	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=1 nested=0 timer=0 cond=100 inside=0	dungeon
 1796618896	cmd	Luciano	11	39800	dungeon.are	standing	65	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1796618901	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1796618904	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	inventory		You are carrying: // ( 2) a flawed gloomstone //      gauntlets of the Sage	-	+
+1796618906	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1796618907	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Superior band	-	+
+1796618911	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1796618911	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	look	band	a Superior band, item level 8. // Quality: magic; made for a mage. // Found by Luciano on floor 2 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618914	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	look	gau	gauntlets of the Sage, item level 11. // Quality: magic; made for a mage. // Found by Luciano on floor 4 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618916	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	look	cape	a Sturdy cape, item level 10. // Quality: common; made for a mage. // Found by Luciano on floor 4 of The Forgotten Foundry, 2026-12-07.	-	+
+1796618916	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1796618921	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	remove	cape	You stop using a cape of Elestair.	-	-
+1796618922	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	inventory		You are carrying: // ( 2) a flawed gloomstone //      gauntlets of the Sage	-	+
+1796618928	item	Luciano	11	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1796618928	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	socket	gloom cape	Mirabel sets a flawed gloomstone with a few quick turns of her pliers. // A Sturdy cape has 1 socket: //   1) a flawed gloomstone	-	-
+1796618930	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	wear	cape	You wear a Sturdy cape about your body.	-	-
+1796618931	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	inventory		You are carrying: //      gauntlets of the Sage //      a chipped gloomstone	-	+
+1796618931	cmd	Luciano	11	39800	dungeon.are	standing	65	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Superior band	-	+
+1796618934	laid	-	0	0	-	1085	component	55	a unicorn horn	7592	astral.are	scatter
+1796618934	cmd	Luciano	11	39800	dungeon.are	standing	66	0	-	look	sash	a Stout sash of Devota, item level 7. // Quality: magic; made for a mage. // Found by Luciano on floor 2 of The Forgotten Foundry, 2026-12-07.	-	+
