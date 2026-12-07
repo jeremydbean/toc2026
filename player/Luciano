@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796619367
+LogO 1796619437
 Vers 4
 Prom ~
 Race elf~
@@ -24,22 +24,22 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 2666
+Plyd 2736
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 108 55 10
-MeleeRatio 967 55
+SkillDamage 111 57 11
+MeleeRatio 962 57
 Scro 22
 Room 39800
 Dungeon 19 1796620541 0 0 2027
-DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 66 -
+DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 69 -
 DMastery forge 1
-HMV  179 189 302 385 39 160
+HMV  174 189 111 385 57 160
 NewGold 0
 NewPlat 0
-NewCopp 801
+NewCopp 865
 NewSilv 24
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 66
+AchKills 69
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -78,7 +78,7 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796619367
+LastOut  1796619437
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -90,7 +90,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 347
-Exp  24456
+Exp  24840
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -119,7 +119,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 11
 Trai 5
 Tutorial 1 956223
@@ -138,11 +138,11 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 174 370 160
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 70 'armor'
-Sk 83 'burning hands'
+Sk 86 'burning hands'
 Sk 81 'chill touch'
 Sk 60 'detect evil'
 Sk 60 'detect invis'
@@ -171,8 +171,8 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'sanctuary'  18  59   0   0        128          0
-AffD 'haste'  23  59   3   2    2097152          0
+AffD 'sanctuary'  18  58   0   0        128          0
+AffD 'haste'  22  58   3   2    2097152          0
 End
 
 #O
@@ -182,7 +182,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 154 0 0
+Val  0 0 153 0 0
 End
 
 #O
@@ -741,6 +741,57 @@ Affect -1 11 -1 1 3 0 0
 ExDe gauntlets sage magic provenance~ gauntlets of the Sage, item level 11.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618895000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name rusted robe junk~
+ShD  a Rusted robe~
+Desc A Rusted robe lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe rusted robe junk provenance~ a Rusted robe, item level 11.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796619391000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound armband common~
+ShD  a Sound armband~
+Desc A Sound armband lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sound armband common provenance~ a Sound armband, item level 11.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Halls of the Long Winter (run 19), 2026-12-07; serial 1796619410000.
 ~
 End
 
