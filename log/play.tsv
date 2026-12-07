@@ -34607,3 +34607,11 @@
 1796617534	laid	-	0	0	-	941	component	72	a minotaur's ear	2403	dresden.are	scatter
 1796617535	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	set	skill self refresh 40	Your refresh skill is now 40.	-	-
 1796617536	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	Your not skilled enough yet, best go practice some more.	-	-
+1796617539	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	Your not skilled enough yet, best go practice some more.	-	-
+1796617539	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	set	skill self chill 40	Your chill touch skill is now 40.	-	-
+1796617542	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	spells		Level  1: magic missile        14 mana   // Level  3: armor                20 mana   // Level  4: chill touch          25 mana  	-	+
+1796617542	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617545	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1796617548	cmd	Luciano	6	40041	dungeon.are	fighting	66	13	fight	set	char self fae 40	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1796617548	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	A small elemental turns blue and shivers. // Your chilling touch scratches a small elemental.	-	-
+1796617551	cmd	Luciano	6	40041	dungeon.are	fighting	66	0	fight	cast	'chill touch'	You lost your concentration.	-	-

@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617534
+LogO 1796617548
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 833
+Plyd 847
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -35,7 +35,7 @@ Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
 DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 21 -
-HMV  160 240 605 1067 626 626
+HMV  159 240 581 1067 626 626
 NewGold 0
 NewPlat 0
 NewCopp 187
@@ -63,7 +63,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617534
+LastOut  1796617548
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -126,7 +126,7 @@ HMVP 52 235 130
 Cond 0 34 34
 Sk 1 'armor'
 Sk 1 'burning hands'
-Sk 1 'chill touch'
+Sk 40 'chill touch'
 Sk 1 'detect invis'
 Sk 1 'faerie fire'
 Sk 1 'fly'
@@ -135,7 +135,7 @@ Sk 1 'identify'
 Sk 1 'lightning bolt'
 Sk 1 'locate object'
 Sk 80 'magic missile'
-Sk 1 'refresh'
+Sk 40 'refresh'
 Sk 1 'shield'
 Sk 10 'axe'
 Sk 81 'dagger'
