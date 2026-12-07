@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796604339
+LogO 1796604417
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,21 +49,21 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  69
-Plyd 692935
+Plyd 693013
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 57 172 52
-MeleeRatio 1404 172
+SkillDamage 67 173 52
+MeleeRatio 1386 173
 Scro 22
 Room 39800
 Dungeon 15 1796603307 20793 300 6799
 DRenown 109 109 0 20794 0 20793 2 0 0 20794 2971 0 3 4 0 4 1 0 8 1 0 1 20 0 -
 DMastery cave 1
-HMV  1495 2007 542 542 916 916
+HMV  1557 2007 542 542 916 916
 NewGold 89
 NewPlat 1690
-NewCopp 187
+NewCopp 189
 NewSilv 75
 BankCP 0
 IntTime 1796532091
@@ -72,7 +72,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 205
+AchKills 206
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -131,7 +131,7 @@ AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 ~
 AchSet bestiary-seen 4458 4468 ~
-LastOut  1796604339
+LastOut  1796604417
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796591636
@@ -144,7 +144,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 490
 QuestStrk 2
-Exp  140193
+Exp  140343
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -1183,6 +1183,25 @@ Val  8 8 8 8 0
 ExDe rusted cloak junk provenance~ a Rusted cloak, item level 52.
 Quality: junk; made for a thief.
 Found by Astarte on floor 1 of Fort Ransom (run 15), 2026-12-07; serial 1796604003000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound boots common~
+ShD  Sound boots~
+Desc Sound boots lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound boots common provenance~ Sound boots, item level 52.
+Quality: common; made for a thief.
+Found by Astarte on floor 1 of Fort Ransom (run 15), 2026-12-07; serial 1796604364000.
 ~
 End
 
