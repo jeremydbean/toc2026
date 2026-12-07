@@ -35303,3 +35303,36 @@
 1796619259	cmd	Luciano	11	39800	dungeon.are	standing	72	0	-	titanic	self	Your titanic stature fades away. // Titanic removed from Luciano.	-	-
 1796619259	laid	-	0	0	-	1092	herb	50	a head of cabbage	20551	emerald.are	scatter
 1796619262	cmd	Luciano	11	39800	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1796619266	cmd	Luciano	11	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1796619266	cmd	Luciano	11	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796619270	cmd	Luciano	11	39800	dungeon.are	standing	100	0	-	train		You can't do that here.	-	-
+1796619271	refused	Luciano	11	39800	dungeon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796619275	cmd	Luciano	11	39800	dungeon.are	standing	100	0	-	alias		(withheld)	-	-
+1796619276	cmd	Luciano	11	39800	dungeon.are	standing	100	0	-	recall		You stumble over the words of your prayer, and nothing happens.	-	-
+1796619278	area	Luciano	11	4207	dresden.are	dungeon.are	dresden.are	2420	recall
+1796619278	cmd	Luciano	11	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796619280	area	Luciano	11	3700	school.are	dresden.are	school.are	2	up
+1796619280	cmd	Luciano	11	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796619281	cleared	-	0	0	-	1005	herb	52	an asparagus shoot	1177	0	scatter	mob 4613	(mobile_update)	0	-
+1796619282	cmd	Luciano	11	3757	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796619283	cmd	Luciano	11	3759	school.are	standing	100	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1796619285	cmd	Luciano	11	3759	school.are	standing	100	0	-	train		You can't do that here.	-	-
+1796619287	cmd	Luciano	11	3757	school.are	standing	100	0	-	west		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796619287	cmd	Luciano	11	3758	school.are	standing	100	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1796619288	cmd	Luciano	11	3758	school.are	standing	100	0	-	train		You have 14 training sessions. // You can train: str int wis dex con lck hp mana.	-	-
+1796619290	refused	Luciano	11	3758	school.are	standing	100	1	-	(unknown)		Huh? Did you mean TRAIN?	refusal:unknown-command	-
+1796619293	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619294	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619294	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1796619298	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619299	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619299	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619299	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619300	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619300	cmd	Luciano	11	3758	school.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1796619301	cmd	Luciano	11	3758	school.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796619301	cmd	Luciano	11	3758	school.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796619301	cmd	Luciano	11	3758	school.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796619302	cmd	Luciano	11	3757	school.are	standing	100	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796619302	cmd	Luciano	11	3759	school.are	standing	100	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1796619303	cmd	Luciano	11	3759	school.are	standing	100	0	-	practice		magic missile       80%  chill touch         81%  detect invis        60%   // fly                  1%  faerie fire         40%  giant strength       1%   // scrolls              1%  burning hands       83%  wands                1%  	-	+
