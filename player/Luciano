@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617687
+LogO 1796617721
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 986
+Plyd 1020
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,11 +34,11 @@ MeleeRatio 847 22
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 23 -
-HMV  143 247 6 1094 626 632
+DRenown 34 34 0 20794 4 0 1 0 0 20794 2971 4 6 1 0 9 5 0 2 20 20 2 150 24 -
+HMV  155 247 19 1094 632 632
 NewGold 0
 NewPlat 0
-NewCopp 205
+NewCopp 218
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 23
+AchKills 24
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -63,7 +63,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617687
+LastOut  1796617721
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -104,7 +104,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 12
 Trai 10
 Tutorial 1 661311
@@ -114,7 +114,7 @@ Save  -1
 Alig  0
 Hit   2
 Dam   2
-ACs 80 80 80 80
+ACs 78 78 78 78
 Attr 12 15 13 14 11 9
 AMod 0 0 0 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
@@ -123,9 +123,9 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 59 262 136
-Cond 0 32 32
+Cond 0 31 31
 Sk 70 'armor'
-Sk 1 'burning hands'
+Sk 70 'burning hands'
 Sk 81 'chill touch'
 Sk 1 'detect invis'
 Sk 40 'faerie fire'
@@ -153,8 +153,8 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'sanctuary'  25  46   0   0        128          0
-AffD 'haste'  28  46   3   2    2097152          0
+AffD 'sanctuary'  25  45   0   0        128          0
+AffD 'haste'  27  45   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -168,7 +168,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 184 0 0
+Val  0 0 183 0 0
 End
 
 #O
@@ -293,6 +293,34 @@ End
 
 #O
 Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine legguards common~
+ShD  Fine legguards~
+Desc Fine legguards lie here.~
+Wear 7
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine legguards common provenance~ Fine legguards, item level 7.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617687000.
+~
+End
+
+#O
+Vnum 39931
 Nest 0
 Wear -1
 Lev  6
