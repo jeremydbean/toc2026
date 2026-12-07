@@ -621,8 +621,11 @@ void dungeon_log_simulate( CHAR_DATA *ch, char *argument )
     }
     snprintf( buf, sizeof(buf), "  hit points at level %d: foe %ld, guardian %ld, boss %ld (before "
               "gear scaling, up to +%d%%).\n\r", level,
-              (long) ( (double) dummy_typical_hp( level ) * tu->hp_trash ),
-              (long) ( (double) dummy_typical_hp( level ) * tu->hp_mini ),
-              (long) ( (double) dummy_typical_hp( level ) * tu->hp_boss ), (int) ( tu->gs_hp * 100.0 + 0.5 ) );
+              (long) ( (double) dummy_typical_hp( level ) * tu->hp_trash
+                       * dscale_level_taper( level, DROLE_TRASH ) ),
+              (long) ( (double) dummy_typical_hp( level ) * tu->hp_mini
+                       * dscale_level_taper( level, DROLE_MINI ) ),
+              (long) ( (double) dummy_typical_hp( level ) * tu->hp_boss
+                       * dscale_level_taper( level, DROLE_BOSS ) ), (int) ( tu->gs_hp * 100.0 + 0.5 ) );
     send_to_char( buf, ch );
 }

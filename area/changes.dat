@@ -5,6 +5,12 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261207dungeontough 2026-12-07
+Dungeon creatures above level 30 have fewer hit points, down to about
+half for ordinary ones and two thirds for guardians and bosses at level
+50 and up, so high-level fights no longer drag.  Hard mode alone has
+fewer hit points than Hard in a group.
+
 @ 20261206draughts 2026-12-06
 Dungeon creatures now often drop healing and mana draughts.  QUAFF
 HEALING or QUAFF MANA gives back almost a third of your hit points or

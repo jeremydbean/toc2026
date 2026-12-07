@@ -1606,7 +1606,8 @@ static CHAR_DATA *dungeon_mob_new( DUNGEON_RUN *run, int f, int role, int level,
        completable by the players who have tried thusfar"). */
     if ( role == DROLE_BOSS && normal )
         scale *= DUNGEON_NORMAL_BOSS_HP;
-    hp = (double) dummy_typical_hp( level ) * scale * hp_mult;
+    hp = (double) dummy_typical_hp( level ) * scale * hp_mult
+       * dscale_level_taper( level, role );                /* high levels (dungeon_rules.h) */
     if ( role == DROLE_ADD )
         hp *= tu->affix_summon_hp;
     blow = dungeon_curve_damage( level ) / 10.0

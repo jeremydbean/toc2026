@@ -683,6 +683,17 @@ static void test_party( void )
     dscale_enemy( &tu, DROLE_ADD, 1, 3.0, false, &hp, &dmg );   /* g past 1 held at 1 */
     ok &= near( hp, 1.15 ) && near( dmg, 1.10 );
     check( ok, "party scaling composed with gear scaling and Hard mode", "wrong product" );
+    dscale_enemy( &tu, DROLE_TRASH, 1, 0.0, true, &hp, &dmg );
+    check( near( hp, DSCALE_HARD_SOLO_HP ), "Hard alone: its own, smaller hit points", "hard.hp" );
+
+    /* High levels' hit points tapered, nothing at 30 and below. */
+    ok = near( dscale_level_taper( 10, DROLE_TRASH ), 1.0 )
+      && near( dscale_level_taper( 30, DROLE_BOSS ), 1.0 )
+      && near( dscale_level_taper( 40, DROLE_TRASH ), ( 1.0 + DSCALE_TAPER_TRASH ) / 2.0 )
+      && near( dscale_level_taper( 40, DROLE_MINI ), ( 1.0 + DSCALE_TAPER_BIG ) / 2.0 )
+      && near( dscale_level_taper( 50, DROLE_ADD ), DSCALE_TAPER_TRASH )
+      && near( dscale_level_taper( 90, DROLE_BOSS ), DSCALE_TAPER_BIG );
+    check( ok, "high levels' hit points tapered from 30 to 50", "wrong taper" );
 
     /* A normal run's first floor is plain; Hard's and deeper floors still
        roll (owner, Dec 4, 2026). */

@@ -1012,7 +1012,9 @@ static void dev_make_runner( const DEVENT_FLOOR *fi, DEV_FLOOR *df, int room )
     if ( g < 0 || ( mob = dev_own_mob( fi, MOB_VNUM_DEVENT_RUNNER, DEV_RUNNER, g, room ) ) == NULL )
         return;
     mob->max_hit = (int) URANGE( 10.0, (double) dummy_typical_hp( mob->level ) * 0.8
-                                 * dev_tuning()->runner_hp, (double) POOL_MAX );
+                                 * dev_tuning()->runner_hp
+                                 * dscale_level_taper( mob->level, DROLE_TRASH ),
+                                 (double) POOL_MAX );
     mob->hit = mob->max_hit;
     mob->armor[0] = mob->armor[1] = mob->armor[2] = mob->armor[3] = 100 - 6 * mob->level;
     df->group[g].made = 1;

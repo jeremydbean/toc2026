@@ -312,6 +312,29 @@ bool     dtune_put      ( DTUNE_TABLE *t, const DTUNE_ROW *r );
 void   dscale_enemy  ( const DUNGEON_TUNING *tu, int role, int party, double gear,
                        bool hard, double *hp, double *dmg );
 
+/*
+ * High levels' creatures (owner, Dec 7, 2026: "let's go ahead and do these
+ * tweaks"). A world creature's hit points climb steeply past level 30 --
+ * about 380 at 20, 1,140 at 30, 3,640 at 50, 4,830 at 53 -- and a
+ * player's damage does not: a level 53 thief of the level's median gear
+ * (316 a round) took a minute or more for each ordinary creature, up to
+ * seven for a guardian, and his Normal runs met the two-hour limit. Their
+ * hit points are tapered from DSCALE_TAPER_FROM, where nothing changes,
+ * to DSCALE_TAPER_TO and above: an ordinary creature (or an add) to
+ * DSCALE_TAPER_TRASH of what it was, a guardian or boss to
+ * DSCALE_TAPER_BIG. Below 30 nothing is changed.
+ */
+#define DSCALE_TAPER_FROM   30
+#define DSCALE_TAPER_TO     50
+#define DSCALE_TAPER_TRASH  0.55
+#define DSCALE_TAPER_BIG    0.70
+double dscale_level_taper ( int level, int role );
+
+/* Hard mode alone: its hit points DSCALE_HARD_SOLO_HP times, not hard.hp
+   (1.4), when the party is one (owner, Dec 7, 2026: two Hard runs alone at
+   52 and 53 reached floor 2 of 5 in their time). */
+#define DSCALE_HARD_SOLO_HP 1.1
+
 /* The six boss affixes (section 2, "Bosses"), in tuning's order. */
 #define DAFFIX_STRONG    0
 #define DAFFIX_STONESKIN 1

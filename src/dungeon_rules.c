@@ -1992,11 +1992,23 @@ void dscale_enemy( const DUNGEON_TUNING *tu, int role, int party, double gear, b
     h *= 1.0 + tu->gs_hp * gear;
     d *= 1.0 + tu->gs_dmg * gear;
     if ( hard )
-        h *= tu->hard_hp;
+        h *= party == 1 && tu->hard_hp > DSCALE_HARD_SOLO_HP ? DSCALE_HARD_SOLO_HP : tu->hard_hp;
     if ( hp != NULL )
         *hp = h;
     if ( dmg != NULL )
         *dmg = d;
+}
+
+double dscale_level_taper( int level, int role )
+{
+    double low = role == DROLE_MINI || role == DROLE_BOSS ? DSCALE_TAPER_BIG : DSCALE_TAPER_TRASH;
+
+    if ( level <= DSCALE_TAPER_FROM )
+        return 1.0;
+    if ( level >= DSCALE_TAPER_TO )
+        return low;
+    return 1.0 + ( low - 1.0 ) * (double) ( level - DSCALE_TAPER_FROM )
+                               / (double) ( DSCALE_TAPER_TO - DSCALE_TAPER_FROM );
 }
 
 static const char *const daffix_keys[DAFFIX_N] =
