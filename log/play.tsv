@@ -33591,3 +33591,6 @@
 1796602114	cmd	Astarte	52	40021	dungeon.are	standing	100	0	-	kill	foe	The Lookout dodges your attack. // The Lookout parries your attack. // The Lookout dodges your attack.	-	-
 1796602117	cmd	Astarte	52	40021	dungeon.are	fighting	100	0	fight	affect		You are affected by: // Spell: 'titanic' modifies experience by 50 for permanent. // Spell: 'titanic' modifies moves by 3664 for permanent.	-	+
 1796602171	laid	-	0	0	-	1321	component	83	a vial of thessalhydra venom	612	ofcol.are	scatter
+1796602195	coin	Astarte	52	40021	dungeon.are	+2	loot	autoloot	corpse of The Lookout	1690897661
+1796602196	cmd	Astarte	52	40011	dungeon.are	standing	100	0	-	south		A storeroom of plunder //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1796602198	cmd	Astarte	52	40011	dungeon.are	standing	100	0	-	kill	foe	The First Mate dodges your attack. // Your stab *** DEVASTATES *** The First Mate! [-79] // The First Mate parries your attack.	-	+
