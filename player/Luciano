@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796660895
+LogO 1796684883
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 3846
+Plyd 3854
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -33,7 +33,7 @@ SkillDamage 175 69 12
 MeleeRatio 977 69
 Scro 22
 Room 39800
-Dungeon 0 1796620541 0 0 2027
+Dungeon 20 1796686083 0 0 2027
 DRenown 101 101 0 20794 41 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 83 -
 DMastery forge 1
 HMV  197 197 412 412 166 166
@@ -79,8 +79,8 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796660895
-Rested 1232 1
+LastOut  1796684883
+Rested 1963 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
 SesDur   5
@@ -172,9 +172,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'haste'  21  40   3   2    2097152          0
-AffD 'sanctuary'  14  40   0   0        128          0
 AffD 'armor'   7   8 -20  17          0          0
+AffD 'sanctuary'  14  40   0   0        128          0
+AffD 'haste'  21  40   3   2    2097152          0
 End
 
 #O
@@ -321,9 +321,9 @@ Cost 714
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 60 -1 4 12 0 0
-AffD 'socket' 160 -1 -1 24 0 0
 AffD 'socket' 160 -1 1 13 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 60 -1 4 12 0 0
 ExDe fine jerkin common provenance~ a Fine jerkin, item level 7.
 Quality: common; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617836000.
@@ -343,9 +343,9 @@ Cost 1428
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 7 -1 1 4 0 0
-Affect -1 7 -1 5 12 0 0
 Affect -1 7 -1 6 13 0 0
+Affect -1 7 -1 5 12 0 0
+Affect -1 7 -1 1 4 0 0
 ExDe stout sash devota magic provenance~ a Stout sash of Devota, item level 7.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617949000.
@@ -380,8 +380,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 8 -1 7 13 0 0
 Affect -1 8 -1 1 19 0 0
+Affect -1 8 -1 7 13 0 0
 ExDe grim gauntlets oak magic provenance~ Grim gauntlets of the Oak, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617960000.
@@ -420,8 +420,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 8 -1 1 4 0 0
 Affect -1 8 -1 7 12 0 0
+Affect -1 8 -1 1 4 0 0
 ExDe arcane belt owl magic provenance~ an Arcane belt of the Owl, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618024000.
@@ -498,8 +498,8 @@ Cost 918
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 70 -1 2 12 0 0
 AffD 'socket' 170 -1 -1 24 0 0
+AffD 'socket' 70 -1 2 12 0 0
 ExDe fine hood common provenance~ a Fine hood, item level 9.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618550000.
@@ -537,9 +537,9 @@ Cost 51040
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 61 -1 4 12 0 0
-AffD 'socket' 161 -1 -1 24 0 0
 AffD 'socket' 161 -1 1 13 0 0
+AffD 'socket' 161 -1 -1 24 0 0
+AffD 'socket' 61 -1 4 12 0 0
 ExDe sturdy cape common provenance~ a Sturdy cape, item level 10.
 Quality: common; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618723000.
@@ -628,8 +628,8 @@ Cost 102080
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 10 -1 1 3 0 0
 Affect -1 10 -1 -1 24 0 0
+Affect -1 10 -1 1 3 0 0
 ExDe lucky gauntlets sage magic provenance~ Lucky gauntlets of the Sage, item level 10.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798001.
