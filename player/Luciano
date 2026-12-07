@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796619709
+LogO 1796619789
 Vers 4
 Prom ~
 Race elf~
@@ -24,22 +24,22 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 3008
+Plyd 3088
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 157 61 11
-MeleeRatio 979 61
+SkillDamage 168 62 11
+MeleeRatio 970 62
 Scro 22
 Room 39800
 Dungeon 19 1796620541 0 0 2027
-DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 74 -
+DRenown 97 97 0 20794 37 20794 2 0 0 20794 2971 5 6 1 1 9 5 1 2 20 20 2 150 75 -
 DMastery forge 1
-HMV  179 189 56 385 160 160
+HMV  181 189 226 385 160 160
 NewGold 0
 NewPlat 0
-NewCopp 965
+NewCopp 983
 NewSilv 24
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 74
+AchKills 75
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -78,7 +78,7 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796619709
+LastOut  1796619789
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -90,7 +90,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 347
-Exp  25384
+Exp  25486
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -119,7 +119,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 11
 Trai 5
 Tutorial 1 956223
@@ -131,18 +131,18 @@ Hit   2
 Dam   3
 ACs 65 65 65 65
 Attr 12 15 13 14 11 9
-AMod 0 0 1 3 0 0
+AMod 1 0 1 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  the Invoker~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 174 370 160
-Cond 0 47 47
+Cond 0 48 48
 Alias / who~
 Alias ] recall~
 Sk 70 'armor'
-Sk 86 'burning hands'
+Sk 87 'burning hands'
 Sk 81 'chill touch'
 Sk 60 'detect evil'
 Sk 60 'detect invis'
@@ -171,9 +171,10 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'  11  22 -20  17          0          0
-AffD 'sanctuary'  16  54   0   0        128          0
-AffD 'haste'  22  54   3   2    2097152          0
+AffD 'giant strength'  11  10   1   1          0          0
+AffD 'armor'  11  21 -20  17          0          0
+AffD 'sanctuary'  16  53   0   0        128          0
+AffD 'haste'  22  53   3   2    2097152          0
 End
 
 #O
@@ -183,7 +184,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 149 0 0
+Val  0 0 148 0 0
 End
 
 #O
