@@ -35737,3 +35737,8 @@
 1796651707	laid	-	0	0	-	861	component	76	a vial of dragons blood	7210	sewer.are	scatter
 1796651740	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	wizhelp		131 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
 1796651778	laid	-	0	0	-	862	component	86	an inert gelatinous cube	24308	chess.are	scatter
+1796651787	cmd	Eclipse	70	9988	valhalla.are	standing	100	2	-	vnum	maps	No mobiles by that name. // No objects by that name.	-	-
+1796651793	cmd	Eclipse	70	9988	valhalla.are	standing	100	2	-	vnum	map	No mobiles by that name. // [   96] a blank map // [  928] a secret map of Olympus	-	+
+1796651815	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	load	3162	Syntax: //   load mob <vnum> //   load obj <vnum> <level>	-	-
+1796651824	got	Eclipse	70	9988	valhalla.are	3162	a map of the city of Dresden	map	0	100000	load	-
+1796651824	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	load	obj 3162	You create a map of the city of Dresden.	-	-
