@@ -33804,3 +33804,38 @@
 1796605499	cmd	Astarte	53	40014	dungeon.are	standing	84	0	-	north		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1796605500	cmd	Astarte	53	40016	dungeon.are	standing	84	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
 1796605504	cmd	Astarte	53	40016	dungeon.are	standing	84	0	-	unlock	soith	I see no soith here.	-	-
+1796605506	cmd	Astarte	53	40016	dungeon.are	standing	84	0	-	unlock	south	*Click*	-	-
+1796605507	cmd	Astarte	53	40016	dungeon.are	standing	84	0	-	open	south	Ok.	-	-
+1796605507	cmd	Astarte	53	40019	dungeon.are	standing	84	0	-	south		A locked strongroom //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Dice, bones and empty bottles litter a table scarred with knife	-	+
+1796605510	got	Astarte	53	40019	dungeon.are	39825	Fine leggings	armor	52	14060904	get	an iron-bound chest
+1796605510	coin	Astarte	53	40019	dungeon.are	+10000000	loot	get	an iron-bound chest	1710897703
+1796605510	cmd	Astarte	53	40019	dungeon.are	standing	84	0	-	get	all chest	You get Fine leggings from an iron-bound chest. // About the same as Superior greaves of Branani. // You get 100000 silver coins from an iron-bound chest.	-	-
+1796605517	cmd	Astarte	53	40019	dungeon.are	standing	84	0	-	autoloot		Autolooting removed.	-	-
+1796605517	cmd	Astarte	53	40019	dungeon.are	standing	84	0	-	autogold		Autogold removed.	-	-
+1796605518	cmd	Astarte	53	40019	dungeon.are	standing	84	0	-	dungeon		Fort Ransom (Hard), floor 1 of 5 at level 52 (22/22 cleared), 84 min left. // The stair down is in A smugglers' stair going down, 10 rooms away: head north from here, then go DOWN. // This run: +0.2 levels (cap 5), 3884 experience, 57 ques	-	+
+1796605518	cmd	Astarte	53	40019	dungeon.are	standing	84	0	-	autoloot		Automatic corpse looting set.	-	-
+1796605518	cmd	Astarte	53	40019	dungeon.are	standing	84	0	-	autogold		Automatic gold looting set.	-	-
+1796605519	cmd	Astarte	53	40016	dungeon.are	standing	84	0	-	north		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1796605521	cmd	Astarte	53	40023	dungeon.are	standing	84	0	-	east		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1796605522	cmd	Astarte	53	40016	dungeon.are	standing	84	0	-	west		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1796605523	cmd	Astarte	53	40014	dungeon.are	standing	84	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1796605524	cmd	Astarte	53	40013	dungeon.are	standing	84	0	-	north		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1796605526	cmd	Astarte	53	40011	dungeon.are	standing	84	0	-	west		A storeroom of plunder //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1796605527	cmd	Astarte	53	40021	dungeon.are	standing	84	0	-	north		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1796605528	cmd	Astarte	53	40000	dungeon.are	standing	84	0	-	west		The foot of the hidden stair //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.  The	-	+
+1796605529	cmd	Astarte	53	40007	dungeon.are	standing	84	0	-	north		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1796605531	cmd	Astarte	53	40018	dungeon.are	standing	84	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A rigged corridor	-	+
+1796605532	cmd	Astarte	53	40006	dungeon.are	standing	83	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-3] // A barracks of filthy cots	-	+
+1796605533	cmd	Astarte	53	40002	dungeon.are	standing	83	0	-	south		A storeroom of plunder //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1796605534	cmd	Astarte	53	40001	dungeon.are	standing	83	0	-	east		A drinking den //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1796605536	cmd	Astarte	53	40000	dungeon.are	standing	83	0	-	east		The foot of the hidden stair //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.  The	-	+
+1796605537	cmd	Astarte	53	40004	dungeon.are	standing	83	0	-	south		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
+1796605538	cmd	Astarte	53	40005	dungeon.are	standing	83	0	-	west		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1796605539	cmd	Astarte	53	40003	dungeon.are	standing	83	0	-	west		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1796605541	cmd	Astarte	53	40008	dungeon.are	standing	83	0	-	west		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1796605542	cmd	Astarte	53	40010	dungeon.are	standing	83	0	-	west		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1796605543	cmd	Astarte	53	40012	dungeon.are	standing	83	0	-	south		A smugglers' stair going down //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.  A	-	+
+1796605544	cmd	Astarte	53	40010	dungeon.are	standing	83	0	-	north		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1796605546	cmd	Astarte	53	40008	dungeon.are	standing	84	0	-	east		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1796605547	cmd	Astarte	53	40003	dungeon.are	standing	84	0	-	east		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1796605549	cmd	Astarte	53	40002	dungeon.are	standing	84	0	-	north		A storeroom of plunder //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
