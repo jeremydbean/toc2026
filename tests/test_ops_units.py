@@ -230,8 +230,15 @@ class InstallUnitsTests(unittest.TestCase):
         self.assertIn("toc-install-units", auto)
         self.assertIn("toc-ops-summary", deploy)
         # Every unit file the repository ships is on one list or the other.
+        tls_setup = (VM / "toc-tls-setup").read_text()
+        tls_units = {
+            "toc-tls-cert-sync.service", "toc-tls-cert-sync.timer",
+            "toc-tls-check.service", "toc-tls-check.timer",
+        }
+        for unit in tls_units:
+            self.assertIn(unit, tls_setup)
         shipped = {p.name for p in VM.iterdir() if p.suffix in (".service", ".timer", ".path")}
-        listed = set(UNITS) | {"toc-game.service", "toc-web.service"}
+        listed = set(UNITS) | {"toc-game.service", "toc-web.service"} | tls_units
         self.assertEqual(shipped - listed, set(), "a unit nothing installs")
 
 

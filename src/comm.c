@@ -337,7 +337,7 @@ static TLS_PEER_LIST tls_peers;
 /*
  * Local functions.
  */
-static int init_socket_bound    ( int port, const char *bind_address );
+static int init_socket_bound    ( int port, const char *bind_address, const char *label );
 int     init_socket             ( int port );
 static void tls_log_reject      ( const NET_ADDR *peer, const char *reason );
 static void tls_header_sweep    ( void );
@@ -709,7 +709,7 @@ int main( int argc, char **argv )
                 exit( 1 );
             }
             tls_peer_list_parse( getenv( "TOC_TLS_PEERS" ), &tls_peers );
-            tls_control = init_socket_bound( (int)tls_port, "127.0.0.1" );
+            tls_control = init_socket_bound( (int)tls_port, "127.0.0.1", "TLS bind address" );
         }
     }
     boot_db( );
@@ -853,7 +853,7 @@ static void tls_log_reject( const NET_ADDR *peer, const char *reason )
     }
 }
 
-static int init_socket_bound( int port, const char *bind_address )
+static int init_socket_bound( int port, const char *bind_address, const char *label )
 {
     static struct sockaddr_in sa_zero;
     struct sockaddr_in sa;
@@ -915,8 +915,8 @@ static int init_socket_bound( int port, const char *bind_address )
     if ( bind_address != NULL && bind_address[0] != '\0'
       && inet_pton( AF_INET, bind_address, &sa.sin_addr ) != 1 )
     {
-        fprintf( stderr, "Init_socket: bind address '%s' is not an IPv4 address\n",
-                 bind_address );
+        fprintf( stderr, "Init_socket: %s '%s' is not an IPv4 address\n",
+                 label != NULL ? label : "bind address", bind_address );
         close( fd );
         exit( 1 );
     }
@@ -958,7 +958,7 @@ static int init_socket_bound( int port, const char *bind_address )
 
 int init_socket( int port )
 {
-    return init_socket_bound( port, getenv( "TOC_BIND_ADDRESS" ) );
+    return init_socket_bound( port, getenv( "TOC_BIND_ADDRESS" ), "TOC_BIND_ADDRESS" );
 }
 #endif
 
