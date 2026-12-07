@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796618145
+LogO 1796618212
 Vers 4
 Prom ~
 Race elf~
@@ -22,23 +22,23 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 8
+Levl 9
 Tru  70
-Plyd 1444
+Plyd 1511
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 53 35 8
-MeleeRatio 921 35
+SkillDamage 64 37 8
+MeleeRatio 937 37
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 38 38 0 20794 8 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 42 -
-HMV  258 266 587 1126 638 638
+DRenown 38 38 0 20794 8 0 1 0 0 20794 2971 4 6 1 0 9 5 1 2 20 20 2 150 44 -
+HMV  243 273 44 1153 644 644
 NewGold 0
 NewPlat 0
-NewCopp 443
+NewCopp 478
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 42
+AchKills 44
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -65,7 +65,7 @@ AchCount dungeon-floors 2
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796618145
+LastOut  1796618212
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -77,7 +77,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 238
-Exp  19223
+Exp  19929
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -106,9 +106,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
-Prac 13
-Trai 11
+Pos  4
+Prac 14
+Trai 12
 Tutorial 1 694079
 TutSchool 1
 HeraldPamphlet 1
@@ -120,12 +120,12 @@ ACs 73 73 73 73
 Attr 12 15 13 14 11 9
 AMod 0 0 1 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
-Titl  the Sage~
+Titl  the Illusionist~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 65 289 142
-Cond 0 47 47
+HMVP 72 316 148
+Cond 0 46 46
 Alias / who~
 Sk 70 'armor'
 Sk 75 'burning hands'
@@ -157,9 +157,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'armor'   6  16 -20  17          0          0
-AffD 'sanctuary'  20  36   0   0        128          0
-AffD 'haste'  26  36   3   2    2097152          0
+AffD 'armor'   5  15 -20  17          0          0
+AffD 'sanctuary'  20  35   0   0        128          0
+AffD 'haste'  26  35   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -173,7 +173,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 174 0 0
+Val  0 0 173 0 0
 End
 
 #O
@@ -448,6 +448,52 @@ Affect -1 8 -1 1 4 0 0
 ExDe arcane belt owl magic provenance~ an Arcane belt of the Owl, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618024000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name frayed gauntlets junk~
+ShD  Frayed gauntlets~
+Desc Frayed gauntlets lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 9.
+Quality: junk; made for a mage.
+Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618208000.
+~
+End
+
+#O
+Vnum 39920
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name fine sleeves common~
+ShD  Fine sleeves~
+Desc Fine sleeves lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine sleeves common provenance~ Fine sleeves, item level 9.
+Quality: common; made for a mage.
+Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618208001.
 ~
 End
 
