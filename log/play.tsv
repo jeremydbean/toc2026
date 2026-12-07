@@ -35594,3 +35594,17 @@
 1796620449	cmd	Luciano	12	40184	dungeon.are	standing	81	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                10 mana   // Level  4: chill touch          12 mana  	-	+
 1796620450	cmd	Luciano	12	40183	dungeon.are	standing	81	0	-	west		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
 1796620451	cmd	Luciano	12	40182	dungeon.are	standing	81	0	-	north		A drift-choked corridor //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1796620452	cmd	Luciano	12	40163	dungeon.are	standing	81	0	-	north		A wind-scoured passage //   Every sound is muffled, as if the cold swallows it.  Blue light seeps // through the ice from somewhere far above.	-	+
+1796620454	cmd	Luciano	12	40162	dungeon.are	standing	81	0	-	west		A narrow ice crevasse //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1796620455	cmd	Luciano	12	40175	dungeon.are	standing	81	0	-	north		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
+1796620457	cmd	Luciano	12	40175	dungeon.are	standing	81	0	-	kill	foe	Your pierce scratches the large, grey wolf. [-3] // Your pierce misses the large, grey wolf. [-0] // Your pierce scratches the large, grey wolf. [-3]	-	-
+1796620459	cmd	Luciano	12	40175	dungeon.are	fighting	81	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796620462	cmd	Luciano	12	40175	dungeon.are	fighting	81	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796620465	cmd	Luciano	12	40175	dungeon.are	fighting	80	0	fight	cast	'burning hands'	Your burning hands decimates the large, grey wolf! [-26]	-	-
+1796620468	cmd	Luciano	12	40175	dungeon.are	fighting	80	0	fight	cast	'burning hands'	Your burning hands grazes the large, grey wolf. [-6]	-	-
+1796620471	coin	Luciano	12	40175	dungeon.are	+2	loot	autoloot	corpse of the large, grey wolf	3514
+1796620471	coin	Luciano	12	40175	dungeon.are	+20	loot	cast	corpse of the large, grey wolf	3534
+1796620471	cmd	Luciano	12	40175	dungeon.are	fighting	80	1	fight	cast	'burning hands'	Your burning hands MUTILATES the large, grey wolf! [-37] // The large, grey wolf is DEAD!! // You receive 101 experience points.	-	+
+1796620472	laid	-	0	0	-	1175	component	81	a vial of squid ink	8003	mega1.are	scatter
+1796620474	cmd	Luciano	12	40175	dungeon.are	standing	82	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (17/21 cleared), 102 min left. // The stair down is in A frozen stair going down, 8 rooms away: head south from here, then go DOWN. // This run: +0.9 levels (cap 5), 2065 experience, 94 qu	-	+
+1796620474	cmd	Luciano	12	40175	dungeon.are	standing	82	0	-	sleep		You go to sleep.	-	-
