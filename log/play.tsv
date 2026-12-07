@@ -35608,3 +35608,8 @@
 1796620472	laid	-	0	0	-	1175	component	81	a vial of squid ink	8003	mega1.are	scatter
 1796620474	cmd	Luciano	12	40175	dungeon.are	standing	82	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (17/21 cleared), 102 min left. // The stair down is in A frozen stair going down, 8 rooms away: head south from here, then go DOWN. // This run: +0.9 levels (cap 5), 2065 experience, 94 qu	-	+
 1796620474	cmd	Luciano	12	40175	dungeon.are	standing	82	0	-	sleep		You go to sleep.	-	-
+1796620504	cmd	Luciano	12	40175	dungeon.are	sleeping	82	0	-	wake		You wake and stand up.	-	-
+1796620506	item	Luciano	12	40175	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=45 cond=100 inside=0	dungeon
+1796620506	item	Luciano	12	40175	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1796620506	cmd	Luciano	12	39800	dungeon.are	standing	82	14	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1796620508	cmd	Luciano	12	39800	dungeon.are	standing	82	0	-	inventory		You are carrying: // ( 8) a pale healing draught //      a Battleworn belt	-	+
