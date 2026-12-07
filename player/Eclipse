@@ -2,7 +2,7 @@
 Name Eclipse~
 Id   2891
 Serial 5861634
-LogO 1796652168
+LogO 1796652223
 Vers 4
 Desc Blah
 ~
@@ -25,13 +25,13 @@ AbilRel 30
 Cast none
 Levl 70
 Tru  70
-Plyd 11126657
+Plyd 11126712
 ListRemorts 0  0 ~
 NumRemorts 1
 Note 1792619733
 Scro 22
 Room 9988
-HMV  4051 4051 2370 2370 3714 3714
+HMV  4051 4051 2377 2380 3714 3714
 NewGold 24
 NewPlat 4
 NewCopp 4
@@ -76,7 +76,7 @@ Achv mastered-15 1792940628
 Achv weapons-1 1792940628
 Achv weapons-3 1792940628
 Achv weapons-5 1792940628
-LastOut  1796652168
+LastOut  1796652223
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796225166
@@ -125,7 +125,7 @@ Tutorial 0 0
 Alig  309
 Hit   20
 Dam   20
-ACs -37 -39 -41 -5
+ACs -73 -73 -75 -5
 Attr 30 13 13 13 13 10
 AMod 15 15 15 15 17 0
 Pass $6$.8xhCLxdTZCLqdYm$G4/JtA8hiP.kYVaj5ARtJR./NB0oJ9jL6Rpw2HCw3Q7moEo4VU85Mr0PdbGI8pq6/6u63a1RVb/bVL.SAqkxW0~
@@ -714,6 +714,17 @@ Cost 100000
 Cond 100
 Repd 0
 Val  16 16 17 0 0
+End
+
+#O
+Vnum 5222
+Nest 0
+Wear 12
+Lev  70
+Cost 4200000
+Cond 100
+Repd 0
+Val  18 17 17 0 0
 End
 
 #END

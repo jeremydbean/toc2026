@@ -35771,3 +35771,9 @@
 1796652168	laid	-	0	0	-	871	component	83	a vial of thessalhydra venom	2604	arena.are	scatter
 1796652172	got	Eclipse	70	9988	valhalla.are	5222	a black silk robe	armor	70	4200000	load	-
 1796652172	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	load	obj 5222	You create a black silk robe.	-	-
+1796652201	refused	Eclipse	70	9988	valhalla.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796652203	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	inventory		You are carrying: //      a black silk robe //      black, leather boots	-	+
+1796652210	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	wear	all	You wear a black silk robe about your body. // You stop using black, leather boots. // You wear black, leather boots on your feet.	-	+
+1796652214	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	equipment		You are using: // <worn on legs>      a pair of black leather pants // <worn on feet>      black, leather boots	-	+
+1796652223	laid	-	0	0	-	872	herb	39	a chervil leaf	12005	froboz.are	scatter
+1796652223	laid	-	0	0	-	873	component	88	a vial of green slime	29056	korzath1.are	scatter
