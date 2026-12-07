@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796616755
+LogO 1796616784
 Vers 4
 Prom ~
 Race elf~
@@ -22,15 +22,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 1
-Plyd 54
+Levl 5
+Tru  70
+Plyd 83
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 Scro 22
 Room 3700
-HMV  20 20 100 100 100 100
+HMV  20 47 100 208 100 124
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -49,10 +50,11 @@ AchExplore 0
 AchMaps 0
 AchCompass 0
 AchTriforce 0
+Achv level-5 1796616784
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1796616755
+LastOut  1796616784
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -63,7 +65,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  0
+Exp  10500
 Act  65788
 AfBy 512
 Comm 24576
@@ -93,10 +95,11 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 5
-Trai 3
+Prac 9
+Trai 8
 Tutorial 1 3
 TutSchool 1
+TutPending 525568
 Save  -1
 Alig  0
 Hit   2
@@ -105,11 +108,11 @@ ACs 95 95 95 99
 Attr 12 15 13 14 11 9
 AMod 0 0 0 0 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
-Titl  the Apprentice of Magic~
+Titl  the Medium of Magic~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 20 100 100
+HMVP 47 208 124
 Cond 0 47 47
 Sk 1 'armor'
 Sk 1 'burning hands'
