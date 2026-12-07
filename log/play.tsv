@@ -34415,3 +34415,13 @@
 1796616947	laid	-	0	0	-	872	herb	43	a sprig of hyssop	926	olympus.are	scatter
 1796616947	laid	-	0	0	-	873	herb	51	a piece of kelp	905	olympus.are	scatter
 1796616947	laid	-	0	0	-	874	component	79	a glass container of cobwebs	3824	ratslair.are	scatter
+1796616953	cmd	Luciano	5	40002	dungeon.are	fighting	95	0	fight	worth		You have 0 platinum, 0 gold, 0 silver, 14 copper // and 10866 experience (1734 exp to level).	-	-
+1796616975	cmd	Luciano	5	40002	dungeon.are	fighting	94	0	fight	spells		Level  1: magic missile        16 mana   // Level  3: armor                25 mana   // Level  4: chill touch          33 mana  	-	+
+1796616978	cmd	Luciano	5	40002	dungeon.are	fighting	94	0	fight	cast	masgic	You don't know any spells of that name.	-	-
+1796616980	cmd	Luciano	5	40002	dungeon.are	fighting	94	0	fight	cast	magic	Your not skilled enough yet, best go practice some more.	-	-
+1796616984	coin	Luciano	5	40002	dungeon.are	+2	loot	autoloot	corpse of the chief gnome	16
+1796616984	coin	Luciano	5	40002	dungeon.are	+10	loot	(violence)	corpse of the chief gnome	26
+1796616985	cmd	Luciano	5	40002	dungeon.are	standing	93	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 5 (3/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 618 experience, 0 quest points.	-	+
+1796616986	cmd	Luciano	5	40003	dungeon.are	standing	93	0	-	east		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  Bellows // the size of a house sag against the wall, their leather cracked.  Molten	-	+
+1796616987	cmd	Luciano	5	40003	dungeon.are	standing	93	0	-	kill	foe	Your pierce scratches the dwarven worker. // Your pierce scratches the dwarven worker. // Your pierce misses the dwarven worker.	-	-
+1796616993	cmd	Luciano	5	40003	dungeon.are	fighting	93	12	fight	set	char self skill magic 80	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
