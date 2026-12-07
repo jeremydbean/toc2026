@@ -34434,3 +34434,27 @@
 1796617010	cmd	Luciano	5	40004	dungeon.are	standing	92	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of cold anvils	-	+
 1796617011	cmd	Luciano	5	40004	dungeon.are	standing	91	0	-	kill	foe	Your pierce misses the dwarf. // Your pierce misses the dwarf. // Your pierce scratches the dwarf.	-	-
 1796617015	cmd	Luciano	5	40004	dungeon.are	fighting	91	0	fight	set	skill self 'magic missle' 80	No such skill or spell.	-	-
+1796617025	cmd	Luciano	5	40004	dungeon.are	fighting	91	0	fight	set	skill	Syntax: //   set skill <name> <spell or skill> <value> //   set skill <name> all <value>	-	+
+1796617031	cmd	Luciano	5	40004	dungeon.are	fighting	91	0	fight	set	skill self magic missle 80	Value must be numeric.	-	-
+1796617035	got	Luciano	5	40004	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the dwarf
+1796617035	got	Luciano	5	40004	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the dwarf
+1796617035	coin	Luciano	5	40004	dungeon.are	+2	loot	autoloot	corpse of the dwarf	34
+1796617035	coin	Luciano	5	40004	dungeon.are	+6	loot	(violence)	corpse of the dwarf	40
+1796617036	cmd	Luciano	5	40004	dungeon.are	standing	91	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 5 (5/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 948 experience, 0 quest points.	-	+
+1796617037	cmd	Luciano	5	40005	dungeon.are	standing	91	0	-	south		A hall of cold anvils //   Slag has run and set in black glassy puddles across the floor.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1796617037	cmd	Luciano	5	40005	dungeon.are	standing	91	0	-	set	skill self magic 80	Your magic missile skill is now 80.	-	-
+1796617038	cmd	Luciano	5	40005	dungeon.are	standing	91	0	-	kill	foe	Your pierce scratches a gnome man. // Your pierce scratches a gnome man. // Your pierce misses a gnome man.	-	-
+1796617041	got	Luciano	5	40005	dungeon.are	39823	a Frayed hauberk	armor	5	510	autoloot	corpse of a gnome man
+1796617041	coin	Luciano	5	40005	dungeon.are	+2	loot	autoloot	corpse of a gnome man	42
+1796617041	coin	Luciano	5	40005	dungeon.are	+6	loot	cast	corpse of a gnome man	48
+1796617041	cmd	Luciano	5	40005	dungeon.are	fighting	91	1	fight	cast	magic	Your magic missile grazes a gnome man. // A gnome man is DEAD!! // You receive 120 experience points.	-	+
+1796617044	cmd	Luciano	5	40005	dungeon.are	standing	91	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 5 (6/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 5), 1128 experience, 0 quest points.	-	+
+1796617044	cmd	Luciano	5	40006	dungeon.are	standing	91	0	-	south		A soot-blackened gallery //   Bellows the size of a house sag against the wall, their leather cracked. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1796617044	cmd	Luciano	5	40006	dungeon.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
+1796617045	cmd	Luciano	5	40006	dungeon.are	standing	91	0	-	cast	magic	Cast the spell on whom?	-	-
+1796617045	cmd	Luciano	5	40006	dungeon.are	standing	91	0	-	kill	foe	The chief gnome parries your attack. // Your pierce misses the chief gnome. // Your pierce misses the chief gnome.	-	-
+1796617048	cmd	Luciano	5	40006	dungeon.are	fighting	91	0	fight	cast	magic	Your magic missile scratches the chief gnome.	-	-
+1796617051	cmd	Luciano	5	40006	dungeon.are	fighting	91	0	fight	cast	magic	Your magic missile scratches the chief gnome.	-	-
+1796617054	cmd	Luciano	5	40006	dungeon.are	fighting	91	0	fight	cast	magic	Your magic missile scratches the chief gnome.	-	-
+1796617056	cmd	Luciano	5	40006	dungeon.are	fighting	91	0	fight	cast	magic	Your magic missile scratches the chief gnome.	-	-
+1796617071	laid	-	0	0	-	888	component	73	a roper's tentacle	6355	arac.are	scatter

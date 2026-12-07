@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617003
+LogO 1796617071
 Vers 4
 Prom ~
 Race elf~
@@ -24,21 +24,21 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 302
+Plyd 370
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 0 3 5
-MeleeRatio 792 3
+SkillDamage 0 5 5
+MeleeRatio 711 5
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 3 2 150 3 -
-HMV  219 235 1040 1040 620 620
+DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 6 2 150 6 -
+HMV  214 235 962 1040 620 620
 NewGold 0
 NewPlat 0
-NewCopp 26
+NewCopp 48
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3
+AchKills 6
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -59,7 +59,7 @@ Achv first-kill 1796616918
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617003
+LastOut  1796617071
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -70,7 +70,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  11118
+Exp  11628
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -118,7 +118,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 47 208 124
-Cond 0 43 43
+Cond 0 42 42
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -128,7 +128,7 @@ Sk 1 'fly'
 Sk 1 'giant strength'
 Sk 1 'identify'
 Sk 1 'lightning bolt'
-Sk 1 'magic missile'
+Sk 80 'magic missile'
 Sk 1 'refresh'
 Sk 1 'shield'
 Sk 10 'axe'
@@ -146,8 +146,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'sanctuary'  29  57   0   0        128          0
-AffD 'haste'  30  57   3   2    2097152          0
+AffD 'sanctuary'  29  56   0   0        128          0
+AffD 'haste'  30  56   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -161,7 +161,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 195 0 0
+Val  0 0 194 0 0
 End
 
 #O
@@ -215,6 +215,39 @@ Val  1 1 1 1 0
 ExDe cracked armband junk provenance~ a Cracked armband, item level 5.
 Quality: junk; made for a mage.
 Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796616918000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed hauberk junk~
+ShD  a Frayed hauberk~
+Desc A Frayed hauberk lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 5.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617041000.
 ~
 End
 
