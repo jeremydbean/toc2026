@@ -34845,3 +34845,8 @@
 1796618038	cmd	Luciano	8	40061	dungeon.are	fighting	88	0	fight	wear	ar	You do not have that item.	-	-
 1796618040	cmd	Luciano	8	40061	dungeon.are	fighting	88	0	fight	inventory		You are carrying: // ( 3) a pale healing draught //      a Stout sash of Devota	-	+
 1796618045	cmd	Luciano	8	40061	dungeon.are	fighting	88	0	fight	compare	stout	A) a Stout sash of Devota -- Magic, item level 7 // B) an Arcane belt of the Owl -- Magic, item level 8 (worn) //                        A            B	-	+
+1796618049	cmd	Luciano	8	40061	dungeon.are	fighting	88	0	fight	wear	stou	You stop using an Arcane belt of the Owl. // You wear a Stout sash of Devota about your waist.	-	-
+1796618051	coin	Luciano	8	40061	dungeon.are	+2	loot	autoloot	corpse of a large elemental	363
+1796618051	coin	Luciano	8	40061	dungeon.are	+10	loot	(violence)	corpse of a large elemental	373
+1796618051	cmd	Luciano	8	40061	dungeon.are	standing	86	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 8 (2/22 cleared), 101 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796618052	cmd	Luciano	8	40061	dungeon.are	standing	86	0	-	kill	foe	Your pierce scratches the chief gnome. // Your pierce scratches the chief gnome. // Your pierce scratches the chief gnome.	-	-
