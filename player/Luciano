@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796616691
+LogO 1796616755
 Vers 4
 Prom ~
 Race elf~
@@ -15,7 +15,7 @@ PsiSpec ~
 PsiKnown ~
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
-WebNotice 1
+WebNotice 2
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
 AbilVer 4
 KitVer 1
@@ -23,11 +23,11 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 1
-Plyd 18
+Plyd 54
 ListRemorts ~
 NumRemorts 0
-Note 953331256
-NoteSeq 27
+Note 1544841593
+NoteSeq 70
 Scro 22
 Room 3700
 HMV  20 20 100 100 100 100
@@ -36,7 +36,7 @@ NewPlat 0
 NewCopp 0
 NewSilv 0
 BankCP 0
-IntTime 0
+IntTime 1796616755
 IntTotal 0
 Dcount 0
 SavedOnce 1
@@ -52,7 +52,7 @@ AchTriforce 0
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1796616691
+LastOut  1796616755
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -110,7 +110,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 20 100 100
-Cond 0 48 48
+Cond 0 47 47
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -147,6 +147,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
+Val  0 0 199 0 0
 End
 
 #O
