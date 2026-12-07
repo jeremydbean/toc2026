@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796617071
+LogO 1796617137
 Vers 4
 Prom ~
 Race elf~
@@ -24,21 +24,21 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 370
+Plyd 436
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 0 5 5
-MeleeRatio 711 5
+SkillDamage 1 8 5
+MeleeRatio 731 8
 Scro 22
 Room 39800
 Dungeon 18 1796618068 0 0 0
-DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 6 2 150 6 -
-HMV  214 235 962 1040 620 620
+DRenown 0 0 0 20794 0 0 0 0 0 20794 2971 0 6 1 0 9 5 0 2 20 9 2 150 9 -
+HMV  209 235 948 1040 620 620
 NewGold 0
 NewPlat 0
-NewCopp 48
+NewCopp 74
 NewSilv 0
 BankCP 0
 IntTime 1796616755
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 6
+AchKills 9
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -59,7 +59,7 @@ Achv first-kill 1796616918
 Achv visit-mud-school 1796616675
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 ~
-LastOut  1796617071
+LastOut  1796617137
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796616675
@@ -70,7 +70,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  11628
+Exp  12210
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -104,12 +104,13 @@ Prac 9
 Trai 8
 Tutorial 1 657199
 TutSchool 1
+TutPending 16
 HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   2
 Dam   2
-ACs 95 95 95 99
+ACs 94 94 94 95
 Attr 12 15 13 14 11 9
 AMod 0 0 0 3 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
@@ -118,7 +119,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 47 208 124
-Cond 0 42 42
+Cond 0 41 41
 Sk 1 'armor'
 Sk 1 'burning hands'
 Sk 1 'chill touch'
@@ -146,8 +147,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'sanctuary'  29  56   0   0        128          0
-AffD 'haste'  30  56   3   2    2097152          0
+AffD 'sanctuary'  29  55   0   0        128          0
+AffD 'haste'  30  55   3   2    2097152          0
 AffD 'titanic'   5  -1  50  16          0          0
 AffD 'titanic'   5  -1 496  14          0          0
 AffD 'titanic'   5  -1 832  12          0          0
@@ -161,13 +162,13 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 194 0 0
+Val  0 0 193 0 0
 End
 
 #O
 Vnum 3703
 Nest 0
-Wear 5
+Wear -1
 Cost 0
 Cond 100
 Repd 0
@@ -206,7 +207,7 @@ Nest 0
 Name cracked armband junk~
 ShD  a Cracked armband~
 Desc A Cracked armband lies here.~
-Wear -1
+Wear 14
 Lev  5
 Cost 510
 Cond 100
@@ -239,7 +240,7 @@ Nest 0
 Name frayed hauberk junk~
 ShD  a Frayed hauberk~
 Desc A Frayed hauberk lies here.~
-Wear -1
+Wear 5
 Lev  5
 Cost 510
 Cond 100
