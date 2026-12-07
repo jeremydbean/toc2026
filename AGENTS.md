@@ -9599,7 +9599,9 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
   makes it stale, which blocks Armory, Play and website admin. Keep that
   rule in any new feature that acts as a character.
 - **Website admin** = `is_admin` flag AND a current link to a level 60+
-  character AND sign-in under 12 h (`admin_active`). Don't widen it.
+  character, for as long as that sign-in lasts (the 12 h limit on
+  `admin_active` was dropped by the owner, Dec 7, 2026). Don't widen it
+  further.
 - **WEBLOGIN** (`src/comm.c`): only after a loopback PROXY header, only
   with this boot's `area/.weblogin.secret`. A `d->web_ticket` descriptor
   must never return to the name prompt and take another name.

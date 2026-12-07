@@ -400,13 +400,15 @@ class AdminTests(AccountTestCase):
         self.assertFalse(server.event_visible({"level": 64}, 63))
         self.assertTrue(server.event_visible({"channel": "server"}, 60), "no level: any staff")
 
-    def test_admin_powers_need_a_recent_sign_in(self) -> None:
+    def test_admin_powers_last_the_whole_sign_in(self) -> None:
         c, _uid = self.staff_client("old_session", "Tessaravin", "immortal", level=60)
         self.assertEqual(c.get("/api/players").status_code, 200)
         with sqlite3.connect(str(self.store.db_path)) as conn:
             conn.execute("UPDATE sessions SET created_at = ?", (int(time.time()) - 13 * 3600,))
-        self.assertTrue(c.get("/api/auth/me").json()["authenticated"], "still signed in")
-        self.assertEqual(c.get("/api/players").status_code, 403, "but no longer staff")
+        me = c.get("/api/auth/me").json()
+        self.assertTrue(me["authenticated"], "still signed in")
+        self.assertEqual(me["admin_mode"], "user", "and still staff (owner, Dec 7, 2026)")
+        self.assertEqual(c.get("/api/players").status_code, 200)
 
     def test_block_and_admin_reset(self) -> None:
         c = self.client()

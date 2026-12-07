@@ -178,7 +178,7 @@
     function staffLabel(user) {
         if (!user || !user.is_admin) return "";
         const who = user.staff_character ? ` (${user.staff_character})` : "";
-        return user.admin_active ? `Staff rank ${user.staff_rank}${who}` : `Staff${who} - sign in again`;
+        return `Staff rank ${user.staff_rank}${who}`;
     }
 
     function renderAccountChrome() {

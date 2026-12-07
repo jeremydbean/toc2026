@@ -29,7 +29,6 @@ USER_SESSION_COOKIE = "toc_user_session"
 SESSION_TTL_SECONDS = 14 * 24 * 3600
 # Website admin powers need a sign-in this recent (a stolen two-week cookie
 # should not be a two-week admin session).
-ADMIN_SESSION_MAX_AGE = 12 * 3600
 VERIFY_TOKEN_TTL_SECONDS = 24 * 3600
 RESET_TOKEN_TTL_SECONDS = 30 * 60
 LEVEL_IMMORTAL = 60  # src/merc.h: MAX_LEVEL - 10
@@ -226,8 +225,7 @@ class AccountStore:
         stale = not pass_fp or not hmac.compare_digest(str(info.get("fp") or ""), pass_fp)
         return stale, level, rank
 
-    def _serialize_user(self, conn: sqlite3.Connection, row: sqlite3.Row, *,
-                        session_age: Optional[float] = None) -> Dict[str, Any]:
+    def _serialize_user(self, conn: sqlite3.Connection, row: sqlite3.Row) -> Dict[str, Any]:
         chars = []
         for r in conn.execute(
             "SELECT char_name, pass_fp, verified_at, last_launched_at FROM linked_characters "
@@ -255,9 +253,11 @@ class AccountStore:
         if bool(row["is_admin"]) != (staff_rank >= LEVEL_IMMORTAL):
             conn.execute("UPDATE users SET is_admin = ? WHERE id = ?",
                          (int(staff_rank >= LEVEL_IMMORTAL), row["id"]))
+        # Signed in as staff stays staff for the whole session (owner,
+        # Dec 7, 2026: "i don't think once an admin has signed in there
+        # should be a 12 hour drop of admin"); a stale link, a blocked
+        # account or signing out still ends it.
         active_rank = staff_rank
-        if session_age is not None and session_age > ADMIN_SESSION_MAX_AGE:
-            active_rank = 0
         return {
             "id": row["id"],
             "username": row["username"],
@@ -352,7 +352,7 @@ class AccountStore:
             now = int(time.time())
             conn.execute("UPDATE users SET last_login_at = ?, updated_at = ? WHERE id = ?",
                          (now, now, row["id"]))
-            return self._serialize_user(conn, self._user_row(conn, row["id"]), session_age=0)
+            return self._serialize_user(conn, self._user_row(conn, row["id"]))
 
     # -------------------------------------------------------------- sessions
 
@@ -382,7 +382,7 @@ class AccountStore:
             ).fetchone()
             if row is None or row["is_blocked"]:
                 return None
-            return self._serialize_user(conn, row, session_age=now - row["session_created"])
+            return self._serialize_user(conn, row)
 
     def delete_session(self, raw_token: str) -> None:
         if not raw_token:
