@@ -34279,3 +34279,11 @@
 1796615639	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	socket	eme gre	Mirabel sets a flawless emerald with a few quick turns of her pliers. // Superior greaves of Branani has 1 socket: //   1) a flawless emerald	-	-
 1796615643	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	wear	gre	You wear Superior greaves of Branani on your legs.	-	-
 1796615645	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	look	gir	a girdle of Breas, item level 53. // Quality: magic; made for a thief. // Found by Astarte on floor 1 of The Molten Holds, 2026-12-07.	-	+
+1796615650	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	remove	gir	You stop using a girdle of Breas.	-	-
+1796615656	item	Astarte	53	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1796615656	cmd	Astarte	53	39800	dungeon.are	standing	101	0	-	socket	em gir	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A girdle of Breas has 1 socket: //   1) a perfect emerald	-	-
+1796615657	cmd	Astarte	53	39800	dungeon.are	standing	101	0	-	wear	gir	You wear a girdle of Breas about your waist.	-	-
+1796615659	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 3) a draught of second wind // ( 5) a draught of deep healing	-	+
+1796615661	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    a Sturdy band	-	+
+1796615663	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	look	arm	Champion's armguards of Draga, item level 52. // Quality: magic; made for a thief. // Found by Astarte on floor 4 of The Echoing Deep, 2026-12-06.	-	+
+1796615668	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	look	bre	a girdle of Breas, item level 53. // Quality: magic; made for a thief. // Found by Astarte on floor 1 of The Molten Holds, 2026-12-07.	-	+
