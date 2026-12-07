@@ -35408,3 +35408,10 @@
 1796619578	laid	-	0	0	-	1112	herb	43	a sprig of hyssop	9662	newthalo.are	scatter
 1796619578	laid	-	0	0	-	1113	herb	47	a sprig of saffron	9645	newthalo.are	scatter
 1796619578	laid	-	0	0	-	1114	component	65	a dragon's scale	6327	arac.are	scatter
+1796619590	cmd	Luciano	11	40166	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796619591	cmd	Luciano	11	40166	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796619592	cmd	Luciano	11	40166	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796619596	cmd	Luciano	11	40166	dungeon.are	standing	100	0	-	cast	'giant strength'	You lost your concentration.	-	-
+1796619599	cmd	Luciano	11	40167	dungeon.are	standing	100	0	-	east		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1796619601	cmd	Luciano	11	40167	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands injures a wolf. [-16]	-	-
+1796619603	cmd	Luciano	11	40167	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands grazes a wolf. [-8]	-	-
