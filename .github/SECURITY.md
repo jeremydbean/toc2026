@@ -486,15 +486,21 @@ back; [disaster-recovery.md](../wiki/disaster-recovery.md) "The website".
 
 ## Planned: A TLS Player Port For Mudlet's Secure Box
 
-**Status: planned and on hold** (owner, 2026-11-07: hold off on TLS, "keep
-it on the table for a future project"). **Since 2026-11-12 Caddy holds
-ports 80 and 443** for the website (see "HTTPS Reverse Proxy"), so the
-nginx-on-80 ACME webroot below no longer fits as written: a revival would
-reuse Caddy's certificate for the name, or answer the HTTP-01 challenge
-through Caddy, rather than run a second server on 80. Nothing in this section is
-implemented or deployed. It is written so the project can be picked up
-without re-deriving it; until the owner takes it off hold, port 9000 stays
-the only native-client port and nothing advertises another.
+**Status: approved, not built yet** (owner, 2026-12-07: take it off hold;
+the public TLS port is **9443**, the game's loopback backend **9002**).
+Earlier: on hold since 2026-11-07. **Certificates come from Caddy**, not
+certbot: since 2026-11-12 Caddy holds ports 80 and 443 for the website and
+already gets and renews the Let's Encrypt certificate for
+`timesofchaos.com` (under
+`/var/lib/caddy/.local/share/caddy/certificates/acme-v02.api.letsencrypt.org-directory/timesofchaos.com/`).
+A root script on a daily timer copies that pair when its fingerprint
+changes and publishes it to nginx with the release/rollback steps of the
+deploy hook below; certbot, the port-80 nginx server and the ACME webroot
+described below are not needed. Host survey (2026-12-07): Ubuntu 24.04
+aarch64; nginx and `libnginx-mod-stream` 1.24 available, not installed;
+nothing on 9443 or 9002; `unattended-upgrades` active. Until this ships,
+port 9000 stays the only native-client port and nothing advertises
+another.
 
 Every claim below is marked one of three ways:
 
@@ -533,13 +539,13 @@ Out of scope, and **not** secured by this work:
 | Choice | Default | Why |
 | --- | --- | --- |
 | Terminator | nginx `stream` from Ubuntu's packages (`nginx` + `libnginx-mod-stream`) | maintained, small, reloads without dropping sessions [host] |
-| Public TLS port | `9443/tcp` (proposed), IPv4 | no conflict with 9000/9001 [host: `ss -ltnp`] |
+| Public TLS port | `9443/tcp` (owner, 2026-12-07), IPv4 | no conflict with 9000/9001 [host: `ss -ltnp`] |
 | IPv6 | off until verified end to end | never advertise a family that does not work |
-| Backend | a second, loopback-only game listener, `127.0.0.1:9002` (proposed) | header required there; the public 9000 keeps today's rules |
+| Backend | a second, loopback-only game listener, `127.0.0.1:9002` (owner, 2026-12-07) | header required there; the public 9000 keeps today's rules |
 | nginx to game | PROXY protocol v1, `proxy_protocol on;` in the `server` block | the format `proxy_header_accept()` already parses [source] |
 | Source binding | `proxy_bind 127.0.0.2;` plus a peer check in the game | hygiene, not authentication (below) |
 | TLS versions | TLSv1.2 and TLSv1.3, session tickets off | Mozilla "intermediate"; old Mudlet builds [mudlet] |
-| Certificate | Let's Encrypt via Ubuntu's `certbot`, HTTP-01 webroot, `certbot.timer` | unattended; needs only port 80 |
+| Certificate | Caddy's Let's Encrypt certificate for the name, copied by a daily timer (owner, 2026-12-07) | Caddy already renews it on 80/443; no certbot |
 | Handshake / connect / idle | `ssl_handshake_timeout 10s`, `proxy_connect_timeout 5s`, `proxy_timeout 24h` | see "Limits And Availability" |
 | Client keepalive | `so_keepalive=120s:30s:4` on the listen | mirrors the game's own (below) |
 | Connection caps | 10 per address, 300 in total | under the game's 1,024 descriptor ceiling |
@@ -1121,7 +1127,7 @@ Each phase ships on its own and can be rolled back alone.
 
 ### Unresolved Decisions (Owner Calls)
 
-- Port numbers (9443 public, 9002 backend).
+- ~~Port numbers~~: decided 2026-12-07, 9443 public and 9002 backend.
 - Backend transport: loopback TCP with a peer allowlist (recommended) or a
   Unix-domain socket (real authentication, more code).
 - `proxy_timeout`: 24 hours (recommended) or effectively unlimited.
