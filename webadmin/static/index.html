@@ -6,16 +6,16 @@
     <meta name="color-scheme" content="dark">
     <title>Times of Chaos Admin</title>
     <link rel="stylesheet" href="/static/app.css?v=27">
-    <link rel="stylesheet" href="/static/theme-dragon.css?v=10">
+    <link rel="stylesheet" href="/static/theme-dragon.css?v=11">
     <link rel="icon" type="image/png" sizes="32x32" href="/static/toc-icon-32.png">
     <link rel="icon" type="image/png" sizes="64x64" href="/static/toc-icon-64.png">
     <link rel="apple-touch-icon" href="/static/toc-icon-180.png">
     <script src="/static/command-sequence.js?v=2" defer></script>
     <script src="/static/console-output.js?v=3" defer></script>
     <script src="/static/app.js?v=42" defer></script>
-    <script src="/static/portal.js?v=6" defer></script>
-    <script src="/static/prompt-builder.js?v=1" defer></script>
-    <script src="/static/wizard.js?v=3" defer></script>
+    <script src="/static/portal.js?v=7" defer></script>
+    <script src="/static/prompt-builder.js?v=2" defer></script>
+    <script src="/static/wizard.js?v=4" defer></script>
 </head>
 <body>
     <div class="app-shell">
@@ -819,13 +819,12 @@
 
             <!-- ==================== PORTAL: CREATE CHARACTER ==================== -->
             <section class="view" id="create-view" data-title="Create Character">
-                <div id="create-signed-out" class="portal-panel" hidden>
-                    <span class="eyebrow">Hall of Heroes</span>
-                    <h2>Sign in to create a character</h2>
-                    <p class="muted">Sign in or register a website account to forge a new Times of Chaos hero. Your new character is linked automatically for Armory tracking and one-click Play.</p>
+                <div id="wiz-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+                <div id="create-signed-out" class="portal-notice" hidden>
+                    <span>Browsing as guest. Sign in or create a website account when you are ready to check names and forge your character.</span>
                     <div class="portal-button-row">
-                        <button class="button button-primary" id="create-signin-btn" type="button">Sign in</button>
-                        <button class="button button-secondary" id="create-register-btn" type="button">Create Account</button>
+                        <button class="button button-primary compact" id="create-signin-btn" type="button">Sign in</button>
+                        <button class="button button-secondary compact" id="create-register-btn" type="button">Create Account</button>
                     </div>
                 </div>
                 <div id="create-wizard-root" hidden></div>

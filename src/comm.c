@@ -4815,19 +4815,7 @@ case CON_DEFAULT_CHOICE:
 	    {
 	        char_create_finalize_level1( ch );
 	        char_to_room( ch, get_room_index( ROOM_VNUM_SCHOOL ) );
-	        send_to_char("\n\r",ch);
-	        {
-	            int save_lines = ch->lines;
-	            ch->lines = 0; /* bypass pager -- player can't press Enter yet */
-	            do_help(ch,"NEWBIE INFO");
-	            ch->lines = save_lines;
-	        }
-	        /* Mudlet's listing asks that a game's interface be named at
-	           character creation with the way to turn it off (2026-11-07). */
-	        send_to_char( "\n\r{0E[Mudlet]{00 Playing in Mudlet? The Times of Chaos interface -- map,\n\r"
-	                      "gauges and chat -- installs itself. Type {0FTOCGUI OFF{00 to hide it and\n\r"
-	                      "{0FTOCGUI ON{00 to bring it back. HELP MUDLET says more.\n\r", ch );
-	        send_to_char("\n\r",ch);
+	        char_create_send_welcome( ch );
 	        save_char_obj( ch );
 	    }
 	    else if ( ch->in_room != NULL )
@@ -4836,6 +4824,12 @@ case CON_DEFAULT_CHOICE:
 	           a prisoner is held in it by char_to_room (jail.c). */
 	        jail_login_place( ch );
 	        char_to_room( ch, ch->in_room );
+	        if ( !IS_NPC(ch) && ch->pcdata != NULL && ch->pcdata->web_welcome )
+	        {
+	            ch->pcdata->web_welcome = false;
+	            char_create_send_welcome( ch );
+	            save_char_obj( ch );
+	        }
 	    }
 	    else if ( IS_IMMORTAL(ch) )
 	    {
@@ -5950,7 +5944,7 @@ bool web_host_banned_newbies( const char *host )
     fake.host = str_dup( host );
     fake.host_resolved = TRUE;
     {
-        bool banned = check_ban( &fake, BAN_NEWBIES );
+        bool banned = check_ban( &fake, BAN_ALL ) || check_ban( &fake, BAN_NEWBIES );
         free_string( fake.host );
         return banned;
     }

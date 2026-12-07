@@ -113,43 +113,43 @@
       "id": "looting",
       "title": "Looting & Party Automation",
       "options": [
-        {"key": "autoloot", "label": "Auto-loot", "type": "bool", "default": true, "command": "autoloot", "help": "Automatically take items from slain foes' corpses."},
-        {"key": "autogold", "label": "Auto-gold", "type": "bool", "default": true, "command": "autogold", "help": "Automatically collect coins from slain foes."},
-        {"key": "autosac", "label": "Auto-sacrifice", "type": "bool", "default": true, "command": "autosac", "help": "Automatically sacrifice empty corpses to the gods for a small reward."},
-        {"key": "autosplit", "label": "Auto-split", "type": "bool", "default": true, "command": "autosplit", "help": "Automatically split looted coins evenly with your group."},
-        {"key": "autoassist", "label": "Auto-assist", "type": "bool", "default": true, "command": "autoassist", "help": "Automatically join combat when a groupmate is attacked."},
-        {"key": "autoexit", "label": "Auto-exit", "type": "bool", "default": true, "command": "autoexit", "help": "Show available room exits automatically when you move or look."}
+        {"key": "autoloot", "label": "Auto-loot", "type": "bool", "command": "autoloot", "help": "Automatically take items from slain foes' corpses."},
+        {"key": "autogold", "label": "Auto-gold", "type": "bool", "command": "autogold", "help": "Automatically collect coins from slain foes."},
+        {"key": "autosac", "label": "Auto-sacrifice", "type": "bool", "command": "autosac", "help": "Automatically sacrifice empty corpses to the gods for a small reward."},
+        {"key": "autosplit", "label": "Auto-split", "type": "bool", "command": "autosplit", "help": "Automatically split looted coins evenly with your group."},
+        {"key": "autoassist", "label": "Auto-assist", "type": "bool", "command": "autoassist", "help": "Automatically join combat when a groupmate is attacked."},
+        {"key": "autoexit", "label": "Auto-exit", "type": "bool", "command": "autoexit", "help": "Show available room exits automatically when you move or look."}
       ]
     },
     {
       "id": "protection",
       "title": "Protection & Safety",
       "options": [
-        {"key": "nosummon", "label": "No-summon", "type": "bool", "default": true, "command": "nosummon", "help": "Block other players from magically summoning you."},
-        {"key": "noloot", "label": "Corpse protection (noloot)", "type": "bool", "default": true, "command": "noloot", "help": "Prevent other players from looting your corpse if you fall."},
-        {"key": "nofollow", "label": "No-follow", "type": "bool", "default": false, "command": "nofollow", "help": "Prevent other players from following you around the world."},
-        {"key": "wimpy", "label": "Wimpy threshold (HP)", "type": "int", "min": 0, "max": 10, "default": 0, "command": "wimpy <hp>", "help": "Automatically attempt to flee when HP drops below this number (0 = off; max 10 at level 1)."}
+        {"key": "nosummon", "label": "No-summon", "type": "bool", "command": "nosummon", "help": "Block other players from magically summoning you."},
+        {"key": "noloot", "label": "Corpse protection (noloot)", "type": "bool", "command": "noloot", "help": "Prevent other players from looting your corpse if you fall."},
+        {"key": "nofollow", "label": "No-follow", "type": "bool", "command": "nofollow", "help": "Prevent other players from following you around the world."},
+        {"key": "wimpy", "label": "Wimpy threshold (HP)", "type": "int", "min": 0, "max": 10, "command": "wimpy <hp>", "help": "Automatically attempt to flee when HP drops below this number (0 = off; max 10 at level 1)."}
       ]
     },
     {
       "id": "display",
       "title": "Display & Combat Output",
       "options": [
-        {"key": "color", "label": "ANSI Colour", "type": "bool", "default": true, "command": "color on|off", "help": "Display coloured rooms, combat text, and channels."},
-        {"key": "damagenumbers", "label": "Damage numbers", "type": "bool", "default": false, "command": "damagenumbers", "help": "Show exact numeric damage values alongside combat hit descriptions."},
-        {"key": "combine", "label": "Combine identical items", "type": "bool", "default": true, "command": "combine", "help": "Group identical items in inventory and room lists (e.g. '(3) a potion')."},
-        {"key": "brief", "label": "Brief room descriptions", "type": "bool", "default": false, "command": "brief", "help": "Hide long room descriptions when walking; use LOOK to read them."},
-        {"key": "compact", "label": "Compact output", "type": "bool", "default": false, "command": "compact", "help": "Remove extra blank lines above your prompt for denser output."},
-        {"key": "scroll", "label": "Page length (lines)", "type": "int", "min": 0, "max": 100, "default": 24, "command": "scroll <lines>", "help": "Lines shown before pausing long text (0 disables paging; otherwise 10-100)."}
+        {"key": "color", "label": "ANSI Colour", "type": "bool", "command": "color on|off", "help": "Display coloured rooms, combat text, and channels."},
+        {"key": "damagenumbers", "label": "Damage numbers", "type": "bool", "command": "damagenumbers", "help": "Show exact numeric damage values alongside combat hit descriptions."},
+        {"key": "combine", "label": "Combine identical items", "type": "bool", "command": "combine", "help": "Group identical items in inventory and room lists (e.g. '(3) a potion')."},
+        {"key": "brief", "label": "Brief room descriptions", "type": "bool", "command": "brief", "help": "Hide long room descriptions when walking; use LOOK to read them."},
+        {"key": "compact", "label": "Compact output", "type": "bool", "command": "compact", "help": "Remove extra blank lines above your prompt for denser output."},
+        {"key": "scroll", "label": "Page length (lines)", "type": "int", "min": 0, "max": 100, "command": "scroll <lines>", "help": "Lines shown before pausing long text (0 disables paging; otherwise 10-100)."}
       ]
     },
     {
       "id": "accessibility",
       "title": "Accessibility & Onboarding",
       "options": [
-        {"key": "screenreader", "label": "Screen-reader mode", "type": "bool", "default": false, "command": "screenreader", "help": "Strip ASCII borders, decorative rules, and colour codes for clean speech output."},
-        {"key": "combat", "label": "Combat verbosity", "type": "select", "choices": ["full", "brief", "quiet"], "default": "full", "command": "screenreader combat full|brief|quiet", "help": "Control how much combat text prints each round (full, brief, or quiet)."},
-        {"key": "tutorial", "label": "New-player tutorial hints", "type": "bool", "default": true, "command": "tutorial on|off", "help": "Show contextual tips in Mud School and your early levels."}
+        {"key": "screenreader", "label": "Screen-reader mode", "type": "bool", "command": "screenreader", "help": "Strip ASCII borders, decorative rules, and colour codes for clean speech output."},
+        {"key": "combat", "label": "Combat verbosity", "type": "select", "choices": ["full", "brief", "quiet"], "command": "screenreader combat full|brief|quiet", "help": "Control how much combat text prints each round (full, brief, or quiet)."},
+        {"key": "tutorial", "label": "New-player tutorial hints", "type": "bool", "command": "tutorial on|off", "help": "Show contextual tips in Mud School and your early levels."}
       ]
     }
   ]

@@ -34,6 +34,7 @@ CREATION_FLAVOUR_PATH = DATA_DIR / "creation_flavour.json"
 WEB_RESULT_DIR_NAME = "webcmd"
 DEFAULT_POLL_TIMEOUT_SECONDS = 15.0
 DEFAULT_CREATE_DAILY_LIMIT = 3
+MAX_PROMPT_BATCH = 25
 
 STALE_LINK = (
     "Your character's password changed, or your website password was reset. "
@@ -88,14 +89,86 @@ def decode_kv_hex(hex_str: str) -> Dict[str, str]:
     return result
 
 
+def _derive_option_defaults(defaults: Dict[str, Any]) -> Dict[str, Any]:
+    """Derive every option's default value from creation.json's compiled defaults."""
+    act = set(defaults.get("act") or [])
+    comm = set(defaults.get("comm") or [])
+    lines = int(defaults.get("lines", 22))
+    return {
+        "autoassist": "autoassist" in act,
+        "autoexit": "autoexit" in act,
+        "autogold": "autogold" in act,
+        "autoloot": "autoloot" in act,
+        "autosac": "autosac" in act,
+        "autosplit": "autosplit" in act,
+        "nosummon": "nosummon" in act,
+        "noloot": "canloot" not in act,
+        "nofollow": "nofollow" in act,
+        "damagenumbers": "damagenumbers" in act,
+        "brief": "brief" in comm,
+        "compact": "compact" in comm,
+        "combine": "combine" in comm,
+        "prompt_on": "prompt" in comm,
+        "color": bool(defaults.get("color", True)),
+        "screenreader": bool(defaults.get("screenreader", False)),
+        "combat": str(defaults.get("combat_verbosity", "full")),
+        "scroll": 0 if lines == 0 else lines + 2,
+        "wimpy": int(defaults.get("wimpy", 0)),
+        "tutorial": bool(defaults.get("tutorial", True)),
+    }
+
+
 def load_creation_bundle() -> Dict[str, Any]:
-    """Combine generated creation.json (tables) with separate creation_flavour.json."""
+    """Combine generated creation.json (tables) with separate creation_flavour.json.
+
+    Option defaults are derived from creation.json's compiled defaults rather
+    than copied by hand in creation_flavour.json.
+    """
     tables = json.loads(CREATION_DATA_PATH.read_text(encoding="utf-8"))
     flavour = json.loads(CREATION_FLAVOUR_PATH.read_text(encoding="utf-8"))
+    derived = _derive_option_defaults(tables.get("defaults") or {})
+    for group in flavour.get("options_groups") or []:
+        for opt in group.get("options") or []:
+            key = opt.get("key")
+            if key in derived:
+                opt["default"] = derived[key]
     return {
         **tables,
         "flavour": flavour,
     }
+
+
+def check_name_format(raw_name: str) -> Tuple[bool, str, str]:
+    """Check character name syntax mirroring src/comm.c's check_parse_name()."""
+    name = (raw_name or "").strip()
+    if len(name) < 2:
+        return False, "", "Name must be at least 2 letters long."
+    if len(name) > 12:
+        return False, "", "Name cannot exceed 12 letters."
+    if not name.isascii() or not name.isalpha():
+        return False, "", "Name may only contain letters A-Z."
+
+    checked = name[0].upper() + name[1:]
+    canonical = name[0].upper() + name[1:].lower()
+    lowered = name.lower()
+
+    if lowered in _RESERVED_NAMES:
+        return False, canonical, "That name is reserved by the game."
+    if canonical != "Alander" and (lowered.startswith("aland") or lowered.endswith("alander")):
+        return False, canonical, "That name is reserved."
+    if all(ch in ("i", "l") for ch in lowered):
+        return False, canonical, "Names made only of 'i' and 'l' are not allowed."
+
+    adj = False
+    for ch in checked:
+        if ch.isupper():
+            if adj:
+                return False, canonical, "Adjacent capital letters are not allowed."
+            adj = True
+        else:
+            adj = False
+
+    return True, canonical, ""
 
 
 def advisory_check_name(
@@ -109,35 +182,10 @@ def advisory_check_name(
     Returns (available, canonical_name, reason). The game server's verdict on
     actual web_create is always authoritative.
     """
-    name = (raw_name or "").strip()
-    if len(name) < 2:
-        return False, "", "Name must be at least 2 letters long."
-    if len(name) > 12:
-        return False, "", "Name cannot exceed 12 letters."
-    if not name.isascii() or not name.isalpha():
-        return False, "", "Name may only contain letters A-Z."
-
-    # Mirror CON_GET_NAME: uppercase first letter before check_parse_name
-    checked = name[0].upper() + name[1:]
-    canonical = name[0].upper() + name[1:].lower()
-    lowered = name.lower()
-
-    if lowered in _RESERVED_NAMES:
-        return False, canonical, "That name is reserved by the game."
-    if canonical != "Alander" and (lowered.startswith("aland") or lowered.endswith("alander")):
-        return False, canonical, "That name is reserved."
-    if all(ch in ("i", "l") for ch in lowered):
-        return False, canonical, "Names made only of 'i' and 'l' are not allowed."
-
-    # Adjacent capitals check from check_parse_name()
-    adj = False
-    for ch in checked:
-        if ch.isupper():
-            if adj:
-                return False, canonical, "Adjacent capital letters are not allowed."
-            adj = True
-        else:
-            adj = False
+    ok, canonical, reason = check_name_format(raw_name)
+    if not ok:
+        return False, canonical, reason
+    lowered = canonical.lower()
 
     if resolve_player_path(canonical) is not None:
         return False, canonical, "That name is already taken."
@@ -272,15 +320,17 @@ def build_char_router(
 
     async def dispatch_web_action(action: str, fields: Dict[str, str]) -> Dict[str, Any]:
         result_id = secrets.token_hex(16)
+        timeout = poll_timeout_seconds() if poll_timeout_seconds else DEFAULT_POLL_TIMEOUT_SECONDS
+        expires_at = int(time.time() + max(timeout, 2.0))
+        payload_fields = {**fields, "expires": str(expires_at)}
         try:
-            hex_payload = encode_kv_hex(fields)
+            hex_payload = encode_kv_hex(payload_fields)
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from None
 
         append_queue_action(f"{action}|{result_id}|{hex_payload}")
 
         result_path = get_area_path() / WEB_RESULT_DIR_NAME / f"{result_id}.txt"
-        timeout = poll_timeout_seconds() if poll_timeout_seconds else DEFAULT_POLL_TIMEOUT_SECONDS
         deadline = time.monotonic() + timeout
         while time.monotonic() < deadline:
             try:
@@ -300,16 +350,25 @@ def build_char_router(
 
         raise HTTPException(
             status_code=504,
-            detail="The game server did not answer in time. Please try again in a moment.",
+            detail="The game server did not answer in time; your request may still complete — check My Characters.",
         )
 
     @router.get("/api/create/data")
-    async def get_create_data(user: Dict[str, Any] = Depends(require_user)) -> Dict[str, Any]:
+    async def get_create_data(request: Request) -> Dict[str, Any]:
         bundle = await asyncio.to_thread(load_creation_bundle)
+        user = await asyncio.to_thread(get_session_user, request)
+        if user is None:
+            return bundle
+        cap = daily_create_limit()
+        created_today = await asyncio.to_thread(
+            get_store().count_recent_character_creations, user["id"], 86400
+        )
         return {
             **bundle,
             "email_verified": bool(user.get("email_verified")),
-            "daily_limit": daily_create_limit(),
+            "daily_limit": cap,
+            "created_today": created_today,
+            "remaining_today": max(0, cap - created_today),
         }
 
     @router.post("/api/create/check-name")
@@ -350,6 +409,9 @@ def build_char_router(
         raw_name = (body.name or "").strip()
         if not raw_name:
             raise HTTPException(status_code=400, detail="Character name is required.")
+        name_ok, _, name_reason = check_name_format(raw_name)
+        if not name_ok:
+            raise HTTPException(status_code=400, detail=name_reason)
 
         if body.password_confirm is not None and body.password != body.password_confirm:
             raise HTTPException(status_code=400, detail="Passwords do not match.")
@@ -389,16 +451,20 @@ def build_char_router(
                 raise HTTPException(status_code=400, detail="Prompt must use printable ASCII characters.")
             prompt_val = body.prompt
 
-        # Rate limits: daily cap per account + hourly cap per address
-        limiter = get_rate_limiter()
+        # Persisted daily cap (SQLite, only successful creates count) + hourly IP burst cap
+        store = get_store()
         cap = daily_create_limit()
-        if not (
-            limiter.allow("web_create_day", str(user["id"]), limit=cap, window_seconds=86400)
-            and limiter.allow("web_create_addr", client_key(request), limit=max(10, cap * 3), window_seconds=3600)
-        ):
+        created_today = await asyncio.to_thread(store.count_recent_character_creations, user["id"], 86400)
+        if created_today >= cap:
             raise HTTPException(
                 status_code=429,
                 detail=f"Daily character creation limit reached ({cap} per day). Try again tomorrow.",
+            )
+        limiter = get_rate_limiter()
+        if not limiter.allow("web_create_addr", client_key(request), limit=max(10, cap * 3), window_seconds=3600):
+            raise HTTPException(
+                status_code=429,
+                detail="Too many character creation attempts from this address. Try again later.",
             )
 
         # Hash password with SHA-512 crypt BEFORE touching the queue: never write plaintext to disk.
@@ -428,9 +494,10 @@ def build_char_router(
         if path is not None:
             canonical = path.name
 
+        await asyncio.to_thread(store.record_character_creation, user["id"], canonical)
         try:
             updated_user = await asyncio.to_thread(
-                get_store().link_character,
+                store.link_character,
                 user["id"],
                 canonical,
                 mudpass.pass_fingerprint(pwd_hash),
@@ -502,6 +569,11 @@ def build_char_router(
             linked = user.get("characters") or []
             if not linked:
                 raise HTTPException(status_code=400, detail="You have no linked characters.")
+            if len(linked) > MAX_PROMPT_BATCH:
+                raise HTTPException(
+                    status_code=400,
+                    detail=f"You have more than {MAX_PROMPT_BATCH} linked characters; pick up to {MAX_PROMPT_BATCH} at a time.",
+                )
             for entry in linked:
                 if entry.get("stale"):
                     results.append({"name": entry["name"], "ok": False, "stale": True, "error": STALE_LINK})
@@ -512,8 +584,11 @@ def build_char_router(
         else:
             if not body.names:
                 raise HTTPException(status_code=400, detail="Select at least one linked character.")
-            if len(body.names) > 25:
-                raise HTTPException(status_code=400, detail="Too many characters selected at once.")
+            if len(body.names) > MAX_PROMPT_BATCH:
+                raise HTTPException(
+                    status_code=400,
+                    detail=f"Select at most {MAX_PROMPT_BATCH} characters at once.",
+                )
             seen_names = set()
             for raw in body.names:
                 clean = str(raw or "").strip()
@@ -524,8 +599,11 @@ def build_char_router(
                 if owned is None:
                     raise HTTPException(status_code=403, detail=f"'{clean}' is not linked to your account.")
                 if owned["stale"]:
-                    raise HTTPException(status_code=409, detail=STALE_LINK)
-                targets.append(owned["name"])
+                    results.append({"name": owned["name"], "ok": False, "stale": True, "error": STALE_LINK})
+                else:
+                    targets.append(owned["name"])
+            if not targets and results:
+                raise HTTPException(status_code=409, detail=STALE_LINK)
             if not targets:
                 raise HTTPException(status_code=400, detail="Select at least one linked character.")
 
@@ -538,10 +616,19 @@ def build_char_router(
 
         actor = re.sub(r"[^A-Za-z0-9_.-]", "", str(user.get("username", "")))[:48] or "website"
         for char_name in targets:
-            reply = await dispatch_web_action(
-                "web_prompt",
-                {"name": char_name, "prompt": prompt_text, "actor": actor},
-            )
+            try:
+                reply = await dispatch_web_action(
+                    "web_prompt",
+                    {"name": char_name, "prompt": prompt_text, "actor": actor},
+                )
+            except HTTPException as exc:
+                results.append({
+                    "name": char_name,
+                    "ok": False,
+                    "timeout": exc.status_code == 504,
+                    "error": str(exc.detail),
+                })
+                continue
             if reply.get("ok"):
                 results.append({"name": char_name, "ok": True})
             else:
@@ -573,7 +660,8 @@ def build_char_router(
 
         limiter = get_rate_limiter()
         if not (
-            limiter.allow("char_pwd", f"{user['id']}:{client_key(request)}", limit=6, window_seconds=900)
+            limiter.allow("char_pwd_acct", str(user["id"]), limit=6, window_seconds=900)
+            and limiter.allow("char_pwd", f"{user['id']}:{client_key(request)}", limit=6, window_seconds=900)
             and limiter.allow("char_pwd_name", owned["name"].casefold(), limit=6, window_seconds=3600)
         ):
             raise HTTPException(status_code=429, detail="Too many password reset attempts. Wait a while.")
@@ -603,18 +691,19 @@ def build_char_router(
             )
 
         # Store the new fingerprint for THIS account only so its link stays fresh.
-        try:
-            updated_user = await asyncio.to_thread(
-                store.update_character_fingerprint,
-                user["id"],
-                owned["name"],
-                mudpass.pass_fingerprint(new_hash),
-            )
-        except accounts.AccountError as exc:
-            raise HTTPException(status_code=exc.status, detail=exc.message) from None
+        # If the character was unlinked concurrently, do not turn a succeeded reset into a 404.
+        updated_user = await asyncio.to_thread(
+            store.update_character_fingerprint,
+            user["id"],
+            owned["name"],
+            mudpass.pass_fingerprint(new_hash),
+        )
+        link_updated = updated_user is not None
+        if updated_user is None:
+            updated_user = await asyncio.to_thread(store.get_serialized_user, user["id"]) or user
 
         email_sent = False
-        if user.get("email"):
+        if user.get("email_verified") and user.get("email"):
             try:
                 email_sent = await asyncio.to_thread(
                     mailer.send_character_password_changed_email,
@@ -629,6 +718,7 @@ def build_char_router(
             "ok": True,
             "character": owned["name"],
             "user": updated_user,
+            "link_updated": link_updated,
             "email_sent": email_sent,
         }
 

@@ -1093,7 +1093,7 @@ static const char *prompt_current( CHAR_DATA *ch )
  * the string survives the player file, and a trailing %c so a colour code
  * in the prompt does not bleed into whatever prints next.
  */
-static void prompt_store( CHAR_DATA *ch, const char *format )
+void prompt_store( CHAR_DATA *ch, const char *format )
 {
     char buf[MAX_INPUT_LENGTH];
 

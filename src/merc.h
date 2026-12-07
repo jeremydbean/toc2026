@@ -1402,6 +1402,7 @@ bool  web_command_refuses args( ( const CHAR_DATA *ch, DO_FUN *fun ) );
 bool  is_divinely_warded args( ( CHAR_DATA *ch ) );
 void  divine_ward_backfire args( ( CHAR_DATA *ch, CHAR_DATA *victim ) );
 const char *default_prompt_text args( ( void ) );
+void        prompt_store        args( ( CHAR_DATA *ch, const char *format ) );
 
 #define PROMPT_MAX_LENGTH   160
 struct prompt_code
@@ -2825,6 +2826,9 @@ struct  pc_data
     /* Logins that have shown the timesofchaos.com notice (changes.c,
        WEB_NOTICE_TIMES). Saved as WebNotice, case 'W'. */
     sh_int web_notice;
+    /* First-login welcome pending for a website-created character (NEWBIE INFO
+       + Mudlet notice). Saved as WebWelcome 1 until shown once, case 'W'. */
+    bool web_welcome;
     /* Not saved: a tell scrollback for the length of the session. */
     char * tell_history [TELL_HISTORY_LINES];
     time_t              tell_history_when [TELL_HISTORY_LINES];

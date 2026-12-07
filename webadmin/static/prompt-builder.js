@@ -56,32 +56,45 @@
         R: "3014",
     };
 
-    const PRESETS = [
-        {
-            id: "minimal",
-            label: "Minimal",
-            desc: "Classic compact vitals",
-            value: "%C<%hhp %mm %vmv>%c ",
-        },
-        {
-            id: "full",
-            label: "Full Stats",
-            desc: "Current/max vitals, XP to level, and colour accents",
-            value: "{0A[%h/%Hhp]{00 {04[%m/%Mmn]{00 {06[%v/%Vmv]{00 {0D%exp{00 > ",
-        },
-        {
-            id: "explorer",
-            label: "Explorer",
-            desc: "Room name, vitals, and carried coins",
-            value: "{10%r{00 %C<%h/%Hhp %m/%Mmn %v/%Vmv>{00 {0D%gg %ss{00 > ",
-        },
-        {
-            id: "screenreader",
-            label: "Screen-Reader Friendly",
-            desc: "Plain words, no colour codes or brackets",
-            value: "HP %h of %H, Mana %m of %M, Move %v of %V: ",
-        },
-    ];
+    function buildPresets(promptMeta) {
+        const byName = new Map();
+        (promptMeta?.color_codes || []).forEach((c) => byName.set(c.name, c.code));
+        const code = (name, fallback = "") => byName.get(name) || fallback;
+        const reset = code("reset", "{00");
+        const hp = code("damage");
+        const mn = code("question");
+        const mv = code("tell");
+        const xp = code("hero");
+        const rm = code("room_name");
+        const defPrompt = promptMeta?.default || "%C<%hhp %mm %vmv>%c ";
+
+        return [
+            {
+                id: "minimal",
+                label: "Minimal",
+                desc: "Classic compact vitals",
+                value: defPrompt,
+            },
+            {
+                id: "full",
+                label: "Full Stats",
+                desc: "Current/max vitals, XP to level, and colour accents",
+                value: `${hp}[%h/%Hhp]${reset} ${mn}[%m/%Mmn]${reset} ${mv}[%v/%Vmv]${reset} ${xp}%exp${reset} > `,
+            },
+            {
+                id: "explorer",
+                label: "Explorer",
+                desc: "Room name, vitals, and carried coins",
+                value: `${rm}%r${reset} %C<%h/%Hhp %m/%Mmn %v/%Vmv>${reset} ${xp}%gg %ss${reset} > `,
+            },
+            {
+                id: "screenreader",
+                label: "Screen-Reader Friendly",
+                desc: "Plain words, no colour codes or brackets",
+                value: "HP %h of %H, Mana %m of %M, Move %v of %V: ",
+            },
+        ];
+    }
 
     function el(tag, props = {}, children = []) {
         const node = document.createElement(tag);
@@ -141,13 +154,24 @@
     }
 
     // Parse a gameplay prompt string into styled spans matching write_prompt() + color_convert().
-    function renderPromptRuns(pattern, colorMeta, palette) {
+    function renderPromptRuns(pattern, colorMeta, palette, isStaff = false) {
         const slotColor = new Map();
+        const byName = new Map();
         (colorMeta || []).forEach((entry) => {
-            slotColor.set(entry.code.toUpperCase(), palette[entry.default_color] || palette.plain);
+            const c = palette[entry.default_color] || palette.plain;
+            slotColor.set(entry.code.toUpperCase(), c);
+            byName.set(entry.name, entry);
         });
-        const regularColor = palette.bright_grey;
-        const highlightColor = palette.white;
+        const regEntry = byName.get("regular");
+        const hiEntry = byName.get("highlight");
+        const regularColor = palette[regEntry?.default_color] || palette.plain;
+        const highlightColor = palette[hiEntry?.default_color] || palette.white;
+        const resetCode = (byName.get("reset")?.code || "{00").toUpperCase();
+        const boldCodes = new Set(
+            (colorMeta || [])
+                .filter((e) => e.default_color === "white" || e.default_color === "yellow")
+                .map((e) => e.code.toUpperCase())
+        );
 
         const spans = [];
         let curColor = regularColor;
@@ -163,7 +187,9 @@
 
         for (let i = 0; i < pattern.length; i++) {
             const ch = pattern[i];
-            if (ch === "%" && i + 1 < pattern.length) {
+            if (ch === "%") {
+                // Lone trailing '%' is not printed by write_prompt().
+                if (i + 1 >= pattern.length) break;
                 const next = pattern[++i];
                 if (next === "%") {
                     buf += "%";
@@ -175,6 +201,9 @@
                     flush();
                     curColor = highlightColor;
                     curBold = true;
+                } else if (next === "R") {
+                    // Room vnum renders only for staff; mortals see nothing.
+                    if (isStaff) buf += SAMPLE.R;
                 } else if (Object.prototype.hasOwnProperty.call(SAMPLE, next)) {
                     buf += SAMPLE[next];
                 }
@@ -184,12 +213,12 @@
                 const code = `{${pattern.slice(i + 1, i + 3).toUpperCase()}`;
                 i += 2;
                 flush();
-                if (code === "{00") {
+                if (code === resetCode) {
                     curColor = regularColor;
                     curBold = false;
                 } else {
                     curColor = slotColor.get(code) || regularColor;
-                    curBold = code === "{09" || code === "{03" || code === "{0D";
+                    curBold = boldCodes.has(code);
                 }
                 continue;
             }
@@ -245,6 +274,7 @@
         function syncPreview() {
             const len = currentValue.length;
             const usingDefault = currentValue.length === 0;
+            const isStaff = Boolean(getUser()?.is_admin);
             counter.textContent = usingDefault
                 ? `0 / ${maxLen} (using game default)`
                 : `${len} / ${maxLen} characters`;
@@ -253,11 +283,11 @@
             const effective = usingDefault ? defaultPrompt : currentValue;
             previewDark.replaceChildren(
                 el("span", { className: "pb-preview-tag", text: "DARK" }),
-                el("code", { className: "pb-preview-code" }, renderPromptRuns(effective, promptMeta.color_codes, COLOR_SWATCH_DARK)),
+                el("code", { className: "pb-preview-code" }, renderPromptRuns(effective, promptMeta.color_codes, COLOR_SWATCH_DARK, isStaff)),
             );
             previewLight.replaceChildren(
                 el("span", { className: "pb-preview-tag", text: "LIGHT" }),
-                el("code", { className: "pb-preview-code" }, renderPromptRuns(effective, promptMeta.color_codes, COLOR_SWATCH_LIGHT)),
+                el("code", { className: "pb-preview-code" }, renderPromptRuns(effective, promptMeta.color_codes, COLOR_SWATCH_LIGHT, isStaff)),
             );
         }
 
@@ -270,9 +300,10 @@
 
         input.addEventListener("input", () => setValue(input.value));
 
-        // Presets row
+        // Presets row (derived from creation.json's prompt metadata)
+        const presets = buildPresets(promptMeta);
         const presetRow = el("div", { className: "pb-presets", attrs: { role: "group", "aria-label": "Prompt presets" } }, [
-            ...PRESETS.map((p) => el("button", {
+            ...presets.map((p) => el("button", {
                 type: "button",
                 className: "button button-secondary compact",
                 title: p.desc,
@@ -434,7 +465,12 @@
                         disabled: isStale,
                         on: {
                             change: (e) => {
-                                S.selectAll = false;
+                                // Seed the set before leaving all-mode so unticking one
+                                // character keeps every other live character ticked.
+                                if (S.selectAll) {
+                                    S.selectedNames = new Set(live.map((x) => x.name));
+                                    S.selectAll = false;
+                                }
                                 if (e.target.checked) S.selectedNames.add(c.name);
                                 else S.selectedNames.delete(c.name);
                                 renderStandalone();
@@ -498,6 +534,9 @@
                 json: { prompt: S.prompt, names },
             });
             S.results = res.results || [];
+            if (S.results.some((r) => r.stale) && window.TocPortal?.refreshUser) {
+                await window.TocPortal.refreshUser();
+            }
             if (window.TocApp?.toast) {
                 const okCount = S.results.filter((r) => r.ok).length;
                 window.TocApp.toast(
@@ -507,6 +546,9 @@
             }
         } catch (err) {
             S.error = err.message || "Could not apply prompt.";
+            if (err.status === 409 && window.TocPortal?.refreshUser) {
+                await window.TocPortal.refreshUser();
+            }
         } finally {
             S.applying = false;
             renderStandalone();
@@ -552,7 +594,7 @@
 
     window.TocPromptBuilder = {
         mount,
-        PRESETS,
+        buildPresets,
     };
 
     init();

@@ -20,6 +20,7 @@ void char_create_apply_race( CHAR_DATA *ch, int race );
 void char_create_apply_sex( CHAR_DATA *ch, int sex );
 void char_create_apply_class_skills( CHAR_DATA *ch, int iClass, int alignment );
 void char_create_finalize_level1( CHAR_DATA *ch );
+void char_create_send_welcome( CHAR_DATA *ch );
 
 /* Helpers exposed by comm.c for web queue actions. */
 bool check_parse_name( char *name );

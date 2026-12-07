@@ -117,11 +117,14 @@ never puts a plaintext game password on disk.
 * **Create Character wizard (`/#create`, `POST /api/create`).** Driven by
   `merc --dump-creation-data` -> `webadmin/static/data/creation.json` (plus
   separate hand-written flavour in `creation_flavour.json`) and live skill help
-  via `/api/help/{topic}`. Requires a confirmed email address and enforces a
-  daily per-account limit (`TOC_WEB_CREATE_DAILY_LIMIT`, default 3). Passwords
-  are hashed with SHA-512 crypt before queueing. The game runs the exact same
-  name, ban, refusal, and level-1 setup code as telnet creation; on success, the
-  new character is linked to the account automatically.
+  via `/api/help/{topic}`. `GET /api/create/data` is public so visitors can
+  browse races, classes, skills, and options before registering; creating a
+  character requires a confirmed email address and counts successful creates
+  against a SQLite-backed daily per-account limit (`TOC_WEB_CREATE_DAILY_LIMIT`,
+  default 3). Passwords are hashed with SHA-512 crypt before queueing. The game
+  runs the exact same name, ban, refusal, level-1 setup, and first-login
+  welcome (`WebWelcome`) code as telnet creation; on success, the new character
+  is linked to the account automatically.
 * **Game options (`POST /api/account/characters/{name}/options`, `web_options`).**
   Chosen in the wizard (defaulting to the game's defaults) and optionally
   updatable on verified linked characters.

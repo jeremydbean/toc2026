@@ -156,9 +156,13 @@ class WebCreateLiveTests(unittest.TestCase):
             self.assertNotIn(pw_hash, server_log)
             self.assertNotIn(pw, server_log)
 
-            # 3. Log in as the web-created character, verify Mud School & outfit, then quit
+            # 3. First login as the web-created character: verify first-login NEWBIE INFO & Mudlet notice,
+            #    Mud School & outfit, then quit.
             with mud.connect() as c_web:
                 login(c_web, "Zwebrefa", pw)
+                first_transcript = c_web.transcript
+                self.assertIn("[Mudlet]", first_transcript)
+                self.assertIn("NEWBIE", first_transcript.upper())
                 c_web.buffer = ""
                 c_web.send("look")
                 c_web.expect("mud school", "entrance to mud school", "classroom", timeout=10)
@@ -170,7 +174,16 @@ class WebCreateLiveTests(unittest.TestCase):
 
             p_tel = (mud.root / "player" / "Ztelrefa").read_text(encoding="latin-1")
             p_web = (mud.root / "player" / "Zwebrefa").read_text(encoding="latin-1")
+            # WebWelcome flag must have been cleared after first login so save matches telnet byte-for-byte
+            self.assertNotIn("WebWelcome", p_web)
             self.assertEqual(normalize_pfile(p_tel), normalize_pfile(p_web))
+
+            # 4. Second login must NOT repeat the [Mudlet] creation notice
+            with mud.connect() as c_web2:
+                login(c_web2, "Zwebrefa", pw)
+                self.assertNotIn("[Mudlet]", c_web2.transcript)
+                c_web2.send("quit")
+                c_web2.expect("good things", "reconsider", timeout=10)
 
     def test_web_create_applies_options_and_tutorial(self) -> None:
         pw_hash = mudpass.make_sha512_hash("Zwizopt55")
@@ -261,6 +274,57 @@ class WebCreateLiveTests(unittest.TestCase):
             for refused in ("Zelfmonk", "Zdwarfnecro", "Zbadhasha", "Zbadrace", "Fido"):
                 self.assertFalse((mud.root / "player" / refused).exists(), refused)
 
+            # 1-char salt SHA-512 crypt hash ($6$a$<86 chars>, 91 chars total) must be accepted
+            short_salt_hash = "$6$a$" + "A" * 86
+            ok_short_salt = send_web_action(mud, "web_create", {
+                "name": "Zshortsalt",
+                "pwdhash": short_salt_hash,
+                "race": "human",
+                "sex": "m",
+                "class": "warrior",
+                "align": "n",
+            })
+            self.assertEqual(ok_short_salt, {"ok": True})
+
+            # Expired queue actions must be refused without mutating anything
+            past = str(int(time.time()) - 60)
+            exp_create = send_web_action(mud, "web_create", {
+                "name": "Zexpiredch",
+                "pwdhash": good_hash,
+                "race": "human",
+                "sex": "m",
+                "class": "warrior",
+                "align": "n",
+                "expires": past,
+            })
+            self.assertFalse(exp_create.get("ok"))
+            self.assertIn("expired", exp_create.get("error", "").lower())
+            self.assertFalse((mud.root / "player" / "Zexpiredch").exists())
+
+            exp_opts = send_web_action(mud, "web_options", {
+                "name": "Ztakenone",
+                "brief": "1",
+                "expires": past,
+            })
+            self.assertFalse(exp_opts.get("ok"))
+            self.assertIn("expired", exp_opts.get("error", "").lower())
+
+            exp_prompt = send_web_action(mud, "web_prompt", {
+                "name": "Ztakenone",
+                "prompt": "<EXPIRED> ",
+                "expires": past,
+            })
+            self.assertFalse(exp_prompt.get("ok"))
+            self.assertIn("expired", exp_prompt.get("error", "").lower())
+
+            exp_pwd = send_web_action(mud, "web_password", {
+                "name": "Ztakenone",
+                "pwdhash": mudpass.make_sha512_hash("Zneverapplied1"),
+                "expires": past,
+            })
+            self.assertFalse(exp_pwd.get("ok"))
+            self.assertIn("expired", exp_pwd.get("error", "").lower())
+
     def test_web_options_online_and_offline(self) -> None:
         pw = "Zweboptpw1"
         pw_hash = mudpass.make_sha512_hash(pw)
@@ -294,6 +358,21 @@ class WebCreateLiveTests(unittest.TestCase):
             # Online update while logged in
             with mud.connect() as c:
                 login(c, "Zoptlive", pw)
+                # Atomic refusal: valid option + invalid option must fail and leave online char untouched
+                bad_online = send_web_action(mud, "web_options", {
+                    "name": "Zoptlive",
+                    "screenreader": "1",
+                    "scroll": "5",
+                    "actor": "testacct",
+                })
+                self.assertFalse(bad_online.get("ok"))
+                c.buffer = ""
+                c.send("save")
+                c.expect("saving", timeout=10)
+                p_mid = (mud.root / "player" / "Zoptlive").read_text(encoding="latin-1")
+                self.assertNotIn("ScreenReader 1", p_mid)
+
+                # Now send a valid online update
                 self.assertEqual(
                     send_web_action(mud, "web_options", {
                         "name": "Zoptlive",
@@ -304,6 +383,14 @@ class WebCreateLiveTests(unittest.TestCase):
                     {"ok": True},
                 )
                 c.expect("game options were updated", timeout=10)
+                # Verify another atomic refusal does NOT revert screenreader=1
+                bad_online2 = send_web_action(mud, "web_options", {
+                    "name": "Zoptlive",
+                    "screenreader": "0",
+                    "combat": "invalidmode",
+                    "actor": "testacct",
+                })
+                self.assertFalse(bad_online2.get("ok"))
                 c.send("quit")
                 c.expect("good things", "reconsider", timeout=10)
 

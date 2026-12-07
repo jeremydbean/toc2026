@@ -674,6 +674,25 @@ void char_create_finalize_level1( CHAR_DATA *ch )
     tutorial_new_character( ch );
 }
 
+void char_create_send_welcome( CHAR_DATA *ch )
+{
+    char topic[32];
+    int save_lines;
+
+    send_to_char( "\n\r", ch );
+    save_lines = ch->lines;
+    ch->lines = 0; /* bypass pager -- player can't press Enter yet */
+    toc_strlcpy( topic, "NEWBIE INFO", sizeof(topic) );
+    do_help( ch, topic );
+    ch->lines = save_lines;
+    /* Mudlet's listing asks that a game's interface be named at
+       character creation with the way to turn it off (2026-11-07). */
+    send_to_char( "\n\r{0E[Mudlet]{00 Playing in Mudlet? The Times of Chaos interface -- map,\n\r"
+                  "gauges and chat -- installs itself. Type {0FTOCGUI OFF{00 to hide it and\n\r"
+                  "{0FTOCGUI ON{00 to bring it back. HELP MUDLET says more.\n\r", ch );
+    send_to_char( "\n\r", ch );
+}
+
 /* ------------------------------------------------------------------ */
 /* Web queue payload decoding, result JSON, and validation helpers.    */
 /* ------------------------------------------------------------------ */
@@ -822,7 +841,8 @@ bool web_pwdhash_valid( const char *hash )
     if ( hash == NULL )
         return false;
     total_len = strlen( hash );
-    if ( total_len < 92 || total_len >= PASSWORD_HASH_MAX )
+    /* Minimum: "$6$" (3) + 1-char salt (1) + "$" (1) + 86-char digest (86) = 91. */
+    if ( total_len < 91 || total_len >= PASSWORD_HASH_MAX )
         return false;
     if ( strchr( hash, '~' ) != NULL )
         return false;
@@ -870,12 +890,11 @@ bool web_pwdhash_valid( const char *hash )
     return digest_len == 86;
 }
 
-bool web_prompt_apply( CHAR_DATA *ch, const char *format, char *err, size_t err_size )
+static bool web_prompt_validate( const char *format, char *err, size_t err_size )
 {
-    char buf[MAX_INPUT_LENGTH];
     const unsigned char *p;
 
-    if ( ch == NULL || format == NULL )
+    if ( format == NULL )
     {
         if ( err != NULL && err_size > 0 )
             toc_strlcpy( err, "Invalid prompt.", err_size );
@@ -903,21 +922,40 @@ bool web_prompt_apply( CHAR_DATA *ch, const char *format, char *err, size_t err_
         }
     }
 
-    if ( format[0] == '\0' )
+    return true;
+}
+
+bool web_prompt_apply( CHAR_DATA *ch, const char *format, char *err, size_t err_size )
+{
+    if ( ch == NULL || !web_prompt_validate( format, err, err_size ) )
+        return false;
+
+    prompt_store( ch, format );
+    return true;
+}
+
+static bool web_payload_expired( const char *payload, char *err, size_t err_size )
+{
+    char val[32];
+    char *end = NULL;
+    long exp;
+
+    if ( !web_kv_get( payload, "expires", val, sizeof(val) ) || val[0] == '\0' )
+        return false;
+
+    errno = 0;
+    exp = strtol( val, &end, 10 );
+    if ( errno != 0 || end == val || *end != '\0' || exp <= 0 )
     {
-        free_string( ch->prompt );
-        ch->prompt = str_dup( "" );
+        toc_strlcpy( err, "Invalid request expiry.", err_size );
         return true;
     }
-
-    toc_strlcpy( buf, format, sizeof(buf) );
-    smash_tilde( buf );
-    if ( buf[0] != '\0' && str_suffix( "%c", buf ) )
-        toc_strlcat( buf, "%c", sizeof(buf) );
-
-    free_string( ch->prompt );
-    ch->prompt = str_dup( buf );
-    return true;
+    if ( (long) current_time > exp )
+    {
+        toc_strlcpy( err, "That website request expired before the game could run it. Please try again.", err_size );
+        return true;
+    }
+    return false;
 }
 
 static bool parse_bool_flag( const char *val, bool *out )
@@ -936,7 +974,7 @@ static bool parse_bool_flag( const char *val, bool *out )
 }
 
 static bool apply_act_option( CHAR_DATA *ch, const char *payload, const char *key,
-                              long bit, bool invert, char *err, size_t err_size )
+                              long bit, bool invert, bool commit, char *err, size_t err_size )
 {
     char val[32];
     bool on;
@@ -950,6 +988,8 @@ static bool apply_act_option( CHAR_DATA *ch, const char *payload, const char *ke
         toc_strlcpy( err, msg, err_size );
         return false;
     }
+    if ( !commit )
+        return true;
     if ( invert )
         on = !on;
     if ( on )
@@ -960,7 +1000,7 @@ static bool apply_act_option( CHAR_DATA *ch, const char *payload, const char *ke
 }
 
 static bool apply_comm_option( CHAR_DATA *ch, const char *payload, const char *key,
-                               long bit, char *err, size_t err_size )
+                               long bit, bool commit, char *err, size_t err_size )
 {
     char val[32];
     bool on;
@@ -974,6 +1014,8 @@ static bool apply_comm_option( CHAR_DATA *ch, const char *payload, const char *k
         toc_strlcpy( err, msg, err_size );
         return false;
     }
+    if ( !commit )
+        return true;
     if ( on )
         SET_BIT( ch->comm, bit );
     else
@@ -981,7 +1023,8 @@ static bool apply_comm_option( CHAR_DATA *ch, const char *payload, const char *k
     return true;
 }
 
-bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t err_size )
+static bool process_options_kv( CHAR_DATA *ch, const char *payload, bool commit,
+                                char *err, size_t err_size )
 {
     char val[MAX_INPUT_LENGTH];
     bool on;
@@ -989,22 +1032,22 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
     if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || payload == NULL )
         return false;
 
-    if ( !apply_act_option( ch, payload, "autoassist",    PLR_AUTOASSIST,    false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "autoexit",      PLR_AUTOEXIT,      false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "autogold",      PLR_AUTOGOLD,      false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "autoloot",      PLR_AUTOLOOT,      false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "autosac",       PLR_AUTOSAC,       false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "autosplit",     PLR_AUTOSPLIT,     false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "nosummon",      PLR_NOSUMMON,      false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "nofollow",      PLR_NOFOLLOW,      false, err, err_size ) ) return false;
-    if ( !apply_act_option( ch, payload, "damagenumbers", PLR_DAMAGE_NUMBERS, false, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autoassist",    PLR_AUTOASSIST,     false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autoexit",      PLR_AUTOEXIT,       false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autogold",      PLR_AUTOGOLD,       false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autoloot",      PLR_AUTOLOOT,       false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autosac",       PLR_AUTOSAC,        false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "autosplit",     PLR_AUTOSPLIT,      false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "nosummon",      PLR_NOSUMMON,       false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "nofollow",      PLR_NOFOLLOW,       false, commit, err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "damagenumbers", PLR_DAMAGE_NUMBERS, false, commit, err, err_size ) ) return false;
     /* noloot ON means PLR_CANLOOT is cleared (corpse protected). */
-    if ( !apply_act_option( ch, payload, "noloot",        PLR_CANLOOT,       true,  err, err_size ) ) return false;
+    if ( !apply_act_option( ch, payload, "noloot",        PLR_CANLOOT,        true,  commit, err, err_size ) ) return false;
 
-    if ( !apply_comm_option( ch, payload, "brief",     COMM_BRIEF,   err, err_size ) ) return false;
-    if ( !apply_comm_option( ch, payload, "compact",   COMM_COMPACT, err, err_size ) ) return false;
-    if ( !apply_comm_option( ch, payload, "combine",   COMM_COMBINE, err, err_size ) ) return false;
-    if ( !apply_comm_option( ch, payload, "prompt_on", COMM_PROMPT,  err, err_size ) ) return false;
+    if ( !apply_comm_option( ch, payload, "brief",     COMM_BRIEF,   commit, err, err_size ) ) return false;
+    if ( !apply_comm_option( ch, payload, "compact",   COMM_COMPACT, commit, err, err_size ) ) return false;
+    if ( !apply_comm_option( ch, payload, "combine",   COMM_COMBINE, commit, err, err_size ) ) return false;
+    if ( !apply_comm_option( ch, payload, "prompt_on", COMM_PROMPT,  commit, err, err_size ) ) return false;
 
     if ( web_kv_get( payload, "color", val, sizeof(val) ) )
     {
@@ -1013,7 +1056,8 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
             toc_strlcpy( err, "Invalid value for option color.", err_size );
             return false;
         }
-        ch->pcdata->color = on;
+        if ( commit )
+            ch->pcdata->color = on;
     }
 
     if ( web_kv_get( payload, "screenreader", val, sizeof(val) ) )
@@ -1023,22 +1067,26 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
             toc_strlcpy( err, "Invalid value for option screenreader.", err_size );
             return false;
         }
-        ch->pcdata->screenreader = on;
+        if ( commit )
+            ch->pcdata->screenreader = on;
     }
 
     if ( web_kv_get( payload, "combat", val, sizeof(val) ) )
     {
+        int level;
         if ( !str_cmp( val, "full" ) )
-            ch->pcdata->combat_verbosity = 0;
+            level = 0;
         else if ( !str_cmp( val, "brief" ) )
-            ch->pcdata->combat_verbosity = 1;
+            level = 1;
         else if ( !str_cmp( val, "quiet" ) )
-            ch->pcdata->combat_verbosity = 2;
+            level = 2;
         else
         {
             toc_strlcpy( err, "Combat verbosity must be full, brief, or quiet.", err_size );
             return false;
         }
+        if ( commit )
+            ch->pcdata->combat_verbosity = level;
     }
 
     if ( web_kv_get( payload, "scroll", val, sizeof(val) ) )
@@ -1049,7 +1097,8 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
             toc_strlcpy( err, "Scroll lines must be 0 (off) or between 10 and 100.", err_size );
             return false;
         }
-        ch->lines = ( lines == 0 ) ? 0 : ( lines - 2 );
+        if ( commit )
+            ch->lines = ( lines == 0 ) ? 0 : ( lines - 2 );
     }
 
     if ( web_kv_get( payload, "wimpy", val, sizeof(val) ) )
@@ -1063,7 +1112,8 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
             toc_strlcpy( err, msg, err_size );
             return false;
         }
-        ch->wimpy = wimpy;
+        if ( commit )
+            ch->wimpy = wimpy;
     }
 
     if ( web_kv_get( payload, "tutorial", val, sizeof(val) ) )
@@ -1073,16 +1123,32 @@ bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t
             toc_strlcpy( err, "Invalid value for option tutorial.", err_size );
             return false;
         }
-        ch->pcdata->tutorial_on = on;
+        if ( commit )
+            ch->pcdata->tutorial_on = on;
     }
 
     if ( web_kv_get( payload, "prompt", val, sizeof(val) ) )
     {
-        if ( !web_prompt_apply( ch, val, err, err_size ) )
+        if ( commit )
+        {
+            if ( !web_prompt_apply( ch, val, err, err_size ) )
+                return false;
+        }
+        else if ( !web_prompt_validate( val, err, err_size ) )
+        {
             return false;
+        }
     }
 
     return true;
+}
+
+/* Two-pass atomic application: validate every option before mutating ch. */
+bool web_apply_options_kv( CHAR_DATA *ch, const char *payload, char *err, size_t err_size )
+{
+    if ( !process_options_kv( ch, payload, false, err, err_size ) )
+        return false;
+    return process_options_kv( ch, payload, true, err, err_size );
 }
 
 static void sanitize_log_label( const char *src, char *dst, size_t dst_size )
@@ -1132,6 +1198,14 @@ void web_action_create( const char *id, const char *hex_payload )
     if ( !web_hex_decode( hex_payload, payload, sizeof(payload) ) )
     {
         web_result_error( id, "Malformed character creation request." );
+        return;
+    }
+
+    err[0] = '\0';
+    if ( web_payload_expired( payload, err, sizeof(err) ) )
+    {
+        memset( payload, 0, sizeof(payload) );
+        web_result_error( id, err );
         return;
     }
 
@@ -1280,35 +1354,30 @@ void web_action_create( const char *id, const char *hex_payload )
     free_string( ch->pcdata->pwd );
     ch->pcdata->pwd = str_dup( pwdhash );
     memset( pwdhash, 0, sizeof(pwdhash) );
-    memset( payload, 0, sizeof(payload) );
 
-    /* Re-decode non-secret options cleanly? Keep options from before wipe:
-       we decode options BEFORE wiping payload! Let's apply setup first,
-       then options, then wipe. Re-decode from hex_payload for options. */
     char_create_apply_race( ch, race );
     char_create_apply_sex( ch, sex );
     char_create_apply_class_skills( ch, iClass, alignment );
     char_create_finalize_level1( ch );
+    /* Show NEWBIE INFO and the Mudlet notice on their first real login. */
+    ch->pcdata->web_welcome = true;
 
     school = get_room_index( ROOM_VNUM_SCHOOL );
     ch->in_room = school != NULL ? school : get_room_index( ROOM_VNUM_TEMPLE );
 
-    if ( web_hex_decode( hex_payload, payload, sizeof(payload) ) )
+    err[0] = '\0';
+    if ( !web_apply_options_kv( ch, payload, err, sizeof(err) ) )
     {
-        err[0] = '\0';
-        if ( !web_apply_options_kv( ch, payload, err, sizeof(err) ) )
-        {
-            memset( payload, 0, sizeof(payload) );
-            ch->in_room = NULL;
-            SET_DESC_REF( ch, desc, NULL );
-            SET_CHAR_REF( (&standin), character, NULL );
-            mem_standin_end( &standin );
-            free_char( ch );
-            web_result_error( id, err[0] != '\0' ? err : "Invalid character option." );
-            return;
-        }
         memset( payload, 0, sizeof(payload) );
+        ch->in_room = NULL;
+        SET_DESC_REF( ch, desc, NULL );
+        SET_CHAR_REF( (&standin), character, NULL );
+        mem_standin_end( &standin );
+        free_char( ch );
+        web_result_error( id, err[0] != '\0' ? err : "Invalid character option." );
+        return;
     }
+    memset( payload, 0, sizeof(payload) );
 
     SET_DESC_REF( ch, desc, NULL );
     SET_CHAR_REF( (&standin), character, NULL );
@@ -1391,6 +1460,13 @@ void web_action_options( const char *id, const char *hex_payload )
     if ( !web_hex_decode( hex_payload, payload, sizeof(payload) ) )
     {
         web_result_error( id, "Malformed options request." );
+        return;
+    }
+
+    err[0] = '\0';
+    if ( web_payload_expired( payload, err, sizeof(err) ) )
+    {
+        web_result_error( id, err );
         return;
     }
 
@@ -1484,6 +1560,13 @@ void web_action_prompt( const char *id, const char *hex_payload )
         return;
     }
 
+    err[0] = '\0';
+    if ( web_payload_expired( payload, err, sizeof(err) ) )
+    {
+        web_result_error( id, err );
+        return;
+    }
+
     if ( !web_kv_get( payload, "name", raw_name, sizeof(raw_name) )
       || !web_valid_player_name( raw_name ) )
     {
@@ -1568,6 +1651,7 @@ void web_action_password( const char *id, const char *hex_payload )
     char fname[MAX_INPUT_LENGTH];
     char tmpname[MAX_INPUT_LENGTH];
     char linebuf[4096];
+    char err[256];
     char logline[MAX_STRING_LENGTH];
     FILE *fpin;
     FILE *fpout;
@@ -1580,6 +1664,14 @@ void web_action_password( const char *id, const char *hex_payload )
     if ( !web_hex_decode( hex_payload, payload, sizeof(payload) ) )
     {
         web_result_error( id, "Malformed password reset request." );
+        return;
+    }
+
+    err[0] = '\0';
+    if ( web_payload_expired( payload, err, sizeof(err) ) )
+    {
+        memset( payload, 0, sizeof(payload) );
+        web_result_error( id, err );
         return;
     }
 

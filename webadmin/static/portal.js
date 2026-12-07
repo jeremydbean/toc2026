@@ -515,6 +515,7 @@
         byId("reset-char-pwd-new2").value = "";
         byId("reset-char-pwd-err").textContent = "";
         dlg.showModal();
+        byId("reset-char-pwd-web")?.focus();
     }
 
     function renderArmory(arm) {
@@ -1569,6 +1570,12 @@
                 toast(`In-game password updated for ${charName}.`, "success");
             } catch (err) {
                 errEl.textContent = err.message || "Could not reset game password.";
+                if (err.status === 409) {
+                    byId("reset-char-pwd-dialog").close();
+                    await loadMe(false);
+                    void loadCharactersView();
+                    toast(err.message || "Link is stale; please re-verify this character.", "error");
+                }
             } finally {
                 submitBtn.disabled = false;
             }

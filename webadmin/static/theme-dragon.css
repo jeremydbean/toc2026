@@ -1251,6 +1251,7 @@ table tbody tr:hover { background: rgba(232, 69, 44, 0.07); }
 .wiz-feedback { font-size: 0.82rem; padding: 8px 10px; border: 1px dashed var(--toc-rule); background: var(--surface-2); }
 .wiz-feedback-ok { border-color: var(--green); color: var(--green); }
 .wiz-feedback-bad { border-color: var(--red); color: var(--red); }
+.wiz-feedback-error { border-color: var(--amber); color: var(--amber); }
 .wiz-rules-list { margin: 6px 0 0; padding-left: 18px; font-size: 0.8rem; color: var(--muted); }
 .wiz-review-name { font-size: 1.35rem; text-transform: uppercase; letter-spacing: 0.06em; }
 .wiz-review-grid {
@@ -1292,6 +1293,12 @@ table tbody tr:hover { background: rgba(232, 69, 44, 0.07); }
     background: #efeae0;
     color: #1d1917;
 }
+[data-theme="light"] .wiz-pill-good { border-color: var(--green); color: var(--green); }
+[data-theme="light"] .wiz-pill-warn { border-color: var(--amber); color: var(--amber); }
+[data-theme="light"] .wiz-pill-aff { border-color: var(--toc-flame); color: var(--toc-flame); }
+[data-theme="light"] .wiz-feedback-ok { border-color: var(--green); color: var(--green); }
+[data-theme="light"] .wiz-feedback-bad { border-color: var(--red); color: var(--red); }
+[data-theme="light"] .wiz-feedback-error { border-color: var(--amber); color: var(--amber); }
 [data-theme="light"] .wiz-skill-chip.is-starting {
     background: rgba(199, 53, 31, 0.14);
 }
@@ -1301,7 +1308,7 @@ table tbody tr:hover { background: rgba(232, 69, 44, 0.07); }
 
 .wiz-opt-groups {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     gap: 14px;
 }
 .wiz-opt-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }

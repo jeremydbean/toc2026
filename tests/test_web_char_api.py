@@ -153,7 +153,17 @@ class WebCharApiTestCase(unittest.TestCase):
         return stop, seen_lines
 
     def test_create_endpoints_require_auth_and_same_origin(self) -> None:
-        self.assertEqual(self.client.get("/api/create/data").status_code, 401)
+        # GET /api/create/data is public read-only so guests can explore before signing up
+        pub = self.client.get("/api/create/data")
+        self.assertEqual(pub.status_code, 200)
+        pub_data = pub.json()
+        self.assertIn("races", pub_data)
+        self.assertIn("classes", pub_data)
+        self.assertIn("flavour", pub_data)
+        self.assertNotIn("email_verified", pub_data)
+        self.assertNotIn("daily_limit", pub_data)
+
+        # Mutating and advisory check endpoints still require auth + same-origin
         self.assertEqual(
             self.client.post("/api/create/check-name", json={"name": "Zhero"}, headers=SAME_ORIGIN).status_code,
             401,
@@ -180,6 +190,24 @@ class WebCharApiTestCase(unittest.TestCase):
             ).status_code,
             403,
         )
+
+    def test_option_defaults_derived_from_creation_json_not_flavour(self) -> None:
+        raw_flavour = json.loads(char_api.CREATION_FLAVOUR_PATH.read_text(encoding="utf-8"))
+        for grp in raw_flavour["options_groups"]:
+            for item in grp["options"]:
+                self.assertNotIn("default", item, f"flavour should not hand-copy default for {item['key']}")
+
+        data = self.client.get("/api/create/data").json()
+        by_key = {
+            item["key"]: item["default"]
+            for grp in data["flavour"]["options_groups"]
+            for item in grp["options"]
+        }
+        self.assertEqual(by_key["autoexit"], True)
+        self.assertEqual(by_key["brief"], False)
+        self.assertEqual(by_key["scroll"], 24)
+        self.assertEqual(by_key["combat"], "full")
+        self.assertEqual(by_key["tutorial"], True)
 
     def test_create_data_and_advisory_name_check(self) -> None:
         self._register_and_verify()
@@ -230,6 +258,9 @@ class WebCharApiTestCase(unittest.TestCase):
             self.assertEqual(action, "web_create")
             self.assertTrue(fields["pwdhash"].startswith("$6$"))
             self.assertTrue(mudpass.password_matches(plaintext_pw, fields["pwdhash"]))
+            # Queue payload includes expires=<epoch> deadline
+            self.assertIn("expires", fields)
+            self.assertGreater(int(fields["expires"]), int(time.time()) - 2)
             # Simulate game saving the player file with that exact hash
             write_player(self.player_dir, "Zforgedhero", fields["pwdhash"], level=1)
             return {"ok": True}
@@ -290,15 +321,52 @@ class WebCharApiTestCase(unittest.TestCase):
         self.assertEqual(refused.status_code, 400)
         self.assertIn("Dwarf or Human", refused.json()["detail"])
 
-        # Daily cap of 2
+        # Daily cap of 2: failures/bad names do NOT burn it, and it persists across limiter resets (SQLite)
         with mock.patch.dict(os.environ, {"TOC_WEB_CREATE_DAILY_LIMIT": "2"}):
+            # Bad name format rejected locally before hitting queue or daily cap
+            bad_name = self.client.post(
+                "/api/create",
+                json={
+                    "name": "Zbad1",
+                    "password": "Zpass123",
+                    "password_confirm": "Zpass123",
+                    "race": "human",
+                    "sex": "m",
+                    "class_name": "warrior",
+                    "alignment": "n",
+                },
+                headers=SAME_ORIGIN,
+            )
+            self.assertEqual(bad_name.status_code, 400)
+
+            fail_once = {"done": False}
+
             def handle_ok(action: str, fields: dict[str, str]) -> dict:
+                if fields["name"] == "Zrefusedbygame" and not fail_once["done"]:
+                    fail_once["done"] = True
+                    return {"ok": False, "error": "That name is not allowed."}
                 name = fields["name"][0].upper() + fields["name"][1:].lower()
                 write_player(self.player_dir, name, fields["pwdhash"], level=1)
                 return {"ok": True}
 
             stop, _ = self._start_queue_responder(handle_ok)
             try:
+                # Game refusal must NOT consume the daily cap
+                game_ref = self.client.post(
+                    "/api/create",
+                    json={
+                        "name": "Zrefusedbygame",
+                        "password": "Zpass123",
+                        "password_confirm": "Zpass123",
+                        "race": "human",
+                        "sex": "m",
+                        "class_name": "warrior",
+                        "alignment": "n",
+                    },
+                    headers=SAME_ORIGIN,
+                )
+                self.assertEqual(game_ref.status_code, 400)
+
                 for cname in ("Zcapone", "Zcaptwo"):
                     ok = self.client.post(
                         "/api/create",
@@ -315,22 +383,48 @@ class WebCharApiTestCase(unittest.TestCase):
                     )
                     self.assertEqual(ok.status_code, 200, ok.text)
 
-                third = self.client.post(
-                    "/api/create",
-                    json={
-                        "name": "Zcapthree",
-                        "password": "Zpass123",
-                        "password_confirm": "Zpass123",
-                        "race": "human",
-                        "sex": "m",
-                        "class_name": "warrior",
-                        "alignment": "n",
-                    },
-                    headers=SAME_ORIGIN,
-                )
-                self.assertEqual(third.status_code, 429)
+                # Even with a brand-new in-memory RateLimiter (simulating web server restart),
+                # the SQLite-backed daily cap still blocks the 3rd create.
+                with mock.patch.object(server, "auth_rate_limiter", accounts.RateLimiter()):
+                    third = self.client.post(
+                        "/api/create",
+                        json={
+                            "name": "Zcapthree",
+                            "password": "Zpass123",
+                            "password_confirm": "Zpass123",
+                            "race": "human",
+                            "sex": "m",
+                            "class_name": "warrior",
+                            "alignment": "n",
+                        },
+                        headers=SAME_ORIGIN,
+                    )
+                    self.assertEqual(third.status_code, 429)
             finally:
                 stop.set()
+
+    def test_timeout_504_warns_may_still_complete(self) -> None:
+        self._register_and_verify()
+        # No queue responder running; shorten poll timeout so test is fast
+        with mock.patch.object(char_api, "DEFAULT_POLL_TIMEOUT_SECONDS", 0.25):
+            r = self.client.post(
+                "/api/create",
+                json={
+                    "name": "Ztimeoutch",
+                    "password": "Zpass123",
+                    "password_confirm": "Zpass123",
+                    "race": "human",
+                    "sex": "m",
+                    "class_name": "warrior",
+                    "alignment": "n",
+                },
+                headers=SAME_ORIGIN,
+            )
+        self.assertEqual(r.status_code, 504)
+        self.assertIn("may still complete", r.json()["detail"].lower())
+        # Timed-out create must NOT burn the SQLite daily cap
+        data = self.client.get("/api/create/data").json()
+        self.assertEqual(data["created_today"], 0)
 
     def test_options_endpoint_enforces_link_and_stale_refusal(self) -> None:
         user = self._register_and_verify()
@@ -460,8 +554,79 @@ class WebCharApiTestCase(unittest.TestCase):
             self.assertFalse(by_name["Zpromb"]["ok"])
             self.assertTrue(by_name["Zpromb"].get("stale"))
             self.assertEqual(applied, [("Zproma", "")])
+
+            # Explicit list with mixed fresh + stale behaves identically to "all"
+            applied.clear()
+            r_mixed_list = self.client.post(
+                "/api/account/characters/prompt",
+                json={"prompt": "<%hhp> ", "names": ["Zproma", "Zpromb"]},
+                headers=SAME_ORIGIN,
+            )
+            self.assertEqual(r_mixed_list.status_code, 200, r_mixed_list.text)
+            self.assertFalse(r_mixed_list.json()["ok"])
+            by_name_list = {row["name"]: row for row in r_mixed_list.json()["results"]}
+            self.assertTrue(by_name_list["Zproma"]["ok"])
+            self.assertFalse(by_name_list["Zpromb"]["ok"])
+            self.assertTrue(by_name_list["Zpromb"].get("stale"))
+            self.assertEqual(applied, [("Zproma", "<%hhp> ")])
         finally:
             stop.set()
+
+        # Partial 504 timeout preserves earlier successful results in batch
+        h3 = mudpass.make_sha512_hash("Zpromptpw3")
+        write_player(self.player_dir, "Zpromc", h3, level=12)
+        self.store.link_character(user["id"], "Zpromc", mudpass.pass_fingerprint(h3))
+
+        # Responder replies only to Zproma and drops Zpromc so Zpromc times out
+        stop2 = threading.Event()
+
+        def partial_loop() -> None:
+            offset = self.queue_path.stat().st_size if self.queue_path.exists() else 0
+            while not stop2.is_set():
+                if self.queue_path.exists():
+                    data = self.queue_path.read_text(encoding="ascii")
+                    if len(data) > offset:
+                        chunk = data[offset:]
+                        offset = len(data)
+                        for line in chunk.splitlines():
+                            if not line.strip():
+                                continue
+                            _, rid, hex_payload = line.split("|", 2)
+                            fields = char_api.decode_kv_hex(hex_payload)
+                            if fields.get("name") == "Zproma":
+                                (self.webcmd_dir / f"{rid}.txt").write_text(
+                                    json.dumps({"ok": True}), encoding="utf-8"
+                                )
+                time.sleep(0.03)
+
+        t2 = threading.Thread(target=partial_loop, daemon=True)
+        t2.start()
+        try:
+            with mock.patch.object(char_api, "DEFAULT_POLL_TIMEOUT_SECONDS", 0.25):
+                r_part = self.client.post(
+                    "/api/account/characters/prompt",
+                    json={"prompt": "<%hhp> ", "names": ["Zproma", "Zpromc"]},
+                    headers=SAME_ORIGIN,
+                )
+        finally:
+            stop2.set()
+            t2.join(timeout=2)
+
+        self.assertEqual(r_part.status_code, 200, r_part.text)
+        self.assertFalse(r_part.json()["ok"])
+        by_name_part = {row["name"]: row for row in r_part.json()["results"]}
+        self.assertTrue(by_name_part["Zproma"]["ok"])
+        self.assertFalse(by_name_part["Zpromc"]["ok"])
+        self.assertTrue(by_name_part["Zpromc"].get("timeout"))
+
+        # "all" also enforces MAX_PROMPT_BATCH (25)
+        with mock.patch.object(char_api, "MAX_PROMPT_BATCH", 2):
+            r_cap = self.client.post(
+                "/api/account/characters/prompt",
+                json={"prompt": "<%hhp> ", "names": "all"},
+                headers=SAME_ORIGIN,
+            )
+            self.assertEqual(r_cap.status_code, 400)
 
     def test_password_reset_reauth_stale_fingerprint_email_and_no_plaintext(self) -> None:
         self.assertEqual(
@@ -573,6 +738,59 @@ class WebCharApiTestCase(unittest.TestCase):
             headers=SAME_ORIGIN,
         )
         self.assertEqual(r_stale.status_code, 409)
+
+    def test_password_reset_unverified_email_concurrent_unlink_and_acct_ratelimit(self) -> None:
+        web_pw = "WebAccountPass77!"
+        user = self._register_and_verify(username="zunvuser", email="zunv@example.invalid", password=web_pw, verify=False)
+        h1 = mudpass.make_sha512_hash("OldGamePw7")
+        write_player(self.player_dir, "Zunvchar", h1, level=10)
+        self.store.link_character(user["id"], "Zunvchar", mudpass.pass_fingerprint(h1))
+
+        # Concurrent unlink while game handles web_password -> still returns 200 (link_updated: False),
+        # and unverified email must NOT receive a security notice email.
+        def handle_and_unlink(action: str, fields: dict[str, str]) -> dict:
+            write_player(self.player_dir, "Zunvchar", fields["pwdhash"], level=10)
+            self.store.unlink_character(user["id"], "Zunvchar")
+            return {"ok": True}
+
+        sent_before = len(self.sent)
+        stop, _ = self._start_queue_responder(handle_and_unlink)
+        try:
+            r = self.client.post(
+                "/api/account/characters/Zunvchar/password",
+                json={"website_password": web_pw, "new_password": "NewGamePw8"},
+                headers=SAME_ORIGIN,
+            )
+        finally:
+            stop.set()
+
+        self.assertEqual(r.status_code, 200, r.text)
+        body = r.json()
+        self.assertTrue(body["ok"])
+        self.assertFalse(body["link_updated"])
+        self.assertFalse(body["email_sent"])
+        self.assertEqual(len(self.sent), sent_before)
+
+        # Per-account rate limit blocks wrong website password attempts even across rotating IPs and characters
+        for i in range(6):
+            cname = f"Zratc{chr(ord('a') + i)}"
+            chash = mudpass.make_sha512_hash(f"GamePw{i}99")
+            write_player(self.player_dir, cname, chash, level=5)
+            self.store.link_character(user["id"], cname, mudpass.pass_fingerprint(chash))
+
+        # 1st attempt already counted on char_pwd_acct above; 5 more wrong passwords hit limit=6, 6th returns 429
+        statuses = []
+        for i in range(6):
+            cname = f"Zratc{chr(ord('a') + i)}"
+            ip_client = TestClient(server.app, client=(f"203.0.113.{10 + i}", 50000), cookies=dict(self.client.cookies))
+            resp = ip_client.post(
+                f"/api/account/characters/{cname}/password",
+                json={"website_password": "wrong-pw", "new_password": "NewGamePw9"},
+                headers=SAME_ORIGIN,
+            )
+            statuses.append(resp.status_code)
+        self.assertEqual(statuses[:5], [401, 401, 401, 401, 401], statuses)
+        self.assertEqual(statuses[-1], 429, statuses)
 
 
 if __name__ == "__main__":

@@ -57,7 +57,7 @@ All four actions follow the same framing:
 <action>|<32-hex result id>|<lowercase ASCII hex payload>
 ```
 - Because the payload is hex-encoded, `|`, control characters, newlines, and non-ASCII bytes never appear in `area/webadmin.queue`.
-- Decoded payload is plain ASCII `key=value\n` lines (max 1900 bytes decoded).
+- Decoded payload is plain ASCII `key=value\n` lines (max 1900 bytes decoded). Every action dispatched by `webadmin/char_api.py` includes `expires=<unix epoch>`; `web_payload_expired` refuses stale queue entries once past expiry so a timed-out HTTP request cannot mutate a character later (e.g. after a restart).
 - Each action writes JSON to `area/webcmd/<id>.txt` (already excluded by `deploy/windows-vm/toc-deploy` and `.gitignore`):
   - Success: `{"ok":true}`
   - Failure: `{"ok":false,"error":"<player-facing reason>"}`
@@ -65,18 +65,20 @@ All four actions follow the same framing:
 
 | Action | Keys | Online / Offline |
 |---|---|---|
-| `web_create` | `name`, `pwdhash` (`$6$` SHA-512), `race`, `sex` (`m`/`f`/`n`), `class`, `align` (`g`/`n`/`e`), optional `actor`, `host`, optional game option keys & `prompt` | Creates offline level-1 save in Mud School (`ROOM_VNUM_SCHOOL`) |
-| `web_options` | `name`, optional `actor`, plus any of `autoassist`, `autoexit`, `autogold`, `autoloot`, `autosac`, `autosplit`, `nosummon`, `noloot`, `nofollow`, `brief`, `compact`, `combine`, `prompt_on`, `color`, `screenreader`, `damagenumbers`, `tutorial` (`0`/`1`), `combat` (`full`/`brief`/`quiet`), `scroll` (`0` or `10..100`), `wimpy` (`0..max_hit/2`), `prompt` | Online (saves immediately & notifies player) or offline (`offline_player_load` + `save_char_obj`) |
-| `web_prompt` | `name`, `prompt` (0..160 printable ASCII; empty = default), optional `actor` | Online (saves & notifies) or offline (`offline_player_load` + `save_char_obj`) |
-| `web_password` | `name`, `pwdhash` (`$6$` SHA-512), optional `actor` | Offline only (refuses online/logging-in characters); atomic temp file + rename on `Pass` line |
+| `web_create` | `name`, `pwdhash` (`$6$` SHA-512), `race`, `sex` (`m`/`f`/`n`), `class`, `align` (`g`/`n`/`e`), `expires`, optional `actor`, `host`, optional game option keys & `prompt` | Creates offline level-1 save in Mud School (`ROOM_VNUM_SCHOOL`) with `WebWelcome 1` |
+| `web_options` | `name`, `expires`, optional `actor`, plus any of `autoassist`, `autoexit`, `autogold`, `autoloot`, `autosac`, `autosplit`, `nosummon`, `noloot`, `nofollow`, `brief`, `compact`, `combine`, `prompt_on`, `color`, `screenreader`, `damagenumbers`, `tutorial` (`0`/`1`), `combat` (`full`/`brief`/`quiet`), `scroll` (`0` or `10..100`), `wimpy` (`0..max_hit/2`), `prompt` | Online (two-pass atomic validate+apply, saves & notifies) or offline (`offline_player_load` + `save_char_obj`) |
+| `web_prompt` | `name`, `prompt` (0..160 printable ASCII; empty = default), `expires`, optional `actor` | Online (saves & notifies via shared `prompt_store`) or offline (`offline_player_load` + `save_char_obj`) |
+| `web_password` | `name`, `pwdhash` (`$6$` SHA-512), `expires`, optional `actor` | Offline only (refuses online/logging-in characters); atomic temp file + rename on `Pass` line |
 
 ---
 
-## Notes & open judgment calls
+## Notes & review fixes
 
-- **Auth on `GET /api/create/data`**: Placed behind `require_user` as specified under "Website endpoints (all behind `require_user`)". If the owner later wants unauthenticated visitors to browse races/classes before registering, removing `Depends(require_user)` on `GET /api/create/data` alone would open read-only browsing while keeping `check-name` and `create` authenticated.
-- **Colour codes in Prompt Builder**: `src/color.c` resolves `{01`..`{12` via `ch->pcdata->col_table` categories (`COL_REGULAR`..`COL_WORSE`) and `{00` as reset. The builder's colour picker and live preview use the default palette from `col_table` / `col_disp_table` dumped in `creation.json`; players who customized their in-game colour categories will see their own category colours in game.
-- **First login of a web-created character**: Because `web_create` saves a complete level-1 character (outfit worn, Mud School room 3700, tutorial enabled, identity & release markers set), their Armory page works immediately before first login, and their first real login places them straight in Mud School with `do_look` and tutorial hints without running legacy migration notices. (Unlike telnet creation, `NEWBIE INFO` / Mudlet notice from `CON_READ_MOTD`'s `level == 0` branch are skipped on first login; `web_notice_login` still fires normally.)
+- **Auth on `GET /api/create/data`**: Public read-only endpoint so visitors can explore races, classes, skills, and options before creating an account (returns `email_verified`, `daily_limit`, `created_today`, and `remaining_today` only when signed in). `POST /api/create/check-name`, `POST /api/create`, and all `/api/account/characters/...` routes remain behind `require_user` and same-origin checks.
+- **Queue expiry (`expires=<epoch>`)**: Every queued action carries a wall-clock deadline checked by `web_payload_expired()` in C before any mutation, and HTTP 504 informs the user that the request may still complete and to check My Characters.
+- **First login of a web-created character**: `web_create` saves `WebWelcome 1` (`pcdata->web_welcome` in `save.c`). On first real login, `CON_READ_MOTD` calls `char_create_send_welcome(ch)` to show `NEWBIE INFO` and the `[Mudlet]` notice, clears the flag, and saves immediately, while placing the character straight into Mud School with outfit and tutorial.
+- **Durable daily create cap**: `POST /api/create` validates name format locally before checking limits or queueing, and records successful creates only in SQLite (`character_creations` table in `accounts.db`).
+- **Colour codes in Prompt Builder**: `src/color.c` resolves `{01`..`{12` via `ch->pcdata->col_table` categories (`COL_REGULAR`..`COL_WORSE`) and `{00` as reset. Both presets and live previews derive their colour codes dynamically from `creation.json`'s `prompt.color_codes`, matching `write_prompt()` rules (hiding `%R` for mortals and dropping lone trailing `%` / unknown tokens).
 - **No new deploy excludes needed**: All four actions reuse `area/webadmin.queue` and `area/webcmd/`, which are already excluded in `deploy/windows-vm/toc-deploy`.
 
 ---
@@ -89,7 +91,7 @@ make clean && make
 python3 -m unittest tests.test_creation_data -v
 
 # Website API, UI review, and account tests
-python3 -m unittest \
+PYTHONPATH=tests python3 -m unittest \
   tests.test_web_char_api \
   tests.test_webadmin_ui_review \
   tests.test_web_accounts \
@@ -98,6 +100,7 @@ python3 -m unittest \
 # Live game tests (disposable world, synthetic Z* characters)
 PYTHONPATH=tests python3 -m unittest \
   tests.test_web_char_live \
+  tests.test_web_notice \
   tests.test_weblogin_live \
   tests.test_web_command_live \
   tests.test_help_keywords \

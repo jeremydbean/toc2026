@@ -118,23 +118,30 @@ class UtilityDrawerTests(unittest.TestCase):
             self.assertIn("." + classes.split()[-1], framed, classes)
 
     def test_the_theme_is_cache_busted_on_both_pages(self) -> None:
-        self.assertGreaterEqual(asset_version("index.html", "theme-dragon.css"), 10)
+        self.assertGreaterEqual(asset_version("index.html", "theme-dragon.css"), 11)
         self.assertEqual(asset_version("index.html", "theme-dragon.css"),
                          asset_version("client.html", "theme-dragon.css"))
         self.assertGreaterEqual(asset_version("index.html", "app.js"), 42)
-        self.assertGreaterEqual(asset_version("index.html", "portal.js"), 6)
-        self.assertGreaterEqual(asset_version("index.html", "prompt-builder.js"), 1)
-        self.assertGreaterEqual(asset_version("index.html", "wizard.js"), 3)
+        self.assertGreaterEqual(asset_version("index.html", "portal.js"), 7)
+        self.assertGreaterEqual(asset_version("index.html", "prompt-builder.js"), 2)
+        self.assertGreaterEqual(asset_version("index.html", "wizard.js"), 4)
         self.assertGreaterEqual(asset_version("client.html", "client.js"), 14)
 
     def test_wizard_prompt_and_password_views_exist_with_light_theme(self) -> None:
         index_html = read("index.html")
         app_js = read("app.js")
         theme_css = read("theme-dragon.css")
+        prompt_js = read("prompt-builder.js")
+        wizard_js = read("wizard.js")
 
         for view_id, view_name in (("create-view", "create"), ("prompt-view", "prompt")):
             self.assertIn(f'id="{view_id}"', index_html)
             self.assertIn(f'"{view_name}"', app_js)
+
+        # Persistent live region lives outside #create-wizard-root so re-renders never destroy it
+        live_pos = index_html.index('id="wiz-live-region"')
+        root_pos = index_html.index('id="create-wizard-root"')
+        self.assertLess(live_pos, root_pos)
 
         self.assertIn('id="reset-char-pwd-dialog"', index_html)
         for btn in dialog_buttons("index.html", "reset-char-pwd-dialog"):
@@ -145,9 +152,20 @@ class UtilityDrawerTests(unittest.TestCase):
             '[data-theme="light"] .wiz-card',
             '[data-theme="light"] .wiz-opt-row',
             '[data-theme="light"] .pb-token-btn',
+            '[data-theme="light"] .wiz-pill-good',
+            '[data-theme="light"] .wiz-pill-warn',
+            '[data-theme="light"] .wiz-feedback-ok',
+            '[data-theme="light"] .wiz-feedback-bad',
             '.pb-preview-light',
         ):
             self.assertIn(light_sel, theme_css)
+
+        # Prompt builder derives presets from creation.json colour table & seeds selection when leaving all-mode
+        self.assertIn("function buildPresets(", prompt_js)
+        self.assertIn("S.selectedNames = new Set(live.map((x) => x.name));", prompt_js)
+        # Wizard guards stale help responses and preserves focus across step re-renders
+        self.assertIn("helpReqSeq", wizard_js)
+        self.assertIn("data-focus-key", wizard_js)
 
 
 class LightLogoTests(unittest.TestCase):

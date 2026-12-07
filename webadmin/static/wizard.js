@@ -156,6 +156,7 @@
         compareB: "mage",
         skillLevel: 1,
         helpCache: new Map(),
+        helpReqSeq: 0,
         activeSkillHelp: null,
         sex: "m",
         alignment: "n",
@@ -234,8 +235,16 @@
         render();
     }
 
+    function announce(msg) {
+        const live = byId("wiz-live-region");
+        if (!live) return;
+        live.textContent = "";
+        setTimeout(() => { live.textContent = String(msg || ""); }, 20);
+    }
+
     async function fetchSkillHelp(skillName) {
         const key = skillName.toLowerCase();
+        const reqId = ++W.helpReqSeq;
         if (W.helpCache.has(key)) {
             W.activeSkillHelp = { name: skillName, ...W.helpCache.get(key) };
             updateSkillHelpBox();
@@ -251,6 +260,7 @@
                 missing: false,
             };
             W.helpCache.set(key, summary);
+            if (reqId !== W.helpReqSeq) return;
             W.activeSkillHelp = { name: skillName, ...summary };
         } catch (_) {
             const fallback = {
@@ -259,6 +269,7 @@
                 missing: true,
             };
             W.helpCache.set(key, fallback);
+            if (reqId !== W.helpReqSeq) return;
             W.activeSkillHelp = { name: skillName, ...fallback };
         }
         updateSkillHelpBox();
@@ -298,6 +309,15 @@
             updateNameFeedback();
             return;
         }
+        if (!getUser()) {
+            W.nameCheck = {
+                state: "error",
+                message: "Sign in to check name availability (you can still finish configuring your character).",
+                canonical: "",
+            };
+            updateNameFeedback();
+            return;
+        }
         W.nameCheck = { state: "checking", message: "Checking availability...", canonical: "" };
         updateNameFeedback();
         W.nameTimer = setTimeout(async () => {
@@ -314,7 +334,12 @@
                 };
             } catch (err) {
                 if (W.name.trim() !== trimmed) return;
-                W.nameCheck = { state: "bad", message: err.message, canonical: "" };
+                // Transient errors (429, 504, network) never block Next; the game confirms on create.
+                W.nameCheck = {
+                    state: "error",
+                    message: `Advisory check unavailable (${err.message || "try again"}). You can still continue.`,
+                    canonical: "",
+                };
             }
             updateNameFeedback();
         }, 280);
@@ -376,9 +401,13 @@
 
     function goToStep(index) {
         const clamped = Math.max(0, Math.min(STEPS.length - 1, index));
+        const changed = clamped !== W.stepIndex;
         W.stepIndex = clamped;
         W.submitError = "";
-        render();
+        render({ focusHeading: changed });
+        if (changed) {
+            announce(`Step ${clamped + 1} of ${STEPS.length}: ${STEPS[clamped].label}`);
+        }
     }
 
     function handleNext() {
@@ -386,6 +415,7 @@
         if (err) {
             W.submitError = err;
             renderStatusError();
+            announce(err);
             return;
         }
         W.submitError = "";
@@ -510,12 +540,13 @@
                 return el("button", {
                     type: "button",
                     className: `wiz-card wiz-race-card${active ? " is-selected" : ""}`,
-                    attrs: { role: "radio", "aria-checked": active ? "true" : "false" },
+                    attrs: { role: "radio", "aria-checked": active ? "true" : "false", "data-focus-key": `race:${r.name}` },
                     on: {
                         click: () => {
                             W.race = r.name;
                             ensureValidClassForRace();
-                            render();
+                            render({ focusKey: `race:${r.name}` });
+                            announce(`Selected race ${r.who_name || r.name}`);
                         },
                     },
                 }, [
@@ -608,12 +639,12 @@
             SKILL_LEVELS.map((lvl) => el("button", {
                 type: "button",
                 className: `chip-btn${activeLvl === lvl ? " is-active" : ""}`,
-                attrs: { role: "tab", "aria-selected": activeLvl === lvl ? "true" : "false" },
+                attrs: { role: "tab", "aria-selected": activeLvl === lvl ? "true" : "false", "data-focus-key": `sklvl:${cls.name}:${lvl}` },
                 text: `Lv ${lvl}`,
                 on: {
                     click: () => {
                         W.skillLevel = lvl;
-                        render();
+                        render({ focusKey: `sklvl:${cls.name}:${lvl}` });
                     },
                 },
             }))
@@ -663,12 +694,15 @@
 
         const selector = el("select", {
             className: "wiz-compare-select",
-            attrs: { "aria-label": slotKey === "A" ? "First class to compare" : "Second class to compare" },
+            attrs: {
+                "aria-label": slotKey === "A" ? "First class to compare" : "Second class to compare",
+                "data-focus-key": `cmp-sel:${slotKey}`,
+            },
             on: {
                 change: (e) => {
                     if (slotKey === "A") W.compareA = e.target.value;
                     else W.compareB = e.target.value;
-                    render();
+                    render({ focusKey: `cmp-sel:${slotKey}` });
                 },
             },
         }, (W.data.classes || []).map((c) => el("option", {
@@ -685,11 +719,13 @@
                     ? el("button", {
                         type: "button",
                         className: `button compact ${W.className === cls.name ? "button-primary" : "button-secondary"}`,
+                        attrs: { "data-focus-key": `cmp-pick:${slotKey}` },
                         text: W.className === cls.name ? "Selected" : `Choose ${cls.name}`,
                         on: {
                             click: () => {
                                 W.className = cls.name;
-                                render();
+                                render({ focusKey: `cmp-pick:${slotKey}` });
+                                announce(`Selected class ${cls.name}`);
                             },
                         },
                     })
@@ -719,12 +755,14 @@
             el("button", {
                 type: "button",
                 className: `button compact ${!W.compareMode ? "button-primary" : "button-secondary"}`,
+                attrs: { "data-focus-key": "cls-mode:browse" },
                 text: "Browse Classes",
-                on: { click: () => { W.compareMode = false; render(); } },
+                on: { click: () => { W.compareMode = false; render({ focusKey: "cls-mode:browse" }); } },
             }),
             el("button", {
                 type: "button",
                 className: `button compact ${W.compareMode ? "button-primary" : "button-secondary"}`,
+                attrs: { "data-focus-key": "cls-mode:compare" },
                 text: "Compare Side by Side",
                 on: {
                     click: () => {
@@ -734,7 +772,7 @@
                             const other = classes.find((c) => c.name !== W.compareA);
                             if (other) W.compareB = other.name;
                         }
-                        render();
+                        render({ focusKey: "cls-mode:compare" });
                     },
                 },
             }),
@@ -777,12 +815,13 @@
                     className: `wiz-card wiz-class-card${active ? " is-selected" : ""}${refused ? " is-disabled" : ""}`,
                     disabled: Boolean(refused),
                     title: refused || fl.tagline || c.name,
-                    attrs: { role: "radio", "aria-checked": active ? "true" : "false" },
+                    attrs: { role: "radio", "aria-checked": active ? "true" : "false", "data-focus-key": `cls:${c.name}` },
                     on: {
                         click: () => {
                             if (refused) return;
                             W.className = c.name;
-                            render();
+                            render({ focusKey: `cls:${c.name}` });
+                            announce(`Selected class ${c.name}`);
                         },
                     },
                 }, [
@@ -857,8 +896,8 @@
                     sexes.map((s) => el("button", {
                         type: "button",
                         className: `wiz-card wiz-choice-card${W.sex === s.code ? " is-selected" : ""}`,
-                        attrs: { role: "radio", "aria-checked": W.sex === s.code ? "true" : "false" },
-                        on: { click: () => { W.sex = s.code; render(); } },
+                        attrs: { role: "radio", "aria-checked": W.sex === s.code ? "true" : "false", "data-focus-key": `sex:${s.code}` },
+                        on: { click: () => { W.sex = s.code; render({ focusKey: `sex:${s.code}` }); } },
                     }, [
                         el("strong", { text: s.name }),
                     ]))
@@ -870,8 +909,8 @@
                     aligns.map((a) => el("button", {
                         type: "button",
                         className: `wiz-card wiz-choice-card wiz-align-${a.code}${W.alignment === a.code ? " is-selected" : ""}`,
-                        attrs: { role: "radio", "aria-checked": W.alignment === a.code ? "true" : "false" },
-                        on: { click: () => { W.alignment = a.code; render(); } },
+                        attrs: { role: "radio", "aria-checked": W.alignment === a.code ? "true" : "false", "data-focus-key": `align:${a.code}` },
+                        on: { click: () => { W.alignment = a.code; render({ focusKey: `align:${a.code}` }); } },
                     }, [
                         el("strong", { text: `${a.name} (${a.value >= 0 ? `+${a.value}` : a.value})` }),
                         el("span", { className: "muted", text: a.summary }),
@@ -980,11 +1019,13 @@
                 el("button", {
                     type: "button",
                     className: "button button-secondary compact",
+                    attrs: { "data-focus-key": "opt-reset" },
                     text: "Reset to Game Defaults",
                     on: {
                         click: () => {
                             initDefaultOptions();
-                            render();
+                            render({ focusKey: "opt-reset" });
+                            announce("Options reset to game defaults.");
                         },
                     },
                 }),
@@ -1000,12 +1041,13 @@
                                 id: inputId,
                                 type: "checkbox",
                                 checked: Boolean(W.options[opt.key]),
+                                attrs: { "data-focus-key": `opt:${opt.key}` },
                                 on: {
                                     change: (e) => {
                                         W.options[opt.key] = Boolean(e.target.checked);
                                         if (opt.key === "screenreader" && e.target.checked) {
                                             W.options.color = false;
-                                            render();
+                                            render({ focusKey: `opt:${opt.key}` });
                                         }
                                     },
                                 },
@@ -1076,6 +1118,7 @@
         const cls = classByName(W.className);
         const sexObj = (W.data.sexes || []).find((s) => s.code === W.sex);
         const alignObj = (W.data.alignments || []).find((a) => a.code === W.alignment);
+        const signedIn = Boolean(user);
         const verified = Boolean(user?.email_verified);
         const displayName = W.name.trim()
             ? W.name.trim().charAt(0).toUpperCase() + W.name.trim().slice(1).toLowerCase()
@@ -1095,9 +1138,25 @@
             el("div", { className: "wiz-step-intro" }, [
                 el("span", { className: "eyebrow", text: "Final Step · Confirmation" }),
                 el("h2", { text: "Review & Forge your Character" }),
-                el("p", { className: "muted", text: "Your new hero will begin at level 1 in Mud School with starter gear, 3 trains, 5 practices, and an automatic link to your website account." }),
+                el("p", { className: "muted", text: "Your new character will begin at level 1 in Mud School with starter gear, 3 trains, 5 practices, and an automatic link to your website account." }),
             ]),
-            !verified ? el("div", { className: "portal-notice" }, [
+            !signedIn ? el("div", { className: "portal-notice" }, [
+                el("span", { text: "Sign in or create a website account to forge and link this character." }),
+                el("div", { className: "portal-button-row" }, [
+                    el("button", {
+                        type: "button",
+                        className: "button button-primary compact",
+                        text: "Sign in",
+                        on: { click: () => window.TocPortal?.openAuth?.("login") },
+                    }),
+                    el("button", {
+                        type: "button",
+                        className: "button button-secondary compact",
+                        text: "Create Account",
+                        on: { click: () => window.TocPortal?.openAuth?.("register") },
+                    }),
+                ]),
+            ]) : (!verified ? el("div", { className: "portal-notice" }, [
                 el("span", { text: "Verify your email address before creating a character." }),
                 el("button", {
                     type: "button",
@@ -1105,7 +1164,7 @@
                     text: "Resend Confirmation",
                     on: { click: () => void window.TocPortal?.resendVerification?.() },
                 }),
-            ]) : null,
+            ]) : null),
             el("section", { className: "portal-panel wiz-review-card" }, [
                 el("div", { className: "wiz-detail-top" }, [
                     raceEmblemSvg(W.race),
@@ -1157,18 +1216,13 @@
         ]);
     }
 
-    function render() {
+    function render(opts = {}) {
         const signedOut = byId("create-signed-out");
         const root = byId("create-wizard-root");
         if (!signedOut || !root) return;
 
         const user = getUser();
-        if (!user) {
-            signedOut.hidden = false;
-            root.hidden = true;
-            return;
-        }
-        signedOut.hidden = true;
+        signedOut.hidden = Boolean(user);
         root.hidden = false;
 
         if (W.loading || !W.data) {
@@ -1180,6 +1234,12 @@
 
         if (W.createdChar) {
             root.replaceChildren(renderSuccessScreen());
+            const heading = root.querySelector("h2");
+            if (heading) {
+                heading.setAttribute("tabindex", "-1");
+                heading.focus();
+            }
+            announce(`${W.createdChar} has been created.`);
             return;
         }
 
@@ -1195,7 +1255,7 @@
         else body = renderReviewStep();
 
         const isLast = W.stepIndex === STEPS.length - 1;
-        const verified = Boolean(user.email_verified);
+        const canForge = Boolean(user && user.email_verified);
 
         const navRow = el("div", { className: "wiz-nav-bar" }, [
             el("button", {
@@ -1208,14 +1268,14 @@
             el("div", {
                 id: "wiz-step-error",
                 className: "form-error wiz-step-error",
-                attrs: { role: "alert", "aria-live": "assertive", hidden: W.submitError ? null : "hidden" },
+                attrs: { role: "alert", hidden: W.submitError ? null : "hidden" },
                 text: W.submitError || "",
             }),
             isLast
                 ? el("button", {
                     type: "button",
                     className: "button button-primary",
-                    disabled: W.submitting || !verified,
+                    disabled: W.submitting || !canForge,
                     text: W.submitting ? "Forging character..." : "Forge Character",
                     on: { click: () => void submitCreate() },
                 })
@@ -1228,13 +1288,20 @@
         ]);
 
         root.replaceChildren(renderProgressRail(), body, navRow);
+
+        if (opts.focusKey) {
+            const target = root.querySelector(`[data-focus-key="${CSS.escape(opts.focusKey)}"]`);
+            if (target) target.focus();
+        } else if (opts.focusHeading) {
+            const heading = root.querySelector("h2");
+            if (heading) {
+                heading.setAttribute("tabindex", "-1");
+                heading.focus();
+            }
+        }
     }
 
     async function ensureDataLoaded() {
-        if (!getUser()) {
-            render();
-            return;
-        }
         if (W.data) {
             render();
             return;
