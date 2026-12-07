@@ -35460,3 +35460,12 @@
 1796619659	cmd	Luciano	11	40169	dungeon.are	standing	87	0	-	north		A wind-scoured passage //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
 1796619661	cmd	Luciano	11	40169	dungeon.are	standing	87	0	-	cast	'burning hands' foe	Your burning hands maims the cryohydra! [-33]	-	-
 1796619664	cmd	Luciano	11	40169	dungeon.are	fighting	87	0	fight	cast	'burning hands'	You lost your concentration.	-	-
+1796619666	cmd	Luciano	11	40169	dungeon.are	fighting	87	0	fight	cast	'burning hands'	Your burning hands injures the cryohydra. [-16]	-	-
+1796619669	got	Luciano	11	40169	dungeon.are	39837	a draught of second wind	potion	11	28072	autoloot	corpse of the cryohydra
+1796619669	coin	Luciano	11	40169	dungeon.are	+2	loot	autoloot	corpse of the cryohydra	3347
+1796619669	coin	Luciano	11	40169	dungeon.are	+18	loot	cast	corpse of the cryohydra	3365
+1796619669	cmd	Luciano	11	40169	dungeon.are	fighting	87	1	fight	cast	'burning hands'	Your burning hands MUTILATES the cryohydra! [-40] // The cryohydra is DEAD!! // You receive 101 experience points.	-	+
+1796619672	cmd	Luciano	11	40169	dungeon.are	standing	87	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (8/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 5), 926 experience, 0 quest points.	-	+
+1796619672	cmd	Luciano	11	40169	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1796619709	laid	-	0	0	-	1132	herb	51	a piece of kelp	723	camelot.are	scatter
+1796619709	laid	-	0	0	-	1133	herb	35	a sprig of angelica	749	camelot.are	scatter
