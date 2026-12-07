@@ -1,0 +1,437 @@
+-- The dungeon autopilot's brain against made-up GMCP and text
+-- (tools/mudlet-autopilot/autopilot.lua). Run: lua tests/autopilot_spec.lua
+local root = (arg and arg[0] or ""):match("^(.*)/tests/[^/]*$") or "."
+package.path = root .. "/tools/mudlet-autopilot/?.lua;" .. package.path
+local AP = require("autopilot")
+
+local failures, count = 0, 0
+local function test(name, fn)
+  count = count + 1
+  local ok, err = pcall(fn)
+  if not ok then failures = failures + 1; print("FAIL " .. name .. ": " .. tostring(err)) end
+end
+
+local function bot()
+  local b = { sent = {}, logs = {}, clock = 1000 }
+  b.ap = AP.new({
+    send = function(c) b.sent[#b.sent + 1] = c end,
+    log = function(m) b.logs[#b.logs + 1] = m end,
+    now = function() return b.clock end,
+  })
+  b.ap.cfg.step_delay = 0
+  function b.tick(s) b.clock = b.clock + (s or 1); b.ap:tick() end
+  function b.take() local s = b.sent; b.sent = {}; return s end
+  function b.room(num, exits, doors)
+    b.ap:gmcp("Room.Info", { num = num, exits = exits or {}, doors = doors or {} })
+  end
+  return b
+end
+
+local function has(list, want)
+  for _, v in ipairs(list) do if v == want then return true end end
+  return false
+end
+local function eq(a, b, what)
+  if a ~= b then error((what or "") .. ": expected " .. tostring(b) .. ", got " .. tostring(a), 2) end
+end
+local function yes(v, what) if not v then error(what or "expected true", 2) end end
+
+test("walks to the hall from the altar and the death room, recalling when lost", function()
+  local b = bot()
+  b.ap:command("start")
+  b.take()
+  b.room(999999)
+  b.tick(3)
+  yes(has(b.take(), "recall"), "recall when not on the path")
+  for _, start in ipairs({ 4207, 4216 }) do
+    b.room(start); b.tick(5)
+    eq(b.take()[1], b.ap.cfg.to_hall[start], "the table's step from " .. start)
+  end
+  yes(b.ap.cfg.to_hall[4207] and b.ap.cfg.to_hall[4216], "altar and death room covered")
+end)
+
+test("a death whose run-left message comes first still finds the corpse", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 3, floor = 1, floors = 4, rooms = {} })
+  b.ap.shrine_done = true
+  b.room(40001, { e = 40002 })
+  b.room(40002, { w = 40001 })
+  b.ap:gmcp("Dungeon.End", { run = 3, floor = 1, reason = "left" })
+  b.room(4216)
+  b.ap:line("You have been KILLED!!")
+  b.take()
+  b.tick(4)
+  local s = b.take()
+  eq(s[1], "stand"); eq(s[2], "dungeon return")
+  b.ap:line("Stand up and stop fighting first.")
+  yes(has(b.take(), "stand"), "stands when told to")
+  b.tick(6)
+  yes(has(b.take(), "dungeon return"), "tries again")
+  b.ap:gmcp("Dungeon.Map", { run = 3, floor = 1, floors = 4, rooms = {} })
+  b.room(40001, { e = 40002 })
+  b.tick(6)
+  eq(b.take()[1], "e", "back toward the corpse")
+end)
+
+test("a run that really ended is forgotten outside", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 4, floor = 1, floors = 4, rooms = {} })
+  b.room(40001, {})
+  b.ap:gmcp("Dungeon.End", { run = 4, floor = 1, reason = "ended" })
+  b.room(39800)
+  b.take()
+  b.tick(6)
+  eq(b.ap.in_run, false); eq(next(b.ap.rooms), nil, "floor forgotten")
+  yes(has(b.take(), "dungeon"), "asks DUNGEON in the hall")
+end)
+
+test("gives up after recall never lands on the path", function()
+  local b = bot()
+  b.ap:command("start")
+  b.room(999999)
+  for _ = 1, 6 do b.tick(5) end
+  eq(b.ap.running, false, "stopped")
+end)
+
+test("asks DUNGEON, waits out the cooldown asleep, then starts", function()
+  local b = bot()
+  b.ap:command("start")
+  b.room(39800)
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "dungeon"), "asks first")
+  b.ap:line("You are not in a dungeon.  You may start another in 3 minutes.")
+  b.tick(5)
+  yes(has(b.take(), "sleep"), "sleeps while waiting")
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mana = 50, maxmana = 50 })
+  b.tick(60)
+  yes(not has(b.take(), "wake"), "stays asleep through the cooldown")
+  b.tick(200)
+  yes(has(b.take(), "wake"), "wakes when the wait is over")
+  b.tick(5)
+  yes(has(b.take(), "dungeon"), "asks again")
+  b.ap:line("You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON).")
+  b.tick(2)
+  yes(has(b.take(), "dungeon start"), "starts")
+end)
+
+test("explores breadth-first, opens closed doors, skips locked ones and stairs", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 4, rooms = {
+    { num = 40001, kind = "entry" } } })
+  b.ap:line("There is no shrine here.")
+  b.room(40001, { e = 40002, s = 40003, d = 40009 }, { s = "locked" })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "e", "the only open way that is not locked or down")
+  b.room(40002, { w = 40001, n = 40004 }, { n = "closed" })
+  b.tick(2)
+  local s = b.take()
+  eq(s[1], "open north"); eq(s[2], "n")
+end)
+
+test("attacks FOE, and leaves a room of friends alone", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 4, rooms = {} })
+  b.ap.shrine_done = true
+  b.room(40001, { e = 40002 })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a ghoul", npc = true } } })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "kill foe")
+  b.ap:line("They aren't here.")
+  b.tick(2)
+  eq(b.take()[1], "e", "moves on once the room answers not here")
+end)
+
+test("rests in the Healing Room and wakes mended", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 4, rooms = {
+    { num = 40002, kind = "healing" } } })
+  b.ap.shrine_done = true
+  b.room(40002, { w = 40001 })
+  b.room(40001, { e = 40002 })
+  b.ap:gmcp("Char.Vitals", { hp = 30, maxhp = 100, mana = 80, maxmana = 100 })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "e", "to the healing room")
+  b.room(40002, { w = 40001 })
+  b.tick(2)
+  yes(has(b.take(), "sleep"), "sleeps there")
+  b.ap:gmcp("Char.Vitals", { hp = 99, maxhp = 100, mana = 99, maxmana = 100 })
+  b.tick(3)
+  yes(has(b.take(), "wake"), "wakes mended")
+end)
+
+test("a death: DUNGEON RETURN, back to the corpse, loot and wear", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 7, floor = 2, floors = 4, rooms = {} })
+  b.ap.shrine_done = true
+  b.room(40001, { e = 40002 })
+  b.room(40002, { w = 40001 })
+  b.ap:line("You have been KILLED!!")
+  b.ap:gmcp("Dungeon.End", { run = 7, floor = 2, reason = "left" })
+  b.room(4207)
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "dungeon return"), "returns")
+  b.ap:gmcp("Dungeon.Map", { run = 7, floor = 2, floors = 4, rooms = {} })
+  b.room(40001, { e = 40002 })
+  b.tick(5)
+  eq(b.take()[1], "e", "walks back to where it fell")
+  b.room(40002, { w = 40001 })
+  b.tick(2)
+  local s = b.take()
+  yes(has(s, "get all corpse") and has(s, "wear all"), "loots the corpse")
+end)
+
+test("floor walked: to the stair and down; the boss slain: leave", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 2, rooms = {
+    { num = 40002, kind = "stairs" } } })
+  b.ap.shrine_done = true
+  b.room(40002, { w = 40001, d = 40100 })
+  b.room(40001, { e = 40002 })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "e", "to the stair")
+  b.room(40002, { w = 40001, d = 40100 })
+  b.tick(2)
+  eq(b.take()[1], "d", "down")
+  b.ap:gmcp("Dungeon.End", { run = 1, floor = 1, reason = "floor" })
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 2, floors = 2, rooms = {} })
+  b.room(40100, {})
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.ap:gmcp("Char.Target", { fighting = false })
+  yes(has(b.take(), "dungeon"), "asks after a fight on the boss's floor")
+  b.ap:line("The boss is slain: DUNGEON LEAVE goes home.")
+  b.tick(2)
+  yes(has(b.take(), "dungeon leave"), "leaves")
+  b.ap:gmcp("Dungeon.End", { run = 1, floor = 2, reason = "left" })
+  eq(b.ap.runs, 1, "a run counted")
+end)
+
+test("wears a dungeon upgrade it is told about", function()
+  local b = bot()
+  b.ap:command("start")
+  b.take()
+  b.ap:line("Found for you: Hollowbite, a broadsword.")
+  b.ap:line("You get 2 copper coins from the corpse of a ghoul.")
+  b.ap:line("Upgrade: +118% damage per round over a sub issue sword.")
+  eq(b.take()[1], "wear broadsword", "coins between the piece and its line")
+  b.ap:line("You get a pair of iron greaves from the corpse of a bandit.")
+  b.ap:line("Upgrade: +3 armor over nothing.")
+  eq(b.take()[1], "wear greaves")
+end)
+
+test("stops rather than spamming when it never hears where it is", function()
+  local b = bot()
+  b.ap:command("start")
+  for _ = 1, 5 do b.tick(4) end
+  eq(b.ap.running, false)
+  local looks = 0
+  for _, c in ipairs(b.sent) do if c == "look" then looks = looks + 1 end end
+  eq(looks, 0, "no LOOK spam")
+end)
+
+test("a new floor in the game's order: Room.Info, then Dungeon.End, then Dungeon.Map", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 2, floor = 1, floors = 4, rooms = { { num = 40002, kind = "stairs" } } })
+  b.ap.shrine_done = true
+  b.room(40002, { d = 40100 })
+  b.room(40100, { e = 40101 })
+  b.ap:gmcp("Dungeon.End", { run = 2, floor = 1, reason = "floor" })
+  b.ap:gmcp("Dungeon.Map", { run = 2, floor = 2, floors = 4, rooms = { { num = 40100, kind = "entry" } } })
+  b.ap.shrine_done = true
+  yes(b.ap.rooms[40100] and not b.ap.rooms[40002], "the arrival room kept, the old floor gone")
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "e", "explores the new floor")
+end)
+
+test("flees when hurt badly in a fight", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Char.Vitals", { hp = 10, maxhp = 100 })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "flee")
+end)
+
+test("a thief opens with backstab, and falls back to KILL FOE when refused", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Char.Status", { name = "Zthief", class = "Thief" })
+  b.ap:gmcp("Dungeon.Map", { run = 5, floor = 1, floors = 4, rooms = {} })
+  b.ap.shrine_done = true
+  b.room(40001, {})
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a ghoul", npc = true } } })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "backstab foe", "the opener")
+  b.ap:line("You need to wield a weapon to backstab.")
+  b.tick(0.25)
+  eq(b.take()[1], "kill foe", "plain attack once refused")
+  b.ap:command("opener none")
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a wight", npc = true } } })
+  b.tick(5)
+  eq(b.take()[1], "kill foe", "AP OPENER NONE")
+  b.ap:command("opener bash")
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a wraith", npc = true } } })
+  b.tick(5)
+  eq(b.take()[1], "bash foe", "AP OPENER <command>")
+end)
+
+test("a warrior attacks with KILL FOE by default", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Char.Status", { name = "Zwar", class = "warrior" })
+  b.ap:gmcp("Dungeon.Map", { run = 5, floor = 1, floors = 4, rooms = {} })
+  b.ap.shrine_done = true
+  b.room(40001, {})
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a ghoul", npc = true } } })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "kill foe")
+end)
+
+test("DUNGEON SHRINE first on a new floor, before Dungeon.Map; never in Hard", function()
+  for _, mode in ipairs({ "", "hard" }) do
+    local b = bot()
+    b.ap:command("start " .. mode)
+    b.ap:gmcp("Dungeon.Map", { run = 6, floor = 1, floors = 4, rooms = { { num = 40002, kind = "stairs" } } })
+    b.ap.shrine_done = true
+    b.room(40002, { d = 40100 })
+    b.room(40100, { e = 40101 })
+    b.ap:gmcp("Dungeon.End", { run = 6, floor = 1, reason = "floor" })
+    b.take()
+    b.tick(2)
+    local first = b.take()[1]
+    if mode == "" then
+      eq(first, "dungeon shrine", "Normal: the ward before the first move")
+      b.ap:line("There is no shrine here.")
+      b.tick(2)
+      eq(b.take()[1], "e", "then explores")
+    else
+      eq(first, "e", "Hard has no ward")
+    end
+  end
+end)
+
+test("a cleared floor goes straight to the stair, and a sweep keeps the map", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 7, floor = 1, floors = 4, rooms = { { num = 40002, kind = "stairs" } } })
+  b.ap.shrine_done = true
+  -- 40002 (stair) - 40001 - 40003 - 40004, and 40004 has an unwalked exit.
+  b.room(40002, { e = 40001, d = 40100 })
+  b.room(40001, { w = 40002, e = 40003 })
+  b.room(40003, { w = 40001, e = 40004 })
+  b.room(40004, { w = 40003, n = 40009 })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "n", "explores while foes are left")
+  b.ap.waiting = nil
+  b.ap:line("The Echoing Deep, floor 1 of 4 at level 12 (6/6 cleared), 90 min left.")
+  b.tick(2)
+  eq(b.take()[1], "w", "cleared: back toward the stair, not the unwalked exit")
+  -- A guardian still stands: after a short wait the floor is walked again,
+  -- with the map kept, so the stair stays a known way off.
+  local c = bot()
+  c.ap:command("start")
+  c.ap:gmcp("Dungeon.Map", { run = 8, floor = 1, floors = 4, rooms = { { num = 40002, kind = "stairs" } } })
+  c.ap.shrine_done = true
+  c.room(40001, { e = 40002 })
+  c.room(40002, { w = 40001, d = 40100 })
+  c.take()
+  c.tick(2)
+  eq(c.take()[1], "d", "tries the stair")
+  c.ap:line("The stair's guardian still stands.")
+  c.tick(2); c.tick(11)
+  local s = c.take()
+  yes(has(s, "dungeon"), "asks DUNGEON when it sweeps")
+  yes(c.ap.rooms[40001] and c.ap.swept == 1, "map kept through the sweep")
+  c.tick(2)
+  eq(c.take()[1], "w", "walks the floor again")
+end)
+
+test("turns AUTOLOOT and AUTOGOLD on only when AUTOLIST says they are off", function()
+  local b = bot()
+  b.ap:command("start")
+  local s = b.take()
+  yes(has(s, "autolist") and not has(s, "autoloot") and not has(s, "autogold"), "asks first")
+  b.ap:line("autogold       ON")
+  b.ap:line("autoloot       OFF")
+  s = b.take()
+  eq(#s, 1); eq(s[1], "autoloot")
+  b.ap:line("Autolooting removed.")
+  eq(#b.take(), 0, "never toggles back on its own")
+end)
+
+test("two foes at once below 60% hp: flees, then rests", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 9, floor = 2, floors = 4, rooms = {} })
+  b.ap.shrine_done = true
+  b.room(40016, { w = 40015 })
+  b.ap:gmcp("Char.Vitals", { hp = 50, maxhp = 100, mana = 100, maxmana = 100 })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "a swashbuckler", npc = true, fighting = true },
+                                     { name = "a goblin captain", npc = true, fighting = true } } })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "flee")
+  b.ap:gmcp("Char.Target", { fighting = false })
+  b.room(40015, { e = 40016 })
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.tick(3)
+  yes(has(b.take(), "sleep"), "rests after the retreat")
+  b.ap:gmcp("Char.Vitals", { hp = 99, maxhp = 100 })
+  b.tick(3)
+  yes(has(b.take(), "wake"), "wakes mended")
+  eq(b.ap.need_rest, false)
+end)
+
+test("the package script loads in a stubbed Mudlet and answers AP", function()
+  local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
+  local xml = f:read("*a"); f:close()
+  local code = xml:match("<name>ToC dungeon autopilot</name>.-<script>(.-)</script>")
+  yes(code, "script found")
+  code = code:gsub("&lt;", "<"):gsub("&gt;", ">"):gsub("&amp;", "&")
+  local handlers, alias, timer, trig, echoed, sent = {}, nil, nil, nil, {}, {}
+  local env = setmetatable({
+    registerAnonymousEventHandler = function(ev, fn) handlers[ev] = fn; return #handlers + 1 end,
+    tempRegexTrigger = function(_, fn) trig = fn; return 1 end,
+    tempTimer = function(_, fn, rep) timer = fn; assert(rep == true); return 2 end,
+    tempAlias = function(pat, fn) alias = { pat = pat, fn = fn }; return 3 end,
+    killAnonymousEventHandler = function() end, killTrigger = function() end,
+    killTimer = function() end, killAlias = function() end,
+    cecho = function(s) echoed[#echoed + 1] = s end,
+    send = function(c) sent[#sent + 1] = c end,
+    getEpoch = function() return 5000 end,
+    gmcp = { Room = { Info = { num = 39800, exits = {} } } },
+  }, { __index = _G })
+  local chunk = assert(load(code, "package", "t", env))
+  chunk()
+  yes(handlers["gmcp.Room.Info"] and handlers["gmcp.Dungeon.Map"], "gmcp handlers")
+  yes(alias and timer and trig, "alias, timer and trigger")
+  handlers["gmcp.Room.Info"]()
+  env.matches = { "ap start", "start" }
+  alias.fn()
+  yes(has(sent, "dungeon"), "AP START asks DUNGEON")
+  eq(env.ToCAutopilot.brain.room, 39800, "primed with the Room.Info Mudlet held")
+  timer()
+  chunk()            -- a reload must not break
+end)
+
+print(string.format("%d tests, %d failures", count, failures))
+os.exit(failures == 0 and 0 or 1)

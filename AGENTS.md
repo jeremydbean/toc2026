@@ -9634,6 +9634,10 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
   - DUNGEON's status lines (cooldown minutes, "The boss is slain", "You are out of it").
   - After a death, `Dungeon.End` comes before the KILLED line, and the character lies resting in 4216, so DUNGEON RETURN needs `stand` first.
   - The "Found for you:" / "Upgrade:" lines.
+  - DUNGEON's "(n/n cleared)": the stair is open, go straight down.
+  - AUTOLIST's `autoloot OFF` / `autogold OFF` lines (AUTOLOOT and AUTOGOLD toggle, so it never sends them blind).
+  - The backstab refusals in `fight.c`: a thief opens with `backstab foe` (class from `Char.Status`), and falls back to `kill foe` on these.
+  - Normal floors have a warding shrine at the entry and Hard/Nightmare don't (`dungeon.c`). The bot sends DUNGEON SHRINE on arrival, before Dungeon.Map says which room is the entry.
 - `tests/test_mudlet_autopilot.py` runs `tests/autopilot_spec.lua` and `build.py --check` every time. With `TOC_AUTOPILOT_LIVE=1` it plays a synthetic mortal in a disposable world: floor 1 and down by default, `TOC_AUTOPILOT_FLOORS=99` for a whole run. It's slow, so it's off in CI.
 
 

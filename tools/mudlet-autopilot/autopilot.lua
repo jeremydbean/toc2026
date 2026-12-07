@@ -1,0 +1,931 @@
+-- ToC dungeon autopilot: the brain (owner, Dec 6, 2026).
+--
+-- Plays a character through the random dungeons on its own so a run can be
+-- watched in real time: to Hollis Vane's hall, DUNGEON START, every floor
+-- explored and cleared, the shrine, rests in the Healing Room, the stair,
+-- the boss, DUNGEON LEAVE; then the cooldown and again.
+--
+-- Pure Lua 5.1 with no Mudlet calls: it is fed GMCP messages, text lines
+-- and clock ticks, and answers through the send/log callbacks it is given,
+-- so the same file runs in Mudlet (mudlet_glue.lua) and against a local
+-- game in tests (harness.lua). What it relies on from the game:
+--   Room.Info num/exits/doors, Room.Chars, Char.Vitals, Char.Target,
+--   Dungeon.Map/Room/End (src/dungeon_map.c), every dungeon enemy
+--   answering to FOE (src/dungeon.c), and DUNGEON's status lines.
+
+local AP = {}
+AP.__index = AP
+
+-- Each room's first step toward the hall (hall_paths.lua, generated from
+-- the area files); the built package defines AP_HALL_PATHS before this.
+local HALL_PATHS = AP_HALL_PATHS
+if type(HALL_PATHS) ~= "table" and type(require) == "function" then
+  local ok, t = pcall(require, "hall_paths")
+  if ok and type(t) == "table" then HALL_PATHS = t end
+end
+
+AP.defaults = {
+  hall = 39800,
+  -- From any room near enough, by vnum; RECALL first from farther away.
+  to_hall = HALL_PATHS or { [4207] = "e", [4202] = "e", [4201] = "n", [2433] = "e",
+                            [2405] = "e", [2401] = "d", [4649] = "e", [4216] = "d" },
+  dungeon_lo = 40000, dungeon_hi = 59999,
+  start_cmd = "dungeon start",
+  step_delay = 1.0,         -- seconds between moves, to be watchable
+  move_timeout = 6,
+  rest_below_hp = 55,       -- percent: go rest when out of a fight below this
+  rest_below_mana = 25,
+  rest_until = 95,
+  flee_below_hp = 20,
+  combat_cmd = nil,         -- e.g. "bash"; sent every combat_every seconds
+  opener = nil,             -- e.g. "backstab": opens each fight ("<opener> foe");
+                            -- thieves get backstab unless AP OPENER says otherwise
+  pack_size = 2,            -- this many foes on us at once ...
+  pack_flee_hp = 60,        -- ... below this hp %: flee, then rest
+  combat_every = 3,
+  loot = true,              -- turns AUTOLOOT and AUTOGOLD on (AUTOLIST first)
+  stuck_after = 120,        -- seconds with no progress before a re-sweep
+  poll_hall = 60,           -- seconds between DUNGEON checks while waiting
+  sleep_in_hall = true,
+}
+
+local DIRS = { n = true, e = true, s = true, w = true, ne = true, nw = true,
+               se = true, sw = true, u = true, d = true }
+local DIR_WORD = { n = "north", e = "east", s = "south", w = "west", u = "up",
+                   d = "down", ne = "northeast", nw = "northwest",
+                   se = "southeast", sw = "southwest" }
+
+function AP.new(io)
+  local self = setmetatable({}, AP)
+  self.io = io or {}
+  self.cfg = {}
+  for k, v in pairs(AP.defaults) do self.cfg[k] = v end
+  self:reset_all()
+  return self
+end
+
+function AP:reset_all()
+  self.running = false
+  self.room = nil
+  self.hp, self.maxhp, self.mana, self.maxmana = nil, nil, nil, nil
+  self.fighting = false
+  self.chars = {}
+  self.next_at = 0
+  self.waiting = nil
+  self.sleeping = false
+  self.dead = false
+  self.room_info = nil
+  self.corpse_room = nil
+  self.last_dungeon_room = nil
+  self.return_pending = false
+  self.return_tries = 0
+  self.run_over = false
+  self.left_at = nil
+  self.recall_tries = 0
+  self.runs = 0
+  self.need_rest = false
+  self:reset_run()
+end
+
+function AP:reset_run()
+  self.in_run = false
+  self.floor, self.floors, self.run_id = nil, nil, nil
+  self.boss_slain = false
+  self.can_start = false
+  self.return_from_hall = false
+  self.left_reason = nil
+  self.start_sent_at = nil
+  self.start_tries = 0
+  self:reset_floor()
+end
+
+function AP:reset_floor()
+  self.rooms = {}           -- num -> { exits = {}, doors = {} } for rooms entered
+  self.kinds = {}           -- num -> kind from Dungeon.Map/Room
+  self.bad = {}             -- "num:dir" -> failures
+  self.shrine_done = false
+  self.shrine_here = false
+  -- On a new floor the first thing is DUNGEON SHRINE, before any move: the
+  -- room's text and Room.Info come before Dungeon.End/Map (gmcp.c), so the
+  -- entry is not known yet when the bot would otherwise walk off.
+  self.shrine_pending = true
+  self.visited = {}         -- rooms walked since the last sweep (rooms keeps the map)
+  self.cleared = false      -- DUNGEON said (n/n cleared): the stair is open
+  self.opened = {}          -- chars signature -> the opener was tried
+  self.no_foe = {}          -- room num -> chars signature that answered "not here"
+  self.kill_sent = nil
+  self.stair_blocked = false
+  self.swept = 0
+  self.progress_at = self:now()
+  self.status_at = 0
+  -- The game sends Room.Info for the room arrived in before Dungeon.End
+  -- for the floor left (gmcp.c), so the room stood in survives a reset.
+  if self.room_info then self:on_room(self.room_info) end
+end
+
+-- ---------------------------------------------------------------- output
+
+function AP:now() return self.io.now and self.io.now() or os.time() end
+
+function AP:send(cmd)
+  if self.io.send then self.io.send(cmd) end
+end
+
+function AP:say(msg)
+  if msg ~= self.last_said then
+    self.last_said = msg
+    if self.io.log then self.io.log(msg) end
+  end
+end
+
+function AP:wait(seconds)
+  self.next_at = self:now() + seconds
+end
+
+function AP:pct(cur, max)
+  if not cur or not max or max <= 0 then return 100 end
+  return math.floor(cur * 100 / max)
+end
+
+function AP:hp_pct() return self:pct(self.hp, self.maxhp) end
+function AP:mana_pct() return self:pct(self.mana, self.maxmana) end
+
+function AP:in_dungeon()
+  if self.in_run then return true end
+  local r = self.room
+  return r ~= nil and r >= self.cfg.dungeon_lo and r <= self.cfg.dungeon_hi
+end
+
+-- ---------------------------------------------------------------- control
+
+function AP:start(mode)
+  self:reset_all()
+  self.running = true
+  if mode == "hard" then self.cfg.start_cmd = "dungeon start hard"
+  else self.cfg.start_cmd = "dungeon start" end
+  self:say("on: " .. self.cfg.start_cmd .. ", then every floor. AP STOP stops.")
+  if self.cfg.loot then
+    -- AUTOLOOT and AUTOGOLD toggle: ask first, and turn on only what is off.
+    self:send("autolist")
+  end
+  self:send("dungeon")
+  self:wait(2)
+end
+
+function AP:stop(why)
+  if self.running then
+    self.running = false
+    self:say("off" .. (why and (": " .. why) or "."))
+  end
+end
+
+function AP:status()
+  local s = { self.running and "running" or "stopped" }
+  if self:in_dungeon() then
+    s[#s + 1] = string.format("floor %s of %s", tostring(self.floor or "?"),
+                              tostring(self.floors or "?"))
+    local walked = 0
+    for _ in pairs(self.rooms) do walked = walked + 1 end
+    s[#s + 1] = walked .. " rooms walked"
+  else
+    s[#s + 1] = self.room == self.cfg.hall and "in the hall" or "outside"
+  end
+  s[#s + 1] = "hp " .. self:hp_pct() .. "%"
+  s[#s + 1] = self.runs .. " run(s) done"
+  self.last_said = nil
+  self:say(table.concat(s, ", "))
+end
+
+-- ---------------------------------------------------------------- input
+
+function AP:gmcp(name, data)
+  if type(data) ~= "table" then return end
+  if name == "Char.Status" then
+    if type(data.class) == "string" then self.class = data.class:lower() end
+  elseif name == "Char.Vitals" then
+    self.hp = tonumber(data.hp) or self.hp
+    self.maxhp = tonumber(data.maxhp) or self.maxhp
+    self.mana = tonumber(data.mana) or self.mana
+    self.maxmana = tonumber(data.maxmana) or self.maxmana
+  elseif name == "Char.Target" then
+    local was = self.fighting
+    self.fighting = data.fighting == true
+    if self.fighting then
+      self.progress_at = self:now()
+      if not was then self.fight_started = self:now() end
+    elseif was then
+      self:after_fight()
+    end
+  elseif name == "Room.Chars" then
+    self.chars = type(data.chars) == "table" and data.chars or {}
+  elseif name == "Room.Info" then
+    self:on_room(data)
+  elseif name == "Dungeon.Map" or name == "Dungeon.Room" then
+    if name == "Dungeon.Map" then
+      if self.run_id ~= data.run or self.floor ~= data.floor then
+        if self.floor and self.floor ~= data.floor then self:reset_floor() end
+        if not self.in_run then self:say("in the run: " .. tostring(data.name or "")) end
+        self.in_run = true
+        self.run_id, self.floor = data.run, data.floor
+        self.floors = data.floors or self.floors
+        self:say(string.format("floor %s of %s", tostring(self.floor), tostring(self.floors or "?")))
+      end
+    end
+    self.in_run = true
+    self.return_pending = false
+    self.return_tries = 0
+    self.run_over = false
+    for _, r in ipairs(type(data.rooms) == "table" and data.rooms or {}) do
+      if r.num and r.kind then self.kinds[r.num] = r.kind end
+    end
+  elseif name == "Dungeon.End" then
+    if data.reason == "floor" then
+      self:reset_floor()
+      self.floor = (tonumber(data.floor) or self.floor or 0) + 1
+    elseif self.boss_slain then
+      self:reset_run()
+      self.runs = self.runs + 1
+      self:say("run done (" .. self.runs .. " so far). Back to the hall to wait.")
+    else
+      -- Out of the run but not finished: most often a death, whose line
+      -- may come just after this. What was walked is kept for DUNGEON
+      -- RETURN (dungeon_map.c keeps its record the same way); a real end
+      -- is forgotten once outside (decide_outside).
+      self.in_run = false
+      self.left_at = self:now()
+      self.left_reason = data.reason
+      if not (self.dead or self.corpse_room) then self.run_over = true end
+    end
+  end
+end
+
+function AP:sig()
+  local t = {}
+  for _, c in ipairs(self.chars) do
+    if c.npc then t[#t + 1] = tostring(c.name) end
+  end
+  table.sort(t)
+  return table.concat(t, "|")
+end
+
+-- Foes on us at once: NPCs here fighting (Room.Chars "fighting"), or
+-- aggressive ones when that is all there is to go by.
+function AP:pack()
+  local n = 0
+  for _, c in ipairs(self.chars) do
+    if c.npc and (c.fighting or c.aggressive) then n = n + 1 end
+  end
+  return n
+end
+
+-- The fight opener: AP OPENER's, else backstab for a thief (Char.Status).
+function AP:opener()
+  if self.cfg.opener == false then return nil end
+  if self.cfg.opener then return self.cfg.opener end
+  if self.class == "thief" then return "backstab" end
+  return nil
+end
+
+function AP:foes_here()
+  for _, c in ipairs(self.chars) do
+    if c.npc then
+      return self.no_foe[self.room] ~= self:sig()
+    end
+  end
+  return false
+end
+
+function AP:on_room(data)
+  local num = tonumber(data.num)
+  if not num then return end
+  self.room_info = data
+  local moved = num ~= self.room
+  self.room = num
+  if self:in_dungeon() or (num >= self.cfg.dungeon_lo and num <= self.cfg.dungeon_hi) then
+    local exits, doors = {}, {}
+    for d, v in pairs(type(data.exits) == "table" and data.exits or {}) do
+      exits[d] = tonumber(v)
+    end
+    for d, v in pairs(type(data.doors) == "table" and data.doors or {}) do
+      doors[d] = v
+    end
+    self.rooms[num] = { exits = exits, doors = doors }
+    self.visited[num] = true
+    self.last_dungeon_room = num
+  end
+  if moved then
+    self.progress_at = self:now()
+    if self.waiting and self.waiting.kind == "move" then
+      self.waiting = nil
+      self:wait(self.cfg.step_delay)
+    end
+  end
+end
+
+local function has(text, s) return string.find(text, s, 1, true) ~= nil end
+
+function AP:line(text)
+  if type(text) ~= "string" or text == "" then return end
+  if has(text, "You have been KILLED!!") then
+    self.dead = true
+    self.fighting = false
+    self.sleeping = false
+    if self:in_dungeon() or (self.left_at and self:now() - self.left_at < 15) then
+      self.corpse_room = self.last_dungeon_room
+      self.run_over = false
+    end
+    self.waiting = nil
+    self:say("died. Going back for the corpse.")
+    self:wait(3)
+  elseif has(text, "You may start another in ") then
+    local n = tonumber(string.match(text, "another in (%d+) minute"))
+    if n then
+      self.cooldown_until = self:now() + n * 60
+      self:say("cooldown: " .. n .. " minute(s) before the next run.")
+    end
+  elseif has(text, "DUNGEON START in Hollis Vane's hall begins one") then
+    self.cooldown_until = nil
+    self.can_start = true
+  elseif has(text, "The dungeons are not open yet") then
+    self.cooldown_until = self:now() + 300
+    self:say("the dungeons are closed; checking every 5 minutes.")
+  elseif has(text, "You are already in a dungeon") then
+    self.in_run = true
+  elseif has(text, "The boss is slain: DUNGEON LEAVE goes home") then
+    self.boss_slain = true
+  elseif has(text, "Stand up and stop fighting first") then
+    self:send("stand")
+    self.sleeping = false
+  elseif has(text, "The way down is too far from here") then
+    self.return_from_hall = true
+  elseif has(text, "That run is over; its way down has closed")
+      or (self.return_pending and text == "You are not in a dungeon.") then
+    self.return_pending = false
+    self.corpse_room = nil
+    self.run_over = true
+  elseif has(text, "You are out of it: DUNGEON RETURN takes you back") then
+    self.need_return = true
+  elseif string.match(text, "floor %d+ of %d+ at level %d+") then
+    local f, n = string.match(text, "floor (%d+) of (%d+)")
+    self.floor, self.floors = tonumber(f), tonumber(n)
+    self.in_run = true
+    local a, b = string.match(text, "%((%d+)/(%d+) cleared%)")
+    if a and tonumber(a) >= tonumber(b) and not self.cleared then
+      self.cleared = true
+      self.stair_blocked = false
+      if self.floor < self.floors then self:say("floor cleared: to the stair.") end
+    end
+  elseif has(text, "A warding shrine stands here") then
+    self.shrine_here = true
+  elseif has(text, "shrine has warded you once on this floor") or has(text, "There is no shrine here")
+      or has(text, "its blessing is spent") then
+    self.shrine_done = true
+  elseif has(text, "They aren't here.") then
+    if self.kill_sent then
+      self.no_foe[self.room or 0] = self.kill_sent
+      self.kill_sent = nil
+    end
+  elseif has(text, "Alas, you cannot go that way.") then
+    self:move_failed(true)
+  elseif string.match(text, "^The .+ is closed%.") or text == "It is closed." then
+    if self.waiting and self.waiting.kind == "move" then
+      self.waiting.reopen = true
+      self:move_failed(false)
+    end
+  elseif has(text, "lunges into your path") then
+    self.waiting = nil
+  elseif has(text, "The stair's guardian still stands") or has(text, "still holds the stair down") then
+    self.stair_blocked = true
+    self.blocked_at = self:now()
+    self.waiting = nil
+  elseif string.match(text, "^Found for you: .+%.$") then
+    self.last_item = string.match(text, "^Found for you: (.+)%.$")
+  elseif string.match(text, "^You get .+ from ") and not string.match(text, "^You get %d+ %a+ coins?")
+      and not string.match(text, "^You get %d+ %a+ coins? from") then
+    self.last_item = string.match(text, "^You get (.+) from ")
+  elseif string.match(text, "^Upgrade: ") and self.last_item then
+    -- A dungeon piece better than what is worn: put it on (WEAR swaps a
+    -- wielded weapon too). Its last word is one of its names.
+    local word = string.match(self.last_item:lower(), "([%a%-]+)%W*$")
+    if word then
+      self:say("wearing an upgrade: " .. self.last_item)
+      self:send("wear " .. word)
+    end
+    self.last_item = nil
+  elseif has(text, "You are hungry.") then
+    self.hungry = true
+  elseif has(text, "You are thirsty.") then
+    self.thirsty = true
+  elseif string.match(text, "^autoloot%s+OFF") then
+    if self.cfg.loot then self:send("autoloot") end
+  elseif string.match(text, "^autogold%s+OFF") then
+    if self.cfg.loot then self:send("autogold") end
+  elseif has(text, "You can't backstab") or has(text, "to backstab.")
+      or has(text, "Better go practice the skill") or has(text, "you can't sneak up")
+      or has(text, "Go pick on someone else") then
+    -- The opener refused: plain attacks for this fight.
+    if self.kill_sent then
+      self.opened[self.kill_sent] = true
+      self.kill_at = 0
+      self.next_at = 0
+    end
+  elseif has(text, "In your dreams, or what?") or has(text, "You can't do that while sleeping")
+      or has(text, "You are asleep") then
+    self.sleeping = true
+  elseif has(text, "You wake and stand up") or has(text, "You stand up") then
+    self.sleeping = false
+  elseif has(text, "You go to sleep") then
+    self.sleeping = true
+  elseif has(text, "You are too exhausted") then
+    self.tired = true
+    self:move_failed(false)
+  end
+end
+
+function AP:move_failed(bad_exit)
+  local w = self.waiting
+  if not w or w.kind ~= "move" then return end
+  self.waiting = nil
+  if bad_exit then
+    local key = tostring(w.from) .. ":" .. w.dir
+    self.bad[key] = (self.bad[key] or 0) + 3
+  elseif w.reopen then
+    self:send("open " .. DIR_WORD[w.dir])
+  end
+  self:wait(self.cfg.step_delay)
+end
+
+function AP:after_fight()
+  self.progress_at = self:now()
+  self.kill_sent = nil
+  if self:in_dungeon() then
+    -- (n/n cleared) opens the stair; on the last floor, is the boss slain?
+    self:send("dungeon")
+    self.status_at = self:now()
+  end
+  self:wait(1)
+end
+
+-- ---------------------------------------------------------------- pathing
+
+-- Breadth-first over the rooms entered this floor. goal(num) says whether
+-- a room is wanted; returns the first step's direction, the goal and the
+-- number of steps, or nil.
+function AP:path(goal, allow_unvisited_goal)
+  local start = self.room
+  if not start or not self.rooms[start] then return nil end
+  local prev = { [start] = false }
+  local queue, head = { start }, 1
+  while head <= #queue do
+    local u = queue[head]; head = head + 1
+    if u ~= start and goal(u) then
+      local steps, dir, cur = 0, nil, u
+      while prev[cur] do
+        dir = prev[cur].dir
+        cur = prev[cur].from
+        steps = steps + 1
+      end
+      return dir, u, steps
+    end
+    local room = self.rooms[u]
+    if room then
+      local order = {}
+      for d in pairs(room.exits) do order[#order + 1] = d end
+      table.sort(order)
+      for _, d in ipairs(order) do
+        local v = room.exits[d]
+        local door = room.doors[d]
+        if v and prev[v] == nil and door ~= "locked"
+            and (self.bad[u .. ":" .. d] or 0) < 3
+            and d ~= "d" and d ~= "u" then
+          if self.rooms[v] or allow_unvisited_goal then
+            prev[v] = { from = u, dir = d }
+            queue[#queue + 1] = v
+          end
+        end
+      end
+    end
+  end
+  return nil
+end
+
+-- The nearest room not walked since the last sweep: a room never entered,
+-- or (after a sweep) one entered before. Known rooms are crossed freely.
+function AP:frontier_step()
+  return self:path(function(v) return not self.visited[v] end, true)
+end
+
+function AP:find_kind(kind)
+  for num, k in pairs(self.kinds) do
+    if k == kind and self.rooms[num] then return num end
+  end
+  return nil
+end
+
+function AP:stairs_room()
+  local s = self:find_kind("stairs")
+  if s then return s end
+  for num, r in pairs(self.rooms) do
+    if r.exits.d then return num end
+  end
+  return nil
+end
+
+function AP:step(dir)
+  local room = self.rooms[self.room]
+  if room and room.doors[dir] == "closed" then
+    self:send("open " .. DIR_WORD[dir])
+    room.doors[dir] = "open"
+  end
+  self:send(dir)
+  self.waiting = { kind = "move", from = self.room, dir = dir,
+                   deadline = self:now() + self.cfg.move_timeout }
+end
+
+function AP:go_to(target)
+  if self.room == target then return true end
+  local dir = self:path(function(v) return v == target end, false)
+  if dir then self:step(dir) return false end
+  return nil
+end
+
+-- ---------------------------------------------------------------- decisions
+
+function AP:tick()
+  if not self.running then return end
+  local now = self:now()
+  if self.waiting then
+    if now < self.waiting.deadline then return end
+    if self.waiting.kind == "move" then
+      local key = tostring(self.waiting.from) .. ":" .. self.waiting.dir
+      self.bad[key] = (self.bad[key] or 0) + 1
+    end
+    self.waiting = nil
+  end
+  if now < self.next_at then return end
+  self:decide(now)
+end
+
+function AP:decide(now)
+  -- 1. In a fight.
+  if self.fighting then
+    if self:hp_pct() < self.cfg.flee_below_hp then
+      self:say("hurt badly: fleeing.")
+      self:send("flee")
+      self.need_rest = true
+      self:wait(2)
+    elseif self:pack() >= self.cfg.pack_size and self:hp_pct() < self.cfg.pack_flee_hp then
+      self:say(self:pack() .. " foes at once: fleeing to rest.")
+      self:send("flee")
+      self.need_rest = true
+      self:wait(2)
+    elseif self.cfg.combat_cmd and self.cfg.combat_cmd ~= "" then
+      self:send(self.cfg.combat_cmd)
+      self:wait(self.cfg.combat_every)
+    else
+      self:wait(1)
+    end
+    return
+  end
+
+  -- 2. Dead: back into the run.
+  if self.dead then
+    self.dead = false
+    self.sleeping = false
+    self.return_pending = self.corpse_room ~= nil
+    self.return_tries = 0
+    self:send("stand")
+    if self.return_pending then
+      self:send("dungeon return")
+      self.return_tries = 1
+    end
+    self:wait(5)
+    return
+  end
+
+  -- 3. Asleep: until mended.
+  if self.sleeping then
+    local want = self.cfg.rest_until
+    local mended = self:hp_pct() >= want
+        and (self.maxmana == nil or self.maxmana <= 0 or self:mana_pct() >= want)
+    local waiting_out_cooldown = not self:in_dungeon() and self.cooldown_until
+        and now < self.cooldown_until - 5
+    if mended and not waiting_out_cooldown then
+      self:send("wake")
+      self.sleeping = false
+      self.tired = false
+      self.need_rest = false
+      self.progress_at = now
+      self:wait(1)
+    else
+      self:wait(2)
+    end
+    return
+  end
+
+  if self:in_dungeon() then
+    return self:decide_dungeon(now)
+  end
+  return self:decide_outside(now)
+end
+
+function AP:decide_outside(now)
+  local cfg = self.cfg
+  if self.room == nil then
+    -- Room.Info is sent on a change of room; a client that missed it
+    -- (GMCP off, or started mid-room) is asked to move instead of LOOK,
+    -- which sends nothing new and would only spam.
+    self.unknown_tries = (self.unknown_tries or 0) + 1
+    if self.unknown_tries > 2 then
+      self:stop("no Room.Info from the game: is GMCP enabled in Mudlet's settings?")
+      return
+    end
+    self:say("waiting to hear where we are (GMCP Room.Info).")
+    self:wait(3)
+    return
+  end
+  if self.run_over then
+    self.run_over = false
+    if self.left_reason and not self.boss_slain then
+      self:say("out of the run (" .. tostring(self.left_reason) .. ").")
+    end
+    self:reset_run()
+  end
+  if self.return_pending and (self.room == cfg.hall or not self.return_from_hall) then
+    if self.return_tries >= 4 then
+      self.return_pending = false
+      self.corpse_room = nil
+      self:reset_run()
+      self:say("could not get back into the run; starting over.")
+    else
+      self.return_tries = self.return_tries + 1
+      self:send("stand")
+      self:send("dungeon return")
+      self:wait(5)
+      return
+    end
+  end
+  if self.room ~= cfg.hall then
+    local dir = self.room and cfg.to_hall[self.room]
+    if dir then
+      self.recall_tries = 0
+      self:say("walking to Hollis Vane's hall.")
+      self:send(dir)
+      self.waiting = { kind = "move", from = self.room, dir = dir,
+                       deadline = now + cfg.move_timeout }
+    else
+      self.recall_tries = self.recall_tries + 1
+      if self.recall_tries > 2 then
+        self:stop("lost: RECALL does not land on the temple altar (" .. tostring(self.room)
+                  .. "). Walk to Hollis Vane's hall and AP START again.")
+        return
+      end
+      self:say("recalling, then walking to the hall.")
+      self:send("recall")
+      self:wait(4)
+    end
+    return
+  end
+  self.recall_tries = 0
+
+  -- In the hall.
+  if self.cooldown_until and now < self.cooldown_until then
+    if cfg.sleep_in_hall and not self.sleeping then
+      self:send("sleep")
+      self.sleeping = true
+    end
+    if now - (self.hall_polled or 0) >= cfg.poll_hall then
+      self.hall_polled = now
+      self:send("dungeon")
+    end
+    self:wait(5)
+    return
+  end
+  if not self.can_start then
+    if now - (self.hall_polled or 0) >= 4 then
+      self.hall_polled = now
+      self:send("dungeon")
+    end
+    self:wait(1)
+    return
+  end
+  if self.start_sent_at and now - self.start_sent_at < 8 then
+    self:wait(1)
+    return
+  end
+  if self.start_tries >= 3 then
+    self:stop("DUNGEON START keeps failing; see the game's answer above.")
+    return
+  end
+  self.start_tries = self.start_tries + 1
+  self.start_sent_at = now
+  self.can_start = false
+  self:say("starting a run.")
+  self:send(cfg.start_cmd)
+  self:wait(3)
+end
+
+function AP:decide_dungeon(now)
+  local cfg = self.cfg
+  self.start_tries = 0
+  self.cooldown_until = nil
+
+  if self.need_return then
+    self.need_return = false
+    self:send("dungeon return")
+    self:wait(4)
+    return
+  end
+
+  if self.boss_slain then
+    self:say("the boss is dead: leaving.")
+    self:send("dungeon leave")
+    self:wait(5)
+    return
+  end
+
+  -- The warding shrine where the floor begins (Normal only: Hard and
+  -- Nightmare floors have none, dungeon.c). Tried once on arrival, before
+  -- the first move, and again if the walk comes back to the entry.
+  local normal = self.cfg.start_cmd == "dungeon start"
+  if normal and not self.shrine_done
+      and (self.shrine_pending or self.shrine_here or self.kinds[self.room] == "entry") then
+    self.shrine_pending = false
+    self.shrine_done = true
+    self:send("dungeon shrine")
+    self:wait(1.5)
+    return
+  end
+  self.shrine_pending = false
+
+  -- Something to fight here: the opener first (a thief's backstab), then
+  -- plain attacks.
+  if self:foes_here() then
+    local sig = self:sig()
+    if self.kill_sent ~= sig or now - (self.kill_at or 0) > 4 then
+      local opener = self:opener()
+      local cmd = "kill foe"
+      if opener and not self.opened[sig] then
+        self.opened[sig] = true
+        cmd = opener .. " foe"
+      end
+      self.kill_sent = sig
+      self.kill_at = now
+      self:send(cmd)
+    end
+    self:wait(1.5)
+    return
+  end
+
+  -- The corpse, after a death.
+  if self.corpse_room then
+    local r = self:go_to(self.corpse_room)
+    if r == true then
+      self:send("get all corpse")
+      self:send("wear all")
+      self:say("corpse looted; carrying on.")
+      self.corpse_room = nil
+      self:wait(2)
+      return
+    elseif r == nil then
+      self:send("where corpse")
+      self.corpse_room = nil
+      self:wait(2)
+      return
+    end
+    return
+  end
+
+  -- Hurt or drained: mend, in the Healing Room when there is one.
+  local low = self:hp_pct() < cfg.rest_below_hp or self.tired or self.need_rest
+      or (self.maxmana and self.maxmana > 0 and self:mana_pct() < cfg.rest_below_mana)
+  if low or ((self.hungry or self.thirsty) and self:find_kind("healing")) then
+    local heal = self:find_kind("healing")
+    if heal and self.room ~= heal then
+      local r = self:go_to(heal)
+      if r == false then self:say("to the Healing Room to mend.") return end
+    end
+    if self.room == heal then
+      if self.thirsty then self:send("drink spring") self:send("drink spring") self.thirsty = false end
+      if self.hungry then self:send("get bread basket") self:send("eat bread") self.hungry = false end
+    end
+    if low then
+      self:say("resting until mended.")
+      self:send("sleep")
+      self.sleeping = true
+    end
+    self:wait(2)
+    return
+  end
+
+  -- The floor is cleared (DUNGEON's count): straight to the stair, with
+  -- no more walking of what is left.
+  local last = self.floors and self.floor and self.floor >= self.floors
+  if self.cleared and not last then
+    local stairs = self:stairs_room()
+    if stairs and self.room == stairs then
+      self:say("down the stair.")
+      self:send("d")
+      self.waiting = { kind = "move", from = self.room, dir = "d", deadline = now + cfg.move_timeout }
+      return
+    elseif stairs and self:go_to(stairs) == false then
+      return
+    end
+  end
+
+  -- Explore what is left of the floor.
+  local dir = self:frontier_step()
+  if dir then
+    self:step(dir)
+    return
+  end
+
+  -- All walked: down the stair, or check on the boss.
+  if last then
+    if now - (self.status_at or 0) > 20 then
+      self.status_at = now
+      self:send("dungeon")
+    end
+  else
+    local stairs = self:stairs_room()
+    if stairs and not self.stair_blocked then
+      if self.room == stairs then
+        self:say("down the stair.")
+        self:send("d")
+        self.waiting = { kind = "move", from = self.room, dir = "d", deadline = now + cfg.move_timeout }
+        return
+      end
+      local r = self:go_to(stairs)
+      if r == false then self:say("floor walked: to the stair.") return end
+    end
+  end
+
+  -- Stuck: walk the floor again (a guardian or the boss may have moved),
+  -- keeping the map so the way back is short; three times, then say so.
+  -- A guardian known to still stand is looked for at once.
+  local blocked_long = self.stair_blocked and now - (self.blocked_at or now) > 10
+  if blocked_long or now - self.progress_at > cfg.stuck_after then
+    if self.swept < 3 then
+      self.swept = self.swept + 1
+      self.stair_blocked = false
+      self.blocked_at = nil
+      self.visited = { [self.room] = true }
+      self.no_foe = {}
+      self.progress_at = now
+      self:send("dungeon")
+      self:say("something still stands on this floor; walking it again.")
+    else
+      self:stop("stuck on this floor (no stair or boss found). DUNGEON and LOOK may say why.")
+      return
+    end
+  end
+  self:wait(2)
+end
+
+-- ---------------------------------------------------------------- commands
+
+function AP:command(arg)
+  arg = (arg or ""):gsub("^%s+", ""):gsub("%s+$", "")
+  local verb, rest = arg:match("^(%S*)%s*(.*)$")
+  verb = (verb or ""):lower()
+  if verb == "start" or verb == "on" then
+    self:start(rest:lower())
+  elseif verb == "stop" or verb == "off" then
+    self:stop()
+  elseif verb == "combat" then
+    self.cfg.combat_cmd = rest ~= "" and rest or nil
+    self.last_said = nil
+    self:say("combat command: " .. (self.cfg.combat_cmd or "none (plain attacks)"))
+  elseif verb == "opener" then
+    if rest == "" then
+      self.cfg.opener = nil
+    elseif rest:lower() == "none" or rest:lower() == "off" then
+      self.cfg.opener = false
+    else
+      self.cfg.opener = rest
+    end
+    self.last_said = nil
+    self:say("opener: " .. (self:opener() or "none (KILL FOE)")
+             .. (self.cfg.opener == nil and " (by class)" or ""))
+  elseif verb == "step" and tonumber(rest) then
+    self.cfg.step_delay = tonumber(rest)
+    self.last_said = nil
+    self:say("step delay " .. self.cfg.step_delay .. "s")
+  elseif verb == "rest" and tonumber(rest) then
+    self.cfg.rest_below_hp = tonumber(rest)
+    self.last_said = nil
+    self:say("rests below " .. self.cfg.rest_below_hp .. "% hp")
+  elseif verb == "flee" and tonumber(rest) then
+    self.cfg.flee_below_hp = tonumber(rest)
+    self.last_said = nil
+    self:say("flees below " .. self.cfg.flee_below_hp .. "% hp")
+  elseif verb == "status" or verb == "" then
+    self:status()
+  else
+    self.last_said = nil
+    self:say("AP START [HARD], AP STOP, AP STATUS, AP OPENER <command>|NONE, AP COMBAT <command>, AP STEP <seconds>, "
+             .. "AP REST <hp%>, AP FLEE <hp%>")
+  end
+end
+
+return AP
