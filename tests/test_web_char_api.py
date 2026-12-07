@@ -332,6 +332,48 @@ class WebCharApiTestCase(unittest.TestCase):
             finally:
                 stop.set()
 
+    def test_options_endpoint_enforces_link_and_stale_refusal(self) -> None:
+        user = self._register_and_verify()
+        pw_hash = mudpass.make_sha512_hash("Zoptpass1")
+        write_player(self.player_dir, "Zoptchar", pw_hash, level=5)
+
+        # Unlinked character -> 403
+        r_unlinked = self.client.post(
+            "/api/account/characters/Zoptchar/options",
+            json={"options": {"brief": True}},
+            headers=SAME_ORIGIN,
+        )
+        self.assertEqual(r_unlinked.status_code, 403)
+
+        # Link character
+        self.store.link_character(user["id"], "Zoptchar", mudpass.pass_fingerprint(pw_hash))
+
+        def handle_opt(action: str, fields: dict[str, str]) -> dict:
+            self.assertEqual(action, "web_options")
+            self.assertEqual(fields["name"], "Zoptchar")
+            self.assertEqual(fields["brief"], "1")
+            return {"ok": True}
+
+        stop, _ = self._start_queue_responder(handle_opt)
+        try:
+            r_ok = self.client.post(
+                "/api/account/characters/Zoptchar/options",
+                json={"options": {"brief": True}},
+                headers=SAME_ORIGIN,
+            )
+            self.assertEqual(r_ok.status_code, 200, r_ok.text)
+        finally:
+            stop.set()
+
+        # Change password on disk -> link becomes stale -> 409
+        write_player(self.player_dir, "Zoptchar", mudpass.make_sha512_hash("Znewpass9"), level=5)
+        r_stale = self.client.post(
+            "/api/account/characters/Zoptchar/options",
+            json={"options": {"brief": False}},
+            headers=SAME_ORIGIN,
+        )
+        self.assertEqual(r_stale.status_code, 409)
+
 
 if __name__ == "__main__":
     unittest.main()

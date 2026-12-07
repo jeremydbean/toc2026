@@ -261,6 +261,56 @@ class WebCreateLiveTests(unittest.TestCase):
             for refused in ("Zelfmonk", "Zdwarfnecro", "Zbadhasha", "Zbadrace", "Fido"):
                 self.assertFalse((mud.root / "player" / refused).exists(), refused)
 
+    def test_web_options_online_and_offline(self) -> None:
+        pw = "Zweboptpw1"
+        pw_hash = mudpass.make_sha512_hash(pw)
+        with LiveMud() as mud:
+            self.assertEqual(
+                send_web_action(mud, "web_create", {
+                    "name": "Zoptlive",
+                    "pwdhash": pw_hash,
+                    "race": "human",
+                    "sex": "m",
+                    "class": "warrior",
+                    "align": "n",
+                }),
+                {"ok": True},
+            )
+
+            # Offline update
+            self.assertEqual(
+                send_web_action(mud, "web_options", {
+                    "name": "Zoptlive",
+                    "brief": "1",
+                    "damagenumbers": "1",
+                    "scroll": "40",
+                    "actor": "testacct",
+                }),
+                {"ok": True},
+            )
+            p_off = (mud.root / "player" / "Zoptlive").read_text(encoding="latin-1")
+            self.assertIn("Scro 38", p_off)
+
+            # Online update while logged in
+            with mud.connect() as c:
+                login(c, "Zoptlive", pw)
+                self.assertEqual(
+                    send_web_action(mud, "web_options", {
+                        "name": "Zoptlive",
+                        "screenreader": "1",
+                        "combat": "brief",
+                        "actor": "testacct",
+                    }),
+                    {"ok": True},
+                )
+                c.expect("game options were updated", timeout=10)
+                c.send("quit")
+                c.expect("good things", "reconsider", timeout=10)
+
+            p_on = (mud.root / "player" / "Zoptlive").read_text(encoding="latin-1")
+            self.assertIn("ScreenReader 1", p_on)
+            self.assertIn("CombatVerb 1", p_on)
+
 
 if __name__ == "__main__":
     unittest.main()

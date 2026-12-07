@@ -140,6 +140,7 @@
         { id: "identity", label: "Sex & Alignment" },
         { id: "name", label: "Name" },
         { id: "password", label: "Password" },
+        { id: "options", label: "Game Options" },
         { id: "review", label: "Review & Forge" },
     ];
 
@@ -203,6 +204,16 @@
         }
     }
 
+    function initDefaultOptions() {
+        const defaults = {};
+        (W.data?.flavour?.options_groups || []).forEach((grp) => {
+            (grp.options || []).forEach((opt) => {
+                defaults[opt.key] = opt.default;
+            });
+        });
+        W.options = defaults;
+    }
+
     function resetWizard() {
         W.stepIndex = 0;
         W.race = "human";
@@ -214,6 +225,8 @@
         W.nameCheck = { state: "idle", message: "", canonical: "" };
         W.password = "";
         W.passwordConfirm = "";
+        initDefaultOptions();
+        W.prompt = "";
         W.submitError = "";
         W.createdChar = "";
         W.activeSkillHelp = null;
@@ -342,6 +355,15 @@
             if (W.password.length < 5) return "In-game password must be at least 5 characters long.";
             if (W.password.includes("~")) return "In-game password cannot contain '~'.";
             if (W.password !== W.passwordConfirm) return "Passwords do not match.";
+        } else if (stepId === "options") {
+            const scroll = Number(W.options.scroll ?? 24);
+            if (!Number.isInteger(scroll) || (scroll !== 0 && (scroll < 10 || scroll > 100))) {
+                return "Page length must be 0 (off) or between 10 and 100.";
+            }
+            const wimpy = Number(W.options.wimpy ?? 0);
+            if (!Number.isInteger(wimpy) || wimpy < 0 || wimpy > 10) {
+                return "Level 1 wimpy threshold must be between 0 and 10.";
+            }
         }
         return "";
     }
@@ -541,6 +563,16 @@
                 refusedNotes.length ? el("ul", { className: "wiz-refusal-list" }, refusedNotes) : null,
             ]),
         ]);
+
+        const customOpts = [];
+        (W.data.flavour?.options_groups || []).forEach((grp) => {
+            (grp.options || []).forEach((opt) => {
+                const cur = W.options[opt.key];
+                if (cur !== undefined && cur !== opt.default) {
+                    customOpts.push(`${opt.label}: ${typeof cur === "boolean" ? (cur ? "On" : "Off") : cur}`);
+                }
+            });
+        });
 
         return el("div", { className: "wiz-step" }, [
             el("div", { className: "wiz-step-intro" }, [
@@ -797,6 +829,16 @@
         const sexes = W.data.sexes || [];
         const aligns = W.data.alignments || [];
 
+        const customOpts = [];
+        (W.data.flavour?.options_groups || []).forEach((grp) => {
+            (grp.options || []).forEach((opt) => {
+                const cur = W.options[opt.key];
+                if (cur !== undefined && cur !== opt.default) {
+                    customOpts.push(`${opt.label}: ${typeof cur === "boolean" ? (cur ? "On" : "Off") : cur}`);
+                }
+            });
+        });
+
         return el("div", { className: "wiz-step" }, [
             el("div", { className: "wiz-step-intro" }, [
                 el("span", { className: "eyebrow", text: "Step 3 · Identity & Allegiance" }),
@@ -920,6 +962,87 @@
         return view;
     }
 
+    function renderOptionsStep() {
+        const groups = W.data.flavour?.options_groups || [];
+        return el("div", { className: "wiz-step" }, [
+            el("div", { className: "wiz-step-head-row" }, [
+                el("div", {}, [
+                    el("span", { className: "eyebrow", text: "Step 6 · Gameplay Preferences" }),
+                    el("h2", { text: "Game Options" }),
+                    el("p", { className: "muted", text: "Every setting starts at the game's standard default and can be toggled in game later with the command shown." }),
+                ]),
+                el("button", {
+                    type: "button",
+                    className: "button button-secondary compact",
+                    text: "Reset to Game Defaults",
+                    on: {
+                        click: () => {
+                            initDefaultOptions();
+                            render();
+                        },
+                    },
+                }),
+            ]),
+            el("div", { className: "wiz-opt-groups" }, groups.map((grp) =>
+                el("section", { className: "portal-panel wiz-opt-group" }, [
+                    el("h3", { text: grp.title }),
+                    el("div", { className: "wiz-opt-list" }, (grp.options || []).map((opt) => {
+                        const inputId = `wiz-opt-${opt.key}`;
+                        let control;
+                        if (opt.type === "bool") {
+                            control = el("input", {
+                                id: inputId,
+                                type: "checkbox",
+                                checked: Boolean(W.options[opt.key]),
+                                on: {
+                                    change: (e) => {
+                                        W.options[opt.key] = Boolean(e.target.checked);
+                                        if (opt.key === "screenreader" && e.target.checked) {
+                                            W.options.color = false;
+                                            render();
+                                        }
+                                    },
+                                },
+                            });
+                        } else if (opt.type === "select") {
+                            control = el("select", {
+                                id: inputId,
+                                on: { change: (e) => { W.options[opt.key] = e.target.value; } },
+                            }, (opt.choices || []).map((ch) => el("option", {
+                                value: ch,
+                                text: ch,
+                                attrs: { selected: String(W.options[opt.key] ?? opt.default) === ch ? "selected" : null },
+                            })));
+                        } else {
+                            control = el("input", {
+                                id: inputId,
+                                type: "number",
+                                className: "wiz-opt-num",
+                                value: String(W.options[opt.key] ?? opt.default),
+                                attrs: { min: String(opt.min ?? 0), max: String(opt.max ?? 100) },
+                                on: {
+                                    input: (e) => {
+                                        const v = parseInt(e.target.value, 10);
+                                        W.options[opt.key] = Number.isNaN(v) ? 0 : v;
+                                    },
+                                },
+                            });
+                        }
+
+                        return el("div", { className: "wiz-opt-row" }, [
+                            el("div", { className: "wiz-opt-control" }, [
+                                control,
+                                el("label", { htmlFor: inputId, className: "wiz-opt-label", text: opt.label }),
+                                el("code", { className: "wiz-opt-cmd", text: opt.command }),
+                            ]),
+                            el("p", { className: "wiz-opt-help muted", text: opt.help }),
+                        ]);
+                    })),
+                ])
+            )),
+        ]);
+    }
+
     function renderReviewStep() {
         const user = getUser();
         const race = raceByName(W.race);
@@ -930,6 +1053,16 @@
         const displayName = W.name.trim()
             ? W.name.trim().charAt(0).toUpperCase() + W.name.trim().slice(1).toLowerCase()
             : "(not set)";
+
+        const customOpts = [];
+        (W.data.flavour?.options_groups || []).forEach((grp) => {
+            (grp.options || []).forEach((opt) => {
+                const cur = W.options[opt.key];
+                if (cur !== undefined && cur !== opt.default) {
+                    customOpts.push(`${opt.label}: ${typeof cur === "boolean" ? (cur ? "On" : "Off") : cur}`);
+                }
+            });
+        });
 
         return el("div", { className: "wiz-step" }, [
             el("div", { className: "wiz-step-intro" }, [
@@ -961,6 +1094,7 @@
                     el("div", {}, [el("dt", { text: "Alignment" }), el("dd", { text: alignObj?.name || W.alignment })]),
                     el("div", {}, [el("dt", { text: "Prime Stat" }), el("dd", { text: (STAT_LABELS[cls?.prime_stat] || "").toUpperCase() })]),
                     el("div", {}, [el("dt", { text: "In-Game Password" }), el("dd", { text: W.password ? "Set (SHA-512 hashed)" : "Not set" })]),
+                    el("div", {}, [el("dt", { text: "Game Options" }), el("dd", { text: customOpts.length ? customOpts.join(", ") : "Standard game defaults" })]),
                 ]),
             ]),
         ]);
@@ -1028,6 +1162,7 @@
         else if (step.id === "identity") body = renderIdentityStep();
         else if (step.id === "name") body = renderNameStep();
         else if (step.id === "password") body = renderPasswordStep();
+        else if (step.id === "options") body = renderOptionsStep();
         else body = renderReviewStep();
 
         const isLast = W.stepIndex === STEPS.length - 1;
@@ -1080,6 +1215,7 @@
         render();
         try {
             W.data = await apiReq("/api/create/data");
+            if (!Object.keys(W.options).length) initDefaultOptions();
         } catch (err) {
             W.submitError = err.message || "Could not load creation data.";
         } finally {

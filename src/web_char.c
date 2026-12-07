@@ -1344,3 +1344,110 @@ void web_action_create( const char *id, const char *hex_payload )
     free_char( ch );
     web_result_ok( id );
 }
+
+static bool web_valid_player_name( const char *name )
+{
+    size_t i, len;
+
+    if ( name == NULL )
+        return false;
+    len = strlen( name );
+    if ( len < 2 || len > 12 )
+        return false;
+    for ( i = 0; i < len; i++ )
+    {
+        unsigned char c = (unsigned char) name[i];
+        if ( !( ( c >= 'A' && c <= 'Z' ) || ( c >= 'a' && c <= 'z' ) ) )
+            return false;
+    }
+    return true;
+}
+
+void web_action_options( const char *id, const char *hex_payload )
+{
+    char payload[2048];
+    char raw_name[64];
+    char cap_name[64];
+    char actor_raw[64];
+    char actor[64];
+    char err[256];
+    char logline[MAX_STRING_LENGTH];
+    CHAR_DATA *target;
+    DESCRIPTOR_DATA offline_desc;
+    const char *why = NULL;
+    bool logging_in = false;
+    bool offline = false;
+
+    if ( !web_hex_decode( hex_payload, payload, sizeof(payload) ) )
+    {
+        web_result_error( id, "Malformed options request." );
+        return;
+    }
+
+    if ( !web_kv_get( payload, "name", raw_name, sizeof(raw_name) )
+      || !web_valid_player_name( raw_name ) )
+    {
+        web_result_error( id, "Invalid character name." );
+        return;
+    }
+    toc_strlcpy( cap_name, capitalize( raw_name ), sizeof(cap_name) );
+
+    web_kv_get( payload, "actor", actor_raw, sizeof(actor_raw) );
+    sanitize_log_label( actor_raw, actor, sizeof(actor) );
+
+    target = player_in_game( cap_name, &logging_in );
+    if ( logging_in )
+    {
+        web_result_error( id, "That character is logging in right now; try again in a moment." );
+        return;
+    }
+    if ( target == NULL )
+    {
+        player_unarchive( cap_name );
+        target = offline_player_load( &offline_desc, cap_name, &why );
+        if ( target == NULL )
+        {
+            web_result_error( id, why != NULL ? why : "Character not found." );
+            return;
+        }
+        offline = true;
+    }
+
+    if ( IS_NPC(target) || target->pcdata == NULL )
+    {
+        if ( offline )
+            extract_char( target, true );
+        web_result_error( id, "Character cannot be updated." );
+        return;
+    }
+
+    err[0] = '\0';
+    if ( !web_apply_options_kv( target, payload, err, sizeof(err) ) )
+    {
+        if ( offline )
+            extract_char( target, true );
+        web_result_error( id, err[0] != '\0' ? err : "Invalid option value." );
+        return;
+    }
+
+    if ( !save_char_obj( target ) )
+    {
+        if ( offline )
+            extract_char( target, true );
+        web_result_error( id, "Could not save character options right now." );
+        return;
+    }
+
+    if ( !offline && target->desc != NULL )
+        send_to_char( "Your game options were updated from the website.\n\r", target );
+
+    snprintf( logline, sizeof(logline),
+              "Web options updated for %s (%s) by account %s.",
+              target->name, offline ? "offline" : "online", actor );
+    log_string( logline );
+    wizinfo( logline, LEVEL_IMMORTAL );
+
+    if ( offline )
+        extract_char( target, true );
+    web_result_ok( id );
+}

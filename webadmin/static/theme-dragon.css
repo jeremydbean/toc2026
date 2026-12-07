@@ -1299,6 +1299,43 @@ table tbody tr:hover { background: rgba(232, 69, 44, 0.07); }
     color: var(--toc-ember);
 }
 
+.wiz-opt-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 14px;
+}
+.wiz-opt-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.wiz-opt-row {
+    padding: 8px 10px;
+    border: 1px dashed var(--toc-rule);
+    background: var(--surface-2);
+}
+.wiz-opt-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.wiz-opt-control input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--toc-ember);
+    cursor: pointer;
+}
+.wiz-opt-label { font-weight: 700; font-size: 0.86rem; cursor: pointer; }
+.wiz-opt-cmd {
+    margin-left: auto;
+    padding: 1px 6px;
+    font-size: 0.72rem;
+    border: 1px solid var(--toc-rule-strong);
+    background: var(--toc-panel);
+    color: var(--toc-flame);
+}
+.wiz-opt-num { width: 84px; }
+.wiz-opt-help { margin: 5px 0 0; font-size: 0.78rem; line-height: 1.35; }
+[data-theme="light"] .wiz-opt-row { background: #efeae0; border-color: var(--border); }
+[data-theme="light"] .wiz-opt-cmd { background: #faf7f1; color: var(--toc-ember); }
+
 @media (max-width: 760px) {
     .wiz-compare-grid { grid-template-columns: 1fr; }
     .wiz-rail-item { flex: 1 1 44%; }

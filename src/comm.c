@@ -6171,6 +6171,19 @@ static void process_web_admin_action(char *line)
         }
         web_action_create(id, hex_payload);
     }
+    else if (!strcmp(cmd, "web_options"))
+    {
+        /* web_options|<result id>|<hex payload> */
+        char *id = strtok(NULL, "|");
+        char *hex_payload = strtok(NULL, "|");
+
+        if (id == NULL || hex_payload == NULL || !web_result_id_ok(id))
+        {
+            bug("process_web_admin_action: invalid web_options id or payload.", 0);
+            return;
+        }
+        web_action_options(id, hex_payload);
+    }
     else if (!strcmp(cmd, "backup"))
     {
         do_backup();

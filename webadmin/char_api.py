@@ -223,6 +223,10 @@ class CreateCharacterRequest(BaseModel):
     prompt: Optional[str] = None
 
 
+class UpdateOptionsRequest(BaseModel):
+    options: Dict[str, Any]
+
+
 def build_char_router(
     *,
     get_store: Callable[[], accounts.AccountStore],
@@ -428,5 +432,39 @@ def build_char_router(
             "character": canonical,
             "user": updated_user,
         }
+
+    @router.post("/api/account/characters/{char_name}/options")
+    async def update_character_options(
+        char_name: str,
+        body: UpdateOptionsRequest,
+        request: Request,
+        user: Dict[str, Any] = Depends(require_user),
+    ) -> Dict[str, Any]:
+        owned = await asyncio.to_thread(get_store().owned_character, user["id"], char_name)
+        if owned is None:
+            raise HTTPException(status_code=403, detail="That character is not linked to your account.")
+        if owned["stale"]:
+            raise HTTPException(status_code=409, detail=STALE_LINK)
+
+        opt_fields = _serialize_options_fields(body.options)
+        if not opt_fields:
+            raise HTTPException(status_code=400, detail="Provide at least one option to update.")
+
+        limiter = get_rate_limiter()
+        if not (
+            limiter.allow("web_options", f"{user['id']}:{client_key(request)}", limit=30, window_seconds=300)
+            and limiter.allow("web_options_addr", client_key(request), limit=60, window_seconds=300)
+        ):
+            raise HTTPException(status_code=429, detail="Too many option updates. Wait a moment.")
+
+        fields = {
+            "name": owned["name"],
+            "actor": re.sub(r"[^A-Za-z0-9_.-]", "", str(user.get("username", "")))[:48] or "website",
+            **opt_fields,
+        }
+        reply = await dispatch_web_action("web_options", fields)
+        if not reply.get("ok"):
+            raise HTTPException(status_code=400, detail=str(reply.get("error") or "Could not update options."))
+        return {"ok": True, "character": owned["name"]}
 
     return router
