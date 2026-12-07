@@ -33979,3 +33979,7 @@
 1796608371	cmd	Astarte	53	40008	dungeon.are	standing	57	0	-	south		A cart-track tunnel //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
 1796608372	cmd	Astarte	53	40009	dungeon.are	standing	57	0	-	east		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1796608374	cmd	Astarte	53	40009	dungeon.are	standing	57	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An iron golem! [-240] // Your backstab >>> ANNIHILATES <<< An iron golem! [-203] // Your backstab >>> ANNIHILATES <<< An iron golem! [-216]	-	-
+1796608469	skill	Astarte	53	40009	dungeon.are	shield block	64	65	success	(violence)
+1796608469	coin	Astarte	53	40009	dungeon.are	+2	loot	autoloot	corpse of An iron golem	1710897727
+1796608469	cmd	Astarte	53	40009	dungeon.are	standing	47	0	-	dungeon		The Molten Holds (Hard), floor 1 of 5 at level 53 (8/28 cleared), 117 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1796608470	cmd	Astarte	53	40009	dungeon.are	standing	47	0	-	sleep		You go to sleep.	-	-
