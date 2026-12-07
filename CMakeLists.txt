@@ -143,6 +143,7 @@ set(SRC_FILES
     src/dnsasync.c
     src/connguard.c
     src/netaddr.c
+    src/proxy_proto.c
     src/guardstore.c
     src/lockwindow.c
     src/tcpkeep.c

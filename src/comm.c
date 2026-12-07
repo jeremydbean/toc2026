@@ -329,13 +329,18 @@ static volatile sig_atomic_t shutdown_signal_received = 0;
  * the login history.
  */
 static bool shutting_down = FALSE;
+static int tls_control = -1;
+static TLS_PEER_LIST tls_peers;
 #endif
 
 
 /*
  * Local functions.
  */
+static int init_socket_bound    ( int port, const char *bind_address );
 int     init_socket             ( int port );
+static void tls_log_reject      ( const NET_ADDR *peer, const char *reason );
+static void tls_header_sweep    ( void );
 DESCRIPTOR_DATA *new_descriptor ( int control );
 void    init_descriptors        ( int control );
 static bool init_descriptor     ( int control );
@@ -689,6 +694,24 @@ int main( int argc, char **argv )
 
 #if defined(unix)
     control = init_socket( port );
+    {
+        const char *tls_env = getenv( "TOC_TLS_BACKEND_PORT" );
+        if ( tls_env != NULL && tls_env[0] != '\0' )
+        {
+            uint16_t tls_port = 0;
+
+            if ( !proxy_parse_tcp_port( tls_env, strlen( tls_env ), &tls_port )
+              || (int)tls_port == port )
+            {
+                fprintf( stderr, "Init_socket: TOC_TLS_BACKEND_PORT '%s' is invalid\n",
+                         tls_env );
+                close( control );
+                exit( 1 );
+            }
+            tls_peer_list_parse( getenv( "TOC_TLS_PEERS" ), &tls_peers );
+            tls_control = init_socket_bound( (int)tls_port, "127.0.0.1" );
+        }
+    }
     boot_db( );
     playlog_boot( );        /* the crash recorder, once the world is up */
     spellup_boot_check( );  /* Hermie, if the restart put mortals off */
@@ -717,6 +740,15 @@ int main( int argc, char **argv )
     weblogin_init_secret( );
     snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "ROM is ready to rock on port %d.", port );
     log_string( log_buf );
+    if ( tls_control >= 0 )
+    {
+        const char *tls_env = getenv( "TOC_TLS_BACKEND_PORT" );
+        snprintf( log_buf, 2 * MAX_INPUT_LENGTH,
+                  "TLS backend listener on 127.0.0.1:%s (%d allowed peer%s).",
+                  tls_env != NULL ? tls_env : "?",
+                  tls_peers.count, tls_peers.count == 1 ? "" : "s" );
+        log_string( log_buf );
+    }
     if ( notify_systemd( "READY=1\nSTATUS=Accepting MUD connections" ) < 0 )
         perror( "systemd ready notification" );
     game_loop_unix( control );
@@ -724,6 +756,11 @@ int main( int argc, char **argv )
     /* Every player's corpse as it lies, for the next boot. */
     corpse_registry_flush_all( );
     close ( control );
+    if ( tls_control >= 0 )
+    {
+        close( tls_control );
+        tls_control = -1;
+    }
 #endif
 
     /*
@@ -736,7 +773,87 @@ int main( int argc, char **argv )
 
 
 #if defined(unix)
-int init_socket( int port )
+const char *conn_kind_name( CONN_KIND kind )
+{
+    switch ( kind )
+    {
+    case CONN_TLS:    return "tls";
+    case CONN_BRIDGE: return "web";
+    default:          return "direct";
+    }
+}
+
+/* Rate-limited refusal log for the TLS backend listener (one line per peer
+   per 60-second window) so a misconfigured or noisy local peer cannot flood
+   the log. Never prints untrusted input bytes. */
+#define TLS_REJECT_LOG_SECS  60
+#define TLS_REJECT_LOG_SLOTS 16
+
+static void tls_log_reject( const NET_ADDR *peer, const char *reason )
+{
+    static struct
+    {
+        NET_ADDR addr;
+        time_t   last;
+        long     suppressed;
+    } slots[TLS_REJECT_LOG_SLOTS];
+    int i;
+    int slot = -1;
+    int oldest = 0;
+    char addr_buf[NET_ADDR_TEXT];
+
+    if ( peer == NULL || peer->family == 0 )
+        toc_strlcpy( addr_buf, "(unknown)", sizeof(addr_buf) );
+    else
+        net_addr_text( peer, addr_buf, sizeof(addr_buf) );
+
+    for ( i = 0; i < TLS_REJECT_LOG_SLOTS; i++ )
+    {
+        if ( peer != NULL && peer->family != 0 && net_addr_equal( &slots[i].addr, peer ) )
+        {
+            slot = i;
+            break;
+        }
+        if ( slots[i].addr.family == 0 && slot < 0 )
+            slot = i;
+        if ( slots[i].last < slots[oldest].last )
+            oldest = i;
+    }
+    if ( slot < 0 )
+        slot = oldest;
+
+    if ( peer != NULL && peer->family != 0
+      && net_addr_equal( &slots[slot].addr, peer )
+      && slots[slot].last > 0
+      && current_time - slots[slot].last < TLS_REJECT_LOG_SECS )
+    {
+        slots[slot].suppressed++;
+        return;
+    }
+
+    if ( slots[slot].suppressed > 0 && peer != NULL && net_addr_equal( &slots[slot].addr, peer ) )
+    {
+        snprintf( log_buf, 2 * MAX_INPUT_LENGTH,
+                  "TLS backend: refused %s: %s (%ld suppressed).",
+                  addr_buf, reason, slots[slot].suppressed );
+    }
+    else
+    {
+        snprintf( log_buf, 2 * MAX_INPUT_LENGTH,
+                  "TLS backend: refused %s: %s.",
+                  addr_buf, reason );
+    }
+    log_string( log_buf );
+
+    if ( peer != NULL && peer->family != 0 )
+    {
+        slots[slot].addr = *peer;
+        slots[slot].last = current_time;
+        slots[slot].suppressed = 0;
+    }
+}
+
+static int init_socket_bound( int port, const char *bind_address )
 {
     static struct sockaddr_in sa_zero;
     struct sockaddr_in sa;
@@ -795,17 +912,13 @@ int init_socket( int port )
      * it always has. A value that is not an IPv4 address is refused
      * rather than quietly widened to every interface.
      */
+    if ( bind_address != NULL && bind_address[0] != '\0'
+      && inet_pton( AF_INET, bind_address, &sa.sin_addr ) != 1 )
     {
-        const char *bind_address = getenv( "TOC_BIND_ADDRESS" );
-
-        if ( bind_address != NULL && bind_address[0] != '\0'
-          && inet_pton( AF_INET, bind_address, &sa.sin_addr ) != 1 )
-        {
-            fprintf( stderr, "Init_socket: TOC_BIND_ADDRESS '%s' is not an IPv4 address\n",
-                     bind_address );
-            close( fd );
-            exit( 1 );
-        }
+        fprintf( stderr, "Init_socket: bind address '%s' is not an IPv4 address\n",
+                 bind_address );
+        close( fd );
+        exit( 1 );
     }
 
     /* Use generic casting to struct sockaddr * to avoid strict-aliasing warnings */
@@ -841,6 +954,11 @@ int init_socket( int port )
     }
 
     return fd;
+}
+
+int init_socket( int port )
+{
+    return init_socket_bound( port, getenv( "TOC_BIND_ADDRESS" ) );
 }
 #endif
 
@@ -1022,7 +1140,8 @@ static void connection_spoke( DESCRIPTOR_DATA *d )
         return;
     if ( !is_loopback_ip( d->ip ) )
     {
-        snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "Sock.sinaddr:  %s", d->addr_text );
+        snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "Sock.sinaddr:  %s (%s)",
+                  d->addr_text, conn_kind_name( d->conn_kind ) );
         log_string( log_buf );
     }
     if ( !dns_lookup_enabled )
@@ -1142,11 +1261,51 @@ static void login_idle_sweep( void )
     for ( d = descriptor_list; d != NULL; d = d_after )
     {
         d_after = d->next;
+        if ( d->tls_awaiting_header )
+            continue;
         if ( d->connected == CON_PLAYING || d->connected == CON_COPYOVER_RECOVER
         ||   d->input_at <= 0 || current_time - d->input_at < limit )
             continue;
         write_to_buffer( d, "\n\rNothing typed for a while -- connect again when you are ready.\n\r", 0 );
         d->guard_idle_closed = TRUE;    /* a client left open: never a strike */
+        close_socket( d );
+    }
+}
+
+/*
+ * Close any TLS backend connection that did not deliver a complete strict
+ * PROXY v1 header within TOC_TLS_HEADER_SECS (default 5 s) of accept.
+ */
+#define TLS_HEADER_SECS_DEFAULT 5
+
+static void tls_header_sweep( void )
+{
+    static long limit_ms = -1;
+    long now_ms;
+    DESCRIPTOR_DATA *d, *d_after;
+
+    if ( tls_control < 0 )
+        return;
+    if ( limit_ms < 0 )
+    {
+        const char *opt = getenv( "TOC_TLS_HEADER_SECS" );
+        long secs = opt != NULL ? strtol( opt, NULL, 10 ) : 0;
+
+        if ( secs <= 0 || secs > 60 )
+            secs = TLS_HEADER_SECS_DEFAULT;
+        limit_ms = secs * 1000L;
+    }
+
+    now_ms = monotonic_ms();
+    for ( d = descriptor_list; d != NULL; d = d_after )
+    {
+        d_after = d->next;
+        if ( !d->tls_awaiting_header )
+            continue;
+        if ( now_ms - d->tls_accept_ms < limit_ms )
+            continue;
+        tls_log_reject( &d->transport_addr, "PROXY header timed out" );
+        d->guard_refused = TRUE;
         close_socket( d );
     }
 }
@@ -1209,6 +1368,11 @@ static bool loop_poll_input( int control, fd_set *out_set )
 	FD_ZERO( &exc_set );
 	FD_SET( control, &in_set );
 	maxdesc = control;
+	if ( tls_control >= 0 )
+	{
+	    FD_SET( tls_control, &in_set );
+	    maxdesc = UMAX( maxdesc, tls_control );
+	}
 	for ( d = descriptor_list; d; d = d->next )
 	{
 	    maxdesc = UMAX( maxdesc, d->descriptor );
@@ -1233,6 +1397,8 @@ static bool loop_poll_input( int control, fd_set *out_set )
 	 */
 	if ( FD_ISSET( control, &in_set ) )
 	    init_descriptors( control );
+	if ( tls_control >= 0 && FD_ISSET( tls_control, &in_set ) )
+	    init_descriptors( tls_control );
 
 	/*
 	 * Kick out the freaky folks.
@@ -1270,6 +1436,8 @@ static bool loop_poll_input( int control, fd_set *out_set )
                     close_socket( d );
                     continue;
                 }
+                if ( !desc_is_live( d ) )
+                    continue;
             }
 
             if (d->character != NULL && d->character->pcdata != NULL
@@ -1549,6 +1717,11 @@ static void loop_stall( int control, const struct timeval *until )
             FD_ZERO( &in_set );
             FD_ZERO( &wait_out );
             FD_SET( control, &in_set );
+            if ( tls_control >= 0 )
+            {
+                FD_SET( tls_control, &in_set );
+                maxdesc = UMAX( maxdesc, tls_control );
+            }
             for ( d = descriptor_list; d != NULL; d = d->next )
             {
                 maxdesc = UMAX( maxdesc, d->descriptor );
@@ -1627,6 +1800,7 @@ void game_loop_unix( int control )
         playlog_pulse_begin( );
         dns_collect( );
         login_idle_sweep( );
+        tls_header_sweep( );
         conn_guard_tick( );
 
         if ( monotonic_ms() - last_watchdog_ms >= 10000L )
@@ -2040,6 +2214,24 @@ static bool init_descriptor( int control )
     descriptor_list = dnew;
 
     /*
+     * Connections on the TLS backend listener must arrive from a peer in
+     * TOC_TLS_PEERS and deliver a strict PROXY v1 header before anything
+     * else (guard/throttle checks, Telnet offers, and greeting all wait
+     * until the real player address is known).
+     */
+    if ( dnew->listener == LISTENER_TLS )
+    {
+        if ( !tls_peer_list_has( &tls_peers, &dnew->transport_addr ) )
+        {
+            tls_log_reject( &dnew->transport_addr, "peer not in TOC_TLS_PEERS" );
+            dnew->guard_refused = TRUE;
+            close_socket( dnew );
+            return true;
+        }
+        return true;
+    }
+
+    /*
      * The connection guard (connguard.c): an address no player uses that
      * is paused or flooding the port is refused here, before the greeting
      * and without a lookup (owner, 2026-11-13: a paused address used to be
@@ -2213,6 +2405,13 @@ DESCRIPTOR_DATA *new_descriptor(int control) {
     dnew->write_stalled_ms = 0;
     dnew->first_line_read = FALSE;
     dnew->input_at = current_time;
+    dnew->listener = ( tls_control >= 0 && control == tls_control )
+                     ? LISTENER_TLS : LISTENER_PUBLIC;
+    dnew->conn_kind = ( dnew->listener == LISTENER_TLS )
+                      ? CONN_TLS : CONN_DIRECT;
+    dnew->tls_awaiting_header = ( dnew->listener == LISTENER_TLS );
+    dnew->tls_hdr_len = 0;
+    dnew->tls_accept_ms = monotonic_ms();
 
     size = sizeof(sock);
     if (getpeername(desc, (struct sockaddr *)&sock, &size) < 0) {
@@ -2229,6 +2428,7 @@ DESCRIPTOR_DATA *new_descriptor(int control) {
          * line (connection_spoke), so a silent probe costs no lookup.
          */
         net_addr_from_v4( sock.sin_addr.s_addr, &dnew->addr );
+        dnew->transport_addr = dnew->addr;
         net_addr_text( &dnew->addr, dnew->addr_text, sizeof(dnew->addr_text) );
         dnew->host = str_dup( dnew->addr_text );
         dnew->ip = net_addr_guard_key( &dnew->addr );
@@ -2385,6 +2585,123 @@ void close_socket( DESCRIPTOR_DATA *dclose )
 }
 
 
+/*
+ * Finish consuming a strict PROXY v1 header on a TLS backend connection:
+ * update the canonical player address, run throttle and connection-guard
+ * admission checks (never setting guard_proxied), log and resolve the
+ * claimed address, then send Telnet offers and the greeting.
+ *
+ * Returns:
+ *   1  header accepted, descriptor still live
+ *  -1  header malformed/invalid (caller closes silently)
+ *  -2  header valid, refused by throttle/guard and already closed
+ */
+static int tls_header_finish( DESCRIPTOR_DATA *d )
+{
+    PROXY_V1_HEADER hdr;
+    char buf[MAX_STRING_LENGTH];
+
+    d->tls_hdr[d->tls_hdr_len] = '\0';
+    if ( !proxy_v1_parse_strict( d->tls_hdr, d->tls_hdr_len, &hdr ) )
+    {
+        tls_log_reject( &d->transport_addr, "missing or malformed PROXY v1 header" );
+        d->guard_refused = TRUE;
+        return -1;
+    }
+
+    d->tls_awaiting_header = FALSE;
+    d->first_line_read = TRUE;
+    d->conn_kind = CONN_TLS;
+    /* Never set guard_proxied for TLS connections: strikes still apply. */
+    d->addr = hdr.src;
+    net_addr_text( &d->addr, d->addr_text, sizeof(d->addr_text) );
+    free_string( d->host );
+    d->host = str_dup( d->addr_text );
+    d->host_resolved = FALSE;
+    d->ip = net_addr_guard_key( &d->addr );
+
+    if ( login_lock_remaining( d ) > 0 )
+    {
+        login_lock_refusal( d, buf, sizeof(buf) );
+        write_to_buffer( d, buf, 0 );
+        close_socket( d );
+        return -2;
+    }
+
+    {
+        const char *refusal = conn_guard_admit( d, buf, sizeof(buf) );
+        if ( refusal != NULL )
+        {
+            d->guard_refused = TRUE;
+            if ( !d->guard_reset )
+                write_to_buffer( d, refusal, 0 );
+            close_socket( d );
+            return -2;
+        }
+    }
+
+    connection_spoke( d );
+
+    /* Offer Telnet options and send the greeting now that the header is done. */
+    telnet_offer_options( d );
+    {
+        extern char * help_greeting;
+        if ( help_greeting[0] == '.' )
+            write_to_buffer( d, help_greeting + 1, 0 );
+        else
+            write_to_buffer( d, help_greeting, 0 );
+    }
+
+    /* Defensive: if Core.Supports was somehow noted already, offer now. */
+    gmcp_maybe_offer_login( d );
+    return 1;
+}
+
+/*
+ * Accumulate bytes from raw[0..nRead-1] into d->tls_hdr until '\n' or the
+ * 107-byte PROXY v1 cap is hit. Returns 0 (incomplete), 1 (accepted,
+ * *consumed_out bytes eaten), -1 (malformed/oversized), or -2 (refused & closed).
+ */
+static int tls_header_read_bytes( DESCRIPTOR_DATA *d, const char *raw,
+                                  size_t nRead, size_t *consumed_out )
+{
+    size_t i;
+
+    *consumed_out = 0;
+    for ( i = 0; i < nRead; i++ )
+    {
+        unsigned char c = (unsigned char)raw[i];
+
+        if ( c == 0u || c >= 0x80u )
+        {
+            tls_log_reject( &d->transport_addr, "non-ASCII or NUL in PROXY header" );
+            d->guard_refused = TRUE;
+            return -1;
+        }
+        if ( d->tls_hdr_len >= PROXY_V1_MAX_LEN )
+        {
+            tls_log_reject( &d->transport_addr, "PROXY header exceeded 107 bytes" );
+            d->guard_refused = TRUE;
+            return -1;
+        }
+        d->tls_hdr[d->tls_hdr_len++] = (char)c;
+        if ( c == '\n' )
+        {
+            *consumed_out = i + 1u;
+            return tls_header_finish( d );
+        }
+    }
+
+    *consumed_out = nRead;
+    if ( d->tls_hdr_len >= PROXY_V1_MAX_LEN )
+    {
+        tls_log_reject( &d->transport_addr, "PROXY header exceeded 107 bytes" );
+        d->guard_refused = TRUE;
+        return -1;
+    }
+    return 0;
+}
+
 bool read_from_descriptor( DESCRIPTOR_DATA *d )
 {
     int iStart;
@@ -2431,11 +2748,30 @@ bool read_from_descriptor( DESCRIPTOR_DATA *d )
             (size_t)UMIN( space_left, (int)sizeof(raw) ) );
         if ( nRead > 0 )
         {
+            const char *app = raw;
+            size_t app_len = (size_t)nRead;
             size_t kept;
+
+            if ( d->tls_awaiting_header )
+            {
+                size_t consumed = 0;
+                int st = tls_header_read_bytes( d, raw, (size_t)nRead, &consumed );
+
+                if ( st == -1 )
+                    return FALSE;
+                if ( st == -2 )
+                    return TRUE;
+                if ( st == 0 )
+                    continue;
+                app = raw + consumed;
+                app_len = (size_t)nRead - consumed;
+                if ( app_len == 0u )
+                    continue;
+            }
 
             d->input_at = current_time;
             d->prompts_at_input = d->prompts_sent;
-            kept = telnet_filter_input( d, raw, (size_t)nRead,
+            kept = telnet_filter_input( d, app, app_len,
                                                d->inbuf + iStart,
                                                (size_t)space_left );
             iStart += (int)kept;
@@ -2457,11 +2793,13 @@ bool read_from_descriptor( DESCRIPTOR_DATA *d )
                closing is not news, and nor is a connection that never
                said a word -- the connection guard counts those into one
                hourly line (connguard.c). Anything else still is. */
-            if ( !is_loopback_ip( d->ip ) && d->first_line_read )
+            if ( d->tls_awaiting_header )
+                d->guard_refused = TRUE;
+            else if ( !is_loopback_ip( d->ip ) && d->first_line_read )
                 log_string( "EOF encountered on read." );
             return FALSE;
         }
-        else if ( errno == EWOULDBLOCK )
+        else if ( errno == EWOULDBLOCK || errno == EAGAIN )
             break;
         else
         {
@@ -4019,6 +4357,7 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
             d->first_line_read = TRUE;
             if ( proxy_header_accept( d, argument ) )
             {
+                d->conn_kind = CONN_BRIDGE;
                 d->guard_proxied = TRUE;    /* a page reload is a connection */
 
                 /* The throttle was asked at connect, when this still

@@ -7994,10 +7994,11 @@ void do_dns( CHAR_DATA *ch, char *argument )
                 char client[96];
 
                 client_describe( d, client, sizeof(client) );
-                snprintf( buf, sizeof(buf), "  %-14s %-32s %s%s%s%s\n\r",
+                snprintf( buf, sizeof(buf), "  %-14s %-32s %s (%s)%s%s%s\n\r",
                     who != NULL && who->name != NULL ? who->name : "(connecting)",
                     d->host != NULL ? d->host : "(none)",
                     d->addr_text[0] != '\0' ? d->addr_text : "?",
+                    conn_kind_name( d->conn_kind ),
                     client[0] != '\0' ? "  [" : "", client,
                     client[0] != '\0' ? "]" : "" );
             }
@@ -8096,10 +8097,11 @@ void do_sockets( CHAR_DATA *ch, char *argument )
                       count++;
                       {
                           size_t len = strlen(buf);
-                          snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] (none)@%s\n\r",
+                          snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] (none)@%s (%s)\n\r",
                               d->descriptor,
                               d->connected,
-                              d->host
+                              d->host,
+                              conn_kind_name( d->conn_kind )
                               );
                       }
                      }
@@ -8112,12 +8114,13 @@ void do_sockets( CHAR_DATA *ch, char *argument )
                      count++;
                      {
                          size_t len = strlen(buf);
-                         snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] %s@%s\n\r",
+                         snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] %s@%s (%s)\n\r",
                          d->descriptor,
                          d->connected,
                          d->original  ? d->original->name  :
                          d->character ? d->character->name : "(none)",
-                         d->host
+                         d->host,
+                         conn_kind_name( d->conn_kind )
                          );
                      }
                      }
@@ -8134,10 +8137,11 @@ void do_sockets( CHAR_DATA *ch, char *argument )
             count++;
             {
                 size_t len = strlen(buf);
-                snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] (none)@%s\n\r",
+                snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] (none)@%s (%s)\n\r",
                     d->descriptor,
                     d->connected,
-                    d->host
+                    d->host,
+                    conn_kind_name( d->conn_kind )
                     );
             }
         }
@@ -8151,12 +8155,13 @@ void do_sockets( CHAR_DATA *ch, char *argument )
             count++;
             {
                 size_t len = strlen(buf);
-                snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] %s@%s\n\r",
+                snprintf( buf + len, sizeof(buf) - len, "[%3d %2d] %s@%s (%s)\n\r",
                     d->descriptor,
                     d->connected,
                     d->original  ? d->original->name  :
                     d->character ? d->character->name : "(none)",
-                    d->host
+                    d->host,
+                    conn_kind_name( d->conn_kind )
                     );
             }
 	}

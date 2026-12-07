@@ -394,6 +394,28 @@ static void mssp_pair( char *buf, size_t size, size_t *len,
     *len += strlen(value);
 }
 
+static bool mssp_parse_port( const char *text, unsigned int *out )
+{
+    unsigned int val = 0;
+    size_t i;
+
+    if ( text == NULL || text[0] == '\0' || text[0] == '0' )
+        return FALSE;
+    for ( i = 0; text[i] != '\0'; i++ )
+    {
+        unsigned char c = (unsigned char)text[i];
+        if ( i >= 5 || c < '0' || c > '9' )
+            return FALSE;
+        val = val * 10u + (unsigned int)( c - '0' );
+        if ( val > 65535u )
+            return FALSE;
+    }
+    if ( val == 0u )
+        return FALSE;
+    *out = val;
+    return TRUE;
+}
+
 /*
  * Answer a crawler's MSSP request. Only public, already-advertised facts go
  * out here: name, player count, uptime, codebase. Nothing operational.
@@ -431,6 +453,18 @@ static void telnet_send_mssp( DESCRIPTOR_DATA *d )
     mssp_pair( buf, sizeof(buf), &len, "MCCP", "1" );
     mssp_pair( buf, sizeof(buf), &len, "PAY TO PLAY", "0" );
     mssp_pair( buf, sizeof(buf), &len, "PAY FOR PERKS", "0" );
+
+    /* Advertise the TLS port only when TOC_MSSP_TLS_PORT names a valid port. */
+    {
+        const char *tls_port = getenv( "TOC_MSSP_TLS_PORT" );
+        unsigned int port_num = 0;
+
+        if ( mssp_parse_port( tls_port, &port_num ) )
+        {
+            snprintf( value, sizeof(value), "%u", port_num );
+            mssp_pair( buf, sizeof(buf), &len, "TLS", value );
+        }
+    }
 
     if ( len + 2 >= sizeof(buf) )
         return;

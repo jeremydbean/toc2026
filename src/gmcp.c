@@ -462,6 +462,20 @@ void gmcp_login_result( DESCRIPTOR_DATA *d, bool success, const char *message )
     telnet_send_gmcp( d, "Char.Login.Result", json );
 }
 
+/*
+ * Offer Char.Login.Default once, at the name prompt. On a TLS backend
+ * connection, wait until the strict PROXY v1 header has been consumed so
+ * Char.Login.Credentials can never race the header line.
+ */
+void gmcp_maybe_offer_login( DESCRIPTOR_DATA *d )
+{
+    if ( d == NULL || !d->gmcp_login || d->gmcp_login_offered
+      || d->connected != CON_GET_NAME || d->tls_awaiting_header )
+        return;
+    d->gmcp_login_offered = true;
+    telnet_send_gmcp( d, "Char.Login.Default", "{\"type\":[\"password-credentials\"]}" );
+}
+
 /* What Core.Supports said, kept: Set replaces the list, Add and Remove
    change it. Then whatever the newly named packages want sent. */
 static void gmcp_note_supports( DESCRIPTOR_DATA *d, const char *payload, int mode )
@@ -501,12 +515,8 @@ static void gmcp_note_supports( DESCRIPTOR_DATA *d, const char *payload, int mod
         d->gmcp_last_discord_hash = 0;
         gmcp_send_discord( d );
     }
-    /* Offered once, at the name prompt: password-credentials, version 1. */
-    if ( d->gmcp_login && !d->gmcp_login_offered && d->connected == CON_GET_NAME )
-    {
-        d->gmcp_login_offered = true;
-        telnet_send_gmcp( d, "Char.Login.Default", "{\"type\":[\"password-credentials\"]}" );
-    }
+    /* Offered once, at the name prompt (after PROXY header on TLS). */
+    gmcp_maybe_offer_login( d );
 }
 
 static void gmcp_reset_snapshots( DESCRIPTOR_DATA *d )

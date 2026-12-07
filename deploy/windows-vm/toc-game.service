@@ -12,6 +12,7 @@ NotifyAccess=main
 User=toc
 Group=toc
 WorkingDirectory=/srv/toc/current/area
+EnvironmentFile=-/etc/toc/game.env
 ExecCondition=/usr/bin/test ! -e /srv/toc/current/area/shutdown.txt
 ExecStart=/srv/toc/current/merc 9000
 Restart=always

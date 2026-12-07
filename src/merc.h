@@ -33,6 +33,7 @@
 #include <time.h>
 #include <unistd.h>
 #include "netaddr.h"
+#include "proxy_proto.h"
 #include "memtrack.h"
 #include "password.h"
 #if !defined(NOCRYPT) && !defined(__APPLE__)
@@ -702,6 +703,24 @@ struct col_disp_table_type
 extern const struct col_table_type col_table[];
 extern const struct col_disp_table_type col_disp_table[];
 
+/*
+ * How a connection reached the game, fixed at accept (or when the web
+ * bridge's PROXY header arrives on the public listener) and never
+ * re-derived from the address.
+ */
+typedef enum conn_kind
+{
+    CONN_DIRECT = 0,
+    CONN_BRIDGE = 1,
+    CONN_TLS    = 2
+} CONN_KIND;
+
+typedef enum listener_kind
+{
+    LISTENER_PUBLIC = 0,
+    LISTENER_TLS    = 1
+} LISTENER_KIND;
+
 /* Descriptor (channel) structure. */
 struct  descriptor_data
 {
@@ -719,13 +738,22 @@ struct  descriptor_data
     char * host;                /* display: the address, or the name the resolver gave */
     /*
      * The client's address, by family and bytes, as accepted or as the web
-     * bridge's PROXY header named it, and its canonical text. Unlike host it
-     * never changes while the connection lasts: a numeric ban, the shared
-     * address notice and the staff views read these, never the host name
-     * (review, 2026-11-06). ip below is its guard key (net_addr_guard_key).
+     * bridge's / TLS terminator's PROXY header named it, and its canonical
+     * text. Unlike host it never changes while the connection lasts: a
+     * numeric ban, the shared address notice and the staff views read these,
+     * never the host name (review, 2026-11-06). ip below is its guard key
+     * (net_addr_guard_key). transport_addr is the TCP peer from getpeername()
+     * and is never overwritten.
      */
     NET_ADDR            addr;
+    NET_ADDR            transport_addr;
     char                addr_text[NET_ADDR_TEXT];
+    LISTENER_KIND       listener;
+    CONN_KIND           conn_kind;
+    bool                tls_awaiting_header;
+    char                tls_hdr[PROXY_V1_MAX_LEN + 1];
+    size_t              tls_hdr_len;
+    long                tls_accept_ms;
     bool                host_resolved;  /* host is a name dnsasync.c found */
     sh_int              id;
     int                 ifd;
@@ -4236,6 +4264,7 @@ int     log_file_keep_tail      ( const char *path, long keep, int digest );
 #define LOGIN_JOURNAL_MAX       400
 #define LOGIN_JOURNAL_LINE      192
 bool    proxy_header_accept ( DESCRIPTOR_DATA *d, const char *line );
+const char *conn_kind_name  ( CONN_KIND kind );
 bool    descriptor_hung_up  ( DESCRIPTOR_DATA *d );
 void    announce_to_world   ( const char *who, const char *message );
 void    record_login    ( const char *name, const char *host,
@@ -4386,6 +4415,7 @@ void    gmcp_send_channel  ( DESCRIPTOR_DATA *d, const char *channel,
 void    gmcp_send_discord  ( DESCRIPTOR_DATA *d );
 void    gmcp_play_sound    ( CHAR_DATA *ch, const char *sound );
 void    gmcp_login_result  ( DESCRIPTOR_DATA *d, bool success, const char *message );
+void    gmcp_maybe_offer_login( DESCRIPTOR_DATA *d );
 void    gmcp_login_begin   ( DESCRIPTOR_DATA *d, const char *account, const char *password );
 void    gmcp_login_after_nanny( DESCRIPTOR_DATA *d );
 void    gmcp_login_start   ( DESCRIPTOR_DATA *d );
