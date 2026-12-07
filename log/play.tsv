@@ -35643,3 +35643,14 @@
 1796640412	got	Mudtestvadi	1	0	-	3702	a sub issue sword	weapon	0	0	login	-
 1796640412	area	Mudtestvadi	1	3700	school.are	-	school.are	-1	login
 1796640412	achieved	Mudtestvadi	1	3700	school.are	visit-mud-school	5	5	login
+1796640423	cmd	Mudtestvadi	1	3700	school.are	standing	100	0	-	look	sign	The sign reads: //    Mud School is NORTH.  Every room in it has a sign like this one: read //    it with LOOK SIGN, do what it says, and go on.  At the end, the	-	+
+1796640426	cmd	Mudtestvadi	1	3757	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796640429	cmd	Mudtestvadi	1	3701	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1796640432	state	Mudtestvadi	1	3701	school.are	lvl=1 hp=20/20 mana=100/100 mv=98/100 align=750 exp=0 coin=0 bank=0 qp=0 prac=5 train=3 stash=0/50 remorts=0
+1796640432	cmd	Mudtestvadi	1	3701	school.are	standing	100	0	-	score		| Name:     Mudtestvadi | Level:          1 | Class:     Warrior | // | Played:       0 hours | Sex:      Sexless | Guild:        None | // | Age:         17 years | Race:       Human | Castle:       None |	-	+
+1796640436	cmd	Mudtestvadi	1	3701	school.are	standing	100	0	-	help	mudlet	MUDLET TOCGUI // Mudlet is the recommended desktop client.  Make a profile for // timesofchaos.com, port 9000, and leave "Enable GMCP" and "Allow server to	-	+
+1796640452	cmd	Mudtestvadi	1	3701	school.are	standing	100	0	-	question		Q/A channel is now OFF.	-	-
+1796640460	cmd	Mudtestvadi	1	3701	school.are	standing	100	0	-	who		[ 1 Human   W     ] Mudtestvadi the Swordpupil // Players found: 1	-	-
+1796640460	laid	-	0	0	-	1178	component	72	a minotaur's ear	5957	mid_ruin.are	scatter
+1796640463	spotted	Mudtestvadi	1	3702	school.are	1090	herb	45	a sarsaparilla vine	21312	1	scatter	arrive
+1796640463	cmd	Mudtestvadi	1	3702	school.are	standing	100	0	-	west		The Center Room //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+

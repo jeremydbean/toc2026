@@ -2,7 +2,7 @@
 Name Mudtestvadi~
 Id   41122
 Serial 9765233
-LogO 1796640412
+LogO 1796640460
 Vers 4
 Prom ~
 Race human~
@@ -23,19 +23,19 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 1
-Plyd 67
+Plyd 115
 ListRemorts ~
 NumRemorts 0
 Note 0
 Scro 22
-Room 3700
+Room 3701
 HMV  20 20 100 100 100 100
 NewGold 0
 NewPlat 0
 NewCopp 0
 NewSilv 0
 BankCP 0
-IntTime 0
+IntTime 1796640460
 IntTotal 0
 Dcount 0
 SavedOnce 1
@@ -50,8 +50,9 @@ AchCompass 0
 AchTriforce 0
 Achv visit-mud-school 1796640412
 AchSet areas 1103516333 ~
-AchSet rooms 3700 ~
-LastOut  1796640412
+AchSet rooms 3700-3701 3757 ~
+AchSet bestiary-seen 3700 ~
+LastOut  1796640460
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -64,7 +65,7 @@ SesDead  0
 SesQuest 0
 Exp  0
 Act  65788
-Comm 24576
+Comm 24608
 Mounted 0
 On_Quest 0
 Quest_Pause 0
@@ -93,8 +94,8 @@ Color 18 12
 Pos  8
 Prac 5
 Trai 3
-Tutorial 1 0
-TutPending 3
+Tutorial 1 7
+TutSchool 7
 Save  -1
 Alig  750
 Hit   2
@@ -108,7 +109,7 @@ Pnts 0
 TSex 0
 LLev 0
 HMVP 20 100 100
-Cond 0 48 48
+Cond 0 47 47
 Sk 30 'axe'
 Sk 30 'dagger'
 Sk 25 'flail'
@@ -135,6 +136,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
+Val  0 0 199 0 0
 End
 
 #O
