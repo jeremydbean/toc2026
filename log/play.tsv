@@ -35523,3 +35523,24 @@
 1796620316	laid	-	0	0	-	1152	herb	46	a juniper berry	7663	ultima.are	scatter
 1796620316	laid	-	0	0	-	1153	herb	37	a sprig of catnip	7777	ultima.are	scatter
 1796620316	laid	-	0	0	-	1154	component	65	a dragon's scale	9572	newthalo.are	scatter
+1796620357	cmd	Luciano	11	40171	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796620359	cmd	Luciano	11	40171	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796620360	cmd	Luciano	11	40170	dungeon.are	standing	100	0	-	west		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1796620361	cmd	Luciano	11	40169	dungeon.are	standing	100	0	-	south		A wind-scoured passage //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
+1796620363	cmd	Luciano	11	40166	dungeon.are	standing	100	0	-	south		A frozen gallery //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1796620364	cmd	Luciano	11	40165	dungeon.are	standing	100	0	-	west		A frost-rimed landing //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1796620365	cmd	Luciano	11	40165	dungeon.are	standing	100	0	-	kill	foe	Your pierce misses the large, grey wolf. [-0] // Your pierce scratches the large, grey wolf. [-3] // Your pierce scratches the large, grey wolf. [-1]	-	-
+1796620368	cmd	Luciano	11	40165	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands injures the large, grey wolf. [-13]	-	-
+1796620371	cmd	Luciano	11	40165	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands scratches the large, grey wolf. [-3]	-	-
+1796620373	cmd	Luciano	11	40165	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands grazes the large, grey wolf. [-8]	-	-
+1796620376	got	Luciano	11	40165	dungeon.are	39837	a draught of second wind	potion	11	28072	autoloot	corpse of the large, grey wolf
+1796620376	coin	Luciano	11	40165	dungeon.are	+2	loot	autoloot	corpse of the large, grey wolf	3408
+1796620376	coin	Luciano	11	40165	dungeon.are	+16	loot	cast	corpse of the large, grey wolf	3424
+1796620376	cmd	Luciano	11	40165	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands wounds the large, grey wolf. [-18] // The large, grey wolf is DEAD!! // You receive 100 experience points.	-	+
+1796620379	cmd	Luciano	11	40165	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 11 (11/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 4 rooms away: head east from here, then go DOWN. // This run: +0.7 levels (cap 5), 1463 experience, 0 ques	-	+
+1796620379	cmd	Luciano	11	40164	dungeon.are	standing	100	0	-	west		A hall of icicles //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1796620380	laid	-	0	0	-	1157	herb	39	a chervil leaf	24321	chess.are	scatter
+1796620380	laid	-	0	0	-	1158	component	87	a vial of grey ooze	5121	drow1.are	scatter
+1796620381	cmd	Luciano	11	40172	dungeon.are	standing	100	0	-	north		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.  A faint draught stirs along	-	+
+1796620382	cmd	Luciano	11	40172	dungeon.are	standing	100	0	-	kill	foe	The brown bear dodges your attack. // Your pierce scratches the brown bear. [-3] // Your pierce misses the brown bear. [-0]	-	-
+1796620385	cmd	Luciano	11	40172	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands DISMEMBERS the brown bear! [-46]	-	-
