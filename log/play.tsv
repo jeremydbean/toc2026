@@ -34683,3 +34683,25 @@
 1796617774	cmd	Luciano	7	40049	dungeon.are	sleeping	62	0	-	restore	self		-	-
 1796617774	laid	-	0	0	-	950	herb	45	a sarsaparilla vine	10145	glitter.are	scatter
 1796617774	laid	-	0	0	-	951	herb	48	an alfalfa sprout	10122	glitter.are	scatter
+1796617776	cmd	Luciano	7	40049	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796617777	cmd	Luciano	7	40049	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796617782	cmd	Luciano	7	40046	dungeon.are	standing	100	0	-	south		A furnace-warm passage //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1796617783	cmd	Luciano	7	40047	dungeon.are	standing	100	0	-	west		A hall of broken moulds //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1796617784	cmd	Luciano	7	40047	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands grazes a gnome guard.	-	-
+1796617787	coin	Luciano	7	40047	dungeon.are	+2	loot	autoloot	corpse of a gnome guard	220
+1796617787	coin	Luciano	7	40047	dungeon.are	+6	loot	cast	corpse of a gnome guard	226
+1796617787	cmd	Luciano	7	40047	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands grazes a gnome guard. // A gnome guard is DEAD!! // You receive 100 experience points.	-	+
+1796617790	cmd	Luciano	7	40047	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (7/16 cleared), 105 min left. // The stair down is in A cart ramp going down, 2 rooms away: head east from here, then go DOWN. // This run: +1.6 levels (cap 5), 5297 experience, 116 quest poin	-	+
+1796617790	cmd	Luciano	7	40035	dungeon.are	standing	100	0	-	south		A hall of broken moulds //   Rails for ore carts run along the floor and vanish into the dark.  Statues // of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1796617792	cmd	Luciano	7	40035	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands injures the dwarven miner.	-	-
+1796617795	coin	Luciano	7	40035	dungeon.are	+2	loot	autoloot	corpse of the dwarven miner	228
+1796617795	coin	Luciano	7	40035	dungeon.are	+12	loot	cast	corpse of the dwarven miner	240
+1796617795	cmd	Luciano	7	40035	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands decimates the dwarven miner! // The dwarven miner is DEAD!! // You receive 161 experience points.	-	+
+1796617798	cmd	Luciano	7	40035	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (8/16 cleared), 105 min left. // The stair down is in A cart ramp going down, 3 rooms away: head north from here, then go DOWN. // This run: +1.7 levels (cap 5), 5538 experience, 116 quest poi	-	+
+1796617798	cmd	Luciano	7	40031	dungeon.are	standing	100	0	-	south		A smiths' shrine //   Heat breathes up through grates in the floor from fires far below.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.  A	-	+
+1796617799	cmd	Luciano	7	40031	dungeon.are	standing	100	0	-	cast	'burning hands' foe	Your burning hands hits the dwarven worker.	-	-
+1796617802	coin	Luciano	7	40031	dungeon.are	+2	loot	autoloot	corpse of the dwarven worker	242
+1796617802	coin	Luciano	7	40031	dungeon.are	+6	loot	cast	corpse of the dwarven worker	248
+1796617802	cmd	Luciano	7	40031	dungeon.are	fighting	100	1	fight	cast	'burning hands'	Your burning hands MUTILATES the dwarven worker! // The dwarven worker is DEAD!! // You receive 100 experience points.	-	+
+1796617805	cmd	Luciano	7	40031	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 6 (9/16 cleared), 105 min left. // The stair down is in A cart ramp going down, 4 rooms away: head north from here, then go DOWN. // This run: +1.8 levels (cap 5), 5688 experience, 116 quest poi	-	+
+1796617805	cmd	Luciano	7	40030	dungeon.are	standing	100	0	-	south		The foot of the forge stair //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.  The	-	+
