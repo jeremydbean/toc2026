@@ -36351,3 +36351,15 @@
 1796688204	laid	-	0	0	-	959	herb	53	a huckleberry	15141	campus.are	scatter
 1796688204	laid	-	0	0	-	960	herb	38	a foxglove flower	15119	campus.are	scatter
 1796688205	cmd	Luciano	13	4355	dresden.are	standing	97	1	-	gainlist		Abilities for a level 13 mage of the mage guild: 39 learned, 71 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X trickery (group, 1 train): ventriloquate 1, lure 10, disguise 15, smoke	-	+
+1796688212	cmd	Luciano	13	2505	dresden.are	standing	97	1	-	goto	vesper	Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1796688214	census	-	0	0	-	herbs=58/150 components=18/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=28 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=1 secs=900
+1796688215	cmd	Luciano	13	2505	dresden.are	standing	97	0	-	gain		group              cost  group              cost  group              cost  // trickery           1      // skill              cost  skill              cost  skill              cost 	-	+
+1796688217	cmd	Luciano	13	2505	dresden.are	standing	97	0	-	gain	tri	Vesper the illusionist trains you in the art of trickery	-	-
+1796688219	cmd	Luciano	13	2505	dresden.are	standing	97	0	-	practice		ventriloquate        1%  lure                 1%   // You have 2 practice sessions left.	-	-
+1796688222	cmd	Luciano	13	2505	dresden.are	standing	97	0	-	practice	ven	You practice ventriloquate.	-	-
+1796688225	cmd	Luciano	13	2505	dresden.are	standing	97	0	-	practice	lur	You practice lure.	-	-
+1796688228	cmd	Luciano	13	2505	dresden.are	standing	97	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 43 learned, 67 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X beguiling (group, 3 trains): charm person 20, invis 5, mass invis 22,	-	+
+1796688234	cmd	Luciano	13	4301	dresden.are	standing	97	1	-	goto	danko	Center of the University. //   Before you is an enormous room that has no floor!  You are on a ten foot // ledge that continues along the wall of the circular room.  When you look down	-	+
+1796688237	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain		group              cost  group              cost  group              cost  // mage protective    5     enchantment        5     beguiling          3      // skill              cost  skill              cost  skill              cost 	-	+
+1796688239	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	maage prot	Danko the mystic knight tells you 'I do not know that skill.'	-	-
+1796688244	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	mage pro	Danko the mystic knight tells you 'That costs 5 training sessions, and you have 3.' // Training sessions come with each level; GAIN CONVERT turns 10 practices into one (you have 0).	-	-
