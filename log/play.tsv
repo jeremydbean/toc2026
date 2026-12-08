@@ -37114,3 +37114,11 @@
 1796692995	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	drink	wa	You drink water from an endless water jug. // You do not feel thirsty.	-	-
 1796692996	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
 1796693081	laid	-	0	0	-	1200	component	86	an inert gelatinous cube	17143	highland.are	scatter
+1796693138	cmd	Luciano	15	40050	dungeon.are	sleeping	100	0	-	who		[15 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796693154	item	Luciano	15	40050	dungeon.are	3716	a war banner	type=light level=0 worn=1 nested=0 timer=0 cond=99 inside=0	char_update
+1796693154	laid	-	0	0	-	1201	herb	46	a juniper berry	24120	coven.are	scatter
+1796693154	laid	-	0	0	-	1202	herb	53	a huckleberry	24126	coven.are	scatter
+1796693155	cmd	Luciano	15	40050	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796693157	cmd	Luciano	15	40050	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796693158	cmd	Luciano	15	40050	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (16/19 cleared), 44 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5125 experience, 93 quest points.	-	+
+1796693160	cmd	Luciano	15	40044	dungeon.are	standing	100	0	-	south		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.	-	+
