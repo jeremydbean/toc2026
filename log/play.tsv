@@ -37996,3 +37996,14 @@
 1796698322	cmd	Luciano	17	40074	dungeon.are	fighting	60	0	fight	cast	'lightning bolt'	Your lightning bolt MANGLES the triton soldier! [-55]	-	-
 1796698324	cmd	Luciano	17	40075	dungeon.are	fighting	51	0	fight	flee		A drowned chapel //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
 1796698325	cmd	Luciano	17	40075	dungeon.are	standing	51	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (10/23 cleared), 41 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5148 experience, 95 quest points.	-	+
+1796698326	cmd	Luciano	17	40075	dungeon.are	standing	51	0	-	kill	foe	Your pound scratches the triton sergeant. [-1] // The triton sergeant dodges your attack.	-	-
+1796698328	cmd	Luciano	17	40075	dungeon.are	fighting	46	0	fight	cast	'lightning bolt'	Your lightning bolt maims the triton sergeant! [-36]	-	-
+1796698331	got	Luciano	17	40075	dungeon.are	39829	a Plain shield	armor	17	86768	autoloot	corpse of the triton sergeant
+1796698331	got	Luciano	17	40075	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the triton sergeant
+1796698331	coin	Luciano	17	40075	dungeon.are	+2	loot	autoloot	corpse of the triton sergeant	779726
+1796698331	coin	Luciano	17	40075	dungeon.are	+28	loot	cast	corpse of the triton sergeant	779754
+1796698331	cmd	Luciano	17	40075	dungeon.are	fighting	41	2	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the triton sergeant! [-82] // The triton sergeant is DEAD!! // You receive 100 experience points.	-	+
+1796698334	cmd	Luciano	17	40075	dungeon.are	standing	41	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (11/23 cleared), 41 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 5), 5248 experience, 95 quest points.	-	+
+1796698334	cmd	Luciano	17	40075	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
+1796698335	laid	-	0	0	-	1099	herb	48	an alfalfa sprout	1031	uargo.are	scatter
+1796698335	laid	-	0	0	-	1100	herb	36	a belladonna plant	1046	uargo.are	scatter
