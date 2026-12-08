@@ -37683,3 +37683,18 @@
 1796697695	cmd	Luciano	17	40039	dungeon.are	fighting	79	0	fight	cast	'lightning bolt'	Your lightning bolt MUTILATES Wilhelmina the Oathbound! [-39]	-	-
 1796697698	cmd	Luciano	17	40039	dungeon.are	fighting	77	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Wilhelmina the Oathbound! [-63]	-	-
 1796697701	cmd	Luciano	17	40039	dungeon.are	fighting	71	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Wilhelmina the Oathbound! [-69]	-	-
+1796697704	cmd	Luciano	17	40039	dungeon.are	fighting	65	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Wilhelmina the Oathbound! [-78]	-	-
+1796697707	coin	Luciano	17	40039	dungeon.are	+2	loot	autoloot	corpse of Wilhelmina the Oathbound	779442
+1796697707	cmd	Luciano	17	40039	dungeon.are	fighting	60	1	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ Wilhelmina the Oathbound! [-88] // Wilhelmina the Oathbound is DEAD!! // You receive 289 experience points.	-	+
+1796697710	cmd	Luciano	17	40039	dungeon.are	standing	60	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (9/17 cleared), 51 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1796697710	cmd	Luciano	17	40040	dungeon.are	standing	60	0	-	south		A tidal cistern //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
+1796697712	cmd	Luciano	17	40040	dungeon.are	standing	60	0	-	kill	foe	Your pound decimates the guardian naga! [-28] // Your pound wounds the guardian naga. [-18]	-	-
+1796697714	coin	Luciano	17	40040	dungeon.are	+2	loot	autoloot	corpse of the guardian naga	779444
+1796697714	cmd	Luciano	17	40040	dungeon.are	fighting	57	1	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the guardian naga! [-74] // The guardian naga is DEAD!! // You receive 101 experience points.	-	+
+1796697717	cmd	Luciano	17	40040	dungeon.are	standing	57	16	-	set	char self mana 1000	You now have 1000 Mana.	-	-
+1796697718	cmd	Luciano	17	40040	dungeon.are	standing	57	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (10/17 cleared), 51 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is in A stair going down, 1 room away: head north fro	-	+
+1796697718	cmd	Luciano	17	40040	dungeon.are	standing	57	0	-	sleep		You go to sleep.	-	-
+1796697718	cmd	Luciano	17	40040	dungeon.are	sleeping	57	0	-	restore	self		-	-
+1796697720	cmd	Luciano	17	40040	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796697721	cmd	Luciano	17	40041	dungeon.are	standing	100	0	-	south		A narrow water tunnel //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1796697722	cmd	Luciano	17	40041	dungeon.are	standing	100	0	-	kill	foe	Your pound grazes the triton captain. [-8] // Your pound mauls the triton captain. [-24]	-	-
