@@ -36407,3 +36407,26 @@
 1796688357	cmd	Luciano	13	4366	dresden.are	standing	100	20	-	set	char self train 50	You now have 50 Trains.	-	-
 1796688360	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	gain	mage tran	Tranis the Master Summoner trains you in the art of mage transportation	-	-
 1796688362	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	gain	enh	Tranis the Master Summoner trains you in the art of enhancement	-	-
+1796688363	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice		fly                 32%  teleport             1%  infravision          1%   // mana convert         1%   // You have 27 practice sessions left.	-	-
+1796688365	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice	tele	You practice teleport.	-	-
+1796688367	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice	inf	You practice infravision.	-	-
+1796688369	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice	mana	You practice mana convert.	-	-
+1796688375	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice	man	You practice mana convert.	-	-
+1796688376	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice	man	You are now learned at mana convert.	-	-
+1796688376	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice	man	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You are already learned at mana convert.	-	-
+1796688376	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	practice	man	You are already learned at mana convert.	-	-
+1796688378	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 84 learned, 26 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
+1796688387	cmd	Luciano	13	4346	dresden.are	standing	100	1	-	goto	drixt	A dark cell. //   This room is totally dark.  It smells awful like some creature has been caged // up in here.  You see something move in one of the corners.	-	+
+1796688389	cmd	Luciano	13	4346	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // draconian          7     mage elemental     6      // skill              cost  skill              cost  skill              cost 	-	+
+1796688391	cmd	Luciano	13	4346	dresden.are	standing	100	0	-	gain	drac	Drixt the golden dragon trains you in the art of draconian	-	-
+1796688394	cmd	Luciano	13	4346	dresden.are	standing	100	0	-	gain	mage	Drixt the golden dragon trains you in the art of mage elemental	-	-
+1796688395	cmd	Luciano	13	4346	dresden.are	standing	100	0	-	gain	scr	Drixt the golden dragon trains you in the art of scribe.	-	-
+1796688399	cmd	Luciano	13	4346	dresden.are	standing	100	0	-	practice		You have 22 practice sessions left.	-	-
+1796688400	cmd	Luciano	13	4346	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 23 training sessions and 22 practices (GAIN CONVERT: 10 practices for one 	-	+
+1796688402	cmd	Luciano	13	4346	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 99 learned, 11 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
+1796688409	cmd	Luciano	13	4642	dresden.are	standing	100	1	-	goto	fred	Entrance to Temple Proper. //   You are climbing a three-way stairway that meets up at the entrance to the // temple.  The open doorway leads into the Temple Proper.	-	+
+1796688411	cmd	Luciano	13	4642	dresden.are	standing	100	0	-	gain		Fredar the hero of breas tells you 'I only train members of my guild.'	-	-
+1796688416	laid	-	0	0	-	975	herb	34	an amaranth plant	29023	korzath1.are	scatter
+1796688416	laid	-	0	0	-	976	herb	37	a sprig of catnip	29029	korzath1.are	scatter
+1796688419	cmd	Luciano	13	2405	dresden.are	standing	100	1	-	goto	rakar	Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1796688421	cmd	Luciano	13	2405	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // archery            5     shove              2     despair            1     	-	+
