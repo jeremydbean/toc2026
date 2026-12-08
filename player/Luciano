@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796697585
+LogO 1796697616
 Vers 4
 Prom ~
 Race elf~
@@ -22,24 +22,24 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 16
+Levl 17
 Tru  70
-Plyd 16448
+Plyd 16479
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 192 132 16
-MeleeRatio 996 132
+SkillDamage 244 134 16
+MeleeRatio 1051 134
 Scro 22
 Room 39800
 Dungeon 22 1796694757 0 0 2027
 DRenown 259 259 0 20795 8 20794 4 0 0 20795 2971 9 7 3 3 6 1 0 4 1 0 2 150 150 -
 DMastery forge 1
-HMV  219 219 570 570 190 190
+HMV  131 228 120 597 188 196
 NewGold 62
 NewPlat 0
-NewCopp 576
+NewCopp 580
 NewSilv 1588
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 157
+AchKills 159
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -88,7 +88,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2402 2404-2406 2410 2415 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207 4301 4319 4346 4355 4366 4368 4642 4649 4652 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796697585
+LastOut  1796697616
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -100,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 679
-Exp  37132
+Exp  37560
 Act  66812
 AfBy 512
 Comm 24576
@@ -129,9 +129,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 19
-Trai 6
+Pos  8
+Prac 20
+Trai 7
 Tutorial 1 964415
 TutSchool 3
 HeraldPamphlet 1
@@ -148,7 +148,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 208 514 190
+HMVP 217 541 196
 Cond 0 36 36
 Alias / who~
 Alias ] recall~

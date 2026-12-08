@@ -37651,3 +37651,16 @@
 1796697603	cmd	Luciano	16	40036	dungeon.are	fighting	76	0	fight	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (5/17 cleared), 53 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1796697604	cmd	Luciano	16	40036	dungeon.are	fighting	76	0	fight	kill	foe	You do the best you can!	-	-
 1796697604	cmd	Luciano	16	40036	dungeon.are	fighting	76	0	fight	cast	'colour spray'	Your colour spray MANGLES the triton sergeant! [-53]	-	-
+1796697607	coin	Luciano	16	40036	dungeon.are	+2	loot	autoloot	corpse of the triton sergeant	779380
+1796697607	cmd	Luciano	16	40036	dungeon.are	fighting	71	1	fight	cast	'colour spray'	Your colour spray ^^^ DESTROYS ^^^ the triton sergeant! [-107] // The triton sergeant is DEAD!! // You receive 101 experience points.	-	+
+1796697610	cmd	Luciano	16	40036	dungeon.are	standing	71	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (6/17 cleared), 53 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796697610	cmd	Luciano	16	40037	dungeon.are	standing	71	0	-	east		A dripping grotto //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796697610	cmd	Luciano	16	40037	dungeon.are	standing	71	0	-	kill	foe	The ixitxachitl parries your attack. // Your pound hits the ixitxachitl. [-9]	-	-
+1796697613	cmd	Luciano	16	40037	dungeon.are	fighting	66	0	fight	cast	'colour spray'	Your colour spray *** DEVASTATES *** the ixitxachitl! [-76]	-	-
+1796697616	level	Luciano	17	40037	dungeon.are	16	17	M	0	37560	1981	cast
+1796697616	coin	Luciano	17	40037	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	779382
+1796697616	coin	Luciano	17	40037	dungeon.are	+32	loot	cast	corpse of the ixitxachitl	779414
+1796697616	cmd	Luciano	17	40037	dungeon.are	fighting	59	32	fight	cast	'colour spray'	Your colour spray *** DEVASTATES *** the ixitxachitl! [-71] // The ixitxachitl is DEAD!! // You receive 176 experience points.	-	+
+1796697619	cmd	Luciano	17	40037	dungeon.are	standing	57	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (7/17 cleared), 53 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796697619	cmd	Luciano	17	40037	dungeon.are	standing	57	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796697619	cmd	Luciano	17	40037	dungeon.are	standing	57	0	-	sleep		You go to sleep.	-	-
