@@ -36940,3 +36940,14 @@
 1796690775	laid	-	0	0	-	1128	component	78	a vial of demons blood	17028	ag.are	scatter
 1796690777	cmd	Luciano	15	40052	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your not skilled enough yet, best go practice some more.	-	-
 1796690780	cmd	Luciano	15	40052	dungeon.are	fighting	81	0	fight	cast	'dust devil'	Your not skilled enough yet, best go practice some more.	-	-
+1796690783	cmd	Luciano	15	40052	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your not skilled enough yet, best go practice some more.	-	-
+1796690786	cmd	Luciano	15	40052	dungeon.are	fighting	78	0	fight	set	skill self 'dust devil' 80	Your dust devil skill is now 80.	-	-
+1796690786	cmd	Luciano	15	40052	dungeon.are	fighting	78	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796690789	cmd	Luciano	15	40052	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind decimates the bear! [-26]	-	-
+1796690792	got	Luciano	15	40052	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the bear
+1796690792	coin	Luciano	15	40052	dungeon.are	+1	loot	autoloot	corpse of the bear	344931
+1796690792	coin	Luciano	15	40052	dungeon.are	+24	loot	cast	corpse of the bear	344955
+1796690792	cmd	Luciano	15	40052	dungeon.are	fighting	76	1	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the bear! [-42] // The bear is DEAD!! // You receive 100 experience points.	-	+
+1796690795	cmd	Luciano	15	40052	dungeon.are	standing	76	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (9/19 cleared), 83 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 5), 4379 experience, 93 quest points.	-	+
+1796690795	cmd	Luciano	15	40052	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
+1796690798	cmd	Luciano	15	40052	dungeon.are	sleeping	76	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          6 mana   // Level  3: armor                10 mana  	-	+
