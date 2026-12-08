@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796701639
+LogO 1796701671
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 20502
+Plyd 20534
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -33,14 +33,14 @@ SkillDamage 476 159 19
 MeleeRatio 906 159
 Scro 22
 Room 39800
-Dungeon 0 1796694757 0 0 2027
+Dungeon 23 1796702871 0 0 2027
 DRenown 263 263 0 20795 12 20794 4 0 0 20795 2971 9 7 3 3 6 1 0 4 1 0 2 150 150 -
 DMastery forge 1
-HMV  244 244 1124 1124 60 208
-NewGold 57
-NewPlat 1
-NewCopp 60
-NewSilv 16
+HMV  244 244 1124 1129 60 208
+NewGold 42
+NewPlat 2
+NewCopp 46
+NewSilv 49
 BankCP 0
 IntTime 1796616755
 IntTotal 0
@@ -92,7 +92,7 @@ AchCount dungeon-bounties 4
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796701639
+LastOut  1796701671
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -143,7 +143,7 @@ Save  -3
 Alig  0
 Hit   7
 Dam   2
-ACs 48 48 48 48
+ACs 49 49 49 49
 Attr 12 15 13 14 11 9
 AMod 2 0 2 0 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
@@ -386,7 +386,7 @@ Nest 0
 Name fine sleeves common~
 ShD  Fine sleeves~
 Desc Fine sleeves lie here.~
-Wear 10
+Wear -1
 Lev  9
 Cost 918
 Cond 100
@@ -395,26 +395,6 @@ Val  1 1 1 1 0
 ExDe fine sleeves common provenance~ Fine sleeves, item level 9.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618208001.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine hood common~
-ShD  a Fine hood~
-Desc A Fine hood lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 70 -1 2 12 0 0
-AffD 'socket' 170 -1 -1 24 0 0
-ExDe fine hood common provenance~ a Fine hood, item level 9.
-Quality: common; made for a mage.
-Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618550000.
 ~
 End
 
@@ -436,23 +416,6 @@ AffD 'socket' 161 -1 1 13 0 0
 ExDe sturdy cape common provenance~ a Sturdy cape, item level 10.
 Quality: common; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618723000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  10
-Cost 51040
-Cond 100
-Repd 0
-ExDe sound torc common provenance~ a Sound torc, item level 10.
-Quality: common; made for a mage.
-Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618738001.
 ~
 End
 
@@ -585,42 +548,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name moth-eaten legguards junk~
-ShD  Moth-eaten legguards~
-Desc Moth-eaten legguards lie here.~
-Wear -1
-Lev  16
-Cost 81664
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 16.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of The Sunken Halls (run 22), 2026-12-08; serial 1796696912000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name moth-eaten armguards junk~
-ShD  Moth-eaten armguards~
-Desc Moth-eaten armguards lie here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe moth-eaten armguards junk provenance~ Moth-eaten armguards, item level 17.
-Quality: junk; made for a monk.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796697827000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -633,24 +560,6 @@ Cond 100
 Repd 0
 Val  17 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name rusted vambraces junk~
-ShD  Rusted vambraces~
-Desc Rusted vambraces lie here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted vambraces junk provenance~ Rusted vambraces, item level 17.
-Quality: junk; made for a necromancer.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796697874000.
-~
 End
 
 #O
@@ -684,24 +593,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name plain shield common~
-ShD  a Plain shield~
-Desc A Plain shield lies here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe plain shield common provenance~ a Plain shield, item level 17.
-Quality: common; made for a cleric.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796698331000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -714,24 +605,6 @@ Cond 100
 Repd 0
 Val  17 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name rusted gloves junk~
-ShD  Rusted gloves~
-Desc Rusted gloves lie here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted gloves junk provenance~ Rusted gloves, item level 18.
-Quality: junk; made for a mage.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699578000.
-~
 End
 
 #O
@@ -758,66 +631,11 @@ End
 #O
 Vnum 39828
 Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 18.
-Quality: common; made for a mage.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699613000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gloves common provenance~ Plain gloves, item level 18.
-Quality: common; made for a mage.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699809000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy ring common~
-ShD  a Sturdy ring~
-Desc A Sturdy ring lies here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy ring common provenance~ a Sturdy ring, item level 18.
-Quality: common; made for a monk.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699819000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
 Name sleeves elestair magic~
 ShD  sleeves of Elestair~
 Desc Sleeves of Elestair lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  18
 Cost 183744
 Cond 100
@@ -826,24 +644,6 @@ Affect -1 18 -1 5 12 0 0
 ExDe sleeves elestair magic provenance~ sleeves of Elestair, item level 18.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699938000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine coif common~
-ShD  a Fine coif~
-Desc A Fine coif lies here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe fine coif common provenance~ a Fine coif, item level 18.
-Quality: common; made for a mage.
-Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699948000.
 ~
 End
 
@@ -909,6 +709,16 @@ Cond 100
 Repd 0
 Val  19 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39960
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH

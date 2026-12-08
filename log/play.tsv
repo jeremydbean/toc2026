@@ -38573,3 +38573,23 @@
 1796701644	item	Luciano	19	39800	dungeon.are	39825	Moth-eaten legguards	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
 1796701644	coin	Luciano	19	39800	dungeon.are	+347072	other	salvage	-	1918732
 1796701644	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	salvage	all junk	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 34g 70s 72c.	-	-
+1796701651	item	Luciano	19	39800	dungeon.are	39824	a Fine coif	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701651	item	Luciano	19	39800	dungeon.are	39833	a Sturdy ring	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701651	item	Luciano	19	39800	dungeon.are	39827	Plain gloves	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701651	item	Luciano	19	39800	dungeon.are	39828	Sturdy armguards	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701651	item	Luciano	19	39800	dungeon.are	39829	a Plain shield	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701651	item	Luciano	19	39800	dungeon.are	39834	a Sound torc	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701651	got	Luciano	19	39800	dungeon.are	39960	a chipped diamond	treasure	1	1	salvage	-
+1796701651	item	Luciano	19	39800	dungeon.are	39824	a Fine hood	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701651	coin	Luciano	19	39800	dungeon.are	+506214	other	salvage	-	2424946
+1796701651	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	salvage	all common	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a chipped diamond. // 7 pieces: 50g 62s 14c.	-	-
+1796701652	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a chipped diamond // ( 5) a mana draught	-	+
+1796701659	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	compare	slee	A) sleeves of Elestair -- Magic, item level 18 // B) Fine sleeves -- Common, item level 9 (worn) //                        A            B	-	+
+1796701663	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	wear	slee	You stop using Fine sleeves. // You wear sleeves of Elestair on your arms.	-	-
+1796701663	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a chipped diamond // ( 5) a mana draught	-	+
+1796701666	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
+1796701667	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a chipped diamond // ( 5) a mana draught	-	+
+1796701671	cmd	Luciano	19	40000	dungeon.are	standing	100	8	-	dungeon	start	Found for you: a Cracked amulet. // About the same as a Fine torc. // Found for you: an armband.	-	+
+1796701677	cmd	Luciano	19	40000	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796701677	cmd	Luciano	19	40000	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796701677	cmd	Luciano	19	40000	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 19 (0/17 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
