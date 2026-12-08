@@ -39100,3 +39100,10 @@
 1796750098	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	examine	che	It is a robust chest made from short, heavy planks that have been fastened // together with tenons.  It is equipped with a simple brass lock. // When you look inside, you see:	-	+
 1796750104	coin	Ravagger	15	6010	haon.are	+100	loot	get	a wooden chest	9703820
 1796750104	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	get	all che	You get a heap of gold coins from a wooden chest.	-	-
+1796750108	state	Ravagger	15	6010	haon.are	lvl=15 hp=38/199 mana=556/595 mv=162/184 align=94 exp=32393 coin=9703820 bank=0 qp=109 prac=21 train=2 stash=0/50 remorts=0
+1796750108	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	score		| Name:     Ravagger | Level:          15 | Class:      Monk | // | Played:    9 hours | Sex:       Sexless | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796750109	cmd	Ravagger	15	6009	haon.are	standing	19	0	-	south		Outside a small cabin in the forest //   You are outside a small cabin built entirely from heavy logs.  There is a // wooden door to the north and small paths lead west and south through the	-	+
+1796750111	cmd	Ravagger	15	6009	haon.are	standing	19	0	-	inventory		You are carrying: //      a pike //      a slingshot	-	+
+1796750121	cmd	Ravagger	15	6014	haon.are	standing	19	0	-	south		An intersection in the dense forest //   You are on a small path leading through the dense forest. The forest // gradually lightens to the north.  Paths lead north, east and west.	-	+
+1796750127	cmd	Ravagger	15	6014	haon.are	standing	19	0	-	compare	ring	A) a pink ice ring, item level 3 // B) a ring [Magic], item level 13 (worn) //                        A            B	-	+
+1796750128	laid	-	0	0	-	930	component	83	a vial of thessalhydra venom	9783	newthalo.are	scatter
