@@ -36747,3 +36747,42 @@
 1796689735	cmd	Luciano	14	40022	dungeon.are	standing	93	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A tunnel of blue ice	-	+
 1796689736	cmd	Luciano	14	40022	dungeon.are	standing	92	0	-	kill	foe	Your pierce scratches the large, grey wolf. [-1] // Your pierce scratches the large, grey wolf. [-3] // Your pierce scratches the large, grey wolf. [-2]	-	-
 1796689739	cmd	Luciano	14	40022	dungeon.are	fighting	92	0	fight	cast	'shocking grasp'	Your shocking grasp devastates the large, grey wolf! [-31]	-	-
+1796689742	got	Luciano	14	40022	dungeon.are	39827	Stout gauntlets	armor	14	142912	autoloot	corpse of the large, grey wolf
+1796689742	coin	Luciano	14	40022	dungeon.are	+1	loot	autoloot	corpse of the large, grey wolf	344678
+1796689742	coin	Luciano	14	40022	dungeon.are	+18	loot	cast	corpse of the large, grey wolf	344696
+1796689742	cmd	Luciano	14	40022	dungeon.are	fighting	92	2	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** the large, grey wolf! [-64] // The large, grey wolf is DEAD!! // You receive 100 experience points.	-	+
+1796689745	cmd	Luciano	14	40022	dungeon.are	standing	92	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (17/21 cleared), 101 min left. // The stair down is in A frozen stair going down, 7 rooms away: head north from here, then go DOWN. // This run: +1.3 levels (cap 5), 2865 experience, 93 qu	-	+
+1796689745	cmd	Luciano	14	40022	dungeon.are	standing	92	0	-	wear	gauntlets	You stop using gauntlets of the Sage. // You wear Stout gauntlets on your hands.	-	-
+1796689745	cmd	Luciano	14	40021	dungeon.are	standing	88	0	-	north		A cracked ice corridor //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.  The ice underfoot is cracked and	-	+
+1796689747	cmd	Luciano	14	40005	dungeon.are	standing	87	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A frost-rimed landing	-	+
+1796689748	cmd	Luciano	14	40004	dungeon.are	standing	87	0	-	west		A cave of black ice //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1796689749	cmd	Luciano	14	40027	dungeon.are	standing	87	0	-	south		A chamber of frozen pillars //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1796689750	cmd	Luciano	14	40027	dungeon.are	standing	87	0	-	kill	foe	Your pierce scratches a bear. [-2] // A bear dodges your attack. // Your pierce misses a bear. [-0]	-	-
+1796689753	cmd	Luciano	14	40027	dungeon.are	fighting	87	0	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES a bear! [-49]	-	-
+1796689756	cmd	Luciano	14	40027	dungeon.are	fighting	85	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796689759	cmd	Luciano	14	40027	dungeon.are	fighting	84	0	fight	cast	'shocking grasp'	Your shocking grasp hits a bear. [-10]	-	-
+1796689761	cmd	Luciano	14	40027	dungeon.are	fighting	84	0	fight	cast	'shocking grasp'	Your shocking grasp grazes a bear. [-7]	-	-
+1796689764	got	Luciano	14	40027	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of a bear
+1796689764	coin	Luciano	14	40027	dungeon.are	+1	loot	autoloot	corpse of a bear	344697
+1796689764	coin	Luciano	14	40027	dungeon.are	+22	loot	cast	corpse of a bear	344719
+1796689764	cmd	Luciano	14	40027	dungeon.are	fighting	84	1	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** a bear! [-61] // A bear is DEAD!! // You receive 100 experience points.	-	+
+1796689767	cmd	Luciano	14	40027	dungeon.are	standing	84	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (18/21 cleared), 100 min left. // The stair down is in A frozen stair going down, 7 rooms away: head north from here, then go DOWN. // This run: +1.3 levels (cap 5), 2965 experience, 93 qu	-	+
+1796689767	cmd	Luciano	14	40004	dungeon.are	standing	84	0	-	north		A cave of black ice //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1796689769	cmd	Luciano	14	40003	dungeon.are	standing	84	0	-	west		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1796689770	cmd	Luciano	14	40025	dungeon.are	standing	84	0	-	north		A chamber of frozen pillars //   Frozen footprints, far too large, lead off into the dark.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1796689771	cmd	Luciano	14	40025	dungeon.are	standing	84	0	-	cast	'shocking grasp' foe	Your shocking grasp wounds the bear. [-19]	-	-
+1796689774	cmd	Luciano	14	40025	dungeon.are	fighting	83	0	fight	cast	'shocking grasp'	Your shocking grasp devastates the bear! [-30]	-	-
+1796689777	cmd	Luciano	14	40025	dungeon.are	fighting	80	0	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES the bear! [-52]	-	-
+1796689780	coin	Luciano	14	40025	dungeon.are	+1	loot	autoloot	corpse of the bear	344720
+1796689780	coin	Luciano	14	40025	dungeon.are	+26	loot	cast	corpse of the bear	344746
+1796689780	cmd	Luciano	14	40025	dungeon.are	fighting	78	1	fight	cast	'shocking grasp'	Your shocking grasp hits the bear. [-11] // The bear is DEAD!! // You receive 121 experience points.	-	+
+1796689783	cmd	Luciano	14	40025	dungeon.are	standing	78	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (19/21 cleared), 100 min left. // The stair down is in A frozen stair going down, 8 rooms away: head south from here, then go DOWN. // This run: +1.4 levels (cap 5), 3086 experience, 93 qu	-	+
+1796689783	cmd	Luciano	14	40026	dungeon.are	standing	78	0	-	north		A tunnel of blue ice //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.	-	+
+1796689784	cmd	Luciano	14	40026	dungeon.are	standing	78	0	-	cast	'shocking grasp' foe	Your shocking grasp scratches the wolf. [-3]	-	-
+1796689787	cmd	Luciano	14	40026	dungeon.are	fighting	75	0	fight	cast	'shocking grasp'	Your shocking grasp DISMEMBERS the wolf! [-47]	-	-
+1796689790	coin	Luciano	14	40026	dungeon.are	+1	loot	autoloot	corpse of the wolf	344747
+1796689790	coin	Luciano	14	40026	dungeon.are	+24	loot	cast	corpse of the wolf	344771
+1796689790	cmd	Luciano	14	40026	dungeon.are	fighting	75	1	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES the wolf! [-49] // The wolf is DEAD!! // You receive 101 experience points.	-	+
+1796689793	cmd	Luciano	14	40026	dungeon.are	standing	75	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (20/21 cleared), 100 min left. // The stair down is in A frozen stair going down, 9 rooms away: head south from here, then go DOWN. // This run: +1.4 levels (cap 5), 3187 experience, 93 qu	-	+
+1796689793	cmd	Luciano	14	40026	dungeon.are	standing	75	0	-	sleep		You go to sleep.	-	-
+1796689800	laid	-	0	0	-	1073	herb	45	a sarsaparilla vine	29463	world.are	scatter
