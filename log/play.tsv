@@ -37002,3 +37002,30 @@
 1796691671	laid	-	0	0	-	1161	component	87	a vial of grey ooze	24129	coven.are	scatter
 1796691725	laid	-	0	0	-	1162	herb	36	a belladonna plant	1151	shire.are	scatter
 1796691793	laid	-	0	0	-	1163	herb	51	a piece of kelp	10285	tritia.are	scatter
+1796691807	refused	Luciano	15	40040	dungeon.are	sleeping	100	0	-	lore		In your dreams, or what?	refusal:position	-
+1796691809	cmd	Luciano	15	40040	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796691809	cmd	Luciano	15	40040	dungeon.are	standing	100	0	-	lore		Use your Lore knowledge on what?	-	-
+1796691810	cmd	Luciano	15	40040	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796691814	census	-	0	0	-	herbs=111/150 components=44/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
+1796691815	cmd	Luciano	15	40040	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796691818	cmd	Luciano	15	40040	dungeon.are	standing	100	0	-	help	lore	LORE // Syntax: lore <object> // Researches something you carry: type, weight, worth, armour or weapon	-	+
+1796691818	cmd	Luciano	15	40036	dungeon.are	standing	100	0	-	north		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1796691820	cmd	Luciano	15	40036	dungeon.are	standing	100	0	-	cast	'dust devil' foe	Your shrieking wind maims the large, black wolf! [-35]	-	-
+1796691822	cmd	Luciano	15	40036	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind maims the large, black wolf! [-36]	-	-
+1796691825	cmd	Luciano	15	40036	dungeon.are	fighting	100	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796691828	coin	Luciano	15	40036	dungeon.are	+1	loot	autoloot	corpse of the large, black wolf	345012
+1796691828	coin	Luciano	15	40036	dungeon.are	+24	loot	cast	corpse of the large, black wolf	345036
+1796691828	cmd	Luciano	15	40036	dungeon.are	fighting	97	1	fight	cast	'dust devil'	Your shrieking wind decimates the large, black wolf! [-27] // The large, black wolf is DEAD!! // You receive 100 experience points.	-	+
+1796691831	cmd	Luciano	15	40036	dungeon.are	standing	97	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (12/19 cleared), 66 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 5), 4725 experience, 93 quest points.	-	+
+1796691831	cmd	Luciano	15	40037	dungeon.are	standing	97	0	-	east		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1796691831	cmd	Luciano	15	40037	dungeon.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
+1796691832	cmd	Luciano	15	40037	dungeon.are	standing	97	0	-	cast	'dust devil' foe	You lost your concentration. // An undead giant's crush misses you. [-0]	-	-
+1796691835	cmd	Luciano	15	40037	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES an undead giant! [-37]	-	-
+1796691838	coin	Luciano	15	40037	dungeon.are	+1	loot	autoloot	corpse of an undead giant	345037
+1796691838	coin	Luciano	15	40037	dungeon.are	+22	loot	cast	corpse of an undead giant	345059
+1796691838	cmd	Luciano	15	40037	dungeon.are	fighting	96	1	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS an undead giant! [-44] // An undead giant is DEAD!! // You receive 100 experience points.	-	+
+1796691841	cmd	Luciano	15	40037	dungeon.are	standing	96	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (13/19 cleared), 66 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 5), 4825 experience, 93 quest points.	-	+
+1796691841	cmd	Luciano	15	40037	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
+1796691843	laid	-	0	0	-	1168	herb	37	a sprig of catnip	5644	tarin.are	scatter
+1796691843	laid	-	0	0	-	1169	herb	38	a foxglove flower	5623	tarin.are	scatter
+1796691843	laid	-	0	0	-	1170	component	80	a glass encased wing of a fairy	2484	dresden.are	scatter
