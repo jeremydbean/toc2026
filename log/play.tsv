@@ -38817,3 +38817,12 @@
 1796749018	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	consider	jo	John the Lumberjack is well below your level. // John the Lumberjack has about a third of your hit points. // John the Lumberjack could barely scratch you; you would need about 6 rounds to bring him down.	-	+
 1796749028	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	examine	john	He is six feet tall and looks quite strong, muscles bulging under his heavy, // chequered shirt.  His features are worn with hard work and his expression is // one of a peaceful man leading a simple life.	-	+
 1796749036	laid	-	0	0	-	867	herb	35	a sprig of angelica	17244	highland.are	scatter
+1796749072	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	kill	john	Your punch misses John the Lumberjack. // Your punch misses John the Lumberjack.	-	-
+1796749077	cmd	Ravagger	14	6009	haon.are	fighting	100	0	fight	kick		Your kick misses John the Lumberjack.	-	-
+1796749080	got	Ravagger	14	6009	haon.are	6000	a lumber axe	weapon	10	150000	autoloot	corpse of John the Lumberjack
+1796749080	got	Ravagger	14	6009	haon.are	6001	a chequered shirt	armor	2	16	autoloot	corpse of John the Lumberjack
+1796749080	got	Ravagger	14	6009	haon.are	6002	a pair of leather boots	armor	4	16	autoloot	corpse of John the Lumberjack
+1796749080	coin	Ravagger	14	6009	haon.are	+500	loot	autoloot	corpse of John the Lumberjack	9702420
+1796749080	coin	Ravagger	14	6009	haon.are	+13	loot	autoloot	corpse of John the Lumberjack	9702433
+1796749080	coin	Ravagger	14	6009	haon.are	+10	loot	trip	corpse of John the Lumberjack	9702443
+1796749080	cmd	Ravagger	14	6009	haon.are	fighting	100	1	fight	trip		You trip John the Lumberjack and John the Lumberjack goes down! // Your trip scratches John the Lumberjack. // John the Lumberjack is DEAD!!	-	+
