@@ -37664,3 +37664,7 @@
 1796697619	cmd	Luciano	17	40037	dungeon.are	standing	57	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (7/17 cleared), 53 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1796697619	cmd	Luciano	17	40037	dungeon.are	standing	57	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1796697619	cmd	Luciano	17	40037	dungeon.are	standing	57	0	-	sleep		You go to sleep.	-	-
+1796697642	cmd	Luciano	17	40037	dungeon.are	sleeping	57	0	-	set	skill self 'lightning bolt' 100	Your lightning bolt skill is now 100.	-	-
+1796697653	cmd	Luciano	17	40037	dungeon.are	sleeping	57	0	-	set	skill self 'heat metal' 100	Your heat metal skill is now 100.	-	-
+1796697657	achieved	Luciano	17	40037	dungeon.are	mastered-5	25	265	(char)
+1796697660	cmd	Luciano	17	40037	dungeon.are	sleeping	82	0	-	set	skill self 'poison' 100	Your poison skill is now 100.	-	-
