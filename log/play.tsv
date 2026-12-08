@@ -38796,3 +38796,22 @@
 1796748962	cmd	Ravagger	14	4800	dresden.are	standing	100	0	-	north		Another Dimension //   You have somehow left the City of Dresden, and entered another dimension. // To the north you can still make out the streets of Dresden thru the mist,	-	+
 1796748962	cmd	Ravagger	14	2437	dresden.are	standing	100	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
 1796748963	cmd	Ravagger	14	4601	dresden.are	standing	100	0	-	north		Entrance to the Temple of Breas. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1796748965	cmd	Ravagger	14	4601	dresden.are	standing	100	0	-	north		The Guild Guard stands immovable before you blocking your way.	-	-
+1796748968	cmd	Ravagger	14	2437	dresden.are	standing	100	0	-	south		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796748969	cmd	Ravagger	14	2438	dresden.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1796748970	cmd	Ravagger	14	2438	dresden.are	standing	100	0	-	west		The gate is closed.	-	-
+1796748973	cmd	Ravagger	14	2438	dresden.are	standing	100	0	-	open	w	Ok.	-	-
+1796748975	cmd	Ravagger	14	2439	dresden.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1796748978	cmd	Ravagger	14	2438	dresden.are	standing	100	0	-	east		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1796748984	cmd	Ravagger	14	2438	dresden.are	standing	100	0	-	consider	gu	A cityguard is well above your level. // A cityguard has about twice your hit points. // Blow for blow, you would need about 59 rounds to bring a cityguard down; he would need about 12 rounds for you.	-	+
+1796748987	cmd	Ravagger	14	2439	dresden.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1796748988	area	Ravagger	14	6000	haon.are	dresden.are	haon.are	322	west
+1796748988	achieved	Ravagger	14	6000	haon.are	visit-haon-dor	5	225	west
+1796748988	cmd	Ravagger	14	6000	haon.are	standing	100	0	-	west		                    ACHIEVEMENT EARNED // Edge of the Forest  +5 points // Reach the edge of Haon Dor.	-	+
+1796748996	cmd	Ravagger	14	6001	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1796748998	cmd	Ravagger	14	6002	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1796749003	cmd	Ravagger	14	6011	haon.are	standing	100	0	-	south		A small path through the light forest //   You are on a small path leading through the forest.  The trees are tall and // slender.  Paths lead north and south.	-	+
+1796749008	cmd	Ravagger	14	6008	haon.are	standing	100	0	-	south		The forest clearing //   You are in a clearing in the forest.  Lots of fresh stumps of varying sizes // protrude from the ground and heavy logs are stacked neatly in a big pile	-	+
+1796749013	cmd	Ravagger	14	6008	haon.are	standing	100	0	-	scan		John the Lumberjack                -to the East.	-	-
+1796749016	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	east		Outside a small cabin in the forest //   You are outside a small cabin built entirely from heavy logs.  There is a // wooden door to the north and small paths lead west and south through the	-	+
+1796749018	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	consider	jo	John the Lumberjack is well below your level. // John the Lumberjack has about a third of your hit points. // John the Lumberjack could barely scratch you; you would need about 6 rounds to bring him down.	-	+
