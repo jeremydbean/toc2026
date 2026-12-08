@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796687956
+LogO 1796688006
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 6927
+Plyd 6977
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,9 +34,9 @@ MeleeRatio 852 78
 Scro 22
 Room 39800
 Dungeon 20 1796686083 0 0 2027
-DRenown 101 101 0 20794 41 20794 2 0 0 20794 2971 5 6 1 1 9 5 2 2 20 20 2 150 93 -
+DRenown 101 101 0 20795 0 20794 2 0 0 20795 2971 0 7 3 0 6 1 0 4 1 0 2 150 93 -
 DMastery forge 1
-HMV  103 190 127 412 166 166
+HMV  84 190 128 412 166 166
 NewGold 34
 NewPlat 0
 NewCopp 272
@@ -79,7 +79,7 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796687956
+LastOut  1796688006
 Rested 933 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -173,10 +173,9 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
-AffD 'poison'  11   0   0   0          0          0
-AffD 'armor'  11  13 -20  17          0          0
-AffD 'sanctuary'   4  10   0   0        128          0
-AffD 'haste'   8  10   3   2    2097152          0
+AffD 'armor'  11  12 -20  17          0          0
+AffD 'sanctuary'   4   9   0   0        128          0
+AffD 'haste'   8   9   3   2    2097152          0
 End
 
 #O
@@ -186,7 +185,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 84 0 0
+Val  0 0 83 0 0
 End
 
 #O
