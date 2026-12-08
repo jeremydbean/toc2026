@@ -39183,3 +39183,16 @@
 1796750340	cmd	Ravagger	15	6118	haon.are	standing	49	0	-	east		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest. Ancient, grey // trees loom everywhere.  The path continues south and west.	-	+
 1796750344	cmd	Ravagger	15	6118	haon.are	standing	49	0	-	consider	wo	The large, black wolf is far below your level. // The large, black wolf has a fraction of your hit points. // The large, black wolf could barely scratch you; you would need about 3 rounds to bring it down.	-	+
 1796750345	cmd	Ravagger	15	6118	haon.are	standing	49	0	-	east		Alas, you cannot go that way.	-	-
+1796750346	cmd	Ravagger	15	6119	haon.are	standing	49	0	-	south		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Huge, // ancient trees are on all sides.  The path continues north and south.	-	+
+1796750348	cmd	Ravagger	15	6120	haon.are	standing	49	0	-	south		On the river bank in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  To the south // a fast river is flowing westwards through the forest. Ancient grey trees loom	-	+
+1796750350	cmd	Ravagger	15	6121	haon.are	standing	49	0	-	west		A dead end path on the river bank in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest. The ancient // trees stand so close that the path disappears between the dusty roots. To	-	+
+1796750352	area	Ravagger	15	58	connect.are	haon.are	connect.are	56	west
+1796750352	cmd	Ravagger	15	58	connect.are	standing	49	0	-	west		Eerie Clearing //   You are in a small, eerie clearing.. It is virtually silent.. No sounds of // small animals, birds or any creatures that you would normally expect to find	-	+
+1796750358	area	Ravagger	15	6121	haon.are	connect.are	haon.are	6	east
+1796750358	cmd	Ravagger	15	6121	haon.are	standing	49	0	-	east		A dead end path on the river bank in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest. The ancient // trees stand so close that the path disappears between the dusty roots. To	-	+
+1796750361	area	Ravagger	15	58	connect.are	haon.are	connect.are	3	west
+1796750361	cmd	Ravagger	15	58	connect.are	standing	49	0	-	west		Eerie Clearing //   You are in a small, eerie clearing.. It is virtually silent.. No sounds of // small animals, birds or any creatures that you would normally expect to find	-	+
+1796750362	area	Ravagger	15	11057	ancala.are	connect.are	ancala.are	1	west
+1796750362	cmd	Ravagger	15	11057	ancala.are	standing	49	0	-	west		Muddy Riverbank //   You are on the south bank of a rushing river.  An old, mossy and // huge stone slab hangs over the riverbank, allowing you to cross	-	+
+1796750363	cmd	Ravagger	15	11000	ancala.are	standing	49	0	-	west		A Wild Valley //   You move slowly through the green vines and thick undergrowth that // cover the valley floor.  It would appear that not many have come here	-	+
+1796750367	cmd	Ravagger	15	11000	ancala.are	standing	49	0	-	consider	her	The hermit is well below your level. // The hermit has about half your hit points. // Blow for blow, you would need about 12 rounds to bring the hermit down; it would need about 9 rounds for you.	-	+
