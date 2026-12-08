@@ -39540,3 +39540,35 @@
 1796751488	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	drop	bra	You drop a sub issue bracer. // A sub issue bracer burst into flames as it hits the ground.	-	-
 1796751490	laid	-	0	0	-	1013	component	84	a vial of froghemoth saliva	7807	valley.are	scatter
 1796751492	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread // ( 2) a long sword	-	+
+1796751501	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	drop	all sword	You drop a loaf of hearth bread. // You drop a long sword. // You drop a long sword.	-	+
+1796751509	got	Ravagger	15	3583	midennir.are	39805	a pamphlet about the dungeons	trash	0	0	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	3718	a pipeweed bread	food	1	1	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	3718	a pipeweed bread	food	1	1	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	3138	a buffalo water skin	drink container	0	48	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	39900	a chipped ruby	treasure	1	1	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	39808	a loaf of hearth bread	food	1	0	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	39808	a loaf of hearth bread	food	1	0	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	39901	a flawed ruby	treasure	6	1224	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	39808	a loaf of hearth bread	food	1	0	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	39808	a loaf of hearth bread	food	1	0	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	3022	a long sword	weapon	10	150000	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	3022	a long sword	weapon	10	150000	get	the floor
+1796751509	got	Ravagger	15	3583	midennir.are	39808	a loaf of hearth bread	food	1	0	get	the floor
+1796751509	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	get	all	You get a pamphlet about the dungeons. // You get a pipeweed bread. // You get a pipeweed bread.	-	+
+1796751514	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	drop	sword	You drop a long sword.	-	-
+1796751515	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	drop	sword	You drop a long sword.	-	-
+1796751516	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	look		On the Trail of the Horsemen //   The trail of the horsemen continues east and north along this path through // the forest.  The tracks are still fresh, so they must be near.	-	+
+1796751521	coin	Ravagger	15	3583	midennir.are	+20	loot	sacrifice	-	10024876
+1796751521	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	sacrifice	sw	The Gods give you 20 copper coins for your sacrifice.	-	-
+1796751522	coin	Ravagger	15	3583	midennir.are	+20	loot	sacrifice	-	10024896
+1796751522	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	sacrifice	sw	The Gods give you 20 copper coins for your sacrifice.	-	-
+1796751524	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796751525	cmd	Ravagger	15	3584	midennir.are	standing	100	0	-	west		A Dead End Trail //   The path comes to an abrupt end here, as the trees close around you and // make any further exploration impossible.  Fresh tracks cover the ground, and	-	+
+1796751526	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	east		On the Trail of the Horsemen //   The trail of the horsemen continues east and north along this path through // the forest.  The tracks are still fresh, so they must be near.	-	+
+1796751527	cmd	Ravagger	15	3583	midennir.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796751528	cmd	Ravagger	15	3582	midennir.are	standing	100	0	-	north		On the Trail of the Horsemen //   The path continues east and south.  You notice fresh tracks in // the soft ground that show the horsemen turned, and fled south.	-	+
+1796751529	cmd	Ravagger	15	3581	midennir.are	standing	100	0	-	east		On the Trail of the Horsemen //   The path continues east and west of here.  You notice fresh tracks in // the soft ground that show the horsemen fled to the west.	-	+
+1796751531	cmd	Ravagger	15	3575	midennir.are	standing	100	0	-	east		The Ambush Point //   This is an overgrown foot-trail south of the inn. It leads west, but you // would be hard pressed to follow it far. A number of bushes are trampled on	-	+
+1796751534	cmd	Ravagger	15	3572	midennir.are	standing	100	0	-	north		South of the Inn //   You are standing south of the inn.  You could easily go north and enter // through the front door, or west and to the rear of the establishment.  You	-	+
+1796751540	cmd	Ravagger	15	3573	midennir.are	standing	100	0	-	west		Behind the Inn //   You now stand behind the inn. The smell here is not so pleasant as // the keeper and his help throw a good deal of garbage here. A couple of	-	+
+1796751542	cmd	Ravagger	15	3578	midennir.are	standing	100	0	-	west		Garbage dump //   You stand knee deep in garbage.  YECCH!!! It smells terrible and who knows // what vermin live in these piles of filth ...	-	+
