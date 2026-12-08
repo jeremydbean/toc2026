@@ -36908,3 +36908,23 @@
 1796690727	cmd	Luciano	14	40033	dungeon.are	standing	99	0	-	south		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1796690727	cmd	Luciano	14	40032	dungeon.are	standing	99	0	-	south		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
 1796690728	cmd	Luciano	14	40032	dungeon.are	standing	99	0	-	kill	foe	Your pierce scratches the bear. [-1] // Your pierce misses the bear. [-0] // Your pierce misses the bear. [-0]	-	-
+1796690731	cmd	Luciano	14	40032	dungeon.are	fighting	96	0	fight	cast	'shocking grasp'	Your shocking grasp hits the bear. [-10]	-	-
+1796690734	coin	Luciano	14	40032	dungeon.are	+1	loot	autoloot	corpse of the bear	344903
+1796690734	cmd	Luciano	14	40032	dungeon.are	fighting	95	1	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** the bear! [-72] // The bear is DEAD!! // You receive 100 experience points.	-	+
+1796690737	cmd	Luciano	14	40032	dungeon.are	standing	95	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (7/19 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 5), 4145 experience, 93 quest points.	-	+
+1796690737	cmd	Luciano	14	40046	dungeon.are	standing	95	0	-	south		A hall of icicles //   Somewhere ice cracks with a sound like a breaking bone.  Every sound is // muffled, as if the cold swallows it.	-	+
+1796690737	cmd	Luciano	14	40046	dungeon.are	standing	95	0	-	south		The vicious warg lunges into your path before you can get away! // The vicious warg's bite grazes you. [-6]	-	-
+1796690737	cmd	Luciano	14	40046	dungeon.are	fighting	92	0	fight	cast	'shocking grasp'	Your shocking grasp DISMEMBERS the vicious warg! [-46]	-	-
+1796690740	cmd	Luciano	14	40046	dungeon.are	fighting	90	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796690743	cmd	Luciano	14	40046	dungeon.are	fighting	88	0	fight	cast	'shocking grasp'	Your shocking grasp devastates the vicious warg! [-29]	-	-
+1796690747	cmd	Luciano	14	40046	dungeon.are	fighting	88	0	fight	cast	'shocking grasp'	Your shocking grasp injures the vicious warg. [-15]	-	-
+1796690750	achieved	Luciano	15	40046	dungeon.are	level-15	5	205	cast
+1796690750	level	Luciano	15	40046	dungeon.are	14	15	M	0	33088	1198	cast
+1796690750	coin	Luciano	15	40046	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	344904
+1796690750	coin	Luciano	15	40046	dungeon.are	+26	loot	cast	corpse of the vicious warg	344930
+1796690750	cmd	Luciano	15	40046	dungeon.are	fighting	88	34	fight	cast	'shocking grasp'	Your shocking grasp mauls the vicious warg. [-22] // The vicious warg is DEAD!! // You receive 134 experience points.	-	+
+1796690753	cmd	Luciano	15	40046	dungeon.are	standing	86	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (8/19 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 5), 4279 experience, 93 quest points.	-	+
+1796690753	cmd	Luciano	15	40046	dungeon.are	standing	86	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          6 mana   // Level  3: armor                10 mana  	-	+
+1796690753	cmd	Luciano	15	40045	dungeon.are	standing	86	0	-	south		A cave of black ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
+1796690753	cmd	Luciano	15	40052	dungeon.are	standing	86	0	-	south		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1796690754	cmd	Luciano	15	40052	dungeon.are	standing	86	0	-	kill	foe	Your pierce misses the bear. [-0] // Your pierce scratches the bear. [-1] // Your pierce scratches the bear. [-1]	-	-
