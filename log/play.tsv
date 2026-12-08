@@ -36687,3 +36687,32 @@
 1796689621	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	dungeon	shrine	There is no shrine here.	-	-
 1796689623	cmd	Luciano	14	40020	dungeon.are	standing	89	0	-	east		The shore of a frozen lake //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.	-	+
 1796689624	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	west		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
+1796689626	cmd	Luciano	14	40018	dungeon.are	standing	89	0	-	north		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1796689627	cmd	Luciano	14	40023	dungeon.are	standing	89	0	-	east		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689629	cmd	Luciano	14	40024	dungeon.are	standing	89	0	-	east		A frozen gallery //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1796689630	cmd	Luciano	14	40023	dungeon.are	standing	89	0	-	west		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689631	cmd	Luciano	14	40007	dungeon.are	standing	89	0	-	north		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796689632	cmd	Luciano	14	40008	dungeon.are	standing	89	0	-	east		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1796689634	cmd	Luciano	14	40011	dungeon.are	standing	89	0	-	north		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689635	cmd	Luciano	14	40012	dungeon.are	standing	89	0	-	north		A frozen stair going down //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.  Steps cut into the ice spiral	-	+
+1796689636	cmd	Luciano	14	40011	dungeon.are	standing	89	0	-	south		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689637	cmd	Luciano	14	40014	dungeon.are	standing	89	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796689639	cmd	Luciano	14	40015	dungeon.are	standing	89	0	-	north		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.	-	+
+1796689640	cmd	Luciano	14	40014	dungeon.are	standing	89	0	-	south		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796689641	cmd	Luciano	14	40007	dungeon.are	standing	89	0	-	south		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796689642	cmd	Luciano	14	40006	dungeon.are	standing	89	0	-	west		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1796689644	cmd	Luciano	14	40005	dungeon.are	standing	89	0	-	west		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
+1796689645	cmd	Luciano	14	40009	dungeon.are	standing	89	0	-	north		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1796689646	cmd	Luciano	14	40009	dungeon.are	standing	89	0	-	cast	'shocking grasp' foe	You lost your concentration. // A bear's pound misses you. [-0]	-	-
+1796689649	cmd	Luciano	14	40009	dungeon.are	fighting	89	0	fight	cast	'shocking grasp'	Your shocking grasp maims a bear! [-33]	-	-
+1796689652	cmd	Luciano	14	40009	dungeon.are	fighting	89	0	fight	cast	'shocking grasp'	Your shocking grasp devastates a bear! [-30]	-	-
+1796689654	cmd	Luciano	14	40009	dungeon.are	fighting	89	0	fight	cast	'shocking grasp'	Your shocking grasp grazes a bear. [-7]	-	-
+1796689657	cmd	Luciano	14	40009	dungeon.are	fighting	88	0	fight	cast	'shocking grasp'	Your shocking grasp grazes a bear. [-8]	-	-
+1796689660	cmd	Luciano	14	40009	dungeon.are	fighting	88	0	fight	cast	'shocking grasp'	Your shocking grasp hits a bear. [-12]	-	-
+1796689663	got	Luciano	14	40009	dungeon.are	39837	a pale mana draught	potion	14	35728	autoloot	corpse of a bear
+1796689663	coin	Luciano	14	40009	dungeon.are	+1	loot	autoloot	corpse of a bear	344597
+1796689663	coin	Luciano	14	40009	dungeon.are	+26	loot	cast	corpse of a bear	344623
+1796689663	cmd	Luciano	14	40009	dungeon.are	fighting	88	1	fight	cast	'shocking grasp'	Your shocking grasp MANGLES a bear! [-55] // A bear is DEAD!! // You receive 121 experience points.	-	+
+1796689664	laid	-	0	0	-	1056	component	65	a dragon's scale	17102	highland.are	scatter
+1796689666	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (14/21 cleared), 102 min left. // The stair down is in A frozen stair going down, 6 rooms away: head south from here, then go DOWN. // This run: +1.1 levels (cap 5), 2523 experience, 0 que	-	+
+1796689666	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
