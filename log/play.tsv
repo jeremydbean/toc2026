@@ -36892,3 +36892,19 @@
 1796690701	cmd	Luciano	14	40054	dungeon.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
 1796690702	cmd	Luciano	14	40054	dungeon.are	standing	99	0	-	cast	'shocking grasp' foe	Your shocking grasp *** DEMOLISHES *** the vicious warg! [-59]	-	-
 1796690705	cmd	Luciano	14	40054	dungeon.are	fighting	99	0	fight	cast	'shocking grasp'	Your shocking grasp grazes the vicious warg. [-6]	-	-
+1796690707	coin	Luciano	14	40054	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	344879
+1796690707	cmd	Luciano	14	40054	dungeon.are	fighting	99	1	fight	cast	'shocking grasp'	Your shocking grasp *** DEMOLISHES *** the vicious warg! [-57] // The vicious warg is DEAD!! // You receive 134 experience points.	-	+
+1796690710	cmd	Luciano	14	40054	dungeon.are	standing	99	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (5/19 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 5), 3945 experience, 93 quest points.	-	+
+1796690711	cmd	Luciano	14	40055	dungeon.are	standing	99	0	-	east		The shore of a frozen lake //   Frozen footprints, far too large, lead off into the dark.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1796690711	cmd	Luciano	14	40055	dungeon.are	standing	99	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796690716	cmd	Luciano	14	40054	dungeon.are	standing	99	0	-	west		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1796690717	cmd	Luciano	14	40041	dungeon.are	standing	99	0	-	west		A chamber of frozen pillars //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1796690718	cmd	Luciano	14	40041	dungeon.are	standing	99	0	-	kill	foe	Your pierce scratches a bear. [-3] // A bear dodges your attack. // Your pierce scratches a bear. [-2]	-	-
+1796690721	cmd	Luciano	14	40041	dungeon.are	fighting	99	0	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** a bear! [-74]	-	-
+1796690724	cmd	Luciano	14	40041	dungeon.are	fighting	99	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796690724	coin	Luciano	14	40041	dungeon.are	+1	loot	autoloot	corpse of a bear	344880
+1796690724	coin	Luciano	14	40041	dungeon.are	+22	loot	(violence)	corpse of a bear	344902
+1796690727	cmd	Luciano	14	40041	dungeon.are	standing	99	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (6/19 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 5), 4045 experience, 93 quest points.	-	+
+1796690727	cmd	Luciano	14	40033	dungeon.are	standing	99	0	-	south		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1796690727	cmd	Luciano	14	40032	dungeon.are	standing	99	0	-	south		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
+1796690728	cmd	Luciano	14	40032	dungeon.are	standing	99	0	-	kill	foe	Your pierce scratches the bear. [-1] // Your pierce misses the bear. [-0] // Your pierce misses the bear. [-0]	-	-
