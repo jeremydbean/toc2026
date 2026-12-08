@@ -39763,3 +39763,15 @@
 1796752142	cmd	Ravagger	15	24323	chess.are	standing	100	0	-	west		The White Square //   You are standing on a highly polished white marble tile, which // extends about six feet in either direction.	-	+
 1796752144	cmd	Ravagger	15	24323	chess.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
 1796752145	cmd	Ravagger	15	24322	chess.are	standing	100	0	-	east		The Black Square //   You are standing on a highly polished black marble tile, which // extends about six feet in either direction.	-	+
+1796752146	cmd	Ravagger	15	24323	chess.are	standing	100	0	-	west		The White Square //   You are standing on a highly polished white marble tile, which // extends about six feet in either direction.	-	+
+1796752147	cmd	Ravagger	15	24324	chess.are	standing	100	0	-	south		The Black Square //   You are standing on a highly polished black marble tile, which // extends about six feet in either direction.	-	+
+1796752149	cmd	Ravagger	15	24339	chess.are	standing	100	0	-	south		The White Square //   You are standing on a highly polished white marble tile, which // extends about six feet in either direction.	-	+
+1796752151	cmd	Ravagger	15	24339	chess.are	standing	100	0	-	consider	qu	The White Queen is well below your level. // The White Queen has about half your hit points. // Blow for blow, you would need about 9 rounds to bring the White Queen down; it would need about 76 rounds for you.	-	+
+1796752155	cmd	Ravagger	15	24339	chess.are	standing	100	0	-	kill	qu	Your punch grazes the White Queen. // The White Queen dodges your attack.	-	-
+1796752160	cmd	Ravagger	15	24339	chess.are	fighting	96	0	fight	kick		Your kick hits the White Queen.	-	-
+1796752163	cmd	Ravagger	15	24339	chess.are	fighting	91	0	fight	trip		You trip the White Queen and the White Queen goes down! // Your trip scratches the White Queen.	-	-
+1796752168	cmd	Ravagger	15	24339	chess.are	fighting	82	0	fight	kick		Your kick scratches the White Queen.	-	-
+1796752170	laid	-	0	0	-	1066	herb	44	a sprig of aconite	16070	pirate.are	scatter
+1796752170	laid	-	0	0	-	1067	component	61	a mummy's wrapping	18209	gelidia.are	scatter
+1796752171	cmd	Ravagger	15	24339	chess.are	fighting	86	0	fight	trip		Your trip misses the White Queen.	-	-
+1796752175	cmd	Ravagger	15	24339	chess.are	fighting	86	0	fight	kick		Your kick scratches the White Queen.	-	-
