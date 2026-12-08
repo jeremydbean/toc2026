@@ -37614,3 +37614,11 @@
 1796696918	laid	-	0	0	-	1010	component	69	a basilisks tongue	8735	kerofk.are	scatter
 1796696919	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (4/17 cleared), 64 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1796696920	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
+1796696929	cmd	Luciano	16	40035	dungeon.are	sleeping	91	0	-	wake		You wake and stand up.	-	-
+1796696930	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	cast	identify	Your not skilled enough yet, best go practice some more.	-	-
+1796696931	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
+1796696934	cmd	Luciano	16	40035	dungeon.are	sleeping	91	0	-	set	skill self identify 100	Your identify skill is now 100.	-	-
+1796696937	cmd	Luciano	16	40035	dungeon.are	sleeping	91	0	-	wake		You wake and stand up.	-	-
+1796696937	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	cast	identify	What should the spell be cast upon?	-	-
+1796696939	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
+1796696940	cmd	Luciano	16	40035	dungeon.are	sleeping	91	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
