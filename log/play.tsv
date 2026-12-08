@@ -37861,3 +37861,56 @@
 1796697818	coin	Luciano	17	40065	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	779514
 1796697818	coin	Luciano	17	40065	dungeon.are	+32	loot	cast	corpse of the sea-horse	779546
 1796697818	cmd	Luciano	17	40065	dungeon.are	fighting	55	1	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the sea-horse! [-68] // The sea-horse is DEAD!! // You receive 110 experience points.	-	+
+1796697821	cmd	Luciano	17	40065	dungeon.are	standing	55	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1796697821	cmd	Luciano	17	40065	dungeon.are	standing	55	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (4/23 cleared), 49 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 5), 4520 experience, 95 quest points.	-	+
+1796697821	cmd	Luciano	17	40066	dungeon.are	standing	55	0	-	west		A barnacled stair landing //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
+1796697821	cmd	Luciano	17	40066	dungeon.are	standing	55	0	-	west		Alas, you cannot go that way.	-	-
+1796697822	cmd	Luciano	17	40066	dungeon.are	standing	55	0	-	kill	foe	Your pound misses the triton lieutenant. [-0] // Your pound grazes the triton lieutenant. [-8]	-	-
+1796697825	cmd	Luciano	17	40066	dungeon.are	fighting	55	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the triton lieutenant! [-61]	-	-
+1796697827	got	Luciano	17	40066	dungeon.are	39828	Moth-eaten armguards	armor	17	86768	autoloot	corpse of the triton lieutenant
+1796697827	got	Luciano	17	40066	dungeon.are	39837	a draught of second wind	potion	17	43384	autoloot	corpse of the triton lieutenant
+1796697827	coin	Luciano	17	40066	dungeon.are	+2	loot	autoloot	corpse of the triton lieutenant	779548
+1796697827	coin	Luciano	17	40066	dungeon.are	+26	loot	(violence)	corpse of the triton lieutenant	779574
+1796697828	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1796697828	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (5/23 cleared), 49 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 5), 4620 experience, 95 quest points.	-	+
+1796697828	area	Luciano	17	4511	dresden.are	dungeon.are	dresden.are	4313	donate
+1796697828	area	Luciano	17	40066	dungeon.are	dresden.are	dungeon.are	0	donate
+1796697828	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You donate a flawed gloomstone.	-	-
+1796697829	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1796697834	cmd	Luciano	17	40066	dungeon.are	sleeping	49	0	-	wake		You wake and stand up.	-	-
+1796697834	area	Luciano	17	4328	dresden.are	dungeon.are	dresden.are	6	donate
+1796697834	area	Luciano	17	40066	dungeon.are	dresden.are	dungeon.are	0	donate
+1796697834	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You donate a chipped emerald.	-	-
+1796697835	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697835	area	Luciano	17	4208	dresden.are	dungeon.are	dresden.are	1	donate
+1796697835	area	Luciano	17	40066	dungeon.are	dresden.are	dungeon.are	0	donate
+1796697835	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You donate a chipped amethyst.	-	-
+1796697835	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697835	area	Luciano	17	4639	dresden.are	dungeon.are	dresden.are	0	donate
+1796697835	area	Luciano	17	40066	dungeon.are	dresden.are	dungeon.are	0	donate
+1796697835	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You donate a flawed topaz.	-	-
+1796697836	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697836	area	Luciano	17	4460	dresden.are	dungeon.are	dresden.are	1	donate
+1796697836	area	Luciano	17	40066	dungeon.are	dresden.are	dungeon.are	0	donate
+1796697836	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You donate a flawed gloomstone.	-	-
+1796697836	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1796697836	cmd	Luciano	17	40066	dungeon.are	sleeping	49	0	-	wake		You wake and stand up.	-	-
+1796697837	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697837	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697837	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697837	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697838	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697838	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697838	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697838	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697839	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697839	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697839	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697839	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697840	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697840	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697840	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697840	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	wake		You are already standing.	-	-
+1796697841	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
+1796697841	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1796697841	cmd	Luciano	17	40066	dungeon.are	sleeping	49	0	-	inventory		You are carrying: //      a draught of second wind //      Moth-eaten armguards	-	+
