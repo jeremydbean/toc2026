@@ -36320,3 +36320,10 @@
 1796688125	cmd	Luciano	13	4355	dresden.are	standing	93	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // meditation         4     staves             2     dodge              5     	-	+
 1796688134	cmd	Luciano	13	4355	dresden.are	standing	93	22	-	set	char self train 20	You now have 20 Trains.	-	-
 1796688138	cmd	Luciano	13	4355	dresden.are	standing	93	0	-	gain	med	Diemos the librarian trains you in the art of meditation.	-	-
+1796688140	cmd	Luciano	13	4355	dresden.are	standing	93	0	-	gain	sta	Diemos the librarian trains you in the art of staves.	-	-
+1796688141	cmd	Luciano	13	4355	dresden.are	standing	93	0	-	gain	do	Diemos the librarian trains you in the art of dodge.	-	-
+1796688141	laid	-	0	0	-	957	herb	38	a foxglove flower	9508	newthalo.are	scatter
+1796688141	laid	-	0	0	-	958	herb	43	a sprig of hyssop	9559	newthalo.are	scatter
+1796688143	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	gain	second	Diemos the librarian trains you in the art of second attack.	-	-
+1796688144	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice		detect evil         60%  detect hidden        1%  detect invis        60%   // detect magic         1%  detect poison        1%  know alignment       1%   // locate object        1%  detect good          1%  detect traps         1%  	-	+
+1796688149	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice	detect hud	You can't practice that.	-	-
