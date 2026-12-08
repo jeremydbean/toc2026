@@ -36541,3 +36541,16 @@
 1796688661	cmd	Luciano	13	40004	dungeon.are	standing	87	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (3/21 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 646 experience, 0 quest points.	-	+
 1796688662	cmd	Luciano	13	40005	dungeon.are	standing	87	0	-	east		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
 1796688662	cmd	Luciano	13	40006	dungeon.are	standing	87	0	-	east		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1796688663	cmd	Luciano	13	40007	dungeon.are	standing	87	0	-	east		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796688663	cmd	Luciano	13	40007	dungeon.are	standing	87	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Superior band	-	+
+1796688664	cmd	Luciano	13	40007	dungeon.are	standing	87	0	-	cast	'shocking grasp' foe	Your shocking grasp hits an undead giant. [-9]	-	-
+1796688667	skill	Luciano	13	40007	dungeon.are	shocking grasp	80	81	success	cast
+1796688667	cmd	Luciano	13	40007	dungeon.are	fighting	87	0	fight	cast	'shocking grasp'	Your shocking grasp hits an undead giant. [-11] // You have become better at shocking grasp!	-	-
+1796688670	cmd	Luciano	13	40007	dungeon.are	fighting	87	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796688672	cmd	Luciano	13	40007	dungeon.are	fighting	84	0	fight	cast	'shocking grasp'	Your shocking grasp grazes an undead giant. [-8]	-	-
+1796688675	got	Luciano	13	40007	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of an undead giant
+1796688675	coin	Luciano	13	40007	dungeon.are	+1	loot	autoloot	corpse of an undead giant	344367
+1796688675	coin	Luciano	13	40007	dungeon.are	+22	loot	cast	corpse of an undead giant	344389
+1796688675	cmd	Luciano	13	40007	dungeon.are	fighting	84	1	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES an undead giant! [-49] // An undead giant is DEAD!! // You receive 202 experience points (101 of them rested).	-	+
+1796688678	cmd	Luciano	13	40007	dungeon.are	standing	84	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (4/21 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 5), 848 experience, 0 quest points.	-	+
+1796688678	cmd	Luciano	13	40007	dungeon.are	standing	84	0	-	sleep		You go to sleep.	-	-
