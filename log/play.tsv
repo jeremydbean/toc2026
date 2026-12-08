@@ -36849,3 +36849,16 @@
 1796690003	cmd	Luciano	14	40030	dungeon.are	standing	86	0	-	west		The foot of the ice stair //   Old furs lie frozen stiff in a corner, their owner long gone.  Frost // feathers every surface in delicate white ferns.  The ice stair you came	-	+
 1796690004	cmd	Luciano	14	40031	dungeon.are	standing	86	0	-	west		A drift-choked corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
 1796690006	cmd	Luciano	14	40031	dungeon.are	standing	86	0	-	cast	'shocking grasp' foe	Your shocking grasp injures an ice viper. [-14]	-	-
+1796690008	cmd	Luciano	14	40031	dungeon.are	fighting	86	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796690011	cmd	Luciano	14	40031	dungeon.are	fighting	86	0	fight	cast	'shocking grasp'	Your shocking grasp mauls an ice viper. [-21]	-	-
+1796690014	census	-	0	0	-	herbs=80/150 components=30/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=21 mobs_fought=20 secs=900
+1796690014	cmd	Luciano	14	40031	dungeon.are	fighting	83	0	fight	cast	'shocking grasp'	Your shocking grasp injures an ice viper. [-15]	-	-
+1796690017	cmd	Luciano	14	40031	dungeon.are	fighting	82	0	fight	cast	'shocking grasp'	Your shocking grasp mauls an ice viper. [-22]	-	-
+1796690019	cmd	Luciano	14	40031	dungeon.are	fighting	79	0	fight	cast	'shocking grasp'	Your shocking grasp scratches an ice viper. [-2]	-	-
+1796690022	got	Luciano	14	40031	dungeon.are	39832	a Sound armband	armor	14	71456	autoloot	corpse of an ice viper
+1796690022	got	Luciano	14	40031	dungeon.are	39837	a pale mana draught	potion	14	35728	autoloot	corpse of an ice viper
+1796690022	coin	Luciano	14	40031	dungeon.are	+1	loot	autoloot	corpse of an ice viper	344849
+1796690022	coin	Luciano	14	40031	dungeon.are	+28	loot	cast	corpse of an ice viper	344877
+1796690022	cmd	Luciano	14	40031	dungeon.are	fighting	79	2	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS an ice viper! [-42] // An ice viper is DEAD!! // You receive 157 experience points.	-	+
+1796690025	cmd	Luciano	14	40031	dungeon.are	standing	79	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (3/19 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 5), 3699 experience, 93 quest points.	-	+
+1796690026	cmd	Luciano	14	40031	dungeon.are	standing	79	0	-	sleep		You go to sleep.	-	-
