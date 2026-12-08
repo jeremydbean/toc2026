@@ -37496,3 +37496,35 @@
 1796696431	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
 1796696434	cmd	Luciano	16	40009	dungeon.are	sleeping	76	0	-	inventory		You are carrying: // ( 3) a scroll of plain sight // ( 2) a mana draught	-	+
 1796696436	laid	-	0	0	-	971	component	62	a nightmare's hoof clipping	2444	dresden.are	scatter
+1796696444	cmd	Luciano	16	40009	dungeon.are	sleeping	89	0	-	wake		You wake and stand up.	-	-
+1796696444	cmd	Luciano	16	40009	dungeon.are	standing	89	0	-	stash	gau	Syntax: stash                     -- what is in it //         stash put <item>          -- from anywhere in the world //         stash get <item>|all     -- at the altar only	-	+
+1796696445	cmd	Luciano	16	40009	dungeon.are	standing	89	0	-	wake		You are already standing.	-	-
+1796696445	cmd	Luciano	16	40009	dungeon.are	standing	89	0	-	stash	gau	Syntax: stash                     -- what is in it //         stash put <item>          -- from anywhere in the world //         stash get <item>|all     -- at the altar only	-	+
+1796696445	cmd	Luciano	16	40009	dungeon.are	standing	89	0	-	wake		You are already standing.	-	-
+1796696445	cmd	Luciano	16	40009	dungeon.are	standing	89	0	-	stash	gau	Syntax: stash                     -- what is in it //         stash put <item>          -- from anywhere in the world //         stash get <item>|all     -- at the altar only	-	+
+1796696446	cmd	Luciano	16	40009	dungeon.are	standing	89	0	-	wake		You are already standing.	-	-
+1796696446	cmd	Luciano	16	40009	dungeon.are	standing	89	0	-	stash	gau	Syntax: stash                     -- what is in it //         stash put <item>          -- from anywhere in the world //         stash get <item>|all     -- at the altar only	-	+
+1796696446	cmd	Luciano	16	40008	dungeon.are	standing	89	0	-	west		A temple hall knee-deep in water //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
+1796696448	cmd	Luciano	16	40007	dungeon.are	standing	89	0	-	west		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.	-	+
+1796696449	cmd	Luciano	16	40006	dungeon.are	standing	89	0	-	south		A dripping grotto //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1796696451	cmd	Luciano	16	40006	dungeon.are	standing	89	0	-	wake		You are already standing.	-	-
+1796696451	cmd	Luciano	16	40006	dungeon.are	standing	89	6	-	stash	put gau	You put gauntlets of the Sage away for safe keeping.	-	-
+1796696451	cmd	Luciano	16	40003	dungeon.are	standing	89	0	-	south		A half-sunken colonnade //   The air is damp and heavy, and every sound echoes.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796696451	cmd	Luciano	16	40003	dungeon.are	standing	89	0	-	wake		You are already standing.	-	-
+1796696452	cmd	Luciano	16	40003	dungeon.are	standing	89	5	-	stash	put gau	You put Lucky gauntlets of the Sage away for safe keeping.	-	-
+1796696452	cmd	Luciano	16	40003	dungeon.are	standing	89	0	-	wake		You are already standing.	-	-
+1796696452	cmd	Luciano	16	40003	dungeon.are	standing	89	6	-	stash	put gau	You put Grim gauntlets of the Oak away for safe keeping.	-	-
+1796696452	cmd	Luciano	16	40004	dungeon.are	standing	89	0	-	south		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.  The water here hides sudden drops and sharp	-	+
+1796696453	cmd	Luciano	16	40004	dungeon.are	standing	88	0	-	wake		You are already standing.	-	-
+1796696453	cmd	Luciano	16	40004	dungeon.are	standing	88	0	-	stash	put gau	You are not carrying that.	-	-
+1796696454	cmd	Luciano	16	40004	dungeon.are	standing	88	0	-	kill	foe	Your pound hits the winged serpent. [-12] // Your pound wounds the winged serpent. [-19] // Your pound scratches the winged serpent. [-4]	-	-
+1796696456	cmd	Luciano	16	40004	dungeon.are	fighting	87	0	fight	inventory		You are carrying: // ( 3) a scroll of plain sight // ( 2) a mana draught	-	+
+1796696457	got	Luciano	16	40004	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	cast	-
+1796696457	got	Luciano	16	40004	dungeon.are	39940	a chipped sapphire	treasure	1	1	cast	-
+1796696457	got	Luciano	16	40004	dungeon.are	39940	a chipped sapphire	treasure	1	1	cast	-
+1796696457	coin	Luciano	16	40004	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	779198
+1796696457	coin	Luciano	16	40004	dungeon.are	+22	loot	cast	corpse of the winged serpent	779220
+1796696457	cmd	Luciano	16	40004	dungeon.are	fighting	87	1	fight	cast	'colour spray'	Your colour spray *** DEVASTATES *** the winged serpent! [-62] // The winged serpent is DEAD!! // You receive 100 experience points.	-	+
+1796696460	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (17/18 cleared), 72 min left. // The stair down is in A stair going down, 10 rooms away: head north from here, then go DOWN. // This run: +1.1 levels (cap 5), 2332 experience, 95 quest points.	-	+
+1796696460	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1796696460	refused	Luciano	16	40004	dungeon.are	sleeping	87	0	-	stash	cape	In your dreams, or what?	refusal:position	-
