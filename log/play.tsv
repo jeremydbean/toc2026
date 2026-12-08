@@ -37961,3 +37961,9 @@
 1796698033	cmd	Luciano	17	40069	dungeon.are	sleeping	100	0	-	help	ident	IDENTIFY // Syntax: cast identify <object> //         identify <item>           (at Mirabel Ashgrove, for a fee)	-	+
 1796698060	cmd	Luciano	17	40069	dungeon.are	sleeping	100	0	-	help	lore	LORE // Syntax: lore <object> // Researches something you carry: type, weight, worth, armour or weapon	-	+
 1796698063	laid	-	0	0	-	1083	component	66	a strand of hair	4646	dresden.are	scatter
+1796698097	cmd	Luciano	17	40069	dungeon.are	sleeping	100	0	-	who		[17 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796698100	cmd	Luciano	17	40069	dungeon.are	sleeping	100	0	-	inventory		You are carrying: //      a healing draught //      Rusted vambraces	-	+
+1796698104	refused	Luciano	17	40069	dungeon.are	sleeping	100	0	-	compare	rust	In your dreams, or what?	refusal:position	-
+1796698108	cmd	Luciano	17	40069	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796698109	cmd	Luciano	17	40069	dungeon.are	standing	100	0	-	compare	rust	A) Rusted vambraces -- Junk, item level 17 // B) Fine sleeves -- Common, item level 9 (worn) //                        A            B	-	+
+1796698110	cmd	Luciano	17	40069	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
