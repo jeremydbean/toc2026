@@ -36471,3 +36471,8 @@
 1796688496	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	gain	spell	The magician trains you in the art of spellguard	-	-
 1796688497	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 15 practices (GAIN CONVERT: 10 practices for one s	-	+
 1796688498	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	practice		magic missile       80%  chill touch         81%  detect invis        60%   // refresh             40%  armor               70%  fly                 32%   // faerie fire         40%  giant strength      80%  burning hands       93%  	-	+
+1796688502	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 107 learned, 3 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  - heroism (2 trains):	-	+
+1796688508	cmd	Luciano	13	4652	dresden.are	standing	100	1	-	goto	freddy	Chamber of Training. //   As you enter this room, your attention is immediately drawn to a figure in // the center of the room.  He appears to be ageless, and yet ancient at the	-	+
+1796688509	cmd	Luciano	13	4652	dresden.are	standing	100	0	-	gain		Freddy Krugar tells you 'I teach heroes only.  Come back at level 51.'	-	-
+1796688544	area	Luciano	13	39800	dungeon.are	dresden.are	dungeon.are	69	goto
+1796688544	cmd	Luciano	13	39800	dungeon.are	standing	100	1	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
