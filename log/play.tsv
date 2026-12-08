@@ -37974,3 +37974,25 @@
 1796698289	laid	-	0	0	-	1089	component	69	a basilisks tongue	15067	campus.are	scatter
 1796698291	cmd	Luciano	17	40069	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796698292	cmd	Luciano	17	40069	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796698297	cmd	Luciano	17	40069	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796698300	cmd	Luciano	17	40070	dungeon.are	standing	100	0	-	south		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796698301	cmd	Luciano	17	40070	dungeon.are	standing	100	0	-	kill	foe	Your pound misses the triton captain. [-0] // Your pound hits the triton captain. [-12]	-	-
+1796698304	got	Luciano	17	40070	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the triton captain
+1796698304	coin	Luciano	17	40070	dungeon.are	+2	loot	autoloot	corpse of the triton captain	779662
+1796698304	coin	Luciano	17	40070	dungeon.are	+26	loot	cast	corpse of the triton captain	779688
+1796698304	cmd	Luciano	17	40070	dungeon.are	fighting	94	1	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the triton captain! [-86] // The triton captain is DEAD!! // You receive 100 experience points.	-	+
+1796698307	cmd	Luciano	17	40070	dungeon.are	standing	94	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (9/23 cleared), 41 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5020 experience, 95 quest points.	-	+
+1796698307	cmd	Luciano	17	40072	dungeon.are	standing	94	0	-	west		A narrow water tunnel //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1796698307	cmd	Luciano	17	40072	dungeon.are	standing	94	0	-	west		The winged serpent lunges into your path before you can get away! // The winged serpent's bite injures you. [-15]	-	-
+1796698308	cmd	Luciano	17	40072	dungeon.are	fighting	80	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the winged serpent! [-75]	-	-
+1796698311	cmd	Luciano	17	40072	dungeon.are	fighting	73	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the winged serpent! [-84]	-	-
+1796698314	coin	Luciano	17	40072	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	779690
+1796698314	coin	Luciano	17	40072	dungeon.are	+34	loot	cast	corpse of the winged serpent	779724
+1796698314	cmd	Luciano	17	40072	dungeon.are	fighting	67	1	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the winged serpent! [-85] // The winged serpent is DEAD!! // You receive 128 experience points.	-	+
+1796698317	cmd	Luciano	17	40072	dungeon.are	standing	67	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (10/23 cleared), 41 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5148 experience, 95 quest points.	-	+
+1796698318	cmd	Luciano	17	40073	dungeon.are	standing	67	0	-	west		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796698318	cmd	Luciano	17	40074	dungeon.are	standing	67	0	-	west		A flooded passage //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.	-	+
+1796698319	cmd	Luciano	17	40074	dungeon.are	standing	67	0	-	cast	'lightning bolt' foe	Your lightning bolt scratches the triton soldier. [-3]	-	-
+1796698322	cmd	Luciano	17	40074	dungeon.are	fighting	60	0	fight	cast	'lightning bolt'	Your lightning bolt MANGLES the triton soldier! [-55]	-	-
+1796698324	cmd	Luciano	17	40075	dungeon.are	fighting	51	0	fight	flee		A drowned chapel //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
+1796698325	cmd	Luciano	17	40075	dungeon.are	standing	51	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (10/23 cleared), 41 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5148 experience, 95 quest points.	-	+
