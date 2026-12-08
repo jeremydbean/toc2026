@@ -530,6 +530,11 @@ its level takes still stays within its quality.  Sockets drop empty.
     orange.  With colour off a tag goes before it, as [Rare]; with
     SCREENREADER on the word follows it, as (rare).  Common pieces
     carry no tag.
+  - Rare, epic and legendary pieces drop with one hidden power (small on
+    rare, medium on epic, large on legendary, suited to the piece's class)
+    that does nothing until identified.  Cast IDENTIFY, read a scroll of
+    identify, or pay Mirabel Ashgrove (IDENTIFY <item>) to awaken it;
+    COMPARE marks unidentified pieces (+1 hidden).
   - Dungeon pieces take no enchantment.
   - Outgrown pieces go to Mirabel Ashgrove: SALVAGE turns them into coin,
     and rare and finer into gems too.  ADD SOCKET cuts one more socket
@@ -588,6 +593,7 @@ Syntax: socket <item>              what is set in a piece's sockets
         salvage all <quality>      every piece carried of that quality
                                    or lower, up to rare
         add socket <item>          one more socket, for a fee
+        identify <item>            awaken a piece's hidden power, for a fee
         list, buy <gem>            chipped and flawed stones
 
 Mirabel Ashgrove, jewel-wright, works at her bench in the Dungeon
@@ -611,6 +617,8 @@ Warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
     A stone that would carry the piece past its share is still refused.
     A warden's socket token, if you carry one, pays instead of the coin
     (HELP MARKS).
+  - IDENTIFY <item>: three kills' worth of coin at the piece's level
+    awakens the hidden power on a rare, epic or legendary dungeon piece.
   - REFORGE rolls one stat line of a piece again, for Dungeon Marks and
     coin (HELP REFORGE).
   - Her tray (LIST, BUY) holds chipped and flawed stones of every type.

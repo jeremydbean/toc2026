@@ -804,3 +804,44 @@ Unwarded the boss still beats a player with little gear, which is what the
 ward and Hermie are for. Constants, not tuning rows: `role.hp` and
 `role.dmg` are shared with Hard, and a new field in a main row would break
 an older `tuning.live.dat`.
+
+## 16. Hidden affixes on rare, epic and legendary loot (Dec 7, 2026)
+
+Rare, epic and legendary dungeon pieces now roll one extra hidden affix
+when created (`dl_add_hidden` in `src/dungeon_loot.c`), giving `identify`
+a real purpose alongside `COMPARE`.
+
+- **Roll & scaling (`src/dungeon_loot.h`):** one apply chosen from a
+  class-suited weighted pool for the piece's aimed class (`dloot_aim_class`):
+  stats (`STR`/`DEX`/`INT`/`WIS`/`CON`), `HITROLL`, `DAMROLL`, `HIT`, `MANA`,
+  `SAVING_SPELL`, or `AC`, scaled with `dl_standard` and `dl_scaled` by item
+  level and quality factor:
+  - Rare: `DLOOT_HIDDEN_PCT_RARE` = `0.45` (small)
+  - Epic: `DLOOT_HIDDEN_PCT_EPIC` = `0.70` (medium)
+  - Legendary: `DLOOT_HIDDEN_PCT_LEGENDARY` = `1.00` (large)
+- **Storage (no player-file format change):** uses the existing `gsn_socket`
+  object affect (`AffD 'socket'`) with `level = DLOOT_HIDDEN_LEVEL_BASE + apply`
+  (`300 + apply`), `location = APPLY_NONE`, `modifier = real_modifier`,
+  `duration = -1`, `bitvector = 0`. Because `location == APPLY_NONE` and
+  `level >= 300`, it survives save/load, quit, rent and death while adding
+  nothing to character stats, `COMPARE`, `dloot_score`, or `dloot_socket_fits`,
+  and is never counted as a socket or reforged while hidden. Existing player
+  items are untouched.
+- **Revealing (`dloot_reveal_hidden`):** converts the affect in place to a
+  normal `type = -1` live affect (calling `affect_modify` immediately if the
+  piece is worn) and prints `"Identifying it awakens a hidden power: +N <stat>."`
+  Triggered by:
+  1. `cast identify <item>` (`spell_identify` in `src/magic.c`; works on
+     carried or worn items);
+  2. reading a scroll of identify (`do_recite`, including the dungeon's
+     `"scroll of plain sight"`);
+  3. Mirabel Ashgrove's `IDENTIFY <item>` command (`do_identify` in
+     `src/jeweler.c`), for `DLOOT_IDENTIFY_FEE_KILLS` = `3` kills' worth of
+     coin at the piece's level (`dloot_identify_fee`).
+- **LORE (`do_lore` in `src/magic2.c`):** never reveals the hidden affix,
+  instead printing `"You sense something more lies hidden in it."`
+- **Display & GMCP:** `LOOK` / `dloot_card` prints `"A hidden power waits to
+  be identified."` while hidden; `COMPARE` and pickup upgrade lines rate the
+  piece without the hidden affix and append `(+1 hidden)`; `Char.Items`
+  (`src/dungeon_gmcp.c`) adds `"hidden":true/false` in `"dungeon"`; Mudlet
+  package `1.5.26` (`tocMudlet.itemNote`) appends `"hidden"` in the Items pane.

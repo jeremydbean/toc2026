@@ -915,13 +915,19 @@ See also: DISPEL EVIL, DIVINE INTERVENTION, BENEDICTIONS
 
 0 IDENTIFY~
 Syntax: cast identify <object>
+        identify <item>           (at Mirabel Ashgrove, for a fee)
 
 Tells you exactly what an object is and does.
 
-Minimum level depends on your primary class and is:
+Rare, epic and legendary dungeon pieces carry one hidden power that does
+nothing until you identify them.  Casting IDENTIFY, reading a scroll of
+identify, or paying Mirabel Ashgrove (IDENTIFY <item>, HELP JEWELER)
+awakens that power permanently.  LORE senses it without awakening it.
+
+Minimum level for the spell depends on your primary class and is:
 Mage:15  Cleric:16  Thief:18  Warrior:20  Monk:N/A  Necromancer:N/A
 
-See also: LORE, DETECT MAGIC, DETECTION
+See also: LORE, DETECT MAGIC, DETECTION, LOOT QUALITY, JEWELER
 ~
 
 0 INFRAVISION~

@@ -1039,6 +1039,8 @@ staves.  Every number is an estimate, half to double the truth.
   - Costs gold: twenty times the object's level, less twice your skill
     and half your level, possibly to zero for simple items.
   - An object that cannot be identified says only that it is magical.
+  - On a dungeon piece with a hidden power, LORE tells you something more
+    lies hidden in it without awakening it (use IDENTIFY to awaken it).
 
 Minimum level by class (GAINLIST shows who sells it):
 Mage:5  Cleric:6  Thief:12  Warrior:20  Monk:25  Necromancer:N/A

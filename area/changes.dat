@@ -5,6 +5,15 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261207hiddenaffix 2026-12-07
+Rare, epic and legendary dungeon pieces now drop with one hidden power
+suited to the piece's class (small on rare, medium on epic, large on
+legendary).  It does nothing until you awaken it by casting IDENTIFY,
+reciting a scroll of identify, or paying Mirabel Ashgrove (IDENTIFY
+<item>).  LORE senses it without awakening it, LOOK notes it, COMPARE
+tags unidentified pieces (+1 hidden), and Mudlet package 1.5.26 marks
+them (hidden) in the Items pane.
+
 @ 20261207dungeonstrip 2026-12-07
 Mudlet package 1.5.25: in a dungeon, the strip over the map shows the
 floor, foes cleared, minutes left and when the stair opens, so you need

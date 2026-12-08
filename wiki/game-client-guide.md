@@ -100,10 +100,11 @@ From 1.5.22 the same `Dungeon 1` also adds a `dungeon` field to each dungeon
 item in `Char.Items` (any other client's list is unchanged): a piece's
 `quality` (`junk` to `legendary`) and `rank` (0-5), `bound`, `binds` (an epic
 or legendary not yet taken), its `sockets` field (the stones set, filled
-first, `""` for one standing empty) and `power` (a legendary's); a stone's
-`gem`, `type`, `grade` and `level`. The package's Items pane draws each in its
-quality's colour, with what is set in it, bound and power after it. Source:
-`src/dungeon_gmcp.c`.
+first, `""` for one standing empty), `hidden` (from 1.5.26: `true` while an
+unidentified hidden affix waits to be awakened, `false` otherwise) and `power`
+(a legendary's); a stone's `gem`, `type`, `grade` and `level`. The package's
+Items pane draws each in its quality's colour, with what is set in it, bound,
+hidden and power after it. Source: `src/dungeon_gmcp.c`.
 
 ### Screen Readers And Notes
 
