@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.24"
+tocMudlet.version = "1.5.25"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -715,6 +715,22 @@ function tocMudlet.walkCommand(argument)
     return
   end
 
+  -- Your corpse in a dungeon (1.5.25), marked red on the floor's map.
+  if argument == "corpse" then
+    local c = tocMudlet.corpse
+    if not c then
+      cecho("\n<gold>[walk]<reset> No corpse of yours in a dungeon that the map knows of.\n")
+    elseif not roomExistsSafe(c.room) then
+      cecho("\n<gold>[walk]<reset> Your corpse's floor is not on the map: " ..
+        "<white>dungeon return<reset> first.\n")
+    else
+      cecho(string.format("\n<gold>[walk]<reset> Walking to your corpse: %s.\n",
+        tostring(c.name or ("room " .. c.room))))
+      if gotoRoom then pcall(gotoRoom, c.room) end
+    end
+    return
+  end
+
   -- A name rather than a number: look it up in the published routes.
   if argument and argument ~= "" and tonumber(argument) == nil then
     if tocMudlet.routes == nil then
@@ -814,6 +830,7 @@ function tocMudlet.onRoomInfo()
   tocMudlet.showExits(info.exits, info.doors)
   pcall(tocMudlet.showFloor, roomId)
   if moved then tocMudlet.onWalkArrival(roomId) end
+  if moved then pcall(tocMudlet.corpseArrival, roomId) end
   if tocMudlet.ui.location then
     tocMudlet.ui.location:echo(string.format(
       [[<span style="color:%s"><b>%s</b></span>  <span style="color:%s">%s · #%d</span>]],
@@ -2176,6 +2193,13 @@ function tocMudlet.install()
   register("gmcp.Dungeon.Map", function() tocMudlet.onDungeonMap() end)
   register("gmcp.Dungeon.Room", function() tocMudlet.onDungeonRoom() end)
   register("gmcp.Dungeon.End", function() tocMudlet.onDungeonEnd() end)
+  register("gmcp.Dungeon.Status", function() tocMudlet.onDungeonStatus() end)
+  -- A death in a dungeon: where the corpse lies (1.5.25).
+  if tempRegexTrigger then
+    tocMudlet.triggers = tocMudlet.triggers or {}
+    table.insert(tocMudlet.triggers, tempRegexTrigger("^You have been KILLED!",
+      function() pcall(tocMudlet.onDeath) end))
+  end
   register("sysMapDownloadEvent", function() tocMudlet.onMapReplaced() end)
   register("sysConnectionEvent", function()
     -- A dungeon floor left drawn by a dropped link: the game sends the
@@ -2406,6 +2430,7 @@ local function dungeonMessage(msg, whole)
     end
   end
   linkDungeon(state)
+  pcall(tocMudlet.markCorpse)
   local here = tonumber(msg.here)
   if here and roomExistsSafe(here) and centerview then pcall(centerview, here) end
   if updateMap then pcall(updateMap) end
@@ -2427,6 +2452,79 @@ function tocMudlet.onDungeonEnd()
   deleteDungeonArea(msg.area)
   if tocMudlet.dungeon and tocMudlet.dungeon.area == msg.area then tocMudlet.dungeon = nil end
   if updateMap then pcall(updateMap) end
+end
+
+-- Dungeon.Status (1.5.25): the floor's progress as DUNGEON's first line
+-- says it -- floor, foes cleared, minutes left, the stair -- sent by the
+-- game whenever it changes. Shown on the strip over the map while you
+-- stand in a dungeon (Dec 7, 2026: a player typed DUNGEON after nearly
+-- every kill to see what was left).
+tocMudlet.dungeonStatus = nil
+
+function tocMudlet.dungeonFloorText()
+  local s = tocMudlet.dungeonStatus
+  if type(s) ~= "table" or number(s.run) <= 0 then return nil end
+  local bits = {
+    string.format("Floor %d/%d", number(s.floor), number(s.floors)),
+    string.format("%d/%d cleared", number(s.cleared), number(s.total)),
+    string.format("%d min left", number(s.left)),
+  }
+  if s.complete == true then
+    bits[#bits + 1] = "boss slain: dungeon leave"
+  elseif s.stairs == true then
+    bits[#bits + 1] = "stair open"
+  end
+  if s.inside == false then bits[#bits + 1] = "dungeon return" end
+  return table.concat(bits, " · ")
+end
+
+function tocMudlet.onDungeonStatus()
+  local s = gmcp and gmcp.Dungeon and gmcp.Dungeon.Status
+  if type(s) ~= "table" then return end
+  tocMudlet.dungeonStatus = s
+  -- Out of the run: a corpse there is gone with it.
+  if number(s.run) <= 0 then pcall(tocMudlet.clearCorpse) end
+  if tocMudlet.lastRoom then pcall(tocMudlet.showFloor, tocMudlet.lastRoom) end
+end
+
+-- Your corpse after a death in a dungeon (1.5.25; Dec 6, 2026, a player
+-- went looking for theirs twice): its room is marked red on the floor's map
+-- once DUNGEON RETURN brings the floor back, and WALK CORPSE goes there.
+tocMudlet.corpse = nil
+
+function tocMudlet.markCorpse()
+  local c, d = tocMudlet.corpse, tocMudlet.dungeon
+  if not c or not d or d.run ~= c.run or d.floor ~= c.floor then return end
+  if highlightRoom and roomExistsSafe(c.room) then
+    pcall(highlightRoom, c.room, 255, 80, 80, 255, 80, 80, 1, 255, 255)
+  end
+end
+
+function tocMudlet.clearCorpse()
+  local c = tocMudlet.corpse
+  tocMudlet.corpse = nil
+  if c and unHighlightRoom and roomExistsSafe(c.room) then pcall(unHighlightRoom, c.room) end
+end
+
+function tocMudlet.onDeath()
+  local here, d = tocMudlet.lastRoom, tocMudlet.dungeon
+  if not tocMudlet.isDungeonRoom(here) or not d then return end
+  local info = gmcp and gmcp.Room and gmcp.Room.Info
+  local name = type(info) == "table" and tonumber(info.num) == here and info.name or nil
+  tocMudlet.corpse = { room = here, run = d.run, floor = d.floor, name = name }
+  cecho(string.format("\n<cyan>[dungeon]<reset> Your corpse lies in %s, floor %d. " ..
+    "<white>dungeon return<reset> takes you back, then <white>walk corpse<reset>.\n",
+    tostring(name or ("room " .. here)), number(d.floor)))
+end
+
+-- Called on each arrival: standing on the corpse ends the errand.
+function tocMudlet.corpseArrival(roomId)
+  local c = tocMudlet.corpse
+  if not c or c.room ~= roomId or not tocMudlet.isDungeonRoom(roomId) then return end
+  local d = tocMudlet.dungeon
+  if not d or d.run ~= c.run or d.floor ~= c.floor then return end
+  cecho("\n<cyan>[dungeon]<reset> Your corpse is here: <white>get all corpse<reset>.\n")
+  tocMudlet.clearCorpse()
 end
 
 -- The fog (owner, 2026-11-12): the map shows only the rooms this
@@ -3099,6 +3197,12 @@ end
 function tocMudlet.showFloor(roomId)
   local label = tocMudlet.ui and tocMudlet.ui.floor
   if not label or not roomId then return end
+  local inDungeon = tocMudlet.isDungeonRoom and tocMudlet.isDungeonRoom(roomId)
+  local dungeonText = inDungeon and tocMudlet.dungeonFloorText()
+  if dungeonText then
+    label:echo(string.format([[<span style="color:%s">%s</span>]], P.text, html(dungeonText)))
+    return
+  end
   local place = mapPlace(roomId)
   local shown = tocMudlet.readLevels()
   label:echo(string.format(
@@ -3266,6 +3370,10 @@ function tocMudlet.teardown()
     if killAnonymousEventHandler then pcall(killAnonymousEventHandler, handler) end
   end
   tocMudlet.handlers = {}
+  for _, id in ipairs(tocMudlet.triggers or {}) do
+    if killTrigger then pcall(killTrigger, id) end
+  end
+  tocMudlet.triggers = {}
   tocMudlet.teardownUI()
 end
 

@@ -9672,3 +9672,9 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - Certificates are Caddy's, copied by `toc-tls-cert-sync` (daily timer, fingerprint change only, rollback on failure); `toc-tls-check` (daily) reports health. Ubuntu's default nginx site is disabled (Caddy owns 80/443); `toc-tls-setup --rollback` undoes the nginx side.
 - Installing nginx on a host where Caddy holds port 80: block service start during `apt-get install` (temporary `/usr/sbin/policy-rc.d` that exits 101), or the package's postinst fails to start nginx and dpkg errors.
 - Firewall: iptables INPUT ACCEPT for TCP 9443 sits before the final REJECT (saved with `netfilter-persistent`), and the OCI security list allows TCP 9443.
+
+## Dungeon.Status and the Mudlet floor strip (Dec 7, 2026; package 1.5.25)
+- From the play logs: a new player typed `dungeon` after nearly every kill (about 130 times in an hour) to read "(a/b cleared)"; another hunted for their corpse twice.
+- `dungeon_gmcp_status` (`src/dungeon.c`), called each prompt from `comm.c` and on Core.Supports, sends GMCP `Dungeon.Status` only to clients with `Dungeon 1`, only when it changes (`d->gmcp_last_dungeon`, reset in `gmcp_reset_snapshots`). Format: `wiki/game-client-guide.md`.
+- Package: `tocMudlet.onDungeonStatus` puts the progress on the strip over the map (`showFloor`) in a dungeon room. A `^You have been KILLED!` temp trigger (killed in `teardown`) records the corpse room; `markCorpse` highlights it when that run's floor is drawn again; `walk corpse` walks there; arriving clears it. Spec: `tests/mudlet_dungeon_spec.lua`; live check in `tests/test_dungeon_mudlet_map.py`.
+- Not done: "Found for you: X." prints when a floor is made, while the piece is still on a foe or in a chest, so players type `wear` at once and get "You do not have that item." Rewording it needs the pattern in `tools/mudlet-autopilot/autopilot.lua` updated too.

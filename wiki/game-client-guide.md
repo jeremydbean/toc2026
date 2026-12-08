@@ -81,6 +81,14 @@ is `num`, `name`, `x`, `y`, `z`, `environment`, `kind` (`room`, `entry`,
 `exits` and `doors`. `Room.Info` for a dungeon room then carries `map` with the
 same area and square. Source: `src/dungeon_map.c`.
 
+`Dungeon.Status` (Dec 7, 2026; package 1.5.25), to the same clients, is what
+DUNGEON's first line says, as numbers, sent whenever it changes: in a run
+`run`, `floor`, `floors`, `level`, `cleared` and `total` (the floor's foes, as
+DUNGEON counts them), `left` (minutes), `stairs` (the stair is open),
+`complete` (the boss is slain) and `inside` (false while out of it, after a
+death); out of one `{"run":0,"cooldown":N}`, the minutes until DUNGEON START.
+Source: `dungeon_gmcp_status` in `src/dungeon.c`.
+
 One creature of each run's first floor carries a tattered dungeon map. While
 you hold it, every floor of that run is sent whole (`"whole": true` on
 `Dungeon.Map` and in `Room.Info`'s `map`: every room with its exits, the stair

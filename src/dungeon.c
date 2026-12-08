@@ -55,6 +55,7 @@
 #include "dungeon_sets.h"   /* item sets and theme mastery (the hook block at the end) */
 #include "dungeon_mastery.h"
 #include "db.h"
+#include "telnet_proto.h"  /* Dungeon.Status */
 
 /* Normal's ordinary creatures strike at most this times the world's
    typical blow at their level (dummy_typical_blow; Dec 6, 2026). */
@@ -7184,4 +7185,48 @@ const char *dungeon_mob_theme_key( const CHAR_DATA *mob )
 int dungeon_theme_count( void )
 {
     return dungeon_ntheme;
+}
+
+/*
+ * GMCP Dungeon.Status (Dec 7, 2026; a player typed DUNGEON after nearly
+ * every kill to see what was left): what DUNGEON's first line says, as
+ * numbers, sent only when it changes and only to a client whose
+ * Core.Supports names "Dungeon".
+ *
+ *   in a run:  {"run","floor","floors","level","cleared","total","left",
+ *               "stairs","complete","inside"}  ("left" in minutes)
+ *   out of one: {"run":0,"cooldown"}  (minutes until DUNGEON START)
+ */
+void dungeon_gmcp_status( DESCRIPTOR_DATA *d )
+{
+    CHAR_DATA *ch;
+    DUNGEON_RUN *run;
+    char json[sizeof(d->gmcp_last_dungeon)];
+
+    if ( d == NULL || !d->gmcp_enabled || !d->gmcp_dungeon || d->connected != CON_PLAYING
+    ||   ( ch = d->original ? d->original : d->character ) == NULL || IS_NPC(ch)
+    ||   ch->pcdata == NULL )
+        return;
+    if ( ( run = dungeon_run_of( ch, NULL ) ) != NULL )
+    {
+        DUNGEON_FLOOR *fl = &run->floor[run->current];
+        long left = (long) ( run->limit_at - current_time );
+
+        snprintf( json, sizeof(json), "{\"run\":%d,\"floor\":%d,\"floors\":%d,\"level\":%d,"
+                  "\"cleared\":%d,\"total\":%d,\"left\":%ld,\"stairs\":%s,\"complete\":%s,"
+                  "\"inside\":%s}", run->id, run->current + 1, run->floors, fl->level,
+                  fl->trash_dead + ( fl->mini_dead ? 1 : 0 ), fl->trash_total + 1,
+                  left > 0 ? ( left + 59 ) / 60 : 0L, fl->stairs_open ? "true" : "false",
+                  run->complete ? "true" : "false", dungeon_in_run( run, ch ) ? "true" : "false" );
+    }
+    else
+    {
+        int cool = dungeon_cooldown_left( ch );
+
+        snprintf( json, sizeof(json), "{\"run\":0,\"cooldown\":%d}", ( cool + 59 ) / 60 );
+    }
+    if ( strcmp( json, d->gmcp_last_dungeon ) == 0 )
+        return;
+    telnet_send_gmcp( d, "Dungeon.Status", json );
+    toc_strlcpy( d->gmcp_last_dungeon, json, sizeof(d->gmcp_last_dungeon) );
 }

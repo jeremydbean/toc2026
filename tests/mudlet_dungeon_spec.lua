@@ -322,6 +322,70 @@ check("and the world", rooms[1] ~= nil and rooms[39800] ~= nil)
 
 check("nothing was printed by the maps", #printed == 0, table.concat(printed))
 
+-- Dungeon.Status (1.5.25): the floor's progress on the strip over the map.
+local floorText = ""
+tocMudlet.ui.floor = { echo = function(_, text) floorText = text end }
+gmcp.Room = { Info = { num = 40401, name = "A bone-strewn hall", area = "The Dungeons",
+  environment = "inside", exits = { w = 40400 }, doors = {},
+  map = { area = "Dungeon 9-1", x = 1, y = 0, z = 0 } } }
+local function floor9()
+  gmcp.Dungeon = { Map = { run = 9, floor = 1, floors = 4, name = "The Sunken Crypt",
+    area = "Dungeon 9-1", here = 40401, rooms = {
+      { num = 40400, name = "A cold landing", x = 0, y = 0, z = 0, kind = "entry",
+        visited = true, exits = { e = 40401 }, doors = {} },
+      { num = 40401, name = "A bone-strewn hall", x = 1, y = 0, z = 0, kind = "room",
+        visited = true, exits = { w = 40400 }, doors = {} } } } }
+  tocMudlet.onDungeonMap()
+end
+floor9()
+tocMudlet.onRoomInfo()
+gmcp.Dungeon = { Status = { run = 9, floor = 1, floors = 4, level = 12, cleared = 3, total = 11,
+  left = 38, stairs = false, complete = false, inside = true } }
+tocMudlet.onDungeonStatus()
+check("the strip shows the floor's progress", floorText:find("Floor 1/4", 1, true)
+  and floorText:find("3/11 cleared", 1, true) and floorText:find("38 min left", 1, true), floorText)
+gmcp.Dungeon.Status.stairs = true
+tocMudlet.onDungeonStatus()
+check("and the stair once open", floorText:find("stair open", 1, true), floorText)
+
+-- A death there: the corpse's room, marked once the floor is back.
+local lit, walkedTo = {}, nil
+function highlightRoom(id) lit[id] = true end
+function unHighlightRoom(id) lit[id] = nil end
+function gotoRoom(id) walkedTo = id end
+printed = {}
+tocMudlet.onDeath()
+check("a death says where the corpse lies", table.concat(printed):find("walk corpse", 1, true),
+  table.concat(printed))
+gmcp.Dungeon = { End = { run = 9, floor = 1, area = "Dungeon 9-1", reason = "left" } }
+tocMudlet.onDungeonEnd()
+printed = {}
+tocMudlet.walkCommand("corpse")
+check("walk corpse off the floor says to return", table.concat(printed):find("dungeon return", 1,
+  true) and walkedTo == nil, table.concat(printed))
+floor9()
+check("back on the floor the corpse's room is marked", lit[40401] == true)
+tocMudlet.walkCommand("corpse")
+check("and walk corpse goes there", walkedTo == 40401)
+gmcp.Room.Info = { num = 40400, name = "A cold landing", area = "The Dungeons",
+  environment = "inside", exits = { e = 40401 }, doors = {},
+  map = { area = "Dungeon 9-1", x = 0, y = 0, z = 0 } }
+tocMudlet.onRoomInfo()
+gmcp.Room.Info = { num = 40401, name = "A bone-strewn hall", area = "The Dungeons",
+  environment = "inside", exits = { w = 40400 }, doors = {},
+  map = { area = "Dungeon 9-1", x = 1, y = 0, z = 0 } }
+printed = {}
+tocMudlet.onRoomInfo()
+check("standing on it ends the errand", tocMudlet.corpse == nil and lit[40401] == nil
+  and table.concat(printed):find("get all corpse", 1, true), table.concat(printed))
+gmcp.Dungeon = { Status = { run = 0, cooldown = 20 } }
+tocMudlet.onDungeonStatus()
+check("out of the run the strip drops the progress", not floorText:find("cleared", 1, true),
+  floorText)
+tocMudlet.ui.floor = nil
+gmcp.Dungeon = { End = { run = 9, floor = 1, area = "Dungeon 9-1", reason = "ended" } }
+tocMudlet.onDungeonEnd()
+
 if failures > 0 then
   print(failures .. " FAILED")
   os.exit(1)

@@ -192,6 +192,9 @@ class LiveTests(unittest.TestCase):
                 mort.sync("look")
                 self.assertEqual(since(mort, 0, "Dungeon.Map", "Dungeon.Room", "Dungeon.End"), [],
                                  "nothing outside a dungeon")
+                # Dungeon.Status (Dec 7, 2026): out of a run, the cooldown.
+                status = since(mort, 0, "Dungeon.Status")
+                self.assertEqual(status[-1][1], {"run": 0, "cooldown": 0}, status)
 
                 # Arrival: the entry alone (and a vault or the boss's door it
                 # shows, never another room).
@@ -236,6 +239,16 @@ class LiveTests(unittest.TestCase):
                 # still slay it, so the walk does not lean on that alone.
                 staff.sync(f"goto {f1['entry']}")
                 staff.must("dungeon clear", "slain")
+                # Dungeon.Status follows the floor: what DUNGEON says, as numbers.
+                mort.sync("look")
+                status = since(mort, mark, "Dungeon.Status")
+                first, last = status[0][1], status[-1][1]
+                self.assertEqual((first["run"], first["floor"], first["floors"], first["cleared"],
+                                  first["inside"], first["complete"]),
+                                 (int(run), 1, 4, 0, True, False), first)
+                self.assertGreater(last["cleared"], 0, last)
+                self.assertGreater(last["left"], 0, last)
+                self.assertEqual(since(bare, 0, "Dungeon.Status"), [], "only to a client that asks")
                 unique = re.search(r"Unique: .* in room (\d+)",
                                    staff.must(f"dungeon stat {run}", "Run #"))
                 if unique:

@@ -918,6 +918,7 @@ struct  descriptor_data
     /* Dungeon floor maps (dungeon_map.c): Core.Supports named "Dungeon";
        the run and floor (1-based) the client's map holds now, 0 none. */
     bool                gmcp_dungeon;
+    char                gmcp_last_dungeon[160]; /* Dungeon.Status last sent (dungeon.c) */
     int                 dungeon_map_run;
     int                 dungeon_map_floor;
     bool                dungeon_map_whole;  /* that floor sent whole (a held map) */

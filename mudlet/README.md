@@ -308,6 +308,13 @@ Floors"; played in `tests/mudlet_dungeon_spec.lua`.
 A floor sent `"whole": true` (the tattered dungeon map held) links every
 room it names; put away, the next whole map drops the rooms not walked.
 
+From 1.5.25 (Dec 7, 2026) the strip over the map shows the floor's progress
+while you stand in a dungeon (`Dungeon.Status`: floor, foes cleared, minutes
+left, the stair open, the boss slain); a player typed DUNGEON after nearly
+every fight to see it. A death in a dungeon says where the corpse lies; once
+DUNGEON RETURN brings the floor back its room is highlighted red, `walk
+corpse` goes there, and standing on it clears the mark.
+
 ### Cooldowns sent once
 
 Package 1.5.20 (2026-12-01). Each cooldown in `Char.Affects` also carries

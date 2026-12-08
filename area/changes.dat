@@ -5,6 +5,13 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261207dungeonstrip 2026-12-07
+Mudlet package 1.5.25: in a dungeon, the strip over the map shows the
+floor, foes cleared, minutes left and when the stair opens, so you need
+not type DUNGEON after each fight.  Die in one and it says where your
+corpse lies; after DUNGEON RETURN the room is marked red on the map and
+WALK CORPSE takes you there.
+
 @ 20261207mudletload 2026-12-07
 Mudlet package 1.5.24: loading a profile no longer logs "attempt to call
 a nil value" in Mudlet's error console.

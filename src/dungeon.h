@@ -252,4 +252,8 @@ void  dungeon_herald_entered ( CHAR_DATA *ch );
 #define OBJ_VNUM_DUNGEON_PAMPHLET 39805         /* dungeon.are: the herald's pamphlet */
 const struct dtune_table    *dungeon_tuning_table( void );
 
+/* GMCP Dungeon.Status (Dec 7, 2026): the floor's progress, as DUNGEON
+   says it, to a client that takes "Dungeon"; sent when it changes. */
+void  dungeon_gmcp_status    ( struct descriptor_data *d );
+
 #endif /* DUNGEON_H */
