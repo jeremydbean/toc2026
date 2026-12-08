@@ -38488,3 +38488,13 @@
 1796701420	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	cast	'water burst' foe	Your not skilled enough yet, best go practice some more.	-	-
 1796701421	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
 1796701422	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796701427	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	cast	'giant strength'	You lost your concentration.	-	-
+1796701430	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
+1796701431	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796701432	area	Luciano	19	4649	dresden.are	dungeon.are	dresden.are	1390	west
+1796701432	cmd	Luciano	19	4649	dresden.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796701434	area	Luciano	19	2419	dummy.are	dresden.are	dummy.are	2	south
+1796701434	cmd	Luciano	19	2419	dummy.are	standing	100	0	-	south		The Training Yard //   A square of hard-packed earth beneath the great oak, south of the // entrance to the Hall of Heroes, walled on every side and with room in it	-	+
+1796701435	cmd	Luciano	19	2419	dummy.are	standing	100	0	-	cast	'water burst' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796701435	cmd	Luciano	19	2419	dummy.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1796701437	cmd	Luciano	19	2419	dummy.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 34 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 263 (12 of the 300 a day allows earned today).  Bount	-	+
