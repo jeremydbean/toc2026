@@ -37561,3 +37561,19 @@
 1796696855	cmd	Luciano	16	40004	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
 1796696856	cmd	Luciano	16	40004	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
 1796696861	cmd	Luciano	16	40004	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796696864	cmd	Luciano	16	40005	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A forgotten shrine	-	+
+1796696865	cmd	Luciano	16	40005	dungeon.are	standing	98	0	-	kill	foe	Your pound scratches the sea-horse. [-4] // Your pound scratches the sea-horse. [-3] // Your pound hits the sea-horse. [-11]	-	-
+1796696868	cmd	Luciano	16	40005	dungeon.are	fighting	96	0	fight	cast	'colour spray'	Your colour spray MASSACRES the sea-horse! [-49]	-	-
+1796696871	cmd	Luciano	16	40005	dungeon.are	fighting	95	0	fight	cast	'colour spray'	Your colour spray injures the sea-horse. [-13]	-	-
+1796696874	coin	Luciano	16	40005	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	779222
+1796696874	coin	Luciano	16	40005	dungeon.are	+30	loot	cast	corpse of the sea-horse	779252
+1796696874	cmd	Luciano	16	40005	dungeon.are	fighting	93	1	fight	cast	'colour spray'	The sea-horse appears to be blinded. // Your colour spray *** DEVASTATES *** the sea-horse! [-72] // The sea-horse is DEAD!!	-	+
+1796696877	cmd	Luciano	16	40005	dungeon.are	standing	93	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (18/18 cleared), 65 min left. // The stair down is in A stair going down, 11 rooms away: head west from here, then go DOWN. // This run: +1.1 levels (cap 5), 2474 experience, 95 quest points.	-	+
+1796696877	cmd	Luciano	16	40005	dungeon.are	standing	93	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (18/18 cleared), 65 min left. // The stair down is in A stair going down, 11 rooms away: head west from here, then go DOWN. // This run: +1.1 levels (cap 5), 2474 experience, 95 quest points.	-	+
+1796696877	cmd	Luciano	16	40004	dungeon.are	standing	93	0	-	west		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.  The water here hides sudden drops and sharp	-	+
+1796696878	cmd	Luciano	16	40003	dungeon.are	standing	92	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A half-sunken colonnade	-	+
+1796696880	cmd	Luciano	16	40006	dungeon.are	standing	91	0	-	north		A dripping grotto //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1796696881	cmd	Luciano	16	40007	dungeon.are	standing	91	0	-	north		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.	-	+
+1796696882	cmd	Luciano	16	40008	dungeon.are	standing	91	0	-	east		A temple hall knee-deep in water //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
+1796696883	cmd	Luciano	16	40009	dungeon.are	standing	91	0	-	east		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.	-	+
+1796696885	cmd	Luciano	16	40010	dungeon.are	standing	91	0	-	north		A narrow water tunnel //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
