@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.25"
+tocMudlet.version = "1.5.26"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -1490,6 +1490,7 @@ function tocMudlet.itemNote(item)
     bits[#bits + 1] = string.format("%d/%d gems", filled, #d.sockets)
   end
   if d.bound == true then bits[#bits + 1] = "bound" end
+  if d.hidden == true then bits[#bits + 1] = "hidden" end
   if type(d.power) == "string" and d.power ~= "" then bits[#bits + 1] = d.power end
   if #bits == 0 then return "" end
   return " (" .. table.concat(bits, ", "):gsub("<", "(") .. ")"
