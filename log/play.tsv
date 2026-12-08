@@ -39080,3 +39080,23 @@
 1796750056	cmd	Ravagger	15	14013	whouse.are	standing	19	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    [Magic] a ring	-	+
 1796750057	cmd	Ravagger	15	14013	whouse.are	standing	19	0	-	inventory		You are carrying: //      a pike //      a slingshot	-	+
 1796750059	census	-	0	0	-	herbs=18/150 components=11/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=7 secs=900
+1796750067	cmd	Ravagger	15	14014	whouse.are	standing	19	0	-	east		Main Room //   A window here offers a view outside, where it doesn't seem // near as social as it is inside.   Tables filled with laughing	-	+
+1796750068	cmd	Ravagger	15	14015	whouse.are	standing	19	0	-	east		Main Room //   You stand just inside the Main Room of Werith's Wayhouse.  // The whole place stretches out all around you, a 	-	+
+1796750069	cmd	Ravagger	15	14000	whouse.are	standing	19	0	-	north		Outside the Wayhouse //   You are outside a large, two-story building which proports // to be 'Werith's Wayhouse' on a brightly lettered sign out 	-	+
+1796750070	refused	Ravagger	15	14000	whouse.are	standing	19	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796750074	area	Ravagger	15	40	connect.are	whouse.are	connect.are	663	north
+1796750074	cmd	Ravagger	15	40	connect.are	standing	19	0	-	north		Path to the Wayhouse //   You see a short, but well kept path that is leading up to a very nice  // building here in the forest. A small sign stands near the head of the 	-	+
+1796750077	area	Ravagger	15	6001	haon.are	connect.are	haon.are	3	north
+1796750077	cmd	Ravagger	15	6001	haon.are	standing	19	0	-	north		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1796750078	cmd	Ravagger	15	6002	haon.are	standing	19	0	-	west		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1796750079	cmd	Ravagger	15	6011	haon.are	standing	19	0	-	south		A small path through the light forest //   You are on a small path leading through the forest.  The trees are tall and // slender.  Paths lead north and south.	-	+
+1796750080	cmd	Ravagger	15	6008	haon.are	standing	19	0	-	south		The forest clearing //   You are in a clearing in the forest.  Lots of fresh stumps of varying sizes // protrude from the ground and heavy logs are stacked neatly in a big pile	-	+
+1796750082	cmd	Ravagger	15	6009	haon.are	standing	19	0	-	east		Outside a small cabin in the forest //   You are outside a small cabin built entirely from heavy logs.  There is a // wooden door to the north and small paths lead west and south through the	-	+
+1796750084	cmd	Ravagger	15	6009	haon.are	standing	19	0	-	north		The door is closed.	-	-
+1796750086	cmd	Ravagger	15	6009	haon.are	standing	19	0	-	open	n	Ok.	-	-
+1796750087	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	north		Inside the cabin //   You are inside a small one-room cabin made entirely from heavy logs.  It is // very sparsely furnished, containing only most basic housekeeping equipment,	-	+
+1796750092	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	unlock	che	*Click*	-	-
+1796750094	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	open	che	Ok.	-	-
+1796750098	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	examine	che	It is a robust chest made from short, heavy planks that have been fastened // together with tenons.  It is equipped with a simple brass lock. // When you look inside, you see:	-	+
+1796750104	coin	Ravagger	15	6010	haon.are	+100	loot	get	a wooden chest	9703820
+1796750104	cmd	Ravagger	15	6010	haon.are	standing	19	0	-	get	all che	You get a heap of gold coins from a wooden chest.	-	-
