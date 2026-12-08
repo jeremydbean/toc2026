@@ -38830,3 +38830,8 @@
 1796749096	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	inventory		You are carrying: //      a pair of leather boots //      a chequered shirt	-	+
 1796749101	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	compare	boo	A) a pair of leather boots, item level 4 // B) Plain sandals [Common], item level 11 (worn) //                        A            B	-	+
 1796749105	laid	-	0	0	-	869	component	77	a vial of medusa eye fluid	1535	gnome.are	scatter
+1796749115	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	drop	boo	You drop a pair of leather boots.	-	-
+1796749118	coin	Ravagger	14	6009	haon.are	+8	loot	sacrifice	-	9702451
+1796749118	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	sacrifice	boo	The Gods give you 8 copper coins for your sacrifice.	-	-
+1796749127	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	compare	shir	A) a chequered shirt (level 2) // B) nothing -- the slot is empty // Slot: body.  Your damage comes from weapons.	-	+
+1796749141	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	wear	shirt	You wear a chequered shirt on your body.	-	-
