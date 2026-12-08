@@ -37046,3 +37046,21 @@
 1796692464	cmd	Luciano	15	40036	dungeon.are	standing	100	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
 1796692465	cmd	Luciano	15	40035	dungeon.are	standing	100	0	-	west		A chamber of frozen pillars //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1796692466	cmd	Luciano	15	40035	dungeon.are	standing	100	0	-	kill	foe	Your pierce misses the cryohydra. [-0] // Your pierce scratches the cryohydra. [-3]	-	-
+1796692469	cmd	Luciano	15	40035	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind devastates the cryohydra! [-31]	-	-
+1796692472	cmd	Luciano	15	40035	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind mauls the cryohydra. [-22]	-	-
+1796692475	cmd	Luciano	15	40035	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind maims the cryohydra! [-34]	-	-
+1796692477	coin	Luciano	15	40035	dungeon.are	+1	loot	autoloot	corpse of the cryohydra	345060
+1796692477	cmd	Luciano	15	40035	dungeon.are	fighting	83	1	fight	cast	'dust devil'	Your shrieking wind decimates the cryohydra! [-25] // The cryohydra is DEAD!! // You receive 100 experience points.	-	+
+1796692480	cmd	Luciano	15	40035	dungeon.are	standing	83	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (14/19 cleared), 55 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 5), 4925 experience, 93 quest points.	-	+
+1796692481	cmd	Luciano	15	40036	dungeon.are	standing	83	0	-	east		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1796692481	cmd	Luciano	15	40037	dungeon.are	standing	83	0	-	east		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1796692482	cmd	Luciano	15	40036	dungeon.are	standing	83	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1796692483	cmd	Luciano	15	40040	dungeon.are	standing	83	0	-	south		A cold vaulted hall //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1796692484	cmd	Luciano	15	40048	dungeon.are	standing	83	0	-	south		A frozen stair going down //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.  Steps cut into the ice spiral	-	+
+1796692486	cmd	Luciano	15	40048	dungeon.are	standing	83	0	-	cast	'dust devil' foe	Your shrieking wind mauls Ilsabet the Stubborn. [-23]	-	-
+1796692488	cmd	Luciano	15	40048	dungeon.are	fighting	78	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796692491	cmd	Luciano	15	40048	dungeon.are	fighting	78	0	fight	cast	'dust devil'	Your shrieking wind mauls Ilsabet the Stubborn. [-23]	-	-
+1796692494	cmd	Luciano	15	40048	dungeon.are	fighting	72	0	fight	cast	'dust devil'	Your shrieking wind wounds Ilsabet the Stubborn. [-17]	-	-
+1796692497	cmd	Luciano	15	40048	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind devastates Ilsabet the Stubborn! [-29]	-	-
+1796692499	cmd	Luciano	15	40048	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES Ilsabet the Stubborn! [-37]	-	-
+1796692502	cmd	Luciano	15	40048	dungeon.are	fighting	59	0	fight	cast	'shocking grasp'	Your shocking grasp grazes Ilsabet the Stubborn. [-7]	-	-
