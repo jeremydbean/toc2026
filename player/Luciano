@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796700199
+LogO 1796700274
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 19062
+Plyd 19137
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -36,10 +36,10 @@ Room 39800
 Dungeon 22 1796694757 0 0 2027
 DRenown 263 263 0 20795 12 20794 4 0 0 20795 2971 9 7 3 3 6 1 0 4 1 0 2 150 150 -
 DMastery forge 1
-HMV  50 244 872 1124 202 208
+HMV  110 244 986 1124 208 208
 NewGold 62
 NewPlat 0
-NewCopp 1644
+NewCopp 1680
 NewSilv 6794
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 196
+AchKills 197
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -91,7 +91,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2402 2404-2406 2410 2415 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796700199
+LastOut  1796700274
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -132,7 +132,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 23
 Trai 9
 Tutorial 1 964415
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 233 1054 208
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Alias ] recall~
 Sk 1 'acid blast'
@@ -281,9 +281,9 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  29   5   0   0        128          0
-AffD 'armor'  16  18 -20  17          0          0
-AffD 'giant strength'  16   6   1   1          0          0
+AffD 'sanctuary'  28   4   0   0        128          0
+AffD 'armor'  16  17 -20  17          0          0
+AffD 'giant strength'  16   5   1   1          0          0
 End
 
 #O
