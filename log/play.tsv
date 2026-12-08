@@ -37253,3 +37253,28 @@
 1796694206	laid	-	0	0	-	876	herb	44	a sprig of aconite	24227	crypt.are	scatter
 1796694207	cmd	Luciano	15	40001	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796694209	cmd	Luciano	15	40001	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1796694214	cmd	Luciano	15	40001	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796694217	cmd	Luciano	15	40002	dungeon.are	standing	100	0	-	west		A Healing Room //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.  This is a healing room.	-	+
+1796694218	cmd	Luciano	15	40003	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   The air is damp and heavy, and every sound echoes.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796694219	cmd	Luciano	15	40003	dungeon.are	standing	100	0	-	cast	'dust devil' foe	Your shrieking wind wounds the triton shaman. [-19]	-	-
+1796694222	cmd	Luciano	15	40003	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind maims the triton shaman! [-34]	-	-
+1796694224	coin	Luciano	15	40003	dungeon.are	+2	loot	autoloot	corpse of the triton shaman	625814
+1796694224	coin	Luciano	15	40003	dungeon.are	+26	loot	(violence)	corpse of the triton shaman	625840
+1796694225	cmd	Luciano	15	40003	dungeon.are	standing	95	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (2/18 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 238 experience, 0 quest points.	-	+
+1796694225	cmd	Luciano	15	40006	dungeon.are	standing	95	0	-	north		A dripping grotto //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1796694226	cmd	Luciano	15	40007	dungeon.are	standing	95	0	-	north		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.	-	+
+1796694227	cmd	Luciano	15	40007	dungeon.are	standing	95	0	-	cast	'dust devil' foe	Your shrieking wind devastates the winged serpent! [-30]	-	-
+1796694230	cmd	Luciano	15	40007	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind maims the winged serpent! [-34]	-	-
+1796694232	cmd	Luciano	15	40007	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind devastates the winged serpent! [-29]	-	-
+1796694233	got	Luciano	15	40007	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of the winged serpent
+1796694233	coin	Luciano	15	40007	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	625842
+1796694233	coin	Luciano	15	40007	dungeon.are	+30	loot	(violence)	corpse of the winged serpent	625872
+1796694235	cmd	Luciano	15	40007	dungeon.are	standing	89	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (3/18 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 404 experience, 0 quest points.	-	+
+1796694236	cmd	Luciano	15	40008	dungeon.are	standing	89	0	-	east		A temple hall knee-deep in water //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
+1796694236	cmd	Luciano	15	40008	dungeon.are	standing	89	0	-	cast	'dust devil' foe	Your shrieking wind decimates the guardian naga! [-25]	-	-
+1796694239	cmd	Luciano	15	40008	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind maims the guardian naga! [-36]	-	-
+1796694241	cmd	Luciano	15	40008	dungeon.are	fighting	89	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796694242	coin	Luciano	15	40008	dungeon.are	+2	loot	autoloot	corpse of the guardian naga	625874
+1796694244	cmd	Luciano	15	40008	dungeon.are	standing	89	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (4/18 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 504 experience, 0 quest points.	-	+
+1796694245	cmd	Luciano	15	40009	dungeon.are	standing	89	0	-	east		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.	-	+
+1796694245	cmd	Luciano	15	40009	dungeon.are	standing	89	0	-	cast	'dust devil' foe	Your shrieking wind maims Kestrin the Deathless! [-36]	-	-
