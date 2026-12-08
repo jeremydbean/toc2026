@@ -37174,3 +37174,12 @@
 1796693398	cmd	Luciano	15	8	limbo.are	standing	92	0	-	pray		You bow your head in prayer.  The world falls away in a curl of incense, and you open your eyes somewhere else. // The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the	-	+
 1796693402	achieved	Luciano	15	8	limbo.are	oracle-asked	10	215	'
 1796693402	cmd	Luciano	15	8	limbo.are	standing	92	7	-	'	a better dagger for me	You say 'what's a better dagger for me' //                     ACHIEVEMENT EARNED // Seeker of Answers  +10 points	-	+
+1796693422	cmd	Luciano	15	8	limbo.are	standing	92	2	-	vnum	dodongo	[30218] The Dodongo // [31184] a dodongo // [31186] a dodongo	-	+
+1796693429	got	Luciano	15	8	limbo.are	30583	a Dodongo tail-club	weapon	14	11760000	load	-
+1796693429	cmd	Luciano	15	8	limbo.are	standing	92	0	-	load	obj 30583	You create a Dodongo tail-club.	-	-
+1796693431	cmd	Luciano	15	8	limbo.are	standing	92	0	-	wear	clu	You stop using a sub issue dagger. // You wield a Dodongo tail-club. // You fumble and almost drop a Dodongo tail-club.	-	-
+1796693439	cmd	Luciano	15	8	limbo.are	standing	92	0	-	stat	obj dod	Name(s): dodongo tail club // Vnum: 30583  Format: new  Type: weapon  Resets: 1 // Short description: a Dodongo tail-club	-	+
+1796693458	cmd	Luciano	15	8	limbo.are	standing	92	0	-	set	skill self mace 100	Your mace skill is now 100.	-	-
+1796693462	cmd	Luciano	15	8	limbo.are	standing	92	0	-	remove	do	You stop using a Dodongo tail-club.	-	-
+1796693464	cmd	Luciano	15	8	limbo.are	standing	92	0	-	wear	do	You wield a Dodongo tail-club. // A Dodongo tail-club feels like a part of you!	-	-
+1796693465	cmd	Luciano	15	8	limbo.are	standing	92	0	-	inventory		You are carrying: //      an endless snack pack //      an endless water jug	-	+
