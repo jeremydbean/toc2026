@@ -37577,3 +37577,40 @@
 1796696882	cmd	Luciano	16	40008	dungeon.are	standing	91	0	-	east		A temple hall knee-deep in water //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
 1796696883	cmd	Luciano	16	40009	dungeon.are	standing	91	0	-	east		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.	-	+
 1796696885	cmd	Luciano	16	40010	dungeon.are	standing	91	0	-	north		A narrow water tunnel //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1796696886	cmd	Luciano	16	40011	dungeon.are	standing	91	0	-	east		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796696887	cmd	Luciano	16	40012	dungeon.are	standing	91	0	-	east		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1796696889	cmd	Luciano	16	40013	dungeon.are	standing	91	0	-	east		A collapsed sea cave //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1796696890	cmd	Luciano	16	40014	dungeon.are	standing	91	0	-	north		A stair going down //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.  Worn steps lead down into deeper, colder	-	+
+1796696892	cmd	Luciano	16	40030	dungeon.are	standing	91	0	-	down		Found for you: Hollowcoil, a signet. // About the same as a Plain signet (+1 hidden). // Found for you: an Arcane circlet.	-	+
+1796696892	cmd	Luciano	16	40030	dungeon.are	standing	91	0	-	wear	circlet	You do not have that item.	-	-
+1796696893	cmd	Luciano	16	40031	dungeon.are	standing	91	0	-	north		A tidal cistern //   A tide line runs along the wall well above your head.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1796696894	cmd	Luciano	16	40031	dungeon.are	standing	91	0	-	kill	foe	Your pound hits the sea-horse. [-10] // Your pound hits the sea-horse. [-9] // Your pound hits the sea-horse. [-12]	-	-
+1796696897	coin	Luciano	16	40031	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	779254
+1796696897	coin	Luciano	16	40031	dungeon.are	+28	loot	cast	corpse of the sea-horse	779282
+1796696897	cmd	Luciano	16	40031	dungeon.are	fighting	91	1	fight	cast	'colour spray'	The sea-horse appears to be blinded. // Your colour spray *** DEVASTATES *** the sea-horse! [-73] // The sea-horse is DEAD!!	-	+
+1796696900	cmd	Luciano	16	40031	dungeon.are	standing	91	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (1/17 cleared), 65 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796696900	cmd	Luciano	16	40032	dungeon.are	standing	91	0	-	north		A narrow water tunnel //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.	-	+
+1796696901	cmd	Luciano	16	40032	dungeon.are	standing	91	0	-	north		Alas, you cannot go that way.	-	-
+1796696902	cmd	Luciano	16	40032	dungeon.are	standing	91	0	-	cast	'colour spray' foe	Your colour spray ^^^ DESTROYS ^^^ the triton councellor! [-92]	-	-
+1796696904	coin	Luciano	16	40032	dungeon.are	+2	loot	autoloot	corpse of the triton councellor	779284
+1796696904	coin	Luciano	16	40032	dungeon.are	+32	loot	cast	corpse of the triton councellor	779316
+1796696904	cmd	Luciano	16	40032	dungeon.are	fighting	91	1	fight	cast	'colour spray'	Your colour spray MUTILATES the triton councellor! [-39] // The triton councellor is DEAD!! // You receive 176 experience points.	-	+
+1796696908	cmd	Luciano	16	40032	dungeon.are	standing	91	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (2/17 cleared), 65 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796696908	cmd	Luciano	16	40033	dungeon.are	standing	91	0	-	east		A collapsed sea cave //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.	-	+
+1796696908	cmd	Luciano	16	40034	dungeon.are	standing	91	0	-	east		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
+1796696909	cmd	Luciano	16	40034	dungeon.are	standing	91	0	-	cast	'colour spray' foe	Your colour spray *** DEVASTATES *** the septopus! [-73]	-	-
+1796696912	got	Luciano	16	40034	dungeon.are	39825	Moth-eaten legguards	armor	16	81664	autoloot	corpse of the septopus
+1796696912	coin	Luciano	16	40034	dungeon.are	+2	loot	autoloot	corpse of the septopus	779318
+1796696912	coin	Luciano	16	40034	dungeon.are	+26	loot	cast	corpse of the septopus	779344
+1796696912	cmd	Luciano	16	40034	dungeon.are	fighting	91	1	fight	cast	'colour spray'	Your colour spray ^^^ DESTROYS ^^^ the septopus! [-108] // The septopus is DEAD!! // You receive 101 experience points.	-	+
+1796696915	cmd	Luciano	16	40034	dungeon.are	standing	91	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (3/17 cleared), 65 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796696915	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	east		A half-sunken colonnade //   Cold water swirls about your knees, smelling of salt and rot.  Somewhere // the tide booms against stone, far off and deep.	-	+
+1796696915	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	help	identify	IDENTIFY // Syntax: cast identify <object> //         identify <item>           (at Mirabel Ashgrove, for a fee)	-	+
+1796696916	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	east		A giant leech lunges into your path before you can get away! // A giant leech's bite misses you. [-0]	-	-
+1796696916	cmd	Luciano	16	40035	dungeon.are	fighting	91	0	fight	cast	'colour spray'	Your colour spray ^^^ DESTROYS ^^^ A giant leech! [-96]	-	-
+1796696918	got	Luciano	16	40035	dungeon.are	39837	a mana draught	potion	16	40832	autoloot	corpse of A giant leech
+1796696918	coin	Luciano	16	40035	dungeon.are	+2	loot	autoloot	corpse of A giant leech	779346
+1796696918	coin	Luciano	16	40035	dungeon.are	+30	loot	(violence)	corpse of A giant leech	779376
+1796696918	laid	-	0	0	-	1010	component	69	a basilisks tongue	8735	kerofk.are	scatter
+1796696919	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (4/17 cleared), 64 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796696920	cmd	Luciano	16	40035	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
