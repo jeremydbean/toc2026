@@ -36430,3 +36430,36 @@
 1796688416	laid	-	0	0	-	976	herb	37	a sprig of catnip	29029	korzath1.are	scatter
 1796688419	cmd	Luciano	13	2405	dresden.are	standing	100	1	-	goto	rakar	Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
 1796688421	cmd	Luciano	13	2405	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // archery            5     shove              2     despair            1     	-	+
+1796688423	cmd	Luciano	13	2405	dresden.are	standing	100	0	-	gain	arc	Rakar the weaponsmaster trains you in the art of archery.	-	-
+1796688424	cmd	Luciano	13	2405	dresden.are	standing	100	0	-	gain	sho	Rakar the weaponsmaster trains you in the art of shove.	-	-
+1796688426	cmd	Luciano	13	2405	dresden.are	standing	100	0	-	gain	des	Rakar the weaponsmaster trains you in the art of despair.	-	-
+1796688427	cmd	Luciano	13	2405	dresden.are	standing	100	0	-	practice		axe                 10%  dagger              83%  whip                20%   // You have 22 practice sessions left.	-	-
+1796688431	cmd	Luciano	13	2405	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 102 learned, 8 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
+1796688437	cmd	Luciano	13	4319	dresden.are	standing	100	1	-	goto	dawn	Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1796688438	cmd	Luciano	13	4319	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // arcane studies     6      // skill              cost  skill              cost  skill              cost 	-	+
+1796688440	cmd	Luciano	13	4319	dresden.are	standing	100	0	-	gain	arcane	Dawn the Wand Maker trains you in the art of arcane studies	-	-
+1796688441	cmd	Luciano	13	4319	dresden.are	standing	100	0	-	practice		wands               16%  staves              18%  scrolls             16%   // You have 22 practice sessions left.	-	-
+1796688445	cmd	Luciano	13	4319	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 105 learned, 5 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
+1796688450	cmd	Luciano	13	2410	dresden.are	standing	100	1	-	goto	sera	Climbing the Oak Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1796688451	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // ride               3     	-	+
+1796688453	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	gain	ride	Seraloi, the lost. trains you in the art of ride.	-	-
+1796688455	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice		ride                 1%   // You have 22 practice sessions left.	-	-
+1796688456	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice	ride	You practice ride.	-	-
+1796688456	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice	ride	You practice ride.	-	-
+1796688457	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice	ride	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice ride.	-	-
+1796688457	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice	ride	You practice ride.	-	-
+1796688458	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice	ride	You practice ride.	-	-
+1796688458	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice	ride	You practice ride.	-	-
+1796688458	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	practice	ride	You are now learned at ride.	-	-
+1796688459	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	inventory		You are carrying: // ( 3) a loaf of hearth bread // (10) a pale healing draught	-	+
+1796688461	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 6 training sessions and 15 practices (GAIN CONVERT: 10 practices for one s	-	+
+1796688463	refused	Luciano	13	2410	dresden.are	standing	100	1	-	(unknown)		Huh? Did you mean GAINLIST?	refusal:unknown-command	-
+1796688464	cmd	Luciano	13	2410	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 106 learned, 4 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  - spellguard (group, 2 trains): mana ward 48	-	+
+1796688468	area	Luciano	13	28023	pyramid.are	dresden.are	pyramid.are	153	goto
+1796688468	cmd	Luciano	13	28023	pyramid.are	standing	100	1	-	goto	magi	The Vault of the Lamp //   The jaws of the massive stone tiger part wide to reveal a great vault. // An arched ceiling lies far above your head... and all about you is a low	-	+
+1796688470	cmd	Luciano	13	28023	pyramid.are	standing	100	0	-	gain		You can't do that here.	-	-
+1796688473	area	Luciano	13	4015	moria.are	pyramid.are	moria.are	5	goto
+1796688473	cmd	Luciano	13	4015	moria.are	standing	100	1	-	goto	pit	The tunnel //   You are in a corner tunnel leading west and north. // [Exits: north west]	-	+
+1796688475	area	Luciano	13	4207	dresden.are	moria.are	dresden.are	2	recall
+1796688475	cmd	Luciano	13	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796688483	cmd	Luciano	13	4207	dresden.are	standing	100	0	-	walkto	magician	You set off for Magician (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
