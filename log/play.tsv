@@ -37349,3 +37349,19 @@
 1796695616	laid	-	0	0	-	923	component	72	a minotaur's ear	6201	arac.are	scatter
 1796695616	cmd	Luciano	15	40010	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796695617	cmd	Luciano	15	40010	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796695622	cmd	Luciano	15	40011	dungeon.are	standing	100	0	-	east		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796695623	cmd	Luciano	15	40011	dungeon.are	standing	100	0	-	cast	'dust devil' foe	Your shrieking wind devastates the triton sergeant! [-29]	-	-
+1796695626	cmd	Luciano	15	40011	dungeon.are	fighting	99	0	fight	cast	'dust devil'	Your shrieking wind devastates the triton sergeant! [-31]	-	-
+1796695628	cmd	Luciano	15	40011	dungeon.are	fighting	99	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796695631	cmd	Luciano	15	40011	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind mauls the triton sergeant. [-23]	-	-
+1796695634	cmd	Luciano	15	40011	dungeon.are	fighting	95	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796695635	level	Luciano	16	40011	dungeon.are	15	16	M	0	35225	-1	(violence)
+1796695635	got	Luciano	16	40011	dungeon.are	39837	a mana draught	potion	16	40832	autoloot	corpse of the triton sergeant
+1796695635	coin	Luciano	16	40011	dungeon.are	+2	loot	autoloot	corpse of the triton sergeant	779036
+1796695635	coin	Luciano	16	40011	dungeon.are	+30	loot	(violence)	corpse of the triton sergeant	779066
+1796695637	cmd	Luciano	16	40011	dungeon.are	standing	88	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (8/18 cleared), 86 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 5), 1121 experience, 0 quest points.	-	+
+1796695637	cmd	Luciano	16	40011	dungeon.are	standing	88	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          6 mana   // Level  3: armor                10 mana  	-	+
+1796695637	cmd	Luciano	16	40012	dungeon.are	standing	88	0	-	east		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1796695638	cmd	Luciano	16	40013	dungeon.are	standing	88	0	-	east		A collapsed sea cave //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1796695639	cmd	Luciano	16	40013	dungeon.are	standing	88	0	-	cast	'colour spray' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796695639	cmd	Luciano	16	40013	dungeon.are	standing	88	0	-	kill	foe	The triton captain parries your attack. // Your pound scratches the triton captain. [-4] // Your pound grazes the triton captain. [-8]	-	-
