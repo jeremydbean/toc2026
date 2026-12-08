@@ -37668,3 +37668,18 @@
 1796697653	cmd	Luciano	17	40037	dungeon.are	sleeping	57	0	-	set	skill self 'heat metal' 100	Your heat metal skill is now 100.	-	-
 1796697657	achieved	Luciano	17	40037	dungeon.are	mastered-5	25	265	(char)
 1796697660	cmd	Luciano	17	40037	dungeon.are	sleeping	82	0	-	set	skill self 'poison' 100	Your poison skill is now 100.	-	-
+1796697678	cmd	Luciano	17	40037	dungeon.are	sleeping	82	0	-	restore	self		-	-
+1796697679	cmd	Luciano	17	40037	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796697680	cmd	Luciano	17	40038	dungeon.are	standing	100	0	-	south		A narrow water tunnel //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.	-	+
+1796697682	cmd	Luciano	17	40038	dungeon.are	standing	100	0	-	cast	'lightning bolt' foe	Your lightning bolt *** DEVASTATES *** the sea-lion! [-69]	-	-
+1796697684	coin	Luciano	17	40038	dungeon.are	+2	loot	autoloot	corpse of the sea-lion	779416
+1796697684	coin	Luciano	17	40038	dungeon.are	+24	loot	cast	corpse of the sea-lion	779440
+1796697684	cmd	Luciano	17	40038	dungeon.are	fighting	100	1	fight	cast	'lightning bolt'	Your lightning bolt devastates the sea-lion! [-29] // The sea-lion is DEAD!! // You receive 100 experience points.	-	+
+1796697687	cmd	Luciano	17	40038	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (8/17 cleared), 52 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796697688	cmd	Luciano	17	40039	dungeon.are	standing	100	0	-	south		A stair going down //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.  Worn steps lead down into	-	+
+1796697688	cmd	Luciano	17	40039	dungeon.are	standing	100	0	-	south		Wilhelmina the Oathbound lunges into your path before you can get away! // Wilhelmina the Oathbound's bite injures you. [-16]	-	-
+1796697689	cmd	Luciano	17	40039	dungeon.are	fighting	92	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Wilhelmina the Oathbound! [-80]	-	-
+1796697692	cmd	Luciano	17	40039	dungeon.are	fighting	86	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Wilhelmina the Oathbound! [-67]	-	-
+1796697695	cmd	Luciano	17	40039	dungeon.are	fighting	79	0	fight	cast	'lightning bolt'	Your lightning bolt MUTILATES Wilhelmina the Oathbound! [-39]	-	-
+1796697698	cmd	Luciano	17	40039	dungeon.are	fighting	77	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Wilhelmina the Oathbound! [-63]	-	-
+1796697701	cmd	Luciano	17	40039	dungeon.are	fighting	71	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Wilhelmina the Oathbound! [-69]	-	-
