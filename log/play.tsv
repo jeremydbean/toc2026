@@ -36481,3 +36481,17 @@
 1796688549	cmd	Luciano	13	40000	dungeon.are	standing	100	7	-	dungeon	enter	Found for you: a Frayed bracer. // About the same as a Cracked armband. // Hollis Vane unlocks the grille.  "Halls of the Long Winter," he says.	-	+
 1796688550	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	affect		You are affected by: // Spell: 'giant strength'. // Spell: 'armor'.	-	+
 1796688551	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	skills		Level  1: dagger              83%      recall              50%       // Level  2: wands               16%       // Level  3: scrolls             16%      	-	+
+1796688562	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	set	skill self meditation 100	Your meditation skill is now 100.	-	-
+1796688569	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          7 mana   // Level  3: armor                10 mana  	-	+
+1796688582	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796688582	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          7 mana   // Level  3: armor                10 mana  	-	+
+1796688582	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (0/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1796688584	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1796688585	cmd	Luciano	13	40001	dungeon.are	standing	100	0	-	east		A narrow ice crevasse //   Icicles as long as spears hang from the ceiling.  The floor is a sheet of // black ice, treacherous underfoot.	-	+
+1796688587	cmd	Luciano	13	40001	dungeon.are	standing	100	0	-	cast	'shocking grasp' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796688587	cmd	Luciano	13	40001	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the large, grey wolf. [-2] // Your pierce misses the large, grey wolf. [-0] // Your pierce misses the large, grey wolf. [-0]	-	-
+1796688590	cmd	Luciano	13	40001	dungeon.are	fighting	99	0	fight	cast	'shocking grasp'	Your not skilled enough yet, best go practice some more.	-	-
+1796688592	cmd	Luciano	13	40001	dungeon.are	fighting	99	0	fight	cast	'shocking grasp'	Your not skilled enough yet, best go practice some more.	-	-
+1796688593	achieved	Luciano	13	40001	dungeon.are	mastered-1	10	175	(char)
+1796688595	cmd	Luciano	13	40001	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	Your not skilled enough yet, best go practice some more.	-	-
+1796688598	cmd	Luciano	13	40001	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	Your not skilled enough yet, best go practice some more.	-	-
