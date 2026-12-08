@@ -36401,3 +36401,9 @@
 1796688336	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 70 learned, 40 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
 1796688337	laid	-	0	0	-	968	herb	48	an alfalfa sprout	24559	abyss.are	scatter
 1796688337	laid	-	0	0	-	969	component	69	a basilisks tongue	5630	tarin.are	scatter
+1796688345	cmd	Luciano	13	4366	dresden.are	standing	100	1	-	goto	tranis	Summoning Chamber. //   This dimly lit room has a number of candles places around a large pentegram in // the center of the room.  There is a darkness in the center of the pentegram	-	+
+1796688347	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // mage transportation 5     enhancement        5      // skill              cost  skill              cost  skill              cost 	-	+
+1796688349	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	gain	mage tran	Tranis the Master Summoner tells you 'That costs 5 training sessions, and you have 4.' // You have 27 practices: GAIN CONVERT here turns 10 of them into one training session.	-	-
+1796688357	cmd	Luciano	13	4366	dresden.are	standing	100	20	-	set	char self train 50	You now have 50 Trains.	-	-
+1796688360	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	gain	mage tran	Tranis the Master Summoner trains you in the art of mage transportation	-	-
+1796688362	cmd	Luciano	13	4366	dresden.are	standing	100	0	-	gain	enh	Tranis the Master Summoner trains you in the art of enhancement	-	-
