@@ -36880,3 +36880,15 @@
 1796690677	laid	-	0	0	-	1111	component	71	a goblin's finger	10115	glitter.are	scatter
 1796690679	cmd	Luciano	14	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796690680	cmd	Luciano	14	40031	dungeon.are	standing	100	0	-	cast	'giant strength'	You lost your concentration.	-	-
+1796690685	cmd	Luciano	14	40043	dungeon.are	standing	100	0	-	north		A hall of icicles //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1796690686	cmd	Luciano	14	40043	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the bear. [-2] // Your pierce misses the bear. [-0] // Your pierce misses the bear. [-0]	-	-
+1796690689	cmd	Luciano	14	40043	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS the bear! [-42]	-	-
+1796690692	cmd	Luciano	14	40043	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp devastates the bear! [-31]	-	-
+1796690694	cmd	Luciano	14	40043	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp scratches the bear. [-4]	-	-
+1796690697	coin	Luciano	14	40043	dungeon.are	+1	loot	autoloot	corpse of the bear	344878
+1796690697	cmd	Luciano	14	40043	dungeon.are	fighting	99	1	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS the bear! [-43] // The bear is DEAD!! // You receive 112 experience points.	-	+
+1796690700	cmd	Luciano	14	40043	dungeon.are	standing	99	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (4/19 cleared), 85 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 5), 3811 experience, 93 quest points.	-	+
+1796690701	cmd	Luciano	14	40054	dungeon.are	standing	99	0	-	north		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1796690701	cmd	Luciano	14	40054	dungeon.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1796690702	cmd	Luciano	14	40054	dungeon.are	standing	99	0	-	cast	'shocking grasp' foe	Your shocking grasp *** DEMOLISHES *** the vicious warg! [-59]	-	-
+1796690705	cmd	Luciano	14	40054	dungeon.are	fighting	99	0	fight	cast	'shocking grasp'	Your shocking grasp grazes the vicious warg. [-6]	-	-
