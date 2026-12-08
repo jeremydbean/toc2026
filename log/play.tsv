@@ -36681,3 +36681,9 @@
 1796689600	laid	-	0	0	-	1052	component	86	an inert gelatinous cube	5133	drow1.are	scatter
 1796689602	cmd	Luciano	14	40020	dungeon.are	standing	89	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (13/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 7 rooms away: head west from here, then go DOWN. // This run: +1.1 levels (cap 5), 2402 experience, 0 ques	-	+
 1796689602	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	west		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
+1796689619	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796689620	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          7 mana   // Level  3: armor                10 mana  	-	+
+1796689620	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (13/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 6 rooms away: head north from here, then go DOWN. // This run: +1.1 levels (cap 5), 2402 experience, 0 que	-	+
+1796689621	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	dungeon	shrine	There is no shrine here.	-	-
+1796689623	cmd	Luciano	14	40020	dungeon.are	standing	89	0	-	east		The shore of a frozen lake //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.	-	+
+1796689624	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	west		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
