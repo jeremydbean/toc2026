@@ -36384,3 +36384,20 @@
 1796688293	cmd	Luciano	13	30643	hyrule.are	standing	100	1	-	goto	flame	Level 9: Northeastern Sanctum //   Scorch marks and a lingering cold presence fill this remote corner room, // set where the eye of the mountain's skull would be. Stone blocks stand in	-	+
 1796688298	cmd	Luciano	13	30643	hyrule.are	standing	100	5	-	goto	flame the fire	No place like that around.	-	-
 1796688301	cmd	Luciano	13	30643	hyrule.are	standing	100	5	-	goto	'flame the'	No place like that around.	-	-
+1796688306	cmd	Luciano	13	30643	hyrule.are	standing	100	2	-	mwhere	flame	[32048] a bubble                     [30643] Level 9: Northeastern Sanctum // [32048] a bubble                     [30639] Level 9: Stair of Slime // [32048] a bubble                     [30637] Level 9: Northwestern Den	-	+
+1796688311	area	Luciano	13	48	connect.are	hyrule.are	connect.are	18	goto
+1796688311	cmd	Luciano	13	48	connect.are	standing	100	0	-	goto	48	Onward and Upward //   Okay! Enough's enough!! Risking a look upward you can see that you are // almost to the top.. Snow and Ice cover everything in sight here. You can	-	+
+1796688315	area	Luciano	13	4368	dresden.are	connect.are	dresden.are	4	goto
+1796688315	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	goto	4368	Blackened room. //   This very long room is scorched and blackened on all of its walls.  It has a // number of large open windows opening to the outside.  There are props standing	-	+
+1796688316	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // combat             6     mage maladictions  5      // skill              cost  skill              cost  skill              cost 	-	+
+1796688318	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain	comb	Flame the fire mage trains you in the art of combat	-	-
+1796688320	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain	mage	Flame the fire mage trains you in the art of mage maladictions	-	-
+1796688323	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain	con	Flame the fire mage helps you apply your practice to training	-	-
+1796688324	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // concoct            4     	-	+
+1796688326	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain	con	Flame the fire mage helps you apply your practice to training	-	-
+1796688329	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // concoct            4     	-	+
+1796688331	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain	conc	Flame the fire mage trains you in the art of concoct.	-	-
+1796688334	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 27 practices (GAIN CONVERT: 10 practices for one s	-	+
+1796688336	cmd	Luciano	13	4368	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 70 learned, 40 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
+1796688337	laid	-	0	0	-	968	herb	48	an alfalfa sprout	24559	abyss.are	scatter
+1796688337	laid	-	0	0	-	969	component	69	a basilisks tongue	5630	tarin.are	scatter
