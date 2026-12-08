@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796749419
+LogO 1796749463
 Vers 4
 Prom ~
 Race human~
@@ -22,7 +22,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 14
-Plyd 31805
+Plyd 31849
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -32,7 +32,7 @@ Scro 22
 Room 14015
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  186 186 544 544 149 178
+HMV  186 186 544 544 174 178
 NewGold 70
 NewPlat 9
 NewCopp 92
@@ -87,7 +87,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3702-3706 3709-3716 3720 3724 3738 6000 6002 6600-6608 7002 9201 9205 9401 9403-9406 24300-24301 24303 24305 24307 24309 24311 24313 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2431 2434-2435 3501 3702-3706 3709-3716 3720 3724 3738 3801 4200 4444 4446 4452 4456 4458-4459 4468 4600 4801 6000 6002-6003 6005 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 14017 24300-24301 24303 24305 24307 24309 24311 24313 24318 ~
-LastOut  1796749419
+LastOut  1796749463
 Rested 3160 0
 Daily 0 0 0 0 0
 SesLogin 1796521148
@@ -99,7 +99,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 109
-Exp  31057
+Exp  31063
 Act  65788
 Comm 24608
 Mounted 0
@@ -144,7 +144,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 186 544 178
-Cond 0 14 43
+Cond 0 13 42
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -153,7 +153,7 @@ Sk 3 'polearm'
 Sk 7 'spear'
 Sk 3 'sword'
 Sk 15 'whip'
-Sk 61 'dodge'
+Sk 62 'dodge'
 Sk 83 'hand to hand'
 Sk 65 'kick'
 Sk 24 'parry'
@@ -510,7 +510,7 @@ Wear 0
 Cost 2
 Cond 100
 Repd 0
-Val  0 0 188 0 0
+Val  0 0 187 0 0
 End
 
 #O
