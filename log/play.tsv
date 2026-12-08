@@ -37638,3 +37638,8 @@
 1796697465	laid	-	0	0	-	1021	component	86	an inert gelatinous cube	2321	mahntor.are	scatter
 1796697541	laid	-	0	0	-	1022	herb	50	a head of cabbage	4058	moria.are	scatter
 1796697541	laid	-	0	0	-	1023	component	63	a phoenix feather	9205	canyon.are	scatter
+1796697585	laid	-	0	0	-	1024	herb	34	an amaranth plant	2328	mahntor.are	scatter
+1796697585	laid	-	0	0	-	1025	herb	49	a pomegranate	2301	mahntor.are	scatter
+1796697587	cmd	Luciano	16	40035	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796697588	cmd	Luciano	16	40036	dungeon.are	standing	100	0	-	east		A tidal cistern //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1796697589	cmd	Luciano	16	40036	dungeon.are	standing	100	0	-	cast	'colour spray' foe	A champion sea-lion appears to be blinded. // Your colour spray DISEMBOWELS a champion sea-lion! [-42]	-	-
