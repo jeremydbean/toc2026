@@ -39287,3 +39287,21 @@
 1796750719	laid	-	0	0	-	967	herb	40	a clove	17169	highland.are	scatter
 1796750720	cmd	Ravagger	15	2448	dresden.are	standing	100	0	-	south		First Pier. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
 1796750724	cmd	Ravagger	15	2448	dresden.are	standing	100	0	-	south		You need a boat to go there, or to fly.	-	-
+1796750726	cmd	Ravagger	15	2446	dresden.are	standing	100	0	-	north		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750728	cmd	Ravagger	15	2447	dresden.are	standing	100	0	-	east		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750733	area	Ravagger	15	2578	limbo.are	dresden.are	limbo.are	325	east
+1796750733	cmd	Ravagger	15	2578	limbo.are	standing	100	0	-	east		Path along the river. //   You walk along the path beside the river.  The bustle from the docks can be // heard from the west, and an oak door leads east into the southeast guardpost	-	+
+1796750744	area	Ravagger	15	2447	dresden.are	limbo.are	dresden.are	11	west
+1796750744	cmd	Ravagger	15	2447	dresden.are	standing	100	0	-	west		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750746	cmd	Ravagger	15	2446	dresden.are	standing	100	0	-	west		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750747	cmd	Ravagger	15	2448	dresden.are	standing	100	0	-	south		First Pier. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750749	cmd	Ravagger	15	2448	dresden.are	standing	100	0	-	south		You need a boat to go there, or to fly.	-	-
+1796750750	cmd	Ravagger	15	2446	dresden.are	standing	100	0	-	north		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750752	cmd	Ravagger	15	2447	dresden.are	standing	100	0	-	east		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750754	cmd	Ravagger	15	2446	dresden.are	standing	100	0	-	west		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750756	refused	Ravagger	15	2446	dresden.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796750758	spotted	Ravagger	15	2450	dresden.are	885	component	57	a trolls fingernail	1295	1	scatter	arrive
+1796750758	cmd	Ravagger	15	2450	dresden.are	standing	100	0	-	west		Jerry's Boatshop. //   You are in side a very large building.  There are all types of boats in // the many racks.  Most common are canoes.  You see a very large older man	-	+
+1796750763	cmd	Ravagger	15	2450	dresden.are	standing	100	0	-	consider	cap	Don't even think about it.	-	-
+1796750764	laid	-	0	0	-	971	herb	49	a pomegranate	17154	highland.are	scatter
+1796750764	laid	-	0	0	-	972	herb	36	a belladonna plant	17286	highland.are	scatter
