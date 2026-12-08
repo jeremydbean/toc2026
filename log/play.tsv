@@ -36380,3 +36380,7 @@
 1796688280	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	spee	You can't practice that.	-	-
 1796688281	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	slee	You practice sleep.	-	-
 1796688284	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 57 learned, 53 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
+1796688293	area	Luciano	13	30643	hyrule.are	dresden.are	hyrule.are	182	goto
+1796688293	cmd	Luciano	13	30643	hyrule.are	standing	100	1	-	goto	flame	Level 9: Northeastern Sanctum //   Scorch marks and a lingering cold presence fill this remote corner room, // set where the eye of the mountain's skull would be. Stone blocks stand in	-	+
+1796688298	cmd	Luciano	13	30643	hyrule.are	standing	100	5	-	goto	flame the fire	No place like that around.	-	-
+1796688301	cmd	Luciano	13	30643	hyrule.are	standing	100	5	-	goto	'flame the'	No place like that around.	-	-
