@@ -38037,3 +38037,9 @@
 1796699309	laid	-	0	0	-	1119	component	72	a minotaur's ear	20506	emerald.are	scatter
 1796699452	laid	-	0	0	-	1120	herb	45	a sarsaparilla vine	29422	world.are	scatter
 1796699452	laid	-	0	0	-	1121	component	66	a strand of hair	7668	ultima.are	scatter
+1796699538	cmd	Luciano	17	40075	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1796699539	cmd	Luciano	17	40075	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796699544	cmd	Luciano	17	40076	dungeon.are	standing	100	0	-	east		A temple hall knee-deep in water //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1796699545	laid	-	0	0	-	1123	component	58	some pixie dust	10284	tritia.are	scatter
+1796699545	cmd	Luciano	17	40076	dungeon.are	standing	100	0	-	kill	foe	The triton lieutenant parries your attack. // Your pound hits the triton lieutenant. [-10] // Your pound wounds the triton lieutenant. [-20]	-	-
+1796699548	cmd	Luciano	17	40076	dungeon.are	fighting	96	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the triton lieutenant! [-82]	-	-
