@@ -39790,3 +39790,17 @@
 1796752200	cmd	Ravagger	15	24339	chess.are	standing	86	0	-	open	w	It's locked.	-	-
 1796752203	cmd	Ravagger	15	24339	chess.are	standing	86	0	-	unlock	w	*Click*	-	-
 1796752205	cmd	Ravagger	15	24339	chess.are	standing	86	0	-	open	w	Ok.	-	-
+1796752206	cmd	Ravagger	15	24377	chess.are	standing	86	0	-	west		The White Queen's Chamber //   You are in a small chamber, containing only a bed, basin, // mirror and braided rug.  Despite being very small, it looks comfortable	-	+
+1796752210	cmd	Ravagger	15	24377	chess.are	standing	86	0	-	open	d	Ok.	-	-
+1796752212	cmd	Ravagger	15	24377	chess.are	standing	86	0	-	scan		You don't see anything near you.	-	-
+1796752213	cmd	Ravagger	15	24378	chess.are	standing	86	0	-	down		The Landing //   You drop down from the trap-door, and land on soft dirt.  You  // seem to be inside some sort of enclave, and you see an underground river 	-	+
+1796752219	cmd	Ravagger	15	24380	chess.are	standing	86	0	-	east		The Dock //   As you step onto the dock, it sags crazily and settles more  // firmly into the river.  A sudden bright light shines out from upriver, 	-	+
+1796752224	cmd	Ravagger	15	24382	chess.are	standing	86	0	-	north		The Sulking Swan //   The sulking swan is a large wooden craft, carved to the exact  // likeness of a swan.  Its wooden sides thump hollowly against the tunnel 	-	+
+1796752227	cmd	Ravagger	15	24382	chess.are	standing	86	0	-	consider	fi	The flying Fish is far below your level. // The flying Fish has about a third of your hit points. // Blow for blow, you would need about 3 rounds to bring the flying Fish down; it would need over a hundred rounds for you.	-	+
+1796752231	cmd	Ravagger	15	24383	chess.are	standing	86	0	-	north		The Underground River //   You bob along lazily in the strange craft, spinning in complete  // circles at points, but always headed downstream.  In the distance you see 	-	+
+1796752233	cmd	Ravagger	15	24384	chess.are	standing	86	0	-	north		Arrival //   The Sulking Swan heads directly to its berth, lining up alongside  // the wooden platform.  Ropes move of their own accord, rising from the 	-	+
+1796752234	cmd	Ravagger	15	24385	chess.are	standing	86	0	-	east		The Second Dock //   You decide that this dock is much sturdier than the first, and it  // feels quite nice to stand on firm ground again.  The boat is tied to the 	-	+
+1796752236	cmd	Ravagger	15	24386	chess.are	standing	86	0	-	east		The Entrance Hall //   You find yourself standing at the beginning of a giant entrance  // hall.  A fine red carpet leads north, and extravagant silks line the 	-	+
+1796752240	area	Ravagger	15	4207	dresden.are	chess.are	dresden.are	309	recall
+1796752240	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796752242	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	sleep		You go to sleep.	-	-
