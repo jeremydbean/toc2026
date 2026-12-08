@@ -36566,3 +36566,20 @@
 1796689189	laid	-	0	0	-	1022	component	79	a glass container of cobwebs	1403	htower.are	scatter
 1796689259	laid	-	0	0	-	1023	herb	43	a sprig of hyssop	2485	dresden.are	scatter
 1796689259	laid	-	0	0	-	1024	component	56	a dragons claw	1127	shire.are	scatter
+1796689298	cmd	Luciano	13	40007	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796689299	cmd	Luciano	13	40007	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796689304	cmd	Luciano	13	40007	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796689307	cmd	Luciano	13	40008	dungeon.are	standing	100	0	-	east		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1796689308	cmd	Luciano	13	40008	dungeon.are	standing	100	0	-	cast	'shocking grasp' foe	Your shocking grasp injures the wolf. [-13]	-	-
+1796689311	cmd	Luciano	13	40008	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp injures the wolf. [-14]	-	-
+1796689313	cmd	Luciano	13	40008	dungeon.are	fighting	96	0	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES the wolf! [-51]	-	-
+1796689316	got	Luciano	13	40008	dungeon.are	39834	a Fine torc	armor	13	66352	autoloot	corpse of the wolf
+1796689316	coin	Luciano	13	40008	dungeon.are	+1	loot	autoloot	corpse of the wolf	344390
+1796689316	coin	Luciano	13	40008	dungeon.are	+24	loot	cast	corpse of the wolf	344414
+1796689316	cmd	Luciano	13	40008	dungeon.are	fighting	93	1	fight	cast	'shocking grasp'	Your shocking grasp injures the wolf. [-16] // The wolf is DEAD!! // You receive 242 experience points (121 of them rested).	-	+
+1796689317	laid	-	0	0	-	1027	component	86	an inert gelatinous cube	13066	lakes.are	scatter
+1796689319	cmd	Luciano	13	40008	dungeon.are	standing	95	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (5/21 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 5), 1090 experience, 0 quest points.	-	+
+1796689319	cmd	Luciano	13	40008	dungeon.are	standing	95	0	-	wear	torc	You wear a Fine torc around your neck.	-	-
+1796689320	cmd	Luciano	13	40011	dungeon.are	standing	95	0	-	north		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689320	cmd	Luciano	13	40012	dungeon.are	standing	95	0	-	north		A frozen stair going down //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.  Steps cut into the ice spiral	-	+
+1796689321	cmd	Luciano	13	40012	dungeon.are	standing	95	0	-	cast	'shocking grasp' foe	Your shocking grasp mauls Calloway the Stair-Sworn. [-22]	-	-
