@@ -39714,3 +39714,17 @@
 1796751978	cmd	Ravagger	15	24303	chess.are	standing	100	0	-	down		The Stone Staircase //   You find yourself in a rough stone staircase, which winds around // a smooth core of stone, descending deeper into the bowels of the earth.	-	+
 1796751979	cmd	Ravagger	15	24304	chess.are	standing	100	0	-	down		Down..Down..Down.. //   Your descent picks up speed, and you trip over an unseen obstacle // in the stairway!  As you tumble, the stairs start to become narrower and	-	+
 1796751981	cmd	Ravagger	15	24305	chess.are	standing	100	0	-	down		The Slide //   You come out of the last spin, and are abruptly deposited on a // slide made of some slick metal.  You descend rapidy, being abruptly slammed	-	+
+1796751985	cmd	Ravagger	15	24306	chess.are	standing	100	0	-	down		The Ledge //   You pop out of the slide, sail through the air for several long // moments, crash into the side of a cavern, and land on a ledge in a	-	+
+1796751988	cmd	Ravagger	15	24307	chess.are	standing	100	0	-	down		The Ladder //   You are on a simple wooden ladder, which has been bolted by means // of small metal hooks to the cavern wall.  The ledge is above you, and the	-	+
+1796751997	cmd	Ravagger	15	24307	chess.are	standing	100	0	-	look	si	It looks like a boring silver key.	-	-
+1796752003	cmd	Ravagger	15	24307	chess.are	standing	100	0	-	look	sign	        *  Chessboard Area    * //         *      Written by     * //         *  Aten of GenericMUD *	-	-
+1796752005	cmd	Ravagger	15	24312	chess.are	standing	100	0	-	down		The Black Square //   You are standing on a highly polished black marble tile, which // extends about six feet in either direction.	-	+
+1796752008	cmd	Ravagger	15	24313	chess.are	standing	100	0	-	east		The White Square //   You are standing on a highly polished white marble tile, which // extends about six feet in either direction.	-	+
+1796752009	cmd	Ravagger	15	24314	chess.are	standing	100	0	-	east		The Black Square //   You are standing on a highly polished black marble tile, which // extends about six feet in either direction.	-	+
+1796752012	cmd	Ravagger	15	24314	chess.are	standing	100	0	-	consider	pa	The Black Pawn is far below your level. // The Black Pawn has about a third of your hit points. // Blow for blow, you would need about 3 rounds to bring the Black Pawn down; it would need over a hundred rounds for you.	-	+
+1796752014	cmd	Ravagger	15	24314	chess.are	standing	100	0	-	kill	pa	Your punch injures the Black Pawn. // Your punch hits the Black Pawn.	-	-
+1796752017	cmd	Ravagger	15	24314	chess.are	fighting	100	0	fight	kick		Your kick scratches the Black Pawn.	-	-
+1796752020	cmd	Ravagger	15	24314	chess.are	fighting	100	0	fight	kick		Your kick scratches the Black Pawn.	-	-
+1796752022	got	Ravagger	15	24314	chess.are	24305	a pawn's potion	potion	3	120	autoloot	corpse of the Black Pawn
+1796752022	coin	Ravagger	15	24314	chess.are	+6	loot	(violence)	corpse of the Black Pawn	10035221
+1796752025	cmd	Ravagger	15	24315	chess.are	standing	100	0	-	east		The White Square //   You are standing on a highly polished white marble tile, which // extends about six feet in either direction.	-	+
