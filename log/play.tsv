@@ -38218,3 +38218,28 @@
 1796699954	cmd	Luciano	18	40080	dungeon.are	standing	94	0	-	north		A collapsed sea cave //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
 1796699955	cmd	Luciano	18	40081	dungeon.are	standing	94	0	-	north		A dripping grotto //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
 1796699958	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	east		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796699962	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	unlock	eas	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1796699967	cmd	Luciano	18	40086	dungeon.are	standing	94	2	-	owhere	tarnished	[  1]               a tarnished vault key [39800] in room [40083]. // [  2]                a tarnished gold key [ 2299] carried by the Great Red Dragon. Room [ 2226]	-	-
+1796699973	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	at	40063 get all	I see nothing here.	-	-
+1796699979	got	Luciano	18	40083	dungeon.are	39800	a tarnished vault key	key	1	0	at	the floor
+1796699979	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	at	40083 get all	You get a tarnished vault key.	-	-
+1796699983	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	unlock	east	*Click*	-	-
+1796699985	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	open	east	Ok.	-	-
+1796699986	cmd	Luciano	18	40087	dungeon.are	standing	94	0	-	east		A sealed tide vault //   The water here is very still and very black.  Carvings of fish-headed // figures line the walls, worn smooth by the water.  An iron-bound chest	-	+
+1796699988	got	Luciano	18	40087	dungeon.are	39901	a flawed ruby	treasure	6	1224	get	an iron-bound chest
+1796699988	got	Luciano	18	40087	dungeon.are	39834	an amulet of Elestair	armor	17	173536	get	an iron-bound chest
+1796699988	coin	Luciano	18	40087	dungeon.are	+260300	loot	get	an iron-bound chest	1040510
+1796699988	achieved	Luciano	18	40087	dungeon.are	carry-one-platinum	5	270	get
+1796699988	cmd	Luciano	18	40087	dungeon.are	standing	94	0	-	get	all chest	You get a flawed ruby from an iron-bound chest. // You get an amulet of Elestair from an iron-bound chest. // About the same as a Sound torc.	-	+
+1796699991	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	west		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796699991	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	south		Alas, you cannot go that way.	-	-
+1796699994	cmd	Luciano	18	40081	dungeon.are	standing	94	0	-	west		A dripping grotto //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1796699997	cmd	Luciano	18	40080	dungeon.are	standing	94	0	-	south		A collapsed sea cave //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1796699997	cmd	Luciano	18	40079	dungeon.are	standing	94	0	-	south		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.	-	+
+1796699997	cmd	Luciano	18	40076	dungeon.are	standing	94	0	-	south		A temple hall knee-deep in water //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1796699997	cmd	Luciano	18	40077	dungeon.are	standing	94	0	-	east		A tidal cistern //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1796699998	cmd	Luciano	18	40069	dungeon.are	standing	94	0	-	east		A drowned chapel //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.	-	+
+1796699998	cmd	Luciano	18	40070	dungeon.are	standing	94	0	-	south		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796700001	cmd	Luciano	18	40070	dungeon.are	standing	94	0	-	unlock	east	*Click*	-	-
+1796700003	cmd	Luciano	18	40070	dungeon.are	standing	94	0	-	open	east	Ok.	-	-
+1796700004	cmd	Luciano	18	40071	dungeon.are	standing	94	0	-	east		A sealed tide vault //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.  An iron-bound chest	-	+
