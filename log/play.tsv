@@ -37041,3 +37041,8 @@
 1796692335	laid	-	0	0	-	1180	component	65	a dragon's scale	7660	ultima.are	scatter
 1796692405	laid	-	0	0	-	1181	herb	43	a sprig of hyssop	10284	tritia.are	scatter
 1796692405	laid	-	0	0	-	1182	component	66	a strand of hair	5362	mirror.are	scatter
+1796692461	laid	-	0	0	-	1183	herb	43	a sprig of hyssop	11012	ancala.are	scatter
+1796692463	cmd	Luciano	15	40037	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796692464	cmd	Luciano	15	40036	dungeon.are	standing	100	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1796692465	cmd	Luciano	15	40035	dungeon.are	standing	100	0	-	west		A chamber of frozen pillars //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1796692466	cmd	Luciano	15	40035	dungeon.are	standing	100	0	-	kill	foe	Your pierce misses the cryohydra. [-0] // Your pierce scratches the cryohydra. [-3]	-	-
