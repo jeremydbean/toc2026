@@ -83,10 +83,12 @@ def make(mud, name: str, **fields) -> None:
 
 
 def socket_lines(text: str) -> list[tuple[int, int, int, int]]:
-    """Every 'socket' affect in a player file: level, duration, modifier,
-    location."""
+    """Every socket in a player file: level, duration, modifier, location.
+    A hidden affix (Dec 7, 2026) rides the same 'socket' affect at level
+    300 and up (DLOOT_HIDDEN_LEVEL_BASE) and is not a socket."""
     return [tuple(map(int, m.groups())) for m in
-            re.finditer(r"^AffD 'socket' (-?\d+) (-?\d+) (-?\d+) (-?\d+) -?\d+ -?\d+$", text, re.M)]
+            re.finditer(r"^AffD 'socket' (-?\d+) (-?\d+) (-?\d+) (-?\d+) -?\d+ -?\d+$", text, re.M)
+            if int(m.group(1)) < 300]
 
 
 def listing(text: str) -> list[str]:
