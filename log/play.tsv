@@ -36793,3 +36793,10 @@
 1796689921	cmd	Luciano	14	40002	dungeon.are	standing	100	0	-	west		A Healing Room //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.  This is a healing room.  Nothing	-	+
 1796689923	cmd	Luciano	14	40013	dungeon.are	standing	100	0	-	north		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
 1796689924	cmd	Luciano	14	40013	dungeon.are	standing	100	0	-	cast	'shocking grasp' foe	Your shocking grasp grazes the giant troll. [-5]	-	-
+1796689927	cmd	Luciano	14	40013	dungeon.are	fighting	97	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796689929	laid	-	0	0	-	1075	herb	35	a sprig of angelica	7445	sewer.are	scatter
+1796689929	laid	-	0	0	-	1076	herb	50	a head of cabbage	7399	sewer.are	scatter
+1796689929	cmd	Luciano	14	40013	dungeon.are	fighting	95	0	fight	cast	'shocking grasp'	Your shocking grasp hits the giant troll. [-11]	-	-
+1796689932	cmd	Luciano	14	40013	dungeon.are	fighting	95	0	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS the giant troll! [-41]	-	-
+1796689935	cmd	Luciano	14	40013	dungeon.are	fighting	95	0	fight	cast	'shocking grasp'	Your shocking grasp grazes the giant troll. [-7]	-	-
+1796689938	cmd	Luciano	14	40013	dungeon.are	fighting	95	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
