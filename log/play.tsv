@@ -37340,3 +37340,12 @@
 1796695364	laid	-	0	0	-	918	herb	40	a clove	13279	solace.are	scatter
 1796695364	laid	-	0	0	-	919	herb	47	a sprig of saffron	13223	solace.are	scatter
 1796695559	laid	-	0	0	-	922	herb	41	a sprig of mistletoe	9603	newthalo.are	scatter
+1796695609	cmd	Luciano	15	40010	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
+1796695610	cmd	Luciano	15	40010	dungeon.are	sleeping	46	0	-	wake		You wake and stand up.	-	-
+1796695611	cmd	Luciano	15	40010	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
+1796695612	cmd	Luciano	15	40010	dungeon.are	sleeping	46	0	-	wake		You wake and stand up.	-	-
+1796695613	cmd	Luciano	15	40010	dungeon.are	standing	46	0	-	restore	self	Luciano restored.	-	-
+1796695614	cmd	Luciano	15	40010	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1796695616	laid	-	0	0	-	923	component	72	a minotaur's ear	6201	arac.are	scatter
+1796695616	cmd	Luciano	15	40010	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796695617	cmd	Luciano	15	40010	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
