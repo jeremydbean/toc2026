@@ -37643,3 +37643,11 @@
 1796697587	cmd	Luciano	16	40035	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796697588	cmd	Luciano	16	40036	dungeon.are	standing	100	0	-	east		A tidal cistern //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
 1796697589	cmd	Luciano	16	40036	dungeon.are	standing	100	0	-	cast	'colour spray' foe	A champion sea-lion appears to be blinded. // Your colour spray DISEMBOWELS a champion sea-lion! [-42]	-	-
+1796697592	cmd	Luciano	16	40036	dungeon.are	fighting	94	0	fight	cast	'colour spray'	Your colour spray *** DEVASTATES *** a champion sea-lion! [-63]	-	-
+1796697595	cmd	Luciano	16	40036	dungeon.are	fighting	93	0	fight	cast	'colour spray'	Your colour spray scratches a champion sea-lion. [-4]	-	-
+1796697597	cmd	Luciano	16	40036	dungeon.are	fighting	86	0	fight	cast	'colour spray'	Your colour spray mauls a champion sea-lion. [-24]	-	-
+1796697600	coin	Luciano	16	40036	dungeon.are	+2	loot	autoloot	corpse of a champion sea-lion	779378
+1796697600	cmd	Luciano	16	40036	dungeon.are	fighting	82	1	fight	cast	'colour spray'	Your colour spray hits a champion sea-lion. [-12] // A champion sea-lion is DEAD!! // You receive 151 experience points.	-	+
+1796697603	cmd	Luciano	16	40036	dungeon.are	fighting	76	0	fight	dungeon		The Sunken Halls, floor 2 of 4 at level 16 (5/17 cleared), 53 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1796697604	cmd	Luciano	16	40036	dungeon.are	fighting	76	0	fight	kill	foe	You do the best you can!	-	-
+1796697604	cmd	Luciano	16	40036	dungeon.are	fighting	76	0	fight	cast	'colour spray'	Your colour spray MANGLES the triton sergeant! [-53]	-	-
