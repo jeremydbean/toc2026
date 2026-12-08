@@ -36476,3 +36476,8 @@
 1796688509	cmd	Luciano	13	4652	dresden.are	standing	100	0	-	gain		Freddy Krugar tells you 'I teach heroes only.  Come back at level 51.'	-	-
 1796688544	area	Luciano	13	39800	dungeon.are	dresden.are	dungeon.are	69	goto
 1796688544	cmd	Luciano	13	39800	dungeon.are	standing	100	1	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796688547	cmd	Luciano	13	39800	dungeon.are	standing	100	0	-	gain		You can't do that here.	-	-
+1796688547	laid	-	0	0	-	994	component	72	a minotaur's ear	2601	arena.are	scatter
+1796688549	cmd	Luciano	13	40000	dungeon.are	standing	100	7	-	dungeon	enter	Found for you: a Frayed bracer. // About the same as a Cracked armband. // Hollis Vane unlocks the grille.  "Halls of the Long Winter," he says.	-	+
+1796688550	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	affect		You are affected by: // Spell: 'giant strength'. // Spell: 'armor'.	-	+
+1796688551	cmd	Luciano	13	40000	dungeon.are	standing	100	0	-	skills		Level  1: dagger              83%      recall              50%       // Level  2: wands               16%       // Level  3: scrolls             16%      	-	+
