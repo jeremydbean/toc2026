@@ -36363,3 +36363,7 @@
 1796688237	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain		group              cost  group              cost  group              cost  // mage protective    5     enchantment        5     beguiling          3      // skill              cost  skill              cost  skill              cost 	-	+
 1796688239	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	maage prot	Danko the mystic knight tells you 'I do not know that skill.'	-	-
 1796688244	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	mage pro	Danko the mystic knight tells you 'That costs 5 training sessions, and you have 3.' // Training sessions come with each level; GAIN CONVERT turns 10 practices into one (you have 0).	-	-
+1796688250	cmd	Luciano	13	4301	dresden.are	standing	97	15	-	set	char self train 30	You now have 30 Trains.	-	-
+1796688254	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	mage pro	Danko the mystic knight trains you in the art of mage protective	-	-
+1796688255	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain		group              cost  group              cost  group              cost  // enchantment        5     beguiling          3      // skill              cost  skill              cost  skill              cost 	-	+
+1796688257	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	beg	Danko the mystic knight trains you in the art of beguiling	-	-
