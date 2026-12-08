@@ -37414,3 +37414,23 @@
 1796696210	laid	-	0	0	-	947	component	81	a vial of squid ink	8850	kerofk.are	scatter
 1796696280	laid	-	0	0	-	948	herb	48	an alfalfa sprout	2134	hood.are	scatter
 1796696280	laid	-	0	0	-	949	component	87	a vial of grey ooze	7840	valley.are	scatter
+1796696307	cmd	Luciano	16	40014	dungeon.are	sleeping	100	0	-	inventory		You are carrying: // ( 2) a mana draught // ( 2) a healing draught	-	+
+1796696309	cmd	Luciano	16	40014	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796696310	cmd	Luciano	16	40015	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.	-	+
+1796696311	cmd	Luciano	16	40015	dungeon.are	standing	100	0	-	cast	'colour spray' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796696311	cmd	Luciano	16	40015	dungeon.are	standing	100	0	-	kill	foe	Your pound scratches the triton lieutenant. [-1] // Your pound wounds the triton lieutenant. [-18] // Your pound scratches the triton lieutenant. [-3]	-	-
+1796696314	cmd	Luciano	16	40015	dungeon.are	fighting	100	0	fight	cast	'colour spray'	Your not skilled enough yet, best go practice some more.	-	-
+1796696316	cmd	Luciano	16	40015	dungeon.are	fighting	98	0	fight	cast	'colour spray'	Your not skilled enough yet, best go practice some more.	-	-
+1796696318	cmd	Luciano	16	40015	dungeon.are	fighting	96	0	fight	drop	all.sub	You drop a sub issue dagger. // A sub issue dagger burst into flames as it hits the ground. // You drop a sub issue shield.	-	+
+1796696319	cmd	Luciano	16	40015	dungeon.are	fighting	96	0	fight	cast	'colour spray'	Your not skilled enough yet, best go practice some more.	-	-
+1796696322	cmd	Luciano	16	40015	dungeon.are	fighting	96	0	fight	cast	'colour spray'	Your not skilled enough yet, best go practice some more.	-	-
+1796696323	got	Luciano	16	40015	dungeon.are	39838	a scroll of plain sight	scroll	16	40832	autoloot	corpse of the triton lieutenant
+1796696323	coin	Luciano	16	40015	dungeon.are	+2	loot	autoloot	corpse of the triton lieutenant	779072
+1796696323	coin	Luciano	16	40015	dungeon.are	+28	loot	(violence)	corpse of the triton lieutenant	779100
+1796696323	cmd	Luciano	16	40015	dungeon.are	standing	94	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (11/18 cleared), 74 min left. // The stair down is in A stair going down, 1 room away: head east from here, then go DOWN. // This run: +0.7 levels (cap 5), 1629 experience, 0 quest points.	-	+
+1796696324	cmd	Luciano	16	40016	dungeon.are	standing	94	0	-	west		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
+1796696325	cmd	Luciano	16	40016	dungeon.are	standing	94	0	-	kill	foe	Your pound hits the guardian naga. [-11] // The guardian naga dodges your attack. // Your pound hits the guardian naga. [-10]	-	-
+1796696327	laid	-	0	0	-	955	herb	46	a juniper berry	29094	korzath1.are	scatter
+1796696327	laid	-	0	0	-	956	herb	52	an asparagus shoot	29053	korzath1.are	scatter
+1796696328	cmd	Luciano	16	40016	dungeon.are	fighting	94	0	fight	cast	'colour spray'	Your not skilled enough yet, best go practice some more.	-	-
+1796696330	cmd	Luciano	16	40016	dungeon.are	fighting	94	0	fight	cast	'colour spray'	Your not skilled enough yet, best go practice some more.	-	-
