@@ -36625,3 +36625,24 @@
 1796689531	cmd	Luciano	13	40014	dungeon.are	standing	100	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
 1796689532	cmd	Luciano	13	40014	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the brown bear. [-2] // Your pierce scratches the brown bear. [-1] // Your pierce misses the brown bear. [-0]	-	-
 1796689535	cmd	Luciano	13	40014	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796689538	cmd	Luciano	13	40014	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES the brown bear! [-51]	-	-
+1796689541	got	Luciano	13	40014	dungeon.are	39940	a chipped sapphire	treasure	1	1	autoloot	corpse of the brown bear
+1796689541	coin	Luciano	13	40014	dungeon.are	+1	loot	autoloot	corpse of the brown bear	344463
+1796689541	coin	Luciano	13	40014	dungeon.are	+18	loot	cast	corpse of the brown bear	344481
+1796689541	cmd	Luciano	13	40014	dungeon.are	fighting	100	1	fight	cast	'shocking grasp'	Your shocking grasp hits the brown bear. [-11] // The brown bear is DEAD!! // You receive 100 experience points.	-	+
+1796689544	cmd	Luciano	13	40014	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (8/21 cleared), 104 min left. // The stair down is in A frozen stair going down, 2 rooms away: head east from here, then go DOWN. // This run: +0.9 levels (cap 5), 1900 experience, 0 quest	-	+
+1796689544	cmd	Luciano	13	40015	dungeon.are	standing	100	0	-	north		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.	-	+
+1796689545	cmd	Luciano	13	40014	dungeon.are	standing	100	0	-	south		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796689546	cmd	Luciano	13	40007	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796689548	cmd	Luciano	13	40023	dungeon.are	standing	100	0	-	south		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689549	cmd	Luciano	13	40023	dungeon.are	standing	100	0	-	cast	'shocking grasp' foe	Your shocking grasp MUTILATES a wolf! [-40]	-	-
+1796689552	level	Luciano	14	40023	dungeon.are	13	14	M	0	30809	1507	cast
+1796689552	got	Luciano	14	40023	dungeon.are	39826	Sturdy sandals	armor	14	71456	autoloot	corpse of a wolf
+1796689552	got	Luciano	14	40023	dungeon.are	39837	a pale mana draught	potion	14	35728	autoloot	corpse of a wolf
+1796689552	coin	Luciano	14	40023	dungeon.are	+1	loot	autoloot	corpse of a wolf	344482
+1796689552	coin	Luciano	14	40023	dungeon.are	+20	loot	cast	corpse of a wolf	344502
+1796689552	cmd	Luciano	14	40023	dungeon.are	fighting	100	32	fight	cast	'shocking grasp'	Your shocking grasp MANGLES a wolf! [-56] // A wolf is DEAD!! // You receive 100 experience points.	-	+
+1796689555	cmd	Luciano	14	40023	dungeon.are	standing	97	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (9/21 cleared), 104 min left. // The stair down is in A frozen stair going down, 4 rooms away: head north from here, then go DOWN. // This run: +0.9 levels (cap 5), 2000 experience, 0 ques	-	+
+1796689555	cmd	Luciano	14	40023	dungeon.are	standing	97	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          7 mana   // Level  3: armor                10 mana  	-	+
+1796689555	cmd	Luciano	14	40024	dungeon.are	standing	97	0	-	east		A frozen gallery //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1796689556	cmd	Luciano	14	40024	dungeon.are	standing	97	0	-	cast	'shocking grasp' foe	Your shocking grasp DISMEMBERS the giant! [-46]	-	-
