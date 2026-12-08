@@ -39667,3 +39667,7 @@
 1796751831	laid	-	0	0	-	1039	herb	43	a sprig of hyssop	9570	newthalo.are	scatter
 1796751831	laid	-	0	0	-	1040	component	84	a vial of froghemoth saliva	803	club.are	scatter
 1796751836	cmd	Ravagger	15	28103	azeroth.are	standing	73	0	-	recall		The Gods have forsaken you.	-	-
+1796751838	cmd	Ravagger	15	28103	azeroth.are	standing	73	0	-	look		Inside the Barracks //   You are surrounded by several large buildings and a sea of tents holding // the Orcish army. You see what appears to be some new recruits being	-	+
+1796751840	cmd	Ravagger	15	28108	azeroth.are	standing	73	0	-	west		Inside a Building //   Here, new Orcish recruits are being trained in the arts of war. There is // a weapons rack on the wall and a miniature obstacle course in the center	-	+
+1796751842	death	Ravagger	15	28108	azeroth.are	mob 28114 An Ogre Mage	killer_lvl=45 last=139 pound hp_before=-8 from=28114 age=0s big=139 pound from=28114 age=0s max_hp=199 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=294 burst_secs=1 cause=(violence)
+1796751842	area	Ravagger	15	4216	dresden.are	azeroth.are	dresden.are	155	death
