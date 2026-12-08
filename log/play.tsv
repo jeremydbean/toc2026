@@ -38043,3 +38043,22 @@
 1796699545	laid	-	0	0	-	1123	component	58	some pixie dust	10284	tritia.are	scatter
 1796699545	cmd	Luciano	17	40076	dungeon.are	standing	100	0	-	kill	foe	The triton lieutenant parries your attack. // Your pound hits the triton lieutenant. [-10] // Your pound wounds the triton lieutenant. [-20]	-	-
 1796699548	cmd	Luciano	17	40076	dungeon.are	fighting	96	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the triton lieutenant! [-82]	-	-
+1796699551	coin	Luciano	17	40076	dungeon.are	+2	loot	autoloot	corpse of the triton lieutenant	779792
+1796699551	coin	Luciano	17	40076	dungeon.are	+34	loot	cast	corpse of the triton lieutenant	779826
+1796699551	cmd	Luciano	17	40076	dungeon.are	fighting	94	1	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the triton lieutenant! [-90] // The triton lieutenant is DEAD!! // You receive 128 experience points.	-	+
+1796699552	census	-	0	0	-	herbs=79/150 components=38/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=1 secs=900
+1796699554	cmd	Luciano	17	40076	dungeon.are	standing	94	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (13/23 cleared), 21 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 5), 5504 experience, 95 quest points.	-	+
+1796699554	cmd	Luciano	17	40079	dungeon.are	standing	94	0	-	north		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.	-	+
+1796699554	cmd	Luciano	17	40080	dungeon.are	standing	94	0	-	north		A collapsed sea cave //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1796699555	cmd	Luciano	17	40080	dungeon.are	standing	94	0	-	cast	'lightning bolt' foe	Your lightning bolt *** DEVASTATES *** the triton archer! [-65]	-	-
+1796699558	cmd	Luciano	17	40080	dungeon.are	fighting	91	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the triton archer! [-75]	-	-
+1796699560	level	Luciano	18	40080	dungeon.are	17	18	M	0	39698	1944	(violence)
+1796699560	got	Luciano	18	40080	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of the triton archer
+1796699560	coin	Luciano	18	40080	dungeon.are	+2	loot	autoloot	corpse of the triton archer	779828
+1796699560	coin	Luciano	18	40080	dungeon.are	+32	loot	(violence)	corpse of the triton archer	779860
+1796699561	cmd	Luciano	18	40080	dungeon.are	standing	87	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1796699561	cmd	Luciano	18	40080	dungeon.are	standing	87	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (14/23 cleared), 20 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 5), 5614 experience, 95 quest points.	-	+
+1796699561	cmd	Luciano	18	40080	dungeon.are	standing	87	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796699562	cmd	Luciano	18	40081	dungeon.are	standing	87	0	-	north		A dripping grotto //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1796699563	cmd	Luciano	18	40086	dungeon.are	standing	87	0	-	east		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796699564	cmd	Luciano	18	40086	dungeon.are	standing	87	0	-	kill	foe	A sea beast parries your attack. // Your pound mauls a sea beast. [-21] // A sea beast dodges your attack.	-	-
