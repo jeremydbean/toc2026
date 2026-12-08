@@ -36611,3 +36611,17 @@
 1796689471	laid	-	0	0	-	1031	herb	46	a juniper berry	1388	htower.are	scatter
 1796689471	laid	-	0	0	-	1032	herb	34	an amaranth plant	1469	htower.are	scatter
 1796689471	laid	-	0	0	-	1033	component	65	a dragon's scale	29270	korzath2.are	scatter
+1796689516	cmd	Luciano	13	40012	dungeon.are	sleeping	96	0	-	restore	self		-	-
+1796689517	cmd	Luciano	13	40012	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796689518	cmd	Luciano	13	40011	dungeon.are	standing	100	0	-	south		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689520	cmd	Luciano	13	40011	dungeon.are	standing	100	0	-	cast	'shocking grasp' foe	Your shocking grasp DISMEMBERS the brown bear! [-46]	-	-
+1796689522	cmd	Luciano	13	40011	dungeon.are	fighting	98	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796689525	cmd	Luciano	13	40011	dungeon.are	fighting	98	0	fight	cast	'shocking grasp'	Your shocking grasp wounds the brown bear. [-18]	-	-
+1796689528	got	Luciano	13	40011	dungeon.are	39832	a Fine cuff	armor	13	66352	autoloot	corpse of the brown bear
+1796689528	coin	Luciano	13	40011	dungeon.are	+1	loot	autoloot	corpse of the brown bear	344442
+1796689528	coin	Luciano	13	40011	dungeon.are	+20	loot	cast	corpse of the brown bear	344462
+1796689528	cmd	Luciano	13	40011	dungeon.are	fighting	98	1	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS the brown bear! [-44] // The brown bear is DEAD!! // You receive 100 experience points.	-	+
+1796689531	cmd	Luciano	13	40011	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (7/21 cleared), 104 min left. // The stair down is in A frozen stair going down, 1 room away: head north from here, then go DOWN. // This run: +0.8 levels (cap 5), 1800 experience, 0 quest	-	+
+1796689531	cmd	Luciano	13	40014	dungeon.are	standing	100	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1796689532	cmd	Luciano	13	40014	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the brown bear. [-2] // Your pierce scratches the brown bear. [-1] // Your pierce misses the brown bear. [-0]	-	-
+1796689535	cmd	Luciano	13	40014	dungeon.are	fighting	100	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
