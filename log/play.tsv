@@ -39385,3 +39385,13 @@
 1796750942	cmd	Ravagger	15	2431	dresden.are	standing	100	0	-	south		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
 1796750944	cmd	Ravagger	15	2431	dresden.are	standing	100	0	-	open	s	Ok.	-	-
 1796750945	cmd	Ravagger	15	2432	dresden.are	standing	100	0	-	south		Outside the Southern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1796750946	area	Ravagger	15	3505	midennir.are	dresden.are	midennir.are	132	south
+1796750946	cmd	Ravagger	15	3505	midennir.are	standing	100	0	-	south		The Trail to Miden'nir //   You are in a light forest. A path leads south, but the passage to the // east is easy enough. To the west, smoke can be seen rising above the	-	+
+1796750948	cmd	Ravagger	15	3570	midennir.are	standing	100	0	-	west		The Front of the Inn //   You are standing on a well-worn path which opens into a clearing. // An old, wooden building is here with smoke billowing from its	-	+
+1796750949	cmd	Ravagger	15	3574	midennir.are	standing	100	0	-	west		The Woodsman Inn //   You are in the common room of the Woodsman Inn. A thin haze of smoke sits // in the air here. The Inn is often empty, as the forest has become overrun by	-	+
+1796750953	cmd	Ravagger	15	3577	midennir.are	standing	100	0	-	west		The Bard's Table //   You are in a darker corner in the Inn.  A large round table with a few // wooden chairs sits here.  There is a large stain on the table, the remnants	-	+
+1796750956	cmd	Ravagger	15	3577	midennir.are	standing	100	0	-	consider	ba	The bard is well below your level. // The bard has about half your hit points. // Blow for blow, you would need about 6 rounds to bring the bard down; he would need over a hundred rounds for you.	-	+
+1796750959	census	-	0	0	-	herbs=32/150 components=18/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=37 mobs_fought=1 secs=900
+1796750960	cmd	Ravagger	15	3577	midennir.are	standing	100	0	-	kill	bar	Your punch decimates the bard! // Your punch misses the bard.	-	-
+1796750962	cmd	Ravagger	15	3577	midennir.are	fighting	100	0	fight	kill	bar	You do the best you can!	-	-
+1796750967	cmd	Ravagger	15	3577	midennir.are	fighting	100	0	fight	kick		Your kick misses the bard.	-	-
