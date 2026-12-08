@@ -1041,7 +1041,8 @@ void identify_card( CHAR_DATA *ch, OBJ_DATA *obj )
     {
         int pad = IC_WIDTH - (int) strlen( left ) - (int) strlen( slot );
 
-        snprintf( buf, sizeof(buf), "%s%*s%s\n\rItem level %d\n\r", left, UMAX( 1, pad ), "",
+        pad = URANGE( 1, pad, IC_WIDTH );
+        snprintf( buf, sizeof(buf), "%s%*s%s\n\rItem level %d\n\r", left, pad, "",
                   slot, obj->level );
     }
     send_to_char( buf, ch );

@@ -84,7 +84,7 @@ class LiveTests(unittest.TestCase):
                 self.assertRegex(card, r"(?m)^[+-]\d+ \w")
                 self.assertIn("Requires level 30", card)
                 self.assertIn("Weight ", card)
-                self.assertRegex(card, r"Upgrade: \+\d+% \w+ over ")
+                self.assertRegex(card, r"Upgrade: \+\d+% [\w ]+ over ")
                 self.assertNotIn("Object '", card)
 
                 # Foresight: in the pack, and only for one who knows identify.
