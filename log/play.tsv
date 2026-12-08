@@ -37736,3 +37736,25 @@
 1796697761	laid	-	0	0	-	1057	herb	37	a sprig of catnip	13410	hell.are	scatter
 1796697761	laid	-	0	0	-	1058	herb	43	a sprig of hyssop	13435	hell.are	scatter
 1796697763	refused	Luciano	17	40062	dungeon.are	sleeping	75	0	-	stash	put all.potion	In your dreams, or what?	refusal:position	-
+1796697773	cmd	Luciano	17	40062	dungeon.are	sleeping	75	0	-	wake		You wake and stand up.	-	-
+1796697773	cmd	Luciano	17	40062	dungeon.are	standing	75	0	-	stash	put all.potion	You are not carrying that.	-	-
+1796697775	cmd	Luciano	17	40063	dungeon.are	standing	75	0	-	east		A barnacled stair landing //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1796697776	cmd	Luciano	17	40063	dungeon.are	standing	75	0	-	kill	foe	Your pound wounds the triton councellor. [-17] // Your pound scratches the triton councellor. [-3]	-	-
+1796697779	coin	Luciano	17	40063	dungeon.are	+2	loot	autoloot	corpse of the triton councellor	779484
+1796697779	coin	Luciano	17	40063	dungeon.are	+28	loot	cast	corpse of the triton councellor	779512
+1796697779	cmd	Luciano	17	40063	dungeon.are	fighting	69	1	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the triton councellor! [-104] // The triton councellor is DEAD!! // You receive 100 experience points.	-	+
+1796697782	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	wake		You are already standing.	-	-
+1796697782	cmd	Luciano	17	40063	dungeon.are	standing	69	14	-	stash	put potion	You put a mana draught away for safe keeping.	-	-
+1796697782	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	wake		You are already standing.	-	-
+1796697782	cmd	Luciano	17	40063	dungeon.are	standing	69	6	-	stash	put potion	You put a mana draught away for safe keeping.	-	-
+1796697783	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	wake		You are already standing.	-	-
+1796697783	cmd	Luciano	17	40063	dungeon.are	standing	69	6	-	stash	put potion	You put a mana draught away for safe keeping.	-	-
+1796697783	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	wake		You are already standing.	-	-
+1796697783	cmd	Luciano	17	40063	dungeon.are	standing	69	7	-	stash	put potion	You put a healing draught away for safe keeping.	-	-
+1796697784	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	wake		You are already standing.	-	-
+1796697784	cmd	Luciano	17	40063	dungeon.are	standing	69	5	-	stash	put potion	You put a healing draught away for safe keeping.	-	-
+1796697784	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (3/23 cleared), 50 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 5), 4410 experience, 95 quest points.	-	+
+1796697784	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	wake		You are already standing.	-	-
+1796697785	cmd	Luciano	17	40063	dungeon.are	standing	69	5	-	stash	put potion	You put a pale mana draught away for safe keeping.	-	-
+1796697785	cmd	Luciano	17	40063	dungeon.are	standing	69	0	-	wake		You are already standing.	-	-
+1796697785	cmd	Luciano	17	40063	dungeon.are	standing	69	6	-	stash	put potion	You put a pale healing draught away for safe keeping.	-	-
