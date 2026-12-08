@@ -39678,3 +39678,31 @@
 1796751869	cmd	Ravagger	15	4208	dresden.are	standing	0	0	-	scan		The Watcher                        -to the East.	-	-
 1796751904	cmd	Ravagger	15	4208	dresden.are	standing	0	0	-	heal		The healer says 'I offer the following spells:' //   light:   cure light wounds     50 gold //   serious: cure serious wounds  150 gold	-	+
 1796751905	laid	-	0	0	-	1049	component	55	a unicorn horn	15010	campus.are	scatter
+1796751908	cmd	Ravagger	15	4208	dresden.are	standing	7	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796751909	cmd	Ravagger	15	4207	dresden.are	standing	7	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796751910	cmd	Ravagger	15	4202	dresden.are	standing	7	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796751911	cmd	Ravagger	15	4207	dresden.are	standing	7	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796751914	area	Ravagger	15	3700	school.are	dresden.are	school.are	72	up
+1796751914	cmd	Ravagger	15	3700	school.are	standing	7	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796751915	cmd	Ravagger	15	3757	school.are	standing	7	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1796751919	cmd	Ravagger	15	3700	school.are	standing	7	0	-	south		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796751921	cmd	Ravagger	15	3700	school.are	standing	7	0	-	south		The door is closed.	-	-
+1796751922	area	Ravagger	15	4207	dresden.are	school.are	dresden.are	8	down
+1796751922	cmd	Ravagger	15	4207	dresden.are	standing	7	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796751927	area	Ravagger	15	3700	school.are	dresden.are	school.are	5	up
+1796751927	cmd	Ravagger	15	3700	school.are	standing	7	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796751927	cmd	Ravagger	15	3772	school.are	standing	7	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1796751929	cmd	Ravagger	15	3795	school.are	standing	7	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1796751931	area	Ravagger	15	24300	chess.are	school.are	chess.are	4	north
+1796751931	cmd	Ravagger	15	24300	chess.are	standing	7	0	-	north		The Stone Door //   You find yourself standing in a dry circular room which is // illuminated by a small brass torch set in the wall.  Flickering	-	+
+1796751935	cmd	Ravagger	15	24300	chess.are	standing	7	0	-	open	n	It's locked.	-	-
+1796751936	cmd	Ravagger	15	24300	chess.are	standing	7	0	-	north		The door is closed.	-	-
+1796751938	cmd	Ravagger	15	24300	chess.are	standing	7	0	-	open	n	It's locked.	-	-
+1796751945	got	Ravagger	15	24300	chess.are	24301	a silver key	key	1	0	get	a painted vase
+1796751945	cmd	Ravagger	15	24300	chess.are	standing	7	0	-	get	key vase	You get a silver key from a painted vase.	-	-
+1796751947	cmd	Ravagger	15	24300	chess.are	standing	100	0	-	unlock	n	*Click*	-	-
+1796751950	cmd	Ravagger	15	24300	chess.are	standing	100	0	-	unlock	n	It's already unlocked.	-	-
+1796751955	cmd	Ravagger	15	24300	chess.are	standing	100	0	-	open	n	Ok.	-	-
+1796751957	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	north		The Smooth Tunnel //   Looking down at your feet, you are somewhat surprised to find that you  // are walking on a thick woven rug. The walls of the tunnel that you are in 	-	+
+1796751960	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	consider	tro	The Tunnel Troll is far below your level. // The Tunnel Troll has a fraction of your hit points. // Blow for blow, you would need about 3 rounds to bring the Tunnel Troll down; it would need over a hundred rounds for you.	-	+
+1796751964	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	kill	tr	Your punch misses the Tunnel Troll. // Your punch misses the Tunnel Troll.	-	-
