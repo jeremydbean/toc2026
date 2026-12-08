@@ -845,6 +845,67 @@ class WebAdminApiTests(unittest.TestCase):
             self.assertFalse(payload["journal_present"])
             self.assertEqual(payload["sessions"], [])
 
+    def test_login_history_closes_superseded_and_stale_open_sessions(self) -> None:
+        """A second connect (e.g. after dropping at MOTD or switching to TLS)
+        or a reconnect must not leave the earlier row permanently open as
+        'still connected', and MSSP live_count caps stale unclosed ends."""
+        with self.webadmin_client() as (server, client, temp_root):
+            journal = temp_root / "logins.tsv"
+            journal.write_text(
+                "\n".join([
+                    # Dropped during MOTD, then connected again and quit:
+                    "1700001000\tZalpha\t203.0.113.10\tconnect",
+                    "1700001019\tZalpha\t203.0.113.10\tconnect",
+                    "1700004600\tZalpha\t203.0.113.10\tquit\t3581",
+                    # New character immediately followed by connect and quit:
+                    "1700005000\tZbeta\t203.0.113.11\tnew",
+                    "1700005006\tZbeta\t203.0.113.11\tconnect",
+                    "1700005090\tZbeta\t203.0.113.11\tquit\t84",
+                    # Reconnect without prior linkdead row:
+                    "1700006000\tZgamma\t203.0.113.12\tconnect",
+                    "1700006100\tZgamma\t203.0.113.12\treconnect",
+                    "1700006500\tZgamma\t203.0.113.12\tquit\t500",
+                    # Two unclosed starts at EOF: older stale, newer live:
+                    "1700007000\tZstale\t203.0.113.13\tconnect",
+                    "1700008000\tZlive\t203.0.113.14\tconnect",
+                ]) + "\n",
+                encoding="latin-1",
+            )
+
+            with patch.object(server, "LOGIN_JOURNAL", journal), \
+                    patch.object(server, "probe_game", return_value=(True, 1)):
+                payload = client.get(
+                    "/api/logins", headers={"X-Admin-Token": "secret"}
+                ).json()
+
+            sessions = payload["sessions"]
+            by_key = [(s["name"], s["login"], s["event"], s["ended"], s["duration"])
+                      for s in sessions]
+
+            # Zalpha: earlier connect closed as 'no logout', later quit cleanly.
+            self.assertIn(("Zalpha", 1700001000, "connect", "no logout", None), by_key)
+            self.assertIn(("Zalpha", 1700001019, "connect", "quit", 3581), by_key)
+            # Zbeta: 'new' closed as 'no logout', later connect quit cleanly.
+            self.assertIn(("Zbeta", 1700005000, "new", "no logout", None), by_key)
+            self.assertIn(("Zbeta", 1700005006, "connect", "quit", 84), by_key)
+            # Zgamma: earlier connect marked 'reconnected', later quit cleanly.
+            self.assertIn(("Zgamma", 1700006000, "connect", "reconnected", None), by_key)
+            self.assertIn(("Zgamma", 1700006100, "reconnect", "quit", 500), by_key)
+            # With live_count=1, Zstale is marked 'no logout' and only Zlive stays open.
+            self.assertIn(("Zstale", 1700007000, "connect", "no logout", None), by_key)
+            self.assertIn(("Zlive", 1700008000, "connect", None, None), by_key)
+
+            # With live_count=0, neither Zstale nor Zlive shows as still connected.
+            with patch.object(server, "LOGIN_JOURNAL", journal), \
+                    patch.object(server, "probe_game", return_value=(True, 0)):
+                zero = client.get(
+                    "/api/logins", headers={"X-Admin-Token": "secret"}
+                ).json()["sessions"]
+            self.assertFalse(
+                any(s["ended"] is None and s["login"] is not None for s in zero),
+                zero,
+            )
+
     def test_admin_only_interface_is_marked_and_hidden_until_unlocked(self) -> None:
         """The dashboard is on a public port, so the locked view has to be tidy.
 

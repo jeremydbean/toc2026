@@ -3791,6 +3791,10 @@ def login_history(limit: int, offset: int) -> Dict[str, Any]:
     """/api/logins's body; blocking disk reads, so run it in a thread."""
     rows = parse_login_journal(LOGIN_JOURNAL)
     sessions = pair_login_sessions(rows)
+    if any(s["ended"] is None and s["login"] is not None for s in sessions):
+        _reachable, playing = probe_game()
+        if playing is not None:
+            sessions = pair_login_sessions(rows, live_count=playing)
     window = sessions[offset:offset + limit]
     return {
         "generated": time.time(),
@@ -4430,20 +4434,36 @@ def _read_login_journal(path: Path) -> Optional[list[Dict[str, Any]]]:
     return rows
 
 
-def pair_login_sessions(rows: list[Dict[str, Any]]) -> list[Dict[str, Any]]:
+def pair_login_sessions(
+    rows: list[Dict[str, Any]],
+    live_count: Optional[int] = None,
+) -> list[Dict[str, Any]]:
     """Turn the flat journal into sessions, newest first.
 
     A start row opens a session for that character and the next end row for
-    the same character closes it. A start with no end is still in progress,
-    or was lost to a hard crash, and is reported with a null duration rather
-    than a guess.
+    the same character closes it. If another start row arrives while an
+    earlier session for the same character is still open (for example,
+    disconnecting at the MOTD before CON_PLAYING, a `new` row immediately
+    followed by `connect`, a reconnect without a linkdead row, or a hard
+    restart), the earlier session is closed as `reconnected` or `no logout`
+    with a null duration rather than lingering as "still connected".
+
+    When `live_count` (the game's MSSP CON_PLAYING count) is given and more
+    sessions remain open at EOF than players connected, the oldest excess
+    open sessions are likewise marked `no logout`, matching `players_online()`.
     """
     open_by_name: Dict[str, Dict[str, Any]] = {}
     sessions: list[Dict[str, Any]] = []
 
     for row in rows:
         name = row["name"]
+        key = name.lower()
         if row["event"] in LOGIN_EVENTS_START:
+            prev = open_by_name.get(key)
+            if prev is not None:
+                prev["ended"] = (
+                    "reconnected" if row["event"] == "reconnect" else "no logout"
+                )
             session = {
                 "name": name,
                 "host": row["host"],
@@ -4453,10 +4473,10 @@ def pair_login_sessions(rows: list[Dict[str, Any]]) -> list[Dict[str, Any]]:
                 "duration": None,
                 "ended": None,
             }
-            open_by_name[name.lower()] = session
+            open_by_name[key] = session
             sessions.append(session)
         elif row["event"] in LOGIN_EVENTS_END:
-            session = open_by_name.pop(name.lower(), None)
+            session = open_by_name.pop(key, None)
             if session is None:
                 # An ending with no beginning: the journal was trimmed past
                 # its start. Report it rather than dropping the playtime.
@@ -4476,6 +4496,15 @@ def pair_login_sessions(rows: list[Dict[str, Any]]) -> list[Dict[str, Any]]:
                 session["duration"] = row["duration"]
             elif session["login"] is not None:
                 session["duration"] = max(0, row["when"] - session["login"])
+
+    if live_count is not None and len(open_by_name) > live_count:
+        remaining = sorted(
+            open_by_name.values(),
+            key=lambda s: s["login"] or 0,
+        )
+        excess = len(remaining) - max(0, live_count)
+        for stale in remaining[:excess]:
+            stale["ended"] = "no logout"
 
     sessions.sort(key=lambda s: s["logout"] or s["login"] or 0, reverse=True)
     return sessions
