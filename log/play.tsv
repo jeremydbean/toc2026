@@ -36646,3 +36646,38 @@
 1796689555	cmd	Luciano	14	40023	dungeon.are	standing	97	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          7 mana   // Level  3: armor                10 mana  	-	+
 1796689555	cmd	Luciano	14	40024	dungeon.are	standing	97	0	-	east		A frozen gallery //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1796689556	cmd	Luciano	14	40024	dungeon.are	standing	97	0	-	cast	'shocking grasp' foe	Your shocking grasp DISMEMBERS the giant! [-46]	-	-
+1796689559	coin	Luciano	14	40024	dungeon.are	+1	loot	autoloot	corpse of the giant	344503
+1796689559	coin	Luciano	14	40024	dungeon.are	+22	loot	cast	corpse of the giant	344525
+1796689559	cmd	Luciano	14	40024	dungeon.are	fighting	97	1	fight	cast	'shocking grasp'	Your shocking grasp *** DEMOLISHES *** the giant! [-57] // The giant is DEAD!! // You receive 100 experience points.	-	+
+1796689562	cmd	Luciano	14	40024	dungeon.are	standing	97	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (10/21 cleared), 104 min left. // The stair down is in A frozen stair going down, 5 rooms away: head west from here, then go DOWN. // This run: +1.0 levels (cap 5), 2100 experience, 0 ques	-	+
+1796689562	cmd	Luciano	14	40023	dungeon.are	standing	97	0	-	west		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689564	cmd	Luciano	14	40018	dungeon.are	standing	97	0	-	west		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1796689565	cmd	Luciano	14	40018	dungeon.are	standing	97	0	-	kill	foe	An undead giant dodges your attack. // Your pierce scratches an undead giant. [-2] // Your pierce scratches an undead giant. [-3]	-	-
+1796689568	cmd	Luciano	14	40018	dungeon.are	fighting	97	0	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS an undead giant! [-42]	-	-
+1796689570	cmd	Luciano	14	40018	dungeon.are	fighting	94	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796689573	cmd	Luciano	14	40018	dungeon.are	fighting	92	0	fight	cast	'shocking grasp'	Your shocking grasp maims an undead giant! [-35]	-	-
+1796689576	cmd	Luciano	14	40018	dungeon.are	fighting	90	0	fight	cast	'shocking grasp'	Your shocking grasp grazes an undead giant. [-8]	-	-
+1796689577	coin	Luciano	14	40018	dungeon.are	+1	loot	autoloot	corpse of an undead giant	344526
+1796689577	coin	Luciano	14	40018	dungeon.are	+24	loot	(violence)	corpse of an undead giant	344550
+1796689579	cmd	Luciano	14	40018	dungeon.are	standing	88	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (11/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 5 rooms away: head north from here, then go DOWN. // This run: +1.0 levels (cap 5), 2201 experience, 0 que	-	+
+1796689579	cmd	Luciano	14	40019	dungeon.are	standing	88	0	-	south		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
+1796689580	cmd	Luciano	14	40019	dungeon.are	standing	88	0	-	cast	'shocking grasp' foe	Your shocking grasp *** DEMOLISHES *** the ferocious warg! [-60]	-	-
+1796689583	cmd	Luciano	14	40019	dungeon.are	fighting	88	0	fight	cast	'shocking grasp'	Your shocking grasp maims the ferocious warg! [-35]	-	-
+1796689586	got	Luciano	14	40019	dungeon.are	39834	a Cracked torc	armor	14	71456	autoloot	corpse of the ferocious warg
+1796689586	got	Luciano	14	40019	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the ferocious warg
+1796689586	coin	Luciano	14	40019	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	344551
+1796689586	coin	Luciano	14	40019	dungeon.are	+24	loot	cast	corpse of the ferocious warg	344575
+1796689586	cmd	Luciano	14	40019	dungeon.are	fighting	88	1	fight	cast	'shocking grasp'	Your shocking grasp wounds the ferocious warg. [-18] // The ferocious warg is DEAD!! // You receive 101 experience points.	-	+
+1796689589	cmd	Luciano	14	40019	dungeon.are	standing	88	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (12/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 6 rooms away: head north from here, then go DOWN. // This run: +1.0 levels (cap 5), 2302 experience, 0 que	-	+
+1796689589	cmd	Luciano	14	40020	dungeon.are	standing	88	0	-	east		The shore of a frozen lake //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.	-	+
+1796689590	cmd	Luciano	14	40020	dungeon.are	standing	88	0	-	kill	foe	Your pierce scratches the large, grey wolf. [-2] // Your pierce misses the large, grey wolf. [-0] // Your pierce scratches the large, grey wolf. [-1]	-	-
+1796689593	cmd	Luciano	14	40020	dungeon.are	fighting	88	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1796689596	cmd	Luciano	14	40020	dungeon.are	fighting	88	0	fight	cast	'shocking grasp'	Your shocking grasp maims the large, grey wolf! [-34]	-	-
+1796689599	coin	Luciano	14	40020	dungeon.are	+1	loot	autoloot	corpse of the large, grey wolf	344576
+1796689599	coin	Luciano	14	40020	dungeon.are	+20	loot	cast	corpse of the large, grey wolf	344596
+1796689599	cmd	Luciano	14	40020	dungeon.are	fighting	87	1	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES the large, grey wolf! [-51] // The large, grey wolf is DEAD!! // You receive 100 experience points.	-	+
+1796689600	laid	-	0	0	-	1050	herb	40	a clove	5633	tarin.are	scatter
+1796689600	laid	-	0	0	-	1051	herb	34	an amaranth plant	5641	tarin.are	scatter
+1796689600	laid	-	0	0	-	1052	component	86	an inert gelatinous cube	5133	drow1.are	scatter
+1796689602	cmd	Luciano	14	40020	dungeon.are	standing	89	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (13/21 cleared), 103 min left. // The stair down is in A frozen stair going down, 7 rooms away: head west from here, then go DOWN. // This run: +1.1 levels (cap 5), 2402 experience, 0 ques	-	+
+1796689602	cmd	Luciano	14	40019	dungeon.are	standing	89	0	-	west		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
