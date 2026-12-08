@@ -36340,3 +36340,14 @@
 1796688176	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice	detect poi	You practice detect poison.	-	-
 1796688179	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice	know ali	You practice know alignment.	-	-
 1796688183	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	peace	locate	All is peaceful.	-	-
+1796688185	refused	Luciano	13	4355	dresden.are	standing	95	1	-	(unknown)		Huh? Did you mean PEACE or PLACE?	refusal:unknown-command	-
+1796688187	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice	loca	You practice locate object.	-	-
+1796688188	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice		detect evil         75%  detect hidden       69%  detect invis        60%   // detect magic        69%  detect poison       69%  know alignment      35%   // locate object       35%  detect good          1%  detect traps         1%  	-	+
+1796688193	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice	detect tr	You practice detect traps.	-	-
+1796688195	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice	detect go	You practice detect good.	-	-
+1796688200	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	practice	stav	You practice staves.	-	-
+1796688201	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 2 practices (GAIN CONVERT: 10 practices for one se	-	+
+1796688202	cmd	Luciano	13	4355	dresden.are	standing	95	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 2 practices (GAIN CONVERT: 10 practices for one se	-	+
+1796688204	laid	-	0	0	-	959	herb	53	a huckleberry	15141	campus.are	scatter
+1796688204	laid	-	0	0	-	960	herb	38	a foxglove flower	15119	campus.are	scatter
+1796688205	cmd	Luciano	13	4355	dresden.are	standing	97	1	-	gainlist		Abilities for a level 13 mage of the mage guild: 39 learned, 71 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X trickery (group, 1 train): ventriloquate 1, lure 10, disguise 15, smoke	-	+
