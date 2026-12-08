@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796690002
+LogO 1796690047
 Vers 4
 Prom ~
 Race elf~
@@ -24,22 +24,22 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 8973
+Plyd 9018
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 251 99 14
-MeleeRatio 860 99
+SkillDamage 243 100 14
+MeleeRatio 844 100
 Scro 22
 Room 39800
 Dungeon 21 1796689749 0 0 2027
-DRenown 105 105 0 20795 4 20794 2 0 0 20795 2971 0 7 3 0 6 1 0 4 1 0 2 150 117 -
+DRenown 105 105 0 20795 4 20794 2 0 0 20795 2971 0 7 3 0 6 1 0 4 1 0 2 150 118 -
 DMastery forge 1
-HMV  171 196 219 480 174 178
+HMV  184 196 159 480 178 178
 NewGold 34
 NewPlat 0
-NewCopp 848
+NewCopp 877
 NewSilv 40
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 117
+AchKills 118
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -83,7 +83,7 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2402 2404-2406 2410 2415 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207 4301 4319 4346 4355 4366 4368 4642 4649 4652 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796690002
+LastOut  1796690047
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -95,7 +95,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 534
-Exp  32351
+Exp  32508
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -124,7 +124,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 16
 Trai 4
 Tutorial 1 956223
@@ -144,7 +144,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 195 457 178
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 1 'acid blast'
@@ -273,10 +273,10 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'giant strength'  11   2   1   1          0          0
-AffD 'armor'   9  13 -20  17          0          0
-AffD 'sanctuary'   0  37   0   0        128          0
-AffD 'haste'   0  37   3   2    2097152          0
+AffD 'giant strength'  10   1   1   1          0          0
+AffD 'armor'   9  12 -20  17          0          0
+AffD 'sanctuary'   0  36   0   0        128          0
+AffD 'haste'   0  36   3   2    2097152          0
 End
 
 #O
@@ -286,7 +286,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 52 0 0
+Val  0 0 51 0 0
 End
 
 #O
@@ -1282,6 +1282,38 @@ Cond 100
 Repd 0
 Val  14 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound armband common~
+ShD  a Sound armband~
+Desc A Sound armband lies here.~
+Wear -1
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+ExDe sound armband common provenance~ a Sound armband, item level 14.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of Halls of the Long Winter (run 21), 2026-12-08; serial 1796690022000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
