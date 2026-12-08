@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796688250
+LogO 1796688275
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 7221
+Plyd 7246
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -36,7 +36,7 @@ Room 4301
 Dungeon 20 1796686083 0 0 2027
 DRenown 101 101 0 20795 0 20794 2 0 0 20795 2971 0 7 3 0 6 1 0 4 1 0 2 150 94 -
 DMastery forge 1
-HMV  193 197 351 442 172 172
+HMV  197 197 356 442 172 172
 NewGold 34
 NewPlat 0
 NewCopp 295
@@ -79,7 +79,7 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404 2427 2505 3700 3757-3759 4201-4202 4207 4301 4355 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796688250
+LastOut  1796688275
 Rested 818 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -121,7 +121,7 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Trai 3
+Trai 17
 Tutorial 1 956223
 TutSchool 3
 HeraldPamphlet 1
@@ -139,12 +139,14 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 189 427 172
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Alias ] recall~
 Sk 70 'armor'
 Sk 93 'burning hands'
 Sk 1 'call lightning'
+Sk 1 'cancellation'
+Sk 1 'charm person'
 Sk 81 'chill touch'
 Sk 1 'control weather'
 Sk 75 'detect evil'
@@ -154,17 +156,28 @@ Sk 60 'detect invis'
 Sk 69 'detect magic'
 Sk 69 'detect poison'
 Sk 35 'detect traps'
+Sk 1 'dispel magic'
+Sk 1 'enchant armor'
+Sk 1 'enchant weapon'
 Sk 40 'faerie fire'
 Sk 1 'faerie fog'
 Sk 32 'fly'
 Sk 80 'giant strength'
 Sk 1 'identify'
+Sk 1 'invis'
 Sk 35 'know alignment'
 Sk 1 'lightning bolt'
 Sk 35 'locate object'
 Sk 80 'magic missile'
+Sk 1 'major globe'
+Sk 1 'mass invis'
+Sk 1 'protection evil'
 Sk 40 'refresh'
+Sk 1 'rope trick'
+Sk 1 'sanctuary'
 Sk 1 'shield'
+Sk 1 'sleep'
+Sk 1 'stone skin'
 Sk 35 'ventriloquate'
 Sk 10 'axe'
 Sk 83 'dagger'
@@ -182,6 +195,7 @@ Sk 16 'scrolls'
 Sk 18 'staves'
 Sk 16 'wands'
 Sk 50 'recall'
+Sk 1 'enchant item'
 Sk 35 'lure'
 Sk 1 'disguise'
 Sk 1 'smoke cloud'
@@ -189,13 +203,16 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
+Gr 'beguiling'
 Gr 'detection'
+Gr 'enchantment'
+Gr 'mage protective'
 Gr 'weather'
 Gr 'trickery'
-AffD 'giant strength'  13  10   1   1          0          0
-AffD 'armor'  11   9 -20  17          0          0
-AffD 'sanctuary'   3   6   0   0        128          0
-AffD 'haste'   7   6   3   2    2097152          0
+AffD 'giant strength'  12   9   1   1          0          0
+AffD 'armor'  11   8 -20  17          0          0
+AffD 'sanctuary'   3   5   0   0        128          0
+AffD 'haste'   7   5   3   2    2097152          0
 End
 
 #O
@@ -205,7 +222,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 80 0 0
+Val  0 0 79 0 0
 End
 
 #O

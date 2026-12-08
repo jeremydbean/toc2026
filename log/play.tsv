@@ -36367,3 +36367,16 @@
 1796688254	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	mage pro	Danko the mystic knight trains you in the art of mage protective	-	-
 1796688255	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain		group              cost  group              cost  group              cost  // enchantment        5     beguiling          3      // skill              cost  skill              cost  skill              cost 	-	+
 1796688257	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	beg	Danko the mystic knight trains you in the art of beguiling	-	-
+1796688259	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain	enh	Danko the mystic knight tells you 'I do not know that skill.'	-	-
+1796688260	cmd	Luciano	13	4301	dresden.are	standing	97	0	-	gain		group              cost  group              cost  group              cost  // enchantment        5      // skill              cost  skill              cost  skill              cost 	-	+
+1796688260	laid	-	0	0	-	963	herb	38	a foxglove flower	1638	wyvern.are	scatter
+1796688264	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	gain	ench	Danko the mystic knight trains you in the art of enchantment	-	-
+1796688265	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice		protection evil      1%  sleep                1%  invis                1%   // You have 0 practice sessions left.	-	-
+1796688268	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	protection	You have no practice sessions left.	-	-
+1796688269	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	slep	You have no practice sessions left.	-	-
+1796688275	cmd	Luciano	13	4301	dresden.are	standing	100	105	-	set	char self prac 50	You now have 50 Practices.	-	-
+1796688277	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	prot	You practice protection evil.	-	-
+1796688279	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	inv	You practice invis.	-	-
+1796688280	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	spee	You can't practice that.	-	-
+1796688281	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	practice	slee	You practice sleep.	-	-
+1796688284	cmd	Luciano	13	4301	dresden.are	standing	100	0	-	gainlist		Abilities for a level 13 mage of the mage guild: 57 learned, 53 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
