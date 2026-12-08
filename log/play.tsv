@@ -38862,3 +38862,15 @@
 1796749233	cmd	Ravagger	14	6015	haon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
 1796749234	refused	Ravagger	14	6015	haon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
 1796749235	cmd	Ravagger	14	6016	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  To the west	-	+
+1796749239	cmd	Ravagger	14	6017	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest // seems to become lighter to the west. The path continues north and west.	-	+
+1796749243	cmd	Ravagger	14	6018	haon.are	standing	100	0	-	west		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1796749246	cmd	Ravagger	14	6018	haon.are	standing	100	0	-	scan		the fallow deer                    -to the North.	-	-
+1796749248	cmd	Ravagger	14	6023	haon.are	standing	100	0	-	north		On a small, grassy field //   You are in a small, grassy field somewhere in the forest.  The tall grass // nearly reaches your waist, and the surrounding oaks and beeches form an	-	+
+1796749255	cmd	Ravagger	14	6018	haon.are	standing	100	0	-	south		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1796749257	area	Ravagger	14	51	connect.are	haon.are	connect.are	269	south
+1796749257	cmd	Ravagger	14	51	connect.are	standing	100	0	-	south		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1796749260	area	Ravagger	14	6018	haon.are	connect.are	haon.are	3	north
+1796749260	cmd	Ravagger	14	6018	haon.are	standing	100	0	-	north		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1796749261	cmd	Ravagger	14	6019	haon.are	standing	100	0	-	west		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest seems // to become lighter to the east.  The path continues north and east.	-	+
+1796749263	cmd	Ravagger	14	6020	haon.are	standing	100	0	-	north		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The path	-	+
+1796749264	cmd	Ravagger	14	6020	haon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
