@@ -38255,3 +38255,58 @@
 1796700013	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	west		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
 1796700014	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	look	map	You do not see that here.	-	-
 1796700016	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a Sound cloak //      a chipped sapphire	-	+
+1796700019	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	compare	am	A) an amulet of Elestair -- Magic, item level 17 // B) a Sound torc -- Common, item level 10 (worn) //                        A            B	-	+
+1796700021	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	wear	am	You stop using a Sound torc. // You wear an amulet of Elestair around your neck.	-	-
+1796700025	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	compare	slee	A) sleeves of Elestair -- Magic, item level 18 // B) Fine sleeves -- Common, item level 9 (worn) //                        A            B	-	+
+1796700026	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
+1796700027	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a Sound cloak //      a chipped sapphire	-	+
+1796700031	area	Luciano	18	4328	dresden.are	dungeon.are	dresden.are	2195	donate
+1796700031	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700031	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You donate a chipped sapphire.	-	-
+1796700031	area	Luciano	18	4460	dresden.are	dungeon.are	dresden.are	0	donate
+1796700031	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700031	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You donate a flawed ruby.	-	-
+1796700031	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You don't have that item.	-	-
+1796700032	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You don't have that item.	-	-
+1796700032	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You don't have that item.	-	-
+1796700032	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You don't have that item.	-	-
+1796700032	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You don't have that item.	-	-
+1796700033	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	gem	You don't have that item.	-	-
+1796700033	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a Sound cloak //      a tarnished vault key	-	+
+1796700037	area	Luciano	18	4511	dresden.are	dungeon.are	dresden.are	6	donate
+1796700037	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700037	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	potion	You donate a healing draught.	-	-
+1796700038	area	Luciano	18	4804	dresden.are	dungeon.are	dresden.are	1	donate
+1796700038	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700038	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	potion	You donate a mana draught.	-	-
+1796700038	area	Luciano	18	4208	dresden.are	dungeon.are	dresden.are	0	donate
+1796700038	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700038	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	potion	You donate a healing draught.	-	-
+1796700038	area	Luciano	18	4721	dresden.are	dungeon.are	dresden.are	0	donate
+1796700038	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700038	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	potion	You donate a mana draught.	-	-
+1796700038	area	Luciano	18	4328	dresden.are	dungeon.are	dresden.are	0	donate
+1796700038	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700038	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	potion	You donate a healing draught.	-	-
+1796700041	area	Luciano	18	4639	dresden.are	dungeon.are	dresden.are	3	donate
+1796700041	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700041	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	scroll	You donate a scroll of plain sight.	-	-
+1796700041	area	Luciano	18	4460	dresden.are	dungeon.are	dresden.are	0	donate
+1796700041	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700041	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	scroll	You donate a scroll of plain sight.	-	-
+1796700042	area	Luciano	18	4804	dresden.are	dungeon.are	dresden.are	1	donate
+1796700042	area	Luciano	18	40073	dungeon.are	dresden.are	dungeon.are	0	donate
+1796700042	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	scroll	You donate a scroll of plain sight.	-	-
+1796700042	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	donate	scroll	You don't have that item.	-	-
+1796700042	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a Sound cloak //      a tarnished vault key	-	+
+1796700047	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	look		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796700055	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796700055	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796700055	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (25/25 cleared), 12 min left. // The stair down is in A stair going down, 9 rooms away: head east from here, then go DOWN. // This run: +3.1 levels (cap 5), 6918 experience, 202 quest points.	-	+
+1796700057	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	dungeon	shrine	There is no shrine here.	-	-
+1796700058	cmd	Luciano	18	40072	dungeon.are	standing	96	0	-	east		A narrow water tunnel //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1796700060	cmd	Luciano	18	40070	dungeon.are	standing	96	0	-	east		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796700061	cmd	Luciano	18	40071	dungeon.are	standing	96	0	-	east		A sealed tide vault //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.  An iron-bound chest	-	+
+1796700062	cmd	Luciano	18	40070	dungeon.are	standing	96	0	-	west		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796700063	cmd	Luciano	18	40069	dungeon.are	standing	96	0	-	north		A drowned chapel //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.	-	+
+1796700065	cmd	Luciano	18	40068	dungeon.are	standing	96	0	-	east		A weed-choked corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
