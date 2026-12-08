@@ -36253,3 +36253,26 @@
 1796688015	cmd	Luciano	12	40026	dungeon.are	standing	44	0	-	inventory		You are carrying: // ( 4) a draught of second wind // ( 9) a pale healing draught	-	+
 1796688016	cmd	Luciano	12	40026	dungeon.are	standing	44	0	-	eat	brea	You do not have that item.	-	-
 1796688017	cmd	Luciano	12	40026	dungeon.are	standing	44	0	-	east		Alas, you cannot go that way.	-	-
+1796688021	cmd	Luciano	12	40026	dungeon.are	standing	44	0	-	look	map	A tattered map of floor 1 of 4 of The Hollow Deeps: //   [ ]-[ ]-[ ] [H]-[ ]-[ ] //   [ ]-[ ]-[ ]-[ ] [V]+[ ]	-	+
+1796688030	cmd	Luciano	12	40025	dungeon.are	standing	44	0	-	south		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  Somewhere water	-	+
+1796688031	cmd	Luciano	12	40024	dungeon.are	standing	44	0	-	east		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
+1796688031	cmd	Luciano	12	40023	dungeon.are	standing	43	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A glittering crystal pocket	-	+
+1796688031	cmd	Luciano	12	40022	dungeon.are	standing	42	0	-	north		A sloping shaft of loose scree //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1796688031	cmd	Luciano	12	40021	dungeon.are	standing	42	0	-	north		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1796688032	cmd	Luciano	12	40021	dungeon.are	standing	42	0	-	north		The giant snake lunges into your path before you can get away! // The giant snake's bite scratches you. [-1]	-	-
+1796688033	cmd	Luciano	12	40021	dungeon.are	fighting	42	0	fight	cast	'burning hands'	Your burning hands maims the giant snake! [-34]	-	-
+1796688036	cmd	Luciano	12	40021	dungeon.are	fighting	42	0	fight	open	north	There is no door to the north, just open passage.	-	-
+1796688036	refused	Luciano	12	40021	dungeon.are	fighting	42	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1796688036	cmd	Luciano	12	40021	dungeon.are	fighting	42	0	fight	restore	self	Luciano restored.	-	-
+1796688036	cmd	Luciano	12	40021	dungeon.are	fighting	100	0	fight	cast	'burning hands'	Your burning hands grazes the giant snake. [-7]	-	-
+1796688039	cmd	Luciano	12	40021	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands hits the giant snake. [-11]	-	-
+1796688042	cmd	Luciano	12	40021	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands mauls the giant snake. [-22]	-	-
+1796688045	cmd	Luciano	12	40021	dungeon.are	fighting	98	0	fight	cast	'burning hands'	Your burning hands scratches the giant snake. [-2]	-	-
+1796688045	level	Luciano	13	40021	dungeon.are	12	13	M	0	28807	-1	(violence)
+1796688045	got	Luciano	13	40021	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of the giant snake
+1796688045	coin	Luciano	13	40021	dungeon.are	+1	loot	autoloot	corpse of the giant snake	344273
+1796688045	coin	Luciano	13	40021	dungeon.are	+22	loot	(violence)	corpse of the giant snake	344295
+1796688048	cmd	Luciano	13	40021	dungeon.are	standing	95	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 12 (11/22 cleared), 68 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 5), 2290 experience, 0 quest points.	-	+
+1796688048	cmd	Luciano	13	40021	dungeon.are	standing	95	0	-	spells		Level  1: magic missile        13 mana   // Level  3: armor                10 mana   // Level  4: chill touch          12 mana  	-	+
+1796688051	cmd	Luciano	13	40019	dungeon.are	standing	95	0	-	north		A cave of dripping stone //   Pale fungus glows faintly in the seams of the rock.  The floor is slick // with mud and the droppings of bats.	-	+
+1796688051	cmd	Luciano	13	40018	dungeon.are	standing	95	0	-	north		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
