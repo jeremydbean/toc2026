@@ -36716,3 +36716,8 @@
 1796689664	laid	-	0	0	-	1056	component	65	a dragon's scale	17102	highland.are	scatter
 1796689666	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (14/21 cleared), 102 min left. // The stair down is in A frozen stair going down, 6 rooms away: head south from here, then go DOWN. // This run: +1.1 levels (cap 5), 2523 experience, 0 que	-	+
 1796689666	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
+1796689679	achieved	Luciano	14	40009	dungeon.are	funny-sleepwalk	5	200	look
+1796689679	refused	Luciano	14	40009	dungeon.are	sleeping	90	0	-	look	map	In your dreams, or what? //                     ACHIEVEMENT EARNED // Sleepwalker  +5 points	refusal:position	+
+1796689684	cmd	Luciano	14	40009	dungeon.are	sleeping	90	0	-	wake		You wake and stand up.	-	-
+1796689684	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	look	map	A tattered map of floor 1 of 4 of Halls of the Long Winter: //               [ ]             [ ] [v] //   [E]-[ ]-[H]-[ ]-[ ]-[ ]-[ ]-[ ]-[ ]	-	+
+1796689684	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
