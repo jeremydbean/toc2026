@@ -38963,3 +38963,15 @@
 1796749576	cmd	Ravagger	14	14014	whouse.are	fighting	81	0	fight	kick		Your kick misses a waitress.	-	-
 1796749576	laid	-	0	0	-	894	herb	38	a foxglove flower	8017	mega1.are	scatter
 1796749579	cmd	Ravagger	14	14014	whouse.are	fighting	86	0	fight	trip		Your trip misses a waitress.	-	-
+1796749584	cmd	Ravagger	14	14014	whouse.are	fighting	86	0	fight	kick		Your kick scratches a waitress.	-	-
+1796749587	skill	Ravagger	14	14014	whouse.are	trip	38	39	mistake	trip
+1796749587	cmd	Ravagger	14	14014	whouse.are	fighting	86	0	fight	trip		Your trip misses a waitress. // You learn from your mistakes, and your trip skill improves.	-	-
+1796749592	got	Ravagger	14	14014	whouse.are	14015	a plate of spaghetti	food	1	29	autoloot	corpse of a waitress
+1796749592	coin	Ravagger	14	14014	whouse.are	+10	loot	(violence)	corpse of a waitress	9703642
+1796749597	cmd	Ravagger	14	14014	whouse.are	standing	86	0	-	eat	spa	You eat a plate of spaghetti.	-	-
+1796749599	cmd	Ravagger	14	14019	whouse.are	standing	86	0	-	south		Main Room //   This seems to be a central part of the room, where many  // people congregate to talk or sing or dance or whatever they 	-	+
+1796749603	cmd	Ravagger	14	14019	whouse.are	standing	86	0	-	kill	kid	Your punch misses Seemie. // Your punch misses Seemie.	-	-
+1796749612	cmd	Ravagger	14	14019	whouse.are	fighting	86	0	fight	consider	see	Seemie is a little below your level. // Seemie has about as many hit points as you. // Blow for blow, you would need about 8 rounds to bring Seemie down; he would need over a hundred rounds for you.	-	+
+1796749617	cmd	Ravagger	14	14019	whouse.are	fighting	86	0	fight	kick		Your kick misses Seemie.	-	-
+1796749619	cmd	Ravagger	14	14019	whouse.are	fighting	86	0	fight	trip		Your trip misses Seemie.	-	-
+1796749623	cmd	Ravagger	14	14019	whouse.are	fighting	85	0	fight	kick		Your kick grazes Seemie.	-	-
