@@ -38243,3 +38243,15 @@
 1796700001	cmd	Luciano	18	40070	dungeon.are	standing	94	0	-	unlock	east	*Click*	-	-
 1796700003	cmd	Luciano	18	40070	dungeon.are	standing	94	0	-	open	east	Ok.	-	-
 1796700004	cmd	Luciano	18	40071	dungeon.are	standing	94	0	-	east		A sealed tide vault //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.  An iron-bound chest	-	+
+1796700006	got	Luciano	18	40071	dungeon.are	39940	a chipped sapphire	treasure	1	1	get	an iron-bound chest
+1796700006	got	Luciano	18	40071	dungeon.are	39830	a Sound cloak	armor	17	86768	get	an iron-bound chest
+1796700006	coin	Luciano	18	40071	dungeon.are	+260300	loot	get	an iron-bound chest	1300810
+1796700006	cmd	Luciano	18	40071	dungeon.are	standing	94	0	-	get	all chest	You get a chipped sapphire from an iron-bound chest. // You get a Sound cloak from an iron-bound chest. // About the same as a Sturdy cape.	-	+
+1796700007	laid	-	0	0	-	1160	herb	45	a sarsaparilla vine	25111	underdrk.are	scatter
+1796700007	laid	-	0	0	-	1161	component	66	a strand of hair	5238	oldthalo.are	scatter
+1796700011	cmd	Luciano	18	40071	dungeon.are	standing	96	0	-	down		Alas, you cannot go that way.	-	-
+1796700012	cmd	Luciano	18	40070	dungeon.are	standing	96	0	-	west		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796700012	cmd	Luciano	18	40072	dungeon.are	standing	96	0	-	west		A narrow water tunnel //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1796700013	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	west		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796700014	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	look	map	You do not see that here.	-	-
+1796700016	cmd	Luciano	18	40073	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a Sound cloak //      a chipped sapphire	-	+
