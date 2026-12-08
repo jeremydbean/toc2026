@@ -39612,3 +39612,18 @@
 1796751651	laid	-	0	0	-	1032	herb	48	an alfalfa sprout	1828	haven.are	scatter
 1796751651	laid	-	0	0	-	1033	component	84	a vial of froghemoth saliva	5272	oldthalo.are	scatter
 1796751654	cmd	Ravagger	15	3508	midennir.are	standing	100	0	-	north		On a Small Path //   A path is here, leading east and south through the dark woods of // Miden'nir. Mountains slash the scenery to the west of here.	-	+
+1796751657	cmd	Ravagger	15	3508	midennir.are	standing	100	0	-	consider	gob	The goblin is well below your level. // The goblin has about a third of your hit points. // Blow for blow, you would need about 3 rounds to bring the goblin down; he would need over a hundred rounds for you.	-	+
+1796751659	cmd	Ravagger	15	3508	midennir.are	standing	100	0	-	look		On a Small Path //   A path is here, leading east and south through the dark woods of // Miden'nir. Mountains slash the scenery to the west of here.	-	+
+1796751661	cmd	Ravagger	15	3508	midennir.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796751661	cmd	Ravagger	15	3507	midennir.are	standing	100	0	-	east		A Burned Cart //   There is a smoldering cart here with arrows sticking in it.   // You can tell that it hasn't been too long since this cart was burned	-	+
+1796751662	cmd	Ravagger	15	3508	midennir.are	standing	100	0	-	west		On a Small Path //   A path is here, leading east and south through the dark woods of // Miden'nir. Mountains slash the scenery to the west of here.	-	+
+1796751664	cmd	Ravagger	15	3511	midennir.are	standing	100	0	-	south		The Trail //   You are on a north-south trail through the woods. To the west, impassable // mountains glare at you, and the thick woods and undergrowth prevent any	-	+
+1796751665	cmd	Ravagger	15	3515	midennir.are	standing	100	0	-	south		Light Forest //   The forest is light here and you can easily pick your way through the  // trail.  To the east, the forest becomes thick and darker. South, the trail	-	+
+1796751666	cmd	Ravagger	15	3515	midennir.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796751667	cmd	Ravagger	15	3518	midennir.are	standing	100	0	-	south		The Fading Trail //   The trail becomes nearly unpassable here. You can go north // as the forest is relatively light. To the south, you can see a path.	-	+
+1796751670	cmd	Ravagger	15	3522	midennir.are	standing	100	0	-	south		Deep in the Forest of Miden'nir //   There is a sickening stench here. It smells of blood and death. // To the north, you catch glimpses of daylight. To the east, you	-	+
+1796751678	cmd	Ravagger	15	3522	midennir.are	standing	100	0	-	look	sign	You do not see that here.	-	-
+1796751687	area	Ravagger	15	28161	azeroth.are	midennir.are	azeroth.are	741	south
+1796751687	achieved	Ravagger	15	28161	azeroth.are	visit-azeroth	15	255	south
+1796751687	cmd	Ravagger	15	28161	azeroth.are	standing	100	0	-	south		                    ACHIEVEMENT EARNED // Watch Your Step  +15 points // Find the way into Azeroth.	-	+
+1796751714	cmd	Ravagger	15	28101	azeroth.are	standing	100	0	-	enter	port	You enter The Dark Portal // Your stomach flip flops. Everything goes black for a moment. // Entrance to Azeroth	-	+
