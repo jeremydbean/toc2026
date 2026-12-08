@@ -38983,3 +38983,7 @@
 1796749644	cmd	Ravagger	14	14019	whouse.are	standing	80	0	-	look		Main Room //   This seems to be a central part of the room, where many  // people congregate to talk or sing or dance or whatever they 	-	+
 1796749645	laid	-	0	0	-	900	component	77	a vial of medusa eye fluid	29362	voyage.are	scatter
 1796749647	cmd	Ravagger	14	14019	whouse.are	standing	88	0	-	scan		a farmer                           -to the East. // a waiter                           -to the East. // Jordo                              -to the East.	-	+
+1796749652	cmd	Ravagger	14	14018	whouse.are	standing	88	0	-	east		Main Room //   The tables seem to thin out around here, to give room for  // the traffic going in and out of the kitchen through the 	-	+
+1796749655	cmd	Ravagger	14	14018	whouse.are	standing	88	0	-	consider	jor	Jordo is about your level. // Jordo has about as many hit points as you. // Blow for blow, you would need about 15 rounds to bring Jordo down; he would need about 26 rounds for you.	-	+
+1796749662	cmd	Ravagger	14	14018	whouse.are	standing	88	0	-	sleep		You go to sleep.	-	-
+1796749674	cmd	Ravagger	14	14018	whouse.are	sleeping	88	0	-	sleep		You are already sleeping.	-	-
