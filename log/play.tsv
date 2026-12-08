@@ -37076,3 +37076,25 @@
 1796692784	laid	-	0	0	-	1191	herb	39	a chervil leaf	2925	firenewt.are	scatter
 1796692849	cmd	Luciano	15	40040	dungeon.are	resting	95	0	-	wake		You stand up.	-	-
 1796692850	cmd	Luciano	15	40040	dungeon.are	standing	95	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796692855	cmd	Luciano	15	40036	dungeon.are	standing	95	0	-	north		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1796692856	cmd	Luciano	15	40035	dungeon.are	standing	95	0	-	west		A chamber of frozen pillars //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1796692858	cmd	Luciano	15	40031	dungeon.are	standing	95	0	-	north		A drift-choked corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1796692859	cmd	Luciano	15	40032	dungeon.are	standing	95	0	-	west		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
+1796692860	cmd	Luciano	15	40051	dungeon.are	standing	95	0	-	west		The shore of a frozen lake //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1796692861	cmd	Luciano	15	40051	dungeon.are	standing	95	0	-	kill	foe	Your pierce misses the cryohydra. [-0] // Your pierce misses the cryohydra. [-0]	-	-
+1796692864	cmd	Luciano	15	40051	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the cryohydra! [-40]	-	-
+1796692867	cmd	Luciano	15	40051	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind devastates the cryohydra! [-32]	-	-
+1796692870	cmd	Luciano	15	40051	dungeon.are	fighting	84	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796692873	coin	Luciano	15	40051	dungeon.are	+1	loot	autoloot	corpse of the cryohydra	345061
+1796692873	cmd	Luciano	15	40051	dungeon.are	fighting	79	1	fight	cast	'dust devil'	Your shrieking wind mauls the cryohydra. [-24] // The cryohydra is DEAD!! // You receive 100 experience points.	-	+
+1796692876	cmd	Luciano	15	40051	dungeon.are	standing	79	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (15/19 cleared), 48 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5025 experience, 93 quest points.	-	+
+1796692876	cmd	Luciano	15	40044	dungeon.are	standing	79	0	-	north		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.	-	+
+1796692876	cmd	Luciano	15	40050	dungeon.are	standing	79	0	-	north		A cave of black ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
+1796692877	cmd	Luciano	15	40050	dungeon.are	standing	79	0	-	cast	'dust devil' foe	Your shrieking wind wounds the ferocious warg. [-20]	-	-
+1796692880	cmd	Luciano	15	40050	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the ferocious warg! [-37]	-	-
+1796692883	cmd	Luciano	15	40050	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind maims the ferocious warg! [-34]	-	-
+1796692885	coin	Luciano	15	40050	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	345062
+1796692885	cmd	Luciano	15	40050	dungeon.are	fighting	61	1	fight	cast	'dust devil'	Your shrieking wind devastates the ferocious warg! [-29] // The ferocious warg is DEAD!! // You receive 100 experience points.	-	+
+1796692888	cmd	Luciano	15	40050	dungeon.are	standing	61	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (16/19 cleared), 48 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5125 experience, 93 quest points.	-	+
+1796692889	cmd	Luciano	15	40050	dungeon.are	standing	61	0	-	sleep		You are too hungry to sleep. Eat something first.	-	-
+1796692915	laid	-	0	0	-	1197	herb	49	a pomegranate	7664	ultima.are	scatter
