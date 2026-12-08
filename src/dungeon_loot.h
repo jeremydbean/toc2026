@@ -27,7 +27,16 @@
    the gem's id with the gem's first bonus, and its further bonuses ride
    in affects of level 100 + id; a weapon flag a gem added is one of level
    200, modifier the flag, so UNSOCKET can lift it. All last for ever.
+   A hidden affix (rare, epic, legendary) rides in the same skill at level
+   DLOOT_HIDDEN_LEVEL_BASE + real_location, location APPLY_NONE (so it
+   applies and scores nothing while hidden), modifier the real bonus;
+   revealing converts it in place to a normal live affect (type -1).
    gsn_socket is declared in merc.h and defined in dungeon_loot.c. */
+#define DLOOT_HIDDEN_LEVEL_BASE     300
+#define DLOOT_HIDDEN_PCT_RARE       0.45
+#define DLOOT_HIDDEN_PCT_EPIC       0.70
+#define DLOOT_HIDDEN_PCT_LEGENDARY  1.00
+#define DLOOT_IDENTIFY_FEE_KILLS    3
 
 /* The tuning in force is dungeon.h's dungeon_tuning_table(). */
 
@@ -65,6 +74,9 @@ const char *dgem_name        ( int id, char *buf, size_t size );
 OBJ_DATA *dgem_create        ( int id );
 long  dloot_kill_value       ( int level );
 long  dloot_unsocket_fee     ( const OBJ_DATA *obj );
+long  dloot_identify_fee     ( const OBJ_DATA *obj );
+bool  dloot_has_hidden       ( const OBJ_DATA *obj );
+bool  dloot_reveal_hidden    ( CHAR_DATA *ch, OBJ_DATA *obj );
 /* Would putting gem `id` in socket `index` (dloot_sockets' order) carry the
    piece past its quality's top share for the class it was made for? The
    share of the ceiling it would reach, in percent, in *pct. */

@@ -657,6 +657,9 @@ const	struct	cmd_type	cmd_table	[] =
     /* Dungeons: theme mastery (dungeon_mastery.c, 2026-12-02); last, so no
        shorter word moves (MA is still MAPS). */
     { "mastery",        do_mastery,     POS_DEAD,        0,  LOG_NORMAL, 1 },
+    /* Dungeons: Mirabel's IDENTIFY for hidden affixes (jeweler.c); last, so
+       ID/IDE stays IDEA. */
+    { "identify",       do_identify,    POS_RESTING,     0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };

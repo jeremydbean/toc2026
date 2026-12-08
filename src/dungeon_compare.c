@@ -629,34 +629,42 @@ bool dungeon_compare_show( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
     dq_sheet( obj2, &sb );
 
     /* Who is who. */
-    dq_name( ch, obj1, name, sizeof(name) );
-    if ( mode == DQ_MODE_READER )
-        snprintf( buf, sizeof(buf), "A: %s, %s%sitem level %d.\n\r", obj1->short_descr,
-                  q1 >= 0 ? dungeon_quality_name( q1 ) : "", q1 >= 0 ? ", " : "", obj1->level );
-    else
-        snprintf( buf, sizeof(buf), DQ_HI "A)" DQ_OFF " %s%s%s, item level %d\n\r", name,
-                  mode == DQ_MODE_COLOUR && q1 >= 0 ? " -- " : "",
-                  mode == DQ_MODE_COLOUR && q1 >= 0 ? dungeon_quality_name( q1 ) : "",
-                  obj1->level );
-    send_to_char( buf, ch );
-    if ( obj2 == NULL )
-        snprintf( buf, sizeof(buf), mode == DQ_MODE_READER
-                  ? "B: nothing; the slot is empty.\n\r"
-                  : DQ_HI "B)" DQ_OFF " nothing -- the slot is empty\n\r" );
-    else
     {
-        dq_name( ch, obj2, name, sizeof(name) );
+        const char *h1 = dloot_has_hidden( obj1 ) ? " (+1 hidden)" : "";
+        const char *h2 = obj2 != NULL && dloot_has_hidden( obj2 ) ? " (+1 hidden)" : "";
+
+        dq_name( ch, obj1, name, sizeof(name) );
         if ( mode == DQ_MODE_READER )
-            snprintf( buf, sizeof(buf), "B: %s, %s%s%s.\n\r", obj2->short_descr,
-                      q2 >= 0 ? dungeon_quality_name( q2 ) : "", q2 >= 0 ? ", " : "",
-                      obj2->wear_loc != WEAR_NONE ? "which you wear now" : "which you carry" );
+            snprintf( buf, sizeof(buf), "A: %s, %s%sitem level %d%s.\n\r", obj1->short_descr,
+                      q1 >= 0 ? dungeon_quality_name( q1 ) : "", q1 >= 0 ? ", " : "",
+                      obj1->level, h1 );
         else
-            snprintf( buf, sizeof(buf), DQ_HI "B)" DQ_OFF " %s%s%s, item level %d%s\n\r", name,
-                      mode == DQ_MODE_COLOUR && q2 >= 0 ? " -- " : "",
-                      mode == DQ_MODE_COLOUR && q2 >= 0 ? dungeon_quality_name( q2 ) : "",
-                      obj2->level, obj2->wear_loc != WEAR_NONE ? " (worn)" : "" );
+            snprintf( buf, sizeof(buf), DQ_HI "A)" DQ_OFF " %s%s%s, item level %d%s\n\r", name,
+                      mode == DQ_MODE_COLOUR && q1 >= 0 ? " -- " : "",
+                      mode == DQ_MODE_COLOUR && q1 >= 0 ? dungeon_quality_name( q1 ) : "",
+                      obj1->level, h1 );
+        send_to_char( buf, ch );
+        if ( obj2 == NULL )
+            snprintf( buf, sizeof(buf), mode == DQ_MODE_READER
+                      ? "B: nothing; the slot is empty.\n\r"
+                      : DQ_HI "B)" DQ_OFF " nothing -- the slot is empty\n\r" );
+        else
+        {
+            dq_name( ch, obj2, name, sizeof(name) );
+            if ( mode == DQ_MODE_READER )
+                snprintf( buf, sizeof(buf), "B: %s, %s%s%s%s.\n\r", obj2->short_descr,
+                          q2 >= 0 ? dungeon_quality_name( q2 ) : "", q2 >= 0 ? ", " : "",
+                          obj2->wear_loc != WEAR_NONE ? "which you wear now" : "which you carry",
+                          h2 );
+            else
+                snprintf( buf, sizeof(buf), DQ_HI "B)" DQ_OFF " %s%s%s, item level %d%s%s\n\r",
+                          name,
+                          mode == DQ_MODE_COLOUR && q2 >= 0 ? " -- " : "",
+                          mode == DQ_MODE_COLOUR && q2 >= 0 ? dungeon_quality_name( q2 ) : "",
+                          obj2->level, obj2->wear_loc != WEAR_NONE ? " (worn)" : "", h2 );
+        }
+        send_to_char( buf, ch );
     }
-    send_to_char( buf, ch );
     if ( mode != DQ_MODE_READER )
         send_to_char( "                       " DQ_HI "A" DQ_OFF "            " DQ_HI "B" DQ_OFF
                       "\n\r", ch );
@@ -746,16 +754,20 @@ void dungeon_upgrade_line( CHAR_DATA *ch, OBJ_DATA *obj )
         dq_name( ch, worn, name, sizeof(name) );
     else
         snprintf( name, sizeof(name), "an empty slot" );
-    if ( score > DQ_EVEN )
-        snprintf( buf, sizeof(buf), "%sUpgrade:%s %c%s%s %s over %s.\n\r", reader ? "" : DQ_GOOD,
-                  reader ? "" : DQ_OFF, measure >= 0 ? '+' : '-', num, reader ? " percent" : "%",
-                  what, name );
-    else if ( score < -DQ_EVEN )
-        snprintf( buf, sizeof(buf), "%sNot an upgrade:%s %c%s%s %s over %s.\n\r",
-                  reader ? "" : DQ_BAD, reader ? "" : DQ_OFF, measure >= 0 ? '+' : '-', num,
-                  reader ? " percent" : "%", what, name );
-    else
-        snprintf( buf, sizeof(buf), "About the same as %s.\n\r", name );
+    {
+        const char *hid = dloot_has_hidden( obj ) ? " (+1 hidden)" : "";
+
+        if ( score > DQ_EVEN )
+            snprintf( buf, sizeof(buf), "%sUpgrade:%s %c%s%s %s over %s%s.\n\r",
+                      reader ? "" : DQ_GOOD, reader ? "" : DQ_OFF, measure >= 0 ? '+' : '-', num,
+                      reader ? " percent" : "%", what, name, hid );
+        else if ( score < -DQ_EVEN )
+            snprintf( buf, sizeof(buf), "%sNot an upgrade:%s %c%s%s %s over %s%s.\n\r",
+                      reader ? "" : DQ_BAD, reader ? "" : DQ_OFF, measure >= 0 ? '+' : '-', num,
+                      reader ? " percent" : "%", what, name, hid );
+        else
+            snprintf( buf, sizeof(buf), "About the same as %s%s.\n\r", name, hid );
+    }
     send_to_char( buf, ch );
 }
 

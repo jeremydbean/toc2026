@@ -8,13 +8,14 @@
  * package's "Dungeon 1"); every other client's Char.Items is unchanged:
  *
  *   "dungeon":{"quality":"rare","rank":3,"bound":false,"binds":false,
- *              "sockets":["flawed ruby",""],"power":"flying"}
+ *              "sockets":["flawed ruby",""],"hidden":true,"power":"flying"}
  *   "dungeon":{"gem":"flawed ruby","type":"ruby","grade":"flawed","level":6}
  *
  * quality/rank for any item with a dungeon quality (a piece, or one staff
- * marked); bound, binds, sockets (filled first, "" an empty one) and power
- * (a legendary's) for a dungeon piece; gem, type, grade and level for a
- * gem. Read only through the loot's public accessors.
+ * marked); bound, binds, sockets (filled first, "" an empty one), hidden
+ * (an unrevealed hidden affix) and power (a legendary's) for a dungeon
+ * piece; gem, type, grade and level for a gem. Read only through the
+ * loot's public accessors.
  */
 #include <sys/types.h>
 #include <stdio.h>
@@ -73,6 +74,8 @@ bool dungeon_item_gmcp( const OBJ_DATA *obj, DString *out )
                                     : dstring_append_cstr( out, "\"\"" ) );
         }
         ok = ok && dstring_append_char( out, ']' );
+        ok = ok && dstring_printf( out, ",\"hidden\":%s",
+                                   dloot_has_hidden( obj ) ? "true" : "false" );
         for ( paf = obj->affected; ok && paf != NULL; paf = paf->next )
             if ( paf->type != gsn_socket && paf->location == APPLY_NONE && paf->bitvector != 0 )
             {

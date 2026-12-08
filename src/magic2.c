@@ -22,6 +22,7 @@
 #include "interp.h"
 #include "magic.h"
 #include "dungeon.h"
+#include "dungeon_loot.h"
 
 /* command procedures needed */
 DECLARE_DO_FUN(do_look	);
@@ -401,6 +402,9 @@ void do_lore( CHAR_DATA *ch, char *argument )
             send_to_char( buf, ch );
         }
     }
+
+    if ( dloot_has_hidden( obj ) )
+        send_to_char( "You sense something more lies hidden in it.\n\r", ch );
 
     check_improve(ch,gsn_lore,true,5);
     return;

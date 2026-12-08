@@ -1388,6 +1388,65 @@ long dloot_unsocket_fee( const OBJ_DATA *obj )
     return (long) dl_field( "jeweler", "unsocket", 0, 5.0 ) * dloot_kill_value( obj->level );
 }
 
+long dloot_identify_fee( const OBJ_DATA *obj )
+{
+    int level = obj != NULL ? URANGE( 1, obj->level, DL_LEVELS ) : 1;
+
+    return (long) DLOOT_IDENTIFY_FEE_KILLS * dloot_kill_value( level );
+}
+
+static bool dl_is_hidden( const AFFECT_DATA *paf )
+{
+    int loc;
+
+    if ( paf == NULL || gsn_socket <= 0 || paf->type != gsn_socket )
+        return false;
+    loc = paf->level - DLOOT_HIDDEN_LEVEL_BASE;
+    return paf->location == APPLY_NONE && loc > APPLY_NONE && loc <= APPLY_LCK
+        && paf->modifier != 0;
+}
+
+bool dloot_has_hidden( const OBJ_DATA *obj )
+{
+    const AFFECT_DATA *paf;
+
+    if ( obj == NULL )
+        return false;
+    for ( paf = obj->affected; paf != NULL; paf = paf->next )
+        if ( dl_is_hidden( paf ) )
+            return true;
+    return false;
+}
+
+bool dloot_reveal_hidden( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    AFFECT_DATA *paf;
+    char buf[MAX_STRING_LENGTH];
+
+    if ( obj == NULL )
+        return false;
+    for ( paf = obj->affected; paf != NULL; paf = paf->next )
+        if ( dl_is_hidden( paf ) )
+        {
+            sh_int loc = (sh_int) ( paf->level - DLOOT_HIDDEN_LEVEL_BASE );
+
+            paf->type = -1;
+            paf->level = obj->level;
+            paf->location = loc;
+            if ( obj->wear_loc != WEAR_NONE && obj->carried_by != NULL )
+                affect_modify( obj->carried_by, paf, true );
+            if ( ch != NULL )
+            {
+                snprintf( buf, sizeof(buf),
+                          "Identifying it awakens a hidden power: %+d %s.\n\r",
+                          paf->modifier, affect_loc_name( paf->location ) );
+                send_to_char( buf, ch );
+            }
+            return true;
+        }
+    return false;
+}
+
 /* ----------------------------------------------------------- the rolls */
 
 static double dl_uniform( double lo, double hi )
@@ -1554,6 +1613,98 @@ static int dl_scaled( int lo, int hi, int level, double pct )
     double v = ( lo + ( hi - lo ) * ( level - 1 ) / (double) ( DL_LEVELS - 1 ) ) * pct;
 
     return UMAX( 1, (int) ( v + 0.5 ) );
+}
+
+/* Hidden affix tuning: scale factor by quality and per-class weighted
+   applies (CLASS_ order: mage, cleric, thief, warrior, monk, necromancer). */
+typedef struct dl_hidden_choice
+{
+    sh_int apply;
+    int    weight;
+} DL_HIDDEN_CHOICE;
+
+static double dl_hidden_pct( int quality )
+{
+    switch ( quality )
+    {
+    case DQUALITY_RARE:      return DLOOT_HIDDEN_PCT_RARE;
+    case DQUALITY_EPIC:      return DLOOT_HIDDEN_PCT_EPIC;
+    case DQUALITY_LEGENDARY: return DLOOT_HIDDEN_PCT_LEGENDARY;
+    default:                 return 0.0;
+    }
+}
+
+static sh_int dl_hidden_pick_apply( int cls )
+{
+    static const DL_HIDDEN_CHOICE mage[] = {
+        { APPLY_INT, 25 }, { APPLY_MANA, 25 }, { APPLY_SAVING_SPELL, 20 },
+        { APPLY_WIS, 10 }, { APPLY_HIT, 10 }, { APPLY_AC, 10 },
+        { APPLY_NONE, 0 }
+    };
+    static const DL_HIDDEN_CHOICE cleric[] = {
+        { APPLY_WIS, 25 }, { APPLY_MANA, 20 }, { APPLY_SAVING_SPELL, 15 },
+        { APPLY_HIT, 15 }, { APPLY_AC, 10 }, { APPLY_HITROLL, 8 },
+        { APPLY_DAMROLL, 7 },
+        { APPLY_NONE, 0 }
+    };
+    static const DL_HIDDEN_CHOICE thief[] = {
+        { APPLY_HITROLL, 25 }, { APPLY_DEX, 25 }, { APPLY_DAMROLL, 20 },
+        { APPLY_STR, 10 }, { APPLY_HIT, 10 }, { APPLY_AC, 5 },
+        { APPLY_SAVING_SPELL, 5 },
+        { APPLY_NONE, 0 }
+    };
+    static const DL_HIDDEN_CHOICE warrior[] = {
+        { APPLY_DAMROLL, 25 }, { APPLY_HITROLL, 25 }, { APPLY_STR, 20 },
+        { APPLY_CON, 10 }, { APPLY_HIT, 10 }, { APPLY_AC, 5 },
+        { APPLY_SAVING_SPELL, 5 },
+        { APPLY_NONE, 0 }
+    };
+    static const DL_HIDDEN_CHOICE monk[] = {
+        { APPLY_HITROLL, 25 }, { APPLY_DAMROLL, 25 }, { APPLY_DEX, 15 },
+        { APPLY_STR, 10 }, { APPLY_CON, 10 }, { APPLY_HIT, 5 },
+        { APPLY_AC, 5 }, { APPLY_SAVING_SPELL, 5 },
+        { APPLY_NONE, 0 }
+    };
+    static const DL_HIDDEN_CHOICE necro[] = {
+        { APPLY_INT, 25 }, { APPLY_MANA, 25 }, { APPLY_SAVING_SPELL, 20 },
+        { APPLY_HIT, 10 }, { APPLY_CON, 10 }, { APPLY_AC, 10 },
+        { APPLY_NONE, 0 }
+    };
+    static const DL_HIDDEN_CHOICE *const by_class[MAX_CLASS] = {
+        mage, cleric, thief, warrior, monk, necro
+    };
+    const DL_HIDDEN_CHOICE *pool = by_class[URANGE( 0, cls, MAX_CLASS - 1 )];
+    int total = 0, roll, i;
+
+    for ( i = 0; pool[i].apply != APPLY_NONE; i++ )
+        total += pool[i].weight;
+    if ( total <= 0 )
+        return APPLY_HIT;
+    roll = number_range( 1, total );
+    for ( i = 0; pool[i].apply != APPLY_NONE; i++ )
+    {
+        roll -= pool[i].weight;
+        if ( roll <= 0 )
+            return pool[i].apply;
+    }
+    return pool[0].apply;
+}
+
+static void dl_add_hidden( OBJ_DATA *obj, int cls, int level, int quality )
+{
+    double pct = dl_hidden_pct( quality );
+    sh_int apply;
+    int lo, hi, amount, mod;
+
+    if ( obj == NULL || gsn_socket <= 0 || pct <= 0.0 )
+        return;
+    apply = dl_hidden_pick_apply( cls );
+    dl_standard( apply, &lo, &hi );
+    amount = dl_scaled( lo, hi, level, pct );
+    mod = dl_modifier( apply, amount );
+    dl_affect_add( obj, dl_affect_new( gsn_socket,
+                                       (sh_int) ( DLOOT_HIDDEN_LEVEL_BASE + apply ),
+                                       APPLY_NONE, mod, 0 ) );
 }
 
 static bool dl_affix_fits( const DL_AFFIX *a, int slot, bool fist )
@@ -2080,6 +2231,8 @@ static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
     }
     for ( i = 0; i < sockets && gsn_socket > 0; i++ )
         dl_affect_add( obj, dl_affect_new( gsn_socket, 0, APPLY_NONE, 0, 0 ) );
+    if ( quality >= DQUALITY_RARE )
+        dl_add_hidden( obj, cls, level, quality );
     if ( quality >= DQUALITY_MAGIC )
         SET_BIT( obj->extra_flags, ITEM_MAGIC );
 
@@ -2530,6 +2683,9 @@ bool dloot_card( CHAR_DATA *ch, OBJ_DATA *obj, bool reader )
         for ( paf = obj->affected; paf != NULL; paf = paf->next )
             if ( paf->type != gsn_socket && paf->location == APPLY_NONE && paf->bitvector != 0 )
                 dl_card_line( ch, reader, "Legendary", affect_bit_name( paf->bitvector ) );
+        if ( dloot_has_hidden( obj ) )
+            send_to_char( reader ? "A hidden power waits to be identified.\n\r"
+                                 : "  A hidden power waits to be identified.\n\r", ch );
     }
     if ( obj->owner != NULL && obj->owner[0] != '\0' )
     {

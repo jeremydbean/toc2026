@@ -997,7 +997,9 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	    return;
 	}
 
-	if ( ( obj = get_obj_carry( ch, arg2 ) ) == NULL )
+	if ( ( obj = get_obj_carry( ch, arg2 ) ) == NULL
+	&&   ( skill_table[sn].spell_fun != spell_identify
+	    || ( obj = get_obj_wear( ch, arg2 ) ) == NULL ) )
 	{
 	    send_to_char( "You are not carrying that.\n\r", ch );
 	    return;
@@ -4329,6 +4331,8 @@ void spell_identify( int sn, int level, CHAR_DATA *ch, void *vo )
             send_to_char( buf, ch );
         }
     }
+
+    dloot_reveal_hidden( ch, obj );
 
     return;
 }

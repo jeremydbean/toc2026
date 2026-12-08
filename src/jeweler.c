@@ -994,6 +994,66 @@ void do_add( CHAR_DATA *ch, char *argument )
     jeweler_list( ch, obj );
 }
 
+/* ----------------------------------------------------------- IDENTIFY */
+
+void do_identify( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH], buf[MAX_STRING_LENGTH], price[64];
+    CHAR_DATA *jeweler;
+    OBJ_DATA *obj;
+    long fee;
+
+    if ( IS_NPC(ch) )
+        return;
+    one_argument( argument, arg );
+    if ( ( jeweler = jeweler_here( ch ) ) == NULL )
+    {
+        send_to_char( "Mirabel Ashgrove in the Dungeon Warden's hall can awaken hidden powers "
+                      "for a fee, or use CAST IDENTIFY <item> (or a scroll of identify).\n\r",
+                      ch );
+        return;
+    }
+    if ( arg[0] == '\0' )
+    {
+        send_to_char( "IDENTIFY <item>: Mirabel Ashgrove awakens a dungeon piece's hidden power "
+                      "for a fee.  HELP JEWELER.\n\r", ch );
+        return;
+    }
+    if ( ( obj = get_obj_carry( ch, arg ) ) == NULL
+    &&   ( obj = get_obj_wear( ch, arg ) ) == NULL )
+    {
+        jeweler_say( jeweler, ch, "You carry nothing by that name.", NULL );
+        return;
+    }
+    if ( !dungeon_loot_item( obj ) )
+    {
+        jeweler_say( jeweler, ch, "Only what the dungeons give carries a hidden power; $p is not "
+                     "that.", obj );
+        return;
+    }
+    if ( !dloot_has_hidden( obj ) )
+    {
+        jeweler_say( jeweler, ch, "$p has no hidden power waiting to be awakened.", obj );
+        return;
+    }
+    fee = dloot_identify_fee( obj );
+    format_price( fee, price, sizeof(price) );
+    if ( !has_enough_copper( ch, fee ) )
+    {
+        snprintf( buf, sizeof(buf), "Awakening the hidden power in $p costs %s, which you do not "
+                  "have.", price );
+        jeweler_say( jeweler, ch, buf, obj );
+        return;
+    }
+    if ( fee > 0 && !spend_copper( ch, fee ) )
+        return;
+    snprintf( buf, sizeof(buf), "You pay Mirabel %s; she examines $p closely.", price );
+    act( buf, ch, obj, NULL, TO_CHAR );
+    act( "$n has Mirabel examine $p.", ch, obj, NULL, TO_ROOM );
+    dloot_reveal_hidden( ch, obj );
+    jeweler_log( ch, "identify", obj, 0, fee );
+}
+
 /* ----------------------------------------------------------- the shop */
 
 /* Mirabel's tray, unless a real shopkeeper stands here too (theirs wins). */

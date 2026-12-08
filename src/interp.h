@@ -332,6 +332,7 @@ DECLARE_DO_FUN( do_gems );         /* jeweler.c, phase 2b */
 DECLARE_DO_FUN( do_mastery );      /* dungeon_mastery.c */
 DECLARE_DO_FUN( do_salvage );      /* jeweler.c, phase 2b */
 DECLARE_DO_FUN( do_add );          /* jeweler.c, phase 2b: ADD SOCKET */
+DECLARE_DO_FUN( do_identify );     /* jeweler.c: IDENTIFY hidden power at Mirabel */
 DECLARE_DO_FUN( do_marks );        /* dungeon_renown.c: Dungeon Marks */
 DECLARE_DO_FUN( do_bounty );       /* dungeon_renown.c: the bounties */
 DECLARE_DO_FUN( do_reforge );      /* dungeon_renown.c: REFORGE at Mirabel */
