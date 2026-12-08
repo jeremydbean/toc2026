@@ -38835,3 +38835,14 @@
 1796749118	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	sacrifice	boo	The Gods give you 8 copper coins for your sacrifice.	-	-
 1796749127	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	compare	shir	A) a chequered shirt (level 2) // B) nothing -- the slot is empty // Slot: body.  Your damage comes from weapons.	-	+
 1796749141	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	wear	shirt	You wear a chequered shirt on your body.	-	-
+1796749148	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	inventory		You are carrying: //      a lumber axe // ( 6) a loaf of hearth bread	-	+
+1796749156	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	drop	axe	You drop a lumber axe.	-	-
+1796749159	census	-	0	0	-	herbs=4/150 components=4/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=8 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=12 mobs_fought=1 secs=900
+1796749159	coin	Ravagger	14	6009	haon.are	+20	loot	sacrifice	-	9702471
+1796749159	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	sacrifice	axe	The Gods give you 20 copper coins for your sacrifice.	-	-
+1796749160	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	look		Outside a small cabin in the forest //   You are outside a small cabin built entirely from heavy logs.  There is a // wooden door to the north and small paths lead west and south through the	-	+
+1796749164	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	open	n	Ok.	-	-
+1796749165	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	north		Inside the cabin //   You are inside a small one-room cabin made entirely from heavy logs.  It is // very sparsely furnished, containing only most basic housekeeping equipment,	-	+
+1796749172	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	drink	bar	You drink water from the barrel. // You do not feel thirsty.	-	-
+1796749177	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	fill	sk bar	There is no fountain here!	-	-
+1796749178	laid	-	0	0	-	872	herb	34	an amaranth plant	13460	hell.are	scatter
