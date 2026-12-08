@@ -39203,3 +39203,17 @@
 1796750399	cmd	Ravagger	15	11003	ancala.are	standing	56	0	-	west		By Some Stone Tonsils //   You are in the back of the dragon's mouth.  The throat continues // down and something oozes from petrified sinuses above.	-	+
 1796750402	cmd	Ravagger	15	11003	ancala.are	standing	56	0	-	consider	sl	The green slime is well below your level. // The green slime has about half your hit points. // The green slime could barely scratch you; you would need about 6 rounds to bring it down.	-	+
 1796750405	cmd	Ravagger	15	11002	ancala.are	standing	56	0	-	east		In The Dragon's Mouth //   Rows of stone teeth as large as trolls line the walls here.  A // tongue of pitted stone leads west, behind stone molars as large as	-	+
+1796750408	area	Ravagger	15	4207	dresden.are	ancala.are	dresden.are	46	recall
+1796750408	cmd	Ravagger	15	4207	dresden.are	standing	56	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796750410	cmd	Ravagger	15	4208	dresden.are	standing	56	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796750412	cmd	Ravagger	15	4207	dresden.are	standing	56	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796750412	cmd	Ravagger	15	4205	dresden.are	standing	56	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796750414	cmd	Ravagger	15	4209	dresden.are	standing	56	0	-	south		Private Prayer Room. //   There are a number of pews for kneeling and a rack of candles in this room. // You feel at ease here as if Devota herself were here to protect you.  You	-	+
+1796750415	cmd	Ravagger	15	4205	dresden.are	standing	56	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796750416	cmd	Ravagger	15	4206	dresden.are	standing	56	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796750420	cmd	Ravagger	15	4206	dresden.are	standing	56	0	-	fill	sk	You fill a buffalo water skin.	-	-
+1796750423	cmd	Ravagger	15	4206	dresden.are	standing	56	0	-	drink	fou	You drink your fill from a fountain.  You are no longer thirsty.	-	-
+1796750425	laid	-	0	0	-	949	herb	52	an asparagus shoot	17711	landoz.are	scatter
+1796750425	cmd	Ravagger	15	4202	dresden.are	standing	64	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796750428	cmd	Ravagger	15	4201	dresden.are	standing	64	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1796750430	cmd	Ravagger	15	4202	dresden.are	standing	64	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
