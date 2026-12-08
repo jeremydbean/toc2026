@@ -38062,3 +38062,26 @@
 1796699562	cmd	Luciano	18	40081	dungeon.are	standing	87	0	-	north		A dripping grotto //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
 1796699563	cmd	Luciano	18	40086	dungeon.are	standing	87	0	-	east		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
 1796699564	cmd	Luciano	18	40086	dungeon.are	standing	87	0	-	kill	foe	A sea beast parries your attack. // Your pound mauls a sea beast. [-21] // A sea beast dodges your attack.	-	-
+1796699567	cmd	Luciano	18	40086	dungeon.are	fighting	84	0	fight	cast	'lightning bolt'	Your lightning bolt decimates a sea beast! [-25]	-	-
+1796699570	cmd	Luciano	18	40086	dungeon.are	fighting	80	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ a sea beast! [-85]	-	-
+1796699572	got	Luciano	18	40086	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of a sea beast
+1796699572	coin	Luciano	18	40086	dungeon.are	+2	loot	autoloot	corpse of a sea beast	779862
+1796699572	coin	Luciano	18	40086	dungeon.are	+34	loot	(violence)	corpse of a sea beast	779896
+1796699573	cmd	Luciano	18	40086	dungeon.are	standing	79	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1796699573	cmd	Luciano	18	40086	dungeon.are	standing	79	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (15/23 cleared), 20 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 5), 5724 experience, 95 quest points.	-	+
+1796699574	cmd	Luciano	18	40085	dungeon.are	standing	79	0	-	north		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
+1796699575	cmd	Luciano	18	40085	dungeon.are	standing	79	0	-	cast	'lightning bolt' foe	Your lightning bolt *** DEVASTATES *** a killer frog! [-69]	-	-
+1796699578	got	Luciano	18	40085	dungeon.are	39827	Rusted gloves	armor	18	91872	autoloot	corpse of a killer frog
+1796699578	coin	Luciano	18	40085	dungeon.are	+2	loot	autoloot	corpse of a killer frog	779898
+1796699578	coin	Luciano	18	40085	dungeon.are	+28	loot	cast	corpse of a killer frog	779926
+1796699578	cmd	Luciano	18	40085	dungeon.are	fighting	79	1	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** a killer frog! [-76] // A killer frog is DEAD!! // You receive 100 experience points.	-	+
+1796699581	cmd	Luciano	18	40085	dungeon.are	fighting	78	0	fight	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (16/24 cleared), 20 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 5), 5824 experience, 95 quest points.	-	+
+1796699581	cmd	Luciano	18	40085	dungeon.are	fighting	78	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** a sea beast! [-78]	-	-
+1796699581	got	Luciano	18	40085	dungeon.are	39824	a Superior coif of Devota	armor	18	183744	autoloot	corpse of a sea beast
+1796699581	coin	Luciano	18	40085	dungeon.are	+2	loot	autoloot	corpse of a sea beast	779928
+1796699581	coin	Luciano	18	40085	dungeon.are	+26	loot	(violence)	corpse of a sea beast	779954
+1796699584	cmd	Luciano	18	40085	dungeon.are	standing	78	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (17/24 cleared), 20 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 5), 5924 experience, 95 quest points.	-	+
+1796699584	cmd	Luciano	18	40085	dungeon.are	standing	78	0	-	wear	devota	You stop using a Fine hood. // You wear a Superior coif of Devota on your head.	-	-
+1796699584	cmd	Luciano	18	40084	dungeon.are	standing	78	0	-	west		A stair going down //   Strands of black weed hang from the ceiling, dripping.  The floor is // slick with green slime.  Worn steps lead down into deeper, colder water.	-	+
+1796699585	cmd	Luciano	18	40084	dungeon.are	standing	78	0	-	west		Drogo Keeper of Keys lunges into your path before you can get away! // Drogo Keeper of Keys's bite grazes you. [-6]	-	-
+1796699586	cmd	Luciano	18	40084	dungeon.are	fighting	75	0	fight	cast	'lightning bolt'	Your lightning bolt DISMEMBERS Drogo Keeper of Keys! [-48]	-	-
