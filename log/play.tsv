@@ -37462,3 +37462,21 @@
 1796696368	cmd	Luciano	16	40020	dungeon.are	fighting	81	0	fight	cast	'colour spray'	Your colour spray hits the ixitxachitl. [-11]	-	-
 1796696371	coin	Luciano	16	40020	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	779136
 1796696371	cmd	Luciano	16	40020	dungeon.are	fighting	79	1	fight	cast	'colour spray'	Your colour spray mauls the ixitxachitl. [-21] // The ixitxachitl is DEAD!! // You receive 100 experience points.	-	+
+1796696374	cmd	Luciano	16	40020	dungeon.are	standing	79	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (15/18 cleared), 74 min left. // The stair down is in A stair going down, 4 rooms away: head east from here, then go DOWN. // This run: +0.9 levels (cap 5), 2090 experience, 95 quest points.	-	+
+1796696374	cmd	Luciano	16	40017	dungeon.are	standing	79	0	-	east		A half-sunken colonnade //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
+1796696376	cmd	Luciano	16	40010	dungeon.are	standing	79	0	-	south		A narrow water tunnel //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1796696377	cmd	Luciano	16	40009	dungeon.are	standing	79	0	-	south		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.	-	+
+1796696378	coin	Luciano	16	40009	dungeon.are	+2	loot	autoloot	corpse of the triton captain	779138
+1796696378	coin	Luciano	16	40009	dungeon.are	+26	loot	cast	corpse of the triton captain	779164
+1796696378	cmd	Luciano	16	40009	dungeon.are	standing	79	1	-	cast	'colour spray' foe	Your colour spray *** DEVASTATES *** the triton captain! [-76] // The triton captain is DEAD!! // The triton captain's heart is torn from its chest.	-	+
+1796696382	cmd	Luciano	16	40009	dungeon.are	fighting	78	0	fight	kill	foe	You do the best you can!	-	-
+1796696383	cmd	Luciano	16	40009	dungeon.are	fighting	78	0	fight	cast	'colour spray'	Your colour spray *** DEVASTATES *** the guardian naga! [-70]	-	-
+1796696386	cmd	Luciano	16	40009	dungeon.are	fighting	76	0	fight	get	all	Heart: you can't carry that many items. // Sound: you can't carry that many items. // Sturdy: you can't carry that many items.	-	-
+1796696386	cmd	Luciano	16	40009	dungeon.are	fighting	76	0	fight	cast	'colour spray'	Your colour spray wounds the guardian naga. [-19]	-	-
+1796696386	coin	Luciano	16	40009	dungeon.are	+2	loot	autoloot	corpse of the guardian naga	779166
+1796696386	coin	Luciano	16	40009	dungeon.are	+30	loot	(violence)	corpse of the guardian naga	779196
+1796696389	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (16/18 cleared), 73 min left. // The stair down is in A stair going down, 5 rooms away: head north from here, then go DOWN. // This run: +1.0 levels (cap 5), 2232 experience, 95 quest points.	-	+
+1796696389	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
+1796696389	cmd	Luciano	16	40009	dungeon.are	sleeping	76	0	-	inventory		You are carrying: // ( 3) a scroll of plain sight // ( 2) a mana draught	-	+
+1796696399	refused	Luciano	16	40009	dungeon.are	sleeping	76	0	-	compare	arm	In your dreams, or what?	refusal:position	-
+1796696405	cmd	Luciano	16	40009	dungeon.are	sleeping	76	0	-	wake		You wake and stand up.	-	-
