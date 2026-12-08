@@ -37226,3 +37226,13 @@
 1796693562	cmd	Luciano	15	40000	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1796693562	laid	-	0	0	-	859	herb	53	a huckleberry	756	camelot.are	scatter
 1796693562	laid	-	0	0	-	860	component	82	a vial of purple worm stinger poison	29220	korzath2.are	scatter
+1796693563	cmd	Luciano	15	40001	dungeon.are	standing	98	0	-	north		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1796693565	cmd	Luciano	15	40001	dungeon.are	standing	98	0	-	cast	'dust devil' foe	Your shrieking wind mauls a sea beast. [-24]	-	-
+1796693567	cmd	Luciano	15	40001	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind devastates a sea beast! [-30]	-	-
+1796693570	cmd	Luciano	15	40001	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind mauls a sea beast. [-23]	-	-
+1796693573	cmd	Luciano	15	40001	dungeon.are	fighting	94	0	fight	cast	'shocking grasp'	Your shocking grasp scratches a sea beast. [-3]	-	-
+1796693575	got	Luciano	15	40001	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of a sea beast
+1796693575	coin	Luciano	15	40001	dungeon.are	+2	loot	autoloot	corpse of a sea beast	625786
+1796693575	coin	Luciano	15	40001	dungeon.are	+26	loot	(violence)	corpse of a sea beast	625812
+1796693576	cmd	Luciano	15	40001	dungeon.are	standing	91	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 119 experience, 0 quest points.	-	+
+1796693576	cmd	Luciano	15	40001	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
