@@ -168,6 +168,46 @@ test("rests in the Healing Room and wakes mended", function()
   yes(has(b.take(), "wake"), "wakes mended")
 end)
 
+test("hurt with no Healing Room found: looks near the entry, then sleeps there", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 4, rooms = {
+    { num = 40000, kind = "entry" } } })
+  b.ap.shrine_done = true
+  -- Entry 40000 (unentered rooms east and north of it); we stand two rooms
+  -- away, at 40005, whose own way on (40006) is far from the entry.
+  b.room(40000, { e = 40001, n = 40003, s = 40004 })
+  b.room(40004, { n = 40000, s = 40005 })
+  b.room(40005, { n = 40004, s = 40006 })
+  b.ap:gmcp("Char.Vitals", { hp = 45, maxhp = 100, mana = 80, maxmana = 100 })
+  b.take()
+  b.tick(2)
+  eq(b.take()[1], "n", "back toward the entry, not on to 40006")
+  b.room(40004, { n = 40000, s = 40005 })
+  b.tick(2)
+  eq(b.take()[1], "n")
+  b.room(40000, { e = 40001, n = 40003, s = 40004 })
+  b.tick(2)
+  eq(b.take()[1], "e", "into the nearest room unentered")
+  b.ap:gmcp("Dungeon.Room", { run = 1, floor = 1, rooms = { { num = 40001, kind = "healing" } } })
+  b.room(40001, { w = 40000 })
+  b.tick(2)
+  yes(has(b.take(), "sleep"), "sleeps in the Healing Room found")
+end)
+
+test("too hurt to look: sleeps where it stands", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 4, rooms = {
+    { num = 40000, kind = "entry" } } })
+  b.ap.shrine_done = true
+  b.room(40000, { e = 40001 })
+  b.ap:gmcp("Char.Vitals", { hp = 25, maxhp = 100, mana = 80, maxmana = 100 })
+  b.take()
+  b.tick(2)
+  yes(has(b.take(), "sleep"), "sleeps on the spot")
+end)
+
 test("a death: DUNGEON RETURN, back to the corpse, loot and wear", function()
   local b = bot()
   b.ap:command("start")

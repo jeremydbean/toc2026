@@ -36,6 +36,9 @@ AP.defaults = {
   rest_below_hp = 55,       -- percent: go rest when out of a fight below this
   rest_below_mana = 25,
   rest_until = 95,
+  seek_heal_hp = 35,        -- percent: at or above this, look for an unfound
+                            -- Healing Room before sleeping where it stands
+  heal_search_steps = 4,    -- ... among rooms this many steps from the entry
   flee_below_hp = 20,
   combat_cmd = nil,         -- e.g. "bash"; sent every combat_every seconds
   opener = nil,             -- e.g. "backstab": opens each fight ("<opener> foe");
@@ -654,6 +657,37 @@ function AP:find_kind(kind)
   return nil
 end
 
+-- The Healing Room not found yet: the game puts it among the rooms
+-- nearest the floor's entry (dheal_pick, the nearest 15%). The next step
+-- toward the unentered room nearest the entry, within heal_search_steps
+-- of it, or nil (no entry known, nothing that near left to look in).
+function AP:heal_search_step()
+  local entry = self:find_kind("entry")
+  if not entry then return nil end
+  local dist = { [entry] = 0 }
+  local queue, head, target = { entry }, 1, nil
+  while head <= #queue and not target do
+    local u = queue[head]; head = head + 1
+    local room = self.rooms[u]
+    if room and dist[u] < self.cfg.heal_search_steps then
+      local order = {}
+      for d in pairs(room.exits) do order[#order + 1] = d end
+      table.sort(order)
+      for _, d in ipairs(order) do
+        local v = room.exits[d]
+        if v and dist[v] == nil and room.doors[d] ~= "locked" and d ~= "u" and d ~= "d"
+            and (self.bad[u .. ":" .. d] or 0) < 3 then
+          dist[v] = dist[u] + 1
+          if not self.rooms[v] then target = v break end
+          queue[#queue + 1] = v
+        end
+      end
+    end
+  end
+  if not target then return nil end
+  return self:path(function(v) return v == target end, true)
+end
+
 function AP:stairs_room()
   local s = self:find_kind("stairs")
   if s then return s end
@@ -939,6 +973,19 @@ function AP:decide_dungeon(now)
       or (self.maxmana and self.maxmana > 0 and self:mana_pct() < cfg.rest_below_mana)
   if low or ((self.hungry or self.thirsty) and self:find_kind("healing")) then
     local heal = self:find_kind("healing")
+    -- Not found yet, and well enough to walk: look near the entry first.
+    if not heal and low and self:hp_pct() >= cfg.seek_heal_hp then
+      local dir = self:heal_search_step()
+      if dir then
+        if not self.heal_searching then
+          self:say("looking for the Healing Room near the entry.")
+          self.heal_searching = true
+        end
+        self:step(dir)
+        return
+      end
+    end
+    self.heal_searching = false
     if heal and self.room ~= heal then
       local r = self:go_to(heal)
       if r == false then self:say("to the Healing Room to mend.") return end

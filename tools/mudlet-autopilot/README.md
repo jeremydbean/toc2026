@@ -12,7 +12,7 @@ The owner's request (Dec 6, 2026) was a way to watch a real dungeon playthrough 
      strongest attack spell it can pay for, casts a cure below half hp, puts armor,
      shield and other buffs back up between fights, and melees when out of mana;
    - flees and rests when two or more foes are on it below 60% hp;
-   - rests in the floor's Healing Room, and eats and drinks there;
+   - rests in the floor's Healing Room, and eats and drinks there; hurt before it has found it (35% hp or more), it looks in the unentered rooms nearest the entry first, where the game puts it, and only sleeps where it stands when nothing within 4 steps of the entry is left to look in or it is too hurt to walk;
    - wears any dungeon piece the game calls an "Upgrade:";
    - goes straight down the stair once DUNGEON says the floor is cleared.
 5. Kills the boss, DUNGEON LEAVE, and starts again.
