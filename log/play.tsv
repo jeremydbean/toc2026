@@ -39485,3 +39485,27 @@
 1796751282	cmd	Ravagger	15	3584	midennir.are	fighting	84	0	fight	kick		Your kick misses the dark horseman.	-	-
 1796751285	cmd	Ravagger	15	3584	midennir.are	fighting	84	0	fight	trip		You trip the dark horseman and the dark horseman goes down! // Your trip scratches the dark horseman.	-	-
 1796751290	cmd	Ravagger	15	3584	midennir.are	fighting	89	0	fight	kick		Your kick scratches the dark horseman.	-	-
+1796751293	cmd	Ravagger	15	3584	midennir.are	fighting	89	0	fight	trip		Your trip misses the dark horseman.	-	-
+1796751299	cmd	Ravagger	15	3584	midennir.are	fighting	88	0	fight	kick		Your kick scratches the dark horseman.	-	-
+1796751302	cmd	Ravagger	15	3584	midennir.are	fighting	88	0	fight	trip		You trip the dark horseman and the dark horseman goes down! // Your trip grazes the dark horseman.	-	-
+1796751304	got	Ravagger	15	3584	midennir.are	3503	a stained travelling cloak	armor	3	24	autoloot	corpse of the dark horseman
+1796751304	got	Ravagger	15	3584	midennir.are	3022	a long sword	weapon	10	150000	autoloot	corpse of the dark horseman
+1796751304	coin	Ravagger	15	3584	midennir.are	+4800	loot	autoloot	corpse of the dark horseman	10019800
+1796751304	coin	Ravagger	15	3584	midennir.are	+96	loot	autoloot	corpse of the dark horseman	10019896
+1796751304	coin	Ravagger	15	3584	midennir.are	+16	loot	(violence)	corpse of the dark horseman	10019912
+1796751311	cmd	Ravagger	15	3584	midennir.are	standing	88	0	-	scan		You don't see anything near you.	-	-
+1796751313	cmd	Ravagger	15	3584	midennir.are	standing	88	0	-	compare	clo	A) a stained travelling cloak (level 3) // B) a sub issue cloak (level 0), worn // Slot: neck.  Your damage comes from weapons.	-	+
+1796751320	cmd	Ravagger	15	3584	midennir.are	standing	88	0	-	wear	clo	You stop using a sub issue cloak. // You wear a stained travelling cloak around your neck.	-	-
+1796751327	cmd	Ravagger	15	3584	midennir.are	standing	88	0	-	drop	cl	You drop a sub issue cloak. // A sub issue cloak burst into flames as it hits the ground.	-	-
+1796751328	cmd	Ravagger	15	3584	midennir.are	standing	88	0	-	look		A Dead End Trail //   The path comes to an abrupt end here, as the trees close around you and // make any further exploration impossible.  Fresh tracks cover the ground, and	-	+
+1796751331	cmd	Ravagger	15	3584	midennir.are	standing	88	0	-	scan		You don't see anything near you.	-	-
+1796751332	cmd	Ravagger	15	3583	midennir.are	standing	88	0	-	east		On the Trail of the Horsemen //   The trail of the horsemen continues east and north along this path through // the forest.  The tracks are still fresh, so they must be near.	-	+
+1796751334	got	Ravagger	15	3583	midennir.are	3504	an enchanted leather bracer	armor	7	33000	autoloot	corpse of the dark horseman
+1796751334	got	Ravagger	15	3583	midennir.are	3022	a long sword	weapon	10	150000	autoloot	corpse of the dark horseman
+1796751334	coin	Ravagger	15	3583	midennir.are	+4800	loot	autoloot	corpse of the dark horseman	10024712
+1796751334	coin	Ravagger	15	3583	midennir.are	+96	loot	autoloot	corpse of the dark horseman	10024808
+1796751334	coin	Ravagger	15	3583	midennir.are	+16	loot	kill	corpse of the dark horseman	10024824
+1796751334	cmd	Ravagger	15	3583	midennir.are	standing	88	1	-	kill	ho	Your punch injures the dark horseman. // Your punch grazes the dark horseman. // The dark horseman is DEAD!!	-	+
+1796751346	cmd	Ravagger	15	3583	midennir.are	standing	88	0	-	compare	bra	A) an enchanted leather bracer (level 7) // B) a sub issue bracer (level 0), worn // Slot: wrist.  Your damage comes from weapons.	-	+
+1796751349	laid	-	0	0	-	1003	herb	42	a marjoram plant	15088	campus.are	scatter
+1796751349	laid	-	0	0	-	1004	component	83	a vial of thessalhydra venom	28116	azeroth.are	scatter
