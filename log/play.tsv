@@ -39671,3 +39671,10 @@
 1796751840	cmd	Ravagger	15	28108	azeroth.are	standing	73	0	-	west		Inside a Building //   Here, new Orcish recruits are being trained in the arts of war. There is // a weapons rack on the wall and a miniature obstacle course in the center	-	+
 1796751842	death	Ravagger	15	28108	azeroth.are	mob 28114 An Ogre Mage	killer_lvl=45 last=139 pound hp_before=-8 from=28114 age=0s big=139 pound from=28114 age=0s max_hp=199 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=294 burst_secs=1 cause=(violence)
 1796751842	area	Ravagger	15	4216	dresden.are	azeroth.are	dresden.are	155	death
+1796751858	cmd	Ravagger	15	4216	dresden.are	resting	0	0	-	stand		You stand up.	-	-
+1796751859	census	-	0	0	-	herbs=37/150 components=27/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=14 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=16 mobs_fought=6 secs=900
+1796751859	cmd	Ravagger	15	4216	dresden.are	standing	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1796751863	cmd	Ravagger	15	4208	dresden.are	standing	0	0	-	down		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796751869	cmd	Ravagger	15	4208	dresden.are	standing	0	0	-	scan		The Watcher                        -to the East.	-	-
+1796751904	cmd	Ravagger	15	4208	dresden.are	standing	0	0	-	heal		The healer says 'I offer the following spells:' //   light:   cure light wounds     50 gold //   serious: cure serious wounds  150 gold	-	+
+1796751905	laid	-	0	0	-	1049	component	55	a unicorn horn	15010	campus.are	scatter
