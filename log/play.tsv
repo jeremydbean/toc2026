@@ -38517,3 +38517,42 @@
 1796701564	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 34 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 263 (12 of the 300 a day allows earned today).  Bount	-	+
 1796701574	laid	-	0	0	-	1233	herb	47	a sprig of saffron	1824	haven.are	scatter
 1796701574	laid	-	0	0	-	1234	herb	47	a sprig of saffron	1813	haven.are	scatter
+1796701585	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 34 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 263 (12 of the 300 a day allows earned today).  Bount	-	+
+1796701585	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	dungeon	start	Hollis Vane opens the dungeons in his hall under the great oak: from the centre // of the Oak Tree Square go DOWN, then EAST.	-	-
+1796701590	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1796701590	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796701591	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1796701592	cmd	Luciano	19	39801	dungeon.are	standing	100	0	-	look		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
+1796701596	area	Luciano	19	1	limbo.are	dungeon.are	limbo.are	36	goto
+1796701596	cmd	Luciano	19	1	limbo.are	standing	100	0	-	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
+1796701596	area	Luciano	19	4207	dresden.are	limbo.are	dresden.are	0	recall
+1796701596	cmd	Luciano	19	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796701597	cmd	Luciano	19	4207	dresden.are	standing	100	0	-	cast	'water burst' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796701597	cmd	Luciano	19	4207	dresden.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1796701598	cmd	Luciano	19	4202	dresden.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796701599	cmd	Luciano	19	2427	dresden.are	standing	100	0	-	run	e	Entrance to the Temple of Devota. // [Exits: north east west] // Main Processional.	-	+
+1796701599	cmd	Luciano	19	2427	dresden.are	resting	100	0	-	wake		You stand up.	-	-
+1796701600	cmd	Luciano	19	2404	dresden.are	standing	100	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796701600	rare-seen	Luciano	19	2401	dresden.are	hermie	98	1236	arrive
+1796701600	cmd	Luciano	19	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796701600	rare-passed	Luciano	19	2402	dresden.are	hermie	98	1236	0	left
+1796701600	cmd	Luciano	19	2402	dresden.are	standing	100	0	-	north		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1796701601	cmd	Luciano	19	2402	dresden.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1796701601	cmd	Luciano	19	2402	dresden.are	standing	100	0	-	cast	'water burst' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796701601	cmd	Luciano	19	2407	dresden.are	standing	100	0	-	east		Northeastern Oak Tree Square. //   This is the northeastern corner of Oak Tree Square. // [Exits: south west]	-	-
+1796701601	cmd	Luciano	19	2407	dresden.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1796701603	cmd	Luciano	19	2403	dresden.are	standing	100	0	-	south		Eastern Oak Tree Square. //   This is the eastern side of Oak Tree Square.  To the east you see Battle Road // which leads to the Citadel of War and the east gate of Dresden.	-	+
+1796701604	cmd	Luciano	19	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796701606	cmd	Luciano	19	2427	dresden.are	standing	100	0	-	run	e	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1796701606	cmd	Luciano	19	2427	dresden.are	resting	100	0	-	wake		You stand up.	-	-
+1796701607	cmd	Luciano	19	2404	dresden.are	standing	100	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796701607	cmd	Luciano	19	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796701608	cmd	Luciano	19	4649	dresden.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796701608	area	Luciano	19	39800	dungeon.are	dresden.are	dungeon.are	12	east
+1796701608	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796701610	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 5) a mana draught //      Rusted boots	-	+
+1796701619	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	salvage	all.junk	Mirabel Ashgrove, jewel-wright tells you 'You carry nothing by that name.'	-	-
+1796701624	item	Luciano	19	39800	dungeon.are	39826	Rusted boots	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796701624	coin	Luciano	19	39800	dungeon.are	+91872	other	salvage	-	1393020
+1796701624	achieved	Luciano	19	39800	dungeon.are	four-denominations	10	295	salvage
+1796701624	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	salvage	junk	Mirabel breaks Rusted boots down at her bench. //                     ACHIEVEMENT EARNED // Exact Change  +10 points	-	+
