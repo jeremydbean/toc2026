@@ -38908,3 +38908,17 @@
 1796749380	cmd	Ravagger	14	6003	haon.are	standing	100	0	-	east		A trail through the dense forest //   You are on a trail leading east and west through the dense forest.  To the // east, the forest gradually seems to become lighter.	-	+
 1796749382	cmd	Ravagger	14	6002	haon.are	standing	100	0	-	east		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
 1796749385	cmd	Ravagger	14	6001	haon.are	standing	100	0	-	east		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1796749386	area	Ravagger	14	40	connect.are	haon.are	connect.are	126	south
+1796749386	cmd	Ravagger	14	40	connect.are	standing	100	0	-	south		Path to the Wayhouse //   You see a short, but well kept path that is leading up to a very nice  // building here in the forest. A small sign stands near the head of the 	-	+
+1796749391	area	Ravagger	14	6001	haon.are	connect.are	haon.are	5	north
+1796749391	cmd	Ravagger	14	6001	haon.are	standing	100	0	-	north		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1796749393	area	Ravagger	14	40	connect.are	haon.are	connect.are	2	south
+1796749393	cmd	Ravagger	14	40	connect.are	standing	100	0	-	south		Path to the Wayhouse //   You see a short, but well kept path that is leading up to a very nice  // building here in the forest. A small sign stands near the head of the 	-	+
+1796749400	cmd	Ravagger	14	40	connect.are	standing	100	0	-	look	is	You do not see that here.	-	-
+1796749407	cmd	Ravagger	14	40	connect.are	standing	100	0	-	look	sign	Welcome to Werith's Wayhouse, a place for all you tired adventurers  // to stop and set a spell. Enter freely and leave some of your happiness  // behind.	-	+
+1796749411	cmd	Ravagger	14	40	connect.are	standing	100	0	-	look		Path to the Wayhouse //   You see a short, but well kept path that is leading up to a very nice  // building here in the forest. A small sign stands near the head of the 	-	+
+1796749411	area	Ravagger	14	14000	whouse.are	connect.are	whouse.are	18	south
+1796749411	cmd	Ravagger	14	14000	whouse.are	standing	100	0	-	south		Outside the Wayhouse //   You are outside a large, two-story building which proports // to be 'Werith's Wayhouse' on a brightly lettered sign out 	-	+
+1796749415	cmd	Ravagger	14	14000	whouse.are	standing	100	0	-	open	s	Ok.	-	-
+1796749416	cmd	Ravagger	14	14015	whouse.are	standing	100	0	-	south		Main Room //   You stand just inside the Main Room of Werith's Wayhouse.  // The whole place stretches out all around you, a 	-	+
+1796749419	cmd	Ravagger	14	14015	whouse.are	standing	100	0	-	consider	ad	An adventuress is a little below your level. // An adventuress has about half your hit points. // Blow for blow, you would need about 11 rounds to bring an adventuress down; she would need about 52 rounds for you.	-	+
