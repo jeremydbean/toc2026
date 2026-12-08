@@ -39647,3 +39647,23 @@
 1796751779	cmd	Ravagger	15	28102	azeroth.are	fighting	66	0	fight	trip		Your trip misses An ugly peon.	-	-
 1796751782	cmd	Ravagger	15	28102	azeroth.are	standing	66	0	-	kick		You aren't fighting anyone.	-	-
 1796751783	cmd	Ravagger	15	28102	azeroth.are	standing	66	0	-	trip		But you aren't fighting anyone!	-	-
+1796751787	cmd	Ravagger	15	28104	azeroth.are	standing	66	0	-	up		Going Up the Tower //   The exits are up to the top and back down to the ground. // [Exits: up down]	-	+
+1796751790	cmd	Ravagger	15	28104	azeroth.are	standing	66	0	-	kill	pe	An ugly peon parries your attack. // Your punch wounds An ugly peon.	-	-
+1796751790	coin	Ravagger	15	28104	azeroth.are	+200	loot	autoloot	corpse of An ugly peon	10025096
+1796751790	coin	Ravagger	15	28104	azeroth.are	+85	loot	autoloot	corpse of An ugly peon	10025181
+1796751790	coin	Ravagger	15	28104	azeroth.are	+10000	loot	autoloot	corpse of An ugly peon	10035181
+1796751790	coin	Ravagger	15	28104	azeroth.are	+30	loot	(violence)	corpse of An ugly peon	10035211
+1796751798	cmd	Ravagger	15	28104	azeroth.are	standing	66	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread //      a flawed ruby	-	+
+1796751801	cmd	Ravagger	15	28104	azeroth.are	standing	66	0	-	look		Going Up the Tower //   The exits are up to the top and back down to the ground. // [Exits: up down]	-	-
+1796751803	cmd	Ravagger	15	28105	azeroth.are	standing	66	0	-	up		Up in the guard tower //   From up here you can get a good view of the Orcish camp. You get the // idea you shouldn't be up here. Maybe it's time to climb down before it's	-	+
+1796751809	cmd	Ravagger	15	28104	azeroth.are	standing	66	0	-	down		Going Up the Tower //   The exits are up to the top and back down to the ground. // [Exits: up down]	-	-
+1796751810	cmd	Ravagger	15	28102	azeroth.are	standing	66	0	-	down		Outside the Barracks //   Before you lay hundreds of tents filled with training Orcish warriors. // The exits are north toward the portal and south into the barracks. There	-	+
+1796751812	cmd	Ravagger	15	28103	azeroth.are	standing	66	0	-	south		Inside the Barracks //   You are surrounded by several large buildings and a sea of tents holding // the Orcish army. You see what appears to be some new recruits being	-	+
+1796751814	cmd	Ravagger	15	28103	azeroth.are	standing	66	0	-	scan		An ugly peon                       -to the East. // An ugly peon                       -to the East. // An ugly peon                       -to the East.	-	+
+1796751825	cmd	Ravagger	15	28103	azeroth.are	standing	66	0	-	recall		The Gods have forsaken you.	-	-
+1796751827	cmd	Ravagger	15	28103	azeroth.are	standing	66	0	-	recall		The Gods have forsaken you.	-	-
+1796751828	cmd	Ravagger	15	28103	azeroth.are	standing	66	0	-	recall		The Gods have forsaken you.	-	-
+1796751830	cmd	Ravagger	15	28103	azeroth.are	standing	66	0	-	scan		An ugly peon                       -to the East. // An ugly peon                       -to the East. // An ugly peon                       -to the East.	-	+
+1796751831	laid	-	0	0	-	1039	herb	43	a sprig of hyssop	9570	newthalo.are	scatter
+1796751831	laid	-	0	0	-	1040	component	84	a vial of froghemoth saliva	803	club.are	scatter
+1796751836	cmd	Ravagger	15	28103	azeroth.are	standing	73	0	-	recall		The Gods have forsaken you.	-	-
