@@ -37103,3 +37103,13 @@
 1796692984	cmd	Luciano	15	40050	dungeon.are	standing	55	2	-	vnum	endless	No mobiles by that name. // [ 3093] an endless water jug // [ 3094] an endless snack pack	-	-
 1796692985	laid	-	0	0	-	1198	herb	34	an amaranth plant	17718	landoz.are	scatter
 1796692985	laid	-	0	0	-	1199	herb	53	a huckleberry	17755	landoz.are	scatter
+1796692989	got	Luciano	15	40050	dungeon.are	3093	an endless water jug	drink container	1	0	load	-
+1796692989	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	load	obj 3093	You create an endless water jug.	-	-
+1796692990	got	Luciano	15	40050	dungeon.are	3094	an endless snack pack	food	1	0	load	-
+1796692990	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	load	obj 3094	You create an endless snack pack.	-	-
+1796692992	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	eat	sna	You eat an endless snack pack. // You are no longer hungry.	-	-
+1796692992	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	eat	sna	You eat an endless snack pack. // You are full.	-	-
+1796692995	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	drink	wa	You drink water from an endless water jug.	-	-
+1796692995	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	drink	wa	You drink water from an endless water jug. // You do not feel thirsty.	-	-
+1796692995	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	drink	wa	You drink water from an endless water jug. // You do not feel thirsty.	-	-
+1796692996	cmd	Luciano	15	40050	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
