@@ -36786,3 +36786,10 @@
 1796689793	cmd	Luciano	14	40026	dungeon.are	standing	75	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (20/21 cleared), 100 min left. // The stair down is in A frozen stair going down, 9 rooms away: head south from here, then go DOWN. // This run: +1.4 levels (cap 5), 3187 experience, 93 qu	-	+
 1796689793	cmd	Luciano	14	40026	dungeon.are	standing	75	0	-	sleep		You go to sleep.	-	-
 1796689800	laid	-	0	0	-	1073	herb	45	a sarsaparilla vine	29463	world.are	scatter
+1796689917	cmd	Luciano	14	40026	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796689918	cmd	Luciano	14	40026	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796689919	cmd	Luciano	14	40025	dungeon.are	standing	100	0	-	south		A chamber of frozen pillars //   Frozen footprints, far too large, lead off into the dark.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1796689920	cmd	Luciano	14	40003	dungeon.are	standing	100	0	-	south		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1796689921	cmd	Luciano	14	40002	dungeon.are	standing	100	0	-	west		A Healing Room //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.  This is a healing room.  Nothing	-	+
+1796689923	cmd	Luciano	14	40013	dungeon.are	standing	100	0	-	north		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
+1796689924	cmd	Luciano	14	40013	dungeon.are	standing	100	0	-	cast	'shocking grasp' foe	Your shocking grasp grazes the giant troll. [-5]	-	-
