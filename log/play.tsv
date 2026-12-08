@@ -37170,3 +37170,7 @@
 1796693376	cmd	Luciano	15	39800	dungeon.are	standing	87	0	-	inventory		You are carrying: //      an endless snack pack //      an endless water jug	-	+
 1796693380	cmd	Luciano	15	39800	dungeon.are	standing	87	0	-	compare	dag	A sub issue dagger is not something you can wear.	-	-
 1796693391	cmd	Luciano	15	39800	dungeon.are	standing	87	2	-	vnum	dagger	No mobiles by that name. // [  709] Guinevere's Dagger // [  712] a squire's dagger	-	+
+1796693398	area	Luciano	15	8	limbo.are	dungeon.are	limbo.are	40	pray
+1796693398	cmd	Luciano	15	8	limbo.are	standing	92	0	-	pray		You bow your head in prayer.  The world falls away in a curl of incense, and you open your eyes somewhere else. // The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the	-	+
+1796693402	achieved	Luciano	15	8	limbo.are	oracle-asked	10	215	'
+1796693402	cmd	Luciano	15	8	limbo.are	standing	92	7	-	'	a better dagger for me	You say 'what's a better dagger for me' //                     ACHIEVEMENT EARNED // Seeker of Answers  +10 points	-	+
