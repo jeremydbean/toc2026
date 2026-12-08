@@ -36721,3 +36721,29 @@
 1796689684	cmd	Luciano	14	40009	dungeon.are	sleeping	90	0	-	wake		You wake and stand up.	-	-
 1796689684	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	look	map	A tattered map of floor 1 of 4 of Halls of the Long Winter: //               [ ]             [ ] [v] //   [E]-[ ]-[H]-[ ]-[ ]-[ ]-[ ]-[ ]-[ ]	-	+
 1796689684	cmd	Luciano	14	40009	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
+1796689700	cmd	Luciano	14	40009	dungeon.are	sleeping	90	0	-	restore	self		-	-
+1796689700	cmd	Luciano	14	40009	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796689701	cmd	Luciano	14	40010	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.	-	+
+1796689703	cmd	Luciano	14	40010	dungeon.are	standing	100	0	-	cast	'shocking grasp' foe	Your shocking grasp grazes the large, grey wolf. [-6]	-	-
+1796689705	cmd	Luciano	14	40010	dungeon.are	fighting	98	0	fight	cast	'shocking grasp'	Your shocking grasp injures the large, grey wolf. [-14]	-	-
+1796689708	cmd	Luciano	14	40010	dungeon.are	fighting	97	0	fight	cast	'shocking grasp'	Your shocking grasp grazes the large, grey wolf. [-5]	-	-
+1796689711	cmd	Luciano	14	40010	dungeon.are	fighting	95	0	fight	cast	'shocking grasp'	Your shocking grasp MUTILATES the large, grey wolf! [-39]	-	-
+1796689714	cmd	Luciano	14	40010	dungeon.are	fighting	93	0	fight	cast	'shocking grasp'	Your shocking grasp grazes the large, grey wolf. [-7]	-	-
+1796689716	coin	Luciano	14	40010	dungeon.are	+1	loot	autoloot	corpse of the large, grey wolf	344624
+1796689716	coin	Luciano	14	40010	dungeon.are	+26	loot	cast	corpse of the large, grey wolf	344650
+1796689716	cmd	Luciano	14	40010	dungeon.are	fighting	93	1	fight	cast	'shocking grasp'	Your shocking grasp maims the large, grey wolf! [-36] // The large, grey wolf is DEAD!! // You receive 121 experience points.	-	+
+1796689719	cmd	Luciano	14	40010	dungeon.are	standing	93	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (15/21 cleared), 101 min left. // The stair down is in A frozen stair going down, 7 rooms away: head east from here, then go DOWN. // This run: +1.2 levels (cap 5), 2644 experience, 0 ques	-	+
+1796689720	cmd	Luciano	14	40009	dungeon.are	standing	93	0	-	east		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1796689721	cmd	Luciano	14	40005	dungeon.are	standing	93	0	-	south		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
+1796689722	cmd	Luciano	14	40021	dungeon.are	standing	93	0	-	south		A cracked ice corridor //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.  The ice underfoot is cracked and	-	+
+1796689724	cmd	Luciano	14	40021	dungeon.are	standing	93	0	-	cast	'shocking grasp' foe	Your shocking grasp maims the cryohydra! [-35]	-	-
+1796689726	cmd	Luciano	14	40021	dungeon.are	fighting	93	0	fight	cast	'shocking grasp'	Your shocking grasp MASSACRES the cryohydra! [-51]	-	-
+1796689729	cmd	Luciano	14	40021	dungeon.are	fighting	92	0	fight	cast	'shocking grasp'	Your shocking grasp hits the cryohydra. [-11]	-	-
+1796689732	coin	Luciano	14	40021	dungeon.are	+1	loot	autoloot	corpse of the cryohydra	344651
+1796689732	coin	Luciano	14	40021	dungeon.are	+26	loot	cast	corpse of the cryohydra	344677
+1796689732	cmd	Luciano	14	40021	dungeon.are	fighting	91	1	fight	cast	'shocking grasp'	Your shocking grasp hits the cryohydra. [-9] // The cryohydra is DEAD!! // You receive 121 experience points.	-	+
+1796689734	laid	-	0	0	-	1063	component	67	a beholder's eye	4320	dresden.are	scatter
+1796689735	cmd	Luciano	14	40021	dungeon.are	standing	93	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 13 (16/21 cleared), 101 min left. // The stair down is in A frozen stair going down, 6 rooms away: head north from here, then go DOWN. // This run: +1.3 levels (cap 5), 2765 experience, 93 qu	-	+
+1796689735	cmd	Luciano	14	40022	dungeon.are	standing	93	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A tunnel of blue ice	-	+
+1796689736	cmd	Luciano	14	40022	dungeon.are	standing	92	0	-	kill	foe	Your pierce scratches the large, grey wolf. [-1] // Your pierce scratches the large, grey wolf. [-3] // Your pierce scratches the large, grey wolf. [-2]	-	-
+1796689739	cmd	Luciano	14	40022	dungeon.are	fighting	92	0	fight	cast	'shocking grasp'	Your shocking grasp devastates the large, grey wolf! [-31]	-	-
