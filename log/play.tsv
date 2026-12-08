@@ -38849,3 +38849,16 @@
 1796749186	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	fill	skin barrel	There is no fountain here!	-	-
 1796749191	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	look	n che	Nothing special there.	-	-
 1796749202	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	look	in fire	A fireplace contains: //      a small brass key	-	-
+1796749207	got	Ravagger	14	6010	haon.are	6006	a small brass key	key	1	6	get	a fireplace
+1796749207	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	get	key fire	You get a small brass key from a fireplace.	-	-
+1796749215	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796749216	cmd	Ravagger	14	6010	haon.are	standing	100	0	-	look		Inside the cabin //   You are inside a small one-room cabin made entirely from heavy logs.  It is // very sparsely furnished, containing only most basic housekeeping equipment,	-	+
+1796749217	cmd	Ravagger	14	6009	haon.are	standing	100	0	-	south		Outside a small cabin in the forest //   You are outside a small cabin built entirely from heavy logs.  There is a // wooden door to the north and small paths lead west and south through the	-	+
+1796749219	cmd	Ravagger	14	6014	haon.are	standing	100	0	-	south		An intersection in the dense forest //   You are on a small path leading through the dense forest. The forest // gradually lightens to the north.  Paths lead north, east and west.	-	+
+1796749223	cmd	Ravagger	14	6014	haon.are	standing	100	0	-	consider	fox	The brown fox is far below your level. // The brown fox has a fraction of your hit points. // The brown fox could barely scratch you; you would need about 2 rounds to bring it down.	-	+
+1796749225	cmd	Ravagger	14	6014	haon.are	standing	100	0	-	look		An intersection in the dense forest //   You are on a small path leading through the dense forest. The forest // gradually lightens to the north.  Paths lead north, east and west.	-	+
+1796749227	cmd	Ravagger	14	6014	haon.are	standing	100	0	-	scan		the ferocious rabbit               -to the East.	-	-
+1796749229	cmd	Ravagger	14	6015	haon.are	standing	100	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of // the old trees leave the forest in a surreal twilight illumination.	-	+
+1796749233	cmd	Ravagger	14	6015	haon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796749234	refused	Ravagger	14	6015	haon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796749235	cmd	Ravagger	14	6016	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  To the west	-	+
