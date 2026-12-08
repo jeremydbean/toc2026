@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796699879
+LogO 1796699951
 Vers 4
 Prom ~
 Race elf~
@@ -24,22 +24,22 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 18742
+Plyd 18814
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 478 151 18
-MeleeRatio 995 151
+SkillDamage 524 152 18
+MeleeRatio 921 152
 Scro 22
 Room 39800
 Dungeon 22 1796694757 0 0 2027
 DRenown 263 263 0 20795 12 20794 4 0 0 20795 2971 9 7 3 3 6 1 0 4 1 0 2 150 150 -
 DMastery forge 1
-HMV  224 235 844 1091 195 202
+HMV  221 235 753 1091 173 202
 NewGold 62
 NewPlat 0
-NewCopp 1350
+NewCopp 1410
 NewSilv 1588
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 187
+AchKills 189
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2402 2404-2406 2410 2415 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796699879
+LastOut  1796699951
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -101,9 +101,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 786
-Exp  40804
+Exp  41004
 Act  66812
-AfBy 2097792
+AfBy 2097664
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -150,7 +150,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 224 1027 202
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 1 'acid blast'
@@ -279,10 +279,9 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'armor'  17  23 -20  17          0          0
-AffD 'giant strength'  17  11   1   1          0          0
-AffD 'sanctuary'  30   0   0   0        128          0
-AffD 'haste'  29   4   3   2    2097152          0
+AffD 'armor'  17  22 -20  17          0          0
+AffD 'giant strength'  16  10   1   1          0          0
+AffD 'haste'  29   3   3   2    2097152          0
 End
 
 #O
@@ -927,6 +926,58 @@ Val  1 1 1 1 0
 ExDe cracked greaves junk provenance~ Cracked greaves, item level 18.
 Quality: junk; made for a mage.
 Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699846000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sleeves elestair magic~
+ShD  sleeves of Elestair~
+Desc Sleeves of Elestair lie here.~
+ExtF 64
+Wear -1
+Lev  18
+Cost 183744
+Cond 100
+Repd 0
+Affect -1 18 -1 5 12 0 0
+ExDe sleeves elestair magic provenance~ sleeves of Elestair, item level 18.
+Quality: magic; made for a mage.
+Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699938000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name fine coif common~
+ShD  a Fine coif~
+Desc A Fine coif lies here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe fine coif common provenance~ a Fine coif, item level 18.
+Quality: common; made for a mage.
+Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699948000.
 ~
 End
 
