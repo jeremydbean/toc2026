@@ -37299,3 +37299,10 @@
 1796694988	laid	-	0	0	-	898	herb	35	a sprig of angelica	8020	mega1.are	scatter
 1796694988	laid	-	0	0	-	899	herb	52	an asparagus shoot	8002	mega1.are	scatter
 1796694988	laid	-	0	0	-	900	component	84	a vial of froghemoth saliva	15186	campus.are	scatter
+1796695052	census	-	0	0	-	herbs=22/150 components=10/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=19 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=4 secs=900
+1796695063	cmd	Luciano	15	40008	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796695064	cmd	Luciano	15	40008	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796695067	cmd	Luciano	15	40008	dungeon.are	standing	100	0	-	who		[15 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796695067	cmd	Luciano	15	40009	dungeon.are	standing	100	0	-	east		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.	-	+
+1796695069	cmd	Luciano	15	40009	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES Kestrin the Deathless! [-51]	-	-
+1796695072	cmd	Luciano	15	40009	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind mauls Kestrin the Deathless. [-22]	-	-
