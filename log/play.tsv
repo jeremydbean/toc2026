@@ -38323,3 +38323,42 @@
 1796700075	cmd	Luciano	18	40060	dungeon.are	standing	96	0	-	north		The foot of the flooded stair //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.  The stair you came down has	-	+
 1796700076	cmd	Luciano	18	40061	dungeon.are	standing	96	0	-	south		A forgotten shrine //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.  A shrine of pale stone glows faintly above the	-	+
 1796700078	cmd	Luciano	18	40062	dungeon.are	standing	96	0	-	south		A barnacled stair landing //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
+1796700079	cmd	Luciano	18	40063	dungeon.are	standing	96	0	-	east		A barnacled stair landing //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1796700081	cmd	Luciano	18	40064	dungeon.are	standing	96	0	-	south		A Healing Room //   The water here is very still and very black.  The walls are crusted with // barnacles and pale coral.  This is a healing room.  Nothing is placed to	-	+
+1796700082	cmd	Luciano	18	40065	dungeon.are	standing	96	0	-	west		A pool-filled chamber //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1796700083	cmd	Luciano	18	40066	dungeon.are	standing	96	0	-	west		A barnacled stair landing //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
+1796700084	cmd	Luciano	18	40067	dungeon.are	standing	96	0	-	north		A flooded corridor //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.  The water here hides sudden drops and sharp	-	+
+1796700086	cmd	Luciano	18	40068	dungeon.are	standing	95	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A weed-choked corridor	-	+
+1796700087	cmd	Luciano	18	40069	dungeon.are	standing	94	0	-	west		A drowned chapel //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.	-	+
+1796700088	cmd	Luciano	18	40077	dungeon.are	standing	94	0	-	west		A tidal cistern //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1796700089	cmd	Luciano	18	40078	dungeon.are	standing	94	0	-	north		A coral-crusted gallery //   A tide line runs along the wall well above your head.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796700091	cmd	Luciano	18	40079	dungeon.are	standing	94	0	-	west		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.	-	+
+1796700092	cmd	Luciano	18	40080	dungeon.are	standing	94	0	-	north		A collapsed sea cave //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1796700093	cmd	Luciano	18	40081	dungeon.are	standing	94	0	-	north		A dripping grotto //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1796700094	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	east		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796700096	cmd	Luciano	18	40087	dungeon.are	standing	94	0	-	east		A sealed tide vault //   The water here is very still and very black.  Carvings of fish-headed // figures line the walls, worn smooth by the water.  An iron-bound chest	-	+
+1796700097	cmd	Luciano	18	40086	dungeon.are	standing	94	0	-	west		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1796700098	cmd	Luciano	18	40085	dungeon.are	standing	94	0	-	north		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
+1796700099	cmd	Luciano	18	40084	dungeon.are	standing	94	0	-	west		A stair going down //   Strands of black weed hang from the ceiling, dripping.  The floor is // slick with green slime.  Worn steps lead down into deeper, colder water.	-	+
+1796700101	cmd	Luciano	18	40090	dungeon.are	standing	94	1	-	down		Found for you: a Sturdy torc. // About the same as a Fine torc. // Found for you: a Superior belt of the Owl.	-	+
+1796700102	cmd	Luciano	18	40091	dungeon.are	standing	94	0	-	west		A tidal cistern //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1796700103	cmd	Luciano	18	40091	dungeon.are	standing	94	0	-	cast	'lightning bolt' foe	Your lightning bolt *** DEVASTATES *** A giant leech! [-72]	-	-
+1796700106	coin	Luciano	18	40091	dungeon.are	+2	loot	autoloot	corpse of A giant leech	1300812
+1796700106	coin	Luciano	18	40091	dungeon.are	+28	loot	cast	corpse of A giant leech	1300840
+1796700106	cmd	Luciano	18	40091	dungeon.are	fighting	91	2	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ A giant leech! [-82] // A giant leech is DEAD!! // You receive 100 experience points.	-	+
+1796700109	cmd	Luciano	18	40091	dungeon.are	standing	91	0	-	dungeon		The Sunken Halls, floor 4 of 4 at level 18 (1/24 cleared), 11 min left. // Below waits Corlagh the Pale Leviathan. // This run: +3.2 levels (cap 5), 7018 experience, 202 quest points.	-	+
+1796700109	cmd	Luciano	18	40104	dungeon.are	standing	91	0	-	north		A narrow water tunnel //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.	-	+
+1796700110	cmd	Luciano	18	40104	dungeon.are	standing	91	0	-	cast	'lightning bolt' foe	Your lightning bolt ^^^ DESTROYS ^^^ the ixitxachitl! [-102]	-	-
+1796700113	cmd	Luciano	18	40104	dungeon.are	fighting	87	0	fight	cast	'lightning bolt'	Your lightning bolt MUTILATES the ixitxachitl! [-38]	-	-
+1796700116	cmd	Luciano	18	40104	dungeon.are	fighting	87	0	fight	who		[18 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796700116	coin	Luciano	18	40104	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	1300842
+1796700116	coin	Luciano	18	40104	dungeon.are	+34	loot	cast	corpse of the ixitxachitl	1300876
+1796700116	cmd	Luciano	18	40104	dungeon.are	fighting	82	1	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the ixitxachitl! [-63] // The ixitxachitl is DEAD!! // You receive 105 experience points.	-	+
+1796700119	cmd	Luciano	18	40104	dungeon.are	standing	82	0	-	dungeon		The Sunken Halls, floor 4 of 4 at level 18 (2/24 cleared), 11 min left. // Below waits Corlagh the Pale Leviathan. // This run: +3.2 levels (cap 5), 7123 experience, 202 quest points.	-	+
+1796700119	cmd	Luciano	18	40103	dungeon.are	standing	82	0	-	east		A pool-filled chamber //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1796700121	cmd	Luciano	18	40102	dungeon.are	standing	82	0	-	east		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  Somewhere // the tide booms against stone, far off and deep.	-	+
+1796700122	cmd	Luciano	18	40102	dungeon.are	standing	82	0	-	cast	'lightning bolt' foe	Your lightning bolt maims the triton shaman! [-36]	-	-
+1796700125	got	Luciano	18	40102	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of the triton shaman
+1796700125	coin	Luciano	18	40102	dungeon.are	+2	loot	autoloot	corpse of the triton shaman	1300878
+1796700125	coin	Luciano	18	40102	dungeon.are	+28	loot	cast	corpse of the triton shaman	1300906
+1796700125	cmd	Luciano	18	40102	dungeon.are	fighting	76	2	fight	cast	'lightning bolt'	Your lightning bolt DISEMBOWELS the triton shaman! [-43] // The triton shaman is DEAD!! // You receive 100 experience points.	-	+
