@@ -38987,3 +38987,12 @@
 1796749655	cmd	Ravagger	14	14018	whouse.are	standing	88	0	-	consider	jor	Jordo is about your level. // Jordo has about as many hit points as you. // Blow for blow, you would need about 15 rounds to bring Jordo down; he would need about 26 rounds for you.	-	+
 1796749662	cmd	Ravagger	14	14018	whouse.are	standing	88	0	-	sleep		You go to sleep.	-	-
 1796749674	cmd	Ravagger	14	14018	whouse.are	sleeping	88	0	-	sleep		You are already sleeping.	-	-
+1796749697	state	Ravagger	14	14018	whouse.are	lvl=14 hp=165/186 mana=544/544 mv=177/178 align=94 exp=31497 coin=9703662 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796749697	cmd	Ravagger	14	14018	whouse.are	sleeping	88	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    8 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796749710	state	Ravagger	14	14018	whouse.are	lvl=14 hp=165/186 mana=544/544 mv=177/178 align=94 exp=31497 coin=9703662 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796749710	cmd	Ravagger	14	14018	whouse.are	sleeping	88	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    8 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796749713	laid	-	0	0	-	904	herb	45	a sarsaparilla vine	3225	school.are	scatter
+1796749713	laid	-	0	0	-	905	herb	52	an asparagus shoot	3734	school.are	scatter
+1796749713	laid	-	0	0	-	906	component	83	a vial of thessalhydra venom	15108	campus.are	scatter
+1796749715	cmd	Ravagger	14	14018	whouse.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
+1796749717	cmd	Ravagger	14	14018	whouse.are	standing	100	0	-	look		Main Room //   The tables seem to thin out around here, to give room for  // the traffic going in and out of the kitchen through the 	-	+
