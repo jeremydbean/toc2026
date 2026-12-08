@@ -36463,3 +36463,11 @@
 1796688475	area	Luciano	13	4207	dresden.are	moria.are	dresden.are	2	recall
 1796688475	cmd	Luciano	13	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1796688483	cmd	Luciano	13	4207	dresden.are	standing	100	0	-	walkto	magician	You set off for Magician (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1796688492	item	Luciano	13	2472	dresden.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1796688492	laid	-	0	0	-	991	herb	34	an amaranth plant	18087	icekeep.are	scatter
+1796688492	laid	-	0	0	-	992	herb	44	a sprig of aconite	18140	icekeep.are	scatter
+1796688493	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // night vision       1     spellguard         2      // skill              cost  skill              cost  skill              cost 	-	+
+1796688495	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	gain	night	The magician trains you in the art of night vision	-	-
+1796688496	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	gain	spell	The magician trains you in the art of spellguard	-	-
+1796688497	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 15 practices (GAIN CONVERT: 10 practices for one s	-	+
+1796688498	cmd	Luciano	13	2472	dresden.are	standing	100	0	-	practice		magic missile       80%  chill touch         81%  detect invis        60%   // refresh             40%  armor               70%  fly                 32%   // faerie fire         40%  giant strength      80%  burning hands       93%  	-	+
