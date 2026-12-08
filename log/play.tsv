@@ -37528,3 +37528,19 @@
 1796696460	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (17/18 cleared), 72 min left. // The stair down is in A stair going down, 10 rooms away: head north from here, then go DOWN. // This run: +1.1 levels (cap 5), 2332 experience, 95 quest points.	-	+
 1796696460	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
 1796696460	refused	Luciano	16	40004	dungeon.are	sleeping	87	0	-	stash	cape	In your dreams, or what?	refusal:position	-
+1796696471	cmd	Luciano	16	40004	dungeon.are	sleeping	87	0	-	wake		You wake and stand up.	-	-
+1796696471	cmd	Luciano	16	40004	dungeon.are	standing	87	7	-	stash	put cape	You put a cape of Elestair away for safe keeping.	-	-
+1796696472	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	wake		You are already standing.	-	-
+1796696472	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	stash	put cape	You are not carrying that.	-	-
+1796696472	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1796696474	cmd	Luciano	16	40004	dungeon.are	sleeping	87	0	-	inventory		You are carrying: // ( 4) a chipped sapphire // ( 2) a flawed gloomstone	-	+
+1796696485	cmd	Luciano	16	40004	dungeon.are	sleeping	87	0	-	wake		You wake and stand up.	-	-
+1796696485	cmd	Luciano	16	40004	dungeon.are	standing	87	7	-	stash	put fine	You put a Fine cuff away for safe keeping.	-	-
+1796696485	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	wake		You are already standing.	-	-
+1796696485	cmd	Luciano	16	40004	dungeon.are	standing	87	6	-	stash	put fine	You put Fine armguards away for safe keeping.	-	-
+1796696486	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	wake		You are already standing.	-	-
+1796696486	cmd	Luciano	16	40004	dungeon.are	standing	87	12	-	stash	put fine	You put a Fine jerkin away for safe keeping.	-	-
+1796696486	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	wake		You are already standing.	-	-
+1796696486	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	stash	put fine	You are not carrying that.	-	-
+1796696487	cmd	Luciano	16	40004	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1796696488	cmd	Luciano	16	40004	dungeon.are	sleeping	87	0	-	inventory		You are carrying: // ( 4) a chipped sapphire // ( 2) a flawed gloomstone	-	+
