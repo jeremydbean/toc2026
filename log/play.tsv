@@ -37197,3 +37197,32 @@
 1796693506	cmd	Luciano	15	8	limbo.are	standing	91	0	-	salvage	junk	Only a jeweler breaks pieces down: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
 1796693507	laid	-	0	0	-	852	component	80	a glass encased wing of a fairy	5150	drow1.are	scatter
 1796693513	cmd	Luciano	15	8	limbo.are	standing	96	0	-	look		The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the // world.  Candles gutter in the corners, their smoke mingling with the sweet	-	+
+1796693515	area	Luciano	15	39800	dungeon.are	limbo.are	dungeon.are	117	down
+1796693515	cmd	Luciano	15	39800	dungeon.are	standing	96	1	-	down		The world settles gently back around you. // The Oracle closes her eyes and fades from view. // The Dungeon Warden's Hall	-	+
+1796693518	item	Luciano	15	39800	dungeon.are	39834	a Cracked torc	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796693518	coin	Luciano	15	39800	dungeon.are	+71456	other	salvage	-	416520
+1796693518	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	salvage	junk	Mirabel breaks a Cracked torc down at her bench. // 1 piece: 7g 14s 56c.	-	-
+1796693521	item	Luciano	15	39800	dungeon.are	39832	a Sound armband	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796693521	coin	Luciano	15	39800	dungeon.are	+71456	other	salvage	-	487976
+1796693521	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	salvage	common	Mirabel breaks a Sound armband down at her bench. // 1 piece: 7g 14s 56c.	-	-
+1796693524	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: //      an endless snack pack //      an endless water jug	-	+
+1796693532	item	Luciano	15	39800	dungeon.are	39826	Sturdy sandals	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796693532	got	Luciano	15	39800	dungeon.are	39940	a chipped sapphire	treasure	1	1	salvage	-
+1796693532	coin	Luciano	15	39800	dungeon.are	+71456	other	salvage	-	559432
+1796693532	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	salvage	common	Mirabel breaks Sturdy sandals down at her bench. // A daily bounty complete: Salvage 3 dungeon pieces at Mirabel's bench. // You earn 30 Dungeon Marks (a bounty).	-	+
+1796693537	item	Luciano	15	39800	dungeon.are	39824	a Cracked helm	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796693537	coin	Luciano	15	39800	dungeon.are	+66352	other	salvage	-	625784
+1796693537	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	salvage	junk	Mirabel breaks a Cracked helm down at her bench. // 1 piece: 6g 63s 52c.	-	-
+1796693539	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: // ( 2) a chipped sapphire //      an endless snack pack	-	+
+1796693542	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	salvage	junk	Mirabel Ashgrove, jewel-wright tells you 'Take a Cracked armband off first; I never break down what you wear.'	-	-
+1796693544	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: // ( 2) a chipped sapphire //      an endless snack pack	-	+
+1796693545	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
+1796693546	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796693554	cmd	Luciano	15	39800	dungeon.are	standing	96	0	-	enter	dungeon	You do not see that here.	-	-
+1796693557	cmd	Luciano	15	40000	dungeon.are	standing	96	22	-	dungeon	enter	Found for you: Battleworn gauntlets. // Not an upgrade: -4% toughness over Stout gauntlets. // Hollis Vane unlocks the grille.  "The Sunken Halls," he says.	-	+
+1796693560	cmd	Luciano	15	40000	dungeon.are	standing	96	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796693560	cmd	Luciano	15	40000	dungeon.are	standing	96	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          6 mana   // Level  3: armor                10 mana  	-	+
+1796693560	cmd	Luciano	15	40000	dungeon.are	standing	96	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 15 (0/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1796693562	cmd	Luciano	15	40000	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1796693562	laid	-	0	0	-	859	herb	53	a huckleberry	756	camelot.are	scatter
+1796693562	laid	-	0	0	-	860	component	82	a vial of purple worm stinger poison	29220	korzath2.are	scatter
