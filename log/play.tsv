@@ -39305,3 +39305,35 @@
 1796750763	cmd	Ravagger	15	2450	dresden.are	standing	100	0	-	consider	cap	Don't even think about it.	-	-
 1796750764	laid	-	0	0	-	971	herb	49	a pomegranate	17154	highland.are	scatter
 1796750764	laid	-	0	0	-	972	herb	36	a belladonna plant	17286	highland.are	scatter
+1796750767	cmd	Ravagger	15	2450	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 0    37g 20s] a canoe. // [ 0        24g] a raft.	-	-
+1796750769	cmd	Ravagger	15	2450	dresden.are	standing	100	0	-	look		Jerry's Boatshop. //   You are in side a very large building.  There are all types of boats in // the many racks.  Most common are canoes.  You see a very large older man	-	+
+1796750772	cmd	Ravagger	15	2450	dresden.are	standing	100	0	-	open	do	Ok.	-	-
+1796750773	area	Ravagger	15	53	connect.are	dresden.are	connect.are	29	down
+1796750773	passed	Ravagger	15	53	connect.are	885	component	57	a trolls fingernail	1310	15	1	scatter	2450	left
+1796750773	cmd	Ravagger	15	53	connect.are	standing	100	0	-	down		Rickety Stairway //   Musty smells assail your nostrils and you descend into the darkness. // Faint scratchings and squeaks can be heard from the blackness below.	-	+
+1796750775	area	Ravagger	15	3801	ratslair.are	connect.are	ratslair.are	2	down
+1796750775	cmd	Ravagger	15	3801	ratslair.are	standing	100	0	-	down		Below a Dark Stairway //   You are beneath a dark stairway.  Little light filters through from above,  // allowing you to see only a dim passage leading to the south.  You see around 	-	+
+1796750780	refused	Ravagger	15	3801	ratslair.are	standing	100	0	-	(unknown)		Huh? Did you mean WHERE?	refusal:unknown-command	-
+1796750784	cmd	Ravagger	15	3801	ratslair.are	standing	100	0	-	where		Players near you: // There's no one around you.	-	-
+1796750785	cmd	Ravagger	15	3802	ratslair.are	standing	100	0	-	south		A Hallway //   You are in a dim hallway.  Unlit torches hang from the walls, but the // little light coming from the north is enough for you to see around.  This	-	+
+1796750788	cmd	Ravagger	15	3802	ratslair.are	standing	100	0	-	consider	rat	A small rat is far below your level. // A small rat has a fraction of your hit points. // A small rat could barely scratch you; you would need a single round to bring her down.	-	+
+1796750791	cmd	Ravagger	15	3802	ratslair.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796750793	cmd	Ravagger	15	3802	ratslair.are	standing	100	0	-	look		A Hallway //   You are in a dim hallway.  Unlit torches hang from the walls, but the // little light coming from the north is enough for you to see around.  This	-	+
+1796750795	cmd	Ravagger	15	3802	ratslair.are	standing	100	0	-	open	e	Ok.	-	-
+1796750797	cmd	Ravagger	15	3802	ratslair.are	standing	100	0	-	scan		a wererat                          -to the East.	-	-
+1796750799	cmd	Ravagger	15	3806	ratslair.are	standing	100	0	-	east		A Small Storage Room //   You are in a small storage room.  A pile of rags is against the far wall. // You think you saw something move in the pile of rags!  The exit is to	-	+
+1796750802	cmd	Ravagger	15	3806	ratslair.are	standing	100	0	-	kill	rat	Your punch injures a wererat. // Your punch misses a wererat.	-	-
+1796750805	got	Ravagger	15	3806	ratslair.are	3811	a wooden stake	weapon	5	0	autoloot	corpse of a wererat
+1796750805	coin	Ravagger	15	3806	ratslair.are	+8	loot	(violence)	corpse of a wererat	9703828
+1796750810	cmd	Ravagger	15	3802	ratslair.are	standing	100	0	-	west		A Hallway //   You are in a dim hallway.  Unlit torches hang from the walls, but the // little light coming from the north is enough for you to see around.  This	-	+
+1796750812	cmd	Ravagger	15	3801	ratslair.are	standing	100	0	-	north		Below a Dark Stairway //   You are beneath a dark stairway.  Little light filters through from above,  // allowing you to see only a dim passage leading to the south.  You see around 	-	+
+1796750813	area	Ravagger	15	53	connect.are	ratslair.are	connect.are	38	up
+1796750813	cmd	Ravagger	15	53	connect.are	standing	100	0	-	up		Rickety Stairway //   Musty smells assail your nostrils and you descend into the darkness. // Faint scratchings and squeaks can be heard from the blackness below.	-	+
+1796750814	area	Ravagger	15	2450	dresden.are	connect.are	dresden.are	1	up
+1796750814	cmd	Ravagger	15	2450	dresden.are	standing	100	0	-	up		Jerry's Boatshop. //   You are in side a very large building.  There are all types of boats in // the many racks.  Most common are canoes.  You see a very large older man	-	+
+1796750816	cmd	Ravagger	15	2446	dresden.are	standing	100	0	-	east		Docks of Dresden. //   There are 2 piers for boats here.  Both are capable of holding a number of // small boats.  From the looks of the boats already moored here, they do not	-	+
+1796750818	cmd	Ravagger	15	2445	dresden.are	standing	100	0	-	north		End of River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1796750821	cmd	Ravagger	15	2444	dresden.are	standing	100	0	-	west		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1796750822	cmd	Ravagger	15	2443	dresden.are	standing	100	0	-	west		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1796750823	cmd	Ravagger	15	2443	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796750825	cmd	Ravagger	15	2443	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
