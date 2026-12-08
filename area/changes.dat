@@ -5,6 +5,13 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261208identifycard 2026-12-08
+IDENTIFY now shows a card, like COMPARE's: name in its quality's
+colour, slot, item level, damage or armour, each bonus a line, what it
+asks of you, and whether it beats what you wear.  It also works on
+items on the floor.  If you know the spell, items in your pack, on the
+floor or in a corpse that would be an upgrade are marked (Upgrade).
+
 @ 20261207hiddenaffix 2026-12-07
 Rare, epic and legendary dungeon pieces now drop with one hidden power
 suited to the piece's class (small on rare, medium on epic, large on

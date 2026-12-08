@@ -639,7 +639,9 @@ static bool cast_word_is_target( CHAR_DATA *ch, int sn, const char *word )
     case TAR_CHAR_SELF:
         return get_char_room( ch, arg ) != NULL;
     case TAR_OBJ_INV:
-        return get_obj_carry( ch, arg ) != NULL;
+        return get_obj_carry( ch, arg ) != NULL
+            || ( skill_table[sn].spell_fun == spell_identify
+              && ( get_obj_wear( ch, arg ) != NULL || get_obj_here( ch, arg ) != NULL ) );
     case TAR_OBJ_HERE:
         return get_obj_here( ch, arg ) != NULL;
     default:
@@ -997,11 +999,16 @@ void do_cast( CHAR_DATA *ch, char *argument )
 	    return;
 	}
 
+	/* IDENTIFY also reads what is worn, and (Dec 8, 2026) what lies on
+	   the floor: a look before it is taken. */
 	if ( ( obj = get_obj_carry( ch, arg2 ) ) == NULL
 	&&   ( skill_table[sn].spell_fun != spell_identify
-	    || ( obj = get_obj_wear( ch, arg2 ) ) == NULL ) )
+	    || ( ( obj = get_obj_wear( ch, arg2 ) ) == NULL
+	      && ( ch->in_room == NULL
+	        || ( obj = get_obj_list( ch, arg2, ch->in_room->contents ) ) == NULL ) ) ) )
 	{
-	    send_to_char( "You are not carrying that.\n\r", ch );
+	    send_to_char( skill_table[sn].spell_fun == spell_identify
+	                  ? "You do not see that here.\n\r" : "You are not carrying that.\n\r", ch );
 	    return;
 	}
 
@@ -4182,8 +4189,6 @@ void spell_identify( int sn, int level, CHAR_DATA *ch, void *vo )
     UNUSED_PARAM(sn);
     UNUSED_PARAM(level);
     OBJ_DATA *obj = (OBJ_DATA *) vo;
-    char buf[MAX_STRING_LENGTH];
-    AFFECT_DATA *paf;
 
     if( IS_SET(obj->extra_flags, ITEM_NOIDENTIFY) )
        {
@@ -4204,137 +4209,10 @@ void spell_identify( int sn, int level, CHAR_DATA *ch, void *vo )
     }
 
 
-    {
-        char price_buf[MAX_INPUT_LENGTH];
-
-        format_price( obj->cost, price_buf, sizeof(price_buf) );
-        snprintf( buf, sizeof(buf),
-            "Object '%s' is type %s, extra flags %s.\n\r"
-            "Weight is %d, worth %s, level is %d.\n\r",
-            obj->name,
-            item_type_name( obj ),
-            extra_bit_name( obj->extra_flags ),
-            obj->weight,
-            price_buf,
-            obj->level
-            );
-    }
-    send_to_char( buf, ch );
-    if ( alignment_obj_requirement( obj )[0] != '\0' )
-    {
-        snprintf( buf, sizeof(buf), "It may be worn only by %s.\n\r",
-                  alignment_obj_requirement( obj ) );
-        send_to_char( buf, ch );
-    }
-
-    switch ( obj->item_type )
-    {
-    case ITEM_SCROLL:
-    case ITEM_POTION:
-    case ITEM_PILL:
-        snprintf( buf, sizeof(buf), "Level %d spells of:", obj->value[0] );
-        send_to_char( buf, ch );
-
-	if ( obj->value[1] >= 0 && obj->value[1] < MAX_SKILL )
-	{
-	    send_to_char( " '", ch );
-	    send_to_char( skill_table[obj->value[1]].name, ch );
-	    send_to_char( "'", ch );
-	}
-
-	if ( obj->value[2] >= 0 && obj->value[2] < MAX_SKILL )
-	{
-	    send_to_char( " '", ch );
-	    send_to_char( skill_table[obj->value[2]].name, ch );
-	    send_to_char( "'", ch );
-	}
-
-	if ( obj->value[3] >= 0 && obj->value[3] < MAX_SKILL )
-	{
-	    send_to_char( " '", ch );
-	    send_to_char( skill_table[obj->value[3]].name, ch );
-	    send_to_char( "'", ch );
-	}
-
-	send_to_char( ".\n\r", ch );
-	break;
-
-    case ITEM_WAND:
-    case ITEM_STAFF:
-        snprintf( buf, sizeof(buf), "Has %d(%d) charges of level %d",
-            obj->value[1], obj->value[2], obj->value[0] );
-        send_to_char( buf, ch );
-
-	if ( obj->value[3] >= 0 && obj->value[3] < MAX_SKILL )
-	{
-	    send_to_char( " '", ch );
-	    send_to_char( skill_table[obj->value[3]].name, ch );
-	    send_to_char( "'", ch );
-	}
-
-	send_to_char( ".\n\r", ch );
-	break;
-
-    case ITEM_WEAPON:
- 	send_to_char("Weapon type is ",ch);
-	switch (obj->value[0])
-	{
-	    case(WEAPON_EXOTIC) : send_to_char("exotic.\n\r",ch);	break;
-	    case(WEAPON_SWORD)  : send_to_char("sword.\n\r",ch);	break;
-	    case(WEAPON_DAGGER) : send_to_char("dagger.\n\r",ch);	break;
-	    case(WEAPON_SPEAR)	: send_to_char("spear/staff.\n\r",ch);	break;
-	    case(WEAPON_MACE) 	: send_to_char("mace/club.\n\r",ch);	break;
-	    case(WEAPON_AXE)	: send_to_char("axe.\n\r",ch);		break;
-	    case(WEAPON_FLAIL)	: send_to_char("flail.\n\r",ch);	break;
-	    case(WEAPON_WHIP)	: send_to_char("whip.\n\r",ch);		break;
-	    case(WEAPON_POLEARM): send_to_char("polearm.\n\r",ch);	break;
-	    case(WEAPON_BOW)    : send_to_char("bow.\n\r",ch);          break;
-	    default		: send_to_char("unknown.\n\r",ch);	break;
- 	}
-        snprintf(buf, sizeof(buf), "Damage is %dd%d (average %d).\n\r",
-                obj->value[1],obj->value[2],
-                (1 + obj->value[2]) * obj->value[1] / 2);
-        send_to_char( buf, ch );
-        break;
-
-    case ITEM_ARMOR:
-        snprintf( buf, sizeof(buf),
-        "Armor class is %d pierce, %d bash, %d slash, and %d vs. magic.\n\r",
-            obj->value[0], obj->value[1], obj->value[2], obj->value[3] );
-        send_to_char( buf, ch );
-        break;
-    }
-
-    for ( paf = obj->pIndexData->affected; paf != NULL; paf = paf->next )
-    {
-	if ( paf->location != APPLY_NONE && paf->modifier != 0 )
-	{
-            snprintf( buf, sizeof(buf), "Affects %s by %d.\n\r",
-                affect_loc_name( paf->location ), paf->modifier );
-            send_to_char( buf, ch );
-        }
-	/* An F record: a bit the object gives for as long as it is worn. */
-	if ( paf->bitvector != 0 )
-	{
-            snprintf( buf, sizeof(buf), "Grants %s while worn.\n\r",
-                affect_bit_name( paf->bitvector ) );
-            send_to_char( buf, ch );
-	}
-    }
-
-    for ( paf = obj->affected; paf != NULL; paf = paf->next )
-    {
-	if ( paf->location != APPLY_NONE && paf->modifier != 0 )
-	{
-            snprintf( buf, sizeof(buf), "Affects %s by %d.\n\r",
-                affect_loc_name( paf->location ), paf->modifier );
-            send_to_char( buf, ch );
-        }
-    }
-
+    /* A hidden power first, so the card shows it awake; then the card,
+       laid out as COMPARE's tooltip (dungeon_compare.c, Dec 8, 2026). */
     dloot_reveal_hidden( ch, obj );
-
-    return;
+    identify_card( ch, obj );
 }
 
 

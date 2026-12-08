@@ -125,6 +125,10 @@ char *format_obj_to_char( OBJ_DATA *obj, CHAR_DATA *ch, bool fShort )
 
 	 <if used, declare in merc.h for new item spec>
 */
+    /* Knowing IDENTIFY: an upgrade is marked before it is taken
+       (dungeon_compare.c, Dec 8, 2026). */
+    if ( identify_upgrade( ch, obj ) )
+        toc_strlcat( buf, "{11(Upgrade){00 ", sizeof(buf) );
     /* A dungeon piece's name in its quality's colour, or with its tag
        (dungeon_compare.c); every other item's exactly as it was. */
     {

@@ -917,7 +917,15 @@ See also: DISPEL EVIL, DIVINE INTERVENTION, BENEDICTIONS
 Syntax: cast identify <object>
         identify <item>           (at Mirabel Ashgrove, for a fee)
 
-Tells you exactly what an object is and does.
+Tells you exactly what an object is and does, drawn as a card: its name
+in its quality's colour, type and slot, item level, damage or armour,
+each bonus a line (gains green, losses red), what it does when used,
+what it asks of you, and for gear COMPARE's verdict against what you
+wear.  You may cast it on an item you carry, wear, or see on the floor.
+
+Knowing the spell also lets you spot upgrades: items in your pack, on
+the floor or in a corpse that would beat what you wear are marked
+(Upgrade) before you pick them up.
 
 Rare, epic and legendary dungeon pieces carry one hidden power that does
 nothing until you identify them.  Casting IDENTIFY, reading a scroll of

@@ -343,9 +343,18 @@ class HiddenAffixLiveTests(unittest.TestCase):
                 staff.must("give rare zhhero", "You give")
 
                 # Second cast identify lists it as a normal affect, never re-awakens.
-                id_again = hero.must("cast identify rare", "Object '")
+                # (Dec 8, 2026: the card sums each stat a line, as COMPARE's tooltip.)
+                id_again = hero.must("cast identify rare", "Item level")
                 self.assertNotIn("awakens a hidden power", id_again)
-                self.assertIn(f"Affects {loc_name} by {mod}.", id_again)
+                # The card names stats as COMPARE does (ic_order, dungeon_compare.c).
+                card_label = {
+                    "hp": "Hit points", "hit roll": "Hitroll", "damage roll": "Damroll",
+                    "armor class": "Armour", "save vs spell": "Saves vs spells",
+                    "save vs breath": "Saves vs breath", "save vs rod": "Saves vs rods",
+                    "save vs petrification": "Saves vs petrification",
+                    "save vs paralysis": "Saves vs paralysis",
+                }.get(loc_name.lower(), loc_name)
+                self.assertIn(f" {card_label.lower()}", id_again.lower())
 
                 # Save, quit, reload: still revealed, stats still include it.
                 hero.must("wear rare", "You wear")

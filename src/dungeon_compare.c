@@ -720,7 +720,9 @@ bool dungeon_compare_show( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
     return true;
 }
 
-void dungeon_upgrade_line( CHAR_DATA *ch, OBJ_DATA *obj )
+/* The verdict line: for a dungeon piece (any false) as it lands or is
+   picked up; for any wearable carried item on the identify card. */
+static void dq_verdict( CHAR_DATA *ch, OBJ_DATA *obj, bool any )
 {
     GEAR_FIGURES a, b;
     OBJ_DATA *worn = NULL;
@@ -731,8 +733,10 @@ void dungeon_upgrade_line( CHAR_DATA *ch, OBJ_DATA *obj )
 
     /* Carried, or a personal drop found for them that has just landed
        (dungeon_loot.c's dungeon_drop). */
-    if ( ch == NULL || IS_NPC(ch) || obj == NULL || dungeon_item_quality( obj ) < 0
-    ||   ( obj->carried_by != ch
+    if ( ch == NULL || IS_NPC(ch) || obj == NULL
+    ||   ( !any && dungeon_item_quality( obj ) < 0 )
+    ||   ( any && obj->wear_loc != WEAR_NONE )
+    ||   ( !any && obj->carried_by != ch
         && ( obj->owner == NULL || ch->name == NULL || str_cmp( obj->owner, ch->name ) ) )
     ||   !gear_compare_figures( ch, obj, &worn, &a, &b, &score, &damage, &tough, &usable )
     ||   !usable )
@@ -769,6 +773,443 @@ void dungeon_upgrade_line( CHAR_DATA *ch, OBJ_DATA *obj )
             snprintf( buf, sizeof(buf), "About the same as %s%s.\n\r", name, hid );
     }
     send_to_char( buf, ch );
+}
+
+void dungeon_upgrade_line( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    dq_verdict( ch, obj, false );
+}
+
+/* ====================================================== the identify card */
+
+/*
+ * Foresight (owner, Dec 8, 2026: "when you know identify as a spell you
+ * will see upgrades before picking them up or looting them"): a character
+ * who knows IDENTIFY sees "(Upgrade)" on an item in a list -- the floor, a
+ * corpse, a container, their pack -- that COMPARE would call an upgrade
+ * they can use now. Only items that go in a slot are measured.
+ */
+/* Gear to measure: armour, weapons, lights, clothing and jewellery, or
+   anything else worn in a slot of its own (a scroll held is not). */
+static bool ic_gear( const OBJ_DATA *obj )
+{
+    switch ( obj->item_type )
+    {
+    case ITEM_ARMOR: case ITEM_WEAPON: case ITEM_LIGHT: case ITEM_CLOTHING: case ITEM_TREASURE:
+        return true;
+    default:
+        return ( obj->wear_flags & ~( ITEM_TAKE | ITEM_HOLD ) ) != 0;
+    }
+}
+
+bool identify_upgrade( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    static int sn = -2;
+    GEAR_FIGURES a, b;
+    OBJ_DATA *worn = NULL;
+    double score, damage, tough;
+    bool usable = false;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || obj == NULL
+    ||   obj->wear_loc != WEAR_NONE
+    ||   !ic_gear( obj ) )
+        return false;
+    if ( sn == -2 )
+        sn = skill_lookup( "identify" );
+    if ( sn < 0 || get_skill( ch, sn ) <= 0 )
+        return false;
+    return gear_compare_figures( ch, obj, &worn, &a, &b, &score, &damage, &tough, &usable )
+        && usable && score > DQ_EVEN;
+}
+
+/*
+ * IDENTIFY's card (Dec 8, 2026; owner: "display like a World of Warcraft or
+ * Diablo identify"): any item as a tooltip -- its name in its quality's
+ * colour (a world item with bonuses in the magic colour), what it is and
+ * where it goes, its numbers, its bonuses summed a stat a line (gains in
+ * BETTER, losses in WORSE), what it does when used, what it asks of the
+ * wearer (unmet in WORSE), then weight, worth and flags dimmed, the
+ * verdict against what is worn, and a piece's history. Colour off: the
+ * same card, the quality as a tag. SCREENREADER: no rules, plain lines.
+ */
+#define IC_WIDTH    44
+#define IC_LOCS     ( APPLY_LCK + 1 )
+
+static void ic_rule( CHAR_DATA *ch )
+{
+    char buf[128];
+    int i;
+
+    if ( dq_mode( ch ) == DQ_MODE_READER )
+        return;
+    for ( i = 0; i < IC_WIDTH && i < (int) sizeof(buf) - 1; i++ )
+        buf[i] = '-';
+    buf[i] = '\0';
+    if ( dq_mode( ch ) == DQ_MODE_COLOUR )
+    {
+        char line[192];
+
+        snprintf( line, sizeof(line), "%s%s%s\n\r", dq_dim( ch ), buf, color_reset_code() );
+        send_to_char( line, ch );
+    }
+    else
+    {
+        toc_strlcat( buf, "\n\r", sizeof(buf) );
+        send_to_char( buf, ch );
+    }
+}
+
+/* A line in the dim of weight and worth (plain text without colour).
+   Sent in pieces: text may be a whole MAX_STRING_LENGTH line. */
+static void ic_dim_line( CHAR_DATA *ch, const char *text )
+{
+    send_to_char( dq_dim( ch ), ch );
+    send_to_char( text, ch );
+    if ( *dq_dim( ch ) != '\0' )
+        send_to_char( color_reset_code(), ch );
+    send_to_char( "\n\r", ch );
+}
+
+/* good: true a gain (BETTER), false a loss (WORSE); a screen reader hears
+   the words alone. */
+static void ic_mark_line( CHAR_DATA *ch, bool good, const char *text )
+{
+    bool reader = dq_mode( ch ) == DQ_MODE_READER;
+
+    send_to_char( reader ? "" : good ? DQ_GOOD : DQ_BAD, ch );
+    send_to_char( text, ch );
+    send_to_char( reader ? ".\n\r" : DQ_OFF "\n\r", ch );
+}
+
+static void ic_line( CHAR_DATA *ch, const char *text )
+{
+    send_to_char( text, ch );
+    send_to_char( dq_mode( ch ) == DQ_MODE_READER ? ".\n\r" : "\n\r", ch );
+}
+
+static const char *ic_slot( const OBJ_DATA *obj )
+{
+    static const struct { long bit; const char *word; } slot[] =
+    {
+        { ITEM_WIELD, "Main hand" }, { ITEM_WEAR_SHIELD, "Off hand" }, { ITEM_HOLD, "Held" },
+        { ITEM_WEAR_HEAD, "Head" }, { ITEM_WEAR_NECK, "Neck" }, { ITEM_WEAR_ABOUT, "About body" },
+        { ITEM_WEAR_BODY, "Body" }, { ITEM_WEAR_ARMS, "Arms" }, { ITEM_WEAR_WRIST, "Wrist" },
+        { ITEM_WEAR_HANDS, "Hands" }, { ITEM_WEAR_FINGER, "Finger" },
+        { ITEM_WEAR_WAIST, "Waist" }, { ITEM_WEAR_LEGS, "Legs" }, { ITEM_WEAR_FEET, "Feet" },
+    };
+    size_t i;
+
+    if ( obj->item_type == ITEM_LIGHT )
+        return "Light";
+    for ( i = 0; i < sizeof(slot) / sizeof(slot[0]); i++ )
+        if ( IS_SET( obj->wear_flags, slot[i].bit ) )
+            return slot[i].word;
+    return "";
+}
+
+static const char *ic_weapon_word( int kind )
+{
+    switch ( kind )
+    {
+    case WEAPON_SWORD:   return "Sword";
+    case WEAPON_DAGGER:  return "Dagger";
+    case WEAPON_SPEAR:   return "Spear";
+    case WEAPON_MACE:    return "Mace";
+    case WEAPON_AXE:     return "Axe";
+    case WEAPON_FLAIL:   return "Flail";
+    case WEAPON_WHIP:    return "Whip";
+    case WEAPON_POLEARM: return "Polearm";
+    case WEAPON_BOW:     return "Bow";
+    default:             return "Exotic weapon";
+    }
+}
+
+/* What a bonus is called, in the card's order. */
+static const struct { int loc; const char *label; } ic_order[] =
+{
+    { APPLY_STR, "Strength" }, { APPLY_DEX, "Dexterity" }, { APPLY_CON, "Constitution" },
+    { APPLY_INT, "Intelligence" }, { APPLY_WIS, "Wisdom" }, { APPLY_LCK, "Luck" },
+    { APPLY_HIT, "Hit points" }, { APPLY_MANA, "Mana" }, { APPLY_MOVE, "Moves" },
+    { APPLY_HITROLL, "Hitroll" }, { APPLY_DAMROLL, "Damroll" }, { APPLY_AC, "Armour" },
+    { APPLY_SAVING_SPELL, "Saves vs spells" }, { APPLY_SAVING_BREATH, "Saves vs breath" },
+    { APPLY_SAVING_PETRI, "Saves vs petrification" }, { APPLY_SAVING_ROD, "Saves vs rods" },
+    { APPLY_SAVING_PARA, "Saves vs paralysis" },
+};
+
+typedef struct ic_sums
+{
+    long sum[IC_LOCS];
+    long other_loc[16];
+    long other_mod[16];
+    int  others;
+    long grants, immune;
+} IC_SUMS;
+
+static void ic_add( IC_SUMS *t, const AFFECT_DATA *paf )
+{
+    for ( ; paf != NULL; paf = paf->next )
+    {
+        if ( paf->bitvector != 0 )
+            t->grants |= (long) paf->bitvector;
+        if ( paf->location == APPLY_NONE || paf->modifier == 0 )
+            continue;
+        if ( paf->location == APPLY_IMMUNITY )
+            t->immune |= (long) paf->modifier;
+        else if ( paf->location > 0 && paf->location < IC_LOCS )
+            t->sum[paf->location] += paf->modifier;
+        else if ( t->others < 16 )
+        {
+            t->other_loc[t->others] = paf->location;
+            t->other_mod[t->others++] = paf->modifier;
+        }
+    }
+}
+
+static void ic_bonus( CHAR_DATA *ch, const char *label, int loc, long mod )
+{
+    char buf[MAX_INPUT_LENGTH];
+    bool lower_better = loc == APPLY_AC || ( loc >= APPLY_SAVING_PARA && loc <= APPLY_SAVING_SPELL );
+    /* Armour reads as a gain: AC -10 is "+10 Armour". */
+    long shown = loc == APPLY_AC ? -mod : mod;
+    bool good = lower_better && loc != APPLY_AC ? mod < 0 : shown > 0;
+
+    snprintf( buf, sizeof(buf), "%+ld %s", shown, label );
+    ic_mark_line( ch, good, buf );
+}
+
+void identify_card( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    char buf[MAX_STRING_LENGTH], name[MAX_INPUT_LENGTH], left[MAX_INPUT_LENGTH];
+    char type[64], price[MAX_INPUT_LENGTH];
+    const char *slot;
+    IC_SUMS t;
+    EXTRA_DESCR_DATA *ed;
+    int q, i;
+    bool reader, bonuses;
+    DQ_MODE mode;
+
+    if ( ch == NULL || obj == NULL )
+        return;
+    mode = dq_mode( ch );
+    reader = mode == DQ_MODE_READER;
+    q = dungeon_item_quality( obj );
+
+    memset( &t, 0, sizeof(t) );
+    if ( !obj->enchanted && obj->pIndexData != NULL )
+        ic_add( &t, obj->pIndexData->affected );
+    ic_add( &t, obj->affected );
+    bonuses = t.others > 0 || t.grants != 0 || t.immune != 0;
+    for ( i = 1; i < IC_LOCS; i++ )
+        if ( t.sum[i] != 0 )
+            bonuses = true;
+
+    /* The name. */
+    ic_rule( ch );
+    if ( q >= 0 )
+        dq_name( ch, obj, name, sizeof(name) );
+    else if ( mode == DQ_MODE_COLOUR )
+        snprintf( name, sizeof(name), "%s%s%s", dq_colour( ch, bonuses ? 2 : 1 ),
+                  obj->short_descr, color_reset_code() );
+    else
+        snprintf( name, sizeof(name), "%s", obj->short_descr );
+    snprintf( buf, sizeof(buf), "%s%s\n\r", reader ? obj->short_descr : name, reader ? "." : "" );
+    send_to_char( buf, ch );
+
+    /* What it is, and where it goes. */
+    if ( obj->item_type == ITEM_WEAPON )
+        snprintf( type, sizeof(type), "%s", ic_weapon_word( obj->value[0] ) );
+    else
+    {
+        snprintf( type, sizeof(type), "%s", item_type_name( obj ) );
+        type[0] = (char) UPPER( type[0] );
+    }
+    if ( q >= 0 )
+        snprintf( left, sizeof(left), "%s %s", dungeon_quality_name( q ), type );
+    else
+        snprintf( left, sizeof(left), "%s", type );
+    slot = ic_slot( obj );
+    if ( reader )
+    {
+        char where[64];
+
+        snprintf( where, sizeof(where), "%s", slot );
+        where[0] = (char) LOWER( where[0] );
+        snprintf( buf, sizeof(buf), "%s%s%s, item level %d.\n\r", left,
+                  *slot ? ", worn on the " : "", where, obj->level );
+    }
+    else
+    {
+        int pad = IC_WIDTH - (int) strlen( left ) - (int) strlen( slot );
+
+        snprintf( buf, sizeof(buf), "%s%*s%s\n\rItem level %d\n\r", left, UMAX( 1, pad ), "",
+                  slot, obj->level );
+    }
+    send_to_char( buf, ch );
+
+    /* Its numbers. */
+    switch ( obj->item_type )
+    {
+    case ITEM_WEAPON:
+    {
+        int dt = obj->value[3];
+
+        snprintf( buf, sizeof(buf), "%dd%d damage (%d.%d average), %s", obj->value[1],
+                  obj->value[2], obj->value[1] * ( obj->value[2] + 1 ) / 2,
+                  obj->value[1] * ( obj->value[2] + 1 ) % 2 ? 5 : 0,
+                  dt >= 0 && dt < MAX_DAMAGE_MESSAGE ? attack_table[dt].name : "hit" );
+        ic_line( ch, buf );
+        if ( obj->value[4] != 0 )
+        {
+            snprintf( buf, sizeof(buf), "Weapon: %s", weapon_bit_name( obj->value[4] ) );
+            ic_mark_line( ch, true, buf );
+        }
+        break;
+    }
+    case ITEM_ARMOR:
+        snprintf( buf, sizeof(buf), "Armour %d pierce, %d bash, %d slash, %d magic",
+                  obj->value[0], obj->value[1], obj->value[2], obj->value[3] );
+        ic_line( ch, buf );
+        break;
+    default:
+        break;
+    }
+
+    /* Its bonuses, a stat a line. */
+    for ( i = 0; i < (int) ( sizeof(ic_order) / sizeof(ic_order[0]) ); i++ )
+        if ( t.sum[ic_order[i].loc] != 0 )
+            ic_bonus( ch, ic_order[i].label, ic_order[i].loc, t.sum[ic_order[i].loc] );
+    for ( i = 1; i < IC_LOCS; i++ )
+    {
+        int k;
+        bool listed = false;
+
+        for ( k = 0; k < (int) ( sizeof(ic_order) / sizeof(ic_order[0]) ); k++ )
+            if ( ic_order[k].loc == i )
+                listed = true;
+        if ( !listed && t.sum[i] != 0 )
+            ic_bonus( ch, affect_loc_name( i ), i, t.sum[i] );
+    }
+    for ( i = 0; i < t.others; i++ )
+        ic_bonus( ch, affect_loc_name( (int) t.other_loc[i] ), (int) t.other_loc[i],
+                  t.other_mod[i] );
+    if ( t.grants != 0 )
+    {
+        snprintf( buf, sizeof(buf), "Equip: %s", affect_bit_name( t.grants ) );
+        ic_mark_line( ch, true, buf );
+    }
+    if ( t.immune != 0 )
+    {
+        snprintf( buf, sizeof(buf), "Equip: immune to %s", imm_bit_name( t.immune ) );
+        ic_mark_line( ch, true, buf );
+    }
+
+    /* Sockets, the legendary power, binding, a hidden power: the piece's. */
+    if ( q >= 0 || dungeon_gem_object( obj ) )
+        dloot_card( ch, obj, reader );
+
+    /* What it does when used. */
+    switch ( obj->item_type )
+    {
+    case ITEM_SCROLL:
+    case ITEM_POTION:
+    case ITEM_PILL:
+    {
+        char spells[MAX_INPUT_LENGTH];
+
+        spells[0] = '\0';
+        for ( i = 1; i <= 3; i++ )
+            if ( obj->value[i] > 0 && obj->value[i] < MAX_SKILL
+            &&   skill_table[obj->value[i]].name != NULL )
+            {
+                if ( spells[0] != '\0' )
+                    toc_strlcat( spells, ", ", sizeof(spells) );
+                toc_strlcat( spells, skill_table[obj->value[i]].name, sizeof(spells) );
+            }
+        snprintf( buf, sizeof(buf), "Use: %s %s at level %d",
+                  obj->item_type == ITEM_SCROLL ? "recite for" : obj->item_type == ITEM_POTION
+                  ? "quaff for" : "eat for", spells[0] ? spells : "nothing", obj->value[0] );
+        ic_mark_line( ch, true, buf );
+        break;
+    }
+    case ITEM_WAND:
+    case ITEM_STAFF:
+        snprintf( buf, sizeof(buf), "Use: %s at level %d, %d of %d charges",
+                  obj->value[3] > 0 && obj->value[3] < MAX_SKILL && skill_table[obj->value[3]].name
+                  ? skill_table[obj->value[3]].name : "nothing", obj->value[0], obj->value[2],
+                  obj->value[1] );
+        ic_mark_line( ch, true, buf );
+        break;
+    case ITEM_LIGHT:
+        if ( obj->value[2] < 0 || obj->value[2] >= 999 )
+            snprintf( buf, sizeof(buf), "Burns for ever" );
+        else
+            snprintf( buf, sizeof(buf), "Burns for %d more hour%s", obj->value[2],
+                      obj->value[2] == 1 ? "" : "s" );
+        ic_line( ch, buf );
+        break;
+    case ITEM_CONTAINER:
+        snprintf( buf, sizeof(buf), "Holds %d pounds, %d at most a piece", obj->value[0],
+                  obj->value[3] );
+        ic_line( ch, buf );
+        break;
+    case ITEM_DRINK_CON:
+        snprintf( buf, sizeof(buf), "Holds %d of %d drinks of %s", obj->value[1], obj->value[0],
+                  obj->value[2] >= 0 && obj->value[2] < LIQ_MAX
+                  ? liq_table[obj->value[2]].liq_name : "something" );
+        ic_line( ch, buf );
+        break;
+    case ITEM_FOOD:
+        snprintf( buf, sizeof(buf), "Fills you for %d hour%s%s", obj->value[0],
+                  obj->value[0] == 1 ? "" : "s", obj->value[3] != 0 ? ", but it is poisoned" : "" );
+        ic_line( ch, buf );
+        break;
+    default:
+        break;
+    }
+
+    /* What it asks of its wearer. */
+    if ( obj->level > 0 )
+    {
+        snprintf( buf, sizeof(buf), "Requires level %d", obj->level );
+        if ( !IS_IMMORTAL( ch ) && ch->level < obj->level )
+            ic_mark_line( ch, false, buf );
+        else
+            ic_line( ch, buf );
+    }
+    if ( alignment_obj_requirement( obj )[0] != '\0' )
+    {
+        snprintf( buf, sizeof(buf), "Worn only by %s", alignment_obj_requirement( obj ) );
+        ic_line( ch, buf );
+    }
+
+    /* Weight, worth, flags. */
+    format_price( obj->cost, price, sizeof(price) );
+    snprintf( buf, sizeof(buf), "Weight %d, worth %s%s", obj->weight, price, reader ? "." : "" );
+    ic_dim_line( ch, buf );
+    if ( obj->extra_flags != 0 )
+    {
+        const char *flags = extra_bit_name( obj->extra_flags );
+
+        while ( *flags == ' ' )
+            flags++;
+        snprintf( buf, sizeof(buf), "Flags: %s%s", flags, reader ? "." : "" );
+        ic_dim_line( ch, buf );
+    }
+
+    /* Against what is worn, and the piece's history. */
+    if ( ic_gear( obj ) )
+        dq_verdict( ch, obj, true );
+    for ( ed = obj->extra_descr; ed != NULL; ed = ed->next )
+        if ( ed->keyword != NULL && !str_cmp( ed->keyword, "provenance" )
+        &&   ed->description != NULL )
+        {
+            snprintf( buf, sizeof(buf), "%s%.400s%s", dq_dim( ch ), ed->description,
+                      *dq_dim( ch ) != '\0' ? color_reset_code() : "" );
+            send_to_char( buf, ch );
+            if ( strchr( ed->description, '\n' ) == NULL )
+                send_to_char( "\n\r", ch );
+        }
+    ic_rule( ch );
 }
 
 /* ====================================================== gear scaling */

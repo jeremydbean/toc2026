@@ -212,6 +212,10 @@ bool  dungeon_compare_show   ( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
 const char *dungeon_quality_colour( CHAR_DATA *ch, int quality );
 /* LOOK and EXAMINE on a dungeon item (act_move.c). */
 void  dungeon_tooltip        ( CHAR_DATA *ch, OBJ_DATA *obj );
+/* IDENTIFY's card for any item (dungeon_compare.c, Dec 8, 2026). */
+void  identify_card          ( CHAR_DATA *ch, OBJ_DATA *obj );
+/* Would COMPARE call it an upgrade, for one who knows IDENTIFY? */
+bool  identify_upgrade       ( CHAR_DATA *ch, OBJ_DATA *obj );
 /* "Upgrade: +9% damage per round over your longsword." on GET and when a
    personal drop lands; nothing for an item you could not wear. */
 void  dungeon_upgrade_line   ( CHAR_DATA *ch, OBJ_DATA *obj );
