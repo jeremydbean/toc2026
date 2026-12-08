@@ -39130,3 +39130,26 @@
 1796750217	cmd	Ravagger	15	13001	lakes.are	standing	34	0	-	south		Alas, you cannot go that way.	-	-
 1796750218	cmd	Ravagger	15	13002	lakes.are	standing	34	0	-	down		Small Grove //   Suddenly, soft music begins. Its source is slim, beautiful girl. Lyre in // hand, she sits gracefully as she plays; nearby, a large plainsman raises	-	+
 1796750221	cmd	Ravagger	15	13002	lakes.are	standing	34	0	-	consider	ri	Riverwind is far above your level. // Riverwind has several times your hit points. // Blow for blow, you would need over a hundred rounds to bring Riverwind down; he would need about 2 rounds for you.	-	+
+1796750225	cmd	Ravagger	15	13001	lakes.are	standing	34	0	-	up		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
+1796750228	area	Ravagger	15	51	connect.are	lakes.are	connect.are	51	up
+1796750228	cmd	Ravagger	15	51	connect.are	standing	34	0	-	up		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1796750230	area	Ravagger	15	6018	haon.are	connect.are	haon.are	2	north
+1796750230	cmd	Ravagger	15	6018	haon.are	standing	34	0	-	north		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1796750231	cmd	Ravagger	15	6023	haon.are	standing	34	0	-	north		On a small, grassy field //   You are in a small, grassy field somewhere in the forest.  The tall grass // nearly reaches your waist, and the surrounding oaks and beeches form an	-	+
+1796750232	cmd	Ravagger	15	6023	haon.are	standing	34	0	-	north		Alas, you cannot go that way.	-	-
+1796750233	cmd	Ravagger	15	6023	haon.are	standing	34	0	-	east		Alas, you cannot go that way.	-	-
+1796750234	cmd	Ravagger	15	6018	haon.are	standing	34	0	-	south		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1796750235	cmd	Ravagger	15	6017	haon.are	standing	34	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest // seems to become lighter to the west. The path continues north and west.	-	+
+1796750236	cmd	Ravagger	15	6016	haon.are	standing	34	0	-	north		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  To the west	-	+
+1796750237	cmd	Ravagger	15	6015	haon.are	standing	34	0	-	north		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of // the old trees leave the forest in a surreal twilight illumination.	-	+
+1796750239	cmd	Ravagger	15	6014	haon.are	standing	34	0	-	west		An intersection in the dense forest //   You are on a small path leading through the dense forest. The forest // gradually lightens to the north.  Paths lead north, east and west.	-	+
+1796750240	cmd	Ravagger	15	6009	haon.are	standing	34	0	-	north		Outside a small cabin in the forest //   You are outside a small cabin built entirely from heavy logs.  There is a // wooden door to the north and small paths lead west and south through the	-	+
+1796750241	cmd	Ravagger	15	6010	haon.are	standing	34	0	-	north		Inside the cabin //   You are inside a small one-room cabin made entirely from heavy logs.  It is // very sparsely furnished, containing only most basic housekeeping equipment,	-	+
+1796750243	cmd	Ravagger	15	6010	haon.are	standing	34	0	-	north		Alas, you cannot go that way.	-	-
+1796750246	cmd	Ravagger	15	6009	haon.are	standing	34	0	-	south		Outside a small cabin in the forest //   You are outside a small cabin built entirely from heavy logs.  There is a // wooden door to the north and small paths lead west and south through the	-	+
+1796750246	laid	-	0	0	-	936	herb	41	a sprig of mistletoe	13401	hell.are	scatter
+1796750246	laid	-	0	0	-	937	herb	50	a head of cabbage	13506	hell.are	scatter
+1796750247	cmd	Ravagger	15	6008	haon.are	standing	41	0	-	west		The forest clearing //   You are in a clearing in the forest.  Lots of fresh stumps of varying sizes // protrude from the ground and heavy logs are stacked neatly in a big pile	-	+
+1796750248	cmd	Ravagger	15	6011	haon.are	standing	41	0	-	north		A small path through the light forest //   You are on a small path leading through the forest.  The trees are tall and // slender.  Paths lead north and south.	-	+
+1796750249	cmd	Ravagger	15	6002	haon.are	standing	41	0	-	north		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1796750250	cmd	Ravagger	15	6003	haon.are	standing	41	0	-	west		A trail through the dense forest //   You are on a trail leading east and west through the dense forest.  To the // east, the forest gradually seems to become lighter.	-	+
