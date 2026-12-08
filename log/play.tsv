@@ -39110,3 +39110,18 @@
 1796750156	cmd	Ravagger	15	6014	haon.are	standing	26	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    [Magic] a ring	-	+
 1796750161	cmd	Ravagger	15	6014	haon.are	standing	26	0	-	look		An intersection in the dense forest //   You are on a small path leading through the dense forest. The forest // gradually lightens to the north.  Paths lead north, east and west.	-	+
 1796750162	cmd	Ravagger	15	6014	haon.are	standing	26	0	-	south		Alas, you cannot go that way.	-	-
+1796750167	cmd	Ravagger	15	6015	haon.are	standing	26	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of // the old trees leave the forest in a surreal twilight illumination.	-	+
+1796750168	cmd	Ravagger	15	6016	haon.are	standing	26	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  To the west	-	+
+1796750169	cmd	Ravagger	15	6017	haon.are	standing	26	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest // seems to become lighter to the west. The path continues north and west.	-	+
+1796750171	cmd	Ravagger	15	6018	haon.are	standing	26	0	-	west		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1796750172	cmd	Ravagger	15	6023	haon.are	standing	26	0	-	north		On a small, grassy field //   You are in a small, grassy field somewhere in the forest.  The tall grass // nearly reaches your waist, and the surrounding oaks and beeches form an	-	+
+1796750173	cmd	Ravagger	15	6018	haon.are	standing	26	0	-	south		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1796750174	area	Ravagger	15	51	connect.are	haon.are	connect.are	97	south
+1796750174	cmd	Ravagger	15	51	connect.are	standing	26	0	-	south		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1796750177	area	Ravagger	15	13001	lakes.are	connect.are	lakes.are	3	down
+1796750177	cmd	Ravagger	15	13001	lakes.are	standing	26	0	-	down		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
+1796750180	cmd	Ravagger	15	13001	lakes.are	standing	26	0	-	look	si	**CRYSTALMIR LAKE** // For those of you who enjoy Dragonlance. // First of many Dragonlance areas.	-	+
+1796750185	laid	-	0	0	-	931	herb	44	a sprig of aconite	8712	kerofk.are	scatter
+1796750185	laid	-	0	0	-	932	herb	40	a clove	8804	kerofk.are	scatter
+1796750185	laid	-	0	0	-	933	component	85	a vial of crushed tarrasque scale	7750	ultima.are	scatter
+1796750187	cmd	Ravagger	15	13001	lakes.are	standing	34	0	-	look		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
