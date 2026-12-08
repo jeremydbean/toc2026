@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796692784
+LogO 1796692848
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 11755
+Plyd 11819
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -36,7 +36,7 @@ Room 39800
 Dungeon 21 1796689749 0 0 2027
 DRenown 105 105 0 20795 4 20794 2 0 0 20795 2971 0 7 3 0 6 1 0 4 1 0 2 150 129 -
 DMastery forge 1
-HMV  202 202 413 510 184 184
+HMV  192 202 510 510 184 184
 NewGold 34
 NewPlat 0
 NewCopp 1060
@@ -84,7 +84,7 @@ AchCount dungeon-bounties 2
 AchSet areas 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2402 2404-2406 2410 2415 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207 4301 4319 4346 4355 4366 4368 4642 4649 4652 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796692784
+LastOut  1796692848
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -125,7 +125,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  5
 Prac 17
 Trai 5
 Tutorial 1 964415
@@ -145,7 +145,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 201 487 184
-Cond 0 1 1
+Cond 0 0 0
 Alias / who~
 Alias ] recall~
 Sk 1 'acid blast'
@@ -274,7 +274,7 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'armor'  14   8 -20  17          0          0
+AffD 'armor'  14   7 -20  17          0          0
 End
 
 #O
@@ -284,7 +284,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 6 0 0
+Val  0 0 5 0 0
 End
 
 #O
