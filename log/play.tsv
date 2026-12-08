@@ -39237,3 +39237,10 @@
 1796750533	cmd	Ravagger	15	4208	dresden.are	sleeping	71	0	-	stand		You wake and stand up.	-	-
 1796750534	cmd	Ravagger	15	4207	dresden.are	standing	71	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1796750541	cmd	Ravagger	15	4207	dresden.are	standing	71	0	-	examine	wat	The watcher is a being of incredible power, set here to guard against the wrong // doings of adventurers in this city. Two glowing red eyes seem to peer into // your soul, as you stand before this awesome being. Foolhardy are those that	-	+
+1796750560	cmd	Ravagger	15	4207	dresden.are	standing	79	0	-	buff	watcher	There is nobody here offering that.	-	-
+1796750564	refused	Ravagger	15	4207	dresden.are	standing	79	1	-	(unknown)		Huh? Did you mean WEATHER?	refusal:unknown-command	-
+1796750575	cmd	Ravagger	15	4207	dresden.are	standing	79	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796750578	cmd	Ravagger	15	4207	dresden.are	standing	79	0	-	scan		the healer                         -to the West.	-	-
+1796750580	cmd	Ravagger	15	4204	dresden.are	standing	79	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796750582	cmd	Ravagger	15	4207	dresden.are	standing	79	0	-	south		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796750583	cmd	Ravagger	15	4208	dresden.are	standing	79	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
