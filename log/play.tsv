@@ -39041,3 +39041,8 @@
 1796749857	laid	-	0	0	-	921	herb	38	a foxglove flower	7004	sewer.are	scatter
 1796749859	cmd	Ravagger	14	14013	whouse.are	standing	74	0	-	look		Main Room //   The bar runs south here all along the western wall.   A  // few smaller tables here are set up with various board games, 	-	+
 1796749860	cmd	Ravagger	14	14013	whouse.are	standing	74	0	-	sleep		You go to sleep.	-	-
+1796749878	cmd	Ravagger	14	14013	whouse.are	sleeping	74	0	-	sleep		You are already sleeping.	-	-
+1796749907	cmd	Ravagger	14	14013	whouse.are	sleeping	74	0	-	sleep		You are already sleeping.	-	-
+1796749919	state	Ravagger	14	14013	whouse.are	lvl=14 hp=138/186 mana=544/544 mv=178/178 align=94 exp=31919 coin=9703690 bank=0 qp=109 prac=16 train=0 stash=0/50 remorts=0
+1796749919	cmd	Ravagger	14	14013	whouse.are	sleeping	74	0	-	score		| Name:     Ravagger | Level:          14 | Class:      Monk | // | Played:    8 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796749922	laid	-	0	0	-	922	herb	39	a chervil leaf	2574	limbo.are	scatter
