@@ -39728,3 +39728,9 @@
 1796752022	got	Ravagger	15	24314	chess.are	24305	a pawn's potion	potion	3	120	autoloot	corpse of the Black Pawn
 1796752022	coin	Ravagger	15	24314	chess.are	+6	loot	(violence)	corpse of the Black Pawn	10035221
 1796752025	cmd	Ravagger	15	24315	chess.are	standing	100	0	-	east		The White Square //   You are standing on a highly polished white marble tile, which // extends about six feet in either direction.	-	+
+1796752027	cmd	Ravagger	15	24316	chess.are	standing	100	0	-	south		The Black Square //   You are standing on a highly polished black marble tile, which // extends about six feet in either direction.	-	+
+1796752029	cmd	Ravagger	15	24316	chess.are	standing	100	0	-	consider	kn	The Black Knight is well below your level. // The Black Knight has about a third of your hit points. // The Black Knight could barely scratch you; you would need about 5 rounds to bring it down.	-	+
+1796752033	cmd	Ravagger	15	24316	chess.are	standing	100	0	-	kill	kn	Your punch mauls the Black Knight. // Your punch hits the Black Knight.	-	-
+1796752037	got	Ravagger	15	24316	chess.are	24307	a knight's lance	weapon	5	20000	autoloot	corpse of the Black Knight
+1796752037	coin	Ravagger	15	24316	chess.are	+12	loot	(violence)	corpse of the Black Knight	10035233
+1796752043	laid	-	0	0	-	1059	component	71	a goblin's finger	5063	eastern.are	scatter
