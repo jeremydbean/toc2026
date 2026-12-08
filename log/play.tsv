@@ -37122,3 +37122,39 @@
 1796693157	cmd	Luciano	15	40050	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796693158	cmd	Luciano	15	40050	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (16/19 cleared), 44 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5125 experience, 93 quest points.	-	+
 1796693160	cmd	Luciano	15	40044	dungeon.are	standing	100	0	-	south		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.	-	+
+1796693161	cmd	Luciano	15	40033	dungeon.are	standing	100	0	-	east		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1796693162	cmd	Luciano	15	40033	dungeon.are	standing	100	0	-	kill	foe	Your pierce misses the vicious warg. [-0] // Your pierce scratches the vicious warg. [-2]	-	-
+1796693165	cmd	Luciano	15	40033	dungeon.are	fighting	96	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796693168	cmd	Luciano	15	40033	dungeon.are	fighting	93	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796693170	cmd	Luciano	15	40033	dungeon.are	fighting	93	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796693173	cmd	Luciano	15	40033	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind wounds the vicious warg. [-19]	-	-
+1796693176	cmd	Luciano	15	40033	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the vicious warg! [-46]	-	-
+1796693179	cmd	Luciano	15	40033	dungeon.are	fighting	93	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1796693182	coin	Luciano	15	40033	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	345063
+1796693182	cmd	Luciano	15	40033	dungeon.are	fighting	93	1	fight	cast	'dust devil'	Your shrieking wind devastates the vicious warg! [-30] // The vicious warg is DEAD!! // You receive 100 experience points.	-	+
+1796693185	cmd	Luciano	15	40033	dungeon.are	standing	93	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (17/19 cleared), 43 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 5), 5225 experience, 93 quest points.	-	+
+1796693185	cmd	Luciano	15	40043	dungeon.are	standing	93	0	-	east		A hall of icicles //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1796693185	cmd	Luciano	15	40054	dungeon.are	standing	93	0	-	north		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1796693187	cmd	Luciano	15	40055	dungeon.are	standing	93	0	-	east		The shore of a frozen lake //   Frozen footprints, far too large, lead off into the dark.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1796693188	cmd	Luciano	15	40054	dungeon.are	standing	93	0	-	west		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1796693189	cmd	Luciano	15	40041	dungeon.are	standing	93	0	-	west		A chamber of frozen pillars //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1796693190	cmd	Luciano	15	40033	dungeon.are	standing	93	0	-	south		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1796693192	cmd	Luciano	15	40032	dungeon.are	standing	93	0	-	south		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
+1796693193	cmd	Luciano	15	40031	dungeon.are	standing	93	0	-	east		A drift-choked corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1796693194	cmd	Luciano	15	40030	dungeon.are	standing	93	0	-	east		The foot of the ice stair //   Old furs lie frozen stiff in a corner, their owner long gone.  Frost // feathers every surface in delicate white ferns.  The ice stair you came	-	+
+1796693195	cmd	Luciano	15	40034	dungeon.are	standing	93	0	-	east		A Healing Room //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.  This is a healing room.	-	+
+1796693197	cmd	Luciano	15	40038	dungeon.are	standing	93	0	-	east		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.  The ice underfoot is	-	+
+1796693198	cmd	Luciano	15	40042	dungeon.are	standing	92	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A cracked ice corridor	-	+
+1796693199	cmd	Luciano	15	40042	dungeon.are	standing	90	0	-	kill	foe	Your pierce scratches the vicious warg. [-2] // Your pierce scratches the vicious warg. [-3]	-	-
+1796693202	cmd	Luciano	15	40042	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind decimates the vicious warg! [-28]	-	-
+1796693202	laid	-	0	0	-	1205	herb	46	a juniper berry	8009	mega1.are	scatter
+1796693202	laid	-	0	0	-	1206	herb	44	a sprig of aconite	8028	mega1.are	scatter
+1796693202	laid	-	0	0	-	1207	component	84	a vial of froghemoth saliva	922	olympus.are	scatter
+1796693205	cmd	Luciano	15	40042	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the vicious warg! [-46]	-	-
+1796693207	coin	Luciano	15	40042	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	345064
+1796693207	cmd	Luciano	15	40042	dungeon.are	fighting	87	1	fight	cast	'dust devil'	Your shrieking wind devastates the vicious warg! [-31] // The vicious warg is DEAD!! // You receive 100 experience points.	-	+
+1796693210	cmd	Luciano	15	40042	dungeon.are	standing	87	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 14 (18/19 cleared), 43 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 5), 5325 experience, 93 quest points.	-	+
+1796693211	cmd	Luciano	15	40042	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1796693250	sightings	Luciano	15	40042	dungeon.are	mob	39801:1/0/0 39800:1/0/0 39810:49/49/0 39870:1/0/0 39811:3/3/0 41:1/0/0 2410:1/0/0 46:1/0/0 32108:1/0/0 32048:1/0/0 31218:1/0/0 48:1/0/0 44:1/0/0 43:1/0/0 33:1/0/0 4619:1/0/0 4618:1/0/0 4468:1/0/0 10:1/0/0 40:1/0/0 58:1/0/0 28011:1/0/0 28006:1/0/0 4004:1/0/0 4001:1/0/0 4202:1/0/0 2434:1/0/0 2435:1/0/0 4458:1/0/0 4449:1/0/0 54:1/0/0 59:1/0/0
+1796693250	sightings	Luciano	15	40042	dungeon.are	item	39800:2/0 4622:3/0 16:6/0 13:2/0 39824:1/0 39837:3/0
+1796693250	session	Luciano	15	40042	dungeon.are	shutdown	8375s	+3 levels	+7597 exp	+994 copper	50 kills	0 deaths	0 quests	794 commands	7 refused	coin: loot 9s 94c	spent on: none	exp: dungeon +7615, skilluse +12, flee -30
