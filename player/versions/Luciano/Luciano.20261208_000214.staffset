@@ -1,0 +1,879 @@
+#PLAYER
+Name Luciano~
+Id   30864
+Serial 10906336
+LogO 1796688134
+Vers 4
+Prom ~
+Race elf~
+Sex  1
+Cla  0
+Gui  0
+Psionic  0
+PsiGrant 0
+PsiSpec ~
+PsiKnown ~
+ChangesSeen ~
+UpdateSeen 2026-12-dungeons
+WebNotice 3
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
+AbilVer 4
+KitVer 1
+BestVer 2
+AbilRel 30
+Cast none
+Levl 13
+Tru  70
+Plyd 7105
+ListRemorts ~
+NumRemorts 0
+Note 1544841593
+NoteSeq 70
+SkillDamage 226 79 12
+MeleeRatio 822 79
+Scro 22
+Room 4355
+Dungeon 20 1796686083 0 0 2027
+DRenown 101 101 0 20795 0 20794 2 0 0 20795 2971 0 7 3 0 6 1 0 4 1 0 2 150 94 -
+DMastery forge 1
+HMV  185 197 341 442 162 172
+NewGold 34
+NewPlat 0
+NewCopp 295
+NewSilv 40
+BankCP 0
+IntTime 1796616755
+IntTotal 0
+Dcount 0
+SavedOnce 1
+PkRec 0
+PkGiv 0
+AchKills 94
+AchQuests 0
+AchDeaths 0
+AchExplore 0
+AchMaps 0
+AchCompass 0
+AchTriforce 0
+Achv level-5 1796616784
+Achv level-10 1796618672
+Achv first-kill 1796616918
+Achv well-rested 1796660890
+Achv visit-mud-school 1796616675
+Achv dungeon-first 1796618895
+Achv boss-first 1796618895
+Achv deathless 1796618895
+Achv solo 1796618895
+Achv no-shrine 1796618895
+Achv grew-down 1796618895
+Achv loot-magic 1796617949
+Achv gem-first 1796617477
+Achv theme-forge 1796618895
+Achv bounty-first 1796617477
+Achv top-of-the-board 1796618895
+Achv champion-pack 1796618024
+AchCount dungeon-runs 1
+AchCount dungeon-floors 4
+AchCount dungeon-bosses 1
+AchCount dungeon-bounties 2
+AchSet areas 1103516333 1674073230 ~
+AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4355 4649 ~
+AchSet bestiary-seen 2434 ~
+LastOut  1796688134
+Rested 818 0
+Daily 0 0 0 0 0
+SesLogin 1796660890
+SesDur   5
+SesExpG  0
+SesLvlG  0
+SesKill  0
+SesPK    0
+SesDead  0
+SesQuest 0
+QuestPnts 441
+Exp  28807
+Act  66812
+AfBy 2097792
+Comm 24576
+Mounted 0
+On_Quest 0
+Quest_Pause 0
+Pk_State 0
+Jw_Timer 0
+ColFlag 1
+Color 0 0
+Color 1 8
+Color 2 5
+Color 3 14
+Color 4 11
+Color 5 3
+Color 6 2
+Color 7 4
+Color 8 5
+Color 9 14
+Color 10 4
+Color 11 0
+Color 12 12
+Color 13 7
+Color 14 11
+Color 15 6
+Color 16 6
+Color 17 10
+Color 18 12
+Pos  8
+Prac 14
+Tutorial 1 956223
+TutSchool 3
+HeraldPamphlet 1
+Save  -4
+Alig  0
+Hit   2
+Dam   2
+ACs 52 52 52 52
+Attr 12 15 13 14 11 9
+AMod 1 1 1 3 0 0
+Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
+Titl  is a testing bot. [*AFK*]~
+TitleSet 1
+Pnts 0
+TSex 1
+LLev 0
+HMVP 189 427 172
+Cond 0 48 48
+Alias / who~
+Alias ] recall~
+Sk 70 'armor'
+Sk 93 'burning hands'
+Sk 1 'call lightning'
+Sk 81 'chill touch'
+Sk 1 'control weather'
+Sk 60 'detect evil'
+Sk 1 'detect good'
+Sk 1 'detect hidden'
+Sk 60 'detect invis'
+Sk 1 'detect magic'
+Sk 1 'detect poison'
+Sk 1 'detect traps'
+Sk 40 'faerie fire'
+Sk 1 'faerie fog'
+Sk 32 'fly'
+Sk 80 'giant strength'
+Sk 1 'identify'
+Sk 1 'know alignment'
+Sk 1 'lightning bolt'
+Sk 1 'locate object'
+Sk 80 'magic missile'
+Sk 40 'refresh'
+Sk 1 'shield'
+Sk 10 'axe'
+Sk 83 'dagger'
+Sk 7 'flail'
+Sk 5 'mace'
+Sk 3 'polearm'
+Sk 8 'spear'
+Sk 3 'sword'
+Sk 20 'whip'
+Sk 6 'sneak'
+Sk 16 'scrolls'
+Sk 16 'wands'
+Sk 50 'recall'
+Gr 'rom basics'
+Gr 'mage basics'
+Gr 'mage default'
+Gr 'mage guild'
+Gr 'detection'
+Gr 'weather'
+AffD 'giant strength'  13  12   1   1          0          0
+AffD 'armor'  11  11 -20  17          0          0
+AffD 'sanctuary'   3   8   0   0        128          0
+AffD 'haste'   7   8   3   2    2097152          0
+End
+
+#O
+Vnum 3716
+Nest 0
+Wear 0
+Cost 0
+Cond 99
+Repd 0
+Val  0 0 82 0 0
+End
+
+#O
+Vnum 3704
+Nest 0
+Wear -1
+Cost 0
+Cond 99
+Repd 0
+End
+
+#O
+Vnum 3701
+Nest 0
+Wear 16
+Cost 0
+Cond 99
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked armband junk~
+ShD  a Cracked armband~
+Desc A Cracked armband lies here.~
+Wear 14
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked armband junk provenance~ a Cracked armband, item level 5.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796616918000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy bracer common~
+ShD  a Sturdy bracer~
+Desc A Sturdy bracer lies here.~
+Wear 15
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 6.
+Quality: common; made for a cleric.
+Found by Luciano on floor 1 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617396000.
+~
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine legguards common~
+ShD  Fine legguards~
+Desc Fine legguards lie here.~
+Wear 7
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine legguards common provenance~ Fine legguards, item level 7.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617687000.
+~
+End
+
+#O
+Vnum 39931
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name fine jerkin common~
+ShD  a Fine jerkin~
+Desc A Fine jerkin lies here.~
+Wear 5
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 160 -1 1 13 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 60 -1 4 12 0 0
+ExDe fine jerkin common provenance~ a Fine jerkin, item level 7.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617836000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name stout sash devota magic~
+ShD  a Stout sash of Devota~
+Desc A Stout sash of Devota lies here.~
+ExtF 64
+Wear 13
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 7 -1 6 13 0 0
+Affect -1 7 -1 5 12 0 0
+Affect -1 7 -1 1 4 0 0
+ExDe stout sash devota magic provenance~ a Stout sash of Devota, item level 7.
+Quality: magic; made for a mage.
+Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617949000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name grim gauntlets oak magic~
+ShD  Grim gauntlets of the Oak~
+Desc Grim gauntlets of the Oak lie here.~
+ExtF 64
+Wear -1
+Lev  8
+Cost 1632
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 8 -1 1 19 0 0
+Affect -1 8 -1 7 13 0 0
+ExDe grim gauntlets oak magic provenance~ Grim gauntlets of the Oak, item level 8.
+Quality: magic; made for a mage.
+Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617960000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name superior band magic~
+ShD  a Superior band~
+Desc A Superior band lies here.~
+ExtF 64
+Wear 1
+Lev  8
+Cost 1632
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe superior band magic provenance~ a Superior band, item level 8.
+Quality: magic; made for a mage.
+Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617970000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name arcane belt owl magic~
+ShD  an Arcane belt of the Owl~
+Desc An Arcane belt of the Owl lies here.~
+ExtF 64
+Wear -1
+Lev  8
+Cost 1632
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 8 -1 7 12 0 0
+Affect -1 8 -1 1 4 0 0
+ExDe arcane belt owl magic provenance~ an Arcane belt of the Owl, item level 8.
+Quality: magic; made for a mage.
+Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618024000.
+~
+End
+
+#O
+Vnum 39920
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name fine sleeves common~
+ShD  Fine sleeves~
+Desc Fine sleeves lie here.~
+Wear 10
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine sleeves common provenance~ Fine sleeves, item level 9.
+Quality: common; made for a mage.
+Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618208001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name fine hood common~
+ShD  a Fine hood~
+Desc A Fine hood lies here.~
+Wear 6
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 170 -1 -1 24 0 0
+AffD 'socket' 70 -1 2 12 0 0
+ExDe fine hood common provenance~ a Fine hood, item level 9.
+Quality: common; made for a mage.
+Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618550000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cape elestair magic~
+ShD  a cape of Elestair~
+Desc A cape of Elestair lies here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Affect -1 10 -1 8 12 0 0
+ExDe cape elestair magic provenance~ a cape of Elestair, item level 10.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618708000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy cape common~
+ShD  a Sturdy cape~
+Desc A Sturdy cape lies here.~
+Wear 12
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 161 -1 1 13 0 0
+AffD 'socket' 161 -1 -1 24 0 0
+AffD 'socket' 61 -1 4 12 0 0
+ExDe sturdy cape common provenance~ a Sturdy cape, item level 10.
+Quality: common; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618723000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gloves elestair magic~
+ShD  gloves of Elestair~
+Desc Gloves of Elestair lie here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Affect -1 10 -1 6 12 0 0
+ExDe gloves elestair magic provenance~ gloves of Elestair, item level 10.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618738000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear 3
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+ExDe sound torc common provenance~ a Sound torc, item level 10.
+Quality: common; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618738001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name plain signet common~
+ShD  a Plain signet~
+Desc A Plain signet lies here.~
+Wear 2
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe plain signet common provenance~ a Plain signet, item level 10.
+Quality: common; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name lucky gauntlets sage magic~
+ShD  Lucky gauntlets of the Sage~
+Desc Lucky gauntlets of the Sage lie here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 10 -1 -1 24 0 0
+Affect -1 10 -1 1 3 0 0
+ExDe lucky gauntlets sage magic provenance~ Lucky gauntlets of the Sage, item level 10.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798001.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gauntlets sage magic~
+ShD  gauntlets of the Sage~
+Desc Gauntlets of the Sage lie here.~
+ExtF 64
+Wear 9
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 11 -1 1 3 0 0
+ExDe gauntlets sage magic provenance~ gauntlets of the Sage, item level 11.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618895000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 0
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy kite shield common~
+ShD  a Sturdy kite shield~
+Desc A Sturdy kite shield lies here.~
+Wear 11
+Lev  12
+Cost 61248
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 12.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of The Hollow Deeps (run 20), 2026-12-07; serial 1796684944000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#END

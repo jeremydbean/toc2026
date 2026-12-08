@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796688073
+LogO 1796688134
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 7044
+Plyd 7105
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -32,11 +32,11 @@ NoteSeq 70
 SkillDamage 226 79 12
 MeleeRatio 822 79
 Scro 22
-Room 39800
+Room 4355
 Dungeon 20 1796686083 0 0 2027
 DRenown 101 101 0 20795 0 20794 2 0 0 20795 2971 0 7 3 0 6 1 0 4 1 0 2 150 94 -
 DMastery forge 1
-HMV  196 197 341 442 172 172
+HMV  185 197 341 442 162 172
 NewGold 34
 NewPlat 0
 NewCopp 295
@@ -77,9 +77,9 @@ AchCount dungeon-floors 4
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4649 ~
+AchSet rooms 2401 2404 2427 3700 3757-3759 4201-4202 4207 4355 4649 ~
 AchSet bestiary-seen 2434 ~
-LastOut  1796688073
+LastOut  1796688134
 Rested 818 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -122,7 +122,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 14
-Trai 7
 Tutorial 1 956223
 TutSchool 3
 HeraldPamphlet 1
@@ -145,13 +144,22 @@ Alias / who~
 Alias ] recall~
 Sk 70 'armor'
 Sk 93 'burning hands'
+Sk 1 'call lightning'
 Sk 81 'chill touch'
+Sk 1 'control weather'
 Sk 60 'detect evil'
+Sk 1 'detect good'
+Sk 1 'detect hidden'
 Sk 60 'detect invis'
+Sk 1 'detect magic'
+Sk 1 'detect poison'
+Sk 1 'detect traps'
 Sk 40 'faerie fire'
+Sk 1 'faerie fog'
 Sk 32 'fly'
 Sk 80 'giant strength'
 Sk 1 'identify'
+Sk 1 'know alignment'
 Sk 1 'lightning bolt'
 Sk 1 'locate object'
 Sk 80 'magic missile'
@@ -173,6 +181,8 @@ Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
 Gr 'mage guild'
+Gr 'detection'
+Gr 'weather'
 AffD 'giant strength'  13  12   1   1          0          0
 AffD 'armor'  11  11 -20  17          0          0
 AffD 'sanctuary'   3   8   0   0        128          0
