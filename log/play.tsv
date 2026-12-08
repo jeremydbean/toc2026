@@ -39706,3 +39706,11 @@
 1796751957	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	north		The Smooth Tunnel //   Looking down at your feet, you are somewhat surprised to find that you  // are walking on a thick woven rug. The walls of the tunnel that you are in 	-	+
 1796751960	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	consider	tro	The Tunnel Troll is far below your level. // The Tunnel Troll has a fraction of your hit points. // Blow for blow, you would need about 3 rounds to bring the Tunnel Troll down; it would need over a hundred rounds for you.	-	+
 1796751964	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	kill	tr	Your punch misses the Tunnel Troll. // Your punch misses the Tunnel Troll.	-	-
+1796751968	got	Ravagger	15	24301	chess.are	24304	a dirty loincloth	armor	3	120	autoloot	corpse of the Tunnel Troll
+1796751968	coin	Ravagger	15	24301	chess.are	+4	loot	(violence)	corpse of the Tunnel Troll	10035215
+1796751973	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	wear	all	You wear a dirty loincloth about your waist.	-	-
+1796751974	cmd	Ravagger	15	24301	chess.are	standing	100	0	-	look		The Smooth Tunnel //   Looking down at your feet, you are somewhat surprised to find that you  // are walking on a thick woven rug. The walls of the tunnel that you are in 	-	+
+1796751976	cmd	Ravagger	15	24302	chess.are	standing	100	0	-	north		The Furnished Chamber //   This chamber is furnished quite nicely, with a thick woven  // rug beneath your feet, and tapestries along the walls.  There is a	-	+
+1796751978	cmd	Ravagger	15	24303	chess.are	standing	100	0	-	down		The Stone Staircase //   You find yourself in a rough stone staircase, which winds around // a smooth core of stone, descending deeper into the bowels of the earth.	-	+
+1796751979	cmd	Ravagger	15	24304	chess.are	standing	100	0	-	down		Down..Down..Down.. //   Your descent picks up speed, and you trip over an unseen obstacle // in the stairway!  As you tumble, the stairs start to become narrower and	-	+
+1796751981	cmd	Ravagger	15	24305	chess.are	standing	100	0	-	down		The Slide //   You come out of the last spin, and are abruptly deposited on a // slide made of some slick metal.  You descend rapidy, being abruptly slammed	-	+
