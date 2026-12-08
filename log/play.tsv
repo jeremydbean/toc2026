@@ -39011,3 +39011,13 @@
 1796749767	cmd	Ravagger	14	14018	whouse.are	fighting	63	0	fight	kick		Your kick scratches Jordo.	-	-
 1796749770	skill	Ravagger	14	14018	whouse.are	trip	39	40	success	trip
 1796749770	cmd	Ravagger	14	14018	whouse.are	fighting	63	0	fight	trip		You trip Jordo and Jordo goes down! // You have become better at trip! // Your trip scratches Jordo.	-	-
+1796749775	got	Ravagger	14	14018	whouse.are	14006	a pike	weapon	12	1000000	autoloot	corpse of Jordo
+1796749775	coin	Ravagger	14	14018	whouse.are	+28	loot	(violence)	corpse of Jordo	9703690
+1796749776	cmd	Ravagger	14	14018	whouse.are	standing	58	0	-	kick		You aren't fighting anyone.	-	-
+1796749776	cmd	Ravagger	14	14018	whouse.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1796749776	cmd	Ravagger	14	14018	whouse.are	standing	58	0	-	kick		You aren't fighting anyone.	-	-
+1796749776	cmd	Ravagger	14	14018	whouse.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1796749788	refused	Ravagger	14	14018	whouse.are	standing	58	0	-	(unknown)		Huh? Did you mean SCAN?	refusal:unknown-command	-
+1796749792	cmd	Ravagger	14	14018	whouse.are	standing	58	0	-	scan		Koofy                              -to the East. // Farlenian                          -to the East. // a waiter                           -to the South.	-	+
+1796749795	cmd	Ravagger	14	14017	whouse.are	standing	58	0	-	east		Main Room //   Several dart boards line the wall to the south, and darts  // are scattered all about on the tables and stuck in the wall. 	-	+
+1796749798	cmd	Ravagger	14	14017	whouse.are	standing	58	0	-	consider	far	Farlenian is far above your level. // Farlenian has several times your hit points. // Blow for blow, you would need over a hundred rounds to bring Farlenian down; he would need about 4 rounds for you.	-	+
