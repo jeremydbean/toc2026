@@ -37914,3 +37914,30 @@
 1796697841	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	donate	gem	You don't have that item.	-	-
 1796697841	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
 1796697841	cmd	Luciano	17	40066	dungeon.are	sleeping	49	0	-	inventory		You are carrying: //      a draught of second wind //      Moth-eaten armguards	-	+
+1796697851	cmd	Luciano	17	40066	dungeon.are	sleeping	49	0	-	wake		You wake and stand up.	-	-
+1796697851	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	drop	all.bread	You drop a loaf of hearth bread. // You drop a loaf of hearth bread. // You drop a loaf of hearth bread.	-	-
+1796697853	cmd	Luciano	17	40066	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1796697858	cmd	Luciano	17	40066	dungeon.are	sleeping	49	0	-	restore	self		-	-
+1796697859	cmd	Luciano	17	40066	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796697860	cmd	Luciano	17	40067	dungeon.are	standing	100	0	-	north		A flooded corridor //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.  The water here hides sudden drops and sharp	-	+
+1796697861	cmd	Luciano	17	40067	dungeon.are	standing	98	0	-	kill	foe	Your pound grazes the ixitxachitl. [-7] // Your pound scratches the ixitxachitl. [-3]	-	-
+1796697864	cmd	Luciano	17	40067	dungeon.are	fighting	94	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the ixitxachitl! [-72]	-	-
+1796697867	coin	Luciano	17	40067	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	779576
+1796697867	coin	Luciano	17	40067	dungeon.are	+26	loot	cast	corpse of the ixitxachitl	779602
+1796697867	cmd	Luciano	17	40067	dungeon.are	fighting	94	1	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the ixitxachitl! [-69] // The ixitxachitl is DEAD!! // You receive 100 experience points.	-	+
+1796697870	cmd	Luciano	17	40067	dungeon.are	standing	94	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (6/23 cleared), 49 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 5), 4720 experience, 95 quest points.	-	+
+1796697870	cmd	Luciano	17	40068	dungeon.are	standing	94	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A weed-choked corridor	-	+
+1796697870	cmd	Luciano	17	40068	dungeon.are	standing	92	0	-	west		The septopus lunges into your path before you can get away! // The septopus's crush wounds you. [-17]	-	-
+1796697871	cmd	Luciano	17	40068	dungeon.are	fighting	85	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the septopus! [-99]	-	-
+1796697874	got	Luciano	17	40068	dungeon.are	39828	Rusted vambraces	armor	17	86768	autoloot	corpse of the septopus
+1796697874	got	Luciano	17	40068	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of the septopus
+1796697874	coin	Luciano	17	40068	dungeon.are	+2	loot	autoloot	corpse of the septopus	779604
+1796697874	coin	Luciano	17	40068	dungeon.are	+28	loot	cast	corpse of the septopus	779632
+1796697874	cmd	Luciano	17	40068	dungeon.are	fighting	80	1	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the septopus! [-94] // The septopus is DEAD!! // You receive 100 experience points.	-	+
+1796697877	cmd	Luciano	17	40068	dungeon.are	standing	80	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (7/23 cleared), 48 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 5), 4820 experience, 95 quest points.	-	+
+1796697878	cmd	Luciano	17	40069	dungeon.are	standing	80	0	-	west		A drowned chapel //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.	-	+
+1796697878	cmd	Luciano	17	40077	dungeon.are	standing	80	0	-	west		A tidal cistern //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1796697879	cmd	Luciano	17	40077	dungeon.are	standing	80	0	-	cast	'lightning bolt' foe	Your lightning bolt injures the triton soldier. [-13]	-	-
+1796697881	laid	-	0	0	-	1078	component	85	a vial of crushed tarrasque scale	28005	pyramid.are	scatter
+1796697882	cmd	Luciano	17	40077	dungeon.are	fighting	82	0	fight	cast	'lightning bolt'	Your lightning bolt injures the triton soldier. [-15]	-	-
+1796697884	cmd	Luciano	17	40077	dungeon.are	fighting	77	0	fight	cast	'lightning bolt'	Your lightning bolt decimates the triton soldier! [-27]	-	-
