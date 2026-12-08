@@ -38104,3 +38104,19 @@
 1796699736	laid	-	0	0	-	1140	herb	42	a marjoram plant	24147	coven.are	scatter
 1796699736	laid	-	0	0	-	1141	herb	46	a juniper berry	24125	coven.are	scatter
 1796699736	laid	-	0	0	-	1142	component	83	a vial of thessalhydra venom	7652	ultima.are	scatter
+1796699803	cmd	Luciano	18	40084	dungeon.are	sleeping	89	0	-	restore	self		-	-
+1796699804	cmd	Luciano	18	40084	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796699805	cmd	Luciano	18	40083	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.	-	+
+1796699806	cmd	Luciano	18	40083	dungeon.are	standing	100	0	-	kill	foe	Your pound scratches a sea beast. [-4] // Your pound hits a sea beast. [-11] // Your pound injures a sea beast. [-15]	-	-
+1796699809	got	Luciano	18	40083	dungeon.are	39827	Plain gloves	armor	18	91872	autoloot	corpse of a sea beast
+1796699809	got	Luciano	18	40083	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of a sea beast
+1796699809	coin	Luciano	18	40083	dungeon.are	+2	loot	autoloot	corpse of a sea beast	779992
+1796699809	coin	Luciano	18	40083	dungeon.are	+26	loot	cast	corpse of a sea beast	780018
+1796699809	cmd	Luciano	18	40083	dungeon.are	fighting	99	1	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** a sea beast! [-69] // A sea beast is DEAD!! // You receive 100 experience points.	-	+
+1796699812	cmd	Luciano	18	40083	dungeon.are	standing	99	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (19/24 cleared), 16 min left. // The stair down is in A stair going down, 1 room away: head east from here, then go DOWN. // This run: +2.9 levels (cap 5), 6313 experience, 202 quest points.	-	+
+1796699812	cmd	Luciano	18	40082	dungeon.are	standing	99	0	-	south		A barnacled stair landing //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.	-	+
+1796699813	laid	-	0	0	-	1146	herb	37	a sprig of catnip	4170	moria.are	scatter
+1796699813	laid	-	0	0	-	1147	herb	45	a sarsaparilla vine	4150	moria.are	scatter
+1796699813	cmd	Luciano	18	40082	dungeon.are	standing	100	0	-	cast	'lightning bolt' foe	Your lightning bolt MANGLES A giant leech! [-53]	-	-
+1796699816	cmd	Luciano	18	40082	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // ( 4) a mana draught //      Plain gloves	-	+
+1796699816	cmd	Luciano	18	40082	dungeon.are	fighting	100	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** A giant leech! [-76]	-	-
