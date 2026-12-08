@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796696367
+LogO 1796696420
 Vers 4
 Prom ~
 Race elf~
@@ -24,22 +24,22 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 15230
+Plyd 15283
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
-SkillDamage 141 129 16
-MeleeRatio 975 129
+SkillDamage 181 131 16
+MeleeRatio 1016 131
 Scro 22
 Room 39800
 Dungeon 22 1796694757 0 0 2027
-DRenown 139 139 0 20795 8 20794 3 0 0 20795 2971 1 7 3 3 6 1 0 4 1 0 2 150 147 -
+DRenown 139 139 0 20795 8 20794 3 0 0 20795 2971 1 7 3 3 6 1 0 4 1 0 2 150 149 -
 DMastery forge 1
-HMV  180 219 351 570 190 190
+HMV  167 219 101 570 187 190
 NewGold 62
 NewPlat 0
-NewCopp 334
+NewCopp 396
 NewSilv 1588
 BankCP 0
 IntTime 1796616755
@@ -48,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 148
+AchKills 151
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -64,6 +64,7 @@ Achv well-rested 1796660890
 Achv visit-mud-school 1796616675
 Achv mastered-1 1796688593
 Achv weapons-1 1796693465
+Achv stash-deposit 1796696420
 Achv funny-sleepwalk 1796689679
 Achv oracle-asked 1796693402
 Achv dungeon-first 1796618895
@@ -87,7 +88,7 @@ AchCount dungeon-bounties 3
 AchSet areas 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2402 2404-2406 2410 2415 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207 4301 4319 4346 4355 4366 4368 4642 4649 4652 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796696367
+LastOut  1796696420
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796660890
@@ -99,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 639
-Exp  36094
+Exp  36336
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -405,28 +406,6 @@ AffD 'socket' 160 -1 1 13 0 0
 ExDe fine jerkin common provenance~ a Fine jerkin, item level 7.
 Quality: common; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617836000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name stout sash devota magic~
-ShD  a Stout sash of Devota~
-Desc A Stout sash of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 7 -1 1 4 0 0
-Affect -1 7 -1 5 12 0 0
-Affect -1 7 -1 6 13 0 0
-ExDe stout sash devota magic provenance~ a Stout sash of Devota, item level 7.
-Quality: magic; made for a mage.
-Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617949000.
 ~
 End
 
@@ -1345,6 +1324,29 @@ Cond 100
 Repd 0
 Val  16 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#STASH
+#O
+Vnum 39831
+Nest 0
+Name stout sash devota magic~
+ShD  a Stout sash of Devota~
+Desc A Stout sash of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 7 -1 1 4 0 0
+Affect -1 7 -1 5 12 0 0
+Affect -1 7 -1 6 13 0 0
+ExDe stout sash devota magic provenance~ a Stout sash of Devota, item level 7.
+Quality: magic; made for a mage.
+Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617949000.
+~
 End
 
 #END

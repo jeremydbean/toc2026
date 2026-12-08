@@ -37480,3 +37480,12 @@
 1796696389	cmd	Luciano	16	40009	dungeon.are	sleeping	76	0	-	inventory		You are carrying: // ( 3) a scroll of plain sight // ( 2) a mana draught	-	+
 1796696399	refused	Luciano	16	40009	dungeon.are	sleeping	76	0	-	compare	arm	In your dreams, or what?	refusal:position	-
 1796696405	cmd	Luciano	16	40009	dungeon.are	sleeping	76	0	-	wake		You wake and stand up.	-	-
+1796696405	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	stash	all.rare	Syntax: stash                     -- what is in it //         stash put <item>          -- from anywhere in the world //         stash get <item>|all     -- at the altar only	-	+
+1796696406	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
+1796696413	cmd	Luciano	16	40009	dungeon.are	sleeping	76	0	-	wake		You wake and stand up.	-	-
+1796696413	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	stash	put all.rare	You are not carrying that.	-	-
+1796696413	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
+1796696420	cmd	Luciano	16	40009	dungeon.are	sleeping	76	0	-	wake		You wake and stand up.	-	-
+1796696420	achieved	Luciano	16	40009	dungeon.are	stash-deposit	5	240	stash
+1796696420	cmd	Luciano	16	40009	dungeon.are	standing	76	8	-	stash	put sash	You put a Stout sash of Devota away for safe keeping. //                     ACHIEVEMENT EARNED // Put It Somewhere Safe  +5 points	-	+
+1796696421	cmd	Luciano	16	40009	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
