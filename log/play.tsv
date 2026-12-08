@@ -37941,3 +37941,15 @@
 1796697881	laid	-	0	0	-	1078	component	85	a vial of crushed tarrasque scale	28005	pyramid.are	scatter
 1796697882	cmd	Luciano	17	40077	dungeon.are	fighting	82	0	fight	cast	'lightning bolt'	Your lightning bolt injures the triton soldier. [-15]	-	-
 1796697884	cmd	Luciano	17	40077	dungeon.are	fighting	77	0	fight	cast	'lightning bolt'	Your lightning bolt decimates the triton soldier! [-27]	-	-
+1796697887	cmd	Luciano	17	40077	dungeon.are	fighting	71	0	fight	cast	'lightning bolt'	Your lightning bolt MASSACRES the triton soldier! [-52]	-	-
+1796697890	cmd	Luciano	17	40077	dungeon.are	fighting	67	0	fight	cast	'lightning bolt'	Your lightning bolt grazes the triton soldier. [-7]	-	-
+1796697893	cmd	Luciano	17	40069	dungeon.are	fighting	58	0	fight	flee		A drowned chapel //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.	-	+
+1796697893	cmd	Luciano	17	40069	dungeon.are	standing	58	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (7/23 cleared), 48 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 5), 4820 experience, 95 quest points.	-	+
+1796697894	cmd	Luciano	17	40069	dungeon.are	standing	58	0	-	kill	foe	Your pound grazes the triton captain. [-7] // The triton captain dodges your attack.	-	-
+1796697897	cmd	Luciano	17	40069	dungeon.are	fighting	58	0	fight	cast	'lightning bolt'	Your lightning bolt MANGLES the triton captain! [-56]	-	-
+1796697899	coin	Luciano	17	40069	dungeon.are	+2	loot	autoloot	corpse of the triton captain	779634
+1796697899	coin	Luciano	17	40069	dungeon.are	+26	loot	cast	corpse of the triton captain	779660
+1796697899	cmd	Luciano	17	40069	dungeon.are	fighting	54	1	fight	cast	'lightning bolt'	Your lightning bolt MUTILATES the triton captain! [-38] // The triton captain is DEAD!! // You receive 100 experience points.	-	+
+1796697902	cmd	Luciano	17	40069	dungeon.are	standing	54	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 17 (8/23 cleared), 48 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 5), 4920 experience, 95 quest points.	-	+
+1796697903	cmd	Luciano	17	40069	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1796697905	cmd	Luciano	17	40069	dungeon.are	sleeping	54	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
