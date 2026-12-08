@@ -2521,6 +2521,15 @@ void close_socket( DESCRIPTOR_DATA *dclose )
 	else
 	{
 	    /*
+	     * Logged in but dropped before playing -- at the MOTD, or partway
+	     * through making a character (Dec 8, 2026): the "connect" or
+	     * "new" row in logins.tsv was left open, and the website showed
+	     * the player still connected. Close it as a dropped link.
+	     */
+	    if ( dclose->login_logged && !IS_NPC(ch) )
+	        record_logout( ch->name, dclose->host,
+	            shutting_down ? "shutdown" : "linkdead", 0 );
+	    /*
 	     * Not CON_PLAYING: this character never entered the game.
 	     * It was loaded from disk at the name prompt and nothing
 	     * has happened to it since, so there is nothing to write
@@ -4708,6 +4717,7 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
                   d->web_ticket ? " from the website" : "" );
         log_string( log_buf );
         record_login( ch->name, d->host, "connect" );
+        d->login_logged = TRUE;
         wizinfo( log_buf, staff_notice_level( ch, LEVEL_IMMORTAL ) );
         wizinfo_same_host( d, ch );
 
@@ -4948,6 +4958,7 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
         snprintf( log_buf, 2 * MAX_INPUT_LENGTH, "%s@%s new player.", ch->name, d->host );
         log_string( log_buf );
         record_login( ch->name, d->host, "new" );
+        d->login_logged = TRUE;
         {
             char who[MAX_INPUT_LENGTH];         /* a player's address now */
 
@@ -5125,6 +5136,7 @@ case CON_DEFAULT_CHOICE:
         write_to_buffer( d, "\n\rWelcome to the Times of Chaos.  May your stay be ... interesting.\n\r", 0 );
 	register_character( ch );
 	d->connected	= CON_PLAYING;
+	d->login_logged	= FALSE;        /* close_socket's CON_PLAYING path ends it now */
 	reset_char(ch);
 
 	/* Initialize session tracking for this login */

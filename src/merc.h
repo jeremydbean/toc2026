@@ -888,6 +888,10 @@ struct  descriptor_data
        the web bridge with this boot's secret (comm.c, weblogin_*). The
        password prompt is passed; every other check still runs. */
     bool                web_ticket;
+    /* A "connect" or "new" row is in logins.tsv for this link and the
+       character has not yet reached CON_PLAYING: a drop now must still
+       close it (close_socket). */
+    bool                login_logged;
     /* A login's move of an old DES password to SHA-512 (password.h):
        the hash the password was accepted against and the one replacing
        it, made while the typed password was in hand and applied only to

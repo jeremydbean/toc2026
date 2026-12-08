@@ -9694,3 +9694,8 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - `cast identify` accepts worn and floor objects (`do_cast` TAR_OBJ_INV branch, `cast_word_is_target`).
 - `identify_upgrade` tags `(Upgrade)` in `format_obj_to_char` (`src/act_info.c`) for PCs who know identify, gear only (`ic_gear`), score above `DQ_EVEN`.
 - Tests: `tests/test_identify_card.py`; `tests/test_dungeon_hidden_affix.py` waits on "Item level".
+
+## MOTD drops and WALKTO HERMIE (Dec 8, 2026)
+- `DESCRIPTOR_DATA.login_logged` (`src/merc.h`) is set where `record_login` writes "connect"/"new" in `src/comm.c` and cleared on entering CON_PLAYING; `close_socket`'s not-playing branch writes a `linkdead` logout (duration 0) when it is set, so `log/logins.tsv` no longer keeps open rows for links dropped at the MOTD or mid-creation.
+- `walkto hermie` (`walkto_hermie`, `src/walkto.c`) finds MOB_VNUM_SPELLUP wherever she stands. The WALKTO help header lives in `tools/build_directions.py` and `area/routelist.are`; edit both.
+- Test: `tests/test_motd_drop_and_walkto_hermie.py`.

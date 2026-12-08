@@ -1612,6 +1612,21 @@ void do_stop( CHAR_DATA *ch, char *argument )
                   " in the Times of Chaos Mudlet package).\n\r", ch );
 }
 
+/* Hermie (MOB_VNUM_SPELLUP) where she stands, or NULL. */
+static CHAR_DATA *walkto_hermie( void )
+{
+    CHAR_DATA *mob;
+    LIST_ITERATOR iter;
+
+    FOR_EACH_CHARACTER( iter, mob )
+    {
+        if ( IS_NPC(mob) && mob->pIndexData != NULL && mob->in_room != NULL
+          && mob->pIndexData->vnum == MOB_VNUM_SPELLUP )
+            return mob;
+    }
+    return NULL;
+}
+
 void do_walkto( CHAR_DATA *ch, char *argument )
 {
     char arg[MAX_INPUT_LENGTH];
@@ -1738,6 +1753,25 @@ void do_walkto( CHAR_DATA *ch, char *argument )
             send_to_char( "You will be walked to the area's entrance; the "
                           "quarry is yours to find.\n\r", ch );
         }
+    }
+    else if ( !str_cmp( argument, "hermie" ) )
+    {
+        /* The free healer stands wherever the staff or a restart put her
+           (BUFF HERMIE), so she is no fixed place in walkto.dat. A player
+           read HELP BUFF and typed WALKTO HERMIE (Dec 8, 2026). */
+        CHAR_DATA *hermie = walkto_hermie( );
+
+        found = -1;
+        also = 0;
+        who = "";
+        if ( hermie == NULL )
+        {
+            send_to_char( "Hermie is not in the world just now.  She comes when "
+                          "the staff place her, or after a restart (HELP BUFF).\n\r", ch );
+            return;
+        }
+        target = hermie->in_room;
+        name = "Hermie";
     }
     else if ( ( found = walkto_find( argument, &also, others ) ) < 0 )
     {

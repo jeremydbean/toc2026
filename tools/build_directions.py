@@ -667,6 +667,7 @@ def write_route_help(routes):
         "        walkto trainers         every guildmaster and trainer",
         "        walkto areas            every area, in columns",
         "        walkto quest            to the area your quest is in (staff: to its room)",
+        "        walkto hermie           to Hermie, the free healer, wherever she stands",
         "        walkto stop             stop walking",
         "",
         "WALKTO finds the way from the room you are standing in and walks",
