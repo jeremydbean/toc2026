@@ -627,10 +627,12 @@ See also: GEMS, LOOT QUALITY, SALVAGE, DUNGEON
 ~
 
 0 SALVAGE~
-Syntax: salvage <item>             break a dungeon piece down
+Syntax: salvage <item>             break one dungeon piece down
         salvage <item> confirm     the same, for an epic or a legendary
-        salvage all <quality>      every piece you carry (not wear) of
-                                   junk, common, magic or rare, and lower
+        salvage <quality>          every carried piece of junk, common,
+                                   magic or rare (also SALVAGE ALL.<q>)
+        salvage all <quality>      every carried piece of that quality
+                                   and lower (also SALVAGE <q> ALL)
 
 Mirabel Ashgrove breaks down what the dungeons give, at her bench in the
 Dungeon Warden's hall.  Any stones set in a piece come back to you first,

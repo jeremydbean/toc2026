@@ -776,6 +776,16 @@ static int jeweler_quality_named( const char *word )
     return -1;
 }
 
+static int jeweler_exact_quality( const char *word )
+{
+    int q;
+
+    for ( q = 0; q <= DQUALITY_LEGENDARY; q++ )
+        if ( word[0] != '\0' && !str_cmp( word, dloot_quality_name( q ) ) )
+            return q;
+    return -1;
+}
+
 /* Whether the coin of a salvage can be carried, said if not. */
 static bool jeweler_can_carry( CHAR_DATA *ch, CHAR_DATA *jeweler, long coin )
 {
@@ -791,11 +801,90 @@ static bool jeweler_can_carry( CHAR_DATA *ch, CHAR_DATA *jeweler, long coin )
     return true;
 }
 
+static void jeweler_salvage_bulk( CHAR_DATA *ch, CHAR_DATA *jeweler, int quality, bool or_lower )
+{
+    char buf[MAX_STRING_LENGTH];
+    OBJ_DATA *obj, *next, *only = NULL;
+    JW_SALVAGE s;
+    long coin = 0, one;
+    int ids[16];
+
+    if ( quality > DQUALITY_RARE )
+    {
+        jeweler_say( jeweler, ch, "Epic and legendary pieces I break one at a time, and "
+                     "only when you say so: SALVAGE <item> CONFIRM.", NULL );
+        return;
+    }
+    memset( &s, 0, sizeof(s) );
+    for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
+    {
+        int q;
+
+        if ( obj->wear_loc != WEAR_NONE || !can_see_obj( ch, obj ) || !dungeon_loot_item( obj ) )
+            continue;
+        q = dloot_quality( obj );
+        if ( q < 0 || ( or_lower ? q > quality : q != quality ) )
+            continue;
+        dloot_salvage_roll( obj, ch, ids, 16, &one );
+        coin += one;
+        only = obj;
+        s.pieces++;
+    }
+    if ( s.pieces == 0 )
+    {
+        if ( !or_lower )
+        {
+            for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
+                if ( obj->wear_loc != WEAR_NONE && can_see_obj( ch, obj )
+                &&   dungeon_loot_item( obj ) && dloot_quality( obj ) == quality )
+                {
+                    jeweler_say( jeweler, ch,
+                                 "Take $p off first; I never break down what you wear.", obj );
+                    return;
+                }
+        }
+        snprintf( buf, sizeof(buf), "You carry no %s piece%s to break down; worn ones I "
+                  "never touch.", dloot_quality_name( quality ),
+                  or_lower && quality != DQUALITY_JUNK ? " or lesser" : "" );
+        jeweler_say( jeweler, ch, buf, NULL );
+        return;
+    }
+    if ( !jeweler_can_carry( ch, jeweler, coin ) )
+        return;
+    if ( s.pieces == 1 && only != NULL )
+    {
+        act( "Mirabel breaks $p down at her bench.", ch, only, NULL, TO_CHAR );
+        act( "$n has Mirabel break $p down.", ch, only, NULL, TO_ROOM );
+    }
+    else
+    {
+        act( "Mirabel breaks down a pile of pieces at her bench.", ch, NULL, NULL, TO_CHAR );
+        act( "$n has Mirabel break down a pile of pieces.", ch, NULL, NULL, TO_ROOM );
+    }
+    s.pieces = 0;
+    for ( obj = ch->carrying; obj != NULL; obj = next )
+    {
+        int q;
+
+        next = obj->next_content;
+        if ( obj->wear_loc != WEAR_NONE || !can_see_obj( ch, obj ) || !dungeon_loot_item( obj ) )
+            continue;
+        q = dloot_quality( obj );
+        if ( q < 0 || ( or_lower ? q > quality : q != quality ) )
+            continue;
+        /* A gem handed back lands at the head of the list, never
+           between this piece and the next. */
+        jeweler_salvage_one( ch, obj, &s );
+    }
+    gain_copper( ch, s.coin );
+    jeweler_salvage_said( ch, &s );
+}
+
 void do_salvage( CHAR_DATA *ch, char *argument )
 {
     char arg1[MAX_INPUT_LENGTH], arg2[MAX_INPUT_LENGTH], buf[MAX_STRING_LENGTH], price[64];
     CHAR_DATA *jeweler;
-    OBJ_DATA *obj, *next;
+    OBJ_DATA *obj;
     JW_SALVAGE s;
     int quality;
 
@@ -811,64 +900,44 @@ void do_salvage( CHAR_DATA *ch, char *argument )
     }
     if ( arg1[0] == '\0' )
     {
-        send_to_char( "SALVAGE <item> [CONFIRM] breaks a dungeon piece down for coin, and rare "
-                      "and finer for gems too;\n\rSALVAGE ALL <junk|common|magic|rare> every "
-                      "piece carried of that quality or lower.  HELP SALVAGE.\n\r", ch );
+        send_to_char( "SALVAGE <item> [CONFIRM] breaks one dungeon piece down for coin, and rare "
+                      "and finer for gems too;\n\rSALVAGE <junk|common|magic|rare> breaks all "
+                      "carried pieces of that quality, or\n\rSALVAGE ALL <junk|common|magic|rare> "
+                      "for that quality and lower.  HELP SALVAGE.\n\r", ch );
         return;
     }
     memset( &s, 0, sizeof(s) );
     if ( !str_cmp( arg1, "all" ) )
     {
-        long coin = 0, one;
-        int ids[16];
-
         if ( ( quality = jeweler_quality_named( arg2 ) ) < 0 )
         {
             send_to_char( "SALVAGE ALL <junk|common|magic|rare>: every piece you carry of that "
                           "quality or lower.\n\r", ch );
             return;
         }
-        if ( quality > DQUALITY_RARE )
-        {
-            jeweler_say( jeweler, ch, "Epic and legendary pieces I break one at a time, and "
-                         "only when you say so: SALVAGE <item> CONFIRM.", NULL );
-            return;
-        }
-        for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
-            if ( obj->wear_loc == WEAR_NONE && can_see_obj( ch, obj ) && dungeon_loot_item( obj )
-            &&   dloot_quality( obj ) >= 0 && dloot_quality( obj ) <= quality )
-            {
-                dloot_salvage_roll( obj, ch, ids, 16, &one );
-                coin += one;
-                s.pieces++;
-            }
-        if ( s.pieces == 0 )
-        {
-            snprintf( buf, sizeof(buf), "You carry no %s piece%s to break down; worn ones I "
-                      "never touch.", dloot_quality_name( quality ),
-                      quality == DQUALITY_JUNK ? "" : " or lesser" );
-            jeweler_say( jeweler, ch, buf, NULL );
-            return;
-        }
-        if ( !jeweler_can_carry( ch, jeweler, coin ) )
-            return;
-        s.pieces = 0;
-        for ( obj = ch->carrying; obj != NULL; obj = next )
-        {
-            next = obj->next_content;
-            if ( obj->wear_loc == WEAR_NONE && can_see_obj( ch, obj ) && dungeon_loot_item( obj )
-            &&   dloot_quality( obj ) >= 0 && dloot_quality( obj ) <= quality )
-            {
-                /* A gem handed back lands at the head of the list, never
-                   between this piece and the next. */
-                jeweler_salvage_one( ch, obj, &s );
-            }
-        }
-        gain_copper( ch, s.coin );
-        act( "Mirabel breaks down a pile of pieces at her bench.", ch, NULL, NULL, TO_CHAR );
-        act( "$n has Mirabel break down a pile of pieces.", ch, NULL, NULL, TO_ROOM );
-        jeweler_salvage_said( ch, &s );
+        jeweler_salvage_bulk( ch, jeweler, quality, true );
         return;
+    }
+    if ( !str_prefix( "all.", arg1 ) && arg1[4] != '\0' && arg2[0] == '\0' )
+    {
+        if ( ( quality = jeweler_quality_named( arg1 + 4 ) ) >= 0 )
+        {
+            jeweler_salvage_bulk( ch, jeweler, quality, false );
+            return;
+        }
+    }
+    if ( ( quality = jeweler_exact_quality( arg1 ) ) >= 0 )
+    {
+        if ( !str_cmp( arg2, "all" ) )
+        {
+            jeweler_salvage_bulk( ch, jeweler, quality, true );
+            return;
+        }
+        if ( arg2[0] == '\0' && quality <= DQUALITY_RARE )
+        {
+            jeweler_salvage_bulk( ch, jeweler, quality, false );
+            return;
+        }
     }
     if ( ( obj = get_obj_carry( ch, arg1 ) ) == NULL )
     {

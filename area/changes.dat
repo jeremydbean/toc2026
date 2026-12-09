@@ -5,6 +5,14 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261208salvagebulk 2026-12-08
+SALVAGE JUNK, SALVAGE COMMON, SALVAGE MAGIC and SALVAGE RARE (and
+SALVAGE ALL.<quality>) now break down every carried piece of that
+quality at once, instead of only one matching item.  SALVAGE ALL
+<quality> (or SALVAGE <quality> ALL) still breaks down that quality
+and everything below it; epics and legendaries still ask for CONFIRM
+one at a time.
+
 @ 20261208setskill 2026-12-08 staff
 SET SKILL now accepts regular, class, psionics (or psi), all, and reset
 buckets (percent defaults to 100 when omitted).  Bulk modes keep

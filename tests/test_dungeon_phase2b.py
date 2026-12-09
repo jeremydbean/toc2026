@@ -403,6 +403,32 @@ class SalvageSocketTests(unittest.TestCase):
                 mort.must("look epic", "Quality: epic")
                 mort.must("salvage all junk", "You carry no junk piece to break down")
 
+                # Bulk shorthands: SALVAGE <quality> and SALVAGE ALL.<quality>
+                # take every carried piece of that exact quality; SALVAGE <q> ALL
+                # takes that quality and lower; epic/legendary still refuse bulk.
+                for _ in range(2):
+                    piece(staff, "30 junk feet thief")
+                    staff.must("give junk zjwsalv", "You give")
+                for _ in range(2):
+                    piece(staff, "30 common feet thief")
+                    staff.must("give common zjwsalv", "You give")
+                had = carried_copper(mort)
+                mort.must("salvage junk", "2 pieces:")
+                self.assertEqual(carried_copper(mort) - had, 2 * kill)
+                mort.must("look common", "Quality: common")   # common untouched
+                had = carried_copper(mort)
+                mort.must("salvage all.common", "2 pieces:")
+                self.assertEqual(carried_copper(mort) - had, 2 * kill)
+                piece(staff, "30 junk feet thief")
+                staff.must("give junk zjwsalv", "You give")
+                piece(staff, "30 magic feet thief")
+                staff.must("give magic zjwsalv", "You give")
+                had = carried_copper(mort)
+                mort.must("salvage magic all", "2 pieces:")
+                self.assertEqual(carried_copper(mort) - had, (1 + 2) * kill)
+                mort.must("salvage epic all", "one at a time")
+                mort.must("salvage all.epic", "one at a time")
+
                 # ADD SOCKET: 60 kills at the piece's level, up to the most.
                 made = piece(staff, "30 rare weapon thief", r"for a thief, [01] sockets?\)")
                 n = sockets_of(made)
