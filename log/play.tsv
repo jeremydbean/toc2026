@@ -39834,3 +39834,17 @@
 1796779202	cmd	Luciano	19	40003	dungeon.are	standing	57	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A choked tomb corridor	-	+
 1796779203	cmd	Luciano	19	40003	dungeon.are	standing	56	0	-	cast	'water burst' foe	Your not skilled enough yet, best go practice some more.	-	-
 1796779203	cmd	Luciano	19	40003	dungeon.are	standing	56	0	-	kill	foe	Your pound hits an animated skeleton. [-12] // Your pound mauls an animated skeleton. [-23] // Your pound hits an animated skeleton. [-12]	-	-
+1796779206	cmd	Luciano	19	40003	dungeon.are	fighting	52	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779208	cmd	Luciano	19	40003	dungeon.are	fighting	49	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779211	cmd	Luciano	19	40003	dungeon.are	fighting	45	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779214	cmd	Luciano	19	40003	dungeon.are	fighting	44	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779217	cmd	Luciano	19	40003	dungeon.are	fighting	41	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779217	cmd	Luciano	19	40003	dungeon.are	fighting	41	0	fight	who		[19 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796779220	cmd	Luciano	19	40003	dungeon.are	fighting	40	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779223	cmd	Luciano	19	40003	dungeon.are	fighting	36	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779225	laid	-	0	0	-	857	herb	44	a sprig of aconite	12022	froboz.are	scatter
+1796779225	cmd	Luciano	19	40003	dungeon.are	fighting	36	16	fight	set	char self all 100	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1796779226	cmd	Luciano	19	40003	dungeon.are	fighting	36	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779229	cmd	Luciano	19	40003	dungeon.are	fighting	33	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779229	cmd	Luciano	19	40003	dungeon.are	fighting	33	0	fight	set	skill self all 100	All Luciano skills set to 100.	-	-
+1796779230	cmd	Luciano	19	40003	dungeon.are	fighting	33	0	fight	skills		Level  1: dagger             100%      recall             100%       // Level  2: wands              100%       // Level  3: shadowmeld         100%      scrolls            100%      	-	+
