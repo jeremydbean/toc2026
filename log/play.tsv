@@ -40085,3 +40085,6 @@
 1796781038	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	wear	mir	You stop using an amulet of Elestair. // You wear Mirecharm, a pendant around your neck.	-	-
 1796781039	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
 1796781040	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 5) a healing draught //      Fine greaves	-	+
+1796781048	item	Luciano	19	39800	dungeon.are	39825	Battleworn leggings	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1796781048	coin	Luciano	19	39800	dungeon.are	+96976	other	salvage	-	2522464
+1796781048	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	salvage	junk all	Mirabel breaks Battleworn leggings down at her bench. // 1 piece: 9g 69s 76c.	-	-
