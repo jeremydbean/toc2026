@@ -40164,3 +40164,18 @@
 1796781463	laid	-	0	0	-	972	component	76	a vial of dragons blood	24158	coven.are	scatter
 1796781476	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	help	besti	BESTIARY // Syntax: bestiary                every area, and how many of its kinds you //                                 have slain	-	+
 1796781508	laid	-	0	0	-	973	component	80	a glass encased wing of a fairy	24131	coven.are	scatter
+1796781558	laid	-	0	0	-	974	herb	35	a sprig of angelica	29572	lud.are	scatter
+1796781558	laid	-	0	0	-	975	component	71	a goblin's finger	2427	dresden.are	scatter
+1796781560	state	Alaric	57	2497	dresden.are	lvl=57 hp=1544/1544 mana=2875/2875 mv=319/983 align=1000 exp=252749 coin=1342458090 bank=30592154753 qp=3252 prac=29 train=76 stash=93/350 remorts=3
+1796781560	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   318 hours | Sex:           Male | Guild:     Monk | // | Age:       32 years | Race:         Dwarf | Castle:    None |	-	+
+1796781561	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	wake		You are already standing.	-	-
+1796781562	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1796781564	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1796781564	cmd	Alaric	57	2402	dresden.are	standing	100	0	-	north		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1796781565	cmd	Alaric	57	2415	dresden.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1796781566	cmd	Alaric	57	2485	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796781566	cmd	Alaric	57	2482	dresden.are	standing	100	0	-	north		Nomads Tent. //   You enter a large tent where many nomads are selling goods fashioned from the // desert peoples.	-	+
+1796781567	cmd	Alaric	57	2483	dresden.are	standing	100	0	-	east		Fountain of Market Plaza. //   In the center of the plaza is a fountain with a statue of a woman sitting on a // rock surrounded by dolphins facing in all directions.  The water seems to	-	+
+1796781567	cmd	Alaric	57	2484	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796781567	area	Alaric	57	4	limbo.are	dresden.are	limbo.are	191	east
+1796781567	cmd	Alaric	57	4	limbo.are	standing	100	0	-	east		The First National Bank of Dresden. //   The first thing you notice upon entering this place is how // white everything seems to be.  The chairs are white, the walls and floor are	-	+
