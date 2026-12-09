@@ -40377,3 +40377,10 @@
 1796860197	cmd	Luciano	20	40005	dungeon.are	standing	97	6	-	cast	'water burst' foe	Water jets out of a water jug and slams into the warrior! // Your burst of water devastates the warrior! [-32]	-	-
 1796860200	cmd	Luciano	20	40005	dungeon.are	fighting	97	6	fight	cast	'water burst'	Water jets out of a water jug and slams into the warrior! // Your burst of water scratches the warrior. [-4]	-	-
 1796860203	cmd	Luciano	20	40005	dungeon.are	fighting	97	6	fight	cast	'water burst'	Water jets out of a water jug and slams into the warrior! // Your burst of water wounds the warrior. [-18]	-	-
+1796860205	laid	-	0	0	-	877	herb	35	a sprig of angelica	2801	trollden.are	scatter
+1796860206	cmd	Luciano	20	40005	dungeon.are	fighting	98	7	fight	cast	'water burst'	Water jets out of a water jug and slams into the warrior! // Your burst of water injures the warrior. [-13]	-	-
+1796860207	got	Luciano	20	40005	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of the warrior
+1796860207	coin	Luciano	20	40005	dungeon.are	+2	loot	autoloot	corpse of the warrior	2794010
+1796860207	coin	Luciano	20	40005	dungeon.are	+30	loot	(violence)	corpse of the warrior	2794040
+1796860209	cmd	Luciano	20	40005	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 19 (4/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 5), 1006 experience, 0 quest points.	-	+
+1796860209	cmd	Luciano	20	40005	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
