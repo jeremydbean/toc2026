@@ -40073,3 +40073,7 @@
 1796780913	laid	-	0	0	-	946	herb	51	a piece of kelp	704	camelot.are	scatter
 1796780975	laid	-	0	0	-	947	herb	34	an amaranth plant	24118	coven.are	scatter
 1796780975	laid	-	0	0	-	948	component	63	a phoenix feather	9542	newthalo.are	scatter
+1796781023	item	Luciano	19	40013	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1796781023	cmd	Luciano	19	39800	dungeon.are	standing	100	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1796781025	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 5) a healing draught //      Fine greaves	-	+
+1796781028	cmd	Luciano	19	39800	dungeon.are	standing	100	0	-	compare	mire	A) Mirecharm, a pendant -- Rare, item level 19 (+1 hidden) // B) a Fine torc -- Common, item level 13 (worn) //                        A            B	-	+
