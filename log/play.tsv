@@ -40358,3 +40358,22 @@
 1796860170	cmd	Luciano	20	40002	dungeon.are	fighting	98	6	fight	cast	'water burst'	Water jets out of a water jug and slams into a sailor! // Your burst of water devastates a sailor! [-29]	-	-
 1796860173	cmd	Luciano	20	40002	dungeon.are	fighting	98	6	fight	cast	'water burst'	Water jets out of a water jug and slams into a sailor! // Your burst of water hits a sailor. [-10]	-	-
 1796860176	cmd	Luciano	20	40002	dungeon.are	fighting	98	7	fight	cast	'water burst'	Water jets out of a water jug and slams into a sailor! // Your burst of water injures a sailor. [-14]	-	-
+1796860179	coin	Luciano	20	40002	dungeon.are	+2	loot	autoloot	corpse of a sailor	2793932
+1796860179	coin	Luciano	20	40002	dungeon.are	+36	loot	cast	corpse of a sailor	2793968
+1796860179	cmd	Luciano	20	40002	dungeon.are	fighting	98	8	fight	cast	'water burst'	Water jets out of a water jug and slams into a sailor! // Your burst of water injures a sailor. [-16] // A sailor is DEAD!!	-	+
+1796860182	cmd	Luciano	20	40002	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 19 (2/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 504 experience, 0 quest points.	-	+
+1796860183	cmd	Luciano	20	40003	dungeon.are	standing	98	0	-	east		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1796860183	cmd	Luciano	20	40003	dungeon.are	standing	98	0	-	east		A vandal lunges into your path before you can get away! // You dodge a vandal's attack.	-	-
+1796860184	cmd	Luciano	20	40003	dungeon.are	fighting	98	9	fight	cast	'water burst'	Water jets out of a water jug and slams into a vandal! // Your burst of water mauls a vandal. [-21]	-	-
+1796860187	cmd	Luciano	20	40003	dungeon.are	fighting	98	6	fight	cast	'water burst'	Water jets out of a water jug and slams into a vandal! // Your burst of water hits a vandal. [-9]	-	-
+1796860190	cmd	Luciano	20	40003	dungeon.are	fighting	97	7	fight	cast	'water burst'	Water jets out of a water jug and slams into a vandal! // Your burst of water decimates a vandal! [-26]	-	-
+1796860193	got	Luciano	20	40003	dungeon.are	39838	a scroll of plain sight	scroll	20	102080	autoloot	corpse of a vandal
+1796860193	coin	Luciano	20	40003	dungeon.are	+2	loot	autoloot	corpse of a vandal	2793970
+1796860193	coin	Luciano	20	40003	dungeon.are	+38	loot	cast	corpse of a vandal	2794008
+1796860193	cmd	Luciano	20	40003	dungeon.are	fighting	97	8	fight	cast	'water burst'	Water jets out of a water jug and slams into a vandal! // Your burst of water wounds a vandal. [-20] // A vandal is DEAD!!	-	+
+1796860196	cmd	Luciano	20	40003	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 19 (3/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 5), 806 experience, 0 quest points.	-	+
+1796860196	cmd	Luciano	20	40004	dungeon.are	standing	97	0	-	east		A cellar of stolen crates //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1796860196	cmd	Luciano	20	40005	dungeon.are	standing	97	0	-	east		A barracks of filthy cots //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1796860197	cmd	Luciano	20	40005	dungeon.are	standing	97	6	-	cast	'water burst' foe	Water jets out of a water jug and slams into the warrior! // Your burst of water devastates the warrior! [-32]	-	-
+1796860200	cmd	Luciano	20	40005	dungeon.are	fighting	97	6	fight	cast	'water burst'	Water jets out of a water jug and slams into the warrior! // Your burst of water scratches the warrior. [-4]	-	-
+1796860203	cmd	Luciano	20	40005	dungeon.are	fighting	97	6	fight	cast	'water burst'	Water jets out of a water jug and slams into the warrior! // Your burst of water wounds the warrior. [-18]	-	-
