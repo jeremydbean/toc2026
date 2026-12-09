@@ -369321,3 +369321,9 @@ Wed Dec  9 12:26:42 2026 :: Connection guard: refused 1 connection from 35.206.1
 Wed Dec  9 12:27:26 2026 :: Connection guard: 178.62.54.111 closed without a word (strike 1 of 6 in 6 hours).
 Wed Dec  9 12:27:42 2026 :: Connection guard: refused 4 connections from 35.206.153.176 (since the last line; 5 refused in all, pause 1 in 30 days, 359 minutes left).
 Wed Dec  9 12:31:43 2026 :: Connection guard: last hour 1 closed without a word, 5 refused, 0 new characters refused, 1 newly paused; 4 addresses paused and 0 refused now, 18 active player addresses.
+Wed Dec  9 12:33:34 2026 :: Sock.sinaddr:  66.132.172.187 (tls)
+Wed Dec  9 12:33:48 2026 :: EOF encountered on read.
+Wed Dec  9 12:33:48 2026 :: Connection guard: 66.132.172.187 closed before a password prompt (strike 1 of 6 in 6 hours).
+Wed Dec  9 12:33:53 2026 :: Sock.sinaddr:  66.132.172.187 (tls)
+Wed Dec  9 12:33:54 2026 :: EOF encountered on read.
+Wed Dec  9 12:33:54 2026 :: Connection guard: 66.132.172.187 closed before a password prompt (strike 2 of 6 in 6 hours).
