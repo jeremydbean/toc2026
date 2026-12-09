@@ -39860,3 +39860,12 @@
 1796779235	cmd	Luciano	19	40003	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
 1796779285	laid	-	0	0	-	860	component	61	a mummy's wrapping	11034	ancala.are	scatter
 1796779408	laid	-	0	0	-	861	component	55	a unicorn horn	9697	newthalo.are	scatter
+1796779470	cmd	Luciano	19	40003	dungeon.are	sleeping	87	0	-	skills		Level  1: dagger             100%      recall             100%       // Level  2: wands              100%       // Level  3: shadowmeld         100%      scrolls            100%      	-	+
+1796779475	cmd	Luciano	19	40003	dungeon.are	sleeping	87	0	-	restore	self		-	-
+1796779477	cmd	Luciano	19	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796779478	cmd	Luciano	19	40004	dungeon.are	standing	100	0	-	north		A Healing Room //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.  This is a healing	-	+
+1796779479	cmd	Luciano	19	40005	dungeon.are	standing	100	0	-	north		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1796779480	laid	-	0	0	-	863	herb	34	an amaranth plant	13027	lakes.are	scatter
+1796779480	laid	-	0	0	-	864	component	67	a beholder's eye	5625	tarin.are	scatter
+1796779480	cmd	Luciano	19	40005	dungeon.are	standing	100	6	-	cast	'water burst' foe	Water jets out of an endless water jug and slams into a Draconian zombie! // Your burst of water wounds a Draconian zombie. [-18]	-	-
+1796779483	cmd	Luciano	19	40005	dungeon.are	fighting	100	6	fight	cast	'water burst'	Water jets out of an endless water jug and slams into a Draconian zombie! // Your burst of water scratches a Draconian zombie. [-2]	-	-
