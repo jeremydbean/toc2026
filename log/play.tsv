@@ -40236,3 +40236,15 @@
 1796781902	cmd	Alaric	57	7804	valley.are	standing	100	0	-	north		The Overlook //   You are above a large valley.  Below you, you see humanoid forms wandering // around the valley.  Rich green grass covers the valley, with some small trees	-	+
 1796781903	cmd	Alaric	57	7805	valley.are	standing	100	0	-	down		The Entrance to the Valley of the Elves //   You are at the entrance to the Valley of the Elves.  Elves stare at your // intrusion, but most are too busy to bother with you.  The valley spreads to	-	+
 1796781904	cmd	Alaric	57	7805	valley.are	standing	100	0	-	scan		an antelope                        -to the far North. // a cooshee                          -to the West.	-	-
+1796781906	cmd	Alaric	57	7810	valley.are	standing	100	0	-	north		The Valley of the Elves //   You are in the Valley of the Elves.  The valley continues in all directions. // The entrance to the valley is towards the south.	-	+
+1796781907	cmd	Alaric	57	7811	valley.are	standing	100	0	-	east		The Valley of the Elves //   You are in the Valley of the Elves.  The valley continues in all directions. // [Exits: north east south west]	-	+
+1796781907	laid	-	0	0	-	1004	herb	41	a sprig of mistletoe	5224	oldthalo.are	scatter
+1796781907	laid	-	0	0	-	1005	herb	49	a pomegranate	5221	oldthalo.are	scatter
+1796781907	laid	-	0	0	-	1006	component	61	a mummy's wrapping	2572	limbo.are	scatter
+1796781909	cmd	Alaric	57	7811	valley.are	standing	100	9	-	kill	el	Your punch <<< ERADICATES >>> a valley elf! [-178] // A valley elf is DEAD!! // You have almost finished your QUEST!	-	+
+1796781914	area	Alaric	57	2497	dresden.are	valley.are	dresden.are	17	recall
+1796781914	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1796781914	coin	Alaric	57	2497	dresden.are	+30825828	quests	aquest	-	31965438671
+1796781914	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3252->3252 offered=15 daily=4->4 coin=+30825828 kill=15412914 streak=6 level=57 target=-1
+1796781914	cmd	Alaric	57	2497	dresden.are	standing	100	23	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 7 in a row! A +50% bonus has been added!'	success:-	+
+1796781914	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	aquest	ga no	You safely collect 15 quest points.	-	-
