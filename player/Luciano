@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796781132
+LogO 1796860117
 Vers 4
 Prom ~
 Race elf~
@@ -12,7 +12,7 @@ Gui  0
 Psionic  0
 PsiGrant 0
 PsiSpec ~
-PsiKnown ~
+PsiKnown astral walk,clairvoyance,confuse,ego whip,enervate,mind leech,mindbar,mindblast,nightmare,project,psionic armor,psychic shield,pyrotechnics,shift,telekinesis,torment,transfusion,psychic scream,dominate mind,psionic storm~
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 23960
+Plyd 23968
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -33,7 +33,7 @@ SkillDamage 120 174 19
 MeleeRatio 982 174
 Scro 22
 Room 39800
-Dungeon 0 1796780372 0 0 2027
+Dungeon 25 1796861317 0 0 2027
 DRenown 263 263 0 20796 0 20794 4 0 0 20796 2971 8 2 25 8 8 1 0 1 6 0 2 150 150 -
 DMastery forge 1
 HMV  761 761 177 1128 208 208
@@ -96,8 +96,8 @@ AchCount dungeon-bounties 4
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796781132
-Rested 0 1
+LastOut  1796860117
+Rested 2412 0
 Daily 0 0 0 0 0
 SesLogin 1796779161
 SesDur   1971
@@ -417,8 +417,8 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'haste'  10  28   3   2    2097152          0
 AffD 'sanctuary'  22  28   0   0        128          0
+AffD 'haste'  10  28   3   2    2097152          0
 End
 
 #O
@@ -507,8 +507,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 8 -1 7 12 0 0
 Affect -1 8 -1 1 4 0 0
+Affect -1 8 -1 7 12 0 0
 ExDe arcane belt owl magic provenance~ an Arcane belt of the Owl, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618024000.
@@ -527,9 +527,9 @@ Cost 51040
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 161 -1 1 13 0 0
-AffD 'socket' 161 -1 -1 24 0 0
 AffD 'socket' 61 -1 4 12 0 0
+AffD 'socket' 161 -1 -1 24 0 0
+AffD 'socket' 161 -1 1 13 0 0
 ExDe sturdy cape common provenance~ a Sturdy cape, item level 10.
 Quality: common; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618723000.
@@ -585,10 +585,10 @@ Lev  13
 Cost 265408
 Cond 99
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 13 -1 -5 17 0 0
-Affect -1 13 -1 10 12 0 0
 Affect -1 13 -1 -2 24 0 0
+Affect -1 13 -1 10 12 0 0
+Affect -1 13 -1 -5 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe nightmail robe rare provenance~ Nightmail, a robe, item level 13.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Halls of the Long Winter (run 21), 2026-12-08; serial 1796688625000.
@@ -626,8 +626,8 @@ Cost 142912
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 14 -1 10 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe stout gauntlets magic provenance~ Stout gauntlets, item level 14.
 Quality: magic; made for a mage.
 Found by Luciano on floor 1 of Halls of the Long Winter (run 21), 2026-12-08; serial 1796689742000.
@@ -737,8 +737,8 @@ Cost 183744
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 18 -1 1 4 0 0
 Affect -1 18 -1 10 12 0 0
+Affect -1 18 -1 1 4 0 0
 ExDe superior coif devota magic provenance~ a Superior coif of Devota, item level 18.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699581000.
@@ -888,9 +888,9 @@ Lev  19
 Cost 387904
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 19 -1 5 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -1 0 0 0
 ExDe mirecharm pendant rare provenance~ Mirecharm, a pendant, item level 19.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Ossuary of the Drowned Kings (run 24), 2026-12-09; serial 1796779200000.
@@ -926,7 +926,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  19
@@ -951,9 +950,9 @@ Cost 1428
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 7 -1 6 13 0 0
-Affect -1 7 -1 5 12 0 0
 Affect -1 7 -1 1 4 0 0
+Affect -1 7 -1 5 12 0 0
+Affect -1 7 -1 6 13 0 0
 ExDe stout sash devota magic provenance~ a Stout sash of Devota, item level 7.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617949000.
@@ -972,9 +971,9 @@ Lev  13
 Cost 132704
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 13 -1 10 12 0 0
 Affect -1 13 -1 9 12 0 0
+Affect -1 13 -1 10 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe arcane robe elestair magic provenance~ an Arcane robe of Elestair, item level 13.
 Quality: magic; made for a mage.
 Found by Luciano on floor 1 of Halls of the Long Winter (run 21), 2026-12-08; serial 1796688658000.
@@ -1033,8 +1032,8 @@ Cost 102080
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 10 -1 -1 24 0 0
 Affect -1 10 -1 1 3 0 0
+Affect -1 10 -1 -1 24 0 0
 ExDe lucky gauntlets sage magic provenance~ Lucky gauntlets of the Sage, item level 10.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798001.
@@ -1054,8 +1053,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 8 -1 1 19 0 0
 Affect -1 8 -1 7 13 0 0
+Affect -1 8 -1 1 19 0 0
 ExDe grim gauntlets oak magic provenance~ Grim gauntlets of the Oak, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617960000.
@@ -1128,9 +1127,9 @@ Cost 714
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 160 -1 1 13 0 0
-AffD 'socket' 160 -1 -1 24 0 0
 AffD 'socket' 60 -1 4 12 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 160 -1 1 13 0 0
 ExDe fine jerkin common provenance~ a Fine jerkin, item level 7.
 Quality: common; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617836000.
