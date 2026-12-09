@@ -40327,3 +40327,26 @@
 1796860134	cmd	Luciano	19	40000	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
 1796860137	cmd	Luciano	19	40000	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
 1796860140	cmd	Luciano	19	40001	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1796860142	cmd	Luciano	19	40001	dungeon.are	standing	100	0	-	cast	'water burst' foe	You need a carried water container holding at least 20 units. // You dodge the Warrior's attack.	-	-
+1796860144	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796860147	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796860150	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796860153	cmd	Luciano	19	40001	dungeon.are	fighting	100	2	fight	vnum	water jug	No mobiles by that name. // [ 3093] an endless water jug // [ 9224] a water jug	-	-
+1796860153	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796860156	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796860158	got	Luciano	19	40001	dungeon.are	9224	a water jug	drink container	8	160000	load	-
+1796860158	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	load	obj 9224	You create a water jug.	-	-
+1796860159	got	Luciano	19	40001	dungeon.are	9224	a water jug	drink container	8	160000	load	-
+1796860159	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	load	obj 9224	You create a water jug.	-	-
+1796860159	got	Luciano	19	40001	dungeon.are	9224	a water jug	drink container	8	160000	load	-
+1796860159	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	load	obj 9224	You create a water jug.	-	-
+1796860159	got	Luciano	19	40001	dungeon.are	9224	a water jug	drink container	8	160000	load	-
+1796860159	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	load	obj 9224	You create a water jug.	-	-
+1796860159	got	Luciano	19	40001	dungeon.are	9224	a water jug	drink container	8	160000	load	-
+1796860159	cmd	Luciano	19	40001	dungeon.are	fighting	100	0	fight	load	obj 9224	You create a water jug.	-	-
+1796860160	cmd	Luciano	19	40001	dungeon.are	fighting	100	5	fight	cast	'water burst'	Water jets out of a water jug and slams into the Warrior! // Your burst of water injures the Warrior. [-15]	-	-
+1796860162	achieved	Luciano	20	40001	dungeon.are	level-20	5	460	cast
+1796860162	level	Luciano	20	40001	dungeon.are	19	20	M	0	44081	-1	cast
+1796860162	coin	Luciano	20	40001	dungeon.are	+2	loot	autoloot	corpse of the Warrior	2793896
+1796860162	coin	Luciano	20	40001	dungeon.are	+34	loot	cast	corpse of the Warrior	2793930
+1796860162	cmd	Luciano	20	40001	dungeon.are	fighting	100	28	fight	cast	'water burst'	Water jets out of a water jug and slams into the Warrior! // Your burst of water decimates the Warrior! [-28] // The Warrior is DEAD!!	-	+
