@@ -287,8 +287,12 @@ class WardSourceTests(unittest.TestCase):
 
     def test_set_skill_all_skips_what_no_class_can_learn(self) -> None:
         """It used to put both wards in a player's skill list."""
-        body = self.wiz.split("if ( fAll )", 1)[1].split("    else", 1)[0]
-        self.assertIn("skill_level[class_index] <= LEVEL_HERO", body)
+        sset = self.wiz.split("void do_sset(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("abilities_sset_mask(", sset)
+        abilities = (ROOT / "src" / "abilities.c").read_text(encoding="latin-1")
+        playable = abilities.split("static bool sset_playable_skill(", 1)[1].split("\n}\n", 1)[0]
+        self.assertIn("skill_level[cls] >= 1", playable)
+        self.assertIn("skill_level[cls] < LEVEL_IMMORTAL", playable)
 
 
 if __name__ == "__main__":

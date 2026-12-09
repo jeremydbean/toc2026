@@ -1790,3 +1790,129 @@ void full_kit_login( CHAR_DATA *ch, bool new_character )
     if ( changed )
         save_char_obj( ch );
 }
+
+/* Whether sn is a real player-usable skill or spell (skipping slot 0,
+   internal -1/rating-0 engine skills like socket/petrify/set bonus,
+   monster/affect-only >= LEVEL_IMMORTAL entries, and dead gsn_phase). */
+static bool sset_playable_skill( int sn )
+{
+    int cls;
+
+    if ( sn <= 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+        return false;
+    if ( gsn_phase > 0 && sn == gsn_phase )
+        return false;
+    for ( cls = 0; cls < MAX_CLASS; cls++ )
+        if ( skill_table[sn].skill_level[cls] >= 1
+        &&   skill_table[sn].skill_level[cls] < LEVEL_IMMORTAL
+        &&   skill_table[sn].rating[cls] > 0 )
+            return true;
+    return false;
+}
+
+/* Populate out[MAX_SKILL] for SET SKILL <name> all|class|regular|psionics.
+   Returns the number of skills marked true. */
+int abilities_sset_mask( CHAR_DATA *ch, int mode, bool *out )
+{
+    int sn, count = 0;
+
+    memset( out, 0, sizeof(bool) * MAX_SKILL );
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return 0;
+
+    if ( mode == SSET_MODE_ALL )
+    {
+        for ( sn = 0; sn < MAX_SKILL; sn++ )
+            if ( sset_playable_skill( sn ) )
+            {
+                out[sn] = true;
+                count++;
+            }
+        return count;
+    }
+
+    if ( mode == SSET_MODE_PSIONICS )
+    {
+        for ( sn = 0; sn < MAX_SKILL; sn++ )
+            if ( sset_playable_skill( sn ) && is_psionic_sn( sn ) )
+            {
+                out[sn] = true;
+                count++;
+            }
+        return count;
+    }
+
+    if ( mode == SSET_MODE_CLASS || mode == SSET_MODE_REGULAR )
+    {
+        static ABILITY_SOURCE src[MAX_SKILL];
+        static bool candidate[MAX_SKILL];
+        const char *given[4 + 5];
+        sh_int *const weapon_gsn[8] =
+        {
+            &gsn_sword, &gsn_dagger, &gsn_spear,  &gsn_mace,
+            &gsn_axe,   &gsn_flail,  &gsn_whip,   &gsn_polearm
+        };
+        int cls = ch->class;
+        int ngiven = 0, i, gn;
+
+        if ( cls < 0 || cls >= MAX_CLASS )
+            return 0;
+        memset( candidate, 0, sizeof(candidate) );
+        ability_sources_build( cls, ch->pcdata->guild, src );
+        for ( sn = 0; sn < MAX_SKILL; sn++ )
+            if ( src[sn].gm != ABILITY_NONE )
+                candidate[sn] = true;
+
+        given[ngiven++] = "rom basics";
+        given[ngiven++] = class_table[cls].base_group;
+        given[ngiven++] = class_table[cls].default_group;
+        if ( ( given[ngiven] = guild_group_name( ch->pcdata->guild ) ) != NULL )
+            ngiven++;
+        if ( ch->race >= 0 && ch->race < MAX_PC_RACE )
+            for ( i = 0; i < 5 && pc_race_table[ch->race].skills[i] != NULL; i++ )
+                given[ngiven++] = pc_race_table[ch->race].skills[i];
+        for ( i = 0; i < ngiven; i++ )
+        {
+            if ( given[i] == NULL )
+                continue;
+            if ( ( sn = skill_lookup( given[i] ) ) >= 0 )
+                candidate[sn] = true;
+            else if ( ( gn = group_lookup( given[i] ) ) >= 0 )
+                group_skills( gn, candidate );
+        }
+        for ( i = 0; i < 8; i++ )
+            if ( class_table[cls].weapon_prof[i] > 0 && *weapon_gsn[i] > 0 )
+                candidate[*weapon_gsn[i]] = true;
+        if ( gsn_recall > 0 )
+            candidate[gsn_recall] = true;
+        if ( gsn_heros_grip > 0 && is_warrior_warrior( ch ) )
+            candidate[gsn_heros_grip] = true;
+
+        for ( sn = 0; sn < MAX_SKILL; sn++ )
+        {
+            int lvl;
+
+            if ( !candidate[sn] || !sset_playable_skill( sn ) || is_psionic_sn( sn ) )
+                continue;
+            if ( ( gsn_shadowmeld > 0 && sn == gsn_shadowmeld )
+            ||   ( gsn_ascendance > 0 && sn == gsn_ascendance ) )
+                continue;
+            lvl = skill_table[sn].skill_level[cls];
+            if ( lvl < 1 || lvl >= LEVEL_IMMORTAL )
+                continue;
+            if ( mode == SSET_MODE_REGULAR )
+            {
+                if ( lvl >= LEVEL_HERO )
+                    continue;
+                if ( src[sn].gm != ABILITY_NONE
+                &&   guildmaster_table[src[sn].gm].vnum == MOB_VNUM_TRAINING_GURU )
+                    continue;
+            }
+            out[sn] = true;
+            count++;
+        }
+        return count;
+    }
+
+    return 0;
+}

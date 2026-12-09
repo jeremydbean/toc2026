@@ -5107,7 +5107,11 @@ See also: STRING, STAT, RSAVE, BUILDING
 66 'SET CHAR' 'SET SKILL'~
 Syntax: set char <player or mobile> <field> <value>
         set skill <character> <skill or spell> <percent>
-        set skill <character> all <percent>      (players only)
+        set skill <character> regular  [pct]   (mortal class/guild, def 100)
+        set skill <character> class    [pct]   (class/guild + hero, def 100)
+        set skill <character> psionics [pct]   (all psionic powers, def 100)
+        set skill <character> all      [pct]   (all playable skills, def 100)
+        set skill <character> reset            (clear all skills to 0)
 
 The fields of SET CHAR (also SET PLAYER, SET MOB with a name):
 
@@ -5127,7 +5131,9 @@ The fields of SET CHAR (also SET PLAYER, SET MOB with a name):
     never below what it already holds.
   - Carry capacity has no field: raise strength, dexterity or level.
 
-SET SKILL ALL skips abilities no class can learn.
+SET SKILL buckets keep existing skills (use RESET first to clear) and skip
+internal engine entries (socket, petrify, set bonus), monster-only skills
+and unwired phase.  PSIONICS also accepts PSI.
 
 See also: SET, PARDON, ADVANCE, PRESTORE
 ~

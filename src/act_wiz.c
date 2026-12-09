@@ -4589,20 +4589,42 @@ void do_sset( CHAR_DATA *ch, char *argument )
     char arg2 [MAX_INPUT_LENGTH];
     char arg3 [MAX_INPUT_LENGTH];
     CHAR_DATA *victim;
-    int value;
-    int sn;
-    bool fAll;
+    int value = 100;
+    int sn = 0;
+    int mode = -1;
+    bool fReset = false;
 
     argument = one_argument( argument, arg1 );
     argument = one_argument( argument, arg2 );
     argument = one_argument( argument, arg3 );
 
-    if ( arg1[0] == '\0' || arg2[0] == '\0' || arg3[0] == '\0' )
+    if ( arg1[0] == '\0' || arg2[0] == '\0' )
     {
-	send_to_char( "Syntax:\n\r",ch);
-	send_to_char( "  set skill <name> <spell or skill> <value>\n\r", ch);
-	send_to_char( "  set skill <name> all <value>\n\r",ch);
-	send_to_char("   (use the name of the skill, not the number)\n\r",ch);
+	send_to_char( "Syntax:\n\r", ch );
+	send_to_char( "  set skill <name> <spell or skill> <0-100>\n\r", ch );
+	send_to_char( "  set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)\n\r", ch );
+	send_to_char( "  set skill <name> class    [0-100]  (class/guild skills + hero skills, default 100)\n\r", ch );
+	send_to_char( "  set skill <name> psionics [0-100]  (all psionic powers, default 100)\n\r", ch );
+	send_to_char( "  set skill <name> all      [0-100]  (every playable skill/spell, default 100)\n\r", ch );
+	send_to_char( "  set skill <name> reset             (clear all skills to 0)\n\r", ch );
+	send_to_char( "  (use the name of the skill, not the number)\n\r", ch );
+	return;
+    }
+
+    if ( !str_cmp( arg2, "all" ) )
+	mode = SSET_MODE_ALL;
+    else if ( !str_cmp( arg2, "class" ) )
+	mode = SSET_MODE_CLASS;
+    else if ( !str_cmp( arg2, "regular" ) )
+	mode = SSET_MODE_REGULAR;
+    else if ( !str_cmp( arg2, "psionics" ) || !str_cmp( arg2, "psi" ) )
+	mode = SSET_MODE_PSIONICS;
+    else if ( !str_cmp( arg2, "reset" ) )
+	fReset = true;
+
+    if ( mode < 0 && !fReset && arg3[0] == '\0' )
+    {
+	send_to_char( "Syntax: set skill <name> <spell or skill> <0-100>\n\r", ch );
 	return;
     }
 
@@ -4624,67 +4646,82 @@ void do_sset( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    fAll = !str_cmp( arg2, "all" );
-    sn   = 0;
-    if ( !fAll && ( sn = skill_lookup( arg2 ) ) < 0 )
+    if ( fReset )
+    {
+	int cleared = 0;
+
+	if ( arg3[0] != '\0' && strcmp( arg3, "0" ) != 0 )
+	{
+	    send_to_char( "Syntax: set skill <name> reset\n\r", ch );
+	    return;
+	}
+	for ( sn = 0; sn < MAX_SKILL; sn++ )
+	    if ( victim->pcdata->learned[sn] != 0 )
+	    {
+		victim->pcdata->learned[sn] = 0;
+		cleared++;
+	    }
+	snprintf( buf, sizeof(buf), "All %s skills reset to 0 (%d cleared).\n\r",
+		  victim->name, cleared );
+	send_to_char( buf, ch );
+	return;
+    }
+
+    if ( mode < 0 && ( sn = skill_lookup( arg2 ) ) < 0 )
     {
 	send_to_char( "No such skill or spell.\n\r", ch );
 	return;
     }
 
     /*
-     * Snarf the value.
+     * Snarf the value (bulk modes default to 100 when omitted).
      */
-    if ( !is_number( arg3 ) )
+    if ( arg3[0] != '\0' )
     {
-	send_to_char( "Value must be numeric.\n\r", ch );
-	return;
-    }
-
-    if ( !parse_int( arg3, 0, 100, &value ) )
-    {
-	send_to_char( "Value range is 0 to 100.\n\r", ch );
-	return;
-    }
-
-    if ( fAll )
-    {
-	for ( sn = 0; sn < MAX_SKILL; sn++ )
+	if ( !is_number( arg3 ) )
 	{
-	  int class_index;
-	  bool reachable = false;
-
-	  if ( skill_table[sn].name == NULL )
-	    continue;
-
-	  /* Skip what no class can ever learn. A handful of entries in
-	     the table are monster abilities -- the dominion shield and
-	     the bloody aura -- and setting those on a player put two
-	     skills in their list that nothing in the game explains. */
-	  for ( class_index = 0; class_index < MAX_CLASS; class_index++ )
-	  {
-	    if ( skill_table[sn].skill_level[class_index] <= LEVEL_HERO )
-	    {
-	      reachable = true;
-	      break;
-	    }
-	  }
-
-	  if ( reachable )
-	    victim->pcdata->learned[sn] = clamp_sh_int( value );
+	    send_to_char( "Value must be numeric.\n\r", ch );
+	    return;
 	}
-        snprintf(buf, sizeof(buf),"All %s skills set to %d.\n\r",victim->name,value);
-        send_to_char(buf,ch);
+
+	if ( !parse_int( arg3, 0, 100, &value ) )
+	{
+	    send_to_char( "Value range is 0 to 100.\n\r", ch );
+	    return;
+	}
+    }
+
+    if ( mode >= 0 )
+    {
+	static bool mask[MAX_SKILL];
+	int count = abilities_sset_mask( victim, mode, mask );
+	const char *label = mode == SSET_MODE_CLASS    ? "class "
+			  : mode == SSET_MODE_REGULAR  ? "regular "
+			  : mode == SSET_MODE_PSIONICS ? "psionic " : "";
+
+	for ( sn = 0; sn < MAX_SKILL; sn++ )
+	    if ( mask[sn] )
+		victim->pcdata->learned[sn] = clamp_sh_int( value );
+
+	if ( mode == SSET_MODE_ALL )
+	    snprintf( buf, sizeof(buf), "All %s skills set to %d (%d skills).\n\r",
+		      victim->name, value, count );
+	else
+	    snprintf( buf, sizeof(buf), "%s %sskills set to %d (%d skills).\n\r",
+		      victim->name, label, value, count );
+	send_to_char( buf, ch );
     }
     else
     {
-   victim->pcdata->learned[sn] = clamp_sh_int( value );
-	if(ch != victim)
-	  snprintf(buf, sizeof(buf),"%s %s skill set to %d.\n\r",victim->name,skill_table[sn].name,value);
+	victim->pcdata->learned[sn] = clamp_sh_int( value );
+	if ( ch != victim )
+	    snprintf( buf, sizeof(buf), "%s %s skill set to %d.\n\r",
+		      victim->name, skill_table[sn].name, value );
 	else
-	  snprintf(buf, sizeof(buf),"Your %s skill is now %d.\n\r",skill_table[sn].name,value);
+	    snprintf( buf, sizeof(buf), "Your %s skill is now %d.\n\r",
+		      skill_table[sn].name, value );
 
-	send_to_char(buf,ch);
+	send_to_char( buf, ch );
     }
 
     return;

@@ -5,6 +5,12 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261208setskill 2026-12-08 staff
+SET SKILL now accepts regular, class, psionics (or psi), all, and reset
+buckets (percent defaults to 100 when omitted).  Bulk modes keep
+existing skills and skip internal engine entries (petrify, socket, set
+bonus), monster-only abilities, and unwired phase.
+
 @ 20261208walktohermie 2026-12-08
 WALKTO HERMIE walks you to Hermie, the free healer, wherever she is
 standing.  If she is not in the world just now, it says so.

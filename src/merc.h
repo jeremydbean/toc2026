@@ -4677,6 +4677,12 @@ bool    full_kit_skill  ( int sn );
 void    full_kit_forget ( CHAR_DATA *ch );
 int     full_kit_revoke ( CHAR_DATA *ch );
 void    full_kit_login  ( CHAR_DATA *ch, bool new_character );
+/* SET SKILL bulk modes (abilities.c, act_wiz.c do_sset). */
+#define SSET_MODE_ALL       0
+#define SSET_MODE_CLASS     1
+#define SSET_MODE_REGULAR   2
+#define SSET_MODE_PSIONICS  3
+int     abilities_sset_mask ( CHAR_DATA *ch, int mode, bool *out );
 void    duel_end        ( CHAR_DATA *ch );
 void    duel_check      ( CHAR_DATA *ch );
 bool    duel_pair       ( const CHAR_DATA *ch, const CHAR_DATA *victim );
