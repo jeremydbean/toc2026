@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796781039
+LogO 1796781093
 Vers 4
 Prom ~
 Race elf~
@@ -24,7 +24,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 23867
+Plyd 23921
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -36,11 +36,11 @@ Room 39800
 Dungeon 0 1796780372 0 0 2027
 DRenown 263 263 0 20796 0 20794 4 0 0 20796 2971 8 2 25 8 8 1 0 1 6 0 2 150 150 -
 DMastery forge 1
-HMV  761 761 171 1128 208 208
-NewGold 42
+HMV  761 761 177 1128 208 208
+NewGold 52
 NewPlat 2
-NewCopp 588
-NewSilv 49
+NewCopp 64
+NewSilv 24
 BankCP 0
 IntTime 1796703155
 IntTotal 0
@@ -96,7 +96,7 @@ AchCount dungeon-bounties 4
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796781039
+LastOut  1796781093
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796693358
@@ -157,7 +157,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 750 1054 208
-Cond 0 26 26
+Cond 0 25 25
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -417,8 +417,8 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'haste'  11  29   3   2    2097152          0
-AffD 'sanctuary'  22  29   0   0        128          0
+AffD 'haste'  10  28   3   2    2097152          0
+AffD 'sanctuary'  22  28   0   0        128          0
 End
 
 #O
@@ -854,24 +854,6 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn leggings junk~
-ShD  Battleworn leggings~
-Desc Battleworn leggings lie here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 19.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of The Drowned Temple (run 23), 2026-12-08; serial 1796701696000.
-~
 End
 
 #O
