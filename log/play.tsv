@@ -39817,3 +39817,20 @@
 1796779172	cmd	Luciano	19	40000	dungeon.are	standing	78	27	-	dungeon	start	Found for you: a dagger of the Owl. // Not an upgrade: -13% damage per round over a Dodongo tail-club. // Hollis Vane unlocks the grille.  "Ossuary of the Drowned Kings," he says.	-	+
 1796779175	cmd	Luciano	19	40000	dungeon.are	standing	78	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1796779177	cmd	Luciano	19	40001	dungeon.are	standing	78	0	-	east		A cramped burial cell //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1796779178	cmd	Luciano	19	40002	dungeon.are	standing	78	0	-	south		A trapped corridor //   Names were carved over the niches once; the damp has taken most of them. // Rusted iron rings are set into the walls at shoulder height.  Old	-	+
+1796779180	cmd	Luciano	19	40002	dungeon.are	standing	78	0	-	cast	'water burst' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796779180	cmd	Luciano	19	40002	dungeon.are	standing	78	0	-	kill	foe	Your pound misses The vampire. [-0] // Your pound wounds The vampire. [-18] // Your pound grazes The vampire. [-7]	-	-
+1796779183	cmd	Luciano	19	40002	dungeon.are	fighting	74	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779184	cmd	Luciano	19	40002	dungeon.are	fighting	74	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779187	cmd	Luciano	19	40002	dungeon.are	fighting	72	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779190	cmd	Luciano	19	40002	dungeon.are	fighting	70	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779193	cmd	Luciano	19	40002	dungeon.are	fighting	67	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779196	cmd	Luciano	19	40002	dungeon.are	fighting	63	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779199	cmd	Luciano	19	40002	dungeon.are	fighting	60	0	fight	cast	'water burst'	Your not skilled enough yet, best go practice some more.	-	-
+1796779200	got	Luciano	19	40002	dungeon.are	39834	Mirecharm, a pendant	armor	19	387904	autoloot	corpse of The vampire
+1796779200	coin	Luciano	19	40002	dungeon.are	+2	loot	autoloot	corpse of The vampire	2425204
+1796779200	coin	Luciano	19	40002	dungeon.are	+36	loot	(violence)	corpse of The vampire	2425240
+1796779201	cmd	Luciano	19	40002	dungeon.are	standing	57	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 19 (1/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 121 experience, 0 quest points.	-	+
+1796779202	cmd	Luciano	19	40003	dungeon.are	standing	57	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A choked tomb corridor	-	+
+1796779203	cmd	Luciano	19	40003	dungeon.are	standing	56	0	-	cast	'water burst' foe	Your not skilled enough yet, best go practice some more.	-	-
+1796779203	cmd	Luciano	19	40003	dungeon.are	standing	56	0	-	kill	foe	Your pound hits an animated skeleton. [-12] // Your pound mauls an animated skeleton. [-23] // Your pound hits an animated skeleton. [-12]	-	-
