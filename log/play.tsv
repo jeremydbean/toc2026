@@ -40144,3 +40144,15 @@
 1796781359	cmd	Alaric	57	13001	lakes.are	standing	100	0	-	scan		Riverwind                          -right below you. // Goldmoon                           -right below you.	-	-
 1796781362	cmd	Alaric	57	13002	lakes.are	standing	100	0	-	down		Small Grove //   Suddenly, soft music begins. Its source is slim, beautiful girl. Lyre in // hand, she sits gracefully as she plays; nearby, a large plainsman raises	-	+
 1796781365	cmd	Alaric	57	13002	lakes.are	standing	100	0	-	scan		hobgoblin flunky                   -to the South. // Fewmaster Toede                    -to the far South.	-	-
+1796781366	cmd	Alaric	57	13029	lakes.are	standing	100	0	-	south		Among the Vallenwoods //   You are walking among the peaceful vallenwoods. They sway in the // breeze in a dance of autumn.	-	+
+1796781367	cmd	Alaric	57	13030	lakes.are	standing	100	0	-	south		Solace East Woods //   The huge vallenwood trees tower above soft forest paths. Sunlight dapples // the floor of the woods, and sparrows and squirrels quarrel overhead. The	-	+
+1796781369	coin	Alaric	57	13030	lakes.are	+7400	loot	autogold	corpse of Fewmaster Toede	31841775271
+1796781369	coin	Alaric	57	13030	lakes.are	+88	loot	autogold	corpse of Fewmaster Toede	31841775359
+1796781369	coin	Alaric	57	13030	lakes.are	+360000	loot	autogold	corpse of Fewmaster Toede	31842135359
+1796781369	cmd	Alaric	57	13030	lakes.are	standing	100	9	-	kill	few	Your punch does UNSPEAKABLE things to Fewmaster Toede! [-271] // Fewmaster Toede is DEAD!! // You have almost finished your QUEST!	-	+
+1796781376	area	Alaric	57	2497	dresden.are	lakes.are	dresden.are	20	recall
+1796781376	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1796781376	coin	Alaric	57	2497	dresden.are	+92477484	quests	aquest	-	31934612843
+1796781376	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	rush qp=3186->3186 offered=66 daily=4->4 coin=+92477484 kill=15412914 streak=5 level=57 target=-1
+1796781376	cmd	Alaric	57	2497	dresden.are	standing	100	24	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Rush contract fulfilled - your double reward is well earned!'	success:-	+
+1796781376	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	aquest	ga no	You safely collect 66 quest points.	-	-
