@@ -39916,3 +39916,12 @@
 1796779557	cmd	Luciano	19	40010	dungeon.are	standing	99	0	-	sleep		You go to sleep.	-	-
 1796779584	laid	-	0	0	-	876	herb	38	a foxglove flower	5119	drow1.are	scatter
 1796779584	laid	-	0	0	-	877	herb	50	a head of cabbage	5130	drow1.are	scatter
+1796779717	cmd	Luciano	19	40010	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796779719	cmd	Luciano	19	40010	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796779720	cmd	Luciano	19	40011	dungeon.are	standing	100	0	-	east		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1796779721	cmd	Luciano	19	40012	dungeon.are	standing	100	0	-	north		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1796779722	cmd	Luciano	19	40012	dungeon.are	standing	100	0	-	cast	'water burst' foe	You need a carried water container holding at least 20 units. // You parry the red bat's attack.	-	-
+1796779725	cmd	Luciano	19	40012	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779725	laid	-	0	0	-	879	herb	51	a piece of kelp	3640	dkforest.are	scatter
+1796779728	cmd	Luciano	19	40012	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779730	cmd	Luciano	19	40012	dungeon.are	fighting	100	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
