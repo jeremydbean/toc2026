@@ -39994,3 +39994,62 @@
 1796780522	coin	Alaric	57	2497	dresden.are	+452100804	bank	interest	bank	31533509591
 1796780522	laid	-	0	0	-	904	herb	37	a sprig of catnip	10102	glitter.are	scatter
 1796780522	laid	-	0	0	-	905	herb	46	a juniper berry	10171	glitter.are	scatter
+1796780531	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1796780531	cmd	Alaric	57	2405	dresden.are	standing	100	0	-	west		Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1796780531	cmd	Alaric	57	2433	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1796780531	cmd	Alaric	57	2434	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796780532	cmd	Alaric	57	2435	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796780532	cmd	Alaric	57	2436	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796780532	cmd	Alaric	57	2437	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796780532	cmd	Alaric	57	2438	dresden.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1796780533	cmd	Alaric	57	2438	dresden.are	standing	100	0	-	open	west	Ok.	-	-
+1796780533	cmd	Alaric	57	2439	dresden.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1796780533	cmd	Alaric	57	3900	dresden.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1796780533	cmd	Alaric	57	3901	dresden.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1796780534	cmd	Alaric	57	3902	dresden.are	standing	100	0	-	north		Northwest corner of dusty trail. //   You are standing outside the northwestern corner of the city wall. // The trail leads east following the north wall and south towards the gate.	-	+
+1796780534	cmd	Alaric	57	3903	dresden.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1796780534	cmd	Alaric	57	3904	dresden.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1796780534	area	Alaric	57	300	plains.are	dresden.are	plains.are	30	north
+1796780534	cmd	Alaric	57	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1796780535	cmd	Alaric	57	316	plains.are	standing	100	0	-	west		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. Far to the north you can see the foothills and further on	-	+
+1796780535	cmd	Alaric	57	318	plains.are	standing	100	0	-	north		Grassy plains //   You walk in the beautiful grassy plains. The wind is strong and rough. // Far to the north you can see the foothills and further on mountain peaks	-	+
+1796780535	cmd	Alaric	57	319	plains.are	standing	100	0	-	north		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. To the north you can see the foothills and just behind	-	+
+1796780535	cmd	Alaric	57	330	plains.are	standing	100	0	-	north		In front of hut in foothills //   You are standing in the foothills. To the west, well hidden among the small // foothills and pines, you see a small hut. To the north you can see	-	+
+1796780536	cmd	Alaric	57	323	plains.are	standing	100	0	-	north		The steep foothills //   You walk in the steep foothills. It is rather hard to move here. // To the north you can see a grassy valley with wildflowers. To the west 	-	+
+1796780536	area	Alaric	57	24	connect.are	plains.are	connect.are	2	west
+1796780536	cmd	Alaric	57	24	connect.are	standing	100	0	-	west		Crossing the Foothills //   The hills grow steadily steeper as you trudge up the narrow trails.  To the // northwest, the trail degenerates into a narrow series of switchbacks, 	-	+
+1796780536	cmd	Alaric	57	25	connect.are	standing	100	0	-	northwest		The Switchbacks //   You continue climbing a rocky path.  You need to scramble over boulders and // jump crevices to make any progress.  The path twists so often you can never	-	+
+1796780536	area	Alaric	57	9201	canyon.are	connect.are	canyon.are	0	north
+1796780536	cmd	Alaric	57	9201	canyon.are	standing	100	0	-	north		A Mountain Path //   You are on a mountain path which ascends a steep mountainside.  The trail // curves around the mountain so that you cannot really see what lies ahead.	-	+
+1796780539	cmd	Alaric	57	9202	canyon.are	standing	100	0	-	up		A Mountain Path //   You are on a rocky mountain path leading up and around a steep mountainside. // You sense a glow from the area beyond the mountain, which you cannot see yet.	-	+
+1796780539	cmd	Alaric	57	9203	canyon.are	standing	100	0	-	up		Mountainside Tombs //   There are a few stone heaps here and there, the tombs of those who did not // last the arduous journey up the mountain.  Curiously you notice a few	-	+
+1796780540	cmd	Alaric	57	9204	canyon.are	standing	100	0	-	up		A Blind Curve on the Mountain Path. //   This looks like a normal mountain path, but it is NOT!  This section of the // path is habitated by a huge (and of course, man-eating) Cyclops.  The path	-	+
+1796780541	cmd	Alaric	57	9204	canyon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796780541	cmd	Alaric	57	9205	canyon.are	standing	100	0	-	up		Vista //   This is a stunning vista overlooking a canyon.  There is a sign here that says: // BEHOLD -- ELEMENTAL CANYON	-	+
+1796780542	cmd	Alaric	57	9205	canyon.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
+1796780542	cmd	Alaric	57	9206	canyon.are	standing	100	0	-	north		The Overlook //   You see various elemental servants wandering around the canyon.  The noise of // humming coming from the canyon gets louder.  The path makes a steep descent	-	+
+1796780543	cmd	Alaric	57	9207	canyon.are	standing	100	0	-	down		Entrance to Elemental Canyon //   You are awed by the sounds and sights of great powers at works here. // Elemental servants bustle back and forth doing the biddings of the elemental	-	+
+1796780545	spotted	Alaric	57	9261	canyon.are	886	herb	40	a clove	626	1	scatter	arrive
+1796780545	cmd	Alaric	57	9261	canyon.are	standing	100	0	-	south		Lair of the Cyclops //   As your eyes adjust to the dark, you notice the bones and refuse that lie // scattered around the cave.  Your eyes wander to the back of the large room	-	+
+1796780547	picked	Alaric	57	9261	canyon.are	886	herb	40	a clove	628	2	1	scatter	get
+1796780547	got	Alaric	57	9261	canyon.are	40	a clove	herb	0	0	get	the floor
+1796780547	cmd	Alaric	57	9261	canyon.are	standing	100	0	-	get	all	You get a clove.	-	-
+1796780548	cmd	Alaric	57	9207	canyon.are	standing	100	0	-	north		Entrance to Elemental Canyon //   You are awed by the sounds and sights of great powers at works here. // Elemental servants bustle back and forth doing the biddings of the elemental	-	+
+1796780549	cmd	Alaric	57	9209	canyon.are	standing	100	0	-	north		Elemental Gateway //   To the west a path dips and winds among some flowing firepits.  To the // northeast a path goes toward the river.  Beyond toward the northeast and	-	+
+1796780550	cmd	Alaric	57	9210	canyon.are	standing	100	0	-	east		The Floor of the Canyon //   Various elemental forms wander the floor of the canyon.  Some seem to be // going about their business, while others seem to have no business at	-	+
+1796780551	cmd	Alaric	57	9220	canyon.are	standing	100	0	-	east		Dark Cave //   You notice a path winding east among some huge boulders.  You feel a powerful // source of energy from that direction.	-	+
+1796780553	cmd	Alaric	57	9221	canyon.are	standing	100	0	-	east		Darker Caves //   You can barely see your way even with a light source.  The rocks of the cave // are even darker than the darkness.  You hear a powerful humming all around	-	+
+1796780554	cmd	Alaric	57	9221	canyon.are	standing	100	0	-	exits		Obvious exits: // East  - Darker Caves // South - Darker Caves	-	+
+1796780555	cmd	Alaric	57	9223	canyon.are	standing	100	0	-	south		Darker Caves //   You can barely see your way even with a light source.  The rocks of the cave // are even darker than the darkness.  You hear a powerful humming all around you.	-	+
+1796780556	cmd	Alaric	57	9221	canyon.are	standing	100	0	-	north		Darker Caves //   You can barely see your way even with a light source.  The rocks of the cave // are even darker than the darkness.  You hear a powerful humming all around	-	+
+1796780556	cmd	Alaric	57	9222	canyon.are	standing	100	0	-	east		Darker Caves //   You can barely see your way even with a light source.  The rocks of the cave // are even darker than the darkness.  You hear a powerful humming all around	-	+
+1796780558	got	Alaric	57	9222	canyon.are	25043	The Signet of Killuminati	trash	59	0	get	the floor
+1796780558	cmd	Alaric	57	9222	canyon.are	standing	100	0	-	get	all	You get The Signet of Killuminati.	-	-
+1796780559	area	Alaric	57	2497	dresden.are	canyon.are	dresden.are	23	recall
+1796780559	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1796780560	coin	Alaric	57	2497	dresden.are	+308258280	quests	aquest	-	31841767871
+1796780560	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	emergency qp=2948->2948 offered=238 daily=4->4 coin=+308258280 kill=15412914 streak=4 level=57 target=0
+1796780560	cmd	Alaric	57	2497	dresden.are	standing	100	53	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Signet of Killuminati to Questor Thews. // Questor Thews says 'Splendid - you've returned victorious!'	success:-	+
+1796780562	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	aquest	ga no	You safely collect 238 quest points.	-	-
+1796780564	state	Alaric	57	2497	dresden.are	lvl=57 hp=1544/1544 mana=2758/2875 mv=74/983 align=1000 exp=252749 coin=1249613118 bank=30592154753 qp=3186 prac=29 train=76 stash=93/350 remorts=3
+1796780564	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   318 hours | Sex:           Male | Guild:     Monk | // | Age:       32 years | Race:         Dwarf | Castle:    None |	-	+
