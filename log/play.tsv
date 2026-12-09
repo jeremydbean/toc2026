@@ -39869,3 +39869,14 @@
 1796779480	laid	-	0	0	-	864	component	67	a beholder's eye	5625	tarin.are	scatter
 1796779480	cmd	Luciano	19	40005	dungeon.are	standing	100	6	-	cast	'water burst' foe	Water jets out of an endless water jug and slams into a Draconian zombie! // Your burst of water wounds a Draconian zombie. [-18]	-	-
 1796779483	cmd	Luciano	19	40005	dungeon.are	fighting	100	6	fight	cast	'water burst'	Water jets out of an endless water jug and slams into a Draconian zombie! // Your burst of water scratches a Draconian zombie. [-2]	-	-
+1796779486	cmd	Luciano	19	40005	dungeon.are	fighting	100	18	fight	set	char self hp 750	You now have 750 Hit Points.	-	-
+1796779486	cmd	Luciano	19	40005	dungeon.are	fighting	32	5	fight	cast	'water burst'	Water jets out of an endless water jug and slams into a Draconian zombie! // Your burst of water decimates a Draconian zombie! [-27]	-	-
+1796779489	refused	Luciano	19	40005	dungeon.are	fighting	32	1	fight	(unknown)		Huh? Did you mean RESTORE or PRESTORE?	refusal:unknown-command	-
+1796779489	got	Luciano	19	40005	dungeon.are	39901	a flawed ruby	treasure	6	1224	autoloot	corpse of a Draconian zombie
+1796779489	coin	Luciano	19	40005	dungeon.are	+2	loot	autoloot	corpse of a Draconian zombie	2425280
+1796779489	coin	Luciano	19	40005	dungeon.are	+30	loot	cast	corpse of a Draconian zombie	2425310
+1796779489	cmd	Luciano	19	40005	dungeon.are	fighting	32	8	fight	cast	'water burst'	Water jets out of an endless water jug and slams into a Draconian zombie! // Your burst of water injures a Draconian zombie. [-14] // A Draconian zombie is DEAD!!	-	+
+1796779492	cmd	Luciano	19	40005	dungeon.are	standing	32	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 19 (3/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 342 experience, 0 quest points.	-	+
+1796779492	cmd	Luciano	19	40005	dungeon.are	standing	32	0	-	sleep		You go to sleep.	-	-
+1796779498	cmd	Luciano	19	40005	dungeon.are	sleeping	32	0	-	restore	self		-	-
+1796779498	cmd	Luciano	19	40005	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
