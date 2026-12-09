@@ -20,10 +20,10 @@ to `ssh toc@toc.local`, touch `/run/toc2026/update.request`, or start a
 | Public IP | `129.159.105.156` -- **reserved**, so it survives a stop/recreate |
 | Reach it | `ssh toc-oracle` from PowerShell or Git Bash on the owner's desktop (alias in `~/.ssh/config`, key `~/.ssh/toc-oracle`). Fallback, Git Bash only: `ssh -i /c/Users/JeremyBean/Downloads/oci_game_private_key ubuntu@129.159.105.156` -- PowerShell refuses that copy of the key as unprotected |
 | Game lives in | `/srv/toc/current` (state) and `/srv/toc/build` (git checkout) |
-| Public | `timesofchaos.com:9000` game (plain Telnet); `https://timesofchaos.com/` website -- dashboard and browser client -- through Caddy on 80 and 443 |
-| Dashboard | `toc-web` on `127.0.0.1:9001` behind Caddy, in proxy mode (see "The website" below) |
-| Firewall | OCI VCN security list **and** the instance's own iptables -- a port must be open in both (22, 80, 443, 9000) |
-| Admin token | `/etc/toc/web.env` on the host (mode 600) |
+| Public | `timesofchaos.com:9000` game (plain Telnet); `timesofchaos.com:9443` game over TLS (Mudlet Secure, via nginx stream -> `127.0.0.1:9002`); `https://timesofchaos.com/` website -- player portal, dashboard, and browser client -- through Caddy on 80 and 443 |
+| Dashboard | `toc-web` on `127.0.0.1:9001` behind Caddy, in proxy mode (see "The website" below); website accounts DB at `/var/lib/toc/accounts.db` (backed up every 6 h to `/var/backups/toc/accounts-YYYYMMDD.db`, never in `toc-state-sync`) |
+| Firewall | OCI VCN security list **and** the instance's own iptables -- a port must be open in both (22, 80, 443, 9000, 9443) |
+| Env files | `/etc/toc/web.env` (admin token, proxy mode, SMTP/URL) and `/etc/toc/game.env` (`TOC_TLS_BACKEND_PORT=9002`, `TOC_MSSP_TLS_PORT=9443`), both root 0600 |
 
 ## Is it up?
 
@@ -160,6 +160,34 @@ and the 80/443 rules stay; nothing listens behind them.
 dashboard from the proxy. A certificate problem is almost always DNS or the
 security list.
 
+## TLS player port: nginx stream on 9443
+
+`timesofchaos.com:9443` serves Telnet-over-TLS for Mudlet's **Secure** box
+(live since 2026-12-07; full design in `.github/SECURITY.md`). Plain Telnet on
+`9000` is unchanged.
+
+- **Proxy path:** `nginx` with `libnginx-mod-stream` listens on `9443 ssl`
+  (`/etc/nginx/toc-stream.d/toc-tls.conf`, installed from
+  `deploy/windows-vm/toc-tls.conf`) and forwards PROXY protocol v1 from
+  `127.0.0.2` to the game's loopback-only backend `127.0.0.1:9002`. Ubuntu's
+  default nginx HTTP site is disabled so Caddy keeps ports `80` and `443`.
+- **Game env:** `/etc/toc/game.env` (root 0600, loaded via `EnvironmentFile=-`
+  in `toc-game.service`) sets `TOC_TLS_BACKEND_PORT=9002` and
+  `TOC_MSSP_TLS_PORT=9443` (MSSP advertises `TLS 9443`).
+- **Certificate sync & checks:** `toc-tls-cert-sync.timer` (daily) copies
+  Caddy's Let's Encrypt cert/key into `/etc/nginx/toc-tls/` whenever the
+  fingerprint changes, validates the pair and `nginx -t`, reloads nginx, and
+  rolls back to `previous` on error. `toc-tls-check.timer` (daily) runs an
+  end-to-end TLS + MSSP `PLAYERS` probe.
+- **Setup / rollback on a fresh host:**
+  `sudo sh /srv/toc/build/deploy/windows-vm/toc-tls-setup` (and `--rollback`
+  to remove the nginx stream config). Note that installing `nginx` while Caddy
+  holds port 80 requires a temporary `/usr/sbin/policy-rc.d` returning `101`
+  during `apt-get install` so dpkg does not fail trying to bind port 80.
+- **Checks:** `systemctl status nginx toc-tls-cert-sync.timer toc-tls-check.timer`,
+  `sudo /usr/local/sbin/toc-tls-check`, and from outside:
+  `openssl s_client -connect timesofchaos.com:9443 -servername timesofchaos.com -verify_hostname timesofchaos.com -verify_return_error`.
+
 ## Deploying a code change
 
 ```bash
@@ -216,7 +244,8 @@ names it. (A fixed `/tmp/toc-deploy-*.log` left by a test run as another
 user once blocked a root deploy, 2026-11-29.)
 
 **Usually you do not need to run it.** `toc-auto-deploy.timer` checks
-`main` every ten minutes and deploys new code once CI's `deploy-gate`
+`main` every ten minutes (waiting up to `TOC_AUTO_DEPLOY_LOCK_WAIT`, default
+30 s, if `toc-state-sync` holds `/run/toc-deploy.lock`) and deploys new code once CI's `deploy-gate`
 job has passed for it on a push to `main` (CI takes about fifteen
 minutes), pinned to that commit and rolling the code -- never player
 state -- back if the game does not come back healthy; `[deploy now]` on a line of its own in the message of the commit

@@ -647,8 +647,12 @@ then by quality, in kills' worth of coin at the piece's level: junk or common
 one a grade finer, and 8. A stone's grade is what a drop at the piece's level
 would be; its type is a set stone's, else mostly your class's. Epic and legendary
 pieces (bound ones too: it is the only way to be rid of one outgrown) need
-SALVAGE <item> CONFIRM and go for good. SALVAGE ALL <junk|common|magic|rare>
-takes that quality and lower, never epic or better, never anything worn.
+SALVAGE <item> CONFIRM and go for good. SALVAGE <junk|common|magic|rare> or
+SALVAGE ALL.<quality> breaks down every carried (unworn) piece of that exact
+quality; SALVAGE ALL <junk|common|magic|rare> or SALVAGE <quality> ALL takes
+that quality and lower, never epic or better, never anything worn. Mirabel
+also offers IDENTIFY <item> for 3 kills' worth of coin at the item's level to
+awaken a hidden affix on rare, epic or legendary dungeon gear.
 
 ADD SOCKET <item> cuts one more in a magic, rare, epic or legendary piece
 (never junk or common) for 60 kills' worth of coin at its level, up to the
@@ -661,12 +665,15 @@ refused.
 DUNGEON START HARD opens to each character after their own first Normal
 clear (every member, at START and at JOIN). A Hard run has five floors and a
 140-minute limit. Its creatures are three levels above the floor's level with
-1.4 times the hit points (on top of party and gear scaling); the floor's
-level, and so your loot, gems and level band, stay your party's. It pays a
-little more experience (about 4.9 levels below 50; about 8,700 experience a
-full run for heroes), 1.15 times the hero quest points, and its boss's roll
-is 7% epic and 6% legendary (Normal 5% and 4%). Your best Normal clear time
-shows in DUNGEON STATUS; Hard clears do not change it.
+1.4 times the hit points in a group (1.1 times when running Hard alone, on top
+of party and gear scaling, with high-level creature hit points tapered from
+level 30); the floor's level, and so your loot, gems and level band, stay your
+party's. It pays more experience than Normal (about 5.75 levels below 50 with a
+6.25-level cap; about 13,300 experience a full run for heroes, and up to 1.3x
+more across Nightmare tiers), 1.15 times the hero quest points, and its boss's
+roll is 7% epic and 6% legendary (Normal 5% and 4%). Your best Normal clear
+time shows in DUNGEON STATUS; Hard clears do not change it. DUNGEON ENTER is a
+synonym for DUNGEON START.
 
 ## Nightmare tiers: how to unlock them, how hard they are, and the timer
 
@@ -1061,6 +1068,33 @@ bounty, drawn for you from the date. Each pays the moment it is done:
 Achievements: Bounty Hunter (a first bounty, 10 points), The Warden's Regular
 (50 bounties, 40), Second Fire (a first REFORGE, 10) and Big Spender Below
 (1,000 Dungeon Marks spent, 25).
+
+## Hidden affixes, IDENTIFY cards and (Upgrade)
+
+Rare, epic and legendary dungeon pieces now roll one extra hidden affix suited
+to the class the piece was made for. While hidden it adds nothing to your stats
+or COMPARE (which shows "(+1 hidden)"). Reveal it with `cast identify <item>`
+(works on carried, worn or floor items), a dungeon scroll of identify, or
+Mirabel Ashgrove's `IDENTIFY <item>` command for 3 kills' worth of coin. LORE
+tells you something lies hidden without revealing it.
+
+`cast identify` now displays a COMPARE-style tooltip card with summed stats and
+an upgrade verdict, and characters who know `identify` automatically see
+`(Upgrade)` beside gear upgrades in LOOK, INVENTORY and EXAMINE.
+
+## Website portal, secure TLS port, WHERE CORPSE and WALKTO HERMIE
+
+- **timesofchaos.com:** players can create a website account, link characters,
+  view Armory sheets, play from the browser without retyping a password, post
+  on the community board, file Help & Bugs tickets, create new level-1
+  characters with the Create Character wizard, design a PROMPT with the Prompt
+  Builder, and reset an offline linked character's game password.
+- **Secure Mudlet port:** connect on `timesofchaos.com` port `9443` with
+  Mudlet's **Secure** (TLS) box checked; plain Telnet stays on port `9000`.
+- **WHERE CORPSE** locates your player corpses anywhere in the world, naming
+  the dungeon and floor if you died inside a run.
+- **WALKTO HERMIE** walks you straight to Hermie the spellup healer wherever
+  she currently stands.
 
 ## Numbers staff can retune
 

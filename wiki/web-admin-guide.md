@@ -59,44 +59,35 @@ for the same canonical server. It no longer starts a separate prototype.
 
 ## Authenticate
 
-World data, status, maps, gear results, and the browser game bridge are
-readable without an admin token. These capabilities require
-`WEB_ADMIN_TOKEN`:
+World data, status, maps, gear results, creation tables, and the browser game
+bridge are readable without signing in. Protected staff views and actions use
+two paths:
 
-- player save names and parsed player profiles
-- server logs and live log streaming
-- Server Info and WizInfo activity history and live streaming
-- operational status, command-queue depth, backup freshness, and recent saves
-- opt-in read-only host resources, systemd state, boot history, repository
-  state, and bounded operational journals
-- backup archive listing and backup requests
-- the live host's Server maintenance actions (where installed)
-- dashboard area-data refreshes
-- WizInfo broadcasts
-- immortal commands
-- game shutdown
+1. **Website account linked to a level 60+ immortal (browser sessions).**
+   The dashboard no longer has an admin token box (since Dec 6, 2026). Sign in
+   with a website account whose email is confirmed and that holds a current
+   (non-stale) link to a level 60+ character. Your staff rank follows that
+   character's game trust (`get_trust`: 60–70 immortal, 71 trusted above
+   implementors, 72 creator) for the whole sign-in, and `STAFF_PERMISSIONS` in
+   `webadmin/server.py` gates each page and action to the matching `src/interp.c`
+   command level (e.g., dashboard/commands/WIZINFO/events/moderation at 60,
+   logins at 63, announce at 64, players and backups at 69, raw server logs,
+   host status, shutdown and website accounts at 72). Mutating requests from
+   a website session must be same-origin. See
+   [Website Accounts](website-accounts.md) for the full design.
+2. **`WEB_ADMIN_TOKEN` (scripts and local loopback).**
+   Scripts and automation can still send `X-Admin-Token: <WEB_ADMIN_TOKEN>`
+   (acting at creator rank, with commands logged as `WebAdmin`). A generated
+   loopback-only local install automatically exchanges the token for an
+   HttpOnly browser session unless `WEB_ADMIN_LOCAL_UNLOCK=0` is set. On the
+   live host, `WEB_ADMIN_LOCAL_UNLOCK=0` is intentional and `/etc/toc/web.env`
+   holds the token (mode 0600; read only with `sudo`, never print anywhere
+   shared).
 
-The generated loopback-only installation automatically exchanges that secret
-for an HttpOnly local browser session, so the dashboard opens authenticated on
-`localhost` or `127.0.0.1`. Remote hosts still require manual token entry. Set
-`WEB_ADMIN_LOCAL_UNLOCK=0` when local operators should also enter the token.
-
-For manual access, select **Admin locked** in the lower-left corner, enter the
-token, and select **Unlock**. The token is kept in session storage by default
-and disappears when that browser session ends. **Remember on this browser**
-stores it in local storage until it is replaced or browser storage is cleared.
-
-On the live host, `WEB_ADMIN_LOCAL_UNLOCK=0` and manual entry is intentional.
-The token lives in `/etc/toc/web.env` and survives deploys; read it there with
-`sudo` and never print it anywhere shared. Selecting **Lock**, clearing site
-storage or rotating the token requires authentication again.
-
-An unset server-side token disables protected routes with HTTP `503`. An
-incorrect token returns HTTP `403`.
-
-Treat the token as an immortal credential. Keep the listener on `127.0.0.1`, a
-private management network, or behind a VPN/reverse proxy with TLS and access
-control. Do not publish port `9001` directly to the internet.
+An unset server-side token disables token-based routes with HTTP `503`. An
+incorrect token returns HTTP `403`. Treat the token as an immortal credential:
+keep port `9001` bound to `127.0.0.1` behind TLS and never publish it directly
+to the internet.
 
 ## Interface Sections
 
@@ -226,7 +217,8 @@ the tab is hidden.
 Fixed allowlists expose only the ToC systemd units and timers named in
 `TOC_HOST_SERVICE_UNITS`, `TOC_HOST_TIMER_UNITS` and `TOC_HOST_JOURNAL_UNITS`
 (by default the `toc-*` units in `deploy/windows-vm/`: the game, dashboard,
-state sync and its check, game recovery, and the auto-deployer). Recent boot ranges make clean
+state sync and its check, game recovery, auto-deployer, and the TLS cert sync
+and health check). Recent boot ranges make clean
 shutdowns and unexpected reboot windows visible. The journal pane is bounded,
 filterable in the browser by the sources it holds, and limited to those
 operational units and `systemd-shutdown` records.
@@ -237,6 +229,22 @@ files, tokens, SSH material, player files, or general root logs. On systemd
 hosts, the dashboard service needs read-only journal membership
 (`SupplementaryGroups=systemd-journal`); without it the journal panes say the
 history is unavailable.
+
+### Player Portal, Logins, And Dungeons
+
+- **Player portal** (public browse + signed-in player features): website
+  accounts, character linking, Armory sheets, password-free Play (`WEBLOGIN`),
+  the **Create Character wizard** (`/#create`), **Prompt Builder** (`/#prompt`),
+  **Reset Game Password**, Community Board, and Help & Bugs tickets. All
+  character mutations go through the live game via `area/webadmin.queue`
+  (`web_create`, `web_options`, `web_prompt`, `web_password`). See
+  [Website Accounts](website-accounts.md).
+- **Logins** (staff rank 63+): pairs start/end rows from `log/logins.tsv` into
+  sessions. Superseded open rows for the same character close as `reconnected`
+  or `no logout`, and any excess open rows beyond the game's live MSSP
+  `CON_PLAYING` count close as `no logout`, preventing stale `"still connected"`
+  rows after MOTD drops or crashes.
+- **Dungeons**: shows active dungeon runs, completion records, and live tuning.
 
 ### Operations
 

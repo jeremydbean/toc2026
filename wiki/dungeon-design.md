@@ -275,7 +275,8 @@ Before Dec 3, 2026 the weights were 0.2 / 6 / 10 (ordinary ~41 XP below 50, ~28 
   - Gem grade: the grade a drop at the item's level would roll (never exalted or Devotan, which stay combine-only). Type: the type of a gem already socketed, or else drawn from the **salvager's** class table ("Aimed at the receiver's class", below), with the same 30% chance of any type; a bound epic or legendary's gems come from the salvager's table only.
   - Asks to confirm for epic and legendary (`SALVAGE <item> CONFIRM`), and logs every salvage in the dungeon summary log.
 - **Junk, common and magic items** salvage for coin only (owner ruling, 2026-12-01: "let the salvage just do the coin for you"): the same coin a shop would pay (their cost, section 4), so no trip to a shop is needed. Shops still buy them too.
-- `SALVAGE ALL <junk|common|magic|rare>` salvages every carried (not worn) item of that quality and lower in one go, with a total ("12 items: 340 gold and 2 flawed gems"). Never epic or legendary in bulk; those are one at a time with CONFIRM. Items with gems socketed give the gems back first.
+- `SALVAGE <junk|common|magic|rare>` and `SALVAGE ALL.<quality>` salvage every carried (not worn) piece of that exact quality in one go (owner fix, 2026-12-08); `SALVAGE ALL <junk|common|magic|rare>` and `SALVAGE <quality> ALL` salvage that quality and lower, with a total ("12 items: 340 gold and 2 flawed gems"). Never epic or legendary in bulk; those are one at a time with CONFIRM. Items with gems socketed give the gems back first.
+- `IDENTIFY <item>` (2026-12-07): reveals a hidden affix on a rare, epic or legendary dungeon piece for 3 kills' worth of coin at the item's level (`dloot_identify_fee`).
 - `ADD SOCKET <item>`: 60 kills (the black market's standard markup, blackmarket.c:280). Up to the quality's maximum, never on junk or common.
 - `LIST` / `BUY`: chipped and flawed gems of every type.
 - Tuning: `salvage  junk 0 1  common 0 1  magic 0 2  rare 1 3  epic 2 5  legendary 3 8  legendary_up 1` in tuning.dat (gems, kills' worth of coin).
@@ -840,8 +841,14 @@ a real purpose alongside `COMPARE`.
      coin at the piece's level (`dloot_identify_fee`).
 - **LORE (`do_lore` in `src/magic2.c`):** never reveals the hidden affix,
   instead printing `"You sense something more lies hidden in it."`
-- **Display & GMCP:** `LOOK` / `dloot_card` prints `"A hidden power waits to
-  be identified."` while hidden; `COMPARE` and pickup upgrade lines rate the
-  piece without the hidden affix and append `(+1 hidden)`; `Char.Items`
-  (`src/dungeon_gmcp.c`) adds `"hidden":true/false` in `"dungeon"`; Mudlet
-  package `1.5.26` (`tocMudlet.itemNote`) appends `"hidden"` in the Items pane.
+- **Display, tooltip card & GMCP:** `LOOK` / `dloot_card` prints `"A hidden
+  power waits to be identified."` while hidden; `COMPARE` and pickup upgrade
+  lines rate the piece without the hidden affix and append `(+1 hidden)`.
+  From Dec 8, 2026 (`98ce2deb0`), `cast identify` works on carried, worn, and
+  floor items, prints a COMPARE-style tooltip card (`identify_card` in
+  `src/dungeon_compare.c`) with summed stats and a live `COMPARE` verdict
+  (`dq_verdict`), and characters who know `identify` see `(Upgrade)` beside
+  gear upgrades in `LOOK`, `INVENTORY`, and `EXAMINE` (`identify_upgrade`).
+  `Char.Items` (`src/dungeon_gmcp.c`) adds `"hidden":true/false` in
+  `"dungeon"`; Mudlet package `1.5.26` (`tocMudlet.itemNote`) appends
+  `"hidden"` in the Items pane.

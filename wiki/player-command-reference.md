@@ -45,6 +45,7 @@ Many character and object lookups support a numbered keyword such as
 | `walkto <place>` | Walk to an area, a guild hall, a guildmaster or trainer, the guild clerk, or the Temple from wherever you stand, a room every half second; any other command stops you |
 | `walkto`, `walkto guilds`, `walkto trainers`, `walkto areas` | List the places `walkto` knows |
 | `walkto quest` | Walk to the area your quest is in |
+| `walkto hermie` | Walk to Hermie, the free spellup healer, wherever she stands |
 | `walkto stop` | Stop walking |
 | `enter <portal>` | Step into a portal in the room (`enter portal`); some charge or need an item |
 | `climb`, `crawl`, `jump` | Use area-defined movement features |
@@ -55,7 +56,7 @@ Many character and object lookups support a numbered keyword such as
 | `recall set` | Make this room your recall point (once per 30 minutes) |
 | `recall default` | Send your recall point back to the Temple |
 | `recall where` | Show your recall point and when you may move it |
-| `where`, `areas`, `scan` | Orient within the world |
+| `where`, `where corpse`, `areas`, `scan` | Orient within the world; `where corpse` locates your corpses (including inside random dungeons) |
 | `astral walk`, `project`, `shift`, `telekinesis`, `tk` | Specialized psionic travel, scouting, and retrieval when learned |
 
 Contextual movement may also be attached to `push`, `pull`, `move`, `turn`,
@@ -80,7 +81,8 @@ Contextual movement may also be attached to `push`, `pull`, `move`, `turn`,
 | `consider <target>` | Size up a fight before starting it; counts your skills and spells once it has seen three of your solo kills |
 | `danger` | Danger Sense: the other players in your area, roughly how far, and how many are stealthed |
 | `compare <item> [item]`, `compare upgrades [slot]`, `compare profile` | Which gear makes you hit harder; the best gear you can get today |
-| `lore <object>` | Inspect an item with lore knowledge |
+| `cast identify <object>` | Identify a carried, worn, or floor item with a tooltip card and `compare` verdict, awakening any hidden dungeon affix; knowing `identify` also tags upgrades `(Upgrade)` |
+| `lore <object>` | Inspect an item with lore knowledge (senses a hidden dungeon power without awakening it) |
 | `count` | Show population/count information supported by the game |
 | `time`, `weather` | World time and environmental state |
 | `holidays`, `holidays <year>`, `holidays on <yyyy-mm-dd>` | The holiday on now and this year's dates; another year's; what one day is |
@@ -126,6 +128,8 @@ does not consume the Arrow.
 | `repair <item>`, `repair all`, `repair quote <item>\|all` | Repair a worn or carried item at a smith, or everything you can afford, cheapest first; `quote` shows the price anywhere, free |
 | `heal` | List or buy healer services |
 | `buff [spell\|group]` | Ask Hermie, the free healer, for her spells, when she is about |
+| `dungeon [start\|enter\|join\|leave\|return\|shrine\|status]` | Random dungeon runs from Hollis Vane's hall (`dungeon enter` is `dungeon start`) |
+| `socket`, `unsocket`, `combine`, `gems`, `salvage`, `reforge`, `add socket`, `identify` | Mirabel Ashgrove's dungeon jeweler services (`salvage <junk\|common\|magic\|rare>` / `all.<quality>` for exact quality; `all <quality>` / `<quality> all` for that quality and lower; `identify` wakes hidden affixes) |
 | `donate` | Send an eligible object to donation handling |
 | `balance`, `deposit`, `withdraw` | Use a bank |
 | `exchange`, `convert` | Convert supported currency or resources |

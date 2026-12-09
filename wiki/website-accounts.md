@@ -53,8 +53,9 @@ hours and keeps 14.
   account's staff rank is the highest game rank among its current links,
   worked out the way the game does (`get_trust`): the creator 72, an
   immortal (level 60+) its trust capped at 71, else its level; 0 for
-  mortals. It counts only while the email is confirmed, the account is not
-  blocked and the sign-in is under 12 hours old. There is no flag to tick
+  mortals. It counts for the whole sign-in while the email is confirmed and
+  the account is not blocked (the earlier 12-hour lapse was removed on Dec 7,
+  2026). There is no flag to tick
   (the old `is_admin` PATCH answers 400); the `is_admin` column is only a
   cached copy for board badges and News. The Users list shows each
   account's rank. Mutating staff calls from a website session must be

@@ -33,11 +33,18 @@ Mudlet, TinTin++, MUSHclient, and CMUD. Configure:
 
 | Setting | Value |
 |---|---|
-| Host | The address supplied by the ToC host; `localhost` for your own server |
-| Port | `9000` unless the host changed it |
-| Protocol | Telnet/MUD |
+| Host | `timesofchaos.com` (or `localhost` for your own server) |
+| Port | `9000` (plain Telnet) or `9443` (TLS; tick **Secure** in Mudlet) |
+| Protocol | Telnet/MUD (or Telnet over TLS on `9443`) |
 | Character set | Latin-1 or automatic |
 | Local echo | Off unless the client requires it |
+
+You can also play in the browser at `https://timesofchaos.com/client`, or make
+a website account at `https://timesofchaos.com/` to create new characters in
+the guided **Create Character** wizard, link existing characters, browse the
+**Armory**, build a custom **Prompt**, reset an offline linked character's
+game password, and launch the browser client without retyping your character
+password. See [Website Accounts](website-accounts.md).
 
 Raw `telnet <host> 9000` is useful for a connectivity check, but many current
 Windows installations do not enable the Telnet client by default.
@@ -650,7 +657,13 @@ round for fighters, mana to cast with for casters -- and uses toughness to
 settle close calls. It works from your own level, skills, stats and what you
 already wear, and says plainly when you cannot use something yet.
 `compare upgrades` searches every piece of gear a mob in the world carries or
-sells. See [Gear Comparison](gear-comparison.md) for the complete model.
+sells. Rare, epic, and legendary pieces from the random dungeons carry a hidden
+affix (tagged `(+1 hidden)` in `compare`) that stays dormant until awakened by
+`cast identify` (which works on carried, worn, and floor items and prints a
+tooltip card with a `compare` verdict), a dungeon identify scroll, or Mirabel
+Ashgrove's `identify` service. Characters who know `identify` also see
+`(Upgrade)` next to gear upgrades in `look`, `inventory`, and `examine`. See
+[Gear Comparison](gear-comparison.md) for the complete model.
 
 ### What Gear Gives
 

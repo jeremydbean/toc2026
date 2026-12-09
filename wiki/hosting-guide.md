@@ -571,25 +571,25 @@ communication, not a network message bus.
 
 ### Authentication
 
-Protected HTTP routes require:
+Browser staff sessions authenticate by signing into a website account linked
+to a level 60+ immortal (the dashboard no longer has a token box; see
+[Website Accounts](website-accounts.md)). Scripts and automation continue to
+authenticate against protected HTTP routes with:
 
 ```text
 X-Admin-Token: <WEB_ADMIN_TOKEN>
 ```
 
-If no token is configured, protected HTTP routes return `503`. A wrong token
-returns `403`. The protected log and server-activity WebSockets accept a
-connection and require this JSON authentication message within five seconds:
+If no token is configured, token-authenticated HTTP routes return `503`. A
+wrong token returns `403`. The protected log and server-activity WebSockets
+accept a connection and authenticate either via the signed-in staff session
+cookie or this JSON message within five seconds:
 
 ```json
 {"type":"auth","token":"<WEB_ADMIN_TOKEN>"}
 ```
 
 The token is never placed in the WebSocket URL or reverse-proxy access log.
-
-A dashboard not bound to loopback requires manual token entry. **Remember on
-this browser** stores it in that browser profile; it is not a server-side
-token rotation.
 
 Example:
 
@@ -823,7 +823,9 @@ sudo ufw allow 9000/tcp
 sudo ufw enable
 ```
 
-Do not add a public 9001 rule merely to expose administration. If remote users
+Do not add a public 9001 rule merely to expose administration. If you also run
+the TLS player port (nginx stream -> loopback `TOC_TLS_BACKEND_PORT`, see
+[SECURITY.md](../.github/SECURITY.md)), allow `9443/tcp` as well. If remote users
 need the browser client, publish it through an HTTPS reverse proxy that forwards
 WebSocket upgrades and applies suitable access controls (`sudo ufw allow 80/tcp`
 and `443/tcp` for it; see "Behind A Reverse Proxy"). If a specific

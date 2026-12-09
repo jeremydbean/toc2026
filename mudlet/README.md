@@ -296,6 +296,11 @@ draws a dungeon piece in its quality's colour -- junk grey, common white, magic
 blue, rare yellow, epic purple, legendary orange -- with its gems, `bound` and
 power after it. Format: `wiki/game-client-guide.md`, "Random Dungeon Floors".
 
+Package 1.5.26 (2026-12-07). Rare, epic and legendary dungeon pieces carry a
+hidden affix until identified: `Char.Items` adds `"hidden": true/false` inside
+`"dungeon"`, and the Items pane (`tocMudlet.itemNote`) appends `hidden` while
+the affix is unrevealed.
+
 ### Random dungeon floors
 
 Package 1.5.21 (2026-12-02). A random dungeon's floor is drawn as it is

@@ -107,6 +107,24 @@ It weighs gear with fixed weights per class and level, where `compare
 upgrades` knows the character -- skills, stats and current kit -- so the
 two agree on what counts as gear, not always on which piece is best.
 
+## Identify, hidden affixes, and `(Upgrade)`
+
+Rare, epic, and legendary pieces rolled in the random dungeons carry one
+extra hidden affix that does nothing until revealed: while hidden, it adds
+nothing to character stats, `COMPARE`, or Gear Finder scores, and `COMPARE`
+tags the piece `(+1 hidden)`.
+
+- **`cast identify <item>`** works on carried, worn, and floor objects. It
+  wakes any hidden affix immediately and prints a tooltip card in `COMPARE`'s
+  style (`identify_card` in `src/dungeon_compare.c`) with summed stat bonuses,
+  requirements, and a `COMPARE` verdict for gear (`dq_verdict`). Dungeon
+  identify scrolls (`scroll of plain sight`) and Mirabel Ashgrove's
+  `IDENTIFY <item>` (for a coin fee) also wake hidden affixes; `LORE` senses
+  a hidden power without waking it.
+- **`(Upgrade)` foresight:** characters who know the `identify` spell see
+  `(Upgrade)` next to gear upgrades automatically in `look`, `inventory`, and
+  `examine` (`identify_upgrade`).
+
 ## Limits
 
 The benchmark is an equal-level standard opponent. A particular enemy's

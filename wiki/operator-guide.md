@@ -19,6 +19,16 @@ is intended. `set char <name> move <value>` sets the current
 movement only, and `maxmove <value>` (1 to `POOL_MAX`) the maximum alone,
 clamping the current pool to it.
 
+`set skill <name>` supports group buckets as well as individual skills
+(2026-12-08): `regular [0-100]` (mortal levels 1–50 class/guild/race/weapon
+skills, excluding psionics, hero-only abilities, and remort capstones),
+`class [0-100]` (adds the character's class hero-tier abilities),
+`psionics` / `psi [0-100]` (all psionic powers), `all [0-100]` (every playable
+skill across classes, excluding internal `-1` engine entries like `petrify`,
+`socket`, and `set bonus` and dead `phase`), and `reset` (sets all learned
+skills to 0). The percentage defaults to 100, and skills outside the chosen
+bucket stay untouched.
+
 1. Protect player continuity before convenience. Back up before upgrades,
    restores, mass edits, or experimental commands.
 2. Prefer in-game and dashboard operations over direct file edits.
@@ -149,8 +159,8 @@ The live server is on Oracle Cloud; [disaster-recovery.md](disaster-recovery.md)
 is the full runbook.
 
 ```bash
-ssh toc-oracle 'systemctl is-active toc-game toc-web'
-ssh toc-oracle 'systemctl list-timers toc-state-sync.timer toc-state-sync-check.timer toc-game-recovery.timer toc-auto-deploy.timer'
+ssh toc-oracle 'systemctl is-active toc-game toc-web caddy nginx'
+ssh toc-oracle 'systemctl list-timers toc-state-sync.timer toc-state-sync-check.timer toc-game-recovery.timer toc-auto-deploy.timer toc-tls-cert-sync.timer toc-tls-check.timer'
 ssh toc-oracle 'curl -fsS http://127.0.0.1:9001/api/health'
 ```
 
@@ -775,6 +785,8 @@ Follow-up:
 ## Related Documentation
 
 - [Hosting Guide](hosting-guide.md)
+- [Website Accounts](website-accounts.md)
+- [Web Admin Guide](web-admin-guide.md)
 - [Security](../.github/SECURITY.md)
 - [Validation And Area Health](validation-and-area-health.md)
 - [Developer Guide](developer-guide.md)

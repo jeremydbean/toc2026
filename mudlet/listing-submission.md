@@ -41,6 +41,11 @@ Mudlet's reviewers tested the package and asked for two things:
   handlers, so Mudlet called a missing global of that name on every
   profile load. The list is gone; the script calls `tocMudlet.install()`
   itself.
+- **1.5.25 (2026-12-07):** `Dungeon.Status` GMCP shows floor progress on the
+  strip over the map; a death inside a dungeon marks the corpse room red when
+  the floor returns, with `walk corpse` to walk back to it.
+- **1.5.26 (2026-12-07):** Items pane appends `hidden` on rare, epic and
+  legendary dungeon pieces whose hidden affix has not been identified yet.
 
 ## Status: 2026-11-07
 

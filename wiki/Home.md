@@ -13,6 +13,9 @@ give the current figures. The live game runs on Oracle Cloud (`timesofchaos.com`
   quests, Hyrule, saving, and troubleshooting
 - [Game Client Guide](game-client-guide.md) - browser play, ANSI terminal,
   aliases, transcripts, mobile controls, and embedded administration
+- [Website Accounts & Player Portal](website-accounts.md) - website accounts,
+  character linking, Armory, password-free Play, Create Character wizard,
+  Prompt Builder, and game password reset
 - [Player Command Reference](player-command-reference.md) - commands grouped by
   purpose with important syntax and restrictions
 - [Psionics Guide](psionics.md) - all 17 powers, costs, defenses, travel
