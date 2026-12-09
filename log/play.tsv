@@ -39880,3 +39880,27 @@
 1796779492	cmd	Luciano	19	40005	dungeon.are	standing	32	0	-	sleep		You go to sleep.	-	-
 1796779498	cmd	Luciano	19	40005	dungeon.are	sleeping	32	0	-	restore	self		-	-
 1796779498	cmd	Luciano	19	40005	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796779499	cmd	Luciano	19	40006	dungeon.are	standing	100	0	-	west		A cramped burial cell //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1796779500	cmd	Luciano	19	40006	dungeon.are	standing	100	0	-	cast	'water burst' foe	You need a carried water container holding at least 20 units. // An insubstantial ghost grazes you. [-7]	-	-
+1796779503	cmd	Luciano	19	40006	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779506	cmd	Luciano	19	40006	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779509	cmd	Luciano	19	40006	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779511	cmd	Luciano	19	40006	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779514	cmd	Luciano	19	40006	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779517	cmd	Luciano	19	40006	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779520	cmd	Luciano	19	40006	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779523	cmd	Luciano	19	40006	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779525	got	Luciano	19	40006	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An insubstantial ghost
+1796779525	got	Luciano	19	40006	dungeon.are	39837	a mana draught	potion	19	48488	autoloot	corpse of An insubstantial ghost
+1796779525	coin	Luciano	19	40006	dungeon.are	+2	loot	autoloot	corpse of An insubstantial ghost	2425312
+1796779525	coin	Luciano	19	40006	dungeon.are	+34	loot	(violence)	corpse of An insubstantial ghost	2425346
+1796779526	cmd	Luciano	19	40006	dungeon.are	standing	98	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 19 (4/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 443 experience, 0 quest points.	-	+
+1796779526	cmd	Luciano	19	40009	dungeon.are	standing	98	0	-	north		A row of empty niches //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1796779527	cmd	Luciano	19	40010	dungeon.are	standing	98	0	-	north		A cold embalming room //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1796779528	cmd	Luciano	19	40010	dungeon.are	standing	98	0	-	cast	'water burst' foe	You need a carried water container holding at least 20 units. // You block the ghoul's attack with your shield.	-	-
+1796779528	census	-	0	0	-	herbs=2/150 components=3/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=5 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=5 secs=900
+1796779530	cmd	Luciano	19	40010	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779533	cmd	Luciano	19	40010	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779535	laid	-	0	0	-	873	herb	52	an asparagus shoot	1611	wyvern.are	scatter
+1796779536	cmd	Luciano	19	40010	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796779539	cmd	Luciano	19	40010	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
