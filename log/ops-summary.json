@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 41451,
+   "free_mb": 41448,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -13,33 +13,33 @@
   "game_archives": {
    "characters": 39,
    "count": 287,
-   "newest_min": 149,
+   "newest_min": 154,
    "ok": true,
    "total_mb": 694,
    "verified": true
   },
   "mirror": {
-   "commit": "a9e737fdfd64",
+   "commit": "9a7238343454",
    "configured": true,
    "last_min": 0,
    "ok": true,
-   "public_commit": "a9e737fdfd64",
-   "reason": "mirror holds a9e737fdfd64",
+   "public_commit": "9a7238343454",
+   "reason": "mirror holds 9a7238343454",
    "status": "ok"
   },
   "public_sync": {
-   "kind": "nochange",
-   "last_attempt": "nochange",
+   "kind": "pushed",
+   "last_attempt": "ok",
    "last_attempt_min": 0,
    "last_success_min": 0,
    "ok": true,
-   "reason": "nothing changed; GitHub holds the state",
-   "remote_commit": "a9e737fdfd64"
+   "reason": "pushed 1 files (0 characters)",
+   "remote_commit": "9a7238343454"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 0,
+   "last_run_min": 1,
    "ok": true,
    "said": "started"
   },
@@ -157,8 +157,8 @@
    "ok": true
   }
  },
- "generated": 1796835780,
- "generated_utc": "2026-12-09T17:03:00Z",
+ "generated": 1796836080,
+ "generated_utc": "2026-12-09T17:08:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
