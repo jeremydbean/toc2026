@@ -40825,3 +40825,15 @@
 1796862778	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	drop	lance	You drop a knight's lance.	-	-
 1796862785	coin	Ravagger	15	4208	dresden.are	+10	loot	sacrifice	-	7480374
 1796862785	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	sacrifice	lan	The Gods give you 10 copper coins for your sacrifice.	-	-
+1796862786	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796862787	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796862793	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	wear	dip	You stop using a rook's scroll. // You hold a mud school diploma in your hands.	-	-
+1796862802	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	compare	dip	A mud school diploma is not something you can wear.	-	-
+1796862809	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796862814	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	look	scroll	A yellowed scroll has been left on the ground here. // The a rook's scroll is in perfect condition.	-	-
+1796862821	refused	Ravagger	15	4208	dresden.are	standing	100	0	-	(unknown)		Huh? Did you mean RECALL?	refusal:unknown-command	-
+1796862829	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	read	scroll	A yellowed scroll has been left on the ground here. // The a rook's scroll is in perfect condition.	-	-
+1796862837	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	drop	scroll	You drop a rook's scroll.	-	-
+1796862841	coin	Ravagger	15	4208	dresden.are	+10	loot	sacrifice	-	7480384
+1796862841	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	sacrifice	scroll	The Gods give you 10 copper coins for your sacrifice.	-	-
+1796862842	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
