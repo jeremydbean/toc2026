@@ -40583,3 +40583,24 @@
 1796861646	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 5     1p 50g] a small wooden shield. // [10     5p 75g] a large metal shield.	-	+
 1796861654	state	Ravagger	15	2490	dresden.are	lvl=15 hp=199/199 mana=595/595 mv=101/201 align=101 exp=33039 coin=10035364 bank=0 qp=109 prac=21 train=2 stash=0/50 remorts=0
 1796861654	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          15 | Class:      Monk | // | Played:    9 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796861665	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 5     1p 50g] a small wooden shield. // [10     5p 75g] a large metal shield.	-	+
+1796861676	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	look		Smithy. //   You enter a short stone structure that has more than one chimney coming out // of the room.  Inside you see 3 large hearths where apprentices are learning	-	+
+1796861681	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796861682	cmd	Ravagger	15	2481	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861683	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	east		Smithy. //   You enter a short stone structure that has more than one chimney coming out // of the room.  Inside you see 3 large hearths where apprentices are learning	-	+
+1796861684	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796861685	cmd	Ravagger	15	2481	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861686	cmd	Ravagger	15	2514	dresden.are	standing	100	0	-	north		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796861687	cmd	Ravagger	15	2505	dresden.are	standing	100	0	-	east		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796861690	area	Ravagger	15	9400	mobfact.are	dresden.are	mobfact.are	52	east
+1796861690	cmd	Ravagger	15	9400	mobfact.are	standing	100	0	-	east		Entrance to the Mob Factory //   You find that you have entered a strange factory. This factory doesn't // make cars or computers or something - it makes mobs! The sound of	-	+
+1796861693	area	Ravagger	15	2505	dresden.are	mobfact.are	dresden.are	3	west
+1796861693	cmd	Ravagger	15	2505	dresden.are	standing	100	0	-	west		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796861695	cmd	Ravagger	15	2506	dresden.are	standing	100	0	-	north		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796861695	cmd	Ravagger	15	2506	dresden.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796861695	laid	-	0	0	-	934	herb	40	a clove	29538	lud.are	scatter
+1796861695	laid	-	0	0	-	935	herb	50	a head of cabbage	29531	lud.are	scatter
+1796861697	cmd	Ravagger	15	2506	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796861698	cmd	Ravagger	15	2505	dresden.are	standing	100	0	-	south		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796861699	cmd	Ravagger	15	2514	dresden.are	standing	100	0	-	west		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796861700	cmd	Ravagger	15	2481	dresden.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
