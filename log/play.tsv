@@ -41740,3 +41740,12 @@
 1796865423	cmd	Ravagger	22	7593	astral.are	standing	72	0	-	south		A corner of the temple //   This is the southwest corner of the temple. Exits lead north and east, // and a door lies to the south.	-	+
 1796865426	cmd	Ravagger	22	7593	astral.are	standing	72	0	-	pose	s		-	-
 1796865427	cmd	Ravagger	22	7595	astral.are	standing	72	0	-	south		A meditation chamber //   The chamber is sparse and dimly lit, its walls bare save for a disturbing picture. A sense of focused mental discipline permeates the air. // [Exits: (north)]	-	+
+1796865432	cmd	Ravagger	22	7595	astral.are	standing	72	0	-	consider	ac	An acolyte of the way is a little below your level. // An acolyte of the way has about half your hit points. // Blow for blow, you would need about 9 rounds to bring an acolyte of the way down; he would need over a hundred rounds for you.	-	+
+1796865435	cmd	Ravagger	22	7595	astral.are	standing	72	0	-	kill	ac	An acolyte of the way dodges your attack. // Your punch MANGLES an acolyte of the way! // An acolyte of the way parries your attack.	-	-
+1796865440	cmd	Ravagger	22	7595	astral.are	fighting	72	0	fight	kick		Your kick misses an acolyte of the way.	-	-
+1796865443	cmd	Ravagger	22	7595	astral.are	fighting	72	0	fight	trip		His feet aren't on the ground.	-	-
+1796865460	got	Ravagger	22	7595	astral.are	7528	a green blob	key	1	2	autoloot	corpse of an acolyte of the way
+1796865460	coin	Ravagger	22	7595	astral.are	+200	loot	autoloot	corpse of an acolyte of the way	15759314
+1796865460	coin	Ravagger	22	7595	astral.are	+3	loot	autoloot	corpse of an acolyte of the way	15759317
+1796865460	coin	Ravagger	22	7595	astral.are	+10000	loot	autoloot	corpse of an acolyte of the way	15769317
+1796865460	coin	Ravagger	22	7595	astral.are	+40	loot	(violence)	corpse of an acolyte of the way	15769357
