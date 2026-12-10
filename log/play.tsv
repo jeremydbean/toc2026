@@ -40794,3 +40794,8 @@
 1796862644	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [15 Human   Monk  ] Ravagger the Initiate Monk // Players found: 2	-	-
 1796862645	laid	-	0	0	-	960	component	87	a vial of grey ooze	25274	mushroom.are	scatter
 1796862646	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	wear	shir	You stop using a silvery skin. // You wear a chequered shirt on your body.	-	-
+1796862651	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	help	grantpsi	GRANTPSI // Syntax: grantpsi <player> [now|level] [skill1,skill2,...] // GRANTPSI gives a player psionics.  It never tells the player anything:	-	+
+1796862654	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	drop	skin	You drop a buffalo water skin.	-	-
+1796862661	got	Ravagger	15	4207	dresden.are	3138	a buffalo water skin	drink container	0	48	get	the floor
+1796862661	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	get	sk	You get a buffalo water skin.	-	-
+1796862664	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [15 Human   Monk  ] Ravagger the Initiate Monk // Players found: 2	-	-
