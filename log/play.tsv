@@ -42383,3 +42383,14 @@
 1796942366	laid	-	0	0	-	1040	herb	38	a foxglove flower	9638	newthalo.are	scatter
 1796942370	cmd	Ravagger	22	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1796942466	laid	-	0	0	-	1041	herb	52	an asparagus shoot	25119	underdrk.are	scatter
+1796942484	cmd	Ravagger	22	4208	dresden.are	standing	100	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796942488	cmd	Ravagger	22	4208	dresden.are	standing	100	0	-	list		This is a healer, not a shopkeeper -- type HEAL to see their spells.	-	-
+1796942493	cmd	Ravagger	22	4208	dresden.are	standing	100	0	-	heal		The healer says 'I offer the following spells:' //   light:   cure light wounds     50 gold //   serious: cure serious wounds  150 gold	-	+
+1796942499	refused	Ravagger	22	4208	dresden.are	standing	100	0	-	(unknown)		Huh? Did you mean BUFF?	refusal:unknown-command	-
+1796942501	cmd	Ravagger	22	4208	dresden.are	standing	100	0	-	buff		There is nobody here offering that.	-	-
+1796942502	cmd	Ravagger	22	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796942505	cmd	Ravagger	22	4207	dresden.are	standing	100	0	-	buff		There is nobody here offering that.	-	-
+1796942507	cmd	Ravagger	22	4204	dresden.are	standing	100	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796942511	cmd	Ravagger	22	4204	dresden.are	standing	100	0	-	help	buff	BUFF HERMIE // Syntax: buff               her menu //         buff <spell|group> ask for one	-	+
+1796942520	cmd	Ravagger	22	4204	dresden.are	standing	100	0	-	where	hermie	You didn't find any hermie.	-	-
+1796942521	cmd	Ravagger	22	4204	dresden.are	standing	100	0	-	look		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
