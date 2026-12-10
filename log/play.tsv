@@ -42570,3 +42570,20 @@
 1796942993	got	Ravagger	22	5652	tarin.are	6114	an iron ring	armor	1	160	own-corpse	corpse of Ravagger
 1796942993	cmd	Ravagger	22	5652	tarin.are	fighting	75	0	fight	get	all corpse	You get a big pot pie from corpse of Ravagger. // You get a big pot pie from corpse of Ravagger. // You get a big pot pie from corpse of Ravagger.	-	+
 1796942997	cmd	Ravagger	22	5652	tarin.are	fighting	37	0	fight	look	in cor	Corpse of Ravagger contains: //      Nothing.	-	-
+1796943001	cmd	Ravagger	22	5652	tarin.are	fighting	25	0	fight	recall		You stumble over the words of your prayer, and nothing happens.	-	-
+1796943003	area	Ravagger	22	4207	dresden.are	tarin.are	dresden.are	23	recall
+1796943003	cmd	Ravagger	22	4207	dresden.are	fighting	7	0	fight	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796943006	cmd	Ravagger	22	4202	dresden.are	standing	7	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796943008	cmd	Ravagger	22	4201	dresden.are	standing	7	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1796943009	cmd	Ravagger	22	2433	dresden.are	standing	7	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1796943010	cmd	Ravagger	22	2433	dresden.are	standing	7	0	-	north		Alas, you cannot go that way.	-	-
+1796943011	cmd	Ravagger	22	2433	dresden.are	standing	7	0	-	north		Alas, you cannot go that way.	-	-
+1796943012	cmd	Ravagger	22	4201	dresden.are	standing	7	0	-	south		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1796943015	cmd	Ravagger	22	2427	dresden.are	standing	7	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1796943016	cmd	Ravagger	22	2404	dresden.are	standing	7	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796943018	cmd	Ravagger	22	2401	dresden.are	standing	7	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796943025	cmd	Ravagger	22	2401	dresden.are	standing	7	0	-	buff	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You are already blessed.	-	+
+1796943028	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	wear	all	You wear an iron ring on your left finger. // You wear a small helmet on your head. // You wear a commoner's piwafwi about your body.	-	+
+1796943038	cmd	Ravagger	22	2401	dresden.are	standing	102	0	-	inventory		You are carrying: //      a buffalo water skin // ( 3) a loaf of hearth bread	-	+
+1796943041	laid	-	0	0	-	1066	herb	52	an asparagus shoot	14012	whouse.are	scatter
+1796943041	laid	-	0	0	-	1067	component	72	a minotaur's ear	7015	sewer.are	scatter
