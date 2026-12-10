@@ -3202,8 +3202,31 @@ static void where_corpses( CHAR_DATA *ch )
         else if ( top->in_room != NULL )
         {
             dungeon = dungeon_room_where( top->in_room );
-            snprintf( buf, sizeof(buf), "Your corpse lies in %s%s%s.\n\r", top->in_room->name,
-                      dungeon != NULL ? ", " : "", dungeon != NULL ? dungeon : "" );
+            if ( dungeon != NULL )
+            {
+                snprintf( buf, sizeof(buf), "Your corpse lies in %s, %s.\n\r",
+                          top->in_room->name, dungeon );
+            }
+            else if ( top->in_room->area != NULL )
+            {
+                char walk[64];
+
+                if ( walkto_area_walk_name( top->in_room->area, walk, sizeof(walk) ) )
+                    snprintf( buf, sizeof(buf),
+                              "Your corpse lies in %s.  (Area: %s; WALKTO %s)\n\r",
+                              top->in_room->name,
+                              area_shown_name( top->in_room->area->name ),
+                              walk );
+                else
+                    snprintf( buf, sizeof(buf), "Your corpse lies in %s.  (Area: %s)\n\r",
+                              top->in_room->name,
+                              area_shown_name( top->in_room->area->name ) );
+            }
+            else
+            {
+                snprintf( buf, sizeof(buf), "Your corpse lies in %s.\n\r",
+                          top->in_room->name );
+            }
         }
         else
             continue;

@@ -82,7 +82,7 @@ void do_gain(CHAR_DATA *ch, char *argument)
 
     if (!foundgm)
     {
-	send_to_char("You can't do that here.\n\r",ch);
+	send_to_char("You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.\n\r",ch);
 	return;
     }
 

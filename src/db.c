@@ -6541,19 +6541,113 @@ void do_areas( CHAR_DATA *ch, char *argument )
     AREA_DATA *pArea2;
     int iArea;
     int iAreaHalf;
- 
-    if (argument[0] != '\0')
+
+    if ( argument[0] != '\0' )
     {
-        send_to_char("No argument is used with this command.\n\r",ch);
+        char arg1[MAX_INPUT_LENGTH];
+        char arg2[MAX_INPUT_LENGTH];
+        char arg3[MAX_INPUT_LENGTH];
+        char *dash;
+        int min_lvl = 0;
+        int max_lvl = 0;
+        int count = 0;
+        AREA_DATA *matches[512];
+        AREA_DATA *pArea;
+
+        argument = one_argument( argument, arg1 );
+        argument = one_argument( argument, arg2 );
+        one_argument( argument, arg3 );
+
+        /* Accept 'areas 10', 'areas 10 20', 'areas 10 to 20', or 'areas 10-20'. */
+        if ( ( dash = strchr( arg1, '-' ) ) != NULL && dash != arg1 && dash[1] != '\0' && arg2[0] == '\0' )
+        {
+            *dash = '\0';
+            if ( !parse_int( arg1, 0, MAX_LEVEL, &min_lvl )
+            ||   !parse_int( dash + 1, 0, MAX_LEVEL, &max_lvl ) )
+            {
+                send_to_char( "Syntax: areas   or   areas <level>   or   areas <min> <max> (e.g. areas 10 20)\n\r", ch );
+                return;
+            }
+        }
+        else if ( parse_int( arg1, 0, MAX_LEVEL, &min_lvl ) )
+        {
+            if ( arg2[0] == '\0' )
+            {
+                max_lvl = min_lvl;
+            }
+            else if ( !str_cmp( arg2, "to" ) && arg3[0] != '\0' )
+            {
+                if ( !parse_int( arg3, 0, MAX_LEVEL, &max_lvl ) )
+                {
+                    send_to_char( "Syntax: areas   or   areas <level>   or   areas <min> <max> (e.g. areas 10 20)\n\r", ch );
+                    return;
+                }
+            }
+            else if ( !parse_int( arg2, 0, MAX_LEVEL, &max_lvl ) )
+            {
+                send_to_char( "Syntax: areas   or   areas <level>   or   areas <min> <max> (e.g. areas 10 20)\n\r", ch );
+                return;
+            }
+        }
+        else
+        {
+            send_to_char( "Syntax: areas   or   areas <level>   or   areas <min> <max> (e.g. areas 10 20)\n\r", ch );
+            return;
+        }
+
+        if ( min_lvl > max_lvl )
+        {
+            int tmp = min_lvl;
+            min_lvl = max_lvl;
+            max_lvl = tmp;
+        }
+
+        for ( pArea = area_first; pArea != NULL && count < 512; pArea = pArea->next )
+        {
+            int low = 0;
+            int high = 0;
+
+            if ( walkto_area_level_range( pArea, &low, &high )
+            &&   high >= min_lvl && low <= max_lvl )
+            {
+                matches[count++] = pArea;
+            }
+        }
+
+        if ( count == 0 )
+        {
+            snprintf( buf, sizeof(buf),
+                      "No areas match levels %d to %d.  Try HUNTING %d for suggestions.\n\r",
+                      min_lvl, max_lvl, min_lvl );
+            send_to_char( buf, ch );
+            return;
+        }
+
+        if ( min_lvl == max_lvl )
+            snprintf( buf, sizeof(buf), "Areas covering level %d:\n\r", min_lvl );
+        else
+            snprintf( buf, sizeof(buf), "Areas covering levels %d to %d:\n\r", min_lvl, max_lvl );
+        send_to_char( buf, ch );
+
+        iAreaHalf = ( count + 1 ) / 2;
+        for ( iArea = 0; iArea < iAreaHalf; iArea++ )
+        {
+            pArea1 = matches[iArea];
+            pArea2 = ( iArea + iAreaHalf < count ) ? matches[iArea + iAreaHalf] : NULL;
+            snprintf( buf, sizeof(buf), "%-39s%-39s\n\r",
+                      area_shown_name( pArea1->name ),
+                      pArea2 != NULL ? area_shown_name( pArea2->name ) : "" );
+            send_to_char( buf, ch );
+        }
         return;
     }
- 
+
     iAreaHalf = (top_area + 1) / 2;
     pArea1    = area_first;
     pArea2    = area_first;
     for ( iArea = 0; iArea < iAreaHalf; iArea++ )
         pArea2 = pArea2->next;
- 
+
     for ( iArea = 0; iArea < iAreaHalf; iArea++ )
     {
         snprintf(buf, sizeof(buf), "%-39s%-39s\n\r",
@@ -6563,7 +6657,7 @@ void do_areas( CHAR_DATA *ch, char *argument )
         if ( pArea2 != NULL )
             pArea2 = pArea2->next;
     }
- 
+
     return;
 }
  

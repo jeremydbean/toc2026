@@ -1189,10 +1189,21 @@ void do_stash( CHAR_DATA *ch, char *argument )
             return;
         }
 
-        if ( !str_cmp( argument, "all" ) )
+        if ( !str_cmp( argument, "all" ) || !str_prefix( "all.", argument )
+          || !str_prefix( "all ", argument ) )
         {
+            const char *want = "";
             OBJ_DATA *next;
             int put = 0;
+
+            if ( !str_prefix( "all.", argument ) )
+                want = argument + 4;
+            else if ( !str_prefix( "all ", argument ) )
+            {
+                want = argument + 4;
+                while ( *want == ' ' )
+                    want++;
+            }
 
             for ( obj = ch->carrying; obj != NULL; obj = next )
             {
@@ -1203,6 +1214,8 @@ void do_stash( CHAR_DATA *ch, char *argument )
                 if ( obj->wear_loc != WEAR_NONE )
                     continue;
                 if ( !can_see_obj( ch, obj ) )
+                    continue;
+                if ( want[0] != '\0' && !is_name( want, obj->name ) )
                     continue;
                 if ( stash_count( ch ) >= ch->pcdata->stash_max )
                     break;
@@ -1222,7 +1235,9 @@ void do_stash( CHAR_DATA *ch, char *argument )
 
             if ( put == 0 )
             {
-                send_to_char( "Nothing you are carrying can go in.\n\r", ch );
+                send_to_char( want[0] != '\0'
+                    ? "You are not carrying anything like that that can go in.\n\r"
+                    : "Nothing you are carrying can go in.\n\r", ch );
                 return;
             }
             achievement_record_event( ch, ACHIEVEMENT_EVENT_STASH_DEPOSIT, true );
@@ -1315,13 +1330,22 @@ void do_stash( CHAR_DATA *ch, char *argument )
             return;
         }
 
-        /* ALL, or ALL.<name> (players' logs, 2026-11-13: STASH PUT ALL
-           existed and STASH GET ALL did not). No carry check, as below. */
-        if ( !str_cmp( argument, "all" ) || !str_prefix( "all.", argument ) )
+        /* ALL, ALL.<name>, or ALL <name> (players' logs, 2026-11-13 & 2026-12-09). */
+        if ( !str_cmp( argument, "all" ) || !str_prefix( "all.", argument )
+          || !str_prefix( "all ", argument ) )
         {
-            const char *want = argument[3] == '.' ? argument + 4 : "";
+            const char *want = "";
             OBJ_DATA *next;
             int taken = 0;
+
+            if ( !str_prefix( "all.", argument ) )
+                want = argument + 4;
+            else if ( !str_prefix( "all ", argument ) )
+            {
+                want = argument + 4;
+                while ( *want == ' ' )
+                    want++;
+            }
 
             for ( obj = ch->pcdata->stash; obj != NULL; obj = next )
             {
@@ -1972,10 +1996,31 @@ void do_get( CHAR_DATA *ch, char *argument )
     bool found;
 
     argument = one_argument( argument, arg1 );
+    bool explicit_from = false;
+
     argument = one_argument( argument, arg2 );
 
     if (!str_cmp(arg2,"from"))
+    {
+	explicit_from = true;
 	argument = one_argument(argument,arg2);
+    }
+    else if ( !str_cmp( arg1, "all" ) && arg2[0] != '\0' && argument[0] != '\0' )
+    {
+	/* 'get all <item> [from] <container>' -> 'get all.<item> <container>' */
+	char arg3[MAX_INPUT_LENGTH];
+	char combined[MAX_INPUT_LENGTH + 8];
+	char *rest = one_argument( argument, arg3 );
+
+	if ( !str_cmp( arg3, "from" ) )
+	    one_argument( rest, arg3 );
+	if ( arg3[0] != '\0' )
+	{
+	    snprintf( combined, sizeof(combined), "all.%s", arg2 );
+	    toc_strlcpy( arg1, combined, sizeof(arg1) );
+	    toc_strlcpy( arg2, arg3, sizeof(arg2) );
+	}
+    }
 
     /* Get type. */
     if ( arg1[0] == '\0' )
@@ -2064,6 +2109,34 @@ void do_get( CHAR_DATA *ch, char *argument )
 	{
 	    act( "I see no $T here.", ch, NULL, arg2, TO_CHAR );
 	    return;
+	}
+
+	/* 'get all <item>' on the floor when <item> is not a container/corpse
+	   (e.g. 'get all sword' instead of 'get all.sword'). */
+	if ( !explicit_from
+	&&   !str_cmp( arg1, "all" )
+	&&   container->item_type != ITEM_CONTAINER
+	&&   container->item_type != ITEM_CORPSE_NPC
+	&&   container->item_type != ITEM_CORPSE_PC
+	&&   container->item_type != ITEM_MANIPULATION
+	&&   !IS_SET(container->extra_flags2, ITEM2_NO_CAN_SEE)
+	&&   get_obj_list( ch, arg2, ch->in_room->contents ) != NULL )
+	{
+	    bool got_any = false;
+	    for ( obj = ch->in_room->contents; obj != NULL; obj = obj_next )
+	    {
+		obj_next = obj->next_content;
+		if ( is_name( arg2, obj->name )
+		&&   can_see_obj( ch, obj )
+		&&   obj->item_type != ITEM_MANIPULATION
+		&&   !IS_SET(obj->extra_flags2, ITEM2_NO_CAN_SEE) )
+		{
+		    got_any = true;
+		    get_obj( ch, obj, NULL );
+		}
+	    }
+	    if ( got_any )
+		return;
 	}
 
 	switch ( container->item_type )
@@ -2236,6 +2309,22 @@ void do_put( CHAR_DATA *ch, char *argument )
 
     if (!str_cmp(arg2,"in"))
 	argument = one_argument(argument,arg2);
+    else if ( !str_cmp( arg1, "all" ) && arg2[0] != '\0' && argument[0] != '\0' )
+    {
+	/* 'put all <item> [in] <container>' -> 'put all.<item> <container>' */
+	char arg3[MAX_INPUT_LENGTH];
+	char combined[MAX_INPUT_LENGTH + 8];
+	char *rest = one_argument( argument, arg3 );
+
+	if ( !str_cmp( arg3, "in" ) )
+	    one_argument( rest, arg3 );
+	if ( arg3[0] != '\0' )
+	{
+	    snprintf( combined, sizeof(combined), "all.%s", arg2 );
+	    toc_strlcpy( arg1, combined, sizeof(arg1) );
+	    toc_strlcpy( arg2, arg3, sizeof(arg2) );
+	}
+    }
 
     if ( arg1[0] == '\0' || arg2[0] == '\0' )
     {
@@ -2583,6 +2672,21 @@ void do_drop( CHAR_DATA *ch, char *argument )
 
     count = 0;
 
+    /* 'drop all <item>' means 'drop all.<item>', never drop the whole pack
+       (players' logs, 2026-12-09). */
+    if ( !str_cmp( arg, "all" ) && argument[0] != '\0' )
+    {
+	char filter[MAX_INPUT_LENGTH];
+	char combined[MAX_INPUT_LENGTH + 8];
+
+	one_argument( argument, filter );
+	if ( filter[0] != '\0' )
+	{
+	    snprintf( combined, sizeof(combined), "all.%s", filter );
+	    toc_strlcpy( arg, combined, sizeof(arg) );
+	}
+    }
+
     if ( str_cmp( arg, "all" ) && str_prefix( "all.", arg ) )
     {
 	/* 'drop obj', in as many words as were typed */
@@ -2595,13 +2699,19 @@ void do_drop( CHAR_DATA *ch, char *argument )
 	}
 	if ( ( obj = get_obj_carry( ch, arg ) ) == NULL )
 	{
-	    send_to_char( "You do not have that item.\n\r", ch );
+	    OBJ_DATA *worn = get_obj_wear( ch, arg );
+
+	    if ( worn != NULL )
+		act( "You are wearing $p; REMOVE it first.", ch, worn, NULL, TO_CHAR );
+	    else
+		send_to_char( "You do not have that item.\n\r", ch );
 	    return;
 	}
 
 	if ( !can_drop_obj( ch, obj ) )
 	{
-	    act( "You can't let go of $p.", ch, obj, NULL, TO_CHAR );
+	    act( "You can't let go of $p (it is bound or cursed; REMOVE CURSE lifts a curse).",
+		ch, obj, NULL, TO_CHAR );
 	    return;
 	}
 
@@ -4595,6 +4705,84 @@ void do_sacrifice( CHAR_DATA *ch, char *argument )
 	return;
     }
 
+    /* 'sacrifice all', 'sacrifice all.<item>', or 'sacrifice all <item>'
+       (players' logs, 2026-12-09). Never touches player corpses, non-empty
+       containers/corpses, or another player's personal dungeon drop. */
+    if ( !str_cmp( arg, "all" ) || !str_prefix( "all.", arg ) )
+    {
+	char *want = !str_prefix( "all.", arg ) ? arg + 4 : arg2;
+	OBJ_DATA *obj_next;
+	int sac_count = 0;
+	int total_copper = 0;
+
+	for ( obj = ch->in_room->contents; obj != NULL; obj = obj_next )
+	{
+	    int item_copper;
+
+	    obj_next = obj->next_content;
+	    if ( sac_count >= 20 )
+		break;
+	    if ( !can_see_obj( ch, obj ) || !CAN_WEAR( obj, ITEM_TAKE ) )
+		continue;
+	    if ( want[0] != '\0' && !is_name( want, obj->name ) )
+		continue;
+	    if ( obj->item_type == ITEM_CORPSE_PC || obj->contains != NULL )
+		continue;
+	    if ( dungeon_loot_refused( ch, obj ) || dungeon_holds_personal( ch, obj ) )
+		continue;
+
+	    item_copper = UMAX( 1, obj->level * 2 );
+	    if ( obj->item_type != ITEM_CORPSE_NPC )
+		item_copper = obj->cost < item_copper
+		    ? (int) UMAX( obj->cost, (long) INT_MIN ) : item_copper;
+	    if ( item_copper < 0 )
+		item_copper = 0;
+	    if ( !can_adjust_coin_balance( ch, total_copper + item_copper, TYPE_COPPER )
+	    ||   query_carry_coins( ch, total_copper + item_copper ) > can_carry_w( ch ) )
+		break;
+
+	    total_copper += item_copper;
+	    sac_count++;
+	    extract_obj( obj );
+	}
+
+	if ( sac_count == 0 )
+	{
+	    OBJ_DATA *carried = want[0] != '\0' ? get_obj_carry( ch, want ) : NULL;
+
+	    if ( carried != NULL )
+		act( "SACRIFICE takes only what lies on the floor, and you are carrying $p: "
+		     "DROP it first.", ch, carried, NULL, TO_CHAR );
+	    else
+		send_to_char( "There is nothing like that on the floor here.  (SACRIFICE takes only "
+		              "what lies on the floor.)\n\r", ch );
+	    return;
+	}
+
+	if ( total_copper > 0 )
+	    adjust_coin_balance( ch, total_copper, TYPE_COPPER );
+	snprintf( buf, sizeof(buf),
+	    "You sacrifice %d item%s to the Gods for %d copper coin%s.\n\r",
+	    sac_count, sac_count == 1 ? "" : "s",
+	    total_copper, total_copper == 1 ? "" : "s" );
+	send_to_char( buf, ch );
+	act( "$n sacrifices several items to the Gods.", ch, NULL, NULL, TO_ROOM );
+
+	if ( IS_SET(ch->act, PLR_AUTOSPLIT) && total_copper > 1 )
+	{
+	    members = 0;
+	    for ( gch = ch->in_room->people; gch; gch = gch->next_in_room )
+		if ( is_same_group( gch, ch ) )
+		    members++;
+	    if ( members > 1 )
+	    {
+		snprintf( buffer, sizeof(buffer), "%d copper", total_copper );
+		do_split( ch, buffer );
+	    }
+	}
+	return;
+    }
+
     /* Only what lies on the floor (review, 2026-11-27: fifteen tries at one
        target, six "You can't find it" -- it was in the pack). Said so, and
        what to do when the thing is carried. */
@@ -5559,7 +5747,7 @@ CHAR_DATA *find_keeper( CHAR_DATA *ch )
 
     if ( pShop == NULL )
     {
-	send_to_char( "You can't do that here.\n\r", ch );
+	send_to_char( "You can't do that here -- there is no shopkeeper.\n\r", ch );
 	return NULL;
     }
 

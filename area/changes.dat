@@ -5,6 +5,16 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261209qolreplies 2026-12-09
+DROP, GET, PUT, STASH and SACRIFICE now accept 'all <keyword>' as well
+as 'all.<keyword>' (so DROP ALL SWORD drops only swords, never your
+whole pack), and SACRIFICE ALL / SACRIFICE ALL <keyword> cleans up
+loose items on the floor while skipping player corpses and non-empty
+containers.  WHERE CORPSE now names the area and its WALKTO route;
+AREAS accepts a level or range (such as AREAS 10 or AREAS 10 TO 20);
+and DROP, OPEN, LIST, HEAL and GAIN give clearer hints when something
+is worn, cursed, a scroll/map, or needs a shop, healer or trainer.
+
 @ 20261209mudletmap 2026-12-09
 Mudlet package 1.5.27 compacts the world map (closing wide empty gaps
 in Dresden, Ruins of Midgaard, The Prison and Mud School) and adds

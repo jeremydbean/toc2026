@@ -65,7 +65,7 @@ void do_heal(CHAR_DATA *ch, char *argument)
  
     if ( mob == NULL )
     {
-        send_to_char( "You can't do that here.\n\r", ch );
+        send_to_char( "You can't do that here -- there is no healer.\n\r", ch );
         return;
     }
 

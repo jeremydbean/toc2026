@@ -2155,8 +2155,11 @@ See also: HUNTING, WALKTO, AREAS, ALIGNMENT, CONSIDER
 
 0 AREAS WORLD CITIES~
 Syntax: areas
+        areas <level>
+        areas <min> <max>          (also 'areas 10 to 20' or 'areas 10-20')
 
-Lists every area in the game, in two columns: its suggested level range
+Lists every area in the game (or those covering a level or level range),
+in two columns: its suggested level range
 in brackets, its author and its name.  The range is only a rough guide;
 read the road signs and CONSIDER what you meet before you fight it.
 
@@ -3425,7 +3428,7 @@ See also: DRINK, EAT
 0 DROP~
 Syntax: drop <object>
         drop all
-        drop all.<keyword>
+        drop all.<keyword>         (or: drop all <keyword>)
         drop <amount> <copper|silver|gold|platinum>
 
 Puts things on the ground here.  Coins need their kind named in full.
@@ -4252,8 +4255,9 @@ See also: RUN, EXITS, AUTOEXIT
 0 SACRIFICE~
 Syntax: sacrifice <object>      (also JUNK)
         sacrifice <object> all
+        sacrifice all           (or: sacrifice all.<keyword> / all <keyword>)
 
-Offers an object lying on the ground here to the gods, who destroy it and
+Offers objects lying on the ground here to the gods, who destroy them and
 pay you twice its level in copper: no more than it is worth, except for a
 corpse.  Only what lies on the floor: DROP a thing you carry first.  With
 AUTOSPLIT on, the coin is shared with your group.

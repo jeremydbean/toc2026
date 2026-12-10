@@ -2402,6 +2402,10 @@ void do_open( CHAR_DATA *ch, char *argument )
 	if ( obj->item_type == ITEM_MANIPULATION)
 	    { act( "I see no $T here.", ch, NULL, arg, TO_CHAR ); return; }
 
+	if ( obj->item_type == ITEM_SCROLL )
+	    { send_to_char( "You can't open a scroll -- try RECITE or READ.\n\r", ch ); return; }
+	if ( obj->item_type == ITEM_MAP )
+	    { send_to_char( "You can't open a map -- try READ.\n\r", ch ); return; }
 	if ( obj->item_type != ITEM_CONTAINER )
 	    { send_to_char( "That's not a container.\n\r", ch ); return; }
 	if ( !IS_SET(obj->value[1], CONT_CLOSED) )
