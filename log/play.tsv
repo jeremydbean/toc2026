@@ -42528,3 +42528,13 @@
 1796942941	cmd	Ravagger	22	4201	dresden.are	standing	47	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
 1796942942	cmd	Ravagger	22	2433	dresden.are	standing	47	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
 1796942945	cmd	Ravagger	22	2405	dresden.are	standing	47	0	-	east		Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1796942947	cmd	Ravagger	22	2401	dresden.are	standing	47	0	-	east		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796942948	cmd	Ravagger	22	2402	dresden.are	standing	47	0	-	north		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1796942949	cmd	Ravagger	22	2401	dresden.are	standing	47	0	-	south		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796942956	cmd	Ravagger	22	2401	dresden.are	standing	47	0	-	buff	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1796942960	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796942965	cmd	Ravagger	22	2401	dresden.are	standing	100	4	-	walkto	corpse	You set off for your corpse, about 33 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1796942971	area	Ravagger	22	6000	haon.are	dresden.are	haon.are	149	walkto
+1796942979	area	Ravagger	22	63	connect.are	haon.are	connect.are	8	walkto
+1796942980	area	Ravagger	22	5622	tarin.are	connect.are	tarin.are	1	walkto
+1796942981	laid	-	0	0	-	1063	herb	49	a pomegranate	2323	mahntor.are	scatter
