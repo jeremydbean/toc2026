@@ -42348,3 +42348,9 @@
 1796941695	cmd	Ravagger	22	4808	dresden.are	standing	100	0	-	gain		You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
 1796941697	cmd	Ravagger	22	4804	dresden.are	standing	100	0	-	sw		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
 1796941705	cmd	Ravagger	22	4804	dresden.are	standing	98	0	-	eat	br	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1796941707	cmd	Ravagger	22	4804	dresden.are	standing	98	0	-	inventory		You are carrying: //      a buffalo water skin // ( 3) a loaf of hearth bread	-	+
+1796941708	cmd	Ravagger	22	4804	dresden.are	standing	98	0	-	look		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
+1796941710	cmd	Ravagger	22	4804	dresden.are	standing	98	0	-	south		Alas, you cannot go that way.	-	-
+1796941717	cmd	Ravagger	22	4804	dresden.are	standing	98	0	-	help	monk	Monks fight with their bare hands and a trained mind.  They start with // hand to hand, dodge, meditation, kick, trip and nerve damage, and learn // their martial arts at the PALMS OF THE CREATOR.  Monks must be human or	-	+
+1796941723	cmd	Ravagger	22	4804	dresden.are	standing	98	0	-	help	palms	The monks' guild hall, reached by a path south of Temple Road near // Dresden's west gate (WALKTO PALM).  Only monks may enter. //   The Silent Master       nerve damage, steel fist, stunning blow, fast	-	+
+1796941734	cmd	Ravagger	22	4804	dresden.are	standing	98	0	-	gainlist		Abilities for a level 22 monk of the monk guild: 17 learned, 23 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X ride (3 trains):	-	+
