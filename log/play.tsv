@@ -40410,3 +40410,8 @@
 1796861270	laid	-	0	0	-	901	herb	36	a belladonna plant	15040	campus.are	scatter
 1796861271	cmd	Luciano	20	40005	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796861273	cmd	Luciano	20	40005	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1796861279	cmd	Luciano	20	40005	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796861282	cmd	Luciano	20	40006	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1796861283	cmd	Luciano	20	40006	dungeon.are	standing	100	7	-	cast	'water burst' foe	Water jets out of a water jug and slams into a rogue noble! // Your burst of water injures a rogue noble. [-15]	-	-
+1796861286	cmd	Luciano	20	40006	dungeon.are	fighting	100	6	fight	cast	'water burst'	Water jets out of a water jug and slams into a rogue noble! // Your burst of water maims a rogue noble! [-33]	-	-
+1796861289	cmd	Luciano	20	40006	dungeon.are	fighting	100	7	fight	cast	'water burst'	Water jets out of a water jug and slams into a rogue noble! // Your burst of water grazes a rogue noble. [-5]	-	-
