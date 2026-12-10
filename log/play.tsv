@@ -43242,3 +43242,11 @@
 1796946495	laid	-	0	0	-	1251	component	77	a vial of medusa eye fluid	17760	landoz.are	scatter
 1796946495	census	-	0	0	-	herbs=148/150 components=98/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=4 picked=0 passed=4 cleared=0 rare=0 mobs_seen=42 mobs_fought=1 secs=900
 1796946498	refused	Ravagger	22	15004	campus.are	standing	93	0	-	(unknown)		Huh? Did you mean DRINK?	refusal:unknown-command	-
+1796946505	cmd	Ravagger	22	15004	campus.are	standing	93	0	-	quaff	coke	You can quaff only potions.	-	-
+1796946510	cmd	Ravagger	22	15004	campus.are	standing	93	0	-	open	can	That's not a container.	-	-
+1796946517	cmd	Ravagger	22	15004	campus.are	standing	93	0	-	drink	can	You drink cola from a can of PopCoke.	-	-
+1796946522	cmd	Ravagger	22	15004	campus.are	standing	93	0	-	affect		You are affected by: // Spell: 'empower' modifies experience by 50 for 22 hours. // Spell: 'empower' modifies armor class by -100 for 22 hours.	-	+
+1796946525	cmd	Ravagger	22	15004	campus.are	standing	93	0	-	look		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1796946528	cmd	Ravagger	22	15004	campus.are	standing	93	0	-	look	map	To see the map, type "look part1" and "look part2".  There is also an // inscription on the map.	-	-
+1796946535	cmd	Ravagger	22	15004	campus.are	standing	93	0	-	look	part 1	  Ellis - University -- Corry-Mack    Campus - Division //    Hall     Avenue       Building    Bookstore   Road // <--To ------ Campus - Crossroads - C.C -------- C.C. - Division	-	+
+1796946539	laid	-	0	0	-	1252	component	73	a roper's tentacle	6125	haon.are	scatter
