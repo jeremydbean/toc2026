@@ -40817,3 +40817,6 @@
 1796862713	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	heal		You can't do that here.	-	-
 1796862715	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
 1796862718	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	heal		The healer says 'I offer the following spells:' //   light:   cure light wounds     50 gold //   serious: cure serious wounds  150 gold	-	+
+1796862736	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	heal	uncurse	The healer says 'Your gear is closed to my magic while you shun summoning. Type NOSUMMON to open it, then ask again.'	-	-
+1796862761	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	nosummon		You are no longer immune to summon.	-	-
+1796862764	laid	-	0	0	-	963	herb	53	a huckleberry	3842	ratslair.are	scatter
