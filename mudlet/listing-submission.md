@@ -57,6 +57,12 @@ Mudlet's reviewers tested the package and asked for two things:
 - **1.5.29 (2026-12-09):** Existing Mudlet profiles holding an older atlas
   layout now automatically back up their current map and load the new atlas on
   login (`tocgui atlas manual` opts out).
+- **1.5.30 (2026-12-10):** Atlas layout 5 keeps vertical `up`/`down` placement
+  on the exact adjacent floor (removing 59 broken floor jumps across the world)
+  and splits enclosed wings, palaces, yards, mazes, and mob chutes into clean
+  sub-areas across New Thalos, Strange Campus, Kerofk, Ruins of Midgaard, The
+  Prison, Moria, Sea of Serenity, The Land of Oz, Werith's Wayhouse, and
+  Dresden's Temple of Breas (world straightness 95.85%, long chasms cut by 67%).
 
 ## Status: 2026-11-07
 

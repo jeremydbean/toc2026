@@ -5,6 +5,17 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210mudletmap5 2026-12-10
+Mudlet package 1.5.30 (atlas layout 5) cleans up the remaining tangled
+maps across the realm: keeps vertical stairs on the exact adjacent floor
+(fixing multi-floor jumps in Sewer, City of LUD, Valhalla, Tombs of
+Tarin, Elemental Canyon, Citadel of War and more) and splits enclosed
+palaces, halls, yards, rivers, mazes, and builder mob chutes into clean
+sub-areas in New Thalos, Strange Campus, Kerofk, Ruins of Midgaard,
+The Prison, Moria, Sea of Serenity, The Land of Oz, Werith's Wayhouse,
+and Dresden's Temple of Breas. Existing profiles back up and load the
+updated atlas automatically on login.
+
 @ 20261209mudletmap4 2026-12-09
 Mudlet package 1.5.29 (atlas layout 4) splits Dresden's eight enclosed
 temples, guilds, university, citadel, morgue and river into clean

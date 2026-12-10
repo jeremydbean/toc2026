@@ -136,12 +136,14 @@ def load_world_rooms():
     # complexes into their own Mudlet sub-areas keeps City of Dresden a 100%
     # straight, compact city grid while each compound opens its own clean
     # floorplan as soon as a player walks through its gate or pier.
+    # (Temple of Breas's wrap-around garden maze is carved out separately in
+    # layout5_splits below so existing sub-area IDs 93..102 stay stable.)
     dresden_splits = (
         ("Dresden: Temple of Devota",    lambda v: 4200 <= v <= 4299),
         ("Dresden: University of Magic", lambda v: 4300 <= v <= 4399),
         ("Dresden: Citadel of War",      lambda v: 4400 <= v <= 4499),
         ("Dresden: Thieves' Guild",      lambda v: 4500 <= v <= 4599),
-        ("Dresden: Temple of Breas",     lambda v: 4600 <= v <= 4648),
+        ("Dresden: Temple of Breas",     lambda v: 4600 <= v <= 4648 and not (v in (4615, 4618) or 4620 <= v <= 4630 or 4643 <= v <= 4647)),
         ("Dresden: Morgue",              lambda v: 4700 <= v <= 4799),
         ("Dresden: Palm of the Creator", lambda v: 4800 <= v <= 4899),
         ("Dresden: River of Wonders",    lambda v: 2515 <= v <= 2531),
@@ -157,12 +159,79 @@ def load_world_rooms():
         ("Hyrule: Lost Woods & Hills",   lambda v: 30750 <= v <= 30755),
     )
 
+    # Layout 5 (2026-12-10): split enclosed palaces, yards, underground wings,
+    # wrap-around mazes, and unreachable builder mob-chute closets out of the
+    # remaining worst-tangled areas across the world. Appended after the
+    # layout-4 sub-areas so existing area IDs 1..102 stay unchanged.
+    layout5_splits_by_sentinel = (
+        # Dresden: Temple of Breas wrap-around garden maze (4615,4618,4620..4630,4643..4647)
+        (2401, (
+            ("Dresden: Breas Garden Maze", lambda v: v in (4615, 4618) or 4620 <= v <= 4630 or 4643 <= v <= 4647),
+        )),
+        # Strange Campus: builder mob chutes + 9 enclosed multi-room campus halls
+        (15000, (
+            ("Strange Campus: Mob Chutes",           lambda v: 15184 <= v <= 15190),
+            ("Strange Campus: Wally World",          lambda v: v == 15042 or 15101 <= v <= 15135),
+            ("Strange Campus: Ellis Hall",           lambda v: v == 15032 or 15074 <= v <= 15100),
+            ("Strange Campus: Leonard Hall",         lambda v: v == 15026 or 15194 <= v <= 15219),
+            ("Strange Campus: Jock Hardy Arena",     lambda v: v == 15039 or 15052 <= v <= 15064),
+            ("Strange Campus: Corry-Mack Hall",      lambda v: v in (15033, 15034) or 15174 <= v <= 15183),
+            ("Strange Campus: Sterling Hall",        lambda v: v == 15030 or 15220 <= v <= 15229),
+            ("Strange Campus: Mary Rotte Cafeteria", lambda v: v in (15027, 15028) or 15043 <= v <= 15051),
+            ("Strange Campus: Grant Hall",           lambda v: v == 15040 or 15157 <= v <= 15165),
+            ("Strange Campus: Frosty Annex",         lambda v: v == 15036 or 15166 <= v <= 15173),
+        )),
+        # Kerofk: builder mob chutes + underground Blue Temple + Mansion + Town Hall
+        (8700, (
+            ("Kerofk: Mob Chutes",  lambda v: v in (8750, 8768)),
+            ("Kerofk: Blue Temple", lambda v: 8800 <= v <= 8835),
+            ("Kerofk: Mansion",     lambda v: 8778 <= v <= 8797),
+            ("Kerofk: Town Hall",   lambda v: 8755 <= v <= 8762),
+        )),
+        # The Land of Oz: Haunted Forest & Witch's Castle wing
+        (17700, (
+            ("Land of Oz: Haunted Forest", lambda v: 17728 <= v <= 17751 or 17787 <= v <= 17801),
+        )),
+        # Ruins of Midgaard: Outer Forest, South Concourse, Park, Temple of Mota, River
+        (5714, (
+            ("Ruins of Midgaard: Outer Forest",    lambda v: 5900 <= v <= 5947 or 5755 <= v <= 5766 or v == 5774),
+            ("Ruins of Midgaard: Midgaard Park",   lambda v: v == 5805 or 5808 <= v <= 5816),
+            ("Ruins of Midgaard: South Concourse", lambda v: 5800 <= v <= 5843 or v in (5955, 5956, 5970, 5971, 5972, 5973)),
+            ("Ruins of Midgaard: Temple of Mota",  lambda v: v in (5701, 5702, 5703, 5704, 5705, 5706, 5707, 5736, 5754, 5794)),
+            ("Ruins of Midgaard: Midgaard River",  lambda v: 5974 <= v <= 5979),
+        )),
+        # Moria: deeper lower mine levels (4100..4174)
+        (4000, (
+            ("Moria: Deep Caves", lambda v: 4100 <= v <= 4174),
+        )),
+        # New Thalos: Sultan's Palace, Ishtar River & Dragon Sea, Underground
+        (9500, (
+            ("New Thalos: Sultan's Palace",    lambda v: v in (9650, 9657, 9658, 9660, 9661, 9663, 9665, 9666) or 9671 <= v <= 9705),
+            ("New Thalos: Ishtar River & Sea", lambda v: v in (9585, 9586, 9587) or 9719 <= v <= 9749 or 9772 <= v <= 9799),
+            ("New Thalos: Underground",        lambda v: 9575 <= v <= 9602 and v not in (9585, 9586, 9587)),
+        )),
+        # The Prison: outdoor Exercise Yard (separates from central indoor hallway)
+        (20100, (
+            ("The Prison: Exercise Yard", lambda v: 20163 <= v <= 20188),
+        )),
+        # Sea of Serenity: airborne Jet Stream loop above the ship
+        (6419, (
+            ("Sea of Serenity: Jet Stream", lambda v: 6468 <= v <= 6471),
+        )),
+        # Werith's Wayhouse: multi-floor interior (keeps outdoor perimeter clean)
+        (14000, (
+            ("Werith's Wayhouse: Interior", lambda v: 14010 <= v <= 14039),
+        )),
+    )
+
     areas = []
     extra_areas = []
+    layout5_extra_areas = []
     for index, name in enumerate(ordered, start=1):
         members = by_file[name]
         sample = rooms[min(members)]
         title = (sample.area_name or name).strip() or name
+        remaining = set(members)
         splits = None
         if 2401 in members:
             splits = dresden_splits
@@ -171,17 +240,22 @@ def load_world_rooms():
         elif 30200 in members:
             splits = hyrule_splits
         if splits is not None:
-            remaining = set(members)
             for sub_title, pred in splits:
                 sub = sorted(v for v in remaining if pred(v))
                 if sub:
                     remaining.difference_update(sub)
                     extra_areas.append((sub_title, sub))
-            members = remaining
-        areas.append((index, title, sorted(members)))
+        for sentinel, l5_splits in layout5_splits_by_sentinel:
+            if sentinel in members:
+                for sub_title, pred in l5_splits:
+                    sub = sorted(v for v in remaining if pred(v))
+                    if sub:
+                        remaining.difference_update(sub)
+                        layout5_extra_areas.append((sub_title, sub))
+        areas.append((index, title, sorted(remaining)))
 
     next_id = len(areas) + 1
-    for sub_title, sub_members in extra_areas:
+    for sub_title, sub_members in extra_areas + layout5_extra_areas:
         areas.append((next_id, sub_title, sub_members))
         next_id += 1
 
@@ -326,10 +400,26 @@ def _place_by_insertion(part, links):
         base = coordinates[source]
         want = (base[0] + delta[0], base[1] + delta[1], base[2] + delta[2])
         if want in occupied and delta[2]:
-            z = want[2]
-            while (want[0], want[1], z) in occupied:
-                z += delta[2]
-            want = (want[0], want[1], z)
+            # Keep vertical exits on the exact target floor (dz == delta[2])
+            # rather than pushing z further and jumping 2-3 floors in Mudlet;
+            # Mudlet renders up/down exits as a room triangle without a line,
+            # so any free square on the target floor stays straight.
+            wx, wy, wz = want
+            found = None
+            radius = 1
+            while found is None:
+                candidates = []
+                for dx in range(-radius, radius + 1):
+                    for dy in range(-radius, radius + 1):
+                        if max(abs(dx), abs(dy)) == radius:
+                            pos = (wx + dx, wy + dy, wz)
+                            if pos not in occupied:
+                                candidates.append((abs(dx) + abs(dy), dx, dy, pos))
+                if candidates:
+                    candidates.sort()
+                    found = candidates[0][3]
+                radius += 1
+            want = found
         elif want in occupied:
             level = want[2]
             moved = {}

@@ -118,6 +118,101 @@ class AtlasLayoutTests(unittest.TestCase):
         self.assertEqual(max(p[0] for p in hy_z0) - min(p[0] for p in hy_z0) + 1, 16)
         self.assertEqual(max(p[1] for p in hy_z0) - min(p[1] for p in hy_z0) + 1, 8)
 
+    def test_layout5_world_areas_are_clean_and_unbent(self) -> None:
+        """2026-12-10 (layout 5): vertical-collision placement stays on the
+        exact target floor, and the remaining tangled cities/dungeons split
+        their enclosed halls, palaces, yards, mazes, and mob chutes into
+        sub-areas."""
+        names, rooms = atlas()
+        share, drawn = straight_share(rooms)
+        self.assertGreater(drawn, 15000)
+        self.assertGreaterEqual(share, 0.955, f"World straight share {share:.4f} < 0.955")
+
+        def area_id(substr: str) -> str:
+            return next(key for key, name in names.items() if substr in name)
+
+        def stretch_counts(aid: str):
+            l3 = l5 = vb = 0
+            for _v, (where, at, exits) in rooms.items():
+                if where != aid:
+                    continue
+                for direction, target in exits:
+                    if rooms[target][0] != where:
+                        continue
+                    dest = rooms[target][1]
+                    if direction in BUILDER.UP_DOWN:
+                        if not BUILDER.exit_drawn_straight(at, dest, direction):
+                            vb += 1
+                    elif BUILDER.exit_drawn_straight(at, dest, direction):
+                        dist = max(abs(dest[0] - at[0]), abs(dest[1] - at[1]))
+                        if dist >= 3:
+                            l3 += 1
+                        if dist >= 5:
+                            l5 += 1
+            return l3, l5, vb
+
+        def non_self_bends(aid: str):
+            return [
+                (v, d, t)
+                for v, (where, at, exits) in rooms.items()
+                if where == aid
+                for d, t in exits
+                if t != v and rooms[t][0] == aid and not BUILDER.exit_drawn_straight(at, rooms[t][1], d)
+            ]
+
+        # New Thalos: city proper has 0 stretches >= 3; palace/river/underground 100% straight.
+        nt_id = area_id("New Thalos")
+        nt_l3, nt_l5, _ = stretch_counts(nt_id)
+        self.assertEqual((nt_l3, nt_l5), (0, 0), "New Thalos city streets should have no stretched exits")
+        for sub in ("New Thalos: Sultan's Palace", "New Thalos: Ishtar River & Sea", "New Thalos: Underground"):
+            self.assertEqual(non_self_bends(area_id(sub)), [], f"{sub} should have 0 bends")
+
+        # The Prison: 0 stretches >= 5 in main, Exercise Yard 100% straight & 0 stretches.
+        prison_id = area_id("The Prison")
+        _, p_l5, _ = stretch_counts(prison_id)
+        self.assertEqual(p_l5, 0)
+        yard_id = area_id("The Prison: Exercise Yard")
+        self.assertEqual(non_self_bends(yard_id), [])
+        self.assertEqual(stretch_counts(yard_id), (0, 0, 0))
+
+        # Strange Campus & Kerofk: Mob Chutes isolated; city streets crisp.
+        sc_id = area_id("Strange Campus")
+        sc_share, _ = straight_share(rooms, sc_id)
+        self.assertGreaterEqual(sc_share, 0.97)
+        self.assertEqual(stretch_counts(sc_id)[:2], (0, 0))
+        self.assertNotEqual(rooms[15190][0], sc_id)
+
+        kf_id = area_id("Kerofk")
+        kf_share, _ = straight_share(rooms, kf_id)
+        self.assertGreaterEqual(kf_share, 0.98)
+        self.assertNotEqual(rooms[8750][0], kf_id)
+        self.assertNotEqual(rooms[8768][0], kf_id)
+
+        # Moria: 0 vertical bends and 0 stretches >= 5 in both upper and deep levels.
+        moria_id = area_id("Alfa    Moria")
+        deep_id = area_id("Moria: Deep Caves")
+        self.assertEqual(stretch_counts(moria_id)[1:], (0, 0))
+        self.assertEqual(stretch_counts(deep_id)[1:], (0, 0))
+
+        # Sea of Serenity, Werith's Wayhouse, Temple of Breas, and Midgaard wings: 0 bends.
+        for label in (
+            "Eclipse Sea of Serenity",
+            "CAW/SC  Werith's Wayhouse",
+            "Werith's Wayhouse: Interior",
+            "Dresden: Temple of Breas",
+            "Ruins of Midgaard: Outer Forest",
+            "Ruins of Midgaard: South Concourse",
+            "Ruins of Midgaard: Midgaard Park",
+            "Ruins of Midgaard: Temple of Mota",
+            "Ruins of Midgaard: Midgaard River",
+        ):
+            self.assertEqual(non_self_bends(area_id(label)), [], f"{label} should have 0 bends")
+
+        # The Land of Oz: Haunted Forest split leaves main Oz with 0 stretches >= 3.
+        oz_id = area_id("The Land of Oz")
+        self.assertEqual(stretch_counts(oz_id)[:2], (0, 0))
+        self.assertIn("Land of Oz: Haunted Forest", names.values())
+
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are
         a mark in the room and no line (TMapPainter.cpp)."""
