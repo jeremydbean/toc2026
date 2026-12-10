@@ -40473,3 +40473,14 @@
 1796861369	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 19 (9/17 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 5), 2110 experience, 0 quest points.	-	+
 1796861369	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	sleep		You go to sleep.	-	-
 1796861387	laid	-	0	0	-	913	component	65	a dragon's scale	5144	drow1.are	scatter
+1796861393	area	Ravagger	15	4207	dresden.are	-	dresden.are	-1	login
+1796861396	cleared	-	0	0	-	885	herb	34	an amaranth plant	799	0	scatter	mob 2435	(mobile_update)	0	-
+1796861410	cmd	Ravagger	15	4207	dresden.are	sleeping	93	0	-	stand		You wake and stand up.	-	-
+1796861411	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796861413	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	who		[15 Human   Monk  ] Ravagger the Initiate Monk // [20 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 2	-	-
+1796861418	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796861420	cmd	Ravagger	15	4202	dresden.are	standing	93	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796861421	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796861424	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	who		[15 Human   Monk  ] Ravagger the Initiate Monk // [20 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 2	-	-
+1796861448	cmd	Ravagger	15	4207	dresden.are	standing	93	0	-	inventory		You are carrying: //      a knight's lance //      a pawn's potion	-	-
+1796861448	laid	-	0	0	-	915	component	54	eye of newt	4015	moria.are	scatter
