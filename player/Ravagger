@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796942806
+LogO 1796942822
 Vers 4
 Prom ~
 Race human~
@@ -18,24 +18,24 @@ FeatUsed 176
 FeatHint 641
 ChangesSeen ~
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban restore:death:c6b1b2be6021102~
 AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
 Levl 22
-Plyd 41743
+Plyd 41759
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 SkillDamage 9 135 22
 MeleeRatio 973 135
 Scro 22
-Room 5652
+Room 4216
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  32 279 953 953 226 226
+HMV  1 287 714 953 169 226
 NewGold 380
 NewPlat 12
 NewCopp 2345
@@ -49,7 +49,7 @@ PkRec 0
 PkGiv 0
 AchKills 176
 AchQuests 0
-AchDeaths 6
+AchDeaths 7
 AchExplore 0
 AchMaps 0
 AchCompass 0
@@ -87,6 +87,7 @@ Achv landmarks-10 1796861607
 Achv wings-of-mercy 1795210520
 Achv disaster-flood 1796517708
 Achv close-call-flee 1796520160
+Achv close-call-divine 1796942807
 Achv funny-sleepwalk 1795146863
 Achv funny-flee-nothing 1795923316
 Achv maps-1 1795921565
@@ -104,7 +105,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 1110-1112 2104-2105 2107 2430 2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4458 5101-5107 6000 6002 6600-6608 7002 7520-7521 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 25104 25106 25110 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1110-1112 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4450 4452 4456-4459 4468 4600 4801 5101-5107 5619-5620 6000 6002-6003 6005 6102-6103 6600-6608 7000 7002 7005-7006 7500-7501 7504-7505 7508 7515 7520-7521 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9542-9543 9562 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 25104 25106 25110 28114 28120 28122 ~
-LastOut  1796942806
+LastOut  1796942822
 Rested 2207 0
 Daily 0 0 0 0 0
 SesLogin 1796861393
@@ -116,10 +117,8 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 109
-Exp  47964
+Exp  47923
 Act  252
-AfBy 3678908
-AfBy2 4106
 Comm 24608
 Mounted 0
 On_Quest 0
@@ -146,17 +145,14 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  5
 Trai 3
 Tutorial 0 1606156
 HeraldPamphlet 1
-Save  -8
 Alig  175
-Hit   42
-Dam   54
-ACs -34 -37 -45 16
+ACs 100 100 100 100
 Attr 18 18 18 18 21 10
-AMod 22 28 28 23 24 0
+AMod 0 0 0 0 0 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
 Titl  the Monk of the Path~
 Pnts 40
@@ -188,394 +184,6 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'empower'  20  26  50  16          0          0
-AffD 'empower'  21  26 -100  17          0          0
-AffD 'empower'  22  26  20  19          0          0
-AffD 'empower'  21  26  20  18          0          0
-AffD 'empower'  21  26  15   5          0          0
-AffD 'empower'  22  26  11   2          0          0
-AffD 'empower'  21  26  15   4          0          0
-AffD 'empower'  21  26  15   3          0          0
-AffD 'giant strength'  21  26  15   1          0          0
-AffD 'divine protection'  21  26   0   0          0       4096
-AffD 'fire shield'  22  26   0   0          0          8
-AffD 'protection evil'  22  26   0   0       8192          0
-AffD 'pass door'  22  26   0   0    1048576          0
-AffD 'fly'  21  26   0   0     524288          0
-AffD 'haste'  22  26   4   2    2097152          0
-AffD 'sanctuary'  20  26   0   0        128          0
-AffD 'empower'  21  26   0   0          0          0
-AffD 'shroud'  70  26 -35  17          0          0
-AffD 'power gloves'  69  26  21  19          0          0
-AffD 'detect evil'  70  26   0   0          4          0
-AffD 'detect good'  69  26   0   0          0          2
-AffD 'detect magic'  69  26   0   0         16          0
-AffD 'detect hidden'  69  26   0   0         32          0
-AffD 'detect invis'  69  26   0   0          8          0
-AffD 'infravision'  67  26   0   0        512          0
-AffD 'frenzy'  69  26 110  17          0          0
-AffD 'frenzy'  70  26  11  19          0          0
-AffD 'frenzy'  68  26  11  18          0          0
-AffD 'giant strength'  68  26   4   1          0          0
-AffD 'divine protection'  67  26   0   0          0       4096
-AffD 'fire shield'  69  26   0   0          0          8
-AffD 'protection evil'  70  26   0   0       8192          0
-AffD 'pass door'  70  26   0   0    1048576          0
-AffD 'fly'  68  26   0   0     524288          0
-AffD 'haste'  69  26   4   2    2097152          0
-AffD 'sanctuary'  69  26   0   0        128          0
-AffD 'shield'  70  26 -20  17          0          0
-AffD 'bless'  69  26  -8  24          0          0
-AffD 'bless'  70  26   8  18          0          0
-AffD 'armor'  70  26 -20  17          0          0
-End
-
-#O
-Vnum 3009
-Nest 0
-Wear -1
-Cost 10000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3009
-Nest 0
-Wear -1
-Cost 10000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3009
-Nest 0
-Wear -1
-Cost 10000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3009
-Nest 0
-Wear -1
-Cost 10000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3705
-Nest 0
-Wear 4
-Cost 0
-Cond 99
-Repd 0
-End
-
-#O
-Vnum 3715
-Nest 0
-Wear 17
-Cost 0
-Cond 96
-Repd 0
-End
-
-#O
-Vnum 3052
-Nest 0
-Wear 15
-Lev  5
-Cost 5100
-Cond 97
-Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine band common~
-ShD  a Fine band~
-Desc A Fine band lies here.~
-Wear 2
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe fine band common provenance~ a Fine band, item level 11.
-Quality: common; made for a monk.
-Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-05; serial 1796514551000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear 8
-Lev  11
-Cost 56144
-Cond 98
-Repd 0
-Val  2 2 2 2 0
-ExDe plain sandals common provenance~ Plain sandals, item level 11.
-Quality: common; made for a monk.
-Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-05; serial 1796514698000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ring magic~
-ShD  a ring~
-Desc A ring lies here.~
-ExtF 64
-Wear 1
-Lev  13
-Cost 132704
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe ring magic provenance~ a ring, item level 13.
-Quality: magic; made for a monk.
-Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-06; serial 1796515318000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear 7
-Lev  13
-Cost 66352
-Cond 76
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 13.
-Quality: common; made for a monk.
-Found by Ravagger on floor 2 of Vaults of the Last Vigil (run 9), 2026-12-06; serial 1796517581000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gloves hawk magic~
-ShD  Grim gloves of the Hawk~
-Desc Grim gloves of the Hawk lie here.~
-ExtF 64
-Wear 9
-Lev  14
-Cost 142912
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 14 -1 1 19 0 0
-Affect -1 14 -1 1 2 0 0
-Affect -1 14 -1 1 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe grim gloves hawk magic provenance~ Grim gloves of the Hawk, item level 14.
-Quality: magic; made for a monk.
-Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796519594000.
-~
-End
-
-#O
-Vnum 3716
-Nest 0
-Wear 0
-Cost 2
-Cond 95
-Repd 0
-Val  0 0 48 0 0
-End
-
-#O
-Vnum 3503
-Nest 0
-Wear 3
-Lev  3
-Cost 24
-Cond 75
-Repd 0
-Affect -1 3 -1 -1 5 0 0
-End
-
-#O
-Vnum 3504
-Nest 0
-Wear 14
-Lev  7
-Cost 33000
-Cond 90
-Repd 0
-End
-
-#O
-Vnum 39805
-Nest 0
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 616
-Nest 0
-Wear 5
-Lev  11
-Cost 80
-Cond 100
-Repd 0
-Val  5 5 6 0 0
-End
-
-#O
-Vnum 1108
-Nest 0
-Wear 13
-Lev  14
-Cost 10000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 25109
-Nest 0
-Wear 10
-Lev  19
-Cost 1000000
-Cond 100
-Repd 0
-Val  6 5 7 0 0
-Affect -1 19 -1 -8 13 0 0
-End
-
-#O
-Vnum 3718
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3718
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3138
-Nest 0
-Wear -1
-Cost 48
-Cond 90
-Repd 0
-Val  20 11 0 0 0
-End
-
-#O
-Vnum 25106
-Nest 0
-Wear 12
-Lev  17
-Cost 10000000
-Cond 100
-Repd 0
-Val  7 6 7 0 0
-End
-
-#O
-Vnum 5111
-Nest 0
-Wear 6
-Lev  12
-Cost 24000000
-Cond 100
-Repd 0
-Affect -1 12 -1 1 24 0 0
-End
-
-#O
-Vnum 6114
-Nest 0
-Wear -1
-Lev  1
-Cost 160
-Cond 100
-Repd 0
-Affect -1 1 -1 1 2 0 0
-Affect -1 1 -1 1 22 0 0
 End
 
 #END

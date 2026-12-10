@@ -42488,3 +42488,9 @@
 1796942806	laid	-	0	0	-	1055	herb	50	a head of cabbage	15092	campus.are	scatter
 1796942806	laid	-	0	0	-	1056	herb	52	an asparagus shoot	15125	campus.are	scatter
 1796942807	achieved	Ravagger	22	5652	tarin.are	close-call-divine	15	405	(violence)
+1796942817	cmd	Ravagger	22	5652	tarin.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1796942819	cmd	Ravagger	22	5652	tarin.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1796942820	cmd	Ravagger	22	5652	tarin.are	fighting	6	0	fight	flee		PANIC! You couldn't escape!	-	-
+1796942822	cmd	Ravagger	22	5652	tarin.are	fighting	6	0	fight	flee		PANIC! You couldn't escape!	-	-
+1796942822	death	Ravagger	22	5652	tarin.are	mob 5619 the undead wolf	killer_lvl=33 last=30 blast hp_before=18 from=5619 age=0s big=46 blast from=5619 age=15s max_hp=279 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=81 burst_secs=6 cause=(violence)
+1796942822	area	Ravagger	22	4216	dresden.are	tarin.are	dresden.are	132	death
