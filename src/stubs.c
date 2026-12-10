@@ -819,6 +819,7 @@ int grant_psionics( CHAR_DATA *ch, int chance, bool force_grant )
     {
         char note[MAX_STRING_LENGTH];
 
+        ch->pcdata->psi_notice = 0;
         snprintf( note, sizeof(note),
                   "%s was granted psionics at level %d: %s.",
                   ch->name, ch->level, granted );

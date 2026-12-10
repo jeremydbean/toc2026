@@ -1335,6 +1335,8 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
         fprintf( fp, "Turkey %d\n", ch->pcdata->turkey_year );
     fprintf( fp, "PsiSpec %s~\n", ch->pcdata->psionic_grant_spec ? ch->pcdata->psionic_grant_spec : "" );
     fprintf( fp, "PsiKnown %s~\n", ch->pcdata->psionic_known ? ch->pcdata->psionic_known : "" );
+    if ( ch->pcdata->psi_notice > 0 )
+        fprintf( fp, "PsiNotice %d\n", ch->pcdata->psi_notice );
     if ( ch->pcdata->black_market_stock != 0 )
         fprintf( fp, "BlackMarket %ld %s~\n", ch->pcdata->black_market_stock,
                  ch->pcdata->black_market_bought ? ch->pcdata->black_market_bought : "" );
@@ -5297,6 +5299,13 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
             KEY( "PsiGrant",    ch->pcdata->psionic_grant_pending, sh_int_clamp( fread_number( fp ) ) );
             KEYS( "PsiSpec",     ch->pcdata->psionic_grant_spec );
             KEYS( "PsiKnown",    ch->pcdata->psionic_known );
+	    if ( !str_cmp( word, "PsiNotice" ) )
+	    {
+		int n = fread_number( fp );
+		ch->pcdata->psi_notice = (sh_int)(URANGE( 0, n, 100 ));
+		fMatch = true;
+		break;
+	    }
 	    if ( !str_cmp( word, "PoolCarry" ) )
 	    {
 		/* Read into locals first, then held well inside what the wide

@@ -546,6 +546,67 @@ void web_notice_login( CHAR_DATA *ch )
 }
 
 /*
+ * Untrained psionics reminder (owner, Dec 9, 2026): if a mortal awakens
+ * psionic powers and leaves them sitting at 1% without practising any of
+ * them, remind them at up to PSI_NOTICE_TIMES logins (once at least one
+ * power is trainable at their level) how rare psionics are and how to
+ * reach Salir to train them. Stops immediately once any power is trained
+ * past 1%, or after PSI_NOTICE_TIMES logins. Saved as PsiNotice.
+ */
+#define PSI_NOTICE_TIMES    3
+
+void psionic_notice_login( CHAR_DATA *ch )
+{
+    TEXT_BOX *box;
+    char line[MAX_STRING_LENGTH];
+    int sn;
+    int trained = 0;
+    int ready_now = 0;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL
+    ||   is_staff( ch )
+    ||   ch->pcdata->psionic <= 0
+    ||   ch->pcdata->psi_notice >= PSI_NOTICE_TIMES )
+        return;
+
+    for ( sn = 0; sn < MAX_SKILL; sn++ )
+    {
+        if ( skill_table[sn].name == NULL || !is_psionic_sn( sn ) )
+            continue;
+        if ( ch->pcdata->learned[sn] > 1 )
+        {
+            trained++;
+            break;
+        }
+        if ( ch->pcdata->learned[sn] == 1
+        &&   ch->class >= 0 && ch->class < MAX_CLASS
+        &&   ch->level >= skill_table[sn].skill_level[ch->class] )
+            ready_now++;
+    }
+
+    if ( trained > 0 || ready_now == 0 )
+        return;
+
+    if ( ( box = tbox_new( ) ) == NULL )
+        return;
+
+    ch->pcdata->psi_notice++;
+    tbox_rule( box );
+    tbox_text( box, "{0FPSIONICS:{00 a rare gift waits untrained" );
+    snprintf( line, sizeof(line),
+              "Few mortals ever awaken psionic powers, and %d of yours %s",
+              ready_now, ready_now == 1 ? "is" : "are" );
+    tbox_text( box, "%s", line );
+    tbox_text( box, "still sitting untrained at 1%% at your level." );
+    tbox_text( box, "Seek out Salir, The Monk of the Way in the Astral Plane:" );
+    tbox_text( box, "{0FWALKTO SALIR{00 takes you straight to him, then {0FPRACTICE{00." );
+    tbox_text( box, "{0FSKILLS{00 lists your powers; {0FHELP PSIONICS{00 explains them." );
+    tbox_rule( box );
+    send_to_char( "\n\r", ch );
+    tbox_send( box, ch );
+}
+
+/*
  * UPDATE         the page (HELP UPDATE).
  * UPDATE CLEAR   no more login alert for this update; UPDATE OK the same.
  */

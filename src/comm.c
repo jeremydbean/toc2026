@@ -5265,6 +5265,9 @@ case CON_DEFAULT_CHOICE:
 	    /* timesofchaos.com: a small box at a character's first three
 	       logins from Dec 6, 2026, then never (changes.c). */
 	    web_notice_login( ch );
+	    /* Untrained psionics: remind mortals up to three logins once a
+	       granted power is trainable at their level (changes.c). */
+	    psionic_notice_login( ch );
 	    /* The immortal full kit: every skill and spell at 100% from
 	       level 66, by level (handler.c), and put back below it; a file
 	       from before its snapshots gets one (abilities.c). */

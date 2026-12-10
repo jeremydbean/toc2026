@@ -6012,6 +6012,7 @@ void do_remort( CHAR_DATA *ch, char *arg)
     ch->pcdata->perm_mana = 200 * UMAX(1,ch->pcdata->num_remorts);
     ch->pcdata->perm_move = 200 * UMAX(1,ch->pcdata->num_remorts);
    ch->pcdata->psionic = 0;
+   ch->pcdata->psi_notice = 0;
    ch->pcdata->pk_state = 0;
    if (ch->pcdata->num_remorts >= 1)
    {

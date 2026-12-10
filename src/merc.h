@@ -2859,6 +2859,9 @@ struct  pc_data
     /* Logins that have shown the timesofchaos.com notice (changes.c,
        WEB_NOTICE_TIMES). Saved as WebNotice, case 'W'. */
     sh_int web_notice;
+    /* Logins that have shown the untrained-psionics reminder (changes.c,
+       PSI_NOTICE_TIMES). Saved as PsiNotice, case 'P'. */
+    sh_int psi_notice;
     /* First-login welcome pending for a website-created character (NEWBIE INFO
        + Mudlet notice). Saved as WebWelcome 1 until shown once, case 'W'. */
     bool web_welcome;
@@ -5290,6 +5293,7 @@ void    walkto_load      ( void );
 void    changes_load     ( void );
 void    update_alert_login( CHAR_DATA *ch, bool new_character );
 void    web_notice_login    ( CHAR_DATA *ch );
+void    psionic_notice_login( CHAR_DATA *ch );
 const char *big_update_id( void );
 void    bug_replies_post ( void );   /* bugreply.c: notes answering reports */
 bool    bug_reply_now ( CHAR_DATA *staff, const char *given_id, const char *player,

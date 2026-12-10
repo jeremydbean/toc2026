@@ -9727,3 +9727,8 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - **`WHERE CORPSE` & `AREAS` (`src/act_info.c`, `src/db.c`):** `where_corpses` now prints the area name and `WALKTO <name>` route for non-dungeon corpses (`Your corpse lies in <room>.  (Area: ...; WALKTO ...)`), keeping the prefix expected by `tests/test_dungeon_core.py`. `do_areas` now accepts `<level>`, `<min> <max>`, `<min> to <max>`, or `<min>-<max>` via `walkto_area_level_range`.
 - **Color default verified:** new characters already start with `ch->pcdata->color = true` (`src/save.c:3200,3451`), `dnew->color = true` (`src/comm.c:2403`), and `color: true` in `creation.json`.
 - **Tests:** `tests/test_player_qol_commands.py`.
+
+## Untrained psionics login reminder (Dec 9, 2026)
+- `psionic_notice_login` (`src/changes.c`, called in `src/comm.c` right after `web_notice_login`): reminds non-staff mortals with `pcdata->psionic > 0` up to `PSI_NOTICE_TIMES` (3) logins when all their psionic powers are still untrained (`learned <= 1`) and at least one power is trainable at their current level (`learned == 1` and `level >= skill_level[class]`). Uses `tbox_*` to note the rarity and point them to `WALKTO SALIR` + `PRACTICE`.
+- Count is persisted as `PsiNotice` (`pcdata->psi_notice` in `src/merc.h` / `src/save.c`, case `'P'`), reset to 0 on a fresh awakening (`added > 0` in `grant_psionics`, `src/stubs.c`) and on `do_remort` (`src/act_info.c`). Stops immediately once any psionic power is trained past 1%.
+- Test: `tests/test_psionic_notice.py`.

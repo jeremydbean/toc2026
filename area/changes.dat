@@ -5,6 +5,13 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261209psinotice 2026-12-09
+Mortals who awaken psionic powers and leave them untrained at 1% now
+see a boxed reminder at login (up to three times once a power is
+trainable at their level) noting how rare psionics are and pointing
+them to WALKTO SALIR to practice them.  Training any psionic power
+past 1% stops the reminder right away.
+
 @ 20261209qolreplies 2026-12-09
 DROP, GET, PUT, STASH and SACRIFICE now accept 'all <keyword>' as well
 as 'all.<keyword>' (so DROP ALL SWORD drops only swords, never your

@@ -13,7 +13,10 @@ Use `skills` to see which powers the current character knows and `help
 
 Psionic powers are practiced with **Salir the Monk**, who hovers in the Study
 of the Sage in the Astral Plane (room 7599). `walkto salir` walks you to him
-from wherever you stand.
+from wherever you stand. If a mortal awakens psionics and leaves every power
+untrained at 1%, the game shows a boxed reminder at up to three logins once at
+least one power is trainable at their level (stopping immediately once any
+psionic power is practiced past 1%).
 
 ## Disciplines
 
