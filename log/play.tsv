@@ -41765,3 +41765,18 @@
 1796865962	laid	-	0	0	-	1171	component	54	eye of newt	2167	hood.are	scatter
 1796866023	laid	-	0	0	-	1172	herb	43	a sprig of hyssop	7572	astral.are	scatter
 1796866023	laid	-	0	0	-	1173	component	73	a roper's tentacle	13037	lakes.are	scatter
+1796866046	cmd	Ravagger	22	7595	astral.are	standing	79	0	-	kick		You aren't fighting anyone.	-	-
+1796866047	cmd	Ravagger	22	7595	astral.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1796866048	cmd	Ravagger	22	7595	astral.are	standing	79	0	-	look		A meditation chamber //   The chamber is sparse and dimly lit, its walls bare save for a disturbing picture. A sense of focused mental discipline permeates the air. // [Exits: (north)]	-	+
+1796866053	cmd	Ravagger	22	7595	astral.are	standing	79	0	-	consider	ac	An acolyte of the way is a little below your level. // An acolyte of the way has about half your hit points. // Blow for blow, you would need about 8 rounds to bring an acolyte of the way down; he would need over a hundred rounds for you.	-	+
+1796866055	cmd	Ravagger	22	7595	astral.are	standing	79	0	-	scan		You don't see anything near you.	-	-
+1796866057	cmd	Ravagger	22	7595	astral.are	standing	79	0	-	open	n	Ok.	-	-
+1796866058	cmd	Ravagger	22	7593	astral.are	standing	79	0	-	north		A corner of the temple //   This is the southwest corner of the temple. Exits lead north and east, // and a door lies to the south.	-	+
+1796866060	cmd	Ravagger	22	7593	astral.are	standing	79	0	-	scan		an acolyte of the way              -to the South.	-	-
+1796866063	cmd	Ravagger	22	7591	astral.are	standing	79	0	-	north		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
+1796866066	cmd	Ravagger	22	7591	astral.are	standing	79	0	-	scan		You don't see anything near you.	-	-
+1796866068	cmd	Ravagger	22	7591	astral.are	standing	79	0	-	open	w	Ok.	-	-
+1796866069	cmd	Ravagger	22	7596	astral.are	standing	79	0	-	west		A foul dungeon //   This small room is very dark. As you shuffle around, the sound of old // bones can be heard crunching under your feet.	-	+
+1796866072	laid	-	0	0	-	1176	herb	53	a huckleberry	29103	korzath1.are	scatter
+1796866072	laid	-	0	0	-	1177	herb	50	a head of cabbage	29031	korzath1.are	scatter
+1796866074	cmd	Ravagger	22	7596	astral.are	fighting	78	0	fight	kick		Your kick hits an intellect devourer.	-	-
