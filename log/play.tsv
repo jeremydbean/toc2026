@@ -40555,3 +40555,26 @@
 1796861595	laid	-	0	0	-	928	component	66	a strand of hair	2025	catacomb.are	scatter
 1796861598	cmd	Ravagger	15	2487	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1796861599	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	east		It is pitch black ... 	-	-
+1796861602	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	list		You can't do that here.	-	-
+1796861604	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796861605	cmd	Ravagger	15	2487	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861607	area	Ravagger	15	4810	casino.are	dresden.are	casino.are	16	south
+1796861607	achieved	Ravagger	15	4810	casino.are	visit-casino	5	260	south
+1796861607	achieved	Ravagger	15	4810	casino.are	landmarks-10	20	280	south
+1796861607	cmd	Ravagger	15	4810	casino.are	standing	100	0	-	south		                    ACHIEVEMENT EARNED // Feeling Lucky  +5 points // Step into the Lucky Dragon Casino.	-	+
+1796861617	area	Ravagger	15	2487	dresden.are	casino.are	dresden.are	10	north
+1796861617	cmd	Ravagger	15	2487	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861621	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	east		It is pitch black ... 	-	-
+1796861622	cmd	Ravagger	15	2508	dresden.are	standing	100	0	-	north		It is pitch black ... 	-	-
+1796861624	cmd	Ravagger	15	2508	dresden.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796861627	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	south		It is pitch black ... 	-	-
+1796861628	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	sw		Alas, you cannot go that way.	-	-
+1796861631	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796861632	cmd	Ravagger	15	2487	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861634	cmd	Ravagger	15	2484	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861636	area	Ravagger	15	4	limbo.are	dresden.are	limbo.are	19	east
+1796861636	cmd	Ravagger	15	4	limbo.are	standing	100	0	-	east		The First National Bank of Dresden. //   The first thing you notice upon entering this place is how // white everything seems to be.  The chairs are white, the walls and floor are	-	+
+1796861638	area	Ravagger	15	2484	dresden.are	limbo.are	dresden.are	2	west
+1796861638	cmd	Ravagger	15	2484	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861638	cmd	Ravagger	15	2481	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861641	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	east		Smithy. //   You enter a short stone structure that has more than one chimney coming out // of the room.  Inside you see 3 large hearths where apprentices are learning	-	+
