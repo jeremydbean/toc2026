@@ -42199,3 +42199,21 @@
 1796941135	cmd	Ravagger	22	7582	astral.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
 1796941136	laid	-	0	0	-	1001	component	59	a patch of lycanthrope fur	2928	firenewt.are	scatter
 1796941138	cmd	Ravagger	22	7587	astral.are	standing	100	0	-	west		A hallway //   This is a hallway leading off to the East and West.  A strange mist covers // the floor, and a door is to the north.	-	+
+1796941143	cmd	Ravagger	22	7587	astral.are	standing	100	0	-	open	n	Ok.	-	-
+1796941143	cmd	Ravagger	22	7589	astral.are	standing	100	0	-	north		A meditation chamber //   Pillows are arranged in a neat order here.  This seems like a good place // to relax and gather your thoughts.	-	+
+1796941146	cmd	Ravagger	22	7589	astral.are	standing	100	0	-	consider	ac	An acolyte of the way is a little below your level. // An acolyte of the way has about twice your hit points. // Blow for blow, you would need about 27 rounds to bring an acolyte of the way down; he would need about 27 rounds for you.	-	+
+1796941148	cmd	Ravagger	22	7587	astral.are	standing	100	0	-	south		A hallway //   This is a hallway leading off to the East and West.  A strange mist covers // the floor, and a door is to the north.	-	+
+1796941151	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	west		A corner of the temple //   This is the northwest corner of the temple.  A door is too the north, and // exits lead to the south and east.	-	+
+1796941153	refused	Ravagger	22	7592	astral.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796941154	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	north		The door is closed.	-	-
+1796941156	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	open	n	Ok.	-	-
+1796941157	cmd	Ravagger	22	7594	astral.are	standing	100	0	-	north		A meditation chamber //   Pillows are scatter about on the floor, and a picture hangs on the wall. // The only exit is to the south	-	+
+1796941159	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	south		A corner of the temple //   This is the northwest corner of the temple.  A door is too the north, and // exits lead to the south and east.	-	+
+1796941163	cmd	Ravagger	22	7594	astral.are	standing	100	0	-	north		A meditation chamber //   Pillows are scatter about on the floor, and a picture hangs on the wall. // The only exit is to the south	-	+
+1796941168	cmd	Ravagger	22	7594	astral.are	standing	100	0	-	look	picture	You do not see that here.	-	-
+1796941175	cmd	Ravagger	22	7594	astral.are	standing	100	0	-	look	wall	You do not see that here.	-	-
+1796941178	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	south		A corner of the temple //   This is the northwest corner of the temple.  A door is too the north, and // exits lead to the south and east.	-	+
+1796941180	cmd	Ravagger	22	7591	astral.are	standing	100	0	-	south		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
+1796941181	laid	-	0	0	-	1004	herb	43	a sprig of hyssop	29445	world.are	scatter
+1796941183	cmd	Ravagger	22	7591	astral.are	standing	100	0	-	open	w	Ok.	-	-
+1796941185	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	west		A foul dungeon //   This small room is very dark. As you shuffle around, the sound of old // bones can be heard crunching under your feet.	-	+
