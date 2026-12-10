@@ -41105,3 +41105,13 @@
 1796863290	cmd	Ravagger	16	1110	shire.are	standing	94	0	-	look		Sheriff Post of the Eastern Shire //   You are in the Sheriff Post which acts as the nucleus for the three sheriffs // of the Eastern Shire.  As you examine the sheriffs on duty, you come to realize	-	+
 1796863291	cmd	Ravagger	16	1111	shire.are	standing	94	0	-	east		Thain's Office //   You stand inside the office of the Thain, the police protectorate of the // great Shire.  The Thain has sworn to protect the Shire from all thieves and	-	+
 1796863295	cmd	Ravagger	16	1111	shire.are	standing	94	0	-	kill	th	Your punch DISEMBOWELS the Thain! // Your punch wounds the Thain. // Your punch hits the Thain.	-	-
+1796863297	skill	Ravagger	16	1111	shire.are	hand to hand	83	84	success	(violence)
+1796863302	cmd	Ravagger	16	1111	shire.are	fighting	94	0	fight	kill	th	You do the best you can!	-	-
+1796863303	level	Ravagger	17	1111	shire.are	16	17	Monk 	0	36851	231	(violence)
+1796863303	got	Ravagger	17	1111	shire.are	1113	a bardiche	weapon	12	10000000	autoloot	corpse of the Thain
+1796863303	got	Ravagger	17	1111	shire.are	616	a leather vest	armor	11	80	autoloot	corpse of the Thain
+1796863303	got	Ravagger	17	1111	shire.are	1108	the thain girth	armor	14	10000000	autoloot	corpse of the Thain
+1796863303	coin	Ravagger	17	1111	shire.are	+8700	loot	autoloot	corpse of the Thain	8857036
+1796863303	coin	Ravagger	17	1111	shire.are	+36	loot	autoloot	corpse of the Thain	8857072
+1796863303	coin	Ravagger	17	1111	shire.are	+420000	loot	autoloot	corpse of the Thain	9277072
+1796863303	coin	Ravagger	17	1111	shire.are	+28	loot	(violence)	corpse of the Thain	9277100
