@@ -586,7 +586,6 @@ const	struct	cmd_type	cmd_table	[] =
     /* Looking for a group, and helpers (lfg.c): last, so nothing moves. */
     { "lfg",            do_lfg,         POS_DEAD,        0,  LOG_NORMAL, 1 },
     { "helper",         do_helper,      POS_DEAD,        0,  LOG_NORMAL, 1 },
-    { "hints",          do_hints,       POS_DEAD,        0,  LOG_NORMAL, 1 },
     /* Text for reading aloud (act_info.c): last, so nothing moves. */
     { "screenreader",   do_screenreader, POS_DEAD,       0,  LOG_NORMAL, 1 },
     /* The creator's dice (fate.c): near the end, so nothing moves. */
@@ -661,6 +660,8 @@ const	struct	cmd_type	cmd_table	[] =
     /* Dungeons: Mirabel's IDENTIFY for hidden affixes (jeweler.c); last, so
        ID/IDE stays IDEA. */
     { "identify",       do_identify,    POS_RESTING,     0,  LOG_NORMAL, 1 },
+    /* Feature-discovery hints (changes.c); last, so no shorter word moves. */
+    { "hints",          do_hints,       POS_DEAD,        0,  LOG_NORMAL, 1 },
 /* End of list. */
     { "",		0,		POS_DEAD,	 0,  LOG_NORMAL, 0 }
 };
