@@ -40578,3 +40578,8 @@
 1796861638	cmd	Ravagger	15	2484	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1796861638	cmd	Ravagger	15	2481	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1796861641	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	east		Smithy. //   You enter a short stone structure that has more than one chimney coming out // of the room.  Inside you see 3 large hearths where apprentices are learning	-	+
+1796861646	laid	-	0	0	-	932	herb	50	a head of cabbage	670	ofcol.are	scatter
+1796861646	laid	-	0	0	-	933	herb	45	a sarsaparilla vine	601	ofcol.are	scatter
+1796861646	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 5     1p 50g] a small wooden shield. // [10     5p 75g] a large metal shield.	-	+
+1796861654	state	Ravagger	15	2490	dresden.are	lvl=15 hp=199/199 mana=595/595 mv=101/201 align=101 exp=33039 coin=10035364 bank=0 qp=109 prac=21 train=2 stash=0/50 remorts=0
+1796861654	cmd	Ravagger	15	2490	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          15 | Class:      Monk | // | Played:    9 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
