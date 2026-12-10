@@ -42397,3 +42397,22 @@
 1796942536	cmd	Ravagger	22	4204	dresden.are	standing	100	0	-	walkto	hermie	You set off for Hermie, about 6 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1796942537	laid	-	0	0	-	1042	component	86	an inert gelatinous cube	29294	korzath2.are	scatter
 1796942540	rare-seen	Ravagger	22	2401	dresden.are	hermie	98	1044	arrive
+1796942543	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	buff		Hermie says 'All of it free.  Anything on this list:' //   armor             bless             shield           //   stoneskin         sanctuary         haste           	-	+
+1796942554	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	buff	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1796942560	state	Ravagger	22	2401	dresden.are	lvl=22 hp=279/279 mana=953/953 mv=226/226 align=179 exp=47974 coin=15780157 bank=0 qp=109 prac=0 train=3 stash=0/50 remorts=0
+1796942560	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          22 | Class:      Monk | // | Played:   11 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796942562	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796942565	rare-passed	Ravagger	22	4649	dresden.are	hermie	98	1044	25	left
+1796942565	cmd	Ravagger	22	4649	dresden.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1796942567	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	up		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796942573	cmd	Ravagger	22	2405	dresden.are	standing	100	0	-	west		Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1796942573	cmd	Ravagger	22	2433	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1796942574	cmd	Ravagger	22	2434	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796942576	cmd	Ravagger	22	2435	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796942576	cmd	Ravagger	22	2436	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796942577	cmd	Ravagger	22	2437	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796942578	cmd	Ravagger	22	2438	dresden.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1796942579	cmd	Ravagger	22	2439	dresden.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1796942581	area	Ravagger	22	6000	haon.are	dresden.are	haon.are	1029	west
+1796942581	cmd	Ravagger	22	6000	haon.are	standing	100	0	-	west		The edge of the forest //   You are standing at the eastern edge of a big forest.  To the east is the // West Gate of Dresden and to the west is a narrow trail, leading in through	-	+
+1796942582	cmd	Ravagger	22	6001	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
