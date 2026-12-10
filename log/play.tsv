@@ -42423,3 +42423,14 @@
 1796942592	cmd	Ravagger	22	6100	haon.are	standing	100	0	-	west		A narrow trail through the deep, dark forest //   You are on a narrow trail winding its way between the enormous, grey trunks. // The crowns of the trees must be very dense, as they leave the forest floor in	-	+
 1796942597	refused	Ravagger	22	6100	haon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
 1796942598	laid	-	0	0	-	1046	component	83	a vial of thessalhydra venom	9507	newthalo.are	scatter
+1796942600	cmd	Ravagger	22	6100	haon.are	standing	100	0	-	consider	shar	Don't even think about it.	-	-
+1796942609	got	Ravagger	22	6100	haon.are	6114	an iron ring	armor	1	160	autoloot	corpse of Shargugh
+1796942609	coin	Ravagger	22	6100	haon.are	+200	loot	autoloot	corpse of Shargugh	15780357
+1796942609	coin	Ravagger	22	6100	haon.are	+68	loot	autoloot	corpse of Shargugh	15780425
+1796942609	coin	Ravagger	22	6100	haon.are	+60000	loot	autoloot	corpse of Shargugh	15840425
+1796942609	coin	Ravagger	22	6100	haon.are	+20	loot	kill	corpse of Shargugh	15840445
+1796942609	cmd	Ravagger	22	6100	haon.are	standing	100	2	-	kill	shar	Your punch *** DEVASTATES *** Shargugh! // Your punch *** DEVASTATES *** Shargugh! // Your punch *** DEVASTATES *** Shargugh!	-	+
+1796942629	cmd	Ravagger	22	6100	haon.are	standing	100	0	-	inventory		You are carrying: //      (Magical) an iron ring //      a buffalo water skin	-	+
+1796942636	cmd	Ravagger	22	6100	haon.are	standing	100	0	-	compare	ring	A) an iron ring, item level 1 // B) a ring -- Magic, item level 13 (worn) //                        A            B	-	+
+1796942642	cmd	Ravagger	22	6100	haon.are	standing	100	0	-	look		A narrow trail through the deep, dark forest //   You are on a narrow trail winding its way between the enormous, grey trunks. // The crowns of the trees must be very dense, as they leave the forest floor in	-	+
+1796942644	cmd	Ravagger	22	6100	haon.are	standing	100	0	-	inventory		You are carrying: //      (Magical) an iron ring //      a buffalo water skin	-	+
