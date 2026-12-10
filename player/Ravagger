@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796862478
+LogO 1796862531
 Vers 4
 Prom ~
 Race human~
@@ -22,14 +22,14 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 15
-Plyd 35723
+Plyd 35776
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 SkillDamage 12 114 15
 MeleeRatio 1009 114
 Scro 22
-Room 4207
+Room 28108
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
 HMV  199 199 595 595 201 201
@@ -92,7 +92,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 2104-2105 2107 2430 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 6000 6002 6600-6608 7002 9201 9205 9401 9403-9406 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4449 4452 4456-4459 4468 4600 4801 6000 6002-6003 6005 6102-6103 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 28114 28120 28122 ~
-LastOut  1796862478
+LastOut  1796862531
 Rested 3225 0
 Daily 0 0 0 0 0
 SesLogin 1796748666
@@ -137,18 +137,20 @@ Prac 21
 Trai 2
 Tutorial 0 1606156
 HeraldPamphlet 1
-Save  -2
+Save  -3
 Alig  101
-ACs 89 100 97 90
+Hit   2
+Dam   1
+ACs 61 67 63 65
 Attr 18 15 13 18 21 10
-AMod 0 0 0 1 0 0
+AMod 0 0 0 2 -1 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
 Titl  the Initiate Monk~
 Pnts 40
 TSex 1
 LLev 1
 HMVP 199 595 184
-Cond 0 11 11
+Cond 0 10 10
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -254,6 +256,326 @@ Vnum 3009
 Nest 0
 Wear -1
 Cost 10000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3705
+Nest 0
+Wear 4
+Cost 0
+Cond 99
+Repd 0
+End
+
+#O
+Vnum 3715
+Nest 0
+Wear -1
+Cost 0
+Cond 96
+Repd 0
+End
+
+#O
+Vnum 29847
+Nest 0
+Wear 6
+Cost 400
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3052
+Nest 0
+Wear 15
+Lev  5
+Cost 5100
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine band common~
+ShD  a Fine band~
+Desc A Fine band lies here.~
+Wear 2
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe fine band common provenance~ a Fine band, item level 11.
+Quality: common; made for a monk.
+Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-05; serial 1796514551000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain sandals common~
+ShD  Plain sandals~
+Desc Plain sandals lie here.~
+Wear 8
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe plain sandals common provenance~ Plain sandals, item level 11.
+Quality: common; made for a monk.
+Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-05; serial 1796514698000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name ring magic~
+ShD  a ring~
+Desc A ring lies here.~
+ExtF 64
+Wear 1
+Lev  13
+Cost 132704
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe ring magic provenance~ a ring, item level 13.
+Quality: magic; made for a monk.
+Found by Ravagger on floor 1 of Vaults of the Last Vigil (run 9), 2026-12-06; serial 1796515318000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
+Wear 7
+Lev  13
+Cost 66352
+Cond 76
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine leggings common provenance~ Fine leggings, item level 13.
+Quality: common; made for a monk.
+Found by Ravagger on floor 2 of Vaults of the Last Vigil (run 9), 2026-12-06; serial 1796517581000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name grim gloves hawk magic~
+ShD  Grim gloves of the Hawk~
+Desc Grim gloves of the Hawk lie here.~
+ExtF 64
+Wear 9
+Lev  14
+Cost 142912
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+Affect -1 14 -1 1 19 0 0
+Affect -1 14 -1 1 2 0 0
+Affect -1 14 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe grim gloves hawk magic provenance~ Grim gloves of the Hawk, item level 14.
+Quality: magic; made for a monk.
+Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796519594000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted cloak junk~
+ShD  a Rusted cloak~
+Desc A Rusted cloak lies here.~
+Wear 12
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe rusted cloak junk provenance~ a Rusted cloak, item level 14.
+Quality: junk; made for a monk.
+Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796519789000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name plain belt common~
+ShD  a Plain belt~
+Desc A Plain belt lies here.~
+Wear -1
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe plain belt common provenance~ a Plain belt, item level 14.
+Quality: common; made for a monk.
+Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796520083000.
+~
+End
+
+#O
+Vnum 3716
+Nest 0
+Wear 0
+Cost 2
+Cond 95
+Repd 0
+Val  0 0 146 0 0
+End
+
+#O
+Vnum 6001
+Nest 0
+Wear -1
+Lev  2
+Cost 16
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3503
+Nest 0
+Wear 3
+Lev  3
+Cost 24
+Cond 75
+Repd 0
+Affect -1 3 -1 -1 5 0 0
+End
+
+#O
+Vnum 3504
+Nest 0
+Wear 14
+Lev  7
+Cost 33000
+Cond 90
+Repd 0
+End
+
+#O
+Vnum 39805
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3718
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3718
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3138
+Nest 0
+Wear -1
+Cost 48
+Cond 90
+Repd 0
+Val  20 7 0 0 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
 Cond 100
 Repd 0
 End

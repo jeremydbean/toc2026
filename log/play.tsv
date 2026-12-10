@@ -40709,3 +40709,45 @@
 1796862440	cmd	Ravagger	15	8	limbo.are	standing	100	13	-	say	I don't see the route in the context to my corpse	You say 'I don't see the route in the context to my corpse' // The Oracle gazes at you, then closes her eyes, considering your question.	-	-
 1796862478	cmd	Ravagger	15	8	limbo.are	standing	100	7	-	say	I don't see the route in the context to my corpse	You say 'I don't see the route in the context to my corpse' // The Oracle gazes at you, then closes her eyes, considering your question.	-	-
 1796862483	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	wizinvis		You slowly fade back into existence.	-	-
+1796862498	area	Killuminati	70	8	limbo.are	dungeon.are	limbo.are	107	goto
+1796862498	cmd	Killuminati	70	8	limbo.are	standing	100	0	-	goto	rava	The Oracle's Sanctum // [Room: 8]     [Sector: Inside]     [Flags: No_Mob Indoors Safe Solitary No_Recall] //   Heavy velvet the colour of a bruised plum shuts out every trace of the	-	+
+1796862499	cmd	Killuminati	70	8	limbo.are	standing	100	0	-	(social)		You wave.	-	-
+1796862503	cmd	Ravagger	15	8	limbo.are	standing	100	0	-	(social)		You wave.	-	-
+1796862503	cmd	Killuminati	70	8	limbo.are	standing	100	2	-	owhere	corpse	[  1]                  corpse of Ravagger [   11] in room [28108]. // [  2]                 A half eaten corpse [28106] in room [28126]. // [  3]               the corpse of Evalynn [24206] in coffin ebony [24205], room [24249].	-	+
+1796862512	area	Killuminati	70	28108	azeroth.are	limbo.are	azeroth.are	14	goto
+1796862512	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	goto	28108	Inside a Building // [Room: 28108]     [Sector: Inside]     [Flags: No_Recall] //   Here, new Orcish recruits are being trained in the arts of war. There is	-	+
+1796862515	refused	Ravagger	15	8	limbo.are	standing	100	1	-	(unknown)		Huh? Did you mean TRAIN?	refusal:unknown-command	-
+1796862517	cmd	Killuminati	70	28108	azeroth.are	standing	100	3	-	purge		Room purged.	-	-
+1796862518	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	look		Inside a Building // [Room: 28108]     [Sector: Inside]     [Flags: No_Recall] //   Here, new Orcish recruits are being trained in the arts of war. There is	-	+
+1796862521	area	Ravagger	15	28108	azeroth.are	limbo.are	azeroth.are	255	transfer(another's)
+1796862521	cmd	Killuminati	70	28108	azeroth.are	standing	100	1	-	transfer	rava	Ravagger appears before you. // Ok.	-	-
+1796862527	got	Ravagger	15	28108	azeroth.are	3705	a sub issue cloak	armor	0	0	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3715	a mud school diploma	treasure	0	0	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	29847	a pilgrim's hat	armor	0	400	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3052	a leather bracer	armor	5	5100	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39833	a Fine band	armor	11	56144	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39826	Plain sandals	armor	11	56144	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39833	a ring	armor	13	132704	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39825	Fine leggings	armor	13	66352	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39827	Grim gloves of the Hawk	armor	14	142912	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39830	a Rusted cloak	armor	14	71456	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39831	a Plain belt	armor	14	71456	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3716	a war banner	light	0	2	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	6001	a chequered shirt	armor	2	16	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3503	a stained travelling cloak	armor	3	24	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3504	an enchanted leather bracer	armor	7	33000	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39805	a pamphlet about the dungeons	trash	0	0	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3718	a pipeweed bread	food	1	1	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3718	a pipeweed bread	food	1	1	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	3138	a buffalo water skin	drink container	0	48	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39900	a chipped ruby	treasure	1	1	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39901	a flawed ruby	treasure	6	1224	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Ravagger
+1796862527	got	Ravagger	15	28108	azeroth.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Ravagger
+1796862527	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	get	all corpse	You get a sub issue cloak from corpse of Ravagger. // You get a mud school diploma from corpse of Ravagger. // You get a pilgrim's hat from corpse of Ravagger.	-	+
+1796862527	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	wear	hawk	You do not have that item.	-	-
+1796862527	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	(social)		You smile happily.	-	-
+1796862530	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	wear	all	You wear an enchanted leather bracer around your left wrist. // You wear a stained travelling cloak around your neck. // You light a war banner and hold it.	-	+
