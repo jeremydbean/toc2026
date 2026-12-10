@@ -41215,3 +41215,12 @@
 1796863572	cmd	Ravagger	17	4208	dresden.are	standing	95	0	-	sacrifice	plate	The Gods give you 40 copper coins for your sacrifice.	-	-
 1796863579	cmd	Ravagger	17	4208	dresden.are	standing	95	0	-	quaff	pot	You quaff a pawn's potion. // You feel righteous. // You feel better!	-	-
 1796863581	cmd	Ravagger	17	4208	dresden.are	standing	96	0	-	inventory		You are carrying: //      (Humming) a fountain pen //      a buffalo water skin	-	+
+1796863591	cmd	Ravagger	17	4208	dresden.are	standing	96	0	-	compare	pen	A) a fountain pen (level 12) // B) nothing -- the slot is empty // Slot: wield.  Your damage comes from weapons.	-	+
+1796863603	census	-	0	0	-	herbs=43/150 components=20/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=10 secs=900
+1796863615	cmd	Ravagger	17	4208	dresden.are	standing	96	0	-	drop	 pen	You drop a fountain pen.	-	-
+1796863617	coin	Ravagger	17	4208	dresden.are	+24	loot	sacrifice	-	9277392
+1796863617	cmd	Ravagger	17	4208	dresden.are	standing	96	0	-	sacrifice	pen	The Gods give you 24 copper coins for your sacrifice.	-	-
+1796863618	cmd	Ravagger	17	4208	dresden.are	standing	96	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796863621	laid	-	0	0	-	1052	herb	49	a pomegranate	3712	school.are	scatter
+1796863621	laid	-	0	0	-	1053	component	79	a glass container of cobwebs	15161	campus.are	scatter
+1796863625	cmd	Ravagger	17	4208	dresden.are	standing	97	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
