@@ -40772,3 +40772,25 @@
 1796862591	laid	-	0	0	-	959	herb	36	a belladonna plant	24149	coven.are	scatter
 1796862591	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	wear	scr	You do not have that item.	-	-
 1796862596	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread //      a flawed ruby	-	+
+1796862597	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	look		Inside a Building //   Here, new Orcish recruits are being trained in the arts of war. There is // a weapons rack on the wall and a miniature obstacle course in the center	-	+
+1796862603	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	recall		The Gods have forsaken you.	-	-
+1796862605	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	recall		The Gods have forsaken you.	-	-
+1796862606	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	recall		The Gods have forsaken you.	-	-
+1796862609	cmd	Ravagger	15	28103	azeroth.are	standing	100	0	-	east		Inside the Barracks //   You are surrounded by several large buildings and a sea of tents holding // the Orcish army. You see what appears to be some new recruits being	-	+
+1796862611	area	Killuminati	70	2401	dresden.are	limbo.are	dresden.are	61	recall
+1796862611	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	recall		Center of Oak Tree Square. // [Room: 2401]     [Sector: City]     [Flags: none] //   This is the center of the square.  It is dominated by the trunk of the biggest	-	+
+1796862612	cmd	Ravagger	15	28103	azeroth.are	standing	100	0	-	recall		The Gods have forsaken you.	-	-
+1796862613	cmd	Ravagger	15	28103	azeroth.are	standing	100	0	-	recall		The Gods have forsaken you.	-	-
+1796862613	area	Ravagger	15	2401	dresden.are	azeroth.are	dresden.are	92	transfer(another's)
+1796862613	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	transfer	ravag	Ravagger appears before you. // Ok.	-	-
+1796862614	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796862618	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796862623	area	Killuminati	70	1	limbo.are	dresden.are	limbo.are	12	goto
+1796862623	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
+1796862624	cmd	Ravagger	15	4204	dresden.are	standing	100	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796862626	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	south		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796862627	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread //      a flawed ruby	-	+
+1796862640	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	compare	shir	A) a chequered shirt (level 2) // B) a silvery skin (level 3), worn // Slot: body.  Your damage comes from weapons.	-	+
+1796862644	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [15 Human   Monk  ] Ravagger the Initiate Monk // Players found: 2	-	-
+1796862645	laid	-	0	0	-	960	component	87	a vial of grey ooze	25274	mushroom.are	scatter
+1796862646	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	wear	shir	You stop using a silvery skin. // You wear a chequered shirt on your body.	-	-
