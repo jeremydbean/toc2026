@@ -642,3 +642,158 @@ void do_update( CHAR_DATA *ch, char *argument )
     send_to_char( "The update notice will not show at login again.  HELP UPDATE reads "
                   "it any time.\n\r", ch );
 }
+
+/*
+ * Feature-discovery hints (owner, Dec 9, 2026): nudge mortals gently toward
+ * useful commands and systems they have never used, once per feature at a
+ * natural contextual moment and at most once per HINT_COOLDOWN_SECONDS.
+ * Players can inspect unused features or toggle hints off via HINTS.
+ */
+#define HINT_COOLDOWN_SECONDS 600
+
+struct feature_hint_entry
+{
+    unsigned long bit;
+    int           min_level;
+    const char   *command;
+    const char   *summary;
+    const char   *tip;
+};
+
+static const struct feature_hint_entry feature_hint_table[] =
+{
+    { FEAT_WIMPY,    3, "WIMPY",
+      "Flee automatically when your hit points drop low",
+      "Set WIMPY <hp> to flee automatically when your health gets low (HELP WIMPY)." },
+    { FEAT_COMPARE,  4, "COMPARE",
+      "Compare gear in your pack against what you are wearing",
+      "Use COMPARE <item> to see whether a piece of gear is an upgrade before wearing or dropping it." },
+    { FEAT_WALKTO,   4, "WALKTO",
+      "Walk automatically to areas, trainers, shops, Hermie, or your corpse",
+      "WALKTO <place> walks you there automatically (try WALKTO alone to list destinations, or WALKTO CORPSE)." },
+    { FEAT_QUEST,    5, "AQUEST",
+      "Take tasks from the Quest Master for quest points and rewards",
+      "Try AQUEST REQUEST at the Quest Master for quest points and rewards (WALKTO QUESTMASTER; HELP QUEST)." },
+    { FEAT_BANK,     5, "DEPOSIT",
+      "Store extra coin safely in the Dresden bank",
+      "Keep extra coin safe in the bank with DEPOSIT and BALANCE (WALKTO BANK; HELP BANK)." },
+    { FEAT_GAINLIST, 6, "GAINLIST",
+      "See every skill your class and guild can learn and who teaches it",
+      "GAINLIST shows all skills your class and guild can learn; GAINLIST TRAINERS shows who teaches them." },
+    { FEAT_STASH,    6, "STASH",
+      "Store spare equipment safely between sessions",
+      "Running low on pack space? STASH stores extra gear safely between sessions (HELP STASH)." },
+    { FEAT_ORACLE,   6, "PRAY",
+      "Visit the Oracle to ask any gameplay question in plain English",
+      "Stuck on a question? Type PRAY to visit the Oracle and ask her in plain English (HELP ORACLE)." },
+    { FEAT_AREAS,    8, "AREAS",
+      "Browse hunting zones filtered by your level (e.g. AREAS 10 TO 20)",
+      "Type AREAS <level> (e.g. AREAS 10 or AREAS 10 TO 20) to find hunting zones for your level." },
+    { FEAT_DUNGEON,  5, "DUNGEON",
+      "Run scaling Random Dungeon Floors for loot, XP, and marks",
+      "Random Dungeon Floors open at level 5 for scaling loot and XP (WALKTO DUNGEON; HELP DUNGEON)." },
+    { FEAT_SALVAGE, 10, "SALVAGE",
+      "Break down unwanted dungeon gear into useful crafting materials",
+      "You can SALVAGE unwanted dungeon gear for materials instead of dropping or sacrificing it (HELP SALVAGE)." },
+    { FEAT_IDENTIFY,10, "IDENTIFY",
+      "Awaken hidden powers on Rare, Epic, and Legendary dungeon gear",
+      "That piece hides an extra power -- cast IDENTIFY, read an identify scroll, or visit Mirabel (WALKTO JEWELER)." },
+    { 0UL, 0, NULL, NULL, NULL }
+};
+
+static int feature_hint_cooldown( void )
+{
+    const char *env = getenv( "TOC_HINT_COOLDOWN" );
+    int secs = 0;
+
+    if ( env != NULL && parse_int( env, 0, 86400, &secs ) )
+        return secs;
+    return HINT_COOLDOWN_SECONDS;
+}
+
+void feature_used( CHAR_DATA *ch, unsigned long bit )
+{
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    ch->pcdata->feats_used |= bit;
+}
+
+void feature_hint( CHAR_DATA *ch, unsigned long bit, bool immediate )
+{
+    const struct feature_hint_entry *e;
+    char buf[MAX_STRING_LENGTH];
+    int cooldown;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL
+    ||   ch->desc == NULL || ch->desc->connected != CON_PLAYING )
+        return;
+    if ( is_staff( ch ) || ch->pcdata->hints_off )
+        return;
+    if ( ( ch->pcdata->feats_used & bit ) != 0
+    ||   ( ch->pcdata->feats_hinted & bit ) != 0 )
+        return;
+    if ( !immediate && ch->fighting != NULL )
+        return;
+
+    for ( e = feature_hint_table; e->bit != 0UL; e++ )
+        if ( e->bit == bit )
+            break;
+    if ( e->bit == 0UL || ch->level < e->min_level )
+        return;
+
+    cooldown = feature_hint_cooldown();
+    if ( !immediate && ch->pcdata->last_hint_at != 0
+    &&   ( current_time - ch->pcdata->last_hint_at ) < cooldown )
+        return;
+
+    ch->pcdata->feats_hinted |= bit;
+    ch->pcdata->last_hint_at = current_time;
+    snprintf( buf, sizeof(buf), "(Tip: %s  [HINTS OFF to silence tips])\n\r", e->tip );
+    send_to_char( buf, ch );
+}
+
+void do_hints( CHAR_DATA *ch, char *argument )
+{
+    char arg[MAX_INPUT_LENGTH];
+    char buf[MAX_STRING_LENGTH];
+    const struct feature_hint_entry *e;
+    int shown = 0;
+
+    if ( IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+
+    one_argument( argument, arg );
+    if ( !str_cmp( arg, "off" ) )
+    {
+        ch->pcdata->hints_off = true;
+        save_char_obj( ch );
+        send_to_char( "Automatic feature hints are now OFF.  Type HINTS ON to turn them back on.\n\r", ch );
+        return;
+    }
+    if ( !str_cmp( arg, "on" ) )
+    {
+        ch->pcdata->hints_off = false;
+        save_char_obj( ch );
+        send_to_char( "Automatic feature hints are now ON.\n\r", ch );
+        return;
+    }
+
+    snprintf( buf, sizeof(buf), "Automatic feature hints are %s.  (HINTS ON / HINTS OFF)\n\r",
+              ch->pcdata->hints_off ? "OFF" : "ON" );
+    send_to_char( buf, ch );
+
+    for ( e = feature_hint_table; e->bit != 0UL; e++ )
+    {
+        if ( ch->level < e->min_level )
+            continue;
+        if ( ( ch->pcdata->feats_used & e->bit ) != 0 )
+            continue;
+        if ( shown == 0 )
+            send_to_char( "\n\rUseful commands and features you haven't tried yet:\n\r", ch );
+        snprintf( buf, sizeof(buf), "  %-10s - %s\n\r", e->command, e->summary );
+        send_to_char( buf, ch );
+        shown++;
+    }
+    if ( shown == 0 )
+        send_to_char( "You have already tried every recommended feature for your level!\n\r", ch );
+}

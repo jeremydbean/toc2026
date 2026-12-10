@@ -574,9 +574,10 @@ Syntax: buff               her menu
         heal <spell|group> the same, wherever she stands
 
 Hermie is the free healer: she casts anything on her menu for nothing.
-She appears when the staff place her, and by herself after a restart that
-put players off the game: then she stands in the Oak Tree Square for four
-hours, whenever any player is on.  WALKTO HERMIE walks you to her.
+She visits the center of Oak Tree Square on her own for one hour at random
+times during common playing hours (announcing her arrival across the realm
+and flying away an hour later), when staff place her, and for four hours
+after a restart that put players off the game.  WALKTO HERMIE walks to her.
 
 Ask by command or simply SAY the name to her.  Groups: DEFENSE, DETECTS,
 TRAVEL, CURES, RESTORE, COMBAT, or ALL.  HEAL, MANA, REFRESH and VITALS
@@ -586,6 +587,20 @@ TITANIC.  Her buffs last thirty ticks.
 Example: buff defense
 
 See also: HEAL, EMPOWER
+~
+0 HINTS TIPS~
+Syntax: hints           show hint status and helpful features you haven't tried
+        hints on        enable automatic contextual feature tips
+        hints off       silence automatic feature tips
+
+As you play, the game occasionally shows a brief one-time tip pointing out
+useful commands or systems you have never tried (such as WIMPY, COMPARE,
+WALKTO, AQUEST, DEPOSIT, STASH, SALVAGE, DUNGEON, or PRAY).  Each tip
+appears at most once, never during combat, and with a quiet cooldown
+between tips.  Type HINTS any time to see what you haven't tried yet, or
+HINTS OFF to silence them.
+
+See also: HELP, TUTORIAL, WALKTO, COMPARE, WIMPY
 ~
 
 0 ACCOUNT ACCOUNTS LOGIN~
@@ -3645,14 +3660,14 @@ See also: GTELL, SPLIT, NOFOLLOW, AUTOASSIST
 0 GAIN COST COSTS~
 Syntax: gain list
         gain <skill or group>
-        gain convert
+        gain convert [count|all]
 
 GAIN works at a guildmaster who teaches your class and guild, and spends
 training sessions, not practices.
 
-  gain list      what that trainer sells you, and the cost of each
-  gain <name>    learn a skill or spell group at the listed cost
-  gain convert   turn 10 practices into one training session
+  gain list                  what that trainer sells you, and the cost
+  gain <name>                learn a skill or spell group at the listed cost
+  gain convert [count|all]   turn practices into training sessions (10 each)
 
 The cost is paid in training sessions ("trains"), the same ones TRAIN
 spends.  SCORE shows how many you have; each level brings one, sometimes
@@ -4433,7 +4448,7 @@ choices: more practices and more hit points each level.
 See also: PRACTICE, GAIN, ATTRIBUTE
 ~
 
-0 TRAINERS GUILDMASTERS~
+0 TRAINERS GUILDMASTERS 'GUILD MASTERS'~
 Who teaches what, and how to find them:
 
   walkto trainers       every guildmaster and trainer, by where they stand

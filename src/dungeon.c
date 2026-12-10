@@ -5250,6 +5250,7 @@ void do_dungeon( CHAR_DATA *ch, char *argument )
 
     if ( IS_NPC(ch) || ch->pcdata == NULL )
         return;
+    feature_used( ch, FEAT_DUNGEON );
     argument = one_argument( argument, arg );
     if ( arg[0] == '\0' || !str_cmp( arg, "status" ) )
     {

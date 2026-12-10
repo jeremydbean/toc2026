@@ -5,6 +5,19 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261209hermiehints 2026-12-09
+Hermie now visits the center of Oak Tree Square on her own for one hour
+at random times during common playing hours each day, announcing her
+arrival across the realm and flying away after an hour (WALKTO HERMIE).
+New feature-discovery HINTS gently suggest useful commands you have
+never tried (WIMPY, COMPARE, WALKTO, AQUEST, DEPOSIT, STASH, SALVAGE,
+DUNGEON, PRAY and more; type HINTS to view or HINTS OFF to silence).
+Also improved: WALKTO CORPSE, clearer NO_RECALL and dungeon recall
+explanations, GAIN CONVERT [count|all], multi-word PRACTICE matching
+(such as PRACTICE ARM for psionic armor), better HELP prefix matching
+for DUN/AREA/GUILD MASTERS, and friendlier replies from healers,
+trainers, sleeping commands, the Oracle, and the Monk guild masters.
+
 @ 20261209setcolor 2026-12-09 staff
 SET CHAR <name> COLOR ON|OFF|DEFAULTS (and web_options color_defaults=1)
 silently updates a player's ANSI color flag and default palette without

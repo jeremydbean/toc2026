@@ -1050,6 +1050,7 @@ void do_quest(CHAR_DATA *ch, char *argument)
     char arg1 [MAX_INPUT_LENGTH];
     char arg2 [MAX_INPUT_LENGTH];
 
+    feature_used( ch, FEAT_QUEST );
     argument = one_argument(argument, arg1);
     argument = one_argument(argument, arg2);
 

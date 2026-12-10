@@ -48,6 +48,7 @@ void do_gain(CHAR_DATA *ch, char *argument)
 {
     char buf[MAX_STRING_LENGTH];
     char arg[MAX_INPUT_LENGTH];
+    char *rest;
     CHAR_DATA *trainer;
     bool foundgm, isgroup; 
     struct guildmaster_type gmdata;
@@ -82,7 +83,16 @@ void do_gain(CHAR_DATA *ch, char *argument)
 
     if (!foundgm)
     {
-	send_to_char("You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.\n\r",ch);
+	CHAR_DATA *stat_trainer;
+
+	for ( stat_trainer = ch->in_room->people; stat_trainer != NULL;
+	      stat_trainer = stat_trainer->next_in_room )
+	    if ( IS_NPC(stat_trainer) && IS_SET(stat_trainer->act, ACT_TRAIN) )
+		break;
+	if ( stat_trainer != NULL )
+	    send_to_char("This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).\n\r",ch);
+	else
+	    send_to_char("You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.\n\r",ch);
 	return;
     }
 
@@ -119,7 +129,9 @@ void do_gain(CHAR_DATA *ch, char *argument)
     if ( hero_trainer_refuses( ch, trainer, gmdata.vnum ) )
 	return;
 
-    one_argument(argument,arg);
+    rest = one_argument(argument,arg);
+
+    feature_hint( ch, FEAT_GAINLIST, false );
 
     if ((arg[0] == '\0') || (!str_prefix(arg,"list")))
     {
@@ -207,7 +219,12 @@ void do_gain(CHAR_DATA *ch, char *argument)
 
     if (!str_prefix(arg,"convert"))
     {
-	if (ch->practice < 10)
+	char arg2[MAX_INPUT_LENGTH];
+	char arg3[MAX_INPUT_LENGTH];
+	int avail = ch->practice / 10;
+	int trains = 1;
+
+	if (avail <= 0)
 	{
 	    snprintf( buf, sizeof(buf), "$N tells you 'That takes 10 practices, and you "
 	              "have %d.'", ch->practice );
@@ -215,10 +232,53 @@ void do_gain(CHAR_DATA *ch, char *argument)
 	    return;
 	}
 
-	act("$N helps you apply your practice to training",
+	rest = one_argument( rest, arg2 );
+	one_argument( rest, arg3 );
+	if ( !str_cmp( arg2, "all" ) )
+	{
+	    trains = avail;
+	}
+	else if ( arg2[0] != '\0' )
+	{
+	    int num = 0;
+
+	    if ( !parse_int( arg2, 1, 10000, &num ) )
+	    {
+		send_to_char( "Syntax: GAIN CONVERT [count|all]  (10 practices per training session).\n\r", ch );
+		return;
+	    }
+	    if ( ( arg3[0] != '\0' && !str_prefix( arg3, "practices" ) )
+	      || ( arg3[0] == '\0' && num >= 10 && num % 10 == 0
+	           && ch->practice >= num && ch->practice < num * 10 ) )
+	    {
+		trains = num / 10;
+		if ( trains <= 0 )
+		{
+		    snprintf( buf, sizeof(buf), "$N tells you 'That takes 10 practices per session.'" );
+		    act( buf, ch, NULL, trainer, TO_CHAR );
+		    return;
+		}
+	    }
+	    else
+	    {
+		trains = num;
+	    }
+	    if ( trains > avail )
+		trains = avail;
+	}
+
+	ch->practice = sh_int_clamp( ch->practice - trains * 10 );
+	ch->train = sh_int_clamp( ch->train + trains );
+	if ( trains == 1 )
+	    act("$N helps you apply your practice to training",
 		ch,NULL,trainer,TO_CHAR);
-	ch->practice = sh_int_clamp( ch->practice - 10 );
-	ch->train = sh_int_clamp( ch->train + 1 );
+	else
+	{
+	    snprintf( buf, sizeof(buf),
+	              "$N helps you convert %d practices into %d training sessions.",
+	              trains * 10, trains );
+	    act( buf, ch, NULL, trainer, TO_CHAR );
+	}
 	return;
     }
 

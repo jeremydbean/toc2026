@@ -14201,6 +14201,8 @@ void do_spellpurge( CHAR_DATA *ch, char *argument )
 #define HERMIE_BOOT_SECONDS  ( 4 * 60 * 60 )
 #define HERMIE_ONLINE_FRESH  ( 30 * 60 )
 #define HERMIE_RECENT        ( 10 * 60 )
+#define HERMIE_VISIT_SECONDS ( 60 * 60 )     /* 1 real hour per scheduled visit */
+#define HERMIE_SCHED_SLOTS   3               /* daytime, early-eve, prime-eve */
 #define ROOM_VNUM_SQUARE     2401            /* the Oak Tree Square */
 
 static time_t hermie_boot_until;        /* the window's end; 0 for none */
@@ -14209,6 +14211,17 @@ static int    hermie_online_written = -1;
 static time_t hermie_online_at;
 static time_t hermie_last_mortal_at;    /* when a mortal last played */
 static int    hermie_last_mortals;      /* how many did then */
+
+/* Random daily visits at Center Oak Tree Square (owner, Dec 9, 2026):
+   3 random 1-hour visits per UTC day weighted to actual Eastern player
+   hours (07-13 EST = 12-18 UTC, 15-17 EST = 20-22 UTC, 19-22 EST = 00-03 UTC).
+   She echoes to players on arrival and flies away after an hour. */
+static long   hermie_sched_day = -1;
+static time_t hermie_sched_start[HERMIE_SCHED_SLOTS];
+static bool   hermie_sched_used[HERMIE_SCHED_SLOTS];
+static bool   hermie_sched_test_mode;
+static time_t hermie_sched_until;
+static bool   hermie_sched_ours;
 
 static int mortals_playing( void )
 {
@@ -14239,6 +14252,177 @@ static int hermie_window_seconds( void )
     return s > 0 ? s : HERMIE_BOOT_SECONDS;
 }
 
+static int hermie_visit_seconds( void )
+{
+    const char *env = getenv( "TOC_HERMIE_VISIT_SECONDS" );  /* tests only */
+    int s = 0;
+
+    if ( env == NULL || !parse_int( env, 1, INT_MAX, &s ) )
+        s = 0;
+
+    return s > 0 ? s : HERMIE_VISIT_SECONDS;
+}
+
+static void hermie_world_echo( ROOM_INDEX_DATA *skip_room, const char *msg )
+{
+    DESCRIPTOR_DATA *d;
+    char buf[MAX_STRING_LENGTH];
+
+    snprintf( buf, sizeof(buf), "\n\r{%02X%s{00\n\r", COL_HIGHLIGHT, msg );
+    for ( d = descriptor_list; d != NULL; d = d->next )
+    {
+        CHAR_DATA *wch = d->character;
+
+        if ( d->connected != CON_PLAYING || wch == NULL || !IS_AWAKE(wch) )
+            continue;
+        if ( skip_room != NULL && wch->in_room == skip_room )
+            continue;
+        if ( IS_SET(wch->comm, COMM_QUIET) )
+            continue;
+        send_to_char( buf, wch );
+    }
+}
+
+static void hermie_plan_day( time_t now, bool skip_past )
+{
+    /* Peak-weighted UTC hour bands matching player activity (EST = UTC-5):
+       00-03 UTC (19-22 EST prime evening), 12-18 UTC (07-13 EST morning/midday),
+       20-22 UTC (15-17 EST after-work peak). Bands stay >= 2 hours apart. */
+    static const int band_lo[HERMIE_SCHED_SLOTS] = {  0, 12, 20 };
+    static const int band_hi[HERMIE_SCHED_SLOTS] = {  3, 18, 22 };
+    long day = (long) ( now / 86400 );
+    time_t day_start = (time_t) day * 86400;
+    char buf[MAX_STRING_LENGTH];
+    int i;
+
+    hermie_sched_day = day;
+    for ( i = 0; i < HERMIE_SCHED_SLOTS; i++ )
+    {
+        int hour = number_range( band_lo[i], band_hi[i] );
+        int min  = number_range( 0, 59 );
+        time_t when = day_start + (time_t) ( hour * 3600 + min * 60 );
+
+        hermie_sched_start[i] = when;
+        /* On boot, skip slots already passed or within 2 minutes of boot so
+           a restart doesn't immediately pop a scheduled visit over boot checks. */
+        hermie_sched_used[i] = skip_past && ( when < now + 120 );
+    }
+
+    snprintf( buf, sizeof(buf),
+              "Hermie: planned daily visits (UTC) at %02d:%02d%s, %02d:%02d%s, %02d:%02d%s.",
+              (int) ( ( hermie_sched_start[0] - day_start ) / 3600 ),
+              (int) ( ( ( hermie_sched_start[0] - day_start ) % 3600 ) / 60 ),
+              hermie_sched_used[0] ? " (past)" : "",
+              (int) ( ( hermie_sched_start[1] - day_start ) / 3600 ),
+              (int) ( ( ( hermie_sched_start[1] - day_start ) % 3600 ) / 60 ),
+              hermie_sched_used[1] ? " (past)" : "",
+              (int) ( ( hermie_sched_start[2] - day_start ) / 3600 ),
+              (int) ( ( ( hermie_sched_start[2] - day_start ) % 3600 ) / 60 ),
+              hermie_sched_used[2] ? " (past)" : "" );
+    hermie_say( buf );
+}
+
+static void hermie_sched_init( void )
+{
+    const char *env = getenv( "TOC_HERMIE_SCHED_DELAY" );    /* tests only */
+    int delay = 0;
+    int i;
+
+    hermie_sched_until = 0;
+    hermie_sched_ours = false;
+    hermie_sched_test_mode = false;
+
+    if ( env != NULL && parse_int( env, 1, 86400, &delay ) )
+    {
+        hermie_sched_test_mode = true;
+        hermie_sched_day = (long) ( current_time / 86400 );
+        hermie_sched_start[0] = current_time + delay;
+        hermie_sched_used[0] = false;
+        for ( i = 1; i < HERMIE_SCHED_SLOTS; i++ )
+        {
+            hermie_sched_start[i] = 0;
+            hermie_sched_used[i] = true;
+        }
+        return;
+    }
+
+    hermie_plan_day( current_time, true );
+}
+
+static void hermie_sched_update( ROOM_INDEX_DATA *square )
+{
+    CHAR_DATA *mob;
+    MOB_INDEX_DATA *idx;
+    char buf[MAX_STRING_LENGTH];
+    int visit_secs;
+    int i;
+
+    if ( square == NULL )
+        return;
+
+    if ( !hermie_sched_test_mode && (long) ( current_time / 86400 ) != hermie_sched_day )
+        hermie_plan_day( current_time, false );
+
+    mob = spellup_mob_in_room( square );
+
+    if ( hermie_sched_ours )
+    {
+        if ( mob == NULL )
+        {
+            hermie_sched_ours = false;
+            hermie_sched_until = 0;
+            hermie_say( "Hermie: scheduled visit ended early (removed by staff)." );
+            return;
+        }
+        if ( current_time >= hermie_sched_until )
+        {
+            act( "$n closes her notebook, blows a kiss to the square, and flies away into the sky!",
+                 mob, NULL, NULL, TO_ROOM );
+            hermie_world_echo( square,
+                "Hermie closes her notebook, waves to the crowd, and flies away from Oak Tree Square." );
+            extract_char( mob, TRUE );
+            hermie_sched_ours = false;
+            hermie_sched_until = 0;
+            hermie_say( "Hermie: scheduled visit ended; she flew away from Oak Tree Square." );
+        }
+        return;
+    }
+
+    if ( hermie_boot_until != 0 || mob != NULL )
+        return;
+
+    visit_secs = hermie_visit_seconds();
+    for ( i = 0; i < HERMIE_SCHED_SLOTS; i++ )
+    {
+        if ( hermie_sched_used[i] )
+            continue;
+        if ( current_time < hermie_sched_start[i] )
+            continue;
+        hermie_sched_used[i] = true;
+        if ( current_time >= hermie_sched_start[i] + visit_secs )
+            continue;
+        if ( ( idx = get_mob_index( MOB_VNUM_SPELLUP ) ) == NULL )
+            return;
+
+        mob = create_mobile( idx );
+        char_to_room( mob, square );
+        hermie_sched_ours = true;
+        hermie_sched_until = current_time + visit_secs;
+
+        act( "A warm golden breeze sweeps through the square as $n glides down from above with a notebook under $s arm.",
+             mob, NULL, NULL, TO_ROOM );
+        act( "$n says 'I am visiting Oak Tree Square for the next hour -- type BUFF or say my name for free spells!'",
+             mob, NULL, NULL, TO_ROOM );
+        hermie_world_echo( square,
+            "A warm golden breeze sweeps through the realm as Hermie glides down into the center of Oak Tree Square!  (WALKTO HERMIE -- staying 1 hour)" );
+        snprintf( buf, sizeof(buf),
+                  "Hermie: scheduled visit at the Oak Tree Square (%d) for %d minutes.",
+                  ROOM_VNUM_SQUARE, visit_secs / 60 );
+        hermie_say( buf );
+        return;
+    }
+}
+
 void spellup_boot_check( void )
 {
     char buf[MAX_STRING_LENGTH];
@@ -14248,6 +14432,7 @@ void spellup_boot_check( void )
     bool recent = false;
 
     hermie_boot_until = 0;
+    hermie_sched_init( );
     if ( ( fp = fopen( HERMIE_ONLINE_FILE, "r" ) ) == NULL )
     {
         hermie_say( "Hermie: no record of who was playing before this boot; she stays away." );
@@ -14324,8 +14509,14 @@ void spellup_boot_update( void )
     int mortals = mortals_playing();
 
     hermie_note_online( mortals );
-    if ( hermie_boot_until == 0 || ( square = get_room_index( ROOM_VNUM_SQUARE ) ) == NULL )
+    square = get_room_index( ROOM_VNUM_SQUARE );
+    if ( square == NULL )
         return;
+    if ( hermie_boot_until == 0 )
+    {
+        hermie_sched_update( square );
+        return;
+    }
     mob = spellup_mob_in_room( square );
 
     /* Ours was taken away -- a SPELLPURGE: the window is over. */

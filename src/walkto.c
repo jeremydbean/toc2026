@@ -26,6 +26,7 @@
 
 #include "merc.h"
 #include "interp.h"
+#include "dungeon.h"
 
 extern char * const dir_name[];
 extern AREA_DATA *area_first;
@@ -1756,9 +1757,9 @@ void do_walkto( CHAR_DATA *ch, char *argument )
     }
     else if ( !str_cmp( argument, "hermie" ) )
     {
-        /* The free healer stands wherever the staff or a restart put her
-           (BUFF HERMIE), so she is no fixed place in walkto.dat. A player
-           read HELP BUFF and typed WALKTO HERMIE (Dec 8, 2026). */
+        /* The free healer stands wherever the staff, a restart, or a daily
+           scheduled visit put her (BUFF HERMIE), so she is no fixed place
+           in walkto.dat. */
         CHAR_DATA *hermie = walkto_hermie( );
 
         found = -1;
@@ -1766,12 +1767,87 @@ void do_walkto( CHAR_DATA *ch, char *argument )
         who = "";
         if ( hermie == NULL )
         {
-            send_to_char( "Hermie is not in the world just now.  She comes when "
-                          "the staff place her, or after a restart (HELP BUFF).\n\r", ch );
+            send_to_char( "Hermie is not in the world just now.  She visits the "
+                          "center of Oak Tree Square for an hour at random times "
+                          "during the day, or after a restart (HELP BUFF).\n\r", ch );
             return;
         }
         target = hermie->in_room;
         name = "Hermie";
+    }
+    else if ( !str_cmp( argument, "corpse" ) || !str_cmp( argument, "corpses" ) )
+    {
+        OBJ_DATA *obj;
+        OBJ_DATA *found_corpse = NULL;
+        LIST_ITERATOR iter;
+        char mine[MAX_INPUT_LENGTH];
+
+        found = -1;
+        also = 0;
+        who = "";
+        snprintf( mine, sizeof(mine), "%s corpse", ch->name );
+        FOR_EACH_OBJECT( iter, obj )
+        {
+            if ( obj->item_type != ITEM_CORPSE_PC )
+                continue;
+            if ( ( obj->owner != NULL && !str_cmp( obj->owner, ch->name ) )
+              || ( obj->name != NULL && !str_cmp( obj->name, mine ) ) )
+            {
+                found_corpse = obj;
+                break;
+            }
+        }
+        if ( found_corpse == NULL )
+        {
+            send_to_char( "You have no corpse lying anywhere.\n\r", ch );
+            return;
+        }
+        while ( found_corpse->in_obj != NULL )
+            found_corpse = found_corpse->in_obj;
+        if ( found_corpse->carried_by != NULL )
+        {
+            snprintf( buf, sizeof(buf), "Your corpse is being carried by %s.\n\r",
+                      PERS( found_corpse->carried_by, ch ) );
+            send_to_char( buf, ch );
+            return;
+        }
+        if ( found_corpse->in_room == NULL )
+        {
+            send_to_char( "Your corpse cannot be located right now.\n\r", ch );
+            return;
+        }
+        if ( found_corpse->in_room == ch->in_room )
+        {
+            send_to_char( "Your corpse is right here.\n\r", ch );
+            return;
+        }
+        if ( dungeon_room_where( found_corpse->in_room ) != NULL )
+        {
+            snprintf( buf, sizeof(buf),
+                      "Your corpse lies in %s, %s.  Use DUNGEON RETURN to re-enter your run, "
+                      "or WALKTO DUNGEON for the entrance.\n\r",
+                      found_corpse->in_room->name,
+                      dungeon_room_where( found_corpse->in_room ) );
+            send_to_char( buf, ch );
+            return;
+        }
+        target = found_corpse->in_room;
+        name = "your corpse";
+        /* If the exact corpse room is behind a barrier or unreachable by BFS,
+           fall back to walking to that area's published entrance. */
+        if ( walk_find( ch, target, &move ) < 0
+        &&   target->area != NULL
+        &&   ( found = walkto_area_dest( target->area ) ) >= 0
+        &&   get_room_index( walkto_dests[found].vnum ) != NULL )
+        {
+            snprintf( buf, sizeof(buf),
+                      "Walking you to the entrance of %s; your corpse lies in %s.\n\r",
+                      walkto_dests[found].name, target->name );
+            send_to_char( buf, ch );
+            target = get_room_index( walkto_dests[found].vnum );
+            name = walkto_dests[found].name;
+            who = walkto_dests[found].who;
+        }
     }
     else if ( ( found = walkto_find( argument, &also, others ) ) < 0 )
     {
@@ -1833,6 +1909,7 @@ void do_walkto( CHAR_DATA *ch, char *argument )
 
     ch->pcdata->walkto_vnum   = target->vnum;
     tutorial_learned( ch, "walkto" );   /* a walk that set off: tutorial.c */
+    feature_used( ch, FEAT_WALKTO );
     ch->pcdata->walkto_dest   = found;
     ch->pcdata->walkto_steps  = 0;
     ch->pcdata->walkto_waited = 0;

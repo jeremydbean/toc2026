@@ -1062,9 +1062,10 @@ def _oracle_corpse_lines(player: str, rooms: Dict[int, Any]) -> List[str]:
         route = next((r for r in routes if area_file and getattr(
             rooms.get(r.get("vnum")), "area_file", None) == area_file), None)
         if route:
-            line += " Its area, %s, is reached from the Oak Tree Square by: %s" % (
-                route.get("area_display") or route.get("name"),
-                route.get("commands", ""))
+            area_label = route.get("area_display") or route.get("name")
+            walk_name = route.get("name") or area_label
+            line += " Its area is %s (tell the player to use WALKTO CORPSE or WALKTO %s)." % (
+                area_label, walk_name)
         lines.append(line)
     return lines
 

@@ -709,6 +709,7 @@ void do_gainlist( CHAR_DATA *ch, char *argument )
     char arg[MAX_INPUT_LENGTH];
 
     one_argument( argument, arg );
+    feature_used( ch, FEAT_GAINLIST );
     if ( arg[0] != '\0' && !str_prefix( arg, "trainers" ) )
     {
         gainlist_by_trainer( ch, "" );

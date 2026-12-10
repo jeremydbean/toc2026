@@ -1337,6 +1337,12 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
     fprintf( fp, "PsiKnown %s~\n", ch->pcdata->psionic_known ? ch->pcdata->psionic_known : "" );
     if ( ch->pcdata->psi_notice > 0 )
         fprintf( fp, "PsiNotice %d\n", ch->pcdata->psi_notice );
+    if ( ch->pcdata->hints_off )
+        fprintf( fp, "HintsOff 1\n" );
+    if ( ch->pcdata->feats_used != 0 )
+        fprintf( fp, "FeatUsed %lu\n", ch->pcdata->feats_used );
+    if ( ch->pcdata->feats_hinted != 0 )
+        fprintf( fp, "FeatHint %lu\n", ch->pcdata->feats_hinted );
     if ( ch->pcdata->black_market_stock != 0 )
         fprintf( fp, "BlackMarket %ld %s~\n", ch->pcdata->black_market_stock,
                  ch->pcdata->black_market_bought ? ch->pcdata->black_market_bought : "" );
@@ -5079,6 +5085,11 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    break;
 
 	case 'F':
+	    /* Feature-discovery hints (changes.c). */
+	    KEY( "FeatUsed",	ch->pcdata->feats_used,
+		 (unsigned long) fread_long( fp ) & 0xffffffffUL );
+	    KEY( "FeatHint",	ch->pcdata->feats_hinted,
+		 (unsigned long) fread_long( fp ) & 0xffffffffUL );
 	    /* Login fixes already applied (fixes.c). */
 	    KEYS( "Fixes",	ch->pcdata->fixes_done );
 	    /* The creator's FATE (fate.c): read into locals, each held to
@@ -5131,6 +5142,8 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    break;
 
 	case 'H':
+	    /* Feature-discovery hints toggle (changes.c). */
+	    KEY( "HintsOff",	ch->pcdata->hints_off,	fread_number( fp ) != 0 );
 	    /* lfg.c: marked as a helper (written only when set). */
 	    KEY( "Helper",	ch->pcdata->helper,	fread_number( fp ) != 0 );
 	    /* dungeon_herald.c: his pamphlet given (written only when set). */

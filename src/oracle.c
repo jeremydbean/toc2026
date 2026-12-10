@@ -1516,6 +1516,8 @@ void do_ask( CHAR_DATA *ch, char *argument )
     if ( IS_NPC(ch) )
         return;
 
+    feature_used( ch, FEAT_ORACLE );
+
     if ( ( mob = oracle_mob_in_room( ch->in_room ) ) == NULL )
     {
         send_to_char(
@@ -1833,6 +1835,8 @@ void do_pray( CHAR_DATA *ch, char *argument )
     if ( IS_NPC(ch) )
         return;
 
+    feature_used( ch, FEAT_ORACLE );
+
     if ( ch->in_room == NULL )
     {
         send_to_char( "You are nowhere the Oracle could reach you.\n\r", ch );
@@ -1841,7 +1845,7 @@ void do_pray( CHAR_DATA *ch, char *argument )
 
     if ( ch->in_room->vnum == ROOM_VNUM_ORACLE )
     {
-        send_to_char( "You are already in her sanctum.\n\r", ch );
+        send_to_char( "You are already in her sanctum.  Use SAY <question> (or ASK <question>) to speak with her, or LEAVE to return.\n\r", ch );
         return;
     }
 

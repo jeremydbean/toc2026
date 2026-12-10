@@ -4190,6 +4190,8 @@ void spell_identify( int sn, int level, CHAR_DATA *ch, void *vo )
     UNUSED_PARAM(level);
     OBJ_DATA *obj = (OBJ_DATA *) vo;
 
+    feature_used( ch, FEAT_IDENTIFY );
+
     if( IS_SET(obj->extra_flags, ITEM_NOIDENTIFY) )
        {
 	 send_to_char("It appears to be magical.\n\r",ch);

@@ -890,6 +890,7 @@ void do_salvage( CHAR_DATA *ch, char *argument )
 
     if ( IS_NPC(ch) )
         return;
+    feature_used( ch, FEAT_SALVAGE );
     argument = one_argument( argument, arg1 );
     one_argument( argument, arg2 );
     if ( ( jeweler = jeweler_here( ch ) ) == NULL )
@@ -1074,6 +1075,7 @@ void do_identify( CHAR_DATA *ch, char *argument )
 
     if ( IS_NPC(ch) )
         return;
+    feature_used( ch, FEAT_IDENTIFY );
     one_argument( argument, arg );
     if ( ( jeweler = jeweler_here( ch ) ) == NULL )
     {

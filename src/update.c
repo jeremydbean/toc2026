@@ -719,7 +719,17 @@ void advance_level( CHAR_DATA *ch, bool is_advance )
     if ( !IS_NPC(ch) && IS_HERO(ch) )
         hero_record_write( ch, false );     /* on the plaque at once */
     if ( !is_advance && !IS_NPC(ch) )
+    {
         player_snapshot_milestone( ch, "level", true );
+        if ( ch->level >= 8 )
+            feature_hint( ch, FEAT_AREAS, false );
+        if ( ch->level >= 5 )
+        {
+            feature_hint( ch, FEAT_DUNGEON, false );
+            feature_hint( ch, FEAT_QUEST, false );
+            feature_hint( ch, FEAT_WALKTO, false );
+        }
+    }
 }
 
 long next_xp_level( CHAR_DATA *ch )

@@ -2607,6 +2607,8 @@ void do_compare( CHAR_DATA *ch, char *argument )
     GEAR_PROFILE profile;
     GEAR_RESULT a;
     GEAR_RESULT b;
+
+    feature_used( ch, FEAT_COMPARE );
     bool usable1;
     bool usable2;
     bool defense = false;

@@ -4047,6 +4047,8 @@ static void raw_kill_internal( CHAR_DATA *ch, CHAR_DATA *victim,
         playlog_death( ch, victim );                /* log/play.tsv */
         diary_death( victim, ch );                  /* diary.c */
         tutorial_death( victim );                   /* tutorial.c */
+        if ( victim->wimpy == 0 )
+            feature_hint( victim, FEAT_WIMPY, true );
         hylog_death( ch, victim );                  /* log/hyrule.tsv */
         gmcp_play_sound( victim, "death" );         /* Client.Media */
     }

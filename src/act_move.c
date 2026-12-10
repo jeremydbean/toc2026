@@ -3956,10 +3956,17 @@ static void recall_travel( CHAR_DATA *ch, ROOM_INDEX_DATA *home,
     /* Crash bug fix - Rico 8/2/98 */
     if (!IS_NPC(ch))
     {
-       if ( IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL)
-       ||   ( own_prayer && IS_AFFECTED(ch, AFF_CURSE) ) )
+       if ( IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL) )
        {
-          send_to_char( "The Gods have forsaken you.\n\r", ch );
+          if ( dungeon_room_where( ch->in_room ) != NULL )
+             send_to_char( "The Gods have forsaken you.  (You cannot recall from inside a dungeon -- use the entrance portal or DUNGEON LEAVE.)\n\r", ch );
+          else
+             send_to_char( "The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)\n\r", ch );
+          return;
+       }
+       if ( own_prayer && IS_AFFECTED(ch, AFF_CURSE) )
+       {
+          send_to_char( "The Gods have forsaken you.  (A curse blocks your recall -- visit a healer with HEAL UNCURSE.)\n\r", ch );
           return;
        }
     }

@@ -287,6 +287,8 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
        (dungeon_loot.c). */
     if ( dungeon_loot_refused( ch, obj ) )
 	return;
+    if ( dloot_quality( obj ) >= 0 )
+	feature_hint( ch, FEAT_SALVAGE, false );
 
     if(obj->item_type != ITEM_MONEY) {
         if(ch->carry_number + get_obj_number(obj) > can_carry_n(ch)) {
@@ -511,6 +513,8 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 	  extract_obj( obj );
 	  break;
 	}
+	if ( ch->new_platinum >= 1 || ch->new_gold >= 100 )
+	    feature_hint( ch, FEAT_BANK, false );
     } else {
 	/* Out of their own bag or their own corpse: moving their own
 	   things, which the diary does not count as gaining them. */
@@ -541,6 +545,15 @@ void get_obj( CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container )
 	/* A random dungeon's piece is the taker's now; an epic or a
 	   legendary binds (dungeon_loot.c). */
 	dungeon_loot_taken( ch, obj );
+	if ( !own_bag && !own_corpse )
+	{
+	    if ( dloot_has_hidden( obj ) )
+		feature_hint( ch, FEAT_IDENTIFY, false );
+	    else if ( obj->item_type == ITEM_ARMOR || obj->item_type == ITEM_WEAPON )
+		feature_hint( ch, FEAT_COMPARE, false );
+	    if ( ch->carry_number >= 15 )
+		feature_hint( ch, FEAT_STASH, false );
+	}
 	/* Dungeons wave B: "Upgrade: +9% damage per round over ..." for a
 	   dungeon item you could wear (dungeon_compare.c). */
 	dungeon_upgrade_line( ch, obj );
@@ -1160,6 +1173,8 @@ void do_stash( CHAR_DATA *ch, char *argument )
 
     if ( IS_NPC(ch) || ch->pcdata == NULL )
         return;
+
+    feature_used( ch, FEAT_STASH );
 
     at_altar = ( ch->in_room != NULL
               && ch->in_room->vnum == STASH_ROOM_VNUM );
@@ -2720,6 +2735,8 @@ void do_drop( CHAR_DATA *ch, char *argument )
 
 	act( "$n drops $p.", ch, obj, NULL, TO_ROOM );
 	act( "You drop $p.", ch, obj, NULL, TO_CHAR );
+	if ( dloot_quality( obj ) >= 0 )
+	    feature_hint( ch, FEAT_SALVAGE, false );
 
 	/* A festival firework goes up (holiday.c). */
 	if ( holiday_dropped( ch, obj ) )
@@ -3417,6 +3434,7 @@ void do_deposit( CHAR_DATA *ch, char *argument )
 
     if ( IS_NPC(ch) )
         return;
+    feature_used( ch, FEAT_BANK );
     if ( corpse_registry_refuses_trade( ch, NULL ) )
 	return;
 
@@ -3482,6 +3500,7 @@ void do_withdraw( CHAR_DATA *ch, char *argument )
 
     if ( IS_NPC(ch) )
         return;
+    feature_used( ch, FEAT_BANK );
     if ( corpse_registry_refuses_trade( ch, NULL ) )
 	return;
 
@@ -3570,6 +3589,8 @@ void do_balance( CHAR_DATA *ch, char *argument )
 
     if(IS_NPC(ch))
         return;
+
+    feature_used( ch, FEAT_BANK );
 
     if(ch->in_room == NULL
     || !IS_SET(ch->in_room->room_flags2, ROOM2_BANK)) {
@@ -4828,6 +4849,8 @@ void do_sacrifice( CHAR_DATA *ch, char *argument )
        drop in it, at any depth (dungeon_loot.c). */
     if ( dungeon_loot_refused( ch, obj ) )
 	return;
+    if ( dloot_quality( obj ) >= 0 )
+	feature_hint( ch, FEAT_SALVAGE, false );
     if ( dungeon_holds_personal( ch, obj ) )
     {
 	act( "$p holds something found for someone else; they take it first.",
@@ -5747,7 +5770,15 @@ CHAR_DATA *find_keeper( CHAR_DATA *ch )
 
     if ( pShop == NULL )
     {
-	send_to_char( "You can't do that here -- there is no shopkeeper.\n\r", ch );
+	CHAR_DATA *healer;
+
+	for ( healer = ch->in_room->people; healer; healer = healer->next_in_room )
+	    if ( IS_NPC(healer) && IS_SET(healer->act, ACT_IS_HEALER) )
+		break;
+	if ( healer != NULL )
+	    send_to_char( "This is a healer, not a shopkeeper -- type HEAL to see their spells.\n\r", ch );
+	else
+	    send_to_char( "You can't do that here -- there is no shopkeeper.\n\r", ch );
 	return NULL;
     }
 
@@ -5877,7 +5908,23 @@ void do_buy( CHAR_DATA *ch, char *argument )
 	return;
 
     if(argument[0] == '\0') {
-	send_to_char( "Buy what?\n\r", ch );
+	CHAR_DATA *mob;
+	bool has_shop = false;
+	bool has_healer = false;
+
+	for ( mob = ch->in_room->people; mob != NULL; mob = mob->next_in_room )
+	{
+	    if ( !IS_NPC(mob) )
+		continue;
+	    if ( mob->pIndexData->pShop != NULL )
+		has_shop = true;
+	    if ( IS_SET(mob->act, ACT_IS_HEALER) )
+		has_healer = true;
+	}
+	if ( !has_shop && has_healer )
+	    send_to_char( "This is a healer, not a shopkeeper -- type HEAL to see their spells.\n\r", ch );
+	else
+	    send_to_char( "Buy what?\n\r", ch );
 	return;
     }
 

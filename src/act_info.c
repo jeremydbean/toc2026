@@ -2501,6 +2501,7 @@ static void help_suggest( CHAR_DATA *ch, const char *asked )
                   "No help on that word.  Did you mean: %s?\n\r", out );
         send_to_char( line, ch );
     }
+    feature_hint( ch, FEAT_ORACLE, false );
 }
 
 
@@ -2550,8 +2551,34 @@ static int help_group_exact( const char *name )
     return -1;
 }
 
+/* Standalone single-word keyword prefix: for single-word queries like
+   "dun", "dung", or "area", prefer a standalone keyword ("DUNGEON", "AREAS")
+   over a secondary word inside a quoted multi-word phrase ("'HYRULE DUNGEONS'",
+   "'AREA MAP'"). */
+static bool help_standalone_prefix( const char *asked, const char *keywords )
+{
+    char buf[MAX_STRING_LENGTH];
+    char word[MAX_INPUT_LENGTH];
+    char *p;
+
+    if ( asked == NULL || asked[0] == '\0' || strchr( asked, ' ' ) != NULL )
+        return false;
+    toc_strlcpy( buf, keywords, sizeof(buf) );
+    p = buf;
+    while ( *p != '\0' )
+    {
+        p = one_argument( p, word );
+        if ( word[0] == '\0' )
+            break;
+        if ( strchr( word, ' ' ) == NULL && !str_prefix( asked, word ) )
+            return true;
+    }
+    return false;
+}
+
 /* The first page `asked` reaches in passes first_pass..last_pass (0 an
-   exact keyword, 1 is_name's prefix, 2 a shortened phrase), or NULL. */
+   exact keyword, 1 standalone keyword prefix, 2 is_name's prefix,
+   3 a shortened phrase), or NULL. */
 static HELP_DATA *help_find( CHAR_DATA *ch, char *asked, int first_pass, int last_pass )
 {
     HELP_DATA *pHelp;
@@ -2567,6 +2594,8 @@ static HELP_DATA *help_find( CHAR_DATA *ch, char *asked, int first_pass, int las
 	    if ( pass == 0 )
 		hit = help_keyword_exact( asked, pHelp->keyword );
 	    else if ( pass == 1 )
+		hit = help_standalone_prefix( asked, pHelp->keyword );
+	    else if ( pass == 2 )
 		hit = is_name( asked, pHelp->keyword );
 	    else
 		hit = help_phrase_prefix( asked, pHelp->keyword );
@@ -2645,7 +2674,7 @@ void do_help( CHAR_DATA *ch, char *argument )
      * work for everything else. A third pass reads a shortened phrase
      * (help_phrase_prefix), only once nothing else matched.
      */
-    if ( ( pHelp = help_find( ch, argall, 0, 2 ) ) != NULL )
+    if ( ( pHelp = help_find( ch, argall, 0, 3 ) ) != NULL )
     {
 	help_show( ch, pHelp, argall );
 	return;
@@ -2679,7 +2708,7 @@ void do_help( CHAR_DATA *ch, char *argument )
 	char first[MAX_INPUT_LENGTH];
 
 	one_argument( argall, first );
-	if ( ( pHelp = help_find( ch, first, 0, strlen( first ) >= 3 ? 1 : 0 ) ) != NULL )
+	if ( ( pHelp = help_find( ch, first, 0, strlen( first ) >= 3 ? 2 : 0 ) ) != NULL )
 	{
 	    char line[MAX_STRING_LENGTH];
 
@@ -4665,6 +4694,48 @@ void do_practice(CHAR_DATA *ch, char *argument)
             && !str_prefix(what,gmdata.can_teach[i]))
                 sn = skill_lookup(gmdata.can_teach[i]);
         }
+        /* Secondary word-prefix fallback: e.g. "practice arm" at Salir
+           matches "psionic armor" when no skill starts with "arm". */
+        if ( sn < 0 && gm_serves && what[0] != '\0' && !IS_NPC(ch) )
+        {
+            int matched_sn = -1;
+            int matches = 0;
+            char choices[MAX_STRING_LENGTH];
+
+            choices[0] = '\0';
+            for ( i = 0; i < MAX_TEACH; i++ )
+            {
+                int cand;
+                const char *sp;
+
+                if ( gmdata.can_teach[i] == NULL )
+                    continue;
+                cand = skill_lookup( gmdata.can_teach[i] );
+                if ( cand < 0 || ch->pcdata->learned[cand] < 1 )
+                    continue;
+                for ( sp = strchr( gmdata.can_teach[i], ' ' ); sp != NULL; sp = strchr( sp + 1, ' ' ) )
+                {
+                    if ( !str_prefix( what, sp + 1 ) )
+                    {
+                        matched_sn = cand;
+                        if ( matches > 0 )
+                            toc_strlcat( choices, ", ", sizeof(choices) );
+                        toc_strlcat( choices, gmdata.can_teach[i], sizeof(choices) );
+                        matches++;
+                        break;
+                    }
+                }
+            }
+            if ( matches == 1 )
+                sn = matched_sn;
+            else if ( matches > 1 )
+            {
+                snprintf( buf, sizeof(buf),
+                          "Be more specific -- did you mean: %s?\n\r", choices );
+                send_to_char( buf, ch );
+                return;
+            }
+        }
         if ( legacy_sn >= 0
           && ( sn < 0 || ch->pcdata->learned[sn] < 1
                || !str_cmp( what, skill_table[legacy_sn].name ) ) )
@@ -4852,6 +4923,7 @@ void do_wimpy( CHAR_DATA *ch, char *argument )
     }
 
     ch->wimpy   = wimpy;
+    feature_used( ch, FEAT_WIMPY );
     snprintf(buf, sizeof(buf), "Wimpy set to %d hit points.\n\r", wimpy );
     send_to_char( buf, ch );
     return;

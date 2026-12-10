@@ -6542,6 +6542,7 @@ void do_areas( CHAR_DATA *ch, char *argument )
     int iArea;
     int iAreaHalf;
 
+    feature_used( ch, FEAT_AREAS );
     if ( argument[0] != '\0' )
     {
         char arg1[MAX_INPUT_LENGTH];

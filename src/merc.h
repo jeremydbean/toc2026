@@ -2862,6 +2862,17 @@ struct  pc_data
     /* Logins that have shown the untrained-psionics reminder (changes.c,
        PSI_NOTICE_TIMES). Saved as PsiNotice, case 'P'. */
     sh_int psi_notice;
+    /* Not saved: true when psionic_login() already granted or restored
+       powers on this login, so psionic_notice_login() waits until a
+       subsequent login. */
+    bool   psi_login_acted;
+    /* Feature-discovery hints (changes.c): which helpful commands/features
+       the player has used and which one-time hints they have already seen.
+       Saved as FeatUsed, FeatHint, HintsOff. */
+    bool          hints_off;
+    unsigned long feats_used;
+    unsigned long feats_hinted;
+    time_t        last_hint_at;
     /* First-login welcome pending for a website-created character (NEWBIE INFO
        + Mudlet notice). Saved as WebWelcome 1 until shown once, case 'W'. */
     bool web_welcome;
@@ -4393,7 +4404,7 @@ void    write_to_buffer ( DESCRIPTOR_DATA *d, const char *txt, int length );
 void    do_check_psi    ( CHAR_DATA *ch, char *argument );
 int     psionic_remort_grant ( CHAR_DATA *ch );
 int     grant_psionics  ( CHAR_DATA *ch, int chance, bool force_grant );
-bool    psionic_login   ( CHAR_DATA *ch );
+void    psionic_login   ( CHAR_DATA *ch );
 bool    is_training_dummy  ( CHAR_DATA *ch );
 bool    dummy_absorb       ( CHAR_DATA *ch, CHAR_DATA *victim, int dam,
                              int dt );
@@ -5294,6 +5305,21 @@ void    changes_load     ( void );
 void    update_alert_login( CHAR_DATA *ch, bool new_character );
 void    web_notice_login    ( CHAR_DATA *ch );
 void    psionic_notice_login( CHAR_DATA *ch );
+/* Feature-discovery hints (changes.c): bitmask of helpful commands/features. */
+#define FEAT_WIMPY          (1UL << 0)
+#define FEAT_SALVAGE        (1UL << 1)
+#define FEAT_QUEST          (1UL << 2)
+#define FEAT_BANK           (1UL << 3)
+#define FEAT_WALKTO         (1UL << 4)
+#define FEAT_COMPARE        (1UL << 5)
+#define FEAT_DUNGEON        (1UL << 6)
+#define FEAT_GAINLIST       (1UL << 7)
+#define FEAT_IDENTIFY       (1UL << 8)
+#define FEAT_STASH          (1UL << 9)
+#define FEAT_AREAS          (1UL << 10)
+#define FEAT_ORACLE         (1UL << 11)
+void    feature_used        ( CHAR_DATA *ch, unsigned long bit );
+void    feature_hint        ( CHAR_DATA *ch, unsigned long bit, bool immediate );
 const char *big_update_id( void );
 void    bug_replies_post ( void );   /* bugreply.c: notes answering reports */
 bool    bug_reply_now ( CHAR_DATA *staff, const char *given_id, const char *player,

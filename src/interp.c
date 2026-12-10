@@ -586,6 +586,7 @@ const	struct	cmd_type	cmd_table	[] =
     /* Looking for a group, and helpers (lfg.c): last, so nothing moves. */
     { "lfg",            do_lfg,         POS_DEAD,        0,  LOG_NORMAL, 1 },
     { "helper",         do_helper,      POS_DEAD,        0,  LOG_NORMAL, 1 },
+    { "hints",          do_hints,       POS_DEAD,        0,  LOG_NORMAL, 1 },
     /* Text for reading aloud (act_info.c): last, so nothing moves. */
     { "screenreader",   do_screenreader, POS_DEAD,       0,  LOG_NORMAL, 1 },
     /* The creator's dice (fate.c): near the end, so nothing moves. */
@@ -2048,7 +2049,7 @@ static void interpret_body( CHAR_DATA *ch, char *argument )
 	    break;
 
 	case POS_SLEEPING:
-	    send_to_char( "In your dreams, or what?\n\r", ch );
+	    send_to_char( "In your dreams, or what?  (Type WAKE to wake up.)\n\r", ch );
 	    achievement_record_event( ch, ACHIEVEMENT_EVENT_SLEEPWALK, true );
 	    break;
 
