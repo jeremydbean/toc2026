@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796874210
+LogO 1796940902
 Vers 4
 Prom ~
 Race human~
@@ -13,8 +13,9 @@ Psionic  1
 PsiGrant 0
 PsiSpec ~
 PsiKnown ego whip,shift,psionic armor,pyrotechnics~
+PsiNotice 1
 ChangesSeen ~
-WebNotice 2
+WebNotice 3
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
 AbilVer 4
 KitVer 1
@@ -22,7 +23,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 22
-Plyd 39823
+Plyd 39839
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -32,13 +33,13 @@ Scro 22
 Room 4208
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  279 279 953 953 143 226
+HMV  279 279 953 953 190 226
 NewGold 374
 NewPlat 12
 NewCopp 2257
 NewSilv 379
 BankCP 0
-IntTime 1796786564
+IntTime 1796872964
 IntTotal 0
 Dcount 0
 SavedOnce 1
@@ -100,8 +101,8 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 1110-1112 2104-2105 2107 2430 2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4458 5101-5107 6000 6002 6600-6608 7002 7520-7521 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 25104 25106 25110 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1110-1112 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4450 4452 4456-4459 4468 4600 4801 5101-5107 6000 6002-6003 6005 6102-6103 6600-6608 7000 7002 7005-7006 7500-7501 7504-7505 7515 7520-7521 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9542-9543 9562 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 25104 25106 25110 28114 28120 28122 ~
-LastOut  1796866578
-Rested 0 1
+LastOut  1796940902
+Rested 2207 0
 Daily 0 0 0 0 0
 SesLogin 1796861393
 SesDur   5185
@@ -157,7 +158,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 287 953 226
-Cond 0 15 47
+Cond 0 14 46
 Sk 1 'ego whip'
 Sk 1 'psionic armor'
 Sk 1 'pyrotechnics'
@@ -335,10 +336,10 @@ Cost 142912
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 14 -1 1 18 0 0
-Affect -1 14 -1 1 2 0 0
 Affect -1 14 -1 1 19 0 0
+Affect -1 14 -1 1 2 0 0
+Affect -1 14 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe grim gloves hawk magic provenance~ Grim gloves of the Hawk, item level 14.
 Quality: magic; made for a monk.
 Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796519594000.
@@ -352,7 +353,7 @@ Wear 0
 Cost 2
 Cond 95
 Repd 0
-Val  0 0 79 0 0
+Val  0 0 78 0 0
 End
 
 #O
