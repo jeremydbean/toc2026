@@ -40751,3 +40751,24 @@
 1796862527	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	wear	hawk	You do not have that item.	-	-
 1796862527	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	(social)		You smile happily.	-	-
 1796862530	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	wear	all	You wear an enchanted leather bracer around your left wrist. // You wear a stained travelling cloak around your neck. // You light a war banner and hold it.	-	+
+1796862533	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread //      a flawed ruby	-	+
+1796862535	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	empower	rav 60	Ravagger is surrounded by a blazing divine aura! // [WIZINFO] Killuminati empowered Ravagger (temporary). // Ravagger has been empowered for 60 ticks.	-	-
+1796862539	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	titanic	rava 60	[WIZINFO] Killuminati made Ravagger titanic (temporary). // Ravagger grows to titanic proportions! // Ravagger made titanic for 60 ticks (+796 HP, +2380 mana, +804 move, +50% exp).	-	-
+1796862543	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	restore		Room restored.	-	-
+1796862544	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	get	all corpse	I see nothing in the corpse.	-	-
+1796862549	cmd	Killuminati	70	28108	azeroth.are	standing	100	0	-	(social)		You smile happily.	-	-
+1796862550	area	Killuminati	70	1	limbo.are	azeroth.are	limbo.are	38	goto
+1796862550	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
+1796862550	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	look	in corpse	Corpse of Ravagger contains: //      Nothing.	-	-
+1796862555	refused	Ravagger	15	28108	azeroth.are	standing	100	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1796862563	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	say	thanks	You say 'thanks'	-	-
+1796862568	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	.	np. :)	You gossip 'np. :)'	-	-
+1796862568	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	look		Inside a Building //   Here, new Orcish recruits are being trained in the arts of war. There is // a weapons rack on the wall and a miniature obstacle course in the center	-	+
+1796862574	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	scan		An ugly peon                       -to the North. // An ugly peon                       -to the North. // An ugly peon                       -to the North.	-	+
+1796862579	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	look		Inside a Building //   Here, new Orcish recruits are being trained in the arts of war. There is // a weapons rack on the wall and a miniature obstacle course in the center	-	+
+1796862580	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread //      a flawed ruby	-	+
+1796862586	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    [Magic] a ring	-	+
+1796862591	laid	-	0	0	-	958	herb	47	a sprig of saffron	24149	coven.are	scatter
+1796862591	laid	-	0	0	-	959	herb	36	a belladonna plant	24149	coven.are	scatter
+1796862591	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	wear	scr	You do not have that item.	-	-
+1796862596	cmd	Ravagger	15	28108	azeroth.are	standing	100	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread //      a flawed ruby	-	+
