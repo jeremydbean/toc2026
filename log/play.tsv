@@ -41121,3 +41121,11 @@
 1796863321	cmd	Ravagger	17	4207	dresden.are	standing	93	0	-	inventory		You are carrying: //      the thain girth // ( 4) a leather vest	-	+
 1796863327	cmd	Ravagger	17	4207	dresden.are	standing	93	0	-	compare	gir	A) the thain girth, item level 14 // B) a Plain belt [Common], item level 14 (worn) //                        A            B	-	+
 1796863336	cmd	Ravagger	17	4208	dresden.are	standing	93	0	-	west	gir	Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796863342	cmd	Ravagger	17	4208	dresden.are	standing	93	0	-	wear	gir	You stop using a Plain belt. // You wear the thain girth about your waist.	-	-
+1796863347	cmd	Ravagger	17	4208	dresden.are	standing	93	0	-	drop	belt	You drop a Plain belt.	-	-
+1796863350	coin	Ravagger	17	4208	dresden.are	+28	loot	sacrifice	-	9277128
+1796863350	cmd	Ravagger	17	4208	dresden.are	standing	93	0	-	sacrifice	belt	The Gods give you 28 copper coins for your sacrifice.	-	-
+1796863351	cmd	Ravagger	17	4208	dresden.are	standing	93	0	-	inventory		You are carrying: // ( 4) a leather vest //      a bardiche	-	+
+1796863359	cmd	Ravagger	17	4208	dresden.are	standing	93	0	-	compare	ve	A) a leather vest (level 11) // B) a chequered shirt (level 2), worn // Slot: body.  Your damage comes from weapons.	-	+
+1796863366	laid	-	0	0	-	1010	herb	50	a head of cabbage	1017	uargo.are	scatter
+1796863366	laid	-	0	0	-	1011	herb	40	a clove	1043	uargo.are	scatter
