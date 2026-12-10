@@ -41258,3 +41258,16 @@
 1796863757	achieved	Ravagger	17	25160	underdrk.are	visit-underdark	15	345	walkto
 1796863761	laid	-	0	0	-	1070	herb	39	a chervil leaf	341	plains.are	scatter
 1796863761	laid	-	0	0	-	1071	herb	46	a juniper berry	311	plains.are	scatter
+1796863770	cmd	Ravagger	17	25161	underdrk.are	standing	99	0	-	east		The Trade Route. //   The glowing moss that covers the walls gives off more than enough light to see // by.  This huge corridor is used for trade between the different underground	-	+
+1796863773	spotted	Ravagger	17	25162	underdrk.are	1038	component	62	a nightmare's hoof clipping	316	1	scatter	arrive
+1796863773	cmd	Ravagger	17	25162	underdrk.are	standing	99	0	-	east		The Trade Route. //   The corridor seems to expand into infinity in either direction.  The glowing // moss that has grown on the walls gives off more than enough light to see by.	-	+
+1796863782	cmd	Ravagger	17	25162	underdrk.are	standing	99	0	-	consider	sn	The giant snail is a little above your level. // The giant snail has about a third of your hit points. // Blow for blow, you would need about 7 rounds to bring the giant snail down; it would need over a hundred rounds for you.	-	+
+1796863786	cmd	Ravagger	17	25162	underdrk.are	standing	99	0	-	consider	dw	The dark dwarf merchant is a little above your level. // The dark dwarf merchant has about a third of your hit points. // Blow for blow, you would need about 7 rounds to bring the dark dwarf merchant down; he would need over a hundred roun	-	+
+1796863789	cmd	Ravagger	17	25162	underdrk.are	standing	99	0	-	kill	dw	Your punch DISEMBOWELS the dark dwarf merchant! // The dark dwarf merchant parries your attack. // Your punch DISEMBOWELS the dark dwarf merchant!	-	-
+1796863794	cmd	Ravagger	17	25162	underdrk.are	fighting	96	0	fight	kick		Your kick misses the dark dwarf merchant.	-	-
+1796863797	cmd	Ravagger	17	25162	underdrk.are	fighting	96	0	fight	trip		Your trip misses the dark dwarf merchant.	-	-
+1796863799	coin	Ravagger	17	25162	underdrk.are	+1000000	loot	autoloot	corpse of the dark dwarf merchant	10277392
+1796863799	coin	Ravagger	17	25162	underdrk.are	+4900	loot	autoloot	corpse of the dark dwarf merchant	10282292
+1796863799	coin	Ravagger	17	25162	underdrk.are	+60	loot	autoloot	corpse of the dark dwarf merchant	10282352
+1796863799	coin	Ravagger	17	25162	underdrk.are	+220000	loot	autoloot	corpse of the dark dwarf merchant	10502352
+1796863799	coin	Ravagger	17	25162	underdrk.are	+40	loot	(violence)	corpse of the dark dwarf merchant	10502392
