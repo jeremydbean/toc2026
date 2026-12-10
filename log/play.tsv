@@ -42587,3 +42587,8 @@
 1796943038	cmd	Ravagger	22	2401	dresden.are	standing	102	0	-	inventory		You are carrying: //      a buffalo water skin // ( 3) a loaf of hearth bread	-	+
 1796943041	laid	-	0	0	-	1066	herb	52	an asparagus shoot	14012	whouse.are	scatter
 1796943041	laid	-	0	0	-	1067	component	72	a minotaur's ear	7015	sewer.are	scatter
+1796943046	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	compare	band	A) a Fine band -- Common, item level 11 // B) an iron ring, item level 1 (worn) //                        A            B	-	+
+1796943057	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	wear	band	You stop using an iron ring. // You wear a Fine band on your left finger.	-	-
+1796943061	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	drop	iron	You drop an iron ring.	-	-
+1796943064	coin	Ravagger	22	2401	dresden.are	+2	loot	sacrifice	-	15840447
+1796943064	cmd	Ravagger	22	2401	dresden.are	standing	100	0	-	sacrifice	iron	The Gods give you 2 copper coins for your sacrifice.	-	-
