@@ -41552,3 +41552,14 @@
 1796864412	cmd	Ravagger	21	5145	drow1.are	standing	70	0	-	north		The Altar //   You are standing in front of a highly and freshly bloodstained altar. // Engraved on the top of the altar is a giant spider with a human head. Above	-	+
 1796864418	laid	-	0	0	-	1123	component	69	a basilisks tongue	29206	korzath2.are	scatter
 1796864421	cmd	Ravagger	21	5145	drow1.are	standing	70	0	-	recall		You stumble over the words of your prayer, and nothing happens.	-	-
+1796864426	area	Ravagger	21	4207	dresden.are	drow1.are	dresden.are	113	recall
+1796864426	cmd	Ravagger	21	4207	dresden.are	standing	70	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796864431	cmd	Ravagger	21	4208	dresden.are	standing	70	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796864434	cmd	Ravagger	21	4207	dresden.are	standing	70	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796864435	cmd	Ravagger	21	4205	dresden.are	standing	70	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796864435	cmd	Ravagger	21	4209	dresden.are	standing	70	0	-	south		Private Prayer Room. //   There are a number of pews for kneeling and a rack of candles in this room. // You feel at ease here as if Devota herself were here to protect you.  You	-	+
+1796864437	cmd	Ravagger	21	4209	dresden.are	standing	70	0	-	sleep		You go to sleep.	-	-
+1796864452	cmd	Ravagger	21	4209	dresden.are	sleeping	70	0	-	sleep		You are already sleeping.	-	-
+1796864455	cmd	Ravagger	21	4209	dresden.are	sleeping	70	0	-	who		[21 Human   Monk  ] Ravagger the Monk of the Way // Players found: 1	-	-
+1796864457	refused	Ravagger	21	4209	dresden.are	sleeping	70	0	-	look		In your dreams, or what?	refusal:position	-
+1796864464	cmd	Ravagger	21	4209	dresden.are	sleeping	70	0	-	stand		You wake and stand up.	-	-
