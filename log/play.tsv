@@ -42467,3 +42467,24 @@
 1796942744	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	examine	tree	You see an enormous tree lacking every branch and every leaf on its body, // what ever the force who did this is, it is indeed powerful. // The burned tree is in excellent condition.	-	-
 1796942749	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	kill	tre	The burned tree dodges your attack. // The burned tree parries your attack. // The burned tree dodges your attack.	-	-
 1796942759	cmd	Ravagger	22	5659	tarin.are	fighting	45	0	fight	kill	tre	You do the best you can!	-	-
+1796942768	passed	Ravagger	22	5660	tarin.are	873	component	68	a gorgon's horn	6804	65	1	scatter	5659	left
+1796942768	cmd	Ravagger	22	5660	tarin.are	fighting	17	0	fight	flee		Trail through the deep forest //   You walk through the forest and start wondering why the trees have // made a perfect wall on each side of the road as if to keep you and	-	+
+1796942773	cmd	Ravagger	22	5660	tarin.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1796942776	cmd	Ravagger	22	5660	tarin.are	sleeping	17	0	-	stand		You wake and stand up.	-	-
+1796942778	cmd	Ravagger	22	5659	tarin.are	standing	17	0	-	east		Bend on the old trail through the forest //   You arrive at a crossing of two forest trails.  The trees stand // quite close together, but you can continue in all directions.	-	+
+1796942780	cmd	Ravagger	22	5660	tarin.are	standing	17	0	-	west		Trail through the deep forest //   You walk through the forest and start wondering why the trees have // made a perfect wall on each side of the road as if to keep you and	-	+
+1796942781	cmd	Ravagger	22	5659	tarin.are	standing	17	0	-	east		Bend on the old trail through the forest //   You arrive at a crossing of two forest trails.  The trees stand // quite close together, but you can continue in all directions.	-	+
+1796942782	cmd	Ravagger	22	5663	tarin.are	standing	17	0	-	east		Dark dense forest //   You walk directly into the dense forest between huge old trees that // seem able to crush you just by moving an inch. The sun is completely	-	+
+1796942784	cmd	Ravagger	22	5665	tarin.are	standing	17	0	-	east		Deeper dark dense forest //   You are walking inside the deepest part of this forest and you are // beginning to doubt that you will ever get out. The air is warm, wet	-	+
+1796942786	cmd	Ravagger	22	5666	tarin.are	standing	17	0	-	north		Dark dense forest //   You notice that the dense forest is becoming a little lighter here, // and you start breathing normally again. The sunbeams from above you hit	-	+
+1796942791	cmd	Ravagger	22	5666	tarin.are	standing	17	0	-	scan		You don't see anything near you.	-	-
+1796942792	cmd	Ravagger	22	5655	tarin.are	standing	17	0	-	north		Old trail through the forest //   Walking along the trees on each side of the trail, you arrive at // this section of the forest. The trees here seem to be several hundred	-	+
+1796942795	cmd	Ravagger	22	5654	tarin.are	standing	17	0	-	east		Old trail through the forest //   As you enter this bend in the trail, you instantly notice the sudden // difference in the forest. Here there trail seems wide and well used	-	+
+1796942796	cmd	Ravagger	22	5654	tarin.are	standing	17	0	-	east		Alas, you cannot go that way.	-	-
+1796942797	cmd	Ravagger	22	5653	tarin.are	standing	17	0	-	south		Bottom of a mountain //   You stand in front of a mountain to the south, the forest ends as // suddenly  as it started. The mountain to the south has a small path	-	+
+1796942800	cmd	Ravagger	22	5653	tarin.are	standing	17	0	-	scan		the undead wolf                    -to the South.	-	-
+1796942804	cmd	Ravagger	22	5652	tarin.are	standing	17	0	-	south		Trail up on a little mountain //   You ascend up the mountain and find yourself standing before a huge // gate that blocks the road into the mountain. The gate is made of gold	-	+
+1796942805	cmd	Ravagger	22	5652	tarin.are	fighting	10	0	fight	consider	w	The undead wolf is far above your level. // The undead wolf has several times your hit points. // Blow for blow, you would need about 21 rounds to bring the undead wolf down; he would need a single round for you.	-	+
+1796942806	laid	-	0	0	-	1055	herb	50	a head of cabbage	15092	campus.are	scatter
+1796942806	laid	-	0	0	-	1056	herb	52	an asparagus shoot	15125	campus.are	scatter
+1796942807	achieved	Ravagger	22	5652	tarin.are	close-call-divine	15	405	(violence)
