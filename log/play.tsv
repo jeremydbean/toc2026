@@ -42161,3 +42161,9 @@
 1796940962	laid	-	0	0	-	984	herb	47	a sprig of saffron	29077	korzath1.are	scatter
 1796940962	laid	-	0	0	-	985	component	59	a patch of lycanthrope fur	5802	mid_ruin.are	scatter
 1796940964	cmd	Ravagger	22	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796940984	state	Ravagger	22	4208	dresden.are	lvl=22 hp=279/279 mana=953/953 mv=215/226 align=179 exp=48033 coin=15780157 bank=0 qp=109 prac=9 train=3 stash=0/50 remorts=0
+1796940984	cmd	Ravagger	22	4208	dresden.are	standing	100	0	-	score		| Name:     Ravagger | Level:          22 | Class:      Monk | // | Played:   11 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1796941011	cmd	Ravagger	22	4208	dresden.are	standing	100	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 38 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1796941022	area	Ravagger	22	300	plains.are	dresden.are	plains.are	134	walkto
+1796941024	area	Ravagger	22	61	connect.are	plains.are	connect.are	2	walkto
+1796941024	area	Ravagger	22	7500	astral.are	connect.are	astral.are	0	walkto
