@@ -43219,3 +43219,21 @@
 1796946436	got	Ravagger	22	15025	campus.are	15045	THE Key to Vic	key	18	0	get	the floor
 1796946436	cmd	Ravagger	22	15025	campus.are	standing	100	0	-	get	ke	You get THE Key to Vic.	-	-
 1796946437	cmd	Ravagger	22	15002	campus.are	standing	100	0	-	south		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946439	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	south		Leonard Hall Lobby //   This is the lobby of the all-males residence.  To the north you can see // Campus Crescent.  To both the east and west you can see locked doors.	-	+
+1796946442	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	open	e	It's locked.	-	-
+1796946445	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	unlock	e	You lack the key: it takes a garden burger to unlock it.	-	-
+1796946451	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	unlock	w	You lack the key: it takes a salisbury steak to unlock it.	-	-
+1796946454	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	look		Leonard Hall Lobby //   This is the lobby of the all-males residence.  To the north you can see // Campus Crescent.  To both the east and west you can see locked doors.	-	+
+1796946455	cmd	Ravagger	22	15194	campus.are	standing	100	0	-	east		East Stairwell //   This stairwell leads up into the heights of Leonard Hall. // [Exits: (west) up]	-	-
+1796946457	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	west		Leonard Hall Lobby //   This is the lobby of the all-males residence.  To the north you can see // Campus Crescent.  To both the east and west you can see locked doors.	-	+
+1796946457	cmd	Ravagger	22	15002	campus.are	standing	100	0	-	north		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946459	cmd	Ravagger	22	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946461	cmd	Ravagger	22	15004	campus.are	standing	100	0	-	east		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1796946470	cmd	Ravagger	22	15004	campus.are	standing	100	0	-	consider	coke	The Coke Machine is a little above your level. // The Coke Machine has about twice your hit points. // Blow for blow, you would need about 5 rounds to bring the Coke Machine down; it would need about 44 rounds for you.	-	+
+1796946474	cmd	Ravagger	22	15004	campus.are	standing	100	0	-	kill	co	Your punch MASSACRES the Coke Machine! // Your punch ^^^ DESTROYS ^^^ the Coke Machine! // The Coke Machine dodges your attack.	-	-
+1796946480	cmd	Ravagger	22	15004	campus.are	fighting	95	0	fight	kick		Your kick misses the Coke Machine.	-	-
+1796946483	got	Ravagger	22	15004	campus.are	15040	a can of PopCoke	drink container	23	100000	autoloot	corpse of the Coke Machine
+1796946483	coin	Ravagger	22	15004	campus.are	+200	loot	autoloot	corpse of the Coke Machine	16253037
+1796946483	coin	Ravagger	22	15004	campus.are	+3	loot	autoloot	corpse of the Coke Machine	16253040
+1796946483	coin	Ravagger	22	15004	campus.are	+10000	loot	autoloot	corpse of the Coke Machine	16263040
+1796946483	coin	Ravagger	22	15004	campus.are	+48	loot	(violence)	corpse of the Coke Machine	16263088
