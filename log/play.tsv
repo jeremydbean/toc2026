@@ -41545,3 +41545,10 @@
 1796864402	cmd	Ravagger	21	5146	drow1.are	standing	70	0	-	south		Slave Cells //   This is the main room to the cell chambers for the slaves to be // sacrificed. You notice there are no guards around.	-	+
 1796864403	cmd	Ravagger	21	5142	drow1.are	standing	70	0	-	west		Eastern side of Chamber //   You are on the eastern side of the chamber overlooking the pit. To the eastis a door while to the north is an altar. // [Exits: north east south]	-	-
 1796864404	cmd	Ravagger	21	5142	drow1.are	standing	70	0	-	west		Alas, you cannot go that way.	-	-
+1796864406	cmd	Ravagger	21	5145	drow1.are	standing	70	0	-	north		The Altar //   You are standing in front of a highly and freshly bloodstained altar. // Engraved on the top of the altar is a giant spider with a human head. Above	-	+
+1796864408	spotted	Ravagger	21	5144	drow1.are	913	component	65	a dragon's scale	3021	1	scatter	arrive
+1796864408	cmd	Ravagger	21	5144	drow1.are	standing	70	0	-	west		Western side of Chamber //   You are on the western side of the main chamber overlooking a sacrificial // pit. To the north is an altar.	-	+
+1796864412	passed	Ravagger	21	5145	drow1.are	913	component	65	a dragon's scale	3025	4	1	scatter	5144	left
+1796864412	cmd	Ravagger	21	5145	drow1.are	standing	70	0	-	north		The Altar //   You are standing in front of a highly and freshly bloodstained altar. // Engraved on the top of the altar is a giant spider with a human head. Above	-	+
+1796864418	laid	-	0	0	-	1123	component	69	a basilisks tongue	29206	korzath2.are	scatter
+1796864421	cmd	Ravagger	21	5145	drow1.are	standing	70	0	-	recall		You stumble over the words of your prayer, and nothing happens.	-	-
