@@ -41707,3 +41707,30 @@
 1796865338	cmd	Ravagger	21	7589	astral.are	standing	77	0	-	eat	blo	That's not edible.	-	-
 1796865343	cmd	Ravagger	21	7589	astral.are	standing	77	0	-	help	blob	No help on that word.  Did you mean: BLOW?	-	-
 1796865348	cmd	Ravagger	21	7589	astral.are	standing	77	0	-	examine	blob	A green blob of some strange substance is here. // The a green blob is in perfect condition.	-	-
+1796865358	cmd	Ravagger	21	7589	astral.are	standing	78	0	-	inventory		You are carrying: // ( 2) a green blob // ( 3) a noble's longsword	-	+
+1796865360	cmd	Ravagger	21	7589	astral.are	standing	78	0	-	look		A meditation chamber //   Pillows are arranged in a neat order here.  This seems like a good place // to relax and gather your thoughts.	-	+
+1796865362	cmd	Ravagger	21	7587	astral.are	standing	78	0	-	south		A hallway //   This is a hallway leading off to the East and West.  A strange mist covers // the floor, and a door is to the north.	-	+
+1796865365	cmd	Ravagger	21	7592	astral.are	standing	78	0	-	west		A corner of the temple //   This is the northwest corner of the temple.  A door is too the north, and // exits lead to the south and east.	-	+
+1796865368	cmd	Ravagger	21	7592	astral.are	standing	78	0	-	open	n	Ok.	-	-
+1796865369	cmd	Ravagger	21	7594	astral.are	standing	78	0	-	north		A meditation chamber //   Pillows are scatter about on the floor, and a picture hangs on the wall. // The only exit is to the south	-	+
+1796865371	cmd	Ravagger	21	7592	astral.are	standing	78	0	-	south		A corner of the temple //   This is the northwest corner of the temple.  A door is too the north, and // exits lead to the south and east.	-	+
+1796865372	cmd	Ravagger	21	7592	astral.are	standing	78	0	-	west		Alas, you cannot go that way.	-	-
+1796865374	spotted	Ravagger	21	7591	astral.are	1134	herb	46	a juniper berry	485	1	scatter	arrive
+1796865374	cmd	Ravagger	21	7591	astral.are	standing	78	0	-	south		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
+1796865377	cmd	Ravagger	21	7591	astral.are	standing	78	0	-	open	w	Ok.	-	-
+1796865378	passed	Ravagger	21	7596	astral.are	1134	herb	46	a juniper berry	489	4	1	scatter	7591	left
+1796865378	cmd	Ravagger	21	7596	astral.are	standing	78	0	-	west		A foul dungeon //   This small room is very dark. As you shuffle around, the sound of old // bones can be heard crunching under your feet.	-	+
+1796865386	cmd	Ravagger	21	7596	astral.are	fighting	77	0	fight	kick		Your kick grazes an intellect devourer.	-	-
+1796865389	cmd	Ravagger	21	7596	astral.are	fighting	76	0	fight	trip		Your trip misses an intellect devourer.	-	-
+1796865393	cmd	Ravagger	21	7596	astral.are	fighting	76	0	fight	kick		Your kick scratches an intellect devourer.	-	-
+1796865396	cmd	Ravagger	21	7596	astral.are	fighting	75	0	fight	trip		Your trip misses an intellect devourer.	-	-
+1796865399	cmd	Ravagger	21	7596	astral.are	fighting	75	0	fight	kick		Your kick grazes an intellect devourer.	-	-
+1796865400	skill	Ravagger	21	7596	astral.are	hand to hand	87	88	success	(violence)
+1796865402	cmd	Ravagger	21	7596	astral.are	fighting	75	0	fight	trip		Your trip misses an intellect devourer.	-	-
+1796865403	census	-	0	0	-	herbs=61/150 components=32/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=12 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=13 mobs_fought=3 secs=900
+1796865409	level	Ravagger	22	7596	astral.are	21	22	Monk 	0	47433	1226	(violence)
+1796865409	got	Ravagger	22	7596	astral.are	7529	the cloak of the psionic	armor	20	10000000	autoloot	corpse of an intellect devourer
+1796865409	coin	Ravagger	22	7596	astral.are	+200	loot	autoloot	corpse of an intellect devourer	15749071
+1796865409	coin	Ravagger	22	7596	astral.are	+3	loot	autoloot	corpse of an intellect devourer	15749074
+1796865409	coin	Ravagger	22	7596	astral.are	+10000	loot	autoloot	corpse of an intellect devourer	15759074
+1796865409	coin	Ravagger	22	7596	astral.are	+40	loot	(violence)	corpse of an intellect devourer	15759114
