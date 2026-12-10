@@ -310,6 +310,17 @@ navigation buttons (`▼`, `▲`, `●`) beside the map's floor strip plus
 `tocgui floor up|down|here|list|<n>` to browse floors above and below in the
 current area while keeping only one floor drawn at a time.
 
+Package 1.5.28 (2026-12-09; atlas layout 4). Splits Dresden's eight enclosed
+complexes (Temple of Devota, University of Magic, Citadel of War, Thieves'
+Guild, Temple of Breas, Morgue, Palm of the Creator, River of Wonders) into
+clean Mudlet sub-areas and frames the north wall trail outside the city so
+City of Dresden renders 100% straight with Oak Tree Square as a 1-step 3x3
+hub; splits Mud School's upstairs arena (`Mud School: Upper Arena`); lays out
+Hyrule Overworld on its exact canonical 16x8 Zelda grid with caves on floor -1
+and Lost Woods/Hills split out; applies the muted palette to both atlas
+(`1..12`) and GMCP (`201..212`) environment IDs; disables Mudlet's oversized
+`Short`/`Full` map info overlay; and strips author prefixes in the floor bar.
+
 ### Random dungeon floors
 
 Package 1.5.21 (2026-12-02). A random dungeon's floor is drawn as it is

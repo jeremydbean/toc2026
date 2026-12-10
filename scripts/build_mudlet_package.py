@@ -128,12 +128,62 @@ def load_world_rooms():
         ordered.remove(school_file)
         ordered.insert(0, school_file)
 
+    # Dresden's 436 rooms bundle the outdoor city streets together with eight
+    # large enclosed complexes (temples, guilds, university, citadel, morgue,
+    # and the River of Wonders below the Bridge of Mermaids). Laying all 436
+    # onto one z=0 plane forces 14-to-18-square tears straight through Oak
+    # Tree Square, Main Processional and Market Plaza. Splitting those eight
+    # complexes into their own Mudlet sub-areas keeps City of Dresden a 100%
+    # straight, compact city grid while each compound opens its own clean
+    # floorplan as soon as a player walks through its gate or pier.
+    dresden_splits = (
+        ("Dresden: Temple of Devota",    lambda v: 4200 <= v <= 4299),
+        ("Dresden: University of Magic", lambda v: 4300 <= v <= 4399),
+        ("Dresden: Citadel of War",      lambda v: 4400 <= v <= 4499),
+        ("Dresden: Thieves' Guild",      lambda v: 4500 <= v <= 4599),
+        ("Dresden: Temple of Breas",     lambda v: 4600 <= v <= 4648),
+        ("Dresden: Morgue",              lambda v: 4700 <= v <= 4799),
+        ("Dresden: Palm of the Creator", lambda v: 4800 <= v <= 4899),
+        ("Dresden: River of Wonders",    lambda v: 2515 <= v <= 2531),
+    )
+    # Mud School bundles the upstairs Colosseum/Bloody Pool wing (3200..3240,
+    # reached via 3787 up) with the starter school (3700s + Train Cafe 3241),
+    # and Hyrule bundles the 6 Lost Woods / Lost Hills puzzle stages (30750..30755)
+    # with the 16x8 overworld. Splitting those keeps both starter areas crisp.
+    school_splits = (
+        ("Mud School: Upper Arena",      lambda v: 3200 <= v <= 3240),
+    )
+    hyrule_splits = (
+        ("Hyrule: Lost Woods & Hills",   lambda v: 30750 <= v <= 30755),
+    )
+
     areas = []
+    extra_areas = []
     for index, name in enumerate(ordered, start=1):
         members = by_file[name]
         sample = rooms[min(members)]
         title = (sample.area_name or name).strip() or name
+        splits = None
+        if 2401 in members:
+            splits = dresden_splits
+        elif 3700 in members:
+            splits = school_splits
+        elif 30200 in members:
+            splits = hyrule_splits
+        if splits is not None:
+            remaining = set(members)
+            for sub_title, pred in splits:
+                sub = sorted(v for v in remaining if pred(v))
+                if sub:
+                    remaining.difference_update(sub)
+                    extra_areas.append((sub_title, sub))
+            members = remaining
         areas.append((index, title, sorted(members)))
+
+    next_id = len(areas) + 1
+    for sub_title, sub_members in extra_areas:
+        areas.append((next_id, sub_title, sub_members))
+        next_id += 1
 
     return rooms, areas
 
@@ -571,6 +621,62 @@ def _compact_levels(rooms, coordinates, passes=25):
     return coordinates
 
 
+def _layout_hyrule_overworld(rooms):
+    """Canonical 16x8 NES Legend of Zelda overworld grid from hyrule_first_quest.json,
+    with every cave/shop/grotto tucked cleanly on floor -1 directly beneath its
+    parent overworld screen so floor 0 stays an exact 16x8 rectangle."""
+    manifest = json.loads(
+        (ROOT / "data" / "hyrule_first_quest.json").read_text(encoding="utf-8")
+    )
+    placed = {}
+    occupied = set()
+    cave_parent = {}
+    for entry in manifest["overworld"]["rooms"]:
+        coord = entry["coordinate"]
+        col = ord(coord[0].upper()) - ord("A")
+        row = int(coord[1:]) - 1
+        vnum = entry["vnum"]
+        if vnum in rooms:
+            placed[vnum] = (col, row, 0)
+            occupied.add((col, row, 0))
+        for lm in entry.get("landmarks", []):
+            rv = lm.get("room_vnum")
+            if rv:
+                cave_parent.setdefault(rv, (col, row))
+
+    # Also infer cave parents from up/down exits between caves and overworld screens.
+    for vnum, room in rooms.items():
+        if vnum in placed:
+            for e in room.exits:
+                if e.direction == 5 and e.to_room in rooms and e.to_room not in placed:
+                    px, py, _ = placed[vnum]
+                    cave_parent.setdefault(e.to_room, (px, py))
+        else:
+            for e in room.exits:
+                if e.direction == 4 and e.to_room in placed:
+                    px, py, _ = placed[e.to_room]
+                    cave_parent.setdefault(vnum, (px, py))
+
+    fallback_x = 0
+    for vnum in sorted(rooms):
+        if vnum in placed:
+            continue
+        parent = cave_parent.get(vnum)
+        if parent is not None:
+            px, py = parent
+            z = -1
+            while (px, py, z) in occupied:
+                z -= 1
+            pos = (px, py, z)
+        else:
+            while (fallback_x, -2, -1) in occupied:
+                fallback_x += 1
+            pos = (fallback_x, -2, -1)
+        placed[vnum] = pos
+        occupied.add(pos)
+    return placed
+
+
 def layout_area(rooms):
     """Coordinates for one Mudlet area's rooms: {vnum: (x, y, z)}.
 
@@ -584,6 +690,8 @@ def layout_area(rooms):
     laid out on its own, settled, compacted to close half-plane stretch gaps
     (_compact_levels), and packed with smaller parts tucked below (_pack).
     """
+    if 30200 in rooms:
+        return _layout_hyrule_overworld(rooms)
     links = _links(rooms)
     blocks = []
     for part in _components(rooms, links):
@@ -592,7 +700,21 @@ def layout_area(rooms):
         laid = _compact_levels(subset, laid)
         laid = _settle(subset, laid, passes=2)
         blocks.append(laid)
-    return _pack(blocks)
+    placed = _pack(blocks)
+    # Dresden's north-wall perimeter trail (3902..3906) climbs only three steps
+    # north from the west/east gates while the city inside reaches six steps
+    # north; lift those five trail rooms one row above the northernmost street
+    # so the trail frames the outer north wall cleanly instead of cutting
+    # horizontally across Market Plaza and Main Processional.
+    if 2401 in placed and all(v in placed for v in range(3902, 3907)):
+        trail = set(range(3902, 3907))
+        z0_y = [c[1] for v, c in placed.items() if c[2] == 0 and v not in trail]
+        if z0_y:
+            north_y = max(z0_y) + 1
+            for v in range(3902, 3907):
+                x, _y, z = placed[v]
+                placed[v] = (x, north_y, z)
+    return placed
 
 
 def build_map_bytes() -> bytes:

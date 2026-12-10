@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.27"
+tocMudlet.version = "1.5.28"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -161,16 +161,30 @@ end
 
 local function setupEnvironmentColours()
   if not setCustomEnvColor then return end
-  local colours = {
-    [201] = {75, 78, 95}, [202] = {145, 150, 165},
-    [203] = {104, 159, 92}, [204] = {38, 113, 68},
-    [205] = {126, 145, 74}, [206] = {113, 105, 101},
-    [207] = {48, 145, 196}, [208] = {28, 90, 151},
-    [209] = {24, 73, 110}, [210] = {125, 211, 252},
-    [211] = {202, 151, 71}, [212] = {90, 75, 62},
+  -- Apply the same muted palette to both the atlas environment ids (1..12)
+  -- and the GMCP environment ids (201..212) so prebuilt atlas rooms and
+  -- newly walked rooms look cohesive instead of flashing neon ANSI squares.
+  local palette = {
+    [1]  = {75, 78, 95},    [2]  = {145, 150, 165},
+    [3]  = {104, 159, 92},  [4]  = {38, 113, 68},
+    [5]  = {126, 145, 74},  [6]  = {113, 105, 101},
+    [7]  = {48, 145, 196},  [8]  = {28, 90, 151},
+    [9]  = {24, 73, 110},   [10] = {125, 211, 252},
+    [11] = {202, 151, 71},  [12] = {90, 75, 62},
   }
-  for environment, rgb in pairs(colours) do
-    pcall(setCustomEnvColor, environment, rgb[1], rgb[2], rgb[3])
+  for idx, rgb in pairs(palette) do
+    pcall(setCustomEnvColor, idx, rgb[1], rgb[2], rgb[3])
+    pcall(setCustomEnvColor, 200 + idx, rgb[1], rgb[2], rgb[3])
+  end
+end
+
+-- Mudlet's built-in "Short" and "Full" mapInfo overlays draw a giant
+-- translucent box across the top third of our 340px map widget, hiding
+-- dozens of rooms while duplicating our clean floor bar above the map.
+local function configureMapper()
+  if type(disableMapInfo) == "function" then
+    pcall(disableMapInfo, "Short")
+    pcall(disableMapInfo, "Full")
   end
 end
 
@@ -1845,6 +1859,7 @@ function tocMudlet.buildUI()
     name = "tocMudlet.mapper", x = -350, y = 228,
     width = 340, height = "66%-228px",
   })
+  pcall(configureMapper)
   end)
 
   guard("chat panes and tabs", function()
@@ -2213,6 +2228,7 @@ end
 
 function tocMudlet.install()
   pcall(setupEnvironmentColours)
+  pcall(configureMapper)
   pcall(tocMudlet.loadFog)
   pcall(tocMudlet.loadNotes)
   pcall(tocMudlet.loadSettings)
@@ -3021,6 +3037,8 @@ end
 -- A whole new map in the profile -- TOCGUI ATLAS, or Mudlet's own download
 -- on a first connection -- holds every room again: start the fog afresh.
 function tocMudlet.onMapReplaced()
+  pcall(setupEnvironmentColours)
+  pcall(configureMapper)
   tocMudlet.fog = {}
   tocMudlet.applyFog()
   tocMudlet.saveFogSoon()
@@ -3032,10 +3050,11 @@ function tocMudlet.onMapReplaced()
 end
 
 -- The atlas was laid out afresh in 1.5.14 (owner, 2026-11-12: "it's the
--- map everywhere. dresden is a mess"). Loading a map replaces the
--- profile's, so it is never done for the player; a profile holding an
--- older layout is told once a session how to get the new one.
-tocMudlet.ATLAS_LAYOUT = "3"
+-- map everywhere. dresden is a mess") and split Dresden's enclosed
+-- compounds into clean sub-areas in 1.5.28 (layout 4). Loading a map
+-- replaces the profile's, so it is never done for the player; a profile
+-- holding an older layout is told once a session how to get the new one.
+tocMudlet.ATLAS_LAYOUT = "4"
 
 function tocMudlet.noteAtlasLayout()
   if tocMudlet.atlasLayoutNoted or not getMapUserData then return end
@@ -3444,14 +3463,17 @@ function tocMudlet.showFloor(roomId)
   local shownRoom = viewing and tocMudlet.viewRoom or roomId
   local place = mapPlace(shownRoom)
   local shown = tocMudlet.readLevels()
+  local areaLabel = place.area or "not on the map yet"
+  -- Strip leading author credits separated by two+ spaces ("Drakk   City of Dresden" -> "City of Dresden").
+  areaLabel = areaLabel:match("^%S+%s%s+(.+)$") or areaLabel
   if viewing then
     label:echo(string.format(
       [[<span style="color:%s">%s</span><span style="color:%s"> &middot; %s (viewing)</span>]],
-      P.text, html(place.area or "not on the map yet"), P.accent, floorName(place.z)))
+      P.text, html(areaLabel), P.accent, floorName(place.z)))
   else
     label:echo(string.format(
       [[<span style="color:%s">%s</span><span style="color:%s"> &middot; %s%s</span>]],
-      P.text, html(place.area or "not on the map yet"), P.muted, floorName(place.z),
+      P.text, html(areaLabel), P.muted, floorName(place.z),
       shown == true and " &middot; with floors &plusmn;1" or ""))
   end
 

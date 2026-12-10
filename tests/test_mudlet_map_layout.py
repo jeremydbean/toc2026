@@ -88,20 +88,35 @@ class AtlasLayoutTests(unittest.TestCase):
         self.assertGreaterEqual(share, 0.88, f"Dresden: {share:.3f} of {drawn}")
 
     def test_dresden_hub_and_mud_school_are_compact(self) -> None:
-        """2026-12-09: block compaction closes the 17-square empty chasm
-        north of Oak Tree Square, and disconnected islands tuck below instead
-        of sprawling beside Mud School."""
+        """2026-12-09 (layout 4): Dresden splits its 8 enclosed complexes into
+        sub-areas so City of Dresden is 100% straight with Oak Tree Square a
+        1-step 3x3 hub; Mud School splits out the upstairs arena; Hyrule
+        Overworld uses its canonical 16x8 Zelda grid with caves on floor -1."""
         names, rooms = atlas()
         oak = rooms[2401][1]
-        for target, limit in ((2402, 5), (2403, 2), (2404, 2), (2405, 2)):
+        for target in (2402, 2403, 2404, 2405):
             dest = rooms[target][1]
             self.assertEqual(dest[2], oak[2])
             dist = max(abs(dest[0] - oak[0]), abs(dest[1] - oak[1]))
-            self.assertLessEqual(
-                dist, limit, f"Dresden 2401 -> {target} stretched to {dist} squares")
+            self.assertEqual(
+                dist, 1, f"Dresden 2401 -> {target} stretched to {dist} squares")
+        dresden_id = next(key for key, name in names.items() if "City of Dresden" in name)
+        d_share, _ = straight_share(rooms, dresden_id)
+        self.assertGreaterEqual(d_share, 0.99, f"City of Dresden should be >=99% straight, got {d_share:.3f}")
+        for sub in ("Dresden: Temple of Devota", "Dresden: University of Magic",
+                    "Dresden: Citadel of War", "Dresden: Thieves' Guild",
+                    "Dresden: Temple of Breas", "Dresden: Morgue",
+                    "Dresden: Palm of the Creator", "Dresden: River of Wonders",
+                    "Mud School: Upper Arena", "Hyrule: Lost Woods & Hills"):
+            self.assertIn(sub, names.values())
         school_z0 = [at for area, at, _ in rooms.values() if area == "1" and at[2] == 0]
         width = max(p[0] for p in school_z0) - min(p[0] for p in school_z0) + 1
-        self.assertLessEqual(width, 20, f"Mud School z=0 sprawled to width {width}")
+        self.assertLessEqual(width, 16, f"Mud School z=0 sprawled to width {width}")
+        hyrule_id = next(key for key, name in names.items() if name == "Killum Hyrule")
+        hy_z0 = [at for area, at, _ in rooms.values() if area == hyrule_id and at[2] == 0]
+        self.assertEqual(len(hy_z0), 128, "Hyrule floor 0 should hold the 128 overworld screens")
+        self.assertEqual(max(p[0] for p in hy_z0) - min(p[0] for p in hy_z0) + 1, 16)
+        self.assertEqual(max(p[1] for p in hy_z0) - min(p[1] for p in hy_z0) + 1, 8)
 
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are

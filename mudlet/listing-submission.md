@@ -50,6 +50,10 @@ Mudlet's reviewers tested the package and asked for two things:
   half-plane gaps in Dresden, Midgaard, and Mud School) plus clickable floor
   buttons (`▼`, `▲`, `●`) and `tocgui floor` to peek at floors above/below
   while keeping only one floor drawn at a time.
+- **1.5.28 (2026-12-09):** Clean sub-area splits for Dresden's 8 enclosed
+  complexes (100% straight city grid around Oak Tree Square), Mud School's
+  upstairs arena, and Hyrule's exact 16x8 Zelda overworld with caves on
+  floor -1; unified muted map palette and hidden oversized map info banner.
 
 ## Status: 2026-11-07
 
