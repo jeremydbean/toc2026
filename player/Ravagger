@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796941449
+LogO 1796941520
 Vers 4
 Prom ~
 Race human~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ego whip,shift,psionic armor,pyrotechnics~
 PsiNotice 1
-FeatUsed 16
+FeatUsed 48
 FeatHint 129
 ChangesSeen ~
 WebNotice 3
@@ -25,17 +25,17 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 22
-Plyd 40386
+Plyd 40457
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 SkillDamage 9 135 22
 MeleeRatio 973 135
 Scro 22
-Room 2429
+Room 2401
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  49 287 914 953 211 226
+HMV  279 279 953 953 226 226
 NewGold 374
 NewPlat 12
 NewCopp 2257
@@ -104,7 +104,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 1110-1112 2104-2105 2107 2430 2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4458 5101-5107 6000 6002 6600-6608 7002 7520-7521 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 25104 25106 25110 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1110-1112 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4450 4452 4456-4459 4468 4600 4801 5101-5107 6000 6002-6003 6005 6102-6103 6600-6608 7000 7002 7005-7006 7500-7501 7504-7505 7508 7515 7520-7521 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9542-9543 9562 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 25104 25106 25110 28114 28120 28122 ~
-LastOut  1796941449
+LastOut  1796941520
 Rested 2207 0
 Daily 0 0 0 0 0
 SesLogin 1796861393
@@ -149,16 +149,18 @@ Trai 3
 Tutorial 0 1606156
 HeraldPamphlet 1
 Alig  179
-ACs 100 100 100 100
+Hit   3
+Dam   2
+ACs 31 28 20 81
 Attr 18 18 18 18 21 10
-AMod 0 0 0 0 0 0
+AMod 3 13 13 4 9 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
 Titl  the Monk of the Path~
 Pnts 40
 TSex 1
 LLev 1
 HMVP 287 953 226
-Cond 0 4 36
+Cond 0 3 35
 Sk 43 'ego whip'
 Sk 43 'psionic armor'
 Sk 44 'pyrotechnics'
@@ -224,7 +226,7 @@ End
 #O
 Vnum 3705
 Nest 0
-Wear -1
+Wear 4
 Cost 0
 Cond 99
 Repd 0
@@ -233,7 +235,7 @@ End
 #O
 Vnum 3715
 Nest 0
-Wear -1
+Wear 17
 Cost 0
 Cond 96
 Repd 0
@@ -242,7 +244,7 @@ End
 #O
 Vnum 3052
 Nest 0
-Wear -1
+Wear 15
 Lev  5
 Cost 5100
 Cond 97
@@ -255,7 +257,7 @@ Nest 0
 Name fine band common~
 ShD  a Fine band~
 Desc A Fine band lies here.~
-Wear -1
+Wear 2
 Lev  11
 Cost 56144
 Cond 100
@@ -273,7 +275,7 @@ Nest 0
 Name plain sandals common~
 ShD  Plain sandals~
 Desc Plain sandals lie here.~
-Wear -1
+Wear 8
 Lev  11
 Cost 56144
 Cond 98
@@ -292,7 +294,7 @@ Name ring magic~
 ShD  a ring~
 Desc A ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  13
 Cost 132704
 Cond 100
@@ -310,7 +312,7 @@ Nest 0
 Name fine leggings common~
 ShD  Fine leggings~
 Desc Fine leggings lie here.~
-Wear -1
+Wear 7
 Lev  13
 Cost 66352
 Cond 76
@@ -330,7 +332,7 @@ Name grim gloves hawk magic~
 ShD  Grim gloves of the Hawk~
 Desc Grim gloves of the Hawk lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  14
 Cost 142912
 Cond 100
@@ -349,17 +351,17 @@ End
 #O
 Vnum 3716
 Nest 0
-Wear -1
+Wear 0
 Cost 2
 Cond 95
 Repd 0
-Val  0 0 70 0 0
+Val  0 0 69 0 0
 End
 
 #O
 Vnum 3503
 Nest 0
-Wear -1
+Wear 3
 Lev  3
 Cost 24
 Cond 75
@@ -370,7 +372,7 @@ End
 #O
 Vnum 3504
 Nest 0
-Wear -1
+Wear 14
 Lev  7
 Cost 33000
 Cond 90
@@ -389,7 +391,7 @@ End
 #O
 Vnum 616
 Nest 0
-Wear -1
+Wear 5
 Lev  11
 Cost 80
 Cond 100
@@ -400,7 +402,7 @@ End
 #O
 Vnum 1108
 Nest 0
-Wear -1
+Wear 13
 Lev  14
 Cost 10000000
 Cond 100
@@ -410,7 +412,7 @@ End
 #O
 Vnum 25109
 Nest 0
-Wear -1
+Wear 10
 Lev  19
 Cost 1000000
 Cond 100
@@ -512,7 +514,7 @@ End
 #O
 Vnum 25106
 Nest 0
-Wear -1
+Wear 12
 Lev  17
 Cost 10000000
 Cond 100
@@ -523,7 +525,7 @@ End
 #O
 Vnum 5111
 Nest 0
-Wear -1
+Wear 6
 Lev  12
 Cost 24000000
 Cond 100
