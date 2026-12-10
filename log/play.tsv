@@ -42306,3 +42306,21 @@
 1796941520	laid	-	0	0	-	1013	herb	53	a huckleberry	7683	ultima.are	scatter
 1796941520	laid	-	0	0	-	1014	component	60	a rakshasa's claw	29431	world.are	scatter
 1796941521	cmd	Ravagger	22	2405	dresden.are	standing	100	0	-	west		Western Oak Tree Square. //   This is the western side of Oak Tree Square.  To the west you see Temple Blvd // which leads to the western gates of the city.	-	+
+1796941529	cmd	Ravagger	22	2405	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // archery            3     shove              1     despair            1     	-	+
+1796941540	cmd	Ravagger	22	2433	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1796941541	cmd	Ravagger	22	2434	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796941542	cmd	Ravagger	22	2435	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796941546	cmd	Ravagger	22	2495	dresden.are	standing	100	0	-	south		The Jeweller's Shop //   You are in a small, beautifully furnished room.  The warm light emanating // from the small oil lamps on the walls is reflected in the hard, polished	-	+
+1796941548	cmd	Ravagger	22	2435	dresden.are	standing	100	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796941549	cmd	Ravagger	22	2436	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796941549	area	Ravagger	22	800	club.are	dresden.are	club.are	344	south
+1796941549	spotted	Ravagger	22	800	club.are	960	herb	50	a head of cabbage	1682	1	scatter	arrive
+1796941549	cmd	Ravagger	22	800	club.are	standing	100	0	-	south		The Entrance to Temple Blvd. Social Club //   This is the Cloak Check Room.  There is a large counter here where the // cloak clerk stands.  From here you can feel the rhythm of the bass from the	-	+
+1796941552	area	Ravagger	22	2436	dresden.are	club.are	dresden.are	3	north
+1796941552	passed	Ravagger	22	2436	dresden.are	960	herb	50	a head of cabbage	1685	3	1	scatter	800	left
+1796941552	cmd	Ravagger	22	2436	dresden.are	standing	100	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796941553	cmd	Ravagger	22	2437	dresden.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square.	-	+
+1796941556	refused	Ravagger	22	2437	dresden.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796941559	cmd	Ravagger	22	4800	dresden.are	standing	100	0	-	south		Another Dimension //   You have somehow left the City of Dresden, and entered another dimension. // To the north you can still make out the streets of Dresden thru the mist,	-	+
+1796941562	cmd	Ravagger	22	4801	dresden.are	standing	100	0	-	south		The passage way //   A long narrow path leads upwards in a small secluded valley. Large but gentle // breezes ruffle the plethora of raiment that you wear, and a playful mist	-	+
+1796941563	cmd	Ravagger	22	4802	dresden.are	standing	100	0	-	south		The narrow entrance //   You have reached the entrance of a narrow box canyon. Standing beside you is // an odd weather worn stone statue, that seems oddly out of place in the	-	+
