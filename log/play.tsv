@@ -40996,3 +40996,13 @@
 1796863139	cmd	Ravagger	16	9524	newthalo.are	standing	97	0	-	consider	man	The wandering prophet is well below your level. // The wandering prophet has a fraction of your hit points. // The wandering prophet could barely scratch you; you would need a single round to bring him down.	-	+
 1796863142	cmd	Ravagger	16	9525	newthalo.are	standing	97	0	-	east		West Main Street //   A foreman stands stand here watching over two construction workers // fixing a pothole. The road here branches off north and south into	-	+
 1796863145	cmd	Ravagger	16	9525	newthalo.are	standing	97	0	-	consider	for	The foreman is about your level. // The foreman has a fraction of your hit points. // Blow for blow, you would need about 3 rounds to bring the foreman down; he would need over a hundred rounds for you.	-	+
+1796863148	cmd	Ravagger	16	9525	newthalo.are	standing	97	0	-	kill	for	Your punch mauls the foreman. // Your punch injures the foreman. // The foreman dodges your attack.	-	-
+1796863150	cmd	Ravagger	16	9525	newthalo.are	fighting	97	0	fight	kick		Your kick scratches the foreman.	-	-
+1796863156	got	Ravagger	16	9525	newthalo.are	9585	a fountain pen	weapon	12	800000	autoloot	corpse of the foreman
+1796863156	coin	Ravagger	16	9525	newthalo.are	+200	loot	autoloot	corpse of the foreman	8837952
+1796863156	coin	Ravagger	16	9525	newthalo.are	+3	loot	autoloot	corpse of the foreman	8837955
+1796863156	coin	Ravagger	16	9525	newthalo.are	+10000	loot	autoloot	corpse of the foreman	8847955
+1796863156	coin	Ravagger	16	9525	newthalo.are	+30	loot	(violence)	corpse of the foreman	8847985
+1796863160	cmd	Ravagger	16	9525	newthalo.are	standing	97	0	-	look		West Main Street //   A foreman stands stand here watching over two construction workers // fixing a pothole. The road here branches off north and south into	-	+
+1796863163	cmd	Ravagger	16	9525	newthalo.are	standing	97	0	-	consider	wor	A construction worker is well below your level. // A construction worker has a fraction of your hit points. // A construction worker could barely scratch you; you would need about 2 rounds to bring him down.	-	+
+1796863170	cmd	Ravagger	16	9525	newthalo.are	standing	93	0	-	eat	pie	You eat a big pot pie. // You are no longer hungry.	-	-
