@@ -41564,3 +41564,7 @@
 1796864457	refused	Ravagger	21	4209	dresden.are	sleeping	70	0	-	look		In your dreams, or what?	refusal:position	-
 1796864464	cmd	Ravagger	21	4209	dresden.are	sleeping	70	0	-	stand		You wake and stand up.	-	-
 1796864469	laid	-	0	0	-	1124	component	72	a minotaur's ear	6603	daycare.are	scatter
+1796864485	cmd	Ravagger	21	4209	dresden.are	standing	71	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 22 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1796864491	spotted	Ravagger	21	2437	dresden.are	896	component	84	a vial of froghemoth saliva	3421	1	scatter	arrive
+1796864491	passed	Ravagger	21	4800	dresden.are	896	component	84	a vial of froghemoth saliva	3421	0	1	scatter	2437	left
+1796864503	census	-	0	0	-	herbs=54/150 components=27/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=18 spotted=4 picked=0 passed=4 cleared=0 rare=0 mobs_seen=37 mobs_fought=16 secs=900
