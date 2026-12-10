@@ -5154,6 +5154,7 @@ case CON_DEFAULT_CHOICE:
 
 	{
 	    bool is_new_character = ( ch->level == 0 );
+	    bool psionic_login_acted = false;
 
 	    /* The diary's page for today, before anything moves them: a new
 	       character's name may hold an old diary, set aside here
@@ -5225,7 +5226,7 @@ case CON_DEFAULT_CHOICE:
 
 	    /* Psionics owed or handed back: here, past the password and with
 	       a real descriptor, never inside load_char_obj. */
-	    psionic_login( ch );
+	    psionic_login_acted = psionic_login( ch );
 	    /* Areas walked end to end before that was counted (maps.c). */
 	    map_login( ch );
 	    /* Rested experience banked while they were away (rested.c). */
@@ -5266,8 +5267,10 @@ case CON_DEFAULT_CHOICE:
 	       logins from Dec 6, 2026, then never (changes.c). */
 	    web_notice_login( ch );
 	    /* Untrained psionics: remind mortals up to three logins once a
-	       granted power is trainable at their level (changes.c). */
-	    psionic_notice_login( ch );
+	       granted power is trainable at their level (changes.c), skipping
+	       a login that just granted or restored powers. */
+	    if ( !psionic_login_acted )
+	        psionic_notice_login( ch );
 	    /* The immortal full kit: every skill and spell at 100% from
 	       level 66, by level (handler.c), and put back below it; a file
 	       from before its snapshots gets one (abilities.c). */

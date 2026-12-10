@@ -882,17 +882,27 @@ int psionic_remort_grant( CHAR_DATA *ch )
  * descriptor -- never from load_char_obj, which also loads characters
  * for GRANTPSI, UNDENY and STASH LINK on a blank one.
  */
-void psionic_login( CHAR_DATA *ch )
+bool psionic_login( CHAR_DATA *ch )
 {
+    bool acted = false;
+    sh_int pending_before;
+
     if ( IS_NPC(ch) || ch->pcdata == NULL )
-        return;
+        return false;
 
-    psionic_restore_known( ch );
+    if ( psionic_restore_known( ch ) > 0 )
+        acted = true;
 
-    if ( psionic_owed_by_remorts( ch ) )
-        psionic_remort_grant( ch );
+    if ( psionic_owed_by_remorts( ch ) && psionic_remort_grant( ch ) > 0 )
+        acted = true;
 
+    pending_before = ch->pcdata->psionic_grant_pending;
     do_check_psi( ch, "" );
+    if ( pending_before != PSI_GRANT_NONE
+    &&   ch->pcdata->psionic_grant_pending == PSI_GRANT_NONE )
+        acted = true;
+
+    return acted;
 }
 
 /*
