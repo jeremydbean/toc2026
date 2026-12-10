@@ -43288,3 +43288,20 @@
 1796946661	cmd	Ravagger	22	15129	campus.are	standing	100	0	-	east		Hallway //   This hallway comes to an abrupt halt as there is a door in its way // directly to the south.  Coincidentally, there are also doors to the	-	+
 1796946663	cmd	Ravagger	22	15132	campus.are	standing	100	0	-	south		Private Room 300 //   This room is quite well furnished and could probably comfortably house // two people.  It is much larger than the rooms downstairs.	-	+
 1796946665	cmd	Ravagger	22	15132	campus.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796946666	cmd	Ravagger	22	15129	campus.are	standing	100	0	-	north		Hallway //   This hallway comes to an abrupt halt as there is a door in its way // directly to the south.  Coincidentally, there are also doors to the	-	+
+1796946667	cmd	Ravagger	22	15123	campus.are	standing	100	0	-	north		Landing //   This is a landing with halls heading off in all the cardinal directions. // The only problem is that, the hall to the west is blocked by a door.	-	+
+1796946668	spotted	Ravagger	22	15125	campus.are	1056	herb	52	an asparagus shoot	3862	1	scatter	arrive
+1796946668	cmd	Ravagger	22	15125	campus.are	standing	100	0	-	north		Hallway //   This hallway comes to an abrupt halt as there is a door in its way // directly to the north.  Coincidentally, there are also doors to the	-	+
+1796946671	passed	Ravagger	22	15128	campus.are	1056	herb	52	an asparagus shoot	3865	3	1	scatter	15125	left
+1796946671	cmd	Ravagger	22	15128	campus.are	standing	100	0	-	north		Main Residence Office //   This office is the main office for all the residences of the University // of North Nedserd.  There is a large desk here as well as two plush chairs.	-	+
+1796946673	cmd	Ravagger	22	15133	campus.are	standing	100	0	-	up		Attic //   This attic is carefully hidden away from sight as it is used as a secret // storeroom.  The only exit is down.	-	+
+1796946678	cmd	Ravagger	22	15133	campus.are	standing	100	0	-	open	ch	It's locked.	-	-
+1796946683	cmd	Ravagger	22	15133	campus.are	standing	100	0	-	unlock	chest	You lack the key: it takes a ghostly key to unlock it.	-	-
+1796946687	cmd	Ravagger	22	15133	campus.are	standing	100	0	-	get	all che	The chest is closed.	-	-
+1796946692	cmd	Ravagger	22	15133	campus.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1796946694	cmd	Ravagger	22	15133	campus.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1796946695	cmd	Ravagger	22	15133	campus.are	standing	100	0	-	inventory		You are carrying: //      a can of PopCoke //      THE Key to Vic	-	+
+1796946695	laid	-	0	0	-	1258	herb	52	an asparagus shoot	7575	astral.are	scatter
+1796946697	cmd	Ravagger	22	15128	campus.are	standing	100	0	-	down		Main Residence Office //   This office is the main office for all the residences of the University // of North Nedserd.  There is a large desk here as well as two plush chairs.	-	+
+1796946698	cmd	Ravagger	22	15128	campus.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1796946699	cmd	Ravagger	22	15125	campus.are	standing	100	0	-	south		Hallway //   This hallway comes to an abrupt halt as there is a door in its way // directly to the north.  Coincidentally, there are also doors to the	-	+
