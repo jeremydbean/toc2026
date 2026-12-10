@@ -1057,7 +1057,25 @@ static bool process_options_kv( CHAR_DATA *ch, const char *payload, bool commit,
             return false;
         }
         if ( commit )
+        {
             ch->pcdata->color = on;
+            if ( on )
+                color_update_defaults( ch, false );
+        }
+    }
+
+    if ( web_kv_get( payload, "color_defaults", val, sizeof(val) ) )
+    {
+        if ( !parse_bool_flag( val, &on ) )
+        {
+            toc_strlcpy( err, "Invalid value for option color_defaults.", err_size );
+            return false;
+        }
+        if ( commit && on )
+        {
+            ch->pcdata->color = true;
+            color_update_defaults( ch, true );
+        }
     }
 
     if ( web_kv_get( payload, "screenreader", val, sizeof(val) ) )

@@ -4792,7 +4792,7 @@ void do_mset( CHAR_DATA *ch, char *argument )
 	send_to_char( "    train thirst drunk hunger timer hunt annoy\n\r",ch );
 	send_to_char( "    guild castle castlehead mountable were\n\r",	ch );
 	send_to_char( "    pkiller excon wanted freeze deny bank dcount pkills\n\r", ch );
-	send_to_char( "    move maxmove exp hitroll damroll armor wimpy\n\r", ch );
+	send_to_char( "    move maxmove exp hitroll damroll armor wimpy color\n\r", ch );
 	send_to_char( "  Carry capacity is computed from str, dex and level;\n\r", ch );
 	send_to_char( "  set those rather than looking for a carry field.\n\r", ch );
 	return;
@@ -4835,6 +4835,43 @@ void do_mset( CHAR_DATA *ch, char *argument )
     /*
 	* Set something.
 	*/
+    if ( !str_cmp( arg2, "color" ) )
+    {
+	if ( IS_NPC(victim) || victim->pcdata == NULL )
+	{
+	    send_to_char( "Not on NPC's.\n\r", ch );
+	    return;
+	}
+	if ( !str_cmp( arg3, "on" ) )
+	{
+	    victim->pcdata->color = true;
+	    color_update_defaults( victim, false );
+	    save_char_obj( victim );
+	    snprintf( buf, sizeof(buf), "Color enabled on %s.\n\r", victim->name );
+	    send_to_char( buf, ch );
+	    return;
+	}
+	if ( !str_cmp( arg3, "off" ) )
+	{
+	    victim->pcdata->color = false;
+	    save_char_obj( victim );
+	    snprintf( buf, sizeof(buf), "Color disabled on %s.\n\r", victim->name );
+	    send_to_char( buf, ch );
+	    return;
+	}
+	if ( !str_cmp( arg3, "default" ) || !str_cmp( arg3, "defaults" ) )
+	{
+	    victim->pcdata->color = true;
+	    color_update_defaults( victim, true );
+	    save_char_obj( victim );
+	    snprintf( buf, sizeof(buf), "Color enabled and reset to defaults on %s.\n\r", victim->name );
+	    send_to_char( buf, ch );
+	    return;
+	}
+	send_to_char( "Usage: set char <name> color on|off|defaults\n\r", ch );
+	return;
+    }
+
     if ( !str_cmp( arg2, "str" ) )
     {
 	if ( value < 3 || value > get_max_train(victim,STAT_STR) )

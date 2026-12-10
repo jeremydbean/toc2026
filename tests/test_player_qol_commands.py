@@ -65,9 +65,19 @@ class LiveTests(unittest.TestCase):
                 login(me, "Zqolhero", PW)
                 me.sync("scroll 0")
 
-                # 1. Color is ON by default for a freshly created character.
+                # 1. Color is ON by default for a freshly created character, and
+                #    `set char <name> color defaults` resets silently (no FORCE).
                 color_out = me.sync("color")
                 self.assertIn("ON", color_out)
+                me.sync("color regular blue")
+                me.sync("color off")
+                mark = len(me.transcript)
+                res = staff.sync("set char Zqolhero color defaults")
+                self.assertIn("reset to defaults", res)
+                self.assertNotIn("forces you", me.transcript[mark:])
+                color_after = me.sync("color")
+                self.assertIn("ON", color_after)
+                self.assertIn("bright_grey", color_after)
 
                 # Load two swords, a pie, a bag, and a scroll, and hand them to Zqolhero.
                 for vnum in (SWORD_VNUM, SWORD_VNUM, PIE_VNUM, BAG_VNUM, SCROLL_VNUM):

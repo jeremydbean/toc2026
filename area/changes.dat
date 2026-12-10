@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261209setcolor 2026-12-09 staff
+SET CHAR <name> COLOR ON|OFF|DEFAULTS (and web_options color_defaults=1)
+silently updates a player's ANSI color flag and default palette without
+sending a FORCE message to the target.
+
 @ 20261209psinotice 2026-12-09
 Mortals who awaken psionic powers and leave them untrained at 1% now
 see a boxed reminder at login (up to three times once a power is

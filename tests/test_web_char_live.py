@@ -372,17 +372,28 @@ class WebCreateLiveTests(unittest.TestCase):
                 p_mid = (mud.root / "player" / "Zoptlive").read_text(encoding="latin-1")
                 self.assertNotIn("ScreenReader 1", p_mid)
 
+                # Customize a color slot and turn color off, then verify color_defaults=1 resets both
+                c.send("color regular blue")
+                c.expect("regular", timeout=10)
+                c.send("color off")
+                c.expect("color", timeout=10)
+
                 # Now send a valid online update
                 self.assertEqual(
                     send_web_action(mud, "web_options", {
                         "name": "Zoptlive",
                         "screenreader": "1",
                         "combat": "brief",
+                        "color_defaults": "1",
                         "actor": "testacct",
                     }),
                     {"ok": True},
                 )
                 c.expect("game options were updated", timeout=10)
+                c.buffer = ""
+                c.send("color")
+                c.expect("ON", timeout=10)
+                c.expect("bright_grey", timeout=10)
                 # Verify another atomic refusal does NOT revert screenreader=1
                 bad_online2 = send_web_action(mud, "web_options", {
                     "name": "Zoptlive",
