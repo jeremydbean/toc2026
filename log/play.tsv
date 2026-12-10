@@ -43279,3 +43279,12 @@
 1796946644	cmd	Ravagger	22	15122	campus.are	standing	99	0	-	up		Stairwell //   This is another stairwell.  The exits are west, up, and down. // [Exits: west up down]	-	-
 1796946645	cmd	Ravagger	22	15123	campus.are	standing	99	0	-	west		Landing //   This is a landing with halls heading off in all the cardinal directions. // The only problem is that, the hall to the west is blocked by a door.	-	+
 1796946645	laid	-	0	0	-	1257	component	72	a minotaur's ear	307	plains.are	scatter
+1796946652	cmd	Ravagger	22	15123	campus.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796946654	cmd	Ravagger	22	15129	campus.are	standing	100	0	-	south		Hallway //   This hallway comes to an abrupt halt as there is a door in its way // directly to the south.  Coincidentally, there are also doors to the	-	+
+1796946656	cmd	Ravagger	22	15129	campus.are	standing	100	0	-	open	e	Ok.	-	-
+1796946657	cmd	Ravagger	22	15131	campus.are	standing	100	0	-	east		Private Room 303 //   This room is quite well furnished and could probably comfortably house // two people.  It is much larger than the rooms downstairs.	-	+
+1796946659	cmd	Ravagger	22	15129	campus.are	standing	100	0	-	west		Hallway //   This hallway comes to an abrupt halt as there is a door in its way // directly to the south.  Coincidentally, there are also doors to the	-	+
+1796946660	cmd	Ravagger	22	15130	campus.are	standing	100	0	-	west		Private Room 304 //   This room is quite well furnished and could probably comfortably house // two people.  It is much larger than the rooms downstairs.	-	+
+1796946661	cmd	Ravagger	22	15129	campus.are	standing	100	0	-	east		Hallway //   This hallway comes to an abrupt halt as there is a door in its way // directly to the south.  Coincidentally, there are also doors to the	-	+
+1796946663	cmd	Ravagger	22	15132	campus.are	standing	100	0	-	south		Private Room 300 //   This room is quite well furnished and could probably comfortably house // two people.  It is much larger than the rooms downstairs.	-	+
+1796946665	cmd	Ravagger	22	15132	campus.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
