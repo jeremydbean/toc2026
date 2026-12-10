@@ -41290,3 +41290,10 @@
 1796863832	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	spells		Level  1: cure light           10 mana  magic missile        13 mana   //           ventriloquate        15 mana   // Level  2: cause light          13 mana  detect magic         10 mana  	-	+
 1796863833	cmd	Ravagger	18	25162	underdrk.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
 1796863861	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	set	skill 	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1796863878	cmd	Ravagger	18	25162	underdrk.are	standing	94	0	-	look		The Trade Route. //   The corridor seems to expand into infinity in either direction.  The glowing // moss that has grown on the walls gives off more than enough light to see by.	-	+
+1796863880	passed	Ravagger	18	25163	underdrk.are	1038	component	62	a nightmare's hoof clipping	423	107	1	scatter	25162	left
+1796863880	cmd	Ravagger	18	25163	underdrk.are	standing	94	0	-	east		The Trade Route. //   The air in this part of the corridor is deathly still.  The walls are still // covered with the glowing moss, but it seems to dim here.  Wagon and animal	-	+
+1796863882	cmd	Ravagger	18	25164	underdrk.are	standing	94	0	-	east		Before the gates. //   These two massive gates are always left open for trade, but there are always // two drow guards standing watch.  Looking to the west the corridor continues	-	+
+1796863882	laid	-	0	0	-	1082	herb	49	a pomegranate	9141	dylan.are	scatter
+1796863882	laid	-	0	0	-	1083	herb	50	a head of cabbage	9117	dylan.are	scatter
+1796863886	cmd	Ravagger	18	25164	underdrk.are	standing	94	0	-	consider	el	They're not here.	-	-
