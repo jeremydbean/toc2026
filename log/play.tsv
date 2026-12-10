@@ -42442,3 +42442,19 @@
 1796942669	cmd	Ravagger	22	6103	haon.are	standing	100	0	-	examine	tree	This enormous tree must be a thousand years old.  Its rough bark looks grey // and pale and is decorated with scratches and claw marks.  On its west side is a // small opening just above ground level.	-	+
 1796942674	cmd	Ravagger	22	6103	haon.are	standing	100	0	-	open	tree	It's already open.	-	-
 1796942679	cmd	Ravagger	22	6103	haon.are	standing	100	0	-	enter	tree	You can not enter the tree.	-	-
+1796942680	cmd	Ravagger	22	6103	haon.are	standing	100	0	-	look		A narrow trail through the deep, dark forest //   You are where the dusty trail bends, as to avoid conflict with a colossal // trunk to the west.  Not a sound is to be heard.. everything is ominously	-	+
+1796942682	cmd	Ravagger	22	6108	haon.are	standing	100	0	-	south		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way between huge, ancient trees standing // close on all sides.  The trail leads north and west and to the south, a frail	-	+
+1796942684	cmd	Ravagger	22	6103	haon.are	standing	100	0	-	north		A narrow trail through the deep, dark forest //   You are where the dusty trail bends, as to avoid conflict with a colossal // trunk to the west.  Not a sound is to be heard.. everything is ominously	-	+
+1796942685	cmd	Ravagger	22	6150	haon.are	standing	100	0	-	north		The narrow trail. //   This trail looks much spookier than any other thats you have seen.  The usual // animal claw marks and bites on the trees are getting far and few between. The	-	+
+1796942686	cmd	Ravagger	22	6151	haon.are	standing	100	0	-	north		The narrow trail. //   This area of the trail is also very peculiar.  You can see no signs of animal // life what so ever.  The structure of the surrounding trees forces the path to	-	+
+1796942689	area	Ravagger	22	63	connect.are	haon.are	connect.are	108	west
+1796942689	cmd	Ravagger	22	63	connect.are	standing	100	0	-	west		Forest Junction //   You find yourself standing at a small junction where the path splits east // and west.	-	+
+1796942690	area	Ravagger	22	5622	tarin.are	connect.are	tarin.are	1	west
+1796942690	cmd	Ravagger	22	5622	tarin.are	standing	100	0	-	west		A bend in the dark forest //   You are standing at a bend in the very dark forest of Haon-door. To the // north lies an un-investigated part of the forest, and by the looks of it	-	+
+1796942692	cmd	Ravagger	22	5688	tarin.are	standing	100	0	-	west		A path in a dark and dense forest //   You are walking on a small and narrow track in a huge dark forest // the trees seems to be less living here than the other parts of the forest.	-	+
+1796942694	cmd	Ravagger	22	5688	tarin.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796942695	cmd	Ravagger	22	5662	tarin.are	standing	100	0	-	north		Narrow trail though the forest //   You stand at the edge of a trail leading into a deep dark forest. // The sunbeams seem to be unable to hit the ground as gigantic trees	-	+
+1796942696	cmd	Ravagger	22	5661	tarin.are	standing	100	0	-	north		Walking on the narrow trail through the forest //   Entering this part of the big scary forest, you notice that this // trail seems to be struggling against the forest to keep its path. The	-	+
+1796942701	cmd	Ravagger	22	5660	tarin.are	standing	100	0	-	east		Trail through the deep forest //   You walk through the forest and start wondering why the trees have // made a perfect wall on each side of the road as if to keep you and	-	+
+1796942703	spotted	Ravagger	22	5659	tarin.are	873	component	68	a gorgon's horn	6739	1	scatter	arrive
+1796942703	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	east		Bend on the old trail through the forest //   You arrive at a crossing of two forest trails.  The trees stand // quite close together, but you can continue in all directions.	-	+
