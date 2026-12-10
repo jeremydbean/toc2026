@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 41850,
+   "free_mb": 41846,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -13,33 +13,33 @@
   "game_archives": {
    "characters": 39,
    "count": 289,
-   "newest_min": 0,
+   "newest_min": 5,
    "ok": true,
    "total_mb": 711,
    "verified": true
   },
   "mirror": {
-   "commit": "b47f46ae8c3c",
+   "commit": "856e42df6b73",
    "configured": true,
-   "last_min": 1,
+   "last_min": 0,
    "ok": true,
-   "public_commit": "b47f46ae8c3c",
-   "reason": "mirror holds b47f46ae8c3c",
+   "public_commit": "856e42df6b73",
+   "reason": "mirror holds 856e42df6b73",
    "status": "ok"
   },
   "public_sync": {
    "kind": "pushed",
-   "last_attempt": "skipped",
+   "last_attempt": "ok",
    "last_attempt_min": 0,
-   "last_success_min": 1,
+   "last_success_min": 0,
    "ok": true,
-   "reason": "a deploy is running; skipping this sync",
-   "remote_commit": "b47f46ae8c3c"
+   "reason": "pushed 1 files (0 characters)",
+   "remote_commit": "856e42df6b73"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 1,
+   "last_run_min": 0,
    "ok": true,
    "said": "started"
   },
@@ -47,7 +47,7 @@
    "ok": true,
    "units": {
     "toc-auto-deploy.service": {
-     "active": "activating",
+     "active": "inactive",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -145,7 +145,7 @@
      "needs_daemon_reload": false
     },
     "toc-web.service": {
-     "active": "inactive",
+     "active": "active",
      "enabled": "enabled",
      "from_shipped_file": true,
      "load": "loaded",
@@ -154,17 +154,15 @@
    }
   },
   "web": {
-   "ok": false
+   "ok": true
   }
  },
- "generated": 1796907180,
- "generated_utc": "2026-12-10T12:53:00Z",
+ "generated": 1796907480,
+ "generated_utc": "2026-12-10T12:58:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
- "overall": "degraded",
- "problems": [
-  "web: the dashboard does not answer"
- ],
+ "overall": "ok",
+ "problems": [],
  "schema": 1
 }
