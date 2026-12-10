@@ -43166,3 +43166,14 @@
 1796946061	cmd	Ravagger	22	9400	mobfact.are	standing	100	0	-	east		Entrance to the Mob Factory //   You find that you have entered a strange factory. This factory doesn't // make cars or computers or something - it makes mobs! The sound of	-	+
 1796946064	area	Ravagger	22	2505	dresden.are	mobfact.are	dresden.are	3	west
 1796946064	cmd	Ravagger	22	2505	dresden.are	standing	100	0	-	west		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1796946065	cmd	Ravagger	22	2506	dresden.are	standing	100	0	-	north		Dead End. //   As you proceed this way down the alley you suddenly come to a dead end! // Scanning your surroundings you see the buildings on all the sides rise at	-	+
+1796946070	cmd	Ravagger	22	2505	dresden.are	standing	100	0	-	south		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1796946072	cmd	Ravagger	22	2514	dresden.are	standing	100	0	-	west		Dark Alley. //   When you enter the alleyway you are submerged in darkness until your eyes // adjust to the faint light that penetrates from behind and up above.  As you	-	+
+1796946075	cmd	Ravagger	22	2481	dresden.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796946080	cmd	Ravagger	22	2480	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796946086	cmd	Ravagger	22	2489	dresden.are	standing	100	0	-	north		Trinket Shop. //   You enter a small shop that is crammed with all sorts of strange things. // Exotic weapons, toys from far away lands, and all sorts of interesting	-	+
+1796946088	cmd	Ravagger	22	2489	dresden.are	standing	100	0	-	list		[Lv Price] Item // [10     7p 50g] an old scroll. // [ 0     1g 38s] an oil lamp.	-	-
+1796946092	coin	Ravagger	22	2489	dresden.are	-13800	spent	buy	Fingers the shopkeeper	16252837
+1796946092	got	Ravagger	22	2489	dresden.are	9535	an oil lamp	light	0	9200	buy	Fingers the shopkeeper
+1796946092	cmd	Ravagger	22	2489	dresden.are	standing	100	0	-	buy	lamp	You buy an oil lamp.	-	-
+1796946094	laid	-	0	0	-	1229	herb	37	a sprig of catnip	16077	pirate.are	scatter
