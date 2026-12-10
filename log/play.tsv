@@ -43193,3 +43193,15 @@
 1796946304	area	Ravagger	22	3503	midennir.are	dresden.are	midennir.are	240	walkto
 1796946311	area	Ravagger	22	42	connect.are	midennir.are	connect.are	7	walkto
 1796946312	area	Ravagger	22	9669	newthalo.are	connect.are	newthalo.are	1	walkto
+1796946344	cmd	Ravagger	22	9669	newthalo.are	standing	100	0	-	walkto	strange campus	You set off for Strange Campus (CAW/SC), about 29 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1796946344	area	Ravagger	22	42	connect.are	newthalo.are	connect.are	32	walkto
+1796946345	area	Ravagger	22	3532	midennir.are	connect.are	midennir.are	1	walkto
+1796946350	area	Ravagger	22	38	connect.are	midennir.are	connect.are	5	walkto
+1796946351	area	Ravagger	22	1100	shire.are	connect.are	shire.are	1	walkto
+1796946356	spotted	Ravagger	22	1123	shire.are	1189	herb	37	a sprig of catnip	683	1	scatter	arrive
+1796946357	passed	Ravagger	22	1124	shire.are	1189	herb	37	a sprig of catnip	684	1	1	scatter	1123	left
+1796946357	spotted	Ravagger	22	1124	shire.are	1190	herb	44	a sprig of aconite	684	1	scatter	arrive
+1796946358	passed	Ravagger	22	1125	shire.are	1190	herb	44	a sprig of aconite	685	1	1	scatter	1124	left
+1796946362	area	Ravagger	22	4207	dresden.are	shire.are	dresden.are	11	walkto
+1796946363	area	Ravagger	22	3700	school.are	dresden.are	school.are	1	walkto
+1796946365	area	Ravagger	22	15000	campus.are	school.are	campus.are	2	walkto
