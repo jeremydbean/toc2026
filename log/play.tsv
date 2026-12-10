@@ -41651,3 +41651,8 @@
 1796864955	laid	-	0	0	-	1136	component	70	a dragon tooth	7221	sewer.are	scatter
 1796864980	cmd	Ravagger	21	4804	dresden.are	standing	75	0	-	gainlist	trainers	At guildmaster Rakar the weaponsmaster: // archery              3       shove                1       despair              1        // At guildmaster Dawn the Wand Maker:	-	+
 1796865014	laid	-	0	0	-	1137	herb	44	a sprig of aconite	25160	underdrk.are	scatter
+1796865022	cmd	Ravagger	21	4804	dresden.are	standing	76	2	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 41 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1796865038	area	Ravagger	21	300	plains.are	dresden.are	plains.are	612	walkto
+1796865039	area	Ravagger	21	61	connect.are	plains.are	connect.are	1	walkto
+1796865040	area	Ravagger	21	7500	astral.are	connect.are	astral.are	1	walkto
+1796865040	achieved	Ravagger	21	7500	astral.are	visit-astral	15	390	walkto
