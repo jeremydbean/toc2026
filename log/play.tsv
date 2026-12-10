@@ -42324,3 +42324,7 @@
 1796941559	cmd	Ravagger	22	4800	dresden.are	standing	100	0	-	south		Another Dimension //   You have somehow left the City of Dresden, and entered another dimension. // To the north you can still make out the streets of Dresden thru the mist,	-	+
 1796941562	cmd	Ravagger	22	4801	dresden.are	standing	100	0	-	south		The passage way //   A long narrow path leads upwards in a small secluded valley. Large but gentle // breezes ruffle the plethora of raiment that you wear, and a playful mist	-	+
 1796941563	cmd	Ravagger	22	4802	dresden.are	standing	100	0	-	south		The narrow entrance //   You have reached the entrance of a narrow box canyon. Standing beside you is // an odd weather worn stone statue, that seems oddly out of place in the	-	+
+1796941567	cmd	Ravagger	22	4802	dresden.are	standing	100	0	-	gain		You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1796941569	cmd	Ravagger	22	4802	dresden.are	standing	100	0	-	practice		ego whip            43%  psionic armor       43%  pyrotechnics        44%   // axe                  8%  dagger              33%  flail                6%   // mace                80%  spear                7%  sword                3%  	-	+
+1796941572	laid	-	0	0	-	1020	herb	39	a chervil leaf	2499	dresden.are	scatter
+1796941572	laid	-	0	0	-	1021	component	59	a patch of lycanthrope fur	8950	grove.are	scatter
