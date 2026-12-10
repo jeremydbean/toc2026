@@ -41482,3 +41482,27 @@
 1796864305	laid	-	0	0	-	1118	component	55	a unicorn horn	1432	htower.are	scatter
 1796864306	cmd	Ravagger	21	5114	drow1.are	standing	70	0	-	north		City street //   You walk along a highly ornate city street leading north-south and east. // [Exits: north east south west]	-	-
 1796864309	cmd	Ravagger	21	5117	drow1.are	standing	70	0	-	east		City street //   You walk along a highly ornate city street going east-west. To the north // is a giant temple.	-	+
+1796864310	cmd	Ravagger	21	5114	drow1.are	standing	70	0	-	west		City street //   You walk along a highly ornate city street leading north-south and east. // [Exits: north east south west]	-	-
+1796864311	area	Ravagger	21	25164	underdrk.are	drow1.are	underdrk.are	353	west
+1796864311	cmd	Ravagger	21	25164	underdrk.are	standing	70	0	-	west		Before the gates. //   These two massive gates are always left open for trade, but there are always // two drow guards standing watch.  Looking to the west the corridor continues	-	+
+1796864313	area	Ravagger	21	5114	drow1.are	underdrk.are	drow1.are	2	east
+1796864313	cmd	Ravagger	21	5114	drow1.are	standing	70	0	-	east		City street //   You walk along a highly ornate city street leading north-south and east. // [Exits: north east south west]	-	-
+1796864318	cmd	Ravagger	21	5117	drow1.are	standing	70	0	-	east		City street //   You walk along a highly ornate city street going east-west. To the north // is a giant temple.	-	+
+1796864319	cmd	Ravagger	21	5119	drow1.are	standing	70	0	-	north		Entrance to the Temple of Lloth //   The temple is the largest building in the city. Even its doors are beyond // imagination. Inside of the temple entrance, the walls are made of gold and	-	+
+1796864322	cmd	Ravagger	21	5126	drow1.are	standing	70	0	-	down		Entrance Way //   You stand in the entrance way to the temple which opens up to the north // into a large hallway going east and west. Small statues of spiders line the	-	+
+1796864323	cmd	Ravagger	21	5127	drow1.are	standing	70	0	-	north		Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864326	cmd	Ravagger	21	5127	drow1.are	standing	70	0	-	scan		You don't see anything near you.	-	-
+1796864331	cmd	Ravagger	21	5135	drow1.are	standing	70	0	-	north		Grand Stairway //   You are standing at the bottom of a giant obsidian and adamantite // stairway. The edges are trimmed with gold.	-	+
+1796864333	cmd	Ravagger	21	5127	drow1.are	standing	70	0	-	south		Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864334	cmd	Ravagger	21	5131	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864335	cmd	Ravagger	21	5132	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864336	cmd	Ravagger	21	5134	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864337	cmd	Ravagger	21	5130	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864338	spotted	Ravagger	21	5129	drow1.are	1076	herb	41	a sprig of mistletoe	516	1	scatter	arrive
+1796864338	cmd	Ravagger	21	5129	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864340	passed	Ravagger	21	5128	drow1.are	1076	herb	41	a sprig of mistletoe	518	2	1	scatter	5129	left
+1796864340	cmd	Ravagger	21	5128	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864341	cmd	Ravagger	21	5127	drow1.are	standing	70	0	-	west		Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864341	cmd	Ravagger	21	5131	drow1.are	standing	70	1	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864343	cmd	Ravagger	21	5132	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
+1796864344	cmd	Ravagger	21	5134	drow1.are	standing	70	0	-	west		Long Hallway //   You are in a long hallway lined with adamantite. The walls are engraved // with pictures of elves and spiders. The hallway continues east and west. As you	-	+
