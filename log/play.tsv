@@ -42870,3 +42870,49 @@
 1796943654	cmd	Ravagger	22	1522	gnome.are	standing	100	0	-	south		The Field of Mice's Dreams //   This is a large green field of waist high grass.  You feel something // scurry over your feet.  There is a cave to the east.	-	+
 1796943656	area	Ravagger	22	24001	faerie.are	gnome.are	faerie.are	419	south
 1796943656	cmd	Ravagger	22	24001	faerie.are	standing	100	0	-	south		Forest Clearing //   You stand in a grassy clearing in the forest. Moonlight causes the shadows  to  // move in an eerie dance. There is a strange circle of mushrooms about 30'  in 	-	+
+1796943660	cmd	Ravagger	22	24001	faerie.are	standing	100	0	-	open	d	Ok.	-	-
+1796943661	cmd	Ravagger	22	24002	faerie.are	standing	100	0	-	down		Entrance Hall //   You are in a cramped, low ceiling tunnel. Roots dangle overhead and caress  // you. There are tiny doors to the north, south and west, which you think you 	-	+
+1796943662	cmd	Ravagger	22	24001	faerie.are	standing	100	0	-	up		Forest Clearing //   You stand in a grassy clearing in the forest. Moonlight causes the shadows  to  // move in an eerie dance. There is a strange circle of mushrooms about 30'  in 	-	+
+1796943663	area	Ravagger	22	1522	gnome.are	faerie.are	gnome.are	7	north
+1796943663	cmd	Ravagger	22	1522	gnome.are	standing	100	0	-	north		The Field of Mice's Dreams //   This is a large green field of waist high grass.  You feel something // scurry over your feet.  There is a cave to the east.	-	+
+1796943665	cmd	Ravagger	22	1520	gnome.are	standing	100	0	-	north		On the Stream //   The stream is cold and frigid, yet it supports plenty of life beneath its // surface.  The current trickles west and there is a field to the south.	-	+
+1796943666	cmd	Ravagger	22	1517	gnome.are	standing	100	0	-	north		Path by a Stream //   You are on a small path leading north and west, that is surrounded on the // other two sides by a small stream.  The water looks mighty cold.	-	+
+1796943666	cmd	Ravagger	22	1508	gnome.are	standing	100	0	-	north		A Road in the Village //   This road runs north and south through the center of the village.  There // are a few people moving around, but not many.	-	+
+1796943666	cmd	Ravagger	22	1507	gnome.are	standing	100	0	-	north		A Road in the Village //   This road runs north and south through the center of the village.  There // are a few people moving around, but not many.	-	+
+1796943667	cmd	Ravagger	22	1503	gnome.are	standing	100	0	-	north		A Road in the Village //   This road runs north and south through the center of the village.  There // are a few people moving around, but not many.	-	+
+1796943669	cmd	Ravagger	22	1502	gnome.are	standing	100	0	-	west		A Dusty Path //   This is a path leading into the village.  It continues east and west and // there is a small house to the north.	-	+
+1796943669	cmd	Ravagger	22	1501	gnome.are	standing	100	0	-	west		Entrance to Gnome Village //   You stand on a dusty path that leads north and east.  To the east you hear // the sounds of a small village.	-	+
+1796943670	area	Ravagger	22	55	connect.are	gnome.are	connect.are	7	west
+1796943670	cmd	Ravagger	22	55	connect.are	standing	100	0	-	west		Dusty Path //   You are on a dusty path that leads north to the eastern road and west // towards the Gnome Village.  Ahead you can hear the sounds of happy little	-	+
+1796943670	cmd	Ravagger	22	55	connect.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796943672	area	Ravagger	22	3526	midennir.are	connect.are	midennir.are	2	north
+1796943672	cmd	Ravagger	22	3526	midennir.are	standing	100	0	-	north		Along the Eastern Road //   You are travelling down the eastern road between Dresden and the eastern // lands.  The road back to Dresden is west of you, and a heavily guarded	-	+
+1796943677	area	Ravagger	22	38	connect.are	midennir.are	connect.are	5	north
+1796943677	cmd	Ravagger	22	38	connect.are	standing	100	0	-	north		Well Kept Path //   You leave the busy Eastern Road and find yourself on a quiet but well // kept path. You can hear occasional faint sounds of a village to the north.	-	+
+1796943679	area	Ravagger	22	1100	shire.are	connect.are	shire.are	2	north
+1796943679	cmd	Ravagger	22	1100	shire.are	standing	100	0	-	north		A well kept path //   You travel up a neat well kept path.  Up ahead you can hear the faint  // sounds of a village and the noise from the well travelled Eastern Road to 	-	+
+1796943680	area	Ravagger	22	38	connect.are	shire.are	connect.are	1	south
+1796943680	cmd	Ravagger	22	38	connect.are	standing	100	0	-	south		Well Kept Path //   You leave the busy Eastern Road and find yourself on a quiet but well // kept path. You can hear occasional faint sounds of a village to the north.	-	+
+1796943683	cmd	Ravagger	22	38	connect.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796943685	area	Ravagger	22	1100	shire.are	connect.are	shire.are	5	north
+1796943685	cmd	Ravagger	22	1100	shire.are	standing	100	0	-	north		A well kept path //   You travel up a neat well kept path.  Up ahead you can hear the faint  // sounds of a village and the noise from the well travelled Eastern Road to 	-	+
+1796943687	cmd	Ravagger	22	1101	shire.are	standing	100	0	-	north		A well kept path //   You travel up a neat well kept path.  Up ahead you can hear the faint  // sounds of a village.	-	+
+1796943688	cmd	Ravagger	22	1102	shire.are	standing	100	0	-	north		A well kept path //   You travel forward on a well kept path. Northward you see the faint  // outline of a village.	-	+
+1796943690	cmd	Ravagger	22	1103	shire.are	standing	100	0	-	north		Entrance to the Shire //   You stand at the entrance to the Shire.  You see halflings, no more than // wee tall, every which way you look. Bywater Road leads east and west.	-	+
+1796943693	cmd	Ravagger	22	1103	shire.are	standing	100	0	-	look	si	Welcome to the Shire.  As you enter the Shire from you come under the  // jurisdiction of the Thain, the peacekeeper of the Shire.  Consequently,by  // entering these lands you agree to obey our laws.  If you break these laws,	-	+
+1796943697	cmd	Ravagger	22	1118	shire.are	standing	100	0	-	west		Bywater Road //   You stand on Bywater Road, the busiest street in all of Shiredom.  The road // continues to the east and west.  A large, imposing building lies to the south.	-	+
+1796943699	cmd	Ravagger	22	1120	shire.are	standing	100	0	-	west		Bywater Road //   You stand on Bywater Road, the busiest street in all of Shiredom.  The road // continues to the east and west.  To the south you spy the Grocer's Delight,	-	+
+1796943700	cmd	Ravagger	22	1122	shire.are	standing	100	0	-	west		Bywater Road //   You stand on Bywater Road, the busiest street in all of Shiredom.  The road // continues to the east.  A small hill lies to the west while you can see a	-	+
+1796943701	cmd	Ravagger	22	1126	shire.are	standing	100	0	-	west		Took Hill //   You stand on top of Took Hill, named after the legendary Bandobras Took. // You feel honored to be standing on a hill named after your hero.  From this	-	+
+1796943703	cmd	Ravagger	22	1128	shire.are	standing	100	0	-	west		A grassy field //   You stand in the center of a grassy field.  A great birthday party appears // to be taking place.  Great tables of food are spread out and a young halfling	-	+
+1796943706	cmd	Ravagger	22	1128	shire.are	standing	100	0	-	consider	wiz	The Elven Wizard is a little below your level. // The Elven Wizard has about as many hit points as you. // The Elven Wizard could barely scratch you; you would need about 3 rounds to bring him down.	-	+
+1796943710	cmd	Ravagger	22	1128	shire.are	standing	100	0	-	kill	wiz	Your punch ^^^ DESTROYS ^^^ the Elven Wizard! // Your punch *** DEVASTATES *** the Elven Wizard! // The Elven Wizard parries your attack.	-	-
+1796943714	got	Ravagger	22	1128	shire.are	1104	a silvery cloak	armor	18	3600000	autoloot	corpse of the Elven Wizard
+1796943714	got	Ravagger	22	1128	shire.are	1100	the rainbow staff	light	18	5000000	autoloot	corpse of the Elven Wizard
+1796943714	coin	Ravagger	22	1128	shire.are	+1200	loot	autoloot	corpse of the Elven Wizard	15847647
+1796943714	coin	Ravagger	22	1128	shire.are	+32	loot	autoloot	corpse of the Elven Wizard	15847679
+1796943714	coin	Ravagger	22	1128	shire.are	+550000	loot	autoloot	corpse of the Elven Wizard	16397679
+1796943714	coin	Ravagger	22	1128	shire.are	+36	loot	(violence)	corpse of the Elven Wizard	16397715
+1796943720	cmd	Ravagger	22	1128	shire.are	standing	100	0	-	compare	clo	A) a silvery cloak (level 18) // B) a leather vest (level 11), worn // Slot: body.  Your damage comes from weapons.	-	+
+1796943723	laid	-	0	0	-	1143	herb	36	a belladonna plant	5764	mid_ruin.are	scatter
+1796943723	laid	-	0	0	-	1144	herb	52	an asparagus shoot	5968	mid_ruin.are	scatter
