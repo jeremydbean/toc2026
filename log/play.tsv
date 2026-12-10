@@ -41456,3 +41456,29 @@
 1796864280	cmd	Ravagger	21	5107	drow1.are	standing	71	0	-	west		Alas, you cannot go that way.	-	-
 1796864281	cmd	Ravagger	21	5110	drow1.are	standing	71	0	-	north		Main Gate //   You are at the entrance to the 1st house of the city. A large gate, almost // as big and elegant as the one at the entrance to the city, stands here.	-	+
 1796864283	cmd	Ravagger	21	5111	drow1.are	standing	71	0	-	west		1st House //   You stand in the inner courtyard of the 1st and largest house in the city. // The room is extremely large and decorative. Mural and paintings hang on the	-	+
+1796864288	cmd	Ravagger	21	5111	drow1.are	fighting	71	0	fight	kick		Your kick hits the drow priestess.	-	-
+1796864288	got	Ravagger	21	5111	drow1.are	5103	a snake headed whip	weapon	15	7400000	autoloot	corpse of the drow priestess
+1796864288	coin	Ravagger	21	5111	drow1.are	+600	loot	autoloot	corpse of the drow priestess	15167679
+1796864288	coin	Ravagger	21	5111	drow1.are	+8	loot	autoloot	corpse of the drow priestess	15167687
+1796864288	coin	Ravagger	21	5111	drow1.are	+520000	loot	autoloot	corpse of the drow priestess	15687687
+1796864288	coin	Ravagger	21	5111	drow1.are	+34	loot	(violence)	corpse of the drow priestess	15687721
+1796864291	cmd	Ravagger	21	5111	drow1.are	fighting	71	0	fight	trip		Your trip misses the drow mage noble.	-	-
+1796864294	got	Ravagger	21	5111	drow1.are	5102	a snake headed whip	weapon	13	5000000	autoloot	corpse of the drow mage noble
+1796864294	coin	Ravagger	21	5111	drow1.are	+300	loot	autoloot	corpse of the drow mage noble	15688021
+1796864294	coin	Ravagger	21	5111	drow1.are	+5	loot	autoloot	corpse of the drow mage noble	15688026
+1796864294	coin	Ravagger	21	5111	drow1.are	+20000	loot	autoloot	corpse of the drow mage noble	15708026
+1796864294	coin	Ravagger	21	5111	drow1.are	+30	loot	(violence)	corpse of the drow mage noble	15708056
+1796864295	cmd	Ravagger	21	5111	drow1.are	standing	70	0	-	kick		You aren't fighting anyone.	-	-
+1796864295	cmd	Ravagger	21	5111	drow1.are	standing	70	0	-	trip		But you aren't fighting anyone!	-	-
+1796864297	cmd	Ravagger	21	5111	drow1.are	standing	70	0	-	look		1st House //   You stand in the inner courtyard of the 1st and largest house in the city. // The room is extremely large and decorative. Mural and paintings hang on the	-	+
+1796864299	cmd	Ravagger	21	5111	drow1.are	standing	70	0	-	kill	wa	Your punch MANGLES the drow warrior noble! // Your punch DISMEMBERS the drow warrior noble! // Your punch decimates the drow warrior noble!	-	-
+1796864300	got	Ravagger	21	5111	drow1.are	5101	a noble's longsword	weapon	11	3000000	autoloot	corpse of the drow warrior noble
+1796864300	coin	Ravagger	21	5111	drow1.are	+300	loot	autoloot	corpse of the drow warrior noble	15708356
+1796864300	coin	Ravagger	21	5111	drow1.are	+5	loot	autoloot	corpse of the drow warrior noble	15708361
+1796864300	coin	Ravagger	21	5111	drow1.are	+20000	loot	autoloot	corpse of the drow warrior noble	15728361
+1796864300	coin	Ravagger	21	5111	drow1.are	+24	loot	(violence)	corpse of the drow warrior noble	15728385
+1796864304	cmd	Ravagger	21	5111	drow1.are	standing	70	0	-	look		1st House //   You stand in the inner courtyard of the 1st and largest house in the city. // The room is extremely large and decorative. Mural and paintings hang on the	-	+
+1796864305	cmd	Ravagger	21	5110	drow1.are	standing	70	0	-	east		Main Gate //   You are at the entrance to the 1st house of the city. A large gate, almost // as big and elegant as the one at the entrance to the city, stands here.	-	+
+1796864305	laid	-	0	0	-	1118	component	55	a unicorn horn	1432	htower.are	scatter
+1796864306	cmd	Ravagger	21	5114	drow1.are	standing	70	0	-	north		City street //   You walk along a highly ornate city street leading north-south and east. // [Exits: north east south west]	-	-
+1796864309	cmd	Ravagger	21	5117	drow1.are	standing	70	0	-	east		City street //   You walk along a highly ornate city street going east-west. To the north // is a giant temple.	-	+
