@@ -42458,3 +42458,9 @@
 1796942701	cmd	Ravagger	22	5660	tarin.are	standing	100	0	-	east		Trail through the deep forest //   You walk through the forest and start wondering why the trees have // made a perfect wall on each side of the road as if to keep you and	-	+
 1796942703	spotted	Ravagger	22	5659	tarin.are	873	component	68	a gorgon's horn	6739	1	scatter	arrive
 1796942703	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	east		Bend on the old trail through the forest //   You arrive at a crossing of two forest trails.  The trees stand // quite close together, but you can continue in all directions.	-	+
+1796942708	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	consider	tree	The burned tree is far above your level. // The burned tree has several times your hit points. // Blow for blow, you would need about 19 rounds to bring the burned tree down; he would need about 7 rounds for you.	-	+
+1796942712	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	list		You can't do that here -- there is no shopkeeper.	-	-
+1796942716	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	examine	tree	You see an enormous tree lacking every branch and every leaf on its body, // what ever the force who did this is, it is indeed powerful. // The burned tree is in excellent condition.	-	-
+1796942725	cmd	Ravagger	22	5659	tarin.are	standing	100	0	-	look		Bend on the old trail through the forest //   You arrive at a crossing of two forest trails.  The trees stand // quite close together, but you can continue in all directions.	-	+
+1796942729	laid	-	0	0	-	1051	herb	47	a sprig of saffron	19143	rome.are	scatter
+1796942729	laid	-	0	0	-	1052	herb	40	a clove	19154	rome.are	scatter
