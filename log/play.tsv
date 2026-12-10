@@ -41048,3 +41048,33 @@
 1796863234	cmd	Ravagger	16	3532	midennir.are	standing	93	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  Off to // the east, you see the mighty gates of New Thalos, one of the most prosperous	-	+
 1796863235	area	Ravagger	16	42	connect.are	midennir.are	connect.are	5	east
 1796863235	cmd	Ravagger	16	42	connect.are	standing	93	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  To the // east, you see the mighty gates of New Thalos, one of the most prosperous cities	-	+
+1796863236	area	Ravagger	16	9669	newthalo.are	connect.are	newthalo.are	1	east
+1796863236	cmd	Ravagger	16	9669	newthalo.are	standing	93	0	-	east		Outside the West Gate of New Thalos //   You stand outside the city walls, the iron gate to the east. The city lies // in that direction and the road to Dresden lies west.	-	+
+1796863237	cmd	Ravagger	16	9523	newthalo.are	standing	93	0	-	east		Inside the West Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazoned with the crest of New Thalos, swings easily on	-	+
+1796863239	cmd	Ravagger	16	9669	newthalo.are	standing	93	0	-	west		Outside the West Gate of New Thalos //   You stand outside the city walls, the iron gate to the east. The city lies // in that direction and the road to Dresden lies west.	-	+
+1796863239	area	Ravagger	16	42	connect.are	newthalo.are	connect.are	3	west
+1796863239	cmd	Ravagger	16	42	connect.are	standing	93	0	-	west		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  To the // east, you see the mighty gates of New Thalos, one of the most prosperous cities	-	+
+1796863240	area	Ravagger	16	3532	midennir.are	connect.are	midennir.are	1	west
+1796863240	cmd	Ravagger	16	3532	midennir.are	standing	93	0	-	west		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  Off to // the east, you see the mighty gates of New Thalos, one of the most prosperous	-	+
+1796863240	cmd	Ravagger	16	3531	midennir.are	standing	93	0	-	west		Near the Sands of Sorrow //   The road is almost completely swallowed by the desert here.  The heat is // sucking the life from your body, you wonder if it will ever end.  To your	-	+
+1796863241	cmd	Ravagger	16	3530	midennir.are	standing	93	0	-	west		Near the Sands of Sorrow //   The eastern road is losing ground to the creeping desert here.  You stagger // in the growing heat, and wonder if you have enough water.  The endless waste	-	+
+1796863242	cmd	Ravagger	16	3529	midennir.are	standing	93	0	-	west		Along the Eastern Road //   The tempatures are climbing as you near the Sands of Sorrow, a barren // wasteland blasted by arcane powers.  Ahead of you, the road is partially	-	+
+1796863243	cmd	Ravagger	16	3528	midennir.are	standing	93	0	-	west		Along the Eastern Road //   You are walking along a well-travelled road, just east of a heavily  // guarded checkpoint.  You have covered about half the distance between	-	+
+1796863244	cmd	Ravagger	16	3527	midennir.are	standing	93	0	-	west		The Checkpoint //   You are met by a group of heavily armored knights.  They check you over // for contraband, and then allow you to pass on.  One of the knights cautions to	-	+
+1796863245	cmd	Ravagger	16	3526	midennir.are	standing	93	0	-	west		Along the Eastern Road //   You are travelling down the eastern road between Dresden and the eastern // lands.  The road back to Dresden is west of you, and a heavily guarded	-	+
+1796863246	cmd	Ravagger	16	3525	midennir.are	standing	93	0	-	west		Along the Eastern Road //   You are walking along a well-travelled road between Dresden and lands // east.  A northern road crosses this one to the west, towards Dresden.  	-	+
+1796863248	cmd	Ravagger	16	3502	midennir.are	standing	93	0	-	west		The Cross Roads //   Here, the great eastern road intersects with an older road between the mines // of Moria and the ruined city of Thalos.  The outskirts of Dresden lie to your	-	+
+1796863249	cmd	Ravagger	16	3525	midennir.are	standing	93	0	-	east		Along the Eastern Road //   You are walking along a well-travelled road between Dresden and lands // east.  A northern road crosses this one to the west, towards Dresden.  	-	+
+1796863250	cmd	Ravagger	16	3526	midennir.are	standing	93	0	-	east		Along the Eastern Road //   You are travelling down the eastern road between Dresden and the eastern // lands.  The road back to Dresden is west of you, and a heavily guarded	-	+
+1796863251	area	Ravagger	16	55	connect.are	midennir.are	connect.are	11	south
+1796863251	cmd	Ravagger	16	55	connect.are	standing	93	0	-	south		Dusty Path //   You are on a dusty path that leads north to the eastern road and west // towards the Gnome Village.  Ahead you can hear the sounds of happy little	-	+
+1796863254	area	Ravagger	16	3526	midennir.are	connect.are	midennir.are	3	north
+1796863254	cmd	Ravagger	16	3526	midennir.are	standing	93	0	-	north		Along the Eastern Road //   You are travelling down the eastern road between Dresden and the eastern // lands.  The road back to Dresden is west of you, and a heavily guarded	-	+
+1796863254	area	Ravagger	16	38	connect.are	midennir.are	connect.are	0	north
+1796863254	cmd	Ravagger	16	38	connect.are	standing	93	0	-	north		Well Kept Path //   You leave the busy Eastern Road and find yourself on a quiet but well // kept path. You can hear occasional faint sounds of a village to the north.	-	+
+1796863256	area	Ravagger	16	1100	shire.are	connect.are	shire.are	2	north
+1796863256	achieved	Ravagger	16	1100	shire.are	visit-shire	10	330	north
+1796863256	cmd	Ravagger	16	1100	shire.are	standing	93	0	-	north		                    ACHIEVEMENT EARNED // A Well Kept Path  +10 points // Find the well kept path into the Shire.	-	+
+1796863260	cmd	Ravagger	16	1101	shire.are	standing	93	0	-	north		A well kept path //   You travel up a neat well kept path.  Up ahead you can hear the faint  // sounds of a village.	-	+
+1796863262	cmd	Ravagger	16	1102	shire.are	standing	93	0	-	north		A well kept path //   You travel forward on a well kept path. Northward you see the faint  // outline of a village.	-	+
+1796863264	cmd	Ravagger	16	1103	shire.are	standing	93	0	-	north		Entrance to the Shire //   You stand at the entrance to the Shire.  You see halflings, no more than // wee tall, every which way you look. Bywater Road leads east and west.	-	+
