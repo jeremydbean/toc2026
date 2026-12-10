@@ -40447,3 +40447,17 @@
 1796861333	cmd	Luciano	20	40006	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
 1796861333	cmd	Luciano	20	40005	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
 1796861334	cmd	Luciano	20	40017	dungeon.are	standing	100	0	-	north		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1796861335	laid	-	0	0	-	908	component	67	a beholder's eye	1586	gnome.are	scatter
+1796861335	cmd	Luciano	20	40005	dungeon.are	standing	100	0	-	south		A barracks of filthy cots //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1796861336	cmd	Luciano	20	40018	dungeon.are	standing	100	0	-	south		A rigged corridor //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  Tripwires are strung	-	+
+1796861338	cmd	Luciano	20	40018	dungeon.are	standing	100	6	-	cast	'water burst' foe	Water jets out of a water jug and slams into a scout! // Your burst of water hits a scout. [-10]	-	-
+1796861340	cmd	Luciano	20	40018	dungeon.are	fighting	100	6	fight	cast	'water burst'	Water jets out of a water jug and slams into a scout! // Your burst of water mauls a scout. [-21]	-	-
+1796861343	cmd	Luciano	20	40018	dungeon.are	fighting	100	7	fight	cast	'water burst'	Water jets out of a water jug and slams into a scout! // Your burst of water injures a scout. [-15]	-	-
+1796861345	got	Luciano	20	40018	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of a scout
+1796861345	coin	Luciano	20	40018	dungeon.are	+2	loot	autoloot	corpse of a scout	2794150
+1796861345	coin	Luciano	20	40018	dungeon.are	+30	loot	(violence)	corpse of a scout	2794180
+1796861346	cmd	Luciano	20	40018	dungeon.are	standing	100	0	-	cast	'water burst'	Cast the spell on whom?	-	-
+1796861347	cmd	Luciano	20	40018	dungeon.are	standing	100	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 19 (8/17 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 5), 1910 experience, 0 quest points.	-	+
+1796861347	cmd	Luciano	20	40019	dungeon.are	standing	100	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. [-1] // A watch post	-	+
+1796861347	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	south		Alas, you cannot go that way.	-	-
+1796861348	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	cast	'water burst' foe	You need a carried water container holding at least 20 units. // You parry the gang leader's attack.	-	-
