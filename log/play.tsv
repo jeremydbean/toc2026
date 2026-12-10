@@ -43088,3 +43088,30 @@
 1796945882	laid	-	0	0	-	1209	herb	50	a head of cabbage	1483	htower.are	scatter
 1796945883	cmd	Ravagger	22	2483	dresden.are	standing	100	0	-	fill	sknin	You do not have that item.	-	-
 1796945885	cmd	Ravagger	22	2483	dresden.are	standing	100	0	-	look		Fountain of Market Plaza. //   In the center of the plaza is a fountain with a statue of a woman sitting on a // rock surrounded by dolphins facing in all directions.  The water seems to	-	+
+1796945887	cmd	Ravagger	22	2483	dresden.are	standing	100	0	-	scan		the beastly fido                   -to the North. // an alley cat                       -to the North. // a citizen of Dresden               -to the North.	-	+
+1796945892	cmd	Ravagger	22	2482	dresden.are	standing	100	0	-	west		Nomads Tent. //   You enter a large tent where many nomads are selling goods fashioned from the // desert peoples.	-	+
+1796945895	cmd	Ravagger	22	2482	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 1        66g] a rabbit roast. // [14    23g 10s] a suit of splintmail.	-	+
+1796945900	cmd	Ravagger	22	2483	dresden.are	standing	100	0	-	east		Fountain of Market Plaza. //   In the center of the plaza is a fountain with a statue of a woman sitting on a // rock surrounded by dolphins facing in all directions.  The water seems to	-	+
+1796945902	cmd	Ravagger	22	2484	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796945904	spotted	Ravagger	22	2487	dresden.are	926	herb	34	an amaranth plant	7347	1	scatter	arrive
+1796945904	cmd	Ravagger	22	2487	dresden.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796945906	area	Ravagger	22	4810	casino.are	dresden.are	casino.are	60	south
+1796945906	passed	Ravagger	22	4810	casino.are	926	herb	34	an amaranth plant	7349	2	1	scatter	2487	left
+1796945906	cmd	Ravagger	22	4810	casino.are	standing	100	0	-	south		The Lucky Dragon Casino - Entrance //   You step through a pair of gilded doors into the Lucky Dragon Casino.  Rich // red velvet drapes the walls and polished brass fixtures gleam in the warm light.	-	+
+1796945908	area	Ravagger	22	2487	dresden.are	casino.are	dresden.are	2	north
+1796945908	cmd	Ravagger	22	2487	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796945909	cmd	Ravagger	22	2484	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796945911	area	Ravagger	22	4	limbo.are	dresden.are	limbo.are	3	east
+1796945911	cmd	Ravagger	22	4	limbo.are	standing	100	0	-	east		The First National Bank of Dresden. //   The first thing you notice upon entering this place is how // white everything seems to be.  The chairs are white, the walls and floor are	-	+
+1796945924	area	Ravagger	22	2484	dresden.are	limbo.are	dresden.are	13	west
+1796945924	cmd	Ravagger	22	2484	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796945926	cmd	Ravagger	22	2481	dresden.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796945927	cmd	Ravagger	22	2490	dresden.are	standing	100	0	-	east		Smithy. //   You enter a short stone structure that has more than one chimney coming out // of the room.  Inside you see 3 large hearths where apprentices are learning	-	+
+1796945930	cmd	Ravagger	22	2490	dresden.are	standing	100	0	-	list		[Lv Price] Item // [ 5     1p 50g] a small wooden shield. // [10     5p 75g] a large metal shield.	-	+
+1796945933	cmd	Ravagger	22	2481	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796945934	cmd	Ravagger	22	2514	dresden.are	standing	100	0	-	north		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796945935	cmd	Ravagger	22	2505	dresden.are	standing	100	0	-	east		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1796945937	cmd	Ravagger	22	2507	dresden.are	standing	100	0	-	south		It is pitch black ... 	-	-
+1796945939	cmd	Ravagger	22	2507	dresden.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796945942	cmd	Ravagger	22	2508	dresden.are	standing	100	0	-	west		It is pitch black ...  // You see glowing red eyes watching YOU! // Someone tells you,"Respect your opponent and he will respect you."	-	-
+1796945944	cmd	Ravagger	22	2507	dresden.are	standing	100	0	-	east		It is pitch black ... 	-	-
