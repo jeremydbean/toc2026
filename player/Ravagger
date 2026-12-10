@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796866578
+LogO 1796874210
 Vers 4
 Prom ~
 Race human~
@@ -122,22 +122,22 @@ Pk_State 0
 Jw_Timer 0
 ColFlag 1
 Color 0 0
-Color 1 0
-Color 2 0
-Color 3 0
-Color 4 0
-Color 5 0
-Color 6 0
-Color 7 0
-Color 8 0
-Color 9 0
-Color 10 0
+Color 1 8
+Color 2 5
+Color 3 14
+Color 4 11
+Color 5 3
+Color 6 2
+Color 7 4
+Color 8 5
+Color 9 14
+Color 10 4
 Color 11 0
-Color 12 0
-Color 13 0
-Color 14 0
-Color 15 0
-Color 16 0
+Color 12 12
+Color 13 7
+Color 14 11
+Color 15 6
+Color 16 6
 Color 17 10
 Color 18 12
 Pos  4
@@ -335,10 +335,10 @@ Cost 142912
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-Affect -1 14 -1 1 19 0 0
-Affect -1 14 -1 1 2 0 0
-Affect -1 14 -1 1 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 14 -1 1 18 0 0
+Affect -1 14 -1 1 2 0 0
+Affect -1 14 -1 1 19 0 0
 ExDe grim gloves hawk magic provenance~ Grim gloves of the Hawk, item level 14.
 Quality: magic; made for a monk.
 Found by Ravagger on floor 1 of Gloomwater Caverns (run 10), 2026-12-06; serial 1796519594000.
