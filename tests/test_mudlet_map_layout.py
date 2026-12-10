@@ -117,6 +117,16 @@ class AtlasLayoutTests(unittest.TestCase):
         self.assertEqual(len(hy_z0), 128, "Hyrule floor 0 should hold the 128 overworld screens")
         self.assertEqual(max(p[0] for p in hy_z0) - min(p[0] for p in hy_z0) + 1, 16)
         self.assertEqual(max(p[1] for p in hy_z0) - min(p[1] for p in hy_z0) + 1, 8)
+        hy_bends = [
+            (v, d, t)
+            for v, (where, at, exits) in rooms.items()
+            if where == hyrule_id
+            for d, t in exits
+            if t != v and rooms[t][0] == hyrule_id
+            and not BUILDER.exit_drawn_straight(at, rooms[t][1], d)
+        ]
+        self.assertEqual(hy_bends, [], f"Hyrule Overworld should have 0 non-self-loop bends: {hy_bends}")
+        self.assertEqual(rooms[30694][1][2], 1, "Simmering Herb Cellar (up from 30220) should sit on floor +1")
 
     def test_layout5_world_areas_are_clean_and_unbent(self) -> None:
         """2026-12-10 (layout 5): vertical-collision placement stays on the

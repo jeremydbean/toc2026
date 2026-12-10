@@ -951,18 +951,22 @@ def _layout_hyrule_overworld(rooms):
             if rv:
                 cave_parent.setdefault(rv, (col, row))
 
-    # Also infer cave parents from up/down exits between caves and overworld screens.
+    # Also infer cave/loft parents and vertical direction (+1 for up, -1 for down)
+    # from up/down exits between non-overworld rooms and overworld screens.
+    cave_dir = {}
     for vnum, room in rooms.items():
         if vnum in placed:
             for e in room.exits:
-                if e.direction == 5 and e.to_room in rooms and e.to_room not in placed:
+                if e.direction in (4, 5) and e.to_room in rooms and e.to_room not in placed:
                     px, py, _ = placed[vnum]
                     cave_parent.setdefault(e.to_room, (px, py))
+                    cave_dir.setdefault(e.to_room, 1 if e.direction == 4 else -1)
         else:
             for e in room.exits:
-                if e.direction == 4 and e.to_room in placed:
+                if e.direction in (4, 5) and e.to_room in placed:
                     px, py, _ = placed[e.to_room]
                     cave_parent.setdefault(vnum, (px, py))
+                    cave_dir.setdefault(vnum, -1 if e.direction == 4 else 1)
 
     fallback_x = 0
     for vnum in sorted(rooms):
@@ -971,9 +975,10 @@ def _layout_hyrule_overworld(rooms):
         parent = cave_parent.get(vnum)
         if parent is not None:
             px, py = parent
-            z = -1
+            step = cave_dir.get(vnum, -1)
+            z = step
             while (px, py, z) in occupied:
-                z -= 1
+                z += step
             pos = (px, py, z)
         else:
             while (fallback_x, -2, -1) in occupied:

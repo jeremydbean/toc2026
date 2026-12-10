@@ -5,6 +5,12 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210mudletmap7 2026-12-10
+Mudlet package 1.5.32 (atlas layout 7) places Hyrule Overworld's
+upward-linked Simmering Herb Cellar (30694) on floor +1 instead of -1,
+making all 200 rooms of Hyrule Overworld and Lost Woods & Hills 100%
+straight with zero bends or stretches.
+
 @ 20261210mudletmap6 2026-12-10
 Mudlet package 1.5.31 (atlas layout 6) adds a loop-straightening pass
 that snaps bent rectangular loops straight across the realm (making
