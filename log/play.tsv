@@ -42289,3 +42289,10 @@
 1796941447	cmd	Ravagger	22	2429	dresden.are	standing	11	0	-	inventory		You are carrying: //      a small helmet //      a commoner's piwafwi	-	+
 1796941449	laid	-	0	0	-	1010	component	63	a phoenix feather	17249	highland.are	scatter
 1796941457	cmd	Ravagger	22	2429	dresden.are	standing	17	0	-	examine	glov	Grim gloves of the Hawk, item level 14. // Quality: magic; made for a monk. // Found by Ravagger on floor 1 of Gloomwater Caverns, 2026-12-06.	-	+
+1796941468	cmd	Ravagger	22	2429	dresden.are	standing	17	0	-	compare	glo	A) Grim gloves of the Hawk -- Magic, item level 14 // B) nothing -- the slot is empty //                        A            B	-	+
+1796941476	cmd	Ravagger	22	2429	dresden.are	standing	17	0	-	wear	glo	You wear Grim gloves of the Hawk on your hands.	-	-
+1796941479	cmd	Ravagger	22	2429	dresden.are	standing	17	0	-	inventory		You are carrying: //      a small helmet //      a commoner's piwafwi	-	+
+1796941490	cmd	Ravagger	22	2429	dresden.are	standing	17	0	-	wear	all	You wear a small helmet on your head. // You wear a commoner's piwafwi about your body. // You wear some dark metal bracers on your arms.	-	+
+1796941491	cmd	Ravagger	22	2429	dresden.are	standing	17	0	-	inventory		You are carrying: //      a buffalo water skin // ( 4) a loaf of hearth bread	-	+
+1796941500	cmd	Ravagger	22	2429	dresden.are	standing	100	0	-	look		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1796941503	cmd	Ravagger	22	2429	dresden.are	standing	100	0	-	consider	guard	A cityguard is a little below your level. // A cityguard has about as many hit points as you. // Blow for blow, you would need about 9 rounds to bring a cityguard down; he would need about 15 rounds for you.	-	+
