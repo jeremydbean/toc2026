@@ -41224,3 +41224,28 @@
 1796863621	laid	-	0	0	-	1052	herb	49	a pomegranate	3712	school.are	scatter
 1796863621	laid	-	0	0	-	1053	component	79	a glass container of cobwebs	15161	campus.are	scatter
 1796863625	cmd	Ravagger	17	4208	dresden.are	standing	97	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796863626	cmd	Ravagger	17	4207	dresden.are	standing	97	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796863628	cmd	Ravagger	17	4208	dresden.are	standing	97	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796863633	cmd	Ravagger	17	4208	dresden.are	standing	97	0	-	drink	skin	It is already empty.	-	-
+1796863634	cmd	Ravagger	17	4207	dresden.are	standing	97	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796863635	cmd	Ravagger	17	4202	dresden.are	standing	97	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863636	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863636	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1796863637	cmd	Ravagger	17	4202	dresden.are	standing	97	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863640	cmd	Ravagger	17	4202	dresden.are	standing	97	0	-	fill	skin	There is no fountain here!	-	-
+1796863643	cmd	Ravagger	17	4202	dresden.are	standing	97	0	-	look		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863644	cmd	Ravagger	17	4203	dresden.are	standing	97	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863645	cmd	Ravagger	17	4210	dresden.are	standing	97	0	-	north		Room of Peace and Healing. //   There are two cots in this room as well as a wash basin and a few towels. // [Exits: south]	-	-
+1796863645	cmd	Ravagger	17	4203	dresden.are	standing	97	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863646	cmd	Ravagger	17	4202	dresden.are	standing	97	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863646	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863650	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	fill	skin	You fill a buffalo water skin.	-	-
+1796863654	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	drink	fou	You take a sip from a fountain, but your thirst is already quenched.	-	-
+1796863655	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	drink	fou	You take a sip from a fountain, but your thirst is already quenched.	-	-
+1796863657	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796863660	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	affect		You are affected by: // Spell: 'bless'. // Spell: 'bless'.	-	+
+1796863662	cmd	Ravagger	17	4206	dresden.are	standing	97	0	-	look		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863664	cmd	Ravagger	17	4202	dresden.are	standing	97	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863666	cmd	Ravagger	17	4203	dresden.are	standing	97	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796863673	cmd	Ravagger	17	4203	dresden.are	standing	97	0	-	where		Players near you: // There's no one around you.	-	-
+1796863682	cmd	Ravagger	17	4203	dresden.are	standing	97	0	-	help	walkto	WALKTO ROUTELIST AREALIST // Syntax: walkto                  how it works, and the guild halls //         walkto <place>          walk there from wherever you are	-	+
