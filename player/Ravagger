@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796865072
+LogO 1796865125
 Vers 4
 Prom ~
 Race human~
@@ -22,7 +22,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 21
-Plyd 38317
+Plyd 38370
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -32,7 +32,7 @@ Scro 22
 Room 7599
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  824 1070 3129 3283 172 1024
+HMV  832 1070 3138 3283 184 1024
 NewGold 369
 NewPlat 12
 NewCopp 1485
@@ -100,7 +100,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 1110-1112 2104-2105 2107 2430 2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4458 5101-5107 6000 6002 6600-6608 7002 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 25104 25106 25110 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1110-1112 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4450 4452 4456-4459 4468 4600 4801 5101-5107 6000 6002-6003 6005 6102-6103 6600-6608 7000 7002 7005-7006 7500-7501 7504-7505 7515 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9542-9543 9562 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 25104 25106 25110 28114 28120 28122 ~
-LastOut  1796865072
+LastOut  1796865125
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796748666
@@ -160,7 +160,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 274 903 220
-Cond 0 39 23
+Cond 0 38 22
 Sk 1 'ego whip'
 Sk 1 'psionic armor'
 Sk 1 'pyrotechnics'
@@ -185,27 +185,27 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'titanic'  63  17  50  16          0          0
-AffD 'titanic'  61  17 804  14          0          0
-AffD 'titanic'  63  17 2380  12          0          0
-AffD 'titanic'  59  17 796  13          0          0
-AffD 'empower'  60  17  50  16          0          0
-AffD 'empower'  65  17 -100  17          0          0
-AffD 'empower'  60  17  20  19          0          0
-AffD 'empower'  62  17  20  18          0          0
-AffD 'empower'  61  17  15   5          0          0
-AffD 'empower'  58  17  11   2          0          0
-AffD 'empower'  61  17  15   4          0          0
-AffD 'empower'  61  17  15   3          0          0
-AffD 'giant strength'  61  17  15   1          0          0
-AffD 'divine protection'  62  17   0   0          0       4096
-AffD 'fire shield'  60  17   0   0          0          8
-AffD 'protection evil'  57  17   0   0       8192          0
-AffD 'pass door'  60  17   0   0    1048576          0
-AffD 'fly'  56  17   0   0     524288          0
-AffD 'haste'  59  17   4   2    2097152          0
-AffD 'sanctuary'  62  17   0   0        128          0
-AffD 'empower'  66  17   0   0          0          0
+AffD 'titanic'  62  16  50  16          0          0
+AffD 'titanic'  61  16 804  14          0          0
+AffD 'titanic'  63  16 2380  12          0          0
+AffD 'titanic'  58  16 796  13          0          0
+AffD 'empower'  60  16  50  16          0          0
+AffD 'empower'  65  16 -100  17          0          0
+AffD 'empower'  59  16  20  19          0          0
+AffD 'empower'  61  16  20  18          0          0
+AffD 'empower'  61  16  15   5          0          0
+AffD 'empower'  58  16  11   2          0          0
+AffD 'empower'  60  16  15   4          0          0
+AffD 'empower'  61  16  15   3          0          0
+AffD 'giant strength'  61  16  15   1          0          0
+AffD 'divine protection'  62  16   0   0          0       4096
+AffD 'fire shield'  60  16   0   0          0          8
+AffD 'protection evil'  57  16   0   0       8192          0
+AffD 'pass door'  60  16   0   0    1048576          0
+AffD 'fly'  56  16   0   0     524288          0
+AffD 'haste'  59  16   4   2    2097152          0
+AffD 'sanctuary'  62  16   0   0        128          0
+AffD 'empower'  66  16   0   0          0          0
 End
 
 #O
@@ -403,7 +403,7 @@ Wear 0
 Cost 2
 Cond 95
 Repd 0
-Val  0 0 103 0 0
+Val  0 0 102 0 0
 End
 
 #O
