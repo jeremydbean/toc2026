@@ -41929,3 +41929,19 @@
 1796866442	laid	-	0	0	-	1224	herb	49	a pomegranate	13501	hell.are	scatter
 1796866444	cmd	Ravagger	22	7591	astral.are	standing	100	0	-	south		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
 1796866445	cmd	Ravagger	22	7586	astral.are	standing	100	0	-	east		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
+1796866449	refused	Ravagger	22	7586	astral.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796866454	cmd	Ravagger	22	7586	astral.are	standing	100	0	-	open	u	Ok.	-	-
+1796866455	cmd	Ravagger	22	7597	astral.are	standing	100	0	-	up		On a spiral staircase //   This is a staircase leading up to the top of the temple tower.  You can // continue up or down.	-	+
+1796866458	cmd	Ravagger	22	7598	astral.are	standing	100	0	-	up		At the door //   Before you is the door to the master of the temple.  A door stands in your // path to him, glowing blue.	-	+
+1796866459	cmd	Ravagger	22	7598	astral.are	standing	100	0	-	up		The door is closed.	-	-
+1796866462	cmd	Ravagger	22	7598	astral.are	standing	100	0	-	open	u	Ok.	-	-
+1796866463	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	up		Study of the Sage //   This chamber is devoid of all things material.  Floating above you is the // master of the temple, Salir.  He looks down on you as you enter and says,	-	+
+1796866471	refused	Ravagger	22	7599	astral.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796866476	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	practice		ego whip             1%  psionic armor        1%  pyrotechnics         1%   // You have 9 practice sessions left.	-	-
+1796866482	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	practice	arm	You can't practice that.	-	-
+1796866484	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 4) a loaf of hearth bread	-	+
+1796866486	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	look		Study of the Sage //   This chamber is devoid of all things material.  Floating above you is the // master of the temple, Salir.  He looks down on you as you enter and says,	-	+
+1796866488	cmd	Ravagger	22	7598	astral.are	standing	100	0	-	down		At the door //   Before you is the door to the master of the temple.  A door stands in your // path to him, glowing blue.	-	+
+1796866489	cmd	Ravagger	22	7597	astral.are	standing	100	0	-	down		On a spiral staircase //   This is a staircase leading up to the top of the temple tower.  You can // continue up or down.	-	+
+1796866490	cmd	Ravagger	22	7586	astral.are	standing	100	0	-	down		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
+1796866490	laid	-	0	0	-	1225	herb	48	an alfalfa sprout	8787	kerofk.are	scatter
