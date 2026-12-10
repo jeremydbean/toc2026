@@ -54,6 +54,9 @@ Mudlet's reviewers tested the package and asked for two things:
   complexes (100% straight city grid around Oak Tree Square), Mud School's
   upstairs arena, and Hyrule's exact 16x8 Zelda overworld with caves on
   floor -1; unified muted map palette and hidden oversized map info banner.
+- **1.5.29 (2026-12-09):** Existing Mudlet profiles holding an older atlas
+  layout now automatically back up their current map and load the new atlas on
+  login (`tocgui atlas manual` opts out).
 
 ## Status: 2026-11-07
 

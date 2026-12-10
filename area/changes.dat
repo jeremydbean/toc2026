@@ -6,14 +6,15 @@
 # only staff are shown it.
 
 @ 20261209mudletmap4 2026-12-09
-Mudlet package 1.5.28 (atlas layout 4) splits Dresden's eight enclosed
+Mudlet package 1.5.29 (atlas layout 4) splits Dresden's eight enclosed
 temples, guilds, university, citadel, morgue and river into clean
 sub-areas so City of Dresden renders as a 100% straight city grid around
 Oak Tree Square, separates Mud School's upstairs colosseum arena, lays
 out Hyrule Overworld on its exact 16x8 NES Zelda grid with caves on
 floor -1, unifies the muted map color palette across prebuilt and walked
-rooms, and hides Mudlet's oversized top map info banner.  Existing
-Mudlet profiles can load the new atlas with TOCGUI ATLAS CONFIRM.
+rooms, hides Mudlet's oversized top map info banner, and automatically
+backs up and loads the new map layout on existing profiles (use
+TOCGUI ATLAS MANUAL to opt out).
 
 @ 20261209hermiehints 2026-12-09
 Hermie now visits the center of Oak Tree Square on her own for one hour

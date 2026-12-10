@@ -321,6 +321,10 @@ and Lost Woods/Hills split out; applies the muted palette to both atlas
 (`1..12`) and GMCP (`201..212`) environment IDs; disables Mudlet's oversized
 `Short`/`Full` map info overlay; and strips author prefixes in the floor bar.
 
+Package 1.5.29 (2026-12-09; atlas layout 4). Existing profiles holding an older
+atlas layout now automatically back up their saved map and load the new atlas
+on login (`tocgui atlas manual` opts out; `tocgui atlas auto` re-enables).
+
 ### Random dungeon floors
 
 Package 1.5.21 (2026-12-02). A random dungeon's floor is drawn as it is

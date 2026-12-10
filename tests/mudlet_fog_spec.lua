@@ -700,20 +700,49 @@ do
   tocMudlet.atlasPending = nil
 end
 
--- A profile holding the old layout is told once; one that loaded the new
--- atlas is not.
-tocMudlet.atlasLayoutNoted = nil
-userData = {}
-local told = 0
-cecho = function(text) if text:find("tocgui atlas", 1, true) then told = told + 1 end end
-tocMudlet.noteAtlasLayout() tocMudlet.noteAtlasLayout()
-check("an old layout is noted once a session", told == 1, told)
-tocMudlet.atlasLayoutNoted = nil
-told = 0
-tocMudlet.onMapReplaced()
-tocMudlet.noteAtlasLayout()
-check("the new atlas is not", told == 0 and userData.tocAtlasLayout == tocMudlet.ATLAS_LAYOUT)
-cecho = function() end
+-- A profile holding an old layout automatically backs up and loads the new
+-- atlas (unless opted out via `tocgui atlas manual` or backup fails); one
+-- already on the current layout does nothing.
+do
+  local autoDl, autoBk, allowBk = 0, 0, true
+  downloadFile = function() autoDl = autoDl + 1 end
+  saveMap = function() if allowBk then autoBk = autoBk + 1 end return allowBk end
+  tocMudlet.enabled, tocMudlet.ui.mapper = true, {}
+  tocMudlet.settings = {}
+  tocMudlet.atlasLayoutNoted = nil
+  userData = {}
+  local told = 0
+  cecho = function(text) if text:find("tocgui atlas", 1, true) then told = told + 1 end end
+  tocMudlet.noteAtlasLayout() tocMudlet.noteAtlasLayout()
+  check("an old layout backs up and auto-loads once a session",
+    autoBk == 1 and autoDl == 1 and told == 1, string.format("bk=%d dl=%d told=%d", autoBk, autoDl, told))
+
+  -- Opting out via `tocgui atlas manual` only notifies without downloading.
+  tocMudlet.atlasLayoutNoted = nil
+  tocMudlet.atlasPending = nil
+  tocMudlet.command("atlas", "manual")
+  told = 0
+  tocMudlet.noteAtlasLayout()
+  check("manual mode notifies without auto-loading", autoDl == 1 and told == 1, told)
+
+  -- If backup fails in auto mode, never overwrite.
+  tocMudlet.command("atlas", "auto")
+  tocMudlet.atlasLayoutNoted = nil
+  allowBk = false
+  told = 0
+  tocMudlet.noteAtlasLayout()
+  check("failed backup skips auto-load and notifies", autoDl == 1 and told == 1, told)
+
+  -- Once replaced, current layout is quiet and does not re-download.
+  allowBk = true
+  tocMudlet.atlasLayoutNoted = nil
+  told = 0
+  tocMudlet.onMapReplaced()
+  tocMudlet.noteAtlasLayout()
+  check("the new atlas is not", told == 0 and autoDl == 1 and userData.tocAtlasLayout == tocMudlet.ATLAS_LAYOUT)
+  cecho = function() end
+  tocMudlet.atlasPending = nil
+end
 
 -- The review of 2026-11-13.
 local function special(from, command)

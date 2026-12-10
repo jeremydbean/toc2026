@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.28"
+tocMudlet.version = "1.5.29"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -813,7 +813,7 @@ function tocMudlet.onRoomInfo()
   -- Later, not now: a new profile's first Room.Info comes while Mudlet is
   -- still fetching the atlas Client.Map named, which marks the layout.
   if not tocMudlet.atlasLayoutTimer and tempTimer then
-    tocMudlet.atlasLayoutTimer = tempTimer(20, function()
+    tocMudlet.atlasLayoutTimer = tempTimer(5, function()
       if tocMudlet.noteAtlasLayout then pcall(tocMudlet.noteAtlasLayout) end
     end)
   end
@@ -2134,6 +2134,18 @@ function tocMudlet.atlasCommand(arg)
     tocMudlet.loadAtlas()
   elseif arg == "force" then
     tocMudlet.loadAtlas()
+  elseif arg == "manual" then
+    tocMudlet.settings = tocMudlet.settings or {}
+    tocMudlet.settings.atlasManual = true
+    tocMudlet.saveSettings()
+    cecho("\n<cyan>[map]<reset> Automatic world map updates are now OFF. " ..
+      "Type <white>tocgui atlas auto<reset> to re-enable them.\n")
+  elseif arg == "auto" then
+    tocMudlet.settings = tocMudlet.settings or {}
+    tocMudlet.settings.atlasManual = false
+    tocMudlet.saveSettings()
+    cecho("\n<cyan>[map]<reset> Automatic world map updates are now ON " ..
+      "(always backing up your current map first).\n")
   else
     cecho("\n<cyan>[map]<reset> <white>tocgui atlas<reset> replaces this profile's whole " ..
       "map with the Times of Chaos world map. Anything on the map now goes with it: " ..
@@ -2142,6 +2154,7 @@ function tocMudlet.atlasCommand(arg)
       "  <white>tocgui atlas backup<reset>   save the map as it is now, and change nothing\n" ..
       "  <white>tocgui atlas confirm<reset>  save it, then load the world map\n" ..
       "  <white>tocgui atlas force<reset>    load the world map without saving first\n" ..
+      "  <white>tocgui atlas manual<reset>|<white>auto<reset>  disable or enable automatic layout updates\n" ..
       (tocMudlet.settings.lastMapBackup and
         ("  Last backup: <white>" .. tostring(tocMudlet.settings.lastMapBackup) .. "<reset>\n")
         or ""))
@@ -3051,9 +3064,9 @@ end
 
 -- The atlas was laid out afresh in 1.5.14 (owner, 2026-11-12: "it's the
 -- map everywhere. dresden is a mess") and split Dresden's enclosed
--- compounds into clean sub-areas in 1.5.28 (layout 4). Loading a map
--- replaces the profile's, so it is never done for the player; a profile
--- holding an older layout is told once a session how to get the new one.
+-- compounds into clean sub-areas in 1.5.28 (layout 4). In 1.5.29 (owner,
+-- Dec 9, 2026), an outdated profile automatically backs up its current map
+-- and loads the new atlas unless the player opted out with `tocgui atlas manual`.
 tocMudlet.ATLAS_LAYOUT = "4"
 
 function tocMudlet.noteAtlasLayout()
@@ -3061,10 +3074,22 @@ function tocMudlet.noteAtlasLayout()
   tocMudlet.atlasLayoutNoted = true
   local ok, layout = pcall(getMapUserData, "tocAtlasLayout")
   if ok and layout == tocMudlet.ATLAS_LAYOUT then return end
-  cecho("\n<cyan>[map]<reset> The world map has been redrawn so streets run " ..
-    "straight and every area and Hyrule dungeon sits on its own grid. Type " ..
-    "<white>tocgui atlas<reset> to see how to load it (it replaces this profile's map; " ..
-    "you can save the old one first).\n")
+  if tocMudlet.settings and (tocMudlet.settings.atlasManual or tocMudlet.settings.reader) then
+    cecho("\n<cyan>[map]<reset> A newer world map layout is available. Type " ..
+      "<white>tocgui atlas confirm<reset> to back up your map and load it.\n")
+    return
+  end
+  local path, why = tocMudlet.backupMap()
+  if path then
+    sayBackup(path)
+    cecho("\n<cyan>[map]<reset> Updating to the new world map layout automatically " ..
+      "(use <white>tocgui atlas manual<reset> to turn off automatic updates).\n")
+    tocMudlet.loadAtlas()
+  else
+    cecho("\n<cyan>[map]<reset> A newer world map layout is available, but your " ..
+      "current map could not be backed up (" .. tostring(why) .. "). Type " ..
+      "<white>tocgui atlas<reset> to see how to load it.\n")
+  end
 end
 
 -- Mudlet 5 draws, faintly, the rooms of the level above (outlined) and the
