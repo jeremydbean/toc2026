@@ -41945,3 +41945,35 @@
 1796866489	cmd	Ravagger	22	7597	astral.are	standing	100	0	-	down		On a spiral staircase //   This is a staircase leading up to the top of the temple tower.  You can // continue up or down.	-	+
 1796866490	cmd	Ravagger	22	7586	astral.are	standing	100	0	-	down		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
 1796866490	laid	-	0	0	-	1225	herb	48	an alfalfa sprout	8787	kerofk.are	scatter
+1796866496	cmd	Ravagger	22	7586	astral.are	standing	97	0	-	drink	sk	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1796866497	cmd	Ravagger	22	7586	astral.are	standing	97	0	-	inventory		You are carrying: //      a buffalo water skin // ( 4) a loaf of hearth bread	-	+
+1796866499	cmd	Ravagger	22	7586	astral.are	standing	97	0	-	look		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
+1796866500	cmd	Ravagger	22	7581	astral.are	standing	97	0	-	east		In the temple //   You stand inside a strange temple. Mist covers the floor and exits lead off // in all the cardinal directions.	-	+
+1796866502	cmd	Ravagger	22	7583	astral.are	standing	97	0	-	south		A hallway //   A strange mist covers the floor here. Exits lead off to the north and west, // and a door is to the south.	-	+
+1796866503	cmd	Ravagger	22	7583	astral.are	standing	97	0	-	open	s	Ok.	-	-
+1796866504	cmd	Ravagger	22	7585	astral.are	standing	97	0	-	south		A meditation chamber //   Pillows are scatter about the room in disarray. It is very quiet here. // [Exits: north]	-	+
+1796866507	cmd	Ravagger	22	7583	astral.are	standing	97	0	-	north		A hallway //   A strange mist covers the floor here. Exits lead off to the north and west, // and a door is to the south.	-	+
+1796866509	cmd	Ravagger	22	7583	astral.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
+1796866509	spotted	Ravagger	22	7588	astral.are	1101	component	69	a basilisks tongue	2328	1	scatter	arrive
+1796866509	cmd	Ravagger	22	7588	astral.are	standing	97	0	-	west		A hallway //   This is a hallway running East and West. To the south is a door. // [Exits: east (south) west]	-	+
+1796866511	passed	Ravagger	22	7593	astral.are	1101	component	69	a basilisks tongue	2330	2	1	scatter	7588	left
+1796866511	cmd	Ravagger	22	7593	astral.are	standing	97	0	-	west		A corner of the temple //   This is the southwest corner of the temple. Exits lead north and east, // and a door lies to the south.	-	+
+1796866512	cmd	Ravagger	22	7595	astral.are	standing	97	0	-	south		A meditation chamber //   The chamber is sparse and dimly lit, its walls bare save for a disturbing picture. A sense of focused mental discipline permeates the air. // [Exits: north]	-	+
+1796866517	cmd	Ravagger	22	7593	astral.are	standing	97	0	-	north		A corner of the temple //   This is the southwest corner of the temple. Exits lead north and east, // and a door lies to the south.	-	+
+1796866518	cmd	Ravagger	22	7593	astral.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1796866519	cmd	Ravagger	22	7591	astral.are	standing	97	0	-	north		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
+1796866521	cmd	Ravagger	22	7596	astral.are	standing	97	0	-	west		A foul dungeon //   This small room is very dark. As you shuffle around, the sound of old // bones can be heard crunching under your feet.	-	+
+1796866524	cmd	Ravagger	22	7591	astral.are	standing	97	0	-	east		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
+1796866525	cmd	Ravagger	22	7586	astral.are	standing	97	0	-	east		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
+1796866526	cmd	Ravagger	22	7581	astral.are	standing	97	0	-	east		In the temple //   You stand inside a strange temple. Mist covers the floor and exits lead off // in all the cardinal directions.	-	+
+1796866526	cmd	Ravagger	22	7580	astral.are	standing	97	0	-	east		Before the temple //   You stand before a non-descript temple. Rising up from the center is a // three story high windowless tower.There is a wooden door to the west	-	+
+1796866530	cmd	Ravagger	22	7545	astral.are	standing	97	0	-	east		Deep Within the Astral Plane //   You have travelled deep inside the astral field.  Here the fabric of the // field has become twisted and warped due to the proximity of another plane of	-	+
+1796866535	cmd	Ravagger	22	7545	astral.are	standing	97	0	-	consider	gh	An insubstantial ghost is well below your level. // An insubstantial ghost has about as many hit points as you. // Blow for blow, you would need about 16 rounds to bring An insubstantial ghost down; it would need about 15 rounds for you.	-	+
+1796866538	cmd	Ravagger	22	7546	astral.are	standing	97	0	-	north		Deep Within the Astral Plane //   You have travelled deep inside the astral field.  Here the fabric of the // field has become twisted and warped due to the proximity of another plane of	-	+
+1796866543	area	Ravagger	22	4207	dresden.are	astral.are	dresden.are	1503	recall
+1796866543	cmd	Ravagger	22	4207	dresden.are	standing	97	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796866545	cmd	Ravagger	22	4207	dresden.are	standing	97	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796866546	cmd	Ravagger	22	4208	dresden.are	standing	97	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796866548	cmd	Ravagger	22	4208	dresden.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1796866551	state	Ravagger	22	4208	dresden.are	lvl=22 hp=271/279 mana=953/953 mv=96/226 align=179 exp=48033 coin=15780157 bank=0 qp=109 prac=9 train=3 stash=0/50 remorts=0
+1796866551	cmd	Ravagger	22	4208	dresden.are	sleeping	97	0	-	score		| Name:     Ravagger | Level:          22 | Class:      Monk | // | Played:   11 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
