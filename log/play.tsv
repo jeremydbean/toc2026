@@ -41078,3 +41078,30 @@
 1796863260	cmd	Ravagger	16	1101	shire.are	standing	93	0	-	north		A well kept path //   You travel up a neat well kept path.  Up ahead you can hear the faint  // sounds of a village.	-	+
 1796863262	cmd	Ravagger	16	1102	shire.are	standing	93	0	-	north		A well kept path //   You travel forward on a well kept path. Northward you see the faint  // outline of a village.	-	+
 1796863264	cmd	Ravagger	16	1103	shire.are	standing	93	0	-	north		Entrance to the Shire //   You stand at the entrance to the Shire.  You see halflings, no more than // wee tall, every which way you look. Bywater Road leads east and west.	-	+
+1796863267	cmd	Ravagger	16	1103	shire.are	standing	93	0	-	look	si	Welcome to the Shire.  As you enter the Shire from you come under the  // jurisdiction of the Thain, the peacekeeper of the Shire.  Consequently,by  // entering these lands you agree to obey our laws.  If you break these laws,	-	+
+1796863269	cmd	Ravagger	16	1102	shire.are	standing	93	0	-	south		A well kept path //   You travel forward on a well kept path. Northward you see the faint  // outline of a village.	-	+
+1796863270	cmd	Ravagger	16	1103	shire.are	standing	93	0	-	north		Entrance to the Shire //   You stand at the entrance to the Shire.  You see halflings, no more than // wee tall, every which way you look. Bywater Road leads east and west.	-	+
+1796863271	cmd	Ravagger	16	1103	shire.are	standing	93	0	-	north		Alas, you cannot go that way.	-	-
+1796863271	cmd	Ravagger	16	1104	shire.are	standing	93	0	-	east		Bywater Road //   You stand on Bywater Road, the busiest street in all of Shiredom.  The road // continues to the east and west while to the north lies the general store.	-	+
+1796863272	cmd	Ravagger	16	1106	shire.are	standing	93	0	-	east		Bywater Road //   You stand on Bywater Road, the busiest street in all of Shiredom.  The road // continues to the east and west.  To the north, steps lead to a friendly looking	-	+
+1796863273	cmd	Ravagger	16	1109	shire.are	standing	93	0	-	east		A bend in the road //   Bywater Road continues west and south.  A large, imposing building lies // to the east.  Farther to the south, you can see an Inn of some sort.	-	+
+1796863274	cmd	Ravagger	16	1110	shire.are	standing	93	0	-	east		Sheriff Post of the Eastern Shire //   You are in the Sheriff Post which acts as the nucleus for the three sheriffs // of the Eastern Shire.  As you examine the sheriffs on duty, you come to realize	-	+
+1796863277	cmd	Ravagger	16	1110	shire.are	standing	93	0	-	kill	sh	Your punch decimates a sheriff! // Your punch devastates a sheriff! // Your punch devastates a sheriff!	-	-
+1796863279	got	Ravagger	16	1110	shire.are	616	a leather vest	armor	6	80	autoloot	corpse of a sheriff
+1796863279	coin	Ravagger	16	1110	shire.are	+100	loot	autoloot	corpse of a sheriff	8848085
+1796863279	coin	Ravagger	16	1110	shire.are	+1	loot	autoloot	corpse of a sheriff	8848086
+1796863279	coin	Ravagger	16	1110	shire.are	+16	loot	(violence)	corpse of a sheriff	8848102
+1796863280	cmd	Ravagger	16	1110	shire.are	standing	93	0	-	kill	sh	Your punch decimates a sheriff! // Your punch devastates a sheriff! // Your punch MUTILATES a sheriff!	-	-
+1796863282	got	Ravagger	16	1110	shire.are	616	a leather vest	armor	6	80	autoloot	corpse of a sheriff
+1796863282	coin	Ravagger	16	1110	shire.are	+100	loot	autoloot	corpse of a sheriff	8848202
+1796863282	coin	Ravagger	16	1110	shire.are	+1	loot	autoloot	corpse of a sheriff	8848203
+1796863282	coin	Ravagger	16	1110	shire.are	+16	loot	(violence)	corpse of a sheriff	8848219
+1796863283	cmd	Ravagger	16	1110	shire.are	fighting	93	0	fight	kill	sh	You do the best you can!	-	-
+1796863288	got	Ravagger	16	1110	shire.are	1109	a tiny dagger	weapon	8	8700	autoloot	corpse of a sheriff
+1796863288	got	Ravagger	16	1110	shire.are	616	a leather vest	armor	6	80	autoloot	corpse of a sheriff
+1796863288	coin	Ravagger	16	1110	shire.are	+100	loot	autoloot	corpse of a sheriff	8848319
+1796863288	coin	Ravagger	16	1110	shire.are	+1	loot	autoloot	corpse of a sheriff	8848320
+1796863288	coin	Ravagger	16	1110	shire.are	+16	loot	(violence)	corpse of a sheriff	8848336
+1796863290	cmd	Ravagger	16	1110	shire.are	standing	94	0	-	look		Sheriff Post of the Eastern Shire //   You are in the Sheriff Post which acts as the nucleus for the three sheriffs // of the Eastern Shire.  As you examine the sheriffs on duty, you come to realize	-	+
+1796863291	cmd	Ravagger	16	1111	shire.are	standing	94	0	-	east		Thain's Office //   You stand inside the office of the Thain, the police protectorate of the // great Shire.  The Thain has sworn to protect the Shire from all thieves and	-	+
+1796863295	cmd	Ravagger	16	1111	shire.are	standing	94	0	-	kill	th	Your punch DISEMBOWELS the Thain! // Your punch wounds the Thain. // Your punch hits the Thain.	-	-
