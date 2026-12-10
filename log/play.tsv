@@ -42416,3 +42416,10 @@
 1796942581	area	Ravagger	22	6000	haon.are	dresden.are	haon.are	1029	west
 1796942581	cmd	Ravagger	22	6000	haon.are	standing	100	0	-	west		The edge of the forest //   You are standing at the eastern edge of a big forest.  To the east is the // West Gate of Dresden and to the west is a narrow trail, leading in through	-	+
 1796942582	cmd	Ravagger	22	6001	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1796942588	cmd	Ravagger	22	6002	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1796942590	cmd	Ravagger	22	6002	haon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796942590	cmd	Ravagger	22	6003	haon.are	standing	100	0	-	west		A trail through the dense forest //   You are on a trail leading east and west through the dense forest.  To the // east, the forest gradually seems to become lighter.	-	+
+1796942591	cmd	Ravagger	22	6004	haon.are	standing	100	0	-	west		A trail through the dense forest //   You are on a trail leading east and west through the dense forest.  To the // west, the trees are so huge and their crowns so dense that forest remains	-	+
+1796942592	cmd	Ravagger	22	6100	haon.are	standing	100	0	-	west		A narrow trail through the deep, dark forest //   You are on a narrow trail winding its way between the enormous, grey trunks. // The crowns of the trees must be very dense, as they leave the forest floor in	-	+
+1796942597	refused	Ravagger	22	6100	haon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796942598	laid	-	0	0	-	1046	component	83	a vial of thessalhydra venom	9507	newthalo.are	scatter
