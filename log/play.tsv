@@ -40799,3 +40799,7 @@
 1796862661	got	Ravagger	15	4207	dresden.are	3138	a buffalo water skin	drink container	0	48	get	the floor
 1796862661	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	get	sk	You get a buffalo water skin.	-	-
 1796862664	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [15 Human   Monk  ] Ravagger the Initiate Monk // Players found: 2	-	-
+1796862670	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	drop	silv	You do not have that item.	-	-
+1796862672	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796862678	cmd	Killuminati	70	1	limbo.are	standing	100	27	-	grantpsi	ravagger	Grant flag applied. They will receive psionics at their awakening check: the first level they gain from 18 to 21. // Saved to their player file. // [WIZINFO] Killuminati flagged Ravagger for psionics at their awakening check ().	-	-
+1796862682	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	drop	silvery	You do not have that item.	-	-
