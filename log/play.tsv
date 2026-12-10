@@ -40545,3 +40545,13 @@
 1796861578	cmd	Ravagger	15	2482	dresden.are	standing	100	0	-	north		Nomads Tent. //   You enter a large tent where many nomads are selling goods fashioned from the // desert peoples.	-	+
 1796861583	cmd	Ravagger	15	2483	dresden.are	standing	100	0	-	east		Fountain of Market Plaza. //   In the center of the plaza is a fountain with a statue of a woman sitting on a // rock surrounded by dolphins facing in all directions.  The water seems to	-	+
 1796861585	cmd	Ravagger	15	2483	dresden.are	standing	100	0	-	list		You can't do that here.	-	-
+1796861586	cmd	Ravagger	15	2484	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861587	area	Ravagger	15	4	limbo.are	dresden.are	limbo.are	100	east
+1796861587	cmd	Ravagger	15	4	limbo.are	standing	100	0	-	east		The First National Bank of Dresden. //   The first thing you notice upon entering this place is how // white everything seems to be.  The chairs are white, the walls and floor are	-	+
+1796861591	area	Ravagger	15	2484	dresden.are	limbo.are	dresden.are	4	west
+1796861591	cmd	Ravagger	15	2484	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861592	cmd	Ravagger	15	2487	dresden.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861593	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	east		It is pitch black ... 	-	-
+1796861595	laid	-	0	0	-	928	component	66	a strand of hair	2025	catacomb.are	scatter
+1796861598	cmd	Ravagger	15	2487	dresden.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1796861599	cmd	Ravagger	15	2509	dresden.are	standing	100	0	-	east		It is pitch black ... 	-	-
