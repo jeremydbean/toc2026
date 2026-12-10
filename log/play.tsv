@@ -40837,3 +40837,17 @@
 1796862841	coin	Ravagger	15	4208	dresden.are	+10	loot	sacrifice	-	7480384
 1796862841	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	sacrifice	scroll	The Gods give you 10 copper coins for your sacrifice.	-	-
 1796862842	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796862848	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	compare	belt	A) a Plain belt [Common], item level 14 // B) a dirty loincloth, item level 3 (worn) //                        A            B	-	+
+1796862872	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	wear	bel	You stop using a dirty loincloth. // You wear a Plain belt about your waist.	-	-
+1796862878	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	drop	loin	You drop a dirty loincloth.	-	-
+1796862883	coin	Ravagger	15	4208	dresden.are	+6	loot	sacrifice	-	7480390
+1796862883	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	sacrifice	loin	The Gods give you 6 copper coins for your sacrifice.	-	-
+1796862884	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796862886	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796862892	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	drop	skin	You drop a buffalo water skin.	-	-
+1796862894	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	drop	skin	You drop a silvery skin.	-	-
+1796862896	laid	-	0	0	-	969	herb	36	a belladonna plant	2003	catacomb.are	scatter
+1796862896	laid	-	0	0	-	970	herb	41	a sprig of mistletoe	2010	catacomb.are	scatter
+1796862896	laid	-	0	0	-	971	component	59	a patch of lycanthrope fur	17006	ag.are	scatter
+1796862897	got	Ravagger	15	4208	dresden.are	3138	a buffalo water skin	drink container	0	48	get	the floor
+1796862897	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	get	buff	You get a buffalo water skin.	-	-
