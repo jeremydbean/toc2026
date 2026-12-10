@@ -40946,3 +40946,40 @@
 1796863076	cmd	Ravagger	16	2426	dresden.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
 1796863076	cmd	Ravagger	16	2426	dresden.are	standing	96	0	-	trip		But you aren't fighting anyone!	-	-
 1796863078	cmd	Ravagger	16	2426	dresden.are	standing	96	0	-	look		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1796863083	cmd	Ravagger	16	2426	dresden.are	standing	96	0	-	open	e	Ok.	-	-
+1796863084	cmd	Ravagger	16	2440	dresden.are	standing	96	0	-	east		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1796863086	cmd	Ravagger	16	3908	dresden.are	standing	96	0	-	north		East trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the west the wall towers over you and far to the east you see	-	+
+1796863087	cmd	Ravagger	16	3907	dresden.are	standing	96	0	-	north		East trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the west the wall towers over you and far to the east you see	-	+
+1796863088	cmd	Ravagger	16	3906	dresden.are	standing	96	0	-	north		Northeast corner of dusty trail. //   You are standing outside the northeastern corner of the city wall. // The trail leads west following the north wall and south towards the gate.	-	+
+1796863091	cmd	Ravagger	16	3907	dresden.are	standing	96	0	-	south		East trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the west the wall towers over you and far to the east you see	-	+
+1796863092	cmd	Ravagger	16	3908	dresden.are	standing	96	0	-	south		East trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the west the wall towers over you and far to the east you see	-	+
+1796863093	cmd	Ravagger	16	2440	dresden.are	standing	96	0	-	south		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1796863093	area	Ravagger	16	3503	midennir.are	dresden.are	midennir.are	67	east
+1796863093	cmd	Ravagger	16	3503	midennir.are	standing	96	0	-	east		City Entrance //   You stand on the outskirts of a large city - Dresden, the capital of this // land. The road leads east into the peace and quiet - and dangers - of the	-	+
+1796863094	cmd	Ravagger	16	3502	midennir.are	standing	96	0	-	east		The Cross Roads //   Here, the great eastern road intersects with an older road between the mines // of Moria and the ruined city of Thalos.  The outskirts of Dresden lie to your	-	+
+1796863096	cmd	Ravagger	16	3501	midennir.are	standing	96	0	-	north		The Lane //   You are strolling along a pleasant, shady lane. The road is lined on both // sides by tall, stately trees which lend the scene with a sense of quiet	-	+
+1796863100	cmd	Ravagger	16	3502	midennir.are	standing	96	0	-	south		The Cross Roads //   Here, the great eastern road intersects with an older road between the mines // of Moria and the ruined city of Thalos.  The outskirts of Dresden lie to your	-	+
+1796863100	cmd	Ravagger	16	3525	midennir.are	standing	96	0	-	east		Along the Eastern Road //   You are walking along a well-travelled road between Dresden and lands // east.  A northern road crosses this one to the west, towards Dresden.  	-	+
+1796863101	cmd	Ravagger	16	3526	midennir.are	standing	96	0	-	east		Along the Eastern Road //   You are travelling down the eastern road between Dresden and the eastern // lands.  The road back to Dresden is west of you, and a heavily guarded	-	+
+1796863102	cmd	Ravagger	16	3527	midennir.are	standing	96	0	-	east		The Checkpoint //   You are met by a group of heavily armored knights.  They check you over // for contraband, and then allow you to pass on.  One of the knights cautions to	-	+
+1796863105	cmd	Ravagger	16	3528	midennir.are	standing	96	0	-	east		Along the Eastern Road //   You are walking along a well-travelled road, just east of a heavily  // guarded checkpoint.  You have covered about half the distance between	-	+
+1796863107	cmd	Ravagger	16	3529	midennir.are	standing	96	0	-	east		Along the Eastern Road //   The tempatures are climbing as you near the Sands of Sorrow, a barren // wasteland blasted by arcane powers.  Ahead of you, the road is partially	-	+
+1796863108	cmd	Ravagger	16	3530	midennir.are	standing	96	0	-	east		Near the Sands of Sorrow //   The eastern road is losing ground to the creeping desert here.  You stagger // in the growing heat, and wonder if you have enough water.  The endless waste	-	+
+1796863109	cmd	Ravagger	16	3531	midennir.are	standing	96	0	-	east		Near the Sands of Sorrow //   The road is almost completely swallowed by the desert here.  The heat is // sucking the life from your body, you wonder if it will ever end.  To your	-	+
+1796863110	cmd	Ravagger	16	3532	midennir.are	standing	96	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  Off to // the east, you see the mighty gates of New Thalos, one of the most prosperous	-	+
+1796863111	area	Ravagger	16	42	connect.are	midennir.are	connect.are	18	east
+1796863111	cmd	Ravagger	16	42	connect.are	standing	96	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  To the // east, you see the mighty gates of New Thalos, one of the most prosperous cities	-	+
+1796863112	area	Ravagger	16	9669	newthalo.are	connect.are	newthalo.are	1	east
+1796863112	achieved	Ravagger	16	9669	newthalo.are	visit-new-thalos	15	295	east
+1796863112	achieved	Ravagger	16	9669	newthalo.are	areas-25	25	320	east
+1796863112	cmd	Ravagger	16	9669	newthalo.are	standing	96	0	-	east		                    ACHIEVEMENT EARNED // Outside the West Gate  +15 points // Reach the west gate of New Thalos.	-	+
+1796863113	cmd	Ravagger	16	9523	newthalo.are	standing	96	0	-	east		Inside the West Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazoned with the crest of New Thalos, swings easily on	-	+
+1796863119	cmd	Ravagger	16	9523	newthalo.are	standing	96	0	-	consider	gu	The sultans guard is well below your level. // The sultans guard has a fraction of your hit points. // The sultans guard could barely scratch you; you would need about 2 rounds to bring him down.	-	+
+1796863121	laid	-	0	0	-	987	herb	34	an amaranth plant	6546	dwarves.are	scatter
+1796863122	cmd	Ravagger	16	9523	newthalo.are	standing	97	0	-	kill	gu	The sultans guard parries your attack. // Your punch devastates the sultans guard! // Your punch injures the sultans guard.	-	-
+1796863123	got	Ravagger	16	9523	newthalo.are	9517	a suit of field plate	armor	9	220000	autoloot	corpse of the sultans guard
+1796863123	got	Ravagger	16	9523	newthalo.are	9521	a splinted shield	armor	8	71000	autoloot	corpse of the sultans guard
+1796863123	coin	Ravagger	16	9523	newthalo.are	+200	loot	autoloot	corpse of the sultans guard	8817506
+1796863123	coin	Ravagger	16	9523	newthalo.are	+3	loot	autoloot	corpse of the sultans guard	8817509
+1796863123	coin	Ravagger	16	9523	newthalo.are	+10000	loot	autoloot	corpse of the sultans guard	8827509
+1796863123	coin	Ravagger	16	9523	newthalo.are	+20	loot	(violence)	corpse of the sultans guard	8827529
