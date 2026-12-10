@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796863366
+LogO 1796863412
 Vers 4
 Prom ~
 Race human~
@@ -22,7 +22,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 17
-Plyd 36611
+Plyd 36657
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -32,7 +32,7 @@ Scro 22
 Room 4208
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  956 1019 3005 3076 259 1000
+HMV  963 1019 3013 3076 271 1000
 NewGold 126
 NewPlat 8
 NewCopp 428
@@ -95,7 +95,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 1110-1112 2104-2105 2107 2430 2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4458 6000 6002 6600-6608 7002 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1110-1112 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4450 4452 4456-4459 4468 4600 4801 6000 6002-6003 6005 6102-6103 6600-6608 7002 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9542-9543 9562 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 28114 28120 28122 ~
-LastOut  1796863366
+LastOut  1796863412
 Rested 2274 0
 Daily 0 0 0 0 0
 SesLogin 1796748666
@@ -146,7 +146,7 @@ Save  -1
 Alig  63
 Hit   22
 Dam   21
-ACs -41 -47 -48 -25
+ACs -47 -53 -57 -25
 Attr 18 15 13 18 21 10
 AMod 15 25 28 16 24 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
@@ -155,7 +155,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 223 696 196
-Cond 0 21 45
+Cond 0 20 44
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
@@ -175,27 +175,27 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'titanic'  70  47  50  16          0          0
-AffD 'titanic'  67  47 804  14          0          0
-AffD 'titanic'  67  47 2380  12          0          0
-AffD 'titanic'  64  47 796  13          0          0
-AffD 'empower'  67  47  50  16          0          0
-AffD 'empower'  67  47 -100  17          0          0
-AffD 'empower'  66  47  20  19          0          0
-AffD 'empower'  67  47  20  18          0          0
-AffD 'empower'  65  47  15   5          0          0
-AffD 'empower'  64  47  11   2          0          0
-AffD 'empower'  68  47  15   4          0          0
-AffD 'empower'  66  47  15   3          0          0
-AffD 'giant strength'  66  47  15   1          0          0
-AffD 'divine protection'  69  47   0   0          0       4096
-AffD 'fire shield'  68  47   0   0          0          8
-AffD 'protection evil'  64  47   0   0       8192          0
-AffD 'pass door'  66  47   0   0    1048576          0
-AffD 'fly'  68  47   0   0     524288          0
-AffD 'haste'  68  47   4   2    2097152          0
-AffD 'sanctuary'  67  47   0   0        128          0
-AffD 'empower'  70  47   0   0          0          0
+AffD 'titanic'  70  46  50  16          0          0
+AffD 'titanic'  66  46 804  14          0          0
+AffD 'titanic'  67  46 2380  12          0          0
+AffD 'titanic'  64  46 796  13          0          0
+AffD 'empower'  67  46  50  16          0          0
+AffD 'empower'  67  46 -100  17          0          0
+AffD 'empower'  66  46  20  19          0          0
+AffD 'empower'  67  46  20  18          0          0
+AffD 'empower'  65  46  15   5          0          0
+AffD 'empower'  64  46  11   2          0          0
+AffD 'empower'  68  46  15   4          0          0
+AffD 'empower'  66  46  15   3          0          0
+AffD 'giant strength'  66  46  15   1          0          0
+AffD 'divine protection'  69  46   0   0          0       4096
+AffD 'fire shield'  68  46   0   0          0          8
+AffD 'protection evil'  64  46   0   0       8192          0
+AffD 'pass door'  66  46   0   0    1048576          0
+AffD 'fly'  68  46   0   0     524288          0
+AffD 'haste'  67  46   4   2    2097152          0
+AffD 'sanctuary'  67  46   0   0        128          0
+AffD 'empower'  70  46   0   0          0          0
 End
 
 #O
@@ -393,13 +393,13 @@ Wear 0
 Cost 2
 Cond 95
 Repd 0
-Val  0 0 133 0 0
+Val  0 0 132 0 0
 End
 
 #O
 Vnum 6001
 Nest 0
-Wear 5
+Wear -1
 Lev  2
 Cost 16
 Cond 100
@@ -472,6 +472,27 @@ Nest 0
 Wear -1
 Lev  1
 Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 616
+Nest 0
+Wear 5
+Lev  11
+Cost 80
+Cond 100
+Repd 0
+Val  5 5 6 0 0
+End
+
+#O
+Vnum 1108
+Nest 0
+Wear 13
+Lev  14
+Cost 10000000
 Cond 100
 Repd 0
 End
@@ -688,27 +709,6 @@ Cost 10000000
 Cond 100
 Repd 0
 Val  8 4 4 3 8
-End
-
-#O
-Vnum 616
-Nest 0
-Wear -1
-Lev  11
-Cost 80
-Cond 100
-Repd 0
-Val  5 5 6 0 0
-End
-
-#O
-Vnum 1108
-Nest 0
-Wear 13
-Lev  14
-Cost 10000000
-Cond 100
-Repd 0
 End
 
 #END
