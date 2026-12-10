@@ -41026,3 +41026,25 @@
 1796863202	cmd	Ravagger	16	9580	newthalo.are	standing	93	0	-	north		Underground //   The small passage continues north and south from here. // [Exits: north south]	-	-
 1796863204	cmd	Ravagger	16	9557	newthalo.are	standing	93	0	-	north		Underground //   The small passage continues north and south. // [Exits: north south]	-	-
 1796863205	cmd	Ravagger	16	9578	newthalo.are	standing	93	0	-	north		Underground //   The alley turns again here and heads south and west. You notice a small // glint of light from above.	-	+
+1796863207	cmd	Ravagger	16	9577	newthalo.are	standing	93	0	-	west		Underground //   The tunnel branches here going north, east, and west. // [Exits: north east west]	-	-
+1796863208	cmd	Ravagger	16	9579	newthalo.are	standing	93	0	-	west		Underground //   The passage ends here and you hear some low chanting from the west. // You also notice the clearing of dust on the ground but can't seem to	-	+
+1796863209	cmd	Ravagger	16	9579	newthalo.are	standing	93	0	-	west		Alas, you cannot go that way.	-	-
+1796863213	cmd	Ravagger	16	9577	newthalo.are	standing	93	0	-	east		Underground //   The tunnel branches here going north, east, and west. // [Exits: north east west]	-	-
+1796863214	cmd	Ravagger	16	9578	newthalo.are	standing	93	0	-	east		Underground //   The alley turns again here and heads south and west. You notice a small // glint of light from above.	-	+
+1796863217	cmd	Ravagger	16	9578	newthalo.are	standing	93	0	-	open	u	Ok.	-	-
+1796863220	cmd	Ravagger	16	9570	newthalo.are	standing	93	0	-	up		Alley //   This is a dead end to the tiny alley.  There is an unusual amount of wear // apparent on the ground.	-	+
+1796863221	cmd	Ravagger	16	9569	newthalo.are	standing	93	0	-	west		Alley //   This is a tiny corner in the alley.  The temple walls are North and West. // You notice a fair amount of footprints to the east.	-	+
+1796863223	cmd	Ravagger	16	9571	newthalo.are	standing	93	0	-	south		Alley //   You are in a tiny alley between the temple and the bank. You hear some // shouting and general roadwork to the south.  The ground is rough and	-	+
+1796863225	refused	Ravagger	16	9571	newthalo.are	standing	93	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1796863225	cmd	Ravagger	16	9525	newthalo.are	standing	93	0	-	south		West Main Street //   A foreman stands stand here watching over two construction workers // fixing a pothole. The road here branches off north and south into	-	+
+1796863227	cmd	Ravagger	16	9524	newthalo.are	standing	93	0	-	west		West Main Street //   This is the main road traveling though the city. To the south you hear // the hammering of the repair shop and to the north is the grassy field	-	+
+1796863227	cmd	Ravagger	16	9523	newthalo.are	standing	93	0	-	west		Inside the West Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazoned with the crest of New Thalos, swings easily on	-	+
+1796863228	cmd	Ravagger	16	9669	newthalo.are	standing	93	0	-	west		Outside the West Gate of New Thalos //   You stand outside the city walls, the iron gate to the east. The city lies // in that direction and the road to Dresden lies west.	-	+
+1796863229	area	Ravagger	16	42	connect.are	newthalo.are	connect.are	117	west
+1796863229	cmd	Ravagger	16	42	connect.are	standing	93	0	-	west		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  To the // east, you see the mighty gates of New Thalos, one of the most prosperous cities	-	+
+1796863230	area	Ravagger	16	3532	midennir.are	connect.are	midennir.are	1	west
+1796863230	cmd	Ravagger	16	3532	midennir.are	standing	93	0	-	west		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  Off to // the east, you see the mighty gates of New Thalos, one of the most prosperous	-	+
+1796863231	cmd	Ravagger	16	3531	midennir.are	standing	93	0	-	west		Near the Sands of Sorrow //   The road is almost completely swallowed by the desert here.  The heat is // sucking the life from your body, you wonder if it will ever end.  To your	-	+
+1796863234	cmd	Ravagger	16	3532	midennir.are	standing	93	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  Off to // the east, you see the mighty gates of New Thalos, one of the most prosperous	-	+
+1796863235	area	Ravagger	16	42	connect.are	midennir.are	connect.are	5	east
+1796863235	cmd	Ravagger	16	42	connect.are	standing	93	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  To the // east, you see the mighty gates of New Thalos, one of the most prosperous cities	-	+
