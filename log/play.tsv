@@ -43321,3 +43321,26 @@
 1796946722	cmd	Ravagger	22	15104	campus.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
 1796946723	cmd	Ravagger	22	15103	campus.are	standing	100	0	-	west		Lobby //   This lobby is the perfect area to make a meeting place, assuming of course // that you can find it again.  Just to make it easy to rediscover, exits have	-	+
 1796946724	cmd	Ravagger	22	15042	campus.are	standing	100	0	-	west		Wally World Reception Area //   This is the entrance to the fabulous Wally World, located soulfully on // East Campus, miles away from everything else.  There are three exits from	-	+
+1796946729	cmd	Ravagger	22	15021	campus.are	standing	100	0	-	west		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north. A dormitory sits to the east.  Strange that it's so far from	-	+
+1796946732	cmd	Ravagger	22	15021	campus.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1796946733	cmd	Ravagger	22	15021	campus.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796946735	cmd	Ravagger	22	15020	campus.are	standing	100	0	-	north		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.	-	+
+1796946736	cmd	Ravagger	22	15019	campus.are	standing	100	0	-	north		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.	-	+
+1796946737	cmd	Ravagger	22	15007	campus.are	standing	100	0	-	north		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.  A nice cobblestone road leads off to the west.	-	+
+1796946738	cmd	Ravagger	22	15006	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946738	cmd	Ravagger	22	15005	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946739	cmd	Ravagger	22	15004	campus.are	standing	100	0	-	west		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1796946739	cmd	Ravagger	22	15003	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946739	cmd	Ravagger	22	15002	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946740	cmd	Ravagger	22	15001	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946740	cmd	Ravagger	22	15000	campus.are	standing	100	0	-	west		The Eastern Campus Entrance //   This gateway is made of limestone, and covered in ivy.  Beyond the // entrance, the university stretches as far as the eye can see.  A sign	-	+
+1796946745	area	Ravagger	22	3795	school.are	campus.are	school.are	380	enter
+1796946745	cmd	Ravagger	22	3795	school.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // Strange Blending of Time	-	+
+1796946748	cmd	Ravagger	22	3772	school.are	standing	100	0	-	down		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1796946749	cmd	Ravagger	22	3700	school.are	standing	100	0	-	down		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1796946751	area	Ravagger	22	4207	dresden.are	school.are	dresden.are	6	down
+1796946751	cmd	Ravagger	22	4207	dresden.are	standing	100	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796946752	cmd	Ravagger	22	4208	dresden.are	standing	100	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796946754	cmd	Ravagger	22	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796946765	cmd	Ravagger	22	4207	dresden.are	standing	100	0	-	areas	30 40	Areas covering levels 30 to 40: // [15 35] Andi    The Astral Plane       [20 30] Doctor  Galaxy                  // [25 52] Lok     Camelot                [25 55] CAW     Kerofk                 	-	+
+1796946774	laid	-	0	0	-	1266	herb	41	a sprig of mistletoe	18107	icekeep.are	scatter
