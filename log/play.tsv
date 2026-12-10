@@ -41636,3 +41636,7 @@
 1796864811	cmd	Ravagger	21	4805	dresden.are	standing	73	0	-	score		| Name:     Ravagger | Level:           21 | Class:     Monk | // | Played:   10 hours | Sex:           Male | Guild:     Monk | // | Age:      17 years | Race:         Human | Castle:    None |	-	+
 1796864817	cmd	Ravagger	21	4804	dresden.are	standing	73	0	-	south		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
 1796864819	cmd	Ravagger	21	4807	dresden.are	standing	73	0	-	west		The Training room //   The sounds of strenuous exercise come from a man at the center of this // room. Target dummies line the area, some with broken parts others shattered	-	+
+1796864830	laid	-	0	0	-	1133	component	57	a trolls fingernail	29409	world.are	scatter
+1796864830	cmd	Ravagger	21	4807	dresden.are	standing	74	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // blinding fists     3     crane dance        5     fists of fury      4     	-	+
+1796864837	cmd	Ravagger	21	4804	dresden.are	standing	74	0	-	east		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
+1796864839	cmd	Ravagger	21	4804	dresden.are	standing	74	0	-	gain		You can't do that here.	-	-
