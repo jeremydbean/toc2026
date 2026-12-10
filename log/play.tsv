@@ -43209,3 +43209,13 @@
 1796946414	cmd	Ravagger	22	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
 1796946421	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	south		Leonard Hall Lobby //   This is the lobby of the all-males residence.  To the north you can see // Campus Crescent.  To both the east and west you can see locked doors.	-	+
 1796946423	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	open	e	It's locked.	-	-
+1796946427	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	open	w	It's locked.	-	-
+1796946429	cmd	Ravagger	22	15194	campus.are	standing	100	0	-	east		East Stairwell //   This stairwell leads up into the heights of Leonard Hall. // [Exits: (west) up]	-	-
+1796946431	cmd	Ravagger	22	15026	campus.are	standing	100	0	-	west		Leonard Hall Lobby //   This is the lobby of the all-males residence.  To the north you can see // Campus Crescent.  To both the east and west you can see locked doors.	-	+
+1796946432	laid	-	0	0	-	1246	herb	51	a piece of kelp	9111	dylan.are	scatter
+1796946432	laid	-	0	0	-	1247	component	69	a basilisks tongue	17191	highland.are	scatter
+1796946432	cmd	Ravagger	22	15002	campus.are	standing	100	0	-	north		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1796946434	cmd	Ravagger	22	15025	campus.are	standing	100	0	-	north		Victoria Hall //   This is a locked room with no method of entry... yet... The main // reason for this is the high number of already existing dormitories	-	+
+1796946436	got	Ravagger	22	15025	campus.are	15045	THE Key to Vic	key	18	0	get	the floor
+1796946436	cmd	Ravagger	22	15025	campus.are	standing	100	0	-	get	ke	You get THE Key to Vic.	-	-
+1796946437	cmd	Ravagger	22	15002	campus.are	standing	100	0	-	south		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
