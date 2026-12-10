@@ -41316,3 +41316,18 @@
 1796863933	cmd	Ravagger	18	25164	underdrk.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
 1796863935	cmd	Ravagger	18	25164	underdrk.are	standing	88	0	-	look		Before the gates. //   These two massive gates are always left open for trade, but there are always // two drow guards standing watch.  Looking to the west the corridor continues	-	+
 1796863939	cmd	Ravagger	18	25164	underdrk.are	standing	88	0	-	inventory		You are carrying: //      some dark metal bracers //      a commoner's piwafwi	-	+
+1796863945	cmd	Ravagger	18	25164	underdrk.are	standing	88	0	-	compare	bra	A) some dark metal bracers (level 19) -- can't use: needs level 19 // B) nothing -- the slot is empty // Slot: arms.  Your damage comes from weapons.	-	+
+1796863954	cmd	Ravagger	18	25164	underdrk.are	standing	88	0	-	inventory		You are carrying: //      some dark metal bracers //      a commoner's piwafwi	-	+
+1796863956	cmd	Ravagger	18	25164	underdrk.are	standing	88	0	-	look		Before the gates. //   These two massive gates are always left open for trade, but there are always // two drow guards standing watch.  Looking to the west the corridor continues	-	+
+1796863958	area	Ravagger	18	5114	drow1.are	underdrk.are	drow1.are	201	east
+1796863958	achieved	Ravagger	18	5114	drow1.are	visit-drow-city	15	360	east
+1796863958	cmd	Ravagger	18	5114	drow1.are	standing	88	0	-	east		                    ACHIEVEMENT EARNED // Beneath the Surface  +15 points // Walk a street of the Drow City.	-	+
+1796863960	cmd	Ravagger	18	5114	drow1.are	standing	88	0	-	scan		A drow guard                       -to the West.	-	-
+1796863964	cmd	Ravagger	18	5115	drow1.are	standing	88	0	-	north		City street //   You walk along a highly ornate city street leading south. A building is // to the west.	-	+
+1796863965	cmd	Ravagger	18	5114	drow1.are	standing	88	0	-	south		City street //   You walk along a highly ornate city street leading north-south and east. // [Exits: north east south west]	-	-
+1796863966	cmd	Ravagger	18	5117	drow1.are	standing	88	0	-	east		City street //   You walk along a highly ornate city street going east-west. To the north // is a giant temple.	-	+
+1796863968	cmd	Ravagger	18	5121	drow1.are	standing	88	0	-	east		City street //   You walk along a highly ornate city street going eastward. To the north is // a building.	-	+
+1796863969	achieved	Ravagger	18	5123	drow1.are	rooms-500	10	370	east
+1796863969	cmd	Ravagger	18	5123	drow1.are	standing	88	0	-	east		                    ACHIEVEMENT EARNED // Every Nook and Cranny I  +10 points // Walk into 500 different rooms of the world.	-	+
+1796863972	cmd	Ravagger	18	5101	drow1.are	standing	88	0	-	south		City street //   You walk along a highly ornate street going north-south. A large gate // lies to the east while a building lies to the west.	-	+
+1796863975	laid	-	0	0	-	1087	herb	39	a chervil leaf	28059	pyramid.are	scatter
