@@ -42789,3 +42789,22 @@
 1796943479	cmd	Ravagger	22	1554	gnome.are	standing	100	0	-	south		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
 1796943483	cmd	Ravagger	22	1553	gnome.are	standing	100	0	-	west		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
 1796943485	cmd	Ravagger	22	1552	gnome.are	standing	100	0	-	east		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
+1796943487	cmd	Ravagger	22	1553	gnome.are	standing	100	0	-	south		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
+1796943492	cmd	Ravagger	22	1554	gnome.are	standing	100	0	-	south		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
+1796943498	cmd	Ravagger	22	1555	gnome.are	standing	100	0	-	north		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
+1796943503	cmd	Ravagger	22	1554	gnome.are	standing	100	0	-	north		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
+1796943509	cmd	Ravagger	22	1556	gnome.are	standing	100	0	-	east		The End of the Hallway //   You make your way out of the hallway, just to find yourself in greater // danger.  Before you looms the source of the great heat.	-	+
+1796943512	cmd	Ravagger	22	1554	gnome.are	standing	100	0	-	south		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
+1796943514	cmd	Ravagger	22	1556	gnome.are	standing	100	0	-	east		The End of the Hallway //   You make your way out of the hallway, just to find yourself in greater // danger.  Before you looms the source of the great heat.	-	+
+1796943516	spotted	Ravagger	22	1557	gnome.are	96	coin	1518	a pile of coins	24921	1	world	arrive
+1796943516	spotted	Ravagger	22	1557	gnome.are	95	coin	1517	a pile of coins	24921	1	world	arrive
+1796943516	cmd	Ravagger	22	1557	gnome.are	standing	100	0	-	east		The Altar //   You finally reach the end of the maze.  There is a great altar here in the // shape of a bat.  A passageway leads off to the west.	-	+
+1796943521	picked	Ravagger	22	1557	gnome.are	96	coin	1518	a pile of coins	24926	5	1	world	get
+1796943521	coin	Ravagger	22	1557	gnome.are	+1000	loot	get	the floor	15841447
+1796943521	picked	Ravagger	22	1557	gnome.are	95	coin	1517	a pile of coins	24926	5	1	world	get
+1796943521	coin	Ravagger	22	1557	gnome.are	+5000	loot	get	the floor	15846447
+1796943521	cmd	Ravagger	22	1557	gnome.are	standing	100	0	-	get	all	You get a pile of coins. // (Tip: Keep extra coin safe in the bank with DEPOSIT and BALANCE (WALKTO BANK; HELP BANK).  [HINTS OFF to silence tips]) // You get a pile of coins.	-	-
+1796943526	cmd	Ravagger	22	1557	gnome.are	standing	100	0	-	look		The Altar //   You finally reach the end of the maze.  There is a great altar here in the // shape of a bat.  A passageway leads off to the west.	-	+
+1796943529	laid	-	0	0	-	1131	herb	48	an alfalfa sprout	3794	school.are	scatter
+1796943531	cmd	Ravagger	22	1556	gnome.are	standing	100	0	-	west		The End of the Hallway //   You make your way out of the hallway, just to find yourself in greater // danger.  Before you looms the source of the great heat.	-	+
+1796943533	cmd	Ravagger	22	1554	gnome.are	standing	100	0	-	south		A Damp Hallway //   You are wandering in a dark, damp, twisting hallway.  The temperature // seems to be greater here, as well as your fear.	-	+
