@@ -42184,3 +42184,18 @@
 1796941092	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	practice	whip	You practice ego whip.	-	-
 1796941095	census	-	0	0	-	herbs=85/150 components=50/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=19 spotted=1 picked=0 passed=1 cleared=1 rare=0 mobs_seen=14 mobs_fought=0 secs=900
 1796941096	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	practice	armor	You practice psionic armor.	-	-
+1796941101	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	practice	pyro	You practice pyrotechnics.	-	-
+1796941106	cmd	Ravagger	22	7599	astral.are	standing	100	0	-	look		Study of the Sage //   This chamber is devoid of all things material.  Floating above you is the // master of the temple, Salir.  He looks down on you as you enter and says,	-	+
+1796941113	cmd	Ravagger	22	7598	astral.are	standing	100	0	-	down		At the door //   Before you is the door to the master of the temple.  A door stands in your // path to him, glowing blue.	-	+
+1796941116	cmd	Ravagger	22	7597	astral.are	standing	100	0	-	down		On a spiral staircase //   This is a staircase leading up to the top of the temple tower.  You can // continue up or down.	-	+
+1796941118	cmd	Ravagger	22	7586	astral.are	standing	100	0	-	down		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
+1796941124	cmd	Ravagger	22	7581	astral.are	standing	100	0	-	east		In the temple //   You stand inside a strange temple. Mist covers the floor and exits lead off // in all the cardinal directions.	-	+
+1796941126	spotted	Ravagger	22	7582	astral.are	968	component	64	a manticore's spine	825	1	scatter	arrive
+1796941126	cmd	Ravagger	22	7582	astral.are	standing	100	0	-	north		A hallway //   The floor here is coverd in mist. Exits lead west and south, and a door // is to the north.	-	+
+1796941130	cmd	Ravagger	22	7582	astral.are	standing	100	0	-	open	n	Ok.	-	-
+1796941130	passed	Ravagger	22	7584	astral.are	968	component	64	a manticore's spine	829	4	1	scatter	7582	left
+1796941130	cmd	Ravagger	22	7584	astral.are	standing	100	0	-	north		A meditation chamber //   This is a nondescript meditation chamber. Pillows are arranged for the // comfort of those who wish to rest here.	-	+
+1796941134	cmd	Ravagger	22	7582	astral.are	standing	100	0	-	south		A hallway //   The floor here is coverd in mist. Exits lead west and south, and a door // is to the north.	-	+
+1796941135	cmd	Ravagger	22	7582	astral.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796941136	laid	-	0	0	-	1001	component	59	a patch of lycanthrope fur	2928	firenewt.are	scatter
+1796941138	cmd	Ravagger	22	7587	astral.are	standing	100	0	-	west		A hallway //   This is a hallway leading off to the East and West.  A strange mist covers // the floor, and a door is to the north.	-	+
