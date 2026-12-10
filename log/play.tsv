@@ -41903,3 +41903,29 @@
 1796866361	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	compare	cl	A) the cloak of the psionic (level 20) // B) a commoner's piwafwi (level 17), worn // Slot: about body.  Your damage comes from weapons.	-	+
 1796866375	laid	-	0	0	-	1218	herb	44	a sprig of aconite	2345	mahntor.are	scatter
 1796866375	laid	-	0	0	-	1219	component	64	a manticore's spine	3571	midennir.are	scatter
+1796866384	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	drop	cl	You drop the cloak of the psionic.	-	-
+1796866391	coin	Ravagger	22	7596	astral.are	+40	loot	sacrifice	-	15780112
+1796866391	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	sacrifice	clo	The Gods give you 40 copper coins for your sacrifice.	-	-
+1796866392	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	inventory		You are carrying: //      a green blob //      a silvery blue wand	-	+
+1796866395	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	drop	blob	You drop a green blob.	-	-
+1796866397	coin	Ravagger	22	7596	astral.are	+2	loot	sacrifice	-	15780114
+1796866397	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	sacrifice	bl	The Gods give you 2 copper coins for your sacrifice.	-	-
+1796866401	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	drop	wand	You drop a silvery blue wand.	-	-
+1796866404	coin	Ravagger	22	7596	astral.are	+42	loot	sacrifice	-	15780156
+1796866404	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	sacrifice	wand	The Gods give you 42 copper coins for your sacrifice.	-	-
+1796866409	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	compare	helm	A) a small helmet (level 12) // B) a pilgrim's hat (level 0), worn // Slot: head.  Your damage comes from weapons.	-	+
+1796866417	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	wear	helm	You stop using a pilgrim's hat. // You wear a small helmet on your head.	-	-
+1796866422	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	drop	hat	You drop a pilgrim's hat.	-	-
+1796866424	coin	Ravagger	22	7596	astral.are	+1	loot	sacrifice	-	15780157
+1796866424	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	sacrifice	hat	The Gods give you one copper coin for your sacrifice.	-	-
+1796866425	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 4) a loaf of hearth bread	-	+
+1796866431	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	look		A foul dungeon //   This small room is very dark. As you shuffle around, the sound of old // bones can be heard crunching under your feet.	-	+
+1796866432	cmd	Ravagger	22	7591	astral.are	standing	100	0	-	east		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
+1796866434	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	north		A corner of the temple //   This is the northwest corner of the temple.  A door is too the north, and // exits lead to the south and east.	-	+
+1796866436	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1796866438	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	open	n	Ok.	-	-
+1796866439	cmd	Ravagger	22	7594	astral.are	standing	100	0	-	north		A meditation chamber //   Pillows are scatter about on the floor, and a picture hangs on the wall. // The only exit is to the south	-	+
+1796866442	cmd	Ravagger	22	7592	astral.are	standing	100	0	-	south		A corner of the temple //   This is the northwest corner of the temple.  A door is too the north, and // exits lead to the south and east.	-	+
+1796866442	laid	-	0	0	-	1224	herb	49	a pomegranate	13501	hell.are	scatter
+1796866444	cmd	Ravagger	22	7591	astral.are	standing	100	0	-	south		A hallway //   Exits lead off to all the cardinal directions, exept to the West, where there // is a door.  There is a sign on the door.	-	+
+1796866445	cmd	Ravagger	22	7586	astral.are	standing	100	0	-	east		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
