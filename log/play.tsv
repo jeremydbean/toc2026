@@ -40932,3 +40932,17 @@
 1796863048	laid	-	0	0	-	982	component	70	a dragon tooth	4810	casino.are	scatter
 1796863049	cmd	Ravagger	15	2426	dresden.are	standing	100	0	-	consider	guar	A cityguard is well above your level. // A cityguard has about a third of your hit points. // Blow for blow, you would need about 8 rounds to bring a cityguard down; she would need over a hundred rounds for you.	-	+
 1796863052	cmd	Ravagger	15	2426	dresden.are	standing	100	0	-	kill	gu	A cityguard parries your attack. // Your punch MUTILATES a cityguard! // Your punch DISEMBOWELS a cityguard!	-	-
+1796863057	cmd	Ravagger	15	2426	dresden.are	fighting	100	0	fight	kick		Your kick misses a cityguard.	-	-
+1796863069	cmd	Ravagger	15	2426	dresden.are	fighting	98	0	fight	kick		Your kick grazes a cityguard.	-	-
+1796863071	cmd	Ravagger	15	2426	dresden.are	fighting	97	0	fight	trip		Your trip misses a cityguard.	-	-
+1796863072	level	Ravagger	16	2426	dresden.are	15	16	Monk 	0	34919	-1	(violence)
+1796863072	got	Ravagger	16	2426	dresden.are	4484	a suit of brass platemail	armor	20	10000000	autoloot	corpse of a cityguard
+1796863072	got	Ravagger	16	2426	dresden.are	4486	a copper hammer	weapon	20	10000000	autoloot	corpse of a cityguard
+1796863072	coin	Ravagger	16	2426	dresden.are	+1000000	loot	autoloot	corpse of a cityguard	8786658
+1796863072	coin	Ravagger	16	2426	dresden.are	+600	loot	autoloot	corpse of a cityguard	8787258
+1796863072	coin	Ravagger	16	2426	dresden.are	+8	loot	autoloot	corpse of a cityguard	8787266
+1796863072	coin	Ravagger	16	2426	dresden.are	+30000	loot	autoloot	corpse of a cityguard	8817266
+1796863072	coin	Ravagger	16	2426	dresden.are	+40	loot	(violence)	corpse of a cityguard	8817306
+1796863076	cmd	Ravagger	16	2426	dresden.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1796863076	cmd	Ravagger	16	2426	dresden.are	standing	96	0	-	trip		But you aren't fighting anyone!	-	-
+1796863078	cmd	Ravagger	16	2426	dresden.are	standing	96	0	-	look		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
