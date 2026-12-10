@@ -371717,3 +371717,37 @@ Thu Dec 10 03:39:30 2026 :: EOF encountered on read.
 Thu Dec 10 03:39:30 2026 :: Connection guard: 35.206.141.112 closed before a password prompt (strike 6 of 6 in 6 hours).
 Thu Dec 10 03:39:30 2026 :: Connection guard: 35.206.141.112 paused for 6 hours (pause 1 in 30 days; kept connecting without logging in; no player has logged in from it in 90 days). Its connections are refused until then. DNS ALLOW 35.206.141.112 lifts it.
 Thu Dec 10 03:39:30 2026 :: Connection guard: refused 1 connection from 35.206.141.112 (paused; 1 refused in all, pause 1 in 30 days, 360 minutes left).
+Thu Dec 10 03:40:30 2026 :: Connection guard: refused 9 connections from 35.206.141.112 (since the last line; 10 refused in all, pause 1 in 30 days, 359 minutes left).
+Thu Dec 10 03:41:16 2026 :: Sock.sinaddr:  138.197.39.232 (tls)
+Thu Dec 10 03:41:16 2026 :: EOF encountered on read.
+Thu Dec 10 03:41:17 2026 :: Connection guard: 138.197.39.232 closed before a password prompt (strike 1 of 6 in 6 hours).
+Thu Dec 10 03:42:06 2026 :: Treasure goblin: vanished from room 1634 (A Large Murky Cellar, wyvern.are) (too long in one area).
+Thu Dec 10 03:42:10 2026 :: ANNOUNCE: Update incoming - saving everyone now, back in under a minute.
+Thu Dec 10 03:42:14 2026 :: Web command by WebAdmin (rank 72): fsave
+Thu Dec 10 03:42:14 2026 :: Log WebAdmin: fsave
+Thu Dec 10 03:42:20 2026 :: ANNOUNCE: Everyone saved. Restarting - reconnect in a moment.
+Thu Dec 10 03:42:23 2026 :: Received signal 15; saving players and shutting down.
+Thu Dec 10 03:42:23 2026 :: Normal termination of game.
+Thu Dec 10 03:42:24 2026 ::  INIT OK 
+Thu Dec 10 03:42:24 2026 :: Load_notes: 79 notes given a new Seq (none, or one repeated) and 0 posted with the clock behind moved up to the stamp before them.
+Thu Dec 10 03:42:24 2026 :: walkto_load: 159 destinations.
+Thu Dec 10 03:42:24 2026 :: changes_load: 433 entries.
+Thu Dec 10 03:42:24 2026 :: bestiary_boot: 88 areas, 3 holidays, 2046 kinds tracked.
+Thu Dec 10 03:42:24 2026 :: Achievements: 562 rows, 92 of them the bestiary's.
+Thu Dec 10 03:42:24 2026 :: dungeon_boot: tuning 17 (e79c53a9), 481 looks, the switch open.
+Thu Dec 10 03:42:24 2026 :: dungeon_boot: 10 themes: bandit 47, cave 93, crypt 59, drowned 42, ember 25, forge 37, frost 24, fungal 47, jungle 53, void 54.
+Thu Dec 10 03:42:24 2026 :: Hermie: planned daily visits (UTC) at 01:50 (past), 13:03, 22:42.
+Thu Dec 10 03:42:24 2026 :: Hermie: the restart put no mortal off (0 playing, recorded 54 seconds before the boot; a mortal last played over ten minutes before it); she stays away.
+Thu Dec 10 03:42:24 2026 :: Serials: 964 character files read, 11 with a serial.
+Thu Dec 10 03:42:24 2026 :: Connection guard: 110 addresses remembered from before the boot, 3 paused now.
+Thu Dec 10 03:42:24 2026 :: Passwords: SHA-512 crypt self-test passed.
+Thu Dec 10 03:42:24 2026 :: Recovery ledger: 592 records (0 from before the check), 12 requests, 13 players.
+Thu Dec 10 03:42:24 2026 :: Corpse keeper: Ravagger's corpse c6b1841e201ffd1 made again in room 28108 with 0 objects.
+Thu Dec 10 03:42:24 2026 :: Corpse keeper: 1 corpse made again, 0 set aside.
+Thu Dec 10 03:42:24 2026 :: ROM is ready to rock on port 9000.
+Thu Dec 10 03:42:24 2026 :: TLS backend listener on 127.0.0.1:9002 (1 allowed peer).
+Thu Dec 10 03:42:24 2026 :: Treasure goblin: appeared.
+Thu Dec 10 03:42:24 2026 :: Automated backup started.
+Thu Dec 10 03:42:24 2026 :: Daily backup started.
+Thu Dec 10 03:42:25 2026 :: Automated backup complete.
+Thu Dec 10 03:42:27 2026 :: Daily backup complete.
