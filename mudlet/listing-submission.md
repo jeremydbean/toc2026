@@ -71,6 +71,14 @@ Mudlet's reviewers tested the package and asked for two things:
   Catacombs, Thalos, Old Thalos, Battleground, University of Magic, Citadel of
   War), reaching 96.24% straight (96.65% excl. self-loops) and cutting long
   chasms to 28 world-wide.
+- **1.5.32–1.5.33 (2026-12-10):** Layout 7 places Hyrule Overworld's upward
+  Simmering Herb Cellar on floor `+1` (all 200 rooms 0 bends). Package 1.5.33
+  fixes `teardownUI` cleanup of tabs/exit buttons, unread `Tells •` clearing
+  and cross-tab detection, bottom location/exitBar overlap, full `refresh()`
+  of all sidebar panes, timer cleanup in `teardown()`, Windows path matching
+  for atlas downloads, immediate `showFloor()` refresh after `onMapReplaced()`,
+  overworld `walk corpse` forwarding to `walkto corpse`, and initial
+  `Char.Online` GMCP delivery.
 
 ## Status: 2026-11-07
 

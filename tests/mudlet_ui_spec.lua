@@ -725,5 +725,120 @@ do
   tocMudlet.saveSettings = realSave
 end
 
+-- ------------------------------------------------ 1.5.33 UI & lifecycle fixes
+do
+  -- 1. Unread Tells badge: lights up from non-chat tabs (even after viewing Tells)
+  --    and clears the &bull; dot when switching back to Tells.
+  local chatPane, herePane = console(), console()
+  local chatTab, tellsTab, hereTab = console(), console(), console()
+  tocMudlet.ui.chat = chatPane
+  tocMudlet.ui.here = herePane
+  tocMudlet.ui.tabs = { chat = chatTab, tells = tellsTab, here = hereTab }
+  tocMudlet.chatLog = {}
+  tocMudlet.showPane("tells")
+  tocMudlet.showPane("here") -- chatFilter is still "tells", activePane is "here"
+  gmcp.Comm = { Channel = { channel = "tell", speaker = "Bob", text = "hey", time = 0 } }
+  tocMudlet.onChannel()
+  check("tell while on Here tab lights up Tells dot",
+    tocMudlet.unreadTells == true and (tellsTab.lines[#tellsTab.lines] or ""):find("bull") ~= nil,
+    tellsTab.lines[#tellsTab.lines])
+  tocMudlet.showPane("tells")
+  check("opening Tells clears unread flag and removes dot",
+    tocMudlet.unreadTells == false and (tellsTab.lines[#tellsTab.lines] or ""):find("bull") == nil
+    and (tellsTab.lines[#tellsTab.lines] or ""):find("Tells") ~= nil,
+    tellsTab.lines[#tellsTab.lines])
+
+  -- 2. onQuest clears its click callback when the quest ends.
+  local qPane = console()
+  local resetCalls = 0
+  qPane.resetClickCallback = function() resetCalls = resetCalls + 1 end
+  tocMudlet.ui.quest = qPane
+  gmcp.Char.Quest = { active = true, kind = "normal", countdown = 5, target = "a fido",
+                      kill = true, room = "Square", area = "Dresden" }
+  tocMudlet.onQuest()
+  check("active quest sets click callback", type(qPane.click) == "function")
+  gmcp.Char.Quest = { active = false, wait = 0 }
+  tocMudlet.onQuest()
+  check("ended quest resets click callback", resetCalls == 1, resetCalls)
+
+  -- 3. teardownUI hides and deletes tabBar, exitBar, nested tabs, and exitButtons.
+  local deleted = {}
+  local function tracked(name)
+    return {
+      hide = function() deleted[name .. ":hide"] = true end,
+      delete = function() deleted[name .. ":del"] = true end,
+    }
+  end
+  tocMudlet.ui = {
+    location = tracked("location"),
+    tabBar = tracked("tabBar"),
+    exitBar = tracked("exitBar"),
+    tabs = { chat = tracked("tab.chat"), tells = tracked("tab.tells") },
+  }
+  tocMudlet.exitButtons = { tracked("exit1"), tracked("exit2") }
+  tocMudlet.teardownUI()
+  check("teardownUI destroys tabBar, exitBar, nested tabs, and exitButtons",
+    deleted["tabBar:del"] and deleted["exitBar:del"]
+    and deleted["tab.chat:del"] and deleted["tab.tells:del"]
+    and deleted["exit1:del"] and deleted["exit2:del"]
+    and #tocMudlet.exitButtons == 0)
+
+  -- 4. refresh() redraws Quest, Target, Online, Items, and Chars too.
+  tocMudlet.ui.quest = console()
+  tocMudlet.ui.target = console()
+  tocMudlet.ui.online = console()
+  tocMudlet.ui.items = console()
+  tocMudlet.ui.here = console()
+  tocMudlet.ui.location = console()
+  gmcp.Char.Quest = { active = false, wait = 3 }
+  gmcp.Char.Target = { fighting = false }
+  gmcp.Char.Online = { players = { "Zalpha" } }
+  gmcp.Char.Items = { equipment = {}, inventory = { { name = "a lantern" } } }
+  gmcp.Room.Chars = { chars = { { name = "A guard", npc = true } } }
+  gmcp.Room.Info = { num = 2401, name = "Oak Tree Square", area = "Drakk   City of Dresden",
+                     environment = "city", exits = {} }
+  tocMudlet.refresh()
+  check("refresh redraws quest, online, items, and here panes",
+    text(tocMudlet.ui.quest):find("3 min") ~= nil
+    and text(tocMudlet.ui.online):find("Zalpha") ~= nil
+    and text(tocMudlet.ui.items):find("lantern") ~= nil
+    and text(tocMudlet.ui.here):find("guard") ~= nil)
+  check("location bar strips double-space author credit",
+    text(tocMudlet.ui.location):find("City of Dresden") ~= nil
+    and text(tocMudlet.ui.location):find("Drakk") == nil,
+    text(tocMudlet.ui.location))
+
+  -- 5. walk corpse outside a dungeon forwards to WALKTO CORPSE.
+  reset()
+  tocMudlet.corpse = nil
+  tocMudlet.walkCommand("corpse")
+  check("walk corpse outside dungeon sends walkto corpse",
+    sent[1] == "walkto corpse", sent[1])
+
+  -- 6. Windows backslash path in sysDownloadDone still matches atlasPending.
+  local loadedPath = nil
+  local realLoadMap = loadMap
+  loadMap = function(p) loadedPath = p; return true end
+  tocMudlet.atlasPending = "C:/Users/player/toc-world-map.xml"
+  tocMudlet.onDownloadDone("C:\\Users\\player\\toc-world-map.xml")
+  check("Windows backslash atlas path matches pending download",
+    loadedPath == "C:\\Users\\player\\toc-world-map.xml" and tocMudlet.atlasPending == nil,
+    loadedPath)
+  loadMap = realLoadMap
+
+  -- 7. teardown() kills active lag, cooldown, walk, and atlasLayout timers.
+  timers = {}
+  tocMudlet.lag.timer = tempTimer(1, function() end)
+  tocMudlet.cooldownTimer = tempTimer(1, function() end)
+  tocMudlet.walk.timer = tempTimer(1, function() end)
+  tocMudlet.walk.active = true
+  tocMudlet.atlasLayoutTimer = tempTimer(5, function() end)
+  tocMudlet.teardown()
+  check("teardown kills all active timers",
+    tocMudlet.lag.timer == nil and tocMudlet.cooldownTimer == nil
+    and tocMudlet.walk.timer == nil and tocMudlet.walk.active == false
+    and tocMudlet.atlasLayoutTimer == nil)
+end
+
 print(failures == 0 and "ALL PASS" or (failures .. " FAILED"))
 os.exit(failures == 0 and 0 or 1)

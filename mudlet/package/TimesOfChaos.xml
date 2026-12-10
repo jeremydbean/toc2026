@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.32"
+tocMudlet.version = "1.5.33"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -75,6 +75,7 @@ tocMudlet.enabled = true
 tocMudlet.routes = nil
 tocMudlet.chatLog = {}
 tocMudlet.chatFilter = "chat"
+tocMudlet.activePane = "chat"
 tocMudlet.exitButtons = {}
 tocMudlet.affects = {}
 -- The fog on the map (Map.Known): see tocMudlet.applyFog below.
@@ -133,6 +134,12 @@ local styleGauge
 local function html(text)
   text = tostring(text or "")
   return (text:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"))
+end
+
+-- Strip leading author credits separated by two+ spaces ("Drakk   City of Dresden" -> "City of Dresden").
+local function cleanAreaName(name)
+  name = tostring(name or "Unknown Area")
+  return name:match("^%S+%s%s+(.+)$") or name
 end
 
 -- Race and class arrive from GMCP as the game stores them: "half-elf",
@@ -730,11 +737,16 @@ function tocMudlet.walkCommand(argument)
     return
   end
 
-  -- Your corpse in a dungeon (1.5.25), marked red on the floor's map.
+  -- Your corpse in a dungeon (1.5.25), marked red on the floor's map;
+  -- outside a dungeon, forward to the server's WALKTO CORPSE (1.5.33).
   if argument == "corpse" then
     local c = tocMudlet.corpse
     if not c then
-      cecho("\n<gold>[walk]<reset> No corpse of yours in a dungeon that the map knows of.\n")
+      if send then
+        send("walkto corpse")
+      else
+        cecho("\n<gold>[walk]<reset> No corpse of yours in a dungeon that the map knows of.\n")
+      end
     elseif not roomExistsSafe(c.room) then
       cecho("\n<gold>[walk]<reset> Your corpse's floor is not on the map: " ..
         "<white>dungeon return<reset> first.\n")
@@ -851,7 +863,7 @@ function tocMudlet.onRoomInfo()
     tocMudlet.ui.location:echo(string.format(
       [[<span style="color:%s"><b>%s</b></span>  <span style="color:%s">%s · #%d</span>]],
       P.text, html(info.name or "Unknown room"), P.muted,
-      html(info.area or "Unknown Area"), roomId))
+      html(cleanAreaName(info.area or "Unknown Area")), roomId))
   end
 end
 
@@ -997,7 +1009,7 @@ function tocMudlet.onChannel()
 
   -- A tell arriving while you are not looking at the Tells tab lights
   -- it up, so a private message is not missed behind another pane.
-  if (line.channel or "") == "tell" and tocMudlet.chatFilter ~= "tells" then
+  if (line.channel or "") == "tell" and tocMudlet.activePane ~= "tells" then
     tocMudlet.unreadTells = true
     local tab = tocMudlet.ui.tabs and tocMudlet.ui.tabs.tells
     if tab then
@@ -1010,16 +1022,26 @@ function tocMudlet.onChannel()
   end
 end
 
--- The bottom pane is four tabs over three consoles: Chat and Tells
+-- The bottom pane is six tabs over five consoles: Chat and Tells
 -- are the same console with different filters, because they are the
 -- same stream read two ways.
 function tocMudlet.showPane(which)
+  tocMudlet.activePane = which
   local panes = { chat = tocMudlet.ui.chat, here = tocMudlet.ui.here,
                   items = tocMudlet.ui.items, buffs = tocMudlet.ui.buffs,
                   group = tocMudlet.ui.group }
 
-  -- Opening a tab is reading it, so it stops calling for attention.
-  if which == "tells" then tocMudlet.unreadTells = false end
+  -- Opening the Tells tab clears both the unread flag and the unread dot.
+  if which == "tells" then
+    tocMudlet.unreadTells = false
+    local tab = tocMudlet.ui.tabs and tocMudlet.ui.tabs.tells
+    if tab then
+      pcall(function()
+        tab:echo(string.format(
+          [[<center><span style="color:%s">Tells</span></center>]], P.text))
+      end)
+    end
+  end
 
   if which == "tells" or which == "chat" then
     tocMudlet.chatFilter = which
@@ -1236,6 +1258,9 @@ function tocMudlet.onQuest()
       or "Quest: ready"
     tocMudlet.ui.quest:echo(string.format(
       [[<span style="color:%s">%s</span>]], P.muted, html(text)))
+    if tocMudlet.ui.quest.resetClickCallback then
+      pcall(function() tocMudlet.ui.quest:resetClickCallback() end)
+    end
     return
   end
 
@@ -1883,6 +1908,7 @@ function tocMudlet.buildUI()
   local tabBar = Geyser.HBox:new({
     name = "tocMudlet.tabBar", x = -350, y = -76, width = 340, height = 24,
   })
+  tocMudlet.ui.tabBar = tabBar
   for _, tab in ipairs({ { "chat", "Chat" }, { "tells", "Tells" },
                          { "here", "Here" }, { "items", "Items" },
                          { "buffs", "Buffs" }, { "group", "Group" } }) do
@@ -1907,11 +1933,31 @@ function tocMudlet.buildUI()
   tocMudlet.ui.toast:hide()
   end)
 
+  guard("location bar", function()
+  -- Full-width background strip for the bottom bar, with room text kept
+  -- left of exitBar so long room titles never collide with the buttons.
+  tocMudlet.ui.locationBg = Geyser.Label:new({
+    name = "tocMudlet.locationBg", x = 0, y = -34,
+    width = "100%-360px", height = 34,
+  })
+  tocMudlet.ui.locationBg:setStyleSheet(string.format(
+    "background:%s;border-top:1px solid %s;", P.panel, P.border))
+  tocMudlet.ui.location = Geyser.Label:new({
+    name = "tocMudlet.location", x = 0, y = -34,
+    width = "100%-664px", height = 34,
+  })
+  tocMudlet.ui.location:setStyleSheet(string.format([[
+    background:%s;color:%s;border-top:1px solid %s;padding:6px 12px;
+    qproperty-alignment:'AlignVCenter';]], P.panel, P.text, P.border))
+  tocMudlet.ui.location:echo("Waiting for room information...")
+  end)
+
   guard("exit buttons", function()
-  -- Clickable exits, sitting left of the sidebar on the bottom bar.
+  -- Clickable exits, sitting right of location and left of the sidebar.
   local exitBar = Geyser.HBox:new({
     name = "tocMudlet.exitBar", x = -660, y = -34, width = 296, height = 34,
   })
+  tocMudlet.ui.exitBar = exitBar
   for slot = 1, 10 do
     local button = Geyser.Label:new(
       { name = "tocMudlet.exit" .. slot }, exitBar)
@@ -1946,24 +1992,25 @@ function tocMudlet.buildUI()
   tocMudlet.ui.mapHint:echo("GMCP mapper · <b>tocgui off</b> hides this interface")
   end)
 
-  guard("location bar", function()
-  tocMudlet.ui.location = Geyser.Label:new({
-    name = "tocMudlet.location", x = 0, y = -34,
-    width = "100%-360px", height = 34,
-  })
-  tocMudlet.ui.location:setStyleSheet(string.format([[
-    background:%s;color:%s;border-top:1px solid %s;padding:6px 12px;
-    qproperty-alignment:'AlignVCenter';]], P.panel, P.text, P.border))
-  tocMudlet.ui.location:echo("Waiting for room information...")
-  end)
-
   return #tocMudlet.uiErrors == 0
 end
 
+local function destroyWidget(widget)
+  if type(widget) ~= "table" then return end
+  if widget.hide then pcall(function() widget:hide() end) end
+  if widget.delete then pcall(function() widget:delete() end) end
+end
+
 function tocMudlet.teardownUI()
-  for _, widget in pairs(tocMudlet.ui or {}) do
-    if type(widget) == "table" and widget.hide then pcall(function() widget:hide() end) end
-    if type(widget) == "table" and widget.delete then pcall(function() widget:delete() end) end
+  for _, tab in pairs((tocMudlet.ui and tocMudlet.ui.tabs) or {}) do
+    destroyWidget(tab)
+  end
+  for _, button in pairs(tocMudlet.exitButtons or {}) do
+    destroyWidget(button)
+  end
+  tocMudlet.exitButtons = {}
+  for key, widget in pairs(tocMudlet.ui or {}) do
+    if key ~= "tabs" then destroyWidget(widget) end
   end
   tocMudlet.ui = {}
   if setBorderSizes then pcall(setBorderSizes, 0, 0, 0, 0) end
@@ -2011,8 +2058,14 @@ function tocMudlet.refresh()
   if gmcp and gmcp.Char and gmcp.Char.Vitals then tocMudlet.onVitals() end
   if gmcp and gmcp.Char and gmcp.Char.Status then tocMudlet.onStatus() end
   if gmcp and gmcp.Char and gmcp.Char.Affects then tocMudlet.onAffects() end
+  if gmcp and gmcp.Char and gmcp.Char.Quest then tocMudlet.onQuest() end
+  if gmcp and gmcp.Char and gmcp.Char.Target then tocMudlet.onTarget() end
+  if gmcp and gmcp.Char and gmcp.Char.Online then tocMudlet.onOnline() end
+  if gmcp and gmcp.Char and gmcp.Char.Items then tocMudlet.onItems() end
   if gmcp and gmcp.Char and gmcp.Char.Group then tocMudlet.onGroup() end
   if gmcp and gmcp.Char and gmcp.Char.Lag then tocMudlet.onLag() end
+  if gmcp and gmcp.Room and gmcp.Room.Chars then tocMudlet.onChars() end
+  if gmcp and gmcp.Dungeon and gmcp.Dungeon.Status then tocMudlet.onDungeonStatus() end
   if gmcp and gmcp.Room and gmcp.Room.Info then tocMudlet.onRoomInfo() end
   tocMudlet.nudgeMap()
 end
@@ -2044,10 +2097,21 @@ function tocMudlet.loadAtlas()
   downloadFile(tocMudlet.atlasPath(), url)
 end
 
+local function normPath(path)
+  if type(path) ~= "string" then return "" end
+  return (path:gsub("\\", "/"))
+end
+
+local function isPendingAtlasFile(file)
+  if not tocMudlet.atlasPending or type(file) ~= "string" then return false end
+  local a, b = normPath(file), normPath(tocMudlet.atlasPending)
+  return a == b or a:match("/toc%-world%-map%.xml$") ~= nil
+end
+
 function tocMudlet.onDownloadDone(file)
   -- The routes file rides the same download machinery as the atlas,
   -- so it has to be recognised before the atlas check bails out.
-  if file:match("toc%-directions%.json$") then
+  if type(file) == "string" and file:match("toc%-directions%.json$") then
     local handle = io.open(file, "r")
     if handle then
       local body = handle:read("*a")
@@ -2057,7 +2121,7 @@ function tocMudlet.onDownloadDone(file)
     return
   end
 
-  if file ~= tocMudlet.atlasPending then return end
+  if not isPendingAtlasFile(file) then return end
   tocMudlet.atlasPending = nil
   local ok, loaded = pcall(loadMap, file)
   if ok and loaded then
@@ -2083,7 +2147,7 @@ function tocMudlet.onDownloadError(file)
     end
     return
   end
-  if file ~= tocMudlet.atlasPending then return end
+  if not isPendingAtlasFile(file) then return end
   tocMudlet.atlasPending = nil
   cecho("\n<red>Could not download the world map.<reset> " ..
     "Check the connection and try <white>tocgui atlas<reset> again.\n")
@@ -3053,12 +3117,19 @@ function tocMudlet.onMapReplaced()
   pcall(setupEnvironmentColours)
   pcall(configureMapper)
   tocMudlet.fog = {}
+  tocMudlet.viewRoom = nil
   tocMudlet.applyFog()
   tocMudlet.saveFogSoon()
   -- This profile now holds the atlas as this package's generator lays it
   -- out; noteAtlasLayout() says nothing more about it.
   if setMapUserData then
     pcall(setMapUserData, "tocAtlasLayout", tocMudlet.ATLAS_LAYOUT)
+  end
+  if tocMudlet.lastRoom then
+    if centerview and roomExistsSafe(tocMudlet.lastRoom) then
+      pcall(centerview, tocMudlet.lastRoom)
+    end
+    pcall(tocMudlet.showFloor, tocMudlet.lastRoom)
   end
 end
 
@@ -3070,7 +3141,7 @@ end
 tocMudlet.ATLAS_LAYOUT = "7"
 
 function tocMudlet.noteAtlasLayout()
-  if tocMudlet.atlasLayoutNoted or not getMapUserData then return end
+  if tocMudlet.atlasLayoutNoted or tocMudlet.atlasPending or not getMapUserData then return end
   tocMudlet.atlasLayoutNoted = true
   local ok, layout = pcall(getMapUserData, "tocAtlasLayout")
   if ok and layout == tocMudlet.ATLAS_LAYOUT then return end
@@ -3488,9 +3559,7 @@ function tocMudlet.showFloor(roomId)
   local shownRoom = viewing and tocMudlet.viewRoom or roomId
   local place = mapPlace(shownRoom)
   local shown = tocMudlet.readLevels()
-  local areaLabel = place.area or "not on the map yet"
-  -- Strip leading author credits separated by two+ spaces ("Drakk   City of Dresden" -> "City of Dresden").
-  areaLabel = areaLabel:match("^%S+%s%s+(.+)$") or areaLabel
+  local areaLabel = cleanAreaName(place.area or "not on the map yet")
   if viewing then
     label:echo(string.format(
       [[<span style="color:%s">%s</span><span style="color:%s"> &middot; %s (viewing)</span>]],
@@ -3675,6 +3744,25 @@ end
 
 function tocMudlet.teardown()
   tocMudlet.flushFog()
+  if killTimer then
+    if tocMudlet.lag and tocMudlet.lag.timer then
+      pcall(killTimer, tocMudlet.lag.timer)
+      tocMudlet.lag.timer = nil
+    end
+    if tocMudlet.cooldownTimer then
+      pcall(killTimer, tocMudlet.cooldownTimer)
+      tocMudlet.cooldownTimer = nil
+    end
+    if tocMudlet.walk and tocMudlet.walk.timer then
+      pcall(killTimer, tocMudlet.walk.timer)
+      tocMudlet.walk.timer = nil
+      tocMudlet.walk.active = false
+    end
+    if tocMudlet.atlasLayoutTimer then
+      pcall(killTimer, tocMudlet.atlasLayoutTimer)
+      tocMudlet.atlasLayoutTimer = nil
+    end
+  end
   for _, handler in ipairs(tocMudlet.handlers or {}) do
     if killAnonymousEventHandler then pcall(killAnonymousEventHandler, handler) end
   end

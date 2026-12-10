@@ -15,7 +15,7 @@
 #include "dungeon_map.h"
 #include "dungeon.h"
 
-#define TOC_MUDLET_PACKAGE_VERSION "1.5.32"
+#define TOC_MUDLET_PACKAGE_VERSION "1.5.33"
 #define TOC_MUDLET_PACKAGE_URL \
     "https://raw.githubusercontent.com/jeremydbean/toc2026/main/mudlet/TimesOfChaos.mpackage"
 #define TOC_MUDLET_MAP_URL \
@@ -587,8 +587,12 @@ void gmcp_on_enabled( DESCRIPTOR_DATA *d )
         gmcp_send_affects( d );
         gmcp_send_quest( d );
         gmcp_send_target( d );
+        gmcp_send_online( d );
         gmcp_send_chars( d );
         gmcp_send_items( d );
+        gmcp_send_lag( d );
+        gmcp_send_group( d );
+        dungeon_gmcp_status( d );
     }
 }
 
@@ -670,6 +674,7 @@ void gmcp_handle_message( DESCRIPTOR_DATA *d, const char *message )
             gmcp_send_affects( d );
             gmcp_send_quest( d );
             gmcp_send_target( d );
+            gmcp_send_online( d );
             gmcp_send_chars( d );
             gmcp_send_items( d );
             gmcp_send_lag( d );

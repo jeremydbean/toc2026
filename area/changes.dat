@@ -5,6 +5,17 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210mudlet1533 2026-12-10
+Mudlet package 1.5.33 fixes several interface and mapper issues: TOCGUI
+OFF and TOCGUI READER ON now cleanly hide the bottom tab bar and exit
+buttons, the unread Tells dot lights up from any non-Tells tab and clears
+when opened, long room names no longer overlap the clickable exit buttons,
+TOCGUI ON and package upgrades refresh all sidebar panels (including
+Quest, Target, Online, Items, Here, and Dungeon Status), Windows atlas
+downloads match backslash paths cleanly, the floor strip refreshes
+immediately after map updates, WALK CORPSE now forwards to WALKTO CORPSE
+outside dungeons, and GMCP sends Char.Online immediately on enable.
+
 @ 20261210mudletmap7 2026-12-10
 Mudlet package 1.5.32 (atlas layout 7) places Hyrule Overworld's
 upward-linked Simmering Herb Cellar (30694) on floor +1 instead of -1,
