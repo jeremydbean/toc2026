@@ -40691,3 +40691,14 @@
 1796862336	cmd	Ravagger	15	8	limbo.are	standing	100	9	-	say	Is there a way to get to my corpse if I don't know the way back?	You say 'Is there a way to get to my corpse if I don't know the way back?' // The Oracle gazes at you, then closes her eyes, considering your question.	-	-
 1796862337	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
 1796862340	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796862343	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	look	map	A tattered map of floor 1 of 4 of Blackrook Hold: //               [S] //       [H] [ ] [ ] [V] [ ] [ ]	-	+
+1796862343	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796862347	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796862350	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796862353	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796862355	cmd	Luciano	20	40020	dungeon.are	fighting	98	0	fight	peace		All is peaceful.	-	-
+1796862356	cmd	Luciano	20	40020	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 19 (9/17 cleared), 83 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 5), 2110 experience, 0 quest points.	-	+
+1796862356	sightings	Luciano	20	40020	dungeon.are	mob	39801:1/0/0 39800:1/0/0 39810:10/9/1 39811:1/1/0
+1796862356	sightings	Luciano	20	40020	dungeon.are	item	39800:1/0
+1796862356	session	Luciano	20	40020	dungeon.are	quit	2246s	+1 levels	+2110 exp	+320 copper	9 kills	0 deaths	0 quests	126 commands	0 refused	coin: loot 3s 20c	spent on: none	exp: dungeon +2110
+1796862360	cmd	Ravagger	15	8	limbo.are	standing	100	0	-	where	corpse	Your corpse lies in Inside a Building.	-	-
