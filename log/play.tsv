@@ -41660,3 +41660,6 @@
 1796865105	refused	Ravagger	21	7599	astral.are	standing	77	0	-	(unknown)		Huh? Did you mean HELP?	refusal:unknown-command	-
 1796865110	cmd	Ravagger	21	7599	astral.are	standing	77	0	-	help	salir	SALIR "PSIONIST TRAINER" // Salir the Monk lives in a temple past the maze of the Astral Plane // (WALKTO SALIR).  He practises every psionic power, but only with those	-	+
 1796865125	laid	-	0	0	-	1146	herb	34	an amaranth plant	15115	campus.are	scatter
+1796865136	cmd	Ravagger	21	7599	astral.are	standing	77	0	-	practice		ego whip             1%  psionic armor        1%  pyrotechnics         1%   // You have 5 practice sessions left.	-	-
+1796865149	cmd	Ravagger	21	7599	astral.are	standing	77	0	-	help	ego whip	'EGO WHIP' EGOWHIP // Syntax: ego whip [victim] //         ego [victim]	-	+
+1796865182	cmd	Ravagger	21	7599	astral.are	standing	77	0	-	help	psionic armor	'PSIONIC ARMOR' PSIONIC // Syntax: psionic armor [character] //         psionic [character]	-	+
