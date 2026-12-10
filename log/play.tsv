@@ -41898,3 +41898,8 @@
 1796866314	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	sacrifice	whip	There is nothing like that on the floor here.  (SACRIFICE takes only what lies on the floor.)	-	-
 1796866316	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	inventory		You are carrying: //      a green blob //      a silvery blue wand	-	+
 1796866323	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	compare	piw	A) a commoner's piwafwi (level 17) // B) the cloak of the psionic (level 20), worn // Slot: about body.  Your damage comes from weapons.	-	+
+1796866349	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	wear	piw	You stop using the cloak of the psionic. // You wear a commoner's piwafwi about your body.	-	-
+1796866355	refused	Ravagger	22	7596	astral.are	standing	100	1	-	(unknown)		Huh? Did you mean COMPARE?	refusal:unknown-command	-
+1796866361	cmd	Ravagger	22	7596	astral.are	standing	100	0	-	compare	cl	A) the cloak of the psionic (level 20) // B) a commoner's piwafwi (level 17), worn // Slot: about body.  Your damage comes from weapons.	-	+
+1796866375	laid	-	0	0	-	1218	herb	44	a sprig of aconite	2345	mahntor.are	scatter
+1796866375	laid	-	0	0	-	1219	component	64	a manticore's spine	3571	midennir.are	scatter
