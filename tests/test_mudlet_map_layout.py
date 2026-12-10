@@ -295,6 +295,36 @@ class AtlasLayoutTests(unittest.TestCase):
         self.assertLessEqual(len(planar_bends(area_id("Dwarven Catacombs"))), 1)
         self.assertLessEqual(len(planar_bends(area_id("Dresden: University of Magic"))), 3)
 
+        # Layout 8: Hatchet Mud School and City of Dresden have no disconnected
+        # floating train platforms or holding rooms tucked below the main map.
+        self.assertIn("Mud School: Newbie Train Stops", names.values())
+        self.assertIn("Dresden: Holding Rooms", names.values())
+        for label, seed in (("Hatchet Mud School", 3700), ("City of Dresden", 2401)):
+            aid = area_id(label)
+            members = {v for v, (where, _at, _ex) in rooms.items() if where == aid}
+            adj = collections.defaultdict(set)
+            for v in members:
+                for _d, t in rooms[v][2]:
+                    if t in members:
+                        adj[v].add(t)
+                        adj[t].add(v)
+            seen = {seed}
+            stack = [seed]
+            while stack:
+                u = stack.pop()
+                for w in adj[u]:
+                    if w not in seen:
+                        seen.add(w)
+                        stack.append(w)
+            self.assertEqual(seen, members, f"{label} still has disconnected islands: {sorted(members - seen)}")
+
+        # Tiny disconnected builder/storage/secret satellites stay off floor 0.
+        for satellite in (799, 5577, 5700, 5732, 8999, 9188, 20189):
+            self.assertLess(
+                rooms[satellite][1][2], 0,
+                f"Disconnected satellite room {satellite} should sit below floor 0",
+            )
+
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are
         a mark in the room and no line (TMapPainter.cpp)."""

@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.33"
+tocMudlet.version = "1.5.34"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -1037,8 +1037,7 @@ function tocMudlet.showPane(which)
     local tab = tocMudlet.ui.tabs and tocMudlet.ui.tabs.tells
     if tab then
       pcall(function()
-        tab:echo(string.format(
-          [[<center><span style="color:%s">Tells</span></center>]], P.text))
+        tab:echo([[<center>Tells</center>]])
       end)
     end
   end
@@ -1905,17 +1904,21 @@ function tocMudlet.buildUI()
   end
 
   tocMudlet.ui.tabs = {}
-  local tabBar = Geyser.HBox:new({
-    name = "tocMudlet.tabBar", x = -350, y = -76, width = 340, height = 24,
-  })
-  tocMudlet.ui.tabBar = tabBar
-  for _, tab in ipairs({ { "chat", "Chat" }, { "tells", "Tells" },
-                         { "here", "Here" }, { "items", "Items" },
-                         { "buffs", "Buffs" }, { "group", "Group" } }) do
-    local label = Geyser.Label:new(
-      { name = "tocMudlet.tab." .. tab[1] }, tabBar)
-    label:echo(string.format(
-      [[<center><span style="color:%s">%s</span></center>]], P.muted, tab[2]))
+  -- Placed as direct Labels rather than a negative-coordinate Geyser.HBox:
+  -- in Mudlet 5.1+, an HBox at negative (x, y) can misposition children off-screen.
+  local tabSpecs = { { "chat", "Chat" }, { "tells", "Tells" },
+                     { "here", "Here" }, { "items", "Items" },
+                     { "buffs", "Buffs" }, { "group", "Group" } }
+  for i, tab in ipairs(tabSpecs) do
+    local label = Geyser.Label:new({
+      name = "tocMudlet.tab." .. tab[1],
+      x = -350 + (i - 1) * 57, y = -76, width = 55, height = 24,
+    })
+    label:setStyleSheet(string.format([[
+      background:%s;color:%s;border:1px solid %s;border-radius:4px;
+      font-size:8pt;qproperty-alignment:'AlignCenter';]],
+      P.background, P.muted, P.border))
+    label:echo(string.format([[<center>%s</center>]], tab[2]))
     label:setClickCallback(function() tocMudlet.showPane(tab[1]) end)
     tocMudlet.ui.tabs[tab[1]] = label
   end
@@ -1953,17 +1956,16 @@ function tocMudlet.buildUI()
   end)
 
   guard("exit buttons", function()
-  -- Clickable exits, sitting right of location and left of the sidebar.
-  local exitBar = Geyser.HBox:new({
-    name = "tocMudlet.exitBar", x = -660, y = -34, width = 296, height = 34,
-  })
-  tocMudlet.ui.exitBar = exitBar
+  -- Clickable exits, placed as direct Labels right of location and on top
+  -- of locationBg (avoiding negative-coordinate Geyser.HBox in Mudlet 5.1+).
   for slot = 1, 10 do
-    local button = Geyser.Label:new(
-      { name = "tocMudlet.exit" .. slot }, exitBar)
+    local button = Geyser.Label:new({
+      name = "tocMudlet.exit" .. slot,
+      x = -660 + (slot - 1) * 30, y = -30, width = 28, height = 26,
+    })
     button:setStyleSheet(string.format([[
       background:%s;color:%s;border:1px solid %s;border-radius:4px;
-      margin:4px 2px;qproperty-alignment:'AlignCenter';]],
+      font-size:8pt;qproperty-alignment:'AlignCenter';]],
       P.background, P.text, P.border))
     button:hide()
     tocMudlet.exitButtons[slot] = button
@@ -3138,7 +3140,7 @@ end
 -- compounds into clean sub-areas in 1.5.28 (layout 4). In 1.5.29 (owner,
 -- Dec 9, 2026), an outdated profile automatically backs up its current map
 -- and loads the new atlas unless the player opted out with `tocgui atlas manual`.
-tocMudlet.ATLAS_LAYOUT = "7"
+tocMudlet.ATLAS_LAYOUT = "8"
 
 function tocMudlet.noteAtlasLayout()
   if tocMudlet.atlasLayoutNoted or tocMudlet.atlasPending or not getMapUserData then return end

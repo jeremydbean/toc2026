@@ -79,6 +79,11 @@ Mudlet's reviewers tested the package and asked for two things:
   for atlas downloads, immediate `showFloor()` refresh after `onMapReplaced()`,
   overworld `walk corpse` forwarding to `walkto corpse`, and initial
   `Char.Online` GMCP delivery.
+- **1.5.34 (2026-12-10):** Fixes missing bottom sidebar tabs and clickable exit
+  buttons in Mudlet 5.1.2 by replacing negative-coordinate `Geyser.HBox`
+  containers with direct positioned `Geyser.Label` widgets, and ships layout 8
+  moving disconnected Newbie Train stops out of `Hatchet Mud School` and 2
+  holding rooms out of `City of Dresden` so both starter maps are 100% connected.
 
 ## Status: 2026-11-07
 

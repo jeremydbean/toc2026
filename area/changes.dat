@@ -5,6 +5,16 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210mudlet1534 2026-12-10
+Mudlet package 1.5.34 (atlas layout 8) fixes the bottom sidebar tab bar
+(Chat/Tells/Here/Items/Buffs/Group) and bottom clickable exit buttons
+disappearing in Mudlet 5.1.2 (replacing negative-coordinate Geyser.HBox
+containers with direct positioned labels), moves the disconnected Newbie
+Train stops out of Hatchet Mud School (and 2 holding rooms out of City of
+Dresden) so both starter areas are 100%-connected maps, and tucks tiny
+disconnected pet-storage, builder, and hidden-door satellites off floor 0
+across the rest of the realm so every main floor stays clean.
+
 @ 20261210mudlet1533 2026-12-10
 Mudlet package 1.5.33 fixes several interface and mapper issues: TOCGUI
 OFF and TOCGUI READER ON now cleanly hide the bottom tab bar and exit

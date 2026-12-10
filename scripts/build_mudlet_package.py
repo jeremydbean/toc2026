@@ -266,10 +266,24 @@ def load_world_rooms():
         )),
     )
 
+    # Layout 8 (2026-12-10): move disconnected 1-room train platforms / holding
+    # closets out of Hatchet Mud School (3242, 3774..3793) and City of Dresden
+    # (2536, 4911) so both starter areas are single, 100%-connected maps with
+    # zero unreachable floating islands below the Arena or city walls.
+    layout8_splits_by_sentinel = (
+        (3700, (
+            ("Mud School: Newbie Train Stops", lambda v: v == 3242 or 3774 <= v <= 3782 or 3791 <= v <= 3793),
+        )),
+        (2401, (
+            ("Dresden: Holding Rooms", lambda v: v in (2536, 4911)),
+        )),
+    )
+
     areas = []
     extra_areas = []
     layout5_extra_areas = []
     layout6_extra_areas = []
+    layout8_extra_areas = []
     for index, name in enumerate(ordered, start=1):
         members = by_file[name]
         sample = rooms[min(members)]
@@ -320,10 +334,19 @@ def load_world_rooms():
                         if sub:
                             remaining.difference_update(sub)
                             layout6_extra_areas.append((sub_title, sub))
+        for sentinel, l8_splits in layout8_splits_by_sentinel:
+            if sentinel in members:
+                for sub_title, pred in l8_splits:
+                    sub = sorted(v for v in remaining if pred(v))
+                    if sub:
+                        remaining.difference_update(sub)
+                        layout8_extra_areas.append((sub_title, sub))
         areas.append((index, title, sorted(remaining)))
 
     next_id = len(areas) + 1
-    for sub_title, sub_members in extra_areas + layout5_extra_areas + layout6_extra_areas:
+    for sub_title, sub_members in (
+        extra_areas + layout5_extra_areas + layout6_extra_areas + layout8_extra_areas
+    ):
         areas.append((next_id, sub_title, sub_members))
         next_id += 1
 
@@ -551,24 +574,43 @@ def _pack(blocks):
     if len(normalised) == 1:
         return placed
 
-    shelf_width = max(16, min(40, main_width))
-    x_cursor = 0
-    y_cursor = -main_height - 3
-    shelf_height = 0
+    # In any area with a real main map (>= 10 rooms), tiny disconnected
+    # 1-to-4-room satellites (pet storage closets, builder work rooms, rooms
+    # behind stripped secret doors) are tucked onto their own floor below the
+    # lowest walkable floor instead of sitting on floor 0 as unclickable
+    # floating boxes beneath the main map.
+    regular = []
+    satellites = []
     for block in normalised[1:]:
-        xs = [c[0] for c in block.values()]
-        ys = [c[1] for c in block.values()]
-        width, height = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
-        gap = 1 if len(block) == 1 else 2
-        if x_cursor > 0 and x_cursor + width > shelf_width:
-            y_cursor -= shelf_height + gap
-            x_cursor = shelf_height = 0
-        # top-left of the block at (x_cursor, y_cursor); y grows north
-        dx, dy = x_cursor - min(xs), y_cursor - max(ys)
-        for vnum, (x, y, z) in block.items():
-            placed[vnum] = (x + dx, y + dy, z)
-        x_cursor += width + gap
-        shelf_height = max(shelf_height, height)
+        if len(main) >= 10 and len(block) <= 4:
+            satellites.append(block)
+        else:
+            regular.append(block)
+
+    def pack_shelf(items, start_y, z_ceil=None):
+        shelf_width = max(16, min(40, main_width))
+        x_cursor = 0
+        y_cursor = start_y
+        shelf_height = 0
+        for block in items:
+            xs = [c[0] for c in block.values()]
+            ys = [c[1] for c in block.values()]
+            width, height = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
+            gap = 1 if len(block) == 1 else 2
+            if x_cursor > 0 and x_cursor + width > shelf_width:
+                y_cursor -= shelf_height + gap
+                x_cursor = shelf_height = 0
+            dx, dy = x_cursor - min(xs), y_cursor - max(ys)
+            dz = (z_ceil - max(c[2] for c in block.values())) if z_ceil is not None else 0
+            for vnum, (x, y, z) in block.items():
+                placed[vnum] = (x + dx, y + dy, z + dz)
+            x_cursor += width + gap
+            shelf_height = max(shelf_height, height)
+
+    pack_shelf(regular, -main_height - 3)
+    if satellites:
+        min_real_z = min(c[2] for c in placed.values())
+        pack_shelf(satellites, 0, z_ceil=min_real_z - 2)
     return placed
 
 
