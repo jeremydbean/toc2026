@@ -41253,3 +41253,8 @@
 1796863730	cmd	Ravagger	17	4203	dresden.are	standing	98	0	-	walkto	hermie	Hermie is not in the world just now.  She comes when the staff place her, or after a restart (HELP BUFF).	-	-
 1796863733	cmd	Ravagger	17	4203	dresden.are	standing	98	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
 1796863741	cmd	Ravagger	17	4203	dresden.are	standing	98	1	-	walkto	underdark	You set off for The Underdark (Trin), about 22 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1796863752	area	Ravagger	17	7030	sewer.are	dresden.are	sewer.are	433	walkto
+1796863757	area	Ravagger	17	25160	underdrk.are	sewer.are	underdrk.are	5	walkto
+1796863757	achieved	Ravagger	17	25160	underdrk.are	visit-underdark	15	345	walkto
+1796863761	laid	-	0	0	-	1070	herb	39	a chervil leaf	341	plains.are	scatter
+1796863761	laid	-	0	0	-	1071	herb	46	a juniper berry	311	plains.are	scatter
