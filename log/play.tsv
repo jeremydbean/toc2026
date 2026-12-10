@@ -42672,3 +42672,20 @@
 1796943196	cmd	Ravagger	22	24002	faerie.are	standing	100	0	-	east		Entrance Hall //   You are in a cramped, low ceiling tunnel. Roots dangle overhead and caress  // you. There are tiny doors to the north, south and west, which you think you 	-	+
 1796943198	cmd	Ravagger	22	24002	faerie.are	standing	100	0	-	open	s	Ok.	-	-
 1796943199	cmd	Ravagger	22	24005	faerie.are	standing	100	0	-	south		Snooze Den //   You hunker in the snooze den. A large sign is on the wall. Many little people  // lie collapsed in drunken heaps about this large room. To the north is a tiny 	-	+
+1796943201	cmd	Ravagger	22	24002	faerie.are	standing	100	0	-	north		Entrance Hall //   You are in a cramped, low ceiling tunnel. Roots dangle overhead and caress  // you. There are tiny doors to the north, south and west, which you think you 	-	+
+1796943203	cmd	Ravagger	22	24002	faerie.are	standing	100	0	-	open	w	Ok.	-	-
+1796943205	cmd	Ravagger	22	24006	faerie.are	standing	100	0	-	west		Guarded Burrow //   You are once again hunched over in a earthy burrow. There is sign of much  // passage through here, many little feet have packed the dirt hard. To the east 	-	+
+1796943207	cmd	Ravagger	22	24006	faerie.are	standing	100	0	-	open	s	It's locked.	-	-
+1796943208	cmd	Ravagger	22	24008	faerie.are	standing	100	0	-	south		Hall of the Faerie Queen //   You stand in the hall of the Faerie Queen. Rainbow colors dance across the  // room in a colorful display. Faerie folk flutter furiously fanning forge fires. 	-	+
+1796943216	cmd	Ravagger	22	24008	faerie.are	standing	100	0	-	consider	qu	The Faerie Queen is well below your level. // The Faerie Queen has about as many hit points as you. // The Faerie Queen could barely scratch you; you would need about 4 rounds to bring her down.	-	+
+1796943223	refused	Ravagger	22	24008	faerie.are	standing	100	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1796943226	cmd	Ravagger	22	24008	faerie.are	standing	100	0	-	open	n	It's locked.	-	-
+1796943227	cmd	Ravagger	22	24006	faerie.are	standing	100	0	-	north		Guarded Burrow //   You are once again hunched over in a earthy burrow. There is sign of much  // passage through here, many little feet have packed the dirt hard. To the east 	-	+
+1796943229	cmd	Ravagger	22	24002	faerie.are	standing	100	0	-	east		Entrance Hall //   You are in a cramped, low ceiling tunnel. Roots dangle overhead and caress  // you. There are tiny doors to the north, south and west, which you think you 	-	+
+1796943231	cmd	Ravagger	22	24003	faerie.are	standing	100	0	-	north		Puck's Room //   You are hunched over in Puck's room. You know this by the sign that says  // "Pucks stuff- keep your grubby hands off". There is a bed of forest leaves, 	-	+
+1796943233	cmd	Ravagger	22	24002	faerie.are	standing	100	0	-	south		Entrance Hall //   You are in a cramped, low ceiling tunnel. Roots dangle overhead and caress  // you. There are tiny doors to the north, south and west, which you think you 	-	+
+1796943234	cmd	Ravagger	22	24001	faerie.are	standing	100	0	-	up		Forest Clearing //   You stand in a grassy clearing in the forest. Moonlight causes the shadows  to  // move in an eerie dance. There is a strange circle of mushrooms about 30'  in 	-	+
+1796943237	area	Ravagger	22	1522	gnome.are	faerie.are	gnome.are	101	north
+1796943237	cmd	Ravagger	22	1522	gnome.are	standing	100	0	-	north		The Field of Mice's Dreams //   This is a large green field of waist high grass.  You feel something // scurry over your feet.  There is a cave to the east.	-	+
+1796943239	cmd	Ravagger	22	1523	gnome.are	standing	100	0	-	east		The Dark Cave //   The cave gleams as your light reflects off of it.  As you squint your eyes // and try to look ahead, you think you see something move.	-	+
+1796943242	cmd	Ravagger	22	1524	gnome.are	standing	100	0	-	north		Darker Cave //   The cave gets even darker as your terror grows stronger.  You fear for your // life as something emerges out of the shadows.	-	+
