@@ -42494,3 +42494,7 @@
 1796942822	cmd	Ravagger	22	5652	tarin.are	fighting	6	0	fight	flee		PANIC! You couldn't escape!	-	-
 1796942822	death	Ravagger	22	5652	tarin.are	mob 5619 the undead wolf	killer_lvl=33 last=30 blast hp_before=18 from=5619 age=0s big=46 blast from=5619 age=15s max_hp=279 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=81 burst_secs=6 cause=(violence)
 1796942822	area	Ravagger	22	4216	dresden.are	tarin.are	dresden.are	132	death
+1796942828	cmd	Ravagger	22	4216	dresden.are	resting	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1796942830	cmd	Ravagger	22	4208	dresden.are	resting	0	0	-	down		You stand up. // Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a	-	+
+1796942837	cmd	Ravagger	22	4208	dresden.are	standing	0	0	-	sleep		You go to sleep.	-	-
+1796942847	laid	-	0	0	-	1058	component	69	a basilisks tongue	7025	sewer.are	scatter
