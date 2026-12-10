@@ -40851,3 +40851,30 @@
 1796862896	laid	-	0	0	-	971	component	59	a patch of lycanthrope fur	17006	ag.are	scatter
 1796862897	got	Ravagger	15	4208	dresden.are	3138	a buffalo water skin	drink container	0	48	get	the floor
 1796862897	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	get	buff	You get a buffalo water skin.	-	-
+1796862906	coin	Ravagger	15	4208	dresden.are	+6	loot	sacrifice	-	7480396
+1796862906	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	sacrifice	skin	The Gods give you 6 copper coins for your sacrifice.	-	-
+1796862907	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	inventory		You are carrying: //      a buffalo water skin // ( 5) a loaf of hearth bread	-	+
+1796862914	cmd	Ravagger	15	4208	dresden.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796862916	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796862920	got	Ravagger	15	4207	dresden.are	24305	a pawn's potion	potion	3	120	get	the floor
+1796862920	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	get	vi	You get a pawn's potion.	-	-
+1796862924	cmd	Ravagger	15	4207	dresden.are	standing	100	0	-	affect		You are affected by: // Spell: 'titanic'. // Spell: 'titanic'.	-	+
+1796862927	cmd	Ravagger	15	4202	dresden.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1796862928	cmd	Ravagger	15	4201	dresden.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1796862931	cmd	Ravagger	15	2427	dresden.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1796862932	cmd	Ravagger	15	2427	dresden.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1796862933	cmd	Ravagger	15	2404	dresden.are	standing	100	0	-	north		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1796862934	cmd	Ravagger	15	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1796862935	cmd	Ravagger	15	2402	dresden.are	standing	100	0	-	north		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1796862939	cmd	Ravagger	15	2402	dresden.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // archery            3     shove              1     despair            1     	-	+
+1796862944	cmd	Ravagger	15	2402	dresden.are	standing	100	0	-	look		Northern Oak Tree Square. //   This is the northern exit from Oak Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1796862946	cmd	Ravagger	15	2415	dresden.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1796862949	cmd	Ravagger	15	2415	dresden.are	standing	100	0	-	consider	jan	The janitor is far below your level. // The janitor has a fraction of your hit points. // The janitor could barely scratch you; you would need a single round to bring him down.	-	+
+1796862952	cmd	Ravagger	15	2415	dresden.are	standing	100	0	-	consider	cit	A citizen of Dresden is well below your level. // A citizen of Dresden has a fraction of your hit points. // A citizen of Dresden could barely scratch you; you would need a single round to bring him down.	-	+
+1796862957	coin	Ravagger	15	2415	dresden.are	+6200	loot	autoloot	corpse of a citizen of Dresden	7486596
+1796862957	coin	Ravagger	15	2415	dresden.are	+40	loot	autoloot	corpse of a citizen of Dresden	7486636
+1796862957	coin	Ravagger	15	2415	dresden.are	+300000	loot	autoloot	corpse of a citizen of Dresden	7786636
+1796862957	coin	Ravagger	15	2415	dresden.are	+20	loot	kill	corpse of a citizen of Dresden	7786656
+1796862957	cmd	Ravagger	15	2415	dresden.are	standing	100	1	-	kill	cit	Your punch DISEMBOWELS a citizen of Dresden! // Your punch maims a citizen of Dresden! // Your punch DISMEMBERS a citizen of Dresden!	-	+
+1796862964	coin	Ravagger	15	2415	dresden.are	+2	loot	kill	-	7786658
+1796862964	cmd	Ravagger	15	2415	dresden.are	standing	100	1	-	kill	ja	Your punch DISEMBOWELS the janitor! // The janitor is DEAD!! // You receive 0 experience points.	-	+
