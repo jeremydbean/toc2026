@@ -41300,3 +41300,8 @@
 1796863891	cmd	Ravagger	18	25164	underdrk.are	standing	94	0	-	consider	elf	They're not here.	-	-
 1796863898	cmd	Ravagger	18	25164	underdrk.are	standing	94	0	-	consider	dark	They're not here.	-	-
 1796863903	cmd	Ravagger	18	25164	underdrk.are	standing	94	0	-	consider	drow	A drow guard is a little above your level. // A drow guard has about a third of your hit points. // Blow for blow, you would need about 6 rounds to bring A drow guard down; he would need over a hundred rounds for you.	-	+
+1796863909	cmd	Ravagger	18	25164	underdrk.are	standing	94	0	-	kill	drow	Your punch injures A drow guard. // A drow guard parries your attack. // Your punch scratches A drow guard.	-	-
+1796863913	cmd	Ravagger	18	25164	underdrk.are	fighting	94	0	fight	kill	drow	You do the best you can!	-	-
+1796863913	skill	Ravagger	18	25164	underdrk.are	hand to hand	84	85	success	(violence)
+1796863922	cmd	Ravagger	18	25164	underdrk.are	fighting	92	0	fight	kick		Your kick misses A drow guard.	-	-
+1796863925	cmd	Ravagger	18	25164	underdrk.are	fighting	90	0	fight	trip		Your trip misses A drow guard.	-	-
