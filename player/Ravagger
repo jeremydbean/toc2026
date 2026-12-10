@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796864660
+LogO 1796864718
 Vers 4
 Prom ~
 Race human~
@@ -22,17 +22,17 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 21
-Plyd 37905
+Plyd 37963
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 SkillDamage 9 130 21
 MeleeRatio 1054 130
 Scro 22
-Room 4807
+Room 4805
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  768 1070 3084 3283 132 1024
+HMV  776 1070 3090 3283 142 1024
 NewGold 369
 NewPlat 12
 NewCopp 1485
@@ -99,7 +99,7 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 1110-1112 2104-2105 2107 2430 2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4458 5101-5107 6000 6002 6600-6608 7002 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 25104 25106 25110 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1110-1112 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4450 4452 4456-4459 4468 4600 4801 5101-5107 6000 6002-6003 6005 6102-6103 6600-6608 7000 7002 7005-7006 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9542-9543 9562 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 25104 25106 25110 28114 28120 28122 ~
-LastOut  1796864660
+LastOut  1796864718
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796748666
@@ -143,7 +143,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 45
-Trai 8
 Tutorial 0 1606156
 HeraldPamphlet 1
 Save  -1
@@ -151,7 +150,7 @@ Alig  165
 Hit   22
 Dam   21
 ACs -47 -53 -57 -25
-Attr 18 15 13 18 21 10
+Attr 18 16 18 18 21 10
 AMod 15 25 28 16 24 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
 Titl  the Monk of the Way~
@@ -159,7 +158,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 274 903 220
-Cond 0 46 30
+Cond 0 45 29
 Sk 1 'ego whip'
 Sk 1 'psionic armor'
 Sk 1 'pyrotechnics'
@@ -177,33 +176,34 @@ Sk 87 'hand to hand'
 Sk 68 'kick'
 Sk 24 'parry'
 Sk 40 'trip'
+Sk 1 'iron skin'
 Sk 1 'nerve damage'
 Sk 57 'meditation'
 Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'titanic'  64  24  50  16          0          0
-AffD 'titanic'  63  24 804  14          0          0
-AffD 'titanic'  64  24 2380  12          0          0
-AffD 'titanic'  60  24 796  13          0          0
-AffD 'empower'  62  24  50  16          0          0
-AffD 'empower'  65  24 -100  17          0          0
-AffD 'empower'  61  24  20  19          0          0
-AffD 'empower'  65  24  20  18          0          0
-AffD 'empower'  64  24  15   5          0          0
-AffD 'empower'  60  24  11   2          0          0
-AffD 'empower'  63  24  15   4          0          0
-AffD 'empower'  62  24  15   3          0          0
-AffD 'giant strength'  63  24  15   1          0          0
-AffD 'divine protection'  63  24   0   0          0       4096
-AffD 'fire shield'  61  24   0   0          0          8
-AffD 'protection evil'  61  24   0   0       8192          0
-AffD 'pass door'  61  24   0   0    1048576          0
-AffD 'fly'  61  24   0   0     524288          0
-AffD 'haste'  63  24   4   2    2097152          0
-AffD 'sanctuary'  64  24   0   0        128          0
-AffD 'empower'  67  24   0   0          0          0
+AffD 'titanic'  64  23  50  16          0          0
+AffD 'titanic'  63  23 804  14          0          0
+AffD 'titanic'  64  23 2380  12          0          0
+AffD 'titanic'  60  23 796  13          0          0
+AffD 'empower'  61  23  50  16          0          0
+AffD 'empower'  65  23 -100  17          0          0
+AffD 'empower'  61  23  20  19          0          0
+AffD 'empower'  65  23  20  18          0          0
+AffD 'empower'  64  23  15   5          0          0
+AffD 'empower'  60  23  11   2          0          0
+AffD 'empower'  63  23  15   4          0          0
+AffD 'empower'  62  23  15   3          0          0
+AffD 'giant strength'  62  23  15   1          0          0
+AffD 'divine protection'  62  23   0   0          0       4096
+AffD 'fire shield'  61  23   0   0          0          8
+AffD 'protection evil'  60  23   0   0       8192          0
+AffD 'pass door'  61  23   0   0    1048576          0
+AffD 'fly'  60  23   0   0     524288          0
+AffD 'haste'  62  23   4   2    2097152          0
+AffD 'sanctuary'  64  23   0   0        128          0
+AffD 'empower'  67  23   0   0          0          0
 End
 
 #O
@@ -401,7 +401,7 @@ Wear 0
 Cost 2
 Cond 95
 Repd 0
-Val  0 0 110 0 0
+Val  0 0 109 0 0
 End
 
 #O
