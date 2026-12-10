@@ -41407,3 +41407,16 @@
 1796864161	cmd	Ravagger	20	5105	drow1.are	standing	75	0	-	look		Throne Room //   The throne room of the 3rd house is about as decorated as the inner // courtyard except with a blood covered altar in the center of the room.	-	+
 1796864163	cmd	Ravagger	20	5104	drow1.are	standing	75	0	-	north		3rd House //   You stand inside the 3rd house of the city; it is fairly well decorated // by drow standards having a few statues, murals and such. A door leads to the	-	+
 1796864165	cmd	Ravagger	20	5103	drow1.are	standing	75	0	-	north		City street //   You walk along a highly ornate city street going east-west. A large house // stands to the south.	-	+
+1796864167	cmd	Ravagger	20	5106	drow1.are	standing	75	0	-	west		City street //   You walk along a highly ornate city street going east-west. To the north // is a large building.	-	+
+1796864170	cmd	Ravagger	20	5118	drow1.are	standing	75	0	-	north		Warrior's Academy //   This looks more like a barracks than a school. // [Exits: south]	-	+
+1796864175	cmd	Ravagger	20	5118	drow1.are	fighting	75	0	fight	kick		Your kick scratches The drow master.	-	-
+1796864178	cmd	Ravagger	20	5118	drow1.are	fighting	74	0	fight	trip		You trip The drow master and The drow master goes down! // Your trip scratches The drow master.	-	-
+1796864181	laid	-	0	0	-	1101	component	69	a basilisks tongue	7588	astral.are	scatter
+1796864183	level	Ravagger	21	5118	drow1.are	20	21	Monk 	0	45979	81	(violence)
+1796864183	got	Ravagger	21	5118	drow1.are	5105	a black longsword	weapon	18	9000000	autoloot	corpse of The drow master
+1796864183	got	Ravagger	21	5118	drow1.are	5110	a silvery blue wand	wand	21	6000000	autoloot	corpse of The drow master
+1796864183	coin	Ravagger	21	5118	drow1.are	+1000000	loot	autoloot	corpse of The drow master	14575002
+1796864183	coin	Ravagger	21	5118	drow1.are	+500	loot	autoloot	corpse of The drow master	14575502
+1796864183	coin	Ravagger	21	5118	drow1.are	+6	loot	autoloot	corpse of The drow master	14575508
+1796864183	coin	Ravagger	21	5118	drow1.are	+20000	loot	autoloot	corpse of The drow master	14595508
+1796864183	coin	Ravagger	21	5118	drow1.are	+42	loot	(violence)	corpse of The drow master	14595550
