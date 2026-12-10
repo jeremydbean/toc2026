@@ -41672,3 +41672,16 @@
 1796865240	cmd	Ravagger	21	7581	astral.are	standing	78	0	-	east		In the temple //   You stand inside a strange temple. Mist covers the floor and exits lead off // in all the cardinal directions.	-	+
 1796865242	cmd	Ravagger	21	7582	astral.are	standing	78	0	-	north		A hallway //   The floor here is coverd in mist. Exits lead west and south, and a door // is to the north.	-	+
 1796865245	cmd	Ravagger	21	7582	astral.are	standing	78	0	-	open	n	Ok.	-	-
+1796865246	cmd	Ravagger	21	7584	astral.are	standing	78	0	-	north		A meditation chamber //   This is a nondescript meditation chamber. Pillows are arranged for the // comfort of those who wish to rest here.	-	+
+1796865249	cmd	Ravagger	21	7582	astral.are	standing	78	0	-	south		A hallway //   The floor here is coverd in mist. Exits lead west and south, and a door // is to the north.	-	+
+1796865251	cmd	Ravagger	21	7581	astral.are	standing	78	0	-	south		In the temple //   You stand inside a strange temple. Mist covers the floor and exits lead off // in all the cardinal directions.	-	+
+1796865252	cmd	Ravagger	21	7582	astral.are	standing	78	0	-	north		A hallway //   The floor here is coverd in mist. Exits lead west and south, and a door // is to the north.	-	+
+1796865253	cmd	Ravagger	21	7587	astral.are	standing	78	0	-	west		A hallway //   This is a hallway leading off to the East and West.  A strange mist covers // the floor, and a door is to the north.	-	+
+1796865255	cmd	Ravagger	21	7587	astral.are	standing	78	0	-	open	n	Ok.	-	-
+1796865256	cmd	Ravagger	21	7589	astral.are	standing	78	0	-	north		A meditation chamber //   Pillows are arranged in a neat order here.  This seems like a good place // to relax and gather your thoughts.	-	+
+1796865260	cmd	Ravagger	21	7589	astral.are	standing	78	0	-	consider	ac	An acolyte of the way is about your level. // An acolyte of the way has about half your hit points. // Blow for blow, you would need about 8 rounds to bring an acolyte of the way down; he would need over a hundred rounds for you.	-	+
+1796865274	cmd	Ravagger	21	7589	astral.are	standing	78	0	-	kill	ac	An acolyte of the way dodges your attack. // An acolyte of the way parries your attack. // An acolyte of the way dodges your attack.	-	-
+1796865277	cmd	Ravagger	21	7589	astral.are	fighting	78	0	fight	kill	ac	You do the best you can!	-	-
+1796865281	laid	-	0	0	-	1150	herb	40	a clove	28055	pyramid.are	scatter
+1796865281	laid	-	0	0	-	1151	component	54	eye of newt	7212	sewer.are	scatter
+1796865284	cmd	Ravagger	21	7589	astral.are	fighting	78	0	fight	kick		Your kick injures an acolyte of the way.	-	-
