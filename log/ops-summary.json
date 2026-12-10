@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 41858,
+   "free_mb": 41850,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -12,34 +12,34 @@
   },
   "game_archives": {
    "characters": 39,
-   "count": 288,
-   "newest_min": 164,
+   "count": 289,
+   "newest_min": 0,
    "ok": true,
-   "total_mb": 708,
+   "total_mb": 711,
    "verified": true
   },
   "mirror": {
-   "commit": "20586c45e8ff",
+   "commit": "b47f46ae8c3c",
    "configured": true,
-   "last_min": 0,
+   "last_min": 1,
    "ok": true,
-   "public_commit": "20586c45e8ff",
-   "reason": "mirror holds 20586c45e8ff",
+   "public_commit": "b47f46ae8c3c",
+   "reason": "mirror holds b47f46ae8c3c",
    "status": "ok"
   },
   "public_sync": {
    "kind": "pushed",
-   "last_attempt": "ok",
+   "last_attempt": "skipped",
    "last_attempt_min": 0,
-   "last_success_min": 0,
+   "last_success_min": 1,
    "ok": true,
-   "reason": "pushed 1 files (0 characters)",
-   "remote_commit": "20586c45e8ff"
+   "reason": "a deploy is running; skipping this sync",
+   "remote_commit": "b47f46ae8c3c"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 0,
+   "last_run_min": 1,
    "ok": true,
    "said": "started"
   },
@@ -47,7 +47,7 @@
    "ok": true,
    "units": {
     "toc-auto-deploy.service": {
-     "active": "inactive",
+     "active": "activating",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -145,7 +145,7 @@
      "needs_daemon_reload": false
     },
     "toc-web.service": {
-     "active": "active",
+     "active": "inactive",
      "enabled": "enabled",
      "from_shipped_file": true,
      "load": "loaded",
@@ -154,15 +154,17 @@
    }
   },
   "web": {
-   "ok": true
+   "ok": false
   }
  },
- "generated": 1796906880,
- "generated_utc": "2026-12-10T12:48:00Z",
+ "generated": 1796907180,
+ "generated_utc": "2026-12-10T12:53:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
- "overall": "ok",
- "problems": [],
+ "overall": "degraded",
+ "problems": [
+  "web: the dashboard does not answer"
+ ],
  "schema": 1
 }
