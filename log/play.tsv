@@ -40461,3 +40461,15 @@
 1796861347	cmd	Luciano	20	40019	dungeon.are	standing	100	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. [-1] // A watch post	-	+
 1796861347	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	south		Alas, you cannot go that way.	-	-
 1796861348	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	cast	'water burst' foe	You need a carried water container holding at least 20 units. // You parry the gang leader's attack.	-	-
+1796861351	cmd	Luciano	20	40019	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796861354	cmd	Luciano	20	40019	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796861356	cmd	Luciano	20	40019	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796861359	cmd	Luciano	20	40019	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796861363	cmd	Luciano	20	40019	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796861366	cmd	Luciano	20	40019	dungeon.are	fighting	99	0	fight	cast	'water burst'	You need a carried water container holding at least 20 units.	-	-
+1796861366	got	Luciano	20	40019	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of the gang leader
+1796861366	coin	Luciano	20	40019	dungeon.are	+2	loot	autoloot	corpse of the gang leader	2794182
+1796861366	coin	Luciano	20	40019	dungeon.are	+32	loot	(violence)	corpse of the gang leader	2794214
+1796861369	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 19 (9/17 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 5), 2110 experience, 0 quest points.	-	+
+1796861369	cmd	Luciano	20	40019	dungeon.are	standing	99	0	-	sleep		You go to sleep.	-	-
+1796861387	laid	-	0	0	-	913	component	65	a dragon's scale	5144	drow1.are	scatter
