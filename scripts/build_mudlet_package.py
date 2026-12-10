@@ -309,33 +309,50 @@ def _place_by_insertion(part, links):
 
 
 def _pack(blocks):
-    """Lay the parts of an area out side by side in rows, largest first.
+    """Lay the parts of an area out cleanly: main part on top, smaller
+    disconnected parts neatly tucked underneath.
 
     Each block is {vnum: (x, y, z)}; its footprint is taken over every
-    level, so no two parts share a square on any of them. A row is as wide
-    as the largest part, or forty squares, so a long tail of one-room parts
-    (Hyrule's caves, the rooms only a portal reaches) wraps under the main
-    map instead of running off to the right.
+    level, so no two parts share a square on any of them. Keeping the main
+    connected part on its own row and placing smaller disconnected parts
+    (isolated portals, train stops, caves) below it stops single-room islands
+    from sprawling across the right side of Mud School or Dresden.
     """
-    gap = 3
-    shelf_width = 40
     placed = {}
-    x_cursor = y_cursor = 0
-    shelf_height = 0
-    for index, block in enumerate(blocks):
+    if not blocks:
+        return placed
+    normalised = []
+    for block in blocks:
         # The level holding most of a part's rooms is its ground floor, z 0
         # (ties to the lower level), whichever room the layout grew it from.
         levels = {}
         for _x, _y, z in block.values():
             levels[z] = levels.get(z, 0) + 1
         ground = min(levels, key=lambda z: (-levels[z], z))
-        block = {vnum: (x, y, z - ground) for vnum, (x, y, z) in block.items()}
+        normalised.append({vnum: (x, y, z - ground) for vnum, (x, y, z) in block.items()})
+
+    main = normalised[0]
+    mxs = [c[0] for c in main.values()]
+    mys = [c[1] for c in main.values()]
+    mdx, mdy = -min(mxs), -max(mys)
+    for vnum, (x, y, z) in main.items():
+        placed[vnum] = (x + mdx, y + mdy, z)
+    main_width = max(mxs) - min(mxs) + 1
+    main_height = max(mys) - min(mys) + 1
+
+    if len(normalised) == 1:
+        return placed
+
+    shelf_width = max(16, min(40, main_width))
+    x_cursor = 0
+    y_cursor = -main_height - 3
+    shelf_height = 0
+    for block in normalised[1:]:
         xs = [c[0] for c in block.values()]
         ys = [c[1] for c in block.values()]
         width, height = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
-        if index == 0:
-            shelf_width = max(shelf_width, width)
-        elif x_cursor > 0 and x_cursor + width > shelf_width:
+        gap = 1 if len(block) == 1 else 2
+        if x_cursor > 0 and x_cursor + width > shelf_width:
             y_cursor -= shelf_height + gap
             x_cursor = shelf_height = 0
         # top-left of the block at (x_cursor, y_cursor); y grows north
@@ -426,6 +443,134 @@ def _settle(rooms, coordinates, radius=3, passes=6):
     return coordinates
 
 
+def _compact_levels(rooms, coordinates, passes=25):
+    """Third pass: close stretched gaps left by half-plane splits.
+
+    Opening a full half-plane in _place_by_insertion keeps exits straight,
+    but an enclosed wing on one side of a city (such as Dresden's Temple of
+    Breas) can open a 15+ square empty chasm across the main streets. Pulling
+    rigidly-attached sub-blocks back across stretched straight exits closes
+    those empty gaps without breaking straightness or creating overlaps.
+    """
+    coordinates = dict(coordinates)
+    by_z = {}
+    for vnum, (_x, _y, z) in coordinates.items():
+        by_z.setdefault(z, set()).add(vnum)
+
+    neighbours = {vnum: [] for vnum in rooms}
+    for vnum, room in rooms.items():
+        for room_exit in room.exits:
+            target = room_exit.to_room
+            if target in rooms and target != vnum:
+                delta = DIRECTION_OFFSET[room_exit.direction]
+                neighbours[vnum].append((target, room_exit.direction, delta))
+                neighbours[target].append(
+                    (vnum, REVERSE_DIRECTION[room_exit.direction],
+                     (-delta[0], -delta[1], -delta[2])))
+
+    def edge_cost(a, b, delta):
+        dx, dy, dz = b[0] - a[0], b[1] - a[1], b[2] - a[2]
+        if delta[2]:
+            return 0.0 if dz == delta[2] else 5.0
+        if (dx, dy, dz) == delta:
+            return 0.0
+        steps = max(abs(dx), abs(dy))
+        if dz == 0 and steps and (dx, dy) == (delta[0] * steps, delta[1] * steps):
+            return 0.25 * (steps - 1)
+        off = abs(dx - delta[0]) + abs(dy - delta[1])
+        return (10.0 + off) if dz else (3.0 + 0.5 * off)
+
+    for z, zrooms in sorted(by_z.items()):
+        if len(zrooms) <= 2:
+            continue
+        occupied = {coordinates[vnum]: vnum for vnum in zrooms}
+        for _ in range(passes):
+            improved = False
+            stretched = []
+            for vnum in sorted(zrooms):
+                source = coordinates[vnum]
+                for room_exit in rooms[vnum].exits:
+                    target = room_exit.to_room
+                    if target not in zrooms or target == vnum or room_exit.direction in UP_DOWN:
+                        continue
+                    dest = coordinates[target]
+                    delta = DIRECTION_OFFSET[room_exit.direction]
+                    dist = max(abs(dest[0] - source[0]), abs(dest[1] - source[1]))
+                    if dist >= 2 and exit_drawn_straight(source, dest, room_exit.direction):
+                        stretched.append((dist, vnum, target, delta))
+            stretched.sort(key=lambda item: (-item[0], item[1], item[2]))
+            seen_pairs = set()
+            for _dist, vnum, target, delta in stretched:
+                pair = (min(vnum, target), max(vnum, target))
+                if pair in seen_pairs:
+                    continue
+                seen_pairs.add(pair)
+                for anchor, mover, step in (
+                    (vnum, target, (-delta[0], -delta[1], 0)),
+                    (target, vnum, (delta[0], delta[1], 0)),
+                ):
+                    block = {mover}
+                    stack = [mover]
+                    touches_anchor = False
+                    while stack:
+                        u = stack.pop()
+                        ux, uy, uz = coordinates[u]
+                        shifted = (ux + step[0], uy + step[1], uz)
+                        for w, wd, wdelta in neighbours[u]:
+                            if w not in zrooms or w in block or wdelta[2]:
+                                continue
+                            wb = coordinates[w]
+                            was_s = exit_drawn_straight((ux, uy, uz), wb, wd)
+                            now_s = exit_drawn_straight(shifted, wb, wd)
+                            was_d = max(abs(wb[0] - ux), abs(wb[1] - uy))
+                            now_d = max(abs(wb[0] - shifted[0]), abs(wb[1] - shifted[1]))
+                            if (was_s and not now_s) or shifted == wb or (was_d == 1 and now_d > 1):
+                                if w == anchor:
+                                    touches_anchor = True
+                                    break
+                                block.add(w)
+                                stack.append(w)
+                        if touches_anchor:
+                            break
+                    if touches_anchor or len(block) == len(zrooms):
+                        continue
+                    if any(
+                        (coordinates[u][0] + step[0], coordinates[u][1] + step[1], z) in occupied
+                        and occupied[(coordinates[u][0] + step[0], coordinates[u][1] + step[1], z)] not in block
+                        for u in block
+                    ):
+                        continue
+                    before = after = 0.0
+                    broken = False
+                    for u in block:
+                        ua = coordinates[u]
+                        ua2 = (ua[0] + step[0], ua[1] + step[1], z)
+                        for w, wd, wdelta in neighbours[u]:
+                            if w in block or w not in zrooms:
+                                continue
+                            wb = coordinates[w]
+                            if exit_drawn_straight(ua, wb, wd) and not exit_drawn_straight(ua2, wb, wd):
+                                broken = True
+                                break
+                            before += edge_cost(ua, wb, wdelta)
+                            after += edge_cost(ua2, wb, wdelta)
+                        if broken:
+                            break
+                    if broken or after >= before - 1e-9:
+                        continue
+                    for u in block:
+                        del occupied[coordinates[u]]
+                    for u in block:
+                        nc = (coordinates[u][0] + step[0], coordinates[u][1] + step[1], z)
+                        coordinates[u] = nc
+                        occupied[nc] = u
+                    improved = True
+                    break
+            if not improved:
+                break
+    return coordinates
+
+
 def layout_area(rooms):
     """Coordinates for one Mudlet area's rooms: {vnum: (x, y, z)}.
 
@@ -436,14 +581,17 @@ def layout_area(rooms):
     exit around it and stacked the city into a block where neighbouring
     squares were not neighbouring rooms -- 1,700 of the world's planar exits
     drawn at a wrong angle, against about 640 now. Each connected part is
-    laid out on its own and the parts packed in rows (_pack), so opening a
-    level for one part never stretches another.
+    laid out on its own, settled, compacted to close half-plane stretch gaps
+    (_compact_levels), and packed with smaller parts tucked below (_pack).
     """
     links = _links(rooms)
     blocks = []
     for part in _components(rooms, links):
         subset = {vnum: rooms[vnum] for vnum in part}
-        blocks.append(_settle(subset, _place_by_insertion(part, links)))
+        laid = _settle(subset, _place_by_insertion(part, links))
+        laid = _compact_levels(subset, laid)
+        laid = _settle(subset, laid, passes=2)
+        blocks.append(laid)
     return _pack(blocks)
 
 

@@ -5,6 +5,15 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261209mudletmap 2026-12-09
+Mudlet package 1.5.27 compacts the world map (closing wide empty gaps
+in Dresden, Ruins of Midgaard, The Prison and Mud School) and adds
+floor buttons (down, up, and return-to-you) beside the map's floor
+strip, plus TOCGUI FLOOR UP|DOWN|HERE|<n> to peek at floors above or
+below in your current area while keeping only one floor drawn at a
+time.  Existing Mudlet profiles can load the redrawn map with
+TOCGUI ATLAS CONFIRM.
+
 @ 20261208salvagebulk 2026-12-08
 SALVAGE JUNK, SALVAGE COMMON, SALVAGE MAGIC and SALVAGE RARE (and
 SALVAGE ALL.<quality>) now break down every carried piece of that

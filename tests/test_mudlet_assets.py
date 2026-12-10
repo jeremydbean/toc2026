@@ -294,7 +294,7 @@ assert(#calls == 0, "teardown must be safe")
         )
         regex = re.search(r"<regex>(\^tocgui[^<]*)</regex>", alias).group(1)
         self.assertEqual(
-            regex, r"^tocgui(?:\s+(on|off|status|atlas|levels|mapcheck|notes|note|reader)"
+            regex, r"^tocgui(?:\s+(on|off|status|atlas|levels|floor|mapcheck|notes|note|reader)"
                    r"(?:\s+(.+?))?)?\s*$")
         # 1.5.18: TOCGUI NOTE took no sentence and NOTES and READER were
         # never matched, so all three went to the game as unknown words.
@@ -304,6 +304,10 @@ assert(#calls == 0, "teardown must be safe")
                               ("note", "the guard here hits hard")),
                              ("tocgui notes", ("notes", None)),
                              ("tocgui reader on", ("reader", "on")),
+                             ("tocgui floor up", ("floor", "up")),
+                             ("tocgui floor down", ("floor", "down")),
+                             ("tocgui floor here", ("floor", "here")),
+                             ("tocgui floor -1", ("floor", "-1")),
                              ("tocgui atlas confirm", ("atlas", "confirm"))):
             match = alias_re.match(line)
             self.assertIsNotNone(match, line)

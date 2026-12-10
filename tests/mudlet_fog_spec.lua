@@ -565,8 +565,6 @@ do
   tocMudlet.ui.floor = nil
 end
 
--- TOCGUI MAPCHECK: bounded, and it finds a stacked square, a stretched
--- exit and a bent one near the player.
 function getAreaRooms(area)
   local list, n = {}, 0
   for id, room in pairs(rooms) do
@@ -574,6 +572,70 @@ function getAreaRooms(area)
   end
   return list
 end
+
+-- Peeking at floors above/below in the current area (1.5.27):
+-- ▼/▲/● buttons and `tocgui floor up|down|here|<z>` center on a room on
+-- the target floor without altering lastRoom, and moving snaps back.
+do
+  atlas()
+  known({ { all = true } })
+  local areaA = areas["Area A"]
+  addRoom(20) setRoomArea(20, areaA) setRoomCoordinates(20, 0, 1, 1)
+  addRoom(21) setRoomArea(21, areaA) setRoomCoordinates(21, 5, 5, 1)
+  addRoom(22) setRoomArea(22, areaA) setRoomCoordinates(22, 0, 1, -1)
+  rooms[2].exits.up = 20
+  rooms[2].exits.down = 22
+  local centered = nil
+  local prevCenter = centerview
+  centerview = function(id) centered = id end
+  local lines = {}
+  tocMudlet.ui.floor = { echo = function(_, text) lines[#lines + 1] = text end }
+  tocMudlet.lastRoom = 2
+  tocMudlet.viewRoom = nil
+
+  local floors = tocMudlet.areaFloors(areaA)
+  check("areaFloors lists every floor in the area sorted",
+    #floors == 3 and floors[1] == -1 and floors[2] == 0 and floors[3] == 1)
+
+  local okUp, zUp = tocMudlet.stepFloor(1)
+  check("stepFloor(1) moves view to floor +1 via direct up exit",
+    okUp == true and zUp == 1 and centered == 20 and tocMudlet.viewRoom == 20)
+  check("peeking does not overwrite lastRoom", tocMudlet.lastRoom == 2)
+  check("floor strip says viewing while peeking",
+    (lines[#lines] or ""):find("viewing", 1, true) ~= nil, lines[#lines])
+
+  local okPast, errPast = tocMudlet.stepFloor(1)
+  check("stepFloor(1) past the top floor reports none above",
+    okPast == false and (errPast or ""):find("no floor above", 1, true) ~= nil, tostring(errPast))
+
+  local okBack = tocMudlet.stepFloor(-1)
+  check("stepping back down to player's own floor snaps to lastRoom",
+    okBack == true and centered == 2 and tocMudlet.viewRoom == nil)
+
+  local okDown, zDown = tocMudlet.stepFloor(-1)
+  check("stepFloor(-1) peeks at floor -1",
+    okDown == true and zDown == -1 and centered == 22 and tocMudlet.viewRoom == 22)
+
+  tocMudlet.floorCommand("here")
+  check("tocgui floor here returns to player room",
+    centered == 2 and tocMudlet.viewRoom == nil)
+
+  tocMudlet.floorCommand("1")
+  check("tocgui floor <z> jumps directly to that floor",
+    centered == 20 and tocMudlet.viewRoom == 20)
+
+  gmcp.Room = { Info = { num = 1, name = "Start", area = "Area A", environment = "city",
+    exits = { n = 2 } } }
+  tocMudlet.onRoomInfo()
+  check("moving to a new room clears peeking and centers on the player",
+    tocMudlet.viewRoom == nil and centered == 1 and tocMudlet.lastRoom == 1)
+
+  centerview = prevCenter
+  tocMudlet.ui.floor = nil
+end
+
+-- TOCGUI MAPCHECK: bounded, and it finds a stacked square, a stretched
+-- exit and a bent one near the player.
 do
   atlas()
   known({ { all = true } })

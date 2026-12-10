@@ -46,6 +46,10 @@ Mudlet's reviewers tested the package and asked for two things:
   the floor returns, with `walk corpse` to walk back to it.
 - **1.5.26 (2026-12-07):** Items pane appends `hidden` on rare, epic and
   legendary dungeon pieces whose hidden affix has not been identified yet.
+- **1.5.27 (2026-12-09):** Compacted world atlas (layout 3: closes wide
+  half-plane gaps in Dresden, Midgaard, and Mud School) plus clickable floor
+  buttons (`▼`, `▲`, `●`) and `tocgui floor` to peek at floors above/below
+  while keeping only one floor drawn at a time.
 
 ## Status: 2026-11-07
 

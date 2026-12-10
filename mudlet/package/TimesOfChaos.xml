@@ -13,7 +13,7 @@ end
 ]]></script>
    <command></command>
    <packageName>TimesOfChaos</packageName>
-   <regex>^tocgui(?:\s+(on|off|status|atlas|levels|mapcheck|notes|note|reader)(?:\s+(.+?))?)?\s*$</regex>
+   <regex>^tocgui(?:\s+(on|off|status|atlas|levels|floor|mapcheck|notes|note|reader)(?:\s+(.+?))?)?\s*$</regex>
   </Alias>
   <Alias isActive="yes" isFolder="no">
    <name>Times of Chaos walking</name>
@@ -64,10 +64,11 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.26"
+tocMudlet.version = "1.5.27"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
+tocMudlet.viewRoom = nil
 tocMudlet.mapNudged = false
 tocMudlet.lastExits = nil
 tocMudlet.enabled = true
@@ -822,6 +823,7 @@ function tocMudlet.onRoomInfo()
       linkKnownExits(tocMudlet.lastRoom,
         type(tocMudlet.lastExits) == "table" and tocMudlet.lastExits.exits or nil)
     end
+    tocMudlet.viewRoom = nil
     if centerview then pcall(centerview, roomId) end
   end
 
@@ -1783,17 +1785,59 @@ function tocMudlet.buildUI()
 
   -- Which map and which floor of it the mapper below is showing: with
   -- the levels above and below hidden, a staircase changes the whole
-  -- picture, and this says it was the floor that changed.
+  -- picture, and the buttons beside it let you peek at floors above and
+  -- below in this area and snap back to your room.
   guard("floor label", function()
   tocMudlet.ui.floor = Geyser.Label:new({
     name = "tocMudlet.floor", x = -350, y = 207,
-    width = 340, height = 19,
+    width = 264, height = 19,
   })
   tocMudlet.ui.floor:setStyleSheet(string.format([[
     background:%s;color:%s;border:1px solid %s;border-radius:4px;
     padding:0px 8px;font-size:8pt;qproperty-alignment:'AlignVCenter';]],
     P.background, P.muted, P.border))
   tocMudlet.ui.floor:echo("Map: waiting for the game")
+
+  local function floorBtnStyle(fg, border)
+    return string.format([[
+      background:%s;color:%s;border:1px solid %s;border-radius:4px;
+      font-size:8pt;qproperty-alignment:'AlignCenter';]],
+      P.background, fg, border or P.border)
+  end
+  tocMudlet.floorBtnStyle = floorBtnStyle
+
+  tocMudlet.ui.floorDown = Geyser.Label:new({
+    name = "tocMudlet.floorDown", x = -84, y = 207,
+    width = 24, height = 19,
+  })
+  tocMudlet.ui.floorDown:setStyleSheet(floorBtnStyle(P.muted))
+  tocMudlet.ui.floorDown:echo("&#9660;")
+  if tocMudlet.ui.floorDown.setToolTip then
+    pcall(function() tocMudlet.ui.floorDown:setToolTip("View floor below (tocgui floor down)") end)
+  end
+  tocMudlet.ui.floorDown:setClickCallback(function() tocMudlet.stepFloor(-1) end)
+
+  tocMudlet.ui.floorUp = Geyser.Label:new({
+    name = "tocMudlet.floorUp", x = -59, y = 207,
+    width = 24, height = 19,
+  })
+  tocMudlet.ui.floorUp:setStyleSheet(floorBtnStyle(P.muted))
+  tocMudlet.ui.floorUp:echo("&#9650;")
+  if tocMudlet.ui.floorUp.setToolTip then
+    pcall(function() tocMudlet.ui.floorUp:setToolTip("View floor above (tocgui floor up)") end)
+  end
+  tocMudlet.ui.floorUp:setClickCallback(function() tocMudlet.stepFloor(1) end)
+
+  tocMudlet.ui.floorHere = Geyser.Label:new({
+    name = "tocMudlet.floorHere", x = -34, y = 207,
+    width = 24, height = 19,
+  })
+  tocMudlet.ui.floorHere:setStyleSheet(floorBtnStyle(P.muted))
+  tocMudlet.ui.floorHere:echo("&#9679;")
+  if tocMudlet.ui.floorHere.setToolTip then
+    pcall(function() tocMudlet.ui.floorHere:setToolTip("Return map to your room (tocgui floor here)") end)
+  end
+  tocMudlet.ui.floorHere:setClickCallback(function() tocMudlet.viewFloorHere() end)
   end)
 
   guard("map", function()
@@ -2100,6 +2144,8 @@ function tocMudlet.command(action, arg)
     tocMudlet.atlasCommand(arg)
   elseif action == "levels" then
     tocMudlet.levelsCommand(arg)
+  elseif action == "floor" then
+    tocMudlet.floorCommand(arg)
   elseif action == "mapcheck" then
     tocMudlet.mapCheck()
   elseif action == "note" then
@@ -2121,6 +2167,8 @@ function tocMudlet.command(action, arg)
       tocMudlet.version, tocMudlet.enabled and "on" or "off",
       (gmcp and gmcp.Char) and "active" or "waiting"))
     cecho("  <white>tocgui on<reset>|<white>off<reset>  show or hide the interface\n" ..
+      "  <white>tocgui floor up<reset>|<white>down<reset>|<white>here<reset>|<white><n><reset>  " ..
+      "peek at another floor in this area, or return to yours\n" ..
       "  <white>tocgui levels on<reset>|<white>off<reset>|<white>toggle<reset>  " ..
       "draw the floors above and below yours\n" ..
       "  <white>tocgui mapcheck<reset>  what the map is showing here, and anything wrong with it\n" ..
@@ -2987,7 +3035,7 @@ end
 -- map everywhere. dresden is a mess"). Loading a map replaces the
 -- profile's, so it is never done for the player; a profile holding an
 -- older layout is told once a session how to get the new one.
-tocMudlet.ATLAS_LAYOUT = "2"
+tocMudlet.ATLAS_LAYOUT = "3"
 
 function tocMudlet.noteAtlasLayout()
   if tocMudlet.atlasLayoutNoted or not getMapUserData then return end
@@ -3194,22 +3242,235 @@ local function floorName(z)
   return string.format("floor %+d", z)
 end
 
--- The strip over the mapper: which map, which floor.
+-- Floors present in one map area, sorted ascending, plus rooms per floor.
+function tocMudlet.areaFloors(areaId)
+  local floors, byZ = {}, {}
+  if not areaId or areaId <= 0 then return floors, byZ end
+  local raw
+  if type(getAreaRooms1) == "function" then
+    local ok, list = pcall(getAreaRooms1, areaId)
+    if ok and type(list) == "table" then raw = list end
+  elseif type(getAreaRooms) == "function" then
+    local ok, list = pcall(getAreaRooms, areaId)
+    if ok and type(list) == "table" then raw = list end
+  end
+  if not raw or not getRoomCoordinates then return floors, byZ end
+  for _, rid in pairs(raw) do
+    local id = tonumber(rid)
+    if id then
+      local ok, x, y, z = pcall(getRoomCoordinates, id)
+      if ok and z ~= nil then
+        local zi = number(z)
+        if not byZ[zi] then
+          byZ[zi] = {}
+          floors[#floors + 1] = zi
+        end
+        byZ[zi][#byZ[zi] + 1] = { id = id, x = number(x), y = number(y) }
+      end
+    end
+  end
+  table.sort(floors)
+  return floors, byZ
+end
+
+-- Pick the best room on targetZ in areaId to center the mapper on:
+-- a direct up/down exit from fromRoom if one lands on targetZ, else the
+-- room on targetZ closest in (x, y) to fromRoom.
+function tocMudlet.pickRoomOnFloor(areaId, targetZ, fromRoom)
+  local _, byZ = tocMudlet.areaFloors(areaId)
+  local list = byZ[targetZ]
+  if not list or #list == 0 then return nil end
+  if fromRoom and getRoomExits then
+    local ok, exits = pcall(getRoomExits, fromRoom)
+    if ok and type(exits) == "table" then
+      for _, dir in ipairs({ "up", "down" }) do
+        local dest = tonumber(exits[dir])
+        if dest and roomAreaId(dest) == areaId and getRoomCoordinates then
+          local okc, _, _, dz = pcall(getRoomCoordinates, dest)
+          if okc and dz ~= nil and number(dz) == targetZ then
+            return dest
+          end
+        end
+      end
+    end
+  end
+  local ref = fromRoom and mapPlace(fromRoom) or {}
+  local rx, ry = number(ref.x, 0), number(ref.y, 0)
+  local best, bestDist = nil, nil
+  for _, item in ipairs(list) do
+    local dx, dy = item.x - rx, item.y - ry
+    local dist = dx * dx + dy * dy
+    if best == nil or dist < bestDist or (dist == bestDist and item.id < best) then
+      best, bestDist = item.id, dist
+    end
+  end
+  return best
+end
+
+function tocMudlet.viewFloorHere()
+  tocMudlet.viewRoom = nil
+  local home = tocMudlet.lastRoom
+  if home and roomExistsSafe(home) then
+    if centerview then pcall(centerview, home) end
+    pcall(tocMudlet.showFloor, home)
+    return true
+  end
+  return false
+end
+
+function tocMudlet.viewFloorZ(targetZ)
+  local home = tocMudlet.lastRoom
+  if not home or not roomExistsSafe(home) then
+    return false, "not on the map yet"
+  end
+  local homePlace = mapPlace(home)
+  local current = (tocMudlet.viewRoom and roomExistsSafe(tocMudlet.viewRoom))
+    and tocMudlet.viewRoom or home
+  local curPlace = mapPlace(current)
+  if curPlace.areaId <= 0 then return false, "room has no map area" end
+  if homePlace.areaId == curPlace.areaId and homePlace.z == targetZ then
+    tocMudlet.viewFloorHere()
+    return true, targetZ
+  end
+  local target = tocMudlet.pickRoomOnFloor(curPlace.areaId, targetZ, current)
+  if not target then
+    return false, string.format("no %s in %s", floorName(targetZ), curPlace.area or "this area")
+  end
+  tocMudlet.viewRoom = target
+  if centerview then pcall(centerview, target) end
+  pcall(tocMudlet.showFloor, home)
+  return true, targetZ
+end
+
+function tocMudlet.stepFloor(delta)
+  local home = tocMudlet.lastRoom
+  if not home or not roomExistsSafe(home) then
+    return false, "not on the map yet"
+  end
+  local current = (tocMudlet.viewRoom and roomExistsSafe(tocMudlet.viewRoom))
+    and tocMudlet.viewRoom or home
+  local curPlace = mapPlace(current)
+  if curPlace.areaId <= 0 or curPlace.z == nil then
+    return false, "room has no floor coordinates"
+  end
+  local floors = tocMudlet.areaFloors(curPlace.areaId)
+  local nextZ = nil
+  if delta > 0 then
+    for _, z in ipairs(floors) do
+      if z > curPlace.z then nextZ = z; break end
+    end
+  elseif delta < 0 then
+    for i = #floors, 1, -1 do
+      if floors[i] < curPlace.z then nextZ = floors[i]; break end
+    end
+  end
+  if nextZ == nil then
+    return false, delta > 0 and "no floor above in this area" or "no floor below in this area"
+  end
+  return tocMudlet.viewFloorZ(nextZ)
+end
+
+-- TOCGUI FLOOR [UP|DOWN|HERE|LIST|<z>]; alone, returns to your floor or lists floors.
+function tocMudlet.floorCommand(arg)
+  local cmd = (arg or "here"):lower()
+  if cmd == "here" or cmd == "center" or cmd == "reset" then
+    if tocMudlet.viewFloorHere() then
+      local place = mapPlace(tocMudlet.lastRoom)
+      cecho(string.format("\n<cyan>[map]<reset> Centered on your room (%s, %s).\n",
+        place.area or "unknown area", floorName(place.z)))
+    else
+      cecho("\n<yellow>[map]<reset> Your room is not on the map yet.\n")
+    end
+    return
+  elseif cmd == "up" or cmd == "+" or cmd == "u" then
+    local ok, res = tocMudlet.stepFloor(1)
+    if not ok then cecho("\n<yellow>[map]<reset> " .. tostring(res) .. ".\n") end
+    return
+  elseif cmd == "down" or cmd == "-" or cmd == "d" then
+    local ok, res = tocMudlet.stepFloor(-1)
+    if not ok then cecho("\n<yellow>[map]<reset> " .. tostring(res) .. ".\n") end
+    return
+  elseif cmd == "list" or cmd == "status" then
+    local home = tocMudlet.lastRoom
+    if not home or not roomExistsSafe(home) then
+      cecho("\n<yellow>[map]<reset> Your room is not on the map yet.\n")
+      return
+    end
+    local place = mapPlace(home)
+    local floors = tocMudlet.areaFloors(place.areaId)
+    local parts = {}
+    for _, z in ipairs(floors) do
+      parts[#parts + 1] = (z == place.z) and (floorName(z) .. " (you)") or floorName(z)
+    end
+    cecho(string.format("\n<cyan>[map]<reset> %s floors: %s. Use <white>tocgui floor up<reset>, " ..
+      "<white>down<reset>, <white>here<reset> or a number.\n",
+      place.area or "This area", #parts > 0 and table.concat(parts, ", ") or "none"))
+    return
+  end
+  local z = tonumber(cmd)
+  if z ~= nil and z == math.floor(z) then
+    local ok, res = tocMudlet.viewFloorZ(z)
+    if not ok then cecho("\n<yellow>[map]<reset> " .. tostring(res) .. ".\n") end
+    return
+  end
+  cecho("\n<yellow>[map]<reset> <white>tocgui floor up<reset>, <white>down<reset>, " ..
+    "<white>here<reset>, <white>list<reset> or <white><floor number><reset>.\n")
+end
+
+-- The strip over the mapper: which map, which floor, and floor buttons.
 function tocMudlet.showFloor(roomId)
   local label = tocMudlet.ui and tocMudlet.ui.floor
   if not label or not roomId then return end
+  local btnDown = tocMudlet.ui.floorDown
+  local btnUp = tocMudlet.ui.floorUp
+  local btnHere = tocMudlet.ui.floorHere
   local inDungeon = tocMudlet.isDungeonRoom and tocMudlet.isDungeonRoom(roomId)
   local dungeonText = inDungeon and tocMudlet.dungeonFloorText()
   if dungeonText then
+    if btnDown and btnDown.hide then pcall(function() btnDown:hide() end) end
+    if btnUp and btnUp.hide then pcall(function() btnUp:hide() end) end
+    if btnHere and btnHere.hide then pcall(function() btnHere:hide() end) end
+    if label.resize then pcall(function() label:resize(340, 19) end) end
     label:echo(string.format([[<span style="color:%s">%s</span>]], P.text, html(dungeonText)))
     return
   end
-  local place = mapPlace(roomId)
+  if label.resize and btnDown then pcall(function() label:resize(264, 19) end) end
+  if btnDown and btnDown.show then pcall(function() btnDown:show() end) end
+  if btnUp and btnUp.show then pcall(function() btnUp:show() end) end
+  if btnHere and btnHere.show then pcall(function() btnHere:show() end) end
+
+  local viewing = tocMudlet.viewRoom and roomExistsSafe(tocMudlet.viewRoom)
+    and tocMudlet.viewRoom ~= roomId
+  local shownRoom = viewing and tocMudlet.viewRoom or roomId
+  local place = mapPlace(shownRoom)
   local shown = tocMudlet.readLevels()
-  label:echo(string.format(
-    [[<span style="color:%s">%s</span><span style="color:%s"> &middot; %s%s</span>]],
-    P.text, html(place.area or "not on the map yet"), P.muted, floorName(place.z),
-    shown == true and " &middot; with floors &plusmn;1" or ""))
+  if viewing then
+    label:echo(string.format(
+      [[<span style="color:%s">%s</span><span style="color:%s"> &middot; %s (viewing)</span>]],
+      P.text, html(place.area or "not on the map yet"), P.accent, floorName(place.z)))
+  else
+    label:echo(string.format(
+      [[<span style="color:%s">%s</span><span style="color:%s"> &middot; %s%s</span>]],
+      P.text, html(place.area or "not on the map yet"), P.muted, floorName(place.z),
+      shown == true and " &middot; with floors &plusmn;1" or ""))
+  end
+
+  if btnDown and btnUp and btnHere and tocMudlet.floorBtnStyle then
+    local floors = tocMudlet.areaFloors(place.areaId)
+    local hasBelow, hasAbove = false, false
+    if place.z ~= nil then
+      for _, z in ipairs(floors) do
+        if z < place.z then hasBelow = true end
+        if z > place.z then hasAbove = true end
+      end
+    end
+    pcall(function()
+      btnDown:setStyleSheet(tocMudlet.floorBtnStyle(hasBelow and P.text or P.border))
+      btnUp:setStyleSheet(tocMudlet.floorBtnStyle(hasAbove and P.text or P.border))
+      btnHere:setStyleSheet(tocMudlet.floorBtnStyle(
+        viewing and P.accent or P.muted, viewing and P.accent or P.border))
+    end)
+  end
 end
 
 -- TOCGUI MAPCHECK: what the map shows here and what is wrong with it,

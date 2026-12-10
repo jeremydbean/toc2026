@@ -87,6 +87,22 @@ class AtlasLayoutTests(unittest.TestCase):
         share, drawn = straight_share(rooms, dresden)
         self.assertGreaterEqual(share, 0.88, f"Dresden: {share:.3f} of {drawn}")
 
+    def test_dresden_hub_and_mud_school_are_compact(self) -> None:
+        """2026-12-09: block compaction closes the 17-square empty chasm
+        north of Oak Tree Square, and disconnected islands tuck below instead
+        of sprawling beside Mud School."""
+        names, rooms = atlas()
+        oak = rooms[2401][1]
+        for target, limit in ((2402, 5), (2403, 2), (2404, 2), (2405, 2)):
+            dest = rooms[target][1]
+            self.assertEqual(dest[2], oak[2])
+            dist = max(abs(dest[0] - oak[0]), abs(dest[1] - oak[1]))
+            self.assertLessEqual(
+                dist, limit, f"Dresden 2401 -> {target} stretched to {dist} squares")
+        school_z0 = [at for area, at, _ in rooms.values() if area == "1" and at[2] == 0]
+        width = max(p[0] for p in school_z0) - min(p[0] for p in school_z0) + 1
+        self.assertLessEqual(width, 20, f"Mud School z=0 sprawled to width {width}")
+
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are
         a mark in the room and no line (TMapPainter.cpp)."""

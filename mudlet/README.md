@@ -301,6 +301,15 @@ hidden affix until identified: `Char.Items` adds `"hidden": true/false` inside
 `"dungeon"`, and the Items pane (`tocMudlet.itemNote`) appends `hidden` while
 the affix is unrevealed.
 
+Package 1.5.27 (2026-12-09; atlas layout 3). Compacts the world atlas with a
+sub-block gap-closing pass (`_compact_levels`) and tucks disconnected islands
+neatly below each area's main map (`_pack`), closing the 17-square chasm north
+of Oak Tree Square in Dresden and shrinking Mud School's ground floor from
+37x26 to 15x29 while keeping 95.5% of exits straight. Adds clickable floor
+navigation buttons (`▼`, `▲`, `●`) beside the map's floor strip plus
+`tocgui floor up|down|here|list|<n>` to browse floors above and below in the
+current area while keeping only one floor drawn at a time.
+
 ### Random dungeon floors
 
 Package 1.5.21 (2026-12-02). A random dungeon's floor is drawn as it is
