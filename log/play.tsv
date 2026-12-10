@@ -41780,3 +41780,18 @@
 1796866072	laid	-	0	0	-	1176	herb	53	a huckleberry	29103	korzath1.are	scatter
 1796866072	laid	-	0	0	-	1177	herb	50	a head of cabbage	29031	korzath1.are	scatter
 1796866074	cmd	Ravagger	22	7596	astral.are	fighting	78	0	fight	kick		Your kick hits an intellect devourer.	-	-
+1796866077	cmd	Ravagger	22	7596	astral.are	fighting	77	0	fight	trip		Your trip misses an intellect devourer.	-	-
+1796866087	cmd	Ravagger	22	7596	astral.are	fighting	76	0	fight	kick		Your kick grazes an intellect devourer.	-	-
+1796866090	cmd	Ravagger	22	7596	astral.are	fighting	76	0	fight	trip		Your trip misses an intellect devourer.	-	-
+1796866099	cmd	Ravagger	22	7596	astral.are	fighting	75	0	fight	kick		Your kick misses an intellect devourer.	-	-
+1796866099	got	Ravagger	22	7596	astral.are	7529	the cloak of the psionic	armor	20	10000000	autoloot	corpse of an intellect devourer
+1796866099	coin	Ravagger	22	7596	astral.are	+200	loot	autoloot	corpse of an intellect devourer	15769557
+1796866099	coin	Ravagger	22	7596	astral.are	+3	loot	autoloot	corpse of an intellect devourer	15769560
+1796866099	coin	Ravagger	22	7596	astral.are	+10000	loot	autoloot	corpse of an intellect devourer	15779560
+1796866099	coin	Ravagger	22	7596	astral.are	+40	loot	(violence)	corpse of an intellect devourer	15779600
+1796866101	cmd	Ravagger	22	7596	astral.are	standing	74	0	-	trip		But you aren't fighting anyone!	-	-
+1796866104	cmd	Ravagger	22	7596	astral.are	standing	74	0	-	look		A foul dungeon //   This small room is very dark. As you shuffle around, the sound of old // bones can be heard crunching under your feet.	-	+
+1796866111	cmd	Ravagger	22	7596	astral.are	standing	74	0	-	compare	clo	A) the cloak of the psionic, item level 20 // B) a Rusted cloak [Junk], item level 14 (worn) //                        A            B	-	+
+1796866120	cmd	Ravagger	22	7596	astral.are	standing	74	0	-	wear	cloak	You stop using a Rusted cloak. // You wear the cloak of the psionic about your body.	-	-
+1796866125	cmd	Ravagger	22	7596	astral.are	standing	74	0	-	drop	cloak	You drop the cloak of the psionic.	-	-
+1796866133	cmd	Ravagger	22	7596	astral.are	standing	74	0	-	inventory		You are carrying: // ( 3) a green blob // ( 3) a noble's longsword	-	+
