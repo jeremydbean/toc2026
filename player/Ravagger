@@ -2,17 +2,17 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1796863822
+LogO 1796863832
 Vers 4
 Prom ~
 Race human~
 Sex  1
 Cla  4
 Gui  4
-Psionic  0
-PsiGrant 1
+Psionic  1
+PsiGrant 0
 PsiSpec ~
-PsiKnown ~
+PsiKnown ego whip,shift,psionic armor,pyrotechnics~
 ChangesSeen ~
 WebNotice 2
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
@@ -21,18 +21,18 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 17
-Plyd 37067
+Levl 18
+Plyd 37077
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
-SkillDamage 12 120 17
-MeleeRatio 1224 120
+SkillDamage 12 121 17
+MeleeRatio 1231 121
 Scro 22
 Room 25162
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  977 1019 3048 3076 306 1000
+HMV  977 1033 3048 3128 306 1006
 NewGold 148
 NewPlat 9
 NewCopp 792
@@ -96,8 +96,8 @@ AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
 AchSet bestiary-slain 101-109 1110-1112 2104-2105 2107 2430 2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4458 6000 6002 6600-6608 7002 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 24300-24301 24303 24305 24307 24309-24311 24313 25106 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1110-1112 2101 2104-2105 2107 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4450 4452 4456-4459 4468 4600 4801 6000 6002-6003 6005 6102-6103 6600-6608 7000 7002 7005-7006 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9542-9543 9562 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 24103 24300-24301 24303 24305-24311 24313-24314 24318 25106 25110 28114 28120 28122 ~
-LastOut  1796863822
-Rested 1819 0
+LastOut  1796863832
+Rested 1553 0
 Daily 0 0 0 0 0
 SesLogin 1796748666
 SesDur   3584
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  1
 SesQuest 0
 QuestPnts 109
-Exp  38671
+Exp  39735
 Act  252
 AfBy 3678336
 AfBy2 4360
@@ -139,8 +139,8 @@ Color 16 0
 Color 17 10
 Color 18 12
 Pos  8
-Prac 29
-Trai 4
+Prac 33
+Trai 5
 Tutorial 0 1606156
 HeraldPamphlet 1
 Save  -2
@@ -151,12 +151,16 @@ ACs -47 -53 -57 -25
 Attr 18 15 13 18 21 10
 AMod 15 25 28 13 24 0
 Pass $6$0./7Mh0ovRki7ngm$HQ87mfYAI0FYstguo9WpLGn8wZ9OHDyvvRzhdA6XqE1AsXORsTbESrpQGIIVz05.IP3DP.yTp6n/2ZBLSC8tf/~
-Titl  the Initiate of Speech~
+Titl  the Initiate of Art~
 Pnts 40
 TSex 1
 LLev 1
-HMVP 223 696 196
+HMVP 237 748 202
 Cond 0 13 45
+Sk 1 'ego whip'
+Sk 1 'psionic armor'
+Sk 1 'pyrotechnics'
+Sk 1 'shift'
 Sk 8 'axe'
 Sk 33 'dagger'
 Sk 6 'flail'
