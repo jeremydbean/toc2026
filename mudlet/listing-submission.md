@@ -63,6 +63,14 @@ Mudlet's reviewers tested the package and asked for two things:
   sub-areas across New Thalos, Strange Campus, Kerofk, Ruins of Midgaard, The
   Prison, Moria, Sea of Serenity, The Land of Oz, Werith's Wayhouse, and
   Dresden's Temple of Breas (world straightness 95.85%, long chasms cut by 67%).
+- **1.5.31 (2026-12-10):** Atlas layout 6 adds a transactional block-shift
+  straightening pass (`_straighten_bends`) that eliminates 66 more planar bends
+  across 19 areas (Plains of the North, Ruins of Midgaard, Moria Deep Caves,
+  Ofcol, Old Marsh, Dark Forest, Sewer, Mid-World, etc.) and splits 11 more
+  mansions, city halls, and mazes (Holy Grove, Dylan's Area, Rome, Dwarven
+  Catacombs, Thalos, Old Thalos, Battleground, University of Magic, Citadel of
+  War), reaching 96.24% straight (96.65% excl. self-loops) and cutting long
+  chasms to 28 world-wide.
 
 ## Status: 2026-11-07
 

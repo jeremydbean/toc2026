@@ -208,10 +208,82 @@ class AtlasLayoutTests(unittest.TestCase):
         ):
             self.assertEqual(non_self_bends(area_id(label)), [], f"{label} should have 0 bends")
 
-        # The Land of Oz: Haunted Forest split leaves main Oz with 0 stretches >= 3.
+        # The Land of Oz: Haunted Forest split + loop straightening makes main Oz 0 bends, 0 L>=5.
         oz_id = area_id("The Land of Oz")
-        self.assertEqual(stretch_counts(oz_id)[:2], (0, 0))
+        self.assertEqual(non_self_bends(oz_id), [])
+        self.assertEqual(stretch_counts(oz_id)[1:], (0, 0))
         self.assertIn("Land of Oz: Haunted Forest", names.values())
+
+    def test_layout6_straightened_loops_and_subareas(self) -> None:
+        """2026-12-10 (layout 6): transactional block-shift straightening
+        (_straighten_bends) snaps unequal-length rectangular loops straight
+        world-wide, and 11 more interior mansions/halls/mazes split cleanly."""
+        names, rooms = atlas()
+        share, drawn = straight_share(rooms)
+        self.assertGreater(drawn, 15000)
+        self.assertGreaterEqual(share, 0.96, f"World straight share {share:.4f} < 0.96")
+
+        def area_id(substr: str) -> str:
+            return next(key for key, name in names.items() if substr in name)
+
+        def planar_bends(aid: str):
+            return [
+                (v, d, t)
+                for v, (where, at, exits) in rooms.items()
+                if where == aid
+                for d, t in exits
+                if t != v and d not in BUILDER.UP_DOWN and rooms[t][0] == aid
+                and not BUILDER.exit_drawn_straight(at, rooms[t][1], d)
+            ]
+
+        def l5_stretches(aid: str) -> int:
+            count = 0
+            for v, (where, at, exits) in rooms.items():
+                if where != aid:
+                    continue
+                for d, t in exits:
+                    if t != v and d not in BUILDER.UP_DOWN and rooms[t][0] == aid:
+                        dest = rooms[t][1]
+                        if BUILDER.exit_drawn_straight(at, dest, d):
+                            if max(abs(dest[0] - at[0]), abs(dest[1] - at[1])) >= 5:
+                                count += 1
+            return count
+
+        for label in (
+            "Copper  Plains of the North",
+            "Drakk   Ruins of Midgaard",
+            "Moria: Deep Caves",
+            "Alfa    Ofcol",
+            "Generic Old Marsh",
+            "Dazed   The Dark Forest",
+            "Alfa    Holy Grove",
+            "Holy Grove: Mansion",
+            "DAWS    Dylan's Area",
+            "Dylan's Area: Mansion",
+            "Dresden: Citadel of War",
+            "Kahn    Old Thalos",
+            "Drkside Thalos",
+            "Haze    Battleground",
+            "Battleground: Arena",
+        ):
+            aid = area_id(label)
+            self.assertEqual(planar_bends(aid), [], f"{label} should have 0 planar bends")
+            self.assertEqual(l5_stretches(aid), 0, f"{label} should have 0 stretches >= 5")
+
+        for sub in (
+            "Rome: The Aqueduct",
+            "Dwarven Catacombs: Secret Bypass",
+            "Dresden: University Library Stacks",
+            "Dresden: Citadel Lost Passages",
+            "Battleground: Path of Questions",
+            "Old Thalos: City Hall",
+            "Old Thalos: The Void",
+            "Thalos: City Hall",
+        ):
+            self.assertIn(sub, names.values())
+        self.assertLessEqual(len(planar_bends(area_id("Onivel  Rome"))), 1)
+        self.assertLessEqual(len(planar_bends(area_id("Dwarven Catacombs"))), 1)
+        self.assertLessEqual(len(planar_bends(area_id("Dresden: University of Magic"))), 3)
 
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are

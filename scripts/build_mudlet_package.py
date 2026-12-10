@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import collections
 import dataclasses
 import heapq
 import io
@@ -224,14 +225,58 @@ def load_world_rooms():
         )),
     )
 
+    # Layout 6 (2026-12-10): split the remaining interior mansions/halls,
+    # wrap-around aqueduct/library/passage mazes, and Battleground's trivia
+    # puzzle + arena. Appended after layout-5 sub-areas so IDs 1..130 stay fixed.
+    layout6_splits_by_sentinel = (
+        # Dresden: University Library Stacks (8-room maze) and Citadel Lost Passages
+        (2401, (
+            ("Dresden: University Library Stacks", lambda v: 4351 <= v <= 4358),
+            ("Dresden: Citadel Lost Passages",     lambda v: 4482 <= v <= 4490),
+        )),
+        # Holy Grove: enclosed Mansion inside the 3x3 grove
+        (8901, (
+            ("Holy Grove: Mansion", lambda v: 8910 <= v <= 8919),
+        )),
+        # Dylan's Area: enclosed Mansion inside the lawn perimeter
+        (9160, (
+            ("Dylan's Area: Mansion", lambda v: 9174 <= v <= 9188),
+        )),
+        # Rome: looping Aqueduct maze sitting inside the city grid
+        (19132, (
+            ("Rome: The Aqueduct", lambda v: v in (19141, 19148, 19154, 19157)),
+        )),
+        # Dwarven Catacombs: 4-room outer bypass tunnel spanning west-to-east
+        (2001, (
+            ("Dwarven Catacombs: Secret Bypass", lambda v: 2066 <= v <= 2069),
+        )),
+        # Battleground: trivia loop + PvP arena
+        (29202, (
+            ("Battleground: Path of Questions", lambda v: 29235 <= v <= 29241 or v == 29327),
+            ("Battleground: Arena",             lambda v: 29242 <= v <= 29293),
+        )),
+        # Old Thalos: City Hall (market chasm) and The Void (non-Euclidean cube)
+        (5301, (
+            ("Old Thalos: City Hall", lambda v: 5331 <= v <= 5334),
+            ("Old Thalos: The Void",  lambda v: 5375 <= v <= 5378),
+        )),
+        # Thalos: City Hall (closes the 5-square market stand stretch)
+        (5201, (
+            ("Thalos: City Hall", lambda v: 5231 <= v <= 5234),
+        )),
+    )
+
     areas = []
     extra_areas = []
     layout5_extra_areas = []
+    layout6_extra_areas = []
     for index, name in enumerate(ordered, start=1):
         members = by_file[name]
         sample = rooms[min(members)]
         title = (sample.area_name or name).strip() or name
         remaining = set(members)
+        # Apply layout-6 Dresden sub-splits out of existing Dresden sub-areas
+        # after layout-4/5 carve-outs so IDs 93..130 keep their exact positions.
         splits = None
         if 2401 in members:
             splits = dresden_splits
@@ -252,10 +297,33 @@ def load_world_rooms():
                     if sub:
                         remaining.difference_update(sub)
                         layout5_extra_areas.append((sub_title, sub))
+        for sentinel, l6_splits in layout6_splits_by_sentinel:
+            if sentinel in members:
+                for sub_title, pred in l6_splits:
+                    # For Dresden, the target rooms were already placed in a
+                    # layout-4 sub-area (University of Magic / Citadel of War).
+                    if sentinel == 2401:
+                        extracted = []
+                        for idx, (ex_title, ex_members) in enumerate(extra_areas):
+                            take = [v for v in ex_members if pred(v)]
+                            if take:
+                                take_set = set(take)
+                                extra_areas[idx] = (
+                                    ex_title,
+                                    [v for v in ex_members if v not in take_set],
+                                )
+                                extracted.extend(take)
+                        if extracted:
+                            layout6_extra_areas.append((sub_title, sorted(extracted)))
+                    else:
+                        sub = sorted(v for v in remaining if pred(v))
+                        if sub:
+                            remaining.difference_update(sub)
+                            layout6_extra_areas.append((sub_title, sub))
         areas.append((index, title, sorted(remaining)))
 
     next_id = len(areas) + 1
-    for sub_title, sub_members in extra_areas + layout5_extra_areas:
+    for sub_title, sub_members in extra_areas + layout5_extra_areas + layout6_extra_areas:
         areas.append((next_id, sub_title, sub_members))
         next_id += 1
 
@@ -583,6 +651,155 @@ def _settle(rooms, coordinates, radius=3, passes=6):
     return coordinates
 
 
+def _straighten_bends(rooms, coordinates, passes=20):
+    """Block-shift pass that aligns bent planar exits on each z-level.
+
+    Single-room settling (_settle) gets stuck on unequal-length rectangular
+    loops (such as Plains of the North, Ruins of Midgaard, or Ofcol) where
+    sliding one room collides with its neighbours. Shifting the rigidly-coupled
+    block around one endpoint snaps those loops straight without breaking any
+    already-straight exit or creating overlaps; multi-step sequences are only
+    committed when they strictly reduce planar bends (or reduce total stretch
+    without adding bends).
+    """
+    coordinates = dict(coordinates)
+    by_z = {}
+    for vnum, (_x, _y, z) in coordinates.items():
+        by_z.setdefault(z, set()).add(vnum)
+
+    neighbours = {vnum: [] for vnum in rooms}
+    for vnum, room in rooms.items():
+        for room_exit in room.exits:
+            target = room_exit.to_room
+            if target in rooms and target != vnum:
+                delta = DIRECTION_OFFSET[room_exit.direction]
+                neighbours[vnum].append((target, room_exit.direction, delta))
+                neighbours[target].append(
+                    (vnum, REVERSE_DIRECTION[room_exit.direction],
+                     (-delta[0], -delta[1], -delta[2])))
+
+    def bend_error(a, b, direction):
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        vx, vy, _ = DIRECTION_OFFSET[direction]
+        if vx == 0:
+            return abs(dx) + max(0, 1 - dy * vy)
+        if vy == 0:
+            return abs(dy) + max(0, 1 - dx * vx)
+        px, py = dx * vx, dy * vy
+        return abs(px - py) + max(0, 1 - min(px, py))
+
+    def score_level(zrooms):
+        pb = berr = stretch = 0
+        for vnum in zrooms:
+            source = coordinates[vnum]
+            for room_exit in rooms[vnum].exits:
+                target = room_exit.to_room
+                if target not in zrooms or target == vnum or room_exit.direction in UP_DOWN:
+                    continue
+                dest = coordinates[target]
+                if exit_drawn_straight(source, dest, room_exit.direction):
+                    stretch += max(abs(dest[0] - source[0]), abs(dest[1] - source[1])) - 1
+                else:
+                    pb += 1
+                    berr += bend_error(source, dest, room_exit.direction)
+        return (pb, berr, stretch)
+
+    for _z, zrooms in sorted(by_z.items()):
+        if len(zrooms) <= 2:
+            continue
+        best_coords = {vnum: coordinates[vnum] for vnum in zrooms}
+        cur_score = score_level(zrooms)
+        best_committed = (cur_score[0], cur_score[2])
+
+        for _ in range(passes):
+            bent = []
+            for vnum in sorted(zrooms):
+                source = coordinates[vnum]
+                for room_exit in rooms[vnum].exits:
+                    target = room_exit.to_room
+                    if target not in zrooms or target == vnum or room_exit.direction in UP_DOWN:
+                        continue
+                    if not exit_drawn_straight(source, coordinates[target], room_exit.direction):
+                        bent.append((vnum, target, room_exit.direction))
+            if not bent:
+                break
+            moved = False
+            for u, v, direction in bent:
+                x1, y1, _ = coordinates[u]
+                x2, y2, _ = coordinates[v]
+                dx_req, dy_req, _ = DIRECTION_OFFSET[direction]
+                steps = []
+                if dx_req == 0:
+                    if x1 != x2:
+                        sx = 1 if x2 > x1 else -1
+                        steps.extend(((u, v, (sx, 0)), (v, u, (-sx, 0))))
+                    if (y2 - y1) * dy_req <= 0:
+                        steps.extend(((v, u, (0, dy_req)), (u, v, (0, -dy_req))))
+                elif dy_req == 0:
+                    if y1 != y2:
+                        sy = 1 if y2 > y1 else -1
+                        steps.extend(((u, v, (0, sy)), (v, u, (0, -sy))))
+                    if (x2 - x1) * dx_req <= 0:
+                        steps.extend(((v, u, (dx_req, 0)), (u, v, (-dx_req, 0))))
+                else:
+                    for sx, sy in ((dx_req, 0), (-dx_req, 0), (0, dy_req), (0, -dy_req)):
+                        steps.extend(((v, u, (sx, sy)), (u, v, (-sx, -sy))))
+
+                for mover, anchor, (sx, sy) in steps:
+                    occupied = {coordinates[w]: w for w in zrooms}
+                    block = {mover}
+                    queue = collections.deque([mover])
+                    blocked = False
+                    while queue:
+                        curr = queue.popleft()
+                        cx, cy, cz = coordinates[curr]
+                        nc = (cx + sx, cy + sy, cz)
+                        occupant = occupied.get(nc)
+                        if occupant is not None and occupant not in block:
+                            if occupant == anchor:
+                                blocked = True
+                                break
+                            block.add(occupant)
+                            queue.append(occupant)
+                        for w, wd, wdelta in neighbours[curr]:
+                            if w not in zrooms or w in block or wdelta[2]:
+                                continue
+                            wc = coordinates[w]
+                            if (exit_drawn_straight((cx, cy, cz), wc, wd)
+                                    and not exit_drawn_straight(nc, wc, wd)):
+                                if w == anchor:
+                                    blocked = True
+                                    break
+                                block.add(w)
+                                queue.append(w)
+                        if blocked:
+                            break
+                    if blocked or len(block) == len(zrooms):
+                        continue
+                    old = {w: coordinates[w] for w in block}
+                    for w in block:
+                        wx, wy, wz = old[w]
+                        coordinates[w] = (wx + sx, wy + sy, wz)
+                    new_score = score_level(zrooms)
+                    if (new_score[0] < cur_score[0]
+                            or (new_score[0] == cur_score[0] and new_score[1] < cur_score[1])):
+                        cur_score = new_score
+                        moved = True
+                        if (cur_score[0], cur_score[2]) < best_committed:
+                            best_committed = (cur_score[0], cur_score[2])
+                            best_coords = {w: coordinates[w] for w in zrooms}
+                        break
+                    for w, oc in old.items():
+                        coordinates[w] = oc
+                if moved:
+                    break
+            if not moved:
+                break
+        for w, coord in best_coords.items():
+            coordinates[w] = coord
+    return coordinates
+
+
 def _compact_levels(rooms, coordinates, passes=25):
     """Third pass: close stretched gaps left by half-plane splits.
 
@@ -787,6 +1004,7 @@ def layout_area(rooms):
     for part in _components(rooms, links):
         subset = {vnum: rooms[vnum] for vnum in part}
         laid = _settle(subset, _place_by_insertion(part, links))
+        laid = _straighten_bends(subset, laid)
         laid = _compact_levels(subset, laid)
         laid = _settle(subset, laid, passes=2)
         blocks.append(laid)
