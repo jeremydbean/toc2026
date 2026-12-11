@@ -43822,3 +43822,50 @@
 1796954342	cmd	Luciano	25	40016	dungeon.are	standing	100	0	-	north		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
 1796954343	cmd	Luciano	25	40015	dungeon.are	standing	100	0	-	north		A stair going down //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.  Worn steps lead down into deeper,	-	+
 1796954344	cmd	Luciano	25	40030	dungeon.are	standing	100	0	-	down		Found for you: an Arcane girdle. // About the same as an Arcane belt of the Owl. // Found for you: gloves of Devota.	-	+
+1796954346	cmd	Luciano	25	40031	dungeon.are	standing	100	0	-	north		A forgotten shrine //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.  A shrine of pale stone	-	+
+1796954347	cmd	Luciano	25	40031	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** the ixitxachitl! [-62]	-	-
+1796954350	cmd	Luciano	25	40031	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes the ixitxachitl. [-7]	-	-
+1796954352	cmd	Luciano	25	40031	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the ixitxachitl! [-96]	-	-
+1796954355	cmd	Luciano	25	40031	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches the ixitxachitl. [-1]	-	-
+1796954358	cmd	Luciano	25	40031	dungeon.are	fighting	100	0	fight	who		[25 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796954358	coin	Luciano	25	40031	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	4730294930
+1796954358	coin	Luciano	25	40031	dungeon.are	+44	loot	(violence)	corpse of the ixitxachitl	4730294974
+1796954358	cmd	Luciano	25	40031	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1796954358	cmd	Luciano	25	40031	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 25 (1/18 cleared), 69 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 5), 4672 experience, 90 quest points.	-	+
+1796954359	cmd	Luciano	25	40032	dungeon.are	standing	100	0	-	west		A Healing Room //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.  This is a healing room.	-	+
+1796954360	cmd	Luciano	25	40033	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.	-	+
+1796954362	cmd	Luciano	25	40033	dungeon.are	standing	100	0	-	kill	foe	Your pound injures the sea-lion. [-13] // Your pound scratches the sea-lion. [-3] // Your pound wounds the sea-lion. [-20]	-	+
+1796954364	cmd	Luciano	25	40033	dungeon.are	fighting	100	0	fight	who		[25 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796954365	cmd	Luciano	25	40033	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates the sea-lion! [-30]	-	-
+1796954367	cmd	Luciano	25	40033	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS the sea-lion! [-45]	-	-
+1796954370	coin	Luciano	25	40033	dungeon.are	+2	loot	autoloot	corpse of the sea-lion	4730294976
+1796954370	coin	Luciano	25	40033	dungeon.are	+44	loot	cast	corpse of the sea-lion	4730295020
+1796954370	cmd	Luciano	25	40033	dungeon.are	fighting	100	1	fight	cast	'harm'	Your harm spell wounds the sea-lion. [-20] // The sea-lion is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1796954373	cmd	Luciano	25	40033	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 25 (2/18 cleared), 68 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 5), 4872 experience, 90 quest points.	-	+
+1796954373	cmd	Luciano	25	40034	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.	-	+
+1796954374	cmd	Luciano	25	40034	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1796954375	cmd	Luciano	25	40034	dungeon.are	standing	100	0	-	kill	foe	Your pound misses the triton sergeant. [-0] // Your pound grazes the triton sergeant. [-8] // Your pound misses the triton sergeant. [-0]	-	-
+1796954377	cmd	Luciano	25	40034	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the triton sergeant! [-87]	-	-
+1796954380	cmd	Luciano	25	40034	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the triton sergeant! [-81]	-	-
+1796954382	coin	Luciano	25	40034	dungeon.are	+2	loot	autoloot	corpse of the triton sergeant	4730295022
+1796954382	coin	Luciano	25	40034	dungeon.are	+42	loot	(violence)	corpse of the triton sergeant	4730295064
+1796954383	cmd	Luciano	25	40034	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 25 (3/18 cleared), 68 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5072 experience, 90 quest points.	-	+
+1796954383	cmd	Luciano	25	40035	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   A tide line runs along the wall well above your head.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1796954384	cmd	Luciano	25	40035	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796954385	cmd	Luciano	25	40035	dungeon.are	standing	100	0	-	kill	foe	The triton shaman dodges your attack. // Your pound injures the triton shaman. [-14] // The triton shaman parries your attack.	-	+
+1796954387	cmd	Luciano	25	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MANGLES the triton shaman! [-55]	-	-
+1796954390	cmd	Luciano	25	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the triton shaman! [-99]	-	-
+1796954393	cmd	Luciano	25	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates the triton shaman! [-32]	-	-
+1796954396	got	Luciano	25	40035	dungeon.are	39830	a Rusted cloak	armor	25	255200	autoloot	corpse of the triton shaman
+1796954396	got	Luciano	25	40035	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of the triton shaman
+1796954396	coin	Luciano	25	40035	dungeon.are	+2	loot	autoloot	corpse of the triton shaman	4730295066
+1796954396	coin	Luciano	25	40035	dungeon.are	+48	loot	cast	corpse of the triton shaman	4730295114
+1796954396	cmd	Luciano	25	40035	dungeon.are	fighting	100	1	fight	cast	'harm'	Your harm spell wounds the triton shaman. [-20] // The triton shaman is DEAD!! // You receive 284 experience points (142 of them rested).	-	+
+1796954399	cmd	Luciano	25	40035	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 25 (4/18 cleared), 68 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 5), 5356 experience, 90 quest points.	-	+
+1796954399	cmd	Luciano	25	40036	dungeon.are	standing	100	0	-	south		A temple hall knee-deep in water //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796954399	cmd	Luciano	25	40036	dungeon.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796954400	cmd	Luciano	25	40036	dungeon.are	standing	100	0	-	kill	foe	Your pound injures the ixitxachitl. [-16] // Your pound injures the ixitxachitl. [-14] // Your pound grazes the ixitxachitl. [-7]	-	+
+1796954402	laid	-	0	0	-	1020	herb	39	a chervil leaf	5317	mirror.are	scatter
+1796954402	laid	-	0	0	-	1021	herb	53	a huckleberry	5308	mirror.are	scatter
+1796954402	laid	-	0	0	-	1022	component	58	some pixie dust	9182	dylan.are	scatter
+1796954403	cmd	Luciano	25	40036	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the ixitxachitl! [-88]	-	-
