@@ -43559,3 +43559,7 @@
 1796952733	laid	-	0	0	-	928	herb	52	an asparagus shoot	4813	casino.are	scatter
 1796952733	cmd	Luciano	23	40010	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
 1796952733	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	inventory		You are carrying: //      a tattered dungeon map // ( 2) a draught of second wind	-	+
+1796952748	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1796952749	cmd	Luciano	23	40010	dungeon.are	standing	97	7	-	stash	put all.draught	You put 4 things away, and the stash is now full.	-	-
+1796952749	cmd	Luciano	23	40010	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1796952750	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+

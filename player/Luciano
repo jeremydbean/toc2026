@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796952733
+LogO 1796952749
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 27745
+Plyd 27761
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -99,7 +99,7 @@ AchCount dungeon-bounties 4
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796952733
+LastOut  1796952749
 Rested 1820 0
 Daily 0 0 0 0 0
 SesLogin 1796904633
@@ -1059,49 +1059,6 @@ ExDe fine gauntlets common provenance~ Fine gauntlets, item level 20.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  20
-Cost 102080
-Cond 100
-Repd 0
-Val  20 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-Desc A healing draught lies here.~
-Wear -1
-Lev  20
-Cost 102080
-Cond 100
-Repd 0
-Val  20 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-Desc A healing draught lies here.~
-Wear -1
-Lev  20
-Cost 102080
-Cond 100
-Repd 0
-Val  20 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name sound amulet common~
@@ -1136,21 +1093,6 @@ ExDe fine robe common provenance~ a Fine robe, item level 23.
 Quality: common; made for a mage.
 Found by Luciano on floor 1 of The Sunken Halls (run 26), 2026-12-11; serial 1796951310000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  23
-Cost 117392
-Cond 100
-Repd 0
-Val  23 104 -1 -1 0
-Spell 1 'refresh'
 End
 
 #STASH
@@ -1859,6 +1801,64 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
