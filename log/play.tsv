@@ -43563,3 +43563,20 @@
 1796952749	cmd	Luciano	23	40010	dungeon.are	standing	97	7	-	stash	put all.draught	You put 4 things away, and the stash is now full.	-	-
 1796952749	cmd	Luciano	23	40010	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
 1796952750	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
+1796952755	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	help	stash	STASH // Syntax: stash                       what is in it, and the next price //         stash put <item> | all      from anywhere	-	+
+1796952758	refused	Luciano	23	40010	dungeon.are	sleeping	97	0	-	stash	buy	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1796952759	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1796952761	cmd	Luciano	23	40010	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1796952763	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1796952765	area	Luciano	23	4015	moria.are	dungeon.are	moria.are	1545	goto
+1796952765	cmd	Luciano	23	4015	moria.are	standing	97	1	-	goto	pit	The tunnel //   You are in a corner tunnel leading west and north. // [Exits: north west]	-	+
+1796952767	area	Luciano	23	4207	dresden.are	moria.are	dresden.are	2	recall
+1796952767	cmd	Luciano	23	4207	dresden.are	standing	97	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796952768	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1796952773	coin	Luciano	23	4208	dresden.are	-2500000	spent	stash	-	294522
+1796952773	achieved	Luciano	23	4208	dresden.are	stash-expand	10	470	stash
+1796952773	cmd	Luciano	23	4208	dresden.are	standing	97	6	-	stash	buy	                    ACHIEVEMENT EARNED // More Shelf Space  +10 points // Buy more room in your stash.	-	+
+1796952775	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Another 25 slots cost 10p, and you do not have it.	-	-
+1796952775	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	(Tip: STASH BUY <number> buys several steps at once.) // Another 25 slots cost 10p, and you do not have it.	-	-
+1796952776	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Another 25 slots cost 10p, and you do not have it.	-	-
+1796952776	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Another 25 slots cost 10p, and you do not have it.	-	-
