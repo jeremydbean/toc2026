@@ -43751,3 +43751,9 @@
 1796954036	census	-	0	0	-	herbs=51/150 components=28/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1796954036	tutorial	-	0	0	-	shown move=0 sign=0 consider=0 item=0 wear=0 fight=0 kill=0 death=0 level=0 walkto=0 guild=0 guild-remind=0 guild-auto=0 pkill=0 door=0 hunger=0 stash=1 quest=0 help=0 oracle=0 diploma=0	next=0 on=0 off=0 completed=0 school=0
 1796954096	laid	-	0	0	-	980	component	68	a gorgon's horn	7403	sewer.are	scatter
+1796954138	cmd	Luciano	24	40015	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796954140	cmd	Luciano	24	40015	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796954141	cmd	Luciano	24	40015	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796954145	cmd	Luciano	24	40015	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796954148	cmd	Luciano	24	40014	dungeon.are	standing	100	0	-	west		A drowned chapel //   The walls are crusted with barnacles and pale coral.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1796954150	cmd	Luciano	24	40014	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your icicle ^^^ DESTROYS ^^^ the triton captain! [-120]	-	-
