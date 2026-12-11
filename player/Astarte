@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796616502
+LogO 1796998838
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -38,6 +38,7 @@ Psionic  1
 PsiGrant 0
 PsiSpec ~
 PsiKnown mindbar,project,pyrotechnics,telekinesis~
+FeatHint 8
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
@@ -49,30 +50,30 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 703895
+Plyd 703940
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
 SkillDamage 127 227 53
 MeleeRatio 1458 227
 Scro 22
-Room 39800
+Room 2577
 Dungeon 0 1796616878 20794 114 6799
 DRenown 121 121 0 20794 12 20793 2 0 0 20794 2971 0 3 4 2 4 1 0 8 1 0 1 20 2 -
 DMastery cave 1
-HMV  1945 1945 518 518 421 422
-NewGold 42
-NewPlat 1966
-NewCopp 86
-NewSilv 76
+HMV  1895 1895 523 593 422 422
+NewGold 45
+NewPlat 1967
+NewCopp 94
+NewSilv 82
 BankCP 0
-IntTime 1796532091
+IntTime 1796964091
 IntTotal 0
 Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 260
+AchKills 261
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -131,10 +132,10 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 675805239 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
-AchSet bestiary-slain 4458 ~
-AchSet bestiary-seen 4458 4468 ~
-LastOut  1796616502
-Rested 0 1
+AchSet bestiary-slain 4458 4471 ~
+AchSet bestiary-seen 4458 4468 4470-4471 ~
+LastOut  1796998838
+Rested 30000 0
 Daily 0 0 0 0 0
 SesLogin 1796616477
 SesDur   25
@@ -183,12 +184,12 @@ Tutorial 0 32776
 HeraldPamphlet 1
 Save  -10
 Alig  -950
-Hit   42
-Dam   37
+Hit   39
+Dam   34
 ACs -214 -211 -223 -191
 Wimp  150
 Attr 20 16 18 18 19 10
-AMod 15 15 12 20 11 0
+AMod 15 15 15 19 15 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -256,23 +257,23 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'empower'  52  -1  50  16          0          0
-AffD 'empower'  52  -1 -100  17          0          0
-AffD 'empower'  52  -1  20  19          0          0
-AffD 'empower'  52  -1  20  18          0          0
-AffD 'empower'  52  -1  15   5          0          0
-AffD 'empower'  52  -1  11   2          0          0
-AffD 'empower'  52  -1  15   4          0          0
-AffD 'empower'  52  -1  15   3          0          0
-AffD 'giant strength'  52  -1  15   1          0          0
-AffD 'divine protection'  52  -1   0   0          0       4096
-AffD 'fire shield'  52  -1   0   0          0          8
-AffD 'protection evil'  52  -1   0   0       8192          0
-AffD 'pass door'  52  -1   0   0    1048576          0
-AffD 'fly'  52  -1   0   0     524288          0
-AffD 'haste'  52  -1   4   2    2097152          0
-AffD 'sanctuary'  52  -1   0   0        128          0
 AffD 'empower'  52  -1   0   0          0          0
+AffD 'sanctuary'  52  -1   0   0        128          0
+AffD 'haste'  52  -1   4   2    2097152          0
+AffD 'fly'  52  -1   0   0     524288          0
+AffD 'pass door'  52  -1   0   0    1048576          0
+AffD 'protection evil'  52  -1   0   0       8192          0
+AffD 'fire shield'  52  -1   0   0          0          8
+AffD 'divine protection'  52  -1   0   0          0       4096
+AffD 'giant strength'  52  -1  15   1          0          0
+AffD 'empower'  52  -1  15   3          0          0
+AffD 'empower'  52  -1  15   4          0          0
+AffD 'empower'  52  -1  11   2          0          0
+AffD 'empower'  52  -1  15   5          0          0
+AffD 'empower'  52  -1  20  18          0          0
+AffD 'empower'  52  -1  20  19          0          0
+AffD 'empower'  52  -1 -100  17          0          0
+AffD 'empower'  52  -1  50  16          0          0
 End
 
 #O
@@ -848,7 +849,7 @@ End
 #O
 Vnum 28112
 Nest 0
-Wear 17
+Wear -1
 Lev  51
 Cost 100000000
 Cond 91
@@ -975,8 +976,8 @@ Cost 27581004
 Cond 100
 Repd 0
 Val  10 10 10 10 0
-Affect -1 51 -1 -3 24 0 0
 AffD 'socket' 24 -1 1 2 0 0
+Affect -1 51 -1 -3 24 0 0
 ExDe superior greaves branani magic provenance~ Superior greaves of Branani, item level 51.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of Barrow of the Nameless (run 12), 2026-12-06; serial 1796582009000.
@@ -1074,8 +1075,8 @@ Cost 28121808
 Cond 92
 Repd 0
 Val  6 6 6 6 0
-Affect -1 52 -1 3 19 0 0
 AffD 'socket' 26 -1 2 2 0 0
+Affect -1 52 -1 3 19 0 0
 ExDe champions armguards draga magic provenance~ Champion's armguards of Draga, item level 52.
 Quality: magic; made for a thief.
 Found by Astarte on floor 4 of The Echoing Deep (run 13), 2026-12-06; serial 1796598444000.
@@ -1145,8 +1146,8 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  16 16 16 16 0
-Affect -1 53 -1 33 13 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 33 13 0 0
 ExDe breastplate oak magic provenance~ a breastplate of the Oak, item level 53.
 Quality: magic; made for a warrior.
 Found by Astarte on floor 1 of The Molten Holds (run 16), 2026-12-07; serial 1796608274000.
@@ -1166,9 +1167,9 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-Affect -1 53 -1 24 13 0 0
-Affect -1 53 -1 -8 17 0 0
 AffD 'socket' 25 -1 1 2 0 0
+Affect -1 53 -1 -8 17 0 0
+Affect -1 53 -1 24 13 0 0
 ExDe girdle breas magic provenance~ a girdle of Breas, item level 53.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of The Molten Holds (run 16), 2026-12-07; serial 1796609310000.
@@ -1236,9 +1237,9 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-Affect -1 53 -1 -3 24 0 0
-Affect -1 53 -1 1 2 0 0
 Affect -1 53 -1 2 18 0 0
+Affect -1 53 -1 1 2 0 0
+Affect -1 53 -1 -3 24 0 0
 ExDe lucky cloak hawk magic provenance~ a Lucky cloak of the Hawk, item level 53.
 Quality: magic; made for a thief.
 Found by Astarte on floor 1 of The Molten Holds (run 16), 2026-12-07; serial 1796612505000.
@@ -1273,6 +1274,18 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 20313
+Nest 0
+Wear 17
+Lev  1
+Cost 150000
+Cond 100
+Repd 0
+Val  50 1797603636 1 77 0
+Spell 3 'heal'
 End
 
 #END

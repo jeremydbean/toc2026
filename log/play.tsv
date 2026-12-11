@@ -44510,3 +44510,20 @@
 1796998639	laid	-	0	0	-	894	component	57	a trolls fingernail	6007	haon.are	scatter
 1796998754	census	-	0	0	-	herbs=30/150 components=10/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=24 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1796998767	laid	-	0	0	-	895	component	76	a vial of dragons blood	24246	crypt.are	scatter
+1796998793	area	Astarte	53	39800	dungeon.are	-	dungeon.are	-1	login
+1796998797	cmd	Astarte	53	39800	dungeon.are	standing	100	2	-	vnum	elder	[ 1714] an elder centaur // [ 6116] the elder druid // [ 7807] a valley elf elder	-	+
+1796998801	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	load	ovj 20313	Syntax: //   load mob <vnum> //   load obj <vnum> <level>	-	-
+1796998806	got	Astarte	53	39800	dungeon.are	20313	the Elder Wand	wand	1	150000	load	-
+1796998806	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	load	obj 20313	You create the Elder Wand.	-	-
+1796998809	cmd	Astarte	53	39800	dungeon.are	standing	100	0	-	wear	wand	You stop using An Angel's Heart. // You hold the Elder Wand in your hands.	-	-
+1796998814	cmd	Astarte	53	39800	dungeon.are	standing	102	0	-	'	kedavra	You say 'avada kedavra' // A sickly green glow kindles along the Elder Wand, and the air grows deathly still.	-	-
+1796998821	cmd	Astarte	53	39800	dungeon.are	standing	102	0	-	look	wand	Fifteen inches of pale elderwood, its shaft sculpted like clusters of dark // berries.  Held in hand, ZAP [target] unleashes Heal, Sanctuary, and Haste // in a single golden surge.  It never runs dry, but rests two hours between	-	+
+1796998824	cmd	Astarte	53	39800	dungeon.are	standing	102	0	-	inventory		You are carrying: // ( 3) a draught of second wind // ( 5) a draught of deep healing	-	+
+1796998825	cmd	Astarte	53	39800	dungeon.are	standing	102	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796998833	area	Astarte	53	2577	limbo.are	dungeon.are	limbo.are	40	goto
+1796998833	cmd	Astarte	53	2577	limbo.are	standing	102	2	-	goto	cityg	Inside Southeast Watchtower. //   You are inside the Southeast Watchtower. // From up here you can see above the trees and most of the valley.  There is a	-	+
+1796998836	coin	Astarte	53	2577	limbo.are	+1000000	loot	autoloot	corpse of a cityguard	1967427686
+1796998836	coin	Astarte	53	2577	limbo.are	+600	loot	autoloot	corpse of a cityguard	1967428286
+1796998836	coin	Astarte	53	2577	limbo.are	+8	loot	autoloot	corpse of a cityguard	1967428294
+1796998836	coin	Astarte	53	2577	limbo.are	+30000	loot	autoloot	corpse of a cityguard	1967458294
+1796998836	cmd	Astarte	53	2577	limbo.are	standing	102	2	-	zap	city	You level the Elder Wand at a cityguard.  A jet of blinding green light bursts from its tip! // You receive 0 experience points. // You hear a cityguard's death cry.	-	+
