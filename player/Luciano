@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796954561
+LogO 1796954617
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 29573
+Plyd 29629
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -39,7 +39,7 @@ Room 39800
 Dungeon 26 1796952451 0 0 2027
 DRenown 267 267 0 20798 4 20794 4 0 0 20798 2971 8 7 3 0 9 5 0 3 2 1 2 150 150 -
 DMastery forge 1
-HMV  801 801 176 1290 244 244
+HMV  801 801 188 1290 244 244
 NewGold 29
 NewPlat 4730
 NewCopp 712
@@ -106,7 +106,7 @@ AchCount dungeon-bounties 4
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796954561
+LastOut  1796954617
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796904633
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 790 1216 244
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -428,13 +428,13 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'poison'  24   0   0   0          0          0
-AffD 'stealth'  24   9   0   0          0         64
-AffD 'stone skin'  23  21 -40  17          0          0
-AffD 'giant strength'  24  16   2   1          0          0
-AffD 'armor'  21  16 -20  17          0          0
-AffD 'sanctuary'   3   2   0   0        128          0
-AffD 'haste'   0   2   3   2    2097152          0
+AffD 'poison'  25   1   0   0          0          0
+AffD 'stealth'  24   8   0   0          0         64
+AffD 'stone skin'  23  20 -40  17          0          0
+AffD 'giant strength'  24  15   2   1          0          0
+AffD 'armor'  21  15 -20  17          0          0
+AffD 'sanctuary'   2   1   0   0        128          0
+AffD 'haste'   0   1   3   2    2097152          0
 End
 
 #O
