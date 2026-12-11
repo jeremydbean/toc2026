@@ -44325,3 +44325,8 @@
 1796960093	laid	-	0	0	-	1195	herb	40	a clove	7676	ultima.are	scatter
 1796960093	laid	-	0	0	-	1196	component	63	a phoenix feather	935	olympus.are	scatter
 1796960242	laid	-	0	0	-	1197	component	66	a strand of hair	5842	mid_ruin.are	scatter
+1796960289	area	Luciano	26	2	limbo.are	dungeon.are	limbo.are	2472	(char)
+1796960289	laid	-	0	0	-	1198	component	60	a rakshasa's claw	5705	mid_ruin.are	scatter
+1796960291	area	Luciano	26	40015	dungeon.are	limbo.are	dungeon.are	2	(game loop)
+1796960291	cmd	Luciano	26	40015	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796960293	cmd	Luciano	26	40015	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
