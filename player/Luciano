@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796956930
+LogO 1796956990
 Vers 4
 Prom ~
 Race elf~
@@ -13,7 +13,7 @@ Psionic  0
 PsiGrant 0
 PsiSpec ~
 PsiKnown astral walk,clairvoyance,confuse,ego whip,enervate,mind leech,mindbar,mindblast,nightmare,project,psionic armor,psychic shield,pyrotechnics,shift,telekinesis,torment,transfusion,psychic scream,dominate mind,psionic storm~
-FeatUsed 576
+FeatUsed 608
 FeatHint 554
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 31942
+Plyd 32002
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -39,7 +39,7 @@ Room 39800
 Dungeon 26 1796952451 0 0 2027
 DRenown 301 301 0 20798 8 20794 5 0 0 20798 2971 12 7 3 0 9 5 0 3 2 2 2 150 150 -
 DMastery forge 1
-HMV  808 808 221 1317 250 250
+HMV  808 808 265 1340 250 250
 NewGold 29
 NewPlat 4730
 NewCopp 1200
@@ -106,7 +106,7 @@ AchCount dungeon-bounties 5
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796956930
+LastOut  1796956990
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796904633
@@ -157,10 +157,10 @@ HeraldPamphlet 1
 Save  -6
 Alig  0
 Hit   10
-Dam   2
+Dam   5
 ACs -11 -11 -11 -11
 Attr 12 15 13 14 11 9
-AMod 3 0 2 3 0 0
+AMod 3 0 2 4 1 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  is a testing bot. [*AFK*]~
 TitleSet 1
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 797 1243 250
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -428,14 +428,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'stealth'  26   9   0   0          0         64
-AffD 'haste'  25   3   3   2    2097152          0
-AffD 'bless'  23  17  -3  24          0          0
-AffD 'bless'  20  17   3  18          0          0
-AffD 'giant strength'  22  11   3   1          0          0
-AffD 'stone skin'  25  11 -40  17          0          0
-AffD 'shield'  20  19 -20  17          0          0
-AffD 'armor'  23  10 -20  17          0          0
+AffD 'stealth'  26  11   0   0          0         64
+AffD 'haste'  25   2   3   2    2097152          0
+AffD 'bless'  22  16  -3  24          0          0
+AffD 'bless'  20  16   3  18          0          0
+AffD 'giant strength'  22  10   3   1          0          0
+AffD 'stone skin'  25  10 -40  17          0          0
+AffD 'shield'  20  18 -20  17          0          0
+AffD 'armor'  23   9 -20  17          0          0
 End
 
 #O
@@ -480,7 +480,7 @@ Nest 0
 Name fine legguards common~
 ShD  Fine legguards~
 Desc Fine legguards lie here.~
-Wear 7
+Wear -1
 Lev  7
 Cost 714
 Cond 100
@@ -1098,7 +1098,7 @@ Name grimmarch legguards rare~
 ShD  Grimmarch legguards~
 Desc Grimmarch legguards lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  26
 Cost 1061632
 Cond 100
