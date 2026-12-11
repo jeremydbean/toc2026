@@ -867,6 +867,25 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
     }
 }
 
+/*
+ * Whether ARGUMENT names the Marauder's Map held in hand. LOOK and READ ask
+ * this before any other map: one carried with a Hyrule dungeon map drew
+ * the dungeon whatever room you were in (Dec 11, 2026), "map" naming both.
+ */
+bool marauder_map_held_named( CHAR_DATA *ch, const char *argument )
+{
+    OBJ_DATA *held;
+    char arg_buf[MAX_INPUT_LENGTH];
+    char arg[MAX_INPUT_LENGTH];
+
+    if ( ch == NULL || argument == NULL || argument[0] == '\0' )
+        return false;
+    toc_strlcpy( arg_buf, argument, sizeof(arg_buf) );
+    one_argument( arg_buf, arg );
+    held = get_eq_char( ch, WEAR_HOLD );
+    return arg[0] != '\0' && marauder_map_is( held ) && is_name( arg, held->name );
+}
+
 bool marauder_map_look( CHAR_DATA *ch, const char *argument )
 {
     OBJ_DATA *held;

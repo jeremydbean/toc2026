@@ -1065,6 +1065,11 @@ void do_look( CHAR_DATA *ch, char *argument )
         return;
     }
 
+    /* The Marauder's Map in hand comes before any other map it shares a
+       word with (marauder_map_held_named). */
+    if ( marauder_map_held_named( ch, arg1 ) && marauder_map_look( ch, arg1 ) )
+        return;
+
     /* A Hyrule dungeon map draws its floor plan, and a compass points. */
     if ( hyrule_look_tool( ch, arg1 ) )
         return;

@@ -125,6 +125,17 @@ class MarauderLiveTests(unittest.TestCase):
                 self.assertIn("stealthed", awake_map)
                 self.assertNotIn("Zimm", awake_map, "wizinvis immortal must never appear even when awakened")
 
+                # 3b) A Hyrule dungeon map in the pack also answers to "map":
+                # the Marauder's Map in hand comes first (Dec 11, 2026: LOOK
+                # MAP drew the Level 7 dungeon wherever its owner stood).
+                imm.command("load obj 30486", settle=1.0)
+                imm.command("give demon Zscout", settle=1.0)
+                for verb in ("look map", "read map"):
+                    held_first = scout.command(verb, settle=1.0)
+                    self.assertIn("The Marauder's Map", held_first, verb)
+                    self.assertNotIn("Demon", held_first, verb)
+                self.assertIn("Demon", scout.command("look demon", settle=1.0))
+
                 # 4) Screenreader mode prints plain text without ASCII grid boxes.
                 scout.command("screenreader on", settle=1.0)
                 sr_map = scout.command("look marauder", settle=1.0)

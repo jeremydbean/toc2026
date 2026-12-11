@@ -1571,6 +1571,10 @@ void do_read (CHAR_DATA *ch, char *argument )
         return;
     }
 
+    /* The Marauder's Map in hand first, as LOOK (marauder_map_held_named). */
+    if ( marauder_map_held_named( ch, argument ) && marauder_map_look( ch, argument ) )
+        return;
+
     /* A Hyrule dungeon map or compass (hyrule.c); LOOK says the same. */
     if ( hyrule_look_tool( ch, argument ) )
         return;
