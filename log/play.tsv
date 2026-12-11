@@ -43514,3 +43514,41 @@
 1796952657	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	restore	self	Luciano restored.	-	-
 1796952657	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike maims the triton sergeant! [-33]	-	-
 1796952660	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS the triton sergeant! [-41]	-	-
+1796952663	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike decimates the triton sergeant! [-27]	-	-
+1796952664	coin	Luciano	23	40008	dungeon.are	+2	loot	autoloot	corpse of the triton sergeant	2794388
+1796952664	coin	Luciano	23	40008	dungeon.are	+42	loot	(violence)	corpse of the triton sergeant	2794430
+1796952666	cmd	Luciano	23	40008	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (5/16 cleared), 97 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 5), 1274 experience, 0 quest points.	-	+
+1796952666	cmd	Luciano	23	40009	dungeon.are	standing	100	0	-	north		A flooded corridor //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.  The water here hides sudden drops and sharp stones;	-	+
+1796952666	cmd	Luciano	23	40009	dungeon.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1796952667	cmd	Luciano	23	40009	dungeon.are	standing	99	0	-	inventory		You are carrying: // ( 2) a draught of second wind //      a Fine robe	-	+
+1796952667	cmd	Luciano	23	40009	dungeon.are	standing	99	0	-	cast	'flamestrike' foe	Your flamestrike decimates the tadhemoth! [-28]	-	-
+1796952670	cmd	Luciano	23	40009	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike decimates the tadhemoth! [-27]	-	-
+1796952673	cmd	Luciano	23	40009	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike grazes the tadhemoth. [-8]	-	-
+1796952676	cmd	Luciano	23	40009	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike mauls the tadhemoth. [-21]	-	-
+1796952679	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	set	skill self identify 100	Your identify skill is now 100.	-	-
+1796952679	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike devastates the tadhemoth! [-31]	-	-
+1796952682	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike hits the tadhemoth. [-10]	-	-
+1796952684	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	inventory		You are carrying: // ( 2) a draught of second wind //      a Fine robe	-	+
+1796952685	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike wounds the tadhemoth. [-19]	-	-
+1796952687	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike grazes the tadhemoth. [-6]	-	-
+1796952690	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike hits the tadhemoth. [-11]	-	-
+1796952693	refused	Luciano	23	40009	dungeon.are	fighting	97	1	fight	(unknown)		Huh? Did you mean HELP or HERO?	refusal:unknown-command	-
+1796952693	cmd	Luciano	23	40009	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike decimates the tadhemoth! [-26]	-	-
+1796952696	got	Luciano	23	40009	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the tadhemoth
+1796952696	coin	Luciano	23	40009	dungeon.are	+2	loot	autoloot	corpse of the tadhemoth	2794432
+1796952696	coin	Luciano	23	40009	dungeon.are	+46	loot	cast	corpse of the tadhemoth	2794478
+1796952696	cmd	Luciano	23	40009	dungeon.are	fighting	96	1	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the tadhemoth! [-72] // The tadhemoth is DEAD!! // You receive 376 experience points (188 of them rested).	-	+
+1796952699	cmd	Luciano	23	40009	dungeon.are	standing	96	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (6/16 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 5), 1650 experience, 0 quest points.	-	+
+1796952699	cmd	Luciano	23	40009	dungeon.are	standing	96	0	-	help	iden	IDENTIFY // Syntax: cast identify <object> //         identify <item>           (at Mirabel Ashgrove, for a fee)	-	+
+1796952700	cmd	Luciano	23	40010	dungeon.are	standing	96	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A half-sunken colonnade	-	+
+1796952700	cmd	Luciano	23	40010	dungeon.are	standing	96	0	-	east		Alas, you cannot go that way.	-	-
+1796952701	cmd	Luciano	23	40010	dungeon.are	standing	96	0	-	cast	'flamestrike' foe	Your flamestrike decimates the ixitxachitl! [-27]	-	-
+1796952704	cmd	Luciano	23	40010	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike hits the ixitxachitl. [-10]	-	-
+1796952706	cmd	Luciano	23	40010	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the ixitxachitl! [-72]	-	-
+1796952709	cmd	Luciano	23	40010	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike maims the ixitxachitl! [-36]	-	-
+1796952712	coin	Luciano	23	40010	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	2794480
+1796952712	coin	Luciano	23	40010	dungeon.are	+42	loot	cast	corpse of the ixitxachitl	2794522
+1796952712	cmd	Luciano	23	40010	dungeon.are	fighting	96	1	fight	cast	'flamestrike'	Your flamestrike MANGLES the ixitxachitl! [-54] // The ixitxachitl is DEAD!! // You receive 268 experience points (134 of them rested).	-	+
+1796952715	cmd	Luciano	23	40010	dungeon.are	standing	96	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (7/16 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 5), 1918 experience, 0 quest points.	-	+
+1796952715	cmd	Luciano	23	40010	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
+1796952717	cmd	Luciano	23	40010	dungeon.are	sleeping	96	0	-	inventory		You are carrying: //      a tattered dungeon map // ( 2) a draught of second wind	-	+
