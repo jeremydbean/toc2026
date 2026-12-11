@@ -44134,3 +44134,27 @@
 1796957059	laid	-	0	0	-	1118	herb	36	a belladonna plant	1379	htower.are	scatter
 1796957060	cmd	Luciano	26	40075	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell DISEMBOWELS the froghemoth! [-43]	-	-
 1796957063	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell injures the froghemoth. [-14]	-	-
+1796957066	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	wear	slee	You stop using sleeves of Elestair. // You wear Fine sleeves on your arms.	-	-
+1796957066	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the froghemoth! [-97]	-	-
+1796957069	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
+1796957069	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell MUTILATES the froghemoth! [-40]	-	-
+1796957072	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell hits the froghemoth. [-9]	-	-
+1796957075	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	wear	slee	You stop using Fine sleeves. // You wear sleeves of Elestair on your arms.	-	-
+1796957075	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
+1796957075	coin	Luciano	26	40075	dungeon.are	+2	loot	autoloot	corpse of the froghemoth	4730295750
+1796957075	coin	Luciano	26	40075	dungeon.are	+52	loot	cast	corpse of the froghemoth	4730295802
+1796957075	cmd	Luciano	26	40075	dungeon.are	fighting	97	1	fight	cast	'harm'	Your harm spell hits the froghemoth. [-11] // The froghemoth is DEAD!! // You receive 149 experience points.	-	+
+1796957078	cmd	Luciano	26	40075	dungeon.are	standing	97	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 26 (2/20 cleared), 23 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.4 levels (cap 5), 7390 experience, 192 quest points.	-	+
+1796957078	cmd	Luciano	26	40074	dungeon.are	standing	97	0	-	west		A tidal cistern //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1796957079	cmd	Luciano	26	40074	dungeon.are	standing	97	0	-	west		The triton sorcerer lunges into your path before you can get away! // You parry the triton sorcerer's attack.	-	-
+1796957080	cmd	Luciano	26	40074	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the triton sorcerer! [-74]	-	-
+1796957083	cmd	Luciano	26	40074	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell devastates the triton sorcerer! [-29]	-	-
+1796957086	cmd	Luciano	26	40074	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell injures the triton sorcerer. [-13]	-	-
+1796957091	cmd	Luciano	26	40074	dungeon.are	fighting	97	0	fight	restore		Room restored.	-	-
+1796957091	cmd	Luciano	26	40074	dungeon.are	fighting	97	0	fight	peace		All is peaceful.	-	-
+1796957091	cmd	Luciano	26	40074	dungeon.are	standing	97	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 26 (2/20 cleared), 23 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.4 levels (cap 5), 7390 experience, 192 quest points.	-	+
+1796957095	item	Luciano	26	40074	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1796957095	cmd	Luciano	26	39800	dungeon.are	standing	97	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1796957097	sightings	Luciano	26	39800	dungeon.are	mob	39801:1/0/0 39800:1/0/0 39810:33/33/0 4004:1/0/0 4001:1/0/0 4202:1/0/0 4201:1/0/0 39811:2/2/0 39870:1/0/0
+1796957097	sightings	Luciano	26	39800	dungeon.are	item	39800:2/0 16:2/0 15:2/0
+1796957097	session	Luciano	26	39800	dungeon.are	quit	5877s	+6 levels	+12051 exp	+4727501588 copper	34 kills	0 deaths	0 quests	484 commands	3 refused	coin: loot 15s 88c, spent 5272p 50g	spent on: stash 5272p 50g	exp: dungeon +7390
