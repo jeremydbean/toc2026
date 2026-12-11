@@ -84,6 +84,11 @@ Mudlet's reviewers tested the package and asked for two things:
   containers with direct positioned `Geyser.Label` widgets, and ships layout 8
   moving disconnected Newbie Train stops out of `Hatchet Mud School` and 2
   holding rooms out of `City of Dresden` so both starter maps are 100% connected.
+- **1.5.35 (2026-12-10):** Layout 9 gives `The Void` and `The Jail` their own
+  solitary areas/floors (and isolates `Limbo` on floor `0`), moves Dresden's
+  Bank, Exotic Pet Shop, South Wall Roads, Mayor's Office, and Oracle's Sanctum
+  out of `limbo.are` back into Dresden, places each disconnected satellite on
+  its own floor, and stops click-to-walk from retrying a known-locked door twice.
 
 ## Status: 2026-11-07
 

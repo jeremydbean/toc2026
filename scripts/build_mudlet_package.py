@@ -279,16 +279,56 @@ def load_world_rooms():
         )),
     )
 
+    # Layout 9 (2026-12-10): area/limbo.are holds several Dresden city rooms
+    # (First National Bank 4, Exotic Pet Shop 2562, Mayor's Office 2550..2560,
+    # South Wall Roads 2564..2584, Oracle's Sanctum 8, Pet Storage 2563) along
+    # with unrelated system rooms (The Void 1, Limbo 2, The Jail 3/5/6/7, Rest
+    # Area 9). Re-home the Dresden rooms into Dresden and give The Void and The
+    # Jail their own areas so each isolated room floats cleanly on its own floor.
+    limbo_to_dresden_city = frozenset({4, 2562} | set(range(2564, 2585)))
+    limbo_to_devota = frozenset({8})
+    limbo_to_holding = frozenset({2563})
+    limbo_mayor_office = frozenset(range(2550, 2561))
+    limbo_void = frozenset({1})
+    limbo_jail = frozenset({3, 5, 6, 7})
+
     areas = []
     extra_areas = []
     layout5_extra_areas = []
     layout6_extra_areas = []
     layout8_extra_areas = []
+    layout9_extra_areas = []
+    dresden_city_extras = []
+    devota_extras = []
+    holding_extras = []
     for index, name in enumerate(ordered, start=1):
         members = by_file[name]
         sample = rooms[min(members)]
         title = (sample.area_name or name).strip() or name
         remaining = set(members)
+        # Re-home Dresden rooms that live in limbo.are and carve out Void / Jail.
+        if 1 in members and 2 in members:
+            take = sorted(v for v in remaining if v in limbo_to_dresden_city)
+            if take:
+                remaining.difference_update(take)
+                dresden_city_extras.extend(take)
+            take = sorted(v for v in remaining if v in limbo_to_devota)
+            if take:
+                remaining.difference_update(take)
+                devota_extras.extend(take)
+            take = sorted(v for v in remaining if v in limbo_to_holding)
+            if take:
+                remaining.difference_update(take)
+                holding_extras.extend(take)
+            for sub_title, vset in (
+                ("Dresden: Mayor's Office", limbo_mayor_office),
+                ("The Void", limbo_void),
+                ("The Jail", limbo_jail),
+            ):
+                sub = sorted(v for v in remaining if v in vset)
+                if sub:
+                    remaining.difference_update(sub)
+                    layout9_extra_areas.append((sub_title, sub))
         # Apply layout-6 Dresden sub-splits out of existing Dresden sub-areas
         # after layout-4/5 carve-outs so IDs 93..130 keep their exact positions.
         splits = None
@@ -343,9 +383,27 @@ def load_world_rooms():
                         layout8_extra_areas.append((sub_title, sub))
         areas.append((index, title, sorted(remaining)))
 
+    # Merge the re-homed limbo.are Dresden rooms into their Dresden areas.
+    if dresden_city_extras:
+        for idx, (aid, title, mems) in enumerate(areas):
+            if 2401 in mems:
+                areas[idx] = (aid, title, sorted(set(mems) | set(dresden_city_extras)))
+                break
+    if devota_extras:
+        for idx, (sub_title, mems) in enumerate(extra_areas):
+            if sub_title == "Dresden: Temple of Devota":
+                extra_areas[idx] = (sub_title, sorted(set(mems) | set(devota_extras)))
+                break
+    if holding_extras:
+        for idx, (sub_title, mems) in enumerate(layout8_extra_areas):
+            if sub_title == "Dresden: Holding Rooms":
+                layout8_extra_areas[idx] = (sub_title, sorted(set(mems) | set(holding_extras)))
+                break
+
     next_id = len(areas) + 1
     for sub_title, sub_members in (
-        extra_areas + layout5_extra_areas + layout6_extra_areas + layout8_extra_areas
+        extra_areas + layout5_extra_areas + layout6_extra_areas
+        + layout8_extra_areas + layout9_extra_areas
     ):
         areas.append((next_id, sub_title, sub_members))
         next_id += 1
@@ -609,8 +667,19 @@ def _pack(blocks):
 
     pack_shelf(regular, -main_height - 3)
     if satellites:
-        min_real_z = min(c[2] for c in placed.values())
-        pack_shelf(satellites, 0, z_ceil=min_real_z - 2)
+        # Give each disconnected satellite component its own dedicated floor
+        # below the lowest walkable floor so standing in one closet or secret
+        # room never shows unrelated closets beside it.
+        next_z = min(c[2] for c in placed.values()) - 2
+        for block in satellites:
+            xs = [c[0] for c in block.values()]
+            ys = [c[1] for c in block.values()]
+            zs = [c[2] for c in block.values()]
+            dx, dy = -min(xs), -max(ys)
+            dz = next_z - max(zs)
+            for vnum, (x, y, z) in block.items():
+                placed[vnum] = (x + dx, y + dy, z + dz)
+            next_z -= (max(zs) - min(zs) + 1)
     return placed
 
 
@@ -1046,6 +1115,11 @@ def layout_area(rooms):
     """
     if 30200 in rooms:
         return _layout_hyrule_overworld(rooms)
+    # Isolated system rooms (Limbo/Rest Area or The Jail's separate cells):
+    # put each room alone on its own floor at (0, 0, -i) so standing in Limbo
+    # or a jail cell shows a single solitary room instead of a row of boxes.
+    if rooms.keys() <= {2, 9} or rooms.keys() <= {3, 5, 6, 7}:
+        return {vnum: (0, 0, -idx) for idx, vnum in enumerate(sorted(rooms))}
     links = _links(rooms)
     blocks = []
     for part in _components(rooms, links):

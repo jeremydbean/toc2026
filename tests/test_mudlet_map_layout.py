@@ -325,6 +325,27 @@ class AtlasLayoutTests(unittest.TestCase):
                 f"Disconnected satellite room {satellite} should sit below floor 0",
             )
 
+        # Layout 9: The Void, The Jail, and Limbo are solitary on their own floors,
+        # and the Dresden rooms stored in limbo.are live in Dresden proper.
+        self.assertIn("The Void", names.values())
+        self.assertIn("The Jail", names.values())
+        self.assertIn("Dresden: Mayor's Office", names.values())
+        void_id = next(key for key, name in names.items() if name == "The Void")
+        void_rooms = [v for v, (where, _at, _ex) in rooms.items() if where == void_id]
+        self.assertEqual(void_rooms, [1])
+        self.assertEqual(rooms[1][1], (0, 0, 0))
+        jail_id = area_id("The Jail")
+        jail_zs = [rooms[v][1][2] for v in (3, 5, 6, 7)]
+        self.assertEqual(len(set(jail_zs)), 4, "Each Jail cell should have its own solitary floor")
+        self.assertTrue(all(rooms[v][0] == jail_id for v in (3, 5, 6, 7)))
+        limbo_id = area_id("Diku    Limbo")
+        self.assertEqual(rooms[2][0], limbo_id)
+        self.assertNotEqual(rooms[2][1][2], rooms[9][1][2])
+        dresden_id = area_id("City of Dresden")
+        self.assertEqual(rooms[4][0], dresden_id, "First National Bank of Dresden should be in City of Dresden")
+        self.assertEqual(rooms[2562][0], dresden_id, "Exotic Pet Shop should be in City of Dresden")
+        self.assertEqual(rooms[8][0], area_id("Dresden: Temple of Devota"), "Oracle's Sanctum should be in Temple of Devota")
+
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are
         a mark in the room and no line (TMapPainter.cpp)."""

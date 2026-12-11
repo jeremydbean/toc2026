@@ -5,6 +5,15 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210mudlet1535 2026-12-10
+Mudlet package 1.5.35 (atlas layout 9) cleans up The Void, Limbo, and
+The Jail so each solitary room sits alone on its own floor (with The Void
+and The Jail as their own areas), moves Dresden's First National Bank,
+Exotic Pet Shop, South Wall Roads, Mayor's Office, and Oracle's Sanctum
+out of Limbo back into Dresden's maps, gives each disconnected satellite
+room its own isolated floor, and stops click-to-walk from retrying a
+known-locked door a second time.
+
 @ 20261210mudlet1534 2026-12-10
 Mudlet package 1.5.34 (atlas layout 8) fixes the bottom sidebar tab bar
 (Chat/Tells/Here/Items/Buffs/Group) and bottom clickable exit buttons

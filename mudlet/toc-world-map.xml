@@ -144,36 +144,39 @@
   <area id="141" name="Rome: The Aqueduct" />
   <area id="142" name="Mud School: Newbie Train Stops" />
   <area id="143" name="Dresden: Holding Rooms" />
+  <area id="144" name="Dresden: Mayor's Office" />
+  <area id="145" name="The Void" />
+  <area id="146" name="The Jail" />
  </areas>
  <rooms>
-  <room id="1" area="53" title="The Void" environment="2">
-   <coord x="0" y="0" z="-3" />
+  <room id="1" area="145" title="The Void" environment="2">
+   <coord x="0" y="0" z="0" />
   </room>
   <room id="2" area="53" title="Limbo" environment="2">
-   <coord x="2" y="0" z="-3" />
+   <coord x="0" y="0" z="0" />
   </room>
-  <room id="3" area="53" title="The Jail" environment="1">
-   <coord x="4" y="0" z="-3" />
+  <room id="3" area="146" title="The Jail" environment="1">
+   <coord x="0" y="0" z="0" />
   </room>
-  <room id="4" area="53" title="The First National Bank of Dresden." environment="1">
-   <coord x="6" y="0" z="-3" />
+  <room id="4" area="23" title="The First National Bank of Dresden." environment="1">
+   <coord x="12" y="-5" z="0" />
    <exit direction="west" target="2484" />
   </room>
-  <room id="5" area="53" title="The Jail" environment="1">
-   <coord x="8" y="0" z="-3" />
+  <room id="5" area="146" title="The Jail" environment="1">
+   <coord x="0" y="0" z="-1" />
   </room>
-  <room id="6" area="53" title="The Jail" environment="1">
-   <coord x="10" y="0" z="-3" />
+  <room id="6" area="146" title="The Jail" environment="1">
+   <coord x="0" y="0" z="-2" />
   </room>
-  <room id="7" area="53" title="The Jail" environment="1">
-   <coord x="12" y="0" z="-3" />
+  <room id="7" area="146" title="The Jail" environment="1">
+   <coord x="0" y="0" z="-3" />
   </room>
-  <room id="8" area="53" title="The Oracle's Sanctum" environment="1">
-   <coord x="14" y="0" z="-3" />
+  <room id="8" area="94" title="The Oracle's Sanctum" environment="1">
+   <coord x="1" y="-4" z="1" />
    <exit direction="down" target="4207" />
   </room>
   <room id="9" area="53" title="Rest Area" environment="1">
-   <coord x="0" y="-2" z="-3" />
+   <coord x="0" y="0" z="-1" />
   </room>
   <room id="10" area="17" title="A path upwards" environment="6">
    <coord x="0" y="-1" z="-1" />
@@ -1976,14 +1979,14 @@
    <exit direction="north" target="800" />
   </room>
   <room id="815" area="16" title="In an elevator" environment="1">
-   <coord x="3" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
   </room>
   <room id="816" area="16" title="In an open elevator" environment="1">
    <coord x="2" y="0" z="0" />
    <exit direction="south" target="809" />
   </room>
   <room id="817" area="16" title="In an elevator" environment="1">
-   <coord x="5" y="0" z="-2" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="818" area="16" title="The DJ Booth" environment="1">
    <coord x="1" y="-2" z="1" />
@@ -6262,7 +6265,7 @@
    <exit direction="east" target="2397" />
   </room>
   <room id="2401" area="23" title="Center of Oak Tree Square." environment="2">
-   <coord x="8" y="-9" z="0" />
+   <coord x="8" y="-10" z="0" />
    <exit direction="north" target="2402" />
    <exit direction="east" target="2403" />
    <exit direction="south" target="2404" />
@@ -6271,61 +6274,61 @@
    <exit direction="down" target="4649" />
   </room>
   <room id="2402" area="23" title="Northern Oak Tree Square." environment="2">
-   <coord x="8" y="-8" z="0" />
+   <coord x="8" y="-9" z="0" />
    <exit direction="north" target="2415" />
    <exit direction="east" target="2407" />
    <exit direction="south" target="2401" />
    <exit direction="west" target="2406" />
   </room>
   <room id="2403" area="23" title="Eastern Oak Tree Square." environment="2">
-   <coord x="9" y="-9" z="0" />
+   <coord x="9" y="-10" z="0" />
    <exit direction="north" target="2407" />
    <exit direction="east" target="2420" />
    <exit direction="south" target="2408" />
    <exit direction="west" target="2401" />
   </room>
   <room id="2404" area="23" title="Southern Oak Tree Square." environment="2">
-   <coord x="8" y="-10" z="0" />
+   <coord x="8" y="-11" z="0" />
    <exit direction="north" target="2401" />
    <exit direction="east" target="2408" />
    <exit direction="south" target="2427" />
    <exit direction="west" target="2409" />
   </room>
   <room id="2405" area="23" title="Western Oak Tree Square." environment="2">
-   <coord x="7" y="-9" z="0" />
+   <coord x="7" y="-10" z="0" />
    <exit direction="north" target="2406" />
    <exit direction="east" target="2401" />
    <exit direction="south" target="2409" />
    <exit direction="west" target="2433" />
   </room>
   <room id="2406" area="23" title="Northwestern Oak Tree Square." environment="2">
-   <coord x="7" y="-8" z="0" />
+   <coord x="7" y="-9" z="0" />
    <exit direction="east" target="2402" />
    <exit direction="south" target="2405" />
   </room>
   <room id="2407" area="23" title="Northeastern Oak Tree Square." environment="2">
-   <coord x="9" y="-8" z="0" />
+   <coord x="9" y="-9" z="0" />
    <exit direction="south" target="2403" />
    <exit direction="west" target="2402" />
   </room>
   <room id="2408" area="23" title="Southeastern Oak Tree Square." environment="2">
-   <coord x="9" y="-10" z="0" />
+   <coord x="9" y="-11" z="0" />
    <exit direction="north" target="2403" />
    <exit direction="south" target="2537" />
    <exit direction="west" target="2404" />
   </room>
   <room id="2409" area="23" title="Southwestern Oak Tree Square." environment="2">
-   <coord x="7" y="-10" z="0" />
+   <coord x="7" y="-11" z="0" />
    <exit direction="north" target="2405" />
    <exit direction="east" target="2404" />
   </room>
   <room id="2410" area="23" title="Climbing the Oak Tree..." environment="4">
-   <coord x="8" y="-9" z="1" />
+   <coord x="8" y="-10" z="1" />
    <exit direction="up" target="2411" />
    <exit direction="down" target="2401" />
   </room>
   <room id="2411" area="23" title="Up in the Oak Tree." environment="4">
-   <coord x="8" y="-9" z="2" />
+   <coord x="8" y="-10" z="2" />
    <exit direction="north" target="2413" />
    <exit direction="east" target="2412" />
    <exit direction="west" target="2499" />
@@ -6333,21 +6336,21 @@
    <exit direction="down" target="2410" />
   </room>
   <room id="2412" area="23" title="Out on a limb..." environment="4">
-   <coord x="9" y="-9" z="2" />
+   <coord x="9" y="-10" z="2" />
    <exit direction="west" target="2411" />
   </room>
   <room id="2413" area="23" title="Outside a treehouse." environment="4">
-   <coord x="8" y="-8" z="2" />
+   <coord x="8" y="-9" z="2" />
    <exit direction="north" target="2498" />
    <exit direction="south" target="2411" />
   </room>
   <room id="2414" area="23" title="Top of the oak tree." environment="4">
-   <coord x="8" y="-9" z="3" />
+   <coord x="8" y="-10" z="3" />
    <exit direction="up" target="2497" />
    <exit direction="down" target="2411" />
   </room>
   <room id="2415" area="23" title="Main Processional." environment="2">
-   <coord x="8" y="-6" z="0" />
+   <coord x="8" y="-7" z="0" />
    <exit direction="north" target="2496" />
    <exit direction="east" target="2485" />
    <exit direction="south" target="2402" />
@@ -6374,293 +6377,293 @@
    <exit direction="north" target="4649" />
   </room>
   <room id="2420" area="23" title="Battle Road" environment="2">
-   <coord x="11" y="-9" z="0" />
+   <coord x="11" y="-10" z="0" />
    <exit direction="east" target="2421" />
    <exit direction="west" target="2403" />
   </room>
   <room id="2421" area="23" title="Battle Road" environment="2">
-   <coord x="12" y="-9" z="0" />
+   <coord x="12" y="-10" z="0" />
    <exit direction="east" target="2422" />
    <exit direction="south" target="2441" />
    <exit direction="west" target="2420" />
   </room>
   <room id="2422" area="23" title="Battle Road" environment="2">
-   <coord x="13" y="-9" z="0" />
+   <coord x="13" y="-10" z="0" />
    <exit direction="east" target="2423" />
    <exit direction="west" target="2421" />
   </room>
   <room id="2423" area="23" title="Battle Road" environment="2">
-   <coord x="14" y="-9" z="0" />
+   <coord x="14" y="-10" z="0" />
    <exit direction="north" target="2459" />
    <exit direction="east" target="2424" />
    <exit direction="south" target="2535" />
    <exit direction="west" target="2422" />
   </room>
   <room id="2424" area="23" title="Battle Road" environment="2">
-   <coord x="15" y="-9" z="0" />
+   <coord x="15" y="-10" z="0" />
    <exit direction="east" target="2425" />
    <exit direction="west" target="2423" />
   </room>
   <room id="2425" area="23" title="Gate to Citadel of War on Battle Road" environment="2">
-   <coord x="16" y="-9" z="0" />
+   <coord x="16" y="-10" z="0" />
    <exit direction="north" target="4401" />
    <exit direction="east" target="2426" />
    <exit direction="west" target="2424" />
   </room>
   <room id="2426" area="23" title="Inside the Eastern Gates of Dresden." environment="2">
-   <coord x="17" y="-9" z="0" />
+   <coord x="18" y="-10" z="0" />
    <exit direction="east" target="2440" />
    <exit direction="south" target="2571" />
    <exit direction="west" target="2425" />
   </room>
   <room id="2427" area="23" title="Main Processional." environment="2">
-   <coord x="8" y="-11" z="0" />
+   <coord x="8" y="-12" z="0" />
    <exit direction="north" target="2404" />
    <exit direction="south" target="2428" />
    <exit direction="west" target="4201" />
   </room>
   <room id="2428" area="23" title="Main Processional." environment="2">
-   <coord x="8" y="-12" z="0" />
+   <coord x="8" y="-13" z="0" />
    <exit direction="north" target="2427" />
    <exit direction="south" target="2429" />
   </room>
   <room id="2429" area="23" title="Bridge of the Mermaids." environment="2">
-   <coord x="8" y="-13" z="0" />
+   <coord x="8" y="-14" z="0" />
    <exit direction="north" target="2428" />
    <exit direction="south" target="2430" />
   </room>
   <room id="2430" area="23" title="Main Processional." environment="2">
-   <coord x="8" y="-14" z="0" />
+   <coord x="8" y="-15" z="0" />
    <exit direction="north" target="2429" />
    <exit direction="east" target="2562" />
    <exit direction="south" target="2431" />
    <exit direction="west" target="2550" />
   </room>
   <room id="2431" area="23" title="Inside the Southern Gates of Dresden." environment="2">
-   <coord x="8" y="-15" z="0" />
+   <coord x="8" y="-16" z="0" />
    <exit direction="north" target="2430" />
    <exit direction="south" target="2432" />
    <exit direction="west" target="2584" />
   </room>
   <room id="2432" area="23" title="Outside the Southern Gates of Dresden." environment="2">
-   <coord x="8" y="-16" z="0" />
+   <coord x="8" y="-17" z="0" />
    <exit direction="north" target="2431" />
    <exit direction="south" target="3505" />
   </room>
   <room id="2433" area="23" title="Temple Boulevard." environment="2">
-   <coord x="6" y="-9" z="0" />
+   <coord x="6" y="-10" z="0" />
    <exit direction="east" target="2405" />
    <exit direction="south" target="4201" />
    <exit direction="west" target="2434" />
   </room>
   <room id="2434" area="23" title="Temple Boulevard." environment="2">
-   <coord x="5" y="-9" z="0" />
+   <coord x="5" y="-10" z="0" />
    <exit direction="east" target="2433" />
    <exit direction="west" target="2435" />
   </room>
   <room id="2435" area="23" title="Temple Boulevard." environment="2">
-   <coord x="4" y="-9" z="0" />
+   <coord x="4" y="-10" z="0" />
    <exit direction="east" target="2434" />
    <exit direction="south" target="2495" />
    <exit direction="west" target="2436" />
   </room>
   <room id="2436" area="23" title="Temple Boulevard." environment="2">
-   <coord x="3" y="-9" z="0" />
+   <coord x="3" y="-10" z="0" />
    <exit direction="north" target="2512" />
    <exit direction="east" target="2435" />
    <exit direction="south" target="800" />
    <exit direction="west" target="2437" />
   </room>
   <room id="2437" area="23" title="Temple Boulevard." environment="2">
-   <coord x="2" y="-9" z="0" />
+   <coord x="2" y="-10" z="0" />
    <exit direction="north" target="4601" />
    <exit direction="east" target="2436" />
    <exit direction="south" target="4800" />
    <exit direction="west" target="2438" />
   </room>
   <room id="2438" area="23" title="Inside the Western Gates of Dresden." environment="2">
-   <coord x="1" y="-9" z="0" />
+   <coord x="1" y="-10" z="0" />
    <exit direction="east" target="2437" />
    <exit direction="south" target="2564" />
    <exit direction="west" target="2439" />
   </room>
   <room id="2439" area="23" title="Outside the Western Gates of Dresden." environment="2">
-   <coord x="0" y="-9" z="0" />
+   <coord x="0" y="-10" z="0" />
    <exit direction="north" target="3900" />
    <exit direction="east" target="2438" />
    <exit direction="west" target="6000" />
   </room>
   <room id="2440" area="23" title="Outside the Eastern Gates of Dresden." environment="2">
-   <coord x="18" y="-9" z="0" />
+   <coord x="19" y="-10" z="0" />
    <exit direction="north" target="3908" />
    <exit direction="east" target="3503" />
    <exit direction="west" target="2426" />
   </room>
   <room id="2441" area="23" title="River Road." environment="2">
-   <coord x="12" y="-11" z="0" />
+   <coord x="12" y="-12" z="0" />
    <exit direction="north" target="2421" />
    <exit direction="east" target="2442" />
    <exit direction="west" target="2453" />
   </room>
   <room id="2442" area="23" title="River Road." environment="2">
-   <coord x="13" y="-11" z="0" />
+   <coord x="13" y="-12" z="0" />
    <exit direction="north" target="2452" />
    <exit direction="south" target="2443" />
    <exit direction="west" target="2441" />
   </room>
   <room id="2443" area="23" title="River Road." environment="2">
-   <coord x="13" y="-12" z="0" />
+   <coord x="13" y="-14" z="0" />
    <exit direction="north" target="2442" />
    <exit direction="east" target="2444" />
   </room>
   <room id="2444" area="23" title="River Road." environment="2">
-   <coord x="14" y="-12" z="0" />
+   <coord x="14" y="-14" z="0" />
    <exit direction="north" target="2451" />
    <exit direction="east" target="2445" />
    <exit direction="west" target="2443" />
   </room>
   <room id="2445" area="23" title="End of River Road." environment="2">
-   <coord x="15" y="-12" z="0" />
+   <coord x="15" y="-14" z="0" />
    <exit direction="north" target="4501" />
    <exit direction="east" target="2101" />
    <exit direction="south" target="2446" />
    <exit direction="west" target="2444" />
   </room>
   <room id="2446" area="23" title="Docks of Dresden." environment="2">
-   <coord x="15" y="-13" z="0" />
+   <coord x="15" y="-16" z="0" />
    <exit direction="north" target="2445" />
    <exit direction="east" target="2447" />
    <exit direction="south" target="2448" />
    <exit direction="west" target="2450" />
   </room>
   <room id="2447" area="23" title="Docks of Dresden." environment="2">
-   <coord x="16" y="-13" z="0" />
+   <coord x="16" y="-16" z="0" />
    <exit direction="east" target="2578" />
    <exit direction="south" target="2449" />
    <exit direction="west" target="2446" />
   </room>
   <room id="2448" area="23" title="First Pier." environment="2">
-   <coord x="15" y="-14" z="0" />
+   <coord x="15" y="-17" z="0" />
    <exit direction="north" target="2446" />
    <exit direction="south" target="2518" />
   </room>
   <room id="2449" area="23" title="Second Pier." environment="2">
-   <coord x="16" y="-14" z="0" />
+   <coord x="16" y="-17" z="0" />
    <exit direction="north" target="2447" />
    <exit direction="south" target="2517" />
   </room>
   <room id="2450" area="23" title="Jerry's Boatshop." environment="1">
-   <coord x="14" y="-13" z="0" />
+   <coord x="14" y="-16" z="0" />
    <exit direction="east" target="2446" />
    <exit direction="down" target="53" />
   </room>
   <room id="2451" area="23" title="Warehouse." environment="1">
-   <coord x="14" y="-11" z="0" />
+   <coord x="14" y="-13" z="0" />
    <exit direction="south" target="2444" />
   </room>
   <room id="2452" area="23" title="Leather Worker Shop." environment="1">
-   <coord x="13" y="-10" z="0" />
+   <coord x="13" y="-11" z="0" />
    <exit direction="south" target="2442" />
   </room>
   <room id="2453" area="23" title="Front room of the Riverside Tavern." environment="1">
-   <coord x="11" y="-11" z="0" />
+   <coord x="11" y="-12" z="0" />
    <exit direction="east" target="2441" />
    <exit direction="west" target="2454" />
   </room>
   <room id="2454" area="23" title="Main Room." environment="1">
-   <coord x="10" y="-11" z="0" />
+   <coord x="10" y="-12" z="0" />
    <exit direction="north" target="2455" />
    <exit direction="east" target="2453" />
    <exit direction="up" target="2456" />
   </room>
   <room id="2455" area="23" title="Bar." environment="1">
-   <coord x="10" y="-10" z="0" />
+   <coord x="10" y="-11" z="0" />
    <exit direction="south" target="2454" />
   </room>
   <room id="2456" area="23" title="Hallway." environment="1">
-   <coord x="10" y="-11" z="1" />
+   <coord x="10" y="-12" z="1" />
    <exit direction="south" target="2457" />
    <exit direction="west" target="2458" />
    <exit direction="down" target="2454" />
   </room>
   <room id="2457" area="23" title="Private Bedroom." environment="1">
-   <coord x="10" y="-12" z="1" />
+   <coord x="10" y="-13" z="1" />
    <exit direction="north" target="2456" />
   </room>
   <room id="2458" area="23" title="Private Room." environment="1">
-   <coord x="9" y="-11" z="1" />
+   <coord x="9" y="-12" z="1" />
    <exit direction="east" target="2456" />
   </room>
   <room id="2459" area="23" title="Common room of the Bloody Axe Inn." environment="1">
-   <coord x="14" y="-8" z="0" />
+   <coord x="14" y="-9" z="0" />
    <exit direction="north" target="2463" />
    <exit direction="east" target="2461" />
    <exit direction="south" target="2423" />
    <exit direction="west" target="2460" />
   </room>
   <room id="2460" area="23" title="Common room of the Bloody Axe Inn." environment="1">
-   <coord x="13" y="-8" z="0" />
+   <coord x="13" y="-9" z="0" />
    <exit direction="north" target="2462" />
    <exit direction="east" target="2459" />
   </room>
   <room id="2461" area="23" title="Common room of the Bloody Axe Inn." environment="1">
-   <coord x="15" y="-8" z="0" />
+   <coord x="15" y="-9" z="0" />
    <exit direction="west" target="2459" />
    <exit direction="up" target="2464" />
   </room>
   <room id="2462" area="23" title="Bar." environment="1">
-   <coord x="13" y="-7" z="0" />
+   <coord x="13" y="-8" z="0" />
    <exit direction="east" target="2463" />
    <exit direction="south" target="2460" />
   </room>
   <room id="2463" area="23" title="Bar." environment="1">
-   <coord x="14" y="-7" z="0" />
+   <coord x="14" y="-8" z="0" />
    <exit direction="south" target="2459" />
    <exit direction="west" target="2462" />
   </room>
   <room id="2464" area="23" title="Hallway." environment="1">
-   <coord x="15" y="-8" z="1" />
+   <coord x="15" y="-9" z="1" />
    <exit direction="west" target="2465" />
    <exit direction="down" target="2461" />
   </room>
   <room id="2465" area="23" title="Hallway." environment="1">
-   <coord x="14" y="-8" z="1" />
+   <coord x="14" y="-9" z="1" />
    <exit direction="north" target="2468" />
    <exit direction="east" target="2464" />
    <exit direction="west" target="2466" />
   </room>
   <room id="2466" area="23" title="End of the hallway." environment="1">
-   <coord x="13" y="-8" z="1" />
+   <coord x="13" y="-9" z="1" />
    <exit direction="north" target="2467" />
    <exit direction="east" target="2465" />
    <exit direction="west" target="2469" />
   </room>
   <room id="2467" area="23" title="Private Room." environment="1">
-   <coord x="13" y="-7" z="1" />
+   <coord x="13" y="-8" z="1" />
    <exit direction="south" target="2466" />
   </room>
   <room id="2468" area="23" title="Private Room." environment="1">
-   <coord x="14" y="-7" z="1" />
+   <coord x="14" y="-8" z="1" />
    <exit direction="south" target="2465" />
   </room>
   <room id="2469" area="23" title="Private Room." environment="1">
-   <coord x="12" y="-8" z="1" />
+   <coord x="12" y="-9" z="1" />
    <exit direction="east" target="2466" />
   </room>
   <room id="2470" area="23" title="Wizards Way." environment="2">
-   <coord x="7" y="-6" z="0" />
+   <coord x="7" y="-7" z="0" />
    <exit direction="east" target="2415" />
    <exit direction="west" target="2471" />
   </room>
   <room id="2471" area="23" title="Wizards Way." environment="2">
-   <coord x="6" y="-6" z="0" />
+   <coord x="6" y="-7" z="0" />
    <exit direction="north" target="4319" />
    <exit direction="east" target="2470" />
    <exit direction="south" target="2500" />
    <exit direction="west" target="2472" />
   </room>
   <room id="2472" area="23" title="Corner of Wizards Way and Magic Street." environment="2">
-   <coord x="5" y="-6" z="0" />
+   <coord x="5" y="-7" z="0" />
    <exit direction="north" target="2473" />
    <exit direction="east" target="2471" />
   </room>
@@ -6738,21 +6741,21 @@
    <exit direction="west" target="2483" />
   </room>
   <room id="2485" area="23" title="Market Plaza." environment="2">
-   <coord x="9" y="-6" z="0" />
+   <coord x="9" y="-7" z="0" />
    <exit direction="north" target="2482" />
    <exit direction="east" target="2486" />
    <exit direction="south" target="2494" />
    <exit direction="west" target="2415" />
   </room>
   <room id="2486" area="23" title="Market Plaza." environment="2">
-   <coord x="10" y="-6" z="0" />
+   <coord x="10" y="-7" z="0" />
    <exit direction="north" target="2483" />
    <exit direction="east" target="2487" />
    <exit direction="south" target="2493" />
    <exit direction="west" target="2485" />
   </room>
   <room id="2487" area="23" title="Market Plaza." environment="2">
-   <coord x="11" y="-6" z="0" />
+   <coord x="11" y="-7" z="0" />
    <exit direction="north" target="2484" />
    <exit direction="east" target="2509" />
    <exit direction="south" target="4810" />
@@ -6771,15 +6774,15 @@
    <exit direction="west" target="2481" />
   </room>
   <room id="2493" area="23" title="Adventurers Supply Shop." environment="1">
-   <coord x="10" y="-7" z="0" />
+   <coord x="10" y="-8" z="0" />
    <exit direction="north" target="2486" />
   </room>
   <room id="2494" area="23" title="Weapons Shop." environment="1">
-   <coord x="9" y="-7" z="0" />
+   <coord x="9" y="-8" z="0" />
    <exit direction="north" target="2485" />
   </room>
   <room id="2495" area="23" title="The Jeweller's Shop" environment="1">
-   <coord x="4" y="-10" z="0" />
+   <coord x="4" y="-11" z="0" />
    <exit direction="north" target="2435" />
   </room>
   <room id="2496" area="23" title="Main Processional." environment="2">
@@ -6788,17 +6791,17 @@
    <exit direction="south" target="2415" />
   </room>
   <room id="2497" area="23" title="The Questmaster's Globe, above the Oak" environment="4">
-   <coord x="8" y="-9" z="4" />
+   <coord x="8" y="-10" z="4" />
   </room>
   <room id="2498" area="23" title="Inside the treehouse." environment="4">
-   <coord x="8" y="-7" z="2" />
+   <coord x="8" y="-8" z="2" />
    <exit direction="south" target="2413" />
   </room>
   <room id="2499" area="23" title="You hear a loud crack and feel yourself falling!" environment="4">
-   <coord x="7" y="-9" z="2" />
+   <coord x="7" y="-10" z="2" />
   </room>
   <room id="2500" area="23" title="The Dancing Mage Inn." environment="1">
-   <coord x="6" y="-7" z="0" />
+   <coord x="6" y="-8" z="0" />
    <exit direction="north" target="2471" />
   </room>
   <room id="2505" area="23" title="Dark Alley." environment="2">
@@ -6814,38 +6817,38 @@
    <exit direction="down" target="7030" />
   </room>
   <room id="2507" area="23" title="Dark Alley." environment="2">
-   <coord x="13" y="-5" z="0" />
+   <coord x="13" y="-6" z="0" />
    <exit direction="north" target="2505" />
    <exit direction="west" target="2508" />
   </room>
   <room id="2508" area="23" title="Dark Alley." environment="2">
-   <coord x="12" y="-5" z="0" />
+   <coord x="12" y="-6" z="0" />
    <exit direction="east" target="2507" />
    <exit direction="south" target="2509" />
   </room>
   <room id="2509" area="23" title="Dark Alley." environment="2">
-   <coord x="12" y="-6" z="0" />
+   <coord x="12" y="-7" z="0" />
    <exit direction="north" target="2508" />
    <exit direction="west" target="2487" />
   </room>
   <room id="2510" area="23" title="Dark Alley." environment="2">
-   <coord x="4" y="-6" z="0" />
+   <coord x="4" y="-7" z="0" />
    <exit direction="east" target="2472" />
    <exit direction="south" target="2511" />
   </room>
   <room id="2511" area="23" title="Dark Alley." environment="2">
-   <coord x="4" y="-8" z="0" />
+   <coord x="4" y="-9" z="0" />
    <exit direction="north" target="2510" />
    <exit direction="west" target="2512" />
   </room>
   <room id="2512" area="23" title="Dark Alley." environment="2">
-   <coord x="3" y="-8" z="0" />
+   <coord x="3" y="-9" z="0" />
    <exit direction="east" target="2511" />
    <exit direction="south" target="2436" />
    <exit direction="west" target="2513" />
   </room>
   <room id="2513" area="23" title="Dead End." environment="2">
-   <coord x="2" y="-8" z="0" />
+   <coord x="2" y="-9" z="0" />
    <exit direction="north" target="2628" />
    <exit direction="east" target="2512" />
   </room>
@@ -6942,179 +6945,179 @@
    <exit direction="west" target="9772" />
   </room>
   <room id="2535" area="23" title="Mercenary Guild" environment="1">
-   <coord x="14" y="-10" z="0" />
+   <coord x="14" y="-11" z="0" />
    <exit direction="north" target="2423" />
   </room>
   <room id="2536" area="143" title="Mercenary holding room." environment="1">
    <coord x="0" y="0" z="0" />
   </room>
   <room id="2537" area="23" title="Paco's Pawn Shop." environment="1">
-   <coord x="9" y="-11" z="0" />
+   <coord x="9" y="-12" z="0" />
    <exit direction="north" target="2408" />
   </room>
-  <room id="2550" area="53" title="Entrance to the Mayor's Office." environment="2">
-   <coord x="1" y="-12" z="-1" />
+  <room id="2550" area="144" title="Entrance to the Mayor's Office." environment="2">
+   <coord x="1" y="-3" z="-1" />
    <exit direction="north" target="2552" />
    <exit direction="east" target="2430" />
    <exit direction="south" target="2553" />
    <exit direction="west" target="2551" />
    <exit direction="up" target="2558" />
   </room>
-  <room id="2551" area="53" title="Mayor's Office." environment="1">
-   <coord x="0" y="-12" z="-1" />
+  <room id="2551" area="144" title="Mayor's Office." environment="1">
+   <coord x="0" y="-3" z="-1" />
    <exit direction="east" target="2550" />
   </room>
-  <room id="2552" area="53" title="Guards Room." environment="1">
-   <coord x="1" y="-11" z="-1" />
+  <room id="2552" area="144" title="Guards Room." environment="1">
+   <coord x="1" y="-2" z="-1" />
    <exit direction="south" target="2550" />
    <exit direction="up" target="2556" />
   </room>
-  <room id="2553" area="53" title="Guards Room." environment="1">
-   <coord x="1" y="-13" z="-1" />
+  <room id="2553" area="144" title="Guards Room." environment="1">
+   <coord x="1" y="-4" z="-1" />
    <exit direction="north" target="2550" />
    <exit direction="up" target="2554" />
   </room>
-  <room id="2554" area="53" title="Sergeant's Reception Room." environment="1">
-   <coord x="1" y="-13" z="0" />
+  <room id="2554" area="144" title="Sergeant's Reception Room." environment="1">
+   <coord x="1" y="-4" z="0" />
    <exit direction="north" target="2555" />
    <exit direction="down" target="2553" />
   </room>
-  <room id="2555" area="53" title="Sergeant's Office." environment="1">
-   <coord x="1" y="-12" z="0" />
+  <room id="2555" area="144" title="Sergeant's Office." environment="1">
+   <coord x="1" y="-3" z="0" />
    <exit direction="south" target="2554" />
   </room>
-  <room id="2556" area="53" title="Commander's Reception Area." environment="1">
-   <coord x="0" y="-10" z="0" />
+  <room id="2556" area="144" title="Commander's Reception Area." environment="1">
+   <coord x="0" y="-1" z="0" />
    <exit direction="north" target="2557" />
    <exit direction="down" target="2552" />
   </room>
-  <room id="2557" area="53" title="Commander's Office." environment="1">
-   <coord x="0" y="-9" z="0" />
+  <room id="2557" area="144" title="Commander's Office." environment="1">
+   <coord x="0" y="0" z="0" />
    <exit direction="south" target="2556" />
   </room>
-  <room id="2558" area="53" title="Captain's Waiting Room." environment="1">
-   <coord x="1" y="-11" z="0" />
+  <room id="2558" area="144" title="Captain's Waiting Room." environment="1">
+   <coord x="1" y="-2" z="0" />
    <exit direction="north" target="2559" />
    <exit direction="down" target="2550" />
   </room>
-  <room id="2559" area="53" title="Captain's Office." environment="1">
-   <coord x="1" y="-10" z="0" />
+  <room id="2559" area="144" title="Captain's Office." environment="1">
+   <coord x="1" y="-1" z="0" />
    <exit direction="north" target="2560" />
    <exit direction="south" target="2558" />
   </room>
-  <room id="2560" area="53" title="Whooops!!" environment="2">
-   <coord x="1" y="-9" z="0" />
+  <room id="2560" area="144" title="Whooops!!" environment="2">
+   <coord x="1" y="0" z="0" />
   </room>
-  <room id="2562" area="53" title="The Pet Shop of Exotic Creatures." environment="2">
-   <coord x="2" y="-2" z="-3" />
+  <room id="2562" area="23" title="The Pet Shop of Exotic Creatures." environment="2">
+   <coord x="9" y="-15" z="0" />
    <exit direction="west" target="2430" />
   </room>
-  <room id="2563" area="53" title="Pet Storage." environment="2">
-   <coord x="4" y="-2" z="-3" />
+  <room id="2563" area="143" title="Pet Storage." environment="2">
+   <coord x="0" y="-4" z="0" />
   </room>
-  <room id="2564" area="53" title="Wall Road." environment="2">
-   <coord x="0" y="0" z="0" />
+  <room id="2564" area="23" title="Wall Road." environment="2">
+   <coord x="1" y="-11" z="0" />
    <exit direction="north" target="2438" />
    <exit direction="south" target="2565" />
   </room>
-  <room id="2565" area="53" title="Wall Road." environment="2">
-   <coord x="0" y="-1" z="0" />
+  <room id="2565" area="23" title="Wall Road." environment="2">
+   <coord x="1" y="-12" z="0" />
    <exit direction="north" target="2564" />
    <exit direction="south" target="2566" />
   </room>
-  <room id="2566" area="53" title="Wall Road." environment="2">
-   <coord x="0" y="-2" z="0" />
+  <room id="2566" area="23" title="Wall Road." environment="2">
+   <coord x="1" y="-13" z="0" />
    <exit direction="north" target="2565" />
    <exit direction="south" target="2567" />
   </room>
-  <room id="2567" area="53" title="Wall Road." environment="2">
-   <coord x="0" y="-3" z="0" />
+  <room id="2567" area="23" title="Wall Road." environment="2">
+   <coord x="1" y="-14" z="0" />
    <exit direction="north" target="2566" />
    <exit direction="south" target="2568" />
   </room>
-  <room id="2568" area="53" title="Wall Road." environment="2">
-   <coord x="0" y="-4" z="0" />
+  <room id="2568" area="23" title="Wall Road." environment="2">
+   <coord x="1" y="-15" z="0" />
    <exit direction="north" target="2567" />
    <exit direction="south" target="2569" />
   </room>
-  <room id="2569" area="53" title="Southwest Guardpost and Watchtower." environment="2">
-   <coord x="0" y="-5" z="0" />
+  <room id="2569" area="23" title="Southwest Guardpost and Watchtower." environment="2">
+   <coord x="1" y="-16" z="0" />
    <exit direction="north" target="2568" />
    <exit direction="east" target="2579" />
    <exit direction="up" target="2570" />
   </room>
-  <room id="2570" area="53" title="Inside Southwest Watchtower." environment="2">
-   <coord x="0" y="-5" z="1" />
+  <room id="2570" area="23" title="Inside Southwest Watchtower." environment="2">
+   <coord x="1" y="-17" z="1" />
    <exit direction="down" target="2569" />
   </room>
-  <room id="2571" area="53" title="Wall Road." environment="2">
-   <coord x="5" y="-9" z="0" />
+  <room id="2571" area="23" title="Wall Road." environment="2">
+   <coord x="18" y="-11" z="0" />
    <exit direction="north" target="2426" />
    <exit direction="south" target="2572" />
   </room>
-  <room id="2572" area="53" title="Wall Road." environment="2">
-   <coord x="5" y="-10" z="0" />
+  <room id="2572" area="23" title="Wall Road." environment="2">
+   <coord x="18" y="-12" z="0" />
    <exit direction="north" target="2571" />
    <exit direction="south" target="2573" />
   </room>
-  <room id="2573" area="53" title="Wall Road." environment="2">
-   <coord x="5" y="-11" z="0" />
+  <room id="2573" area="23" title="Wall Road." environment="2">
+   <coord x="18" y="-13" z="0" />
    <exit direction="north" target="2572" />
    <exit direction="south" target="2574" />
   </room>
-  <room id="2574" area="53" title="Wall Road." environment="2">
-   <coord x="5" y="-12" z="0" />
+  <room id="2574" area="23" title="Wall Road." environment="2">
+   <coord x="18" y="-14" z="0" />
    <exit direction="north" target="2573" />
    <exit direction="south" target="2575" />
   </room>
-  <room id="2575" area="53" title="Wall Road." environment="2">
-   <coord x="5" y="-13" z="0" />
+  <room id="2575" area="23" title="Wall Road." environment="2">
+   <coord x="18" y="-15" z="0" />
    <exit direction="north" target="2574" />
    <exit direction="south" target="2576" />
   </room>
-  <room id="2576" area="53" title="Southeast Guardpost and Watchtower." environment="2">
-   <coord x="5" y="-14" z="0" />
+  <room id="2576" area="23" title="Southeast Guardpost and Watchtower." environment="2">
+   <coord x="18" y="-16" z="0" />
    <exit direction="north" target="2575" />
    <exit direction="west" target="2578" />
    <exit direction="up" target="2577" />
   </room>
-  <room id="2577" area="53" title="Inside Southeast Watchtower." environment="2">
-   <coord x="5" y="-14" z="1" />
+  <room id="2577" area="23" title="Inside Southeast Watchtower." environment="2">
+   <coord x="18" y="-16" z="1" />
    <exit direction="down" target="2576" />
   </room>
-  <room id="2578" area="53" title="Path along the river." environment="2">
-   <coord x="4" y="-14" z="0" />
+  <room id="2578" area="23" title="Path along the river." environment="2">
+   <coord x="17" y="-16" z="0" />
    <exit direction="east" target="2576" />
    <exit direction="west" target="2447" />
   </room>
-  <room id="2579" area="53" title="Wall Road." environment="2">
-   <coord x="1" y="-5" z="0" />
+  <room id="2579" area="23" title="Wall Road." environment="2">
+   <coord x="2" y="-16" z="0" />
    <exit direction="east" target="2580" />
    <exit direction="west" target="2569" />
   </room>
-  <room id="2580" area="53" title="Wall Road." environment="2">
-   <coord x="2" y="-5" z="0" />
+  <room id="2580" area="23" title="Wall Road." environment="2">
+   <coord x="3" y="-16" z="0" />
    <exit direction="east" target="2581" />
    <exit direction="west" target="2579" />
   </room>
-  <room id="2581" area="53" title="Wall Road." environment="2">
-   <coord x="3" y="-5" z="0" />
+  <room id="2581" area="23" title="Wall Road." environment="2">
+   <coord x="4" y="-16" z="0" />
    <exit direction="east" target="2582" />
    <exit direction="west" target="2580" />
   </room>
-  <room id="2582" area="53" title="Wall Road." environment="2">
-   <coord x="3" y="-4" z="0" />
+  <room id="2582" area="23" title="Wall Road." environment="2">
+   <coord x="5" y="-16" z="0" />
    <exit direction="east" target="2583" />
    <exit direction="south" target="2581" />
   </room>
-  <room id="2583" area="53" title="Wall Road." environment="2">
-   <coord x="4" y="-4" z="0" />
+  <room id="2583" area="23" title="Wall Road." environment="2">
+   <coord x="6" y="-16" z="0" />
    <exit direction="north" target="4700" />
    <exit direction="east" target="2584" />
    <exit direction="south" target="2582" />
   </room>
-  <room id="2584" area="53" title="Wall Road." environment="2">
-   <coord x="5" y="-4" z="0" />
+  <room id="2584" area="23" title="Wall Road." environment="2">
+   <coord x="7" y="-16" z="0" />
    <exit direction="east" target="2431" />
    <exit direction="west" target="2583" />
   </room>
@@ -7545,13 +7548,13 @@
    <coord x="0" y="0" z="-2" />
   </room>
   <room id="3228" area="93" title="Falling towards the bloody waters." environment="1">
-   <coord x="2" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
   </room>
   <room id="3229" area="93" title="The stop." environment="1">
-   <coord x="4" y="0" z="-2" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="3230" area="93" title="The big splash." environment="1">
-   <coord x="6" y="0" z="-2" />
+   <coord x="0" y="0" z="-5" />
   </room>
   <room id="3231" area="93" title="In the northwestern part of the pool." environment="7">
    <coord x="1" y="-7" z="0" />
@@ -8900,12 +8903,12 @@
    <coord x="0" y="0" z="-2" />
   </room>
   <room id="3900" area="23" title="West trail around Dresden" environment="3">
-   <coord x="0" y="-8" z="0" />
+   <coord x="0" y="-9" z="0" />
    <exit direction="north" target="3901" />
    <exit direction="south" target="2439" />
   </room>
   <room id="3901" area="23" title="West trail around Dresden" environment="3">
-   <coord x="0" y="-7" z="0" />
+   <coord x="0" y="-8" z="0" />
    <exit direction="north" target="3902" />
    <exit direction="south" target="3900" />
   </room>
@@ -8931,18 +8934,18 @@
    <exit direction="west" target="3904" />
   </room>
   <room id="3906" area="23" title="Northeast corner of dusty trail." environment="3">
-   <coord x="18" y="1" z="0" />
+   <coord x="19" y="1" z="0" />
    <exit direction="east" target="56" />
    <exit direction="south" target="3907" />
    <exit direction="west" target="3905" />
   </room>
   <room id="3907" area="23" title="East trail around Dresden" environment="3">
-   <coord x="18" y="-7" z="0" />
+   <coord x="19" y="-8" z="0" />
    <exit direction="north" target="3906" />
    <exit direction="south" target="3908" />
   </room>
   <room id="3908" area="23" title="East trail around Dresden" environment="3">
-   <coord x="18" y="-8" z="0" />
+   <coord x="19" y="-9" z="0" />
    <exit direction="north" target="3907" />
    <exit direction="south" target="2440" />
   </room>
@@ -9942,7 +9945,7 @@
    <exit direction="north" target="4358" />
   </room>
   <room id="4360" area="95" title="Private Study Room." environment="1">
-   <coord x="2" y="0" z="-4" />
+   <coord x="0" y="0" z="-5" />
    <exit direction="west" target="4358" />
   </room>
   <room id="4361" area="95" title="Floor of Learning." environment="10">
@@ -10430,7 +10433,7 @@
    <exit direction="north" target="4486" />
   </room>
   <room id="4492" area="96" title="Cell." environment="1">
-   <coord x="2" y="0" z="-3" />
+   <coord x="0" y="0" z="-4" />
    <exit direction="south" target="4486" />
   </room>
   <room id="4493" area="96" title="Cell." environment="1">
@@ -10442,7 +10445,7 @@
    <exit direction="north" target="4481" />
   </room>
   <room id="4495" area="96" title="Troll Lair." environment="1">
-   <coord x="4" y="0" z="-3" />
+   <coord x="0" y="0" z="-5" />
    <exit direction="east" target="4490" />
   </room>
   <room id="4501" area="97" title="Before an open doorway." environment="1">
@@ -10614,7 +10617,7 @@
    <exit direction="north" target="4534" />
   </room>
   <room id="4536" area="97" title="Secret Passage." environment="1">
-   <coord x="6" y="0" z="-3" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="4537" area="97" title="Secret Passage." environment="1">
    <coord x="0" y="0" z="-3" />
@@ -10940,7 +10943,7 @@
    <exit direction="east" target="4650" />
   </room>
   <room id="4655" area="23" title="Hall of Mirrors." environment="1">
-   <coord x="10" y="-9" z="1" />
+   <coord x="10" y="-10" z="1" />
    <exit direction="north" target="4656" />
    <exit direction="east" target="4657" />
    <exit direction="south" target="4658" />
@@ -10948,19 +10951,19 @@
    <exit direction="down" target="4650" />
   </room>
   <room id="4656" area="23" title="Mirror Room" environment="1">
-   <coord x="10" y="-8" z="1" />
+   <coord x="10" y="-9" z="1" />
    <exit direction="south" target="4655" />
   </room>
   <room id="4657" area="23" title="Mirror Room" environment="1">
-   <coord x="11" y="-9" z="1" />
+   <coord x="11" y="-10" z="1" />
    <exit direction="west" target="4655" />
   </room>
   <room id="4658" area="23" title="Mirror Room" environment="1">
-   <coord x="10" y="-10" z="1" />
+   <coord x="10" y="-11" z="1" />
    <exit direction="north" target="4655" />
   </room>
   <room id="4659" area="23" title="Mirror Room" environment="1">
-   <coord x="9" y="-9" z="1" />
+   <coord x="9" y="-10" z="1" />
    <exit direction="east" target="4655" />
   </room>
   <room id="4700" area="99" title="Entrance to Dresden Morgue" environment="2">
@@ -11155,7 +11158,7 @@
    <exit direction="east" target="4811" />
   </room>
   <room id="4911" area="143" title="Herbie's Launch Pad" environment="1">
-   <coord x="0" y="-4" z="0" />
+   <coord x="2" y="-4" z="0" />
   </room>
   <room id="5000" area="29" title="A long tunnel" environment="8">
    <coord x="0" y="-4" z="0" />
@@ -12848,7 +12851,7 @@
    <exit direction="down" target="5642" />
   </room>
   <room id="5644" area="81" title="Silvery rooms of privacy" environment="1">
-   <coord x="2" y="0" z="-3" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="5645" area="81" title="Forgotten realm" environment="1">
    <coord x="6" y="-1" z="1" />
@@ -13069,7 +13072,7 @@
    <exit direction="east" target="5605" />
   </room>
   <room id="5687" area="81" title="The minotaur's hideout" environment="1">
-   <coord x="4" y="0" z="-3" />
+   <coord x="0" y="0" z="-5" />
   </room>
   <room id="5688" area="81" title="A path in a dark and dense forest" environment="1">
    <coord x="2" y="-4" z="2" />
@@ -13086,7 +13089,7 @@
    <exit direction="up" target="5671" />
   </room>
   <room id="5700" area="58" title="Mobile Work Room" environment="1">
-   <coord x="4" y="0" z="-3" />
+   <coord x="0" y="0" z="-5" />
   </room>
   <room id="5701" area="122" title="The Ruined Temple Of Mota" environment="1">
    <coord x="2" y="-1" z="0" />
@@ -13126,7 +13129,7 @@
    <exit direction="west" target="5706" />
   </room>
   <room id="5708" area="58" title="The stairs collapse!!!" environment="1">
-   <coord x="6" y="0" z="-3" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="5709" area="58" title="The Old Bakery" environment="1">
    <coord x="3" y="-4" z="0" />
@@ -13249,7 +13252,7 @@
    <exit direction="south" target="5745" />
   </room>
   <room id="5732" area="58" title="Pet Shop Store" environment="1">
-   <coord x="8" y="0" z="-3" />
+   <coord x="0" y="0" z="-7" />
   </room>
   <room id="5733" area="58" title="The Burned Out Magic Shop" environment="1">
    <coord x="2" y="-4" z="0" />
@@ -13337,7 +13340,7 @@
    <exit direction="north" target="5746" />
   </room>
   <room id="5751" area="58" title="On the Bridge" environment="2">
-   <coord x="10" y="0" z="-3" />
+   <coord x="0" y="0" z="-8" />
    <exit direction="south" target="5800" />
   </room>
   <room id="5752" area="58" title="Outside the Broken West Gates of Midgaard" environment="2">
@@ -13495,11 +13498,11 @@
    <exit direction="south" target="5808" />
   </room>
   <room id="5806" area="121" title="The Ruins of the Park Cafe" environment="1">
-   <coord x="3" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
    <exit direction="west" target="5805" />
   </room>
   <room id="5807" area="121" title="Small path through the park" environment="2">
-   <coord x="5" y="0" z="-2" />
+   <coord x="0" y="0" z="-4" />
    <exit direction="east" target="5808" />
    <exit direction="south" target="5813" />
   </room>
@@ -14492,7 +14495,7 @@
    <exit direction="north" target="6134" />
   </room>
   <room id="6202" area="5" title="On the spider web" environment="5">
-   <coord x="2" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
    <exit direction="east" target="6134" />
   </room>
   <room id="6203" area="5" title="On the spider web" environment="5">
@@ -16215,7 +16218,7 @@
    <exit direction="west" target="7283" />
   </room>
   <room id="7301" area="77" title="The Entrance to the Realm of silence" environment="1">
-   <coord x="2" y="0" z="-3" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="7399" area="77" title="On the walls of the Abyss" environment="12">
    <coord x="5" y="-7" z="-1" />
@@ -19258,7 +19261,7 @@
    <exit direction="north" target="8727" />
   </room>
   <room id="8774" area="48" title="History of Kerofk" environment="1">
-   <coord x="3" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
   </room>
   <room id="8775" area="48" title="Shrine to the Emperor" environment="2">
    <coord x="11" y="-2" z="0" />
@@ -19635,11 +19638,11 @@
    <exit direction="south" target="8720" />
   </room>
   <room id="8853" area="48" title="A Shrine to a Forgotten God" environment="12">
-   <coord x="5" y="0" z="-2" />
+   <coord x="0" y="0" z="-4" />
    <exit direction="west" target="8811" />
   </room>
   <room id="8854" area="48" title="A Shrine to a Forgotten God" environment="12">
-   <coord x="7" y="0" z="-2" />
+   <coord x="0" y="0" z="-5" />
    <exit direction="east" target="8811" />
   </room>
   <room id="8901" area="39" title="The holy grove" environment="4">
@@ -21328,7 +21331,7 @@
    <exit direction="west" target="9652" />
   </room>
   <room id="9557" area="65" title="Underground" environment="2">
-   <coord x="3" y="0" z="-3" />
+   <coord x="0" y="0" z="-5" />
    <exit direction="north" target="9578" />
    <exit direction="south" target="9580" />
   </room>
@@ -21697,7 +21700,7 @@
    <exit direction="north" target="9529" />
   </room>
   <room id="9631" area="65" title="The Mercenary's Guild" environment="1">
-   <coord x="5" y="0" z="-3" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="9632" area="65" title="Entrance to the Thieves' Guild" environment="1">
    <coord x="0" y="0" z="-3" />
@@ -22168,7 +22171,7 @@
    <exit direction="west" target="9748" />
   </room>
   <room id="9750" area="65" title="Igor's Secret Chamber" environment="1">
-   <coord x="7" y="0" z="-3" />
+   <coord x="0" y="0" z="-7" />
    <exit direction="north" target="9594" />
   </room>
   <room id="9772" area="126" title="On the Dark River" environment="8">
@@ -22196,24 +22199,24 @@
    <exit direction="southwest" target="15" />
   </room>
   <room id="9778" area="126" title="Freefall" environment="6">
-   <coord x="9" y="0" z="-3" />
+   <coord x="0" y="0" z="-5" />
   </room>
   <room id="9781" area="126" title="On the Plains" environment="3">
-   <coord x="6" y="-2" z="-3" />
+   <coord x="0" y="-2" z="-4" />
    <exit direction="north" target="9782" />
    <exit direction="east" target="9781" />
    <exit direction="south" target="9667" />
    <exit direction="west" target="9781" />
   </room>
   <room id="9782" area="126" title="On the Plains" environment="3">
-   <coord x="6" y="-1" z="-3" />
+   <coord x="0" y="-1" z="-4" />
    <exit direction="north" target="9783" />
    <exit direction="east" target="9782" />
    <exit direction="south" target="9781" />
    <exit direction="west" target="9782" />
   </room>
   <room id="9783" area="126" title="Edge of the forest" environment="3">
-   <coord x="6" y="0" z="-3" />
+   <coord x="0" y="0" z="-4" />
    <exit direction="north" target="64" />
    <exit direction="east" target="9783" />
    <exit direction="south" target="9782" />
@@ -22458,7 +22461,7 @@
    <coord x="4" y="-8" z="-1" />
   </room>
   <room id="9930" area="87" title="A cell." environment="11">
-   <coord x="6" y="0" z="-3" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="9931" area="87" title="A staircase." environment="11">
    <coord x="3" y="-9" z="0" />
@@ -22618,10 +22621,10 @@
    <exit direction="west" target="9957" />
   </room>
   <room id="9960" area="87" title="Immortal Private Chat Room" environment="1">
-   <coord x="8" y="0" z="-3" />
+   <coord x="0" y="0" z="-7" />
   </room>
   <room id="9961" area="87" title="The Milky Way Bar." environment="1">
-   <coord x="10" y="0" z="-3" />
+   <coord x="0" y="0" z="-8" />
   </room>
   <room id="9962" area="87" title="Break Room" environment="1">
    <coord x="0" y="0" z="-4" />
@@ -22632,7 +22635,7 @@
    <exit direction="north" target="9952" />
   </room>
   <room id="9964" area="87" title="In the Stars" environment="10">
-   <coord x="12" y="0" z="-3" />
+   <coord x="0" y="0" z="-9" />
   </room>
   <room id="9965" area="87" title="Mirror Room" environment="1">
    <coord x="0" y="-1" z="-3" />
@@ -22663,7 +22666,7 @@
    <exit direction="south" target="9942" />
   </room>
   <room id="9972" area="87" title="TallTree's Workroom" environment="1">
-   <coord x="14" y="0" z="-3" />
+   <coord x="0" y="0" z="-10" />
   </room>
   <room id="9973" area="87" title="On the tiny stone bridge." environment="3">
    <coord x="3" y="-4" z="2" />
@@ -22731,7 +22734,7 @@
    <coord x="5" y="-3" z="4" />
   </room>
   <room id="9991" area="87" title="Grotto" environment="1">
-   <coord x="0" y="-4" z="-3" />
+   <coord x="0" y="0" z="-11" />
   </room>
   <room id="9992" area="87" title="Blackbird's Bird Nest" environment="3">
    <coord x="3" y="-12" z="1" />
@@ -22742,21 +22745,21 @@
    <exit direction="east" target="9974" />
   </room>
   <room id="9994" area="87" title="Shadizar's Hide-Away" environment="2">
-   <coord x="2" y="-4" z="-3" />
+   <coord x="0" y="0" z="-12" />
   </room>
   <room id="9995" area="87" title="The Zone." environment="1">
-   <coord x="4" y="-4" z="-3" />
+   <coord x="0" y="0" z="-13" />
   </room>
   <room id="9996" area="87" title="The Chapel of Heaven" environment="1">
-   <coord x="3" y="-1" z="-3" />
+   <coord x="0" y="-1" z="-5" />
    <exit direction="north" target="9997" />
   </room>
   <room id="9997" area="87" title="The Chapel Garden" environment="1">
-   <coord x="3" y="0" z="-3" />
+   <coord x="0" y="0" z="-5" />
    <exit direction="south" target="9996" />
   </room>
   <room id="9998" area="87" title="Azlyn's Room" environment="1">
-   <coord x="6" y="-4" z="-3" />
+   <coord x="0" y="0" z="-14" />
   </room>
   <room id="10000" area="37" title="Before the crystal bridge." environment="3">
    <coord x="5" y="-17" z="-2" />
@@ -22995,11 +22998,11 @@
    <exit direction="north" target="10042" />
   </room>
   <room id="10047" area="37" title="A secret hallway." environment="1">
-   <coord x="3" y="0" z="-4" />
+   <coord x="0" y="0" z="-5" />
    <exit direction="south" target="10048" />
   </room>
   <room id="10048" area="37" title="Temple of Adamant." environment="1">
-   <coord x="3" y="-1" z="-4" />
+   <coord x="0" y="-1" z="-5" />
    <exit direction="north" target="10047" />
   </room>
   <room id="10049" area="37" title="A dark back passage." environment="1">
@@ -23098,11 +23101,11 @@
    <exit direction="east" target="10065" />
   </room>
   <room id="10067" area="37" title="Above the throne." environment="1">
-   <coord x="6" y="0" z="-5" />
+   <coord x="0" y="0" z="-7" />
    <exit direction="up" target="10068" />
   </room>
   <room id="10068" area="37" title="A dark hallway." environment="1">
-   <coord x="6" y="0" z="-4" />
+   <coord x="0" y="0" z="-6" />
    <exit direction="down" target="10067" />
   </room>
   <room id="10069" area="37" title="A dark hallway." environment="1">
@@ -23226,10 +23229,10 @@
    <exit direction="west" target="10093" />
   </room>
   <room id="10095" area="37" title="A brightly lit room." environment="1">
-   <coord x="9" y="0" z="-4" />
+   <coord x="0" y="0" z="-8" />
   </room>
   <room id="10096" area="37" title="A secret room." environment="1">
-   <coord x="11" y="0" z="-4" />
+   <coord x="0" y="0" z="-9" />
   </room>
   <room id="10097" area="37" title="A brightly lit room." environment="1">
    <coord x="12" y="-24" z="-1" />
@@ -23376,7 +23379,7 @@
    <exit direction="west" target="10125" />
   </room>
   <room id="10127" area="37" title="A cul-de-sac." environment="1">
-   <coord x="13" y="0" z="-4" />
+   <coord x="0" y="0" z="-10" />
   </room>
   <room id="10128" area="37" title="Cook's Kitchen, Quantum Homeshopping Ltd." environment="1">
    <coord x="1" y="-3" z="0" />
@@ -23466,7 +23469,7 @@
    <exit direction="west" target="10143" />
   </room>
   <room id="10146" area="37" title="A secret room." environment="1">
-   <coord x="15" y="0" z="-4" />
+   <coord x="0" y="0" z="-11" />
   </room>
   <room id="10147" area="37" title="A staircase." environment="1">
    <coord x="6" y="-27" z="-1" />
@@ -23555,7 +23558,7 @@
    <exit direction="east" target="10162" />
   </room>
   <room id="10164" area="37" title="A secret room." environment="1">
-   <coord x="0" y="-4" z="-4" />
+   <coord x="0" y="0" z="-12" />
   </room>
   <room id="10165" area="37" title="The Royal hallway." environment="1">
    <coord x="2" y="-22" z="0" />
@@ -25275,7 +25278,7 @@
    <exit direction="west" target="13202" />
   </room>
   <room id="13258" area="80" title="Death's Chambers" environment="2">
-   <coord x="2" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
   </room>
   <room id="13259" area="80" title="Jander's Office" environment="2">
    <coord x="6" y="-9" z="0" />
@@ -30805,7 +30808,7 @@
    <exit direction="west" target="18143" />
   </room>
   <room id="18155" area="47" title="On top of the outpost" environment="5">
-   <coord x="2" y="0" z="-3" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="18200" area="36" title="Outside the gates of Gelidia" environment="3">
    <coord x="8" y="0" z="0" />
@@ -31903,12 +31906,12 @@
    <exit direction="west" target="20184" />
   </room>
   <room id="20186" area="128" title="The Cafeteria" environment="1">
-   <coord x="4" y="-1" z="-2" />
+   <coord x="0" y="-1" z="-3" />
    <exit direction="north" target="20187" />
    <exit direction="east" target="20106" />
   </room>
   <room id="20187" area="128" title="The Kitchen" environment="1">
-   <coord x="4" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
    <exit direction="south" target="20186" />
   </room>
   <room id="20188" area="128" title="The Nesting Grounds" environment="1">
@@ -33100,10 +33103,10 @@
    <coord x="0" y="0" z="-5" />
   </room>
   <room id="24258" area="19" title="At the Pearly White Gates" environment="1">
-   <coord x="2" y="0" z="-5" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="24259" area="19" title="A Ledge Above the Lava" environment="1">
-   <coord x="4" y="0" z="-5" />
+   <coord x="0" y="0" z="-7" />
   </room>
   <room id="24300" area="15" title="The Stone Door" environment="1">
    <coord x="5" y="-4" z="6" />
@@ -34373,7 +34376,7 @@
    <exit direction="north" target="25060" />
   </room>
   <room id="25062" area="63" title="A beautiful place" environment="1">
-   <coord x="2" y="0" z="-3" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="25100" area="86" title="North of the pier" environment="5">
    <coord x="12" y="-5" z="3" />
@@ -34820,17 +34823,17 @@
    <exit direction="down" target="25143" />
   </room>
   <room id="25187" area="86" title="This is just a room dammit." environment="1">
-   <coord x="2" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
   </room>
   <room id="25188" area="86" title="The rockslide." environment="6">
-   <coord x="4" y="0" z="-2" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="25189" area="86" title="Secret Garden" environment="2">
-   <coord x="6" y="0" z="-2" />
+   <coord x="0" y="0" z="-5" />
    <exit direction="west" target="9970" />
   </room>
   <room id="25190" area="86" title="The Secret Place" environment="2">
-   <coord x="8" y="0" z="-2" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="25201" area="64" title="Into the cavern." environment="12">
    <coord x="15" y="-7" z="0" />
@@ -35224,16 +35227,16 @@
    <exit direction="south" target="25227" />
   </room>
   <room id="25280" area="64" title="Inside the tower." environment="1">
-   <coord x="3" y="0" z="-7" />
+   <coord x="0" y="0" z="-10" />
    <exit direction="up" target="25281" />
   </room>
   <room id="25281" area="64" title="The second floor of the tower." environment="1">
-   <coord x="3" y="0" z="-6" />
+   <coord x="0" y="0" z="-9" />
    <exit direction="up" target="25282" />
    <exit direction="down" target="25280" />
   </room>
   <room id="25282" area="64" title="The top of the tower." environment="12">
-   <coord x="3" y="0" z="-5" />
+   <coord x="0" y="0" z="-8" />
    <exit direction="down" target="25281" />
   </room>
   <room id="25283" area="64" title="At the base of the northern tower." environment="12">
@@ -35241,29 +35244,29 @@
    <exit direction="east" target="25221" />
   </room>
   <room id="25284" area="64" title="The first floor of the tower." environment="1">
-   <coord x="6" y="0" z="-7" />
+   <coord x="0" y="0" z="-13" />
    <exit direction="up" target="25285" />
   </room>
   <room id="25285" area="64" title="The second floor of the tower." environment="1">
-   <coord x="6" y="0" z="-6" />
+   <coord x="0" y="0" z="-12" />
    <exit direction="up" target="25286" />
    <exit direction="down" target="25284" />
   </room>
   <room id="25286" area="64" title="The top of the tower." environment="12">
-   <coord x="6" y="0" z="-5" />
+   <coord x="0" y="0" z="-11" />
    <exit direction="down" target="25285" />
   </room>
   <room id="25287" area="64" title="The burned tower." environment="1">
-   <coord x="9" y="0" z="-5" />
+   <coord x="0" y="0" z="-14" />
   </room>
   <room id="25288" area="64" title="The blizzard room." environment="1">
-   <coord x="11" y="0" z="-5" />
+   <coord x="0" y="0" z="-15" />
   </room>
   <room id="25289" area="64" title="The barge." environment="12">
-   <coord x="13" y="0" z="-5" />
+   <coord x="0" y="0" z="-16" />
   </room>
   <room id="25290" area="64" title="Secret Garden" environment="2">
-   <coord x="15" y="0" z="-5" />
+   <coord x="0" y="0" z="-17" />
    <exit direction="west" target="9970" />
   </room>
   <room id="26700" area="7" title="Gateway to the Ashen Wastes" environment="4">
@@ -36047,7 +36050,7 @@
    <exit direction="south" target="29010" />
   </room>
   <room id="29009" area="49" title="Secret Storage" environment="12">
-   <coord x="13" y="0" z="-2" />
+   <coord x="0" y="0" z="-5" />
   </room>
   <room id="29010" area="49" title="Turn in the Corridor" environment="12">
    <coord x="8" y="-12" z="0" />
@@ -36295,11 +36298,11 @@
    <exit direction="south" target="29056" />
   </room>
   <room id="29058" area="49" title="Korzath's Quarters" environment="12">
-   <coord x="10" y="-1" z="-2" />
+   <coord x="0" y="-1" z="-4" />
    <exit direction="north" target="29059" />
   </room>
   <room id="29059" area="49" title="Korzath's Bedroom" environment="12">
-   <coord x="10" y="0" z="-2" />
+   <coord x="0" y="0" z="-4" />
    <exit direction="south" target="29058" />
   </room>
   <room id="29060" area="49" title="Corridor" environment="12">
@@ -36323,7 +36326,7 @@
    <exit direction="south" target="29065" />
   </room>
   <room id="29064" area="49" title="Secret Storage" environment="12">
-   <coord x="15" y="0" z="-2" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="29065" area="49" title="Service Hallway" environment="12">
    <coord x="12" y="-12" z="0" />
@@ -36446,10 +36449,10 @@
    <exit direction="west" target="29085" />
   </room>
   <room id="29087" area="49" title="Korzath's Trophy Room" environment="12">
-   <coord x="17" y="0" z="-2" />
+   <coord x="0" y="0" z="-7" />
   </room>
   <room id="29088" area="49" title="Secret Refining Facility" environment="12">
-   <coord x="19" y="0" z="-2" />
+   <coord x="0" y="0" z="-8" />
   </room>
   <room id="29089" area="49" title="Hallway" environment="12">
    <coord x="16" y="-8" z="0" />
@@ -36622,19 +36625,19 @@
    <exit direction="southeast" target="29118" />
   </room>
   <room id="29122" area="49" title="You are here --&gt; X" environment="10">
-   <coord x="0" y="-4" z="-2" />
+   <coord x="0" y="0" z="-9" />
   </room>
   <room id="29123" area="49" title="Land of The Giants" environment="5">
-   <coord x="5" y="-2" z="-2" />
+   <coord x="0" y="-2" z="-3" />
    <exit direction="northeast" target="29124" />
   </room>
   <room id="29124" area="49" title="Land of The Giants" environment="5">
-   <coord x="6" y="-1" z="-2" />
+   <coord x="1" y="-1" z="-3" />
    <exit direction="northeast" target="29125" />
    <exit direction="southwest" target="29123" />
   </room>
   <room id="29125" area="49" title="Land of The Giants" environment="5">
-   <coord x="7" y="0" z="-2" />
+   <coord x="2" y="0" z="-3" />
    <exit direction="southwest" target="29124" />
   </room>
   <room id="29201" area="50" title="Heroes Hall" environment="1">
@@ -36744,7 +36747,7 @@
    <exit direction="west" target="29223" />
   </room>
   <room id="29222" area="50" title="A Small Cramped Space" environment="1">
-   <coord x="9" y="0" z="-2" />
+   <coord x="0" y="0" z="-5" />
   </room>
   <room id="29223" area="50" title="Twist in the Maze" environment="1">
    <coord x="3" y="-2" z="0" />
@@ -36796,10 +36799,10 @@
    <exit direction="north" target="29229" />
   </room>
   <room id="29233" area="50" title="You've chosen wisely!!!" environment="9">
-   <coord x="11" y="0" z="-2" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="29234" area="50" title="You've chosen wisely!!!" environment="9">
-   <coord x="13" y="0" z="-2" />
+   <coord x="0" y="0" z="-7" />
   </room>
   <room id="29235" area="136" title="Path of Questions" environment="1">
    <coord x="0" y="-2" z="0" />
@@ -37164,14 +37167,14 @@
    <coord x="6" y="-2" z="0" />
   </room>
   <room id="29296" area="50" title="The Loop" environment="1">
-   <coord x="15" y="0" z="-2" />
+   <coord x="0" y="0" z="-8" />
   </room>
   <room id="29297" area="50" title="The Loop" environment="1">
-   <coord x="5" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
    <exit direction="down" target="29326" />
   </room>
   <room id="29298" area="50" title="The Loop" environment="1">
-   <coord x="6" y="0" z="-2" />
+   <coord x="1" y="0" z="-3" />
   </room>
   <room id="29299" area="50" title="The Loop" environment="1">
    <coord x="3" y="-20" z="0" />
@@ -37296,21 +37299,21 @@
    <exit direction="south" target="29318" />
   </room>
   <room id="29324" area="50" title="Plain Room" environment="1">
-   <coord x="0" y="-3" z="-2" />
+   <coord x="0" y="0" z="-9" />
   </room>
   <room id="29325" area="50" title="You've chosen wisely!!!" environment="1">
    <coord x="7" y="-4" z="0" />
    <exit direction="west" target="29202" />
   </room>
   <room id="29326" area="50" title="Hole in the Loop" environment="1">
-   <coord x="6" y="0" z="-3" />
+   <coord x="1" y="0" z="-4" />
    <exit direction="up" target="29298" />
   </room>
   <room id="29327" area="136" title="Question" environment="9">
    <coord x="1" y="-1" z="0" />
   </room>
   <room id="29328" area="50" title="Trapdoor in The Sun" environment="9">
-   <coord x="2" y="-3" z="-2" />
+   <coord x="0" y="0" z="-10" />
    <exit direction="north" target="29328" />
   </room>
   <room id="29350" area="89" title="Dock before the Sea" environment="2">
@@ -38088,10 +38091,10 @@
    <coord x="0" y="0" z="-2" />
   </room>
   <room id="29498" area="91" title="Haze's Private Study" environment="1">
-   <coord x="2" y="0" z="-2" />
+   <coord x="0" y="0" z="-3" />
   </room>
   <room id="29499" area="91" title="Cloud 9" environment="10">
-   <coord x="4" y="0" z="-2" />
+   <coord x="0" y="0" z="-4" />
   </room>
   <room id="29501" area="54" title="The Steel Bridge" environment="4">
    <coord x="3" y="-5" z="1" />
@@ -38189,7 +38192,7 @@
    <exit direction="east" target="29517" />
   </room>
   <room id="29519" area="54" title="Dark Room" environment="12">
-   <coord x="5" y="0" z="-4" />
+   <coord x="0" y="0" z="-5" />
   </room>
   <room id="29520" area="54" title="Before The Cradle Of Lud" environment="2">
    <coord x="2" y="-18" z="0" />
@@ -38315,7 +38318,7 @@
    <exit direction="south" target="29541" />
   </room>
   <room id="29544" area="54" title="Mono Control Room" environment="1">
-   <coord x="7" y="0" z="-4" />
+   <coord x="0" y="0" z="-6" />
   </room>
   <room id="29545" area="54" title="Deep In The Alley" environment="2">
    <coord x="5" y="-2" z="1" />

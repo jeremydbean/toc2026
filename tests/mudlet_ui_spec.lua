@@ -838,6 +838,18 @@ do
     tocMudlet.lag.timer == nil and tocMudlet.cooldownTimer == nil
     and tocMudlet.walk.timer == nil and tocMudlet.walk.active == false
     and tocMudlet.atlasLayoutTimer == nil)
+
+  -- 8. Walking into a known-locked door does not retry a second time on watchdog.
+  reset()
+  tocMudlet.lastRoom = 30413
+  tocMudlet.lastExits = { num = 30413, exits = { s = 30414 }, doors = { s = "locked" } }
+  startWalk({ "s", "s" }, { 30414, 30415 })
+  check("locked door tries open+step once",
+    sent[1] == "open south" and sent[2] == "south" and #sent == 2, table.concat(sent, ";"))
+  timers[#timers]()
+  check("watchdog stops immediately without hammering locked door twice",
+    tocMudlet.walk.active == false and #sent == 2, table.concat(sent, ";"))
+  tocMudlet.lastExits = nil
 end
 
 print(failures == 0 and "ALL PASS" or (failures .. " FAILED"))
