@@ -43501,3 +43501,16 @@
 1796952453	laid	-	0	0	-	913	herb	34	an amaranth plant	4502	dresden.are	scatter
 1796952453	laid	-	0	0	-	914	component	84	a vial of froghemoth saliva	29036	korzath1.are	scatter
 1796952504	laid	-	0	0	-	915	component	64	a manticore's spine	2101	hood.are	scatter
+1796952640	cmd	Luciano	23	40007	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796952640	cmd	Luciano	23	40007	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796952641	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1796952647	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796952650	cmd	Luciano	23	40008	dungeon.are	standing	100	0	-	north		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796952651	cmd	Luciano	23	40008	dungeon.are	standing	100	0	-	who		[23 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796952652	cmd	Luciano	23	40008	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike mauls the triton sergeant. [-22]	-	-
+1796952654	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike maims the triton sergeant! [-34]	-	-
+1796952655	laid	-	0	0	-	917	herb	46	a juniper berry	15479	forsaken.are	scatter
+1796952655	laid	-	0	0	-	918	component	77	a vial of medusa eye fluid	25113	underdrk.are	scatter
+1796952657	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	restore	self	Luciano restored.	-	-
+1796952657	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike maims the triton sergeant! [-33]	-	-
+1796952660	cmd	Luciano	23	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS the triton sergeant! [-41]	-	-
