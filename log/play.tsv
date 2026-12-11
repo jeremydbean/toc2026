@@ -43552,3 +43552,10 @@
 1796952715	cmd	Luciano	23	40010	dungeon.are	standing	96	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (7/16 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 5), 1918 experience, 0 quest points.	-	+
 1796952715	cmd	Luciano	23	40010	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
 1796952717	cmd	Luciano	23	40010	dungeon.are	sleeping	96	0	-	inventory		You are carrying: //      a tattered dungeon map // ( 2) a draught of second wind	-	+
+1796952727	refused	Luciano	23	40010	dungeon.are	sleeping	96	0	-	stash	put all.gem	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1796952731	cmd	Luciano	23	40010	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1796952731	cmd	Luciano	23	40010	dungeon.are	standing	96	13	-	stash	put all.gem	You put 2 things away.	-	-
+1796952733	laid	-	0	0	-	927	herb	51	a piece of kelp	4813	casino.are	scatter
+1796952733	laid	-	0	0	-	928	herb	52	an asparagus shoot	4813	casino.are	scatter
+1796952733	cmd	Luciano	23	40010	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1796952733	cmd	Luciano	23	40010	dungeon.are	sleeping	97	0	-	inventory		You are carrying: //      a tattered dungeon map // ( 2) a draught of second wind	-	+
