@@ -22,6 +22,7 @@
  */
 #include <time.h>
 #include "merc.h"
+#include "hp_trial.h"
 #include "interp.h"
 #include "dungeon.h"
 
@@ -186,4 +187,149 @@ void do_rested( CHAR_DATA *ch, char *argument )
     snprintf( buf, sizeof(buf), "Each hour away banks %d%% of a level, up to "
               "%d%%.\n\r", REST_PERCENT_PER_HOUR, REST_CAP_PERCENT );
     send_to_char( buf, ch );
+}
+
+/*
+ * Immortal command: SETRESTED <player> [hours | <N>h | <N>m | <N>% | full | clear]
+ * Without a second argument, shows the target's current rested pool.
+ */
+void do_setrested( CHAR_DATA *ch, char *argument )
+{
+    char arg1[MAX_INPUT_LENGTH];
+    char arg2[MAX_INPUT_LENGTH];
+    char buf[MAX_STRING_LENGTH];
+    CHAR_DATA *victim;
+    long span, cap, new_xp = 0;
+    long hours_max = REST_CAP_PERCENT / REST_PERCENT_PER_HOUR;
+
+    argument = one_argument( argument, arg1 );
+    one_argument( argument, arg2 );
+
+    if ( arg1[0] == '\0' )
+    {
+        snprintf( buf, sizeof(buf),
+            "Usage: setrested <player> [hours | <N>h | <N>m | <N>%% | full | clear]\n\r"
+            "Each rested hour equals %d%% of a level (max %ld hours = %d%%).\n\r",
+            REST_PERCENT_PER_HOUR, hours_max, REST_CAP_PERCENT );
+        send_to_char( buf, ch );
+        return;
+    }
+
+    victim = get_char_world( ch, arg1 );
+    if ( victim == NULL || IS_NPC( victim ) || victim->pcdata == NULL )
+    {
+        send_to_char( "No online player by that name.\n\r", ch );
+        return;
+    }
+
+    span = rest_level_span( victim );
+    cap  = span * REST_CAP_PERCENT / 100;
+
+    if ( arg2[0] == '\0' )
+    {
+        long pct = span > 0 ? victim->pcdata->rest_xp * 100 / span : 0;
+        long hrs = pct / REST_PERCENT_PER_HOUR;
+
+        snprintf( buf, sizeof(buf),
+            "%s currently has %ld rested XP (%ld%% of a level, ~%ldh; cap %ld XP / %ldh).\n\r",
+            victim->name, victim->pcdata->rest_xp, pct, hrs, cap, hours_max );
+        send_to_char( buf, ch );
+        return;
+    }
+
+    if ( !str_cmp( arg2, "clear" ) || !str_cmp( arg2, "none" ) || !str_cmp( arg2, "0" ) )
+    {
+        new_xp = 0;
+    }
+    else if ( !str_cmp( arg2, "full" ) || !str_cmp( arg2, "max" ) )
+    {
+        new_xp = cap;
+    }
+    else
+    {
+        size_t len = strlen( arg2 );
+        char suffix = len > 0 ? (char)LOWER( (unsigned char)arg2[len - 1] ) : '\0';
+        char num_buf[MAX_INPUT_LENGTH];
+        long val;
+
+        toc_strlcpy( num_buf, arg2, sizeof(num_buf) );
+        if ( suffix == 'h' || suffix == 'm' || suffix == '%' )
+            num_buf[len - 1] = '\0';
+        else
+            suffix = 'h';
+
+        if ( num_buf[0] == '\0' || !is_number( num_buf ) )
+        {
+            send_to_char(
+                "Amount must be hours (e.g. 10 or 10h), minutes (90m), percent (50%), full, or clear.\n\r",
+                ch );
+            return;
+        }
+
+        val = atol( num_buf );
+        if ( val < 0 )
+        {
+            send_to_char( "Rested time cannot be negative.\n\r", ch );
+            return;
+        }
+
+        if ( suffix == 'h' )
+        {
+            long clamped_h = UMIN( val, hours_max );
+            new_xp = span * REST_PERCENT_PER_HOUR * clamped_h / 100;
+        }
+        else if ( suffix == 'm' )
+        {
+            long max_min = hours_max * 60L;
+            long clamped_m = UMIN( val, max_min );
+            new_xp = span * REST_PERCENT_PER_HOUR / 100 * clamped_m / 60;
+        }
+        else /* '%' */
+        {
+            long clamped_p = UMIN( val, (long)REST_CAP_PERCENT );
+            new_xp = span * clamped_p / 100;
+        }
+    }
+
+    if ( new_xp > cap )
+        new_xp = cap;
+    if ( new_xp < 0 )
+        new_xp = 0;
+
+    victim->pcdata->rest_xp = new_xp;
+    save_char_obj( victim );
+
+    {
+        long pct = span > 0 ? new_xp * 100 / span : 0;
+
+        if ( new_xp > 0 )
+        {
+            snprintf( buf, sizeof(buf),
+                "Set %s's rested experience to %ld XP (%ld%% of a level).\n\r",
+                victim->name, new_xp, pct );
+            send_to_char( buf, ch );
+
+            if ( victim != ch )
+            {
+                snprintf( buf, sizeof(buf),
+                    "{0BAn immortal wave of calm washes over you — you feel well rested!{00\n\r"
+                    "Your kills earn double experience until %ld more is spent (%ld%% of a level).\n\r",
+                    new_xp, pct );
+                send_to_char( buf, victim );
+            }
+        }
+        else
+        {
+            snprintf( buf, sizeof(buf), "Cleared %s's rested experience.\n\r", victim->name );
+            send_to_char( buf, ch );
+
+            if ( victim != ch )
+                send_to_char( "Your rested bonus has been cleared.\n\r", victim );
+        }
+
+        snprintf( buf, sizeof(buf), "SETRESTED: %s set %s's rested XP to %ld (%ld%%).",
+                  ch->name, victim->name, new_xp, pct );
+        log_string( buf );
+        wizinfo( buf, LEVEL_IMMORTAL );
+    }
 }

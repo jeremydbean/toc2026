@@ -494,6 +494,7 @@ def _load_world_data():
     limbo_mayor_office = frozenset(range(2550, 2561))
     limbo_void = frozenset({1})
     limbo_jail = frozenset({3, 5, 6, 7})
+    limbo_trial = frozenset({71})
 
     areas = []
     extra_areas = []
@@ -527,6 +528,7 @@ def _load_world_data():
                 ("Dresden: Mayor's Office", limbo_mayor_office),
                 ("The Void", limbo_void),
                 ("The Jail", limbo_jail),
+                ("Chamber of Enchantments", limbo_trial),
             ):
                 sub = sorted(v for v in remaining if v in vset)
                 if sub:

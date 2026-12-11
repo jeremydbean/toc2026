@@ -5,6 +5,24 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210setrested 2026-12-10 staff
+Added SETRESTED <player> [hours|<N>h|<N>m|<N>%|full|clear] so immortals can
+inspect or set a mortal's rested experience pool directly (up to the 30-hour
+/ 150% cap) and save their character file.
+
+@ 20261210hptrial 2026-12-10
+Added the Trial of Enchantments (HELP TRIAL): an immortal-summoned wizarding
+puzzle challenge in the Chamber of Enchantments. A silver-feathered hippogriff
+sweeps chosen adventurers away to face three randomized trials -- an enchanted
+portrait riddle, Snape's five crystal vials, and an enchanted spell lock --
+with a snowy owl delivering wax-sealed hint envelopes (READ ENVELOPE) and
+TRIAL FORFEIT available anytime. Winners receive a magical prize weighted
+strongly toward items they do not already own: an endless snack pack, an
+endless water jug, the Marauder's Map, Hermione's beaded handbag (enchanted
+with an Undetectable Extension Charm for weightless, high-capacity storage),
+or one of four unlimited cooldown wands (holly, willow, vinewood, or the
+Elder Wand).
+
 @ 20261210cartvendor 2026-12-10
 Odric Penwhistle, the wandering cartographer, is now always roaming somewhere
 in the realm as a traveling map merchant (just like Vesh the black market

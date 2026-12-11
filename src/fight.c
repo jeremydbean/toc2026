@@ -6661,8 +6661,6 @@ bool destroy(CHAR_DATA *ch, CHAR_DATA *victim)
 void fatality(CHAR_DATA *ch, CHAR_DATA *victim)
 {
   char buf[MAX_STRING_LENGTH];
-  CHAR_DATA *vch;
-  LIST_ITERATOR iter;
 
     if ( hyrule_instant_kill_resisted( ch, victim ) )
         return;
@@ -6682,6 +6680,19 @@ void fatality(CHAR_DATA *ch, CHAR_DATA *victim)
 	IS_NPC(victim) ? victim->short_descr : victim->name, ch->in_room->vnum);
     wizinfo(buf,LEVEL_IMMORTAL);
     log_string( buf );
+
+    instant_kill_finish( ch, victim );
+}
+
+/*
+ * What follows an instant kill once its own lines are said: the arena and
+ * quest-flag escapes, the experience, the death and the corpse. FATALITY's
+ * and the Elder Wand's curse (hp_trial.c) share it.
+ */
+void instant_kill_finish( CHAR_DATA *ch, CHAR_DATA *victim )
+{
+    CHAR_DATA *vch;
+    LIST_ITERATOR iter;
 
     /*
      * Arena / quest-flag kills: safe death, same as damage().

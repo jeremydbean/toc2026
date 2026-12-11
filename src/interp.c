@@ -116,6 +116,7 @@ const	struct	cmd_type	cmd_table	[] =
     { "repair",		do_repair,	POS_RESTING,	 0,  LOG_NORMAL, 1 },
     { "rest",		do_rest,	POS_SLEEPING,	 0,  LOG_NORMAL, 1 },
     { "rested",		do_rested,	POS_DEAD,	 0,  LOG_NORMAL, 1 },
+    { "trial",		do_trial,	POS_DEAD,	 0,  LOG_NORMAL, 1 },
     { "sit",		do_sit,		POS_SLEEPING,    0,  LOG_NORMAL, 1 },
     { "sockets",   	do_sockets,	POS_DEAD,       L7,  LOG_NORMAL, 1 },
     /* The dungeons' jeweler (jeweler.c, 2026-12-02), just below staff's
@@ -530,6 +531,7 @@ const	struct	cmd_type	cmd_table	[] =
     { "fixes",          do_fixes,       POS_DEAD,       L5,  LOG_NORMAL, 1 },
     { "goblin",         do_goblin,      POS_DEAD,       L5,  LOG_ALWAYS, 1 },
     { "cartographer",   do_cartographer,POS_DEAD,       L5,  LOG_ALWAYS, 1 },
+    { "setrested",      do_setrested,   POS_DEAD,       L5,  LOG_ALWAYS, 1 },
     { "disaster",       do_disaster,    POS_DEAD,       L5,  LOG_ALWAYS, 1 },
     /* Read-only staff views (review, 2026-10-22). Below every command a
        shorter word already means (al, align, quest, gear), so typing one

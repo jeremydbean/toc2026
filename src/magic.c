@@ -5580,6 +5580,8 @@ void spell_acid_breath( int sn, int level, CHAR_DATA *ch, void *vo )
 		break;
 
 	    case ITEM_CONTAINER:
+		if ( obj_is_extension_bag( obj_lose ) )
+		    break;
 		act( "$p fumes and dissolves, destroying some of the contents.",
 		    victim, obj_lose, NULL, TO_CHAR );
            	/* save some of  the contents */
@@ -5724,7 +5726,11 @@ void spell_fire_breath( int sn, int level, CHAR_DATA *ch, void *vo )
 	    switch ( obj_lose->item_type )
 	    {
 	    default:             continue;
-	    case ITEM_CONTAINER: msg = "$p ignites and burns!";   break;
+	    case ITEM_CONTAINER:
+		if ( obj_is_extension_bag( obj_lose ) )
+		    continue;
+		msg = "$p ignites and burns!";
+		break;
 	    case ITEM_POTION:    msg = "$p bubbles and boils!";   break;
 	    case ITEM_SCROLL:    msg = "$p crackles and burns!";  break;
 	    case ITEM_STAFF:     msg = "$p smokes and chars!";    break;

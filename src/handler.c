@@ -16,6 +16,7 @@
 #include <strings.h> /* for bzero() */
 #include <time.h>
 #include "merc.h"
+#include "hp_trial.h"
 #include "interp.h"
 #include "dungeon_loot.h"   /* dungeon_worn_check (phase 2b) */
 #include "dungeon.h"        /* dungeon_creature (mob protection) */
@@ -2288,6 +2289,8 @@ void char_to_room( CHAR_DATA *ch, ROOM_INDEX_DATA *pRoomIndex )
     /* A jail sentence holds wherever the prisoner is placed: a death, a
        spell, a portal, a login -- every placement is here (jail.c). */
     pRoomIndex = jail_hold_room( ch, pRoomIndex );
+    /* The Trial of Enchantments holds its taker (hp_trial.c). */
+    pRoomIndex = hp_trial_hold_room( ch, pRoomIndex );
 
     ch->in_room         = pRoomIndex;
     ch->next_in_room    = pRoomIndex->people;
@@ -2945,6 +2948,8 @@ void obj_to_obj( OBJ_DATA *obj, OBJ_DATA *obj_to )
 
     for ( ; obj_to != NULL; obj_to = obj_to->in_obj )
     {
+	if ( obj_is_extension_bag( obj_to ) )
+	    break;
 	if ( obj_to->carried_by != NULL )
 	{
 	    obj_to->carried_by->carry_number += get_obj_number( obj );
@@ -3001,6 +3006,8 @@ void obj_from_obj( OBJ_DATA *obj )
 
     for ( ; obj_from != NULL; obj_from = obj_from->in_obj )
     {
+	if ( obj_is_extension_bag( obj_from ) )
+	    break;
 	if ( obj_from->carried_by != NULL )
 	{
 	    obj_from->carried_by->carry_number -= get_obj_number( obj );
@@ -3639,6 +3646,68 @@ OBJ_DATA *create_money( int amount, int type )
 }
 
 
+bool obj_is_extension_bag( const OBJ_DATA *obj )
+{
+    if ( obj == NULL || obj->item_type != ITEM_CONTAINER )
+        return false;
+    return IS_SET( obj->value[1], CONT_BOTTOMLESS )
+        || ( obj->pIndexData != NULL
+             && obj->pIndexData->vnum == OBJ_VNUM_EXTENSION_BAG );
+}
+
+bool obj_contains_extension_bag( const OBJ_DATA *obj )
+{
+    const OBJ_DATA *child;
+
+    if ( obj == NULL )
+        return false;
+    if ( obj_is_extension_bag( obj ) )
+        return true;
+    for ( child = obj->contains; child != NULL; child = child->next_content )
+    {
+        if ( obj_contains_extension_bag( child ) )
+            return true;
+    }
+    return false;
+}
+
+int obj_subtree_count( const OBJ_DATA *obj )
+{
+    const OBJ_DATA *child;
+    int total = 0;
+
+    if ( obj == NULL )
+        return 0;
+    total = 1;
+    for ( child = obj->contains; child != NULL; child = child->next_content )
+        total += obj_subtree_count( child );
+    return total;
+}
+
+int obj_contained_count( const OBJ_DATA *container )
+{
+    const OBJ_DATA *child;
+    int total = 0;
+
+    if ( container == NULL )
+        return 0;
+    for ( child = container->contains; child != NULL; child = child->next_content )
+        total += obj_subtree_count( child );
+    return total;
+}
+
+OBJ_DATA *obj_extension_ancestor( OBJ_DATA *obj )
+{
+    OBJ_DATA *walk;
+
+    for ( walk = obj; walk != NULL; walk = walk->in_obj )
+    {
+        if ( obj_is_extension_bag( walk ) )
+            return walk;
+    }
+    return NULL;
+}
+
 /*
  * Return # of objects which an object counts as.
  * Thanks to Tony Chamberlain for the correct recursive code here.
@@ -3652,6 +3721,9 @@ int get_obj_number( OBJ_DATA *obj )
 	number = 0;
     else
 	number = 1;
+
+    if ( obj_is_extension_bag( obj ) )
+	return number;
 
     for ( obj = obj->contains; obj != NULL; obj = obj->next_content )
 	number += get_obj_number( obj );
@@ -3667,6 +3739,9 @@ int get_obj_weight( OBJ_DATA *obj )
 	weight = obj->value[0]/100;
     else
         weight = obj->weight;
+
+    if ( obj_is_extension_bag( obj ) )
+	return weight;
 
     for ( obj = obj->contains; obj; obj = obj->next_content )
 	weight += get_obj_weight( obj );

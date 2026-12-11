@@ -64,6 +64,7 @@ set(SRC_FILES
     src/magic.c
     src/magic2.c
     src/marauder.c
+    src/hp_trial.c
     src/misc.c
     src/numparse.c
     src/oracle.c

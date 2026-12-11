@@ -1953,19 +1953,13 @@ void fwrite_pet( CHAR_DATA *pet, FILE *fp)
 }
 
 /*
- * Write an object and its contents.
+ * Write one object and its nested contents. Siblings are traversed
+ * iteratively by fwrite_obj so huge containers never blow the C stack.
  */
-void fwrite_obj( CHAR_DATA *ch, OBJ_DATA *obj, FILE *fp, int iNest )
+static void fwrite_obj_one( CHAR_DATA *ch, OBJ_DATA *obj, FILE *fp, int iNest )
 {
     EXTRA_DESCR_DATA *ed;
     AFFECT_DATA *paf;
-
-    /*
-     * Slick recursion to write lists backwards,
-     *   so loading them will load in forwards order.
-     */
-    if ( obj->next_content != NULL )
-	fwrite_obj( ch, obj->next_content, fp, iNest );
 
     /* Active recovery tokens belong to a timed world quest. Saving one while
        the QUESTOR flag is intentionally stripped would strand it after login.
@@ -1976,6 +1970,12 @@ void fwrite_obj( CHAR_DATA *ch, OBJ_DATA *obj, FILE *fp, int iNest )
     &&   obj->pIndexData->vnum >= OBJ_VNUM_QUEST_TOKEN_FIRST
     &&   obj->pIndexData->vnum <= OBJ_VNUM_QUEST_TOKEN_LAST
     &&   obj->value[4] != 0 )
+	return;
+
+    /* Trial hint envelopes are temporary to a live chamber session. */
+    if ( !fwrite_obj_everything
+    &&   obj->pIndexData != NULL
+    &&   obj->pIndexData->vnum == OBJ_VNUM_TRIAL_ENVELOPE )
 	return;
 
     /*
@@ -2130,6 +2130,45 @@ void fwrite_obj( CHAR_DATA *ch, OBJ_DATA *obj, FILE *fp, int iNest )
 	fwrite_obj( ch, obj->contains, fp, iNest + 1 );
 
     return;
+}
+
+/*
+ * Write an object list in reverse sibling order so loading restores the
+ * original order, without recursing down next_content.
+ */
+void fwrite_obj( CHAR_DATA *ch, OBJ_DATA *obj, FILE *fp, int iNest )
+{
+    OBJ_DATA *stack_buf[64];
+    OBJ_DATA **items = stack_buf;
+    OBJ_DATA *cur;
+    size_t count = 0;
+    size_t i;
+
+    if ( obj == NULL )
+	return;
+
+    for ( cur = obj; cur != NULL; cur = cur->next_content )
+	count++;
+
+    if ( count > sizeof(stack_buf) / sizeof(stack_buf[0]) )
+    {
+	items = malloc( count * sizeof(*items) );
+	if ( items == NULL )
+	{
+	    bug( "fwrite_obj: out of memory for %d sibling objects.", (int)count );
+	    return;
+	}
+    }
+
+    i = 0;
+    for ( cur = obj; cur != NULL; cur = cur->next_content )
+	items[i++] = cur;
+
+    while ( i > 0 )
+	fwrite_obj_one( ch, items[--i], fp, iNest );
+
+    if ( items != stack_buf )
+	free( items );
 }
 
 

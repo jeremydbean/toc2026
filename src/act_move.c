@@ -18,6 +18,7 @@
 #include <string.h>
 #include <strings.h> /* for bzero() */
 #include "merc.h"
+#include "hp_trial.h"
 #include "marauder.h"
 #include "interp.h"
 #include "dungeon.h"
@@ -1072,6 +1073,10 @@ void do_look( CHAR_DATA *ch, char *argument )
     if ( marauder_map_look( ch, arg1 ) )
         return;
 
+    /* The trial owl's envelope reads its hint (hp_trial.c). */
+    if ( hp_trial_envelope_look( ch, arg1 ) )
+        return;
+
     /* An area map scroll: draw the area's local ASCII chart (maps.c). */
     if ( map_item_look( ch, arg1 ) )
         return;
@@ -1320,7 +1325,7 @@ void move_char( CHAR_DATA *ch, int door, bool skip_special_check )
 
     /* A sentence is not served by walking, ridden or not, whatever exits
        the cell has (jail.c; char_to_room holds them too). */
-    if ( jail_refuses( ch ) )
+    if ( jail_refuses( ch ) || hp_trial_refuses( ch ) )
     {
 	runner = 2;
 	return;
@@ -2323,6 +2328,10 @@ void do_open( CHAR_DATA *ch, char *argument )
 
 	/* The Magic Book opens on its recipes (magic2.c). */
 	if ( craft_recipe_book( ch, obj ) )
+	    return;
+
+	/* The trial owl's wax-sealed envelope opens to its hint (hp_trial.c). */
+	if ( hp_trial_envelope_look( ch, arg ) )
 	    return;
 
 	  if(obj->trapped != NULL)
@@ -3913,7 +3922,7 @@ static void recall_travel( CHAR_DATA *ch, ROOM_INDEX_DATA *home,
     }
 
     /* Prayer, ring or rescue: no recall serves a sentence (jail.c). */
-    if ( jail_refuses( ch ) )
+    if ( jail_refuses( ch ) || hp_trial_refuses( ch ) )
         return;
 
     if ( ch->battleticks > 0 ) {
@@ -4700,7 +4709,7 @@ void do_enter( CHAR_DATA *ch, char *argument )
    }
 
    /* No portal serves a sentence (jail.c). */
-   if ( jail_refuses( ch ) )
+   if ( jail_refuses( ch ) || hp_trial_refuses( ch ) )
      return;
 
    /* Nor a fight, a body that cannot stand, or a bladestorm: a portal

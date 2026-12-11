@@ -1918,7 +1918,11 @@ extern const struct prompt_code prompt_codes[];
 #define MAP_ITEM_AREA              92
 #define MAP_ITEM_MARAUDER          93   /* marauder.c: immortal prize local map */
 #define OBJ_VNUM_AREA_MAP          96   /* limbo.are: the one prototype */
+#define OBJ_VNUM_ENDLESS_WATER   3093   /* limbo.are: endless water jug */
+#define OBJ_VNUM_ENDLESS_SNACK   3094   /* limbo.are: endless snack pack */
 #define OBJ_VNUM_MARAUDER_MAP   20307   /* quest1.are: the Marauder's Map */
+#define OBJ_VNUM_EXTENSION_BAG  20308   /* quest1.are: Hermione's beaded handbag */
+#define OBJ_VNUM_TRIAL_ENVELOPE 20309   /* quest1.are: owl-delivered hint envelope */
 
 /* What the caves, the shops and the chests hold, and what hyrule.c gives
    each its use. */
@@ -2225,9 +2229,12 @@ typedef struct hyrule_dungeon_gate
 #define CONT_CLOSED                   4
 #define CONT_LOCKED                   8
 #define CONT_TRAPPED                 16
+#define CONT_BOTTOMLESS              32  /* Undetectable Extension Charm */
+#define EXTENSION_BAG_MAX_ITEMS   10000
 
 /* Well known room virtual numbers. */
 #define ROOM_VNUM_LIMBO               2
+#define ROOM_VNUM_HP_TRIAL           71  /* limbo.are: Chamber of Enchantments */
 #define ROOM_VNUM_DEATH            4216
 #define ROOM_VNUM_CHAT             9960
 #define ROOM_VNUM_TEMPLE           4207
@@ -2870,6 +2877,13 @@ struct  pc_data
     bool   psi_login_acted;
     /* Session-only Marauder's Map awakening (marauder.c; never saved). */
     bool   marauder_awake;
+    /* Session-only Harry Potter puzzle trial (hp_trial.c; never saved). */
+    bool          hp_trial_active;
+    int           hp_trial_stage;
+    int           hp_trial_puzzle;
+    int           hp_trial_misses;
+    bool          hp_trial_owl_sent;
+    int           hp_trial_return_vnum;
     /* Feature-discovery hints (changes.c): which helpful commands/features
        the player has used and which one-time hints they have already seen.
        Saved as FeatUsed, FeatHint, HintsOff. */
@@ -4664,6 +4678,7 @@ void    multi_hit       ( CHAR_DATA *ch, CHAR_DATA *victim, int dt );
 void    one_hit         ( CHAR_DATA *ch, CHAR_DATA *victim, int dt );
 void    raw_kill        ( CHAR_DATA *ch, CHAR_DATA *victim );
 bool    hyrule_defies_instant_death ( CHAR_DATA *victim );
+void    instant_kill_finish ( CHAR_DATA *ch, CHAR_DATA *victim );
 int     hyrule_ganon_round_cap ( CHAR_DATA *victim );
 bool    damage          ( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int class );
 double  blow_landed_expected ( CHAR_DATA *ch, CHAR_DATA *victim, double blow,
@@ -4835,6 +4850,11 @@ bool    shield_hand_free ( CHAR_DATA *ch );
 const char *secondary_weapon_refusal ( CHAR_DATA *ch, OBJ_DATA *obj );
 bool    wear_slot_allowed_quiet ( CHAR_DATA *ch, OBJ_DATA *obj, int iWear );
 void    obj_from_obj    ( OBJ_DATA *obj );
+bool    obj_is_extension_bag ( const OBJ_DATA *obj );
+bool    obj_contains_extension_bag ( const OBJ_DATA *obj );
+int     obj_subtree_count ( const OBJ_DATA *obj );
+int     obj_contained_count ( const OBJ_DATA *container );
+OBJ_DATA *obj_extension_ancestor ( OBJ_DATA *obj );
 void    extract_obj     ( OBJ_DATA *obj );
 void    extract_obj_player  ( OBJ_DATA *obj );
 void    extract_char    ( CHAR_DATA *ch, bool fPull );

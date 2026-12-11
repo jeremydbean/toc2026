@@ -381,6 +381,8 @@ DECLARE_DO_FUN( do_ascendance );
 DECLARE_DO_FUN( do_legacy );
 DECLARE_DO_FUN( do_grantmap );
 DECLARE_DO_FUN( do_cartographer );
+DECLARE_DO_FUN( do_trial );
+DECLARE_DO_FUN( do_setrested );
 DECLARE_DO_FUN( do_disaster );
 DECLARE_DO_FUN( do_fate );
 DECLARE_DO_FUN( do_update	);

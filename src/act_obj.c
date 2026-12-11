@@ -32,6 +32,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include "merc.h"
+#include "hp_trial.h"
 #include "dungeon.h"
 #include "interp.h"
 #include "dungeon_loot.h"
@@ -2407,11 +2408,30 @@ void do_put( CHAR_DATA *ch, char *argument )
 	    return;
 	}
 
-	if ( get_obj_weight( obj ) + get_obj_weight( container )
-	     > container->value[0] )
 	{
-	    send_to_char( "It won't fit.\n\r", ch );
-	    return;
+	    OBJ_DATA *ext_root = obj_extension_ancestor( container );
+
+	    if ( ext_root != NULL )
+	    {
+		if ( obj_contains_extension_bag( obj ) )
+		{
+		    send_to_char( "An Undetectable Extension Charm refuses to fold inside another one.\n\r", ch );
+		    return;
+		}
+		if ( obj_contained_count( ext_root ) + obj_subtree_count( obj ) > EXTENSION_BAG_MAX_ITEMS )
+		{
+		    send_to_char( "Even the Undetectable Extension Charm has reached its limit.\n\r", ch );
+		    return;
+		}
+	    }
+
+	    if ( !obj_is_extension_bag( container )
+	    &&   get_obj_weight( obj ) + get_obj_weight( container )
+		 > container->value[0] )
+	    {
+		send_to_char( "It won't fit.\n\r", ch );
+		return;
+	    }
 	}
 
 		if (container->pIndexData != NULL
@@ -2445,6 +2465,9 @@ void do_put( CHAR_DATA *ch, char *argument )
     else
     {
 	/* 'put all container' or 'put all.obj container' */
+	OBJ_DATA *ext_root = obj_extension_ancestor( container );
+	int ext_count = ext_root != NULL ? obj_contained_count( ext_root ) : 0;
+
 	for ( obj = ch->carrying; obj != NULL; obj = obj_next )
 	{
 	    obj_next = obj->next_content;
@@ -2453,10 +2476,24 @@ void do_put( CHAR_DATA *ch, char *argument )
 	    &&   can_see_obj( ch, obj )
 	    &&   obj->wear_loc == WEAR_NONE
 	    &&   obj != container
-	    &&   can_drop_obj( ch, obj )
-	    &&   get_obj_weight( obj ) + get_obj_weight( container )
-		 <= container->value[0] )
+	    &&   can_drop_obj( ch, obj ) )
 	    {
+		int sub_count = 0;
+
+		if ( ext_root != NULL )
+		{
+		    if ( obj_contains_extension_bag( obj ) )
+			continue;
+		    sub_count = obj_subtree_count( obj );
+		    if ( ext_count + sub_count > EXTENSION_BAG_MAX_ITEMS )
+			continue;
+		}
+
+		if ( !obj_is_extension_bag( container )
+		&&   get_obj_weight( obj ) + get_obj_weight( container )
+		     > container->value[0] )
+		    continue;
+
                 if (container->pIndexData != NULL
                 &&  container->pIndexData->vnum == OBJ_VNUM_PIT
                 &&  !CAN_WEAR(container, ITEM_TAKE) )
@@ -2478,6 +2515,8 @@ void do_put( CHAR_DATA *ch, char *argument )
 
 		obj_from_char( obj );
 		obj_to_obj( obj, container );
+		if ( ext_root != NULL )
+		    ext_count += sub_count;
 
 		if(!hidden)
 		   act( "$n puts $p in $P.", ch, obj, container, TO_ROOM );
@@ -5347,6 +5386,12 @@ void do_zap( CHAR_DATA *ch, char *argument )
     ROOM_INDEX_DATA *room;
 
     one_argument( argument, arg );
+
+    /* The Trial of Enchantments' prize wands: unlimited, on a cooldown
+       (hp_trial.c). */
+    if ( hp_wand_zap( ch, arg ) )
+	return;
+
     if ( arg[0] == '\0' && ch->fighting == NULL )
     {
 	send_to_char( "Zap whom or what?\n\r", ch );

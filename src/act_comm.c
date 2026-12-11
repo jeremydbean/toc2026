@@ -35,6 +35,7 @@
 #include <time.h>
 #include <stdarg.h>
 #include "merc.h"
+#include "hp_trial.h"
 #include "marauder.h"
 #include "interp.h"
 #include "db.h" // For resolving declarations
@@ -3382,7 +3383,10 @@ void do_say( CHAR_DATA *ch, char *argument )
     /* Holding the Marauder's Map and speaking its phrases upgrades it for
        the current login session (marauder.c). */
     if ( !IS_NPC(ch) )
+    {
         marauder_map_say( ch, argument );
+        hp_elder_wand_say( ch, argument );
+    }
 
     return;
 }
@@ -4817,6 +4821,8 @@ void do_quit( CHAR_DATA *ch, char *argument )
 
     quest_handle_logout(ch);
     /* Where they lay down decides whether they come back rested. */
+    /* Out of the Trial of Enchantments first, so the save is home. */
+    hp_trial_on_quit( ch );
     rest_xp_on_quit( ch );
     
     /* What the sitting came to, for the play journal (playlog.c). */

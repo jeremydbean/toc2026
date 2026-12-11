@@ -40,6 +40,7 @@
 #include <string.h>
 
 #include "merc.h"
+#include "hp_trial.h"
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_rules.h"
@@ -1134,6 +1135,18 @@ void identify_card( CHAR_DATA *ch, OBJ_DATA *obj )
     }
     case ITEM_WAND:
     case ITEM_STAFF:
+        if ( hp_wand_is_prize( obj ) )
+        {
+            int wand_left = hp_wand_cooldown_left( obj );
+
+            if ( wand_left > 0 )
+                snprintf( buf, sizeof(buf), "Never runs dry; ready again in %d minute%s",
+                          ( wand_left + 59 ) / 60, ( wand_left + 59 ) / 60 == 1 ? "" : "s" );
+            else
+                snprintf( buf, sizeof(buf), "Never runs dry; ready to use" );
+            ic_mark_line( ch, true, buf );
+            break;
+        }
         snprintf( buf, sizeof(buf), "Use: %s at level %d, %d of %d charges",
                   obj->value[3] > 0 && obj->value[3] < MAX_SKILL && skill_table[obj->value[3]].name
                   ? skill_table[obj->value[3]].name : "nothing", obj->value[0], obj->value[2],
@@ -1149,8 +1162,13 @@ void identify_card( CHAR_DATA *ch, OBJ_DATA *obj )
         ic_line( ch, buf );
         break;
     case ITEM_CONTAINER:
-        snprintf( buf, sizeof(buf), "Holds %d pounds, %d at most a piece", obj->value[0],
-                  obj->value[3] );
+        if ( obj_is_extension_bag( obj ) )
+            snprintf( buf, sizeof(buf),
+                "Undetectable Extension Charm: weightless contents, holds up to %d items (%d inside)",
+                EXTENSION_BAG_MAX_ITEMS, obj_contained_count( obj ) );
+        else
+            snprintf( buf, sizeof(buf), "Holds %d pounds, %d at most a piece", obj->value[0],
+                      obj->value[3] );
         ic_line( ch, buf );
         break;
     case ITEM_DRINK_CON:

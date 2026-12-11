@@ -20,6 +20,7 @@
 #include <limits.h>
 #include <time.h>
 #include "merc.h"
+#include "hp_trial.h"
 #include "marauder.h"
 #include "interp.h"
 #include "magic.h"
@@ -166,14 +167,33 @@ void show_list_to_char( OBJ_DATA *list, CHAR_DATA *ch, bool fShort, bool fShowNo
 	return;
 
     /*
-     * Alloc space for output lines.
+     * Alloc space for output lines. Use calloc/free rather than alloc_mem
+     * so large containers (like Hermione's beaded handbag) never trip
+     * alloc_mem's 32 KB block ceiling at 4,089 items.
      */
     count = 0;
     for ( obj = list; obj != NULL; obj = obj->next_content )
 	count++;
+    if ( count == 0 )
+    {
+	if ( fShowNothing )
+	{
+	    if ( IS_NPC(ch) || IS_SET(ch->comm, COMM_COMBINE) )
+		send_to_char( "     ", ch );
+	    send_to_char( "Nothing.\n\r", ch );
+	}
+	return;
+    }
     count_size  = (size_t) count;
-    prgpstrShow	= alloc_mem( (int)(count_size * sizeof(char *)) );
-    prgnShow    = alloc_mem( (int)(count_size * sizeof(int)    ) );
+    prgpstrShow	= calloc( count_size, sizeof(char *) );
+    prgnShow    = calloc( count_size, sizeof(int) );
+    if ( prgpstrShow == NULL || prgnShow == NULL )
+    {
+	bug( "show_list_to_char: out of memory for %d items.", count );
+	free( prgpstrShow );
+	free( prgnShow );
+	return;
+    }
     nShow	= 0;
 
     /*
@@ -251,8 +271,8 @@ void show_list_to_char( OBJ_DATA *list, CHAR_DATA *ch, bool fShort, bool fShowNo
     /*
      * Clean up.
      */
-    free_mem( prgpstrShow, (int)(count_size * sizeof(char *)) );
-    free_mem( prgnShow,    (int)(count_size * sizeof(int)    ) );
+    free( prgpstrShow );
+    free( prgnShow );
 
     return;
 }
@@ -1561,6 +1581,10 @@ void do_read (CHAR_DATA *ch, char *argument )
 
     /* The Marauder's Map: dynamic local map and footsteps (marauder.c). */
     if ( marauder_map_look( ch, argument ) )
+        return;
+
+    /* The trial owl's envelope reads its hint (hp_trial.c). */
+    if ( hp_trial_envelope_look( ch, argument ) )
         return;
 
     /* The Magic Book: every recipe BREW, CONCOCT and SCRIBE know. */

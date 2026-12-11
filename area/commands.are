@@ -6953,6 +6953,45 @@ were remembered for you when the bestiary began.
 See also: ACHIEVEMENTS, CONSIDER
 ~
 
+0 TRIAL~
+Syntax: trial                   redisplay your current puzzle
+        trial answer <reply>    submit an answer to the current stage
+        trial hint              summon the snowy owl with a hint envelope
+        trial forfeit           leave the Chamber of Enchantments empty-handed
+
+Immortals only:
+        trial <player>          summon a player by hippogriff to the trial
+        trial <player> cancel   end their trial and return them safely
+        trial status            list players currently taking the trial
+
+The Trial of Enchantments is an immortal-summoned three-stage wizarding
+puzzle challenge held in the hidden Chamber of Enchantments: an enchanted
+portrait riddle, Snape's five crystal vials, and an enchanted spell lock.
+If you get stuck, a snowy owl will deliver a wax-sealed parchment envelope
+(type READ ENVELOPE to read its hint).  You may depart at any time with
+TRIAL FORFEIT (or TRIAL ESCAPE).
+
+Conquering all three stages awards a random magical prize -- such as an
+endless snack pack, an endless water jug, an enchanted cooldown wand, the
+Marauder's Map, or Hermione's beaded handbag -- strongly weighted toward
+prizes you do not already own.
+
+See also: MARAUDER, RESTED
+~
+
+65 SETRESTED~
+Syntax: setrested <player>
+        setrested <player> <hours>|<N>h|<N>m|<N>%|full|clear
+
+An immortal command to inspect or adjust a mortal's rested experience pool.
+Without a second argument, displays the player's current rested XP and
+equivalent hours.  With an amount, sets their rested XP (each rested hour
+equals 5% of a level, capped at 30 hours / 150% of a level) and saves their
+character file.
+
+See also: RESTED
+~
+
 0 $~
 
 #$

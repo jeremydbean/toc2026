@@ -147,6 +147,7 @@
   <area id="144" name="Dresden: Mayor's Office" />
   <area id="145" name="The Void" />
   <area id="146" name="The Jail" />
+  <area id="147" name="Chamber of Enchantments" />
  </areas>
  <rooms>
   <room id="1" area="145" title="The Void" environment="2">
@@ -475,6 +476,9 @@
    <coord x="12" y="-19" z="0" />
    <exit direction="north" target="5689" />
    <exit direction="south" target="3601" />
+  </room>
+  <room id="71" area="147" title="Chamber of Enchantments" environment="28">
+   <coord x="0" y="0" z="0" />
   </room>
   <room id="101" area="79" title="Dimly Lit Path" environment="4">
    <coord x="2" y="-14" z="0" />
