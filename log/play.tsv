@@ -43641,3 +43641,34 @@
 1796952813	cmd	Luciano	23	40001	dungeon.are	standing	100	0	-	west		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.	-	+
 1796952813	cmd	Luciano	23	40001	dungeon.are	standing	100	7	-	stash	put all.drau	You put 15 things away.	-	-
 1796952814	cmd	Luciano	23	40002	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A broken statue lies on its side, half sunk in silt.	-	+
+1796952815	cmd	Luciano	23	40002	dungeon.are	standing	100	0	-	stash	put all.drau	You are not carrying anything like that that can go in.	-	-
+1796952815	cmd	Luciano	23	40003	dungeon.are	standing	100	0	-	east		A narrow water tunnel //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796952816	cmd	Luciano	23	40003	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a tattered dungeon map //      a Fine robe	-	+
+1796952817	cmd	Luciano	23	40002	dungeon.are	standing	100	0	-	west		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A broken statue lies on its side, half sunk in silt.	-	+
+1796952818	cmd	Luciano	23	40004	dungeon.are	standing	100	0	-	west		A tidal cistern //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796952819	cmd	Luciano	23	40005	dungeon.are	standing	100	0	-	north		A Healing Room //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.  This is a healing room.	-	+
+1796952820	cmd	Luciano	23	40006	dungeon.are	standing	100	0	-	west		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.	-	+
+1796952822	cmd	Luciano	23	40006	dungeon.are	standing	100	0	-	drop	jug	You drop a water jug.	-	-
+1796952822	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   The air is damp and heavy, and every sound echoes.  Strands of black weed // hang from the ceiling, dripping.	-	+
+1796952822	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You drop a water jug.	-	-
+1796952822	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You drop a water jug.	-	-
+1796952823	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You drop a water jug.	-	-
+1796952823	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You drop a water jug.	-	-
+1796952823	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You drop an endless water jug.	-	-
+1796952823	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You do not have that item.	-	-
+1796952824	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You do not have that item.	-	-
+1796952824	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You do not have that item.	-	-
+1796952824	cmd	Luciano	23	40007	dungeon.are	standing	100	0	-	drop	jug	You do not have that item.	-	-
+1796952824	cmd	Luciano	23	40008	dungeon.are	standing	100	0	-	north		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796952825	cmd	Luciano	23	40008	dungeon.are	standing	100	0	-	drop	jug	You do not have that item.	-	-
+1796952826	cmd	Luciano	23	40009	dungeon.are	standing	100	0	-	north		A flooded corridor //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.  The water here hides sudden drops and sharp stones;	-	+
+1796952827	cmd	Luciano	23	40010	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A half-sunken colonnade	-	+
+1796952828	cmd	Luciano	23	40011	dungeon.are	standing	99	0	-	south		A flooded corridor //   A tide line runs along the wall well above your head.  Strands of black // weed hang from the ceiling, dripping.  The water here hides sudden drops	-	+
+1796952829	cmd	Luciano	23	40011	dungeon.are	standing	99	2	-	vnum	endless	No mobiles by that name. // [ 3093] an endless water jug // [ 3094] an endless snack pack	-	-
+1796952829	cmd	Luciano	23	40012	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A collapsed sea cave	-	+
+1796952831	cmd	Luciano	23	40012	dungeon.are	standing	98	0	-	cast	'flamestrike' foe	Your flamestrike devastates the triton shaman! [-32]	-	-
+1796952833	cmd	Luciano	23	40012	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike grazes the triton shaman. [-5]	-	-
+1796952836	got	Luciano	23	40012	dungeon.are	3093	an endless water jug	drink container	1	0	load	-
+1796952836	cmd	Luciano	23	40012	dungeon.are	fighting	98	0	fight	load	obj 3093	You create an endless water jug.	-	-
+1796952836	cmd	Luciano	23	40012	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike injures the triton shaman. [-16]	-	-
+1796952839	cmd	Luciano	23	40012	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike injures the triton shaman. [-16]	-	-
