@@ -44119,3 +44119,18 @@
 1796957037	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796957038	cmd	Luciano	26	40060	dungeon.are	standing	100	0	-	down		Found for you: Emberbrow, a helm. // About the same as a Superior coif of Devota (+1 hidden). // Found for you: Sound leggings.	-	+
 1796957039	cmd	Luciano	26	40077	dungeon.are	standing	100	0	-	north		A Healing Room //   Strands of black weed hang from the ceiling, dripping.  A broken statue // lies on its side, half sunk in silt.  This is a healing room.  Nothing is	-	+
+1796957040	cmd	Luciano	26	40076	dungeon.are	standing	100	0	-	north		A weed-choked corridor //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1796957042	cmd	Luciano	26	40076	dungeon.are	standing	100	0	-	kill	foe	Your pound misses A giant leech. [-0] // A giant leech dodges your attack. // A giant leech dodges your attack.	-	+
+1796957044	cmd	Luciano	26	40076	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** A giant leech! [-72]	-	-
+1796957047	cmd	Luciano	26	40076	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates A giant leech! [-27]	-	-
+1796957050	cmd	Luciano	26	40076	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims A giant leech! [-35]	-	-
+1796957053	cmd	Luciano	26	40076	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds A giant leech. [-18]	-	-
+1796957055	cmd	Luciano	26	40076	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches A giant leech. [-1]	-	-
+1796957058	got	Luciano	26	40076	dungeon.are	39828	Fine sleeves	armor	26	265408	autoloot	corpse of A giant leech
+1796957058	coin	Luciano	26	40076	dungeon.are	+2	loot	autoloot	corpse of A giant leech	4730295702
+1796957058	coin	Luciano	26	40076	dungeon.are	+46	loot	(violence)	corpse of A giant leech	4730295748
+1796957058	cmd	Luciano	26	40076	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 3 of 4 at level 26 (1/20 cleared), 24 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.3 levels (cap 5), 7241 experience, 192 quest points.	-	+
+1796957059	cmd	Luciano	26	40075	dungeon.are	standing	100	0	-	west		A weed-choked corridor //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.	-	+
+1796957059	laid	-	0	0	-	1118	herb	36	a belladonna plant	1379	htower.are	scatter
+1796957060	cmd	Luciano	26	40075	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell DISEMBOWELS the froghemoth! [-43]	-	-
+1796957063	cmd	Luciano	26	40075	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell injures the froghemoth. [-14]	-	-
