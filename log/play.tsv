@@ -43392,3 +43392,12 @@
 1796951223	cmd	Luciano	20	39800	dungeon.are	standing	98	0	-	equipment		You are using: // <worn on finger>    a Superior band // <worn on finger>    a Plain signet	-	+
 1796951224	cmd	Luciano	20	39800	dungeon.are	standing	98	0	-	skills		Level  1: dagger             100%      recall             100%       // Level  2: wands              100%       // Level  3: shadowmeld         100%      scrolls            100%      	-	+
 1796951224	cmd	Luciano	20	39800	dungeon.are	standing	98	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796951241	level	Luciano	21	39800	dungeon.are	20	21	M	0	45939	-1	advance
+1796951241	level	Luciano	22	39800	dungeon.are	21	22	M	0	45939	0	advance
+1796951241	level	Luciano	23	39800	dungeon.are	22	23	M	0	45939	0	advance
+1796951241	cmd	Luciano	23	39800	dungeon.are	standing	98	34	-	advance	self 23	Luciano is now level 23. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 7/776 hp, 27/1182 m, 6/220 end 2/27 prac.	-	+
+1796951242	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796951242	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796951242	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796951244	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1796951246	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	restore	self	Luciano restored.	-	-
