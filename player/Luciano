@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796952968
+LogO 1796953020
 Vers 4
 Prom ~
 Race elf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 27980
+Plyd 28032
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 329 193 24
-MeleeRatio 788 193
+SkillDamage 312 194 24
+MeleeRatio 785 194
 Scro 22
 Room 39800
 Dungeon 26 1796952451 0 0 2027
-DRenown 263 263 0 20798 0 20794 4 0 0 20798 2971 8 7 3 0 9 5 0 3 2 0 2 150 150 -
+DRenown 263 263 0 20798 0 20794 4 0 0 20798 2971 8 7 3 0 9 5 0 3 2 1 2 150 150 -
 DMastery forge 1
-HMV  727 796 12 1263 238 238
+HMV  771 796 62 1263 238 238
 NewGold 29
 NewPlat 4730
-NewCopp 154
+NewCopp 202
 NewSilv 45
 BankCP 0
 IntTime 1796875955
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 233
+AchKills 234
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -105,8 +105,8 @@ AchCount dungeon-bounties 4
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796952968
-Rested 1451 0
+LastOut  1796953020
+Rested 1162 0
 Daily 0 0 0 0 0
 SesLogin 1796904633
 SesDur   24
@@ -117,7 +117,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 786
-Exp  53256
+Exp  53834
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -146,7 +146,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 33
 Trai 14
 Tutorial 1 1029951
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 785 1189 238
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -426,13 +426,13 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'bless'  24  28  -3  24          0          0
-AffD 'bless'  23  28   3  18          0          0
-AffD 'armor'  22  20 -20  17          0          0
-AffD 'giant strength'  22  17   2   1          0          0
-AffD 'shield'  22  25 -20  17          0          0
-AffD 'sanctuary'   8  31   0   0        128          0
-AffD 'haste'   1  31   3   2    2097152          0
+AffD 'bless'  23  27  -3  24          0          0
+AffD 'bless'  23  27   3  18          0          0
+AffD 'armor'  22  19 -20  17          0          0
+AffD 'giant strength'  22  16   2   1          0          0
+AffD 'shield'  22  24 -20  17          0          0
+AffD 'sanctuary'   8  30   0   0        128          0
+AffD 'haste'   1  30   3   2    2097152          0
 End
 
 #O
@@ -854,6 +854,24 @@ Cond 100
 Repd 0
 Val  24 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name battleworn shield junk~
+ShD  a Battleworn shield~
+Desc A Battleworn shield lies here.~
+Wear -1
+Lev  24
+Cost 244992
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe battleworn shield junk provenance~ a Battleworn shield, item level 24.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Sunken Halls (run 26), 2026-12-11; serial 1796953000000.
+~
 End
 
 #STASH
