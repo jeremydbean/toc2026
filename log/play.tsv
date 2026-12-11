@@ -44034,3 +44034,17 @@
 1796956675	cmd	Luciano	26	40048	dungeon.are	standing	99	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1796956675	cmd	Luciano	26	40049	dungeon.are	standing	99	0	-	east		A drowned chapel //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
 1796956676	cmd	Luciano	26	40049	dungeon.are	standing	99	0	-	kill	foe	Your pound injures the triton councellor. [-16] // Your pound injures the triton councellor. [-15] // The triton councellor parries your attack.	-	-
+1796956679	cmd	Luciano	26	40049	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell maims the triton councellor! [-35]	-	-
+1796956682	cmd	Luciano	26	40049	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the triton councellor! [-84]	-	-
+1796956685	got	Luciano	26	40049	dungeon.are	39837	a mana draught	potion	26	132704	autoloot	corpse of the triton councellor
+1796956685	coin	Luciano	26	40049	dungeon.are	+2	loot	autoloot	corpse of the triton councellor	4730295556
+1796956685	coin	Luciano	26	40049	dungeon.are	+44	loot	cast	corpse of the triton councellor	4730295600
+1796956685	cmd	Luciano	26	40049	dungeon.are	fighting	94	1	fight	cast	'harm'	Your harm spell grazes the triton councellor. [-6] // The triton councellor is DEAD!! // You receive 100 experience points.	-	+
+1796956688	cmd	Luciano	26	40049	dungeon.are	standing	94	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 25 (14/18 cleared), 30 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 5), 6752 experience, 90 quest points.	-	+
+1796956688	cmd	Luciano	26	40050	dungeon.are	standing	94	0	-	south		A tidal cistern //   The walls are crusted with barnacles and pale coral.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1796956688	cmd	Luciano	26	40050	dungeon.are	standing	94	0	-	south		Alas, you cannot go that way.	-	-
+1796956689	cmd	Luciano	26	40050	dungeon.are	standing	94	0	-	cast	'harm' foe	Your harm spell MANGLES the triton lieutenant! [-54]	-	-
+1796956692	cmd	Luciano	26	40050	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the triton lieutenant! [-67]	-	-
+1796956692	laid	-	0	0	-	1096	herb	37	a sprig of catnip	1822	haven.are	scatter
+1796956695	cmd	Luciano	26	40050	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell hits the triton lieutenant. [-11]	-	-
+1796956697	cmd	Luciano	26	40050	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell mauls the triton lieutenant. [-23]	-	-
