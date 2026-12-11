@@ -44160,3 +44160,11 @@
 1796957097	session	Luciano	26	39800	dungeon.are	quit	5877s	+6 levels	+12051 exp	+4727501588 copper	34 kills	0 deaths	0 quests	484 commands	3 refused	coin: loot 15s 88c, spent 5272p 50g	spent on: stash 5272p 50g	exp: dungeon +7390
 1796957817	area	Luciano	26	39800	dungeon.are	-	dungeon.are	-1	login
 1796957821	cmd	Luciano	26	40000	dungeon.are	standing	97	14	-	dungeon	enter	Found for you: a Battleworn sash. // About the same as an Arcane belt of the Owl. // {0RSomething rare walks this floor: Ashwife Morra.	-	+
+1796957828	cmd	Luciano	26	40000	dungeon.are	standing	97	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796957828	cmd	Luciano	26	40000	dungeon.are	standing	97	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796957829	cmd	Luciano	26	40000	dungeon.are	standing	97	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 26 (0/17 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1796957830	cmd	Luciano	26	40000	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You are surrounded by a white aura. // The ward will hold for an hour.  Go carefully.	-	-
+1796957832	cmd	Luciano	26	40001	dungeon.are	standing	98	0	-	east		A Healing Room //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.  This is a healing room.	-	+
+1796957833	cmd	Luciano	26	40005	dungeon.are	standing	98	0	-	east		A scorched tunnel //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1796957834	cmd	Luciano	26	40005	dungeon.are	standing	98	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** Ashwife Morra! [-69]	-	-
+1796957837	cmd	Luciano	26	40005	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell DISEMBOWELS Ashwife Morra! [-44]	-	-
