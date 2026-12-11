@@ -43685,3 +43685,14 @@
 1796952854	cmd	Luciano	24	40017	dungeon.are	standing	97	0	-	east		A weed-choked corridor //   The air is damp and heavy, and every sound echoes.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
 1796952854	cmd	Luciano	24	40017	dungeon.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
 1796952855	cmd	Luciano	24	40017	dungeon.are	standing	97	0	-	cast	'icicle' foe	Your icicle DISEMBOWELS the triton archer! [-41]	-	-
+1796952858	cmd	Luciano	24	40017	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ the triton archer! [-99]	-	-
+1796952860	laid	-	0	0	-	945	herb	34	an amaranth plant	15019	campus.are	scatter
+1796952860	laid	-	0	0	-	946	component	77	a vial of medusa eye fluid	7598	astral.are	scatter
+1796952861	cmd	Luciano	24	40017	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your icicle wounds the triton archer. [-17]	-	-
+1796952863	got	Luciano	24	40017	dungeon.are	39837	a healing draught	potion	24	122496	autoloot	corpse of the triton archer
+1796952863	coin	Luciano	24	40017	dungeon.are	+2	loot	autoloot	corpse of the triton archer	4730294570
+1796952863	coin	Luciano	24	40017	dungeon.are	+40	loot	cast	corpse of the triton archer	4730294610
+1796952863	cmd	Luciano	24	40017	dungeon.are	fighting	97	1	fight	cast	'icicle'	Your icicle DISEMBOWELS the triton archer! [-44] // The triton archer is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1796952866	cmd	Luciano	24	40017	dungeon.are	standing	97	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (9/16 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 5), 2440 experience, 0 quest points.	-	+
+1796952867	cmd	Luciano	24	40017	dungeon.are	standing	97	0	-	cast	'bless'	You feel righteous.	-	-
+1796952870	cmd	Luciano	24	40016	dungeon.are	standing	97	0	-	north		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
