@@ -362,7 +362,7 @@ static void plan_offset( int drow, int dcol, char *buf, size_t size )
 static void plan_say( DString *out, const HYRULE_PLAN *plan, const char *what,
                       int vnum, int here_row, int here_col, bool inside )
 {
-    char where[32];
+    char where[48];   /* "row N, column N": two ints of up to 11 bytes */
     int row, col;
 
     if ( vnum <= 0 || !plan_find( plan, vnum, &row, &col ) )
