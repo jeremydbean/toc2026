@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.37"
+tocMudlet.version = "1.5.38"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -3431,7 +3431,7 @@ end
 -- compounds into clean sub-areas in 1.5.28 (layout 4). In 1.5.29 (owner,
 -- Dec 9, 2026), an outdated profile automatically backs up its current map
 -- and loads the new atlas unless the player opted out with `tocgui atlas manual`.
-tocMudlet.ATLAS_LAYOUT = "11"
+tocMudlet.ATLAS_LAYOUT = "12"
 
 function tocMudlet.noteAtlasLayout()
   if tocMudlet.atlasLayoutNoted or tocMudlet.atlasPending or not getMapUserData then return end

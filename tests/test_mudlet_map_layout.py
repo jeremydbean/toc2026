@@ -388,6 +388,22 @@ class AtlasLayoutTests(unittest.TestCase):
         dresden = next(key for key, name in names.items() if "City of Dresden" in name)
         self.assertGreaterEqual(agreement(dresden), 0.80)
 
+    def test_bridge_rooms_are_drawn_in_the_area_they_lead_into(self) -> None:
+        """Layout 12 (owner, 2026-12-11): Continental Drift's connectors and
+        the Newbie Train's platforms were 50-odd one-room islands. Each chain
+        now sits in the area it leads into, beside the room it opens on."""
+        names, rooms = atlas()
+        school = next(key for key, name in names.items() if name.endswith("Mud School"))
+        self.assertEqual(rooms[17][0], school, "room 17 leads east into Mud School 3700")
+        self.assertEqual(rooms[17][1][:2], (rooms[3700][1][0] - 1, rooms[3700][1][1]))
+        self.assertEqual(rooms[17][1][2], rooms[3700][1][2])
+        mob_factory = next(key for key, name in names.items() if "Mob Factory" in name)
+        self.assertEqual(rooms[3774][0], mob_factory)
+        drift = next(key for key, name in names.items() if "Continental Drift" in name)
+        self.assertLessEqual(sum(1 for area, _at, _e in rooms.values() if area == drift), 2)
+        for vnum in (10, 11, 12, 13, 14):        # one chain, one area
+            self.assertEqual(rooms[vnum][0], rooms[10][0])
+
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are
         a mark in the room and no line (TMapPainter.cpp)."""

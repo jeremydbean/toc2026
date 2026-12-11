@@ -613,7 +613,67 @@ def _load_world_data():
         areas.append((next_id, sub_title, sub_members))
         next_id += 1
 
+    areas = _rehome_bridges(rooms, areas)
     return rooms, areas, room_flags_map, room_services_map
+
+
+# Areas made of bridge rooms, each leading from one area into another:
+# Continental Drift's connectors and the Newbie Train's platforms. On their
+# own they draw as dozens of one-room islands (owner, 2026-12-11: room 17 on
+# the Marauder's Map sits beside Mud School, in Mudlet alone in the void), so
+# each chain of them is drawn in the area it leads into.
+BRIDGE_AREAS = ("Continental Drift", "Mud School: Newbie Train Stops")
+
+
+def _rehome_bridges(rooms, areas):
+    """Move each chain of bridge rooms into the area it leads into: of the
+    areas its exits reach, the one fewest bridges lead to (the destination,
+    not a hub such as the Plains of Hope), then the one it has most exits
+    to, then the lowest area id. A room with no way out stays where it is.
+    Area ids do not change."""
+    area_of = {vnum: area_id for area_id, _title, members in areas for vnum in members}
+    bridge_areas = {area_id for area_id, title, _members in areas
+                    if any(name in title for name in BRIDGE_AREAS)}
+    bridges = {vnum for vnum, area_id in area_of.items() if area_id in bridge_areas}
+
+    def neighbours(vnum):
+        found = [e.to_room for e in rooms[vnum].exits if e.to_room in rooms]
+        found += [other for other in bridges if other != vnum
+                  and any(e.to_room == vnum for e in rooms[other].exits)]
+        return found
+
+    chains = []
+    seen = set()
+    for start in sorted(bridges):
+        if start in seen:
+            continue
+        chain = []
+        stack = [start]
+        seen.add(start)
+        while stack:
+            vnum = stack.pop()
+            chain.append(vnum)
+            for other in neighbours(vnum):
+                if other in bridges and other not in seen and area_of[other] == area_of[start]:
+                    seen.add(other)
+                    stack.append(other)
+        reach = collections.Counter(
+            area_of[other] for vnum in chain for other in neighbours(vnum)
+            if other not in bridges and other in area_of)
+        chains.append((sorted(chain), reach))
+
+    fame = collections.Counter(area_id for _chain, reach in chains for area_id in reach)
+    move = {}
+    for chain, reach in chains:
+        if not reach:
+            continue
+        home = min(reach, key=lambda a: (fame[a], -reach[a], a))
+        for vnum in chain:
+            move[vnum] = home
+    return [(area_id, title,
+             sorted([v for v in members if v not in move]
+                    + [v for v, home in move.items() if home == area_id]))
+            for area_id, title, members in areas]
 
 
 def load_world_rooms():
