@@ -44330,3 +44330,25 @@
 1796960291	area	Luciano	26	40015	dungeon.are	limbo.are	dungeon.are	2	(game loop)
 1796960291	cmd	Luciano	26	40015	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796960293	cmd	Luciano	26	40015	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796960297	cmd	Luciano	26	40015	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1796960302	cmd	Luciano	26	40015	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1796960306	cmd	Luciano	26	40015	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796960309	cmd	Luciano	26	40015	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1796960312	cmd	Luciano	26	40011	dungeon.are	standing	100	0	-	north		A furnace-hot vault //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.	-	+
+1796960313	cmd	Luciano	26	40005	dungeon.are	standing	100	0	-	north		A scorched tunnel //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1796960314	cmd	Luciano	26	40001	dungeon.are	standing	100	0	-	west		A Healing Room //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.  This is a healing room.	-	+
+1796960315	cmd	Luciano	26	40000	dungeon.are	standing	100	0	-	west		The foot of the cinder stair //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.  The stair you came down has fallen into hot rubble	-	+
+1796960316	cmd	Luciano	26	40004	dungeon.are	standing	100	0	-	north		A cavern of ash //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
+1796960318	cmd	Luciano	26	40008	dungeon.are	standing	100	0	-	north		A ledge above glowing rock //   The stink of sulphur hangs heavy here.  A broken anvil lies half sunk in // hardened slag.	-	+
+1796960319	cmd	Luciano	26	40008	dungeon.are	standing	100	0	-	kill	foe	The red dragon parries your attack. // Your pound grazes the red dragon. [-7] // Your pound grazes the red dragon. [-6]	-	+
+1796960322	cmd	Luciano	26	40008	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the red dragon! [-83]	-	-
+1796960324	cmd	Luciano	26	40008	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the red dragon! [-84]	-	-
+1796960327	cmd	Luciano	26	40008	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the red dragon! [-63]	-	-
+1796960328	level	Luciano	27	40008	dungeon.are	26	27	M	0	59457	-1	(violence)
+1796960328	got	Luciano	27	40008	dungeon.are	39837	a mana draught	potion	27	137808	autoloot	corpse of the red dragon
+1796960328	coin	Luciano	27	40008	dungeon.are	+2	loot	autoloot	corpse of the red dragon	4730296169
+1796960328	coin	Luciano	27	40008	dungeon.are	+46	loot	(violence)	corpse of the red dragon	4730296215
+1796960331	cmd	Luciano	27	40008	dungeon.are	standing	99	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 26 (7/18 cleared), 79 min left. // The stair down is in A stair going down, 6 rooms away: head south from here, then go DOWN. // This run: +0.7 levels (cap 5), 1467 experience, 0 quest points.	-	+
+1796960331	cmd	Luciano	27	40008	dungeon.are	standing	99	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796960331	cmd	Luciano	27	40013	dungeon.are	standing	99	0	-	east		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1796960332	cmd	Luciano	27	40013	dungeon.are	standing	99	0	-	kill	foe	Your pound injures a fire newt leader. [-14] // Your pound mauls a fire newt leader. [-23] // Your pound scratches a fire newt leader. [-3]	-	-
