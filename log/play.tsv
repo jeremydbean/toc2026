@@ -43409,3 +43409,16 @@
 1796951255	cmd	Luciano	23	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1796951257	cmd	Luciano	23	40001	dungeon.are	standing	100	0	-	west		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.	-	+
 1796951258	cmd	Luciano	23	40001	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike grazes the triton soldier. [-7]	-	-
+1796951261	cmd	Luciano	23	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** the triton soldier! [-58]	-	-
+1796951264	cmd	Luciano	23	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds the triton soldier. [-17]	-	-
+1796951265	laid	-	0	0	-	864	herb	44	a sprig of aconite	20101	prison.are	scatter
+1796951265	laid	-	0	0	-	865	herb	52	an asparagus shoot	20150	prison.are	scatter
+1796951266	cmd	Luciano	23	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike mauls the triton soldier. [-23]	-	-
+1796951269	cmd	Luciano	23	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike mauls the triton soldier. [-24]	-	-
+1796951270	coin	Luciano	23	40001	dungeon.are	+2	loot	autoloot	corpse of the triton soldier	2794216
+1796951270	coin	Luciano	23	40001	dungeon.are	+38	loot	(violence)	corpse of the triton soldier	2794254
+1796951272	cmd	Luciano	23	40001	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 200 experience, 0 quest points.	-	+
+1796951272	cmd	Luciano	23	40002	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A broken statue lies on its side, half sunk in silt.	-	+
+1796951273	cmd	Luciano	23	40002	dungeon.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1796951274	cmd	Luciano	23	40003	dungeon.are	standing	100	0	-	east		A narrow water tunnel //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796951275	cmd	Luciano	23	40003	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike wounds the triton captain. [-20]	-	-
