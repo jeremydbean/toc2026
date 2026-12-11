@@ -36,7 +36,9 @@ def body(src, signature):
 class RemortGearTests(unittest.TestCase):
     def test_the_level_castrate_clause_is_gone(self):
         save = read("src", "save.c")
-        fw = body(save, "void fwrite_obj(")
+        # fwrite_obj walks the siblings; fwrite_obj_one writes each
+        # (Dec 10, 2026).
+        fw = body(save, "void fwrite_obj(") + body(save, "static void fwrite_obj_one(")
         self.assertNotIn("obj->level - 2", fw,
                          "the level-castrate clause is still saving-gating gear")
         # Keys and blank maps are still (correctly) not saved.

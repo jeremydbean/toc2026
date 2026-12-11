@@ -20,6 +20,11 @@ ISOLATED_RESTRICTION_FLAGS = {
     "implementor-only": flag_bit("O"),
     "gods-only": flag_bit("P"),
 }
+# Rooms the game itself puts players in, with no exit by design: a group
+# made only of these is isolated on purpose, like a jail.
+SCRIPTED_ENTRY_ROOMS = {
+    71: "trial",   # ROOM_VNUM_HP_TRIAL, src/hp_trial.c: staff send a player in
+}
 
 
 def _issue(
@@ -189,6 +194,8 @@ def _component_restrictions(parser: AreaParser, component: Iterable[int]) -> Opt
         room_restrictions = {
             name for name, mask in ISOLATED_RESTRICTION_FLAGS.items() if room_flags & mask
         }
+        if vnum in SCRIPTED_ENTRY_ROOMS:
+            room_restrictions.add(SCRIPTED_ENTRY_ROOMS[vnum])
         if not room_restrictions:
             return None
         restrictions.update(room_restrictions)

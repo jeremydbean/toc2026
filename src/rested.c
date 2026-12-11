@@ -312,7 +312,7 @@ void do_setrested( CHAR_DATA *ch, char *argument )
             if ( victim != ch )
             {
                 snprintf( buf, sizeof(buf),
-                    "{0BAn immortal wave of calm washes over you — you feel well rested!{00\n\r"
+                    "{0BAn immortal wave of calm washes over you -- you feel well rested!{00\n\r"
                     "Your kills earn double experience until %ld more is spent (%ld%% of a level).\n\r",
                     new_xp, pct );
                 send_to_char( buf, victim );

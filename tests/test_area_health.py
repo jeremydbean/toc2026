@@ -290,6 +290,14 @@ S
                 for issue in result["issues"]
             )
         )
+        # The Trial of Enchantments chamber has no exits by design.
+        self.assertTrue(
+            any(
+                issue["code"] == "restricted-isolated-rooms"
+                and "trial" in issue.get("detail", {}).get("restrictions", [])
+                for issue in result["issues"]
+            )
+        )
         self.assertEqual(parser.mob_specials.get(13211), "spec_pet_shop_owner")
 
         issues = result["issues"]
