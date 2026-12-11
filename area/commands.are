@@ -124,7 +124,11 @@ the immortals.
   on your current floor, flagging nearby players, trainers, healers,
   questmasters, shopkeepers, active quest targets, bosses, and rare NPCs,
   along with a Footsteps & Sightings readout underneath (screen-reader
-  friendly when SCREENREADER is on).
+  friendly when SCREENREADER is on).  A red ! is a boss -- in Hyrule only
+  Ganon, in a random dungeon only its final boss.  An orange ! is a mini
+  boss: Hyrule's dungeon guardians, and a random dungeon's floor guardians,
+  named uniques, champions and rare elites.  Ordinary dungeon foes are
+  never marked as bosses.
 
   By default it shows a 9x9 area around you and obeys normal visibility.
   If you HOLD it in hand and speak a certain famous mischievous vow aloud,

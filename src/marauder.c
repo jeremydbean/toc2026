@@ -22,6 +22,8 @@
 #include "merc.h"
 #include "dstring.h"
 #include "dungeon.h"
+#include "dungeon_events.h"
+#include "dungeon_unique.h"
 #include "marauder.h"
 
 #define MARAUDER_RADIUS_BASE    4
@@ -39,6 +41,7 @@ typedef enum marauder_kind
     MKIND_QUEST_TARGET,
     MKIND_SPECIAL_NPC,
     MKIND_BOSS,
+    MKIND_MINIBOSS,
     MKIND_QUESTMASTER,
     MKIND_HEALER,
     MKIND_TRAINER,
@@ -249,22 +252,22 @@ static bool marauder_can_spot( CHAR_DATA *viewer, CHAR_DATA *victim, bool awake,
     return false;
 }
 
-static bool marauder_is_hyrule_boss_room( int vnum )
+/* Mini bosses: Hyrule's dungeon guardians (Ganon is the one boss there),
+   a random dungeon's floor guardians, named uniques, champions and rare
+   elites. Ordinary dungeon foes are never bosses, whatever their health. */
+static bool marauder_dungeon_miniboss( const CHAR_DATA *rch )
 {
-    int level;
+    int kind;
 
-    for ( level = 1; level <= 9; level++ )
-    {
-        const HYRULE_DUNGEON_GATE *gate = hyrule_dungeon_gate( level );
-
-        if ( gate != NULL && gate->boss_room == vnum )
-            return true;
-    }
-    return false;
+    if ( !dungeon_creature( rch ) )
+        return false;
+    if ( dungeon_guardian_mob( rch ) || dungeon_unique_mob( rch ) )
+        return true;
+    kind = DEV_KIND( rch->dungeon_event );
+    return rch->dungeon_event != 0 && ( kind == DEV_CHAMPION || kind == DEV_ELITE );
 }
 
 static MARAUDER_KIND marauder_classify( CHAR_DATA *viewer, CHAR_DATA *rch,
-                                        const ROOM_INDEX_DATA *room,
                                         char *tag_out, size_t tag_size )
 {
     int vnum;
@@ -341,18 +344,28 @@ static MARAUDER_KIND marauder_classify( CHAR_DATA *viewer, CHAR_DATA *rch,
         return MKIND_SHOP;
     }
 
-    if ( room != NULL && marauder_is_hyrule_boss_room( room->vnum )
-    &&   rch->level >= 5 )
-    {
-        toc_strlcpy( tag_out, "Guardian", tag_size );
-        return MKIND_BOSS;
-    }
-    if ( room != NULL && dungeon_room( room ) && rch->max_hit >= 1000 )
+    if ( vnum == HYRULE_GANON_VNUM )
     {
         toc_strlcpy( tag_out, "Boss", tag_size );
         return MKIND_BOSS;
     }
-    if ( rch->max_hit >= 4000 && !IS_SET( rch->act, ACT_NOKILL ) )
+    if ( is_hyrule_guardian( rch ) )
+    {
+        toc_strlcpy( tag_out, "Mini Boss", tag_size );
+        return MKIND_MINIBOSS;
+    }
+    if ( dungeon_boss_mob( rch ) )
+    {
+        toc_strlcpy( tag_out, "Boss", tag_size );
+        return MKIND_BOSS;
+    }
+    if ( marauder_dungeon_miniboss( rch ) )
+    {
+        toc_strlcpy( tag_out, "Mini Boss", tag_size );
+        return MKIND_MINIBOSS;
+    }
+    if ( rch->max_hit >= 4000 && !IS_SET( rch->act, ACT_NOKILL )
+    &&   !hyrule_native( rch ) && !dungeon_creature( rch ) )
     {
         toc_strlcpy( tag_out, "Boss", tag_size );
         return MKIND_BOSS;
@@ -517,6 +530,7 @@ static char marauder_kind_glyph( MARAUDER_KIND kind )
     case MKIND_QUEST_TARGET: return '!';
     case MKIND_SPECIAL_NPC:  return '*';
     case MKIND_BOSS:         return '!';
+    case MKIND_MINIBOSS:     return '!';
     case MKIND_QUESTMASTER:  return '?';
     case MKIND_HEALER:       return '+';
     case MKIND_TRAINER:      return 'T';
@@ -526,14 +540,21 @@ static char marauder_kind_glyph( MARAUDER_KIND kind )
     }
 }
 
-static const char *marauder_kind_colour( MARAUDER_KIND kind )
+static const char *marauder_kind_colour( CHAR_DATA *ch, MARAUDER_KIND kind )
 {
+    const char *orange;
+
     switch ( kind )
     {
     case MKIND_PLAYER:       return "{04"; /* bright cyan */
     case MKIND_QUEST_TARGET: return "{12"; /* bright red */
     case MKIND_SPECIAL_NPC:  return "{0D"; /* yellow */
     case MKIND_BOSS:         return "{12"; /* bright red */
+    case MKIND_MINIBOSS:
+        /* Orange, as a legendary piece (no colour category holds it);
+           brown on a client without 256 colours; plain red otherwise. */
+        orange = dungeon_quality_colour( ch, DQUALITY_LEGENDARY );
+        return *orange != '\0' ? orange : "{0A";
     case MKIND_QUESTMASTER:  return "{04"; /* bright cyan */
     case MKIND_HEALER:       return "{11"; /* bright green */
     case MKIND_TRAINER:      return "{05"; /* cyan */
@@ -708,7 +729,7 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
 
             if ( !marauder_can_spot( ch, rch, awake, &hid, &stl, &snk ) )
                 continue;
-            kind = marauder_classify( ch, rch, rm, tag, sizeof(tag) );
+            kind = marauder_classify( ch, rch, tag, sizeof(tag) );
             if ( kind == MKIND_NONE )
                 continue;
 
@@ -778,7 +799,7 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
                     if ( tk != MKIND_NONE )
                     {
                         dstring_printf( out, "%s[%c]{00",
-                                        marauder_kind_colour( tk ),
+                                        marauder_kind_colour( ch, tk ),
                                         marauder_kind_glyph( tk ) );
                     }
                     else if ( marauder_room_has_stairs( ch, rm, &has_up, &has_down ) )
@@ -827,9 +848,10 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
             }
         }
 
-        dstring_append_cstr( out,
-            "\n\r  {09@{00 You  {04P{00 Player  {12!{00 Boss/Quest/Hostile  {0D*{00 Rare NPC\n\r"
-            "  {04?{00 Questmaster  {11+{00 Healer  {05T{00 Trainer  {0D${00 Shop  {10^/v{00 Stairs\n\r" );
+        dstring_printf( out,
+            "\n\r  {09@{00 You  {04P{00 Player  {12!{00 Boss/Quest  %s!{00 Mini Boss  {0A!{00 Hostile\n\r"
+            "  {0D*{00 Rare NPC  {04?{00 Questmaster  {11+{00 Healer  {05T{00 Trainer  {0D${00 Shop  {10^/v{00 Stairs\n\r",
+            marauder_kind_colour( ch, MKIND_MINIBOSS ) );
     }
 
     if ( sighting_count == 0 )
@@ -862,7 +884,7 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
             else
             {
                 dstring_printf( out, "  %s%c{00  %-24s {0B[%s%s]{00  %-7s {0B(%s){00\n\r",
-                                marauder_kind_colour( sightings[i].kind ),
+                                marauder_kind_colour( ch, sightings[i].kind ),
                                 marauder_kind_glyph( sightings[i].kind ),
                                 sightings[i].who,
                                 sightings[i].tag, stealth,

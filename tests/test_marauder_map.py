@@ -179,5 +179,63 @@ class MarauderLiveTests(unittest.TestCase):
                 stealther.send("quit")
 
 
+GANON = 30225
+GOHMA = 30223           # a Hyrule dungeon guardian (spec_hyrule_guardian)
+BLUE_LEEVER = 31076     # an ordinary Hyrule enemy with over 4,000 hit points
+SPARRING_FLOOR = 32700  # fixture room
+
+
+class MarauderBossKindSourceTests(unittest.TestCase):
+    """Dec 11, 2026 (owner): in the Zelda dungeons only the final boss is a
+    boss; guardians and the random dungeons' special foes are mini bosses,
+    drawn as an orange '!'."""
+
+    def test_classification_by_role_not_health(self) -> None:
+        src = (ROOT / "src" / "marauder.c").read_text(encoding="latin-1")
+        self.assertIn("MKIND_MINIBOSS", src)
+        self.assertIn("vnum == HYRULE_GANON_VNUM", src)
+        self.assertIn("is_hyrule_guardian( rch )", src)
+        self.assertIn("dungeon_boss_mob( rch )", src)
+        self.assertIn("DEV_CHAMPION", src)
+        self.assertIn("DEV_ELITE", src)
+        self.assertIn("!hyrule_native( rch ) && !dungeon_creature( rch )", src)
+        self.assertNotIn("dungeon_room( room ) && rch->max_hit >= 1000", src)
+        self.assertIn("dungeon_quality_colour( ch, DQUALITY_LEGENDARY )", src)
+        self.assertIn("Mini Boss", src)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class MarauderBossKindLiveTests(unittest.TestCase):
+    def test_hyrule_ganon_is_the_boss_guardians_mini_enemies_neither(self) -> None:
+        with LiveMud(fixtures=True, clock="freeze") as mud:
+            for name in ("Zbossimm", "Zbossscout"):
+                with mud.connect(timeout=120) as c:
+                    create_character(c, name, PASSWORD)
+                    c.send("quit")
+                    self.assertTrue(c.wait_closed())
+            patch_player_file(mud, "Zbossimm", Levl=70, Room=SPARRING_FLOOR)
+            patch_player_file(mud, "Zbossscout", Levl=59, Room=SPARRING_FLOOR)
+            with mud.connect(timeout=120) as imm, mud.connect(timeout=120) as scout:
+                login(imm, "Zbossimm", PASSWORD)
+                login(scout, "Zbossscout", PASSWORD)
+                imm.must("wizinvis 70", "invisib", "vanish", "fade")
+                for vnum in (GANON, GOHMA, BLUE_LEEVER):
+                    imm.sync("load mob %d" % vnum)
+                imm.sync("load obj %d" % MARAUDER_VNUM)
+                imm.sync("give marauder Zbossscout")
+                out = scout.sync("look marauder")
+                lines = {}
+                for line in out.splitlines():
+                    for word in ("Ganon", "Gohma", "leever"):
+                        if word.lower() in line.lower() and "[" in line:
+                            lines[word] = line
+                self.assertIn("Ganon", lines, out)
+                self.assertRegex(lines["Ganon"], r"\[Boss", out)
+                self.assertIn("Gohma", lines, out)
+                self.assertRegex(lines["Gohma"], r"\[Mini Boss", out)
+                self.assertNotIn("Boss", lines.get("leever", ""), out)
+                self.assertIn("Mini Boss", out)  # the legend
+
+
 if __name__ == "__main__":
     unittest.main()

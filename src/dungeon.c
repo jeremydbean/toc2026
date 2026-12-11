@@ -351,6 +351,13 @@ bool dungeon_guardian_mob( const CHAR_DATA *ch )
         && DTAG_ROLE( ch->dungeon_tag ) == DROLE_MINI && !dungeon_unique_mob( ch );
 }
 
+/* A run's last-floor boss (the Marauder's Map marks it a boss). */
+bool dungeon_boss_mob( const CHAR_DATA *ch )
+{
+    return ch != NULL && IS_NPC(ch) && ch->dungeon_tag != 0
+        && DTAG_ROLE( ch->dungeon_tag ) == DROLE_BOSS;
+}
+
 static DUNGEON_RUN *dungeon_run_by_id( int id )
 {
     int i;

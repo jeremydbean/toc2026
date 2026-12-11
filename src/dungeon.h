@@ -69,6 +69,7 @@ bool  dungeon_room           ( const ROOM_INDEX_DATA *room );
 void  dungeon_ward_notice    ( CHAR_DATA *ch );      /* move_char: the entry's warding shrine */
 bool  dungeon_waits_turn     ( const CHAR_DATA *ch, const CHAR_DATA *victim );   /* multi_hit */
 bool  dungeon_guardian_mob   ( const CHAR_DATA *ch );     /* shown (Guardian) */
+bool  dungeon_boss_mob       ( const CHAR_DATA *ch );     /* the run's final boss */
 void  dungeon_arrival_mark   ( CHAR_DATA *ch, const ROOM_INDEX_DATA *room );
 void  dungeon_arrival_tick   ( CHAR_DATA *ch );
 bool  dungeon_arrival_grace  ( const CHAR_DATA *mob, const CHAR_DATA *victim );
