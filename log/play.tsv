@@ -43422,3 +43422,38 @@
 1796951273	cmd	Luciano	23	40002	dungeon.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
 1796951274	cmd	Luciano	23	40003	dungeon.are	standing	100	0	-	east		A narrow water tunnel //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
 1796951275	cmd	Luciano	23	40003	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike wounds the triton captain. [-20]	-	-
+1796951278	cmd	Luciano	23	40003	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike mauls the triton captain. [-22]	-	-
+1796951280	cmd	Luciano	23	40003	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** the triton captain! [-59]	-	-
+1796951283	cmd	Luciano	23	40003	dungeon.are	fighting	99	0	fight	who		[23 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796951283	cmd	Luciano	23	40003	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike grazes the triton captain. [-5]	-	-
+1796951286	cmd	Luciano	23	40003	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike scratches the triton captain. [-1]	-	-
+1796951289	cmd	Luciano	23	40003	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike maims the triton captain! [-33]	-	-
+1796951292	got	Luciano	23	40003	dungeon.are	39834	a Sound amulet	armor	23	234784	autoloot	corpse of the triton captain
+1796951292	coin	Luciano	23	40003	dungeon.are	+2	loot	autoloot	corpse of the triton captain	2794256
+1796951292	coin	Luciano	23	40003	dungeon.are	+42	loot	cast	corpse of the triton captain	2794298
+1796951292	cmd	Luciano	23	40003	dungeon.are	fighting	99	1	fight	cast	'flamestrike'	Your flamestrike hits the triton captain. [-10] // The triton captain is DEAD!! // You receive 268 experience points (134 of them rested).	-	+
+1796951295	cmd	Luciano	23	40003	dungeon.are	standing	99	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (2/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 468 experience, 0 quest points.	-	+
+1796951295	cmd	Luciano	23	40002	dungeon.are	standing	99	0	-	west		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A broken statue lies on its side, half sunk in silt.	-	+
+1796951295	cmd	Luciano	23	40004	dungeon.are	standing	99	0	-	west		A tidal cistern //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1796951296	cmd	Luciano	23	40005	dungeon.are	standing	99	0	-	north		A Healing Room //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.  This is a healing room.	-	+
+1796951298	cmd	Luciano	23	40006	dungeon.are	standing	99	0	-	west		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.	-	+
+1796951299	cmd	Luciano	23	40006	dungeon.are	standing	99	0	-	cast	'flamestrike' foe	Your flamestrike decimates the winged serpent! [-28]	-	-
+1796951302	cmd	Luciano	23	40006	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike hits the winged serpent. [-11]	-	-
+1796951304	cmd	Luciano	23	40006	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike grazes the winged serpent. [-6]	-	-
+1796951307	cmd	Luciano	23	40006	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the winged serpent! [-67]	-	-
+1796951310	got	Luciano	23	40006	dungeon.are	39823	a Fine robe	armor	23	234784	autoloot	corpse of the winged serpent
+1796951310	got	Luciano	23	40006	dungeon.are	39837	a draught of second wind	potion	23	117392	autoloot	corpse of the winged serpent
+1796951310	coin	Luciano	23	40006	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	2794300
+1796951310	coin	Luciano	23	40006	dungeon.are	+40	loot	(violence)	corpse of the winged serpent	2794340
+1796951310	cmd	Luciano	23	40006	dungeon.are	standing	99	0	-	cast	'flamestrike'	Cast the spell on whom?	-	-
+1796951310	cmd	Luciano	23	40006	dungeon.are	standing	99	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (3/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 684 experience, 0 quest points.	-	+
+1796951311	cmd	Luciano	23	40007	dungeon.are	standing	99	0	-	north		A barnacled stair landing //   The air is damp and heavy, and every sound echoes.  Strands of black weed // hang from the ceiling, dripping.	-	+
+1796951313	cmd	Luciano	23	40007	dungeon.are	standing	99	0	-	cast	'flamestrike' foe	Your flamestrike wounds the triton sorcerer. [-19]	-	-
+1796951315	cmd	Luciano	23	40007	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** the triton sorcerer! [-59]	-	-
+1796951318	cmd	Luciano	23	40007	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike wounds the triton sorcerer. [-17]	-	-
+1796951321	cmd	Luciano	23	40007	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the triton sorcerer! [-61]	-	-
+1796951321	laid	-	0	0	-	873	component	55	a unicorn horn	6516	dwarves.are	scatter
+1796951324	cmd	Luciano	23	40007	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike injures the triton sorcerer. [-13]	-	-
+1796951326	coin	Luciano	23	40007	dungeon.are	+2	loot	autoloot	corpse of the triton sorcerer	2794342
+1796951326	coin	Luciano	23	40007	dungeon.are	+44	loot	cast	corpse of the triton sorcerer	2794386
+1796951326	cmd	Luciano	23	40007	dungeon.are	fighting	97	2	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** the triton sorcerer! [-58] // The triton sorcerer is DEAD!! // You receive 322 experience points (161 of them rested).	-	+
