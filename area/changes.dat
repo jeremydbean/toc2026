@@ -9,6 +9,13 @@
 LOOK MAP and READ MAP show the Marauder's Map when you hold it, even if
 you also carry a Hyrule dungeon map, which before was drawn instead.
 
+@ 20261211hyrulemaps 2026-12-11
+Hyrule's dungeon maps are drawn like the Marauder's Map now: a framed
+title, rooms in brackets, colours and a legend.  The guardian's chamber
+and the Triforce chest are marked only if you also carry that dungeon's
+compass.  Saying "Mischief managed" now always gets an answer from the
+Marauder's Map, even when it is not in your hand.
+
 @ 20261210setrested 2026-12-10 staff
 Added SETRESTED <player> [hours|<N>h|<N>m|<N>%|full|clear] so immortals can
 inspect or set a mortal's rested experience pool directly (up to the 30-hour

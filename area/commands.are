@@ -130,7 +130,8 @@ the immortals.
   If you HOLD it in hand and speak a certain famous mischievous vow aloud,
   the parchment awakens for the rest of your login session -- widening to
   11x11 and revealing hidden or stealthed mortals (never unseen immortals)
-  -- until 'Mischief managed' folds it back.
+  -- until 'Mischief managed' folds it back.  Held in hand, it is the map
+  LOOK MAP and READ MAP show, before any other map you carry.
 
 See also: MAP, LOOK, SCAN, WHERE
 ~
@@ -3594,7 +3595,8 @@ Syntax: look                        the room
 
 LOOK alone describes the room; looking at a character shows their
 description and what they wear.  READ is LOOK, except for things that
-can be read: a dungeon map shows its floor plan, and a dungeon compass,
+can be read: a dungeon map shows its floor plan (the guardian and the
+Triforce chest only with that dungeon's compass), and a dungeon compass,
 inside its own dungeon, points toward the Triforce chest and says how many
 rooms away it and the guardian's chamber are.  With several, name one:
 READ EAGLE COMPASS.

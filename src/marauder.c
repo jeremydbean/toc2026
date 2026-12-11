@@ -172,6 +172,15 @@ void marauder_map_say( CHAR_DATA *ch, const char *argument )
                 "{0BThe hidden ink fades back into the Marauder's Map, returning it to its quiet 9x9 view.{00\n\r",
                 ch );
         }
+        /* Owner, Dec 11, 2026: the words should always get an answer. */
+        else if ( marauder_map_is( held ) )
+            send_to_char(
+                "{0BThe Marauder's Map lies quiet in your hand -- there is no mischief to manage.{00\n\r",
+                ch );
+        else if ( marauder_carrying_map( ch ) )
+            send_to_char(
+                "{0DThe Marauder's Map in your pack stirs faintly -- hold it in your hand first.{00\n\r",
+                ch );
     }
 }
 

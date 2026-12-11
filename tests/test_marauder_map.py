@@ -108,6 +108,10 @@ class MarauderLiveTests(unittest.TestCase):
                 self.assertNotIn("Zhider", still_small)
                 self.assertNotIn("Zstealth", still_small)
 
+                # 2b) MISCHIEF MANAGED answers too, held or not (Dec 11, 2026).
+                self.assertIn("hold it in your hand first",
+                              scout.command("say Mischief managed", settle=1.0))
+
                 # 3) Holding the map and saying the exact HP phrase awakens it to 11x11
                 # and reveals hidden Zhider & stealthed Zstealth (still hiding wizinvis Zimm!).
                 scout.command("hold marauder", settle=1.0)
@@ -148,6 +152,8 @@ class MarauderLiveTests(unittest.TestCase):
                 # 5) "Mischief managed" while holding folds it back to 9x9 and hides stealth again.
                 fold_msg = scout.command("say Mischief managed", settle=1.0)
                 self.assertIn("9x9", fold_msg)
+                self.assertIn("no mischief to manage",
+                              scout.command("say Mischief managed", settle=1.0))
                 folded_map = scout.command("look marauder", settle=1.0)
                 self.assertIn("9x9", folded_map)
                 self.assertNotIn("Zhider", folded_map)

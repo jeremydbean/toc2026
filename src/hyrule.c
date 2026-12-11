@@ -21,6 +21,7 @@
 #include "interp.h"
 #include "dungeon_loot.h"
 #include "dungeon_map.h"
+#include "dstring.h"
 #include "magic.h"
 
 extern const char *dir_name[];
@@ -269,7 +270,8 @@ static char plan_link( const HYRULE_DUNGEON_GATE *gate, int from_vnum,
 }
 
 static char plan_symbol( const HYRULE_DUNGEON_GATE *gate,
-                         const HYRULE_PLAN *plan, int vnum, int here_vnum )
+                         const HYRULE_PLAN *plan, int vnum, int here_vnum,
+                         bool compass )
 {
     int i;
 
@@ -277,9 +279,11 @@ static char plan_symbol( const HYRULE_DUNGEON_GATE *gate,
         return ' ';
     if ( vnum == here_vnum )
         return '@';
-    if ( vnum == gate->boss_room )
+    /* The guardian and the Triforce are the compass's to find (owner,
+       Dec 11, 2026): the map alone shows them as plain rooms. */
+    if ( compass && vnum == gate->boss_room )
         return 'B';
-    if ( vnum == gate->goal_room )
+    if ( compass && vnum == gate->goal_room )
         return 'T';
     if ( vnum == gate->entrance )
         return 'E';
@@ -290,15 +294,22 @@ static char plan_symbol( const HYRULE_DUNGEON_GATE *gate,
     for ( i = 0; i < plan->cellars; i++ )
         if ( vnum == plan->cellar_above[i] )
             return 'S';
-    return 'o';
+    return '.';
 }
 
-static void trim_right( char *line )
+static const char *plan_colour( char symbol )
 {
-    size_t length = strlen( line );
-
-    while ( length > 0 && line[length - 1] == ' ' )
-        line[--length] = '\0';
+    switch ( symbol )
+    {
+    case '@': return "{09";     /* you, as on the Marauder's Map */
+    case 'E': return "{11";     /* bright green */
+    case 'M':
+    case 'C': return "{04";     /* bright cyan */
+    case 'S': return "{10";     /* brown, a stair */
+    case 'B': return "{12";     /* bright red */
+    case 'T': return "{0D";     /* yellow */
+    default:  return "{0B";     /* grey */
+    }
 }
 
 static const char *object_name( int vnum )
@@ -309,21 +320,81 @@ static const char *object_name( int vnum )
          ? index->short_descr : "something";
 }
 
+/* Whether CH carries (worn, in hand, in the pack or one bag down) the
+   compass of dungeon LEVEL. */
+static bool carries_compass( CHAR_DATA *ch, int level )
+{
+    OBJ_DATA *obj;
+    OBJ_DATA *in;
+
+    for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
+    {
+        if ( hyrule_is_dungeon_tool( obj ) && obj->value[0] == HYRULE_DUNGEON_COMPASS
+        &&   obj->value[4] == level )
+            return true;
+        for ( in = obj->contains; in != NULL; in = in->next_content )
+            if ( hyrule_is_dungeon_tool( in ) && in->value[0] == HYRULE_DUNGEON_COMPASS
+            &&   in->value[4] == level )
+                return true;
+    }
+    return false;
+}
+
+/* "2N 1E" from the room you stand in (rows grow south, columns east). */
+static void plan_offset( int drow, int dcol, char *buf, size_t size )
+{
+    char ns[16] = "";
+    char ew[16] = "";
+
+    if ( drow == 0 && dcol == 0 )
+    {
+        toc_strlcpy( buf, "here", size );
+        return;
+    }
+    if ( drow != 0 )
+        snprintf( ns, sizeof(ns), "%d%c", drow < 0 ? -drow : drow, drow < 0 ? 'N' : 'S' );
+    if ( dcol != 0 )
+        snprintf( ew, sizeof(ew), "%d%c", dcol < 0 ? -dcol : dcol, dcol < 0 ? 'W' : 'E' );
+    snprintf( buf, size, "%s%s%s", ns, ns[0] && ew[0] ? " " : "", ew );
+}
+
+/* One line for a screen reader: where a marked room lies. */
+static void plan_say( DString *out, const HYRULE_PLAN *plan, const char *what,
+                      int vnum, int here_row, int here_col, bool inside )
+{
+    char where[32];
+    int row, col;
+
+    if ( vnum <= 0 || !plan_find( plan, vnum, &row, &col ) )
+        return;
+    if ( inside )
+        plan_offset( row - here_row, col - here_col, where, sizeof(where) );
+    else
+        snprintf( where, sizeof(where), "row %d, column %d", row + 1, col + 1 );
+    dstring_printf( out, "  %s: %s.\n\r", what, where );
+}
+
+/*
+ * LOOK, READ or EXAMINE a dungeon map (owner, Dec 11, 2026: "as good as
+ * the Marauder's map"): the same frame, [x] rooms, colours and legend.
+ * The guardian's chamber, the Triforce chest and the guardian's gate are
+ * marked only for one who carries this dungeon's compass too.
+ */
 void hyrule_show_map( CHAR_DATA *ch, OBJ_DATA *obj )
 {
     const HYRULE_DUNGEON_GATE *gate;
     HYRULE_PLAN plan;
-    char out[MAX_STRING_LENGTH];
-    char line[MAX_INPUT_LENGTH];
-    char buf[MAX_STRING_LENGTH];
+    DString out;
     int here_vnum = 0;
+    int here_row = 0, here_col = 0;
     bool below = false;
     bool inside;
-    int first_row = HYRULE_PLAN_SIDE;
-    int last_row = -1;
-    int row;
-    int col;
-    int i;
+    bool compass;
+    bool reader;
+    int first_row = HYRULE_PLAN_SIDE, last_row = -1;
+    int first_col = HYRULE_PLAN_SIDE, last_col = -1;
+    int rooms = 0;
+    int row, col, i;
 
     gate = hyrule_dungeon_gate( obj->value[4] );
     if ( gate == NULL || !read_plan( obj, &plan ) )
@@ -331,6 +402,8 @@ void hyrule_show_map( CHAR_DATA *ch, OBJ_DATA *obj )
         send_to_char( "The parchment is smudged past reading.\n\r", ch );
         return;
     }
+    compass = carries_compass( ch, gate->level );
+    reader = !IS_NPC( ch ) && ch->pcdata != NULL && ch->pcdata->screenreader;
 
     inside = ch->in_room != NULL
           && ch->in_room->vnum >= gate->first_room
@@ -345,82 +418,126 @@ void hyrule_show_map( CHAR_DATA *ch, OBJ_DATA *obj )
                     here_vnum = plan.cellar_above[i];
                     below = true;
                 }
+        if ( !plan_find( &plan, here_vnum, &here_row, &here_col ) )
+            inside = false, here_vnum = 0;
     }
 
     for ( row = 0; row < HYRULE_PLAN_SIDE; row++ )
         for ( col = 0; col < HYRULE_PLAN_SIDE; col++ )
             if ( plan.cell[row][col] > 0 )
             {
+                rooms++;
                 first_row = UMIN( first_row, row );
                 last_row = UMAX( last_row, row );
+                first_col = UMIN( first_col, col );
+                last_col = UMAX( last_col, col );
             }
 
-    snprintf( out, sizeof(out), "Level %d: %s -- the dungeon map%s\n\r\n\r",
-              gate->level, hyrule_dungeon_titles[gate->level],
-              "              N" );
-    for ( row = first_row; row <= last_row; row++ )
+    dstring_init_limit( &out, DSTRING_OUTPUT_MAX );
+    if ( reader )
     {
-        int length = 0;
-
-        /* The rooms and what joins them east and west. */
-        length = snprintf( line, sizeof(line), "    " );
-        for ( col = 0; col < HYRULE_PLAN_SIDE && length < (int) sizeof(line) - 4; col++ )
+        dstring_printf( &out, "Level %d: %s -- the dungeon map, %d rooms.\n\r",
+                        gate->level, hyrule_dungeon_titles[gate->level], rooms );
+        if ( inside )
+            dstring_printf( &out, "You are in %s%s.\n\r",
+                            ch->in_room->name, below ? ", the cellar beneath a stair room" : "" );
+        plan_say( &out, &plan, "Entrance", gate->entrance, here_row, here_col, inside );
+        plan_say( &out, &plan, "Map room", plan.map_room, here_row, here_col, inside );
+        plan_say( &out, &plan, "Compass room", plan.compass_room, here_row, here_col, inside );
+        for ( i = 0; i < plan.cellars; i++ )
+            plan_say( &out, &plan, "Stair to a cellar", plan.cellar_above[i],
+                      here_row, here_col, inside );
+        if ( compass )
         {
-            int vnum = plan.cell[row][col];
-
-            line[length++] = plan_symbol( gate, &plan, vnum, here_vnum );
-            if ( col + 1 < HYRULE_PLAN_SIDE )
-                line[length++] = plan_link( gate, vnum, plan.cell[row][col + 1],
-                                            DIR_EAST, '-' );
-            line[length] = '\0';
+            plan_say( &out, &plan, "Guardian's chamber", gate->boss_room,
+                      here_row, here_col, inside );
+            plan_say( &out, &plan, "Triforce chest", gate->goal_room,
+                      here_row, here_col, inside );
         }
-        trim_right( line );
-        toc_strlcat( out, line, sizeof(out) );
-        toc_strlcat( out, "\n\r", sizeof(out) );
+    }
+    else
+    {
+        dstring_printf( &out,
+            "{09.-[ The Dungeon Map ]--------------------------------------------.{00\n\r"
+            "{09|{00  {0DLevel %d: %s -- the dungeon map{00  {0B(%d rooms){00\n\r"
+            "{09'----------------------------------------------------------------'{00\n\r",
+            gate->level, hyrule_dungeon_titles[gate->level], rooms );
 
-        if ( row == last_row )
-            break;
-
-        /* What joins them to the row below (south). */
-        length = snprintf( line, sizeof(line), "    " );
-        for ( col = 0; col < HYRULE_PLAN_SIDE && length < (int) sizeof(line) - 4; col++ )
+        for ( row = first_row; row <= last_row; row++ )
         {
-            line[length++] = plan_link( gate, plan.cell[row][col],
-                                        plan.cell[row + 1][col], DIR_SOUTH, '|' );
-            if ( col + 1 < HYRULE_PLAN_SIDE )
-                line[length++] = ' ';
-            line[length] = '\0';
+            dstring_append_cstr( &out, "  " );
+            for ( col = first_col; col <= last_col; col++ )
+            {
+                int vnum = plan.cell[row][col];
+                char symbol = plan_symbol( gate, &plan, vnum, here_vnum, compass );
+
+                if ( vnum <= 0 )
+                    dstring_append_cstr( &out, "   " );
+                else
+                    dstring_printf( &out, "%s[%c]{00", plan_colour( symbol ), symbol );
+                if ( col < last_col )
+                {
+                    char link = plan_link( gate, vnum, plan.cell[row][col + 1], DIR_EAST, '-' );
+
+                    if ( link == '!' && !compass )
+                        link = '+';
+                    dstring_printf( &out, "%s%c{00",
+                                    link == '!' ? "{12" : link == '+' ? "{0D" : "{0B", link );
+                }
+            }
+            dstring_append_cstr( &out, "\n\r" );
+
+            if ( row == last_row )
+                break;
+            dstring_append_cstr( &out, "  " );
+            for ( col = first_col; col <= last_col; col++ )
+            {
+                char link = plan_link( gate, plan.cell[row][col], plan.cell[row + 1][col],
+                                       DIR_SOUTH, '|' );
+
+                if ( link == '!' && !compass )
+                    link = '+';
+                dstring_printf( &out, " %s%c{00 ",
+                                link == '!' ? "{12" : link == '+' ? "{0D" : "{0B", link );
+                if ( col < last_col )
+                    dstring_append_cstr( &out, " " );
+            }
+            dstring_append_cstr( &out, "\n\r" );
         }
-        trim_right( line );
-        toc_strlcat( out, line, sizeof(out) );
-        toc_strlcat( out, "\n\r", sizeof(out) );
+
+        dstring_append_cstr( &out,
+            "\n\r  {09@{00 You  {11E{00 Entrance  {04M{00 Map  {04C{00 Compass  {10S{00 Stair to a cellar\n\r" );
+        if ( compass )
+            dstring_append_cstr( &out,
+                "  {12B{00 The guardian's chamber  {0DT{00 The Triforce chest\n\r"
+                "  {0B- |{00 An open way  {0D+{00 A shut door  {12!{00 The way to the guardian\n\r" );
+        else
+            dstring_append_cstr( &out,
+                "  {0B- |{00 An open way  {0D+{00 A shut door\n\r" );
     }
 
-    toc_strlcat( out,
-        "\n\r  @ you    E entrance    M map    C compass    S stair to a cellar\n\r"
-        "  B the guardian's chamber    T the Triforce chest\n\r"
-        "  - | an open way    + a shut door    ! the way to the guardian\n\r",
-        sizeof(out) );
-
-    if ( gate->boss_need != 0 )
+    if ( compass )
     {
-        snprintf( buf, sizeof(buf),
-                  "  ! The way to the guardian needs %s, from Level %d's chest.\n\r",
-                  object_name( gate->boss_need ), gate->level - 1 );
-        toc_strlcat( out, buf, sizeof(out) );
+        if ( gate->boss_need != 0 )
+            dstring_printf( &out,
+                "  ! The way to the guardian needs %s, from Level %d's chest.\n\r",
+                object_name( gate->boss_need ), gate->level - 1 );
+        dstring_append_cstr( &out,
+            "  T The chest is locked; the guardian's death gives each of its foes a key.\n\r" );
     }
-    toc_strlcat( out,
-        "  T The chest is locked; the guardian's death gives each of its foes a key.\n\r", sizeof(out) );
+    else
+        dstring_append_cstr( &out,
+            "  Carry this dungeon's compass to see the guardian's chamber and the Triforce chest.\n\r" );
 
     if ( !inside )
-        toc_strlcat( out,
-            "  You are not in this dungeon, so the map cannot show where you stand.\n\r",
-            sizeof(out) );
+        dstring_append_cstr( &out,
+            "  You are not in this dungeon, so the map cannot show where you stand.\n\r" );
     else if ( below )
-        toc_strlcat( out,
-            "  You are in the cellar beneath the room marked @.\n\r", sizeof(out) );
+        dstring_append_cstr( &out,
+            "  You are in the cellar beneath the room marked @.\n\r" );
 
-    send_to_char( out, ch );
+    send_to_char( dstring_cstr( &out ), ch );
+    dstring_free( &out );
     hyrule_send_map( ch, obj );
 }
 

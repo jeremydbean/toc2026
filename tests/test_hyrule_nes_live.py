@@ -79,14 +79,26 @@ class HyruleNesLiveTests(unittest.TestCase):
 
                 run(god, f"transfer znesmapper {moon['entrance_vnum']}", settle=2.0)
                 plan = run(hero, "look map")
-                self.assertIn("@ you", plan, plan)
-                self.assertIn("B the guardian's chamber", plan, plan)
-                self.assertIn("T the Triforce chest", plan, plan)
+                self.assertIn("@ You", plan, plan)
+                self.assertIn("B The guardian's chamber", plan, plan)
+                self.assertIn("T The Triforce chest", plan, plan)
                 # The guardian's door asks for Level 1's boomerang.
                 self.assertIn("boomerang, from Level 1's chest", plan, plan)
-                grid = [line for line in plan.splitlines() if line.startswith("    ")]
-                self.assertTrue(any("@" in line for line in grid), plan)
-                self.assertTrue(any("B" in line for line in grid), plan)
+                # Drawn as the Marauder's Map is (Dec 11, 2026): a frame and [x] rooms.
+                self.assertIn("The Dungeon Map", plan, plan)
+                self.assertIn("[@]", plan, plan)
+                self.assertIn("[B]", plan, plan)
+                self.assertIn("[T]", plan, plan)
+
+                # Without the compass the guardian and the chest are not marked.
+                run(hero, "drop compass")
+                blind = run(hero, "look map")
+                self.assertIn("[@]", blind, blind)
+                self.assertNotIn("[B]", blind, blind)
+                self.assertNotIn("[T]", blind, blind)
+                self.assertNotIn("boomerang", blind, blind)
+                self.assertIn("Carry this dungeon's compass", blind, blind)
+                run(hero, "get compass")
 
                 needle = run(hero, "read compass")
                 self.assertIn("The needle swings", needle, needle)
