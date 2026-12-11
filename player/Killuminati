@@ -2,7 +2,7 @@
 Name Killuminati~
 Id   30948
 Serial 15065367
-LogO 1796948790
+LogO 1796948866
 Vers 4
 Desc You see something very special about him.
 ~
@@ -28,15 +28,15 @@ AbilRel 30
 Cast Valh
 Levl 70
 Tru  70
-Plyd 6753245
+Plyd 6753321
 ListRemorts ~
 NumRemorts 0
 Note 1794571056
 StashMax 500
 HyruleSecrets 8192
 Scro 0
-Room 30607
-HMV  100150 100150 100100 100100 99899 100000
+Room 1
+HMV  100150 100150 100100 100100 99934 100000
 NewGold 76
 NewPlat 1005
 NewCopp 13
@@ -52,7 +52,7 @@ AchKills 31
 AchQuests 3
 AchDeaths 5
 AchExplore 0
-AchMaps 384
+AchMaps 511
 AchCompass 0
 AchTriforce 255
 Achv level-5 1788203195
@@ -97,6 +97,7 @@ Achv master-sword 1790818884
 Achv silver-arrow 1788203195
 Achv first-triforce-shard 1791059096
 Achv all-triforce-shards 1791059105
+Achv all-dungeon-maps 1796948804
 Achv complete-triforce 1791059111
 Achv hyrule-death-mountain 1788203214
 Achv zelda-rescued 1791062498
@@ -124,7 +125,7 @@ AchSet psi-disciplines 3 ~
 AchSet map-areas 1807702998 ~
 AchSet bestiary-slain 10000 ~
 AchSet bestiary-seen 10000 ~
-LastOut  1796948790
+LastOut  1796948866
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796904478
@@ -1627,6 +1628,76 @@ ExtF 0
 Wear -1
 Lev  8
 Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30480
+Nest 0
+Wear -1
+Lev  2
+Cost 11000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30481
+Nest 0
+Wear -1
+Lev  8
+Cost 12000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30482
+Nest 0
+Wear -1
+Lev  14
+Cost 13000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30483
+Nest 0
+Wear -1
+Lev  20
+Cost 14000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30484
+Nest 0
+Wear -1
+Lev  27
+Cost 15000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30485
+Nest 0
+Wear -1
+Lev  33
+Cost 16000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30486
+Nest 0
+Wear -1
+Lev  40
+Cost 17000000
 Cond 100
 Repd 0
 End
