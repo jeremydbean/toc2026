@@ -44541,3 +44541,16 @@
 1796998915	laid	-	0	0	-	901	herb	39	a chervil leaf	6333	arac.are	scatter
 1796998915	cmd	Astarte	53	2576	limbo.are	standing	100	0	-	wear	map	You stop using the Elder Wand. // You hold the Marauder's Map in your hands.	-	-
 1796998916	cmd	Astarte	53	2576	limbo.are	standing	100	0	-	'	solemnly swear i am up to no good'	You say 'i solemnly swear i am up to no good''	-	-
+1796998925	cmd	Astarte	53	2576	limbo.are	standing	100	0	-	'	solemnly swear that i am up to no good'	You say 'i solemnly swear that i am up to no good''	-	-
+1796998940	cmd	Astarte	53	2576	limbo.are	standing	100	0	-	say	I solemnly swear that I am up to no good	You say 'I solemnly swear that I am up to no good' // Fine spidery ink lines bloom outward across the Marauder's Map! // Its parchment widens to an 11x11 view and reveals hidden footsteps for this session.	-	-
+1796998943	cmd	Astarte	53	2576	limbo.are	standing	100	0	-	look	map	.-[ The Marauder's Map ]----------------------------------------. // |  Southeast Guardpost and Watchtower.  (Limbo, 11x11, awakened) //   @ You  P Player  ! Boss/Quest/Hostile  * Rare NPC	-	+
+1796998949	area	Astarte	53	4015	moria.are	limbo.are	moria.are	116	goto
+1796998949	cmd	Astarte	53	4015	moria.are	standing	100	1	-	goto	pit	The tunnel //   You are in a corner tunnel leading west and north. // [Exits: north west]	-	+
+1796998949	area	Astarte	53	4207	dresden.are	moria.are	dresden.are	0	recall
+1796998949	cmd	Astarte	53	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1796998952	cmd	Astarte	53	4207	dresden.are	standing	100	0	-	look	map	.-[ The Marauder's Map ]----------------------------------------. // |  Before the Altar.  (City of Dresden, 11x11, awakened) //       [.]-[.] [T]-[.]-[%]	-	+
+1796998966	laid	-	0	0	-	906	herb	36	a belladonna plant	1451	htower.are	scatter
+1796998966	laid	-	0	0	-	907	herb	40	a clove	1421	htower.are	scatter
+1796998966	laid	-	0	0	-	908	component	87	a vial of grey ooze	13478	hell.are	scatter
+1796998967	sightings	Astarte	53	4207	dresden.are	mob	39801:1/0/0 39800:1/0/0 4471:1/0/0 4470:1/0/0 4003:1/0/0 4004:1/0/0 4001:1/0/0 4202:1/0/0
+1796998967	session	Astarte	53	4207	dresden.are	quit	174s	+0 levels	+0 exp	+0 copper	1 kills	0 deaths	0 quests	29 commands	0 refused	coin: loot 1p 3g 6s 8c	spent on: none	exp: none

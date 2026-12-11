@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1796998915
+LogO 1796998967
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -50,18 +50,18 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 704017
+Plyd 704069
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
 SkillDamage 127 227 53
 MeleeRatio 1458 227
 Scro 22
-Room 2576
+Room 4207
 Dungeon 0 1796616878 20794 114 6799
 DRenown 121 121 0 20794 12 20793 2 0 0 20794 2971 0 3 4 2 4 1 0 8 1 0 1 20 2 -
 DMastery cave 1
-HMV  1895 1895 528 593 422 422
+HMV  1895 1895 533 593 237 422
 NewGold 45
 NewPlat 1967
 NewCopp 94
@@ -130,18 +130,18 @@ AchCount dungeon-runs 1
 AchCount dungeon-floors 8
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
-AchSet areas 675805239 1674073230 ~
-AchSet rooms 2401 2404-2405 2419 2427 2433 4201-4203 4207 4649 ~
+AchSet areas 675805239 1266480763 1674073230 ~
+AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
-AchSet bestiary-seen 4458 4468 4470-4471 ~
-LastOut  1796998915
-Rested 30000 0
+AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
+LastOut  1796998967
+Rested 30000 1
 Daily 0 0 0 0 0
-SesLogin 1796616477
-SesDur   25
+SesLogin 1796998793
+SesDur   174
 SesExpG  0
 SesLvlG  0
-SesKill  0
+SesKill  1
 SesPK    0
 SesDead  0
 SesQuest 0
@@ -1279,7 +1279,7 @@ End
 #O
 Vnum 20313
 Nest 0
-Wear 17
+Wear -1
 Lev  1
 Cost 150000
 Cond 100
@@ -1291,7 +1291,7 @@ End
 #O
 Vnum 20307
 Nest 0
-Wear -1
+Wear 17
 Lev  1
 Cost 50000
 Cond 100
