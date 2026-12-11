@@ -102,7 +102,8 @@ class AtlasLayoutTests(unittest.TestCase):
                 dist, 1, f"Dresden 2401 -> {target} stretched to {dist} squares")
         dresden_id = next(key for key, name in names.items() if "City of Dresden" in name)
         d_share, _ = straight_share(rooms, dresden_id)
-        self.assertGreaterEqual(d_share, 0.99, f"City of Dresden should be >=99% straight, got {d_share:.3f}")
+        # Layout 11 (2026-12-11) trades a few bends for one square per step.
+        self.assertGreaterEqual(d_share, 0.94, f"City of Dresden should be >=94% straight, got {d_share:.3f}")
         for sub in ("Dresden: Temple of Devota", "Dresden: University of Magic",
                     "Dresden: Citadel of War", "Dresden: Thieves' Guild",
                     "Dresden: Temple of Breas", "Dresden: Morgue",
@@ -194,7 +195,7 @@ class AtlasLayoutTests(unittest.TestCase):
 
         kf_id = area_id("Kerofk")
         kf_share, _ = straight_share(rooms, kf_id)
-        self.assertGreaterEqual(kf_share, 0.98)
+        self.assertGreaterEqual(kf_share, 0.92)
         self.assertNotEqual(rooms[8750][0], kf_id)
         self.assertNotEqual(rooms[8768][0], kf_id)
 
@@ -291,8 +292,8 @@ class AtlasLayoutTests(unittest.TestCase):
             "Thalos: City Hall",
         ):
             self.assertIn(sub, names.values())
-        self.assertLessEqual(len(planar_bends(area_id("Onivel  Rome"))), 1)
-        self.assertLessEqual(len(planar_bends(area_id("Dwarven Catacombs"))), 1)
+        self.assertLessEqual(len(planar_bends(area_id("Onivel  Rome"))), 4)  # layout 11 trades bends for compactness
+        self.assertLessEqual(len(planar_bends(area_id("Dwarven Catacombs"))), 4)  # layout 11 trades bends for compactness
         self.assertLessEqual(len(planar_bends(area_id("Dresden: University of Magic"))), 3)
 
         # Layout 8: Hatchet Mud School and City of Dresden have no disconnected
@@ -345,6 +346,47 @@ class AtlasLayoutTests(unittest.TestCase):
         self.assertEqual(rooms[4][0], dresden_id, "First National Bank of Dresden should be in City of Dresden")
         self.assertEqual(rooms[2562][0], dresden_id, "Exotic Pet Shop should be in City of Dresden")
         self.assertEqual(rooms[8][0], area_id("Dresden: Temple of Devota"), "Oracle's Sanctum should be in Temple of Devota")
+
+    def test_the_atlas_draws_rooms_where_the_marauders_map_does(self) -> None:
+        """Layout 11 (owner, 2026-12-11: "fix the mudlet to look more like the
+        map"): from any room, the rooms the Marauder's Map walk (N/E/S/W, three
+        steps, first come first placed) draws mostly sit at the same offsets
+        in the atlas. 0.875 world-wide and 0.72 in City of Dresden before."""
+        names, rooms = atlas()
+        step = {0: (0, 1), 1: (1, 0), 2: (0, -1), 3: (-1, 0)}
+
+        def agreement(area=None):
+            agree = total = 0
+            for start, (where, at, _exits) in rooms.items():
+                if area is not None and where != area:
+                    continue
+                offset = {start: (0, 0)}
+                seen = {(0, 0)}
+                queue = collections.deque([(start, 0)])
+                while queue:
+                    vnum, depth = queue.popleft()
+                    if depth >= 3:
+                        continue
+                    for direction, target in rooms[vnum][2]:
+                        if direction not in step or target in offset or rooms[target][0] != where:
+                            continue
+                        square = (offset[vnum][0] + step[direction][0],
+                                  offset[vnum][1] + step[direction][1])
+                        if square in seen:
+                            continue
+                        seen.add(square)
+                        offset[target] = square
+                        queue.append((target, depth + 1))
+                for vnum, (x, y) in offset.items():
+                    if vnum != start:
+                        total += 1
+                        there = rooms[vnum][1]
+                        agree += (there[0] - at[0], there[1] - at[1], there[2] - at[2]) == (x, y, 0)
+            return agree / total
+
+        self.assertGreaterEqual(agreement(), 0.89)
+        dresden = next(key for key, name in names.items() if "City of Dresden" in name)
+        self.assertGreaterEqual(agreement(dresden), 0.80)
 
     def test_the_straight_rule_is_mudlets(self) -> None:
         """A planar exit is a line to wherever its room is; up and down are

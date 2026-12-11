@@ -1317,6 +1317,209 @@ def _layout_hyrule_overworld(rooms):
     return placed
 
 
+# --- Compact layout (layout 11, owner 2026-12-11: "fix the mudlet to look
+# more like the map" -- the Marauder's Map draws every step as one square and
+# bends the odd exit rather than stretch a street across the map). ---
+
+_BEND_PRICE = 4
+_MAP_STEP = {0: (0, 1), 1: (1, 0), 2: (0, -1), 3: (-1, 0)}
+
+
+def _place_compact(part, links, root):
+    """Lay a connected part out one square per step from ROOT, cheapest
+    link first; a room whose square is taken goes to the nearest free
+    square that keeps the most of its exits straight, as the Marauder's
+    Map's walk does, instead of opening a gap through the whole level."""
+    coordinates = {root: (0, 0, 0)}
+    taken = {(0, 0, 0): root}
+    frontier = []
+    order = 0
+
+    def push(source):
+        nonlocal order
+        for cost, delta, target in links[source]:
+            if target not in coordinates:
+                order += 1
+                heapq.heappush(frontier, (cost, order, source, delta, target))
+
+    push(root)
+    while frontier:
+        _cost, _order, source, delta, target = heapq.heappop(frontier)
+        if target in coordinates:
+            continue
+        base = coordinates[source]
+        want = (base[0] + delta[0], base[1] + delta[1], base[2] + delta[2])
+        if want in taken:
+            best = None
+            ring = 1
+            while best is None or ring <= 2:
+                for dx in range(-ring, ring + 1):
+                    for dy in range(-ring, ring + 1):
+                        if max(abs(dx), abs(dy)) != ring:
+                            continue
+                        square = (want[0] + dx, want[1] + dy, want[2])
+                        if square in taken:
+                            continue
+                        score = abs(dx) + abs(dy)
+                        for _c, step, other in links[target]:
+                            at = coordinates.get(other)
+                            if at is not None and (at[0] - square[0], at[1] - square[1],
+                                                   at[2] - square[2]) == step:
+                                score -= 2
+                        candidate = (score, dx, dy, square)
+                        if best is None or candidate < best:
+                            best = candidate
+                ring += 1
+            want = best[3]
+        coordinates[target] = want
+        taken[want] = target
+        push(target)
+    return coordinates
+
+
+def _settle_unit(rooms, coordinates, passes=8):
+    """_settle, but a stretched exit costs nearly what a bend does, so rooms
+    close up to one square per step."""
+    placed = dict(coordinates)
+    taken = {at: vnum for vnum, at in placed.items()}
+    near = {vnum: [] for vnum in rooms}
+    for vnum, room in rooms.items():
+        for room_exit in room.exits:
+            target = room_exit.to_room
+            if target in rooms and target != vnum:
+                step = DIRECTION_OFFSET[room_exit.direction]
+                near[vnum].append((target, step))
+                near[target].append((vnum, (-step[0], -step[1], -step[2])))
+
+    def exit_cost(a, b, step):
+        dx, dy, dz = b[0] - a[0], b[1] - a[1], b[2] - a[2]
+        if step[2]:
+            return 0.0 if dz == step[2] else 3.0
+        if (dx, dy, dz) == step:
+            return 0.0
+        k = max(abs(dx), abs(dy))
+        if dz == 0 and k and (dx, dy) == (step[0] * k, step[1] * k):
+            return 0.8 * (k - 1)
+        off = abs(dx - step[0]) + abs(dy - step[1])
+        return (6.0 + off) if dz else (1.0 + 0.3 * off)
+
+    def room_cost(vnum, at):
+        return sum(exit_cost(at, placed[other], step) for other, step in near[vnum])
+
+    for _ in range(passes):
+        moved = 0
+        for vnum in sorted(rooms):
+            here = placed[vnum]
+            cost = room_cost(vnum, here)
+            if cost == 0:
+                continue
+            squares = {(placed[o][0] - s[0], placed[o][1] - s[1], placed[o][2] - s[2])
+                       for o, s in near[vnum]}
+            squares.update((here[0] + dx, here[1] + dy, here[2])
+                           for dx in range(-2, 3) for dy in range(-2, 3))
+            best = None
+            gain_best = 1e-9
+            for square in sorted(squares):
+                if square == here:
+                    continue
+                other = taken.get(square)
+                if other is None:
+                    gain = cost - room_cost(vnum, square)
+                else:
+                    before = cost + room_cost(other, square)
+                    placed[vnum], placed[other] = square, here
+                    after = room_cost(vnum, square) + room_cost(other, here)
+                    placed[vnum], placed[other] = here, square
+                    gain = before - after
+                if gain > gain_best:
+                    best, gain_best = (square, other), gain
+            if best is None:
+                continue
+            square, other = best
+            if other is None:
+                del taken[here]
+            else:
+                taken[here] = other
+                placed[other] = here
+            taken[square] = vnum
+            placed[vnum] = square
+            moved += 1
+        if not moved:
+            break
+    return placed
+
+
+def _map_agreement(rooms, coordinates, radius=3):
+    """(rooms placed where the Marauder's Map would draw them, rooms looked
+    at, planar exits bent): from every room, a walk of RADIUS steps over
+    N/E/S/W, first come first placed, as marauder_render does."""
+    agree = total = 0
+    for start in coordinates:
+        offset = {start: (0, 0)}
+        seen = {(0, 0)}
+        queue = collections.deque([(start, 0)])
+        while queue:
+            vnum, depth = queue.popleft()
+            if depth >= radius:
+                continue
+            for room_exit in rooms[vnum].exits:
+                step = _MAP_STEP.get(room_exit.direction)
+                target = room_exit.to_room
+                if step is None or target not in coordinates or target in offset:
+                    continue
+                square = (offset[vnum][0] + step[0], offset[vnum][1] + step[1])
+                if square in seen:
+                    continue
+                seen.add(square)
+                offset[target] = square
+                queue.append((target, depth + 1))
+        sx, sy, sz = coordinates[start]
+        for vnum, (x, y) in offset.items():
+            if vnum == start:
+                continue
+            total += 1
+            at = coordinates[vnum]
+            agree += (at[0] - sx, at[1] - sy, at[2] - sz) == (x, y, 0)
+    bends = 0
+    for vnum, at in coordinates.items():
+        for room_exit in rooms[vnum].exits:
+            target = room_exit.to_room
+            if (room_exit.direction not in UP_DOWN and target in coordinates
+                    and target != vnum
+                    and not exit_drawn_straight(at, coordinates[target], room_exit.direction)):
+                bends += 1
+    return agree, total, bends
+
+
+def _closer_to_the_map(subset, part, links, laid):
+    """The compact layout of this part, if it draws more of the part as the
+    Marauder's Map does without bending an area that had no bend; else LAID."""
+    if len(part) < 4:
+        return laid
+    agree, total, bends = _map_agreement(subset, laid)
+    if total == 0:
+        return laid
+    roots = sorted(part, key=lambda v: (-len(links[v]), v))[:3]
+    if 2401 in part:
+        roots.append(2401)          # Oak Tree Square, Dresden's hub
+    best = None
+    for root in roots:
+        candidate = _settle(subset, _settle_unit(subset, _place_compact(part, links, root)),
+                            passes=2)
+        c_agree, _c_total, c_bends = _map_agreement(subset, candidate)
+        key = (c_agree, -c_bends, -root)
+        if best is None or key > best[0]:
+            best = (key, candidate, c_bends)
+    (c_agree, _neg_bends, _root), candidate, c_bends = best
+    if bends == 0 and c_bends > 0:
+        return laid
+    # Each exit the compact layout bends must buy BEND_PRICE more rooms
+    # drawn where the Marauder's Map draws them.
+    if c_agree - agree < max(2, 0.03 * total) + _BEND_PRICE * max(0, c_bends - bends):
+        return laid
+    return candidate
+
+
 def layout_area(rooms):
     """Coordinates for one Mudlet area's rooms: {vnum: (x, y, z)}.
 
@@ -1345,6 +1548,7 @@ def layout_area(rooms):
         laid = _straighten_bends(subset, laid)
         laid = _compact_levels(subset, laid)
         laid = _settle(subset, laid, passes=2)
+        laid = _closer_to_the_map(subset, part, links, laid)
         blocks.append(laid)
     placed = _pack(blocks)
     # Dresden's north-wall perimeter trail (3902..3906) climbs only three steps

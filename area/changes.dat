@@ -9,6 +9,12 @@
 LOOK MAP and READ MAP show the Marauder's Map when you hold it, even if
 you also carry a Hyrule dungeon map, which before was drawn instead.
 
+@ 20261211mudletcompact 2026-12-11
+The Mudlet world map (package 1.5.37, layout 11) is drawn more like the
+Marauder's Map: streets that were stretched across several squares close
+up to one square per step, as in Dresden around Oak Tree Square.  Mudlet
+offers to load the new map by itself.
+
 @ 20261211hyrulemaps 2026-12-11
 Hyrule's dungeon maps are drawn like the Marauder's Map now: a framed
 title, rooms in brackets, colours and a legend.  The guardian's chamber
