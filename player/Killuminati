@@ -2,7 +2,7 @@
 Name Killuminati~
 Id   30948
 Serial 15065367
-LogO 1796997347
+LogO 1796997395
 Vers 4
 Desc You see something very special about him.
 ~
@@ -28,14 +28,14 @@ AbilRel 30
 Cast Valh
 Levl 70
 Tru  70
-Plyd 6754972
+Plyd 6755020
 ListRemorts ~
 NumRemorts 0
 Note 1794571056
 StashMax 500
 HyruleSecrets 8192
 Scro 0
-Room 30413
+Room 2401
 HMV  100150 100150 100100 100100 100000 100000
 NewGold 76
 NewPlat 1005
@@ -125,7 +125,7 @@ AchSet psi-disciplines 3 ~
 AchSet map-areas 1807702998 ~
 AchSet bestiary-slain 10000 ~
 AchSet bestiary-seen 10000 ~
-LastOut  1796997347
+LastOut  1796997395
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796904478
@@ -694,7 +694,7 @@ Gr 'mage default'
 Gr 'warrior default'
 Gr 'monk default'
 Gr 'warrior guild'
-AffD 'armor'  70  68 -20  17          0          0
+AffD 'armor'  70  67 -20  17          0          0
 End
 
 #O
@@ -1699,6 +1699,16 @@ Nest 0
 Wear -1
 Lev  40
 Cost 17000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 20307
+Nest 0
+Wear -1
+Lev  1
+Cost 50000
 Cond 100
 Repd 0
 End
