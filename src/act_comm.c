@@ -35,6 +35,7 @@
 #include <time.h>
 #include <stdarg.h>
 #include "merc.h"
+#include "marauder.h"
 #include "interp.h"
 #include "db.h" // For resolving declarations
 #include "dstring.h"
@@ -3377,6 +3378,11 @@ void do_say( CHAR_DATA *ch, char *argument )
        and its kin end the audience; everything else is a question. */
     if ( !IS_NPC(ch) && oracle_here(ch) )
         oracle_listen( ch, argument );
+
+    /* Holding the Marauder's Map and speaking its phrases upgrades it for
+       the current login session (marauder.c). */
+    if ( !IS_NPC(ch) )
+        marauder_map_say( ch, argument );
 
     return;
 }

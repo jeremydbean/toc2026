@@ -1916,7 +1916,9 @@ extern const struct prompt_code prompt_codes[];
    the area it shows in value[1]. Never 0: save.c drops an ITEM_MAP whose
    value[0] is 0. */
 #define MAP_ITEM_AREA              92
+#define MAP_ITEM_MARAUDER          93   /* marauder.c: immortal prize local map */
 #define OBJ_VNUM_AREA_MAP          96   /* limbo.are: the one prototype */
+#define OBJ_VNUM_MARAUDER_MAP   20307   /* quest1.are: the Marauder's Map */
 
 /* What the caves, the shops and the chests hold, and what hyrule.c gives
    each its use. */
@@ -2866,6 +2868,8 @@ struct  pc_data
        powers on this login, so psionic_notice_login() waits until a
        subsequent login. */
     bool   psi_login_acted;
+    /* Session-only Marauder's Map awakening (marauder.c; never saved). */
+    bool   marauder_awake;
     /* Feature-discovery hints (changes.c): which helpful commands/features
        the player has used and which one-time hints they have already seen.
        Saved as FeatUsed, FeatHint, HintsOff. */

@@ -1,0 +1,166 @@
+"""Tests for the immortal-awarded Marauder's Map (src/marauder.c)."""
+from __future__ import annotations
+
+import re
+import unittest
+from pathlib import Path
+
+from live_mud import (
+    LiveMud,
+    create_character,
+    login,
+    patch_player_file,
+    skip_reason,
+)
+from webadmin.area_parser import AreaParser
+
+ROOT = Path(__file__).resolve().parents[1]
+SKIP = skip_reason()
+PASSWORD = "Zmaptest1"
+OAK_SQUARE = 2401
+OAK_WEST = 2405
+OAK_EAST = 2402
+MARAUDER_VNUM = 20307
+
+
+class MarauderSourceTests(unittest.TestCase):
+    def test_prototype_is_immortal_prize_only_and_holdable(self) -> None:
+        parser = AreaParser(ROOT / "area")
+        parser.parse_area_file(ROOT / "area" / "quest1.are")
+        self.assertIn(MARAUDER_VNUM, parser.objects)
+        obj = parser.objects[MARAUDER_VNUM]
+        self.assertEqual(obj.item_type, "28", "must be ITEM_MAP")
+        self.assertEqual(str(obj.values[0]), "93", "value[0] must be MAP_ITEM_MARAUDER (93)")
+        self.assertIn("A", obj.wear_flags, "must be ITEM_TAKE")
+        self.assertIn("O", obj.wear_flags, "must be ITEM_HOLD")
+        self.assertIn("G", obj.extra_flags)
+        self.assertIn("O", obj.extra_flags)
+        self.assertIn("V", obj.extra_flags)
+        self.assertIn("marauder", obj.keywords.lower())
+
+        # Must NOT be sold in the mortal Quest Shop.
+        quest_c = (ROOT / "src" / "quest.c").read_text(encoding="latin-1")
+        self.assertNotIn("20307", quest_c)
+        self.assertNotIn("MARAUDER", quest_c)
+
+    def test_help_entry_and_cmake_registered(self) -> None:
+        cmake = (ROOT / "CMakeLists.txt").read_text(encoding="utf-8")
+        self.assertIn("src/marauder.c", cmake)
+        helps = (ROOT / "area" / "commands.are").read_text(encoding="latin-1")
+        self.assertIn("0 MARAUDER MARAUDERS 'MARAUDERS MAP'~", helps)
+
+
+@unittest.skipIf(SKIP is not None, SKIP or "")
+class MarauderLiveTests(unittest.TestCase):
+    def test_marauder_map_lifecycle_and_stealth_reveal(self) -> None:
+        with LiveMud() as mud:
+            # Create an immortal to award the prize, a mortal scout, a hidden mortal,
+            # and a stealthed mortal.
+            for name in ("Zimm", "Zscout", "Zhider", "Zstealth"):
+                with mud.connect(timeout=120) as c:
+                    create_character(c, name, PASSWORD)
+                    c.send("quit")
+                    self.assertTrue(c.wait_closed())
+
+            patch_player_file(mud, "Zimm", Levl=70, Room=OAK_SQUARE)
+            patch_player_file(mud, "Zscout", Levl=20, Room=OAK_SQUARE)
+            # AFF2_STEALTH = (G) = 64; Zhider hides via real `hide` command below.
+            patch_player_file(mud, "Zhider", Levl=20, Room=OAK_EAST)
+            patch_player_file(mud, "Zstealth", Levl=20, Room=OAK_WEST, AfBy2=64)
+
+            with (
+                mud.connect(timeout=120) as imm,
+                mud.connect(timeout=120) as scout,
+                mud.connect(timeout=120) as hider,
+                mud.connect(timeout=120) as stealther,
+            ):
+                login(imm, "Zimm", PASSWORD)
+                login(scout, "Zscout", PASSWORD)
+                login(hider, "Zhider", PASSWORD)
+                login(stealther, "Zstealth", PASSWORD)
+
+                imm.command("wizinvis 70", settle=1.0)
+                imm.command("load obj %d" % MARAUDER_VNUM, settle=1.0)
+                imm.command("give marauder Zscout", settle=1.0)
+                imm.command("set skill Zhider hide 100", settle=1.0)
+                hider.command("hide", settle=1.0)
+
+                # 1) Default 9x9 look works immediately from inventory, flags nearby
+                # Dresden trainer (Rakar at 2405), does NOT reveal hidden Zhider,
+                # stealthed Zstealth, or wizinvis Zimm.
+                out = scout.command("look marauder", settle=1.0)
+                self.assertIn("The Marauder's Map", out)
+                self.assertIn("9x9", out)
+                self.assertIn("[@]", out)
+                self.assertIn("Rakar", out)
+                self.assertNotIn("@}", out, "no stray braces in color legend")
+                self.assertNotIn("Zhider", out, "hidden mortal must stay hidden at 9x9")
+                self.assertNotIn("Zstealth", out, "stealthed mortal must stay hidden at 9x9")
+                self.assertNotIn("Zimm", out, "wizinvis immortal must never appear")
+
+                # 2) Saying the phrase while NOT holding the map does not activate it.
+                hint = scout.command(
+                    "say I solemnly swear that I am up to no good", settle=1.0
+                )
+                self.assertIn("hold it in your hand first", hint)
+                still_small = scout.command("read marauder", settle=1.0)
+                self.assertIn("9x9", still_small)
+                self.assertNotIn("Zhider", still_small)
+                self.assertNotIn("Zstealth", still_small)
+
+                # 3) Holding the map and saying the exact HP phrase awakens it to 11x11
+                # and reveals hidden Zhider & stealthed Zstealth (still hiding wizinvis Zimm!).
+                scout.command("hold marauder", settle=1.0)
+                awake_msg = scout.command(
+                    "say I solemnly swear that I am up to no good.", settle=1.0
+                )
+                self.assertIn("11x11", awake_msg)
+
+                awake_map = scout.command("look marauder", settle=1.0)
+                self.assertIn("11x11", awake_map)
+                self.assertIn("awakened", awake_map)
+                self.assertIn("Zhider", awake_map)
+                self.assertIn("hidden", awake_map)
+                self.assertIn("Zstealth", awake_map)
+                self.assertIn("stealthed", awake_map)
+                self.assertNotIn("Zimm", awake_map, "wizinvis immortal must never appear even when awakened")
+
+                # 4) Screenreader mode prints plain text without ASCII grid boxes.
+                scout.command("screenreader on", settle=1.0)
+                sr_map = scout.command("look marauder", settle=1.0)
+                self.assertIn("11x11", sr_map)
+                self.assertIn("Zhider", sr_map)
+                self.assertIn("Zstealth", sr_map)
+                self.assertNotIn("[@]", sr_map)
+                scout.command("screenreader off", settle=1.0)
+
+                # 5) "Mischief managed" while holding folds it back to 9x9 and hides stealth again.
+                fold_msg = scout.command("say Mischief managed", settle=1.0)
+                self.assertIn("9x9", fold_msg)
+                folded_map = scout.command("look marauder", settle=1.0)
+                self.assertIn("9x9", folded_map)
+                self.assertNotIn("Zhider", folded_map)
+                self.assertNotIn("Zstealth", folded_map)
+
+                # 6) Re-awaken, quit, and log back in: item persists, awakening resets to 9x9.
+                scout.command("say I solemnly swear that I am up to no good", settle=1.0)
+                self.assertIn("11x11", scout.command("look marauder", settle=1.0))
+                scout.send("quit")
+                self.assertTrue(scout.wait_closed())
+
+                with mud.connect(timeout=120) as scout2:
+                    login(scout2, "Zscout", PASSWORD)
+                    relog_map = scout2.command("look marauder", settle=1.0)
+                    self.assertIn("The Marauder's Map", relog_map, "item must survive save/load")
+                    self.assertIn("9x9", relog_map, "awakening must reset on new login session")
+                    self.assertNotIn("Zhider", relog_map)
+                    self.assertNotIn("Zstealth", relog_map)
+                    scout2.send("quit")
+
+                imm.send("quit")
+                hider.send("quit")
+                stealther.send("quit")
+
+
+if __name__ == "__main__":
+    unittest.main()

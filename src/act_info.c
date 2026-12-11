@@ -20,6 +20,7 @@
 #include <limits.h>
 #include <time.h>
 #include "merc.h"
+#include "marauder.h"
 #include "interp.h"
 #include "magic.h"
 #include "dungeon.h"
@@ -1556,6 +1557,10 @@ void do_read (CHAR_DATA *ch, char *argument )
 
     /* An area's map: reading it teaches it (maps.c). */
     if ( map_item_read( ch, argument ) )
+        return;
+
+    /* The Marauder's Map: dynamic local map and footsteps (marauder.c). */
+    if ( marauder_map_look( ch, argument ) )
         return;
 
     /* The Magic Book: every recipe BREW, CONCOCT and SCRIBE know. */

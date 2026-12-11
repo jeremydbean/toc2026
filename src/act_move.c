@@ -18,6 +18,7 @@
 #include <string.h>
 #include <strings.h> /* for bzero() */
 #include "merc.h"
+#include "marauder.h"
 #include "interp.h"
 #include "dungeon.h"
 #include "dungeon_loot.h"   /* dungeon_history_shown */
@@ -1065,6 +1066,10 @@ void do_look( CHAR_DATA *ch, char *argument )
 
     /* A Hyrule dungeon map draws its floor plan, and a compass points. */
     if ( hyrule_look_tool( ch, arg1 ) )
+        return;
+
+    /* The Marauder's Map: dynamic local map and footsteps (marauder.c). */
+    if ( marauder_map_look( ch, arg1 ) )
         return;
 
     for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )

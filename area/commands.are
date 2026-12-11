@@ -113,7 +113,26 @@ area maps you hold.
 
 Click a room to walk there (HELP WALK).
 
-See also: MUDLET, WALK, WALKTO, EXITS, SEARCH, MAPS
+See also: MUDLET, WALK, WALKTO, EXITS, SEARCH, MAPS, MARAUDER
+~
+
+0 MARAUDER MARAUDERS 'MARAUDERS MAP'~
+The Marauder's Map is a rare enchanted parchment awarded only as a prize by
+the immortals.
+
+  LOOK MARAUDER or READ MARAUDER draws a live map of the rooms around you
+  on your current floor, flagging nearby players, trainers, healers,
+  questmasters, shopkeepers, active quest targets, bosses, and rare NPCs,
+  along with a Footsteps & Sightings readout underneath (screen-reader
+  friendly when SCREENREADER is on).
+
+  By default it shows a 9x9 area around you and obeys normal visibility.
+  If you HOLD it in hand and speak a certain famous mischievous vow aloud,
+  the parchment awakens for the rest of your login session -- widening to
+  11x11 and revealing hidden or stealthed mortals (never unseen immortals)
+  -- until 'Mischief managed' folds it back.
+
+See also: MAP, LOOK, SCAN, WHERE
 ~
 
 0 MUDLET TOCGUI~

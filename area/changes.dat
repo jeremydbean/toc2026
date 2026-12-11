@@ -5,6 +5,17 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210maraudermap 2026-12-10
+Added the Marauder's Map, an immortal-awarded prize parchment that draws a
+live dynamic map of the rooms around you when you LOOK or READ it, flagging
+nearby players, trainers, healers, questmasters, shopkeepers, quest targets,
+bosses, and rare NPCs (with a Footsteps & Sightings readout and full
+SCREENREADER support). By default it shows a 9x9 view obeying normal
+visibility; holding it and speaking the classic mischievous phrase awakens
+it for the current login session into an 11x11 view that also reveals
+hidden or stealthed mortals (never unseen immortals) until "Mischief
+managed" folds it back.
+
 @ 20261210mudlet1536 2026-12-10
 Mudlet package 1.5.36 (atlas layout 10) brings authentic NES First Quest
 colors to Hyrule and world-wide special room coloring across every map.
