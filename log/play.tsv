@@ -43401,3 +43401,11 @@
 1796951242	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1796951244	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1796951246	cmd	Luciano	23	39800	dungeon.are	standing	95	0	-	restore	self	Luciano restored.	-	-
+1796951249	cmd	Luciano	23	39800	dungeon.are	standing	100	0	-	enter	dungeon	You do not see that here.	-	-
+1796951251	cmd	Luciano	23	40000	dungeon.are	standing	100	15	-	dungeon	enter	Found for you: a Plain cuff. // About the same as a Cracked armband. // Hollis Vane unlocks the grille.  "The Sunken Halls," he says.	-	+
+1796951253	cmd	Luciano	23	40000	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796951253	cmd	Luciano	23	40000	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796951254	cmd	Luciano	23	40000	dungeon.are	standing	100	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (0/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1796951255	cmd	Luciano	23	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1796951257	cmd	Luciano	23	40001	dungeon.are	standing	100	0	-	west		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.	-	+
+1796951258	cmd	Luciano	23	40001	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike grazes the triton soldier. [-7]	-	-
