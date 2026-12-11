@@ -375807,3 +375807,24 @@ Fri Dec 11 13:49:03 2026 :: EOF encountered on read.
 Fri Dec 11 13:49:03 2026 :: Connection guard: 40.124.123.175 closed before a password prompt (strike 1 of 6 in 6 hours).
 Fri Dec 11 13:49:03 2026 :: Sock.sinaddr:  40.124.123.175 (direct)
 Fri Dec 11 13:49:03 2026 :: Connection guard: 40.124.123.175 closed before a password prompt (strike 2 of 6 in 6 hours).
+Fri Dec 11 13:49:24 2026 :: Sock.sinaddr:  193.176.31.153 (tls)
+Fri Dec 11 13:49:28 2026 :: Sock.sinaddr:  35.210.39.113 (tls)
+Fri Dec 11 13:49:28 2026 :: EOF encountered on read.
+Fri Dec 11 13:49:29 2026 :: Connection guard: 35.210.39.113 closed before a password prompt (strike 1 of 6 in 6 hours).
+Fri Dec 11 13:49:29 2026 :: Sock.sinaddr:  35.210.39.113 (tls)
+Fri Dec 11 13:49:29 2026 :: EOF encountered on read.
+Fri Dec 11 13:49:29 2026 :: Connection guard: 35.210.39.113 closed before a password prompt (strike 2 of 6 in 6 hours).
+Fri Dec 11 13:49:29 2026 :: Sock.sinaddr:  35.210.39.113 (tls)
+Fri Dec 11 13:49:30 2026 :: Sock.sinaddr:  35.210.39.113 (tls)
+Fri Dec 11 13:49:30 2026 :: EOF encountered on read.
+Fri Dec 11 13:49:30 2026 :: Connection guard: 35.210.39.113 closed before a password prompt (strike 3 of 6 in 6 hours).
+Fri Dec 11 13:49:30 2026 :: EOF encountered on read.
+Fri Dec 11 13:49:30 2026 :: Connection guard: 35.210.39.113 closed before a password prompt (strike 4 of 6 in 6 hours).
+Fri Dec 11 13:49:31 2026 :: Sock.sinaddr:  35.210.39.113 (tls)
+Fri Dec 11 13:49:31 2026 :: EOF encountered on read.
+Fri Dec 11 13:49:31 2026 :: Connection guard: 35.210.39.113 closed before a password prompt (strike 5 of 6 in 6 hours).
+Fri Dec 11 13:49:31 2026 :: Sock.sinaddr:  35.210.39.113 (tls)
+Fri Dec 11 13:49:41 2026 :: EOF encountered on read.
+Fri Dec 11 13:49:41 2026 :: Connection guard: 35.210.39.113 closed before a password prompt (strike 6 of 6 in 6 hours).
+Fri Dec 11 13:49:41 2026 :: Connection guard: 35.210.39.113 paused for 12 hours (pause 2 in 30 days; kept connecting without logging in; no player has logged in from it in 90 days). Its connections are refused until then. DNS ALLOW 35.210.39.113 lifts it.
+Fri Dec 11 13:49:42 2026 :: Connection guard: refused 1 connection from 35.210.39.113 (paused; 64 refused in all, pause 2 in 30 days, 720 minutes left).
