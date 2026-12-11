@@ -43926,3 +43926,19 @@
 1796956015	laid	-	0	0	-	1059	component	72	a minotaur's ear	13041	lakes.are	scatter
 1796956066	laid	-	0	0	-	1060	herb	42	a marjoram plant	5276	oldthalo.are	scatter
 1796956066	laid	-	0	0	-	1061	component	72	a minotaur's ear	10140	glitter.are	scatter
+1796956093	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1796956093	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1796956094	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796956099	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1796956103	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1796956108	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1796956111	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1796956114	cmd	Luciano	25	40037	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1796956117	cmd	Luciano	25	40038	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A half-sunken colonnade //   A tide line runs along the wall well above your head.  The air is damp	-	+
+1796956117	cmd	Luciano	25	40038	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1796956118	cmd	Luciano	25	40038	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1796956118	cmd	Luciano	25	40038	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MASSACRES the sea-wolf! [-49]	-	-
+1796956121	cmd	Luciano	25	40038	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches the sea-wolf. [-3]	-	-
+1796956124	cmd	Luciano	25	40038	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES the sea-wolf! [-51]	-	-
+1796956127	cmd	Luciano	25	40038	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the sea-wolf! [-75]	-	-
+1796956129	cmd	Luciano	25	40038	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the sea-wolf! [-68]	-	-
