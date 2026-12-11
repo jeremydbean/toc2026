@@ -5,6 +5,17 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261210cartvendor 2026-12-10
+Odric Penwhistle, the wandering cartographer, is now always roaming somewhere
+in the realm as a traveling map merchant (just like Vesh the black market
+dealer): LIST shows five random area maps priced by area level and BUY takes
+one (no haggling, and he warns you if you already know that map) before he
+slips away to chart another road with fresh stock. Area maps can now be
+previewed in-game with LOOK <map> as a colored ASCII map showing roads,
+doors, stairs, shops, trainers, healers, and questmasters; once learned,
+MAPS VIEW [area] draws the chart anytime, and MAPS MISSING lists only the
+area maps you have not collected yet.
+
 @ 20261210maraudermap 2026-12-10
 Added the Marauder's Map, an immortal-awarded prize parchment that draws a
 live dynamic map of the rooms around you when you LOOK or READ it, flagging

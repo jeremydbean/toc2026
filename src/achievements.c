@@ -606,7 +606,7 @@ static const ACHIEVEMENT_DEFINITION achievement_base_table[] =
     { "explored-5", "No Stone Unturned II", "Walk into every room of 5 areas.", ACH_CAT_EXPLORATION, 30, false, ACH_REQ_SET, 5, ACH_SET_EXPLORED_AREAS },
     { "explored-10", "No Stone Unturned III", "Walk into every room of 10 areas.", ACH_CAT_EXPLORATION, 45, false, ACH_REQ_SET, 10, ACH_SET_EXPLORED_AREAS },
     { "explored-25", "No Stone Unturned IV", "Walk into every room of 25 areas.", ACH_CAT_EXPLORATION, 60, false, ACH_REQ_SET, 25, ACH_SET_EXPLORED_AREAS },
-    { "cartographer-slain", "Off the Map", "Bring down the wandering cartographer.", ACH_CAT_ENCOUNTERS, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_CARTOGRAPHER, 0 },
+    { "cartographer-slain", "Off the Map", "Buy a chart from the wandering cartographer.", ACH_CAT_ENCOUNTERS, 15, false, ACH_REQ_EVENT, ACHIEVEMENT_EVENT_CARTOGRAPHER, 0 },
     { "master-cartographer", "Master Cartographer", "Earn Well Charted III, No Stone Unturned IV and Off the Map.", ACH_CAT_EXPLORATION, 75, false, ACH_REQ_COHORT, 0, ACH_COHORT_CARTOGRAPHY },
     /* More for the maps and the cartographer (owner, 2026-11-13). */
     { "cartographer-met-1", "A Man With a Map I", "Find the wandering cartographer on one of his visits.", ACH_CAT_ENCOUNTERS, 10, false, ACH_REQ_SET, 1, ACH_SET_CARTOGRAPHER_VISITS },

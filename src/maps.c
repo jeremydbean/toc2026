@@ -37,6 +37,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <ctype.h>
+#include <limits.h>
 #include <time.h>
 #include "merc.h"
 
@@ -703,7 +704,8 @@ bool map_item_read( CHAR_DATA *ch, char *argument )
     }
     act( "$n pores over $p, tracing its paths with a finger.", ch, obj, NULL, TO_ROOM );
     snprintf( buf, sizeof(buf), "You study the map of %s until every path is fixed in "
-              "your memory.\n\rThe old parchment crumbles to dust in your hands.\n\r", title );
+              "your memory.\n\rThe old parchment crumbles to dust in your hands.\n\r"
+              "  (MAPS VIEW draws this area's map in-game anytime.)\n\r", title );
     send_to_char( buf, ch );
     snprintf( buf, sizeof(buf), "%s learned the map of %s.", ch->name, title );
     log_string( buf );
@@ -711,6 +713,507 @@ bool map_item_read( CHAR_DATA *ch, char *argument )
         achievement_record_event( ch, ACHIEVEMENT_EVENT_MAP_FROM_FOE, true );
     extract_obj( obj );
     save_char_obj( ch );
+    return true;
+}
+
+/* ------------------------------------------------------------------
+ * In-game ASCII area chart: LOOK <map> and MAPS VIEW [area].
+ *
+ * Draws an 11x11 planar BFS around ch->in_room (when inside that area) or
+ * the area's anchor room (when outside), showing roads, doors, stairs,
+ * sector tints, and static services (shops, trainers, healers, questmasters)
+ * while skipping secret exits, death traps, and live players/hostiles so
+ * the immortal-awarded Marauder's Map stays uniquely special.
+ * ------------------------------------------------------------------ */
+
+#define MAP_VIEW_RADIUS     5
+#define MAP_VIEW_SIDE       ( 2 * MAP_VIEW_RADIUS + 1 )
+#define MAP_VIEW_MAX        ( MAP_VIEW_SIDE * MAP_VIEW_SIDE )
+#define MAP_VIEW_LANDMARKS  16
+
+typedef enum map_mark_kind
+{
+    MMARK_NONE = 0,
+    MMARK_QUESTMASTER,
+    MMARK_HEALER,
+    MMARK_TRAINER,
+    MMARK_SHOP
+} MAP_MARK_KIND;
+
+typedef struct map_view_node
+{
+    ROOM_INDEX_DATA *room;
+    int              x;
+    int              y;
+    int              dist;
+} MAP_VIEW_NODE;
+
+typedef struct map_landmark
+{
+    MAP_MARK_KIND kind;
+    int           dx;
+    int           dy;
+    int           dist;
+    char          tag[24];
+    char          room_name[64];
+} MAP_LANDMARK;
+
+static bool map_view_exit_ok( CHAR_DATA *ch, const EXIT_DATA *pexit,
+                              const AREA_DATA *area )
+{
+    if ( pexit == NULL || pexit->u1.to_room == NULL )
+        return false;
+    if ( pexit->u1.to_room->area != area )
+        return false;
+    if ( IS_SET( pexit->exit_info, EX_SECRET ) )
+        return false;
+    if ( IS_SET( pexit->u1.to_room->room_flags, ROOM_DT ) )
+        return false;
+    if ( !can_see_room( ch, pexit->u1.to_room ) )
+        return false;
+    return true;
+}
+
+static int map_view_pair_link( CHAR_DATA *ch, const AREA_DATA *area,
+                               const ROOM_INDEX_DATA *a,
+                               const ROOM_INDEX_DATA *b, int dir, int rev )
+{
+    const EXIT_DATA *ea;
+    const EXIT_DATA *eb;
+    bool linked = false;
+    bool door = false;
+
+    if ( a == NULL || b == NULL )
+        return 0;
+
+    ea = a->exit[dir];
+    if ( map_view_exit_ok( ch, ea, area ) && ea->u1.to_room == b )
+    {
+        linked = true;
+        if ( IS_SET( ea->exit_info, EX_CLOSED ) || IS_SET( ea->exit_info, EX_LOCKED ) )
+            door = true;
+    }
+
+    eb = b->exit[rev];
+    if ( map_view_exit_ok( ch, eb, area ) && eb->u1.to_room == a )
+    {
+        linked = true;
+        if ( IS_SET( eb->exit_info, EX_CLOSED ) || IS_SET( eb->exit_info, EX_LOCKED ) )
+            door = true;
+    }
+
+    return !linked ? 0 : door ? 2 : 1;
+}
+
+static void map_view_clean( const char *src, char *dst, size_t dst_size )
+{
+    size_t out = 0;
+    const char *p = src != NULL ? src : "";
+
+    if ( dst_size == 0 )
+        return;
+    while ( *p != '\0' && out + 1 < dst_size )
+    {
+        unsigned char slot;
+
+        if ( color_token_prefix( *p ) && color_parse_slot( p + 1, &slot ) )
+        {
+            p += 3;
+            continue;
+        }
+        if ( *p == '\n' || *p == '\r' )
+        {
+            if ( out > 0 && dst[out - 1] != ' ' )
+                dst[out++] = ' ';
+            p++;
+            continue;
+        }
+        dst[out++] = *p++;
+    }
+    while ( out > 0 && dst[out - 1] == ' ' )
+        out--;
+    dst[out] = '\0';
+}
+
+static MAP_MARK_KIND map_view_room_service( const ROOM_INDEX_DATA *rm,
+                                            char *tag_out, size_t tag_size )
+{
+    CHAR_DATA *rch;
+    MAP_MARK_KIND best = MMARK_NONE;
+
+    tag_out[0] = '\0';
+    for ( rch = rm->people; rch != NULL; rch = rch->next_in_room )
+    {
+        MAP_MARK_KIND k = MMARK_NONE;
+        const char *label = "";
+
+        if ( !IS_NPC( rch ) || is_unfindable_mob( rch ) )
+            continue;
+        if ( IS_SET( rch->act, ACT_QUESTM ) )
+        {
+            k = MMARK_QUESTMASTER;
+            label = "Questmaster";
+        }
+        else if ( IS_SET( rch->act, ACT_IS_HEALER ) )
+        {
+            k = MMARK_HEALER;
+            label = "Healer";
+        }
+        else if ( IS_SET( rch->act, ACT_TRAIN ) || IS_SET( rch->act, ACT_PRACTICE ) )
+        {
+            k = MMARK_TRAINER;
+            label = IS_SET( rch->act, ACT_TRAIN ) && IS_SET( rch->act, ACT_PRACTICE )
+                ? "Trainer/Guild" : IS_SET( rch->act, ACT_TRAIN ) ? "Trainer" : "Guildmaster";
+        }
+        else if ( rch->pIndexData != NULL && rch->pIndexData->pShop != NULL )
+        {
+            k = MMARK_SHOP;
+            label = "Shop";
+        }
+        if ( k != MMARK_NONE && ( best == MMARK_NONE || k < best ) )
+        {
+            best = k;
+            toc_strlcpy( tag_out, label, tag_size );
+        }
+    }
+    if ( best == MMARK_NONE && IS_SET( rm->room_flags, ROOM_PET_SHOP ) )
+    {
+        best = MMARK_SHOP;
+        toc_strlcpy( tag_out, "Pet Shop", tag_size );
+    }
+    else if ( best == MMARK_NONE
+         &&   ( IS_SET( rm->room_flags, ROOM_HP_REGEN )
+             || IS_SET( rm->room_flags, ROOM_MANA_REGEN ) ) )
+    {
+        best = MMARK_HEALER;
+        toc_strlcpy( tag_out, "Regen", tag_size );
+    }
+    return best;
+}
+
+static char map_mark_glyph( MAP_MARK_KIND kind )
+{
+    switch ( kind )
+    {
+    case MMARK_QUESTMASTER: return '?';
+    case MMARK_HEALER:      return '+';
+    case MMARK_TRAINER:     return 'T';
+    case MMARK_SHOP:        return '$';
+    default:                return '.';
+    }
+}
+
+static const char *map_mark_colour( MAP_MARK_KIND kind )
+{
+    switch ( kind )
+    {
+    case MMARK_QUESTMASTER: return "{04";
+    case MMARK_HEALER:      return "{11";
+    case MMARK_TRAINER:     return "{05";
+    case MMARK_SHOP:        return "{0D";
+    default:                return "{0B";
+    }
+}
+
+static const char *map_sector_colour( int sector )
+{
+    switch ( sector )
+    {
+    case SECT_FIELD:
+    case SECT_FOREST:       return "{06";
+    case SECT_WATER_SWIM:
+    case SECT_WATER_NOSWIM:
+    case SECT_UNDER_WATER:
+    case SECT_AIR:          return "{05";
+    case SECT_HILLS:
+    case SECT_DESERT:
+    case SECT_UNDERGROUND:  return "{10";
+    default:                return "{0B";
+    }
+}
+
+static void map_offset_text( int dx, int dy, char *buf, size_t size )
+{
+    if ( dx == 0 && dy == 0 )
+        toc_strlcpy( buf, "here", size );
+    else if ( dy != 0 && dx != 0 )
+        snprintf( buf, size, "%d%c %d%c",
+                  dy < 0 ? -dy : dy, dy < 0 ? 'N' : 'S',
+                  dx > 0 ? dx : -dx, dx > 0 ? 'E' : 'W' );
+    else if ( dy != 0 )
+        snprintf( buf, size, "%d%c", dy < 0 ? -dy : dy, dy < 0 ? 'N' : 'S' );
+    else
+        snprintf( buf, size, "%d%c", dx > 0 ? dx : -dx, dx > 0 ? 'E' : 'W' );
+}
+
+static void map_area_draw( CHAR_DATA *ch, ROOM_INDEX_DATA *anchor, bool from_scroll )
+{
+    static const int dirs[4] = { DIR_NORTH, DIR_EAST, DIR_SOUTH, DIR_WEST };
+    static const int dxs[4]  = {  0,  1,  0, -1 };
+    static const int dys[4]  = { -1,  0,  1,  0 };
+
+    ROOM_INDEX_DATA *grid[MAP_VIEW_SIDE][MAP_VIEW_SIDE];
+    MAP_MARK_KIND    marks[MAP_VIEW_SIDE][MAP_VIEW_SIDE];
+    MAP_VIEW_NODE    queue[MAP_VIEW_MAX];
+    int              visited[MAP_VIEW_MAX];
+    int              visited_n = 0;
+    int              q_head = 0;
+    int              q_tail = 0;
+    MAP_LANDMARK     landmarks[MAP_VIEW_LANDMARKS];
+    int              landmark_n = 0;
+    int              landmark_drop = 0;
+    AREA_DATA       *area;
+    ROOM_INDEX_DATA *origin;
+    bool             inside;
+    bool             sr;
+    int              center = MAP_VIEW_RADIUS;
+    int              min_x = center, max_x = center;
+    int              min_y = center, max_y = center;
+    int              x, y, i;
+    char             title[MAX_INPUT_LENGTH];
+    char             origin_name[80];
+    DString          out;
+
+    if ( ch == NULL || anchor == NULL || anchor->area == NULL )
+        return;
+
+    area = anchor->area;
+    inside = ch->in_room != NULL && ch->in_room->area == area;
+    origin = inside ? ch->in_room : anchor;
+    sr = !IS_NPC( ch ) && ch->pcdata != NULL && ch->pcdata->screenreader;
+
+    memset( grid, 0, sizeof(grid) );
+    memset( marks, 0, sizeof(marks) );
+
+    grid[center][center] = origin;
+    visited[visited_n++] = origin->vnum;
+    queue[q_tail].room = origin;
+    queue[q_tail].x = center;
+    queue[q_tail].y = center;
+    queue[q_tail].dist = 0;
+    q_tail++;
+
+    while ( q_head < q_tail )
+    {
+        MAP_VIEW_NODE cur = queue[q_head++];
+        int d;
+
+        if ( cur.dist >= MAP_VIEW_RADIUS )
+            continue;
+        for ( d = 0; d < 4; d++ )
+        {
+            const EXIT_DATA *pexit = cur.room->exit[dirs[d]];
+            ROOM_INDEX_DATA *next_room;
+            int nx, ny, v;
+            bool seen = false;
+
+            if ( !map_view_exit_ok( ch, pexit, area ) )
+                continue;
+            next_room = pexit->u1.to_room;
+            nx = cur.x + dxs[d];
+            ny = cur.y + dys[d];
+            if ( nx < 0 || nx >= MAP_VIEW_SIDE || ny < 0 || ny >= MAP_VIEW_SIDE )
+                continue;
+            if ( grid[ny][nx] != NULL )
+                continue;
+            for ( v = 0; v < visited_n; v++ )
+                if ( visited[v] == next_room->vnum )
+                {
+                    seen = true;
+                    break;
+                }
+            if ( seen || visited_n >= MAP_VIEW_MAX )
+                continue;
+
+            grid[ny][nx] = next_room;
+            visited[visited_n++] = next_room->vnum;
+            if ( nx < min_x ) min_x = nx;
+            if ( nx > max_x ) max_x = nx;
+            if ( ny < min_y ) min_y = ny;
+            if ( ny > max_y ) max_y = ny;
+
+            if ( q_tail < MAP_VIEW_MAX )
+            {
+                queue[q_tail].room = next_room;
+                queue[q_tail].x = nx;
+                queue[q_tail].y = ny;
+                queue[q_tail].dist = cur.dist + 1;
+                q_tail++;
+            }
+        }
+    }
+
+    for ( i = 0; i < q_tail; i++ )
+    {
+        char tag[24];
+        MAP_MARK_KIND k = map_view_room_service( queue[i].room, tag, sizeof(tag) );
+
+        marks[queue[i].y][queue[i].x] = k;
+        if ( k == MMARK_NONE )
+            continue;
+        if ( landmark_n < MAP_VIEW_LANDMARKS )
+        {
+            MAP_LANDMARK *lm = &landmarks[landmark_n++];
+            lm->kind = k;
+            lm->dx = queue[i].x - center;
+            lm->dy = queue[i].y - center;
+            lm->dist = queue[i].dist;
+            toc_strlcpy( lm->tag, tag, sizeof(lm->tag) );
+            map_view_clean( queue[i].room->name, lm->room_name, sizeof(lm->room_name) );
+        }
+        else
+            landmark_drop++;
+    }
+
+    map_region_title( anchor, title, sizeof(title) );
+    map_view_clean( origin->name, origin_name, sizeof(origin_name) );
+
+    dstring_init_limit( &out, DSTRING_OUTPUT_MAX );
+    if ( sr )
+    {
+        dstring_printf( &out, "Map of %s -- centered on %s (%s, %d rooms charted).\n\r",
+                        title, origin_name, inside ? "your location" : "entrance",
+                        visited_n );
+    }
+    else
+    {
+        dstring_printf( &out,
+            "{09.-[ Map of %s ]------------------------------------------------.{00\n\r"
+            "{09|{00  {0D%s{00  {0B(%s, %d rooms shown){00\n\r"
+            "{09'----------------------------------------------------------------'{00\n\r",
+            title, origin_name, inside ? "centered on you" : "entrance view", visited_n );
+
+        for ( y = min_y; y <= max_y; y++ )
+        {
+            dstring_append_cstr( &out, "  " );
+            for ( x = min_x; x <= max_x; x++ )
+            {
+                ROOM_INDEX_DATA *rm = grid[y][x];
+                int east_link = ( x < max_x )
+                    ? map_view_pair_link( ch, area, rm, grid[y][x + 1], DIR_EAST, DIR_WEST )
+                    : 0;
+
+                if ( rm == NULL )
+                    dstring_append_cstr( &out, "   " );
+                else if ( x == center && y == center )
+                    dstring_printf( &out, "{09[%c]{00", inside ? '@' : 'E' );
+                else if ( marks[y][x] != MMARK_NONE )
+                    dstring_printf( &out, "%s[%c]{00",
+                                    map_mark_colour( marks[y][x] ),
+                                    map_mark_glyph( marks[y][x] ) );
+                else
+                {
+                    bool up = map_view_exit_ok( ch, rm->exit[DIR_UP], area );
+                    bool dn = map_view_exit_ok( ch, rm->exit[DIR_DOWN], area );
+
+                    if ( up || dn )
+                        dstring_printf( &out, "{10[%c]{00",
+                                        ( up && dn ) ? '%' : up ? '^' : 'v' );
+                    else
+                        dstring_printf( &out, "%s[.]{00",
+                                        map_sector_colour( rm->sector_type ) );
+                }
+
+                if ( x < max_x )
+                {
+                    if ( east_link == 2 )
+                        dstring_append_cstr( &out, "{0D+{00" );
+                    else if ( east_link == 1 )
+                        dstring_append_cstr( &out, "{0B-{00" );
+                    else
+                        dstring_append_cstr( &out, " " );
+                }
+            }
+            dstring_append_cstr( &out, "\n\r" );
+
+            if ( y < max_y )
+            {
+                dstring_append_cstr( &out, "  " );
+                for ( x = min_x; x <= max_x; x++ )
+                {
+                    int south_link = map_view_pair_link(
+                        ch, area, grid[y][x], grid[y + 1][x], DIR_SOUTH, DIR_NORTH );
+
+                    if ( south_link == 2 )
+                        dstring_append_cstr( &out, " {0D+{00 " );
+                    else if ( south_link == 1 )
+                        dstring_append_cstr( &out, " {0B|{00 " );
+                    else
+                        dstring_append_cstr( &out, "   " );
+
+                    if ( x < max_x )
+                        dstring_append_cstr( &out, " " );
+                }
+                dstring_append_cstr( &out, "\n\r" );
+            }
+        }
+
+        dstring_printf( &out,
+            "\n\r  {09%c{00 %s  {04?{00 Questmaster  {11+{00 Healer  {05T{00 Trainer  {0D${00 Shop  {10^/v{00 Stairs\n\r",
+            inside ? '@' : 'E', inside ? "You" : "Entrance" );
+    }
+
+    if ( landmark_n > 0 )
+    {
+        dstring_append_cstr( &out, sr ? "Landmarks:\n\r" : "\n\r  {09Landmarks:{00\n\r" );
+        for ( i = 0; i < landmark_n; i++ )
+        {
+            char off[24];
+
+            map_offset_text( landmarks[i].dx, landmarks[i].dy, off, sizeof(off) );
+            if ( sr )
+                dstring_printf( &out, "  %s -- %s in %s.\n\r",
+                                landmarks[i].tag, off, landmarks[i].room_name );
+            else
+                dstring_printf( &out, "  %s%c{00  %-15s %-7s {0B(%s){00\n\r",
+                                map_mark_colour( landmarks[i].kind ),
+                                map_mark_glyph( landmarks[i].kind ),
+                                landmarks[i].tag, off, landmarks[i].room_name );
+        }
+        if ( landmark_drop > 0 )
+            dstring_printf( &out, "  ...and %d more landmarks nearby.\n\r", landmark_drop );
+    }
+
+    if ( !inside )
+        dstring_printf( &out, "\n\r  You are not in %s; showing the map around %s.\n\r",
+                        title, origin_name );
+    if ( from_scroll )
+        dstring_printf( &out, "  READ this map to fix every path of %s in your memory.\n\r",
+                        title );
+
+    send_to_char( dstring_cstr( &out ), ch );
+    dstring_free( &out );
+}
+
+/* LOOK <map>: when looking at an area map scroll, draw its live ASCII chart. */
+bool map_item_look( CHAR_DATA *ch, const char *argument )
+{
+    char arg_buf[MAX_INPUT_LENGTH];
+    char arg[MAX_INPUT_LENGTH];
+    OBJ_DATA *obj;
+    ROOM_INDEX_DATA *anchor;
+
+    if ( ch == NULL || argument == NULL || argument[0] == '\0' )
+        return false;
+    toc_strlcpy( arg_buf, argument, sizeof(arg_buf) );
+    one_argument( arg_buf, arg );
+    if ( arg[0] == '\0' )
+        return false;
+
+    obj = get_obj_carry( ch, arg );
+    if ( obj == NULL || obj->item_type != ITEM_MAP || obj->value[0] != MAP_ITEM_AREA )
+        obj = get_obj_here( ch, arg );
+    if ( obj == NULL || obj->item_type != ITEM_MAP || obj->value[0] != MAP_ITEM_AREA )
+        return false;
+
+    anchor = get_room_index( obj->value[1] );
+    if ( anchor == NULL || anchor->area == NULL )
+    {
+        send_to_char( "The ink has run; nothing on this map can be made out.\n\r", ch );
+        return true;
+    }
+
+    map_area_draw( ch, anchor, true );
     return true;
 }
 
@@ -795,15 +1298,20 @@ static int map_info_by_title( const void *a, const void *b )
     return (int)(unsigned char) LOWER( *a_at ) - (int)(unsigned char) LOWER( *b_at );
 }
 
+static ROOM_INDEX_DATA *map_region_named( const char *word );
+
 void do_maps( CHAR_DATA *ch, char *argument )
 {
     char arg[MAX_INPUT_LENGTH];
+    char arg2[MAX_INPUT_LENGTH];
     char title[MAX_INPUT_LENGTH];
     MAP_AREA_INFO *sorted;
     DString out;
     bool everything;
+    bool missing_only;
     int explored = 0;
     int listed = 0;
+    int missing_count = 0;
     int level;
     int i;
 
@@ -812,8 +1320,54 @@ void do_maps( CHAR_DATA *ch, char *argument )
         send_to_char( "Only players keep maps.\n\r", ch );
         return;
     }
-    one_argument( argument, arg );
+    argument = one_argument( argument, arg );
+    one_argument( argument, arg2 );
+
+    /* MAPS VIEW [area] / MAPS SHOW [area] / MAPS HERE: draw the in-game ASCII chart
+       for an area whose map you hold (or always-known starter areas). */
+    if ( arg[0] != '\0'
+    &&   ( !str_prefix( arg, "view" ) || !str_prefix( arg, "show" ) || !str_prefix( arg, "here" ) ) )
+    {
+        ROOM_INDEX_DATA *anchor = NULL;
+
+        if ( arg2[0] != '\0' )
+        {
+            anchor = map_region_named( arg2 );
+            if ( anchor == NULL || anchor->area == NULL )
+            {
+                send_to_char( "No mappable area matches that name.\n\r", ch );
+                return;
+            }
+        }
+        else if ( ch->in_room != NULL && ch->in_room->area != NULL )
+        {
+            anchor = map_area_anchor( ch->in_room->area );
+            if ( anchor == NULL )
+                anchor = ch->in_room;
+        }
+        if ( anchor == NULL || anchor->area == NULL )
+        {
+            send_to_char( "There is no chart for where you stand.\n\r", ch );
+            return;
+        }
+        map_region_title( anchor, title, sizeof(title) );
+        if ( !map_sees_all( ch )
+        &&   !map_area_always_known( anchor->area )
+        &&   !map_region_held( ch, anchor ) )
+        {
+            char msg[MAX_STRING_LENGTH];
+            snprintf( msg, sizeof(msg),
+                      "You do not hold the map of %s yet -- find one on a fallen foe "
+                      "or buy it from Odric the wandering cartographer.\n\r", title );
+            send_to_char( msg, ch );
+            return;
+        }
+        map_area_draw( ch, anchor, false );
+        return;
+    }
+
     everything = arg[0] != '\0' && !str_prefix( arg, "all" );
+    missing_only = arg[0] != '\0' && !str_prefix( arg, "missing" );
     map_info_build( );
     if ( map_info_count <= 0 )
     {
@@ -830,21 +1384,28 @@ void do_maps( CHAR_DATA *ch, char *argument )
     qsort( sorted, (size_t) map_info_count, sizeof(MAP_AREA_INFO), map_info_by_title );
 
     dstring_init_limit( &out, DSTRING_OUTPUT_MAX );
-    dstring_append_cstr( &out, "Your maps (HELP MAPS):\n\r\n\r  Always known: " );
+    if ( missing_only )
     {
-        bool first = true;
-
-        for ( i = 0; i < map_info_count; i++ )
-            if ( map_area_always_known( sorted[i].area ) )
-            {
-                quest_area_name( sorted[i].area->name, title, sizeof(title) );
-                dstring_printf( &out, "%s%s", first ? "" : ", ", title );
-                first = false;
-            }
-        dstring_append_cstr( &out, "\n\r" );
+        dstring_append_cstr( &out, "Maps you have not collected yet (HELP MAPS):\n\r" );
     }
-    if ( map_sees_all( ch ) )
-        dstring_append_cstr( &out, "  You are an immortal: your map shows every room.\n\r" );
+    else
+    {
+        dstring_append_cstr( &out, "Your maps (HELP MAPS):\n\r\n\r  Always known: " );
+        {
+            bool first = true;
+
+            for ( i = 0; i < map_info_count; i++ )
+                if ( map_area_always_known( sorted[i].area ) )
+                {
+                    quest_area_name( sorted[i].area->name, title, sizeof(title) );
+                    dstring_printf( &out, "%s%s", first ? "" : ", ", title );
+                    first = false;
+                }
+            dstring_append_cstr( &out, "\n\r" );
+        }
+        if ( map_sees_all( ch ) )
+            dstring_append_cstr( &out, "  You are an immortal: your map shows every room.\n\r" );
+    }
 
     dstring_printf( &out, "\n\r  %-34s %-6s %s\n\r", "Area", "Map", "Walked" );
     for ( i = 0; i < map_info_count; i++ )
@@ -864,7 +1425,14 @@ void do_maps( CHAR_DATA *ch, char *argument )
         walked = map_area_walked( ch, info );
         if ( walked == info->count && info->count >= MAP_EXPLORE_MIN_ROOMS )
             explored++;
-        if ( !everything && ( always || !held ) && walked == 0 )
+        if ( !held && !always && !map_is_hyrule( info->area ) )
+            missing_count++;
+        if ( missing_only )
+        {
+            if ( held || always || map_is_hyrule( info->area ) )
+                continue;
+        }
+        else if ( !everything && ( always || !held ) && walked == 0 )
             continue;
         quest_area_name( info->area->name, title, sizeof(title) );
         if ( !dstring_fits( &out, 200 ) )
@@ -876,8 +1444,11 @@ void do_maps( CHAR_DATA *ch, char *argument )
         listed++;
     }
     if ( listed == 0 )
-        dstring_append_cstr( &out, "  Nothing yet: walk somewhere new, or find a map.\n\r" );
+        dstring_append_cstr( &out, missing_only
+            ? "  You have collected every area map in the realm!\n\r"
+            : "  Nothing yet: walk somewhere new, or find a map.\n\r" );
 
+    if ( !missing_only )
     {
         int dungeons = 0;
 
@@ -892,10 +1463,12 @@ void do_maps( CHAR_DATA *ch, char *argument )
         if ( dungeons > 0 )
             dstring_append_cstr( &out, "\n\r" );
     }
-    dstring_printf( &out, "\n\r  Whole maps held: %ld.  Areas walked end to end: %d.\n\r",
-                    map_held_count( ch ), explored );
-    if ( !everything )
-        dstring_append_cstr( &out, "  MAPS ALL lists every area.\n\r" );
+    dstring_printf( &out,
+        "\n\r  Whole maps held: %ld.  Uncollected: %d.  Areas walked end to end: %d.\n\r",
+        map_held_count( ch ), missing_count, explored );
+    if ( !everything && !missing_only )
+        dstring_append_cstr( &out,
+            "  MAPS ALL lists every area; MAPS MISSING lists uncollected; MAPS VIEW draws this area.\n\r" );
     page_to_char( dstring_cstr( &out ), ch );
     dstring_free( &out );
     free( sorted );
@@ -1238,16 +1811,14 @@ void do_grantmap( CHAR_DATA *ch, char *argument )
 }
 
 /* ------------------------------------------------------------------
- * The wandering cartographer
+ * The wandering cartographer (Odric Penwhistle, #29942)
  *
- * Now and then -- a visit of twenty to forty minutes every few hours --
- * a cartographer turns up somewhere in an area that has a map, and walks
- * it a room at a time. He is hidden as the black market dealer is
- * (is_unfindable_mob): seen in his own room and nowhere else. He fights
- * back like anybody at the level of the area's monsters; slain, he drops
- * the whole map of the area he fell in. Where he stands is never written
- * to the public log: his arrival is logged without a room and staff see
- * it on WIZINFO.
+ * Mirrors the black market dealer (blackmarket.c), except Odric is always
+ * available somewhere in the realm: he wanders randomly from room to room,
+ * carries a rotating stock of five random area maps (LIST / BUY, no haggle),
+ * stays unfindable from afar (is_unfindable_mob), never dies, and slips off
+ * to a fresh random room with fresh charts once a sale wraps up or his
+ * rotation timer turns. Where he stands is never written to the public log.
  * ------------------------------------------------------------------ */
 
 CHAR_DATA *cartographer = NULL;
@@ -1255,18 +1826,27 @@ CHAR_DATA *cartographer = NULL;
 static time_t cart_next_spawn = 0;
 static time_t cart_leaves = 0;
 static time_t cart_next_step = 0;
+static time_t cart_browse_since = 0;
 static AREA_DATA *cart_area = NULL;
+static time_t cart_area_since = 0;
 static time_t cart_arrived = 0;     /* names the visit: A Man With a Map */
+static long   cart_stock_id = 0;
+static CHAR_DATA *cart_buyer = NULL;
+static time_t cart_sale_ends = 0;
+static bool   cart_sold_out = false;
 
-#define CART_FIRST_MIN      ( 30 * 60 )
-#define CART_FIRST_MAX      ( 3 * 60 * 60 )
+#define CART_STOCK_MAX      5
 #define CART_VISIT_MIN      ( 20 * 60 )
 #define CART_VISIT_MAX      ( 40 * 60 )
-#define CART_AWAY_MIN       ( 2 * 60 * 60 )
-#define CART_AWAY_MAX       ( 5 * 60 * 60 )
-#define CART_OVERSTAY       ( 10 * 60 )     /* company keeps him this long past */
-#define CART_STEP_MIN       30
+#define CART_AREA_MAX       ( 10 * 60 )
+#define CART_STEP_MIN       45
 #define CART_STEP_MAX       75
+#define CART_TELEPORT_ODDS  8
+#define CART_BROWSE_MAX     90
+#define CART_SALE_FIRST     60
+#define CART_SALE_MORE      30
+#define CART_PRICE_KILLS    10
+#define CART_PRICE_CAP      ( LONG_MAX / 200 )
 
 bool is_cartographer( const CHAR_DATA *ch )
 {
@@ -1274,13 +1854,33 @@ bool is_cartographer( const CHAR_DATA *ch )
         && ch->pIndexData->vnum == MOB_VNUM_CARTOGRAPHER;
 }
 
-/* Where he walks: the dealer's rooms (black_market_room_ok), less a safe
-   room, in an area a map can be made of and outside Hyrule. */
+CHAR_DATA *cartographer_holder( const OBJ_DATA *obj )
+{
+    int depth = 0;
+
+    while ( obj != NULL && obj->in_obj != NULL && depth++ < 32 )
+        obj = obj->in_obj;
+    return obj != NULL && is_cartographer( obj->carried_by )
+         ? obj->carried_by : NULL;
+}
+
+bool cartographer_holds( const OBJ_DATA *obj )
+{
+    return cartographer_holder( obj ) != NULL;
+}
+
+/* Where he walks: any room the black market dealer may stand in (outside
+   Hyrule, staff rooms, and death traps). */
 static bool cart_room_ok( ROOM_INDEX_DATA *room )
 {
     return room != NULL && black_market_room_ok( room )
-        && !IS_SET( room->room_flags, ROOM_SAFE )
-        && !map_is_hyrule( room->area ) && map_area_mappable( room->area );
+        && !map_is_hyrule( room->area );
+}
+
+static bool cart_room_away( ROOM_INDEX_DATA *room )
+{
+    return cart_room_ok( room )
+        && ( cart_area == NULL || room->area != cart_area );
 }
 
 static void cart_where( ROOM_INDEX_DATA *room, char *out, size_t len )
@@ -1308,6 +1908,14 @@ static bool cart_has_company( CHAR_DATA *cart )
     return false;
 }
 
+static void cart_end_business( void )
+{
+    cart_buyer = NULL;
+    cart_sale_ends = 0;
+    cart_sold_out = false;
+    cart_browse_since = 0;
+}
+
 /* The level of the area's own monsters, near enough: the mean of the
    mobiles in it now, less pets, shopkeepers and staff toys. */
 static int cart_level_for( AREA_DATA *area )
@@ -1332,29 +1940,148 @@ static int cart_level_for( AREA_DATA *area )
     return URANGE( 5, (int)( total / count ), 55 );
 }
 
-static void cart_scale( CHAR_DATA *cart, int level )
+static long cart_round_price( long copper )
 {
-    long blow;
-    int i;
+    long unit = copper >= COPPER_PER_PLATINUM ? COPPER_PER_PLATINUM
+              : copper >= COPPER_PER_GOLD     ? COPPER_PER_GOLD
+              : COPPER_PER_SILVER;
 
-    cart->level = (sh_int) level;
-    cart->max_hit = (int) UMIN( (long) POOL_MAX, dummy_typical_hp( level ) );
-    cart->hit = cart->max_hit;
-    cart->hitroll = level / 3 + 2;
-    cart->damroll = level / 5 + 1;
-    blow = (long) level * 2 + 6;
-    cart->damage[0] = (sh_int) UMAX( 1, blow / 6 );
-    cart->damage[1] = 6;
-    cart->damage[2] = (sh_int) UMAX( 0, blow / 3 );
-    for ( i = 0; i < 4; i++ )
-        cart->armor[i] = -level * 2;
+    return UMAX( unit, ( copper + unit / 2 ) / unit * unit );
+}
+
+static long cart_map_price( int level )
+{
+    long price = CART_PRICE_KILLS * black_market_kill_value( level );
+
+    price = URANGE( 5 * COPPER_PER_GOLD, price, CART_PRICE_CAP );
+    return cart_round_price( price );
+}
+
+static int cart_stock_count( CHAR_DATA *cart )
+{
+    OBJ_DATA *obj;
+    int n = 0;
+
+    if ( cart == NULL )
+        return 0;
+    for ( obj = cart->carrying; obj != NULL; obj = obj->next_content )
+        if ( obj->item_type == ITEM_MAP && obj->value[0] == MAP_ITEM_AREA )
+            n++;
+    return n;
+}
+
+void cartographer_restock( void )
+{
+    OBJ_DATA *obj;
+    OBJ_DATA *obj_next;
+    int *eligible;
+    int eligible_n = 0;
+    int i, take;
+
+    if ( cartographer == NULL )
+        return;
+
+    for ( obj = cartographer->carrying; obj != NULL; obj = obj_next )
+    {
+        obj_next = obj->next_content;
+        extract_obj( obj );
+    }
+
+    map_info_build( );
+    if ( map_info_count <= 0 )
+        return;
+
+    eligible = calloc( (size_t) map_info_count, sizeof(int) );
+    if ( eligible == NULL )
+        return;
+
+    for ( i = 0; i < map_info_count; i++ )
+    {
+        AREA_DATA *area = map_info[i].area;
+
+        if ( area == NULL || map_info[i].count <= 0 )
+            continue;
+        if ( map_area_always_known( area ) || map_is_hyrule( area )
+        ||   !map_area_mappable( area ) )
+            continue;
+        eligible[eligible_n++] = i;
+    }
+
+    /* Partial Fisher-Yates shuffle to draw CART_STOCK_MAX distinct random areas. */
+    take = UMIN( CART_STOCK_MAX, eligible_n );
+    for ( i = 0; i < take; i++ )
+    {
+        int j = number_range( i, eligible_n - 1 );
+        int tmp = eligible[i];
+        ROOM_INDEX_DATA *anchor;
+        OBJ_DATA *map;
+        int lvl;
+
+        eligible[i] = eligible[j];
+        eligible[j] = tmp;
+
+        anchor = map_area_anchor( map_info[eligible[i]].area );
+        if ( anchor == NULL )
+            continue;
+        map = map_item_create( anchor );
+        if ( map == NULL )
+            continue;
+        lvl = cart_level_for( anchor->area );
+        map->level = 0;   /* maps are unlevelled so any adventurer may buy and collect them */
+        map->cost = cart_map_price( lvl );
+        SET_BIT( map->extra_flags, ITEM_INVENTORY );
+        obj_to_char( map, cartographer );
+    }
+
+    free( eligible );
+    cart_stock_id = (long) current_time;
+    if ( cart_stock_id == 0 )
+        cart_stock_id = 1;
+    cart_arrived = current_time;
+    cart_leaves = current_time + number_range( CART_VISIT_MIN, CART_VISIT_MAX );
+}
+
+static void cart_teleport( CHAR_DATA *cart, ROOM_INDEX_DATA *dest,
+                           const char *depart_msg, const char *why, bool restock )
+{
+    char from[256];
+    char to[256];
+    char line[768];
+
+    if ( cart == NULL || dest == NULL )
+        return;
+    cart_where( cart->in_room, from, sizeof(from) );
+    if ( cart->in_room != NULL )
+    {
+        act( depart_msg != NULL ? depart_msg
+             : "$n rolls up $s charts, tucks them away and strides off beyond the edge of the map.",
+             cart, NULL, NULL, TO_ROOM );
+        char_from_room( cart );
+    }
+    char_to_room( cart, dest );
+    act( "$n strides in, a folio of charts under one arm, and looks about with a keen, measuring eye.",
+         cart, NULL, NULL, TO_ROOM );
+    cart_end_business( );
+    if ( restock )
+        cartographer_restock( );
+    if ( cart_area != dest->area )
+    {
+        cart_area = dest->area;
+        cart_area_since = current_time;
+    }
+    cart_next_step = current_time + number_range( CART_STEP_MIN, CART_STEP_MAX );
+    cart_where( dest, to, sizeof(to) );
+    snprintf( line, sizeof(line), "Cartographer: slipped from %s to %s (%.64s%s).",
+              from, to, why != NULL ? why : "moving",
+              restock ? ", restocked" : "" );
+    wizinfo_unpublished( line, LEVEL_IMMORTAL );
 }
 
 bool cartographer_spawn( ROOM_INDEX_DATA *room )
 {
     MOB_INDEX_DATA *proto;
     char where[MAX_STRING_LENGTH];
-    char line[MAX_STRING_LENGTH + 64];
+    char line[MAX_STRING_LENGTH + 128];
 
     if ( cartographer != NULL )
         return false;
@@ -1367,20 +2094,20 @@ bool cartographer_spawn( ROOM_INDEX_DATA *room )
         return false;
 
     cartographer = create_mobile( proto );
-    cart_scale( cartographer, cart_level_for( room->area ) );
     char_to_room( cartographer, room );
     act( "$n strides in, a folio of charts under one arm, and looks about with a "
          "keen, measuring eye.", cartographer, NULL, NULL, TO_ROOM );
     cart_area = room->area;
-    cart_arrived = current_time;
-    cart_leaves = current_time + number_range( CART_VISIT_MIN, CART_VISIT_MAX );
+    cart_area_since = current_time;
+    cart_end_business( );
+    cartographer_restock( );
     cart_next_step = current_time + number_range( CART_STEP_MIN, CART_STEP_MAX );
 
     /* Not where: log/ is published within seconds. */
     log_string( "Cartographer: appeared." );
     cart_where( room, where, sizeof(where) );
-    snprintf( line, sizeof(line), "Cartographer: appeared in %s (level %d).", where,
-              cartographer->level );
+    snprintf( line, sizeof(line), "Cartographer: appeared in %s with %d charts (stock %ld).",
+              where, cart_stock_count( cartographer ), cart_stock_id );
     /* Staff online only: wizinfo() also writes log/webadmin-events.tsv,
        which the state sync publishes (as the dealer's and goblin's). */
     wizinfo_unpublished( line, LEVEL_IMMORTAL );
@@ -1400,60 +2127,184 @@ static void cartographer_depart( const char *why )
              "edge of the map.", cartographer, NULL, NULL, TO_ROOM );
     extract_char( cartographer, true );      /* cartographer_forget clears it */
     cartographer = NULL;
+    cart_end_business( );
     snprintf( line, sizeof(line), "Cartographer: left %s (%s).", from, why );
     log_string( line );
 }
 
-/* extract_char calls this, however he goes: the next visit is hours off. */
+/* raw_kill_internal asks this first: like Vesh, Odric never dies to mortals
+   or stray traps -- he slips away whole to another room. Staff who slay him
+   dismiss him cleanly so his stock never drops into a corpse. */
+bool cartographer_cheats_death( CHAR_DATA *killer, CHAR_DATA *victim )
+{
+    ROOM_INDEX_DATA *dest;
+
+    if ( !is_cartographer( victim ) )
+        return false;
+    if ( victim != cartographer )
+    {
+        OBJ_DATA *obj, *obj_next;
+
+        for ( obj = victim->carrying; obj != NULL; obj = obj_next )
+        {
+            obj_next = obj->next_content;
+            extract_obj( obj );
+        }
+        return false;
+    }
+    if ( killer != NULL && !IS_NPC( killer ) && is_staff( killer ) )
+    {
+        cartographer_depart( "slain by staff" );
+        return true;
+    }
+    stop_fighting( victim, true );
+    victim->hit = victim->max_hit;
+    victim->position = POS_STANDING;
+    dest = random_room_where( cart_room_away );
+    if ( dest == NULL )
+        dest = random_room_where( cart_room_ok );
+    if ( dest != NULL )
+        cart_teleport( victim, dest,
+            "$n snaps $s folio shut, ducks a blow, and vanishes around the bend.",
+            "nearly killed", false );
+    return true;
+}
+
+/* extract_char calls this, however he goes: clears pointers cleanly. */
 void cartographer_forget( CHAR_DATA *ch )
 {
-    if ( ch == NULL || ch != cartographer )
+    if ( ch == NULL )
         return;
-    cartographer = NULL;
-    cart_area = NULL;
-    cart_next_spawn = current_time + number_range( CART_AWAY_MIN, CART_AWAY_MAX );
+    if ( ch == cartographer )
+    {
+        cartographer = NULL;
+        cart_area = NULL;
+        cart_end_business( );
+        /* Always available in live worlds: reappear shortly if purged. */
+        cart_next_spawn = current_time + 60;
+    }
+    if ( ch == cart_buyer )
+        cart_buyer = NULL;
 }
 
-/* raw_kill_internal, before make_corpse: the map of where he fell goes
-   into his pack, so it comes out in the corpse. */
+/* Retained for legacy callers; cartographer_cheats_death prevents death. */
 void cartographer_slain( CHAR_DATA *ch, CHAR_DATA *victim )
 {
-    CHAR_DATA *who = ch;
-    ROOM_INDEX_DATA *anchor = NULL;
-    OBJ_DATA *map;
-    char where[MAX_STRING_LENGTH];
-    char line[MAX_STRING_LENGTH * 2];
-
-    if ( !is_cartographer( victim ) || victim->in_room == NULL )
-        return;
-    if ( who != NULL && IS_NPC(who) && IS_AFFECTED( who, AFF_CHARM ) && who->master != NULL )
-        who = who->master;
-    if ( who == victim )
-        who = NULL;
-
-    if ( map_area_mappable( victim->in_room->area ) && !map_is_hyrule( victim->in_room->area ) )
-        anchor = map_area_anchor( victim->in_room->area );
-    else if ( victim == cartographer && cart_area != NULL )
-        anchor = map_area_anchor( cart_area );
-    if ( anchor != NULL && ( map = map_item_create( anchor ) ) != NULL )
-    {
-        map->value[2] = MAP_FOUND_ON_FOE;   /* Treasure Map, when it is read */
-        obj_to_char( map, victim );
-        act( "Charts spill from $n's folio as $e falls.", victim, NULL, NULL, TO_ROOM );
-    }
-
-    cart_where( victim->in_room, where, sizeof(where) );
-    snprintf( line, sizeof(line), "Cartographer: slain by %s in %s.",
-              who == NULL ? "nothing" : ( IS_NPC(who) ? who->short_descr : who->name ),
-              where );
-    log_string( line );
-    wizinfo( line, LEVEL_IMMORTAL );
-    if ( who != NULL && !IS_NPC(who) )
-        achievement_party_event( who, victim->in_room, ACHIEVEMENT_EVENT_CARTOGRAPHER );
+    UNUSED_PARAM( ch );
+    UNUSED_PARAM( victim );
 }
 
-/* A step to a room of the same area he may stand in, or nowhere. */
-static void cart_wander( CHAR_DATA *cart )
+static bool cart_buyer_has_all( CHAR_DATA *ch, CHAR_DATA *cart )
+{
+    OBJ_DATA *obj;
+
+    for ( obj = cart->carrying; obj != NULL; obj = obj->next_content )
+    {
+        ROOM_INDEX_DATA *anchor;
+
+        if ( obj->item_type != ITEM_MAP || obj->value[0] != MAP_ITEM_AREA )
+            continue;
+        anchor = get_room_index( obj->value[1] );
+        if ( anchor != NULL && anchor->area != NULL
+        &&   !map_region_held( ch, anchor ) && !map_area_always_known( anchor->area ) )
+            return false;
+    }
+    return true;
+}
+
+/* LIST marker for a map this character already knows. */
+bool cartographer_known( CHAR_DATA *ch, CHAR_DATA *keeper, OBJ_DATA *obj )
+{
+    ROOM_INDEX_DATA *anchor;
+
+    if ( !is_cartographer( keeper ) || obj == NULL || IS_NPC( ch )
+    ||   obj->item_type != ITEM_MAP || obj->value[0] != MAP_ITEM_AREA )
+        return false;
+    anchor = get_room_index( obj->value[1] );
+    return anchor != NULL && anchor->area != NULL
+        && ( map_region_held( ch, anchor ) || map_area_always_known( anchor->area ) );
+}
+
+bool cartographer_buy_refuses( CHAR_DATA *ch, CHAR_DATA *keeper, OBJ_DATA *obj )
+{
+    ROOM_INDEX_DATA *anchor;
+    char title[MAX_INPUT_LENGTH];
+    char msg[MAX_STRING_LENGTH];
+
+    if ( !is_cartographer( keeper ) || obj == NULL )
+        return false;
+    if ( IS_NPC( ch ) || ch->pcdata == NULL )
+    {
+        act( "$n tells you 'I only sell charts to travellers who can read them.'",
+             keeper, NULL, ch, TO_VICT );
+        return true;
+    }
+    if ( keeper != cartographer )
+    {
+        act( "$n tells you 'Not today. Find me on the road another time.'",
+             keeper, NULL, ch, TO_VICT );
+        return true;
+    }
+    if ( cart_buyer != NULL && cart_buyer != ch )
+    {
+        act( "$n tells you 'I'm with a customer. Catch me on the next road.'",
+             keeper, NULL, ch, TO_VICT );
+        return true;
+    }
+    if ( obj->item_type == ITEM_MAP && obj->value[0] == MAP_ITEM_AREA )
+    {
+        anchor = get_room_index( obj->value[1] );
+        if ( anchor != NULL && anchor->area != NULL
+        &&   ( map_region_held( ch, anchor ) || map_area_always_known( anchor->area ) ) )
+        {
+            map_region_title( anchor, title, sizeof(title) );
+            snprintf( msg, sizeof(msg),
+                      "$n tells you 'You already know every road in %s -- save your coin.'",
+                      title );
+            act( msg, keeper, NULL, ch, TO_VICT );
+            return true;
+        }
+    }
+    return false;
+}
+
+void cartographer_record( CHAR_DATA *ch, CHAR_DATA *keeper, OBJ_DATA *obj )
+{
+    char where[MAX_STRING_LENGTH];
+    char price[MAX_INPUT_LENGTH];
+    char line[MAX_STRING_LENGTH * 2];
+
+    if ( !is_cartographer( keeper ) || keeper != cartographer
+    ||   obj == NULL || IS_NPC( ch ) || ch->pcdata == NULL )
+        return;
+
+    encounter_mob_acted( ch, keeper, "bought" );
+    if ( !is_staff( ch ) )
+        achievement_party_event( ch, keeper->in_room, ACHIEVEMENT_EVENT_CARTOGRAPHER );
+
+    if ( cart_buyer == NULL )
+    {
+        cart_buyer = ch;
+        cart_sale_ends = current_time + CART_SALE_FIRST;
+    }
+    else
+        cart_sale_ends += CART_SALE_MORE;
+
+    if ( cart_buyer_has_all( ch, keeper ) )
+        cart_sold_out = true;
+
+    format_price( obj->cost, price, sizeof(price) );
+    cart_where( keeper->in_room, where, sizeof(where) );
+    snprintf( line, sizeof(line), "Cartographer: %s bought %s for %s.",
+              ch->name, obj->short_descr, price );
+    log_string( line );
+    snprintf( line, sizeof(line), "Cartographer: %s bought %s for %s in %s.",
+              ch->name, obj->short_descr, price, where );
+    wizinfo_unpublished( line, LEVEL_IMMORTAL );
+}
+
+/* A step to a room he may stand in, or false if boxed in. */
+static bool cart_wander( CHAR_DATA *cart )
 {
     int doors[10];
     int n = 0;
@@ -1465,34 +2316,40 @@ static void cart_wander( CHAR_DATA *cart )
 
         if ( pexit != NULL && pexit->u1.to_room != NULL
         &&   !IS_SET( pexit->exit_info, EX_CLOSED )
-        &&   pexit->u1.to_room->area == cart->in_room->area
         &&   cart_room_ok( pexit->u1.to_room ) )
             doors[n++] = door;
     }
-    if ( n > 0 )
-        move_char( cart, doors[number_range( 0, n - 1 )], false );
+    if ( n == 0 )
+        return false;
+    move_char( cart, doors[number_range( 0, n - 1 )], false );
+    if ( cart->in_room != NULL && cart->in_room->area != cart_area )
+    {
+        cart_area = cart->in_room->area;
+        cart_area_since = current_time;
+    }
+    return true;
 }
 
-/* Every mobile pulse, from update_handler. */
+/* Every mobile pulse, from update_handler. Always available in live worlds! */
 void cartographer_update( void )
 {
     CHAR_DATA *cart = cartographer;
+    bool still = getenv( "TOC_CARTOGRAPHER_STILL" ) != NULL;
 
     if ( cart == NULL )
     {
         /* Test worlds have none unless staff call one (tests/live_mud.py). */
         if ( getenv( "TOC_NO_CARTOGRAPHER" ) != NULL )
             return;
-        if ( cart_next_spawn == 0 )
-            cart_next_spawn = current_time + number_range( CART_FIRST_MIN, CART_FIRST_MAX );
-        else if ( current_time >= cart_next_spawn && !cartographer_spawn( NULL ) )
-            cart_next_spawn = current_time + 5 * 60;
+        if ( current_time >= cart_next_spawn && !cartographer_spawn( NULL ) )
+            cart_next_spawn = current_time + 60;
         return;
     }
     if ( cart->in_room == NULL )
         return;
+
     /* A Man With a Map: every mortal who stands with him and sees him has
-       found him, once a visit (the set keeps the visit's arrival time). */
+       found him, once per stock/visit. */
     {
         CHAR_DATA *rch;
 
@@ -1501,21 +2358,97 @@ void cartographer_update( void )
                 achievement_note( rch, ACH_SET_CARTOGRAPHER_VISITS,
                                   (long) UMIN( cart_arrived, (time_t) INT_MAX ) );
     }
-    if ( cart->fighting != NULL || cart->position < POS_STANDING )
-        return;
+
+    if ( cart->fighting != NULL )
+        stop_fighting( cart, true );
+    if ( cart->position != POS_STANDING )
+        cart->position = POS_STANDING;
     cart->move = cart->max_move;
-    if ( current_time >= cart_leaves
-    &&   ( !cart_has_company( cart ) || current_time >= cart_leaves + CART_OVERSTAY ) )
+
+    /* Active sale window: relocate with fresh charts when done, identical to Vesh. */
+    if ( cart_sale_ends != 0 )
     {
-        cartographer_depart( "his visit is over" );
+        ROOM_INDEX_DATA *dest = NULL;
+
+        if ( cart_buyer == NULL || cart_buyer->in_room != cart->in_room )
+        {
+            if ( !still )
+                dest = random_room_where( cart_room_away );
+            if ( dest != NULL )
+                cart_teleport( cart, dest, NULL, "his buyer left", true );
+        }
+        else if ( cart_sold_out )
+        {
+            if ( !still )
+                dest = random_room_where( cart_room_away );
+            if ( dest != NULL )
+                cart_teleport( cart, dest,
+                    "$n tips $s hat. 'Safe travels -- I've fresh roads to chart!'",
+                    "buyer finished stock", true );
+        }
+        else if ( current_time >= cart_sale_ends )
+        {
+            if ( !still )
+                dest = random_room_where( cart_room_away );
+            if ( dest != NULL )
+                cart_teleport( cart, dest,
+                    "$n rolls up $s folio. 'Time to move on -- catch me down the road.'",
+                    "sale window closed", true );
+        }
         return;
     }
-    if ( getenv( "TOC_CARTOGRAPHER_STILL" ) != NULL || cart_has_company( cart ) )
+
+    if ( still )
         return;
-    if ( current_time >= cart_next_step )
+
+    /* Rotation timer up and nobody browsing: relocate with fresh stock instead of leaving. */
+    if ( current_time >= cart_leaves && !cart_has_company( cart ) )
     {
-        cart_next_step = current_time + number_range( CART_STEP_MIN, CART_STEP_MAX );
-        cart_wander( cart );
+        ROOM_INDEX_DATA *dest = random_room_where( cart_room_away );
+
+        if ( dest == NULL )
+            dest = random_room_where( cart_room_ok );
+        if ( dest != NULL )
+            cart_teleport( cart, dest, NULL, "rotating stock", true );
+        return;
+    }
+
+    /* Somebody browsing has 90 seconds to buy before he moves on. */
+    if ( cart_has_company( cart ) )
+    {
+        if ( cart_browse_since == 0 )
+            cart_browse_since = current_time;
+        else if ( current_time - cart_browse_since >= CART_BROWSE_MAX )
+        {
+            ROOM_INDEX_DATA *dest = random_room_where( cart_room_away );
+            if ( dest == NULL )
+                dest = random_room_where( cart_room_ok );
+            if ( dest != NULL )
+                cart_teleport( cart, dest,
+                    "$n folds $s charts with a sigh. 'Roads wait for no one.'",
+                    "nobody bought", false );
+        }
+        return;
+    }
+    cart_browse_since = 0;
+
+    /* Too long in one area: cross the world to another. */
+    if ( cart_area != NULL && current_time - cart_area_since >= CART_AREA_MAX )
+    {
+        ROOM_INDEX_DATA *dest = random_room_where( cart_room_away );
+        if ( dest != NULL )
+            cart_teleport( cart, dest, NULL, "too long in one area", false );
+        return;
+    }
+
+    if ( current_time < cart_next_step )
+        return;
+    cart_next_step = current_time + number_range( CART_STEP_MIN, CART_STEP_MAX );
+    if ( number_range( 1, CART_TELEPORT_ODDS ) == 1 || !cart_wander( cart ) )
+    {
+        ROOM_INDEX_DATA *dest = random_room_where( cart_room_ok );
+        if ( dest != NULL )
+            cart_teleport( cart, dest, NULL, "wandering", false );
     }
 }
 
@@ -1529,17 +2462,40 @@ void do_cartographer( CHAR_DATA *ch, char *argument )
     {
         if ( cartographer == NULL || cartographer->in_room == NULL )
             snprintf( buf, sizeof(buf), "There is no cartographer about; the next comes "
-                      "in about %ld minutes.\n\r",
+                      "in about %ld seconds.\n\r",
                       cart_next_spawn > current_time
-                          ? (long)( cart_next_spawn - current_time ) / 60 : 0L );
+                          ? (long)( cart_next_spawn - current_time ) : 0L );
         else
-            snprintf( buf, sizeof(buf), "The cartographer is in room %d (%s), level %d, "
-                      "%d/%d hit points; he leaves in about %ld minutes.\n\r",
+        {
+            OBJ_DATA *obj;
+
+            snprintf( buf, sizeof(buf), "The cartographer is in room %d (%s), rotating stock "
+                      "in about %ld minutes. Stock %ld:\n\r",
                       cartographer->in_room->vnum, cartographer->in_room->name,
-                      cartographer->level, cartographer->hit, cartographer->max_hit,
-                      cart_leaves > current_time ? (long)( cart_leaves - current_time ) / 60 : 0L );
+                      cart_leaves > current_time ? (long)( cart_leaves - current_time ) / 60 : 0L,
+                      cart_stock_id );
+            send_to_char( buf, ch );
+            for ( obj = cartographer->carrying; obj != NULL; obj = obj->next_content )
+            {
+                char price[MAX_INPUT_LENGTH];
+
+                format_price( obj->cost, price, sizeof(price) );
+                snprintf( buf, sizeof(buf), "  [%2d %12s] %s\n\r",
+                          obj->level, price, obj->short_descr );
+                send_to_char( buf, ch );
+            }
+            if ( cart_buyer != NULL )
+            {
+                snprintf( buf, sizeof(buf), "Selling to %s for %ld more seconds.\n\r",
+                          cart_buyer->name,
+                          (long) UMAX( 0, cart_sale_ends - current_time ) );
+                send_to_char( buf, ch );
+            }
+            send_to_char( "Syntax: cartographer [status|spawn|here|restock|dismiss]\n\r", ch );
+            return;
+        }
         send_to_char( buf, ch );
-        send_to_char( "Syntax: cartographer [status|spawn|here|dismiss]\n\r", ch );
+        send_to_char( "Syntax: cartographer [status|spawn|here|restock|dismiss]\n\r", ch );
         return;
     }
     if ( !str_prefix( arg, "spawn" ) || !str_prefix( arg, "here" ) )
@@ -1570,6 +2526,18 @@ void do_cartographer( CHAR_DATA *ch, char *argument )
         log_string( buf );
         return;
     }
+    if ( !str_prefix( arg, "restock" ) )
+    {
+        if ( cartographer == NULL )
+        {
+            send_to_char( "There is no cartographer about.\n\r", ch );
+            return;
+        }
+        cartographer_restock( );
+        cart_end_business( );
+        send_to_char( "Fresh charts laid out in his folio.\n\r", ch );
+        return;
+    }
     if ( !str_prefix( arg, "dismiss" ) )
     {
         if ( cartographer == NULL )
@@ -1578,10 +2546,10 @@ void do_cartographer( CHAR_DATA *ch, char *argument )
             return;
         }
         cartographer_depart( "dismissed by staff" );
-        send_to_char( "The cartographer is gone; another will come in a few hours.\n\r", ch );
+        send_to_char( "The cartographer is gone.\n\r", ch );
         return;
     }
-    send_to_char( "Syntax: cartographer [status|spawn|here|dismiss]\n\r", ch );
+    send_to_char( "Syntax: cartographer [status|spawn|here|restock|dismiss]\n\r", ch );
 }
 
 /*

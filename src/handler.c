@@ -4240,6 +4240,8 @@ bool can_see_obj( CHAR_DATA *ch, const OBJ_DATA *obj )
     /* His goods are where he is: LOCATE OBJECT and the rest find nothing. */
     if ( black_market_holds( obj ) && !black_market_sees( ch, black_market_holder( obj ) ) )
         return false;
+    if ( cartographer_holds( obj ) && !black_market_sees( ch, cartographer_holder( obj ) ) )
+        return false;
 
     if ( !IS_NPC(ch)
     &&   ( IS_SET(ch->act, PLR_HOLYLIGHT) || triforce_sight( ch ) ) )
@@ -4254,7 +4256,7 @@ bool can_see_obj( CHAR_DATA *ch, const OBJ_DATA *obj )
     /* The dealer shows his goods by his own shuttered lantern: he wanders
        into dark rooms and night fields, where LIST would otherwise answer
        that nothing is for sale while he offers one of each. */
-    if ( black_market_holds( obj ) )
+    if ( black_market_holds( obj ) || cartographer_holds( obj ) )
 	return true;
 
     if ( obj->item_type == ITEM_LIGHT && obj->value[2] != 0 )

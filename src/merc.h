@@ -5252,6 +5252,7 @@ void    map_room_visited         ( CHAR_DATA *ch, ROOM_INDEX_DATA *room );
 void    map_known_changed        ( CHAR_DATA *ch );
 void    map_login                ( CHAR_DATA *ch );
 bool    map_item_read            ( CHAR_DATA *ch, char *argument );
+bool    map_item_look            ( CHAR_DATA *ch, const char *argument );
 OBJ_DATA *map_item_create        ( ROOM_INDEX_DATA *anchor );
 void    map_corpse_drop          ( OBJ_DATA *corpse, CHAR_DATA *victim );
 bool    map_corpse_drop_sure     ( OBJ_DATA *corpse, CHAR_DATA *victim );
@@ -5259,9 +5260,16 @@ void    map_corpse_drop_lucky    ( OBJ_DATA *corpse, CHAR_DATA *victim, int luck
 void    gmcp_send_map_known      ( DESCRIPTOR_DATA *d );
 extern CHAR_DATA *cartographer;
 bool    is_cartographer          ( const CHAR_DATA *ch );
+CHAR_DATA *cartographer_holder   ( const OBJ_DATA *obj );
+bool    cartographer_holds       ( const OBJ_DATA *obj );
 bool    cartographer_spawn       ( ROOM_INDEX_DATA *room );
+void    cartographer_restock     ( void );
 void    cartographer_forget      ( CHAR_DATA *ch );
+bool    cartographer_cheats_death( CHAR_DATA *killer, CHAR_DATA *victim );
 void    cartographer_slain       ( CHAR_DATA *ch, CHAR_DATA *victim );
+bool    cartographer_known       ( CHAR_DATA *ch, CHAR_DATA *keeper, OBJ_DATA *obj );
+bool    cartographer_buy_refuses ( CHAR_DATA *ch, CHAR_DATA *keeper, OBJ_DATA *obj );
+void    cartographer_record      ( CHAR_DATA *ch, CHAR_DATA *keeper, OBJ_DATA *obj );
 void    cartographer_update      ( void );
 
 /* goblin.c */

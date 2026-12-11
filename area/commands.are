@@ -1018,8 +1018,10 @@ See also: 'TREASURE GOBLIN', BLACKMARKET
 ~
 
 0 MAPS EXPLORATION 'AREA MAP' 'AREA MAPS'~
-Syntax: maps          the areas you hold a map of or have set foot in
-        maps all      every area, with how much of it you have walked
+Syntax: maps                the areas you hold a map of or have set foot in
+        maps all            every area, with how much of it you have walked
+        maps missing        only the areas whose maps you have not collected
+        maps view [area]    draw the in-game ASCII map of this area (or a named one)
 
 Your map (HELP MAP) shows only what your character knows: the rooms you
 have walked into, every room of an area whose whole map you hold, and all
@@ -1027,12 +1029,13 @@ of Dresden, Mud School and Limbo, which everybody knows.
 
 Maps of an area come from:
   - a map dropped now and then by a monster slain in that area;
-  - the wandering cartographer, who drops the map of wherever he falls
-    (HELP 'WANDERING CARTOGRAPHER');
+  - Odric Penwhistle, the wandering cartographer who sells random area maps
+    around the world (HELP 'WANDERING CARTOGRAPHER');
   - in Hyrule, each dungeon's own map, found in the dungeon.
 
-READ a map to learn it for good; the old parchment crumbles as you do.
-A map you already know is left whole, to sell or give away.
+LOOK at a map scroll to see its ASCII layout before reading it.  READ a map
+to learn it for good -- unlocking it in Mudlet and in MAPS VIEW -- and the
+old parchment crumbles.  A map you already know is left whole, to give away.
 
 MAPS shows, area by area, whether you hold its map and how many of the
 rooms that count you have walked into.  Walk into every one -- death traps,
@@ -1040,42 +1043,49 @@ guild halls and newbie or hero rooms do not count -- of an area with ten or
 more, and the area is explored.  Exploration achievements reward maps held
 and areas explored (ACHIEVEMENTS EXPLORATION).
 
-See also: MAP, MUDLET, ACHIEVEMENTS
+See also: MAP, MUDLET, ACHIEVEMENTS, 'WANDERING CARTOGRAPHER'
 ~
 
 65 CARTOGRAPHER GRANTMAP~
-Syntax: cartographer          (where he is, when he leaves or comes)
+Syntax: cartographer          (where he is, current stock, next rotation)
         cartographer spawn    (bring him now, somewhere at random)
         cartographer here     (bring him to your room)
-        cartographer dismiss  (send him away; he is back in hours)
+        cartographer restock  (roll 5 fresh random area maps)
+        cartographer dismiss  (send him away)
         grantmap <player> <area|hyrule1..hyrule9|all>
         grantmap <player> <area|hyrule1..hyrule9|all> revoke
         grantmap list         (the names GRANTMAP takes)
 
-The cartographer (mob 29942) visits for 20 to 40 minutes every two to
-five hours, in an area a map can be made of, at the level of the monsters
-around him, never in Hyrule.  Slain, he drops the map of the area he fell
-in.  Visits go to WIZINFO with the room and to the public log without it.
-A test world has none unless called (TOC_NO_CARTOGRAPHER).
+The cartographer (mob 29942) is always wandering somewhere in the realm
+(like the black market dealer, never in Hyrule), carrying 5 random area
+maps priced by area level.  He rotates stock and relocates every 20 to 40
+minutes or after a sale wraps up, and never dies to mortals (staff SLAY
+dismisses him).  Visits go to WIZINFO with the room and to the public log
+without it.  A test world has none unless called (TOC_NO_CARTOGRAPHER).
 
 GRANTMAP gives a player, online or saved, the whole map of an area (by
 file name or the start of its name), of a Hyrule dungeon, or of all of
 them.  REVOKE takes it back; rooms they walked into stay known, as does a
 dungeon map found in play.  Refused on a player who outranks you; logged.
 
-See also: MAPS, 'WANDERING CARTOGRAPHER'
+See also: MAPS, 'WANDERING CARTOGRAPHER', BLACKMARKET
 ~
 
 0 'WANDERING CARTOGRAPHER' CARTOGRAPHER ODRIC~
-Odric Penwhistle, a wandering cartographer, turns up now and then in one
-of the world's areas, walks it for half an hour or so and is gone again,
-often for hours.  Nothing finds him from afar; you have to come upon him.
+Odric Penwhistle, the wandering cartographer, is always roaming somewhere
+in the realm with a folio of random area maps for sale.  Like the black
+market dealer, nothing finds him from afar -- not WHERE, TRACK, travel
+spells or LOCATE OBJECT; you have to come upon him (or spot him one room
+away with SCAN).
 
-He will not part with his charts willingly, and he fights back as hard as
-the monsters around him.  Bring him down and his folio holds the whole map
-of the area he fell in: READ it to learn it.
+  - LIST shows the five random area maps in his folio and marks any you
+    already know.  BUY <area> purchases one (no haggling).
+  - Once you begin buying he stays briefly for you alone, then slips away
+    to another corner of the realm with a fresh bundle of charts.
+  - LOOK <map> previews the area's ASCII map; READ <map> learns it for
+    good, unlocking Mudlet's map and MAPS VIEW.
 
-See also: MAPS, MAP
+See also: MAPS, MAP, 'BLACK MARKET'
 ~
 
 0 'TREASURE GOBLIN' GOBLIN~

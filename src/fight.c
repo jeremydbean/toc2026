@@ -4012,6 +4012,7 @@ static void raw_kill_internal( CHAR_DATA *ch, CHAR_DATA *victim,
        ever worn down: an instant kill is a hard blow to him (goblin.c,
        blackmarket.c). */
     if ( black_market_cheats_death( ch, victim )
+    ||   cartographer_cheats_death( ch, victim )
     ||   treasure_goblin_cheats_death( ch, victim ) )
         return;
     /* An instant kill is one hard blow to a dungeon boss (dungeon.c). */

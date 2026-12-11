@@ -5993,7 +5993,8 @@ static bool buy_one( CHAR_DATA *ch, CHAR_DATA *keeper, char *argument )
     /* One of each from a black market stock, and one customer at a time
        (blackmarket.c) -- asked first, so a second customer hears he is
        busy rather than what they cannot afford. */
-    if ( black_market_buy_refuses( ch, keeper, obj ) )
+    if ( black_market_buy_refuses( ch, keeper, obj )
+    ||   cartographer_buy_refuses( ch, keeper, obj ) )
 	return false;
 
      if(!has_enough_copper(ch, cost)) {
@@ -6024,8 +6025,9 @@ static bool buy_one( CHAR_DATA *ch, CHAR_DATA *keeper, char *argument )
 
 
     roll = number_percent();
-    /* The black market's price is the price. */
+    /* The black market's and cartographer's price is the price. */
     if ( !IS_NPC(ch) && !is_black_market_dealer( keeper )
+    &&   !is_cartographer( keeper )
     &&   roll < ch->pcdata->learned[gsn_haggle]) {
 	/* Off the price being asked, never off the item's full worth:
 	   get_cost has already scaled a part-used wand or staff by its
@@ -6064,7 +6066,16 @@ static bool buy_one( CHAR_DATA *ch, CHAR_DATA *keeper, char *argument )
 
     if(IS_SET( obj->extra_flags, ITEM_INVENTORY ) )
     {
-        obj = create_object( obj->pIndexData, -1 * obj->level );
+        if ( obj->item_type == ITEM_MAP && obj->value[0] == MAP_ITEM_AREA )
+        {
+            OBJ_DATA *copy = map_item_create( get_room_index( obj->value[1] ) );
+            if ( copy != NULL )
+                obj = copy;
+            else
+                obj = create_object( obj->pIndexData, -1 * obj->level );
+        }
+        else
+            obj = create_object( obj->pIndexData, -1 * obj->level );
         /* The copy is the buyer's: obj_to_char below clears the shop's
            ITEM_INVENTORY, and a bought item does not crumble when its
            owner dies -- the prison weaponmaster's short sword carries
@@ -6085,6 +6096,7 @@ static bool buy_one( CHAR_DATA *ch, CHAR_DATA *keeper, char *argument )
     /* A bigger bomb bag becomes room in yours; bombs join your bombs. */
     hyrule_bought( ch, obj );
     black_market_record( ch, keeper, obj );
+    cartographer_record( ch, keeper, obj );
     return true;
 }
 
@@ -6140,7 +6152,9 @@ void do_list( CHAR_DATA *ch, char *argument )
                     dungeon_item_list_name( ch, obj, obj->short_descr, name_buf,
                                             sizeof(name_buf) ),
                     black_market_bought( ch, keeper, obj )
-                        ? "  (you have had yours)" : "");
+                        ? "  (you have had yours)"
+                        : cartographer_known( ch, keeper, obj )
+                            ? "  (already known)" : "");
 		send_to_char( buf, ch );
 	    }
 	}
@@ -6151,6 +6165,13 @@ void do_list( CHAR_DATA *ch, char *argument )
 	if ( is_black_market_dealer( keeper ) )
 	{
 	    act( "$n murmurs, 'One of each to a customer. I won't be here long.'",
+		 keeper, NULL, ch, TO_VICT );
+	    return;
+	}
+
+	if ( is_cartographer( keeper ) )
+	{
+	    act( "$n taps his folio. 'Fresh charts from across the realm. Pick what you need -- I never stay long.'",
 		 keeper, NULL, ch, TO_VICT );
 	    return;
 	}

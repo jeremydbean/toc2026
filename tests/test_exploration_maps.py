@@ -154,6 +154,7 @@ class LiveTests(unittest.TestCase):
                 walker.send_raw(bytes([IAC, DO, TELOPT_GMCP]))
                 login(walker, "Zmapwalker", PW)
                 walker.drain(2.0)
+                walker.sync("scroll 0")
 
                 # What everybody knows, and nothing else yet.
                 first = known_ranges(walker)
@@ -175,6 +176,10 @@ class LiveTests(unittest.TestCase):
                 staff.must("goto 4207", "Temple", "Altar")
                 staff.must("give map zmapwalker", "map")
                 walker.drain(1.0)
+                # LOOK <map> draws an ASCII chart of the area before reading it.
+                preview = walker.must("look map", "Map of Haon Dor")
+                self.assertIn("[E]", preview, "outside the area shows entrance view")
+                self.assertIn("READ this map", preview)
                 mark = len(walker.subnegotiations(TELOPT_GMCP))
                 read = walker.must("read map", "fixed in")
                 self.assertIn("Haon Dor", read)
@@ -187,6 +192,16 @@ class LiveTests(unittest.TestCase):
                 # It came off a slain rabbit: Treasure Map (2026-11-13).
                 self.assertIn("Treasure Map", walker.transcript)
                 self.assertNotIn("map", walker.sync("inventory").lower())
+
+                # MAPS VIEW draws an in-game ASCII map for areas you hold or always know,
+                # and MAPS MISSING lists uncollected areas.
+                dresden_view = walker.must("maps view", "Map of City of Dresden")
+                self.assertIn("[@]", dresden_view)
+                haon_view = walker.must("maps view haon", "Map of Haon Dor")
+                self.assertIn("[E]", haon_view)
+                missing = walker.must("maps missing", "not collected yet")
+                self.assertNotIn("Haon Dor", missing)
+                self.assertIn("Camelot", missing)
 
                 # GRANTMAP: a dungeon's map, and the rank check.
                 mark = len(walker.subnegotiations(TELOPT_GMCP))
@@ -205,12 +220,16 @@ class LiveTests(unittest.TestCase):
                     angel.must("grantmap zmapstaff camelot", "You failed.")
                     angel.send("quit")
 
-                # The cartographer, called here and slain: his map.
+                # The cartographer, called here as a traveling map vendor: LIST & BUY.
                 staff.must("goto 6001", "forest", "path", "trail", "")
                 staff.must("cartographer here", "The cartographer is in room")
-                staff.must("cartographer", "The cartographer is in room")
+                status = staff.must("cartographer", "The cartographer is in room")
+                self.assertIn("a map of", status)
+                staff.must("cartographer restock", "Fresh charts")
                 # A mortal who stands with him has found him: once a visit.
                 staff.must("transfer zmapwalker", "")
+                # Give walker plenty of platinum to buy a random map from Odric.
+                staff.must("set char zmapwalker platinum 5000", "")
                 # Noted on his next mobile pulse (every 4 s of the wall
                 # clock, cartographer_update): a fixed 2 s wait missed it
                 # about half the time. Up to 5 pulses.
@@ -221,10 +240,26 @@ class LiveTests(unittest.TestCase):
                         break
                 self.assertIn("A Man With a Map I", walker.transcript)
                 self.assertEqual(walker.transcript.count("A Man With a Map I"), 1)
+                listed = walker.must("list", "a map of")
+                self.assertIn("Fresh charts from across the realm", listed)
+                # Pick the first map in Odric's folio that walker doesn't already know.
+                buy_cmd = "buy map"
+                for idx, line in enumerate(
+                    [ln for ln in listed.splitlines() if "a map of " in ln], start=1
+                ):
+                    if "(already known)" not in line:
+                        buy_cmd = "buy %d.map" % idx if idx > 1 else "buy map"
+                        break
+                bought = walker.must(buy_cmd, "You buy a map of")
+                self.assertIn("a map of", bought)
+                self.assertIn("Off the Map", walker.transcript)
+                # Preview the bought map with LOOK MAP before reading it.
+                bought_preview = walker.must("look map", "Map of")
+                self.assertIn("READ this map", bought_preview)
+                walker.must("read map", "fixed in")
                 staff.must("transfer zmapwalker 4207", "")
-                staff.must("slay cartographer", "cartographer", "Odric", "slay")
-                body = staff.must("look in corpse", "map of")
-                self.assertIn("a map of Haon Dor", body)
+                # Staff SLAY dismisses him cleanly (no corpse/stock leak).
+                staff.must("slay cartographer", "charts", "edge of the map", "slay")
                 staff.must("cartographer", "no cartographer about")
                 staff.must("goto 4207", "Temple", "Altar")
 

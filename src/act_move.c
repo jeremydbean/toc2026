@@ -1072,6 +1072,10 @@ void do_look( CHAR_DATA *ch, char *argument )
     if ( marauder_map_look( ch, arg1 ) )
         return;
 
+    /* An area map scroll: draw the area's local ASCII chart (maps.c). */
+    if ( map_item_look( ch, arg1 ) )
+        return;
+
     for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
     {
         if ( can_see_obj( ch, obj ) )
