@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.35"
+tocMudlet.version = "1.5.36"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -126,6 +126,139 @@ local ENVIRONMENT = {
   desert = 211, underground = 212,
 }
 
+local DUNGEON_KIND_ENV = {
+  entry = 35, stairs = 36, vault = 37, shrine = 38, boss = 39,
+}
+
+-- NES Legend of Zelda (First Quest) Hyrule dungeon ranges (30400..30645):
+-- Levels 1-9 map to custom environment IDs 50..58.
+local HYRULE_DUNGEON_RANGES = {
+  {30400, 30417, 1}, {30418, 30435, 2}, {30436, 30454, 3},
+  {30455, 30475, 4}, {30476, 30499, 5}, {30500, 30525, 6},
+  {30526, 30559, 7}, {30560, 30586, 8}, {30587, 30645, 9},
+}
+
+-- Authentic NES First Quest special room looks inside Hyrule's 9 dungeons:
+-- 59=Ganon pitch black, 60=dark chamber, 61=Triforce gold, 62=Zelda rose-gold,
+-- 63=boss crimson, 64=dungeon water/moat blue, 65=Old Man hearth, 66=item cellar.
+local HYRULE_DUNGEON_SPECIAL_ENV = {
+  -- Ganon's Dark Chamber (pitch black)
+  [30607] = 59,
+  -- Dark chambers (Level 4 Seeping Gallery, Level 8 Hall of Four Gouges)
+  [30460] = 60, [30574] = 60,
+  -- Princess Zelda's Chamber (warm torchlit rose-gold)
+  [30615] = 62,
+  -- Triforce Sanctums (Levels 1-8)
+  [30414] = 61, [30434] = 61, [30451] = 61, [30474] = 61,
+  [30493] = 61, [30524] = 61, [30547] = 61, [30578] = 61,
+  -- Boss Lairs (Levels 1-7; Level 8 is dark above, Level 9 is Ganon black)
+  [30413] = 63, [30435] = 63, [30449] = 63, [30470] = 63,
+  [30489] = 63, [30519] = 63, [30546] = 63,
+  -- Dungeon Water / Moat / Cistern rooms
+  [30457] = 64, [30464] = 64, [30503] = 64, [30530] = 64,
+  [30541] = 64, [30542] = 64, [30543] = 64, [30548] = 64, [30554] = 64,
+  -- Old Man / Twin-Brazier Hearth Alcoves
+  [30407] = 65, [30433] = 65, [30453] = 65, [30471] = 65,
+  [30481] = 65, [30494] = 65, [30496] = 65, [30504] = 65,
+  [30523] = 65, [30538] = 65, [30539] = 65, [30573] = 65,
+  [30575] = 65, [30596] = 65, [30608] = 65, [30638] = 65, [30642] = 65,
+  -- Underground Side-View Item Cellars (z = -1)
+  [30417] = 66, [30454] = 66, [30475] = 66, [30499] = 66, [30525] = 66,
+  [30559] = 66, [30585] = 66, [30586] = 66, [30644] = 66, [30645] = 66,
+}
+
+local HYRULE_DUNGEON_CHAR = {
+  -- Entrances
+  [30401] = "E", [30418] = "E", [30437] = "E", [30456] = "E", [30476] = "E",
+  [30501] = "E", [30527] = "E", [30562] = "E", [30590] = "E",
+  -- Bosses & Ganon
+  [30413] = "B", [30435] = "B", [30449] = "B", [30470] = "B",
+  [30489] = "B", [30519] = "B", [30546] = "B", [30574] = "B",
+  [30607] = "G",
+  -- Triforce & Princess Zelda
+  [30414] = "T", [30434] = "T", [30451] = "T", [30474] = "T",
+  [30493] = "T", [30524] = "T", [30547] = "T", [30578] = "T",
+  [30615] = "Z",
+}
+
+-- Static room marks stamped onto the world atlas:
+--   * Hyrule Overworld dungeon entrances 1..9 (First Quest NES map)
+--   * Major recall hubs (*), banks (B), and Dresden / Mud School services
+local HYRULE_ENTRANCE_MARKS = {
+  [30271] = "1", [30276] = "2", [30205] = "3",
+  [30253] = "4", [30323] = "5", [30282] = "6",
+  [30250] = "7", [30229] = "8", [30317] = "9",
+}
+
+local STATIC_ROOM_MARKS = {
+  -- Hyrule Overworld dungeon entrances
+  [30271] = "1", [30276] = "2", [30205] = "3",
+  [30253] = "4", [30323] = "5", [30282] = "6",
+  [30250] = "7", [30229] = "8", [30317] = "9",
+  -- Major recall hubs
+  [2401] = "*", [3700] = "*",
+  -- Banks (room 4 checked by title so synthetic test rooms are unaffected)
+  [9621] = "B",
+  -- Mud School services
+  [3718] = "$", [3758] = "T", [3759] = "P",
+  -- Dresden Questmaster, Pet Shop, Healers, Shops & Trainers
+  [2497] = "?", [2562] = "&",
+  [4208] = "+", [4328] = "+", [4460] = "+", [4511] = "+", [4639] = "+", [4721] = "+",
+  [2450] = "$", [2452] = "$", [2455] = "$", [2462] = "$", [2474] = "$",
+  [2477] = "$", [2482] = "$", [2488] = "$", [2489] = "$", [2490] = "$",
+  [2493] = "$", [2494] = "$", [2495] = "$", [2498] = "$", [2505] = "$",
+  [2405] = "T", [2410] = "T", [2435] = "T", [2442] = "T", [2472] = "T",
+}
+
+local function hyruleDungeonLevel(roomId, areaName, explicitLevel)
+  local lvl = tonumber(explicitLevel)
+  if lvl and lvl >= 1 and lvl <= 9 then return lvl end
+  if type(areaName) == "string" then
+    local parsed = tonumber(areaName:match("^Hyrule: Level (%d+)"))
+    if parsed and parsed >= 1 and parsed <= 9 then return parsed end
+  end
+  roomId = tonumber(roomId)
+  if roomId and roomId >= 30400 and roomId <= 30645 then
+    for _, span in ipairs(HYRULE_DUNGEON_RANGES) do
+      if roomId >= span[1] and roomId <= span[2] then return span[3] end
+    end
+  end
+  return nil
+end
+
+local function hyruleDungeonEnv(roomId, areaName, z, flags, explicitLevel)
+  local level = hyruleDungeonLevel(roomId, areaName, explicitLevel)
+  if not level then return nil end
+  roomId = tonumber(roomId)
+  local special = roomId and HYRULE_DUNGEON_SPECIAL_ENV[roomId] or nil
+  if special then return special end
+  if tonumber(z) and tonumber(z) < 0 then return 66 end
+  if type(flags) == "table" then
+    for _, fl in ipairs(flags) do
+      if fl == "dark" then return 60 end
+    end
+  end
+  return 49 + level
+end
+
+local function isBankRoom(roomId, name)
+  roomId = tonumber(roomId)
+  if roomId == 9621 then return true end
+  if roomId == 4 and type(name) == "string" and name:lower():find("bank", 1, true) then
+    return true
+  end
+  return false
+end
+
+local function staticMarkFor(roomId, name)
+  roomId = tonumber(roomId)
+  if not roomId then return nil end
+  if HYRULE_DUNGEON_CHAR[roomId] then return HYRULE_DUNGEON_CHAR[roomId] end
+  if STATIC_ROOM_MARKS[roomId] then return STATIC_ROOM_MARKS[roomId] end
+  if isBankRoom(roomId, name) then return "B" end
+  return nil
+end
+
 -- Declared here, defined with the gauges below: onVitals (above them)
 -- restyles the HP gauge, and a later `local function` would leave it a nil
 -- global there (1.5.23; reported by Mudlet's reviewers, Dec 7, 2026).
@@ -182,6 +315,81 @@ local function setupEnvironmentColours()
   for idx, rgb in pairs(palette) do
     pcall(setCustomEnvColor, idx, rgb[1], rgb[2], rgb[3])
     pcall(setCustomEnvColor, 200 + idx, rgb[1], rgb[2], rgb[3])
+  end
+  -- World services/flags (21..34), Random Dungeons (35..39), NES First Quest
+  -- Hyrule Overworld (40..49) & Dungeons 1-9 + special rooms (50..66), and
+  -- iconic world zone biomes (67..70).
+  local custom = {
+    -- Recall hubs, services & safety/danger flags
+    [21] = {236, 222, 168}, -- Recall Hub (Oak Tree Square, Mud School)
+    [22] = {214, 168, 66},  -- Shop / Pet Shop
+    [23] = {198, 142, 48},  -- Bank
+    [24] = {44, 184, 132},  -- Healer
+    [25] = {88, 116, 214},  -- Trainer / Guildmaster
+    [26] = {46, 186, 214},  -- Quest Master
+    [27] = {56, 156, 138},  -- HP / Mana Regen Shrine
+    [28] = {76, 136, 158},  -- Safe Sanctuary
+    [29] = {210, 96, 46},   -- Arena / PvP
+    [30] = {122, 66, 86},   -- No-Recall Zone
+    [31] = {112, 62, 62},   -- Jail
+    [32] = {104, 82, 132},  -- Silent Room
+    [33] = {44, 46, 58},    -- Dark Interior
+    [34] = {214, 38, 42},   -- Death Trap (live once discovered)
+    -- Random Dungeon special rooms
+    [35] = {56, 130, 198},  -- Entry (E)
+    [36] = {44, 186, 182},  -- Stairs (v)
+    [37] = {218, 170, 52},  -- Vault (V)
+    [38] = {146, 112, 212}, -- Shrine (S)
+    [39] = {196, 54, 62},   -- Boss (B)
+    -- NES First Quest Hyrule Overworld
+    [40] = {42, 128, 224},  -- Water / Lake / River / Ponds / Falls
+    [41] = {62, 152, 214},  -- Lake Hylia Shores & Eastern Coast
+    [42] = {76, 176, 76},   -- Overworld Meadow
+    [43] = {34, 130, 58},   -- Overworld Forest
+    [44] = {22, 96, 46},    -- Lost Woods
+    [45] = {218, 186, 112}, -- Sand / Dunes
+    [46] = {136, 142, 154}, -- Graveyard
+    [47] = {166, 116, 62},  -- Foothills / Crags
+    [48] = {174, 86, 44},   -- Death Mountain Summit
+    [49] = {42, 40, 50},    -- Overworld Cave Interior
+    -- NES First Quest Hyrule Dungeons 1..9 brick palettes
+    [50] = {28, 152, 160},  -- Level 1 (The Eagle): Teal
+    [51] = {52, 108, 212},  -- Level 2 (The Moon): Blue
+    [52] = {38, 164, 104},  -- Level 3 (The Manji): Sea Green
+    [53] = {206, 164, 52},  -- Level 4 (The Snake): Golden Yellow
+    [54] = {34, 130, 74},   -- Level 5 (The Lizard): Deep Green
+    [55] = {196, 130, 48},  -- Level 6 (The Dragon): Warm Amber-Gold
+    [56] = {48, 168, 122},  -- Level 7 (The Demon): Jade Green
+    [57] = {194, 200, 210}, -- Level 8 (The Lion): Pale Ash White
+    [58] = {176, 182, 196}, -- Level 9 (Death Mountain): Stone White
+    -- NES First Quest Hyrule Dungeon special room looks
+    [59] = {14, 14, 18},    -- Ganon's Dark Chamber: Pitch Black
+    [60] = {30, 32, 42},    -- Dark Dungeon Chamber
+    [61] = {236, 198, 56},  -- Triforce Sanctum: Radiant Gold
+    [62] = {236, 168, 132}, -- Princess Zelda's Chamber: Warm Rose-Gold
+    [63] = {182, 52, 56},   -- Dungeon Boss Lair: Scorched Crimson
+    [64] = {34, 98, 174},   -- Dungeon Water / Moat: Deep Blue
+    [65] = {104, 58, 30},   -- Old Man Hearth Alcove: Twin-Fire Amber
+    [66] = {52, 62, 114},   -- Underground Item Cellar: NES Blue-Brick
+    -- Iconic world thematic biomes
+    [67] = {154, 54, 42},   -- Volcanic / Hell / Abyss
+    [68] = {156, 206, 232}, -- Ice / Frost (Ice Keep, Mahn-Tor)
+    [69] = {136, 128, 206}, -- Astral Plane
+    [70] = {78, 56, 108},   -- Underdark / Drow
+  }
+  for idx, rgb in pairs(custom) do
+    pcall(setCustomEnvColor, idx, rgb[1], rgb[2], rgb[3])
+  end
+end
+
+function tocMudlet.applyStaticMarks()
+  if not setRoomChar then return end
+  for id, mark in pairs(STATIC_ROOM_MARKS) do
+    if roomExistsSafe(id) then pcall(setRoomChar, id, mark) end
+  end
+  if roomExistsSafe(4) and getRoomName then
+    local ok, name = pcall(getRoomName, 4)
+    if ok and isBankRoom(4, name) then pcall(setRoomChar, 4, "B") end
   end
 end
 
@@ -288,6 +496,66 @@ end
 -- walked before this version drew it under the overworld is put right on
 -- the next step into each room. Anything else new is placed one step from
 -- the room walked from, in the game's area.
+local function hasValue(list, target)
+  if type(list) ~= "table" then return false end
+  for _, v in ipairs(list) do
+    if v == target then return true end
+  end
+  return false
+end
+
+local function resolveRoomEnv(roomId, info)
+  local flags = type(info.flags) == "table" and info.flags or {}
+  local services = type(info.services) == "table" and info.services or {}
+  if hasValue(flags, "deathtrap") then return 34 end
+  if hasValue(flags, "jail") then return 31 end
+
+  local place = type(info.map) == "table" and info.map or nil
+  local hEnv = hyruleDungeonEnv(roomId, place and place.area or info.area,
+    place and place.z or nil, flags, nil)
+  if hEnv then return hEnv end
+
+  if tocMudlet.isDungeonRoom and tocMudlet.isDungeonRoom(roomId) then
+    local dr = tocMudlet.dungeon and tocMudlet.dungeon.rooms and tocMudlet.dungeon.rooms[roomId]
+    if dr and DUNGEON_KIND_ENV[dr.kind] then return DUNGEON_KIND_ENV[dr.kind] end
+    return ENVIRONMENT[tostring(info.environment)] or 201
+  end
+
+  -- Preserve custom NES Hyrule Overworld biome colors baked into the atlas
+  -- (40..49) so stepping onto Lake Hylia, Death Mountain or the Graveyard
+  -- never overwrites them back to generic sector grey/green.
+  local existingEnv = nil
+  if getRoomEnv then
+    local ok, cur = pcall(getRoomEnv, roomId)
+    if ok and tonumber(cur) then existingEnv = tonumber(cur) end
+  end
+  if existingEnv and existingEnv >= 40 and existingEnv <= 48 then
+    return existingEnv
+  end
+
+  if roomId == 2401 or roomId == 3700 then return 21 end
+  if hasValue(services, "healer") then return 24 end
+  if hasValue(services, "quest") then return 26 end
+  if isBankRoom(roomId, info.name) then return 23 end
+  if hasValue(services, "shop") or hasValue(flags, "petshop") then return 22 end
+  if hasValue(services, "train") or hasValue(services, "practice") then return 25 end
+  if existingEnv == 49 then return 49 end
+  if hasValue(flags, "arena") then return 29 end
+  if hasValue(flags, "hpregen") or hasValue(flags, "manaregen") then return 27 end
+  if hasValue(flags, "safe") then return 28 end
+  if hasValue(flags, "norecall") then return 30 end
+  if hasValue(flags, "silent") then return 32 end
+  -- Keep thematic zone biomes baked into the atlas (Volcanic, Ice, Astral, Underdark).
+  if existingEnv and existingEnv >= 67 and existingEnv <= 70 then
+    return existingEnv
+  end
+  local envName = tostring(info.environment)
+  if hasValue(flags, "dark") and (envName == "inside" or envName == "underground") then
+    return 33
+  end
+  return ENVIRONMENT[envName] or 201
+end
+
 local function ensureRoom(roomId, info)
   local created = false
   local place = type(info.map) == "table" and info.map.area and info.map or nil
@@ -310,7 +578,7 @@ local function ensureRoom(roomId, info)
   end
   if setRoomName then pcall(setRoomName, roomId, tostring(info.name or roomId)) end
   if setRoomEnv then
-    pcall(setRoomEnv, roomId, ENVIRONMENT[tostring(info.environment)] or 201)
+    pcall(setRoomEnv, roomId, resolveRoomEnv(roomId, info))
   end
   return true
 end
@@ -358,6 +626,16 @@ local function markRoom(roomId, info)
     for _, role in ipairs(type(info.services) == "table" and info.services or {}) do
       mark = ROOM_MARK[role] or mark
     end
+  end
+  if not mark and tocMudlet.isDungeonRoom and tocMudlet.isDungeonRoom(roomId) then
+    local dr = tocMudlet.dungeon and tocMudlet.dungeon.rooms and tocMudlet.dungeon.rooms[roomId]
+    if dr and dr.kind then
+      local dm = { entry = "E", stairs = "v", vault = "V", shrine = "S", boss = "B" }
+      mark = dm[dr.kind]
+    end
+  end
+  if not mark then
+    mark = staticMarkFor(roomId, info.name)
   end
   pcall(setRoomChar, roomId, mark or "")
 end
@@ -2313,6 +2591,7 @@ end
 function tocMudlet.install()
   pcall(setupEnvironmentColours)
   pcall(configureMapper)
+  pcall(tocMudlet.applyStaticMarks)
   pcall(tocMudlet.loadFog)
   pcall(tocMudlet.loadNotes)
   pcall(tocMudlet.loadSettings)
@@ -2425,7 +2704,12 @@ function tocMudlet.onMapRoom()
   end
   if setRoomName then pcall(setRoomName, roomId, tostring(r.name or roomId)) end
   if setRoomEnv then
-    pcall(setRoomEnv, roomId, ENVIRONMENT[tostring(r.environment)] or 201)
+    local env = hyruleDungeonEnv(roomId, r.area, r.z, nil, r.level)
+      or ENVIRONMENT[tostring(r.environment)] or 201
+    pcall(setRoomEnv, roomId, env)
+  end
+  if setRoomChar and HYRULE_DUNGEON_CHAR[roomId] then
+    pcall(setRoomChar, roomId, HYRULE_DUNGEON_CHAR[roomId])
   end
   tocMudlet.mapBatch[roomId] = r.exits
 end
@@ -2521,7 +2805,7 @@ local function drawDungeonRoom(state, r)
   end
   if setRoomName then pcall(setRoomName, roomId, tostring(r.name or roomId)) end
   if setRoomEnv then
-    pcall(setRoomEnv, roomId, ENVIRONMENT[tostring(r.environment)] or 201)
+    pcall(setRoomEnv, roomId, DUNGEON_KIND_ENV[r.kind] or ENVIRONMENT[tostring(r.environment)] or 201)
   end
   if setRoomChar then pcall(setRoomChar, roomId, DUNGEON_MARK[r.kind] or "") end
   local old = state.rooms[roomId]
@@ -2838,7 +3122,8 @@ function tocMudlet.unfog(roomId)
   end
   if setRoomName then pcall(setRoomName, roomId, tostring(rec.name or roomId)) end
   if setRoomEnv and rec.env then pcall(setRoomEnv, roomId, rec.env) end
-  if setRoomChar and rec.char then pcall(setRoomChar, roomId, rec.char) end
+  local mark = rec.char or staticMarkFor(roomId, rec.name)
+  if setRoomChar and mark then pcall(setRoomChar, roomId, mark) end
   local ownDoors = rec.doors or {}
   for direction, target in pairs(rec.exits or {}) do
     target = tonumber(target)
@@ -3123,6 +3408,7 @@ end
 function tocMudlet.onMapReplaced()
   pcall(setupEnvironmentColours)
   pcall(configureMapper)
+  pcall(tocMudlet.applyStaticMarks)
   tocMudlet.fog = {}
   tocMudlet.viewRoom = nil
   tocMudlet.applyFog()
@@ -3145,7 +3431,7 @@ end
 -- compounds into clean sub-areas in 1.5.28 (layout 4). In 1.5.29 (owner,
 -- Dec 9, 2026), an outdated profile automatically backs up its current map
 -- and loads the new atlas unless the player opted out with `tocgui atlas manual`.
-tocMudlet.ATLAS_LAYOUT = "9"
+tocMudlet.ATLAS_LAYOUT = "10"
 
 function tocMudlet.noteAtlasLayout()
   if tocMudlet.atlasLayoutNoted or tocMudlet.atlasPending or not getMapUserData then return end

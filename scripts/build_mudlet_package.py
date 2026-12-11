@@ -43,6 +43,192 @@ SECTOR_COLOURS = {
     6: 12, 7: 4, 8: 6, 9: 14, 10: 3, 11: 8,
 }
 
+# Custom environment IDs shared between toc-world-map.xml and TimesOfChaos.xml:
+#   21..34: Recall hubs, town services, and safety/danger flags
+#   35..39: Random Dungeon special rooms (entry, stairs, vault, shrine, boss)
+#   40..49: NES First Quest Hyrule Overworld biomes & caves
+#   50..58: NES First Quest Hyrule Dungeons 1..9 wall palettes
+#   59..66: NES First Quest Hyrule Dungeon special room looks (Ganon black, dark,
+#           Triforce gold, Zelda rose-gold, boss crimson, water moat, hearth, cellar)
+#   67..70: Iconic world thematic zones (Volcanic/Hell, Ice/Frost, Astral, Underdark)
+EXTRA_ENVIRONMENTS = {
+    21: ("Recall Hub",            15),
+    22: ("Shop",                  11),
+    23: ("Bank",                   3),
+    24: ("Healer",                10),
+    25: ("Trainer / Guild",       12),
+    26: ("Quest Master",          14),
+    27: ("Regen Shrine",           6),
+    28: ("Safe Sanctuary",         6),
+    29: ("Arena",                  9),
+    30: ("No-Recall Zone",         5),
+    31: ("Jail",                   1),
+    32: ("Silent Room",            5),
+    33: ("Dark Interior",          8),
+    34: ("Death Trap",             9),
+    35: ("Dungeon Entry",         12),
+    36: ("Dungeon Stairs",        14),
+    37: ("Dungeon Vault",         11),
+    38: ("Dungeon Shrine",        13),
+    39: ("Dungeon Boss",           9),
+    40: ("Hyrule Water",          12),
+    41: ("Hyrule Shore",          14),
+    42: ("Hyrule Meadow",         10),
+    43: ("Hyrule Forest",          2),
+    44: ("Hyrule Lost Woods",      2),
+    45: ("Hyrule Sand",           11),
+    46: ("Hyrule Graveyard",       7),
+    47: ("Hyrule Foothills",       3),
+    48: ("Hyrule Death Mountain",  1),
+    49: ("Hyrule Cave",            8),
+    50: ("Hyrule L1 (Eagle)",      6),
+    51: ("Hyrule L2 (Moon)",      12),
+    52: ("Hyrule L3 (Manji)",     10),
+    53: ("Hyrule L4 (Snake)",     11),
+    54: ("Hyrule L5 (Lizard)",     2),
+    55: ("Hyrule L6 (Dragon)",     3),
+    56: ("Hyrule L7 (Demon)",     10),
+    57: ("Hyrule L8 (Lion)",      15),
+    58: ("Hyrule L9 (Death Mtn)",  7),
+    59: ("Hyrule Ganon Chamber",   0),
+    60: ("Hyrule Dark Chamber",    8),
+    61: ("Hyrule Triforce Room",  11),
+    62: ("Hyrule Zelda Chamber",  13),
+    63: ("Hyrule Boss Chamber",    9),
+    64: ("Hyrule Dungeon Water",   4),
+    65: ("Hyrule Hearth Alcove",   1),
+    66: ("Hyrule Cellar",          4),
+    67: ("Volcanic / Hell",        1),
+    68: ("Ice / Frost",           14),
+    69: ("Astral Plane",          13),
+    70: ("Underdark",              5),
+}
+
+HUB_VNUMS = frozenset({2401, 3700})
+BANK_VNUMS = frozenset({4, 9621})
+
+THEMATIC_AREA_ENV = {
+    "hell.are": 67,
+    "firenewt.are": 67,
+    "ashen_wastes.are": 67,
+    "abyss.are": 67,
+    "icekeep.are": 68,
+    "mahntor.are": 68,
+    "astral.are": 69,
+    "drow1.are": 70,
+    "underdrk.are": 70,
+}
+
+# NES Legend of Zelda (First Quest) Overworld biome per 16x8 coordinate (A1..P8):
+# 40=Water/Islands/River/Ponds/Falls, 41=Lake Hylia Shores & Eastern Coast,
+# 42=Meadow, 43=Forest, 44=Lost Woods, 45=Sand/Dunes, 46=Graveyard,
+# 47=Foothills/Crags, 48=Death Mountain summit.
+HYRULE_OVERWORLD_WATER = frozenset({
+    "K8", "P6", "H5", "I5", "J5", "C4", "D4", "E4", "F4", "E3", "F2", "J2", "K2",
+})
+HYRULE_OVERWORLD_SHORE = frozenset({
+    "M6", "N6", "O6", "M5", "N5", "O5", "P5",
+    "G4", "H4", "I4", "M4", "P4", "F3", "G3", "P3", "P2", "P1",
+})
+HYRULE_OVERWORLD_GRAVEYARD = frozenset({"A6", "B6", "A5", "B5", "A4", "B4"})
+HYRULE_OVERWORLD_LOST_WOODS = frozenset({"B2", "B3", "C3"})
+HYRULE_OVERWORLD_SAND = frozenset({
+    "F1", "L1", "M1", "E5", "K5", "L5", "J6", "K6", "L6",
+})
+HYRULE_OVERWORLD_FOOTHILLS = frozenset({
+    "A7", "B7", "C7", "D7", "E7", "F7", "G7", "H7",
+    "I7", "J7", "K7", "L7", "M7", "N7", "O7", "P7",
+    "C6", "D6", "C5", "D5", "A3", "A2", "K4", "G1", "J1", "K1",
+})
+HYRULE_OVERWORLD_FOREST = frozenset({
+    "B1", "C1", "D1", "E1", "C2", "D2", "L2", "M2", "N2", "O2",
+    "D3", "L3", "M3", "N3", "O3", "L4", "N4", "O4",
+})
+
+
+def _hyrule_overworld_envs() -> dict[int, int]:
+    """Map every Hyrule Overworld screen vnum (30200..30327) to its NES biome env ID."""
+    manifest = json.loads((ROOT / "data" / "hyrule_first_quest.json")
+                          .read_text(encoding="utf-8"))
+    out: dict[int, int] = {}
+    for entry in manifest["overworld"]["rooms"]:
+        coord = entry["coordinate"]
+        vnum = int(entry["vnum"])
+        row = int(coord[1:])
+        if coord in HYRULE_OVERWORLD_WATER:
+            out[vnum] = 40
+        elif coord in HYRULE_OVERWORLD_SHORE:
+            out[vnum] = 41
+        elif coord in HYRULE_OVERWORLD_GRAVEYARD:
+            out[vnum] = 46
+        elif row == 8:
+            out[vnum] = 48
+        elif coord in HYRULE_OVERWORLD_FOOTHILLS:
+            out[vnum] = 47
+        elif coord in HYRULE_OVERWORLD_SAND:
+            out[vnum] = 45
+        elif coord in HYRULE_OVERWORLD_LOST_WOODS:
+            out[vnum] = 44
+        elif coord in HYRULE_OVERWORLD_FOREST:
+            out[vnum] = 43
+        else:
+            out[vnum] = 42
+    # Lost Woods / Lost Hills puzzle stages (30750..30755)
+    for vnum in (30750, 30751, 30752):
+        out[vnum] = 44
+    for vnum in (30753, 30754, 30755):
+        out[vnum] = 47
+    return out
+
+
+def _room_environment(vnum: int, room, flags: set[str], services: set[str],
+                      hyrule_ow: dict[int, int]) -> int:
+    """Resolve the Mudlet environment ID for a room on the prebuilt world atlas."""
+    # Hyrule Overworld keeps its authentic NES First Quest screen palette
+    # (water, shore, graveyard, Death Mountain, foothills, sand, forest, meadow).
+    if vnum in hyrule_ow:
+        return hyrule_ow[vnum]
+    if room.area_file == "hyrule.are":
+        # Overworld caves & grottos: shops get Shop gold, other caves NES dark cave.
+        if "shop" in services:
+            return 22
+        return 49
+
+    if "deathtrap" in flags:
+        return 34
+    if "jail" in flags:
+        return 31
+    if vnum in HUB_VNUMS:
+        return 21
+    if "healer" in services:
+        return 24
+    if "quest" in services:
+        return 26
+    if vnum in BANK_VNUMS:
+        return 23
+    if "shop" in services or "pet_shop" in flags:
+        return 22
+    if "train" in services or "practice" in services:
+        return 25
+    if "arena" in flags:
+        return 29
+    if "hp_regen" in flags or "mana_regen" in flags:
+        return 27
+    if "safe" in flags:
+        return 28
+    if "no_recall" in flags:
+        return 30
+    if "silent" in flags:
+        return 32
+
+    sector = sector_index(room)
+    thematic = THEMATIC_AREA_ENV.get(room.area_file)
+    if thematic is not None and sector not in (6, 7, 8):
+        return thematic
+    if "dark" in flags and sector in (0, 11):
+        return 33
+    return sector + 1
+
 
 def secret_exits(parser):
     """Every exit a player finds secret: (room vnum, direction).
@@ -69,22 +255,39 @@ def secret_exits(parser):
     return hidden
 
 
-def load_world_rooms():
-    """Every room in the shipped world, grouped into Mudlet areas.
-
-    One Mudlet area per .are file. Mud School keeps area id 1 so an existing
-    profile that already mapped it does not have its rooms shuffled into a
-    different area; everything else is numbered by file name, which keeps the
-    output byte-identical between runs and between machines.
-    """
+def _load_world_data():
+    """Parse committed world rooms, areas, and static room flags/services."""
     sys.path.insert(0, str(ROOT))
     from webadmin.area_parser import (  # pylint: disable=import-outside-toplevel
-        ROOM_FLAGS, AreaParser, decode_flags)
+        ACT_FLAGS, ROOM_FLAGS, AreaParser, decode_flags)
 
     # Only what is committed: an area built in game (area/built/) changes
     # with every state sync, and a committed map must never depend on it.
     parser = AreaParser(ROOT / "area")
     parser.parse_all(built=False)
+
+    room_flags_map: dict[int, set[str]] = {}
+    room_services_map: dict[int, set[str]] = {}
+    for vnum, room in parser.rooms.items():
+        room_flags_map[vnum] = set(decode_flags(room.room_flags, ROOM_FLAGS))
+        svcs: set[str] = set()
+        for mob_vnum in room.mobs:
+            mob = parser.mobiles.get(mob_vnum)
+            if mob is None:
+                continue
+            if mob_vnum in parser.shopkeepers:
+                svcs.add("shop")
+            acts = set(decode_flags(mob.act_flags, ACT_FLAGS))
+            if "is-healer" in acts:
+                svcs.add("healer")
+            if "questmaster" in acts:
+                svcs.add("quest")
+            if "train" in acts:
+                svcs.add("train")
+            if "practice" in acts:
+                svcs.add("practice")
+        if svcs:
+            room_services_map[vnum] = svcs
 
     # Death traps stay off the starter map: you should find one the hard
     # way, not read it off the atlas. Exits into them are dropped with them
@@ -408,6 +611,18 @@ def load_world_rooms():
         areas.append((next_id, sub_title, sub_members))
         next_id += 1
 
+    return rooms, areas, room_flags_map, room_services_map
+
+
+def load_world_rooms():
+    """Every room in the shipped world, grouped into Mudlet areas.
+
+    One Mudlet area per .are file. Mud School keeps area id 1 so an existing
+    profile that already mapped it does not have its rooms shuffled into a
+    different area; everything else is numbered by file name, which keeps the
+    output byte-identical between runs and between machines.
+    """
+    rooms, areas, _flags, _services = _load_world_data()
     return rooms, areas
 
 
@@ -1147,7 +1362,8 @@ def layout_area(rooms):
 
 
 def build_map_bytes() -> bytes:
-    rooms, areas = load_world_rooms()
+    rooms, areas, room_flags_map, room_services_map = _load_world_data()
+    hyrule_ow = _hyrule_overworld_envs()
 
     # Each Mudlet area has an independent coordinate space, so lay every area
     # out on its own. Sharing one space would push later areas thousands of
@@ -1180,11 +1396,16 @@ def build_map_bytes() -> bytes:
 
     for vnum in sorted(rooms):
         room = rooms[vnum]
-        sector = sector_index(room)
+        env_id = _room_environment(
+            vnum, room,
+            room_flags_map.get(vnum, set()),
+            room_services_map.get(vnum, set()),
+            hyrule_ow,
+        )
         x, y, z = coordinates[vnum]
         lines.append(
             f"  <room id={quoteattr(str(vnum))} area=\"{area_of[vnum]}\" "
-            f"title={quoteattr(room_title(room))} environment={quoteattr(str(sector + 1))}>"
+            f"title={quoteattr(room_title(room))} environment={quoteattr(str(env_id))}>"
         )
         lines.append(f'   <coord x="{x}" y="{y}" z="{z}" />')
         for room_exit in sorted(room.exits, key=lambda item: item.direction):
@@ -1203,6 +1424,12 @@ def build_map_bytes() -> bytes:
         lines.append(
             f'  <environment id="{sector + 1}" name={quoteattr(SECTOR_NAMES[sector])} '
             f'color="{SECTOR_COLOURS[sector]}" />'
+        )
+    for env_id in sorted(EXTRA_ENVIRONMENTS):
+        env_name, env_colour = EXTRA_ENVIRONMENTS[env_id]
+        lines.append(
+            f'  <environment id="{env_id}" name={quoteattr(env_name)} '
+            f'color="{env_colour}" />'
         )
     lines.extend((" </environments>", "</map>", ""))
     data = "\n".join(lines).encode("utf-8")

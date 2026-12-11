@@ -400,6 +400,48 @@ class HyruleDungeonAreaTests(unittest.TestCase):
                       "Room.Info's area must not move a room the atlas placed")
         self.assertIn('setConfig, "showUpperLowerLevels"', package)
 
+    def test_layout10_nes_hyrule_and_world_special_colours(self) -> None:
+        """2026-12-10 (layout 10): NES First Quest Hyrule overworld biomes and
+        world-wide special room colors (hubs, services, flags, thematic zones)
+        are baked into toc-world-map.xml and declared in <environments>."""
+        root = ElementTree.fromstring(BUILDER.build_map_bytes())
+        envs = {int(e.attrib["id"]): e.attrib["name"]
+                for e in root.find("environments").findall("environment")}
+        for expected_id in range(21, 71):
+            self.assertIn(expected_id, envs, f"missing environment {expected_id}")
+
+        room_env = {int(r.attrib["id"]): int(r.attrib["environment"])
+                    for r in root.find("rooms").findall("room")}
+        # NES First Quest Hyrule Overworld landmarks
+        self.assertEqual(room_env[30271], 40, "H5 Eagle's Gate is NES water blue")
+        self.assertEqual(room_env[30253], 40, "F4 Isle of the Snake is NES water blue")
+        self.assertEqual(room_env[30250], 40, "C4 Still Pond is NES water blue")
+        self.assertEqual(room_env[30322], 40, "K8 White Sword Falls is NES water blue")
+        self.assertEqual(room_env[30215], 41, "P1 Southeast Coast is NES shore blue")
+        self.assertEqual(room_env[30255], 41, "H4 Lake Hylia South Shore is NES shore blue")
+        self.assertEqual(room_env[30200], 42, "H1 Start screen is NES meadow green")
+        self.assertEqual(room_env[30205], 43, "E1 Grove of the Manji is NES forest green")
+        self.assertEqual(room_env[30217], 44, "B2 Lost Woods is deep Lost Woods green")
+        self.assertEqual(room_env[30212], 45, "M1 Leever Dunes is NES sand/tan")
+        self.assertEqual(room_env[30280], 46, "A6 Old Graveyard is NES graveyard grey")
+        self.assertEqual(room_env[30307], 47, "L7 Lost Hills is NES brown foothills")
+        self.assertEqual(room_env[30317], 48, "F8 Spectacle Rock is NES Death Mountain")
+        self.assertEqual(room_env[30330], 49, "Overworld hint cave is NES cave charcoal")
+
+        # World-wide hubs, town services, flags, and thematic zones
+        self.assertEqual(room_env[2401], 21, "Center of Oak Tree Square is Recall Hub")
+        self.assertEqual(room_env[3700], 21, "Mud School entrance is Recall Hub")
+        self.assertEqual(room_env[4], 23, "Dresden Bank is Bank bronze")
+        self.assertEqual(room_env[9621], 23, "New Thalos Bank is Bank bronze")
+        self.assertEqual(room_env[2488], 22, "Dresden Bakery is Shop amber")
+        self.assertEqual(room_env[2562], 22, "Exotic Pet Shop is Shop amber")
+        self.assertEqual(room_env[3718], 22, "Mud School store is Shop amber")
+        self.assertEqual(room_env[4208], 24, "Temple of Devota altar is Healer emerald")
+        self.assertEqual(room_env[3758], 25, "Mud School Training Room is Trainer indigo")
+        self.assertEqual(room_env[3759], 25, "Mud School Guild Room is Trainer indigo")
+        self.assertEqual(room_env[2497], 26, "Questmaster's Globe is Quest cyan")
+        self.assertEqual(room_env[3], 31, "The Jail cell is Jail rust")
+
 
 if __name__ == "__main__":
     unittest.main()

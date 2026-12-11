@@ -89,6 +89,15 @@ Mudlet's reviewers tested the package and asked for two things:
   Bank, Exotic Pet Shop, South Wall Roads, Mayor's Office, and Oracle's Sanctum
   out of `limbo.are` back into Dresden, places each disconnected satellite on
   its own floor, and stops click-to-walk from retrying a known-locked door twice.
+- **1.5.36 (2026-12-10):** Layout 10 adds authentic NES Legend of Zelda First
+  Quest room colors across Hyrule's Overworld (water, shores/coast, graveyard,
+  Death Mountain, foothills, sand, forest, Lost Woods, meadow, caves) with
+  numbered dungeon entrance marks (`1`–`9`), NES First Quest dungeon brick
+  palettes for Levels 1–9 plus special dungeon room looks (pitch-black Ganon's
+  chamber, dark rooms, Triforce gold, Princess Zelda rose-gold, boss crimson,
+  water moats, Old Man hearths, blue-brick cellars), Random Dungeon room-kind
+  colors (`entry`/`stairs`/`vault`/`shrine`/`boss`), and world-wide special room
+  coloring for recall hubs, town services, safety/danger flags, and iconic zones.
 
 ## Status: 2026-11-07
 

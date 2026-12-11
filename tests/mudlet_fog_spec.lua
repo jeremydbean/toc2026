@@ -849,6 +849,96 @@ tocMudlet.noteCommand("somewhere")
 check("no room, no note", table.concat(said):find("Walk somewhere first") ~= nil)
 cecho = realCecho
 
+-- Layout 10 (1.5.36): NES First Quest Hyrule dungeon & special room colors,
+-- overworld biome preservation + dungeon entrance marks (1..9), and world
+-- service/flag coloring.
+gmcp.Hyrule = { MapRoom = { num = 30401, level = 1, name = "Level 1: Eagle Gate",
+  area = "Hyrule: Level 1 (The Eagle)", environment = "underground", x = 2, y = 0, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("L1 Eagle Gate gets NES teal env 50 and E mark",
+  rooms[30401].env == 50 and rooms[30401].char == "E",
+  tostring(rooms[30401].env) .. "/" .. tostring(rooms[30401].char))
+
+gmcp.Hyrule = { MapRoom = { num = 30417, level = 1, name = "Level 1: Undercroft",
+  area = "Hyrule: Level 1 (The Eagle)", environment = "underground", x = 1, y = -5, z = -1, exits = {} } }
+tocMudlet.onMapRoom()
+check("L1 cellar gets NES blue-brick env 66", rooms[30417].env == 66, tostring(rooms[30417].env))
+
+gmcp.Hyrule = { MapRoom = { num = 30413, level = 1, name = "Level 1: Hall of Threefold Scorches",
+  area = "Hyrule: Level 1 (The Eagle)", environment = "underground", x = 4, y = -4, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("L1 boss room gets crimson env 63 and B mark",
+  rooms[30413].env == 63 and rooms[30413].char == "B")
+
+gmcp.Hyrule = { MapRoom = { num = 30414, level = 1, name = "Level 1: Eagle's Golden Sanctum",
+  area = "Hyrule: Level 1 (The Eagle)", environment = "underground", x = 5, y = -4, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("L1 Triforce room gets gold env 61 and T mark",
+  rooms[30414].env == 61 and rooms[30414].char == "T")
+
+gmcp.Hyrule = { MapRoom = { num = 30407, level = 1, name = "Level 1: Eagle's Ember Alcove",
+  area = "Hyrule: Level 1 (The Eagle)", environment = "underground", x = 0, y = -3, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("Old Man hearth room gets amber-charcoal env 65", rooms[30407].env == 65)
+
+gmcp.Hyrule = { MapRoom = { num = 30457, level = 4, name = "Level 4: Moat Crossing",
+  area = "Hyrule: Level 4 (The Snake)", environment = "underground", x = 1, y = -1, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("L4 moat room gets dungeon water blue env 64", rooms[30457].env == 64)
+
+gmcp.Hyrule = { MapRoom = { num = 30460, level = 4, name = "Level 4: Seeping Gallery",
+  area = "Hyrule: Level 4 (The Snake)", environment = "underground", x = 1, y = -2, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("L4 dark room gets dark chamber env 60", rooms[30460].env == 60)
+
+gmcp.Hyrule = { MapRoom = { num = 30588, level = 9, name = "Level 9: Chamber of Locked Doors",
+  area = "Hyrule: Level 9 (Death Mountain)", environment = "underground", x = 3, y = 0, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("L9 normal room gets stone white env 58", rooms[30588].env == 58)
+
+gmcp.Hyrule = { MapRoom = { num = 30607, level = 9, name = "Level 9: Ganon's Dark Chamber",
+  area = "Hyrule: Level 9 (Death Mountain)", environment = "underground", x = 2, y = -3, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("Ganon's chamber gets pitch black env 59 and G mark",
+  rooms[30607].env == 59 and rooms[30607].char == "G")
+
+gmcp.Hyrule = { MapRoom = { num = 30615, level = 9, name = "Level 9: Princess Zelda's Chamber",
+  area = "Hyrule: Level 9 (Death Mountain)", environment = "underground", x = 2, y = -4, z = 0, exits = {} } }
+tocMudlet.onMapRoom()
+check("Princess Zelda's chamber gets warm rose-gold env 62 and Z mark",
+  rooms[30615].env == 62 and rooms[30615].char == "Z")
+
+-- Walking onto a Hyrule Overworld entrance preserves its NES water blue color
+-- AND its "1" dungeon entrance mark instead of overwriting them.
+addRoom(30271)
+setRoomEnv(30271, 40)
+tocMudlet.applyStaticMarks()
+check("applyStaticMarks stamps dungeon entrance 1 on 30271", rooms[30271].char == "1")
+gmcp.Room = { Info = { num = 30271, name = "The Eagle's Gate", area = "Killum Hyrule",
+  environment = "field", exits = {} } }
+tocMudlet.onRoomInfo()
+check("walking onto 30271 preserves NES water blue env 40 and mark 1",
+  rooms[30271].env == 40 and rooms[30271].char == "1",
+  tostring(rooms[30271].env) .. "/" .. tostring(rooms[30271].char))
+
+-- World-wide special room coloring via Room.Info (hub, shop, healer, deathtrap, norecall)
+gmcp.Room = { Info = { num = 2401, name = "Center of Oak Tree Square", area = "City of Dresden",
+  environment = "city", flags = { "safe" }, services = {}, exits = {} } }
+tocMudlet.onRoomInfo()
+check("Oak Tree Square gets Recall Hub env 21 and * mark",
+  rooms[2401].env == 21 and rooms[2401].char == "*")
+
+gmcp.Room = { Info = { num = 9991, name = "Dark Pit", area = "Test",
+  environment = "inside", flags = { "deathtrap" }, services = {}, exits = {} } }
+tocMudlet.onRoomInfo()
+check("discovered deathtrap gets danger red env 34 and X mark",
+  rooms[9991].env == 34 and rooms[9991].char == "X")
+
+gmcp.Room = { Info = { num = 9992, name = "Deep Vault", area = "Test",
+  environment = "inside", flags = { "norecall" }, services = {}, exits = {} } }
+tocMudlet.onRoomInfo()
+check("no-recall room gets wine env 30", rooms[9992].env == 30)
+
 if failures > 0 then
   print(failures .. " FAILED")
   os.exit(1)

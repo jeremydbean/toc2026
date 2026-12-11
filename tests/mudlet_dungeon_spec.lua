@@ -245,6 +245,9 @@ check("the room entered is drawn", rooms[40161] and rooms[40161].area == floor1
 check("linked both ways", rooms[40160].exits.e == 40161 and rooms[40161].exits.w == 40160)
 check("the vault seen through its door is drawn and marked", rooms[40162]
   and rooms[40162].char == "V" and rooms[40162].area == floor1)
+check("entry and vault get distinct special dungeon colors",
+  rooms[40160].env == 35 and rooms[40162].env == 37,
+  tostring(rooms[40160].env) .. "/" .. tostring(rooms[40162].env))
 check("its door is locked on the map", rooms[40161].doors.s == 3)
 check("and the way to it linked", rooms[40161].exits.s == 40162)
 check("a room seen is not given exits", rooms[40162] and next(rooms[40162].exits) == nil)
