@@ -43622,3 +43622,22 @@
 1796952792	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Your stash is already as large as it goes.	-	-
 1796952792	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Your stash is already as large as it goes.	-	-
 1796952792	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Your stash is already as large as it goes.	-	-
+1796952792	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Your stash is already as large as it goes.	-	-
+1796952793	cmd	Luciano	23	4208	dresden.are	standing	97	0	-	stash	buy	Your stash is already as large as it goes.	-	-
+1796952796	area	Luciano	23	40000	dungeon.are	dresden.are	dungeon.are	29	dungeon
+1796952796	cmd	Luciano	23	40000	dungeon.are	standing	97	0	-	dungeon	return	You make your way back down to your party. // The foot of the flooded stair //   Somewhere the tide booms against stone, far off and deep.  Strands of	-	+
+1796952799	cmd	Luciano	23	40000	dungeon.are	standing	97	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1796952800	cmd	Luciano	23	40000	dungeon.are	standing	97	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796952800	cmd	Luciano	23	40000	dungeon.are	standing	97	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (7/16 cleared), 95 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 5), 1918 experience, 0 quest points.	-	+
+1796952801	cmd	Luciano	23	40000	dungeon.are	standing	97	0	-	dungeon	shrine	The shrine has warded you once on this floor already; the next floor's will ward you again.	-	-
+1796952803	cmd	Luciano	23	40000	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1796952807	cmd	Luciano	23	40000	dungeon.are	sleeping	97	0	-	restore	self		-	-
+1796952807	cmd	Luciano	23	40000	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796952808	cmd	Luciano	23	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1796952809	anomaly	Luciano	23	40000	dungeon.are	coin jump	4727500000 copper in one tick, 234784 a kill
+1796952809	laid	-	0	0	-	933	herb	52	an asparagus shoot	19112	rome.are	scatter
+1796952809	laid	-	0	0	-	934	herb	36	a belladonna plant	19115	rome.are	scatter
+1796952809	laid	-	0	0	-	935	component	73	a roper's tentacle	17250	highland.are	scatter
+1796952813	cmd	Luciano	23	40001	dungeon.are	standing	100	0	-	west		A barnacled stair landing //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.	-	+
+1796952813	cmd	Luciano	23	40001	dungeon.are	standing	100	7	-	stash	put all.drau	You put 15 things away.	-	-
+1796952814	cmd	Luciano	23	40002	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A broken statue lies on its side, half sunk in silt.	-	+
