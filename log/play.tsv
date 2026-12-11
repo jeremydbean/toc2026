@@ -44103,3 +44103,19 @@
 1796956994	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1796956994	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	compare	legg	A) Fine legguards -- Common, item level 7 // B) Grimmarch legguards -- Rare, item level 26 (worn) (+1 hidden) //                        A            B	-	+
 1796956994	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1796957013	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796957014	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	remove	grim	You stop using Grimmarch legguards.	-	-
+1796957014	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	wear	fine	You stop using Nightmail, a robe. // You wear a Fine robe on your body.	-	-
+1796957014	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	compare	leg	A) Grimmarch legguards -- Rare, item level 26 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1796957014	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1796957016	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	inventory		You are carrying: //      (Upgrade) Grimmarch legguards //      a cut sapphire	-	+
+1796957022	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796957022	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	wear	night	You stop using a Fine robe. // You wear Nightmail, a robe on your body.	-	-
+1796957023	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	wear	legg	You wear Grimmarch legguards on your legs.	-	-
+1796957023	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1796957024	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	inventory		You are carrying: //      a cut sapphire // ( 2) a scroll of plain sight	-	+
+1796957033	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	help	ident	IDENTIFY // Syntax: cast identify <object> //         identify <item>           (at Mirabel Ashgrove, for a fee)	-	+
+1796957036	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796957037	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796957038	cmd	Luciano	26	40060	dungeon.are	standing	100	0	-	down		Found for you: Emberbrow, a helm. // About the same as a Superior coif of Devota (+1 hidden). // Found for you: Sound leggings.	-	+
+1796957039	cmd	Luciano	26	40077	dungeon.are	standing	100	0	-	north		A Healing Room //   Strands of black weed hang from the ceiling, dripping.  A broken statue // lies on its side, half sunk in silt.  This is a healing room.  Nothing is	-	+
