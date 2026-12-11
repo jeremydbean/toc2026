@@ -43814,3 +43814,11 @@
 1796954326	laid	-	0	0	-	999	herb	43	a sprig of hyssop	9909	valhalla.are	scatter
 1796954326	laid	-	0	0	-	1000	herb	49	a pomegranate	9930	valhalla.are	scatter
 1796954326	laid	-	0	0	-	1001	component	68	a gorgon's horn	15070	campus.are	scatter
+1796954332	cmd	Luciano	25	40018	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796954333	cmd	Luciano	25	40018	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796954334	cmd	Luciano	25	40018	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1796954341	cmd	Luciano	25	40017	dungeon.are	standing	100	0	-	north		A weed-choked corridor //   The air is damp and heavy, and every sound echoes.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1796954341	cmd	Luciano	25	40017	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1796954342	cmd	Luciano	25	40016	dungeon.are	standing	100	0	-	north		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
+1796954343	cmd	Luciano	25	40015	dungeon.are	standing	100	0	-	north		A stair going down //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.  Worn steps lead down into deeper,	-	+
+1796954344	cmd	Luciano	25	40030	dungeon.are	standing	100	0	-	down		Found for you: an Arcane girdle. // About the same as an Arcane belt of the Owl. // Found for you: gloves of Devota.	-	+
