@@ -44352,3 +44352,16 @@
 1796960331	cmd	Luciano	27	40008	dungeon.are	standing	99	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1796960331	cmd	Luciano	27	40013	dungeon.are	standing	99	0	-	east		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
 1796960332	cmd	Luciano	27	40013	dungeon.are	standing	99	0	-	kill	foe	Your pound injures a fire newt leader. [-14] // Your pound mauls a fire newt leader. [-23] // Your pound scratches a fire newt leader. [-3]	-	-
+1796960335	cmd	Luciano	27	40013	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a fire newt leader! [-72]	-	-
+1796960336	census	-	0	0	-	herbs=129/150 components=72/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
+1796960338	cmd	Luciano	27	40013	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell scratches a fire newt leader. [-4]	-	-
+1796960340	laid	-	0	0	-	1202	herb	51	a piece of kelp	7815	valley.are	scatter
+1796960340	laid	-	0	0	-	1203	herb	42	a marjoram plant	7850	valley.are	scatter
+1796960340	laid	-	0	0	-	1204	component	79	a glass container of cobwebs	4700	dresden.are	scatter
+1796960341	cmd	Luciano	27	40013	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell devastates a fire newt leader! [-32]	-	-
+1796960343	cmd	Luciano	27	40013	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell grazes a fire newt leader. [-8]	-	-
+1796960343	got	Luciano	27	40013	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of a fire newt leader
+1796960343	coin	Luciano	27	40013	dungeon.are	+2	loot	autoloot	corpse of a fire newt leader	4730296217
+1796960343	coin	Luciano	27	40013	dungeon.are	+44	loot	(violence)	corpse of a fire newt leader	4730296261
+1796960346	cmd	Luciano	27	40013	dungeon.are	standing	99	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 26 (8/18 cleared), 78 min left. // The stair down is in A stair going down, 7 rooms away: head west from here, then go DOWN. // This run: +0.7 levels (cap 5), 1567 experience, 0 quest points.	-	+
+1796960347	cmd	Luciano	27	40008	dungeon.are	standing	99	0	-	west		A ledge above glowing rock //   The stink of sulphur hangs heavy here.  A broken anvil lies half sunk in // hardened slag.	-	+

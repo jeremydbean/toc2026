@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1796960328
+LogO 1796960340
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 34620
+Plyd 34632
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -39,10 +39,10 @@ Room 39800
 Dungeon 27 1796959021 0 0 2027
 DRenown 301 301 0 20798 8 20794 5 0 0 20798 2971 12 7 3 0 9 5 0 3 2 2 2 150 150 -
 DMastery forge 1
-HMV  808 814 1151 1367 244 256
+HMV  813 814 1086 1367 256 256
 NewGold 29
 NewPlat 4730
-NewCopp 1667
+NewCopp 1715
 NewSilv 45
 BankCP 0
 IntTime 1796875955
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 264
+AchKills 265
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,7 +106,7 @@ AchCount dungeon-bounties 5
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1796960328
+LastOut  1796960340
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1796951220
@@ -167,7 +167,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 803 1270 256
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -427,14 +427,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'bless'  26  32  -3  24          0          0
-AffD 'bless'  26  32   3  18          0          0
-AffD 'giant strength'  26  26   3   1          0          0
-AffD 'stone skin'  26  26 -40  17          0          0
-AffD 'shield'  26  34 -20  17          0          0
-AffD 'armor'  26  24 -20  17          0          0
-AffD 'sanctuary'  22  18   0   0        128          0
-AffD 'haste'  19  18   3   2    2097152          0
+AffD 'bless'  26  31  -3  24          0          0
+AffD 'bless'  26  31   3  18          0          0
+AffD 'giant strength'  26  25   3   1          0          0
+AffD 'stone skin'  26  25 -40  17          0          0
+AffD 'shield'  26  33 -20  17          0          0
+AffD 'armor'  25  23 -20  17          0          0
+AffD 'sanctuary'  21  17   0   0        128          0
+AffD 'haste'  19  17   3   2    2097152          0
 End
 
 #O
@@ -1270,6 +1270,21 @@ ExDe moth-eaten hood junk provenance~ a Moth-eaten hood, item level 26.
 Quality: junk; made for a mage.
 Found by Luciano on floor 1 of The Ember Deep (run 27), 2026-12-11; serial 1796958031000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  27
+Cost 137808
+Cond 100
+Repd 0
+Val  27 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
