@@ -104,8 +104,10 @@ env_edit() {
     ( umask 077
       grep -v "^$key=" "$WEB_ENV" > "$tmp" || true
       [ "$action" = remove ] || printf '%s=%s\n' "$key" "$value" >> "$tmp" )
-    chown --reference="$WEB_ENV" "$tmp" 2>/dev/null || true
-    chmod --reference="$WEB_ENV" "$tmp"
+    # stat -c is GNU, stat -f BSD: the tests run this on a Mac too.
+    chown "$(stat -c %u:%g "$WEB_ENV" 2>/dev/null || stat -f %u:%g "$WEB_ENV")" \
+        "$tmp" 2>/dev/null || true
+    chmod "$(stat -c %a "$WEB_ENV" 2>/dev/null || stat -f %Lp "$WEB_ENV")" "$tmp"
     mv -f "$tmp" "$WEB_ENV"
 }
 
