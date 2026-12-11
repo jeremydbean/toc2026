@@ -43696,3 +43696,20 @@
 1796952866	cmd	Luciano	24	40017	dungeon.are	standing	97	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (9/16 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 5), 2440 experience, 0 quest points.	-	+
 1796952867	cmd	Luciano	24	40017	dungeon.are	standing	97	0	-	cast	'bless'	You feel righteous.	-	-
 1796952870	cmd	Luciano	24	40016	dungeon.are	standing	97	0	-	north		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
+1796952871	cmd	Luciano	24	40016	dungeon.are	standing	97	0	-	cast	'icicle' foe	Your icicle DISEMBOWELS the triton sergeant! [-41]	-	-
+1796952874	cmd	Luciano	24	40016	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ the triton sergeant! [-87]	-	-
+1796952876	coin	Luciano	24	40016	dungeon.are	+2	loot	autoloot	corpse of the triton sergeant	4730294612
+1796952876	coin	Luciano	24	40016	dungeon.are	+42	loot	cast	corpse of the triton sergeant	4730294654
+1796952876	cmd	Luciano	24	40016	dungeon.are	fighting	96	1	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ the triton sergeant! [-88] // The triton sergeant is DEAD!! // You receive 216 experience points (108 of them rested).	-	+
+1796952879	cmd	Luciano	24	40016	dungeon.are	standing	96	0	-	dungeon		The Sunken Halls, floor 1 of 4 at level 23 (10/16 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 5), 2656 experience, 0 quest points.	-	+
+1796952880	cmd	Luciano	24	40015	dungeon.are	standing	96	0	-	north		A stair going down //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.  Worn steps lead down into deeper,	-	+
+1796952880	cmd	Luciano	24	40015	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1796952881	cmd	Luciano	24	40015	dungeon.are	standing	96	0	-	cast	'icicle' foe	Your icicle maims Sorrel the Bone Warden! [-35]	-	-
+1796952884	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Sorrel the Bone Warden! [-111]	-	-
+1796952886	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle injures Sorrel the Bone Warden. [-15]	-	-
+1796952889	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Sorrel the Bone Warden! [-87]	-	-
+1796952892	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle mauls Sorrel the Bone Warden. [-21]	-	-
+1796952895	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Sorrel the Bone Warden! [-104]	-	-
+1796952898	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Sorrel the Bone Warden! [-77]	-	-
+1796952901	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Sorrel the Bone Warden! [-102]	-	-
+1796952904	cmd	Luciano	24	40015	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your icicle DISEMBOWELS Sorrel the Bone Warden! [-42]	-	-
