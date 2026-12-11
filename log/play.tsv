@@ -44016,3 +44016,21 @@
 1796956621	laid	-	0	0	-	1086	herb	42	a marjoram plant	20509	emerald.are	scatter
 1796956621	laid	-	0	0	-	1087	herb	52	an asparagus shoot	20507	emerald.are	scatter
 1796956621	laid	-	0	0	-	1088	component	76	a vial of dragons blood	6346	arac.are	scatter
+1796956655	cmd	Luciano	25	40040	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1796956656	cmd	Luciano	25	40040	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796956657	cmd	Luciano	25	40040	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1796956662	cmd	Luciano	25	40048	dungeon.are	standing	100	0	-	south		A flooded passage //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
+1796956662	cmd	Luciano	25	40048	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1796956663	cmd	Luciano	25	40048	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ the triton councellor! [-89]	-	-
+1796956666	cmd	Luciano	25	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls the triton councellor. [-22]	-	-
+1796956669	cmd	Luciano	25	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the triton councellor! [-64]	-	-
+1796956671	cmd	Luciano	25	40048	dungeon.are	fighting	100	0	fight	who		[25 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1796956672	cmd	Luciano	25	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates the triton councellor! [-30]	-	-
+1796956673	level	Luciano	26	40048	dungeon.are	25	26	M	0	57252	2456	(violence)
+1796956673	got	Luciano	26	40048	dungeon.are	39830	a Battleworn cape	armor	26	265408	autoloot	corpse of the triton councellor
+1796956673	coin	Luciano	26	40048	dungeon.are	+2	loot	autoloot	corpse of the triton councellor	4730295506
+1796956673	coin	Luciano	26	40048	dungeon.are	+48	loot	(violence)	corpse of the triton councellor	4730295554
+1796956675	cmd	Luciano	26	40048	dungeon.are	standing	99	0	-	dungeon		The Sunken Halls, floor 2 of 4 at level 25 (13/18 cleared), 30 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.0 levels (cap 5), 6652 experience, 90 quest points.	-	+
+1796956675	cmd	Luciano	26	40048	dungeon.are	standing	99	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1796956675	cmd	Luciano	26	40049	dungeon.are	standing	99	0	-	east		A drowned chapel //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
+1796956676	cmd	Luciano	26	40049	dungeon.are	standing	99	0	-	kill	foe	Your pound injures the triton councellor. [-16] // Your pound injures the triton councellor. [-15] // The triton councellor parries your attack.	-	-
