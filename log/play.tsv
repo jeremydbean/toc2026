@@ -44092,3 +44092,10 @@
 1796956883	laid	-	0	0	-	1103	component	61	a mummy's wrapping	29460	world.are	scatter
 1796956930	laid	-	0	0	-	1104	herb	41	a sprig of mistletoe	4511	dresden.are	scatter
 1796956930	laid	-	0	0	-	1105	herb	53	a huckleberry	4603	dresden.are	scatter
+1796956960	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796956960	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	wear	grim	You stop using Fine legguards. // You wear Grimmarch legguards on your legs.	-	-
+1796956960	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a cut sapphire // ( 2) a scroll of plain sight	-	+
+1796956960	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1796956976	cmd	Luciano	26	40051	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1796956976	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	compare	fine	A) a Fine robe -- Common, item level 23 // B) Nightmail, a robe -- Rare, item level 13 (worn) //                        A            B	-	+
+1796956976	cmd	Luciano	26	40051	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
