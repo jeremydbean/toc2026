@@ -45656,3 +45656,19 @@
 1797044004	cmd	Alaric	57	40025	dungeon.are	fighting	84	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Bryndis the Last Guard. // Your tentacle injures Bryndis the Last Guard. [-15]	-	+
 1797044007	laid	-	0	0	-	1235	herb	44	a sprig of aconite	24152	coven.are	scatter
 1797044007	laid	-	0	0	-	1236	component	62	a nightmare's hoof clipping	2434	dresden.are	scatter
+1797044016	cmd	Alaric	57	40025	dungeon.are	standing	84	0	-	look	i cor	A stinking corpse contains: //      a Sound robe	-	-
+1797044018	got	Alaric	57	40025	dungeon.are	39823	a Sound robe	armor	57	15412914	get	a stinking corpse
+1797044018	cmd	Alaric	57	40025	dungeon.are	standing	84	0	-	get	all cor	You get a Sound robe from a stinking corpse. // Not an upgrade: -5% toughness over Divine Breast Plate.	-	-
+1797044019	cmd	Alaric	57	40025	dungeon.are	standing	84	0	-	look		A stair going down //   The air is damp and heavy, and every sound echoes.  Strands of black weed // hang from the ceiling, dripping.  Worn steps lead down into deeper,	-	+
+1797044020	cmd	Alaric	57	40030	dungeon.are	standing	84	0	-	down		Found for you: a Sturdy kite shield. // Not an upgrade: -2% toughness over The Shield of the Round Table.. // Found for you: a Frayed girdle.	-	+
+1797044028	cmd	Alaric	57	40031	dungeon.are	standing	84	0	-	west		A Healing Room //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.  This is a healing room.	-	+
+1797044029	cmd	Alaric	57	40035	dungeon.are	standing	84	0	-	west		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  A faint	-	+
+1797044031	cmd	Alaric	57	40035	dungeon.are	standing	84	0	-	west		A giant squid lunges into your path before you can get away! // You parry a giant squid's attack.	-	-
+1797044031	refused	Alaric	57	40035	dungeon.are	fighting	84	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797044033	cmd	Alaric	57	40035	dungeon.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle *** DEVASTATES *** a giant squid! [-64]	-	+
+1797044036	cmd	Alaric	57	40035	dungeon.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle MANGLES a giant squid! [-53]	-	+
+1797044039	coin	Alaric	57	40035	dungeon.are	+2	loot	autogold	corpse of a giant squid	32395203366
+1797044041	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	west		A temple hall knee-deep in water //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
+1797044042	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	north		A giant squid lunges into your path before you can get away! // You parry a giant squid's attack.	-	-
+1797044042	refused	Alaric	57	40039	dungeon.are	fighting	84	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797044044	cmd	Alaric	57	40039	dungeon.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle mauls a giant squid. [-22]	-	+
