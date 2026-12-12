@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797047483
+LogO 1797047547
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,21 +51,21 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 705332
+Plyd 705396
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 69 253 53
-MeleeRatio 1092 253
+SkillDamage 63 254 53
+MeleeRatio 1081 254
 Scro 22
 Room 39800
 Dungeon 29 1797047437 20799 57 6799
-DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 26 6 1 0 9 3 0 1 20 3 -
+DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 27 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  7892 9475 2965 2965 2110 2110
+HMV  7781 9475 2965 2965 2110 2110
 NewGold 45
 NewPlat 1967
-NewCopp 145
+NewCopp 147
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -74,7 +74,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 287
+AchKills 288
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -135,8 +135,8 @@ AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797047483
-Rested 26686 0
+LastOut  1797047547
+Rested 26573 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -148,7 +148,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 661
 QuestStrk 2
-Exp  157089
+Exp  157428
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -1557,6 +1557,36 @@ ExDe legguards breas magic provenance~ legguards of Breas, item level 53.
 Quality: magic; made for a thief.
 Found by Astarte on floor 2 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797047433000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
