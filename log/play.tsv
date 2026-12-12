@@ -45947,3 +45947,21 @@
 1797044760	cmd	Alaric	57	40094	dungeon.are	standing	47	0	-	east		The carnivourous whale lunges into your path before you can get away! // You dodge the carnivourous whale's attack.	-	-
 1797044761	cmd	Alaric	57	40094	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle decimates the carnivourous whale! [-26]	-	+
 1797044764	cmd	Alaric	57	40094	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle DISMEMBERS the carnivourous whale! [-47]	-	+
+1797044767	coin	Alaric	57	40094	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32435203410
+1797044767	cmd	Alaric	57	40094	dungeon.are	fighting	47	1	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle DISEMBOWELS the carnivourous whale! [-43]	-	+
+1797044775	cmd	Alaric	57	40098	dungeon.are	standing	47	0	-	east		A Healing Room //   The air is damp and heavy, and every sound echoes.  Cold water swirls // about your knees, smelling of salt and rot.  This is a healing room.	-	+
+1797044783	cmd	Alaric	57	40098	dungeon.are	standing	47	0	-	group		Alaric's group: // [57 Monk ] Alaric           3561/7520 hp 5649/14175 mana 5296/5315 mv 252749 xp	-	-
+1797044784	cmd	Alaric	57	40098	dungeon.are	standing	47	0	-	affect		You are affected by: // Spell: 'empower' modifies experience by 50 for 37 hours. // Spell: 'empower' modifies armor class by -100 for 37 hours.	-	+
+1797044787	cmd	Alaric	57	40098	dungeon.are	standing	47	0	-	group		Alaric's group: // [57 Monk ] Alaric           3561/7520 hp 5649/14175 mana 5296/5315 mv 252749 xp	-	-
+1797044788	cmd	Alaric	57	40099	dungeon.are	standing	47	0	-	east		A collapsed sea cave //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797044789	cmd	Alaric	57	40099	dungeon.are	standing	47	0	-	east		A morkoth lunges into your path before you can get away! // You parry a morkoth's attack.	-	-
+1797044790	cmd	Alaric	57	40099	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle MASSACRES a morkoth! [-49]	-	+
+1797044793	cmd	Alaric	57	40099	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle hits a morkoth. [-10]	-	+
+1797044799	coin	Alaric	57	40099	dungeon.are	+2	loot	autogold	corpse of a morkoth	32435203412
+1797044799	cmd	Alaric	57	40099	dungeon.are	standing	47	0	-	cast		You call forth the power of the earth!	-	-
+1797044802	laid	-	0	0	-	1345	herb	40	a clove	28169	azeroth.are	scatter
+1797044802	laid	-	0	0	-	1346	component	65	a dragon's scale	29377	voyage.are	scatter
+1797044804	cmd	Alaric	57	40100	dungeon.are	standing	47	0	-	east		A coral-crusted gallery //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.	-	+
+1797044805	cmd	Alaric	57	40101	dungeon.are	standing	47	0	-	east		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1797044806	cmd	Alaric	57	40102	dungeon.are	standing	47	0	-	east		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1797044807	cmd	Alaric	57	40103	dungeon.are	standing	47	0	-	east		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
