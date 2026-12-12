@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048709
+LogO 1797048752
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  69
-Plyd 706558
+Plyd 706601
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -88,13 +88,14 @@ SkillDamage 0 2 9
 MeleeRatio 259 2
 Scro 22
 Room 39800
-Dungeon 30 1797049384 20799 67 6799
-DRenown 199 199 0 20799 18 20793 4 0 0 20799 2971 5 2 35 35 6 1 0 9 3 3 1 20 6 -
+Dungeon 0 1797049384 20799 67 567
+DRenown 258 258 0 20799 47 20799 5 0 0 20799 2971 7 2 35 35 6 1 1 9 3 3 1 20 7 -
 DMastery cave 1
-HMV  143 143 218 396 80 156
+DMastery drowned 1
+HMV  143 143 218 396 70 156
 NewGold 45
 NewPlat 1967
-NewCopp 313
+NewCopp 324
 NewSilv 110
 BankCP 0
 IntTime 1796964091
@@ -103,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 374
+AchKills 380
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -153,24 +154,28 @@ Achv boss-first 1796598444
 Achv deathless 1796598444
 Achv solo 1796598444
 Achv no-shrine 1796598444
+Achv fast-normal 1797048751
 Achv loot-magic 1796339281
+Achv loot-epic 1797048751
 Achv gem-first 1796350726
 Achv gem-perfect 1796350726
 Achv theme-cave 1796598444
+Achv theme-drowned 1797048751
 Achv bounty-first 1796585151
 Achv top-of-the-board 1796598444
 Achv champion-pack 1796591720
 Achv rare-elite 1796580862
 Achv mimic 1796339664
-AchCount dungeon-runs 1
-AchCount dungeon-floors 12
-AchCount dungeon-bosses 1
-AchCount dungeon-bounties 4
+AchCount dungeon-runs 2
+AchCount dungeon-floors 13
+AchCount dungeon-bosses 2
+AchCount dungeon-epics 1
+AchCount dungeon-bounties 5
 AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048709
+LastOut  1797048752
 Rested 2785 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
@@ -181,9 +186,9 @@ SesKill  1
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 881
+QuestPnts 904
 QuestStrk 2
-Exp  19740
+Exp  19879
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -2341,6 +2346,146 @@ Cond 100
 Repd 0
 Val  9 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine mantle common~
+ShD  a Fine mantle~
+Desc A Fine mantle lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+ExDe fine mantle common provenance~ a Fine mantle, item level 9.
+Quality: common; made for a warrior.
+Found by Astarte on floor 4 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048720000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name stout mace magic~
+ShD  a Stout mace~
+Desc A Stout mace lies here.~
+ExtF 64
+Wear -1
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+Val  4 1 8 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 9 -1 8 13 0 0
+ExDe stout mace magic provenance~ a Stout mace, item level 9.
+Quality: magic; made for a cleric.
+Found by Astarte on floor 4 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048739000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name superior boots oak magic~
+ShD  Superior boots of the Oak~
+Desc Superior boots of the Oak lie here.~
+ExtF 64
+Wear -1
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 9 -1 8 13 0 0
+ExDe superior boots oak magic provenance~ Superior boots of the Oak, item level 9.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 4 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048745000.
+~
+End
+
+#O
+Vnum 39960
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name bloodgrip mahn-tor gauntlets epic~
+ShD  Bloodgrip of Mahn-Tor~
+Desc Bloodgrip of Mahn-Tor lie here.~
+ExtF 192
+Wear -1
+Lev  9
+Cost 5508
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 9 -1 2 18 0 0
+Affect -1 9 -1 -2 17 0 0
+ExDe bloodgrip mahn-tor gauntlets epic provenance~ Bloodgrip of Mahn-Tor, item level 9.
+Quality: epic; made for a warrior.
+Found by Astarte on floor 4 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048751000.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH
