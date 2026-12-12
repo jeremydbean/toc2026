@@ -45086,3 +45086,10 @@
 1797038512	cmd	Alaric	57	16018	pirate.are	standing	100	17	-	kill	pi	Your punch <<< ERADICATES >>> The pirate! [-197] // The pirate is DEAD!! // You have almost finished your QUEST!	-	+
 1797038517	area	Alaric	57	2497	dresden.are	pirate.are	dresden.are	42	recall
 1797038517	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797038518	coin	Alaric	57	2497	dresden.are	+92477484	quests	aquest	-	32338994580
+1797038518	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3286->3286 offered=57 daily=4->4 coin=+92477484 kill=15412914 streak=8 level=57 target=-1
+1797038518	cmd	Alaric	57	2497	dresden.are	standing	100	71	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 9 in a row! A +50% bonus has been added!'	success:-	+
+1797038518	cmd	Alaric	57	2497	dresden.are	standing	100	6	-	aquest	ga no	You safely collect 57 quest points.	-	-
+1797038519	state	Alaric	57	2497	dresden.are	lvl=57 hp=1544/1544 mana=2815/2875 mv=453/983 align=1000 exp=252749 coin=308001267 bank=32030993313 qp=3343 prac=29 train=76 stash=93/350 remorts=3
+1797038519	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   320 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797038526	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
