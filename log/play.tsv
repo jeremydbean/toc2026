@@ -45554,3 +45554,16 @@
 1797043691	laid	-	0	0	-	1196	herb	36	a belladonna plant	8718	kerofk.are	scatter
 1797043691	laid	-	0	0	-	1197	component	72	a minotaur's ear	9233	canyon.are	scatter
 1797043692	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	read	map	A tattered map of floor 1 of 4 of The Sunken Halls: //       [v]             [ ] [ ] //   [E]                 [ ]-[ ]	-	+
+1797043703	cmd	Alaric	57	40011	dungeon.are	standing	87	0	-	north		A coral-crusted gallery //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797043705	cmd	Alaric	57	40011	dungeon.are	standing	87	0	-	fists	c	You attack in an all consuming fury! // Your blazing fists of fury maims a giant crab! [-36] // Your knife-edged fists of fury DISEMBOWELS a giant crab! [-42]	-	+
+1797043711	cmd	Alaric	57	40011	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury mauls a giant crab. [-21] // Your blazing fists of fury injures a giant crab. [-14]	-	+
+1797043716	coin	Alaric	57	40011	dungeon.are	+2	loot	autogold	corpse of a giant crab	32395203347
+1797043716	cmd	Alaric	57	40011	dungeon.are	fighting	87	1	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury MASSACRES a giant crab! [-50] // Your crackling fists of fury grazes a giant crab. [-8]	-	+
+1797043725	cmd	Alaric	57	40011	dungeon.are	standing	87	0	-	look	i cor	Corpse of a giant crab contains: //      Nothing.	-	-
+1797043726	cmd	Alaric	57	40012	dungeon.are	standing	87	0	-	north		A dripping grotto //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1797043729	cmd	Alaric	57	40012	dungeon.are	standing	87	0	-	fists	kr	You attack in an all consuming fury! // Your crackling fists of fury hits the kraken. [-10] // Your frost-wreathed fists of fury MANGLES the kraken! [-54]	-	+
+1797043735	cmd	Alaric	57	40012	dungeon.are	fighting	87	0	fight	fists	kr	You attack in an all consuming fury! // Your crackling fists of fury *** DEVASTATES *** the kraken! [-71] // Your frost-wreathed fists of fury mauls the kraken. [-23]	-	+
+1797043741	coin	Alaric	57	40012	dungeon.are	+2	loot	autogold	corpse of the kraken	32395203349
+1797043742	laid	-	0	0	-	1203	herb	47	a sprig of saffron	17726	landoz.are	scatter
+1797043742	laid	-	0	0	-	1204	herb	40	a clove	17782	landoz.are	scatter
+1797043744	cmd	Alaric	57	40012	dungeon.are	standing	87	0	-	look	i cor	Corpse of the kraken contains: //      Nothing.	-	-
