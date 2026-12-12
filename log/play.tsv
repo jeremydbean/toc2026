@@ -45452,3 +45452,18 @@
 1797043439	cmd	Alaric	57	40002	dungeon.are	standing	100	0	-	errand		Errands about town, each paid once (taken up to level 10): //   [    ] 1. Pests: slay three creatures in Mud School //   [    ] 2. A letter: Melancholy's, to the questmaster	-	+
 1797043441	cmd	Alaric	57	40003	dungeon.are	standing	100	0	-	east		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
 1797043442	cmd	Alaric	57	40004	dungeon.are	standing	100	0	-	east		A narrow water tunnel //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1797043445	got	Alaric	57	40004	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797043445	cmd	Alaric	57	40004	dungeon.are	standing	100	0	-	get	all	You get a tarnished vault key.	-	-
+1797043448	cmd	Alaric	57	40004	dungeon.are	fighting	100	0	fight	kill	sq	You do the best you can!	-	-
+1797043449	cmd	Alaric	57	40004	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury MANGLES a giant squid! [-56] // Your crackling fists of fury ^^^ DESTROYS ^^^ a giant squid! [-86]	-	+
+1797043455	cmd	Alaric	57	40004	dungeon.are	fighting	99	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury wounds a giant squid. [-18] // Your crackling fists of fury *** DEMOLISHES *** a giant squid! [-59]	-	+
+1797043456	coin	Alaric	57	40004	dungeon.are	+2	loot	autogold	corpse of a giant squid	32385203331
+1797043461	cmd	Alaric	57	40004	dungeon.are	standing	99	0	-	fists		Who do you want to attack?	-	-
+1797043461	cmd	Alaric	57	40004	dungeon.are	standing	99	0	-	look	i cor	Corpse of a giant squid contains: //      a scroll of plain sight	-	-
+1797043463	got	Alaric	57	40004	dungeon.are	39838	a scroll of plain sight	scroll	57	7706457	get	corpse of a giant squid
+1797043463	cmd	Alaric	57	40004	dungeon.are	standing	99	0	-	get	all cor	You get a scroll of plain sight from corpse of a giant squid.	-	-
+1797043464	cmd	Alaric	57	40005	dungeon.are	standing	99	0	-	east		A barnacled stair landing //   Shells crunch underfoot among the bones of drowned things.  A tide line // runs along the wall well above your head.	-	+
+1797043467	cmd	Alaric	57	40005	dungeon.are	standing	99	0	-	fists	cr	You attack in an all consuming fury! // Your acid-slick fists of fury scratches a giant crab. [-2] // Your crackling fists of fury ^^^ DESTROYS ^^^ a giant crab! [-91]	-	+
+1797043467	laid	-	0	0	-	1175	herb	34	an amaranth plant	14033	whouse.are	scatter
+1797043467	laid	-	0	0	-	1176	herb	53	a huckleberry	14001	whouse.are	scatter
+1797043467	laid	-	0	0	-	1177	component	55	a unicorn horn	3749	school.are	scatter
