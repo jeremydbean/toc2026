@@ -46153,3 +46153,32 @@
 1797045324	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage		SALVAGE <item> [CONFIRM] breaks one dungeon piece down for coin, and rare and finer for gems too; // SALVAGE <junk|common|magic|rare> breaks all carried pieces of that quality, or // SALVAGE ALL <junk|common|magic|rare> for that quality an	-	+
 1797045327	census	-	0	0	-	herbs=150/150 components=87/100 eggs=0 coin_piles=10	herbs_held=1 components_held=2 players=2	laid=22 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=44 mobs_fought=26 secs=900
 1797045327	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage	all	SALVAGE ALL <junk|common|magic|rare>: every piece you carry of that quality or lower.	-	-
+1797045333	item	Alaric	57	39800	dungeon.are	39830	a Frayed mantle	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045333	coin	Alaric	57	39800	dungeon.are	+15412914	other	salvage	-	32470616353
+1797045333	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage	all junk	Mirabel breaks a Frayed mantle down at her bench. // 1 piece: 15p 41g 29s 14c.	-	-
+1797045338	item	Alaric	57	39800	dungeon.are	39828	Plain vambraces	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045338	item	Alaric	57	39800	dungeon.are	39826	Sound boots	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045338	item	Alaric	57	39800	dungeon.are	39827	Sturdy gloves	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045338	item	Alaric	57	39800	dungeon.are	39823	a Sound robe	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045338	item	Alaric	57	39800	dungeon.are	39831	a Sturdy sash	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045338	item	Alaric	57	39800	dungeon.are	39824	a Sturdy helm	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045338	item	Alaric	57	39800	dungeon.are	39834	a Sturdy torc	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045338	coin	Alaric	57	39800	dungeon.are	+107890398	other	salvage	-	32578506751
+1797045338	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage	all common	Mirabel breaks down a pile of pieces at her bench. // 7 pieces: 107p 89g 3s 98c.	-	-
+1797045342	item	Alaric	57	39800	dungeon.are	39825	greaves of Draga	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045342	item	Alaric	57	39800	dungeon.are	39831	a Keen belt of Breas	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045342	item	Alaric	57	39800	dungeon.are	39826	boots of Devota	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045342	item	Alaric	57	39800	dungeon.are	39827	Champion's gauntlets	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045342	item	Alaric	57	39800	dungeon.are	39827	gauntlets of the Bear	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045342	item	Alaric	57	39800	dungeon.are	39824	a Keen helm of the Bear	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045342	coin	Alaric	57	39800	dungeon.are	+184954968	other	salvage	-	32763461719
+1797045342	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage	all magic	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 184p 95g 49s 68c.	-	-
+1797045345	got	Alaric	57	39800	dungeon.are	39965	a perfect diamond	treasure	30	2755080	salvage	-
+1797045345	item	Alaric	57	39800	dungeon.are	39826	Hollowtread boots	type=armor level=57 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797045345	coin	Alaric	57	39800	dungeon.are	+46238742	other	salvage	-	32809700461
+1797045345	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage	all rare	Mirabel breaks Hollowtread boots down at her bench. // 1 piece: 46p 23g 87s 42c and 1 gem (a perfect diamond).	-	-
+1797045348	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	wake		You are already standing.	-	-
+1797045348	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797045349	laid	-	0	0	-	1424	component	73	a roper's tentacle	16005	pirate.are	scatter
+1797045349	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	inventory		You are carrying: //      a perfect diamond //      a flawless amethyst	-	+
+1797045353	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	help	gem	GEMS GEM // Seven stones drop in the dungeons, each some class's best: //   ruby        warrior      damroll and hit points in a weapon, strength	-	+

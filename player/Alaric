@@ -2,7 +2,7 @@
 Name Alaric~
 Id   22012
 Serial 1251902
-LogO 1797045301
+LogO 1797045349
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,7 +25,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 57
-Plyd 1159959
+Plyd 1160007
 ListRemorts 3  3  5  2  2 ~
 NumRemorts 3
 LegacyLife 1 3 0
@@ -127,11 +127,11 @@ Room 39800
 Dungeon 0 1797044591 20799 140 1816
 DRenown 59 59 0 20799 29 20799 1 0 0 20799 2971 4 9 6 1 1 5 1 3 3 3 11 5 1 -
 DMastery drowned 1
-HMV  3002 7470 898 14125 5415 5415
-NewGold 21
-NewPlat 354
-NewCopp 126
-NewSilv 700000
+HMV  3016 7470 907 14125 5415 5415
+NewGold 70
+NewPlat 778
+NewCopp 48
+NewSilv 71
 BankCP 32030993313
 IntTime 1797037084
 IntTotal 3188993313
@@ -311,7 +311,7 @@ AchSet cartographer-visits 1797034042 ~
 AchSet bestiary-slain 600 623-624 706 730 762 1105 1109 1127 1312 1360 1502 1518 1524 1706 2001-2002 2005-2007 2011 2101-2102 2106 2200-2202 2205 2207 2221 2223 2226 2240 2242 2309 2319-2324 2430 2433-2435 2442 2907 3506 3705 3727-3729 4001 4052 4457-4458 4468 4600 5005 5106 5308 5716 5726 6416 6500 6505 6514 6516 7003 7006 7013 7201 7505 7601 7604 7607 7612-7613 7616 7619-7623 7625-7629 7631 7633-7634 7636 7638-7640 7642 7644-7646 7652 7654-7655 7663-7667 7801-7802 7805 8004-8005 8009 8707 8905-8906 9101 9202 9223-9224 9306 9406-9407 9537 9542 9556 9561 9578 9582 10000-10001 10005-10006 10012 10021 10032 10038 11010 13002 13005 13008-13009 13014 13204-13206 13215 13233 13238 13242 14013 15012-15013 15021-15023 15038 16000 16004 16006-16012 16014 17715 18008 18200 18209 19131 20524 20591 24003 24202 25011 25113 25208 28102-28103 28106 28114 28117-28119 29008 29012-29013 29019 29021-29025 29030-29032 29201-29205 29232 29350-29351 29353 29910 31110 31120 ~
 AchSet bestiary-seen 300 309 600 623-624 706 730 762 1100 1105-1106 1108-1112 1114-1115 1121-1122 1125-1128 1133 1312 1360 1502 1518 1524 1706 2001-2002 2005-2007 2011 2101-2102 2106 2200-2202 2205 2207 2221 2223 2226 2240 2242 2309 2319-2324 2425 2430 2433-2435 2442 2907 3506 3623 3705 3727-3729 4001 4052 4444-4446 4449 4451-4452 4456-4459 4468 4600 5005 5106 5200 5301-5304 5308 5321-5324 5326-5327 5330-5334 5716 5726 6000 6003 6005 6416 6500 6505 6514 6516 7002-7006 7013 7201 7505 7601 7604 7607 7612-7613 7616 7619-7623 7625-7629 7631 7633-7634 7636 7638-7640 7642 7644-7646 7652 7654-7655 7663-7669 7800-7802 7805 8004-8005 8009 8707 8901-8903 8905-8907 9101 9201-9205 9207 9217 9220-9221 9223-9224 9232 9236 9306 9406-9407 9519-9520 9533 9537-9538 9540-9544 9556 9561-9562 9568 9578 9582 9592 10000-10001 10005-10006 10012 10021 10032 10038 11010 13002-13003 13005 13008-13009 13011 13014 13204-13206 13215 13233 13238 13242 13434 13437 13440 14013 15012-15013 15021-15023 15038 16000 16004 16006-16012 16014 17715 18008 18200 18209 19131 20524 20591 24003 24202 25008 25011 25113 25208 28102-28103 28106 28114 28117-28119 29008 29012-29013 29019 29021-29025 29030-29032 29201-29205 29232 29350-29351 29353 29910 31110 31120 ~
 AchSet bestiary-holiday 102434-102435 102442 104458 104468 129910 ~
-LastOut  1797045301
+LastOut  1797045349
 Rested 46163 0
 Daily 4 20751 3 1 20751
 SesLogin 1796265698
@@ -436,28 +436,28 @@ Sk 20 'psychic scream'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'steel fist'  57   2  14  19          0          0
-AffD 'empower'  66  29  50  16          0          0
-AffD 'empower'  62  29 -100  17          0          0
-AffD 'empower'  65  29  20  19          0          0
-AffD 'empower'  63  29  20  18          0          0
-AffD 'empower'  67  29  15   5          0          0
-AffD 'empower'  59  29  11   2          0          0
-AffD 'empower'  63  29  15   4          0          0
-AffD 'empower'  63  29  15   3          0          0
-AffD 'giant strength'  62  29  15   1          0          0
-AffD 'divine protection'  64  29   0   0          0       4096
-AffD 'fire shield'  66  29   0   0          0          8
-AffD 'protection evil'  65  29   0   0       8192          0
-AffD 'pass door'  64  29   0   0    1048576          0
-AffD 'fly'  67  29   0   0     524288          0
-AffD 'haste'  67  29   4   2    2097152          0
-AffD 'sanctuary'  64  29   0   0        128          0
-AffD 'empower'  62  29   0   0          0          0
-AffD 'titanic'  65  29  50  16          0          0
-AffD 'titanic'  64  29 4332  14          0          0
-AffD 'titanic'  65  29 11300  12          0          0
-AffD 'titanic'  69  29 5976  13          0          0
+AffD 'steel fist'  56   1  14  19          0          0
+AffD 'empower'  66  28  50  16          0          0
+AffD 'empower'  61  28 -100  17          0          0
+AffD 'empower'  65  28  20  19          0          0
+AffD 'empower'  63  28  20  18          0          0
+AffD 'empower'  67  28  15   5          0          0
+AffD 'empower'  59  28  11   2          0          0
+AffD 'empower'  62  28  15   4          0          0
+AffD 'empower'  63  28  15   3          0          0
+AffD 'giant strength'  62  28  15   1          0          0
+AffD 'divine protection'  63  28   0   0          0       4096
+AffD 'fire shield'  66  28   0   0          0          8
+AffD 'protection evil'  64  28   0   0       8192          0
+AffD 'pass door'  64  28   0   0    1048576          0
+AffD 'fly'  67  28   0   0     524288          0
+AffD 'haste'  66  28   4   2    2097152          0
+AffD 'sanctuary'  64  28   0   0        128          0
+AffD 'empower'  62  28   0   0          0          0
+AffD 'titanic'  64  28  50  16          0          0
+AffD 'titanic'  64  28 4332  14          0          0
+AffD 'titanic'  64  28 11300  12          0          0
+AffD 'titanic'  68  28 5976  13          0          0
 End
 
 #O
@@ -1202,81 +1202,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 57.
-Quality: common; made for a monk.
-Found by Alaric on floor 1 of The Sunken Halls (run 28), 2026-12-12; serial 1797043543000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy helm common~
-ShD  a Sturdy helm~
-Desc A Sturdy helm lies here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-ExDe sturdy helm common provenance~ a Sturdy helm, item level 57.
-Quality: common; made for a monk.
-Found by Alaric on floor 1 of The Sunken Halls (run 28), 2026-12-12; serial 1797043391000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy sash common~
-ShD  a Sturdy sash~
-Desc A Sturdy sash lies here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sturdy sash common provenance~ a Sturdy sash, item level 57.
-Quality: common; made for a monk.
-Found by Alaric on floor 1 of The Sunken Halls (run 28), 2026-12-12; serial 1797043651000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name keen helm bear magic~
-ShD  a Keen helm of the Bear~
-Desc A Keen helm of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  57
-Cost 30825828
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-Affect -1 57 -1 3 18 0 0
-Affect -1 57 -1 2 1 0 0
-ExDe keen helm bear magic provenance~ a Keen helm of the Bear, item level 57.
-Quality: magic; made for a monk.
-Found by Alaric on floor 1 of The Sunken Halls (run 28), 2026-12-12; serial 1797043862000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1292,62 +1217,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sound robe common~
-ShD  a Sound robe~
-Desc A Sound robe lies here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sound robe common provenance~ a Sound robe, item level 57.
-Quality: common; made for a monk.
-Found by Alaric on floor 1 of The Sunken Halls (run 28), 2026-12-12; serial 1797044004000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 57.
-Quality: common; made for a monk.
-Found by Alaric on floor 2 of The Sunken Halls (run 28), 2026-12-12; serial 1797044058000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gauntlets bear magic~
-ShD  gauntlets of the Bear~
-Desc Gauntlets of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  57
-Cost 30825828
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 57 -1 2 1 0 0
-ExDe gauntlets bear magic provenance~ gauntlets of the Bear, item level 57.
-Quality: magic; made for a monk.
-Found by Alaric on floor 2 of The Sunken Halls (run 28), 2026-12-12; serial 1797044171000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1360,42 +1229,6 @@ Cond 100
 Repd 0
 Val  57 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name frayed mantle junk~
-ShD  a Frayed mantle~
-Desc A Frayed mantle lies here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed mantle junk provenance~ a Frayed mantle, item level 57.
-Quality: junk; made for a monk.
-Found by Alaric on floor 3 of The Sunken Halls (run 28), 2026-12-12; serial 1797044216000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound boots common~
-ShD  Sound boots~
-Desc Sound boots lie here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound boots common provenance~ Sound boots, item level 57.
-Quality: common; made for a monk.
-Found by Alaric on floor 3 of The Sunken Halls (run 28), 2026-12-12; serial 1797044216001.
-~
 End
 
 #O
@@ -1419,43 +1252,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  57
-Cost 15412914
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 57.
-Quality: common; made for a monk.
-Found by Alaric on floor 3 of The Sunken Halls (run 28), 2026-12-12; serial 1797044671000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name champions gauntlets magic~
-ShD  Champion's gauntlets~
-Desc Champion's gauntlets lie here.~
-ExtF 64
-Wear -1
-Lev  57
-Cost 30825828
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe champions gauntlets magic provenance~ Champion's gauntlets, item level 57.
-Quality: magic; made for a monk.
-Found by Alaric on floor 4 of The Sunken Halls (run 28), 2026-12-12; serial 1797044680000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1471,97 +1267,21 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name hollowtread boots rare~
-ShD  Hollowtread boots~
-Desc Hollowtread boots lie here.~
-ExtF 64
-Wear -1
-Lev  57
-Cost 61651656
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 57 -1 5 18 0 0
-Affect -1 57 -1 2 19 0 0
-ExDe hollowtread boots rare provenance~ Hollowtread boots, item level 57.
-Quality: rare; made for a monk.
-Found by Alaric on floor 4 of The Sunken Halls (run 28), 2026-12-12; serial 1797044883000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name boots devota magic~
-ShD  boots of Devota~
-Desc Boots of Devota lie here.~
-ExtF 64
-Wear -1
-Lev  57
-Cost 30825828
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 57 -1 26 12 0 0
-Affect -1 57 -1 1 4 0 0
-ExDe boots devota magic provenance~ boots of Devota, item level 57.
-Quality: magic; made for a monk.
-Found by Alaric on floor 4 of The Sunken Halls (run 28), 2026-12-12; serial 1797045008001.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name keen belt breas magic~
-ShD  a Keen belt of Breas~
-Desc A Keen belt of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  57
-Cost 30825828
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 57 -1 3 18 0 0
-Affect -1 57 -1 -9 17 0 0
-Affect -1 57 -1 26 13 0 0
-ExDe keen belt breas magic provenance~ a Keen belt of Breas, item level 57.
-Quality: magic; made for a monk.
-Found by Alaric on floor 4 of The Sunken Halls (run 28), 2026-12-12; serial 1797045112000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name greaves draga magic~
-ShD  greaves of Draga~
-Desc Greaves of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  57
-Cost 30825828
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 57 -1 3 19 0 0
-ExDe greaves draga magic provenance~ greaves of Draga, item level 57.
-Quality: magic; made for a monk.
-Found by Alaric on floor 4 of The Sunken Halls (run 28), 2026-12-12; serial 1797045207000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
 Lev  24
 Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39965
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
