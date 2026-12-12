@@ -44903,3 +44903,13 @@
 1797035136	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
 1797035157	laid	-	0	0	-	918	herb	48	an alfalfa sprout	15004	campus.are	scatter
 1797035157	laid	-	0	0	-	919	herb	45	a sarsaparilla vine	15191	campus.are	scatter
+1797035184	area	Killuminati	70	2497	dresden.are	limbo.are	dresden.are	48	goto
+1797035184	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	goto	ala	The Questmaster's Globe, above the Oak // [Room: 2497]     [Sector: Forest]     [Flags: No_Mob Private] //   A sudden wind blows you from the top branch!  You reach out for a nearby	-	+
+1797035188	cmd	Killuminati	70	2497	dresden.are	standing	100	2	-	vnum	herm	[   98] Hermie // [  301] Sorbus the Hermit // [  903] Hermes	-	+
+1797035193	got	Killuminati	70	2497	dresden.are	20308	Hermione's beaded handbag	container	1	100000	load	-
+1797035193	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	load	obj 20308	You create Hermione's beaded handbag.	-	-
+1797035195	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	'	this	You say 'also this'	-	-
+1797035198	got	Alaric	57	2497	dresden.are	20308	Hermione's beaded handbag	container	1	100000	give(another's)	Killuminati
+1797035198	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	give	bag ala	You give Hermione's beaded handbag to Alaric.	-	-
+1797035200	area	Killuminati	70	1	limbo.are	dresden.are	limbo.are	16	goto
+1797035200	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
