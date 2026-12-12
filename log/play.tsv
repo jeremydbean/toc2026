@@ -45965,3 +45965,9 @@
 1797044805	cmd	Alaric	57	40101	dungeon.are	standing	47	0	-	east		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
 1797044806	cmd	Alaric	57	40102	dungeon.are	standing	47	0	-	east		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
 1797044807	cmd	Alaric	57	40103	dungeon.are	standing	47	0	-	east		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797044811	cmd	Alaric	57	40103	dungeon.are	standing	47	0	-	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle mauls a giant crab. [-23]	-	+
+1797044814	cmd	Alaric	57	40103	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-75]	-	+
+1797044817	cmd	Alaric	57	40103	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle grazes a giant crab. [-8]	-	+
+1797044819	cmd	Alaric	57	40103	dungeon.are	fighting	46	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle devastates a giant crab! [-30]	-	+
+1797044820	coin	Alaric	57	40103	dungeon.are	+2	loot	autogold	corpse of a giant crab	32435203414
+1797044822	cmd	Alaric	57	40103	dungeon.are	standing	46	0	-	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle scratches a lacedon. [-2]	-	+
