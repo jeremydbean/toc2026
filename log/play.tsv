@@ -45712,3 +45712,21 @@
 1797044222	cmd	Alaric	57	40061	dungeon.are	standing	83	0	-	east		The carnivourous whale lunges into your path before you can get away! // The carnivourous whale's bite maims you! [-36] // Your Flaming Aura mauls the carnivourous whale. [-21]	-	-
 1797044224	cmd	Alaric	57	40061	dungeon.are	fighting	82	0	fight	tell		(withheld)	-	-
 1797044224	cmd	Alaric	57	40061	dungeon.are	fighting	82	0	fight	tell		(withheld)	-	-
+1797044230	cmd	Alaric	57	40061	dungeon.are	fighting	82	0	fight	tell		(withheld)	-	-
+1797044232	cmd	Alaric	57	40061	dungeon.are	fighting	82	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle mauls the carnivourous whale. [-21]	-	+
+1797044235	cmd	Alaric	57	40061	dungeon.are	fighting	82	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle *** DEVASTATES *** the carnivourous whale! [-76]	-	+
+1797044239	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	.	sweet	You gossip 'sweet'	-	-
+1797044240	coin	Alaric	57	40061	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32395203371
+1797044242	cmd	Alaric	57	40061	dungeon.are	standing	82	0	-	look	i cor	Corpse of the carnivourous whale contains: //      a draught of deep mana	-	-
+1797044244	got	Alaric	57	40061	dungeon.are	39837	a draught of deep mana	potion	57	7706457	get	corpse of the carnivourous whale
+1797044244	cmd	Alaric	57	40061	dungeon.are	standing	82	0	-	get	all cor	You get a draught of deep mana from corpse of the carnivourous whale.	-	-
+1797044244	cmd	Alaric	57	40061	dungeon.are	standing	82	0	-	look		A pool-filled chamber //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.	-	+
+1797044246	cmd	Alaric	57	40061	dungeon.are	standing	82	0	-	scan		the carnivourous whale             -to the South. // a morkoth                          -to the far South.	-	-
+1797044250	cmd	Alaric	57	40061	dungeon.are	standing	82	0	-	alias		(withheld)	-	-
+1797044258	refused	Alaric	57	40061	dungeon.are	standing	82	0	-	(unknown)		Huh? Did you mean ALIAS?	refusal:unknown-command	-
+1797044265	cmd	Alaric	57	40061	dungeon.are	standing	82	0	-	alias		(withheld)	-	-
+1797044266	cmd	Alaric	57	40062	dungeon.are	standing	82	0	-	south		A drowned chapel //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797044266	cmd	Alaric	57	40062	dungeon.are	standing	82	0	-	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle wounds the carnivourous whale. [-17]	-	+
+1797044269	cmd	Alaric	57	40062	dungeon.are	fighting	82	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle hits the carnivourous whale. [-12]	-	+
+1797044281	laid	-	0	0	-	1265	herb	39	a chervil leaf	5686	tarin.are	scatter
+1797044285	coin	Alaric	57	40062	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32395203373
