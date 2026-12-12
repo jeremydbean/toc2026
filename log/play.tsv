@@ -44898,3 +44898,8 @@
 1797035117	got	Alaric	57	2497	dresden.are	20307	the Marauder's Map	map	1	50000	give(another's)	Killuminati
 1797035117	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	give	map ala	You give the Marauder's Map to Alaric.	-	-
 1797035124	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	force	ala look map	% look map // Force command issued.	-	-
+1797035134	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	(social)		You chew your cud and moo plaintively.  Muh-OOOOO!	-	-
+1797035136	area	Killuminati	70	1	limbo.are	dresden.are	limbo.are	54	goto
+1797035136	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
+1797035157	laid	-	0	0	-	918	herb	48	an alfalfa sprout	15004	campus.are	scatter
+1797035157	laid	-	0	0	-	919	herb	45	a sarsaparilla vine	15191	campus.are	scatter
