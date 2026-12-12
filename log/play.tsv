@@ -46954,3 +46954,17 @@
 1797048467	cmd	Astarte	9	40196	dungeon.are	standing	91	0	-	load	obj 40205	No object has that vnum.	-	-
 1797048476	cmd	Astarte	9	40196	dungeon.are	standing	91	0	-	load	obj 40036	No object has that vnum.	-	-
 1797048480	cmd	Astarte	9	40196	dungeon.are	standing	91	3	-	owhere	tar	[  1]               a tarnished vault key [39800] in room [40205]. // [  2]               a tarnished vault key [39800] in room [40036]. // [  3]   a vial of crushed tarrasque scale [   85] in room [18084].	-	+
+1797048487	got	Astarte	9	40205	dungeon.are	10	a rotting corpse	npc corpse	5	0	at	the floor
+1797048487	got	Astarte	9	40205	dungeon.are	12	the head of the sea-horse	trash	0	0	at	the floor
+1797048487	got	Astarte	9	40205	dungeon.are	39800	a tarnished vault key	key	1	0	at	the floor
+1797048487	cmd	Astarte	9	40196	dungeon.are	standing	91	0	-	at	40205 get all	You get a rotting corpse. // You get the head of the sea-horse. // You get a tarnished vault key.	-	-
+1797048489	cmd	Astarte	9	40196	dungeon.are	standing	91	0	-	unlock	south	*Click*	-	-
+1797048492	cmd	Astarte	9	40196	dungeon.are	standing	91	0	-	open	south	Ok.	-	-
+1797048492	cmd	Astarte	9	40206	dungeon.are	standing	91	0	-	south		A sealed tide vault //   A broken statue lies on its side, half sunk in silt.  Strands of black // weed hang from the ceiling, dripping.  An iron-bound chest sits on a dry	-	+
+1797048494	cmd	Astarte	9	40196	dungeon.are	standing	91	0	-	north		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Cold water swirls about your knees, smelling of salt and rot.	-	+
+1797048498	cmd	Astarte	9	40196	dungeon.are	standing	91	0	-	look	map	.-[ The Marauder's Map ]----------------------------------------. // |  A narrow water tunnel  (The Dungeons, 11x11, awakened) //   [.]-[.]-[.]-[.]-[.]-[@]-[.]-[v]	-	+
+1797048503	cmd	Astarte	9	40197	dungeon.are	standing	91	0	-	east		A flooded corridor //   The floor is slick with green slime.  A broken statue lies on its side, // half sunk in silt.  The water here hides sudden drops and sharp stones;	-	+
+1797048504	cmd	Astarte	9	40198	dungeon.are	standing	90	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A stair going down	-	+
+1797048505	cmd	Astarte	9	40220	dungeon.are	standing	89	1	-	down		Found for you: a girdle. // About the same as an empty slot. // Found for you: Thorncuff of Branani.	-	+
+1797048505	cmd	Astarte	9	40220	dungeon.are	standing	93	0	-	wear	branani	You do not have that item.	-	-
+1797048510	cmd	Astarte	9	40220	dungeon.are	standing	93	0	-	autolist		   action     status // autoassist     OFF // autoexit       ON	-	+
