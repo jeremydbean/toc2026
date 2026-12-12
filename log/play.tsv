@@ -44829,3 +44829,27 @@
 1797034452	cmd	Alaric	57	-	-	standing	100	0	-	scan		a horse                            -to the North. // a horse                            -to the North. // a horse                            -to the North.	-	+
 1797034452	laid	-	0	0	-	891	component	56	a dragons claw	20593	emerald.are	scatter
 1797034458	cmd	Alaric	57	-	-	standing	100	0	-	list		[Lv Price] Item // [ 0         5g] a map of Crystalmir Lake. // [ 0         2p] a map of Voyage Across Sea.	-	+
+1797034470	coin	Alaric	57	-	-	-50000	spent	buy	Odric Penwhistle	32124349343
+1797034470	got	Alaric	57	-	-	96	a map of Crystalmir Lake	map	0	100	buy	Odric Penwhistle
+1797034470	rare-acted	Alaric	57	-	-	cartographer	29942	889	bought	20
+1797034470	achieved	Alaric	57	-	-	cartographer-slain	15	2280	buy
+1797034470	cmd	Alaric	57	-	-	standing	100	0	-	buy	crys	You buy a map of Crystalmir Lake. //                     ACHIEVEMENT EARNED // Off the Map  +15 points	-	+
+1797034473	coin	Alaric	57	-	-	-2000000	spent	buy	Odric Penwhistle	32122349343
+1797034473	got	Alaric	57	-	-	96	a map of Voyage Across Sea	map	0	100	buy	Odric Penwhistle
+1797034473	cmd	Alaric	57	-	-	standing	100	0	-	buy	sea	You buy a map of Voyage Across Sea.	-	-
+1797034476	coin	Alaric	57	-	-	-3000000	spent	buy	Odric Penwhistle	32119349343
+1797034476	got	Alaric	57	-	-	96	a map of The Abandoned Cathedral	map	0	100	buy	Odric Penwhistle
+1797034476	cmd	Alaric	57	-	-	standing	100	0	-	buy	cath	You buy a map of The Abandoned Cathedral.	-	-
+1797034479	coin	Alaric	57	-	-	-50000	spent	buy	Odric Penwhistle	32119299343
+1797034479	got	Alaric	57	-	-	96	a map of The Rats Lair	map	0	100	buy	Odric Penwhistle
+1797034479	cmd	Alaric	57	-	-	standing	100	0	-	buy	lair	You buy a map of The Rats Lair.	-	-
+1797034481	coin	Alaric	57	-	-	-970000	spent	buy	Odric Penwhistle	32118329343
+1797034481	got	Alaric	57	-	-	96	a map of Mushroom Grove	map	0	100	buy	Odric Penwhistle
+1797034481	cmd	Alaric	57	-	-	standing	100	0	-	buy	grove	You buy a map of Mushroom Grove.	-	-
+1797034484	cmd	Alaric	57	-	-	standing	100	0	-	look		A grassy field //   You stand upon a grassy field.  A bull stands grazing not far away and // out of the corner of your eye you can see him considering you.  The sound	-	+
+1797034485	cmd	Alaric	57	1139	shire.are	standing	100	0	-	south		Pig pen //   You feel your boots sinking into the mud.  Numerous pigs roam about, // oblivious to your company.  A grassy field is to the north while you see	-	+
+1797034486	cmd	Alaric	57	1139	shire.are	standing	100	0	-	scan		Odric Penwhistle                   -to the North. // a bull                             -to the North. // a horse                            -to the far North.	-	+
+1797034488	cmd	Alaric	57	1138	shire.are	standing	100	0	-	north		A grassy field //   You stand upon a grassy field.  A bull stands grazing not far away and // out of the corner of your eye you can see him considering you.  The sound	-	+
+1797034488	cmd	Alaric	57	1142	shire.are	standing	100	0	-	north		A barn //   Animals of every sort fill the small barn.  You feel the hot breath of // horses and cows on your neck and you feel the sudden need for fresh air.	-	+
+1797034490	coin	Alaric	57	1142	shire.are	+6	loot	autogold	corpse of a horse	32118329349
+1797034490	cmd	Alaric	57	1142	shire.are	standing	100	8	-	kill	ho	Your punch <<< ERADICATES >>> a horse! [-163] // A horse is DEAD!! // You have almost finished your QUEST!	-	+
