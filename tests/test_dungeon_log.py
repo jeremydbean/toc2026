@@ -163,6 +163,17 @@ def synthetic(folder: Path) -> None:
 
 
 class ReportToolTests(unittest.TestCase):
+    def test_hero_xp_flag_skips_characters_at_the_level_cap(self) -> None:
+        def run_rows(level: int, remorts: int) -> dict[str, list[dict]]:
+            member = f"1:{level}:warrior:{remorts}:1:1:1:1:1:1"
+            return {"1": [{"_kind": "run", "members": member},
+                          {"_kind": "end", "reason": "boss"}]}
+
+        self.assertEqual(dungeon_report.flags([], run_rows(57, 3)), [])
+        self.assertEqual(dungeon_report.flags([], run_rows(50, 0)), [])
+        self.assertTrue(any("earned 0 XP" in flag
+                            for flag in dungeon_report.flags([], run_rows(55, 2))))
+
     def test_reports_on_a_synthetic_log(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)

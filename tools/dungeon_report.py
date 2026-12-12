@@ -240,8 +240,12 @@ def flags(summary, runs) -> list[str]:
                            f"levels (target {lo}-{hi})")
     # Hero XP a run: the xp rows of members at hero levels, per run.
     for run, rows in runs.items():
+        # gain_exp stops at 50 and at 54 + remorts. These characters are
+        # ineligible for dungeon XP, so zero is the expected result.
         heroes = {m["serial"] for row in rows if row["_kind"] == "run"
-                  for m in members(row.get("members", "")) if m["level"] >= HERO_LEVEL}
+                  for m in members(row.get("members", ""))
+                  if m["level"] >= HERO_LEVEL and m["level"] != 50
+                  and m["level"] < 54 + m["remorts"]}
         if not heroes or not any(r["_kind"] == "end" and r.get("reason") == "boss"
                                  for r in rows):
             continue
