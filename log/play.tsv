@@ -45615,3 +45615,17 @@
 1797043859	cmd	Alaric	57	40023	dungeon.are	fighting	87	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle injures the undead captain. [-13]	-	+
 1797043861	cmd	Alaric	57	40023	dungeon.are	fighting	87	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle *** DEVASTATES *** the undead captain! [-62]	-	+
 1797043862	coin	Alaric	57	40023	dungeon.are	+2	loot	autogold	corpse of the undead captain	32395203361
+1797043866	cmd	Alaric	57	40023	dungeon.are	standing	86	0	-	look	i cor	Corpse of the undead captain contains: //      a Keen helm of the Bear //      a draught of deep healing	-	-
+1797043872	got	Alaric	57	40023	dungeon.are	39824	a Keen helm of the Bear	armor	57	30825828	get	corpse of the undead captain
+1797043872	achieved	Alaric	57	40023	dungeon.are	loot-magic	5	2305	get
+1797043872	got	Alaric	57	40023	dungeon.are	39837	a draught of deep healing	potion	57	7706457	get	corpse of the undead captain
+1797043872	cmd	Alaric	57	40023	dungeon.are	standing	86	0	-	get	all cor	You get a Keen helm of the Bear from corpse of the undead captain. //                     ACHIEVEMENT EARNED // Something Blue  +5 points	-	+
+1797043879	cmd	Alaric	57	40023	dungeon.are	standing	86	0	-	look		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  Small things // dart away through the water at your feet.	-	+
+1797043884	cmd	Alaric	57	40023	dungeon.are	standing	86	0	-	gossip	Colored gear is pretty sweet	You gossip 'Colored gear is pretty sweet'	-	-
+1797043884	cmd	Alaric	57	40024	dungeon.are	standing	86	0	-	west		A drowned chapel //   The water here is very still and very black.  Shells crunch underfoot // among the bones of drowned things.	-	+
+1797043886	cmd	Alaric	57	40024	dungeon.are	standing	86	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle *** DEMOLISHES *** a giant squid! [-60]	-	+
+1797043889	cmd	Alaric	57	40024	dungeon.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle grazes a giant squid. [-6]	-	+
+1797043890	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	.	:)	You gossip ':)'	-	-
+1797043893	laid	-	0	0	-	1228	component	57	a trolls fingernail	17230	highland.are	scatter
+1797043893	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	.	do a compare	You gossip 'do a compare'	-	-
+1797043893	cmd	Alaric	57	40024	dungeon.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle devastates a giant squid! [-30]	-	+
