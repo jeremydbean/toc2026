@@ -45702,3 +45702,13 @@
 1797044191	cmd	Alaric	57	40052	dungeon.are	standing	82	0	-	gossip	I'll try and progress it	You gossip 'I'll try and progress it'	-	-
 1797044192	cmd	Alaric	57	40052	dungeon.are	standing	82	0	-	look		A stair going down //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.  Worn steps lead down into deeper, colder	-	+
 1797044192	cmd	Alaric	57	40052	dungeon.are	standing	82	0	-	look	i cor	Corpse of Hroth Warden of the Dark contains: //      a tarnished vault key //      gauntlets of the Bear	-	-
+1797044215	got	Alaric	57	40052	dungeon.are	39800	a tarnished vault key	key	1	0	get	corpse of Hroth Warden of the Dark
+1797044215	got	Alaric	57	40052	dungeon.are	39827	gauntlets of the Bear	armor	57	30825828	get	corpse of Hroth Warden of the Dark
+1797044215	cmd	Alaric	57	40052	dungeon.are	standing	83	0	-	get	all cor	You get a tarnished vault key from corpse of Hroth Warden of the Dark. // You get gauntlets of the Bear from corpse of Hroth Warden of the Dark. // Not an upgrade: +3% toughness over battle gloves.	-	-
+1797044216	cmd	Alaric	57	40060	dungeon.are	standing	83	0	-	down		Found for you: a Frayed mantle. // About the same as a commoner's piwafwi. // Found for you: Sound boots.	-	+
+1797044218	cmd	Alaric	57	40061	dungeon.are	standing	83	0	-	south		A pool-filled chamber //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.	-	+
+1797044221	cmd	Alaric	57	40061	dungeon.are	standing	83	0	-	unlock	east	*Click*	-	-
+1797044222	cmd	Alaric	57	40061	dungeon.are	standing	83	0	-	open		Ok.	-	-
+1797044222	cmd	Alaric	57	40061	dungeon.are	standing	83	0	-	east		The carnivourous whale lunges into your path before you can get away! // The carnivourous whale's bite maims you! [-36] // Your Flaming Aura mauls the carnivourous whale. [-21]	-	-
+1797044224	cmd	Alaric	57	40061	dungeon.are	fighting	82	0	fight	tell		(withheld)	-	-
+1797044224	cmd	Alaric	57	40061	dungeon.are	fighting	82	0	fight	tell		(withheld)	-	-
