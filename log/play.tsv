@@ -45478,3 +45478,13 @@
 1797043497	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	.	i built a bot to test the dungeons, but i need more players to get more runs so i can tweak balance	You gossip 'i built a bot to test the dungeons, but i need more players to get more runs so i can tweak balance'	-	-
 1797043499	cmd	Alaric	57	40007	dungeon.are	fighting	89	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MANGLES a morkoth! [-54] // Your frost-wreathed fists of fury scratches a morkoth. [-3]	-	+
 1797043505	cmd	Alaric	57	40007	dungeon.are	fighting	89	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury ^^^ DESTROYS ^^^ a morkoth! [-99] // Your knife-edged fists of fury injures a morkoth. [-14]	-	+
+1797043510	coin	Alaric	57	40007	dungeon.are	+2	loot	autogold	corpse of a morkoth	32385203335
+1797043513	cmd	Alaric	57	40007	dungeon.are	standing	88	0	-	gossip	I saw the bot running around the other day, Luciano	You gossip 'I saw the bot running around the other day, Luciano'	-	-
+1797043513	cmd	Alaric	57	40007	dungeon.are	standing	88	0	-	look	i cor	Corpse of a morkoth contains: //      a scroll of plain sight	-	-
+1797043516	got	Alaric	57	40007	dungeon.are	39838	a scroll of plain sight	scroll	57	7706457	get	corpse of a morkoth
+1797043516	cmd	Alaric	57	40007	dungeon.are	standing	88	0	-	get	all cor	You get a scroll of plain sight from corpse of a morkoth.	-	-
+1797043516	cmd	Alaric	57	40007	dungeon.are	standing	88	0	-	look		A tidal cistern //   A tide line runs along the wall well above your head.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797043517	cmd	Alaric	57	40008	dungeon.are	standing	88	0	-	north		A tidal cistern //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
+1797043519	cmd	Alaric	57	40008	dungeon.are	standing	88	0	-	fists	sa	You attack in an all consuming fury! // Your blazing fists of fury *** DEVASTATES *** a lacedon! [-77] // Your knife-edged fists of fury DISEMBOWELS a lacedon! [-41]	-	+
+1797043525	cmd	Alaric	57	40008	dungeon.are	fighting	88	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury wounds a lacedon. [-17] // Your knife-edged fists of fury hits a lacedon. [-11]	-	+
+1797043527	census	-	0	0	-	herbs=118/150 components=72/100 eggs=0 coin_piles=10	herbs_held=1 components_held=2 players=2	laid=22 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=7 secs=900
