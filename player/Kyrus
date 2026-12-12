@@ -2,7 +2,7 @@
 Name Kyrus~
 Id   64165
 Serial 7272648
-LogO 1797088046
+LogO 1797088095
 Vers 4
 Desc .~
 Prom ~
@@ -23,7 +23,7 @@ BestVer 2
 AbilRel 30
 Cast Fors
 Levl 55
-Plyd 498670
+Plyd 498719
 ListRemorts 0 ~
 NumRemorts 1
 LegacyLife 1 3 0
@@ -31,7 +31,7 @@ LegacyFlags 0 1
 Note 947990183
 Scro 22
 Room 29003
-HMV  1078 2472 1688 1688 54 1472
+HMV  2472 2472 1688 1688 151 1472
 NewGold 1757
 NewPlat 834
 NewCopp 5933
@@ -79,9 +79,10 @@ Achv relic-clover-large 1797088006
 Achv crystalline-sceptre 1797088006
 Achv crystalline-sword 1797088006
 Achv crystalline-cloak 1797088006
+Achv wings-of-mercy 1797088058
 AchSet areas 1371892513 ~
 AchSet rooms 29003 ~
-LastOut  1797088046
+LastOut  1797088095
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -205,28 +206,28 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'pass door'   0  46   0   0    1048576          0
-AffD 'protection evil'   5  46   0   0       8192          0
-AffD 'fire shield'   1  46   0   0          0          8
-AffD 'frost shield'  27  46   0   0          0         16
-AffD 'detect hidden'  23  46   0   0         32          0
-AffD 'detect invis'  15  46   0   0          8          0
-AffD 'power gloves'   0  46  35  19          0          0
-AffD 'infravision'   0 116   0   0        512          0
-AffD 'giant strength'  33  46   4   1          0          0
-AffD 'frenzy'  27  46 110  17          0          0
-AffD 'frenzy'  24  46  11  19          0          0
-AffD 'frenzy'   0  46  11  18          0          0
-AffD 'fly'   0  49   0   0     524288          0
-AffD 'aid'  31  46  22  13          0          0
-AffD 'aid'  23  46   7  18          0          0
-AffD 'divine protection'  29  46   0   0          0       4096
-AffD 'force sword'  31  46   0   0          0        512
-AffD 'bless'  18  52  -8  24          0          0
-AffD 'bless'  33  52   8  18          0          0
-AffD 'haste'  19  46   4   2    2097152          0
-AffD 'sanctuary'  22  46   0   0        128          0
-AffD 'major globe'  17  46 -150  17          0          0
+AffD 'pass door'   0  45   0   0    1048576          0
+AffD 'protection evil'   5  45   0   0       8192          0
+AffD 'fire shield'   1  45   0   0          0          8
+AffD 'frost shield'  27  45   0   0          0         16
+AffD 'detect hidden'  23  45   0   0         32          0
+AffD 'detect invis'  15  45   0   0          8          0
+AffD 'power gloves'   0  45  35  19          0          0
+AffD 'infravision'   0 115   0   0        512          0
+AffD 'giant strength'  33  45   4   1          0          0
+AffD 'frenzy'  27  45 110  17          0          0
+AffD 'frenzy'  24  45  11  19          0          0
+AffD 'frenzy'   0  45  11  18          0          0
+AffD 'fly'   0  48   0   0     524288          0
+AffD 'aid'  31  45  22  13          0          0
+AffD 'aid'  23  45   7  18          0          0
+AffD 'divine protection'  29  45   0   0          0       4096
+AffD 'force sword'  31  45   0   0          0        512
+AffD 'bless'  18  51  -8  24          0          0
+AffD 'bless'  32  51   8  18          0          0
+AffD 'haste'  19  45   4   2    2097152          0
+AffD 'sanctuary'  22  45   0   0        128          0
+AffD 'major globe'  17  45 -150  17          0          0
 End
 
 #O
