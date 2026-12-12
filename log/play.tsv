@@ -48223,3 +48223,12 @@
 1797088095	laid	-	0	0	-	1182	herb	47	a sprig of saffron	4702	dresden.are	scatter
 1797088095	laid	-	0	0	-	1183	component	73	a roper's tentacle	10008	glitter.are	scatter
 1797088099	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	compare	sc	A) Scythe of the Grim Reaper (level 50) // B) The Blazing sword. (level 53), worn // Slot: wield.  Your damage comes from weapons.	-	+
+1797088116	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	look	i met	You do not see that here.	-	-
+1797088120	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	inventory		You are carrying: //      (Humming) a half-man's axe //      (Glowing) Scythe of the Grim Reaper	-	+
+1797088120	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	worth		You have 834 platinum, 1757 gold, 2934 silver, 5933 copper // and 202084 experience (12666 exp to level).	-	-
+1797088122	state	Kyrus	55	29003	korzath1.are	lvl=55 hp=2472/2472 mana=1688/1688 mv=151/1472 align=923 exp=202084 coin=851869333 bank=39952000000 qp=1 prac=35 train=4 stash=0/50 remorts=1
+1797088122	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	score		| Name:         Kyrus | Level:           55 | Class:     Warrior | // | Played:   138 hours | Sex:           Male | Guild:     Warrior | // | Age:       23 years | Race:         Dwarf | Castle:       Fors |	-	+
+1797088127	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	who		[55 Dwarf   Mastr ] [*Fors] Kyrus the Lord of the Castle // Players found: 1	-	-
+1797088129	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	wake		You are already standing.	-	-
+1797088129	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	look		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1797088135	session	Kyrus	55	29003	korzath1.are	quit	129s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	14 commands	0 refused	coin: none	spent on: none	exp: none
