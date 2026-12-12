@@ -45863,3 +45863,27 @@
 1797044580	cmd	Alaric	57	40083	dungeon.are	fighting	60	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle DISMEMBERS a giant squid! [-48]	-	+
 1797044581	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	look	map	.-[ The Marauder's Map ]----------------------------------------. // |  A coral-crusted gallery  (The Dungeons, 9x9) //   [P]        	-	+
 1797044582	coin	Alaric	57	40083	dungeon.are	+2	loot	autogold	corpse of a giant squid	32425203399
+1797044586	cmd	Alaric	57	40084	dungeon.are	standing	60	0	-	north		A weed-choked corridor //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.	-	+
+1797044587	cmd	Alaric	57	40085	dungeon.are	standing	60	0	-	east		A drowned chapel //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1797044589	cmd	Alaric	57	40085	dungeon.are	standing	60	0	-	south		The undead captain lunges into your path before you can get away! // The undead captain's slice maims you! [-33] // Your Flaming Aura wounds the undead captain. [-19]	-	-
+1797044590	cmd	Alaric	57	40085	dungeon.are	fighting	59	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle *** DEVASTATES *** the undead captain! [-65]	-	+
+1797044593	cmd	Alaric	57	40085	dungeon.are	fighting	59	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle scratches the undead captain. [-4]	-	+
+1797044595	cmd	Alaric	57	40085	dungeon.are	fighting	59	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle hits the undead captain. [-10]	-	+
+1797044597	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	'	solemnly swear that i am up to no good	You say 'i solemnly swear that i am up to no good' // The Marauder's Map in your pack stirs faintly -- hold it in your hand first.	-	-
+1797044599	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	wear	map	You stop using the Elder Wand. // You hold the Marauder's Map in your hands.	-	-
+1797044600	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	'	solemnly swear that i am up to no good	You say 'i solemnly swear that i am up to no good' // Fine spidery ink lines bloom outward across the Marauder's Map! // Its parchment widens to an 11x11 view and reveals hidden footsteps for this session.	-	-
+1797044600	coin	Alaric	57	40085	dungeon.are	+2	loot	autogold	corpse of the undead captain	32425203401
+1797044601	cmd	Alaric	57	40085	dungeon.are	standing	59	0	-	cast		You call forth the power of the earth!	-	-
+1797044602	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	wear	el	You stop using the Marauder's Map. // You hold the Elder Wand in your hands.	-	-
+1797044605	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	look	map	.-[ The Marauder's Map ]----------------------------------------. // |  A coral-crusted gallery  (The Dungeons, 11x11, awakened) //   [.]-[P]        	-	+
+1797044605	cmd	Alaric	57	40086	dungeon.are	standing	59	0	-	south		A stair going down //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.  Worn steps lead down into	-	+
+1797044606	cmd	Alaric	57	40086	dungeon.are	standing	59	0	-	east		Alas, you cannot go that way.	-	-
+1797044610	cmd	Alaric	57	40086	dungeon.are	fighting	59	0	fight	look	n	Nothing special there.	-	-
+1797044610	cmd	Alaric	57	40086	dungeon.are	fighting	59	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle *** DEVASTATES *** Nyxa the Oathbound! [-76]	-	+
+1797044613	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle mauls Nyxa the Oathbound. [-21]	-	+
+1797044616	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle hits Nyxa the Oathbound. [-10]	-	+
+1797044619	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle injures Nyxa the Oathbound. [-13]	-	+
+1797044620	laid	-	0	0	-	1313	herb	46	a juniper berry	15185	campus.are	scatter
+1797044621	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle MUTILATES Nyxa the Oathbound! [-37]	-	+
+1797044622	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	.	the map should work in there also	You gossip 'the map should work in there also'	-	-
+1797044624	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle hits Nyxa the Oathbound. [-10]	-	+
