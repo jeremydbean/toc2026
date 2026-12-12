@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797046241
+LogO 1797046288
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -39,7 +39,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown mindbar,project,pyrotechnics,telekinesis~
 FeatUsed 64
-FeatHint 8
+FeatHint 10
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
@@ -51,21 +51,21 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 704090
+Plyd 704137
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 127 227 53
-MeleeRatio 1458 227
+SkillDamage 158 228 53
+MeleeRatio 1477 228
 Scro 22
 Room 39800
 Dungeon 29 1797047437 20794 114 6799
-DRenown 121 121 0 20799 0 20793 2 0 0 20799 2971 0 2 35 0 6 1 0 9 3 0 1 20 2 -
+DRenown 121 121 0 20799 0 20793 2 0 0 20799 2971 0 2 35 1 6 1 0 9 3 0 1 20 2 -
 DMastery cave 1
-HMV  1895 1895 538 593 263 422
+HMV  9374 9475 2965 2965 2110 2110
 NewGold 45
 NewPlat 1967
-NewCopp 94
+NewCopp 96
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -74,7 +74,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 261
+AchKills 262
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -135,8 +135,8 @@ AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797046241
-Rested 30000 0
+LastOut  1797046288
+Rested 29900 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -148,7 +148,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 604
 QuestStrk 2
-Exp  147135
+Exp  147435
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -258,23 +258,27 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'warrior guild'
 Gr 'smokecraft'
-AffD 'empower'  52  -1  50  16          0          0
-AffD 'empower'  52  -1 -100  17          0          0
-AffD 'empower'  52  -1  20  19          0          0
-AffD 'empower'  52  -1  20  18          0          0
-AffD 'empower'  52  -1  15   5          0          0
-AffD 'empower'  52  -1  11   2          0          0
-AffD 'empower'  52  -1  15   4          0          0
-AffD 'empower'  52  -1  15   3          0          0
-AffD 'giant strength'  52  -1  15   1          0          0
-AffD 'divine protection'  52  -1   0   0          0       4096
-AffD 'fire shield'  52  -1   0   0          0          8
-AffD 'protection evil'  52  -1   0   0       8192          0
-AffD 'pass door'  52  -1   0   0    1048576          0
-AffD 'fly'  52  -1   0   0     524288          0
-AffD 'haste'  52  -1   4   2    2097152          0
-AffD 'sanctuary'  52  -1   0   0        128          0
-AffD 'empower'  52  -1   0   0          0          0
+AffD 'titanic'  53  -1  50  16          0          0
+AffD 'titanic'  53  -1 1688  14          0          0
+AffD 'titanic'  53  -1 2372  12          0          0
+AffD 'titanic'  53  -1 7580  13          0          0
+AffD 'empower'  53  -1  50  16          0          0
+AffD 'empower'  53  -1 -100  17          0          0
+AffD 'empower'  53  -1  20  19          0          0
+AffD 'empower'  53  -1  20  18          0          0
+AffD 'empower'  53  -1  15   5          0          0
+AffD 'empower'  53  -1  11   2          0          0
+AffD 'empower'  53  -1  15   4          0          0
+AffD 'empower'  53  -1  15   3          0          0
+AffD 'giant strength'  53  -1  15   1          0          0
+AffD 'divine protection'  53  -1   0   0          0       4096
+AffD 'fire shield'  53  -1   0   0          0          8
+AffD 'protection evil'  53  -1   0   0       8192          0
+AffD 'pass door'  53  -1   0   0    1048576          0
+AffD 'fly'  53  -1   0   0     524288          0
+AffD 'haste'  53  -1   4   2    2097152          0
+AffD 'sanctuary'  53  -1   0   0        128          0
+AffD 'empower'  53  -1   0   0          0          0
 End
 
 #O
@@ -1297,6 +1301,39 @@ Lev  1
 Cost 50000
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name battleworn tower shield junk~
+ShD  a Battleworn tower shield~
+Desc A Battleworn tower shield lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe battleworn tower shield junk provenance~ a Battleworn tower shield, item level 53.
+Quality: junk; made for a monk.
+Found by Astarte on floor 1 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797046270000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
