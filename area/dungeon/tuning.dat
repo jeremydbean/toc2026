@@ -57,6 +57,19 @@
 # own (xp.cap.hard 6.25 levels a run; Normal keeps xp.cap.levels 5). A
 # Nightmare tier pays 3% more a tier on top, at most 1.3x (xp.nightmare per
 # cap), and raises that run's cap by the same factor.
+# Dec 11, 2026 (still version 17: one new row; owner: "when you get into
+# hard and nightmare dungeons the gear scales more and is far more likely
+# to drop"): loot.hard, read only in a Hard run or a Nightmare tier. An
+# ordinary creature's chance of gear is x1.8 (25% -> 45%), +0.1 a tier
+# (Nightmare 10: x2.8, 70%); rare, epic and legendary weights x2, x3, x3
+# for creatures, guardians and vaults (a boss keeps tier.boss hard_*), so a
+# kill's chance of rare+ is about 4x Normal's and of an epic about 5x; a
+# piece's power rolls in the top 60% of its quality's band (top 0.4), 5%
+# higher a tier, never past 0.9, its affixes as far toward their best and
+# at the top of their count (an epic or legendary a fifth on the same
+# chance) -- a few points of its ceiling, the band being narrow by design;
+# and a guardian, vault or boss gives a second piece 30% of the time, +5 a
+# tier. Normal draws no new numbers and is unchanged.
 version 17
 floors            normal 4 hard 5
 rooms             20 30
@@ -81,6 +94,7 @@ loot.draught      restore 30
 tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
 tier.vault        same_as mini gem 25
 tier.boss         junk 0 common 20 magic 45 rare 26 epic 5 legendary 4 hard_epic 7 hard_legendary 6 gem 100
+loot.hard         drop 1.8 rare 2 epic 3 legendary 3 top 0.4 extra 30 tier_drop 0.1 tier_top 0.05 tier_extra 5
 ceiling           junk 30 55 common 55 72 magic 70 82 rare 82 90 epic 90 96 legendary 96 104
 gem.allowance     6
 sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1

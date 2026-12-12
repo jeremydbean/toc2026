@@ -118,7 +118,12 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     Normal clear: five floors, creatures three levels up with more hit
     points (fewer alone than in a group), a quarter more experience (two
     fifths more for heroes), better odds of an epic or a legendary from
-    the boss, and 140 minutes.
+    the boss, and 140 minutes.  Its gear is better and comes more often:
+    creatures drop gear nearly twice as often, a kill is about four times
+    as likely to give a rare or better and five times an epic, every
+    piece rolls near the top of its quality with its most affixes, and a
+    guardian, vault or boss may give you two pieces.
+    Each Nightmare tier adds more of all of it.
   - Floors come in six shapes: a maze of passages, winding corridors,
     open caverns, halls with side chambers, branching wings and a ring.
   - Secret rooms: up to two a floor, behind a hidden way.  A faint
@@ -395,6 +400,9 @@ Syntax: dungeon list                every run, its floor, level and party
         dungeon loot check [n]      n rolls of every class and quality at
                                     10, 30 and 50, against the ceilings
         dungeon loot score <item> [class]   a piece's share of its ceiling
+        dungeon loot odds <normal|hard|nightmare <tier>> [n]   n kills'
+                                    drops and a rare piece's power, rolled
+                                    as that mode (loot.hard), none kept
         dungeon gem <type> <grade>  make a gem
         dungeon report <run>        a run's detail file, summed up
         dungeon simulate <seed> [level]     a run's floors laid out again

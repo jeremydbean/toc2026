@@ -1888,9 +1888,12 @@ static bool dungeon_make_floor( DUNGEON_RUN *run, int f )
 
                 obj = create_object( pobj, -level );
                 obj_to_room( obj, fl->room[i] );
-                if ( copper >= 100 )
-                    obj_to_obj( create_money( (int) UMIN( copper / 100, 100000L ), TYPE_SILVER ),
-                                obj );
+                {
+                    OBJ_DATA *coins = dungeon_coin_object( copper );
+
+                    if ( coins != NULL )
+                        obj_to_obj( coins, obj );
+                }
                 /* Wave B: a roll for the vault, one a member, owned. */
                 dungeon_member_drops( run, f, DLOOT_VAULT, NULL, obj );
             }
@@ -6254,6 +6257,28 @@ static void dungeon_healing_room( DUNGEON_RUN *run, int f, ROOM_INDEX_DATA *room
         }
 }
 
+/* A pile of coin worth `copper`: platinum, gold or silver, the largest coin
+   that still counts it to within 1% (a hundred of them or more). It was
+   silver capped at 100000 -- ten million copper -- and from level 50 a
+   kill alone is worth more than that (270402 x level), so every vault,
+   cache and hoard of a level 50+ run held the same 100000 silver, at 57 a
+   fifth of the three kills it stood for (Alaric's run, Dec 11, 2026). */
+OBJ_DATA *dungeon_coin_object( long copper )
+{
+    long n;
+
+    if ( copper < COPPER_PER_SILVER )
+        return NULL;
+    if ( copper / COPPER_PER_PLATINUM >= 100 )
+    {
+        n = UMIN( copper / COPPER_PER_PLATINUM, (long) INT_MAX );
+        return create_money( (int) n, TYPE_PLATINUM );
+    }
+    if ( copper / COPPER_PER_GOLD >= 100 )
+        return create_money( (int) ( copper / COPPER_PER_GOLD ), TYPE_GOLD );
+    return create_money( (int) ( copper / COPPER_PER_SILVER ), TYPE_SILVER );
+}
+
 /* A chest of coin (kills' worth at the level) in a room. */
 static OBJ_DATA *dungeon_chest( ROOM_INDEX_DATA *room, int level, int kills )
 {
@@ -6265,8 +6290,12 @@ static OBJ_DATA *dungeon_chest( ROOM_INDEX_DATA *room, int level, int kills )
         return NULL;
     obj = create_object( pobj, -level );
     obj_to_room( obj, room );
-    if ( copper >= 100 )
-        obj_to_obj( create_money( (int) UMIN( copper / 100, 100000L ), TYPE_SILVER ), obj );
+    {
+        OBJ_DATA *coins = dungeon_coin_object( copper );
+
+        if ( coins != NULL )
+            obj_to_obj( coins, obj );
+    }
     return obj;
 }
 

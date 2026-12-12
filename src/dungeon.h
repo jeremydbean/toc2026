@@ -144,6 +144,9 @@ bool  dungeon_run_hard       ( int run_id );
    is the level to roll at, `source` a DLOOT_ value, `quality` a
    DQUALITY_ value or -1 to roll one. Wave A returns NULL: nothing drops. */
 OBJ_DATA *dungeon_roll_loot  ( CHAR_DATA *receiver, int level, int source, int quality );
+/* A pile of coin worth `copper`, in the largest coin that keeps it to 1%
+   (dungeon.c); NULL under a silver. */
+OBJ_DATA *dungeon_coin_object( long copper );
 /* A gem drop (wave B); wave A returns NULL. */
 OBJ_DATA *dungeon_roll_gem   ( CHAR_DATA *receiver, int level, int source );
 /* A member's gear factor g, 0 (median gear or worse) to 1 (best in every

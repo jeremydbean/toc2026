@@ -355,6 +355,23 @@ static bool quest_gamble_toss( void )
     return chance( 50 );
 }
 
+/* An ordinary quest's points before rush, emergency and streak. */
+#define QUEST_POINTS_MIN    20
+#define QUEST_POINTS_MAX    30
+
+/* Whether a quest asks for an item: 40%. TOC_QUEST_KIND (tests only),
+   "item" or "kill", picks it, so a test can have a recovery quest. */
+static bool quest_item_roll( void )
+{
+    const char *kind = getenv( "TOC_QUEST_KIND" );
+
+    if ( kind != NULL && !str_cmp( kind, "item" ) )
+        return true;
+    if ( kind != NULL && !str_cmp( kind, "kill" ) )
+        return false;
+    return chance( 40 );
+}
+
 /* The points a gamble offer holds, collected safely: AQUEST GAMBLE NO, or
    at once for a player who said AQUEST GAMBLE NEVER. */
 static void quest_gamble_collect( CHAR_DATA *ch, bool save )
@@ -774,10 +791,17 @@ static void complete_automatic_quest_body( CHAR_DATA *ch, CHAR_DATA *questman,
     bool completed_rush = ch->questrush;
     bool completed_emergency = ch->questemergency;
     bool completed_last_minute = ch->countdown == 1;
-    int pointreward = number_range(10,40);
+    /* 20 to 30 (owner, Dec 11, 2026, after Alaric: "the randomness of
+       qps is odd. I'm at like 50-60 percent bonus and I think I got like
+       18qps"). It was 10 to 40: the same 25 on average, but a quest could
+       pay a quarter of the next, and a 50% streak bonus on a 12 read as
+       nothing. The sum is shown, so the bonus is seen to count. */
+    int base_points = number_range( QUEST_POINTS_MIN, QUEST_POINTS_MAX );
+    int pointreward = base_points;
     long reward = number_range(kills_min, kills_max)
                 * black_market_kill_value( ch->level );
     int streak_bonus = quest_streak_bonus(ch);
+    char sum[MAX_INPUT_LENGTH];
     bool paid;
 
     /* A daily is paid in daily points, apart from all of this. */
@@ -796,6 +820,18 @@ static void complete_automatic_quest_body( CHAR_DATA *ch, CHAR_DATA *questman,
     else if ( completed_rush )
         pointreward *= 2;
     pointreward += (pointreward * streak_bonus) / 100;
+    {
+        char mult[32] = "", streak[32] = "";
+
+        if ( completed_emergency || completed_rush )
+            snprintf( mult, sizeof(mult), ", x%d %s",
+                      completed_emergency ? QUEST_EMERGENCY_MULTIPLIER : 2,
+                      completed_emergency ? "emergency" : "rush" );
+        if ( streak_bonus > 0 )
+            snprintf( streak, sizeof(streak), ", +%d%% streak", streak_bonus );
+        snprintf( sum, sizeof(sum), "Quest points: %d for the quest%s%s = %d.\n\r",
+                  base_points, mult, streak, pointreward );
+    }
     if ( completed_emergency )
         reward *= QUEST_EMERGENCY_MULTIPLIER;
     else if ( completed_rush )
@@ -871,6 +907,7 @@ static void complete_automatic_quest_body( CHAR_DATA *ch, CHAR_DATA *questman,
         snprintf(buf, sizeof(buf), "Your purse can hold no more coin - but the points are yours.");
     }
     do_say(questman, buf);
+    send_to_char( sum, ch );
     /* AQUEST GAMBLE NEVER: collected at once, no offer (players' logs,
        2026-11-13: declined 37 times of 37). */
     if ( !IS_NPC(ch) && IS_SET(ch->act, PLR_NOGAMBLE) )
@@ -2358,7 +2395,7 @@ void generate_quest(CHAR_DATA *ch, CHAR_DATA *questman)
 
     /*  40% chance it will send the player on a 'recover item' quest. */
 
-    if (chance(40))
+    if (quest_item_roll())
     {
 	int objvnum = 0;
 

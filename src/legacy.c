@@ -230,7 +230,48 @@ bool legacy_kept( const CHAR_DATA *ch, int sn )
     return legacy_skill_level( ch, sn ) >= 0;
 }
 
-/* The class's level for sn, or a kept ability's past class's if lower. */
+/*
+ * A skill staff gave with SET SKILL (owner, Dec 11, 2026: "make sure skills
+ * given by immortals work regardless of your class/guild"). Alaric, a
+ * level-57 monk, was set identify 100 and still could not cast it: monks
+ * have it at 62, so every gate (CAST, SPELLS, get_skill, the (Upgrade)
+ * tag) read it as not yet reached. A granted skill opens at the lowest
+ * level any class has it, or at once if that is above the holder.
+ */
+bool skill_granted( const CHAR_DATA *ch, int sn )
+{
+    return ch != NULL && !IS_NPC(ch) && ch->pcdata != NULL
+        && sn > 0 && sn < MAX_SKILL && skill_table[sn].name != NULL
+        && ch->pcdata->granted[sn] && ch->pcdata->learned[sn] > 0;
+}
+
+static int granted_skill_level( const CHAR_DATA *ch, int sn )
+{
+    int cl, best = -1;
+
+    for ( cl = 0; cl < MAX_CLASS; cl++ )
+    {
+        int l = skill_table[sn].skill_level[cl];
+
+        if ( l >= 0 && ( best < 0 || l < best ) )
+            best = l;
+    }
+    return best < 0 || best > ch->level ? UMAX( 0, ch->level ) : best;
+}
+
+/* Every grant goes with the skills (remort, a guild switch). */
+void skill_grants_forget( CHAR_DATA *ch )
+{
+    int sn;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL )
+        return;
+    for ( sn = 0; sn < MAX_SKILL; sn++ )
+        ch->pcdata->granted[sn] = false;
+}
+
+/* The class's level for sn, or a kept ability's past class's if lower,
+   or a granted one's (skill_granted). */
 int class_skill_level( const CHAR_DATA *ch, int sn )
 {
     int level, kept;
@@ -241,6 +282,13 @@ int class_skill_level( const CHAR_DATA *ch, int sn )
     kept = legacy_skill_level( ch, sn );
     if ( kept >= 0 && kept < level )
         level = kept;
+    if ( skill_granted( ch, sn ) )
+    {
+        int granted = granted_skill_level( ch, sn );
+
+        if ( level < 0 || granted < level )
+            level = granted;
+    }
     return level;
 }
 

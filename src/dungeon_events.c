@@ -1509,12 +1509,13 @@ static void dev_coin( CHAR_DATA *to_char, OBJ_DATA *to_obj, int level, double ki
 {
     double copper = (double) black_market_kill_value( URANGE( 1, level, 60 ) ) * kills;
     OBJ_DATA *coins;
-    int silver;
 
     if ( kills <= 0.0 || copper <= 0.0 )
         return;
-    silver = (int) URANGE( 1.0, copper / 100.0, 100000.0 );
-    coins = create_money( silver, TYPE_SILVER );
+    /* In the largest coin that counts it (dungeon.c), not silver capped
+       at 100000: a level 50+ kill is worth more than that alone. */
+    if ( ( coins = dungeon_coin_object( (long) UMIN( copper, 1e15 ) ) ) == NULL )
+        coins = create_money( 1, TYPE_SILVER );
     if ( to_char != NULL )
         obj_to_char( coins, to_char );
     else if ( to_obj != NULL )

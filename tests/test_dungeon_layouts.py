@@ -463,7 +463,7 @@ class LiveVaultLevelTests(unittest.TestCase):
                     staff.sync(f"goto {HALL}")
                     staff.sync(f"transfer zlvmort {hoard}")
                     self.assertIn("An iron-bound chest", mort.sync("look"))
-                    self.assertIn("silver coins", mort.sync("look in chest"))
+                    self.assertRegex(mort.sync("look in chest"), r"(silver|gold|platinum) coins")
                     if again:
                         break
 

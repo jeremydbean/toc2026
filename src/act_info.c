@@ -6199,6 +6199,7 @@ void do_remort( CHAR_DATA *ch, char *arg)
       kept_meld = ch->pcdata->learned[gsn_shadowmeld];
 
    for (i=0;i<MAX_SKILL;i++) ch->pcdata->learned[i] = 0;
+   skill_grants_forget( ch );   /* staff grants went with them */
    for (i=0;i<MAX_GROUP;i++) ch->pcdata->group_known[i] = 0;
 
    ch->pcdata->learned[gsn_recall] = 100;

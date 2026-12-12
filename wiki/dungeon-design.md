@@ -376,7 +376,7 @@ Why, from the gear guide: casters' damage is set by level and skill, so their ge
 
 ## 7. Quest points (one currency with AQUEST) and the hero track
 **What AQUEST pays.**
-- The code: base pay 10-40 (quest.c:808); emergency 5% ×5, rush 19% ×2 (quest.c:1879-1915); streak bonus +10% a quest in a row, up to +50% (quest_streak_bonus); the gamble is a fair coin; cooldown 5 minutes at 50+, 15 below (quest.c:924); hero 7000/5000 at level 50 (quest.c:45-46, 1482-1490).
+- The code: base pay 20-30 since Dec 11, 2026, 10-40 before (QUEST_POINTS_MIN/MAX, quest.c); emergency 5% ×5, rush 19% ×2 (quest.c:1879-1915); streak bonus +10% a quest in a row, up to +50% (quest_streak_bonus); the gamble is a fair coin; cooldown 5 minutes at 50+, 15 below (quest.c:924); hero 7000/5000 at level 50 (quest.c:45-46, 1482-1490).
 - Measured: **232 an hour at 50+ (30.2 hours to hero)**. Below 50: about **145 an hour**, derived from the code.
 
 **Below 50, quest points are paid for levels gained.** At each floor clear (mini-boss dead and 75% of ordinary enemies dead), a member gets **105 quest points per level of dungeon XP gained on that floor**. That counts XP after the cap and without rested XP; remorted characters get ×0.71.
@@ -506,6 +506,7 @@ loot.draught      restore 30
 tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
 tier.vault        same_as mini gem 25
 tier.boss         junk 0 common 20 magic 45 rare 26 epic 5 legendary 4 hard_epic 7 hard_legendary 6 gem 100
+loot.hard         drop 1.8 rare 2 epic 3 legendary 3 top 0.4 extra 30 tier_drop 0.1 tier_top 0.05 tier_extra 5
 ceiling           junk 30 55 common 55 72 magic 70 82 rare 82 90 epic 90 96 legendary 96 104
 gem.allowance     6
 sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1

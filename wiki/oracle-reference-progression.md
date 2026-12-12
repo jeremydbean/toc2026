@@ -119,8 +119,11 @@ left. Quest "minutes" are game ticks of roughly a minute.
 
 ## How many quest points does a quest pay: streak bonus and gamble
 
-- Base: 10 to 40 quest points, at random. A rush doubles it, an emergency
-  multiplies it by five (never both). Then the streak bonus is added.
+- Base: 20 to 30 quest points, at random (10 to 40 before Dec 11, 2026:
+  the same 25 on average, far less luck). A rush doubles it, an emergency
+  multiplies it by five (never both). Then the streak bonus is added. The
+  questmaster shows the sum, e.g. "Quest points: 24 for the quest, x2
+  rush, +50% streak = 72."
 - Coin: a hunt pays the coin of 2 to 6 kills at your level, a recovery 3
   to 6; rush doubles it and emergency multiplies it by five.
 - Streak: each ordinary quest completed in a row adds +10% to the next

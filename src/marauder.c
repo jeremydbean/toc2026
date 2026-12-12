@@ -8,10 +8,10 @@
  * Footsteps & Sightings readout (which also serves screen-reader users).
  *
  * By default the parchment shows a 9x9 grid (radius 4) and respects normal
- * can_see(). Holding the map (WEAR_HOLD) and speaking "I solemnly swear that
+ * can_see(). Carrying the map (held, or in the pack or a bag) and speaking "I solemnly swear that
  * I am up to no good" awakens it for the current login session: the grid
  * expands to 11x11 (radius 5) and reveals sneaking or hidden mortals/mobs
- * (never wizinvis staff). Saying "Mischief managed" while holding it folds
+ * (never wizinvis staff). Saying "Mischief managed" while carrying it folds
  * it back to the quiet 9x9 view.
  ***************************************************************************/
 
@@ -39,6 +39,7 @@ typedef enum marauder_kind
     MKIND_NONE = 0,
     MKIND_PLAYER,
     MKIND_QUEST_TARGET,
+    MKIND_QUEST_ITEM,
     MKIND_SPECIAL_NPC,
     MKIND_BOSS,
     MKIND_MINIBOSS,
@@ -86,16 +87,24 @@ bool marauder_map_awake( const CHAR_DATA *ch )
         && ch->pcdata->marauder_awake;
 }
 
-static bool marauder_carrying_map( const CHAR_DATA *ch )
+/* A Marauder's Map anywhere in LIST, containers included (a few deep). */
+static bool marauder_map_in( const OBJ_DATA *list, int depth )
 {
-    OBJ_DATA *obj;
+    const OBJ_DATA *obj;
 
-    if ( ch == NULL )
-        return false;
-    for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
-        if ( marauder_map_is( obj ) )
+    for ( obj = list; obj != NULL; obj = obj->next_content )
+        if ( marauder_map_is( obj )
+        ||   ( depth < 4 && obj->contains != NULL && marauder_map_in( obj->contains, depth + 1 ) ) )
             return true;
     return false;
+}
+
+/* Held, worn, in the pack or in a bag in it: the vow and MISCHIEF MANAGED
+   need only that you have the map (owner, Dec 11, 2026: "you shouldn't
+   have to wear the maurader's map to do the triggers with says"). */
+static bool marauder_carrying_map( const CHAR_DATA *ch )
+{
+    return ch != NULL && marauder_map_in( ch->carrying, 0 );
 }
 
 /* Strip leading/trailing whitespace and trailing punctuation (. ! ? ,)
@@ -130,17 +139,17 @@ static bool marauder_phrase_match( const char *said, const char *expected )
 
 void marauder_map_say( CHAR_DATA *ch, const char *argument )
 {
-    OBJ_DATA *held;
+    bool has;
 
     if ( ch == NULL || IS_NPC( ch ) || ch->pcdata == NULL
     ||   argument == NULL || argument[0] == '\0' )
         return;
 
-    held = get_eq_char( ch, WEAR_HOLD );
+    has = marauder_carrying_map( ch );
 
     if ( marauder_phrase_match( argument, "I solemnly swear that I am up to no good" ) )
     {
-        if ( marauder_map_is( held ) )
+        if ( has )
         {
             if ( ch->pcdata->marauder_awake )
             {
@@ -157,18 +166,12 @@ void marauder_map_say( CHAR_DATA *ch, const char *argument )
                     ch );
             }
         }
-        else if ( marauder_carrying_map( ch ) )
-        {
-            send_to_char(
-                "{0DThe Marauder's Map in your pack stirs faintly -- hold it in your hand first.{00\n\r",
-                ch );
-        }
         return;
     }
 
     if ( marauder_phrase_match( argument, "Mischief managed" ) )
     {
-        if ( marauder_map_is( held ) && ch->pcdata->marauder_awake )
+        if ( has && ch->pcdata->marauder_awake )
         {
             ch->pcdata->marauder_awake = false;
             send_to_char(
@@ -176,13 +179,9 @@ void marauder_map_say( CHAR_DATA *ch, const char *argument )
                 ch );
         }
         /* Owner, Dec 11, 2026: the words should always get an answer. */
-        else if ( marauder_map_is( held ) )
+        else if ( has )
             send_to_char(
-                "{0BThe Marauder's Map lies quiet in your hand -- there is no mischief to manage.{00\n\r",
-                ch );
-        else if ( marauder_carrying_map( ch ) )
-            send_to_char(
-                "{0DThe Marauder's Map in your pack stirs faintly -- hold it in your hand first.{00\n\r",
+                "{0BThe Marauder's Map lies quiet -- there is no mischief to manage.{00\n\r",
                 ch );
     }
 }
@@ -528,6 +527,7 @@ static char marauder_kind_glyph( MARAUDER_KIND kind )
     {
     case MKIND_PLAYER:       return 'P';
     case MKIND_QUEST_TARGET: return '!';
+    case MKIND_QUEST_ITEM:   return '!';
     case MKIND_SPECIAL_NPC:  return '*';
     case MKIND_BOSS:         return '!';
     case MKIND_MINIBOSS:     return '!';
@@ -548,6 +548,7 @@ static const char *marauder_kind_colour( CHAR_DATA *ch, MARAUDER_KIND kind )
     {
     case MKIND_PLAYER:       return "{04"; /* bright cyan */
     case MKIND_QUEST_TARGET: return "{12"; /* bright red */
+    case MKIND_QUEST_ITEM:   return "{12"; /* bright red */
     case MKIND_SPECIAL_NPC:  return "{0D"; /* yellow */
     case MKIND_BOSS:         return "{12"; /* bright red */
     case MKIND_MINIBOSS:
@@ -616,6 +617,30 @@ static void marauder_insert_sighting( MARAUDER_SIGHTING *list, int *count, int *
     {
         (*dropped)++;
     }
+}
+
+/*
+ * The thing a recovery quest wants, if it lies in this list: on the floor,
+ * in a container there, or carried by a creature (owner, Dec 11, 2026:
+ * "add where the item is on the map" -- the map marked a hunt's quarry
+ * but not a recovery's prize). A quest token must be this questor's; an
+ * area's own item, any copy of it.
+ */
+static OBJ_DATA *marauder_quest_item( CHAR_DATA *viewer, OBJ_DATA *list, int depth )
+{
+    OBJ_DATA *obj, *in;
+
+    if ( depth > 8 )
+        return NULL;
+    for ( obj = list; obj != NULL; obj = obj->next_content )
+    {
+        if ( obj->pIndexData != NULL && obj->pIndexData->vnum == viewer->questobj
+        &&   ( !quest_token_bound( obj ) || quest_token_owned_by( obj, viewer ) ) )
+            return obj;
+        if ( ( in = marauder_quest_item( viewer, obj->contains, depth + 1 ) ) != NULL )
+            return in;
+    }
+    return NULL;
 }
 
 static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
@@ -751,6 +776,32 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
             toc_strlcpy( s.tag, tag, sizeof(s.tag) );
             marauder_clean_name( rm->name, s.room_name, sizeof(s.room_name) );
             marauder_insert_sighting( sightings, &sighting_count, &sighting_dropped, &s );
+        }
+
+        /* A recovery quest's prize, on the floor or carried here. */
+        if ( !IS_NPC( ch ) && IS_SET( ch->act, PLR_QUESTOR ) && ch->questobj > 0 )
+        {
+            OBJ_DATA *prize = marauder_quest_item( ch, rm->contents, 0 );
+            MARAUDER_SIGHTING s;
+
+            for ( rch = rm->people; prize == NULL && rch != NULL; rch = rch->next_in_room )
+                if ( IS_NPC( rch ) )
+                    prize = marauder_quest_item( ch, rch->carrying, 0 );
+            if ( prize != NULL )
+            {
+                if ( tile_kind[queue[i].y][queue[i].x] == MKIND_NONE
+                ||   MKIND_QUEST_ITEM < tile_kind[queue[i].y][queue[i].x] )
+                    tile_kind[queue[i].y][queue[i].x] = MKIND_QUEST_ITEM;
+                memset( &s, 0, sizeof(s) );
+                s.kind = MKIND_QUEST_ITEM;
+                s.dx = queue[i].x - center;
+                s.dy = queue[i].y - center;
+                s.dist = queue[i].dist;
+                marauder_clean_name( prize->short_descr, s.who, sizeof(s.who) );
+                toc_strlcpy( s.tag, "Quest Item", sizeof(s.tag) );
+                marauder_clean_name( rm->name, s.room_name, sizeof(s.room_name) );
+                marauder_insert_sighting( sightings, &sighting_count, &sighting_dropped, &s );
+            }
         }
     }
 

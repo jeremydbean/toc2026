@@ -1749,6 +1749,12 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 		    ch->pcdata->kit_prior[sn], skill_table[sn].name );
 	}
 
+	/* What staff granted with SET SKILL (legacy.c, skill_granted). */
+	for ( sn = 0; sn < MAX_SKILL; sn++ )
+	    if ( skill_table[sn].name != NULL && ch->pcdata->granted[sn]
+	    &&   ch->pcdata->learned[sn] > 0 )
+		fprintf( fp, "Grant '%s'\n", skill_table[sn].name );
+
 	for ( gn = 0; gn < MAX_GROUP; gn++ )
 	{
 	    if ( group_table[gn].name != NULL && ch->pcdata->group_known[gn])
@@ -5161,6 +5167,19 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    }
 	    KEY( "Gui",		ch->pcdata->guild,	(sh_int)(fread_number( fp )) );
 	    KEY( "GuildSwitched", ch->pcdata->guild_switched, fread_number( fp ) != 0 );
+	    /* Grant '<skill>': staff gave it with SET SKILL (legacy.c,
+	       skill_granted). Read as Sk is: the rest of the line. */
+	    if ( !str_cmp( word, "Grant" ) )
+	    {
+		char skill_name[MAX_INPUT_LENGTH];
+		int sn;
+
+		fread_skill_name( fp, skill_name, sizeof(skill_name) );
+		if ( ( sn = skill_lookup( skill_name ) ) > 0 )
+		    ch->pcdata->granted[sn] = true;
+		fMatch = true;
+		break;
+	    }
             if ( !str_cmp( word, "Group" )  || !str_cmp(word,"Gr"))
             {
                 int gn;

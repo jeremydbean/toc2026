@@ -843,6 +843,7 @@ static void guild_switch_apply( CHAR_DATA *ch, int new_guild, DString *report,
     for ( sn = 0; sn < MAX_SKILL; sn++ )
         ch->pcdata->learned[sn] = 0;
     full_kit_forget( ch );      /* the kit's snapshot went with them */
+    skill_grants_forget( ch );  /* and staff grants */
     ch->pcdata->guild = (sh_int) new_guild;
     apply_class_and_guild_skills( ch );
     for ( gn = 0; gn < MAX_GROUP && group_table[gn].name != NULL; gn++ )
@@ -1389,6 +1390,8 @@ bool ability_held_by_right( CHAR_DATA *ch, int sn )
 
     if ( IS_NPC(ch) || ch->pcdata == NULL || sn <= 0 || sn >= MAX_SKILL )
         return FALSE;
+    if ( skill_granted( ch, sn ) )
+        return TRUE;            /* staff gave it (legacy.c) */
     cls = ch->class;
     if ( cls < 0 || cls >= MAX_CLASS )
         return FALSE;
@@ -1633,7 +1636,7 @@ static void kit_legit_skills( CHAR_DATA *ch, bool *legit )
         return;
     ability_sources_build( ch->class, ch->pcdata->guild, src );
     for ( sn = 0; sn < MAX_SKILL; sn++ )
-        if ( src[sn].gm != ABILITY_NONE || is_psionic_sn( sn ) )
+        if ( src[sn].gm != ABILITY_NONE || is_psionic_sn( sn ) || skill_granted( ch, sn ) )
             legit[sn] = TRUE;
 
     given[ngiven++] = "rom basics";

@@ -4661,6 +4661,7 @@ void do_sset( CHAR_DATA *ch, char *argument )
 		victim->pcdata->learned[sn] = 0;
 		cleared++;
 	    }
+	skill_grants_forget( victim );
 	snprintf( buf, sizeof(buf), "All %s skills reset to 0 (%d cleared).\n\r",
 		  victim->name, cleared );
 	send_to_char( buf, ch );
@@ -4713,15 +4714,29 @@ void do_sset( CHAR_DATA *ch, char *argument )
     }
     else
     {
+	bool unreached;
+
+	/* A skill staff give works whatever the class, guild or race
+	   (skill_granted, legacy.c); 0 takes the grant back. Asked before
+	   the grant, so the note says when it is the grant that opens it. */
+	victim->pcdata->granted[sn] = false;
+	unreached = !skill_level_reached( victim, sn );
 	victim->pcdata->learned[sn] = clamp_sh_int( value );
+	victim->pcdata->granted[sn] = value > 0;
 	if ( ch != victim )
 	    snprintf( buf, sizeof(buf), "%s %s skill set to %d.\n\r",
 		      victim->name, skill_table[sn].name, value );
 	else
 	    snprintf( buf, sizeof(buf), "Your %s skill is now %d.\n\r",
 		      skill_table[sn].name, value );
-
 	send_to_char( buf, ch );
+	if ( value > 0 && unreached )
+	{
+	    snprintf( buf, sizeof(buf), "Granted: %s can use it now, whatever %s class.\n\r",
+		      ch != victim ? victim->name : "you",
+		      ch != victim ? "their" : "your" );
+	    send_to_char( buf, ch );
+	}
     }
 
     return;

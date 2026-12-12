@@ -98,19 +98,23 @@ class MarauderLiveTests(unittest.TestCase):
                 self.assertNotIn("Zstealth", out, "stealthed mortal must stay hidden at 9x9")
                 self.assertNotIn("Zimm", out, "wizinvis immortal must never appear")
 
-                # 2) Saying the phrase while NOT holding the map does not activate it.
-                hint = scout.command(
+                # 2) Carried, not held, the vow still awakens it (owner,
+                # Dec 11, 2026: "you shouldn't have to wear the maurader's
+                # map to do the triggers with says"), and MISCHIEF MANAGED
+                # folds it back -- then answers that there is nothing to fold.
+                carried = scout.command(
                     "say I solemnly swear that I am up to no good", settle=1.0
                 )
-                self.assertIn("hold it in your hand first", hint)
+                self.assertIn("11x11", carried)
+                self.assertNotIn("hold it in your hand", carried)
+                self.assertIn("11x11", scout.command("read marauder", settle=1.0))
+                self.assertIn("9x9", scout.command("say Mischief managed", settle=1.0))
+                self.assertIn("no mischief to manage",
+                              scout.command("say Mischief managed", settle=1.0))
                 still_small = scout.command("read marauder", settle=1.0)
                 self.assertIn("9x9", still_small)
                 self.assertNotIn("Zhider", still_small)
                 self.assertNotIn("Zstealth", still_small)
-
-                # 2b) MISCHIEF MANAGED answers too, held or not (Dec 11, 2026).
-                self.assertIn("hold it in your hand first",
-                              scout.command("say Mischief managed", settle=1.0))
 
                 # 3) Holding the map and saying the exact HP phrase awakens it to 11x11
                 # and reveals hidden Zhider & stealthed Zstealth (still hiding wizinvis Zimm!).
@@ -235,6 +239,40 @@ class MarauderBossKindLiveTests(unittest.TestCase):
                 self.assertRegex(lines["Gohma"], r"\[Mini Boss", out)
                 self.assertNotIn("Boss", lines.get("leever", ""), out)
                 self.assertIn("Mini Boss", out)  # the legend
+
+
+    def test_a_recovery_quests_item_is_marked(self) -> None:
+        """Owner, Dec 11, 2026: "add where the item is on the map". The map
+        marked a hunt's quarry (Quest Target) but not a recovery's prize."""
+        QUESTMASTER_ROOM = 2497
+        with LiveMud(extra_env={"TOC_QUEST_KIND": "item"}) as mud:
+            for name in ("Zqitimm", "Zqitscout"):
+                with mud.connect(timeout=120) as c:
+                    create_character(c, name, PASSWORD)
+                    c.send("quit")
+                    self.assertTrue(c.wait_closed())
+            patch_player_file(mud, "Zqitimm", Levl=70, Room=QUESTMASTER_ROOM)
+            patch_player_file(mud, "Zqitscout", Levl=30, Room=QUESTMASTER_ROOM)
+            with mud.connect(timeout=120) as imm, mud.connect(timeout=120) as scout:
+                login(imm, "Zqitimm", PASSWORD)
+                login(scout, "Zqitscout", PASSWORD)
+                imm.must("wizinvis 70", "invisib", "vanish", "fade")
+                imm.sync("load obj %d" % MARAUDER_VNUM)
+                imm.sync("give marauder Zqitscout")
+                said = scout.sync("aquest request", timeout=60)
+                room = None
+                for vnum in range(25038, 25044):
+                    m = re.search(r"[Rr]oom \[\s*(\d+)\]", imm.sync("owhere %d" % vnum))
+                    if m:
+                        room = int(m.group(1))
+                        break
+                self.assertIsNotNone(room, said)
+                # Away from it, the map does not name it; beside it, it does.
+                self.assertNotIn("Quest Item", scout.sync("look marauder"))
+                imm.sync("transfer Zqitscout %d" % room)
+                out = scout.sync("look marauder")
+                self.assertIn("Quest Item", out, out)
+                self.assertIn("Boss/Quest", out)  # the legend's mark for it
 
 
 if __name__ == "__main__":

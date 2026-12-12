@@ -122,7 +122,8 @@ the immortals.
 
   LOOK MARAUDER or READ MARAUDER draws a live map of the rooms around you
   on your current floor, flagging nearby players, trainers, healers,
-  questmasters, shopkeepers, active quest targets, bosses, and rare NPCs,
+  questmasters, shopkeepers, active quest targets (and the item a recovery
+  quest wants, on the floor or carried), bosses, and rare NPCs,
   along with a Footsteps & Sightings readout underneath (screen-reader
   friendly when SCREENREADER is on).  A red ! is a boss -- in Hyrule only
   Ganon, in a random dungeon only its final boss.  An orange ! is a mini
@@ -131,10 +132,11 @@ the immortals.
   never marked as bosses.
 
   By default it shows a 9x9 area around you and obeys normal visibility.
-  If you HOLD it in hand and speak a certain famous mischievous vow aloud,
-  the parchment awakens for the rest of your login session -- widening to
-  11x11 and revealing hidden or stealthed mortals (never unseen immortals)
-  -- until 'Mischief managed' folds it back.  Held in hand, it is the map
+  If you carry it (held, in your pack or in a bag) and speak a certain
+  famous mischievous vow aloud, the parchment awakens for the rest of your
+  login session -- widening to 11x11 and revealing hidden or stealthed
+  mortals (never unseen immortals) -- until 'Mischief managed' folds it
+  back.  Held in hand, it is the map
   LOOK MAP and READ MAP show, before any other map you carry.
 
 See also: MAP, LOOK, SCAN, WHERE
@@ -5166,6 +5168,11 @@ Syntax: set char <player or mobile> <field> <value>
         set skill <character> psionics [pct]   (all psionic powers, def 100)
         set skill <character> all      [pct]   (all playable skills, def 100)
         set skill <character> reset            (clear all skills to 0)
+
+A skill or spell SET SKILL names is granted: the character can use it
+whatever their class, guild or race (its level is the lowest any class
+has it at, or theirs if that is higher).  0 or RESET takes it back; a
+remort or guild switch drops it with the rest.
 
 The fields of SET CHAR (also SET PLAYER, SET MOB with a name):
 

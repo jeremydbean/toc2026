@@ -259,9 +259,12 @@ def flags(summary, runs) -> list[str]:
         if wipes / len(ends) > WIPE_SHARE:
             out.append(f"wipes {100 * wipes / len(ends):.0f}% of runs (target at most "
                        f"{int(WIPE_SHARE * 100)}%)")
-    # Trash loot quality against loot.trash, three standard deviations.
+    # Trash loot quality against loot.trash, three standard deviations --
+    # Normal runs only: Hard and Nightmare multiply rare and up (loot.hard).
     counts = defaultdict(int)
     for rows in runs.values():
+        if next((r["mode"] for r in rows if r.get("mode")), "normal") != "normal":
+            continue
         for r in rows:
             if r["_kind"] == "loot" and r.get("source") == "trash":
                 counts[int(r.get("quality", "-1"))] += 1

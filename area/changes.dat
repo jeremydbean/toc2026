@@ -5,6 +5,41 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261211dungeoncoin 2026-12-11
+Dungeon chests, vaults, hoards and coin-dropping events pay their full
+worth again, in platinum or gold when it is that much.  From level 50 up
+every chest held the same 100000 silver -- at level 57 about a fifth of
+what it should.
+
+@ 20261211maraudervow 2026-12-11
+The Marauder's Map's vow and 'Mischief managed' work whenever you carry
+the map -- held, in your pack or in a bag -- not only when it is held.
+
+@ 20261211hardloot 2026-12-11
+Hard dungeons and Nightmare tiers give better gear, and more of it.
+Creatures drop gear nearly twice as often (45% of kills, up to 70% in the
+deepest Nightmare), a kill is about four times as likely to give a rare or
+better and five times an epic, every piece rolls near the top of what its
+quality can be with its most affixes, and a guardian, vault or boss may
+give you a second piece.  Each Nightmare tier
+adds more.  Normal runs are unchanged.  See HELP DUNGEON.
+
+@ 20261211questitemmap 2026-12-11
+The Marauder's Map marks the item a recovery quest wants -- on the floor,
+in a container or carried by a creature -- with a red ! and a Quest Item
+line in its Footsteps & Sightings, as it marks a hunt's quarry.
+
+@ 20261211questpoints 2026-12-11
+An ordinary quest pays 20 to 30 quest points before the rush, emergency
+and streak bonuses, instead of 10 to 40: the same on average, but no more
+quests worth a quarter of the last.  The questmaster shows the sum, for
+example "Quest points: 24 for the quest, +50% streak = 36."
+
+@ 20261211skillgrants 2026-12-11 staff
+SET SKILL grants the skill or spell it names: the character can use it
+whatever their class, guild or race (a monk set identify casts it).  0 or
+SET SKILL RESET takes it back.
+
 @ 20261211marauderbosses 2026-12-11
 The Marauder's Map no longer calls every creature in a dungeon a boss.  A
 red ! is a dungeon's final boss (Ganon, in Hyrule); an orange ! is a mini

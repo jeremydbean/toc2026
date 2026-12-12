@@ -2913,6 +2913,9 @@ struct  pc_data
     bool                kit_raised      [MAX_SKILL];
     sh_int              kit_prior       [MAX_SKILL];
     int                 kit_version;
+    /* A skill staff gave with SET SKILL (legacy.c, skill_granted): usable
+       whatever the class, guild or race. Saved as Grant '<skill>'. */
+    bool                granted         [MAX_SKILL];
     bool                group_known     [MAX_GROUP];
     ALIAS_DATA          alias           [MAX_ALIASES];
     sh_int              points;
@@ -5637,6 +5640,8 @@ void    whoopee_sat             ( CHAR_DATA *ch );
 /* The new abilities, stage 4 (AGENTS.md "Stage 4: Legacy Of Past Lives,
    New Psionics, Ascendance"). legacy.c: */
 int     class_skill_level       ( const CHAR_DATA *ch, int sn );
+bool    skill_granted           ( const CHAR_DATA *ch, int sn );
+void    skill_grants_forget     ( CHAR_DATA *ch );
 int     class_skill_rating      ( const CHAR_DATA *ch, int sn );
 int     legacy_skill_level      ( const CHAR_DATA *ch, int sn );
 bool    legacy_kept             ( const CHAR_DATA *ch, int sn );

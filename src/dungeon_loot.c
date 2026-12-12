@@ -1499,6 +1499,60 @@ static bool dl_lucky_tier( CHAR_DATA *receiver )
     return true;
 }
 
+/* Hard and Nightmare loot (owner, Dec 11, 2026: "when you get into hard
+   and nightmare dungeons the gear scales more and is far more likely to
+   drop"): tuning's loot.hard row, read only in a Hard run or a Nightmare
+   tier. -1 outside one, else the tier (0 for Hard). */
+static int dl_sim_tier = -2;   /* DUNGEON LOOT ODDS: the mode it rolls as */
+
+static int dl_hard_tier( void )
+{
+    int tier;
+
+    if ( dl_sim_tier != -2 )
+        return dl_sim_tier;
+    if ( dl_ctx_run <= 0 )
+        return -1;
+    tier = dungeon_run_tier( dl_ctx_run );
+    if ( tier > 0 )
+        return tier;
+    return dungeon_run_hard( dl_ctx_run ) ? 0 : -1;
+}
+
+/* loot.hard's field plus `tier_<field>` a Nightmare tier, or `none`
+   outside Hard. */
+static double dl_hard_value( const char *field, double def, double tier_def, double none )
+{
+    char tier_field[32];
+    int tier = dl_hard_tier();
+
+    if ( tier < 0 )
+        return none;
+    snprintf( tier_field, sizeof(tier_field), "tier_%s", field );
+    return dl_field( "loot.hard", field, 0, def )
+         + tier * dl_field( "loot.hard", tier_field, 0, tier_def );
+}
+
+/* An ordinary creature's chance of gear: x1.8 in Hard, +0.1 a tier. */
+static double dl_hard_drop( void )
+{
+    return UMAX( 1.0, dl_hard_value( "drop", 1.8, 0.1, 1.0 ) );
+}
+
+/* How far up its quality's band a piece's power starts: Hard's pieces
+   roll in the top 60% (0.4), a tier 5% higher, never past 0.9. */
+static double dl_hard_top( void )
+{
+    return URANGE( 0.0, dl_hard_value( "top", 0.4, 0.05, 0.0 ), 0.9 );
+}
+
+/* The chance, in a hundred, of a second piece from a guardian, vault or
+   boss: 30 in Hard, 5 more a tier. */
+static int dl_hard_extra( void )
+{
+    return URANGE( 0, (int) dl_hard_value( "extra", 30.0, 5.0, 0.0 ), 100 );
+}
+
 /* A quality for a source: tuning's loot.trash and tier.* rows. */
 static int dl_roll_quality( int source )
 {
@@ -1515,6 +1569,14 @@ static int dl_roll_quality( int source )
     {
         w[DQUALITY_EPIC] = dl_field( key, "hard_epic", 0, w[DQUALITY_EPIC] );
         w[DQUALITY_LEGENDARY] = dl_field( key, "hard_legendary", 0, w[DQUALITY_LEGENDARY] );
+    }
+    /* Everything else in Hard or a Nightmare: loot.hard's rare, epic and
+       legendary multiply those weights (a boss has its own rows above). */
+    else if ( dl_hard_tier() >= 0 )
+    {
+        w[DQUALITY_RARE] *= dl_field( "loot.hard", "rare", 0, 2.0 );
+        w[DQUALITY_EPIC] *= dl_field( "loot.hard", "epic", 0, 3.0 );
+        w[DQUALITY_LEGENDARY] *= dl_field( "loot.hard", "legendary", 0, 3.0 );
     }
     dungeon_tier_quality( dl_ctx_run, w );  /* nightmare tiers: rare/epic/legendary odds, capped */
     return UMAX( 0, dl_pick( w, 6 ) );
@@ -2056,6 +2118,8 @@ static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
     shift = c > 0.0 ? UMAX( 0.0, sockets * 100.0 * r / c + dl_set_pct - gap ) : 0.0;
     base_hi -= shift;
     base_lo = UMIN( UMAX( 25.0, base_lo - shift ), base_hi );
+    /* Hard and Nightmare pieces roll in the top of their band. */
+    base_lo += ( base_hi - base_lo ) * dl_hard_top();
 
     /* The affixes, by the class's column. */
     switch ( quality )
@@ -2065,6 +2129,18 @@ static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
     case DQUALITY_EPIC:
     case DQUALITY_LEGENDARY: want = 4; break;
     default: want = 0; break;
+    }
+    /* Hard and Nightmare: the top of the range, and an epic or legendary
+       may carry a fifth (loot.hard top is its chance). Normal draws no
+       number here, so its dice run as before. */
+    if ( dl_hard_tier() >= 0 )
+    {
+        if ( quality == DQUALITY_MAGIC )
+            want = 2;
+        else if ( quality == DQUALITY_RARE )
+            want = 4;
+        else if ( quality >= DQUALITY_EPIC && dl_uniform( 0.0, 1.0 ) < dl_hard_top() )
+            want = 5;
     }
     while ( nchosen < want )
     {
@@ -2095,6 +2171,11 @@ static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
     {
         double amount_pct = quality == DQUALITY_MAGIC ? 0.60 : quality == DQUALITY_RARE ? 0.80
                           : quality == DQUALITY_EPIC ? 0.90 : dl_uniform( 0.95, 1.0 );
+
+        /* Hard and Nightmare: the affixes come up toward their best by the
+           same share the band's floor does (loot.hard top), so the higher
+           target above is reached, not trimmed back to Normal's. */
+        amount_pct = UMIN( 1.0, amount_pct + ( 1.0 - amount_pct ) * dl_hard_top() );
 
         for ( i = 0; i < nchosen; i++ )
         {
@@ -2309,6 +2390,7 @@ OBJ_DATA *dungeon_roll_loot( CHAR_DATA *receiver, int level, int source, int qua
         if ( source == DLOOT_TRASH
         &&   !luck_chance_roll( receiver,
                                 (int) ( 100 * dl_field( "loot.trash", "chance", 0, 13.0 )
+                                        * dl_hard_drop()
                                         * dungeon_mastery_loot_factor( receiver, dl_ctx_run ) ),
                                 10000, NULL ) )
             return NULL;
@@ -2573,17 +2655,24 @@ void dungeon_drop( CHAR_DATA *receiver, int level, int gem_level, int source,
                    CHAR_DATA *to_char, OBJ_DATA *to_obj )
 {
     OBJ_DATA *piece;
+    int pieces;
 
     if ( receiver == NULL || IS_NPC(receiver) || ( to_char == NULL && to_obj == NULL ) )
         return;
-    piece = dungeon_roll_loot( receiver, level, source, -1 );
-    dl_place( piece, to_char, to_obj );
-    /* A piece found for them alone: named as it lands, and whether it is
-       an upgrade (dungeon_compare.c, as on GET). */
-    if ( piece != NULL && dl_personal( piece ) )
+    /* A guardian, vault or boss in Hard or a Nightmare may give a second
+       piece (loot.hard extra). */
+    pieces = source != DLOOT_TRASH && number_percent() <= dl_hard_extra() ? 2 : 1;
+    while ( pieces-- > 0 )
     {
-        act( "Found for you: $p.", receiver, piece, NULL, TO_CHAR );
-        dungeon_upgrade_line( receiver, piece );
+        piece = dungeon_roll_loot( receiver, level, source, -1 );
+        dl_place( piece, to_char, to_obj );
+        /* A piece found for them alone: named as it lands, and whether it
+           is an upgrade (dungeon_compare.c, as on GET). */
+        if ( piece != NULL && dl_personal( piece ) )
+        {
+            act( "Found for you: $p.", receiver, piece, NULL, TO_CHAR );
+            dungeon_upgrade_line( receiver, piece );
+        }
     }
     dl_place( dungeon_roll_gem( receiver, gem_level, source ), to_char, to_obj );
     if ( source == DLOOT_TRASH )
@@ -3300,6 +3389,58 @@ bool dungeon_loot_staff( CHAR_DATA *ch, const char *arg, char *argument )
             toc_strlcat( buf, one, sizeof(buf) );
         }
         toc_strlcat( buf, "\n\r", sizeof(buf) );
+        send_to_char( buf, ch );
+        return true;
+    }
+    /* DUNGEON LOOT ODDS <normal|hard|nightmare <tier>> [n]: n ordinary
+       kills and n rare pieces for you, rolled as that mode would (loot.hard;
+       a tier's nightmare.loot is not in it), and nothing kept. */
+    if ( !str_cmp( a1, "odds" ) )
+    {
+        int tier = !str_cmp( a2, "normal" ) ? -1 : !str_cmp( a2, "hard" ) ? 0
+                 : !str_cmp( a2, "nightmare" ) ? URANGE( 1, dl_int( a3, 1 ), 25 ) : -3;
+        int n = URANGE( 10, dl_int( tier > 0 ? a4 : a3, 2000 ), 20000 ), i, q, drops = 0;
+        int count[6] = { 0 }, level = URANGE( 1, ch->level, DL_LEVELS );
+        double power = 0.0;
+        int powered = 0;
+
+        if ( tier == -3 )
+        {
+            send_to_char( "DUNGEON LOOT ODDS <normal|hard|nightmare <tier>> [n].\n\r", ch );
+            return true;
+        }
+        dl_sim_tier = tier;
+        for ( i = 0; i < n; i++ )
+        {
+            OBJ_DATA *obj = dungeon_roll_loot( ch, level, DLOOT_TRASH, -1 );
+            DL_MADE m;
+
+            if ( obj != NULL )
+            {
+                drops++;
+                if ( ( q = dloot_quality( obj ) ) >= 0 && q < 6 )
+                    count[q]++;
+                extract_obj( obj );
+            }
+            if ( ( obj = dl_make( dl_class_of( ch ), level, DQUALITY_RARE, -1, false, NULL,
+                                  &m ) ) != NULL )
+            {
+                if ( m.ceiling > 0.0 )
+                {
+                    power += dloot_score( obj, m.cls ) / m.ceiling;
+                    powered++;
+                }
+                extract_obj( obj );
+            }
+        }
+        snprintf( buf, sizeof(buf), "Loot odds, %s%s, level %d, %d kills: gear on %.1f%% "
+                  "(junk %d common %d magic %d rare %d epic %d legendary %d); a rare piece's "
+                  "power %.1f%% of its ceiling; a second piece from a guardian, vault or boss "
+                  "%d%%.\n\r", tier < 0 ? "normal" : tier == 0 ? "hard" : "nightmare ",
+                  tier > 0 ? a3 : "", level, n, 100.0 * drops / n, count[0], count[1], count[2],
+                  count[3], count[4], count[5], powered > 0 ? 100.0 * power / powered : 0.0,
+                  dl_hard_extra() );
+        dl_sim_tier = -2;
         send_to_char( buf, ch );
         return true;
     }
