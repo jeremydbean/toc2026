@@ -45093,3 +45093,14 @@
 1797038519	state	Alaric	57	2497	dresden.are	lvl=57 hp=1544/1544 mana=2815/2875 mv=453/983 align=1000 exp=252749 coin=308001267 bank=32030993313 qp=3343 prac=29 train=76 stash=93/350 remorts=3
 1797038519	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   320 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
 1797038526	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797038533	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1797038534	cmd	Alaric	57	2410	dresden.are	standing	100	0	-	up		Climbing the Oak Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1797038534	cmd	Alaric	57	2411	dresden.are	standing	100	0	-	up		Up in the Oak Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1797038534	cmd	Alaric	57	2414	dresden.are	standing	100	0	-	up		Top of the oak tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1797038534	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797038535	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
+1797038536	state	Alaric	57	2497	dresden.are	lvl=57 hp=1544/1544 mana=2875/2875 mv=979/983 align=1000 exp=252749 coin=308001267 bank=32030993313 qp=3343 prac=29 train=76 stash=93/350 remorts=3
+1797038536	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   320 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797038564	laid	-	0	0	-	1030	herb	42	a marjoram plant	9904	valhalla.are	scatter
+1797038564	laid	-	0	0	-	1031	herb	47	a sprig of saffron	9930	valhalla.are	scatter
+1797038564	laid	-	0	0	-	1032	component	84	a vial of froghemoth saliva	8837	kerofk.are	scatter
