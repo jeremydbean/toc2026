@@ -45730,3 +45730,33 @@
 1797044269	cmd	Alaric	57	40062	dungeon.are	fighting	82	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle hits the carnivourous whale. [-12]	-	+
 1797044281	laid	-	0	0	-	1265	herb	39	a chervil leaf	5686	tarin.are	scatter
 1797044285	coin	Alaric	57	40062	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32395203373
+1797044287	cmd	Alaric	57	40062	dungeon.are	standing	82	0	-	look	i cor	Corpse of the carnivourous whale contains: //      a draught of deep mana	-	-
+1797044289	cmd	Alaric	57	40063	dungeon.are	standing	82	0	-	south		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  Small things dart // away through the water at your feet.	-	+
+1797044292	cmd	Alaric	57	40062	dungeon.are	standing	72	0	-	north		A drowned chapel //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797044295	cmd	Alaric	57	40061	dungeon.are	standing	72	0	-	north		A pool-filled chamber //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.	-	+
+1797044296	cmd	Alaric	57	40087	dungeon.are	standing	72	0	-	east		A sealed tide vault //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.  An iron-bound chest sits on a	-	+
+1797044299	cmd	Alaric	57	40087	dungeon.are	standing	72	0	-	look	i ch	An iron-bound chest contains: //      a Frayed mantle //      100000 silver coins	-	-
+1797044301	got	Alaric	57	40087	dungeon.are	39830	a Frayed mantle	armor	57	15412914	get	an iron-bound chest
+1797044301	coin	Alaric	57	40087	dungeon.are	+10000000	loot	get	an iron-bound chest	32405203373
+1797044301	cmd	Alaric	57	40087	dungeon.are	standing	72	0	-	get	all ch	You get a Frayed mantle from an iron-bound chest. // About the same as a commoner's piwafwi. // You get 100000 silver coins from an iron-bound chest.	-	-
+1797044301	cmd	Alaric	57	40061	dungeon.are	standing	72	0	-	west		A pool-filled chamber //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.	-	+
+1797044301	cmd	Alaric	57	40062	dungeon.are	standing	72	0	-	south		A drowned chapel //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797044303	cmd	Alaric	57	40063	dungeon.are	standing	72	0	-	south		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  Small things dart // away through the water at your feet.	-	+
+1797044303	cmd	Alaric	57	40063	dungeon.are	standing	72	0	-	west		A morkoth lunges into your path before you can get away! // You parry a morkoth's attack.	-	-
+1797044306	cmd	Alaric	57	40063	dungeon.are	fighting	72	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle wounds a morkoth. [-17]	-	+
+1797044308	area	Killuminati	70	1	limbo.are	dungeon.are	limbo.are	952	goto
+1797044308	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
+1797044308	cmd	Alaric	57	40063	dungeon.are	fighting	72	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle MUTILATES a morkoth! [-38]	-	+
+1797044312	coin	Alaric	57	40063	dungeon.are	+2	loot	autogold	corpse of a morkoth	32405203375
+1797044324	cmd	Alaric	57	40063	dungeon.are	standing	72	0	-	look	i cor	Corpse of a morkoth contains: //      a scroll of plain sight	-	-
+1797044326	cmd	Alaric	57	40064	dungeon.are	standing	72	0	-	west		A Healing Room //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  This is a healing room.  Nothing is	-	+
+1797044327	cmd	Alaric	57	40065	dungeon.are	standing	72	0	-	south		A half-sunken colonnade //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797044330	cmd	Alaric	57	40065	dungeon.are	standing	72	0	-	unlock	east	*Click*	-	-
+1797044330	cmd	Alaric	57	40065	dungeon.are	standing	72	0	-	open		Ok.	-	-
+1797044332	cmd	Alaric	57	40065	dungeon.are	fighting	72	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle MASSACRES the kraken! [-49]	-	+
+1797044335	cmd	Alaric	57	40065	dungeon.are	fighting	72	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle grazes the kraken. [-8]	-	+
+1797044338	cmd	Alaric	57	40065	dungeon.are	fighting	72	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle MANGLES the kraken! [-55]	-	+
+1797044342	cmd	Alaric	57	40065	dungeon.are	fighting	72	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle MASSACRES the kraken! [-51]	-	+
+1797044344	laid	-	0	0	-	1271	herb	41	a sprig of mistletoe	5016	eastern.are	scatter
+1797044344	laid	-	0	0	-	1272	herb	52	an asparagus shoot	5070	eastern.are	scatter
+1797044344	laid	-	0	0	-	1273	component	55	a unicorn horn	5243	oldthalo.are	scatter
