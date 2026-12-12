@@ -45887,3 +45887,8 @@
 1797044621	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle MUTILATES Nyxa the Oathbound! [-37]	-	+
 1797044622	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	.	the map should work in there also	You gossip 'the map should work in there also'	-	-
 1797044624	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle hits Nyxa the Oathbound. [-10]	-	+
+1797044637	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [57 Dwarf   Emper ] Alaric, here to help. // Players found: 2	-	-
+1797044638	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle injures Nyxa the Oathbound. [-14]	-	+
+1797044640	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle devastates Nyxa the Oathbound! [-29]	-	+
+1797044642	area	Killuminati	70	1	limbo.are	dungeon.are	limbo.are	69	goto
+1797044642	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
