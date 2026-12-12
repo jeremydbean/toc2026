@@ -45785,3 +45785,10 @@
 1797044405	cmd	Alaric	57	40068	dungeon.are	fighting	61	0	fight	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [57 Dwarf   Emper ] Alaric, here to help. // Players found: 2	-	-
 1797044405	cmd	Alaric	57	40068	dungeon.are	fighting	61	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle mauls the kraken. [-21]	-	+
 1797044405	coin	Alaric	57	40068	dungeon.are	+2	loot	autogold	corpse of the kraken	32415203381
+1797044411	cmd	Alaric	57	40069	dungeon.are	standing	61	0	-	south		A drowned chapel //   The water here is very still and very black.  Small things dart away // through the water at your feet.	-	+
+1797044413	cmd	Alaric	57	40069	dungeon.are	standing	61	0	-	look	i ch	It is closed.	-	-
+1797044416	cmd	Alaric	57	40069	dungeon.are	fighting	61	0	fight	unlock	chest	You can't do that, you're fighting!	-	-
+1797044417	cmd	Alaric	57	40069	dungeon.are	fighting	61	0	fight	open	chest	A curse lies on an old chest: its lid will not lift, and shapes boil up out of its shadow! // Slay them within 20 rounds, or the chest crumbles.	-	-
+1797044418	laid	-	0	0	-	1281	herb	43	a sprig of hyssop	2163	hood.are	scatter
+1797044420	cmd	Alaric	57	40069	dungeon.are	fighting	61	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle *** DEVASTATES *** the kraken! [-63]	-	+
+1797044423	cmd	Alaric	57	40069	dungeon.are	fighting	61	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle MASSACRES the kraken! [-51]	-	+
