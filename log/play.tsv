@@ -45911,3 +45911,11 @@
 1797044679	got	Alaric	57	40086	dungeon.are	39828	Plain vambraces	armor	57	15412914	get	a stinking corpse
 1797044679	cmd	Alaric	57	40086	dungeon.are	standing	57	0	-	get	all cor	You get Plain vambraces from a stinking corpse. // Not an upgrade: -1% damage per round over some platinum arm bands.	-	-
 1797044680	cmd	Alaric	57	40090	dungeon.are	standing	57	0	-	down		Found for you: Champion's gauntlets. // Not an upgrade: +3% toughness over battle gloves. // Corlagh the Pale Leviathan waits on this floor: Extra Strong.	-	+
+1797044685	cmd	Alaric	57	40090	dungeon.are	standing	57	0	-	group		Alaric's group: // [57 Monk ] Alaric           4355/7520 hp 6438/14175 mana 5294/5315 mv 252749 xp	-	-
+1797044690	cmd	Alaric	57	40091	dungeon.are	standing	57	0	-	east		A pool-filled chamber //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797044694	cmd	Alaric	57	40091	dungeon.are	standing	47	0	-	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle injures the kraken. [-14]	-	+
+1797044696	cmd	Alaric	57	40091	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle *** DEMOLISHES *** the kraken! [-60]	-	+
+1797044699	cmd	Alaric	57	40091	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle DISEMBOWELS the kraken! [-43]	-	+
+1797044702	coin	Alaric	57	40091	dungeon.are	+2	loot	autogold	corpse of the kraken	32425203404
+1797044702	cmd	Alaric	57	40091	dungeon.are	fighting	47	1	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle wounds the kraken. [-17]	-	+
+1797044705	cmd	Alaric	57	40091	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle scratches a morkoth. [-4]	-	+
