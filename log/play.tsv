@@ -45244,3 +45244,14 @@
 1797042553	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	'	gave you two things to test. :P	You say 'i gave you two things to test. :P'	-	-
 1797042556	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	inventory		You are carrying: //      a pamphlet about the dungeons //      Hermione's beaded handbag	-	+
 1797042560	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look	pam	A folded pamphlet, stamped with the Dungeon Warden's seal, reads: //   THE DUNGEONS BENEATH THE HALL OF HEROES //   From the centre of Oak Tree Square go DOWN, then EAST, to the hall	-	+
+1797042571	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	'	and map	You say 'bag and map'	-	-
+1797042574	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look	i her	That is not a container.	-	-
+1797042579	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look	i hand	Hermione's beaded handbag contains: //      Nothing.	-	-
+1797042582	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	(social)		You fall down laughing.	-	-
+1797042583	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	force	ala look bag	% look bag // Force command issued.	-	-
+1797042588	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	say	Nice bag name	You say 'Nice bag name'	-	-
+1797042598	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	read	map	.-[ The Marauder's Map ]----------------------------------------. // |  The Questmaster's Globe, above the Oak  (City of Dresden, 9x9) //   @ You  P Player  ! Boss/Quest  ! Mini Boss  ! Hostile	-	+
+1797042599	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	'	holds 10,000 items with no weight affect, lol	You say 'it holds 10,000 items with no weight affect, lol'	-	-
+1797042602	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797042604	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	transfer	ala	Alaric appears before you. // Ok.	-	-
+1797042604	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	say	Goddamn	You say 'Goddamn'	-	-
