@@ -47709,3 +47709,22 @@
 1797084818	cmd	Alaric	57	2416	dresden.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797084819	cmd	Alaric	57	2479	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1797084819	cmd	Alaric	57	2480	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797084819	cmd	Alaric	57	2481	dresden.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797084819	cmd	Alaric	57	2514	dresden.are	standing	100	0	-	north		Dark Alley. //   When you enter the alleyway you are submerged in darkness until your eyes // adjust to the faint light that penetrates from behind and up above.  As you	-	+
+1797084820	cmd	Alaric	57	2505	dresden.are	standing	100	0	-	east		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1797084820	area	Alaric	57	9400	mobfact.are	dresden.are	mobfact.are	397	east
+1797084820	cmd	Alaric	57	9400	mobfact.are	standing	100	0	-	east		Entrance to the Mob Factory //   You find that you have entered a strange factory. This factory doesn't // make cars or computers or something - it makes mobs! The sound of	-	+
+1797084822	cmd	Alaric	57	9407	mobfact.are	standing	100	0	-	east		Entrance Hallway to Mob Factory //   You are standing in the entrance hallway of the mob factory. The sound // of machinery gets louder now, and you can hear people shouting in the	-	+
+1797084822	cmd	Alaric	57	9412	mobfact.are	standing	100	0	-	east		Entrance Hallway to Mob Factory //   You are standing in the entrance hallway of the mob factory. The sound // of machinery gets louder now, and you can hear people shouting in the	-	+
+1797084823	cmd	Alaric	57	9417	mobfact.are	standing	100	0	-	east		Primary Assembly Line //   This is the primary assembly line of the mob factory. Here, all the // mobs seen roaming around the city of Midgaard are manufactured from	-	+
+1797084824	cmd	Alaric	57	9422	mobfact.are	standing	100	0	-	east		Secondary Assembly Line //   This is the secondary asembly line of the mob factory. You are // surprised to see cityguard heads come floating on the conveyor belt!	-	+
+1797084825	cmd	Alaric	57	9422	mobfact.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797084826	cmd	Alaric	57	9421	mobfact.are	standing	100	0	-	north		Secondary Assembly Line //   This is the secondary asembly line of the mob factory. You are // surprised to see cityguard heads come floating on the conveyor belt!	-	+
+1797084827	cmd	Alaric	57	9420	mobfact.are	standing	100	0	-	north		Secondary Assembly Line //   This is the secondary asembly line of the mob factory. You are // surprised to see cityguard heads come floating on the conveyor belt!	-	+
+1797084828	cmd	Alaric	57	9420	mobfact.are	standing	100	10	-	kill	wo	Your punch does UNSPEAKABLE things to The factory worker! [-276] // The factory worker is DEAD!! // You have almost finished your QUEST!	-	+
+1797084833	area	Alaric	57	2497	dresden.are	mobfact.are	dresden.are	13	recall
+1797084833	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797084833	coin	Alaric	57	2497	dresden.are	+77064570	quests	aquest	-	33042609115
+1797084833	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3573->3573 offered=45 daily=4->4 coin=+77064570 kill=15412914 streak=11 level=57 target=-1
+1797084833	cmd	Alaric	57	2497	dresden.are	standing	100	26	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 12 in a row! A +50% bonus has been added!'	success:-	+
+1797084834	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	aquest	ga no	You safely collect 45 quest points.	-	-
