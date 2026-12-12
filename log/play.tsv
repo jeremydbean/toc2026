@@ -45548,3 +45548,9 @@
 1797043677	cmd	Alaric	57	40010	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury ^^^ DESTROYS ^^^ the carnivourous whale! [-88] // Your blazing fists of fury *** DEVASTATES *** the carnivourous whale! [-74]	-	+
 1797043681	coin	Alaric	57	40010	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32395203345
 1797043683	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	cast	tent	You call forth the power of the earth!	-	-
+1797043687	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	look	i cor	Corpse of the carnivourous whale contains: //      a tattered dungeon map //      a draught of deep healing	-	-
+1797043691	got	Alaric	57	40010	dungeon.are	39804	a tattered dungeon map	map	1	0	get	corpse of the carnivourous whale
+1797043691	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	get	map cor	You get a tattered dungeon map from corpse of the carnivourous whale.	-	-
+1797043691	laid	-	0	0	-	1196	herb	36	a belladonna plant	8718	kerofk.are	scatter
+1797043691	laid	-	0	0	-	1197	component	72	a minotaur's ear	9233	canyon.are	scatter
+1797043692	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	read	map	A tattered map of floor 1 of 4 of The Sunken Halls: //       [v]             [ ] [ ] //   [E]                 [ ]-[ ]	-	+
