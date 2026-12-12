@@ -47951,3 +47951,12 @@
 1797085324	cmd	Alaric	57	17134	highland.are	standing	100	0	-	west		A path uphill. //   The path is getting steeper and steeper while it continues uphill. You feel // yourself nearly losing your foot with almost every step.  A light rabbit, 	-	+
 1797085324	census	-	0	0	-	herbs=29/150 components=16/100 eggs=0 coin_piles=10	herbs_held=1 components_held=2 players=1	laid=28 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=49 mobs_fought=2 secs=900
 1797085324	cmd	Alaric	57	17135	highland.are	standing	100	0	-	west		A path uphill //   You are almost at the end of the path.  You struggle to scramble up the // cliffside to reach a tower you see nearby.	-	+
+1797085327	got	Alaric	57	17135	highland.are	25041	The Sceptre of Gravestone	trash	59	0	get	the floor
+1797085327	cmd	Alaric	57	17135	highland.are	standing	100	0	-	get	all	You get The Sceptre of Gravestone.	-	-
+1797085328	area	Alaric	57	2497	dresden.are	highland.are	dresden.are	176	recall
+1797085328	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797085329	coin	Alaric	57	2497	dresden.are	+46238742	quests	aquest	-	33089337841
+1797085329	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3618->3618 offered=36 daily=4->4 coin=+46238742 kill=15412914 streak=12 level=57 target=0
+1797085329	cmd	Alaric	57	2497	dresden.are	standing	100	32	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Sceptre of Gravestone to Questor Thews. // Questor Thews says 'Excellent work! The realm is in your debt!'	success:-	+
+1797085331	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	aquest	ga co	.-[ Double-or-Nothing Gamble ]-------------------------------. // | Wager: 36 quest points // | Win  : 72 quest points  (50.0% chance)	-	+
+1797085334	cmd	Alaric	57	2497	dresden.are	standing	100	6	-	aquest	ga no	You safely collect 36 quest points.	-	-
