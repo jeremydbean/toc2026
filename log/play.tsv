@@ -46140,3 +46140,12 @@
 1797045257	cmd	Alaric	57	40117	dungeon.are	standing	40	0	-	help	marks	MARKS 'DUNGEON MARKS' 'WARDEN SHOP' // Syntax: marks                   your Dungeon Marks, today's and in all //         marks shop              the warden's wares and their prices	-	+
 1797045268	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	.	if you look at the rare items, some have sockets and those gems go in and may make them better	You gossip 'if you look at the rare items, some have sockets and those gems go in and may make them better'	-	-
 1797045272	laid	-	0	0	-	1421	component	87	a vial of grey ooze	4626	dresden.are	scatter
+1797045292	cmd	Alaric	57	40117	dungeon.are	standing	40	0	-	wake		You are already standing.	-	-
+1797045292	cmd	Alaric	57	40117	dungeon.are	standing	40	0	-	look		The drowned sanctum //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.  A throne of coral and bone rises	-	+
+1797045294	cmd	Alaric	57	40117	dungeon.are	standing	40	0	-	recall		The Gods have forsaken you.  (You cannot recall from inside a dungeon -- use the entrance portal or DUNGEON LEAVE.)	-	-
+1797045301	item	Alaric	57	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797045301	item	Alaric	57	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=26 cond=100 inside=0	dungeon
+1797045301	item	Alaric	57	40117	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797045301	item	Alaric	57	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797045301	cmd	Alaric	57	39800	dungeon.are	standing	40	9	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797045304	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
