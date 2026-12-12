@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797047900
+LogO 1797047964
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,23 +49,23 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 53
+Levl 54
 Tru  69
-Plyd 705749
+Plyd 705813
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 33 261 53
-MeleeRatio 1252 261
+SkillDamage 34 263 53
+MeleeRatio 1333 263
 Scro 22
 Room 39800
-Dungeon 29 1797047437 20799 57 6799
-DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 34 6 1 0 9 3 0 1 20 3 -
+Dungeon 29 1797047437 20799 67 6799
+DRenown 157 157 0 20799 6 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  6662 9451 2965 2965 2110 2110
+HMV  6403 9463 2965 2990 2109 2116
 NewGold 45
 NewPlat 1967
-NewCopp 161
+NewCopp 162
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -74,7 +74,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 295
+AchKills 296
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -130,13 +130,13 @@ Achv mimic 1796339664
 AchCount dungeon-runs 1
 AchCount dungeon-floors 9
 AchCount dungeon-bosses 1
-AchCount dungeon-bounties 2
+AchCount dungeon-bounties 3
 AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797047900
-Rested 25852 0
+LastOut  1797047964
+Rested 25370 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -146,9 +146,9 @@ SesKill  1
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 661
+QuestPnts 671
 QuestStrk 2
-Exp  159591
+Exp  161052
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -179,8 +179,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 6
-Trai 2
+Prac 10
+Trai 3
 Tutorial 0 32776
 HeraldPamphlet 1
 Save  -7
@@ -199,7 +199,7 @@ TitleSet 1
 Pnts 40
 TSex 1
 LLev 174
-HMVP 1619 528 412
+HMVP 1631 553 418
 Cond 0 24 24
 Alias / who~
 Alias f flee~
@@ -219,7 +219,7 @@ Sk 100 'dagger'
 Sk 5 'flail'
 Sk 99 'mace'
 Sk 3 'polearm'
-Sk 67 'shield block'
+Sk 68 'shield block'
 Sk 5 'spear'
 Sk 100 'sword'
 Sk 20 'whip'
@@ -557,7 +557,7 @@ Nest 0
 Wear 17
 Lev  1
 Cost 50000
-Cond 91
+Cond 67
 Repd 0
 End
 
@@ -1689,6 +1689,52 @@ Affect -1 53 -1 2 18 0 0
 ExDe champions sash valhalla magic provenance~ a Champion's sash of Valhalla, item level 53.
 Quality: magic; made for a thief.
 Found by Astarte on floor 2 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797047763000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name rusted bracer junk~
+ShD  a Rusted bracer~
+Desc A Rusted bracer lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe rusted bracer junk provenance~ a Rusted bracer, item level 53.
+Quality: junk; made for a thief.
+Found by Astarte on floor 2 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797047934000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name battleworn robe junk~
+ShD  a Battleworn robe~
+Desc A Battleworn robe lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe battleworn robe junk provenance~ a Battleworn robe, item level 53.
+Quality: junk; made for a cleric.
+Found by Astarte on floor 2 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797047934001.
 ~
 End
 
