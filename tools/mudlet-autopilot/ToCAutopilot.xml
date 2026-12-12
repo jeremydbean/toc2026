@@ -562,7 +562,12 @@ function AP:line(text)
     if self:spell_row(text) then return end
     if has(text, "[Hit Return to continue]") then self:send("") return end
   end
-  if has(text, "You raise a level!") then self:read_spells() end
+  -- A new level may bring a spell: read SPELLS again, but only while
+  -- running and once a read (owner, Dec 11, 2026: a staff ADVANCE to 69,
+  -- one "You raise a level!" a level, sent SPELLS nineteen times).
+  if has(text, "You raise a level!") and self.running and self:now() &gt; self.spells_until then
+    self:read_spells()
+  end
   if has(text, "You have been KILLED!!") then
     self.dead = true
     self.fighting = false

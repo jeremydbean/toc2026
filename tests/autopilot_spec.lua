@@ -545,6 +545,23 @@ test("between fights a mage puts a worn-off buff back up, once", function()
   yes(has(b.take(), "spells"), "a new level reads SPELLS again")
 end)
 
+test("a big ADVANCE reads SPELLS once while running, and never when stopped", function()
+  local b = bot()
+  for _ = 1, 68 do b.ap:line("You raise a level!!  Your gain is: 10/110 hp") end
+  yes(not has(b.take(), "spells"), "stopped: no SPELLS at all")
+  b.ap:start()
+  b.take()
+  local n = 0
+  for _ = 1, 68 do b.ap:line("You raise a level!!  Your gain is: 10/110 hp") end
+  for _, c in ipairs(b.take()) do if c == "spells" then n = n + 1 end end
+  eq(n, 0, "start just read SPELLS: none until that read is done")
+  b.clock = b.clock + 10
+  for _ = 1, 68 do b.ap:line("You raise a level!!  Your gain is: 10/110 hp") end
+  n = 0
+  for _, c in ipairs(b.take()) do if c == "spells" then n = n + 1 end end
+  eq(n, 1, "later: one SPELLS for the lot")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
