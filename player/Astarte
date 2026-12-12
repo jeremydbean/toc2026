@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048222
+LogO 1797048239
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,9 +49,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 5
+Levl 6
 Tru  69
-Plyd 706071
+Plyd 706088
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -89,13 +89,13 @@ MeleeRatio 1333 263
 Scro 22
 Room 39800
 Dungeon 30 1797049384 20799 67 6799
-DRenown 157 157 0 20799 6 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 0 1 20 3 -
+DRenown 157 157 0 20799 6 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 1 1 20 3 -
 DMastery cave 1
-HMV  77 82 191 247 113 128
+HMV  82 99 191 283 110 135
 NewGold 45
 NewPlat 1967
-NewCopp 186
-NewSilv 82
+NewCopp 192
+NewSilv 92
 BankCP 0
 IntTime 1796964091
 IntTotal 0
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 309
+AchKills 312
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -167,8 +167,8 @@ AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048222
-Rested 2900 0
+LastOut  1797048239
+Rested 2416 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -180,7 +180,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 671
 QuestStrk 2
-Exp  11137
+Exp  12105
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -211,8 +211,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 17
-Trai 4
+Prac 21
+Trai 6
 Tutorial 0 32808
 HeraldPamphlet 1
 Save  -9
@@ -231,7 +231,7 @@ TitleSet 1
 Pnts 2580
 TSex 1
 LLev 0
-HMVP 82 247 128
+HMVP 99 283 135
 Cond 0 -1 -1
 Alias / who~
 Alias f flee~
@@ -1391,6 +1391,87 @@ ExDe keen spear bear magic provenance~ a Keen spear of the Bear, item level 5.
 Quality: magic; made for a warrior.
 Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048220000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 5.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048231000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name rusted mace junk~
+ShD  a Rusted mace~
+Desc A Rusted mace lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  4 1 7 7 0
+ExDe rusted mace junk provenance~ a Rusted mace, item level 5.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048231001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
