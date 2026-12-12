@@ -1,21 +1,32 @@
 #PLAYER
 Name Kyrus~
 Id   64165
-LogO 1545095705
-Vers 3
+Serial 7272648
+LogO 1797088006
+Vers 4
 Desc .~
 Prom ~
-Ignoring ~
 Race dwarf~
 Sex  1
 Cla  3
 Gui  3
 Psionic  0
+PsiGrant 0
+PsiSpec ~
+PsiKnown ~
+ChangesSeen ~
+WebNotice 1
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
+AbilVer 4
+KitVer 1
+BestVer 2
+AbilRel 30
 Cast Fors
 Levl 55
 Plyd 498630
 ListRemorts 0 ~
 NumRemorts 1
+LegacyFlags 0 1
 Note 947990183
 Scro 22
 Room 29003
@@ -24,11 +35,62 @@ NewGold 1757
 NewPlat 834
 NewCopp 5933
 NewSilv 2934
-Bank 39952
+BankCP 39952000000
+IntTime 0
+IntTotal 0
 Dcount 0
-Corpses	0
+SavedOnce 1
 PkRec 5
 PkGiv 2
+AchKills 0
+AchQuests 0
+AchDeaths 0
+AchExplore 0
+AchMaps 0
+AchCompass 0
+AchTriforce 0
+Achv level-5 1797088006
+Achv level-10 1797088006
+Achv level-15 1797088006
+Achv level-20 1797088006
+Achv level-25 1797088006
+Achv level-30 1797088006
+Achv level-40 1797088006
+Achv level-50 1797088006
+Achv level-55 1797088006
+Achv first-remort 1797088006
+Achv day-played 1797088006
+Achv first-pkill 1797088006
+Achv bank-one-platinum 1797088006
+Achv bank-hundred-platinum 1797088006
+Achv bank-ten-thousand-platinum 1797088006
+Achv carry-one-platinum 1797088006
+Achv carry-hundred-platinum 1797088006
+Achv four-denominations 1797088006
+Achv level-35 1797088006
+Achv level-45 1797088006
+Achv bank-thousand-platinum 1797088006
+Achv carry-ten-platinum 1797088006
+Achv mastered-1 1797088006
+Achv mastered-5 1797088006
+Achv weapons-1 1797088006
+Achv relic-clover-large 1797088006
+Achv crystalline-sceptre 1797088006
+Achv crystalline-sword 1797088006
+Achv crystalline-cloak 1797088006
+AchSet areas 1371892513 ~
+AchSet rooms 29003 ~
+LastOut  1797088006
+Rested 0 0
+Daily 0 0 0 0 0
+SesLogin 0
+SesDur   0
+SesExpG  0
+SesLvlG  0
+SesKill  0
+SesPK    0
+SesDead  0
+SesQuest 0
 QuestPnts 1
 Exp  202084
 Act  4457676
@@ -58,17 +120,20 @@ Color 13 7
 Color 14 11
 Color 15 6
 Color 16 6
+Color 17 10
+Color 18 12
 Pos  8
 Prac 35
 Trai 4
+Tutorial 0 0
 Save  3
 Alig  923
 Hit   91
 Dam   136
 ACs -148 -146 -157 -26
-Attr 15 13 14 13 14
-AMod 5 4 2 2 2
-Pass KywXdZywU5G42~
+Attr 15 13 14 13 14 10
+AMod 5 4 2 2 2 2
+Pass $6$.8y0/7X29F.pt1Nb$v11eOVfczWVBjBb0zBb6foUKqqF8HFmGmRwCJ6Hs9d4RnACGdhLK68dW7OUOTdjnZT/WDKrMM.mp4e7zJtCia/~
 Ariv Arriving from the $t is none other than $n Frost.~
 Dprt Leaving to $T is $n Frost.~
 Titl  the Lord of the Castle~
@@ -109,6 +174,7 @@ Sk 30 'whip'
 Sk 76 'bash'
 Sk 75 'berserk'
 Sk 75 'disarm'
+Sk 1 'heroic grip'
 Sk 95 'dodge'
 Sk 100 'enhanced damage'
 Sk 92 'hand to hand'
@@ -121,31 +187,45 @@ Sk 81 'fast healing'
 Sk 75 'door bash'
 Sk 100 'recall'
 Sk 93 'smite'
+Sk 20 'provoke'
+Sk 20 'hamstring'
+Sk 20 'sweeping strike'
+Sk 20 'bulwark'
+Sk 20 'headsman's blow'
+Sk 20 'war cry'
+Sk 20 'throat jab'
+Sk 20 'intimidating roar'
+Sk 20 'bladestorm'
+Sk 20 'heroism'
+Sk 20 'lure'
+Sk 20 'disguise'
+Sk 20 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'major globe'  17  47 -150  17          0          0
-AffD 'sanctuary'  22  47   0   0        128          0
-AffD 'haste'  20  47   4   2    2097152          0
-AffD 'bless'  33  53   8  18          0          0
-AffD 'bless'  19  53  -8  24          0          0
-AffD 'force sword'  31  47   0   0          0        512
-AffD 'divine protection'  29  47   0   0          0       4096
-AffD 'aid'  23  47   7  18          0          0
-AffD 'aid'  32  47  22  13          0          0
-AffD 'fly'   0  50   0   0     524288          0
-AffD 'frenzy'   0  47  11  18          0          0
-AffD 'frenzy'  25  47  11  19          0          0
-AffD 'frenzy'  27  47 110  17          0          0
-AffD 'giant strength'  33  47   4   1          0          0
-AffD 'infravision'   0 117   0   0        512          0
-AffD 'power gloves'   0  47  35  19          0          0
-AffD 'detect invis'  15  47   0   0          8          0
-AffD 'detect hidden'  23  47   0   0         32          0
-AffD 'frost shield'  27  47   0   0          0         16
-AffD 'fire shield'   2  47   0   0          0          8
-AffD 'protection evil'   5  47   0   0       8192          0
+Gr 'warrior guild'
 AffD 'pass door'   0  47   0   0    1048576          0
+AffD 'protection evil'   5  47   0   0       8192          0
+AffD 'fire shield'   2  47   0   0          0          8
+AffD 'frost shield'  27  47   0   0          0         16
+AffD 'detect hidden'  23  47   0   0         32          0
+AffD 'detect invis'  15  47   0   0          8          0
+AffD 'power gloves'   0  47  35  19          0          0
+AffD 'infravision'   0 117   0   0        512          0
+AffD 'giant strength'  33  47   4   1          0          0
+AffD 'frenzy'  27  47 110  17          0          0
+AffD 'frenzy'  25  47  11  19          0          0
+AffD 'frenzy'   0  47  11  18          0          0
+AffD 'fly'   0  50   0   0     524288          0
+AffD 'aid'  32  47  22  13          0          0
+AffD 'aid'  23  47   7  18          0          0
+AffD 'divine protection'  29  47   0   0          0       4096
+AffD 'force sword'  31  47   0   0          0        512
+AffD 'bless'  19  53  -8  24          0          0
+AffD 'bless'  33  53   8  18          0          0
+AffD 'haste'  20  47   4   2    2097152          0
+AffD 'sanctuary'  22  47   0   0        128          0
+AffD 'major globe'  17  47 -150  17          0          0
 End
 
 #O
@@ -162,7 +242,7 @@ Vnum 3737
 Nest 0
 Wear -1
 Lev  1
-Cost 10
+Cost 100000
 Cond 22
 Repd 0
 Val  2 3 3 0 0
@@ -185,7 +265,7 @@ Nest 0
 ExtF 21
 Wear 10
 Lev  30
-Cost 4000
+Cost 40000000
 Cond 71
 Repd 0
 End
@@ -196,7 +276,7 @@ Nest 0
 ExtF 20
 Wear 5
 Lev  43
-Cost 950
+Cost 9500000
 Cond 90
 Repd 0
 End
@@ -206,7 +286,7 @@ Vnum 717
 Nest 0
 Wear 15
 Lev  40
-Cost 450
+Cost 4500000
 Cond 100
 Repd 0
 End
@@ -216,7 +296,7 @@ Vnum 717
 Nest 0
 Wear 14
 Lev  40
-Cost 450
+Cost 4500000
 Cond 92
 Repd 0
 Affect -1 40 -1 4 24 0 0
@@ -227,7 +307,7 @@ Vnum 29206
 Nest 0
 Wear 13
 Lev  50
-Cost 2000
+Cost 20000000
 Cond 82
 Repd 0
 End
@@ -238,7 +318,7 @@ Nest 0
 ExtF 2100289
 Wear 17
 Lev  50
-Cost 6000
+Cost 60000000
 Cond 100
 Repd 0
 Affect -1 50 -1 -1 1 0 0
@@ -250,7 +330,7 @@ Nest 0
 ExtF 2100545
 Wear 4
 Lev  50
-Cost 3000
+Cost 30000000
 Cond 100
 Repd 0
 End
@@ -260,7 +340,7 @@ Vnum 10049
 Nest 0
 Wear -1
 Lev  32
-Cost 2300
+Cost 23000000
 Cond 100
 Repd 0
 Affect -1 32 -1 5 21 0 0
@@ -272,11 +352,11 @@ Nest 0
 ExtF 2100545
 Wear 3
 Lev  50
-Cost 3000
+Cost 30000000
 Cond 100
 Repd 0
-Affect -1 50 -1 5 23 0 0
 Affect -1 50 -1 -3 3 0 0
+Affect -1 50 -1 5 23 0 0
 End
 
 #O
@@ -284,12 +364,12 @@ Vnum 29235
 Nest 0
 Wear 9
 Lev  53
-Cost 5000
+Cost 50000000
 Cond 99
 Repd 0
-Affect -1 53 -1 -1 24 0 0
-Affect -1 53 -1 3 24 0 0
 Affect -1 53 -1 10 17 0 0
+Affect -1 53 -1 3 24 0 0
+Affect -1 53 -1 -1 24 0 0
 End
 
 #O
@@ -297,7 +377,7 @@ Vnum 29215
 Nest 0
 Wear 6
 Lev  51
-Cost 5000
+Cost 50000000
 Cond 100
 Repd 0
 End
@@ -307,7 +387,7 @@ Vnum 29227
 Nest 0
 Wear 7
 Lev  53
-Cost 5000
+Cost 50000000
 Cond 100
 Repd 0
 Affect -1 53 -1 -17 12 0 0
@@ -319,7 +399,7 @@ Nest 0
 ExtF 2100544
 Wear -1
 Lev  49
-Cost 4000
+Cost 40000000
 Cond 100
 Repd 0
 End
@@ -330,7 +410,7 @@ Nest 0
 ExtF 6
 Wear 2
 Lev  53
-Cost 1500
+Cost 15000000
 Cond 89
 Repd 0
 End
@@ -341,7 +421,7 @@ Nest 0
 ExtF 6
 Wear 1
 Lev  53
-Cost 1500
+Cost 15000000
 Cond 100
 Repd 0
 End
@@ -351,7 +431,7 @@ Vnum 29236
 Nest 0
 Wear 8
 Lev  53
-Cost 5000
+Cost 50000000
 Cond 100
 Repd 0
 End
@@ -362,7 +442,7 @@ Nest 0
 ExtF 2100544
 Wear -1
 Lev  50
-Cost 4000
+Cost 40000000
 Cond 100
 Repd 0
 Affect -1 50 -1 -1 2 0 0
@@ -373,7 +453,7 @@ Vnum 5634
 Nest 0
 Wear -1
 Lev  52
-Cost 5000
+Cost 50000000
 Cond 100
 Repd 0
 End
@@ -383,7 +463,7 @@ Vnum 17008
 Nest 0
 Wear -1
 Lev  52
-Cost 4800
+Cost 48000000
 Cond 100
 Repd 0
 Affect -1 52 -1 -1 13 0 0
@@ -403,7 +483,7 @@ Vnum 29211
 Nest 0
 Wear -1
 Lev  51
-Cost 5000
+Cost 50000000
 Cond 96
 Repd 0
 Affect -1 51 -1 -19 12 0 0
@@ -415,7 +495,7 @@ Nest 0
 ExtF 19
 Wear -1
 Lev  53
-Cost 2000
+Cost 20000000
 Cond 100
 Repd 0
 End
@@ -426,7 +506,7 @@ Nest 0
 ExtF 19
 Wear -1
 Lev  53
-Cost 2000
+Cost 20000000
 Cond 100
 Repd 0
 End
@@ -437,7 +517,7 @@ Nest 0
 ExtF 19
 Wear -1
 Lev  53
-Cost 2000
+Cost 20000000
 Cond 100
 Repd 0
 End
@@ -448,7 +528,7 @@ Nest 0
 ExtF 19
 Wear -1
 Lev  53
-Cost 2000
+Cost 20000000
 Cond 100
 Repd 0
 End
@@ -458,7 +538,7 @@ Vnum 29240
 Nest 0
 Wear 11
 Lev  54
-Cost 3000
+Cost 30000000
 Cond 100
 Repd 0
 Val  14 14 14 9 0
@@ -469,7 +549,7 @@ Vnum 13295
 Nest 0
 Wear -1
 Lev  50
-Cost 50
+Cost 500000
 Cond 100
 Repd 0
 End
@@ -480,7 +560,7 @@ Nest 0
 ExtF 19
 Wear 16
 Lev  53
-Cost 2000
+Cost 20000000
 Cond 100
 Repd 0
 End
@@ -491,7 +571,7 @@ Nest 0
 ExtF 3145986
 Wear -1
 Lev  54
-Cost 7000
+Cost 70000000
 Cond 100
 Repd 0
 End
