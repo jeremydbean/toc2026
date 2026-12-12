@@ -48353,3 +48353,21 @@
 1797117484	cmd	Alaric	57	4163	moria.are	standing	100	0	-	south		The small maze //   You are in a small maze, where the air is damp. Exits // leads to the north and east.	-	+
 1797117485	cmd	Alaric	57	4163	moria.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
 1797117485	cmd	Alaric	57	4162	moria.are	standing	100	0	-	west		The small maze //   You are in a small maze. The floor is mainly covered by // water, exits leads north, east and south.	-	+
+1797117486	cmd	Alaric	57	4166	moria.are	standing	100	0	-	south		The wet maze //   You are in a part of the maze where the floor is fully covered // by water. The maze continues to the north, east and south.	-	+
+1797117486	cmd	Alaric	57	4167	moria.are	standing	100	0	-	east		The wet maze //   You are in a small maze, the floor is covered by water, the // maze continues east, west and south.	-	+
+1797117486	cmd	Alaric	57	4171	moria.are	standing	100	0	-	south		End of maze //   You are at the end of the small maze which continues north. // Above you a hole leads up.	-	+
+1797117489	cmd	Alaric	57	4074	moria.are	standing	100	0	-	up		The hole //   You are at a small hole in the floor, you can either leave north // or try your luck and leave down into the unknown!	-	+
+1797117491	cmd	Alaric	57	4072	moria.are	standing	100	0	-	north		The tunnel //   You are in a narrow tunnel, which leads both to the east and the // south. There is also an exit towards the west, where you see a large	-	+
+1797117492	cmd	Alaric	57	4072	moria.are	standing	100	0	-	scan		the warrior                        -to the East. // the large hobgoblin                -to the West. // the warrior                        -to the far West.	-	-
+1797117492	laid	-	0	0	-	885	herb	42	a marjoram plant	7284	sewer.are	scatter
+1797117492	laid	-	0	0	-	886	herb	50	a head of cabbage	7213	sewer.are	scatter
+1797117492	laid	-	0	0	-	887	component	79	a glass container of cobwebs	15073	campus.are	scatter
+1797117493	cmd	Alaric	57	4073	moria.are	standing	100	0	-	east		End of tunnel //   The tunnel stops here. // [Exits: west]	-	+
+1797117494	coin	Alaric	57	4073	moria.are	+4200	loot	autogold	corpse of the warrior	33243471181
+1797117494	coin	Alaric	57	4073	moria.are	+84	loot	autogold	corpse of the warrior	33243471265
+1797117494	cmd	Alaric	57	4073	moria.are	standing	100	8	-	kill	wa	Your punch <<< ERADICATES >>> the warrior! [-193] // The warrior is DEAD!! // You have almost finished your QUEST!	-	+
+1797117498	area	Alaric	57	2497	dresden.are	moria.are	dresden.are	99	recall
+1797117498	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797117499	coin	Alaric	57	2497	dresden.are	+92477484	quests	aquest	-	33335948749
+1797117499	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3730->3730 offered=40 daily=4->4 coin=+92477484 kill=15412914 streak=15 level=57 target=-1
+1797117499	cmd	Alaric	57	2497	dresden.are	standing	100	26	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 16 in a row! A +50% bonus has been added!'	success:-	+
