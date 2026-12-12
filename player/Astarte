@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048559
+LogO 1797048600
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  69
-Plyd 706408
+Plyd 706449
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -84,18 +84,18 @@ LegacyPct 1 20 'lure'
 LegacyPct 1 20 'disguise'
 LegacyPct 1 20 'smoke cloud'
 Note 1790386686
-SkillDamage 0 1 7
-MeleeRatio 250 1
+SkillDamage 0 2 9
+MeleeRatio 259 2
 Scro 22
 Room 39800
 Dungeon 30 1797049384 20799 67 6799
-DRenown 165 165 0 20799 14 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 2 1 20 5 -
+DRenown 199 199 0 20799 18 20793 4 0 0 20799 2971 5 2 35 35 6 1 0 9 3 3 1 20 6 -
 DMastery cave 1
-HMV  143 143 209 396 105 156
+HMV  143 143 212 396 104 156
 NewGold 45
 NewPlat 1967
-NewCopp 274
-NewSilv 92
+NewCopp 291
+NewSilv 110
 BankCP 0
 IntTime 1796964091
 IntTotal 0
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 354
+AchKills 363
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -139,7 +139,10 @@ Achv carry-thousand-platinum 1790829651
 Achv benchmark-champion 1790838495
 Achv mastered-1 1796339037
 Achv mastered-5 1796339037
+Achv mastered-15 1797048600
 Achv weapons-1 1796339037
+Achv weapons-3 1797048600
+Achv weapons-5 1797048600
 Achv crystalline-sword 1796339037
 Achv crystalline-cloak 1796339037
 Achv close-call-divine 1797048156
@@ -160,14 +163,14 @@ Achv champion-pack 1796591720
 Achv rare-elite 1796580862
 Achv mimic 1796339664
 AchCount dungeon-runs 1
-AchCount dungeon-floors 11
+AchCount dungeon-floors 12
 AchCount dungeon-bosses 1
-AchCount dungeon-bounties 3
+AchCount dungeon-bounties 4
 AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048559
+LastOut  1797048600
 Rested 2785 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
@@ -178,9 +181,9 @@ SesKill  1
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 821
+QuestPnts 881
 QuestStrk 2
-Exp  19020
+Exp  19445
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -242,80 +245,106 @@ Alias k bash~
 Alias tit1 title !  O==}-DEFENDER OF GOD-->~
 Alias 1 sneak~
 Alias 2 berserk~
+Sk 100 'earthquake'
+Sk 100 'harm'
+Sk 100 'infravision'
+Sk 100 'major globe'
+Sk 100 'plague'
+Sk 100 'vortex'
+Sk 100 'ventriloquate'
 Sk 1 'mindbar'
 Sk 1 'project'
 Sk 1 'pyrotechnics'
 Sk 1 'telekinesis'
-Sk 30 'axe'
-Sk 30 'dagger'
-Sk 25 'flail'
-Sk 25 'mace'
-Sk 35 'polearm'
-Sk 1 'shield block'
-Sk 30 'spear'
-Sk 80 'sword'
-Sk 30 'whip'
-Sk 1 'disarm'
-Sk 1 'heroic grip'
-Sk 1 'kick'
-Sk 1 'parry'
-Sk 1 'rescue'
-Sk 1 'second attack'
+Sk 100 'axe'
+Sk 100 'dagger'
+Sk 100 'flail'
+Sk 100 'mace'
+Sk 100 'polearm'
+Sk 100 'shield block'
+Sk 100 'spear'
+Sk 100 'sword'
+Sk 100 'whip'
+Sk 100 'archery'
+Sk 100 'bash'
+Sk 100 'berserk'
+Sk 100 'danger sense'
+Sk 100 'destruction'
+Sk 100 'dirt kicking'
+Sk 100 'disarm'
+Sk 100 'heroic grip'
+Sk 100 'dodge'
+Sk 100 'enhanced damage'
+Sk 100 'hand to hand'
+Sk 100 'kick'
+Sk 100 'parry'
+Sk 100 'rescue'
+Sk 100 'second attack'
+Sk 100 'third attack'
+Sk 100 'despair'
+Sk 100 'fast healing'
+Sk 100 'door bash'
+Sk 100 'ride'
+Sk 100 'shove'
 Sk 100 'recall'
+Sk 100 'smite'
+Sk 100 'provoke'
+Sk 100 'hamstring'
+Sk 100 'sweeping strike'
+Sk 100 'bulwark'
+Sk 100 'headsman's blow'
+Sk 100 'war cry'
+Sk 100 'throat jab'
+Sk 100 'intimidating roar'
+Sk 100 'last stand'
+Sk 100 'bladestorm'
+Sk 100 'heroism'
+Sk 100 'lure'
+Sk 100 'disguise'
+Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'empower'   0  21  50  16          0          0
-AffD 'empower'   1  21 -100  17          0          0
-AffD 'empower'   2  21  20  19          0          0
-AffD 'empower'   2  21  20  18          0          0
-AffD 'empower'   3  21  15   5          0          0
-AffD 'empower'   0  21  11   2          0          0
-AffD 'empower'   2  21  15   4          0          0
-AffD 'empower'   0  21  15   3          0          0
-AffD 'giant strength'   1  21  15   1          0          0
-AffD 'fire shield'   3  21   0   0          0          8
-AffD 'protection evil'   2  21   0   0       8192          0
-AffD 'pass door'   0  21   0   0    1048576          0
-AffD 'fly'   2  21   0   0     524288          0
-AffD 'haste'   2  59   4   2    2097152          0
-AffD 'sanctuary'   3  59   0   0        128          0
-AffD 'empower'   0  21   0   0          0          0
-AffD 'shroud'  67  21 -35  17          0          0
-AffD 'power gloves'  67  21  35  19          0          0
-AffD 'detect evil'  70  21   0   0          4          0
-AffD 'detect good'  69  21   0   0          0          2
-AffD 'detect magic'  69  21   0   0         16          0
-AffD 'detect hidden'  68  21   0   0         32          0
-AffD 'detect invis'  66  21   0   0          8          0
-AffD 'infravision'  67  21   0   0        512          0
-AffD 'frenzy'  70  21 110  17          0          0
-AffD 'frenzy'  66  21  11  19          0          0
-AffD 'frenzy'  70  21  11  18          0          0
-AffD 'giant strength'  68  21   4   1          0          0
-AffD 'fire shield'  70  21   0   0          0          8
-AffD 'protection evil'  68  21   0   0       8192          0
-AffD 'pass door'  69  21   0   0    1048576          0
-AffD 'fly'  68  21   0   0     524288          0
-AffD 'haste'  70  59   4   2    2097152          0
-AffD 'sanctuary'  70  59   0   0        128          0
-AffD 'stone skin'  69  21 -40  17          0          0
-AffD 'shield'  66  21 -20  17          0          0
-AffD 'bless'  66  21  -8  24          0          0
-AffD 'bless'  68  21   8  18          0          0
-AffD 'armor'  67  21 -20  17          0          0
-End
-
-#O
-Vnum 3610
-Nest 0
-ExtF 533
-Wear -1
-Lev  24
-Cost 15000000
-Cond 100
-Repd 0
+AffD 'empower'   0  20  50  16          0          0
+AffD 'empower'   1  20 -100  17          0          0
+AffD 'empower'   2  20  20  19          0          0
+AffD 'empower'   2  20  20  18          0          0
+AffD 'empower'   3  20  15   5          0          0
+AffD 'empower'   0  20  11   2          0          0
+AffD 'empower'   2  20  15   4          0          0
+AffD 'empower'   0  20  15   3          0          0
+AffD 'giant strength'   1  20  15   1          0          0
+AffD 'fire shield'   3  20   0   0          0          8
+AffD 'protection evil'   2  20   0   0       8192          0
+AffD 'pass door'   0  20   0   0    1048576          0
+AffD 'fly'   2  20   0   0     524288          0
+AffD 'haste'   2  58   4   2    2097152          0
+AffD 'sanctuary'   3  58   0   0        128          0
+AffD 'empower'   0  20   0   0          0          0
+AffD 'shroud'  67  20 -35  17          0          0
+AffD 'power gloves'  67  20  35  19          0          0
+AffD 'detect evil'  70  20   0   0          4          0
+AffD 'detect good'  68  20   0   0          0          2
+AffD 'detect magic'  69  20   0   0         16          0
+AffD 'detect hidden'  68  20   0   0         32          0
+AffD 'detect invis'  66  20   0   0          8          0
+AffD 'infravision'  67  20   0   0        512          0
+AffD 'frenzy'  70  20 110  17          0          0
+AffD 'frenzy'  66  20  11  19          0          0
+AffD 'frenzy'  70  20  11  18          0          0
+AffD 'giant strength'  67  20   4   1          0          0
+AffD 'fire shield'  69  20   0   0          0          8
+AffD 'protection evil'  68  20   0   0       8192          0
+AffD 'pass door'  68  20   0   0    1048576          0
+AffD 'fly'  68  20   0   0     524288          0
+AffD 'haste'  70  58   4   2    2097152          0
+AffD 'sanctuary'  70  58   0   0        128          0
+AffD 'stone skin'  69  20 -40  17          0          0
+AffD 'shield'  66  20 -20  17          0          0
+AffD 'bless'  65  20  -8  24          0          0
+AffD 'bless'  67  20   8  18          0          0
+AffD 'armor'  66  20 -20  17          0          0
 End
 
 #O
@@ -1239,7 +1268,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 190 0 0
+Val  0 0 189 0 0
 End
 
 #O
@@ -1270,430 +1299,6 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine hauberk common~
-ShD  a Fine hauberk~
-Desc A Fine hauberk lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine hauberk common provenance~ a Fine hauberk, item level 5.
-Quality: common; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048191000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain sleeves common~
-ShD  Plain sleeves~
-Desc Plain sleeves lie here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe plain sleeves common provenance~ Plain sleeves, item level 5.
-Quality: common; made for a monk.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048203000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 5.
-Quality: common; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048209000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name keen spear bear magic~
-ShD  a Keen spear of the Bear~
-Desc A Keen spear of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  5
-Cost 1020
-Cond 100
-Repd 0
-Val  3 1 9 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 5 -1 1 18 0 0
-Affect -1 5 -1 1 1 0 0
-ExDe keen spear bear magic provenance~ a Keen spear of the Bear, item level 5.
-Quality: magic; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048220000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 5.
-Quality: common; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048231000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name rusted mace junk~
-ShD  a Rusted mace~
-Desc A Rusted mace lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  4 1 7 7 0
-ExDe rusted mace junk provenance~ a Rusted mace, item level 5.
-Quality: junk; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048231001.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine sash common provenance~ a Fine sash, item level 6.
-Quality: common; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048244000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy sash common~
-ShD  a Sturdy sash~
-Desc A Sturdy sash lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sturdy sash common provenance~ a Sturdy sash, item level 7.
-Quality: common; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048292000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy armband common~
-ShD  a Sturdy armband~
-Desc A Sturdy armband lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy armband common provenance~ a Sturdy armband, item level 7.
-Quality: common; made for a warrior.
-Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048296000.
-~
-End
-
-#O
-Vnum 39960
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  7
-Cost 357
-Cond 100
-Repd 0
-Val  7 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten boots junk~
-ShD  Moth-eaten boots~
-Desc Moth-eaten boots lie here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 7.
-Quality: junk; made for a warrior.
-Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048312000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  7
-Cost 357
-Cond 100
-Repd 0
-Val  7 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name belt magic~
-ShD  a belt~
-Desc A belt lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe belt magic provenance~ a belt, item level 7.
-Quality: magic; made for a warrior.
-Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048318000.
-~
-End
-
-#O
 Vnum 39825
 Nest 0
 Name grim legguards magic~
@@ -1710,290 +1315,6 @@ ExDe grim legguards magic provenance~ Grim legguards, item level 7.
 Quality: magic; made for a warrior.
 Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048324000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  7
-Cost 357
-Cond 100
-Repd 0
-Val  7 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine cuff common~
-ShD  a Fine cuff~
-Desc A Fine cuff lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cuff common provenance~ a Fine cuff, item level 7.
-Quality: common; made for a warrior.
-Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048329000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed vambraces junk~
-ShD  Frayed vambraces~
-Desc Frayed vambraces lie here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 8.
-Quality: junk; made for a warrior.
-Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048337000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cape magic~
-ShD  a cape~
-Desc A cape lies here.~
-ExtF 64
-Wear -1
-Lev  8
-Cost 1632
-Cond 100
-Repd 0
-ExDe cape magic provenance~ a cape, item level 8.
-Quality: magic; made for a warrior.
-Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048346000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound torc common provenance~ a Sound torc, item level 8.
-Quality: common; made for a warrior.
-Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048399000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 10
-Nest 0
-ShD  a very rotted corpse~
-Desc Maggots are munching on a rotting corpse.~
-Wear -1
-Lev  5
-Time 2
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 12
-Nest 0
-ShD  the head of the sea-horse~
-Desc The severed head of the sea-horse is lying here.~
-Wear -1
-Time 2
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 9.
-Quality: common; made for a warrior.
-Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048532000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn leggings junk~
-ShD  Battleworn leggings~
-Desc Battleworn leggings lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 9.
-Quality: junk; made for a mage.
-Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048533000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -2017,8 +1338,119 @@ ExDe grim boots magic provenance~ Grim boots, item level 9.
 End
 
 #O
-Vnum 39837
+Vnum 20308
 Nest 0
+Wear -1
+Lev  1
+Cost 100000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 1
+Name plain mantle common~
+ShD  a Plain mantle~
+Desc A Plain mantle lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+ExDe plain mantle common provenance~ a Plain mantle, item level 9.
+Quality: common; made for a warrior.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048595000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39825
+Nest 1
+Name superior greaves magic~
+ShD  Superior greaves~
+Desc Superior greaves lie here.~
+ExtF 64
+Wear -1
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe superior greaves magic provenance~ Superior greaves, item level 9.
+Quality: magic; made for a necromancer.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048577000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39901
+Nest 1
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 1
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 1
 Name draught potion mana~
 ShD  a pale mana draught~
 Desc A pale mana draught lies here.~
@@ -2032,8 +1464,73 @@ Spell 1 'restore mana'
 End
 
 #O
+Vnum 39834
+Nest 1
+Name battleworn amulet junk~
+ShD  a Battleworn amulet~
+Desc A Battleworn amulet lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+ExDe battleworn amulet junk provenance~ a Battleworn amulet, item level 9.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048559000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name battleworn ring junk~
+ShD  a Battleworn ring~
+Desc A Battleworn ring lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe battleworn ring junk provenance~ a Battleworn ring, item level 9.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048556000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
 Vnum 39824
-Nest 0
+Nest 1
 Name cracked coif junk~
 ShD  a Cracked coif~
 Desc A Cracked coif lies here.~
@@ -2050,23 +1547,8 @@ ExDe cracked coif junk provenance~ a Cracked coif, item level 9.
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
-Nest 0
+Nest 1
 Name draught potion mana~
 ShD  a pale mana draught~
 Desc A pale mana draught lies here.~
@@ -2080,21 +1562,722 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name battleworn ring junk~
-ShD  a Battleworn ring~
-Desc A Battleworn ring lies here.~
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 1
+Name battleworn leggings junk~
+ShD  Battleworn leggings~
+Desc Battleworn leggings lie here.~
 Wear -1
 Lev  9
 Cost 918
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-ExDe battleworn ring junk provenance~ a Battleworn ring, item level 9.
-Quality: junk; made for a warrior.
-Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048556000.
+Val  1 1 1 1 0
+ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 9.
+Quality: junk; made for a mage.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048533000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 1
+Name sturdy sleeves common~
+ShD  Sturdy sleeves~
+Desc Sturdy sleeves lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 9.
+Quality: common; made for a warrior.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048532000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 12
+Nest 1
+ShD  the head of the sea-horse~
+Desc The severed head of the sea-horse is lying here.~
+Wear -1
+Time 1
+Cost 0
+Cond 25
+Repd 0
+End
+
+#O
+Vnum 10
+Nest 1
+ShD  an old skeleton~
+Desc An old skeleton is lying here.~
+Wear -1
+Lev  5
+Time 1
+Cost 0
+Cond 25
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 1
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe sound torc common provenance~ a Sound torc, item level 8.
+Quality: common; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048399000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 1
+Name cape magic~
+ShD  a cape~
+Desc A cape lies here.~
+ExtF 64
+Wear -1
+Lev  8
+Cost 1632
+Cond 100
+Repd 0
+ExDe cape magic provenance~ a cape, item level 8.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048346000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39828
+Nest 1
+Name frayed vambraces junk~
+ShD  Frayed vambraces~
+Desc Frayed vambraces lie here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 8.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048337000.
+~
+End
+
+#O
+Vnum 39832
+Nest 1
+Name fine cuff common~
+ShD  a Fine cuff~
+Desc A Fine cuff lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine cuff common provenance~ a Fine cuff, item level 7.
+Quality: common; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048329000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 1
+Name belt magic~
+ShD  a belt~
+Desc A belt lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe belt magic provenance~ a belt, item level 7.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048318000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39826
+Nest 1
+Name moth-eaten boots junk~
+ShD  Moth-eaten boots~
+Desc Moth-eaten boots lie here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 7.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048312000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39960
+Nest 1
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 1
+Name sturdy armband common~
+ShD  a Sturdy armband~
+Desc A Sturdy armband lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe sturdy armband common provenance~ a Sturdy armband, item level 7.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048296000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name sturdy sash common~
+ShD  a Sturdy sash~
+Desc A Sturdy sash lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy sash common provenance~ a Sturdy sash, item level 7.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048292000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 1
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine sash common provenance~ a Fine sash, item level 6.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048244000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39820
+Nest 1
+Name rusted mace junk~
+ShD  a Rusted mace~
+Desc A Rusted mace lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  4 1 7 7 0
+ExDe rusted mace junk provenance~ a Rusted mace, item level 5.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048231001.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 1
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 5.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048231000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 1
+Name keen spear bear magic~
+ShD  a Keen spear of the Bear~
+Desc A Keen spear of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  5
+Cost 1020
+Cond 100
+Repd 0
+Val  3 1 9 11 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 5 -1 1 18 0 0
+Affect -1 5 -1 1 1 0 0
+ExDe keen spear bear magic provenance~ a Keen spear of the Bear, item level 5.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048220000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 1
+Name sound circlet common~
+ShD  a Sound circlet~
+Desc A Sound circlet lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sound circlet common provenance~ a Sound circlet, item level 5.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048209000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39828
+Nest 1
+Name plain sleeves common~
+ShD  Plain sleeves~
+Desc Plain sleeves lie here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe plain sleeves common provenance~ Plain sleeves, item level 5.
+Quality: common; made for a monk.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048203000.
+~
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 1
+Name fine hauberk common~
+ShD  a Fine hauberk~
+Desc A Fine hauberk lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine hauberk common provenance~ a Fine hauberk, item level 5.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048191000.
+~
+End
+
+#O
+Vnum 3610
+Nest 1
+ExtF 533
+Wear -1
+Lev  24
+Cost 15000000
+Cond 100
+Repd 0
 End
 
 #STASH
