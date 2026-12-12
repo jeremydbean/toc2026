@@ -47151,3 +47151,14 @@
 1797048644	cmd	Astarte	9	40250	dungeon.are	standing	100	0	-	down		Found for you: a Champion's belt. // About the same as an empty slot. // Oszrel Voice of the Deep Tide: It speaks with the voice of the sea, and the sea has never once been merciful.	-	+
 1797048645	cmd	Astarte	9	40252	dungeon.are	standing	100	0	-	east		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.  This is a healing room.	-	+
 1797048646	cmd	Astarte	9	40256	dungeon.are	standing	100	0	-	east		A weed-choked corridor //   The floor is slick with green slime.  Carvings of fish-headed figures // line the walls, worn smooth by the water.	-	+
+1797048648	coin	Astarte	9	40256	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	1967461295
+1797048648	cmd	Astarte	9	40256	dungeon.are	standing	100	1	-	kill	foe	Your slash misses the winged serpent. [-0] // Your slash *** DEVASTATES *** the winged serpent! [-73] // The winged serpent is DEAD!!	-	+
+1797048652	cmd	Astarte	9	40252	dungeon.are	standing	100	0	-	west		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.  This is a healing room.	-	+
+1797048653	cmd	Astarte	9	40250	dungeon.are	standing	100	0	-	west		The foot of the flooded stair //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.  The stair you came down has vanished under black	-	+
+1797048654	cmd	Astarte	9	40254	dungeon.are	standing	100	0	-	north		A weed-choked corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.	-	+
+1797048656	coin	Astarte	9	40254	dungeon.are	+2	loot	autoloot	corpse of the triton archer	1967461297
+1797048656	cmd	Astarte	9	40254	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** the triton archer! [-77] // The triton archer is DEAD!! // You receive 36 experience points.	-	+
+1797048660	cmd	Astarte	9	40258	dungeon.are	standing	100	0	-	north		A half-sunken colonnade //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
+1797048661	got	Astarte	9	40258	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of the triton archer
+1797048661	coin	Astarte	9	40258	dungeon.are	+2	loot	autoloot	corpse of the triton archer	1967461299
+1797048661	cmd	Astarte	9	40258	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** the triton archer! [-80] // The triton archer is DEAD!! // You receive 23 experience points.	-	+
