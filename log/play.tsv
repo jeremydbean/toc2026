@@ -45760,3 +45760,28 @@
 1797044344	laid	-	0	0	-	1271	herb	41	a sprig of mistletoe	5016	eastern.are	scatter
 1797044344	laid	-	0	0	-	1272	herb	52	an asparagus shoot	5070	eastern.are	scatter
 1797044344	laid	-	0	0	-	1273	component	55	a unicorn horn	5243	oldthalo.are	scatter
+1797044348	coin	Alaric	57	40065	dungeon.are	+2	loot	autogold	corpse of the kraken	32405203377
+1797044352	cmd	Alaric	57	40065	dungeon.are	standing	72	0	-	look	i cor	Corpse of the kraken contains: //      Nothing.	-	-
+1797044357	cmd	Alaric	57	40065	dungeon.are	standing	72	0	-	unlock	eat	I see no eat here.	-	-
+1797044358	cmd	Alaric	57	40088	dungeon.are	standing	72	0	-	east		A sealed tide vault //   The walls are crusted with barnacles and pale coral.  Small things dart // away through the water at your feet.  An iron-bound chest sits on a dry	-	+
+1797044360	cmd	Alaric	57	40088	dungeon.are	standing	72	0	-	look	i ch	An iron-bound chest contains: //      Sound boots //      100000 silver coins	-	-
+1797044362	got	Alaric	57	40088	dungeon.are	39826	Sound boots	armor	57	15412914	get	an iron-bound chest
+1797044362	coin	Alaric	57	40088	dungeon.are	+10000000	loot	get	an iron-bound chest	32415203377
+1797044362	cmd	Alaric	57	40088	dungeon.are	standing	72	0	-	get	all ch	You get Sound boots from an iron-bound chest. // Not an upgrade: -2% damage per round over battle boots. // You get 100000 silver coins from an iron-bound chest.	-	-
+1797044362	cmd	Alaric	57	40065	dungeon.are	standing	72	0	-	west		A half-sunken colonnade //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797044363	cmd	Alaric	57	40066	dungeon.are	standing	72	0	-	west		A pool-filled chamber //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1797044370	refused	Alaric	57	40066	dungeon.are	fighting	62	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797044371	cmd	Alaric	57	40066	dungeon.are	fighting	62	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle DISEMBOWELS a giant squid! [-43]	-	+
+1797044375	cmd	Alaric	57	40066	dungeon.are	fighting	62	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle devastates a giant squid! [-29]	-	+
+1797044381	cmd	Alaric	57	40066	dungeon.are	fighting	61	0	fight	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [57 Dwarf   Emper ] Alaric, here to help. // Players found: 2	-	-
+1797044384	coin	Alaric	57	40066	dungeon.are	+2	loot	autogold	corpse of a giant squid	32415203379
+1797044384	cmd	Alaric	57	40066	dungeon.are	fighting	61	1	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle *** DEVASTATES *** a giant squid! [-67]	-	+
+1797044389	cmd	Alaric	57	40067	dungeon.are	standing	61	0	-	north		A coral-crusted gallery //   The floor is slick with green slime.  A broken statue lies on its side, // half sunk in silt.	-	+
+1797044390	cmd	Alaric	57	40068	dungeon.are	standing	61	0	-	west		A temple hall knee-deep in water //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.	-	+
+1797044391	cmd	Alaric	57	40068	dungeon.are	standing	61	0	-	south		The kraken lunges into your path before you can get away! // You parry the kraken's attack.	-	-
+1797044392	cmd	Alaric	57	40068	dungeon.are	fighting	61	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle MANGLES the kraken! [-54]	-	+
+1797044395	cmd	Alaric	57	40068	dungeon.are	fighting	61	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle decimates the kraken! [-25]	-	+
+1797044401	cmd	Alaric	57	40068	dungeon.are	fighting	61	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle DISMEMBERS the kraken! [-48]	-	+
+1797044405	cmd	Alaric	57	40068	dungeon.are	fighting	61	0	fight	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [57 Dwarf   Emper ] Alaric, here to help. // Players found: 2	-	-
+1797044405	cmd	Alaric	57	40068	dungeon.are	fighting	61	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle mauls the kraken. [-21]	-	+
+1797044405	coin	Alaric	57	40068	dungeon.are	+2	loot	autogold	corpse of the kraken	32415203381
