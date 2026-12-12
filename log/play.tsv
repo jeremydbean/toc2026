@@ -47080,3 +47080,74 @@
 1797048602	cmd	Astarte	9	40240	dungeon.are	standing	100	0	-	north		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
 1797048604	cmd	Astarte	9	40235	dungeon.are	standing	100	0	-	north		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
 1797048605	cmd	Astarte	9	40234	dungeon.are	standing	100	0	-	west		A tidal cistern //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  A narrow crawlway leads south into	-	+
+1797048606	cmd	Astarte	9	40233	dungeon.are	standing	100	0	-	west		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  The air is // damp and heavy, and every sound echoes.	-	+
+1797048607	cmd	Astarte	9	40232	dungeon.are	standing	100	0	-	south		A coral-crusted gallery //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A broken statue lies on its side, half sunk in silt.	-	+
+1797048609	cmd	Astarte	9	40231	dungeon.are	standing	100	0	-	west		A temple hall knee-deep in water //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797048610	got	Astarte	9	40231	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the ixitxachitl
+1797048610	coin	Astarte	9	40231	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	1967461293
+1797048610	cmd	Astarte	9	40231	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** the ixitxachitl! [-66] // Your slash *** DEVASTATES *** the ixitxachitl! [-66] // The ixitxachitl is DEAD!!	-	+
+1797048614	cmd	Astarte	9	40230	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797048614	cmd	Astarte	9	40230	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a pale healing draught // ( 2) (Magical) Hermione's beaded handbag	-	-
+1797048615	cmd	Astarte	9	40229	dungeon.are	standing	100	0	-	west		A weed-choked corridor //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.	-	+
+1797048617	cmd	Astarte	9	40228	dungeon.are	standing	100	0	-	south		A flooded corridor //   The air is damp and heavy, and every sound echoes.  Strands of black weed // hang from the ceiling, dripping.  The water here hides sudden drops and	-	+
+1797048618	cmd	Astarte	9	40228	dungeon.are	standing	100	0	-	look	in bag	Hermione's beaded handbag contains: //      (Red Aura) (Glowing) etched steel leggings //      a Fine hauberk	-	+
+1797048618	cmd	Astarte	9	40227	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A drowned chapel //   The air is damp and heavy, and every sound echoes.  The water here is	-	+
+1797048620	cmd	Astarte	9	40224	dungeon.are	standing	100	0	-	south		A pool-filled chamber //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797048620	cmd	Astarte	9	40224	dungeon.are	standing	100	0	-	look	in 2.bag	Hermione's beaded handbag contains: //      a metallic pack //      (Magical) bronze arm plates	-	+
+1797048621	cmd	Astarte	9	40225	dungeon.are	standing	100	0	-	south		A drowned chapel //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1797048622	got	Astarte	9	40225	dungeon.are	29032	a metallic pack	container	29	5000000	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	29209	bronze arm plates	armor	51	20000000	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	28112	An Angel's Heart	pill	51	100000000	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	2321	a broach of life	armor	29	30000000	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	24580	the Girth of Real Heroism	armor	51	18750000	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39825	Superior greaves of Branani	armor	51	27581004	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep healing	potion	52	7030452	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of second wind	potion	52	7030452	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39913	a clear emerald	treasure	18	367488	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of second wind	potion	52	7030452	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39823	a Champion's hauberk	armor	53	28662612	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep healing	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39823	a breastplate of the Oak	armor	53	28662612	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep healing	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep healing	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39830	a Lucky cloak of the Hawk	armor	53	28662612	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep healing	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of second wind	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	20313	the Elder Wand	wand	1	150000	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39829	a Battleworn tower shield	armor	53	14331306	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep mana	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep mana	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of deep mana	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39837	a draught of second wind	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048622	got	Astarte	9	40225	dungeon.are	39903	a clear ruby	treasure	18	367488	own-bag	Hermione's beaded handbag
+1797048622	cmd	Astarte	9	40225	dungeon.are	standing	100	0	-	get	all 2.bag	You get a metallic pack from Hermione's beaded handbag. // You get bronze arm plates from Hermione's beaded handbag. // You get An Angel's Heart from Hermione's beaded handbag.	-	+
+1797048623	cmd	Astarte	9	40225	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 9 (23/23 cleared), 113 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is in A stair going down, 14 rooms away	-	+
+1797048625	cmd	Astarte	9	40224	dungeon.are	standing	100	0	-	north		A pool-filled chamber //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797048625	cmd	Astarte	9	40224	dungeon.are	standing	100	0	-	put	all bag	You put a clear ruby in Hermione's beaded handbag. // You put a draught of second wind in Hermione's beaded handbag. // You put a draught of deep mana in Hermione's beaded handbag.	-	+
+1797048626	cmd	Astarte	9	40227	dungeon.are	standing	100	0	-	north		A drowned chapel //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.  A faint draught stirs along one wall.	-	+
+1797048627	got	Astarte	9	40227	dungeon.are	39837	a draught of deep healing	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048627	got	Astarte	9	40227	dungeon.are	39837	a draught of deep mana	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048627	got	Astarte	9	40227	dungeon.are	39833	a Fine signet	armor	53	14331306	own-bag	Hermione's beaded handbag
+1797048627	got	Astarte	9	40227	dungeon.are	39837	a draught of deep healing	potion	53	7165653	own-bag	Hermione's beaded handbag
+1797048627	cmd	Astarte	9	40227	dungeon.are	standing	100	0	-	get	all 2.bag	You get a draught of deep healing from Hermione's beaded handbag. // You get a draught of deep mana from Hermione's beaded handbag. // You get a Fine signet from Hermione's beaded handbag.	-	+
+1797048627	cmd	Astarte	9	40228	dungeon.are	standing	100	0	-	north		A flooded corridor //   The air is damp and heavy, and every sound echoes.  Strands of black weed // hang from the ceiling, dripping.  The water here hides sudden drops and	-	+
+1797048628	cmd	Astarte	9	40228	dungeon.are	standing	100	0	-	put	all bag	You put a draught of deep healing in Hermione's beaded handbag. // You put a Fine signet in Hermione's beaded handbag. // You put a draught of deep mana in Hermione's beaded handbag.	-	+
+1797048629	cmd	Astarte	9	40229	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A weed-choked corridor //   The floor is slick with green slime.  Cold water swirls about your knees,	-	+
+1797048629	cmd	Astarte	9	40229	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) (Magical) Hermione's beaded handbag	-	-
+1797048630	cmd	Astarte	9	40230	dungeon.are	standing	100	0	-	east		A barnacled stair landing //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797048631	cmd	Astarte	9	40233	dungeon.are	standing	100	0	-	east		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  The air is // damp and heavy, and every sound echoes.	-	+
+1797048631	cmd	Astarte	9	40233	dungeon.are	standing	100	0	-	look	in 2.bag	Hermione's beaded handbag contains: //      Nothing.	-	-
+1797048632	cmd	Astarte	9	40234	dungeon.are	standing	100	0	-	east		A tidal cistern //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  A narrow crawlway leads south into	-	+
+1797048633	cmd	Astarte	9	40234	dungeon.are	standing	100	0	-	eat	2.bag	That's not edible.	-	-
+1797048634	cmd	Astarte	9	40235	dungeon.are	standing	100	0	-	east		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797048635	cmd	Astarte	9	40240	dungeon.are	standing	100	0	-	south		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
+1797048636	cmd	Astarte	9	40241	dungeon.are	standing	100	0	-	south		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797048637	cmd	Astarte	9	40241	dungeon.are	standing	100	0	-	drop	2.bag	You drop Hermione's beaded handbag.	-	-
+1797048637	cmd	Astarte	9	40242	dungeon.are	standing	100	0	-	south		A drowned chapel //   The air is damp and heavy, and every sound echoes.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797048639	cmd	Astarte	9	40243	dungeon.are	standing	100	0	-	south		A pool-filled chamber //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797048640	cmd	Astarte	9	40243	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1797048641	cmd	Astarte	9	40244	dungeon.are	standing	100	0	-	south		A collapsed sea cave //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1797048643	cmd	Astarte	9	40245	dungeon.are	standing	100	0	-	east		A stair going down //   Somewhere the tide booms against stone, far off and deep.  Small things // dart away through the water at your feet.  Worn steps lead down into	-	+
+1797048644	cmd	Astarte	9	40250	dungeon.are	standing	100	0	-	down		Found for you: a Champion's belt. // About the same as an empty slot. // Oszrel Voice of the Deep Tide: It speaks with the voice of the sea, and the sea has never once been merciful.	-	+
+1797048645	cmd	Astarte	9	40252	dungeon.are	standing	100	0	-	east		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.  This is a healing room.	-	+
+1797048646	cmd	Astarte	9	40256	dungeon.are	standing	100	0	-	east		A weed-choked corridor //   The floor is slick with green slime.  Carvings of fish-headed figures // line the walls, worn smooth by the water.	-	+
