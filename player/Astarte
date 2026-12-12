@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048505
+LogO 1797048559
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  69
-Plyd 706354
+Plyd 706408
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,10 +91,10 @@ Room 39800
 Dungeon 30 1797049384 20799 67 6799
 DRenown 165 165 0 20799 14 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 2 1 20 5 -
 DMastery cave 1
-HMV  134 143 206 396 104 156
+HMV  143 143 209 396 105 156
 NewGold 45
 NewPlat 1967
-NewCopp 248
+NewCopp 274
 NewSilv 92
 BankCP 0
 IntTime 1796964091
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 341
+AchKills 354
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -167,7 +167,7 @@ AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048505
+LastOut  1797048559
 Rested 2785 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
@@ -180,7 +180,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 821
 QuestStrk 2
-Exp  18099
+Exp  19020
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -218,8 +218,8 @@ HeraldPamphlet 1
 Save  -9
 Alig  -950
 Hit   41
-Dam   69
-ACs -10 -10 -10 -6
+Dam   70
+ACs -11 -11 -11 -7
 Wimp  40
 Attr 13 13 13 13 13 10
 AMod 19 15 15 19 15 0
@@ -266,45 +266,45 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'empower'   0  22  50  16          0          0
-AffD 'empower'   1  22 -100  17          0          0
-AffD 'empower'   3  22  20  19          0          0
-AffD 'empower'   2  22  20  18          0          0
-AffD 'empower'   3  22  15   5          0          0
-AffD 'empower'   1  22  11   2          0          0
-AffD 'empower'   2  22  15   4          0          0
-AffD 'empower'   0  22  15   3          0          0
-AffD 'giant strength'   1  22  15   1          0          0
-AffD 'fire shield'   3  22   0   0          0          8
-AffD 'protection evil'   2  22   0   0       8192          0
-AffD 'pass door'   0  22   0   0    1048576          0
-AffD 'fly'   2  22   0   0     524288          0
-AffD 'haste'   2  54   4   2    2097152          0
-AffD 'sanctuary'   3  54   0   0        128          0
-AffD 'empower'   0  22   0   0          0          0
-AffD 'shroud'  67  22 -35  17          0          0
-AffD 'power gloves'  67  22  35  19          0          0
-AffD 'detect evil'  70  22   0   0          4          0
-AffD 'detect good'  69  22   0   0          0          2
-AffD 'detect magic'  69  22   0   0         16          0
-AffD 'detect hidden'  68  22   0   0         32          0
-AffD 'detect invis'  67  22   0   0          8          0
-AffD 'infravision'  68  22   0   0        512          0
-AffD 'frenzy'  70  22 110  17          0          0
-AffD 'frenzy'  66  22  11  19          0          0
-AffD 'frenzy'  70  22  11  18          0          0
-AffD 'giant strength'  68  22   4   1          0          0
-AffD 'fire shield'  70  22   0   0          0          8
-AffD 'protection evil'  68  22   0   0       8192          0
-AffD 'pass door'  69  22   0   0    1048576          0
-AffD 'fly'  68  22   0   0     524288          0
-AffD 'haste'  70  54   4   2    2097152          0
-AffD 'sanctuary'  70  54   0   0        128          0
-AffD 'stone skin'  69  22 -40  17          0          0
-AffD 'shield'  67  22 -20  17          0          0
-AffD 'bless'  66  22  -8  24          0          0
-AffD 'bless'  68  22   8  18          0          0
-AffD 'armor'  67  22 -20  17          0          0
+AffD 'empower'   0  21  50  16          0          0
+AffD 'empower'   1  21 -100  17          0          0
+AffD 'empower'   2  21  20  19          0          0
+AffD 'empower'   2  21  20  18          0          0
+AffD 'empower'   3  21  15   5          0          0
+AffD 'empower'   0  21  11   2          0          0
+AffD 'empower'   2  21  15   4          0          0
+AffD 'empower'   0  21  15   3          0          0
+AffD 'giant strength'   1  21  15   1          0          0
+AffD 'fire shield'   3  21   0   0          0          8
+AffD 'protection evil'   2  21   0   0       8192          0
+AffD 'pass door'   0  21   0   0    1048576          0
+AffD 'fly'   2  21   0   0     524288          0
+AffD 'haste'   2  59   4   2    2097152          0
+AffD 'sanctuary'   3  59   0   0        128          0
+AffD 'empower'   0  21   0   0          0          0
+AffD 'shroud'  67  21 -35  17          0          0
+AffD 'power gloves'  67  21  35  19          0          0
+AffD 'detect evil'  70  21   0   0          4          0
+AffD 'detect good'  69  21   0   0          0          2
+AffD 'detect magic'  69  21   0   0         16          0
+AffD 'detect hidden'  68  21   0   0         32          0
+AffD 'detect invis'  66  21   0   0          8          0
+AffD 'infravision'  67  21   0   0        512          0
+AffD 'frenzy'  70  21 110  17          0          0
+AffD 'frenzy'  66  21  11  19          0          0
+AffD 'frenzy'  70  21  11  18          0          0
+AffD 'giant strength'  68  21   4   1          0          0
+AffD 'fire shield'  70  21   0   0          0          8
+AffD 'protection evil'  68  21   0   0       8192          0
+AffD 'pass door'  69  21   0   0    1048576          0
+AffD 'fly'  68  21   0   0     524288          0
+AffD 'haste'  70  59   4   2    2097152          0
+AffD 'sanctuary'  70  59   0   0        128          0
+AffD 'stone skin'  69  21 -40  17          0          0
+AffD 'shield'  66  21 -20  17          0          0
+AffD 'bless'  66  21  -8  24          0          0
+AffD 'bless'  68  21   8  18          0          0
+AffD 'armor'  67  21 -20  17          0          0
 End
 
 #O
@@ -1239,7 +1239,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 191 0 0
+Val  0 0 190 0 0
 End
 
 #O
@@ -1908,11 +1908,11 @@ End
 #O
 Vnum 10
 Nest 0
-ShD  a rotting corpse~
-Desc Flies are buzzing around a rotting corpse.~
+ShD  a very rotted corpse~
+Desc Maggots are munching on a rotting corpse.~
 Wear -1
 Lev  5
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
@@ -1924,10 +1924,177 @@ Nest 0
 ShD  the head of the sea-horse~
 Desc The severed head of the sea-horse is lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy sleeves common~
+ShD  Sturdy sleeves~
+Desc Sturdy sleeves lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 9.
+Quality: common; made for a warrior.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048532000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name battleworn leggings junk~
+ShD  Battleworn leggings~
+Desc Battleworn leggings lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 9.
+Quality: junk; made for a mage.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048533000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name grim boots magic~
+ShD  Grim boots~
+Desc Grim boots lie here.~
+ExtF 64
+Wear 8
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 9 -1 1 19 0 0
+ExDe grim boots magic provenance~ Grim boots, item level 9.
+Quality: magic; made for a cleric.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048539000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name cracked coif junk~
+ShD  a Cracked coif~
+Desc A Cracked coif lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked coif junk provenance~ a Cracked coif, item level 9.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048545000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name battleworn ring junk~
+ShD  a Battleworn ring~
+Desc A Battleworn ring lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe battleworn ring junk provenance~ a Battleworn ring, item level 9.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 3 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048556000.
+~
 End
 
 #STASH

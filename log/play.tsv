@@ -47007,3 +47007,27 @@
 1797048545	got	Astarte	9	40233	dungeon.are	39838	a scroll of plain sight	scroll	9	459	autoloot	corpse of the triton archer
 1797048545	coin	Astarte	9	40233	dungeon.are	+2	loot	autoloot	corpse of the triton archer	1967459466
 1797048545	cmd	Astarte	9	40233	dungeon.are	standing	99	1	-	kill	foe	Your slash *** DEMOLISHES *** the triton archer! [-59] // Your slash MANGLES the triton archer! [-56] // The triton archer is DEAD!!	-	+
+1797048547	coin	Astarte	9	40233	dungeon.are	+2	loot	autoloot	corpse of the triton sergeant	1967459468
+1797048549	coin	Astarte	9	40233	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	1967459470
+1797048549	cmd	Astarte	9	40233	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** the winged serpent! [-63] // The winged serpent is DEAD!! // You receive 55 experience points.	-	+
+1797048552	cmd	Astarte	9	40233	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1797048553	cmd	Astarte	9	40234	dungeon.are	standing	100	0	-	east		A tidal cistern //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  A narrow crawlway leads south into	-	+
+1797048553	cmd	Astarte	9	40234	dungeon.are	standing	100	0	-	set	skill class	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797048554	cmd	Astarte	9	40235	dungeon.are	standing	100	0	-	east		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797048555	got	Astarte	9	40235	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of A giant leech
+1797048555	coin	Astarte	9	40235	dungeon.are	+2	loot	autoloot	corpse of A giant leech	1967459472
+1797048555	cmd	Astarte	9	40235	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEMOLISHES *** A giant leech! [-57] // A giant leech is DEAD!! // You receive 52 experience points.	-	+
+1797048556	got	Astarte	9	40235	dungeon.are	39833	a Battleworn ring	armor	9	918	autoloot	corpse of the triton captain
+1797048556	coin	Astarte	9	40235	dungeon.are	+2	loot	autoloot	corpse of the triton captain	1967459474
+1797048559	item	Astarte	9	40235	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797048559	item	Astarte	9	40235	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797048559	got	Astarte	9	40235	dungeon.are	39834	a Battleworn amulet	armor	9	918	autoloot	corpse of the triton lieutenant
+1797048559	coin	Astarte	9	40235	dungeon.are	+2	loot	autoloot	corpse of the triton lieutenant	1967459476
+1797048559	cmd	Astarte	9	40235	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1797048560	cmd	Astarte	9	40235	dungeon.are	standing	100	0	-	set	skill self class	Astarte class skills set to 100 (53 skills).	-	-
+1797048560	cmd	Astarte	9	40236	dungeon.are	standing	100	0	-	east		A flooded passage //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.	-	+
+1797048561	cmd	Astarte	9	40237	dungeon.are	standing	100	0	-	east		A tidal cistern //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.  A faint draught stirs along one wall.	-	+
+1797048562	cmd	Astarte	9	40237	dungeon.are	standing	100	0	-	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
+1797048562	got	Astarte	9	40237	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of the triton captain
+1797048562	coin	Astarte	9	40237	dungeon.are	+2	loot	autoloot	corpse of the triton captain	1967459478
+1797048562	cmd	Astarte	9	40237	dungeon.are	standing	100	1	-	kill	foe	The triton captain dodges your attack. // Your slash *** DEVASTATES *** the triton captain! [-79] // The triton captain is DEAD!!	-	+
