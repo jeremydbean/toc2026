@@ -46507,3 +46507,17 @@
 1797047156	cmd	Astarte	53	40015	dungeon.are	standing	92	0	-	dungeon		Halls of the Long Winter (Hard), floor 1 of 5 at level 53 (18/21 cleared), 125 min left. // Floor 1 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is in A frozen stair going do	-	+
 1797047157	cmd	Astarte	53	40016	dungeon.are	standing	92	0	-	east		The shore of a frozen lake //   Frost feathers every surface in delicate white ferns.  Snow has drifted // in through cracks above and lies knee deep.	-	+
 1797047159	cmd	Astarte	53	40016	dungeon.are	standing	92	0	-	kill	foe	Your stab === OBLITERATES === a Giant! [-126] // A Giant parries your attack. // A Giant parries your attack.	-	+
+1797047183	coin	Astarte	53	40016	dungeon.are	+2	loot	autoloot	corpse of a Giant	1967458331
+1797047183	cmd	Astarte	53	40016	dungeon.are	standing	92	0	-	dungeon		Halls of the Long Winter (Hard), floor 1 of 5 at level 53 (19/22 cleared), 125 min left. // Floor 1 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is in A frozen stair going do	-	+
+1797047185	cmd	Astarte	53	40016	dungeon.are	standing	92	0	-	kill	foe	A Blizzard Demon parries your attack. // Your stab ^^^ DESTROYS ^^^ A Blizzard Demon! [-97] // Your stab MUTILATES A Blizzard Demon! [-39]	-	+
+1797047207	cmd	Astarte	53	40016	dungeon.are	fighting	92	0	fight	inventory		You are carrying: // ( 7) a draught of deep healing //      a Fine signet	-	+
+1797047216	cmd	Astarte	53	40016	dungeon.are	fighting	92	2	fight	vnum	beaded bag	No mobiles by that name. // [20308] Hermione's beaded handbag	-	-
+1797047216	coin	Astarte	53	40016	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	1967458333
+1797047217	cmd	Astarte	53	40016	dungeon.are	standing	92	0	-	dungeon		Halls of the Long Winter (Hard), floor 1 of 5 at level 53 (20/22 cleared), 124 min left. // Floor 1 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is in A frozen stair going do	-	+
+1797047218	cmd	Astarte	53	40017	dungeon.are	standing	92	0	-	north		A frost-rimed landing //   Your breath smokes in the air and freezes on your collar.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797047219	cmd	Astarte	53	40018	dungeon.are	standing	92	0	-	east		A hall of icicles //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797047220	laid	-	0	0	-	1498	component	56	a dragons claw	9550	newthalo.are	scatter
+1797047220	cmd	Astarte	53	40019	dungeon.are	standing	92	0	-	north		A cold vaulted hall //   Your breath smokes in the air and freezes on your collar.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797047221	cmd	Astarte	53	40019	dungeon.are	standing	92	0	-	kill	foe	Your stab maims a Giant! [-33] // Your stab MASSACRES a Giant! [-49] // Your stab MANGLES a Giant! [-56]	-	+
+1797047224	got	Astarte	53	40019	dungeon.are	20308	Hermione's beaded handbag	container	1	100000	load	-
+1797047224	cmd	Astarte	53	40019	dungeon.are	fighting	92	0	fight	load	obj 20308	You create Hermione's beaded handbag.	-	-
