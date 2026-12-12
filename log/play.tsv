@@ -45074,3 +45074,15 @@
 1797038491	laid	-	0	0	-	1027	component	77	a vial of medusa eye fluid	1004	uargo.are	scatter
 1797038493	cmd	Alaric	57	16016	pirate.are	standing	100	0	-	kill	pi	Your punch ^^^ DESTROYS ^^^ The pirate! [-100] // The pirate parries your attack.	-	-
 1797038496	cmd	Alaric	57	16016	pirate.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury hits The pirate. [-12] // Your knife-edged fists of fury DISMEMBERS The pirate! [-45]	-	+
+1797038501	cmd	Alaric	57	16016	pirate.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury *** DEVASTATES *** The pirate! [-63] // Your knife-edged fists of fury *** DEVASTATES *** The pirate! [-73]	-	+
+1797038507	cmd	Alaric	57	16016	pirate.are	standing	100	0	-	fists		Who do you want to attack?	-	-
+1797038507	cmd	Alaric	57	16017	pirate.are	standing	100	0	-	east		Main Deck of the Royal Eagle //   You are aboard the Royal Eagle - the flag ship of the Krondorian fleet.  She // seems to have been out to sea many times on many voyages.  Crewmen are	-	+
+1797038508	cmd	Alaric	57	16017	pirate.are	standing	100	0	-	kill	pi	Your punch <<< ERADICATES >>> The pirate! [-163] // The pirate walks off to the east. // The pirate has fled!	-	-
+1797038512	cmd	Alaric	57	16018	pirate.are	standing	100	0	-	east		Main Deck of the Royal Eagle //   You are aboard the Royal Eagle - the flag ship of the Krondorian fleet.  She // seems to have been out to sea many times on many voyages.  Crewmen are	-	+
+1797038512	coin	Alaric	57	16018	pirate.are	+2000000	loot	autogold	corpse of The pirate	32246445879
+1797038512	coin	Alaric	57	16018	pirate.are	+1200	loot	autogold	corpse of The pirate	32246447079
+1797038512	coin	Alaric	57	16018	pirate.are	+17	loot	autogold	corpse of The pirate	32246447096
+1797038512	coin	Alaric	57	16018	pirate.are	+70000	loot	autogold	corpse of The pirate	32246517096
+1797038512	cmd	Alaric	57	16018	pirate.are	standing	100	17	-	kill	pi	Your punch <<< ERADICATES >>> The pirate! [-197] // The pirate is DEAD!! // You have almost finished your QUEST!	-	+
+1797038517	area	Alaric	57	2497	dresden.are	pirate.are	dresden.are	42	recall
+1797038517	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
