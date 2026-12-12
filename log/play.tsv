@@ -45425,3 +45425,10 @@
 1797043350	laid	-	0	0	-	1162	herb	39	a chervil leaf	13525	hell.are	scatter
 1797043350	laid	-	0	0	-	1163	herb	36	a belladonna plant	13450	hell.are	scatter
 1797043354	cmd	Alaric	57	30402	hyrule.are	standing	100	0	-	look		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1797043356	area	Killuminati	70	39800	dungeon.are	hyrule.are	dungeon.are	373	goto
+1797043356	cmd	Killuminati	70	39800	dungeon.are	standing	100	1	-	goto	dungeon	The Dungeon Warden's Hall // [Room: 39800]     [Sector: Inside]     [Flags: No_Mob Indoors Safe] //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797043359	area	Alaric	57	39800	dungeon.are	hyrule.are	dungeon.are	374	transfer(another's)
+1797043359	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	transfer	ala	Alaric appears before you. // Ok.	-	-
+1797043359	item	Alaric	57	39800	dungeon.are	30480	the Eagle dungeon map	type=map level=2 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1797043362	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	(social)		You point at Hollis Vane, the Dungeon Warden.	-	-
+1797043367	cmd	Alaric	57	39800	dungeon.are	standing	100	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
