@@ -44853,3 +44853,18 @@
 1797034488	cmd	Alaric	57	1142	shire.are	standing	100	0	-	north		A barn //   Animals of every sort fill the small barn.  You feel the hot breath of // horses and cows on your neck and you feel the sudden need for fresh air.	-	+
 1797034490	coin	Alaric	57	1142	shire.are	+6	loot	autogold	corpse of a horse	32118329349
 1797034490	cmd	Alaric	57	1142	shire.are	standing	100	8	-	kill	ho	Your punch <<< ERADICATES >>> a horse! [-163] // A horse is DEAD!! // You have almost finished your QUEST!	-	+
+1797034499	area	Alaric	57	2497	dresden.are	shire.are	dresden.are	74	recall
+1797034499	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797034499	coin	Alaric	57	2497	dresden.are	+46238742	quests	aquest	-	32164568091
+1797034499	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3267->3267 offered=19 daily=4->4 coin=+46238742 kill=15412914 streak=7 level=57 target=-1
+1797034499	cmd	Alaric	57	2497	dresden.are	standing	100	21	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 8 in a row! A +50% bonus has been added!'	success:-	+
+1797034500	cmd	Alaric	57	2497	dresden.are	standing	100	6	-	aquest	ga no	You safely collect 19 quest points.	-	-
+1797034501	item	Alaric	57	2497	dresden.are	96	a map of Mushroom Grove	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
+1797034501	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	read	map	You study the map of Mushroom Grove until every path is fixed in your memory. // The old parchment crumbles to dust in your hands. //   (MAPS VIEW draws this area's map in-game anytime.)	-	-
+1797034507	item	Alaric	57	2497	dresden.are	96	a map of The Rats Lair	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
+1797034507	cmd	Alaric	57	2497	dresden.are	standing	100	9	-	read	map	You study the map of The Rats Lair until every path is fixed in your memory. // The old parchment crumbles to dust in your hands. //   (MAPS VIEW draws this area's map in-game anytime.)	-	-
+1797034508	achieved	Alaric	57	2497	dresden.are	maps-5	20	2300	read
+1797034508	item	Alaric	57	2497	dresden.are	96	a map of The Abandoned Cathedral	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
+1797034508	cmd	Alaric	57	2497	dresden.are	standing	100	8	-	read	map	                    ACHIEVEMENT EARNED // Well Charted I  +20 points // Learn the whole maps of 5 areas.	-	+
+1797034509	item	Alaric	57	2497	dresden.are	96	a map of Voyage Across Sea	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
+1797034509	cmd	Alaric	57	2497	dresden.are	standing	100	8	-	read	map	You study the map of Voyage Across Sea until every path is fixed in your memory. // The old parchment crumbles to dust in your hands. //   (MAPS VIEW draws this area's map in-game anytime.)	-	-
