@@ -45892,3 +45892,22 @@
 1797044640	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle devastates Nyxa the Oathbound! [-29]	-	+
 1797044642	area	Killuminati	70	1	limbo.are	dungeon.are	limbo.are	69	goto
 1797044642	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	goto	1	The Void // [Room: 1]     [Sector: City]     [Flags: No_Mob Indoors] //   You are floating in nothing.	-	+
+1797044646	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	who		[70 Elf     IMP   ] [*Valh] Killuminati, the Don. // [57 Dwarf   Emper ] Alaric, here to help. // Players found: 2	-	-
+1797044647	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle decimates Nyxa the Oathbound! [-27]	-	+
+1797044649	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle ^^^ DESTROYS ^^^ Nyxa the Oathbound! [-95]	-	+
+1797044652	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle mauls Nyxa the Oathbound. [-22]	-	+
+1797044655	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle MASSACRES Nyxa the Oathbound! [-50]	-	+
+1797044658	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle DISMEMBERS Nyxa the Oathbound! [-47]	-	+
+1797044660	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle MUTILATES Nyxa the Oathbound! [-39]	-	+
+1797044666	cmd	Alaric	57	40086	dungeon.are	fighting	58	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle *** DEVASTATES *** Nyxa the Oathbound! [-65]	-	+
+1797044670	cmd	Alaric	57	40086	dungeon.are	fighting	57	0	fight	group		Alaric's group: // [57 Monk ] Alaric           4343/7520 hp 6496/14175 mana 5267/5315 mv 252749 xp	-	-
+1797044671	got	Alaric	57	40086	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	cast	-
+1797044671	achieved	Alaric	57	40086	dungeon.are	bounty-first	10	2350	cast
+1797044671	coin	Alaric	57	40086	dungeon.are	+1	loot	autogold	corpse of Nyxa the Oathbound	32425203402
+1797044671	cmd	Alaric	57	40086	dungeon.are	fighting	57	2	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nyxa the Oathbound. // Your tentacle *** DEVASTATES *** Nyxa the Oathbound! [-62]	-	+
+1797044677	cmd	Alaric	57	40086	dungeon.are	standing	57	0	-	look	i cor	Corpse of Nyxa the Oathbound contains: //      Plain vambraces	-	-
+1797044678	laid	-	0	0	-	1318	herb	51	a piece of kelp	9598	newthalo.are	scatter
+1797044678	laid	-	0	0	-	1319	herb	46	a juniper berry	9698	newthalo.are	scatter
+1797044679	got	Alaric	57	40086	dungeon.are	39828	Plain vambraces	armor	57	15412914	get	a stinking corpse
+1797044679	cmd	Alaric	57	40086	dungeon.are	standing	57	0	-	get	all cor	You get Plain vambraces from a stinking corpse. // Not an upgrade: -1% damage per round over some platinum arm bands.	-	-
+1797044680	cmd	Alaric	57	40090	dungeon.are	standing	57	0	-	down		Found for you: Champion's gauntlets. // Not an upgrade: +3% toughness over battle gloves. // Corlagh the Pale Leviathan waits on this floor: Extra Strong.	-	+
