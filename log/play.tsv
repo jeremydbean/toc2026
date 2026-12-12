@@ -46968,3 +46968,42 @@
 1797048505	cmd	Astarte	9	40220	dungeon.are	standing	89	1	-	down		Found for you: a girdle. // About the same as an empty slot. // Found for you: Thorncuff of Branani.	-	+
 1797048505	cmd	Astarte	9	40220	dungeon.are	standing	93	0	-	wear	branani	You do not have that item.	-	-
 1797048510	cmd	Astarte	9	40220	dungeon.are	standing	93	0	-	autolist		   action     status // autoassist     OFF // autoexit       ON	-	+
+1797048510	cmd	Astarte	9	40220	dungeon.are	standing	93	0	-	spells		You know no spells.	-	-
+1797048510	cmd	Astarte	9	40220	dungeon.are	standing	93	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 9 (0/23 cleared), 115 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797048512	cmd	Astarte	9	40220	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797048513	cmd	Astarte	9	40221	dungeon.are	standing	93	0	-	west		A forgotten shrine //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.  A shrine of pale stone glows faintly	-	+
+1797048515	coin	Astarte	9	40221	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	1967459450
+1797048515	cmd	Astarte	9	40221	dungeon.are	standing	93	1	-	kill	foe	Your slash MANGLES the ixitxachitl! [-54] // Your slash *** DEVASTATES *** the ixitxachitl! [-65] // The ixitxachitl is DEAD!!	-	+
+1797048519	cmd	Astarte	9	40222	dungeon.are	standing	95	0	-	north		A Healing Room //   A tide line runs along the wall well above your head.  Somewhere the tide // booms against stone, far off and deep.  This is a healing room.  Nothing	-	+
+1797048521	cmd	Astarte	9	40223	dungeon.are	standing	95	0	-	north		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797048522	got	Astarte	9	40223	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the sea-horse
+1797048522	coin	Astarte	9	40223	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	1967459452
+1797048522	cmd	Astarte	9	40223	dungeon.are	standing	95	1	-	kill	foe	Your slash DISMEMBERS the sea-horse! [-48] // Your slash MASSACRES the sea-horse! [-49] // The sea-horse is DEAD!!	-	+
+1797048523	coin	Astarte	9	40223	dungeon.are	+2	loot	autoloot	corpse of the guardian naga	1967459454
+1797048526	cmd	Astarte	9	40224	dungeon.are	standing	99	0	-	west		A pool-filled chamber //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797048528	cmd	Astarte	9	40227	dungeon.are	standing	99	0	-	north		A drowned chapel //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.  A faint draught stirs along one wall.	-	+
+1797048529	coin	Astarte	9	40227	dungeon.are	+2	loot	autoloot	corpse of the triton soldier	1967459456
+1797048529	cmd	Astarte	9	40227	dungeon.are	standing	99	1	-	kill	foe	Your slash *** DEVASTATES *** the triton soldier! [-66] // The triton soldier is DEAD!! // You receive 79 experience points.	-	+
+1797048532	got	Astarte	9	40227	dungeon.are	39828	Sturdy sleeves	armor	9	918	autoloot	corpse of the sea-horse
+1797048532	coin	Astarte	9	40227	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	1967459458
+1797048533	got	Astarte	9	40227	dungeon.are	39825	Battleworn leggings	armor	9	918	autoloot	corpse of the septopus
+1797048533	got	Astarte	9	40227	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of the septopus
+1797048533	coin	Astarte	9	40227	dungeon.are	+2	loot	autoloot	corpse of the septopus	1967459460
+1797048533	cmd	Astarte	9	40227	dungeon.are	standing	100	1	-	kill	foe	Your slash MASSACRES the septopus! [-50] // Your slash *** DEMOLISHES *** the septopus! [-59] // The septopus is DEAD!!	-	+
+1797048536	cmd	Astarte	9	40227	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1797048536	cmd	Astarte	9	40228	dungeon.are	standing	100	0	-	north		A flooded corridor //   The air is damp and heavy, and every sound echoes.  Strands of black weed // hang from the ceiling, dripping.  The water here hides sudden drops and	-	+
+1797048538	cmd	Astarte	9	40229	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A weed-choked corridor //   The floor is slick with green slime.  Cold water swirls about your knees,	-	+
+1797048539	got	Astarte	9	40229	dungeon.are	39826	Grim boots	armor	9	1836	autoloot	corpse of the triton archer
+1797048539	got	Astarte	9	40229	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of the triton archer
+1797048539	coin	Astarte	9	40229	dungeon.are	+2	loot	autoloot	corpse of the triton archer	1967459462
+1797048539	cmd	Astarte	9	40229	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** the triton archer! [-66] // Your slash *** DEMOLISHES *** the triton archer! [-58] // The triton archer is DEAD!!	-	+
+1797048541	coin	Astarte	9	40229	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	1967459464
+1797048542	cmd	Astarte	9	40229	dungeon.are	standing	99	0	-	wear	boots	You wear Grim boots on your feet.	-	-
+1797048542	cmd	Astarte	9	40229	dungeon.are	standing	99	0	-	kill	foe	They aren't here.	-	-
+1797048542	cmd	Astarte	9	40230	dungeon.are	standing	99	0	-	east		A barnacled stair landing //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797048543	cmd	Astarte	9	40230	dungeon.are	standing	99	0	-	set	skill	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797048544	cmd	Astarte	9	40233	dungeon.are	standing	99	0	-	east		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  The air is // damp and heavy, and every sound echoes.	-	+
+1797048545	got	Astarte	9	40233	dungeon.are	39824	a Cracked coif	armor	9	918	autoloot	corpse of the triton archer
+1797048545	got	Astarte	9	40233	dungeon.are	39838	a scroll of plain sight	scroll	9	459	autoloot	corpse of the triton archer
+1797048545	coin	Astarte	9	40233	dungeon.are	+2	loot	autoloot	corpse of the triton archer	1967459466
+1797048545	cmd	Astarte	9	40233	dungeon.are	standing	99	1	-	kill	foe	Your slash *** DEMOLISHES *** the triton archer! [-59] // Your slash MANGLES the triton archer! [-56] // The triton archer is DEAD!!	-	+
