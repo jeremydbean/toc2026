@@ -45929,3 +45929,21 @@
 1797044725	cmd	Alaric	57	40092	dungeon.are	fighting	47	1	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury MASSACRES a giant crab! [-52] // Your crackling fists of fury injures a giant crab. [-13]	-	+
 1797044728	laid	-	0	0	-	1334	herb	47	a sprig of saffron	4206	dresden.are	scatter
 1797044728	laid	-	0	0	-	1335	herb	44	a sprig of aconite	2416	dresden.are	scatter
+1797044734	cmd	Alaric	57	40093	dungeon.are	standing	47	0	-	north		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.	-	+
+1797044735	cmd	Alaric	57	40094	dungeon.are	standing	47	0	-	north		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.	-	+
+1797044737	cmd	Alaric	57	40095	dungeon.are	standing	47	0	-	west		A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1797044738	cmd	Alaric	57	40096	dungeon.are	standing	47	0	-	south		A weed-choked corridor //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
+1797044741	cmd	Alaric	57	40096	dungeon.are	standing	47	0	-	unlock	south	*Click*	-	-
+1797044742	cmd	Alaric	57	40096	dungeon.are	standing	47	0	-	open		Ok.	-	-
+1797044742	cmd	Alaric	57	40097	dungeon.are	standing	47	0	-	south		A sealed tide vault //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The water here is very still and very black.  An iron-bound chest sits on	-	+
+1797044744	cmd	Alaric	57	40097	dungeon.are	standing	47	0	-	look	i ch	An iron-bound chest contains: //      Champion's gauntlets //      100000 silver coins	-	-
+1797044747	got	Alaric	57	40097	dungeon.are	39827	Champion's gauntlets	armor	57	30825828	get	an iron-bound chest
+1797044747	coin	Alaric	57	40097	dungeon.are	+10000000	loot	get	an iron-bound chest	32435203408
+1797044747	cmd	Alaric	57	40097	dungeon.are	standing	47	0	-	get	all ch	You get Champion's gauntlets from an iron-bound chest. // Not an upgrade: +3% toughness over battle gloves. // You get 100000 silver coins from an iron-bound chest.	-	-
+1797044750	cmd	Alaric	57	40097	dungeon.are	standing	47	0	-	compare	gaunt	A) Champion's gauntlets -- Magic, item level 57 // B) battle gloves, item level 53 (worn) //                        A            B	-	+
+1797044757	cmd	Alaric	57	40096	dungeon.are	standing	47	0	-	north		A weed-choked corridor //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
+1797044758	cmd	Alaric	57	40095	dungeon.are	standing	47	0	-	north		A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1797044759	cmd	Alaric	57	40094	dungeon.are	standing	47	0	-	east		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.	-	+
+1797044760	cmd	Alaric	57	40094	dungeon.are	standing	47	0	-	east		The carnivourous whale lunges into your path before you can get away! // You dodge the carnivourous whale's attack.	-	-
+1797044761	cmd	Alaric	57	40094	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle decimates the carnivourous whale! [-26]	-	+
+1797044764	cmd	Alaric	57	40094	dungeon.are	fighting	47	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle DISMEMBERS the carnivourous whale! [-47]	-	+
