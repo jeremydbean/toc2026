@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048292
+LogO 1797048337
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,9 +49,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 7
+Levl 8
 Tru  69
-Plyd 706141
+Plyd 706186
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -84,17 +84,17 @@ LegacyPct 1 20 'lure'
 LegacyPct 1 20 'disguise'
 LegacyPct 1 20 'smoke cloud'
 Note 1790386686
-SkillDamage 34 263 53
-MeleeRatio 1333 263
+SkillDamage 0 1 7
+MeleeRatio 250 1
 Scro 22
 Room 39800
 Dungeon 30 1797049384 20799 67 6799
-DRenown 157 157 0 20799 6 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 1 1 20 3 -
+DRenown 161 161 0 20799 10 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 2 1 20 4 -
 DMastery cave 1
-HMV  87 114 194 321 113 142
+HMV  104 129 194 359 103 149
 NewGold 45
 NewPlat 1967
-NewCopp 212
+NewCopp 225
 NewSilv 92
 BankCP 0
 IntTime 1796964091
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 322
+AchKills 329
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -160,15 +160,15 @@ Achv champion-pack 1796591720
 Achv rare-elite 1796580862
 Achv mimic 1796339664
 AchCount dungeon-runs 1
-AchCount dungeon-floors 9
+AchCount dungeon-floors 10
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048292
-Rested 1386 0
+LastOut  1797048337
+Rested 432 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -178,9 +178,9 @@ SesKill  1
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 671
+QuestPnts 760
 QuestStrk 2
-Exp  14165
+Exp  16073
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -211,14 +211,14 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 26
-Trai 7
+Prac 30
+Trai 9
 Tutorial 0 32808
 HeraldPamphlet 1
 Save  -9
 Alig  -950
 Hit   41
-Dam   68
+Dam   69
 ACs -10 -10 -10 -6
 Wimp  40
 Attr 13 13 13 13 13 10
@@ -231,7 +231,7 @@ TitleSet 1
 Pnts 2580
 TSex 1
 LLev 0
-HMVP 114 321 142
+HMVP 129 359 149
 Cond 0 -1 -1
 Alias / who~
 Alias f flee~
@@ -1579,6 +1579,172 @@ Cond 100
 Repd 0
 Val  6 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sturdy sash common~
+ShD  a Sturdy sash~
+Desc A Sturdy sash lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy sash common provenance~ a Sturdy sash, item level 7.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048292000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy armband common~
+ShD  a Sturdy armband~
+Desc A Sturdy armband lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe sturdy armband common provenance~ a Sturdy armband, item level 7.
+Quality: common; made for a warrior.
+Found by Astarte on floor 1 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048296000.
+~
+End
+
+#O
+Vnum 39960
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name moth-eaten boots junk~
+ShD  Moth-eaten boots~
+Desc Moth-eaten boots lie here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 7.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048312000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name belt magic~
+ShD  a belt~
+Desc A belt lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe belt magic provenance~ a belt, item level 7.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048318000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name grim legguards magic~
+ShD  Grim legguards~
+Desc Grim legguards lie here.~
+ExtF 64
+Wear 7
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Affect -1 7 -1 1 19 0 0
+ExDe grim legguards magic provenance~ Grim legguards, item level 7.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048324000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name fine cuff common~
+ShD  a Fine cuff~
+Desc A Fine cuff lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine cuff common provenance~ a Fine cuff, item level 7.
+Quality: common; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048329000.
+~
 End
 
 #STASH
