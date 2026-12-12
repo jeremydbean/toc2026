@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797047740
+LogO 1797047795
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,21 +51,21 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 705589
+Plyd 705644
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 36 260 53
-MeleeRatio 1273 260
+SkillDamage 33 261 53
+MeleeRatio 1252 261
 Scro 22
 Room 39800
 Dungeon 29 1797047437 20799 57 6799
-DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 33 6 1 0 9 3 0 1 20 3 -
+DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 34 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  7503 9475 2965 2965 2110 2110
+HMV  7359 9451 2965 2965 2110 2110
 NewGold 45
 NewPlat 1967
-NewCopp 159
+NewCopp 161
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -74,7 +74,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 294
+AchKills 295
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -135,8 +135,8 @@ AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797047740
-Rested 25973 0
+LastOut  1797047795
+Rested 25852 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -148,7 +148,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 661
 QuestStrk 2
-Exp  159228
+Exp  159591
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -185,12 +185,12 @@ Tutorial 0 32776
 HeraldPamphlet 1
 Save  -7
 Alig  -950
-Hit   41
-Dam   36
-ACs -211 -208 -220 -188
+Hit   43
+Dam   38
+ACs -205 -202 -214 -182
 Wimp  150
 Attr 20 16 18 18 19 10
-AMod 15 15 15 18 15 0
+AMod 15 15 15 17 15 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -287,7 +287,7 @@ Nest 0
 Wear 0
 Lev  45
 Cost 15000000
-Cond 81
+Cond 77
 Repd 0
 Val  0 0 -1 0 0
 End
@@ -518,7 +518,7 @@ Name girdle breas magic~
 ShD  a girdle of Breas~
 Desc A girdle of Breas lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  53
 Cost 28662612
 Cond 100
@@ -1668,6 +1668,28 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name champions sash valhalla magic~
+ShD  a Champion's sash of Valhalla~
+Desc A Champion's sash of Valhalla lies here.~
+ExtF 64
+Wear 13
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 19 0 0
+Affect -1 53 -1 2 18 0 0
+ExDe champions sash valhalla magic provenance~ a Champion's sash of Valhalla, item level 53.
+Quality: magic; made for a thief.
+Found by Astarte on floor 2 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797047763000.
+~
 End
 
 #END
