@@ -46149,3 +46149,7 @@
 1797045301	item	Alaric	57	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797045301	cmd	Alaric	57	39800	dungeon.are	standing	40	9	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797045304	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
+1797045306	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	.	also some rare rare items unlock even more stats if you identify them.  compare made the identify spell suck so i tweak	You gossip 'also some rare rare items unlock even more stats if you identify them.  compare made the identify spell suck so i tweaked it a lot.  it's useful now, lol'	-	-
+1797045324	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage		SALVAGE <item> [CONFIRM] breaks one dungeon piece down for coin, and rare and finer for gems too; // SALVAGE <junk|common|magic|rare> breaks all carried pieces of that quality, or // SALVAGE ALL <junk|common|magic|rare> for that quality an	-	+
+1797045327	census	-	0	0	-	herbs=150/150 components=87/100 eggs=0 coin_piles=10	herbs_held=1 components_held=2 players=2	laid=22 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=44 mobs_fought=26 secs=900
+1797045327	cmd	Alaric	57	39800	dungeon.are	standing	40	0	-	salvage	all	SALVAGE ALL <junk|common|magic|rare>: every piece you carry of that quality or lower.	-	-
