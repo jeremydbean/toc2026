@@ -242,14 +242,18 @@ class LiveTests(unittest.TestCase):
                 self.assertEqual(walker.transcript.count("A Man With a Map I"), 1)
                 listed = walker.must("list", "a map of")
                 self.assertIn("Fresh charts from across the realm", listed)
-                # Pick the first map in Odric's folio that walker doesn't already know.
-                buy_cmd = "buy map"
+                # Keep Camelot for the offline GRANTMAP check and Old Marsh
+                # for the later Hindsight check, regardless of random stock.
+                buy_cmd = None
                 for idx, line in enumerate(
                     [ln for ln in listed.splitlines() if "a map of " in ln], start=1
                 ):
-                    if "(already known)" not in line:
+                    if ("(already known)" not in line
+                            and "Camelot" not in line
+                            and "Old Marsh" not in line):
                         buy_cmd = "buy %d.map" % idx if idx > 1 else "buy map"
                         break
+                self.assertIsNotNone(buy_cmd, listed)
                 bought = walker.must(buy_cmd, "You buy a map of")
                 self.assertIn("a map of", bought)
                 self.assertIn("Off the Map", walker.transcript)
