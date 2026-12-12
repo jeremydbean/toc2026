@@ -45500,3 +45500,23 @@
 1797043554	got	Alaric	57	40009	dungeon.are	39834	a Sturdy torc	armor	57	15412914	get	corpse of the undead captain
 1797043554	cmd	Alaric	57	40009	dungeon.are	standing	88	0	-	get	all cor	(Tip: You can SALVAGE unwanted dungeon gear for materials instead of dropping or sacrificing it (HELP SALVAGE).  [HINTS OFF to silence tips]) // You get a Sturdy torc from corpse of the undead captain. // Not an upgrade: -2% damage per rou	-	+
 1797043565	cmd	Alaric	57	40009	dungeon.are	standing	88	0	-	salvage	torc	Only a jeweler breaks pieces down: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
+1797043572	cmd	Alaric	57	40009	dungeon.are	standing	88	0	-	wake		You are already standing.	-	-
+1797043573	cmd	Alaric	57	40009	dungeon.are	standing	88	0	-	look		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Cold water swirls about your knees, smelling of salt and rot.	-	+
+1797043573	cmd	Alaric	57	40009	dungeon.are	standing	88	0	-	inventory		You are carrying: //      a Sturdy torc // ( 2) a scroll of plain sight	-	+
+1797043575	cmd	Alaric	57	40009	dungeon.are	standing	88	0	-	scan		the carnivourous whale             -to the North. // a giant crab                       -to the far North.	-	-
+1797043577	cmd	Alaric	57	40018	dungeon.are	standing	88	0	-	east		A tidal cistern //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
+1797043579	cmd	Alaric	57	40018	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1797043580	cmd	Alaric	57	40019	dungeon.are	standing	88	0	-	south		A weed-choked corridor //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797043583	cmd	Alaric	57	40019	dungeon.are	standing	88	0	-	fists	kr	You attack in an all consuming fury! // Your crackling fists of fury *** DEVASTATES *** the kraken! [-73] // Your frost-wreathed fists of fury ^^^ DESTROYS ^^^ the kraken! [-86]	-	+
+1797043588	cmd	Alaric	57	40019	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury *** DEVASTATES *** the kraken! [-63] // Your blazing fists of fury decimates the kraken! [-26]	-	+
+1797043595	coin	Alaric	57	40019	dungeon.are	+2	loot	autogold	corpse of the kraken	32385203341
+1797043595	cmd	Alaric	57	40019	dungeon.are	fighting	87	1	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury ^^^ DESTROYS ^^^ the kraken! [-84] // Your crackling fists of fury grazes the kraken. [-5]	-	+
+1797043604	cmd	Alaric	57	40019	dungeon.are	standing	87	0	-	look	i cor	Corpse of the kraken contains: //      Nothing.	-	-
+1797043607	cmd	Alaric	57	40019	dungeon.are	standing	87	0	-	gossip	I like it tells you right off the rip if the gear is better	You gossip 'I like it tells you right off the rip if the gear is better'	-	-
+1797043609	cmd	Alaric	57	40019	dungeon.are	standing	87	0	-	south		The vault's iron door is bound shut: only its key opens it.	-	-
+1797043612	cmd	Alaric	57	40019	dungeon.are	standing	87	0	-	open	south	It's locked.	-	-
+1797043614	cmd	Alaric	57	40019	dungeon.are	standing	87	0	-	unlock	south	*Click*	-	-
+1797043616	cmd	Alaric	57	40019	dungeon.are	standing	87	0	-	open	south	Ok.	-	-
+1797043617	cmd	Alaric	57	40020	dungeon.are	standing	87	0	-	south		A sealed tide vault //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.  An iron-bound chest sits on a dry ledge above	-	+
+1797043618	laid	-	0	0	-	1190	component	73	a roper's tentacle	2911	firenewt.are	scatter
+1797043621	cmd	Alaric	57	40020	dungeon.are	standing	88	0	-	unlock	chest	It's not closed.	-	-
