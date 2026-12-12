@@ -45230,3 +45230,11 @@
 1797042360	laid	-	0	0	-	1135	component	69	a basilisks tongue	2535	dresden.are	scatter
 1797042418	laid	-	0	0	-	1136	herb	41	a sprig of mistletoe	25259	mushroom.are	scatter
 1797042479	laid	-	0	0	-	1137	herb	52	an asparagus shoot	1704	wyvern.are	scatter
+1797042514	area	Killuminati	70	2497	dresden.are	limbo.are	dresden.are	804	goto
+1797042514	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	goto	ala	The Questmaster's Globe, above the Oak // [Room: 2497]     [Sector: Forest]     [Flags: No_Mob Private] //   A sudden wind blows you from the top branch!  You reach out for a nearby	-	+
+1797042516	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	(social)		You poke him in the ribs.	-	-
+1797042528	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	(social)		You mutter quietly to yourself.	-	-
+1797042534	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	look	ala	You see nothing special about him. // Alaric is in excellent condition. // Alaric is using:	-	+
+1797042540	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	(social)		You mosh insanely around the room!	-	-
+1797042542	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	wake		You are already standing.	-	-
+1797042542	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
