@@ -45338,3 +45338,18 @@
 1797043007	laid	-	0	0	-	1149	herb	50	a head of cabbage	29063	korzath1.are	scatter
 1797043007	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	transfer	ala	Alaric appears before you. // Ok.	-	-
 1797043010	cmd	Killuminati	70	30400	hyrule.are	standing	100	2	-	vnum	map	No mobiles by that name. // [   96] a blank map // [  928] a secret map of Olympus	-	+
+1797043015	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	say	Apparently doesn't remember me. I'm planning on poopsocking out the whole area once I remort	You say 'Apparently doesn't remember me. I'm planning on poopsocking out the whole area once I remort'	-	-
+1797043016	got	Killuminati	70	30400	hyrule.are	30480	the Eagle dungeon map	map	2	11000000	load	-
+1797043016	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	load	obj 30480	You create the Eagle dungeon map.	-	-
+1797043017	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	look	ke	A tiny bat no bigger than a hand, its leathery wings still thin enough to // show the torchlight through them. It roosts in the cracks of the Eagle's // stonework and bursts out whenever a door opens, fluttering in a nervous	-	+
+1797043019	got	Alaric	57	30400	hyrule.are	30480	the Eagle dungeon map	map	2	11000000	give(another's)	Killuminati
+1797043019	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	give	map ala	You give the Eagle dungeon map to Alaric.	-	-
+1797043019	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797043022	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1797043026	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	force	ala look map	% look map // Force command issued.	-	-
+1797043037	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	look		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1797043038	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	'	map should look better	You say 'mudlet map should look better'	-	-
+1797043046	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	say	I should have full view of a handful of the dungeons.	You say 'I should have full view of a handful of the dungeons.'	-	-
+1797043055	cmd	Killuminati	70	30400	hyrule.are	standing	100	2	-	vnum	map	No mobiles by that name. // [   96] a blank map // [  928] a secret map of Olympus	-	+
+1797043055	laid	-	0	0	-	1151	herb	42	a marjoram plant	4310	dresden.are	scatter
+1797043058	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	say	Making the dungeons their own area file was a huge plus.	You say 'Making the dungeons their own area file was a huge plus.'	-	-
