@@ -48170,3 +48170,11 @@
 1797087957	cmd	Alaric	57	9229	canyon.are	standing	100	0	-	north		In the River //   To continue you had to walk right in the river.  Though you walk along in // water up to your knees, you do not seem to get wet.  A bay stretches out to	-	+
 1797087958	cmd	Alaric	57	9230	canyon.are	standing	100	0	-	north		Elemental Bay //   The water is crystal clear here and you can see the bottom of the bay 30 feet // below you.  Then you realize you are walking on the water itself.  Truly	-	+
 1797087960	cmd	Alaric	57	9230	canyon.are	standing	100	22	-	kill	al	Your punch <<< ERADICATES >>> an alchemist! [-178] // Your punch <<< ERADICATES >>> an alchemist! [-164] // An alchemist is DEAD!!	-	+
+1797087966	area	Alaric	57	2497	dresden.are	canyon.are	dresden.are	64	recall
+1797087966	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797087966	coin	Alaric	57	2497	dresden.are	+92477484	quests	aquest	-	33243466981
+1797087966	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3685->3685 offered=45 daily=4->4 coin=+92477484 kill=15412914 streak=14 level=57 target=-1
+1797087966	cmd	Alaric	57	2497	dresden.are	standing	100	25	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Well done! I knew you were right for the job.' // Questor Thews says 'Streak of 15 in a row! A +50% bonus has been added!'	success:-	+
+1797087966	cmd	Alaric	57	2497	dresden.are	standing	100	6	-	aquest	ga no	You safely collect 45 quest points.	-	-
+1797087967	state	Alaric	57	2497	dresden.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=456/1083 align=1000 exp=252749 coin=1212473668 bank=32030993313 qp=3730 prac=29 train=76 stash=93/350 remorts=3
+1797087967	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   323 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
