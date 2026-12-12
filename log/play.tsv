@@ -45255,3 +45255,10 @@
 1797042602	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
 1797042604	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	transfer	ala	Alaric appears before you. // Ok.	-	-
 1797042604	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	say	Goddamn	You say 'Goddamn'	-	-
+1797042608	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	force	ala look map	% look map // Force command issued.	-	-
+1797042622	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	say	Found the Cartographer earlier and bought some maps	You say 'Found the Cartographer earlier and bought some maps'	-	-
+1797042625	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	look		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1797042626	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	(social)		You nod.	-	-
+1797042627	census	-	0	0	-	herbs=104/150 components=64/100 eggs=0 coin_piles=10	herbs_held=1 components_held=2 players=2	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=23 mobs_fought=0 secs=900
+1797042631	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	look		Center of Oak Tree Square. // [Room: 2401]     [Sector: City]     [Flags: none] //   This is the center of the square.  It is dominated by the trunk of the biggest	-	+
+1797042632	laid	-	0	0	-	1138	component	68	a gorgon's horn	16008	pirate.are	scatter
