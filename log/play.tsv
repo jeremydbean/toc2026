@@ -45846,3 +45846,20 @@
 1797044557	cmd	Alaric	57	40081	dungeon.are	standing	60	0	-	north		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
 1797044559	cmd	Alaric	57	40081	dungeon.are	standing	60	0	-	get	all cor	That's not a container.	-	-
 1797044560	cmd	Alaric	57	40082	dungeon.are	standing	60	0	-	north		A dripping grotto //   The air is damp and heavy, and every sound echoes.  The floor is slick // with green slime.	-	+
+1797044561	cmd	Alaric	57	40082	dungeon.are	standing	60	0	-	south		A giant crab lunges into your path before you can get away! // You parry a giant crab's attack.	-	-
+1797044562	cmd	Alaric	57	40082	dungeon.are	fighting	60	0	fight	get	all	I see nothing here.	-	-
+1797044563	cmd	Alaric	57	40082	dungeon.are	fighting	60	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle grazes a giant crab. [-6]	-	+
+1797044565	cmd	Alaric	57	40082	dungeon.are	fighting	60	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-69]	-	+
+1797044569	cmd	Alaric	57	40082	dungeon.are	fighting	60	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle scratches a giant crab. [-4]	-	+
+1797044570	coin	Alaric	57	40082	dungeon.are	+2	loot	autogold	corpse of a giant crab	32425203397
+1797044573	cmd	Alaric	57	40081	dungeon.are	standing	60	0	-	south		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1797044574	got	Alaric	57	40081	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797044574	cmd	Alaric	57	40081	dungeon.are	standing	60	0	-	get	all	You get a tarnished vault key.	-	-
+1797044574	cmd	Alaric	57	40082	dungeon.are	standing	60	0	-	north		A dripping grotto //   The air is damp and heavy, and every sound echoes.  The floor is slick // with green slime.	-	+
+1797044575	cmd	Alaric	57	40083	dungeon.are	standing	60	0	-	north		A barnacled stair landing //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.	-	+
+1797044576	cmd	Alaric	57	40083	dungeon.are	standing	60	0	-	north		A giant squid lunges into your path before you can get away! // You parry a giant squid's attack.	-	-
+1797044577	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	wizinvis		You slowly fade back into existence.	-	-
+1797044578	cmd	Alaric	57	40083	dungeon.are	fighting	60	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle *** DEMOLISHES *** a giant squid! [-59]	-	+
+1797044580	cmd	Alaric	57	40083	dungeon.are	fighting	60	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle DISMEMBERS a giant squid! [-48]	-	+
+1797044581	cmd	Killuminati	70	40081	dungeon.are	standing	100	0	-	look	map	.-[ The Marauder's Map ]----------------------------------------. // |  A coral-crusted gallery  (The Dungeons, 9x9) //   [P]        	-	+
+1797044582	coin	Alaric	57	40083	dungeon.are	+2	loot	autogold	corpse of a giant squid	32425203399
