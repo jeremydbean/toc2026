@@ -44868,3 +44868,7 @@
 1797034508	cmd	Alaric	57	2497	dresden.are	standing	100	8	-	read	map	                    ACHIEVEMENT EARNED // Well Charted I  +20 points // Learn the whole maps of 5 areas.	-	+
 1797034509	item	Alaric	57	2497	dresden.are	96	a map of Voyage Across Sea	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
 1797034509	cmd	Alaric	57	2497	dresden.are	standing	100	8	-	read	map	You study the map of Voyage Across Sea until every path is fixed in your memory. // The old parchment crumbles to dust in your hands. //   (MAPS VIEW draws this area's map in-game anytime.)	-	-
+1797034510	item	Alaric	57	2497	dresden.are	96	a map of Crystalmir Lake	type=map level=0 worn=0 nested=0 timer=0 cond=100 inside=0	read
+1797034510	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	read	map	You study the map of Crystalmir Lake until every path is fixed in your memory. // The old parchment crumbles to dust in your hands. //   (MAPS VIEW draws this area's map in-game anytime.)	-	-
+1797034510	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	read	map	You do not see that here.	-	-
+1797034514	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	maps	view	.-[ Map of City of Dresden ]------------------------------------------------. // |  The Questmaster's Globe, above the Oak  (centered on you, 1 rooms shown) //   @ You  ? Questmaster  + Healer  T Trainer  $ Shop  ^/v Stairs	-	+
