@@ -46615,3 +46615,10 @@
 1797047965	cmd	Astarte	54	40036	dungeon.are	standing	67	0	-	spells		Level  8: lure                 10 mana   // Level 12: disguise             20 mana   // Level 16: smoke cloud          15 mana  	-	-
 1797047966	cmd	Astarte	54	40035	dungeon.are	standing	67	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison scratches you. [-3] // A chamber of frozen pillars	-	+
 1797047967	cmd	Astarte	54	40035	dungeon.are	standing	67	0	-	kill	foe	A Blizzard Demon parries your attack. // Your stab *** DEMOLISHES *** A Blizzard Demon! [-59] // A Blizzard Demon parries your attack.	-	-
+1797047978	cmd	Astarte	54	40035	dungeon.are	fighting	66	0	fight	peace		All is peaceful.	-	-
+1797047979	cmd	Astarte	54	40035	dungeon.are	standing	66	0	-	dungeon		Halls of the Long Winter (Hard), floor 2 of 5 at level 53 (14/26 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is in 	-	+
+1797047980	cmd	Astarte	54	40035	dungeon.are	standing	66	0	-	kill	foe	Your stab *** DEVASTATES *** A Blizzard Demon! [-65] // A Blizzard Demon parries your attack. // Your stab ^^^ DESTROYS ^^^ A Blizzard Demon! [-119]	-	-
+1797047982	cmd	Astarte	54	40035	dungeon.are	fighting	66	0	fight	peace		All is peaceful.	-	-
+1797047983	cmd	Astarte	54	40035	dungeon.are	standing	66	0	-	dungeon		Halls of the Long Winter (Hard), floor 2 of 5 at level 53 (14/26 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is in 	-	+
+1797047983	area	Astarte	54	1	limbo.are	dungeon.are	limbo.are	1759	goto
+1797047983	cmd	Astarte	54	1	limbo.are	standing	66	0	-	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
