@@ -11,10 +11,6 @@ worth again, in platinum or gold when it is that much.  From level 50 up
 every chest held the same 100000 silver -- at level 57 about a fifth of
 what it should.
 
-@ 20261211maraudervow 2026-12-11
-The Marauder's Map's vow and 'Mischief managed' work whenever you carry
-the map -- held, in your pack or in a bag -- not only when it is held.
-
 @ 20261211hardloot 2026-12-11
 Hard dungeons and Nightmare tiers give better gear, and more of it.
 Creatures drop gear nearly twice as often (45% of kills, up to 70% in the
@@ -23,18 +19,6 @@ better and five times an epic, every piece rolls near the top of what its
 quality can be with its most affixes, and a guardian, vault or boss may
 give you a second piece.  Each Nightmare tier
 adds more.  Normal runs are unchanged.  See HELP DUNGEON.
-
-@ 20261211questitemmap 2026-12-11
-The Marauder's Map marks the item a recovery quest wants -- on the floor,
-in a container or carried by a creature -- with a red ! and a Quest Item
-line in its Footsteps & Sightings, as it marks a hunt's quarry.
-
-@ 20261211maraudercolours 2026-12-11
-The Marauder's Map colours its ! by danger: yellow for a creature that will
-attack you, orange for a mini boss or a dungeon floor's guardian, red for a
-boss.  It also shows everyone near you who is invisible, hidden,
-stealthed or sneaking, whether or not it is awakened (never unseen
-immortals); the vow only widens it to 11x11.
 
 @ 20261211dungeonqp 2026-12-11
 At level 50 and above, a dungeon pays quest points for each guardian as it
@@ -55,52 +39,25 @@ SET SKILL grants the skill or spell it names: the character can use it
 whatever their class, guild or race (a monk set identify casts it).  0 or
 SET SKILL RESET takes it back.
 
-@ 20261211marauderbosses 2026-12-11
-The Marauder's Map no longer calls every creature in a dungeon a boss.  A
-red ! is a dungeon's final boss (Ganon, in Hyrule); an orange ! is a mini
-boss -- Hyrule's guardians, and a random dungeon's floor guardians, uniques,
-champions and elites.  See HELP MARAUDER.
-
-@ 20261211maraudermap 2026-12-11
-LOOK MAP and READ MAP show the Marauder's Map when you hold it, even if
-you also carry a Hyrule dungeon map, which before was drawn instead.
-
 @ 20261211mudletbridges 2026-12-11
 The Mudlet world map (package 1.5.38, layout 12) draws the connector rooms
 between areas, and the Newbie Train's platforms, beside the area each one
-leads into, as the Marauder's Map shows them, instead of scattered on
-their own.
+leads into, instead of scattered on their own.
 
 @ 20261211mudletcompact 2026-12-11
-The Mudlet world map (package 1.5.37, layout 11) is drawn more like the
-Marauder's Map: streets that were stretched across several squares close
-up to one square per step, as in Dresden around Oak Tree Square.  Mudlet
-offers to load the new map by itself.
+The Mudlet world map (package 1.5.37, layout 11) brings streets that were
+stretched across several squares closer to one square per step, as in Dresden
+around Oak Tree Square. Mudlet offers to load the new map by itself.
 
 @ 20261211hyrulemaps 2026-12-11
-Hyrule's dungeon maps are drawn like the Marauder's Map now: a framed
-title, rooms in brackets, colours and a legend.  The guardian's chamber
-and the Triforce chest are marked only if you also carry that dungeon's
-compass.  Saying "Mischief managed" now always gets an answer from the
-Marauder's Map, even when it is not in your hand.
+Hyrule's dungeon maps now have a framed title, rooms in brackets, colours
+and a legend. The guardian's chamber and the Triforce chest are marked only
+if you also carry that dungeon's compass.
 
 @ 20261210setrested 2026-12-10 staff
 Added SETRESTED <player> [hours|<N>h|<N>m|<N>%|full|clear] so immortals can
 inspect or set a mortal's rested experience pool directly (up to the 30-hour
 / 150% cap) and save their character file.
-
-@ 20261210hptrial 2026-12-10
-Added the Trial of Enchantments (HELP TRIAL): an immortal-summoned wizarding
-puzzle challenge in the Chamber of Enchantments. A silver-feathered hippogriff
-sweeps chosen adventurers away to face three randomized trials -- an enchanted
-portrait riddle, Snape's five crystal vials, and an enchanted spell lock --
-with a snowy owl delivering wax-sealed hint envelopes (READ ENVELOPE) and
-TRIAL FORFEIT available anytime. Winners receive a magical prize weighted
-strongly toward items they do not already own: an endless snack pack, an
-endless water jug, the Marauder's Map, Hermione's beaded handbag (enchanted
-with an Undetectable Extension Charm for weightless, high-capacity storage),
-or one of four unlimited cooldown wands (holly, willow, vinewood, or the
-Elder Wand).
 
 @ 20261210cartvendor 2026-12-10
 Odric Penwhistle, the wandering cartographer, is now always roaming somewhere
@@ -112,17 +69,6 @@ previewed in-game with LOOK <map> as a colored ASCII map showing roads,
 doors, stairs, shops, trainers, healers, and questmasters; once learned,
 MAPS VIEW [area] draws the chart anytime, and MAPS MISSING lists only the
 area maps you have not collected yet.
-
-@ 20261210maraudermap 2026-12-10
-Added the Marauder's Map, an immortal-awarded prize parchment that draws a
-live dynamic map of the rooms around you when you LOOK or READ it, flagging
-nearby players, trainers, healers, questmasters, shopkeepers, quest targets,
-bosses, and rare NPCs (with a Footsteps & Sightings readout and full
-SCREENREADER support). By default it shows a 9x9 view obeying normal
-visibility; holding it and speaking the classic mischievous phrase awakens
-it for the current login session into an 11x11 view that also reveals
-hidden or stealthed mortals (never unseen immortals) until "Mischief
-managed" folds it back.
 
 @ 20261210mudlet1536 2026-12-10
 Mudlet package 1.5.36 (atlas layout 10) brings authentic NES First Quest
