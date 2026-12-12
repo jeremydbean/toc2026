@@ -45520,3 +45520,31 @@
 1797043617	cmd	Alaric	57	40020	dungeon.are	standing	87	0	-	south		A sealed tide vault //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.  An iron-bound chest sits on a dry ledge above	-	+
 1797043618	laid	-	0	0	-	1190	component	73	a roper's tentacle	2911	firenewt.are	scatter
 1797043621	cmd	Alaric	57	40020	dungeon.are	standing	88	0	-	unlock	chest	It's not closed.	-	-
+1797043624	cmd	Alaric	57	40020	dungeon.are	standing	88	0	-	open	chest	It's already open.	-	-
+1797043626	cmd	Alaric	57	40020	dungeon.are	standing	88	0	-	look	i chest	An iron-bound chest contains: //      a Sturdy helm //      100000 silver coins	-	-
+1797043628	got	Alaric	57	40020	dungeon.are	39824	a Sturdy helm	armor	57	15412914	get	an iron-bound chest
+1797043628	coin	Alaric	57	40020	dungeon.are	+10000000	loot	get	an iron-bound chest	32395203341
+1797043628	cmd	Alaric	57	40020	dungeon.are	standing	88	0	-	get	all ch	You get a Sturdy helm from an iron-bound chest. // Not an upgrade: -2% damage per round over British's crown. // You get 100000 silver coins from an iron-bound chest.	-	-
+1797043632	cmd	Alaric	57	40019	dungeon.are	standing	88	0	-	north		A weed-choked corridor //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797043633	cmd	Alaric	57	40019	dungeon.are	standing	88	0	-	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    (Humming) An assassin's ring	-	+
+1797043634	cmd	Alaric	57	40019	dungeon.are	standing	88	0	-	inventory		You are carrying: //      a Sturdy helm //      a Sturdy torc	-	+
+1797043635	cmd	Alaric	57	40019	dungeon.are	standing	88	0	-	wear	sc	You can't wear, wield, or hold that.	-	-
+1797043638	cmd	Alaric	57	40019	dungeon.are	standing	88	0	-	wear	scep	You stop using the Marauder's Map. // You hold British's sceptre in your hands.	-	-
+1797043638	cmd	Alaric	57	40019	dungeon.are	standing	87	0	-	look		A weed-choked corridor //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797043639	cmd	Alaric	57	40018	dungeon.are	standing	87	0	-	north		A tidal cistern //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
+1797043641	cmd	Alaric	57	40017	dungeon.are	standing	87	0	-	north		A flooded corridor //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.  The water here hides sudden drops and sharp	-	+
+1797043642	cmd	Alaric	57	40017	dungeon.are	standing	87	0	-	fists		Who do you want to attack?	-	-
+1797043645	cmd	Alaric	57	40017	dungeon.are	standing	87	0	-	fists	mo	You attack in an all consuming fury! // Your acid-slick fists of fury MANGLES a morkoth! [-53] // Your crackling fists of fury MASSACRES a morkoth! [-51]	-	+
+1797043650	cmd	Alaric	57	40017	dungeon.are	fighting	87	0	fight	affect		You are affected by: // Skill: 'steel fist' modifies damage roll by 16 for 5 hours. // Spell: 'empower' modifies experience by 50 for 56 hours.	-	+
+1797043651	cmd	Alaric	57	40017	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury MANGLES a morkoth! [-53] // Your crackling fists of fury ^^^ DESTROYS ^^^ a morkoth! [-98]	-	+
+1797043651	coin	Alaric	57	40017	dungeon.are	+2	loot	autogold	corpse of a morkoth	32395203343
+1797043662	cmd	Alaric	57	40017	dungeon.are	standing	87	0	-	look	i cor	Corpse of a morkoth contains: //      a Sturdy sash	-	-
+1797043664	got	Alaric	57	40017	dungeon.are	39831	a Sturdy sash	armor	57	15412914	get	corpse of a morkoth
+1797043664	cmd	Alaric	57	40017	dungeon.are	standing	87	0	-	get	all cor	You get a Sturdy sash from corpse of a morkoth. // Not an upgrade: -2% damage per round over a rib bone belt.	-	-
+1797043665	cmd	Alaric	57	40018	dungeon.are	standing	87	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A tidal cistern	-	+
+1797043665	cmd	Alaric	57	40009	dungeon.are	standing	87	0	-	west		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Cold water swirls about your knees, smelling of salt and rot.	-	+
+1797043666	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	north		A flooded passage //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
+1797043668	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	fists	wh	You attack in an all consuming fury! // Your frost-wreathed fists of fury DISMEMBERS the carnivourous whale! [-47] // Your blazing fists of fury ^^^ DESTROYS ^^^ the carnivourous whale! [-90]	-	+
+1797043677	cmd	Alaric	57	40010	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury ^^^ DESTROYS ^^^ the carnivourous whale! [-88] // Your blazing fists of fury *** DEVASTATES *** the carnivourous whale! [-74]	-	+
+1797043681	coin	Alaric	57	40010	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32395203345
+1797043683	cmd	Alaric	57	40010	dungeon.are	standing	87	0	-	cast	tent	You call forth the power of the earth!	-	-
