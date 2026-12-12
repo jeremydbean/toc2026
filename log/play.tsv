@@ -46727,3 +46727,12 @@
 1797048163	refused	Astarte	5	40034	dungeon.are	standing	81	0	-	(unknown)		Huh?	refusal:unknown-command	-
 1797048163	cmd	Astarte	5	40034	dungeon.are	standing	81	0	-	who		[ 5 Human   W/W   ] Astarte. // Players found: 1	-	-
 1797048165	cmd	Astarte	5	40034	dungeon.are	standing	81	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) a war banner // <worn on body>      a sub issue vest	-	+
+1797048166	cmd	Astarte	5	40034	dungeon.are	standing	81	0	-	look		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797048169	cmd	Astarte	5	40034	dungeon.are	standing	81	0	-	look	map	.-[ The Marauder's Map ]----------------------------------------. // |  A chamber of frozen pillars  (The Dungeons, 11x11, awakened) //           [!]     [.]-[.]-[v]	-	+
+1797048172	cmd	Astarte	5	40034	dungeon.are	standing	81	0	-	look		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797048176	cmd	Astarte	5	40034	dungeon.are	standing	81	0	-	recall		The Gods have forsaken you.  (You cannot recall from inside a dungeon -- use the entrance portal or DUNGEON LEAVE.)	-	-
+1797048179	item	Astarte	5	40034	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=1 timer=0 cond=100 inside=0	dungeon
+1797048179	cmd	Astarte	5	39800	dungeon.are	standing	81	7	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797048181	cmd	Astarte	5	39800	dungeon.are	standing	81	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 114 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 157 (6 of the 300 a day allows earned today).  Bount	-	+
+1797048184	cmd	Astarte	5	40160	dungeon.are	standing	81	11	-	dungeon	start	Found for you: Fine gloves. // About the same as an empty slot. // Found for you: a cape of Branani.	-	+
+1797048184	cmd	Astarte	5	40160	dungeon.are	standing	81	0	-	wear	torc	You do not have that item.	-	-
