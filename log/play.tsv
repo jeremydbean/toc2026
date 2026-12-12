@@ -48245,3 +48245,31 @@
 1797117396	cmd	Alaric	57	2427	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797117396	cmd	Alaric	57	2428	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797117396	cmd	Alaric	57	2429	dresden.are	standing	100	0	-	south		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1797117397	cmd	Alaric	57	2430	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797117397	cmd	Alaric	57	2431	dresden.are	standing	100	0	-	south		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797117397	cmd	Alaric	57	2431	dresden.are	standing	100	0	-	open	south	Ok.	-	-
+1797117397	cmd	Alaric	57	2432	dresden.are	standing	100	0	-	south		Outside the Southern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797117398	area	Alaric	57	3505	midennir.are	dresden.are	midennir.are	14	south
+1797117398	cmd	Alaric	57	3505	midennir.are	standing	100	0	-	south		The Trail to Miden'nir //   You are in a light forest. A path leads south, but the passage to the // east is easy enough. To the west, smoke can be seen rising above the	-	+
+1797117398	cmd	Alaric	57	3506	midennir.are	standing	100	0	-	east		The Miden'nir //   You are in a dark forest. To the east, mountains block passage. From // here, only the lighter forest to the west or south offer a way to travel.	-	+
+1797117398	cmd	Alaric	57	3550	midennir.are	standing	100	0	-	east		At The Foot of The Dark Hills //   You find yourself at the foot of a range of dark hills that streach off to // the north. In the distance you can just make out the tops of mist covered	-	+
+1797117398	area	Alaric	57	18	connect.are	midennir.are	connect.are	0	north
+1797117398	cmd	Alaric	57	18	connect.are	standing	100	0	-	north		Entering the hills //   Small hills begin to form here in the northwestern corner of the great forest // of middenir. From here if you look you can see great mountains towering 	-	+
+1797117399	area	Alaric	57	4000	moria.are	connect.are	moria.are	1	north
+1797117399	cmd	Alaric	57	4000	moria.are	standing	100	0	-	north		The hills //   You are on a small bewildered path winding its way between the hills in // lack of better things to do. To the south you have a splendid view over the	-	+
+1797117400	cmd	Alaric	57	4000	moria.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) Starlight // <worn on finger>    (Humming) An assassin's ring	-	+
+1797117403	cmd	Alaric	57	4001	moria.are	standing	100	0	-	north		The hills //   You are surrounded by dark and sinister hills. Although they seemed fairly // small from a distance you now get the feeling that they're closing in on you,	-	+
+1797117403	cmd	Alaric	57	4002	moria.are	standing	100	0	-	north		End of the path //   At this point the path has had enough. With a terrified shudder it cowers // to the ground, only staying here because you're standing on it. with a slight	-	+
+1797117404	cmd	Alaric	57	4010	moria.are	standing	100	0	-	north		The cave //   You are in a large cave. The ceiling is lost somewhere above the reach of // your light. The floor, however, is highly illuminated, your light flickering	-	+
+1797117404	cmd	Alaric	57	4011	moria.are	standing	100	0	-	north		The tunnel //   You squeeze your way through a small, narrow tunnel. The sharp-edged rocks // protruding from the walls threaten to scratch and cut you. 	-	+
+1797117405	cmd	Alaric	57	4014	moria.are	standing	100	0	-	north		The tunnel //   You are walking in a narrow tunnel. The walls are only roughly shaped, // sharp rocks protruding everywhere, even from the floor making you stumble in	-	+
+1797117409	cmd	Alaric	57	4014	moria.are	standing	100	0	-	scan		the african pit adder              -to the far North. // the orc                            -to the East. // the african pit adder              -to the East.	-	+
+1797117411	cmd	Alaric	57	4013	moria.are	standing	100	0	-	west		The tunnel //   This tunnel, leading east-west, seems seldom used.  A thick layer of dust // covers the floor, making the air stuffy and dry. 	-	+
+1797117412	cmd	Alaric	57	4012	moria.are	standing	100	0	-	west		The tunnel //   You are in a part of the tunnel that looks uncannily like the rest except // that it goes in an east-north direction. To the north the tunnel widens into	-	+
+1797117414	cmd	Alaric	57	4012	moria.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797117416	cmd	Alaric	57	4016	moria.are	standing	100	0	-	north		The large cave //   You are in a large cave, the cave continues east and west, to the south // you notice a small tunnel.	-	+
+1797117416	cmd	Alaric	57	4023	moria.are	standing	100	0	-	west		The large cave //   You are in the western part of the large cave, to the south you see // a damp tunnel.	-	+
+1797117417	cmd	Alaric	57	4022	moria.are	standing	100	0	-	south		The damp tunnel //   You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues // to the north; to the west you see a hole in the floor; and to the east	-	+
+1797117418	cmd	Alaric	57	4021	moria.are	standing	100	0	-	west		The hole //   A hole in the floor leads down here. // [Exits: east down]	-	+
+1797117418	cmd	Alaric	57	4021	moria.are	standing	100	0	-	exits		Obvious exits: // East  - The damp tunnel // Down  - The dark passage.	-	-
+1797117420	cmd	Alaric	57	4115	moria.are	standing	100	0	-	down		The dark passage. //   You are in a dark passage, that leads east. In the ceiling you notice // a small hole, just big enough to pass through.	-	+
