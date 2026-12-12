@@ -45817,3 +45817,13 @@
 1797044471	cmd	Alaric	57	40070	dungeon.are	fighting	61	1	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle devastates a lacedon! [-30]	-	+
 1797044477	cmd	Alaric	57	40071	dungeon.are	standing	61	0	-	west		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  The water // here is very still and very black.	-	+
 1797044477	cmd	Alaric	57	40072	dungeon.are	standing	61	0	-	south		A coral-crusted gallery //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797044481	cmd	Alaric	57	40079	dungeon.are	standing	61	0	-	west		A flooded passage //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1797044483	cmd	Alaric	57	40080	dungeon.are	standing	61	0	-	north		A barnacled stair landing //   Small things dart away through the water at your feet.  The floor is // slick with green slime.	-	+
+1797044487	cmd	Alaric	57	40080	dungeon.are	standing	61	0	-	fists	sa	You attack in an all consuming fury! // Your crackling fists of fury *** DEVASTATES *** a lacedon! [-67] // Your frost-wreathed fists of fury mauls a lacedon. [-21]	-	+
+1797044493	cmd	Alaric	57	40080	dungeon.are	fighting	61	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury ^^^ DESTROYS ^^^ a lacedon! [-88] // Your frost-wreathed fists of fury *** DEVASTATES *** a lacedon! [-63]	-	+
+1797044499	coin	Alaric	57	40080	dungeon.are	+2	loot	autogold	corpse of a lacedon	32425203393
+1797044499	cmd	Alaric	57	40080	dungeon.are	fighting	61	1	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury *** DEVASTATES *** a lacedon! [-72] // Your crackling fists of fury mauls a lacedon. [-24]	-	+
+1797044505	cmd	Alaric	57	40080	dungeon.are	fighting	60	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury devastates a champion kraken! [-30] // Your blazing fists of fury devastates a champion kraken! [-29]	-	+
+1797044509	laid	-	0	0	-	1299	herb	38	a foxglove flower	10161	glitter.are	scatter
+1797044509	laid	-	0	0	-	1300	herb	39	a chervil leaf	10135	glitter.are	scatter
+1797044511	cmd	Alaric	57	40080	dungeon.are	fighting	60	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury MUTILATES a champion kraken! [-37] // Your knife-edged fists of fury DISEMBOWELS a champion kraken! [-41]	-	+
