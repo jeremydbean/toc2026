@@ -46081,3 +46081,16 @@
 1797045087	laid	-	0	0	-	1402	herb	52	an asparagus shoot	4428	dresden.are	scatter
 1797045087	laid	-	0	0	-	1403	component	69	a basilisks tongue	17103	highland.are	scatter
 1797045092	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	group		Alaric's group: // [57 Monk ] Alaric           3190/7470 hp 2537/14125 mana 5366/5415 mv 252749 xp	-	-
+1797045093	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle scratches Ulreth Keeper of Keys. [-1]	-	+
+1797045095	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle hits Ulreth Keeper of Keys. [-9]	-	+
+1797045098	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle wounds Ulreth Keeper of Keys. [-18]	-	+
+1797045101	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle maims Ulreth Keeper of Keys! [-33]	-	+
+1797045105	cmd	Alaric	57	40116	dungeon.are	fighting	41	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle maims Ulreth Keeper of Keys! [-35]	-	+
+1797045108	cmd	Alaric	57	40116	dungeon.are	fighting	41	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle scratches Ulreth Keeper of Keys. [-2]	-	+
+1797045112	coin	Alaric	57	40116	dungeon.are	+1	loot	autogold	corpse of Ulreth Keeper of Keys	32455203437
+1797045112	cmd	Alaric	57	40116	dungeon.are	fighting	41	1	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle mauls Ulreth Keeper of Keys. [-23]	-	+
+1797045117	cmd	Alaric	57	40116	dungeon.are	standing	41	0	-	look	i cor	Corpse of Ulreth Keeper of Keys contains: //      a Keen belt of Breas	-	-
+1797045120	got	Alaric	57	40116	dungeon.are	39831	a Keen belt of Breas	armor	57	30825828	get	corpse of Ulreth Keeper of Keys
+1797045120	cmd	Alaric	57	40116	dungeon.are	standing	41	0	-	get	all cor	You get a Keen belt of Breas from corpse of Ulreth Keeper of Keys. // Not an upgrade: -2% damage per round over a rib bone belt.	-	-
+1797045121	cmd	Alaric	57	40116	dungeon.are	standing	41	0	-	look		A flooded antechamber //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  A great carved arch opens on	-	+
+1797045125	cmd	Alaric	57	40117	dungeon.are	standing	41	0	-	east		The drowned sanctum //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.  A throne of coral and bone rises	-	+
