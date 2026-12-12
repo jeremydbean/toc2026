@@ -46054,3 +46054,19 @@
 1797045024	got	Alaric	57	40113	dungeon.are	39826	boots of Devota	armor	57	30825828	get	a rune-carved chest
 1797045024	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	get	all rune	You get 100000 silver coins from a rune-carved chest. // You get boots of Devota from a rune-carved chest. // Not an upgrade: -2% damage per round over battle boots.	-	-
 1797045026	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	compare	boo	A) boots of Devota -- Magic, item level 57 // B) battle boots, item level 53 (worn) //                        A            B	-	+
+1797045030	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	wake		You are already standing.	-	-
+1797045031	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	look		A drowned chapel //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1797045032	cmd	Alaric	57	40114	dungeon.are	standing	43	0	-	west		A flooded corridor //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.  The water here hides sudden	-	+
+1797045035	cmd	Alaric	57	40114	dungeon.are	standing	43	0	-	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle MANGLES a giant crab! [-55]	-	+
+1797045037	cmd	Alaric	57	40114	dungeon.are	fighting	43	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle injures a giant crab. [-16]	-	+
+1797045040	cmd	Alaric	57	40114	dungeon.are	fighting	43	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-71]	-	+
+1797045043	coin	Alaric	57	40114	dungeon.are	+2	loot	autogold	corpse of a giant crab	32455203436
+1797045043	cmd	Alaric	57	40114	dungeon.are	fighting	42	1	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle MUTILATES a giant crab! [-40]	-	+
+1797045048	cmd	Alaric	57	40114	dungeon.are	standing	42	0	-	look		A flooded corridor //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.  The water here hides sudden	-	+
+1797045051	cmd	Alaric	57	40115	dungeon.are	standing	42	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A narrow water tunnel	-	+
+1797045052	cmd	Alaric	57	40116	dungeon.are	standing	42	0	-	north		A flooded antechamber //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  A great carved arch opens on	-	+
+1797045055	cmd	Alaric	57	40116	dungeon.are	standing	42	0	-	affect		You are affected by: // Spell: 'empower' modifies experience by 50 for 33 hours. // Spell: 'empower' modifies armor class by -100 for 33 hours.	-	+
+1797045056	cmd	Alaric	57	40116	dungeon.are	standing	42	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797045060	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	iron		You cannot do this in the heat of battle.	-	-
+1797045062	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle DISMEMBERS Ulreth Keeper of Keys! [-47]	-	+
+1797045065	cmd	Alaric	57	40116	dungeon.are	fighting	42	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ulreth Keeper of Keys. // Your tentacle maims Ulreth Keeper of Keys! [-36]	-	+
