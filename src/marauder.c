@@ -907,9 +907,10 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
         }
 
         dstring_printf( out,
-            "\n\r  {09@{00 You  {04P{00 Player  {12!{00 Boss/Quest  %s!{00 Mini Boss  {0A!{00 Hostile\n\r"
+            "\n\r  {09@{00 You  {04P{00 Player  {12!{00 Boss/Quest  %s!{00 Mini Boss  %s!{00 Hostile\n\r"
             "  {0D*{00 Rare NPC  {04?{00 Questmaster  {11+{00 Healer  {05T{00 Trainer  {0D${00 Shop  {10^/v{00 Stairs\n\r",
-            marauder_kind_colour( ch, MKIND_MINIBOSS ) );
+            marauder_kind_colour( ch, MKIND_MINIBOSS ),
+            marauder_kind_colour( ch, MKIND_HOSTILE ) );
     }
 
     if ( sighting_count == 0 )

@@ -226,6 +226,9 @@ class MarauderBossKindSourceTests(unittest.TestCase):
         # orange, boss red.
         self.assertIn('case MKIND_HOSTILE:      return "{0D"; /* yellow */', src)
         self.assertIn('case MKIND_BOSS:         return "{12"; /* bright red */', src)
+        # The legend draws the hostile ! in the map's own colour, not red.
+        self.assertNotIn("{0A!{00 Hostile", src)
+        self.assertIn("marauder_kind_colour( ch, MKIND_HOSTILE ) );", src)
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
