@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797047608
+LogO 1797047683
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -39,7 +39,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown mindbar,project,pyrotechnics,telekinesis~
 FeatUsed 64
-FeatHint 522
+FeatHint 554
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
@@ -51,21 +51,21 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 705457
+Plyd 705532
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 57 255 53
-MeleeRatio 1106 255
+SkillDamage 43 258 53
+MeleeRatio 1176 258
 Scro 22
 Room 39800
 Dungeon 29 1797047437 20799 57 6799
-DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 28 6 1 0 9 3 0 1 20 3 -
+DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 31 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  7737 9475 2965 2965 2110 2110
+HMV  7698 9475 2965 2965 2110 2110
 NewGold 45
 NewPlat 1967
-NewCopp 149
+NewCopp 155
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -74,7 +74,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 289
+AchKills 292
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -135,8 +135,8 @@ AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797047608
-Rested 26473 0
+LastOut  1797047683
+Rested 26173 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -148,7 +148,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 661
 QuestStrk 2
-Exp  157728
+Exp  158628
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -1617,6 +1617,42 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sturdy coif common~
+ShD  a Sturdy coif~
+Desc A Sturdy coif lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe sturdy coif common provenance~ a Sturdy coif, item level 53.
+Quality: common; made for a thief.
+Found by Astarte on floor 2 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797047610000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name battleworn armband junk~
+ShD  a Battleworn armband~
+Desc A Battleworn armband lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe battleworn armband junk provenance~ a Battleworn armband, item level 53.
+Quality: junk; made for a cleric.
+Found by Astarte on floor 2 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797047667000.
+~
 End
 
 #END
