@@ -45971,3 +45971,17 @@
 1797044819	cmd	Alaric	57	40103	dungeon.are	fighting	46	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle devastates a giant crab! [-30]	-	+
 1797044820	coin	Alaric	57	40103	dungeon.are	+2	loot	autogold	corpse of a giant crab	32435203414
 1797044822	cmd	Alaric	57	40103	dungeon.are	standing	46	0	-	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle scratches a lacedon. [-2]	-	+
+1797044829	coin	Alaric	57	40103	dungeon.are	+2	loot	autogold	corpse of a lacedon	32435203416
+1797044848	cmd	Alaric	57	40103	dungeon.are	standing	46	0	-	look		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797044850	cmd	Alaric	57	40103	dungeon.are	standing	46	0	-	look	i ch	It is closed.	-	-
+1797044852	cmd	Alaric	57	40103	dungeon.are	standing	46	0	-	open	ch	As you touch an old chest, its lid splits into a fanged maw -- it is a mimic! // You dodge a mimic's attack.	-	-
+1797044853	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle grazes a mimic. [-6]	-	+
+1797044857	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle *** DEVASTATES *** a mimic! [-66]	-	+
+1797044862	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	group		Alaric's group: // [57 Monk ] Alaric           3386/7520 hp 4962/14175 mana 5311/5315 mv 252749 xp	-	-
+1797044862	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle *** DEVASTATES *** a mimic! [-68]	-	+
+1797044865	cmd	Alaric	57	40103	dungeon.are	fighting	44	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle DISMEMBERS a mimic! [-45]	-	+
+1797044868	laid	-	0	0	-	1357	herb	48	an alfalfa sprout	14019	whouse.are	scatter
+1797044868	laid	-	0	0	-	1358	herb	36	a belladonna plant	14020	whouse.are	scatter
+1797044868	laid	-	0	0	-	1359	component	81	a vial of squid ink	5760	mid_ruin.are	scatter
+1797044869	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle *** DEMOLISHES *** a mimic! [-60]	-	+
+1797044872	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle mauls a mimic. [-23]	-	+
