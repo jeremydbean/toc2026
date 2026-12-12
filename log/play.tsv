@@ -44730,3 +44730,27 @@
 1797034361	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   319 hours | Sex:           Male | Guild:     Monk | // | Age:       32 years | Race:         Dwarf | Castle:    None |	-	+
 1797034361	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
 1797034385	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // Players found: 1	-	-
+1797034389	coin	Alaric	57	2497	dresden.are	+158960772	bank	interest	bank	32124399443
+1797034389	laid	-	0	0	-	857	component	59	a patch of lycanthrope fur	17745	landoz.are	scatter
+1797034391	quest	Alaric	57	2497	dresden.are	ordinary	kill	1109	a horse	4	shire.are	18
+1797034391	cmd	Alaric	57	2497	dresden.are	standing	100	15	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'The criminal known as a horse has escaped from prison!'	-	+
+1797034394	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797034394	cmd	Alaric	57	2403	dresden.are	standing	100	0	-	east		Eastern Oak Tree Square. //   This is the eastern side of Oak Tree Square.  To the east you see Battle Road // which leads to the Citadel of War and the east gate of Dresden.	-	+
+1797034394	cmd	Alaric	57	2420	dresden.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north east you see a large citadel.	-	+
+1797034395	cmd	Alaric	57	2421	dresden.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the south you see River Road.  To the northeast you see a	-	+
+1797034395	cmd	Alaric	57	2422	dresden.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north east you see a large citadel.	-	+
+1797034395	cmd	Alaric	57	2423	dresden.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is a door with a sign hanging over it depicting a	-	+
+1797034395	cmd	Alaric	57	2424	dresden.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north you see the wall of a large citadel.	-	+
+1797034396	cmd	Alaric	57	2425	dresden.are	standing	100	0	-	east		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1797034396	cmd	Alaric	57	2426	dresden.are	standing	100	0	-	east		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797034396	cmd	Alaric	57	2426	dresden.are	standing	100	0	-	open	east	Ok.	-	-
+1797034396	cmd	Alaric	57	2440	dresden.are	standing	100	0	-	east		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797034397	area	Alaric	57	3503	midennir.are	dresden.are	midennir.are	39	east
+1797034397	cmd	Alaric	57	3503	midennir.are	standing	100	0	-	east		City Entrance //   You stand on the outskirts of a large city - Dresden, the capital of this // land. The road leads east into the peace and quiet - and dangers - of the	-	+
+1797034397	cmd	Alaric	57	3502	midennir.are	standing	100	0	-	east		The Cross Roads //   Here, the great eastern road intersects with an older road between the mines // of Moria and the ruined city of Thalos.  The outskirts of Dresden lie to your	-	+
+1797034397	cmd	Alaric	57	3525	midennir.are	standing	100	0	-	east		Along the Eastern Road //   You are walking along a well-travelled road between Dresden and lands // east.  A northern road crosses this one to the west, towards Dresden.  	-	+
+1797034397	cmd	Alaric	57	3526	midennir.are	standing	100	0	-	east		Along the Eastern Road //   You are travelling down the eastern road between Dresden and the eastern // lands.  The road back to Dresden is west of you, and a heavily guarded	-	+
+1797034398	area	Alaric	57	38	connect.are	midennir.are	connect.are	1	north
+1797034398	cmd	Alaric	57	38	connect.are	standing	100	0	-	north		Well Kept Path //   You leave the busy Eastern Road and find yourself on a quiet but well // kept path. You can hear occasional faint sounds of a village to the north.	-	+
+1797034398	area	Alaric	57	1100	shire.are	connect.are	shire.are	0	north
+1797034398	cmd	Alaric	57	1100	shire.are	standing	100	0	-	north		A well kept path //   You travel up a neat well kept path.  Up ahead you can hear the faint  // sounds of a village and the noise from the well travelled Eastern Road to 	-	+
