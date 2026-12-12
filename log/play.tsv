@@ -45321,3 +45321,20 @@
 1797042964	coin	Alaric	57	2401	dresden.are	-1	spent	stolen	a citizen of Dresden	32385203321
 1797042964	laid	-	0	0	-	1146	herb	50	a head of cabbage	3621	dkforest.are	scatter
 1797042964	laid	-	0	0	-	1147	component	77	a vial of medusa eye fluid	25289	mushroom.are	scatter
+1797042965	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	'	tocgui atlas auto if you haven't	You say 'do tocgui atlas auto if you haven't'	-	-
+1797042969	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	say	Texts, colors, etc	You say 'Texts, colors, etc'	-	-
+1797042975	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	(social)		You nod.	-	-
+1797042981	cmd	Killuminati	70	2401	dresden.are	standing	100	0	-	'	out hyrule, lol	You say 'check out hyrule, lol'	-	-
+1797042983	area	Killuminati	70	30200	hyrule.are	dresden.are	hyrule.are	469	goto
+1797042983	cmd	Killuminati	70	30200	hyrule.are	standing	100	2	-	goto	hyrule	The First Quest Begins // [Room: 30200]     [Sector: Field]     [Flags: Flags2] //   A small green field lies at the foot of rocky brown hills, quiet and sunny,	-	+
+1797042985	area	Alaric	57	30200	hyrule.are	dresden.are	hyrule.are	1138	transfer(another's)
+1797042985	cmd	Killuminati	70	30200	hyrule.are	standing	100	0	-	transfer	ala	Alaric appears before you. // Ok.	-	-
+1797042988	cmd	Killuminati	70	30200	hyrule.are	standing	100	0	-	'	better map	You say 'much better map'	-	-
+1797042990	cmd	Alaric	57	30200	hyrule.are	standing	100	0	-	look		The First Quest Begins //   A small green field lies at the foot of rocky brown hills, quiet and sunny, // the grass trampled into a faint path. In the cliff to the north a dark cave	-	+
+1797042997	cmd	Killuminati	70	30200	hyrule.are	standing	100	1	-	rwhere	level 1	Level 1: West Guardroom                  [30400] // Level 1: Eagle Gate                      [30401] // Level 1: East Bone Room                  [30402]	-	+
+1797043002	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	goto	30400	Level 1: West Guardroom // [Room: 30400]     [Sector: Underground]     [Flags: Indoors No_Recall Flags2] //   A plain square chamber of teal flagstones, its corners furred with dust and	-	+
+1797043004	refused	Killuminati	70	30400	hyrule.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797043007	laid	-	0	0	-	1148	herb	43	a sprig of hyssop	29116	korzath1.are	scatter
+1797043007	laid	-	0	0	-	1149	herb	50	a head of cabbage	29063	korzath1.are	scatter
+1797043007	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	transfer	ala	Alaric appears before you. // Ok.	-	-
+1797043010	cmd	Killuminati	70	30400	hyrule.are	standing	100	2	-	vnum	map	No mobiles by that name. // [   96] a blank map // [  928] a secret map of Olympus	-	+

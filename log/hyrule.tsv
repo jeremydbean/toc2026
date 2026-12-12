@@ -472,3 +472,6 @@
 1796688293	enter	Luciano	13	0	M	30643	L9	from=out how=goto hp=100
 1796688311	leave	Luciano	13	0	M	30643	L9	to=out how=goto secs=18 hp=100
 1796693429	got	Luciano	15	0	M	8	out	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=load from=-
+1797042985	enter	Alaric	57	3	Monk 	30200	over	from=out how=transfer(another's) hp=100
+1797043007	leave	Alaric	57	3	Monk 	30200	over	to=L1 how=transfer(another's) secs=22 hp=100
+1797043007	enter	Alaric	57	3	Monk 	30400	L1	from=over how=transfer(another's) hp=100
