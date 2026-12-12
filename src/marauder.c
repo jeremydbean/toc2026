@@ -7,12 +7,12 @@
  * questmasters, shopkeepers, and important/hostile mobs, followed by a
  * Footsteps & Sightings readout (which also serves screen-reader users).
  *
- * By default the parchment shows a 9x9 grid (radius 4) and respects normal
- * can_see(). Carrying the map (held, or in the pack or a bag) and speaking "I solemnly swear that
- * I am up to no good" awakens it for the current login session: the grid
- * expands to 11x11 (radius 5) and reveals sneaking or hidden mortals/mobs
- * (never wizinvis staff). Saying "Mischief managed" while carrying it folds
- * it back to the quiet 9x9 view.
+ * The parchment shows a 9x9 grid (radius 4) and, always, the invisible,
+ * hidden, stealthed and sneaking (never wizinvis staff; marauder_can_spot).
+ * Carrying the map (held, or in the pack or a bag) and speaking "I solemnly
+ * swear that I am up to no good" awakens it for the current login session:
+ * the grid expands to 11x11 (radius 5). Saying "Mischief managed" while
+ * carrying it folds it back to the quiet 9x9 view.
  ***************************************************************************/
 
 #include <ctype.h>
@@ -59,6 +59,7 @@ typedef struct marauder_sighting
     bool          hidden_reveal;
     bool          stealth_reveal;
     bool          sneak_reveal;
+    bool          invis_reveal;
     char          who[80];
     char          tag[32];
     char          room_name[64];
@@ -162,7 +163,7 @@ void marauder_map_say( CHAR_DATA *ch, const char *argument )
                 ch->pcdata->marauder_awake = true;
                 send_to_char(
                     "{09Fine spidery ink lines bloom outward across the Marauder's Map!{00\n\r"
-                    "{04Its parchment widens to an 11x11 view and reveals hidden footsteps for this session.{00\n\r",
+                    "{04Its parchment widens to an 11x11 view for this session.{00\n\r",
                     ch );
             }
         }
@@ -186,21 +187,22 @@ void marauder_map_say( CHAR_DATA *ch, const char *argument )
     }
 }
 
-/* Can the Marauder's Map show victim to viewer?
-   - Never reveals wizinvis staff or unseen immortals.
-   - In normal mode: strictly follows can_see(viewer, victim).
-   - In awakened mode: also reveals mortals/NPCs concealed by AFF_HIDE,
-     AFF2_STEALTH, AFF2_SHADOWMELD, or AFF_SNEAK (unless viewer is blind,
-     or target is invisible without detect-invis/holylight). */
-static bool marauder_can_spot( CHAR_DATA *viewer, CHAR_DATA *victim, bool awake,
+/* Can the Marauder's Map show victim to viewer? Always through invisibility,
+   hiding, stealth, shadowmeld and sneaking -- awake or not (owner, Dec 11,
+   2026: "you should see invisible and hidden either way on the map,
+   stealth as well"); the vow only widens it. Never wizinvis staff or an
+   immortal the viewer cannot see, nothing to a blind viewer, and nobody
+   lost in the dark the viewer could not see anyway. */
+static bool marauder_can_spot( CHAR_DATA *viewer, CHAR_DATA *victim,
                                bool *hidden_reveal, bool *stealth_reveal,
-                               bool *sneak_reveal )
+                               bool *sneak_reveal, bool *invis_reveal )
 {
-    bool is_stealth;
+    bool is_stealth, is_invis;
 
     *hidden_reveal = false;
     *stealth_reveal = false;
     *sneak_reveal = false;
+    *invis_reveal = false;
 
     if ( viewer == NULL || victim == NULL || victim == viewer )
         return false;
@@ -213,38 +215,39 @@ static bool marauder_can_spot( CHAR_DATA *viewer, CHAR_DATA *victim, bool awake,
 
     is_stealth = IS_AFFECTED2( victim, AFF2_STEALTH )
               || IS_AFFECTED2( victim, AFF2_SHADOWMELD );
+    is_invis = IS_AFFECTED( victim, AFF_INVISIBLE ) != 0;
 
     if ( can_see( viewer, victim ) )
     {
-        if ( awake )
-        {
-            if ( IS_AFFECTED( victim, AFF_HIDE ) )
-                *hidden_reveal = true;
-            if ( is_stealth )
-                *stealth_reveal = true;
-            if ( IS_AFFECTED( victim, AFF_SNEAK ) )
-                *sneak_reveal = true;
-        }
+        *hidden_reveal = IS_AFFECTED( victim, AFF_HIDE ) != 0;
+        *stealth_reveal = is_stealth;
+        *sneak_reveal = IS_AFFECTED( victim, AFF_SNEAK ) != 0;
+        *invis_reveal = is_invis;
         return true;
     }
 
-    if ( !awake )
+    /* Concealment must not undo an unrelated visibility restriction. */
+    if ( IS_AFFECTED( viewer, AFF_BLIND )
+    ||   ( room_is_dark( viewer->in_room ) && !IS_AFFECTED( viewer, AFF_INFRARED ) )
+    ||   is_unfindable_mob( victim )
+    ||   ( !IS_NPC( victim ) && IS_SET( victim->act, PLR_CLOAKED )
+        && viewer->in_room != victim->in_room && sight_trust( viewer ) < victim->cloak_level ) )
         return false;
 
-    if ( IS_AFFECTED( viewer, AFF_BLIND ) )
-        return false;
-
-    if ( ( IS_AFFECTED( victim, AFF_INVISIBLE ) || IS_AFFECTED2( victim, AFF2_GHOST ) )
+    /* A ghost stays to those who can see one. */
+    if ( IS_AFFECTED2( victim, AFF2_GHOST )
     &&   !IS_AFFECTED( viewer, AFF_DETECT_INVIS )
     &&   !IS_SET( viewer->act, PLR_HOLYLIGHT )
     &&   !triforce_sight( viewer ) )
         return false;
 
-    if ( IS_AFFECTED( victim, AFF_HIDE ) || is_stealth || IS_AFFECTED( victim, AFF_SNEAK ) )
+    if ( IS_AFFECTED( victim, AFF_HIDE ) || is_stealth || IS_AFFECTED( victim, AFF_SNEAK )
+    ||   is_invis )
     {
         *hidden_reveal = IS_AFFECTED( victim, AFF_HIDE ) != 0;
         *stealth_reveal = is_stealth;
         *sneak_reveal = IS_AFFECTED( victim, AFF_SNEAK ) != 0;
+        *invis_reveal = is_invis;
         return true;
     }
 
@@ -560,7 +563,9 @@ static const char *marauder_kind_colour( CHAR_DATA *ch, MARAUDER_KIND kind )
     case MKIND_HEALER:       return "{11"; /* bright green */
     case MKIND_TRAINER:      return "{05"; /* cyan */
     case MKIND_SHOP:         return "{0D"; /* yellow */
-    case MKIND_HOSTILE:      return "{0A"; /* red */
+    /* A creature that will attack: yellow, under a mini boss's orange and a
+       boss's red (owner, Dec 11, 2026). */
+    case MKIND_HOSTILE:      return "{0D"; /* yellow */
     default:                 return "{0B"; /* muted grey */
     }
 }
@@ -748,11 +753,12 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
             bool hid = false;
             bool stl = false;
             bool snk = false;
+            bool inv = false;
             char tag[32];
             MARAUDER_KIND kind;
             MARAUDER_SIGHTING s;
 
-            if ( !marauder_can_spot( ch, rch, awake, &hid, &stl, &snk ) )
+            if ( !marauder_can_spot( ch, rch, &hid, &stl, &snk, &inv ) )
                 continue;
             kind = marauder_classify( ch, rch, tag, sizeof(tag) );
             if ( kind == MKIND_NONE )
@@ -770,6 +776,7 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
             s.hidden_reveal = hid;
             s.stealth_reveal = stl;
             s.sneak_reveal = snk;
+            s.invis_reveal = inv;
             marauder_clean_name(
                 IS_NPC( rch ) ? rch->short_descr : rch->name,
                 s.who, sizeof(s.who) );
@@ -812,7 +819,7 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
     {
         dstring_printf( out,
             "The Marauder's Map (%dx%d%s) -- %s (%s).\n\r",
-            side, side, awake ? ", awakened: revealing hidden footsteps" : "",
+            side, side, awake ? ", awakened" : "",
             room_clean, area_clean );
     }
     else
@@ -915,7 +922,7 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
         for ( i = 0; i < sighting_count; i++ )
         {
             char offset[24];
-            char stealth[40];
+            char stealth[64];
 
             marauder_offset_label( sightings[i].dx, sightings[i].dy, offset, sizeof(offset) );
             stealth[0] = '\0';
@@ -925,6 +932,8 @@ static void marauder_render( CHAR_DATA *ch, bool awake, DString *out )
                 toc_strlcat( stealth, ", hidden", sizeof(stealth) );
             if ( sightings[i].sneak_reveal )
                 toc_strlcat( stealth, ", sneaking", sizeof(stealth) );
+            if ( sightings[i].invis_reveal )
+                toc_strlcat( stealth, ", invisible", sizeof(stealth) );
 
             if ( screenreader )
             {

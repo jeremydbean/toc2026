@@ -70,6 +70,18 @@
 # chance) -- a few points of its ceiling, the band being narrow by design;
 # and a guardian, vault or boss gives a second piece 30% of the time, +5 a
 # tier. Normal draws no new numbers and is unchanged.
+# Dec 11, 2026, later (still version 17; owner: "start less with normal
+# dungeons and make the quest points the same as questing in hard and more
+# than questing in nightmare"): at 50+, quest points come from each
+# guardian as it falls -- not from three in four of a floor's creatures --
+# and the boss as the last floor's. Floor n pays quest x unit x (n + 2):
+# 30 x 0.3 = 9 a step, 27 for the first floor's guardian, 9 more each floor
+# down. Hard x1 (hard qp 1.15 -> 1): 27+36+45+54+63 = 225 for five floors,
+# about an hour, level with AQUEST at 50+ (some 30-38 quest points a quest
+# every 10-15 minutes, cooldown included: 200-230 an hour). Normal x0.6:
+# about 97 for four floors, under questing. A Nightmare tier x(1.25 +
+# 0.05 a tier): 293 at tier 1, 394 at tier 10. qp.hero floor 50 boss 80
+# are gone; the daily cap is unchanged.
 version 17
 floors            normal 4 hard 5
 rooms             20 30
@@ -78,7 +90,7 @@ trash             per_room 0.7  levels -4 0
 role.hp           trash 0.55 mini 2.0 boss 6
 role.dmg          trash 0.85 mini 1.3 boss 1.5
 party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
-hard              levels 3 hp 1.4 qp 1.15
+hard              levels 3 hp 1.4 qp 1
 rescale           per_floor 1
 xp.weight         trash 1 mini 3 boss 8
 xp.run.levels     normal 4.6 hard 5.75
@@ -104,7 +116,7 @@ salvage           junk 0 1 common 0 1 magic 0 2 rare 1 3 epic 2 5 legendary 3 8 
 gem.shop          chipped 5 flawed 3
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 105 remort 0.71
-qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
+qp.hero           quest 30 unit 0.3 normal 0.6 nightmare 1.25 tier 0.05 daily_full 1000 daily_half 600
 timers            start_cooldown 20 limit_normal 120 limit_hard 140 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
 gearscale         hp 0.15 dmg 0.10 floor 0 cap 1

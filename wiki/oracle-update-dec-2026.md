@@ -449,14 +449,19 @@ before then from the guardians and the boss).
 ## Dungeons: how many quest points do dungeons pay, below 50 and at 50 and above
 
 A floor is cleared when its guardian is dead and three in four of its
-creatures are. Clearing pays quest points to each member:
+creatures are. When you earn quest points depends on your level:
 
 - Below level 50: 105 quest points for each level of dungeon experience you
   gained on that floor (rested experience not counted); remorted characters
   get 0.71 of that (about 75 a level). A whole run comes to about 480 (about
   340 remorted). No daily limit below 50, and no experience means no points.
-- At level 50 and above: 50 for each floor cleared that you set foot on, and
-  80 for the boss, so 280 for a full run. Daily limit: the first 1,000 a day
+- At level 50 and above: each guardian pays as it falls, to everyone who
+  set foot on its floor, and the boss as the last floor's guardian. Floor 1
+  pays 27, and each floor down 9 more, in Hard: 27, 36, 45, 54 and 63, about
+  225 for a five-floor Hard run, level with questing. Normal pays 0.6 of
+  that (about 97 for four floors, under questing). A Nightmare tier pays
+  1.25 times Hard, and 0.05 more a tier (about 293 at tier 1, 394 at tier
+  10). Daily limit: the first 1,000 a day
   at full rate, the next 600 at half (300 more), then nothing until the next
   day (midnight UTC). At most 1,300 a day.
 - DUNGEON STATUS shows, from level 40 to 50, your progress toward buying hero
@@ -670,7 +675,7 @@ of party and gear scaling, with high-level creature hit points tapered from
 level 30); the floor's level, and so your loot, gems and level band, stay your
 party's. It pays more experience than Normal (about 5.75 levels below 50 with a
 6.25-level cap; about 13,300 experience a full run for heroes, and up to 1.3x
-more across Nightmare tiers), 1.15 times the hero quest points, and its boss's
+more across Nightmare tiers), 225 quest points at 50+ before daily caps, and its boss's
 roll is 7% epic and 6% legendary (Normal 5% and 4%). Your best Normal clear
 time shows in DUNGEON STATUS; Hard clears do not change it. DUNGEON ENTER is a
 synonym for DUNGEON START.
@@ -683,8 +688,7 @@ beating a tier before its timer runs out opens the next, down to tier 10.
 Start one with DUNGEON START NIGHTMARE <tier>; DUNGEON STATUS shows your best
 tier and how deep you may go, and your best tier is kept with your character.
 
-A Nightmare run is a Hard run (five floors, Hard's experience and quest
-points) with more on top, each tier: its creatures have 15% more hit points
+A Nightmare run builds on Hard's five floors. Each tier adds 15% more hit points
 (at most 150% more), deal 8% more damage (at most 100% more) and stand one
 level higher (at most six), beside the party and gear scaling every run has.
 It also pays 3% more experience than Hard each tier (30% more at tier 10),
@@ -702,7 +706,8 @@ finds 15% more likely, from every drop (creatures, guardians, vaults and the
 boss), at most twice as likely. Only the odds change: a piece found at tier
 10 is no stronger than the same quality found anywhere else, held under the
 same ceiling. Each tier also pays 25% more Dungeon Marks (MARKS) and 3% more
-experience; quest points are Hard mode's at every tier.
+experience. At level 50 and above, guardians and the boss pay a total of
+293 quest points at tier 1 and 394 at tier 10 before the daily limit.
 
 ## Dungeon leaderboards: DUNGEON TOP
 

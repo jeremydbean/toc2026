@@ -384,13 +384,13 @@ Why, from the gear guide: casters' damage is set by level and skill, so their ge
 - A member who earns no XP on a floor gets no points for it.
 - About 480 a run while levelling, which cannot be farmed because you level out of it.
 
-**At 50 and above**, 50 a floor and 80 for the boss (Hard ×1.15): a Normal run is 280, **about 302 an hour (+30% on AQUEST)**. The daily cap applies only here: the first 1,000 at full rate, the next 600 at half, then nothing.
+**At 50 and above** (Dec 11, 2026), each guardian pays as it falls, the boss as the last floor's: floor *n* pays quest 30 × unit 0.3 × (*n* + 2), ×1 in Hard (27, 36, 45, 54, 63: **225 for a five-floor Hard run of about an hour, level with AQUEST**), ×0.6 in Normal (about 97 for four floors, under questing), and ×(1.25 + 0.05 a tier) in a Nightmare tier (293 at tier 1, 394 at tier 10). The daily cap applies only here: the first 1,000 at full rate, the next 600 at half, then nothing.
 
-| Path | Quest points at 50 | Still needed | Then, at 302/h |
+| Path | Quest points at 50 | Still needed | Hard at 225/h before daily caps |
 |---|---|---|---|
-| First life, levels 10→50 in dungeons (~7.3 h) | ≈ **4,200 (60% of 7000)** | 2,800 | ~9.3 h |
-| Remorted, levels 5→50 in dungeons | ≈ **3,350 (67% of 5000)** | 1,650 | ~5.5 h |
-| Levelled elsewhere | 0 | 7,000 | 23 h of dungeons, or 30 h of AQUEST |
+| First life, levels 10→50 in dungeons (~7.3 h) | ≈ **4,200 (60% of 7000)** | 2,800 | ~12.4 h |
+| Remorted, levels 5→50 in dungeons | ≈ **3,350 (67% of 5000)** | 1,650 | ~7.3 h |
+| Levelled elsewhere | 0 | 7,000 | 31 h of dungeons, or 30 h of AQUEST |
 
 - **Streaks, gamble and achievements are untouched.** Points go through `add_quest_points` (quest.c:205), `diary_quest_points` (diary.c:948) and `watch_log`. Never the streak, the gamble or `achievement_record_quest` (quest.c:869-874), so the quest-count and streak achievements (achievements.c:199-207, 347-349) stay honest.
 - **Quest shop inflation.** Practices at 500, potions at 450, Farslay at 600, sanctuary at 150, the heroes' boon/trophy/cache at 750/600/500 (quest.c:47-49, 1516-1646).
@@ -490,7 +490,7 @@ trash             per_room 0.7  levels -4 0
 role.hp           trash 0.55 mini 2.0 boss 6
 role.dmg          trash 0.85 mini 1.3 boss 1.5
 party             trash_hp 0.4 boss_hp 0.6 extra_mobs 0.5
-hard              levels 3 hp 1.4 qp 1.15
+hard              levels 3 hp 1.4 qp 1
 rescale           per_floor 1
 xp.weight         trash 1 mini 3 boss 8
 xp.run.levels     normal 4.6 hard 5.75
@@ -516,7 +516,7 @@ salvage           junk 0 1 common 0 1 magic 0 2 rare 1 3 epic 2 5 legendary 3 8 
 gem.shop          chipped 5 flawed 3
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 105 remort 0.71
-qp.hero           floor 50 boss 80 daily_full 1000 daily_half 600
+qp.hero           quest 30 unit 0.3 normal 0.6 nightmare 1.25 tier 0.05 daily_full 1000 daily_half 600
 timers            start_cooldown 20 limit_normal 120 limit_hard 140 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
 gearscale         hp 0.15 dmg 0.10 floor 0 cap 1
@@ -648,7 +648,7 @@ event.shrine      bless 2 speed 1 protection 1 power 1 fortune 1 fortune_kills 1
 3. Levels 5-59, a 5-level entry band, re-checked per floor as a warning. Rewards are own-level fractions, so carrying gains nothing.
 4. Normal 4×20-30 rooms, Hard 5 floors, limits 120 and 140 minutes (90 and 110 until Dec 5, 2026), floors generated on arrival, one-way stairs. Large, keeps pace with the party, and keeps memory flat.
 5. XP weights 1 / 3 / 8 (0.2 / 6 / 10 until Dec 3, 2026, when ordinary kills paid ~30 XP), 4.6 levels a run below 50 with a smooth taper to the 5-level cap; heroes 9,500 a run (7,250 until Dec 3, about 75% of the best spots then, about the best spots' rate now). Every kill feels worth it, no overshoot.
-6. Below 50, 105 quest points per level gained; at 50+, 280 a run. Players arrive at 50 with 60-67% of their hero price, and level 50+ is 30% faster than AQUEST.
+6. Below 50, 105 quest points per level gained; at 50+, guardian and boss payments total 97 in Normal, 225 in Hard and 293–394 in Nightmare before daily caps.
 7. Six qualities with epic at 90-96% and per-run rates of about 1.4 rare, 0.28 epic and 0.07 legendary. Excitement without flooding the top.
 8. **[RISK, hard to undo]** Epics and legendaries bind on pickup. Binding can't be added later to items already handed around.
 9. **[RISK]** Ceilings include gems; a fully gemmed legendary is at most 104%, below Hyrule.

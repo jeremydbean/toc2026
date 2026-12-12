@@ -881,6 +881,24 @@ int dqp_below50( double floor_levels, int per_level, double remort_mult, bool re
     return (int) floor( pay + 0.5 );
 }
 
+int dqp_hero_step( const DUNGEON_TUNING *tu, int floor1, bool hard, int tier )
+{
+    double mult, pay;
+
+    if ( tu == NULL || floor1 < 1 )
+        return 0;
+    if ( tier > 0 )
+        mult = tu->qp_nm + tu->qp_nm_tier * tier;
+    else
+        mult = hard ? tu->hard_qp : tu->qp_normal;
+    pay = tu->qp_quest * tu->qp_unit * ( floor1 + 2 ) * mult;
+    if ( pay <= 0.0 )
+        return 0;
+    if ( pay > 100000.0 )
+        pay = 100000.0;
+    return (int) floor( pay + 0.5 );
+}
+
 int dqp_hero_capped( int amount, int *today, int full, int half )
 {
     int t = *today, paid = 0, rem = amount;
@@ -1202,7 +1220,7 @@ static const DTUNE_FIELD dtune_fields[] =
     TD( "party", "extra_mobs", 0, 0, 2, 0.5, party_extra_mobs ),
     TI( "hard", "levels", 0, 0, 10, 3, hard_levels ),
     TD( "hard", "hp", 0, 1, 5, 1.4, hard_hp ),
-    TD( "hard", "qp", 0, 1, 3, 1.15, hard_qp ),
+    TD( "hard", "qp", 0, 0, 3, 1.0, hard_qp ),
     TI( "rescale", "per_floor", 0, 0, 1, 1, rescale_per_floor ),
     TD( "xp.weight", "trash", 0, 0, 100, 1, w_trash ),
     TD( "xp.weight", "mini", 0, 0, 100, 3, w_mini ),
@@ -1221,8 +1239,11 @@ static const DTUNE_FIELD dtune_fields[] =
     TD( "xp.nightmare", "cap", 0, 1, 3, 1.3, nm_xp_cap ),
     TI( "qp.below50", "per_level", 0, 0, 1000, 105, qp_per_level ),
     TD( "qp.below50", "remort", 0, 0, 2, 0.71, qp_remort ),
-    TI( "qp.hero", "floor", 0, 0, 1000, 50, qp_floor ),
-    TI( "qp.hero", "boss", 0, 0, 2000, 80, qp_boss ),
+    TI( "qp.hero", "quest", 0, 0, 1000, 30, qp_quest ),
+    TD( "qp.hero", "unit", 0, 0, 5, 0.3, qp_unit ),
+    TD( "qp.hero", "normal", 0, 0, 3, 0.6, qp_normal ),
+    TD( "qp.hero", "nightmare", 0, 0, 5, 1.25, qp_nm ),
+    TD( "qp.hero", "tier", 0, 0, 1, 0.05, qp_nm_tier ),
     TI( "qp.hero", "daily_full", 0, 0, 100000, 1000, qp_daily_full ),
     TI( "qp.hero", "daily_half", 0, 0, 100000, 600, qp_daily_half ),
     TI( "timers", "start_cooldown", 0, 0, 1440, 20, start_cooldown ),

@@ -2436,11 +2436,11 @@ static void dungeon_pay_qp( CHAR_DATA *ch, DUNGEON_MEMBER *m, int amount, const 
     send_to_char( buf, ch );
 }
 
-/* The hero track's pay for a floor or the boss: Hard mode's x hard_qp
-   (section 7; phase 2a). */
-static int dungeon_hero_amount( const DUNGEON_RUN *run, int amount )
+/* The hero track's pay for floor f's guardian (0 = the first; the boss
+   is the last floor's), by mode and Nightmare tier (dqp_hero_step). */
+static int dungeon_hero_amount( const DUNGEON_RUN *run, int f )
 {
-    return run->hard ? (int) lround( amount * run->tune.hard_qp ) : amount;
+    return dqp_hero_step( &run->tune, f + 1, run->hard, dungeon_run_tier( run->id ) );
 }
 
 /* The hero track's pay, through the daily cap. */
@@ -2481,11 +2481,10 @@ static void dungeon_floor_clear( DUNGEON_RUN *run, int f )
             achievement_count( ch, ACH_CTR_DUNGEON_FLOORS, 1 );
         if ( run->test )
             continue;
+        /* At 50 and above the guardian pays instead (dungeon_pay_guardian). */
         if ( ch->level < 50 )
             pay = dqp_below50( m->floor_levels[f], run->tune.qp_per_level,
                                run->tune.qp_remort, ch->pcdata->num_remorts > 0 );
-        else if ( m->on_floor[f] )
-            pay = dungeon_hero_pay( ch, &run->tune, dungeon_hero_amount( run, run->tune.qp_floor ) );
         if ( pay > 0 )
         {
             char why[64];
@@ -2502,6 +2501,36 @@ static void dungeon_floor_clear( DUNGEON_RUN *run, int f )
     snprintf( fields, sizeof(fields), "floor=%d kills=%d/%d secs=%ld", f + 1, fl->trash_dead,
               fl->trash_total, (long) ( current_time - fl->entered ) );
     dungeon_log_event( run->id, "floor", fields );
+}
+
+/* At 50 and above, a floor's guardian pays each member who set foot on
+   the floor, when it falls (owner, Dec 11, 2026: paid for the guardian,
+   not for three in four of the floor's creatures as well). The boss is
+   the last floor's (dungeon_complete). */
+static void dungeon_pay_guardian( DUNGEON_RUN *run, int f )
+{
+    int i;
+
+    if ( run->test )
+        return;
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        DUNGEON_MEMBER *m = &run->member[i];
+        CHAR_DATA *ch;
+        int pay;
+
+        if ( !m->active || !m->on_floor[f] || ( ch = dungeon_member_char( m ) ) == NULL
+        ||   ch->pcdata == NULL || ch->level < 50 )
+            continue;
+        pay = dungeon_hero_pay( ch, &run->tune, dungeon_hero_amount( run, f ) );
+        if ( pay > 0 )
+        {
+            char why[64];
+
+            snprintf( why, sizeof(why), "floor %d's guardian slain", f + 1 );
+            dungeon_pay_qp( ch, m, pay, why );
+        }
+    }
 }
 
 static bool dungeon_vaults_open( DUNGEON_RUN *run )
@@ -2640,7 +2669,7 @@ static void dungeon_complete( DUNGEON_RUN *run )
                                   run->id );
         if ( !run->test && ch->level >= 50 && m->on_floor[f] )
             dungeon_pay_qp( ch, m, dungeon_hero_pay( ch, &run->tune,
-                                                     dungeon_hero_amount( run, run->tune.qp_boss ) ),
+                                                     dungeon_hero_amount( run, run->floors - 1 ) ),
                             "the boss slain" );
         if ( !run->test )   /* renown: Marks, the day's first, bounties (dungeon_renown.c) */
             dungeon_renown_run_complete( ch, run->id, run->hard, present,
@@ -2924,6 +2953,8 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
     case DROLE_MINI:
         if ( dungeon_unique_mob( victim ) )
             break;          /* five more themes: a unique holds nothing shut */
+        if ( !fl->mini_dead && f < run->floors - 1 )
+            dungeon_pay_guardian( run, f );
         fl->mini_dead = true;
         if ( f < run->floors - 1 && !fl->stairs_open && fl->made && !fl->freed )
         {

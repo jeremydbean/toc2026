@@ -9808,3 +9808,9 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 - The nightly auto-balancer already counts Normal runs only; `tools/dungeon_report.py`'s trash-quality flag now does too.
 - Staff `DUNGEON LOOT ODDS <normal|hard|nightmare <tier>> [n]` rolls n kills' drops and a rare piece's power as that mode (loot.hard only). Test: `tests/test_dungeon_hard_loot.py`.
 - **Dungeon chest coin** (`dungeon.c` `dungeon_coin_object`): vault, cache, hoard and `dungeon_events.c` `dev_coin` coin is made in the largest coin that keeps it within 1% (platinum, gold, silver). It was silver capped at 100000 (10M copper); a level 50+ kill alone is worth more (`bm_kill_value` 270402 x level), so every level 50+ chest paid the same capped pile.
+
+## Dungeon quest points by guardian; Marauder's Map danger colours (Dec 11, 2026, later)
+
+- **Hero QP (50+)** is paid as each floor guardian dies (`dungeon_pay_guardian`, dungeon.c), to members who set foot on that floor, and the boss pays as the last floor's guardian. Floor clears (3/4 of creatures) still pay below 50 only. `dqp_hero_step` (dungeon_rules.c) = `qp.hero quest × unit × (floor+2)` × mode: `normal` 0.6, `hard qp` 1, a Nightmare tier `nightmare + tier×n`. Defaults give Hard 27/36/45/54/63 = 225 (an hour's run, level with AQUEST's ~200–230/h), Normal ~97 for four floors, Nightmare 293 at tier 1 and 394 at tier 10. The daily cap is unchanged. `qp.hero floor/boss` no longer exist.
+- **Marauder's Map:** a hostile ! is yellow (`{0D`), a mini boss orange, a boss red. It always shows the invisible, hidden, stealthed and sneaking (tags in Footsteps & Sightings), awake or not, but never wizinvis staff, unseen immortals, or ghosts to those who can't see them. The vow now only widens it to 11x11.
+- **Autopilot:** a "You raise a level!" re-reads SPELLS only while AP is running and no read is under way. A staff ADVANCE watched under SNOOP had sent SPELLS once a level.

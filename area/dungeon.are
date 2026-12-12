@@ -39,8 +39,10 @@ The dungeon herald walks Dresden telling of them (HELP DUNGEON HERALD).
     kill, and a run gives at most five levels (six and a quarter in
     Hard, more in a Nightmare tier).  Below
     level 50, clearing a floor (its guardian and three in four of its
-    creatures) pays quest points for the levels you gained there; at 50
-    and above it pays 50, and the boss 80, up to a daily limit.
+    creatures) pays quest points for the levels you gained there.  At 50
+    and above each guardian pays as it falls, more each floor down, and
+    the boss most: a Hard run pays about what questing does for the time,
+    Normal less and a Nightmare tier more, up to a daily limit.
   - Walking into a room, you have a few seconds before its creatures
     strike: time to look, or to backstab.  Try to walk out past them,
     though, and one may lunge into your way and start the fight; luck
@@ -173,8 +175,7 @@ first Hard clear, and beating a tier before its timer runs out opens the
 next, down to tier 10.  DUNGEON STATUS shows your best tier and how deep
 you may go.
 
-  - A Nightmare run is a Hard run (five floors, Hard's experience and
-    quest points) with more on top, each tier: its creatures have 15%
+  - A Nightmare run builds on Hard's five floors.  Each tier adds 15%
     more hit points (up to 150% more), deal 8% more damage (up to 100%
     more) and stand a level higher (up to six), beside the party and
     gear scaling every run has.
@@ -182,9 +183,9 @@ you may go.
     legendary 15% more, at most twice as often.  Only the odds change:
     a piece is no stronger for its tier.
   - More experience: 3% more a tier than Hard (30% more at tier 10),
-    and the run's level cap rises with it.  Quest points are Hard
-    mode's at every tier; Dungeon Marks are 25% more a tier (HELP
-    MARKS).
+    and the run's level cap rises with it.  At level 50 and above an entire
+    run pays 293 quest points at tier 1 and 394 at tier 10 before the
+    daily limit.  Dungeon Marks are 25% more a tier (HELP MARKS).
   - A timer: 130 minutes at tier 1, three fewer each tier after, never
     under 90.  If time runs out, or everyone dies or leaves, the run ends
     and the tier opens nothing.

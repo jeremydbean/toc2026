@@ -553,9 +553,41 @@ class RunTests(unittest.TestCase):
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
 class HeroAndTuningTests(unittest.TestCase):
-    """At 50 and above a cleared floor pays 50 through the daily cap; live
+    """At 50 and above each guardian pays through the daily cap; live
     tuning: an experiment, saved to the overrides file, kept across a
     reboot, a bad file refused with the old table kept, and reset."""
+
+    def test_hero_guardian_before_floor_clear(self) -> None:
+        for mode, points in (("normal", 16), ("hard", 27)):
+            with self.subTest(mode=mode), LiveMud(clock="freeze", extra_env=ENV) as mud:
+                make(mud, "Zqpstaff", Levl=70, Room=HALL)
+                make(mud, "Zqphero", Levl=55, Room=HALL, Dungeon="0 0 0 0 1500",
+                     DRenown=dungeon_bounties_paid(), Wimpy=0)
+                with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as hero:
+                    login(staff, "Zqpstaff", PW)
+                    login(hero, "Zqphero", PW)
+                    staff.must("dungeon on", "OPEN")
+                    hero.must("dungeon start hard" if mode == "hard" else "dungeon start", "Mind the stairs")
+                    run = run_of(staff)
+                    floor = floor_of(stat(staff, run), 1)
+                    staff.sync(f"goto {floor['stairs']}")
+                    weaken_guardian(self, staff)
+                    staff.must("set char zqphero hp 30000", "Hit Points on")
+                    staff.must("restore zqphero", "restored.")
+                    staff.must("set char zqphero hitroll 100", "hitroll set to 100")
+                    staff.must("set char zqphero damroll 50", "damroll set to 50")
+                    staff.must("set skill zqphero 'hand to hand' 100", "100")
+                    staff.sync(f"transfer zqphero {floor['stairs']}")
+                    mark = len(hero.transcript)
+                    hero.sync("kill guardian")
+                    said = advance_until_said(staff, hero, "the stair down lies open", mark,
+                                              fail_on=DEATH)
+                    self.assertIn(f"You earn {points} quest points (floor 1's guardian slain)", said)
+                    self.assertNotIn("The floor is cleared.", said)
+                    staff.must("dungeon clear", "slain")
+                    said = hero.heard(mark)
+                    self.assertIn("The floor is cleared.", said)
+                    self.assertEqual(len(re.findall(r"You earn \d+ quest points?", said)), 1, said[-1200:])
 
     def test_hero_pay_and_tuning(self) -> None:
         import time
@@ -563,8 +595,8 @@ class HeroAndTuningTests(unittest.TestCase):
         with LiveMud(clock="freeze", extra_env=ENV) as mud:
             make(mud, "Zdghstaff", Levl=70, Room=HALL)
             # Bounties paid: a "slay 30" draw completed by CLEAR ALL paid
-            # its 10 quest points first, and the floor's pay crossed the
-            # 1000 threshold at half rate (25, not 30).
+            # its 10 quest points first, and the guardian would then pay
+            # entirely at half rate.
             make(mud, "Zdghero", Levl=55, Room=HALL, Dungeon="0 0 %d 990 0" % today,
                  DRenown=dungeon_bounties_paid())
             overrides = mud.root / "area" / "dungeon" / "tuning.live.dat"
@@ -580,8 +612,8 @@ class HeroAndTuningTests(unittest.TestCase):
                 mark = len(hero.transcript)
                 staff.must("dungeon clear all", "slain")
                 said = hero.heard(mark)
-                # 990 counted today: 10 at full rate and 40 at half.
-                self.assertIn("You earn 30 quest points (floor 1 cleared)", said)
+                # 990 counted today: 10 at full rate and 6 at half.
+                self.assertIn("You earn 13 quest points (floor 1's guardian slain)", said)
 
                 # Tuning: an experiment first.
                 staff.must("dungeon tune set timers collapse_empty 0", "Tuning now 17+t1")

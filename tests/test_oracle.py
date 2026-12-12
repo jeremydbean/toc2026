@@ -967,9 +967,12 @@ class OracleUpdateGuideTests(unittest.TestCase):
         self.assertEqual(field("qp.below50", "per_level"), "105")
         self.assertEqual(field("qp.below50", "remort"), "0.71")
         self.assertIn("105 quest points for each level", guide)
-        self.assertEqual((field("qp.hero", "floor"), field("qp.hero", "boss"),
+        self.assertEqual((field("qp.hero", "quest"), field("qp.hero", "unit"),
+                          field("qp.hero", "normal"), field("hard", "qp"),
+                          field("qp.hero", "nightmare"), field("qp.hero", "tier"),
                           field("qp.hero", "daily_full"), field("qp.hero", "daily_half")),
-                         ("50", "80", "1000", "600"))
+                         ("30", "0.3", "0.6", "1", "1.25", "0.05", "1000", "600"))
+        self.assertIn("27, 36, 45, 54 and 63", guide)
         self.assertIn("the first 1,000 a day", guide)
         self.assertEqual((field("xp.run.levels", "normal"), field("xp.run.hero", "normal"),
                           tuning["xp.cap.levels"][0]),

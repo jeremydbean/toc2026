@@ -244,6 +244,26 @@ static void test_tuning( const char *path )
     dtune_builtin( &built );
     check( !memcmp( &tu, &built, sizeof(tu) ), "the built-in fallback is the shipped file",
            "they differ" );
+    /* At 50+ a guardian pays a quest x 0.3 x (floor + 2), by mode (owner,
+       Dec 11, 2026): Hard level with questing, Normal under, Nightmare over. */
+    check( dqp_hero_step( &tu, 1, true, 0 ) == 27 && dqp_hero_step( &tu, 5, true, 0 ) == 63,
+           "Hard: 27 for floor 1, 63 for the boss of five", "Hard steps wrong" );
+    {
+        int f, hard = 0, normal = 0, nm1 = 0, nm10 = 0;
+
+        for ( f = 1; f <= 5; f++ )
+        {
+            hard += dqp_hero_step( &tu, f, true, 0 );
+            nm1 += dqp_hero_step( &tu, f, true, 1 );
+            nm10 += dqp_hero_step( &tu, f, true, 10 );
+        }
+        for ( f = 1; f <= 4; f++ )
+            normal += dqp_hero_step( &tu, f, false, 0 );
+        check( hard == 225 && normal == 97 && nm1 == 293 && nm10 == 394,
+               "a run: Hard 225, Normal 97, Nightmare 293 at tier 1 and 394 at 10",
+               "run totals wrong" );
+    }
+    check( dqp_hero_step( &tu, 0, true, 0 ) == 0, "no floor 0", "paid floor 0" );
     check( tu.level_offset[0] == 0 && tu.level_offset[1] == 0 && tu.level_offset[2] == 0
            && tu.level_offset[3] == 0, "loot.level_offset ships at zero", "not zero" );
     check( tu.floors_normal == 4 && tu.rooms_min == 20 && tu.rooms_max == 30
@@ -298,7 +318,7 @@ static void test_tuning( const char *path )
         check( !dtune_validate( cut, &tu, err, sizeof(err) ) && strstr( err, "xp.cap.levels" ),
                "a missing row is refused", err );
         memcpy( cut, defaults, sizeof(*cut) );
-        dtune_set( cut, "qp.hero", "floor abc", err, sizeof(err) );
+        dtune_set( cut, "qp.hero", "quest abc", err, sizeof(err) );
         check( !dtune_validate( cut, &tu, err, sizeof(err) ), "a word for a number is refused",
                err );
         free( cut );

@@ -230,7 +230,8 @@ typedef struct dungeon_tuning
     double nm_xp_per, nm_xp_cap;        /* xp.nightmare: + a tier, the most */
     int    qp_per_level;
     double qp_remort;
-    int    qp_floor, qp_boss, qp_daily_full, qp_daily_half;
+    int    qp_quest, qp_daily_full, qp_daily_half;
+    double qp_unit, qp_normal, qp_nm, qp_nm_tier;  /* qp.hero: a guardian's pay */
     int    start_cooldown, limit_normal, limit_hard, collapse_boss, collapse_empty;
     int    band_width, band_width_low, band_min_level;
     double gs_hp, gs_dmg, gs_floor, gs_cap;
@@ -266,6 +267,14 @@ typedef struct dungeon_tuning
     int    treasure_min, treasure_max;
     int    echoing_draw;
 } DUNGEON_TUNING;
+
+/* At 50 and above: what the guardian of floor `floor1` (1 = the first;
+   the boss is the last floor's) pays before the daily cap (owner, Dec 11,
+   2026: Normal under questing, Hard level with it, Nightmare above). A
+   quest's points x unit x (floor1 + 2), so each floor down pays one step
+   more; x normal in Normal, x hard qp in Hard, and in a Nightmare tier x
+   (nightmare + tier x each tier). */
+int    dqp_hero_step ( const DUNGEON_TUNING *tu, int floor1, bool hard, int tier );
 
 /* Reads tuning text (a whole file) into a table. False, with why in err,
    for a line it cannot read: too many words, a word too long, a repeated

@@ -66,7 +66,9 @@ class MarauderLiveTests(unittest.TestCase):
             patch_player_file(mud, "Zscout", Levl=20, Room=OAK_SQUARE)
             # AFF2_STEALTH = (G) = 64; Zhider hides via real `hide` command below.
             patch_player_file(mud, "Zhider", Levl=20, Room=OAK_EAST)
-            patch_player_file(mud, "Zstealth", Levl=20, Room=OAK_WEST, AfBy2=64)
+            # Stack all four tags to catch a truncated final label.
+            patch_player_file(mud, "Zstealth", Levl=20, Room=OAK_WEST,
+                              AfBy=2 | (1 << 15), AfBy2=64)
 
             with (
                 mud.connect(timeout=120) as imm,
@@ -82,20 +84,33 @@ class MarauderLiveTests(unittest.TestCase):
                 imm.command("wizinvis 70", settle=1.0)
                 imm.command("load obj %d" % MARAUDER_VNUM, settle=1.0)
                 imm.command("give marauder Zscout", settle=1.0)
-                imm.command("set skill Zhider hide 100", settle=1.0)
-                hider.command("hide", settle=1.0)
+                # Login commands break hiding. HIDE must be the last command
+                # (even a TIME barrier breaks it), and a natural miss can occur.
+                imm.must("holylight", "Holy light mode on")  # target the invisible fixture
+                for client, name in ((hider, "Zhider"), (stealther, "Zstealth")):
+                    imm.must(f"set skill {name} hide 100", "100")
+                    for _ in range(5):
+                        if "slip into the shadows" in client.command("hide", settle=1.0):
+                            break
+                    else:
+                        self.fail(f"{name} could not hide")
 
                 # 1) Default 9x9 look works immediately from inventory, flags nearby
-                # Dresden trainer (Rakar at 2405), does NOT reveal hidden Zhider,
-                # stealthed Zstealth, or wizinvis Zimm.
+                # Dresden trainer (Rakar at 2405), and shows hidden Zhider and
+                # stealthed, invisible Zstealth unawakened (owner, Dec 11, 2026:
+                # "you should see invisible and hidden either way on the map,
+                # stealth as well") -- never wizinvis Zimm.
                 out = scout.command("look marauder", settle=1.0)
                 self.assertIn("The Marauder's Map", out)
                 self.assertIn("9x9", out)
                 self.assertIn("[@]", out)
                 self.assertIn("Rakar", out)
                 self.assertNotIn("@}", out, "no stray braces in color legend")
-                self.assertNotIn("Zhider", out, "hidden mortal must stay hidden at 9x9")
-                self.assertNotIn("Zstealth", out, "stealthed mortal must stay hidden at 9x9")
+                self.assertIn("Zhider", out, "a hidden mortal shows unawakened")
+                self.assertIn("hidden", out)
+                self.assertIn("Zstealth", out, "a stealthed, invisible mortal shows unawakened")
+                self.assertIn("stealthed", out)
+                self.assertIn(", stealthed, hidden, sneaking, invisible", out)
                 self.assertNotIn("Zimm", out, "wizinvis immortal must never appear")
 
                 # 2) Carried, not held, the vow still awakens it (owner,
@@ -113,8 +128,8 @@ class MarauderLiveTests(unittest.TestCase):
                               scout.command("say Mischief managed", settle=1.0))
                 still_small = scout.command("read marauder", settle=1.0)
                 self.assertIn("9x9", still_small)
-                self.assertNotIn("Zhider", still_small)
-                self.assertNotIn("Zstealth", still_small)
+                self.assertIn("Zhider", still_small)
+                self.assertIn("Zstealth", still_small)
 
                 # 3) Holding the map and saying the exact HP phrase awakens it to 11x11
                 # and reveals hidden Zhider & stealthed Zstealth (still hiding wizinvis Zimm!).
@@ -153,15 +168,16 @@ class MarauderLiveTests(unittest.TestCase):
                 self.assertNotIn("[@]", sr_map)
                 scout.command("screenreader off", settle=1.0)
 
-                # 5) "Mischief managed" while holding folds it back to 9x9 and hides stealth again.
+                # 5) "Mischief managed" while holding folds it back to 9x9; the
+                # hidden and stealthed still show.
                 fold_msg = scout.command("say Mischief managed", settle=1.0)
                 self.assertIn("9x9", fold_msg)
                 self.assertIn("no mischief to manage",
                               scout.command("say Mischief managed", settle=1.0))
                 folded_map = scout.command("look marauder", settle=1.0)
                 self.assertIn("9x9", folded_map)
-                self.assertNotIn("Zhider", folded_map)
-                self.assertNotIn("Zstealth", folded_map)
+                self.assertIn("Zhider", folded_map)
+                self.assertIn("Zstealth", folded_map)
 
                 # 6) Re-awaken, quit, and log back in: item persists, awakening resets to 9x9.
                 scout.command("say I solemnly swear that I am up to no good", settle=1.0)
@@ -174,8 +190,8 @@ class MarauderLiveTests(unittest.TestCase):
                     relog_map = scout2.command("look marauder", settle=1.0)
                     self.assertIn("The Marauder's Map", relog_map, "item must survive save/load")
                     self.assertIn("9x9", relog_map, "awakening must reset on new login session")
-                    self.assertNotIn("Zhider", relog_map)
-                    self.assertNotIn("Zstealth", relog_map)
+                    self.assertIn("Zhider", relog_map)
+                    self.assertIn("Zstealth", relog_map)
                     scout2.send("quit")
 
                 imm.send("quit")
@@ -206,6 +222,10 @@ class MarauderBossKindSourceTests(unittest.TestCase):
         self.assertNotIn("dungeon_room( room ) && rch->max_hit >= 1000", src)
         self.assertIn("dungeon_quality_colour( ch, DQUALITY_LEGENDARY )", src)
         self.assertIn("Mini Boss", src)
+        # Danger by colour (owner, Dec 11, 2026): hostile yellow, mini boss
+        # orange, boss red.
+        self.assertIn('case MKIND_HOSTILE:      return "{0D"; /* yellow */', src)
+        self.assertIn('case MKIND_BOSS:         return "{12"; /* bright red */', src)
 
 
 @unittest.skipIf(SKIP is not None, SKIP or "")
