@@ -45199,3 +45199,18 @@
 1797041837	cmd	Alaric	57	2506	dresden.are	standing	100	0	-	open	down	Ok.	-	-
 1797041838	area	Alaric	57	7030	sewer.are	dresden.are	sewer.are	3321	down
 1797041838	cmd	Alaric	57	7030	sewer.are	standing	100	0	-	down		The Quadruple Junction Under the Garbage //   You are standing in something that reminds you of an entry to an ant hive. // There are enormous concrete pipes leading north, south, east and west. 	-	+
+1797041840	cmd	Alaric	57	7022	sewer.are	standing	100	0	-	west		The odd room with smooth walls //   As you enter you hear a loud click from one of the walls ... and you fall // and fall and fall ...	-	+
+1797041841	cmd	Alaric	57	7112	sewer.are	standing	100	0	-	down		An odd intersection //   You stand in a rather odd intersection of pipes. The pipes actually don't // resemble pipes anymore. They look more like a real stone tunnel, or a	-	+
+1797041842	cmd	Alaric	57	7122	sewer.are	standing	100	0	-	east		Under the pit //   You stand in a completely dark cavern leading west. The wall looks weird here. // [Exits: west]	-	+
+1797041843	cmd	Alaric	57	7112	sewer.are	standing	100	0	-	west		An odd intersection //   You stand in a rather odd intersection of pipes. The pipes actually don't // resemble pipes anymore. They look more like a real stone tunnel, or a	-	+
+1797041844	cmd	Alaric	57	7104	sewer.are	standing	100	0	-	west		A junction in the sewer pipes //   You stand in the middle of what looks like a triple junction of pipes // going east, west and north.	-	+
+1797041845	cmd	Alaric	57	7102	sewer.are	standing	100	0	-	west		Under the Dark Pit //   Nice place you found yourself. You stand in the middle of a room with only // two exits, Up and East. A tall ladder is left here so that you can climb	-	+
+1797041847	got	Alaric	57	7102	sewer.are	25040	The Crown of Eclipse	trash	59	0	get	the floor
+1797041847	cmd	Alaric	57	7102	sewer.are	standing	100	0	-	get	all	You get The Crown of Eclipse. // (Tip: Running low on pack space? STASH stores extra gear safely between sessions (HELP STASH).  [HINTS OFF to silence tips])	-	-
+1797041847	area	Alaric	57	2497	dresden.are	sewer.are	dresden.are	9	recall
+1797041847	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797041849	coin	Alaric	57	2497	dresden.are	+46238742	quests	aquest	-	32385233322
+1797041849	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3343->3343 offered=18 daily=4->4 coin=+46238742 kill=15412914 streak=9 level=57 target=0
+1797041849	cmd	Alaric	57	2497	dresden.are	standing	100	27	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Crown of Eclipse to Questor Thews. // Questor Thews says 'Well done! I knew you were right for the job.'	success:-	+
+1797041852	cmd	Alaric	57	2497	dresden.are	standing	100	8	-	aquest	ga no	You safely collect 18 quest points.	-	-
+1797041853	laid	-	0	0	-	1123	component	60	a rakshasa's claw	4716	dresden.are	scatter
