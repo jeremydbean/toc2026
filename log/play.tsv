@@ -45353,3 +45353,10 @@
 1797043055	cmd	Killuminati	70	30400	hyrule.are	standing	100	2	-	vnum	map	No mobiles by that name. // [   96] a blank map // [  928] a secret map of Olympus	-	+
 1797043055	laid	-	0	0	-	1151	herb	42	a marjoram plant	4310	dresden.are	scatter
 1797043058	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	say	Making the dungeons their own area file was a huge plus.	You say 'Making the dungeons their own area file was a huge plus.'	-	-
+1797043062	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	consider	ke	A keese is far below your level. // A keese has a fraction of your hit points. // A keese could barely scratch you; you would need a single round to bring it down.	-	+
+1797043064	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	(social)		You nod.	-	-
+1797043072	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	look		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1797043074	coin	Alaric	57	30400	hyrule.are	+2	loot	autogold	corpse of a keese	32385203323
+1797043074	cmd	Alaric	57	30400	hyrule.are	standing	100	1	-	kill	ke	Your punch misses a keese. [-0] // Your punch === OBLITERATES === a keese! [-138] // A keese is DEAD!!	-	+
+1797043081	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	look	i cor	Corpse of a keese contains: //      Nothing.	-	-
+1797043084	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	look	i pack	Hermione's beaded handbag contains: //      Nothing.	-	-
