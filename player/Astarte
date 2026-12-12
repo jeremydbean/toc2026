@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048044
+LogO 1797048063
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -49,9 +49,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 4
+Levl 5
 Tru  69
-Plyd 705893
+Plyd 705912
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -87,14 +87,14 @@ Note 1790386686
 SkillDamage 34 263 53
 MeleeRatio 1333 263
 Scro 22
-Room 3744
+Room 3739
 Dungeon 29 1797047437 20799 67 6799
 DRenown 157 157 0 20799 6 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  200 214 200 237 194 207
+HMV  203 232 200 274 193 214
 NewGold 45
 NewPlat 1967
-NewCopp 166
+NewCopp 170
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 298
+AchKills 300
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -163,11 +163,11 @@ AchCount dungeon-floors 9
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 675805239 1103516333 1266480763 1674073230 ~
-AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3744 4015 4201-4203 4207 4649 ~
-AchSet bestiary-slain 3711 4458 4471 ~
-AchSet bestiary-seen 2434 3711-3712 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048044
-Rested 1830 0
+AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3739 3744 4015 4201-4203 4207 4649 ~
+AchSet bestiary-slain 3711-3712 4458 4471 ~
+AchSet bestiary-seen 2434 3710-3712 4001 4003-4004 4458 4468 4470-4471 ~
+LastOut  1797048063
+Rested 943 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -179,7 +179,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 671
 QuestStrk 2
-Exp  8340
+Exp  10114
 Act  132312
 AfBy 3678908
 AfBy2 4106
@@ -210,8 +210,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 31
-Trai 14
+Prac 35
+Trai 15
 Tutorial 0 32808
 HeraldPamphlet 1
 Save  -9
@@ -230,7 +230,7 @@ TitleSet 1
 Pnts 2580
 TSex 1
 LLev 0
-HMVP 214 237 207
+HMVP 232 274 214
 Cond 0 100 100
 Alias / who~
 Alias f flee~
