@@ -45672,3 +45672,18 @@
 1797044042	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	north		A giant squid lunges into your path before you can get away! // You parry a giant squid's attack.	-	-
 1797044042	refused	Alaric	57	40039	dungeon.are	fighting	84	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1797044044	cmd	Alaric	57	40039	dungeon.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle mauls a giant squid. [-22]	-	+
+1797044048	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	.	hermie comes and sanc/hastes you if you struggle and didn't find the shrine.  if you flee a bunch, etc, lol	You gossip 'hermie comes and sanc/hastes you if you struggle and didn't find the shrine.  if you flee a bunch, etc, lol'	-	-
+1797044058	coin	Alaric	57	40039	dungeon.are	+2	loot	autogold	corpse of a giant squid	32395203368
+1797044058	cmd	Alaric	57	40039	dungeon.are	fighting	84	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant squid. // Your tentacle scratches a giant squid. [-2]	-	+
+1797044063	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	look	i cor	Corpse of a giant squid contains: //      Sturdy gloves	-	-
+1797044068	got	Alaric	57	40039	dungeon.are	39827	Sturdy gloves	armor	57	15412914	get	corpse of a giant squid
+1797044068	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	get	all cor	You get Sturdy gloves from corpse of a giant squid. // Not an upgrade: +3% toughness over battle gloves.	-	-
+1797044068	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	look		A temple hall knee-deep in water //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
+1797044072	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	compare	glo	A) Sturdy gloves -- Common, item level 57 // B) battle gloves, item level 53 (worn) //                        A            B	-	+
+1797044079	cmd	Alaric	57	40039	dungeon.are	standing	84	0	-	look		A temple hall knee-deep in water //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
+1797044080	cmd	Alaric	57	40044	dungeon.are	standing	84	0	-	north		A pool-filled chamber //   Shells crunch underfoot among the bones of drowned things.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1797044081	cmd	Alaric	57	40052	dungeon.are	standing	84	0	-	west		A stair going down //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.  Worn steps lead down into deeper, colder	-	+
+1797044084	cmd	Alaric	57	40052	dungeon.are	standing	84	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Hroth Warden of the Dark. // Your tentacle MASSACRES Hroth Warden of the Dark! [-49]	-	+
+1797044085	laid	-	0	0	-	1252	herb	36	a belladonna plant	13499	hell.are	scatter
+1797044085	laid	-	0	0	-	1253	herb	49	a pomegranate	13441	hell.are	scatter
+1797044088	cmd	Alaric	57	40052	dungeon.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Hroth Warden of the Dark. // Your tentacle *** DEVASTATES *** Hroth Warden of the Dark! [-67]	-	+
