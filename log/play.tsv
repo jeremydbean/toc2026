@@ -45440,3 +45440,15 @@
 1797043394	cmd	Killuminati	70	39800	dungeon.are	standing	100	0	-	restore	ala	Alaric restored.	-	-
 1797043396	cmd	Alaric	57	40000	dungeon.are	standing	100	0	-	steel		You lost your concentration.	-	-
 1797043397	cmd	Alaric	57	40000	dungeon.are	standing	100	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797043408	cmd	Alaric	57	40001	dungeon.are	standing	100	0	-	south		A Healing Room //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.  This is a healing room.  Nothing is	-	+
+1797043410	cmd	Alaric	57	40002	dungeon.are	standing	100	0	-	south		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.	-	+
+1797043412	cmd	Alaric	57	40002	dungeon.are	standing	100	0	-	kill	wh	The carnivourous whale parries your attack. // The carnivourous whale parries your attack. // Your punch <<< ERADICATES >>> the carnivourous whale! [-164]	-	+
+1797043415	cmd	Alaric	57	40002	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MUTILATES the carnivourous whale! [-37] // Your blazing fists of fury devastates the carnivourous whale! [-30]	-	+
+1797043420	cmd	Alaric	57	40002	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MUTILATES the carnivourous whale! [-37] // Your frost-wreathed fists of fury *** DEMOLISHES *** the carnivourous whale! [-57]	-	+
+1797043426	cmd	Alaric	57	40002	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury ^^^ DESTROYS ^^^ the carnivourous whale! [-81] // Your crackling fists of fury MUTILATES the carnivourous whale! [-38]	-	+
+1797043429	coin	Alaric	57	40002	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32385203329
+1797043435	cmd	Alaric	57	40002	dungeon.are	standing	100	0	-	look	i cor	Corpse of the carnivourous whale contains: //      Nothing.	-	-
+1797043437	cmd	Alaric	57	40002	dungeon.are	standing	100	0	-	look		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.	-	+
+1797043439	cmd	Alaric	57	40002	dungeon.are	standing	100	0	-	errand		Errands about town, each paid once (taken up to level 10): //   [    ] 1. Pests: slay three creatures in Mud School //   [    ] 2. A letter: Melancholy's, to the questmaster	-	+
+1797043441	cmd	Alaric	57	40003	dungeon.are	standing	100	0	-	east		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
+1797043442	cmd	Alaric	57	40004	dungeon.are	standing	100	0	-	east		A narrow water tunnel //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
