@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797046768
+LogO 1797046827
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,21 +51,21 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 704617
+Plyd 704676
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 106 236 53
-MeleeRatio 1334 236
+SkillDamage 103 237 53
+MeleeRatio 1370 237
 Scro 22
 Room 39800
 Dungeon 29 1797047437 20794 114 6799
-DRenown 121 121 0 20799 0 20793 2 0 0 20799 2971 0 2 35 9 6 1 0 9 3 0 1 20 2 -
+DRenown 121 121 0 20799 0 20793 2 0 0 20799 2971 0 2 35 10 6 1 0 9 3 0 1 20 2 -
 DMastery cave 1
-HMV  9228 9475 2965 2965 2110 2110
+HMV  9059 9475 2965 2965 2110 2110
 NewGold 45
 NewPlat 1967
-NewCopp 112
+NewCopp 113
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -74,7 +74,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 270
+AchKills 271
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -135,8 +135,8 @@ AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797046768
-Rested 28880 0
+LastOut  1797046827
+Rested 28519 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -148,7 +148,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 604
 QuestStrk 2
-Exp  150495
+Exp  151578
 Act  132312
 AfBy 3678848
 AfBy2 4104
@@ -183,14 +183,14 @@ Prac 6
 Trai 2
 Tutorial 0 32776
 HeraldPamphlet 1
-Save  -10
+Save  -7
 Alig  -950
-Hit   39
-Dam   34
-ACs -214 -211 -223 -191
+Hit   41
+Dam   36
+ACs -212 -209 -221 -189
 Wimp  150
 Attr 20 16 18 18 19 10
-AMod 15 15 15 19 15 0
+AMod 15 15 15 18 15 0
 Pass $6$.8NRmoM73GF7r6tE$9pZBy4Ne5An4hSqq.WjQD1QMCH6NqNCrWAQYozTTfZQgcr5YMbSbIH9kScB2Q3MAjacyO.cidAplBodXFlWJ0.~
 Ariv $n leaves $t.~
 Dprt $n has arrived from the $t.~
@@ -975,7 +975,7 @@ Name superior greaves branani magic~
 ShD  Superior greaves of Branani~
 Desc Superior greaves of Branani lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  51
 Cost 27581004
 Cond 100
@@ -1379,6 +1379,37 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name greaves valhalla magic~
+ShD  greaves of Valhalla~
+Desc Greaves of Valhalla lie here.~
+ExtF 64
+Wear 7
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 53 -1 2 19 0 0
+Affect -1 53 -1 2 18 0 0
+ExDe greaves valhalla magic provenance~ greaves of Valhalla, item level 53.
+Quality: magic; made for a thief.
+Found by Astarte on floor 1 of Halls of the Long Winter (run 29), 2026-12-12; serial 1797046823000.
+~
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #END
