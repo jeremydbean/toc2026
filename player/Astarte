@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797047854
+LogO 1797047900
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 705703
+Plyd 705749
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
@@ -62,7 +62,7 @@ Room 39800
 Dungeon 29 1797047437 20799 57 6799
 DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 34 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  6966 9451 2965 2965 2110 2110
+HMV  6662 9451 2965 2965 2110 2110
 NewGold 45
 NewPlat 1967
 NewCopp 161
@@ -135,7 +135,7 @@ AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797047854
+LastOut  1797047900
 Rested 25852 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
@@ -404,7 +404,7 @@ Desc A Sound torc lies here.~
 Wear 4
 Lev  51
 Cost 13790502
-Cond 96
+Cond 94
 Repd 0
 Val  12 12 12 12 0
 ExDe sound torc common provenance~ a Sound torc, item level 51.
