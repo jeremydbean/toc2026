@@ -46689,3 +46689,12 @@
 1797048090	cmd	Astarte	5	3738	school.are	standing	24	0	-	spells		You know no spells.	-	-
 1797048092	area	Astarte	5	39800	dungeon.are	school.are	dungeon.are	57	goto
 1797048092	cmd	Astarte	5	39800	dungeon.are	standing	24	1	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797048094	cmd	Astarte	5	39800	dungeon.are	standing	24	0	-	dungeon	enter	You are already in a dungeon (DUNGEON STATUS).	-	-
+1797048100	cmd	Astarte	5	39800	dungeon.are	standing	24	0	-	dungeon		Halls of the Long Winter (Hard), floor 2 of 5 at level 53 (14/26 cleared), 109 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is in 	-	+
+1797048106	cmd	Astarte	5	39800	dungeon.are	standing	24	0	-	dungeon		Halls of the Long Winter (Hard), floor 2 of 5 at level 53 (14/26 cleared), 109 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is in 	-	+
+1797048110	cmd	Astarte	5	39800	dungeon.are	standing	24	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797048116	cmd	Astarte	5	39800	dungeon.are	standing	24	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
+1797048122	cmd	Astarte	5	40030	dungeon.are	standing	24	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   The floor is a sheet of black ice, treacherous underfoot.  Frozen	-	+
+1797048124	cmd	Astarte	5	40030	dungeon.are	standing	24	0	-	autolist		   action     status // autoassist     OFF // autoexit       ON	-	+
+1797048125	cmd	Astarte	5	40030	dungeon.are	standing	24	0	-	spells		You know no spells.	-	-
+1797048125	cmd	Astarte	5	40030	dungeon.are	standing	24	0	-	dungeon		Halls of the Long Winter (Hard), floor 2 of 5 at level 53 (14/26 cleared), 109 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is in 	-	+
