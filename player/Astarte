@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048337
+LogO 1797048351
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  69
-Plyd 706186
+Plyd 706200
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,10 +91,10 @@ Room 39800
 Dungeon 30 1797049384 20799 67 6799
 DRenown 161 161 0 20799 10 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 2 1 20 4 -
 DMastery cave 1
-HMV  104 129 194 359 103 149
+HMV  118 129 197 359 110 149
 NewGold 45
 NewPlat 1967
-NewCopp 225
+NewCopp 230
 NewSilv 92
 BankCP 0
 IntTime 1796964091
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 329
+AchKills 332
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -167,8 +167,8 @@ AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048337
-Rested 432 0
+LastOut  1797048351
+Rested 69 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -180,7 +180,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 760
 QuestStrk 2
-Exp  16073
+Exp  16799
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -266,46 +266,46 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'   5   1   0   0          0          0
-AffD 'empower'   0  26  50  16          0          0
-AffD 'empower'   2  26 -100  17          0          0
-AffD 'empower'   3  26  20  19          0          0
-AffD 'empower'   3  26  20  18          0          0
-AffD 'empower'   3  26  15   5          0          0
-AffD 'empower'   1  26  11   2          0          0
-AffD 'empower'   2  26  15   4          0          0
-AffD 'empower'   2  26  15   3          0          0
-AffD 'giant strength'   1  26  15   1          0          0
-AffD 'fire shield'   3  26   0   0          0          8
-AffD 'protection evil'   2  26   0   0       8192          0
-AffD 'pass door'   1  26   0   0    1048576          0
-AffD 'fly'   2  26   0   0     524288          0
-AffD 'haste'   3  58   4   2    2097152          0
-AffD 'sanctuary'   3  58   0   0        128          0
-AffD 'empower'   2  26   0   0          0          0
-AffD 'shroud'  68  26 -35  17          0          0
-AffD 'power gloves'  70  26  35  19          0          0
-AffD 'detect evil'  70  26   0   0          4          0
-AffD 'detect good'  70  26   0   0          0          2
-AffD 'detect magic'  69  26   0   0         16          0
-AffD 'detect hidden'  69  26   0   0         32          0
-AffD 'detect invis'  69  26   0   0          8          0
-AffD 'infravision'  68  26   0   0        512          0
-AffD 'frenzy'  70  26 110  17          0          0
-AffD 'frenzy'  67  26  11  19          0          0
-AffD 'frenzy'  70  26  11  18          0          0
-AffD 'giant strength'  70  26   4   1          0          0
-AffD 'fire shield'  70  26   0   0          0          8
-AffD 'protection evil'  68  26   0   0       8192          0
-AffD 'pass door'  70  26   0   0    1048576          0
-AffD 'fly'  70  26   0   0     524288          0
-AffD 'haste'  70  58   4   2    2097152          0
-AffD 'sanctuary'  70  58   0   0        128          0
-AffD 'stone skin'  70  26 -40  17          0          0
-AffD 'shield'  68  26 -20  17          0          0
-AffD 'bless'  68  26  -8  24          0          0
-AffD 'bless'  69  26   8  18          0          0
-AffD 'armor'  69  26 -20  17          0          0
+AffD 'poison'   5   0   0   0          0          0
+AffD 'empower'   0  25  50  16          0          0
+AffD 'empower'   2  25 -100  17          0          0
+AffD 'empower'   3  25  20  19          0          0
+AffD 'empower'   3  25  20  18          0          0
+AffD 'empower'   3  25  15   5          0          0
+AffD 'empower'   1  25  11   2          0          0
+AffD 'empower'   2  25  15   4          0          0
+AffD 'empower'   2  25  15   3          0          0
+AffD 'giant strength'   1  25  15   1          0          0
+AffD 'fire shield'   3  25   0   0          0          8
+AffD 'protection evil'   2  25   0   0       8192          0
+AffD 'pass door'   0  25   0   0    1048576          0
+AffD 'fly'   2  25   0   0     524288          0
+AffD 'haste'   3  57   4   2    2097152          0
+AffD 'sanctuary'   3  57   0   0        128          0
+AffD 'empower'   2  25   0   0          0          0
+AffD 'shroud'  67  25 -35  17          0          0
+AffD 'power gloves'  69  25  35  19          0          0
+AffD 'detect evil'  70  25   0   0          4          0
+AffD 'detect good'  70  25   0   0          0          2
+AffD 'detect magic'  69  25   0   0         16          0
+AffD 'detect hidden'  68  25   0   0         32          0
+AffD 'detect invis'  69  25   0   0          8          0
+AffD 'infravision'  68  25   0   0        512          0
+AffD 'frenzy'  70  25 110  17          0          0
+AffD 'frenzy'  67  25  11  19          0          0
+AffD 'frenzy'  70  25  11  18          0          0
+AffD 'giant strength'  70  25   4   1          0          0
+AffD 'fire shield'  70  25   0   0          0          8
+AffD 'protection evil'  68  25   0   0       8192          0
+AffD 'pass door'  70  25   0   0    1048576          0
+AffD 'fly'  70  25   0   0     524288          0
+AffD 'haste'  70  57   4   2    2097152          0
+AffD 'sanctuary'  70  57   0   0        128          0
+AffD 'stone skin'  70  25 -40  17          0          0
+AffD 'shield'  68  25 -20  17          0          0
+AffD 'bless'  68  25  -8  24          0          0
+AffD 'bless'  69  25   8  18          0          0
+AffD 'armor'  69  25 -20  17          0          0
 End
 
 #O
@@ -1240,7 +1240,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 195 0 0
+Val  0 0 194 0 0
 End
 
 #O
@@ -1744,6 +1744,57 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine cuff common provenance~ a Fine cuff, item level 7.
 Quality: common; made for a warrior.
 Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048329000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name frayed vambraces junk~
+ShD  Frayed vambraces~
+Desc Frayed vambraces lie here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 8.
+Quality: junk; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048337000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cape magic~
+ShD  a cape~
+Desc A cape lies here.~
+ExtF 64
+Wear -1
+Lev  8
+Cost 1632
+Cond 100
+Repd 0
+ExDe cape magic provenance~ a cape, item level 8.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048346000.
 ~
 End
 
