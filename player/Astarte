@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048641
+LogO 1797048709
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  69
-Plyd 706490
+Plyd 706558
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,10 +91,10 @@ Room 39800
 Dungeon 30 1797049384 20799 67 6799
 DRenown 199 199 0 20799 18 20793 4 0 0 20799 2971 5 2 35 35 6 1 0 9 3 3 1 20 6 -
 DMastery cave 1
-HMV  143 143 215 396 90 156
+HMV  143 143 218 396 80 156
 NewGold 45
 NewPlat 1967
-NewCopp 293
+NewCopp 313
 NewSilv 110
 BankCP 0
 IntTime 1796964091
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 364
+AchKills 374
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -170,7 +170,7 @@ AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048641
+LastOut  1797048709
 Rested 2785 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
@@ -183,7 +183,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 881
 QuestStrk 2
-Exp  19476
+Exp  19740
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -306,45 +306,45 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'empower'   0  19  50  16          0          0
-AffD 'empower'   1  19 -100  17          0          0
-AffD 'empower'   2  19  20  19          0          0
-AffD 'empower'   2  19  20  18          0          0
-AffD 'empower'   3  19  15   5          0          0
-AffD 'empower'   0  19  11   2          0          0
-AffD 'empower'   2  19  15   4          0          0
-AffD 'empower'   0  19  15   3          0          0
-AffD 'giant strength'   1  19  15   1          0          0
-AffD 'fire shield'   3  19   0   0          0          8
-AffD 'protection evil'   2  19   0   0       8192          0
-AffD 'pass door'   0  19   0   0    1048576          0
-AffD 'fly'   2  19   0   0     524288          0
-AffD 'haste'   2  57   4   2    2097152          0
-AffD 'sanctuary'   3  57   0   0        128          0
-AffD 'empower'   0  19   0   0          0          0
-AffD 'shroud'  67  19 -35  17          0          0
-AffD 'power gloves'  67  19  35  19          0          0
-AffD 'detect evil'  70  19   0   0          4          0
-AffD 'detect good'  68  19   0   0          0          2
-AffD 'detect magic'  68  19   0   0         16          0
-AffD 'detect hidden'  68  19   0   0         32          0
-AffD 'detect invis'  66  19   0   0          8          0
-AffD 'infravision'  67  19   0   0        512          0
-AffD 'frenzy'  70  19 110  17          0          0
-AffD 'frenzy'  65  19  11  19          0          0
-AffD 'frenzy'  70  19  11  18          0          0
-AffD 'giant strength'  67  19   4   1          0          0
-AffD 'fire shield'  69  19   0   0          0          8
-AffD 'protection evil'  68  19   0   0       8192          0
-AffD 'pass door'  68  19   0   0    1048576          0
-AffD 'fly'  67  19   0   0     524288          0
-AffD 'haste'  70  57   4   2    2097152          0
-AffD 'sanctuary'  70  57   0   0        128          0
-AffD 'stone skin'  69  19 -40  17          0          0
-AffD 'shield'  65  19 -20  17          0          0
-AffD 'bless'  65  19  -8  24          0          0
-AffD 'bless'  67  19   8  18          0          0
-AffD 'armor'  66  19 -20  17          0          0
+AffD 'empower'   0  18  50  16          0          0
+AffD 'empower'   1  18 -100  17          0          0
+AffD 'empower'   2  18  20  19          0          0
+AffD 'empower'   2  18  20  18          0          0
+AffD 'empower'   3  18  15   5          0          0
+AffD 'empower'   0  18  11   2          0          0
+AffD 'empower'   1  18  15   4          0          0
+AffD 'empower'   0  18  15   3          0          0
+AffD 'giant strength'   1  18  15   1          0          0
+AffD 'fire shield'   3  18   0   0          0          8
+AffD 'protection evil'   2  18   0   0       8192          0
+AffD 'pass door'   0  18   0   0    1048576          0
+AffD 'fly'   2  18   0   0     524288          0
+AffD 'haste'   2  56   4   2    2097152          0
+AffD 'sanctuary'   2  56   0   0        128          0
+AffD 'empower'   0  18   0   0          0          0
+AffD 'shroud'  66  18 -35  17          0          0
+AffD 'power gloves'  67  18  35  19          0          0
+AffD 'detect evil'  70  18   0   0          4          0
+AffD 'detect good'  68  18   0   0          0          2
+AffD 'detect magic'  68  18   0   0         16          0
+AffD 'detect hidden'  68  18   0   0         32          0
+AffD 'detect invis'  65  18   0   0          8          0
+AffD 'infravision'  67  18   0   0        512          0
+AffD 'frenzy'  70  18 110  17          0          0
+AffD 'frenzy'  65  18  11  19          0          0
+AffD 'frenzy'  70  18  11  18          0          0
+AffD 'giant strength'  67  18   4   1          0          0
+AffD 'fire shield'  69  18   0   0          0          8
+AffD 'protection evil'  68  18   0   0       8192          0
+AffD 'pass door'  68  18   0   0    1048576          0
+AffD 'fly'  67  18   0   0     524288          0
+AffD 'haste'  70  56   4   2    2097152          0
+AffD 'sanctuary'  70  56   0   0        128          0
+AffD 'stone skin'  69  18 -40  17          0          0
+AffD 'shield'  65  18 -20  17          0          0
+AffD 'bless'  65  18  -8  24          0          0
+AffD 'bless'  67  18   8  18          0          0
+AffD 'armor'  66  18 -20  17          0          0
 End
 
 #O
@@ -364,7 +364,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 188 0 0
+Val  0 0 187 0 0
 End
 
 #O
@@ -2258,6 +2258,89 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name kite shield magic~
+ShD  a kite shield~
+Desc A kite shield lies here.~
+ExtF 64
+Wear -1
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe kite shield magic provenance~ a kite shield, item level 9.
+Quality: magic; made for a warrior.
+Found by Astarte on floor 4 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048667000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 9.
+Quality: common; made for a thief.
+Found by Astarte on floor 4 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048673000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
