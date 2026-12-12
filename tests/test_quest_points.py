@@ -55,6 +55,10 @@ class QuestPointLiveTests(unittest.TestCase):
                 login(imm, "Zqpimm", PW)
                 login(hero, "Zqphero", PW)
                 imm.must("wizinvis 70", "invisib", "vanish", "fade")
+                # At night the token can lie in a dark room, where a staff
+                # member without holylight cannot see -- or transfer -- the
+                # hero ("They aren't here."): CI failed so, twice, at 05:30 UTC.
+                imm.must("holylight", "Holy light mode on")
                 said = hero.sync("aquest request", timeout=60)
                 found, seen = None, []
                 for _ in range(3):           # the world may still be settling
