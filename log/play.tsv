@@ -46622,3 +46622,11 @@
 1797047983	cmd	Astarte	54	40035	dungeon.are	standing	66	0	-	dungeon		Halls of the Long Winter (Hard), floor 2 of 5 at level 53 (14/26 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is in 	-	+
 1797047983	area	Astarte	54	1	limbo.are	dungeon.are	limbo.are	1759	goto
 1797047983	cmd	Astarte	54	1	limbo.are	standing	66	0	-	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
+1797047988	cmd	Astarte	54	1	limbo.are	standing	66	0	-	remort		(withheld)	-	-
+1797048003	got	Astarte	3	1	limbo.are	3716	a war banner	light	0	0	remort	-
+1797048003	got	Astarte	3	1	limbo.are	3703	a sub issue vest	armor	0	0	remort	-
+1797048003	got	Astarte	3	1	limbo.are	3704	a sub issue shield	armor	0	0	remort	-
+1797048003	got	Astarte	3	1	limbo.are	3702	a sub issue sword	weapon	0	0	remort	-
+1797048003	area	Astarte	3	4207	dresden.are	limbo.are	dresden.are	20	remort
+1797048003	achieved	Astarte	3	4207	dresden.are	first-remort	15	630	remort
+1797048003	cmd	Astarte	3	4207	dresden.are	standing	66	43	-	remort		(withheld)	-	-
