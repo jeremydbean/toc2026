@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048351
+LogO 1797048381
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  69
-Plyd 706200
+Plyd 706230
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,10 +91,10 @@ Room 39800
 Dungeon 30 1797049384 20799 67 6799
 DRenown 161 161 0 20799 10 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 2 1 20 4 -
 DMastery cave 1
-HMV  118 129 197 359 110 149
+HMV  125 129 197 359 100 149
 NewGold 45
 NewPlat 1967
-NewCopp 230
+NewCopp 238
 NewSilv 92
 BankCP 0
 IntTime 1796964091
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 332
+AchKills 336
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -167,8 +167,8 @@ AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048351
-Rested 69 0
+LastOut  1797048381
+Rested 3000 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -180,7 +180,7 @@ SesDead  0
 SesQuest 0
 QuestPnts 760
 QuestStrk 2
-Exp  16799
+Exp  17298
 Act  132312
 AfBy 3678908
 AfBy2 10
@@ -1796,6 +1796,51 @@ ExDe cape magic provenance~ a cape, item level 8.
 Quality: magic; made for a warrior.
 Found by Astarte on floor 2 of Halls beneath the Tide (run 30), 2026-12-12; serial 1797048346000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
