@@ -44892,3 +44892,9 @@
 1797035082	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	goto	ala	The Questmaster's Globe, above the Oak // [Room: 2497]     [Sector: Forest]     [Flags: No_Mob Private] //   A sudden wind blows you from the top branch!  You reach out for a nearby	-	+
 1797035083	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	(social)		You wave.	-	-
 1797035092	cmd	Killuminati	70	2497	dresden.are	standing	100	2	-	vnum	map	No mobiles by that name. // [   96] a blank map // [  928] a secret map of Olympus	-	+
+1797035110	got	Killuminati	70	2497	dresden.are	20307	the Marauder's Map	map	1	50000	load	-
+1797035110	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	load	obj 20307	You create the Marauder's Map.	-	-
+1797035115	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	'	this for me, lol	You say 'test this for me, lol'	-	-
+1797035117	got	Alaric	57	2497	dresden.are	20307	the Marauder's Map	map	1	50000	give(another's)	Killuminati
+1797035117	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	give	map ala	You give the Marauder's Map to Alaric.	-	-
+1797035124	cmd	Killuminati	70	2497	dresden.are	standing	100	0	-	force	ala look map	% look map // Force command issued.	-	-
