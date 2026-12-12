@@ -45413,3 +45413,15 @@
 1797043322	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	say	I can	You say 'I can'	-	-
 1797043322	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	look		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
 1797043324	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom // [Room: 30400]     [Sector: Underground]     [Flags: Indoors No_Recall Flags2] //   A plain square chamber of teal flagstones, its corners furred with dust and	-	+
+1797043325	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	(social)		You nod.	-	-
+1797043330	cmd	Alaric	57	30400	hyrule.are	standing	100	0	-	scan		a stalfos                          -to the far East.	-	-
+1797043332	cmd	Alaric	57	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797043332	cmd	Alaric	57	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1797043336	cmd	Killuminati	70	30400	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797043336	cmd	Killuminati	70	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate // [Room: 30401]     [Sector: Underground]     [Flags: Indoors No_Recall Flags2] //   Cold teal stone rises on every side of this first chamber, the walls carved	-	+
+1797043337	cmd	Killuminati	70	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room // [Room: 30402]     [Sector: Underground]     [Flags: Indoors No_Recall Flags2] //   Bleached bone fragments lie scattered across the tiled floor of this	-	+
+1797043337	coin	Alaric	57	30402	hyrule.are	+4	loot	autogold	corpse of a stalfos	32385203327
+1797043337	cmd	Alaric	57	30402	hyrule.are	standing	100	1	-	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a stalfos. // Your tentacle mauls a stalfos. [-24]	-	+
+1797043350	laid	-	0	0	-	1162	herb	39	a chervil leaf	13525	hell.are	scatter
+1797043350	laid	-	0	0	-	1163	herb	36	a belladonna plant	13450	hell.are	scatter
+1797043354	cmd	Alaric	57	30402	hyrule.are	standing	100	0	-	look		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
