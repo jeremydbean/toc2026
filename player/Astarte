@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797048089
+LogO 1797048159
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,7 +51,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  69
-Plyd 705938
+Plyd 706008
 ListRemorts 2  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -87,11 +87,11 @@ Note 1790386686
 SkillDamage 34 263 53
 MeleeRatio 1333 263
 Scro 22
-Room 3738
+Room 39800
 Dungeon 29 1797047437 20799 67 6799
 DRenown 157 157 0 20799 6 20793 3 0 0 20799 2971 1 2 35 35 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  20 82 100 247 100 128
+HMV  67 82 188 247 108 128
 NewGold 45
 NewPlat 1967
 NewCopp 174
@@ -142,6 +142,7 @@ Achv mastered-5 1796339037
 Achv weapons-1 1796339037
 Achv crystalline-sword 1796339037
 Achv crystalline-cloak 1796339037
+Achv close-call-divine 1797048156
 Achv funny-sleepwalk 1796607440
 Achv funny-flee-nothing 1796606192
 Achv dungeon-first 1796598444
@@ -166,7 +167,7 @@ AchSet areas 675805239 1103516333 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 3700 3734 3738-3739 3744 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 3710-3713 4458 4471 ~
 AchSet bestiary-seen 2434 3710-3713 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797048089
+LastOut  1797048159
 Rested 399 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
@@ -179,10 +180,10 @@ SesDead  0
 SesQuest 0
 QuestPnts 671
 QuestStrk 2
-Exp  10000
+Exp  9990
 Act  132312
 AfBy 3678908
-AfBy2 4106
+AfBy2 10
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -265,47 +266,47 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'empower'   3  29  50  16          0          0
-AffD 'empower'   3  29 -100  17          0          0
-AffD 'empower'   3  29  20  19          0          0
-AffD 'empower'   3  29  20  18          0          0
-AffD 'empower'   3  29  15   5          0          0
-AffD 'empower'   2  29  11   2          0          0
-AffD 'empower'   3  29  15   4          0          0
-AffD 'empower'   3  29  15   3          0          0
-AffD 'giant strength'   2  29  15   1          0          0
-AffD 'divine protection'   2  29   0   0          0       4096
-AffD 'fire shield'   3  29   0   0          0          8
-AffD 'protection evil'   3  29   0   0       8192          0
-AffD 'pass door'   2  29   0   0    1048576          0
-AffD 'fly'   3  29   0   0     524288          0
-AffD 'haste'   3  29   4   2    2097152          0
-AffD 'sanctuary'   3  29   0   0        128          0
-AffD 'empower'   2  29   0   0          0          0
-AffD 'shroud'  69  29 -35  17          0          0
-AffD 'power gloves'  70  29  35  19          0          0
-AffD 'detect evil'  70  29   0   0          4          0
-AffD 'detect good'  70  29   0   0          0          2
-AffD 'detect magic'  69  29   0   0         16          0
-AffD 'detect hidden'  70  29   0   0         32          0
-AffD 'detect invis'  70  29   0   0          8          0
-AffD 'infravision'  69  29   0   0        512          0
-AffD 'frenzy'  70  29 110  17          0          0
-AffD 'frenzy'  69  29  11  19          0          0
-AffD 'frenzy'  70  29  11  18          0          0
-AffD 'giant strength'  70  29   4   1          0          0
-AffD 'divine protection'  70  29   0   0          0       4096
-AffD 'fire shield'  70  29   0   0          0          8
-AffD 'protection evil'  69  29   0   0       8192          0
-AffD 'pass door'  70  29   0   0    1048576          0
-AffD 'fly'  70  29   0   0     524288          0
-AffD 'haste'  70  29   4   2    2097152          0
-AffD 'sanctuary'  70  29   0   0        128          0
-AffD 'stone skin'  70  29 -40  17          0          0
-AffD 'shield'  69  29 -20  17          0          0
-AffD 'bless'  69  29  -8  24          0          0
-AffD 'bless'  70  29   8  18          0          0
-AffD 'armor'  70  29 -20  17          0          0
+AffD 'poison'  52   1   0   0          0          0
+AffD 'poison'  53   1   0   0          0          0
+AffD 'empower'   2  28  50  16          0          0
+AffD 'empower'   3  28 -100  17          0          0
+AffD 'empower'   3  28  20  19          0          0
+AffD 'empower'   3  28  20  18          0          0
+AffD 'empower'   3  28  15   5          0          0
+AffD 'empower'   2  28  11   2          0          0
+AffD 'empower'   2  28  15   4          0          0
+AffD 'empower'   3  28  15   3          0          0
+AffD 'giant strength'   2  28  15   1          0          0
+AffD 'fire shield'   3  28   0   0          0          8
+AffD 'protection evil'   2  28   0   0       8192          0
+AffD 'pass door'   2  28   0   0    1048576          0
+AffD 'fly'   3  28   0   0     524288          0
+AffD 'haste'   3  28   4   2    2097152          0
+AffD 'sanctuary'   3  28   0   0        128          0
+AffD 'empower'   2  28   0   0          0          0
+AffD 'shroud'  69  28 -35  17          0          0
+AffD 'power gloves'  70  28  35  19          0          0
+AffD 'detect evil'  70  28   0   0          4          0
+AffD 'detect good'  70  28   0   0          0          2
+AffD 'detect magic'  69  28   0   0         16          0
+AffD 'detect hidden'  69  28   0   0         32          0
+AffD 'detect invis'  70  28   0   0          8          0
+AffD 'infravision'  69  28   0   0        512          0
+AffD 'frenzy'  70  28 110  17          0          0
+AffD 'frenzy'  69  28  11  19          0          0
+AffD 'frenzy'  70  28  11  18          0          0
+AffD 'giant strength'  70  28   4   1          0          0
+AffD 'fire shield'  70  28   0   0          0          8
+AffD 'protection evil'  69  28   0   0       8192          0
+AffD 'pass door'  70  28   0   0    1048576          0
+AffD 'fly'  70  28   0   0     524288          0
+AffD 'haste'  70  28   4   2    2097152          0
+AffD 'sanctuary'  70  28   0   0        128          0
+AffD 'stone skin'  70  28 -40  17          0          0
+AffD 'shield'  69  28 -20  17          0          0
+AffD 'bless'  69  28  -8  24          0          0
+AffD 'bless'  70  28   8  18          0          0
+AffD 'armor'  70  28 -20  17          0          0
 End
 
 #O
@@ -1240,7 +1241,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 198 0 0
+Val  0 0 197 0 0
 End
 
 #O
