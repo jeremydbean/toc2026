@@ -47822,3 +47822,63 @@
 1797085198	cmd	Alaric	57	17147	highland.are	standing	100	0	-	north		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
 1797085199	cmd	Alaric	57	17148	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
 1797085201	cmd	Alaric	57	17149	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085202	cmd	Alaric	57	17150	highland.are	standing	100	0	-	north		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085203	cmd	Alaric	57	17151	highland.are	standing	100	0	-	north		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085203	cmd	Alaric	57	17152	highland.are	standing	100	0	-	north		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085205	cmd	Alaric	57	17185	highland.are	standing	100	0	-	east		A path along a cliff //   Watch out here.  There are mountain goats up the cliff and they will // sometimes kick rocks down.  If one falls on your head you will be history.	-	+
+1797085206	cmd	Alaric	57	17186	highland.are	standing	100	0	-	east		A path along a cliff //   WATCH IT.  A rock just fell down, missing you by a few centimeters. // [Exits: east west]	-	-
+1797085207	cmd	Alaric	57	17187	highland.are	standing	100	0	-	east		A steep climb //   A steep hill forces you to exert yourself on the climb.  A feeling of dread  // comes over you but you have no idea where it comes form.	-	+
+1797085209	cmd	Alaric	57	17188	highland.are	standing	100	0	-	north		On the hill //   You are on a hill - but notice you are on the wrong one. // [Exits: north south]	-	-
+1797085210	cmd	Alaric	57	17189	highland.are	standing	100	0	-	north		Down hill //   You are walking down the hill with so much speed you will probably // fall over a rock and break a bone if you are not careful.	-	+
+1797085213	cmd	Alaric	57	17190	highland.are	standing	100	0	-	north		On another path up hill //   Again you must force yourself to great exertion.  The terrain changes // suddenly from some plants and rocks to a barren place.	-	+
+1797085215	cmd	Alaric	57	17191	highland.are	standing	100	0	-	north		On a hill //   You are again on a hill. This time it's the correct one.  The tower is to  // the east.	-	+
+1797085217	cmd	Alaric	57	17191	highland.are	standing	100	0	-	open		It's locked.	-	-
+1797085219	coin	Alaric	57	17191	highland.are	+9900	loot	autogold	corpse of The Keeper of the Tower	33042619015
+1797085219	coin	Alaric	57	17191	highland.are	+84	loot	autogold	corpse of The Keeper of the Tower	33042619099
+1797085219	coin	Alaric	57	17191	highland.are	+480000	loot	autogold	corpse of The Keeper of the Tower	33043099099
+1797085219	cmd	Alaric	57	17191	highland.are	standing	100	1	-	kill	ke	Your punch === OBLITERATES === The Keeper of the Tower! [-145] // Your punch === OBLITERATES === The Keeper of the Tower! [-144] // Your punch === OBLITERATES === The Keeper of the Tower! [-143]	-	+
+1797085224	cmd	Alaric	57	17191	highland.are	standing	100	0	-	get	all core	I see no core here.	-	-
+1797085225	cmd	Alaric	57	17191	highland.are	standing	100	0	-	unlock	east	You lack the key: it takes a key of the tower to unlock it.	-	-
+1797085227	got	Alaric	57	17191	highland.are	17121	a key of the tower	key	1	0	get	corpse of The Keeper of the Tower
+1797085227	cmd	Alaric	57	17191	highland.are	standing	100	0	-	get	all cor	You get a key of the tower from corpse of The Keeper of the Tower.	-	-
+1797085230	cmd	Alaric	57	17191	highland.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797085231	cmd	Alaric	57	17191	highland.are	standing	100	0	-	open		Ok.	-	-
+1797085232	cmd	Alaric	57	17195	highland.are	standing	100	0	-	east		In the northeastern tower //   The Keeper must be a rose lover.  Roses are painted on everything  - the  // plates, the chairs, the bed  - in short, on everything.	-	+
+1797085233	cmd	Alaric	57	17195	highland.are	standing	100	0	-	exits		Obvious exits: // West  - On a hill // Up    - On the first floor	-	+
+1797085234	cmd	Alaric	57	17191	highland.are	standing	100	0	-	west		On a hill //   You are again on a hill. This time it's the correct one.  The tower is to  // the east.	-	+
+1797085235	cmd	Alaric	57	17191	highland.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797085236	cmd	Alaric	57	17190	highland.are	standing	100	0	-	south		On another path up hill //   Again you must force yourself to great exertion.  The terrain changes // suddenly from some plants and rocks to a barren place.	-	+
+1797085236	cmd	Alaric	57	17189	highland.are	standing	100	0	-	south		Down hill //   You are walking down the hill with so much speed you will probably // fall over a rock and break a bone if you are not careful.	-	+
+1797085236	cmd	Alaric	57	17188	highland.are	standing	100	0	-	south		On the hill //   You are on a hill - but notice you are on the wrong one. // [Exits: north south]	-	-
+1797085237	cmd	Alaric	57	17187	highland.are	standing	100	0	-	south		A steep climb //   A steep hill forces you to exert yourself on the climb.  A feeling of dread  // comes over you but you have no idea where it comes form.	-	+
+1797085237	cmd	Alaric	57	17186	highland.are	standing	100	0	-	west		A path along a cliff //   WATCH IT.  A rock just fell down, missing you by a few centimeters. // [Exits: east west]	-	-
+1797085238	cmd	Alaric	57	17185	highland.are	standing	100	0	-	west		A path along a cliff //   Watch out here.  There are mountain goats up the cliff and they will // sometimes kick rocks down.  If one falls on your head you will be history.	-	+
+1797085238	cmd	Alaric	57	17152	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085239	cmd	Alaric	57	17153	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085240	cmd	Alaric	57	17154	highland.are	standing	100	0	-	north		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085242	cmd	Alaric	57	17155	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085243	cmd	Alaric	57	17156	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085244	cmd	Alaric	57	17157	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085246	cmd	Alaric	57	17158	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085247	cmd	Alaric	57	17159	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085248	cmd	Alaric	57	17160	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085249	cmd	Alaric	57	17161	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085251	cmd	Alaric	57	17160	highland.are	standing	100	0	-	north		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085252	cmd	Alaric	57	17159	highland.are	standing	100	0	-	east		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085253	cmd	Alaric	57	17158	highland.are	standing	100	0	-	north		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085253	cmd	Alaric	57	17157	highland.are	standing	100	0	-	east		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085253	cmd	Alaric	57	17157	highland.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797085255	cmd	Alaric	57	17158	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085255	cmd	Alaric	57	17159	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085256	cmd	Alaric	57	17160	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085256	cmd	Alaric	57	17161	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085256	cmd	Alaric	57	17162	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085257	cmd	Alaric	57	17163	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085258	cmd	Alaric	57	17163	highland.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797085259	cmd	Alaric	57	17164	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085260	cmd	Alaric	57	17165	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085260	laid	-	0	0	-	1031	component	64	a manticore's spine	25246	mushroom.are	scatter
+1797085261	cmd	Alaric	57	17166	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085262	cmd	Alaric	57	17167	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1797085262	cmd	Alaric	57	17167	highland.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797085263	cmd	Alaric	57	17168	highland.are	standing	100	0	-	east		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
