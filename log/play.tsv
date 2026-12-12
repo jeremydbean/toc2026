@@ -48232,3 +48232,16 @@
 1797088129	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	wake		You are already standing.	-	-
 1797088129	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	look		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
 1797088135	session	Kyrus	55	29003	korzath1.are	quit	129s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	14 commands	0 refused	coin: none	spent on: none	exp: none
+1797117384	area	Alaric	57	2497	dresden.are	-	dresden.are	-1	login
+1797117385	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // Players found: 1	-	-
+1797117388	state	Alaric	57	2497	dresden.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=513/1083 align=1000 exp=252749 coin=1212473668 bank=32030993313 qp=3730 prac=29 train=76 stash=93/350 remorts=3
+1797117388	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   323 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797117389	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	wake		You are already standing.	-	-
+1797117389	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797117391	quest	Alaric	57	2497	dresden.are	ordinary	kill	4051	the warrior	7	moria.are	30
+1797117391	cmd	Alaric	57	2497	dresden.are	standing	100	25	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'A bounty has been posted on the warrior.'	-	+
+1797117395	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797117396	cmd	Alaric	57	2404	dresden.are	standing	100	0	-	south		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797117396	cmd	Alaric	57	2427	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797117396	cmd	Alaric	57	2428	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797117396	cmd	Alaric	57	2429	dresden.are	standing	100	0	-	south		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
