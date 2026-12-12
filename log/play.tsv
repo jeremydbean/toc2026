@@ -45985,3 +45985,40 @@
 1797044868	laid	-	0	0	-	1359	component	81	a vial of squid ink	5760	mid_ruin.are	scatter
 1797044869	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle *** DEMOLISHES *** a mimic! [-60]	-	+
 1797044872	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle mauls a mimic. [-23]	-	+
+1797044876	cmd	Alaric	57	40103	dungeon.are	fighting	45	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle mauls a mimic. [-21]	-	+
+1797044879	cmd	Alaric	57	40103	dungeon.are	fighting	44	0	fight	group		Alaric's group: // [57 Monk ] Alaric           3374/7520 hp 4617/14175 mana 5315/5315 mv 252749 xp	-	-
+1797044881	cmd	Alaric	57	40103	dungeon.are	fighting	44	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle *** DEVASTATES *** a mimic! [-75]	-	+
+1797044883	achieved	Alaric	57	40103	dungeon.are	mimic	10	2360	cast
+1797044883	coin	Alaric	57	40103	dungeon.are	+10000000	loot	autogold	corpse of a mimic	32445203416
+1797044883	coin	Alaric	57	40103	dungeon.are	+2	loot	autogold	corpse of a mimic	32445203418
+1797044883	cmd	Alaric	57	40103	dungeon.are	fighting	44	2	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a mimic. // Your tentacle ^^^ DESTROYS ^^^ a mimic! [-85]	-	+
+1797044889	cmd	Alaric	57	40103	dungeon.are	standing	44	0	-	look	i cor	Corpse of a mimic contains: //      a draught of deep mana //      Hollowtread boots	-	-
+1797044891	got	Alaric	57	40103	dungeon.are	39837	a draught of deep mana	potion	57	7706457	get	corpse of a mimic
+1797044891	got	Alaric	57	40103	dungeon.are	39826	Hollowtread boots	armor	57	61651656	get	corpse of a mimic
+1797044891	achieved	Alaric	57	40103	dungeon.are	loot-rare	10	2370	get
+1797044891	cmd	Alaric	57	40103	dungeon.are	standing	44	0	-	get	all cor	You get a draught of deep mana from corpse of a mimic. // You get Hollowtread boots from corpse of a mimic. //                     ACHIEVEMENT EARNED	-	+
+1797044893	cmd	Alaric	57	40103	dungeon.are	standing	44	0	-	compare	boo	A) Hollowtread boots -- Rare, item level 57 (+1 hidden) // B) battle boots, item level 53 (worn) //                        A            B	-	+
+1797044901	cmd	Alaric	57	40103	dungeon.are	standing	44	0	-	look		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797044903	cmd	Alaric	57	40104	dungeon.are	standing	44	0	-	south		A pool-filled chamber //   Small things dart away through the water at your feet.  The air is damp // and heavy, and every sound echoes.	-	+
+1797044904	cmd	Alaric	57	40105	dungeon.are	standing	44	0	-	south		A pool-filled chamber //   The air is damp and heavy, and every sound echoes.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797044907	cmd	Alaric	57	40105	dungeon.are	standing	44	0	-	get	all cor	That's not a container.	-	-
+1797044907	cmd	Alaric	57	40105	dungeon.are	standing	44	0	-	south		The undead captain lunges into your path before you can get away! // The undead captain's slice grazes you. [-5] // Your Flaming Aura scratches the undead captain. [-3]	-	-
+1797044908	cmd	Alaric	57	40105	dungeon.are	fighting	44	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle MUTILATES the undead captain! [-37]	-	+
+1797044911	cmd	Alaric	57	40105	dungeon.are	fighting	44	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle scratches the undead captain. [-2]	-	+
+1797044923	cmd	Alaric	57	40105	dungeon.are	fighting	44	0	fight	gossip	A yellow in normal probably would have been an upgrade for near anyone	You gossip 'A yellow in normal probably would have been an upgrade for near anyone'	-	-
+1797044924	cmd	Alaric	57	40105	dungeon.are	fighting	44	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle *** DEVASTATES *** the undead captain! [-77]	-	+
+1797044925	coin	Alaric	57	40105	dungeon.are	+2	loot	autogold	corpse of the undead captain	32445203420
+1797044928	cmd	Alaric	57	40105	dungeon.are	standing	44	0	-	cast		You call forth the power of the earth!	-	-
+1797044932	cmd	Alaric	57	40105	dungeon.are	standing	44	0	-	gossip	That's pretty sweet	You gossip 'That's pretty sweet'	-	-
+1797044932	cmd	Alaric	57	40106	dungeon.are	standing	44	0	-	south		A collapsed sea cave //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
+1797044934	cmd	Killuminati	70	1	limbo.are	standing	100	0	-	.	for sure	You gossip 'for sure'	-	-
+1797044934	cmd	Alaric	57	40107	dungeon.are	standing	44	0	-	south		A weed-choked corridor //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797044935	cmd	Alaric	57	40108	dungeon.are	standing	44	0	-	south		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797044937	cmd	Alaric	57	40109	dungeon.are	standing	44	0	-	west		A pool-filled chamber //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797044938	cmd	Alaric	57	40110	dungeon.are	standing	44	0	-	west		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797044939	cmd	Alaric	57	40111	dungeon.are	standing	44	0	-	west		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Somewhere // the tide booms against stone, far off and deep.	-	+
+1797044940	cmd	Alaric	57	40111	dungeon.are	standing	44	0	-	west		A morkoth lunges into your path before you can get away! // You dodge a morkoth's attack.	-	-
+1797044941	cmd	Alaric	57	40111	dungeon.are	fighting	44	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle *** DEVASTATES *** a morkoth! [-80]	-	+
+1797044942	laid	-	0	0	-	1373	herb	50	a head of cabbage	13059	lakes.are	scatter
+1797044942	laid	-	0	0	-	1374	component	62	a nightmare's hoof clipping	7222	sewer.are	scatter
+1797044944	cmd	Alaric	57	40111	dungeon.are	fighting	44	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle MANGLES a morkoth! [-55]	-	+
