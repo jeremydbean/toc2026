@@ -2,7 +2,7 @@
 Name Astarte~
 Id   30739
 Serial 9439589
-LogO 1797047039
+LogO 1797047116
 Vers 4
 Desc .                      //:::::::::::::::::::::::::::::::::::::::::::::\\
 .                     //:::_______:::::::::________::::::::::_____:::::::\\
@@ -51,21 +51,21 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  69
-Plyd 704888
+Plyd 704965
 ListRemorts ~
 NumRemorts 0
 Note 1790386686
-SkillDamage 69 241 53
-MeleeRatio 1331 241
+SkillDamage 147 243 53
+MeleeRatio 1347 243
 Scro 22
 Room 39800
-Dungeon 29 1797047437 20794 114 6799
-DRenown 121 121 0 20799 0 20793 2 0 0 20799 2971 0 2 35 14 6 1 0 9 3 0 1 20 2 -
+Dungeon 29 1797047437 20799 57 6799
+DRenown 127 127 0 20799 6 20793 2 0 0 20799 2971 0 2 35 16 6 1 0 9 3 0 1 20 3 -
 DMastery cave 1
-HMV  8855 9475 2965 2965 2110 2110
+HMV  8771 9475 2965 2965 2110 2110
 NewGold 45
 NewPlat 1967
-NewCopp 121
+NewCopp 125
 NewSilv 82
 BankCP 0
 IntTime 1796964091
@@ -74,7 +74,7 @@ Dcount 0
 SavedOnce 1
 PkRec 7
 PkGiv 1
-AchKills 275
+AchKills 277
 AchQuests 2
 AchDeaths 0
 AchExplore 0
@@ -128,15 +128,15 @@ Achv champion-pack 1796591720
 Achv rare-elite 1796580862
 Achv mimic 1796339664
 AchCount dungeon-runs 1
-AchCount dungeon-floors 8
+AchCount dungeon-floors 9
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 675805239 1266480763 1674073230 ~
 AchSet rooms 2401 2404-2405 2419 2427 2433 4015 4201-4203 4207 4649 ~
 AchSet bestiary-slain 4458 4471 ~
 AchSet bestiary-seen 4001 4003-4004 4458 4468 4470-4471 ~
-LastOut  1797047039
-Rested 27987 0
+LastOut  1797047116
+Rested 27759 0
 Daily 0 0 0 0 0
 SesLogin 1796998793
 SesDur   174
@@ -146,9 +146,9 @@ SesKill  1
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 604
+QuestPnts 661
 QuestStrk 2
-Exp  153174
+Exp  153858
 Act  132312
 AfBy 3678848
 AfBy2 4104
