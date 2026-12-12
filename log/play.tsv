@@ -46040,3 +46040,17 @@
 1797045000	cmd	Alaric	57	40113	dungeon.are	fighting	43	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle scratches a morkoth. [-4]	-	+
 1797045003	coin	Alaric	57	40113	dungeon.are	+2	loot	autogold	corpse of a morkoth	32445203426
 1797045003	cmd	Alaric	57	40113	dungeon.are	fighting	43	1	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle *** DEVASTATES *** a morkoth! [-68]	-	+
+1797045005	cmd	Alaric	57	40113	dungeon.are	fighting	43	0	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle scratches the carnivourous whale. [-3]	-	+
+1797045008	coin	Alaric	57	40113	dungeon.are	+2	loot	autogold	corpse of the carnivourous whale	32445203428
+1797045008	coin	Alaric	57	40113	dungeon.are	+2	loot	autogold	corpse of a giant crab	32445203430
+1797045008	coin	Alaric	57	40113	dungeon.are	+2	loot	autogold	corpse of the kraken	32445203432
+1797045008	coin	Alaric	57	40113	dungeon.are	+2	loot	autogold	corpse of a lacedon	32445203434
+1797045008	cmd	Alaric	57	40113	dungeon.are	fighting	43	4	fight	cast		You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivourous whale. // Your tentacle maims the carnivourous whale! [-33]	-	+
+1797045015	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	look		A drowned chapel //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1797045020	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	open	rune	It's already open.	-	-
+1797045021	laid	-	0	0	-	1395	herb	38	a foxglove flower	16051	pirate.are	scatter
+1797045021	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	look	i rune	A rune-carved chest contains: //      100000 silver coins //      boots of Devota	-	-
+1797045024	coin	Alaric	57	40113	dungeon.are	+10000000	loot	get	a rune-carved chest	32455203434
+1797045024	got	Alaric	57	40113	dungeon.are	39826	boots of Devota	armor	57	30825828	get	a rune-carved chest
+1797045024	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	get	all rune	You get 100000 silver coins from a rune-carved chest. // You get boots of Devota from a rune-carved chest. // Not an upgrade: -2% damage per round over battle boots.	-	-
+1797045026	cmd	Alaric	57	40113	dungeon.are	standing	43	0	-	compare	boo	A) boots of Devota -- Magic, item level 57 // B) battle boots, item level 53 (worn) //                        A            B	-	+
