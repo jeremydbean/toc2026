@@ -46905,3 +46905,25 @@
 1797048381	cmd	Astarte	8	40205	dungeon.are	standing	96	7	-	setrested	self full	Set Astarte's rested experience to 3000 XP (150% of a level).	-	-
 1797048382	coin	Astarte	8	40205	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	1967459440
 1797048382	cmd	Astarte	8	40205	dungeon.are	standing	96	1	-	kill	foe	Your slash MANGLES the sea-horse! [-54] // The sea-horse is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1797048386	cmd	Astarte	8	40204	dungeon.are	standing	98	0	-	south		A temple hall knee-deep in water //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.	-	+
+1797048387	cmd	Astarte	8	40193	dungeon.are	standing	98	0	-	south		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
+1797048389	cmd	Astarte	8	40192	dungeon.are	standing	98	0	-	west		A Healing Room //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.  This is a healing	-	+
+1797048390	cmd	Astarte	8	40199	dungeon.are	standing	98	0	-	south		A dripping grotto //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797048391	coin	Astarte	8	40199	dungeon.are	+2	loot	autoloot	corpse of the triton soldier	1967459442
+1797048391	cmd	Astarte	8	40199	dungeon.are	standing	98	1	-	kill	foe	Your slash MANGLES the triton soldier! [-56] // The triton soldier is DEAD!! // You receive 230 experience points (115 of them rested).	-	+
+1797048395	cmd	Astarte	8	40200	dungeon.are	standing	100	0	-	south		A narrow water tunnel //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
+1797048397	cmd	Astarte	8	40199	dungeon.are	standing	100	0	-	north		A dripping grotto //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797048398	cmd	Astarte	8	40207	dungeon.are	standing	100	0	-	west		A drowned chapel //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
+1797048399	got	Astarte	8	40207	dungeon.are	39834	a Sound torc	armor	8	816	autoloot	corpse of the septopus
+1797048399	got	Astarte	8	40207	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of the septopus
+1797048399	coin	Astarte	8	40207	dungeon.are	+2	loot	autoloot	corpse of the septopus	1967459444
+1797048399	cmd	Astarte	8	40207	dungeon.are	standing	100	1	-	kill	foe	Your slash MASSACRES the septopus! [-49] // Your slash MANGLES the septopus! [-54] // The septopus is DEAD!!	-	+
+1797048403	cmd	Astarte	8	40208	dungeon.are	standing	100	0	-	south		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.  The water here hides sudden	-	+
+1797048405	got	Astarte	8	40208	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of the sea-horse
+1797048405	coin	Astarte	8	40208	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	1967459446
+1797048405	cmd	Astarte	8	40208	dungeon.are	standing	98	1	-	kill	foe	Your slash *** DEMOLISHES *** the sea-horse! [-59] // The sea-horse is DEAD!! // You receive 100 experience points.	-	+
+1797048409	cmd	Astarte	8	40209	dungeon.are	standing	100	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A temple hall knee-deep in water	-	+
+1797048410	level	Astarte	9	40209	dungeon.are	8	9	W	1	18099	73	kill
+1797048410	got	Astarte	9	40209	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of the ixitxachitl
+1797048410	coin	Astarte	9	40209	dungeon.are	+2	loot	autoloot	corpse of the ixitxachitl	1967459448
+1797048410	cmd	Astarte	9	40209	dungeon.are	standing	99	27	-	kill	foe	Your slash *** DEMOLISHES *** the ixitxachitl! [-59] // The ixitxachitl is DEAD!! // You receive 134 experience points.	-	+
