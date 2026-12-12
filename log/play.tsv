@@ -46638,3 +46638,25 @@
 1797048017	cmd	Astarte	3	2401	dresden.are	standing	100	0	-	north		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
 1797048019	cmd	Astarte	3	2401	dresden.are	standing	100	0	-	spellup		She is already standing right here.	-	-
 1797048025	cmd	Astarte	3	2401	dresden.are	standing	100	0	-	look	hermie	Hermie is the reason Herbie is always running late.  Where he tears around // the world patching people up one emergency at a time, she picked a spot, // put her feet down, and started keeping a list.	-	+
+1797048027	cmd	Astarte	3	2401	dresden.are	standing	100	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1797048027	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=1 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=20 mobs_fought=19 secs=900
+1797048029	rare-passed	Astarte	3	2404	dresden.are	hermie	98	1548	12	left
+1797048029	cmd	Astarte	3	2404	dresden.are	standing	100	0	-	south		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797048030	cmd	Astarte	3	2404	dresden.are	standing	100	0	-	restore	self	Astarte restored.	-	-
+1797048031	cmd	Astarte	3	2427	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797048032	cmd	Astarte	3	4201	dresden.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797048032	cmd	Astarte	3	4202	dresden.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797048034	cmd	Astarte	3	4207	dresden.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797048035	area	Astarte	3	3700	school.are	dresden.are	school.are	32	up
+1797048035	achieved	Astarte	3	3700	school.are	visit-mud-school	5	635	up
+1797048035	cmd	Astarte	3	3700	school.are	standing	100	0	-	up		                    ACHIEVEMENT EARNED // Back to School  +5 points // Find the entrance to Mud School.	-	+
+1797048037	cmd	Astarte	3	3700	school.are	standing	100	0	-	open	south	Ok.	-	-
+1797048037	cmd	Astarte	3	3744	school.are	standing	100	0	-	south		North Wall of Arena //   You are in the Arena.  Remember, if you wish to get out of this Arena, just // go up.  Ceilings can barely be seen in this huge Arena.  You feel as if you are	-	+
+1797048039	coin	Astarte	3	3744	school.are	+2	loot	autoloot	corpse of the boar	1967458366
+1797048039	cmd	Astarte	3	3744	school.are	standing	100	1	-	kill	b	Your slash MANGLES the boar! [-56] // The boar is DEAD!! // You receive 1232 experience points (616 of them rested).	-	+
+1797048044	level	Astarte	4	3744	school.are	3	4	W	1	8340	80	kill
+1797048044	coin	Astarte	4	3744	school.are	+2	loot	autoloot	corpse of the fox	1967458368
+1797048044	cmd	Astarte	4	3744	school.are	standing	100	24	-	kill	fo	Your slash *** DEVASTATES *** the fox! [-61] // The fox is DEAD!! // You receive 1108 experience points (554 of them rested).	-	+
+1797048047	cmd	Astarte	4	3744	school.are	standing	93	0	-	spells		You know no spells.	-	-
+1797048048	coin	Astarte	4	3744	school.are	+2	loot	autoloot	corpse of the boar	1967458370
+1797048048	cmd	Astarte	4	3744	school.are	standing	93	1	-	kill	bo	Your slash MANGLES the boar! [-56] // The boar is DEAD!! // You receive 1138 experience points (569 of them rested).	-	+
