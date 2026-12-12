@@ -46736,3 +46736,38 @@
 1797048181	cmd	Astarte	5	39800	dungeon.are	standing	81	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 114 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 157 (6 of the 300 a day allows earned today).  Bount	-	+
 1797048184	cmd	Astarte	5	40160	dungeon.are	standing	81	11	-	dungeon	start	Found for you: Fine gloves. // About the same as an empty slot. // Found for you: a cape of Branani.	-	+
 1797048184	cmd	Astarte	5	40160	dungeon.are	standing	81	0	-	wear	torc	You do not have that item.	-	-
+1797048186	cmd	Astarte	5	40160	dungeon.are	standing	81	0	-	autolist		   action     status // autoassist     OFF // autoexit       ON	-	+
+1797048186	cmd	Astarte	5	40160	dungeon.are	standing	81	0	-	spells		You know no spells.	-	-
+1797048187	cmd	Astarte	5	40160	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (0/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1797048188	cmd	Astarte	5	40160	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797048190	cmd	Astarte	5	40161	dungeon.are	standing	81	0	-	east		A forgotten shrine //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.  A shrine of pale stone glows	-	+
+1797048191	got	Astarte	5	40161	dungeon.are	39823	a Fine hauberk	armor	5	510	autoloot	corpse of the triton archer
+1797048191	coin	Astarte	5	40161	dungeon.are	+2	loot	autoloot	corpse of the triton archer	1967458376
+1797048191	cmd	Astarte	5	40161	dungeon.are	standing	81	1	-	kill	foe	Your slash *** DEVASTATES *** the triton archer! [-63] // The triton archer is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1797048195	cmd	Astarte	5	40162	dungeon.are	standing	81	0	-	east		A temple hall knee-deep in water //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Strands of black weed hang from the ceiling, dripping.	-	+
+1797048196	got	Astarte	5	40162	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the guardian naga
+1797048196	coin	Astarte	5	40162	dungeon.are	+2	loot	autoloot	corpse of the guardian naga	1967458378
+1797048196	cmd	Astarte	5	40162	dungeon.are	standing	81	1	-	kill	foe	Your slash *** DEVASTATES *** the guardian naga! [-62] // The guardian naga is DEAD!! // You receive 256 experience points (128 of them rested).	-	+
+1797048201	cmd	Astarte	5	40163	dungeon.are	standing	84	0	-	east		A Healing Room //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.  This is a healing	-	+
+1797048201	cmd	Astarte	5	40163	dungeon.are	standing	84	0	-	rested		You are rested: your kills earn double experience until 171 more is spent (8% of a level). // Quitting here would not let you rest -- try a healing room, the Temple, the altar or your recall point. // Each hour away banks 5% of a level, up	-	+
+1797048202	cmd	Astarte	5	40164	dungeon.are	standing	84	0	-	south		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.	-	+
+1797048203	got	Astarte	5	40164	dungeon.are	39828	Plain sleeves	armor	5	510	autoloot	corpse of the triton soldier
+1797048203	got	Astarte	5	40164	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the triton soldier
+1797048203	coin	Astarte	5	40164	dungeon.are	+2	loot	autoloot	corpse of the triton soldier	1967458380
+1797048203	cmd	Astarte	5	40164	dungeon.are	standing	84	1	-	kill	foe	Your slash *** DEVASTATES *** the triton soldier! [-61] // The triton soldier is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1797048207	cmd	Astarte	5	40165	dungeon.are	standing	85	0	-	south		A tidal cistern //   Shells crunch underfoot among the bones of drowned things.  The floor is // slick with green slime.	-	+
+1797048208	cmd	Astarte	5	40165	dungeon.are	standing	85	0	-	help	rested	RESTED 'REST XP' 'RESTED XP' // Syntax: rested // Quit somewhere a body could rest -- a safe room, a room that heals, the	-	+
+1797048209	got	Astarte	5	40165	dungeon.are	39824	a Sound circlet	armor	5	510	autoloot	corpse of A giant leech
+1797048209	got	Astarte	5	40165	dungeon.are	39837	a pale mana draught	potion	5	255	autoloot	corpse of A giant leech
+1797048209	coin	Astarte	5	40165	dungeon.are	+2	loot	autoloot	corpse of A giant leech	1967458382
+1797048209	cmd	Astarte	5	40165	dungeon.are	standing	85	1	-	kill	foe	Your slash *** DEVASTATES *** A giant leech! [-63] // A giant leech is DEAD!! // You receive 181 experience points (71 of them rested).	-	+
+1797048213	cmd	Astarte	5	40166	dungeon.are	standing	86	0	-	south		A flooded corridor //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.  The water here hides sudden drops and sharp	-	+
+1797048213	cmd	Astarte	5	40166	dungeon.are	standing	86	0	-	setrested		Usage: setrested <player> [hours | <N>h | <N>m | <N>% | full | clear] // Each rested hour equals 5% of a level (max 30 hours = 150%).	-	-
+1797048214	coin	Astarte	5	40166	dungeon.are	+2	loot	autoloot	corpse of the triton archer	1967458384
+1797048214	cmd	Astarte	5	40166	dungeon.are	standing	86	1	-	kill	foe	Your slash *** DEVASTATES *** the triton archer! [-61] // The triton archer is DEAD!! // You receive 110 experience points.	-	+
+1797048218	cmd	Astarte	5	40167	dungeon.are	standing	87	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A tidal cistern	-	+
+1797048219	cmd	Astarte	5	40167	dungeon.are	standing	86	13	-	setrested	self full	Set Astarte's rested experience to 3000 XP (150% of a level).	-	-
+1797048220	got	Astarte	5	40167	dungeon.are	39820	a Keen spear of the Bear	weapon	5	1020	autoloot	corpse of the sea-horse
+1797048220	coin	Astarte	5	40167	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	1967458386
+1797048220	cmd	Astarte	5	40167	dungeon.are	standing	86	1	-	kill	foe	Your slash *** DEVASTATES *** the sea-horse! [-61] // The sea-horse is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1797048224	cmd	Astarte	5	40168	dungeon.are	standing	93	0	-	south		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.	-	+
