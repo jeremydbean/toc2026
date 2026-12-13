@@ -48618,3 +48618,25 @@
 1797121563	got	Alaric	57	4067	moria.are	86	an inert gelatinous cube	spell component	0	0	get	the floor
 1797121563	cmd	Alaric	57	4067	moria.are	standing	100	0	-	get	all	You get an inert gelatinous cube.	-	-
 1797121564	cmd	Alaric	57	4067	moria.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797121566	cmd	Alaric	57	4066	moria.are	standing	100	0	-	west		The maze //   You are in a maze of small damp tunnels. // [Exits: east south west]	-	-
+1797121566	cmd	Alaric	57	4069	moria.are	standing	100	0	-	south		The large cave //   You are in the northeast end of a large cave. To the north the // is a small damp tunnel.	-	+
+1797121567	cmd	Alaric	57	4071	moria.are	standing	100	0	-	south		The large cave //   You are in the southeast end of a large cave. To the east you // notice a small tunnel.	-	+
+1797121568	cmd	Alaric	57	4069	moria.are	standing	100	0	-	north		The large cave //   You are in the northeast end of a large cave. To the north the // is a small damp tunnel.	-	+
+1797121568	cmd	Alaric	57	4068	moria.are	standing	100	0	-	west		The large cave //   You are in the northwest end of a large cave. // [Exits: east south]	-	+
+1797121570	cmd	Alaric	57	4069	moria.are	standing	100	0	-	east		The large cave //   You are in the northeast end of a large cave. To the north the // is a small damp tunnel.	-	+
+1797121570	cmd	Alaric	57	4071	moria.are	standing	100	0	-	south		The large cave //   You are in the southeast end of a large cave. To the east you // notice a small tunnel.	-	+
+1797121571	cmd	Alaric	57	4070	moria.are	standing	100	0	-	west		The large cave //   You are in the southwest end of a large cave. // [Exits: north east]	-	+
+1797121571	cmd	Alaric	57	4071	moria.are	standing	100	0	-	east		The large cave //   You are in the southeast end of a large cave. To the east you // notice a small tunnel.	-	+
+1797121572	cmd	Alaric	57	4069	moria.are	standing	100	0	-	north		The large cave //   You are in the northeast end of a large cave. To the north the // is a small damp tunnel.	-	+
+1797121572	cmd	Alaric	57	4066	moria.are	standing	100	0	-	north		The maze //   You are in a maze of small damp tunnels. // [Exits: east south west]	-	-
+1797121573	cmd	Alaric	57	4067	moria.are	standing	100	0	-	east		The maze //   You are in a maze of small damp tunnels. // [Exits: west]	-	+
+1797121575	cmd	Alaric	57	4066	moria.are	standing	100	0	-	west		The maze //   You are in a maze of small damp tunnels. // [Exits: east south west]	-	-
+1797121575	cmd	Alaric	57	4065	moria.are	standing	100	0	-	west		The maze //   You are in a maze of small damp tunnels. // [Exits: east west]	-	+
+1797121576	cmd	Alaric	57	4062	moria.are	standing	100	0	-	west		The maze //   You are in a maze of small damp tunnels. // [Exits: north east]	-	+
+1797121576	laid	-	0	0	-	1006	herb	53	a huckleberry	29370	voyage.are	scatter
+1797121576	laid	-	0	0	-	1007	herb	39	a chervil leaf	29371	voyage.are	scatter
+1797121576	laid	-	0	0	-	1008	component	79	a glass container of cobwebs	20148	prison.are	scatter
+1797121576	cmd	Alaric	57	4057	moria.are	standing	100	0	-	north		The maze //   You are in a maze of small damp tunnels. // [Exits: east south]	-	+
+1797121577	cmd	Alaric	57	4058	moria.are	standing	100	0	-	east		The maze //   You are in a maze of small damp tunnels. // [Exits: south west]	-	+
+1797121579	cmd	Alaric	57	4063	moria.are	standing	100	0	-	south		The maze //   You are in a maze of small damp tunnels. // [Exits: north east]	-	-
+1797121580	cmd	Alaric	57	4064	moria.are	standing	100	0	-	east		The tunnel //   You are at the eastern end of a tunnel. // [Exits: west up]	-	+
