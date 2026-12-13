@@ -48464,3 +48464,18 @@
 1797120697	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
 1797120699	quest	Alaric	57	2497	dresden.are	ordinary	recover	25039	The Amulet of Soulcrusher	59	midennir.are	20
 1797120699	cmd	Alaric	57	2497	dresden.are	standing	100	15	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'A prized artifact - The Amulet of Soulcrusher - has gone missing!'	-	+
+1797120705	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797120705	cmd	Alaric	57	2404	dresden.are	standing	100	0	-	south		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797120705	cmd	Alaric	57	2427	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797120705	cmd	Alaric	57	2428	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797120706	cmd	Alaric	57	2429	dresden.are	standing	100	0	-	south		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1797120706	cmd	Alaric	57	2430	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797120706	cmd	Alaric	57	2431	dresden.are	standing	100	0	-	south		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797120706	cmd	Alaric	57	2431	dresden.are	standing	100	0	-	open	south	Ok.	-	-
+1797120707	cmd	Alaric	57	2432	dresden.are	standing	100	0	-	south		Outside the Southern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797120707	area	Alaric	57	3505	midennir.are	dresden.are	midennir.are	3209	south
+1797120707	cmd	Alaric	57	3505	midennir.are	standing	100	0	-	south		The Trail to Miden'nir //   You are in a light forest. A path leads south, but the passage to the // east is easy enough. To the west, smoke can be seen rising above the	-	+
+1797120708	laid	-	0	0	-	965	component	87	a vial of grey ooze	29010	korzath1.are	scatter
+1797120714	cmd	Alaric	57	3506	midennir.are	standing	100	0	-	east		The Miden'nir //   You are in a dark forest. To the east, mountains block passage. From // here, only the lighter forest to the west or south offer a way to travel.	-	+
+1797120716	cmd	Alaric	57	3509	midennir.are	standing	100	0	-	south		The Miden'nir //   The trees of Miden'nir are lush and green, hiding the evil that lurks // in these woods. The trees become too thick to the west, but you may go	-	+
+1797120717	cmd	Alaric	57	3512	midennir.are	standing	100	0	-	east		The Miden'nir //   The trees of Miden'nir are lush and green, hiding the evil that lurks // in these woods. You can go north toward the mountains, or west to the	-	+
