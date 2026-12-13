@@ -48917,3 +48917,17 @@
 1797121797	cmd	Alaric	57	4124	moria.are	standing	100	0	-	east		The cave //   You are in a light cave, from torches several feet above your // head fire lights the room. The cave continues to the east and north.	-	+
 1797121798	cmd	Alaric	57	4123	moria.are	standing	100	0	-	east		The cave //   You are in a light cave, from torches several feet above your // head fire lights the room. The cave continues to the north and west.	-	+
 1797121799	cmd	Alaric	57	4118	moria.are	standing	100	0	-	north		The cave //   You are in a light cave, from torches several feet above your // head fire lights the room. The cave continues to the west and south.	-	+
+1797121800	cmd	Alaric	57	4119	moria.are	standing	100	0	-	west		The cave //   You are in a light cave, from torches several feet above your // head fire lights the room. The cave continues to the east and south.	-	+
+1797121801	cmd	Alaric	57	4121	moria.are	standing	100	0	-	west		The secret tunnel //   You are in a secret tunnel that leads west, you feel evilness // approaching you as you continue west.	-	+
+1797121802	cmd	Alaric	57	4122	moria.are	standing	100	0	-	west		The secret chamber //   You are in a secret chamber, the room is filled with an evil // feeling.	-	+
+1797121803	cmd	Alaric	57	4117	moria.are	standing	100	0	-	north		The secret chamber //   You are in a secret chamber. // [Exits: south]	-	-
+1797121803	cmd	Alaric	57	4117	moria.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797121804	cmd	Alaric	57	4117	moria.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797121804	cmd	Alaric	57	4122	moria.are	standing	100	0	-	south		The secret chamber //   You are in a secret chamber, the room is filled with an evil // feeling.	-	+
+1797121804	cmd	Alaric	57	4122	moria.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797121805	cmd	Alaric	57	4122	moria.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797121805	cmd	Alaric	57	4122	moria.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797121806	area	Alaric	57	2497	dresden.are	moria.are	dresden.are	87	recall
+1797121806	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797121807	outcome	Alaric	57	2497	dresden.are	quest-failed	failure	abandoned	-	ordinary target=obj:25038 level=59 alive=1 area=moria.are there=0 streak=17
+1797121807	cmd	Alaric	57	2497	dresden.are	standing	100	7	-	aquest	ab	You tell Questor Thews that you are abandoning your quest. // Questor Thews says 'Very well, Alaric. Your quest obligation is lifted.' // Questor Thews says 'You had a streak of 17 in a row - all gone now!'	failure:abandoned	+
