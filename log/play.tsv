@@ -49031,3 +49031,26 @@
 1797124260	cmd	Alaric	57	30	connect.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
 1797124262	cmd	Alaric	57	31	connect.are	standing	100	0	-	nw		A Twisting Path //   You twist and turn your way thru a low set of hill's that lead up to the  // great peaks of the mountains. You notice that in these far northern 	-	+
 1797124263	cmd	Alaric	57	31	connect.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124265	cmd	Alaric	57	31	connect.are	standing	100	0	-	where	tree	You didn't find any tree.	-	-
+1797124267	cmd	Alaric	57	30	connect.are	standing	100	0	-	se		Forest Clearing //   The bleak oppression of the forest ends suddenly as you step out into a wide // glade. From here you can continue south, back into the forest, or northwest	-	+
+1797124268	area	Alaric	57	6137	haon.are	connect.are	haon.are	9	south
+1797124268	cmd	Alaric	57	6137	haon.are	standing	100	0	-	south		At the end of the trail through the deep, dark forest //   You are on a dusty trail leading through the deep, dark forest.  Ancient grey // trees loom all around you.  You see a forest clearing to the north of you.	-	+
+1797124269	cmd	Alaric	57	6137	haon.are	standing	100	0	-	where	tree	You didn't find any tree.	-	-
+1797124270	area	Alaric	57	5926	mid_ruin.are	haon.are	mid_ruin.are	2	south
+1797124270	cmd	Alaric	57	5926	mid_ruin.are	standing	100	0	-	south		A small entrance to the Midgaard Woods //   You just stepped on a small, dusty trail leading into the Midgaard Woods. // The sudden silence startles you ... the humming of the bees has stopped, as	-	+
+1797124276	cmd	Alaric	57	5926	mid_ruin.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124277	area	Alaric	57	6137	haon.are	mid_ruin.are	haon.are	7	north
+1797124277	cmd	Alaric	57	6137	haon.are	standing	100	0	-	north		At the end of the trail through the deep, dark forest //   You are on a dusty trail leading through the deep, dark forest.  Ancient grey // trees loom all around you.  You see a forest clearing to the north of you.	-	+
+1797124279	cmd	Alaric	57	6137	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124281	area	Alaric	57	30	connect.are	haon.are	connect.are	4	north
+1797124281	cmd	Alaric	57	30	connect.are	standing	100	0	-	north		Forest Clearing //   The bleak oppression of the forest ends suddenly as you step out into a wide // glade. From here you can continue south, back into the forest, or northwest	-	+
+1797124283	cmd	Alaric	57	30	connect.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124287	area	Alaric	57	6137	haon.are	connect.are	haon.are	6	south
+1797124287	cmd	Alaric	57	6137	haon.are	standing	100	0	-	south		At the end of the trail through the deep, dark forest //   You are on a dusty trail leading through the deep, dark forest.  Ancient grey // trees loom all around you.  You see a forest clearing to the north of you.	-	+
+1797124288	cmd	Alaric	57	6136	haon.are	standing	100	0	-	east		A dusty trail in the deep, dark forest //   You are on a dusty trail leading through the deep, dark forest.  Ancient, // grey trees loom everywhere.  The trail continues south and west.  A broad	-	+
+1797124288	cmd	Alaric	57	6142	haon.are	standing	100	0	-	east		Outside a cave in the deep, dark forest //   You are at the end of a broad, irregular path.  To the north is a very large // ominous-looking cave opening.  The trees here have many marks as if something	-	+
+1797124290	cmd	Alaric	57	6142	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124293	cmd	Alaric	57	6143	haon.are	standing	100	0	-	north		The cave of the Green Dragon //   You are in a big natural cave.  The floor is littered with bones of all sorts // and the stench is so massive that you could cut it with a knife.  The only	-	+
+1797124295	cmd	Alaric	57	6143	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124297	cmd	Alaric	57	6143	haon.are	standing	100	0	-	look	dr	This enormous winged serpent has dark green scales covering most of its // colossal body.  Numerous holes in its heavy wings tell of many fights as does // the nicks in the horns on its head.  It smells as disgusting as only dragons	-	+
+1797124298	cmd	Alaric	57	6143	haon.are	standing	100	0	-	fists	dr	You attack in an all consuming fury! // Your acid-slick fists of fury ^^^ DESTROYS ^^^ the huge, green dragon! [-98] // Your crackling fists of fury *** DEVASTATES *** the huge, green dragon! [-64]	-	+
