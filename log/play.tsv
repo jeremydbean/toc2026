@@ -49014,3 +49014,20 @@
 1797124237	laid	-	0	0	-	1081	herb	39	a chervil leaf	19162	rome.are	scatter
 1797124237	laid	-	0	0	-	1082	herb	41	a sprig of mistletoe	19110	rome.are	scatter
 1797124238	cmd	Alaric	57	6123	haon.are	standing	100	0	-	south		You need a boat to go there, or to fly.	-	-
+1797124247	cmd	Alaric	57	6125	haon.are	standing	100	0	-	west		A small path on the river bank in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Ancient grey // trees loom everywhere.  To the south you smell marsh gas.  The path continues	-	+
+1797124247	cmd	Alaric	57	6126	haon.are	standing	100	0	-	north		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way between huge, ancient trees standing // close on all sides.  The trail leads north and west, and to the south a frail	-	+
+1797124248	cmd	Alaric	57	6127	haon.are	standing	100	0	-	north		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way between huge, ancient trees // standing close on all sides.  The trail leads east and south.	-	+
+1797124250	cmd	Alaric	57	6127	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124251	cmd	Alaric	57	6126	haon.are	standing	100	0	-	south		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way between huge, ancient trees standing // close on all sides.  The trail leads north and west, and to the south a frail	-	+
+1797124251	cmd	Alaric	57	6128	haon.are	standing	100	0	-	west		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way east-west between huge, ancient // trees that stand close on all sides. Not a sound is to be heard.. everything	-	+
+1797124251	cmd	Alaric	57	6129	haon.are	standing	100	0	-	west		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way east-west between huge, ancient // trees that stand close on all sides. Not a sound is to be heard - everything	-	+
+1797124252	cmd	Alaric	57	6135	haon.are	standing	100	0	-	west		A dusty trail in the deep, dark forest //   You are on a dusty trail leading through the deep, dark forest.  Ancient grey // trees loom all around you.  The trail continues north and east.	-	+
+1797124253	cmd	Alaric	57	6136	haon.are	standing	100	0	-	north		A dusty trail in the deep, dark forest //   You are on a dusty trail leading through the deep, dark forest.  Ancient, // grey trees loom everywhere.  The trail continues south and west.  A broad	-	+
+1797124254	cmd	Alaric	57	6136	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124256	cmd	Alaric	57	6137	haon.are	standing	100	0	-	west		At the end of the trail through the deep, dark forest //   You are on a dusty trail leading through the deep, dark forest.  Ancient grey // trees loom all around you.  You see a forest clearing to the north of you.	-	+
+1797124258	cmd	Alaric	57	6137	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124259	area	Alaric	57	30	connect.are	haon.are	connect.are	38	north
+1797124259	cmd	Alaric	57	30	connect.are	standing	100	0	-	north		Forest Clearing //   The bleak oppression of the forest ends suddenly as you step out into a wide // glade. From here you can continue south, back into the forest, or northwest	-	+
+1797124260	cmd	Alaric	57	30	connect.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124262	cmd	Alaric	57	31	connect.are	standing	100	0	-	nw		A Twisting Path //   You twist and turn your way thru a low set of hill's that lead up to the  // great peaks of the mountains. You notice that in these far northern 	-	+
+1797124263	cmd	Alaric	57	31	connect.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
