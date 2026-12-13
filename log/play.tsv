@@ -48988,3 +48988,29 @@
 1797124199	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	wake		You are already standing.	-	-
 1797124200	quest	Alaric	57	2497	dresden.are	ordinary	kill	29403	a tall tree	17	world.are	20
 1797124200	cmd	Alaric	57	2497	dresden.are	standing	100	15	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'a tall tree has been declared an outlaw!'	-	+
+1797124217	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797124220	cmd	Alaric	57	2438	dresden.are	standing	100	0	-	run	w 7	Western Oak Tree Square. // [Exits: north east south west] // Temple Boulevard.	-	+
+1797124220	cmd	Alaric	57	2438	dresden.are	standing	100	0	-	open	gate	Ok.	-	-
+1797124221	area	Alaric	57	6000	haon.are	dresden.are	haon.are	2415	run
+1797124221	cmd	Alaric	57	6101	haon.are	standing	100	0	-	run	w 8	Outside the Western Gates of Dresden. // [Exits: north east west] // The edge of the forest	-	+
+1797124221	cmd	Alaric	57	6105	haon.are	standing	100	0	-	run	s 2	A small path in the deep, dark forest // [Exits: north south] // A small path in the deep, dark forest	-	+
+1797124221	cmd	Alaric	57	6106	haon.are	standing	100	0	-	west		A junction in the deep, dark forest //   You are by a junction where three paths meet.  Ancient grey trees tower above // you on all sides.  Paths lead east, south and west.	-	+
+1797124221	cmd	Alaric	57	6117	haon.are	standing	100	0	-	south		A junction in the deep, dark forest //   You are by a junction where three paths meet.  Ancient, grey trees seem to // observe you silently you from all sides.  Paths lead north, east and west.	-	+
+1797124222	cmd	Alaric	57	6116	haon.are	standing	100	0	-	west		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Giant, grey // trees loom ominously on all sides.  The path continues east and south.	-	+
+1797124222	cmd	Alaric	57	6115	haon.are	standing	100	0	-	south		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  You feel as // if the ancient trees observe you in watchful silence.  The path continues	-	+
+1797124222	cmd	Alaric	57	6122	haon.are	standing	100	0	-	run	w 2	A junction in the deep, dark forest // [Exits: north east west] // A small path in the deep, dark forest	-	+
+1797124222	cmd	Alaric	57	6123	haon.are	standing	100	0	-	run	s 2	A junction on the river bank in the deep, dark forest // [Exits: north east south west] // You need a boat to go there, or to fly.	-	-
+1797124223	cmd	Alaric	57	6125	haon.are	standing	100	0	-	run	w 4	A small path on the river bank in the deep, dark forest // [Exits: north east] // You slam into a wall!.	-	-
+1797124223	cmd	Alaric	57	6127	haon.are	resting	100	0	-	run	n 2	You stand up. // A narrow trail through the deep, dark forest // [Exits: north south west]	-	+
+1797124223	cmd	Alaric	57	6127	haon.are	standing	100	0	-	run	w 2	You slam into a wall!.	-	-
+1797124223	cmd	Alaric	57	6125	haon.are	resting	100	0	-	run	s 3	You stand up. // A narrow trail through the deep, dark forest // [Exits: north south west]	-	+
+1797124224	cmd	Alaric	57	6125	haon.are	resting	100	0	-	run	w 3	You stand up. // You slam into a wall!.	-	-
+1797124224	cmd	Alaric	57	6126	haon.are	resting	100	0	-	north		You stand up. // A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way between huge, ancient trees standing	-	+
+1797124224	cmd	Alaric	57	6126	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124227	cmd	Alaric	57	6125	haon.are	standing	100	0	-	south		A small path on the river bank in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Ancient grey // trees loom everywhere.  To the south you smell marsh gas.  The path continues	-	+
+1797124228	cmd	Alaric	57	6123	haon.are	standing	100	0	-	east		A junction on the river bank in the deep, dark forest //   You are by a junction where three paths meet.  Ancient, grey trees seem to // observe you silently you from all around.  To the south a dark river flows	-	+
+1797124233	cmd	Alaric	57	6123	haon.are	standing	100	0	-	jump	jaggerd	I see no jaggerd here.	-	-
+1797124235	cmd	Alaric	57	6123	haon.are	standing	100	0	-	jump	jagged	I see no jagged here.	-	-
+1797124237	laid	-	0	0	-	1081	herb	39	a chervil leaf	19162	rome.are	scatter
+1797124237	laid	-	0	0	-	1082	herb	41	a sprig of mistletoe	19110	rome.are	scatter
+1797124238	cmd	Alaric	57	6123	haon.are	standing	100	0	-	south		You need a boat to go there, or to fly.	-	-
