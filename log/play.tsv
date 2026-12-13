@@ -49130,3 +49130,27 @@
 1797124394	coin	Alaric	57	29448	world.are	+81	loot	autogold	corpse of a tall tree	33477881406
 1797124394	coin	Alaric	57	29448	world.are	+80000	loot	autogold	corpse of a tall tree	33477961406
 1797124397	cmd	Alaric	57	29448	world.are	standing	100	0	-	cast	te	You call forth the power of the earth!	-	-
+1797124400	cmd	Alaric	57	29495	world.are	standing	100	0	-	ne		The thick forest //   The tree density isn't as bad here.  You see a trail to the west. // [Exits: west southeast southwest]	-	-
+1797124400	cmd	Alaric	57	29496	world.are	standing	100	0	-	west		Above the City of Lud //   A large sign is attached to a stake that is planted firmly in the // ground here.  Down below is a city past a rushing river.  A dilapidated	-	+
+1797124401	area	Alaric	57	29501	lud.are	world.are	lud.are	31	jump
+1797124401	cmd	Alaric	57	29501	lud.are	standing	100	0	-	jump	chasm	You take a running start and jump over a jagged, black chasm! // The Steel Bridge //   Before you swings a rickety, twisted steel bridge standing over the river	-	+
+1797124402	cmd	Alaric	57	29501	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1797124403	cmd	Alaric	57	29501	lud.are	standing	100	0	-	aquest	co	There is no questmaster here.  Questor Thews waits at the very top of the great oak: // from the Oak Tree Square go UP four times.  AQUEST INFO works anywhere.	-	-
+1797124404	cmd	Alaric	57	29501	lud.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797124405	cmd	Alaric	57	29502	lud.are	standing	100	0	-	north		In the Water/On the Shore //   You swim through the freezing water of the river Send.  This place better // be worth exploring.  You carefully evade the wooden spears planted in the	-	+
+1797124406	cmd	Alaric	57	29502	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1797124410	cmd	Alaric	57	29502	lud.are	standing	100	0	-	jump	chasm	I see no chasm here.	-	-
+1797124411	cmd	Alaric	57	29502	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1797124412	cmd	Alaric	57	29502	lud.are	standing	100	0	-	look	sign	You look at the sign: //    |   BEWARE:  This area is for HEROES only.  Players on the lower end    | //    |            of this spectrum should turn back the way they came.       |	-	+
+1797124413	cmd	Alaric	57	29502	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1797124426	cmd	Alaric	57	29501	lud.are	standing	100	0	-	south		The Steel Bridge //   Before you swings a rickety, twisted steel bridge standing over the river // Send and leading to the remains of the desolate city known as LUD.  The	-	+
+1797124427	cmd	Alaric	57	29501	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1797124428	area	Alaric	57	29496	world.are	lud.are	world.are	27	jump
+1797124428	cmd	Alaric	57	29496	world.are	standing	100	0	-	jump	chasm	You take a running start and jump over a jagged black chasm! // Above the City of Lud //   A large sign is attached to a stake that is planted firmly in the	-	+
+1797124429	area	Alaric	57	2497	dresden.are	world.are	dresden.are	1	recall
+1797124429	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797124431	coin	Alaric	57	2497	dresden.are	+92477484	quests	aquest	-	33570438890
+1797124431	outcome	Alaric	57	2497	dresden.are	quest-complete	success	-	-	ordinary qp=3801->3801 offered=20 daily=4->4 coin=+92477484 kill=15412914 streak=0 level=57 target=-1
+1797124431	cmd	Alaric	57	2497	dresden.are	standing	100	34	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Here's your 92p 47g 74s 84c - well earned!'	success:-	+
+1797124433	cmd	Alaric	57	2497	dresden.are	standing	100	6	-	aquest	ga no	You safely collect 20 quest points.	-	-
+1797124436	laid	-	0	0	-	1096	herb	47	a sprig of saffron	17734	landoz.are	scatter
