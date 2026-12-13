@@ -48539,3 +48539,32 @@
 1797121503	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // Players found: 1	-	-
 1797121505	state	Alaric	57	2497	dresden.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=1083/1083 align=1000 exp=252749 coin=1366607092 bank=32030993313 qp=3801 prac=29 train=76 stash=93/350 remorts=3
 1797121505	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   324 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797121506	quest	Alaric	57	2497	dresden.are	ordinary	recover	25038	The Journal of Trinidad	59	moria.are	25
+1797121506	cmd	Alaric	57	2497	dresden.are	standing	100	23	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'Raiders stole The Journal of Trinidad from the realm!'	-	+
+1797121507	laid	-	0	0	-	991	component	66	a strand of hair	17036	ag.are	scatter
+1797121509	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797121509	cmd	Alaric	57	2404	dresden.are	standing	100	0	-	south		Southern Oak Tree Square. //   This is the Southern exit from Oak Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797121510	cmd	Alaric	57	2427	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797121510	cmd	Alaric	57	2428	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797121510	cmd	Alaric	57	2429	dresden.are	standing	100	0	-	south		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1797121510	cmd	Alaric	57	2430	dresden.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797121511	cmd	Alaric	57	2431	dresden.are	standing	100	0	-	south		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797121511	cmd	Alaric	57	2431	dresden.are	standing	100	0	-	open	south	Ok.	-	-
+1797121511	cmd	Alaric	57	2432	dresden.are	standing	100	0	-	south		Outside the Southern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797121511	area	Alaric	57	3505	midennir.are	dresden.are	midennir.are	765	south
+1797121511	cmd	Alaric	57	3505	midennir.are	standing	100	0	-	south		The Trail to Miden'nir //   You are in a light forest. A path leads south, but the passage to the // east is easy enough. To the west, smoke can be seen rising above the	-	+
+1797121512	cmd	Alaric	57	3506	midennir.are	standing	100	0	-	east		The Miden'nir //   You are in a dark forest. To the east, mountains block passage. From // here, only the lighter forest to the west or south offer a way to travel.	-	+
+1797121512	cmd	Alaric	57	3550	midennir.are	standing	100	0	-	east		At The Foot of The Dark Hills //   You find yourself at the foot of a range of dark hills that streach off to // the north. In the distance you can just make out the tops of mist covered	-	+
+1797121512	area	Alaric	57	18	connect.are	midennir.are	connect.are	1	north
+1797121512	cmd	Alaric	57	18	connect.are	standing	100	0	-	north		Entering the hills //   Small hills begin to form here in the northwestern corner of the great forest // of middenir. From here if you look you can see great mountains towering 	-	+
+1797121512	area	Alaric	57	4000	moria.are	connect.are	moria.are	0	north
+1797121512	cmd	Alaric	57	4000	moria.are	standing	100	0	-	north		The hills //   You are on a small bewildered path winding its way between the hills in // lack of better things to do. To the south you have a splendid view over the	-	+
+1797121514	cmd	Alaric	57	4001	moria.are	standing	100	0	-	north		The hills //   You are surrounded by dark and sinister hills. Although they seemed fairly // small from a distance you now get the feeling that they're closing in on you,	-	+
+1797121515	cmd	Alaric	57	4002	moria.are	standing	100	0	-	north		End of the path //   At this point the path has had enough. With a terrified shudder it cowers // to the ground, only staying here because you're standing on it. with a slight	-	+
+1797121515	cmd	Alaric	57	4010	moria.are	standing	100	0	-	north		The cave //   You are in a large cave. The ceiling is lost somewhere above the reach of // your light. The floor, however, is highly illuminated, your light flickering	-	+
+1797121516	cmd	Alaric	57	4011	moria.are	standing	100	0	-	north		The tunnel //   You squeeze your way through a small, narrow tunnel. The sharp-edged rocks // protruding from the walls threaten to scratch and cut you. 	-	+
+1797121516	cmd	Alaric	57	4014	moria.are	standing	100	0	-	north		The tunnel //   You are walking in a narrow tunnel. The walls are only roughly shaped, // sharp rocks protruding everywhere, even from the floor making you stumble in	-	+
+1797121517	cmd	Alaric	57	4013	moria.are	standing	100	0	-	west		The tunnel //   This tunnel, leading east-west, seems seldom used.  A thick layer of dust // covers the floor, making the air stuffy and dry. 	-	+
+1797121517	cmd	Alaric	57	4012	moria.are	standing	100	0	-	west		The tunnel //   You are in a part of the tunnel that looks uncannily like the rest except // that it goes in an east-north direction. To the north the tunnel widens into	-	+
+1797121517	cmd	Alaric	57	4012	moria.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797121517	cmd	Alaric	57	4012	moria.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
