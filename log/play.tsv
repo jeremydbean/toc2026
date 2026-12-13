@@ -49103,3 +49103,21 @@
 1797124363	cmd	Alaric	57	6122	haon.are	standing	100	0	-	run	w 2	A junction in the deep, dark forest // [Exits: north east west] // A small path in the deep, dark forest	-	+
 1797124363	area	Alaric	57	9774	newthalo.are	haon.are	newthalo.are	1	run
 1797124363	cmd	Alaric	57	9774	newthalo.are	standing	100	0	-	run	s 2	A junction on the river bank in the deep, dark forest // [Exits: north east south west] // On the Dark River	-	+
+1797124364	area	Alaric	57	5979	mid_ruin.are	newthalo.are	mid_ruin.are	1	run
+1797124364	cmd	Alaric	57	5977	mid_ruin.are	standing	100	0	-	run	w 4	On the Dark River // [Exits: east west southwest] // On the River	-	+
+1797124364	cmd	Alaric	57	5745	mid_ruin.are	standing	100	0	-	run	n 2	Levee // [Exits: north south] // Alley at Levee	-	+
+1797124364	cmd	Alaric	57	5725	mid_ruin.are	standing	100	0	-	run	w 2	The Dark Alley // [Exits: east west] // The Common Square	-	+
+1797124364	cmd	Alaric	57	5802	mid_ruin.are	standing	100	0	-	run	s 3	The Dump // [Exits: north south] // The South Bridge	-	+
+1797124367	cmd	Alaric	57	5801	mid_ruin.are	standing	100	0	-	west		Promenade //   The river gently flows west just north of here.  You notice that the river // has a pungent smell and it has a blood red tinge to it.  The promenade	-	+
+1797124367	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	west		Northwest end of Concourse //   You are at the concourse, the city wall is just west.  Looking at the wall // you see that there are lots of holes in the wall.  Also moss and vines seem	-	+
+1797124368	area	Alaric	57	10200	tritia.are	mid_ruin.are	tritia.are	4	west
+1797124368	cmd	Alaric	57	10200	tritia.are	standing	100	0	-	west		The beach //   Some crabs are searching for some food on the warm pink sand. // If you extend your sight to the sea, you can see a ship	-	+
+1797124368	area	Alaric	57	29501	lud.are	tritia.are	lud.are	0	north
+1797124368	cmd	Alaric	57	29501	lud.are	standing	100	0	-	north		The Steel Bridge //   Before you swings a rickety, twisted steel bridge standing over the river // Send and leading to the remains of the desolate city known as LUD.  The	-	+
+1797124370	area	Alaric	57	29496	world.are	lud.are	world.are	2	jump
+1797124370	cmd	Alaric	57	29496	world.are	standing	100	0	-	jump	chasm	You take a running start and jump over a jagged black chasm! // Above the City of Lud //   A large sign is attached to a stake that is planted firmly in the	-	+
+1797124377	cmd	Alaric	57	29495	world.are	standing	100	0	-	east		The thick forest //   The tree density isn't as bad here.  You see a trail to the west. // [Exits: west southeast southwest]	-	-
+1797124377	cmd	Alaric	57	29495	world.are	standing	100	0	-	scan		a scout                            -to the Southwest. // a tall tree                        -to the Southwest.	-	-
+1797124378	cmd	Alaric	57	29495	world.are	standing	100	0	-	steel		You lost your concentration.	-	-
+1797124380	cmd	Alaric	57	29495	world.are	standing	100	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797124384	cmd	Alaric	57	29495	world.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-

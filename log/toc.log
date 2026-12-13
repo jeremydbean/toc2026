@@ -383055,3 +383055,34 @@ Sun Dec 13 01:12:43 2026 :: Log Alaric [6122]: arrived (A small path in the deep
 Sun Dec 13 01:12:43 2026 :: Log Alaric [6122]: r s 2
 Sun Dec 13 01:12:43 2026 :: Log Alaric [6123]: arrived (A junction on the river bank in the deep, dark forest) from 6122
 Sun Dec 13 01:12:43 2026 :: Log Alaric [9774]: arrived (On the Dark River) from 6123
+Sun Dec 13 01:12:44 2026 :: Log Alaric [9774]: r w 4
+Sun Dec 13 01:12:44 2026 :: Log Alaric [9775]: arrived (On the Dark River) from 9774
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5979]: arrived (On the River) from 9775
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5978]: arrived (On the River) from 5979
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5977]: arrived (On the River) from 5978
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5977]: r n 2
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5749]: arrived (Levee) from 5977
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5745]: arrived (Alley at Levee) from 5749
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5745]: r w 2
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5726]: arrived (The Dark Alley) from 5745
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5725]: arrived (The Common Square) from 5726
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5725]: r s 3
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5730]: arrived (The Dump) from 5725
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5954]: arrived (The South Bridge) from 5730
+Sun Dec 13 01:12:44 2026 :: Log Alaric [5802]: arrived (Promenade) from 5954
+Sun Dec 13 01:12:47 2026 :: Log Alaric [5802]: w
+Sun Dec 13 01:12:47 2026 :: Log Alaric [5801]: arrived (Promenade) from 5802
+Sun Dec 13 01:12:47 2026 :: Log Alaric [5801]: w
+Sun Dec 13 01:12:47 2026 :: Log Alaric [5800]: arrived (Northwest end of Concourse) from 5801
+Sun Dec 13 01:12:48 2026 :: Log Alaric [5800]: w
+Sun Dec 13 01:12:48 2026 :: Log Alaric [10200]: arrived (The beach) from 5800
+Sun Dec 13 01:12:48 2026 :: Log Alaric [10200]: n
+Sun Dec 13 01:12:48 2026 :: Log Alaric [29501]: arrived (The Steel Bridge) from 10200
+Sun Dec 13 01:12:50 2026 :: Log Alaric [29501]: jump chasm
+Sun Dec 13 01:12:50 2026 :: Log Alaric [29496]: arrived (Above the City of Lud) from 29501
+Sun Dec 13 01:12:57 2026 :: Log Alaric [29496]: e
+Sun Dec 13 01:12:57 2026 :: Log Alaric [29495]: arrived (The thick forest) from 29496
+Sun Dec 13 01:12:57 2026 :: Log Alaric [29495]: scan
+Sun Dec 13 01:12:58 2026 :: Log Alaric [29495]: steel
+Sun Dec 13 01:13:00 2026 :: Log Alaric [29495]: steel
+Sun Dec 13 01:13:04 2026 :: Log Alaric [29495]: iron
