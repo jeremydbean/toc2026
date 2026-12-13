@@ -48451,3 +48451,16 @@
 1797120507	laid	-	0	0	-	960	herb	49	a pomegranate	15076	campus.are	scatter
 1797120580	laid	-	0	0	-	961	component	65	a dragon's scale	9918	valhalla.are	scatter
 1797120653	laid	-	0	0	-	962	herb	48	an alfalfa sprout	71	limbo.are	scatter
+1797120679	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	wake		You are already standing.	-	-
+1797120685	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	wake		You are already standing.	-	-
+1797120685	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797120689	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	affect		You are not affected by any spells.	-	-
+1797120690	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Oak Tree Square.	-	+
+1797120694	cmd	Alaric	57	2401	dresden.are	standing	100	0	-	group		Alaric's group: // [57 Monk ] Alaric           1494/1494 hp 2825/2825 mana 1083/1083 mv 252749 xp	-	-
+1797120696	cmd	Alaric	57	2410	dresden.are	standing	100	0	-	up		Climbing the Oak Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1797120696	cmd	Alaric	57	2411	dresden.are	standing	100	0	-	up		Up in the Oak Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1797120696	cmd	Alaric	57	2414	dresden.are	standing	100	0	-	up		Top of the oak tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1797120696	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797120697	cmd	Alaric	57	2497	dresden.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
+1797120699	quest	Alaric	57	2497	dresden.are	ordinary	recover	25039	The Amulet of Soulcrusher	59	midennir.are	20
+1797120699	cmd	Alaric	57	2497	dresden.are	standing	100	15	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'A prized artifact - The Amulet of Soulcrusher - has gone missing!'	-	+
