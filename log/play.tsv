@@ -49215,3 +49215,10 @@
 1797124904	cmd	Kyrus	55	29003	korzath1.are	standing	100	28	-	stash	link alaric	Linked.  You and Alaric now share a stash.	-	-
 1797124906	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	look		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
 1797124909	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	inventory		You are carrying: //      (Humming) a half-man's axe //      (Glowing) Scythe of the Grim Reaper	-	+
+1797124910	cmd	Kyrus	55	29003	korzath1.are	standing	100	0	-	group		Kyrus's group: // [55 W] Kyrus            2472/2472 hp 1688/1688 mana  151/1472 mv 202084 xp	-	-
+1797124916	census	-	0	0	-	herbs=108/150 components=59/100 eggs=0 coin_piles=10	herbs_held=0 components_held=1 players=1	laid=20 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=22 mobs_fought=4 secs=900
+1797124917	area	Kyrus	55	4207	dresden.are	korzath1.are	dresden.are	20	recall
+1797124917	cmd	Kyrus	55	4207	dresden.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797124920	cmd	Kyrus	55	4208	dresden.are	standing	100	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1797124921	sightings	Kyrus	55	4208	dresden.are	mob	4202:1/0/0 4201:1/0/0
+1797124921	session	Kyrus	55	4208	dresden.are	quit	24s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	7 commands	0 refused	coin: none	spent on: none	exp: none
