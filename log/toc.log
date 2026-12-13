@@ -383430,3 +383430,7 @@ Sun Dec 13 05:04:59 2026 :: Connection guard: 147.185.133.24 closed before a pas
 Sun Dec 13 05:04:59 2026 :: Connection guard: the resolver could not look up 147.185.133.24's name; asked again in 300 seconds at the earliest.
 Sun Dec 13 05:06:56 2026 :: Connection guard: last hour 2 closed without a word, 0 refused, 0 new characters refused, 0 newly paused; 2 addresses paused and 0 refused now, 18 active player addresses.
 Sun Dec 13 05:10:23 2026 :: Connection guard: 23.31.96.97 closed without a word (an MSSP poll; not counted).
+Sun Dec 13 05:18:35 2026 :: Sock.sinaddr:  45.74.28.138 (tls)
+Sun Dec 13 05:18:35 2026 :: EOF encountered on read.
+Sun Dec 13 05:18:45 2026 :: Connection guard: 45.74.28.138 closed before a password prompt (strike 1 of 6 in 6 hours).
+Sun Dec 13 05:18:45 2026 :: Connection guard: the resolver could not look up 45.74.28.138's name; asked again in 300 seconds at the earliest.
