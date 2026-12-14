@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797281789
+LogO 1797281834
 Vers 4
 Prom ~
 Race elf~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 46553
+Plyd 46598
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1219 424 38
-MeleeRatio 787 424
+SkillDamage 1211 425 38
+MeleeRatio 826 425
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
@@ -41,10 +41,10 @@ DRenown 473 473 0 20801 82 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 8 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  998 1035 1508 1831 322 322
+HMV  965 1035 1193 1831 322 322
 NewGold 167
 NewPlat 4774
-NewCopp 1038
+NewCopp 1119
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 468
+AchKills 469
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797281789
+LastOut  1797281834
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1828
-Exp  85288
+Exp  85388
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 882 1662 322
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -443,14 +443,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'haste'  37  11   4   2    2097152          0
-AffD 'sanctuary'  37   3   0   0        128          0
-AffD 'giant strength'  34  21   4   1          0          0
-AffD 'stone skin'  32  21 -40  17          0          0
-AffD 'shield'  33  29 -20  17          0          0
-AffD 'armor'  32   8 -20  17          0          0
-AffD 'bless'  34  13  -4  24          0          0
-AffD 'bless'  32  13   4  18          0          0
+AffD 'haste'  37  10   4   2    2097152          0
+AffD 'sanctuary'  37   2   0   0        128          0
+AffD 'giant strength'  34  20   4   1          0          0
+AffD 'stone skin'  31  20 -40  17          0          0
+AffD 'shield'  33  28 -20  17          0          0
+AffD 'armor'  32   7 -20  17          0          0
+AffD 'bless'  33  12  -4  24          0          0
+AffD 'bless'  32  12   4  18          0          0
 End
 
 #O
@@ -1447,7 +1447,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 399
+Time 398
 Cost 283161
 Cond 100
 Repd 0
@@ -1751,6 +1751,39 @@ ExDe rimecharm torc rare provenance~ Rimecharm, a torc, item level 38.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281664000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain armguards common~
+ShD  Plain armguards~
+Desc Plain armguards lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain armguards common provenance~ Plain armguards, item level 38.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281814000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
