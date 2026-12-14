@@ -49817,3 +49817,17 @@
 1797272520	cmd	Luciano	27	40006	dungeon.are	standing	91	0	-	east		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Every sound // is muffled, as if the cold swallows it.	-	+
 1797272520	cmd	Luciano	27	40006	dungeon.are	standing	91	0	-	kill	foe	Your punch scratches the giant. [-2] // The giant dodges your attack. // Your punch scratches the giant. [-4]	-	-
 1797272523	cmd	Luciano	27	40006	dungeon.are	fighting	90	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the giant! [-85]	-	-
+1797272526	cmd	Luciano	27	40006	dungeon.are	fighting	88	0	fight	cast	'lightning bolt'	Your lightning bolt === OBLITERATES === the giant! [-129]	-	-
+1797272529	level	Luciano	28	40006	dungeon.are	27	28	M	0	61629	-1	cast
+1797272529	got	Luciano	28	40006	dungeon.are	39830	the Hoarfrost mantle	armor	28	1714944	autoloot	corpse of the giant
+1797272529	achieved	Luciano	28	40006	dungeon.are	loot-epic	20	605	autoloot
+1797272529	coin	Luciano	28	40006	dungeon.are	+1	loot	autoloot	corpse of the giant	4730296763
+1797272529	coin	Luciano	28	40006	dungeon.are	+46	loot	cast	corpse of the giant	4730296809
+1797272529	cmd	Luciano	28	40006	dungeon.are	fighting	88	34	fight	cast	'lightning bolt'	Your lightning bolt === OBLITERATES === the giant! [-146] // The giant is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1797272532	cmd	Luciano	28	40006	dungeon.are	standing	88	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (6/16 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 5), 1530 experience, 0 quest points.	-	+
+1797272532	cmd	Luciano	28	40006	dungeon.are	standing	88	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797272532	cmd	Luciano	28	40007	dungeon.are	standing	88	0	-	east		The shore of a frozen lake //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797272533	cmd	Luciano	28	40007	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1797272534	cmd	Luciano	28	40007	dungeon.are	standing	88	0	-	kill	foe	A glaze wolf dodges your attack. // A glaze wolf parries your attack. // Your punch misses a glaze wolf. [-0]	-	-
+1797272536	cmd	Luciano	28	40007	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a glaze wolf! [-65]	-	-
+1797272539	cmd	Luciano	28	40007	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-167]	-	-
