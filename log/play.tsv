@@ -52292,3 +52292,36 @@
 1797278571	cmd	Luciano	37	40294	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The pirate! [-151]	-	-
 1797278574	cmd	Luciano	37	40294	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast MASSACRES The pirate! [-50]	-	-
 1797278577	cmd	Luciano	37	40294	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The pirate! [-234]	-	-
+1797278580	cmd	Luciano	37	40294	dungeon.are	fighting	66	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The pirate! [-231]	-	-
+1797278583	cmd	Luciano	37	40294	dungeon.are	fighting	66	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The pirate! [-94]	-	-
+1797278586	coin	Luciano	37	40294	dungeon.are	+1	loot	autoloot	corpse of The pirate	4734506288
+1797278586	coin	Luciano	37	40294	dungeon.are	+72	loot	cast	corpse of The pirate	4734506360
+1797278586	cmd	Luciano	37	40294	dungeon.are	fighting	60	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The pirate! [-200] // The pirate is DEAD!! // You receive 71 experience points.	-	+
+1797278589	cmd	Luciano	37	40294	dungeon.are	standing	60	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (16/27 cleared), 71 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797278589	cmd	Luciano	37	40294	dungeon.are	standing	60	0	-	get	key	Key: you can't carry that many items.	-	-
+1797278589	cmd	Luciano	37	40295	dungeon.are	standing	60	0	-	north		A storeroom of plunder //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797278591	cmd	Luciano	37	40296	dungeon.are	standing	60	0	-	north		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797278592	cmd	Luciano	37	40296	dungeon.are	standing	60	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-94]	-	-
+1797278595	cmd	Luciano	37	40296	dungeon.are	fighting	54	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The midshipman! [-65]	-	-
+1797278598	cmd	Luciano	37	40297	dungeon.are	fighting	54	0	fight	flee		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797278598	cmd	Luciano	37	40297	dungeon.are	standing	54	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (16/27 cleared), 71 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797278599	cmd	Luciano	37	40297	dungeon.are	standing	54	0	-	kill	foe	Your stab wounds The angry pirate. [-17] // Your stab misses The angry pirate. [-0] // The angry pirate dodges your attack.	-	+
+1797278602	cmd	Luciano	37	40297	dungeon.are	fighting	54	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The angry pirate! [-220]	-	-
+1797278604	cmd	Luciano	37	40297	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797278607	cmd	Luciano	37	40297	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-102]	-	-
+1797278610	cmd	Luciano	37	40297	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** The angry pirate! [-58]	-	-
+1797278613	cmd	Luciano	37	40297	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The angry pirate! [-182]	-	-
+1797278616	got	Luciano	37	40297	dungeon.are	39831	a Battleworn sash	armor	37	566322	autoloot	corpse of The angry pirate
+1797278616	coin	Luciano	37	40297	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	4734506361
+1797278616	cmd	Luciano	37	40297	dungeon.are	fighting	69	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-103] // The angry pirate is DEAD!! // You receive 69 experience points.	-	+
+1797278619	cmd	Luciano	37	40297	dungeon.are	standing	69	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (17/27 cleared), 71 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797278619	cmd	Luciano	37	40297	dungeon.are	standing	69	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797278620	cmd	Luciano	37	40296	dungeon.are	standing	100	0	-	south		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797278621	cmd	Luciano	37	40296	dungeon.are	standing	100	0	-	kill	foe	The midshipman parries your attack. // Your stab misses The midshipman. [-0] // The midshipman parries your attack.	-	-
+1797278624	cmd	Luciano	37	40296	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The midshipman! [-165]	-	-
+1797278626	cmd	Luciano	37	40296	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The midshipman! [-220]	-	-
+1797278629	coin	Luciano	37	40296	dungeon.are	+1	loot	autoloot	corpse of The midshipman	4734506362
+1797278629	coin	Luciano	37	40296	dungeon.are	+78	loot	cast	corpse of The midshipman	4734506440
+1797278629	cmd	Luciano	37	40296	dungeon.are	fighting	81	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The midshipman! [-209] // The midshipman is DEAD!! // You receive 66 experience points.	-	+
+1797278632	cmd	Luciano	37	40296	dungeon.are	fighting	82	0	fight	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (18/27 cleared), 71 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797278632	cmd	Luciano	37	40296	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The midshipman! [-75]	-	-
