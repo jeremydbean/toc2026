@@ -55401,3 +55401,22 @@
 1797288661	cmd	Luciano	43	40006	dungeon.are	standing	96	0	-	east		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  The // floor slopes gently downward, worn smooth by a thousand funerals.  Old	-	+
 1797288662	cmd	Luciano	43	40006	dungeon.are	standing	96	0	-	cast	'acid blast' foe	Your acid blast DISEMBOWELS the Death knight! [-42]	-	-
 1797288664	cmd	Luciano	43	40006	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Death knight! [-198]	-	-
+1797288667	cmd	Luciano	43	40006	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Death knight! [-69]	-	-
+1797288670	cmd	Luciano	43	40006	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast maims the Death knight! [-36]	-	-
+1797288673	cmd	Luciano	43	40006	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Death knight! [-244]	-	-
+1797288675	cmd	Luciano	43	40006	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Death knight! [-77]	-	-
+1797288678	cmd	Luciano	43	40006	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Death knight! [-88]	-	-
+1797288681	cmd	Luciano	43	40006	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast MASSACRES the Death knight! [-52]	-	-
+1797288684	got	Luciano	43	40006	dungeon.are	39825	Cracked legguards	armor	43	658158	autoloot	corpse of the Death knight
+1797288684	coin	Luciano	43	40006	dungeon.are	+2	loot	autoloot	corpse of the Death knight	4811440640
+1797288684	coin	Luciano	43	40006	dungeon.are	+92	loot	cast	corpse of the Death knight	4811440732
+1797288684	cmd	Luciano	43	40006	dungeon.are	fighting	96	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Death knight! [-166] // The Death knight is DEAD!! // You receive 100 experience points.	-	+
+1797288687	cmd	Luciano	43	40006	dungeon.are	standing	96	0	-	dungeon		Ossuary of the Drowned Kings (Nightmare 2), floor 1 of 5 at level 43 (4/23 cleared), 126 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 6.625), 438 experience, 0 quest points.	-	+
+1797288687	cmd	Luciano	43	40007	dungeon.are	standing	96	0	-	east		You choke and gag on noxious fumes that fill the air. // A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  A draught	-	+
+1797288688	cmd	Luciano	43	40008	dungeon.are	standing	96	0	-	east		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797288689	cmd	Luciano	43	40008	dungeon.are	standing	96	0	-	cast	'acid blast' foe	Your acid blast >>> ANNIHILATES <<< the lost soul! [-213]	-	-
+1797288691	cmd	Luciano	43	40008	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the lost soul! [-74]	-	-
+1797288694	cmd	Luciano	43	40008	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the lost soul! [-268]	-	-
+1797288695	laid	-	0	0	-	882	component	80	a glass encased wing of a fairy	24596	abyss.are	scatter
+1797288697	cmd	Luciano	43	40008	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the lost soul! [-137]	-	-
+1797288700	cmd	Luciano	43	40008	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast decimates the lost soul! [-26]	-	-
