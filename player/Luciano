@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797278395
+LogO 1797278442
 Vers 4
 Prom ~
 Race elf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 43159
+Plyd 43206
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1285 387 37
-MeleeRatio 896 387
+SkillDamage 1256 389 37
+MeleeRatio 798 389
 Scro 22
 Room 39800
 Dungeon 32 1797275649 0 0 2027
 DRenown 452 452 0 20801 61 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 7 -
 DMastery forge 1
 DMastery frost 1
-HMV  930 1030 1369 1655 316 316
+HMV  768 1030 1028 1655 316 316
 NewGold 354
 NewPlat 4730
-NewCopp 12359
+NewCopp 12513
 NewSilv 9534
 BankCP 0
 IntTime 1797221555
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 431
+AchKills 433
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -113,7 +113,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797278395
+LastOut  1797278442
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -125,7 +125,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1724
-Exp  81697
+Exp  81884
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 876 1595 316
-Cond 0 13 13
+Cond 0 12 12
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -433,14 +433,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'haste'  36  11   4   2    2097152          0
-AffD 'giant strength'  36  36   4   1          0          0
-AffD 'stone skin'  36  36 -40  17          0          0
-AffD 'sanctuary'  34   2   0   0        128          0
-AffD 'bless'  31  24  -4  24          0          0
-AffD 'bless'  33  24   4  18          0          0
-AffD 'shield'  31  26 -20  17          0          0
-AffD 'armor'  32   7 -20  17          0          0
+AffD 'haste'  35  10   4   2    2097152          0
+AffD 'giant strength'  35  35   4   1          0          0
+AffD 'stone skin'  35  35 -40  17          0          0
+AffD 'sanctuary'  34   1   0   0        128          0
+AffD 'bless'  31  23  -4  24          0          0
+AffD 'bless'  33  23   4  18          0          0
+AffD 'shield'  31  25 -20  17          0          0
+AffD 'armor'  32   6 -20  17          0          0
 End
 
 #O
@@ -2953,6 +2953,39 @@ ExDe redhand vestment set epic provenance~ the Redhand vestment, item level 36.
 Quality: epic; made for a mage.
 Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797277879001.
 One of The Redhand Cloaks.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name plain mantle common~
+ShD  a Plain mantle~
+Desc A Plain mantle lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain mantle common provenance~ a Plain mantle, item level 37.
+Quality: common; made for a mage.
+Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797278427000.
 ~
 End
 
