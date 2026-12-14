@@ -51441,3 +51441,19 @@
 1797275968	cmd	Luciano	34	40224	dungeon.are	standing	87	0	-	south		Alas, you cannot go that way.	-	-
 1797275969	cmd	Luciano	34	40242	dungeon.are	standing	87	0	-	east		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
 1797275970	cmd	Luciano	34	40242	dungeon.are	standing	87	0	-	cast	'acid blast' foe	Your acid blast === OBLITERATES === The bucaneer! [-130]	-	-
+1797275973	cmd	Luciano	34	40242	dungeon.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast MUTILATES The bucaneer! [-40]	-	-
+1797275976	cmd	Luciano	34	40242	dungeon.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The bucaneer! [-115]	-	-
+1797275978	cmd	Luciano	34	40242	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The bucaneer! [-180]	-	-
+1797275981	cmd	Luciano	34	40242	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS The bucaneer! [-43]	-	-
+1797275984	cmd	Luciano	34	40242	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The bucaneer! [-79]	-	-
+1797275987	cmd	Luciano	34	40242	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast MUTILATES The bucaneer! [-37]	-	-
+1797275990	cmd	Luciano	34	40242	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast MUTILATES The bucaneer! [-38]	-	-
+1797275993	coin	Luciano	34	40242	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	4731252333
+1797275993	coin	Luciano	34	40242	dungeon.are	+74	loot	cast	corpse of The bucaneer	4731252407
+1797275993	cmd	Luciano	34	40242	dungeon.are	fighting	78	1	fight	cast	'acid blast'	Your acid blast MANGLES The bucaneer! [-55] // The bucaneer is DEAD!! // You receive 137 experience points.	-	+
+1797275996	cmd	Luciano	34	40242	dungeon.are	standing	78	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (8/22 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 6.25), 5957 experience, 194 quest points.	-	+
+1797275996	cmd	Luciano	34	40224	dungeon.are	standing	78	0	-	west		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797275996	cmd	Luciano	34	40225	dungeon.are	standing	78	0	-	west		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797275997	cmd	Luciano	34	40225	dungeon.are	standing	78	0	-	kill	foe	Your stab misses The sleepy pirate. [-0] // Your stab misses The sleepy pirate. [-0] // The sleepy pirate dodges your attack.	-	+
+1797276000	cmd	Luciano	34	40225	dungeon.are	fighting	76	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-196]	-	-
+1797276003	cmd	Luciano	34	40225	dungeon.are	fighting	76	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-154]	-	-
