@@ -53828,3 +53828,11 @@
 1797282784	cmd	Luciano	40	40047	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (18/23 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 6.4375), 4771 experience, 99 quest points.	-	+
 1797282784	cmd	Luciano	40	40048	dungeon.are	standing	100	0	-	south		A smoking corridor //   The stink of sulphur hangs heavy here.  Black glass crunches underfoot // where the rock once ran like water.  Vents in the floor hiss with	-	+
 1797282784	cmd	Luciano	40	40049	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A hall of black glass	-	+
+1797282785	cmd	Luciano	40	40049	dungeon.are	standing	99	0	-	kill	foe	The Great Red Dragon dodges your attack. // The Great Red Dragon dodges your attack. // The Great Red Dragon parries your attack.	-	+
+1797282788	cmd	Luciano	40	40049	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-205]	-	-
+1797282791	cmd	Luciano	40	40049	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-138]	-	-
+1797282794	state	Luciano	40	40049	dungeon.are	lvl=40 hp=1050/1050 mana=1818/1985 mv=334/334 align=0 exp=88138 coin=4775681876 bank=0 qp=1927 prac=63 train=30 stash=65/500 remorts=0
+1797282794	cmd	Luciano	40	40049	dungeon.are	fighting	100	0	fight	score		| Name:      Luciano | Level:           40 | Class:     Mage | // | Played:   13 hours | Sex:           Male | Guild:     Mage | // | Age:      17 years | Race:           Elf | Castle:    None |	-	+
+1797282794	cmd	Luciano	40	40049	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-126]	-	-
+1797282797	cmd	Luciano	40	40049	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-66]	-	-
+1797282799	cmd	Luciano	40	40049	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-75]	-	-
