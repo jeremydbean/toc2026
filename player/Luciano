@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797283543
+LogO 1797283596
 Vers 4
 Prom ~
 Race elf~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 48307
+Plyd 48360
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1528 472 41
-MeleeRatio 1006 472
+SkillDamage 1493 473 41
+MeleeRatio 975 473
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
-DRenown 487 487 0 20801 96 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 10 -
+DRenown 494 494 0 20801 103 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 11 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  604 1091 552 2003 340 340
+HMV  754 1091 212 2003 340 340
 NewGold 525
 NewPlat 4774
-NewCopp 5048
+NewCopp 5137
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 516
+AchKills 517
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -115,7 +115,7 @@ Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
 Achv rare-elite 1796695095
 AchCount dungeon-runs 3
-AchCount dungeon-floors 19
+AchCount dungeon-floors 20
 AchCount dungeon-bosses 3
 AchCount dungeon-epics 4
 AchCount dungeon-hard 1
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797283543
+LastOut  1797283596
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -134,8 +134,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2046
-Exp  90748
+QuestPnts 2151
+Exp  91051
 Act  66812
 AfBy 2097664
 Comm 24576
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 906 1823 340
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -445,13 +445,13 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'haste'  40  11   4   2    2097152          0
-AffD 'giant strength'  41  39   4   1          0          0
-AffD 'stone skin'  41  39 -40  17          0          0
-AffD 'bless'  39  33  -5  24          0          0
-AffD 'bless'  37  33   5  18          0          0
-AffD 'armor'  34   7 -20  17          0          0
-AffD 'shield'  25   1 -20  17          0          0
+AffD 'haste'  40  10   4   2    2097152          0
+AffD 'giant strength'  41  38   4   1          0          0
+AffD 'stone skin'  41  38 -40  17          0          0
+AffD 'bless'  39  32  -5  24          0          0
+AffD 'bless'  36  32   5  18          0          0
+AffD 'armor'  33   6 -20  17          0          0
+AffD 'shield'  24   0 -20  17          0          0
 End
 
 #O
@@ -1797,7 +1797,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 371
+Time 370
 Cost 283161
 Cond 100
 Repd 0
@@ -2307,18 +2307,21 @@ ExDe champions stiletto sage magic provenance~ a Champion's stiletto of the Sage
 End
 
 #O
-Vnum 39837
+Vnum 39828
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name cracked vambraces junk~
+ShD  Cracked vambraces~
+Desc Cracked vambraces lie here.~
 Wear -1
 Lev  41
-Cost 313773
+Cost 627546
 Cond 100
 Repd 0
-Val  41 33 -1 -1 1
-Spell 1 'cure critical'
+Val  4 4 4 4 0
+ExDe cracked vambraces junk provenance~ Cracked vambraces, item level 41.
+Quality: junk; made for a monk.
+Found by Luciano on floor 3 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797283584000.
+~
 End
 
 #STASH
