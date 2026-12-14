@@ -52413,3 +52413,37 @@
 1797279004	cmd	Luciano	37	40298	dungeon.are	standing	79	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (22/27 cleared), 65 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
 1797279004	cmd	Luciano	37	40299	dungeon.are	standing	79	0	-	east		A cellar of stolen crates //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1797279005	cmd	Luciano	37	40299	dungeon.are	standing	79	0	-	put	all.junk bag	You put a Battleworn sash in Hermione's beaded handbag. // You put a Rusted hauberk in Hermione's beaded handbag. // You put Frayed greaves in Hermione's beaded handbag.	-	+
+1797279006	cmd	Luciano	37	40299	dungeon.are	standing	79	0	-	kill	foe	Your stab misses the captain. [-0] // The captain dodges your attack. // The captain dodges your attack.	-	+
+1797279008	cmd	Luciano	37	40299	dungeon.are	fighting	79	0	fight	inventory		You are carrying: //      the Marauder's Map // ( 3) a tarnished vault key	-	+
+1797279009	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the captain! [-102]	-	-
+1797279011	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	put	all.common bag	You put a Sound breastplate in Hermione's beaded handbag. // You put a Plain mantle in Hermione's beaded handbag. // You put Plain sabatons in Hermione's beaded handbag.	-	+
+1797279012	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the captain! [-70]	-	-
+1797279014	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	put	all.gem bag	You put a flawless sapphire in Hermione's beaded handbag. // You put a cut diamond in Hermione's beaded handbag. // You put a flawless gloomstone in Hermione's beaded handbag.	-	+
+1797279015	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the captain! [-233]	-	-
+1797279017	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the captain! [-205]	-	-
+1797279020	state	Luciano	37	40299	dungeon.are	lvl=37 hp=826/1060 mana=429/1655 mv=309/316 align=0 exp=82793 coin=4736156666 bank=0 qp=1724 prac=55 train=27 stash=65/500 remorts=0
+1797279020	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	score		| Name:      Luciano | Level:          37 | Class:      Mage | // | Played:   12 hours | Sex:          Male | Guild:      Mage | // | Age:      17 years | Race:          Elf | Castle:     None |	-	+
+1797279020	cmd	Luciano	37	40299	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the captain! [-81]	-	-
+1797279023	got	Luciano	37	40299	dungeon.are	39837	a strong mana draught	potion	37	283161	autoloot	corpse of the captain
+1797279023	coin	Luciano	37	40299	dungeon.are	+1	loot	autoloot	corpse of the captain	4736156667
+1797279023	coin	Luciano	37	40299	dungeon.are	+74	loot	cast	corpse of the captain	4736156741
+1797279023	cmd	Luciano	37	40299	dungeon.are	fighting	74	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the captain! [-240] // The captain is DEAD!! // You receive 55 experience points.	-	+
+1797279026	cmd	Luciano	37	40299	dungeon.are	standing	74	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (23/27 cleared), 64 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797279026	cmd	Luciano	37	40299	dungeon.are	standing	74	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797279027	cmd	Luciano	37	40298	dungeon.are	standing	74	0	-	west		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797279028	cmd	Luciano	37	40299	dungeon.are	standing	74	0	-	east		A cellar of stolen crates //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797279029	cmd	Luciano	37	40300	dungeon.are	standing	74	0	-	east		A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797279030	cmd	Luciano	37	40300	dungeon.are	standing	74	0	-	cast	'acid blast' foe	Your acid blast === OBLITERATES === The bucaneer! [-128]	-	-
+1797279033	cmd	Luciano	37	40300	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The bucaneer! [-83]	-	-
+1797279036	cmd	Luciano	37	40300	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The bucaneer! [-206]	-	-
+1797279039	cmd	Luciano	37	40300	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast mauls The bucaneer. [-22]	-	-
+1797279041	cmd	Luciano	37	40300	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The bucaneer! [-105]	-	-
+1797279044	cmd	Luciano	37	40300	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The bucaneer! [-132]	-	-
+1797279047	got	Luciano	37	40300	dungeon.are	39829	a Sturdy shield	armor	37	566322	autoloot	corpse of The bucaneer
+1797279047	coin	Luciano	37	40300	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	4736156742
+1797279047	coin	Luciano	37	40300	dungeon.are	+76	loot	cast	corpse of The bucaneer	4736156818
+1797279047	cmd	Luciano	37	40300	dungeon.are	fighting	69	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The bucaneer! [-206] // The bucaneer is DEAD!! // You receive 53 experience points.	-	+
+1797279050	cmd	Luciano	37	40300	dungeon.are	standing	69	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (24/27 cleared), 64 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797279050	cmd	Luciano	37	40301	dungeon.are	standing	69	0	-	east		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797279051	cmd	Luciano	37	40301	dungeon.are	standing	69	0	-	kill	foe	The captain dodges your attack. // The captain parries your attack. // The captain parries your attack.	-	-
+1797279054	cmd	Luciano	37	40301	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the captain! [-43]	-	-
