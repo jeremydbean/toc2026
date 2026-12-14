@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797284294
+LogO 1797284341
 Vers 4
 Prom ~
 Race elf~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 49058
+Plyd 49105
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1410 495 42
-MeleeRatio 1055 495
+SkillDamage 1399 497 42
+MeleeRatio 1091 497
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
@@ -41,10 +41,10 @@ DRenown 494 494 0 20801 103 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 11 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  997 1070 1741 2080 346 346
+HMV  888 1070 1402 2080 346 346
 NewGold 900
 NewPlat 4774
-NewCopp 7071
+NewCopp 7251
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 539
+AchKills 541
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797284294
+LastOut  1797284341
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2151
-Exp  93871
+Exp  94127
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 915 1878 346
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -445,14 +445,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  41  10   0   0        128          0
-AffD 'haste'  42  13   4   2    2097152          0
-AffD 'armor'  41  18 -20  17          0          0
-AffD 'shield'  37  37 -20  17          0          0
-AffD 'giant strength'  40  25   4   1          0          0
-AffD 'stone skin'  39  25 -40  17          0          0
-AffD 'bless'  37  19  -5  24          0          0
-AffD 'bless'  32  19   5  18          0          0
+AffD 'sanctuary'  41   9   0   0        128          0
+AffD 'haste'  42  12   4   2    2097152          0
+AffD 'armor'  40  17 -20  17          0          0
+AffD 'shield'  37  36 -20  17          0          0
+AffD 'giant strength'  40  24   4   1          0          0
+AffD 'stone skin'  39  24 -40  17          0          0
+AffD 'bless'  37  18  -5  24          0          0
+AffD 'bless'  32  18   5  18          0          0
 End
 
 #O
@@ -1798,7 +1798,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 357
+Time 356
 Cost 283161
 Cond 100
 Repd 0
@@ -2258,7 +2258,7 @@ ExtF 192
 Wear 10
 Lev  41
 Cost 3765276
-Cond 100
+Cond 96
 Repd 0
 AffD 'socket' 317 -1 -10 0 0 0
 Affect -1 41 -1 2 3 0 0
@@ -2772,6 +2772,39 @@ Affect -1 42 -1 2 3 0 0
 ExDe gloommantle cloak rare provenance~ Gloommantle, a cloak, item level 42.
 Quality: rare; made for a mage.
 Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284277000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name battleworn amulet junk~
+ShD  a Battleworn amulet~
+Desc A Battleworn amulet lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe battleworn amulet junk provenance~ a Battleworn amulet, item level 42.
+Quality: junk; made for a mage.
+Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284319000.
 ~
 End
 
