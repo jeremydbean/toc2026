@@ -50890,3 +50890,20 @@
 1797274895	cmd	Luciano	33	40176	dungeon.are	standing	93	0	-	dungeon		Blackrook Hold (Hard), floor 1 of 5 at level 32 (16/18 cleared), 133 min left. // The stair down is in A smugglers' stair going down, 7 rooms away: head south from here, then go DOWN. // This run: +1.0 levels (cap 6.25), 2293 experience, 9	-	+
 1797274896	cmd	Luciano	33	40176	dungeon.are	standing	93	0	-	wear	breas	You wear Warding gloves of Breas on your hands.	-	-
 1797274896	cmd	Luciano	33	40177	dungeon.are	standing	91	0	-	north		A Healing Room //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.  This is a	-	+
+1797274897	cmd	Luciano	33	40160	dungeon.are	standing	91	0	-	north		The foot of the hidden stair //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  The trapdoor	-	+
+1797274898	cmd	Luciano	33	40161	dungeon.are	standing	91	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797274900	cmd	Luciano	33	40162	dungeon.are	standing	91	0	-	east		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797274901	cmd	Luciano	33	40162	dungeon.are	standing	91	0	-	kill	foe	Your stab misses The sleepy pirate. [-0] // Your stab misses The sleepy pirate. [-0] // Your stab misses The sleepy pirate. [-0]	-	-
+1797274904	cmd	Luciano	33	40162	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The sleepy pirate! [-227]	-	-
+1797274906	cmd	Luciano	33	40162	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-193]	-	-
+1797274909	cmd	Luciano	33	40162	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The sleepy pirate! [-144]	-	-
+1797274912	got	Luciano	33	40162	dungeon.are	39837	a strong healing draught	potion	33	252549	autoloot	corpse of The sleepy pirate
+1797274912	coin	Luciano	33	40162	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	4731250306
+1797274912	coin	Luciano	33	40162	dungeon.are	+64	loot	cast	corpse of The sleepy pirate	4731250370
+1797274912	cmd	Luciano	33	40162	dungeon.are	fighting	91	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-189] // The sleepy pirate is DEAD!! // You receive 100 experience points.	-	+
+1797274915	cmd	Luciano	33	40162	dungeon.are	standing	91	0	-	dungeon		Blackrook Hold (Hard), floor 1 of 5 at level 32 (17/18 cleared), 133 min left. // The stair down is in A smugglers' stair going down, 7 rooms away: head east from here, then go DOWN. // This run: +1.1 levels (cap 6.25), 2393 experience, 97	-	+
+1797274915	cmd	Luciano	33	40163	dungeon.are	standing	91	0	-	east		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797274917	cmd	Luciano	33	40179	dungeon.are	standing	91	0	-	south		A forgotten shrine //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.  A shrine of	-	+
+1797274918	cmd	Luciano	33	40179	dungeon.are	standing	91	0	-	cast	'acid blast' foe	Your acid blast *** DEVASTATES *** the gangster! [-80]	-	-
+1797274921	cmd	Luciano	33	40179	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the gangster! [-180]	-	-
+1797274923	cmd	Luciano	33	40179	dungeon.are	fighting	91	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
