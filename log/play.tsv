@@ -54195,3 +54195,32 @@
 1797283369	cmd	Luciano	41	40074	dungeon.are	standing	72	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 3 of 5 at level 40 (13/23 cleared), 93 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds 	-	+
 1797283369	cmd	Luciano	41	40075	dungeon.are	standing	72	0	-	west		A smoking corridor //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
 1797283369	cmd	Luciano	41	40075	dungeon.are	standing	72	0	-	west		Alas, you cannot go that way.	-	-
+1797283370	cmd	Luciano	41	40076	dungeon.are	standing	72	0	-	north		You choke and gag on noxious fumes that fill the air. // A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass	-	+
+1797283372	cmd	Luciano	41	40076	dungeon.are	standing	72	0	-	kill	foe	A hellhound parries your attack. // Your pound misses a hellhound. [-0] // A hellhound dodges your attack.	-	+
+1797283374	cmd	Luciano	41	40076	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a hellhound! [-63]	-	-
+1797283377	cmd	Luciano	41	40076	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-114]	-	-
+1797283380	cmd	Luciano	41	40076	dungeon.are	fighting	67	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797283382	cmd	Luciano	41	40076	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a hellhound! [-138]	-	-
+1797283385	cmd	Luciano	41	40076	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast MANGLES a hellhound! [-56]	-	-
+1797283388	cmd	Luciano	41	40076	dungeon.are	fighting	63	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-85]	-	-
+1797283391	cmd	Luciano	41	40076	dungeon.are	fighting	63	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-213]	-	-
+1797283394	cmd	Luciano	41	40076	dungeon.are	fighting	59	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-98]	-	-
+1797283397	got	Luciano	41	40076	dungeon.are	39832	a Fine armband	armor	41	627546	autoloot	corpse of a hellhound
+1797283397	coin	Luciano	41	40076	dungeon.are	+1	loot	autoloot	corpse of a hellhound	4779263411
+1797283397	coin	Luciano	41	40076	dungeon.are	+88	loot	cast	corpse of a hellhound	4779263499
+1797283397	cmd	Luciano	41	40076	dungeon.are	fighting	54	2	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-105] // A hellhound is DEAD!! // You receive 115 experience points.	-	+
+1797283400	cmd	Luciano	41	40076	dungeon.are	standing	54	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 3 of 5 at level 40 (14/23 cleared), 92 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds 	-	+
+1797283401	cmd	Luciano	41	40076	dungeon.are	standing	54	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797283401	cmd	Luciano	41	40076	dungeon.are	standing	87	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797283402	cmd	Luciano	41	40077	dungeon.are	standing	100	0	-	north		A cavern of ash //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797283403	cmd	Luciano	41	40077	dungeon.are	standing	100	0	-	kill	foe	A hellhound dodges your attack. // Your pound misses a hellhound. [-0] // Your pound misses a hellhound. [-0]	-	+
+1797283406	cmd	Luciano	41	40077	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a hellhound! [-199]	-	-
+1797283409	cmd	Luciano	41	40077	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to a hellhound! [-292]	-	-
+1797283411	cmd	Luciano	41	40077	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-117]	-	-
+1797283414	got	Luciano	41	40077	dungeon.are	39828	Nightguard of Mahn-Tor	armor	41	3765276	autoloot	corpse of a hellhound
+1797283414	coin	Luciano	41	40077	dungeon.are	+1	loot	autoloot	corpse of a hellhound	4779263500
+1797283414	coin	Luciano	41	40077	dungeon.are	+82	loot	cast	corpse of a hellhound	4779263582
+1797283414	cmd	Luciano	41	40077	dungeon.are	fighting	100	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-233] // A hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797283417	cmd	Luciano	41	40077	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 3 of 5 at level 40 (15/23 cleared), 92 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds 	-	+
+1797283417	cmd	Luciano	41	40078	dungeon.are	standing	100	0	-	north		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797283418	cmd	Luciano	41	40078	dungeon.are	standing	100	0	-	kill	foe	The flaming beast from hell parries your attack. // The flaming beast from hell parries your attack.	-	-
