@@ -755,6 +755,30 @@ test("remembers the healing room from room text or Dungeon.Room and walks back t
   yes(has(b.take(), "sleep"), "sleeps once back in the healing room")
 end)
 
+test("picks up loose floor gear and draughts and wears floor upgrades", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 4, floor = 1, floors = 4, rooms = {
+    { num = 40001, kind = "entry" },
+  } })
+  b.ap:line("There is no shrine here.")
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mana = 100, maxmana = 100 })
+  b.room(40001, { e = 40002 })
+  b.ap:line("     A strong healing draught lies here.")
+  b.ap:line("     A rare iron helm lies here.")
+  b.take()
+
+  b.tick(2)
+  eq(b.take()[1], "get all", "picks up loose floor loot")
+  b.ap:line("You get a rare iron helm.")
+  b.ap:line("Upgrade: a rare iron helm (+3 armor).")
+  yes(has(b.take(), "wear helm"), "wears upgrade picked up from the floor")
+
+  -- Does not loop get all in the same room.
+  b.tick(2)
+  eq(b.take()[1], "e", "moves on after looting the floor once")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

@@ -230,6 +230,8 @@ function AP:reset_floor()
   self.key_here = nil
   self.chest_here = nil
   self.chests_looted = {}
+  self.floor_loot_here = nil
+  self.floor_looted = {}
   self.kinds = {}           -- num -> kind from Dungeon.Map/Room
   self.bad = {}             -- "num:dir" -> failures
   self.shrine_done = false
@@ -716,6 +718,13 @@ function AP:line(text)
     if self.room and not (self.chests_looted and self.chests_looted[self.room]) then
       self.chest_here = self.room
     end
+  elseif self:in_dungeon() and self.cfg.loot and self.room
+      and not (self.floor_looted and self.floor_looted[self.room])
+      and (has(text, " lies here") or has(text, " lies on the ground")
+           or has(text, "A pile of ") and has(text, " coins."))
+      and not has(text:lower(), "corpse")
+      and not has(text:lower(), "pamphlet") then
+    self.floor_loot_here = self.room
   elseif has(text, "It is locked.") or has(text, "You lack the key.") then
     self:move_failed(true)
   elseif has(text, "Alas, you cannot go that way.") then
@@ -736,6 +745,8 @@ function AP:line(text)
   elseif string.match(text, "^You get .+ from ") and not string.match(text, "^You get %d+ %a+ coins?")
       and not string.match(text, "^You get %d+ %a+ coins? from") then
     self.last_item = string.match(text, "^You get (.+) from ")
+  elseif string.match(text, "^You get .+%.$") and not string.match(text, "^You get %d+ %a+ coins?") then
+    self.last_item = string.match(text, "^You get (.+)%.$")
   elseif string.match(text, "^Upgrade: ") and self.last_item then
     -- A dungeon piece better than what is worn: put it on (WEAR swaps a
     -- wielded weapon too). Its last word is one of its names.
@@ -1289,6 +1300,17 @@ function AP:decide_dungeon(now)
     self.key_here = nil
     self:say("picking up the vault key.")
     self:send("get key")
+    self:wait(1)
+    return
+  end
+
+  -- Pick up loose floor loot (gear, draughts, scrolls, stones, coins) once per room.
+  if self.cfg.loot and self.floor_loot_here and self.floor_loot_here == self.room
+      and not (self.floor_looted and self.floor_looted[self.room]) then
+    self.floor_looted = self.floor_looted or {}
+    self.floor_looted[self.room] = true
+    self.floor_loot_here = nil
+    self:send("get all")
     self:wait(1)
     return
   end
