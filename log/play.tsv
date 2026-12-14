@@ -51932,3 +51932,31 @@
 1797277621	got	Luciano	36	40273	dungeon.are	39825	Mireguard greaves	armor	35	2142840	get	an iron-bound chest
 1797277621	coin	Luciano	36	40273	dungeon.are	+1600000	loot	get	an iron-bound chest	4732854567
 1797277621	cmd	Luciano	36	40273	dungeon.are	standing	66	0	-	get	all chest	You get Superior gauntlets of Elestair from an iron-bound chest. // Not an upgrade: -4% toughness over Warding gloves of Breas. // You get Mireguard greaves from an iron-bound chest.	-	+
+1797277622	cmd	Luciano	36	40266	dungeon.are	standing	66	0	-	south		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797277623	cmd	Luciano	36	40259	dungeon.are	standing	66	0	-	east		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797277624	cmd	Luciano	36	40258	dungeon.are	standing	66	0	-	north		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797277626	cmd	Luciano	36	40254	dungeon.are	standing	66	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A watch post	-	+
+1797277627	cmd	Luciano	36	40250	dungeon.are	standing	65	0	-	north		The foot of the hidden stair //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.  The trapdoor	-	+
+1797277629	cmd	Luciano	36	40251	dungeon.are	standing	65	0	-	west		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797277630	cmd	Luciano	36	40251	dungeon.are	standing	65	0	-	kill	foe	Your stab misses The swashbuckler. [-0] // Your stab misses The swashbuckler. [-0] // The swashbuckler parries your attack.	-	-
+1797277633	cmd	Luciano	36	40251	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The swashbuckler! [-154]	-	-
+1797277636	cmd	Luciano	36	40251	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast devastates The swashbuckler! [-30]	-	-
+1797277638	cmd	Luciano	36	40251	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The swashbuckler! [-208]	-	-
+1797277641	cmd	Luciano	36	40251	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast MANGLES The swashbuckler! [-53]	-	-
+1797277644	got	Luciano	36	40251	dungeon.are	39833	a Moth-eaten ring	armor	36	551016	autoloot	corpse of The swashbuckler
+1797277644	coin	Luciano	36	40251	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	4732854568
+1797277644	coin	Luciano	36	40251	dungeon.are	+76	loot	cast	corpse of The swashbuckler	4732854644
+1797277644	cmd	Luciano	36	40251	dungeon.are	fighting	62	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The swashbuckler! [-221] // The swashbuckler is DEAD!! // You receive 107 experience points.	-	+
+1797277647	cmd	Luciano	36	40251	dungeon.are	standing	62	0	-	dungeon		Blackrook Hold (Hard), floor 4 of 5 at level 35 (16/24 cleared), 87 min left. // This floor's (Guardian) still holds the stair down. // This run: +4.3 levels (cap 6.25), 9369 experience, 319 quest points.	-	+
+1797277647	cmd	Luciano	36	40255	dungeon.are	standing	62	0	-	west		You choke and gag on noxious fumes that fill the air. // A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797277648	cmd	Luciano	36	40255	dungeon.are	standing	62	0	-	kill	foe	Your stab misses The pirate. [-0] // Your stab misses The pirate. [-0] // The pirate dodges your attack.	-	+
+1797277650	cmd	Luciano	36	40255	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast MANGLES The pirate! [-55]	-	-
+1797277653	cmd	Luciano	36	40255	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The pirate! [-212]	-	-
+1797277656	cmd	Luciano	36	40255	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The pirate! [-216]	-	-
+1797277659	cmd	Luciano	36	40255	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast decimates The pirate! [-28]	-	-
+1797277662	cmd	Luciano	36	40255	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast injures The pirate. [-14]	-	-
+1797277665	cmd	Luciano	36	40255	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The pirate! [-70]	-	-
+1797277668	coin	Luciano	36	40255	dungeon.are	+1	loot	autoloot	corpse of The pirate	4732854645
+1797277668	coin	Luciano	36	40255	dungeon.are	+74	loot	cast	corpse of The pirate	4732854719
+1797277668	cmd	Luciano	36	40255	dungeon.are	fighting	63	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The pirate! [-230] // The pirate is DEAD!! // You receive 100 experience points.	-	+
+1797277671	cmd	Luciano	36	40255	dungeon.are	standing	63	0	-	dungeon		Blackrook Hold (Hard), floor 4 of 5 at level 35 (17/24 cleared), 87 min left. // This floor's (Guardian) still holds the stair down. // This run: +4.3 levels (cap 6.25), 9469 experience, 319 quest points.	-	+
