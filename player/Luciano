@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797283414
+LogO 1797283494
 Vers 4
 Prom ~
 Race elf~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 48178
+Plyd 48258
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1318 469 41
-MeleeRatio 1038 469
+SkillDamage 1528 472 41
+MeleeRatio 1006 472
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
@@ -41,10 +41,10 @@ DRenown 487 487 0 20801 96 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 10 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  1091 1091 899 2003 340 340
+HMV  922 1091 941 2003 340 340
 NewGold 525
 NewPlat 4774
-NewCopp 4799
+NewCopp 5048
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 513
+AchKills 516
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,13 +117,13 @@ Achv rare-elite 1796695095
 AchCount dungeon-runs 3
 AchCount dungeon-floors 19
 AchCount dungeon-bosses 3
-AchCount dungeon-epics 3
+AchCount dungeon-epics 4
 AchCount dungeon-hard 1
 AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797283414
+LastOut  1797283494
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -135,9 +135,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2046
-Exp  90448
+Exp  90748
 Act  66812
-AfBy 640
+AfBy 2097664
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -174,9 +174,9 @@ Save  -16
 Alig  0
 Hit   15
 Dam   12
-ACs -18 -18 -18 -18
+ACs -58 -58 -58 -58
 Attr 12 15 13 14 11 9
-AMod 0 6 5 1 3 0
+AMod 4 6 5 5 3 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  is a testing bot. [*AFK*]~
 TitleSet 1
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 906 1823 340
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -445,11 +445,13 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  40   0   0   0        128          0
-AffD 'bless'  39  35  -5  24          0          0
-AffD 'bless'  37  35   5  18          0          0
-AffD 'armor'  35   9 -20  17          0          0
-AffD 'shield'  25   3 -20  17          0          0
+AffD 'haste'  40  12   4   2    2097152          0
+AffD 'giant strength'  41  40   4   1          0          0
+AffD 'stone skin'  41  40 -40  17          0          0
+AffD 'bless'  39  34  -5  24          0          0
+AffD 'bless'  37  34   5  18          0          0
+AffD 'armor'  35   8 -20  17          0          0
+AffD 'shield'  25   2 -20  17          0          0
 End
 
 #O
@@ -1795,7 +1797,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 373
+Time 372
 Cost 283161
 Cond 100
 Repd 0
@@ -2243,6 +2245,80 @@ ExDe fine armband common provenance~ a Fine armband, item level 41.
 Quality: common; made for a mage.
 Found by Luciano on floor 3 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797283397000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name nightguard mahn-tor armguards epic~
+ShD  Nightguard of Mahn-Tor~
+Desc Nightguard of Mahn-Tor lie here.~
+ExtF 192
+Wear -1
+Lev  41
+Cost 3765276
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -10 0 0 0
+Affect -1 41 -1 2 3 0 0
+Affect -1 41 -1 -6 17 0 0
+ExDe nightguard mahn-tor armguards epic provenance~ Nightguard of Mahn-Tor, item level 41.
+Quality: epic; made for a mage.
+Found by Luciano on floor 3 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797283414000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine ring common~
+ShD  a Fine ring~
+Desc A Fine ring lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine ring common provenance~ a Fine ring, item level 41.
+Quality: common; made for a warrior.
+Found by Luciano on floor 3 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797283452000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name champions stiletto sage magic~
+ShD  a Champion's stiletto of the Sage~
+Desc A Champion's stiletto of the Sage lies here.~
+ExtF 64
+Wear -1
+Lev  41
+Cost 1255092
+Cond 100
+Repd 0
+Val  2 4 11 2 0
+Affect -1 41 -1 2 3 0 0
+ExDe champions stiletto sage magic provenance~ a Champion's stiletto of the Sage, item level 41.
+Quality: magic; made for a mage.
+Found by Luciano on floor 3 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797283470000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  41
+Cost 313773
+Cond 100
+Repd 0
+Val  41 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
