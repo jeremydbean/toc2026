@@ -53903,3 +53903,20 @@
 1797282902	cmd	Luciano	40	40052	dungeon.are	standing	64	0	-	wear	oak	You stop using sabatons of Devota. // You wear Grim sandals of the Oak on your feet.	-	-
 1797282903	cmd	Luciano	40	40039	dungeon.are	standing	62	0	-	east		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
 1797282904	cmd	Luciano	40	40038	dungeon.are	standing	62	0	-	north		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797282906	cmd	Luciano	40	40038	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the red dragon! [-246]	-	-
+1797282909	cmd	Luciano	40	40038	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the red dragon! [-239]	-	-
+1797282912	got	Luciano	40	40038	dungeon.are	39837	a strong mana draught	potion	40	306120	autoloot	corpse of the red dragon
+1797282912	coin	Luciano	40	40038	dungeon.are	+1	loot	autoloot	corpse of the red dragon	4777472049
+1797282912	coin	Luciano	40	40038	dungeon.are	+78	loot	cast	corpse of the red dragon	4777472127
+1797282912	cmd	Luciano	40	40038	dungeon.are	fighting	62	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the red dragon! [-240] // The red dragon is DEAD!! // You receive 100 experience points.	-	+
+1797282915	cmd	Luciano	40	40038	dungeon.are	standing	62	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (21/23 cleared), 100 min left. // The stair down is in A stair going down, 12 rooms away: head south from here, then go DOWN. // This run: +2.4 levels (cap 6.4375), 5274 exper	-	+
+1797282915	cmd	Luciano	40	40037	dungeon.are	standing	62	0	-	west		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1797282916	cmd	Luciano	40	40037	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast MANGLES the hellhound! [-55]	-	-
+1797282919	cmd	Luciano	40	40037	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-169]	-	-
+1797282922	cmd	Luciano	40	40036	dungeon.are	fighting	58	0	fight	flee		A furnace-hot vault //   Every so often the floor trembles, and dust sifts down.  Red light pulses // dimly through cracks in the rock.	-	+
+1797282922	cmd	Luciano	40	40036	dungeon.are	standing	58	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (21/23 cleared), 100 min left. // The stair down is in A stair going down, 14 rooms away: head east from here, then go DOWN. // This run: +2.4 levels (cap 6.4375), 5274 experi	-	+
+1797282923	cmd	Luciano	40	40036	dungeon.are	standing	58	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797282925	cmd	Luciano	40	40036	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-73]	-	-
+1797282928	cmd	Luciano	40	40036	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast MASSACRES the hellhound! [-49]	-	-
+1797282931	cmd	Luciano	40	40036	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast MANGLES the hellhound! [-53]	-	-
+1797282934	cmd	Luciano	40	40036	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-227]	-	-

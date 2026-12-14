@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797282861
+LogO 1797282932
 Vers 4
 Prom ~
 Race elf~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 47625
+Plyd 47696
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1167 451 40
-MeleeRatio 729 451
+SkillDamage 1357 453 40
+MeleeRatio 816 453
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
-DRenown 480 480 0 20801 89 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 9 -
+DRenown 487 487 0 20801 96 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 10 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  828 1050 1227 1985 334 334
-NewGold 167
+HMV  997 1082 860 1972 334 334
+NewGold 346
 NewPlat 4774
-NewCopp 3261
+NewCopp 3427
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 495
+AchKills 497
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
 Achv rare-elite 1796695095
 AchCount dungeon-runs 3
-AchCount dungeon-floors 18
+AchCount dungeon-floors 19
 AchCount dungeon-bosses 3
 AchCount dungeon-epics 3
 AchCount dungeon-hard 1
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797282861
+LastOut  1797282932
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -133,8 +133,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1927
-Exp  88238
+QuestPnts 2046
+Exp  88631
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -172,10 +172,10 @@ HeraldPamphlet 1
 Save  -16
 Alig  0
 Hit   15
-Dam   9
-ACs -44 -44 -44 -44
+Dam   12
+ACs -50 -50 -50 -50
 Attr 12 15 13 14 11 9
-AMod 4 6 6 5 3 0
+AMod 4 6 5 5 3 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  is a testing bot. [*AFK*]~
 TitleSet 1
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 897 1769 334
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -444,14 +444,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  40   9   0   0        128          0
-AffD 'bless'  39  44  -5  24          0          0
-AffD 'bless'  39  44   5  18          0          0
-AffD 'haste'  39   8   4   2    2097152          0
-AffD 'armor'  39  18 -20  17          0          0
-AffD 'giant strength'  32   4   4   1          0          0
-AffD 'stone skin'  29   4 -40  17          0          0
-AffD 'shield'  29  12 -20  17          0          0
+AffD 'sanctuary'  40   8   0   0        128          0
+AffD 'bless'  39  43  -5  24          0          0
+AffD 'bless'  39  43   5  18          0          0
+AffD 'haste'  39   7   4   2    2097152          0
+AffD 'armor'  38  17 -20  17          0          0
+AffD 'giant strength'  31   3   4   1          0          0
+AffD 'stone skin'  29   3 -40  17          0          0
+AffD 'shield'  28  11 -20  17          0          0
 End
 
 #O
@@ -1486,7 +1486,7 @@ Name sabatons devota magic~
 ShD  sabatons of Devota~
 Desc Sabatons of Devota lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  31
 Cost 948972
 Cond 100
@@ -1797,7 +1797,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 382
+Time 381
 Cost 283161
 Cond 100
 Repd 0
@@ -2033,21 +2033,6 @@ ExDe champions buckler elestair magic provenance~ a Champion's buckler of Elesta
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2060,6 +2045,80 @@ Cond 100
 Repd 0
 Val  39 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name champions sleeves sage magic~
+ShD  Champion's sleeves of the Sage~
+Desc Champion's sleeves of the Sage lie here.~
+ExtF 64
+Wear -1
+Lev  40
+Cost 1224480
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+Affect -1 40 -1 2 3 0 0
+ExDe champions sleeves sage magic provenance~ Champion's sleeves of the Sage, item level 40.
+Quality: magic; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282882000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name moth-eaten signet junk~
+ShD  a Moth-eaten signet~
+Desc A Moth-eaten signet lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe moth-eaten signet junk provenance~ a Moth-eaten signet, item level 39.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282036003.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name grim sandals oak magic~
+ShD  Grim sandals of the Oak~
+Desc Grim sandals of the Oak lie here.~
+ExtF 64
+Wear 8
+Lev  39
+Cost 1193868
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+Affect -1 39 -1 32 13 0 0
+Affect -1 39 -1 3 19 0 0
+ExDe grim sandals oak magic provenance~ Grim sandals of the Oak, item level 39.
+Quality: magic; made for a monk.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282036002.
+~
 End
 
 #O
