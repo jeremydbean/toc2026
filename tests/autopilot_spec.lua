@@ -659,6 +659,32 @@ test("eats endless snack pack and drinks endless water jug when hungry, thirsty,
   yes(has(b.take(), "sleep"), "retries sleep after drinking")
 end)
 
+test("quaffs healing and mana draughts instead of sleeping when low", function()
+  local b = mage()
+  b.ap:gmcp("Char.Items", {
+    inventory = {
+      { name = "a strong healing draught" },
+      { name = "a mana draught" },
+    },
+  })
+  b.ap:gmcp("Char.Vitals", { hp = 40, maxhp = 100, mana = 100, maxmana = 100 })
+  b.take()
+  b.tick(2)
+  local cmds = b.take()
+  yes(has(cmds, "quaff healing"), "quaffs healing draught instead of sleeping")
+  yes(not has(cmds, "sleep"), "does not sleep while a healing draught is available")
+
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mana = 15, maxmana = 100 })
+  b.tick(2)
+  cmds = b.take()
+  yes(has(cmds, "quaff mana"), "quaffs mana draught instead of sleeping")
+  yes(not has(cmds, "sleep"), "does not sleep while a mana draught is available")
+
+  -- With draughts spent and still low on mana, falls back to sleeping.
+  b.tick(2)
+  yes(has(b.take(), "sleep"), "sleeps once draughts are gone")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

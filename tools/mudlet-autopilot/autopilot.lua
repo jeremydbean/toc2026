@@ -202,7 +202,9 @@ function AP:reset_all()
   self.level = nil          -- character level from Char.Status
   self.has_snack = nil      -- nil=unknown, true/false from Char.Items or refusal
   self.has_jug = nil        -- nil=unknown, true/false from Char.Items or refusal
-  self.last_need_cmd = nil  -- "snack" or "jug" when just sent
+  self.heal_draughts = 0    -- carried dungeon healing draughts (Char.Items)
+  self.mana_draughts = 0    -- carried dungeon mana draughts (Char.Items)
+  self.last_need_cmd = nil  -- "snack", "jug", "heal_draught", or "mana_draught"
   self.sleep_blocked_until = 0
   self.affects = nil        -- name -> true from Char.Affects (nil: none seen)
   self.buff_tried = {}      -- name -> when last cast
@@ -344,15 +346,22 @@ function AP:gmcp(name, data)
   elseif name == "Char.Items" then
     if type(data.inventory) == "table" then
       local snack, jug = false, false
+      local hd, md = 0, 0
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
           if string.find(low, "endless snack", 1, true) then snack = true end
           if string.find(low, "endless water", 1, true) then jug = true end
+          if string.find(low, "draught", 1, true) then
+            if string.find(low, "healing", 1, true) then hd = hd + 1 end
+            if string.find(low, "mana", 1, true) then md = md + 1 end
+          end
         end
       end
       self.has_snack = snack
       self.has_jug = jug
+      self.heal_draughts = hd
+      self.mana_draughts = md
     end
   elseif name == "Char.Vitals" then
     self.hp = tonumber(data.hp) or self.hp
@@ -706,6 +715,10 @@ function AP:line(text)
   elseif has(text, "You can't find it.") and self.last_need_cmd == "jug" then
     self.has_jug = false
     self.last_need_cmd = nil
+  elseif has(text, "You do not have that potion.") then
+    if self.last_need_cmd == "heal_draught" then self.heal_draughts = 0 end
+    if self.last_need_cmd == "mana_draught" then self.mana_draughts = 0 end
+    self.last_need_cmd = nil
   elseif string.match(text, "^autoloot%s+OFF") then
     if self.cfg.loot then self:send("autoloot") end
   elseif string.match(text, "^autogold%s+OFF") then
@@ -969,6 +982,23 @@ function AP:tend_needs(in_healing)
   return acted
 end
 
+-- Quaff a carried healing or mana draught when hurt or low on mana.
+function AP:quaff_draught(want_hp, want_mana)
+  if want_hp and (self.heal_draughts or 0) > 0 then
+    self.heal_draughts = self.heal_draughts - 1
+    self.last_need_cmd = "heal_draught"
+    self:send("quaff healing")
+    return true
+  end
+  if want_mana and (self.mana_draughts or 0) > 0 then
+    self.mana_draughts = self.mana_draughts - 1
+    self.last_need_cmd = "mana_draught"
+    self:send("quaff mana")
+    return true
+  end
+  return false
+end
+
 function AP:decide(now)
   -- 1. In a fight.
   if self.fighting then
@@ -982,8 +1012,13 @@ function AP:decide(now)
       self:send("flee")
       self.need_rest = true
       self:wait(2)
+    elseif self:hp_pct() < self.cfg.heal_below_hp and self:quaff_draught(true, false) then
+      self:wait(self.cfg.combat_every)
     elseif self:hp_pct() < self.cfg.heal_below_hp and self:heal_spell() then
       self:send("cast '" .. self:heal_spell() .. "'")
+      self:wait(self.cfg.combat_every)
+    elseif self.maxmana and self.maxmana > 0 and self:mana_pct() < self.cfg.rest_below_mana
+        and self:quaff_draught(false, true) then
       self:wait(self.cfg.combat_every)
     elseif self:attack_spell() then
       local sp = self:attack_spell()
@@ -1218,7 +1253,21 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- Hurt or drained: mend, in the Healing Room when there is one.
+  -- Hurt or drained: quaff a dropped healing/mana draught before sleeping.
+  local low_hp = self:hp_pct() < cfg.rest_below_hp
+      or (self.need_rest and self:hp_pct() < cfg.rest_until)
+  local low_mana = self.maxmana and self.maxmana > 0
+      and (self:mana_pct() < cfg.rest_below_mana
+           or (self.need_rest and self:mana_pct() < cfg.rest_until))
+  if (low_hp or low_mana) and self:quaff_draught(low_hp, low_mana) then
+    if self.need_rest and not (low_hp and self.heal_draughts == 0) then
+      self.need_rest = false
+    end
+    self:wait(1.5)
+    return
+  end
+
+  -- Still hurt or drained with no draught left: mend, in the Healing Room when there is one.
   local low = self:hp_pct() < cfg.rest_below_hp or self.tired or self.need_rest
       or (self.maxmana and self.maxmana > 0 and self:mana_pct() < cfg.rest_below_mana)
   if low or ((self.hungry or self.thirsty) and self:find_kind("healing")) then
