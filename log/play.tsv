@@ -53709,3 +53709,12 @@
 1797282392	cmd	Luciano	39	40041	dungeon.are	standing	62	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (12/23 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 6.4375), 4136 experience, 99 quest points.	-	+
 1797282393	cmd	Luciano	39	40041	dungeon.are	standing	62	0	-	sleep		You go to sleep.	-	-
 1797282416	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=23 mobs_fought=26 secs=900
+1797282523	cmd	Luciano	39	40041	dungeon.are	sleeping	76	0	-	restore	self		-	-
+1797282524	cmd	Luciano	39	40041	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797282525	cmd	Luciano	39	40041	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797282529	cmd	Luciano	39	40042	dungeon.are	standing	100	0	-	east		A hall of fused stone pillars //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797282531	cmd	Luciano	39	40042	dungeon.are	standing	100	0	-	kill	foe	The red dragon parries your attack. // The red dragon dodges your attack. // Your pound injures the red dragon. [-15]	-	-
+1797282533	cmd	Luciano	39	40042	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the red dragon! [-157]	-	-
+1797282536	cmd	Luciano	39	40042	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the red dragon! [-84]	-	-
+1797282539	cmd	Luciano	39	40042	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the red dragon! [-81]	-	-
+1797282542	cmd	Luciano	39	40042	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the red dragon! [-203]	-	-
