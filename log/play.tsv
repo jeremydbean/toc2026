@@ -50927,3 +50927,21 @@
 1797274949	cmd	Luciano	33	40192	dungeon.are	standing	92	0	-	east		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and // dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1797274950	cmd	Luciano	33	40193	dungeon.are	standing	92	0	-	east		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797274951	cmd	Luciano	33	40193	dungeon.are	standing	92	0	-	kill	foe	The captain dodges your attack. // The captain dodges your attack. // The captain parries your attack.	-	-
+1797274954	cmd	Luciano	33	40193	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-176]	-	-
+1797274957	cmd	Luciano	33	40193	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-180]	-	-
+1797274960	cmd	Luciano	33	40193	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-182]	-	-
+1797274962	got	Luciano	33	40193	dungeon.are	39837	a draught of second wind	potion	33	252549	autoloot	corpse of the captain
+1797274962	coin	Luciano	33	40193	dungeon.are	+1	loot	autoloot	corpse of the captain	4731250438
+1797274962	coin	Luciano	33	40193	dungeon.are	+64	loot	cast	corpse of the captain	4731250502
+1797274962	cmd	Luciano	33	40193	dungeon.are	fighting	92	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-178] // The captain is DEAD!! // You receive 100 experience points.	-	+
+1797274965	cmd	Luciano	33	40193	dungeon.are	standing	92	0	-	dungeon		Blackrook Hold (Hard), floor 2 of 5 at level 33 (1/21 cleared), 132 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797274966	cmd	Luciano	33	40210	dungeon.are	standing	92	0	-	north		A cramped holding cell //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797274966	cmd	Luciano	33	40210	dungeon.are	standing	92	0	-	north		Alas, you cannot go that way.	-	-
+1797274967	cmd	Luciano	33	40193	dungeon.are	standing	92	0	-	south		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797274968	cmd	Luciano	33	40196	dungeon.are	standing	92	0	-	south		A rigged corridor //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797274969	cmd	Luciano	33	40196	dungeon.are	standing	91	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ the giant zombie! [-81]	-	-
+1797274972	cmd	Luciano	33	40196	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the giant zombie! [-62]	-	-
+1797274975	cmd	Luciano	33	40196	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** the giant zombie! [-58]	-	-
+1797274978	cmd	Luciano	33	40196	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast mauls the giant zombie. [-24]	-	-
+1797274980	cmd	Luciano	33	40196	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the giant zombie! [-197]	-	-
+1797274983	cmd	Luciano	33	40196	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** the giant zombie! [-59]	-	-
