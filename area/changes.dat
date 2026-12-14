@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261214bagreload 2026-12-14
+Fixed a login loading bug where items stored inside Hermione's beaded handbag
+were counted toward your carried item limit and encumbrance after relogging.
+
 @ 20261214draughts 2026-12-14
 Dungeon healing and mana draughts now work only inside a random dungeon
 (attempting to quaff one outside leaves it untouched in your pack).

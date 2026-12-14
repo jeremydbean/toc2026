@@ -6387,6 +6387,8 @@ void fread_obj( CHAR_DATA *ch, FILE *fp )
                          obj->in_room       = NULL;
                          obj->carried_by    = NULL;
                          for (; obj_to != NULL; obj_to = obj_to->in_obj ) {
+                           if ( obj_is_extension_bag( obj_to ) )
+                             break;
                            if (obj_to -> carried_by != NULL) {
                              obj_to->carried_by->carry_number +=
                                 get_obj_number(obj);

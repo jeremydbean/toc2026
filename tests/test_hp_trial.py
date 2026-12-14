@@ -206,10 +206,30 @@ class HpTrialLiveTests(unittest.TestCase):
 
                 bag_look = hero.command("look in handbag", settle=0.6)
                 self.assertIn("endless water jug", bag_look)
-                # Remove the jugs so we don't skew later checks.
-                hero.command("get all.jug handbag", settle=0.5)
-                hero.command("drop all.jug", settle=0.5)
+
+                # Save and relog with the 3 jugs still inside the handbag:
+                # fread_obj must NOT count extension-bag contents toward carry_number/carry_weight.
+                hero.send("quit")
+                self.assertTrue(hero.wait_closed())
+                with mud.connect(timeout=120) as hero_relog:
+                    login(hero_relog, "Zhero", PASSWORD)
+                    hero_relog.command("scroll 0", settle=0.5)
+                    score_relog = hero_relog.command("score", settle=0.6)
+                    m_items_r = re.search(r"Items carried:\s+(\d+)", score_relog, re.I)
+                    m_enc_r = re.search(r"Encumbrance:\s+(\d+)", score_relog, re.I)
+                    self.assertIsNotNone(m_items_r)
+                    self.assertIsNotNone(m_enc_r)
+                    self.assertEqual(int(m_items_r.group(1)), items_before)
+                    self.assertEqual(int(m_enc_r.group(1)), weight_before)
+                    hero_relog.command("get all.jug handbag", settle=0.5)
+                    hero_relog.command("drop all.jug", settle=0.5)
+                    hero_relog.send("quit")
+                    self.assertTrue(hero_relog.wait_closed())
                 imm.command("purge", settle=0.5)
+                hero = mud.connect(timeout=120)
+                hero.__enter__()
+                login(hero, "Zhero", PASSWORD)
+                hero.command("scroll 0", settle=0.5)
 
                 # --- 3) Trial of Enchantments: summon, confinement, forfeit ---
                 summon_out = imm.command("trial Zhero", settle=1.0)
