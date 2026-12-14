@@ -9821,3 +9821,6 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
   - Ties within 0.5 damage prefer prerequisite-free spells (e.g., `vortex` over `geyser`), then lower mana cost.
   - Refusals for missing prerequisites — carried water (`water burst`, `geyser`), daylight (`sunray`), hammer (`spiritual hammer`), outdoors/weather, or unpracticed spells — temporarily block that spell (`self.spell_blocked`) and clear `self.next_at` during combat so Autopilot immediately falls back to the next-best damaging spell.
   - Verified by `tests/autopilot_spec.lua` and `tests/test_mudlet_autopilot.py`.
+
+## Dungeon-only healing and mana draughts (2026-12-14)
+- `do_quaff` (`src/act_obj.c`) now refuses `OBJ_VNUM_DUNGEON_POTION` items marked `DRAUGHT_HEAL` or `DRAUGHT_MANA` outside a dungeon (`!dungeon_room(ch->in_room)`), leaving the draught unconsumed in inventory. Verified in `tests/test_dungeon_draughts_regen.py`.

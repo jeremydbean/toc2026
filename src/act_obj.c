@@ -4990,6 +4990,16 @@ void do_quaff( CHAR_DATA *ch, char *argument )
     if ( hero_item_spell_refuses( ch, obj ) )
 	return;
 
+    /* Dungeon healing and mana draughts work only inside a dungeon. */
+    if ( obj->pIndexData != NULL
+    &&   obj->pIndexData->vnum == OBJ_VNUM_DUNGEON_POTION
+    &&   ( obj->value[4] == DRAUGHT_HEAL || obj->value[4] == DRAUGHT_MANA )
+    &&   !dungeon_room( ch->in_room ) )
+    {
+	send_to_char( "Dungeon draughts only work inside a dungeon.\n\r", ch );
+	return;
+    }
+
     act( "$n quaffs $p.", ch, obj, NULL, TO_ROOM );
     act( "You quaff $p.", ch, obj, NULL ,TO_CHAR );
 

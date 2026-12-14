@@ -135,6 +135,39 @@ class LiveTests(unittest.TestCase):
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as mort:
                 login(staff, "Zdqstaff", PW)
                 login(mort, "Zdqmort", PW)
+                staff.must("dungeon on", "OPEN")
+                staff.must("dungeon tune set timers start_cooldown 0", "Tuning now")
+
+                # Outside a dungeon, healing and mana draughts are refused and kept.
+                for kind in (1, 2):
+                    staff.must(f"load obj {POTION}", "You create")
+                    staff.must("set obj draught v1 -1", "")
+                    staff.must(f"set obj draught v4 {kind}", "")
+                    staff.must("set obj draught level 1", "")
+                    staff.must("give draught zdqmort", "You give")
+                    hp, mana = pools(staff, "zdqmort")
+                    mort.must("quaff draught", "only work inside a dungeon")
+                    self.assertEqual(pools(staff, "zdqmort"), (hp, mana))
+                    mort.must("drop draught", "You drop")
+                    staff.sync("purge")
+
+                # Ordinary potion of the same vnum (v4=0) still works outside.
+                staff.must(f"load obj {POTION}", "You create")
+                staff.must("set obj draught v1 -1", "")
+                staff.must("set obj draught level 1", "")
+                staff.must("give draught zdqmort", "You give")
+                hp, mana = pools(staff, "zdqmort")
+                mort.must("quaff draught", "You quaff")
+                self.assertEqual(pools(staff, "zdqmort"), (hp, mana))
+
+                # Inside a dungeon, healing and mana draughts restore ~30% each.
+                staff.must(f"transfer zdqmort {HALL}", "")
+                mort.must("dungeon enter", "Mind the stairs")
+                stat = staff.must("dungeon stat " + re.findall(
+                    r"^#(\d+)", staff.must("dungeon list", "Dungeons are"), re.M)[-1], "Run #")
+                entry = int(re.search(r"Floor 1: level \d+, \d+ rooms \(entry (\d+)", stat)
+                            .group(1))
+                staff.sync(f"goto {entry}")
                 for kind, label in ((1, "healing"), (2, "mana")):
                     staff.must(f"load obj {POTION}", "You create")
                     staff.must("set obj draught v1 -1", "")
@@ -150,14 +183,6 @@ class LiveTests(unittest.TestCase):
                     else:
                         self.assertIn("power wells back", out)
                         self.assertEqual(mana2 - mana, 300)
-                # An ordinary potion of the same kind of object does nothing more.
-                staff.must(f"load obj {POTION}", "You create")
-                staff.must("set obj draught v1 -1", "")
-                staff.must("set obj draught level 1", "")
-                staff.must("give draught zdqmort", "You give")
-                hp, mana = pools(staff, "zdqmort")
-                mort.must("quaff draught", "You quaff")
-                self.assertEqual(pools(staff, "zdqmort"), (hp, mana))
 
 
 if __name__ == "__main__":
