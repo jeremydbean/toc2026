@@ -50866,3 +50866,27 @@
 1797274852	cmd	Luciano	33	40173	dungeon.are	standing	85	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797274853	cmd	Luciano	33	40173	dungeon.are	standing	100	0	-	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797274854	cmd	Luciano	33	40174	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797274856	cmd	Luciano	33	40175	dungeon.are	standing	100	0	-	north		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797274857	cmd	Luciano	33	40175	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ The pirate! [-113]	-	-
+1797274860	cmd	Luciano	33	40175	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The pirate! [-180]	-	-
+1797274863	cmd	Luciano	33	40175	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The pirate! [-63]	-	-
+1797274866	cmd	Luciano	33	40175	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The pirate! [-76]	-	-
+1797274868	cmd	Luciano	33	40175	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The pirate! [-65]	-	-
+1797274871	cmd	Luciano	33	40175	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The pirate! [-201]	-	-
+1797274874	coin	Luciano	33	40175	dungeon.are	+1	loot	autoloot	corpse of The pirate	4731250166
+1797274874	coin	Luciano	33	40175	dungeon.are	+70	loot	cast	corpse of The pirate	4731250236
+1797274874	cmd	Luciano	33	40175	dungeon.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The pirate! [-181] // The pirate is DEAD!! // You receive 145 experience points.	-	+
+1797274877	cmd	Luciano	33	40175	dungeon.are	standing	100	0	-	dungeon		Blackrook Hold (Hard), floor 1 of 5 at level 32 (15/18 cleared), 133 min left. // The stair down is in A smugglers' stair going down, 6 rooms away: head south from here, then go DOWN. // This run: +1.0 levels (cap 6.25), 2172 experience, 9	-	+
+1797274877	cmd	Luciano	33	40176	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797274878	cmd	Luciano	33	40176	dungeon.are	standing	100	0	-	kill	foe	The sleepy pirate dodges your attack. // Your stab misses The sleepy pirate. [-0] // The sleepy pirate dodges your attack.	-	-
+1797274881	cmd	Luciano	33	40176	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The sleepy pirate! [-68]	-	-
+1797274884	cmd	Luciano	33	40176	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The sleepy pirate! [-202]	-	-
+1797274887	cmd	Luciano	33	40176	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast MASSACRES The sleepy pirate! [-50]	-	-
+1797274889	cmd	Luciano	33	40176	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-189]	-	-
+1797274892	got	Luciano	33	40176	dungeon.are	39827	Warding gloves of Breas	armor	33	1010196	autoloot	corpse of The sleepy pirate
+1797274892	coin	Luciano	33	40176	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	4731250237
+1797274892	coin	Luciano	33	40176	dungeon.are	+68	loot	cast	corpse of The sleepy pirate	4731250305
+1797274892	cmd	Luciano	33	40176	dungeon.are	fighting	93	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-186] // The sleepy pirate is DEAD!! // You receive 121 experience points.	-	+
+1797274895	cmd	Luciano	33	40176	dungeon.are	standing	93	0	-	dungeon		Blackrook Hold (Hard), floor 1 of 5 at level 32 (16/18 cleared), 133 min left. // The stair down is in A smugglers' stair going down, 7 rooms away: head south from here, then go DOWN. // This run: +1.0 levels (cap 6.25), 2293 experience, 9	-	+
+1797274896	cmd	Luciano	33	40176	dungeon.are	standing	93	0	-	wear	breas	You wear Warding gloves of Breas on your hands.	-	-
+1797274896	cmd	Luciano	33	40177	dungeon.are	standing	91	0	-	north		A Healing Room //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.  This is a	-	+
