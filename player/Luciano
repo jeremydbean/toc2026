@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797274010
+LogO 1797274064
 Vers 4
 Prom ~
 Race elf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 38774
+Plyd 38828
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1115 276 31
-MeleeRatio 1039 276
+SkillDamage 1144 278 31
+MeleeRatio 919 278
 Scro 22
 Room 39800
 Dungeon 31 1797273542 0 0 2027
 DRenown 313 313 0 20801 12 20794 5 0 0 20801 2972 0 1 5 3 6 1 0 4 1 0 1 15 3 -
 DMastery forge 1
-HMV  651 833 585 1387 280 280
+HMV  652 833 791 1387 280 280
 NewGold 29
 NewPlat 4730
-NewCopp 4686
+NewCopp 4800
 NewSilv 45
 BankCP 0
 IntTime 1797221555
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 320
+AchKills 322
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -109,7 +109,7 @@ AchCount dungeon-bounties 5
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797274010
+LastOut  1797274064
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -121,7 +121,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1247
-Exp  69486
+Exp  69625
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -169,7 +169,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 833 1378 280
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -429,13 +429,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'bless'  22   7  -3  24          0          0
-AffD 'bless'  21   7   3  18          0          0
-AffD 'giant strength'  22   1   3   1          0          0
-AffD 'stone skin'  23   1 -40  17          0          0
-AffD 'shield'  22   9 -20  17          0          0
-AffD 'sanctuary'  28  33   0   0        128          0
-AffD 'haste'  26  33   3   2    2097152          0
+AffD 'poison'  30   1   0   0          0          0
+AffD 'bless'  22   6  -3  24          0          0
+AffD 'bless'  21   6   3  18          0          0
+AffD 'giant strength'  21   0   3   1          0          0
+AffD 'stone skin'  22   0 -40  17          0          0
+AffD 'shield'  22   8 -20  17          0          0
+AffD 'sanctuary'  27  32   0   0        128          0
+AffD 'haste'  26  32   3   2    2097152          0
 End
 
 #O
@@ -1730,21 +1731,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a strong mana draught~
-Desc A strong mana draught lies here.~
-Wear -1
-Lev  30
-Cost 229590
-Cond 100
-Repd 0
-Val  30 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39831
 Nest 0
 Name battleworn sash junk~
@@ -1862,6 +1848,54 @@ Cond 100
 Repd 0
 Val  31 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name frayed boots junk~
+ShD  Frayed boots~
+Desc Frayed boots lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed boots junk provenance~ Frayed boots, item level 31.
+Quality: junk; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274034000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
