@@ -55979,3 +55979,58 @@
 1797292550	cmd	Luciano	44	40163	dungeon.are	standing	100	0	-	east		A Scorched Giant lunges into your path before you can get away! // You parry A Scorched Giant's attack.	-	-
 1797292551	cmd	Luciano	44	40163	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS A Scorched Giant! [-41]	-	-
 1797292551	cmd	Trentlin	54	40019	dungeon.are	fighting	86	0	fight	look	ca	This is probably the most interesting creature you have ever seen. Its body // appears to be made of glass, but it reflects the light of the sun, and other // light sources to appear to be rainbow colored. This is a minion of the	-	+
+1797292554	cmd	Luciano	44	40163	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-179]	-	-
+1797292557	cmd	Luciano	44	40163	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-294]	-	-
+1797292560	cmd	Luciano	44	40163	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === A Scorched Giant! [-142]	-	-
+1797292562	cmd	Trentlin	54	40019	dungeon.are	fighting	83	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury *** DEVASTATES *** A Prism Cat! // Your knife-edged fists of fury *** DEMOLISHES *** A Prism Cat!	-	+
+1797292563	cmd	Luciano	44	40163	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ A Scorched Giant! [-120]	-	-
+1797292566	cmd	Luciano	44	40163	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === A Scorched Giant! [-121]	-	-
+1797292568	cmd	Trentlin	54	40019	dungeon.are	fighting	82	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury *** DEVASTATES *** A Prism Cat! // Your blazing fists of fury devastates A Prism Cat!	-	+
+1797292568	coin	Trentlin	54	40019	dungeon.are	+2	loot	autogold	corpse of A Prism Cat	23106741387
+1797292569	cmd	Luciano	44	40163	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-163]	-	-
+1797292572	got	Luciano	44	40163	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Scorched Giant
+1797292572	coin	Luciano	44	40163	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4811441704
+1797292572	coin	Luciano	44	40163	dungeon.are	+92	loot	cast	corpse of A Scorched Giant	4811441796
+1797292572	cmd	Luciano	44	40163	dungeon.are	fighting	94	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< A Scorched Giant! [-247] // A Scorched Giant is DEAD!! // You receive 162 experience points (62 of them rested).	-	+
+1797292575	cmd	Luciano	44	40163	dungeon.are	standing	94	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (1/23 cleared), 127 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 6.625), 162 experience, 0 quest points.	-	+
+1797292575	cmd	Luciano	44	40167	dungeon.are	standing	94	0	-	east		A hall of fused stone pillars //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797292575	cmd	Luciano	44	40170	dungeon.are	standing	94	0	-	east		A smoking corridor //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.  Vents in the floor hiss with scalding steam;	-	+
+1797292575	cmd	Trentlin	54	40019	dungeon.are	standing	82	0	-	scan		A towering, black scaled demon          -to the South.	-	-
+1797292576	cmd	Trentlin	54	40019	dungeon.are	standing	82	0	-	look	in co	Corpse of A Prism Cat contains: //      Nothing.	-	-
+1797292576	cmd	Luciano	44	40170	dungeon.are	standing	94	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-96]	-	-
+1797292577	cmd	Trentlin	54	40019	dungeon.are	standing	82	0	-	east		Alas, you cannot go that way.	-	-
+1797292579	cmd	Luciano	44	40170	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast decimates An Ember Drake! [-28]	-	-
+1797292579	cmd	Trentlin	54	40018	dungeon.are	standing	82	0	-	south		A gallery of jade masks //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797292582	cmd	Luciano	44	40170	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-258]	-	-
+1797292582	cmd	Trentlin	54	40018	dungeon.are	standing	82	0	-	consider	de	A towering, black scaled demon is a little below your level. // A towering, black scaled demon has about twice your hit points. // Blow for blow, you would need about 4 rounds to bring A towering, black scaled demon down; it would need ove	-	+
+1797292584	cmd	Trentlin	54	40018	dungeon.are	standing	82	0	-	kill	dem	Your punch <<< ERADICATES >>> A towering, black scaled demon! // Your punch >>> ANNIHILATES <<< A towering, black scaled demon! // A towering, black scaled demon dodges your attack.	-	-
+1797292585	cmd	Luciano	44	40170	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-119]	-	-
+1797292587	cmd	Luciano	44	40170	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-104]	-	-
+1797292590	cmd	Luciano	44	40170	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-312]	-	-
+1797292593	cmd	Luciano	44	40170	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ember Drake! [-70]	-	-
+1797292594	cmd	Trentlin	54	40018	dungeon.are	fighting	79	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury mauls A towering, black scaled demon. // Your frost-wreathed fists of fury wounds A towering, black scaled demon.	-	+
+1797292595	coin	Trentlin	54	40018	dungeon.are	+2	loot	autogold	corpse of A towering, black scaled demon	23106741389
+1797292596	got	Luciano	44	40170	dungeon.are	39830	a Plain mantle	armor	44	673464	autoloot	corpse of An Ember Drake
+1797292596	got	Luciano	44	40170	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of An Ember Drake
+1797292596	coin	Luciano	44	40170	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	4811441798
+1797292596	coin	Luciano	44	40170	dungeon.are	+92	loot	cast	corpse of An Ember Drake	4811441890
+1797292596	cmd	Luciano	44	40170	dungeon.are	fighting	85	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-142] // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
+1797292599	cmd	Luciano	44	40170	dungeon.are	standing	85	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (2/23 cleared), 126 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 6.625), 262 experience, 0 quest points.	-	+
+1797292599	cmd	Luciano	44	40178	dungeon.are	standing	85	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A sulphur-choked passage	-	+
+1797292600	cmd	Luciano	44	40178	dungeon.are	standing	85	0	-	south		An Ember Drake lunges into your path before you can get away! // You parry An Ember Drake's attack.	-	-
+1797292601	cmd	Luciano	44	40178	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ember Drake! [-75]	-	-
+1797292602	cmd	Trentlin	54	40018	dungeon.are	fighting	78	0	fight	look	in cor	Corpse of A towering, black scaled demon contains: //      Fine sabatons //      a draught of deep mana	-	-
+1797292604	cmd	Luciano	44	40178	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-93]	-	-
+1797292607	cmd	Luciano	44	40178	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> An Ember Drake! [-169]	-	-
+1797292607	cmd	Trentlin	54	40018	dungeon.are	fighting	78	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury wounds The Master Cat. // Your blazing fists of fury decimates The Master Cat!	-	+
+1797292610	cmd	Luciano	44	40178	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-95]	-	-
+1797292613	cmd	Luciano	44	40178	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ember Drake! [-74]	-	-
+1797292613	coin	Trentlin	54	40018	dungeon.are	+2	loot	autogold	corpse of The Master Cat	23106741391
+1797292613	cmd	Trentlin	54	40018	dungeon.are	fighting	75	1	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury *** DEVASTATES *** The Master Cat! // Your frost-wreathed fists of fury hits The Master Cat.	-	+
+1797292616	cmd	Luciano	44	40178	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-96]	-	-
+1797292619	cmd	Luciano	44	40178	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-131]	-	-
+1797292621	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	look	in cor	Corpse of The Master Cat contains: //      (Magical) a Keen hauberk of the Hawk	-	-
+1797292622	cmd	Luciano	44	40178	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-106]	-	-
+1797292624	got	Trentlin	54	40018	dungeon.are	39823	a Keen hauberk of the Hawk	armor	54	29203416	get	corpse of The Master Cat
+1797292624	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	get	haub cor	You get a Keen hauberk of the Hawk from corpse of The Master Cat. // Not an upgrade: -6% toughness over a suit of demon-scale plate.	-	-
+1797292625	cmd	Luciano	44	40178	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< An Ember Drake! [-233]	-	-
