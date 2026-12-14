@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797279961
+LogO 1797280008
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 44725
+Plyd 44772
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -40,7 +40,7 @@ Dungeon 32 1797275649 0 0 2027
 DRenown 458 458 0 20801 67 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 8 -
 DMastery forge 1
 DMastery frost 1
-HMV  1060 1060 1619 1655 316 316
+HMV  1008 1060 1572 1655 316 316
 NewGold 519
 NewPlat 4730
 NewCopp 13647
@@ -114,7 +114,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797279961
+LastOut  1797280008
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -161,8 +161,9 @@ Trai 27
 Tutorial 1 1029951
 TutSchool 3
 HeraldPamphlet 1
-Save  -5
+Save  -9
 Alig  0
+Hit   4
 ACs -81 -81 -81 -81
 Attr 12 15 13 14 11 9
 AMod 4 6 2 5 0 0
@@ -173,7 +174,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 876 1595 316
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -433,12 +434,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  35   7   0   0        128          0
-AffD 'haste'  36   3   4   2    2097152          0
-AffD 'armor'  36   7 -20  17          0          0
-AffD 'giant strength'  27  11   4   1          0          0
-AffD 'stone skin'  27  11 -40  17          0          0
-AffD 'shield'  27   1 -20  17          0          0
+AffD 'bless'  37  42  -4  24          0          0
+AffD 'bless'  37  42   4  18          0          0
+AffD 'sanctuary'  35   6   0   0        128          0
+AffD 'haste'  36   2   4   2    2097152          0
+AffD 'armor'  35   6 -20  17          0          0
+AffD 'giant strength'  27  10   4   1          0          0
+AffD 'stone skin'  27  10 -40  17          0          0
+AffD 'shield'  27   0 -20  17          0          0
 End
 
 #O
