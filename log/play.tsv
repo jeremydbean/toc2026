@@ -51337,3 +51337,18 @@
 1797275793	cmd	Luciano	34	40193	dungeon.are	standing	90	0	-	east		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797275795	cmd	Luciano	34	40196	dungeon.are	standing	90	0	-	south		A rigged corridor //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797275796	cmd	Luciano	34	40197	dungeon.are	standing	89	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A watch post	-	+
+1797275798	cmd	Luciano	34	40200	dungeon.are	standing	88	0	-	east		A smugglers' stair going down //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797275799	cmd	Luciano	34	40220	dungeon.are	standing	88	1	-	down		Found for you: Nightgrasp of Devota. // Not an upgrade: -4% toughness over Warding gloves of Breas (+1 hidden). // Found for you: a Plain bracer.	-	+
+1797275799	cmd	Luciano	34	40220	dungeon.are	standing	88	0	-	wear	sash	You wear a Champion's sash about your waist.	-	-
+1797275799	cmd	Luciano	34	40220	dungeon.are	standing	88	0	-	wear	fox	You do not have that item.	-	-
+1797275800	cmd	Luciano	34	40237	dungeon.are	standing	88	0	-	north		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A faint	-	+
+1797275801	cmd	Luciano	34	40237	dungeon.are	standing	88	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> The sailor! [-165]	-	-
+1797275804	cmd	Luciano	34	40237	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The sailor! [-62]	-	-
+1797275807	cmd	Luciano	34	40237	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The sailor! [-94]	-	-
+1797275810	cmd	Luciano	34	40237	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The sailor! [-97]	-	-
+1797275812	cmd	Luciano	34	40237	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The sailor! [-92]	-	-
+1797275816	cmd	Luciano	34	40237	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The sailor! [-91]	-	-
+1797275819	got	Luciano	34	40237	dungeon.are	39830	a Frayed cloak	armor	34	520404	autoloot	corpse of The sailor
+1797275819	coin	Luciano	34	40237	dungeon.are	+1	loot	autoloot	corpse of The sailor	4731251826
+1797275819	coin	Luciano	34	40237	dungeon.are	+68	loot	cast	corpse of The sailor	4731251894
+1797275819	cmd	Luciano	34	40237	dungeon.are	fighting	88	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The sailor! [-207] // The sailor is DEAD!! // You receive 100 experience points.	-	+
