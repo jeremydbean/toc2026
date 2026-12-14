@@ -49770,3 +49770,50 @@
 1797272457	cmd	Luciano	27	40001	dungeon.are	standing	100	0	-	east		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
 1797272457	cmd	Luciano	27	40001	dungeon.are	standing	100	0	-	east		The giant lunges into your path before you can get away! // You dodge the giant's attack.	-	-
 1797272458	cmd	Luciano	27	40001	dungeon.are	fighting	100	0	fight	cast	'lightning bolt'	Your lightning bolt <<< ERADICATES >>> the giant! [-164]	-	-
+1797272461	cmd	Luciano	27	40001	dungeon.are	fighting	99	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the giant! [-100]	-	-
+1797272464	got	Luciano	27	40001	dungeon.are	39831	a Frayed sash	armor	27	275616	autoloot	corpse of the giant
+1797272464	got	Luciano	27	40001	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of the giant
+1797272464	coin	Luciano	27	40001	dungeon.are	+1	loot	autoloot	corpse of the giant	4730296510
+1797272464	coin	Luciano	27	40001	dungeon.are	+46	loot	cast	corpse of the giant	4730296556
+1797272464	cmd	Luciano	27	40001	dungeon.are	fighting	98	2	fight	cast	'lightning bolt'	Your lightning bolt === OBLITERATES === the giant! [-129] // The giant is DEAD!! // You receive 200 experience points (100 of them rested).	-	+
+1797272467	cmd	Luciano	27	40001	dungeon.are	standing	98	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (1/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 200 experience, 0 quest points.	-	+
+1797272468	cmd	Luciano	27	40002	dungeon.are	standing	98	0	-	east		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797272468	cmd	Luciano	27	40002	dungeon.are	standing	98	0	-	east		The white dragon lunges into your path before you can get away! // You dodge the white dragon's attack.	-	-
+1797272469	cmd	Luciano	27	40002	dungeon.are	fighting	98	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEMOLISHES *** the white dragon! [-59]	-	-
+1797272472	cmd	Luciano	27	40002	dungeon.are	fighting	98	0	fight	cast	'lightning bolt'	Your lightning bolt <<< ERADICATES >>> the white dragon! [-157]	-	-
+1797272475	got	Luciano	27	40002	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of the white dragon
+1797272475	coin	Luciano	27	40002	dungeon.are	+1	loot	autoloot	corpse of the white dragon	4730296557
+1797272475	coin	Luciano	27	40002	dungeon.are	+48	loot	cast	corpse of the white dragon	4730296605
+1797272475	cmd	Luciano	27	40002	dungeon.are	fighting	97	1	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the white dragon! [-86] // The white dragon is DEAD!! // You receive 216 experience points (108 of them rested).	-	+
+1797272478	cmd	Luciano	27	40002	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (2/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 416 experience, 0 quest points.	-	+
+1797272478	cmd	Luciano	27	40002	dungeon.are	standing	97	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797272481	cmd	Luciano	27	40003	dungeon.are	standing	97	0	-	east		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  Every sound is // muffled, as if the cold swallows it.  A faint draught stirs along one	-	+
+1797272482	cmd	Luciano	27	40003	dungeon.are	standing	97	0	-	cast	'lightning bolt' foe	Your lightning bolt === OBLITERATES === a glaze wolf! [-140]	-	-
+1797272485	cmd	Luciano	27	40003	dungeon.are	fighting	97	0	fight	cast	'lightning bolt'	Your lightning bolt decimates a glaze wolf! [-28]	-	-
+1797272488	cmd	Luciano	27	40003	dungeon.are	fighting	96	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ a glaze wolf! [-96]	-	-
+1797272491	got	Luciano	27	40003	dungeon.are	39837	a mana draught	potion	27	137808	autoloot	corpse of a glaze wolf
+1797272491	coin	Luciano	27	40003	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	4730296606
+1797272491	coin	Luciano	27	40003	dungeon.are	+52	loot	cast	corpse of a glaze wolf	4730296658
+1797272491	cmd	Luciano	27	40003	dungeon.are	fighting	94	1	fight	cast	'lightning bolt'	Your lightning bolt === OBLITERATES === a glaze wolf! [-135] // A glaze wolf is DEAD!! // You receive 322 experience points (161 of them rested).	-	+
+1797272494	cmd	Luciano	27	40003	dungeon.are	standing	94	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (3/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 738 experience, 0 quest points.	-	+
+1797272494	cmd	Luciano	27	40004	dungeon.are	standing	94	0	-	east		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797272494	cmd	Luciano	27	40004	dungeon.are	standing	94	0	-	cast	'lightning bolt' foe	Your lightning bolt devastates the giant! [-31]	-	-
+1797272497	cmd	Luciano	27	40004	dungeon.are	fighting	93	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the giant! [-109]	-	-
+1797272500	cmd	Luciano	27	40004	dungeon.are	fighting	92	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the giant! [-101]	-	-
+1797272502	coin	Luciano	27	40004	dungeon.are	+1	loot	autoloot	corpse of the giant	4730296659
+1797272502	coin	Luciano	27	40004	dungeon.are	+48	loot	cast	corpse of the giant	4730296707
+1797272502	cmd	Luciano	27	40004	dungeon.are	fighting	92	1	fight	cast	'lightning bolt'	Your lightning bolt === OBLITERATES === the giant! [-138] // The giant is DEAD!! // You receive 216 experience points (108 of them rested).	-	+
+1797272505	cmd	Luciano	27	40004	dungeon.are	standing	92	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (4/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 5), 954 experience, 0 quest points.	-	+
+1797272506	cmd	Luciano	27	40005	dungeon.are	standing	92	0	-	east		A narrow ice crevasse //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1797272506	cmd	Luciano	27	40005	dungeon.are	standing	92	0	-	cast	'lightning bolt' foe	Your lightning bolt hits an undead giant. [-11]	-	-
+1797272509	cmd	Luciano	27	40005	dungeon.are	fighting	92	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** an undead giant! [-64]	-	-
+1797272511	cmd	Luciano	27	40005	dungeon.are	fighting	92	0	fight	cast	'lightning bolt'	Your lightning bolt devastates an undead giant! [-32]	-	-
+1797272514	cmd	Luciano	27	40005	dungeon.are	fighting	91	0	fight	cast	'lightning bolt'	Your lightning bolt === OBLITERATES === an undead giant! [-127]	-	-
+1797272516	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=5 secs=900
+1797272517	coin	Luciano	27	40005	dungeon.are	+1	loot	autoloot	corpse of an undead giant	4730296708
+1797272517	coin	Luciano	27	40005	dungeon.are	+54	loot	cast	corpse of an undead giant	4730296762
+1797272517	cmd	Luciano	27	40005	dungeon.are	fighting	91	1	fight	cast	'lightning bolt'	Your lightning bolt === OBLITERATES === an undead giant! [-148] // An undead giant is DEAD!! // You receive 376 experience points (188 of them rested).	-	+
+1797272520	cmd	Luciano	27	40005	dungeon.are	standing	91	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (5/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 5), 1330 experience, 0 quest points.	-	+
+1797272520	cmd	Luciano	27	40006	dungeon.are	standing	91	0	-	east		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Every sound // is muffled, as if the cold swallows it.	-	+
+1797272520	cmd	Luciano	27	40006	dungeon.are	standing	91	0	-	kill	foe	Your punch scratches the giant. [-2] // The giant dodges your attack. // Your punch scratches the giant. [-4]	-	-
+1797272523	cmd	Luciano	27	40006	dungeon.are	fighting	90	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ the giant! [-85]	-	-
