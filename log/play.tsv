@@ -52092,3 +52092,45 @@
 1797277906	cmd	Luciano	36	40282	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-200]	-	-
 1797277909	cmd	Luciano	36	40282	dungeon.are	fighting	76	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-190]	-	-
 1797277912	cmd	Luciano	36	40282	dungeon.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-176]	-	-
+1797277915	cmd	Luciano	36	40282	dungeon.are	fighting	64	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797277915	cmd	Luciano	36	40282	dungeon.are	fighting	64	0	fight	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797277915	cmd	Luciano	36	40282	dungeon.are	fighting	64	0	fight	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (1/24 cleared), 83 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fren	-	+
+1797277916	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=24 secs=900
+1797277917	cmd	Luciano	36	40282	dungeon.are	fighting	64	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797277918	got	Luciano	36	40282	dungeon.are	39823	a Rusted hauberk	armor	36	551016	autoloot	corpse of The sleepy pirate
+1797277918	coin	Luciano	36	40282	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	4732855318
+1797277918	coin	Luciano	36	40282	dungeon.are	+70	loot	(violence)	corpse of The sleepy pirate	4732855388
+1797277918	cmd	Luciano	36	40282	dungeon.are	standing	58	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (2/24 cleared), 83 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fren	-	+
+1797277920	cmd	Luciano	36	40282	dungeon.are	standing	58	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797277921	cmd	Luciano	36	40282	dungeon.are	standing	58	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797277926	cmd	Luciano	36	40283	dungeon.are	standing	58	0	-	east		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797277927	cmd	Luciano	36	40283	dungeon.are	standing	58	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> The angry pirate! [-160]	-	-
+1797277930	cmd	Luciano	36	40283	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The angry pirate! [-69]	-	-
+1797277933	cmd	Luciano	36	40283	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-96]	-	-
+1797277935	cmd	Luciano	36	40283	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The angry pirate! [-48]	-	-
+1797277938	cmd	Luciano	36	40283	dungeon.are	fighting	55	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-109]	-	-
+1797277941	cmd	Luciano	36	40283	dungeon.are	fighting	53	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The angry pirate! [-202]	-	-
+1797277944	cmd	Luciano	36	40283	dungeon.are	fighting	50	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The angry pirate! [-202]	-	-
+1797277947	coin	Luciano	36	40283	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	4732855389
+1797277947	coin	Luciano	36	40283	dungeon.are	+72	loot	cast	corpse of The angry pirate	4732855461
+1797277947	cmd	Luciano	36	40283	dungeon.are	fighting	50	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The angry pirate! [-209] // The angry pirate is DEAD!! // You receive 100 experience points.	-	+
+1797277950	cmd	Luciano	36	40283	dungeon.are	standing	50	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (3/24 cleared), 82 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fren	-	+
+1797277950	cmd	Luciano	36	40283	dungeon.are	standing	50	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797277950	cmd	Luciano	36	40283	dungeon.are	standing	83	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797277951	cmd	Luciano	36	40284	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797277952	cmd	Luciano	36	40284	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast mauls the captain. [-21]	-	-
+1797277955	cmd	Luciano	36	40284	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the captain! [-201]	-	-
+1797277958	cmd	Luciano	36	40284	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the captain! [-247]	-	-
+1797277961	cmd	Luciano	36	40284	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-174]	-	-
+1797277963	got	Luciano	36	40284	dungeon.are	39944	a flawless sapphire	treasure	24	1224960	autoloot	corpse of the captain
+1797277963	coin	Luciano	36	40284	dungeon.are	+1	loot	autoloot	corpse of the captain	4732855462
+1797277963	coin	Luciano	36	40284	dungeon.are	+76	loot	cast	corpse of the captain	4732855538
+1797277963	cmd	Luciano	36	40284	dungeon.are	fighting	95	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-191] // The captain is DEAD!! // You receive 107 experience points.	-	+
+1797277966	cmd	Luciano	36	40284	dungeon.are	standing	95	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (4/24 cleared), 82 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fren	-	+
+1797277967	cmd	Luciano	36	40285	dungeon.are	standing	95	0	-	south		A Healing Room //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
+1797277968	cmd	Luciano	36	40286	dungeon.are	standing	95	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797277970	cmd	Luciano	36	40286	dungeon.are	standing	95	0	-	cast	'acid blast' foe	Your acid blast MANGLES The bucaneer! [-53]	-	-
+1797277972	cmd	Luciano	36	40286	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The bucaneer! [-119]	-	-
+1797277975	cmd	Luciano	36	40286	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The bucaneer! [-64]	-	-
+1797277978	cmd	Luciano	36	40286	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The bucaneer! [-95]	-	-
+1797277981	cmd	Luciano	36	40286	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The bucaneer! [-229]	-	-
