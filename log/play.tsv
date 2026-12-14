@@ -54985,3 +54985,24 @@
 1797286581	cmd	Luciano	43	40131	dungeon.are	standing	72	0	-	west		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
 1797286582	cmd	Luciano	43	40132	dungeon.are	standing	72	0	-	south		A sulphur-choked passage //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.	-	+
 1797286583	cmd	Luciano	43	40132	dungeon.are	standing	72	0	-	kill	foe	Your pound injures the Great Red Dragon. [-16] // Your pound mauls the Great Red Dragon. [-22] // The Great Red Dragon parries your attack.	-	+
+1797286586	cmd	Luciano	43	40132	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-74]	-	-
+1797286589	cmd	Luciano	43	40132	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-277]	-	-
+1797286592	cmd	Luciano	43	40132	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast MANGLES the Great Red Dragon! [-56]	-	-
+1797286595	cmd	Luciano	43	40132	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the Great Red Dragon! [-42]	-	-
+1797286598	cmd	Luciano	43	40132	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-183]	-	-
+1797286601	got	Luciano	43	40132	dungeon.are	39833	a Rusted band	armor	43	658158	autoloot	corpse of the Great Red Dragon
+1797286601	got	Luciano	43	40132	dungeon.are	39837	a strong mana draught	potion	43	329079	autoloot	corpse of the Great Red Dragon
+1797286601	coin	Luciano	43	40132	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	4783016755
+1797286601	coin	Luciano	43	40132	dungeon.are	+88	loot	cast	corpse of the Great Red Dragon	4783016843
+1797286601	cmd	Luciano	43	40132	dungeon.are	fighting	72	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-243] // The Great Red Dragon is DEAD!! // You receive 76 experience points.	-	+
+1797286604	cmd	Luciano	43	40132	dungeon.are	standing	72	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (18/20 cleared), 39 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame	-	+
+1797286605	cmd	Luciano	43	40132	dungeon.are	standing	72	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797286605	cmd	Luciano	43	40132	dungeon.are	standing	72	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797286606	cmd	Luciano	43	40131	dungeon.are	standing	72	0	-	north		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1797286608	cmd	Luciano	43	40120	dungeon.are	standing	72	0	-	west		The foot of the cinder stair //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.  The stair you came down has fallen	-	+
+1797286609	cmd	Luciano	43	40121	dungeon.are	standing	72	0	-	north		A sulphur-choked passage //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1797286610	cmd	Luciano	43	40137	dungeon.are	standing	72	0	-	west		A chamber of cracked basalt //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797286611	cmd	Luciano	43	40137	dungeon.are	standing	72	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-116]	-	-
+1797286614	cmd	Luciano	43	40137	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-82]	-	-
+1797286617	cmd	Luciano	43	40137	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to a hellhound! [-300]	-	-
+1797286620	cmd	Luciano	43	40137	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-216]	-	-
