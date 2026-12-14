@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797282793
+LogO 1797282861
 Vers 4
 Prom ~
 Race elf~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 47557
+Plyd 47625
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1167 450 40
-MeleeRatio 755 450
+SkillDamage 1167 451 40
+MeleeRatio 729 451
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
@@ -41,10 +41,10 @@ DRenown 480 480 0 20801 89 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 9 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  1050 1050 1818 1985 334 334
+HMV  828 1050 1227 1985 334 334
 NewGold 167
 NewPlat 4774
-NewCopp 3176
+NewCopp 3261
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 494
+AchKills 495
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797282793
+LastOut  1797282861
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1927
-Exp  88138
+Exp  88238
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 897 1769 334
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -444,14 +444,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  40  10   0   0        128          0
-AffD 'bless'  39  45  -5  24          0          0
-AffD 'bless'  39  45   5  18          0          0
-AffD 'haste'  39   9   4   2    2097152          0
-AffD 'armor'  39  19 -20  17          0          0
-AffD 'giant strength'  32   5   4   1          0          0
-AffD 'stone skin'  29   5 -40  17          0          0
-AffD 'shield'  29  13 -20  17          0          0
+AffD 'sanctuary'  40   9   0   0        128          0
+AffD 'bless'  39  44  -5  24          0          0
+AffD 'bless'  39  44   5  18          0          0
+AffD 'haste'  39   8   4   2    2097152          0
+AffD 'armor'  39  18 -20  17          0          0
+AffD 'giant strength'  32   4   4   1          0          0
+AffD 'stone skin'  29   4 -40  17          0          0
+AffD 'shield'  29  12 -20  17          0          0
 End
 
 #O
@@ -899,6 +899,413 @@ Repd 0
 End
 
 #O
+Vnum 39831
+Nest 1
+Name cracked belt junk~
+ShD  a Cracked belt~
+Desc A Cracked belt lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe cracked belt junk provenance~ a Cracked belt, item level 40.
+Quality: junk; made for a cleric.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282716000.
+~
+End
+
+#O
+Vnum 39830
+Nest 1
+Name battleworn mantle junk~
+ShD  a Battleworn mantle~
+Desc A Battleworn mantle lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe battleworn mantle junk provenance~ a Battleworn mantle, item level 39.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282568000.
+~
+End
+
+#O
+Vnum 39824
+Nest 1
+Name rusted coif junk~
+ShD  a Rusted coif~
+Desc A Rusted coif lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe rusted coif junk provenance~ a Rusted coif, item level 39.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282372000.
+~
+End
+
+#O
+Vnum 39829
+Nest 1
+Name battleworn shield junk~
+ShD  a Battleworn shield~
+Desc A Battleworn shield lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn shield junk provenance~ a Battleworn shield, item level 39.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282157000.
+~
+End
+
+#O
+Vnum 39827
+Nest 1
+Name rusted gloves junk~
+ShD  Rusted gloves~
+Desc Rusted gloves lie here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+ExDe rusted gloves junk provenance~ Rusted gloves, item level 39.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282081000.
+~
+End
+
+#O
+Vnum 39825
+Nest 1
+Name cracked greaves junk~
+ShD  Cracked greaves~
+Desc Cracked greaves lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe cracked greaves junk provenance~ Cracked greaves, item level 38.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281497000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name rusted belt junk~
+ShD  a Rusted belt~
+Desc A Rusted belt lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe rusted belt junk provenance~ a Rusted belt, item level 38.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281365000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name frayed girdle junk~
+ShD  a Frayed girdle~
+Desc A Frayed girdle lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe frayed girdle junk provenance~ a Frayed girdle, item level 38.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281271000.
+~
+End
+
+#O
+Vnum 39826
+Nest 1
+Name cracked boots junk~
+ShD  Cracked boots~
+Desc Cracked boots lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe cracked boots junk provenance~ Cracked boots, item level 38.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281177000.
+~
+End
+
+#O
+Vnum 39830
+Nest 1
+Name frayed cloak junk~
+ShD  a Frayed cloak~
+Desc A Frayed cloak lies here.~
+Wear -1
+Lev  34
+Cost 520404
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe frayed cloak junk provenance~ a Frayed cloak, item level 34.
+Quality: junk; made for a mage.
+Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797275819000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name sound ring common~
+ShD  a Sound ring~
+Desc A Sound ring lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sound ring common provenance~ a Sound ring, item level 40.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282805000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name fine ring common~
+ShD  a Fine ring~
+Desc A Fine ring lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine ring common provenance~ a Fine ring, item level 40.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282780000.
+~
+End
+
+#O
+Vnum 39826
+Nest 1
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 39.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282063000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name plain signet common~
+ShD  a Plain signet~
+Desc A Plain signet lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe plain signet common provenance~ a Plain signet, item level 39.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281972000.
+~
+End
+
+#O
+Vnum 39828
+Nest 1
+Name plain armguards common~
+ShD  Plain armguards~
+Desc Plain armguards lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain armguards common provenance~ Plain armguards, item level 38.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281814000.
+~
+End
+
+#O
+Vnum 39825
+Nest 1
+Name plain leggings common~
+ShD  Plain leggings~
+Desc Plain leggings lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain leggings common provenance~ Plain leggings, item level 38.
+Quality: common; made for a cleric.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281570000.
+~
+End
+
+#O
+Vnum 39820
+Nest 1
+Name fine stiletto common~
+ShD  a Fine stiletto~
+Desc A Fine stiletto lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  2 4 7 2 0
+ExDe fine stiletto common provenance~ a Fine stiletto, item level 38.
+Quality: common; made for a necromancer.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281387000.
+~
+End
+
+#O
+Vnum 39824
+Nest 1
+Name fine coif common~
+ShD  a Fine coif~
+Desc A Fine coif lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine coif common provenance~ a Fine coif, item level 38.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281324001.
+~
+End
+
+#O
+Vnum 39829
+Nest 1
+Name sturdy buckler common~
+ShD  a Sturdy buckler~
+Desc A Sturdy buckler lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 79
+Repd 0
+ArmorLost 2 2 2 2
+Val  5 5 5 5 0
+ExDe sturdy buckler common provenance~ a Sturdy buckler, item level 31.
+Quality: common; made for a mage.
+Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273784000.
+~
+End
+
+#O
+Vnum 39823
+Nest 1
+Name lucky hauberk sage magic~
+ShD  a Lucky hauberk of the Sage~
+Desc A Lucky hauberk of the Sage lies here.~
+ExtF 64
+Wear -1
+Lev  39
+Cost 1193868
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+Affect -1 39 -1 2 3 0 0
+Affect -1 39 -1 -3 24 0 0
+ExDe lucky hauberk sage magic provenance~ a Lucky hauberk of the Sage, item level 39.
+Quality: magic; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282620000.
+~
+End
+
+#O
+Vnum 39834
+Nest 1
+Name lucky torc fox magic~
+ShD  a Lucky torc of the Fox~
+Desc A Lucky torc of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  39
+Cost 1193868
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 39 -1 -3 24 0 0
+Affect -1 39 -1 2 2 0 0
+ExDe lucky torc fox magic provenance~ a Lucky torc of the Fox, item level 39.
+Quality: magic; made for a mage.
+Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282361000.
+~
+End
+
+#O
+Vnum 39834
+Nest 1
+Name warding amulet owl magic~
+ShD  a Warding amulet of the Owl~
+Desc A Warding amulet of the Owl lies here.~
+ExtF 64
+Wear -1
+Lev  31
+Cost 948972
+Cond 99
+Repd 0
+Val  2 2 2 2 0
+Affect -1 31 -1 1 4 0 0
+Affect -1 31 -1 -7 17 0 0
+ExDe warding amulet owl magic provenance~ a Warding amulet of the Owl, item level 31.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274245000.
+~
+End
+
+#O
 Vnum 3094
 Nest 0
 Wear -1
@@ -1043,25 +1450,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name sturdy buckler common~
-ShD  a Sturdy buckler~
-Desc A Sturdy buckler lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 79
-Repd 0
-ArmorLost 2 2 2 2
-Val  5 5 5 5 0
-ExDe sturdy buckler common provenance~ a Sturdy buckler, item level 31.
-Quality: common; made for a mage.
-Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273784000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1108,27 +1496,6 @@ Affect -1 31 -1 1 4 0 0
 ExDe sabatons devota magic provenance~ sabatons of Devota, item level 31.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274226000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name warding amulet owl magic~
-ShD  a Warding amulet of the Owl~
-Desc A Warding amulet of the Owl lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 99
-Repd 0
-Val  2 2 2 2 0
-Affect -1 31 -1 1 4 0 0
-Affect -1 31 -1 -7 17 0 0
-ExDe warding amulet owl magic provenance~ a Warding amulet of the Owl, item level 31.
-Quality: magic; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274245000.
 ~
 End
 
@@ -1306,24 +1673,6 @@ ExDe stout signet breas magic provenance~ a Stout signet of Breas, item level 33
 End
 
 #O
-Vnum 39830
-Nest 0
-Name frayed cloak junk~
-ShD  a Frayed cloak~
-Desc A Frayed cloak lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed cloak junk provenance~ a Frayed cloak, item level 34.
-Quality: junk; made for a mage.
-Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797275819000.
-~
-End
-
-#O
 Vnum 39824
 Nest 0
 Name stout helm oak magic~
@@ -1448,7 +1797,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 383
+Time 382
 Cost 283161
 Cond 100
 Repd 0
@@ -1491,24 +1840,6 @@ ExDe grimmarch legguards rare provenance~ Grimmarch legguards, item level 26.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 38.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281177000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -1521,24 +1852,6 @@ Cond 100
 Repd 0
 Val  38 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed girdle junk~
-ShD  a Frayed girdle~
-Desc A Frayed girdle lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed girdle junk provenance~ a Frayed girdle, item level 38.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281271000.
-~
 End
 
 #O
@@ -1571,25 +1884,6 @@ ExDe champions bracer elestair magic provenance~ a Champion's bracer of Elestair
 End
 
 #O
-Vnum 39824
-Nest 0
-Name fine coif common~
-ShD  a Fine coif~
-Desc A Fine coif lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine coif common provenance~ a Fine coif, item level 38.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281324001.
-~
-End
-
-#O
 Vnum 39830
 Nest 0
 Name stormmantle cape rare~
@@ -1608,42 +1902,6 @@ Affect -1 38 -1 2 4 0 0
 ExDe stormmantle cape rare provenance~ Stormmantle, a cape, item level 38.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281342000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name rusted belt junk~
-ShD  a Rusted belt~
-Desc A Rusted belt lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted belt junk provenance~ a Rusted belt, item level 38.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281365000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine stiletto common~
-ShD  a Fine stiletto~
-Desc A Fine stiletto lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  2 4 7 2 0
-ExDe fine stiletto common provenance~ a Fine stiletto, item level 38.
-Quality: common; made for a necromancer.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281387000.
 ~
 End
 
@@ -1686,42 +1944,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name cracked greaves junk~
-ShD  Cracked greaves~
-Desc Cracked greaves lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked greaves junk provenance~ Cracked greaves, item level 38.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281497000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain leggings common provenance~ Plain leggings, item level 38.
-Quality: common; made for a cleric.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281570000.
-~
-End
-
-#O
 Vnum 39942
 Nest 0
 Wear -1
@@ -1755,42 +1977,6 @@ ExDe rimecharm torc rare provenance~ Rimecharm, a torc, item level 38.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain armguards common provenance~ Plain armguards, item level 38.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281814000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain signet common~
-ShD  a Plain signet~
-Desc A Plain signet lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain signet common provenance~ a Plain signet, item level 39.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281972000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -1803,41 +1989,6 @@ Cond 100
 Repd 0
 Val  39 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 39.
-Quality: common; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282063000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name rusted gloves junk~
-ShD  Rusted gloves~
-Desc Rusted gloves lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-ExDe rusted gloves junk provenance~ Rusted gloves, item level 39.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282081000.
-~
 End
 
 #O
@@ -1865,24 +2016,6 @@ End
 #O
 Vnum 39829
 Nest 0
-Name battleworn shield junk~
-ShD  a Battleworn shield~
-Desc A Battleworn shield lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn shield junk provenance~ a Battleworn shield, item level 39.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282157000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
 Name champions buckler elestair magic~
 ShD  a Champion's buckler of Elestair~
 Desc A Champion's buckler of Elestair lies here.~
@@ -1896,64 +2029,6 @@ Affect -1 39 -1 23 12 0 0
 ExDe champions buckler elestair magic provenance~ a Champion's buckler of Elestair, item level 39.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282292000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name lucky torc fox magic~
-ShD  a Lucky torc of the Fox~
-Desc A Lucky torc of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 -3 24 0 0
-Affect -1 39 -1 2 2 0 0
-ExDe lucky torc fox magic provenance~ a Lucky torc of the Fox, item level 39.
-Quality: magic; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282361000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted coif junk~
-ShD  a Rusted coif~
-Desc A Rusted coif lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted coif junk provenance~ a Rusted coif, item level 39.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282372000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn mantle junk~
-ShD  a Battleworn mantle~
-Desc A Battleworn mantle lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe battleworn mantle junk provenance~ a Battleworn mantle, item level 39.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282568000.
 ~
 End
 
@@ -1973,27 +2048,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name lucky hauberk sage magic~
-ShD  a Lucky hauberk of the Sage~
-Desc A Lucky hauberk of the Sage lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-Affect -1 39 -1 2 3 0 0
-Affect -1 39 -1 -3 24 0 0
-ExDe lucky hauberk sage magic provenance~ a Lucky hauberk of the Sage, item level 39.
-Quality: magic; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282620000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2009,39 +2063,18 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39831
+Vnum 39837
 Nest 0
-Name cracked belt junk~
-ShD  a Cracked belt~
-Desc A Cracked belt lies here.~
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
 Wear -1
 Lev  40
-Cost 612240
+Cost 306120
 Cond 100
 Repd 0
-Val  5 5 5 5 0
-ExDe cracked belt junk provenance~ a Cracked belt, item level 40.
-Quality: junk; made for a cleric.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282716000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine ring common~
-ShD  a Fine ring~
-Desc A Fine ring lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine ring common provenance~ a Fine ring, item level 40.
-Quality: common; made for a mage.
-Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282780000.
-~
+Val  40 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
