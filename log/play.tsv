@@ -56034,3 +56034,38 @@
 1797292624	got	Trentlin	54	40018	dungeon.are	39823	a Keen hauberk of the Hawk	armor	54	29203416	get	corpse of The Master Cat
 1797292624	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	get	haub cor	You get a Keen hauberk of the Hawk from corpse of The Master Cat. // Not an upgrade: -6% toughness over a suit of demon-scale plate.	-	-
 1797292625	cmd	Luciano	44	40178	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< An Ember Drake! [-233]	-	-
+1797292628	got	Luciano	44	40178	dungeon.are	39834	Oakcharm, a torc	armor	44	2693856	autoloot	corpse of An Ember Drake
+1797292628	coin	Luciano	44	40178	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	4811441892
+1797292628	coin	Luciano	44	40178	dungeon.are	+92	loot	cast	corpse of An Ember Drake	4811441984
+1797292628	cmd	Luciano	44	40178	dungeon.are	fighting	75	2	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-120] // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
+1797292631	cmd	Luciano	44	40178	dungeon.are	standing	75	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (3/23 cleared), 126 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 6.625), 362 experience, 0 quest points.	-	+
+1797292631	cmd	Luciano	44	40178	dungeon.are	standing	75	0	-	cast	'bless'	You feel righteous.	-	-
+1797292633	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	compare	haub	A) a Keen hauberk of the Hawk -- Magic, item level 54 // B) a suit of demon-scale plate, item level 46 (worn) //                        A            B	-	+
+1797292634	cmd	Luciano	44	40181	dungeon.are	standing	75	0	-	south		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1797292635	cmd	Luciano	44	40181	dungeon.are	standing	75	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-120]	-	-
+1797292638	cmd	Luciano	44	40181	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-91]	-	-
+1797292639	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	drop	haub	You drop a Keen hauberk of the Hawk.	-	-
+1797292641	cmd	Luciano	44	40181	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast MANGLES a champion hellhound! [-53]	-	-
+1797292641	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	look	in cor	Corpse of The Master Cat contains: //      Nothing.	-	-
+1797292642	coin	Trentlin	54	40018	dungeon.are	+102	loot	sacrifice	-	23106741493
+1797292642	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	sacrifice	co	The Gods give you 102 copper coins for your sacrifice.	-	-
+1797292643	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	look	in co	Corpse of A towering, black scaled demon contains: //      Fine sabatons //      a draught of deep mana	-	-
+1797292643	cmd	Luciano	44	40181	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS a champion hellhound! [-48]	-	-
+1797292645	cmd	Trentlin	54	40018	dungeon.are	standing	77	0	-	scan		The Master Cat                     -to the East. // the Treant                         -to the far East.	-	-
+1797292646	cmd	Luciano	44	40181	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-100]	-	-
+1797292647	cmd	Trentlin	54	40017	dungeon.are	standing	77	0	-	east		A chamber of fallen idols //   Faded paintings show priests feeding something in a pit.  Old offering // bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797292649	cmd	Luciano	44	40181	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a champion hellhound! [-76]	-	-
+1797292649	cmd	Trentlin	54	40017	dungeon.are	standing	77	0	-	kill	ca	The Master Cat parries your attack. // The Master Cat dodges your attack. // The Master Cat dodges your attack.	-	-
+1797292652	cmd	Luciano	44	40178	dungeon.are	fighting	58	0	fight	flee		A sulphur-choked passage //   The walls are streaked with soot in the shape of reaching hands.  Black // glass crunches underfoot where the rock once ran like water.	-	+
+1797292652	cmd	Trentlin	54	40017	dungeon.are	fighting	77	0	fight	look	cat	This is the master cat, a minion of the master assassin and guardian of his // tower. His feline face strikes fear in your heart, like the Bengal tiger of // india he is a master of the hunt. This guardian is one of your greatest	-	+
+1797292652	cmd	Luciano	44	40178	dungeon.are	standing	58	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (3/23 cleared), 125 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 6.625), 362 experience, 0 quest points.	-	+
+1797292653	cmd	Luciano	44	40178	dungeon.are	standing	58	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797292655	cmd	Luciano	44	40178	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
+1797292660	cmd	Trentlin	54	40017	dungeon.are	fighting	77	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury DISEMBOWELS The Master Cat! // Your knife-edged fists of fury *** DEVASTATES *** The Master Cat!	-	+
+1797292661	coin	Trentlin	54	40017	dungeon.are	+2	loot	autogold	corpse of The Master Cat	23106741495
+1797292667	laid	-	0	0	-	918	herb	45	a sarsaparilla vine	1713	wyvern.are	scatter
+1797292667	laid	-	0	0	-	919	herb	53	a huckleberry	1709	wyvern.are	scatter
+1797292667	laid	-	0	0	-	920	component	65	a dragon's scale	13060	lakes.are	scatter
+1797292668	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	look	in co	Corpse of The Master Cat contains: //      a draught of second wind	-	-
+1797292671	got	Trentlin	54	40017	dungeon.are	39837	a draught of second wind	potion	54	7300854	get	corpse of The Master Cat
+1797292671	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	get	all co	You get a draught of second wind from corpse of The Master Cat.	-	-
