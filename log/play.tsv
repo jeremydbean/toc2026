@@ -51202,3 +51202,25 @@
 1797275460	cmd	Luciano	34	40208	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The sailor! [-149]	-	-
 1797275462	cmd	Luciano	34	40208	dungeon.are	fighting	67	0	fight	put	all.junk bag	You put a Rusted amulet in Hermione's beaded handbag. // You put a Moth-eaten belt in Hermione's beaded handbag. // You put a Moth-eaten girdle in Hermione's beaded handbag.	-	+
 1797275463	cmd	Luciano	34	40208	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sailor! [-187]	-	-
+1797275465	cmd	Luciano	34	40208	dungeon.are	fighting	64	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797275466	cmd	Luciano	34	40208	dungeon.are	fighting	64	0	fight	put	all.common bag	You put a Sturdy cloak in Hermione's beaded handbag. // You put a Plain girdle in Hermione's beaded handbag. // You put a Sound armband in Hermione's beaded handbag.	-	+
+1797275468	cmd	Luciano	34	40208	dungeon.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The sailor! [-61]	-	-
+1797275471	cmd	Luciano	34	40208	dungeon.are	fighting	64	0	fight	inventory		You are carrying: // ( 2) a strong mana draught // ( 3) a strong healing draught	-	+
+1797275471	cmd	Luciano	34	40208	dungeon.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sailor! [-165]	-	-
+1797275474	cmd	Luciano	34	40208	dungeon.are	fighting	63	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sailor! [-156]	-	-
+1797275477	coin	Luciano	34	40208	dungeon.are	+1	loot	autoloot	corpse of The sailor	4731251680
+1797275477	coin	Luciano	34	40208	dungeon.are	+72	loot	cast	corpse of The sailor	4731251752
+1797275477	cmd	Luciano	34	40208	dungeon.are	fighting	63	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The sailor! [-223] // The sailor is DEAD!! // You receive 123 experience points.	-	+
+1797275480	cmd	Luciano	34	40208	dungeon.are	standing	63	0	-	dungeon		Blackrook Hold (Hard), floor 2 of 5 at level 33 (19/21 cleared), 123 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is in A smugglers' stair going down, 8 rooms away: h	-	+
+1797275480	cmd	Luciano	34	40203	dungeon.are	standing	63	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-3] // A barracks of filthy cots	-	+
+1797275482	cmd	Luciano	34	40191	dungeon.are	standing	62	0	-	east		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797275483	cmd	Luciano	34	40209	dungeon.are	standing	62	0	-	east		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797275484	cmd	Luciano	34	40192	dungeon.are	standing	62	0	-	south		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and // dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
+1797275485	cmd	Luciano	34	40202	dungeon.are	standing	62	0	-	south		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797275487	cmd	Luciano	34	40202	dungeon.are	standing	62	0	-	cast	'acid blast' foe	Your acid blast MANGLES the ghost! [-53]	-	-
+1797275489	cmd	Luciano	34	40202	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast devastates the ghost! [-30]	-	-
+1797275492	cmd	Luciano	34	40202	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the ghost! [-219]	-	-
+1797275495	cmd	Luciano	34	40202	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the ghost! [-121]	-	-
+1797275498	cmd	Luciano	34	40202	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** the ghost! [-57]	-	-
+1797275500	cmd	Luciano	34	40202	dungeon.are	fighting	63	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the ghost! [-67]	-	-
+1797275503	cmd	Luciano	34	40192	dungeon.are	fighting	59	0	fight	flee		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and // dirty blankets lie in heaps along the walls.  This is a healing room.	-	+

@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797275435
+LogO 1797275498
 Vers 4
 Prom ~
 Race elf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 40199
+Plyd 40262
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1214 330 34
-MeleeRatio 1014 330
+SkillDamage 1152 332 34
+MeleeRatio 1024 332
 Scro 22
 Room 39800
 Dungeon 32 1797275649 0 0 2027
 DRenown 440 440 0 20801 49 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 5 -
 DMastery forge 1
 DMastery frost 1
-HMV  657 952 604 1527 298 298
+HMV  604 952 648 1527 298 298
 NewGold 29
 NewPlat 4730
-NewCopp 8214
+NewCopp 8352
 NewSilv 9534
 BankCP 0
 IntTime 1797221555
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 374
+AchKills 376
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797275435
+LastOut  1797275498
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1471
-Exp  75284
+Exp  75507
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 854 1469 298
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -431,14 +431,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'bless'  30  27  -4  24          0          0
-AffD 'bless'  32  27   4  18          0          0
-AffD 'shield'  29  29 -20  17          0          0
-AffD 'giant strength'  25  10   3   1          0          0
-AffD 'stone skin'  26  10 -40  17          0          0
-AffD 'armor'  25   1 -20  17          0          0
-AffD 'sanctuary'  22   9   0   0        128          0
-AffD 'haste'  19   9   3   2    2097152          0
+AffD 'bless'  30  26  -4  24          0          0
+AffD 'bless'  32  26   4  18          0          0
+AffD 'shield'  29  28 -20  17          0          0
+AffD 'giant strength'  25   9   3   1          0          0
+AffD 'stone skin'  26   9 -40  17          0          0
+AffD 'armor'  25   0 -20  17          0          0
+AffD 'sanctuary'  22   8   0   0        128          0
+AffD 'haste'  19   8   3   2    2097152          0
 End
 
 #O
@@ -1113,6 +1113,385 @@ ExDe cracked armband junk provenance~ a Cracked armband, item level 5.
 End
 
 #O
+Vnum 39834
+Nest 1
+Name rusted amulet junk~
+ShD  a Rusted amulet~
+Desc A Rusted amulet lies here.~
+Wear -1
+Lev  33
+Cost 505098
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe rusted amulet junk provenance~ a Rusted amulet, item level 33.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275310000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name moth-eaten belt junk~
+ShD  a Moth-eaten belt~
+Desc A Moth-eaten belt lies here.~
+Wear -1
+Lev  33
+Cost 505098
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 33.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275185000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name moth-eaten girdle junk~
+ShD  a Moth-eaten girdle~
+Desc A Moth-eaten girdle lies here.~
+Wear -1
+Lev  33
+Cost 505098
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe moth-eaten girdle junk provenance~ a Moth-eaten girdle, item level 33.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274935000.
+~
+End
+
+#O
+Vnum 39830
+Nest 1
+Name moth-eaten cloak junk~
+ShD  a Moth-eaten cloak~
+Desc A Moth-eaten cloak lies here.~
+Wear -1
+Lev  33
+Cost 505098
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe moth-eaten cloak junk provenance~ a Moth-eaten cloak, item level 33.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274848000.
+~
+End
+
+#O
+Vnum 39829
+Nest 1
+Name cracked shield junk~
+ShD  a Cracked shield~
+Desc A Cracked shield lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe cracked shield junk provenance~ a Cracked shield, item level 32.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274733000.
+~
+End
+
+#O
+Vnum 39829
+Nest 1
+Name cracked tower shield junk~
+ShD  a Cracked tower shield~
+Desc A Cracked tower shield lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe cracked tower shield junk provenance~ a Cracked tower shield, item level 32.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274471000.
+~
+End
+
+#O
+Vnum 39825
+Nest 1
+Name frayed greaves junk~
+ShD  Frayed greaves~
+Desc Frayed greaves lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed greaves junk provenance~ Frayed greaves, item level 31.
+Quality: junk; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274322000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name battleworn band junk~
+ShD  a Battleworn band~
+Desc A Battleworn band lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn band junk provenance~ a Battleworn band, item level 31.
+Quality: junk; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274299000.
+~
+End
+
+#O
+Vnum 39825
+Nest 1
+Name battleworn legguards junk~
+ShD  Battleworn legguards~
+Desc Battleworn legguards lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe battleworn legguards junk provenance~ Battleworn legguards, item level 31.
+Quality: junk; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274278000.
+~
+End
+
+#O
+Vnum 39826
+Nest 1
+Name frayed boots junk~
+ShD  Frayed boots~
+Desc Frayed boots lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed boots junk provenance~ Frayed boots, item level 31.
+Quality: junk; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274034000.
+~
+End
+
+#O
+Vnum 39827
+Nest 1
+Name battleworn gloves junk~
+ShD  Battleworn gloves~
+Desc Battleworn gloves lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 31.
+Quality: junk; made for a mage.
+Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797274008000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name battleworn sash junk~
+ShD  a Battleworn sash~
+Desc A Battleworn sash lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe battleworn sash junk provenance~ a Battleworn sash, item level 30.
+Quality: junk; made for a mage.
+Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273641000.
+~
+End
+
+#O
+Vnum 39823
+Nest 1
+Name frayed hauberk junk~
+ShD  a Frayed hauberk~
+Desc A Frayed hauberk lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 30.
+Quality: junk; made for a mage.
+Found by Luciano on floor 2 of The Frozen Deep (run 31), 2026-12-14; serial 1797273256000.
+~
+End
+
+#O
+Vnum 39833
+Nest 1
+Name cracked ring junk~
+ShD  a Cracked ring~
+Desc A Cracked ring lies here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe cracked ring junk provenance~ a Cracked ring, item level 29.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Frozen Deep (run 31), 2026-12-14; serial 1797272776000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name frayed sash junk~
+ShD  a Frayed sash~
+Desc A Frayed sash lies here.~
+Wear -1
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe frayed sash junk provenance~ a Frayed sash, item level 27.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of The Frozen Deep (run 31), 2026-12-14; serial 1797272464000.
+~
+End
+
+#O
+Vnum 39830
+Nest 1
+Name sturdy cloak common~
+ShD  a Sturdy cloak~
+Desc A Sturdy cloak lies here.~
+Wear -1
+Lev  33
+Cost 505098
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 33.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275218000.
+~
+End
+
+#O
+Vnum 39831
+Nest 1
+Name plain girdle common~
+ShD  a Plain girdle~
+Desc A Plain girdle lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe plain girdle common provenance~ a Plain girdle, item level 32.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274607000.
+~
+End
+
+#O
+Vnum 39832
+Nest 1
+Name sound armband common~
+ShD  a Sound armband~
+Desc A Sound armband lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe sound armband common provenance~ a Sound armband, item level 32.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274565000.
+~
+End
+
+#O
+Vnum 39825
+Nest 1
+Name sturdy leggings common~
+ShD  Sturdy leggings~
+Desc Sturdy leggings lie here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy leggings common provenance~ Sturdy leggings, item level 32.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274492000.
+~
+End
+
+#O
+Vnum 39824
+Nest 1
+Name sturdy coif common~
+ShD  a Sturdy coif~
+Desc A Sturdy coif lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy coif common provenance~ a Sturdy coif, item level 32.
+Quality: common; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274429000.
+~
+End
+
+#O
+Vnum 39828
+Nest 1
+Name sound armguards common~
+ShD  Sound armguards~
+Desc Sound armguards lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sound armguards common provenance~ Sound armguards, item level 31.
+Quality: common; made for a mage.
+Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274216000.
+~
+End
+
+#O
 Vnum 3094
 Nest 0
 Wear -1
@@ -1130,24 +1509,6 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 27.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of The Frozen Deep (run 31), 2026-12-14; serial 1797272464000.
-~
 End
 
 #O
@@ -1254,24 +1615,6 @@ Cond 100
 Repd 0
 Val  28 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked ring junk~
-ShD  a Cracked ring~
-Desc A Cracked ring lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked ring junk provenance~ a Cracked ring, item level 29.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of The Frozen Deep (run 31), 2026-12-14; serial 1797272776000.
-~
 End
 
 #O
@@ -1403,24 +1746,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name frayed hauberk junk~
-ShD  a Frayed hauberk~
-Desc A Frayed hauberk lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 30.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of The Frozen Deep (run 31), 2026-12-14; serial 1797273256000.
-~
-End
-
-#O
 Vnum 39824
 Nest 0
 Name circlet branani magic~
@@ -1437,24 +1762,6 @@ Affect -1 30 -1 -2 24 0 0
 ExDe circlet branani magic provenance~ a circlet of Branani, item level 30.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273615000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn sash junk~
-ShD  a Battleworn sash~
-Desc A Battleworn sash lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn sash junk provenance~ a Battleworn sash, item level 30.
-Quality: junk; made for a mage.
-Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273641000.
 ~
 End
 
@@ -1528,24 +1835,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name battleworn gloves junk~
-ShD  Battleworn gloves~
-Desc Battleworn gloves lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 31.
-Quality: junk; made for a mage.
-Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797274008000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1558,24 +1847,6 @@ Cond 100
 Repd 0
 Val  31 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed boots junk~
-ShD  Frayed boots~
-Desc Frayed boots lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed boots junk provenance~ Frayed boots, item level 31.
-Quality: junk; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274034000.
-~
 End
 
 #O
@@ -1628,24 +1899,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound armguards common~
-ShD  Sound armguards~
-Desc Sound armguards lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound armguards common provenance~ Sound armguards, item level 31.
-Quality: common; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274216000.
-~
-End
-
-#O
 Vnum 39826
 Nest 0
 Name sabatons devota magic~
@@ -1683,60 +1936,6 @@ Affect -1 31 -1 -7 17 0 0
 ExDe warding amulet owl magic provenance~ a Warding amulet of the Owl, item level 31.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274245000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn legguards junk~
-ShD  Battleworn legguards~
-Desc Battleworn legguards lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn legguards junk provenance~ Battleworn legguards, item level 31.
-Quality: junk; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274278000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name battleworn band junk~
-ShD  a Battleworn band~
-Desc A Battleworn band lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn band junk provenance~ a Battleworn band, item level 31.
-Quality: junk; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274299000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed greaves junk~
-ShD  Frayed greaves~
-Desc Frayed greaves lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed greaves junk provenance~ Frayed greaves, item level 31.
-Quality: junk; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274322000.
 ~
 End
 
@@ -1879,24 +2078,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sturdy coif common~
-ShD  a Sturdy coif~
-Desc A Sturdy coif lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy coif common provenance~ a Sturdy coif, item level 32.
-Quality: common; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274429000.
-~
-End
-
-#O
 Vnum 39944
 Nest 0
 Wear -1
@@ -1904,60 +2085,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked tower shield junk~
-ShD  a Cracked tower shield~
-Desc A Cracked tower shield lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked tower shield junk provenance~ a Cracked tower shield, item level 32.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274471000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy leggings common~
-ShD  Sturdy leggings~
-Desc Sturdy leggings lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy leggings common provenance~ Sturdy leggings, item level 32.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274492000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound armband common~
-ShD  a Sound armband~
-Desc A Sound armband lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe sound armband common provenance~ a Sound armband, item level 32.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274565000.
-~
 End
 
 #O
@@ -1973,42 +2100,6 @@ Cond 100
 Repd 0
 Val  32 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name plain girdle common~
-ShD  a Plain girdle~
-Desc A Plain girdle lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain girdle common provenance~ a Plain girdle, item level 32.
-Quality: common; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274607000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked shield junk~
-ShD  a Cracked shield~
-Desc A Cracked shield lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked shield junk provenance~ a Cracked shield, item level 32.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274733000.
-~
 End
 
 #O
@@ -2030,24 +2121,6 @@ Affect -1 32 -1 -3 24 0 0
 ExDe lucky amulet branani magic provenance~ a Lucky amulet of Branani, item level 32.
 Quality: magic; made for a mage.
 Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274820000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name moth-eaten cloak junk~
-ShD  a Moth-eaten cloak~
-Desc A Moth-eaten cloak lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten cloak junk provenance~ a Moth-eaten cloak, item level 33.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274848000.
 ~
 End
 
@@ -2084,24 +2157,6 @@ Affect -1 33 -1 20 13 0 0
 ExDe warding gloves breas magic provenance~ Warding gloves of Breas, item level 33.
 Quality: magic; made for a monk.
 Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274892000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name moth-eaten girdle junk~
-ShD  a Moth-eaten girdle~
-Desc A Moth-eaten girdle lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten girdle junk provenance~ a Moth-eaten girdle, item level 33.
-Quality: junk; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274935000.
 ~
 End
 
@@ -2160,24 +2215,6 @@ ExDe boneshroud robe rare provenance~ Boneshroud, a robe, item level 33.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name moth-eaten belt junk~
-ShD  a Moth-eaten belt~
-Desc A Moth-eaten belt lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 33.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275185000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2190,25 +2227,6 @@ Cond 100
 Repd 0
 Val  33 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cloak common~
-ShD  a Sturdy cloak~
-Desc A Sturdy cloak lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 33.
-Quality: common; made for a mage.
-Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275218000.
-~
 End
 
 #O
@@ -2251,24 +2269,6 @@ Affect -1 33 -1 27 13 0 0
 ExDe stout signet breas magic provenance~ a Stout signet of Breas, item level 33.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275288000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted amulet junk~
-ShD  a Rusted amulet~
-Desc A Rusted amulet lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe rusted amulet junk provenance~ a Rusted amulet, item level 33.
-Quality: junk; made for a mage.
-Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275310000.
 ~
 End
 
