@@ -51692,3 +51692,24 @@
 1797276416	cmd	Luciano	35	40232	dungeon.are	standing	100	0	-	north		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
 1797276418	cmd	Luciano	35	40240	dungeon.are	standing	100	0	-	west		A forgotten shrine //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A shrine	-	+
 1797276419	cmd	Luciano	35	40240	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-93]	-	-
+1797276422	cmd	Luciano	35	40240	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-99]	-	-
+1797276424	cmd	Luciano	35	40240	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The midshipman! [-196]	-	-
+1797276427	cmd	Luciano	35	40240	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The midshipman! [-187]	-	-
+1797276430	cmd	Luciano	35	40240	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-106]	-	-
+1797276433	got	Luciano	35	40240	dungeon.are	39829	a Rusted tower shield	armor	35	535710	autoloot	corpse of The midshipman
+1797276433	coin	Luciano	35	40240	dungeon.are	+1	loot	autoloot	corpse of The midshipman	4731253398
+1797276433	coin	Luciano	35	40240	dungeon.are	+68	loot	cast	corpse of The midshipman	4731253466
+1797276433	cmd	Luciano	35	40240	dungeon.are	fighting	98	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-88] // The midshipman is DEAD!! // You receive 100 experience points.	-	+
+1797276436	cmd	Luciano	35	40240	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (23/23 cleared), 107 min left. // The stair down is in A smugglers' stair going down, 5 rooms away: head east from here, then go DOWN. // This run: +3.5 levels (cap 6.25), 7687 experience, 31	-	+
+1797276436	cmd	Luciano	35	40232	dungeon.are	standing	98	0	-	east		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797276438	cmd	Luciano	35	40231	dungeon.are	standing	98	0	-	south		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797276439	cmd	Luciano	35	40230	dungeon.are	standing	98	0	-	south		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797276440	cmd	Luciano	35	40239	dungeon.are	standing	98	0	-	east		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1797276441	cmd	Luciano	35	40243	dungeon.are	standing	98	0	-	north		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.  A	-	+
+1797276443	cmd	Luciano	35	40250	dungeon.are	standing	98	1	-	down		Found for you: Mireguard greaves. // About the same as Lucky legguards of the Fox (+1 hidden). // Found for you: Superior gauntlets of Elestair.	-	+
+1797276444	cmd	Luciano	35	40253	dungeon.are	standing	98	0	-	east		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.	-	+
+1797276445	cmd	Luciano	35	40253	dungeon.are	standing	98	0	-	kill	foe	Your stab hits The angry pirate. [-11] // The angry pirate dodges your attack. // The angry pirate parries your attack.	-	+
+1797276448	cmd	Luciano	35	40253	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-103]	-	-
+1797276451	cmd	Luciano	35	40253	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The angry pirate! [-224]	-	-
+1797276454	cmd	Luciano	35	40253	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-95]	-	-
+1797276457	cmd	Luciano	35	40253	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The angry pirate! [-47]	-	-
