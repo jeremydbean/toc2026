@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797288580
+LogO 1797288629
 Vers 4
 Prom ~
 Race elf~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 52878
+Plyd 52927
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1529 510 43
-MeleeRatio 912 510
+SkillDamage 1519 511 43
+MeleeRatio 883 511
 Scro 22
 Room 39800
 Dungeon 34 1797289770 0 0 2027
@@ -43,10 +43,10 @@ DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
 DMastery ember 3
-HMV  1111 1111 2121 2121 352 352
+HMV  999 1111 1753 2121 352 352
 NewGold 44
 NewPlat 4811
-NewCopp 56
+NewCopp 146
 NewSilv 3
 BankCP 0
 IntTime 1797221555
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 554
+AchKills 555
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -127,7 +127,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797288580
+LastOut  1797288629
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797288178
@@ -139,9 +139,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2252
-Exp  95975
+Exp  96075
 Act  66812
-AfBy 2097792
+AfBy 2097664
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -188,7 +188,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 922 1945 352
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -449,14 +449,13 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'armor'  43  23 -20  17          0          0
-AffD 'stone skin'  38  12 -40  17          0          0
-AffD 'giant strength'  35  12   4   1          0          0
-AffD 'bless'  37  18   5  18          0          0
-AffD 'bless'  39  18  -5  24          0          0
-AffD 'shield'  39  26 -20  17          0          0
-AffD 'haste'  39   3   4   2    2097152          0
-AffD 'sanctuary'  42   0   0   0        128          0
+AffD 'armor'  43  22 -20  17          0          0
+AffD 'stone skin'  38  11 -40  17          0          0
+AffD 'giant strength'  34  11   4   1          0          0
+AffD 'bless'  36  17   5  18          0          0
+AffD 'bless'  38  17  -5  24          0          0
+AffD 'shield'  39  25 -20  17          0          0
+AffD 'haste'  39   2   4   2    2097152          0
 End
 
 #O
@@ -1311,6 +1310,236 @@ ExDe warding amulet owl magic provenance~ a Warding amulet of the Owl, item leve
 End
 
 #O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  41
+Cost 313773
+Cond 100
+Repd 0
+Val  41 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  34
+Cost 260202
+Cond 100
+Repd 0
+Val  34 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  33
+Cost 252549
+Cond 100
+Repd 0
+Val  33 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39838
+Nest 1
+Name scroll plain sight~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39826
+Nest 1
+Name miretread sandals rare~
+ShD  Miretread sandals~
+Desc Miretread sandals lie here.~
+ExtF 64
+Wear -1
+Lev  42
+Cost 2571408
+Cond 100
+Repd 0
+Affect -1 42 -1 -6 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 304 -1 1 0 0 0
+ExDe miretread sandals rare provenance~ Miretread sandals, item level 42.
+Quality: rare; made for a mage.
+Found by Luciano on floor 4 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284011000.
+~
+End
+
+#O
+Vnum 39830
+Nest 1
+Name embermantle mantle rare~
+ShD  Embermantle, a mantle~
+Desc Embermantle, a mantle lies here.~
+ExtF 64
+Wear -1
+Lev  38
+Cost 2326512
+Cond 100
+Repd 0
+Affect -1 38 -1 2 4 0 0
+Affect -1 38 -1 26 12 0 0
+Affect -1 38 -1 2 4 0 0
+Affect -1 38 -1 -4 24 0 0
+AffD 'socket' 304 -1 1 0 0 0
+ExDe embermantle mantle rare provenance~ Embermantle, a mantle, item level 38.
+Quality: rare; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281406000.
+~
+End
+
+#O
+Vnum 39830
+Nest 1
+Name stormmantle cape rare~
+ShD  Stormmantle, a cape~
+Desc Stormmantle, a cape lies here.~
+ExtF 64
+Wear -1
+Lev  38
+Cost 2326512
+Cond 100
+Repd 0
+Affect -1 38 -1 2 4 0 0
+Affect -1 38 -1 22 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 304 -1 1 0 0 0
+ExDe stormmantle cape rare provenance~ Stormmantle, a cape, item level 38.
+Quality: rare; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281342000.
+~
+End
+
+#O
+Vnum 39832
+Nest 1
+Name bonecuff armband rare~
+ShD  Bonecuff, an armband~
+Desc Bonecuff, an armband lies here.~
+ExtF 64
+Wear -1
+Lev  33
+Cost 2020392
+Cond 86
+Repd 0
+Affect -1 33 -1 2 3 0 0
+Affect -1 33 -1 5 12 0 0
+AffD 'socket' 313 -1 16 0 0 0
+ExDe bonecuff armband rare provenance~ Bonecuff, an armband, item level 33.
+Quality: rare; made for a mage.
+Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275262000.
+~
+End
+
+#O
 Vnum 3094
 Nest 0
 Wear -1
@@ -1425,32 +1654,6 @@ ExDe hoarfrost mantle set epic provenance~ the Hoarfrost mantle, item level 30.
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  30
-Cost 229590
-Cond 100
-Repd 0
-Val  30 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  30
-Cost 229590
-Cond 100
-Repd 0
-Val  30 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1512,32 +1715,6 @@ Cond 100
 Repd 0
 Val  25 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  32
-Cost 244896
-Cond 100
-Repd 0
-Val  32 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  33
-Cost 252549
-Cond 100
-Repd 0
-Val  33 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -1607,27 +1784,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name bonecuff armband rare~
-ShD  Bonecuff, an armband~
-Desc Bonecuff, an armband lies here.~
-ExtF 64
-Wear -1
-Lev  33
-Cost 2020392
-Cond 86
-Repd 0
-Affect -1 33 -1 2 3 0 0
-Affect -1 33 -1 5 12 0 0
-AffD 'socket' 313 -1 16 0 0 0
-ExDe bonecuff armband rare provenance~ Bonecuff, an armband, item level 33.
-Quality: rare; made for a mage.
-Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275262000.
-~
-End
-
-#O
 Vnum 39833
 Nest 0
 Name stout signet breas magic~
@@ -1669,19 +1825,6 @@ ExDe stout helm oak magic provenance~ a Stout helm of the Oak, item level 34.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797275861000.
 ~
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  34
-Cost 260202
-Cond 100
-Repd 0
-Val  34 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -1744,19 +1887,6 @@ Repd 0
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  37
-Cost 283161
-Cond 100
-Repd 0
-Val  37 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 30583
 Nest 0
 Wear 16
@@ -1791,19 +1921,6 @@ ExDe grimmarch legguards rare provenance~ Grimmarch legguards, item level 26.
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  38
-Cost 290814
-Cond 100
-Repd 0
-Val  38 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39942
 Nest 0
 Wear -1
@@ -1811,51 +1928,6 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name stormmantle cape rare~
-ShD  Stormmantle, a cape~
-Desc Stormmantle, a cape lies here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 2326512
-Cond 100
-Repd 0
-Affect -1 38 -1 2 4 0 0
-Affect -1 38 -1 22 12 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 304 -1 1 0 0 0
-ExDe stormmantle cape rare provenance~ Stormmantle, a cape, item level 38.
-Quality: rare; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281342000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name embermantle mantle rare~
-ShD  Embermantle, a mantle~
-Desc Embermantle, a mantle lies here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 2326512
-Cond 100
-Repd 0
-Affect -1 38 -1 2 4 0 0
-Affect -1 38 -1 26 12 0 0
-Affect -1 38 -1 2 4 0 0
-Affect -1 38 -1 -4 24 0 0
-AffD 'socket' 304 -1 1 0 0 0
-ExDe embermantle mantle rare provenance~ Embermantle, a mantle, item level 38.
-Quality: rare; made for a mage.
-Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281406000.
-~
 End
 
 #O
@@ -1892,19 +1964,6 @@ ExDe rimecharm torc rare provenance~ Rimecharm, a torc, item level 38.
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name keen pendant devota magic~
@@ -1927,19 +1986,6 @@ ExDe keen pendant devota magic provenance~ a Keen pendant of Devota, item level 
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name grim sandals oak magic~
@@ -1958,19 +2004,6 @@ ExDe grim sandals oak magic provenance~ Grim sandals of the Oak, item level 39.
 Quality: magic; made for a monk.
 Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282036002.
 ~
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  41
-Cost 313773
-Cond 100
-Repd 0
-Val  41 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -2047,40 +2080,6 @@ Cond 100
 Repd 0
 Val  41 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  42
-Cost 321426
-Cond 100
-Repd 0
-Val  42 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name miretread sandals rare~
-ShD  Miretread sandals~
-Desc Miretread sandals lie here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 2571408
-Cond 100
-Repd 0
-Affect -1 42 -1 -6 17 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 304 -1 1 0 0 0
-ExDe miretread sandals rare provenance~ Miretread sandals, item level 42.
-Quality: rare; made for a mage.
-Found by Luciano on floor 4 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284011000.
-~
 End
 
 #O
@@ -2172,6 +2171,39 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sound leggings common~
+ShD  Sound leggings~
+Desc Sound leggings lie here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sound leggings common provenance~ Sound leggings, item level 43.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Ossuary of the Drowned Kings (run 34), 2026-12-14; serial 1797288607000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  43
+Cost 329079
+Cond 100
+Repd 0
+Val  43 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
