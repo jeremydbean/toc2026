@@ -54334,3 +54334,26 @@
 1797283653	cmd	Luciano	41	40073	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
 1797283656	cmd	Luciano	41	40074	dungeon.are	standing	100	0	-	west		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.	-	+
 1797283657	cmd	Luciano	41	40074	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797283663	cmd	Luciano	41	40075	dungeon.are	standing	100	0	-	west		A smoking corridor //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
+1797283665	cmd	Luciano	41	40076	dungeon.are	standing	100	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison grazes you. [-6] // A ruined forge	-	+
+1797283666	cmd	Luciano	41	40077	dungeon.are	standing	99	0	-	north		A cavern of ash //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797283667	cmd	Luciano	41	40078	dungeon.are	standing	99	0	-	north		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797283668	cmd	Luciano	41	40079	dungeon.are	standing	99	0	-	east		A ruined forge //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797283670	cmd	Luciano	41	40080	dungeon.are	standing	99	0	-	east		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797283671	cmd	Luciano	41	40080	dungeon.are	standing	99	0	-	unlock	north	*Click*	-	-
+1797283671	cmd	Luciano	41	40080	dungeon.are	standing	99	0	-	open	north	Ok.	-	-
+1797283671	cmd	Luciano	41	40082	dungeon.are	standing	99	0	-	north		A sealed ember vault //   Black glass crunches underfoot where the rock once ran like water.  Red // light pulses dimly through cracks in the rock.  An iron-bound chest sits	-	+
+1797283673	cmd	Luciano	41	40082	dungeon.are	standing	99	0	-	open	chest	It's already open.	-	-
+1797283673	got	Luciano	41	40082	dungeon.are	39829	a Rusted tower shield	armor	40	612240	get	an iron-bound chest
+1797283673	got	Luciano	41	40082	dungeon.are	39820	a Fine dagger	weapon	40	612240	get	an iron-bound chest
+1797283673	coin	Luciano	41	40082	dungeon.are	+1830000	loot	get	an iron-bound chest	4781094007
+1797283673	cmd	Luciano	41	40082	dungeon.are	standing	99	0	-	get	all chest	You get a Rusted tower shield from an iron-bound chest. // About the same as a Fine buckler. // You get a Fine dagger from an iron-bound chest.	-	+
+1797283674	cmd	Luciano	41	40082	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 3 of 5 at level 40 (20/23 cleared), 88 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair going d	-	+
+1797283676	cmd	Luciano	41	40080	dungeon.are	standing	99	0	-	south		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797283678	cmd	Luciano	41	40081	dungeon.are	standing	99	0	-	east		A stair going down //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.  Steps of	-	+
+1797283679	cmd	Luciano	41	40080	dungeon.are	standing	99	0	-	west		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797283680	cmd	Luciano	41	40079	dungeon.are	standing	99	0	-	west		A ruined forge //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797283681	cmd	Luciano	41	40078	dungeon.are	standing	99	0	-	west		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797283683	cmd	Luciano	41	40077	dungeon.are	standing	99	0	-	south		A cavern of ash //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797283684	cmd	Luciano	41	40076	dungeon.are	standing	99	0	-	south		A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797283685	cmd	Luciano	41	40075	dungeon.are	standing	99	0	-	south		A smoking corridor //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
