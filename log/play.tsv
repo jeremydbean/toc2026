@@ -52345,3 +52345,14 @@
 1797278659	cmd	Luciano	37	40285	dungeon.are	standing	80	0	-	east		A Healing Room //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
 1797278660	cmd	Luciano	37	40285	dungeon.are	standing	80	0	-	sleep		You go to sleep.	-	-
 1797278816	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=19 secs=900
+1797278900	cmd	Luciano	37	40285	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797278900	cmd	Luciano	37	40285	dungeon.are	standing	100	0	-	get	mau bag	I see nothing like that in the bag.	-	-
+1797278902	cmd	Luciano	37	40285	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797278907	cmd	Luciano	37	40285	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797278910	cmd	Luciano	37	40286	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797278911	cmd	Luciano	37	40287	dungeon.are	standing	100	0	-	west		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797278912	cmd	Luciano	37	40287	dungeon.are	standing	99	2	-	vnum	map	No mobiles by that name. // [   96] a blank map // [  928] a secret map of Olympus	-	+
+1797278918	cmd	Luciano	37	40288	dungeon.are	standing	100	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A drinking den	-	+
+1797278920	cmd	Luciano	37	40289	dungeon.are	standing	99	0	-	west		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797278921	cmd	Luciano	37	40290	dungeon.are	standing	99	0	-	west		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797278922	cmd	Luciano	37	40291	dungeon.are	standing	99	0	-	north		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
