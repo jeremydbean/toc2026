@@ -51489,3 +51489,13 @@
 1797276060	cmd	Luciano	34	40229	dungeon.are	fighting	75	0	fight	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (10/23 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 6.25), 6157 experience, 194 quest points.	-	+
 1797276061	cmd	Luciano	34	40229	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast devastates The drunk pirate! [-32]	-	-
 1797276064	cmd	Luciano	34	40229	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The drunk pirate! [-89]	-	-
+1797276067	coin	Luciano	34	40229	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	4731252546
+1797276067	coin	Luciano	34	40229	dungeon.are	+68	loot	cast	corpse of The drunk pirate	4731252614
+1797276067	cmd	Luciano	34	40229	dungeon.are	fighting	75	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The drunk pirate! [-109] // The drunk pirate is DEAD!! // You receive 100 experience points.	-	+
+1797276070	cmd	Luciano	34	40229	dungeon.are	standing	75	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (11/23 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 6.25), 6257 experience, 194 quest points.	-	+
+1797276070	cmd	Luciano	34	40229	dungeon.are	standing	75	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797276071	cmd	Luciano	34	40229	dungeon.are	standing	75	0	-	sleep		You go to sleep.	-	-
+1797276078	cmd	Luciano	34	40229	dungeon.are	sleeping	75	0	-	restore	self		-	-
+1797276080	cmd	Luciano	34	40229	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797276081	cmd	Luciano	34	40229	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797276086	cmd	Luciano	34	40229	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
