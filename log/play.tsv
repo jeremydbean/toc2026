@@ -53346,3 +53346,13 @@
 1797281733	cmd	Luciano	38	40015	dungeon.are	standing	60	0	-	south		A smoking corridor //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.  Vents in the floor hiss with scalding	-	+
 1797281734	cmd	Luciano	38	40016	dungeon.are	standing	60	0	-	south		You choke and gag on noxious fumes that fill the air. // A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The stink of sulphur	-	+
 1797281736	cmd	Luciano	38	40016	dungeon.are	standing	62	0	-	cast	'acid blast' foe	Your acid blast mauls the Great Red Dragon. [-23]	-	-
+1797281743	cmd	Luciano	38	40016	dungeon.are	fighting	60	0	fight	restore	self	Luciano restored.	-	-
+1797281744	cmd	Luciano	38	40016	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-141]	-	-
+1797281747	cmd	Luciano	38	40016	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-212]	-	-
+1797281750	cmd	Luciano	38	40016	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-68]	-	-
+1797281753	cmd	Luciano	38	40016	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast MANGLES the Great Red Dragon! [-53]	-	-
+1797281756	cmd	Luciano	38	40016	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-140]	-	-
+1797281759	cmd	Luciano	38	40016	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the Great Red Dragon! [-42]	-	-
+1797281762	coin	Luciano	38	40016	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	4775679662
+1797281762	coin	Luciano	38	40016	dungeon.are	+76	loot	cast	corpse of the Great Red Dragon	4775679738
+1797281762	cmd	Luciano	38	40016	dungeon.are	fighting	98	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-224] // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
