@@ -51035,3 +51035,22 @@
 1797275162	cmd	Luciano	33	40209	dungeon.are	standing	85	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797275163	cmd	Luciano	33	40191	dungeon.are	standing	100	0	-	west		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797275165	cmd	Luciano	33	40191	dungeon.are	standing	100	0	-	kill	foe	Your stab misses the captain. [-0] // Your stab injures the captain. [-14] // The captain dodges your attack.	-	-
+1797275167	cmd	Luciano	33	40191	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-190]	-	-
+1797275170	cmd	Luciano	33	40191	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-170]	-	-
+1797275173	cmd	Luciano	33	40191	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-162]	-	-
+1797275176	cmd	Luciano	33	40191	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the captain! [-225]	-	-
+1797275179	cmd	Luciano	33	40191	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the captain! [-76]	-	-
+1797275182	cmd	Luciano	33	40191	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the captain! [-84]	-	-
+1797275185	got	Luciano	33	40191	dungeon.are	39831	a Moth-eaten belt	armor	33	505098	autoloot	corpse of the captain
+1797275185	got	Luciano	33	40191	dungeon.are	39837	a draught of second wind	potion	33	252549	autoloot	corpse of the captain
+1797275185	coin	Luciano	33	40191	dungeon.are	+1	loot	autoloot	corpse of the captain	4731250848
+1797275185	coin	Luciano	33	40191	dungeon.are	+72	loot	cast	corpse of the captain	4731250920
+1797275185	cmd	Luciano	33	40191	dungeon.are	fighting	97	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-190] // The captain is DEAD!! // You receive 144 experience points.	-	+
+1797275188	cmd	Luciano	33	40191	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold (Hard), floor 2 of 5 at level 33 (7/21 cleared), 128 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is in A smugglers' stair going down, 6 rooms away: he	-	+
+1797275188	cmd	Luciano	33	40194	dungeon.are	standing	97	0	-	north		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797275189	cmd	Luciano	33	40194	dungeon.are	standing	97	0	-	cast	'acid blast' foe	Your acid blast MANGLES the skeleton! [-55]	-	-
+1797275192	cmd	Luciano	33	40194	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the skeleton! [-201]	-	-
+1797275195	cmd	Luciano	33	40194	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the skeleton! [-89]	-	-
+1797275198	cmd	Luciano	33	40194	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the skeleton! [-62]	-	-
+1797275200	cmd	Luciano	33	40194	dungeon.are	fighting	97	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797275203	cmd	Luciano	33	40194	dungeon.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the skeleton! [-90]	-	-
