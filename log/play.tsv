@@ -55960,3 +55960,22 @@
 1797292529	coin	Trentlin	54	40020	dungeon.are	+2	loot	autogold	corpse of the Treant	23106741283
 1797292531	cmd	Luciano	44	40160	dungeon.are	standing	100	9	-	dungeon	start nightmare 2	Found for you: a Frayed belt. // About the same as a Champion's sash. // Found for you: a Frayed torc.	-	+
 1797292532	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	look	in co	Corpse of the Treant contains: //      Nothing.	-	-
+1797292534	cmd	Luciano	44	40160	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797292534	cmd	Luciano	44	40160	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797292534	cmd	Luciano	44	40160	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (0/23 cleared), 127 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 6.625), 0 experience, 0 quest points.	-	+
+1797292536	coin	Trentlin	54	40020	dungeon.are	+102	loot	sacrifice	-	23106741385
+1797292536	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	sacrifice	co	The Gods give you 102 copper coins for your sacrifice.	-	-
+1797292536	cmd	Luciano	44	40160	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797292536	state	Trentlin	54	40020	dungeon.are	lvl=54 hp=925/954 mana=2365/2544 mv=494/517 align=517 exp=168293 coin=6930020486 bank=16176720899 qp=967 prac=1 train=18 stash=68/150 remorts=1
+1797292536	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	score		| Name:     Trentlin | Level:           54 | Class:     Monk | // | Played:   46 hours | Sex:           Male | Guild:     Monk | // | Age:      19 years | Race:         Dwarf | Castle:    None |	-	+
+1797292537	cmd	Luciano	44	40160	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1797292539	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	who		[44 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // [54 Dwarf   Kngt  ] Trentlin the Knight of the Castle // Players found: 2	-	-
+1797292541	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	scan		A Prism Cat                        -to the South. // A towering, black scaled demon          -to the far South. // the guardian demon                 -to the West.	-	-
+1797292543	cmd	Trentlin	54	40019	dungeon.are	standing	96	0	-	south		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1797292544	cmd	Luciano	44	40160	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1797292546	laid	-	0	0	-	894	component	88	a vial of green slime	5216	oldthalo.are	scatter
+1797292547	cmd	Luciano	44	40160	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797292550	cmd	Luciano	44	40163	dungeon.are	standing	100	0	-	east		A furnace-hot vault //   The walls are streaked with soot in the shape of reaching hands.  The air // shimmers with heat, and every breath burns.  A faint draught stirs along	-	+
+1797292550	cmd	Luciano	44	40163	dungeon.are	standing	100	0	-	east		A Scorched Giant lunges into your path before you can get away! // You parry A Scorched Giant's attack.	-	-
+1797292551	cmd	Luciano	44	40163	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS A Scorched Giant! [-41]	-	-
+1797292551	cmd	Trentlin	54	40019	dungeon.are	fighting	86	0	fight	look	ca	This is probably the most interesting creature you have ever seen. Its body // appears to be made of glass, but it reflects the light of the sun, and other // light sources to appear to be rainbow colored. This is a minion of the	-	+
