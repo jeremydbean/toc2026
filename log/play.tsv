@@ -56069,3 +56069,25 @@
 1797292668	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	look	in co	Corpse of The Master Cat contains: //      a draught of second wind	-	-
 1797292671	got	Trentlin	54	40017	dungeon.are	39837	a draught of second wind	potion	54	7300854	get	corpse of The Master Cat
 1797292671	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	get	all co	You get a draught of second wind from corpse of The Master Cat.	-	-
+1797292674	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	quaff	drau	You quaff a draught of second wind. // You feel fully refreshed!	-	-
+1797292675	coin	Trentlin	54	40017	dungeon.are	+104	loot	sacrifice	-	23106741599
+1797292675	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	sacrifice	co	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797292676	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	scan		the Treant                         -to the East. // the Treant                         -to the far East.	-	-
+1797292677	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1797292685	cmd	Trentlin	54	40017	dungeon.are	standing	79	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797292689	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	east		A root-split chamber //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1797292689	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	kill	tr	Your punch ^^^ DESTROYS ^^^ the Treant! // The Treant parries your attack. // Your punch ^^^ DESTROYS ^^^ the Treant!	-	-
+1797292693	cmd	Trentlin	54	40016	dungeon.are	fighting	79	0	fight	exits		Obvious exits: // East  - A hall of painted pillars // South - A courtyard swallowed by trees	-	+
+1797292695	cmd	Trentlin	54	40016	dungeon.are	fighting	79	0	fight	scan		the Treant                         -to the East. // the High Priest                    -to the far East. // the Treant                         -to the South.	-	-
+1797292699	cmd	Trentlin	54	40016	dungeon.are	fighting	79	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury MUTILATES the Treant! // Your crackling fists of fury MUTILATES the Treant!	-	+
+1797292707	coin	Trentlin	54	40016	dungeon.are	+2	loot	autogold	corpse of the Treant	23106741601
+1797292707	cmd	Trentlin	54	40016	dungeon.are	fighting	79	1	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury hits the Treant. // Your frost-wreathed fists of fury decimates the Treant!	-	+
+1797292714	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	look	in co	Corpse of the Treant contains: //      a tattered dungeon map //      (Magical) Grim fist wraps of the Bear	-	+
+1797292719	got	Trentlin	54	40016	dungeon.are	39822	Grim fist wraps of the Bear	armor	54	29203416	get	corpse of the Treant
+1797292719	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	get	wrap co	You get Grim fist wraps of the Bear from corpse of the Treant. // About the same as a pair of pincer gauntlets.	-	-
+1797292720	got	Trentlin	54	40016	dungeon.are	39804	a tattered dungeon map	map	1	0	get	corpse of the Treant
+1797292720	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	get	map co	You get a tattered dungeon map from corpse of the Treant.	-	-
+1797292722	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	compare	wrap	A) Grim fist wraps of the Bear -- Magic, item level 54 // B) a pair of pincer gauntlets, item level 40 (worn) //                        A            B	-	+
+1797292724	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	drop	wrap	You drop Grim fist wraps of the Bear.	-	-
+1797292725	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
+1797292734	laid	-	0	0	-	924	herb	45	a sarsaparilla vine	20529	emerald.are	scatter
