@@ -55951,3 +55951,12 @@
 1797292513	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	look	tr	It is a rather large creature resembling a tree. At the base of the trunk // is a large opening that looks very much like a mouth. // The Treant is in excellent condition.	-	-
 1797292513	cmd	Trentlin	54	40020	dungeon.are	standing	96	1	-	south		The Treant lunges into your path before you can get away! // You parry the Treant's attack.	-	-
 1797292516	cmd	Trentlin	54	40020	dungeon.are	fighting	96	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury mauls the Treant. // Your frost-wreathed fists of fury grazes the Treant.	-	+
+1797292519	cmd	Luciano	44	39800	dungeon.are	standing	100	31	-	set	char self encumbrance 100000	Set Luciano's carry encumbrance limit to 100000.	-	-
+1797292521	cmd	Luciano	44	39800	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1797292521	cmd	Luciano	44	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797292522	cmd	Trentlin	54	40020	dungeon.are	fighting	96	0	fight	kick		Your kick grazes the Treant.	-	-
+1797292527	cmd	Trentlin	54	40020	dungeon.are	fighting	96	0	fight	kick		Your kick mauls the Treant.	-	-
+1797292527	cmd	Luciano	44	39800	dungeon.are	standing	100	0	-	dungeon	start nightare 2	DUNGEON START, DUNGEON START HARD, or DUNGEON START NIGHTMARE <tier>.	-	-
+1797292529	coin	Trentlin	54	40020	dungeon.are	+2	loot	autogold	corpse of the Treant	23106741283
+1797292531	cmd	Luciano	44	40160	dungeon.are	standing	100	9	-	dungeon	start nightmare 2	Found for you: a Frayed belt. // About the same as a Champion's sash. // Found for you: a Frayed torc.	-	+
+1797292532	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	look	in co	Corpse of the Treant contains: //      Nothing.	-	-
