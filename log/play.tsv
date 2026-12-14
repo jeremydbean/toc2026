@@ -51420,3 +51420,24 @@
 1797275940	cmd	Luciano	34	40221	dungeon.are	fighting	92	0	fight	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (5/22 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 6.25), 5583 experience, 194 quest points.	-	+
 1797275940	cmd	Luciano	34	40221	dungeon.are	fighting	92	0	fight	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> a rogue noble! [-168]	-	-
 1797275943	cmd	Luciano	34	40221	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a rogue noble! [-191]	-	-
+1797275946	cmd	Luciano	34	40221	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a rogue noble! [-211]	-	-
+1797275949	got	Luciano	34	40221	dungeon.are	39837	a strong healing draught	potion	34	260202	autoloot	corpse of a rogue noble
+1797275949	coin	Luciano	34	40221	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	4731252191
+1797275949	coin	Luciano	34	40221	dungeon.are	+66	loot	cast	corpse of a rogue noble	4731252257
+1797275949	cmd	Luciano	34	40221	dungeon.are	fighting	88	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a rogue noble! [-209] // A rogue noble is DEAD!! // You receive 100 experience points.	-	+
+1797275952	cmd	Luciano	34	40221	dungeon.are	standing	88	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (6/22 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 6.25), 5683 experience, 194 quest points.	-	+
+1797275952	cmd	Luciano	34	40222	dungeon.are	standing	88	0	-	south		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1797275952	cmd	Luciano	34	40223	dungeon.are	standing	88	0	-	south		A drinking den //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797275953	cmd	Luciano	34	40223	dungeon.are	standing	88	0	-	cast	'acid blast' foe	Your acid blast === OBLITERATES === The sleepy pirate! [-121]	-	-
+1797275956	cmd	Luciano	34	40223	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The sleepy pirate! [-91]	-	-
+1797275959	cmd	Luciano	34	40223	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to The sleepy pirate! [-260]	-	-
+1797275961	cmd	Luciano	34	40223	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The sleepy pirate! [-93]	-	-
+1797275964	got	Luciano	34	40223	dungeon.are	39830	a Cracked cape	armor	34	520404	autoloot	corpse of The sleepy pirate
+1797275964	coin	Luciano	34	40223	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	4731252258
+1797275964	coin	Luciano	34	40223	dungeon.are	+74	loot	cast	corpse of The sleepy pirate	4731252332
+1797275964	cmd	Luciano	34	40223	dungeon.are	fighting	86	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-179] // The sleepy pirate is DEAD!! // You receive 137 experience points.	-	+
+1797275967	cmd	Luciano	34	40223	dungeon.are	standing	87	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (7/22 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 6.25), 5820 experience, 194 quest points.	-	+
+1797275967	cmd	Luciano	34	40224	dungeon.are	standing	87	0	-	south		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797275968	cmd	Luciano	34	40224	dungeon.are	standing	87	0	-	south		Alas, you cannot go that way.	-	-
+1797275969	cmd	Luciano	34	40242	dungeon.are	standing	87	0	-	east		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1797275970	cmd	Luciano	34	40242	dungeon.are	standing	87	0	-	cast	'acid blast' foe	Your acid blast === OBLITERATES === The bucaneer! [-130]	-	-
