@@ -52853,3 +52853,10 @@
 1797280995	cmd	Luciano	37	40304	dungeon.are	fighting	51	24	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Mag Redhand Queen of Thieves! [-227] // Mag Redhand Queen of Thieves is DEAD!! // You receive 299 experience points.	-	+
 1797280998	cmd	Luciano	37	40304	dungeon.are	standing	51	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (27/27 cleared), 31 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This run: +5.8 levels (cap 6.25), 12849 experience, 551	-	+
 1797280998	cmd	Luciano	37	40304	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
+1797281006	cmd	Luciano	37	40304	dungeon.are	sleeping	55	0	-	inventory		You are carrying: //      a clear sapphire //      a Sturdy sash	-	+
+1797281010	cmd	Luciano	37	40304	dungeon.are	sleeping	55	0	-	wake		You wake and stand up.	-	-
+1797281010	cmd	Luciano	37	40304	dungeon.are	standing	55	0	-	wear	legg	You stop using Lucky legguards of the Fox. // You wear Grimmarch legguards on your legs.	-	-
+1797281012	item	Luciano	37	40304	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797281012	item	Luciano	37	40304	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=10 cond=100 inside=0	dungeon
+1797281012	cmd	Luciano	37	39800	dungeon.are	standing	55	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797281013	cmd	Luciano	37	39800	dungeon.are	standing	55	0	-	inventory		You are carrying: //      a clear sapphire //      a Sturdy sash	-	+
