@@ -53488,3 +53488,12 @@
 1797282000	cmd	Luciano	39	40002	dungeon.are	standing	82	0	-	west		A ledge above glowing rock //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
 1797282001	cmd	Luciano	39	40002	dungeon.are	standing	82	0	-	cast	'acid blast' foe	Your acid blast *** DEVASTATES *** The flaming beast from hell! [-72]	-	-
 1797282004	cmd	Luciano	39	40002	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The flaming beast from hell! [-132]	-	-
+1797282006	cmd	Luciano	39	40002	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The flaming beast from hell! [-213]	-	-
+1797282009	cmd	Luciano	39	40002	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The flaming beast from hell! [-133]	-	-
+1797282012	cmd	Luciano	39	40002	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The flaming beast from hell! [-189]	-	-
+1797282015	got	Luciano	39	40002	dungeon.are	39838	a scroll of plain sight	scroll	39	298467	autoloot	corpse of The flaming beast from hell
+1797282015	coin	Luciano	39	40002	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	4775680294
+1797282015	coin	Luciano	39	40002	dungeon.are	+76	loot	cast	corpse of The flaming beast from hell	4775680370
+1797282015	cmd	Luciano	39	40002	dungeon.are	fighting	82	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The flaming beast from hell! [-193] // The flaming beast from hell is DEAD!! // You receive 100 experience points.	-	+
+1797282018	cmd	Luciano	39	40002	dungeon.are	standing	82	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 1 of 5 at level 37 (24/24 cleared), 115 min left. // Floor 1 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair going 	-	+
+1797282018	cmd	Luciano	39	40002	dungeon.are	standing	82	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
