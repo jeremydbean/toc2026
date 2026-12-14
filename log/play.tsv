@@ -50119,3 +50119,38 @@
 1797273601	cmd	Luciano	30	40060	dungeon.are	standing	100	0	-	wear	ox	You do not have that item.	-	-
 1797273602	cmd	Luciano	30	40061	dungeon.are	standing	100	0	-	east		A tunnel of blue ice //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
 1797273603	cmd	Luciano	30	40061	dungeon.are	standing	100	0	-	kill	foe	The white dragon dodges your attack. // Your punch misses the white dragon. [-0] // Your punch misses the white dragon. [-0]	-	-
+1797273606	cmd	Luciano	30	40061	dungeon.are	fighting	98	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797273606	cmd	Luciano	30	40061	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the white dragon! [-91]	-	-
+1797273609	cmd	Luciano	30	40061	dungeon.are	fighting	96	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797273609	cmd	Luciano	30	40061	dungeon.are	fighting	96	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797273609	cmd	Luciano	30	40061	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the white dragon! [-142]	-	-
+1797273612	cmd	Luciano	30	40061	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast MASSACRES the white dragon! [-49]	-	-
+1797273615	got	Luciano	30	40061	dungeon.are	39824	a circlet of Branani	armor	30	918360	autoloot	corpse of the white dragon
+1797273615	got	Luciano	30	40061	dungeon.are	39837	a strong mana draught	potion	30	229590	autoloot	corpse of the white dragon
+1797273615	coin	Luciano	30	40061	dungeon.are	+1	loot	autoloot	corpse of the white dragon	4730298031
+1797273615	coin	Luciano	30	40061	dungeon.are	+54	loot	cast	corpse of the white dragon	4730298085
+1797273615	cmd	Luciano	30	40061	dungeon.are	fighting	93	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the white dragon! [-146] // The white dragon is DEAD!! // You receive 100 experience points.	-	+
+1797273618	cmd	Luciano	30	40061	dungeon.are	standing	93	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (1/20 cleared), 99 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797273618	cmd	Luciano	30	40061	dungeon.are	standing	93	0	-	wear	branani	You wear a circlet of Branani on your head.	-	-
+1797273618	cmd	Luciano	30	40062	dungeon.are	standing	93	0	-	east		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frost feathers every surface in delicate white ferns.  The ice underfoot	-	+
+1797273619	cmd	Luciano	30	40063	dungeon.are	standing	92	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A wind-scoured passage	-	+
+1797273620	cmd	Luciano	30	40063	dungeon.are	standing	92	0	-	kill	foe	Your punch injures a glaze wolf. [-14] // Your punch misses a glaze wolf. [-0] // A glaze wolf dodges your attack.	-	+
+1797273623	cmd	Luciano	30	40063	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a glaze wolf! [-73]	-	-
+1797273625	cmd	Luciano	30	40063	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a glaze wolf! [-128]	-	-
+1797273628	got	Luciano	30	40063	dungeon.are	39837	a strong mana draught	potion	30	229590	autoloot	corpse of a glaze wolf
+1797273628	coin	Luciano	30	40063	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	4730298086
+1797273628	coin	Luciano	30	40063	dungeon.are	+54	loot	cast	corpse of a glaze wolf	4730298140
+1797273628	cmd	Luciano	30	40063	dungeon.are	fighting	89	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-175] // A glaze wolf is DEAD!! // You receive 100 experience points.	-	+
+1797273631	cmd	Luciano	30	40063	dungeon.are	standing	89	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (2/20 cleared), 99 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797273631	cmd	Luciano	30	40064	dungeon.are	standing	89	0	-	east		A Healing Room //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.  This is a healing room.	-	+
+1797273632	cmd	Luciano	30	40065	dungeon.are	standing	89	0	-	east		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.	-	+
+1797273633	cmd	Luciano	30	40065	dungeon.are	standing	89	0	-	kill	foe	A glaze wolf parries your attack. // A glaze wolf dodges your attack. // A glaze wolf parries your attack.	-	+
+1797273635	cmd	Luciano	30	40065	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-164]	-	-
+1797273638	cmd	Luciano	30	40065	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a glaze wolf! [-142]	-	-
+1797273641	got	Luciano	30	40065	dungeon.are	39831	a Battleworn sash	armor	30	459180	autoloot	corpse of a glaze wolf
+1797273641	got	Luciano	30	40065	dungeon.are	39838	a scroll of plain sight	scroll	30	229590	autoloot	corpse of a glaze wolf
+1797273641	coin	Luciano	30	40065	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	4730298141
+1797273641	coin	Luciano	30	40065	dungeon.are	+54	loot	cast	corpse of a glaze wolf	4730298195
+1797273641	cmd	Luciano	30	40065	dungeon.are	fighting	90	2	fight	cast	'acid blast'	Your acid blast MUTILATES a glaze wolf! [-39] // A glaze wolf is DEAD!! // You receive 100 experience points.	-	+
+1797273644	cmd	Luciano	30	40065	dungeon.are	fighting	90	0	fight	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (3/20 cleared), 99 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797273644	cmd	Luciano	30	40065	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an ice viper! [-132]	-	-
