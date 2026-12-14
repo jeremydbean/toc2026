@@ -54319,3 +54319,18 @@
 1797283617	cmd	Luciano	41	40074	dungeon.are	standing	69	0	-	east		You choke and gag on noxious fumes that fill the air. // A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Black glass	-	+
 1797283619	cmd	Luciano	41	40073	dungeon.are	standing	69	0	-	east		A cooling lava tube //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
 1797283620	cmd	Luciano	41	40073	dungeon.are	standing	69	0	-	kill	foe	The Great Red Dragon parries your attack. // The Great Red Dragon parries your attack. // The Great Red Dragon parries your attack.	-	-
+1797283623	cmd	Luciano	41	40073	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-61]	-	-
+1797283626	cmd	Luciano	41	40073	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-106]	-	-
+1797283628	cmd	Luciano	41	40073	dungeon.are	fighting	63	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-269]	-	-
+1797283631	cmd	Luciano	41	40073	dungeon.are	fighting	63	0	fight	cast	'shocking grasp'	Your shocking grasp injures the Great Red Dragon. [-14]	-	-
+1797283643	cmd	Luciano	41	40073	dungeon.are	fighting	58	0	fight	restore	self	Luciano restored.	-	-
+1797283644	cmd	Luciano	41	40073	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** the Great Red Dragon! [-59]	-	-
+1797283647	cmd	Luciano	41	40073	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS the Great Red Dragon! [-48]	-	-
+1797283650	got	Luciano	41	40073	dungeon.are	39827	Rusted gloves	armor	41	627546	autoloot	corpse of the Great Red Dragon
+1797283650	coin	Luciano	41	40073	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	4779263923
+1797283650	coin	Luciano	41	40073	dungeon.are	+84	loot	cast	corpse of the Great Red Dragon	4779264007
+1797283650	cmd	Luciano	41	40073	dungeon.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-177] // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
+1797283653	cmd	Luciano	41	40073	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 3 of 5 at level 40 (20/23 cleared), 88 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair going d	-	+
+1797283653	cmd	Luciano	41	40073	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797283656	cmd	Luciano	41	40074	dungeon.are	standing	100	0	-	west		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797283657	cmd	Luciano	41	40074	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
