@@ -51372,3 +51372,17 @@
 1797275844	cmd	Luciano	34	40235	dungeon.are	standing	82	0	-	cast	'acid blast' foe	Your acid blast devastates a rogue noble! [-32]	-	-
 1797275846	cmd	Luciano	34	40235	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a rogue noble! [-203]	-	-
 1797275849	cmd	Luciano	34	40235	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a rogue noble! [-141]	-	-
+1797275852	cmd	Luciano	34	40235	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a rogue noble! [-84]	-	-
+1797275855	cmd	Luciano	34	40235	dungeon.are	fighting	80	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a rogue noble! [-161]	-	-
+1797275858	cmd	Luciano	34	40235	dungeon.are	fighting	80	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a rogue noble! [-122]	-	-
+1797275861	got	Luciano	34	40235	dungeon.are	39824	a Stout helm of the Oak	armor	34	1040808	autoloot	corpse of a rogue noble
+1797275861	coin	Luciano	34	40235	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	4731251970
+1797275861	coin	Luciano	34	40235	dungeon.are	+70	loot	cast	corpse of a rogue noble	4731252040
+1797275861	cmd	Luciano	34	40235	dungeon.are	fighting	80	2	fight	cast	'acid blast'	Your acid blast injures a rogue noble. [-14] // A rogue noble is DEAD!! // You receive 100 experience points.	-	+
+1797275864	cmd	Luciano	34	40235	dungeon.are	standing	80	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (3/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 6.25), 5309 experience, 194 quest points.	-	+
+1797275864	cmd	Luciano	34	40235	dungeon.are	standing	80	0	-	wear	oak	You stop using a circlet of Branani. // You wear a Stout helm of the Oak on your head.	-	-
+1797275864	cmd	Luciano	34	40235	dungeon.are	standing	76	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797275865	cmd	Luciano	34	40235	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
+1797275882	cmd	Luciano	34	40235	dungeon.are	sleeping	76	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797275882	cmd	Luciano	34	40235	dungeon.are	sleeping	76	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797275882	refused	Luciano	34	40235	dungeon.are	sleeping	76	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
