@@ -49867,3 +49867,13 @@
 1797272592	cmd	Luciano	28	40014	dungeon.are	standing	83	0	-	wear	fox	You wear Lucky legguards of the Fox on your legs.	-	-
 1797272593	cmd	Luciano	28	40014	dungeon.are	standing	83	0	-	wear	fox	You do not have that item.	-	-
 1797272593	cmd	Luciano	28	40014	dungeon.are	standing	83	0	-	sleep		You go to sleep.	-	-
+1797272690	cmd	Luciano	28	40014	dungeon.are	sleeping	91	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797272690	cmd	Luciano	28	40014	dungeon.are	sleeping	91	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797272690	refused	Luciano	28	40014	dungeon.are	sleeping	91	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797272701	cmd	Luciano	28	40014	dungeon.are	sleeping	91	0	-	restore	self		-	-
+1797272701	cmd	Luciano	28	40014	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797272702	cmd	Luciano	28	40014	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797272703	cmd	Luciano	28	40014	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797272703	cmd	Luciano	28	40014	dungeon.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797272703	cmd	Luciano	28	40014	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (9/16 cleared), 114 min left. // The stair down is right here: go DOWN. // This run: +1.2 levels (cap 5), 2646 experience, 0 quest points.	-	+
+1797272705	cmd	Luciano	28	40014	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
