@@ -50231,3 +50231,38 @@
 1797273788	cmd	Luciano	31	40076	dungeon.are	standing	72	0	-	wear	buckler	You do not have that item.	-	-
 1797273788	cmd	Luciano	31	40076	dungeon.are	standing	72	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797273788	cmd	Luciano	31	40075	dungeon.are	standing	72	0	-	north		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Old furs // lie frozen stiff in a corner, their owner long gone.  The ice underfoot	-	+
+1797273790	cmd	Luciano	31	40075	dungeon.are	standing	72	0	-	cast	'acid blast' foe	Your acid blast >>> ANNIHILATES <<< the giant! [-226]	-	-
+1797273793	got	Luciano	31	40075	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of the giant
+1797273793	coin	Luciano	31	40075	dungeon.are	+1	loot	autoloot	corpse of the giant	4730298487
+1797273793	coin	Luciano	31	40075	dungeon.are	+56	loot	cast	corpse of the giant	4730298543
+1797273793	cmd	Luciano	31	40075	dungeon.are	fighting	72	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the giant! [-212] // The giant is DEAD!! // You receive 100 experience points.	-	+
+1797273796	cmd	Luciano	31	40075	dungeon.are	standing	72	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (9/20 cleared), 96 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A frozen stair going down, 1 room away: h	-	+
+1797273796	cmd	Luciano	31	40069	dungeon.are	standing	72	0	-	north		You choke and gag on noxious fumes that fill the air. // A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  The walls are	-	+
+1797273797	cmd	Luciano	31	40068	dungeon.are	standing	72	0	-	west		A cold vaulted hall //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  A faint draught stirs along one	-	+
+1797273798	cmd	Luciano	31	40073	dungeon.are	standing	72	0	-	north		A tunnel of blue ice //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797273800	cmd	Luciano	31	40073	dungeon.are	standing	72	0	-	cast	'acid blast' foe	Your acid blast MUTILATES the giant polar bear! [-39]	-	-
+1797273802	cmd	Luciano	31	40073	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the giant polar bear! [-149]	-	-
+1797273805	cmd	Luciano	31	40073	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the giant polar bear! [-179]	-	-
+1797273808	cmd	Luciano	31	40073	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the giant polar bear! [-208]	-	-
+1797273811	coin	Luciano	31	40073	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	4730298544
+1797273811	coin	Luciano	31	40073	dungeon.are	+60	loot	cast	corpse of the giant polar bear	4730298604
+1797273811	cmd	Luciano	31	40073	dungeon.are	fighting	70	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the giant polar bear! [-179] // The giant polar bear is DEAD!! // You receive 127 experience points.	-	+
+1797273814	cmd	Luciano	31	40073	dungeon.are	standing	70	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (10/20 cleared), 96 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A frozen stair going down, 4 rooms away:	-	+
+1797273814	cmd	Luciano	31	40074	dungeon.are	standing	70	0	-	north		A frost-touched shrine //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.  A shrine of pale stone glows faintly	-	+
+1797273815	cmd	Luciano	31	40074	dungeon.are	standing	70	0	-	kill	foe	Your punch misses the giant polar bear. [-0] // The giant polar bear dodges your attack. // Your punch misses the giant polar bear. [-0]	-	+
+1797273818	cmd	Luciano	31	40074	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the giant polar bear! [-73]	-	-
+1797273821	cmd	Luciano	31	40074	dungeon.are	fighting	70	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797273823	cmd	Luciano	31	40074	dungeon.are	fighting	68	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the giant polar bear! [-164]	-	-
+1797273826	coin	Luciano	31	40074	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	4730298605
+1797273826	coin	Luciano	31	40074	dungeon.are	+54	loot	cast	corpse of the giant polar bear	4730298659
+1797273826	cmd	Luciano	31	40074	dungeon.are	fighting	68	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the giant polar bear! [-132] // The giant polar bear is DEAD!! // You receive 100 experience points.	-	+
+1797273829	cmd	Luciano	31	40074	dungeon.are	standing	68	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (11/20 cleared), 96 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A frozen stair going down, 5 rooms away:	-	+
+1797273829	cmd	Luciano	31	40073	dungeon.are	standing	68	0	-	south		A tunnel of blue ice //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797273830	cmd	Luciano	31	40068	dungeon.are	standing	68	0	-	south		A cold vaulted hall //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  A faint draught stirs along one	-	+
+1797273832	cmd	Luciano	31	40067	dungeon.are	standing	68	0	-	west		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Icicles as // long as spears hang from the ceiling.	-	+
+1797273833	cmd	Luciano	31	40071	dungeon.are	standing	68	0	-	north		A hall of icicles //   Somewhere ice cracks with a sound like a breaking bone.  A low wind moans // through the passages, bitterly cold.	-	+
+1797273834	cmd	Luciano	31	40071	dungeon.are	standing	68	0	-	kill	foe	The giant polar bear parries your attack. // The giant polar bear parries your attack. // Your punch misses the giant polar bear. [-0]	-	+
+1797273837	cmd	Luciano	31	40071	dungeon.are	fighting	68	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the giant polar bear! [-154]	-	-
+1797273840	cmd	Luciano	31	40071	dungeon.are	fighting	68	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the giant polar bear! [-41]	-	-
+1797273842	cmd	Luciano	31	40071	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast maims the giant polar bear! [-33]	-	-
+1797273845	cmd	Luciano	31	40071	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast MANGLES the giant polar bear! [-55]	-	-
