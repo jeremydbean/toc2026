@@ -55914,3 +55914,17 @@
 1797292427	laid	-	0	0	-	877	component	85	a vial of crushed tarrasque scale	10156	glitter.are	scatter
 1797292429	cmd	Trentlin	54	40003	dungeon.are	standing	99	0	-	kill	ca	Your punch <<< ERADICATES >>> a champion Prism Cat! // Your punch ^^^ DESTROYS ^^^ a champion Prism Cat! // A champion Prism Cat parries your attack.	-	-
 1797292431	cmd	Trentlin	54	40003	dungeon.are	fighting	99	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MASSACRES a champion Prism Cat! // Your blazing fists of fury hits a champion Prism Cat.	-	+
+1797292440	cmd	Trentlin	54	40003	dungeon.are	fighting	98	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury grazes a champion Prism Cat. // Your crackling fists of fury *** DEVASTATES *** a champion Prism Cat!	-	+
+1797292445	achieved	Trentlin	54	40003	dungeon.are	champion-pack	10	2594	(violence)
+1797292445	coin	Trentlin	54	40003	dungeon.are	+2	loot	autogold	corpse of a champion Prism Cat	23106741173
+1797292453	cmd	Trentlin	54	40003	dungeon.are	standing	95	0	-	look	in cor	Corpse of a champion Prism Cat contains: //      (Magical) Arcane fist wraps of the Oak	-	-
+1797292459	got	Trentlin	54	40003	dungeon.are	10	corpse of a champion Prism Cat	npc corpse	53	0	get	the floor
+1797292459	cmd	Trentlin	54	40003	dungeon.are	standing	95	0	-	get	all	You get corpse of a champion Prism Cat.	-	-
+1797292464	cmd	Trentlin	54	40003	dungeon.are	standing	95	0	-	drop	cor	You drop corpse of a champion Prism Cat.	-	-
+1797292466	got	Trentlin	54	40003	dungeon.are	39822	Arcane fist wraps of the Oak	armor	54	29203416	get	corpse of a champion Prism Cat
+1797292466	achieved	Trentlin	54	40003	dungeon.are	loot-magic	5	2599	get
+1797292466	cmd	Trentlin	54	40003	dungeon.are	standing	95	0	-	get	all cor	You get Arcane fist wraps of the Oak from corpse of a champion Prism Cat. //                     ACHIEVEMENT EARNED // Something Blue  +5 points	-	+
+1797292470	laid	-	0	0	-	880	herb	36	a belladonna plant	29322	korzath2.are	scatter
+1797292470	laid	-	0	0	-	881	herb	49	a pomegranate	29295	korzath2.are	scatter
+1797292470	laid	-	0	0	-	882	component	65	a dragon's scale	4014	moria.are	scatter
+1797292471	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	compare	wrap	A) Arcane fist wraps of the Oak -- Magic, item level 54 // B) a pair of pincer gauntlets, item level 40 (worn) //                        A            B	-	+
