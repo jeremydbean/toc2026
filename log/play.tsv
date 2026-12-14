@@ -50375,3 +50375,14 @@
 1797274011	cmd	Luciano	31	40079	dungeon.are	standing	78	0	-	south		A frozen gallery //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1797274013	cmd	Luciano	31	40064	dungeon.are	standing	78	0	-	south		A Healing Room //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.  This is a healing room.	-	+
 1797274014	cmd	Luciano	31	40065	dungeon.are	standing	78	0	-	east		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.	-	+
+1797274015	cmd	Luciano	31	40066	dungeon.are	standing	78	0	-	east		A tunnel of blue ice //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797274017	cmd	Luciano	31	40067	dungeon.are	standing	78	0	-	east		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Icicles as // long as spears hang from the ceiling.	-	+
+1797274018	cmd	Luciano	31	40068	dungeon.are	standing	78	0	-	east		A cold vaulted hall //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  A faint draught stirs along one	-	+
+1797274019	cmd	Luciano	31	40069	dungeon.are	standing	78	0	-	east		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797274020	cmd	Luciano	31	40075	dungeon.are	standing	78	0	-	south		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Old furs // lie frozen stiff in a corner, their owner long gone.  The ice underfoot	-	+
+1797274022	cmd	Luciano	31	40076	dungeon.are	standing	77	0	-	south		You choke and gag on noxious fumes that fill the air. // A frozen stair going down //   A low wind moans through the passages, bitterly cold.  Every sound is	-	+
+1797274023	cmd	Luciano	31	40090	dungeon.are	standing	77	1	-	down		Found for you: a Plain robe. // About the same as a Frayed hauberk. // Found for you: a band of Draga.	-	+
+1797274023	cmd	Luciano	31	40090	dungeon.are	standing	77	0	-	wear	draga	You do not have that item.	-	-
+1797274024	cmd	Luciano	31	40091	dungeon.are	standing	77	0	-	north		A frost-touched shrine //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  A shrine of	-	+
+1797274025	cmd	Luciano	31	40091	dungeon.are	standing	77	0	-	kill	foe	A glaze wolf parries your attack. // Your stab misses a glaze wolf. [-0] // A glaze wolf parries your attack.	-	-
+1797274028	cmd	Luciano	31	40091	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-189]	-	-
