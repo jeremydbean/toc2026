@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797275075
+LogO 1797275126
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 39839
+Plyd 39890
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -40,7 +40,7 @@ Dungeon 32 1797275649 0 0 2027
 DRenown 404 404 0 20801 43 20801 7 0 0 20801 2972 6 1 5 4 6 1 1 4 1 1 1 15 4 -
 DMastery forge 1
 DMastery frost 1
-HMV  757 867 757 1454 292 292
+HMV  556 867 825 1454 292 292
 NewGold 29
 NewPlat 4730
 NewCopp 7307
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 7
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797275075
+LastOut  1797275126
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 847 1432 292
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -431,14 +431,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'bless'  31  33  -4  24          0          0
-AffD 'bless'  32  33   4  18          0          0
-AffD 'shield'  31  35 -20  17          0          0
-AffD 'giant strength'  28  16   3   1          0          0
-AffD 'stone skin'  30  16 -40  17          0          0
-AffD 'armor'  27   7 -20  17          0          0
-AffD 'sanctuary'  22  15   0   0        128          0
-AffD 'haste'  21  15   3   2    2097152          0
+AffD 'bless'  31  32  -4  24          0          0
+AffD 'bless'  32  32   4  18          0          0
+AffD 'shield'  31  34 -20  17          0          0
+AffD 'giant strength'  28  15   3   1          0          0
+AffD 'stone skin'  29  15 -40  17          0          0
+AffD 'armor'  27   6 -20  17          0          0
+AffD 'sanctuary'  22  14   0   0        128          0
+AffD 'haste'  20  14   3   2    2097152          0
 End
 
 #O
@@ -1787,21 +1787,6 @@ ExDe champions sash magic provenance~ a Champion's sash, item level 32.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274368000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
