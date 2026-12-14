@@ -55051,3 +55051,9 @@
 1797286800	cmd	Luciano	43	40141	dungeon.are	standing	75	0	-	north		The heart of the forge //   A broken anvil lies half sunk in hardened slag.  The air shimmers with // heat, and every breath burns.  A throne of slag stands before a pit of	-	+
 1797286802	cmd	Luciano	43	40141	dungeon.are	standing	75	0	-	kill	foe	Pyrrha the Undying Flame parries your attack. // Pyrrha the Undying Flame dodges your attack. // Pyrrha the Undying Flame parries your attack.	-	-
 1797286805	cmd	Luciano	43	40141	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS Pyrrha the Undying Flame! [-47]	-	-
+1797286807	cmd	Luciano	43	40141	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast mauls Pyrrha the Undying Flame. [-22]	-	-
+1797286810	cmd	Luciano	43	40141	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Pyrrha the Undying Flame! [-120]	-	-
+1797286813	cmd	Luciano	43	40141	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Pyrrha the Undying Flame! [-102]	-	-
+1797286816	item	Luciano	43	40141	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797286816	cmd	Luciano	43	40141	dungeon.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Pyrrha the Undying Flame! [-175]	-	-
+1797286819	cmd	Luciano	43	40141	dungeon.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast mauls Pyrrha the Undying Flame. [-24]	-	-
