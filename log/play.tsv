@@ -50046,3 +50046,20 @@
 1797273162	cmd	Luciano	30	40041	dungeon.are	standing	90	0	-	south		You choke and gag on noxious fumes that fill the air. // A cave of black ice //   Frost feathers every surface in delicate white ferns.  Blue light seeps	-	+
 1797273162	cmd	Luciano	30	40044	dungeon.are	standing	90	0	-	south		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Icicles as long as // spears hang from the ceiling.	-	+
 1797273163	cmd	Luciano	30	40044	dungeon.are	standing	90	0	-	kill	foe	An ice viper parries your attack. // An ice viper parries your attack. // Your punch misses an ice viper. [-0]	-	+
+1797273166	cmd	Luciano	30	40044	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> an ice viper! [-180]	-	-
+1797273169	cmd	Luciano	30	40044	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> an ice viper! [-175]	-	-
+1797273171	got	Luciano	30	40044	dungeon.are	39830	the Hoarfrost mantle	armor	30	2755080	autoloot	corpse of an ice viper
+1797273171	got	Luciano	30	40044	dungeon.are	39953	a clear gloomstone	treasure	18	367488	autoloot	corpse of an ice viper
+1797273171	got	Luciano	30	40044	dungeon.are	39838	a scroll of plain sight	scroll	30	229590	autoloot	corpse of an ice viper
+1797273171	coin	Luciano	30	40044	dungeon.are	+1	loot	autoloot	corpse of an ice viper	4730297746
+1797273171	coin	Luciano	30	40044	dungeon.are	+58	loot	cast	corpse of an ice viper	4730297804
+1797273171	cmd	Luciano	30	40044	dungeon.are	fighting	89	2	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an ice viper! [-150] // An ice viper is DEAD!! // You receive 302 experience points (151 of them rested).	-	+
+1797273174	cmd	Luciano	30	40044	dungeon.are	standing	89	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 29 (9/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 5), 6246 experience, 84 quest points.	-	+
+1797273175	cmd	Luciano	30	40044	dungeon.are	standing	89	0	-	wear	mantle	You stop using a Plain mantle. // You wear the Hoarfrost mantle about your body.	-	-
+1797273175	cmd	Luciano	30	40044	dungeon.are	standing	89	0	-	wear	mantle	You stop using the Hoarfrost mantle. // You wear a Plain mantle about your body.	-	-
+1797273175	cmd	Luciano	30	40043	dungeon.are	standing	89	0	-	east		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797273175	cmd	Luciano	30	40043	dungeon.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1797273176	cmd	Luciano	30	40042	dungeon.are	standing	89	0	-	north		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1797273178	cmd	Luciano	30	40042	dungeon.are	standing	89	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-176]	-	-
+1797273180	cmd	Luciano	30	40042	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-167]	-	-
+1797273183	cmd	Luciano	30	40042	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** the Great White Dragon! [-58]	-	-
