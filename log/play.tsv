@@ -54779,3 +54779,19 @@
 1797284438	cmd	Luciano	42	40135	dungeon.are	standing	54	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797284438	cmd	Luciano	42	40135	dungeon.are	standing	54	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797284439	cmd	Luciano	42	40141	dungeon.are	standing	87	0	-	north		The heart of the forge //   A broken anvil lies half sunk in hardened slag.  The air shimmers with // heat, and every breath burns.  A throne of slag stands before a pit of	-	+
+1797284441	cmd	Luciano	42	40141	dungeon.are	standing	87	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ Pyrrha the Undying Flame! [-92]	-	-
+1797284443	cmd	Luciano	42	40141	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Pyrrha the Undying Flame! [-74]	-	-
+1797284446	cmd	Luciano	42	40141	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to Pyrrha the Undying Flame! [-252]	-	-
+1797284449	cmd	Luciano	42	40141	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast injures Pyrrha the Undying Flame. [-16]	-	-
+1797284452	cmd	Luciano	42	40141	dungeon.are	fighting	70	0	fight	restore	self	Luciano restored.	-	-
+1797284452	cmd	Luciano	42	40141	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast decimates Pyrrha the Undying Flame! [-25]	-	-
+1797284455	cmd	Luciano	42	40141	dungeon.are	fighting	100	0	fight	peace		All is peaceful.	-	-
+1797284455	cmd	Luciano	42	40141	dungeon.are	standing	100	0	-	cast	'acid blast'	Cast the spell on whom?	-	-
+1797284455	cmd	Luciano	42	40141	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (9/20 cleared), 75 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame:	-	+
+1797284456	cmd	Luciano	42	40141	dungeon.are	standing	100	0	-	kill	foe	Pyrrha the Undying Flame parries your attack. // Pyrrha the Undying Flame dodges your attack. // Pyrrha the Undying Flame parries your attack.	-	+
+1797284459	cmd	Luciano	42	40141	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Pyrrha the Undying Flame! [-108]	-	-
+1797284461	cmd	Luciano	42	40141	dungeon.are	fighting	90	0	fight	peace		All is peaceful.	-	-
+1797284462	cmd	Luciano	42	40141	dungeon.are	standing	90	0	-	cast	'acid blast'	Cast the spell on whom?	-	-
+1797284462	refused	Luciano	42	40141	dungeon.are	standing	90	1	-	(unknown)		Huh? Did you mean PEACE or PLACE?	refusal:unknown-command	-
+1797284462	cmd	Luciano	42	40141	dungeon.are	standing	90	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (9/20 cleared), 75 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame:	-	+
+1797284462	cmd	Luciano	42	40141	dungeon.are	standing	90	0	-	peace		All is peaceful.	-	-
