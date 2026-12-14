@@ -51741,3 +51741,15 @@
 1797277016	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=13 secs=900
 1797277287	cmd	Luciano	35	40257	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797277289	cmd	Luciano	35	40257	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797277293	cmd	Luciano	35	40257	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797277298	cmd	Luciano	35	40257	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797277301	cmd	Luciano	35	40257	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797277304	cmd	Luciano	35	40257	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797277307	cmd	Luciano	35	40263	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797277307	cmd	Luciano	35	40263	dungeon.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797277308	cmd	Luciano	35	40263	dungeon.are	standing	100	0	-	kill	foe	The pirate dodges your attack. // The pirate parries your attack. // The pirate parries your attack.	-	-
+1797277311	cmd	Luciano	35	40263	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The pirate! [-221]	-	-
+1797277314	cmd	Luciano	35	40263	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The pirate! [-48]	-	-
+1797277316	cmd	Luciano	35	40263	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast devastates The pirate! [-32]	-	-
+1797277319	cmd	Luciano	35	40263	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The pirate! [-160]	-	-
+1797277323	cmd	Luciano	35	40263	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The pirate! [-83]	-	-
