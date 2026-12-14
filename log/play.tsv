@@ -53021,3 +53021,12 @@
 1797281096	cmd	Luciano	37	39800	dungeon.are	standing	57	0	-	put	all.gem bag	You put a cut gloomstone in Hermione's beaded handbag. // You put a flawed gloomstone in Hermione's beaded handbag. // You put a clear sapphire in Hermione's beaded handbag.	-	-
 1797281097	cmd	Luciano	37	39800	dungeon.are	standing	57	0	-	inventory		You are carrying: // ( 6) a scroll of plain sight //      the Marauder's Map	-	+
 1797281101	cmd	Luciano	37	39800	dungeon.are	standing	57	0	-	enter	dungeon nightmare 1	You do not see that here.	-	-
+1797281107	cmd	Luciano	37	40000	dungeon.are	standing	57	17	-	dungeon	start nightmare 1	Found for you: a Battleworn sash. // About the same as a Champion's sash. // Found for you: Runebite, a stiletto.	-	+
+1797281109	cmd	Luciano	37	40000	dungeon.are	standing	58	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797281109	cmd	Luciano	37	40000	dungeon.are	standing	58	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797281110	cmd	Luciano	37	40000	dungeon.are	standing	58	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 1 of 5 at level 37 (0/21 cleared), 130 min left. // Floor 1 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds 	-	+
+1797281111	cmd	Luciano	37	40000	dungeon.are	standing	58	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797281113	cmd	Luciano	37	40001	dungeon.are	standing	58	0	-	south		A cavern of ash //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797281114	cmd	Luciano	37	40001	dungeon.are	standing	58	0	-	restore	self	Luciano restored.	-	-
+1797281114	cmd	Luciano	37	40001	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> an Efreet! [-166]	-	-
+1797281117	cmd	Luciano	37	40001	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> an Efreet! [-177]	-	-
