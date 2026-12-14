@@ -52490,3 +52490,15 @@
 1797279129	cmd	Luciano	37	40285	dungeon.are	standing	70	0	-	east		A Healing Room //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
 1797279130	cmd	Luciano	37	40285	dungeon.are	standing	70	0	-	sleep		You go to sleep.	-	-
 1797279400	item	Luciano	37	40285	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797279407	cmd	Luciano	37	40285	dungeon.are	resting	73	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797279407	cmd	Luciano	37	40285	dungeon.are	resting	73	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797279407	cmd	Luciano	37	40285	dungeon.are	resting	73	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (26/27 cleared), 58 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797279409	cmd	Luciano	37	40285	dungeon.are	resting	73	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797279410	refused	Luciano	37	40285	dungeon.are	resting	73	0	-	cast	'haste'	Nah... You feel too relaxed...	refusal:position	-
+1797279412	cmd	Luciano	37	40284	dungeon.are	resting	73	0	-	north		You stand up. // A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797279414	cmd	Luciano	37	40283	dungeon.are	standing	73	0	-	north		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797279415	cmd	Luciano	37	40282	dungeon.are	standing	73	0	-	west		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797279416	cmd	Luciano	37	40281	dungeon.are	standing	73	0	-	north		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797279417	cmd	Luciano	37	40280	dungeon.are	standing	73	0	-	north		You choke and gag on noxious fumes that fill the air. // The foot of the hidden stair //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice,	-	+
+1797279419	cmd	Luciano	37	40281	dungeon.are	standing	73	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797279420	cmd	Luciano	37	40282	dungeon.are	standing	73	0	-	south		You choke and gag on noxious fumes that fill the air. // A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
