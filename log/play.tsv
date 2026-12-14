@@ -50852,3 +50852,17 @@
 1797274833	cmd	Luciano	32	40173	dungeon.are	fighting	51	0	fight	cast	'acid blast'	Your acid blast devastates The sailor! [-29]	-	-
 1797274836	cmd	Luciano	32	40173	dungeon.are	fighting	52	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The sailor! [-131]	-	-
 1797274839	cmd	Luciano	32	40173	dungeon.are	fighting	52	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The sailor! [-47]	-	-
+1797274842	cmd	Luciano	32	40173	dungeon.are	fighting	52	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sailor! [-178]	-	-
+1797274846	cmd	Luciano	32	40173	dungeon.are	fighting	52	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The sailor! [-63]	-	-
+1797274848	level	Luciano	33	40173	dungeon.are	32	33	M	0	72685	480	cast
+1797274848	got	Luciano	33	40173	dungeon.are	39830	a Moth-eaten cloak	armor	33	505098	autoloot	corpse of The sailor
+1797274848	got	Luciano	33	40173	dungeon.are	39838	a scroll of plain sight	scroll	33	252549	autoloot	corpse of The sailor
+1797274848	coin	Luciano	33	40173	dungeon.are	+1	loot	autoloot	corpse of The sailor	4731250097
+1797274848	coin	Luciano	33	40173	dungeon.are	+68	loot	cast	corpse of The sailor	4731250165
+1797274848	cmd	Luciano	33	40173	dungeon.are	fighting	52	26	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sailor! [-154] // The sailor is DEAD!! // You receive 145 experience points.	-	+
+1797274851	cmd	Luciano	33	40173	dungeon.are	standing	52	0	-	dungeon		Blackrook Hold (Hard), floor 1 of 5 at level 32 (14/18 cleared), 134 min left. // The stair down is in A smugglers' stair going down, 4 rooms away: head east from here, then go DOWN. // This run: +0.9 levels (cap 6.25), 2027 experience, 97	-	+
+1797274852	cmd	Luciano	33	40173	dungeon.are	standing	52	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797274852	cmd	Luciano	33	40173	dungeon.are	standing	52	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797274852	cmd	Luciano	33	40173	dungeon.are	standing	85	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797274853	cmd	Luciano	33	40173	dungeon.are	standing	100	0	-	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797274854	cmd	Luciano	33	40174	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
