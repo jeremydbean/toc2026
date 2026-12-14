@@ -52724,3 +52724,54 @@
 1797280794	cmd	Luciano	37	40303	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797280795	cmd	Luciano	37	40303	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
 1797280800	cmd	Luciano	37	40303	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797280804	cmd	Luciano	37	40303	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1797280809	cmd	Luciano	37	40303	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1797280812	cmd	Luciano	37	40303	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797280815	cmd	Luciano	37	40303	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797280818	cmd	Luciano	37	40302	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797280818	cmd	Luciano	37	40302	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797280819	cmd	Luciano	37	40301	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797280820	cmd	Luciano	37	40300	dungeon.are	standing	100	0	-	west		A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797280821	cmd	Luciano	37	40299	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797280823	cmd	Luciano	37	40298	dungeon.are	standing	100	0	-	west		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797280824	cmd	Luciano	37	40297	dungeon.are	standing	100	0	-	west		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797280825	got	Luciano	37	40297	dungeon.are	39838	a scroll of plain sight	scroll	37	283161	get	the floor
+1797280825	cmd	Luciano	37	40297	dungeon.are	standing	100	0	-	get	all	You get a scroll of plain sight.	-	-
+1797280826	cmd	Luciano	37	40296	dungeon.are	standing	100	0	-	south		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797280827	cmd	Luciano	37	40295	dungeon.are	standing	100	0	-	south		A storeroom of plunder //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797280829	cmd	Luciano	37	40294	dungeon.are	standing	100	0	-	south		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797280830	got	Luciano	37	40294	dungeon.are	39829	a Sound shield	armor	37	566322	get	the floor
+1797280830	cmd	Luciano	37	40294	dungeon.are	standing	100	0	-	get	all	You get a Sound shield. // About the same as a Sturdy buckler.	-	-
+1797280831	cmd	Luciano	37	40293	dungeon.are	standing	100	0	-	south		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797280832	cmd	Luciano	37	40292	dungeon.are	standing	100	0	-	south		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797280834	cmd	Luciano	37	40291	dungeon.are	standing	100	0	-	south		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797280835	got	Luciano	37	40291	dungeon.are	39837	a strong healing draught	potion	37	283161	get	the floor
+1797280835	cmd	Luciano	37	40291	dungeon.are	standing	100	0	-	get	all	You get a strong healing draught.	-	-
+1797280836	cmd	Luciano	37	40290	dungeon.are	standing	100	0	-	south		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797280837	cmd	Luciano	37	40289	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797280838	cmd	Luciano	37	40288	dungeon.are	standing	100	0	-	east		A drinking den //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797280840	cmd	Luciano	37	40287	dungeon.are	standing	100	0	-	east		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797280841	cmd	Luciano	37	40286	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A torchlit tunnel	-	+
+1797280841	cmd	Luciano	37	40286	dungeon.are	standing	99	0	-	put	all.common bag	You put a Sound shield in Hermione's beaded handbag. // You put a Sturdy shield in Hermione's beaded handbag.	-	-
+1797280842	cmd	Luciano	37	40285	dungeon.are	standing	99	0	-	east		A Healing Room //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
+1797280843	cmd	Luciano	37	40284	dungeon.are	standing	99	0	-	north		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797280844	cmd	Luciano	37	40284	dungeon.are	standing	99	0	-	put	all.junj bag	You have nothing like that to put in Hermione's beaded handbag.	-	-
+1797280845	cmd	Luciano	37	40283	dungeon.are	standing	99	0	-	north		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797280846	cmd	Luciano	37	40282	dungeon.are	standing	99	0	-	west		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797280847	cmd	Luciano	37	40281	dungeon.are	standing	99	0	-	north		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797280848	cmd	Luciano	37	40281	dungeon.are	standing	99	0	-	put	all.common bag	You have nothing like that to put in Hermione's beaded handbag.	-	-
+1797280849	cmd	Luciano	37	40280	dungeon.are	standing	99	0	-	north		You choke and gag on noxious fumes that fill the air. // The foot of the hidden stair //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice,	-	+
+1797280850	cmd	Luciano	37	40281	dungeon.are	standing	99	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797280851	cmd	Luciano	37	40282	dungeon.are	standing	99	0	-	south		You choke and gag on noxious fumes that fill the air. // A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797280852	cmd	Luciano	37	40282	dungeon.are	standing	99	0	-	put	all.rare bag	You put Bloodstride sandals in Hermione's beaded handbag. // You put Thornmantle, a cloak in Hermione's beaded handbag. // You put Mireguard greaves in Hermione's beaded handbag.	-	+
+1797280852	cmd	Luciano	37	40283	dungeon.are	standing	99	0	-	east		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797280854	cmd	Luciano	37	40284	dungeon.are	standing	99	0	-	south		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797280855	cmd	Luciano	37	40306	dungeon.are	standing	99	0	-	west		A locked strongroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.  An	-	+
+1797280857	cmd	Luciano	37	40306	dungeon.are	standing	99	0	-	open	chest	It's already open.	-	-
+1797280857	cmd	Luciano	37	40306	dungeon.are	standing	99	0	-	get	all chest	I see nothing in the chest.	-	-
+1797280858	cmd	Luciano	37	40284	dungeon.are	standing	99	0	-	east		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797280860	cmd	Luciano	37	40285	dungeon.are	standing	99	0	-	south		A Healing Room //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
+1797280861	cmd	Luciano	37	40286	dungeon.are	standing	99	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797280862	cmd	Luciano	37	40287	dungeon.are	standing	100	0	-	west		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797280864	cmd	Luciano	37	40288	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A drinking den	-	+
+1797280865	cmd	Luciano	37	40289	dungeon.are	standing	99	0	-	west		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
