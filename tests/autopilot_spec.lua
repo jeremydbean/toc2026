@@ -718,6 +718,34 @@ test("picks up vault key, unlocks locked vault doors, and loots dungeon chests",
   eq(cmds[2], "get all chest", "loots dungeon chest")
 end)
 
+test("remembers the healing room from room text or Dungeon.Room and walks back to sleep there", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 3, floor = 1, floors = 4, rooms = {
+    { num = 40001, kind = "entry" },
+  } })
+  b.ap:line("There is no shrine here.")
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mana = 100, maxmana = 100 })
+  -- Walk entry -> healing room (spotted via text) -> deeper room.
+  b.room(40001, { e = 40002 })
+  b.room(40002, { w = 40001, e = 40003 })
+  b.ap:line("This is a healing room.  Nothing is placed to hunt here.")
+  b.room(40003, { w = 40002, e = 40004 })
+  b.room(40004, { w = 40003 })
+  b.take()
+
+  -- Now hurt with no draughts: walks west -> west back to 40002, then sleeps there.
+  b.ap:gmcp("Char.Vitals", { hp = 35, maxhp = 100, mana = 100, maxmana = 100 })
+  b.tick(2)
+  eq(b.take()[1], "w", "step 1 back toward healing room")
+  b.room(40003, { w = 40002, e = 40004 })
+  b.tick(2)
+  eq(b.take()[1], "w", "step 2 into healing room")
+  b.room(40002, { w = 40001, e = 40003 })
+  b.tick(2)
+  yes(has(b.take(), "sleep"), "sleeps once back in the healing room")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

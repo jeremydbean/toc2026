@@ -404,7 +404,12 @@ function AP:gmcp(name, data)
     self.return_tries = 0
     self.run_over = false
     for _, r in ipairs(type(data.rooms) == "table" and data.rooms or {}) do
-      if r.num and r.kind then self.kinds[r.num] = r.kind end
+      local rnum = tonumber(r.num)
+      if rnum and r.kind then self.kinds[rnum] = r.kind end
+    end
+    if data.num and data.kind then
+      local rnum = tonumber(data.num)
+      if rnum then self.kinds[rnum] = data.kind end
     end
   elseif name == "Dungeon.End" then
     if data.reason == "floor" then
@@ -592,6 +597,9 @@ function AP:on_room(data)
     self.rooms[num] = { exits = exits, doors = doors }
     self.visited[num] = true
     self.last_dungeon_room = num
+    if type(data.name) == "string" and string.find(data.name:lower(), "healing room", 1, true) then
+      self.kinds[num] = "healing"
+    end
   end
   if moved then
     self.progress_at = self:now()
@@ -675,6 +683,8 @@ function AP:line(text)
       self.no_foe[self.room or 0] = self.kill_sent
       self.kill_sent = nil
     end
+  elseif has(text, "This is a healing room.") then
+    if self.room then self.kinds[self.room] = "healing" end
   elseif has(text, "A tarnished vault key lies here.") then
     self.key_here = self.room
   elseif has(text, "You get a tarnished vault key") then
@@ -883,9 +893,9 @@ function AP:frontier_step()
   return self:path(function(v) return not self.visited[v] end, true)
 end
 
-function AP:find_kind(kind)
+function AP:find_kind(kind, allow_unvisited)
   for num, k in pairs(self.kinds) do
-    if k == kind and self.rooms[num] then return num end
+    if k == kind and (allow_unvisited or self.rooms[num]) then return num end
   end
   return nil
 end
@@ -945,9 +955,9 @@ function AP:step(dir)
                    deadline = self:now() + self.cfg.move_timeout }
 end
 
-function AP:go_to(target)
+function AP:go_to(target, allow_unvisited)
   if self.room == target then return true end
-  local dir = self:path(function(v) return v == target end, false)
+  local dir = self:path(function(v) return v == target end, allow_unvisited == true)
   if dir then self:step(dir) return false end
   return nil
 end
@@ -1314,8 +1324,8 @@ function AP:decide_dungeon(now)
   -- Still hurt or drained with no draught left: mend, in the Healing Room when there is one.
   local low = self:hp_pct() < cfg.rest_below_hp or self.tired or self.need_rest
       or (self.maxmana and self.maxmana > 0 and self:mana_pct() < cfg.rest_below_mana)
-  if low or ((self.hungry or self.thirsty) and self:find_kind("healing")) then
-    local heal = self:find_kind("healing")
+  local heal = self:find_kind("healing", true)
+  if low or ((self.hungry or self.thirsty) and heal) then
     -- Not found yet, and well enough to walk: look near the entry first.
     if not heal and low and self:hp_pct() >= cfg.seek_heal_hp then
       local dir = self:heal_search_step()
@@ -1330,8 +1340,8 @@ function AP:decide_dungeon(now)
     end
     self.heal_searching = false
     if heal and self.room ~= heal then
-      local r = self:go_to(heal)
-      if r == false then self:say("to the Healing Room to mend.") return end
+      local r = self:go_to(heal, true)
+      if r == false then self:say("heading back to the Healing Room to rest.") return end
     end
     self:tend_needs(self.room == heal)
     if low and now >= (self.sleep_blocked_until or 0) then
