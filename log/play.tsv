@@ -53211,3 +53211,22 @@
 1797281418	cmd	Luciano	38	40014	dungeon.are	fighting	68	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-244]	-	-
 1797281420	cmd	Luciano	38	40014	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-73]	-	-
 1797281424	cmd	Luciano	38	40014	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast MUTILATES the hellhound! [-40]	-	-
+1797281427	cmd	Luciano	38	40014	dungeon.are	fighting	69	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797281430	got	Luciano	38	40014	dungeon.are	39837	a strong healing draught	potion	38	290814	autoloot	corpse of the hellhound
+1797281430	coin	Luciano	38	40014	dungeon.are	+1	loot	autoloot	corpse of the hellhound	4775679257
+1797281430	coin	Luciano	38	40014	dungeon.are	+78	loot	cast	corpse of the hellhound	4775679335
+1797281430	cmd	Luciano	38	40014	dungeon.are	fighting	69	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-226] // The hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797281433	cmd	Luciano	38	40014	dungeon.are	standing	69	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 1 of 5 at level 37 (11/21 cleared), 125 min left. // Floor 1 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds	-	+
+1797281433	got	Luciano	38	40014	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797281433	cmd	Luciano	38	40014	dungeon.are	standing	69	0	-	get	key	You get a tarnished vault key.	-	-
+1797281434	cmd	Luciano	38	40014	dungeon.are	standing	69	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797281438	cmd	Luciano	38	40013	dungeon.are	standing	69	0	-	east		A smoking fissure //   Red light pulses dimly through cracks in the rock.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1797281439	cmd	Luciano	38	40013	dungeon.are	standing	69	0	-	kill	foe	Your pound misses the hellhound. [-0] // Your pound misses the hellhound. [-0] // The hellhound parries your attack.	-	-
+1797281442	cmd	Luciano	38	40013	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-71]	-	-
+1797281444	cmd	Luciano	38	40013	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-70]	-	-
+1797281447	cmd	Luciano	38	40013	dungeon.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-215]	-	-
+1797281450	cmd	Luciano	38	40013	dungeon.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-75]	-	-
+1797281453	cmd	Luciano	38	40013	dungeon.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-107]	-	-
+1797281456	cmd	Luciano	38	40013	dungeon.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast MUTILATES the hellhound! [-40]	-	-
+1797281460	cmd	Luciano	38	40013	dungeon.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast MUTILATES the hellhound! [-39]	-	-
+1797281463	cmd	Luciano	38	40013	dungeon.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the hellhound! [-145]	-	-
