@@ -53807,3 +53807,24 @@
 1797282720	cmd	Luciano	40	40046	dungeon.are	standing	74	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1797282720	cmd	Luciano	40	40046	dungeon.are	standing	74	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797282720	cmd	Luciano	40	40046	dungeon.are	standing	74	0	-	sleep		You go to sleep.	-	-
+1797282749	refused	Luciano	40	40046	dungeon.are	sleeping	79	0	-	look		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797282752	cmd	Luciano	40	40046	dungeon.are	sleeping	79	0	-	restore	self		-	-
+1797282753	cmd	Luciano	40	40046	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797282754	cmd	Luciano	40	40046	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797282759	cmd	Luciano	40	40046	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797282762	cmd	Luciano	40	40047	dungeon.are	standing	100	0	-	west		A sulphur-choked passage //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1797282763	cmd	Luciano	40	40047	dungeon.are	standing	100	0	-	kill	foe	The hellhound dodges your attack. // Your pound hits the hellhound. [-10] // Your pound grazes the hellhound. [-8]	-	-
+1797282766	cmd	Luciano	40	40047	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-193]	-	-
+1797282769	cmd	Luciano	40	40047	dungeon.are	fighting	100	0	fight	restore	self	Luciano restored.	-	-
+1797282769	cmd	Luciano	40	40047	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-106]	-	-
+1797282772	cmd	Luciano	40	40047	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-215]	-	-
+1797282775	cmd	Luciano	40	40047	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the hellhound! [-137]	-	-
+1797282777	cmd	Luciano	40	40047	dungeon.are	fighting	100	0	fight	who		[40 Elf     M/M   ] Luciano is a testing bot. [*AFK*] // Players found: 1	-	-
+1797282778	cmd	Luciano	40	40047	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-66]	-	-
+1797282780	got	Luciano	40	40047	dungeon.are	39833	a Fine ring	armor	40	612240	autoloot	corpse of the hellhound
+1797282780	coin	Luciano	40	40047	dungeon.are	+1	loot	autoloot	corpse of the hellhound	4775681798
+1797282780	coin	Luciano	40	40047	dungeon.are	+78	loot	cast	corpse of the hellhound	4775681876
+1797282780	cmd	Luciano	40	40047	dungeon.are	fighting	100	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-248] // The hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797282784	cmd	Luciano	40	40047	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (18/23 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 6.4375), 4771 experience, 99 quest points.	-	+
+1797282784	cmd	Luciano	40	40048	dungeon.are	standing	100	0	-	south		A smoking corridor //   The stink of sulphur hangs heavy here.  Black glass crunches underfoot // where the rock once ran like water.  Vents in the floor hiss with	-	+
+1797282784	cmd	Luciano	40	40049	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A hall of black glass	-	+
