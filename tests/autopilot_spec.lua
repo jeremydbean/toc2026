@@ -685,6 +685,39 @@ test("quaffs healing and mana draughts instead of sleeping when low", function()
   yes(has(b.take(), "sleep"), "sleeps once draughts are gone")
 end)
 
+test("picks up vault key, unlocks locked vault doors, and loots dungeon chests", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 2, floor = 1, floors = 4, rooms = {
+    { num = 40001, kind = "entry" },
+  } })
+  b.ap:line("There is no shrine here.")
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mana = 100, maxmana = 100 })
+  b.room(40001, { e = 40002 }, { e = "locked" })
+  b.ap:line("A tarnished vault key lies here.")
+  b.take()
+
+  -- First picks up the vault key from the floor.
+  b.tick(2)
+  eq(b.take()[1], "get key", "picks up tarnished vault key")
+  b.ap:line("You get a tarnished vault key.")
+
+  -- Now unlocks, opens, and enters the locked vault door.
+  b.tick(2)
+  local cmds = b.take()
+  eq(cmds[1], "unlock east", "unlocks locked vault door")
+  eq(cmds[2], "open east", "opens vault door")
+  eq(cmds[3], "e", "steps into the vault")
+
+  -- Inside the vault, opens and loots the iron-bound chest.
+  b.room(40002, { w = 40001 })
+  b.ap:line("An iron-bound chest sits in the middle of the floor.")
+  b.tick(2)
+  cmds = b.take()
+  eq(cmds[1], "open chest", "opens dungeon chest")
+  eq(cmds[2], "get all chest", "loots dungeon chest")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

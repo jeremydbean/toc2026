@@ -221,11 +221,15 @@ function AP:reset_run()
   self.left_reason = nil
   self.start_sent_at = nil
   self.start_tries = 0
+  self.has_vault_key = false
   self:reset_floor()
 end
 
 function AP:reset_floor()
   self.rooms = {}           -- num -> { exits = {}, doors = {} } for rooms entered
+  self.key_here = nil
+  self.chest_here = nil
+  self.chests_looted = {}
   self.kinds = {}           -- num -> kind from Dungeon.Map/Room
   self.bad = {}             -- "num:dir" -> failures
   self.shrine_done = false
@@ -347,11 +351,13 @@ function AP:gmcp(name, data)
     if type(data.inventory) == "table" then
       local snack, jug = false, false
       local hd, md = 0, 0
+      local vkey = false
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
           if string.find(low, "endless snack", 1, true) then snack = true end
           if string.find(low, "endless water", 1, true) then jug = true end
+          if string.find(low, "vault key", 1, true) then vkey = true end
           if string.find(low, "draught", 1, true) then
             if string.find(low, "healing", 1, true) then hd = hd + 1 end
             if string.find(low, "mana", 1, true) then md = md + 1 end
@@ -360,6 +366,7 @@ function AP:gmcp(name, data)
       end
       self.has_snack = snack
       self.has_jug = jug
+      self.has_vault_key = vkey
       self.heal_draughts = hd
       self.mana_draughts = md
     end
@@ -668,6 +675,17 @@ function AP:line(text)
       self.no_foe[self.room or 0] = self.kill_sent
       self.kill_sent = nil
     end
+  elseif has(text, "A tarnished vault key lies here.") then
+    self.key_here = self.room
+  elseif has(text, "You get a tarnished vault key") then
+    self.has_vault_key = true
+    self.key_here = nil
+  elseif has(text, "An iron-bound chest sits") then
+    if self.room and not (self.chests_looted and self.chests_looted[self.room]) then
+      self.chest_here = self.room
+    end
+  elseif has(text, "It is locked.") or has(text, "You lack the key.") then
+    self:move_failed(true)
   elseif has(text, "Alas, you cannot go that way.") then
     self:move_failed(true)
   elseif string.match(text, "^The .+ is closed%.") or text == "It is closed." then
@@ -845,7 +863,7 @@ function AP:path(goal, allow_unvisited_goal)
       for _, d in ipairs(order) do
         local v = room.exits[d]
         local door = room.doors[d]
-        if v and prev[v] == nil and door ~= "locked"
+        if v and prev[v] == nil and (door ~= "locked" or self.has_vault_key)
             and (self.bad[u .. ":" .. d] or 0) < 3
             and d ~= "d" and d ~= "u" then
           if self.rooms[v] or allow_unvisited_goal then
@@ -890,7 +908,7 @@ function AP:heal_search_step()
       table.sort(order)
       for _, d in ipairs(order) do
         local v = room.exits[d]
-        if v and dist[v] == nil and room.doors[d] ~= "locked" and d ~= "u" and d ~= "d"
+        if v and dist[v] == nil and (room.doors[d] ~= "locked" or self.has_vault_key) and d ~= "u" and d ~= "d"
             and (self.bad[u .. ":" .. d] or 0) < 3 then
           dist[v] = dist[u] + 1
           if not self.rooms[v] then target = v break end
@@ -914,7 +932,11 @@ end
 
 function AP:step(dir)
   local room = self.rooms[self.room]
-  if room and room.doors[dir] == "closed" then
+  if room and room.doors[dir] == "locked" then
+    self:send("unlock " .. DIR_WORD[dir])
+    self:send("open " .. DIR_WORD[dir])
+    room.doors[dir] = "open"
+  elseif room and room.doors[dir] == "closed" then
     self:send("open " .. DIR_WORD[dir])
     room.doors[dir] = "open"
   end
@@ -1230,6 +1252,28 @@ function AP:decide_dungeon(now)
       self.kill_at = now
       self:send(cmd)
     end
+    self:wait(1.5)
+    return
+  end
+
+  -- Pick up a spotted vault key before leaving the room.
+  if self.key_here and self.key_here == self.room then
+    self.key_here = nil
+    self:say("picking up the vault key.")
+    self:send("get key")
+    self:wait(1)
+    return
+  end
+
+  -- Open and loot an iron-bound dungeon chest here.
+  if self.chest_here and self.chest_here == self.room
+      and not (self.chests_looted and self.chests_looted[self.room]) then
+    self.chests_looted = self.chests_looted or {}
+    self.chests_looted[self.room] = true
+    self.chest_here = nil
+    self:say("looting the chest.")
+    self:send("open chest")
+    self:send("get all chest")
     self:wait(1.5)
     return
   end
