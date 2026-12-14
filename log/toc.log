@@ -384221,3 +384221,6 @@ Mon Dec 14 06:04:45 2026 :: Connection guard: refused 1 connection from 77.91.71
 Mon Dec 14 06:05:45 2026 :: Connection guard: refused 5 connections from 77.91.71.7 (since the last line; 19 refused in all, pause 1 in 30 days, 156 minutes left).
 Mon Dec 14 06:06:56 2026 :: Connection guard: last hour 2 closed without a word, 6 refused, 0 new characters refused, 0 newly paused; 5 addresses paused and 0 refused now, 18 active player addresses.
 Mon Dec 14 06:10:43 2026 :: Connection guard: 23.31.96.97 closed without a word (an MSSP poll; not counted).
+Mon Dec 14 06:11:42 2026 :: Sock.sinaddr:  67.205.167.174 (direct)
+Mon Dec 14 06:11:42 2026 :: EOF encountered on read.
+Mon Dec 14 06:11:42 2026 :: Connection guard: 67.205.167.174 closed before a password prompt (strike 1 of 6 in 6 hours).
