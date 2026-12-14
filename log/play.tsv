@@ -50659,3 +50659,14 @@
 1797274452	cmd	Luciano	32	40160	dungeon.are	standing	98	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797274453	cmd	Luciano	32	40160	dungeon.are	standing	98	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1797274453	cmd	Luciano	32	40160	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold (Hard), floor 1 of 5 at level 32 (0/18 cleared), 140 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 6.25), 0 experience, 0 quest points.	-	+
+1797274455	cmd	Luciano	32	40160	dungeon.are	standing	98	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797274456	cmd	Luciano	32	40161	dungeon.are	standing	98	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797274457	cmd	Luciano	32	40161	dungeon.are	standing	98	0	-	cast	'acid blast' foe	Your acid blast maims The midshipman! [-36]	-	-
+1797274460	cmd	Luciano	32	40161	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The midshipman! [-158]	-	-
+1797274463	cmd	Luciano	32	40161	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The midshipman! [-201]	-	-
+1797274466	cmd	Luciano	32	40161	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The midshipman! [-170]	-	-
+1797274468	cmd	Luciano	32	40161	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The midshipman! [-164]	-	-
+1797274471	got	Luciano	32	40161	dungeon.are	39829	a Cracked tower shield	armor	32	489792	autoloot	corpse of The midshipman
+1797274471	coin	Luciano	32	40161	dungeon.are	+1	loot	autoloot	corpse of The midshipman	4731249216
+1797274471	coin	Luciano	32	40161	dungeon.are	+70	loot	cast	corpse of The midshipman	4731249286
+1797274471	cmd	Luciano	32	40161	dungeon.are	fighting	98	2	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The midshipman! [-73] // The midshipman is DEAD!! // You receive 169 experience points.	-	+
