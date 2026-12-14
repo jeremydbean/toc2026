@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797279477
+LogO 1797279542
 Vers 4
 Prom ~
 Race elf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 44241
+Plyd 44306
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1232 406 37
-MeleeRatio 535 406
+SkillDamage 1233 407 37
+MeleeRatio 590 407
 Scro 22
 Room 39800
 Dungeon 32 1797275649 0 0 2027
-DRenown 452 452 0 20801 61 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 7 -
+DRenown 458 458 0 20801 67 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 8 -
 DMastery forge 1
 DMastery frost 1
-HMV  602 1060 843 1655 290 316
+HMV  701 1060 351 1655 307 316
 NewGold 519
 NewPlat 4730
-NewCopp 13568
+NewCopp 13647
 NewSilv 9534
 BankCP 0
 IntTime 1797221555
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 450
+AchKills 451
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,14 +106,14 @@ Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
 Achv rare-elite 1796695095
 AchCount dungeon-runs 2
-AchCount dungeon-floors 16
+AchCount dungeon-floors 17
 AchCount dungeon-bosses 2
 AchCount dungeon-epics 3
 AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797279477
+LastOut  1797279542
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -124,10 +124,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1724
-Exp  83002
+QuestPnts 1828
+Exp  83138
 Act  66812
-AfBy 2097792
+AfBy 2097664
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 876 1595 316
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -433,14 +433,13 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'haste'  37  11   4   2    2097152          0
-AffD 'sanctuary'  35   0   0   0        128          0
-AffD 'armor'  36  15 -20  17          0          0
-AffD 'giant strength'  29  19   4   1          0          0
-AffD 'stone skin'  28  19 -40  17          0          0
-AffD 'bless'  27   7  -4  24          0          0
-AffD 'bless'  28   7   4  18          0          0
-AffD 'shield'  27   9 -20  17          0          0
+AffD 'haste'  36  10   4   2    2097152          0
+AffD 'armor'  36  14 -20  17          0          0
+AffD 'giant strength'  29  18   4   1          0          0
+AffD 'stone skin'  27  18 -40  17          0          0
+AffD 'bless'  27   6  -4  24          0          0
+AffD 'bless'  28   6   4  18          0          0
+AffD 'shield'  27   8 -20  17          0          0
 End
 
 #O
@@ -2859,21 +2858,6 @@ ExDe champions circlet owl magic provenance~ a Champion's circlet of the Owl, it
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  35
-Cost 267855
-Cond 100
-Repd 0
-Val  35 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name superior gauntlets elestair magic~
@@ -3035,6 +3019,29 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sturdy shield common provenance~ a Sturdy shield, item level 37.
 Quality: common; made for a mage.
 Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797279047000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name bloodstride sandals rare~
+ShD  Bloodstride sandals~
+Desc Bloodstride sandals lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 304 -1 1 0 0 0
+Affect -1 37 -1 -1 24 0 0
+Affect -1 37 -1 1 4 0 0
+Affect -1 37 -1 2 4 0 0
+Affect -1 37 -1 2 3 0 0
+ExDe bloodstride sandals rare provenance~ Bloodstride sandals, item level 37.
+Quality: rare; made for a mage.
+Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797279527000.
 ~
 End
 
