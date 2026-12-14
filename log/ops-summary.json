@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 41049,
+   "free_mb": 41834,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -12,36 +12,36 @@
   },
   "game_archives": {
    "characters": 41,
-   "count": 279,
-   "newest_min": 155,
+   "count": 278,
+   "newest_min": 4,
    "ok": true,
-   "total_mb": 812,
+   "total_mb": 814,
    "verified": true
   },
   "mirror": {
-   "commit": "16f3ea8653d4",
+   "commit": "2f25c1ed25d6",
    "configured": true,
-   "last_min": 0,
+   "last_min": -1,
    "ok": true,
-   "public_commit": "16f3ea8653d4",
-   "reason": "mirror holds 16f3ea8653d4",
+   "public_commit": "2f25c1ed25d6",
+   "reason": "mirror holds 2f25c1ed25d6",
    "status": "ok"
   },
   "public_sync": {
    "kind": "pushed",
-   "last_attempt": "skipped",
-   "last_attempt_min": 0,
+   "last_attempt": "ok",
+   "last_attempt_min": -1,
    "last_success_min": 0,
    "ok": true,
-   "reason": "a deploy is running; skipping this sync",
-   "remote_commit": "16f3ea8653d4"
+   "reason": "pushed 6 files (1 characters)",
+   "remote_commit": "2f25c1ed25d6"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
    "last_run_min": 0,
    "ok": true,
-   "said": "a deploy is running; leaving the game to it."
+   "said": "started"
   },
   "units": {
    "ok": true,
@@ -131,7 +131,7 @@
      "needs_daemon_reload": false
     },
     "toc-state-sync.service": {
-     "active": "activating",
+     "active": "inactive",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -157,8 +157,8 @@
    "ok": true
   }
  },
- "generated": 1797288480,
- "generated_utc": "2026-12-14T22:48:00Z",
+ "generated": 1797288780,
+ "generated_utc": "2026-12-14T22:53:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
