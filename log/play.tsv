@@ -51828,3 +51828,19 @@
 1797277441	cmd	Luciano	35	40252	dungeon.are	standing	78	0	-	north		A Healing Room //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  This is a	-	+
 1797277442	cmd	Luciano	35	40256	dungeon.are	standing	78	0	-	north		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1797277444	cmd	Luciano	35	40256	dungeon.are	standing	78	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-167]	-	-
+1797277446	cmd	Luciano	35	40256	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The sleepy pirate! [-79]	-	-
+1797277449	cmd	Luciano	35	40256	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-198]	-	-
+1797277452	cmd	Luciano	35	40256	dungeon.are	fighting	78	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797277455	cmd	Luciano	35	40256	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-189]	-	-
+1797277458	cmd	Luciano	35	40256	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The sleepy pirate! [-88]	-	-
+1797277461	cmd	Luciano	35	40256	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast MASSACRES The sleepy pirate! [-51]	-	-
+1797277464	level	Luciano	36	40256	dungeon.are	35	36	M	0	79283	1326	cast
+1797277464	got	Luciano	36	40256	dungeon.are	39837	a strong mana draught	potion	36	275508	autoloot	corpse of The sleepy pirate
+1797277464	coin	Luciano	36	40256	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	4731254055
+1797277464	coin	Luciano	36	40256	dungeon.are	+72	loot	cast	corpse of The sleepy pirate	4731254127
+1797277464	cmd	Luciano	36	40256	dungeon.are	fighting	78	39	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The sleepy pirate! [-176] // The sleepy pirate is DEAD!! // You receive 100 experience points.	-	+
+1797277467	cmd	Luciano	36	40256	dungeon.are	standing	78	0	-	dungeon		Blackrook Hold (Hard), floor 4 of 5 at level 35 (9/24 cleared), 90 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.9 levels (cap 6.25), 8655 experience, 319 quest points.	-	+
+1797277467	cmd	Luciano	36	40256	dungeon.are	standing	78	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797277468	cmd	Luciano	36	40262	dungeon.are	standing	78	0	-	west		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797277468	cmd	Luciano	36	40265	dungeon.are	standing	78	0	-	west		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797277469	cmd	Luciano	36	40265	dungeon.are	standing	78	0	-	cast	'acid blast' foe	Your acid blast === OBLITERATES === The swashbuckler! [-145]	-	-
