@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797273641
+LogO 1797273705
 Vers 4
 Prom ~
 Race elf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 38405
+Plyd 38469
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1163 260 30
-MeleeRatio 1446 260
+SkillDamage 1178 264 30
+MeleeRatio 1395 264
 Scro 22
 Room 39800
 Dungeon 31 1797273542 0 0 2027
 DRenown 309 309 0 20801 8 20794 5 0 0 20801 2972 0 1 5 2 6 1 0 4 1 0 1 15 2 -
 DMastery forge 1
-HMV  748 825 1158 1351 274 274
+HMV  620 825 689 1351 274 274
 NewGold 29
 NewPlat 4730
-NewCopp 3640
+NewCopp 3925
 NewSilv 45
 BankCP 0
 IntTime 1797221555
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 302
+AchKills 307
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -109,7 +109,7 @@ AchCount dungeon-bounties 5
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797273641
+LastOut  1797273705
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -121,7 +121,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1153
-Exp  67363
+Exp  67924
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -169,7 +169,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 825 1351 274
-Cond 0 39 39
+Cond 0 38 38
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -429,14 +429,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'armor'  24   5 -20  17          0          0
-AffD 'bless'  22  13  -3  24          0          0
-AffD 'bless'  22  13   3  18          0          0
-AffD 'giant strength'  23   7   3   1          0          0
-AffD 'stone skin'  23   7 -40  17          0          0
-AffD 'shield'  23  15 -20  17          0          0
-AffD 'sanctuary'  28  39   0   0        128          0
-AffD 'haste'  27  39   3   2    2097152          0
+AffD 'armor'  24   4 -20  17          0          0
+AffD 'bless'  22  12  -3  24          0          0
+AffD 'bless'  21  12   3  18          0          0
+AffD 'giant strength'  23   6   3   1          0          0
+AffD 'stone skin'  23   6 -40  17          0          0
+AffD 'shield'  23  14 -20  17          0          0
+AffD 'sanctuary'  28  38   0   0        128          0
+AffD 'haste'  27  38   3   2    2097152          0
 End
 
 #O
@@ -1743,6 +1743,69 @@ ExDe circlet branani magic provenance~ a circlet of Branani, item level 30.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273615000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn sash junk~
+ShD  a Battleworn sash~
+Desc A Battleworn sash lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe battleworn sash junk provenance~ a Battleworn sash, item level 30.
+Quality: junk; made for a mage.
+Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273641000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #O

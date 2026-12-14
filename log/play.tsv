@@ -50166,3 +50166,33 @@
 1797273664	cmd	Luciano	30	40066	dungeon.are	standing	88	0	-	east		A tunnel of blue ice //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
 1797273664	cmd	Luciano	30	40066	dungeon.are	standing	88	0	-	east		The Great White Dragon lunges into your path before you can get away! // The Great White Dragon's freezing bite grazes you. [-5] // You dodge the Great White Dragon's attack.	-	-
 1797273665	cmd	Luciano	30	40066	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-181]	-	-
+1797273668	coin	Luciano	30	40066	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	4730298257
+1797273668	coin	Luciano	30	40066	dungeon.are	+54	loot	cast	corpse of the Great White Dragon	4730298311
+1797273668	cmd	Luciano	30	40066	dungeon.are	fighting	86	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-200] // The Great White Dragon is DEAD!! // You receive 100 experience points.	-	+
+1797273671	cmd	Luciano	30	40066	dungeon.are	standing	86	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (5/20 cleared), 98 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797273671	cmd	Luciano	30	40067	dungeon.are	standing	86	0	-	east		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Icicles as // long as spears hang from the ceiling.	-	+
+1797273672	cmd	Luciano	30	40068	dungeon.are	standing	86	0	-	east		A cold vaulted hall //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  A faint draught stirs along one	-	+
+1797273673	cmd	Luciano	30	40068	dungeon.are	standing	86	0	-	kill	foe	The Great White Dragon dodges your attack. // The Great White Dragon dodges your attack. // The Great White Dragon dodges your attack.	-	-
+1797273676	cmd	Luciano	30	40068	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-190]	-	-
+1797273678	cmd	Luciano	30	40068	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-176]	-	-
+1797273681	got	Luciano	30	40068	dungeon.are	39837	a strong mana draught	potion	30	229590	autoloot	corpse of the Great White Dragon
+1797273681	coin	Luciano	30	40068	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	4730298312
+1797273681	coin	Luciano	30	40068	dungeon.are	+56	loot	cast	corpse of the Great White Dragon	4730298368
+1797273681	cmd	Luciano	30	40068	dungeon.are	fighting	83	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-193] // The Great White Dragon is DEAD!! // You receive 106 experience points.	-	+
+1797273684	cmd	Luciano	30	40068	dungeon.are	standing	83	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (6/20 cleared), 98 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797273684	cmd	Luciano	30	40069	dungeon.are	standing	83	0	-	east		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797273685	cmd	Luciano	30	40069	dungeon.are	standing	83	0	-	kill	foe	Your punch scratches a polar bear. [-1] // Your punch misses a polar bear. [-0] // Your punch misses a polar bear. [-0]	-	-
+1797273687	cmd	Luciano	30	40069	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a polar bear! [-126]	-	-
+1797273690	cmd	Luciano	30	40069	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a polar bear! [-166]	-	-
+1797273693	got	Luciano	30	40069	dungeon.are	39837	a strong mana draught	potion	30	229590	autoloot	corpse of a polar bear
+1797273693	coin	Luciano	30	40069	dungeon.are	+1	loot	autoloot	corpse of a polar bear	4730298369
+1797273693	coin	Luciano	30	40069	dungeon.are	+56	loot	cast	corpse of a polar bear	4730298425
+1797273693	cmd	Luciano	30	40069	dungeon.are	fighting	81	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a polar bear! [-133] // A polar bear is DEAD!! // You receive 106 experience points.	-	+
+1797273696	cmd	Luciano	30	40069	dungeon.are	standing	81	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (7/20 cleared), 98 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797273696	cmd	Luciano	30	40075	dungeon.are	standing	81	0	-	south		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Old furs // lie frozen stiff in a corner, their owner long gone.  The ice underfoot	-	+
+1797273696	cmd	Luciano	30	40076	dungeon.are	standing	81	0	-	south		You choke and gag on noxious fumes that fill the air. // A frozen stair going down //   A low wind moans through the passages, bitterly cold.  Every sound is	-	+
+1797273698	cmd	Luciano	30	40076	dungeon.are	standing	81	0	-	cast	'acid blast' foe	Your acid blast decimates Hadrik Keeper of the Deep Stair! [-28]	-	-
+1797273700	cmd	Luciano	30	40076	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Hadrik Keeper of the Deep Stair! [-71]	-	-
+1797273703	cmd	Luciano	30	40076	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS Hadrik Keeper of the Deep Stair! [-48]	-	-
+1797273706	cmd	Luciano	30	40076	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Hadrik Keeper of the Deep Stair! [-188]	-	-
+1797273709	cmd	Luciano	30	40076	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast MANGLES Hadrik Keeper of the Deep Stair! [-54]	-	-
