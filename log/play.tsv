@@ -50505,3 +50505,26 @@
 1797274229	cmd	Luciano	31	40100	dungeon.are	standing	58	0	-	wear	devota	You wear sabatons of Devota on your feet.	-	-
 1797274229	cmd	Luciano	31	40101	dungeon.are	standing	58	0	-	south		A narrow ice crevasse //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1797274231	cmd	Luciano	31	40101	dungeon.are	standing	58	0	-	kill	foe	Your stab misses the Great White Dragon. [-0] // The Great White Dragon dodges your attack. // Your stab misses the Great White Dragon. [-0]	-	-
+1797274233	cmd	Luciano	31	40101	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast devastates the Great White Dragon! [-29]	-	-
+1797274236	cmd	Luciano	31	40101	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great White Dragon! [-146]	-	-
+1797274239	cmd	Luciano	31	40101	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast maims the Great White Dragon! [-33]	-	-
+1797274242	cmd	Luciano	31	40101	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-169]	-	-
+1797274245	got	Luciano	31	40101	dungeon.are	39834	a Warding amulet of the Owl	armor	31	948972	autoloot	corpse of the Great White Dragon
+1797274245	got	Luciano	31	40101	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of the Great White Dragon
+1797274245	coin	Luciano	31	40101	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	4731248738
+1797274245	coin	Luciano	31	40101	dungeon.are	+58	loot	cast	corpse of the Great White Dragon	4731248796
+1797274245	cmd	Luciano	31	40101	dungeon.are	fighting	58	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-161] // The Great White Dragon is DEAD!! // You receive 42 experience points.	-	+
+1797274248	cmd	Luciano	31	40101	dungeon.are	standing	58	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 31 (12/24 cleared), 89 min left. // Below waits Vethra the White Wolf-Mother: Vampiric. // This run: +4.6 levels (cap 5), 10094 experience, 259 quest points.	-	+
+1797274248	cmd	Luciano	31	40101	dungeon.are	standing	58	0	-	wear	owl	You wear a Warding amulet of the Owl around your neck.	-	-
+1797274249	cmd	Luciano	31	40102	dungeon.are	standing	58	0	-	south		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797274250	cmd	Luciano	31	40102	dungeon.are	standing	58	0	-	kill	foe	The Great White Dragon parries your attack. // The Great White Dragon parries your attack. // The Great White Dragon dodges your attack.	-	+
+1797274253	cmd	Luciano	31	40102	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-162]	-	-
+1797274255	cmd	Luciano	31	40102	dungeon.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great White Dragon! [-146]	-	-
+1797274258	got	Luciano	31	40102	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of the Great White Dragon
+1797274258	coin	Luciano	31	40102	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	4731248797
+1797274258	coin	Luciano	31	40102	dungeon.are	+54	loot	cast	corpse of the Great White Dragon	4731248851
+1797274258	cmd	Luciano	31	40102	dungeon.are	fighting	58	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great White Dragon! [-174] // The Great White Dragon is DEAD!! // You receive 40 experience points.	-	+
+1797274261	cmd	Luciano	31	40102	dungeon.are	standing	58	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 31 (13/24 cleared), 89 min left. // Below waits Vethra the White Wolf-Mother: Vampiric. // This run: +4.6 levels (cap 5), 10134 experience, 259 quest points.	-	+
+1797274261	cmd	Luciano	31	40103	dungeon.are	standing	58	0	-	east		A narrow ice crevasse //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.  A faint draught stirs along	-	+
+1797274263	cmd	Luciano	31	40104	dungeon.are	standing	58	0	-	south		A cold vaulted hall //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
+1797274264	cmd	Luciano	31	40104	dungeon.are	standing	58	0	-	kill	foe	An ice viper parries your attack. // Your stab scratches an ice viper. [-4] // An ice viper parries your attack.	-	+
