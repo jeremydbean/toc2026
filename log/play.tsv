@@ -55747,3 +55747,12 @@
 1797289350	cmd	Luciano	44	40004	dungeon.are	standing	57	0	-	west		A Healing Room //   Candle stubs line a ledge, every one burned to the stone.  The floor // slopes gently downward, worn smooth by a thousand funerals.  This is a	-	+
 1797289351	cmd	Luciano	44	40004	dungeon.are	standing	57	0	-	sleep		You go to sleep.	-	-
 1797289365	laid	-	0	0	-	953	component	65	a dragon's scale	8017	mega1.are	scatter
+1797289384	refused	Luciano	44	40004	dungeon.are	sleeping	73	0	-	put	apeace	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797289387	cmd	Luciano	44	40004	dungeon.are	sleeping	73	0	-	restore	self		-	-
+1797289393	refused	Luciano	44	40004	dungeon.are	sleeping	100	0	-	dungeon	leave	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797289394	cmd	Luciano	44	40004	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797289396	item	Luciano	44	40004	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797289396	cmd	Luciano	44	39800	dungeon.are	standing	100	19	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1797289398	sightings	Luciano	44	39800	dungeon.are	mob	39801:1/0/0 39800:1/0/0 39810:23/23/5 39811:1/1/0
+1797289398	sightings	Luciano	44	39800	dungeon.are	item	39800:1/0 16:1/0 39830:1/1 39804:1/1 39837:1/1
+1797289398	session	Luciano	44	39800	dungeon.are	quit	877s	+1 levels	+2302 exp	+1346 copper	20 kills	0 deaths	0 quests	335 commands	2 refused	coin: loot 13s 46c	spent on: none	exp: dungeon +2362, flee -60
