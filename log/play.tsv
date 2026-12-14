@@ -55792,3 +55792,93 @@
 1797292112	cmd	Trentlin	54	2401	dresden.are	standing	100	0	-	help	dungeon herald	'DUNGEON HERALD' HERALD // The dungeon herald walks the streets of Dresden telling players about the // dungeons beneath the Hall of Heroes: where they are, how to start a run,	-	+
 1797292122	laid	-	0	0	-	962	component	82	a vial of purple worm stinger poison	28103	azeroth.are	scatter
 1797292135	cmd	Trentlin	54	2401	dresden.are	standing	100	0	-	read	pamphlet	A folded pamphlet, stamped with the Dungeon Warden's seal, reads: //   THE DUNGEONS BENEATH THE HALL OF HEROES //   From the centre of Oak Tree Square go DOWN, then EAST, to the hall	-	+
+1797292148	rare-passed	Trentlin	54	4649	dresden.are	hermie	98	960	53	left
+1797292148	cmd	Trentlin	54	4649	dresden.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797292149	area	Trentlin	54	39800	dungeon.are	dresden.are	dungeon.are	122	east
+1797292149	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797292160	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
+1797292167	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	help	jeweler	JEWELER JEWELLER MIRABEL SOCKET UNSOCKET 'ADD SOCKET' // Syntax: socket <item>              what is set in a piece's sockets //         socket <gem> <item> [n]    set a stone, free	-	+
+1797292187	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797292190	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	exits		Obvious exits: // North - The Sealed Stair // West  - Entrance to the Hall of Hero's.	-	-
+1797292193	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
+1797292198	laid	-	0	0	-	963	component	70	a dragon tooth	11019	ancala.are	scatter
+1797292199	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23108133937
+1797292199	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292199	achieved	Trentlin	54	39800	dungeon.are	gem-first	5	2584	buy
+1797292199	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed ruby	                    ACHIEVEMENT EARNED // First Facet  +5 points // Come by your first gem.	-	+
+1797292199	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23108132101
+1797292199	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292199	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed ruby	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292200	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23108130265
+1797292200	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292200	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed ruby	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292203	coin	Trentlin	54	39800	dungeon.are	-244992	spent	combine	-	23107885273
+1797292203	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292203	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292203	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292203	got	Trentlin	54	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	combine	-
+1797292203	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	combine	ruby	You pay Mirabel 24g 49s 92c; she fuses three flawed rubies into a cut ruby.	-	-
+1797292207	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a cut ruby //      a pamphlet about the dungeons	-	+
+1797292209	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	worth		You have 6931 platinum, 16 gold, 43 silver, 74 copper // and 167677 experience (19623 exp to level).	-	-
+1797292212	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23107883437
+1797292212	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292212	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292212	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23107881601
+1797292212	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292212	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292212	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23107879765
+1797292212	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292212	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292213	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23107877929
+1797292213	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292213	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292213	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23107876093
+1797292213	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292213	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292214	coin	Trentlin	54	39800	dungeon.are	-1836	spent	buy	-	23107874257
+1797292214	got	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	buy	-
+1797292214	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	buy	flawed	You buy a flawed ruby from Mirabel for 18s 36c.	-	-
+1797292215	coin	Trentlin	54	39800	dungeon.are	-244992	spent	combine	-	23107629265
+1797292215	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292215	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292215	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292215	got	Trentlin	54	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	combine	-
+1797292215	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	combine	ruby	You pay Mirabel 24g 49s 92c; she fuses three flawed rubies into a cut ruby.	-	-
+1797292217	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	combine	ruby	Mirabel Ashgrove, jewel-wright tells you 'Three cut rubies make a clear ruby; for 1 of them I want 3, and you carry 2.'	-	-
+1797292230	coin	Trentlin	54	39800	dungeon.are	-244992	spent	combine	-	23107384273
+1797292230	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292230	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292230	item	Trentlin	54	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292230	got	Trentlin	54	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	combine	-
+1797292230	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	combine	flawed	You pay Mirabel 24g 49s 92c; she fuses three flawed rubies into a cut ruby.	-	-
+1797292232	coin	Trentlin	54	39800	dungeon.are	-643104	spent	combine	-	23106741169
+1797292232	item	Trentlin	54	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292232	item	Trentlin	54	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292232	item	Trentlin	54	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797292232	got	Trentlin	54	39800	dungeon.are	39903	a clear ruby	treasure	18	367488	combine	-
+1797292232	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	combine	cut	You pay Mirabel 64g 31s 4c; she fuses three cut rubies into a clear ruby.	-	-
+1797292234	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a clear ruby //      a pamphlet about the dungeons	-	+
+1797292240	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	affect		You are affected by: // Spell: 'empower' modifies experience by 50 for 28 hours. // Spell: 'empower' modifies armor class by -100 for 28 hours.	-	+
+1797292244	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
+1797292286	area	Trentlin	54	4649	dresden.are	dungeon.are	dresden.are	137	west
+1797292286	cmd	Trentlin	54	4649	dresden.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797292287	area	Trentlin	54	2419	dummy.are	dresden.are	dummy.are	1	south
+1797292287	cmd	Trentlin	54	2419	dummy.are	standing	100	0	-	south		The Training Yard //   A square of hard-packed earth beneath the great oak, south of the // entrance to the Hall of Heroes, walled on every side and with room in it	-	+
+1797292289	area	Trentlin	54	4649	dresden.are	dummy.are	dresden.are	2	north
+1797292289	cmd	Trentlin	54	4649	dresden.are	standing	100	0	-	north		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797292289	cmd	Trentlin	54	4649	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797292290	cmd	Trentlin	54	4650	dresden.are	standing	100	0	-	north		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1797292291	sightings	Trentlin	54	4650	dresden.are	mob	98:1/0/0 2411:1/0/0 39801:1/0/0 39800:1/0/0 2400:1/0/0
+1797292291	session	Trentlin	54	4650	dresden.are	shutdown	264s	+0 levels	+0 exp	-1394604 copper	0 kills	0 deaths	0 quests	51 commands	1 refused	coin: spent 1p 39g 46s 4c	spent on: buy 1g 65s 24c, combine 1p 37g 80s 80c	exp: none
+1797292304	area	Trentlin	54	4650	dresden.are	-	dresden.are	-1	login
+1797292305	cmd	Trentlin	54	4650	dresden.are	standing	100	0	-	look		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1797292307	cmd	Trentlin	54	4650	dresden.are	standing	100	0	-	exits		Obvious exits: // North - Chamber of Quests. // East  - Chamber of Training.	-	+
+1797292309	cmd	Trentlin	54	4654	dresden.are	standing	100	0	-	west		Chamber of Knowledge. //   The first thing you notice as you walk in is the musty smell of old // books.  Shelves of books line all the walls, and several rows of book	-	+
+1797292312	cmd	Trentlin	54	4650	dresden.are	standing	100	0	-	east		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1797292312	cmd	Trentlin	54	4653	dresden.are	standing	100	0	-	south		Chamber of Privacy. //   This is a small comfortable room where two people can come and chat // for awhile without being bothered by anyone.  The furniture is soft	-	+
+1797292312	cmd	Trentlin	54	4653	dresden.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797292314	cmd	Trentlin	54	4650	dresden.are	standing	100	0	-	north		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1797292315	cmd	Trentlin	54	4649	dresden.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797292317	area	Trentlin	54	39800	dungeon.are	dresden.are	dungeon.are	13	east
+1797292317	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797292321	cmd	Trentlin	54	40000	dungeon.are	standing	100	27	-	dungeon	start	Found for you: Grimward of the Wastes. // Not an upgrade: -15% toughness over the four-crowned lion shield (+1 hidden). // Found for you: a bracer of the Fox.	-	+
