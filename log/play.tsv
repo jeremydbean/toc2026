@@ -55901,3 +55901,16 @@
 1797292389	cmd	Trentlin	54	40001	dungeon.are	standing	100	0	-	look		A forgotten shrine //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.  A	-	+
 1797292389	cmd	Trentlin	54	40001	dungeon.are	standing	100	0	-	look	shrine	A waist-high block of pale stone, its top worn hollow by many hands.  A // faint light rises from it.  DUNGEON SHRINE asks its blessing, once.	-	-
 1797292395	cmd	Trentlin	54	40000	dungeon.are	standing	100	0	-	north		The foot of the vine stair //   Thick vines hang from the ceiling, and some of them are moving.  Roots as // thick as a man have split the floor stones apart.  The vines you climbed	-	+
+1797292400	cmd	Trentlin	54	40001	dungeon.are	standing	100	0	-	south		A forgotten shrine //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.  A	-	+
+1797292403	cmd	Trentlin	54	40002	dungeon.are	standing	100	0	-	east		A chamber of fallen idols //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797292404	cmd	Trentlin	54	40002	dungeon.are	standing	100	0	-	consider	de	The guardian demon is a little below your level. // The guardian demon has about as many hit points as you. // Blow for blow, you would need about 3 rounds to bring the guardian demon down; it would need over a hundred rounds for you.	-	+
+1797292407	cmd	Trentlin	54	40002	dungeon.are	standing	100	0	-	kill	dem	The guardian demon parries your attack. // The guardian demon parries your attack. // The guardian demon parries your attack.	-	-
+1797292418	coin	Trentlin	54	40002	dungeon.are	+2	loot	autogold	corpse of the guardian demon	23106741171
+1797292422	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	look	in co	Corpse of the guardian demon contains: //      a Sturdy hood	-	-
+1797292424	cmd	Trentlin	54	40003	dungeon.are	standing	98	0	-	south		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Roots as thick as a man have split the floor stones apart.	-	+
+1797292427	cmd	Trentlin	54	40003	dungeon.are	standing	98	0	-	consider	ca	A champion Prism Cat is about your level. // A champion Prism Cat has several times your hit points. // A champion Prism Cat could barely scratch you; you would need about 7 rounds to bring it down.	-	+
+1797292427	laid	-	0	0	-	875	herb	40	a clove	2041	catacomb.are	scatter
+1797292427	laid	-	0	0	-	876	herb	53	a huckleberry	2001	catacomb.are	scatter
+1797292427	laid	-	0	0	-	877	component	85	a vial of crushed tarrasque scale	10156	glitter.are	scatter
+1797292429	cmd	Trentlin	54	40003	dungeon.are	standing	99	0	-	kill	ca	Your punch <<< ERADICATES >>> a champion Prism Cat! // Your punch ^^^ DESTROYS ^^^ a champion Prism Cat! // A champion Prism Cat parries your attack.	-	-
+1797292431	cmd	Trentlin	54	40003	dungeon.are	fighting	99	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MASSACRES a champion Prism Cat! // Your blazing fists of fury hits a champion Prism Cat.	-	+
