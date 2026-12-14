@@ -51561,3 +51561,41 @@
 1797276178	cmd	Luciano	35	40237	dungeon.are	standing	91	0	-	east		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A faint	-	+
 1797276179	cmd	Luciano	35	40241	dungeon.are	standing	91	0	-	north		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.  This is a healing	-	+
 1797276180	cmd	Luciano	35	40237	dungeon.are	standing	91	0	-	south		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A faint	-	+
+1797276181	cmd	Luciano	35	40220	dungeon.are	standing	91	0	-	south		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.  The	-	+
+1797276183	cmd	Luciano	35	40221	dungeon.are	standing	91	0	-	south		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797276184	cmd	Luciano	35	40222	dungeon.are	standing	91	0	-	south		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1797276185	cmd	Luciano	35	40222	dungeon.are	standing	91	0	-	cast	'acid blast' foe	Your acid blast MANGLES a goblin captain! [-56]	-	-
+1797276188	cmd	Luciano	35	40222	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a goblin captain! [-114]	-	-
+1797276191	cmd	Luciano	35	40222	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** a goblin captain! [-59]	-	-
+1797276193	cmd	Luciano	35	40222	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a goblin captain! [-72]	-	-
+1797276196	cmd	Luciano	35	40222	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a goblin captain! [-165]	-	-
+1797276199	cmd	Luciano	35	40222	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a goblin captain! [-100]	-	-
+1797276202	cmd	Luciano	35	40222	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a goblin captain! [-127]	-	-
+1797276205	got	Luciano	35	40222	dungeon.are	39837	a strong healing draught	potion	35	267855	autoloot	corpse of a goblin captain
+1797276205	coin	Luciano	35	40222	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	4731252893
+1797276205	coin	Luciano	35	40222	dungeon.are	+74	loot	cast	corpse of a goblin captain	4731252967
+1797276205	cmd	Luciano	35	40222	dungeon.are	fighting	85	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a goblin captain! [-167] // A goblin captain is DEAD!! // You receive 112 experience points.	-	+
+1797276208	cmd	Luciano	35	40222	dungeon.are	standing	85	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (16/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 6.25), 6781 experience, 194 quest points.	-	+
+1797276208	cmd	Luciano	35	40223	dungeon.are	standing	85	0	-	south		A drinking den //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797276208	cmd	Luciano	35	40224	dungeon.are	standing	85	0	-	south		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797276209	cmd	Luciano	35	40242	dungeon.are	standing	85	0	-	east		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1797276211	cmd	Luciano	35	40224	dungeon.are	standing	85	0	-	west		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797276212	cmd	Luciano	35	40225	dungeon.are	standing	85	0	-	west		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797276213	cmd	Luciano	35	40226	dungeon.are	standing	85	0	-	west		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797276214	cmd	Luciano	35	40227	dungeon.are	standing	85	0	-	west		A storeroom of plunder //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797276216	cmd	Luciano	35	40227	dungeon.are	standing	85	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ The drunk pirate! [-100]	-	-
+1797276218	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The drunk pirate! [-101]	-	-
+1797276221	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The drunk pirate! [-166]	-	-
+1797276224	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The drunk pirate! [-46]	-	-
+1797276227	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The drunk pirate! [-193]	-	-
+1797276229	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The drunk pirate! [-92]	-	-
+1797276232	cmd	Luciano	35	40227	dungeon.are	fighting	85	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The drunk pirate! [-202]	-	-
+1797276235	got	Luciano	35	40227	dungeon.are	39962	a cut diamond	treasure	12	183744	autoloot	corpse of The drunk pirate
+1797276235	got	Luciano	35	40227	dungeon.are	39837	a strong healing draught	potion	35	267855	autoloot	corpse of The drunk pirate
+1797276235	coin	Luciano	35	40227	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	4731252968
+1797276235	coin	Luciano	35	40227	dungeon.are	+72	loot	cast	corpse of The drunk pirate	4731253040
+1797276235	cmd	Luciano	35	40227	dungeon.are	fighting	85	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The drunk pirate! [-209] // The drunk pirate is DEAD!! // You receive 100 experience points.	-	+
+1797276238	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (17/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 6.25), 6881 experience, 194 quest points.	-	+
+1797276238	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The midshipman! [-61]	-	-
+1797276241	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The midshipman! [-46]	-	-
+1797276244	cmd	Luciano	35	40227	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The midshipman! [-72]	-	-
