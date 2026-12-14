@@ -200,6 +200,10 @@ function AP:reset_all()
   self.spell_blocked = {}   -- name -> expiry time when a prereq failed
   self.last_cast = nil      -- spell name most recently sent via CAST
   self.level = nil          -- character level from Char.Status
+  self.has_snack = nil      -- nil=unknown, true/false from Char.Items or refusal
+  self.has_jug = nil        -- nil=unknown, true/false from Char.Items or refusal
+  self.last_need_cmd = nil  -- "snack" or "jug" when just sent
+  self.sleep_blocked_until = 0
   self.affects = nil        -- name -> true from Char.Affects (nil: none seen)
   self.buff_tried = {}      -- name -> when last cast
   self.no_mana_until = 0
@@ -301,6 +305,14 @@ end
 
 function AP:status()
   local s = { self.running and "running" or "stopped" }
+  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug right away.
+  if (self.hungry and self.has_snack ~= false) or (self.thirsty and self.has_jug ~= false) then
+    if self:tend_needs(false) then
+      self:wait(1)
+      return
+    end
+  end
+
   if self:in_dungeon() then
     s[#s + 1] = string.format("floor %s of %s", tostring(self.floor or "?"),
                               tostring(self.floors or "?"))
@@ -328,6 +340,19 @@ function AP:gmcp(name, data)
     self.affects = {}
     for _, a in ipairs(type(data.affects) == "table" and data.affects or {}) do
       if type(a) == "table" and a.name then self.affects[tostring(a.name):lower()] = true end
+    end
+  elseif name == "Char.Items" then
+    if type(data.inventory) == "table" then
+      local snack, jug = false, false
+      for _, it in ipairs(data.inventory) do
+        if type(it) == "table" and type(it.name) == "string" then
+          local low = it.name:lower()
+          if string.find(low, "endless snack", 1, true) then snack = true end
+          if string.find(low, "endless water", 1, true) then jug = true end
+        end
+      end
+      self.has_snack = snack
+      self.has_jug = jug
     end
   elseif name == "Char.Vitals" then
     self.hp = tonumber(data.hp) or self.hp
@@ -665,6 +690,22 @@ function AP:line(text)
     self.hungry = true
   elseif has(text, "You are thirsty.") then
     self.thirsty = true
+  elseif has(text, "You are too hungry to sleep.") then
+    self.sleeping = false
+    self.hungry = true
+    if self.has_snack == false then self.sleep_blocked_until = self:now() + 20 end
+    self.next_at = 0
+  elseif has(text, "You are too thirsty to sleep.") then
+    self.sleeping = false
+    self.thirsty = true
+    if self.has_jug == false then self.sleep_blocked_until = self:now() + 20 end
+    self.next_at = 0
+  elseif has(text, "You do not have that item.") and self.last_need_cmd == "snack" then
+    self.has_snack = false
+    self.last_need_cmd = nil
+  elseif has(text, "You can't find it.") and self.last_need_cmd == "jug" then
+    self.has_jug = false
+    self.last_need_cmd = nil
   elseif string.match(text, "^autoloot%s+OFF") then
     if self.cfg.loot then self:send("autoloot") end
   elseif string.match(text, "^autogold%s+OFF") then
@@ -746,6 +787,14 @@ end
 function AP:after_fight()
   self.progress_at = self:now()
   self.kill_sent = nil
+  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug right away.
+  if (self.hungry and self.has_snack ~= false) or (self.thirsty and self.has_jug ~= false) then
+    if self:tend_needs(false) then
+      self:wait(1)
+      return
+    end
+  end
+
   if self:in_dungeon() then
     -- (n/n cleared) opens the stair; on the last floor, is the boss slain?
     self:send("dungeon")
@@ -885,6 +934,41 @@ function AP:tick()
   self:decide(now)
 end
 
+-- Satisfy hunger/thirst with endless snack pack / endless water jug
+-- anywhere, falling back to the dungeon Healing Room's bread and spring.
+function AP:tend_needs(in_healing)
+  local acted = false
+  if self.thirsty then
+    if self.has_jug ~= false then
+      self.last_need_cmd = "jug"
+      self:send("drink jug")
+      self:send("drink jug")
+      self.thirsty = false
+      acted = true
+    elseif in_healing then
+      self:send("drink spring")
+      self:send("drink spring")
+      self.thirsty = false
+      acted = true
+    end
+  end
+  if self.hungry then
+    if self.has_snack ~= false then
+      self.last_need_cmd = "snack"
+      self:send("eat snack")
+      self:send("eat snack")
+      self.hungry = false
+      acted = true
+    elseif in_healing then
+      self:send("get bread basket")
+      self:send("eat bread")
+      self.hungry = false
+      acted = true
+    end
+  end
+  return acted
+end
+
 function AP:decide(now)
   -- 1. In a fight.
   if self.fighting then
@@ -948,6 +1032,14 @@ function AP:decide(now)
       self:wait(2)
     end
     return
+  end
+
+  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug right away.
+  if (self.hungry and self.has_snack ~= false) or (self.thirsty and self.has_jug ~= false) then
+    if self:tend_needs(false) then
+      self:wait(1)
+      return
+    end
   end
 
   if self:in_dungeon() then
@@ -1017,7 +1109,8 @@ function AP:decide_outside(now)
 
   -- In the hall.
   if self.cooldown_until and now < self.cooldown_until then
-    if cfg.sleep_in_hall and not self.sleeping then
+    if cfg.sleep_in_hall and not self.sleeping and now >= (self.sleep_blocked_until or 0) then
+      self:tend_needs(false)
       self:send("sleep")
       self.sleeping = true
     end
@@ -1147,11 +1240,8 @@ function AP:decide_dungeon(now)
       local r = self:go_to(heal)
       if r == false then self:say("to the Healing Room to mend.") return end
     end
-    if self.room == heal then
-      if self.thirsty then self:send("drink spring") self:send("drink spring") self.thirsty = false end
-      if self.hungry then self:send("get bread basket") self:send("eat bread") self.hungry = false end
-    end
-    if low then
+    self:tend_needs(self.room == heal)
+    if low and now >= (self.sleep_blocked_until or 0) then
       self:say("resting until mended.")
       self:send("sleep")
       self.sleeping = true

@@ -21,8 +21,8 @@ M.brain = AP.new({
   now = function() return getEpoch() end,
 })
 
-local PACKAGES = { "Char.Status", "Char.Affects", "Char.Vitals", "Char.Target", "Room.Chars", "Room.Info",
-                   "Dungeon.Map", "Dungeon.Room", "Dungeon.End" }
+local PACKAGES = { "Char.Status", "Char.Affects", "Char.Vitals", "Char.Target", "Char.Items",
+                   "Room.Chars", "Room.Info", "Dungeon.Map", "Dungeon.Room", "Dungeon.End" }
 
 local function lookup(name)
   local node = gmcp

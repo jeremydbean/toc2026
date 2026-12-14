@@ -628,6 +628,37 @@ test("prefers prerequisite-free spells on a damage tie (vortex over geyser)", fu
   eq(b.ap:attack_spell(), "vortex", "vortex ties geyser on damage with no water requirement")
 end)
 
+test("eats endless snack pack and drinks endless water jug when hungry, thirsty, or refused sleep", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Items", {
+    inventory = {
+      { name = "an endless snack pack" },
+      { name = "an endless water jug" },
+    },
+  })
+  b.room(39800, {})
+  b.ap:gmcp("Char.Vitals", { hp = 50, maxhp = 100, mana = 100, maxmana = 100 })
+  b.ap:line("You may start another in 10 minutes.")
+  b.take()
+  b.tick(2)
+  yes(has(b.take(), "sleep"), "sleeps in the hall during cooldown")
+  b.ap:line("You are too hungry to sleep. Eat something first.")
+  yes(not b.ap.sleeping, "sleep refusal clears sleeping flag")
+  b.tick(0.25)
+  local cmds = b.take()
+  yes(has(cmds, "eat snack"), "eats endless snack pack")
+  b.tick(1.5)
+  yes(has(b.take(), "sleep"), "retries sleep after eating")
+  b.ap:line("You are too thirsty to sleep. Drink something first.")
+  yes(not b.ap.sleeping, "thirst sleep refusal clears sleeping flag")
+  b.tick(0.25)
+  cmds = b.take()
+  yes(has(cmds, "drink jug"), "drinks endless water jug")
+  b.tick(1.5)
+  yes(has(b.take(), "sleep"), "retries sleep after drinking")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
