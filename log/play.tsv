@@ -51386,3 +51386,16 @@
 1797275882	cmd	Luciano	34	40235	dungeon.are	sleeping	76	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797275882	cmd	Luciano	34	40235	dungeon.are	sleeping	76	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1797275882	refused	Luciano	34	40235	dungeon.are	sleeping	76	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797275885	cmd	Luciano	34	40235	dungeon.are	sleeping	76	0	-	wake		You wake and stand up.	-	-
+1797275886	cmd	Luciano	34	40235	dungeon.are	standing	76	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797275887	cmd	Luciano	34	40235	dungeon.are	standing	76	0	-	restore	self	Luciano restored.	-	-
+1797275887	cmd	Luciano	34	40236	dungeon.are	standing	100	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A torchlit tunnel	-	+
+1797275889	cmd	Luciano	34	40237	dungeon.are	standing	99	0	-	east		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A faint	-	+
+1797275890	cmd	Luciano	34	40241	dungeon.are	standing	99	0	-	north		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.  This is a healing	-	+
+1797275891	cmd	Luciano	34	40237	dungeon.are	standing	99	0	-	south		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A faint	-	+
+1797275892	cmd	Luciano	34	40220	dungeon.are	standing	99	0	-	south		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.  The	-	+
+1797275894	cmd	Luciano	34	40221	dungeon.are	standing	99	0	-	south		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797275895	cmd	Luciano	34	40221	dungeon.are	standing	99	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ the captain! [-107]	-	-
+1797275898	cmd	Luciano	34	40221	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the captain! [-168]	-	-
+1797275900	cmd	Luciano	34	40221	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast MANGLES the captain! [-53]	-	-
+1797275903	cmd	Luciano	34	40221	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the captain! [-41]	-	-
