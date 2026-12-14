@@ -53497,3 +53497,31 @@
 1797282015	cmd	Luciano	39	40002	dungeon.are	fighting	82	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The flaming beast from hell! [-193] // The flaming beast from hell is DEAD!! // You receive 100 experience points.	-	+
 1797282018	cmd	Luciano	39	40002	dungeon.are	standing	82	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 1 of 5 at level 37 (24/24 cleared), 115 min left. // Floor 1 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair going 	-	+
 1797282018	cmd	Luciano	39	40002	dungeon.are	standing	82	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797282021	cmd	Luciano	39	40001	dungeon.are	standing	82	0	-	west		A cavern of ash //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797282022	cmd	Luciano	39	40002	dungeon.are	standing	82	0	-	east		A ledge above glowing rock //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797282023	cmd	Luciano	39	40003	dungeon.are	standing	82	0	-	east		A Healing Room //   A broken anvil lies half sunk in hardened slag.  The air shimmers with // heat, and every breath burns.  This is a healing room.  Nothing is placed	-	+
+1797282025	cmd	Luciano	39	40004	dungeon.are	standing	82	0	-	east		A smoking fissure //   The stink of sulphur hangs heavy here.  Black glass crunches underfoot // where the rock once ran like water.	-	+
+1797282026	cmd	Luciano	39	40005	dungeon.are	standing	82	0	-	east		A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797282027	cmd	Luciano	39	40006	dungeon.are	standing	82	0	-	east		A cavern of ash //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1797282028	cmd	Luciano	39	40007	dungeon.are	standing	82	0	-	north		A smoking fissure //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797282030	cmd	Luciano	39	40008	dungeon.are	standing	82	0	-	north		A scorched tunnel //   A channel of molten rock glows sullen red along one wall.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797282031	cmd	Luciano	39	40009	dungeon.are	standing	82	0	-	north		A furnace-hot vault //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797282032	cmd	Luciano	39	40010	dungeon.are	standing	82	0	-	north		A cooling lava tube //   A broken anvil lies half sunk in hardened slag.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1797282034	cmd	Luciano	39	40011	dungeon.are	standing	82	0	-	north		A cinder-strewn gallery //   Red light pulses dimly through cracks in the rock.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1797282035	cmd	Luciano	39	40012	dungeon.are	standing	82	0	-	north		A stair going down //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.  Steps of black glass	-	+
+1797282036	cmd	Luciano	39	40030	dungeon.are	standing	82	1	-	down		Found for you: a Frayed cloak. // Not an upgrade: -1% damage per round over Stormmantle, a cape. // Found for you: a Sturdy mantle.	-	+
+1797282036	cmd	Luciano	39	40030	dungeon.are	standing	82	0	-	wear	oak	You do not have that item.	-	-
+1797282037	cmd	Luciano	39	40031	dungeon.are	standing	82	0	-	west		A ruined forge //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797282039	cmd	Luciano	39	40031	dungeon.are	standing	82	0	-	kill	foe	A hellhound parries your attack. // Your pound mauls a hellhound. [-23] // Your pound hits a hellhound. [-12]	-	+
+1797282042	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-88]	-	-
+1797282044	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a hellhound! [-79]	-	-
+1797282047	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-84]	-	-
+1797282050	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast maims a hellhound! [-36]	-	-
+1797282053	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-95]	-	-
+1797282056	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-100]	-	-
+1797282060	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a hellhound! [-72]	-	-
+1797282063	cmd	Luciano	39	40031	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-210]	-	-
+1797282063	got	Luciano	39	40031	dungeon.are	39826	Fine sabatons	armor	39	596934	autoloot	corpse of a hellhound
+1797282063	got	Luciano	39	40031	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of a hellhound
+1797282063	coin	Luciano	39	40031	dungeon.are	+1	loot	autoloot	corpse of a hellhound	4775680371
+1797282063	coin	Luciano	39	40031	dungeon.are	+86	loot	(violence)	corpse of a hellhound	4775680457
