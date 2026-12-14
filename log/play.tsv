@@ -54003,3 +54003,12 @@
 1797283020	cmd	Luciano	40	40060	dungeon.are	standing	84	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797283020	cmd	Luciano	40	40060	dungeon.are	standing	84	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1797283021	cmd	Luciano	40	40060	dungeon.are	standing	84	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 3 of 5 at level 40 (0/21 cleared), 99 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds t	-	+
+1797283022	cmd	Luciano	40	40060	dungeon.are	standing	84	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797283024	cmd	Luciano	40	40061	dungeon.are	standing	84	0	-	south		A Healing Room //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.  This is a healing room.  Nothing	-	+
+1797283025	cmd	Luciano	40	40062	dungeon.are	standing	84	0	-	south		A smoking fissure //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.  A faint draught	-	+
+1797283026	cmd	Luciano	40	40062	dungeon.are	standing	84	0	-	cast	'acid blast' foe	Your acid blast MUTILATES the hellhound! [-37]	-	-
+1797283029	cmd	Luciano	40	40062	dungeon.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-173]	-	-
+1797283032	cmd	Luciano	40	40062	dungeon.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast MANGLES the hellhound! [-53]	-	-
+1797283034	cmd	Luciano	40	40062	dungeon.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-78]	-	-
+1797283037	cmd	Luciano	40	40062	dungeon.are	fighting	80	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-71]	-	-
+1797283040	cmd	Luciano	40	40062	dungeon.are	fighting	80	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-92]	-	-
