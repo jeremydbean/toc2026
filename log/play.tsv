@@ -51499,3 +51499,25 @@
 1797276080	cmd	Luciano	34	40229	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797276081	cmd	Luciano	34	40229	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
 1797276086	cmd	Luciano	34	40229	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1797276090	cmd	Luciano	34	40229	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1797276093	cmd	Luciano	34	40229	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797276096	cmd	Luciano	34	40230	dungeon.are	standing	100	0	-	north		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797276096	cmd	Luciano	34	40230	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1797276097	cmd	Luciano	34	40231	dungeon.are	standing	100	0	-	north		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797276097	cmd	Luciano	34	40231	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-98]	-	-
+1797276100	cmd	Luciano	34	40231	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The angry pirate! [-47]	-	-
+1797276103	cmd	Luciano	34	40231	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The angry pirate! [-70]	-	-
+1797276106	cmd	Luciano	34	40231	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The angry pirate! [-46]	-	-
+1797276108	cmd	Luciano	34	40231	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The angry pirate! [-201]	-	-
+1797276111	cmd	Luciano	34	40231	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-108]	-	-
+1797276114	cmd	Luciano	34	40231	dungeon.are	fighting	98	2	fight	vnum	mana draught	No mobiles by that name. // No objects by that name.	-	-
+1797276114	cmd	Luciano	34	40231	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-111]	-	-
+1797276116	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=28 mobs_fought=25 secs=900
+1797276117	coin	Luciano	34	40231	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	4731252615
+1797276117	coin	Luciano	34	40231	dungeon.are	+70	loot	cast	corpse of The angry pirate	4731252685
+1797276117	cmd	Luciano	34	40231	dungeon.are	fighting	98	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The angry pirate! [-88] // The angry pirate is DEAD!! // You receive 100 experience points.	-	+
+1797276120	cmd	Luciano	34	40231	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (12/23 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.9 levels (cap 6.25), 6357 experience, 194 quest points.	-	+
+1797276120	cmd	Luciano	34	40232	dungeon.are	standing	98	0	-	north		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797276121	cmd	Luciano	34	40232	dungeon.are	standing	98	2	-	vnum	draught	No mobiles by that name. // [39837] a healing draught	-	-
+1797276121	cmd	Luciano	34	40232	dungeon.are	standing	98	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ The sailor! [-98]	-	-
+1797276124	cmd	Luciano	34	40232	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS The sailor! [-44]	-	-
