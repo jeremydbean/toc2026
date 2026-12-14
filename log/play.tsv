@@ -54934,3 +54934,18 @@
 1797286502	cmd	Luciano	43	40133	dungeon.are	fighting	70	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-289] // An Ember Drake is DEAD!! // You receive 117 experience points.	-	+
 1797286505	cmd	Luciano	43	40133	dungeon.are	standing	70	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (14/20 cleared), 41 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame	-	+
 1797286505	cmd	Luciano	43	40122	dungeon.are	standing	70	0	-	west		A Healing Room //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.  This is a healing room.  Nothing is placed to	-	+
+1797286506	cmd	Luciano	43	40121	dungeon.are	standing	70	0	-	south		A sulphur-choked passage //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1797286508	cmd	Luciano	43	40121	dungeon.are	standing	70	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-90]	-	-
+1797286510	cmd	Luciano	43	40121	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-175]	-	-
+1797286513	cmd	Luciano	43	40121	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-87]	-	-
+1797286516	cmd	Luciano	43	40121	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-179]	-	-
+1797286519	got	Luciano	43	40121	dungeon.are	39837	a strong healing draught	potion	43	329079	autoloot	corpse of the Great Red Dragon
+1797286519	coin	Luciano	43	40121	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	4783016496
+1797286519	coin	Luciano	43	40121	dungeon.are	+86	loot	cast	corpse of the Great Red Dragon	4783016582
+1797286519	cmd	Luciano	43	40121	dungeon.are	fighting	70	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-263] // The Great Red Dragon is DEAD!! // You receive 84 experience points.	-	+
+1797286522	cmd	Luciano	43	40121	dungeon.are	standing	70	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (15/20 cleared), 40 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame	-	+
+1797286522	cmd	Luciano	43	40120	dungeon.are	standing	70	0	-	south		The foot of the cinder stair //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.  The stair you came down has fallen	-	+
+1797286523	cmd	Luciano	43	40131	dungeon.are	standing	70	0	-	east		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1797286525	cmd	Luciano	43	40130	dungeon.are	standing	71	0	-	east		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
+1797286526	cmd	Luciano	43	40142	dungeon.are	standing	71	0	-	east		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797286528	cmd	Luciano	43	40142	dungeon.are	standing	71	0	-	kill	foe	Your pound injures The flaming beast from hell. [-16] // The flaming beast from hell parries your attack. // Your pound wounds The flaming beast from hell. [-20]	-	+

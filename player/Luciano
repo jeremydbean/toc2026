@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797286483
+LogO 1797286524
 Vers 4
 Prom ~
 Race elf~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 51247
+Plyd 51288
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1511 502 43
-MeleeRatio 974 502
+SkillDamage 1616 504 43
+MeleeRatio 959 504
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
@@ -41,10 +41,10 @@ DRenown 494 494 0 20801 103 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 11 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  810 1111 1217 2121 352 352
+HMV  790 1111 933 2121 352 352
 NewGold 900
 NewPlat 4774
-NewCopp 7702
+NewCopp 7882
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 546
+AchKills 548
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797286483
+LastOut  1797286524
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2151
-Exp  94900
+Exp  95101
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 922 1945 352
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -445,15 +445,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'poison'  42   0   0   0          0          0
-AffD 'sanctuary'  41   8   0   0        128          0
-AffD 'haste'  42  12   4   2    2097152          0
-AffD 'bless'  42  46  -5  24          0          0
-AffD 'bless'  41  46   5  18          0          0
-AffD 'giant strength'  41  40   4   1          0          0
-AffD 'stone skin'  42  40 -40  17          0          0
-AffD 'armor'  42  22 -20  17          0          0
-AffD 'shield'  28   2 -20  17          0          0
+AffD 'sanctuary'  41   7   0   0        128          0
+AffD 'haste'  42  11   4   2    2097152          0
+AffD 'bless'  42  45  -5  24          0          0
+AffD 'bless'  41  45   5  18          0          0
+AffD 'giant strength'  40  39   4   1          0          0
+AffD 'stone skin'  42  39 -40  17          0          0
+AffD 'armor'  42  21 -20  17          0          0
+AffD 'shield'  28   1 -20  17          0          0
 End
 
 #O
@@ -1799,7 +1798,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 322
+Time 321
 Cost 283161
 Cond 100
 Repd 0
@@ -2788,6 +2787,21 @@ ExDe rusted cuff junk provenance~ a Rusted cuff, item level 43.
 Quality: junk; made for a mage.
 Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797286436000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  43
+Cost 329079
+Cond 100
+Repd 0
+Val  43 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
