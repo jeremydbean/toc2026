@@ -53298,3 +53298,16 @@
 1797281611	item	Luciano	38	40011	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797281612	cmd	Luciano	38	40011	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** the hellhound! [-60]	-	-
 1797281616	cmd	Luciano	38	40011	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-268]	-	-
+1797281619	coin	Luciano	38	40011	dungeon.are	+1	loot	autoloot	corpse of the hellhound	4775679500
+1797281619	coin	Luciano	38	40011	dungeon.are	+80	loot	cast	corpse of the hellhound	4775679580
+1797281619	cmd	Luciano	38	40011	dungeon.are	fighting	69	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-167] // The hellhound is DEAD!! // You receive 106 experience points.	-	+
+1797281622	cmd	Luciano	38	40011	dungeon.are	standing	69	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 1 of 5 at level 37 (14/21 cleared), 122 min left. // Floor 1 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair going 	-	+
+1797281622	cmd	Luciano	38	40010	dungeon.are	standing	69	0	-	south		A cooling lava tube //   A broken anvil lies half sunk in hardened slag.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1797281623	cmd	Luciano	38	40010	dungeon.are	standing	69	0	-	cast	'acid blast' foe	Your acid blast >>> ANNIHILATES <<< an Efreet! [-220]	-	-
+1797281626	cmd	Luciano	38	40010	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast MASSACRES an Efreet! [-51]	-	-
+1797281629	cmd	Luciano	38	40010	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an Efreet! [-126]	-	-
+1797281631	cmd	Luciano	38	40010	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ an Efreet! [-93]	-	-
+1797281634	cmd	Luciano	38	40010	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast MASSACRES an Efreet! [-52]	-	-
+1797281637	cmd	Luciano	38	40010	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** an Efreet! [-70]	-	-
+1797281640	cmd	Luciano	38	40010	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast mauls an Efreet. [-22]	-	-
+1797281643	cmd	Luciano	38	40010	dungeon.are	fighting	65	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< an Efreet! [-212]	-	-
