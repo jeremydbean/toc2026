@@ -657,6 +657,15 @@ test("eats endless snack pack and drinks endless water jug when hungry, thirsty,
   yes(has(cmds, "drink jug"), "drinks endless water jug")
   b.tick(1.5)
   yes(has(b.take(), "sleep"), "retries sleep after drinking")
+
+  -- Combined starvation/thirst tick waking the sleeper up.
+  b.ap:line("Your stomach cramps with hunger -- you need to eat. Your mouth is dry with thirst -- you need to drink.")
+  b.ap:line("Hunger gnaws you awake.")
+  yes(not b.ap.sleeping, "hunger wake clears sleeping flag")
+  yes(b.ap.hungry and b.ap.thirsty, "detects both hunger and thirst on the same line")
+  b.tick(0.25)
+  cmds = b.take()
+  yes(has(cmds, "eat snack") and has(cmds, "drink jug"), "eats snack and drinks jug immediately")
 end)
 
 test("quaffs healing and mana draughts instead of sleeping when low", function()

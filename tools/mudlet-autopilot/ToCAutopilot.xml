@@ -747,6 +747,28 @@ function AP:line(text)
   if has(text, "You raise a level!") and self.running and self:now() &gt; self.spells_until then
     self:read_spells()
   end
+  -- Hunger and thirst can appear together on one line (update.c hunger_thirst_tick).
+  if has(text, "You are hungry.") or has(text, "stomach cramps with hunger")
+      or has(text, "weak from hunger") or has(text, "starving, and your body is wasting away") then
+    self.hungry = true
+  end
+  if has(text, "You are thirsty.") or has(text, "mouth is dry with thirst")
+      or has(text, "throat is parched") or has(text, "desperate for water") then
+    self.thirsty = true
+  end
+  if has(text, "Hunger gnaws you awake.") then
+    self.sleeping = false
+    self.hungry = true
+    self.next_at = 0
+    return
+  end
+  if has(text, "Thirst drags you awake.") then
+    self.sleeping = false
+    self.thirsty = true
+    self.next_at = 0
+    return
+  end
+
   if has(text, "You have been KILLED!!") then
     self.dead = true
     self.fighting = false
@@ -846,10 +868,6 @@ function AP:line(text)
       self:send("wear " .. word)
     end
     self.last_item = nil
-  elseif has(text, "You are hungry.") then
-    self.hungry = true
-  elseif has(text, "You are thirsty.") then
-    self.thirsty = true
   elseif has(text, "You are too hungry to sleep.") then
     self.sleeping = false
     self.hungry = true
