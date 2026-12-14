@@ -384139,3 +384139,22 @@ Mon Dec 14 02:54:22 2026 :: Forage: moved 0 herbs and 1 component unfound for a 
 Mon Dec 14 03:02:37 2026 :: Treasure goblin: vanished from room 2068 (Unknown passage, catacomb.are) (too long in one area).
 Mon Dec 14 03:06:56 2026 :: Connection guard: last hour 1 closed without a word, 2 refused, 0 new characters refused, 1 newly paused; 4 addresses paused and 0 refused now, 18 active player addresses.
 Mon Dec 14 03:10:31 2026 :: Connection guard: 23.31.96.97 closed without a word (an MSSP poll; not counted).
+Mon Dec 14 03:11:09 2026 :: Connection guard: 45.56.103.133 closed without a word (strike 1 of 6 in 6 hours).
+Mon Dec 14 03:11:38 2026 :: Sock.sinaddr:  45.56.103.133 (direct)
+Mon Dec 14 03:11:38 2026 :: Sock.sinaddr:  45.56.103.133 (tls)
+Mon Dec 14 03:11:43 2026 :: EOF encountered on read.
+Mon Dec 14 03:11:43 2026 :: Connection guard: 45.56.103.133 closed before a password prompt (strike 2 of 6 in 6 hours).
+Mon Dec 14 03:11:43 2026 :: Sock.sinaddr:  45.56.103.133 (direct)
+Mon Dec 14 03:11:48 2026 :: EOF encountered on read.
+Mon Dec 14 03:11:48 2026 :: Connection guard: 45.56.103.133 closed before a password prompt (strike 3 of 6 in 6 hours).
+Mon Dec 14 03:11:49 2026 :: EOF encountered on read.
+Mon Dec 14 03:11:49 2026 :: Connection guard: 45.56.103.133 closed before a password prompt (strike 4 of 6 in 6 hours).
+Mon Dec 14 03:11:49 2026 :: Sock.sinaddr:  45.56.103.133 (tls)
+Mon Dec 14 03:11:53 2026 :: Connection guard: 45.56.103.133 closed without a word (strike 5 of 6 in 6 hours).
+Mon Dec 14 03:11:53 2026 :: Sock.sinaddr:  45.56.103.133 (direct)
+Mon Dec 14 03:11:54 2026 :: EOF encountered on read.
+Mon Dec 14 03:11:54 2026 :: Connection guard: 45.56.103.133 closed before a password prompt (strike 6 of 6 in 6 hours).
+Mon Dec 14 03:11:54 2026 :: Connection guard: 45.56.103.133 paused for 6 hours (pause 1 in 30 days; kept connecting without logging in; no player has logged in from it in 90 days). Its connections are refused until then. DNS ALLOW 45.56.103.133 lifts it.
+Mon Dec 14 03:11:54 2026 :: Connection guard: refused 1 connection from 45.56.103.133 (paused; 1 refused in all, pause 1 in 30 days, 360 minutes left).
+Mon Dec 14 03:12:01 2026 :: EOF encountered on read.
+Mon Dec 14 03:12:01 2026 :: Connection guard: 45.56.103.133 closed before a password prompt (strike 1 of 6 in 6 hours).
