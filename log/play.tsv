@@ -54401,3 +54401,31 @@
 1797283756	cmd	Luciano	41	40072	dungeon.are	standing	95	0	-	west		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
 1797283758	cmd	Luciano	41	40073	dungeon.are	standing	95	0	-	west		A cooling lava tube //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
 1797283759	cmd	Luciano	41	40074	dungeon.are	standing	95	0	-	west		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797283760	cmd	Luciano	41	40075	dungeon.are	standing	95	0	-	west		A smoking corridor //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
+1797283761	cmd	Luciano	41	40076	dungeon.are	standing	95	0	-	north		You choke and gag on noxious fumes that fill the air. // A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass	-	+
+1797283763	cmd	Luciano	41	40077	dungeon.are	standing	95	0	-	north		A cavern of ash //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797283764	cmd	Luciano	41	40078	dungeon.are	standing	95	0	-	north		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797283765	cmd	Luciano	41	40079	dungeon.are	standing	95	0	-	east		A ruined forge //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797283767	cmd	Luciano	41	40080	dungeon.are	standing	95	0	-	east		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797283768	cmd	Luciano	41	40081	dungeon.are	standing	95	0	-	east		A stair going down //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.  Steps of	-	+
+1797283770	cmd	Luciano	41	40090	dungeon.are	standing	95	0	-	down		Found for you: a Moth-eaten kite shield. // About the same as a Fine buckler. // Found for you: Sturdy sandals.	-	+
+1797283771	cmd	Luciano	41	40091	dungeon.are	standing	95	0	-	north		A ruined forge //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1797283772	cmd	Luciano	41	40091	dungeon.are	standing	95	0	-	kill	foe	Your pound hits a hellhound. [-9] // A hellhound parries your attack. // Your pound decimates a hellhound! [-28]	-	-
+1797283775	cmd	Luciano	41	40091	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-208]	-	-
+1797283778	cmd	Luciano	41	40091	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a hellhound! [-134]	-	-
+1797283780	cmd	Luciano	41	40091	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast maims a hellhound! [-34]	-	-
+1797283783	cmd	Luciano	41	40091	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-249]	-	-
+1797283786	cmd	Luciano	41	40091	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-94]	-	-
+1797283789	got	Luciano	41	40091	dungeon.are	39831	a Rusted belt	armor	41	627546	autoloot	corpse of a hellhound
+1797283789	got	Luciano	41	40091	dungeon.are	39837	a draught of second wind	potion	41	313773	autoloot	corpse of a hellhound
+1797283789	coin	Luciano	41	40091	dungeon.are	+1	loot	autoloot	corpse of a hellhound	4781094267
+1797283789	coin	Luciano	41	40091	dungeon.are	+90	loot	cast	corpse of a hellhound	4781094357
+1797283789	cmd	Luciano	41	40091	dungeon.are	fighting	95	2	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to a hellhound! [-280] // A hellhound is DEAD!! // You receive 164 experience points.	-	+
+1797283792	cmd	Luciano	41	40091	dungeon.are	standing	95	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 4 of 5 at level 41 (1/19 cleared), 86 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Gua	-	+
+1797283792	cmd	Luciano	41	40105	dungeon.are	standing	95	0	-	east		A forgotten fire shrine //   Embers drift past on a hot wind from somewhere deeper.  The walls are // streaked with soot in the shape of reaching hands.  A shrine of pale	-	+
+1797283792	cmd	Luciano	41	40105	dungeon.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1797283793	cmd	Luciano	41	40105	dungeon.are	standing	95	0	-	kill	foe	Your pound maims The flaming beast from hell! [-33] // The flaming beast from hell parries your attack. // The flaming beast from hell dodges your attack.	-	+
+1797283796	cmd	Luciano	41	40105	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The flaming beast from hell! [-158]	-	-
+1797283799	cmd	Luciano	41	40105	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The flaming beast from hell! [-121]	-	-
+1797283801	cmd	Luciano	41	40105	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The flaming beast from hell! [-78]	-	-
+1797283804	cmd	Luciano	41	40105	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The flaming beast from hell! [-170]	-	-
