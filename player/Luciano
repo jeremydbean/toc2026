@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797274636
+LogO 1797274702
 Vers 4
 Prom ~
 Race elf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 39400
+Plyd 39466
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1118 303 32
-MeleeRatio 727 303
+SkillDamage 1133 304 32
+MeleeRatio 680 304
 Scro 22
 Room 39800
 Dungeon 32 1797275649 0 0 2027
 DRenown 398 398 0 20801 37 20801 7 0 0 20801 2972 6 1 5 3 6 1 1 4 1 1 1 15 3 -
 DMastery forge 1
 DMastery frost 1
-HMV  728 841 489 1427 286 286
+HMV  558 841 456 1427 286 286
 NewGold 29
 NewPlat 4730
-NewCopp 6353
+NewCopp 6418
 NewSilv 9534
 BankCP 0
 IntTime 1797221555
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 347
+AchKills 348
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 7
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797274636
+LastOut  1797274702
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1267
-Exp  71659
+Exp  71759
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -170,7 +170,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 841 1405 286
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -430,11 +430,11 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'giant strength'  29  23   3   1          0          0
-AffD 'stone skin'  31  23 -40  17          0          0
-AffD 'armor'  29  14 -20  17          0          0
-AffD 'sanctuary'  23  22   0   0        128          0
-AffD 'haste'  23  22   3   2    2097152          0
+AffD 'giant strength'  29  22   3   1          0          0
+AffD 'stone skin'  31  22 -40  17          0          0
+AffD 'armor'  28  13 -20  17          0          0
+AffD 'sanctuary'  23  21   0   0        128          0
+AffD 'haste'  23  21   3   2    2097152          0
 End
 
 #O
@@ -1857,21 +1857,6 @@ Cost 127600
 Cond 100
 Repd 0
 Val  25 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  26
-Cost 132704
-Cond 100
-Repd 0
-Val  26 107 -1 -1 2
 Spell 1 'restore mana'
 End
 
