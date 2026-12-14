@@ -54095,3 +54095,19 @@
 1797283197	cmd	Luciano	40	40070	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797283200	cmd	Luciano	40	40070	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-203]	-	-
 1797283203	cmd	Luciano	40	40070	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-219]	-	-
+1797283206	cmd	Luciano	40	40070	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS a hellhound! [-46]	-	-
+1797283209	cmd	Luciano	40	40070	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a hellhound! [-66]	-	-
+1797283212	coin	Luciano	40	40070	dungeon.are	+1	loot	autoloot	corpse of a hellhound	4779262727
+1797283212	coin	Luciano	40	40070	dungeon.are	+80	loot	cast	corpse of a hellhound	4779262807
+1797283212	cmd	Luciano	40	40070	dungeon.are	fighting	79	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-210] // A hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797283215	cmd	Luciano	40	40070	dungeon.are	standing	79	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 3 of 5 at level 40 (6/21 cleared), 95 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds t	-	+
+1797283215	cmd	Luciano	40	40070	dungeon.are	standing	79	0	-	cast	'acid blast' foe	Your acid blast DISMEMBERS an Efreet! [-47]	-	-
+1797283218	cmd	Luciano	40	40070	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> an Efreet! [-160]	-	-
+1797283221	cmd	Luciano	40	40070	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an Efreet! [-140]	-	-
+1797283223	cmd	Luciano	40	40070	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an Efreet! [-123]	-	-
+1797283226	cmd	Luciano	40	40070	dungeon.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to an Efreet! [-255]	-	-
+1797283229	got	Luciano	40	40070	dungeon.are	39829	a Fine buckler	armor	40	612240	autoloot	corpse of an Efreet
+1797283229	got	Luciano	40	40070	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of an Efreet
+1797283229	coin	Luciano	40	40070	dungeon.are	+1	loot	autoloot	corpse of an Efreet	4779262808
+1797283229	coin	Luciano	40	40070	dungeon.are	+86	loot	cast	corpse of an Efreet	4779262894
+1797283229	cmd	Luciano	40	40070	dungeon.are	fighting	70	2	fight	cast	'acid blast'	Your acid blast MASSACRES an Efreet! [-49] // An Efreet is DEAD!! // You receive 127 experience points.	-	+
