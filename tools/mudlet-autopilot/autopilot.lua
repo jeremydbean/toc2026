@@ -57,18 +57,102 @@ AP.defaults = {
 }
 
 -- Spells the autopilot casts, by the names SPELLS lists. Of the attack
--- spells known and affordable, the one learned at the highest level goes
--- (SPELLS' "Level N:" rows). None of these strikes a whole room: chain
--- lightning and the like would reach the dungeon's friendly NPCs too.
+-- spells known, affordable, and not blocked by a missing prerequisite,
+-- the one with the highest expected single-target damage at the player's
+-- level and class goes (mirroring src/magic.c and src/combat_rules.c).
+-- None of these strikes a whole room: blizzard, chain lightning and the
+-- like would reach the dungeon's friendly NPCs too.
+local function dam_each_linear(lv, start_lv, start_val, step1, mid_lv, mid_val, step2)
+  if lv < start_lv then return 0 end
+  local clamped = math.min(lv, 50)
+  local d
+  if clamped <= mid_lv then
+    d = start_val + (clamped - start_lv) * step1
+  else
+    d = mid_val + (clamped - mid_lv) * step2
+  end
+  return d * 1.25
+end
+
 local ATTACK_SPELLS = {
-  ["magic missile"] = true, ["chill touch"] = true, ["burning hands"] = true,
-  ["shocking grasp"] = true, ["colour spray"] = true, ["lightning bolt"] = true,
-  ["water burst"] = true, ["dust devil"] = true, ["fireball"] = true,
-  ["icicle"] = true, ["acid blast"] = true, ["sunray"] = true, ["vortex"] = true,
-  ["geyser"] = true, ["blizzard"] = true, ["cause light"] = true,
-  ["cause serious"] = true, ["cause critical"] = true, ["flamestrike"] = true,
-  ["harm"] = true, ["spiritual hammer"] = true, ["energy drain"] = true,
-  ["vampiric touch"] = true,
+  ["acid blast"] = {
+    damage = function(lv) return 6.5 * lv end,
+  },
+  ["lightning bolt"] = {
+    damage = function(lv, cls)
+      local cap = math.min(math.max(lv, 1), 59)
+      local n = (cls == "mage") and cap or math.floor((cap + 1) / 2)
+      return 5.5 * n
+    end,
+  },
+  ["flamestrike"] = {
+    damage = function(lv, cls)
+      local cap = math.min(math.max(lv, 1), 59)
+      local n = (cls == "cleric") and cap or math.floor((cap + 1) / 2)
+      return 5.0 * n
+    end,
+  },
+  ["fireball"] = {
+    damage = function(lv) return dam_each_linear(lv, 15, 30, 5, 25, 80, 2) end,
+  },
+  ["icicle"] = {
+    damage = function(lv) return dam_each_linear(lv, 15, 30, 5, 25, 80, 2) end,
+  },
+  ["sunray"] = {
+    requires = "light",
+    damage = function(lv) return 3.5 * lv end,
+  },
+  ["vortex"] = {
+    damage = function(lv) return 55 + lv end,
+  },
+  ["geyser"] = {
+    requires = "water",
+    damage = function(lv) return 55 + lv end,
+  },
+  ["harm"] = {
+    damage = function(lv) return math.min(100, 20 + 2 * lv) end,
+  },
+  ["colour spray"] = {
+    damage = function(lv) return dam_each_linear(lv, 16, 40, 4, 21, 58, 0.72) end,
+  },
+  ["dust devil"] = {
+    damage = function(lv) return 28 + lv end,
+  },
+  ["shocking grasp"] = {
+    damage = function(lv) return dam_each_linear(lv, 7, 20, 4, 15, 39, 0.52) end,
+  },
+  ["burning hands"] = {
+    damage = function(lv) return dam_each_linear(lv, 5, 14, 3.5, 12, 31, 0.45) end,
+  },
+  ["water burst"] = {
+    requires = "water",
+    damage = function(lv) return 22.5 + 0.5 * lv end,
+  },
+  ["cause critical"] = {
+    damage = function(lv) return math.max(1, 7.5 + lv) end,
+  },
+  ["spiritual hammer"] = {
+    requires = "hammer",
+    damage = function(lv) return 1.67 * lv end,
+  },
+  ["chill touch"] = {
+    damage = function(lv) return dam_each_linear(lv, 3, 6, 1.2, 15, 16, 0.31) end,
+  },
+  ["cause serious"] = {
+    damage = function(lv) return 9 + 0.5 * lv end,
+  },
+  ["vampiric touch"] = {
+    damage = function(lv) return 0.83 * lv + 2.5 end,
+  },
+  ["magic missile"] = {
+    damage = function(lv) return dam_each_linear(lv, 1, 4, 0.35, 20, 9, 0.13) end,
+  },
+  ["energy drain"] = {
+    damage = function(lv) return 0.5 * lv + 1.5 end,
+  },
+  ["cause light"] = {
+    damage = function(lv) return 4.5 + lv / 3 end,
+  },
 }
 -- Kept up between fights when Char.Affects shows them gone.
 local BUFF_SPELLS = { "armor", "shield", "stone skin", "giant strength",
@@ -113,6 +197,9 @@ function AP:reset_all()
   self.need_rest = false
   self.spells = {}          -- name -> { level =, mana = } from SPELLS
   self.spells_until = 0     -- SPELLS' rows are read until then
+  self.spell_blocked = {}   -- name -> expiry time when a prereq failed
+  self.last_cast = nil      -- spell name most recently sent via CAST
+  self.level = nil          -- character level from Char.Status
   self.affects = nil        -- name -> true from Char.Affects (nil: none seen)
   self.buff_tried = {}      -- name -> when last cast
   self.no_mana_until = 0
@@ -236,6 +323,7 @@ function AP:gmcp(name, data)
   if type(data) ~= "table" then return end
   if name == "Char.Status" then
     if type(data.class) == "string" then self.class = data.class:lower() end
+    if tonumber(data.level) then self.level = tonumber(data.level) end
   elseif name == "Char.Affects" then
     self.affects = {}
     for _, a in ipairs(type(data.affects) == "table" and data.affects or {}) do
@@ -333,6 +421,7 @@ end
 -- charges ("magic missile        13 mana"), or n/a when not reached yet.
 function AP:read_spells()
   self.spells = {}
+  self.spell_blocked = {}
   self.spells_until = self:now() + 4
   self.spells_level = nil
   self:send("spells")
@@ -358,18 +447,59 @@ end
 
 function AP:can_cast(name)
   local s = self.spells[name]
+  local blocked_until = self.spell_blocked and self.spell_blocked[name]
   return s ~= nil and self.cfg.cast and (self.mana or 0) >= s.mana
       and self:now() >= self.no_mana_until
+      and (not blocked_until or self:now() >= blocked_until)
 end
 
--- The strongest attack spell known and affordable now, or nil.
+function AP:block_spell(name, secs)
+  if not name then return end
+  self.spell_blocked = self.spell_blocked or {}
+  self.spell_blocked[name] = self:now() + (secs or 180)
+  if self.fighting then self.next_at = 0 end
+end
+
+function AP:caster_level()
+  if self.level and self.level > 0 then return self.level end
+  local hi = 1
+  for _, s in pairs(self.spells) do
+    if s.level and s.level < 999 and s.level > hi then hi = s.level end
+  end
+  return hi
+end
+
+function AP:spell_damage(name)
+  local def = ATTACK_SPELLS[name]
+  if not def then return 0 end
+  return def.damage(self:caster_level(), self.class)
+end
+
+-- The most damaging attack spell known, affordable, and usable now, or nil.
+-- When two spells deal virtually identical damage, prefers one with no
+-- special prerequisite (water, daylight, hammer), then lower mana cost.
 function AP:attack_spell()
-  local best, best_level
-  for name in pairs(ATTACK_SPELLS) do
+  local best, best_dmg, best_req, best_mana
+  for name, def in pairs(ATTACK_SPELLS) do
     local s = self.spells[name]
-    if s and self:can_cast(name) and (best == nil or s.level > best_level
-        or (s.level == best_level and name < best)) then
-      best, best_level = name, s.level
+    if s and self:can_cast(name) then
+      local dmg = self:spell_damage(name)
+      local req = def.requires ~= nil
+      local better = false
+      if best == nil then
+        better = true
+      elseif math.abs(dmg - best_dmg) > 0.5 then
+        better = dmg > best_dmg
+      elseif req ~= best_req then
+        better = not req
+      elseif s.mana ~= best_mana then
+        better = s.mana < best_mana
+      else
+        better = name < best
+      end
+      if better then
+        best, best_dmg, best_req, best_mana = name, dmg, req, s.mana
+      end
     end
   end
   return best
@@ -553,6 +683,24 @@ function AP:line(text)
     self:spell_refused()
   elseif has(text, "You don't know any spells of that name")
       or has(text, "best go practice some more") then
+    self:block_spell(self.last_cast, 300)
+    self:spell_refused()
+  elseif has(text, "You need a carried water container holding at least") then
+    if has(text, "45 units") then
+      self:block_spell("geyser", 300)
+    else
+      self:block_spell("water burst", 300)
+      self:block_spell("geyser", 300)
+    end
+    self:spell_refused()
+  elseif has(text, "You need a hammer to fuel this spell.") then
+    self:block_spell("spiritual hammer", 300)
+    self:spell_refused()
+  elseif has(text, "There isn't enough light to use this spell.") then
+    self:block_spell("sunray", 180)
+    self:spell_refused()
+  elseif has(text, "You must be out of doors.") or has(text, "You need bad weather.") then
+    self:block_spell(self.last_cast, 180)
     self:spell_refused()
   elseif has(text, "You lost your concentration.") then
     -- Some mana spent and no fight begun: the opener may go again.
@@ -754,7 +902,9 @@ function AP:decide(now)
       self:send("cast '" .. self:heal_spell() .. "'")
       self:wait(self.cfg.combat_every)
     elseif self:attack_spell() then
-      self:send("cast '" .. self:attack_spell() .. "'")
+      local sp = self:attack_spell()
+      self.last_cast = sp
+      self:send("cast '" .. sp .. "'")
       self:wait(self.cfg.combat_every)
     elseif self.cfg.combat_cmd and self.cfg.combat_cmd ~= "" then
       self:send(self.cfg.combat_cmd)
@@ -945,6 +1095,8 @@ function AP:decide_dungeon(now)
       if opener and not self.opened[sig] then
         self.opened[sig] = true
         cmd = opener .. " foe"
+        local sp = string.match(opener, "^cast '([^']+)'$")
+        if sp then self.last_cast = sp end
       end
       self.kill_sent = sig
       self.kill_at = now

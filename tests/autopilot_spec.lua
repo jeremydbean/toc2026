@@ -562,6 +562,72 @@ test("a big ADVANCE reads SPELLS once while running, and never when stopped", fu
   eq(n, 1, "later: one SPELLS for the lot")
 end)
 
+test("picks the most damaging spell rather than the highest learned level", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { class = "Mage", level = 35 })
+  b.ap:gmcp("Char.Vitals", { hp = 300, maxhp = 300, mana = 400, maxmana = 400 })
+  spell_rows(b, {
+    { level = 20, { "lightning bolt", 15 } },
+    { level = 28, { "acid blast", 20 } },
+    { level = 32, { "geyser", 25 }, { "blizzard", 30 } },
+    { level = 35, { "water burst", 18 }, { "vortex", 25 } },
+  })
+  eq(b.ap:attack_spell(), "acid blast", "acid blast beats higher-level water burst / vortex / geyser")
+  -- Drop mana below acid blast (20): should pick lightning bolt (15) over water burst (18).
+  b.ap:gmcp("Char.Vitals", { hp = 300, maxhp = 300, mana = 18, maxmana = 400 })
+  eq(b.ap:attack_spell(), "lightning bolt", "mage lightning bolt beats water burst")
+
+  -- Cleric: flamestrike (cleric full dice) beats higher-level harm (capped at 100).
+  local c = bot()
+  c.ap:start()
+  c.ap:gmcp("Char.Status", { class = "Cleric", level = 35 })
+  c.ap:gmcp("Char.Vitals", { hp = 300, maxhp = 300, mana = 400, maxmana = 400 })
+  spell_rows(c, {
+    { level = 20, { "flamestrike", 20 } },
+    { level = 23, { "harm", 35 } },
+    { level = 30, { "spiritual hammer", 20 } },
+  })
+  eq(c.ap:attack_spell(), "flamestrike", "cleric flamestrike beats harm at level 35")
+end)
+
+test("missing water, daylight, or hammer blocks that spell and falls back immediately", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { class = "Cleric", level = 20 })
+  b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 200, maxmana = 200 })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  spell_rows(b, {
+    { level = 10, { "water burst", 15 }, { "cause serious", 12 } },
+    { level = 18, { "sunray", 20 }, { "geyser", 25 } },
+  })
+  b.take()
+  eq(b.ap:attack_spell(), "geyser", "geyser highest at lv20")
+  b.tick(2)
+  eq(b.take()[1], "cast 'geyser'")
+  b.ap:line("You need a carried water container holding at least 45 units.")
+  eq(b.ap:attack_spell(), "sunray", "geyser blocked: falls back to sunray")
+  b.tick(0.25)
+  eq(b.take()[1], "cast 'sunray'", "immediate fallback cast without waiting full combat_every")
+  b.ap:line("There isn't enough light to use this spell.")
+  eq(b.ap:attack_spell(), "water burst", "sunray blocked: tries water burst")
+  b.tick(0.25)
+  eq(b.take()[1], "cast 'water burst'")
+  b.ap:line("You need a carried water container holding at least 20 units.")
+  eq(b.ap:attack_spell(), "cause serious", "water burst blocked: falls back to cause serious")
+end)
+
+test("prefers prerequisite-free spells on a damage tie (vortex over geyser)", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { class = "Mage", level = 25 })
+  b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 200, maxmana = 200 })
+  spell_rows(b, {
+    { level = 25, { "geyser", 25 }, { "vortex", 25 } },
+  })
+  eq(b.ap:attack_spell(), "vortex", "vortex ties geyser on damage with no water requirement")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
