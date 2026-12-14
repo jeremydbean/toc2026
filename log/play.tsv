@@ -51677,3 +51677,18 @@
 1797276395	cmd	Luciano	35	40243	dungeon.are	fighting	56	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797276398	cmd	Luciano	35	40243	dungeon.are	fighting	57	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Pellam the Unsleeping! [-93]	-	-
 1797276401	cmd	Luciano	35	40243	dungeon.are	fighting	57	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Pellam the Unsleeping! [-61]	-	-
+1797276404	cmd	Luciano	35	40243	dungeon.are	fighting	57	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Pellam the Unsleeping! [-89]	-	-
+1797276408	got	Luciano	35	40243	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Pellam the Unsleeping
+1797276408	got	Luciano	35	40243	dungeon.are	39834	Ironcharm, an amulet	armor	35	2142840	autoloot	corpse of Pellam the Unsleeping
+1797276408	coin	Luciano	35	40243	dungeon.are	+1	loot	autoloot	corpse of Pellam the Unsleeping	4731253323
+1797276408	coin	Luciano	35	40243	dungeon.are	+74	loot	cast	corpse of Pellam the Unsleeping	4731253397
+1797276408	cmd	Luciano	35	40243	dungeon.are	fighting	53	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Pellam the Unsleeping! [-203] // Pellam the Unsleeping is DEAD!! // You receive 294 experience points.	-	+
+1797276411	cmd	Luciano	35	40243	dungeon.are	standing	53	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (22/23 cleared), 108 min left. // The stair down is right here: go DOWN. // This run: +3.4 levels (cap 6.25), 7587 experience, 319 quest points.	-	+
+1797276411	cmd	Luciano	35	40243	dungeon.are	standing	53	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797276411	cmd	Luciano	35	40243	dungeon.are	standing	86	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797276412	cmd	Luciano	35	40239	dungeon.are	standing	100	0	-	south		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1797276413	cmd	Luciano	35	40230	dungeon.are	standing	100	0	-	west		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797276415	cmd	Luciano	35	40231	dungeon.are	standing	100	0	-	north		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797276416	cmd	Luciano	35	40232	dungeon.are	standing	100	0	-	north		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797276418	cmd	Luciano	35	40240	dungeon.are	standing	100	0	-	west		A forgotten shrine //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A shrine	-	+
+1797276419	cmd	Luciano	35	40240	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-93]	-	-
