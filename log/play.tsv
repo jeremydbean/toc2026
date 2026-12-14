@@ -53920,3 +53920,34 @@
 1797282928	cmd	Luciano	40	40036	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast MASSACRES the hellhound! [-49]	-	-
 1797282931	cmd	Luciano	40	40036	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast MANGLES the hellhound! [-53]	-	-
 1797282934	cmd	Luciano	40	40036	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-227]	-	-
+1797282937	cmd	Luciano	40	40036	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-183]	-	-
+1797282940	got	Luciano	40	40036	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of the hellhound
+1797282940	coin	Luciano	40	40036	dungeon.are	+1	loot	autoloot	corpse of the hellhound	4777472128
+1797282940	coin	Luciano	40	40036	dungeon.are	+86	loot	cast	corpse of the hellhound	4777472214
+1797282940	cmd	Luciano	40	40036	dungeon.are	fighting	87	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-160] // The hellhound is DEAD!! // You receive 115 experience points.	-	+
+1797282943	cmd	Luciano	40	40036	dungeon.are	fighting	87	0	fight	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (22/23 cleared), 100 min left. // The stair down is in A stair going down, 14 rooms away: head east from here, then go DOWN. // This run: +2.4 levels (cap 6.4375), 5389 experi	-	+
+1797282943	cmd	Luciano	40	40036	dungeon.are	fighting	87	0	fight	kill	foe	You do the best you can!	-	-
+1797282944	cmd	Luciano	40	40036	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-72]	-	-
+1797282946	got	Luciano	40	40036	dungeon.are	39837	a strong mana draught	potion	40	306120	autoloot	corpse of the hellhound
+1797282946	coin	Luciano	40	40036	dungeon.are	+1	loot	autoloot	corpse of the hellhound	4777472215
+1797282946	coin	Luciano	40	40036	dungeon.are	+86	loot	cast	corpse of the hellhound	4777472301
+1797282946	cmd	Luciano	40	40036	dungeon.are	fighting	87	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-189] // The hellhound is DEAD!! // You receive 115 experience points.	-	+
+1797282949	cmd	Luciano	40	40036	dungeon.are	standing	87	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (23/23 cleared), 100 min left. // The stair down is in A stair going down, 14 rooms away: head east from here, then go DOWN. // This run: +2.5 levels (cap 6.4375), 5504 experi	-	+
+1797282950	cmd	Luciano	40	40036	dungeon.are	standing	87	0	-	unlock	north	*Click*	-	-
+1797282950	cmd	Luciano	40	40036	dungeon.are	standing	87	0	-	open	north	Ok.	-	-
+1797282950	cmd	Luciano	40	40051	dungeon.are	standing	87	0	-	north		A sealed ember vault //   The walls are streaked with soot in the shape of reaching hands.  Old // chains hang from the walls, their links fused together by heat.  An	-	+
+1797282951	cmd	Luciano	40	40051	dungeon.are	standing	87	0	-	open	chest	It's already open.	-	-
+1797282952	got	Luciano	40	40051	dungeon.are	39830	a Sturdy mantle	armor	39	596934	get	an iron-bound chest
+1797282952	got	Luciano	40	40051	dungeon.are	39830	a Frayed cloak	armor	39	596934	get	an iron-bound chest
+1797282952	coin	Luciano	40	40051	dungeon.are	+1790000	loot	get	an iron-bound chest	4779262301
+1797282952	cmd	Luciano	40	40051	dungeon.are	standing	87	0	-	get	all chest	You get a Sturdy mantle from an iron-bound chest. // Not an upgrade: +1% toughness over Stormmantle, a cape. // You get a Frayed cloak from an iron-bound chest.	-	+
+1797282953	cmd	Luciano	40	40051	dungeon.are	standing	87	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 2 of 5 at level 39 (23/23 cleared), 100 min left. // The stair down is in A stair going down, 15 rooms away: head south from here, then go DOWN. // This run: +2.5 levels (cap 6.4375), 5504 exper	-	+
+1797282955	cmd	Luciano	40	40036	dungeon.are	standing	87	0	-	south		A furnace-hot vault //   Every so often the floor trembles, and dust sifts down.  Red light pulses // dimly through cracks in the rock.	-	+
+1797282956	cmd	Luciano	40	40037	dungeon.are	standing	87	0	-	east		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1797282957	cmd	Luciano	40	40038	dungeon.are	standing	87	0	-	east		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797282959	cmd	Luciano	40	40039	dungeon.are	standing	87	0	-	south		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797282960	cmd	Luciano	40	40040	dungeon.are	standing	87	0	-	east		A ruined forge //   The stink of sulphur hangs heavy here.  A broken anvil lies half sunk in // hardened slag.	-	+
+1797282961	cmd	Luciano	40	40041	dungeon.are	standing	87	0	-	east		A cooling lava tube //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.	-	+
+1797282962	cmd	Luciano	40	40042	dungeon.are	standing	87	0	-	east		A hall of fused stone pillars //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797282964	cmd	Luciano	40	40043	dungeon.are	standing	87	0	-	south		A cooling lava tube //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797282965	cmd	Luciano	40	40044	dungeon.are	standing	87	0	-	south		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.	-	+
