@@ -50414,3 +50414,13 @@
 1797274065	cmd	Luciano	31	40093	dungeon.are	fighting	78	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an ice viper! [-141] // An ice viper is DEAD!! // You receive 65 experience points.	-	+
 1797274068	cmd	Luciano	31	40093	dungeon.are	standing	78	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 31 (3/24 cleared), 92 min left. // Below waits Vethra the White Wolf-Mother: Vampiric. // This run: +4.4 levels (cap 5), 9601 experience, 259 quest points.	-	+
 1797274068	cmd	Luciano	31	40093	dungeon.are	standing	78	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797274071	cmd	Luciano	31	40094	dungeon.are	standing	78	0	-	east		A Healing Room //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.  This is a healing room.	-	+
+1797274073	cmd	Luciano	31	40095	dungeon.are	standing	78	0	-	north		A wind-scoured passage //   Blue light seeps through the ice from somewhere far above.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797274074	cmd	Luciano	31	40095	dungeon.are	standing	78	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> a glaze wolf! [-167]	-	-
+1797274077	cmd	Luciano	31	40095	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a glaze wolf! [-72]	-	-
+1797274079	cmd	Luciano	31	40095	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a glaze wolf! [-135]	-	-
+1797274082	got	Luciano	31	40095	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of a glaze wolf
+1797274082	coin	Luciano	31	40095	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	4730299360
+1797274082	coin	Luciano	31	40095	dungeon.are	+58	loot	cast	corpse of a glaze wolf	4730299418
+1797274082	cmd	Luciano	31	40095	dungeon.are	fighting	78	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-197] // A glaze wolf is DEAD!! // You receive 62 experience points.	-	+
+1797274085	cmd	Luciano	31	40095	dungeon.are	fighting	76	0	fight	dungeon		The Frozen Deep, floor 4 of 4 at level 31 (4/24 cleared), 91 min left. // Below waits Vethra the White Wolf-Mother: Vampiric. // This run: +4.4 levels (cap 5), 9663 experience, 259 quest points.	-	+
