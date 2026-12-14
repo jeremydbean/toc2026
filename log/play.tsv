@@ -49988,3 +49988,28 @@
 1797272848	cmd	Luciano	29	40032	dungeon.are	fighting	94	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an ice viper! [-138] // An ice viper is DEAD!! // You receive 252 experience points (126 of them rested).	-	+
 1797272851	cmd	Luciano	29	40032	dungeon.are	standing	94	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 29 (3/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 5), 4886 experience, 84 quest points.	-	+
 1797272851	cmd	Luciano	29	40032	dungeon.are	standing	94	0	-	sleep		You go to sleep.	-	-
+1797273094	cmd	Luciano	29	40032	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797273095	cmd	Luciano	29	40032	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797273096	cmd	Luciano	29	40033	dungeon.are	standing	100	0	-	north		A Healing Room //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.  This is a healing room.  Nothing	-	+
+1797273098	cmd	Luciano	29	40034	dungeon.are	standing	100	0	-	west		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797273099	cmd	Luciano	29	40034	dungeon.are	standing	100	0	-	kill	foe	Your punch misses a polar bear. [-0] // A polar bear dodges your attack. // A polar bear parries your attack.	-	-
+1797273102	cmd	Luciano	29	40034	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a polar bear! [-92]	-	-
+1797273104	cmd	Luciano	29	40034	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a polar bear! [-172]	-	-
+1797273107	got	Luciano	29	40034	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of a polar bear
+1797273107	coin	Luciano	29	40034	dungeon.are	+1	loot	autoloot	corpse of a polar bear	4730297481
+1797273107	coin	Luciano	29	40034	dungeon.are	+54	loot	cast	corpse of a polar bear	4730297535
+1797273107	cmd	Luciano	29	40034	dungeon.are	fighting	98	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a polar bear! [-181] // A polar bear is DEAD!! // You receive 252 experience points (126 of them rested).	-	+
+1797273110	cmd	Luciano	29	40034	dungeon.are	standing	98	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 29 (4/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 5), 5138 experience, 84 quest points.	-	+
+1797273110	cmd	Luciano	29	40037	dungeon.are	standing	98	0	-	south		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Icicles as // long as spears hang from the ceiling.	-	+
+1797273111	cmd	Luciano	29	40037	dungeon.are	standing	98	0	-	south		The white dragon lunges into your path before you can get away! // The white dragon's claw misses you. [-0]	-	-
+1797273112	cmd	Luciano	29	40037	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the white dragon! [-181]	-	-
+1797273115	cmd	Luciano	29	40037	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the white dragon! [-128]	-	-
+1797273118	got	Luciano	29	40037	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of the white dragon
+1797273118	coin	Luciano	29	40037	dungeon.are	+1	loot	autoloot	corpse of the white dragon	4730297536
+1797273118	coin	Luciano	29	40037	dungeon.are	+52	loot	cast	corpse of the white dragon	4730297588
+1797273118	cmd	Luciano	29	40037	dungeon.are	fighting	96	1	fight	cast	'acid blast'	Your acid blast devastates the white dragon! [-31] // The white dragon is DEAD!! // You receive 202 experience points (101 of them rested).	-	+
+1797273121	cmd	Luciano	29	40037	dungeon.are	standing	96	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 29 (5/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 5), 5340 experience, 84 quest points.	-	+
+1797273121	cmd	Luciano	29	40038	dungeon.are	standing	96	0	-	south		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Old furs lie frozen stiff in a corner, their owner long gone.  The ice	-	+
+1797273121	cmd	Luciano	29	40038	dungeon.are	standing	96	0	-	south		Alas, you cannot go that way.	-	-
+1797273122	cmd	Luciano	29	40038	dungeon.are	standing	96	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> the white dragon! [-180]	-	-
+1797273125	cmd	Luciano	29	40038	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast MASSACRES the white dragon! [-49]	-	-
