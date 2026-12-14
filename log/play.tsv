@@ -54637,3 +54637,28 @@
 1797284175	cmd	Luciano	42	40130	dungeon.are	standing	56	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (2/20 cleared), 79 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame:	-	+
 1797284176	cmd	Luciano	42	40130	dungeon.are	standing	56	0	-	kill	foe	Your pound injures the hellhound. [-13] // Your pound DISEMBOWELS the hellhound! [-41] // Your pound maims the hellhound! [-34]	-	-
 1797284179	cmd	Luciano	42	40130	dungeon.are	fighting	56	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-265]	-	-
+1797284182	cmd	Luciano	42	40130	dungeon.are	fighting	56	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-74]	-	-
+1797284185	cmd	Luciano	42	40130	dungeon.are	fighting	56	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the hellhound! [-124]	-	-
+1797284187	cmd	Luciano	42	40142	dungeon.are	fighting	56	0	fight	flee		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797284188	cmd	Luciano	42	40142	dungeon.are	standing	56	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (2/20 cleared), 79 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame:	-	+
+1797284189	cmd	Luciano	42	40142	dungeon.are	standing	56	0	-	kill	foe	Your pound grazes The flaming beast from hell. [-5] // The flaming beast from hell parries your attack.	-	-
+1797284191	cmd	Luciano	42	40142	dungeon.are	fighting	56	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The flaming beast from hell! [-105]	-	-
+1797284194	cmd	Luciano	42	40142	dungeon.are	fighting	50	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to The flaming beast from hell! [-279]	-	-
+1797284197	cmd	Luciano	42	40142	dungeon.are	fighting	50	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> The flaming beast from hell! [-175]	-	-
+1797284200	cmd	Luciano	42	40142	dungeon.are	fighting	50	0	fight	restore	self	Luciano restored.	-	-
+1797284200	cmd	Luciano	42	40130	dungeon.are	fighting	100	0	fight	flee		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
+1797284200	cmd	Luciano	42	40130	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (2/20 cleared), 79 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame:	-	+
+1797284201	cmd	Luciano	42	40130	dungeon.are	standing	100	0	-	kill	foe	The hellhound dodges your attack. // The hellhound parries your attack. // The hellhound dodges your attack.	-	-
+1797284204	cmd	Luciano	42	40130	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast MASSACRES the hellhound! [-50]	-	-
+1797284207	cmd	Luciano	42	40130	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-268]	-	-
+1797284209	got	Luciano	42	40130	dungeon.are	39829	a Keen kite shield of the Ox	armor	42	1285704	autoloot	corpse of the hellhound
+1797284209	got	Luciano	42	40130	dungeon.are	39837	a strong mana draught	potion	42	321426	autoloot	corpse of the hellhound
+1797284209	coin	Luciano	42	40130	dungeon.are	+1	loot	autoloot	corpse of the hellhound	4781095410
+1797284209	coin	Luciano	42	40130	dungeon.are	+90	loot	cast	corpse of the hellhound	4781095500
+1797284209	cmd	Luciano	42	40130	dungeon.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-196] // The hellhound is DEAD!! // You receive 134 experience points.	-	+
+1797284212	cmd	Luciano	42	40130	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (3/20 cleared), 79 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame:	-	+
+1797284213	cmd	Luciano	42	40130	dungeon.are	standing	100	0	-	wear	ox	You stop using a Fine buckler. // You wear a Keen kite shield of the Ox as a shield.	-	-
+1797284213	cmd	Luciano	42	40130	dungeon.are	standing	100	0	-	kill	foe	An Ember Drake parries your attack. // Your pound injures An Ember Drake. [-14] // Your pound injures An Ember Drake. [-14]	-	-
+1797284216	cmd	Luciano	42	40130	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> An Ember Drake! [-176]	-	-
+1797284216	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=29 mobs_fought=30 secs=900
+1797284218	cmd	Luciano	42	40130	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast MANGLES An Ember Drake! [-53]	-	-
