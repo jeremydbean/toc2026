@@ -779,6 +779,30 @@ test("picks up loose floor gear and draughts and wears floor upgrades", function
   eq(b.take()[1], "e", "moves on after looting the floor once")
 end)
 
+test("salvages unworn magic-or-lower gear in the hall before starting and after finishing", function()
+  local b = bot()
+  b.ap:command("start")
+  b.room(39800)
+  b.take()
+  b.tick(5)
+  local cmds = b.take()
+  yes(has(cmds, "salvage magic all"), "salvages magic and lower in the hall before starting")
+
+  -- Second tick in the same hall visit does not spam salvage.
+  b.tick(5)
+  yes(not has(b.take(), "salvage magic all"), "only salvages once per hall visit")
+
+  -- After finishing a run and returning to the hall, salvages again.
+  b.ap:gmcp("Dungeon.Map", { run = 5, floor = 4, floors = 4, rooms = {} })
+  b.room(40010, {})
+  b.ap:line("The boss is slain: DUNGEON LEAVE goes home.")
+  b.ap:gmcp("Dungeon.End", { run = 5, floor = 4, reason = "leave" })
+  b.room(39800)
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "salvage magic all"), "salvages again after finishing a dungeon")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

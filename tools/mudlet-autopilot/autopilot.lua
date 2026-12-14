@@ -51,6 +51,7 @@ AP.defaults = {
   buff_above_mana = 50,     -- percent: buffs only with this much mana
   heal_below_hp = 50,       -- percent: a cure spell in a fight below this
   loot = true,              -- turns AUTOLOOT and AUTOGOLD on (AUTOLIST first)
+  salvage = true,           -- salvages unworn magic/common/junk dungeon gear in the hall
   stuck_after = 120,        -- seconds with no progress before a re-sweep
   poll_hall = 60,           -- seconds between DUNGEON checks while waiting
   sleep_in_hall = true,
@@ -222,6 +223,7 @@ function AP:reset_run()
   self.start_sent_at = nil
   self.start_tries = 0
   self.has_vault_key = false
+  self.hall_salvaged = false
   self:reset_floor()
 end
 
@@ -292,6 +294,7 @@ end
 function AP:start(mode)
   self:reset_all()
   self.running = true
+  self.hall_salvaged = false
   if mode == "hard" then self.cfg.start_cmd = "dungeon start hard"
   else self.cfg.start_cmd = "dungeon start" end
   self:say("on: " .. self.cfg.start_cmd .. ", then every floor. AP STOP stops.")
@@ -1203,7 +1206,12 @@ function AP:decide_outside(now)
   end
   self.recall_tries = 0
 
-  -- In the hall.
+  -- In the hall: salvage unworn junk/common/magic dungeon gear at Mirabel
+  -- once per visit (after finishing a run or before starting the next).
+  if cfg.salvage and not self.hall_salvaged and not self.sleeping then
+    self.hall_salvaged = true
+    self:send("salvage magic all")
+  end
   if self.cooldown_until and now < self.cooldown_until then
     if cfg.sleep_in_hall and not self.sleeping and now >= (self.sleep_blocked_until or 0) then
       self:tend_needs(false)
@@ -1502,6 +1510,12 @@ function AP:command(arg)
     for _ in pairs(self.spells) do n = n + 1 end
     self:say("spells " .. (self.cfg.cast and "on" or "off") .. " (" .. n .. " known"
              .. (self:attack_spell() and ("; attacks with " .. self:attack_spell()) or "") .. ")")
+  elseif verb == "salvage" then
+    local w = rest:lower()
+    if w == "off" or w == "none" then self.cfg.salvage = false
+    elseif w == "on" or w == "" then self.cfg.salvage = true end
+    self.last_said = nil
+    self:say("hall salvage (magic and lower): " .. (self.cfg.salvage and "on" or "off"))
   elseif verb == "spells" then
     self:read_spells()
   elseif verb == "step" and tonumber(rest) then
