@@ -52356,3 +52356,17 @@
 1797278920	cmd	Luciano	37	40289	dungeon.are	standing	99	0	-	west		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1797278921	cmd	Luciano	37	40290	dungeon.are	standing	99	0	-	west		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797278922	cmd	Luciano	37	40291	dungeon.are	standing	99	0	-	north		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797278923	got	Luciano	37	40291	dungeon.are	20307	the Marauder's Map	map	1	50000	load	-
+1797278923	cmd	Luciano	37	40291	dungeon.are	standing	99	0	-	load	obj 20307	You create the Marauder's Map.	-	-
+1797278923	cmd	Luciano	37	40292	dungeon.are	standing	99	0	-	north		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797278925	cmd	Luciano	37	40293	dungeon.are	standing	99	0	-	north		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797278926	cmd	Luciano	37	40294	dungeon.are	standing	99	0	-	north		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797278927	cmd	Luciano	37	40294	dungeon.are	standing	99	0	-	cast	'acid blast' foe	Your acid blast >>> ANNIHILATES <<< The midshipman! [-224]	-	-
+1797278930	cmd	Luciano	37	40294	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-117]	-	-
+1797278933	coin	Luciano	37	40294	dungeon.are	+1	loot	autoloot	corpse of The midshipman	4734506441
+1797278933	cmd	Luciano	37	40294	dungeon.are	fighting	99	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-91] // The midshipman is DEAD!! // You receive 64 experience points.	-	+
+1797278936	cmd	Luciano	37	40294	dungeon.are	fighting	99	0	fight	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (19/27 cleared), 66 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fre	-	+
+1797278936	cmd	Luciano	37	40294	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS The midshipman! [-46]	-	-
+1797278939	cmd	Luciano	37	40294	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS The midshipman! [-42]	-	-
+1797278941	cmd	Luciano	37	40294	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The midshipman! [-101]	-	-
+1797278944	cmd	Luciano	37	40294	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast MASSACRES The midshipman! [-52]	-	-
