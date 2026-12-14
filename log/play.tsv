@@ -49749,3 +49749,24 @@
 1797272389	cmd	Luciano	27	40000	dungeon.are	resting	0	0	-	put	all bag	You put Grimmarch legguards in Hermione's beaded handbag. // You put Mirecharm, a pendant in Hermione's beaded handbag. // You put sleeves of Elestair in Hermione's beaded handbag.	-	+
 1797272390	state	Luciano	27	40000	dungeon.are	lvl=27 hp=1/803 mana=973/1270 mv=256/256 align=0 exp=60099 coin=4730296509 bank=0 qp=988 prac=39 train=17 stash=65/500 remorts=0
 1797272390	cmd	Luciano	27	40000	dungeon.are	resting	0	0	-	score		| Name:      Luciano | Level:          27 | Class:      Mage | // | Played:   10 hours | Sex:          Male | Guild:      Mage | // | Age:      17 years | Race:          Elf | Castle:     None |	-	+
+1797272430	got	Luciano	27	40000	dungeon.are	3094	an endless snack pack	food	1	0	own-bag	Hermione's beaded handbag
+1797272430	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	get	endless bag	You get an endless snack pack from Hermione's beaded handbag.	-	-
+1797272430	got	Luciano	27	40000	dungeon.are	3093	an endless water jug	drink container	1	0	own-bag	Hermione's beaded handbag
+1797272430	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	get	endless bag	You get an endless water jug from Hermione's beaded handbag.	-	-
+1797272431	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	inventory		You are carrying: //      an endless water jug //      an endless snack pack	-	+
+1797272432	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	look		The foot of the ice stair //   Blue light seeps through the ice from somewhere far above.  The floor is // a sheet of black ice, treacherous underfoot.  The ice stair you came down	-	+
+1797272434	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797272435	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797272435	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 27 (0/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1797272437	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	dungeon	shrine	The shrine has warded you once on this floor already; the next floor's will ward you again.	-	-
+1797272437	cmd	Luciano	27	40000	dungeon.are	resting	2	0	-	restore	self	Luciano restored.	-	-
+1797272438	refused	Luciano	27	40000	dungeon.are	resting	100	0	-	cast	'armor'	Nah... You feel too relaxed...	refusal:position	-
+1797272440	cmd	Luciano	27	40000	dungeon.are	resting	100	0	-	wake		You stand up.	-	-
+1797272440	cmd	Luciano	27	40000	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797272446	cmd	Luciano	27	40000	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1797272451	cmd	Luciano	27	40000	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1797272454	cmd	Luciano	27	40000	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797272457	cmd	Luciano	27	40000	dungeon.are	standing	100	0	-	restore	self	Luciano restored.	-	-
+1797272457	cmd	Luciano	27	40001	dungeon.are	standing	100	0	-	east		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1797272457	cmd	Luciano	27	40001	dungeon.are	standing	100	0	-	east		The giant lunges into your path before you can get away! // You dodge the giant's attack.	-	-
+1797272458	cmd	Luciano	27	40001	dungeon.are	fighting	100	0	fight	cast	'lightning bolt'	Your lightning bolt <<< ERADICATES >>> the giant! [-164]	-	-
