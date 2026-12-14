@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797281177
+LogO 1797281226
 Vers 4
 Prom ~
 Race elf~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 45941
+Plyd 45990
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1247 410 37
-MeleeRatio 749 410
+SkillDamage 1218 412 38
+MeleeRatio 709 412
 Scro 22
 Room 39800
 Dungeon 33 1797282307 0 0 2027
@@ -41,11 +41,11 @@ DRenown 473 473 0 20801 82 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 8 -
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  975 1035 1181 1788 313 322
-NewGold 83
-NewPlat 4765
-NewCopp 109
-NewSilv 40
+HMV  930 1035 796 1788 322 322
+NewGold 54
+NewPlat 4774
+NewCopp 84
+NewSilv 87
 BankCP 0
 IntTime 1797221555
 IntTotal 0
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 453
+AchKills 456
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797281177
+LastOut  1797281226
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1828
-Exp  83650
+Exp  83850
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 882 1662 322
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -443,14 +443,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  37   3   0   0        128          0
-AffD 'haste'  37   6   4   2    2097152          0
-AffD 'giant strength'  36  31   4   1          0          0
-AffD 'stone skin'  36  31 -40  17          0          0
-AffD 'shield'  36  39 -20  17          0          0
-AffD 'armor'  36  18 -20  17          0          0
-AffD 'bless'  36  23  -4  24          0          0
-AffD 'bless'  35  23   4  18          0          0
+AffD 'sanctuary'  37   2   0   0        128          0
+AffD 'haste'  36   5   4   2    2097152          0
+AffD 'giant strength'  35  30   4   1          0          0
+AffD 'stone skin'  36  30 -40  17          0          0
+AffD 'shield'  36  38 -20  17          0          0
+AffD 'armor'  36  17 -20  17          0          0
+AffD 'bless'  36  22  -4  24          0          0
+AffD 'bless'  34  22   4  18          0          0
 End
 
 #O
@@ -957,28 +957,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name lucky legguards fox magic~
-ShD  Lucky legguards of the Fox~
-Desc Lucky legguards of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  28
-Cost 571648
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 -2 24 0 0
-Affect -1 28 -1 1 2 0 0
-ExDe lucky legguards fox magic provenance~ Lucky legguards of the Fox, item level 28.
-Quality: magic; made for a mage.
-Found by Luciano on floor 1 of The Frozen Deep (run 31), 2026-12-14; serial 1797272589000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1049,26 +1027,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name circlet branani magic~
-ShD  a circlet of Branani~
-Desc A circlet of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  30
-Cost 918360
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 30 -1 -2 24 0 0
-ExDe circlet branani magic provenance~ a circlet of Branani, item level 30.
-Quality: magic; made for a mage.
-Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273615000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -1103,27 +1061,6 @@ ExDe sturdy buckler common provenance~ a Sturdy buckler, item level 31.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name stiletto elestair magic~
-ShD  a stiletto of Elestair~
-Desc A stiletto of Elestair lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  2 3 7 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 31 -1 9 12 0 0
-ExDe stiletto elestair magic provenance~ a stiletto of Elestair, item level 31.
-Quality: magic; made for a mage.
-Found by Luciano on floor 3 of The Frozen Deep (run 31), 2026-12-14; serial 1797273976000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1136,25 +1073,6 @@ Cond 100
 Repd 0
 Val  31 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name arcane girdle magic~
-ShD  an Arcane girdle~
-Desc An Arcane girdle lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Affect -1 31 -1 9 12 0 0
-ExDe arcane girdle magic provenance~ an Arcane girdle, item level 31.
-Quality: magic; made for a mage.
-Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274134000.
-~
 End
 
 #O
@@ -1260,28 +1178,6 @@ Cond 100
 Repd 0
 Val  32 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name lucky amulet branani magic~
-ShD  a Lucky amulet of Branani~
-Desc A Lucky amulet of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  32
-Cost 979584
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 32 -1 -3 24 0 0
-Affect -1 32 -1 -3 24 0 0
-ExDe lucky amulet branani magic provenance~ a Lucky amulet of Branani, item level 32.
-Quality: magic; made for a mage.
-Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274820000.
-~
 End
 
 #O
@@ -1464,27 +1360,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name dagger elestair magic~
-ShD  a dagger of Elestair~
-Desc A dagger of Elestair lies here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-Val  2 3 8 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 35 -1 11 12 0 0
-ExDe dagger elestair magic provenance~ a dagger of Elestair, item level 35.
-Quality: magic; made for a mage.
-Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797276300000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name lucky bracer sage magic~
@@ -1502,46 +1377,6 @@ Affect -1 35 -1 -3 24 0 0
 ExDe lucky bracer sage magic provenance~ a Lucky bracer of the Sage, item level 35.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797276316000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name champions circlet owl magic~
-ShD  a Champion's circlet of the Owl~
-Desc A Champion's circlet of the Owl lies here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 35 -1 2 4 0 0
-ExDe champions circlet owl magic provenance~ a Champion's circlet of the Owl, item level 35.
-Quality: magic; made for a necromancer.
-Found by Luciano on floor 4 of Blackrook Hold (run 32), 2026-12-14; serial 1797277335000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name superior gauntlets elestair magic~
-ShD  Superior gauntlets of Elestair~
-Desc Superior gauntlets of Elestair lie here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-Affect -1 35 -1 10 12 0 0
-ExDe superior gauntlets elestair magic provenance~ Superior gauntlets of Elestair, item level 35.
-Quality: magic; made for a mage.
-Found by Luciano on floor 4 of Blackrook Hold (run 32), 2026-12-14; serial 1797276443001.
 ~
 End
 
@@ -1570,28 +1405,6 @@ ExDe redhand vestment set epic provenance~ the Redhand vestment, item level 36.
 Quality: epic; made for a mage.
 Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797277879001.
 One of The Redhand Cloaks.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name lucky ring owl magic~
-ShD  a Lucky ring of the Owl~
-Desc A Lucky ring of the Owl lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 2 4 0 0
-Affect -1 37 -1 -3 24 0 0
-ExDe lucky ring owl magic provenance~ a Lucky ring of the Owl, item level 37.
-Quality: magic; made for a mage.
-Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797278449000.
 ~
 End
 
@@ -1674,6 +1487,54 @@ ExDe grimmarch legguards rare provenance~ Grimmarch legguards, item level 26.
 Quality: rare; made for a mage.
 Found by Luciano on floor 2 of The Sunken Halls (run 26), 2026-12-11; serial 1796956772000.
 ~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name cracked boots junk~
+ShD  Cracked boots~
+Desc Cracked boots lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe cracked boots junk provenance~ Cracked boots, item level 38.
+Quality: junk; made for a mage.
+Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281177000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #STASH
