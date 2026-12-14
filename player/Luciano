@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797287712
+LogO 1797287770
 Vers 4
 Prom ~
 Race elf~
@@ -26,25 +26,27 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 52476
+Plyd 52534
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1578 509 43
-MeleeRatio 905 509
+SkillDamage 1529 510 43
+MeleeRatio 912 510
 Scro 22
 Room 39800
-Dungeon 33 1797282307 0 0 2027
-DRenown 501 501 0 20801 110 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 12 -
+Dungeon 0 1797282307 0 0 2027
+DRenown 519 519 0 20801 128 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 12 -
+DungeonTier 1
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
-HMV  967 1111 2007 2121 352 352
+DMastery ember 3
+HMV  743 1111 1871 2121 352 352
 NewGold 900
 NewPlat 4774
-NewCopp 8321
+NewCopp 8414
 NewSilv 87
 BankCP 0
 IntTime 1797221555
@@ -53,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 553
+AchKills 554
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,24 +108,26 @@ Achv loot-rare 1796688625
 Achv loot-epic 1797272529
 Achv gem-first 1796617477
 Achv theme-frost 1797274429
+Achv theme-ember 1797287769
 Achv hard-first 1797280995
 Achv solo-hard 1797280995
 Achv theme-forge 1796618895
 Achv theme-bandit 1797280995
 Achv bounty-first 1796617477
+Achv nightmare-1 1797287769
 Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
 Achv rare-elite 1796695095
-AchCount dungeon-runs 3
+AchCount dungeon-runs 4
 AchCount dungeon-floors 21
-AchCount dungeon-bosses 3
+AchCount dungeon-bosses 4
 AchCount dungeon-epics 4
-AchCount dungeon-hard 1
+AchCount dungeon-hard 2
 AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797287712
+LastOut  1797287770
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -135,7 +139,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2252
-Exp  95493
+Exp  95975
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -184,7 +188,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 922 1945 352
-Cond 0 48 48
+Cond 0 100 100
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -1798,7 +1802,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 300
+Time 299
 Cost 283161
 Cond 100
 Repd 0
@@ -2796,6 +2800,36 @@ ExDe battleworn boots junk provenance~ Battleworn boots, item level 43.
 Quality: junk; made for a mage.
 Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797286654000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name superior torc branani magic~
+ShD  a Superior torc of Branani~
+Desc A Superior torc of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 1316316
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 43 -1 -4 24 0 0
+ExDe superior torc branani magic provenance~ a Superior torc of Branani, item level 43.
+Quality: magic; made for a mage.
+Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797287769000.
+~
+End
+
+#O
+Vnum 39944
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH
