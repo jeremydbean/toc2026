@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797273080
+LogO 1797273125
 Vers 4
 Prom ~
 Race elf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 37844
+Plyd 37889
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1241 249 29
-MeleeRatio 1036 249
+SkillDamage 1262 251 29
+MeleeRatio 1141 251
 Scro 22
 Room 39800
 Dungeon 31 1797273542 0 0 2027
 DRenown 305 305 0 20801 4 20794 5 0 0 20801 2972 0 1 5 1 6 1 0 4 1 0 1 15 1 -
 DMastery forge 1
-HMV  819 819 307 1324 268 268
+HMV  782 819 1066 1324 268 268
 NewGold 29
 NewPlat 4730
-NewCopp 2980
+NewCopp 3088
 NewSilv 45
 BankCP 0
 IntTime 1797221555
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 290
+AchKills 292
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,8 +108,8 @@ AchCount dungeon-bounties 5
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797273080
-Rested 857 0
+LastOut  1797273125
+Rested 630 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
 SesDur   4
@@ -120,10 +120,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1072
-Exp  64985
+Exp  65439
 Act  66812
 AfBy 2097792
-AfBy2 64
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -150,7 +149,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 41
 Trai 19
 Tutorial 1 1029951
@@ -169,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 819 1324 268
-Cond 0 43 43
+Cond 0 48 48
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -429,15 +428,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'stealth'  27   8   0   0          0         64
-AffD 'armor'  26  15 -20  17          0          0
-AffD 'bless'  24  23  -3  24          0          0
-AffD 'bless'  24  23   3  18          0          0
-AffD 'giant strength'  26  17   3   1          0          0
-AffD 'stone skin'  25  17 -40  17          0          0
-AffD 'shield'  26  25 -20  17          0          0
-AffD 'sanctuary'  29  49   0   0        128          0
-AffD 'haste'  27  49   3   2    2097152          0
+AffD 'armor'  25  14 -20  17          0          0
+AffD 'bless'  23  22  -3  24          0          0
+AffD 'bless'  24  22   3  18          0          0
+AffD 'giant strength'  25  16   3   1          0          0
+AffD 'stone skin'  25  16 -40  17          0          0
+AffD 'shield'  26  24 -20  17          0          0
+AffD 'sanctuary'  29  48   0   0        128          0
+AffD 'haste'  27  48   3   2    2097152          0
 End
 
 #O
@@ -1608,6 +1606,36 @@ Cond 100
 Repd 0
 Val  29 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH

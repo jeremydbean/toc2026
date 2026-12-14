@@ -50013,3 +50013,15 @@
 1797273121	cmd	Luciano	29	40038	dungeon.are	standing	96	0	-	south		Alas, you cannot go that way.	-	-
 1797273122	cmd	Luciano	29	40038	dungeon.are	standing	96	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> the white dragon! [-180]	-	-
 1797273125	cmd	Luciano	29	40038	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast MASSACRES the white dragon! [-49]	-	-
+1797273128	got	Luciano	29	40038	dungeon.are	39830	a Plain mantle	armor	29	296032	autoloot	corpse of the white dragon
+1797273128	got	Luciano	29	40038	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of the white dragon
+1797273128	coin	Luciano	29	40038	dungeon.are	+1	loot	autoloot	corpse of the white dragon	4730297589
+1797273128	coin	Luciano	29	40038	dungeon.are	+52	loot	cast	corpse of the white dragon	4730297641
+1797273128	cmd	Luciano	29	40038	dungeon.are	fighting	95	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the white dragon! [-208] // The white dragon is DEAD!! // You receive 202 experience points (101 of them rested).	-	+
+1797273131	cmd	Luciano	29	40038	dungeon.are	standing	95	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 29 (6/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 5), 5542 experience, 84 quest points.	-	+
+1797273131	cmd	Luciano	29	40038	dungeon.are	standing	95	0	-	wear	mantle	You wear a Plain mantle about your body.	-	-
+1797273131	cmd	Luciano	29	40039	dungeon.are	standing	95	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A chamber of frozen pillars	-	+
+1797273132	cmd	Luciano	29	40039	dungeon.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1797273133	cmd	Luciano	29	40039	dungeon.are	standing	95	0	-	kill	foe	Your punch misses a glaze wolf. [-0] // Your punch misses a glaze wolf. [-0] // Your punch misses a glaze wolf. [-0]	-	+
+1797273135	cmd	Luciano	29	40039	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a glaze wolf! [-110]	-	-
+1797273138	cmd	Luciano	29	40039	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a glaze wolf! [-100]	-	-
