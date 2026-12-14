@@ -55125,3 +55125,19 @@
 1797287008	cmd	Luciano	43	40123	dungeon.are	standing	19	0	-	south		A hall of fused stone pillars //   The stink of sulphur hangs heavy here.  Red light pulses dimly through // cracks in the rock.	-	+
 1797287010	cmd	Luciano	43	40122	dungeon.are	standing	19	0	-	south		A Healing Room //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.  This is a healing room.  Nothing is placed to	-	+
 1797287011	cmd	Luciano	43	40122	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
+1797287470	cmd	Luciano	43	40122	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797287472	cmd	Luciano	43	40122	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797287473	cmd	Luciano	43	40122	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797287478	cmd	Luciano	43	40122	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797287481	cmd	Luciano	43	40121	dungeon.are	standing	100	0	-	south		A sulphur-choked passage //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1797287482	cmd	Luciano	43	40120	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.  The stair you came down has fallen	-	+
+1797287483	cmd	Luciano	43	40131	dungeon.are	standing	100	0	-	east		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1797287485	cmd	Luciano	43	40130	dungeon.are	standing	100	0	-	east		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
+1797287486	cmd	Luciano	43	40142	dungeon.are	standing	100	0	-	east		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797287487	cmd	Luciano	43	40130	dungeon.are	standing	100	0	-	west		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
+1797287488	cmd	Luciano	43	40129	dungeon.are	standing	100	0	-	north		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797287490	cmd	Luciano	43	40128	dungeon.are	standing	100	0	-	north		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.  Vents in the floor hiss with	-	+
+1797287492	cmd	Luciano	43	40127	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A furnace-hot vault //   Embers drift past on a hot wind from somewhere deeper.  Every so often	-	+
+1797287493	cmd	Luciano	43	40126	dungeon.are	standing	100	0	-	north		A cavern of ash //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
+1797287495	cmd	Luciano	43	40134	dungeon.are	standing	100	0	-	north		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797287496	cmd	Luciano	43	40126	dungeon.are	standing	100	0	-	south		A cavern of ash //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
