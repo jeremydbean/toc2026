@@ -51639,3 +51639,18 @@
 1797276304	cmd	Luciano	35	40239	dungeon.are	standing	83	0	-	east		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
 1797276304	cmd	Luciano	35	40239	dungeon.are	standing	83	0	-	east		Alas, you cannot go that way.	-	-
 1797276305	cmd	Luciano	35	40239	dungeon.are	standing	83	0	-	cast	'acid blast' foe	Your acid blast *** DEVASTATES *** The drunk pirate! [-75]	-	-
+1797276308	cmd	Luciano	35	40239	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The drunk pirate! [-206]	-	-
+1797276310	cmd	Luciano	35	40239	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The drunk pirate! [-232]	-	-
+1797276313	cmd	Luciano	35	40239	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast MUTILATES The drunk pirate! [-37]	-	-
+1797276316	got	Luciano	35	40239	dungeon.are	39832	a Lucky bracer of the Sage	armor	35	1071420	autoloot	corpse of The drunk pirate
+1797276316	coin	Luciano	35	40239	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	4731253254
+1797276316	coin	Luciano	35	40239	dungeon.are	+68	loot	cast	corpse of The drunk pirate	4731253322
+1797276316	cmd	Luciano	35	40239	dungeon.are	fighting	83	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The drunk pirate! [-202] // The drunk pirate is DEAD!! // You receive 100 experience points.	-	+
+1797276319	cmd	Luciano	35	40239	dungeon.are	standing	83	0	-	dungeon		Blackrook Hold (Hard), floor 3 of 5 at level 34 (21/23 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.3 levels (cap 6.25), 7293 experience, 194 quest points.	-	+
+1797276319	cmd	Luciano	35	40239	dungeon.are	standing	83	0	-	wear	sage	You wear a Lucky bracer of the Sage around your right wrist.	-	-
+1797276319	cmd	Luciano	35	40243	dungeon.are	standing	83	0	-	north		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.  A	-	+
+1797276320	cmd	Luciano	35	40243	dungeon.are	standing	83	0	-	north		Alas, you cannot go that way.	-	-
+1797276321	cmd	Luciano	35	40243	dungeon.are	standing	83	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ Pellam the Unsleeping! [-112]	-	-
+1797276323	cmd	Luciano	35	40243	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Pellam the Unsleeping! [-172]	-	-
+1797276326	cmd	Luciano	35	40243	dungeon.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS Pellam the Unsleeping! [-47]	-	-
+1797276329	cmd	Luciano	35	40243	dungeon.are	fighting	84	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
