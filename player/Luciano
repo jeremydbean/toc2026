@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797278332
+LogO 1797278395
 Vers 4
 Prom ~
 Race elf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 43096
+Plyd 43159
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1231 386 37
-MeleeRatio 848 386
+SkillDamage 1285 387 37
+MeleeRatio 896 387
 Scro 22
 Room 39800
 Dungeon 32 1797275649 0 0 2027
 DRenown 452 452 0 20801 61 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 7 -
 DMastery forge 1
 DMastery frost 1
-HMV  1030 1030 1655 1655 316 316
-NewGold 189
+HMV  930 1030 1369 1655 316 316
+NewGold 354
 NewPlat 4730
-NewCopp 12288
+NewCopp 12359
 NewSilv 9534
 BankCP 0
 IntTime 1797221555
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 430
+AchKills 431
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,12 +108,12 @@ Achv rare-elite 1796695095
 AchCount dungeon-runs 2
 AchCount dungeon-floors 16
 AchCount dungeon-bosses 2
-AchCount dungeon-epics 2
+AchCount dungeon-epics 3
 AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797278332
+LastOut  1797278395
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -125,10 +125,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1724
-Exp  81598
+Exp  81697
 Act  66812
-AfBy 640
-AfBy2 64
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -155,7 +154,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 55
 Trai 27
 Tutorial 1 1029951
@@ -164,9 +163,9 @@ HeraldPamphlet 1
 Save  -9
 Alig  0
 Hit   4
-ACs -39 -39 -39 -39
+ACs -79 -79 -79 -79
 Attr 12 15 13 14 11 9
-AMod 0 4 2 1 0 0
+AMod 4 4 2 5 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  is a testing bot. [*AFK*]~
 TitleSet 1
@@ -174,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 876 1595 316
-Cond 0 14 14
+Cond 0 13 13
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -434,12 +433,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'stealth'  35   7   0   0          0         64
-AffD 'sanctuary'  35   3   0   0        128          0
-AffD 'bless'  31  25  -4  24          0          0
-AffD 'bless'  33  25   4  18          0          0
-AffD 'shield'  32  27 -20  17          0          0
-AffD 'armor'  32   8 -20  17          0          0
+AffD 'haste'  36  11   4   2    2097152          0
+AffD 'giant strength'  36  36   4   1          0          0
+AffD 'stone skin'  36  36 -40  17          0          0
+AffD 'sanctuary'  34   2   0   0        128          0
+AffD 'bless'  31  24  -4  24          0          0
+AffD 'bless'  33  24   4  18          0          0
+AffD 'shield'  31  26 -20  17          0          0
+AffD 'armor'  32   7 -20  17          0          0
 End
 
 #O
@@ -2925,6 +2926,34 @@ Cond 100
 Repd 0
 Val  37 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name redhand vestment set epic~
+ShD  the Redhand vestment~
+Desc The Redhand vestment lies here.~
+ExtF 192
+Wear -1
+Lev  36
+Cost 3306096
+Cond 100
+Repd 0
+AffD 'set bonus' 18 -1 0 0 0 0
+AffD 'socket' 317 -1 -9 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 36 -1 27 12 0 0
+Affect -1 36 -1 2 4 0 0
+Affect -1 36 -1 -4 24 0 0
+Affect -1 36 -1 2 3 0 0
+Affect -1 36 -1 25 12 0 0
+ExDe redhand vestment set epic provenance~ the Redhand vestment, item level 36.
+Quality: epic; made for a mage.
+Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797277879001.
+One of The Redhand Cloaks.
+~
 End
 
 #STASH

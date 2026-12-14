@@ -52157,3 +52157,42 @@
 1797278010	cmd	Luciano	37	40285	dungeon.are	standing	89	0	-	sleep		You go to sleep.	-	-
 1797278334	cmd	Luciano	37	40285	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797278335	cmd	Luciano	37	40285	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1797278342	cmd	Luciano	37	40285	dungeon.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1797278345	cmd	Luciano	37	40285	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797278348	cmd	Luciano	37	40284	dungeon.are	standing	100	0	-	north		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797278348	cmd	Luciano	37	40283	dungeon.are	standing	100	0	-	north		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797278349	cmd	Luciano	37	40284	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797278351	cmd	Luciano	37	40284	dungeon.are	standing	100	0	-	unlock	west	*Click*	-	-
+1797278351	cmd	Luciano	37	40284	dungeon.are	standing	100	0	-	open	west	Ok.	-	-
+1797278351	cmd	Luciano	37	40306	dungeon.are	standing	100	0	-	west		A locked strongroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.  An	-	+
+1797278352	cmd	Luciano	37	40306	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797278353	got	Luciano	37	40306	dungeon.are	39823	the Redhand vestment	armor	36	3306096	get	an iron-bound chest
+1797278353	coin	Luciano	37	40306	dungeon.are	+1650000	loot	get	an iron-bound chest	4734505688
+1797278353	cmd	Luciano	37	40306	dungeon.are	standing	100	0	-	get	all chest	You get the Redhand vestment from an iron-bound chest. // The Redhand vestment binds itself to you. // About the same as Boneshroud, a robe (+1 hidden).	-	+
+1797278354	cmd	Luciano	37	40284	dungeon.are	standing	100	0	-	east		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797278355	cmd	Luciano	37	40283	dungeon.are	standing	100	0	-	north		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797278357	cmd	Luciano	37	40282	dungeon.are	standing	100	0	-	west		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797278358	cmd	Luciano	37	40281	dungeon.are	standing	100	0	-	north		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797278360	cmd	Luciano	37	40280	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // The foot of the hidden stair //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice,	-	+
+1797278361	cmd	Luciano	37	40281	dungeon.are	standing	100	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797278362	cmd	Luciano	37	40282	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797278363	cmd	Luciano	37	40283	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797278365	cmd	Luciano	37	40284	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797278366	cmd	Luciano	37	40285	dungeon.are	standing	100	0	-	south		A Healing Room //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
+1797278367	cmd	Luciano	37	40286	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797278368	cmd	Luciano	37	40287	dungeon.are	standing	100	0	-	west		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797278370	cmd	Luciano	37	40287	dungeon.are	standing	99	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> a rogue noble! [-200]	-	-
+1797278372	cmd	Luciano	37	40287	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a rogue noble! [-125]	-	-
+1797278375	cmd	Luciano	37	40287	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast decimates a rogue noble! [-28]	-	-
+1797278378	cmd	Luciano	37	40287	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a rogue noble! [-173]	-	-
+1797278381	coin	Luciano	37	40287	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	4734505689
+1797278381	coin	Luciano	37	40287	dungeon.are	+70	loot	cast	corpse of a rogue noble	4734505759
+1797278381	cmd	Luciano	37	40287	dungeon.are	fighting	96	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a rogue noble! [-244] // A rogue noble is DEAD!! // You receive 99 experience points.	-	+
+1797278384	cmd	Luciano	37	40287	dungeon.are	standing	96	0	-	dungeon		Blackrook Hold (Hard), floor 5 of 5 at level 36 (7/25 cleared), 75 min left. // Floor 5 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric, Fren	-	+
+1797278384	cmd	Luciano	37	40288	dungeon.are	standing	96	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A drinking den	-	+
+1797278385	cmd	Luciano	37	40288	dungeon.are	standing	96	0	-	cast	'acid blast' foe	Your acid blast DISMEMBERS The pirate! [-47]	-	-
+1797278388	cmd	Luciano	37	40288	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The pirate! [-68]	-	-
+1797278391	cmd	Luciano	37	40288	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast maims The pirate! [-36]	-	-
+1797278394	cmd	Luciano	37	40288	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The pirate! [-74]	-	-
+1797278396	cmd	Luciano	37	40288	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The pirate! [-98]	-	-
+1797278399	cmd	Luciano	37	40288	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The pirate! [-109]	-	-
