@@ -55941,3 +55941,13 @@
 1797292500	cmd	Luciano	44	39800	dungeon.are	standing	100	36	-	set	char self items 10000	Set Luciano's carry item limit to 10000.	-	-
 1797292503	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	look	in bas	A wicker basket contains: // ( 3) a loaf of hearth bread	-	-
 1797292505	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	scan		The Master Cat                     -to the South. // the guardian demon                 -to the far South.	-	-
+1797292506	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	drink		You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1797292507	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	west		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Roots as thick as a man have split the floor stones apart.	-	+
+1797292507	cmd	Luciano	44	39800	dungeon.are	standing	100	18	-	set	char self encum 100000	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1797292508	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	south		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797292510	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	north		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Roots as thick as a man have split the floor stones apart.	-	+
+1797292510	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	scan		the Treant                         -to the South. // A Prism Cat                        -to the far South.	-	-
+1797292512	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	south		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797292513	cmd	Trentlin	54	40020	dungeon.are	standing	96	0	-	look	tr	It is a rather large creature resembling a tree. At the base of the trunk // is a large opening that looks very much like a mouth. // The Treant is in excellent condition.	-	-
+1797292513	cmd	Trentlin	54	40020	dungeon.are	standing	96	1	-	south		The Treant lunges into your path before you can get away! // You parry the Treant's attack.	-	-
+1797292516	cmd	Trentlin	54	40020	dungeon.are	fighting	96	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury mauls the Treant. // Your frost-wreathed fists of fury grazes the Treant.	-	+
