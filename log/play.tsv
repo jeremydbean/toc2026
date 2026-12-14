@@ -55928,3 +55928,16 @@
 1797292470	laid	-	0	0	-	881	herb	49	a pomegranate	29295	korzath2.are	scatter
 1797292470	laid	-	0	0	-	882	component	65	a dragon's scale	4014	moria.are	scatter
 1797292471	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	compare	wrap	A) Arcane fist wraps of the Oak -- Magic, item level 54 // B) a pair of pincer gauntlets, item level 40 (worn) //                        A            B	-	+
+1797292483	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	drop	wrap	You drop Arcane fist wraps of the Oak.	-	-
+1797292484	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a clear ruby //      a pamphlet about the dungeons	-	+
+1797292486	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts.	-	-
+1797292489	area	Luciano	44	39800	dungeon.are	-	dungeon.are	-1	login
+1797292495	coin	Trentlin	54	40003	dungeon.are	+108	loot	sacrifice	-	23106741281
+1797292495	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	sacrifice	wrap	The Gods give you 108 copper coins for your sacrifice.	-	-
+1797292495	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	look		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Roots as thick as a man have split the floor stones apart.	-	+
+1797292497	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	exits		Obvious exits: // North - A chamber of fallen idols // East  - A Healing Room	-	+
+1797292498	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	scan		the Treant                         -to the South. // A Prism Cat                        -to the far South.	-	-
+1797292499	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	east		A Healing Room //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The air is hot, wet and loud with the drone of insects.  This is a	-	+
+1797292500	cmd	Luciano	44	39800	dungeon.are	standing	100	36	-	set	char self items 10000	Set Luciano's carry item limit to 10000.	-	-
+1797292503	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	look	in bas	A wicker basket contains: // ( 3) a loaf of hearth bread	-	-
+1797292505	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	scan		The Master Cat                     -to the South. // the guardian demon                 -to the far South.	-	-

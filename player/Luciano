@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797290418
+LogO 1797292500
 Vers 4
 Prom ~
 Race elf~
@@ -26,12 +26,13 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 53841
+Plyd 53853
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
+CarryN 10000
 SkillDamage 1240 530 44
 MeleeRatio 918 530
 Scro 22
@@ -127,8 +128,8 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797290418
-Rested 0 1
+LastOut  1797292500
+Rested 62 0
 Daily 0 0 0 0 0
 SesLogin 1797290273
 SesDur   145
@@ -449,11 +450,11 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'shield'  36   9 -20  17          0          0
-AffD 'bless'  36   1  -5  24          0          0
-AffD 'bless'  32   1   5  18          0          0
-AffD 'armor'  42   6 -20  17          0          0
 AffD 'haste'  42   3   4   2    2097152          0
+AffD 'armor'  42   6 -20  17          0          0
+AffD 'bless'  32   1   5  18          0          0
+AffD 'bless'  36   1  -5  24          0          0
+AffD 'shield'  36   9 -20  17          0          0
 End
 
 #O
@@ -491,8 +492,8 @@ Lev  26
 Cost 530816
 Cond 100
 Repd 0
-Affect -1 26 -1 4 13 0 0
 Affect -1 26 -1 -4 17 0 0
+Affect -1 26 -1 4 13 0 0
 ExDe gauntlets breas magic provenance~ gauntlets of Breas, item level 26.
 Quality: magic; made for a mage.
 Found by Luciano on floor 1 of The Ember Deep (run 27), 2026-12-11; serial 1796957911000.
@@ -576,9 +577,9 @@ Lev  19
 Cost 387904
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 19 -1 5 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -1 0 0 0
 ExDe mirecharm pendant rare provenance~ Mirecharm, a pendant, item level 19.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Ossuary of the Drowned Kings (run 24), 2026-12-09; serial 1796779200000.
@@ -617,8 +618,8 @@ Cost 183744
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 18 -1 1 4 0 0
 Affect -1 18 -1 10 12 0 0
+Affect -1 18 -1 1 4 0 0
 ExDe superior coif devota magic provenance~ a Superior coif of Devota, item level 18.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Sunken Halls (run 22), 2026-12-08; serial 1796699581000.
@@ -638,8 +639,8 @@ Cost 142912
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 14 -1 10 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe stout gauntlets magic provenance~ Stout gauntlets, item level 14.
 Quality: magic; made for a mage.
 Found by Luciano on floor 1 of Halls of the Long Winter (run 21), 2026-12-08; serial 1796689742000.
@@ -658,10 +659,10 @@ Lev  13
 Cost 265408
 Cond 97
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 13 -1 -5 17 0 0
-Affect -1 13 -1 10 12 0 0
 Affect -1 13 -1 -2 24 0 0
+Affect -1 13 -1 10 12 0 0
+Affect -1 13 -1 -5 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe nightmail robe rare provenance~ Nightmail, a robe, item level 13.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Halls of the Long Winter (run 21), 2026-12-08; serial 1796688625000.
@@ -681,8 +682,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 8 -1 7 12 0 0
 Affect -1 8 -1 1 4 0 0
+Affect -1 8 -1 7 12 0 0
 ExDe arcane belt owl magic provenance~ an Arcane belt of the Owl, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618024000.
@@ -790,11 +791,11 @@ Lev  37
 Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-Affect -1 37 -1 -1 24 0 0
-Affect -1 37 -1 1 4 0 0
-Affect -1 37 -1 2 4 0 0
 Affect -1 37 -1 2 3 0 0
+Affect -1 37 -1 2 4 0 0
+Affect -1 37 -1 1 4 0 0
+Affect -1 37 -1 -1 24 0 0
+AffD 'socket' 304 -1 1 0 0 0
 ExDe bloodstride sandals rare provenance~ Bloodstride sandals, item level 37.
 Quality: rare; made for a mage.
 Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797279527000.
@@ -814,10 +815,10 @@ Cost 2204064
 Cond 100
 Repd 0
 Val  7 7 7 7 0
-AffD 'socket' 312 -1 17 0 0 0
-Affect -1 36 -1 -4 24 0 0
-Affect -1 36 -1 2 4 0 0
 Affect -1 36 -1 2 3 0 0
+Affect -1 36 -1 2 4 0 0
+Affect -1 36 -1 -4 24 0 0
+AffD 'socket' 312 -1 17 0 0 0
 ExDe thornmantle cloak rare provenance~ Thornmantle, a cloak, item level 36.
 Quality: rare; made for a mage.
 Found by Luciano on floor 4 of Blackrook Hold (run 32), 2026-12-14; serial 1797277875000.
@@ -836,11 +837,11 @@ Lev  35
 Cost 2142840
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 35 -1 1 4 0 0
-Affect -1 35 -1 11 12 0 0
 Affect -1 35 -1 -11 17 0 0
+Affect -1 35 -1 11 12 0 0
+Affect -1 35 -1 1 4 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -2 0 0 0
 ExDe mireguard greaves rare provenance~ Mireguard greaves, item level 35.
 Quality: rare; made for a mage.
 Found by Luciano on floor 4 of Blackrook Hold (run 32), 2026-12-14; serial 1797276443000.
@@ -859,11 +860,11 @@ Lev  35
 Cost 2142840
 Cond 100
 Repd 0
-AffD 'socket' 303 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 35 -1 9 12 0 0
-Affect -1 35 -1 -8 17 0 0
 Affect -1 35 -1 -3 24 0 0
+Affect -1 35 -1 -8 17 0 0
+Affect -1 35 -1 9 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 303 -1 1 0 0 0
 ExDe ironcharm amulet rare provenance~ Ironcharm, an amulet, item level 35.
 Quality: rare; made for a mage.
 Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797276408000.
@@ -1256,8 +1257,8 @@ Cost 1193868
 Cond 100
 Repd 0
 Val  12 12 12 12 0
-Affect -1 39 -1 2 3 0 0
 Affect -1 39 -1 -3 24 0 0
+Affect -1 39 -1 2 3 0 0
 ExDe lucky hauberk sage magic provenance~ a Lucky hauberk of the Sage, item level 39.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282620000.
@@ -1277,9 +1278,9 @@ Cost 1193868
 Cond 100
 Repd 0
 Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 -3 24 0 0
 Affect -1 39 -1 2 2 0 0
+Affect -1 39 -1 -3 24 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe lucky torc fox magic provenance~ a Lucky torc of the Fox, item level 39.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282361000.
@@ -1299,8 +1300,8 @@ Cost 948972
 Cond 99
 Repd 0
 Val  2 2 2 2 0
-Affect -1 31 -1 1 4 0 0
 Affect -1 31 -1 -7 17 0 0
+Affect -1 31 -1 1 4 0 0
 ExDe warding amulet owl magic provenance~ a Warding amulet of the Owl, item level 31.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Frozen Deep (run 31), 2026-12-14; serial 1797274245000.
@@ -1462,9 +1463,9 @@ Lev  42
 Cost 2571408
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 42 -1 -6 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 304 -1 1 0 0 0
 ExDe miretread sandals rare provenance~ Miretread sandals, item level 42.
 Quality: rare; made for a mage.
 Found by Luciano on floor 4 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284011000.
@@ -1483,11 +1484,11 @@ Lev  38
 Cost 2326512
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-Affect -1 38 -1 -4 24 0 0
 Affect -1 38 -1 2 4 0 0
 Affect -1 38 -1 26 12 0 0
 Affect -1 38 -1 2 4 0 0
+Affect -1 38 -1 -4 24 0 0
+AffD 'socket' 304 -1 1 0 0 0
 ExDe embermantle mantle rare provenance~ Embermantle, a mantle, item level 38.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281406000.
@@ -1506,10 +1507,10 @@ Lev  38
 Cost 2326512
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 38 -1 22 12 0 0
 Affect -1 38 -1 2 4 0 0
+Affect -1 38 -1 22 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 304 -1 1 0 0 0
 ExDe stormmantle cape rare provenance~ Stormmantle, a cape, item level 38.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281342000.
@@ -1528,9 +1529,9 @@ Lev  33
 Cost 2020392
 Cond 86
 Repd 0
-AffD 'socket' 313 -1 16 0 0 0
-Affect -1 33 -1 5 12 0 0
 Affect -1 33 -1 2 3 0 0
+Affect -1 33 -1 5 12 0 0
+AffD 'socket' 313 -1 16 0 0 0
 ExDe bonecuff armband rare provenance~ Bonecuff, an armband, item level 33.
 Quality: rare; made for a mage.
 Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275262000.
@@ -1569,11 +1570,11 @@ Lev  28
 Cost 1714944
 Cond 100
 Repd 0
-AffD 'set bonus' 6 -1 0 0 0 0
-AffD 'socket' 304 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 -7 17 0 0
 Affect -1 28 -1 1 4 0 0
+Affect -1 28 -1 -7 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 304 -1 1 0 0 0
+AffD 'set bonus' 6 -1 0 0 0 0
 ExDe hoarfrost mantle set epic provenance~ the Hoarfrost mantle, item level 28.
 Quality: epic; made for a mage.
 Found by Luciano on floor 1 of The Frozen Deep (run 31), 2026-12-14; serial 1797272529000.
@@ -1638,12 +1639,12 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-AffD 'set bonus' 6 -1 0 0 0 0
-AffD 'socket' 304 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 -10 17 0 0
-Affect -1 30 -1 2 3 0 0
 Affect -1 30 -1 5 12 0 0
+Affect -1 30 -1 2 3 0 0
+Affect -1 30 -1 -10 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 304 -1 1 0 0 0
+AffD 'set bonus' 6 -1 0 0 0 0
 ExDe hoarfrost mantle set epic provenance~ the Hoarfrost mantle, item level 30.
 Quality: epic; made for a mage.
 Found by Luciano on floor 2 of The Frozen Deep (run 31), 2026-12-14; serial 1797273171000.
@@ -1727,9 +1728,9 @@ Lev  33
 Cost 1010196
 Cond 75
 Repd 0
-Affect -1 33 -1 -9 17 0 0
-Affect -1 33 -1 -7 17 0 0
 Affect -1 33 -1 20 13 0 0
+Affect -1 33 -1 -7 17 0 0
+Affect -1 33 -1 -9 17 0 0
 ExDe warding gloves breas magic provenance~ Warding gloves of Breas, item level 33.
 Quality: magic; made for a monk.
 Found by Luciano on floor 1 of Blackrook Hold (run 32), 2026-12-14; serial 1797274892000.
@@ -1794,9 +1795,9 @@ Cost 1010196
 Cond 84
 Repd 0
 Val  1 1 1 1 0
-Affect -1 33 -1 -7 17 0 0
-Affect -1 33 -1 20 13 0 0
 Affect -1 33 -1 27 13 0 0
+Affect -1 33 -1 20 13 0 0
+Affect -1 33 -1 -7 17 0 0
 ExDe stout signet breas magic provenance~ a Stout signet of Breas, item level 33.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of Blackrook Hold (run 32), 2026-12-14; serial 1797275288000.
@@ -1816,9 +1817,9 @@ Cost 1040808
 Cond 100
 Repd 0
 Val  3 3 3 3 0
+Affect -1 34 -1 28 13 0 0
+Affect -1 34 -1 28 13 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 34 -1 28 13 0 0
-Affect -1 34 -1 28 13 0 0
 ExDe stout helm oak magic provenance~ a Stout helm of the Oak, item level 34.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797275861000.
@@ -1838,8 +1839,8 @@ Cost 1071420
 Cond 100
 Repd 0
 Val  7 7 7 7 0
-Affect -1 35 -1 2 3 0 0
 Affect -1 35 -1 -3 24 0 0
+Affect -1 35 -1 2 3 0 0
 ExDe lucky bracer sage magic provenance~ a Lucky bracer of the Sage, item level 35.
 Quality: magic; made for a mage.
 Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797276316000.
@@ -1858,15 +1859,15 @@ Lev  36
 Cost 3306096
 Cond 100
 Repd 0
-AffD 'set bonus' 18 -1 0 0 0 0
-AffD 'socket' 317 -1 -9 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 36 -1 27 12 0 0
-Affect -1 36 -1 2 4 0 0
-Affect -1 36 -1 -4 24 0 0
-Affect -1 36 -1 2 3 0 0
 Affect -1 36 -1 25 12 0 0
+Affect -1 36 -1 2 3 0 0
+Affect -1 36 -1 -4 24 0 0
+Affect -1 36 -1 2 4 0 0
+Affect -1 36 -1 27 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 317 -1 -9 0 0 0
+AffD 'set bonus' 18 -1 0 0 0 0
 ExDe redhand vestment set epic provenance~ the Redhand vestment, item level 36.
 Quality: epic; made for a mage.
 Found by Luciano on floor 5 of Blackrook Hold (run 32), 2026-12-14; serial 1797277879001.
@@ -1907,11 +1908,11 @@ Cost 1061632
 Cond 99
 Repd 0
 Val  1 1 1 1 0
-Affect -1 26 -1 23 12 0 0
-Affect -1 26 -1 3 19 0 0
-Affect -1 26 -1 1 5 0 0
-Affect -1 26 -1 1 2 0 0
 AffD 'socket' 303 -1 1 0 0 0
+Affect -1 26 -1 1 2 0 0
+Affect -1 26 -1 1 5 0 0
+Affect -1 26 -1 3 19 0 0
+Affect -1 26 -1 23 12 0 0
 ExDe grimmarch legguards rare provenance~ Grimmarch legguards, item level 26.
 Quality: rare; made for a mage.
 Found by Luciano on floor 2 of The Sunken Halls (run 26), 2026-12-11; serial 1796956772000.
@@ -1951,10 +1952,10 @@ Cost 2326512
 Cond 100
 Repd 0
 Val  10 10 10 10 0
-AffD 'socket' 313 -1 18 0 0 0
-Affect -1 38 -1 2 5 0 0
-Affect -1 38 -1 -4 24 0 0
 Affect -1 38 -1 4 19 0 0
+Affect -1 38 -1 -4 24 0 0
+Affect -1 38 -1 2 5 0 0
+AffD 'socket' 313 -1 18 0 0 0
 ExDe rimecharm torc rare provenance~ Rimecharm, a torc, item level 38.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797281664000.
@@ -1974,9 +1975,9 @@ Cost 1193868
 Cond 99
 Repd 0
 Val  7 7 7 7 0
-Affect -1 39 -1 3 18 0 0
-Affect -1 39 -1 24 12 0 0
 Affect -1 39 -1 1 4 0 0
+Affect -1 39 -1 24 12 0 0
+Affect -1 39 -1 3 18 0 0
 ExDe keen pendant devota magic provenance~ a Keen pendant of Devota, item level 39.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282100000.
@@ -1996,8 +1997,8 @@ Cost 1193868
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-Affect -1 39 -1 32 13 0 0
 Affect -1 39 -1 3 19 0 0
+Affect -1 39 -1 32 13 0 0
 ExDe grim sandals oak magic provenance~ Grim sandals of the Oak, item level 39.
 Quality: magic; made for a monk.
 Found by Luciano on floor 2 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797282036002.
@@ -2016,9 +2017,9 @@ Lev  41
 Cost 3765276
 Cond 96
 Repd 0
-AffD 'socket' 317 -1 -10 0 0 0
-Affect -1 41 -1 2 3 0 0
 Affect -1 41 -1 -6 17 0 0
+Affect -1 41 -1 2 3 0 0
+AffD 'socket' 317 -1 -10 0 0 0
 ExDe nightguard mahn-tor armguards epic provenance~ Nightguard of Mahn-Tor, item level 41.
 Quality: epic; made for a mage.
 Found by Luciano on floor 3 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797283414000.
@@ -2064,9 +2065,9 @@ Cond 90
 Repd 0
 ArmorLost 1 1 1 1
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 42 -1 4 18 0 0
 Affect -1 42 -1 2 5 0 0
+Affect -1 42 -1 4 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe keen kite shield ox magic provenance~ a Keen kite shield of the Ox, item level 42.
 Quality: magic; made for a mage.
 Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284209000.
@@ -2085,11 +2086,11 @@ Lev  42
 Cost 2571408
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -2 0 0 0
-Affect -1 42 -1 2 4 0 0
-Affect -1 42 -1 15 12 0 0
-Affect -1 42 -1 29 12 0 0
 Affect -1 42 -1 2 3 0 0
+Affect -1 42 -1 29 12 0 0
+Affect -1 42 -1 15 12 0 0
+Affect -1 42 -1 2 4 0 0
+AffD 'socket' 324 -1 -2 0 0 0
 ExDe gloommantle cloak rare provenance~ Gloommantle, a cloak, item level 42.
 Quality: rare; made for a mage.
 Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284277000.
@@ -2108,8 +2109,8 @@ Lev  42
 Cost 1285704
 Cond 100
 Repd 0
-Affect -1 42 -1 4 19 0 0
 Affect -1 42 -1 34 13 0 0
+Affect -1 42 -1 4 19 0 0
 ExDe stout bracer draga magic provenance~ a Stout bracer of Draga, item level 42.
 Quality: magic; made for a mage.
 Found by Luciano on floor 5 of Forge of the Ashen King (run 33), 2026-12-14; serial 1797284435001.
@@ -2294,10 +2295,10 @@ Lev  44
 Cost 2693856
 Cond 100
 Repd 0
-Affect -1 44 -1 41 12 0 0
-Affect -1 44 -1 -4 24 0 0
-Affect -1 44 -1 2 3 0 0
 AffD 'socket' 324 -1 -2 0 0 0
+Affect -1 44 -1 2 3 0 0
+Affect -1 44 -1 -4 24 0 0
+Affect -1 44 -1 41 12 0 0
 ExDe bonemantle mantle rare provenance~ Bonemantle, a mantle, item level 44.
 Quality: rare; made for a mage.
 Found by Luciano on floor 1 of Ossuary of the Drowned Kings (run 34), 2026-12-14; serial 1797289119000.
@@ -2387,9 +2388,9 @@ Cost 1428
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 7 -1 6 13 0 0
-Affect -1 7 -1 5 12 0 0
 Affect -1 7 -1 1 4 0 0
+Affect -1 7 -1 5 12 0 0
+Affect -1 7 -1 6 13 0 0
 ExDe stout sash devota magic provenance~ a Stout sash of Devota, item level 7.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617949000.
@@ -2408,9 +2409,9 @@ Lev  13
 Cost 132704
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 13 -1 10 12 0 0
 Affect -1 13 -1 9 12 0 0
+Affect -1 13 -1 10 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe arcane robe elestair magic provenance~ an Arcane robe of Elestair, item level 13.
 Quality: magic; made for a mage.
 Found by Luciano on floor 1 of Halls of the Long Winter (run 21), 2026-12-08; serial 1796688658000.
@@ -2469,8 +2470,8 @@ Cost 102080
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 10 -1 -1 24 0 0
 Affect -1 10 -1 1 3 0 0
+Affect -1 10 -1 -1 24 0 0
 ExDe lucky gauntlets sage magic provenance~ Lucky gauntlets of the Sage, item level 10.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796618798001.
@@ -2490,8 +2491,8 @@ Cost 1632
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 8 -1 1 19 0 0
 Affect -1 8 -1 7 13 0 0
+Affect -1 8 -1 1 19 0 0
 ExDe grim gauntlets oak magic provenance~ Grim gauntlets of the Oak, item level 8.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617960000.
@@ -2564,9 +2565,9 @@ Cost 714
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 160 -1 1 13 0 0
-AffD 'socket' 160 -1 -1 24 0 0
 AffD 'socket' 60 -1 4 12 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 160 -1 1 13 0 0
 ExDe fine jerkin common provenance~ a Fine jerkin, item level 7.
 Quality: common; made for a mage.
 Found by Luciano on floor 2 of The Forgotten Foundry (run 18), 2026-12-07; serial 1796617836000.
