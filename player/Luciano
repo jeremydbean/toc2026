@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797287870
+LogO 1797287896
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 52634
+Plyd 52660
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -127,14 +127,14 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797287870
-Rested 0 0
+LastOut  1797287896
+Rested 0 1
 Daily 0 0 0 0 0
-SesLogin 1797035063
-SesDur   4
-SesExpG  0
-SesLvlG  0
-SesKill  0
+SesLogin 1797272322
+SesDur   15574
+SesExpG  35876
+SesLvlG  16
+SesKill  283
 SesPK    0
 SesDead  0
 SesQuest 0
@@ -1801,7 +1801,7 @@ ShD  a scroll of plain sight~
 Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  37
-Time 298
+Time 297
 Cost 283161
 Cond 100
 Repd 0
