@@ -53066,3 +53066,32 @@
 1797281181	cmd	Luciano	38	40005	dungeon.are	standing	94	0	-	east		A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
 1797281181	cmd	Luciano	38	40006	dungeon.are	standing	94	0	-	east		A cavern of ash //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
 1797281182	cmd	Luciano	38	40006	dungeon.are	standing	94	0	-	cast	'acid blast' foe	Your acid blast MANGLES The enslaved red dragon! [-56]	-	-
+1797281185	cmd	Luciano	38	40006	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast MANGLES The enslaved red dragon! [-54]	-	-
+1797281188	cmd	Luciano	38	40006	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The enslaved red dragon! [-227]	-	-
+1797281190	cmd	Luciano	38	40006	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The enslaved red dragon! [-90]	-	-
+1797281193	cmd	Luciano	38	40006	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The enslaved red dragon! [-109]	-	-
+1797281196	cmd	Luciano	38	40006	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The enslaved red dragon! [-113]	-	-
+1797281199	cmd	Luciano	38	40006	dungeon.are	fighting	92	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** The enslaved red dragon! [-63]	-	-
+1797281202	got	Luciano	38	40006	dungeon.are	39837	a strong mana draught	potion	38	290814	autoloot	corpse of The enslaved red dragon
+1797281202	coin	Luciano	38	40006	dungeon.are	+1	loot	autoloot	corpse of The enslaved red dragon	4765834189
+1797281202	coin	Luciano	38	40006	dungeon.are	+76	loot	cast	corpse of The enslaved red dragon	4765834265
+1797281202	cmd	Luciano	38	40006	dungeon.are	fighting	92	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The enslaved red dragon! [-214] // The enslaved red dragon is DEAD!! // You receive 100 experience points.	-	+
+1797281205	cmd	Luciano	38	40006	dungeon.are	standing	92	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 1 of 5 at level 37 (3/21 cleared), 129 min left. // Floor 1 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds 	-	+
+1797281205	cmd	Luciano	38	40006	dungeon.are	standing	92	0	-	cast	'acid blast' foe	Your acid blast <<< ERADICATES >>> an Efreet! [-195]	-	-
+1797281208	cmd	Luciano	38	40006	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ an Efreet! [-108]	-	-
+1797281211	item	Luciano	38	39800	dungeon.are	39833	a Lucky ring of the Owl	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39827	Superior gauntlets of Elestair	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39824	a Champion's circlet of the Owl	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39820	a dagger of Elestair	type=weapon level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39834	a Lucky amulet of Branani	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39831	an Arcane girdle	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39820	a stiletto of Elestair	type=weapon level=31 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39824	a circlet of Branani	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	item	Luciano	38	39800	dungeon.are	39825	Lucky legguards of the Fox	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797281211	coin	Luciano	38	39800	dungeon.are	+8714440	other	at	-	4774548705
+1797281211	cmd	Luciano	38	40006	dungeon.are	fighting	88	1	fight	at	Mirabel salvage all.magic	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 8p 71g 44s 40c.	-	-
+1797281211	cmd	Luciano	38	40006	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast MUTILATES an Efreet! [-39]	-	-
+1797281214	cmd	Luciano	38	40006	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ an Efreet! [-81]	-	-
+1797281216	cmd	Luciano	38	40006	dungeon.are	fighting	88	0	fight	inventory		You are carrying: //      a strong mana draught //      Cracked boots	-	+
+1797281217	cmd	Luciano	38	40006	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ an Efreet! [-106]	-	-
+1797281219	cmd	Luciano	38	40006	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** an Efreet! [-78]	-	-
