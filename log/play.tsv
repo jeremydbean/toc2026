@@ -50303,3 +50303,40 @@
 1797273901	cmd	Luciano	31	40077	dungeon.are	fighting	57	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great White Dragon! [-133] // The Great White Dragon is DEAD!! // You receive 103 experience points.	-	+
 1797273904	cmd	Luciano	31	40077	dungeon.are	standing	59	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (15/20 cleared), 94 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A frozen stair going down, 7 rooms away:	-	+
 1797273905	cmd	Luciano	31	40065	dungeon.are	standing	59	0	-	south		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.	-	+
+1797273906	cmd	Luciano	31	40081	dungeon.are	standing	59	0	-	south		A frozen gallery //   Your breath smokes in the air and freezes on your collar.  Frost feathers // every surface in delicate white ferns.	-	+
+1797273907	cmd	Luciano	31	40081	dungeon.are	standing	59	0	-	kill	foe	The giant parries your attack. // Your punch misses the giant. [-0] // The giant parries your attack.	-	+
+1797273910	cmd	Luciano	31	40081	dungeon.are	fighting	59	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the giant! [-185]	-	-
+1797273913	cmd	Luciano	31	40081	dungeon.are	fighting	57	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the giant! [-168]	-	-
+1797273916	got	Luciano	31	40081	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of the giant
+1797273916	coin	Luciano	31	40081	dungeon.are	+1	loot	autoloot	corpse of the giant	4730298894
+1797273916	coin	Luciano	31	40081	dungeon.are	+58	loot	cast	corpse of the giant	4730298952
+1797273916	cmd	Luciano	31	40081	dungeon.are	fighting	55	2	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the giant! [-144] // The giant is DEAD!! // You receive 98 experience points.	-	+
+1797273919	cmd	Luciano	31	40081	dungeon.are	standing	55	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (16/20 cleared), 94 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A frozen stair going down, 7 rooms away:	-	+
+1797273919	cmd	Luciano	31	40065	dungeon.are	standing	55	0	-	north		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.	-	+
+1797273920	cmd	Luciano	31	40064	dungeon.are	standing	55	0	-	west		A Healing Room //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.  This is a healing room.	-	+
+1797273921	cmd	Luciano	31	40079	dungeon.are	standing	55	0	-	north		A frozen gallery //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797273923	cmd	Luciano	31	40079	dungeon.are	standing	55	0	-	cast	'acid blast' foe	Your acid blast === OBLITERATES === a champion giant! [-133]	-	-
+1797273925	cmd	Luciano	31	40064	dungeon.are	fighting	55	0	fight	flee		A Healing Room //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.  This is a healing room.	-	+
+1797273926	cmd	Luciano	31	40064	dungeon.are	standing	55	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (16/20 cleared), 94 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A frozen stair going down, 7 rooms away:	-	+
+1797273927	cmd	Luciano	31	40064	dungeon.are	standing	55	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797273928	cmd	Luciano	31	40063	dungeon.are	standing	87	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797273930	cmd	Luciano	31	40062	dungeon.are	standing	87	0	-	west		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frost feathers every surface in delicate white ferns.  The ice underfoot	-	+
+1797273931	cmd	Luciano	31	40062	dungeon.are	standing	87	0	-	kill	foe	A glaze wolf parries your attack. // A glaze wolf dodges your attack. // A glaze wolf parries your attack.	-	-
+1797273934	cmd	Luciano	31	40062	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a glaze wolf! [-112]	-	-
+1797273936	cmd	Luciano	31	40062	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a glaze wolf! [-72]	-	-
+1797273939	cmd	Luciano	31	40062	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a glaze wolf! [-70]	-	-
+1797273942	coin	Luciano	31	40062	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	4730298953
+1797273942	coin	Luciano	31	40062	dungeon.are	+58	loot	cast	corpse of a glaze wolf	4730299011
+1797273942	cmd	Luciano	31	40062	dungeon.are	fighting	83	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-179] // A glaze wolf is DEAD!! // You receive 93 experience points.	-	+
+1797273945	cmd	Luciano	31	40062	dungeon.are	standing	83	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 30 (17/20 cleared), 94 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A frozen stair going down, 9 rooms away:	-	+
+1797273945	cmd	Luciano	31	40061	dungeon.are	standing	83	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A tunnel of blue ice	-	+
+1797273947	cmd	Luciano	31	40060	dungeon.are	standing	83	0	-	west		The foot of the ice stair //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.  The ice stair you came	-	+
+1797273948	cmd	Luciano	31	40061	dungeon.are	standing	83	0	-	east		A tunnel of blue ice //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
+1797273949	cmd	Luciano	31	40062	dungeon.are	standing	83	0	-	east		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frost feathers every surface in delicate white ferns.  The ice underfoot	-	+
+1797273951	cmd	Luciano	31	40063	dungeon.are	standing	82	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A wind-scoured passage	-	+
+1797273952	cmd	Luciano	31	40064	dungeon.are	standing	82	0	-	east		A Healing Room //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.  This is a healing room.	-	+
+1797273954	cmd	Luciano	31	40079	dungeon.are	standing	82	0	-	north		A frozen gallery //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797273955	cmd	Luciano	31	40079	dungeon.are	standing	82	0	-	kill	foe	A champion giant dodges your attack. // Your punch scratches a champion giant. [-2] // A champion giant parries your attack.	-	-
+1797273958	cmd	Luciano	31	40079	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a champion giant! [-194]	-	-
+1797273960	cmd	Luciano	31	40079	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a champion giant! [-152]	-	-
+1797273963	cmd	Luciano	31	40079	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast injures a champion giant. [-15]	-	-
