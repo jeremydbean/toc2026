@@ -50654,3 +50654,8 @@
 1797274434	item	Luciano	32	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=35 cond=100 inside=0	dungeon
 1797274434	item	Luciano	32	40114	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797274434	cmd	Luciano	32	39800	dungeon.are	standing	98	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797274439	cmd	Luciano	32	39800	dungeon.are	standing	98	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797274449	cmd	Luciano	32	40160	dungeon.are	standing	98	7	-	dungeon	start hard	Found for you: Fine greaves. // Not an upgrade: -4% toughness over Lucky legguards of the Fox. // Found for you: Plain gauntlets.	-	+
+1797274452	cmd	Luciano	32	40160	dungeon.are	standing	98	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797274453	cmd	Luciano	32	40160	dungeon.are	standing	98	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1797274453	cmd	Luciano	32	40160	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold (Hard), floor 1 of 5 at level 32 (0/18 cleared), 140 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 6.25), 0 experience, 0 quest points.	-	+
