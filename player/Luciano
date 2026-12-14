@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797275966
+LogO 1797276036
 Vers 4
 Prom ~
 Race elf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 40730
+Plyd 40800
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1144 340 34
-MeleeRatio 768 340
+SkillDamage 1156 343 34
+MeleeRatio 1019 343
 Scro 22
 Room 39800
 Dungeon 32 1797275649 0 0 2027
 DRenown 440 440 0 20801 49 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 5 -
 DMastery forge 1
 DMastery frost 1
-HMV  884 1008 918 1527 298 298
+HMV  760 1008 409 1527 298 298
 NewGold 29
 NewPlat 4730
-NewCopp 8932
+NewCopp 9145
 NewSilv 9534
 BankCP 0
 IntTime 1797221555
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 384
+AchKills 387
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797275966
+LastOut  1797276036
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797035063
@@ -123,9 +123,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1471
-Exp  76448
+Exp  76785
 Act  66812
-AfBy 2097792
+AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -163,7 +163,7 @@ Alig  0
 Hit   4
 ACs -76 -76 -76 -76
 Attr 12 15 13 14 11 9
-AMod 3 2 2 4 0 0
+AMod 3 2 2 1 0 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  is a testing bot. [*AFK*]~
 TitleSet 1
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 854 1469 298
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -431,14 +431,12 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'armor'  34  17 -20  17          0          0
-AffD 'bless'  27  18  -4  24          0          0
-AffD 'bless'  32  18   4  18          0          0
-AffD 'shield'  25  20 -20  17          0          0
-AffD 'giant strength'  24   1   3   1          0          0
-AffD 'stone skin'  25   1 -40  17          0          0
-AffD 'sanctuary'  19   0   0   0        128          0
-AffD 'haste'  16   0   3   2    2097152          0
+AffD 'armor'  34  16 -20  17          0          0
+AffD 'bless'  27  17  -4  24          0          0
+AffD 'bless'  32  17   4  18          0          0
+AffD 'shield'  25  19 -20  17          0          0
+AffD 'giant strength'  23   0   3   1          0          0
+AffD 'stone skin'  25   0 -40  17          0          0
 End
 
 #O
@@ -2358,6 +2356,39 @@ ExDe cracked cape junk provenance~ a Cracked cape, item level 34.
 Quality: junk; made for a monk.
 Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797275964000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  34
+Cost 520404
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine sash common provenance~ a Fine sash, item level 34.
+Quality: common; made for a mage.
+Found by Luciano on floor 3 of Blackrook Hold (run 32), 2026-12-14; serial 1797276034000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  34
+Cost 260202
+Cond 100
+Repd 0
+Val  34 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
