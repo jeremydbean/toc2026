@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797289249
+LogO 1797289313
 Vers 4
 Prom ~
 Race elf~
@@ -26,27 +26,27 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 53547
+Plyd 53611
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 StashMax 500
-SkillDamage 1468 528 44
-MeleeRatio 982 528
+SkillDamage 1240 530 44
+MeleeRatio 918 530
 Scro 22
 Room 39800
 Dungeon 34 1797289770 0 0 2027
-DRenown 519 519 0 20801 128 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 12 -
+DRenown 527 527 0 20801 136 20801 8 0 0 20801 2972 7 1 5 5 6 1 1 4 1 1 1 15 13 -
 DungeonTier 1
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
 DMastery ember 3
-HMV  772 1120 13 2188 358 358
+HMV  1014 1120 1955 2188 358 358
 NewGold 44
 NewPlat 4811
-NewCopp 1304
+NewCopp 1402
 NewSilv 3
 BankCP 0
 IntTime 1797221555
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 572
+AchKills 574
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -119,7 +119,7 @@ Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
 Achv rare-elite 1796695095
 AchCount dungeon-runs 4
-AchCount dungeon-floors 21
+AchCount dungeon-floors 22
 AchCount dungeon-bosses 4
 AchCount dungeon-epics 4
 AchCount dungeon-hard 2
@@ -127,7 +127,7 @@ AchCount dungeon-bounties 8
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797289249
+LastOut  1797289313
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797288178
@@ -138,10 +138,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2252
-Exp  98113
+QuestPnts 2359
+Exp  98317
 Act  66812
-AfBy 2097792
+AfBy 2097664
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ Save  -16
 Alig  0
 Hit   19
 Dam   16
-ACs -57 -57 -57 -57
+ACs -17 -17 -17 -17
 Attr 12 15 13 14 11 9
-AMod 4 8 5 5 5 0
+AMod 0 8 5 5 5 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  is a testing bot. [*AFK*]~
 TitleSet 1
@@ -188,7 +188,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 931 2012 358
-Cond 0 38 38
+Cond 0 48 48
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -449,14 +449,11 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'haste'  44   8   4   2    2097152          0
-AffD 'sanctuary'  42   0   0   0        128          0
-AffD 'armor'  42  11 -20  17          0          0
-AffD 'stone skin'  34   0 -40  17          0          0
-AffD 'giant strength'  32   0   4   1          0          0
-AffD 'bless'  33   6   5  18          0          0
-AffD 'bless'  37   6  -5  24          0          0
-AffD 'shield'  36  14 -20  17          0          0
+AffD 'haste'  43   7   4   2    2097152          0
+AffD 'armor'  42  10 -20  17          0          0
+AffD 'bless'  33   5   5  18          0          0
+AffD 'bless'  37   5  -5  24          0          0
+AffD 'shield'  36  13 -20  17          0          0
 End
 
 #O
@@ -2346,17 +2343,34 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
 Wear -1
 Lev  44
-Time 155
 Cost 336732
 Cond 100
 Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
+Val  44 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain boots common~
+ShD  Plain boots~
+Desc Plain boots lie here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe plain boots common provenance~ Plain boots, item level 44.
+Quality: common; made for a mage.
+Found by Luciano on floor 1 of Ossuary of the Drowned Kings (run 34), 2026-12-14; serial 1797289308000.
+~
 End
 
 #STASH

@@ -55693,3 +55693,32 @@
 1797289249	laid	-	0	0	-	944	herb	49	a pomegranate	29299	korzath2.are	scatter
 1797289249	laid	-	0	0	-	945	herb	34	an amaranth plant	29206	korzath2.are	scatter
 1797289252	cmd	Luciano	44	40010	dungeon.are	fighting	65	0	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS A Death Knight! [-42]	-	-
+1797289276	cmd	Luciano	44	40011	dungeon.are	fighting	59	0	fight	flee		A dripping catacomb //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.	-	+
+1797289276	cmd	Luciano	44	40011	dungeon.are	standing	59	0	-	dungeon		Ossuary of the Drowned Kings (Nightmare 2), floor 1 of 5 at level 43 (18/24 cleared), 116 min left. // The stair down is in A stair going down, 13 rooms away: head north from here, then go DOWN. // This run: +1.0 levels (cap 6.625), 2148 e	-	+
+1797289277	cmd	Luciano	44	40011	dungeon.are	standing	59	0	-	restore	self	Luciano restored.	-	-
+1797289277	cmd	Luciano	44	40011	dungeon.are	standing	100	0	-	quaff	healing	You quaff a strong healing draught. // You feel better!	-	-
+1797289278	cmd	Luciano	44	40010	dungeon.are	standing	100	0	-	south		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797289280	cmd	Luciano	44	40010	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Death Knight! [-258]	-	-
+1797289283	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS A Death Knight! [-41]	-	-
+1797289284	got	Luciano	44	40010	dungeon.are	39837	a draught of second wind	potion	44	336732	autoloot	corpse of A Death Knight
+1797289284	coin	Luciano	44	40010	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	4811441606
+1797289284	coin	Luciano	44	40010	dungeon.are	+94	loot	(violence)	corpse of A Death Knight	4811441700
+1797289286	cmd	Luciano	44	40010	dungeon.are	standing	95	0	-	dungeon		Ossuary of the Drowned Kings (Nightmare 2), floor 1 of 5 at level 43 (19/24 cleared), 116 min left. // The stair down is in A stair going down, 14 rooms away: head north from here, then go DOWN. // This run: +1.0 levels (cap 6.625), 2248 e	-	+
+1797289286	cmd	Luciano	44	40010	dungeon.are	standing	95	0	-	kill	foe	Your pound injures An ominous mummy. [-14] // Your pound maims An ominous mummy! [-34] // An ominous mummy dodges your attack.	-	+
+1797289289	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast decimates An ominous mummy! [-26]	-	-
+1797289291	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast wounds An ominous mummy. [-17]	-	-
+1797289294	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An ominous mummy! [-94]	-	-
+1797289297	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast MASSACRES An ominous mummy! [-52]	-	-
+1797289300	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An ominous mummy! [-136]	-	-
+1797289302	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An ominous mummy! [-135]	-	-
+1797289305	cmd	Luciano	44	40010	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An ominous mummy! [-127]	-	-
+1797289308	cmd	Luciano	44	40010	dungeon.are	fighting	89	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An ominous mummy! [-305]	-	-
+1797289308	got	Luciano	44	40010	dungeon.are	39826	Plain boots	armor	44	673464	autoloot	corpse of An ominous mummy
+1797289308	coin	Luciano	44	40010	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	4811441702
+1797289311	cmd	Luciano	44	40010	dungeon.are	standing	89	0	-	dungeon		Ossuary of the Drowned Kings (Nightmare 2), floor 1 of 5 at level 43 (20/24 cleared), 115 min left. // The stair down is in A stair going down, 14 rooms away: head north from here, then go DOWN. // This run: +1.1 levels (cap 6.625), 2362 e	-	+
+1797289311	cmd	Luciano	44	40009	dungeon.are	standing	89	0	-	south		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797289313	laid	-	0	0	-	951	herb	51	a piece of kelp	15131	campus.are	scatter
+1797289313	laid	-	0	0	-	952	component	67	a beholder's eye	2166	hood.are	scatter
+1797289313	cmd	Luciano	44	40008	dungeon.are	standing	90	0	-	south		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797289314	cmd	Luciano	44	40007	dungeon.are	standing	90	0	-	west		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797289316	cmd	Luciano	44	40007	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === The Demi-Lich! [-129]	-	-
