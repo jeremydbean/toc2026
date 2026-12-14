@@ -50083,3 +50083,20 @@
 1797273203	cmd	Luciano	30	40048	dungeon.are	standing	85	0	-	kill	foe	Your punch scratches a glaze wolf. [-4] // A glaze wolf dodges your attack. // Your punch misses a glaze wolf. [-0]	-	+
 1797273206	cmd	Luciano	30	40048	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a glaze wolf! [-86]	-	-
 1797273209	cmd	Luciano	30	40048	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-170]	-	-
+1797273212	coin	Luciano	30	40048	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	4730297917
+1797273212	coin	Luciano	30	40048	dungeon.are	+54	loot	cast	corpse of a glaze wolf	4730297971
+1797273212	cmd	Luciano	30	40048	dungeon.are	fighting	84	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a glaze wolf! [-157] // A glaze wolf is DEAD!! // You receive 101 experience points.	-	+
+1797273215	cmd	Luciano	30	40048	dungeon.are	standing	84	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 29 (12/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 5), 6775 experience, 84 quest points.	-	+
+1797273215	cmd	Luciano	30	40049	dungeon.are	standing	84	0	-	north		A frozen stair going down //   Every sound is muffled, as if the cold swallows it.  The floor is a sheet // of black ice, treacherous underfoot.  Steps cut into the ice spiral down	-	+
+1797273215	cmd	Luciano	30	40049	dungeon.are	standing	84	0	-	cast	'acid blast' foe	Your acid blast *** DEVASTATES *** Bastok Watcher Below! [-72]	-	-
+1797273218	cmd	Luciano	30	40049	dungeon.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Bastok Watcher Below! [-173]	-	-
+1797273221	cmd	Luciano	30	40049	dungeon.are	fighting	83	0	fight	look	map	A tattered map of floor 2 of 4 of The Frozen Deep: //   [ ]-[ ]-[H] [E] //   [ ]-[ ]-[ ]+[V]	-	+
+1797273221	cmd	Luciano	30	40049	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS Bastok Watcher Below! [-44]	-	-
+1797273224	cmd	Luciano	30	40049	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === Bastok Watcher Below! [-143]	-	-
+1797273226	cmd	Luciano	30	40049	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast MANGLES Bastok Watcher Below! [-53]	-	-
+1797273229	cmd	Luciano	30	40049	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS Bastok Watcher Below! [-48]	-	-
+1797273232	cmd	Luciano	30	40049	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Bastok Watcher Below! [-82]	-	-
+1797273235	cmd	Luciano	30	40049	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Bastok Watcher Below! [-95]	-	-
+1797273238	cmd	Luciano	30	40049	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS Bastok Watcher Below! [-46]	-	-
+1797273241	cmd	Luciano	30	40049	dungeon.are	fighting	76	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === Bastok Watcher Below! [-150]	-	-
+1797273244	cmd	Luciano	30	40049	dungeon.are	fighting	76	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Bastok Watcher Below! [-84]	-	-
