@@ -1270,6 +1270,9 @@ static int remort_carry_multiplier( CHAR_DATA *ch )
 
 int can_carry_n( CHAR_DATA *ch )
 {
+    if ( !IS_NPC(ch) && ch->pcdata != NULL && ch->pcdata->carry_n_override > 0 )
+	return ch->pcdata->carry_n_override;
+
     if ( !IS_NPC(ch) && ch->level >= LEVEL_IMMORTAL )
 	return 1000;
 
@@ -1305,6 +1308,9 @@ static int carry_weight_base( CHAR_DATA *ch )
 
 int can_carry_w( CHAR_DATA *ch )
 {
+    if ( !IS_NPC(ch) && ch->pcdata != NULL && ch->pcdata->carry_w_override > 0 )
+	return ch->pcdata->carry_w_override;
+
     if ( !IS_NPC(ch) && ch->level >= LEVEL_IMMORTAL )
 	return 1000000;
 

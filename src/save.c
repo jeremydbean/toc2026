@@ -1402,6 +1402,10 @@ void fwrite_char( CHAR_DATA *ch, FILE *fp )
 	fprintf( fp, "NoteSeq %ld\n", ch->last_note_seq );
     if ( ch->pcdata->stash_max != STASH_SLOTS_START )
 	fprintf( fp, "StashMax %d\n", ch->pcdata->stash_max );
+    if ( ch->pcdata->carry_n_override > 0 )
+	fprintf( fp, "CarryN %d\n", ch->pcdata->carry_n_override );
+    if ( ch->pcdata->carry_w_override > 0 )
+	fprintf( fp, "CarryW %d\n", ch->pcdata->carry_w_override );
     /* What CONSIDER has learned of their fighting (act_info.c). */
     if ( ch->pcdata->fight_skill_fights > 0 )
 	fprintf( fp, "SkillDamage %ld %d %d\n", ch->pcdata->fight_skill_tenths,
@@ -4924,6 +4928,8 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    break;
 
 	case 'C':
+	    KEY( "CarryN",	ch->pcdata->carry_n_override,	URANGE( 0, fread_number( fp ), 10000 ) );
+	    KEY( "CarryW",	ch->pcdata->carry_w_override,	URANGE( 0, fread_number( fp ), 1000000 ) );
 	    if ( !str_cmp( word, "CombatVerb" ) )
 	    {
 		ch->pcdata->combat_verbosity = URANGE( 0, fread_number( fp ), 2 );

@@ -170,6 +170,19 @@ class HpTrialLiveTests(unittest.TestCase):
                 r_out = hero.command("rested", settle=0.6)
                 self.assertIn("not rested", r_out.lower())
 
+                # --- 1b) SET CHAR items / encumbrance overrides ---
+                out = imm.command("set char Zhero items 250", settle=0.6)
+                self.assertIn("250", out)
+                out = imm.command("set char Zhero encumbrance 5000", settle=0.6)
+                self.assertIn("5000", out)
+                sc_cap = hero.command("score", settle=0.6)
+                self.assertRegex(sc_cap, r"Items carried:\s+\d+\s+\(250\)")
+                self.assertRegex(sc_cap, r"Encumbrance:\s+\d+\s+\(5000\)")
+                out = imm.command("set char Zhero items 0", settle=0.6)
+                self.assertIn("default", out)
+                out = imm.command("set char Zhero encumbrance 0", settle=0.6)
+                self.assertIn("default", out)
+
                 # --- 2) Hermione's Beaded Handbag ---
                 imm.command(f"load obj {HANDBAG_VNUM}", settle=0.6)
                 imm.command("give handbag Zhero", settle=0.6)

@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261214setcarry 2026-12-14 staff
+Immortals can now set a player's maximum carried items and encumbrance
+directly with SET CHAR <player> items <0..10000> and SET CHAR <player>
+encumbrance <0..1000000> (0 resets to the default stat/level formula).
+
 @ 20261214bagreload 2026-12-14
 Fixed a login loading bug where items stored inside Hermione's beaded handbag
 were counted toward your carried item limit and encumbrance after relogging.

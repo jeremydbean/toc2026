@@ -4762,7 +4762,10 @@ static bool mset_field_is_numeric( const char *field )
 	{ "level", true, true }, { "copper", true, true }, { "silver", true, true },
 	{ "platinum", true, true }, { "gold", true, true }, { "hp", true, true },
 	{ "mana", true, true }, { "end", true, true }, { "practice", true, true },
-	{ "stash", true, true }, { "train", true, true }, { "align", true, true },
+	{ "stash", true, true }, { "items", true, true }, { "carryitems", true, true },
+	{ "maxitems", true, true }, { "encumbrance", true, true },
+	{ "carryweight", true, true }, { "maxweight", true, true },
+	{ "train", true, true }, { "align", true, true },
 	{ "thirst", true, true }, { "drunk", true, true }, { "qp", true, true },
 	{ "hunger", true, true }, { "timer", true, true }, { "race", true, false },
 	{ "hunt", true, false }, { "annoy", true, false },
@@ -4808,8 +4811,7 @@ void do_mset( CHAR_DATA *ch, char *argument )
 	send_to_char( "    guild castle castlehead mountable were\n\r",	ch );
 	send_to_char( "    pkiller excon wanted freeze deny bank dcount pkills\n\r", ch );
 	send_to_char( "    move maxmove exp hitroll damroll armor wimpy color\n\r", ch );
-	send_to_char( "  Carry capacity is computed from str, dex and level;\n\r", ch );
-	send_to_char( "  set those rather than looking for a carry field.\n\r", ch );
+	send_to_char( "    stash items encumbrance (0 resets items/encumbrance to default)\n\r", ch );
 	return;
     }
 
@@ -5308,6 +5310,58 @@ void do_mset( CHAR_DATA *ch, char *argument )
 	else
 	  snprintf(buf, sizeof(buf),"You now have %d Practices.\n\r",value);
 	send_to_char(buf,ch);
+	return;
+    }
+
+    if ( !str_cmp( arg2, "items" ) || !str_cmp( arg2, "carryitems" )
+    ||   !str_cmp( arg2, "maxitems" ) )
+    {
+	if ( IS_NPC(victim) || victim->pcdata == NULL )
+	{
+	    send_to_char( "Not on NPC's.\n\r", ch );
+	    return;
+	}
+	if ( value < 0 || value > 10000 )
+	{
+	    send_to_char( "Carry items range is 0 (default) to 10000.\n\r", ch );
+	    return;
+	}
+	victim->pcdata->carry_n_override = value;
+	save_char_obj( victim );
+	if ( value == 0 )
+	    snprintf( buf, sizeof(buf),
+		"Reset %s's carry item limit to default (%d).\n\r",
+		victim->name, can_carry_n( victim ) );
+	else
+	    snprintf( buf, sizeof(buf),
+		"Set %s's carry item limit to %d.\n\r", victim->name, value );
+	send_to_char( buf, ch );
+	return;
+    }
+
+    if ( !str_cmp( arg2, "encumbrance" ) || !str_cmp( arg2, "carryweight" )
+    ||   !str_cmp( arg2, "maxweight" ) )
+    {
+	if ( IS_NPC(victim) || victim->pcdata == NULL )
+	{
+	    send_to_char( "Not on NPC's.\n\r", ch );
+	    return;
+	}
+	if ( value < 0 || value > 1000000 )
+	{
+	    send_to_char( "Carry encumbrance range is 0 (default) to 1000000.\n\r", ch );
+	    return;
+	}
+	victim->pcdata->carry_w_override = value;
+	save_char_obj( victim );
+	if ( value == 0 )
+	    snprintf( buf, sizeof(buf),
+		"Reset %s's carry encumbrance limit to default (%d).\n\r",
+		victim->name, can_carry_w( victim ) );
+	else
+	    snprintf( buf, sizeof(buf),
+		"Set %s's carry encumbrance limit to %d.\n\r", victim->name, value );
+	send_to_char( buf, ch );
 	return;
     }
 

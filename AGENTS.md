@@ -9824,3 +9824,6 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 
 ## Dungeon-only healing and mana draughts (2026-12-14)
 - `do_quaff` (`src/act_obj.c`) now refuses `OBJ_VNUM_DUNGEON_POTION` items marked `DRAUGHT_HEAL` or `DRAUGHT_MANA` outside a dungeon (`!dungeon_room(ch->in_room)`), leaving the draught unconsumed in inventory. Verified in `tests/test_dungeon_draughts_regen.py`.
+
+## Staff carry-limit overrides (2026-12-14)
+- `SET CHAR <player> items <0..10000>` (`carryitems`/`maxitems`) and `SET CHAR <player> encumbrance <0..1000000>` (`carryweight`/`maxweight`) in `do_mset` (`src/act_wiz.c`) persist `pcdata->carry_n_override` (`CarryN`) and `pcdata->carry_w_override` (`CarryW`) in `src/save.c`, overriding `can_carry_n`/`can_carry_w` in `src/handler.c` (`0` resets to the default formula). Verified in `tests/test_hp_trial.py`.
