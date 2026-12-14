@@ -54949,3 +54949,23 @@
 1797286525	cmd	Luciano	43	40130	dungeon.are	standing	71	0	-	east		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
 1797286526	cmd	Luciano	43	40142	dungeon.are	standing	71	0	-	east		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
 1797286528	cmd	Luciano	43	40142	dungeon.are	standing	71	0	-	kill	foe	Your pound injures The flaming beast from hell. [-16] // The flaming beast from hell parries your attack. // Your pound wounds The flaming beast from hell. [-20]	-	+
+1797286531	cmd	Luciano	43	40142	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The flaming beast from hell! [-232]	-	-
+1797286533	cmd	Luciano	43	40142	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< The flaming beast from hell! [-223]	-	-
+1797286536	cmd	Luciano	43	40142	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ The flaming beast from hell! [-108]	-	-
+1797286539	got	Luciano	43	40142	dungeon.are	39837	a strong mana draught	potion	43	329079	autoloot	corpse of The flaming beast from hell
+1797286539	coin	Luciano	43	40142	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	4783016583
+1797286539	coin	Luciano	43	40142	dungeon.are	+84	loot	cast	corpse of The flaming beast from hell	4783016667
+1797286539	cmd	Luciano	43	40142	dungeon.are	fighting	71	2	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to The flaming beast from hell! [-272] // The flaming beast from hell is DEAD!! // You receive 81 experience points.	-	+
+1797286542	cmd	Luciano	43	40142	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King (Nightmare 1), floor 5 of 5 at level 42 (16/20 cleared), 40 min left. // Floor 5 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Pyrrha the Undying Flame	-	+
+1797286542	cmd	Luciano	43	40130	dungeon.are	standing	71	0	-	west		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
+1797286543	cmd	Luciano	43	40129	dungeon.are	standing	71	0	-	north		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797286545	cmd	Luciano	43	40128	dungeon.are	standing	71	0	-	north		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.  Vents in the floor hiss with	-	+
+1797286546	cmd	Luciano	43	40127	dungeon.are	standing	71	0	-	north		You choke and gag on noxious fumes that fill the air. // A furnace-hot vault //   Embers drift past on a hot wind from somewhere deeper.  Every so often	-	+
+1797286547	cmd	Luciano	43	40126	dungeon.are	standing	71	0	-	north		A cavern of ash //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
+1797286548	cmd	Luciano	43	40134	dungeon.are	standing	71	0	-	north		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797286550	cmd	Luciano	43	40134	dungeon.are	standing	71	0	-	cast	'acid blast' foe	Your acid blast does UNSPEAKABLE things to an Efreet! [-271]	-	-
+1797286552	cmd	Luciano	43	40134	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an Efreet! [-125]	-	-
+1797286555	cmd	Luciano	43	40134	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ an Efreet! [-92]	-	-
+1797286558	cmd	Luciano	43	40134	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS an Efreet! [-47]	-	-
+1797286561	cmd	Luciano	43	40134	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast MASSACRES an Efreet! [-49]	-	-
+1797286563	cmd	Luciano	43	40134	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === an Efreet! [-143]	-	-
