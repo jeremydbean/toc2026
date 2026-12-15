@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797369204
+LogO 1797369275
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 11979
+Plyd 12050
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 147 16
-MeleeRatio 1370 147
+SkillDamage 4 150 16
+MeleeRatio 1260 150
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 153 153 0 20802 63 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  158 222 731 766 188 190
+HMV  197 222 733 766 190 190
 NewGold 81
 NewPlat 3
-NewCopp 500
+NewCopp 597
 NewSilv 98
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 175
+AchKills 178
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797369204
+LastOut  1797369275
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -107,9 +107,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1338
-Exp  32545
+Exp  32835
 Act  66812
-AfBy 2097280
+AfBy 18874496
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -146,7 +146,7 @@ Hit   8
 Dam   7
 ACs 63 63 63 63
 Attr 13 13 13 13 13 9
-AMod 4 10 10 3 10 0
+AMod 1 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -154,7 +154,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 222 766 190
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -207,10 +207,11 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  14   8   2  19          0          0
-AffD 'bless'  14   8   3  18          0          0
-AffD 'sanctuary'  27  35   0   0        128          0
-AffD 'haste'  29  35   3   2    2097152          0
+AffD 'weaken'  18   8  -3   1   16777216          0
+AffD 'bless'  14   7   2  19          0          0
+AffD 'bless'  14   7   3  18          0          0
+AffD 'sanctuary'  27  34   0   0        128          0
+AffD 'haste'  29  34   3   2    2097152          0
 End
 
 #O
@@ -1515,21 +1516,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a mana draught~
 Desc A mana draught lies here.~
@@ -1540,6 +1526,39 @@ Cond 100
 Repd 0
 Val  16 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn sash junk~
+ShD  a Battleworn sash~
+Desc A Battleworn sash lies here.~
+Wear -1
+Lev  16
+Cost 81664
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe battleworn sash junk provenance~ a Battleworn sash, item level 16.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369207000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
