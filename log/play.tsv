@@ -59697,3 +59697,15 @@
 1797344594	cmd	DaBot	7	40071	dungeon.are	standing	81	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (10/17 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 5), 5558 experience, 213 quest points.	-	+
 1797344595	cmd	DaBot	7	40072	dungeon.are	standing	81	0	-	east		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.  Stepping	-	+
 1797344597	cmd	DaBot	7	40072	dungeon.are	standing	81	0	-	kill	foe	Your pierce scratches Gorrim the Bone Warden. // Your pierce scratches Gorrim the Bone Warden. // Gorrim the Bone Warden dodges your attack.	-	+
+1797344684	got	DaBot	7	40072	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Gorrim the Bone Warden
+1797344684	got	DaBot	7	40072	dungeon.are	39823	a Plain robe	armor	7	714	autoloot	corpse of Gorrim the Bone Warden
+1797344684	coin	DaBot	7	40072	dungeon.are	+1	loot	autoloot	corpse of Gorrim the Bone Warden	1927
+1797344684	coin	DaBot	7	40072	dungeon.are	+14	loot	(violence)	corpse of Gorrim the Bone Warden	1941
+1797344685	cmd	DaBot	7	40072	dungeon.are	standing	88	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (11/17 cleared), 103 min left. // The stair down is right here: go DOWN. // This run: +2.9 levels (cap 5), 5865 experience, 213 quest points.	-	+
+1797344685	cmd	DaBot	7	40072	dungeon.are	standing	88	0	-	wear	robe	You stop using a sub issue vest. // You wear a Plain robe on your body.	-	-
+1797344685	cmd	DaBot	7	40072	dungeon.are	standing	88	0	-	wear	robe	You do not have that item.	-	-
+1797344686	cmd	DaBot	7	40071	dungeon.are	standing	88	0	-	west		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797344687	laid	-	0	0	-	1010	herb	53	a huckleberry	6404	sea.are	scatter
+1797344687	laid	-	0	0	-	1011	component	72	a minotaur's ear	20538	emerald.are	scatter
+1797344687	cmd	DaBot	7	40079	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797344688	cmd	DaBot	7	40079	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches a beautiful star. // Your pierce grazes a beautiful star. // Your pierce scratches a beautiful star.	-	+
