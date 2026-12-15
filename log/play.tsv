@@ -59183,3 +59183,15 @@
 1797300093	cmd	Luciano	49	40260	dungeon.are	standing	100	0	-	south		A scorched tunnel //   The stink of sulphur hangs heavy here.  The air shimmers with heat, and // every breath burns.	-	+
 1797300114	laid	-	0	0	-	1450	herb	44	a sprig of aconite	19110	rome.are	scatter
 1797300114	laid	-	0	0	-	1451	herb	37	a sprig of catnip	19127	rome.are	scatter
+1797300166	item	Luciano	49	40260	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797300166	item	Luciano	49	40260	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797300166	item	Luciano	49	40260	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797300166	item	Luciano	49	40260	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797300166	laid	-	0	0	-	1452	component	82	a vial of purple worm stinger poison	2444	dresden.are	scatter
+1797300166	cmd	Luciano	49	39800	dungeon.are	standing	100	0	-	cast	'acid blast' foe	They aren't here.	-	-
+1797300168	got	Luciano	49	39800	dungeon.are	16	the guts of Ashwife Morra	food	0	0	get	the floor
+1797300168	got	Luciano	49	39800	dungeon.are	39823	a Keen hauberk of the Hawk	armor	54	29203416	get	the floor
+1797300168	got	Luciano	49	39800	dungeon.are	39822	Grim fist wraps of the Bear	armor	54	29203416	get	the floor
+1797300168	cmd	Luciano	49	39800	dungeon.are	standing	100	0	-	get	all	You get the guts of Ashwife Morra. // You get a Keen hauberk of the Hawk. // You get Grim fist wraps of the Bear.	-	-
+1797300169	cmd	Luciano	49	39801	dungeon.are	standing	100	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
+1797300170	cmd	Luciano	49	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
