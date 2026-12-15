@@ -31617,3 +31617,36 @@
 1797369327	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (20/24 cleared), 135 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797369328	cmd	DaBot	16	40171	dungeon.are	standing	85	0	-	west		A stair going down //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  A narrow	-	+
 1797369329	cmd	DaBot	16	40171	dungeon.are	standing	85	0	-	kill	foe	Your slash devastates Vorgath the Forsaken! [-30] // Your slash decimates Vorgath the Forsaken! [-26] // Your slash scratches Vorgath the Forsaken. [-3]	-	+
+1797369384	got	DaBot	16	40171	dungeon.are	39824	a Stout helm of Breas	armor	16	163328	autoloot	corpse of Vorgath the Forsaken
+1797369384	coin	DaBot	16	40171	dungeon.are	+2	loot	autoloot	corpse of Vorgath the Forsaken	3820561
+1797369384	coin	DaBot	16	40171	dungeon.are	+36	loot	(violence)	corpse of Vorgath the Forsaken	3820597
+1797369384	cmd	DaBot	16	40171	dungeon.are	standing	79	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (21/24 cleared), 134 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797369384	cmd	DaBot	16	40171	dungeon.are	standing	79	0	-	wear	breas	You stop using a Sturdy helm. // You wear a Stout helm of Breas on your head.	-	-
+1797369385	cmd	DaBot	16	40171	dungeon.are	standing	71	0	-	wear	breas	You do not have that item.	-	-
+1797369385	cmd	DaBot	16	40178	dungeon.are	standing	71	0	-	north		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369386	cmd	DaBot	16	40178	dungeon.are	standing	71	0	-	kill	foe	Your slash decimates a mysterious wraith! [-28] // Your slash grazes a mysterious wraith. [-5] // A mysterious wraith parries your attack.	-	-
+1797369396	got	DaBot	16	40178	dungeon.are	39837	a healing draught	potion	16	40832	autoloot	corpse of a mysterious wraith
+1797369396	got	DaBot	16	40178	dungeon.are	39820	a Battleworn shortsword	weapon	16	81664	autoloot	corpse of a mysterious wraith
+1797369396	got	DaBot	16	40178	dungeon.are	39837	a draught of second wind	potion	16	40832	autoloot	corpse of a mysterious wraith
+1797369396	coin	DaBot	16	40178	dungeon.are	+1	loot	autoloot	corpse of a mysterious wraith	3820598
+1797369396	coin	DaBot	16	40178	dungeon.are	+34	loot	(violence)	corpse of a mysterious wraith	3820632
+1797369396	cmd	DaBot	16	40178	dungeon.are	standing	71	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (22/24 cleared), 134 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A stair going down, 1 room away: head south from	-	+
+1797369397	got	DaBot	16	40178	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797369397	cmd	DaBot	16	40178	dungeon.are	standing	71	0	-	get	key	You get a tarnished vault key.	-	-
+1797369398	census	-	0	0	-	herbs=150/150 components=82/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=35 mobs_fought=35 secs=900
+1797369398	cmd	DaBot	16	40166	dungeon.are	standing	71	0	-	east		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1797369399	cmd	DaBot	16	40167	dungeon.are	standing	71	0	-	east		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797369401	cmd	DaBot	16	40174	dungeon.are	standing	71	0	-	south		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369402	cmd	DaBot	16	40174	dungeon.are	standing	71	0	-	unlock	east	*Click*	-	-
+1797369402	cmd	DaBot	16	40174	dungeon.are	standing	71	0	-	open	east	Ok.	-	-
+1797369402	cmd	DaBot	16	40175	dungeon.are	standing	71	0	-	east		A sealed burial vault //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.  An iron-bound chest	-	+
+1797369404	cmd	DaBot	16	40175	dungeon.are	standing	71	0	-	open	chest	It's already open.	-	-
+1797369404	got	DaBot	16	40175	dungeon.are	39830	a mantle of Valhalla	armor	15	153120	get	an iron-bound chest
+1797369404	coin	DaBot	16	40175	dungeon.are	+229600	loot	get	an iron-bound chest	4050232
+1797369404	cmd	DaBot	16	40175	dungeon.are	standing	71	0	-	get	all chest	You get a mantle of Valhalla from an iron-bound chest. // Upgrade: +4% damage per round over a Sound cloak. // You get 2296 silver coins from an iron-bound chest.	-	-
+1797369404	cmd	DaBot	16	40175	dungeon.are	standing	71	0	-	wear	valhalla	You stop using a Sound cloak. // You wear a mantle of Valhalla about your body.	-	-
+1797369405	cmd	DaBot	16	40174	dungeon.are	standing	71	0	-	west		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369407	cmd	DaBot	16	40167	dungeon.are	standing	71	0	-	north		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797369408	cmd	DaBot	16	40162	dungeon.are	standing	71	0	-	north		A low vaulted crypt //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797369409	cmd	DaBot	16	40162	dungeon.are	standing	71	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797369411	cmd	DaBot	16	40162	dungeon.are	standing	71	0	-	kill	foe	Your slash scratches a champion dark apparition. [-2] // Your slash grazes a champion dark apparition. [-7] // Your slash grazes a champion dark apparition. [-6]	-	+
