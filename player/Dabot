@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797344576
+LogO 1797344632
 Vers 4
 Prom ~
 Race human~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 1067
+Plyd 1123
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 32 7
-MeleeRatio 1245 32
+SkillDamage 4 34 7
+MeleeRatio 1212 34
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
 DRenown 34 34 0 20802 4 0 1 0 0 20802 2972 4 6 1 0 1 5 1 2 25 25 11 4 0 -
-HMV  75 92 207 443 136 136
+HMV  81 92 208 443 136 136
 NewGold 0
 NewPlat 0
-NewCopp 402
+NewCopp 426
 NewSilv 15
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 41
+AchKills 43
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -74,7 +74,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797344576
+LastOut  1797344632
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -86,7 +86,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 223
-Exp  15328
+Exp  15558
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -134,7 +134,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 92 443 136
-Cond 0 35 35
+Cond 0 34 34
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -187,9 +187,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'   3  10 -20  17          0          0
-AffD 'sanctuary'  27  45   0   0        128          0
-AffD 'haste'  28  45   3   2    2097152          0
+AffD 'armor'   3   9 -20  17          0          0
+AffD 'sanctuary'  27  44   0   0        128          0
+AffD 'haste'  28  44   3   2    2097152          0
 End
 
 #O
@@ -199,7 +199,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 183 0 0
+Val  0 0 182 0 0
 End
 
 #O
