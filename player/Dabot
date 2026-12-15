@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797375718
+LogO 1797375763
 Vers 4
 Prom ~
 Race human~
@@ -24,26 +24,26 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 23
+Levl 24
 Tru  70
-Plyd 18493
+Plyd 18538
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 281 23
-MeleeRatio 1886 281
+SkillDamage 4 284 23
+MeleeRatio 1897 284
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 192 192 0 20802 102 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  324 324 741 1022 216 232
+HMV  312 338 741 1058 212 238
 NewGold 29
 NewPlat 14
-NewCopp 1713
+NewCopp 1807
 NewSilv 94
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 310
+AchKills 312
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,7 +106,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797375718
+LastOut  1797375763
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -118,7 +118,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2201
-Exp  47788
+Exp  48116
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -148,8 +148,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 97
-Trai 29
+Prac 101
+Trai 30
 Tutorial 1 1877823
 TutSchool 1
 Save  -2
@@ -165,7 +165,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 324 1019 232
+HMVP 338 1055 238
 Cond 0 22 22
 Alias / who~
 Sk 100 'earthquake'
@@ -2411,6 +2411,25 @@ Val  3 3 3 3 0
 ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 23.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375547000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain cuff common~
+ShD  a Plain cuff~
+Desc A Plain cuff lies here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain cuff common provenance~ a Plain cuff, item level 23.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375718000.
 ~
 End
 

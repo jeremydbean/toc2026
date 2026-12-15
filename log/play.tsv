@@ -33410,3 +33410,18 @@
 1797375718	cmd	DaBot	23	40097	dungeon.are	standing	99	0	-	dungeon		The Rift Below (Hard), floor 4 of 5 at level 23 (1/18 cleared), 125 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4337 experience, 216 quest points.	-	+
 1797375719	cmd	DaBot	23	40096	dungeon.are	standing	99	0	-	south		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
 1797375720	cmd	DaBot	23	40096	dungeon.are	standing	99	0	-	kill	foe	Your slash mauls An insubstantial ghost. [-24] // An insubstantial ghost dodges your attack. // Your slash scratches An insubstantial ghost. [-2]	-	-
+1797375739	coin	DaBot	23	40096	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	14301159
+1797375739	coin	DaBot	23	40096	dungeon.are	+48	loot	(violence)	corpse of An insubstantial ghost	14301207
+1797375739	cmd	DaBot	23	40096	dungeon.are	standing	95	0	-	dungeon		The Rift Below (Hard), floor 4 of 5 at level 23 (2/18 cleared), 125 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4447 experience, 216 quest points.	-	+
+1797375740	cmd	DaBot	23	40095	dungeon.are	standing	95	0	-	west		A room that folds in on itself //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797375742	cmd	DaBot	23	40096	dungeon.are	standing	95	0	-	east		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797375743	cmd	DaBot	23	40096	dungeon.are	standing	95	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797375745	cmd	DaBot	23	40095	dungeon.are	standing	95	0	-	west		A room that folds in on itself //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797375746	cmd	DaBot	23	40095	dungeon.are	standing	95	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797375748	cmd	DaBot	23	40095	dungeon.are	standing	95	0	-	kill	foe	Your slash DISMEMBERS An insubstantial ghost! [-46] // Your slash wounds An insubstantial ghost. [-19] // Your slash injures An insubstantial ghost. [-16]	-	+
+1797375763	level	DaBot	24	40095	dungeon.are	23	24	W	0	48116	508	(violence)
+1797375763	coin	DaBot	24	40095	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	14301208
+1797375763	coin	DaBot	24	40095	dungeon.are	+50	loot	(violence)	corpse of An insubstantial ghost	14301258
+1797375763	cmd	DaBot	24	40095	dungeon.are	standing	92	0	-	dungeon		The Rift Below (Hard), floor 4 of 5 at level 23 (3/20 cleared), 125 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4565 experience, 216 quest points.	-	+
+1797375763	cmd	DaBot	24	40095	dungeon.are	standing	92	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision          10 mana  	-	+
+1797375764	cmd	DaBot	24	40095	dungeon.are	standing	92	0	-	kill	foe	Your slash MUTILATES The guardian! [-37] // The guardian dodges your attack. // The guardian dodges your attack.	-	-
