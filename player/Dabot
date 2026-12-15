@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797359446
+LogO 1797359495
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2221
+Plyd 2270
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 53 9
-MeleeRatio 1158 53
+SkillDamage 4 54 9
+MeleeRatio 1174 54
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  115 120 256 513 148 148
+HMV  86 120 259 513 148 148
 NewGold 1
 NewPlat 0
-NewCopp 83
+NewCopp 108
 NewSilv 79
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 62
+AchKills 63
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -88,8 +88,8 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797359446
-Rested 72 0
+LastOut  1797359495
+Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
 SesDur   1818
@@ -100,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 592
-Exp  18943
+Exp  19160
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 120 513 148
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -218,9 +218,9 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'   9   1   0   0          0          0
-AffD 'haste'  25  25   3   2    2097152          0
-AffD 'sanctuary'  22  25   0   0        128          0
+AffD 'poison'   9   0   0   0          0          0
+AffD 'haste'  24  24   3   2    2097152          0
+AffD 'sanctuary'  22  24   0   0        128          0
 End
 
 #O
@@ -230,7 +230,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 163 0 0
+Val  0 0 162 0 0
 End
 
 #O
@@ -815,6 +815,21 @@ Cond 100
 Repd 0
 Val  9 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
