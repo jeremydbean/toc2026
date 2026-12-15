@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797376153
+LogO 1797376193
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 18928
+Plyd 18968
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 302 24
-MeleeRatio 1721 302
+SkillDamage 4 303 25
+MeleeRatio 1661 303
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  338 352 653 1092 235 244
+HMV  351 352 657 1092 234 244
 NewGold 29
 NewPlat 14
-NewCopp 2696
-NewSilv 7137
+NewCopp 2788
+NewSilv 14180
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 330
+AchKills 332
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797376153
+LastOut  1797376193
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -119,7 +119,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2386
-Exp  50091
+Exp  50191
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 352 1092 244
-Cond 0 16 16
+Cond 0 15 15
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,8 +233,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  24   5   0   0        128          0
-AffD 'haste'  24   4   2   2    2097152          0
+AffD 'sanctuary'  24   4   0   0        128          0
+AffD 'haste'  24   3   2   2    2097152          0
 End
 
 #O
@@ -2658,6 +2658,40 @@ Val  2 2 2 2 0
 ExDe cracked signet junk provenance~ a Cracked signet, item level 23.
 Quality: junk; made for a thief.
 Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375707001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound circlet common~
+ShD  a Sound circlet~
+Desc A Sound circlet lies here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound circlet common provenance~ a Sound circlet, item level 23.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375707000.
 ~
 End
 
