@@ -59370,3 +59370,5 @@
 1797343742	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	skill self regular 100	DaBot regular skills set to 100 (48 skills).	-	-
 1797343743	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
 1797343744	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate       n/a       // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797343760	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	char self 	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1797343768	cmd	DaBot	5	40005	dungeon.are	standing	100	21	-	set	char self items 1500	Set DaBot's carry item limit to 1500.	-	-

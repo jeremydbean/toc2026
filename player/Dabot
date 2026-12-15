@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797343712
+LogO 1797343768
 Vers 4
 Prom ~
 Race human~
@@ -25,10 +25,11 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 203
+Plyd 259
 ListRemorts ~
 NumRemorts 0
 Note 0
+CarryN 1500
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
@@ -64,7 +65,7 @@ Achv weapons-5 1797343611
 Achv funny-sleepwalk 1797343658
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797343712
+LastOut  1797343768
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -125,23 +126,11 @@ LLev 0
 HMVP 64 371 124
 Cond 0 48 48
 Alias / who~
-Sk 100 'armor'
-Sk 100 'burning hands'
-Sk 100 'chill touch'
-Sk 100 'detect invis'
 Sk 100 'earthquake'
-Sk 100 'faerie fire'
-Sk 100 'fly'
-Sk 100 'giant strength'
 Sk 100 'harm'
-Sk 100 'identify'
 Sk 100 'infravision'
-Sk 100 'lightning bolt'
-Sk 100 'magic missile'
 Sk 100 'major globe'
 Sk 100 'plague'
-Sk 100 'refresh'
-Sk 100 'shield'
 Sk 100 'vortex'
 Sk 100 'ventriloquate'
 Sk 100 'axe'
@@ -149,18 +138,39 @@ Sk 100 'dagger'
 Sk 100 'flail'
 Sk 100 'mace'
 Sk 100 'polearm'
+Sk 100 'shield block'
 Sk 100 'spear'
 Sk 100 'sword'
 Sk 100 'whip'
 Sk 100 'archery'
+Sk 100 'bash'
+Sk 100 'berserk'
+Sk 100 'danger sense'
+Sk 100 'destruction'
+Sk 100 'dirt kicking'
+Sk 100 'disarm'
+Sk 100 'heroic grip'
+Sk 100 'dodge'
+Sk 100 'enhanced damage'
+Sk 100 'hand to hand'
+Sk 100 'kick'
+Sk 100 'parry'
+Sk 100 'rescue'
+Sk 100 'second attack'
+Sk 100 'third attack'
 Sk 100 'despair'
+Sk 100 'fast healing'
+Sk 100 'door bash'
 Sk 100 'ride'
-Sk 100 'scribe'
 Sk 100 'shove'
-Sk 100 'scrolls'
-Sk 100 'wands'
 Sk 100 'recall'
-Sk 100 'mana ward'
+Sk 100 'smite'
+Sk 100 'provoke'
+Sk 100 'hamstring'
+Sk 100 'sweeping strike'
+Sk 100 'bulwark'
+Sk 100 'headsman's blow'
+Sk 100 'throat jab'
 Sk 100 'lure'
 Sk 100 'disguise'
 Sk 100 'smoke cloud'
