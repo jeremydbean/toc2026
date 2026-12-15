@@ -30950,3 +30950,26 @@
 1797367795	cmd	DaBot	11	40003	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (2/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 265 experience, 0 quest points.	-	+
 1797367796	cmd	DaBot	11	40004	dungeon.are	standing	100	0	-	west		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
 1797367798	cmd	DaBot	11	40004	dungeon.are	standing	100	0	-	kill	foe	Your slash scratches the red bat. [-1] // Your slash scratches the red bat. [-4] // The red bat parries your attack.	-	+
+1797367810	got	DaBot	11	40004	dungeon.are	39829	a Plain shield	armor	11	56144	autoloot	corpse of the red bat
+1797367810	coin	DaBot	11	40004	dungeon.are	+1	loot	autoloot	corpse of the red bat	1416729
+1797367810	coin	DaBot	11	40004	dungeon.are	+22	loot	(violence)	corpse of the red bat	1416751
+1797367810	cmd	DaBot	11	40004	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (3/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 408 experience, 0 quest points.	-	+
+1797367811	cmd	DaBot	11	40004	dungeon.are	standing	100	0	-	wear	shield	You stop using a Sturdy shield. // You wear a Plain shield as a shield.	-	-
+1797367811	cmd	DaBot	11	40005	dungeon.are	standing	100	0	-	west		A row of empty niches //   Water drips from the ceiling and pools between the flagstones.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1797367813	cmd	DaBot	11	40005	dungeon.are	standing	100	0	-	kill	foe	Your slash misses the bat. [-0] // Your slash misses the bat. [-0] // Your slash hits the bat. [-10]	-	-
+1797367822	got	DaBot	11	40005	dungeon.are	39832	a Plain bracer	armor	11	56144	autoloot	corpse of the bat
+1797367822	coin	DaBot	11	40005	dungeon.are	+1	loot	autoloot	corpse of the bat	1416752
+1797367822	coin	DaBot	11	40005	dungeon.are	+16	loot	(violence)	corpse of the bat	1416768
+1797367822	cmd	DaBot	11	40005	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (4/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 508 experience, 0 quest points.	-	+
+1797367823	cmd	DaBot	11	40006	dungeon.are	standing	100	0	-	west		A trapped corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  Old	-	+
+1797367825	cmd	DaBot	11	40006	dungeon.are	standing	99	0	-	kill	foe	Your slash misses the centipede. [-0] // Your slash scratches the centipede. [-1] // Your slash injures the centipede. [-15]	-	-
+1797367834	coin	DaBot	11	40006	dungeon.are	+1	loot	autoloot	corpse of the centipede	1416769
+1797367834	coin	DaBot	11	40006	dungeon.are	+18	loot	(violence)	corpse of the centipede	1416787
+1797367834	cmd	DaBot	11	40006	dungeon.are	standing	99	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (5/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 610 experience, 0 quest points.	-	+
+1797367835	cmd	DaBot	11	40007	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A row of empty niches	-	+
+1797367837	cmd	DaBot	11	40007	dungeon.are	standing	98	0	-	kill	foe	Your slash grazes a bat. [-6] // Your slash scratches a bat. [-3] // Your slash misses a bat. [-0]	-	+
+1797367855	coin	DaBot	11	40007	dungeon.are	+1	loot	autoloot	corpse of a bat	1416788
+1797367855	coin	DaBot	11	40007	dungeon.are	+22	loot	(violence)	corpse of a bat	1416810
+1797367855	cmd	DaBot	11	40007	dungeon.are	standing	97	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (6/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 753 experience, 0 quest points.	-	+
+1797367857	cmd	DaBot	11	40008	dungeon.are	standing	97	0	-	west		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797367858	cmd	DaBot	11	40008	dungeon.are	standing	97	0	-	kill	foe	Your slash hits the Ghost. [-12] // Your slash hits the Ghost. [-9] // Your slash scratches the Ghost. [-3]	-	-
