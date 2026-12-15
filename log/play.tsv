@@ -59320,3 +59320,10 @@
 1797343638	cmd	DaBot	5	3700	school.are	standing	100	19	-	advance	self 5	DaBot is now level 5. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/31 hp, 68/168 m, 6/106 end 4/9 prac.	-	+
 1797343642	area	DaBot	5	39800	dungeon.are	school.are	dungeon.are	116	goto
 1797343642	cmd	DaBot	5	39800	dungeon.are	standing	31	1	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797343646	cmd	DaBot	5	40000	dungeon.are	standing	31	17	-	dungeon	start	Found for you: a Sturdy mantle. // About the same as an empty slot. // Hollis Vane unlocks the grille.  "The Hollow Between," he says.	-	+
+1797343647	cmd	DaBot	5	40000	dungeon.are	standing	31	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797343647	cmd	DaBot	5	40000	dungeon.are	standing	31	0	-	spells		Level  1: magic missile        16 mana  ventriloquate        16 mana   // Level  3: armor                25 mana   // Level  4: chill touch          33 mana  	-	+
+1797343648	cmd	DaBot	5	40000	dungeon.are	standing	31	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (0/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 5), 0 experience, 0 quest points.	-	+
+1797343649	cmd	DaBot	5	40000	dungeon.are	standing	31	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797343651	cmd	DaBot	5	40000	dungeon.are	standing	31	0	-	sleep		You go to sleep.	-	-
+1797343657	cmd	DaBot	5	40000	dungeon.are	sleeping	31	0	-	title	is a testing bot. [*AFK*]	Ok.	-	-
