@@ -33224,3 +33224,14 @@
 1797375088	cmd	DaBot	22	40042	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1797375090	cmd	DaBot	22	40043	dungeon.are	standing	100	0	-	east		A stair of floating stones //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.  Stepping	-	+
 1797375091	cmd	DaBot	22	40043	dungeon.are	standing	100	0	-	kill	foe	Your slash wounds Warrick the Bitter. [-18] // Your slash hits Warrick the Bitter. [-9] // Warrick the Bitter dodges your attack.	-	+
+1797375174	got	DaBot	22	40043	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Warrick the Bitter
+1797375174	got	DaBot	22	40043	dungeon.are	39826	Gloomstride boots	armor	22	898304	autoloot	corpse of Warrick the Bitter
+1797375174	coin	DaBot	22	40043	dungeon.are	+2	loot	autoloot	corpse of Warrick the Bitter	14300102
+1797375174	coin	DaBot	22	40043	dungeon.are	+50	loot	(violence)	corpse of Warrick the Bitter	14300152
+1797375174	cmd	DaBot	22	40043	dungeon.are	standing	94	0	-	dungeon		The Rift Below (Hard), floor 2 of 5 at level 22 (6/23 cleared), 134 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 1904 experience, 0 quest points.	-	+
+1797375176	cmd	DaBot	22	40060	dungeon.are	standing	94	0	-	down		Found for you: a Sturdy band. // Not an upgrade: -3% damage per round over a signet of Draga. // Floor 3 of 5.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797375177	cmd	DaBot	22	40061	dungeon.are	standing	94	0	-	east		A forgotten shrine //   Beyond the edge of the floor there is nothing at all, not even darkness. // The air tastes of metal and of nothing, both at once.  A shrine of pale	-	+
+1797375178	cmd	DaBot	22	40061	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797375180	cmd	DaBot	22	40062	dungeon.are	standing	94	0	-	south		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
+1797375181	cmd	DaBot	22	40063	dungeon.are	standing	94	0	-	south		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.  The stones here crumble into the	-	+
+1797375182	cmd	DaBot	22	40063	dungeon.are	standing	93	0	-	kill	foe	Your slash MUTILATES a Shadow Daemon! [-39] // A Shadow Daemon parries your attack. // A Shadow Daemon parries your attack.	-	+
