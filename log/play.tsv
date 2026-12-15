@@ -59203,3 +59203,9 @@
 1797300174	cmd	Luciano	49	2419	dummy.are	standing	100	0	-	cast	'acid blast' foe	They aren't here.	-	-
 1797300211	laid	-	0	0	-	1454	herb	46	a juniper berry	20511	emerald.are	scatter
 1797300211	laid	-	0	0	-	1455	herb	46	a juniper berry	20505	emerald.are	scatter
+1797300239	cmd	Luciano	49	2419	dummy.are	standing	100	0	-	look		The Training Yard //   A square of hard-packed earth beneath the great oak, south of the // entrance to the Hall of Heroes, walled on every side and with room in it	-	+
+1797300242	area	Luciano	49	4649	dresden.are	dummy.are	dresden.are	69	north
+1797300242	cmd	Luciano	49	4649	dresden.are	standing	100	0	-	north		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797300244	cmd	Luciano	49	4649	dresden.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797300245	area	Luciano	49	39800	dungeon.are	dresden.are	dungeon.are	3	east
+1797300245	cmd	Luciano	49	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
