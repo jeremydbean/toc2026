@@ -59549,3 +59549,13 @@
 1797344136	cmd	DaBot	6	40030	dungeon.are	standing	90	0	-	down		Found for you: a Champion's cape. // About the same as a Sturdy mantle. // Found for you: a Keen signet.	-	+
 1797344137	cmd	DaBot	6	40030	dungeon.are	standing	90	0	-	wear	signet	You do not have that item.	-	-
 1797344138	cmd	DaBot	6	40031	dungeon.are	standing	90	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1797344139	cmd	DaBot	6	40032	dungeon.are	standing	90	0	-	east		A shard of drifting rock //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797344140	cmd	DaBot	6	40032	dungeon.are	standing	90	0	-	kill	foe	Your pierce scratches a shadow. // Your pierce scratches a shadow. // Your pierce scratches a shadow.	-	+
+1797344141	coin	DaBot	6	40032	dungeon.are	+2	loot	autoloot	corpse of a shadow	1673
+1797344141	coin	DaBot	6	40032	dungeon.are	+4	loot	(violence)	corpse of a shadow	1677
+1797344143	cmd	DaBot	6	40032	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 6 (1/17 cleared), 112 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797344143	cmd	DaBot	6	40032	dungeon.are	standing	90	0	-	kill	foe	Your pierce scratches A githyanki guardian. // Your pierce scratches A githyanki guardian. // Your pierce scratches A githyanki guardian.	-	-
+1797344159	coin	DaBot	6	40032	dungeon.are	+2	loot	autoloot	corpse of A githyanki guardian	1679
+1797344159	coin	DaBot	6	40032	dungeon.are	+12	loot	(violence)	corpse of A githyanki guardian	1691
+1797344159	cmd	DaBot	6	40032	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 6 (2/17 cleared), 112 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797344160	cmd	DaBot	6	40032	dungeon.are	standing	90	0	-	kill	foe	Your pierce scratches A githyanki warrior. // Your pierce scratches A githyanki warrior. // Your pierce scratches A githyanki warrior.	-	-
