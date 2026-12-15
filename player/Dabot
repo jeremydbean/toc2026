@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378328
+LogO 1797378390
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 21103
+Plyd 21165
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 30 328 26
-MeleeRatio 1402 328
+SkillDamage 27 329 27
+MeleeRatio 1375 329
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  361 389 918 1162 256 256
+HMV  343 389 920 1162 256 256
 NewGold 24
 NewPlat 27
-NewCopp 289
+NewCopp 348
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 357
+AchKills 358
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378328
+LastOut  1797378390
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  54040
+Exp  54158
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 381 1162 256
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,8 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  26   6   3   2    2097152          0
-AffD 'sanctuary'  25   1   0   0        128          0
+AffD 'haste'  26   5   3   2    2097152          0
+AffD 'sanctuary'  25   0   0   0        128          0
 End
 
 #O
@@ -2303,6 +2303,27 @@ Val  5 5 5 5 0
 ExDe sound bracer common provenance~ a Sound bracer, item level 26.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378304000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name boots valhalla magic~
+ShD  boots of Valhalla~
+Desc Boots of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  27
+Cost 551232
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 27 -1 1 19 0 0
+ExDe boots valhalla magic provenance~ boots of Valhalla, item level 27.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378364000.
 ~
 End
 
