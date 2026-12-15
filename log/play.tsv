@@ -32061,3 +32061,17 @@
 1797372060	coin	DaBot	18	40225	dungeon.are	+40	loot	(violence)	corpse of the putrid zombie	4311698
 1797372060	cmd	DaBot	18	40225	dungeon.are	standing	70	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (2/27 cleared), 89 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.0 levels (cap 0), 6023 experience, 455 quest points.	-	+
 1797372061	cmd	DaBot	18	40226	dungeon.are	standing	70	0	-	east		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797372062	cmd	DaBot	18	40225	dungeon.are	standing	70	0	-	west		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797372064	cmd	DaBot	18	40225	dungeon.are	standing	70	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797372066	cmd	DaBot	18	40224	dungeon.are	standing	70	0	-	north		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.  A faint draught stirs along	-	+
+1797372067	cmd	DaBot	18	40224	dungeon.are	standing	70	0	-	kill	foe	A Lost Soul parries your attack. // Your slash maims a Lost Soul! [-35]	-	-
+1797372090	got	DaBot	18	40224	dungeon.are	39820	a Superior broadsword of the Abyss	weapon	18	183744	autoloot	corpse of a Lost Soul
+1797372090	got	DaBot	18	40224	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of a Lost Soul
+1797372090	coin	DaBot	18	40224	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	4311699
+1797372090	coin	DaBot	18	40224	dungeon.are	+40	loot	(violence)	corpse of a Lost Soul	4311739
+1797372090	cmd	DaBot	18	40224	dungeon.are	standing	62	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (3/27 cleared), 89 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 0), 6123 experience, 455 quest points.	-	+
+1797372090	cmd	DaBot	18	40224	dungeon.are	standing	62	0	-	wear	abyss	You stop using a Keen war axe of Mahn-Tor. // You wield a Superior broadsword of the Abyss. // A Superior broadsword of the Abyss feels like a part of you!	-	-
+1797372091	cmd	DaBot	18	40223	dungeon.are	standing	62	0	-	west		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Candle // stubs line a ledge, every one burned to the stone.  Old pressure plates	-	+
+1797372093	cmd	DaBot	18	40223	dungeon.are	standing	60	0	-	kill	foe	The vampire parries your attack. // Your slash MASSACRES The vampire! [-52] // The vampire parries your attack.	-	-
+1797372098	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=2 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=4 secs=900
+1797372098	tutorial	-	0	0	-	shown move=0 sign=0 consider=0 item=0 wear=0 fight=0 kill=0 death=0 level=0 walkto=0 guild=0 guild-remind=0 guild-auto=0 pkill=1 door=0 hunger=0 stash=0 quest=0 help=0 oracle=0 diploma=0	next=0 on=0 off=0 completed=0 school=0

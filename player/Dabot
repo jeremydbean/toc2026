@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797372056
+LogO 1797372096
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 14831
+Plyd 14871
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 187 18
-MeleeRatio 1378 187
+SkillDamage 4 189 18
+MeleeRatio 1449 189
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  194 277 840 840 202 202
+HMV  180 277 840 840 202 202
 NewGold 81
 NewPlat 3
-NewCopp 1957
+NewCopp 2039
 NewSilv 4997
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 215
+AchKills 217
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797372056
+LastOut  1797372096
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -110,7 +110,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  37090
+Exp  37290
 Act  66812
 Comm 24576
 Mounted 0
@@ -143,8 +143,8 @@ Prac 77
 Trai 24
 Tutorial 1 1615679
 TutSchool 1
-Alig  0
-Hit   10
+Alig  -6
+Hit   9
 Dam   7
 ACs 69 69 69 69
 Attr 13 13 13 13 13 9
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 251 840 202
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -209,8 +209,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  18   9   2  19          0          0
-AffD 'bless'  18   9   3  18          0          0
+AffD 'bless'  18   8   2  19          0          0
+AffD 'bless'  18   8   3  18          0          0
 End
 
 #O
@@ -925,7 +925,7 @@ Name keen war axe mahn-tor magic~
 ShD  a Keen war axe of Mahn-Tor~
 Desc A Keen war axe of Mahn-Tor lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  12
 Cost 122496
 Cond 100
@@ -2308,6 +2308,58 @@ Cond 100
 Repd 0
 Val  18 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name moth-eaten hood junk~
+ShD  a Moth-eaten hood~
+Desc A Moth-eaten hood lies here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe moth-eaten hood junk provenance~ a Moth-eaten hood, item level 18.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372060000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name superior broadsword abyss magic~
+ShD  a Superior broadsword of the Abyss~
+Desc A Superior broadsword of the Abyss lies here.~
+ExtF 64
+Wear 16
+Lev  18
+Cost 183744
+Cond 100
+Repd 0
+Val  1 2 14 3 4
+ExDe superior broadsword abyss magic provenance~ a Superior broadsword of the Abyss, item level 18.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372090000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
