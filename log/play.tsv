@@ -33001,3 +33001,36 @@
 1797374703	cmd	DaBot	21	40282	dungeon.are	standing	28	0	-	south		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
 1797374704	cmd	DaBot	21	40301	dungeon.are	standing	28	0	-	west		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
 1797374706	cmd	DaBot	21	40301	dungeon.are	standing	28	0	-	sleep		You go to sleep.	-	-
+1797374770	cmd	DaBot	21	40301	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797374771	cmd	DaBot	21	40302	dungeon.are	standing	100	0	-	north		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797374772	cmd	DaBot	21	40303	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797374774	cmd	DaBot	21	40302	dungeon.are	standing	100	0	-	south		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797374775	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	south		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
+1797374776	cmd	DaBot	21	40300	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797374777	cmd	DaBot	21	40299	dungeon.are	standing	100	0	-	south		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797374779	cmd	DaBot	21	40298	dungeon.are	standing	100	0	-	south		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797374780	cmd	DaBot	21	40297	dungeon.are	standing	100	0	-	east		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797374781	cmd	DaBot	21	40296	dungeon.are	standing	100	0	-	south		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797374782	cmd	DaBot	21	40295	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797374784	cmd	DaBot	21	40294	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797374785	cmd	DaBot	21	40293	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797374786	cmd	DaBot	21	40292	dungeon.are	standing	100	0	-	north		The burial throne //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
+1797374798	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1797374802	achieved	DaBot	21	40292	dungeon.are	hard-first	20	465	(violence)
+1797374802	achieved	DaBot	21	40292	dungeon.are	solo-hard	50	515	(violence)
+1797374802	achieved	DaBot	21	40292	dungeon.are	grew-down	15	530	(violence)
+1797374802	got	DaBot	21	40292	dungeon.are	39833	Ashloop, a ring	armor	21	857472	autoloot	corpse of Dunmarrow the Unburied
+1797374802	got	DaBot	21	40292	dungeon.are	39827	Keen gauntlets of Valhalla	armor	21	428736	autoloot	corpse of Dunmarrow the Unburied
+1797374802	got	DaBot	21	40292	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of Dunmarrow the Unburied
+1797374802	coin	DaBot	21	40292	dungeon.are	+2	loot	autoloot	corpse of Dunmarrow the Unburied	6030123
+1797374802	coin	DaBot	21	40292	dungeon.are	+46	loot	(violence)	corpse of Dunmarrow the Unburied	6030169
+1797374802	cmd	DaBot	21	40292	dungeon.are	standing	82	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (25/25 cleared), 44 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This run: +6.3 levels (cap 0), 12694 experience, 647 quest points	-	+
+1797374802	cmd	DaBot	21	40292	dungeon.are	standing	82	0	-	wear	ring	You stop using a Battleworn ring. // You wear Ashloop, a ring on your left finger.	-	-
+1797374803	cmd	DaBot	21	40292	dungeon.are	standing	82	0	-	wear	ring	You stop using Ashloop, a ring. // You wear a ring on your left finger.	-	-
+1797374803	item	DaBot	21	40292	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797374803	item	DaBot	21	40292	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=22 cond=100 inside=0	dungeon
+1797374803	item	DaBot	21	40292	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797374803	item	DaBot	21	40292	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797374803	item	DaBot	21	40292	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797374803	cmd	DaBot	21	39800	dungeon.are	standing	82	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797374803	cmd	DaBot	21	39800	dungeon.are	standing	82	0	-	dungeon	leave	You are not in a dungeon.	-	-
