@@ -2,13 +2,13 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797343688
+LogO 1797343712
 Vers 4
 Prom ~
 Race human~
 Sex  1
-Cla  0
-Gui  11
+Cla  3
+Gui  3
 Psionic  0
 PsiGrant 0
 PsiSpec ~
@@ -25,7 +25,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 179
+Plyd 203
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -33,7 +33,7 @@ Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
 DRenown 0 0 0 20802 0 0 0 0 0 20802 2972 0 6 1 0 1 5 0 2 25 1 11 4 0 -
-HMV  63 64 247 371 119 124
+HMV  64 64 184 371 124 124
 NewGold 0
 NewPlat 0
 NewCopp 6
@@ -64,7 +64,7 @@ Achv weapons-5 1797343611
 Achv funny-sleepwalk 1797343658
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797343688
+LastOut  1797343712
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -107,9 +107,8 @@ Color 18 12
 Pos  8
 Prac 22
 Trai 8
-Tutorial 1 1083199
+Tutorial 1 1607487
 TutSchool 1
-TutPending 524288
 Save  -1
 Alig  0
 Hit   2
@@ -124,7 +123,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 64 371 124
-Cond 0 100 100
+Cond 0 48 48
 Alias / who~
 Sk 100 'armor'
 Sk 100 'burning hands'
@@ -168,10 +167,10 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'poison'   5   2   0   0          0          0
-AffD 'armor'   5  24 -20  17          0          0
-AffD 'sanctuary'  30  59   0   0        128          0
-AffD 'haste'  30  59   3   2    2097152          0
+AffD 'poison'   5   1   0   0          0          0
+AffD 'armor'   5  23 -20  17          0          0
+AffD 'sanctuary'  30  58   0   0        128          0
+AffD 'haste'  30  58   3   2    2097152          0
 End
 
 #O
@@ -181,7 +180,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 197 0 0
+Val  0 0 196 0 0
 End
 
 #O

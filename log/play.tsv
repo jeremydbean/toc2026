@@ -59355,3 +59355,8 @@
 1797343691	cmd	DaBot	5	40005	dungeon.are	fighting	98	0	fight	cast	'chill touch'	The master mindflayer turns blue and shivers. // Your chilling touch grazes the master mindflayer.	-	-
 1797343695	cmd	DaBot	5	40005	dungeon.are	fighting	98	0	fight	peace		All is peaceful.	-	-
 1797343695	cmd	DaBot	5	40005	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 100 experience, 0 quest points.	-	+
+1797343701	cmd	DaBot	5	40005	dungeon.are	standing	98	14	-	set	char self class warrior	Your Class is now warrior.	-	-
+1797343705	cmd	DaBot	5	40005	dungeon.are	standing	98	14	-	set	char self guild warrior	Your Guild is now warrior.	-	-
+1797343711	cmd	DaBot	5	40005	dungeon.are	standing	98	0	-	set	skill self	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797343712	laid	-	0	0	-	871	herb	49	a pomegranate	20155	prison.are	scatter
+1797343712	laid	-	0	0	-	872	component	85	a vial of crushed tarrasque scale	15209	campus.are	scatter
