@@ -31157,3 +31157,25 @@
 1797368235	cmd	DaBot	13	40050	dungeon.are	standing	76	0	-	get	all chest	You get an amulet of the Ox from an iron-bound chest. // About the same as an empty slot. // You get 1837 silver coins from an iron-bound chest.	-	-
 1797368237	cmd	DaBot	13	40049	dungeon.are	standing	76	0	-	west		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
 1797368238	cmd	DaBot	13	40048	dungeon.are	standing	76	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1797368240	cmd	DaBot	13	40048	dungeon.are	standing	76	0	-	kill	foe	Your slash hits the black bat. [-11] // Your slash scratches the black bat. [-2] // Your slash scratches the black bat. [-2]	-	+
+1797368243	got	DaBot	13	40048	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of the black bat
+1797368243	coin	DaBot	13	40048	dungeon.are	+1	loot	autoloot	corpse of the black bat	1953070
+1797368243	coin	DaBot	13	40048	dungeon.are	+18	loot	(violence)	corpse of the black bat	1953088
+1797368243	cmd	DaBot	13	40048	dungeon.are	standing	76	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (9/17 cleared), 112 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368244	cmd	DaBot	13	40047	dungeon.are	standing	76	0	-	east		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797368245	cmd	DaBot	13	40047	dungeon.are	standing	76	0	-	kill	foe	Your slash wounds the Ghost. [-17] // The Ghost dodges your attack. // Your slash grazes the Ghost. [-8]	-	-
+1797368252	got	DaBot	13	40047	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of the Ghost
+1797368252	coin	DaBot	13	40047	dungeon.are	+1	loot	autoloot	corpse of the Ghost	1953089
+1797368252	coin	DaBot	13	40047	dungeon.are	+24	loot	(violence)	corpse of the Ghost	1953113
+1797368252	cmd	DaBot	13	40047	dungeon.are	standing	76	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (10/17 cleared), 112 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797368253	cmd	DaBot	13	40046	dungeon.are	standing	76	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1797368254	cmd	DaBot	13	40046	dungeon.are	standing	76	0	-	kill	foe	Your slash misses An insubstantial ghost. [-0] // Your slash mauls An insubstantial ghost. [-22] // Your slash grazes An insubstantial ghost. [-6]	-	-
+1797368255	got	DaBot	13	40046	dungeon.are	39827	Rusted gloves	armor	13	66352	autoloot	corpse of An insubstantial ghost
+1797368255	got	DaBot	13	40046	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of An insubstantial ghost
+1797368255	coin	DaBot	13	40046	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	1953114
+1797368255	coin	DaBot	13	40046	dungeon.are	+18	loot	(violence)	corpse of An insubstantial ghost	1953132
+1797368257	cmd	DaBot	13	40046	dungeon.are	standing	76	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (11/17 cleared), 112 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797368257	cmd	DaBot	13	40045	dungeon.are	standing	76	0	-	east		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797368258	cmd	DaBot	13	40045	dungeon.are	standing	76	0	-	east		Alas, you cannot go that way.	-	-
+1797368259	cmd	DaBot	13	40044	dungeon.are	standing	76	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A stair going down	-	+
+1797368260	cmd	DaBot	13	40044	dungeon.are	standing	74	0	-	kill	foe	Mabon the Stair-Bound parries your attack. // Your slash grazes Mabon the Stair-Bound. [-8] // Your slash grazes Mabon the Stair-Bound. [-8]	-	+
