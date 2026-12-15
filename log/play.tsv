@@ -31715,3 +31715,21 @@
 1797369543	coin	DaBot	17	40195	dungeon.are	+38	loot	(violence)	corpse of the carrion crawler	4050559
 1797369543	cmd	DaBot	17	40195	dungeon.are	standing	83	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (7/25 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3611 experience, 239 quest points.	-	+
 1797369545	cmd	DaBot	17	40196	dungeon.are	standing	83	0	-	east		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797369546	cmd	DaBot	17	40195	dungeon.are	standing	83	0	-	west		A sunken mourning chapel //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797369548	cmd	DaBot	17	40195	dungeon.are	standing	83	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797369550	cmd	DaBot	17	40206	dungeon.are	standing	83	0	-	north		A row of empty niches //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797369551	cmd	DaBot	17	40206	dungeon.are	standing	83	0	-	unlock	east	*Click*	-	-
+1797369551	cmd	DaBot	17	40206	dungeon.are	standing	83	0	-	open	east	Ok.	-	-
+1797369552	cmd	DaBot	17	40207	dungeon.are	standing	83	0	-	east		A sealed burial vault //   Names were carved over the niches once; the damp has taken most of them. // Rusted iron rings are set into the walls at shoulder height.  An	-	+
+1797369553	cmd	DaBot	17	40207	dungeon.are	standing	83	0	-	open	chest	It's already open.	-	-
+1797369553	got	DaBot	17	40207	dungeon.are	39833	a signet	armor	17	173536	get	an iron-bound chest
+1797369553	coin	DaBot	17	40207	dungeon.are	+260300	loot	get	an iron-bound chest	4310859
+1797369553	cmd	DaBot	17	40207	dungeon.are	standing	83	0	-	get	all chest	You get a signet from an iron-bound chest. // About the same as a Battleworn ring. // You get 2603 silver coins from an iron-bound chest.	-	-
+1797369554	cmd	DaBot	17	40206	dungeon.are	standing	83	0	-	west		A row of empty niches //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797369556	cmd	DaBot	17	40195	dungeon.are	standing	83	0	-	south		A sunken mourning chapel //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797369557	cmd	DaBot	17	40196	dungeon.are	standing	83	0	-	east		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797369558	cmd	DaBot	17	40196	dungeon.are	standing	83	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797369560	cmd	DaBot	17	40196	dungeon.are	standing	87	0	-	kill	foe	Your slash wounds a shadow. [-20] // Your slash maims a shadow! [-35] // Your slash decimates a shadow! [-28]	-	-
+1797369564	coin	DaBot	17	40196	dungeon.are	+1	loot	autoloot	corpse of a shadow	4310860
+1797369564	coin	DaBot	17	40196	dungeon.are	+34	loot	(violence)	corpse of a shadow	4310894
+1797369564	cmd	DaBot	17	40196	dungeon.are	standing	87	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (8/27 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3711 experience, 239 quest points.	-	+
