@@ -57781,3 +57781,10 @@
 1797297363	cmd	Luciano	48	40236	dungeon.are	standing	39	0	-	restore	self	Luciano restored.	-	-
 1797297364	cmd	Luciano	48	40235	dungeon.are	standing	100	0	-	west		A sulphur-choked passage //   The air shimmers with heat, and every breath burns.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
 1797297365	cmd	Luciano	48	40234	dungeon.are	standing	100	0	-	west		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
+1797297367	cmd	Luciano	48	40234	dungeon.are	standing	99	0	-	cast	'acid blast' foe	Your acid blast DISMEMBERS A Lava Horror! [-46]	-	-
+1797297369	cmd	Luciano	48	40234	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Lava Horror! [-267]	-	-
+1797297372	laid	-	0	0	-	1244	herb	36	a belladonna plant	4525	dresden.are	scatter
+1797297372	laid	-	0	0	-	1245	herb	53	a huckleberry	4513	dresden.are	scatter
+1797297372	cmd	Luciano	48	40234	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === A Lava Horror! [-130]	-	-
+1797297375	cmd	Luciano	48	40234	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< A Lava Horror! [-219]	-	-
+1797297378	cmd	Luciano	48	40234	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< A Lava Horror! [-234]	-	-
