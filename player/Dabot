@@ -2,17 +2,17 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797374889
+LogO 1797374903
 Vers 4
 Prom ~
 Race human~
 Sex  1
 Cla  3
 Gui  3
-Psionic  0
-PsiGrant 1
+Psionic  1
+PsiGrant 0
 PsiSpec ~
-PsiKnown ~
+PsiKnown torment,telekinesis,psionic armor,enervate~
 FeatUsed 66
 FeatHint 808
 ChangesSeen ~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 17664
+Plyd 17678
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,10 +40,10 @@ Dungeon 41 1797376009 0 0 889
 DRenown 186 186 0 20802 96 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  287 309 880 986 219 226
+HMV  309 309 880 986 218 226
 NewGold 29
 NewPlat 14
-NewCopp 241
+NewCopp 282
 NewSilv 94
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 279
+AchKills 280
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,7 +106,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797374889
+LastOut  1797374903
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -153,7 +153,7 @@ Trai 28
 Tutorial 1 1877823
 TutSchool 1
 Save  -2
-Alig  -941
+Alig  -951
 Hit   4
 Dam   12
 ACs 77 77 77 77
@@ -178,6 +178,10 @@ Sk 100 'plague'
 Sk 100 'sanctuary'
 Sk 100 'vortex'
 Sk 100 'ventriloquate'
+Sk 1 'psionic armor'
+Sk 1 'enervate'
+Sk 1 'telekinesis'
+Sk 1 'torment'
 Sk 100 'axe'
 Sk 100 'dagger'
 Sk 100 'flail'
@@ -1903,6 +1907,21 @@ ExDe circlet valhalla magic provenance~ a circlet of Valhalla, item level 21.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374874000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
