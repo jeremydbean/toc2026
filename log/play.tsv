@@ -56753,3 +56753,32 @@
 1797294262	coin	Luciano	45	40200	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4813463901
 1797294262	coin	Luciano	45	40200	dungeon.are	+100	loot	(violence)	corpse of A Scorched Giant	4813464001
 1797294264	cmd	Luciano	45	40200	dungeon.are	standing	96	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (2/24 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 6.625), 2753 experience, 108 quest points.	-	+
+1797294264	cmd	Luciano	45	40199	dungeon.are	standing	96	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A scorched tunnel	-	+
+1797294264	cmd	Luciano	45	40198	dungeon.are	standing	96	0	-	south		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1797294265	cmd	Luciano	45	40198	dungeon.are	standing	96	0	-	kill	foe	A hellhound parries your attack. // A hellhound parries your attack. // Your pound injures a hellhound. [-16]	-	-
+1797294268	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-88]	-	-
+1797294271	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a hellhound! [-140]	-	-
+1797294274	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a hellhound! [-129]	-	-
+1797294276	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast mauls a hellhound. [-24]	-	-
+1797294279	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast MANGLES a hellhound! [-53]	-	-
+1797294282	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a hellhound! [-190]	-	-
+1797294285	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** a hellhound! [-59]	-	-
+1797294288	cmd	Luciano	45	40198	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-239]	-	-
+1797294291	got	Luciano	45	40198	dungeon.are	39825	Fine greaves	armor	45	688770	autoloot	corpse of a hellhound
+1797294291	got	Luciano	45	40198	dungeon.are	39837	a draught of second wind	potion	45	344385	autoloot	corpse of a hellhound
+1797294291	coin	Luciano	45	40198	dungeon.are	+2	loot	autoloot	corpse of a hellhound	4813464003
+1797294291	coin	Luciano	45	40198	dungeon.are	+96	loot	cast	corpse of a hellhound	4813464099
+1797294291	cmd	Luciano	45	40198	dungeon.are	fighting	96	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-227] // A hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797294294	cmd	Luciano	45	40198	dungeon.are	standing	96	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (3/24 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 6.625), 2853 experience, 108 quest points.	-	+
+1797294294	cmd	Luciano	45	40198	dungeon.are	standing	96	0	-	unlock	east	*Click*	-	-
+1797294295	cmd	Luciano	45	40198	dungeon.are	standing	96	0	-	open	east	Ok.	-	-
+1797294295	cmd	Luciano	45	40209	dungeon.are	standing	96	0	-	east		A sealed ember vault //   Red light pulses dimly through cracks in the rock.  Black glass crunches // underfoot where the rock once ran like water.  An iron-bound chest sits	-	+
+1797294295	cmd	Luciano	45	40209	dungeon.are	standing	96	0	-	east		Alas, you cannot go that way.	-	-
+1797294296	cmd	Luciano	45	40209	dungeon.are	standing	96	0	-	open	chest	It's already open.	-	-
+1797294296	got	Luciano	45	40209	dungeon.are	39826	Cracked boots	armor	45	688770	get	an iron-bound chest
+1797294296	coin	Luciano	45	40209	dungeon.are	+2060000	loot	get	an iron-bound chest	4815524099
+1797294296	cmd	Luciano	45	40209	dungeon.are	standing	96	0	-	get	all chest	You get Cracked boots from an iron-bound chest. // Not an upgrade: -3% toughness over Grim sandals of the Oak. // You get 206 gold coins from an iron-bound chest.	-	-
+1797294298	cmd	Luciano	45	40198	dungeon.are	standing	96	0	-	west		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1797294299	cmd	Luciano	45	40197	dungeon.are	standing	96	0	-	south		A stair going down //   The walls are streaked with soot in the shape of reaching hands.  Old // chains hang from the walls, their links fused together by heat.  Steps of	-	+
+1797294300	cmd	Luciano	45	40197	dungeon.are	standing	96	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ Sabeth the Grim! [-93]	-	-
+1797294303	cmd	Luciano	45	40197	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Sabeth the Grim! [-90]	-	-
