@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797369559
+LogO 1797369635
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 12334
+Plyd 12410
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 166 17
-MeleeRatio 1244 166
+SkillDamage 4 171 17
+MeleeRatio 1437 171
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 159 159 0 20802 69 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  230 262 743 803 193 196
+HMV  203 262 745 803 196 196
 NewGold 81
 NewPlat 3
-NewCopp 1159
+NewCopp 1342
 NewSilv 4997
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 194
+AchKills 199
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797369559
+LastOut  1797369635
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -107,7 +107,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1577
-Exp  34788
+Exp  35288
 Act  66812
 AfBy 18874496
 Comm 24576
@@ -154,7 +154,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 236 803 196
-Cond 0 35 35
+Cond 0 34 34
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -207,11 +207,11 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'weaken'  18   4  -3   1   16777216          0
-AffD 'bless'  14   3   2  19          0          0
-AffD 'bless'  12   3   3  18          0          0
-AffD 'sanctuary'  27  30   0   0        128          0
-AffD 'haste'  28  30   3   2    2097152          0
+AffD 'weaken'  17   3  -3   1   16777216          0
+AffD 'bless'  13   2   2  19          0          0
+AffD 'bless'  11   2   3  18          0          0
+AffD 'sanctuary'  27  29   0   0        128          0
+AffD 'haste'  28  29   3   2    2097152          0
 End
 
 #O
@@ -1901,6 +1901,54 @@ ExDe signet magic provenance~ a signet, item level 17.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369441000.
 ~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rusted tower shield junk~
+ShD  a Rusted tower shield~
+Desc A Rusted tower shield lies here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe rusted tower shield junk provenance~ a Rusted tower shield, item level 17.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369585000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  17
+Cost 43384
+Cond 100
+Repd 0
+Val  17 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  17
+Cost 43384
+Cond 100
+Repd 0
+Val  17 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
