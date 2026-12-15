@@ -31566,3 +31566,12 @@
 1797369207	cmd	DaBot	16	40166	dungeon.are	standing	71	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (14/23 cleared), 137 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797369208	cmd	DaBot	16	40167	dungeon.are	standing	71	0	-	east		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797369209	cmd	DaBot	16	40167	dungeon.are	standing	71	0	-	west		The black bat lunges into your path before you can get away! // You parry the black bat's attack.	-	-
+1797369225	coin	DaBot	16	40167	dungeon.are	+1	loot	autoloot	corpse of the black bat	3820332
+1797369225	coin	DaBot	16	40167	dungeon.are	+34	loot	(violence)	corpse of the black bat	3820366
+1797369225	cmd	DaBot	16	40167	dungeon.are	standing	65	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (15/23 cleared), 137 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369226	cmd	DaBot	16	40167	dungeon.are	standing	65	0	-	kill	foe	An animated skeleton dodges your attack. // Your slash injures an animated skeleton. [-13] // An animated skeleton parries your attack.	-	+
+1797369231	coin	DaBot	16	40167	dungeon.are	+1	loot	autoloot	corpse of an animated skeleton	3820367
+1797369231	coin	DaBot	16	40167	dungeon.are	+30	loot	(violence)	corpse of an animated skeleton	3820397
+1797369231	cmd	DaBot	16	40167	dungeon.are	standing	65	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (16/23 cleared), 137 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369232	cmd	DaBot	16	40174	dungeon.are	standing	65	0	-	south		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369233	cmd	DaBot	16	40174	dungeon.are	standing	65	0	-	north		Sexton Mordaunt lunges into your path before you can get away! // You block Sexton Mordaunt's attack with your shield.	-	-
