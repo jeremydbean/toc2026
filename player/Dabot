@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377704
+LogO 1797377754
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 20479
+Plyd 20529
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 39 322 26
-MeleeRatio 1269 322
+SkillDamage 43 323 26
+MeleeRatio 1291 323
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 204 204 0 20802 114 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  218 368 591 1127 250 250
+HMV  252 392 515 1127 250 250
 NewGold 29
 NewPlat 14
-NewCopp 3810
-NewSilv 21836
+NewCopp 3867
+NewSilv 29492
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 351
+AchKills 352
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797377704
+LastOut  1797377754
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2576
-Exp  52744
+Exp  52862
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -154,8 +154,9 @@ Prac 109
 Trai 32
 Tutorial 1 1877823
 TutSchool 1
+Save  -2
 Alig  -1000
-Hit   3
+Hit   5
 Dam   13
 ACs 50 50 50 50
 Attr 13 13 13 13 13 9
@@ -167,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 368 1127 250
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -234,8 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  25   7   3   2    2097152          0
-AffD 'sanctuary'  25   2   0   0        128          0
+AffD 'haste'  24   6   3   2    2097152          0
+AffD 'sanctuary'  25   1   0   0        128          0
 End
 
 #O
@@ -856,7 +857,7 @@ Nest 0
 Name plain cuff common~
 ShD  a Plain cuff~
 Desc A Plain cuff lies here.~
-Wear 14
+Wear -1
 Lev  12
 Cost 61248
 Cond 100
@@ -1633,7 +1634,7 @@ Name ravenhide robe rare~
 ShD  Ravenhide, a robe~
 Desc Ravenhide, a robe lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  19
 Cost 387904
 Cond 100
@@ -2881,7 +2882,7 @@ Nest 0
 ShD  the brains of A tortured mindflayer prisoner~
 Desc The splattered brains of A tortured mindflayer prisoner are lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
@@ -2911,7 +2912,7 @@ Nest 0
 Name sound robe common~
 ShD  a Sound robe~
 Desc A Sound robe lies here.~
-Wear 5
+Wear -1
 Lev  26
 Cost 265408
 Cond 100
@@ -2954,6 +2955,46 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sturdy cape common provenance~ a Sturdy cape, item level 26.
 Quality: common; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377679000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name battleworn sandals junk~
+ShD  Battleworn sandals~
+Desc Battleworn sandals lie here.~
+Wear -1
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe battleworn sandals junk provenance~ Battleworn sandals, item level 26.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377724000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name lucky bracer breas magic~
+ShD  a Lucky bracer of Breas~
+Desc A Lucky bracer of Breas lies here.~
+ExtF 64
+Wear 15
+Lev  25
+Cost 510400
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 25 -1 -2 24 0 0
+Affect -1 25 -1 -5 17 0 0
+Affect -1 25 -1 5 13 0 0
+ExDe lucky bracer breas magic provenance~ a Lucky bracer of Breas, item level 25.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376770001.
 ~
 End
 
