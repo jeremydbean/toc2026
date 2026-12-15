@@ -57966,3 +57966,13 @@
 1797297752	cmd	Luciano	48	40223	dungeon.are	standing	47	0	-	south		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
 1797297753	cmd	Luciano	48	40222	dungeon.are	standing	47	0	-	south		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Red light pulses dimly through cracks in the rock.  The air shimmers with	-	+
 1797297754	cmd	Luciano	48	40222	dungeon.are	standing	47	0	-	sleep		You go to sleep.	-	-
+1797297798	cmd	Luciano	48	40222	dungeon.are	sleeping	47	0	-	restore	self		-	-
+1797297799	cmd	Luciano	48	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797297800	cmd	Luciano	48	40223	dungeon.are	standing	100	0	-	north		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
+1797297800	laid	-	0	0	-	1267	herb	53	a huckleberry	5712	mid_ruin.are	scatter
+1797297800	laid	-	0	0	-	1268	herb	42	a marjoram plant	5710	mid_ruin.are	scatter
+1797297800	laid	-	0	0	-	1269	component	63	a phoenix feather	2002	catacomb.are	scatter
+1797297801	cmd	Luciano	48	40224	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  Black glass crunches	-	+
+1797297802	cmd	Luciano	48	40229	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1797297804	cmd	Luciano	48	40230	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797297805	cmd	Luciano	48	40231	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
