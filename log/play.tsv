@@ -31666,3 +31666,24 @@
 1797369436	cmd	DaBot	17	40167	dungeon.are	standing	63	0	-	south		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797369437	cmd	DaBot	17	40174	dungeon.are	standing	63	0	-	south		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
 1797369439	cmd	DaBot	17	40169	dungeon.are	standing	63	0	-	west		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1797369440	cmd	DaBot	17	40171	dungeon.are	standing	63	0	-	west		A stair going down //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  A narrow	-	+
+1797369441	cmd	DaBot	17	40190	dungeon.are	standing	63	1	-	down		Found for you: a signet. // About the same as a Battleworn ring. // Found for you: Sturdy vambraces.	-	+
+1797369442	cmd	DaBot	17	40191	dungeon.are	standing	63	0	-	east		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1797369444	cmd	DaBot	17	40190	dungeon.are	standing	63	0	-	west		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.  The	-	+
+1797369445	cmd	DaBot	17	40190	dungeon.are	standing	63	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797369447	cmd	DaBot	17	40191	dungeon.are	standing	63	0	-	east		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1797369449	cmd	DaBot	17	40191	dungeon.are	standing	63	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797369450	cmd	DaBot	17	40191	dungeon.are	standing	63	0	-	kill	foe	A Lost Soul dodges your attack. // A Lost Soul parries your attack. // Your slash devastates a Lost Soul! [-30]	-	-
+1797369460	cmd	DaBot	17	40190	dungeon.are	fighting	56	0	fight	flee		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.  The	-	+
+1797369460	cmd	DaBot	17	40190	dungeon.are	standing	56	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (0/25 cleared), 133 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2884 experience, 239 quest points.	-	+
+1797369461	cmd	DaBot	17	40190	dungeon.are	standing	56	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797369462	cmd	DaBot	17	40191	dungeon.are	standing	92	0	-	east		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1797369464	cmd	DaBot	17	40191	dungeon.are	standing	92	0	-	kill	foe	Your slash maims a Lost Soul! [-35] // Your slash mauls a Lost Soul. [-22] // Your slash scratches a Lost Soul. [-4]	-	+
+1797369468	coin	DaBot	17	40191	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	4050299
+1797369468	coin	DaBot	17	40191	dungeon.are	+40	loot	(violence)	corpse of a Lost Soul	4050339
+1797369477	got	DaBot	17	40191	dungeon.are	39825	Plain leggings	armor	17	86768	autoloot	corpse of the red bat
+1797369477	got	DaBot	17	40191	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the red bat
+1797369477	coin	DaBot	17	40191	dungeon.are	+1	loot	autoloot	corpse of the red bat	4050340
+1797369477	coin	DaBot	17	40191	dungeon.are	+32	loot	(violence)	corpse of the red bat	4050372
+1797369477	cmd	DaBot	17	40191	dungeon.are	standing	92	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (2/25 cleared), 132 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3093 experience, 239 quest points.	-	+
+1797369478	cmd	DaBot	17	40191	dungeon.are	standing	92	0	-	kill	foe	Your slash scratches a Lost Soul. [-2] // Your slash hits a Lost Soul. [-11] // Your slash maims a Lost Soul! [-34]	-	-
