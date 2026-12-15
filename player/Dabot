@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797343987
+LogO 1797344053
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 478
+Plyd 544
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -37,11 +37,11 @@ MeleeRatio 1145 12
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
-DRenown 0 0 0 20802 0 0 0 0 0 20802 2972 0 6 1 0 1 5 0 2 25 17 11 4 0 -
-HMV  58 77 192 407 123 130
+DRenown 0 0 0 20802 0 0 0 0 0 20802 2972 0 6 1 0 1 5 0 2 25 18 11 4 0 -
+HMV  63 77 193 407 130 130
 NewGold 0
 NewPlat 0
-NewCopp 144
+NewCopp 148
 NewSilv 0
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 17
+AchKills 18
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -69,7 +69,7 @@ Achv weapons-5 1797343611
 Achv funny-sleepwalk 1797343658
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797343987
+LastOut  1797344053
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -128,7 +128,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 77 407 130
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -181,9 +181,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'   4  19 -20  17          0          0
-AffD 'sanctuary'  29  54   0   0        128          0
-AffD 'haste'  30  54   3   2    2097152          0
+AffD 'armor'   4  18 -20  17          0          0
+AffD 'sanctuary'  29  53   0   0        128          0
+AffD 'haste'  30  53   3   2    2097152          0
 End
 
 #O
@@ -193,7 +193,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 192 0 0
+Val  0 0 191 0 0
 End
 
 #O
@@ -345,6 +345,23 @@ Val  1 1 7 3 0
 ExDe battleworn broadsword junk provenance~ a Battleworn broadsword, item level 5.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343979000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed hood junk~
+ShD  a Frayed hood~
+Desc A Frayed hood lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+ExDe frayed hood junk provenance~ a Frayed hood, item level 6.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343987000.
 ~
 End
 
