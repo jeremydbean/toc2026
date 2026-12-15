@@ -34269,3 +34269,7 @@
 1797378689	cmd	DaBot	27	40192	dungeon.are	standing	78	0	-	north		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
 1797378690	cmd	DaBot	27	40193	dungeon.are	standing	78	0	-	north		A corridor that goes on too long //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
 1797378692	cmd	DaBot	27	40193	dungeon.are	standing	78	0	-	kill	foe	Your slash *** DEVASTATES *** a wraith! [-62] // A wraith parries your attack. // Your slash MUTILATES a wraith! [-39]	-	+
+1797378712	coin	DaBot	27	40193	dungeon.are	+1	loot	autoloot	corpse of a wraith	27247861
+1797378712	coin	DaBot	27	40193	dungeon.are	+58	loot	(violence)	corpse of a wraith	27247919
+1797378712	cmd	DaBot	27	40193	dungeon.are	standing	78	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (7/27 cleared), 132 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1960 experience, 0 quest points.	-	+
+1797378714	cmd	DaBot	27	40193	dungeon.are	standing	78	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
