@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377799
+LogO 1797377842
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 20574
+Plyd 20617
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 41 1797376009 0 0 889
 DRenown 204 204 0 20802 114 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  264 373 519 1127 250 250
+HMV  272 373 523 1127 250 250
 NewGold 29
 NewPlat 14
 NewCopp 3867
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797377799
+LastOut  1797377842
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -122,7 +122,7 @@ SesQuest 0
 QuestPnts 2576
 Exp  52862
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -157,8 +157,8 @@ TutSchool 1
 Save  -2
 Alig  -1000
 Hit   4
-Dam   15
-ACs 75 75 75 75
+Dam   12
+ACs 77 77 77 77
 Attr 13 13 13 13 13 9
 AMod 4 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 368 1127 250
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,8 +235,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  24   5   3   2    2097152          0
-AffD 'sanctuary'  25   0   0   0        128          0
+AffD 'haste'  23   4   3   2    2097152          0
 End
 
 #O
@@ -743,7 +742,7 @@ Name bonecharm torc rare~
 ShD  Bonecharm, a torc~
 Desc Bonecharm, a torc lies here.~
 ExtF 64
-Wear 4
+Wear -1
 Lev  11
 Cost 224576
 Cond 99
@@ -2799,7 +2798,7 @@ Name mirecharm amulet rare~
 ShD  Mirecharm, an amulet~
 Desc Mirecharm, an amulet lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  25
 Cost 1020800
 Cond 100
@@ -2874,18 +2873,6 @@ Cond 100
 Repd 0
 Val  26 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 17
-Nest 0
-ShD  the brains of A tortured mindflayer prisoner~
-Desc The splattered brains of A tortured mindflayer prisoner are lying here.~
-Wear -1
-Time 1
-Cost 0
-Cond 25
-Repd 0
 End
 
 #O
