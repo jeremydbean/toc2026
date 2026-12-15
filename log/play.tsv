@@ -59349,3 +59349,9 @@
 1797343682	cmd	DaBot	5	40003	dungeon.are	standing	98	0	-	north		A Healing Room //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.  This is a healing	-	+
 1797343683	cmd	DaBot	5	40004	dungeon.are	standing	98	0	-	north		A chamber of silent bells //   Faint, dying stars drift past far below, too slow to watch.  Something // vast moves in the black beyond the edge, and is gone.	-	+
 1797343684	cmd	DaBot	5	40005	dungeon.are	standing	98	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797343686	cmd	DaBot	5	40005	dungeon.are	standing	98	0	-	cast	'chill touch' foe	Your chilling touch scratches the master mindflayer.	-	-
+1797343688	cmd	DaBot	5	40005	dungeon.are	fighting	98	14	fight	set	char self guild warrior	Your Guild is now warrior.	-	-
+1797343689	cmd	DaBot	5	40005	dungeon.are	fighting	98	0	fight	cast	'chill touch'	Your chilling touch scratches the master mindflayer.	-	-
+1797343691	cmd	DaBot	5	40005	dungeon.are	fighting	98	0	fight	cast	'chill touch'	The master mindflayer turns blue and shivers. // Your chilling touch grazes the master mindflayer.	-	-
+1797343695	cmd	DaBot	5	40005	dungeon.are	fighting	98	0	fight	peace		All is peaceful.	-	-
+1797343695	cmd	DaBot	5	40005	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 100 experience, 0 quest points.	-	+

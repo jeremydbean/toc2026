@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797343659
+LogO 1797343688
 Vers 4
 Prom ~
 Race human~
@@ -25,18 +25,18 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 150
+Plyd 179
 ListRemorts ~
 NumRemorts 0
 Note 0
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
-DRenown 0 0 0 20802 0 0 0 0 0 20802 2972 0 6 1 0 1 5 0 2 25 0 11 4 0 -
-HMV  54 64 138 371 120 124
+DRenown 0 0 0 20802 0 0 0 0 0 20802 2972 0 6 1 0 1 5 0 2 25 1 11 4 0 -
+HMV  63 64 247 371 119 124
 NewGold 0
 NewPlat 0
-NewCopp 0
+NewCopp 6
 NewSilv 0
 BankCP 0
 IntTime 1797343562
@@ -45,7 +45,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 0
+AchKills 1
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -53,6 +53,7 @@ AchMaps 0
 AchCompass 0
 AchTriforce 0
 Achv level-5 1797343638
+Achv first-kill 1797343679
 Achv visit-mud-school 1797343526
 Achv mastered-1 1797343611
 Achv mastered-5 1797343611
@@ -63,7 +64,7 @@ Achv weapons-5 1797343611
 Achv funny-sleepwalk 1797343658
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797343659
+LastOut  1797343688
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -74,7 +75,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  10000
+Exp  10100
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -103,17 +104,17 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 22
 Trai 8
-Tutorial 1 1049883
+Tutorial 1 1083199
 TutSchool 1
-TutPending 524800
+TutPending 524288
 Save  -1
 Alig  0
 Hit   2
 Dam   2
-ACs 95 95 95 99
+ACs 75 75 75 79
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -123,7 +124,8 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 64 371 124
-Cond 0 45 45
+Cond 0 100 100
+Alias / who~
 Sk 100 'armor'
 Sk 100 'burning hands'
 Sk 100 'chill touch'
@@ -166,6 +168,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
+AffD 'poison'   5   2   0   0          0          0
+AffD 'armor'   5  24 -20  17          0          0
 AffD 'sanctuary'  30  59   0   0        128          0
 AffD 'haste'  30  59   3   2    2097152          0
 End
