@@ -32237,3 +32237,21 @@
 1797372444	cmd	DaBot	19	40264	dungeon.are	standing	73	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797372445	cmd	DaBot	19	40268	dungeon.are	standing	73	0	-	north		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.	-	+
 1797372447	cmd	DaBot	19	40268	dungeon.are	standing	73	0	-	kill	foe	Your slash misses the wraith. [-0] // The wraith parries your attack.	-	-
+1797372462	got	DaBot	19	40268	dungeon.are	39823	a Sound breastplate	armor	19	96976	autoloot	corpse of the wraith
+1797372462	got	DaBot	19	40268	dungeon.are	39837	a healing draught	potion	19	48488	autoloot	corpse of the wraith
+1797372462	coin	DaBot	19	40268	dungeon.are	+1	loot	autoloot	corpse of the wraith	4308407
+1797372462	coin	DaBot	19	40268	dungeon.are	+42	loot	(violence)	corpse of the wraith	4308449
+1797372462	cmd	DaBot	19	40268	dungeon.are	standing	82	0	-	dungeon		Charnel Deep (Hard), floor 4 of 5 at level 19 (6/24 cleared), 83 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797372464	cmd	DaBot	19	40268	dungeon.are	standing	82	0	-	kill	foe	Your slash injures the putrid zombie. [-15] // Your slash MUTILATES the putrid zombie! [-39] // The putrid zombie parries your attack.	-	+
+1797372474	got	DaBot	19	40268	dungeon.are	39828	Plain vambraces	armor	19	96976	autoloot	corpse of the putrid zombie
+1797372474	coin	DaBot	19	40268	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	4308450
+1797372474	coin	DaBot	19	40268	dungeon.are	+38	loot	(violence)	corpse of the putrid zombie	4308488
+1797372474	cmd	DaBot	19	40268	dungeon.are	standing	78	0	-	dungeon		Charnel Deep (Hard), floor 4 of 5 at level 19 (7/24 cleared), 83 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797372475	cmd	DaBot	19	40270	dungeon.are	standing	78	0	-	north		A crooked stair landing //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797372477	cmd	DaBot	19	40268	dungeon.are	standing	78	0	-	south		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.	-	+
+1797372478	cmd	DaBot	19	40264	dungeon.are	standing	78	0	-	south		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797372479	cmd	DaBot	19	40260	dungeon.are	standing	78	0	-	west		A bone-lined gallery //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797372480	cmd	DaBot	19	40263	dungeon.are	standing	78	0	-	west		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797372482	cmd	DaBot	19	40266	dungeon.are	standing	68	0	-	west		A cramped burial cell //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797372483	cmd	DaBot	19	40269	dungeon.are	standing	68	0	-	north		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797372485	cmd	DaBot	19	40269	dungeon.are	standing	68	0	-	kill	foe	Your slash hits a shadow. [-10] // Your slash DISMEMBERS a shadow! [-45]	-	-
