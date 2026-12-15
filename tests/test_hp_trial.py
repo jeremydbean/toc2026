@@ -178,10 +178,6 @@ class HpTrialLiveTests(unittest.TestCase):
                 sc_cap = hero.command("score", settle=0.6)
                 self.assertRegex(sc_cap, r"Items carried:\s+\d+\s+\(250\)")
                 self.assertRegex(sc_cap, r"Encumbrance:\s+\d+\s+\(5000\)")
-                out = imm.command("set char Zhero items 0", settle=0.6)
-                self.assertIn("default", out)
-                out = imm.command("set char Zhero encumbrance 0", settle=0.6)
-                self.assertIn("default", out)
 
                 # --- 2) Hermione's Beaded Handbag ---
                 imm.command(f"load obj {HANDBAG_VNUM}", settle=0.6)
@@ -234,6 +230,13 @@ class HpTrialLiveTests(unittest.TestCase):
                     self.assertIsNotNone(m_enc_r)
                     self.assertEqual(int(m_items_r.group(1)), items_before)
                     self.assertEqual(int(m_enc_r.group(1)), weight_before)
+                    # CarryN / CarryW overrides must survive save + relog cleanly.
+                    self.assertRegex(score_relog, r"Items carried:\s+\d+\s+\(250\)")
+                    self.assertRegex(score_relog, r"Encumbrance:\s+\d+\s+\(5000\)")
+                    out = imm.command("set char Zhero items 0", settle=0.6)
+                    self.assertIn("default", out)
+                    out = imm.command("set char Zhero encumbrance 0", settle=0.6)
+                    self.assertIn("default", out)
                     hero_relog.command("get all.jug handbag", settle=0.5)
                     hero_relog.command("drop all.jug", settle=0.5)
                     hero_relog.send("quit")

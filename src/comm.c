@@ -4049,7 +4049,9 @@ static bool login_reload_character( DESCRIPTOR_DATA *d, const char *password )
     {
         write_to_buffer( d,
             "That character's file could not be read. It has been left as it is,\n\r"
-            "and the staff have been told; please let them know too.\n\r", 0 );
+            "and an automatic bug report has been filed for the staff.\n\r"
+            "Please also email admin@timesofchaos.com or visit https://timesofchaos.com\n\r"
+            "(Help & Bugs) to let us know.\n\r", 0 );
         close_socket( d );
         return FALSE;
     }
@@ -4515,7 +4517,9 @@ void nanny( DESCRIPTOR_DATA *d, char *argument )
 	{
 	    write_to_buffer( d,
 	        "That character's file could not be read. It has been left as it is,\n\r"
-	        "and the staff have been told; please let them know too.\n\r", 0 );
+	        "and an automatic bug report has been filed for the staff.\n\r"
+	        "Please also email admin@timesofchaos.com or visit https://timesofchaos.com\n\r"
+	        "(Help & Bugs) to let us know.\n\r", 0 );
 	    close_socket( d );
 	    return;
 	}

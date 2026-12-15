@@ -3463,6 +3463,7 @@ read_done:
                   " is and the character refused.", name, why != NULL ? why : "could not be read" );
         log_string( buf );
         wizinfo( buf, LEVEL_IMMORTAL );
+        append_file( ch, BUG_FILE, buf );
         return true;
     }
 
@@ -4928,11 +4929,24 @@ void fread_char( CHAR_DATA *ch, FILE *fp )
 	    break;
 
 	case 'C':
-	    KEY( "CarryN",	ch->pcdata->carry_n_override,	URANGE( 0, fread_number( fp ), 10000 ) );
-	    KEY( "CarryW",	ch->pcdata->carry_w_override,	URANGE( 0, fread_number( fp ), 1000000 ) );
+	    if ( !str_cmp( word, "CarryN" ) )
+	    {
+		int val = fread_number( fp );
+		ch->pcdata->carry_n_override = URANGE( 0, val, 10000 );
+		fMatch = true;
+		break;
+	    }
+	    if ( !str_cmp( word, "CarryW" ) )
+	    {
+		int val = fread_number( fp );
+		ch->pcdata->carry_w_override = URANGE( 0, val, 1000000 );
+		fMatch = true;
+		break;
+	    }
 	    if ( !str_cmp( word, "CombatVerb" ) )
 	    {
-		ch->pcdata->combat_verbosity = URANGE( 0, fread_number( fp ), 2 );
+		int val = fread_number( fp );
+		ch->pcdata->combat_verbosity = URANGE( 0, val, 2 );
 		fMatch = true;
 		break;
 	    }

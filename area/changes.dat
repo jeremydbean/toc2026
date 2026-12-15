@@ -5,6 +5,14 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261215carryurange 2026-12-15 staff
+Fixed a pfile load bug in fread_char where CarryN, CarryW, and CombatVerb
+passed fread_number() directly into the URANGE() macro, causing it to read
+twice and refuse logins for characters with those fields saved. Also updated
+unreadable-pfile login refusals to automatically file an in-game immortal bug
+report (area/bugs.txt) and point the player to admin@timesofchaos.com and
+https://timesofchaos.com (Help & Bugs).
+
 @ 20261214below50qp 2026-12-14
 Increased pre-Hero (below level 50) dungeon quest points from 105 to 185 per
 level earned on dungeon floors (and slaying the boss now also pays out the

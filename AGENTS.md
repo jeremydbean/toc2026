@@ -9830,3 +9830,7 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 
 ## Pre-Hero dungeon quest points (2026-12-14)
 - Raised `qp.below50 per_level` from `105` to `185` (`area/dungeon/tuning.dat`, `src/dungeon_rules.c`, `wiki/dungeon-design.md`, `tests/test_dungeon_rules.c`, `tests/test_oracle.py`), and `dungeon_complete` (`src/dungeon.c`) now pays out any unpaid boss-floor `dqp_below50` (and zeroes `m->floor_levels[f]` to prevent double-pay) when the boss falls before 75% trash clear. Leveling from ~10–12 to 50 in dungeons now reliably reaches the 7,000 QP (5,000 remort) Hero threshold.
+
+## fread_char URANGE macro fix & unreadable-pfile auto-bug-report (2026-12-15)
+- `src/save.c` (`fread_char`, `case 'C'`): `CarryN`, `CarryW`, and `CombatVerb` passed `fread_number(fp)` directly to `URANGE(a, b, c)`, which evaluates `b` multiple times and consumed the next keyword as a number (`Fread_number: bad format`). All three now read into a local `int val = fread_number(fp)` before calling `URANGE`. `tests/test_hp_trial.py` now keeps `items`/`encumbrance` overrides active across save+relog to verify round-trip loading.
+- `src/save.c` (`load_char_obj`) & `src/comm.c`: when a character file is unreadable, `load_char_obj` now also calls `append_file(ch, BUG_FILE, buf)` to automatically file an in-game immortal bug report, and the login refusal message tells the player to email `admin@timesofchaos.com` or visit `https://timesofchaos.com` (Help & Bugs). Verified in `tests/test_player_file_refusal.py`.

@@ -93,7 +93,11 @@ class PlayerFileRefusalTests(unittest.TestCase):
             pet.write_text(text, encoding="latin-1", newline="")
             pet_bytes = pet.read_bytes()
 
-            refused_at_login(mud, "Zbadfile")
+            said = refused_at_login(mud, "Zbadfile")
+            self.assertIn("admin@timesofchaos.com", said)
+            self.assertIn("https://timesofchaos.com", said)
+            bugs_txt = (mud.root / "area" / "bugs.txt").read_text(encoding="latin-1")
+            self.assertIn("Load_char_obj: Zbadfile's file", bugs_txt)
             refused_at_login(mud, "Zbadpet")
             # A pet whose mobile no longer exists, with no stand-in in the
             # world: left out, and the character plays on (create_mobile
