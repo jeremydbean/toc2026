@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797344430
+LogO 1797344502
 Vers 4
 Prom ~
 Race human~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ~
 FeatUsed 64
-FeatHint 32
+FeatHint 544
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 1
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 921
+Plyd 993
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 26 7
-MeleeRatio 1093 26
+SkillDamage 4 28 7
+MeleeRatio 1099 28
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
 DRenown 34 34 0 20802 4 0 1 0 0 20802 2972 4 6 1 0 1 5 1 2 25 25 11 4 0 -
-HMV  76 92 205 443 136 136
+HMV  71 92 206 443 136 136
 NewGold 0
 NewPlat 0
-NewCopp 324
+NewCopp 348
 NewSilv 15
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 35
+AchKills 37
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -74,7 +74,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797344430
+LastOut  1797344502
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -86,7 +86,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 223
-Exp  14387
+Exp  14794
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -134,7 +134,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 92 443 136
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -187,11 +187,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'poison'   7   0   0   0          0          0
-AffD 'poison'   5   0   0   0          0          0
-AffD 'armor'   4  12 -20  17          0          0
-AffD 'sanctuary'  28  47   0   0        128          0
-AffD 'haste'  29  47   3   2    2097152          0
+AffD 'armor'   3  11 -20  17          0          0
+AffD 'sanctuary'  28  46   0   0        128          0
+AffD 'haste'  29  46   3   2    2097152          0
 End
 
 #O
@@ -199,9 +197,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 100
+Cond 99
 Repd 0
-Val  0 0 185 0 0
+Val  0 0 184 0 0
 End
 
 #O
@@ -603,6 +601,44 @@ Val  2 2 2 2 0
 ExDe fine sleeves common provenance~ Fine sleeves, item level 7.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344381000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name plain breastplate common~
+ShD  a Plain breastplate~
+Desc A Plain breastplate lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain breastplate common provenance~ a Plain breastplate, item level 7.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344486000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sash magic~
+ShD  a sash~
+Desc A sash lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sash magic provenance~ a sash, item level 7.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344492000.
 ~
 End
 
