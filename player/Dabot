@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377512
+LogO 1797377548
 Vers 4
 Prom ~
 Race human~
@@ -24,27 +24,27 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 25
+Levl 26
 Tru  70
-Plyd 20287
+Plyd 20323
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 313 25
-MeleeRatio 1767 313
+SkillDamage 5 315 25
+MeleeRatio 1676 315
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  344 352 1024 1092 244 244
+HMV  306 368 980 1127 239 250
 NewGold 29
 NewPlat 14
-NewCopp 3333
-NewSilv 14180
+NewCopp 3386
+NewSilv 21836
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 342
+AchKills 343
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797377512
+LastOut  1797377548
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2386
-Exp  51746
+Exp  52002
 Act  66812
 AfBy 2097344
 Comm 24576
@@ -150,8 +150,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 105
-Trai 31
+Prac 109
+Trai 32
 Tutorial 1 1877823
 TutSchool 1
 Alig  -1000
@@ -166,7 +166,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 352 1092 244
+HMVP 368 1127 250
 Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
@@ -2812,6 +2812,44 @@ Affect -1 25 -1 3 19 0 0
 ExDe mirecharm amulet rare provenance~ Mirecharm, an amulet, item level 25.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377135001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name irongrasp gauntlets rare~
+ShD  Irongrasp gauntlets~
+Desc Irongrasp gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  25
+Cost 1020800
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 305 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 25 -1 1 18 0 0
+Affect -1 25 -1 3 19 0 0
+ExDe irongrasp gauntlets rare provenance~ Irongrasp gauntlets, item level 25.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376770000.
 ~
 End
 

@@ -33854,3 +33854,21 @@
 1797377517	got	DaBot	25	40139	dungeon.are	39827	Irongrasp gauntlets	armor	25	1020800	get	an iron-bound chest
 1797377517	coin	DaBot	25	40139	dungeon.are	+765600	loot	get	an iron-bound chest	16476986
 1797377517	cmd	DaBot	25	40139	dungeon.are	standing	98	0	-	get	all chest	You get Irongrasp gauntlets from an iron-bound chest. // About the same as Grim gauntlets of the Bear (+1 hidden). // You get 7656 silver coins from an iron-bound chest.	-	-
+1797377518	cmd	DaBot	25	40134	dungeon.are	standing	98	0	-	north		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797377519	cmd	DaBot	25	40133	dungeon.are	standing	98	0	-	west		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797377521	cmd	DaBot	25	40134	dungeon.are	standing	98	0	-	east		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797377522	cmd	DaBot	25	40134	dungeon.are	standing	98	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797377524	cmd	DaBot	25	40133	dungeon.are	standing	98	0	-	west		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797377525	cmd	DaBot	25	40133	dungeon.are	standing	98	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797377527	cmd	DaBot	25	40133	dungeon.are	standing	98	0	-	kill	foe	Your slash devastates a Githyanki! [-29] // Your slash grazes a Githyanki. [-8] // Your slash grazes a Githyanki. [-5]	-	-
+1797377537	cmd	DaBot	25	40133	dungeon.are	fighting	87	0	fight	cast	torment	Cast a skill? What a novel idea!	-	-
+1797377543	cmd	DaBot	25	40133	dungeon.are	fighting	88	0	fight	torment	git	A Githyanki convulses in pain. // Your pain scratches a Githyanki. [-1]	-	-
+1797377546	cmd	DaBot	25	40133	dungeon.are	fighting	88	0	fight	torment	git	You lost your concentration.	-	-
+1797377548	level	DaBot	26	40133	dungeon.are	25	26	W	0	52002	1395	torment
+1797377548	got	DaBot	26	40133	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	autoloot	corpse of a Githyanki
+1797377548	coin	DaBot	26	40133	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	16476987
+1797377548	coin	DaBot	26	40133	dungeon.are	+54	loot	torment	corpse of a Githyanki	16477041
+1797377548	cmd	DaBot	26	40133	dungeon.are	fighting	86	26	fight	torment	git	A Githyanki convulses in pain. // Your pain devastates a Githyanki! [-31] // A Githyanki is DEAD!!	-	+
+1797377551	cmd	DaBot	26	40133	dungeon.are	fighting	83	0	fight	dungeon		The Rift Below (Hard), floor 5 of 5 at level 25 (12/18 cleared), 95 min left. // Below waits Nyzhal the Unborn Star: Extra Strong, Stoneskin. // This run: +4.2 levels (cap 0), 8451 experience, 401 quest points.	-	+
+1797377551	cmd	DaBot	26	40133	dungeon.are	fighting	83	0	fight	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           8 mana  	-	+
+1797377551	cmd	DaBot	26	40133	dungeon.are	fighting	83	0	fight	kill	foe	You do the best you can!	-	-
