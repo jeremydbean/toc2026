@@ -58211,3 +58211,19 @@
 1797298142	cmd	Luciano	48	40237	dungeon.are	standing	99	0	-	north		A furnace-hot vault //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
 1797298143	cmd	Luciano	48	40238	dungeon.are	standing	99	0	-	north		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.	-	+
 1797298145	cmd	Luciano	48	40239	dungeon.are	standing	99	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797298146	cmd	Luciano	48	40240	dungeon.are	standing	99	0	-	west		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797298148	cmd	Luciano	48	40240	dungeon.are	standing	99	0	-	cast	'acid blast' foe	Your acid blast *** DEVASTATES *** An Ash Wraith! [-66]	-	-
+1797298151	cmd	Luciano	48	40240	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ash Wraith! [-290]	-	-
+1797298153	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	4821110021
+1797298153	coin	Luciano	48	40240	dungeon.are	+100	loot	cast	corpse of An Ash Wraith	4821110121
+1797298153	cmd	Luciano	48	40240	dungeon.are	fighting	99	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ash Wraith! [-287] // An Ash Wraith is DEAD!! // An Ash Wraith's head is shattered, and its brains splash all over you.	-	+
+1797298156	cmd	Luciano	48	40240	dungeon.are	fighting	99	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (21/24 cleared), 34 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797298157	cmd	Luciano	48	40240	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-201]	-	-
+1797298159	cmd	Luciano	48	40240	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-234]	-	-
+1797298162	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4821110123
+1797298162	coin	Luciano	48	40240	dungeon.are	+100	loot	cast	corpse of the Great Red Dragon	4821110223
+1797298162	cmd	Luciano	48	40240	dungeon.are	fighting	95	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-264] // The Great Red Dragon is DEAD!! // You hear the Great Red Dragon's death cry.	-	+
+1797298163	item	Luciano	48	40240	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797298163	laid	-	0	0	-	1304	component	62	a nightmare's hoof clipping	920	olympus.are	scatter
+1797298165	cmd	Luciano	48	40240	dungeon.are	fighting	96	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (21/24 cleared), 34 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797298165	cmd	Luciano	48	40240	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-301]	-	-
