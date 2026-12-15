@@ -57252,3 +57252,19 @@
 1797296016	cmd	Luciano	47	40205	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
 1797296017	cmd	Luciano	47	40205	dungeon.are	standing	100	0	-	kill	foe	Your pound grazes An Ember Drake. [-5] // Your pound devastates An Ember Drake! [-32] // Your pound injures An Ember Drake. [-14]	-	+
 1797296020	cmd	Luciano	47	40205	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-126]	-	-
+1797296023	cmd	Luciano	47	40205	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-297]	-	-
+1797296026	cmd	Luciano	47	40205	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast maims An Ember Drake! [-33]	-	-
+1797296028	cmd	Luciano	47	40205	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< An Ember Drake! [-236]	-	-
+1797296031	cmd	Luciano	47	40205	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< An Ember Drake! [-234]	-	-
+1797296034	cmd	Luciano	47	40205	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ember Drake! [-69]	-	-
+1797296037	got	Luciano	47	40205	dungeon.are	39823	a Plain jerkin	armor	47	719382	autoloot	corpse of An Ember Drake
+1797296037	got	Luciano	47	40205	dungeon.are	39837	a draught of deep mana	potion	47	359691	autoloot	corpse of An Ember Drake
+1797296037	coin	Luciano	47	40205	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	4818956256
+1797296037	coin	Luciano	47	40205	dungeon.are	+92	loot	cast	corpse of An Ember Drake	4818956348
+1797296037	cmd	Luciano	47	40205	dungeon.are	fighting	100	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> An Ember Drake! [-155] // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
+1797296040	cmd	Luciano	47	40205	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (26/26 cleared), 69 min left. // The stair down is in A stair going down, 3 rooms away: head south from here, then go DOWN. // This run: +2.5 levels (cap 6.625), 5445 experience, 219	-	+
+1797296040	cmd	Luciano	47	40205	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (26/26 cleared), 69 min left. // The stair down is in A stair going down, 3 rooms away: head south from here, then go DOWN. // This run: +2.5 levels (cap 6.625), 5445 experience, 219	-	+
+1797296041	cmd	Luciano	47	40195	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.	-	+
+1797296042	cmd	Luciano	47	40194	dungeon.are	standing	100	0	-	east		A hall of black glass //   The air shimmers with heat, and every breath burns.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1797296043	cmd	Luciano	47	40193	dungeon.are	standing	100	0	-	east		A cavern of ash //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1797296044	cmd	Luciano	47	40192	dungeon.are	standing	100	0	-	north		A ledge above glowing rock //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
