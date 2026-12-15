@@ -33489,3 +33489,16 @@
 1797375962	cmd	DaBot	24	40101	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
 1797375964	cmd	DaBot	24	40102	dungeon.are	standing	100	0	-	north		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
 1797375965	cmd	DaBot	24	40103	dungeon.are	standing	100	0	-	west		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.  The stones here crumble into the	-	+
+1797375966	cmd	DaBot	24	40103	dungeon.are	standing	99	0	-	kill	foe	The mindflayer dodges your attack. // Your slash *** DEVASTATES *** the mindflayer! [-62] // The mindflayer dodges your attack.	-	+
+1797375988	got	DaBot	24	40103	dungeon.are	39829	a Champion's kite shield of Draga	armor	24	489984	autoloot	corpse of the mindflayer
+1797375988	coin	DaBot	24	40103	dungeon.are	+1	loot	autoloot	corpse of the mindflayer	14301743
+1797375988	coin	DaBot	24	40103	dungeon.are	+50	loot	(violence)	corpse of the mindflayer	14301793
+1797375988	cmd	DaBot	24	40103	dungeon.are	standing	89	0	-	dungeon		The Rift Below (Hard), floor 4 of 5 at level 23 (14/22 cleared), 121 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 0), 5665 experience, 216 quest points.	-	+
+1797375989	cmd	DaBot	24	40103	dungeon.are	standing	89	0	-	wear	draga	You stop using Nightwall, a shield. // You wear a Champion's kite shield of Draga as a shield.	-	-
+1797375989	cmd	DaBot	24	40104	dungeon.are	standing	89	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A spiral of hanging stones	-	+
+1797375991	cmd	DaBot	24	40104	dungeon.are	standing	88	0	-	kill	foe	A Shadow Daemon parries your attack. // Your slash injures a Shadow Daemon. [-16] // Your slash devastates a Shadow Daemon! [-30]	-	-
+1797376003	got	DaBot	24	40104	dungeon.are	39838	a scroll of plain sight	scroll	24	122496	autoloot	corpse of a Shadow Daemon
+1797376003	coin	DaBot	24	40104	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	14301794
+1797376003	coin	DaBot	24	40104	dungeon.are	+50	loot	(violence)	corpse of a Shadow Daemon	14301844
+1797376003	cmd	DaBot	24	40104	dungeon.are	standing	98	0	-	dungeon		The Rift Below (Hard), floor 4 of 5 at level 23 (15/22 cleared), 121 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.9 levels (cap 0), 5765 experience, 216 quest points.	-	+
+1797376004	cmd	DaBot	24	40104	dungeon.are	standing	98	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-

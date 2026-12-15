@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797375926
+LogO 1797376000
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 18701
+Plyd 18775
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 292 24
-MeleeRatio 1412 292
+SkillDamage 4 295 24
+MeleeRatio 1479 295
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 192 192 0 20802 102 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  329 338 717 1058 238 238
+HMV  326 338 719 1055 238 238
 NewGold 29
 NewPlat 14
-NewCopp 2246
+NewCopp 2393
 NewSilv 94
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 321
+AchKills 324
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,7 +106,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797375926
+LastOut  1797376000
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -118,9 +118,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2201
-Exp  48916
+Exp  49216
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -152,10 +152,9 @@ Prac 101
 Trai 30
 Tutorial 1 1877823
 TutSchool 1
-Save  -2
 Alig  -1000
 Hit   4
-Dam   12
+Dam   14
 ACs 77 77 77 77
 Attr 13 13 13 13 13 9
 AMod 4 10 10 2 10 0
@@ -166,7 +165,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 338 1055 238
-Cond 0 19 19
+Cond 0 18 18
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,8 +232,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  24   7   2   2    2097152          0
-AffD 'sanctuary'  23   0   0   0        128          0
+AffD 'haste'  24   6   2   2    2097152          0
 End
 
 #O
@@ -260,7 +258,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 93
+Cond 90
 Repd 1
 End
 
@@ -591,7 +589,7 @@ Name nightwall shield rare~
 ShD  Nightwall, a shield~
 Desc Nightwall, a shield lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  9
 Cost 3672
 Cond 88
@@ -2496,6 +2494,26 @@ Cond 100
 Repd 0
 Val  24 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name champions kite shield draga magic~
+ShD  a Champion's kite shield of Draga~
+Desc A Champion's kite shield of Draga lies here.~
+ExtF 64
+Wear 11
+Lev  24
+Cost 489984
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 24 -1 2 19 0 0
+ExDe champions kite shield draga magic provenance~ a Champion's kite shield of Draga, item level 24.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375988000.
+~
 End
 
 #END
