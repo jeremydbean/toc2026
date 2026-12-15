@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797344359
+LogO 1797344430
 Vers 4
 Prom ~
 Race human~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 850
+Plyd 921
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 25 7
-MeleeRatio 1091 25
+SkillDamage 4 26 7
+MeleeRatio 1093 26
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
 DRenown 34 34 0 20802 4 0 1 0 0 20802 2972 4 6 1 0 1 5 1 2 25 25 11 4 0 -
-HMV  80 92 204 443 135 136
+HMV  76 92 205 443 136 136
 NewGold 0
 NewPlat 0
-NewCopp 302
+NewCopp 324
 NewSilv 15
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 33
+AchKills 35
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -74,7 +74,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797344359
+LastOut  1797344430
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -86,7 +86,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 223
-Exp  14150
+Exp  14387
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -134,7 +134,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 92 443 136
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -187,11 +187,11 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'poison'   7   1   0   0          0          0
-AffD 'poison'   6   1   0   0          0          0
-AffD 'armor'   4  13 -20  17          0          0
-AffD 'sanctuary'  28  48   0   0        128          0
-AffD 'haste'  29  48   3   2    2097152          0
+AffD 'poison'   7   0   0   0          0          0
+AffD 'poison'   5   0   0   0          0          0
+AffD 'armor'   4  12 -20  17          0          0
+AffD 'sanctuary'  28  47   0   0        128          0
+AffD 'haste'  29  47   3   2    2097152          0
 End
 
 #O
@@ -201,7 +201,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 186 0 0
+Val  0 0 185 0 0
 End
 
 #O
@@ -567,6 +567,42 @@ Val  2 2 2 2 0
 ExDe champions girdle magic provenance~ a Champion's girdle, item level 7.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344345000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn sash junk~
+ShD  a Battleworn sash~
+Desc A Battleworn sash lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe battleworn sash junk provenance~ a Battleworn sash, item level 7.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344375000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name fine sleeves common~
+ShD  Fine sleeves~
+Desc Fine sleeves lie here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe fine sleeves common provenance~ Fine sleeves, item level 7.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344381000.
 ~
 End
 
