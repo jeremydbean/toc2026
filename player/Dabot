@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377548
+LogO 1797377582
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 20323
+Plyd 20357
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 5 315 25
-MeleeRatio 1676 315
+SkillDamage 5 316 26
+MeleeRatio 1586 316
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  306 368 980 1127 239 250
+HMV  261 368 982 1127 250 250
 NewGold 29
 NewPlat 14
-NewCopp 3386
+NewCopp 3496
 NewSilv 21836
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 343
+AchKills 345
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797377548
+LastOut  1797377582
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2386
-Exp  52002
+Exp  52112
 Act  66812
 AfBy 2097344
 Comm 24576
@@ -167,7 +167,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 368 1127 250
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -234,11 +234,11 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  25   5   0   0        128          0
-AffD 'berserk'  25   1  50  17         64          0
-AffD 'berserk'  24   1   5  19         64          0
-AffD 'berserk'  25   1   5  18         64          0
-AffD 'haste'  25   1   3   2    2097152          0
+AffD 'sanctuary'  25   4   0   0        128          0
+AffD 'berserk'  25   0  50  17         64          0
+AffD 'berserk'  24   0   5  19         64          0
+AffD 'berserk'  25   0   5  18         64          0
+AffD 'haste'  24   0   3   2    2097152          0
 End
 
 #O
@@ -2851,6 +2851,16 @@ ExDe irongrasp gauntlets rare provenance~ Irongrasp gauntlets, item level 25.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376770000.
 ~
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #END
