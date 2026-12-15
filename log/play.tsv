@@ -58547,3 +58547,11 @@
 1797298742	cmd	Luciano	48	40250	dungeon.are	sleeping	100	0	-	restore	self		-	-
 1797298744	cmd	Luciano	48	40250	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797298745	cmd	Luciano	48	40251	dungeon.are	standing	100	0	-	north		A forgotten fire shrine //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.  A shrine of pale stone glows here,	-	+
+1797298746	cmd	Luciano	48	40252	dungeon.are	standing	100	0	-	north		A furnace-hot vault //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797298748	cmd	Luciano	48	40252	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast MANGLES the Great Red Dragon! [-53]	-	-
+1797298751	cmd	Luciano	48	40252	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the Great Red Dragon! [-44]	-	-
+1797298754	cmd	Luciano	48	40252	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-89]	-	-
+1797298756	laid	-	0	0	-	1359	herb	52	an asparagus shoot	24536	abyss.are	scatter
+1797298756	laid	-	0	0	-	1360	herb	50	a head of cabbage	24553	abyss.are	scatter
+1797298757	cmd	Luciano	48	40252	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the Great Red Dragon! [-44]	-	-
+1797298760	cmd	Luciano	48	40252	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-161]	-	-
