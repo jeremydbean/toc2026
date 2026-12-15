@@ -56974,3 +56974,26 @@
 1797295411	cmd	Luciano	46	40192	dungeon.are	standing	75	0	-	north		A ledge above glowing rock //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
 1797295412	cmd	Luciano	46	40192	dungeon.are	standing	76	0	-	kill	foe	Your pound MUTILATES a hellhound! [-37] // Your pound injures a hellhound. [-16] // Your pound mauls a hellhound. [-23]	-	+
 1797295415	cmd	Luciano	46	40192	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-91]	-	-
+1797295418	cmd	Luciano	46	40192	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to a hellhound! [-349]	-	-
+1797295420	cmd	Luciano	46	40192	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to a hellhound! [-253]	-	-
+1797295423	cmd	Luciano	46	40192	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a hellhound! [-93]	-	-
+1797295426	cmd	Luciano	46	40192	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-226]	-	-
+1797295427	got	Luciano	46	40192	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of a hellhound
+1797295427	coin	Luciano	46	40192	dungeon.are	+2	loot	autoloot	corpse of a hellhound	4816894796
+1797295427	coin	Luciano	46	40192	dungeon.are	+92	loot	(violence)	corpse of a hellhound	4816894888
+1797295429	cmd	Luciano	46	40192	dungeon.are	standing	71	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (11/24 cleared), 79 min left. // The stair down is in A stair going down, 5 rooms away: head south from here, then go DOWN. // This run: +1.8 levels (cap 6.625), 3945 experience, 108	-	+
+1797295429	cmd	Luciano	46	40192	dungeon.are	standing	71	0	-	unlock	east	*Click*	-	-
+1797295429	cmd	Luciano	46	40192	dungeon.are	standing	71	0	-	open	east	Ok.	-	-
+1797295430	cmd	Luciano	46	40208	dungeon.are	standing	71	0	-	east		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.  An iron-bound chest sits here, its bands	-	+
+1797295431	cmd	Luciano	46	40208	dungeon.are	standing	71	0	-	open	chest	It's already open.	-	-
+1797295431	got	Luciano	46	40208	dungeon.are	39953	a clear gloomstone	treasure	18	367488	get	an iron-bound chest
+1797295431	got	Luciano	46	40208	dungeon.are	39825	Arcane greaves of Branani	armor	45	1377540	get	an iron-bound chest
+1797295431	coin	Luciano	46	40208	dungeon.are	+2060000	loot	get	an iron-bound chest	4818954888
+1797295431	cmd	Luciano	46	40208	dungeon.are	standing	71	0	-	get	all chest	You get a clear gloomstone from an iron-bound chest. // You get Arcane greaves of Branani from an iron-bound chest. // Not an upgrade: -1% toughness over Grimmarch legguards.	-	+
+1797295432	cmd	Luciano	46	40192	dungeon.are	standing	71	0	-	west		A ledge above glowing rock //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
+1797295434	cmd	Luciano	46	40191	dungeon.are	standing	71	0	-	north		A ruined forge //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
+1797295435	cmd	Luciano	46	40191	dungeon.are	standing	71	0	-	kill	foe	The hellhound dodges your attack. // The hellhound parries your attack. // The hellhound dodges your attack.	-	+
+1797295438	cmd	Luciano	46	40191	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-289]	-	-
+1797295440	cmd	Luciano	46	40191	dungeon.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-85]	-	-
+1797295443	cmd	Luciano	46	40191	dungeon.are	fighting	71	0	fight	restore	self	Luciano restored.	-	-
+1797295443	cmd	Luciano	46	40191	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-272]	-	-
