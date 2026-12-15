@@ -33298,3 +33298,20 @@
 1797375310	cmd	DaBot	23	40073	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (10/20 cleared), 132 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3051 experience, 0 quest points.	-	+
 1797375311	cmd	DaBot	23	40074	dungeon.are	standing	100	0	-	north		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
 1797375312	cmd	DaBot	23	40074	dungeon.are	standing	100	0	-	kill	foe	Your slash devastates the daemon! [-30] // Your slash grazes the daemon. [-8] // Your slash misses the daemon. [-0]	-	+
+1797375339	got	DaBot	23	40074	dungeon.are	39828	Sturdy armguards	armor	23	234784	autoloot	corpse of the daemon
+1797375339	coin	DaBot	23	40074	dungeon.are	+1	loot	autoloot	corpse of the daemon	14300635
+1797375339	coin	DaBot	23	40074	dungeon.are	+50	loot	(violence)	corpse of the daemon	14300685
+1797375340	cmd	DaBot	23	40074	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (11/20 cleared), 132 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3169 experience, 0 quest points.	-	+
+1797375341	cmd	DaBot	23	40074	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797375345	cmd	DaBot	23	40075	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797375347	cmd	DaBot	23	40075	dungeon.are	standing	100	0	-	kill	foe	A vrock dodges your attack. // A vrock dodges your attack. // Your slash hits A vrock. [-12]	-	+
+1797375354	got	DaBot	23	40075	dungeon.are	39831	a Sturdy girdle	armor	23	234784	autoloot	corpse of A vrock
+1797375354	coin	DaBot	23	40075	dungeon.are	+1	loot	autoloot	corpse of A vrock	14300686
+1797375354	coin	DaBot	23	40075	dungeon.are	+42	loot	(violence)	corpse of A vrock	14300728
+1797375355	cmd	DaBot	23	40075	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (12/20 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3269 experience, 0 quest points.	-	+
+1797375356	cmd	DaBot	23	40076	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797375357	cmd	DaBot	23	40075	dungeon.are	standing	100	0	-	south		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797375359	cmd	DaBot	23	40075	dungeon.are	standing	100	0	-	cast	'lure' north	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797375361	cmd	DaBot	23	40075	dungeon.are	standing	100	0	-	cast	'lure' north	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797375363	cmd	DaBot	23	40076	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797375364	cmd	DaBot	23	40076	dungeon.are	standing	100	0	-	kill	foe	Your slash DISEMBOWELS an Orgeem Imp! [-42] // An Orgeem Imp parries your attack. // Your slash *** DEMOLISHES *** an Orgeem Imp! [-60]	-	-
