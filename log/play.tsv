@@ -30265,3 +30265,14 @@
 1797360780	cmd	DaBot	10	40038	dungeon.are	standing	81	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (6/24 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3394 experience, 185 quest points.	-	+
 1797360781	cmd	DaBot	10	40039	dungeon.are	standing	81	0	-	west		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1797360782	cmd	DaBot	10	40039	dungeon.are	standing	81	0	-	kill	foe	Your slash scratches a bear. // A bear dodges your attack. // Your slash scratches a bear.	-	+
+1797360797	got	DaBot	10	40039	dungeon.are	39828	Sturdy vambraces	armor	10	51040	autoloot	corpse of a bear
+1797360797	got	DaBot	10	40039	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of a bear
+1797360797	coin	DaBot	10	40039	dungeon.are	+1	loot	autoloot	corpse of a bear	21180
+1797360797	coin	DaBot	10	40039	dungeon.are	+20	loot	(violence)	corpse of a bear	21200
+1797360798	cmd	DaBot	10	40039	dungeon.are	standing	78	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (7/24 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3494 experience, 185 quest points.	-	+
+1797360798	cmd	DaBot	10	40039	dungeon.are	standing	78	0	-	wear	vambraces	You wear Sturdy vambraces on your arms.	-	-
+1797360799	cmd	DaBot	10	40039	dungeon.are	standing	78	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360801	cmd	DaBot	10	40040	dungeon.are	standing	78	0	-	north		A drift-choked corridor //   Snow has drifted in through cracks above and lies knee deep.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797360802	cmd	DaBot	10	40040	dungeon.are	standing	78	0	-	kill	foe	Your slash scratches the vicious warg. // Your slash misses the vicious warg. // Your slash hits the vicious warg.	-	-
+1797360805	cmd	DaBot	10	40040	dungeon.are	fighting	78	0	fight	cast	'magic missile'	Your not skilled enough yet, best go practice some more.	-	-
+1797360811	laid	-	0	0	-	970	component	62	a nightmare's hoof clipping	4635	dresden.are	scatter

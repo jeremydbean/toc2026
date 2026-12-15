@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797360753
+LogO 1797360811
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 3528
+Plyd 3586
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 75 10
-MeleeRatio 1120 75
+SkillDamage 4 77 10
+MeleeRatio 1179 77
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 99 99 0 20802 39 20802 2 0 0 20802 2972 5 6 1 1 1 5 3 2 25 25 11 4 1 -
 DMastery void 1
-HMV  117 143 307 549 154 154
+HMV  119 143 309 549 154 154
 NewGold 1
 NewPlat 0
-NewCopp 558
+NewCopp 600
 NewSilv 106
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 84
+AchKills 86
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797360753
+LastOut  1797360811
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 777
-Exp  21551
+Exp  21751
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -138,7 +138,7 @@ TutSchool 1
 Save  -1
 Alig  0
 Dam   1
-ACs 86 86 86 86
+ACs 84 84 84 84
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 549 154
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -201,8 +201,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  18   3   3   2    2097152          0
-AffD 'sanctuary'  18   3   0   0        128          0
+AffD 'haste'  18   2   3   2    2097152          0
+AffD 'sanctuary'  18   2   0   0        128          0
 End
 
 #O
@@ -212,7 +212,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 141 0 0
+Val  0 0 140 0 0
 End
 
 #O
@@ -970,6 +970,71 @@ ExDe sturdy shield common provenance~ a Sturdy shield, item level 10.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797360707000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine torc common~
+ShD  a Fine torc~
+Desc A Fine torc lies here.~
+Wear -1
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+ExDe fine torc common provenance~ a Fine torc, item level 10.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797360779000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy vambraces common~
+ShD  Sturdy vambraces~
+Desc Sturdy vambraces lie here.~
+Wear 10
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 10.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797360797000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
