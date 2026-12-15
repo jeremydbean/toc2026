@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797374607
+LogO 1797374687
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 17382
+Plyd 17462
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 40 1797370195 0 0 889
 DRenown 171 171 0 20802 81 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  278 297 832 950 220 220
+HMV  116 297 950 950 220 220
 NewGold 30
 NewPlat 4
 NewCopp 2321
@@ -101,7 +101,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797374607
+LastOut  1797374687
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -113,7 +113,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1985
-Exp  42877
+Exp  42847
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -148,7 +148,7 @@ Trai 27
 Tutorial 1 1877823
 TutSchool 1
 Save  -2
-Alig  -824
+Alig  -875
 Hit   4
 Dam   11
 ACs 75 75 75 75
@@ -161,7 +161,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 297 947 220
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -220,8 +220,8 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  20   3   0   0        128          0
-AffD 'haste'  21   6   2   2    2097152          0
+AffD 'sanctuary'  20   2   0   0        128          0
+AffD 'haste'  20   5   2   2    2097152          0
 End
 
 #O
@@ -475,7 +475,7 @@ Desc A Battleworn ring lies here.~
 Wear 1
 Lev  8
 Cost 816
-Cond 100
+Cond 99
 Repd 0
 Val  3 3 3 3 0
 ExDe battleworn ring junk provenance~ a Battleworn ring, item level 8.
@@ -2864,21 +2864,6 @@ ExDe cracked circlet junk provenance~ a Cracked circlet, item level 20.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797373162000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  21
-Cost 107184
-Cond 100
-Repd 0
-Val  21 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
