@@ -31209,3 +31209,37 @@
 1797368339	cmd	DaBot	13	40076	dungeon.are	standing	77	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (3/16 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4516 experience, 185 quest points.	-	+
 1797368340	cmd	DaBot	13	40073	dungeon.are	standing	77	0	-	south		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
 1797368341	cmd	DaBot	13	40075	dungeon.are	standing	77	0	-	south		A crooked stair landing //   Water drips from the ceiling and pools between the flagstones.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797368342	cmd	DaBot	13	40075	dungeon.are	standing	77	0	-	kill	foe	Your slash decimates the dark apparition! [-26] // Your slash hits the dark apparition. [-12] // Your slash injures the dark apparition. [-14]	-	-
+1797368354	got	DaBot	13	40075	dungeon.are	39831	a belt	armor	13	132704	autoloot	corpse of the dark apparition
+1797368354	got	DaBot	13	40075	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of the dark apparition
+1797368354	coin	DaBot	13	40075	dungeon.are	+1	loot	autoloot	corpse of the dark apparition	1953232
+1797368354	coin	DaBot	13	40075	dungeon.are	+26	loot	(violence)	corpse of the dark apparition	1953258
+1797368354	cmd	DaBot	13	40075	dungeon.are	standing	77	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (4/16 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4687 experience, 185 quest points.	-	+
+1797368355	cmd	DaBot	13	40073	dungeon.are	standing	77	0	-	north		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797368356	cmd	DaBot	13	40066	dungeon.are	standing	77	0	-	west		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797368358	cmd	DaBot	13	40065	dungeon.are	standing	77	0	-	west		A narrow burial passage //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797368359	cmd	DaBot	13	40065	dungeon.are	standing	77	0	-	kill	foe	Your slash wounds the Ghost. [-19] // Your slash wounds the Ghost. [-20] // Your slash grazes the Ghost. [-5]	-	-
+1797368360	got	DaBot	13	40065	dungeon.are	39823	a Superior hauberk of Draga	armor	13	132704	autoloot	corpse of the Ghost
+1797368360	got	DaBot	13	40065	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of the Ghost
+1797368360	coin	DaBot	13	40065	dungeon.are	+1	loot	autoloot	corpse of the Ghost	1953259
+1797368360	coin	DaBot	13	40065	dungeon.are	+18	loot	(violence)	corpse of the Ghost	1953277
+1797368362	cmd	DaBot	13	40065	dungeon.are	standing	77	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (5/16 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4787 experience, 185 quest points.	-	+
+1797368362	cmd	DaBot	13	40068	dungeon.are	standing	77	0	-	north		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797368363	cmd	DaBot	13	40068	dungeon.are	standing	77	0	-	north		Alas, you cannot go that way.	-	-
+1797368364	cmd	DaBot	13	40068	dungeon.are	standing	77	0	-	kill	foe	Your slash hits a Lost Soul. [-10] // Your slash injures a Lost Soul. [-16] // Your slash injures a Lost Soul. [-14]	-	-
+1797368366	got	DaBot	13	40068	dungeon.are	39837	a draught of second wind	potion	13	33176	autoloot	corpse of a Lost Soul
+1797368366	coin	DaBot	13	40068	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	1953278
+1797368366	coin	DaBot	13	40068	dungeon.are	+20	loot	(violence)	corpse of a Lost Soul	1953298
+1797368367	cmd	DaBot	13	40068	dungeon.are	standing	77	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (6/16 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4887 experience, 185 quest points.	-	+
+1797368367	cmd	DaBot	13	40070	dungeon.are	standing	77	0	-	east		A forgotten shrine //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.  A shrine of pale stone	-	+
+1797368368	cmd	DaBot	13	40070	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797368370	cmd	DaBot	13	40070	dungeon.are	standing	77	0	-	kill	foe	Your slash hits an evil wight. [-9] // An evil wight parries your attack. // Your slash misses an evil wight. [-0]	-	-
+1797368381	level	DaBot	14	40070	dungeon.are	13	14	W	0	28118	183	(violence)
+1797368381	coin	DaBot	14	40070	dungeon.are	+1	loot	autoloot	corpse of an evil wight	1953299
+1797368381	coin	DaBot	14	40070	dungeon.are	+22	loot	(violence)	corpse of an evil wight	1953321
+1797368381	cmd	DaBot	14	40070	dungeon.are	standing	71	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (7/16 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5009 experience, 185 quest points.	-	+
+1797368381	cmd	DaBot	14	40070	dungeon.are	standing	71	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797368382	cmd	DaBot	14	40068	dungeon.are	standing	71	0	-	west		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797368383	cmd	DaBot	14	40065	dungeon.are	standing	71	0	-	south		A narrow burial passage //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797368384	cmd	DaBot	14	40064	dungeon.are	standing	71	0	-	west		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
+1797368386	cmd	DaBot	14	40064	dungeon.are	standing	71	0	-	kill	foe	Your slash grazes the small bat. [-8] // Your slash hits the small bat. [-10] // Your slash hits the small bat. [-9]	-	-

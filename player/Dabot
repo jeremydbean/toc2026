@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368336
+LogO 1797368381
 Vers 4
 Prom ~
 Race human~
@@ -24,25 +24,25 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 13
+Levl 14
 Tru  70
-Plyd 11111
+Plyd 11156
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 120 13
-MeleeRatio 1531 120
+SkillDamage 4 123 13
+MeleeRatio 1413 123
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 139 139 0 20802 49 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 1 -
 DMastery void 1
-HMV  145 186 605 657 169 172
+HMV  145 202 605 692 162 178
 NewGold 41
 NewPlat 1
-NewCopp 808
+NewCopp 898
 NewSilv 5424
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 138
+AchKills 142
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368336
+LastOut  1797368381
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1174
-Exp  27503
+Exp  28118
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -134,24 +134,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 56
-Trai 18
+Prac 60
+Trai 19
 Tutorial 1 1607487
 TutSchool 1
 Save  -1
 Alig  0
 Hit   2
-Dam   3
+Dam   5
 ACs 72 72 72 72
 Attr 13 13 13 13 13 9
-AMod 2 10 10 3 11 0
+AMod 3 10 10 3 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 175 657 172
+HMVP 191 692 178
 Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
@@ -205,6 +205,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'giant strength'  13  10   2  19          0          0
+AffD 'giant strength'  13  10   1   1          0          0
 AffD 'sanctuary'  29  49   0   0        128          0
 AffD 'haste'  29  49   3   2    2097152          0
 End
@@ -1354,6 +1356,107 @@ Cond 100
 Repd 0
 Val  13 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name bracer magic~
+ShD  a bracer~
+Desc A bracer lies here.~
+ExtF 64
+Wear -1
+Lev  13
+Cost 132704
+Cond 100
+Repd 0
+ExDe bracer magic provenance~ a bracer, item level 13.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368339000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name belt magic~
+ShD  a belt~
+Desc A belt lies here.~
+ExtF 64
+Wear -1
+Lev  13
+Cost 132704
+Cond 100
+Repd 0
+ExDe belt magic provenance~ a belt, item level 13.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368354000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name superior hauberk draga magic~
+ShD  a Superior hauberk of Draga~
+Desc A Superior hauberk of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  13
+Cost 132704
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 13 -1 1 19 0 0
+ExDe superior hauberk draga magic provenance~ a Superior hauberk of Draga, item level 13.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368360000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
