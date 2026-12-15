@@ -58950,3 +58950,24 @@
 1797299581	cmd	Luciano	49	40254	dungeon.are	standing	59	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 4 of 5 at level 48 (15/19 cleared), 10 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is in A 	-	+
 1797299582	cmd	Luciano	49	40253	dungeon.are	standing	59	0	-	south		A Healing Room //   Ash drifts down from cracks in the ceiling like grey snow.  The stink of // sulphur hangs heavy here.  This is a healing room.  Nothing is placed to	-	+
 1797299583	cmd	Luciano	49	40253	dungeon.are	standing	59	0	-	sleep		You go to sleep.	-	-
+1797299593	cmd	Luciano	49	40253	dungeon.are	sleeping	59	0	-	restore	self		-	-
+1797299593	cmd	Luciano	49	40253	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797299594	cmd	Luciano	49	40253	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797299599	cmd	Luciano	49	40254	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.	-	+
+1797299600	cmd	Luciano	49	40255	dungeon.are	standing	100	0	-	north		A cinder-strewn gallery //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797299602	cmd	Luciano	49	40255	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Ashwife Morra! [-83]	-	-
+1797299605	cmd	Luciano	49	40255	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Ashwife Morra! [-75]	-	-
+1797299608	cmd	Luciano	49	40255	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast MANGLES Ashwife Morra! [-55]	-	-
+1797299611	cmd	Luciano	49	40255	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === Ashwife Morra! [-137]	-	-
+1797299614	cmd	Luciano	49	40255	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Ashwife Morra! [-213]	-	-
+1797299617	cmd	Luciano	49	40255	dungeon.are	fighting	80	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Ashwife Morra! [-215]	-	-
+1797299620	cmd	Luciano	49	40255	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast MASSACRES Ashwife Morra! [-51]	-	-
+1797299623	cmd	Luciano	49	40255	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** Ashwife Morra! [-59]	-	-
+1797299626	cmd	Luciano	49	40255	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Ashwife Morra! [-61]	-	-
+1797299629	cmd	Luciano	49	40255	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Ashwife Morra! [-176]	-	-
+1797299632	cmd	Luciano	49	40255	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Ashwife Morra! [-235]	-	-
+1797299635	cmd	Luciano	49	40255	dungeon.are	fighting	66	0	fight	cast	'acid blast'	Your acid blast injures Ashwife Morra. [-16]	-	-
+1797299638	cmd	Luciano	49	40255	dungeon.are	fighting	66	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Ashwife Morra! [-76]	-	-
+1797299641	cmd	Luciano	49	40255	dungeon.are	fighting	66	0	fight	restore	self	Luciano restored.	-	-
+1797299641	cmd	Luciano	49	40255	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Ashwife Morra! [-214]	-	-
+1797299644	cmd	Luciano	49	40255	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Ashwife Morra! [-243]	-	-
