@@ -56660,3 +56660,23 @@
 1797294120	cmd	Luciano	45	40168	dungeon.are	fighting	78	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-257] // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
 1797294123	cmd	Luciano	45	40168	dungeon.are	standing	78	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (22/26 cleared), 101 min left. // The stair down is in A stair going down, 7 rooms away: head east from here, then go DOWN. // This run: +1.1 levels (cap 6.625), 2521 experience, 108	-	+
 1797294124	cmd	Luciano	45	40168	dungeon.are	standing	78	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797294127	cmd	Luciano	45	40168	dungeon.are	standing	78	0	-	unlock	north	*Click*	-	-
+1797294127	cmd	Luciano	45	40168	dungeon.are	standing	78	0	-	open	north	Ok.	-	-
+1797294127	cmd	Luciano	45	40173	dungeon.are	standing	78	0	-	north		A sealed ember vault //   The stink of sulphur hangs heavy here.  Old chains hang from the walls, // their links fused together by heat.  An iron-bound chest sits here, its	-	+
+1797294129	cmd	Luciano	45	40173	dungeon.are	standing	78	0	-	open	chest	It's already open.	-	-
+1797294129	got	Luciano	45	40173	dungeon.are	39963	a clear diamond	treasure	18	367488	get	an iron-bound chest
+1797294129	got	Luciano	45	40173	dungeon.are	39834	a Frayed torc	armor	44	673464	get	an iron-bound chest
+1797294129	got	Luciano	45	40173	dungeon.are	39831	a Frayed belt	armor	44	673464	get	an iron-bound chest
+1797294129	coin	Luciano	45	40173	dungeon.are	+2020000	loot	get	an iron-bound chest	4813463803
+1797294129	cmd	Luciano	45	40173	dungeon.are	standing	78	0	-	get	all chest	You get a clear diamond from an iron-bound chest. // You get a Frayed torc from an iron-bound chest. // Not an upgrade: -1% damage per round over Rimecharm, a torc.	-	+
+1797294130	cmd	Luciano	45	40173	dungeon.are	standing	78	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (22/26 cleared), 101 min left. // The stair down is in A stair going down, 8 rooms away: head south from here, then go DOWN. // This run: +1.1 levels (cap 6.625), 2521 experience, 10	-	+
+1797294132	cmd	Luciano	45	40168	dungeon.are	standing	78	0	-	south		A ledge above glowing rock //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1797294134	cmd	Luciano	45	40164	dungeon.are	standing	78	0	-	east		A Healing Room //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.  This is a healing room.	-	+
+1797294135	cmd	Luciano	45	40160	dungeon.are	standing	78	0	-	east		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.  The	-	+
+1797294136	cmd	Luciano	45	40163	dungeon.are	standing	78	0	-	east		A furnace-hot vault //   The walls are streaked with soot in the shape of reaching hands.  The air // shimmers with heat, and every breath burns.  A faint draught stirs along	-	+
+1797294137	cmd	Luciano	45	40167	dungeon.are	standing	78	0	-	east		A hall of fused stone pillars //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797294138	laid	-	0	0	-	1050	component	63	a phoenix feather	3715	school.are	scatter
+1797294139	cmd	Luciano	45	40170	dungeon.are	standing	79	0	-	east		A smoking corridor //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.  Vents in the floor hiss with scalding steam;	-	+
+1797294140	cmd	Luciano	45	40178	dungeon.are	standing	79	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A sulphur-choked passage	-	+
+1797294141	cmd	Luciano	45	40181	dungeon.are	standing	78	0	-	south		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1797294142	cmd	Luciano	45	40181	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-84]	-	-
