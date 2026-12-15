@@ -30377,3 +30377,40 @@
 1797361536	laid	-	0	0	-	1011	herb	39	a chervil leaf	24131	coven.are	scatter
 1797361536	laid	-	0	0	-	1012	herb	47	a sprig of saffron	24149	coven.are	scatter
 1797361536	laid	-	0	0	-	1013	component	80	a glass encased wing of a fairy	15195	campus.are	scatter
+1797361587	got	DaBot	11	40052	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Vorgath Lord of the Landing
+1797361587	got	DaBot	11	40052	dungeon.are	39829	a Cracked tower shield	armor	11	56144	autoloot	corpse of Vorgath Lord of the Landing
+1797361587	got	DaBot	11	40052	dungeon.are	39825	Superior leggings of the Oak	armor	11	112288	autoloot	corpse of Vorgath Lord of the Landing
+1797361587	coin	DaBot	11	40052	dungeon.are	+2	loot	autoloot	corpse of Vorgath Lord of the Landing	21484
+1797361587	coin	DaBot	11	40052	dungeon.are	+26	loot	(violence)	corpse of Vorgath Lord of the Landing	21510
+1797361588	cmd	DaBot	11	40052	dungeon.are	standing	77	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (20/26 cleared), 103 min left. // The stair down is right here: go DOWN. // This run: +2.5 levels (cap 0), 4962 experience, 387 quest points.	-	+
+1797361588	cmd	DaBot	11	40052	dungeon.are	standing	77	0	-	wear	oak	You wear Superior leggings of the Oak on your legs.	-	-
+1797361588	cmd	DaBot	11	40052	dungeon.are	standing	72	0	-	wear	oak	You do not have that item.	-	-
+1797361589	cmd	DaBot	11	40051	dungeon.are	standing	72	0	-	south		A wind-scoured passage //   A low wind moans through the passages, bitterly cold.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797361590	cmd	DaBot	11	40050	dungeon.are	standing	72	0	-	west		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797361591	cmd	DaBot	11	40050	dungeon.are	standing	72	0	-	unlock	south	*Click*	-	-
+1797361592	cmd	DaBot	11	40050	dungeon.are	standing	72	0	-	open	south	Ok.	-	-
+1797361592	cmd	DaBot	11	40053	dungeon.are	standing	72	0	-	south		A sealed ice vault //   Snow has drifted in through cracks above and lies knee deep.  Frozen // footprints, far too large, lead off into the dark.  An iron-bound chest	-	+
+1797361593	cmd	DaBot	11	40053	dungeon.are	standing	72	0	-	open	chest	It's already open.	-	-
+1797361593	got	DaBot	11	40053	dungeon.are	39828	armguards	armor	10	102080	get	an iron-bound chest
+1797361593	coin	DaBot	11	40053	dungeon.are	+153100	loot	get	an iron-bound chest	174610
+1797361593	cmd	DaBot	11	40053	dungeon.are	standing	72	0	-	get	all chest	You get armguards from an iron-bound chest. // About the same as Sturdy vambraces. // You get 1531 silver coins from an iron-bound chest.	-	-
+1797361595	cmd	DaBot	11	40050	dungeon.are	standing	72	0	-	north		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797361596	cmd	DaBot	11	40049	dungeon.are	standing	72	0	-	west		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797361597	cmd	DaBot	11	40048	dungeon.are	standing	72	0	-	north		A drift-choked corridor //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797361598	cmd	DaBot	11	40047	dungeon.are	standing	72	0	-	north		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
+1797361600	cmd	DaBot	11	40046	dungeon.are	standing	72	0	-	north		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.  The ice underfoot is	-	+
+1797361601	cmd	DaBot	11	40045	dungeon.are	standing	70	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A cave of packed snow	-	+
+1797361603	cmd	DaBot	11	40044	dungeon.are	standing	66	0	-	east		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797361604	cmd	DaBot	11	40043	dungeon.are	standing	66	0	-	east		A tunnel of blue ice //   Frost feathers every surface in delicate white ferns.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797361606	cmd	DaBot	11	40042	dungeon.are	standing	66	0	-	east		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797361607	cmd	DaBot	11	40041	dungeon.are	standing	66	0	-	south		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frost feathers every surface in delicate white ferns.  The ice underfoot	-	+
+1797361608	cmd	DaBot	11	40040	dungeon.are	standing	64	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A drift-choked corridor	-	+
+1797361610	cmd	DaBot	11	40039	dungeon.are	standing	60	0	-	south		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797361611	cmd	DaBot	11	40039	dungeon.are	standing	72	0	-	unlock	west	*Click*	-	-
+1797361611	cmd	DaBot	11	40039	dungeon.are	standing	72	0	-	open	west	Ok.	-	-
+1797361612	cmd	DaBot	11	40054	dungeon.are	standing	72	0	-	west		A sealed ice vault //   Snow has drifted in through cracks above and lies knee deep.  Icicles as // long as spears hang from the ceiling.  An iron-bound chest sits frozen	-	+
+1797361613	cmd	DaBot	11	40054	dungeon.are	standing	72	0	-	open	chest	It's already open.	-	-
+1797361613	got	DaBot	11	40054	dungeon.are	39834	a Cracked pendant	armor	10	51040	get	an iron-bound chest
+1797361613	coin	DaBot	11	40054	dungeon.are	+153100	loot	get	an iron-bound chest	327710
+1797361613	cmd	DaBot	11	40054	dungeon.are	standing	72	0	-	get	all chest	You get a Cracked pendant from an iron-bound chest. // About the same as an empty slot. // You get 1531 silver coins from an iron-bound chest.	-	-
+1797361614	cmd	DaBot	11	40054	dungeon.are	standing	72	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (20/26 cleared), 102 min left. // The stair down is in A frozen stair going down, 14 rooms away: head east from here, then go DOWN. // This run: +2.5 levels (cap 0), 4962 experience, 3	-	+
