@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797360071
+LogO 1797360121
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 2846
+Plyd 2896
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -39,7 +39,7 @@ Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  97 143 278 552 154 154
+HMV  114 143 280 552 154 154
 NewGold 1
 NewPlat 0
 NewCopp 319
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797360071
+LastOut  1797360121
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 592
-Exp  20497
+Exp  20487
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -149,7 +149,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 549 154
-Cond 0 5 5
+Cond 0 4 4
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -219,8 +219,8 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  19  15   3   2    2097152          0
-AffD 'sanctuary'  20  15   0   0        128          0
+AffD 'haste'  19  14   3   2    2097152          0
+AffD 'sanctuary'  20  14   0   0        128          0
 End
 
 #O
@@ -230,7 +230,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 153 0 0
+Val  0 0 152 0 0
 End
 
 #O
@@ -649,21 +649,6 @@ Cond 100
 Repd 0
 Val  8 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
