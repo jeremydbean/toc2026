@@ -30795,3 +30795,10 @@
 1797365950	laid	-	0	0	-	1117	herb	40	a clove	8749	kerofk.are	scatter
 1797365950	laid	-	0	0	-	1118	component	84	a vial of froghemoth saliva	16049	pirate.are	scatter
 1797366029	laid	-	0	0	-	1119	component	68	a gorgon's horn	25282	mushroom.are	scatter
+1797366073	cmd	DaBot	11	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797366074	cmd	DaBot	11	40034	dungeon.are	standing	100	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797366075	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797366076	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	kill	foe	A champion large, grey wolf parries your attack. // A champion large, grey wolf parries your attack.	-	-
+1797366092	laid	-	0	0	-	1120	herb	51	a piece of kelp	17211	highland.are	scatter
+1797366092	laid	-	0	0	-	1121	herb	36	a belladonna plant	17210	highland.are	scatter
+1797366092	laid	-	0	0	-	1122	component	88	a vial of green slime	29547	lud.are	scatter
