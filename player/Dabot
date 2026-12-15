@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797360249
+LogO 1797360296
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 3024
+Plyd 3071
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 65 10
-MeleeRatio 1155 65
+SkillDamage 4 66 10
+MeleeRatio 1171 66
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
-DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
+DRenown 99 99 0 20802 39 20802 2 0 0 20802 2972 5 6 1 1 1 5 3 2 25 25 11 4 1 -
 DMastery void 1
-HMV  143 143 286 552 154 154
+HMV  143 143 289 552 154 154
 NewGold 1
 NewPlat 0
-NewCopp 342
-NewSilv 79
+NewCopp 365
+NewSilv 106
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 74
+AchKills 75
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -84,12 +84,12 @@ Achv bounty-first 1797344210
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount dungeon-runs 1
-AchCount dungeon-floors 2
+AchCount dungeon-floors 3
 AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797360249
+LastOut  1797360296
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -100,8 +100,8 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 592
-Exp  20567
+QuestPnts 777
+Exp  20667
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -149,7 +149,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 549 154
-Cond 0 2 2
+Cond 0 1 1
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -219,8 +219,8 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  18  12   3   2    2097152          0
-AffD 'sanctuary'  19  12   0   0        128          0
+AffD 'haste'  18  11   3   2    2097152          0
+AffD 'sanctuary'  19  11   0   0        128          0
 End
 
 #O
@@ -230,7 +230,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 150 0 0
+Val  0 0 149 0 0
 End
 
 #O
@@ -965,6 +965,24 @@ Val  1 1 1 1 0
 ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 10.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797360245000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name moth-eaten circlet junk~
+ShD  a Moth-eaten circlet~
+Desc A Moth-eaten circlet lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe moth-eaten circlet junk provenance~ a Moth-eaten circlet, item level 9.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359330000.
 ~
 End
 

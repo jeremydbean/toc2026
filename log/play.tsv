@@ -30116,3 +30116,17 @@
 1797360255	cmd	DaBot	10	40017	dungeon.are	standing	100	0	-	west		A drift-choked corridor //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.	-	+
 1797360257	cmd	DaBot	10	40000	dungeon.are	standing	100	0	-	north		The foot of the ice stair //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.  The ice stair you came down has	-	+
 1797360258	cmd	DaBot	10	40019	dungeon.are	standing	100	0	-	west		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
+1797360260	cmd	DaBot	10	40019	dungeon.are	standing	100	0	-	kill	foe	An ice viper parries your attack. // An ice viper dodges your attack. // Your pierce grazes an ice viper.	-	+
+1797360290	coin	DaBot	10	40019	dungeon.are	+1	loot	autoloot	corpse of an ice viper	20943
+1797360290	coin	DaBot	10	40019	dungeon.are	+22	loot	(violence)	corpse of an ice viper	20965
+1797360290	cmd	DaBot	10	40019	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (16/21 cleared), 124 min left. // The stair down is in A frozen stair going down, 10 rooms away: head east from here, then go DOWN. // This run: +1.2 levels (cap 0), 2380 experience, 18	-	+
+1797360291	cmd	DaBot	10	40019	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360293	cmd	DaBot	10	40000	dungeon.are	standing	100	0	-	east		The foot of the ice stair //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.  The ice stair you came down has	-	+
+1797360294	cmd	DaBot	10	40001	dungeon.are	standing	100	0	-	north		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  This is a healing room.	-	+
+1797360296	cmd	DaBot	10	40002	dungeon.are	standing	100	0	-	north		A cracked ice corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  The ice	-	+
+1797360296	laid	-	0	0	-	925	herb	51	a piece of kelp	24360	chess.are	scatter
+1797360296	laid	-	0	0	-	926	herb	46	a juniper berry	24376	chess.are	scatter
+1797360297	cmd	DaBot	10	40003	dungeon.are	standing	100	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison misses you. // A cold vaulted hall	-	+
+1797360298	cmd	DaBot	10	40004	dungeon.are	standing	100	0	-	north		A narrow ice crevasse //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797360300	cmd	DaBot	10	40018	dungeon.are	standing	100	0	-	north		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.	-	+
+1797360301	cmd	DaBot	10	40018	dungeon.are	standing	100	0	-	kill	foe	Your pierce grazes the giant. // Your pierce misses the giant. // Your pierce scratches the giant.	-	-
