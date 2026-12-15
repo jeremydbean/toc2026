@@ -33335,3 +33335,12 @@
 1797375417	cmd	DaBot	23	40078	dungeon.are	standing	98	0	-	south		A chamber of silent bells //   Something vast moves in the black beyond the edge, and is gone.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
 1797375418	cmd	DaBot	23	40079	dungeon.are	standing	98	0	-	south		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1797375419	cmd	DaBot	23	40079	dungeon.are	standing	88	0	-	kill	foe	Your slash DISEMBOWELS a Shadow Daemon! [-43] // A Shadow Daemon dodges your attack. // Your slash devastates a Shadow Daemon! [-32]	-	-
+1797375426	coin	DaBot	23	40079	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	14300870
+1797375426	coin	DaBot	23	40079	dungeon.are	+44	loot	(violence)	corpse of a Shadow Daemon	14300914
+1797375427	cmd	DaBot	23	40079	dungeon.are	standing	95	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (16/20 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3669 experience, 0 quest points.	-	+
+1797375428	cmd	DaBot	23	40080	dungeon.are	standing	95	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797375429	cmd	DaBot	23	40080	dungeon.are	standing	95	0	-	kill	foe	The shadow dodges your attack. // Your slash decimates the shadow! [-28] // The shadow dodges your attack.	-	-
+1797375434	item	DaBot	23	40080	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797375434	item	DaBot	23	40080	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=69 cond=100 inside=0	obj_update
+1797375434	item	DaBot	23	40080	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=71 cond=100 inside=0	obj_update
+1797375434	item	DaBot	23	40080	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
