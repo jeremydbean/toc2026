@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797343785
+LogO 1797343842
 Vers 4
 Prom ~
 Race human~
@@ -25,20 +25,22 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 276
+Plyd 333
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
+SkillDamage 8 2 5
+MeleeRatio 1413 2
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
-DRenown 0 0 0 20802 0 0 0 0 0 20802 2972 0 6 1 0 1 5 0 2 25 1 11 4 0 -
-HMV  64 64 187 371 124 124
+DRenown 0 0 0 20802 0 0 0 0 0 20802 2972 0 6 1 0 1 5 0 2 25 4 11 4 0 -
+HMV  64 64 188 371 124 124
 NewGold 0
 NewPlat 0
-NewCopp 6
+NewCopp 34
 NewSilv 0
 BankCP 0
 IntTime 1797343562
@@ -47,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1
+AchKills 4
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -66,7 +68,7 @@ Achv weapons-5 1797343611
 Achv funny-sleepwalk 1797343658
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797343785
+LastOut  1797343842
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -77,7 +79,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  10100
+Exp  10470
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -125,7 +127,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 64 371 124
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -178,10 +180,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'poison'   5   0   0   0          0          0
-AffD 'armor'   5  22 -20  17          0          0
-AffD 'sanctuary'  29  57   0   0        128          0
-AffD 'haste'  30  57   3   2    2097152          0
+AffD 'armor'   5  21 -20  17          0          0
+AffD 'sanctuary'  29  56   0   0        128          0
+AffD 'haste'  30  56   3   2    2097152          0
 End
 
 #O
@@ -191,7 +192,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 195 0 0
+Val  0 0 194 0 0
 End
 
 #O
@@ -228,6 +229,41 @@ Wear 17
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 3093
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3094
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #END

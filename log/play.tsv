@@ -59379,3 +59379,36 @@
 1797343787	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	load	obj 3093	You create an endless water jug.	-	-
 1797343789	got	DaBot	5	40005	dungeon.are	3094	an endless snack pack	food	1	0	load	-
 1797343789	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	load	obj 3094	You create an endless snack pack.	-	-
+1797343792	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797343792	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate       n/a       // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797343792	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (1/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 100 experience, 0 quest points.	-	+
+1797343794	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797343796	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the master mindflayer. // Your pierce scratches the master mindflayer. // Your pierce scratches the master mindflayer.	-	+
+1797343804	coin	DaBot	5	40005	dungeon.are	+2	loot	autoloot	corpse of the master mindflayer	8
+1797343804	coin	DaBot	5	40005	dungeon.are	+10	loot	(violence)	corpse of the master mindflayer	18
+1797343805	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (2/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 235 experience, 0 quest points.	-	+
+1797343806	cmd	DaBot	5	40006	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797343807	cmd	DaBot	5	40006	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches A githyanki hunter. // Your pierce scratches A githyanki hunter. // A githyanki hunter dodges your attack.	-	-
+1797343822	got	DaBot	5	40006	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of A githyanki hunter
+1797343822	coin	DaBot	5	40006	dungeon.are	+2	loot	autoloot	corpse of A githyanki hunter	20
+1797343822	coin	DaBot	5	40006	dungeon.are	+10	loot	(violence)	corpse of A githyanki hunter	30
+1797343823	cmd	DaBot	5	40006	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (3/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 370 experience, 0 quest points.	-	+
+1797343824	cmd	DaBot	5	40007	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797343825	got	DaBot	5	40007	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797343825	cmd	DaBot	5	40007	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797343826	cmd	DaBot	5	40008	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
+1797343827	cmd	DaBot	5	40008	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the junior mindflayer. // Your pierce scratches the junior mindflayer. // Your pierce scratches the junior mindflayer.	-	-
+1797343828	coin	DaBot	5	40008	dungeon.are	+2	loot	autoloot	corpse of the junior mindflayer	32
+1797343828	coin	DaBot	5	40008	dungeon.are	+2	loot	(violence)	corpse of the junior mindflayer	34
+1797343830	cmd	DaBot	5	40008	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (4/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 5), 470 experience, 0 quest points.	-	+
+1797343830	cmd	DaBot	5	40009	dungeon.are	standing	100	0	-	west		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797343831	cmd	DaBot	5	40009	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797343832	cmd	DaBot	5	40009	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches the shadow. // Your pierce scratches the shadow. // Your pierce scratches the shadow.	-	-
+1797343842	laid	-	0	0	-	880	herb	39	a chervil leaf	29289	korzath2.are	scatter
+1797343842	laid	-	0	0	-	881	herb	45	a sarsaparilla vine	29312	korzath2.are	scatter
+1797343842	laid	-	0	0	-	882	component	57	a trolls fingernail	19136	rome.are	scatter
+1797343843	got	DaBot	5	40009	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the shadow
+1797343843	coin	DaBot	5	40009	dungeon.are	+2	loot	autoloot	corpse of the shadow	36
+1797343843	coin	DaBot	5	40009	dungeon.are	+8	loot	(violence)	corpse of the shadow	44
+1797343844	cmd	DaBot	5	40009	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (5/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 586 experience, 0 quest points.	-	+
+1797343845	cmd	DaBot	5	40010	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // Faint, dying stars drift past far below, too slow to watch.	-	+
