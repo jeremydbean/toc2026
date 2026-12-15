@@ -31429,3 +31429,9 @@
 1797368697	laid	-	0	0	-	1357	herb	34	an amaranth plant	18142	icekeep.are	scatter
 1797368697	laid	-	0	0	-	1358	herb	49	a pomegranate	18135	icekeep.are	scatter
 1797368697	laid	-	0	0	-	1359	component	68	a gorgon's horn	25140	underdrk.are	scatter
+1797368770	refused	DaBot	15	39800	dungeon.are	sleeping	100	0	-	dungeon	waive dabot	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797368771	laid	-	0	0	-	1360	component	67	a beholder's eye	15084	campus.are	scatter
+1797368772	cmd	DaBot	15	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797368773	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	dungeon	waive dabot	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797368775	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797368775	refused	DaBot	15	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
