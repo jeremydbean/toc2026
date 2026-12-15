@@ -30899,3 +30899,38 @@
 1797367600	laid	-	0	0	-	1159	herb	48	an alfalfa sprout	4521	dresden.are	scatter
 1797367600	laid	-	0	0	-	1160	herb	37	a sprig of catnip	4630	dresden.are	scatter
 1797367600	laid	-	0	0	-	1161	component	71	a goblin's finger	38	connect.are	scatter
+1797367731	item	DaBot	11	40033	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797367731	item	DaBot	11	40033	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797367731	laid	-	0	0	-	1162	component	55	a unicorn horn	6117	haon.are	scatter
+1797367732	cmd	DaBot	11	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797367734	item	DaBot	11	39800	dungeon.are	39826	boots	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39832	a Fine armband	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39829	a Cracked shield	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39834	a Fine pendant	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39824	a Plain hood	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39834	a Cracked pendant	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39828	armguards	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39829	a Cracked tower shield	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39833	a Fine ring	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39825	Sturdy legguards	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39827	Plain gauntlets	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39827	Sound gauntlets	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39827	Rusted gloves	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39834	a Fine torc	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39824	a Moth-eaten circlet	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39823	a Frayed jerkin	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39825	Superior greaves	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39824	a Champion's coif of the Oak	type=armor level=9 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39823	a Frayed hauberk	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39830	a Rusted cape	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39823	a Plain robe	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	item	DaBot	11	39800	dungeon.are	39824	a Frayed hood	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797367734	coin	DaBot	11	39800	dungeon.are	+1088882	other	salvage	-	1416684
+1797367734	achieved	DaBot	11	39800	dungeon.are	carry-one-platinum	5	355	salvage
+1797367734	achieved	DaBot	11	39800	dungeon.are	four-denominations	10	365	salvage
+1797367734	cmd	DaBot	11	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. //                     ACHIEVEMENT EARNED // Walking Wallet  +5 points	-	+
+1797367734	cmd	DaBot	11	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 27 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 105 (45 of the 300 a day allows earned today).  Bount	-	+
+1797367735	cmd	DaBot	11	40000	dungeon.are	standing	100	13	-	dungeon	start	Found for you: fist wraps of Draga. // Upgrade: +12% damage per round over Plain gauntlets. // {0RSomething rare walks this floor: the Weeping Bride.	-	+
+1797367735	cmd	DaBot	11	40000	dungeon.are	standing	100	0	-	wear	draga	You do not have that item.	-	-
