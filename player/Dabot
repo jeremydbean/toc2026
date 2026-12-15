@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797344190
+LogO 1797344262
 Vers 4
 Prom ~
 Race human~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 681
+Plyd 753
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 16 6
-MeleeRatio 1078 16
+SkillDamage 4 22 6
+MeleeRatio 996 22
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
-DRenown 4 4 0 20802 4 0 0 0 0 20802 2972 0 6 1 0 1 5 1 2 25 23 11 4 0 -
-HMV  68 77 197 407 109 130
+DRenown 34 34 0 20802 4 0 1 0 0 20802 2972 4 6 1 0 1 5 1 2 25 25 11 4 0 -
+HMV  71 77 200 407 117 130
 NewGold 0
 NewPlat 0
-NewCopp 203
+NewCopp 259
 NewSilv 15
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 23
+AchKills 29
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -67,10 +67,14 @@ Achv weapons-1 1797343611
 Achv weapons-3 1797343611
 Achv weapons-5 1797343611
 Achv funny-sleepwalk 1797343658
+Achv loot-magic 1797344204
+Achv gem-first 1797344210
+Achv bounty-first 1797344210
 AchCount dungeon-floors 1
+AchCount dungeon-bounties 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797344190
+LastOut  1797344262
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -81,8 +85,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 213
-Exp  12818
+QuestPnts 223
+Exp  13492
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -130,7 +134,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 77 407 130
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -183,9 +187,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'   4  16 -20  17          0          0
-AffD 'sanctuary'  29  51   0   0        128          0
-AffD 'haste'  29  51   3   2    2097152          0
+AffD 'armor'   4  15 -20  17          0          0
+AffD 'sanctuary'  28  50   0   0        128          0
+AffD 'haste'  29  50   3   2    2097152          0
 End
 
 #O
@@ -195,7 +199,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 189 0 0
+Val  0 0 188 0 0
 End
 
 #O
@@ -221,7 +225,7 @@ Vnum 3701
 Nest 0
 Wear 16
 Cost 0
-Cond 100
+Cond 99
 Repd 0
 End
 
@@ -466,6 +470,83 @@ Cond 100
 Repd 0
 Val  6 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name kite shield magic~
+ShD  a kite shield~
+Desc A kite shield lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe kite shield magic provenance~ a kite shield, item level 6.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344204000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine signet common~
+ShD  a Fine signet~
+Desc A Fine signet lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe fine signet common provenance~ a Fine signet, item level 6.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344240000.
+~
 End
 
 #END
