@@ -31243,3 +31243,20 @@
 1797368383	cmd	DaBot	14	40065	dungeon.are	standing	71	0	-	south		A narrow burial passage //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
 1797368384	cmd	DaBot	14	40064	dungeon.are	standing	71	0	-	west		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
 1797368386	cmd	DaBot	14	40064	dungeon.are	standing	71	0	-	kill	foe	Your slash grazes the small bat. [-8] // Your slash hits the small bat. [-10] // Your slash hits the small bat. [-9]	-	-
+1797368390	got	DaBot	14	40064	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the small bat
+1797368390	coin	DaBot	14	40064	dungeon.are	+1	loot	autoloot	corpse of the small bat	1953322
+1797368390	coin	DaBot	14	40064	dungeon.are	+20	loot	(violence)	corpse of the small bat	1953342
+1797368390	cmd	DaBot	14	40064	dungeon.are	standing	71	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (8/16 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5109 experience, 185 quest points.	-	+
+1797368391	cmd	DaBot	14	40072	dungeon.are	standing	71	0	-	north		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  The air is // cold and smells of wet stone and old incense.	-	+
+1797368392	cmd	DaBot	14	40072	dungeon.are	standing	71	0	-	kill	foe	Your slash maims an animated skeleton! [-33] // Your slash scratches an animated skeleton. [-3] // An animated skeleton parries your attack.	-	+
+1797368393	coin	DaBot	14	40072	dungeon.are	+1	loot	autoloot	corpse of an animated skeleton	1953343
+1797368393	coin	DaBot	14	40072	dungeon.are	+22	loot	(violence)	corpse of an animated skeleton	1953365
+1797368395	cmd	DaBot	14	40072	dungeon.are	standing	71	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (9/16 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5209 experience, 185 quest points.	-	+
+1797368396	cmd	DaBot	14	40077	dungeon.are	standing	71	0	-	north		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797368396	cmd	DaBot	14	40077	dungeon.are	standing	71	0	-	kill	foe	Your slash hits the centipede. [-9] // Your slash hits the centipede. [-12] // Your slash injures the centipede. [-14]	-	+
+1797368402	got	DaBot	14	40077	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the centipede
+1797368402	coin	DaBot	14	40077	dungeon.are	+1	loot	autoloot	corpse of the centipede	1953366
+1797368402	coin	DaBot	14	40077	dungeon.are	+26	loot	(violence)	corpse of the centipede	1953392
+1797368402	cmd	DaBot	14	40077	dungeon.are	standing	65	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 13 (10/16 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 5356 experience, 185 quest points.	-	+
+1797368403	cmd	DaBot	14	40079	dungeon.are	standing	65	0	-	north		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.  A faint	-	+
+1797368404	cmd	DaBot	14	40077	dungeon.are	standing	65	0	-	south		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
