@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797359324
+LogO 1797359330
 Vers 4
 Prom ~
 Race human~
@@ -13,7 +13,7 @@ Psionic  0
 PsiGrant 0
 PsiSpec ~
 PsiKnown ~
-FeatUsed 64
+FeatUsed 66
 FeatHint 544
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2099
+Plyd 2105
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,14 +36,14 @@ SkillDamage 4 50 8
 MeleeRatio 1174 50
 Scro 22
 Room 39800
-Dungeon 0 1797344846 0 0 1576
+Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
 HMV  120 120 252 513 148 148
-NewGold 0
+NewGold 1
 NewPlat 0
-NewCopp 656
-NewSilv 36
+NewCopp 24
+NewSilv 79
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -88,7 +88,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797359324
+LastOut  1797359330
 Rested 380 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -334,24 +334,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name frayed kite shield junk~
-ShD  a Frayed kite shield~
-Desc A Frayed kite shield lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed kite shield junk provenance~ a Frayed kite shield, item level 5.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343876000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -364,24 +346,6 @@ Cond 100
 Repd 0
 Val  5 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name battleworn broadsword junk~
-ShD  a Battleworn broadsword~
-Desc A Battleworn broadsword lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 7 3 0
-ExDe battleworn broadsword junk provenance~ a Battleworn broadsword, item level 5.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343979000.
-~
 End
 
 #O
@@ -404,23 +368,6 @@ End
 #O
 Vnum 39830
 Nest 0
-Name plain cloak common~
-ShD  a Plain cloak~
-Desc A Plain cloak lies here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-ExDe plain cloak common provenance~ a Plain cloak, item level 6.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797344066000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
 Name sturdy mantle common~
 ShD  a Sturdy mantle~
 Desc A Sturdy mantle lies here.~
@@ -437,24 +384,6 @@ ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 5.
 End
 
 #O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 6.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797344114000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -470,24 +399,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 6.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344174000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -500,25 +411,6 @@ Cond 100
 Repd 0
 Val  6 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name kite shield magic~
-ShD  a kite shield~
-Desc A kite shield lies here.~
-ExtF 64
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe kite shield magic provenance~ a kite shield, item level 6.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344204000.
-~
 End
 
 #O
@@ -559,137 +451,6 @@ Cond 100
 Repd 0
 Val  6 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine signet common~
-ShD  a Fine signet~
-Desc A Fine signet lies here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine signet common provenance~ a Fine signet, item level 6.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344240000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name champions girdle magic~
-ShD  a Champion's girdle~
-Desc A Champion's girdle lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe champions girdle magic provenance~ a Champion's girdle, item level 7.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344345000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn sash junk~
-ShD  a Battleworn sash~
-Desc A Battleworn sash lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn sash junk provenance~ a Battleworn sash, item level 7.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344375000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine sleeves common~
-ShD  Fine sleeves~
-Desc Fine sleeves lie here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine sleeves common provenance~ Fine sleeves, item level 7.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344381000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain breastplate common~
-ShD  a Plain breastplate~
-Desc A Plain breastplate lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain breastplate common provenance~ a Plain breastplate, item level 7.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344486000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sash magic~
-ShD  a sash~
-Desc A sash lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sash magic provenance~ a sash, item level 7.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344492000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sleeves magic~
-ShD  sleeves~
-Desc Sleeves lie here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sleeves magic provenance~ sleeves, item level 7.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344510000.
-~
 End
 
 #O
@@ -816,24 +577,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name moth-eaten ring junk~
-ShD  a Moth-eaten ring~
-Desc A Moth-eaten ring lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe moth-eaten ring junk provenance~ a Moth-eaten ring, item level 8.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344795000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -881,24 +624,6 @@ Cond 100
 Repd 0
 Val  8 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 8.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Between (run 37), 2026-12-15; serial 1797344861000.
-~
 End
 
 #O
@@ -1020,24 +745,6 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy hood common~
-ShD  a Sturdy hood~
-Desc A Sturdy hood lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy hood common provenance~ a Sturdy hood, item level 9.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Between (run 37), 2026-12-15; serial 1797345222000.
-~
 End
 
 #O

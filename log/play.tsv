@@ -59926,3 +59926,28 @@
 1797359328	cmd	DaBot	9	39800	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797359328	cmd	DaBot	9	39800	dungeon.are	standing	100	0	-	spells		Level  5: magic missile        16 mana   // Level  7: armor                25 mana  chill touch          25 mana   //           refresh              25 mana  	-	+
 1797359328	cmd	DaBot	9	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 27 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 93 (33 of the 300 a day allows earned today).  Bounti	-	+
+1797359330	item	DaBot	9	39800	dungeon.are	39824	a Sturdy hood	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39826	Cracked boots	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39833	a Moth-eaten ring	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39828	sleeves	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39831	a sash	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39823	a Plain breastplate	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39828	Fine sleeves	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39831	a Battleworn sash	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39831	a Champion's girdle	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39833	a Fine signet	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39829	a kite shield	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39832	a Sound cuff	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39832	a Plain cuff	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39830	a Plain cloak	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39820	a Battleworn broadsword	type=weapon level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	item	DaBot	9	39800	dungeon.are	39829	a Frayed kite shield	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797359330	coin	DaBot	9	39800	dungeon.are	+13668	other	salvage	-	17924
+1797359330	cmd	DaBot	9	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 1g 36s 68c.	-	-
+1797359330	cmd	DaBot	9	40000	dungeon.are	standing	100	15	-	dungeon	start hard	Found for you: a Moth-eaten circlet. // About the same as a Frayed hood. // {0RSomething rare walks this floor: Rimefang.	-	+
+1797359333	cmd	DaBot	9	40001	dungeon.are	standing	100	0	-	north		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  This is a healing room.	-	+
+1797359334	cmd	DaBot	9	40002	dungeon.are	standing	100	0	-	north		A cracked ice corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  The ice	-	+
+1797359335	cmd	DaBot	9	40002	dungeon.are	standing	100	0	-	cast	'chill touch' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797359336	cmd	DaBot	9	40002	dungeon.are	standing	100	0	-	kill	foe	Your pierce misses a bear. // Your pierce scratches a bear. // Your pierce grazes a bear.	-	-
+1797359338	cmd	DaBot	9	40002	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // ( 3) a chipped ruby // (10) a pale mana draught	-	+
+1797359339	cmd	DaBot	9	40002	dungeon.are	fighting	100	0	fight	cast	'magic missile'	Your not skilled enough yet, best go practice some more.	-	-
