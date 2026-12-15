@@ -31523,3 +31523,29 @@
 1797369138	cmd	DaBot	16	40163	dungeon.are	standing	77	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: lure                 33 mana   // Level 16: infravision          50 mana  	-	+
 1797369138	cmd	DaBot	16	40163	dungeon.are	standing	77	0	-	wear	bear	You stop using Plain sandals. // You wear Keen sabatons of the Bear on your feet.	-	-
 1797369139	cmd	DaBot	16	40163	dungeon.are	standing	77	0	-	kill	foe	Your slash hits the shadow. [-12] // Your slash grazes the shadow. [-5] // Your slash mauls the shadow. [-21]	-	-
+1797369150	got	DaBot	16	40163	dungeon.are	39827	Sound gauntlets	armor	16	81664	autoloot	corpse of the shadow
+1797369150	got	DaBot	16	40163	dungeon.are	39837	a mana draught	potion	16	40832	autoloot	corpse of the shadow
+1797369150	coin	DaBot	16	40163	dungeon.are	+1	loot	autoloot	corpse of the shadow	3820124
+1797369150	coin	DaBot	16	40163	dungeon.are	+32	loot	(violence)	corpse of the shadow	3820156
+1797369150	cmd	DaBot	16	40163	dungeon.are	standing	77	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (9/23 cleared), 138 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369151	cmd	DaBot	16	40177	dungeon.are	standing	77	0	-	west		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797369152	cmd	DaBot	16	40177	dungeon.are	standing	77	0	-	kill	foe	Your slash maims the ghoul! [-35] // Your slash decimates the ghoul! [-28] // Your slash injures the ghoul. [-13]	-	-
+1797369159	got	DaBot	16	40177	dungeon.are	39837	a healing draught	potion	16	40832	autoloot	corpse of the ghoul
+1797369159	coin	DaBot	16	40177	dungeon.are	+1	loot	autoloot	corpse of the ghoul	3820157
+1797369159	coin	DaBot	16	40177	dungeon.are	+36	loot	(violence)	corpse of the ghoul	3820193
+1797369159	cmd	DaBot	16	40177	dungeon.are	standing	76	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (10/23 cleared), 138 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369160	cmd	DaBot	16	40176	dungeon.are	standing	76	0	-	south		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797369161	cmd	DaBot	16	40176	dungeon.are	standing	76	0	-	kill	foe	Your slash maims a Lost Soul! [-34] // A Lost Soul dodges your attack. // Your slash wounds a Lost Soul. [-17]	-	-
+1797369162	got	DaBot	16	40176	dungeon.are	39837	a healing draught	potion	16	40832	autoloot	corpse of a Lost Soul
+1797369162	coin	DaBot	16	40176	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	3820194
+1797369162	coin	DaBot	16	40176	dungeon.are	+32	loot	(violence)	corpse of a Lost Soul	3820226
+1797369164	cmd	DaBot	16	40176	dungeon.are	standing	76	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (11/23 cleared), 138 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369164	cmd	DaBot	16	40172	dungeon.are	standing	76	0	-	south		A Healing Room //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.  This is a healing	-	+
+1797369165	cmd	DaBot	16	40165	dungeon.are	standing	76	0	-	south		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797369166	cmd	DaBot	16	40165	dungeon.are	standing	76	0	-	kill	foe	Your slash grazes a Lost Soul. [-5] // Your slash decimates a Lost Soul! [-28] // Your slash grazes a Lost Soul. [-8]	-	+
+1797369174	got	DaBot	16	40165	dungeon.are	39837	a mana draught	potion	16	40832	autoloot	corpse of a Lost Soul
+1797369174	coin	DaBot	16	40165	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	3820227
+1797369174	coin	DaBot	16	40165	dungeon.are	+36	loot	(violence)	corpse of a Lost Soul	3820263
+1797369174	cmd	DaBot	16	40165	dungeon.are	standing	76	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (12/23 cleared), 138 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369175	cmd	DaBot	16	40162	dungeon.are	standing	76	0	-	east		A low vaulted crypt //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797369176	cmd	DaBot	16	40162	dungeon.are	standing	76	0	-	west		A champion dark apparition lunges into your path before you can get away! // You parry a champion dark apparition's attack.	-	-
