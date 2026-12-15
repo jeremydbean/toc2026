@@ -803,6 +803,104 @@ test("salvages unworn magic-or-lower gear in the hall before starting and after 
   yes(has(b.take(), "salvage magic all"), "salvages again after finishing a dungeon")
 end)
 
+test("recognizes shaft of pale light immediately and leaves the dungeon", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Dungeon.Map", { run = 9, floor = 4, floors = 4, rooms = {} })
+  b.room(40050, { n = 40051 })
+  b.take()
+  b.ap:line("A shaft of pale light falls from far above: the way home is open.  DUNGEON LEAVE.")
+  b.tick(1)
+  yes(has(b.take(), "dungeon leave"), "immediately leaves when pale light appears")
+end)
+
+test("climb mode steps up on win, steps back on 2 deaths, and retries after leveling", function()
+  local b = bot()
+  b.ap:command("start climb")
+  b.ap:gmcp("Char.Status", { level = 10, class = "warrior" })
+  eq(b.ap.cfg.start_cmd, "dungeon start", "starts at normal")
+
+  -- Beat Normal -> steps up to Hard.
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 4, floors = 4, rooms = {} })
+  b.room(40010, {})
+  b.ap:line("A shaft of pale light falls from far above: the way home is open.  DUNGEON LEAVE.")
+  b.ap:gmcp("Dungeon.End", { run = 1, floor = 4, reason = "leave" })
+  eq(b.ap.cfg.start_cmd, "dungeon start hard", "beat normal -> hard")
+  eq(b.ap.best_beaten, 1, "best beaten = normal")
+
+  -- Beat Hard -> steps up to Nightmare 1.
+  b.ap:gmcp("Dungeon.Map", { run = 2, floor = 5, floors = 5, rooms = {} })
+  b.room(40020, {})
+  b.ap:line("A shaft of pale light falls from far above: the way home is open.  DUNGEON LEAVE.")
+  b.ap:gmcp("Dungeon.End", { run = 2, floor = 5, reason = "leave" })
+  eq(b.ap.cfg.start_cmd, "dungeon start nightmare 1", "beat hard -> nightmare 1")
+  eq(b.ap.best_beaten, 2, "best beaten = hard")
+
+  -- Nightmare 1 too hard: 2 deaths -> recovers corpse then leaves and steps back to Hard.
+  b.ap:gmcp("Dungeon.Map", { run = 3, floor = 1, floors = 5, rooms = {} })
+  b.room(40030, {})
+  b.ap:line("You have been KILLED!!")
+  eq(b.ap.abandon_run, false, "1 death keeps trying")
+  b.ap.dead = false
+  b.ap.corpse_room = nil
+  b.ap:line("You have been KILLED!!")
+  eq(b.ap.abandon_run, true, "2nd death flags abandon_run")
+  b.ap.dead = false
+  b.ap.corpse_room = nil
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "dungeon leave"), "leaves too-hard dungeon after corpse recovered")
+  b.ap:gmcp("Dungeon.End", { run = 3, floor = 1, reason = "leave" })
+  b.room(39800, {})
+  b.tick(5)
+  eq(b.ap.cfg.start_cmd, "dungeon start hard", "steps back to last beaten (hard)")
+
+  -- After gaining 2 levels and beating Hard, retries Nightmare 1.
+  b.ap:gmcp("Char.Status", { level = 12, class = "warrior" })
+  b.ap:gmcp("Dungeon.Map", { run = 4, floor = 5, floors = 5, rooms = {} })
+  b.room(40040, {})
+  b.ap:line("A shaft of pale light falls from far above: the way home is open.  DUNGEON LEAVE.")
+  b.ap:gmcp("Dungeon.End", { run = 4, floor = 5, reason = "leave" })
+  eq(b.ap.cfg.start_cmd, "dungeon start nightmare 1", "retries nightmare 1 after leveling + win")
+end)
+
+test("fallback food, drink, and regular potions work when endless items are absent", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Items", {
+    inventory = {
+      { name = "a loaf of bread" },
+      { name = "a leather waterskin" },
+      { name = "a potion of healing" },
+      { name = "a mana elixir" },
+    },
+  })
+  b.ap:gmcp("Char.Vitals", { hp = 40, maxhp = 100, mana = 20, maxmana = 100 })
+  b.room(39800, {})
+  b.ap:line("You are hungry.")
+  b.ap:line("You are thirsty.")
+  b.take()
+  b.tick(5)
+  local sent = b.take()
+  yes(has(sent, "eat bread"), "eats carried bread when no endless snack")
+  yes(has(sent, "drink waterskin"), "drinks carried waterskin when no endless jug")
+
+  -- Regular healing potion works in combat even without dungeon draughts.
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.tick(5)
+  yes(has(b.take(), "quaff healing"), "quaffs regular healing potion in combat")
+end)
+
+test("ap salvage rare sets salvage tier to rare", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:command("salvage rare")
+  b.room(39800, {})
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "salvage rare all"), "salvages up to rare when configured")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

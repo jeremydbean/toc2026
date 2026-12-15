@@ -9843,3 +9843,10 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 
 ## SET SKILL reset and SET CHAR class group_known sync (2026-12-15)
 - `src/act_wiz.c` (`sync_class_groups`, `do_sset`, `do_mset`): `SET SKILL <name> reset` now clears all `group_known[]` entries and re-enables only `"rom basics"` plus the character's current class's `base_group`/`default_group`; `SET CHAR <name> class <class>` now swaps out the old class's `base_group`/`default_group` for the new class's. Verified in `tests/test_set_skill_modes.py`.
+
+## Mudlet autopilot climb mode, immediate finish detection, and fallback needs (2026-12-15)
+- `tools/mudlet-autopilot/autopilot.lua` & rebuilt `tools/mudlet-autopilot/ToCAutopilot.xml`:
+  - Immediately sets `boss_slain` / `run_won` on `"A shaft of pale light falls from far above: the way home is open"` (and `"The boss is slain and the light home is open: DUNGEON LEAVE"`) instead of waiting for a `dungeon` poll.
+  - Added progressive climb mode (`ap start climb` / `ap climb on|off`): climbs `normal -> hard -> nightmare 1..10`, steps back to `best_beaten` on `>= 2` deaths in a run, unbeaten collapse/timeout, or locked-tier refusal, and retries the next tier after 2 levels gained or 2 wins at `best_beaten`. Logs run duration, total elapsed time, and level 50 / Hero (51) milestones.
+  - Added fallback carried food/drink (`bread`, `waterskin`, etc.) and regular healing/mana potions when endless snack/jug/draughts are absent, plus configurable `ap salvage junk|common|magic|rare|epic|off`.
+  - Verified with `lua tests/autopilot_spec.lua` (41/41 passing).

@@ -51,11 +51,54 @@ AP.defaults = {
   buff_above_mana = 50,     -- percent: buffs only with this much mana
   heal_below_hp = 50,       -- percent: a cure spell in a fight below this
   loot = true,              -- turns AUTOLOOT and AUTOGOLD on (AUTOLIST first)
-  salvage = true,           -- salvages unworn magic/common/junk dungeon gear in the hall
+  salvage = true,           -- salvages unworn dungeon gear in the hall
+  salvage_tier = "magic",   -- highest tier to auto-salvage (junk|common|magic|rare|epic)
+  climb = false,            -- progressively climb normal -> hard -> nightmare 1..10
+  max_deaths_per_run = 2,   -- in climb mode, this many deaths in one run = too hard
   stuck_after = 120,        -- seconds with no progress before a re-sweep
   poll_hall = 60,           -- seconds between DUNGEON checks while waiting
   sleep_in_hall = true,
 }
+
+local CLIMB_LADDER = {
+  { label = "normal",       cmd = "dungeon start" },
+  { label = "hard",         cmd = "dungeon start hard" },
+  { label = "nightmare 1",  cmd = "dungeon start nightmare 1" },
+  { label = "nightmare 2",  cmd = "dungeon start nightmare 2" },
+  { label = "nightmare 3",  cmd = "dungeon start nightmare 3" },
+  { label = "nightmare 4",  cmd = "dungeon start nightmare 4" },
+  { label = "nightmare 5",  cmd = "dungeon start nightmare 5" },
+  { label = "nightmare 6",  cmd = "dungeon start nightmare 6" },
+  { label = "nightmare 7",  cmd = "dungeon start nightmare 7" },
+  { label = "nightmare 8",  cmd = "dungeon start nightmare 8" },
+  { label = "nightmare 9",  cmd = "dungeon start nightmare 9" },
+  { label = "nightmare 10", cmd = "dungeon start nightmare 10" },
+}
+
+local FOOD_WORDS = {
+  "bread", "rations", "ration", "meat", "pie", "cake", "apple",
+  "berry", "cheese", "steak", "jerky", "mushroom", "loaf", "biscuit",
+}
+local DRINK_WORDS = {
+  "waterskin", "skin", "canteen", "flask", "jug", "gourd", "bottle",
+}
+
+local function format_elapsed(secs)
+  secs = math.max(0, math.floor(secs or 0))
+  local h = math.floor(secs / 3600)
+  local m = math.floor((secs % 3600) / 60)
+  local s = secs % 60
+  if h > 0 then return string.format("%dh %dm", h, m) end
+  if m > 0 then return string.format("%dm %ds", m, s) end
+  return string.format("%ds", s)
+end
+
+local function match_word_list(low, words)
+  for _, w in ipairs(words) do
+    if string.find(low, "%f[%a]" .. w .. "%f[%A]") then return w end
+  end
+  return nil
+end
 
 -- Spells the autopilot casts, by the names SPELLS lists. Of the attack
 -- spells known, affordable, and not blocked by a missing prerequisite,
@@ -203,13 +246,25 @@ function AP:reset_all()
   self.level = nil          -- character level from Char.Status
   self.has_snack = nil      -- nil=unknown, true/false from Char.Items or refusal
   self.has_jug = nil        -- nil=unknown, true/false from Char.Items or refusal
+  self.food_word = nil      -- fallback carried food noun from Char.Items
+  self.drink_word = nil     -- fallback carried drink noun from Char.Items
   self.heal_draughts = 0    -- carried dungeon healing draughts (Char.Items)
   self.mana_draughts = 0    -- carried dungeon mana draughts (Char.Items)
-  self.last_need_cmd = nil  -- "snack", "jug", "heal_draught", or "mana_draught"
+  self.heal_potion_word = nil -- fallback non-draught healing potion noun
+  self.mana_potion_word = nil -- fallback non-draught mana potion noun
+  self.last_need_cmd = nil  -- "snack", "jug", "food", "drink", "heal_draught", "mana_draught", "heal_potion", "mana_potion"
   self.sleep_blocked_until = 0
   self.affects = nil        -- name -> true from Char.Affects (nil: none seen)
   self.buff_tried = {}      -- name -> when last cast
   self.no_mana_until = 0
+  self.started_at = nil
+  self.milestone_50 = false
+  self.milestone_51 = false
+  self.climb_idx = 1
+  self.best_beaten = 1
+  self.holding_at_best = false
+  self.wins_at_best = 0
+  self.failed_at_level = nil
   self:reset_run()
 end
 
@@ -217,6 +272,11 @@ function AP:reset_run()
   self.in_run = false
   self.floor, self.floors, self.run_id = nil, nil, nil
   self.boss_slain = false
+  self.run_won = false
+  self.run_failed = false
+  self.abandon_run = false
+  self.run_deaths = 0
+  self.run_started_at = nil
   self.can_start = false
   self.return_from_hall = false
   self.left_reason = nil
@@ -289,15 +349,94 @@ function AP:in_dungeon()
   return r ~= nil and r >= self.cfg.dungeon_lo and r <= self.cfg.dungeon_hi
 end
 
+function AP:climb_label(idx)
+  local entry = CLIMB_LADDER[idx or self.climb_idx or 1]
+  return entry and entry.label or "normal"
+end
+
+function AP:climb_on_win(now)
+  self.runs = self.runs + 1
+  local run_secs = self.run_started_at and (now - self.run_started_at) or nil
+  local total_secs = self.started_at and (now - self.started_at) or nil
+  local cur_label = self:climb_label(self.climb_idx)
+  local bits = { "run #" .. self.runs .. " done" }
+  if self.cfg.climb then bits[#bits + 1] = "(" .. cur_label .. ")" end
+  if run_secs then bits[#bits + 1] = "in " .. format_elapsed(run_secs) end
+  if self.level then bits[#bits + 1] = "level " .. self.level end
+  if total_secs then bits[#bits + 1] = "elapsed " .. format_elapsed(total_secs) end
+
+  if self.cfg.climb then
+    if self.climb_idx > (self.best_beaten or 1) then
+      self.best_beaten = self.climb_idx
+    end
+    if self.holding_at_best then
+      self.wins_at_best = (self.wins_at_best or 0) + 1
+      local leveled_up = self.level and self.failed_at_level and (self.level >= self.failed_at_level + 2)
+      if (leveled_up or self.wins_at_best >= 2) and self.climb_idx < #CLIMB_LADDER then
+        self.holding_at_best = false
+        self.wins_at_best = 0
+        self.climb_idx = self.climb_idx + 1
+        self.cfg.start_cmd = CLIMB_LADDER[self.climb_idx].cmd
+        bits[#bits + 1] = "-> retrying " .. self:climb_label(self.climb_idx)
+      else
+        bits[#bits + 1] = "-> staying on " .. self:climb_label(self.climb_idx)
+      end
+    elseif self.climb_idx < #CLIMB_LADDER then
+      self.climb_idx = self.climb_idx + 1
+      self.cfg.start_cmd = CLIMB_LADDER[self.climb_idx].cmd
+      bits[#bits + 1] = "-> stepping up to " .. self:climb_label(self.climb_idx)
+    end
+  end
+  self.last_said = nil
+  self:say(table.concat(bits, " ") .. ". Back to the hall.")
+end
+
+function AP:climb_on_fail(why)
+  if not self.cfg.climb then return end
+  local target = math.max(1, math.min(self.best_beaten or 1, (self.climb_idx or 1) - 1))
+  local was = self:climb_label(self.climb_idx)
+  self.climb_idx = target
+  self.cfg.start_cmd = CLIMB_LADDER[target].cmd
+  self.holding_at_best = true
+  self.wins_at_best = 0
+  self.failed_at_level = self.level
+  self.last_said = nil
+  self:say(was .. " too hard (" .. tostring(why or "failed") .. "); stepping back to "
+           .. self:climb_label(target) .. ".")
+end
+
 -- ---------------------------------------------------------------- control
 
 function AP:start(mode)
   self:reset_all()
   self.running = true
+  self.started_at = self:now()
   self.hall_salvaged = false
-  if mode == "hard" then self.cfg.start_cmd = "dungeon start hard"
-  else self.cfg.start_cmd = "dungeon start" end
-  self:say("on: " .. self.cfg.start_cmd .. ", then every floor. AP STOP stops.")
+  local nm = type(mode) == "string" and tonumber(string.match(mode, "^nightmare%s+(%d+)$"))
+  if mode == "climb" then
+    self.cfg.climb = true
+    self.climb_idx = 1
+    self.best_beaten = 1
+    self.cfg.start_cmd = CLIMB_LADDER[1].cmd
+  elseif mode == "hard" then
+    self.cfg.climb = false
+    self.climb_idx = 2
+    self.best_beaten = 1
+    self.cfg.start_cmd = "dungeon start hard"
+  elseif nm and nm >= 1 and nm <= 10 then
+    self.cfg.climb = false
+    self.climb_idx = math.min(#CLIMB_LADDER, 2 + nm)
+    self.best_beaten = math.max(1, self.climb_idx - 1)
+    self.cfg.start_cmd = "dungeon start nightmare " .. nm
+  else
+    self.cfg.climb = false
+    self.climb_idx = 1
+    self.best_beaten = 1
+    self.cfg.start_cmd = "dungeon start"
+  end
+  self:say("on: " .. self.cfg.start_cmd
+           .. (self.cfg.climb and " (climb mode: normal -> hard -> nightmare 1..10)" or "")
+           .. ", then every floor. AP STOP stops.")
   if self.cfg.loot then
     -- AUTOLOOT and AUTOGOLD toggle: ask first, and turn on only what is off.
     self:send("autolist")
@@ -316,8 +455,9 @@ end
 
 function AP:status()
   local s = { self.running and "running" or "stopped" }
-  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug right away.
-  if (self.hungry and self.has_snack ~= false) or (self.thirsty and self.has_jug ~= false) then
+  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug (or carried food/drink) right away.
+  if (self.hungry and (self.has_snack ~= false or self.food_word))
+      or (self.thirsty and (self.has_jug ~= false or self.drink_word)) then
     if self:tend_needs(false) then
       self:wait(1)
       return
@@ -335,6 +475,11 @@ function AP:status()
   end
   s[#s + 1] = "hp " .. self:hp_pct() .. "%"
   if self:attack_spell() then s[#s + 1] = "casting " .. self:attack_spell() end
+  if self.cfg.climb then
+    s[#s + 1] = "climb: " .. self:climb_label(self.climb_idx)
+        .. " (best " .. self:climb_label(self.best_beaten) .. ")"
+  end
+  if self.started_at then s[#s + 1] = "elapsed " .. format_elapsed(self:now() - self.started_at) end
   s[#s + 1] = self.runs .. " run(s) done"
   self.last_said = nil
   self:say(table.concat(s, ", "))
@@ -346,7 +491,24 @@ function AP:gmcp(name, data)
   if type(data) ~= "table" then return end
   if name == "Char.Status" then
     if type(data.class) == "string" then self.class = data.class:lower() end
-    if tonumber(data.level) then self.level = tonumber(data.level) end
+    if tonumber(data.level) then
+      local lv = tonumber(data.level)
+      self.level = lv
+      if self.running and self.started_at then
+        if lv >= 50 and not self.milestone_50 then
+          self.milestone_50 = true
+          self.last_said = nil
+          self:say("milestone: reached level 50 in " .. format_elapsed(self:now() - self.started_at)
+                   .. " (" .. self.runs .. " runs).")
+        end
+        if lv >= 51 and not self.milestone_51 then
+          self.milestone_51 = true
+          self.last_said = nil
+          self:say("milestone: reached Hero (level 51) in " .. format_elapsed(self:now() - self.started_at)
+                   .. " (" .. self.runs .. " runs).")
+        end
+      end
+    end
   elseif name == "Char.Affects" then
     self.affects = {}
     for _, a in ipairs(type(data.affects) == "table" and data.affects or {}) do
@@ -355,7 +517,9 @@ function AP:gmcp(name, data)
   elseif name == "Char.Items" then
     if type(data.inventory) == "table" then
       local snack, jug = false, false
+      local food_word, drink_word = nil, nil
       local hd, md = 0, 0
+      local hp_pot, mp_pot = nil, nil
       local vkey = false
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
@@ -363,17 +527,39 @@ function AP:gmcp(name, data)
           if string.find(low, "endless snack", 1, true) then snack = true end
           if string.find(low, "endless water", 1, true) then jug = true end
           if string.find(low, "vault key", 1, true) then vkey = true end
+          if not food_word and not string.find(low, "endless snack", 1, true) then
+            food_word = match_word_list(low, FOOD_WORDS)
+          end
+          if not drink_word and not string.find(low, "endless water", 1, true)
+              and not string.find(low, "potion", 1, true)
+              and not string.find(low, "draught", 1, true) then
+            drink_word = match_word_list(low, DRINK_WORDS)
+          end
           if string.find(low, "draught", 1, true) then
             if string.find(low, "healing", 1, true) then hd = hd + 1 end
             if string.find(low, "mana", 1, true) then md = md + 1 end
+          elseif string.find(low, "potion", 1, true) or string.find(low, "elixir", 1, true)
+              or string.find(low, "vial", 1, true) then
+            local w = string.match(low, "([%a%-]+)%W*$")
+            if not hp_pot and (string.find(low, "heal", 1, true)
+                or string.find(low, "cure", 1, true)
+                or string.find(low, "restore", 1, true)) then
+              hp_pot = w or "potion"
+            elseif not mp_pot and string.find(low, "mana", 1, true) then
+              mp_pot = w or "potion"
+            end
           end
         end
       end
       self.has_snack = snack
       self.has_jug = jug
+      self.food_word = food_word
+      self.drink_word = drink_word
       self.has_vault_key = vkey
       self.heal_draughts = hd
       self.mana_draughts = md
+      self.heal_potion_word = hp_pot
+      self.mana_potion_word = mp_pot
     end
   elseif name == "Char.Vitals" then
     self.hp = tonumber(data.hp) or self.hp
@@ -397,7 +583,10 @@ function AP:gmcp(name, data)
     if name == "Dungeon.Map" then
       if self.run_id ~= data.run or self.floor ~= data.floor then
         if self.floor and self.floor ~= data.floor then self:reset_floor() end
-        if not self.in_run then self:say("in the run: " .. tostring(data.name or "")) end
+        if not self.in_run then
+          self.run_started_at = self:now()
+          self:say("in the run: " .. tostring(data.name or ""))
+        end
         self.in_run = true
         self.run_id, self.floor = data.run, data.floor
         self.floors = data.floors or self.floors
@@ -420,10 +609,9 @@ function AP:gmcp(name, data)
     if data.reason == "floor" then
       self:reset_floor()
       self.floor = (tonumber(data.floor) or self.floor or 0) + 1
-    elseif self.boss_slain then
+    elseif self.boss_slain or self.run_won then
+      self:climb_on_win(self:now())
       self:reset_run()
-      self.runs = self.runs + 1
-      self:say("run done (" .. self.runs .. " so far). Back to the hall to wait.")
     else
       -- Out of the run but not finished: most often a death, whose line
       -- may come just after this. What was walked is kept for DUNGEON
@@ -432,7 +620,9 @@ function AP:gmcp(name, data)
       self.in_run = false
       self.left_at = self:now()
       self.left_reason = data.reason
-      if not (self.dead or self.corpse_room) then self.run_over = true end
+      if self.abandon_run or self.run_failed or not (self.dead or self.corpse_room) then
+        self.run_over = true
+      end
     end
   end
 end
@@ -655,12 +845,20 @@ function AP:line(text)
     self.dead = true
     self.fighting = false
     self.sleeping = false
+    self.run_deaths = (self.run_deaths or 0) + 1
     if self:in_dungeon() or (self.left_at and self:now() - self.left_at < 15) then
       self.corpse_room = self.last_dungeon_room
       self.run_over = false
+      if self.cfg.climb and self.run_deaths >= (self.cfg.max_deaths_per_run or 2) then
+        self.abandon_run = true
+      end
     end
     self.waiting = nil
-    self:say("died. Going back for the corpse.")
+    if self.abandon_run then
+      self:say("died (" .. self.run_deaths .. "x this run) — too hard; recovering corpse then stepping down.")
+    else
+      self:say("died. Going back for the corpse.")
+    end
     self:wait(3)
   elseif has(text, "You may start another in ") then
     local n = tonumber(string.match(text, "another in (%d+) minute"))
@@ -676,8 +874,23 @@ function AP:line(text)
     self:say("the dungeons are closed; checking every 5 minutes.")
   elseif has(text, "You are already in a dungeon") then
     self.in_run = true
-  elseif has(text, "The boss is slain: DUNGEON LEAVE goes home") then
+  elseif has(text, "The boss is slain: DUNGEON LEAVE goes home")
+      or has(text, "A shaft of pale light falls from far above: the way home is open")
+      or has(text, "The boss is slain and the light home is open: DUNGEON LEAVE") then
     self.boss_slain = true
+    self.run_won = true
+    self.next_at = 0
+  elseif has(text, "The nightmare ends unbeaten")
+      or has(text, "Too late: the nightmare's time had run out") then
+    self.run_failed = true
+  elseif self.cfg.climb and (has(text, "has not cleared a Hard dungeon yet")
+      or has(text, "may go down to Nightmare")
+      or has(text, "The nightmares go down to tier")) then
+    self:climb_on_fail("not unlocked")
+    self.can_start = true
+    self.start_sent_at = nil
+    self.start_tries = 0
+    self:wait(1)
   elseif has(text, "Stand up and stop fighting first") then
     self:send("stand")
     self.sleeping = false
@@ -769,15 +982,22 @@ function AP:line(text)
     self.thirsty = true
     if self.has_jug == false then self.sleep_blocked_until = self:now() + 20 end
     self.next_at = 0
-  elseif has(text, "You do not have that item.") and self.last_need_cmd == "snack" then
-    self.has_snack = false
+  elseif has(text, "You do not have that item.") and (self.last_need_cmd == "snack" or self.last_need_cmd == "food") then
+    if self.last_need_cmd == "snack" then self.has_snack = false end
+    if self.last_need_cmd == "food" then self.food_word = nil end
     self.last_need_cmd = nil
-  elseif has(text, "You can't find it.") and self.last_need_cmd == "jug" then
-    self.has_jug = false
+  elseif has(text, "You can't find it.") and (self.last_need_cmd == "jug" or self.last_need_cmd == "drink") then
+    if self.last_need_cmd == "jug" then self.has_jug = false end
+    if self.last_need_cmd == "drink" then self.drink_word = nil end
+    self.last_need_cmd = nil
+  elseif has(text, "It is already empty.") and self.last_need_cmd == "drink" then
+    self.drink_word = nil
     self.last_need_cmd = nil
   elseif has(text, "You do not have that potion.") then
     if self.last_need_cmd == "heal_draught" then self.heal_draughts = 0 end
     if self.last_need_cmd == "mana_draught" then self.mana_draughts = 0 end
+    if self.last_need_cmd == "heal_potion" then self.heal_potion_word = nil end
+    if self.last_need_cmd == "mana_potion" then self.mana_potion_word = nil end
     self.last_need_cmd = nil
   elseif string.match(text, "^autoloot%s+OFF") then
     if self.cfg.loot then self:send("autoloot") end
@@ -860,8 +1080,9 @@ end
 function AP:after_fight()
   self.progress_at = self:now()
   self.kill_sent = nil
-  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug right away.
-  if (self.hungry and self.has_snack ~= false) or (self.thirsty and self.has_jug ~= false) then
+  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug (or carried food/drink) right away.
+  if (self.hungry and (self.has_snack ~= false or self.food_word))
+      or (self.thirsty and (self.has_jug ~= false or self.drink_word)) then
     if self:tend_needs(false) then
       self:wait(1)
       return
@@ -1011,8 +1232,8 @@ function AP:tick()
   self:decide(now)
 end
 
--- Satisfy hunger/thirst with endless snack pack / endless water jug
--- anywhere, falling back to the dungeon Healing Room's bread and spring.
+-- Satisfy hunger/thirst with endless snack pack / endless water jug,
+-- falling back to carried food/drink items and the Healing Room's bread/spring.
 function AP:tend_needs(in_healing)
   local acted = false
   if self.thirsty then
@@ -1020,6 +1241,12 @@ function AP:tend_needs(in_healing)
       self.last_need_cmd = "jug"
       self:send("drink jug")
       self:send("drink jug")
+      self.thirsty = false
+      acted = true
+    elseif self.drink_word then
+      self.last_need_cmd = "drink"
+      self:send("drink " .. self.drink_word)
+      self:send("drink " .. self.drink_word)
       self.thirsty = false
       acted = true
     elseif in_healing then
@@ -1036,6 +1263,11 @@ function AP:tend_needs(in_healing)
       self:send("eat snack")
       self.hungry = false
       acted = true
+    elseif self.food_word then
+      self.last_need_cmd = "food"
+      self:send("eat " .. self.food_word)
+      self.hungry = false
+      acted = true
     elseif in_healing then
       self:send("get bread basket")
       self:send("eat bread")
@@ -1046,19 +1278,31 @@ function AP:tend_needs(in_healing)
   return acted
 end
 
--- Quaff a carried healing or mana draught when hurt or low on mana.
+-- Quaff a carried healing or mana draught (inside dungeons) or regular potion.
 function AP:quaff_draught(want_hp, want_mana)
-  if want_hp and (self.heal_draughts or 0) > 0 then
-    self.heal_draughts = self.heal_draughts - 1
-    self.last_need_cmd = "heal_draught"
-    self:send("quaff healing")
-    return true
+  if want_hp then
+    if self:in_dungeon() and (self.heal_draughts or 0) > 0 then
+      self.heal_draughts = self.heal_draughts - 1
+      self.last_need_cmd = "heal_draught"
+      self:send("quaff healing")
+      return true
+    elseif self.heal_potion_word then
+      self.last_need_cmd = "heal_potion"
+      self:send("quaff " .. self.heal_potion_word)
+      return true
+    end
   end
-  if want_mana and (self.mana_draughts or 0) > 0 then
-    self.mana_draughts = self.mana_draughts - 1
-    self.last_need_cmd = "mana_draught"
-    self:send("quaff mana")
-    return true
+  if want_mana then
+    if self:in_dungeon() and (self.mana_draughts or 0) > 0 then
+      self.mana_draughts = self.mana_draughts - 1
+      self.last_need_cmd = "mana_draught"
+      self:send("quaff mana")
+      return true
+    elseif self.mana_potion_word then
+      self.last_need_cmd = "mana_potion"
+      self:send("quaff " .. self.mana_potion_word)
+      return true
+    end
   end
   return false
 end
@@ -1133,8 +1377,9 @@ function AP:decide(now)
     return
   end
 
-  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug right away.
-  if (self.hungry and self.has_snack ~= false) or (self.thirsty and self.has_jug ~= false) then
+  -- 3b. Hungry or thirsty: use endless snack pack / endless water jug (or carried food/drink) right away.
+  if (self.hungry and (self.has_snack ~= false or self.food_word))
+      or (self.thirsty and (self.has_jug ~= false or self.drink_word)) then
     if self:tend_needs(false) then
       self:wait(1)
       return
@@ -1164,8 +1409,13 @@ function AP:decide_outside(now)
   end
   if self.run_over then
     self.run_over = false
-    if self.left_reason and not self.boss_slain then
-      self:say("out of the run (" .. tostring(self.left_reason) .. ").")
+    if self.boss_slain or self.run_won then
+      self:climb_on_win(now)
+    else
+      if self.left_reason then
+        self:say("out of the run (" .. tostring(self.left_reason) .. ").")
+      end
+      self:climb_on_fail(self.abandon_run and "too many deaths" or self.left_reason or "unbeaten")
     end
     self:reset_run()
   end
@@ -1206,11 +1456,11 @@ function AP:decide_outside(now)
   end
   self.recall_tries = 0
 
-  -- In the hall: salvage unworn junk/common/magic dungeon gear at Mirabel
+  -- In the hall: salvage unworn dungeon gear up to salvage_tier at Mirabel
   -- once per visit (after finishing a run or before starting the next).
   if cfg.salvage and not self.hall_salvaged and not self.sleeping then
     self.hall_salvaged = true
-    self:send("salvage magic all")
+    self:send("salvage " .. (cfg.salvage_tier or "magic") .. " all")
   end
   if self.cooldown_until and now < self.cooldown_until then
     if cfg.sleep_in_hall and not self.sleeping and now >= (self.sleep_blocked_until or 0) then
@@ -1352,6 +1602,14 @@ function AP:decide_dungeon(now)
       self:wait(2)
       return
     end
+    return
+  end
+
+  -- Too many deaths in climb mode: leave the dungeon after looting our corpse.
+  if self.abandon_run then
+    self:say("leaving too-hard dungeon to step down.")
+    self:send("dungeon leave")
+    self:wait(5)
     return
   end
 
@@ -1510,12 +1768,30 @@ function AP:command(arg)
     for _ in pairs(self.spells) do n = n + 1 end
     self:say("spells " .. (self.cfg.cast and "on" or "off") .. " (" .. n .. " known"
              .. (self:attack_spell() and ("; attacks with " .. self:attack_spell()) or "") .. ")")
+  elseif verb == "climb" then
+    local w = rest:lower()
+    if w == "off" or w == "none" then
+      self.cfg.climb = false
+    elseif w == "on" or w == "" then
+      self.cfg.climb = true
+      if not self.started_at then self.started_at = self:now() end
+    end
+    self.last_said = nil
+    self:say("climb mode: " .. (self.cfg.climb and ("on (" .. self:climb_label(self.climb_idx)
+             .. ", best " .. self:climb_label(self.best_beaten) .. ")") or "off"))
   elseif verb == "salvage" then
     local w = rest:lower()
-    if w == "off" or w == "none" then self.cfg.salvage = false
-    elseif w == "on" or w == "" then self.cfg.salvage = true end
+    if w == "off" or w == "none" then
+      self.cfg.salvage = false
+    elseif w == "on" or w == "" then
+      self.cfg.salvage = true
+    elseif w == "junk" or w == "common" or w == "magic" or w == "rare" or w == "epic" then
+      self.cfg.salvage = true
+      self.cfg.salvage_tier = w
+    end
     self.last_said = nil
-    self:say("hall salvage (magic and lower): " .. (self.cfg.salvage and "on" or "off"))
+    self:say("hall salvage (" .. (self.cfg.salvage_tier or "magic") .. " and lower): "
+             .. (self.cfg.salvage and "on" or "off"))
   elseif verb == "spells" then
     self:read_spells()
   elseif verb == "step" and tonumber(rest) then
@@ -1534,8 +1810,9 @@ function AP:command(arg)
     self:status()
   else
     self.last_said = nil
-    self:say("AP START [HARD], AP STOP, AP STATUS, AP OPENER <command>|NONE, AP CAST ON|OFF, AP SPELLS, AP COMBAT <command>, AP STEP <seconds>, "
-             .. "AP REST <hp%>, AP FLEE <hp%>")
+    self:say("AP START [HARD|NIGHTMARE <N>|CLIMB], AP STOP, AP STATUS, AP CLIMB ON|OFF, "
+             .. "AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER <command>|NONE, AP CAST ON|OFF, "
+             .. "AP SPELLS, AP COMBAT <command>, AP STEP <seconds>, AP REST <hp%>, AP FLEE <hp%>")
   end
 end
 
