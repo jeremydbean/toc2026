@@ -59195,3 +59195,11 @@
 1797300168	cmd	Luciano	49	39800	dungeon.are	standing	100	0	-	get	all	You get the guts of Ashwife Morra. // You get a Keen hauberk of the Hawk. // You get Grim fist wraps of the Bear.	-	-
 1797300169	cmd	Luciano	49	39801	dungeon.are	standing	100	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
 1797300170	cmd	Luciano	49	39800	dungeon.are	standing	100	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797300171	area	Luciano	49	4649	dresden.are	dungeon.are	dresden.are	7682	west
+1797300171	cmd	Luciano	49	4649	dresden.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797300172	cleared	-	0	0	-	1141	herb	45	a sarsaparilla vine	4320	0	scatter	mob 2435	(mobile_update)	0	-
+1797300173	area	Luciano	49	2419	dummy.are	dresden.are	dummy.are	2	south
+1797300173	cmd	Luciano	49	2419	dummy.are	standing	100	0	-	south		The Training Yard //   A square of hard-packed earth beneath the great oak, south of the // entrance to the Hall of Heroes, walled on every side and with room in it	-	+
+1797300174	cmd	Luciano	49	2419	dummy.are	standing	100	0	-	cast	'acid blast' foe	They aren't here.	-	-
+1797300211	laid	-	0	0	-	1454	herb	46	a juniper berry	20511	emerald.are	scatter
+1797300211	laid	-	0	0	-	1455	herb	46	a juniper berry	20505	emerald.are	scatter
