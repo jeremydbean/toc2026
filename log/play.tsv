@@ -56151,3 +56151,22 @@
 1797292916	coin	Trentlin	54	40021	dungeon.are	+2	loot	autogold	corpse of the guardian demon	23106741609
 1797292921	cmd	Trentlin	54	40021	dungeon.are	standing	74	0	-	open	north	It's locked.	-	-
 1797292921	cmd	Trentlin	54	40021	dungeon.are	standing	74	0	-	look	in cor	Corpse of the guardian demon contains: //      Nothing.	-	-
+1797292922	cmd	Trentlin	54	40021	dungeon.are	standing	74	0	-	look		A gallery of jade masks //   Thick vines hang from the ceiling, and some of them are moving.  The air // is hot, wet and loud with the drone of insects.	-	+
+1797292925	cmd	Trentlin	54	40021	dungeon.are	standing	74	0	-	look	map[	You do not see that here.	-	-
+1797292926	cmd	Trentlin	54	40021	dungeon.are	standing	74	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
+1797292934	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	south		A steaming, overgrown passage //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797292936	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	kill	ca	The Master Cat parries your attack. // Your punch === OBLITERATES === The Master Cat! // The Master Cat parries your attack.	-	-
+1797292939	cmd	Trentlin	54	40023	dungeon.are	fighting	74	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury wounds The Master Cat. // Your frost-wreathed fists of fury DISEMBOWELS The Master Cat!	-	+
+1797292943	coin	Trentlin	54	40023	dungeon.are	+2	loot	autogold	corpse of The Master Cat	23106741611
+1797292948	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	look	in co	Corpse of The Master Cat contains: //      a scroll of plain sight	-	-
+1797292952	got	Trentlin	54	40023	dungeon.are	39838	a scroll of plain sight	scroll	54	7300854	get	corpse of The Master Cat
+1797292952	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	get	all co	You get a scroll of plain sight from corpse of The Master Cat.	-	-
+1797292954	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	recite	scro	A scroll of plain sight works on an object: RECITE it at something you carry.	-	-
+1797292956	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	recite	scro	A scroll of plain sight works on an object: RECITE it at something you carry.	-	-
+1797292959	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	inventory		You are carrying: //      a scroll of plain sight //      a tattered dungeon map	-	+
+1797292962	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	recite	scroll ruby	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797292970	cmd	Trentlin	54	40024	dungeon.are	standing	74	0	-	south		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797292972	cmd	Trentlin	54	40024	dungeon.are	standing	74	0	-	kill	ca	A Prism Cat parries your attack. // A Prism Cat dodges your attack. // A Prism Cat parries your attack.	-	+
+1797292975	cmd	Trentlin	54	40024	dungeon.are	fighting	74	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury wounds A Prism Cat. // Your blazing fists of fury maims A Prism Cat!	-	+
+1797292976	laid	-	0	0	-	945	herb	34	an amaranth plant	18003	icekeep.are	scatter
+1797292981	cmd	Trentlin	54	40024	dungeon.are	fighting	75	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury decimates A Prism Cat! // Your knife-edged fists of fury *** DEVASTATES *** A Prism Cat!	-	+
