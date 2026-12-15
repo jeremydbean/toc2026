@@ -30057,3 +30057,14 @@
 1797359923	cmd	DaBot	10	40011	dungeon.are	standing	64	0	-	kill	foe	A wolf parries your attack. // Your pierce scratches a wolf. // A wolf parries your attack.	-	+
 1797359927	laid	-	0	0	-	905	herb	47	a sprig of saffron	25249	mushroom.are	scatter
 1797359927	laid	-	0	0	-	906	herb	51	a piece of kelp	25283	mushroom.are	scatter
+1797359951	cmd	DaBot	10	40012	dungeon.are	fighting	59	0	fight	flee		A frozen gallery //   The floor is a sheet of black ice, treacherous underfoot.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797359951	cmd	DaBot	10	40012	dungeon.are	standing	59	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (11/21 cleared), 130 min left. // The stair down is in A frozen stair going down, 3 rooms away: head north from here, then go DOWN. // This run: +0.9 levels (cap 0), 1880 experience, 0 	-	+
+1797359952	cmd	DaBot	10	40012	dungeon.are	standing	59	0	-	kill	foe	Your pierce misses the large, black wolf. // The large, black wolf parries your attack. // Your pierce scratches the large, black wolf.	-	+
+1797359981	coin	DaBot	10	40012	dungeon.are	+1	loot	autoloot	corpse of the large, black wolf	18163
+1797359981	coin	DaBot	10	40012	dungeon.are	+20	loot	(violence)	corpse of the large, black wolf	18183
+1797359981	cmd	DaBot	10	40012	dungeon.are	standing	55	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (12/21 cleared), 130 min left. // The stair down is in A frozen stair going down, 3 rooms away: head north from here, then go DOWN. // This run: +1.0 levels (cap 0), 1980 experience, 0 	-	+
+1797359982	cmd	DaBot	10	40012	dungeon.are	standing	55	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797359984	cmd	DaBot	10	40013	dungeon.are	standing	87	0	-	south		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.	-	+
+1797359985	cmd	DaBot	10	40013	dungeon.are	standing	87	0	-	kill	foe	Your pierce scratches the giant. // The giant parries your attack. // Your pierce grazes the giant.	-	-
+1797359999	laid	-	0	0	-	911	herb	38	a foxglove flower	4410	dresden.are	scatter
+1797359999	laid	-	0	0	-	912	herb	37	a sprig of catnip	4522	dresden.are	scatter
