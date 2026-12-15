@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797361181
+LogO 1797361234
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 3956
+Plyd 4009
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 86 11
-MeleeRatio 1191 86
+SkillDamage 4 87 11
+MeleeRatio 1248 87
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 99 99 0 20802 39 20802 2 0 0 20802 2972 5 6 1 1 1 5 3 2 25 25 11 4 1 -
 DMastery void 1
-HMV  136 157 328 585 160 160
+HMV  129 157 332 585 160 160
 NewGold 1
 NewPlat 0
-NewCopp 805
+NewCopp 832
 NewSilv 106
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 95
+AchKills 96
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797361181
+LastOut  1797361234
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 777
-Exp  22651
+Exp  22751
 Act  65788
 Comm 24576
 Mounted 0
@@ -147,7 +147,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 147 585 160
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -209,7 +209,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 134 0 0
+Val  0 0 133 0 0
 End
 
 #O
@@ -1173,18 +1173,21 @@ ExDe plain gauntlets common provenance~ Plain gauntlets, item level 11.
 End
 
 #O
-Vnum 39837
+Vnum 39825
 Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
+Name sturdy legguards common~
+ShD  Sturdy legguards~
+Desc Sturdy legguards lie here.~
 Wear -1
 Lev  11
-Cost 28072
+Cost 56144
 Cond 100
 Repd 0
-Val  11 35 -1 -1 1
-Spell 1 'cure light'
+Val  2 2 2 2 0
+ExDe sturdy legguards common provenance~ Sturdy legguards, item level 11.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797361206000.
+~
 End
 
 #END
