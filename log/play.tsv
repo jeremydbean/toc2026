@@ -57193,3 +57193,30 @@
 1797295924	cmd	Luciano	46	40199	dungeon.are	sleeping	62	0	-	restore	self		-	-
 1797295924	laid	-	0	0	-	1143	component	61	a mummy's wrapping	8013	mega1.are	scatter
 1797295925	cmd	Luciano	46	40199	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797295926	cmd	Luciano	46	40199	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797295930	cmd	Luciano	46	40207	dungeon.are	standing	100	0	-	west		A chamber of cracked basalt //   Black glass crunches underfoot where the rock once ran like water.  Red // light pulses dimly through cracks in the rock.	-	+
+1797295932	cmd	Luciano	46	40207	dungeon.are	standing	100	0	-	kill	foe	An Ember Drake dodges your attack. // Your pound misses An Ember Drake. [-0] // An Ember Drake dodges your attack.	-	+
+1797295934	cmd	Luciano	46	40207	dungeon.are	fighting	96	0	fight	restore	self	Luciano restored.	-	-
+1797295935	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-126]	-	-
+1797295937	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-106]	-	-
+1797295940	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-84]	-	-
+1797295943	coin	Luciano	46	40207	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	4818955856
+1797295943	coin	Luciano	46	40207	dungeon.are	+98	loot	cast	corpse of An Ember Drake	4818955954
+1797295943	cmd	Luciano	46	40207	dungeon.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-254] // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
+1797295946	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (22/26 cleared), 71 min left. // The stair down is in A stair going down, 3 rooms away: head east from here, then go DOWN. // This run: +2.3 levels (cap 6.625), 5045 experience, 219 	-	+
+1797295946	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-198]	-	-
+1797295949	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-126]	-	-
+1797295952	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-139]	-	-
+1797295955	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-85]	-	-
+1797295957	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-157]	-	-
+1797295960	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-61]	-	-
+1797295963	coin	Luciano	46	40207	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4818955956
+1797295963	coin	Luciano	46	40207	dungeon.are	+98	loot	cast	corpse of the Great Red Dragon	4818956054
+1797295963	cmd	Luciano	46	40207	dungeon.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-287] // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
+1797295966	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (23/26 cleared), 70 min left. // The stair down is in A stair going down, 3 rooms away: head east from here, then go DOWN. // This run: +2.3 levels (cap 6.625), 5145 experience, 219 	-	+
+1797295966	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	kill	foe	You do the best you can!	-	-
+1797295966	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	restore	self	Luciano restored.	-	-
+1797295967	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-234]	-	-
+1797295968	laid	-	0	0	-	1147	herb	44	a sprig of aconite	13232	solace.are	scatter
+1797295969	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast mauls the Great Red Dragon. [-23]	-	-
+1797295972	cmd	Luciano	46	40207	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-244]	-	-
