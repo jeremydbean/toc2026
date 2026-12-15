@@ -33270,3 +33270,25 @@
 1797375256	cmd	DaBot	23	40068	dungeon.are	standing	95	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision          11 mana  	-	+
 1797375257	cmd	DaBot	23	40069	dungeon.are	standing	95	0	-	west		A shard of drifting rock //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
 1797375258	cmd	DaBot	23	40069	dungeon.are	standing	95	0	-	kill	foe	Your slash DISMEMBERS the shadow! [-46] // Your slash decimates the shadow! [-27] // The shadow parries your attack.	-	-
+1797375273	coin	DaBot	23	40069	dungeon.are	+1	loot	autoloot	corpse of the shadow	14300394
+1797375273	coin	DaBot	23	40069	dungeon.are	+46	loot	(violence)	corpse of the shadow	14300440
+1797375274	cmd	DaBot	23	40069	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (6/20 cleared), 133 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2615 experience, 0 quest points.	-	+
+1797375275	cmd	DaBot	23	40070	dungeon.are	standing	100	0	-	west		A gallery of frozen light //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797375276	cmd	DaBot	23	40070	dungeon.are	standing	100	0	-	kill	foe	A vrock dodges your attack. // A vrock parries your attack. // Your slash MASSACRES A vrock! [-49]	-	-
+1797375279	coin	DaBot	23	40070	dungeon.are	+1	loot	autoloot	corpse of A vrock	14300441
+1797375279	coin	DaBot	23	40070	dungeon.are	+50	loot	(violence)	corpse of A vrock	14300491
+1797375280	cmd	DaBot	23	40070	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (7/20 cleared), 133 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2733 experience, 0 quest points.	-	+
+1797375281	cmd	DaBot	23	40071	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797375282	cmd	DaBot	23	40071	dungeon.are	standing	100	0	-	kill	foe	The wraith dodges your attack. // Your slash injures the wraith. [-15] // Your slash devastates the wraith! [-29]	-	+
+1797375288	got	DaBot	23	40071	dungeon.are	39837	a mana draught	potion	23	117392	autoloot	corpse of the wraith
+1797375288	coin	DaBot	23	40071	dungeon.are	+1	loot	autoloot	corpse of the wraith	14300492
+1797375288	coin	DaBot	23	40071	dungeon.are	+50	loot	(violence)	corpse of the wraith	14300542
+1797375289	cmd	DaBot	23	40071	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (8/20 cleared), 132 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2851 experience, 0 quest points.	-	+
+1797375290	cmd	DaBot	23	40072	dungeon.are	standing	100	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.  A faint draught stirs	-	+
+1797375291	cmd	DaBot	23	40072	dungeon.are	standing	100	0	-	kill	foe	Your slash DISMEMBERS A githyanki guardian! [-48] // A githyanki guardian parries your attack. // Your slash devastates A githyanki guardian! [-29]	-	-
+1797375294	got	DaBot	23	40072	dungeon.are	39823	a Rusted breastplate	armor	23	234784	autoloot	corpse of A githyanki guardian
+1797375294	coin	DaBot	23	40072	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	14300543
+1797375294	coin	DaBot	23	40072	dungeon.are	+42	loot	(violence)	corpse of A githyanki guardian	14300585
+1797375295	cmd	DaBot	23	40072	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (9/20 cleared), 132 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2951 experience, 0 quest points.	-	+
+1797375296	cmd	DaBot	23	40073	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.	-	+
+1797375297	cmd	DaBot	23	40073	dungeon.are	standing	100	0	-	kill	foe	A Githyanki dodges your attack. // A Githyanki dodges your attack. // Your slash DISEMBOWELS a Githyanki! [-42]	-	-
