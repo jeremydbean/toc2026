@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797372630
+LogO 1797372671
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 15405
+Plyd 15446
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 211 19
-MeleeRatio 1596 211
+SkillDamage 4 214 19
+MeleeRatio 1842 214
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  291 291 875 879 208 208
+HMV  291 291 879 879 208 208
 NewGold 30
 NewPlat 4
-NewCopp 867
-NewSilv 79
+NewCopp 986
+NewSilv 2988
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 240
+AchKills 243
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -100,7 +100,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797372630
+LastOut  1797372671
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -112,7 +112,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  39668
+Exp  39968
 Act  66812
 Comm 24576
 Mounted 0
@@ -146,9 +146,9 @@ Trai 25
 Tutorial 1 1615679
 TutSchool 1
 Save  -2
-Alig  -269
-Hit   8
-Dam   8
+Alig  -293
+Hit   5
+Dam   6
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
 AMod 4 10 10 0 10 0
@@ -159,7 +159,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 265 876 208
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -214,8 +214,6 @@ Grant 'identify'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  17   0   2  19          0          0
-AffD 'bless'  16   0   3  18          0          0
 End
 
 #O
@@ -2727,6 +2725,78 @@ Repd 0
 ExDe rusted cuff junk provenance~ a Rusted cuff, item level 19.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 4 of Charnel Deep (run 40), 2026-12-15; serial 1797372621000.
+~
+End
+
+#O
+Vnum 39921
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name moth-eaten tower shield junk~
+ShD  a Moth-eaten tower shield~
+Desc A Moth-eaten tower shield lies here.~
+Wear -1
+Lev  19
+Cost 96976
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten tower shield junk provenance~ a Moth-eaten tower shield, item level 19.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of Charnel Deep (run 40), 2026-12-15; serial 1797372333001.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name ravenhide robe rare~
+ShD  Ravenhide, a robe~
+Desc Ravenhide, a robe lies here.~
+ExtF 64
+Wear -1
+Lev  19
+Cost 387904
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 313 -1 10 0 0 0
+Affect -1 19 -1 19 13 0 0
+Affect -1 19 -1 -7 17 0 0
+Affect -1 19 -1 2 18 0 0
+ExDe ravenhide robe rare provenance~ Ravenhide, a robe, item level 19.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 4 of Charnel Deep (run 40), 2026-12-15; serial 1797372333000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name hollowgrip gloves rare~
+ShD  Hollowgrip gloves~
+Desc Hollowgrip gloves lie here.~
+ExtF 64
+Wear -1
+Lev  19
+Cost 387904
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 319 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe hollowgrip gloves rare provenance~ Hollowgrip gloves, item level 19.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 4 of Charnel Deep (run 40), 2026-12-15; serial 1797372657000.
 ~
 End
 
