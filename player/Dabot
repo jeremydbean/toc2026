@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797371994
+LogO 1797372056
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 14769
+Plyd 14831
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 186 18
-MeleeRatio 1420 186
+SkillDamage 4 187 18
+MeleeRatio 1378 187
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  94 277 840 840 202 202
+HMV  194 277 840 840 202 202
 NewGold 81
 NewPlat 3
-NewCopp 1918
+NewCopp 1957
 NewSilv 4997
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 214
+AchKills 215
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797371994
+LastOut  1797372056
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -110,7 +110,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  36990
+Exp  37090
 Act  66812
 Comm 24576
 Mounted 0
@@ -144,9 +144,9 @@ Trai 24
 Tutorial 1 1615679
 TutSchool 1
 Alig  0
-Hit   6
-Dam   6
-ACs 67 67 67 67
+Hit   10
+Dam   7
+ACs 69 69 69 69
 Attr 13 13 13 13 13 9
 AMod 4 10 10 0 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 251 840 202
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -209,6 +209,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'bless'  18   9   2  19          0          0
+AffD 'bless'  18   9   3  18          0          0
 End
 
 #O
@@ -1395,7 +1397,7 @@ Name keen cloak hawk magic~
 ShD  a Keen cloak of the Hawk~
 Desc A Keen cloak of the Hawk lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  15
 Cost 153120
 Cond 100
@@ -1719,7 +1721,7 @@ Name mantle valhalla magic~
 ShD  a mantle of Valhalla~
 Desc A mantle of Valhalla lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  15
 Cost 153120
 Cond 100
@@ -2276,18 +2278,36 @@ ExDe bracer magic provenance~ a bracer, item level 18.
 End
 
 #O
+Vnum 39831
+Nest 0
+Name fine belt common~
+ShD  a Fine belt~
+Desc A Fine belt lies here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe fine belt common provenance~ a Fine belt, item level 18.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372042000.
+~
+End
+
+#O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
 Wear -1
 Lev  18
 Cost 45936
 Cond 100
 Repd 0
-Val  18 38 -1 -1 1
-Spell 1 'cure serious'
+Val  18 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
