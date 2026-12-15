@@ -1649,9 +1649,16 @@ function AP:decide(now)
       self.sleeping = false
       self.tired = false
       self.need_rest = false
+      self.sleep_ping_at = nil
       self.progress_at = now
       self:wait(1)
     else
+      -- Hit Return periodically while sleeping to refresh the prompt &amp;
+      -- Char.Vitals (empty lines never trip the server's repeat counter).
+      if not waiting_out_cooldown and now - (self.sleep_ping_at or 0) &gt;= 5 then
+        self.sleep_ping_at = now
+        self:send("")
+      end
       self:wait(2)
     end
     return

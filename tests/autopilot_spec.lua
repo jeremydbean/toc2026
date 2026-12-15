@@ -1113,6 +1113,22 @@ test("failed lure pull immediately returns to unfinished room instead of wanderi
   yes(has(b.take(), "n"), "walks straight back north to 40292 after lure fails")
 end)
 
+test("hits Return periodically while sleeping to refresh hp and mana", function()
+  local b = bot()
+  b.ap:start("hard")
+  b.ap:gmcp("Dungeon.Map", { run = 43, floor = 1, floors = 5, rooms = {} })
+  b.room(40310, {})
+  b.ap.sleeping = true
+  b.ap:gmcp("Char.Vitals", { hp = 50, maxhp = 100, mana = 50, maxmana = 100 })
+  b.take()
+  b.tick(6)
+  yes(has(b.take(), ""), "sends empty line (Return) while sleeping to refresh vitals")
+  b.tick(2)
+  yes(not has(b.take(), ""), "does not spam Return faster than every 5s")
+  b.tick(5)
+  yes(has(b.take(), ""), "sends Return again after 5s")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
