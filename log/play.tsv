@@ -34145,3 +34145,17 @@
 1797378226	cmd	DaBot	26	40160	dungeon.are	standing	92	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
 1797378231	cmd	DaBot	26	40161	dungeon.are	standing	92	0	-	east		A cavern lit by dead stars //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
 1797378232	cmd	DaBot	26	40161	dungeon.are	standing	92	0	-	kill	foe	A wraith parries your attack. // A wraith parries your attack. // Your slash grazes a wraith. [-5]	-	-
+1797378237	cmd	DaBot	26	40161	dungeon.are	fighting	94	0	fight	equipment		You are using: // <worn on finger>    Ashloop, a ring // <worn on finger>    a signet of Draga	-	+
+1797378244	cmd	DaBot	26	40161	dungeon.are	fighting	98	0	fight	wear	axe	You do not have that item.	-	-
+1797378246	cmd	DaBot	26	40161	dungeon.are	fighting	98	0	fight	inventory		You are carrying: // ( 7) a flawed ruby //      the Starless helm	-	+
+1797378249	cmd	DaBot	26	40161	dungeon.are	fighting	98	0	fight	equipment		You are using: // <worn on finger>    Ashloop, a ring // <worn on finger>    a signet of Draga	-	+
+1797378253	got	DaBot	26	40161	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a wraith
+1797378253	got	DaBot	26	40161	dungeon.are	39827	Frayed gauntlets	armor	26	265408	autoloot	corpse of a wraith
+1797378253	coin	DaBot	26	40161	dungeon.are	+1	loot	autoloot	corpse of a wraith	27246966
+1797378253	coin	DaBot	26	40161	dungeon.are	+54	loot	(violence)	corpse of a wraith	27247020
+1797378253	cmd	DaBot	26	40161	dungeon.are	standing	94	0	-	dungeon		The Unlit Expanse (Hard), floor 1 of 5 at level 26 (1/20 cleared), 140 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797378254	cmd	DaBot	26	40162	dungeon.are	standing	94	0	-	east		A Healing Room //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.  This is a healing room.	-	+
+1797378255	cmd	DaBot	26	40163	dungeon.are	standing	94	0	-	east		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1797378256	cmd	DaBot	26	40163	dungeon.are	standing	94	0	-	kill	foe	The wraith parries your attack. // Your slash devastates the wraith! [-32] // The wraith dodges your attack.	-	-
+1797378260	cmd	DaBot	26	40163	dungeon.are	fighting	92	0	fight	inventory		You are carrying: //      Frayed gauntlets //      a tattered dungeon map	-	+
+1797378265	cmd	DaBot	26	40163	dungeon.are	fighting	95	1	fight	tk	axe	Your mind finds no axe lying anywhere it can reach.	-	-

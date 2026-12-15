@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378223
+LogO 1797378261
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 20998
+Plyd 21036
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 43 324 26
-MeleeRatio 1306 324
+SkillDamage 39 325 26
+MeleeRatio 1307 325
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  348 376 944 1127 250 250
+HMV  355 376 916 1127 250 250
 NewGold 24
 NewPlat 27
-NewCopp 65
+NewCopp 120
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 353
+AchKills 354
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378223
+LastOut  1797378261
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,9 +120,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  53566
+Exp  53666
 Act  66812
-AfBy 128
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -160,7 +160,7 @@ Hit   4
 Dam   18
 ACs 75 75 75 75
 Attr 13 13 13 13 13 9
-AMod 4 10 10 0 10 0
+AMod 4 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 368 1127 250
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,10 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'  25   0   0   0          0          0
-AffD 'sanctuary'  26   3   0   0        128          0
-AffD 'poison'  25   0   0   0          0          0
-AffD 'poison'  25   0   0   0          0          0
+AffD 'haste'  26   7   3   2    2097152          0
+AffD 'sanctuary'  25   2   0   0        128          0
 End
 
 #O
@@ -2250,6 +2248,24 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name frayed gauntlets junk~
+ShD  Frayed gauntlets~
+Desc Frayed gauntlets lie here.~
+Wear -1
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 26.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378253000.
+~
 End
 
 #END
