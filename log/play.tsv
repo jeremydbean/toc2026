@@ -33315,3 +33315,8 @@
 1797375361	cmd	DaBot	23	40075	dungeon.are	standing	100	0	-	cast	'lure' north	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
 1797375363	cmd	DaBot	23	40076	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
 1797375364	cmd	DaBot	23	40076	dungeon.are	standing	100	0	-	kill	foe	Your slash DISEMBOWELS an Orgeem Imp! [-42] // An Orgeem Imp parries your attack. // Your slash *** DEMOLISHES *** an Orgeem Imp! [-60]	-	-
+1797375372	coin	DaBot	23	40076	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	14300729
+1797375372	coin	DaBot	23	40076	dungeon.are	+48	loot	(violence)	corpse of an Orgeem Imp	14300777
+1797375373	cmd	DaBot	23	40076	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (13/20 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3369 experience, 0 quest points.	-	+
+1797375374	cmd	DaBot	23	40077	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
+1797375375	cmd	DaBot	23	40077	dungeon.are	standing	100	0	-	east		A glabrezu lunges into your path before you can get away! // You dodge A glabrezu's attack.	-	-
