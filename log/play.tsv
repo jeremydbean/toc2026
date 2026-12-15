@@ -32550,3 +32550,25 @@
 1797373310	cmd	DaBot	21	40301	dungeon.are	standing	78	0	-	north		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
 1797373312	cmd	DaBot	21	40302	dungeon.are	standing	78	0	-	north		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
 1797373313	cmd	DaBot	21	40302	dungeon.are	standing	78	0	-	kill	foe	The shadow dodges your attack. // Your slash mauls the shadow. [-22]	-	-
+1797373336	got	DaBot	21	40302	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of the shadow
+1797373336	coin	DaBot	21	40302	dungeon.are	+1	loot	autoloot	corpse of the shadow	5417462
+1797373336	coin	DaBot	21	40302	dungeon.are	+44	loot	(violence)	corpse of the shadow	5417506
+1797373336	cmd	DaBot	21	40302	dungeon.are	standing	82	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (24/25 cleared), 68 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373337	cmd	DaBot	21	40303	dungeon.are	standing	82	0	-	north		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797373339	cmd	DaBot	21	40303	dungeon.are	standing	82	0	-	kill	foe	An evil wight dodges your attack. // Your slash wounds an evil wight. [-19]	-	-
+1797373345	coin	DaBot	21	40303	dungeon.are	+1	loot	autoloot	corpse of an evil wight	5417507
+1797373345	coin	DaBot	21	40303	dungeon.are	+42	loot	(violence)	corpse of an evil wight	5417549
+1797373345	cmd	DaBot	21	40303	dungeon.are	standing	86	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (25/25 cleared), 68 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373346	cmd	DaBot	21	40302	dungeon.are	standing	86	0	-	south		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797373348	cmd	DaBot	21	40301	dungeon.are	standing	86	0	-	south		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
+1797373349	cmd	DaBot	21	40300	dungeon.are	standing	86	0	-	south		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797373350	cmd	DaBot	21	40299	dungeon.are	standing	86	0	-	south		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797373352	cmd	DaBot	21	40298	dungeon.are	standing	93	0	-	south		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797373353	cmd	DaBot	21	40298	dungeon.are	standing	93	0	-	unlock	south	*Click*	-	-
+1797373353	cmd	DaBot	21	40298	dungeon.are	standing	93	0	-	open	south	Ok.	-	-
+1797373353	cmd	DaBot	21	40304	dungeon.are	standing	93	0	-	south		A sealed burial vault //   Water drips from the ceiling and pools between the flagstones.  A lid // lies broken beside an open coffin, and the coffin is empty.  An	-	+
+1797373355	cmd	DaBot	21	40304	dungeon.are	standing	93	0	-	open	chest	It's already open.	-	-
+1797373355	got	DaBot	21	40304	dungeon.are	39921	a flawed amethyst	treasure	6	1224	get	an iron-bound chest
+1797373355	got	DaBot	21	40304	dungeon.are	39825	Sturdy greaves	armor	20	204160	get	an iron-bound chest
+1797373355	coin	DaBot	21	40304	dungeon.are	+612400	loot	get	an iron-bound chest	6029949
+1797373355	cmd	DaBot	21	40304	dungeon.are	standing	93	0	-	get	all chest	You get a flawed amethyst from an iron-bound chest. // You get Sturdy greaves from an iron-bound chest. // Not an upgrade: -3% damage per round over Thornguard legguards.	-	+
