@@ -56121,3 +56121,8 @@
 1797292811	coin	Trentlin	54	40007	dungeon.are	+2	loot	autogold	corpse of the High Priest	23106741607
 1797292818	cmd	Trentlin	54	40007	dungeon.are	standing	76	0	-	look	in co	Corpse of the High Priest contains: //      Nothing.	-	-
 1797292819	cmd	Trentlin	54	40007	dungeon.are	standing	76	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1797292826	cmd	Trentlin	54	40007	dungeon.are	standing	76	0	-	inventory		You are carrying: //      (Magical) Wrathband, an armband //      a tattered dungeon map	-	+
+1797292829	cmd	Trentlin	54	40007	dungeon.are	standing	76	0	-	compare	wrat	A) Wrathband, an armband -- Rare, item level 54 (+1 hidden) // B) a white bracer, item level 40 (worn) //                        A            B	-	+
+1797292848	laid	-	0	0	-	933	herb	50	a head of cabbage	5610	tarin.are	scatter
+1797292848	laid	-	0	0	-	934	herb	44	a sprig of aconite	5629	tarin.are	scatter
+1797292848	cmd	Trentlin	54	40007	dungeon.are	standing	78	0	-	wear	wra	You stop using a bracer set with an amber eye. // You wear Wrathband, an armband around your left wrist.	-	-
