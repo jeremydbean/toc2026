@@ -31016,3 +31016,21 @@
 1797367974	cmd	DaBot	12	40015	dungeon.are	standing	92	0	-	west		A stair going down //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
 1797367975	cmd	DaBot	12	40015	dungeon.are	standing	92	0	-	kill	foe	Fyrsta the Iron Warden dodges your attack. // Your slash grazes Fyrsta the Iron Warden. [-7] // Fyrsta the Iron Warden dodges your attack.	-	+
 1797368015	laid	-	0	0	-	1204	herb	36	a belladonna plant	24502	abyss.are	scatter
+1797368053	got	DaBot	12	40015	dungeon.are	39828	Champion's armguards of the Bear	armor	12	122496	autoloot	corpse of Fyrsta the Iron Warden
+1797368053	coin	DaBot	12	40015	dungeon.are	+2	loot	autoloot	corpse of Fyrsta the Iron Warden	1416957
+1797368053	coin	DaBot	12	40015	dungeon.are	+22	loot	(violence)	corpse of Fyrsta the Iron Warden	1416979
+1797368054	cmd	DaBot	12	40015	dungeon.are	standing	91	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (14/20 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.9 levels (cap 0), 1807 experience, 0 quest points.	-	+
+1797368054	cmd	DaBot	12	40015	dungeon.are	standing	91	0	-	wear	bear	You stop using Sturdy vambraces. // You wear Champion's armguards of the Bear on your arms.	-	-
+1797368054	cmd	DaBot	12	40015	dungeon.are	standing	91	0	-	wear	bear	You do not have that item.	-	-
+1797368055	cmd	DaBot	12	40016	dungeon.are	standing	91	0	-	west		A dripping catacomb //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797368056	cmd	DaBot	12	40016	dungeon.are	standing	91	0	-	kill	foe	Your slash hits the green crystal spider. [-11] // Your slash grazes the green crystal spider. [-7] // Your slash misses the green crystal spider. [-0]	-	+
+1797368059	got	DaBot	12	40016	dungeon.are	39827	Champion's gloves of the Boar	armor	12	122496	autoloot	corpse of the green crystal spider
+1797368059	got	DaBot	12	40016	dungeon.are	39837	a pale mana draught	potion	12	30624	autoloot	corpse of the green crystal spider
+1797368059	coin	DaBot	12	40016	dungeon.are	+1	loot	autoloot	corpse of the green crystal spider	1416980
+1797368059	coin	DaBot	12	40016	dungeon.are	+18	loot	(violence)	corpse of the green crystal spider	1416998
+1797368060	cmd	DaBot	12	40016	dungeon.are	standing	91	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (15/20 cleared), 115 min left. // The stair down is in A stair going down, 1 room away: head east from here, then go DOWN. // This run: +1.0 levels (cap 0), 1907 experience, 0 quest points.	-	+
+1797368060	cmd	DaBot	12	40016	dungeon.are	standing	91	0	-	wear	boar	You stop using Plain gauntlets. // You wear Champion's gloves of the Boar on your hands.	-	-
+1797368061	cmd	DaBot	12	40017	dungeon.are	standing	91	0	-	south		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1797368062	cmd	DaBot	12	40017	dungeon.are	standing	91	0	-	kill	foe	Your slash wounds the shadow. [-17] // Your slash grazes the shadow. [-5] // Your slash misses the shadow. [-0]	-	-
+1797368065	laid	-	0	0	-	1210	herb	47	a sprig of saffron	1154	shire.are	scatter
+1797368065	laid	-	0	0	-	1211	herb	53	a huckleberry	1154	shire.are	scatter
