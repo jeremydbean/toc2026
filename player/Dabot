@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378217
+LogO 1797378223
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 20992
+Plyd 20998
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,15 +36,15 @@ SkillDamage 43 324 26
 MeleeRatio 1306 324
 Scro 22
 Room 39800
-Dungeon 0 1797376009 0 0 889
+Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
 HMV  348 376 944 1127 250 250
-NewGold 29
-NewPlat 14
-NewCopp 3925
-NewSilv 29492
+NewGold 24
+NewPlat 27
+NewCopp 65
+NewSilv 69
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378217
+LastOut  1797378223
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -854,24 +854,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 12.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368165000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1466,25 +1448,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name ring magic~
-ShD  a ring~
-Desc A ring lies here.~
-ExtF 64
-Wear -1
-Lev  18
-Cost 183744
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe ring magic provenance~ a ring, item level 18.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372186000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1787,27 +1750,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name grim torc magic~
-ShD  a Grim torc~
-Desc A Grim torc lies here.~
-ExtF 64
-Wear -1
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 20 -1 2 19 0 0
-ExDe grim torc magic provenance~ a Grim torc, item level 20.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797373114001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1864,24 +1806,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name frayed shield junk~
-ShD  a Frayed shield~
-Desc A Frayed shield lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed shield junk provenance~ a Frayed shield, item level 21.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374838000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -1894,27 +1818,6 @@ Cond 100
 Repd 0
 Val  21 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name circlet valhalla magic~
-ShD  a circlet of Valhalla~
-Desc A circlet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 21 -1 1 18 0 0
-Affect -1 21 -1 2 19 0 0
-ExDe circlet valhalla magic provenance~ a circlet of Valhalla, item level 21.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374874000.
-~
 End
 
 #O
@@ -1933,42 +1836,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 22.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374907000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cracked mantle junk~
-ShD  a Cracked mantle~
-Desc A Cracked mantle lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked mantle junk provenance~ a Cracked mantle, item level 22.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374919000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1984,24 +1851,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 22.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374931000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2014,60 +1863,6 @@ Cond 100
 Repd 0
 Val  22 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 22.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374931001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 22.
-Quality: common; made for a monk.
-Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374991000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name battleworn robe junk~
-ShD  a Battleworn robe~
-Desc A Battleworn robe lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn robe junk provenance~ a Battleworn robe, item level 22.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Rift Below (run 41), 2026-12-15; serial 1797375027000.
-~
 End
 
 #O
@@ -2107,25 +1902,6 @@ ExDe gloomstride boots rare provenance~ Gloomstride boots, item level 22.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name plain boots common~
-ShD  Plain boots~
-Desc Plain boots lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain boots common provenance~ Plain boots, item level 22.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375249000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2156,98 +1932,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name rusted breastplate junk~
-ShD  a Rusted breastplate~
-Desc A Rusted breastplate lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe rusted breastplate junk provenance~ a Rusted breastplate, item level 23.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375294000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen sabatons magic~
-ShD  Keen sabatons~
-Desc Keen sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 23 -1 1 18 0 0
-ExDe keen sabatons magic provenance~ Keen sabatons, item level 23.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375309000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 23.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375339000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy girdle common~
-ShD  a Sturdy girdle~
-Desc A Sturdy girdle lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 23.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375354000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name moth-eaten sleeves junk~
-ShD  Moth-eaten sleeves~
-Desc Moth-eaten sleeves lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 23.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375399000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2260,24 +1944,6 @@ Cond 100
 Repd 0
 Val  23 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed sandals junk~
-ShD  Frayed sandals~
-Desc Frayed sandals lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed sandals junk provenance~ Frayed sandals, item level 23.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375441000.
-~
 End
 
 #O
@@ -2308,63 +1974,6 @@ Cond 100
 Repd 0
 Val  23 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted sabatons junk~
-ShD  Rusted sabatons~
-Desc Rusted sabatons lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 23.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375547000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 23.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375718000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name champions amulet bear magic~
-ShD  a Champion's amulet of the Bear~
-Desc A Champion's amulet of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 24 -1 1 1 0 0
-ExDe champions amulet bear magic provenance~ a Champion's amulet of the Bear, item level 24.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375835000.
-~
 End
 
 #O
@@ -2418,68 +2027,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name warding coif bear magic~
-ShD  a Warding coif of the Bear~
-Desc A Warding coif of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 24 -1 -7 17 0 0
-Affect -1 24 -1 1 1 0 0
-ExDe warding coif bear magic provenance~ a Warding coif of the Bear, item level 24.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797376015000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gauntlets draga magic~
-ShD  Keen gauntlets of Draga~
-Desc Keen gauntlets of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 24 -1 2 19 0 0
-Affect -1 24 -1 2 18 0 0
-ExDe keen gauntlets draga magic provenance~ Keen gauntlets of Draga, item level 24.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797376030000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sandals valhalla magic~
-ShD  sandals of Valhalla~
-Desc Sandals of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 24 -1 1 19 0 0
-ExDe sandals valhalla magic provenance~ sandals of Valhalla, item level 24.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797376105000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2495,42 +2042,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name plain sleeves common~
-ShD  Plain sleeves~
-Desc Plain sleeves lie here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain sleeves common provenance~ Plain sleeves, item level 24.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797376129000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked signet junk~
-ShD  a Cracked signet~
-Desc A Cracked signet lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe cracked signet junk provenance~ a Cracked signet, item level 23.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375707001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2546,25 +2057,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 23.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375707000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2577,79 +2069,6 @@ Cond 100
 Repd 0
 Val  25 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 25.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376820000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine hatchet common~
-ShD  a Fine hatchet~
-Desc A Fine hatchet lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 3 10 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine hatchet common provenance~ a Fine hatchet, item level 25.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376838000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy ring common~
-ShD  a Sturdy ring~
-Desc A Sturdy ring lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy ring common provenance~ a Sturdy ring, item level 25.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376919000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name battleworn cuff junk~
-ShD  a Battleworn cuff~
-Desc A Battleworn cuff lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 25.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376955000.
-~
 End
 
 #O
@@ -2729,42 +2148,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name cracked cudgel junk~
-ShD  a Cracked cudgel~
-Desc A Cracked cudgel lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  4 3 5 7 0
-ExDe cracked cudgel junk provenance~ a Cracked cudgel, item level 26.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377625000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound robe common~
-ShD  a Sound robe~
-Desc A Sound robe lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound robe common provenance~ a Sound robe, item level 26.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377649000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2777,43 +2160,6 @@ Cond 100
 Repd 0
 Val  26 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cape common~
-ShD  a Sturdy cape~
-Desc A Sturdy cape lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cape common provenance~ a Sturdy cape, item level 26.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377679000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name battleworn sandals junk~
-ShD  Battleworn sandals~
-Desc Battleworn sandals lie here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn sandals junk provenance~ Battleworn sandals, item level 26.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377724000.
-~
 End
 
 #O
@@ -2893,24 +2239,6 @@ ExDe starless helm set legendary provenance~ the Starless helm, item level 26.
 Quality: legendary; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797378216000.
 One of The Starless Plate.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy breastplate common~
-ShD  a Sturdy breastplate~
-Desc A Sturdy breastplate lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 26.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797378216001.
 ~
 End
 
