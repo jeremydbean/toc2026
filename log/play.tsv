@@ -31848,3 +31848,16 @@
 1797369881	cmd	DaBot	18	40199	dungeon.are	standing	64	0	-	north		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.  Old	-	+
 1797369882	cmd	DaBot	18	40200	dungeon.are	standing	68	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A hall of stone coffins	-	+
 1797369884	cmd	DaBot	18	40200	dungeon.are	standing	67	0	-	kill	foe	Your slash injures a skeleton. [-13] // Your slash hits a skeleton. [-9] // A skeleton dodges your attack.	-	-
+1797369888	got	DaBot	18	40200	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of a skeleton
+1797369888	coin	DaBot	18	40200	dungeon.are	+1	loot	autoloot	corpse of a skeleton	4311473
+1797369888	coin	DaBot	18	40200	dungeon.are	+32	loot	(violence)	corpse of a skeleton	4311505
+1797369889	cmd	DaBot	18	40200	dungeon.are	standing	67	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (24/27 cleared), 126 min left. // The stair down is in A stair going down, 9 rooms away: head east from here, then go DOWN. // This run: +2.8 levels (cap 0), 5523 experience, 455 quest points.	-	+
+1797369890	cmd	DaBot	18	40199	dungeon.are	standing	67	0	-	east		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.  Old	-	+
+1797369891	cmd	DaBot	18	40198	dungeon.are	standing	66	0	-	south		You sweat profusely, and your skin burns. // You miss yourself. [-0] // A hall of stone coffins	-	+
+1797369892	cmd	DaBot	18	40193	dungeon.are	standing	66	0	-	south		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.	-	+
+1797369893	cmd	DaBot	18	40192	dungeon.are	standing	66	0	-	west		A cold embalming room //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797369895	cmd	DaBot	18	40191	dungeon.are	standing	66	0	-	west		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1797369896	cmd	DaBot	18	40213	dungeon.are	standing	66	0	-	north		A Healing Room //   The air is cold and smells of wet stone and old incense.  Something has // gnawed the edges of the burial shelves.  This is a healing room.  Nothing	-	+
+1797369897	cmd	DaBot	18	40191	dungeon.are	standing	66	0	-	south		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1797369898	cmd	DaBot	18	40208	dungeon.are	standing	66	0	-	south		A choked tomb corridor //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797369900	cmd	DaBot	18	40208	dungeon.are	standing	66	0	-	kill	foe	Your slash scratches the carrion crawler. [-1] // Your slash grazes the carrion crawler. [-8] // The carrion crawler parries your attack.	-	+
