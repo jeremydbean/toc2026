@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377206
+LogO 1797377268
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 19981
+Plyd 20043
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  186 352 521 1092 244 244
+HMV  266 352 523 1092 244 244
 NewGold 29
 NewPlat 14
 NewCopp 3333
@@ -107,7 +107,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797377206
+LastOut  1797377268
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -121,7 +121,7 @@ SesQuest 0
 QuestPnts 2386
 Exp  51746
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 352 1092 244
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,8 +233,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  25   6   3   2    2097152          0
-AffD 'sanctuary'  23   0   0   0        128          0
+AffD 'haste'  25   5   3   2    2097152          0
 End
 
 #O
@@ -2808,21 +2807,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39833
 Nest 0
 Name sturdy ring common~
@@ -2838,21 +2822,6 @@ ExDe sturdy ring common provenance~ a Sturdy ring, item level 25.
 Quality: common; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376919000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
