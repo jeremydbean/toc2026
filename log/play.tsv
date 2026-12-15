@@ -56475,3 +56475,12 @@
 1797293637	laid	-	0	0	-	1017	component	78	a vial of demons blood	2309	mahntor.are	scatter
 1797293685	laid	-	0	0	-	1018	component	85	a vial of crushed tarrasque scale	609	ofcol.are	scatter
 1797293726	laid	-	0	0	-	1019	herb	48	an alfalfa sprout	5018	eastern.are	scatter
+1797293781	cmd	Luciano	45	40169	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797293781	cmd	Luciano	45	40169	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797293782	cmd	Luciano	45	40169	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797293787	cmd	Luciano	45	40175	dungeon.are	standing	100	0	-	east		A chamber of cracked basalt //   The stone underfoot is warm, and in places hot to the touch.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797293788	cmd	Luciano	45	40175	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast does UNSPEAKABLE things to a hellhound! [-314]	-	-
+1797293791	cmd	Luciano	45	40175	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-204]	-	-
+1797293793	laid	-	0	0	-	1021	herb	38	a foxglove flower	38	connect.are	scatter
+1797293794	cmd	Luciano	45	40175	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a hellhound! [-126]	-	-
+1797293797	cmd	Luciano	45	40175	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a hellhound! [-210]	-	-
