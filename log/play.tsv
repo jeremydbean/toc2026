@@ -32482,3 +32482,21 @@
 1797373145	cmd	DaBot	20	40293	dungeon.are	fighting	56	2	fight	flee		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
 1797373146	cmd	DaBot	20	40293	dungeon.are	standing	56	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (13/23 cleared), 71 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
 1797373147	cmd	DaBot	20	40293	dungeon.are	standing	66	0	-	kill	foe	Your slash devastates an evil wight! [-29] // An evil wight dodges your attack. // An evil wight parries your attack.	-	-
+1797373162	got	DaBot	20	40293	dungeon.are	39824	a Cracked circlet	armor	20	204160	autoloot	corpse of an evil wight
+1797373162	coin	DaBot	20	40293	dungeon.are	+1	loot	autoloot	corpse of an evil wight	5008726
+1797373162	coin	DaBot	20	40293	dungeon.are	+46	loot	(violence)	corpse of an evil wight	5008772
+1797373162	cmd	DaBot	20	40293	dungeon.are	standing	52	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (14/23 cleared), 71 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373163	cmd	DaBot	20	40293	dungeon.are	standing	52	0	-	open	chest	It's already open.	-	-
+1797373163	coin	DaBot	20	40293	dungeon.are	+408300	loot	get	an iron-bound chest	5417072
+1797373163	cmd	DaBot	20	40293	dungeon.are	standing	52	0	-	get	all chest	You get 4083 silver coins from an iron-bound chest.	-	-
+1797373165	cmd	DaBot	20	40293	dungeon.are	standing	52	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797373166	cmd	DaBot	20	40294	dungeon.are	standing	87	0	-	west		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797373167	cmd	DaBot	20	40294	dungeon.are	standing	87	0	-	kill	foe	Your slash *** DEVASTATES *** the putrid zombie! [-62] // Your soul darkens: you are now Vile. // The putrid zombie parries your attack.	-	+
+1797373177	level	DaBot	21	40294	dungeon.are	20	21	W	0	42025	420	(violence)
+1797373177	got	DaBot	21	40294	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of the putrid zombie
+1797373177	coin	DaBot	21	40294	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	5417073
+1797373177	coin	DaBot	21	40294	dungeon.are	+44	loot	(violence)	corpse of the putrid zombie	5417117
+1797373177	cmd	DaBot	21	40294	dungeon.are	standing	78	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (15/23 cleared), 71 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373177	cmd	DaBot	21	40294	dungeon.are	standing	78	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 12 mana   // Level 16: infravision          14 mana  	-	+
+1797373178	cmd	DaBot	21	40295	dungeon.are	standing	78	0	-	west		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797373180	cmd	DaBot	21	40295	dungeon.are	standing	78	0	-	kill	foe	The vampire parries your attack. // Your slash scratches The vampire. [-2]	-	-
