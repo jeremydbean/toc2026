@@ -31459,3 +31459,25 @@
 1797368998	cmd	DaBot	15	40164	dungeon.are	standing	100	0	-	east		A dripping catacomb //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
 1797369000	cmd	DaBot	15	40164	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes the Skeleton Warrior. [-8] // Your slash grazes the Skeleton Warrior. [-7] // Your slash grazes the Skeleton Warrior. [-8]	-	-
 1797369001	laid	-	0	0	-	1372	herb	40	a clove	6150	haon.are	scatter
+1797369023	coin	DaBot	15	40164	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	3819860
+1797369023	coin	DaBot	15	40164	dungeon.are	+36	loot	(violence)	corpse of the Skeleton Warrior	3819896
+1797369024	cmd	DaBot	15	40164	dungeon.are	standing	88	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (1/23 cleared), 140 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369025	cmd	DaBot	15	40173	dungeon.are	standing	88	0	-	east		A trapped corridor //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.  Old	-	+
+1797369026	cmd	DaBot	15	40173	dungeon.are	standing	86	0	-	kill	foe	The wraith parries your attack. // The wraith dodges your attack. // The wraith parries your attack.	-	+
+1797369044	coin	DaBot	15	40173	dungeon.are	+1	loot	autoloot	corpse of the wraith	3819897
+1797369044	coin	DaBot	15	40173	dungeon.are	+36	loot	(violence)	corpse of the wraith	3819933
+1797369045	cmd	DaBot	15	40173	dungeon.are	standing	86	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (2/23 cleared), 140 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369046	cmd	DaBot	15	40170	dungeon.are	standing	86	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A choked tomb corridor	-	+
+1797369047	cmd	DaBot	15	40170	dungeon.are	standing	84	0	-	kill	foe	Your slash injures a bat. [-13] // A bat dodges your attack. // Your slash hits a bat. [-10]	-	-
+1797369050	got	DaBot	15	40170	dungeon.are	39827	Plain gloves	armor	15	76560	autoloot	corpse of a bat
+1797369050	got	DaBot	15	40170	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of a bat
+1797369050	coin	DaBot	15	40170	dungeon.are	+1	loot	autoloot	corpse of a bat	3819934
+1797369050	coin	DaBot	15	40170	dungeon.are	+28	loot	(violence)	corpse of a bat	3819962
+1797369051	cmd	DaBot	15	40170	dungeon.are	standing	84	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (3/23 cleared), 140 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369052	cmd	DaBot	15	40168	dungeon.are	standing	84	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797369053	item	DaBot	15	40168	dungeon.are	3716	a war banner	type=light level=0 worn=1 nested=0 timer=0 cond=97 inside=0	char_update
+1797369053	laid	-	0	0	-	1382	herb	36	a belladonna plant	9124	dylan.are	scatter
+1797369053	cmd	DaBot	15	40170	dungeon.are	standing	90	0	-	east		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.  A	-	+
+1797369055	cmd	DaBot	15	40170	dungeon.are	standing	90	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797369057	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797369058	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-

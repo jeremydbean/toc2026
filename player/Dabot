@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797369001
+LogO 1797369053
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 11776
+Plyd 11828
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 135 15
-MeleeRatio 1367 135
+SkillDamage 4 138 15
+MeleeRatio 1442 138
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 153 153 0 20802 63 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  206 206 729 729 184 184
+HMV  186 206 729 729 184 184
 NewGold 81
 NewPlat 3
-NewCopp 59
+NewCopp 162
 NewSilv 98
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 162
+AchKills 165
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797369001
+LastOut  1797369053
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -107,7 +107,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1338
-Exp  31197
+Exp  31535
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -141,11 +141,10 @@ Prac 64
 Trai 20
 Tutorial 1 1615679
 TutSchool 1
-Save  -1
 Alig  0
 Hit   3
 Dam   3
-ACs 68 68 68 68
+ACs 69 69 69 69
 Attr 13 13 13 13 13 9
 AMod 3 10 10 3 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -155,7 +154,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 206 729 184
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -208,18 +207,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  28  38   0   0        128          0
-AffD 'haste'  29  38   3   2    2097152          0
-End
-
-#O
-Vnum 3716
-Nest 0
-Wear 0
-Cost 0
-Cond 97
-Repd 0
-Val  0 0 1 0 0
+AffD 'sanctuary'  28  37   0   0        128          0
+AffD 'haste'  29  37   3   2    2097152          0
 End
 
 #O
@@ -1277,6 +1266,39 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gloves common~
+ShD  Plain gloves~
+Desc Plain gloves lie here.~
+Wear -1
+Lev  15
+Cost 76560
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe plain gloves common provenance~ Plain gloves, item level 15.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369050000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
