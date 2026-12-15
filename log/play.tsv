@@ -59261,3 +59261,21 @@
 1797302164	cmd	Trentlin	54	4649	dresden.are	standing	95	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797302164	area	Trentlin	54	39800	dungeon.are	dresden.are	dungeon.are	51	east
 1797302164	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797302166	area	Trentlin	54	4649	dresden.are	dungeon.are	dresden.are	2	west
+1797302166	cmd	Trentlin	54	4649	dresden.are	standing	95	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797302166	cmd	Trentlin	54	2401	dresden.are	standing	95	0	-	up		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1797302168	picked	Trentlin	54	2401	dresden.are	1174	component	78	a vial of demons blood	5788	4	1	scatter	get
+1797302168	got	Trentlin	54	2401	dresden.are	78	a vial of demons blood	spell component	0	0	get	the floor
+1797302168	cmd	Trentlin	54	2401	dresden.are	standing	95	0	-	get	all	You get a vial of demons blood.	-	-
+1797302171	cmd	Trentlin	54	2401	dresden.are	standing	95	0	-	put	demons pack	You do not have that item.	-	-
+1797302174	cmd	Trentlin	54	2401	dresden.are	standing	95	0	-	put	blood pack	You put a vial of demons blood in a metallic pack.	-	-
+1797302175	cmd	Trentlin	54	4649	dresden.are	standing	95	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797302175	area	Trentlin	54	39800	dungeon.are	dresden.are	dungeon.are	9	east
+1797302175	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797302177	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: //      a flawless emerald //      a perfect amethyst	-	+
+1797302181	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	look	pam	A folded pamphlet, stamped with the Dungeon Warden's seal, reads: //   THE DUNGEONS BENEATH THE HALL OF HEROES //   From the centre of Oak Tree Square go DOWN, then EAST, to the hall	-	+
+1797302187	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	dungeon	return	You are not in a dungeon.	-	-
+1797302192	census	-	0	0	-	herbs=129/150 components=71/100 eggs=0 coin_piles=10	herbs_held=0 components_held=8 players=1	laid=7 spotted=1 picked=1 passed=1 cleared=0 rare=1 mobs_seen=11 mobs_fought=0 secs=900
+1797302192	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
+1797302207	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	help	bounty	BOUNTY BOUNTIES // Syntax: bounty //         dungeon bounty	-	+
+1797302222	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	help	marks	MARKS 'DUNGEON MARKS' 'WARDEN SHOP' // Syntax: marks                   your Dungeon Marks, today's and in all //         marks shop              the warden's wares and their prices	-	+
