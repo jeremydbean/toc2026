@@ -30251,3 +30251,10 @@
 1797360720	cmd	DaBot	10	40037	dungeon.are	standing	86	0	-	cast	'chill touch' foe	Your not skilled enough yet, best go practice some more.	-	-
 1797360720	cmd	DaBot	10	40037	dungeon.are	standing	86	0	-	kill	foe	Your slash injures an ice viper. // An ice viper parries your attack. // Your slash scratches an ice viper.	-	-
 1797360723	cmd	DaBot	10	40037	dungeon.are	fighting	86	0	fight	kill	foe	You do the best you can!	-	-
+1797360749	coin	DaBot	10	40037	dungeon.are	+1	loot	autoloot	corpse of an ice viper	21134
+1797360749	coin	DaBot	10	40037	dungeon.are	+24	loot	(violence)	corpse of an ice viper	21158
+1797360750	cmd	DaBot	10	40037	dungeon.are	standing	76	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (5/24 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3294 experience, 185 quest points.	-	+
+1797360751	cmd	DaBot	10	40037	dungeon.are	standing	76	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360753	cmd	DaBot	10	40038	dungeon.are	standing	76	0	-	west		A drift-choked corridor //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797360753	laid	-	0	0	-	964	component	56	a dragons claw	29508	lud.are	scatter
+1797360754	cmd	DaBot	10	40038	dungeon.are	standing	81	0	-	kill	foe	Your slash hits an undead giant. // Your slash scratches an undead giant. // Your slash misses an undead giant.	-	-
