@@ -1048,8 +1048,10 @@ test("remembers stair room from room name or [Exits: ... down] even without exit
   b.ap:gmcp("Dungeon.Map", { run = 40, floor = 1, floors = 5, rooms = {} })
   b.ap:gmcp("Room.Info", { num = 40201, name = "A crooked stair landing", exits = { n = 40202, s = 40197 }, doors = {} })
   -- Visit the stair room BEFORE clearing (no exits.d, no kind="stairs"):
-  b.ap:gmcp("Room.Info", { num = 40202, name = "A stair going down", exits = { s = 40201 }, doors = {} })
-  eq(b.ap.kinds[40202], "stairs", "remembers stair room from Room.Info name")
+  b.ap:gmcp("Room.Info", { num = 40202, name = "A stair of floating stones", exits = { s = 40201 }, doors = {} })
+  -- Dungeon.Room arriving 1ms later with generic kind="room" must NOT overwrite "stairs":
+  b.ap:gmcp("Dungeon.Room", { num = 40202, kind = "room" })
+  eq(b.ap.kinds[40202], "stairs", "keeps stairs kind even when Dungeon.Room sends room")
   -- Walk back to 40201 and kill guardian -> stair opens!
   b.ap:gmcp("Room.Info", { num = 40201, name = "A crooked stair landing", exits = { n = 40202, s = 40197 }, doors = {} })
   b.ap:line("With the guardian fallen, the stair down lies open.")

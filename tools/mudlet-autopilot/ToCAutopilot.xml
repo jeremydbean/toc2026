@@ -781,11 +781,15 @@ function AP:gmcp(name, data)
     self.run_over = false
     for _, r in ipairs(type(data.rooms) == "table" and data.rooms or {}) do
       local rnum = tonumber(r.num)
-      if rnum and r.kind then self.kinds[rnum] = r.kind end
+      if rnum and r.kind and (r.kind ~= "room" or self.kinds[rnum] == nil) then
+        self.kinds[rnum] = r.kind
+      end
     end
     if data.num and data.kind then
       local rnum = tonumber(data.num)
-      if rnum then self.kinds[rnum] = data.kind end
+      if rnum and (data.kind ~= "room" or self.kinds[rnum] == nil) then
+        self.kinds[rnum] = data.kind
+      end
     end
   elseif name == "Dungeon.End" then
     if data.reason == "floor" then
