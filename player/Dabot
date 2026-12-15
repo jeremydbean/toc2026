@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797369635
+LogO 1797369692
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 12410
+Plyd 12467
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 171 17
-MeleeRatio 1437 171
+SkillDamage 4 172 17
+MeleeRatio 1446 172
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 159 159 0 20802 69 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  203 262 745 803 196 196
+HMV  194 262 747 803 196 196
 NewGold 81
 NewPlat 3
-NewCopp 1342
+NewCopp 1384
 NewSilv 4997
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 199
+AchKills 200
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797369635
+LastOut  1797369692
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -107,7 +107,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1577
-Exp  35288
+Exp  35600
 Act  66812
 AfBy 18874496
 Comm 24576
@@ -154,7 +154,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 236 803 196
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -207,11 +207,11 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'weaken'  17   3  -3   1   16777216          0
-AffD 'bless'  13   2   2  19          0          0
-AffD 'bless'  11   2   3  18          0          0
-AffD 'sanctuary'  27  29   0   0        128          0
-AffD 'haste'  28  29   3   2    2097152          0
+AffD 'weaken'  16   2  -3   1   16777216          0
+AffD 'bless'  13   1   2  19          0          0
+AffD 'bless'  11   1   3  18          0          0
+AffD 'sanctuary'  26  28   0   0        128          0
+AffD 'haste'  28  28   3   2    2097152          0
 End
 
 #O
@@ -1949,6 +1949,24 @@ Cond 100
 Repd 0
 Val  17 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten torc junk~
+ShD  a Moth-eaten torc~
+Desc A Moth-eaten torc lies here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe moth-eaten torc junk provenance~ a Moth-eaten torc, item level 17.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369675000.
+~
 End
 
 #END

@@ -31756,3 +31756,17 @@
 1797369615	cmd	DaBot	17	40201	dungeon.are	standing	79	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (12/27 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4111 experience, 239 quest points.	-	+
 1797369616	cmd	DaBot	17	40202	dungeon.are	standing	79	0	-	north		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
 1797369618	cmd	DaBot	17	40202	dungeon.are	standing	79	0	-	kill	foe	Your slash wounds Desmond the Stairwarden. [-18] // Desmond the Stairwarden dodges your attack. // Your slash injures Desmond the Stairwarden. [-16]	-	-
+1797369675	got	DaBot	17	40202	dungeon.are	39834	a Moth-eaten torc	armor	17	86768	autoloot	corpse of Desmond the Stairwarden
+1797369675	coin	DaBot	17	40202	dungeon.are	+2	loot	autoloot	corpse of Desmond the Stairwarden	4311044
+1797369675	coin	DaBot	17	40202	dungeon.are	+40	loot	(violence)	corpse of Desmond the Stairwarden	4311084
+1797369675	cmd	DaBot	17	40202	dungeon.are	standing	71	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (13/27 cleared), 129 min left. // The stair down is right here: go DOWN. // This run: +2.2 levels (cap 0), 4423 experience, 239 quest points.	-	+
+1797369677	cmd	DaBot	17	40201	dungeon.are	standing	71	0	-	south		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797369678	cmd	DaBot	17	40197	dungeon.are	standing	71	0	-	south		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369680	cmd	DaBot	17	40211	dungeon.are	standing	71	0	-	south		A narrow burial passage //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1797369681	cmd	DaBot	17	40211	dungeon.are	standing	71	0	-	kill	foe	Your slash hits the spectre. [-11] // Your slash hits the spectre. [-11] // Your slash decimates the spectre! [-27]	-	+
+1797369692	laid	-	0	0	-	1484	component	65	a dragon's scale	24370	chess.are	scatter
+1797369696	got	DaBot	17	40211	dungeon.are	39831	a Battleworn belt	armor	17	86768	autoloot	corpse of the spectre
+1797369696	got	DaBot	17	40211	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the spectre
+1797369696	coin	DaBot	17	40211	dungeon.are	+1	loot	autoloot	corpse of the spectre	4311085
+1797369696	coin	DaBot	17	40211	dungeon.are	+38	loot	(violence)	corpse of the spectre	4311123
+1797369696	cmd	DaBot	17	40211	dungeon.are	standing	74	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (14/27 cleared), 129 min left. // The stair down is in A stair going down, 3 rooms away: head north from here, then go DOWN. // This run: +2.3 levels (cap 0), 4523 experience, 239 quest points.	-	+
