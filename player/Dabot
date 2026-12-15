@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368482
+LogO 1797368535
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 11257
+Plyd 11310
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 128 14
-MeleeRatio 1357 128
+SkillDamage 4 132 14
+MeleeRatio 1324 132
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 139 139 0 20802 49 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 1 -
 DMastery void 1
-HMV  143 202 610 692 170 178
+HMV  150 191 613 692 171 178
 NewGold 41
 NewPlat 1
-NewCopp 1120
-NewSilv 5424
+NewCopp 1268
+NewSilv 7567
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 151
+AchKills 157
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368482
+LastOut  1797368535
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1174
-Exp  29208
+Exp  29882
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -140,11 +140,11 @@ Tutorial 1 1607487
 TutSchool 1
 Save  -1
 Alig  0
-Hit   2
+Hit   3
 Dam   5
-ACs 72 72 72 72
+ACs 68 68 68 68
 Attr 13 13 13 13 13 9
-AMod 3 10 10 3 11 0
+AMod 4 10 10 3 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 191 692 178
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -205,11 +205,11 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'  14   1   0   0          0          0
-AffD 'giant strength'  12   8   2  19          0          0
-AffD 'giant strength'  13   8   1   1          0          0
-AffD 'sanctuary'  29  47   0   0        128          0
-AffD 'haste'  29  47   3   2    2097152          0
+AffD 'poison'  14   0   0   0          0          0
+AffD 'giant strength'  12   7   2  19          0          0
+AffD 'giant strength'  13   7   1   1          0          0
+AffD 'sanctuary'  29  46   0   0        128          0
+AffD 'haste'  29  46   3   2    2097152          0
 End
 
 #O
@@ -219,7 +219,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 10 0 0
+Val  0 0 9 0 0
 End
 
 #O
@@ -290,7 +290,7 @@ Nest 0
 Name sturdy mantle common~
 ShD  a Sturdy mantle~
 Desc A Sturdy mantle lies here.~
-Wear 12
+Wear -1
 Lev  5
 Cost 510
 Cond 100
@@ -878,7 +878,7 @@ Name superior leggings oak magic~
 ShD  Superior leggings of the Oak~
 Desc Superior leggings of the Oak lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -1535,6 +1535,115 @@ Cond 100
 Repd 0
 Val  14 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name keen greaves bear magic~
+ShD  Keen greaves of the Bear~
+Desc Keen greaves of the Bear lie here.~
+ExtF 64
+Wear 7
+Lev  14
+Cost 142912
+Cond 100
+Repd 0
+Affect -1 14 -1 1 18 0 0
+Affect -1 14 -1 1 1 0 0
+ExDe keen greaves bear magic provenance~ Keen greaves of the Bear, item level 14.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368445000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sound cloak common~
+ShD  a Sound cloak~
+Desc A Sound cloak lies here.~
+Wear 12
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe sound cloak common provenance~ a Sound cloak, item level 14.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368519000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name keen robe valhalla magic~
+ShD  a Keen robe of Valhalla~
+Desc A Keen robe of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  14
+Cost 142912
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 14 -1 1 19 0 0
+Affect -1 14 -1 1 18 0 0
+ExDe keen robe valhalla magic provenance~ a Keen robe of Valhalla, item level 14.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368531000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy cape common~
+ShD  a Sturdy cape~
+Desc A Sturdy cape lies here.~
+Wear -1
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy cape common provenance~ a Sturdy cape, item level 14.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368534000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
