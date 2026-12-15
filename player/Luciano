@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797295788
+LogO 1797295852
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 57141
+Plyd 57205
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,21 +34,21 @@ NoteSeq 70
 StashMax 500
 CarryN 10000
 CarryW 100000
-SkillDamage 1195 571 46
-MeleeRatio 761 571
+SkillDamage 1014 573 46
+MeleeRatio 664 573
 Scro 22
 Room 39800
 Dungeon 36 1797293731 0 0 2027
-DRenown 565 565 0 20802 8 20801 9 0 0 20802 2972 2 5 1 0 3 2 2 7 4 0 1 15 14 -
+DRenown 693 693 0 20802 16 20801 10 0 0 20802 2972 10 5 1 0 3 2 2 7 4 0 1 15 15 -
 DungeonTier 1
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
 DMastery ember 3
-HMV  887 1138 1899 2345 370 370
+HMV  721 1161 2345 2345 370 370
 NewGold 795
 NewPlat 4811
-NewCopp 5362
+NewCopp 5554
 NewSilv 3
 BankCP 0
 IntTime 1797221555
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 615
+AchKills 617
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,15 +123,15 @@ Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
 Achv rare-elite 1796695095
 AchCount dungeon-runs 4
-AchCount dungeon-floors 23
+AchCount dungeon-floors 24
 AchCount dungeon-bosses 4
 AchCount dungeon-epics 4
 AchCount dungeon-hard 2
-AchCount dungeon-bounties 9
+AchCount dungeon-bounties 10
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797295788
+LastOut  1797295852
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797290273
@@ -142,10 +142,11 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2477
-Exp  102932
+QuestPnts 2628
+Exp  103122
 Act  66812
-AfBy 2097792
+AfBy 2097664
+AfBy2 64
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -172,19 +173,19 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 81
 Trai 36
 Tutorial 1 1029951
 TutSchool 3
 HeraldPamphlet 1
-Save  -16
+Save  -20
 Alig  0
 Hit   15
 Dam   16
 ACs -48 -48 -48 -48
 Attr 12 15 13 14 11 9
-AMod 4 8 5 5 3 0
+AMod 4 10 5 5 3 0
 Pass $6$0ZG6qaq02QL/D3f2$KOZSnV36H/H1atbZNJlLTTa6IaEi0jcVZaf/.ejV.RJHFdMyth3Fi/wFLxCetmOvhB90gjm4dBmIq9E5L.GPb1~
 Titl  is a testing bot. [*AFK*]~
 TitleSet 1
@@ -192,7 +193,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 949 2148 370
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -453,14 +454,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'bless'  46  51  -5  24          0          0
-AffD 'bless'  45  51   5  18          0          0
-AffD 'giant strength'  44  38   4   1          0          0
-AffD 'stone skin'  46  38 -40  17          0          0
-AffD 'sanctuary'  44   0   0   0        128          0
-AffD 'haste'  43   5   4   2    2097152          0
-AffD 'armor'  45  14 -20  17          0          0
-AffD 'shield'  37   8 -20  17          0          0
+AffD 'stealth'  46  11   0   0          0         64
+AffD 'bless'  45  50  -5  24          0          0
+AffD 'bless'  45  50   5  18          0          0
+AffD 'giant strength'  44  37   4   1          0          0
+AffD 'stone skin'  45  37 -40  17          0          0
+AffD 'haste'  43   4   4   2    2097152          0
+AffD 'armor'  44  13 -20  17          0          0
+AffD 'shield'  37   7 -20  17          0          0
 End
 
 #O
@@ -2960,6 +2961,77 @@ Affect -1 46 -1 7 12 0 0
 ExDe armband devota magic provenance~ an armband of Devota, item level 46.
 Quality: magic; made for a mage.
 Found by Luciano on floor 2 of The Cinder Halls (run 36), 2026-12-15; serial 1797295752001.
+~
+End
+
+#O
+Vnum 39943
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39945
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39943
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name wrathwall kite shield rare~
+ShD  Wrathwall, a kite shield~
+Desc Wrathwall, a kite shield lies here.~
+ExtF 64
+Wear 11
+Lev  46
+Cost 2816304
+Cond 100
+Repd 0
+AffD 'socket' 312 -1 21 0 0 0
+Affect -1 46 -1 23 13 0 0
+Affect -1 46 -1 2 3 0 0
+Affect -1 46 -1 -4 24 0 0
+ExDe wrathwall kite shield rare provenance~ Wrathwall, a kite shield, item level 46.
+Quality: rare; made for a mage.
+Found by Luciano on floor 2 of The Cinder Halls (run 36), 2026-12-15; serial 1797295794000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  46
+Cost 704076
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 46.
+Quality: common; made for a mage.
+Found by Luciano on floor 2 of The Cinder Halls (run 36), 2026-12-15; serial 1797295794001.
 ~
 End
 
