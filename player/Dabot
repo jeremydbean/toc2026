@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378319
+LogO 1797378328
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 21094
+Plyd 21103
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,10 +40,10 @@ Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  376 389 916 1162 248 256
+HMV  361 389 918 1162 256 256
 NewGold 24
 NewPlat 27
-NewCopp 238
+NewCopp 289
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 356
+AchKills 357
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378319
+LastOut  1797378328
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 381 1162 256
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,8 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  26   7   3   2    2097152          0
-AffD 'sanctuary'  25   2   0   0        128          0
+AffD 'haste'  26   6   3   2    2097152          0
+AffD 'sanctuary'  25   1   0   0        128          0
 End
 
 #O
