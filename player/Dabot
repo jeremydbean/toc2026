@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368995
+LogO 1797369001
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 11770
+Plyd 11776
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368995
+LastOut  1797369001
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -144,10 +144,10 @@ TutSchool 1
 Save  -1
 Alig  0
 Hit   3
-Dam   5
+Dam   3
 ACs 68 68 68 68
 Attr 13 13 13 13 13 9
-AMod 4 10 10 3 11 0
+AMod 3 10 10 3 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -155,7 +155,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 206 729 184
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -208,10 +208,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'giant strength'   9   0   2  19          0          0
-AffD 'giant strength'  13   0   1   1          0          0
-AffD 'sanctuary'  29  39   0   0        128          0
-AffD 'haste'  29  39   3   2    2097152          0
+AffD 'sanctuary'  28  38   0   0        128          0
+AffD 'haste'  29  38   3   2    2097152          0
 End
 
 #O
@@ -221,7 +219,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 2 0 0
+Val  0 0 1 0 0
 End
 
 #O
