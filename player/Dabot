@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378938
+LogO 1797379010
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 21713
+Plyd 21785
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 279 355 28
-MeleeRatio 1491 355
+SkillDamage 320 358 28
+MeleeRatio 1482 358
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  402 402 294 1198 262 262
+HMV  378 402 492 1198 262 262
 NewGold 24
 NewPlat 27
-NewCopp 1797
+NewCopp 1978
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 384
+AchKills 387
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378938
+LastOut  1797379010
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,9 +120,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  56926
+Exp  57226
 Act  66812
-AfBy 2097152
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 394 1198 262
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,8 +235,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'  27   1   0   0          0          0
-AffD 'haste'  26   5   3   2    2097152          0
+AffD 'sanctuary'  28   6   0   0        128          0
+AffD 'poison'  27   0   0   0          0          0
+AffD 'haste'  26   4   3   2    2097152          0
 End
 
 #O
@@ -795,7 +796,7 @@ ExtF 64
 Wear 5
 Lev  12
 Cost 122496
-Cond 100
+Cond 99
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 12 -1 1 19 0 0
@@ -2040,36 +2041,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name gravecharm torc rare~
@@ -2384,21 +2355,6 @@ ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 27.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378412000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -2767,6 +2723,82 @@ Cond 100
 Repd 0
 Val  28 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted cape junk~
+ShD  a Rusted cape~
+Desc A Rusted cape lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe rusted cape junk provenance~ a Rusted cape, item level 28.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378967000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name frayed belt junk~
+ShD  a Frayed belt~
+Desc A Frayed belt lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed belt junk provenance~ a Frayed belt, item level 28.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378988000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
