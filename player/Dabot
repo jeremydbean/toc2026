@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797375434
+LogO 1797375489
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 18209
+Plyd 18264
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 277 23
-MeleeRatio 1816 277
+SkillDamage 4 280 23
+MeleeRatio 1959 280
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 186 186 0 20802 96 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  324 324 795 1022 232 232
+HMV  287 324 797 1022 232 232
 NewGold 29
 NewPlat 14
-NewCopp 1514
+NewCopp 1661
 NewSilv 94
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 306
+AchKills 309
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,7 +106,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797375434
+LastOut  1797375489
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -118,7 +118,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1985
-Exp  47220
+Exp  47520
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 324 1019 232
-Cond 0 27 27
+Cond 0 26 26
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,10 +233,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  23   3   0   0        128          0
-AffD 'haste'  22   6   2   2    2097152          0
-AffD 'bless'  21   2   2  19          0          0
-AffD 'bless'  21   2   4  18          0          0
+AffD 'sanctuary'  23   2   0   0        128          0
+AffD 'haste'  21   5   2   2    2097152          0
+AffD 'bless'  21   1   2  19          0          0
+AffD 'bless'  21   1   4  18          0          0
 End
 
 #O
@@ -2348,6 +2348,54 @@ Cond 100
 Repd 0
 Val  23 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name frayed sandals junk~
+ShD  Frayed sandals~
+Desc Frayed sandals lie here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed sandals junk provenance~ Frayed sandals, item level 23.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375441000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
