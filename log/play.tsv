@@ -30003,3 +30003,19 @@
 1797359623	cmd	DaBot	9	40006	dungeon.are	standing	72	0	-	east		A cave of packed snow //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
 1797359625	cmd	DaBot	9	40006	dungeon.are	standing	72	0	-	kill	foe	Your pierce scratches the bear. // Your pierce scratches the bear. // Your pierce misses the bear.	-	-
 1797359636	cmd	DaBot	9	40006	dungeon.are	fighting	72	0	fight	cast	'chill touch'	Your not skilled enough yet, best go practice some more.	-	-
+1797359668	got	DaBot	9	40006	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the bear
+1797359668	got	DaBot	9	40006	dungeon.are	39832	a Sturdy cuff	armor	9	918	autoloot	corpse of the bear
+1797359668	got	DaBot	9	40006	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the bear
+1797359668	coin	DaBot	9	40006	dungeon.are	+1	loot	autoloot	corpse of the bear	18059
+1797359668	coin	DaBot	9	40006	dungeon.are	+24	loot	(violence)	corpse of the bear	18083
+1797359669	cmd	DaBot	9	40006	dungeon.are	standing	64	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (7/19 cleared), 135 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1268 experience, 0 quest points.	-	+
+1797359670	cmd	DaBot	9	40006	dungeon.are	standing	64	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797359672	cmd	DaBot	9	40007	dungeon.are	standing	64	0	-	east		A cave of packed snow //   Frost feathers every surface in delicate white ferns.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797359673	cmd	DaBot	9	40007	dungeon.are	standing	64	0	-	kill	foe	Your pierce scratches the giant troll. // The giant troll parries your attack. // Your pierce scratches the giant troll.	-	-
+1797359689	got	DaBot	9	40007	dungeon.are	39829	Nightwall, a shield	armor	9	3672	autoloot	corpse of the giant troll
+1797359689	coin	DaBot	9	40007	dungeon.are	+1	loot	autoloot	corpse of the giant troll	18084
+1797359689	coin	DaBot	9	40007	dungeon.are	+16	loot	(violence)	corpse of the giant troll	18100
+1797359690	cmd	DaBot	9	40007	dungeon.are	standing	63	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (8/19 cleared), 134 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1368 experience, 0 quest points.	-	+
+1797359690	cmd	DaBot	9	40007	dungeon.are	standing	63	0	-	wear	shield	You stop using a sub issue shield. // You wear Nightwall, a shield as a shield.	-	-
+1797359691	cmd	DaBot	9	40008	dungeon.are	standing	63	0	-	east		A chamber of frozen pillars //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797359692	cmd	DaBot	9	40008	dungeon.are	standing	63	0	-	kill	foe	Your pierce scratches a bear. // Your pierce scratches a bear. // Your pierce scratches a bear.	-	-
