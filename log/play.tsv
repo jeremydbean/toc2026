@@ -58742,3 +58742,14 @@
 1797299100	cmd	Luciano	48	40265	dungeon.are	standing	96	0	-	south		A scorched tunnel //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
 1797299101	cmd	Luciano	48	40265	dungeon.are	standing	96	0	-	kill	foe	Your pound misses the hellhound. [-0] // The hellhound parries your attack. // Your pound hits the hellhound. [-12]	-	+
 1797299103	cmd	Luciano	48	40265	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-273]	-	-
+1797299106	cmd	Luciano	48	40265	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-200]	-	-
+1797299109	cmd	Luciano	48	40265	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the hellhound! [-143]	-	-
+1797299112	cmd	Luciano	48	40265	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-70]	-	-
+1797299114	cmd	Luciano	48	40265	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-155]	-	-
+1797299116	laid	-	0	0	-	1394	herb	41	a sprig of mistletoe	2052	catacomb.are	scatter
+1797299116	laid	-	0	0	-	1395	herb	44	a sprig of aconite	2004	catacomb.are	scatter
+1797299116	laid	-	0	0	-	1396	component	57	a trolls fingernail	3904	dresden.are	scatter
+1797299117	cmd	Luciano	48	40265	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-269]	-	-
+1797299120	cmd	Luciano	48	40265	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-101]	-	-
+1797299121	coin	Luciano	48	40265	dungeon.are	+2	loot	autoloot	corpse of the hellhound	4822542703
+1797299121	coin	Luciano	48	40265	dungeon.are	+98	loot	(violence)	corpse of the hellhound	4822542801
