@@ -56197,3 +56197,19 @@
 1797293022	cmd	Trentlin	54	40016	dungeon.are	standing	100	0	-	scan		the Treant                         -to the East. // the High Priest                    -to the far East. // the Treant                         -to the South.	-	-
 1797293026	cmd	Trentlin	54	40016	dungeon.are	standing	100	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
 1797293027	laid	-	0	0	-	951	component	61	a mummy's wrapping	24008	faerie.are	scatter
+1797293034	cmd	Trentlin	54	40016	dungeon.are	standing	100	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797293038	cmd	Trentlin	54	40009	dungeon.are	standing	100	0	-	east		A hall of painted pillars //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797293041	cmd	Trentlin	54	40009	dungeon.are	standing	100	0	-	get	all	You can't take that.	-	-
+1797293043	cmd	Trentlin	54	40009	dungeon.are	fighting	100	0	fight	look	ring	A sapphire ring lies here. // The a sapphire ring is in great condition.	-	-
+1797293045	cmd	Trentlin	54	40009	dungeon.are	fighting	100	0	fight	look	runes	Runes cut deep into the stone make a ring wide enough to stand in.  They // hum when you come near.  DUNGEON CHALLENGE wakes them: slay all they call // before the light dies, and they give up a prize.	-	-
+1797293058	coin	Trentlin	54	40009	dungeon.are	+2	loot	autogold	corpse of the Treant	23106741617
+1797293059	cmd	Trentlin	54	40009	dungeon.are	standing	100	0	-	dungeon	challenge	The runes flare.  5 challengers rise from the stone: slay them all within 30 rounds!	-	-
+1797293064	cmd	Trentlin	54	40009	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MASSACRES The Master Cat! // Your frost-wreathed fists of fury *** DEVASTATES *** The Master Cat!	-	+
+1797293069	coin	Trentlin	54	40009	dungeon.are	+2	loot	autogold	corpse of The Master Cat	23106741619
+1797293069	cmd	Trentlin	54	40009	dungeon.are	fighting	97	1	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury ^^^ DESTROYS ^^^ The Master Cat! // Your knife-edged fists of fury hits The Master Cat.	-	+
+1797293076	cmd	Trentlin	54	40009	dungeon.are	fighting	97	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury hits the Treant. // Your blazing fists of fury maims the Treant!	-	+
+1797293077	laid	-	0	0	-	959	herb	48	an alfalfa sprout	1543	gnome.are	scatter
+1797293077	cmd	Luciano	44	40178	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797293078	cmd	Luciano	44	40178	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797293081	cmd	Trentlin	54	40009	dungeon.are	fighting	97	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury maims the Treant! // Your blazing fists of fury hits the Treant.	-	+
+1797293082	coin	Trentlin	54	40009	dungeon.are	+2	loot	autogold	corpse of the Treant	23106741621
