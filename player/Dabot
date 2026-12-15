@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797367735
+LogO 1797367804
 Vers 4
 Prom ~
 Race human~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ~
 FeatUsed 66
-FeatHint 800
+FeatHint 808
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 2
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 10510
+Plyd 10579
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 94 11
-MeleeRatio 1298 94
+SkillDamage 4 96 11
+MeleeRatio 1283 96
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
@@ -42,7 +42,7 @@ DMastery void 1
 HMV  158 158 585 585 160 160
 NewGold 41
 NewPlat 1
-NewCopp 84
+NewCopp 128
 NewSilv 66
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 103
+AchKills 105
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797367735
+LastOut  1797367804
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,8 +104,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 979
-Exp  23109
+Exp  23374
 Act  66812
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -142,7 +143,7 @@ Alig  0
 Dam   2
 ACs 77 77 77 77
 Attr 13 13 13 13 13 9
-AMod 0 10 10 0 10 0
+AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -150,7 +151,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 147 585 160
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -203,6 +204,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'sanctuary'  30  59   0   0        128          0
+AffD 'haste'  29  59   3   2    2097152          0
 End
 
 #O
@@ -212,7 +215,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 23 0 0
+Val  0 0 22 0 0
 End
 
 #O
@@ -900,6 +903,21 @@ ExDe sturdy helm common provenance~ a Sturdy helm, item level 11.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797365116000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END

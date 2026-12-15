@@ -30934,3 +30934,19 @@
 1797367734	cmd	DaBot	11	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 27 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 105 (45 of the 300 a day allows earned today).  Bount	-	+
 1797367735	cmd	DaBot	11	40000	dungeon.are	standing	100	13	-	dungeon	start	Found for you: fist wraps of Draga. // Upgrade: +12% damage per round over Plain gauntlets. // {0RSomething rare walks this floor: the Weeping Bride.	-	+
 1797367735	cmd	DaBot	11	40000	dungeon.are	standing	100	0	-	wear	draga	You do not have that item.	-	-
+1797367738	cmd	DaBot	11	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797367739	cmd	DaBot	11	40001	dungeon.are	standing	100	0	-	south		A Healing Room //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.  This is a healing room.  Nothing	-	+
+1797367740	cmd	DaBot	11	40002	dungeon.are	standing	100	0	-	east		A cramped burial cell //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.	-	+
+1797367742	cmd	DaBot	11	40002	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes the carrion crawler. [-7] // The carrion crawler parries your attack. // The carrion crawler dodges your attack.	-	-
+1797367780	got	DaBot	11	40002	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the carrion crawler
+1797367780	got	DaBot	11	40002	dungeon.are	39837	a draught of second wind	potion	11	28072	autoloot	corpse of the carrion crawler
+1797367780	coin	DaBot	11	40002	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	1416685
+1797367780	coin	DaBot	11	40002	dungeon.are	+22	loot	(violence)	corpse of the carrion crawler	1416707
+1797367780	cmd	DaBot	11	40002	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 143 experience, 0 quest points.	-	+
+1797367781	cmd	DaBot	11	40003	dungeon.are	standing	100	0	-	south		A cold embalming room //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797367783	cmd	DaBot	11	40003	dungeon.are	standing	100	0	-	kill	foe	Your slash injures the small bat. [-14] // Your slash misses the small bat. [-0] // Your slash misses the small bat. [-0]	-	+
+1797367795	coin	DaBot	11	40003	dungeon.are	+1	loot	autoloot	corpse of the small bat	1416708
+1797367795	coin	DaBot	11	40003	dungeon.are	+20	loot	(violence)	corpse of the small bat	1416728
+1797367795	cmd	DaBot	11	40003	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (2/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 265 experience, 0 quest points.	-	+
+1797367796	cmd	DaBot	11	40004	dungeon.are	standing	100	0	-	west		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797367798	cmd	DaBot	11	40004	dungeon.are	standing	100	0	-	kill	foe	Your slash scratches the red bat. [-1] // Your slash scratches the red bat. [-4] // The red bat parries your attack.	-	+
