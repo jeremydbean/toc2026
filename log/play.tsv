@@ -32538,3 +32538,7 @@
 1797373274	cmd	DaBot	21	40300	dungeon.are	standing	95	0	-	north		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797373275	cmd	DaBot	21	40300	dungeon.are	standing	95	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797373277	cmd	DaBot	21	40300	dungeon.are	standing	95	0	-	kill	foe	The dark apparition parries your attack. // The dark apparition dodges your attack. // The dark apparition dodges your attack.	-	-
+1797373297	coin	DaBot	21	40300	dungeon.are	+1	loot	autoloot	corpse of the dark apparition	5417376
+1797373297	coin	DaBot	21	40300	dungeon.are	+42	loot	(violence)	corpse of the dark apparition	5417418
+1797373297	cmd	DaBot	21	40300	dungeon.are	standing	81	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (22/25 cleared), 69 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373298	cmd	DaBot	21	40300	dungeon.are	standing	81	0	-	kill	foe	Your slash *** DEVASTATES *** the putrid zombie! [-61] // Your slash MUTILATES the putrid zombie! [-39]	-	-
