@@ -33169,3 +33169,23 @@
 1797374931	coin	DaBot	22	40021	dungeon.are	+1	loot	autoloot	corpse of The lich-queen	14299775
 1797374931	coin	DaBot	22	40021	dungeon.are	+48	loot	(violence)	corpse of The lich-queen	14299823
 1797374931	cmd	DaBot	22	40021	dungeon.are	standing	97	0	-	dungeon		The Rift Below (Hard), floor 1 of 5 at level 21 (8/21 cleared), 138 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797374932	cmd	DaBot	22	40022	dungeon.are	standing	97	0	-	north		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797374933	cmd	DaBot	22	40023	dungeon.are	standing	97	0	-	west		A stair of floating stones //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.  Stepping stones	-	+
+1797374935	cmd	DaBot	22	40023	dungeon.are	standing	97	0	-	kill	foe	Your slash wounds Quillon the Bone Warden. [-19] // Your slash *** DEVASTATES *** Quillon the Bone Warden! [-65] // Quillon the Bone Warden parries your attack.	-	+
+1797374937	cmd	DaBot	22	40023	dungeon.are	fighting	100	0	fight	set	skill self torment 100	Your torment skill is now 100.	-	-
+1797374943	cmd	DaBot	22	40023	dungeon.are	fighting	93	0	fight	set	skill self ener 100	Your energy drain skill is now 100. // Granted: you can use it now, whatever your class.	-	-
+1797374949	cmd	DaBot	22	40023	dungeon.are	fighting	95	0	fight	set	skill self enervate 100	Your enervate skill is now 100.	-	-
+1797374964	cmd	DaBot	22	40023	dungeon.are	fighting	99	0	fight	set	skill self 'energy drain' 0	Your energy drain skill is now 0.	-	-
+1797374970	cmd	DaBot	22	40023	dungeon.are	fighting	99	0	fight	set	skill self tk 100	No such skill or spell.	-	-
+1797374975	cmd	DaBot	22	40023	dungeon.are	fighting	100	0	fight	set	skill self telek 100	Your telekinesis skill is now 100.	-	-
+1797374978	cmd	DaBot	22	40023	dungeon.are	fighting	100	0	fight	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
+1797374991	got	DaBot	22	40023	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Quillon the Bone Warden
+1797374991	got	DaBot	22	40023	dungeon.are	39828	Plain vambraces	armor	22	224576	autoloot	corpse of Quillon the Bone Warden
+1797374991	coin	DaBot	22	40023	dungeon.are	+2	loot	autoloot	corpse of Quillon the Bone Warden	14299825
+1797374991	coin	DaBot	22	40023	dungeon.are	+48	loot	(violence)	corpse of Quillon the Bone Warden	14299873
+1797374991	cmd	DaBot	22	40023	dungeon.are	standing	89	0	-	dungeon		The Rift Below (Hard), floor 1 of 5 at level 21 (9/21 cleared), 137 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go	-	+
+1797374992	cmd	DaBot	22	40030	dungeon.are	standing	89	0	-	down		Found for you: a Grim mantle of Breas. // Upgrade: +6% toughness over a mantle of Valhalla. // Found for you: a Keen buckler.	-	+
+1797374992	cmd	DaBot	22	40030	dungeon.are	standing	89	0	-	wear	breas	You do not have that item.	-	-
+1797374993	cmd	DaBot	22	40031	dungeon.are	standing	89	0	-	south		A forgotten shrine //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.  A shrine of	-	+
+1797374995	cmd	DaBot	22	40031	dungeon.are	standing	89	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797374996	cmd	DaBot	22	40031	dungeon.are	standing	89	0	-	kill	foe	A damned soul parries your attack. // A damned soul dodges your attack. // A damned soul dodges your attack.	-	-

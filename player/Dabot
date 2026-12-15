@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797374926
+LogO 1797375005
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 17701
+Plyd 17780
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 253 22
-MeleeRatio 1519 253
+SkillDamage 4 255 22
+MeleeRatio 1597 255
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 186 186 0 20802 96 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  309 309 882 986 226 226
+HMV  295 309 884 986 226 226
 NewGold 29
 NewPlat 14
-NewCopp 374
+NewCopp 473
 NewSilv 94
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 282
+AchKills 284
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,7 +106,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797374926
+LastOut  1797375005
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -118,7 +118,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1985
-Exp  44263
+Exp  44643
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -153,9 +153,9 @@ Trai 28
 Tutorial 1 1877823
 TutSchool 1
 Save  -2
-Alig  -970
-Hit   4
-Dam   12
+Alig  -1000
+Hit   8
+Dam   14
 ACs 77 77 77 77
 Attr 13 13 13 13 13 9
 AMod 4 10 10 2 10 0
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 309 983 226
-Cond 0 35 35
+Cond 0 34 34
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -178,10 +178,10 @@ Sk 100 'plague'
 Sk 100 'sanctuary'
 Sk 100 'vortex'
 Sk 100 'ventriloquate'
-Sk 1 'psionic armor'
-Sk 1 'enervate'
-Sk 1 'telekinesis'
-Sk 1 'torment'
+Sk 100 'psionic armor'
+Sk 100 'enervate'
+Sk 100 'telekinesis'
+Sk 100 'torment'
 Sk 100 'axe'
 Sk 100 'dagger'
 Sk 100 'flail'
@@ -226,11 +226,17 @@ Sk 100 'smoke cloud'
 Grant 'haste'
 Grant 'identify'
 Grant 'sanctuary'
+Grant 'psionic armor'
+Grant 'enervate'
+Grant 'telekinesis'
+Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  20   5   0   0        128          0
-AffD 'haste'  19   1   2   2    2097152          0
+AffD 'bless'  21   9   2  19          0          0
+AffD 'bless'  22   9   4  18          0          0
+AffD 'sanctuary'  20   4   0   0        128          0
+AffD 'haste'  18   0   2   2    2097152          0
 End
 
 #O
@@ -1973,6 +1979,75 @@ Cond 100
 Repd 0
 Val  22 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine girdle common~
+ShD  a Fine girdle~
+Desc A Fine girdle lies here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe fine girdle common provenance~ a Fine girdle, item level 22.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374931000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain vambraces common~
+ShD  Plain vambraces~
+Desc Plain vambraces lie here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe plain vambraces common provenance~ Plain vambraces, item level 22.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374931001.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain vambraces common~
+ShD  Plain vambraces~
+Desc Plain vambraces lie here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe plain vambraces common provenance~ Plain vambraces, item level 22.
+Quality: common; made for a monk.
+Found by DaBot on floor 1 of The Rift Below (run 41), 2026-12-15; serial 1797374991000.
+~
 End
 
 #END
