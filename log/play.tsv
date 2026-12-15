@@ -30985,3 +30985,9 @@
 1797367892	cmd	DaBot	12	40009	dungeon.are	standing	90	0	-	spells		Level  8: ventriloquate        16 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
 1797367893	cmd	DaBot	12	40010	dungeon.are	standing	90	0	-	east		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797367894	cmd	DaBot	12	40010	dungeon.are	standing	90	0	-	kill	foe	Your slash grazes a wraith. [-6] // Your slash grazes a wraith. [-7] // Your slash grazes a wraith. [-7]	-	+
+1797367903	coin	DaBot	12	40010	dungeon.are	+1	loot	autoloot	corpse of a wraith	1416851
+1797367903	coin	DaBot	12	40010	dungeon.are	+22	loot	(violence)	corpse of a wraith	1416873
+1797367903	cmd	DaBot	12	40010	dungeon.are	standing	90	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (9/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1118 experience, 0 quest points.	-	+
+1797367904	cmd	DaBot	12	40011	dungeon.are	standing	90	0	-	east		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1797367906	cmd	DaBot	12	40012	dungeon.are	standing	90	0	-	east		A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797367907	cmd	DaBot	12	40012	dungeon.are	standing	90	0	-	kill	foe	Your slash grazes the dark apparition. [-8] // Your slash injures the dark apparition. [-13] // Your slash scratches the dark apparition. [-3]	-	-
