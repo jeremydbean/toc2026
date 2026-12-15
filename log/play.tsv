@@ -33530,3 +33530,17 @@
 1797376114	cmd	DaBot	24	40108	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 4 of 5 at level 23 (19/22 cleared), 119 min left. // The stair down is in A stair of floating stones, 1 room away: head north from here, then go DOWN. // This run: +3.2 levels (cap 0), 6333 experience, 401 ques	-	+
 1797376116	cmd	DaBot	24	40111	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
 1797376117	cmd	DaBot	24	40111	dungeon.are	standing	100	0	-	kill	foe	The spectre parries your attack. // The spectre dodges your attack. // Your slash mauls the spectre. [-21]	-	+
+1797376129	got	DaBot	24	40111	dungeon.are	39828	Plain sleeves	armor	24	244992	autoloot	corpse of the spectre
+1797376129	coin	DaBot	24	40111	dungeon.are	+1	loot	autoloot	corpse of the spectre	14302044
+1797376129	coin	DaBot	24	40111	dungeon.are	+52	loot	(violence)	corpse of the spectre	14302096
+1797376129	cmd	DaBot	24	40111	dungeon.are	standing	95	0	-	dungeon		The Rift Below (Hard), floor 4 of 5 at level 23 (20/22 cleared), 118 min left. // The stair down is in A stair of floating stones, 2 rooms away: head west from here, then go DOWN. // This run: +3.2 levels (cap 0), 6440 experience, 401 ques	-	+
+1797376130	cmd	DaBot	24	40111	dungeon.are	standing	95	0	-	unlock	east	*Click*	-	-
+1797376131	cmd	DaBot	24	40111	dungeon.are	standing	95	0	-	open	east	Ok.	-	-
+1797376131	cmd	DaBot	24	40112	dungeon.are	standing	95	0	-	east		A sealed starvault //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.  An iron-bound chest hangs here	-	+
+1797376132	cmd	DaBot	24	40112	dungeon.are	standing	95	0	-	open	chest	It's already open.	-	-
+1797376132	got	DaBot	24	40112	dungeon.are	39833	a Cracked signet	armor	23	234784	get	an iron-bound chest
+1797376132	coin	DaBot	24	40112	dungeon.are	+704300	loot	get	an iron-bound chest	15006396
+1797376132	cmd	DaBot	24	40112	dungeon.are	standing	95	0	-	get	all chest	You get a Cracked signet from an iron-bound chest. // Not an upgrade: -3% damage per round over a signet of Draga. // You get 7043 silver coins from an iron-bound chest.	-	-
+1797376134	cmd	DaBot	24	40111	dungeon.are	standing	95	0	-	west		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
+1797376135	cmd	DaBot	24	40110	dungeon.are	standing	95	0	-	south		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797376136	cmd	DaBot	24	40110	dungeon.are	standing	95	0	-	kill	foe	Your slash DISMEMBERS an Orgeem Imp! [-46] // Your slash decimates an Orgeem Imp! [-27] // An Orgeem Imp parries your attack.	-	-
