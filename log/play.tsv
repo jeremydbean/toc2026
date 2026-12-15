@@ -31441,3 +31441,10 @@
 1797368820	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1797368827	laid	-	0	0	-	1361	herb	42	a marjoram plant	2401	dresden.are	scatter
 1797368882	laid	-	0	0	-	1362	component	63	a phoenix feather	17039	ag.are	scatter
+1797368888	cmd	DaBot	15	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797368888	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	dungeon	start	DaBot must wait 1 more minute.	-	-
+1797368889	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797368890	refused	DaBot	15	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797368897	cmd	DaBot	15	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797368897	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	dungeon	start	DaBot must wait 1 more minute.	-	-
+1797368898	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
