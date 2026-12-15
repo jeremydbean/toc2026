@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797372908
+LogO 1797372974
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 15683
+Plyd 15749
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 223 20
-MeleeRatio 1540 223
+SkillDamage 4 225 20
+MeleeRatio 1435 225
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  226 280 895 915 214 214
+HMV  166 280 899 915 214 214
 NewGold 30
 NewPlat 4
-NewCopp 1358
+NewCopp 1450
 NewSilv 2988
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 252
+AchKills 254
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -101,7 +101,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797372908
+LastOut  1797372974
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -113,7 +113,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  41089
+Exp  41310
 Act  66812
 Comm 24576
 Mounted 0
@@ -147,7 +147,7 @@ Trai 26
 Tutorial 1 1615679
 TutSchool 1
 Save  -2
-Alig  -417
+Alig  -450
 Hit   4
 Dam   9
 ACs 77 77 77 77
@@ -160,7 +160,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 280 912 214
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -2925,6 +2925,58 @@ Cond 100
 Repd 0
 Val  20 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name rusted gloves junk~
+ShD  Rusted gloves~
+Desc Rusted gloves lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe rusted gloves junk provenance~ Rusted gloves, item level 20.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797372937000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain armguards common~
+ShD  Plain armguards~
+Desc Plain armguards lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain armguards common provenance~ Plain armguards, item level 20.
+Quality: common; made for a thief.
+Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797372958000.
+~
 End
 
 #O

@@ -32436,3 +32436,7 @@
 1797372962	cmd	DaBot	20	40286	dungeon.are	standing	56	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
 1797372964	cmd	DaBot	20	40287	dungeon.are	standing	56	0	-	east		You sweat profusely, and your skin burns. // You hit yourself. [-12] // A collapsed ossuary	-	+
 1797372965	cmd	DaBot	20	40287	dungeon.are	standing	52	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797372967	cmd	DaBot	20	40287	dungeon.are	standing	52	0	-	kill	foe	Your slash injures the wraith. [-16] // Your slash DISMEMBERS the wraith! [-47]	-	-
+1797372979	coin	DaBot	20	40287	dungeon.are	+1	loot	autoloot	corpse of the wraith	4600251
+1797372979	coin	DaBot	20	40287	dungeon.are	+44	loot	(violence)	corpse of the wraith	4600295
+1797372979	cmd	DaBot	20	40287	dungeon.are	standing	59	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (11/23 cleared), 74 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
