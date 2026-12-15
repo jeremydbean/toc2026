@@ -33106,3 +33106,34 @@
 1797374813	cmd	DaBot	21	40002	dungeon.are	standing	86	0	-	south		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797374814	cmd	DaBot	21	40002	dungeon.are	standing	86	0	-	kill	foe	A Shadow Daemon dodges your attack. // Your slash DISEMBOWELS a Shadow Daemon! [-44] // A Shadow Daemon dodges your attack.	-	-
 1797374817	cmd	DaBot	21	40002	dungeon.are	fighting	87	0	fight	inventory		You are carrying: //      a cut ruby //      (Upgrade) Ashloop, a ring	-	+
+1797374824	cmd	DaBot	21	40002	dungeon.are	fighting	90	0	fight	wear	ash	You stop using a ring. // You wear Ashloop, a ring on your left finger.	-	-
+1797374825	cmd	DaBot	21	40002	dungeon.are	fighting	90	0	fight	inventory		You are carrying: //      a cut ruby // ( 2) a flawed amethyst	-	+
+1797374826	coin	DaBot	21	40002	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	14299466
+1797374826	coin	DaBot	21	40002	dungeon.are	+40	loot	(violence)	corpse of a Shadow Daemon	14299506
+1797374826	cmd	DaBot	21	40002	dungeon.are	standing	90	0	-	dungeon		The Rift Below (Hard), floor 1 of 5 at level 21 (1/20 cleared), 140 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797374827	cmd	DaBot	21	40016	dungeon.are	standing	90	0	-	east		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797374829	cmd	DaBot	21	40016	dungeon.are	standing	90	0	-	kill	foe	Your slash injures a Githyanki. [-13] // Your soul darkens: you are now Fiend. // Your slash mauls a Githyanki. [-24]	-	+
+1797374835	cmd	DaBot	21	40016	dungeon.are	fighting	96	0	fight	who		[21 Human   W/W   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797374838	got	DaBot	21	40016	dungeon.are	39829	a Frayed shield	armor	21	214368	autoloot	corpse of a Githyanki
+1797374838	coin	DaBot	21	40016	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	14299507
+1797374838	coin	DaBot	21	40016	dungeon.are	+44	loot	(violence)	corpse of a Githyanki	14299551
+1797374838	cmd	DaBot	21	40016	dungeon.are	standing	97	0	-	dungeon		The Rift Below (Hard), floor 1 of 5 at level 21 (2/20 cleared), 140 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797374839	cmd	DaBot	21	40017	dungeon.are	standing	97	0	-	east		A chamber of silent bells //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797374840	cmd	DaBot	21	40016	dungeon.are	standing	97	0	-	west		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797374842	cmd	DaBot	21	40016	dungeon.are	standing	97	0	-	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
+1797374842	cmd	DaBot	21	40016	dungeon.are	standing	97	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797374844	cmd	DaBot	21	40017	dungeon.are	standing	97	0	-	east		A chamber of silent bells //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797374845	cmd	DaBot	21	40017	dungeon.are	standing	97	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797374845	refused	DaBot	21	40017	dungeon.are	standing	97	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1797374846	cmd	DaBot	21	40017	dungeon.are	standing	97	0	-	kill	foe	Your slash MUTILATES A githyanki protector! [-37] // Your slash MANGLES A githyanki protector! [-53] // A githyanki protector parries your attack.	-	+
+1797374849	refused	DaBot	21	40017	dungeon.are	fighting	94	1	fight	(unknown)		Huh?	refusal:unknown-command	-
+1797374850	got	DaBot	21	40017	dungeon.are	39838	a scroll of plain sight	scroll	21	107184	autoloot	corpse of A githyanki protector
+1797374850	coin	DaBot	21	40017	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	14299552
+1797374850	coin	DaBot	21	40017	dungeon.are	+42	loot	(violence)	corpse of A githyanki protector	14299594
+1797374850	cmd	DaBot	21	40017	dungeon.are	standing	97	0	-	dungeon		The Rift Below (Hard), floor 1 of 5 at level 21 (3/21 cleared), 140 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797374851	cmd	DaBot	21	40017	dungeon.are	standing	97	0	-	kill	foe	The wraith parries your attack. // The wraith parries your attack. // The wraith dodges your attack.	-	+
+1797374874	got	DaBot	21	40017	dungeon.are	39824	a circlet of Valhalla	armor	21	428736	autoloot	corpse of the wraith
+1797374874	coin	DaBot	21	40017	dungeon.are	+1	loot	autoloot	corpse of the wraith	14299595
+1797374874	coin	DaBot	21	40017	dungeon.are	+46	loot	(violence)	corpse of the wraith	14299641
+1797374874	cmd	DaBot	21	40017	dungeon.are	standing	90	0	-	dungeon		The Rift Below (Hard), floor 1 of 5 at level 21 (4/21 cleared), 139 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797374875	cmd	DaBot	21	40017	dungeon.are	standing	90	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
