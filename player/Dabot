@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797374370
+LogO 1797374427
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 17145
+Plyd 17202
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -101,7 +101,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797374370
+LastOut  1797374427
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -113,7 +113,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1985
-Exp  42897
+Exp  42887
 Act  66812
 AfBy 2097152
 Comm 24576
@@ -148,7 +148,7 @@ Trai 27
 Tutorial 1 1877823
 TutSchool 1
 Save  -2
-Alig  -783
+Alig  -806
 Hit   4
 Dam   11
 ACs 75 75 75 75
@@ -161,7 +161,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 297 947 220
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -220,7 +220,7 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  20   1   2   2    2097152          0
+AffD 'haste'  20   0   2   2    2097152          0
 End
 
 #O
@@ -748,7 +748,7 @@ ExtF 64
 Wear 4
 Lev  11
 Cost 224576
-Cond 100
+Cond 99
 Repd 0
 AffD 'socket' 318 -1 1 0 0 0
 ExDe bonecharm torc rare provenance~ Bonecharm, a torc, item level 11.
@@ -1537,7 +1537,7 @@ ExtF 64
 Wear 12
 Lev  15
 Cost 153120
-Cond 100
+Cond 99
 Repd 0
 Val  1 1 1 1 0
 Affect -1 15 -1 1 18 0 0
