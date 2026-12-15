@@ -57976,3 +57976,29 @@
 1797297802	cmd	Luciano	48	40229	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
 1797297804	cmd	Luciano	48	40230	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
 1797297805	cmd	Luciano	48	40231	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797297806	cmd	Luciano	48	40232	dungeon.are	standing	100	0	-	south		A scorched tunnel //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797297807	cmd	Luciano	48	40233	dungeon.are	standing	100	0	-	east		A cooling lava tube //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.	-	+
+1797297809	cmd	Luciano	48	40234	dungeon.are	standing	100	0	-	east		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
+1797297810	cmd	Luciano	48	40235	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A sulphur-choked passage	-	+
+1797297811	cmd	Luciano	48	40236	dungeon.are	standing	98	0	-	east		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797297812	cmd	Luciano	48	40237	dungeon.are	standing	98	0	-	north		A furnace-hot vault //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
+1797297814	cmd	Luciano	48	40238	dungeon.are	standing	98	0	-	north		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797297815	cmd	Luciano	48	40239	dungeon.are	standing	98	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797297816	cmd	Luciano	48	40240	dungeon.are	standing	98	0	-	west		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797297817	cmd	Luciano	48	40240	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast mauls A Lava Horror. [-23]	-	-
+1797297820	cmd	Luciano	48	40240	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ A Lava Horror! [-91]	-	-
+1797297823	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	4821109105
+1797297823	coin	Luciano	48	40240	dungeon.are	+100	loot	cast	corpse of A Lava Horror	4821109205
+1797297823	cmd	Luciano	48	40240	dungeon.are	fighting	92	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Lava Horror! [-293] // A Lava Horror is DEAD!! // A Lava Horror's arm is sliced from its dead body.	-	+
+1797297826	cmd	Luciano	48	40240	dungeon.are	fighting	91	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (20/24 cleared), 39 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797297827	cmd	Luciano	48	40240	dungeon.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ash Wraith! [-68]	-	-
+1797297829	cmd	Luciano	48	40240	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ash Wraith! [-141]	-	-
+1797297832	cmd	Luciano	48	40240	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ash Wraith! [-93]	-	-
+1797297835	cmd	Luciano	48	40240	dungeon.are	fighting	81	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ash Wraith! [-76]	-	-
+1797297838	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	4821109207
+1797297838	coin	Luciano	48	40240	dungeon.are	+100	loot	cast	corpse of An Ash Wraith	4821109307
+1797297838	cmd	Luciano	48	40240	dungeon.are	fighting	77	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ash Wraith! [-303] // An Ash Wraith is DEAD!! // An Ash Wraith's arm is sliced from its dead body.	-	+
+1797297841	cmd	Luciano	48	40240	dungeon.are	fighting	77	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (20/24 cleared), 39 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797297841	cmd	Luciano	48	40240	dungeon.are	fighting	77	0	fight	cast	'acid blast' foe	Your acid blast === OBLITERATES === A Scorched Giant! [-143]	-	-
+1797297841	laid	-	0	0	-	1275	component	85	a vial of crushed tarrasque scale	1814	haven.are	scatter
+1797297844	cmd	Luciano	48	40240	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< A Scorched Giant! [-248]	-	-
