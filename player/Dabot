@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797343611
+LogO 1797343638
 Vers 4
 Prom ~
 Race human~
@@ -22,15 +22,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 1
+Levl 5
 Tru  70
-Plyd 102
+Plyd 129
 ListRemorts ~
 NumRemorts 0
 Note 0
 Scro 22
 Room 3700
-HMV  20 20 100 100 100 100
+HMV  20 64 100 371 100 124
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -49,6 +49,7 @@ AchExplore 0
 AchMaps 0
 AchCompass 0
 AchTriforce 0
+Achv level-5 1797343638
 Achv visit-mud-school 1797343526
 Achv mastered-1 1797343611
 Achv mastered-5 1797343611
@@ -58,7 +59,7 @@ Achv weapons-3 1797343611
 Achv weapons-5 1797343611
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797343611
+LastOut  1797343638
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -69,7 +70,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  0
+Exp  10000
 Act  65788
 Comm 24576
 Mounted 0
@@ -98,23 +99,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 5
-Trai 3
-Tutorial 1 3
+Prac 22
+Trai 8
+Tutorial 1 1048603
 TutSchool 1
+TutPending 525568
 Save  -1
 Alig  0
 Hit   2
 Dam   2
 ACs 95 95 95 99
 Attr 13 13 13 13 13 9
-AMod 0 0 0 0 0 0
+AMod 0 10 10 0 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
-Titl  the Apprentice of Magic~
+Titl  the Medium of Magic~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 20 100 100
+HMVP 64 371 124
 Cond 0 46 46
 Sk 100 'armor'
 Sk 100 'burning hands'
@@ -192,6 +194,15 @@ End
 Vnum 3701
 Nest 0
 Wear 16
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3715
+Nest 0
+Wear 17
 Cost 0
 Cond 100
 Repd 0

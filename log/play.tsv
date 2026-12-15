@@ -59307,3 +59307,16 @@
 1797343611	achieved	DaBot	1	3700	school.are	weapons-5	40	160	(char)
 1797343611	laid	-	0	0	-	857	herb	36	a belladonna plant	20591	emerald.are	scatter
 1797343611	cmd	DaBot	1	3700	school.are	standing	100	2	-	vnum	mud	[ 7000] the horrifying Mudmonster // [ 7013] the horrifying mudmonster // [ 9221] a mud monster	-	+
+1797343619	cmd	DaBot	1	3700	school.are	standing	100	2	-	vnum	dipolma	No mobiles by that name. // No objects by that name.	-	-
+1797343623	cmd	DaBot	1	3700	school.are	standing	100	2	-	owhere	diplo	[  1]                a mud school diploma [ 3715] carried by the educated goblin. Room [ 3721]	-	-
+1797343630	got	DaBot	1	3700	school.are	3715	a mud school diploma	treasure	0	0	load	-
+1797343630	cmd	DaBot	1	3700	school.are	standing	100	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1797343633	cmd	DaBot	1	3700	school.are	standing	100	0	-	wear	dip	You hold a mud school diploma in your hands.	-	-
+1797343638	level	DaBot	2	3700	school.are	1	2	M	0	0	-1	advance
+1797343638	level	DaBot	3	3700	school.are	2	3	M	0	0	0	advance
+1797343638	level	DaBot	4	3700	school.are	3	4	M	0	0	0	advance
+1797343638	achieved	DaBot	5	3700	school.are	level-5	5	165	advance
+1797343638	level	DaBot	5	3700	school.are	4	5	M	0	0	0	advance
+1797343638	cmd	DaBot	5	3700	school.are	standing	100	19	-	advance	self 5	DaBot is now level 5. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/31 hp, 68/168 m, 6/106 end 4/9 prac.	-	+
+1797343642	area	DaBot	5	39800	dungeon.are	school.are	dungeon.are	116	goto
+1797343642	cmd	DaBot	5	39800	dungeon.are	standing	31	1	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
