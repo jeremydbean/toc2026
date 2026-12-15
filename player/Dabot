@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797372096
+LogO 1797372168
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 14871
+Plyd 14943
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 189 18
-MeleeRatio 1449 189
+SkillDamage 4 191 18
+MeleeRatio 1405 191
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  180 277 840 840 202 202
+HMV  163 277 840 840 202 202
 NewGold 81
 NewPlat 3
-NewCopp 2039
+NewCopp 2123
 NewSilv 4997
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 217
+AchKills 219
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797372096
+LastOut  1797372168
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -110,7 +110,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  37290
+Exp  37460
 Act  66812
 Comm 24576
 Mounted 0
@@ -143,7 +143,7 @@ Prac 77
 Trai 24
 Tutorial 1 1615679
 TutSchool 1
-Alig  -6
+Alig  -35
 Hit   9
 Dam   7
 ACs 69 69 69 69
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 251 840 202
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -209,8 +209,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  18   8   2  19          0          0
-AffD 'bless'  18   8   3  18          0          0
+AffD 'bless'  18   7   2  19          0          0
+AffD 'bless'  17   7   3  18          0          0
 End
 
 #O
@@ -2214,21 +2214,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  18
-Cost 45936
-Cond 100
-Repd 0
-Val  18 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a mana draught~
 Desc A mana draught lies here.~
@@ -2348,18 +2333,57 @@ ExDe superior broadsword abyss magic provenance~ a Superior broadsword of the Ab
 End
 
 #O
-Vnum 39837
+Vnum 39826
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name plain boots common~
+ShD  Plain boots~
+Desc Plain boots lie here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe plain boots common provenance~ Plain boots, item level 18.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372120000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  18
 Cost 45936
 Cond 100
 Repd 0
-Val  18 38 -1 -1 1
-Spell 1 'cure serious'
+Val  18 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name lucky armguards breas magic~
+ShD  Lucky armguards of Breas~
+Desc Lucky armguards of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  18
+Cost 183744
+Cond 100
+Repd 0
+Affect -1 18 -1 -2 24 0 0
+Affect -1 18 -1 -4 17 0 0
+Affect -1 18 -1 1 13 0 0
+ExDe lucky armguards breas magic provenance~ Lucky armguards of Breas, item level 18.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372159000.
+~
 End
 
 #END

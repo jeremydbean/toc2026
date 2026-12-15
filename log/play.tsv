@@ -32084,3 +32084,24 @@
 1797372122	cmd	DaBot	18	40225	dungeon.are	standing	63	0	-	south		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
 1797372124	cmd	DaBot	18	40226	dungeon.are	standing	63	0	-	east		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1797372125	cmd	DaBot	18	40226	dungeon.are	standing	63	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797372126	cmd	DaBot	18	40226	dungeon.are	standing	63	0	-	kill	foe	A champion Lost Soul dodges your attack. // Your slash hits a champion Lost Soul. [-12] // Your slash devastates a champion Lost Soul! [-31]	-	-
+1797372133	cmd	DaBot	18	40225	dungeon.are	fighting	57	0	fight	flee		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797372133	cmd	DaBot	18	40225	dungeon.are	standing	57	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (4/27 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 0), 6223 experience, 455 quest points.	-	+
+1797372134	cmd	DaBot	18	40225	dungeon.are	standing	57	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797372136	cmd	DaBot	18	40226	dungeon.are	standing	93	0	-	east		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797372147	cmd	DaBot	18	40225	dungeon.are	fighting	53	0	fight	flee		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797372147	cmd	DaBot	18	40225	dungeon.are	standing	53	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (4/27 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 0), 6223 experience, 455 quest points.	-	+
+1797372149	cmd	DaBot	18	40225	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797372150	cmd	DaBot	18	40226	dungeon.are	standing	89	0	-	east		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797372151	cmd	DaBot	18	40226	dungeon.are	standing	89	0	-	kill	foe	A champion Lost Soul dodges your attack. // Your slash wounds a champion Lost Soul. [-17] // Your slash misses a champion Lost Soul. [-0]	-	-
+1797372159	got	DaBot	18	40226	dungeon.are	39828	Lucky armguards of Breas	armor	18	183744	autoloot	corpse of a champion Lost Soul
+1797372159	coin	DaBot	18	40226	dungeon.are	+1	loot	autoloot	corpse of a champion Lost Soul	4311783
+1797372159	coin	DaBot	18	40226	dungeon.are	+40	loot	(violence)	corpse of a champion Lost Soul	4311823
+1797372159	cmd	DaBot	18	40226	dungeon.are	standing	76	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (5/27 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.2 levels (cap 0), 6323 experience, 455 quest points.	-	+
+1797372162	cmd	DaBot	18	40226	dungeon.are	fighting	53	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797372163	cmd	DaBot	18	40226	dungeon.are	fighting	53	0	fight	spells		Level  8: ventriloquate        15 mana   // Level 15: lure                 20 mana   // Level 16: infravision          25 mana  	-	+
+1797372163	cmd	DaBot	18	40226	dungeon.are	fighting	53	0	fight	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (5/27 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.2 levels (cap 0), 6323 experience, 455 quest points.	-	+
+1797372164	cmd	DaBot	18	40227	dungeon.are	fighting	53	0	fight	flee		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.  A faint draught stirs	-	+
+1797372165	cmd	DaBot	18	40227	dungeon.are	standing	53	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (5/27 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.2 levels (cap 0), 6323 experience, 455 quest points.	-	+
+1797372166	cmd	DaBot	18	40227	dungeon.are	standing	53	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797372167	cmd	DaBot	18	40227	dungeon.are	standing	53	0	-	kill	foe	Your slash decimates a Lost Soul! [-26] // Your slash hits a Lost Soul. [-11] // Your slash hits a Lost Soul. [-12]	-	-
