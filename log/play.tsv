@@ -32375,3 +32375,13 @@
 1797372781	cmd	DaBot	20	40282	dungeon.are	standing	83	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (2/21 cleared), 77 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
 1797372782	cmd	DaBot	20	40283	dungeon.are	standing	83	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
 1797372783	cmd	DaBot	20	40283	dungeon.are	standing	83	0	-	kill	foe	Your slash wounds an evil wight. [-20] // Your slash wounds an evil wight. [-18] // An evil wight dodges your attack.	-	-
+1797372796	got	DaBot	20	40283	dungeon.are	39824	a Grim circlet of the Bear	armor	20	408320	autoloot	corpse of an evil wight
+1797372796	got	DaBot	20	40283	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of an evil wight
+1797372796	coin	DaBot	20	40283	dungeon.are	+1	loot	autoloot	corpse of an evil wight	4599911
+1797372796	coin	DaBot	20	40283	dungeon.are	+40	loot	(violence)	corpse of an evil wight	4599951
+1797372796	cmd	DaBot	20	40283	dungeon.are	standing	79	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (3/21 cleared), 77 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797372796	cmd	DaBot	20	40283	dungeon.are	standing	79	0	-	wear	bear	You stop using a Stout helm of Breas. // You wear a Grim circlet of the Bear on your head.	-	-
+1797372797	cmd	DaBot	20	40284	dungeon.are	standing	87	0	-	north		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797372798	cmd	DaBot	20	40283	dungeon.are	standing	97	0	-	south		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797372800	cmd	DaBot	20	40283	dungeon.are	standing	97	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797372802	cmd	DaBot	20	40284	dungeon.are	standing	97	0	-	north		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
