@@ -56404,3 +56404,37 @@
 1797293284	coin	Luciano	45	40161	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4811442652
 1797293284	coin	Luciano	45	40161	dungeon.are	+94	loot	cast	corpse of the Great Red Dragon	4811442746
 1797293284	cmd	Luciano	45	40161	dungeon.are	fighting	67	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-214] // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
+1797293287	cmd	Luciano	45	40161	dungeon.are	standing	67	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (11/25 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 6.625), 1200 experience, 0 quest points.	-	+
+1797293287	cmd	Trentlin	54	40022	dungeon.are	standing	87	0	-	compare	grim	A) Grimward of the Wastes -- Epic, item level 54 (+1 hidden) // B) the four-crowned lion shield, item level 52 (worn) //                        A            B	-	+
+1797293288	got	Luciano	45	40161	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797293288	cmd	Luciano	45	40161	dungeon.are	standing	67	0	-	get	key	You get a tarnished vault key.	-	-
+1797293288	cmd	Luciano	45	40165	dungeon.are	standing	67	0	-	south		A cooling lava tube //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1797293288	cmd	Luciano	45	40169	dungeon.are	standing	67	0	-	south		A ruined forge //   Old chains hang from the walls, their links fused together by heat.  Red // light pulses dimly through cracks in the rock.	-	+
+1797293289	cmd	Luciano	45	40169	dungeon.are	standing	67	0	-	kill	foe	Your pound maims the Great Red Dragon! [-33] // The Great Red Dragon parries your attack. // The Great Red Dragon dodges your attack.	-	+
+1797293290	cmd	Trentlin	54	40021	dungeon.are	standing	87	0	-	south		A gallery of jade masks //   Thick vines hang from the ceiling, and some of them are moving.  The air // is hot, wet and loud with the drone of insects.	-	+
+1797293290	cmd	Trentlin	54	40023	dungeon.are	standing	87	0	-	south		A steaming, overgrown passage //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797293291	cmd	Trentlin	54	40024	dungeon.are	standing	87	0	-	south		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797293291	cmd	Trentlin	54	40025	dungeon.are	standing	87	0	-	south		A courtyard swallowed by trees //   Water drips everywhere and runs down the steps in little green streams. // Roots as thick as a man have split the floor stones apart.	-	+
+1797293291	cmd	Trentlin	54	40025	dungeon.are	standing	87	0	-	south		Alas, you cannot go that way.	-	-
+1797293292	cmd	Luciano	45	40169	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-263]	-	-
+1797293293	cmd	Trentlin	54	40025	dungeon.are	standing	87	0	-	unlock	east	*Click*	-	-
+1797293295	cmd	Luciano	45	40169	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-101]	-	-
+1797293296	cmd	Trentlin	54	40025	dungeon.are	standing	87	0	-	open	east	Ok.	-	-
+1797293296	cmd	Trentlin	54	40026	dungeon.are	standing	87	0	-	east		A sealed offering vault //   Water drips everywhere and runs down the steps in little green streams. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797293298	cmd	Luciano	45	40169	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-109]	-	-
+1797293298	got	Trentlin	54	40026	dungeon.are	39832	a bracer of the Fox	armor	54	29203416	get	an iron-bound chest
+1797293298	coin	Trentlin	54	40026	dungeon.are	+43800000	loot	get	an iron-bound chest	23238141628
+1797293298	cmd	Trentlin	54	40026	dungeon.are	standing	87	0	-	get	all chest	You get a bracer of the Fox from an iron-bound chest. // Not an upgrade: -3% toughness over Wrathband, an armband. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797293300	cmd	Luciano	45	40169	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-188]	-	-
+1797293302	cmd	Trentlin	54	40025	dungeon.are	standing	87	0	-	west		A courtyard swallowed by trees //   Water drips everywhere and runs down the steps in little green streams. // Roots as thick as a man have split the floor stones apart.	-	+
+1797293302	cmd	Trentlin	54	40024	dungeon.are	standing	87	0	-	north		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797293303	cmd	Trentlin	54	40023	dungeon.are	standing	87	0	-	north		A steaming, overgrown passage //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797293303	cmd	Luciano	45	40169	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-305]	-	-
+1797293303	cmd	Trentlin	54	40023	dungeon.are	standing	87	0	-	east		Alas, you cannot go that way.	-	-
+1797293304	laid	-	0	0	-	1002	herb	44	a sprig of aconite	7570	astral.are	scatter
+1797293304	laid	-	0	0	-	1003	herb	41	a sprig of mistletoe	7551	astral.are	scatter
+1797293306	cmd	Luciano	45	40169	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast hits the Great Red Dragon. [-9]	-	-
+1797293307	refused	Trentlin	54	40023	dungeon.are	standing	89	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797293309	coin	Luciano	45	40169	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4811442748
+1797293309	coin	Luciano	45	40169	dungeon.are	+90	loot	cast	corpse of the Great Red Dragon	4811442838
+1797293309	cmd	Luciano	45	40169	dungeon.are	fighting	67	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-144] // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
