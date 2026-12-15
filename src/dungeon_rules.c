@@ -817,6 +817,12 @@ double dxp_after_cap( double offered, double gained, double kill_max,
 
     if ( o > kill_max )
         o = kill_max;
+    if ( cap <= 0.0 )
+    {
+        if ( cut != NULL )
+            *cut = offered > o ? offered - o : 0.0;
+        return o;
+    }
     rem = o;
     if ( g < start && rem > 0.0 )
     {
@@ -1230,11 +1236,12 @@ static const DTUNE_FIELD dtune_fields[] =
     TD( "xp.run.hero", "normal", 0, 0, 100000, 9500, run_hero_normal ),
     TD( "xp.run.hero", "hard", 0, 0, 100000, 13300, run_hero_hard ),
     TD( "xp.kill.max", NULL, 0, 0.01, 5, 1.0, kill_max ),
-    TD( "xp.cap.levels", NULL, 0, 0.5, 20, 5, cap_levels ),
+    TD( "xp.cap.levels", NULL, 0, 0, 20, 0, cap_levels ),
     TD( "xp.cap.taper", NULL, 0, 0, 1, 0.8, cap_taper ),
     /* Dec 6, 2026: Hard's own cap, and what a Nightmare tier adds to
-       experience and to that cap (dungeon.c dungeon_xp_factor). */
-    TD( "xp.cap.hard", NULL, 0, 0.5, 20, 6.25, cap_hard ),
+       experience and to that cap (dungeon.c dungeon_xp_factor).
+       Dec 15, 2026: 0 = uncapped (default for Normal and Hard). */
+    TD( "xp.cap.hard", NULL, 0, 0, 20, 0, cap_hard ),
     TD( "xp.nightmare", "per", 0, 0, 0.2, 0.03, nm_xp_per ),
     TD( "xp.nightmare", "cap", 0, 1, 3, 1.3, nm_xp_cap ),
     TI( "qp.below50", "per_level", 0, 0, 1000, 185, qp_per_level ),

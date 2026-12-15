@@ -2826,13 +2826,17 @@ bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
        with no level gap weight (far beneath you) pay nothing, as before. */
     if ( gap > 0.0 && offered < DUNGEON_XP_KILL_FLOOR / cost )
         offered = DUNGEON_XP_KILL_FLOOR / cost;
-    paid = dxp_after_cap( offered, m->levels, tu->kill_max, dungeon_xp_cap( run ), tu->cap_taper,
-                         &cut );
-    xp = (int) UMIN( paid * cost + 0.5, (double) INT_MAX / 4 );
-    /* Rested experience only well below the taper, so the cap never takes
-       it: past that the pool is left alone (section 3). */
-    if ( xp > 0 && m->levels + 2.0 * paid <= dungeon_xp_cap( run ) * tu->cap_taper )
-        rested = rest_xp_bonus( gch, xp );
+    {
+        double xp_cap = dungeon_xp_cap( run );
+
+        paid = dxp_after_cap( offered, m->levels, tu->kill_max, xp_cap, tu->cap_taper,
+                             &cut );
+        xp = (int) UMIN( paid * cost + 0.5, (double) INT_MAX / 4 );
+        /* Rested experience: if there is a run cap, only well below the taper
+           so the cap never takes it; when uncapped (xp_cap <= 0), always apply. */
+        if ( xp > 0 && ( xp_cap <= 0.0 || m->levels + 2.0 * paid <= xp_cap * tu->cap_taper ) )
+            rested = rest_xp_bonus( gch, xp );
+    }
     if ( cut > 0.0005 )
     {
         char fields[768];

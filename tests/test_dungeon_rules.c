@@ -191,6 +191,9 @@ static void test_cap( void )
            "paid at the cap" );
     check( fabs( dxp_after_cap( 2.0, 4.5, 3.0, 5.0, 1.0, NULL ) - 0.5 ) < 1e-9,
            "taper 1 is a hard cap", "hard cap wrong" );
+    paid = dxp_after_cap( 0.5, 12.0, 1.0, 0.0, 0.8, &cut );
+    check( fabs( paid - 0.5 ) < 1e-9 && fabs( cut ) < 1e-9,
+           "cap 0 is uncapped at any level gained", "capped when cap is 0" );
     {
         double mean = ( dxp_gap_weight( 6, 10, DROLE_TRASH ) + dxp_gap_weight( 7, 10, DROLE_TRASH )
                       + dxp_gap_weight( 8, 10, DROLE_TRASH ) + dxp_gap_weight( 9, 10, DROLE_TRASH )
@@ -267,14 +270,14 @@ static void test_tuning( const char *path )
     check( tu.level_offset[0] == 0 && tu.level_offset[1] == 0 && tu.level_offset[2] == 0
            && tu.level_offset[3] == 0, "loot.level_offset ships at zero", "not zero" );
     check( tu.floors_normal == 4 && tu.rooms_min == 20 && tu.rooms_max == 30
-           && fabs( tu.cap_levels - 5.0 ) < 1e-9 && tu.qp_per_level == 185
+           && fabs( tu.cap_levels ) < 1e-9 && tu.qp_per_level == 185
            && tu.qp_daily_full == 1000 && tu.start_cooldown == 20,
            "the design's numbers", "a number differs" );
-    /* Dec 6, 2026: Hard pays 1.25x Normal's levels under its own cap, and a
-       Nightmare tier 3% more, at most 1.3x. */
+    /* Dec 6, 2026: Hard pays 1.25x Normal's levels, and a Nightmare tier 3%
+       more, at most 1.3x. Dec 15, 2026: both caps ship at 0 (uncapped). */
     check( fabs( tu.run_levels_hard - 1.25 * tu.run_levels_normal ) < 1e-9
            && fabs( tu.run_hero_hard - 1.4 * tu.run_hero_normal ) < 1e-9
-           && fabs( tu.cap_hard - 6.25 ) < 1e-9 && tu.cap_hard > tu.cap_levels
+           && fabs( tu.cap_hard ) < 1e-9
            && fabs( tu.nm_xp_per - 0.03 ) < 1e-9 && fabs( tu.nm_xp_cap - 1.3 ) < 1e-9,
            "Hard and Nightmare pay more", "a number differs" );
     check( dtune_find( defaults, "aim.power" ) != NULL && dtune_find( defaults, "weights.monk" ) != NULL,

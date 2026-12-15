@@ -9837,3 +9837,6 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 
 ## New characters start with no pending notes (2026-12-15)
 - `src/web_char.c` (`char_create_finalize_level1`): loops `note_list` calling `note_mark_read(ch, pnote)` so both in-game and web-created new characters start caught up on existing notes without a backlog, while notes posted afterward (even in the same second) still arrive as unread. Verified in `tests/test_note_board_order.py`.
+
+## Uncapped dungeon per-run level gain (2026-12-15)
+- `src/dungeon_rules.c` (`dxp_after_cap`), `src/dungeon.c` (`dungeon_award_kill`), `area/dungeon/tuning.dat`, `wiki/dungeon-design.md`: `xp.cap.levels` and `xp.cap.hard` now accept `0` (uncapped) and ship at `0` (was `5` and `6.25`). When `cap <= 0`, `dxp_after_cap` skips the per-run cap and taper (keeping `kill_max`), and `dungeon_award_kill` always applies rested XP instead of cutting it off near a taper.
