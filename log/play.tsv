@@ -59767,3 +59767,44 @@
 1797344812	cmd	DaBot	8	40060	dungeon.are	standing	100	0	-	north		The edge of the rift //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.  The way you came is	-	+
 1797344813	cmd	DaBot	8	40061	dungeon.are	standing	100	0	-	north		A Healing Room //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.  This is a healing	-	+
 1797344814	cmd	DaBot	8	40064	dungeon.are	standing	100	0	-	north		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797344816	cmd	DaBot	8	40075	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797344817	cmd	DaBot	8	40064	dungeon.are	standing	100	0	-	east		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797344819	cmd	DaBot	8	40061	dungeon.are	standing	100	0	-	south		A Healing Room //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.  This is a healing	-	+
+1797344820	cmd	DaBot	8	40065	dungeon.are	standing	100	0	-	west		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1797344822	cmd	DaBot	8	40066	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797344823	cmd	DaBot	8	40063	dungeon.are	standing	100	0	-	south		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797344824	cmd	DaBot	8	40074	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.  A faint draught	-	+
+1797344825	cmd	DaBot	8	40070	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797344827	cmd	DaBot	8	40071	dungeon.are	standing	100	0	-	south		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797344828	cmd	DaBot	8	40072	dungeon.are	standing	100	0	-	east		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.  Stepping	-	+
+1797344829	cmd	DaBot	8	40071	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797344830	cmd	DaBot	8	40079	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797344837	cmd	DaBot	8	40079	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797344837	cmd	DaBot	8	40079	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate        50 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797344837	cmd	DaBot	8	40079	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (17/17 cleared), 101 min left. // The stair down is in A stair of floating stones, 2 rooms away: head east from here, then go DOWN. // This run: +3.3 levels (cap 5), 6525 experience, 405 quest po	-	+
+1797344839	cmd	DaBot	8	40079	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797344840	cmd	DaBot	8	40071	dungeon.are	standing	100	0	-	east		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797344841	cmd	DaBot	8	40072	dungeon.are	standing	100	0	-	east		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.  Stepping	-	+
+1797344843	cmd	DaBot	8	40090	dungeon.are	standing	100	1	-	down		Found for you: Bonetread sabatons. // Upgrade: +2% toughness over an empty slot (+1 hidden). // Found for you: a Moth-eaten girdle.	-	+
+1797344843	cmd	DaBot	8	40090	dungeon.are	standing	100	0	-	wear	sabatons	You do not have that item.	-	-
+1797344844	cmd	DaBot	8	40091	dungeon.are	standing	100	0	-	east		A Healing Room //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.  This is a	-	+
+1797344845	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.	-	+
+1797344846	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches a champion githyanki guardian. // A champion githyanki guardian dodges your attack. // Your pierce scratches a champion githyanki guardian.	-	-
+1797344853	cmd	DaBot	8	40100	dungeon.are	fighting	100	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797344853	cmd	DaBot	8	40100	dungeon.are	fighting	100	0	fight	spells		Level  8: ventriloquate        50 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797344854	cmd	DaBot	8	40100	dungeon.are	fighting	100	0	fight	dungeon		The Hollow Between, floor 4 of 4 at level 8 (0/25 cleared), 100 min left. // Below waits Vael the Eye Between Worlds. // This run: +3.3 levels (cap 5), 6525 experience, 405 quest points.	-	+
+1797344861	got	DaBot	8	40100	dungeon.are	39837	a draught of second wind	potion	8	408	autoloot	corpse of a champion githyanki guardian
+1797344861	got	DaBot	8	40100	dungeon.are	39826	Cracked boots	armor	8	816	autoloot	corpse of a champion githyanki guardian
+1797344861	coin	DaBot	8	40100	dungeon.are	+2	loot	autoloot	corpse of a champion githyanki guardian	4115
+1797344861	coin	DaBot	8	40100	dungeon.are	+12	loot	(violence)	corpse of a champion githyanki guardian	4127
+1797344862	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 8 (1/25 cleared), 100 min left. // Below waits Vael the Eye Between Worlds. // This run: +3.3 levels (cap 5), 6625 experience, 405 quest points.	-	+
+1797344863	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797344864	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches a champion githyanki guardian. // Your pierce grazes a champion githyanki guardian. // Your pierce scratches a champion githyanki guardian.	-	-
+1797344883	achieved	DaBot	8	40100	dungeon.are	champion-pack	10	215	(violence)
+1797344883	got	DaBot	8	40100	dungeon.are	39833	a Battleworn ring	armor	8	816	autoloot	corpse of a champion githyanki guardian
+1797344883	got	DaBot	8	40100	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of a champion githyanki guardian
+1797344883	coin	DaBot	8	40100	dungeon.are	+2	loot	autoloot	corpse of a champion githyanki guardian	4129
+1797344883	coin	DaBot	8	40100	dungeon.are	+12	loot	(violence)	corpse of a champion githyanki guardian	4141
+1797344883	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 8 (2/25 cleared), 100 min left. // Below waits Vael the Eye Between Worlds. // This run: +3.4 levels (cap 5), 6725 experience, 405 quest points.	-	+
+1797344883	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	wear	ring	You wear a Battleworn ring on your left finger.	-	-
+1797344884	cmd	DaBot	8	40100	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches An evil gish. // Your pierce scratches An evil gish. // Your pierce misses An evil gish.	-	+
