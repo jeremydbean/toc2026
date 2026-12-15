@@ -33843,3 +33843,14 @@
 1797377489	cmd	DaBot	25	40134	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1797377490	cmd	DaBot	25	40134	dungeon.are	standing	100	0	-	kill	foe	A pitch-black nightmare parries your attack. // A pitch-black nightmare parries your attack. // A pitch-black nightmare dodges your attack.	-	+
 1797377498	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=12 mobs_fought=12 secs=900
+1797377514	got	DaBot	25	40134	dungeon.are	39837	a mana draught	potion	25	127600	autoloot	corpse of A pitch-black nightmare
+1797377514	coin	DaBot	25	40134	dungeon.are	+1	loot	autoloot	corpse of A pitch-black nightmare	15711334
+1797377514	coin	DaBot	25	40134	dungeon.are	+52	loot	(violence)	corpse of A pitch-black nightmare	15711386
+1797377514	cmd	DaBot	25	40134	dungeon.are	standing	98	0	-	dungeon		The Rift Below (Hard), floor 5 of 5 at level 25 (11/16 cleared), 95 min left. // Below waits Nyzhal the Unborn Star: Extra Strong, Stoneskin. // This run: +4.2 levels (cap 0), 8319 experience, 401 quest points.	-	+
+1797377515	cmd	DaBot	25	40134	dungeon.are	standing	98	0	-	unlock	south	*Click*	-	-
+1797377515	cmd	DaBot	25	40134	dungeon.are	standing	98	0	-	open	south	Ok.	-	-
+1797377515	cmd	DaBot	25	40139	dungeon.are	standing	98	0	-	south		A sealed starvault //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.  An iron-bound chest	-	+
+1797377517	cmd	DaBot	25	40139	dungeon.are	standing	98	0	-	open	chest	It's already open.	-	-
+1797377517	got	DaBot	25	40139	dungeon.are	39827	Irongrasp gauntlets	armor	25	1020800	get	an iron-bound chest
+1797377517	coin	DaBot	25	40139	dungeon.are	+765600	loot	get	an iron-bound chest	16476986
+1797377517	cmd	DaBot	25	40139	dungeon.are	standing	98	0	-	get	all chest	You get Irongrasp gauntlets from an iron-bound chest. // About the same as Grim gauntlets of the Bear (+1 hidden). // You get 7656 silver coins from an iron-bound chest.	-	-
