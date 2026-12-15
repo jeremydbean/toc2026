@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377636
+LogO 1797377704
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 20411
+Plyd 20479
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 10 319 26
-MeleeRatio 1569 319
+SkillDamage 39 322 26
+MeleeRatio 1269 322
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 204 204 0 20802 114 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  247 368 857 1127 250 250
+HMV  218 368 591 1127 250 250
 NewGold 29
 NewPlat 14
-NewCopp 3651
+NewCopp 3810
 NewSilv 21836
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 348
+AchKills 351
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797377636
+LastOut  1797377704
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,9 +120,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2576
-Exp  52444
+Exp  52744
 Act  66812
-AfBy 128
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -157,9 +157,9 @@ TutSchool 1
 Alig  -1000
 Hit   3
 Dam   13
-ACs 65 65 65 65
+ACs 50 50 50 50
 Attr 13 13 13 13 13 9
-AMod 4 10 10 0 10 0
+AMod 4 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -167,7 +167,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 368 1127 250
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -234,7 +234,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  25   3   0   0        128          0
+AffD 'haste'  25   7   3   2    2097152          0
+AffD 'sanctuary'  25   2   0   0        128          0
 End
 
 #O
@@ -2232,7 +2233,7 @@ Nest 0
 Name rusted breastplate junk~
 ShD  a Rusted breastplate~
 Desc A Rusted breastplate lies here.~
-Wear 5
+Wear -1
 Lev  23
 Cost 234784
 Cond 100
@@ -2880,7 +2881,7 @@ Nest 0
 ShD  the brains of A tortured mindflayer prisoner~
 Desc The splattered brains of A tortured mindflayer prisoner are lying here.~
 Wear -1
-Time 4
+Time 3
 Cost 0
 Cond 25
 Repd 0
@@ -2901,6 +2902,58 @@ Val  4 3 5 7 0
 ExDe cracked cudgel junk provenance~ a Cracked cudgel, item level 26.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377625000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name sound robe common~
+ShD  a Sound robe~
+Desc A Sound robe lies here.~
+Wear 5
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe sound robe common provenance~ a Sound robe, item level 26.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377649000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  26
+Cost 132704
+Cond 100
+Repd 0
+Val  26 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy cape common~
+ShD  a Sturdy cape~
+Desc A Sturdy cape lies here.~
+Wear -1
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy cape common provenance~ a Sturdy cape, item level 26.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377679000.
 ~
 End
 
