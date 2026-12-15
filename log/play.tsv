@@ -58104,3 +58104,27 @@
 1797297963	cmd	Luciano	48	40222	dungeon.are	sleeping	33	0	-	restore	self		-	-
 1797297964	cmd	Luciano	48	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797297965	cmd	Luciano	48	40223	dungeon.are	standing	100	0	-	north		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
+1797297966	cmd	Luciano	48	40224	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  Black glass crunches	-	+
+1797297967	cmd	Luciano	48	40229	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1797297969	cmd	Luciano	48	40230	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797297970	cmd	Luciano	48	40231	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797297971	cmd	Luciano	48	40232	dungeon.are	standing	100	0	-	south		A scorched tunnel //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797297972	cmd	Luciano	48	40233	dungeon.are	standing	100	0	-	east		A cooling lava tube //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.	-	+
+1797297974	cmd	Luciano	48	40234	dungeon.are	standing	100	0	-	east		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
+1797297975	cmd	Luciano	48	40235	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A sulphur-choked passage	-	+
+1797297976	cmd	Luciano	48	40236	dungeon.are	standing	98	0	-	east		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797297977	cmd	Luciano	48	40237	dungeon.are	standing	98	0	-	north		A furnace-hot vault //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
+1797297979	cmd	Luciano	48	40238	dungeon.are	standing	98	0	-	north		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797297980	cmd	Luciano	48	40239	dungeon.are	standing	98	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797297982	cmd	Luciano	48	40240	dungeon.are	standing	98	0	-	west		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797297983	cmd	Luciano	48	40240	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-271]	-	-
+1797297986	cmd	Luciano	48	40240	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** A Scorched Giant! [-79]	-	-
+1797297989	cmd	Luciano	48	40240	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-191]	-	-
+1797297992	cmd	Luciano	48	40240	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< A Scorched Giant! [-215]	-	-
+1797297992	laid	-	0	0	-	1283	herb	42	a marjoram plant	29490	world.are	scatter
+1797297992	laid	-	0	0	-	1284	herb	37	a sprig of catnip	29451	world.are	scatter
+1797297992	laid	-	0	0	-	1285	component	68	a gorgon's horn	9238	canyon.are	scatter
+1797297995	got	Luciano	48	40240	dungeon.are	39820	a Fine flail	weapon	48	734688	autoloot	corpse of A Scorched Giant
+1797297995	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4821109615
+1797297995	coin	Luciano	48	40240	dungeon.are	+98	loot	cast	corpse of A Scorched Giant	4821109713
+1797297995	cmd	Luciano	48	40240	dungeon.are	fighting	77	2	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-334] // A Scorched Giant is DEAD!! // You receive 100 experience points.	-	+

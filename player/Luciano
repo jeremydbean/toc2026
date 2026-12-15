@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797297916
+LogO 1797297992
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 59269
+Plyd 59345
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -45,7 +45,7 @@ DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
 DMastery ember 3
-HMV  726 1177 2365 2506 382 382
+HMV  926 1177 2416 2506 382 382
 NewGold 1010
 NewPlat 4811
 NewCopp 9313
@@ -132,7 +132,7 @@ AchCount dungeon-bounties 10
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797297916
+LastOut  1797297992
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797290273
@@ -144,7 +144,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2738
-Exp  105900
+Exp  105800
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -454,15 +454,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'poison'  46   1   0   0          0          0
-AffD 'sanctuary'  47   6   0   0        128          0
-AffD 'haste'  47  10   4   2    2097152          0
-AffD 'armor'  43   5 -20  17          0          0
-AffD 'shield'  42  30 -20  17          0          0
-AffD 'bless'  38  16  -5  24          0          0
-AffD 'bless'  41  16   5  18          0          0
-AffD 'giant strength'  37   3   4   1          0          0
-AffD 'stone skin'  41   3 -40  17          0          0
+AffD 'sanctuary'  46   5   0   0        128          0
+AffD 'haste'  47   9   4   2    2097152          0
+AffD 'armor'  43   4 -20  17          0          0
+AffD 'shield'  42  29 -20  17          0          0
+AffD 'bless'  38  15  -5  24          0          0
+AffD 'bless'  40  15   5  18          0          0
+AffD 'giant strength'  37   2   4   1          0          0
+AffD 'stone skin'  41   2 -40  17          0          0
 End
 
 #O
