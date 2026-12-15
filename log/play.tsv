@@ -59968,3 +59968,15 @@
 1797359381	cmd	DaBot	9	40002	dungeon.are	standing	96	0	-	get	key	You get a tarnished vault key.	-	-
 1797359382	cmd	DaBot	9	40003	dungeon.are	standing	96	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison misses you. // A cold vaulted hall	-	+
 1797359383	cmd	DaBot	9	40003	dungeon.are	standing	96	0	-	kill	foe	Your pierce scratches an ice viper. // Your pierce scratches an ice viper. // Your pierce scratches an ice viper.	-	-
+1797359419	coin	DaBot	9	40003	dungeon.are	+1	loot	autoloot	corpse of an ice viper	17946
+1797359419	coin	DaBot	9	40003	dungeon.are	+20	loot	(violence)	corpse of an ice viper	17966
+1797359419	cmd	DaBot	9	40003	dungeon.are	standing	91	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (2/19 cleared), 139 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 416 experience, 0 quest points.	-	+
+1797359420	cmd	DaBot	9	40004	dungeon.are	standing	91	0	-	north		A narrow ice crevasse //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797359421	cmd	DaBot	9	40004	dungeon.are	standing	91	0	-	kill	foe	Your pierce misses the ferocious warg. // Your pierce scratches the ferocious warg. // Your pierce misses the ferocious warg.	-	-
+1797359443	got	DaBot	9	40004	dungeon.are	39830	a Rusted cape	armor	9	918	autoloot	corpse of the ferocious warg
+1797359443	got	DaBot	9	40004	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the ferocious warg
+1797359443	coin	DaBot	9	40004	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	17967
+1797359443	coin	DaBot	9	40004	dungeon.are	+16	loot	(violence)	corpse of the ferocious warg	17983
+1797359443	cmd	DaBot	9	40004	dungeon.are	standing	91	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (3/19 cleared), 139 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 616 experience, 0 quest points.	-	+
+1797359444	cmd	DaBot	9	40005	dungeon.are	standing	91	0	-	east		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.	-	+
+1797359446	cmd	DaBot	9	40005	dungeon.are	standing	91	0	-	kill	foe	The brown bear parries your attack. // Your pierce grazes the brown bear. // Your pierce misses the brown bear.	-	-

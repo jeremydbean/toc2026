@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797359371
+LogO 1797359446
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2146
+Plyd 2221
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 50 8
-MeleeRatio 1174 50
+SkillDamage 4 53 9
+MeleeRatio 1158 53
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  120 120 254 513 148 148
+HMV  115 120 256 513 148 148
 NewGold 1
 NewPlat 0
-NewCopp 24
+NewCopp 83
 NewSilv 79
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 59
+AchKills 62
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -88,8 +88,8 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797359371
-Rested 380 0
+LastOut  1797359446
+Rested 72 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
 SesDur   1818
@@ -100,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 592
-Exp  18327
+Exp  18943
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -137,8 +137,8 @@ TutSchool 1
 Save  -1
 Alig  0
 Hit   2
-Dam   2
-ACs 82 82 82 83
+Dam   3
+ACs 87 87 87 88
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 120 513 148
-Cond 0 16 16
+Cond 0 15 15
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -218,8 +218,9 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  26  26   3   2    2097152          0
-AffD 'sanctuary'  23  26   0   0        128          0
+AffD 'poison'   9   1   0   0          0          0
+AffD 'haste'  25  25   3   2    2097152          0
+AffD 'sanctuary'  22  25   0   0        128          0
 End
 
 #O
@@ -229,7 +230,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 164 0 0
+Val  0 0 163 0 0
 End
 
 #O
@@ -495,7 +496,7 @@ Nest 0
 Name plain robe common~
 ShD  a Plain robe~
 Desc A Plain robe lies here.~
-Wear 5
+Wear -1
 Lev  7
 Cost 714
 Cond 100
@@ -746,6 +747,74 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name grim hauberk breas magic~
+ShD  a Grim hauberk of Breas~
+Desc A Grim hauberk of Breas lies here.~
+ExtF 64
+Wear 5
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 9 -1 -1 17 0 0
+Affect -1 9 -1 1 19 0 0
+ExDe grim hauberk breas magic provenance~ a Grim hauberk of Breas, item level 9.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359380000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted cape junk~
+ShD  a Rusted cape~
+Desc A Rusted cape lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+ExDe rusted cape junk provenance~ a Rusted cape, item level 9.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359443000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #END
