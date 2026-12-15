@@ -30882,3 +30882,16 @@
 1797367503	cmd	DaBot	11	40035	dungeon.are	standing	57	0	-	east		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
 1797367504	cmd	DaBot	11	40042	dungeon.are	fighting	55	0	fight	flee		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
 1797367505	cmd	DaBot	11	40042	dungeon.are	standing	55	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (23/26 cleared), 4 min left. // The stair down is in A frozen stair going down, 10 rooms away: head west from here, then go DOWN. // This run: +2.6 levels (cap 0), 5262 experience, 387	-	+
+1797367506	cmd	DaBot	11	40035	dungeon.are	standing	55	0	-	east		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797367507	got	DaBot	11	40035	dungeon.are	39826	boots	armor	11	112288	autoloot	corpse of a champion large, grey wolf
+1797367507	got	DaBot	11	40035	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of a champion large, grey wolf
+1797367507	coin	DaBot	11	40035	dungeon.are	+1	loot	autoloot	corpse of a champion large, grey wolf	327780
+1797367507	coin	DaBot	11	40035	dungeon.are	+22	loot	(violence)	corpse of a champion large, grey wolf	327802
+1797367507	cmd	DaBot	11	40035	dungeon.are	standing	55	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (24/26 cleared), 4 min left. // The stair down is in A frozen stair going down, 11 rooms away: head west from here, then go DOWN. // This run: +2.7 levels (cap 0), 5362 experience, 387	-	+
+1797367508	cmd	DaBot	11	40035	dungeon.are	standing	55	0	-	kill	foe	Your slash misses a champion large, grey wolf. [-0] // Your slash misses a champion large, grey wolf. [-0] // A champion large, grey wolf dodges your attack.	-	-
+1797367511	cmd	DaBot	11	40034	dungeon.are	fighting	55	0	fight	flee		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797367511	cmd	DaBot	11	40034	dungeon.are	standing	55	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (24/26 cleared), 4 min left. // The stair down is in A frozen stair going down, 12 rooms away: head west from here, then go DOWN. // This run: +2.7 levels (cap 0), 5362 experience, 387	-	+
+1797367512	cmd	DaBot	11	40034	dungeon.are	standing	55	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797367514	cmd	DaBot	11	40033	dungeon.are	standing	87	0	-	south		A Healing Room //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.  This is a healing room.  Nothing is	-	+
+1797367515	cmd	DaBot	11	40033	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1797367550	laid	-	0	0	-	1158	component	54	eye of newt	15023	campus.are	scatter
