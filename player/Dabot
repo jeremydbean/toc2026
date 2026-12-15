@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797359776
+LogO 1797359851
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2551
+Plyd 2626
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -39,7 +39,7 @@ Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  98 130 270 516 148 148
+HMV  117 130 272 516 148 148
 NewGold 1
 NewPlat 0
 NewCopp 219
@@ -88,7 +88,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797359776
+LastOut  1797359851
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 120 513 148
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -218,8 +218,8 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  22  19   3   2    2097152          0
-AffD 'sanctuary'  20  19   0   0        128          0
+AffD 'haste'  21  18   3   2    2097152          0
+AffD 'sanctuary'  20  18   0   0        128          0
 End
 
 #O
@@ -229,7 +229,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 157 0 0
+Val  0 0 156 0 0
 End
 
 #O
@@ -799,21 +799,6 @@ ExDe rusted cape junk provenance~ a Rusted cape, item level 9.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359443000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
