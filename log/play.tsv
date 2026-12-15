@@ -57522,3 +57522,23 @@
 1797296837	cmd	Luciano	47	40229	dungeon.are	standing	93	0	-	east		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
 1797296837	cmd	Luciano	47	40230	dungeon.are	standing	93	0	-	south		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
 1797296838	cmd	Luciano	47	40230	dungeon.are	standing	93	0	-	cast	'acid blast' foe	Your acid blast *** DEVASTATES *** An Ash Wraith! [-76]	-	-
+1797296841	cmd	Luciano	47	40230	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ash Wraith! [-259]	-	-
+1797296844	cmd	Luciano	47	40230	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ash Wraith! [-122]	-	-
+1797296846	cmd	Luciano	47	40230	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast mauls An Ash Wraith. [-24]	-	-
+1797296849	cmd	Luciano	47	40230	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ash Wraith! [-76]	-	-
+1797296852	cmd	Luciano	47	40230	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ash Wraith! [-109]	-	-
+1797296855	cmd	Luciano	47	40230	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ash Wraith! [-304]	-	-
+1797296858	cmd	Luciano	47	40230	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ash Wraith! [-108]	-	-
+1797296861	cmd	Luciano	47	40230	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ash Wraith! [-142]	-	-
+1797296863	got	Luciano	47	40230	dungeon.are	39837	a draught of deep healing	potion	47	359691	autoloot	corpse of An Ash Wraith
+1797296863	coin	Luciano	47	40230	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	4821107372
+1797296863	coin	Luciano	47	40230	dungeon.are	+98	loot	(violence)	corpse of An Ash Wraith	4821107470
+1797296864	cmd	Luciano	47	40230	dungeon.are	standing	87	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (11/24 cleared), 55 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair 	-	+
+1797296864	cmd	Luciano	47	40231	dungeon.are	standing	87	0	-	south		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797296865	cmd	Luciano	47	40231	dungeon.are	standing	87	0	-	kill	foe	The Great Red Dragon dodges your attack. // The Great Red Dragon dodges your attack. // The Great Red Dragon dodges your attack.	-	-
+1797296868	cmd	Luciano	47	40231	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-254]	-	-
+1797296871	cmd	Luciano	47	40231	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-77]	-	-
+1797296871	laid	-	0	0	-	1206	herb	39	a chervil leaf	6347	arac.are	scatter
+1797296871	laid	-	0	0	-	1207	component	85	a vial of crushed tarrasque scale	18061	icekeep.are	scatter
+1797296874	cmd	Luciano	47	40231	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-242]	-	-
+1797296876	cmd	Luciano	47	40231	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-151]	-	-
