@@ -396090,3 +396090,6 @@ Tue Dec 15 07:17:36 2026 :: Connection guard: 35.206.136.135 closed before a pas
 Tue Dec 15 07:17:36 2026 :: Connection guard: 35.206.136.135 paused for 6 hours (pause 1 in 30 days; kept connecting without logging in; no player has logged in from it in 90 days). Its connections are refused until then. DNS ALLOW 35.206.136.135 lifts it.
 Tue Dec 15 07:17:36 2026 :: Connection guard: refused 1 connection from 35.206.136.135 (paused; 1 refused in all, pause 1 in 30 days, 360 minutes left).
 Tue Dec 15 07:18:36 2026 :: Connection guard: refused 9 connections from 35.206.136.135 (since the last line; 10 refused in all, pause 1 in 30 days, 359 minutes left).
+Tue Dec 15 07:19:06 2026 :: Sock.sinaddr:  3.88.219.225 (tls)
+Tue Dec 15 07:19:06 2026 :: EOF encountered on read.
+Tue Dec 15 07:19:06 2026 :: Connection guard: 3.88.219.225 closed before a password prompt (strike 1 of 6 in 6 hours).
