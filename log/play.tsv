@@ -31303,3 +31303,30 @@
 1797368498	cmd	DaBot	14	40104	dungeon.are	standing	69	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 14 (5/18 cleared), 108 min left. // Below waits Ilsabet the Bone Abbess. // This run: +3.1 levels (cap 0), 6228 experience, 185 quest points.	-	+
 1797368499	cmd	DaBot	14	40108	dungeon.are	standing	69	0	-	north		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.	-	+
 1797368501	cmd	DaBot	14	40108	dungeon.are	standing	69	0	-	kill	foe	Your slash mauls the red bat. [-22] // Your slash wounds the red bat. [-19] // The red bat parries your attack.	-	-
+1797368504	coin	DaBot	14	40108	dungeon.are	+1	loot	autoloot	corpse of the red bat	1953548
+1797368504	coin	DaBot	14	40108	dungeon.are	+20	loot	(violence)	corpse of the red bat	1953568
+1797368504	cmd	DaBot	14	40108	dungeon.are	standing	69	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 14 (6/18 cleared), 108 min left. // Below waits Ilsabet the Bone Abbess. // This run: +3.2 levels (cap 0), 6328 experience, 185 quest points.	-	+
+1797368505	cmd	DaBot	14	40108	dungeon.are	standing	69	0	-	unlock	east	*Click*	-	-
+1797368505	cmd	DaBot	14	40108	dungeon.are	standing	69	0	-	open	east	Ok.	-	-
+1797368506	cmd	DaBot	14	40111	dungeon.are	standing	69	0	-	east		A sealed burial vault //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.  An iron-bound	-	+
+1797368507	cmd	DaBot	14	40111	dungeon.are	standing	69	0	-	open	chest	It's already open.	-	-
+1797368507	got	DaBot	14	40111	dungeon.are	39825	Keen greaves of the Bear	armor	14	142912	get	an iron-bound chest
+1797368507	coin	DaBot	14	40111	dungeon.are	+214300	loot	get	an iron-bound chest	2167868
+1797368507	cmd	DaBot	14	40111	dungeon.are	standing	69	0	-	get	all chest	You get Keen greaves of the Bear from an iron-bound chest. // Upgrade: +17% damage per round over Superior leggings of the Oak. // You get 2143 silver coins from an iron-bound chest.	-	-
+1797368507	cmd	DaBot	14	40111	dungeon.are	standing	69	0	-	wear	bear	You stop using Superior leggings of the Oak. // You wear Keen greaves of the Bear on your legs.	-	-
+1797368509	cmd	DaBot	14	40108	dungeon.are	standing	73	0	-	west		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797368510	cmd	DaBot	14	40104	dungeon.are	standing	73	0	-	south		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797368511	cmd	DaBot	14	40093	dungeon.are	standing	73	0	-	south		A cramped burial cell //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1797368512	cmd	DaBot	14	40091	dungeon.are	standing	73	0	-	west		A Healing Room //   Something has gnawed the edges of the burial shelves.  Faded paintings of // mourners walk in procession along the plaster.  This is a healing room.	-	+
+1797368514	cmd	DaBot	14	40101	dungeon.are	standing	73	0	-	north		A bone-lined gallery //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797368515	cmd	DaBot	14	40101	dungeon.are	standing	73	0	-	kill	foe	Your slash misses the shadow. [-0] // Your slash scratches the shadow. [-1] // Your slash grazes the shadow. [-8]	-	+
+1797368519	got	DaBot	14	40101	dungeon.are	39830	a Sound cloak	armor	14	71456	autoloot	corpse of the shadow
+1797368519	coin	DaBot	14	40101	dungeon.are	+1	loot	autoloot	corpse of the shadow	2167869
+1797368519	coin	DaBot	14	40101	dungeon.are	+22	loot	(violence)	corpse of the shadow	2167891
+1797368519	cmd	DaBot	14	40101	dungeon.are	standing	73	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 14 (7/18 cleared), 107 min left. // Below waits Ilsabet the Bone Abbess. // This run: +3.2 levels (cap 0), 6428 experience, 185 quest points.	-	+
+1797368519	cmd	DaBot	14	40101	dungeon.are	standing	73	0	-	wear	cloak	You stop using a Sturdy mantle. // You wear a Sound cloak about your body.	-	-
+1797368520	cmd	DaBot	14	40109	dungeon.are	standing	73	0	-	north		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797368522	cmd	DaBot	14	40109	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds the green crystal spider. [-17] // Your slash grazes the green crystal spider. [-5] // Your slash grazes the green crystal spider. [-7]	-	+
+1797368525	coin	DaBot	14	40109	dungeon.are	+1	loot	autoloot	corpse of the green crystal spider	2167892
+1797368525	coin	DaBot	14	40109	dungeon.are	+24	loot	(violence)	corpse of the green crystal spider	2167916
+1797368525	cmd	DaBot	14	40109	dungeon.are	standing	73	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 14 (8/18 cleared), 107 min left. // Below waits Ilsabet the Bone Abbess. // This run: +3.3 levels (cap 0), 6536 experience, 185 quest points.	-	+
