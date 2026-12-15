@@ -30240,3 +30240,8 @@
 1797360683	cmd	DaBot	10	40036	dungeon.are	fighting	59	0	fight	flee		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Frozen footprints, // far too large, lead off into the dark.	-	+
 1797360684	cmd	DaBot	10	40036	dungeon.are	standing	59	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (3/24 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3094 experience, 185 quest points.	-	+
 1797360685	cmd	DaBot	10	40036	dungeon.are	standing	59	0	-	kill	foe	Your slash misses a wolf. // A wolf parries your attack. // Your slash scratches a wolf.	-	+
+1797360707	got	DaBot	10	40036	dungeon.are	39829	a Sturdy shield	armor	10	51040	autoloot	corpse of a wolf
+1797360707	coin	DaBot	10	40036	dungeon.are	+1	loot	autoloot	corpse of a wolf	21115
+1797360707	coin	DaBot	10	40036	dungeon.are	+18	loot	(violence)	corpse of a wolf	21133
+1797360708	cmd	DaBot	10	40036	dungeon.are	standing	64	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (4/24 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3194 experience, 185 quest points.	-	+
+1797360708	cmd	DaBot	10	40036	dungeon.are	standing	64	0	-	wear	shield	You wear a Sturdy shield as a shield.	-	-
