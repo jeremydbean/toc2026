@@ -30101,3 +30101,18 @@
 1797360245	coin	DaBot	10	40016	dungeon.are	+1	loot	autoloot	corpse of the wolf	18220
 1797360245	coin	DaBot	10	40016	dungeon.are	+22	loot	(violence)	corpse of the wolf	18242
 1797360245	cmd	DaBot	10	40016	dungeon.are	standing	59	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (15/21 cleared), 125 min left. // The stair down is in A frozen stair going down, 7 rooms away: head east from here, then go DOWN. // This run: +1.1 levels (cap 0), 2280 experience, 0 q	-	+
+1797360246	cmd	DaBot	10	40016	dungeon.are	standing	59	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797360248	cmd	DaBot	10	40016	dungeon.are	standing	95	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360249	laid	-	0	0	-	921	herb	45	a sarsaparilla vine	5657	tarin.are	scatter
+1797360249	laid	-	0	0	-	922	herb	48	an alfalfa sprout	5690	tarin.are	scatter
+1797360250	cmd	DaBot	10	40016	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797360250	cmd	DaBot	10	40016	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797360251	cmd	DaBot	10	40020	dungeon.are	standing	100	0	-	south		A sealed ice vault //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.  An iron-bound chest sits	-	+
+1797360252	cmd	DaBot	10	40020	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797360252	got	DaBot	10	40020	dungeon.are	39824	a Moth-eaten circlet	armor	9	918	get	an iron-bound chest
+1797360252	coin	DaBot	10	40020	dungeon.are	+2700	loot	get	an iron-bound chest	20942
+1797360252	cmd	DaBot	10	40020	dungeon.are	standing	100	0	-	get	all chest	You get a Moth-eaten circlet from an iron-bound chest. // Not an upgrade: -6% toughness over a Champion's coif of the Oak. // You get 27 silver coins from an iron-bound chest.	-	-
+1797360254	cmd	DaBot	10	40016	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797360255	cmd	DaBot	10	40017	dungeon.are	standing	100	0	-	west		A drift-choked corridor //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797360257	cmd	DaBot	10	40000	dungeon.are	standing	100	0	-	north		The foot of the ice stair //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.  The ice stair you came down has	-	+
+1797360258	cmd	DaBot	10	40019	dungeon.are	standing	100	0	-	west		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
