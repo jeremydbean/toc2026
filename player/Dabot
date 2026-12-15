@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368655
+LogO 1797368697
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 11430
+Plyd 11472
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 0 1797368935 0 0 889
 DRenown 153 153 0 20802 63 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  167 206 626 729 184 184
+HMV  206 206 729 729 184 184
 NewGold 81
 NewPlat 3
 NewCopp 59
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368655
+LastOut  1797368697
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -155,7 +155,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 206 729 184
-Cond 0 42 42
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -208,10 +208,10 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'giant strength'  11   5   2  19          0          0
-AffD 'giant strength'  13   5   1   1          0          0
-AffD 'sanctuary'  29  44   0   0        128          0
-AffD 'haste'  29  44   3   2    2097152          0
+AffD 'giant strength'  10   4   2  19          0          0
+AffD 'giant strength'  13   4   1   1          0          0
+AffD 'sanctuary'  29  43   0   0        128          0
+AffD 'haste'  29  43   3   2    2097152          0
 End
 
 #O
@@ -221,7 +221,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 7 0 0
+Val  0 0 6 0 0
 End
 
 #O
@@ -635,7 +635,7 @@ Name bonecharm pendant rare~
 ShD  Bonecharm, a pendant~
 Desc Bonecharm, a pendant lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  10
 Cost 204160
 Cond 100
@@ -748,7 +748,7 @@ Name bonecharm torc rare~
 ShD  Bonecharm, a torc~
 Desc Bonecharm, a torc lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  11
 Cost 224576
 Cond 100
