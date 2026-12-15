@@ -30183,3 +30183,20 @@
 1797360474	cmd	DaBot	10	40015	dungeon.are	standing	91	0	-	kill	foe	Rimefang dodges your attack. // Your slash misses Rimefang. // Your slash misses Rimefang.	-	-
 1797360477	cmd	DaBot	10	40015	dungeon.are	fighting	91	0	fight	set		Syntax: //   set player <name> <field> <value> //   set mob   <name> <field> <value>	-	+
 1797360479	cmd	DaBot	10	40015	dungeon.are	fighting	91	0	fight	set	skill	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797360489	cmd	DaBot	10	40015	dungeon.are	fighting	67	0	fight	set	skill regular	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797360493	cmd	DaBot	10	40015	dungeon.are	fighting	60	0	fight	set	skill regular 100	Syntax: set skill <name> <spell or skill> <0-100>	-	-
+1797360495	cmd	DaBot	10	40016	dungeon.are	fighting	53	0	fight	flee		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797360495	cmd	DaBot	10	40016	dungeon.are	standing	53	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (20/21 cleared), 121 min left. // The stair down is in A frozen stair going down, 7 rooms away: head east from here, then go DOWN. // This run: +1.4 levels (cap 0), 2780 experience, 185	-	+
+1797360496	cmd	DaBot	10	40016	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797360498	cmd	DaBot	10	40020	dungeon.are	standing	88	0	-	south		A sealed ice vault //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.  An iron-bound chest sits	-	+
+1797360498	cmd	DaBot	10	40020	dungeon.are	standing	88	0	-	set	skill self regular 100	DaBot regular skills set to 100 (48 skills).	-	-
+1797360499	cmd	DaBot	10	40016	dungeon.are	standing	88	0	-	north		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797360500	cmd	DaBot	10	40017	dungeon.are	standing	88	0	-	west		A drift-choked corridor //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797360501	cmd	DaBot	10	40017	dungeon.are	standing	88	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360503	laid	-	0	0	-	938	herb	53	a huckleberry	29576	lud.are	scatter
+1797360503	laid	-	0	0	-	939	component	86	an inert gelatinous cube	1127	shire.are	scatter
+1797360503	cmd	DaBot	10	40000	dungeon.are	standing	96	0	-	north		The foot of the ice stair //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.  The ice stair you came down has	-	+
+1797360505	cmd	DaBot	10	40001	dungeon.are	standing	96	0	-	north		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  This is a healing room.	-	+
+1797360506	cmd	DaBot	10	40002	dungeon.are	standing	96	0	-	north		A cracked ice corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  The ice	-	+
+1797360506	cmd	DaBot	10	40002	dungeon.are	standing	96	0	-	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
+1797360507	cmd	DaBot	10	40003	dungeon.are	standing	96	0	-	north		You choke and gag on noxious fumes that fill the air. // A cold vaulted hall //   Your breath smokes in the air and freezes on your collar.  Somewhere ice	-	+

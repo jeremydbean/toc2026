@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797360434
+LogO 1797360503
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 3209
+Plyd 3278
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -39,7 +39,7 @@ Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 99 99 0 20802 39 20802 2 0 0 20802 2972 5 6 1 1 1 5 3 2 25 25 11 4 1 -
 DMastery void 1
-HMV  131 143 295 552 154 154
+HMV  138 143 298 552 154 154
 NewGold 1
 NewPlat 0
 NewCopp 439
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797360434
+LastOut  1797360503
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 777
-Exp  21067
+Exp  21047
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -148,25 +148,13 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 549 154
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
-Sk 1 'armor'
-Sk 1 'burning hands'
-Sk 1 'chill touch'
-Sk 1 'detect invis'
 Sk 100 'earthquake'
-Sk 1 'faerie fire'
-Sk 1 'fly'
-Sk 1 'giant strength'
 Sk 100 'harm'
-Sk 1 'identify'
 Sk 100 'infravision'
-Sk 1 'lightning bolt'
-Sk 1 'magic missile'
 Sk 100 'major globe'
 Sk 100 'plague'
-Sk 1 'refresh'
-Sk 1 'shield'
 Sk 100 'vortex'
 Sk 100 'ventriloquate'
 Sk 100 'axe'
@@ -199,8 +187,6 @@ Sk 100 'fast healing'
 Sk 100 'door bash'
 Sk 100 'ride'
 Sk 100 'shove'
-Sk 1 'scrolls'
-Sk 1 'wands'
 Sk 100 'recall'
 Sk 100 'smite'
 Sk 100 'provoke'
@@ -213,13 +199,10 @@ Sk 100 'lure'
 Sk 100 'disguise'
 Sk 100 'smoke cloud'
 Gr 'rom basics'
-Gr 'mage basics'
 Gr 'warrior basics'
-Gr 'mage default'
 Gr 'warrior default'
-Gr 'warrior guild'
-AffD 'haste'  18   8   3   2    2097152          0
-AffD 'sanctuary'  18   8   0   0        128          0
+AffD 'haste'  18   7   3   2    2097152          0
+AffD 'sanctuary'  18   7   0   0        128          0
 End
 
 #O
@@ -229,7 +212,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 146 0 0
+Val  0 0 145 0 0
 End
 
 #O
@@ -447,21 +430,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  7
-Cost 357
-Cond 100
-Repd 0
-Val  7 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a pale mana draught~
 Desc A pale mana draught lies here.~
@@ -565,21 +533,6 @@ Cond 100
 Repd 0
 Val  8 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
