@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797299414
+LogO 1797299478
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 60767
+Plyd 60831
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,21 +34,21 @@ NoteSeq 70
 StashMax 500
 CarryN 10000
 CarryW 100000
-SkillDamage 1115 644 48
-MeleeRatio 695 644
+SkillDamage 1140 645 49
+MeleeRatio 719 645
 Scro 22
 Room 39800
 Dungeon 36 1797293731 0 0 2027
-DRenown 701 701 0 20802 24 20801 10 0 0 20802 2972 10 5 1 0 3 2 2 7 4 0 1 15 15 -
+DRenown 709 709 0 20802 32 20801 10 0 0 20802 2972 10 5 1 0 3 2 2 7 4 0 1 15 15 -
 DungeonTier 1
 DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
 DMastery ember 3
-HMV  718 1185 1395 2588 388 388
+HMV  820 1185 2588 2588 388 388
 NewGold 1373
 NewPlat 4811
-NewCopp 12817
+NewCopp 12924
 NewSilv 3
 BankCP 0
 IntTime 1797221555
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 688
+AchKills 689
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -125,7 +125,7 @@ Achv top-of-the-board 1796618895
 Achv champion-pack 1796618024
 Achv rare-elite 1796695095
 AchCount dungeon-runs 4
-AchCount dungeon-floors 25
+AchCount dungeon-floors 26
 AchCount dungeon-bosses 4
 AchCount dungeon-epics 5
 AchCount dungeon-hard 2
@@ -133,7 +133,7 @@ AchCount dungeon-bounties 10
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797299414
+LastOut  1797299478
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797290273
@@ -144,10 +144,11 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2738
-Exp  107908
+QuestPnts 2844
+Exp  108210
 Act  66812
 AfBy 2097792
+AfBy2 64
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -174,7 +175,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 90
 Trai 39
 Tutorial 1 1046335
@@ -194,7 +195,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 973 2391 388
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -455,14 +456,15 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  48   8   0   0        128          0
-AffD 'bless'  47  46  -6  24          0          0
-AffD 'bless'  46  46   6  18          0          0
-AffD 'haste'  47   2   4   2    2097152          0
-AffD 'armor'  43   5 -20  17          0          0
-AffD 'giant strength'  46  28   4   1          0          0
-AffD 'stone skin'  44  27 -40  17          0          0
-AffD 'shield'  32   5 -20  17          0          0
+AffD 'stealth'  49  11   0   0          0         64
+AffD 'sanctuary'  47   7   0   0        128          0
+AffD 'bless'  47  45  -6  24          0          0
+AffD 'bless'  46  45   6  18          0          0
+AffD 'haste'  47   1   4   2    2097152          0
+AffD 'armor'  43   4 -20  17          0          0
+AffD 'giant strength'  46  27   4   1          0          0
+AffD 'stone skin'  43  26 -40  17          0          0
+AffD 'shield'  32   4 -20  17          0          0
 End
 
 #O
@@ -3500,36 +3502,6 @@ ExDe superior signet draga magic provenance~ a Superior signet of Draga, item le
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  48
-Cost 367344
-Cond 100
-Repd 0
-Val  48 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  48
-Cost 367344
-Cond 100
-Repd 0
-Val  48 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name fine sandals common~
@@ -3647,6 +3619,44 @@ Affect -1 49 -1 34 13 0 0
 ExDe stout armguards branani magic provenance~ Stout armguards of Branani, item level 49.
 Quality: magic; made for a mage.
 Found by Luciano on floor 4 of The Cinder Halls (run 36), 2026-12-15; serial 1797299258000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy armguards common~
+ShD  Sturdy armguards~
+Desc Sturdy armguards lie here.~
+Wear -1
+Lev  49
+Cost 749994
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy armguards common provenance~ Sturdy armguards, item level 49.
+Quality: common; made for a mage.
+Found by Luciano on floor 4 of The Cinder Halls (run 36), 2026-12-15; serial 1797299444000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name superior kite shield devota magic~
+ShD  a Superior kite shield of Devota~
+Desc A Superior kite shield of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 1499988
+Cond 100
+Repd 0
+Affect -1 49 -1 26 12 0 0
+Affect -1 49 -1 2 4 0 0
+ExDe superior kite shield devota magic provenance~ a Superior kite shield of Devota, item level 49.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Cinder Halls (run 36), 2026-12-15; serial 1797299444001.
 ~
 End
 
