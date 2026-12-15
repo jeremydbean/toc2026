@@ -58925,3 +58925,9 @@
 1797299478	laid	-	0	0	-	1419	herb	39	a chervil leaf	19159	rome.are	scatter
 1797299492	census	-	0	0	-	herbs=110/150 components=58/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=32 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=17 secs=900
 1797299492	tutorial	-	0	0	-	shown move=0 sign=0 consider=0 item=0 wear=0 fight=0 kill=0 death=0 level=0 walkto=0 guild=0 guild-remind=0 guild-auto=0 pkill=0 door=1 hunger=0 stash=0 quest=0 help=0 oracle=0 diploma=0	next=0 on=0 off=0 completed=0 school=0
+1797299537	laid	-	0	0	-	1420	herb	38	a foxglove flower	18140	icekeep.are	scatter
+1797299537	cmd	Luciano	49	40253	dungeon.are	sleeping	82	0	-	restore	self		-	-
+1797299538	cmd	Luciano	49	40253	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797299539	cmd	Luciano	49	40254	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.	-	+
+1797299540	cmd	Luciano	49	40255	dungeon.are	standing	100	0	-	north		A cinder-strewn gallery //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797299541	cmd	Luciano	49	40255	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Ashwife Morra! [-82]	-	-
