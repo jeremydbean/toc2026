@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368882
+LogO 1797368947
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 11657
+Plyd 11722
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368882
+LastOut  1797368947
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -155,7 +155,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 206 729 184
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -208,10 +208,10 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'giant strength'   9   1   2  19          0          0
-AffD 'giant strength'  13   1   1   1          0          0
-AffD 'sanctuary'  29  40   0   0        128          0
-AffD 'haste'  29  40   3   2    2097152          0
+AffD 'giant strength'   9   0   2  19          0          0
+AffD 'giant strength'  13   0   1   1          0          0
+AffD 'sanctuary'  29  39   0   0        128          0
+AffD 'haste'  29  39   3   2    2097152          0
 End
 
 #O
@@ -221,7 +221,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 3 0 0
+Val  0 0 2 0 0
 End
 
 #O
