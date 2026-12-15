@@ -32164,3 +32164,9 @@
 1797372241	cmd	DaBot	18	40237	dungeon.are	standing	84	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.	-	+
 1797372242	cmd	DaBot	18	40237	dungeon.are	standing	84	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
 1797372243	cmd	DaBot	18	40237	dungeon.are	standing	84	0	-	kill	foe	Your slash devastates the giant zombie! [-29] // Your slash devastates the giant zombie! [-30] // Your slash hits the giant zombie. [-12]	-	+
+1797372258	got	DaBot	18	40237	dungeon.are	39830	a Cracked cape	armor	18	91872	autoloot	corpse of the giant zombie
+1797372258	got	DaBot	18	40237	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of the giant zombie
+1797372258	coin	DaBot	18	40237	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	4308080
+1797372258	coin	DaBot	18	40237	dungeon.are	+40	loot	(violence)	corpse of the giant zombie	4308120
+1797372258	cmd	DaBot	18	40237	dungeon.are	standing	71	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (10/27 cleared), 86 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.4 levels (cap 0), 6823 experience, 455 quest points.	-	+
+1797372259	cmd	DaBot	18	40237	dungeon.are	standing	71	0	-	kill	foe	The giant zombie dodges your attack. // Your slash *** DEMOLISHES *** the giant zombie! [-58] // The giant zombie parries your attack.	-	-
