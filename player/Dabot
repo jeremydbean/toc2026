@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378020
+LogO 1797378090
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 20795
+Plyd 20865
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 41 1797376009 0 0 889
 DRenown 204 204 0 20802 114 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  227 376 1127 1127 250 250
+HMV  314 376 991 1127 250 250
 NewGold 29
 NewPlat 14
 NewCopp 3867
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378020
+LastOut  1797378090
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2576
-Exp  52862
+Exp  52852
 Act  66812
 AfBy 2097152
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 368 1127 250
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,7 +235,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  22   1   3   2    2097152          0
+AffD 'haste'  22   0   3   2    2097152          0
 End
 
 #O
@@ -2149,21 +2149,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  22
-Cost 112288
-Cond 100
-Repd 0
-Val  22 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name plain boots common~
@@ -2180,21 +2165,6 @@ ExDe plain boots common provenance~ Plain boots, item level 22.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375249000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  22
-Cost 112288
-Cond 100
-Repd 0
-Val  22 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
@@ -2322,21 +2292,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  23
-Cost 117392
-Cond 100
-Repd 0
-Val  23 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a mana draught~
 Desc A mana draught lies here.~
@@ -2432,36 +2387,6 @@ ExDe plain cuff common provenance~ a Plain cuff, item level 23.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375718000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
