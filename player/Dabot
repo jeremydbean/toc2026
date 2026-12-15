@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797379010
+LogO 1797379068
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 21785
+Plyd 21843
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 320 358 28
-MeleeRatio 1482 358
+SkillDamage 313 360 28
+MeleeRatio 1454 360
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  378 402 492 1198 262 262
+HMV  402 402 407 1198 262 262
 NewGold 24
 NewPlat 27
-NewCopp 1978
+NewCopp 2100
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 387
+AchKills 389
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797379010
+LastOut  1797379068
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  57226
+Exp  57426
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 394 1198 262
-Cond 0 30 30
+Cond 0 29 29
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,9 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  28   6   0   0        128          0
-AffD 'poison'  27   0   0   0          0          0
-AffD 'haste'  26   4   3   2    2097152          0
+AffD 'sanctuary'  28   5   0   0        128          0
+AffD 'haste'  26   3   3   2    2097152          0
 End
 
 #O
@@ -1973,21 +1972,6 @@ Cond 100
 Repd 0
 Val  23 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
