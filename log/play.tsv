@@ -32529,3 +32529,12 @@
 1797373252	cmd	DaBot	21	40299	dungeon.are	standing	77	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (20/23 cleared), 70 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
 1797373254	cmd	DaBot	21	40300	dungeon.are	standing	77	0	-	north		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797373255	cmd	DaBot	21	40300	dungeon.are	standing	77	0	-	south		The dark apparition lunges into your path before you can get away! // You parry the dark apparition's attack.	-	-
+1797373267	coin	DaBot	21	40300	dungeon.are	+1	loot	autoloot	corpse of the dark apparition	5417333
+1797373267	coin	DaBot	21	40300	dungeon.are	+42	loot	(violence)	corpse of the dark apparition	5417375
+1797373267	cmd	DaBot	21	40300	dungeon.are	standing	54	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (21/25 cleared), 69 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373269	cmd	DaBot	21	40299	dungeon.are	standing	54	0	-	south		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797373270	cmd	DaBot	21	40299	dungeon.are	standing	54	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797373272	cmd	DaBot	21	40299	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797373274	cmd	DaBot	21	40300	dungeon.are	standing	95	0	-	north		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797373275	cmd	DaBot	21	40300	dungeon.are	standing	95	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797373277	cmd	DaBot	21	40300	dungeon.are	standing	95	0	-	kill	foe	The dark apparition parries your attack. // The dark apparition dodges your attack. // The dark apparition dodges your attack.	-	-
