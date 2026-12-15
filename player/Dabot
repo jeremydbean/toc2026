@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797373088
+LogO 1797373146
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 15863
+Plyd 15921
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 227 20
-MeleeRatio 1512 227
+SkillDamage 4 229 20
+MeleeRatio 1493 229
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  195 280 907 915 214 214
+HMV  187 280 915 915 214 214
 NewGold 30
 NewPlat 4
-NewCopp 1534
+NewCopp 1625
 NewSilv 7071
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 256
+AchKills 258
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -101,7 +101,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797373088
+LastOut  1797373146
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -113,7 +113,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  41512
+Exp  41804
 Act  66812
 Comm 24576
 Mounted 0
@@ -147,10 +147,10 @@ Trai 26
 Tutorial 1 1615679
 TutSchool 1
 Save  -2
-Alig  -504
+Alig  -539
 Hit   4
 Dam   9
-ACs 77 77 77 77
+ACs 76 76 76 76
 Attr 13 13 13 13 13 9
 AMod 4 10 10 0 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -160,7 +160,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 280 912 214
-Cond 0 30 30
+Cond 0 29 29
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -626,7 +626,7 @@ Name bonecharm pendant rare~
 ShD  Bonecharm, a pendant~
 Desc Bonecharm, a pendant lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  10
 Cost 204160
 Cond 95
@@ -1502,21 +1502,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a mana draught~
 Desc A mana draught lies here.~
@@ -1596,36 +1581,6 @@ ExDe rusted gauntlets junk provenance~ Rusted gauntlets, item level 16.
 Quality: junk; made for a mage.
 Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369309000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
@@ -1913,7 +1868,7 @@ Nest 0
 Name moth-eaten torc junk~
 ShD  a Moth-eaten torc~
 Desc A Moth-eaten torc lies here.~
-Wear -1
+Wear 3
 Lev  17
 Cost 86768
 Cond 100
@@ -2980,6 +2935,45 @@ Cond 100
 Repd 0
 Val  20 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy vambraces common~
+ShD  Sturdy vambraces~
+Desc Sturdy vambraces lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 20.
+Quality: common; made for a thief.
+Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797373114000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name grim torc magic~
+ShD  a Grim torc~
+Desc A Grim torc lies here.~
+ExtF 64
+Wear -1
+Lev  20
+Cost 408320
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 20 -1 2 19 0 0
+ExDe grim torc magic provenance~ a Grim torc, item level 20.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797373114001.
+~
 End
 
 #END
