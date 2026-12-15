@@ -31650,3 +31650,19 @@
 1797369408	cmd	DaBot	16	40162	dungeon.are	standing	71	0	-	north		A low vaulted crypt //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797369409	cmd	DaBot	16	40162	dungeon.are	standing	71	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797369411	cmd	DaBot	16	40162	dungeon.are	standing	71	0	-	kill	foe	Your slash scratches a champion dark apparition. [-2] // Your slash grazes a champion dark apparition. [-7] // Your slash grazes a champion dark apparition. [-6]	-	+
+1797369429	got	DaBot	16	40162	dungeon.are	39831	a Plain girdle	armor	16	81664	autoloot	corpse of a champion dark apparition
+1797369429	got	DaBot	16	40162	dungeon.are	39838	a scroll of plain sight	scroll	16	40832	autoloot	corpse of a champion dark apparition
+1797369429	coin	DaBot	16	40162	dungeon.are	+1	loot	autoloot	corpse of a champion dark apparition	4050233
+1797369429	coin	DaBot	16	40162	dungeon.are	+36	loot	(violence)	corpse of a champion dark apparition	4050269
+1797369429	cmd	DaBot	16	40162	dungeon.are	standing	68	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (23/24 cleared), 133 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A stair going down, 4 rooms away: head south fro	-	+
+1797369430	cmd	DaBot	16	40162	dungeon.are	standing	68	0	-	kill	foe	The putrid zombie dodges your attack. // Your slash mauls the putrid zombie. [-21] // Your slash devastates the putrid zombie! [-31]	-	+
+1797369435	level	DaBot	17	40162	dungeon.are	16	17	W	0	34071	297	(violence)
+1797369435	got	DaBot	17	40162	dungeon.are	39832	a Moth-eaten cuff	armor	17	86768	autoloot	corpse of the putrid zombie
+1797369435	got	DaBot	17	40162	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the putrid zombie
+1797369435	coin	DaBot	17	40162	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	4050270
+1797369435	coin	DaBot	17	40162	dungeon.are	+28	loot	(violence)	corpse of the putrid zombie	4050298
+1797369435	cmd	DaBot	17	40162	dungeon.are	standing	63	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (24/24 cleared), 133 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A stair going down, 4 rooms away: head south fro	-	+
+1797369435	cmd	DaBot	17	40162	dungeon.are	standing	63	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: lure                 25 mana   // Level 16: infravision          33 mana  	-	+
+1797369436	cmd	DaBot	17	40167	dungeon.are	standing	63	0	-	south		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797369437	cmd	DaBot	17	40174	dungeon.are	standing	63	0	-	south		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369439	cmd	DaBot	17	40169	dungeon.are	standing	63	0	-	west		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
