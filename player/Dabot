@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797359604
+LogO 1797359650
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2379
+Plyd 2425
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 55 9
-MeleeRatio 1122 55
+SkillDamage 4 56 9
+MeleeRatio 1050 56
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  87 120 264 513 148 148
+HMV  90 120 266 513 148 148
 NewGold 1
 NewPlat 0
-NewCopp 133
+NewCopp 158
 NewSilv 79
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 64
+AchKills 65
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -88,7 +88,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797359604
+LastOut  1797359650
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -100,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 592
-Exp  19305
+Exp  19450
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 120 513 148
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -218,8 +218,8 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  23  22   3   2    2097152          0
-AffD 'sanctuary'  22  22   0   0        128          0
+AffD 'haste'  23  21   3   2    2097152          0
+AffD 'sanctuary'  21  21   0   0        128          0
 End
 
 #O
@@ -229,7 +229,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 160 0 0
+Val  0 0 159 0 0
 End
 
 #O
@@ -862,6 +862,16 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #END
