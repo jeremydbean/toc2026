@@ -30484,3 +30484,7 @@
 1797362438	laid	-	0	0	-	1029	herb	39	a chervil leaf	7070	sewer.are	scatter
 1797362438	laid	-	0	0	-	1030	herb	47	a sprig of saffron	7105	sewer.are	scatter
 1797362438	laid	-	0	0	-	1031	component	59	a patch of lycanthrope fur	5739	mid_ruin.are	scatter
+1797362565	laid	-	0	0	-	1032	component	84	a vial of froghemoth saliva	4349	dresden.are	scatter
+1797362566	cmd	DaBot	11	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797362567	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797362569	cmd	DaBot	11	40035	dungeon.are	fighting	100	0	fight	kill	foe	You do the best you can!	-	-
