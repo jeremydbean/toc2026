@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797359890
+LogO 1797359927
 Vers 4
 Prom ~
 Race human~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ~
 FeatUsed 66
-FeatHint 544
+FeatHint 800
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 2
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 2665
+Plyd 2702
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 60 9
-MeleeRatio 1200 60
+SkillDamage 4 61 10
+MeleeRatio 1162 61
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  95 143 272 552 148 154
+HMV  97 143 274 552 154 154
 NewGold 1
 NewPlat 0
-NewCopp 219
+NewCopp 262
 NewSilv 79
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 68
+AchKills 70
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797359890
+LastOut  1797359927
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 592
-Exp  20107
+Exp  20207
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -149,7 +149,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 549 154
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -219,8 +219,8 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  21  18   3   2    2097152          0
-AffD 'sanctuary'  20  18   0   0        128          0
+AffD 'haste'  20  17   3   2    2097152          0
+AffD 'sanctuary'  20  17   0   0        128          0
 End
 
 #O
@@ -230,7 +230,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 156 0 0
+Val  0 0 155 0 0
 End
 
 #O
@@ -934,6 +934,65 @@ Cond 100
 Repd 0
 Val  9 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name bonecharm pendant rare~
+ShD  Bonecharm, a pendant~
+Desc Bonecharm, a pendant lies here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 204160
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+ExDe bonecharm pendant rare provenance~ Bonecharm, a pendant, item level 10.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359890000.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name superior greaves magic~
+ShD  Superior greaves~
+Desc Superior greaves lie here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe superior greaves magic provenance~ Superior greaves, item level 10.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359921000.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #END
