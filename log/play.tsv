@@ -56458,3 +56458,10 @@
 1797293344	item	Trentlin	54	39800	dungeon.are	39832	a Keen cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
 1797293344	coin	Trentlin	54	39800	dungeon.are	+29203416	other	salvage	-	23369557000
 1797293344	cmd	Trentlin	54	39800	dungeon.are	standing	89	0	-	salvage	cuff	Mirabel breaks a Keen cuff down at her bench. // 1 piece: 29p 20g 34s 16c.	-	-
+1797293348	cmd	Trentlin	54	39800	dungeon.are	standing	89	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797293350	cmd	Trentlin	54	39800	dungeon.are	standing	89	0	-	drop	tri	You can't let go of the first Triforce shard (it is bound or cursed; REMOVE CURSE lifts a curse).	-	-
+1797293358	cmd	Trentlin	54	39800	dungeon.are	standing	89	0	-	help	bound	No help on that word.  Did you mean: SOUND?	-	-
+1797293365	cmd	Trentlin	54	39800	dungeon.are	standing	89	0	-	put	triforce pack	You can't let go of the first Triforce shard.	-	-
+1797293368	sightings	Trentlin	54	39800	dungeon.are	mob	39801:1/0/0 39800:1/0/0 39810:24/22/10 39811:1/1/1
+1797293368	sightings	Trentlin	54	39800	dungeon.are	item	14:1/0 39823:1/0 16:4/0 13:2/0 12:1/0 17:1/0 39837:2/0 39826:1/0 39822:1/0
+1797293368	session	Trentlin	54	39800	dungeon.are	quit	1064s	+0 levels	+5046 exp	+262815831 copper	22 kills	0 deaths	0 quests	293 commands	5 refused	coin: loot 131p 40g 4s 59c, other 131p 41g 53s 72c	spent on: none	exp: dungeon +5056, flee -10
