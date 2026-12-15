@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797372852
+LogO 1797372908
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 15627
+Plyd 15683
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 221 20
-MeleeRatio 1641 221
+SkillDamage 4 223 20
+MeleeRatio 1540 223
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  243 280 891 915 214 214
+HMV  226 280 895 915 214 214
 NewGold 30
 NewPlat 4
-NewCopp 1272
+NewCopp 1358
 NewSilv 2988
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 250
+AchKills 252
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -101,7 +101,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797372852
+LastOut  1797372908
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -113,7 +113,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  40870
+Exp  41089
 Act  66812
 Comm 24576
 Mounted 0
@@ -147,12 +147,12 @@ Trai 26
 Tutorial 1 1615679
 TutSchool 1
 Save  -2
-Alig  -391
-Hit   5
-Dam   8
+Alig  -417
+Hit   4
+Dam   9
 ACs 77 77 77 77
 Attr 13 13 13 13 13 9
-AMod 5 10 10 0 10 0
+AMod 4 10 10 0 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -160,7 +160,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 280 912 214
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -240,7 +240,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 98
+Cond 93
 Repd 1
 End
 
@@ -1216,7 +1216,7 @@ Name keen greaves bear magic~
 ShD  Keen greaves of the Bear~
 Desc Keen greaves of the Bear lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  14
 Cost 142912
 Cond 100
@@ -2889,6 +2889,57 @@ ExDe grim circlet bear magic provenance~ a Grim circlet of the Bear, item level 
 Quality: magic; made for a warrior.
 Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797372796000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name thornguard legguards rare~
+ShD  Thornguard legguards~
+Desc Thornguard legguards lie here.~
+ExtF 64
+Wear 7
+Lev  20
+Cost 816640
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 20 -1 1 19 0 0
+ExDe thornguard legguards rare provenance~ Thornguard legguards, item level 20.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797372859000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
