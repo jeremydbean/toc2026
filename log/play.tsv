@@ -31388,3 +31388,31 @@
 1797368625	item	DaBot	15	40107	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797368625	cmd	DaBot	15	39800	dungeon.are	standing	67	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797368625	cmd	DaBot	15	39800	dungeon.are	standing	67	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797368630	item	DaBot	15	39800	dungeon.are	39824	a Plain helm	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39824	a Fine helm	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39830	a Sturdy cape	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39823	a Keen robe of Valhalla	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39832	a Sound cuff	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39823	a Superior hauberk of Draga	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39831	a belt	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39832	a bracer	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39827	Rusted gloves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39834	an amulet of the Ox	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39824	a Cracked helm	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39831	a Plain sash	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39822	fist wraps of Draga	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39825	Cracked leggings	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39832	a Plain bracer	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39825	Superior leggings of the Oak	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39829	a Sturdy shield	type=armor level=10 worn=0 nested=0 timer=0 cond=90 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39820	a Frayed war axe	type=weapon level=10 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39823	a Grim hauberk of Breas	type=armor level=9 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39827	Plain gauntlets	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	item	DaBot	15	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797368630	coin	DaBot	15	39800	dungeon.are	+1651754	other	salvage	-	3819859
+1797368630	cmd	DaBot	15	39800	dungeon.are	standing	67	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 22 pieces: 1p 65g 17s 54c.	-	-
+1797368630	cmd	DaBot	15	39800	dungeon.are	standing	67	0	-	dungeon		You are not in a dungeon.  You may start another in 6 minutes. // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 153 (63 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
+1797368631	cmd	DaBot	15	39800	dungeon.are	standing	67	0	-	sleep		You go to sleep.	-	-
+1797368636	cmd	DaBot	15	39800	dungeon.are	sleeping	67	0	-	inventory		You are carrying: // ( 7) a chipped ruby // (23) a pale mana draught	-	+
+1797368643	cmd	DaBot	15	39800	dungeon.are	sleeping	67	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Battleworn ring	-	+
