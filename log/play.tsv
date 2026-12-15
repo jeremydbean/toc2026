@@ -31599,3 +31599,21 @@
 1797369300	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	west		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
 1797369301	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
 1797369303	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	kill	foe	Your slash DISMEMBERS the blue bat! [-46] // Your slash injures the blue bat. [-14] // Your slash MUTILATES the blue bat! [-38]	-	+
+1797369309	got	DaBot	16	40169	dungeon.are	39827	Rusted gauntlets	armor	16	81664	autoloot	corpse of the blue bat
+1797369309	got	DaBot	16	40169	dungeon.are	39837	a healing draught	potion	16	40832	autoloot	corpse of the blue bat
+1797369309	coin	DaBot	16	40169	dungeon.are	+1	loot	autoloot	corpse of the blue bat	3820467
+1797369309	coin	DaBot	16	40169	dungeon.are	+32	loot	(violence)	corpse of the blue bat	3820499
+1797369309	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (18/24 cleared), 135 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369310	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	kill	foe	The putrid zombie dodges your attack. // Your slash grazes the putrid zombie. [-8] // The putrid zombie parries your attack.	-	+
+1797369321	got	DaBot	16	40169	dungeon.are	39837	a healing draught	potion	16	40832	autoloot	corpse of the putrid zombie
+1797369321	coin	DaBot	16	40169	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	3820500
+1797369321	coin	DaBot	16	40169	dungeon.are	+30	loot	(violence)	corpse of the putrid zombie	3820530
+1797369321	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (19/24 cleared), 135 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369322	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	kill	foe	The blue bat parries your attack. // The blue bat parries your attack. // Your slash devastates the blue bat! [-30]	-	-
+1797369327	got	DaBot	16	40169	dungeon.are	39834	a Rusted torc	armor	16	81664	autoloot	corpse of the blue bat
+1797369327	got	DaBot	16	40169	dungeon.are	39837	a healing draught	potion	16	40832	autoloot	corpse of the blue bat
+1797369327	coin	DaBot	16	40169	dungeon.are	+1	loot	autoloot	corpse of the blue bat	3820531
+1797369327	coin	DaBot	16	40169	dungeon.are	+28	loot	(violence)	corpse of the blue bat	3820559
+1797369327	cmd	DaBot	16	40169	dungeon.are	standing	85	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (20/24 cleared), 135 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369328	cmd	DaBot	16	40171	dungeon.are	standing	85	0	-	west		A stair going down //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  A narrow	-	+
+1797369329	cmd	DaBot	16	40171	dungeon.are	standing	85	0	-	kill	foe	Your slash devastates Vorgath the Forsaken! [-30] // Your slash decimates Vorgath the Forsaken! [-26] // Your slash scratches Vorgath the Forsaken. [-3]	-	+
