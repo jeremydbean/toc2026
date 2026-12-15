@@ -31435,3 +31435,7 @@
 1797368773	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	dungeon	waive dabot	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
 1797368775	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1797368775	refused	DaBot	15	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797368790	cmd	DaBot	15	39800	dungeon.are	sleeping	100	0	-	wizhelp		132 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
+1797368819	cmd	DaBot	15	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797368820	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	dungeon	start hard	DaBot must wait 2 more minutes.	-	-
+1797368820	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
