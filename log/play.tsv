@@ -56859,3 +56859,30 @@
 1797295079	laid	-	0	0	-	1093	herb	52	an asparagus shoot	7566	astral.are	scatter
 1797295080	cmd	Luciano	46	40197	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797295081	cmd	Luciano	46	40197	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797295086	cmd	Luciano	46	40197	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797295089	cmd	Luciano	46	40197	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797295092	cmd	Luciano	46	40196	dungeon.are	standing	100	0	-	south		A hall of fused stone pillars //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797295093	cmd	Luciano	46	40196	dungeon.are	standing	100	0	-	kill	foe	A Scorched Giant dodges your attack. // A Scorched Giant parries your attack. // Your pound grazes A Scorched Giant. [-7]	-	-
+1797295096	cmd	Luciano	46	40196	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ A Scorched Giant! [-115]	-	-
+1797295099	cmd	Luciano	46	40196	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast MANGLES A Scorched Giant! [-56]	-	-
+1797295101	cmd	Luciano	46	40196	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-196]	-	-
+1797295104	cmd	Luciano	46	40196	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< A Scorched Giant! [-225]	-	-
+1797295107	cmd	Luciano	46	40196	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast wounds A Scorched Giant. [-19]	-	-
+1797295110	cmd	Luciano	46	40196	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ A Scorched Giant! [-86]	-	-
+1797295113	cmd	Luciano	46	40196	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS A Scorched Giant! [-47]	-	-
+1797295116	cmd	Luciano	46	40196	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-198]	-	-
+1797295120	got	Luciano	46	40196	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of A Scorched Giant
+1797295120	coin	Luciano	46	40196	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4815524202
+1797295120	coin	Luciano	46	40196	dungeon.are	+100	loot	cast	corpse of A Scorched Giant	4815524302
+1797295120	cmd	Luciano	46	40196	dungeon.are	fighting	88	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-264] // A Scorched Giant is DEAD!! // You receive 114 experience points.	-	+
+1797295123	cmd	Luciano	46	40196	dungeon.are	standing	88	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (5/24 cleared), 84 min left. // The stair down is in A stair going down, 1 room away: head north from here, then go DOWN. // This run: +1.5 levels (cap 6.625), 3331 experience, 108 q	-	+
+1797295123	cmd	Luciano	46	40195	dungeon.are	standing	88	0	-	east		A ledge above glowing rock //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.	-	+
+1797295124	cmd	Luciano	46	40195	dungeon.are	standing	88	0	-	cast	'acid blast' foe	Your acid blast >>> ANNIHILATES <<< An Ash Wraith! [-212]	-	-
+1797295127	cmd	Luciano	46	40195	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ash Wraith! [-124]	-	-
+1797295130	cmd	Luciano	46	40195	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ash Wraith! [-103]	-	-
+1797295133	cmd	Luciano	46	40195	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> An Ash Wraith! [-158]	-	-
+1797295136	cmd	Luciano	46	40195	dungeon.are	fighting	83	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ash Wraith! [-133]	-	-
+1797295139	cmd	Luciano	46	40195	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ash Wraith! [-119]	-	-
+1797295142	cmd	Luciano	46	40195	dungeon.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ash Wraith! [-115]	-	-
+1797295142	laid	-	0	0	-	1101	component	73	a roper's tentacle	4812	casino.are	scatter
+1797295145	cmd	Luciano	46	40195	dungeon.are	fighting	68	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ash Wraith! [-61]	-	-
