@@ -32385,3 +32385,21 @@
 1797372798	cmd	DaBot	20	40283	dungeon.are	standing	97	0	-	south		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
 1797372800	cmd	DaBot	20	40283	dungeon.are	standing	97	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
 1797372802	cmd	DaBot	20	40284	dungeon.are	standing	97	0	-	north		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797372803	cmd	DaBot	20	40284	dungeon.are	standing	97	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797372805	cmd	DaBot	20	40284	dungeon.are	standing	97	0	-	kill	foe	Your slash DISEMBOWELS the putrid zombie! [-43] // The putrid zombie dodges your attack. // Your slash MASSACRES the putrid zombie! [-50]	-	-
+1797372814	coin	DaBot	20	40284	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	4599952
+1797372814	coin	DaBot	20	40284	dungeon.are	+40	loot	(violence)	corpse of the putrid zombie	4599992
+1797372814	cmd	DaBot	20	40284	dungeon.are	standing	79	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (4/23 cleared), 77 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797372815	cmd	DaBot	20	40284	dungeon.are	standing	79	0	-	kill	foe	Your slash wounds the wraith. [-20] // Your slash devastates the wraith! [-30] // Your slash misses the wraith. [-0]	-	-
+1797372826	cmd	DaBot	20	40283	dungeon.are	fighting	56	0	fight	flee		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797372827	cmd	DaBot	20	40283	dungeon.are	standing	56	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (4/23 cleared), 77 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797372828	cmd	DaBot	20	40283	dungeon.are	standing	56	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797372829	cmd	DaBot	20	40284	dungeon.are	standing	90	0	-	north		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797372835	coin	DaBot	20	40284	dungeon.are	+1	loot	autoloot	corpse of the wraith	4599993
+1797372835	coin	DaBot	20	40284	dungeon.are	+40	loot	(violence)	corpse of the wraith	4600033
+1797372835	cmd	DaBot	20	40284	dungeon.are	standing	78	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (5/23 cleared), 76 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797372836	cmd	DaBot	20	40284	dungeon.are	standing	78	0	-	kill	foe	Your slash wounds the wraith. [-19] // Your slash MUTILATES the wraith! [-37]	-	-
+1797372844	coin	DaBot	20	40284	dungeon.are	+1	loot	autoloot	corpse of the wraith	4600034
+1797372844	coin	DaBot	20	40284	dungeon.are	+38	loot	(violence)	corpse of the wraith	4600072
+1797372844	cmd	DaBot	20	40284	dungeon.are	standing	81	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (6/23 cleared), 76 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797372845	cmd	DaBot	20	40285	dungeon.are	standing	81	0	-	east		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
