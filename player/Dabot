@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797344132
+LogO 1797344190
 Vers 4
 Prom ~
 Race human~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 623
+Plyd 681
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 14 6
-MeleeRatio 1123 14
+SkillDamage 4 16 6
+MeleeRatio 1078 16
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
-DRenown 4 4 0 20802 4 0 0 0 0 20802 2972 0 6 1 0 1 5 1 2 25 20 11 4 0 -
-HMV  70 77 196 407 104 130
+DRenown 4 4 0 20802 4 0 0 0 0 20802 2972 0 6 1 0 1 5 1 2 25 23 11 4 0 -
+HMV  68 77 197 407 109 130
 NewGold 0
 NewPlat 0
-NewCopp 171
+NewCopp 203
 NewSilv 15
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 20
+AchKills 23
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -70,7 +70,7 @@ Achv funny-sleepwalk 1797343658
 AchCount dungeon-floors 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797344132
+LastOut  1797344190
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -82,7 +82,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 213
-Exp  12421
+Exp  12818
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -130,7 +130,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 77 407 130
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -183,9 +183,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'   4  17 -20  17          0          0
-AffD 'sanctuary'  29  52   0   0        128          0
-AffD 'haste'  30  52   3   2    2097152          0
+AffD 'armor'   4  16 -20  17          0          0
+AffD 'sanctuary'  29  51   0   0        128          0
+AffD 'haste'  29  51   3   2    2097152          0
 End
 
 #O
@@ -195,7 +195,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 190 0 0
+Val  0 0 189 0 0
 End
 
 #O
@@ -417,6 +417,39 @@ Val  1 1 1 1 0
 ExDe plain cuff common provenance~ a Plain cuff, item level 6.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797344114000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound cuff common~
+ShD  a Sound cuff~
+Desc A Sound cuff lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sound cuff common provenance~ a Sound cuff, item level 6.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344174000.
 ~
 End
 
