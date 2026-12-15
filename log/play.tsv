@@ -34331,3 +34331,26 @@
 1797378816	item	DaBot	28	40201	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797378816	cmd	DaBot	28	40201	dungeon.are	fighting	100	0	fight	cast	harm	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-68]	-	-
 1797378819	cmd	DaBot	28	40201	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-42]	-	-
+1797378822	cmd	DaBot	28	40201	dungeon.are	fighting	100	0	fight	cast	harm	Your harm spell wounds an Orgeem Imp. [-17]	-	-
+1797378823	coin	DaBot	28	40201	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	27248307
+1797378823	coin	DaBot	28	40201	dungeon.are	+54	loot	(violence)	corpse of an Orgeem Imp	27248361
+1797378824	cmd	DaBot	28	40201	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797378825	cmd	DaBot	28	40201	dungeon.are	standing	100	0	-	cast	harm	Cast the spell on whom?	-	-
+1797378825	cmd	DaBot	28	40201	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797378825	cmd	DaBot	28	40201	dungeon.are	standing	100	0	-	cast	harm	Cast the spell on whom?	-	-
+1797378825	cmd	DaBot	28	40201	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (15/28 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2760 experience, 0 quest points.	-	+
+1797378826	cmd	DaBot	28	40202	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797378826	cmd	DaBot	28	40202	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797378827	cmd	DaBot	28	40202	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MUTILATES an Orgeem Imp! [-37]	-	-
+1797378830	cmd	DaBot	28	40202	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797378832	cmd	DaBot	28	40202	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-41]	-	-
+1797378835	cmd	DaBot	28	40202	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-41]	-	-
+1797378838	cmd	DaBot	28	40202	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell devastates an Orgeem Imp! [-29]	-	-
+1797378841	cmd	DaBot	28	40202	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell wounds an Orgeem Imp. [-20]	-	-
+1797378841	got	DaBot	28	40202	dungeon.are	39834	a Battleworn pendant	armor	28	285824	autoloot	corpse of an Orgeem Imp
+1797378841	got	DaBot	28	40202	dungeon.are	39837	a healing draught	potion	28	142912	autoloot	corpse of an Orgeem Imp
+1797378841	coin	DaBot	28	40202	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	27248362
+1797378841	coin	DaBot	28	40202	dungeon.are	+54	loot	(violence)	corpse of an Orgeem Imp	27248416
+1797378844	cmd	DaBot	28	40202	dungeon.are	standing	93	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (16/28 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2860 experience, 0 quest points.	-	+
+1797378844	cmd	DaBot	28	40203	dungeon.are	standing	93	0	-	south		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797378844	cmd	DaBot	28	40203	dungeon.are	standing	93	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** the wraith! [-63]	-	-
