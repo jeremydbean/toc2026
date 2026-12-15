@@ -30834,3 +30834,9 @@
 1797366698	census	-	0	0	-	herbs=108/150 components=60/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1797366737	laid	-	0	0	-	1135	herb	48	an alfalfa sprout	29303	korzath2.are	scatter
 1797366737	laid	-	0	0	-	1136	component	58	some pixie dust	29100	korzath1.are	scatter
+1797366794	laid	-	0	0	-	1137	herb	43	a sprig of hyssop	13507	hell.are	scatter
+1797366794	laid	-	0	0	-	1138	component	88	a vial of green slime	5915	mid_ruin.are	scatter
+1797366795	cmd	DaBot	11	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797366796	cmd	DaBot	11	40034	dungeon.are	standing	100	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797366798	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797366799	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	kill	foe	Your slash misses a champion large, grey wolf. [-0] // Your slash misses a champion large, grey wolf. [-0]	-	-
