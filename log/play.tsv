@@ -57304,3 +57304,11 @@
 1797296105	cmd	Luciano	47	40200	dungeon.are	standing	99	0	-	west		A smoking corridor //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.  Vents in the	-	+
 1797296105	cmd	Luciano	47	40199	dungeon.are	standing	98	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A scorched tunnel	-	+
 1797296105	cmd	Luciano	47	40198	dungeon.are	standing	98	0	-	south		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1797296105	cmd	Luciano	47	40197	dungeon.are	standing	98	0	-	south		A stair going down //   The walls are streaked with soot in the shape of reaching hands.  Old // chains hang from the walls, their links fused together by heat.  Steps of	-	+
+1797296106	laid	-	0	0	-	1154	herb	46	a juniper berry	6336	arac.are	scatter
+1797296106	laid	-	0	0	-	1155	herb	53	a huckleberry	6303	arac.are	scatter
+1797296108	cmd	Luciano	47	40220	dungeon.are	standing	99	1	-	down		Found for you: a Sturdy ring. // Not an upgrade: -4% toughness over a Stout signet of Breas. // Found for you: a Warding girdle.	-	+
+1797296108	cmd	Luciano	47	40220	dungeon.are	standing	99	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797296113	cmd	Luciano	47	40221	dungeon.are	standing	99	0	-	east		A forgotten fire shrine //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.  A shrine of pale stone glows here,	-	+
+1797296114	cmd	Luciano	47	40221	dungeon.are	standing	99	0	-	kill	foe	The Great Red Dragon parries your attack. // The Great Red Dragon parries your attack. // Your pound decimates the Great Red Dragon! [-27]	-	+
+1797296117	cmd	Luciano	47	40221	dungeon.are	fighting	99	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-235]	-	-
