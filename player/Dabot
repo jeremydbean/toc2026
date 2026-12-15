@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797363360
+LogO 1797363437
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 6135
+Plyd 6212
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 90 11
-MeleeRatio 1218 90
+SkillDamage 4 91 11
+MeleeRatio 1341 91
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
@@ -42,7 +42,7 @@ DMastery void 1
 HMV  168 168 585 585 160 160
 NewGold 1
 NewPlat 0
-NewCopp 910
+NewCopp 933
 NewSilv 3168
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 99
+AchKills 100
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -61,6 +61,7 @@ AchTriforce 0
 Achv level-5 1797343638
 Achv level-10 1797359890
 Achv first-kill 1797343679
+Achv hundred-kills 1797363396
 Achv well-rested 1797359060
 Achv visit-mud-school 1797343526
 Achv mastered-1 1797343611
@@ -89,7 +90,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797363360
+LastOut  1797363437
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +102,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 979
-Exp  23149
+Exp  23209
 Act  65788
 Comm 24576
 Mounted 0
@@ -141,13 +142,13 @@ ACs 82 82 82 82
 Attr 13 13 13 13 13 9
 AMod 0 10 10 0 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
-Titl  is a testing bot. [*AFK*]~
+Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
 HMVP 147 585 160
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -209,7 +210,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 98 0 0
+Val  0 0 97 0 0
 End
 
 #O
@@ -1204,6 +1205,60 @@ Repd 0
 ExDe cracked pendant junk provenance~ a Cracked pendant, item level 10.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797360527001.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name plain hood common~
+ShD  a Plain hood~
+Desc A Plain hood lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain hood common provenance~ a Plain hood, item level 11.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797363396000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine pendant common~
+ShD  a Fine pendant~
+Desc A Fine pendant lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+ExDe fine pendant common provenance~ a Fine pendant, item level 11.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797363396001.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name cracked shield junk~
+ShD  a Cracked shield~
+Desc A Cracked shield lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked shield junk provenance~ a Cracked shield, item level 11.
+Quality: junk; made for a mage.
+Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797363396002.
 ~
 End
 
