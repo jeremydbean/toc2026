@@ -1011,7 +1011,8 @@ function AP:on_room(data)
       local low = data.name:lower()
       if string.find(low, "healing room", 1, true) then
         self.kinds[num] = "healing"
-      elseif string.find(low, "stair going down", 1, true) then
+      elseif string.find(low, "going down", 1, true)
+          or string.find(low, "stair of floating stones", 1, true) then
         self.kinds[num] = "stairs"
       end
     end
@@ -1155,6 +1156,9 @@ function AP:line(text)
       or has(text, "The warden opens the stair down") then
     self.cleared = true
     self.stair_blocked = false
+    if has(text, "With the guardian fallen") and self:in_dungeon() and self.room then
+      self.kinds[self.room] = "stairs"
+    end
     if self.floor and self.floors and self.floor &lt; self.floors then
       self:say("stair open: heading down.")
     end
