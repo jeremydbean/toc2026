@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368415
+LogO 1797368482
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 11190
+Plyd 11257
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 125 14
-MeleeRatio 1396 125
+SkillDamage 4 128 14
+MeleeRatio 1357 128
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 139 139 0 20802 49 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 1 -
 DMastery void 1
-HMV  138 202 607 692 166 178
+HMV  143 202 610 692 170 178
 NewGold 41
 NewPlat 1
-NewCopp 992
+NewCopp 1120
 NewSilv 5424
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 146
+AchKills 151
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368415
+LastOut  1797368482
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1174
-Exp  28465
+Exp  29208
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 191 692 178
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -205,10 +205,11 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'giant strength'  12   9   2  19          0          0
-AffD 'giant strength'  13   9   1   1          0          0
-AffD 'sanctuary'  29  48   0   0        128          0
-AffD 'haste'  29  48   3   2    2097152          0
+AffD 'poison'  14   1   0   0          0          0
+AffD 'giant strength'  12   8   2  19          0          0
+AffD 'giant strength'  13   8   1   1          0          0
+AffD 'sanctuary'  29  47   0   0        128          0
+AffD 'haste'  29  47   3   2    2097152          0
 End
 
 #O
@@ -218,7 +219,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 11 0 0
+Val  0 0 10 0 0
 End
 
 #O
@@ -1472,6 +1473,53 @@ Cond 100
 Repd 0
 Val  14 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound cuff common~
+ShD  a Sound cuff~
+Desc A Sound cuff lies here.~
+Wear -1
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+ExDe sound cuff common provenance~ a Sound cuff, item level 14.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368444000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #O
