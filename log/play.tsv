@@ -34354,3 +34354,19 @@
 1797378844	cmd	DaBot	28	40202	dungeon.are	standing	93	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (16/28 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2860 experience, 0 quest points.	-	+
 1797378844	cmd	DaBot	28	40203	dungeon.are	standing	93	0	-	south		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
 1797378844	cmd	DaBot	28	40203	dungeon.are	standing	93	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** the wraith! [-63]	-	-
+1797378847	cmd	DaBot	28	40203	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the wraith! [-63]	-	-
+1797378850	cmd	DaBot	28	40203	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the wraith! [-82]	-	-
+1797378850	got	DaBot	28	40203	dungeon.are	39825	Moth-eaten legguards	armor	28	285824	autoloot	corpse of the wraith
+1797378850	coin	DaBot	28	40203	dungeon.are	+1	loot	autoloot	corpse of the wraith	27248417
+1797378850	coin	DaBot	28	40203	dungeon.are	+54	loot	(violence)	corpse of the wraith	27248471
+1797378853	cmd	DaBot	28	40203	dungeon.are	standing	97	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (17/28 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2960 experience, 0 quest points.	-	+
+1797378853	cmd	DaBot	28	40204	dungeon.are	standing	97	0	-	south		A cavern lit by dead stars //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797378853	cmd	DaBot	28	40205	dungeon.are	standing	97	0	-	south		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797378854	cmd	DaBot	28	40205	dungeon.are	standing	97	0	-	cast	'harm' foe	Your harm spell maims a Black Slayer! [-34]	-	-
+1797378857	cmd	DaBot	28	40205	dungeon.are	fighting	98	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797378859	cmd	DaBot	28	40205	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell devastates a Black Slayer! [-30]	-	-
+1797378862	cmd	DaBot	28	40205	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell maims a Black Slayer! [-34]	-	-
+1797378865	cmd	DaBot	28	40205	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Black Slayer! [-90]	-	-
+1797378868	cmd	DaBot	28	40205	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a Black Slayer! [-43]	-	-
+1797378871	cmd	DaBot	28	40205	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell scratches a Black Slayer. [-3]	-	-
+1797378874	cmd	DaBot	28	40205	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell scratches a Black Slayer. [-4]	-	-

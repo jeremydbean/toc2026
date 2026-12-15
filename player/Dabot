@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378816
+LogO 1797378870
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 21591
+Plyd 21645
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 82 348 28
-MeleeRatio 1575 348
+SkillDamage 193 351 28
+MeleeRatio 1526 351
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  402 402 486 1198 262 262
+HMV  396 402 464 1198 262 262
 NewGold 24
 NewPlat 27
-NewCopp 1406
+NewCopp 1571
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 377
+AchKills 380
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378816
+LastOut  1797378870
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  56226
+Exp  56526
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 394 1198 262
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,8 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  27   7   3   2    2097152          0
-AffD 'sanctuary'  26   1   0   0        128          0
+AffD 'haste'  26   6   3   2    2097152          0
+AffD 'sanctuary'  26   0   0   0        128          0
 End
 
 #O
@@ -2580,21 +2580,6 @@ ExDe rusted glaive junk provenance~ a Rusted glaive, item level 27.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2646,21 +2631,6 @@ ExDe rusted armguards junk provenance~ Rusted armguards, item level 28.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  28
-Cost 142912
-Cond 100
-Repd 0
-Val  28 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39831
 Nest 0
 Name warding belt magic~
@@ -2677,6 +2647,57 @@ Affect -1 28 -1 -7 17 0 0
 ExDe warding belt magic provenance~ a Warding belt, item level 28.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378811000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name battleworn pendant junk~
+ShD  a Battleworn pendant~
+Desc A Battleworn pendant lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe battleworn pendant junk provenance~ a Battleworn pendant, item level 28.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378841000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten legguards junk~
+ShD  Moth-eaten legguards~
+Desc Moth-eaten legguards lie here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 28.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378850000.
 ~
 End
 
