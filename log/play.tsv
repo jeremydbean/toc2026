@@ -32874,3 +32874,26 @@
 1797374241	cmd	DaBot	21	40281	dungeon.are	standing	100	0	-	north		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1797374242	cmd	DaBot	21	40282	dungeon.are	standing	100	0	-	north		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
 1797374243	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	west		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
+1797374244	cmd	DaBot	21	40300	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797374246	cmd	DaBot	21	40299	dungeon.are	standing	100	0	-	south		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797374247	cmd	DaBot	21	40298	dungeon.are	standing	100	0	-	south		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797374248	cmd	DaBot	21	40304	dungeon.are	standing	100	0	-	south		A sealed burial vault //   Water drips from the ceiling and pools between the flagstones.  A lid // lies broken beside an open coffin, and the coffin is empty.  An	-	+
+1797374250	cmd	DaBot	21	40304	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797374250	cmd	DaBot	21	40304	dungeon.are	standing	100	0	-	get	all chest	I see nothing in the chest.	-	-
+1797374251	cmd	DaBot	21	40298	dungeon.are	standing	100	0	-	north		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797374253	cmd	DaBot	21	40297	dungeon.are	standing	100	0	-	east		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797374254	cmd	DaBot	21	40296	dungeon.are	standing	100	0	-	south		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797374256	cmd	DaBot	21	40295	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797374257	cmd	DaBot	21	40294	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797374258	cmd	DaBot	21	40293	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797374259	cmd	DaBot	21	40292	dungeon.are	standing	100	0	-	north		The burial throne //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
+1797374264	coin	DaBot	21	40292	dungeon.are	+1	loot	autoloot	corpse of an animated skeleton	6029993
+1797374264	coin	DaBot	21	40292	dungeon.are	+42	loot	(violence)	corpse of an animated skeleton	6030035
+1797374270	coin	DaBot	21	40292	dungeon.are	+1	loot	autoloot	corpse of the shadow	6030036
+1797374270	coin	DaBot	21	40292	dungeon.are	+42	loot	(violence)	corpse of the shadow	6030078
+1797374270	cmd	DaBot	21	40292	dungeon.are	standing	85	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (25/25 cleared), 53 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797374271	cmd	DaBot	21	40292	dungeon.are	standing	85	0	-	kill	foe	Your slash *** DEMOLISHES *** a wraith! [-58] // A wraith parries your attack. // Your slash hits a wraith. [-9]	-	-
+1797374273	coin	DaBot	21	40292	dungeon.are	+1	loot	autoloot	corpse of a wraith	6030079
+1797374273	coin	DaBot	21	40292	dungeon.are	+42	loot	(violence)	corpse of a wraith	6030121
+1797374274	cmd	DaBot	21	40292	dungeon.are	standing	87	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (25/25 cleared), 53 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797374275	cmd	DaBot	21	40292	dungeon.are	standing	87	0	-	kill	foe	Your slash decimates Dunmarrow the Unburied! [-26] // Dunmarrow the Unburied parries your attack. // Dunmarrow the Unburied parries your attack.	-	+
