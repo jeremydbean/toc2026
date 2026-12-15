@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797369882
+LogO 1797369945
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 12657
+Plyd 12720
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 182 18
-MeleeRatio 1279 182
+SkillDamage 4 186 18
+MeleeRatio 1420 186
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  190 277 755 840 202 202
+HMV  179 277 759 840 197 202
 NewGold 81
 NewPlat 3
-NewCopp 1772
+NewCopp 1918
 NewSilv 4997
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 210
+AchKills 214
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797369882
+LastOut  1797369945
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -110,7 +110,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  36590
+Exp  36990
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -157,7 +157,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 251 840 202
-Cond 0 30 30
+Cond 0 29 29
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -210,10 +210,10 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  18   9   2  19          0          0
-AffD 'bless'  18   9   3  18          0          0
-AffD 'sanctuary'  25  25   0   0        128          0
-AffD 'haste'  27  25   3   2    2097152          0
+AffD 'bless'  18   8   2  19          0          0
+AffD 'bless'  18   8   3  18          0          0
+AffD 'sanctuary'  25  24   0   0        128          0
+AffD 'haste'  27  24   3   2    2097152          0
 End
 
 #O
@@ -2197,6 +2197,87 @@ Cond 100
 Repd 0
 Val  18 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name cracked sleeves junk~
+ShD  Cracked sleeves~
+Desc Cracked sleeves lie here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 18.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369924000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name bracer magic~
+ShD  a bracer~
+Desc A bracer lies here.~
+ExtF 64
+Wear -1
+Lev  18
+Cost 183744
+Cond 100
+Repd 0
+ExDe bracer magic provenance~ a bracer, item level 18.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369933000.
+~
 End
 
 #O

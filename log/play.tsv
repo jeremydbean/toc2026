@@ -31861,3 +31861,31 @@
 1797369897	cmd	DaBot	18	40191	dungeon.are	standing	66	0	-	south		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
 1797369898	cmd	DaBot	18	40208	dungeon.are	standing	66	0	-	south		A choked tomb corridor //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797369900	cmd	DaBot	18	40208	dungeon.are	standing	66	0	-	kill	foe	Your slash scratches the carrion crawler. [-1] // Your slash grazes the carrion crawler. [-8] // The carrion crawler parries your attack.	-	+
+1797369912	got	DaBot	18	40208	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of the carrion crawler
+1797369912	coin	DaBot	18	40208	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	4311506
+1797369912	coin	DaBot	18	40208	dungeon.are	+40	loot	(violence)	corpse of the carrion crawler	4311546
+1797369913	cmd	DaBot	18	40208	dungeon.are	standing	59	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (25/27 cleared), 125 min left. // The stair down is in A stair going down, 9 rooms away: head north from here, then go DOWN. // This run: +2.8 levels (cap 0), 5623 experience, 455 quest points.	-	+
+1797369914	cmd	DaBot	18	40209	dungeon.are	standing	59	0	-	south		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797369915	cmd	DaBot	18	40209	dungeon.are	standing	59	0	-	kill	foe	Your slash mauls a skeleton. [-21] // Your slash wounds a skeleton. [-18] // A skeleton dodges your attack.	-	+
+1797369924	got	DaBot	18	40209	dungeon.are	39828	Cracked sleeves	armor	18	91872	autoloot	corpse of a skeleton
+1797369924	coin	DaBot	18	40209	dungeon.are	+1	loot	autoloot	corpse of a skeleton	4311547
+1797369924	coin	DaBot	18	40209	dungeon.are	+36	loot	(violence)	corpse of a skeleton	4311583
+1797369925	cmd	DaBot	18	40209	dungeon.are	standing	59	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (26/27 cleared), 125 min left. // The stair down is in A stair going down, 10 rooms away: head north from here, then go DOWN. // This run: +2.9 levels (cap 0), 5723 experience, 455 quest points	-	+
+1797369926	cmd	DaBot	18	40210	dungeon.are	standing	59	0	-	east		A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797369927	cmd	DaBot	18	40210	dungeon.are	standing	59	0	-	kill	foe	An insubstantial ghost parries your attack. // Your slash hits An insubstantial ghost. [-12] // Your slash mauls An insubstantial ghost. [-21]	-	-
+1797369933	got	DaBot	18	40210	dungeon.are	39832	a bracer	armor	18	183744	autoloot	corpse of An insubstantial ghost
+1797369933	got	DaBot	18	40210	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of An insubstantial ghost
+1797369933	coin	DaBot	18	40210	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	4311584
+1797369933	coin	DaBot	18	40210	dungeon.are	+34	loot	(violence)	corpse of An insubstantial ghost	4311618
+1797369934	cmd	DaBot	18	40210	dungeon.are	standing	59	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (27/27 cleared), 125 min left. // The stair down is in A stair going down, 11 rooms away: head west from here, then go DOWN. // This run: +2.9 levels (cap 0), 5823 experience, 455 quest points.	-	+
+1797369935	cmd	DaBot	18	40210	dungeon.are	standing	59	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (27/27 cleared), 125 min left. // The stair down is in A stair going down, 11 rooms away: head west from here, then go DOWN. // This run: +2.9 levels (cap 0), 5823 experience, 455 quest points.	-	+
+1797369937	cmd	DaBot	18	40209	dungeon.are	standing	59	0	-	west		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797369938	cmd	DaBot	18	40208	dungeon.are	standing	59	0	-	north		A choked tomb corridor //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797369939	cmd	DaBot	18	40191	dungeon.are	standing	59	0	-	north		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1797369941	cmd	DaBot	18	40192	dungeon.are	standing	59	0	-	east		A cold embalming room //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797369942	cmd	DaBot	18	40193	dungeon.are	standing	59	0	-	east		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.	-	+
+1797369944	cmd	DaBot	18	40194	dungeon.are	standing	59	0	-	east		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369945	cmd	DaBot	18	40195	dungeon.are	standing	64	0	-	east		A sunken mourning chapel //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797369947	cmd	DaBot	18	40196	dungeon.are	standing	64	0	-	east		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797369948	cmd	DaBot	18	40197	dungeon.are	standing	64	0	-	east		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369949	cmd	DaBot	18	40201	dungeon.are	standing	64	0	-	north		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
