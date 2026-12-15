@@ -30731,3 +30731,7 @@
 1797365057	cmd	DaBot	11	40033	dungeon.are	standing	58	0	-	sleep		You go to sleep.	-	-
 1797365060	laid	-	0	0	-	1094	herb	42	a marjoram plant	9113	dylan.are	scatter
 1797365060	laid	-	0	0	-	1095	component	83	a vial of thessalhydra venom	9699	newthalo.are	scatter
+1797365094	cmd	DaBot	11	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797365095	cmd	DaBot	11	40034	dungeon.are	standing	100	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797365096	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797365104	cmd	DaBot	11	40035	dungeon.are	fighting	95	0	fight	damagenumbers		Actual Damage Numbers will appear.	-	-
