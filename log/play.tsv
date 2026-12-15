@@ -56248,3 +56248,40 @@
 1797293119	cmd	Luciano	44	40171	dungeon.are	standing	98	0	-	east		A hall of black glass //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
 1797293120	cmd	Luciano	44	40171	dungeon.are	standing	98	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-109]	-	-
 1797293123	cmd	Luciano	44	40171	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-283]	-	-
+1797293126	cmd	Luciano	44	40171	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-217]	-	-
+1797293127	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	compare	cuff	You do not have that item.	-	-
+1797293128	cmd	Luciano	44	40171	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-259]	-	-
+1797293131	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	compare	keen	You do not have that item.	-	-
+1797293131	got	Luciano	44	40171	dungeon.are	39823	a Frayed robe	armor	44	673464	autoloot	corpse of the hellhound
+1797293131	coin	Luciano	44	40171	dungeon.are	+2	loot	autoloot	corpse of the hellhound	4811442082
+1797293131	coin	Luciano	44	40171	dungeon.are	+90	loot	cast	corpse of the hellhound	4811442172
+1797293131	cmd	Luciano	44	40171	dungeon.are	fighting	98	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-235] // The hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797293132	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	inventory		You are carrying: //      a tattered dungeon map //      a clear ruby	-	+
+1797293134	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	look		A hall of painted pillars //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797293134	cmd	Luciano	44	40171	dungeon.are	standing	98	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (5/23 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 6.625), 562 experience, 0 quest points.	-	+
+1797293134	cmd	Luciano	44	40176	dungeon.are	standing	98	0	-	east		A cavern of ash //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797293135	cmd	Luciano	44	40176	dungeon.are	standing	98	0	-	east		Alas, you cannot go that way.	-	-
+1797293136	cmd	Luciano	44	40176	dungeon.are	standing	98	0	-	cast	'acid blast' foe	Your acid blast maims A Scorched Giant! [-35]	-	-
+1797293137	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	get	cuff	I see no cuff here.	-	-
+1797293138	cmd	Luciano	44	40176	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-163]	-	-
+1797293138	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	open	chest	It's already open.	-	-
+1797293141	cmd	Luciano	44	40176	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS A Scorched Giant! [-42]	-	-
+1797293141	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	look	in chest	A rune-carved chest contains: //      4380 gold coins //      (Magical) a Keen cuff	-	-
+1797293144	coin	Trentlin	54	40009	dungeon.are	+43800000	loot	get	a rune-carved chest	23150541627
+1797293144	got	Trentlin	54	40009	dungeon.are	39832	a Keen cuff	armor	54	29203416	get	a rune-carved chest
+1797293144	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	get	all chest	You get 4380 gold coins from a rune-carved chest. // (Tip: You can SALVAGE unwanted dungeon gear for materials instead of dropping or sacrificing it (HELP SALVAGE).  [HINTS OFF to silence tips]) // You get a Keen cuff from a rune-carved ch	-	+
+1797293144	cmd	Luciano	44	40176	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** A Scorched Giant! [-71]	-	-
+1797293147	cmd	Luciano	44	40176	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast MASSACRES A Scorched Giant! [-52]	-	-
+1797293149	cmd	Luciano	44	40176	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-259]	-	-
+1797293152	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	compare	cuff	A) a Keen cuff -- Magic, item level 54 // B) Wrathband, an armband -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797293152	cmd	Luciano	44	40176	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-283]	-	-
+1797293155	cmd	Luciano	44	40176	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ A Scorched Giant! [-88]	-	-
+1797293158	cmd	Luciano	44	40176	dungeon.are	fighting	93	0	fight	cast	'acid blast'	Your acid blast injures A Scorched Giant. [-15]	-	-
+1797293159	cmd	Trentlin	54	40009	dungeon.are	standing	99	0	-	remove	wrath	You stop using Wrathband, an armband.	-	-
+1797293161	cmd	Trentlin	54	40009	dungeon.are	standing	101	0	-	compare	cuff	A) a Keen cuff -- Magic, item level 54 // B) a bracer set with an amber eye, item level 40 (worn) //                        A            B	-	+
+1797293161	coin	Luciano	44	40176	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4811442174
+1797293161	coin	Luciano	44	40176	dungeon.are	+98	loot	cast	corpse of A Scorched Giant	4811442272
+1797293161	cmd	Luciano	44	40176	dungeon.are	fighting	93	1	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** A Scorched Giant! [-57] // A Scorched Giant is DEAD!! // You receive 138 experience points.	-	+
+1797293164	cmd	Luciano	44	40176	dungeon.are	standing	93	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (6/23 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 6.625), 700 experience, 0 quest points.	-	+
+1797293164	cmd	Luciano	44	40171	dungeon.are	standing	93	0	-	west		A hall of black glass //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797293165	cmd	Luciano	44	40166	dungeon.are	standing	93	0	-	west		A ruined forge //   Red light pulses dimly through cracks in the rock.  The air shimmers with // heat, and every breath burns.	-	+
