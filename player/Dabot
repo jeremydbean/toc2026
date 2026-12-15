@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368233
+LogO 1797368295
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 11008
+Plyd 11070
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 116 13
-MeleeRatio 1406 116
+SkillDamage 4 117 13
+MeleeRatio 1422 117
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 139 139 0 20802 49 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 1 -
 DMastery void 1
-HMV  143 186 601 657 157 172
+HMV  138 186 603 657 162 172
 NewGold 41
 NewPlat 1
-NewCopp 669
-NewSilv 3587
+NewCopp 732
+NewSilv 5424
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 132
+AchKills 135
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368233
+LastOut  1797368295
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1174
-Exp  26610
+Exp  26947
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 175 657 172
-Cond 0 1 1
+Cond 0 0 0
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -205,9 +205,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'  10   0   0   0          0          0
-AffD 'sanctuary'  29  51   0   0        128          0
-AffD 'haste'  29  51   3   2    2097152          0
+AffD 'sanctuary'  29  50   0   0        128          0
+AffD 'haste'  29  50   3   2    2097152          0
 End
 
 #O
@@ -217,7 +216,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 14 0 0
+Val  0 0 13 0 0
 End
 
 #O
@@ -1236,6 +1235,89 @@ ExDe cracked helm junk provenance~ a Cracked helm, item level 13.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368219000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name amulet ox magic~
+ShD  an amulet of the Ox~
+Desc An amulet of the Ox lies here.~
+ExtF 64
+Wear -1
+Lev  12
+Cost 122496
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 12 -1 1 5 0 0
+ExDe amulet ox magic provenance~ an amulet of the Ox, item level 12.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368182000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name rusted gloves junk~
+ShD  Rusted gloves~
+Desc Rusted gloves lie here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe rusted gloves junk provenance~ Rusted gloves, item level 13.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368255000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
