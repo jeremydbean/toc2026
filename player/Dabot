@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797369053
+LogO 1797369138
 Vers 4
 Prom ~
 Race human~
@@ -24,26 +24,26 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 15
+Levl 16
 Tru  70
-Plyd 11828
+Plyd 11913
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 138 15
-MeleeRatio 1442 138
+SkillDamage 4 143 15
+MeleeRatio 1281 143
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 153 153 0 20802 63 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  186 206 729 729 184 184
+HMV  173 222 729 766 183 190
 NewGold 81
 NewPlat 3
-NewCopp 162
+NewCopp 288
 NewSilv 98
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 165
+AchKills 169
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -95,7 +95,7 @@ AchCount dungeon-bosses 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797369053
+LastOut  1797369138
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -107,7 +107,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1338
-Exp  31535
+Exp  32039
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -137,24 +137,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 64
-Trai 20
+Prac 68
+Trai 22
 Tutorial 1 1615679
 TutSchool 1
 Alig  0
-Hit   3
-Dam   3
-ACs 69 69 69 69
+Hit   6
+Dam   7
+ACs 61 61 61 61
 Attr 13 13 13 13 13 9
-AMod 3 10 10 3 11 0
+AMod 3 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 206 729 184
-Cond 0 42 42
+HMVP 222 766 190
+Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -207,8 +207,10 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  28  37   0   0        128          0
-AffD 'haste'  29  37   3   2    2097152          0
+AffD 'bless'  14   9   2  19          0          0
+AffD 'bless'  14   9   3  18          0          0
+AffD 'sanctuary'  28  36   0   0        128          0
+AffD 'haste'  29  36   3   2    2097152          0
 End
 
 #O
@@ -861,7 +863,7 @@ Name champions gloves boar magic~
 ShD  Champion's gloves of the Boar~
 Desc Champion's gloves of the Boar lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  12
 Cost 122496
 Cond 100
@@ -1283,6 +1285,129 @@ Val  7 7 7 7 0
 ExDe plain gloves common provenance~ Plain gloves, item level 15.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369050000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name grim gauntlets bear magic~
+ShD  Grim gauntlets of the Bear~
+Desc Grim gauntlets of the Bear lie here.~
+ExtF 64
+Wear 9
+Lev  15
+Cost 153120
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+Affect -1 15 -1 1 1 0 0
+Affect -1 15 -1 2 19 0 0
+ExDe grim gauntlets bear magic provenance~ Grim gauntlets of the Bear, item level 15.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369081000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed circlet junk~
+ShD  a Frayed circlet~
+Desc A Frayed circlet lies here.~
+Wear -1
+Lev  15
+Cost 76560
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed circlet junk provenance~ a Frayed circlet, item level 15.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369081001.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain sandals common~
+ShD  Plain sandals~
+Desc Plain sandals lie here.~
+Wear 8
+Lev  15
+Cost 76560
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe plain sandals common provenance~ Plain sandals, item level 15.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369096000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name keen cloak hawk magic~
+ShD  a Keen cloak of the Hawk~
+Desc A Keen cloak of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  15
+Cost 153120
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 15 -1 1 18 0 0
+Affect -1 15 -1 1 18 0 0
+ExDe keen cloak hawk magic provenance~ a Keen cloak of the Hawk, item level 15.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369111000.
 ~
 End
 
