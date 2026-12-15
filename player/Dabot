@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378489
+LogO 1797378533
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 21264
+Plyd 21308
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 19 333 27
-MeleeRatio 1681 333
+SkillDamage 18 334 27
+MeleeRatio 1681 334
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  340 389 924 1162 256 256
+HMV  252 389 856 1162 256 256
 NewGold 24
 NewPlat 27
-NewCopp 560
+NewCopp 620
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 362
+AchKills 363
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378489
+LastOut  1797378533
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,9 +120,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  54558
+Exp  54826
 Act  66812
-AfBy 2097152
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -156,9 +156,9 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -2
 Alig  -1000
-Hit   2
+Hit   5
 Dam   20
-ACs 79 79 79 79
+ACs 77 77 77 77
 Attr 13 13 13 13 13 9
 AMod 3 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 381 1162 256
-Cond 0 39 39
+Cond 0 38 38
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,7 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  25   3   3   2    2097152          0
+AffD 'sanctuary'  27   6   0   0        128          0
+AffD 'haste'  24   2   3   2    2097152          0
 End
 
 #O
@@ -1995,7 +1996,7 @@ Name champions kite shield draga magic~
 ShD  a Champion's kite shield of Draga~
 Desc A Champion's kite shield of Draga lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  24
 Cost 489984
 Cond 100
@@ -2333,7 +2334,7 @@ Name thornwall tower shield rare~
 ShD  Thornwall, a tower shield~
 Desc Thornwall, a tower shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  27
 Cost 1102464
 Cond 100
@@ -2413,6 +2414,30 @@ Cond 100
 Repd 0
 Val  27 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name oakward tower shield rare~
+ShD  Oakward, a tower shield~
+Desc Oakward, a tower shield lies here.~
+ExtF 64
+Wear -1
+Lev  27
+Cost 1102464
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 27 -1 -3 24 0 0
+Affect -1 27 -1 2 1 0 0
+Affect -1 27 -1 2 19 0 0
+Affect -1 27 -1 2 18 0 0
+ExDe oakward tower shield rare provenance~ Oakward, a tower shield, item level 27.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378517000.
+~
 End
 
 #END

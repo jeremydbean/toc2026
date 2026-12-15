@@ -34221,3 +34221,17 @@
 1797378425	cmd	DaBot	27	40179	dungeon.are	standing	100	0	-	west		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.  Stepping stones hang in the	-	+
 1797378426	cmd	DaBot	27	40179	dungeon.are	standing	100	0	-	kill	foe	Your slash decimates Sigrun the Deep Warden! [-27] // Sigrun the Deep Warden dodges your attack. // Sigrun the Deep Warden dodges your attack.	-	+
 1797378481	cmd	DaBot	27	40179	dungeon.are	fighting	45	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797378517	got	DaBot	27	40179	dungeon.are	39829	Oakward, a tower shield	armor	27	1102464	autoloot	corpse of Sigrun the Deep Warden
+1797378517	coin	DaBot	27	40179	dungeon.are	+2	loot	autoloot	corpse of Sigrun the Deep Warden	27247462
+1797378517	coin	DaBot	27	40179	dungeon.are	+58	loot	(violence)	corpse of Sigrun the Deep Warden	27247520
+1797378517	cmd	DaBot	27	40179	dungeon.are	standing	56	0	-	dungeon		The Unlit Expanse (Hard), floor 1 of 5 at level 26 (10/20 cleared), 136 min left. // The stair down is right here: go DOWN. // This run: +0.6 levels (cap 0), 1260 experience, 0 quest points.	-	+
+1797378517	cmd	DaBot	27	40179	dungeon.are	standing	56	0	-	wear	shield	You stop using a Champion's kite shield of Draga. // You wear Oakward, a tower shield as a shield.	-	-
+1797378518	cmd	DaBot	27	40179	dungeon.are	standing	56	0	-	wear	shield	You stop using Oakward, a tower shield. // You wear Thornwall, a tower shield as a shield.	-	-
+1797378518	cmd	DaBot	27	40179	dungeon.are	standing	56	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797378523	cmd	DaBot	27	40190	dungeon.are	standing	56	1	-	down		Found for you: a Plain sabre. // Not an upgrade: -13% damage per round over a Superior broadsword of the Abyss. // Found for you: a Keen war axe of the Abyss.	-	+
+1797378524	cmd	DaBot	27	40191	dungeon.are	standing	56	0	-	west		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797378526	cmd	DaBot	27	40190	dungeon.are	standing	56	0	-	east		The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.  The way	-	+
+1797378527	cmd	DaBot	27	40190	dungeon.are	standing	56	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797378529	cmd	DaBot	27	40191	dungeon.are	standing	56	0	-	west		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797378530	cmd	DaBot	27	40191	dungeon.are	standing	56	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797378532	cmd	DaBot	27	40191	dungeon.are	standing	56	0	-	kill	foe	A champion tortured soul dodges your attack. // Your slash ^^^ DESTROYS ^^^ a champion tortured soul! [-85] // Your slash decimates a champion tortured soul! [-25]	-	+
