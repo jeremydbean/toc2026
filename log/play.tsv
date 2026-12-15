@@ -59228,3 +59228,6 @@
 1797302029	cmd	Trentlin	54	39800	dungeon.are	standing	91	0	-	help	headsman's blow	HEADSMAN "HEADSMAN'S BLOW" // Syntax: headsman [victim] // A finishing stroke, only at a foe under a fifth of its health.  It is one	-	+
 1797302053	laid	-	0	0	-	1462	component	69	a basilisks tongue	5324	mirror.are	scatter
 1797302054	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	legacy	third attack	Syntax: LEGACY                  choose what your past lives keep //         LEGACY LIST             your past lives and what each gave //         LEGACY OPTIONS <life>   what a life offers	-	+
+1797302077	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	legacy	choose first third attack	Syntax: LEGACY CHOOSE <life> <ability>  (LEGACY LIST numbers your lives)	-	-
+1797302083	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	legacy	list	Your past lives: //   1. Your first life, a warrior of the warriors' guild: pick open (LEGACY OPTIONS 1). // LEGACY RESET clears every pick, once.	-	-
+1797302099	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	legacy	choose 1 third attack	Keep Third Attack from your warrior life? CONFIRM (or YES) / CHANGE (or NO)	-	-
