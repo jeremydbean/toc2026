@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797367804
+LogO 1797367866
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 10579
+Plyd 10641
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 96 11
-MeleeRatio 1283 96
+SkillDamage 4 100 11
+MeleeRatio 1406 100
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 105 105 0 20802 45 20802 2 0 0 20802 2972 5 6 1 1 1 5 4 2 25 25 11 4 1 -
 DMastery void 1
-HMV  158 158 585 585 160 160
+HMV  156 158 585 585 160 160
 NewGold 41
 NewPlat 1
-NewCopp 128
+NewCopp 210
 NewSilv 66
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 105
+AchKills 109
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797367804
+LastOut  1797367866
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 979
-Exp  23374
+Exp  23862
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -141,7 +141,7 @@ TutSchool 1
 Save  -1
 Alig  0
 Dam   2
-ACs 77 77 77 77
+ACs 74 74 74 74
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -151,7 +151,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 147 585 160
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -204,8 +204,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  30  59   0   0        128          0
-AffD 'haste'  29  59   3   2    2097152          0
+AffD 'sanctuary'  30  58   0   0        128          0
+AffD 'haste'  29  58   3   2    2097152          0
 End
 
 #O
@@ -215,7 +215,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 22 0 0
+Val  0 0 21 0 0
 End
 
 #O
@@ -752,7 +752,7 @@ Nest 0
 Name sturdy shield common~
 ShD  a Sturdy shield~
 Desc A Sturdy shield lies here.~
-Wear 11
+Wear -1
 Lev  10
 Cost 51040
 Cond 90
@@ -918,6 +918,42 @@ Cond 100
 Repd 0
 Val  11 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name plain shield common~
+ShD  a Plain shield~
+Desc A Plain shield lies here.~
+Wear 11
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe plain shield common provenance~ a Plain shield, item level 11.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797367810000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain bracer common~
+ShD  a Plain bracer~
+Desc A Plain bracer lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe plain bracer common provenance~ a Plain bracer, item level 11.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797367822000.
+~
 End
 
 #END
