@@ -1,0 +1,1035 @@
+#PLAYER
+Name DaBot~
+Id   30874
+Serial 6694001
+LogO 1797345334
+Vers 4
+Prom ~
+Race human~
+Sex  1
+Cla  3
+Gui  3
+Psionic  0
+PsiGrant 0
+PsiSpec ~
+PsiKnown ~
+FeatUsed 64
+FeatHint 544
+ChangesSeen ~
+UpdateSeen 2026-12-dungeons
+WebNotice 1
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
+AbilVer 4
+KitVer 1
+BestVer 2
+AbilRel 30
+Cast none
+Levl 9
+Tru  70
+Plyd 1825
+ListRemorts ~
+NumRemorts 0
+Note 0
+CarryN 1500
+CarryW 1500
+SkillDamage 4 50 8
+MeleeRatio 1174 50
+Scro 22
+Room 39800
+Dungeon 0 1797344846 0 0 1576
+DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
+DMastery void 1
+HMV  120 120 237 513 148 148
+NewGold 0
+NewPlat 0
+NewCopp 656
+NewSilv 36
+BankCP 0
+IntTime 1797343562
+IntTotal 0
+Dcount 0
+SavedOnce 1
+PkRec 0
+PkGiv 0
+AchKills 59
+AchQuests 0
+AchDeaths 0
+AchExplore 0
+AchMaps 0
+AchCompass 0
+AchTriforce 0
+Achv level-5 1797343638
+Achv first-kill 1797343679
+Achv visit-mud-school 1797343526
+Achv mastered-1 1797343611
+Achv mastered-5 1797343611
+Achv mastered-15 1797343611
+Achv weapons-1 1797343611
+Achv weapons-3 1797343611
+Achv weapons-5 1797343611
+Achv funny-sleepwalk 1797343658
+Achv dungeon-first 1797345222
+Achv boss-first 1797345222
+Achv deathless 1797345222
+Achv solo 1797345222
+Achv no-shrine 1797345222
+Achv fast-normal 1797345222
+Achv loot-magic 1797344204
+Achv loot-rare 1797344800
+Achv gem-first 1797344210
+Achv theme-void 1797345222
+Achv bounty-first 1797344210
+Achv top-of-the-board 1797345222
+Achv champion-pack 1797344883
+AchCount dungeon-runs 1
+AchCount dungeon-floors 2
+AchCount dungeon-bosses 1
+AchCount dungeon-bounties 2
+AchSet areas 1103516333 ~
+AchSet rooms 3700 ~
+LastOut  1797345334
+Rested 0 0
+Daily 0 0 0 0 0
+SesLogin 0
+SesDur   0
+SesExpG  0
+SesLvlG  0
+SesKill  0
+SesPK    0
+SesDead  0
+SesQuest 0
+QuestPnts 592
+Exp  18327
+Act  65788
+AfBy 2097280
+Comm 24576
+Mounted 0
+On_Quest 0
+Quest_Pause 0
+Pk_State 0
+Jw_Timer 0
+ColFlag 1
+Color 0 0
+Color 1 8
+Color 2 5
+Color 3 14
+Color 4 11
+Color 5 3
+Color 6 2
+Color 7 4
+Color 8 5
+Color 9 14
+Color 10 4
+Color 11 0
+Color 12 12
+Color 13 7
+Color 14 11
+Color 15 6
+Color 16 6
+Color 17 10
+Color 18 12
+Pos  8
+Prac 39
+Trai 14
+Tutorial 1 1607487
+TutSchool 1
+Save  -1
+Alig  0
+Hit   2
+Dam   2
+ACs 84 84 84 85
+Attr 13 13 13 13 13 9
+AMod 0 10 10 3 10 0
+Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
+Titl  is a testing bot. [*AFK*]~
+TitleSet 1
+Pnts 0
+TSex 1
+LLev 0
+HMVP 120 513 148
+Cond 0 22 22
+Alias / who~
+Sk 100 'earthquake'
+Sk 100 'harm'
+Sk 100 'infravision'
+Sk 100 'major globe'
+Sk 100 'plague'
+Sk 100 'vortex'
+Sk 100 'ventriloquate'
+Sk 100 'axe'
+Sk 100 'dagger'
+Sk 100 'flail'
+Sk 100 'mace'
+Sk 100 'polearm'
+Sk 100 'shield block'
+Sk 100 'spear'
+Sk 100 'sword'
+Sk 100 'whip'
+Sk 100 'archery'
+Sk 100 'bash'
+Sk 100 'berserk'
+Sk 100 'danger sense'
+Sk 100 'destruction'
+Sk 100 'dirt kicking'
+Sk 100 'disarm'
+Sk 100 'heroic grip'
+Sk 100 'dodge'
+Sk 100 'enhanced damage'
+Sk 100 'hand to hand'
+Sk 100 'kick'
+Sk 100 'parry'
+Sk 100 'rescue'
+Sk 100 'second attack'
+Sk 100 'third attack'
+Sk 100 'despair'
+Sk 100 'fast healing'
+Sk 100 'door bash'
+Sk 100 'ride'
+Sk 100 'shove'
+Sk 100 'recall'
+Sk 100 'smite'
+Sk 100 'provoke'
+Sk 100 'hamstring'
+Sk 100 'sweeping strike'
+Sk 100 'bulwark'
+Sk 100 'headsman's blow'
+Sk 100 'throat jab'
+Sk 100 'lure'
+Sk 100 'disguise'
+Sk 100 'smoke cloud'
+Gr 'rom basics'
+Gr 'mage basics'
+Gr 'mage default'
+AffD 'sanctuary'  24  32   0   0        128          0
+AffD 'haste'  27  32   3   2    2097152          0
+End
+
+#O
+Vnum 3716
+Nest 0
+Wear 0
+Cost 0
+Cond 99
+Repd 0
+Val  0 0 170 0 0
+End
+
+#O
+Vnum 3703
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3704
+Nest 0
+Wear 11
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3701
+Nest 0
+Wear 16
+Cost 0
+Cond 99
+Repd 0
+End
+
+#O
+Vnum 3715
+Nest 0
+Wear 17
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3093
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3094
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name frayed kite shield junk~
+ShD  a Frayed kite shield~
+Desc A Frayed kite shield lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed kite shield junk provenance~ a Frayed kite shield, item level 5.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343876000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn broadsword junk~
+ShD  a Battleworn broadsword~
+Desc A Battleworn broadsword lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 7 3 0
+ExDe battleworn broadsword junk provenance~ a Battleworn broadsword, item level 5.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343979000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed hood junk~
+ShD  a Frayed hood~
+Desc A Frayed hood lies here.~
+Wear 6
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+ExDe frayed hood junk provenance~ a Frayed hood, item level 6.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343987000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name plain cloak common~
+ShD  a Plain cloak~
+Desc A Plain cloak lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+ExDe plain cloak common provenance~ a Plain cloak, item level 6.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797344066000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy mantle common~
+ShD  a Sturdy mantle~
+Desc A Sturdy mantle lies here.~
+Wear 12
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 5.
+Quality: common; made for a mage.
+Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797343646000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain cuff common~
+ShD  a Plain cuff~
+Desc A Plain cuff lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe plain cuff common provenance~ a Plain cuff, item level 6.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Between (run 37), 2026-12-15; serial 1797344114000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound cuff common~
+ShD  a Sound cuff~
+Desc A Sound cuff lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sound cuff common provenance~ a Sound cuff, item level 6.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344174000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name kite shield magic~
+ShD  a kite shield~
+Desc A kite shield lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe kite shield magic provenance~ a kite shield, item level 6.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344204000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine signet common~
+ShD  a Fine signet~
+Desc A Fine signet lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe fine signet common provenance~ a Fine signet, item level 6.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344240000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name champions girdle magic~
+ShD  a Champion's girdle~
+Desc A Champion's girdle lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe champions girdle magic provenance~ a Champion's girdle, item level 7.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Hollow Between (run 37), 2026-12-15; serial 1797344345000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn sash junk~
+ShD  a Battleworn sash~
+Desc A Battleworn sash lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe battleworn sash junk provenance~ a Battleworn sash, item level 7.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344375000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name fine sleeves common~
+ShD  Fine sleeves~
+Desc Fine sleeves lie here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe fine sleeves common provenance~ Fine sleeves, item level 7.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344381000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name plain breastplate common~
+ShD  a Plain breastplate~
+Desc A Plain breastplate lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain breastplate common provenance~ a Plain breastplate, item level 7.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344486000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sash magic~
+ShD  a sash~
+Desc A sash lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sash magic provenance~ a sash, item level 7.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344492000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sleeves magic~
+ShD  sleeves~
+Desc Sleeves lie here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sleeves magic provenance~ sleeves, item level 7.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344510000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name plain robe common~
+ShD  a Plain robe~
+Desc A Plain robe lies here.~
+Wear 5
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe plain robe common provenance~ a Plain robe, item level 7.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344684000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name moth-eaten ring junk~
+ShD  a Moth-eaten ring~
+Desc A Moth-eaten ring lies here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten ring junk provenance~ a Moth-eaten ring, item level 8.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344795000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name ironcinch girdle rare~
+ShD  Ironcinch, a girdle~
+Desc Ironcinch, a girdle lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 2856
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 301 -1 1 0 0 0
+ExDe ironcinch girdle rare provenance~ Ironcinch, a girdle, item level 7.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344346000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name cracked boots junk~
+ShD  Cracked boots~
+Desc Cracked boots lie here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe cracked boots junk provenance~ Cracked boots, item level 8.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Between (run 37), 2026-12-15; serial 1797344861000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name battleworn ring junk~
+ShD  a Battleworn ring~
+Desc A Battleworn ring lies here.~
+Wear 1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe battleworn ring junk provenance~ a Battleworn ring, item level 8.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Between (run 37), 2026-12-15; serial 1797344883000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gauntlets common~
+ShD  Plain gauntlets~
+Desc Plain gauntlets lie here.~
+Wear 9
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe plain gauntlets common provenance~ Plain gauntlets, item level 8.
+Quality: common; made for a monk.
+Found by DaBot on floor 4 of The Hollow Between (run 37), 2026-12-15; serial 1797345099000.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sturdy hood common~
+ShD  a Sturdy hood~
+Desc A Sturdy hood lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy hood common provenance~ a Sturdy hood, item level 9.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Between (run 37), 2026-12-15; serial 1797345222000.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#END
