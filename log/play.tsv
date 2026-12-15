@@ -31140,3 +31140,20 @@
 1797368221	coin	DaBot	13	40038	dungeon.are	+1	loot	autoloot	corpse of the green crystal spider	1769334
 1797368221	coin	DaBot	13	40038	dungeon.are	+16	loot	kill	corpse of the green crystal spider	1769350
 1797368221	cmd	DaBot	13	40038	dungeon.are	standing	71	1	-	kill	foe	Your slash wounds the green crystal spider. [-18] // Your slash decimates the green crystal spider! [-26] // Your slash grazes the green crystal spider. [-8]	-	+
+1797368226	cmd	DaBot	13	40049	dungeon.are	standing	71	0	-	east		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797368227	cmd	DaBot	13	40049	dungeon.are	standing	71	0	-	kill	foe	Your slash wounds A mummy. [-18] // Your slash scratches A mummy. [-4] // A mummy parries your attack.	-	+
+1797368231	coin	DaBot	13	40049	dungeon.are	+1	loot	autoloot	corpse of A mummy	1769351
+1797368231	coin	DaBot	13	40049	dungeon.are	+18	loot	(violence)	corpse of A mummy	1769369
+1797368231	cmd	DaBot	13	40049	dungeon.are	standing	71	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (8/17 cleared), 112 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368232	got	DaBot	13	40049	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797368232	cmd	DaBot	13	40049	dungeon.are	standing	71	0	-	get	key	You get a tarnished vault key.	-	-
+1797368233	cmd	DaBot	13	40049	dungeon.are	standing	71	0	-	unlock	east	*Click*	-	-
+1797368233	cmd	DaBot	13	40049	dungeon.are	standing	71	0	-	open	east	Ok.	-	-
+1797368233	laid	-	0	0	-	1256	component	58	some pixie dust	5358	mirror.are	scatter
+1797368234	cmd	DaBot	13	40050	dungeon.are	standing	76	0	-	east		A sealed burial vault //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.  An	-	+
+1797368235	cmd	DaBot	13	40050	dungeon.are	standing	76	0	-	open	chest	It's already open.	-	-
+1797368235	got	DaBot	13	40050	dungeon.are	39834	an amulet of the Ox	armor	12	122496	get	an iron-bound chest
+1797368235	coin	DaBot	13	40050	dungeon.are	+183700	loot	get	an iron-bound chest	1953069
+1797368235	cmd	DaBot	13	40050	dungeon.are	standing	76	0	-	get	all chest	You get an amulet of the Ox from an iron-bound chest. // About the same as an empty slot. // You get 1837 silver coins from an iron-bound chest.	-	-
+1797368237	cmd	DaBot	13	40049	dungeon.are	standing	76	0	-	west		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797368238	cmd	DaBot	13	40048	dungeon.are	standing	76	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
