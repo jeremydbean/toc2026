@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797376742
+LogO 1797376787
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 19517
+Plyd 19562
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  352 352 597 1092 219 244
+HMV  352 352 599 1092 208 244
 NewGold 29
 NewPlat 14
 NewCopp 2788
@@ -107,7 +107,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797376742
+LastOut  1797376787
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -154,9 +154,9 @@ Trai 31
 Tutorial 1 1877823
 TutSchool 1
 Alig  -1000
-Hit   4
-Dam   14
-ACs 77 77 77 77
+Hit   3
+Dam   12
+ACs 65 65 65 65
 Attr 13 13 13 13 13 9
 AMod 4 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 352 1092 244
-Cond 0 5 5
+Cond 0 4 4
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,8 +233,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  25   1   0   0        128          0
-AffD 'haste'  24   2   3   2    2097152          0
+AffD 'poison'  25   1   0   0          0          0
+AffD 'sanctuary'  25   0   0   0        128          0
+AffD 'haste'  23   1   3   2    2097152          0
 End
 
 #O
@@ -790,7 +791,7 @@ Name grim breastplate valhalla magic~
 ShD  a Grim breastplate of Valhalla~
 Desc A Grim breastplate of Valhalla lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  12
 Cost 122496
 Cond 100
@@ -2232,7 +2233,7 @@ Nest 0
 Name rusted breastplate junk~
 ShD  a Rusted breastplate~
 Desc A Rusted breastplate lies here.~
-Wear -1
+Wear 5
 Lev  23
 Cost 234784
 Cond 100
