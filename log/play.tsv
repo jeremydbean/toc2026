@@ -59420,3 +59420,25 @@
 1797343856	cmd	DaBot	5	40010	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (6/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 5), 686 experience, 0 quest points.	-	+
 1797343857	cmd	DaBot	5	40011	dungeon.are	standing	90	0	-	south		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
 1797343858	cmd	DaBot	5	40011	dungeon.are	standing	90	0	-	kill	foe	Your pierce scratches An evil gish. // Your pierce scratches An evil gish. // Your pierce scratches An evil gish.	-	+
+1797343873	got	DaBot	5	40011	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An evil gish
+1797343873	coin	DaBot	5	40011	dungeon.are	+2	loot	autoloot	corpse of An evil gish	54
+1797343873	coin	DaBot	5	40011	dungeon.are	+10	loot	(violence)	corpse of An evil gish	64
+1797343874	cmd	DaBot	5	40011	dungeon.are	standing	87	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (7/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 5), 821 experience, 0 quest points.	-	+
+1797343875	cmd	DaBot	5	40012	dungeon.are	standing	87	0	-	south		A cavern lit by dead stars //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1797343876	got	DaBot	5	40012	dungeon.are	39829	a Frayed kite shield	armor	5	510	autoloot	corpse of A poor soulless being
+1797343876	coin	DaBot	5	40012	dungeon.are	+2	loot	autoloot	corpse of A poor soulless being	66
+1797343876	coin	DaBot	5	40012	dungeon.are	+2	loot	kill	corpse of A poor soulless being	68
+1797343876	cmd	DaBot	5	40012	dungeon.are	standing	87	1	-	kill	foe	Your pierce misses A poor soulless being. // Your pierce grazes A poor soulless being. // Your pierce scratches A poor soulless being.	-	+
+1797343880	cmd	DaBot	5	40013	dungeon.are	standing	87	0	-	south		A corridor that goes on too long //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1797343881	cmd	DaBot	5	40013	dungeon.are	standing	87	0	-	kill	foe	Your pierce scratches A githyanki warrior. // A githyanki warrior dodges your attack. // A githyanki warrior parries your attack.	-	+
+1797343894	coin	DaBot	5	40013	dungeon.are	+2	loot	autoloot	corpse of A githyanki warrior	70
+1797343894	coin	DaBot	5	40013	dungeon.are	+10	loot	(violence)	corpse of A githyanki warrior	80
+1797343895	cmd	DaBot	5	40013	dungeon.are	standing	87	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (9/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 5), 1056 experience, 0 quest points.	-	+
+1797343896	cmd	DaBot	5	40014	dungeon.are	standing	87	0	-	south		A gallery of frozen light //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797343897	cmd	DaBot	5	40014	dungeon.are	standing	87	0	-	kill	foe	Your pierce scratches a mysterious wraith. // Your pierce scratches a mysterious wraith. // Your pierce scratches a mysterious wraith.	-	-
+1797343906	coin	DaBot	5	40014	dungeon.are	+2	loot	autoloot	corpse of a mysterious wraith	82
+1797343906	coin	DaBot	5	40014	dungeon.are	+4	loot	(violence)	corpse of a mysterious wraith	86
+1797343907	cmd	DaBot	5	40014	dungeon.are	standing	87	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (10/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 5), 1156 experience, 0 quest points.	-	+
+1797343908	cmd	DaBot	5	40015	dungeon.are	standing	87	0	-	south		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1797343909	cmd	DaBot	5	40016	dungeon.are	standing	87	0	-	south		A chamber with no walls //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797343910	cmd	DaBot	5	40016	dungeon.are	standing	87	0	-	kill	foe	Your pierce scratches the nightmare. // Your pierce misses the nightmare. // Your pierce scratches the nightmare.	-	+
