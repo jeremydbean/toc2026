@@ -59336,3 +59336,16 @@
 1797343669	cmd	DaBot	5	40000	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797343669	cmd	DaBot	5	40000	dungeon.are	standing	100	0	-	look		The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.  The way	-	+
 1797343670	cmd	DaBot	5	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797343675	cmd	DaBot	5	40001	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.  The stones here	-	+
+1797343675	cmd	DaBot	5	40001	dungeon.are	standing	100	0	-	who		[ 5 Human   M     ] DaBot is a testing bot. [*AFK*] // Players found: 1	-	-
+1797343676	cmd	DaBot	5	40001	dungeon.are	standing	100	0	-	cast	'chill touch' foe	Your chilling touch scratches A githyanki hunter.	-	-
+1797343679	achieved	DaBot	5	40001	dungeon.are	first-kill	5	175	cast
+1797343679	coin	DaBot	5	40001	dungeon.are	+2	loot	autoloot	corpse of A githyanki hunter	2
+1797343679	coin	DaBot	5	40001	dungeon.are	+4	loot	cast	corpse of A githyanki hunter	6
+1797343679	cmd	DaBot	5	40001	dungeon.are	fighting	100	2	fight	cast	'chill touch'	A githyanki hunter turns blue and shivers. // Your chilling touch grazes A githyanki hunter. // A githyanki hunter is DEAD!!	-	+
+1797343682	cmd	DaBot	5	40001	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 5), 100 experience, 0 quest points.	-	+
+1797343682	cmd	DaBot	5	40002	dungeon.are	standing	100	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A corridor that goes on too long	-	+
+1797343682	cmd	DaBot	5	40002	dungeon.are	standing	98	0	-	peace		All is peaceful.	-	-
+1797343682	cmd	DaBot	5	40003	dungeon.are	standing	98	0	-	north		A Healing Room //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.  This is a healing	-	+
+1797343683	cmd	DaBot	5	40004	dungeon.are	standing	98	0	-	north		A chamber of silent bells //   Faint, dying stars drift past far below, too slow to watch.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797343684	cmd	DaBot	5	40005	dungeon.are	standing	98	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
