@@ -31784,3 +31784,23 @@
 1797369714	cmd	DaBot	17	40194	dungeon.are	standing	70	0	-	west		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
 1797369716	cmd	DaBot	17	40203	dungeon.are	standing	70	0	-	north		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
 1797369717	cmd	DaBot	17	40203	dungeon.are	standing	70	0	-	kill	foe	Your slash decimates the giant zombie! [-26] // Your slash injures the giant zombie. [-16] // The giant zombie dodges your attack.	-	-
+1797369729	got	DaBot	17	40203	dungeon.are	39828	Champion's sleeves of the Bear	armor	17	173536	autoloot	corpse of the giant zombie
+1797369729	got	DaBot	17	40203	dungeon.are	39838	a scroll of plain sight	scroll	17	43384	autoloot	corpse of the giant zombie
+1797369729	coin	DaBot	17	40203	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	4311163
+1797369729	coin	DaBot	17	40203	dungeon.are	+40	loot	(violence)	corpse of the giant zombie	4311203
+1797369729	cmd	DaBot	17	40203	dungeon.are	standing	70	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (16/27 cleared), 128 min left. // The stair down is in A stair going down, 6 rooms away: head south from here, then go DOWN. // This run: +2.4 levels (cap 0), 4723 experience, 239 quest points.	-	+
+1797369730	got	DaBot	17	40203	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797369730	cmd	DaBot	17	40203	dungeon.are	standing	70	0	-	get	key	You get a tarnished vault key.	-	-
+1797369732	cmd	DaBot	17	40194	dungeon.are	standing	70	0	-	south		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369733	cmd	DaBot	17	40204	dungeon.are	standing	70	0	-	south		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797369734	cmd	DaBot	17	40204	dungeon.are	standing	70	0	-	north		A champion dark apparition lunges into your path before you can get away! // You block a champion dark apparition's attack with your shield.	-	-
+1797369745	cmd	DaBot	17	40194	dungeon.are	fighting	59	0	fight	flee		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797369745	cmd	DaBot	17	40194	dungeon.are	standing	59	0	-	dungeon		Charnel Deep (Hard), floor 2 of 5 at level 17 (16/27 cleared), 128 min left. // The stair down is in A stair going down, 5 rooms away: head east from here, then go DOWN. // This run: +2.4 levels (cap 0), 4723 experience, 239 quest points.	-	+
+1797369747	cmd	DaBot	17	40194	dungeon.are	standing	59	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797369749	cmd	DaBot	17	40194	dungeon.are	standing	59	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797369751	cmd	DaBot	17	40204	dungeon.are	standing	94	0	-	south		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797369759	got	DaBot	17	40204	dungeon.are	39832	a Sound armband	armor	17	86768	autoloot	corpse of a champion dark apparition
+1797369759	got	DaBot	17	40204	dungeon.are	39920	a chipped amethyst	treasure	1	1	autoloot	corpse of a champion dark apparition
+1797369759	coin	DaBot	17	40204	dungeon.are	+1	loot	autoloot	corpse of a champion dark apparition	4311204
+1797369759	coin	DaBot	17	40204	dungeon.are	+38	loot	(violence)	corpse of a champion dark apparition	4311242
+1797369767	laid	-	0	0	-	1500	component	72	a minotaur's ear	11016	ancala.are	scatter
