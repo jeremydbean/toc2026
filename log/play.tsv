@@ -31112,3 +31112,31 @@
 1797368200	cmd	DaBot	13	40035	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds a mysterious wraith. [-20] // A mysterious wraith parries your attack. // Your slash injures a mysterious wraith. [-13]	-	+
 1797368201	coin	DaBot	13	40035	dungeon.are	+1	loot	autoloot	corpse of a mysterious wraith	1585571
 1797368201	coin	DaBot	13	40035	dungeon.are	+20	loot	(violence)	corpse of a mysterious wraith	1585591
+1797368203	cmd	DaBot	13	40035	dungeon.are	standing	73	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (4/17 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368204	cmd	DaBot	13	40035	dungeon.are	standing	73	0	-	unlock	north	*Click*	-	-
+1797368204	cmd	DaBot	13	40035	dungeon.are	standing	73	0	-	open	north	Ok.	-	-
+1797368204	cmd	DaBot	13	40051	dungeon.are	standing	73	0	-	north		A sealed burial vault //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.  An iron-bound	-	+
+1797368204	cmd	DaBot	13	40051	dungeon.are	standing	73	0	-	open	north	I see no door north here.	-	-
+1797368205	cmd	DaBot	13	40051	dungeon.are	standing	73	0	-	north		Alas, you cannot go that way.	-	-
+1797368205	cmd	DaBot	13	40051	dungeon.are	standing	73	0	-	open	chest	It's already open.	-	-
+1797368206	got	DaBot	13	40051	dungeon.are	39961	a flawed diamond	treasure	6	1224	get	an iron-bound chest
+1797368206	got	DaBot	13	40051	dungeon.are	39831	a Plain sash	armor	12	61248	get	an iron-bound chest
+1797368206	coin	DaBot	13	40051	dungeon.are	+183700	loot	get	an iron-bound chest	1769291
+1797368206	cmd	DaBot	13	40051	dungeon.are	standing	73	0	-	get	all chest	You get a flawed diamond from an iron-bound chest. // You get a Plain sash from an iron-bound chest. // About the same as Ironcinch, a girdle.	-	+
+1797368207	cmd	DaBot	13	40035	dungeon.are	standing	73	0	-	south		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797368208	cmd	DaBot	13	40036	dungeon.are	standing	73	0	-	west		A trapped corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.  Old	-	+
+1797368209	cmd	DaBot	13	40036	dungeon.are	standing	72	0	-	kill	foe	Your slash grazes A mummy. [-6] // Your slash injures A mummy. [-14] // Your slash grazes A mummy. [-8]	-	-
+1797368210	got	DaBot	13	40036	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of A mummy
+1797368210	coin	DaBot	13	40036	dungeon.are	+1	loot	autoloot	corpse of A mummy	1769292
+1797368210	coin	DaBot	13	40036	dungeon.are	+22	loot	(violence)	corpse of A mummy	1769314
+1797368212	cmd	DaBot	13	40036	dungeon.are	standing	72	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (5/17 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368213	cmd	DaBot	13	40037	dungeon.are	standing	72	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A bone-lined gallery	-	+
+1797368213	cmd	DaBot	13	40037	dungeon.are	standing	71	0	-	kill	foe	Your slash scratches the carrion crawler. [-2] // Your slash injures the carrion crawler. [-15] // Your slash hits the carrion crawler. [-11]	-	-
+1797368219	got	DaBot	13	40037	dungeon.are	39824	a Cracked helm	armor	13	66352	autoloot	corpse of the carrion crawler
+1797368219	coin	DaBot	13	40037	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	1769315
+1797368219	coin	DaBot	13	40037	dungeon.are	+18	loot	(violence)	corpse of the carrion crawler	1769333
+1797368219	cmd	DaBot	13	40037	dungeon.are	standing	71	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (6/17 cleared), 112 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368220	cmd	DaBot	13	40038	dungeon.are	standing	71	0	-	south		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797368221	coin	DaBot	13	40038	dungeon.are	+1	loot	autoloot	corpse of the green crystal spider	1769334
+1797368221	coin	DaBot	13	40038	dungeon.are	+16	loot	kill	corpse of the green crystal spider	1769350
+1797368221	cmd	DaBot	13	40038	dungeon.are	standing	71	1	-	kill	foe	Your slash wounds the green crystal spider. [-18] // Your slash decimates the green crystal spider! [-26] // Your slash grazes the green crystal spider. [-8]	-	+
