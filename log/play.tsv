@@ -57365,3 +57365,10 @@
 1797296380	laid	-	0	0	-	1174	component	78	a vial of demons blood	2401	dresden.are	scatter
 1797296382	cmd	Luciano	47	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797296383	cmd	Luciano	47	40222	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797296389	cmd	Luciano	47	40223	dungeon.are	standing	100	0	-	north		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
+1797296391	cmd	Luciano	47	40223	dungeon.are	standing	100	0	-	kill	foe	Your pound wounds the Great Red Dragon. [-18] // Your pound grazes the Great Red Dragon. [-8] // Your pound wounds the Great Red Dragon. [-17]	-	-
+1797296393	cmd	Luciano	47	40223	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-197]	-	-
+1797296396	cmd	Luciano	47	40223	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-102]	-	-
+1797296399	cmd	Luciano	47	40223	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast MANGLES the Great Red Dragon! [-54]	-	-
+1797296402	cmd	Luciano	47	40223	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-231]	-	-
+1797296404	cmd	Luciano	47	40223	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === the Great Red Dragon! [-142]	-	-
