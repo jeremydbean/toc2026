@@ -30290,3 +30290,17 @@
 1797360903	coin	DaBot	10	40042	dungeon.are	+22	loot	(violence)	corpse of an undead giant	21246
 1797360903	cmd	DaBot	10	40042	dungeon.are	standing	82	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (9/24 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3694 experience, 185 quest points.	-	+
 1797360904	cmd	DaBot	10	40042	dungeon.are	standing	82	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360906	cmd	DaBot	10	40043	dungeon.are	standing	82	0	-	west		A tunnel of blue ice //   Frost feathers every surface in delicate white ferns.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797360907	cmd	DaBot	10	40043	dungeon.are	standing	82	0	-	kill	foe	Your slash misses the vicious warg. // Your slash misses the vicious warg. // Your slash misses the vicious warg.	-	-
+1797360927	level	DaBot	11	40043	dungeon.are	10	11	W	0	22051	1037	(violence)
+1797360927	got	DaBot	11	40043	dungeon.are	39827	Sound gauntlets	armor	11	56144	autoloot	corpse of the vicious warg
+1797360927	coin	DaBot	11	40043	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	21247
+1797360927	coin	DaBot	11	40043	dungeon.are	+20	loot	(violence)	corpse of the vicious warg	21267
+1797360927	laid	-	0	0	-	977	herb	37	a sprig of catnip	9573	newthalo.are	scatter
+1797360927	laid	-	0	0	-	978	herb	43	a sprig of hyssop	9684	newthalo.are	scatter
+1797360927	laid	-	0	0	-	979	component	73	a roper's tentacle	1353	htower.are	scatter
+1797360927	cmd	DaBot	11	40043	dungeon.are	standing	78	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (10/24 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3794 experience, 185 quest points.	-	+
+1797360927	cmd	DaBot	11	40043	dungeon.are	standing	78	0	-	spells		Level  8: ventriloquate        20 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797360928	cmd	DaBot	11	40044	dungeon.are	standing	78	0	-	west		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797360929	cmd	DaBot	11	40045	dungeon.are	standing	78	0	-	west		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797360931	cmd	DaBot	11	40045	dungeon.are	standing	78	0	-	kill	foe	Your slash scratches the vicious warg. // Your slash scratches the vicious warg. // Your slash hits the vicious warg.	-	-
