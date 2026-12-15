@@ -32208,3 +32208,18 @@
 1797372379	cmd	DaBot	19	40250	dungeon.are	standing	84	0	-	south		The foot of the stair //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.  The stair you came	-	+
 1797372380	cmd	DaBot	19	40254	dungeon.are	standing	84	0	-	south		A trapped corridor //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
 1797372381	cmd	DaBot	19	40254	dungeon.are	standing	88	0	-	kill	foe	Your slash MUTILATES an evil wight! [-37] // An evil wight dodges your attack. // An evil wight parries your attack.	-	-
+1797372390	got	DaBot	19	40254	dungeon.are	39837	a mana draught	potion	19	48488	autoloot	corpse of an evil wight
+1797372390	coin	DaBot	19	40254	dungeon.are	+1	loot	autoloot	corpse of an evil wight	4308245
+1797372390	coin	DaBot	19	40254	dungeon.are	+36	loot	(violence)	corpse of an evil wight	4308281
+1797372390	cmd	DaBot	19	40254	dungeon.are	standing	83	0	-	dungeon		Charnel Deep (Hard), floor 4 of 5 at level 19 (2/24 cleared), 84 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797372392	cmd	DaBot	19	40258	dungeon.are	standing	83	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A bone-lined gallery	-	+
+1797372393	cmd	DaBot	19	40260	dungeon.are	standing	81	0	-	south		A bone-lined gallery //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797372394	cmd	DaBot	19	40258	dungeon.are	standing	81	0	-	north		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797372396	cmd	DaBot	19	40258	dungeon.are	standing	81	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797372398	cmd	DaBot	19	40260	dungeon.are	standing	81	0	-	south		A bone-lined gallery //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797372399	cmd	DaBot	19	40260	dungeon.are	standing	81	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797372401	cmd	DaBot	19	40260	dungeon.are	standing	81	0	-	kill	foe	Your slash decimates The vampire! [-26] // Your slash wounds The vampire. [-18]	-	-
+1797372414	coin	DaBot	19	40260	dungeon.are	+1	loot	autoloot	corpse of The vampire	4308282
+1797372414	coin	DaBot	19	40260	dungeon.are	+42	loot	(violence)	corpse of The vampire	4308324
+1797372414	cmd	DaBot	19	40260	dungeon.are	standing	83	0	-	dungeon		Charnel Deep (Hard), floor 4 of 5 at level 19 (3/24 cleared), 84 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797372415	cmd	DaBot	19	40260	dungeon.are	standing	83	0	-	kill	foe	The spectre dodges your attack. // Your slash misses the spectre. [-0]	-	-
