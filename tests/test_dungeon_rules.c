@@ -208,11 +208,11 @@ static void test_qp( void )
 {
     int today = 0, paid = 0, i;
 
-    check( dqp_below50( 1.0, 105, 0.71, false ) == 105, "105 a level below 50", "not 105" );
-    check( dqp_below50( 1.2, 105, 0.71, false ) == 126, "a share of a level pays its share",
+    check( dqp_below50( 1.0, 185, 0.71, false ) == 185, "185 a level below 50", "not 185" );
+    check( dqp_below50( 1.2, 185, 0.71, false ) == 222, "a share of a level pays its share",
            "share wrong" );
-    check( dqp_below50( 1.0, 105, 0.71, true ) == 75, "a remort is paid 0.71", "remort wrong" );
-    check( dqp_below50( 0.0, 105, 0.71, false ) == 0, "no experience, no points", "paid for none" );
+    check( dqp_below50( 1.0, 185, 0.71, true ) == 131, "a remort is paid 0.71", "remort wrong" );
+    check( dqp_below50( 0.0, 185, 0.71, false ) == 0, "no experience, no points", "paid for none" );
     for ( i = 0; i < 40; i++ )
         paid += dqp_hero_capped( 50, &today, 1000, 600 );
     check( paid == 1300, "the daily cap: 1000 whole, 600 at half, then nothing",
@@ -267,7 +267,7 @@ static void test_tuning( const char *path )
     check( tu.level_offset[0] == 0 && tu.level_offset[1] == 0 && tu.level_offset[2] == 0
            && tu.level_offset[3] == 0, "loot.level_offset ships at zero", "not zero" );
     check( tu.floors_normal == 4 && tu.rooms_min == 20 && tu.rooms_max == 30
-           && fabs( tu.cap_levels - 5.0 ) < 1e-9 && tu.qp_per_level == 105
+           && fabs( tu.cap_levels - 5.0 ) < 1e-9 && tu.qp_per_level == 185
            && tu.qp_daily_full == 1000 && tu.start_cooldown == 20,
            "the design's numbers", "a number differs" );
     /* Dec 6, 2026: Hard pays 1.25x Normal's levels under its own cap, and a

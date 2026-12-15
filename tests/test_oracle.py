@@ -964,7 +964,7 @@ class OracleUpdateGuideTests(unittest.TestCase):
         self.assertEqual((field("band", "width"), field("band", "width_low"),
                           field("band", "min_level")), ("5", "3", "5"))
         self.assertIn("Levels 5 to 59", guide)
-        self.assertEqual(field("qp.below50", "per_level"), "105")
+        self.assertEqual(field("qp.below50", "per_level"), "185")
         self.assertEqual(field("qp.below50", "remort"), "0.71")
         self.assertIn("105 quest points for each level", guide)
         self.assertEqual((field("qp.hero", "quest"), field("qp.hero", "unit"),

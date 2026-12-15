@@ -2607,6 +2607,15 @@ static void dungeon_complete( DUNGEON_RUN *run )
 
         if ( !m->active || ( ch = dungeon_member_char( m ) ) == NULL || ch->pcdata == NULL )
             continue;
+        /* Below 50, pay any boss-floor XP QP if the boss fell before 75% trash clear. */
+        if ( !run->test && !run->floor[f].cleared && ch->level < 50 && m->floor_levels[f] > 0.0 )
+        {
+            int pay = dqp_below50( m->floor_levels[f], run->tune.qp_per_level,
+                                   run->tune.qp_remort, ch->pcdata->num_remorts > 0 );
+            m->floor_levels[f] = 0.0;
+            if ( pay > 0 )
+                dungeon_pay_qp( ch, m, pay, "boss slain" );
+        }
         achievement_count( ch, ACH_CTR_DUNGEON_RUNS, 1 );
         if ( m->on_floor[f] )
             achievement_count( ch, ACH_CTR_DUNGEON_BOSSES, 1 );

@@ -100,7 +100,7 @@ class RulesHarnessTests(unittest.TestCase):
         for name in ("every room reachable across 1000 seeds", "a seed reproduces its layout",
                      "the run approaches the cap and never passes it",
                      "the taper shrinks a kill as the run nears the cap",
-                     "105 a level below 50", "the daily cap: 1000 whole, 600 at half, then nothing",
+                     "185 a level below 50", "the daily cap: 1000 whole, 600 at half, then nothing",
                      "loot.level_offset ships at zero",
                      "the override wins, the rest are the defaults'",
                      "an override out of range is refused", "a missing row is refused",
@@ -487,7 +487,7 @@ class RunTests(unittest.TestCase):
                 self.assertTrue(qp, said[-1500:])
                 levels = member_levels(stat(staff, run), "Zdgrmort")
                 self.assertGreater(levels, 0.06)
-                self.assertAlmostEqual(int(qp.group(1)), 105 * levels, delta=2)
+                self.assertAlmostEqual(int(qp.group(1)), 185 * levels, delta=2)
 
                 # Floor 2 is made at the highest member's level then.
                 staff.sync(f"goto {room_of(staff, 'Zdgrpal')}")

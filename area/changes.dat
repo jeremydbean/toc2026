@@ -5,6 +5,13 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261214below50qp 2026-12-14
+Increased pre-Hero (below level 50) dungeon quest points from 105 to 185 per
+level earned on dungeon floors (and slaying the boss now also pays out the
+boss floor's quest points even if fewer than 75% of that floor's creatures
+were cleared), so leveling through dungeons alone reliably earns enough quest
+points to reach Hero.
+
 @ 20261214setcarry 2026-12-14 staff
 Immortals can now set a player's maximum carried items and encumbrance
 directly with SET CHAR <player> items <0..10000> and SET CHAR <player>

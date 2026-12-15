@@ -1237,7 +1237,7 @@ static const DTUNE_FIELD dtune_fields[] =
     TD( "xp.cap.hard", NULL, 0, 0.5, 20, 6.25, cap_hard ),
     TD( "xp.nightmare", "per", 0, 0, 0.2, 0.03, nm_xp_per ),
     TD( "xp.nightmare", "cap", 0, 1, 3, 1.3, nm_xp_cap ),
-    TI( "qp.below50", "per_level", 0, 0, 1000, 105, qp_per_level ),
+    TI( "qp.below50", "per_level", 0, 0, 1000, 185, qp_per_level ),
     TD( "qp.below50", "remort", 0, 0, 2, 0.71, qp_remort ),
     TI( "qp.hero", "quest", 0, 0, 1000, 30, qp_quest ),
     TD( "qp.hero", "unit", 0, 0, 5, 0.3, qp_unit ),

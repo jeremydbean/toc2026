@@ -9827,3 +9827,6 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 
 ## Staff carry-limit overrides (2026-12-14)
 - `SET CHAR <player> items <0..10000>` (`carryitems`/`maxitems`) and `SET CHAR <player> encumbrance <0..1000000>` (`carryweight`/`maxweight`) in `do_mset` (`src/act_wiz.c`) persist `pcdata->carry_n_override` (`CarryN`) and `pcdata->carry_w_override` (`CarryW`) in `src/save.c`, overriding `can_carry_n`/`can_carry_w` in `src/handler.c` (`0` resets to the default formula). Verified in `tests/test_hp_trial.py`.
+
+## Pre-Hero dungeon quest points (2026-12-14)
+- Raised `qp.below50 per_level` from `105` to `185` (`area/dungeon/tuning.dat`, `src/dungeon_rules.c`, `wiki/dungeon-design.md`, `tests/test_dungeon_rules.c`, `tests/test_oracle.py`), and `dungeon_complete` (`src/dungeon.c`) now pays out any unpaid boss-floor `dqp_below50` (and zeroes `m->floor_levels[f]` to prevent double-pay) when the boss falls before 75% trash clear. Leveling from ~10–12 to 50 in dungeons now reliably reaches the 7,000 QP (5,000 remort) Hero threshold.
