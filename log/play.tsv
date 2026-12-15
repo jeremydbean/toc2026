@@ -34299,3 +34299,13 @@
 1797378766	cmd	DaBot	27	40197	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (11/28 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2360 experience, 0 quest points.	-	+
 1797378767	cmd	DaBot	27	40198	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1797378769	cmd	DaBot	27	40198	dungeon.are	standing	100	0	-	kill	foe	An Orgeem Imp parries your attack. // Your slash decimates an Orgeem Imp! [-27] // An Orgeem Imp dodges your attack.	-	+
+1797378790	level	DaBot	28	40198	dungeon.are	27	28	W	0	56026	471	(violence)
+1797378790	got	DaBot	28	40198	dungeon.are	39823	a Frayed hauberk	armor	28	285824	autoloot	corpse of an Orgeem Imp
+1797378790	coin	DaBot	28	40198	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	27248140
+1797378790	coin	DaBot	28	40198	dungeon.are	+56	loot	(violence)	corpse of an Orgeem Imp	27248196
+1797378790	cmd	DaBot	28	40198	dungeon.are	standing	96	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (12/28 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2460 experience, 0 quest points.	-	+
+1797378791	cmd	DaBot	28	40198	dungeon.are	standing	96	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           7 mana  	-	+
+1797378792	cmd	DaBot	28	40199	dungeon.are	standing	96	0	-	east		A corridor that goes on too long //   Faint, dying stars drift past far below, too slow to watch.  Gravity // leans a little to one side, then rights itself.	-	+
+1797378793	cmd	DaBot	28	40199	dungeon.are	standing	96	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** A vrock! [-61]	-	-
+1797378796	cmd	DaBot	28	40199	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell DISMEMBERS A vrock! [-45]	-	-
+1797378798	cmd	DaBot	28	40199	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell grazes A vrock. [-7]	-	-
