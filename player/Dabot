@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797372247
+LogO 1797372270
 Vers 4
 Prom ~
 Race human~
@@ -24,26 +24,26 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 18
+Levl 19
 Tru  70
-Plyd 15022
+Plyd 15045
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 194 18
-MeleeRatio 1422 194
+SkillDamage 4 196 18
+MeleeRatio 1416 196
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  255 277 843 843 202 202
+HMV  182 291 843 879 202 208
 NewGold 30
 NewPlat 4
-NewCopp 179
+NewCopp 220
 NewSilv 79
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 223
+AchKills 224
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -100,7 +100,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797372247
+LastOut  1797372270
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -112,7 +112,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1793
-Exp  37860
+Exp  38060
 Act  66812
 Comm 24576
 Mounted 0
@@ -141,12 +141,12 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 77
-Trai 24
+Prac 81
+Trai 25
 Tutorial 1 1615679
 TutSchool 1
 Save  -2
-Alig  -70
+Alig  -84
 Hit   8
 Dam   8
 ACs 71 71 71 71
@@ -158,7 +158,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 251 840 202
+HMVP 265 876 208
 Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
@@ -2474,6 +2474,39 @@ Cond 100
 Repd 0
 Val  18 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cracked cape junk~
+ShD  a Cracked cape~
+Desc A Cracked cape lies here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe cracked cape junk provenance~ a Cracked cape, item level 18.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372258000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
