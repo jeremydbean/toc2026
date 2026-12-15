@@ -32954,3 +32954,12 @@
 1797374493	cmd	DaBot	21	40282	dungeon.are	standing	25	0	-	south		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
 1797374494	cmd	DaBot	21	40301	dungeon.are	standing	29	0	-	west		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
 1797374496	cmd	DaBot	21	40301	dungeon.are	standing	29	0	-	sleep		You go to sleep.	-	-
+1797374571	cmd	DaBot	21	40301	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797374571	cmd	DaBot	21	40301	dungeon.are	sleeping	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 12 mana   // Level 16: infravision          14 mana  	-	+
+1797374571	refused	DaBot	21	40301	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797374573	cmd	DaBot	21	40301	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797374574	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797374575	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797374580	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797374583	cmd	DaBot	21	40282	dungeon.are	standing	100	0	-	east		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797374584	cmd	DaBot	21	40283	dungeon.are	standing	100	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
