@@ -33215,3 +33215,12 @@
 1797375048	cmd	DaBot	22	40039	dungeon.are	standing	97	0	-	dungeon		The Rift Below (Hard), floor 2 of 5 at level 22 (4/23 cleared), 137 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1492 experience, 0 quest points.	-	+
 1797375049	cmd	DaBot	22	40040	dungeon.are	standing	97	0	-	north		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
 1797375051	cmd	DaBot	22	40040	dungeon.are	standing	97	0	-	kill	foe	An Orgeem Imp parries your attack. // Your slash decimates an Orgeem Imp! [-25] // Your slash maims an Orgeem Imp! [-36]	-	-
+1797375081	got	DaBot	22	40040	dungeon.are	39837	a healing draught	potion	22	112288	autoloot	corpse of an Orgeem Imp
+1797375081	coin	DaBot	22	40040	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	14300054
+1797375081	coin	DaBot	22	40040	dungeon.are	+46	loot	(violence)	corpse of an Orgeem Imp	14300100
+1797375081	cmd	DaBot	22	40040	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 2 of 5 at level 22 (5/23 cleared), 136 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1592 experience, 0 quest points.	-	+
+1797375082	cmd	DaBot	22	40040	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797375087	cmd	DaBot	22	40041	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   Pale lines of frost trace patterns no hand made on every surface.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797375088	cmd	DaBot	22	40042	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797375090	cmd	DaBot	22	40043	dungeon.are	standing	100	0	-	east		A stair of floating stones //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.  Stepping	-	+
+1797375091	cmd	DaBot	22	40043	dungeon.are	standing	100	0	-	kill	foe	Your slash wounds Warrick the Bitter. [-18] // Your slash hits Warrick the Bitter. [-9] // Warrick the Bitter dodges your attack.	-	+
