@@ -4582,6 +4582,39 @@ void do_set( CHAR_DATA *ch, char *argument )
 }
 
 
+static void sync_class_groups( CHAR_DATA *victim, int old_class, bool clear_all )
+{
+    int gn;
+
+    if ( victim == NULL || IS_NPC(victim) || victim->pcdata == NULL )
+	return;
+    if ( clear_all )
+    {
+	for ( gn = 0; gn < MAX_GROUP; gn++ )
+	    victim->pcdata->group_known[gn] = false;
+    }
+    else if ( old_class >= 0 && old_class < MAX_CLASS && old_class != victim->class )
+    {
+	if ( class_table[old_class].base_group != NULL
+	&&   ( gn = group_lookup( class_table[old_class].base_group ) ) >= 0 )
+	    victim->pcdata->group_known[gn] = false;
+	if ( class_table[old_class].default_group != NULL
+	&&   ( gn = group_lookup( class_table[old_class].default_group ) ) >= 0 )
+	    victim->pcdata->group_known[gn] = false;
+    }
+    if ( ( gn = group_lookup( "rom basics" ) ) >= 0 )
+	victim->pcdata->group_known[gn] = true;
+    if ( victim->class >= 0 && victim->class < MAX_CLASS )
+    {
+	if ( class_table[victim->class].base_group != NULL
+	&&   ( gn = group_lookup( class_table[victim->class].base_group ) ) >= 0 )
+	    victim->pcdata->group_known[gn] = true;
+	if ( class_table[victim->class].default_group != NULL
+	&&   ( gn = group_lookup( class_table[victim->class].default_group ) ) >= 0 )
+	    victim->pcdata->group_known[gn] = true;
+    }
+}
+
 void do_sset( CHAR_DATA *ch, char *argument )
 {
     char buf[MAX_STRING_LENGTH];
@@ -4661,6 +4694,7 @@ void do_sset( CHAR_DATA *ch, char *argument )
 		victim->pcdata->learned[sn] = 0;
 		cleared++;
 	    }
+	sync_class_groups( victim, victim->class, true );
 	skill_grants_forget( victim );
 	snprintf( buf, sizeof(buf), "All %s skills reset to 0 (%d cleared).\n\r",
 		  victim->name, cleared );
@@ -5069,7 +5103,11 @@ void do_mset( CHAR_DATA *ch, char *argument )
             return;
         }
 
-        victim->class = clamp_sh_int( class );
+        {
+            int old_class = victim->class;
+            victim->class = clamp_sh_int( class );
+            sync_class_groups( victim, old_class, false );
+        }
 	if(victim != ch)
 	  snprintf(buf, sizeof(buf),"%s Class now set to %s.\n\r",victim->name,class_table[class].name);
 	else

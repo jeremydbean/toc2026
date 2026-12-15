@@ -138,6 +138,26 @@ class SetSkillModesLiveTests(unittest.TestCase):
                 for never in ("petrify", "socket", "set bonus", "phase", "dshield", "baura"):
                     self.assertNotIn(never, all_sk, never)
 
+                # Changing class + reset must clear old class groups (e.g. mage basics/default)
+                # and sync group_known to the new class.
+                god.must("set char zsswar class mage", "Class now set to mage")
+                war.sync("save")
+                pfile_mage = (mud.player_dir / "Zsswar").read_text(encoding="latin-1")
+                self.assertIn("Gr 'mage basics'", pfile_mage)
+                self.assertIn("Gr 'mage default'", pfile_mage)
+                self.assertNotIn("Gr 'warrior basics'", pfile_mage)
+                self.assertNotIn("Gr 'warrior default'", pfile_mage)
+
+                god.must("set char zsswar class warrior", "Class now set to warrior")
+                god.must("set skill zsswar reset", "skills reset to 0")
+                war.sync("save")
+                pfile_war = (mud.player_dir / "Zsswar").read_text(encoding="latin-1")
+                self.assertEqual(saved_skills(mud, "Zsswar"), {})
+                self.assertIn("Gr 'warrior basics'", pfile_war)
+                self.assertIn("Gr 'warrior default'", pfile_war)
+                self.assertNotIn("Gr 'mage basics'", pfile_war)
+                self.assertNotIn("Gr 'mage default'", pfile_war)
+
 
 if __name__ == "__main__":
     unittest.main()

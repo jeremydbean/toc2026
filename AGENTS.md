@@ -9840,3 +9840,6 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 
 ## Uncapped dungeon per-run level gain (2026-12-15)
 - `src/dungeon_rules.c` (`dxp_after_cap`), `src/dungeon.c` (`dungeon_award_kill`), `area/dungeon/tuning.dat`, `wiki/dungeon-design.md`: `xp.cap.levels` and `xp.cap.hard` now accept `0` (uncapped) and ship at `0` (was `5` and `6.25`). When `cap <= 0`, `dxp_after_cap` skips the per-run cap and taper (keeping `kill_max`), and `dungeon_award_kill` always applies rested XP instead of cutting it off near a taper.
+
+## SET SKILL reset and SET CHAR class group_known sync (2026-12-15)
+- `src/act_wiz.c` (`sync_class_groups`, `do_sset`, `do_mset`): `SET SKILL <name> reset` now clears all `group_known[]` entries and re-enables only `"rom basics"` plus the character's current class's `base_group`/`default_group`; `SET CHAR <name> class <class>` now swaps out the old class's `base_group`/`default_group` for the new class's. Verified in `tests/test_set_skill_modes.py`.

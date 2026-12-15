@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261215ssetgroups 2026-12-15 staff
+Fixed SET SKILL <name> reset and SET CHAR <name> class so changing a
+character's class or resetting skills also clears/swaps class skill groups
+(group_known) instead of leaving the previous class's groups behind.
+
 @ 20261215nocap 2026-12-15
 Removed the per-run level-gain cap in dungeons (xp.cap.levels and xp.cap.hard
 now default to 0 / uncapped), so experience and rested bonuses no longer taper
