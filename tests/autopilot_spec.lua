@@ -417,13 +417,13 @@ test("turns AUTOLOOT and AUTOGOLD on only when AUTOLIST says they are off", func
   eq(#b.take(), 0, "never toggles back on its own")
 end)
 
-test("two foes at once below 60% hp: flees, then rests", function()
+test("two foes at once below 35% hp (with no draught): flees, then rests", function()
   local b = bot()
   b.ap:command("start")
   b.ap:gmcp("Dungeon.Map", { run = 9, floor = 2, floors = 4, rooms = {} })
   b.ap.shrine_done = true
   b.room(40016, { w = 40015 })
-  b.ap:gmcp("Char.Vitals", { hp = 50, maxhp = 100, mana = 100, maxmana = 100 })
+  b.ap:gmcp("Char.Vitals", { hp = 30, maxhp = 100, mana = 100, maxmana = 100 })
   b.ap:gmcp("Room.Chars", { chars = { { name = "a swashbuckler", npc = true, fighting = true },
                                      { name = "a goblin captain", npc = true, fighting = true } } })
   b.ap:gmcp("Char.Target", { fighting = true })
@@ -1086,6 +1086,31 @@ test("returns to the boss room after fleeing and healing instead of idling on du
   b.take()
   b.tick(5)
   yes(has(b.take(), "s"), "walks straight back to the boss room after healing")
+end)
+
+test("failed lure pull immediately returns to unfinished room instead of wandering off", function()
+  local b = bot()
+  b.ap:start("hard")
+  b.ap:gmcp("Char.Status", { level = 15, class = "warrior" })
+  b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 200, maxmana = 200 })
+  b.ap.spells = { lure = { level = 8, mana = 20 } }
+  b.ap:gmcp("Dungeon.Map", { run = 42, floor = 5, floors = 5, rooms = {} })
+  b.room(40293, { n = 40292 })
+  b.room(40292, { s = 40293 })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "boss", npc = true }, { name = "add", npc = true } } })
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "s"), "steps back south to lure")
+  eq(b.ap.visited[40292], nil, "unmarks 40292 so failed pull revisits it")
+  eq(b.ap.unfinished_rooms[40292], true, "tracks 40292 as unfinished")
+
+  b.room(40293, { n = 40292 })
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.tick(5)
+  yes(has(b.take(), "cast 'lure' north"), "tries lure north")
+  b.ap:line("Nothing to the north would come at a noise.")
+  b.tick(5)
+  yes(has(b.take(), "n"), "walks straight back north to 40292 after lure fails")
 end)
 
 test("the package script loads in a stubbed Mudlet and answers AP", function()

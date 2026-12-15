@@ -167,7 +167,7 @@ AP.defaults = {
   opener = nil,             -- e.g. "backstab": opens each fight ("&lt;opener&gt; foe");
                             -- thieves get backstab unless AP OPENER says otherwise
   pack_size = 2,            -- this many foes on us at once ...
-  pack_flee_hp = 60,        -- ... below this hp %: flee, then rest
+  pack_flee_hp = 35,        -- ... below this hp % (with no heal left): flee, then rest
   combat_every = 3,
   cast = true,              -- casters cast: the best known attack spell in a
                             -- fight, buffs between fights, a cure when hurt
@@ -443,6 +443,7 @@ function AP:reset_floor()
   self.pull_failed = {}     -- crowded room num -&gt; true once pull failed/exhausted
   self.shove_failed = {}    -- room num -&gt; true once shove refused there
   self.shove_tries = {}     -- room num -&gt; attempts
+  self.unfinished_rooms = {} -- room num -&gt; true when we left/fled/pulled with foes still alive
   self.kill_sent = nil
   self.stair_blocked = false
   self.swept = 0
@@ -1593,17 +1594,17 @@ function AP:decide(now)
       self:send("flee")
       self.need_rest = true
       self:wait(2)
+    elseif self:hp_pct() &lt; self.cfg.heal_below_hp and self:quaff_draught(true, false) then
+      self:wait(self.cfg.combat_every)
+    elseif self:hp_pct() &lt; self.cfg.heal_below_hp and self:heal_spell() then
+      self:send("cast '" .. self:heal_spell() .. "'")
+      self:wait(self.cfg.combat_every)
     elseif self:pack() &gt;= self.cfg.pack_size and self:hp_pct() &lt; self.cfg.pack_flee_hp then
       self:say(self:pack() .. " foes at once: fleeing to rest.")
       if self.room then self.visited[self.room] = nil end
       self:send("flee")
       self.need_rest = true
       self:wait(2)
-    elseif self:hp_pct() &lt; self.cfg.heal_below_hp and self:quaff_draught(true, false) then
-      self:wait(self.cfg.combat_every)
-    elseif self:hp_pct() &lt; self.cfg.heal_below_hp and self:heal_spell() then
-      self:send("cast '" .. self:heal_spell() .. "'")
-      self:wait(self.cfg.combat_every)
     elseif self.maxmana and self.maxmana &gt; 0 and self:mana_pct() &lt; self.cfg.rest_below_mana
         and self:quaff_draught(false, true) then
       self:wait(self.cfg.combat_every)
@@ -1827,12 +1828,14 @@ function AP:decide_dungeon(now)
   -- or a bow from an adjacent safe room, or SHOVE an extra mob out), then
   -- open with the opener (a thief's backstab) or plain attacks.
   if self:foes_here() then
+    if self.room then self.unfinished_rooms[self.room] = true end
     local foes = self:foe_count()
     if cfg.split and foes &gt;= (cfg.crowd_size or 2) then
       if self:can_pull() and not self.pull_failed[self.room] then
         local back_dir, safe_room = self:split_exit(true)
         if back_dir and safe_room and REV_DIR[back_dir] then
           self.pull_target = { from = safe_room, dir = REV_DIR[back_dir], room = self.room, tries = 0 }
+          self.visited[self.room] = nil
           self:say(foes .. " foes here: stepping back to pull one.")
           self:step(back_dir)
           return
@@ -1867,6 +1870,8 @@ function AP:decide_dungeon(now)
     end
     self:wait(1.5)
     return
+  elseif self.room then
+    self.unfinished_rooms[self.room] = nil
   end
 
   -- Standing in a safe adjacent room to pull one mob out of a crowded room.
@@ -1964,7 +1969,9 @@ function AP:decide_dungeon(now)
       and (self:mana_pct() &lt; cfg.rest_below_mana
            or (self.need_rest and self:mana_pct() &lt; cfg.rest_until))
   if (low_hp or low_mana) and self:quaff_draught(low_hp, low_mana) then
-    if self.need_rest and not (low_hp and self.heal_draughts == 0) then
+    local mended_hp = self:hp_pct() &gt;= cfg.rest_until
+    local mended_mana = not (self.maxmana and self.maxmana &gt; 0) or self:mana_pct() &gt;= cfg.rest_until
+    if self.need_rest and mended_hp and mended_mana then
       self.need_rest = false
     end
     self:wait(1.5)
@@ -2035,7 +2042,15 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- All walked: down the stair, or head back to the boss room.
+  -- All walked: revisit any room where we left foes alive (after fleeing
+  -- or a failed lure/pull), then go down the stair or head back to the boss.
+  for rnum in pairs(self.unfinished_rooms) do
+    if rnum ~= self.room then
+      local r = self:go_to(rnum, true)
+      if r == false then self:say("heading back to finish the foes we left.") return end
+    end
+  end
+
   if last then
     local boss = self:find_kind("boss", true)
     if boss and self.room ~= boss then
