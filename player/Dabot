@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797345344
+LogO 1797359104
 Vers 4
 Prom ~
 Race human~
@@ -17,7 +17,7 @@ FeatUsed 64
 FeatHint 544
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
-WebNotice 1
+WebNotice 2
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
 AbilVer 4
 KitVer 1
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 1835
+Plyd 1879
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -39,7 +39,7 @@ Room 39800
 Dungeon 0 1797344846 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  120 120 237 513 148 148
+HMV  120 120 240 513 148 148
 NewGold 0
 NewPlat 0
 NewCopp 656
@@ -60,6 +60,7 @@ AchCompass 0
 AchTriforce 0
 Achv level-5 1797343638
 Achv first-kill 1797343679
+Achv well-rested 1797359060
 Achv visit-mud-school 1797343526
 Achv mastered-1 1797343611
 Achv mastered-5 1797343611
@@ -87,8 +88,8 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797345344
-Rested 0 1
+LastOut  1797359104
+Rested 380 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
 SesDur   1818
@@ -147,13 +148,25 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 120 513 148
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
+Sk 1 'armor'
+Sk 1 'burning hands'
+Sk 1 'chill touch'
+Sk 1 'detect invis'
 Sk 100 'earthquake'
+Sk 1 'faerie fire'
+Sk 1 'fly'
+Sk 1 'giant strength'
 Sk 100 'harm'
+Sk 1 'identify'
 Sk 100 'infravision'
+Sk 1 'lightning bolt'
+Sk 1 'magic missile'
 Sk 100 'major globe'
 Sk 100 'plague'
+Sk 1 'refresh'
+Sk 1 'shield'
 Sk 100 'vortex'
 Sk 100 'ventriloquate'
 Sk 100 'axe'
@@ -186,6 +199,8 @@ Sk 100 'fast healing'
 Sk 100 'door bash'
 Sk 100 'ride'
 Sk 100 'shove'
+Sk 1 'scrolls'
+Sk 1 'wands'
 Sk 100 'recall'
 Sk 100 'smite'
 Sk 100 'provoke'
@@ -199,9 +214,12 @@ Sk 100 'disguise'
 Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
+Gr 'warrior basics'
 Gr 'mage default'
-AffD 'sanctuary'  24  32   0   0        128          0
-AffD 'haste'  27  32   3   2    2097152          0
+Gr 'warrior default'
+Gr 'warrior guild'
+AffD 'haste'  27  31   3   2    2097152          0
+AffD 'sanctuary'  23  31   0   0        128          0
 End
 
 #O
@@ -211,7 +229,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 170 0 0
+Val  0 0 169 0 0
 End
 
 #O
