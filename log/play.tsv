@@ -59486,3 +59486,39 @@
 1797343990	cmd	DaBot	6	40023	dungeon.are	standing	75	0	-	west		A stair of floating stones //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.  Stepping stones	-	+
 1797343991	cmd	DaBot	6	40023	dungeon.are	standing	75	0	-	kill	foe	Your pierce misses Thessaly the Grey Ward. // Your pierce scratches Thessaly the Grey Ward. // Your pierce grazes Thessaly the Grey Ward.	-	-
 1797344053	laid	-	0	0	-	921	component	60	a rakshasa's claw	7218	sewer.are	scatter
+1797344066	got	DaBot	6	40023	dungeon.are	39830	a Plain cloak	armor	6	612	autoloot	corpse of Thessaly the Grey Ward
+1797344066	coin	DaBot	6	40023	dungeon.are	+1	loot	autoloot	corpse of Thessaly the Grey Ward	149
+1797344066	coin	DaBot	6	40023	dungeon.are	+10	loot	(violence)	corpse of Thessaly the Grey Ward	159
+1797344066	cmd	DaBot	6	40023	dungeon.are	standing	81	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 5 (19/20 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +1.2 levels (cap 5), 2305 experience, 213 quest points.	-	+
+1797344067	cmd	DaBot	6	40022	dungeon.are	standing	81	0	-	east		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797344068	cmd	DaBot	6	40021	dungeon.are	standing	81	0	-	south		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797344069	cmd	DaBot	6	40020	dungeon.are	standing	81	0	-	south		A corridor that goes on too long //   Gravity leans a little to one side, then rights itself.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797344071	cmd	DaBot	6	40019	dungeon.are	standing	81	0	-	south		A narrow bridge over nothing //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797344072	cmd	DaBot	6	40018	dungeon.are	standing	81	0	-	south		A cavern lit by dead stars //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797344073	cmd	DaBot	6	40017	dungeon.are	standing	81	0	-	south		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797344074	cmd	DaBot	6	40017	dungeon.are	standing	81	0	-	unlock	west	*Click*	-	-
+1797344075	cmd	DaBot	6	40017	dungeon.are	standing	81	0	-	open	west	Ok.	-	-
+1797344075	cmd	DaBot	6	40024	dungeon.are	standing	81	0	-	west		A sealed starvault //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.  An iron-bound	-	+
+1797344076	cmd	DaBot	6	40024	dungeon.are	standing	81	0	-	open	chest	It's already open.	-	-
+1797344076	got	DaBot	6	40024	dungeon.are	39830	a Sturdy mantle	armor	5	510	get	an iron-bound chest
+1797344076	coin	DaBot	6	40024	dungeon.are	+1500	loot	get	an iron-bound chest	1659
+1797344076	cmd	DaBot	6	40024	dungeon.are	standing	81	0	-	get	all chest	You get a Sturdy mantle from an iron-bound chest. // Upgrade: +15% toughness over an empty slot. // You get 15 silver coins from an iron-bound chest.	-	-
+1797344077	cmd	DaBot	6	40024	dungeon.are	standing	81	0	-	wear	mantle	You wear a Sturdy mantle about your body.	-	-
+1797344078	cmd	DaBot	6	40017	dungeon.are	standing	81	0	-	east		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797344079	cmd	DaBot	6	40016	dungeon.are	standing	81	0	-	east		A chamber with no walls //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797344080	cmd	DaBot	6	40015	dungeon.are	standing	81	0	-	north		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1797344081	cmd	DaBot	6	40014	dungeon.are	standing	81	0	-	north		A gallery of frozen light //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797344083	cmd	DaBot	6	40013	dungeon.are	standing	81	0	-	north		A corridor that goes on too long //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1797344084	cmd	DaBot	6	40012	dungeon.are	standing	81	0	-	north		A cavern lit by dead stars //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1797344085	cmd	DaBot	6	40011	dungeon.are	standing	81	0	-	north		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797344086	cmd	DaBot	6	40010	dungeon.are	standing	81	0	-	north		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797344088	cmd	DaBot	6	40009	dungeon.are	standing	81	0	-	north		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797344089	cmd	DaBot	6	40008	dungeon.are	standing	81	0	-	east		A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
+1797344090	cmd	DaBot	6	40007	dungeon.are	standing	81	0	-	east		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797344091	cmd	DaBot	6	40006	dungeon.are	standing	81	0	-	east		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797344093	cmd	DaBot	6	40005	dungeon.are	standing	81	0	-	south		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797344094	cmd	DaBot	6	40004	dungeon.are	standing	81	0	-	south		A chamber of silent bells //   Faint, dying stars drift past far below, too slow to watch.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797344095	cmd	DaBot	6	40003	dungeon.are	standing	81	0	-	south		A Healing Room //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.  This is a healing	-	+
+1797344096	cmd	DaBot	6	40003	dungeon.are	standing	81	0	-	who		[ 6 Human   W/W   ] DaBot is a testing bot. [*AFK*] // Players found: 1	-	-
+1797344096	cmd	DaBot	6	40002	dungeon.are	standing	81	0	-	south		A corridor that goes on too long //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797344098	cmd	DaBot	6	40002	dungeon.are	standing	81	0	-	kill	foe	Your pierce scratches the junior mindflayer. // The junior mindflayer parries your attack. // Your pierce scratches the junior mindflayer.	-	+
