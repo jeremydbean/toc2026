@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797360352
+LogO 1797360392
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 3127
+Plyd 3167
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 67 10
-MeleeRatio 1204 67
+SkillDamage 4 68 10
+MeleeRatio 1166 68
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 99 99 0 20802 39 20802 2 0 0 20802 2972 5 6 1 1 1 5 3 2 25 25 11 4 1 -
 DMastery void 1
-HMV  136 143 291 552 154 154
+HMV  137 143 293 552 154 154
 NewGold 1
 NewPlat 0
-NewCopp 384
+NewCopp 403
 NewSilv 106
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 76
+AchKills 77
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797360352
+LastOut  1797360392
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 777
-Exp  20767
+Exp  20867
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -137,8 +137,7 @@ Tutorial 1 1607487
 TutSchool 1
 Save  -3
 Alig  0
-Hit   2
-Dam   3
+Dam   1
 ACs 88 88 88 88
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
@@ -149,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 549 154
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -219,9 +218,9 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'   9   1   0   0          0          0
-AffD 'haste'  18  10   3   2    2097152          0
-AffD 'sanctuary'  19  10   0   0        128          0
+AffD 'poison'   9   0   0   0          0          0
+AffD 'haste'  18   9   3   2    2097152          0
+AffD 'sanctuary'  18   9   0   0        128          0
 End
 
 #O
@@ -231,7 +230,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 148 0 0
+Val  0 0 147 0 0
 End
 
 #O
@@ -246,7 +245,7 @@ End
 #O
 Vnum 3701
 Nest 0
-Wear 16
+Wear -1
 Cost 0
 Cond 99
 Repd 0
@@ -984,6 +983,24 @@ Val  1 1 1 1 0
 ExDe moth-eaten circlet junk provenance~ a Moth-eaten circlet, item level 9.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359330000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed war axe junk~
+ShD  a Frayed war axe~
+Desc A Frayed war axe lies here.~
+Wear 16
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  5 1 11 3 0
+ExDe frayed war axe junk provenance~ a Frayed war axe, item level 10.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797360371000.
 ~
 End
 

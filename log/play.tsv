@@ -30145,3 +30145,18 @@
 1797360334	cmd	DaBot	10	40011	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
 1797360352	laid	-	0	0	-	929	herb	48	an alfalfa sprout	13048	lakes.are	scatter
 1797360352	laid	-	0	0	-	930	herb	46	a juniper berry	13042	lakes.are	scatter
+1797360371	got	DaBot	10	40011	dungeon.are	39820	a Frayed war axe	weapon	10	51040	autoloot	corpse of a wolf
+1797360371	coin	DaBot	10	40011	dungeon.are	+1	loot	autoloot	corpse of a wolf	20985
+1797360371	coin	DaBot	10	40011	dungeon.are	+18	loot	(violence)	corpse of a wolf	21003
+1797360371	cmd	DaBot	10	40011	dungeon.are	standing	93	0	-	drink	jug	You drink water from an endless water jug.	-	-
+1797360372	cmd	DaBot	10	40011	dungeon.are	standing	93	0	-	drink	jug	You drink water from an endless water jug. // You do not feel thirsty.	-	-
+1797360372	cmd	DaBot	10	40011	dungeon.are	standing	93	0	-	eat	snack	You eat an endless snack pack. // You are no longer hungry.	-	-
+1797360372	cmd	DaBot	10	40011	dungeon.are	standing	93	0	-	eat	snack	You eat an endless snack pack. // You are full.	-	-
+1797360372	cmd	DaBot	10	40011	dungeon.are	standing	93	0	-	wear	axe	You stop using a sub issue dagger. // You wield a Frayed war axe. // A Frayed war axe feels like a part of you!	-	-
+1797360373	cmd	DaBot	10	40011	dungeon.are	standing	93	0	-	kill	foe	Your slash grazes a bear. // A bear parries your attack. // Your slash hits a bear.	-	+
+1797360392	laid	-	0	0	-	932	herb	37	a sprig of catnip	15111	campus.are	scatter
+1797360392	got	DaBot	10	40011	dungeon.are	39950	a chipped gloomstone	treasure	1	1	autoloot	corpse of a bear
+1797360392	coin	DaBot	10	40011	dungeon.are	+1	loot	autoloot	corpse of a bear	21004
+1797360392	coin	DaBot	10	40011	dungeon.are	+18	loot	(violence)	corpse of a bear	21022
+1797360392	cmd	DaBot	10	40011	dungeon.are	standing	95	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (19/21 cleared), 123 min left. // The stair down is in A frozen stair going down, 2 rooms away: head north from here, then go DOWN. // This run: +1.3 levels (cap 0), 2680 experience, 18	-	+
+1797360393	cmd	DaBot	10	40011	dungeon.are	standing	95	0	-	kill	foe	Your slash scratches the vicious warg. // Your slash scratches the vicious warg. // Your slash misses the vicious warg.	-	-
