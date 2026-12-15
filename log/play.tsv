@@ -32773,3 +32773,7 @@
 1797373883	cmd	DaBot	21	40301	dungeon.are	standing	67	0	-	west		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
 1797373885	cmd	DaBot	21	40301	dungeon.are	standing	67	0	-	sleep		You go to sleep.	-	-
 1797373898	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=18 secs=900
+1797373981	cmd	DaBot	21	40301	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797373982	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797373982	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 12 mana   // Level 16: infravision          14 mana  	-	+
+1797373983	cmd	DaBot	21	40301	dungeon.are	standing	100	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (25/25 cleared), 57 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
