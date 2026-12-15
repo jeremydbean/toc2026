@@ -30868,3 +30868,8 @@
 1797367298	laid	-	0	0	-	1152	herb	37	a sprig of catnip	15128	campus.are	scatter
 1797367344	laid	-	0	0	-	1153	herb	49	a pomegranate	7652	ultima.are	scatter
 1797367344	laid	-	0	0	-	1154	herb	37	a sprig of catnip	7619	ultima.are	scatter
+1797367436	laid	-	0	0	-	1155	herb	34	an amaranth plant	3756	school.are	scatter
+1797367438	cmd	DaBot	11	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797367439	cmd	DaBot	11	40034	dungeon.are	standing	100	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797367440	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797367441	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes a champion large, grey wolf. [-5] // Your slash misses a champion large, grey wolf. [-0]	-	-
