@@ -34027,3 +34027,6 @@
 1797377936	cmd	DaBot	26	40138	dungeon.are	fighting	57	0	fight	restore	self	DaBot restored.	-	-
 1797377962	cmd	DaBot	26	40138	dungeon.are	fighting	73	0	fight	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
 1797377969	refused	DaBot	26	40138	dungeon.are	fighting	75	1	fight	(unknown)		Huh? Did you mean WEST or REST?	refusal:unknown-command	-
+1797377975	refused	DaBot	26	40138	dungeon.are	fighting	76	0	fight	(unknown)		Huh? Try HELP DESTRUCTION.	refusal:unknown-command	-
+1797377979	refused	DaBot	26	40138	dungeon.are	fighting	76	1	fight	(unknown)		Huh? Did you mean HELP?	refusal:unknown-command	-
+1797377986	cmd	DaBot	26	40138	dungeon.are	fighting	50	0	fight	help	destruction	Passive.  When your THIRD ATTACK comes, a small chance that instead // of striking you shatter your opponent's weapon for good.  You must both // be wielding weapons.  Skill and strength raise the chance; a higher	-	+
