@@ -59372,3 +59372,10 @@
 1797343744	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate       n/a       // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
 1797343760	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	char self 	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
 1797343768	cmd	DaBot	5	40005	dungeon.are	standing	100	21	-	set	char self items 1500	Set DaBot's carry item limit to 1500.	-	-
+1797343777	cmd	DaBot	5	40005	dungeon.are	standing	100	18	-	set	char self encumbrance 1500	Set DaBot's carry encumbrance limit to 1500.	-	-
+1797343785	cmd	DaBot	5	40005	dungeon.are	standing	100	2	-	vnum	endless	No mobiles by that name. // [ 3093] an endless water jug // [ 3094] an endless snack pack	-	-
+1797343785	laid	-	0	0	-	873	component	67	a beholder's eye	6520	dwarves.are	scatter
+1797343787	got	DaBot	5	40005	dungeon.are	3093	an endless water jug	drink container	1	0	load	-
+1797343787	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	load	obj 3093	You create an endless water jug.	-	-
+1797343789	got	DaBot	5	40005	dungeon.are	3094	an endless snack pack	food	1	0	load	-
+1797343789	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	load	obj 3094	You create an endless snack pack.	-	-
