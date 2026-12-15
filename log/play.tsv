@@ -30978,3 +30978,10 @@
 1797367867	cmd	DaBot	11	40008	dungeon.are	standing	98	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (7/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 853 experience, 0 quest points.	-	+
 1797367868	cmd	DaBot	11	40009	dungeon.are	standing	98	0	-	south		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Candle // stubs line a ledge, every one burned to the stone.	-	+
 1797367870	cmd	DaBot	11	40009	dungeon.are	standing	98	0	-	kill	foe	A shadow dodges your attack. // Your slash scratches a shadow. [-3] // Your slash hits a shadow. [-9]	-	+
+1797367891	level	DaBot	12	40009	dungeon.are	11	12	W	0	24105	6964	(violence)
+1797367891	coin	DaBot	12	40009	dungeon.are	+1	loot	autoloot	corpse of a shadow	1416828
+1797367891	coin	DaBot	12	40009	dungeon.are	+22	loot	(violence)	corpse of a shadow	1416850
+1797367891	cmd	DaBot	12	40009	dungeon.are	standing	90	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (8/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 996 experience, 0 quest points.	-	+
+1797367892	cmd	DaBot	12	40009	dungeon.are	standing	90	0	-	spells		Level  8: ventriloquate        16 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797367893	cmd	DaBot	12	40010	dungeon.are	standing	90	0	-	east		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797367894	cmd	DaBot	12	40010	dungeon.are	standing	90	0	-	kill	foe	Your slash grazes a wraith. [-6] // Your slash grazes a wraith. [-7] // Your slash grazes a wraith. [-7]	-	+
