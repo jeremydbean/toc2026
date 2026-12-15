@@ -58509,3 +58509,12 @@
 1797298603	cmd	Luciano	48	40238	dungeon.are	standing	98	0	-	north		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.	-	+
 1797298603	laid	-	0	0	-	1341	herb	44	a sprig of aconite	28009	pyramid.are	scatter
 1797298605	cmd	Luciano	48	40238	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797298609	cmd	Luciano	48	40239	dungeon.are	standing	100	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797298611	cmd	Luciano	48	40240	dungeon.are	standing	100	0	-	west		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797298612	cmd	Luciano	48	40241	dungeon.are	standing	100	0	-	west		A stair going down //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.  Steps of black glass lead down toward a deeper, redder	-	+
+1797298613	cmd	Luciano	48	40250	dungeon.are	standing	100	0	-	down		Found for you: Superior greaves of the Sage. // Not an upgrade: -2% damage per round over Grimmarch legguards. // Found for you: a Keen pendant of Breas.	-	+
+1797298614	cmd	Luciano	48	40251	dungeon.are	standing	100	0	-	north		A forgotten fire shrine //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.  A shrine of pale stone glows here,	-	+
+1797298616	cmd	Luciano	48	40251	dungeon.are	standing	100	0	-	kill	foe	The hellhound parries your attack. // The hellhound parries your attack. // Your pound devastates the hellhound! [-29]	-	+
+1797298618	cmd	Luciano	48	40251	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the hellhound! [-77]	-	-
+1797298621	cmd	Luciano	48	40251	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-197]	-	-
+1797298624	cmd	Luciano	48	40251	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-164]	-	-
