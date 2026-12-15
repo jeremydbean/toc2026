@@ -1006,8 +1006,13 @@ function AP:on_room(data)
     self.rooms[num] = { exits = exits, doors = doors }
     self.visited[num] = true
     self.last_dungeon_room = num
-    if type(data.name) == "string" and string.find(data.name:lower(), "healing room", 1, true) then
-      self.kinds[num] = "healing"
+    if type(data.name) == "string" then
+      local low = data.name:lower()
+      if string.find(low, "healing room", 1, true) then
+        self.kinds[num] = "healing"
+      elseif string.find(low, "stair going down", 1, true) then
+        self.kinds[num] = "stairs"
+      end
     end
   elseif self.in_run then
     -- Left the dungeon to an outside room (e.g. Hollis Vane's hall after
@@ -1145,6 +1150,18 @@ function AP:line(text)
       self.stair_blocked = false
       if self.floor &lt; self.floors then self:say("floor cleared: to the stair.") end
     end
+  elseif has(text, "With the guardian fallen, the stair down lies open")
+      or has(text, "The warden opens the stair down") then
+    self.cleared = true
+    self.stair_blocked = false
+    if self.floor and self.floors and self.floor &lt; self.floors then
+      self:say("stair open: heading down.")
+    end
+  elseif self:in_dungeon() and self.room
+      and (string.match(text, "^%[Exits:.*%f[%a]down%f[%A]")
+           or has(text, "A narrow stair winds down into the dark")
+           or has(text, "The stair down is right here: go DOWN")) then
+    self.kinds[self.room] = "stairs"
   elseif has(text, "A warding shrine stands here") then
     self.shrine_here = true
   elseif has(text, "A shrine of pale stone glows here") or has(text, "(DUNGEON SHRINE)") then

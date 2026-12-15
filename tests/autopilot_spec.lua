@@ -1042,6 +1042,26 @@ test("splits crowded rooms by stepping back to lure, shooting with a bow, or sho
   yes(has(s.take(), "kill foe"), "falls back cleanly to kill foe when shove is refused")
 end)
 
+test("remembers stair room from room name or [Exits: ... down] even without exits.d or Dungeon.Map kind", function()
+  local b = bot()
+  b.ap:start("hard")
+  b.ap:gmcp("Dungeon.Map", { run = 40, floor = 1, floors = 5, rooms = {} })
+  b.ap:gmcp("Room.Info", { num = 40201, name = "A crooked stair landing", exits = { n = 40202, s = 40197 }, doors = {} })
+  -- Visit the stair room BEFORE clearing (no exits.d, no kind="stairs"):
+  b.ap:gmcp("Room.Info", { num = 40202, name = "A stair going down", exits = { s = 40201 }, doors = {} })
+  eq(b.ap.kinds[40202], "stairs", "remembers stair room from Room.Info name")
+  -- Walk back to 40201 and kill guardian -> stair opens!
+  b.ap:gmcp("Room.Info", { num = 40201, name = "A crooked stair landing", exits = { n = 40202, s = 40197 }, doors = {} })
+  b.ap:line("With the guardian fallen, the stair down lies open.")
+  eq(b.ap.cleared, true, "guardian death line marks floor cleared")
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "n"), "walks straight back north to the remembered stair room")
+  b.ap:gmcp("Room.Info", { num = 40202, name = "A stair going down", exits = { s = 40201 }, doors = {} })
+  b.tick(5)
+  yes(has(b.take(), "d"), "goes down the stair immediately")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
