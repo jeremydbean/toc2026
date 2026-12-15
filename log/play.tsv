@@ -56589,3 +56589,24 @@
 1797293999	cmd	Luciano	45	40165	dungeon.are	standing	100	0	-	north		A cooling lava tube //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
 1797294000	cmd	Luciano	45	40165	dungeon.are	standing	100	0	-	kill	foe	Your pound grazes An Ember Drake. [-5] // Your pound scratches An Ember Drake. [-1]	-	-
 1797294003	cmd	Luciano	45	40165	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-130]	-	-
+1797294006	cmd	Luciano	45	40165	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797294008	cmd	Luciano	45	40165	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ember Drake! [-70]	-	-
+1797294011	cmd	Luciano	45	40165	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** An Ember Drake! [-65]	-	-
+1797294014	cmd	Luciano	45	40165	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-278]	-	-
+1797294017	cmd	Luciano	45	40165	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> An Ember Drake! [-189]	-	-
+1797294020	cmd	Luciano	45	40165	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** An Ember Drake! [-60]	-	-
+1797294023	got	Luciano	45	40165	dungeon.are	39826	Sound sandals	armor	45	688770	autoloot	corpse of An Ember Drake
+1797294023	got	Luciano	45	40165	dungeon.are	39837	a draught of deep mana	potion	45	344385	autoloot	corpse of An Ember Drake
+1797294023	coin	Luciano	45	40165	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	4811443327
+1797294023	coin	Luciano	45	40165	dungeon.are	+90	loot	cast	corpse of An Ember Drake	4811443417
+1797294023	cmd	Luciano	45	40165	dungeon.are	fighting	96	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< An Ember Drake! [-221] // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
+1797294026	cmd	Luciano	45	40165	dungeon.are	standing	96	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (18/26 cleared), 103 min left. // The stair down is in A stair going down, 3 rooms away: head south from here, then go DOWN. // This run: +1.0 levels (cap 6.625), 2121 experience, 0 	-	+
+1797294026	cmd	Luciano	45	40161	dungeon.are	standing	96	0	-	north		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  Old chains hang // from the walls, their links fused together by heat.	-	+
+1797294027	cmd	Luciano	45	40160	dungeon.are	standing	96	0	-	north		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.  The	-	+
+1797294028	cmd	Luciano	45	40164	dungeon.are	standing	96	0	-	west		A Healing Room //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.  This is a healing room.	-	+
+1797294029	laid	-	0	0	-	1038	herb	35	a sprig of angelica	9324	galaxy.are	scatter
+1797294029	laid	-	0	0	-	1039	herb	48	an alfalfa sprout	9347	galaxy.are	scatter
+1797294029	laid	-	0	0	-	1040	component	60	a rakshasa's claw	20529	emerald.are	scatter
+1797294030	cmd	Luciano	45	40168	dungeon.are	standing	100	0	-	west		A ledge above glowing rock //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1797294031	cmd	Luciano	45	40168	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ A Scorched Giant! [-90]	-	-
+1797294034	cmd	Luciano	45	40168	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-288]	-	-
