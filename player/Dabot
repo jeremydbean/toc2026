@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378447
+LogO 1797378489
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 21222
+Plyd 21264
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  349 389 922 1162 256 256
+HMV  340 389 924 1162 256 256
 NewGold 24
 NewPlat 27
 NewCopp 560
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378447
+LastOut  1797378489
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 381 1162 256
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,7 +235,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  25   4   3   2    2097152          0
+AffD 'haste'  25   3   3   2    2097152          0
 End
 
 #O
@@ -2380,21 +2380,6 @@ ExDe plain greaves common provenance~ Plain greaves, item level 27.
 Quality: common; made for a mage.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378403000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
