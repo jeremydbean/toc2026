@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377383
+LogO 1797377434
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 20158
+Plyd 20209
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  254 352 527 1092 244 244
+HMV  287 352 372 1092 134 244
 NewGold 29
 NewPlat 14
 NewCopp 3333
@@ -107,7 +107,8 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797377383
+AchSet psi-disciplines 0 ~
+LastOut  1797377434
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -121,7 +122,7 @@ SesQuest 0
 QuestPnts 2386
 Exp  51746
 Act  66812
-AfBy 2097152
+AfBy 2097216
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -154,9 +155,9 @@ Trai 31
 Tutorial 1 1877823
 TutSchool 1
 Alig  -1000
-Hit   3
-Dam   13
-ACs 65 65 65 65
+Hit   8
+Dam   18
+ACs 115 115 115 115
 Attr 13 13 13 13 13 9
 AMod 4 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -166,7 +167,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 352 1092 244
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,7 +234,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  25   3   3   2    2097152          0
+AffD 'berserk'  25   2  50  17         64          0
+AffD 'berserk'  25   2   5  19         64          0
+AffD 'berserk'  25   2   5  18         64          0
+AffD 'haste'  25   2   3   2    2097152          0
 End
 
 #O
@@ -2575,21 +2579,6 @@ ExDe keen gauntlets draga magic provenance~ Keen gauntlets of Draga, item level 
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name sandals valhalla magic~
@@ -2697,21 +2686,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a mana draught~
 Desc A mana draught lies here.~
@@ -2759,21 +2733,6 @@ ExDe fine hatchet common provenance~ a Fine hatchet, item level 25.
 Quality: common; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376838000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
