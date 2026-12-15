@@ -59360,3 +59360,13 @@
 1797343711	cmd	DaBot	5	40005	dungeon.are	standing	98	0	-	set	skill self	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
 1797343712	laid	-	0	0	-	871	herb	49	a pomegranate	20155	prison.are	scatter
 1797343712	laid	-	0	0	-	872	component	85	a vial of crushed tarrasque scale	15209	campus.are	scatter
+1797343716	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	skill self regular 100	DaBot regular skills set to 100 (48 skills).	-	-
+1797343717	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
+1797343718	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	spells		Level  5: magic missile        50 mana   // Level  7: armor               n/a      chill touch         n/a       //           refresh             n/a      	-	+
+1797343726	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	char	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1797343730	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	skill	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797343735	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	skill reset	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797343738	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	skill self reset	All DaBot skills reset to 0 (64 cleared).	-	-
+1797343742	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	set	skill self regular 100	DaBot regular skills set to 100 (48 skills).	-	-
+1797343743	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	skills		Level  1: axe                100%      dagger             100%       //           flail              100%      mace               100%       //           sword              100%      whip               100%      	-	+
+1797343744	cmd	DaBot	5	40005	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate       n/a       // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
