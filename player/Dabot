@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797359650
+LogO 1797359720
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2425
+Plyd 2495
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 56 9
-MeleeRatio 1050 56
+SkillDamage 4 59 9
+MeleeRatio 1181 59
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 93 93 0 20802 33 20802 2 0 0 20802 2972 5 6 1 1 1 5 2 2 25 25 11 4 1 -
 DMastery void 1
-HMV  90 120 266 513 148 148
+HMV  109 130 268 516 148 148
 NewGold 1
 NewPlat 0
-NewCopp 158
+NewCopp 219
 NewSilv 79
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 65
+AchKills 68
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -88,7 +88,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797359650
+LastOut  1797359720
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -100,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 592
-Exp  19450
+Exp  19795
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -134,11 +134,11 @@ Prac 39
 Trai 14
 Tutorial 1 1607487
 TutSchool 1
-Save  -1
+Save  -3
 Alig  0
 Hit   2
 Dam   3
-ACs 87 87 87 88
+ACs 88 88 88 88
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 120 513 148
-Cond 0 11 11
+Cond 0 10 10
 Alias / who~
 Sk 1 'armor'
 Sk 1 'burning hands'
@@ -218,8 +218,8 @@ Gr 'warrior basics'
 Gr 'mage default'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  23  21   3   2    2097152          0
-AffD 'sanctuary'  21  21   0   0        128          0
+AffD 'haste'  23  20   3   2    2097152          0
+AffD 'sanctuary'  20  20   0   0        128          0
 End
 
 #O
@@ -229,13 +229,13 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 159 0 0
+Val  0 0 158 0 0
 End
 
 #O
 Vnum 3704
 Nest 0
-Wear 11
+Wear -1
 Cost 0
 Cond 100
 Repd 0
@@ -345,7 +345,7 @@ Nest 0
 Name frayed hood junk~
 ShD  a Frayed hood~
 Desc A Frayed hood lies here.~
-Wear 6
+Wear -1
 Lev  6
 Cost 612
 Cond 100
@@ -872,6 +872,82 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy cuff common~
+ShD  a Sturdy cuff~
+Desc A Sturdy cuff lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 9.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359668000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name nightwall shield rare~
+ShD  Nightwall, a shield~
+Desc Nightwall, a shield lies here.~
+ExtF 64
+Wear 11
+Lev  9
+Cost 3672
+Cond 100
+Repd 0
+AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 9 -1 -1 24 0 0
+Affect -1 9 -1 -1 24 0 0
+Affect -1 9 -1 3 12 0 0
+ExDe nightwall shield rare provenance~ Nightwall, a shield, item level 9.
+Quality: rare; made for a mage.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359689000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name champions coif oak magic~
+ShD  a Champion's coif of the Oak~
+Desc A Champion's coif of the Oak lies here.~
+ExtF 64
+Wear 6
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 9 -1 10 13 0 0
+ExDe champions coif oak magic provenance~ a Champion's coif of the Oak, item level 9.
+Quality: magic; made for a monk.
+Found by DaBot on floor 1 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797359710000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END

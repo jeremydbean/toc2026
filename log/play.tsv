@@ -30019,3 +30019,14 @@
 1797359690	cmd	DaBot	9	40007	dungeon.are	standing	63	0	-	wear	shield	You stop using a sub issue shield. // You wear Nightwall, a shield as a shield.	-	-
 1797359691	cmd	DaBot	9	40008	dungeon.are	standing	63	0	-	east		A chamber of frozen pillars //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
 1797359692	cmd	DaBot	9	40008	dungeon.are	standing	63	0	-	kill	foe	Your pierce scratches a bear. // Your pierce scratches a bear. // Your pierce scratches a bear.	-	-
+1797359710	got	DaBot	9	40008	dungeon.are	39824	a Champion's coif of the Oak	armor	9	1836	autoloot	corpse of a bear
+1797359710	got	DaBot	9	40008	dungeon.are	39837	a draught of second wind	potion	9	459	autoloot	corpse of a bear
+1797359710	coin	DaBot	9	40008	dungeon.are	+1	loot	autoloot	corpse of a bear	18101
+1797359710	coin	DaBot	9	40008	dungeon.are	+18	loot	(violence)	corpse of a bear	18119
+1797359711	cmd	DaBot	9	40008	dungeon.are	standing	56	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (9/19 cleared), 134 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1468 experience, 0 quest points.	-	+
+1797359711	cmd	DaBot	9	40008	dungeon.are	standing	56	0	-	wear	oak	You stop using a Frayed hood. // You wear a Champion's coif of the Oak on your head.	-	-
+1797359712	cmd	DaBot	9	40008	dungeon.are	standing	52	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797359713	cmd	DaBot	9	40008	dungeon.are	standing	86	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797359715	cmd	DaBot	9	40009	dungeon.are	standing	86	0	-	south		A frozen stair going down //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.  Steps cut into the ice	-	+
+1797359716	cmd	DaBot	9	40009	dungeon.are	standing	86	0	-	kill	foe	Your pierce grazes Pyke the Twice-Slain. // Your pierce scratches Pyke the Twice-Slain. // Your pierce grazes Pyke the Twice-Slain.	-	-
+1797359720	laid	-	0	0	-	895	herb	39	a chervil leaf	2031	catacomb.are	scatter
