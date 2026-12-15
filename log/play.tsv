@@ -59279,3 +59279,8 @@
 1797302192	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
 1797302207	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	help	bounty	BOUNTY BOUNTIES // Syntax: bounty //         dungeon bounty	-	+
 1797302222	cmd	Trentlin	54	39800	dungeon.are	standing	95	0	-	help	marks	MARKS 'DUNGEON MARKS' 'WARDEN SHOP' // Syntax: marks                   your Dungeon Marks, today's and in all //         marks shop              the warden's wares and their prices	-	+
+1797302245	cmd	Trentlin	54	39800	dungeon.are	standing	96	0	-	help	jeweler	JEWELER JEWELLER MIRABEL SOCKET UNSOCKET 'ADD SOCKET' // Syntax: socket <item>              what is set in a piece's sockets //         socket <gem> <item> [n]    set a stone, free	-	+
+1797302256	cmd	Trentlin	54	39800	dungeon.are	standing	96	0	-	help	gems	GEMS GEM // Seven stones drop in the dungeons, each some class's best: //   ruby        warrior      damroll and hit points in a weapon, strength	-	+
+1797302277	sightings	Trentlin	54	39800	dungeon.are	mob	39801:1/0/0 39800:1/0/0 4202:1/0/0 4468:1/0/0 53:1/0/0 4444:1/0/0 4801:1/0/0 4802:1/0/0 4201:1/0/0 98:1/0/0 2411:1/0/0
+1797302277	sightings	Trentlin	54	39800	dungeon.are	item	4446:1/0 4444:1/0
+1797302277	session	Trentlin	54	39800	dungeon.are	quit	302s	+0 levels	+0 exp	-700000 copper	0 kills	0 deaths	0 quests	45 commands	0 refused	coin: spent 70g	spent on: heal 70g	exp: none
