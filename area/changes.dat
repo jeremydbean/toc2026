@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261215newnotes 2026-12-15
+New characters now start caught up on existing board notes instead of seeing a
+backlog of unread notes on their first login; notes posted afterward still
+arrive as unread.
+
 @ 20261215carryurange 2026-12-15 staff
 Fixed a pfile load bug in fread_char where CarryN, CarryW, and CombatVerb
 passed fread_number() directly into the URANGE() macro, causing it to read

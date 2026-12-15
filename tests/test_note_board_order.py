@@ -249,6 +249,26 @@ class SameSecondTests(unittest.TestCase):
             self.assertIn("NoteSeq 3\n",
                           (mud.player_dir / "Zoldcursor").read_text(encoding="latin-1"))
 
+    def test_new_character_starts_with_no_pending_notes(self) -> None:
+        with LiveMud() as mud:
+            area = mud.root / "area"
+            board = (note("Zwriter", "all", "old announcement", ["before you joined"], 1795946400)
+                     + note("Zwriter", "all", "second old note", ["also before"], 1795946401))
+            (area / "notes.txt").write_bytes(board.encode("latin-1"))
+            mud.restart()
+
+            with mud.connect(timeout=120) as c:
+                create_character(c, "Zfreshnote", PW)
+                self.assertNotIn("unread note", "".join(c.transcript).lower())
+                c.sync("scroll 0")
+                self.assertIn("You have no unread notes.", c.sync("note read"))
+                # A note posted after creation still arrives as unread.
+                queue_replies(mud, ("zt-fresh-after", "Zfreshnote", "Welcome after creation."))
+                self.assertIn("Welcome after creation.", c.sync("note read"))
+                self.assertIn("You have no unread notes.", c.sync("note read"))
+                c.send("quit")
+                self.assertTrue(c.wait_closed())
+
 
 if __name__ == "__main__":
     unittest.main()

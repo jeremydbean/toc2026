@@ -672,6 +672,11 @@ void char_create_finalize_level1( CHAR_DATA *ch )
     /* On for every character made from now (tutorial.c); after
        the outfit, so the starting kit is no "first thing". */
     tutorial_new_character( ch );
+    /* Start caught up on existing notes so brand-new characters don't face
+       a backlog of old notes; notes posted afterward (even in the same
+       second) still arrive as unread. */
+    for ( NOTE_DATA *pnote = note_list; pnote != NULL; pnote = pnote->next )
+        note_mark_read( ch, pnote );
 }
 
 void char_create_send_welcome( CHAR_DATA *ch )

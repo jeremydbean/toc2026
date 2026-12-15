@@ -9834,3 +9834,6 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 ## fread_char URANGE macro fix & unreadable-pfile auto-bug-report (2026-12-15)
 - `src/save.c` (`fread_char`, `case 'C'`): `CarryN`, `CarryW`, and `CombatVerb` passed `fread_number(fp)` directly to `URANGE(a, b, c)`, which evaluates `b` multiple times and consumed the next keyword as a number (`Fread_number: bad format`). All three now read into a local `int val = fread_number(fp)` before calling `URANGE`. `tests/test_hp_trial.py` now keeps `items`/`encumbrance` overrides active across save+relog to verify round-trip loading.
 - `src/save.c` (`load_char_obj`) & `src/comm.c`: when a character file is unreadable, `load_char_obj` now also calls `append_file(ch, BUG_FILE, buf)` to automatically file an in-game immortal bug report, and the login refusal message tells the player to email `admin@timesofchaos.com` or visit `https://timesofchaos.com` (Help & Bugs). Verified in `tests/test_player_file_refusal.py`.
+
+## New characters start with no pending notes (2026-12-15)
+- `src/web_char.c` (`char_create_finalize_level1`): loops `note_list` calling `note_mark_read(ch, pnote)` so both in-game and web-created new characters start caught up on existing notes without a backlog, while notes posted afterward (even in the same second) still arrive as unread. Verified in `tests/test_note_board_order.py`.
