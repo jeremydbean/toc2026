@@ -31064,3 +31064,51 @@
 1797368155	cmd	DaBot	12	40020	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (18/20 cleared), 113 min left. // The stair down is in A stair going down, 5 rooms away: head east from here, then go DOWN. // This run: +1.2 levels (cap 0), 2470 experience, 185 quest point	-	+
 1797368155	cmd	DaBot	12	40021	dungeon.are	standing	88	0	-	south		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.	-	+
 1797368157	cmd	DaBot	12	40021	dungeon.are	standing	88	0	-	kill	foe	Your slash grazes a Draconian zombie. [-5] // Your slash hits a Draconian zombie. [-11] // Your slash grazes a Draconian zombie. [-7]	-	-
+1797368165	got	DaBot	12	40021	dungeon.are	39832	a Plain cuff	armor	12	61248	autoloot	corpse of a Draconian zombie
+1797368165	coin	DaBot	12	40021	dungeon.are	+1	loot	autoloot	corpse of a Draconian zombie	1417070
+1797368165	coin	DaBot	12	40021	dungeon.are	+20	loot	(violence)	corpse of a Draconian zombie	1417090
+1797368165	cmd	DaBot	12	40021	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (19/20 cleared), 113 min left. // The stair down is in A stair going down, 4 rooms away: head east from here, then go DOWN. // This run: +1.3 levels (cap 0), 2570 experience, 185 quest point	-	+
+1797368165	cmd	DaBot	12	40021	dungeon.are	standing	88	0	-	wear	cuff	You wear a Plain cuff around your left wrist.	-	-
+1797368166	cmd	DaBot	12	40022	dungeon.are	standing	88	0	-	south		A collapsed ossuary //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797368167	cmd	DaBot	12	40022	dungeon.are	standing	88	0	-	kill	foe	Your slash injures a wraith. [-16] // Your slash injures a wraith. [-15] // Your slash decimates a wraith! [-27]	-	-
+1797368168	got	DaBot	12	40022	dungeon.are	39837	a pale mana draught	potion	12	30624	autoloot	corpse of a wraith
+1797368168	coin	DaBot	12	40022	dungeon.are	+1	loot	autoloot	corpse of a wraith	1417091
+1797368168	coin	DaBot	12	40022	dungeon.are	+22	loot	(violence)	corpse of a wraith	1417113
+1797368170	cmd	DaBot	12	40022	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 11 (20/20 cleared), 113 min left. // The stair down is in A stair going down, 5 rooms away: head north from here, then go DOWN. // This run: +1.3 levels (cap 0), 2686 experience, 185 quest poin	-	+
+1797368170	cmd	DaBot	12	40022	dungeon.are	standing	88	0	-	unlock	east	*Click*	-	-
+1797368171	cmd	DaBot	12	40022	dungeon.are	standing	88	0	-	open	east	Ok.	-	-
+1797368171	cmd	DaBot	12	40023	dungeon.are	standing	88	0	-	east		A sealed burial vault //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.  An iron-bound	-	+
+1797368172	cmd	DaBot	12	40023	dungeon.are	standing	88	0	-	open	chest	It's already open.	-	-
+1797368172	got	DaBot	12	40023	dungeon.are	39822	fist wraps of Draga	armor	11	112288	get	an iron-bound chest
+1797368172	coin	DaBot	12	40023	dungeon.are	+168400	loot	get	an iron-bound chest	1585513
+1797368172	cmd	DaBot	12	40023	dungeon.are	standing	88	0	-	get	all chest	You get fist wraps of Draga from an iron-bound chest. // Not an upgrade: -1% damage per round over Champion's gloves of the Boar. // You get 1684 silver coins from an iron-bound chest.	-	-
+1797368174	cmd	DaBot	12	40022	dungeon.are	standing	88	0	-	west		A collapsed ossuary //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797368175	cmd	DaBot	12	40021	dungeon.are	standing	88	0	-	north		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.	-	+
+1797368177	cmd	DaBot	12	40018	dungeon.are	standing	88	0	-	east		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797368178	cmd	DaBot	12	40017	dungeon.are	standing	88	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1797368179	cmd	DaBot	12	40016	dungeon.are	standing	88	0	-	north		A dripping catacomb //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797368180	cmd	DaBot	12	40015	dungeon.are	standing	88	0	-	east		A stair going down //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
+1797368182	cmd	DaBot	12	40030	dungeon.are	standing	88	0	-	down		Found for you: an amulet of the Ox. // About the same as an empty slot. // Found for you: a Plain sash.	-	+
+1797368183	cmd	DaBot	12	40031	dungeon.are	standing	88	0	-	south		A narrow burial passage //   Rusted iron rings are set into the walls at shoulder height.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797368184	cmd	DaBot	12	40031	dungeon.are	standing	88	0	-	kill	foe	Your slash misses the bat. [-0] // Your slash mauls the bat. [-22] // Your slash scratches the bat. [-1]	-	+
+1797368186	got	DaBot	12	40031	dungeon.are	39837	a pale mana draught	potion	12	30624	autoloot	corpse of the bat
+1797368186	coin	DaBot	12	40031	dungeon.are	+1	loot	autoloot	corpse of the bat	1585514
+1797368186	coin	DaBot	12	40031	dungeon.are	+18	loot	(violence)	corpse of the bat	1585532
+1797368187	cmd	DaBot	12	40031	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (1/16 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368187	cmd	DaBot	12	40032	dungeon.are	standing	88	0	-	south		A row of empty niches //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.	-	+
+1797368188	cmd	DaBot	12	40032	dungeon.are	standing	88	0	-	kill	foe	Your slash wounds the bat. [-20] // Your slash scratches the bat. [-3] // Your slash misses the bat. [-0]	-	+
+1797368189	coin	DaBot	12	40032	dungeon.are	+1	loot	autoloot	corpse of the bat	1585533
+1797368189	coin	DaBot	12	40032	dungeon.are	+18	loot	(violence)	corpse of the bat	1585551
+1797368191	cmd	DaBot	12	40032	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (2/17 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368191	cmd	DaBot	12	40033	dungeon.are	standing	88	0	-	west		A Healing Room //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  This is a	-	+
+1797368191	cmd	DaBot	12	40034	dungeon.are	standing	88	0	-	west		A narrow burial passage //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797368193	cmd	DaBot	12	40034	dungeon.are	standing	78	0	-	kill	foe	Your slash wounds a bat. [-18] // Your slash hits a bat. [-11] // Your slash injures a bat. [-13]	-	-
+1797368198	level	DaBot	13	40034	dungeon.are	12	13	W	0	26095	307	(violence)
+1797368198	coin	DaBot	13	40034	dungeon.are	+1	loot	autoloot	corpse of a bat	1585552
+1797368198	coin	DaBot	13	40034	dungeon.are	+18	loot	(violence)	corpse of a bat	1585570
+1797368198	cmd	DaBot	13	40034	dungeon.are	standing	73	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 12 (3/17 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797368198	cmd	DaBot	13	40034	dungeon.are	standing	73	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797368199	cmd	DaBot	13	40035	dungeon.are	standing	73	0	-	west		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797368200	cmd	DaBot	13	40035	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds a mysterious wraith. [-20] // A mysterious wraith parries your attack. // Your slash injures a mysterious wraith. [-13]	-	+
+1797368201	coin	DaBot	13	40035	dungeon.are	+1	loot	autoloot	corpse of a mysterious wraith	1585571
+1797368201	coin	DaBot	13	40035	dungeon.are	+20	loot	(violence)	corpse of a mysterious wraith	1585591
