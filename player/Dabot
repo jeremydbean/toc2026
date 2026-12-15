@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797369813
+LogO 1797369882
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 12588
+Plyd 12657
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 178 18
-MeleeRatio 1322 178
+SkillDamage 4 182 18
+MeleeRatio 1279 182
 Scro 22
 Room 39800
 Dungeon 40 1797370195 0 0 889
-DRenown 159 159 0 20802 69 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
+DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  197 277 751 840 202 202
+HMV  190 277 755 840 202 202
 NewGold 81
 NewPlat 3
-NewCopp 1618
+NewCopp 1772
 NewSilv 4997
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 206
+AchKills 210
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,13 +92,13 @@ Achv bounty-first 1797344210
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount dungeon-runs 2
-AchCount dungeon-floors 7
+AchCount dungeon-floors 8
 AchCount dungeon-bosses 2
 AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797369813
+LastOut  1797369882
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -109,10 +109,10 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1577
-Exp  36190
+QuestPnts 1793
+Exp  36590
 Act  66812
-AfBy 18874496
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -145,11 +145,11 @@ Trai 24
 Tutorial 1 1615679
 TutSchool 1
 Alig  0
-Hit   6
-Dam   6
+Hit   9
+Dam   8
 ACs 67 67 67 67
 Attr 13 13 13 13 13 9
-AMod 1 10 10 3 10 0
+AMod 4 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -157,7 +157,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 251 840 202
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -210,9 +210,10 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'weaken'  15   0  -3   1   16777216          0
-AffD 'sanctuary'  25  26   0   0        128          0
-AffD 'haste'  27  26   3   2    2097152          0
+AffD 'bless'  18   9   2  19          0          0
+AffD 'bless'  18   9   3  18          0          0
+AffD 'sanctuary'  25  25   0   0        128          0
+AffD 'haste'  27  25   3   2    2097152          0
 End
 
 #O
@@ -2126,6 +2127,91 @@ ExDe gravewardens greaves set legendary provenance~ the Gravewarden's greaves, i
 Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369798001.
 One of The Gravewarden's Vigil.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name warding band magic~
+ShD  a Warding band~
+Desc A Warding band lies here.~
+ExtF 64
+Wear -1
+Lev  18
+Cost 183744
+Cond 100
+Repd 0
+Affect -1 18 -1 -2 17 0 0
+ExDe warding band magic provenance~ a Warding band, item level 18.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369816000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name rusted jerkin junk~
+ShD  a Rusted jerkin~
+Desc A Rusted jerkin lies here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe rusted jerkin junk provenance~ a Rusted jerkin, item level 18.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369849000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sturdy leggings common~
+ShD  Sturdy leggings~
+Desc Sturdy leggings lie here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy leggings common provenance~ Sturdy leggings, item level 18.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369861000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
