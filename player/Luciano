@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797296180
+LogO 1797296256
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 57533
+Plyd 57609
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,8 +34,8 @@ NoteSeq 70
 StashMax 500
 CarryN 10000
 CarryW 100000
-SkillDamage 1229 580 47
-MeleeRatio 889 580
+SkillDamage 1203 581 47
+MeleeRatio 859 581
 Scro 22
 Room 39800
 Dungeon 36 1797293731 0 0 2027
@@ -45,10 +45,10 @@ DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
 DMastery ember 3
-HMV  935 1169 2107 2425 376 376
+HMV  915 1169 2425 2425 376 376
 NewGold 795
 NewPlat 4811
-NewCopp 6250
+NewCopp 6354
 NewSilv 3
 BankCP 0
 IntTime 1797221555
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 624
+AchKills 625
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -131,7 +131,7 @@ AchCount dungeon-bounties 10
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797296180
+LastOut  1797296256
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797290273
@@ -143,9 +143,10 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2628
-Exp  103836
+Exp  103940
 Act  66812
 AfBy 2097792
+AfBy2 64
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -172,7 +173,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 84
 Trai 37
 Tutorial 1 1029951
@@ -192,7 +193,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 957 2228 376
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -453,15 +454,17 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
+AffD 'stealth'  46  11   0   0          0         64
 AffD 'poison'  47   1   0   0          0          0
-AffD 'haste'  47  14   4   2    2097152          0
-AffD 'sanctuary'  46   6   0   0        128          0
-AffD 'bless'  45  44  -5  24          0          0
-AffD 'bless'  44  44   5  18          0          0
-AffD 'giant strength'  43  31   4   1          0          0
-AffD 'stone skin'  44  31 -40  17          0          0
-AffD 'armor'  42   7 -20  17          0          0
-AffD 'shield'  35   1 -20  17          0          0
+AffD 'poison'  47   0   0   0          0          0
+AffD 'haste'  47  13   4   2    2097152          0
+AffD 'sanctuary'  46   5   0   0        128          0
+AffD 'bless'  45  43  -5  24          0          0
+AffD 'bless'  44  43   5  18          0          0
+AffD 'giant strength'  43  30   4   1          0          0
+AffD 'stone skin'  44  30 -40  17          0          0
+AffD 'armor'  41   6 -20  17          0          0
+AffD 'shield'  35   0 -20  17          0          0
 End
 
 #O
@@ -3088,18 +3091,37 @@ ExDe plain jerkin common provenance~ a Plain jerkin, item level 47.
 End
 
 #O
-Vnum 39837
+Vnum 39828
 Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
+Name warding armguards magic~
+ShD  Warding armguards~
+Desc Warding armguards lie here.~
+ExtF 64
+Wear -1
+Lev  47
+Cost 1438764
+Cond 100
+Repd 0
+Affect -1 47 -1 -9 17 0 0
+ExDe warding armguards magic provenance~ Warding armguards, item level 47.
+Quality: magic; made for a mage.
+Found by Luciano on floor 3 of The Cinder Halls (run 36), 2026-12-15; serial 1797296190000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  47
 Cost 359691
 Cond 100
 Repd 0
-Val  47 107 -1 -1 2
-Spell 1 'restore mana'
+Val  47 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #STASH
