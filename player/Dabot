@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797374293
+LogO 1797374370
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 17068
+Plyd 17145
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 40 1797370195 0 0 889
 DRenown 171 171 0 20802 81 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  169 297 950 950 217 220
+HMV  297 297 950 950 220 220
 NewGold 30
 NewPlat 4
 NewCopp 2321
@@ -101,7 +101,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797374293
+LastOut  1797374370
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -113,9 +113,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1985
-Exp  42907
+Exp  42897
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -142,13 +142,13 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 89
 Trai 27
 Tutorial 1 1877823
 TutSchool 1
 Save  -2
-Alig  -771
+Alig  -783
 Hit   4
 Dam   11
 ACs 75 75 75 75
@@ -161,7 +161,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 297 947 220
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -220,8 +220,7 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  19   0   0   0        128          0
-AffD 'haste'  20   2   2   2    2097152          0
+AffD 'haste'  20   1   2   2    2097152          0
 End
 
 #O
