@@ -34159,3 +34159,18 @@
 1797378256	cmd	DaBot	26	40163	dungeon.are	standing	94	0	-	kill	foe	The wraith parries your attack. // Your slash devastates the wraith! [-32] // The wraith dodges your attack.	-	-
 1797378260	cmd	DaBot	26	40163	dungeon.are	fighting	92	0	fight	inventory		You are carrying: //      Frayed gauntlets //      a tattered dungeon map	-	+
 1797378265	cmd	DaBot	26	40163	dungeon.are	fighting	95	1	fight	tk	axe	Your mind finds no axe lying anywhere it can reach.	-	-
+1797378274	got	DaBot	26	40163	dungeon.are	39826	Superior boots of Draga	armor	26	530816	autoloot	corpse of the wraith
+1797378274	coin	DaBot	26	40163	dungeon.are	+1	loot	autoloot	corpse of the wraith	27247021
+1797378274	coin	DaBot	26	40163	dungeon.are	+58	loot	(violence)	corpse of the wraith	27247079
+1797378274	cmd	DaBot	26	40163	dungeon.are	standing	96	0	-	dungeon		The Unlit Expanse (Hard), floor 1 of 5 at level 26 (2/20 cleared), 140 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 237 experience, 0 quest points.	-	+
+1797378274	cmd	DaBot	26	40163	dungeon.are	standing	96	0	-	wear	draga	You stop using Keen sabatons of the Bear. // You wear Superior boots of Draga on your feet.	-	-
+1797378275	cmd	DaBot	26	40164	dungeon.are	standing	96	0	-	east		A corridor that goes on too long //   Gravity leans a little to one side, then rights itself.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797378277	cmd	DaBot	26	40164	dungeon.are	standing	96	0	-	kill	foe	An Orgeem Imp parries your attack. // Your slash mauls an Orgeem Imp. [-21] // Your slash hits an Orgeem Imp. [-11]	-	-
+1797378283	cmd	DaBot	26	40164	dungeon.are	fighting	89	0	fight	inventory		You are carrying: //      Frayed gauntlets //      a tattered dungeon map	-	+
+1797378293	state	DaBot	26	40164	dungeon.are	lvl=26 hp=343/376 mana=916/1127 mv=249/250 align=-1000 exp=53803 coin=27247079 bank=0 qp=2616 prac=109 train=32 stash=0/50 remorts=0
+1797378293	cmd	DaBot	26	40164	dungeon.are	fighting	91	0	fight	score		| Name:        DaBot | Level:          26 | Class:     Warrior | // | Played:    5 hours | Sex:          Male | Guild:     Warrior | // | Age:      17 years | Race:        Human | Castle:       None |	-	+
+1797378304	got	DaBot	26	40164	dungeon.are	39832	a Sound bracer	armor	26	265408	autoloot	corpse of an Orgeem Imp
+1797378304	coin	DaBot	26	40164	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	27247080
+1797378304	coin	DaBot	26	40164	dungeon.are	+58	loot	(violence)	corpse of an Orgeem Imp	27247138
+1797378304	cmd	DaBot	26	40164	dungeon.are	standing	95	0	-	dungeon		The Unlit Expanse (Hard), floor 1 of 5 at level 26 (3/20 cleared), 139 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 374 experience, 0 quest points.	-	+
+1797378305	cmd	DaBot	26	40180	dungeon.are	standing	95	0	-	east		A crumbling causeway //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.  The stones here crumble	-	+
