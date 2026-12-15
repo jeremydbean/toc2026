@@ -31416,3 +31416,11 @@
 1797368631	cmd	DaBot	15	39800	dungeon.are	standing	67	0	-	sleep		You go to sleep.	-	-
 1797368636	cmd	DaBot	15	39800	dungeon.are	sleeping	67	0	-	inventory		You are carrying: // ( 7) a chipped ruby // (23) a pale mana draught	-	+
 1797368643	cmd	DaBot	15	39800	dungeon.are	sleeping	67	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Battleworn ring	-	+
+1797368655	laid	-	0	0	-	1354	herb	51	a piece of kelp	29549	lud.are	scatter
+1797368655	laid	-	0	0	-	1355	herb	34	an amaranth plant	29563	lud.are	scatter
+1797368655	laid	-	0	0	-	1356	component	87	a vial of grey ooze	24506	abyss.are	scatter
+1797368655	cmd	DaBot	15	39800	dungeon.are	sleeping	81	0	-	wake		You wake and stand up.	-	-
+1797368656	cmd	DaBot	15	39800	dungeon.are	standing	81	0	-	wear	thor	You wear Thorncharm, a torc around your neck.	-	-
+1797368656	cmd	DaBot	15	39800	dungeon.are	standing	81	0	-	wear	bone	You wear Bonecharm, a torc around your neck.	-	-
+1797368656	cmd	DaBot	15	39800	dungeon.are	standing	81	0	-	wear	bone	You stop using Thorncharm, a torc. // You wear Bonecharm, a pendant around your neck.	-	-
+1797368656	cmd	DaBot	15	39800	dungeon.are	standing	81	0	-	sleep		You go to sleep.	-	-
