@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797377080
+LogO 1797377148
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 19855
+Plyd 19923
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 312 25
-MeleeRatio 1836 312
+SkillDamage 4 313 25
+MeleeRatio 1767 313
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  226 352 547 1092 244 244
+HMV  260 352 519 1092 244 244
 NewGold 29
 NewPlat 14
-NewCopp 3275
+NewCopp 3333
 NewSilv 14180
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 341
+AchKills 342
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797377080
+LastOut  1797377148
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -119,9 +119,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2386
-Exp  51434
+Exp  51746
 Act  66812
-AfBy 128
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -155,10 +155,10 @@ Tutorial 1 1877823
 TutSchool 1
 Alig  -1000
 Hit   3
-Dam   12
+Dam   13
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 4 10 10 0 10 0
+AMod 4 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 352 1092 244
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,7 +233,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  23   2   0   0        128          0
+AffD 'haste'  25   7   3   2    2097152          0
+AffD 'sanctuary'  23   1   0   0        128          0
 End
 
 #O
@@ -1788,7 +1789,7 @@ Name grim torc magic~
 ShD  a Grim torc~
 Desc A Grim torc lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  20
 Cost 408320
 Cond 100
@@ -2873,18 +2874,46 @@ ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 25.
 End
 
 #O
-Vnum 39837
+Vnum 39834
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name gravecharm torc rare~
+ShD  Gravecharm, a torc~
+Desc Gravecharm, a torc lies here.~
+ExtF 64
 Wear -1
 Lev  25
-Cost 127600
+Cost 1020800
 Cond 100
 Repd 0
-Val  25 38 -1 -1 1
-Spell 1 'cure serious'
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 25 -1 3 13 0 0
+Affect -1 25 -1 3 19 0 0
+ExDe gravecharm torc rare provenance~ Gravecharm, a torc, item level 25.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377135000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name mirecharm amulet rare~
+ShD  Mirecharm, an amulet~
+Desc Mirecharm, an amulet lies here.~
+ExtF 64
+Wear 3
+Lev  25
+Cost 1020800
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 25 -1 3 19 0 0
+ExDe mirecharm amulet rare provenance~ Mirecharm, an amulet, item level 25.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377135001.
+~
 End
 
 #END
