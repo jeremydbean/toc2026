@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797373030
+LogO 1797373088
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 15805
+Plyd 15863
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 40 1797370195 0 0 889
 DRenown 165 165 0 20802 75 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 2 -
 DMastery void 1
 DMastery crypt 1
-HMV  238 280 903 915 214 214
+HMV  195 280 907 915 214 214
 NewGold 30
 NewPlat 4
 NewCopp 1534
@@ -101,7 +101,7 @@ AchCount dungeon-legendaries 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797373030
+LastOut  1797373088
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -147,7 +147,7 @@ Trai 26
 Tutorial 1 1615679
 TutSchool 1
 Save  -2
-Alig  -479
+Alig  -504
 Hit   4
 Dam   9
 ACs 77 77 77 77
@@ -160,7 +160,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 280 912 214
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -1644,21 +1644,6 @@ ExDe rusted torc junk provenance~ a Rusted torc, item level 16.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369327000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
