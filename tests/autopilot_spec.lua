@@ -925,6 +925,51 @@ test("arriving in the hall after boss slain finishes the run even without Dungeo
   yes(has(sent, "salvage magic all"), "salvages in the hall instead")
 end)
 
+test("uses mid-floor blessing shrines in both Normal and Hard/Nightmare", function()
+  -- 1) Normal mode: entry shrine used first, then mid-floor shrine spotted by text.
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Dungeon.Map", { run = 10, floor = 1, floors = 4, rooms = {
+    { num = 40001, kind = "entry" },
+    { num = 40002, kind = "shrine" },
+  } })
+  b.room(40001, { n = 40002 })
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "dungeon shrine"), "uses entry warding shrine in Normal")
+
+  -- Move to mid-floor shrine room: must use dungeon shrine again!
+  b.room(40002, { s = 40001 })
+  b.ap:line("A shrine of pale stone glows here (DUNGEON SHRINE).")
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "dungeon shrine"), "uses mid-floor shrine in Normal after entry shrine")
+
+  -- Re-entering the same shrine room must NOT spam dungeon shrine.
+  b.room(40001, { n = 40002 })
+  b.room(40002, { s = 40001 })
+  b.take()
+  b.tick(5)
+  yes(not has(b.take(), "dungeon shrine"), "does not re-use an already-tried shrine")
+
+  -- 2) Hard mode: no entry shrine, but mid-floor shrine still gets used.
+  local h = bot()
+  h.ap:start("hard")
+  h.ap:gmcp("Dungeon.Map", { run = 11, floor = 1, floors = 5, rooms = {
+    { num = 40101, kind = "entry" },
+  } })
+  h.room(40101, { n = 40102 })
+  h.take()
+  h.tick(5)
+  yes(not has(h.take(), "dungeon shrine"), "skips entry warding shrine in Hard")
+
+  h.room(40102, { s = 40101 })
+  h.ap:line("A shrine of pale stone glows here (DUNGEON SHRINE).")
+  h.take()
+  h.tick(5)
+  yes(has(h.take(), "dungeon shrine"), "uses mid-floor blessing shrine in Hard")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

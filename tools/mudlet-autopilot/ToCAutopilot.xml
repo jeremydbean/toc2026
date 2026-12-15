@@ -421,6 +421,8 @@ function AP:reset_floor()
   self.bad = {}             -- "num:dir" -&gt; failures
   self.shrine_done = false
   self.shrine_here = false
+  self.shrine_room = nil
+  self.shrines_used = {}    -- room num -&gt; true once DUNGEON SHRINE tried there
   -- On a new floor the first thing is DUNGEON SHRINE, before any move: the
   -- room's text and Room.Info come before Dungeon.End/Map (gmcp.c), so the
   -- entry is not known yet when the bot would otherwise walk off.
@@ -1059,9 +1061,14 @@ function AP:line(text)
     end
   elseif has(text, "A warding shrine stands here") then
     self.shrine_here = true
-  elseif has(text, "shrine has warded you once on this floor") or has(text, "There is no shrine here")
-      or has(text, "its blessing is spent") then
+  elseif has(text, "A shrine of pale stone glows here") or has(text, "(DUNGEON SHRINE)") then
+    if self.room then self.shrine_room = self.room end
+  elseif has(text, "shrine has warded you once on this floor") then
     self.shrine_done = true
+    if self.room then self.shrines_used[self.room] = true end
+  elseif has(text, "There is no shrine here") or has(text, "its blessing is spent") then
+    self.shrine_done = true
+    if self.room then self.shrines_used[self.room] = true end
   elseif has(text, "They aren't here.") then
     if self.kill_sent then
       self.no_foe[self.room or 0] = self.kill_sent
@@ -1662,19 +1669,31 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- The warding shrine where the floor begins (Normal only: Hard and
-  -- Nightmare floors have none, dungeon.c). Tried once on arrival, before
-  -- the first move, and again if the walk comes back to the entry.
+  -- 1) The warding shrine where the floor begins (Normal only: Hard and
+  -- Nightmare floors have no entry warding shrine, dungeon.c).
   local normal = self.cfg.start_cmd == "dungeon start"
   if normal and not self.shrine_done
       and (self.shrine_pending or self.shrine_here or self.kinds[self.room] == "entry") then
     self.shrine_pending = false
     self.shrine_done = true
+    if self.room then self.shrines_used[self.room] = true end
     self:send("dungeon shrine")
     self:wait(1.5)
     return
   end
   self.shrine_pending = false
+
+  -- 2) Any mid-floor blessing shrine (Normal, Hard, and Nightmare): spotted
+  -- via GMCP kind=="shrine" or room text ("A shrine of pale stone glows here").
+  if self.room and not self.shrines_used[self.room]
+      and (self.kinds[self.room] == "shrine" or self.shrine_room == self.room) then
+    self.shrines_used[self.room] = true
+    self.shrine_room = nil
+    self:say("using a dungeon shrine.")
+    self:send("dungeon shrine")
+    self:wait(1.5)
+    return
+  end
 
   -- Something to fight here: the opener first (a thief's backstab), then
   -- plain attacks.
