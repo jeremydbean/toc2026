@@ -33189,3 +33189,29 @@
 1797374993	cmd	DaBot	22	40031	dungeon.are	standing	89	0	-	south		A forgotten shrine //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.  A shrine of	-	+
 1797374995	cmd	DaBot	22	40031	dungeon.are	standing	89	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
 1797374996	cmd	DaBot	22	40031	dungeon.are	standing	89	0	-	kill	foe	A damned soul parries your attack. // A damned soul dodges your attack. // A damned soul dodges your attack.	-	-
+1797375012	cmd	DaBot	22	40031	dungeon.are	fighting	93	0	fight	inventory		You are carrying: // ( 2) Plain vambraces //      a tarnished vault key	-	+
+1797375015	coin	DaBot	22	40031	dungeon.are	+1	loot	autoloot	corpse of a damned soul	14299874
+1797375015	coin	DaBot	22	40031	dungeon.are	+46	loot	(violence)	corpse of a damned soul	14299920
+1797375015	cmd	DaBot	22	40031	dungeon.are	standing	98	0	-	dungeon		The Rift Below (Hard), floor 2 of 5 at level 22 (1/23 cleared), 137 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1192 experience, 0 quest points.	-	+
+1797375016	cmd	DaBot	22	40032	dungeon.are	standing	98	0	-	south		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797375017	cmd	DaBot	22	40032	dungeon.are	standing	98	0	-	kill	foe	The master mindflayer dodges your attack. // Your slash scratches the master mindflayer. [-1] // Your slash scratches the master mindflayer. [-1]	-	-
+1797375027	cmd	DaBot	22	40032	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    Ashloop, a ring // <worn on finger>    a signet of Draga	-	+
+1797375027	got	DaBot	22	40032	dungeon.are	39823	a Battleworn robe	armor	22	224576	autoloot	corpse of the master mindflayer
+1797375027	got	DaBot	22	40032	dungeon.are	39837	a healing draught	potion	22	112288	autoloot	corpse of the master mindflayer
+1797375027	coin	DaBot	22	40032	dungeon.are	+1	loot	autoloot	corpse of the master mindflayer	14299921
+1797375027	coin	DaBot	22	40032	dungeon.are	+44	loot	(violence)	corpse of the master mindflayer	14299965
+1797375027	cmd	DaBot	22	40032	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 2 of 5 at level 22 (2/23 cleared), 137 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1292 experience, 0 quest points.	-	+
+1797375028	cmd	DaBot	22	40037	dungeon.are	standing	100	0	-	south		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1797375030	cmd	DaBot	22	40037	dungeon.are	standing	100	0	-	kill	foe	Your slash maims A githyanki guardian! [-34] // Your slash MASSACRES A githyanki guardian! [-52] // Your slash scratches A githyanki guardian. [-1]	-	-
+1797375036	got	DaBot	22	40037	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of A githyanki guardian
+1797375036	coin	DaBot	22	40037	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	14299966
+1797375036	coin	DaBot	22	40037	dungeon.are	+42	loot	(violence)	corpse of A githyanki guardian	14300008
+1797375036	cmd	DaBot	22	40037	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 2 of 5 at level 22 (3/23 cleared), 137 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1392 experience, 0 quest points.	-	+
+1797375037	cmd	DaBot	22	40038	dungeon.are	standing	100	0	-	east		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.  This is a healing room.	-	+
+1797375039	cmd	DaBot	22	40039	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1797375040	cmd	DaBot	22	40039	dungeon.are	standing	90	0	-	kill	foe	A Shadow Daemon parries your attack. // A Shadow Daemon parries your attack. // Your slash DISEMBOWELS a Shadow Daemon! [-41]	-	+
+1797375048	coin	DaBot	22	40039	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	14300009
+1797375048	coin	DaBot	22	40039	dungeon.are	+44	loot	(violence)	corpse of a Shadow Daemon	14300053
+1797375048	cmd	DaBot	22	40039	dungeon.are	standing	97	0	-	dungeon		The Rift Below (Hard), floor 2 of 5 at level 22 (4/23 cleared), 137 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1492 experience, 0 quest points.	-	+
+1797375049	cmd	DaBot	22	40040	dungeon.are	standing	97	0	-	north		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
+1797375051	cmd	DaBot	22	40040	dungeon.are	standing	97	0	-	kill	foe	An Orgeem Imp parries your attack. // Your slash decimates an Orgeem Imp! [-25] // Your slash maims an Orgeem Imp! [-36]	-	-
