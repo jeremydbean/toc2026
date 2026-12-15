@@ -33320,3 +33320,18 @@
 1797375373	cmd	DaBot	23	40076	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (13/20 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3369 experience, 0 quest points.	-	+
 1797375374	cmd	DaBot	23	40077	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
 1797375375	cmd	DaBot	23	40077	dungeon.are	standing	100	0	-	east		A glabrezu lunges into your path before you can get away! // You dodge A glabrezu's attack.	-	-
+1797375399	got	DaBot	23	40077	dungeon.are	39828	Moth-eaten sleeves	armor	23	234784	autoloot	corpse of A glabrezu
+1797375399	got	DaBot	23	40077	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of A glabrezu
+1797375399	coin	DaBot	23	40077	dungeon.are	+1	loot	autoloot	corpse of A glabrezu	14300778
+1797375399	coin	DaBot	23	40077	dungeon.are	+46	loot	(violence)	corpse of A glabrezu	14300824
+1797375400	cmd	DaBot	23	40077	dungeon.are	standing	96	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (14/20 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3469 experience, 0 quest points.	-	+
+1797375401	cmd	DaBot	23	40078	dungeon.are	standing	96	0	-	south		A chamber of silent bells //   Something vast moves in the black beyond the edge, and is gone.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797375402	cmd	DaBot	23	40078	dungeon.are	standing	96	0	-	kill	foe	Your slash mauls An invisible stalker. [-21] // Your slash hits An invisible stalker. [-9] // An invisible stalker parries your attack.	-	-
+1797375414	got	DaBot	23	40078	dungeon.are	39837	a mana draught	potion	23	117392	autoloot	corpse of An invisible stalker
+1797375414	coin	DaBot	23	40078	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	14300825
+1797375414	coin	DaBot	23	40078	dungeon.are	+44	loot	(violence)	corpse of An invisible stalker	14300869
+1797375415	cmd	DaBot	23	40078	dungeon.are	standing	98	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (15/20 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3569 experience, 0 quest points.	-	+
+1797375416	cmd	DaBot	23	40077	dungeon.are	standing	98	0	-	north		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
+1797375417	cmd	DaBot	23	40078	dungeon.are	standing	98	0	-	south		A chamber of silent bells //   Something vast moves in the black beyond the edge, and is gone.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797375418	cmd	DaBot	23	40079	dungeon.are	standing	98	0	-	south		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797375419	cmd	DaBot	23	40079	dungeon.are	standing	88	0	-	kill	foe	Your slash DISEMBOWELS a Shadow Daemon! [-43] // A Shadow Daemon dodges your attack. // Your slash devastates a Shadow Daemon! [-32]	-	-
