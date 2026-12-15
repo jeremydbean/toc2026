@@ -58714,3 +58714,31 @@
 1797299057	cmd	Luciano	48	40262	dungeon.are	fighting	67	0	fight	restore	self	Luciano restored.	-	-
 1797299057	cmd	Luciano	48	40262	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-71]	-	-
 1797299060	cmd	Luciano	48	40262	dungeon.are	fighting	100	0	fight	restore	self	Luciano restored.	-	-
+1797299060	cmd	Luciano	48	40262	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the Great Red Dragon! [-156]	-	-
+1797299063	cmd	Luciano	48	40262	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-78]	-	-
+1797299066	coin	Luciano	48	40262	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4822542495
+1797299066	coin	Luciano	48	40262	dungeon.are	+106	loot	cast	corpse of the Great Red Dragon	4822542601
+1797299066	cmd	Luciano	48	40262	dungeon.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-214] // The Great Red Dragon is DEAD!! // You receive 169 experience points.	-	+
+1797299069	cmd	Luciano	48	40262	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 4 of 5 at level 48 (9/19 cleared), 19 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) 	-	+
+1797299069	cmd	Luciano	48	40263	dungeon.are	standing	100	0	-	east		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1797299069	cmd	Luciano	48	40263	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797299070	cmd	Luciano	48	40263	dungeon.are	standing	100	0	-	kill	foe	Your pound wounds the Great Red Dragon. [-19] // The Great Red Dragon parries your attack. // Your pound scratches the Great Red Dragon. [-2]	-	-
+1797299073	cmd	Luciano	48	40263	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-249]	-	-
+1797299076	cmd	Luciano	48	40263	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast maims the Great Red Dragon! [-36]	-	-
+1797299078	cmd	Luciano	48	40263	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-238]	-	-
+1797299081	cmd	Luciano	48	40263	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast MASSACRES the Great Red Dragon! [-51]	-	-
+1797299084	cmd	Luciano	48	40263	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast wounds the Great Red Dragon. [-19]	-	-
+1797299087	cmd	Luciano	48	40263	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast MANGLES the Great Red Dragon! [-54]	-	-
+1797299090	cmd	Luciano	48	40263	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-274]	-	-
+1797299093	cmd	Luciano	48	40263	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-74]	-	-
+1797299096	got	Luciano	48	40263	dungeon.are	39834	a Plain amulet	armor	48	734688	autoloot	corpse of the Great Red Dragon
+1797299096	coin	Luciano	48	40263	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4822542603
+1797299096	coin	Luciano	48	40263	dungeon.are	+98	loot	cast	corpse of the Great Red Dragon	4822542701
+1797299096	cmd	Luciano	48	40263	dungeon.are	fighting	96	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-223] // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
+1797299099	cmd	Luciano	48	40263	dungeon.are	standing	96	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 4 of 5 at level 48 (10/19 cleared), 18 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian)	-	+
+1797299099	got	Luciano	48	40263	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797299099	cmd	Luciano	48	40263	dungeon.are	standing	96	0	-	get	key	You get a tarnished vault key.	-	-
+1797299099	cmd	Luciano	48	40264	dungeon.are	standing	96	0	-	south		A cavern of ash //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797299100	cmd	Luciano	48	40265	dungeon.are	standing	96	0	-	south		A scorched tunnel //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1797299101	cmd	Luciano	48	40265	dungeon.are	standing	96	0	-	kill	foe	Your pound misses the hellhound. [-0] // The hellhound parries your attack. // Your pound hits the hellhound. [-12]	-	+
+1797299103	cmd	Luciano	48	40265	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-273]	-	-
