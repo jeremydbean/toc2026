@@ -30035,3 +30035,16 @@
 1797359831	cmd	DaBot	9	40009	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797359851	laid	-	0	0	-	898	herb	49	a pomegranate	3638	dkforest.are	scatter
 1797359851	laid	-	0	0	-	899	component	63	a phoenix feather	20564	emerald.are	scatter
+1797359890	achieved	DaBot	10	40009	dungeon.are	level-10	5	340	(violence)
+1797359890	level	DaBot	10	40009	dungeon.are	9	10	W	0	20107	-1	(violence)
+1797359890	got	DaBot	10	40009	dungeon.are	39834	Bonecharm, a pendant	armor	10	204160	autoloot	corpse of Pyke the Twice-Slain
+1797359890	got	DaBot	10	40009	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of Pyke the Twice-Slain
+1797359890	coin	DaBot	10	40009	dungeon.are	+2	loot	autoloot	corpse of Pyke the Twice-Slain	18121
+1797359890	coin	DaBot	10	40009	dungeon.are	+24	loot	(violence)	corpse of Pyke the Twice-Slain	18145
+1797359891	cmd	DaBot	10	40009	dungeon.are	standing	66	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (10/19 cleared), 131 min left. // The stair down is right here: go DOWN. // This run: +0.9 levels (cap 0), 1780 experience, 0 quest points.	-	+
+1797359891	cmd	DaBot	10	40009	dungeon.are	standing	66	0	-	spells		Level  5: magic missile        14 mana   // Level  7: armor                20 mana  chill touch          20 mana   //           refresh              20 mana  	-	+
+1797359892	cmd	DaBot	10	40010	dungeon.are	standing	66	0	-	south		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797359893	cmd	DaBot	10	40010	dungeon.are	standing	66	0	-	cast	'burning hands' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797359893	cmd	DaBot	10	40010	dungeon.are	standing	66	0	-	kill	foe	Your pierce scratches the vicious warg. // Your pierce scratches the vicious warg. // Your pierce grazes the vicious warg.	-	+
+1797359896	cmd	DaBot	10	40010	dungeon.are	fighting	66	0	fight	cast	'chill touch'	Your not skilled enough yet, best go practice some more.	-	-
+1797359897	cmd	DaBot	10	40010	dungeon.are	fighting	66	0	fight	cast	'magic missile'	Your not skilled enough yet, best go practice some more.	-	-
