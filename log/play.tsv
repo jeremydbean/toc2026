@@ -30218,3 +30218,9 @@
 1797360528	cmd	DaBot	10	40031	dungeon.are	standing	95	0	-	west		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
 1797360530	cmd	DaBot	10	40031	dungeon.are	standing	95	0	-	cast	'burning hands' foe	Your not skilled enough yet, best go practice some more.	-	-
 1797360530	cmd	DaBot	10	40031	dungeon.are	standing	95	0	-	kill	foe	The giant dodges your attack. // The giant dodges your attack. // Your slash hits the giant.	-	-
+1797360587	coin	DaBot	10	40031	dungeon.are	+1	loot	autoloot	corpse of the giant	21040
+1797360587	coin	DaBot	10	40031	dungeon.are	+24	loot	(violence)	corpse of the giant	21064
+1797360588	cmd	DaBot	10	40031	dungeon.are	standing	83	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (1/24 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2880 experience, 185 quest points.	-	+
+1797360589	cmd	DaBot	10	40031	dungeon.are	standing	83	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360591	cmd	DaBot	10	40032	dungeon.are	standing	83	0	-	south		A tunnel of blue ice //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797360592	cmd	DaBot	10	40032	dungeon.are	standing	83	0	-	kill	foe	Your slash misses the wolf. // Your slash misses the wolf. // Your slash scratches the wolf.	-	-
