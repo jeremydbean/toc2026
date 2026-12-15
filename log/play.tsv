@@ -57362,3 +57362,6 @@
 1797296208	cmd	Luciano	47	40222	dungeon.are	standing	58	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797296209	cmd	Luciano	47	40222	dungeon.are	standing	58	0	-	sleep		You go to sleep.	-	-
 1797296256	laid	-	0	0	-	1173	herb	35	a sprig of angelica	9783	newthalo.are	scatter
+1797296380	laid	-	0	0	-	1174	component	78	a vial of demons blood	2401	dresden.are	scatter
+1797296382	cmd	Luciano	47	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797296383	cmd	Luciano	47	40222	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
