@@ -56091,3 +56091,28 @@
 1797292724	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	drop	wrap	You drop Grim fist wraps of the Bear.	-	-
 1797292725	cmd	Trentlin	54	40016	dungeon.are	standing	79	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
 1797292734	laid	-	0	0	-	924	herb	45	a sarsaparilla vine	20529	emerald.are	scatter
+1797292742	cmd	Trentlin	54	40017	dungeon.are	standing	80	0	-	west		A chamber of fallen idols //   Faded paintings show priests feeding something in a pit.  Old offering // bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797292743	cmd	Trentlin	54	40018	dungeon.are	standing	80	0	-	west		A gallery of jade masks //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797292744	cmd	Trentlin	54	40019	dungeon.are	standing	80	0	-	north		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1797292744	cmd	Trentlin	54	40020	dungeon.are	standing	80	0	-	north		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797292745	cmd	Trentlin	54	40003	dungeon.are	standing	80	0	-	north		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Roots as thick as a man have split the floor stones apart.	-	+
+1797292745	cmd	Trentlin	54	40004	dungeon.are	standing	80	0	-	east		A Healing Room //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The air is hot, wet and loud with the drone of insects.  This is a	-	+
+1797292747	cmd	Trentlin	54	40004	dungeon.are	standing	80	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
+1797292752	cmd	Trentlin	54	40005	dungeon.are	standing	80	0	-	south		A corridor of loose flagstones //   Old offering bowls are stacked by the wall, stained dark at the bottom. // The air is hot, wet and loud with the drone of insects.  Some of the	-	+
+1797292756	cmd	Trentlin	54	40005	dungeon.are	standing	79	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797292763	refused	Trentlin	54	40005	dungeon.are	fighting	79	0	fight	search	east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797292766	coin	Trentlin	54	40005	dungeon.are	+2	loot	autogold	corpse of The Master Cat	23106741603
+1797292767	cmd	Trentlin	54	40005	dungeon.are	standing	79	0	-	search	east	You don't know how to search for traps.	-	-
+1797292769	cmd	Trentlin	54	40005	dungeon.are	standing	79	0	-	look	in cor	Corpse of The Master Cat contains: //      Nothing.	-	-
+1797292772	cmd	Trentlin	54	40005	dungeon.are	standing	79	0	-	open	secret	I see no secret here.	-	-
+1797292772	cmd	Trentlin	54	40006	dungeon.are	standing	79	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A sunken offering pool	-	+
+1797292774	cmd	Trentlin	54	40006	dungeon.are	standing	79	0	-	east		The guardian demon lunges into your path before you can get away! // You dodge the guardian demon's attack.	-	-
+1797292784	cmd	Trentlin	54	40006	dungeon.are	fighting	77	0	fight	inventory		You are carrying: //      a tattered dungeon map //      a clear ruby	-	+
+1797292786	cmd	Trentlin	54	40006	dungeon.are	fighting	77	0	fight	inventory		You are carrying: //      a tattered dungeon map //      a clear ruby	-	+
+1797292787	coin	Trentlin	54	40006	dungeon.are	+2	loot	autogold	corpse of the guardian demon	23106741605
+1797292790	cmd	Trentlin	54	40006	dungeon.are	standing	77	0	-	look	in co	Corpse of the guardian demon contains: //      (Magical) Wrathband, an armband //      a draught of deep mana	-	-
+1797292793	got	Trentlin	54	40006	dungeon.are	39832	Wrathband, an armband	armor	54	58406832	get	corpse of the guardian demon
+1797292793	achieved	Trentlin	54	40006	dungeon.are	loot-rare	10	2609	get
+1797292793	cmd	Trentlin	54	40006	dungeon.are	standing	77	0	-	get	arm co	You get Wrathband, an armband from corpse of the guardian demon. //                     ACHIEVEMENT EARNED // Golden Find  +10 points	-	+
+1797292797	cmd	Trentlin	54	40007	dungeon.are	standing	77	0	-	east		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  The air is // hot, wet and loud with the drone of insects.  A faint draught stirs along	-	+
+1797292801	cmd	Trentlin	54	40007	dungeon.are	standing	77	0	-	heal		You can't do that here -- there is no healer.	-	-
