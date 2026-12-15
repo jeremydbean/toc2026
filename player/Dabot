@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797367908
+LogO 1797367967
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 10683
+Plyd 10742
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 103 12
-MeleeRatio 1477 103
+SkillDamage 4 106 12
+MeleeRatio 1442 106
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 105 105 0 20802 45 20802 2 0 0 20802 2972 5 6 1 1 1 5 4 2 25 25 11 4 1 -
 DMastery void 1
-HMV  163 173 587 622 166 166
+HMV  160 173 589 622 166 166
 NewGold 41
 NewPlat 1
-NewCopp 273
+NewCopp 338
 NewSilv 66
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 112
+AchKills 115
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797367908
+LastOut  1797367967
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 979
-Exp  24227
+Exp  24553
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -140,8 +140,9 @@ Tutorial 1 1607487
 TutSchool 1
 Save  -1
 Alig  0
-Dam   2
-ACs 74 74 74 74
+Hit   1
+Dam   3
+ACs 75 75 75 75
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -151,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 162 622 166
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -204,8 +205,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  30  57   0   0        128          0
-AffD 'haste'  29  57   3   2    2097152          0
+AffD 'sanctuary'  29  56   0   0        128          0
+AffD 'haste'  29  56   3   2    2097152          0
 End
 
 #O
@@ -215,7 +216,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 20 0 0
+Val  0 0 19 0 0
 End
 
 #O
@@ -571,7 +572,7 @@ Name grim hauberk breas magic~
 ShD  a Grim hauberk of Breas~
 Desc A Grim hauberk of Breas lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  9
 Cost 1836
 Cond 99
@@ -953,6 +954,43 @@ Val  3 3 3 3 0
 ExDe plain bracer common provenance~ a Plain bracer, item level 11.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797367822000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name grim breastplate valhalla magic~
+ShD  a Grim breastplate of Valhalla~
+Desc A Grim breastplate of Valhalla lies here.~
+ExtF 64
+Wear 5
+Lev  12
+Cost 122496
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 12 -1 1 19 0 0
+Affect -1 12 -1 1 18 0 0
+Affect -1 12 -1 1 19 0 0
+ExDe grim breastplate valhalla magic provenance~ a Grim breastplate of Valhalla, item level 12.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797367963000.
 ~
 End
 
