@@ -30679,3 +30679,15 @@
 1797364511	laid	-	0	0	-	1083	component	61	a mummy's wrapping	25247	mushroom.are	scatter
 1797364517	cmd	DaBot	11	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797364518	cmd	DaBot	11	40033	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797364519	cmd	DaBot	11	40032	dungeon.are	standing	100	0	-	east		A tunnel of blue ice //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797364520	cmd	DaBot	11	40031	dungeon.are	standing	100	0	-	north		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797364522	cmd	DaBot	11	40030	dungeon.are	standing	100	0	-	east		The foot of the ice stair //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  The ice stair	-	+
+1797364523	cmd	DaBot	11	40031	dungeon.are	standing	100	0	-	west		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797364524	cmd	DaBot	11	40034	dungeon.are	standing	100	0	-	west		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797364525	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797364527	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797364555	cmd	DaBot	11	40036	dungeon.are	fighting	59	0	fight	flee		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797364555	laid	-	0	0	-	1084	herb	52	an asparagus shoot	5765	mid_ruin.are	scatter
+1797364555	laid	-	0	0	-	1085	component	80	a glass encased wing of a fairy	5938	mid_ruin.are	scatter
+1797364556	cmd	DaBot	11	40036	dungeon.are	standing	75	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (22/26 cleared), 53 min left. // The stair down is in A frozen stair going down, 12 rooms away: head north from here, then go DOWN. // This run: +2.6 levels (cap 0), 5162 experience, 3	-	+
+1797364557	cmd	DaBot	11	40035	dungeon.are	standing	75	0	-	north		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
