@@ -57863,3 +57863,32 @@
 1797297616	cmd	Luciano	48	40223	dungeon.are	standing	41	0	-	south		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
 1797297617	cmd	Luciano	48	40222	dungeon.are	standing	41	0	-	south		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Red light pulses dimly through cracks in the rock.  The air shimmers with	-	+
 1797297618	cmd	Luciano	48	40222	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
+1797297628	cmd	Luciano	48	40222	dungeon.are	sleeping	41	0	-	restore	self		-	-
+1797297628	cmd	Luciano	48	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797297630	cmd	Luciano	48	40223	dungeon.are	standing	100	0	-	north		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
+1797297631	cmd	Luciano	48	40224	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  Black glass crunches	-	+
+1797297633	cmd	Luciano	48	40229	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1797297634	cmd	Luciano	48	40230	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797297635	cmd	Luciano	48	40231	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797297637	cmd	Luciano	48	40232	dungeon.are	standing	100	0	-	south		A scorched tunnel //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797297638	cmd	Luciano	48	40233	dungeon.are	standing	100	0	-	east		A cooling lava tube //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.	-	+
+1797297639	cmd	Luciano	48	40234	dungeon.are	standing	100	0	-	east		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
+1797297640	cmd	Luciano	48	40235	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A sulphur-choked passage	-	+
+1797297642	cmd	Luciano	48	40236	dungeon.are	standing	99	0	-	east		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797297643	cmd	Luciano	48	40237	dungeon.are	standing	99	0	-	north		A furnace-hot vault //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
+1797297644	cmd	Luciano	48	40238	dungeon.are	standing	99	0	-	north		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797297645	cmd	Luciano	48	40239	dungeon.are	standing	99	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797297647	cmd	Luciano	48	40240	dungeon.are	standing	99	0	-	west		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797297648	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	4821108695
+1797297648	coin	Luciano	48	40240	dungeon.are	+100	loot	cast	corpse of An Ember Drake	4821108795
+1797297648	cmd	Luciano	48	40240	dungeon.are	fighting	99	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to An Ember Drake! [-253] // An Ember Drake is DEAD!! // You hear An Ember Drake's death cry.	-	+
+1797297651	cmd	Luciano	48	40240	dungeon.are	fighting	96	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (19/24 cleared), 42 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797297651	cmd	Luciano	48	40240	dungeon.are	fighting	96	0	fight	kill	foe	You do the best you can!	-	-
+1797297651	cmd	Luciano	48	40240	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-326]	-	-
+1797297654	cmd	Luciano	48	40240	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-345]	-	-
+1797297657	cmd	Luciano	48	40240	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === A Scorched Giant! [-144]	-	-
+1797297660	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4821108797
+1797297660	coin	Luciano	48	40240	dungeon.are	+102	loot	cast	corpse of A Scorched Giant	4821108899
+1797297660	cmd	Luciano	48	40240	dungeon.are	fighting	74	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-193] // A Scorched Giant is DEAD!! // You receive 100 experience points.	-	+
+1797297663	cmd	Luciano	48	40240	dungeon.are	fighting	63	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (20/24 cleared), 42 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797297663	cmd	Luciano	48	40240	dungeon.are	fighting	63	0	fight	cast	'acid blast' foe	Your acid blast === OBLITERATES === a hellhound! [-121]	-	-
