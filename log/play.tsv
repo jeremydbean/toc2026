@@ -31375,3 +31375,16 @@
 1797368582	cmd	DaBot	15	40099	dungeon.are	standing	74	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 14 (14/18 cleared), 106 min left. // Below waits Ilsabet the Bone Abbess. // This run: +3.7 levels (cap 0), 7387 experience, 349 quest points.	-	+
 1797368583	cmd	DaBot	15	40107	dungeon.are	standing	74	0	-	north		The burial throne //   Candle stubs line a ledge, every one burned to the stone.  A lid lies // broken beside an open coffin, and the coffin is empty.  A throne of fused	-	+
 1797368585	cmd	DaBot	15	40107	dungeon.are	standing	74	0	-	kill	foe	Your slash wounds Ilsabet the Bone Abbess. [-20] // Your slash scratches Ilsabet the Bone Abbess. [-4] // Your slash hits Ilsabet the Bone Abbess. [-9]	-	+
+1797368624	achieved	DaBot	15	40107	dungeon.are	theme-crypt	10	380	(violence)
+1797368624	got	DaBot	15	40107	dungeon.are	39824	a Plain helm	armor	15	76560	autoloot	corpse of Ilsabet the Bone Abbess
+1797368624	got	DaBot	15	40107	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of Ilsabet the Bone Abbess
+1797368624	coin	DaBot	15	40107	dungeon.are	+2	loot	autoloot	corpse of Ilsabet the Bone Abbess	2168077
+1797368624	coin	DaBot	15	40107	dungeon.are	+28	loot	(violence)	corpse of Ilsabet the Bone Abbess	2168105
+1797368624	cmd	DaBot	15	40107	dungeon.are	standing	67	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 14 (14/18 cleared), 106 min left. // This run: +4.0 levels (cap 0), 8088 experience, 349 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797368625	item	DaBot	15	40107	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	dungeon
+1797368625	item	DaBot	15	40107	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=40 cond=100 inside=0	dungeon
+1797368625	item	DaBot	15	40107	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797368625	item	DaBot	15	40107	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797368625	item	DaBot	15	40107	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797368625	cmd	DaBot	15	39800	dungeon.are	standing	67	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797368625	cmd	DaBot	15	39800	dungeon.are	standing	67	0	-	dungeon	leave	You are not in a dungeon.	-	-
