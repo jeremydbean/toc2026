@@ -30541,3 +30541,27 @@
 1797363362	cmd	DaBot	11	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797363363	cmd	DaBot	11	40034	dungeon.are	standing	100	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
 1797363365	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797363366	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	kill	foe	Your slash scratches a champion large, grey wolf. // Your slash hits a champion large, grey wolf.	-	-
+1797363393	cmd	DaBot	11	40042	dungeon.are	fighting	56	0	fight	flee		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797363394	cmd	DaBot	11	40042	dungeon.are	standing	56	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (20/26 cleared), 73 min left. // The stair down is in A frozen stair going down, 10 rooms away: head west from here, then go DOWN. // This run: +2.5 levels (cap 0), 4962 experience, 38	-	+
+1797363395	cmd	DaBot	11	40035	dungeon.are	standing	56	0	-	east		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797363396	achieved	DaBot	11	40035	dungeon.are	hundred-kills	10	350	kill
+1797363396	got	DaBot	11	40035	dungeon.are	39824	a Plain hood	armor	11	56144	autoloot	corpse of a champion large, grey wolf
+1797363396	got	DaBot	11	40035	dungeon.are	39834	a Fine pendant	armor	11	56144	autoloot	corpse of a champion large, grey wolf
+1797363396	got	DaBot	11	40035	dungeon.are	39829	a Cracked shield	armor	11	56144	autoloot	corpse of a champion large, grey wolf
+1797363396	coin	DaBot	11	40035	dungeon.are	+1	loot	autoloot	corpse of a champion large, grey wolf	327711
+1797363396	coin	DaBot	11	40035	dungeon.are	+22	loot	kill	corpse of a champion large, grey wolf	327733
+1797363396	cmd	DaBot	11	40035	dungeon.are	standing	56	2	-	kill	foe	Your slash hits a champion large, grey wolf. // Your slash scratches a champion large, grey wolf. // Your slash hits a champion large, grey wolf.	-	+
+1797363400	cmd	DaBot	11	40035	dungeon.are	fighting	46	0	fight	kill	foe	You do the best you can!	-	-
+1797363400	cmd	DaBot	11	40042	dungeon.are	fighting	46	0	fight	flee		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797363401	cmd	DaBot	11	40042	dungeon.are	standing	46	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (21/26 cleared), 73 min left. // The stair down is in A frozen stair going down, 10 rooms away: head west from here, then go DOWN. // This run: +2.5 levels (cap 0), 5062 experience, 38	-	+
+1797363402	cmd	DaBot	11	40035	dungeon.are	standing	46	0	-	east		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797363403	cmd	DaBot	11	40035	dungeon.are	standing	46	0	-	kill	foe	Your slash scratches a champion large, grey wolf. // A champion large, grey wolf dodges your attack.	-	-
+1797363406	cmd	DaBot	11	40042	dungeon.are	fighting	39	0	fight	flee		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797363406	cmd	DaBot	11	40042	dungeon.are	standing	39	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (21/26 cleared), 73 min left. // The stair down is in A frozen stair going down, 10 rooms away: head west from here, then go DOWN. // This run: +2.5 levels (cap 0), 5062 experience, 38	-	+
+1797363407	cmd	DaBot	11	40035	dungeon.are	standing	39	0	-	east		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797363408	cmd	DaBot	11	40034	dungeon.are	fighting	39	0	fight	flee		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797363408	cmd	DaBot	11	40034	dungeon.are	standing	39	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (21/26 cleared), 73 min left. // The stair down is in A frozen stair going down, 12 rooms away: head west from here, then go DOWN. // This run: +2.5 levels (cap 0), 5062 experience, 38	-	+
+1797363409	cmd	DaBot	11	40033	dungeon.are	standing	39	0	-	south		A Healing Room //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.  This is a healing room.  Nothing is	-	+
+1797363411	cmd	DaBot	11	40033	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
+1797363418	cmd	DaBot	11	40033	dungeon.are	sleeping	39	0	-	who		[11 Human   W/W   ] DaBot is a testing bot. [*AFK*] // Players found: 1	-	-
