@@ -58325,3 +58325,46 @@
 1797298304	cmd	Luciano	48	40222	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
 1797298306	cmd	Luciano	48	40222	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1797298307	cmd	Luciano	48	40222	dungeon.are	standing	98	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797298312	cmd	Luciano	48	40223	dungeon.are	standing	98	0	-	north		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
+1797298313	cmd	Luciano	48	40224	dungeon.are	standing	98	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  Black glass crunches	-	+
+1797298314	cmd	Luciano	48	40229	dungeon.are	standing	98	0	-	east		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1797298315	cmd	Luciano	48	40230	dungeon.are	standing	98	0	-	south		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797298317	cmd	Luciano	48	40231	dungeon.are	standing	98	0	-	south		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797298318	cmd	Luciano	48	40232	dungeon.are	standing	98	0	-	south		A scorched tunnel //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797298319	cmd	Luciano	48	40233	dungeon.are	standing	98	0	-	east		A cooling lava tube //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.	-	+
+1797298320	cmd	Luciano	48	40234	dungeon.are	standing	98	0	-	east		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
+1797298322	cmd	Luciano	48	40235	dungeon.are	standing	98	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A sulphur-choked passage	-	+
+1797298323	cmd	Luciano	48	40236	dungeon.are	standing	98	0	-	east		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797298324	cmd	Luciano	48	40237	dungeon.are	standing	98	0	-	north		A furnace-hot vault //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
+1797298325	cmd	Luciano	48	40238	dungeon.are	standing	98	0	-	north		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797298327	cmd	Luciano	48	40239	dungeon.are	standing	98	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797298328	cmd	Luciano	48	40240	dungeon.are	standing	98	0	-	west		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797298329	cmd	Luciano	48	40240	dungeon.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ A Scorched Giant! [-88]	-	-
+1797298332	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4821110735
+1797298332	coin	Luciano	48	40240	dungeon.are	+100	loot	cast	corpse of A Scorched Giant	4821110835
+1797298332	cmd	Luciano	48	40240	dungeon.are	fighting	95	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< A Scorched Giant! [-204] // A Scorched Giant is DEAD!! // A Scorched Giant's heart is torn from its chest.	-	+
+1797298335	cmd	Luciano	48	40240	dungeon.are	fighting	88	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (21/24 cleared), 31 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797298335	cmd	Luciano	48	40240	dungeon.are	fighting	88	0	fight	kill	foe	You do the best you can!	-	-
+1797298336	cmd	Luciano	48	40240	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-245]	-	-
+1797298338	cmd	Luciano	48	40240	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-104]	-	-
+1797298341	cmd	Luciano	48	40240	dungeon.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast MANGLES the Great Red Dragon! [-54]	-	-
+1797298344	coin	Luciano	48	40240	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4821110837
+1797298344	coin	Luciano	48	40240	dungeon.are	+100	loot	cast	corpse of the Great Red Dragon	4821110937
+1797298344	cmd	Luciano	48	40240	dungeon.are	fighting	76	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-103] // The Great Red Dragon is DEAD!! // You hear the Great Red Dragon's death cry.	-	+
+1797298347	cmd	Luciano	48	40240	dungeon.are	fighting	73	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (21/24 cleared), 31 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 1 roo	-	+
+1797298347	cmd	Luciano	48	40240	dungeon.are	fighting	73	0	fight	kill	foe	You do the best you can!	-	-
+1797298348	cmd	Luciano	48	40240	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Morvayne the Gravewalker! [-92]	-	-
+1797298350	cmd	Luciano	48	40240	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to Morvayne the Gravewalker! [-266]	-	-
+1797298353	cmd	Luciano	48	40240	dungeon.are	fighting	66	0	fight	restore	self	Luciano restored.	-	-
+1797298353	cmd	Luciano	48	40240	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Morvayne the Gravewalker! [-158]	-	-
+1797298356	cmd	Luciano	48	40240	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === Morvayne the Gravewalker! [-144]	-	-
+1797298359	cmd	Luciano	48	40240	dungeon.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast wounds Morvayne the Gravewalker. [-18]	-	-
+1797298362	cmd	Luciano	48	40240	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast decimates Morvayne the Gravewalker! [-28]	-	-
+1797298365	cmd	Luciano	48	40240	dungeon.are	fighting	88	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to Morvayne the Gravewalker! [-288]	-	-
+1797298367	laid	-	0	0	-	1323	component	70	a dragon tooth	6367	arac.are	scatter
+1797298368	cmd	Luciano	48	40241	dungeon.are	fighting	57	0	fight	flee		A stair going down //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.  Steps of black glass lead down toward a deeper, redder	-	+
+1797298368	cmd	Luciano	48	40241	dungeon.are	standing	57	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (21/24 cleared), 30 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is right here: go DOWN.	-	+
+1797298369	cmd	Luciano	48	40240	dungeon.are	standing	57	0	-	east		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797298370	cmd	Luciano	48	40239	dungeon.are	fighting	57	0	fight	flee		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797298371	cmd	Luciano	48	40239	dungeon.are	standing	57	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 3 of 5 at level 47 (21/24 cleared), 30 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is in A stair going down, 2 roo	-	+
+1797298372	cmd	Luciano	48	40238	dungeon.are	standing	57	0	-	east		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.	-	+
