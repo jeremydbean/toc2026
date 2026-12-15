@@ -30096,3 +30096,8 @@
 1797360200	cmd	DaBot	10	40016	dungeon.are	fighting	57	0	fight	flee		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
 1797360201	cmd	DaBot	10	40016	dungeon.are	standing	65	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (14/21 cleared), 126 min left. // The stair down is in A frozen stair going down, 7 rooms away: head east from here, then go DOWN. // This run: +1.1 levels (cap 0), 2180 experience, 0 q	-	+
 1797360202	cmd	DaBot	10	40016	dungeon.are	standing	65	0	-	kill	foe	Your pierce grazes the wolf. // The wolf parries your attack. // The wolf parries your attack.	-	+
+1797360245	got	DaBot	10	40016	dungeon.are	39823	a Frayed jerkin	armor	10	51040	autoloot	corpse of the wolf
+1797360245	got	DaBot	10	40016	dungeon.are	39837	a pale healing draught	potion	10	25520	autoloot	corpse of the wolf
+1797360245	coin	DaBot	10	40016	dungeon.are	+1	loot	autoloot	corpse of the wolf	18220
+1797360245	coin	DaBot	10	40016	dungeon.are	+22	loot	(violence)	corpse of the wolf	18242
+1797360245	cmd	DaBot	10	40016	dungeon.are	standing	59	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (15/21 cleared), 125 min left. // The stair down is in A frozen stair going down, 7 rooms away: head east from here, then go DOWN. // This run: +1.1 levels (cap 0), 2280 experience, 0 q	-	+
