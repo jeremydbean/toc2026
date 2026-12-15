@@ -58783,3 +58783,31 @@
 1797299179	cmd	Luciano	48	40266	dungeon.are	standing	85	0	-	open	south	Ok.	-	-
 1797299179	cmd	Luciano	48	40270	dungeon.are	standing	85	0	-	south		A sealed ember vault //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.  An iron-bound chest sits	-	+
 1797299179	cmd	Luciano	48	40270	dungeon.are	standing	85	0	-	south		Alas, you cannot go that way.	-	-
+1797299180	cmd	Luciano	48	40270	dungeon.are	standing	85	0	-	open	chest	It's already open.	-	-
+1797299181	got	Luciano	48	40270	dungeon.are	39825	Superior greaves of the Sage	armor	48	1469376	get	an iron-bound chest
+1797299181	coin	Luciano	48	40270	dungeon.are	+2200000	loot	get	an iron-bound chest	4824742909
+1797299181	cmd	Luciano	48	40270	dungeon.are	standing	85	0	-	get	all chest	You get Superior greaves of the Sage from an iron-bound chest. // Not an upgrade: -2% damage per round over Grimmarch legguards. // You get 220 gold coins from an iron-bound chest.	-	-
+1797299182	cmd	Luciano	48	40266	dungeon.are	standing	85	0	-	north		A ledge above glowing rock //   The stink of sulphur hangs heavy here.  Every so often the floor // trembles, and dust sifts down.	-	+
+1797299183	cmd	Luciano	48	40267	dungeon.are	standing	85	0	-	west		A cavern of ash //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.  A narrow crawlway leads south	-	+
+1797299185	cmd	Luciano	48	40267	dungeon.are	standing	85	0	-	kill	foe	Your pound hits the hellhound. [-11] // Your pound hits the hellhound. [-11] // Your pound misses the hellhound. [-0]	-	-
+1797299187	cmd	Luciano	48	40267	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-273]	-	-
+1797299190	cmd	Luciano	48	40267	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast DISEMBOWELS the hellhound! [-44]	-	-
+1797299193	cmd	Luciano	48	40267	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the hellhound! [-245]	-	-
+1797299196	cmd	Luciano	48	40267	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-116]	-	-
+1797299198	cmd	Luciano	48	40267	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast injures the hellhound. [-14]	-	-
+1797299201	cmd	Luciano	48	40267	dungeon.are	fighting	85	0	fight	cast	'acid blast'	Your acid blast DISMEMBERS the hellhound! [-47]	-	-
+1797299204	cmd	Luciano	48	40267	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the hellhound! [-103]	-	-
+1797299207	cmd	Luciano	48	40267	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> the hellhound! [-200]	-	-
+1797299210	got	Luciano	48	40267	dungeon.are	39824	Nightbrow of Dresden	armor	48	4408128	autoloot	corpse of the hellhound
+1797299210	achieved	Luciano	48	40267	dungeon.are	epic-5	30	890	autoloot
+1797299210	coin	Luciano	48	40267	dungeon.are	+2	loot	autoloot	corpse of the hellhound	4824742911
+1797299210	coin	Luciano	48	40267	dungeon.are	+98	loot	cast	corpse of the hellhound	4824743009
+1797299210	cmd	Luciano	48	40267	dungeon.are	fighting	79	2	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the hellhound! [-257] // The hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797299213	cmd	Luciano	48	40267	dungeon.are	standing	79	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 4 of 5 at level 48 (13/19 cleared), 16 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian)	-	+
+1797299213	cmd	Luciano	48	40268	dungeon.are	standing	79	0	-	north		A cinder-strewn gallery //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797299214	cmd	Luciano	48	40268	dungeon.are	standing	79	0	-	north		Alas, you cannot go that way.	-	-
+1797299215	cmd	Luciano	48	40268	dungeon.are	standing	79	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-116]	-	-
+1797299217	cmd	Luciano	48	40268	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ the Great Red Dragon! [-118]	-	-
+1797299220	cmd	Luciano	48	40268	dungeon.are	fighting	79	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-66]	-	-
+1797299223	cmd	Luciano	48	40268	dungeon.are	fighting	74	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** the Great Red Dragon! [-74]	-	-
+1797299224	laid	-	0	0	-	1407	herb	46	a juniper berry	7038	sewer.are	scatter

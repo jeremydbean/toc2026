@@ -2,7 +2,7 @@
 Name Luciano~
 Id   30864
 Serial 10906336
-LogO 1797299172
+LogO 1797299224
 Vers 4
 Prom ~
 Race elf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 60525
+Plyd 60577
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,8 +34,8 @@ NoteSeq 70
 StashMax 500
 CarryN 10000
 CarryW 100000
-SkillDamage 1054 641 48
-MeleeRatio 631 641
+SkillDamage 1101 643 48
+MeleeRatio 658 643
 Scro 22
 Room 39800
 Dungeon 36 1797293731 0 0 2027
@@ -45,10 +45,10 @@ DMastery forge 1
 DMastery frost 1
 DMastery bandit 2
 DMastery ember 3
-HMV  1002 1177 1629 2506 382 382
-NewGold 1153
+HMV  889 1177 1262 2506 382 382
+NewGold 1373
 NewPlat 4811
-NewCopp 12501
+NewCopp 12709
 NewSilv 3
 BankCP 0
 IntTime 1797221555
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 685
+AchKills 687
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,6 +110,7 @@ Achv grew-down 1796618895
 Achv loot-magic 1796617949
 Achv loot-rare 1796688625
 Achv loot-epic 1797272529
+Achv epic-5 1797299210
 Achv gem-first 1796617477
 Achv gem-perfect 1797294439
 Achv theme-frost 1797274429
@@ -126,13 +127,13 @@ Achv rare-elite 1796695095
 AchCount dungeon-runs 4
 AchCount dungeon-floors 25
 AchCount dungeon-bosses 4
-AchCount dungeon-epics 4
+AchCount dungeon-epics 5
 AchCount dungeon-hard 2
 AchCount dungeon-bounties 10
 AchSet areas 675805239 1103516333 1255184829 1266480763 1368665472 1513888595 1674073230 ~
 AchSet rooms 48 2401-2407 2410 2415 2419 2427 2433 2470-2472 2505 3700 3757-3759 4015 4201-4202 4207-4208 4301 4319 4328 4346 4355 4366 4368 4460 4511 4639 4642 4649 4652 4721 4804 28023 30643 ~
 AchSet bestiary-seen 2434-2435 4001 4004 4449 4458 4468 4618-4619 28006 28011 31218 32108 ~
-LastOut  1797299172
+LastOut  1797299224
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797290273
@@ -144,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2738
-Exp  107470
+Exp  107739
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -193,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 965 2309 382
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 100 'aid'
@@ -454,14 +455,14 @@ Gr 'arcane studies'
 Gr 'night vision'
 Gr 'trickery'
 Gr 'spellguard'
-AffD 'sanctuary'  48  12   0   0        128          0
-AffD 'bless'  48  50  -6  24          0          0
-AffD 'bless'  47  50   6  18          0          0
-AffD 'haste'  47   6   4   2    2097152          0
-AffD 'armor'  45   9 -20  17          0          0
-AffD 'giant strength'  46  32   4   1          0          0
-AffD 'stone skin'  46  31 -40  17          0          0
-AffD 'shield'  34   9 -20  17          0          0
+AffD 'sanctuary'  48  11   0   0        128          0
+AffD 'bless'  48  49  -6  24          0          0
+AffD 'bless'  46  49   6  18          0          0
+AffD 'haste'  47   5   4   2    2097152          0
+AffD 'armor'  45   8 -20  17          0          0
+AffD 'giant strength'  46  31   4   1          0          0
+AffD 'stone skin'  46  30 -40  17          0          0
+AffD 'shield'  34   8 -20  17          0          0
 End
 
 #O
@@ -3577,6 +3578,70 @@ Val  14 14 14 14 0
 ExDe plain amulet common provenance~ a Plain amulet, item level 48.
 Quality: common; made for a mage.
 Found by Luciano on floor 4 of The Cinder Halls (run 36), 2026-12-15; serial 1797299096000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name rusted dagger junk~
+ShD  a Rusted dagger~
+Desc A Rusted dagger lies here.~
+Wear -1
+Lev  48
+Cost 734688
+Cond 100
+Repd 0
+Val  2 5 6 2 0
+ExDe rusted dagger junk provenance~ a Rusted dagger, item level 48.
+Quality: junk; made for a mage.
+Found by Luciano on floor 4 of The Cinder Halls (run 36), 2026-12-15; serial 1797299175000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name superior greaves sage magic~
+ShD  Superior greaves of the Sage~
+Desc Superior greaves of the Sage lie here.~
+ExtF 64
+Wear -1
+Lev  48
+Cost 1469376
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+Affect -1 48 -1 2 3 0 0
+ExDe superior greaves sage magic provenance~ Superior greaves of the Sage, item level 48.
+Quality: magic; made for a mage.
+Found by Luciano on floor 4 of The Cinder Halls (run 36), 2026-12-15; serial 1797298613000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name nightbrow dresden hood epic~
+ShD  Nightbrow of Dresden~
+Desc Nightbrow of Dresden lies here.~
+ExtF 192
+Wear -1
+Lev  48
+Cost 4408128
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 303 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 48 -1 -16 17 0 0
+Affect -1 48 -1 -5 24 0 0
+Affect -1 48 -1 2 3 0 0
+Affect -1 48 -1 -5 24 0 0
+Affect -1 48 -1 2 2 0 0
+ExDe nightbrow dresden hood epic provenance~ Nightbrow of Dresden, item level 48.
+Quality: epic; made for a mage.
+Found by Luciano on floor 4 of The Cinder Halls (run 36), 2026-12-15; serial 1797299210000.
 ~
 End
 
