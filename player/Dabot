@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378390
+LogO 1797378447
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 21165
+Plyd 21222
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 27 329 27
-MeleeRatio 1375 329
+SkillDamage 19 333 27
+MeleeRatio 1681 333
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  343 389 920 1162 256 256
+HMV  349 389 922 1162 256 256
 NewGold 24
 NewPlat 27
-NewCopp 348
+NewCopp 560
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 358
+AchKills 362
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378390
+LastOut  1797378447
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,9 +120,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  54158
+Exp  54558
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 381 1162 256
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,8 +235,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  26   5   3   2    2097152          0
-AffD 'sanctuary'  25   0   0   0        128          0
+AffD 'haste'  25   4   3   2    2097152          0
 End
 
 #O
@@ -2325,6 +2324,110 @@ ExDe boots valhalla magic provenance~ boots of Valhalla, item level 27.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378364000.
 ~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name thornwall tower shield rare~
+ShD  Thornwall, a tower shield~
+Desc Thornwall, a tower shield lies here.~
+ExtF 64
+Wear -1
+Lev  27
+Cost 1102464
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 313 -1 13 0 0 0
+Affect -1 27 -1 3 18 0 0
+Affect -1 27 -1 2 19 0 0
+ExDe thornwall tower shield rare provenance~ Thornwall, a tower shield, item level 27.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378391000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  27
+Cost 137808
+Cond 100
+Repd 0
+Val  27 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name plain greaves common~
+ShD  Plain greaves~
+Desc Plain greaves lie here.~
+Wear -1
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain greaves common provenance~ Plain greaves, item level 27.
+Quality: common; made for a mage.
+Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378403000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  27
+Cost 137808
+Cond 100
+Repd 0
+Val  27 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name frayed vambraces junk~
+ShD  Frayed vambraces~
+Desc Frayed vambraces lie here.~
+Wear -1
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 27.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378412000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  27
+Cost 137808
+Cond 100
+Repd 0
+Val  27 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
