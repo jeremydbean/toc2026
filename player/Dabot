@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797376787
+LogO 1797376850
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 19562
+Plyd 19625
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 303 25
-MeleeRatio 1661 303
+SkillDamage 4 307 25
+MeleeRatio 1875 307
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 198 198 0 20802 108 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  352 352 599 1092 208 244
+HMV  352 352 601 1092 216 244
 NewGold 29
 NewPlat 14
-NewCopp 2788
+NewCopp 3006
 NewSilv 14180
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 332
+AchKills 336
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797376787
+LastOut  1797376850
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -119,9 +119,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2386
-Exp  50191
+Exp  50763
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -166,7 +166,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 352 1092 244
-Cond 0 4 4
+Cond 0 3 3
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -233,9 +233,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'  25   1   0   0          0          0
-AffD 'sanctuary'  25   0   0   0        128          0
-AffD 'haste'  23   1   3   2    2097152          0
+AffD 'poison'  25   0   0   0          0          0
+AffD 'haste'  23   0   3   2    2097152          0
 End
 
 #O
@@ -455,7 +454,7 @@ ExtF 64
 Wear 13
 Lev  7
 Cost 2856
-Cond 100
+Cond 99
 Repd 0
 Val  2 2 2 2 0
 AffD 'socket' 301 -1 1 0 0 0
@@ -2694,6 +2693,100 @@ ExDe sound circlet common provenance~ a Sound circlet, item level 23.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375707000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy torc common~
+ShD  a Sturdy torc~
+Desc A Sturdy torc lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy torc common provenance~ a Sturdy torc, item level 25.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376820000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name fine hatchet common~
+ShD  a Fine hatchet~
+Desc A Fine hatchet lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  5 3 10 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine hatchet common provenance~ a Fine hatchet, item level 25.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376838000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 15
+Nest 0
+ShD  the leg of A tortured mindflayer prisoner~
+Desc The sliced-off leg of A tortured mindflayer prisoner is lying here.~
+Wear -1
+Time 4
+Cost 0
+Cond 25
+Repd 0
 End
 
 #END
