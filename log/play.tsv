@@ -32361,3 +32361,17 @@
 1797372759	cmd	DaBot	20	40280	dungeon.are	standing	83	0	-	down		Found for you: Sturdy greaves. // Not an upgrade: -3% damage per round over Keen greaves of the Bear. // Dunmarrow the Unburied waits on this floor: Summoner, Vampiric.	-	+
 1797372761	cmd	DaBot	20	40281	dungeon.are	standing	83	0	-	north		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1797372762	cmd	DaBot	20	40281	dungeon.are	standing	83	0	-	kill	foe	The vampire dodges your attack. // Your slash MANGLES The vampire! [-55] // Your slash maims The vampire! [-34]	-	-
+1797372769	got	DaBot	20	40281	dungeon.are	39826	sandals	armor	20	408320	autoloot	corpse of The vampire
+1797372769	got	DaBot	20	40281	dungeon.are	39837	a draught of second wind	potion	20	102080	autoloot	corpse of The vampire
+1797372769	coin	DaBot	20	40281	dungeon.are	+1	loot	autoloot	corpse of The vampire	4599833
+1797372769	coin	DaBot	20	40281	dungeon.are	+38	loot	(violence)	corpse of The vampire	4599871
+1797372769	cmd	DaBot	20	40281	dungeon.are	standing	80	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (1/21 cleared), 78 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797372770	cmd	DaBot	20	40282	dungeon.are	standing	80	0	-	north		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797372771	cmd	DaBot	20	40282	dungeon.are	standing	80	0	-	kill	foe	The shadow parries your attack. // The shadow parries your attack.	-	-
+1797372781	got	DaBot	20	40282	dungeon.are	39901	a flawed ruby	treasure	6	1224	autoloot	corpse of the shadow
+1797372781	got	DaBot	20	40282	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of the shadow
+1797372781	coin	DaBot	20	40282	dungeon.are	+1	loot	autoloot	corpse of the shadow	4599872
+1797372781	coin	DaBot	20	40282	dungeon.are	+38	loot	(violence)	corpse of the shadow	4599910
+1797372781	cmd	DaBot	20	40282	dungeon.are	standing	83	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (2/21 cleared), 77 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797372782	cmd	DaBot	20	40283	dungeon.are	standing	83	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797372783	cmd	DaBot	20	40283	dungeon.are	standing	83	0	-	kill	foe	Your slash wounds an evil wight. [-20] // Your slash wounds an evil wight. [-18] // An evil wight dodges your attack.	-	-
