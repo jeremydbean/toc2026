@@ -30496,3 +30496,20 @@
 1797362686	laid	-	0	0	-	1035	component	86	an inert gelatinous cube	316	plains.are	scatter
 1797362693	cmd	DaBot	11	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797362694	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797362708	cmd	DaBot	11	40035	dungeon.are	fighting	74	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797362708	cmd	DaBot	11	40035	dungeon.are	fighting	63	0	fight	spells		Level  8: ventriloquate        20 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
+1797362708	cmd	DaBot	11	40035	dungeon.are	fighting	63	0	fight	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (20/26 cleared), 84 min left. // The stair down is in A frozen stair going down, 11 rooms away: head west from here, then go DOWN. // This run: +2.5 levels (cap 0), 4962 experience, 38	-	+
+1797362711	cmd	DaBot	11	40034	dungeon.are	fighting	48	0	fight	flee		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797362711	cmd	DaBot	11	40034	dungeon.are	standing	48	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (20/26 cleared), 84 min left. // The stair down is in A frozen stair going down, 12 rooms away: head west from here, then go DOWN. // This run: +2.5 levels (cap 0), 4962 experience, 38	-	+
+1797362712	cmd	DaBot	11	40034	dungeon.are	standing	48	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797362714	cmd	DaBot	11	40034	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
+1797362717	cmd	DaBot	11	40034	dungeon.are	sleeping	48	0	-	restore	self		-	-
+1797362718	cmd	DaBot	11	40034	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797362719	cmd	DaBot	11	40031	dungeon.are	standing	100	0	-	east		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797362720	cmd	DaBot	11	40030	dungeon.are	standing	100	0	-	east		The foot of the ice stair //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  The ice stair	-	+
+1797362721	cmd	DaBot	11	40031	dungeon.are	standing	100	0	-	west		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797362722	cmd	DaBot	11	40032	dungeon.are	standing	100	0	-	south		A tunnel of blue ice //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797362724	cmd	DaBot	11	40033	dungeon.are	standing	100	0	-	west		A Healing Room //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.  This is a healing room.  Nothing is	-	+
+1797362725	cmd	DaBot	11	40034	dungeon.are	standing	100	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797362726	cmd	DaBot	11	40035	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797362738	cmd	DaBot	11	40035	dungeon.are	fighting	79	0	fight	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (20/26 cleared), 84 min left. // The stair down is in A frozen stair going down, 11 rooms away: head west from here, then go DOWN. // This run: +2.5 levels (cap 0), 4962 experience, 38	-	+
