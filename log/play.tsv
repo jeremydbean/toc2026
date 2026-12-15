@@ -56143,3 +56143,11 @@
 1797292891	cmd	Trentlin	54	40003	dungeon.are	standing	76	0	-	west		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Roots as thick as a man have split the floor stones apart.	-	+
 1797292892	cmd	Trentlin	54	40020	dungeon.are	standing	76	0	-	south		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
 1797292893	cmd	Trentlin	54	40020	dungeon.are	standing	76	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
+1797292900	cmd	Trentlin	54	40021	dungeon.are	standing	76	0	-	west		A gallery of jade masks //   Thick vines hang from the ceiling, and some of them are moving.  The air // is hot, wet and loud with the drone of insects.	-	+
+1797292902	cmd	Trentlin	54	40021	dungeon.are	standing	76	0	-	kill	dem	Your punch <<< ERADICATES >>> the guardian demon! // The guardian demon dodges your attack. // Your punch <<< ERADICATES >>> the guardian demon!	-	+
+1797292908	cmd	Trentlin	54	40021	dungeon.are	fighting	75	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury *** DEMOLISHES *** the guardian demon! // Your frost-wreathed fists of fury injures the guardian demon.	-	+
+1797292913	cmd	Trentlin	54	40021	dungeon.are	fighting	74	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury decimates the guardian demon! // Your crackling fists of fury *** DEVASTATES *** the guardian demon!	-	+
+1797292916	laid	-	0	0	-	936	herb	43	a sprig of hyssop	4373	dresden.are	scatter
+1797292916	coin	Trentlin	54	40021	dungeon.are	+2	loot	autogold	corpse of the guardian demon	23106741609
+1797292921	cmd	Trentlin	54	40021	dungeon.are	standing	74	0	-	open	north	It's locked.	-	-
+1797292921	cmd	Trentlin	54	40021	dungeon.are	standing	74	0	-	look	in cor	Corpse of the guardian demon contains: //      Nothing.	-	-
