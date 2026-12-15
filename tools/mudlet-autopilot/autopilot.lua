@@ -344,9 +344,11 @@ function AP:hp_pct() return self:pct(self.hp, self.maxhp) end
 function AP:mana_pct() return self:pct(self.mana, self.maxmana) end
 
 function AP:in_dungeon()
-  if self.in_run then return true end
   local r = self.room
-  return r ~= nil and r >= self.cfg.dungeon_lo and r <= self.cfg.dungeon_hi
+  if r ~= nil then
+    return r >= self.cfg.dungeon_lo and r <= self.cfg.dungeon_hi
+  end
+  return self.in_run == true
 end
 
 function AP:climb_label(idx)
@@ -780,8 +782,9 @@ function AP:on_room(data)
   if not num then return end
   self.room_info = data
   local moved = num ~= self.room
+  local in_d = num >= self.cfg.dungeon_lo and num <= self.cfg.dungeon_hi
   self.room = num
-  if self:in_dungeon() or (num >= self.cfg.dungeon_lo and num <= self.cfg.dungeon_hi) then
+  if in_d then
     local exits, doors = {}, {}
     for d, v in pairs(type(data.exits) == "table" and data.exits or {}) do
       exits[d] = tonumber(v)
@@ -794,6 +797,17 @@ function AP:on_room(data)
     self.last_dungeon_room = num
     if type(data.name) == "string" and string.find(data.name:lower(), "healing room", 1, true) then
       self.kinds[num] = "healing"
+    end
+  elseif self.in_run then
+    -- Left the dungeon to an outside room (e.g. Hollis Vane's hall after
+    -- DUNGEON LEAVE) even if Dungeon.End GMCP hasn't arrived or wasn't sent.
+    self.in_run = false
+    self.left_at = self:now()
+    if self.boss_slain or self.run_won then
+      self:climb_on_win(self:now())
+      self:reset_run()
+    elseif self.abandon_run or self.run_failed or not (self.dead or self.corpse_room) then
+      self.run_over = true
     end
   end
   if moved then
@@ -897,10 +911,17 @@ function AP:line(text)
   elseif has(text, "The way down is too far from here") then
     self.return_from_hall = true
   elseif has(text, "That run is over; its way down has closed")
-      or (self.return_pending and text == "You are not in a dungeon.") then
-    self.return_pending = false
-    self.corpse_room = nil
-    self.run_over = true
+      or text == "You are not in a dungeon." then
+    self.in_run = false
+    if self.boss_slain or self.run_won then
+      self:climb_on_win(self:now())
+      self:reset_run()
+    elseif self.return_pending or self.abandon_run or self.run_failed
+        or has(text, "That run is over; its way down has closed") then
+      self.return_pending = false
+      self.corpse_room = nil
+      self.run_over = true
+    end
   elseif has(text, "You are out of it: DUNGEON RETURN takes you back") then
     self.need_return = true
   elseif string.match(text, "floor %d+ of %d+ at level %d+") then

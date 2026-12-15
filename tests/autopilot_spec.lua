@@ -901,6 +901,30 @@ test("ap salvage rare sets salvage tier to rare", function()
   yes(has(b.take(), "salvage rare all"), "salvages up to rare when configured")
 end)
 
+test("arriving in the hall after boss slain finishes the run even without Dungeon.End", function()
+  local b = bot()
+  b.ap:command("start climb")
+  b.ap:gmcp("Dungeon.Map", { run = 37, floor = 4, floors = 4, rooms = {} })
+  b.room(40116, {})
+  b.take()
+  b.ap:line("A shaft of pale light falls from far above: the way home is open.  DUNGEON LEAVE.")
+  b.tick(1)
+  yes(has(b.take(), "dungeon leave"), "sends dungeon leave once inside dungeon")
+
+  -- Arrive in Hollis Vane's hall (39800) with NO Dungeon.End GMCP:
+  b.room(39800, {})
+  eq(b.ap.in_run, false, "in_run cleared on arriving outside dungeon")
+  eq(b.ap.runs, 1, "win counted without Dungeon.End")
+  eq(b.ap.cfg.start_cmd, "dungeon start hard", "stepped up to hard")
+
+  -- Next ticks in the hall must NOT send dungeon leave again.
+  b.take()
+  b.tick(5)
+  local sent = b.take()
+  yes(not has(sent, "dungeon leave"), "never spams dungeon leave in the hall")
+  yes(has(sent, "salvage magic all"), "salvages in the hall instead")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
