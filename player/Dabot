@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797364243
+LogO 1797364314
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 7018
+Plyd 7089
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -90,7 +90,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797364243
+LastOut  1797364314
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -102,7 +102,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 979
-Exp  23189
+Exp  23109
 Act  65788
 Comm 24576
 Mounted 0
@@ -138,7 +138,7 @@ TutSchool 1
 Save  -1
 Alig  0
 Dam   2
-ACs 82 82 82 82
+ACs 83 83 83 83
 Attr 13 13 13 13 13 9
 AMod 0 10 10 0 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 147 585 160
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -208,9 +208,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 99
+Cond 98
 Repd 0
-Val  0 0 83 0 0
+Val  0 0 82 0 0
 End
 
 #O
@@ -915,9 +915,10 @@ Desc A Sturdy shield lies here.~
 Wear 11
 Lev  10
 Cost 51040
-Cond 100
+Cond 90
 Repd 0
-Val  2 2 2 2 0
+ArmorLost 1 1 1 1
+Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
 ExDe sturdy shield common provenance~ a Sturdy shield, item level 10.
 Quality: common; made for a warrior.
