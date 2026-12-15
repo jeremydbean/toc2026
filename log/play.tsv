@@ -31449,3 +31449,12 @@
 1797368897	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	dungeon	start	DaBot must wait 1 more minute.	-	-
 1797368898	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1797368947	laid	-	0	0	-	1363	herb	39	a chervil leaf	5726	mid_ruin.are	scatter
+1797368987	cmd	DaBot	15	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797368988	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797368988	refused	DaBot	15	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797368993	cmd	DaBot	15	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797368994	cmd	DaBot	15	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 153 (63 of the 300 a day allows earned today).  Bount	-	+
+1797368995	cmd	DaBot	15	40160	dungeon.are	standing	100	8	-	dungeon	start hard	Found for you: a mantle of Valhalla. // Upgrade: +5% damage per round over a Sound cloak. // Found for you: Frayed gauntlets.	-	+
+1797368995	cmd	DaBot	15	40160	dungeon.are	standing	100	0	-	wear	valhalla	You do not have that item.	-	-
+1797368998	cmd	DaBot	15	40164	dungeon.are	standing	100	0	-	east		A dripping catacomb //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797369000	cmd	DaBot	15	40164	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes the Skeleton Warrior. [-8] // Your slash grazes the Skeleton Warrior. [-7] // Your slash grazes the Skeleton Warrior. [-8]	-	-
