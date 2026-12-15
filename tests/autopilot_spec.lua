@@ -970,6 +970,28 @@ test("uses mid-floor blessing shrines in both Normal and Hard/Nightmare", functi
   yes(has(h.take(), "dungeon shrine"), "uses mid-floor blessing shrine in Hard")
 end)
 
+test("ap start climbs by default and continues without resetting if already running", function()
+  local b = bot()
+  b.ap:command("start")
+  eq(b.ap.cfg.climb, true, "ap start enables climb by default")
+  eq(b.ap.cfg.start_cmd, "dungeon start", "starts at normal")
+
+  -- Enter a dungeon floor and record some state.
+  b.ap:gmcp("Dungeon.Map", { run = 20, floor = 2, floors = 4, rooms = {} })
+  b.room(40200, { n = 40201 })
+  b.ap.runs = 3
+  b.take()
+
+  -- Running `ap start` again while already running must NOT wipe state.
+  b.ap:command("start")
+  eq(b.ap.running, true, "still running")
+  eq(b.ap.in_run, true, "still in run")
+  eq(b.ap.floor, 2, "kept floor number")
+  eq(b.ap.runs, 3, "kept run count")
+  eq(b.ap.room, 40200, "kept current room")
+  eq(#b.take(), 0, "does not spam autolist/spells/dungeon when already running")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

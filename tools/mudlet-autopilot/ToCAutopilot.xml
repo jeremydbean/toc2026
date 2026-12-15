@@ -176,7 +176,7 @@ AP.defaults = {
   loot = true,              -- turns AUTOLOOT and AUTOGOLD on (AUTOLIST first)
   salvage = true,           -- salvages unworn dungeon gear in the hall
   salvage_tier = "magic",   -- highest tier to auto-salvage (junk|common|magic|rare|epic)
-  climb = false,            -- progressively climb normal -&gt; hard -&gt; nightmare 1..10
+  climb = true,             -- progressively climb normal -&gt; hard -&gt; nightmare 1..10
   max_deaths_per_run = 2,   -- in climb mode, this many deaths in one run = too hard
   stuck_after = 120,        -- seconds with no progress before a re-sweep
   poll_hall = 60,           -- seconds between DUNGEON checks while waiting
@@ -535,31 +535,58 @@ end
 -- ---------------------------------------------------------------- control
 
 function AP:start(mode)
+  mode = type(mode) == "string" and mode:gsub("^%s+", ""):gsub("%s+$", "") or ""
+  local nm = tonumber(string.match(mode, "^nightmare%s+(%d+)$"))
+
+  -- Already running: continue seamlessly instead of wiping run state.
+  if self.running then
+    if mode == "normal" then
+      self.cfg.climb = false
+      self.climb_idx = 1
+      self.cfg.start_cmd = CLIMB_LADDER[1].cmd
+    elseif mode == "hard" then
+      self.cfg.climb = true
+      self.climb_idx = 2
+      self.cfg.start_cmd = CLIMB_LADDER[2].cmd
+    elseif nm and nm &gt;= 1 and nm &lt;= 10 then
+      self.cfg.climb = true
+      self.climb_idx = math.min(#CLIMB_LADDER, 2 + nm)
+      self.cfg.start_cmd = CLIMB_LADDER[self.climb_idx].cmd
+    elseif mode == "climb" then
+      self.cfg.climb = true
+    end
+    self.last_said = nil
+    self:say("already running (continuing"
+             .. (self.cfg.climb and ("; climb: " .. self:climb_label(self.climb_idx)) or "")
+             .. ").")
+    return
+  end
+
   self:reset_all()
   self.running = true
   self.started_at = self:now()
   self.hall_salvaged = false
-  local nm = type(mode) == "string" and tonumber(string.match(mode, "^nightmare%s+(%d+)$"))
-  if mode == "climb" then
-    self.cfg.climb = true
+  if mode == "normal" then
+    self.cfg.climb = false
     self.climb_idx = 1
     self.best_beaten = 1
     self.cfg.start_cmd = CLIMB_LADDER[1].cmd
   elseif mode == "hard" then
-    self.cfg.climb = false
+    self.cfg.climb = true
     self.climb_idx = 2
     self.best_beaten = 1
-    self.cfg.start_cmd = "dungeon start hard"
+    self.cfg.start_cmd = CLIMB_LADDER[2].cmd
   elseif nm and nm &gt;= 1 and nm &lt;= 10 then
-    self.cfg.climb = false
+    self.cfg.climb = true
     self.climb_idx = math.min(#CLIMB_LADDER, 2 + nm)
     self.best_beaten = math.max(1, self.climb_idx - 1)
     self.cfg.start_cmd = "dungeon start nightmare " .. nm
   else
-    self.cfg.climb = false
+    -- Default (`ap start` or `ap start climb`): climb normal -&gt; hard -&gt; nightmare 1..10.
+    self.cfg.climb = true
     self.climb_idx = 1
     self.best_beaten = 1
-    self.cfg.start_cmd = "dungeon start"
+    self.cfg.start_cmd = CLIMB_LADDER[1].cmd
   end
   self:say("on: " .. self.cfg.start_cmd
            .. (self.cfg.climb and " (climb mode: normal -&gt; hard -&gt; nightmare 1..10)" or "")
@@ -1973,7 +2000,7 @@ function AP:command(arg)
     self:status()
   else
     self.last_said = nil
-    self:say("AP START [HARD|NIGHTMARE &lt;N&gt;|CLIMB], AP STOP, AP STATUS, AP CLIMB ON|OFF, "
+    self:say("AP START [NORMAL|HARD|NIGHTMARE &lt;N&gt;], AP STOP, AP STATUS, AP CLIMB ON|OFF, "
              .. "AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER &lt;command&gt;|NONE, AP CAST ON|OFF, "
              .. "AP SPELLS, AP COMBAT &lt;command&gt;, AP STEP &lt;seconds&gt;, AP REST &lt;hp%&gt;, AP FLEE &lt;hp%&gt;")
   end
