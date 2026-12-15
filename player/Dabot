@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797378790
+LogO 1797378816
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 21565
+Plyd 21591
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 346 27
-MeleeRatio 1529 346
+SkillDamage 82 348 28
+MeleeRatio 1575 348
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 339 339 0 20802 129 20802 4 0 0 20802 2972 15 6 1 1 1 5 5 2 25 25 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  389 402 834 1198 255 262
+HMV  402 402 486 1198 262 262
 NewGold 24
 NewPlat 27
-NewCopp 1239
+NewCopp 1406
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 374
+AchKills 377
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797378790
+LastOut  1797378816
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,7 +120,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2616
-Exp  56026
+Exp  56226
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 394 1198 262
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,8 +235,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  27   8   3   2    2097152          0
-AffD 'sanctuary'  26   2   0   0        128          0
+AffD 'haste'  27   7   3   2    2097152          0
+AffD 'sanctuary'  26   1   0   0        128          0
 End
 
 #O
@@ -817,7 +817,7 @@ ExtF 64
 Wear 10
 Lev  12
 Cost 122496
-Cond 97
+Cond 96
 Repd 0
 Affect -1 12 -1 1 1 0 0
 ExDe champions armguards bear magic provenance~ Champion's armguards of the Bear, item level 12.
@@ -2607,6 +2607,77 @@ Cond 100
 Repd 0
 Val  27 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed hauberk junk~
+ShD  a Frayed hauberk~
+Desc A Frayed hauberk lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 28.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378790000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name rusted armguards junk~
+ShD  Rusted armguards~
+Desc Rusted armguards lie here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe rusted armguards junk provenance~ Rusted armguards, item level 28.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378802000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name warding belt magic~
+ShD  a Warding belt~
+Desc A Warding belt lies here.~
+ExtF 64
+Wear -1
+Lev  28
+Cost 571648
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 28 -1 -7 17 0 0
+ExDe warding belt magic provenance~ a Warding belt, item level 28.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378811000.
+~
 End
 
 #END

@@ -34309,3 +34309,25 @@
 1797378793	cmd	DaBot	28	40199	dungeon.are	standing	96	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** A vrock! [-61]	-	-
 1797378796	cmd	DaBot	28	40199	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell DISMEMBERS A vrock! [-45]	-	-
 1797378798	cmd	DaBot	28	40199	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell grazes A vrock. [-7]	-	-
+1797378801	cmd	DaBot	28	40199	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell grazes A vrock. [-6]	-	-
+1797378802	got	DaBot	28	40199	dungeon.are	39828	Rusted armguards	armor	28	285824	autoloot	corpse of A vrock
+1797378802	got	DaBot	28	40199	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of A vrock
+1797378802	coin	DaBot	28	40199	dungeon.are	+1	loot	autoloot	corpse of A vrock	27248197
+1797378802	coin	DaBot	28	40199	dungeon.are	+52	loot	(violence)	corpse of A vrock	27248249
+1797378804	cmd	DaBot	28	40199	dungeon.are	standing	97	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (13/28 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2560 experience, 0 quest points.	-	+
+1797378804	cmd	DaBot	28	40200	dungeon.are	standing	97	0	-	east		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797378805	cmd	DaBot	28	40200	dungeon.are	standing	97	0	-	east		An evil night hag lunges into your path before you can get away! // You dodge An evil night hag's attack.	-	-
+1797378806	cmd	DaBot	28	40200	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MANGLES An evil night hag! [-53]	-	-
+1797378808	cmd	DaBot	28	40200	dungeon.are	fighting	100	0	fight	cast	harm	Your harm spell MASSACRES An evil night hag! [-50]	-	-
+1797378811	cmd	DaBot	28	40200	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS An evil night hag! [-46]	-	-
+1797378811	got	DaBot	28	40200	dungeon.are	39831	a Warding belt	armor	28	571648	autoloot	corpse of An evil night hag
+1797378811	coin	DaBot	28	40200	dungeon.are	+1	loot	autoloot	corpse of An evil night hag	27248250
+1797378811	coin	DaBot	28	40200	dungeon.are	+56	loot	(violence)	corpse of An evil night hag	27248306
+1797378814	cmd	DaBot	28	40200	dungeon.are	standing	100	0	-	cast	harm	Cast the spell on whom?	-	-
+1797378814	cmd	DaBot	28	40200	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 2 of 5 at level 27 (14/28 cleared), 131 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2660 experience, 0 quest points.	-	+
+1797378815	cmd	DaBot	28	40200	dungeon.are	standing	100	0	-	cast	harm	Cast the spell on whom?	-	-
+1797378815	cmd	DaBot	28	40201	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797378815	cmd	DaBot	28	40201	dungeon.are	standing	100	0	-	east		An Orgeem Imp lunges into your path before you can get away! // You parry an Orgeem Imp's attack.	-	-
+1797378816	item	DaBot	28	40201	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797378816	cmd	DaBot	28	40201	dungeon.are	fighting	100	0	fight	cast	harm	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-68]	-	-
+1797378819	cmd	DaBot	28	40201	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-42]	-	-
