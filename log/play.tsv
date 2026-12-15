@@ -57099,3 +57099,20 @@
 1797295647	cmd	Luciano	46	40198	dungeon.are	sleeping	64	0	-	restore	self		-	-
 1797295648	cmd	Luciano	46	40198	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797295649	cmd	Luciano	46	40199	dungeon.are	standing	100	0	-	north		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797295650	cmd	Luciano	46	40199	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast === OBLITERATES === a champion hellhound! [-144]	-	-
+1797295653	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a champion hellhound! [-67]	-	-
+1797295656	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a champion hellhound! [-186]	-	-
+1797295659	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-93]	-	-
+1797295661	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a champion hellhound! [-224]	-	-
+1797295664	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast decimates a champion hellhound! [-28]	-	-
+1797295667	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast devastates a champion hellhound! [-32]	-	-
+1797295670	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast MASSACRES a champion hellhound! [-49]	-	-
+1797295673	cmd	Luciano	46	40199	dungeon.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to a champion hellhound! [-265]	-	-
+1797295676	got	Luciano	46	40199	dungeon.are	39825	Fine greaves	armor	46	704076	autoloot	corpse of a champion hellhound
+1797295676	coin	Luciano	46	40199	dungeon.are	+2	loot	autoloot	corpse of a champion hellhound	4818955468
+1797295676	coin	Luciano	46	40199	dungeon.are	+96	loot	cast	corpse of a champion hellhound	4818955564
+1797295676	cmd	Luciano	46	40199	dungeon.are	fighting	94	2	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a champion hellhound! [-240] // A champion hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797295679	cmd	Luciano	46	40199	dungeon.are	fighting	86	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (18/24 cleared), 75 min left. // The stair down is in A stair going down, 2 rooms away: head south from here, then go DOWN. // This run: +2.1 levels (cap 6.625), 4645 experience, 108	-	+
+1797295679	cmd	Luciano	46	40199	dungeon.are	fighting	86	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a champion hellhound! [-80]	-	-
+1797295682	cmd	Luciano	46	40199	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a champion hellhound! [-177]	-	-
+1797295685	cmd	Luciano	46	40199	dungeon.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a champion hellhound! [-162]	-	-
