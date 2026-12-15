@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797375238
+LogO 1797375255
 Vers 4
 Prom ~
 Race human~
@@ -24,26 +24,26 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 22
+Levl 23
 Tru  70
-Plyd 18013
+Plyd 18030
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 264 22
-MeleeRatio 1636 264
+SkillDamage 4 266 22
+MeleeRatio 1723 266
 Scro 22
 Room 39800
 Dungeon 41 1797376009 0 0 889
 DRenown 186 186 0 20802 96 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 3 -
 DMastery void 1
 DMastery crypt 3
-HMV  309 309 859 986 226 226
+HMV  309 324 859 1022 225 232
 NewGold 29
 NewPlat 14
-NewCopp 899
+NewCopp 950
 NewSilv 94
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 293
+AchKills 294
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -106,7 +106,7 @@ AchCount dungeon-hard 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
-LastOut  1797375238
+LastOut  1797375255
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -118,7 +118,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1985
-Exp  45829
+Exp  46066
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -148,8 +148,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 93
-Trai 28
+Prac 97
+Trai 29
 Tutorial 1 1877823
 TutSchool 1
 Save  -2
@@ -165,7 +165,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 309 983 226
+HMVP 324 1019 232
 Cond 0 30 30
 Alias / who~
 Sk 100 'earthquake'
@@ -2147,6 +2147,40 @@ Cond 100
 Repd 0
 Val  22 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain boots common~
+ShD  Plain boots~
+Desc Plain boots lie here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain boots common provenance~ Plain boots, item level 22.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Rift Below (run 41), 2026-12-15; serial 1797375249000.
+~
 End
 
 #O
