@@ -59726,3 +59726,44 @@
 1797344751	cmd	DaBot	8	40074	dungeon.are	standing	93	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (14/17 cleared), 102 min left. // The stair down is in A stair of floating stones, 3 rooms away: head east from here, then go DOWN. // This run: +3.1 levels (cap 5), 6225 experience, 405 quest po	-	+
 1797344752	cmd	DaBot	8	40063	dungeon.are	standing	93	0	-	north		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
 1797344753	cmd	DaBot	8	40076	dungeon.are	standing	93	0	-	west		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1797344754	cmd	DaBot	8	40076	dungeon.are	standing	93	0	-	kill	foe	Your pierce misses a beautiful star. // Your pierce scratches a beautiful star. // Your pierce scratches a beautiful star.	-	+
+1797344768	got	DaBot	8	40076	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of a beautiful star
+1797344768	coin	DaBot	8	40076	dungeon.are	+2	loot	autoloot	corpse of a beautiful star	1981
+1797344768	coin	DaBot	8	40076	dungeon.are	+10	loot	(violence)	corpse of a beautiful star	1991
+1797344769	cmd	DaBot	8	40076	dungeon.are	standing	93	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (15/17 cleared), 102 min left. // The stair down is in A stair of floating stones, 5 rooms away: head east from here, then go DOWN. // This run: +3.2 levels (cap 5), 6325 experience, 405 quest po	-	+
+1797344770	cmd	DaBot	8	40063	dungeon.are	standing	93	0	-	east		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797344771	cmd	DaBot	8	40066	dungeon.are	standing	93	0	-	north		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797344772	cmd	DaBot	8	40065	dungeon.are	standing	93	0	-	north		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1797344773	cmd	DaBot	8	40069	dungeon.are	standing	93	0	-	west		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797344775	cmd	DaBot	8	40069	dungeon.are	standing	93	0	-	kill	foe	Your pierce scratches An evil gish. // Your pierce scratches An evil gish. // Your pierce scratches An evil gish.	-	-
+1797344783	got	DaBot	8	40069	dungeon.are	39837	a draught of second wind	potion	8	408	autoloot	corpse of An evil gish
+1797344783	coin	DaBot	8	40069	dungeon.are	+2	loot	autoloot	corpse of An evil gish	1993
+1797344783	coin	DaBot	8	40069	dungeon.are	+8	loot	(violence)	corpse of An evil gish	2001
+1797344784	cmd	DaBot	8	40069	dungeon.are	standing	93	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (16/17 cleared), 102 min left. // The stair down is in A stair of floating stones, 7 rooms away: head east from here, then go DOWN. // This run: +3.2 levels (cap 5), 6425 experience, 405 quest po	-	+
+1797344785	cmd	DaBot	8	40077	dungeon.are	standing	93	0	-	south		A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1797344786	cmd	DaBot	8	40077	dungeon.are	standing	93	0	-	kill	foe	Your pierce scratches An evil gish. // Your pierce scratches An evil gish. // Your pierce misses An evil gish.	-	+
+1797344795	got	DaBot	8	40077	dungeon.are	39833	a Moth-eaten ring	armor	8	816	autoloot	corpse of An evil gish
+1797344795	got	DaBot	8	40077	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of An evil gish
+1797344795	coin	DaBot	8	40077	dungeon.are	+2	loot	autoloot	corpse of An evil gish	2003
+1797344795	coin	DaBot	8	40077	dungeon.are	+10	loot	(violence)	corpse of An evil gish	2013
+1797344796	cmd	DaBot	8	40077	dungeon.are	standing	93	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (17/17 cleared), 101 min left. // The stair down is in A stair of floating stones, 8 rooms away: head north from here, then go DOWN. // This run: +3.3 levels (cap 5), 6525 experience, 405 quest p	-	+
+1797344797	cmd	DaBot	8	40069	dungeon.are	standing	93	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797344798	cmd	DaBot	8	40069	dungeon.are	standing	93	0	-	unlock	west	*Click*	-	-
+1797344798	cmd	DaBot	8	40069	dungeon.are	standing	93	0	-	open	west	Ok.	-	-
+1797344798	cmd	DaBot	8	40078	dungeon.are	standing	93	0	-	west		A sealed starvault //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.  An	-	+
+1797344800	cmd	DaBot	8	40078	dungeon.are	standing	93	0	-	open	chest	It's already open.	-	-
+1797344800	got	DaBot	8	40078	dungeon.are	39831	Ironcinch, a girdle	armor	7	2856	get	an iron-bound chest
+1797344800	achieved	DaBot	8	40078	dungeon.are	loot-rare	10	205	get
+1797344800	coin	DaBot	8	40078	dungeon.are	+2100	loot	get	an iron-bound chest	4113
+1797344800	cmd	DaBot	8	40078	dungeon.are	standing	93	0	-	get	all chest	You get Ironcinch, a girdle from an iron-bound chest. //                     ACHIEVEMENT EARNED // Golden Find  +10 points	-	+
+1797344801	cmd	DaBot	8	40078	dungeon.are	standing	93	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 7 (17/17 cleared), 101 min left. // The stair down is in A stair of floating stones, 8 rooms away: head east from here, then go DOWN. // This run: +3.3 levels (cap 5), 6525 experience, 405 quest po	-	+
+1797344803	cmd	DaBot	8	40069	dungeon.are	standing	93	0	-	east		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797344804	cmd	DaBot	8	40065	dungeon.are	standing	93	0	-	east		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1797344806	cmd	DaBot	8	40061	dungeon.are	standing	93	0	-	east		A Healing Room //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.  This is a healing	-	+
+1797344807	cmd	DaBot	8	40068	dungeon.are	standing	93	0	-	east		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.  The stones here	-	+
+1797344808	cmd	DaBot	8	40067	dungeon.are	standing	93	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A pocket of whispering dark	-	+
+1797344809	cmd	DaBot	8	40073	dungeon.are	standing	92	0	-	south		A shard of drifting rock //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797344811	cmd	DaBot	8	40062	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1797344812	cmd	DaBot	8	40060	dungeon.are	standing	100	0	-	north		The edge of the rift //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.  The way you came is	-	+
+1797344813	cmd	DaBot	8	40061	dungeon.are	standing	100	0	-	north		A Healing Room //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.  This is a healing	-	+
+1797344814	cmd	DaBot	8	40064	dungeon.are	standing	100	0	-	north		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+

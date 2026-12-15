@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797344747
+LogO 1797344810
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  70
-Plyd 1238
+Plyd 1301
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 37 7
-MeleeRatio 1168 37
+SkillDamage 4 41 8
+MeleeRatio 1172 41
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
 DRenown 38 38 0 20802 8 0 1 0 0 20802 2972 4 6 1 0 1 5 2 2 25 25 11 4 0 -
-HMV  98 105 213 478 142 142
+HMV  105 105 216 478 139 142
 NewGold 0
 NewPlat 0
-NewCopp 467
-NewSilv 15
+NewCopp 513
+NewSilv 36
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 46
+AchKills 50
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -68,13 +68,14 @@ Achv weapons-3 1797343611
 Achv weapons-5 1797343611
 Achv funny-sleepwalk 1797343658
 Achv loot-magic 1797344204
+Achv loot-rare 1797344800
 Achv gem-first 1797344210
 Achv bounty-first 1797344210
 AchCount dungeon-floors 2
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797344747
+LastOut  1797344810
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -86,7 +87,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 415
-Exp  16125
+Exp  16525
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -134,7 +135,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 105 478 142
-Cond 0 32 32
+Cond 0 31 31
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -187,9 +188,11 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'   3   7 -20  17          0          0
-AffD 'sanctuary'  27  42   0   0        128          0
-AffD 'haste'  28  42   3   2    2097152          0
+AffD 'poison'   7   1   0   0          0          0
+AffD 'poison'   6   1   0   0          0          0
+AffD 'armor'   2   6 -20  17          0          0
+AffD 'sanctuary'  27  41   0   0        128          0
+AffD 'haste'  28  41   3   2    2097152          0
 End
 
 #O
@@ -199,7 +202,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 180 0 0
+Val  0 0 179 0 0
 End
 
 #O
@@ -738,6 +741,104 @@ Cond 100
 Repd 0
 Val  8 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name moth-eaten ring junk~
+ShD  a Moth-eaten ring~
+Desc A Moth-eaten ring lies here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten ring junk provenance~ a Moth-eaten ring, item level 8.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344795000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name ironcinch girdle rare~
+ShD  Ironcinch, a girdle~
+Desc Ironcinch, a girdle lies here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 2856
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 301 -1 1 0 0 0
+ExDe ironcinch girdle rare provenance~ Ironcinch, a girdle, item level 7.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344346000.
+~
 End
 
 #END
