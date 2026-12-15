@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368295
+LogO 1797368336
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 11070
+Plyd 11111
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 117 13
-MeleeRatio 1422 117
+SkillDamage 4 120 13
+MeleeRatio 1531 120
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 139 139 0 20802 49 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 1 -
 DMastery void 1
-HMV  138 186 603 657 162 172
+HMV  145 186 605 657 169 172
 NewGold 41
 NewPlat 1
-NewCopp 732
+NewCopp 808
 NewSilv 5424
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 135
+AchKills 138
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368295
+LastOut  1797368336
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1174
-Exp  26947
+Exp  27503
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 175 657 172
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -205,8 +205,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  29  50   0   0        128          0
-AffD 'haste'  29  50   3   2    2097152          0
+AffD 'sanctuary'  29  49   0   0        128          0
+AffD 'haste'  29  49   3   2    2097152          0
 End
 
 #O
@@ -216,7 +216,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 13 0 0
+Val  0 0 12 0 0
 End
 
 #O
@@ -1318,6 +1318,42 @@ Cond 100
 Repd 0
 Val  13 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name thorncharm torc rare~
+ShD  Thorncharm, a torc~
+Desc Thorncharm, a torc lies here.~
+ExtF 64
+Wear -1
+Lev  13
+Cost 265408
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 305 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe thorncharm torc rare provenance~ Thorncharm, a torc, item level 13.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 2 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368315000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #END
