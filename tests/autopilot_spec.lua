@@ -1062,6 +1062,32 @@ test("remembers stair room from room name or [Exits: ... down] even without exit
   yes(has(b.take(), "d"), "goes down the stair immediately")
 end)
 
+test("returns to the boss room after fleeing and healing instead of idling on dungeon", function()
+  local b = bot()
+  b.ap:start("hard")
+  b.ap:gmcp("Dungeon.Map", { run = 41, floor = 5, floors = 5, rooms = {
+    { num = 40291, kind = "room" },
+    { num = 40292, kind = "boss" },
+  } })
+  b.room(40291, { s = 40292 })
+  b.room(40292, { n = 40291 })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.ap:gmcp("Char.Vitals", { hp = 10, maxhp = 100, mana = 100, maxmana = 100 })
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "flee"), "flees when low hp")
+  eq(b.ap.visited[40292], nil, "unmarks fled boss room so it will be revisited")
+
+  -- Fled to 40291 and healed back up: must walk straight back south to 40292.
+  b.room(40291, { s = 40292 })
+  b.ap:gmcp("Char.Target", { fighting = false })
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mana = 100, maxmana = 100 })
+  b.ap.need_rest = false
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "s"), "walks straight back to the boss room after healing")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

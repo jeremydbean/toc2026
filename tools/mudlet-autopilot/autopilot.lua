@@ -1466,11 +1466,13 @@ function AP:decide(now)
   if self.fighting then
     if self:hp_pct() < self.cfg.flee_below_hp then
       self:say("hurt badly: fleeing.")
+      if self.room then self.visited[self.room] = nil end
       self:send("flee")
       self.need_rest = true
       self:wait(2)
     elseif self:pack() >= self.cfg.pack_size and self:hp_pct() < self.cfg.pack_flee_hp then
       self:say(self:pack() .. " foes at once: fleeing to rest.")
+      if self.room then self.visited[self.room] = nil end
       self:send("flee")
       self.need_rest = true
       self:wait(2)
@@ -1910,8 +1912,13 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- All walked: down the stair, or check on the boss.
+  -- All walked: down the stair, or head back to the boss room.
   if last then
+    local boss = self:find_kind("boss", true)
+    if boss and self.room ~= boss then
+      local r = self:go_to(boss, true)
+      if r == false then self:say("heading back to the boss room.") return end
+    end
     if now - (self.status_at or 0) > 20 then
       self.status_at = now
       self:send("dungeon")
