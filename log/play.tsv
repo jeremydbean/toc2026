@@ -30674,3 +30674,8 @@
 1797364480	cmd	DaBot	11	40033	dungeon.are	sleeping	45	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797364480	cmd	DaBot	11	40033	dungeon.are	sleeping	45	0	-	spells		Level  8: ventriloquate        20 mana   // Level 15: lure                n/a       // Level 16: infravision         n/a      	-	+
 1797364481	refused	DaBot	11	40033	dungeon.are	sleeping	45	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797364511	laid	-	0	0	-	1081	herb	43	a sprig of hyssop	29264	korzath2.are	scatter
+1797364511	laid	-	0	0	-	1082	herb	36	a belladonna plant	29228	korzath2.are	scatter
+1797364511	laid	-	0	0	-	1083	component	61	a mummy's wrapping	25247	mushroom.are	scatter
+1797364517	cmd	DaBot	11	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797364518	cmd	DaBot	11	40033	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
