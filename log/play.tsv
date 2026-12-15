@@ -32105,3 +32105,62 @@
 1797372165	cmd	DaBot	18	40227	dungeon.are	standing	53	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (5/27 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.2 levels (cap 0), 6323 experience, 455 quest points.	-	+
 1797372166	cmd	DaBot	18	40227	dungeon.are	standing	53	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797372167	cmd	DaBot	18	40227	dungeon.are	standing	53	0	-	kill	foe	Your slash decimates a Lost Soul! [-26] // Your slash hits a Lost Soul. [-11] // Your slash hits a Lost Soul. [-12]	-	-
+1797372174	cmd	DaBot	18	40227	dungeon.are	fighting	58	0	fight	inventory		You are carrying: //      Lucky armguards of Breas // ( 6) a scroll of plain sight	-	+
+1797372186	got	DaBot	18	40227	dungeon.are	39833	a ring	armor	18	183744	autoloot	corpse of a Lost Soul
+1797372186	got	DaBot	18	40227	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of a Lost Soul
+1797372186	coin	DaBot	18	40227	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	4311824
+1797372186	coin	DaBot	18	40227	dungeon.are	+34	loot	(violence)	corpse of a Lost Soul	4311858
+1797372186	cmd	DaBot	18	40227	dungeon.are	standing	59	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (6/27 cleared), 87 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.2 levels (cap 0), 6423 experience, 455 quest points.	-	+
+1797372186	cmd	DaBot	18	40227	dungeon.are	standing	59	0	-	set	skill self identify 100	Your identify skill is now 100. // Granted: you can use it now, whatever your class.	-	-
+1797372187	cmd	DaBot	18	40227	dungeon.are	standing	59	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797372189	cmd	DaBot	18	40228	dungeon.are	standing	93	0	-	east		A narrow burial passage //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797372189	cmd	DaBot	18	40228	dungeon.are	standing	93	0	-	inventory		You are carrying: // (14) a mana draught //      a ring	-	+
+1797372190	cmd	DaBot	18	40228	dungeon.are	standing	93	0	-	kill	foe	Your slash wounds The vampire. [-18] // The vampire parries your attack. // Your slash wounds The vampire. [-19]	-	-
+1797372193	cmd	DaBot	18	40228	dungeon.are	fighting	93	0	fight	wear	mantle	You stop using a Keen cloak of the Hawk. // You wear a mantle of Valhalla about your body.	-	-
+1797372198	got	DaBot	18	40228	dungeon.are	39827	Cracked gauntlets	armor	18	91872	autoloot	corpse of The vampire
+1797372198	got	DaBot	18	40228	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of The vampire
+1797372198	coin	DaBot	18	40228	dungeon.are	+1	loot	autoloot	corpse of The vampire	4311859
+1797372198	coin	DaBot	18	40228	dungeon.are	+34	loot	(violence)	corpse of The vampire	4311893
+1797372198	cmd	DaBot	18	40228	dungeon.are	standing	95	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (7/27 cleared), 87 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.3 levels (cap 0), 6523 experience, 455 quest points.	-	+
+1797372199	got	DaBot	18	40228	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797372199	cmd	DaBot	18	40228	dungeon.are	standing	95	0	-	get	key	You get a tarnished vault key.	-	-
+1797372200	cmd	DaBot	18	40231	dungeon.are	standing	95	0	-	east		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.	-	+
+1797372201	cmd	DaBot	18	40231	dungeon.are	standing	95	0	-	wear	cloak	You stop using a mantle of Valhalla. // You wear a Keen cloak of the Hawk about your body.	-	-
+1797372201	cmd	DaBot	18	40231	dungeon.are	standing	95	0	-	kill	foe	Your slash scratches the dark apparition. [-1] // The dark apparition parries your attack.	-	-
+1797372204	cmd	DaBot	18	40231	dungeon.are	fighting	89	0	fight	wear	val	You stop using a Keen cloak of the Hawk. // You wear a mantle of Valhalla about your body.	-	-
+1797372204	cmd	DaBot	18	40231	dungeon.are	fighting	89	0	fight	inventory		You are carrying: // ( 3) a tarnished vault key // (15) a mana draught	-	+
+1797372218	area	DaBot	18	2494	dresden.are	dungeon.are	dresden.are	13158	at
+1797372218	coin	DaBot	18	2494	dresden.are	-10	spent	at	-	4311883
+1797372218	achieved	DaBot	18	2494	dresden.are	repairs-1	5	440	at
+1797372218	outcome	DaBot	18	2494	dresden.are	repair	success	-	-	vnum=3715 cond=98 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1797372218	coin	DaBot	18	2494	dresden.are	-10	spent	at	-	4311873
+1797372218	outcome	DaBot	18	2494	dresden.are	repair	success	-	-	vnum=3701 cond=99 ac=2/1/4/11 -> cond=100 ac=2/1/4/11 cost=10
+1797372218	coin	DaBot	18	2494	dresden.are	-3874	spent	at	-	4307999
+1797372218	outcome	DaBot	18	2494	dresden.are	repair	success	-	-	vnum=39829 cond=0 ac=-1/-1/-1/-1 -> cond=100 ac=0/0/0/0 cost=3874
+1797372218	area	DaBot	18	40231	dungeon.are	dresden.are	dungeon.are	0	at
+1797372218	cmd	DaBot	18	40231	dungeon.are	fighting	81	3	fight	at	weaponsmith repair all	                    ACHIEVEMENT EARNED // Good as New I  +5 points // Pay to have a damaged item repaired.	success:-	+
+1797372221	cmd	DaBot	18	40231	dungeon.are	fighting	81	0	fight	inventory		You are carrying: // ( 3) a tarnished vault key // (15) a mana draught	-	+
+1797372222	coin	DaBot	18	40231	dungeon.are	+1	loot	autoloot	corpse of the dark apparition	4308000
+1797372222	coin	DaBot	18	40231	dungeon.are	+42	loot	(violence)	corpse of the dark apparition	4308042
+1797372222	cmd	DaBot	18	40231	dungeon.are	standing	81	0	-	dungeon		Charnel Deep (Hard), floor 3 of 5 at level 18 (8/27 cleared), 87 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.3 levels (cap 0), 6623 experience, 455 quest points.	-	+
+1797372223	cmd	DaBot	18	40234	dungeon.are	standing	81	0	-	east		A crooked stair landing //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797372224	cmd	DaBot	18	40234	dungeon.are	standing	81	0	-	equipment		You are using: // <worn on finger>    a Battleworn ring // <worn on finger>    a signet of Draga	-	+
+1797372225	cmd	DaBot	18	40234	dungeon.are	standing	81	0	-	kill	foe	Your slash DISEMBOWELS a skeleton! [-43] // Your slash mauls a skeleton. [-22] // Your slash decimates a skeleton! [-25]	-	-
+1797372225	got	DaBot	18	40234	dungeon.are	39829	a Superior tower shield of Breas	armor	18	183744	autoloot	corpse of a skeleton
+1797372225	got	DaBot	18	40234	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of a skeleton
+1797372225	coin	DaBot	18	40234	dungeon.are	+1	loot	autoloot	corpse of a skeleton	4308043
+1797372225	coin	DaBot	18	40234	dungeon.are	+36	loot	(violence)	corpse of a skeleton	4308079
+1797372229	cmd	DaBot	18	40235	dungeon.are	standing	84	0	-	east		A collapsed ossuary //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797372229	cmd	DaBot	18	40235	dungeon.are	standing	84	0	-	wear	night	You stop using a Plain shield. // You wear Nightwall, a shield as a shield.	-	-
+1797372230	cmd	DaBot	18	40236	dungeon.are	standing	84	0	-	south		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797372231	cmd	DaBot	18	40236	dungeon.are	standing	84	0	-	equipment		You are using: // <worn on finger>    a Battleworn ring // <worn on finger>    a signet of Draga	-	+
+1797372232	cmd	DaBot	18	40235	dungeon.are	standing	84	0	-	north		A collapsed ossuary //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797372233	cmd	DaBot	18	40235	dungeon.are	standing	84	0	-	inventory		You are carrying: // (16) a mana draught //      a Superior tower shield of Breas	-	+
+1797372233	cmd	DaBot	18	40235	dungeon.are	standing	84	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797372235	cmd	DaBot	18	40236	dungeon.are	standing	84	0	-	south		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797372236	cmd	DaBot	18	40237	dungeon.are	standing	84	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.	-	+
+1797372237	cmd	DaBot	18	40236	dungeon.are	standing	84	0	-	east		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797372239	cmd	DaBot	18	40236	dungeon.are	standing	84	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797372241	cmd	DaBot	18	40237	dungeon.are	standing	84	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.	-	+
+1797372242	cmd	DaBot	18	40237	dungeon.are	standing	84	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797372243	cmd	DaBot	18	40237	dungeon.are	standing	84	0	-	kill	foe	Your slash devastates the giant zombie! [-29] // Your slash devastates the giant zombie! [-30] // Your slash hits the giant zombie. [-12]	-	+
