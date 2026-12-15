@@ -57232,3 +57232,23 @@
 1797295987	cmd	Luciano	47	40207	dungeon.are	standing	99	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: cure light            9 mana  detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1797295987	cmd	Luciano	47	40210	dungeon.are	standing	99	0	-	west		A hall of fused stone pillars //   The stone underfoot is warm, and in places hot to the touch.  The stink // of sulphur hangs heavy here.	-	+
 1797295989	cmd	Luciano	47	40210	dungeon.are	standing	99	0	-	kill	foe	A Scorched Giant dodges your attack. // Your pound wounds A Scorched Giant. [-19] // Your pound misses A Scorched Giant. [-0]	-	-
+1797295991	cmd	Luciano	47	40210	dungeon.are	fighting	99	0	fight	restore	self	Luciano restored.	-	-
+1797295992	cmd	Luciano	47	40210	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-154]	-	-
+1797295994	cmd	Luciano	47	40210	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> A Scorched Giant! [-159]	-	-
+1797295997	cmd	Luciano	47	40210	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-288]	-	-
+1797296000	cmd	Luciano	47	40210	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === A Scorched Giant! [-140]	-	-
+1797296003	cmd	Luciano	47	40210	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-333]	-	-
+1797296005	got	Luciano	47	40210	dungeon.are	39838	a scroll of plain sight	scroll	47	359691	autoloot	corpse of A Scorched Giant
+1797296005	coin	Luciano	47	40210	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	4818956156
+1797296005	coin	Luciano	47	40210	dungeon.are	+98	loot	cast	corpse of A Scorched Giant	4818956254
+1797296005	cmd	Luciano	47	40210	dungeon.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to A Scorched Giant! [-263] // A Scorched Giant is DEAD!! // You receive 100 experience points.	-	+
+1797296008	cmd	Luciano	47	40210	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (25/26 cleared), 70 min left. // The stair down is in A stair going down, 4 rooms away: head east from here, then go DOWN. // This run: +2.4 levels (cap 6.625), 5345 experience, 219 	-	+
+1797296009	cmd	Luciano	47	40207	dungeon.are	standing	100	0	-	east		A chamber of cracked basalt //   Black glass crunches underfoot where the rock once ran like water.  Red // light pulses dimly through cracks in the rock.	-	+
+1797296010	cmd	Luciano	47	40199	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797296011	cmd	Luciano	47	40198	dungeon.are	standing	100	0	-	south		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1797296012	cmd	Luciano	47	40197	dungeon.are	standing	100	0	-	south		A stair going down //   The walls are streaked with soot in the shape of reaching hands.  Old // chains hang from the walls, their links fused together by heat.  Steps of	-	+
+1797296014	cmd	Luciano	47	40196	dungeon.are	standing	100	0	-	south		A hall of fused stone pillars //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797296015	cmd	Luciano	47	40195	dungeon.are	standing	100	0	-	east		A ledge above glowing rock //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.	-	+
+1797296016	cmd	Luciano	47	40205	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797296017	cmd	Luciano	47	40205	dungeon.are	standing	100	0	-	kill	foe	Your pound grazes An Ember Drake. [-5] // Your pound devastates An Ember Drake! [-32] // Your pound injures An Ember Drake. [-14]	-	+
+1797296020	cmd	Luciano	47	40205	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-126]	-	-
