@@ -56170,3 +56170,30 @@
 1797292975	cmd	Trentlin	54	40024	dungeon.are	fighting	74	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury wounds A Prism Cat. // Your blazing fists of fury maims A Prism Cat!	-	+
 1797292976	laid	-	0	0	-	945	herb	34	an amaranth plant	18003	icekeep.are	scatter
 1797292981	cmd	Trentlin	54	40024	dungeon.are	fighting	75	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury decimates A Prism Cat! // Your knife-edged fists of fury *** DEVASTATES *** A Prism Cat!	-	+
+1797292983	coin	Trentlin	54	40024	dungeon.are	+2	loot	autogold	corpse of A Prism Cat	23106741613
+1797292988	cmd	Trentlin	54	40024	dungeon.are	standing	73	0	-	look	in cor	Corpse of A Prism Cat contains: //      a draught of deep healing	-	-
+1797292989	cmd	Trentlin	54	40024	dungeon.are	standing	73	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts.	-	-
+1797292996	got	Trentlin	54	40024	dungeon.are	39837	a draught of deep healing	potion	54	7300854	get	corpse of A Prism Cat
+1797292996	cmd	Trentlin	54	40024	dungeon.are	standing	73	0	-	get	all co	You get a draught of deep healing from corpse of A Prism Cat.	-	-
+1797292996	cmd	Trentlin	54	40024	dungeon.are	standing	73	0	-	quaff	drau	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797292997	cmd	Trentlin	54	40025	dungeon.are	standing	100	0	-	south		A courtyard swallowed by trees //   Water drips everywhere and runs down the steps in little green streams. // Roots as thick as a man have split the floor stones apart.	-	+
+1797293001	cmd	Trentlin	54	40025	dungeon.are	standing	100	0	-	kill	pr	Your punch ^^^ DESTROYS ^^^ the High Priest! // The High Priest dodges your attack. // Your punch >>> ANNIHILATES <<< the High Priest!	-	-
+1797293003	state	Trentlin	54	40025	dungeon.are	lvl=54 hp=971/971 mana=1879/2544 mv=485/517 align=517 exp=170699 coin=6930020714 bank=16176720899 qp=967 prac=1 train=18 stash=69/150 remorts=1
+1797293003	cmd	Trentlin	54	40025	dungeon.are	fighting	100	0	fight	score		| Name:     Trentlin | Level:           54 | Class:     Monk | // | Played:   46 hours | Sex:           Male | Guild:     Monk | // | Age:      19 years | Race:         Dwarf | Castle:    None |	-	+
+1797293006	cmd	Trentlin	54	40025	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury DISEMBOWELS the High Priest! // Your crackling fists of fury maims the High Priest!	-	+
+1797293007	coin	Trentlin	54	40025	dungeon.are	+2	loot	autogold	corpse of the High Priest	23106741615
+1797293013	cmd	Trentlin	54	40025	dungeon.are	standing	100	0	-	look	in cor	Corpse of the High Priest contains: //      Nothing.	-	-
+1797293013	cmd	Trentlin	54	40025	dungeon.are	standing	100	0	-	open	east	It's locked.	-	-
+1797293014	cmd	Trentlin	54	40025	dungeon.are	standing	100	0	-	east		The vault's iron door is bound shut: only its key opens it.	-	-
+1797293015	cmd	Trentlin	54	40025	dungeon.are	standing	100	0	-	look		A courtyard swallowed by trees //   Water drips everywhere and runs down the steps in little green streams. // Roots as thick as a man have split the floor stones apart.	-	+
+1797293016	cmd	Trentlin	54	40024	dungeon.are	standing	100	0	-	north		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797293017	cmd	Trentlin	54	40023	dungeon.are	standing	100	0	-	north		A steaming, overgrown passage //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797293017	cmd	Trentlin	54	40021	dungeon.are	standing	100	0	-	north		A gallery of jade masks //   Thick vines hang from the ceiling, and some of them are moving.  The air // is hot, wet and loud with the drone of insects.	-	+
+1797293018	cmd	Trentlin	54	40020	dungeon.are	standing	100	0	-	east		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797293018	cmd	Trentlin	54	40019	dungeon.are	standing	100	0	-	south		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1797293019	cmd	Trentlin	54	40018	dungeon.are	standing	100	0	-	south		A gallery of jade masks //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797293019	cmd	Trentlin	54	40017	dungeon.are	standing	100	0	-	east		A chamber of fallen idols //   Faded paintings show priests feeding something in a pit.  Old offering // bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797293020	cmd	Trentlin	54	40016	dungeon.are	standing	100	0	-	east		A root-split chamber //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1797293022	cmd	Trentlin	54	40016	dungeon.are	standing	100	0	-	scan		the Treant                         -to the East. // the High Priest                    -to the far East. // the Treant                         -to the South.	-	-
+1797293026	cmd	Trentlin	54	40016	dungeon.are	standing	100	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
+1797293027	laid	-	0	0	-	951	component	61	a mummy's wrapping	24008	faerie.are	scatter
