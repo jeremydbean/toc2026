@@ -59958,3 +59958,13 @@
 1797359359	cmd	DaBot	9	40002	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // ( 3) a chipped ruby // (10) a pale mana draught	-	+
 1797359362	cmd	DaBot	9	40002	dungeon.are	fighting	100	0	fight	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Battleworn ring	-	+
 1797359371	laid	-	0	0	-	869	component	82	a vial of purple worm stinger poison	12011	froboz.are	scatter
+1797359380	got	DaBot	9	40002	dungeon.are	39823	a Grim hauberk of Breas	armor	9	1836	autoloot	corpse of a bear
+1797359380	got	DaBot	9	40002	dungeon.are	39837	a draught of second wind	potion	9	459	autoloot	corpse of a bear
+1797359380	coin	DaBot	9	40002	dungeon.are	+1	loot	autoloot	corpse of a bear	17925
+1797359380	coin	DaBot	9	40002	dungeon.are	+20	loot	(violence)	corpse of a bear	17945
+1797359380	cmd	DaBot	9	40002	dungeon.are	standing	96	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 1 of 5 at level 9 (1/19 cleared), 140 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 208 experience, 0 quest points.	-	+
+1797359380	cmd	DaBot	9	40002	dungeon.are	standing	96	0	-	wear	breas	You stop using a Plain robe. // You wear a Grim hauberk of Breas on your body.	-	-
+1797359381	got	DaBot	9	40002	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797359381	cmd	DaBot	9	40002	dungeon.are	standing	96	0	-	get	key	You get a tarnished vault key.	-	-
+1797359382	cmd	DaBot	9	40003	dungeon.are	standing	96	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison misses you. // A cold vaulted hall	-	+
+1797359383	cmd	DaBot	9	40003	dungeon.are	standing	96	0	-	kill	foe	Your pierce scratches an ice viper. // Your pierce scratches an ice viper. // Your pierce scratches an ice viper.	-	-
