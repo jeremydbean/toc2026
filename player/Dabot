@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368546
+LogO 1797368581
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 11321
+Plyd 11356
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -39,10 +39,10 @@ Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 139 139 0 20802 49 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 1 -
 DMastery void 1
-HMV  148 206 613 729 169 184
+HMV  153 206 615 729 179 184
 NewGold 41
 NewPlat 1
-NewCopp 1291
+NewCopp 1345
 NewSilv 7567
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 158
+AchKills 160
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -93,7 +93,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368546
+LastOut  1797368581
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -105,7 +105,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1174
-Exp  30133
+Exp  30233
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -137,9 +137,8 @@ Color 18 12
 Pos  8
 Prac 64
 Trai 20
-Tutorial 1 1607487
+Tutorial 1 1615679
 TutSchool 1
-TutPending 8192
 Save  -1
 Alig  0
 Hit   3
@@ -154,7 +153,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 206 729 184
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -207,11 +206,10 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'  14   0   0   0          0          0
-AffD 'giant strength'  12   7   2  19          0          0
-AffD 'giant strength'  13   7   1   1          0          0
-AffD 'sanctuary'  29  46   0   0        128          0
-AffD 'haste'  29  46   3   2    2097152          0
+AffD 'giant strength'  12   6   2  19          0          0
+AffD 'giant strength'  13   6   1   1          0          0
+AffD 'sanctuary'  29  45   0   0        128          0
+AffD 'haste'  29  45   3   2    2097152          0
 End
 
 #O
@@ -221,7 +219,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 9 0 0
+Val  0 0 8 0 0
 End
 
 #O
