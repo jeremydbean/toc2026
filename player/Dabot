@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797361276
+LogO 1797361327
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 4051
+Plyd 4102
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 88 11
-MeleeRatio 1258 88
+SkillDamage 4 89 11
+MeleeRatio 1241 89
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 99 99 0 20802 39 20802 2 0 0 20802 2972 5 6 1 1 1 5 3 2 25 25 11 4 1 -
 DMastery void 1
-HMV  105 157 336 585 160 160
+HMV  133 157 340 585 160 160
 NewGold 1
 NewPlat 0
-NewCopp 857
+NewCopp 882
 NewSilv 106
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 97
+AchKills 98
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797361276
+LastOut  1797361327
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 777
-Exp  22851
+Exp  22951
 Act  65788
 Comm 24576
 Mounted 0
@@ -147,7 +147,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 147 585 160
-Cond 0 32 32
+Cond 0 31 31
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -209,7 +209,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 132 0 0
+Val  0 0 131 0 0
 End
 
 #O
@@ -987,21 +987,6 @@ ExDe fine torc common provenance~ a Fine torc, item level 10.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  10
-Cost 25520
-Cond 100
-Repd 0
-Val  10 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39828
 Nest 0
 Name sturdy vambraces common~
@@ -1187,6 +1172,24 @@ Val  2 2 2 2 0
 ExDe sturdy legguards common provenance~ Sturdy legguards, item level 11.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797361206000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine ring common~
+ShD  a Fine ring~
+Desc A Fine ring lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe fine ring common provenance~ a Fine ring, item level 11.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hoarfrost Cellars (run 38), 2026-12-15; serial 1797361314000.
 ~
 End
 
