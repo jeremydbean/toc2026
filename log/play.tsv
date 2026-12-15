@@ -57127,3 +57127,31 @@
 1797295699	cmd	Luciano	46	40198	dungeon.are	standing	49	0	-	dungeon		The Cinder Halls (Nightmare 2), floor 2 of 5 at level 45 (18/26 cleared), 75 min left. // The stair down is in A stair going down, 1 room away: head south from here, then go DOWN. // This run: +2.1 levels (cap 6.625), 4645 experience, 108 	-	+
 1797295700	cmd	Luciano	46	40198	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
 1797295720	laid	-	0	0	-	1136	herb	51	a piece of kelp	29292	korzath2.are	scatter
+1797295726	cmd	Luciano	46	40198	dungeon.are	sleeping	57	0	-	restore	self		-	-
+1797295728	cmd	Luciano	46	40198	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797295729	cmd	Luciano	46	40198	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797295734	cmd	Luciano	46	40199	dungeon.are	standing	100	0	-	north		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797295735	cmd	Luciano	46	40199	dungeon.are	standing	100	0	-	cast	'acid blast' foe	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-100]	-	-
+1797295738	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a champion hellhound! [-70]	-	-
+1797295741	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a champion hellhound! [-213]	-	-
+1797295743	cmd	Luciano	46	40199	dungeon.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a champion hellhound! [-231]	-	-
+1797295746	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-110]	-	-
+1797295749	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a champion hellhound! [-136]	-	-
+1797295752	got	Luciano	46	40199	dungeon.are	39830	a Moth-eaten cape	armor	46	704076	autoloot	corpse of a champion hellhound
+1797295752	got	Luciano	46	40199	dungeon.are	39832	an armband of Devota	armor	46	1408152	autoloot	corpse of a champion hellhound
+1797295752	coin	Luciano	46	40199	dungeon.are	+2	loot	autoloot	corpse of a champion hellhound	4818955566
+1797295752	coin	Luciano	46	40199	dungeon.are	+96	loot	cast	corpse of a champion hellhound	4818955662
+1797295752	cmd	Luciano	46	40199	dungeon.are	fighting	95	2	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-95] // A champion hellhound is DEAD!! // You receive 100 experience points.	-	+
+1797295755	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a champion hellhound! [-139]	-	-
+1797295758	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a champion hellhound! [-218]	-	-
+1797295761	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a champion hellhound! [-136]	-	-
+1797295764	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** a champion hellhound! [-59]	-	-
+1797295767	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast MASSACRES a champion hellhound! [-52]	-	-
+1797295770	cmd	Luciano	46	40199	dungeon.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a champion hellhound! [-72]	-	-
+1797295773	cmd	Luciano	46	40199	dungeon.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-114]	-	-
+1797295776	cmd	Luciano	46	40199	dungeon.are	fighting	87	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a champion hellhound! [-65]	-	-
+1797295779	cmd	Luciano	46	40199	dungeon.are	fighting	82	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-114]	-	-
+1797295782	cmd	Luciano	46	40199	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast maims a champion hellhound! [-36]	-	-
+1797295785	cmd	Luciano	46	40199	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a champion hellhound! [-88]	-	-
+1797295788	cmd	Luciano	46	40199	dungeon.are	fighting	77	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a champion hellhound! [-157]	-	-
+1797295791	cmd	Luciano	46	40199	dungeon.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a champion hellhound! [-144]	-	-
