@@ -31481,3 +31481,22 @@
 1797369055	cmd	DaBot	15	40170	dungeon.are	standing	90	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
 1797369057	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
 1797369058	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797369060	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	kill	foe	Your slash mauls the wraith knight. [-23] // Your slash scratches the wraith knight. [-2] // The wraith knight parries your attack.	-	-
+1797369081	got	DaBot	15	40168	dungeon.are	39827	Grim gauntlets of the Bear	armor	15	153120	autoloot	corpse of the wraith knight
+1797369081	got	DaBot	15	40168	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the wraith knight
+1797369081	got	DaBot	15	40168	dungeon.are	39824	a Frayed circlet	armor	15	76560	autoloot	corpse of the wraith knight
+1797369081	coin	DaBot	15	40168	dungeon.are	+1	loot	autoloot	corpse of the wraith knight	3819963
+1797369081	coin	DaBot	15	40168	dungeon.are	+34	loot	(violence)	corpse of the wraith knight	3819997
+1797369081	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (4/23 cleared), 139 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369081	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	wear	bear	You stop using Champion's gloves of the Boar. // You wear Grim gauntlets of the Bear on your hands.	-	-
+1797369082	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	kill	foe	Your slash scratches A mummy. [-1] // Your slash hits A mummy. [-12] // Your slash scratches A mummy. [-2]	-	-
+1797369096	got	DaBot	15	40168	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A mummy
+1797369096	got	DaBot	15	40168	dungeon.are	39826	Plain sandals	armor	15	76560	autoloot	corpse of A mummy
+1797369096	got	DaBot	15	40168	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of A mummy
+1797369096	coin	DaBot	15	40168	dungeon.are	+1	loot	autoloot	corpse of A mummy	3819998
+1797369096	coin	DaBot	15	40168	dungeon.are	+30	loot	(violence)	corpse of A mummy	3820028
+1797369096	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (5/23 cleared), 139 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369096	cmd	DaBot	15	40168	dungeon.are	standing	90	0	-	wear	sandals	You wear Plain sandals on your feet.	-	-
+1797369097	cmd	DaBot	15	40161	dungeon.are	standing	90	0	-	west		A forgotten shrine //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  A shrine of pale	-	+
+1797369098	cmd	DaBot	15	40161	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797369100	cmd	DaBot	15	40161	dungeon.are	standing	90	0	-	east		A Draconian zombie lunges into your path before you can get away! // You dodge a Draconian zombie's attack.	-	-
