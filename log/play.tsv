@@ -59295,3 +59295,15 @@
 1797343562	laid	-	0	0	-	854	herb	46	a juniper berry	18076	icekeep.are	scatter
 1797343562	laid	-	0	0	-	855	herb	38	a foxglove flower	18055	icekeep.are	scatter
 1797343562	laid	-	0	0	-	856	component	72	a minotaur's ear	3757	school.are	scatter
+1797343586	cmd	DaBot	1	3700	school.are	standing	100	0	-	set	skill self	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797343593	cmd	DaBot	1	3700	school.are	standing	100	0	-	set	skill self regular 100	DaBot regular skills set to 100 (39 skills).	-	-
+1797343594	cmd	DaBot	1	3700	school.are	standing	100	0	-	skills		Level  1: dagger             100%      recall             100%       // Level  2: wands              n/a       // Level  3: scrolls            n/a      	-	+
+1797343608	cmd	DaBot	1	3700	school.are	standing	100	2	-	vnum	mud school	No mobiles by that name. // No objects by that name.	-	-
+1797343611	achieved	DaBot	1	3700	school.are	mastered-1	10	15	(char)
+1797343611	achieved	DaBot	1	3700	school.are	mastered-5	25	40	(char)
+1797343611	achieved	DaBot	1	3700	school.are	mastered-15	45	85	(char)
+1797343611	achieved	DaBot	1	3700	school.are	weapons-1	10	95	(char)
+1797343611	achieved	DaBot	1	3700	school.are	weapons-3	25	120	(char)
+1797343611	achieved	DaBot	1	3700	school.are	weapons-5	40	160	(char)
+1797343611	laid	-	0	0	-	857	herb	36	a belladonna plant	20591	emerald.are	scatter
+1797343611	cmd	DaBot	1	3700	school.are	standing	100	2	-	vnum	mud	[ 7000] the horrifying Mudmonster // [ 7013] the horrifying mudmonster // [ 9221] a mud monster	-	+
