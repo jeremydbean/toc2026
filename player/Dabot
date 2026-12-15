@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797360620
+LogO 1797360689
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 3395
+Plyd 3464
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 71 10
-MeleeRatio 1022 71
+SkillDamage 4 73 10
+MeleeRatio 1054 73
 Scro 22
 Room 39800
 Dungeon 38 1797360530 0 0 1576
 DRenown 99 99 0 20802 39 20802 2 0 0 20802 2972 5 6 1 1 1 5 3 2 25 25 11 4 1 -
 DMastery void 1
-HMV  118 143 302 552 154 154
+HMV  92 143 304 549 154 154
 NewGold 1
 NewPlat 0
-NewCopp 464
+NewCopp 514
 NewSilv 106
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 80
+AchKills 82
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 2
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797360620
+LastOut  1797360689
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -101,7 +101,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 777
-Exp  21147
+Exp  21351
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -135,7 +135,7 @@ Prac 43
 Trai 15
 Tutorial 1 1607487
 TutSchool 1
-Save  -3
+Save  -1
 Alig  0
 Dam   1
 ACs 88 88 88 88
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 549 154
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -201,10 +201,8 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'   8   0   0   0          0          0
-AffD 'poison'   9   0   0   0          0          0
-AffD 'haste'  18   5   3   2    2097152          0
-AffD 'sanctuary'  18   5   0   0        128          0
+AffD 'haste'  18   4   3   2    2097152          0
+AffD 'sanctuary'  18   4   0   0        128          0
 End
 
 #O
@@ -214,7 +212,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 143 0 0
+Val  0 0 142 0 0
 End
 
 #O
@@ -794,12 +792,14 @@ Nest 0
 Name nightwall shield rare~
 ShD  Nightwall, a shield~
 Desc Nightwall, a shield lies here.~
-ExtF 64
-Wear 11
+ExtF 67108928
+Wear -1
 Lev  9
 Cost 3672
-Cond 100
+Cond 0
 Repd 0
+ArmorLost 1 1 1 1
+Val  -1 -1 -1 -1 0
 AffD 'socket' 324 -1 -1 0 0 0
 Affect -1 9 -1 -1 24 0 0
 Affect -1 9 -1 -1 24 0 0

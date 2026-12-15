@@ -30231,3 +30231,12 @@
 1797360627	cmd	DaBot	10	40033	dungeon.are	standing	82	0	-	west		A Healing Room //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.  This is a healing room.  Nothing is	-	+
 1797360628	cmd	DaBot	10	40034	dungeon.are	standing	82	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
 1797360629	cmd	DaBot	10	40034	dungeon.are	standing	82	0	-	kill	foe	Your slash grazes an ice viper. // Your slash grazes an ice viper. // Your slash misses an ice viper.	-	-
+1797360674	coin	DaBot	10	40034	dungeon.are	+1	loot	autoloot	corpse of an ice viper	21088
+1797360674	coin	DaBot	10	40034	dungeon.are	+26	loot	(violence)	corpse of an ice viper	21114
+1797360675	cmd	DaBot	10	40034	dungeon.are	standing	65	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (3/24 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3094 experience, 185 quest points.	-	+
+1797360676	cmd	DaBot	10	40034	dungeon.are	standing	65	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797360678	cmd	DaBot	10	40035	dungeon.are	standing	65	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797360679	cmd	DaBot	10	40035	dungeon.are	standing	65	0	-	kill	foe	Your slash misses a champion large, grey wolf. // Your slash misses a champion large, grey wolf. // Your slash grazes a champion large, grey wolf.	-	+
+1797360683	cmd	DaBot	10	40036	dungeon.are	fighting	59	0	fight	flee		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797360684	cmd	DaBot	10	40036	dungeon.are	standing	59	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (3/24 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3094 experience, 185 quest points.	-	+
+1797360685	cmd	DaBot	10	40036	dungeon.are	standing	59	0	-	kill	foe	Your slash misses a wolf. // A wolf parries your attack. // Your slash scratches a wolf.	-	+
