@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797368108
+LogO 1797368154
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 10883
+Plyd 10929
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 110 12
-MeleeRatio 1469 110
+SkillDamage 4 112 12
+MeleeRatio 1448 112
 Scro 22
 Room 39800
 Dungeon 39 1797368935 0 0 1576
 DRenown 139 139 0 20802 49 20802 3 0 0 20802 2972 7 6 1 1 1 5 5 2 25 25 11 4 1 -
 DMastery void 1
-HMV  162 173 595 622 166 166
+HMV  153 173 598 622 166 166
 NewGold 41
 NewPlat 1
-NewCopp 415
+NewCopp 469
 NewSilv 66
 BankCP 0
 IntTime 1797343562
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 119
+AchKills 122
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -92,7 +92,7 @@ AchCount dungeon-bosses 1
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797368108
+LastOut  1797368154
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -104,7 +104,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1174
-Exp  25116
+Exp  25579
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -140,7 +140,7 @@ Tutorial 1 1607487
 TutSchool 1
 Save  -1
 Alig  0
-Hit   1
+Hit   2
 Dam   3
 ACs 75 75 75 75
 Attr 13 13 13 13 13 9
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 162 622 166
-Cond 0 3 3
+Cond 0 2 2
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -206,9 +206,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 AffD 'poison'  11   1   0   0          0          0
-AffD 'poison'  11   1   0   0          0          0
-AffD 'sanctuary'  29  53   0   0        128          0
-AffD 'haste'  29  53   3   2    2097152          0
+AffD 'poison'  11   0   0   0          0          0
+AffD 'poison'  10   0   0   0          0          0
+AffD 'sanctuary'  29  52   0   0        128          0
+AffD 'haste'  29  52   3   2    2097152          0
 End
 
 #O
@@ -218,7 +219,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 16 0 0
+Val  0 0 15 0 0
 End
 
 #O
@@ -727,7 +728,7 @@ Nest 0
 Name frayed war axe junk~
 ShD  a Frayed war axe~
 Desc A Frayed war axe lies here.~
-Wear 16
+Wear -1
 Lev  10
 Cost 51040
 Cond 99
@@ -1093,6 +1094,26 @@ Cond 100
 Repd 0
 Val  12 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name keen war axe mahn-tor magic~
+ShD  a Keen war axe of Mahn-Tor~
+Desc A Keen war axe of Mahn-Tor lies here.~
+ExtF 64
+Wear 16
+Lev  12
+Cost 122496
+Cond 100
+Repd 0
+Val  5 2 10 3 2
+Affect -1 12 -1 1 18 0 0
+ExDe keen war axe mahn-tor magic provenance~ a Keen war axe of Mahn-Tor, item level 12.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368143000.
+~
 End
 
 #END
