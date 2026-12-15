@@ -33235,3 +33235,23 @@
 1797375180	cmd	DaBot	22	40062	dungeon.are	standing	94	0	-	south		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
 1797375181	cmd	DaBot	22	40063	dungeon.are	standing	94	0	-	south		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.  The stones here crumble into the	-	+
 1797375182	cmd	DaBot	22	40063	dungeon.are	standing	93	0	-	kill	foe	Your slash MUTILATES a Shadow Daemon! [-39] // A Shadow Daemon parries your attack. // A Shadow Daemon parries your attack.	-	+
+1797375204	coin	DaBot	22	40063	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	14300153
+1797375204	coin	DaBot	22	40063	dungeon.are	+50	loot	(violence)	corpse of a Shadow Daemon	14300203
+1797375204	cmd	DaBot	22	40063	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (1/20 cleared), 134 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2041 experience, 0 quest points.	-	+
+1797375205	cmd	DaBot	22	40064	dungeon.are	standing	100	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A gallery of frozen light	-	+
+1797375207	cmd	DaBot	22	40064	dungeon.are	standing	99	0	-	kill	foe	Your slash maims A hezrou! [-33] // Your slash decimates A hezrou! [-27] // Your slash scratches A hezrou. [-3]	-	-
+1797375222	got	DaBot	22	40064	dungeon.are	39837	a healing draught	potion	22	112288	autoloot	corpse of A hezrou
+1797375222	coin	DaBot	22	40064	dungeon.are	+1	loot	autoloot	corpse of A hezrou	14300204
+1797375222	coin	DaBot	22	40064	dungeon.are	+50	loot	(violence)	corpse of A hezrou	14300254
+1797375222	cmd	DaBot	22	40064	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (2/20 cleared), 134 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2178 experience, 0 quest points.	-	+
+1797375223	got	DaBot	22	40064	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797375223	cmd	DaBot	22	40064	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797375225	cmd	DaBot	22	40065	dungeon.are	standing	100	0	-	south		A Healing Room //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1797375226	cmd	DaBot	22	40066	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797375227	cmd	DaBot	22	40066	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** the nightmare! [-69] // The nightmare parries your attack. // Your slash misses the nightmare. [-0]	-	+
+1797375231	got	DaBot	22	40066	dungeon.are	39837	a healing draught	potion	22	112288	autoloot	corpse of the nightmare
+1797375231	coin	DaBot	22	40066	dungeon.are	+1	loot	autoloot	corpse of the nightmare	14300255
+1797375231	coin	DaBot	22	40066	dungeon.are	+44	loot	(violence)	corpse of the nightmare	14300299
+1797375231	cmd	DaBot	22	40066	dungeon.are	standing	100	0	-	dungeon		The Rift Below (Hard), floor 3 of 5 at level 22 (3/20 cleared), 133 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2278 experience, 0 quest points.	-	+
+1797375232	cmd	DaBot	22	40067	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797375234	cmd	DaBot	22	40067	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes a damned soul. [-7] // Your slash MASSACRES a damned soul! [-50] // Your slash injures a damned soul. [-15]	-	+
