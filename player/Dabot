@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797345075
+LogO 1797345133
 Vers 4
 Prom ~
 Race human~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  70
-Plyd 1566
+Plyd 1624
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 48 8
-MeleeRatio 1202 48
+SkillDamage 4 49 8
+MeleeRatio 1178 49
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
 DRenown 38 38 0 20802 8 0 1 0 0 20802 2972 4 6 1 0 1 5 2 2 25 25 11 4 0 -
-HMV  105 105 225 478 142 142
+HMV  105 105 227 478 142 142
 NewGold 0
 NewPlat 0
-NewCopp 621
+NewCopp 638
 NewSilv 36
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 57
+AchKills 58
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -76,7 +76,7 @@ AchCount dungeon-floors 2
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797345075
+LastOut  1797345133
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -88,7 +88,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 415
-Exp  17232
+Exp  17539
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -126,7 +126,7 @@ Save  -1
 Alig  0
 Hit   2
 Dam   2
-ACs 67 67 67 68
+ACs 64 64 64 65
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -136,7 +136,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 105 478 142
-Cond 0 27 27
+Cond 0 26 26
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -189,9 +189,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'   1   2 -20  17          0          0
-AffD 'sanctuary'  25  37   0   0        128          0
-AffD 'haste'  28  37   3   2    2097152          0
+AffD 'armor'   1   1 -20  17          0          0
+AffD 'sanctuary'  25  36   0   0        128          0
+AffD 'haste'  27  36   3   2    2097152          0
 End
 
 #O
@@ -201,7 +201,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 175 0 0
+Val  0 0 174 0 0
 End
 
 #O
@@ -964,6 +964,24 @@ Cond 100
 Repd 0
 Val  8 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gauntlets common~
+ShD  Plain gauntlets~
+Desc Plain gauntlets lie here.~
+Wear 9
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe plain gauntlets common provenance~ Plain gauntlets, item level 8.
+Quality: common; made for a monk.
+Found by DaBot on floor 4 of The Hollow Between (run 37), 2026-12-15; serial 1797345099000.
+~
 End
 
 #END
