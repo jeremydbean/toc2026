@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797344502
+LogO 1797344576
 Vers 4
 Prom ~
 Race human~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 993
+Plyd 1067
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 4 28 7
-MeleeRatio 1099 28
+SkillDamage 4 32 7
+MeleeRatio 1245 32
 Scro 22
 Room 39800
 Dungeon 37 1797344846 0 0 0
 DRenown 34 34 0 20802 4 0 1 0 0 20802 2972 4 6 1 0 1 5 1 2 25 25 11 4 0 -
-HMV  71 92 206 443 136 136
+HMV  75 92 207 443 136 136
 NewGold 0
 NewPlat 0
-NewCopp 348
+NewCopp 402
 NewSilv 15
 BankCP 0
 IntTime 1797343562
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 37
+AchKills 41
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -74,7 +74,7 @@ AchCount dungeon-floors 1
 AchCount dungeon-bounties 1
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1797344502
+LastOut  1797344576
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -86,7 +86,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 223
-Exp  14794
+Exp  15328
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -134,7 +134,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 92 443 136
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -187,9 +187,9 @@ Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'   3  11 -20  17          0          0
-AffD 'sanctuary'  28  46   0   0        128          0
-AffD 'haste'  29  46   3   2    2097152          0
+AffD 'armor'   3  10 -20  17          0          0
+AffD 'sanctuary'  27  45   0   0        128          0
+AffD 'haste'  28  45   3   2    2097152          0
 End
 
 #O
@@ -199,7 +199,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 184 0 0
+Val  0 0 183 0 0
 End
 
 #O
@@ -640,6 +640,71 @@ ExDe sash magic provenance~ a sash, item level 7.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344492000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sleeves magic~
+ShD  sleeves~
+Desc Sleeves lie here.~
+ExtF 64
+Wear -1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sleeves magic provenance~ sleeves, item level 7.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 37), 2026-12-15; serial 1797344510000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  7
+Cost 357
+Cond 100
+Repd 0
+Val  7 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
