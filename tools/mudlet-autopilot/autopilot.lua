@@ -55,6 +55,8 @@ AP.defaults = {
   salvage_tier = "magic",   -- highest tier to auto-salvage (junk|common|magic|rare|epic)
   climb = true,             -- progressively climb normal -> hard -> nightmare 1..10
   max_deaths_per_run = 2,   -- in climb mode, this many deaths in one run = too hard
+  split = true,             -- split crowded rooms via lure/bow pull or shove
+  crowd_size = 2,           -- rooms with this many foes trigger pull/shove splitting
   stuck_after = 120,        -- seconds with no progress before a re-sweep
   poll_hall = 60,           -- seconds between DUNGEON checks while waiting
   sleep_in_hall = true,
@@ -209,6 +211,8 @@ local DIRS = { n = true, e = true, s = true, w = true, ne = true, nw = true,
 local DIR_WORD = { n = "north", e = "east", s = "south", w = "west", u = "up",
                    d = "down", ne = "northeast", nw = "northwest",
                    se = "southeast", sw = "southwest" }
+local REV_DIR  = { n = "s", s = "n", e = "w", w = "e", u = "d", d = "u",
+                   ne = "sw", sw = "ne", nw = "se", se = "nw" }
 
 function AP.new(io)
   local self = setmetatable({}, AP)
@@ -257,6 +261,10 @@ function AP:reset_all()
   self.affects = nil        -- name -> true from Char.Affects (nil: none seen)
   self.buff_tried = {}      -- name -> when last cast
   self.no_mana_until = 0
+  self.can_shove = nil      -- nil=unknown, false if told skill not learned
+  self.can_shoot = nil      -- nil=unknown, false if told archery not learned
+  self.wielding_bow = false -- true when Char.Items.equipment shows a bow
+  self.last_split_cmd = nil
   self.started_at = nil
   self.milestone_50 = false
   self.milestone_51 = false
@@ -308,6 +316,10 @@ function AP:reset_floor()
   self.cleared = false      -- DUNGEON said (n/n cleared): the stair is open
   self.opened = {}          -- chars signature -> the opener was tried
   self.no_foe = {}          -- room num -> chars signature that answered "not here"
+  self.pull_target = nil    -- { from = room, dir = dir, room = crowded_room, tries = n }
+  self.pull_failed = {}     -- crowded room num -> true once pull failed/exhausted
+  self.shove_failed = {}    -- room num -> true once shove refused there
+  self.shove_tries = {}     -- room num -> attempts
   self.kill_sent = nil
   self.stair_blocked = false
   self.swept = 0
@@ -592,6 +604,21 @@ function AP:gmcp(name, data)
       self.heal_potion_word = hp_pot
       self.mana_potion_word = mp_pot
     end
+    if type(data.equipment) == "table" then
+      local bow = false
+      for _, it in ipairs(data.equipment) do
+        if type(it) == "table" and type(it.name) == "string" then
+          local low = it.name:lower()
+          if string.find(low, "%f[%a]bow%f[%A]")
+              or string.find(low, "shortbow", 1, true)
+              or string.find(low, "longbow", 1, true)
+              or string.find(low, "crossbow", 1, true) then
+            bow = true
+          end
+        end
+      end
+      self.wielding_bow = bow
+    end
   elseif name == "Char.Vitals" then
     self.hp = tonumber(data.hp) or self.hp
     self.maxhp = tonumber(data.maxhp) or self.maxhp
@@ -804,6 +831,38 @@ function AP:foes_here()
     end
   end
   return false
+end
+
+function AP:foe_count()
+  if not self:foes_here() then return 0 end
+  local n = 0
+  for _, c in ipairs(self.chars) do
+    if c.npc then n = n + 1 end
+  end
+  return n
+end
+
+function AP:can_pull()
+  return self:can_cast("lure") or (self.wielding_bow and self.can_shoot ~= false)
+end
+
+-- An open, unlocked non-down exit from the current room; when visited_only
+-- is true, requires a room already explored (safe to step back into for a pull).
+function AP:split_exit(visited_only)
+  local r = self.rooms[self.room]
+  if not r then return nil, nil end
+  local fallback_dir, fallback_to = nil, nil
+  for dir, to in pairs(r.exits or {}) do
+    if DIRS[dir] and dir ~= "d" and (r.doors[dir] == nil or r.doors[dir] == "open")
+        and (self.bad[tostring(self.room) .. ":" .. dir] or 0) < 3 then
+      if self.visited[to] then
+        return dir, to
+      elseif not visited_only and not fallback_dir then
+        fallback_dir, fallback_to = dir, to
+      end
+    end
+  end
+  return fallback_dir, fallback_to
 end
 
 function AP:on_room(data)
@@ -1067,7 +1126,30 @@ function AP:line(text)
       self.kill_at = 0
       self.next_at = 0
     end
-  elseif has(text, "You don't have enough mana.") then
+  elseif has(text, "You must learn this skill to use it.") and self.last_split_cmd == "shove" then
+    self.can_shove = false
+    self.last_split_cmd = nil
+  elseif has(text, "Aggresive monsters can't be shoved around.") or has(text, "You can't budge em.") then
+    if self.room then self.shove_failed[self.room] = true end
+    self.last_split_cmd = nil
+  elseif has(text, "You need to know archery to shoot.") then
+    self.can_shoot = false
+    self.pull_target = nil
+    self.last_split_cmd = nil
+  elseif has(text, "You can only shoot with a bow.") then
+    self.wielding_bow = false
+    self.pull_target = nil
+    self.last_split_cmd = nil
+  elseif has(text, "would come at a noise.") or has(text, "your noise would only bounce off the door.")
+      or has(text, "They aren't within range.") then
+    if self.pull_target then
+      self.pull_failed[self.pull_target.room] = true
+      self.pull_target = nil
+    end
+  elseif (has(text, "still recovering") or has(text, "not ready yet")) and self.last_cast == "lure" then
+    self:block_spell("lure", 20)
+    self.pull_target = nil
+  elseif has(text, "You don't enough mana.") or has(text, "You don't have enough mana.") then
     self.no_mana_until = self:now() + 10
     self:spell_refused()
   elseif has(text, "You don't know any spells of that name")
@@ -1599,9 +1681,34 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- Something to fight here: the opener first (a thief's backstab), then
-  -- plain attacks.
+  -- Something to fight here: split crowded rooms first (pull one with LURE
+  -- or a bow from an adjacent safe room, or SHOVE an extra mob out), then
+  -- open with the opener (a thief's backstab) or plain attacks.
   if self:foes_here() then
+    local foes = self:foe_count()
+    if cfg.split and foes >= (cfg.crowd_size or 2) then
+      if self:can_pull() and not self.pull_failed[self.room] then
+        local back_dir, safe_room = self:split_exit(true)
+        if back_dir and safe_room and REV_DIR[back_dir] then
+          self.pull_target = { from = safe_room, dir = REV_DIR[back_dir], room = self.room, tries = 0 }
+          self:say(foes .. " foes here: stepping back to pull one.")
+          self:step(back_dir)
+          return
+        end
+      end
+      if self.can_shove ~= false and not self.shove_failed[self.room]
+          and (self.shove_tries[self.room] or 0) < 2 then
+        local sdir = self:split_exit(false)
+        if sdir and DIR_WORD[sdir] then
+          self.shove_tries[self.room] = (self.shove_tries[self.room] or 0) + 1
+          self.last_split_cmd = "shove"
+          self:say(foes .. " foes here: shoving one " .. DIR_WORD[sdir] .. ".")
+          self:send("shove foe " .. DIR_WORD[sdir])
+          self:wait(1.5)
+          return
+        end
+      end
+    end
     local sig = self:sig()
     if self.kill_sent ~= sig or now - (self.kill_at or 0) > 4 then
       local opener = self:opener()
@@ -1618,6 +1725,34 @@ function AP:decide_dungeon(now)
     end
     self:wait(1.5)
     return
+  end
+
+  -- Standing in a safe adjacent room to pull one mob out of a crowded room.
+  if self.pull_target then
+    if self.room == self.pull_target.from and self.pull_target.tries < 2 then
+      self.pull_target.tries = self.pull_target.tries + 1
+      if self:can_cast("lure") and DIR_WORD[self.pull_target.dir] then
+        self.last_cast = "lure"
+        self:say("luring one foe from the " .. DIR_WORD[self.pull_target.dir] .. ".")
+        self:send("cast 'lure' " .. DIR_WORD[self.pull_target.dir])
+        self:wait(2)
+        return
+      elseif self.wielding_bow and self.can_shoot ~= false then
+        self.last_split_cmd = "shoot"
+        self:say("shooting to pull one foe.")
+        self:send("shoot foe")
+        self:wait(2)
+        return
+      else
+        self.pull_failed[self.pull_target.room] = true
+        self.pull_target = nil
+      end
+    elseif self.room == self.pull_target.from then
+      self.pull_failed[self.pull_target.room] = true
+      self.pull_target = nil
+    else
+      self.pull_target = nil
+    end
   end
 
   -- Pick up a spotted vault key before leaving the room.
@@ -1846,6 +1981,12 @@ function AP:command(arg)
     self.last_said = nil
     self:say("climb mode: " .. (self.cfg.climb and ("on (" .. self:climb_label(self.climb_idx)
              .. ", best " .. self:climb_label(self.best_beaten) .. ")") or "off"))
+  elseif verb == "split" then
+    local w = rest:lower()
+    if w == "off" or w == "none" then self.cfg.split = false
+    elseif w == "on" or w == "" then self.cfg.split = true end
+    self.last_said = nil
+    self:say("crowd splitting (lure/bow/shove): " .. (self.cfg.split and "on" or "off"))
   elseif verb == "salvage" then
     local w = rest:lower()
     if w == "off" or w == "none" then
@@ -1878,7 +2019,7 @@ function AP:command(arg)
   else
     self.last_said = nil
     self:say("AP START [NORMAL|HARD|NIGHTMARE <N>], AP STOP, AP STATUS, AP CLIMB ON|OFF, "
-             .. "AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER <command>|NONE, AP CAST ON|OFF, "
+             .. "AP SPLIT ON|OFF, AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER <command>|NONE, AP CAST ON|OFF, "
              .. "AP SPELLS, AP COMBAT <command>, AP STEP <seconds>, AP REST <hp%>, AP FLEE <hp%>")
   end
 end
