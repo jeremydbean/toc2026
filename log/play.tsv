@@ -59231,3 +59231,7 @@
 1797302077	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	legacy	choose first third attack	Syntax: LEGACY CHOOSE <life> <ability>  (LEGACY LIST numbers your lives)	-	-
 1797302083	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	legacy	list	Your past lives: //   1. Your first life, a warrior of the warriors' guild: pick open (LEGACY OPTIONS 1). // LEGACY RESET clears every pick, once.	-	-
 1797302099	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	legacy	choose 1 third attack	Keep Third Attack from your warrior life? CONFIRM (or YES) / CHANGE (or NO)	-	-
+1797302111	cmd	Trentlin	54	39800	dungeon.are	standing	92	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797302113	area	Trentlin	54	4207	dresden.are	dungeon.are	dresden.are	138	recall
+1797302113	cmd	Trentlin	54	4207	dresden.are	standing	92	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797302123	cmd	Trentlin	54	4207	dresden.are	standing	94	1	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
