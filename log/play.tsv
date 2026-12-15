@@ -32500,3 +32500,11 @@
 1797373177	cmd	DaBot	21	40294	dungeon.are	standing	78	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 12 mana   // Level 16: infravision          14 mana  	-	+
 1797373178	cmd	DaBot	21	40295	dungeon.are	standing	78	0	-	west		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
 1797373180	cmd	DaBot	21	40295	dungeon.are	standing	78	0	-	kill	foe	The vampire parries your attack. // Your slash scratches The vampire. [-2]	-	-
+1797373210	got	DaBot	21	40295	dungeon.are	39830	a Frayed cloak	armor	21	214368	autoloot	corpse of The vampire
+1797373210	coin	DaBot	21	40295	dungeon.are	+1	loot	autoloot	corpse of The vampire	5417118
+1797373210	coin	DaBot	21	40295	dungeon.are	+46	loot	(violence)	corpse of The vampire	5417164
+1797373210	cmd	DaBot	21	40295	dungeon.are	standing	76	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (16/23 cleared), 70 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373211	got	DaBot	21	40295	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797373211	cmd	DaBot	21	40295	dungeon.are	standing	76	0	-	get	key	You get a tarnished vault key.	-	-
+1797373213	cmd	DaBot	21	40296	dungeon.are	standing	85	0	-	west		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797373214	cmd	DaBot	21	40296	dungeon.are	standing	85	0	-	kill	foe	A skeleton parries your attack. // A skeleton dodges your attack.	-	-
