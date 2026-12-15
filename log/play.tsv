@@ -56354,3 +56354,53 @@
 1797293241	cmd	Trentlin	54	40012	dungeon.are	standing	87	0	-	fists		Who do you want to attack?	-	-
 1797293242	cmd	Luciano	45	40161	dungeon.are	fighting	73	0	fight	cast	'acid blast' foe	Your acid blast >>> ANNIHILATES <<< An Ember Drake! [-250]	-	-
 1797293244	cmd	Luciano	45	40161	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-119]	-	-
+1797293247	cmd	Luciano	45	40161	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-91]	-	-
+1797293248	cmd	Trentlin	54	40012	dungeon.are	standing	87	0	-	look	in cor	Corpse of Sorrel the Merciless contains: //      a tarnished vault key //      a Cracked cloak	-	-
+1797293250	cmd	Luciano	45	40161	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** An Ember Drake! [-58]	-	-
+1797293251	got	Trentlin	54	40012	dungeon.are	39800	a tarnished vault key	key	1	0	get	corpse of Sorrel the Merciless
+1797293251	cmd	Trentlin	54	40012	dungeon.are	standing	87	0	-	get	key co	You get a tarnished vault key from corpse of Sorrel the Merciless.	-	-
+1797293253	cmd	Luciano	45	40161	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ An Ember Drake! [-107]	-	-
+1797293254	cmd	Trentlin	54	40012	dungeon.are	standing	87	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) Starlight // <worn on finger>    (Invis) (Magical) a sapphire ring	-	+
+1797293255	cmd	Luciano	45	40161	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-141]	-	-
+1797293258	cmd	Luciano	45	40161	dungeon.are	fighting	73	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> An Ember Drake! [-198]	-	-
+1797293260	cmd	Trentlin	54	40012	dungeon.are	standing	87	0	-	look	map	A tattered map of floor 1 of 4 of The Temple of the Coiled God: //   [E] //   [S]-[ ]	-	+
+1797293261	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast devastates An Ember Drake! [-31]	-	-
+1797293264	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** An Ember Drake! [-57]	-	-
+1797293265	cmd	Trentlin	54	40011	dungeon.are	standing	87	0	-	north		A sunken offering pool //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The air is hot, wet and loud with the drone of insects.	-	+
+1797293266	cmd	Trentlin	54	40010	dungeon.are	standing	87	0	-	north		A root-split chamber //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797293266	got	Luciano	45	40161	dungeon.are	39837	a draught of deep healing	potion	45	344385	autoloot	corpse of An Ember Drake
+1797293266	coin	Luciano	45	40161	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	4811442556
+1797293266	coin	Luciano	45	40161	dungeon.are	+94	loot	cast	corpse of An Ember Drake	4811442650
+1797293266	cmd	Luciano	45	40161	dungeon.are	fighting	67	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === An Ember Drake! [-142] // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
+1797293266	cmd	Trentlin	54	40010	dungeon.are	standing	87	0	-	west		The High Priest lunges into your path before you can get away! // You parry the High Priest's attack.	-	-
+1797293267	refused	Trentlin	54	40010	dungeon.are	fighting	87	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797293267	refused	Trentlin	54	40010	dungeon.are	fighting	87	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797293267	refused	Trentlin	54	40010	dungeon.are	fighting	87	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797293268	cmd	Trentlin	54	40009	dungeon.are	fighting	87	0	fight	flee		A hall of painted pillars //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797293269	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	dungeon		The Cinder Halls (Nightmare 2), floor 1 of 5 at level 44 (10/25 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 6.625), 1100 experience, 0 quest points.	-	+
+1797293270	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	kill	foe	You do the best you can!	-	-
+1797293270	cmd	Trentlin	54	40016	dungeon.are	standing	87	0	-	west		A root-split chamber //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1797293270	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-304]	-	-
+1797293270	cmd	Trentlin	54	40017	dungeon.are	standing	87	0	-	west		A chamber of fallen idols //   Faded paintings show priests feeding something in a pit.  Old offering // bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797293270	cmd	Trentlin	54	40018	dungeon.are	standing	87	0	-	west		A gallery of jade masks //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797293270	cmd	Trentlin	54	40018	dungeon.are	standing	87	0	-	west		Alas, you cannot go that way.	-	-
+1797293271	cmd	Trentlin	54	40019	dungeon.are	standing	87	0	-	north		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1797293272	cmd	Trentlin	54	40020	dungeon.are	standing	87	0	-	north		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797293272	cmd	Trentlin	54	40021	dungeon.are	standing	87	0	-	west		A gallery of jade masks //   Thick vines hang from the ceiling, and some of them are moving.  The air // is hot, wet and loud with the drone of insects.	-	+
+1797293273	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast MASSACRES the Great Red Dragon! [-51]	-	-
+1797293275	cmd	Trentlin	54	40021	dungeon.are	standing	87	0	-	unlock	north	*Click*	-	-
+1797293275	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast mauls the Great Red Dragon. [-24]	-	-
+1797293277	cmd	Trentlin	54	40021	dungeon.are	standing	87	0	-	open	north	Ok.	-	-
+1797293277	cmd	Trentlin	54	40022	dungeon.are	standing	87	0	-	north		A sealed offering vault //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.  An	-	+
+1797293278	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-282]	-	-
+1797293280	cmd	Trentlin	54	40022	dungeon.are	standing	87	0	-	look	in chest	An iron-bound chest contains: //      a radiant ruby //      (Magical) Grimward of the Wastes	-	+
+1797293281	cmd	Luciano	45	40161	dungeon.are	fighting	67	0	fight	cast	'acid blast'	Your acid blast does UNSPEAKABLE things to the Great Red Dragon! [-294]	-	-
+1797293283	got	Trentlin	54	40022	dungeon.are	39906	a radiant ruby	treasure	36	3857112	get	an iron-bound chest
+1797293283	achieved	Trentlin	54	40022	dungeon.are	gem-perfect	20	2629	get
+1797293283	got	Trentlin	54	40022	dungeon.are	39829	Grimward of the Wastes	armor	54	87610248	get	an iron-bound chest
+1797293283	achieved	Trentlin	54	40022	dungeon.are	loot-epic	20	2649	get
+1797293283	coin	Trentlin	54	40022	dungeon.are	+43800000	loot	get	an iron-bound chest	23194341628
+1797293283	cmd	Trentlin	54	40022	dungeon.are	standing	87	0	-	get	all chest	You get a radiant ruby from an iron-bound chest. //                     ACHIEVEMENT EARNED // Flawless Taste  +20 points	-	+
+1797293284	coin	Luciano	45	40161	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	4811442652
+1797293284	coin	Luciano	45	40161	dungeon.are	+94	loot	cast	corpse of the Great Red Dragon	4811442746
+1797293284	cmd	Luciano	45	40161	dungeon.are	fighting	67	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< the Great Red Dragon! [-214] // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
