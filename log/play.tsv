@@ -30304,3 +30304,8 @@
 1797360928	cmd	DaBot	11	40044	dungeon.are	standing	78	0	-	west		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  Frozen // footprints, far too large, lead off into the dark.	-	+
 1797360929	cmd	DaBot	11	40045	dungeon.are	standing	78	0	-	west		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1797360931	cmd	DaBot	11	40045	dungeon.are	standing	78	0	-	kill	foe	Your slash scratches the vicious warg. // Your slash scratches the vicious warg. // Your slash hits the vicious warg.	-	-
+1797360957	got	DaBot	11	40045	dungeon.are	39837	a pale mana draught	potion	11	28072	autoloot	corpse of the vicious warg
+1797360957	coin	DaBot	11	40045	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	21268
+1797360957	coin	DaBot	11	40045	dungeon.are	+20	loot	(violence)	corpse of the vicious warg	21288
+1797360957	cmd	DaBot	11	40045	dungeon.are	standing	74	0	-	dungeon		The Hoarfrost Cellars (Hard), floor 2 of 5 at level 10 (11/26 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3894 experience, 185 quest points.	-	+
+1797360958	cmd	DaBot	11	40045	dungeon.are	standing	74	0	-	kill	foe	An undead giant parries your attack. // Your slash hits an undead giant. // Your slash misses an undead giant.	-	-
