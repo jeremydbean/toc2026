@@ -32508,3 +32508,24 @@
 1797373211	cmd	DaBot	21	40295	dungeon.are	standing	76	0	-	get	key	You get a tarnished vault key.	-	-
 1797373213	cmd	DaBot	21	40296	dungeon.are	standing	85	0	-	west		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
 1797373214	cmd	DaBot	21	40296	dungeon.are	standing	85	0	-	kill	foe	A skeleton parries your attack. // A skeleton dodges your attack.	-	-
+1797373219	coin	DaBot	21	40296	dungeon.are	+1	loot	autoloot	corpse of a skeleton	5417165
+1797373219	coin	DaBot	21	40296	dungeon.are	+42	loot	(violence)	corpse of a skeleton	5417207
+1797373219	cmd	DaBot	21	40296	dungeon.are	standing	90	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (17/23 cleared), 70 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373221	cmd	DaBot	21	40297	dungeon.are	standing	90	0	-	north		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797373222	cmd	DaBot	21	40297	dungeon.are	standing	90	0	-	kill	foe	A Smokey Wraith parries your attack. // A Smokey Wraith parries your attack. // Your slash MASSACRES A Smokey Wraith! [-52]	-	-
+1797373228	coin	DaBot	21	40297	dungeon.are	+1	loot	autoloot	corpse of A Smokey Wraith	5417208
+1797373228	coin	DaBot	21	40297	dungeon.are	+40	loot	(violence)	corpse of A Smokey Wraith	5417248
+1797373228	cmd	DaBot	21	40297	dungeon.are	standing	91	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (18/23 cleared), 70 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373229	cmd	DaBot	21	40298	dungeon.are	standing	91	0	-	west		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797373231	cmd	DaBot	21	40298	dungeon.are	standing	91	0	-	kill	foe	Your slash MANGLES the banshee! [-55] // Your slash devastates the banshee! [-31] // The banshee parries your attack.	-	-
+1797373240	got	DaBot	21	40298	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of the banshee
+1797373240	coin	DaBot	21	40298	dungeon.are	+1	loot	autoloot	corpse of the banshee	5417249
+1797373240	coin	DaBot	21	40298	dungeon.are	+40	loot	(violence)	corpse of the banshee	5417289
+1797373240	cmd	DaBot	21	40298	dungeon.are	standing	88	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (19/23 cleared), 70 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373241	cmd	DaBot	21	40299	dungeon.are	standing	88	0	-	north		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797373243	cmd	DaBot	21	40299	dungeon.are	standing	88	0	-	kill	foe	Your slash DISMEMBERS the carrion crawler! [-48] // Your slash maims the carrion crawler! [-34] // Your slash devastates the carrion crawler! [-30]	-	+
+1797373252	coin	DaBot	21	40299	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	5417290
+1797373252	coin	DaBot	21	40299	dungeon.are	+42	loot	(violence)	corpse of the carrion crawler	5417332
+1797373252	cmd	DaBot	21	40299	dungeon.are	standing	77	0	-	dungeon		Charnel Deep (Hard), floor 5 of 5 at level 20 (20/23 cleared), 70 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Dunmarrow the Unburied: Summoner, Vampiric.	-	+
+1797373254	cmd	DaBot	21	40300	dungeon.are	standing	77	0	-	north		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797373255	cmd	DaBot	21	40300	dungeon.are	standing	77	0	-	south		The dark apparition lunges into your path before you can get away! // You parry the dark apparition's attack.	-	-
