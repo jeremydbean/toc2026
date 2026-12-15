@@ -31549,3 +31549,20 @@
 1797369174	cmd	DaBot	16	40165	dungeon.are	standing	76	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (12/23 cleared), 138 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797369175	cmd	DaBot	16	40162	dungeon.are	standing	76	0	-	east		A low vaulted crypt //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797369176	cmd	DaBot	16	40162	dungeon.are	standing	76	0	-	west		A champion dark apparition lunges into your path before you can get away! // You parry a champion dark apparition's attack.	-	-
+1797369195	coin	DaBot	16	40162	dungeon.are	+1	loot	autoloot	corpse of a champion dark apparition	3820264
+1797369195	coin	DaBot	16	40162	dungeon.are	+36	loot	(violence)	corpse of a champion dark apparition	3820300
+1797369195	cmd	DaBot	16	40162	dungeon.are	standing	68	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (13/23 cleared), 137 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369196	cmd	DaBot	16	40165	dungeon.are	standing	68	0	-	west		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797369197	cmd	DaBot	16	40165	dungeon.are	standing	68	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797369199	cmd	DaBot	16	40166	dungeon.are	standing	68	0	-	south		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1797369200	cmd	DaBot	16	40166	dungeon.are	standing	68	0	-	kill	foe	The black bat dodges your attack. // Your slash injures the black bat. [-13] // Your slash grazes the black bat. [-8]	-	-
+1797369204	laid	-	0	0	-	1411	herb	49	a pomegranate	5943	mid_ruin.are	scatter
+1797369204	laid	-	0	0	-	1412	herb	44	a sprig of aconite	5929	mid_ruin.are	scatter
+1797369204	laid	-	0	0	-	1413	component	83	a vial of thessalhydra venom	24342	chess.are	scatter
+1797369207	got	DaBot	16	40166	dungeon.are	39831	a Battleworn sash	armor	16	81664	autoloot	corpse of the black bat
+1797369207	got	DaBot	16	40166	dungeon.are	39838	a scroll of plain sight	scroll	16	40832	autoloot	corpse of the black bat
+1797369207	coin	DaBot	16	40166	dungeon.are	+1	loot	autoloot	corpse of the black bat	3820301
+1797369207	coin	DaBot	16	40166	dungeon.are	+30	loot	(violence)	corpse of the black bat	3820331
+1797369207	cmd	DaBot	16	40166	dungeon.are	standing	71	0	-	dungeon		Charnel Deep (Hard), floor 1 of 5 at level 15 (14/23 cleared), 137 min left. // Floor 1 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797369208	cmd	DaBot	16	40167	dungeon.are	standing	71	0	-	east		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797369209	cmd	DaBot	16	40167	dungeon.are	standing	71	0	-	west		The black bat lunges into your path before you can get away! // You parry the black bat's attack.	-	-
