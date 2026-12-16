@@ -44127,3 +44127,11 @@
 1797404312	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (9/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797404314	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	south		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
 1797404315	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	kill	foe	A goblin captain dodges your attack. // Your pound *** DEVASTATES *** a goblin captain! [-78] // A goblin captain dodges your attack.	-	-
+1797404336	got	DaBot	50	40048	dungeon.are	39820	a Battleworn longsword	weapon	50	13520100	autoloot	corpse of a goblin captain
+1797404336	coin	DaBot	50	40048	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1703960092
+1797404336	coin	DaBot	50	40048	dungeon.are	+100	loot	(violence)	corpse of a goblin captain	1703960192
+1797404336	cmd	DaBot	50	40048	dungeon.are	standing	95	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (10/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797404338	cmd	DaBot	50	40049	dungeon.are	standing	95	0	-	south		A shaft going down //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.  A black shaft drops away	-	+
+1797404339	cmd	DaBot	50	40049	dungeon.are	standing	95	0	-	kill	foe	Your pound scratches Yvaine the Sleepless. [-1] // Your pound <<< ERADICATES >>> Yvaine the Sleepless! [-153] // Your pound *** DEVASTATES *** Yvaine the Sleepless! [-64]	-	+
+1797404380	item	DaBot	50	40049	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=49 cond=100 inside=0	obj_update
+1797404380	item	DaBot	50	40049	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
