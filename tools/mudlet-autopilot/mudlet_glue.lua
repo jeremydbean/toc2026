@@ -69,4 +69,4 @@ M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
   if arg:lower():match("^%s*start") or arg:lower():match("^%s*on") then prime() end
 end)
 
-cecho("\n<orange>[autopilot]<reset> loaded. AP START runs this character through the dungeons; AP for the rest.\n")
+cecho("\n<orange>[autopilot]<reset> loaded v" .. tostring(AP.VERSION or "?") .. ". AP START runs this character through the dungeons; AP for the rest.\n")

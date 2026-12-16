@@ -15,6 +15,7 @@
 
 local AP = {}
 AP.__index = AP
+AP.VERSION = "2026-12-15.6"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -525,6 +526,7 @@ function AP:status()
   end
   if self.started_at then s[#s + 1] = "elapsed " .. format_elapsed(self:now() - self.started_at) end
   s[#s + 1] = self.runs .. " run(s) done"
+  s[#s + 1] = "v" .. tostring(AP.VERSION or "?")
   self.last_said = nil
   self:say(table.concat(s, ", "))
 end
@@ -1912,10 +1914,10 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- The floor is cleared (DUNGEON's count): straight to the stair, with
-  -- no more walking of what is left.
+  -- The floor is cleared (DUNGEON's count or guardian death): straight to
+  -- the stair, with no more walking of what is left.
   local last = self.floors and self.floor and self.floor >= self.floors
-  if self.cleared and not last then
+  if self.cleared and not last and not self.stair_blocked then
     local stairs = self:stairs_room()
     if stairs and self.room == stairs then
       self:say("down the stair.")
