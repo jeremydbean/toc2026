@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392746
+LogO 1797392776
 Vers 4
 Prom ~
 Race human~
@@ -24,16 +24,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 45
+Levl 46
 Tru  70
-Plyd 35521
+Plyd 35551
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 353 640 45
-MeleeRatio 1644 640
+SkillDamage 352 642 45
+MeleeRatio 1629 642
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  541 669 628 1812 364 364
+HMV  651 685 278 1848 363 370
 NewGold 91
 NewPlat 146
-NewCopp 3458
+NewCopp 3549
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 669
+AchKills 670
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392746
+LastOut  1797392776
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  91807
+Exp  92007
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -165,8 +165,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 185
-Trai 51
+Prac 189
+Trai 52
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
@@ -182,7 +182,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 634 1812 364
+HMVP 650 1848 370
 Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
@@ -2932,6 +2932,40 @@ ExDe superior buckler breas magic provenance~ a Superior buckler of Breas, item 
 Quality: magic; made for a warrior.
 Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392686001.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy cuff common~
+ShD  a Sturdy cuff~
+Desc A Sturdy cuff lies here.~
+Wear -1
+Lev  45
+Cost 688770
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 45.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392755000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
