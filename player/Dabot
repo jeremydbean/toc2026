@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391332
+LogO 1797391389
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 34107
+Plyd 34164
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,7 +41,7 @@ DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  241 665 243 1739 352 352
+HMV  551 665 36 1739 352 352
 NewGold 903
 NewPlat 86
 NewCopp 8435
@@ -119,7 +119,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391332
+LastOut  1797391389
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -133,7 +133,7 @@ SesQuest 0
 QuestPnts 5071
 Exp  86611
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -179,7 +179,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -246,8 +246,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  43  10   4   2    2097152          0
-AffD 'sanctuary'  40   0   0   0        128          0
+AffD 'haste'  43   9   4   2    2097152          0
 End
 
 #O
@@ -2472,21 +2471,6 @@ ExDe frayed circlet junk provenance~ a Frayed circlet, item level 38.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3030,21 +3014,6 @@ ExDe rusted armband junk provenance~ a Rusted armband, item level 40.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388371000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  40
-Cost 306120
-Cond 100
-Repd 0
-Val  40 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
