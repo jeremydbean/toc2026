@@ -1270,38 +1270,43 @@ static int remort_carry_multiplier( CHAR_DATA *ch )
 
 int can_carry_n( CHAR_DATA *ch )
 {
+    int mult = !IS_NPC(ch) ? 3 : 1;
+
     if ( !IS_NPC(ch) && ch->pcdata != NULL && ch->pcdata->carry_n_override > 0 )
 	return ch->pcdata->carry_n_override;
 
     if ( !IS_NPC(ch) && ch->level >= LEVEL_IMMORTAL )
-	return 1000;
+	return 3000;
 
     if (!IS_NPC(ch) && ch->pcdata->num_remorts >= 5)
-        return 1000;
+        return 3000;
 
     if(IS_SET(ch->act2,ACT2_LYCANTH) )
-       return ch->were_shape.can_carry * remort_carry_multiplier( ch );
+       return ch->were_shape.can_carry * remort_carry_multiplier( ch ) * mult;
 
     if ( IS_NPC(ch) && IS_SET(ch->act, ACT_PET) )
 	return 0;
 
     return ( MAX_WEAR +  2 * get_curr_stat(ch,STAT_DEX) + ch->level )
-         * remort_carry_multiplier( ch );
+         * remort_carry_multiplier( ch ) * mult;
 }
 
 /*
  * The carry weight both branches of can_carry_w() arrive at.
  *
- * Every player carries half again what the stock formula allows. It was
- * briefly a newbie-only bonus, which just moved the wall further along:
- * the allowance was tight at every level, not only the first five.
+ * Every player carries half again what the stock formula allows, tripled
+ * across the board (Dec 15, 2026) so dungeon loot and consumables don't
+ * choke player inventories.
  */
 static int carry_weight_base( CHAR_DATA *ch )
 {
     int weight = str_app[get_curr_stat(ch,STAT_STR)].carry + ch->level * 5 / 2;
 
     if ( !IS_NPC(ch) )
+    {
         weight += weight / 2;
+        weight *= 3;
+    }
 
     return weight;
 }
@@ -1312,10 +1317,10 @@ int can_carry_w( CHAR_DATA *ch )
 	return ch->pcdata->carry_w_override;
 
     if ( !IS_NPC(ch) && ch->level >= LEVEL_IMMORTAL )
-	return 1000000;
+	return 3000000;
 
     if (!IS_NPC(ch) && ch->pcdata->num_remorts >= 5)
-        return 1000000;
+        return 3000000;
 
     if(IS_SET(ch->act2,ACT2_LYCANTH) )
       return carry_weight_base( ch ) * remort_carry_multiplier( ch );

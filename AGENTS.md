@@ -9854,3 +9854,6 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
 ## Pre-Hero dungeon QP leaks & consumable drop tuning (2026-12-15)
 - `src/dungeon.c` (`dungeon_award_kill`, `dungeon_floor_clear`, `dungeon_pay_guardian_below50`, `dungeon_on_death`): `m->floor_levels[f]` now includes `rested / cost` so rested dungeon levels earn full pre-Hero QP, and slaying a non-boss floor's guardian before 75% trash clear pays any unpaid `floor_levels[f]` QP and zeroes it so a later 75% clear only pays for additional kills (no double-pay).
 - `area/dungeon/tuning.dat`, `wiki/dungeon-design.md`, `src/dungeon_loot.c` (`dl_roll_consumable`), `tests/test_dungeon_draughts_regen.py`: trimmed `loot.trash.extra consumable` from `45` → `28` and reweighted rolls to 4% plain sight, 4% second wind, 50% healing draught, 42% mana draught.
+
+## Tripled player item and encumbrance limits (2026-12-15)
+- `src/handler.c` (`can_carry_n`, `carry_weight_base`, `can_carry_w`): tripled item carry count and encumbrance limits for all players across the board (3x multiplier on mortal/lycanth formulas, `3000` items / `3000000` weight for 5+ remorts and immortals; NPC limits unchanged; `carry_n_override`/`carry_w_override` still take precedence when set).
