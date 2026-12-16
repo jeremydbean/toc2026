@@ -2,7 +2,7 @@
 Name Trentlin~
 Id   18408
 Serial 16564030
-LogO 1797386913
+LogO 1797386967
 Vers 4
 Prom < %h/%H hp %m/%M mana %v/%V mv>%c~
 Race dwarf~
@@ -25,7 +25,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 54
-Plyd 168494
+Plyd 168548
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 2 0
@@ -59,17 +59,17 @@ Legacy 1 'third attack'
 LegacyFlags 0 1
 Note 1795363297
 StashMax 150
-SkillDamage 714 207 54
-MeleeRatio 890 198
+SkillDamage 734 209 54
+MeleeRatio 1029 200
 HyruleSecrets 67108864
 Scro 22
 Room 39800
 Dungeon 45 1797387921 20802 16 0
 DRenown 4 4 0 20802 4 0 0 0 0 20803 2972 0 3 3 0 6 1 0 1 6 0 10 1 0 cave
-HMV  820 971 1091 2544 413 517
+HMV  795 971 976 2544 378 517
 NewGold 8773
 NewPlat 7192
-NewCopp 211
+NewCopp 425
 NewSilv 61
 BankCP 16217162701
 IntTime 1797361212
@@ -78,7 +78,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1502
+AchKills 1504
 AchQuests 202
 AchDeaths 12
 AchExplore 511
@@ -262,8 +262,8 @@ AchSet explored-areas 816483883 ~
 AchSet bestiary-slain 600 616 618 704 706-707 709 712 721 726 730 749 917-918 1014-1020 1304 1326 1503 1710 2005 2008 2101-2102 2107 2201 2226 2242 2319 2324-2325 2431 2435 2442 2806 2910 3501 3505 3706 3709-3710 3712-3713 3720 3738 4102 4151 4458-4459 4470-4471 5009 5106-5109 5201 5303 5321 5324 5602 5607 5610 5619-5620 5624-5628 5701-5702 5711 5720-5721 5726 6100-6103 6116 6301-6302 6305 6308 6310 6517 6601-6605 7002 7200 7505 7518 8301 8906 9101 9103-9104 9201 9302 9401 9405 9533 9542 9545 9548 9592 10000-10001 10005-10006 10012 10017 10028 10035 10038 11000-11001 11003-11005 11008-11015 12009 13011 13204 13206 13215 13238 13241 14012 14016 14018 15006 15014 15022 16006-16011 17001 17003 17005 17100 17105 17109 17112 17702 17705 18011 18210 19106 20100 20501 20503 20508 20519 20537 20543 20560 20568-20569 20573 20579 20581 20584 20591 24112 24114-24115 24300 24302 24309 25108 25200-25201 25208-25209 25213-25214 28004 28008 28103 28112 28114 29012-29013 29015 29017 29019 29021-29029 29031-29032 29201-29212 29214-29216 29218-29219 29232 29350 29355 29407 29502 29910 30218 30222-30223 30305 30309 30314 30316 31032 31035 31110 31112 31114-31116 31118 31120 31126 31132 31134-31135 31140-31141 31146 31155 31158 31184 31194 31202 31215 31218 32000-32001 32008 32010 32016 32021 32026 32065 32068 32084 32096 32105 32108 32121 32126 32157 32212-32213 32222 32353 32364 32366 ~
 AchSet bestiary-seen 600 616 618 704 706-707 709 712 721 726 730 749 911 917-919 1014-1020 1303-1304 1326 1503 1710 2005 2008 2101-2102 2107 2201 2223 2226 2242 2319 2324-2325 2431 2435 2442 2806 2910 3501 3505 3706 3709-3710 3712-3713 3720 3738 4102 4151 4444 4458-4459 4468 4470-4471 4801 5009 5106-5109 5201 5303 5321 5324 5602 5606-5607 5609-5610 5619-5621 5623-5628 5701-5702 5711 5720-5721 5726 6100-6103 6112 6116 6301-6302 6305 6308 6310 6517 6601-6605 7002 7200 7505 7507 7518 8301 8700 8906 9101 9103-9104 9201 9302 9401 9405 9533 9542 9545 9548 9592 10000-10001 10005-10006 10012 10017 10028 10035 10038 11000-11005 11008-11015 12009 13011 13204 13206 13212 13215 13238 13241 14012 14016 14018 15005-15007 15014 15022 16000 16003 16006-16011 16013 17000-17001 17003 17005 17008 17100 17105 17109 17112 17702 17705 17713 18008 18011 18210 19106 20100 20115 20501 20503 20508 20519 20537 20543 20560 20568-20569 20573 20579 20581 20584 20591 24101 24103 24112 24114-24115 24300 24302 24309 24318 25008 25108 25200-25201 25208-25209 25213-25214 28004 28008 28015 28103 28112 28114 29012-29013 29015 29017 29019-29029 29031-29032 29201-29212 29214-29216 29218-29219 29232 29350 29355 29407 29502 29910 30218 30222-30223 30305 30309 30314 30316 31032 31035 31088 31110 31112 31114-31116 31118 31120 31126 31132 31134-31135 31140-31141 31146 31155 31158 31184 31194 31202 31215 31218 32000-32001 32008 32010 32016 32021 32026 32065 32068 32084 32096 32105 32108 32121 32126 32157 32178 32188 32212-32213 32222 32275 32353 32355 32364 32366 ~
 AchSet bestiary-holiday 102435 102442 104470-104471 129910 ~
-LastOut  1797386913
-Rested 36890 0
+LastOut  1797386967
+Rested 36638 0
 Daily 18 20767 0 2 20754
 SesLogin 1797301975
 SesDur   302
@@ -276,10 +276,9 @@ SesQuest 0
 QuestPnts 983
 QuestStrk 1
 CasinoLost 4
-Exp  173943
+Exp  174447
 Act  204
-AfBy 3678908
-AfBy2 4106
+AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -312,11 +311,11 @@ Tutorial 0 1081868
 HeraldPamphlet 1
 Save  -4
 Alig  517
-Hit   80
-Dam   113
-ACs -252 -247 -254 -188
+Hit   49
+Dam   75
+ACs -187 -182 -189 -123
 Attr 20 16 18 16 21 10
-AMod 23 18 21 26 15 0
+AMod 4 3 6 7 0 0
 Pass $6$.808cgji7QIUzoJ7$Zy2xilRdk0vvHU4rrd0CVHdxABbs7dL5bmyXqKn8n2aZ1C7aLW/Tl2aSSUESUXIbRJtcpaNg8bKIYD6zekaOC0~
 Titl  the Knight of the Castle~
 Pnts 2540
@@ -361,43 +360,7 @@ Sk 20 'heroism'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'steel fist'  54   4  13  19          0          0
-AffD 'shield'   0   0 -20  17          0          0
-AffD 'armor'  63   0 -20  17          0          0
-AffD 'sanctuary'  63   0   0   0        128          0
-AffD 'haste'  63   0   4   2    2097152          0
-AffD 'pass door'  66   0   0   0    1048576          0
-AffD 'protection evil'  68   0   0   0       8192          0
-AffD 'fire shield'  64   0   0   0          0          8
-AffD 'divine protection'  67   0   0   0          0       4096
-AffD 'giant strength'  62   0   4   1          0          0
-AffD 'frenzy'  65   0  11  18          0          0
-AffD 'frenzy'  62   0  11  19          0          0
-AffD 'frenzy'  59   0 110  17          0          0
-AffD 'detect invis'  64   0   0   0          8          0
-AffD 'detect hidden'  66   0   0   0         32          0
-AffD 'detect magic'  65   0   0   0         16          0
-AffD 'detect good'  61   0   0   0          0          2
-AffD 'detect evil'  64   0   0   0          4          0
-AffD 'power gloves'  64   0   7  19          0          0
-AffD 'shroud'  63   0 -35  17          0          0
-AffD 'empower'  48   0   0   0          0          0
-AffD 'sanctuary'  48   0   0   0        128          0
-AffD 'haste'  45   0   4   2    2097152          0
-AffD 'fly'  44   0   0   0     524288          0
-AffD 'pass door'  47   0   0   0    1048576          0
-AffD 'protection evil'  47   0   0   0       8192          0
-AffD 'fire shield'  48   0   0   0          0          8
-AffD 'divine protection'  51   0   0   0          0       4096
-AffD 'giant strength'  45   0  15   1          0          0
-AffD 'empower'  47   0  15   3          0          0
-AffD 'empower'  46   0  15   4          0          0
-AffD 'empower'  45   0  11   2          0          0
-AffD 'empower'  51   0  15   5          0          0
-AffD 'empower'  48   0  20  18          0          0
-AffD 'empower'  48   0  20  19          0          0
-AffD 'empower'  48   0 -100  17          0          0
-AffD 'empower'  45   0  50  16          0          0
+AffD 'steel fist'  54   3  13  19          0          0
 End
 
 #O
@@ -1200,6 +1163,39 @@ ExDe superior girdle ox magic provenance~ a Superior girdle of the Ox, item leve
 Quality: magic; made for a monk.
 Found by Trentlin on floor 1 of The Molten Holds (run 45), 2026-12-16; serial 1797386721001.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name moth-eaten cloak junk~
+ShD  a Moth-eaten cloak~
+Desc A Moth-eaten cloak lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe moth-eaten cloak junk provenance~ a Moth-eaten cloak, item level 54.
+Quality: junk; made for a monk.
+Found by Trentlin on floor 1 of The Molten Holds (run 45), 2026-12-16; serial 1797386925000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH

@@ -37734,3 +37734,14 @@
 1797386940	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	west		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
 1797386941	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	kill	f	A Dwarven Miner dodges your attack. // Your punch === OBLITERATES === A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
 1797386944	cmd	Trentlin	54	40012	dungeon.are	fighting	80	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury scratches A Dwarven Miner. // Your crackling fists of fury decimates A Dwarven Miner!	-	+
+1797386950	coin	Trentlin	54	40012	dungeon.are	+1	loot	autogold	corpse of A Dwarven Miner	23496899120
+1797386950	cmd	Trentlin	54	40012	dungeon.are	fighting	80	1	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury *** DEVASTATES *** A Dwarven Miner! // A Dwarven Miner is DEAD!!	-	+
+1797386957	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	look	in co	Corpse of A Dwarven Miner contains: //      a draught of deep healing	-	-
+1797386960	got	Trentlin	54	40012	dungeon.are	39837	a draught of deep healing	potion	54	7300854	get	corpse of A Dwarven Miner
+1797386960	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	get	all co	You get a draught of deep healing from corpse of A Dwarven Miner.	-	-
+1797386961	coin	Trentlin	54	40012	dungeon.are	+106	loot	sacrifice	-	23496899226
+1797386961	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	sacrifice	co	The Gods give you 106 copper coins for your sacrifice.	-	-
+1797386961	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	look		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1797386963	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	look	in ches	It is closed.	-	-
+1797386965	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	open	ches	As you touch an old chest, its lid splits into a fanged maw -- it is a mimic! // You dodge a mimic's attack.	-	-
+1797386967	cmd	Trentlin	54	40012	dungeon.are	fighting	81	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury mauls a mimic. // Your blazing fists of fury *** DEVASTATES *** a mimic!	-	+
