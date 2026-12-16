@@ -36333,3 +36333,30 @@
 1797384131	cmd	DaBot	34	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches A Goblin Alchemist. [-2]	-	-
 1797384134	cmd	DaBot	34	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** A Goblin Alchemist! [-69]	-	-
 1797384136	cmd	DaBot	34	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** A Goblin Alchemist! [-63]	-	-
+1797384139	cmd	DaBot	34	40048	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell MANGLES A Goblin Alchemist! [-55]	-	-
+1797384142	coin	DaBot	34	40048	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	54654033
+1797384142	coin	DaBot	34	40048	dungeon.are	+70	loot	(violence)	corpse of A Goblin Alchemist	54654103
+1797384142	cmd	DaBot	34	40048	dungeon.are	standing	95	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797384142	cmd	DaBot	34	40048	dungeon.are	standing	95	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 33 (20/22 cleared), 126 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3678 experience, 0 quest points.	-	+
+1797384143	got	DaBot	34	40048	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797384143	cmd	DaBot	34	40048	dungeon.are	standing	95	0	-	get	key	You get a tarnished vault key.	-	-
+1797384144	cmd	DaBot	34	40049	dungeon.are	standing	95	0	-	south		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797384146	cmd	DaBot	34	40049	dungeon.are	standing	95	0	-	kill	foe	Your pound MASSACRES The giant rock snake! [-50] // The giant rock snake parries your attack. // Your pound MUTILATES The giant rock snake! [-39]	-	+
+1797384148	cmd	DaBot	34	40049	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell MASSACRES The giant rock snake! [-49]	-	-
+1797384151	cmd	DaBot	34	40049	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell maims The giant rock snake! [-35]	-	-
+1797384154	cmd	DaBot	34	40049	dungeon.are	fighting	98	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384157	cmd	DaBot	34	40049	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits The giant rock snake. [-11]	-	-
+1797384160	cmd	DaBot	34	40049	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell mauls The giant rock snake. [-21]	-	-
+1797384163	got	DaBot	34	40049	dungeon.are	39826	Keen sabatons of Valhalla	armor	34	1040808	autoloot	corpse of The giant rock snake
+1797384163	got	DaBot	34	40049	dungeon.are	39837	a strong healing draught	potion	34	260202	autoloot	corpse of The giant rock snake
+1797384163	coin	DaBot	34	40049	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	54654104
+1797384163	coin	DaBot	34	40049	dungeon.are	+70	loot	(violence)	corpse of The giant rock snake	54654174
+1797384163	cmd	DaBot	34	40049	dungeon.are	standing	90	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 33 (21/22 cleared), 126 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3778 experience, 0 quest points.	-	+
+1797384164	cmd	DaBot	34	40050	dungeon.are	standing	90	0	-	west		A shaft going down //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.  A black shaft drops away into	-	+
+1797384165	cmd	DaBot	34	40050	dungeon.are	standing	90	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ Velka the Gaunt! [-95]	-	-
+1797384168	cmd	DaBot	34	40050	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell mauls Velka the Gaunt. [-22]	-	-
+1797384171	cmd	DaBot	34	40050	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell hits Velka the Gaunt. [-11]	-	-
+1797384174	cmd	DaBot	34	40050	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell MUTILATES Velka the Gaunt! [-39]	-	-
+1797384176	cmd	DaBot	34	40050	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell hits Velka the Gaunt. [-10]	-	-
+1797384179	cmd	DaBot	34	40050	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS Velka the Gaunt! [-45]	-	-
+1797384183	cmd	DaBot	34	40050	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes Velka the Gaunt. [-7]	-	-
