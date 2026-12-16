@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797451676
+LogO 1797451725
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 74219
+Plyd 74268
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 15 1000 53
-MeleeRatio 2325 1000
+SkillDamage 14 1000 53
+MeleeRatio 2262 1000
 Scro 22
 Room 39800
 Dungeon 70 1797451932 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
-HMV  1337 1337 8 2102 412 412
+HMV  1263 1337 11 2102 412 412
 NewGold 2949
 NewPlat 10685
-NewCopp 4496
+NewCopp 4604
 NewSilv 55
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2045
+AchKills 2046
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -137,7 +137,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 28
-AchCount dungeon-floors 67
+AchCount dungeon-floors 68
 AchCount dungeon-bosses 28
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797451676
+LastOut  1797451725
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  137678
+Exp  137995
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  51   3   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  51  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -11143,6 +11143,24 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe fine sash common provenance~ a Fine sash, item level 53.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451702000.
+~
 End
 
 #END

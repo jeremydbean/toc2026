@@ -54327,3 +54327,17 @@
 1797451603	cmd	DaBot	53	40238	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (16/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5386 experience, 0 quest points.	-	+
 1797451604	cmd	DaBot	53	40239	dungeon.are	standing	100	0	-	south		A stair going down //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.  Worn steps lead down into deeper, colder water.	-	+
 1797451605	cmd	DaBot	53	40239	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> Korvath the Black Warden! [-158] // Your slash === OBLITERATES === Korvath the Black Warden! [-146] // Korvath the Black Warden dodges your attack.	-	-
+1797451702	got	DaBot	53	40239	dungeon.are	39831	a Fine sash	armor	53	14331306	autoloot	corpse of Korvath the Black Warden
+1797451702	coin	DaBot	53	40239	dungeon.are	+2	loot	autoloot	corpse of Korvath the Black Warden	10714499998
+1797451702	coin	DaBot	53	40239	dungeon.are	+106	loot	(violence)	corpse of Korvath the Black Warden	10714500104
+1797451702	cmd	DaBot	53	40239	dungeon.are	standing	99	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (17/17 cleared), 104 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 5703 experience, 0 quest points.	-	+
+1797451703	cmd	DaBot	53	40250	dungeon.are	standing	99	1	-	down		Found for you: a Champion's whip. // Not an upgrade: -8% damage per round over Emberbite, a shortsword. // Found for you: a Sturdy kite shield.	-	+
+1797451704	cmd	DaBot	53	40250	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797451706	cmd	DaBot	53	40251	dungeon.are	standing	99	0	-	north		A barnacled stair landing //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.	-	+
+1797451713	cmd	DaBot	53	40251	dungeon.are	fighting	90	0	fight	kill	foe	You do the best you can!	-	-
+1797451729	got	DaBot	53	40251	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the undead captain
+1797451729	coin	DaBot	53	40251	dungeon.are	+2	loot	autoloot	corpse of the undead captain	10714500106
+1797451729	coin	DaBot	53	40251	dungeon.are	+104	loot	(violence)	corpse of the undead captain	10714500210
+1797451729	cmd	DaBot	53	40251	dungeon.are	standing	95	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (1/22 cleared), 104 min left. // Below waits Oszrel Voice of the Deep Tide: Vampiric. // This run: +0.3 levels (cap 0), 5811 experience, 0 quest points.	-	+
+1797451731	got	DaBot	53	40251	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797451731	cmd	DaBot	53	40251	dungeon.are	standing	95	0	-	get	key	You get a tarnished vault key.	-	-
