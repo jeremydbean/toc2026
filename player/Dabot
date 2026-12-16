@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797438960
+LogO 1797439030
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 61503
+Plyd 61573
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2624 1000
+MeleeRatio 2373 1000
 Scro 22
 Room 39800
 Dungeon 60 1797439421 20803 1073 889
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 1
-HMV  1243 1253 17 1995 394 394
-NewGold 1415
+HMV  1222 1253 23 1995 394 394
+NewGold 8175
 NewPlat 6472
-NewCopp 4914
+NewCopp 5414
 NewSilv 57
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1493
+AchKills 1498
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797438960
+LastOut  1797439030
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,8 +271,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  46  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  46  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -8269,6 +8269,40 @@ Val  7 7 7 7 0
 ExDe fine sandals common provenance~ Fine sandals, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Starless Reach (run 60), 2026-12-16; serial 1797438956000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name champions amulet magic~
+ShD  a Champion's amulet~
+Desc A Champion's amulet lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe champions amulet magic provenance~ a Champion's amulet, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Starless Reach (run 60), 2026-12-16; serial 1797439022000.
 ~
 End
 
