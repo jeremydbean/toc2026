@@ -47613,3 +47613,12 @@
 1797434199	cmd	DaBot	50	39800	dungeon.are	standing	92	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
 1797434200	cmd	DaBot	50	39800	dungeon.are	standing	92	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6587/7000 quest points (94%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1797434202	cmd	DaBot	50	40000	dungeon.are	standing	92	8	-	dungeon	start	Found for you: a Stout belt. // About the same as a sash of Draga. // Hollis Vane unlocks the grille.  "The Deepforge of Khazrun," he says.	-	+
+1797434205	cmd	DaBot	50	40000	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797434207	cmd	DaBot	50	40001	dungeon.are	standing	92	0	-	east		A forge-lit corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797434208	cmd	DaBot	50	40001	dungeon.are	standing	92	0	-	kill	foe	A blacksmith parries your attack. // Your slash misses a blacksmith. [-0] // Your slash maims a blacksmith! [-34]	-	-
+1797434217	got	DaBot	50	40001	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a blacksmith
+1797434217	coin	DaBot	50	40001	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	5421426530
+1797434217	coin	DaBot	50	40001	dungeon.are	+92	loot	(violence)	corpse of a blacksmith	5421426622
+1797434217	cmd	DaBot	50	40001	dungeon.are	standing	92	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (1/17 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797434218	cmd	DaBot	50	40004	dungeon.are	standing	92	0	-	east		A quenching hall //   The air is hot and dry and tastes of iron and old coal smoke.  Coal dust // lies thick on every ledge, printed with heavy boots.	-	+
+1797434219	cmd	DaBot	50	40004	dungeon.are	standing	92	0	-	kill	foe	A Soot Gargoyle parries your attack. // Your slash *** DEMOLISHES *** A Soot Gargoyle! [-59] // Your slash ^^^ DESTROYS ^^^ A Soot Gargoyle! [-81]	-	+
