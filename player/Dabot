@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797444550
+LogO 1797444614
 Vers 4
 Prom ~
 Race human~
@@ -26,18 +26,18 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 67093
+Plyd 67157
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 50
-MeleeRatio 2459 1000
+SkillDamage 11 1000 50
+MeleeRatio 2401 1000
 Scro 22
 Room 39800
-Dungeon 65 1797445551 20803 1493 817
+Dungeon 65 1797445551 20803 1509 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 11
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1284 1284 26 1995 394 394
+HMV  1284 1284 7 1995 394 394
 NewGold 79
 NewPlat 9211
-NewCopp 1867
+NewCopp 1969
 NewSilv 65
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1775
+AchKills 1776
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -135,7 +135,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
 AchCount dungeon-runs 23
-AchCount dungeon-floors 62
+AchCount dungeon-floors 63
 AchCount dungeon-bosses 23
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797444550
+LastOut  1797444614
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -156,7 +156,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7114
+QuestPnts 7122
 Exp  100109
 Act  66812
 AfBy 2621568
@@ -205,7 +205,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -273,8 +273,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  49   7   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  49  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -9569,6 +9569,24 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound coif common~
+ShD  a Sound coif~
+Desc A Sound coif lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe sound coif common provenance~ a Sound coif, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Between (run 65), 2026-12-16; serial 1797444608000.
+~
 End
 
 #END

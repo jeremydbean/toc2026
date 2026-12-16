@@ -51852,3 +51852,13 @@
 1797444546	cmd	DaBot	50	40024	dungeon.are	standing	100	0	-	west		A stair of floating stones //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.  Stepping stones	-	+
 1797444548	cmd	DaBot	50	40024	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Ragnor the Black Warden! [-111] // Your slash <<< ERADICATES >>> Ragnor the Black Warden! [-199] // Your slash >>> ANNIHILATES <<< Ragnor the Black Warden! [-205]	-	+
 1797444552	cmd	DaBot	50	40024	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Ragnor the Black Warden! [-63]	-	-
+1797444608	got	DaBot	50	40024	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ragnor the Black Warden
+1797444608	got	DaBot	50	40024	dungeon.are	39824	a Sound coif	armor	50	13520100	autoloot	corpse of Ragnor the Black Warden
+1797444608	coin	DaBot	50	40024	dungeon.are	+2	loot	autoloot	corpse of Ragnor the Black Warden	9211798369
+1797444608	coin	DaBot	50	40024	dungeon.are	+100	loot	(violence)	corpse of Ragnor the Black Warden	9211798469
+1797444609	cmd	DaBot	50	40024	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 50 (20/20 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797444610	cmd	DaBot	50	40030	dungeon.are	standing	100	1	-	down		Found for you: a Superior ring of the Boar. // Not an upgrade: -2% damage per round over Thornloop, a band. // Found for you: the Starless greaves.	-	+
+1797444611	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797444612	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	east		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.  This is	-	+
+1797444614	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   Something vast moves in the black beyond the edge, and is gone.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797444615	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Night Gaunt! [-83] // Your slash >>> ANNIHILATES <<< A Night Gaunt! [-209] // Your slash <<< ERADICATES >>> A Night Gaunt! [-181]	-	-
