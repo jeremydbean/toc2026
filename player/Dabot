@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797456792
+LogO 1797456848
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 79335
+Plyd 79391
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2354 1000
+MeleeRatio 2242 1000
 Scro 22
 Room 39800
 Dungeon 74 1797457553 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  1405 1442 17 2137 418 418
+HMV  1420 1442 20 2137 418 418
 NewGold 2938
 NewPlat 12226
-NewCopp 2372
+NewCopp 2684
 NewSilv 92
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2272
+AchKills 2275
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797456792
+LastOut  1797456848
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -199,7 +199,7 @@ Save  -15
 Alig  -1000
 Hit   20
 Dam   80
-ACs 27 27 27 27
+ACs 28 28 28 28
 Attr 13 13 13 13 13 9
 AMod 29 10 10 9 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  51  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  51  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -8315,10 +8315,10 @@ ExtF 64
 Wear 11
 Lev  50
 Cost 54080400
-Cond 90
+Cond 80
 Repd 1
-ArmorLost 1 1 1 1
-Val  7 7 7 7 0
+ArmorLost 2 2 2 2
+Val  6 6 6 6 0
 AffD 'socket' 136 -1 -2 24 0 0
 AffD 'socket' 36 -1 -4 17 0 0
 Affect -1 50 -1 1 5 0 0
@@ -12482,6 +12482,71 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sound vambraces common provenance~ Sound vambraces, item level 54.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Echoing Deep (run 74), 2026-12-16; serial 1797456775000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name grim belt magic~
+ShD  a Grim belt~
+Desc A Grim belt lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+Affect -1 54 -1 3 19 0 0
+ExDe grim belt magic provenance~ a Grim belt, item level 54.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Echoing Deep (run 74), 2026-12-16; serial 1797456832000.
 ~
 End
 
