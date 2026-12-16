@@ -45191,3 +45191,6 @@
 1797407970	coin	DaBot	50	40012	dungeon.are	+94	loot	(violence)	corpse of a morkoth	2642996704
 1797407971	cmd	DaBot	50	40012	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (11/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797407972	cmd	DaBot	50	40012	dungeon.are	standing	98	0	-	recite	sight 'bloodguard sleeves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +23 hp. // Bloodguard sleeves	-	+
+1797407979	cmd	DaBot	50	40012	dungeon.are	standing	98	0	-	compare	'bloodguard sleeves'	A) Bloodguard sleeves -- Rare, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797407979	cmd	DaBot	50	40020	dungeon.are	standing	98	0	-	north		A barnacled stair landing //   Shells crunch underfoot among the bones of drowned things.  The water // here is very still and very black.	-	+
+1797407981	cmd	DaBot	50	40020	dungeon.are	standing	98	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a lacedon! [-115] // Your slash MUTILATES a lacedon! [-39] // A lacedon dodges your attack.	-	+
