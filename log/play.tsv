@@ -52009,3 +52009,23 @@
 1797444902	cmd	DaBot	51	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797444904	cmd	DaBot	51	40064	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  Light bends around // the corners of the room and pools on the ceiling.	-	+
 1797444905	cmd	DaBot	51	40064	dungeon.are	standing	100	1	-	kill	foe	Your slash MUTILATES The Guardian! [-40] // Your slash <<< ERADICATES >>> The Guardian! [-179] // Your slash *** DEMOLISHES *** The Guardian! [-59]	-	+
+1797444912	coin	DaBot	51	40064	dungeon.are	+2	loot	autoloot	corpse of The Guardian	9211800627
+1797444912	coin	DaBot	51	40064	dungeon.are	+98	loot	(violence)	corpse of The Guardian	9211800725
+1797444912	cmd	DaBot	51	40064	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 51 (1/24 cleared), 111 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797444913	cmd	DaBot	51	40068	dungeon.are	standing	99	0	-	east		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1797444914	cmd	DaBot	51	40068	dungeon.are	standing	99	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the lost soul! [-88] // Your slash === OBLITERATES === the lost soul! [-140] // The lost soul dodges your attack.	-	-
+1797444924	got	DaBot	51	40068	dungeon.are	39825	legguards of Branani	armor	51	27581004	autoloot	corpse of the lost soul
+1797444924	coin	DaBot	51	40068	dungeon.are	+2	loot	autoloot	corpse of the lost soul	9211800727
+1797444924	coin	DaBot	51	40068	dungeon.are	+98	loot	(violence)	corpse of the lost soul	9211800825
+1797444924	cmd	DaBot	51	40068	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 51 (2/24 cleared), 111 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797444925	cmd	DaBot	51	40069	dungeon.are	standing	98	0	-	east		A room that folds in on itself //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797444926	cmd	DaBot	51	40069	dungeon.are	standing	98	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797444928	cmd	DaBot	51	40069	dungeon.are	standing	98	1	-	kill	foe	Your slash === OBLITERATES === An ominous mummy! [-148] // An ominous mummy parries your attack. // An ominous mummy dodges your attack.	-	-
+1797444936	got	DaBot	51	40069	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An ominous mummy
+1797444936	coin	DaBot	51	40069	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	9211800827
+1797444936	coin	DaBot	51	40069	dungeon.are	+96	loot	(violence)	corpse of An ominous mummy	9211800923
+1797444936	cmd	DaBot	51	40069	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 51 (3/24 cleared), 111 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797444937	cmd	DaBot	51	40069	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The Astral Guardian! [-83] // The Astral Guardian parries your attack. // The Astral Guardian parries your attack.	-	-
+1797444948	got	DaBot	51	40069	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of The Astral Guardian
+1797444948	coin	DaBot	51	40069	dungeon.are	+2	loot	autoloot	corpse of The Astral Guardian	9211800925
+1797444948	coin	DaBot	51	40069	dungeon.are	+94	loot	(violence)	corpse of The Astral Guardian	9211801019

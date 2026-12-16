@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797444901
+LogO 1797444942
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 67444
+Plyd 67485
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 51
-MeleeRatio 2415 1000
+MeleeRatio 2375 1000
 Scro 22
 Room 39800
 Dungeon 65 1797445551 20803 1531 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1298 1298 8 2030 400 400
+HMV  1298 1298 11 2030 400 400
 NewGold 79
 NewPlat 9211
-NewCopp 4125
+NewCopp 4423
 NewSilv 65
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1798
+AchKills 1801
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797444901
+LastOut  1797444942
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -157,7 +157,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 133
-Exp  102271
+Exp  102571
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -273,8 +273,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  48  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  48  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -9812,6 +9812,36 @@ ExDe grim robe valhalla magic provenance~ a Grim robe of Valhalla, item level 51
 Quality: magic; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Between (run 65), 2026-12-16; serial 1797444900000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name legguards branani magic~
+ShD  legguards of Branani~
+Desc Legguards of Branani lie here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 -3 24 0 0
+ExDe legguards branani magic provenance~ legguards of Branani, item level 51.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Between (run 65), 2026-12-16; serial 1797444924000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
