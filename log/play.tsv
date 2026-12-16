@@ -57642,3 +57642,16 @@
 1797463020	cmd	DaBot	14	40068	dungeon.are	standing	86	0	-	west		A soot-blackened gallery //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
 1797463021	cmd	DaBot	14	40069	dungeon.are	standing	86	0	-	north		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
 1797463022	cmd	DaBot	14	40069	dungeon.are	standing	86	0	-	backstab	foe	Your backstab injures the gnome guard. [-16] // Your backstab hits the gnome guard. [-9] // Your backstab scratches the gnome guard. [-1]	-	-
+1797463036	coin	DaBot	14	40069	dungeon.are	+2	loot	autoloot	corpse of the gnome guard	12664987559
+1797463036	coin	DaBot	14	40069	dungeon.are	+26	loot	(violence)	corpse of the gnome guard	12664987585
+1797463037	cmd	DaBot	14	40069	dungeon.are	standing	87	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (2/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463038	cmd	DaBot	14	40078	dungeon.are	standing	87	0	-	east		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797463039	got	DaBot	14	40078	dungeon.are	39832	a Sound bracer	armor	14	71456	autoloot	corpse of a tiny elemental
+1797463039	coin	DaBot	14	40078	dungeon.are	+2	loot	autoloot	corpse of a tiny elemental	12664987587
+1797463039	coin	DaBot	14	40078	dungeon.are	+22	loot	backstab	corpse of a tiny elemental	12664987609
+1797463039	cmd	DaBot	14	40078	dungeon.are	standing	87	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a tiny elemental instantly!  *FATALITY* // You receive 100 experience points. // You hear a tiny elemental's death cry.	-	+
+1797463041	cmd	DaBot	14	40078	dungeon.are	standing	87	0	-	open	chest	It's locked.	-	-
+1797463041	cmd	DaBot	14	40078	dungeon.are	standing	87	0	-	get	all chest	The chest is closed.	-	-
+1797463042	cmd	DaBot	14	40069	dungeon.are	standing	87	0	-	west		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797463043	cmd	DaBot	14	40066	dungeon.are	standing	87	0	-	west		A chamber of silent bellows //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Bellows the size of a house sag against the wall, their leather	-	+
+1797463044	cmd	DaBot	14	40066	dungeon.are	standing	87	0	-	backstab	foe	Your backstab grazes a medium elemental. [-7] // Your backstab hits a medium elemental. [-9] // Your backstab decimates a medium elemental! [-28]	-	-
