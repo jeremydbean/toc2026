@@ -45644,3 +45644,18 @@
 1797428659	coin	DaBot	50	40041	dungeon.are	+1	loot	autoloot	corpse of A Soot Gargoyle	2981001402
 1797428659	coin	DaBot	50	40041	dungeon.are	+94	loot	(violence)	corpse of A Soot Gargoyle	2981001496
 1797428659	cmd	DaBot	50	40041	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (10/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797428660	cmd	DaBot	50	40042	dungeon.are	standing	100	0	-	west		A storeroom of rusted ingots //   The air is hot and dry and tastes of iron and old coal smoke.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797428662	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	west		A collapsed smelting room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1797428663	cmd	DaBot	50	40042	dungeon.are	standing	100	0	-	east		A storeroom of rusted ingots //   The air is hot and dry and tastes of iron and old coal smoke.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797428664	cmd	DaBot	50	40042	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797428666	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	west		A collapsed smelting room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1797428667	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797428669	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Guard parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! [-94] // Your slash <<< ERADICATES >>> A Dwarven Guard! [-158]	-	+
+1797428677	got	DaBot	50	40043	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Dwarven Guard
+1797428677	coin	DaBot	50	40043	dungeon.are	+13520000	loot	autoloot	corpse of A Dwarven Guard	2994521496
+1797428677	coin	DaBot	50	40043	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	2994521497
+1797428677	coin	DaBot	50	40043	dungeon.are	+92	loot	(violence)	corpse of A Dwarven Guard	2994521589
+1797428677	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (11/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797428678	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1797428680	cmd	DaBot	50	40044	dungeon.are	standing	100	0	-	west		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Statues // of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797428687	cmd	DaBot	50	40044	dungeon.are	fighting	90	0	fight	kill	foe	You do the best you can!	-	-
