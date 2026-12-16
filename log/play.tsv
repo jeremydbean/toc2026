@@ -49627,3 +49627,18 @@
 1797439067	cmd	DaBot	50	40258	dungeon.are	standing	97	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 50 (10/25 cleared), 106 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Vael the Eye Between Worlds: Fire Enchanted.	-	+
 1797439068	cmd	DaBot	50	40259	dungeon.are	standing	97	0	-	west		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
 1797439070	cmd	DaBot	50	40259	dungeon.are	standing	97	0	-	kill	foe	Your slash === OBLITERATES === The Astral Guardian! [-145] // Your slash ^^^ DESTROYS ^^^ The Astral Guardian! [-101] // Your slash <<< ERADICATES >>> The Astral Guardian! [-169]	-	-
+1797439073	coin	DaBot	50	40259	dungeon.are	+13520000	loot	autoloot	corpse of The Astral Guardian	6621361508
+1797439073	coin	DaBot	50	40259	dungeon.are	+2	loot	autoloot	corpse of The Astral Guardian	6621361510
+1797439073	coin	DaBot	50	40259	dungeon.are	+92	loot	(violence)	corpse of The Astral Guardian	6621361602
+1797439073	cmd	DaBot	50	40259	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 50 (11/25 cleared), 106 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Vael the Eye Between Worlds: Fire Enchanted.	-	+
+1797439074	cmd	DaBot	50	40260	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.  A faint draught	-	+
+1797439074	laid	-	0	0	-	2172	component	85	a vial of crushed tarrasque scale	15121	campus.are	scatter
+1797439076	cmd	DaBot	50	40260	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death wounds A Black Guardian. [-18]	-	-
+1797439082	got	DaBot	50	40260	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Black Guardian
+1797439082	coin	DaBot	50	40260	dungeon.are	+13520000	loot	autoloot	corpse of A Black Guardian	6634881602
+1797439082	coin	DaBot	50	40260	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	6634881604
+1797439082	coin	DaBot	50	40260	dungeon.are	+92	loot	(violence)	corpse of A Black Guardian	6634881696
+1797439082	cmd	DaBot	50	40260	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 50 (12/25 cleared), 106 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Vael the Eye Between Worlds: Fire Enchanted.	-	+
+1797439084	cmd	DaBot	50	40261	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797439085	cmd	DaBot	50	40261	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797439087	cmd	DaBot	50	40261	dungeon.are	standing	100	0	-	kill	foe	Your slash misses an animated vampire. [-0] // Your slash *** DEVASTATES *** an animated vampire! [-75] // An animated vampire parries your attack.	-	+
