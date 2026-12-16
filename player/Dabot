@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797446459
+LogO 1797446490
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 69002
+Plyd 69033
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -48,11 +48,11 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1282 1298 18 2030 400 400
-NewGold 63
-NewPlat 9484
-NewCopp 4157
-NewSilv 79
+HMV  1298 1298 22 2030 400 400
+NewGold 29
+NewPlat 9705
+NewCopp 89
+NewSilv 0
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -146,7 +146,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797446459
+LastOut  1797446490
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -187,7 +187,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 209
 Trai 3
 Tutorial 1 1894207
@@ -274,8 +274,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  47  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  47  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -9717,24 +9717,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name rusted kite shield junk~
-ShD  a Rusted kite shield~
-Desc A Rusted kite shield lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797445698000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -9750,45 +9732,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name moth-eaten shield junk~
-ShD  a Moth-eaten shield~
-Desc A Moth-eaten shield lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe moth-eaten shield junk provenance~ a Moth-eaten shield, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797445759000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name warding coif branani magic~
-ShD  a Warding coif of Branani~
-Desc A Warding coif of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-Affect -1 51 -1 -11 17 0 0
-Affect -1 51 -1 -3 24 0 0
-ExDe warding coif branani magic provenance~ a Warding coif of Branani, item level 51.
-Quality: magic; made for a cleric.
-Found by DaBot on floor 2 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797445848000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -9825,46 +9768,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound cape common provenance~ a Sound cape, item level 51.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797445888000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name stout legguards valhalla magic~
-ShD  Stout legguards of Valhalla~
-Desc Stout legguards of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 51 -1 2 19 0 0
-Affect -1 51 -1 2 18 0 0
-Affect -1 51 -1 31 13 0 0
-ExDe stout legguards valhalla magic provenance~ Stout legguards of Valhalla, item level 51.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797445900000.
-~
 End
 
 #O
@@ -9922,44 +9825,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name keen amulet magic~
-ShD  a Keen amulet~
-Desc A Keen amulet lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen amulet magic provenance~ a Keen amulet, item level 51.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446050000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name moth-eaten jerkin junk~
-ShD  a Moth-eaten jerkin~
-Desc A Moth-eaten jerkin lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten jerkin junk provenance~ a Moth-eaten jerkin, item level 51.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446059000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -9975,120 +9840,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name warding armband draga magic~
-ShD  a Warding armband of Draga~
-Desc A Warding armband of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 3 19 0 0
-Affect -1 51 -1 -6 17 0 0
-ExDe warding armband draga magic provenance~ a Warding armband of Draga, item level 51.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446116000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name cracked gloves junk~
-ShD  Cracked gloves~
-Desc Cracked gloves lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe cracked gloves junk provenance~ Cracked gloves, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446134000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten legguards junk~
-ShD  Moth-eaten legguards~
-Desc Moth-eaten legguards lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446260000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound hauberk common~
-ShD  a Sound hauberk~
-Desc A Sound hauberk lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound hauberk common provenance~ a Sound hauberk, item level 51.
-Quality: common; made for a cleric.
-Found by DaBot on floor 4 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446278000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -10113,21 +9864,42 @@ Repd 0
 End
 
 #O
-Vnum 39827
+Vnum 39837
 Nest 0
-Name sound gloves common~
-ShD  Sound gloves~
-Desc Sound gloves lie here.~
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  51
-Cost 13790502
+Cost 6895251
 Cond 100
 Repd 0
-Val  9 9 9 9 0
-ExDe sound gloves common provenance~ Sound gloves, item level 51.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446371000.
-~
+Val  51 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #O
@@ -10153,7 +9925,7 @@ Cost 55162008
 Cond 100
 Repd 0
 Val  5 5 8 3 0
-AffD 'socket' 318 -1 2 0 0 0
+Affect -1 51 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 51 -1 3 19 0 0

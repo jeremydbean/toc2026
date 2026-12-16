@@ -52438,3 +52438,31 @@
 1797446459	item	DaBot	51	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=71 cond=100 inside=0	dungeon
 1797446459	cmd	DaBot	51	39800	dungeon.are	standing	98	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797446459	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	cast	'identify' 'ashedge war axe'	Identifying it awakens a hidden power: +2 hit roll. // Ashedge, a war axe // Rare Axe                           Main hand	-	+
+1797446468	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'ashedge war axe'	A) Ashedge, a war axe -- Rare, item level 51 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446469	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'sound gloves'	A) Sound gloves -- Common, item level 51 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446469	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'sound hauberk'	A) a Sound hauberk -- Common, item level 51 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797446469	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten legguards'	A) Moth-eaten legguards -- Junk, item level 51 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446470	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'cracked gloves'	A) Cracked gloves -- Junk, item level 51 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446471	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'warding armband draga'	A) a Warding armband of Draga -- Magic, item level 51 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797446473	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten jerkin'	A) a Moth-eaten jerkin -- Junk, item level 51 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797446474	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'keen amulet'	A) a Keen amulet -- Magic, item level 51 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446476	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'stout legguards valhalla'	A) Stout legguards of Valhalla -- Magic, item level 51 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446478	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'warding coif branani'	A) a Warding coif of Branani -- Magic, item level 51 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797446479	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten shield'	A) a Moth-eaten shield -- Junk, item level 51 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446481	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'rusted kite shield'	A) a Rusted kite shield -- Junk, item level 51 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797446482	item	DaBot	51	39800	dungeon.are	39827	Sound gloves	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39823	a Sound hauberk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39825	Moth-eaten legguards	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39827	Cracked gloves	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39832	a Warding armband of Draga	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39823	a Moth-eaten jerkin	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39834	a Keen amulet	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39825	Stout legguards of Valhalla	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39830	a Sound cape	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39824	a Warding coif of Branani	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39829	a Moth-eaten shield	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	item	DaBot	51	39800	dungeon.are	39829	a Rusted kite shield	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797446482	coin	DaBot	51	39800	dungeon.are	+220648032	other	salvage	-	9705290089
+1797446482	cmd	DaBot	51	39800	dungeon.are	standing	98	5	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 220p 64g 80s 32c.	-	-
+1797446482	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	dungeon		You are not in a dungeon.  You may start another in 6 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
+1797446483	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
