@@ -56062,3 +56062,15 @@
 1797456834	cmd	DaBot	54	40200	dungeon.are	standing	98	0	-	south		A shaft going down //   A cold wind breathes out of a crack too narrow to follow.  Old bones lie // in a heap, cracked open for the marrow.  A black shaft drops away into	-	+
 1797456836	cmd	DaBot	54	40200	dungeon.are	standing	98	1	-	kill	foe	Urgal the Oathbound parries your attack. // Urgal the Oathbound parries your attack. // Your slash >>> ANNIHILATES <<< Urgal the Oathbound! [-217]	-	+
 1797456850	cmd	DaBot	54	40200	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES Urgal the Oathbound! [-50]	-	-
+1797456886	got	DaBot	54	40200	dungeon.are	39833	a ring of the Oak	armor	54	29203416	autoloot	corpse of Urgal the Oathbound
+1797456886	coin	DaBot	54	40200	dungeon.are	+2	loot	autoloot	corpse of Urgal the Oathbound	12255391886
+1797456886	coin	DaBot	54	40200	dungeon.are	+108	loot	(violence)	corpse of Urgal the Oathbound	12255391994
+1797456886	cmd	DaBot	54	40200	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 54 (10/21 cleared), 112 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is right here: go DOWN.	-	+
+1797456887	cmd	DaBot	54	40220	dungeon.are	standing	100	1	-	down		Found for you: a Keen amulet. // Not an upgrade: -3% damage per round over Duskcharm, an amulet. // Found for you: a Sturdy amulet.	-	+
+1797456888	cmd	DaBot	54	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797456890	cmd	DaBot	54	40221	dungeon.are	standing	100	0	-	north		A miners' shrine //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.  A cairn of pale stone left by	-	+
+1797456890	item	DaBot	54	40221	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797456890	item	DaBot	54	40221	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=74 cond=100 inside=0	obj_update
+1797456890	item	DaBot	54	40221	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797456891	cmd	DaBot	54	40221	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797456893	cmd	DaBot	54	40221	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-82] // Your slash ^^^ DESTROYS ^^^ An iron golem! [-113] // Your slash >>> ANNIHILATES <<< An iron golem! [-204]	-	+
