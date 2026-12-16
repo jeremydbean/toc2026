@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797384445
+LogO 1797384503
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 35
 Tru  70
-Plyd 27220
+Plyd 27278
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 341 471 35
-MeleeRatio 1726 471
+SkillDamage 307 474 35
+MeleeRatio 1777 474
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  520 549 722 1453 304 304
+HMV  549 549 766 1453 304 304
 NewGold 221
 NewPlat 54
-NewCopp 3122
+NewCopp 3329
 NewSilv 17
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 500
+AchKills 503
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -113,7 +113,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797384445
+LastOut  1797384503
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -125,7 +125,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3786
-Exp  70393
+Exp  70693
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 491 1453 304
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -240,8 +240,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  35   7   0   0        128          0
-AffD 'haste'  32   4   4   2    2097152          0
+AffD 'sanctuary'  35   6   0   0        128          0
+AffD 'haste'  32   3   4   2    2097152          0
 End
 
 #O
@@ -2649,6 +2649,66 @@ Val  10 10 10 10 0
 ExDe frayed breastplate junk provenance~ a Frayed breastplate, item level 35.
 Quality: junk; made for a necromancer.
 Found by DaBot on floor 3 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384442000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine amulet common~
+ShD  a Fine amulet~
+Desc A Fine amulet lies here.~
+Wear -1
+Lev  35
+Cost 535710
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe fine amulet common provenance~ a Fine amulet, item level 35.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384466000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  35
+Cost 267855
+Cond 100
+Repd 0
+Val  35 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name moth-eaten belt junk~
+ShD  a Moth-eaten belt~
+Desc A Moth-eaten belt lies here.~
+Wear -1
+Lev  35
+Cost 535710
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 35.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384496000.
 ~
 End
 

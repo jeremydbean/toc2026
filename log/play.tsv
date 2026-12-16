@@ -36536,3 +36536,16 @@
 1797384482	cmd	DaBot	35	40081	dungeon.are	standing	97	0	-	east		A treacherous passage //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.  The ledge here is undercut	-	+
 1797384482	cmd	DaBot	35	40081	dungeon.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
 1797384484	cmd	DaBot	35	40081	dungeon.are	standing	97	0	-	kill	foe	Your pound *** DEVASTATES *** The nasty, old troll! [-76] // Your pound MUTILATES The nasty, old troll! [-39] // Your pound *** DEMOLISHES *** The nasty, old troll! [-60]	-	+
+1797384486	cmd	DaBot	35	40081	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits The nasty, old troll. [-11]	-	-
+1797384489	cmd	DaBot	35	40081	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates The nasty, old troll! [-26]	-	-
+1797384492	cmd	DaBot	35	40081	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds The nasty, old troll. [-17]	-	-
+1797384495	cmd	DaBot	35	40081	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384496	got	DaBot	35	40081	dungeon.are	39831	a Moth-eaten belt	armor	35	535710	autoloot	corpse of The nasty, old troll
+1797384496	coin	DaBot	35	40081	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	56214959
+1797384496	coin	DaBot	35	40081	dungeon.are	+70	loot	(violence)	corpse of The nasty, old troll	56215029
+1797384497	cmd	DaBot	35	40081	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (11/24 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5167 experience, 225 quest points.	-	+
+1797384498	cmd	DaBot	35	40080	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A bat-haunted gallery //   Pale fungus glows faintly in the seams of the rock.  The floor is slick	-	+
+1797384499	cmd	DaBot	35	40080	dungeon.are	standing	100	0	-	kill	foe	Your pound DISEMBOWELS The giant rock snake! [-41] // Your pound MUTILATES The giant rock snake! [-39] // Your pound ^^^ DESTROYS ^^^ The giant rock snake! [-85]	-	-
+1797384502	cmd	DaBot	35	40080	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The giant rock snake! [-80]	-	-
+1797384505	cmd	DaBot	35	40080	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims The giant rock snake! [-33]	-	-
+1797384507	cmd	DaBot	35	40080	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell devastates The giant rock snake! [-29]	-	-
