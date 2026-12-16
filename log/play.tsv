@@ -35281,3 +35281,24 @@
 1797381244	got	DaBot	31	40262	dungeon.are	39823	a Cracked hauberk	armor	31	474486	autoloot	corpse of a wraith
 1797381244	coin	DaBot	31	40262	dungeon.are	+1	loot	autoloot	corpse of a wraith	30336699
 1797381244	coin	DaBot	31	40262	dungeon.are	+58	loot	(violence)	corpse of a wraith	30336757
+1797381246	cmd	DaBot	31	40262	dungeon.are	standing	93	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (24/26 cleared), 90 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is in A stair of floating stones, 6 rooms away: he	-	+
+1797381246	cmd	DaBot	31	40262	dungeon.are	standing	93	0	-	unlock	north	*Click*	-	-
+1797381246	cmd	DaBot	31	40262	dungeon.are	standing	93	0	-	open	north	Ok.	-	-
+1797381246	cmd	DaBot	31	40263	dungeon.are	standing	93	0	-	north		You sweat profusely, and your skin burns. // You injure yourself. [-13] // A sealed starvault	-	+
+1797381248	cmd	DaBot	31	40263	dungeon.are	standing	90	0	-	open	chest	It's already open.	-	-
+1797381248	got	DaBot	31	40263	dungeon.are	39827	the Starless gauntlets	armor	30	2755080	get	an iron-bound chest
+1797381248	coin	DaBot	31	40263	dungeon.are	+1370000	loot	get	an iron-bound chest	31706757
+1797381248	cmd	DaBot	31	40263	dungeon.are	standing	90	0	-	get	all chest	You get the Starless gauntlets from an iron-bound chest. // The Starless gauntlets binds itself to you. // About the same as Grim gauntlets of the Bear (+1 hidden).	-	+
+1797381249	cmd	DaBot	31	40262	dungeon.are	standing	90	0	-	south		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1797381251	cmd	DaBot	31	40254	dungeon.are	standing	87	0	-	south		You sweat profusely, and your skin burns. // You injure yourself. [-14] // A spiral of hanging stones	-	+
+1797381252	cmd	DaBot	31	40253	dungeon.are	standing	85	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.  A narrow crawlway	-	+
+1797381253	cmd	DaBot	31	40252	dungeon.are	standing	85	0	-	west		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1797381254	cmd	DaBot	31	40251	dungeon.are	standing	85	0	-	west		A spiral of hanging stones //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797381256	cmd	DaBot	31	40264	dungeon.are	standing	85	0	-	north		A Healing Room //   Pale lines of frost trace patterns no hand made on every surface.  A // whisper repeats your last words back to you, slightly wrong.  This is a	-	+
+1797381257	cmd	DaBot	31	40265	dungeon.are	standing	85	0	-	north		A gallery of frozen light //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
+1797381258	cmd	DaBot	31	40266	dungeon.are	standing	85	0	-	east		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1797381260	cmd	DaBot	31	40265	dungeon.are	standing	85	0	-	west		A gallery of frozen light //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
+1797381261	cmd	DaBot	31	40265	dungeon.are	standing	85	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797381263	cmd	DaBot	31	40266	dungeon.are	standing	87	0	-	east		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1797381264	cmd	DaBot	31	40266	dungeon.are	standing	87	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797381266	cmd	DaBot	31	40266	dungeon.are	standing	87	0	-	cast	'harm' foe	Your harm spell maims the spectre! [-36]	-	-

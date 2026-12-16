@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797381186
+LogO 1797381262
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 23961
+Plyd 24037
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 305 405 31
-MeleeRatio 1466 405
+SkillDamage 324 408 31
+MeleeRatio 1368 408
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  520 523 356 1309 280 280
-NewGold 24
+HMV  457 523 357 1309 275 280
+NewGold 298
 NewPlat 27
-NewCopp 4878
+NewCopp 5057
 NewSilv 17217
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 434
+AchKills 437
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -104,14 +104,14 @@ AchCount repairs 3
 AchCount dungeon-runs 4
 AchCount dungeon-floors 15
 AchCount dungeon-bosses 4
-AchCount dungeon-epics 1
+AchCount dungeon-epics 2
 AchCount dungeon-legendaries 2
 AchCount dungeon-hard 2
 AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797381186
+LastOut  1797381262
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3310
-Exp  62523
+Exp  62823
 Act  66812
 AfBy 2097152
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 437 1309 280
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,7 +238,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  27   1   3   2    2097152          0
+AffD 'haste'  27   0   3   2    2097152          0
 End
 
 #O
@@ -3127,21 +3127,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a strong mana draught~
-Desc A strong mana draught lies here.~
-Wear -1
-Lev  30
-Cost 229590
-Cond 100
-Repd 0
-Val  30 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39904
 Nest 0
 Wear -1
@@ -3236,6 +3221,88 @@ Cond 100
 Repd 0
 Val  31 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name warding robe bear magic~
+ShD  a Warding robe of the Bear~
+Desc A Warding robe of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  31
+Cost 948972
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 31 -1 -9 17 0 0
+Affect -1 31 -1 2 1 0 0
+ExDe warding robe bear magic provenance~ a Warding robe of the Bear, item level 31.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381217000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sturdy shortsword common~
+ShD  a Sturdy shortsword~
+Desc A Sturdy shortsword lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  1 3 11 3 0
+ExDe sturdy shortsword common provenance~ a Sturdy shortsword, item level 30.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380755000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name cracked hauberk junk~
+ShD  a Cracked hauberk~
+Desc A Cracked hauberk lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe cracked hauberk junk provenance~ a Cracked hauberk, item level 31.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381244000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name starless gauntlets set epic~
+ShD  the Starless gauntlets~
+Desc The Starless gauntlets lie here.~
+ExtF 192
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'set bonus' 19 -1 0 0 0 0
+AffD 'socket' 319 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 30 -1 3 19 0 0
+Affect -1 30 -1 2 18 0 0
+ExDe starless gauntlets set epic provenance~ the Starless gauntlets, item level 30.
+Quality: epic; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380755001.
+One of The Starless Plate.
+~
 End
 
 #END
