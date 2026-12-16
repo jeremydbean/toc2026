@@ -52264,3 +52264,53 @@
 1797445909	cmd	DaBot	51	40205	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (13/21 cleared), 115 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797445910	cmd	DaBot	51	40206	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.	-	+
 1797445911	cmd	DaBot	51	40206	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-189] // Your slash misses An iron golem. [-0] // Your slash <<< ERADICATES >>> An iron golem! [-151]	-	-
+1797445921	coin	DaBot	51	40206	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9484639572
+1797445921	coin	DaBot	51	40206	dungeon.are	+94	loot	(violence)	corpse of An iron golem	9484639666
+1797445921	cmd	DaBot	51	40206	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (14/21 cleared), 115 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445922	cmd	DaBot	51	40206	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797445922	cmd	DaBot	51	40206	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797445922	cmd	DaBot	51	40207	dungeon.are	standing	100	0	-	north		A sealed hoard-hole //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.  A chest sits on a ledge,	-	+
+1797445924	cmd	DaBot	51	40207	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797445924	cmd	DaBot	51	40207	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797445925	cmd	DaBot	51	40206	dungeon.are	standing	100	0	-	south		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797445926	cmd	DaBot	51	40205	dungeon.are	standing	100	0	-	west		A low winding tunnel //   The ceiling drops so low here that you must stoop.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797445928	cmd	DaBot	51	40208	dungeon.are	standing	100	0	-	west		A cramped side passage //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797445929	cmd	DaBot	51	40209	dungeon.are	standing	100	0	-	north		A cavern of broken columns //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797445931	cmd	DaBot	51	40209	dungeon.are	standing	100	1	-	kill	foe	A Giant dodges your attack. // Your slash === OBLITERATES === a Giant! [-144] // A Giant parries your attack.	-	+
+1797445936	got	DaBot	51	40209	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Giant
+1797445936	got	DaBot	51	40209	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of a Giant
+1797445936	coin	DaBot	51	40209	dungeon.are	+2	loot	autoloot	corpse of a Giant	9484639668
+1797445936	coin	DaBot	51	40209	dungeon.are	+98	loot	(violence)	corpse of a Giant	9484639766
+1797445936	cmd	DaBot	51	40209	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (15/21 cleared), 115 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445937	cmd	DaBot	51	40210	dungeon.are	standing	100	0	-	west		A low winding tunnel //   The walls are scored with claw marks, some of them fresh.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797445938	cmd	DaBot	51	40210	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** a Giant! [-65] // A Giant dodges your attack. // Your slash === OBLITERATES === a Giant! [-132]	-	+
+1797445942	got	DaBot	51	40210	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of a Giant
+1797445942	coin	DaBot	51	40210	dungeon.are	+2	loot	autoloot	corpse of a Giant	9484639768
+1797445942	coin	DaBot	51	40210	dungeon.are	+94	loot	(violence)	corpse of a Giant	9484639862
+1797445942	cmd	DaBot	51	40210	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (16/21 cleared), 115 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445943	cmd	DaBot	51	40211	dungeon.are	standing	100	0	-	north		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797445944	cmd	DaBot	51	40211	dungeon.are	standing	100	1	-	kill	foe	A goblin captain dodges your attack. // Your slash <<< ERADICATES >>> a goblin captain! [-189] // Your slash <<< ERADICATES >>> a goblin captain! [-166]	-	+
+1797445948	coin	DaBot	51	40211	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9484639864
+1797445948	coin	DaBot	51	40211	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	9484639960
+1797445948	cmd	DaBot	51	40211	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (17/21 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445949	cmd	DaBot	51	40212	dungeon.are	standing	100	0	-	north		A cave of dripping stone //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1797445950	cmd	DaBot	51	40212	dungeon.are	standing	100	1	-	kill	foe	A Black Troll dodges your attack. // Your slash <<< ERADICATES >>> a Black Troll! [-171] // A Black Troll parries your attack.	-	+
+1797445957	got	DaBot	51	40212	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of a Black Troll
+1797445957	coin	DaBot	51	40212	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	9484639962
+1797445957	coin	DaBot	51	40212	dungeon.are	+96	loot	(violence)	corpse of a Black Troll	9484640058
+1797445957	cmd	DaBot	51	40212	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (18/21 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445958	cmd	DaBot	51	40213	dungeon.are	standing	100	0	-	north		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797445959	cmd	DaBot	51	40213	dungeon.are	standing	100	1	-	kill	foe	A goblin captain parries your attack. // A goblin captain dodges your attack. // A goblin captain parries your attack.	-	+
+1797445967	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=1 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=27 secs=900
+1797445969	coin	DaBot	51	40213	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9484640060
+1797445969	coin	DaBot	51	40213	dungeon.are	+98	loot	(violence)	corpse of a goblin captain	9484640158
+1797445969	cmd	DaBot	51	40213	dungeon.are	standing	99	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (19/21 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445970	cmd	DaBot	51	40213	dungeon.are	standing	99	0	-	open	chest	It's locked.	-	-
+1797445970	cmd	DaBot	51	40213	dungeon.are	standing	99	0	-	get	all chest	The chest is closed.	-	-
+1797445972	cmd	DaBot	51	40214	dungeon.are	standing	99	0	-	north		A cavern of broken columns //   Somewhere water runs, loud in the dark and never seen.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797445973	cmd	DaBot	51	40214	dungeon.are	standing	99	1	-	kill	foe	An iron golem dodges your attack. // Your slash <<< ERADICATES >>> An iron golem! [-190] // Your slash ^^^ DESTROYS ^^^ An iron golem! [-106]	-	-
+1797445981	coin	DaBot	51	40214	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9484640160
+1797445981	coin	DaBot	51	40214	dungeon.are	+96	loot	(violence)	corpse of An iron golem	9484640256
+1797445981	cmd	DaBot	51	40214	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (20/21 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445982	cmd	DaBot	51	40215	dungeon.are	standing	100	0	-	east		A shaft going down //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.  A black shaft drops away into	-	+
+1797445983	cmd	DaBot	51	40215	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Varnak the Old Sentinel! [-130] // Varnak the Old Sentinel dodges your attack. // Your slash *** DEVASTATES *** Varnak the Old Sentinel! [-75]	-	+
