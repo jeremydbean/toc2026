@@ -35578,3 +35578,26 @@
 1797382741	cmd	DaBot	31	40305	dungeon.are	standing	99	0	-	east		A cavern lit by dead stars //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
 1797382742	cmd	DaBot	31	40305	dungeon.are	standing	99	0	-	kill	foe	An Orgeem Imp parries your attack. // An Orgeem Imp dodges your attack. // Your pound ^^^ DESTROYS ^^^ an Orgeem Imp! [-89]	-	+
 1797382745	cmd	DaBot	31	40305	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES an Orgeem Imp! [-40]	-	-
+1797382748	cmd	DaBot	31	40305	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS an Orgeem Imp! [-45]	-	-
+1797382751	cmd	DaBot	31	40305	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates an Orgeem Imp! [-28]	-	-
+1797382753	cmd	DaBot	31	40305	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES an Orgeem Imp! [-51]	-	-
+1797382756	cmd	DaBot	31	40305	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures an Orgeem Imp. [-15]	-	-
+1797382757	got	DaBot	31	40305	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of an Orgeem Imp
+1797382757	coin	DaBot	31	40305	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	34076298
+1797382757	coin	DaBot	31	40305	dungeon.are	+64	loot	(violence)	corpse of an Orgeem Imp	34076362
+1797382759	cmd	DaBot	31	40305	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (9/23 cleared), 65 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382760	cmd	DaBot	31	40300	dungeon.are	standing	100	0	-	west		A chamber of silent bells //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797382761	cmd	DaBot	31	40285	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797382762	cmd	DaBot	31	40286	dungeon.are	standing	100	0	-	west		A chamber of silent bells //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1797382764	cmd	DaBot	31	40286	dungeon.are	standing	100	0	-	kill	foe	Your pound DISEMBOWELS An evil night hag! [-44] // Your pound *** DEMOLISHES *** An evil night hag! [-59] // An evil night hag dodges your attack.	-	+
+1797382766	cmd	DaBot	31	40286	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS An evil night hag! [-48]	-	-
+1797382769	cmd	DaBot	31	40286	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ An evil night hag! [-92]	-	-
+1797382772	cmd	DaBot	31	40286	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ An evil night hag! [-100]	-	-
+1797382775	cmd	DaBot	31	40286	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches An evil night hag. [-4]	-	-
+1797382775	level	DaBot	32	40286	dungeon.are	31	32	W	0	64044	1651	(violence)
+1797382775	coin	DaBot	32	40286	dungeon.are	+1	loot	autoloot	corpse of An evil night hag	34076363
+1797382775	coin	DaBot	32	40286	dungeon.are	+68	loot	(violence)	corpse of An evil night hag	34076431
+1797382778	cmd	DaBot	32	40286	dungeon.are	standing	97	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (10/23 cleared), 65 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382778	cmd	DaBot	32	40286	dungeon.are	standing	97	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797382778	cmd	DaBot	32	40301	dungeon.are	standing	97	0	-	south		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1797382779	cmd	DaBot	32	40301	dungeon.are	standing	96	0	-	cast	'harm' foe	Your harm spell mauls the daemon. [-22]	-	-
