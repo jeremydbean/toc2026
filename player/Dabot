@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797393284
+LogO 1797393328
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 36059
+Plyd 36103
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 280 657 46
-MeleeRatio 1270 657
+SkillDamage 291 658 46
+MeleeRatio 1309 658
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  661 685 1473 1848 370 370
-NewGold 91
+HMV  608 685 1056 1848 370 370
+NewGold 297
 NewPlat 146
-NewCopp 5065
+NewCopp 5160
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 686
+AchKills 687
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797393284
+LastOut  1797393328
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  93507
+Exp  93607
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -171,8 +171,8 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   15
-Dam   46
+Hit   13
+Dam   47
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
 AMod 7 10 10 6 11 0
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 650 1848 370
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,11 +250,11 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  46  14   4   2    2097152          0
-AffD 'bless'  46   8   4  19          0          0
-AffD 'bless'  46   8   6  18          0          0
-AffD 'sanctuary'  43   1   0   0        128          0
-AffD 'infravision'  39  67   0   0        512          0
+AffD 'haste'  46  13   4   2    2097152          0
+AffD 'bless'  46   7   4  19          0          0
+AffD 'bless'  46   7   6  18          0          0
+AffD 'sanctuary'  43   0   0   0        128          0
+AffD 'infravision'  38  66   0   0        512          0
 End
 
 #O
@@ -1055,7 +1055,7 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear 9
+Wear -1
 Lev  30
 Cost 2755080
 Cond 90
@@ -1195,7 +1195,7 @@ ExtF 64
 Wear 13
 Lev  33
 Cost 1010196
-Cond 100
+Cond 99
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 33 -1 1 19 0 0
@@ -3159,6 +3159,51 @@ Cond 100
 Repd 0
 Val  46 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name champions gloves draga magic~
+ShD  Champion's gloves of Draga~
+Desc Champion's gloves of Draga lie here.~
+ExtF 64
+Wear 9
+Lev  45
+Cost 1377540
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 45 -1 4 19 0 0
+ExDe champions gloves draga magic provenance~ Champion's gloves of Draga, item level 45.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392688000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
