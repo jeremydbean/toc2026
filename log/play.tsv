@@ -42798,3 +42798,10 @@
 1797401461	cmd	DaBot	50	40074	dungeon.are	standing	98	0	-	south		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
 1797401463	cmd	DaBot	50	40074	dungeon.are	standing	98	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
 1797401465	cmd	DaBot	50	40075	dungeon.are	standing	98	0	-	north		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797401466	cmd	DaBot	50	40075	dungeon.are	standing	98	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797401468	cmd	DaBot	50	40075	dungeon.are	standing	98	0	-	kill	foe	An Assassin dodges your attack. // An Assassin parries your attack. // An Assassin parries your attack.	-	-
+1797401486	got	DaBot	50	40075	dungeon.are	39821	a Plain halberd	weapon	50	13520100	autoloot	corpse of An Assassin
+1797401486	got	DaBot	50	40075	dungeon.are	39933	a clear topaz	treasure	18	367488	autoloot	corpse of An Assassin
+1797401486	got	DaBot	50	40075	dungeon.are	39837	a draught of second wind	potion	50	6760050	autoloot	corpse of An Assassin
+1797401486	coin	DaBot	50	40075	dungeon.are	+1	loot	autoloot	corpse of An Assassin	221048785
+1797401486	coin	DaBot	50	40075	dungeon.are	+98	loot	(violence)	corpse of An Assassin	221048883

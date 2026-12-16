@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401413
+LogO 1797401486
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 44183
+Plyd 44256
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 77 734 50
-MeleeRatio 1998 734
+SkillDamage 52 738 50
+MeleeRatio 1933 738
 Scro 22
 Room 39800
 Dungeon 48 1797401352 20803 22 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1278 1278 15 1989 394 394
-NewGold 1242
-NewPlat 205
-NewCopp 4485
-NewSilv 271
+HMV  1278 1278 21 1989 394 394
+NewGold 1301
+NewPlat 208
+NewCopp 4883
+NewSilv 340
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 763
+AchKills 767
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401413
+LastOut  1797401486
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 24 21
+Cond 0 23 20
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  44  10   9  26          0          0
-AffD 'sanctuary'  45  57   0   0        128          0
-AffD 'haste'  42  57   4   2    2097152          0
+AffD 'luck'  44   9   9  26          0          0
+AffD 'sanctuary'  45  56   0   0        128          0
+AffD 'haste'  42  56   4   2    2097152          0
 End
 
 #O
@@ -2417,6 +2417,110 @@ ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401408000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39822
+Nest 0
+Name fist wraps draga magic~
+ShD  fist wraps of Draga~
+Desc Fist wraps of Draga lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 3 19 0 0
+ExDe fist wraps draga magic provenance~ fist wraps of Draga, item level 50.
+Quality: magic; made for a monk.
+Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401459000.
+~
+End
+
+#O
+Vnum 39821
+Nest 0
+Name plain halberd common~
+ShD  a Plain halberd~
+Desc A Plain halberd lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 5 8 3 32
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain halberd common provenance~ a Plain halberd, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401486000.
+~
+End
+
+#O
+Vnum 39933
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
