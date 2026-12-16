@@ -48071,3 +48071,16 @@
 1797435452	cmd	DaBot	50	40103	dungeon.are	standing	98	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (9/19 cleared), 100 min left. // Below waits Kessa Coalheart the Furnace Queen: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
 1797435453	cmd	DaBot	50	40104	dungeon.are	standing	98	0	-	west		A gallery of iron statues //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
 1797435454	cmd	DaBot	50	40104	dungeon.are	standing	98	0	-	kill	foe	A Magma Troll dodges your attack. // A Magma Troll parries your attack. // Your slash <<< ERADICATES >>> A Magma Troll! [-155]	-	-
+1797435460	got	DaBot	50	40104	dungeon.are	39831	a Lucky sash of Draga	armor	50	27040200	autoloot	corpse of A Magma Troll
+1797435460	coin	DaBot	50	40104	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	5421432634
+1797435460	coin	DaBot	50	40104	dungeon.are	+96	loot	(violence)	corpse of A Magma Troll	5421432730
+1797435461	cmd	DaBot	50	40104	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (10/19 cleared), 100 min left. // Below waits Kessa Coalheart the Furnace Queen: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797435461	cmd	DaBot	50	40104	dungeon.are	standing	100	0	-	wear	'lucky sash draga'	You stop using a sash of Draga. // You wear a Lucky sash of Draga about your waist.	-	-
+1797435462	cmd	DaBot	50	40104	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797435462	cmd	DaBot	50	40104	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797435462	cmd	DaBot	50	40113	dungeon.are	standing	100	0	-	south		A sealed strongroom //   The air is hot and dry and tastes of iron and old coal smoke.  Slag has // run and set in black glassy puddles across the floor.  An iron-bound	-	+
+1797435463	cmd	DaBot	50	40113	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797435464	cmd	DaBot	50	40113	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797435465	cmd	DaBot	50	40104	dungeon.are	standing	100	0	-	north		A gallery of iron statues //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797435466	cmd	DaBot	50	40105	dungeon.are	standing	100	0	-	west		A slag-run corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797435468	cmd	DaBot	50	40105	dungeon.are	standing	99	0	-	kill	foe	A Magma Troll dodges your attack. // Your slash ^^^ DESTROYS ^^^ A Magma Troll! [-89] // Your slash DISEMBOWELS A Magma Troll! [-41]	-	-
