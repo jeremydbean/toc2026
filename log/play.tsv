@@ -39690,3 +39690,35 @@
 1797392053	cmd	DaBot	44	40023	dungeon.are	standing	91	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
 1797392056	cmd	DaBot	44	40023	dungeon.are	standing	91	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
 1797392059	cmd	DaBot	44	40030	dungeon.are	standing	91	1	-	down		Found for you: a Battleworn pendant. // Not an upgrade: -4% damage per round over Mirecharm, an amulet. // Found for you: Fine sandals.	-	+
+1797392059	cmd	DaBot	44	40030	dungeon.are	standing	91	0	-	down		Alas, you cannot go that way.	-	-
+1797392060	cmd	DaBot	44	40049	dungeon.are	standing	91	0	-	north		It is pitch black ... 	-	-
+1797392061	cmd	DaBot	44	40048	dungeon.are	standing	91	0	-	north		It is pitch black ... 	-	-
+1797392063	cmd	DaBot	44	40047	dungeon.are	standing	91	0	-	north		It is pitch black ... 	-	-
+1797392064	cmd	DaBot	44	40046	dungeon.are	standing	91	0	-	west		It is pitch black ... 	-	-
+1797392065	cmd	DaBot	44	40052	dungeon.are	standing	91	0	-	south		It is pitch black ... 	-	-
+1797392066	cmd	DaBot	44	40046	dungeon.are	standing	91	0	-	north		It is pitch black ... 	-	-
+1797392068	cmd	DaBot	44	40045	dungeon.are	standing	91	0	-	west		It is pitch black ... 	-	-
+1797392069	cmd	DaBot	44	40044	dungeon.are	standing	91	0	-	west		It is pitch black ... 	-	-
+1797392070	cmd	DaBot	44	40043	dungeon.are	standing	91	0	-	west		It is pitch black ...  // An ambush!  Shapes drop from the dark all around you.	-	-
+1797392071	cmd	DaBot	44	40042	dungeon.are	standing	91	0	-	west		It is pitch black ...  // Someone squeals and clutches its sack: it will not stay long!	-	-
+1797392073	cmd	DaBot	44	40041	dungeon.are	standing	91	0	-	south		It is pitch black ... 	-	-
+1797392073	cmd	DaBot	44	40041	dungeon.are	standing	91	0	-	restore	self	DaBot restored.	-	-
+1797392074	cmd	DaBot	44	40040	dungeon.are	standing	100	0	-	south		It is pitch black ... 	-	-
+1797392075	cmd	DaBot	44	40039	dungeon.are	standing	100	0	-	south		It is pitch black ...  // An ambush!  Shapes drop from the dark all around you.	-	-
+1797392076	cmd	DaBot	44	40038	dungeon.are	standing	100	0	-	south		It is pitch black ... 	-	-
+1797392077	cmd	DaBot	44	40038	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797392078	cmd	DaBot	44	40037	dungeon.are	standing	100	0	-	south		It is pitch black ... 	-	-
+1797392078	cmd	DaBot	44	40037	dungeon.are	standing	100	0	-	cast	infra	Your eyes glow red.	-	-
+1797392083	cmd	DaBot	44	40037	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell scratches The nasty, old troll. [-4]	-	-
+1797392086	cmd	DaBot	44	40037	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates The nasty, old troll! [-28]	-	-
+1797392089	cmd	DaBot	44	40037	dungeon.are	fighting	100	0	fight	restore	self	DaBot restored.	-	-
+1797392089	cmd	DaBot	44	40037	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell devastates The nasty, old troll! [-30]	-	-
+1797392092	cmd	DaBot	44	40037	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MUTILATES The nasty, old troll! [-37]	-	-
+1797392094	cmd	DaBot	44	40037	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell MUTILATES The nasty, old troll! [-37]	-	-
+1797392097	cmd	DaBot	44	40037	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell MASSACRES The nasty, old troll! [-49]	-	-
+1797392100	cmd	DaBot	44	40037	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell hits The nasty, old troll. [-9]	-	-
+1797392103	cmd	DaBot	44	40037	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The nasty, old troll! [-99]	-	-
+1797392104	got	DaBot	44	40037	dungeon.are	39831	a Sound sash	armor	44	673464	autoloot	corpse of The nasty, old troll
+1797392104	coin	DaBot	44	40037	dungeon.are	+673400	loot	autoloot	corpse of The nasty, old troll	158777715
+1797392104	coin	DaBot	44	40037	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	158777716
+1797392104	coin	DaBot	44	40037	dungeon.are	+90	loot	(violence)	corpse of The nasty, old troll	158777806
