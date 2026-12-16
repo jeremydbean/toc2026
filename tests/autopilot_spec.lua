@@ -1352,6 +1352,31 @@ test("mispronounced scroll falls back to identify and retries; rejected gem step
   yes(has(b.take(), "socket 'flawed ruby' 'sash draga'"), "steps down to next-best gem when rejected")
 end)
 
+test("wears rarer item when COMPARE says About the same", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Items", {
+    equipment = {
+      { name = "a steel helm", slot = 6, dungeon = { quality = "rare", rank = 3, hidden = false, sockets = {} } },
+    },
+    inventory = {
+      { name = "an obsidian helm", dungeon = { quality = "epic", rank = 4, hidden = false, sockets = {} } },
+      { name = "a rusty helm", dungeon = { quality = "magic", rank = 2, hidden = false, sockets = {} } },
+    },
+  })
+  b.take()
+
+  -- Rarer equal item (epic 4 vs rare 3) -> wears it.
+  b.ap.last_item = "an obsidian helm"
+  b.ap:line("About the same as a steel helm.")
+  yes(has(b.take(), "wear 'obsidian helm'"), "wears rarer equivalent item")
+
+  -- Less rare equal item (magic 2 vs rare 3) -> does not wear it.
+  b.ap.last_item = "a rusty helm"
+  b.ap:line("About the same as a steel helm.")
+  yes(not has(b.take(), "wear 'rusty helm'"), "does not wear lower-rarity equal item")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
