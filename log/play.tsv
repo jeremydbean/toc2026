@@ -54195,3 +54195,16 @@
 1797451192	cmd	DaBot	53	40205	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 53 (12/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2966 experience, 0 quest points.	-	+
 1797451193	cmd	DaBot	53	40206	dungeon.are	standing	100	0	-	north		A coral-crusted gallery //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.	-	+
 1797451194	cmd	DaBot	53	40206	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the kraken! [-101] // The kraken dodges your attack. // Your slash MASSACRES the kraken! [-50]	-	+
+1797451206	got	DaBot	53	40206	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of the kraken
+1797451206	coin	DaBot	53	40206	dungeon.are	+2	loot	autoloot	corpse of the kraken	10685837826
+1797451206	coin	DaBot	53	40206	dungeon.are	+106	loot	(violence)	corpse of the kraken	10685837932
+1797451207	cmd	DaBot	53	40206	dungeon.are	standing	98	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 53 (13/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3105 experience, 0 quest points.	-	+
+1797451208	cmd	DaBot	53	40207	dungeon.are	standing	98	0	-	north		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  The floor is slick // with green slime.	-	+
+1797451209	cmd	DaBot	53	40207	dungeon.are	standing	98	1	-	kill	foe	A hopoacinth dodges your attack. // A hopoacinth dodges your attack. // A hopoacinth dodges your attack.	-	+
+1797451224	got	DaBot	53	40207	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a hopoacinth
+1797451224	got	DaBot	53	40207	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a hopoacinth
+1797451224	coin	DaBot	53	40207	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	10685837934
+1797451224	coin	DaBot	53	40207	dungeon.are	+100	loot	(violence)	corpse of a hopoacinth	10685838034
+1797451225	cmd	DaBot	53	40207	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 53 (14/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3205 experience, 0 quest points.	-	+
+1797451226	cmd	DaBot	53	40208	dungeon.are	standing	100	0	-	west		A stair going down //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.  Worn steps lead down	-	+
+1797451227	cmd	DaBot	53	40208	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Edda the Pitiless! [-87]	-	-
