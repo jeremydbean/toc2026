@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797450816
+LogO 1797450889
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 73359
+Plyd 73432
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 47 1000 53
-MeleeRatio 2228 1000
+SkillDamage 30 1000 53
+MeleeRatio 2409 1000
 Scro 22
 Room 39800
 Dungeon 70 1797451932 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
-HMV  1330 1330 3 2102 412 412
+HMV  1330 1330 6 2102 412 412
 NewGold 83
 NewPlat 10685
-NewCopp 133
+NewCopp 656
 NewSilv 55
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2003
+AchKills 2008
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797450816
+LastOut  1797450889
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  132392
+Exp  133217
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  31  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  31  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -10769,6 +10769,72 @@ Cond 100
 Repd 0
 Val  53 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sound band common~
+ShD  a Sound band~
+Desc A Sound band lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe sound band common provenance~ a Sound band, item level 53.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797450828000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name superior leggings boar magic~
+ShD  Superior leggings of the Boar~
+Desc Superior leggings of the Boar lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 53 -1 1 5 0 0
+Affect -1 53 -1 1 1 0 0
+ExDe superior leggings boar magic provenance~ Superior leggings of the Boar, item level 53.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797450852000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten leggings junk~
+ShD  Moth-eaten leggings~
+Desc Moth-eaten leggings lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 53.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797450864000.
+~
 End
 
 #END
