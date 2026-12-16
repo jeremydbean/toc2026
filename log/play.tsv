@@ -51438,3 +51438,24 @@
 1797443461	cmd	DaBot	50	40220	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797443462	cmd	DaBot	50	40235	dungeon.are	standing	93	0	-	east		A chamber of puffball heaps //   The air is warm and wet, thick with a sweet, rotten smell.  The floor is // soft and gives underfoot, like walking on a wet sponge.	-	+
 1797443464	cmd	DaBot	50	40235	dungeon.are	standing	93	1	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
+1797443467	coin	DaBot	50	40235	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	8603391300
+1797443467	coin	DaBot	50	40235	dungeon.are	+98	loot	(violence)	corpse of The nasty, old troll	8603391398
+1797443468	cmd	DaBot	50	40235	dungeon.are	standing	97	0	-	dungeon		The Sporewarren, floor 3 of 4 at level 50 (1/22 cleared), 115 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797443469	cmd	DaBot	50	40234	dungeon.are	standing	97	0	-	north		A cave of glowing caps //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797443470	cmd	DaBot	50	40234	dungeon.are	standing	87	1	-	kill	foe	Your slash *** DEVASTATES *** a Black Troll! [-63] // A Black Troll parries your attack. // Your slash *** DEVASTATES *** a Black Troll! [-76]	-	+
+1797443479	coin	DaBot	50	40234	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	8603391400
+1797443479	coin	DaBot	50	40234	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	8603391492
+1797443479	cmd	DaBot	50	40234	dungeon.are	standing	89	0	-	dungeon		The Sporewarren, floor 3 of 4 at level 50 (2/22 cleared), 115 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797443480	cmd	DaBot	50	40233	dungeon.are	standing	89	0	-	north		A cave of glowing caps //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797443482	cmd	DaBot	50	40232	dungeon.are	standing	89	0	-	north		A slime-slick passage //   The floor is soft and gives underfoot, like walking on a wet sponge. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797443483	cmd	DaBot	50	40232	dungeon.are	standing	89	1	-	kill	foe	A Black Troll parries your attack. // Your slash ^^^ DESTROYS ^^^ a Black Troll! [-102] // Your slash <<< ERADICATES >>> a Black Troll! [-190]	-	-
+1797443497	coin	DaBot	50	40232	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	8603391494
+1797443497	coin	DaBot	50	40232	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	8603391586
+1797443497	cmd	DaBot	50	40232	dungeon.are	standing	93	0	-	dungeon		The Sporewarren, floor 3 of 4 at level 50 (3/22 cleared), 115 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797443499	cmd	DaBot	50	40231	dungeon.are	standing	93	0	-	north		A dripping fungal gallery //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1797443500	cmd	DaBot	50	40231	dungeon.are	standing	93	1	-	kill	foe	Your slash === OBLITERATES === A Dwarven Miner! [-132] // A Dwarven Miner parries your attack. // Your slash === OBLITERATES === A Dwarven Miner! [-143]	-	-
+1797443509	coin	DaBot	50	40231	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	8603391588
+1797443509	coin	DaBot	50	40231	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	8603391686
+1797443509	cmd	DaBot	50	40231	dungeon.are	standing	93	0	-	dungeon		The Sporewarren, floor 3 of 4 at level 50 (4/22 cleared), 114 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797443510	cmd	DaBot	50	40240	dungeon.are	standing	93	0	-	east		A bend of rotting timbers //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797443512	cmd	DaBot	50	40240	dungeon.are	standing	84	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death MASSACRES A Dwarven Miner! [-50]	-	-
