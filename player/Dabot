@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797452646
+LogO 1797452705
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 75189
+Plyd 75248
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 53
-MeleeRatio 1989 1000
+MeleeRatio 2318 1000
 Scro 22
 Room 39800
 Dungeon 71 1797453504 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1332 1337 12 2102 412 412
+HMV  1337 1337 15 2102 412 412
 NewGold 79
 NewPlat 10948
-NewCopp 1537
+NewCopp 1851
 NewSilv 45
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2084
+AchKills 2087
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797452646
+LastOut  1797452705
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -161,7 +161,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  143166
+Exp  143533
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  48  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  47  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -11259,6 +11259,42 @@ ExDe sturdy legguards common provenance~ Sturdy legguards, item level 53.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Rift Below (run 71), 2026-12-16; serial 1797452576000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name stout cloak magic~
+ShD  a Stout cloak~
+Desc A Stout cloak lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 33 13 0 0
+ExDe stout cloak magic provenance~ a Stout cloak, item level 53.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Rift Below (run 71), 2026-12-16; serial 1797452669000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
