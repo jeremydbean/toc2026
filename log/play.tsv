@@ -42255,3 +42255,37 @@
 1797400252	cmd	DaBot	48	40006	dungeon.are	fighting	90	0	fight	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797400253	cmd	DaBot	48	40006	dungeon.are	fighting	91	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims the captain! [-35]	-	-
 1797400256	cmd	DaBot	48	40006	dungeon.are	fighting	88	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS the captain! [-41]	-	-
+1797400258	coin	DaBot	48	40006	dungeon.are	+1	loot	autoloot	corpse of the captain	180431077
+1797400258	coin	DaBot	48	40006	dungeon.are	+92	loot	(violence)	corpse of the captain	180431169
+1797400259	cmd	DaBot	48	40006	dungeon.are	fighting	88	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS The First Mate! [-45]	-	-
+1797400262	cmd	DaBot	48	40006	dungeon.are	fighting	91	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims The First Mate! [-34]	-	-
+1797400264	got	DaBot	48	40006	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The First Mate
+1797400264	coin	DaBot	48	40006	dungeon.are	+1	loot	autoloot	corpse of The First Mate	180431170
+1797400264	coin	DaBot	48	40006	dungeon.are	+92	loot	(violence)	corpse of The First Mate	180431262
+1797400265	cmd	DaBot	48	40006	dungeon.are	fighting	91	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS The angry pirate! [-46]	-	-
+1797400268	cmd	DaBot	48	40006	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The angry pirate! [-87]	-	-
+1797400271	cmd	DaBot	48	40006	dungeon.are	fighting	92	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims The angry pirate! [-34]	-	-
+1797400275	cmd	DaBot	48	40006	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The angry pirate! [-71]	-	-
+1797400276	got	DaBot	48	40006	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The angry pirate
+1797400276	got	DaBot	48	40006	dungeon.are	39837	a draught of deep mana	potion	48	367344	autoloot	corpse of The angry pirate
+1797400276	coin	DaBot	48	40006	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	180431263
+1797400276	coin	DaBot	48	40006	dungeon.are	+96	loot	(violence)	corpse of The angry pirate	180431359
+1797400278	cmd	DaBot	48	40006	dungeon.are	standing	94	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (5/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 608 experience, 0 quest points.	-	+
+1797400278	cmd	DaBot	48	40007	dungeon.are	standing	94	0	-	east		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797400278	cmd	DaBot	48	40007	dungeon.are	standing	94	0	-	east		Alas, you cannot go that way.	-	-
+1797400279	cmd	DaBot	48	40007	dungeon.are	standing	94	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** the Captain! [-63]	-	-
+1797400282	cmd	DaBot	48	40007	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds the Captain. [-18]	-	-
+1797400285	cmd	DaBot	48	40007	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches the Captain. [-3]	-	-
+1797400288	cmd	DaBot	48	40007	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** the Captain! [-68]	-	-
+1797400288	got	DaBot	48	40007	dungeon.are	39837	a draught of deep healing	potion	48	367344	autoloot	corpse of the Captain
+1797400288	coin	DaBot	48	40007	dungeon.are	+1	loot	autoloot	corpse of the Captain	180431360
+1797400288	coin	DaBot	48	40007	dungeon.are	+88	loot	(violence)	corpse of the Captain	180431448
+1797400291	cmd	DaBot	48	40007	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (6/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 708 experience, 0 quest points.	-	+
+1797400291	cmd	DaBot	48	40007	dungeon.are	standing	99	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797400291	cmd	DaBot	48	40006	dungeon.are	standing	99	0	-	west		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797400291	cmd	DaBot	48	40005	dungeon.are	standing	99	0	-	west		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400292	cmd	DaBot	48	40011	dungeon.are	standing	99	0	-	south		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797400294	cmd	DaBot	48	40011	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death decimates the captain! [-27]	-	-
+1797400296	cmd	DaBot	48	40011	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls the captain. [-23]	-	-
+1797400299	cmd	DaBot	48	40011	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** the captain! [-62]	-	-
+1797400302	cmd	DaBot	48	40011	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ the captain! [-87]	-	-
