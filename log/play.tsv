@@ -38601,3 +38601,45 @@
 1797389402	cmd	DaBot	41	40225	dungeon.are	standing	100	0	-	north		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
 1797389404	cmd	DaBot	41	40226	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
 1797389405	cmd	DaBot	41	40227	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797389406	cmd	DaBot	41	40228	dungeon.are	standing	100	0	-	south		A chamber of silent bells //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
+1797389407	cmd	DaBot	41	40229	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797389409	cmd	DaBot	41	40230	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797389410	cmd	DaBot	41	40233	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797389411	cmd	DaBot	41	40234	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1797389412	cmd	DaBot	41	40235	dungeon.are	standing	100	0	-	south		A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797389414	cmd	DaBot	41	40236	dungeon.are	standing	100	0	-	east		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.	-	+
+1797389415	cmd	DaBot	41	40237	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797389416	cmd	DaBot	41	40240	dungeon.are	standing	100	0	-	east		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.	-	+
+1797389417	cmd	DaBot	41	40241	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.  The stones here	-	+
+1797389419	cmd	DaBot	41	40242	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A stair of floating stones	-	+
+1797389420	cmd	DaBot	41	40250	dungeon.are	standing	98	0	-	down		Found for you: a Stout hood of Breas. // Not an upgrade: +10% toughness over a Grim hood of Valhalla. // Found for you: Sturdy sleeves.	-	+
+1797389421	cmd	DaBot	41	40250	dungeon.are	standing	98	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797389423	cmd	DaBot	41	40251	dungeon.are	standing	98	0	-	west		A forgotten shrine //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.  A shrine	-	+
+1797389424	cmd	DaBot	41	40251	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797389426	cmd	DaBot	41	40251	dungeon.are	standing	98	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ the daemon! [-81]	-	-
+1797389428	cmd	DaBot	41	40251	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates the daemon! [-26]	-	-
+1797389431	cmd	DaBot	41	40251	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the daemon! [-93]	-	-
+1797389434	cmd	DaBot	41	40251	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches the daemon. [-3]	-	-
+1797389437	cmd	DaBot	41	40251	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS the daemon! [-44]	-	-
+1797389439	cmd	DaBot	41	40251	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the daemon! [-64]	-	-
+1797389440	coin	DaBot	41	40251	dungeon.are	+1	loot	autoloot	corpse of the daemon	93119851
+1797389440	coin	DaBot	41	40251	dungeon.are	+82	loot	(violence)	corpse of the daemon	93119933
+1797389442	cmd	DaBot	41	40251	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 4 of 5 at level 41 (1/16 cleared), 64 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.8 levels (cap 0), 7646 experience, 662 quest points.	-	+
+1797389443	got	DaBot	41	40251	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797389443	cmd	DaBot	41	40251	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797389443	cmd	DaBot	41	40252	dungeon.are	standing	100	0	-	south		A gallery of frozen light //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797389443	cmd	DaBot	41	40252	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797389444	cmd	DaBot	41	40253	dungeon.are	standing	100	0	-	east		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.  This is	-	+
+1797389446	cmd	DaBot	41	40254	dungeon.are	standing	100	0	-	east		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797389447	cmd	DaBot	41	40254	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ The lich-queen! [-101]	-	-
+1797389450	cmd	DaBot	41	40254	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures The lich-queen. [-15]	-	-
+1797389452	cmd	DaBot	41	40254	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The lich-queen! [-96]	-	-
+1797389455	cmd	DaBot	41	40254	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES The lich-queen! [-49]	-	-
+1797389458	cmd	DaBot	41	40254	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures The lich-queen. [-13]	-	-
+1797389461	cmd	DaBot	41	40254	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MANGLES The lich-queen! [-55]	-	-
+1797389461	coin	DaBot	41	40254	dungeon.are	+1	loot	autoloot	corpse of The lich-queen	93119934
+1797389461	coin	DaBot	41	40254	dungeon.are	+84	loot	(violence)	corpse of The lich-queen	93120018
+1797389464	cmd	DaBot	41	40254	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 4 of 5 at level 41 (2/16 cleared), 64 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.9 levels (cap 0), 7749 experience, 662 quest points.	-	+
+1797389464	cmd	DaBot	41	40255	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797389464	cmd	DaBot	41	40255	dungeon.are	standing	100	0	-	east		An Orgeem Imp lunges into your path before you can get away! // An Orgeem Imp's punch MASSACRES you! [-51]	-	-
+1797389465	cmd	DaBot	41	40255	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell maims an Orgeem Imp! [-35]	-	-
