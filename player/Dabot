@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797439974
+LogO 1797440027
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 62517
+Plyd 62570
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2240 1000
+MeleeRatio 2076 1000
 Scro 22
 Room 39800
 Dungeon 61 1797440645 20803 1121 889
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 1
-HMV  1240 1253 16 1995 394 394
-NewGold 91
+HMV  1253 1253 19 1995 394 394
+NewGold 2795
 NewPlat 7268
-NewCopp 3609
+NewCopp 3909
 NewSilv 72
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1556
+AchKills 1559
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797439974
+LastOut  1797440027
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 5 5
+Cond 0 4 4
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,13 +271,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  50   1   0   0          0          0
-AffD 'giant strength'  49   5   5  19          0          0
-AffD 'giant strength'  47   5   3   1          0          0
-AffD 'bless'  50   4   4  19          0          0
-AffD 'bless'  50   4   7  18          0          0
-AffD 'haste'  43  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'poison'  50   0   0   0          0          0
+AffD 'giant strength'  48   4   5  19          0          0
+AffD 'giant strength'  47   4   3   1          0          0
+AffD 'bless'  50   3   4  19          0          0
+AffD 'bless'  50   3   7  18          0          0
+AffD 'haste'  43  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -8418,6 +8418,54 @@ ExDe fine boots common provenance~ Fine boots, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Frozen Deep (run 61), 2026-12-16; serial 1797439950000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name battleworn gauntlets junk~
+ShD  Battleworn gauntlets~
+Desc Battleworn gauntlets lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Frozen Deep (run 61), 2026-12-16; serial 1797440001000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END

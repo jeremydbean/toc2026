@@ -50097,3 +50097,25 @@
 1797439956	cmd	DaBot	50	40054	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (19/23 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797439957	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
 1797439959	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	south		Vargath the Grim lunges into your path before you can get away! // Vargath the Grim's punch mauls you. [-22]	-	-
+1797440001	got	DaBot	50	40055	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of Vargath the Grim
+1797440001	got	DaBot	50	40055	dungeon.are	39827	Battleworn gauntlets	armor	50	13520100	autoloot	corpse of Vargath the Grim
+1797440001	coin	DaBot	50	40055	dungeon.are	+27040000	loot	autoloot	corpse of Vargath the Grim	7295960809
+1797440001	coin	DaBot	50	40055	dungeon.are	+2	loot	autoloot	corpse of Vargath the Grim	7295960811
+1797440001	coin	DaBot	50	40055	dungeon.are	+100	loot	(violence)	corpse of Vargath the Grim	7295960911
+1797440016	got	DaBot	50	40055	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a Whitish Troll
+1797440016	coin	DaBot	50	40055	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7295960913
+1797440016	coin	DaBot	50	40055	dungeon.are	+98	loot	(violence)	corpse of a Whitish Troll	7295961011
+1797440017	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (21/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797440018	refused	DaBot	50	40055	dungeon.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797440022	coin	DaBot	50	40055	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7295961013
+1797440022	coin	DaBot	50	40055	dungeon.are	+96	loot	(violence)	corpse of a Storm Giant	7295961109
+1797440023	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (21/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797440024	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	kill	foe	A Whitish Troll dodges your attack. // A Whitish Troll dodges your attack. // A Whitish Troll dodges your attack.	-	+
+1797440027	item	DaBot	50	40055	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797440027	item	DaBot	50	40055	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797440027	item	DaBot	50	40055	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797440028	coin	DaBot	50	40055	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7295961111
+1797440028	coin	DaBot	50	40055	dungeon.are	+96	loot	(violence)	corpse of a Whitish Troll	7295961207
+1797440029	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (21/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797440030	cmd	DaBot	50	40056	dungeon.are	standing	100	0	-	west		A frozen gallery //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797440031	cmd	DaBot	50	40056	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === a Whitish Troll! [-149] // Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-84] // Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-83]	-	+
