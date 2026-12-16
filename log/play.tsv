@@ -51992,3 +51992,10 @@
 1797444834	cmd	DaBot	50	40053	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 50 (21/22 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797444835	cmd	DaBot	50	40052	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A stair of floating stones //   Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
 1797444836	cmd	DaBot	50	40052	dungeon.are	standing	100	1	-	kill	foe	Wilhelmina the Hungry dodges your attack. // Your slash <<< ERADICATES >>> Wilhelmina the Hungry! [-156] // Wilhelmina the Hungry dodges your attack.	-	+
+1797444849	cmd	DaBot	50	40052	dungeon.are	fighting	100	2	fight	mwhere	quest	[29363] a Quest Minion               [29386] Quest Preparation Room 4 // [29362] a Quest Minion               [29385] Quest Preparation Room 3 // [29361] a Quest Minion               [29384] Quest Preparation Room 2	-	+
+1797444859	area	DaBot	50	2497	dresden_xmas.are	dungeon.are	dresden_xmas.are	13732	at
+1797444859	level	DaBot	51	2497	dresden_xmas.are	50	51	W	0	102000	-1	at
+1797444859	area	DaBot	51	40052	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797444859	cmd	DaBot	51	40052	dungeon.are	fighting	100	45	fight	at	2497 aquest buy hero	You raise a level!  Your gain is: 14/1298 hp, 35/2030 m, 6/400 end 4/209 prac. // [INFO] DaBot is now a hero!	-	-
+1797444859	cmd	DaBot	51	40052	dungeon.are	fighting	98	0	fight	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797444860	cmd	DaBot	51	40052	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS Wilhelmina the Hungry! [-41]	-	-
