@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797431190
+LogO 1797431237
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 53733
+Plyd 53780
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 50
-MeleeRatio 2090 1000
+SkillDamage 15 1000 50
+MeleeRatio 2051 1000
 Scro 22
 Room 39800
 Dungeon 55 1797432353 20803 523 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1305 1305 28 1989 394 394
+HMV  1234 1251 6 1989 394 394
 NewGold 6
 NewPlat 3950
-NewCopp 256
+NewCopp 456
 NewSilv 60
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1118
+AchKills 1120
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797431190
+LastOut  1797431237
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -184,11 +184,11 @@ Prac 205
 Trai 2
 Tutorial 1 1894207
 TutSchool 1
-Save  -8
+Save  -5
 Alig  -1000
-Hit   22
+Hit   17
 Dam   58
-ACs -6 -6 -6 -6
+ACs 3 3 3 3
 Attr 13 13 13 13 13 9
 AMod 12 10 10 5 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,10 +266,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'  14  59   0   0        128          0
-AffD 'haste'  26  59   3   2    2097152          0
-AffD 'infravision'  38  27   0   0        512          0
-AffD 'stone skin'  48   4 -60  17          0          0
+AffD 'sanctuary'  14  58   0   0        128          0
+AffD 'haste'  26  58   3   2    2097152          0
+AffD 'infravision'  38  26   0   0        512          0
+AffD 'stone skin'  48   3 -60  17          0          0
 End
 
 #O
@@ -4769,7 +4769,7 @@ Name lucky signet oak magic~
 ShD  a Lucky signet of the Oak~
 Desc A Lucky signet of the Oak lies here.~
 ExtF 64
-Wear 1
+Wear -1
 Lev  50
 Cost 27040200
 Cond 100
@@ -5475,13 +5475,13 @@ Nest 0
 Name doomwall buckler rare~
 ShD  Doomwall, a buckler~
 Desc Doomwall, a buckler lies here.~
-ExtF 64
-Wear 11
+ExtF 67108928
+Wear -1
 Lev  50
 Cost 54080400
-Cond 100
+Cond 0
 Repd 0
-Val  1 1 1 1 0
+ArmorLost 1 1 1 1
 Affect -1 50 -1 4 18 0 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 3 18 0 0
@@ -5794,6 +5794,27 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name thornloop band rare~
+ShD  Thornloop, a band~
+Desc Thornloop, a band lies here.~
+ExtF 64
+Wear 1
+Lev  50
+Cost 54080400
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 3 19 0 0
+ExDe thornloop band rare provenance~ Thornloop, a band, item level 50.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 1 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431220000.
+~
 End
 
 #END
