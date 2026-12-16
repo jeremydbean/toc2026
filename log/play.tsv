@@ -45982,3 +45982,46 @@
 1797429674	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'plain morning star'	A) a Plain morning star -- Common, item level 50 // B) a Lucky shortsword of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
 1797429676	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'moth-eaten boots'	A) Moth-eaten boots -- Junk, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
 1797429678	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'moth-eaten cape'	A) a Moth-eaten cape -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797429680	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'warding cuff draga'	A) a Warding cuff of Draga -- Magic, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797429681	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'battleworn leggings'	A) Battleworn leggings -- Junk, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797429683	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'plain gloves'	A) Plain gloves -- Common, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797429685	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'sound vambraces'	A) Sound vambraces -- Common, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797429686	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'superior gloves'	A) Superior gloves -- Magic, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797429688	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'fine sandals'	A) Fine sandals -- Common, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797429690	item	DaBot	50	39800	dungeon.are	39820	a Lucky broadsword	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39826	Battleworn sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39831	a Plain girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39826	Cracked sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39825	Rusted greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39834	a Sound amulet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39820	a Plain hatchet	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39820	a Plain morning star	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39826	Moth-eaten boots	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39830	a Moth-eaten cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39832	a Warding cuff of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39825	Battleworn leggings	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39827	Plain gloves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39828	Sound vambraces	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39827	Superior gloves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39826	Fine sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	item	DaBot	50	39800	dungeon.are	39824	a Warding hood of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797429690	coin	DaBot	50	39800	dungeon.are	+310962300	other	salvage	-	3602927700
+1797429690	cmd	DaBot	50	39800	dungeon.are	standing	96	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 310p 96g 23s.	-	-
+1797429690	coin	DaBot	50	39800	dungeon.are	-17908020	spent	combine	-	3585019680
+1797429690	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797429690	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797429690	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797429690	item	DaBot	50	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797429690	item	DaBot	50	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797429690	got	DaBot	50	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	combine	-
+1797429690	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	combine	all ruby	You pay Mirabel 17p 90g 80s 20c, and she works down the tray: //   3 flawless rubies into a perfect ruby //   3 perfect rubies into a radiant ruby	-	-
+1797429691	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	remove	'grim circlet draga'	You stop using a Grim circlet of Draga.	-	-
+1797429692	item	DaBot	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797429692	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	socket	'radiant ruby' 'grim circlet draga'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A Grim circlet of Draga has 1 socket: //   1) a radiant ruby	-	-
+1797429692	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	wear	'grim circlet draga'	You wear a Grim circlet of Draga on your head.	-	-
+1797429694	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6355/7000 quest points (90%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797429695	cmd	DaBot	50	40160	dungeon.are	standing	96	10	-	dungeon	start	Found for you: Plain boots. // Not an upgrade: -4% damage per round over Mirestride sandals. // Found for you: Sturdy sabatons.	-	+
+1797429698	cmd	DaBot	50	40160	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797429699	cmd	DaBot	50	40161	dungeon.are	standing	96	0	-	west		A Healing Room //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+

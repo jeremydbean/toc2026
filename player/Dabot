@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797429659
+LogO 1797429695
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 52661
+Plyd 52697
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 10 1000 50
 MeleeRatio 1931 1000
 Scro 22
 Room 39800
-Dungeon 0 1797429336 20803 485 889
+Dungeon 54 1797430895 20803 485 889
 DRenown 686 686 0 20803 251 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
@@ -45,11 +45,11 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1241 1282 4 1989 394 394
-NewGold 48695
-NewPlat 2805
-NewCopp 6400
-NewSilv 90
+HMV  1241 1284 4 1989 394 394
+NewGold 1
+NewPlat 3585
+NewCopp 80
+NewSilv 96
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -132,13 +132,13 @@ AchCount dungeon-floors 37
 AchCount dungeon-bosses 13
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
-AchCount gems-combined 17
+AchCount gems-combined 19
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797429659
+LastOut  1797429695
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -190,7 +190,7 @@ Hit   15
 Dam   55
 ACs 45 45 45 45
 Attr 13 13 13 13 13 9
-AMod 12 10 10 5 11 0
+AMod 14 10 10 5 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -1966,27 +1966,6 @@ Repd 1
 End
 
 #O
-Vnum 39824
-Nest 0
-Name warding hood draga magic~
-ShD  a Warding hood of Draga~
-Desc A Warding hood of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 50 -1 -10 17 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe warding hood draga magic provenance~ a Warding hood of Draga, item level 50.
-Quality: magic; made for a monk.
-Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401270000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3469,16 +3448,6 @@ Repd 0
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4059,16 +4028,6 @@ Repd 0
 End
 
 #O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4126,16 +4085,6 @@ ExDe sound shield common provenance~ a Sound shield, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Echoing Deep (run 51), 2026-12-16; serial 1797406030000.
 ~
-End
-
-#O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #O
@@ -4705,16 +4654,6 @@ ExDe bloodguard sleeves rare provenance~ Bloodguard sleeves, item level 50.
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39913
 Nest 0
 Wear -1
@@ -4880,24 +4819,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name fine sandals common~
-ShD  Fine sandals~
-Desc Fine sandals lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine sandals common provenance~ Fine sandals, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428154000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4925,26 +4846,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name superior gloves magic~
-ShD  Superior gloves~
-Desc Superior gloves lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe superior gloves magic provenance~ Superior gloves, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428214000.
-~
 End
 
 #O
@@ -5021,24 +4922,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428334000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5051,42 +4934,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe plain gloves common provenance~ Plain gloves, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428346000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn leggings junk~
-ShD  Battleworn leggings~
-Desc Battleworn leggings lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428460000.
-~
 End
 
 #O
@@ -5169,27 +5016,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name warding cuff draga magic~
-ShD  a Warding cuff of Draga~
-Desc A Warding cuff of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 -5 17 0 0
-ExDe warding cuff draga magic provenance~ a Warding cuff of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428462001.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -5229,24 +5055,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name moth-eaten cape junk~
-ShD  a Moth-eaten cape~
-Desc A Moth-eaten cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten cape junk provenance~ a Moth-eaten cape, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428659000.
-~
 End
 
 #O
@@ -5326,7 +5134,8 @@ Cost 27040200
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 3 19 0 0
 ExDe grim circlet draga magic provenance~ a Grim circlet of Draga, item level 50.
@@ -5345,24 +5154,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name moth-eaten boots junk~
-ShD  Moth-eaten boots~
-Desc Moth-eaten boots lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 50.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428791000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5417,49 +5208,12 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain morning star common~
-ShD  a Plain morning star~
-Desc A Plain morning star lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 5 8 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain morning star common provenance~ a Plain morning star, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428902000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain hatchet common~
-ShD  a Plain hatchet~
-Desc A Plain hatchet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 7 3 0
-ExDe plain hatchet common provenance~ a Plain hatchet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428938000.
-~
 End
 
 #O
@@ -5553,48 +5307,12 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sound amulet common~
-ShD  a Sound amulet~
-Desc A Sound amulet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound amulet common provenance~ a Sound amulet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429100000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy mantle common~
-ShD  a Sturdy mantle~
-Desc A Sturdy mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429133000.
-~
 End
 
 #O
@@ -5628,67 +5346,12 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name rusted greaves junk~
-ShD  Rusted greaves~
-Desc Rusted greaves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe rusted greaves junk provenance~ Rusted greaves, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429154000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked sabatons junk~
-ShD  Cracked sabatons~
-Desc Cracked sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked sabatons junk provenance~ Cracked sabatons, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429256000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name plain girdle common~
-ShD  a Plain girdle~
-Desc A Plain girdle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain girdle common provenance~ a Plain girdle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429301000.
-~
 End
 
 #O
@@ -5707,24 +5370,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name moth-eaten bracer junk~
-ShD  a Moth-eaten bracer~
-Desc A Moth-eaten bracer lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten bracer junk provenance~ a Moth-eaten bracer, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429325000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5785,24 +5430,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name battleworn sandals junk~
-ShD  Battleworn sandals~
-Desc Battleworn sandals lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn sandals junk provenance~ Battleworn sandals, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429544000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5815,37 +5442,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name lucky broadsword magic~
-ShD  a Lucky broadsword~
-Desc A Lucky broadsword lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 5 8 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 -3 24 0 0
-ExDe lucky broadsword magic provenance~ a Lucky broadsword, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429659000.
-~
-End
-
-#O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #END
