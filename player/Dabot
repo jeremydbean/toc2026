@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797456427
+LogO 1797456501
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 78970
+Plyd 79044
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2140 1000
+MeleeRatio 2153 1000
 Scro 22
 Room 39800
 Dungeon 74 1797457553 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  1442 1442 16 2137 418 418
-NewGold 18
+HMV  1442 1442 19 2137 418 418
+NewGold 2938
 NewPlat 12226
-NewCopp 244
+NewCopp 678
 NewSilv 92
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2252
+AchKills 2256
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797456427
+LastOut  1797456501
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,10 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  52   3   4  19          0          0
-AffD 'bless'  52   3   7  18          0          0
-AffD 'haste'  52  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  52   2   4  19          0          0
+AffD 'bless'  52   2   7  18          0          0
+AffD 'haste'  52  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -12294,6 +12294,94 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain vambraces common~
+ShD  Plain vambraces~
+Desc Plain vambraces lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe plain vambraces common provenance~ Plain vambraces, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456444000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name battleworn kite shield junk~
+ShD  a Battleworn kite shield~
+Desc A Battleworn kite shield lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe battleworn kite shield junk provenance~ a Battleworn kite shield, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456462000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten amulet junk~
+ShD  a Moth-eaten amulet~
+Desc A Moth-eaten amulet lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe moth-eaten amulet junk provenance~ a Moth-eaten amulet, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456477000.
+~
+End
+
+#O
+Vnum 39925
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #END
