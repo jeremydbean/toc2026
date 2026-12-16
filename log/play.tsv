@@ -46645,3 +46645,22 @@
 1797431822	cmd	DaBot	50	40060	dungeon.are	standing	96	0	-	wear	'emberreaver broadsword'	You do not have that item.	-	-
 1797431823	cmd	DaBot	50	40060	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797431825	cmd	DaBot	50	40061	dungeon.are	standing	96	0	-	east		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797431826	cmd	DaBot	50	40061	dungeon.are	standing	96	0	-	kill	foe	Your slash hits the lost soul. [-10] // Your slash *** DEVASTATES *** the lost soul! [-64] // Your slash === OBLITERATES === the lost soul! [-149]	-	+
+1797431838	got	DaBot	50	40061	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of the lost soul
+1797431838	coin	DaBot	50	40061	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3950069226
+1797431838	coin	DaBot	50	40061	dungeon.are	+92	loot	(violence)	corpse of the lost soul	3950069318
+1797431839	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (1/23 cleared), 109 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797431840	cmd	DaBot	50	40062	dungeon.are	standing	98	0	-	east		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797431841	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	west		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797431842	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	cast	'lure' east	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797431845	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	cast	'lure' east	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797431847	cmd	DaBot	50	40062	dungeon.are	standing	98	0	-	east		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797431848	cmd	DaBot	50	40062	dungeon.are	standing	98	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Night Gaunt! [-101] // Your slash === OBLITERATES === A Night Gaunt! [-135] // Your slash *** DEVASTATES *** A Night Gaunt! [-70]	-	-
+1797431862	coin	DaBot	50	40062	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	3950069320
+1797431862	coin	DaBot	50	40062	dungeon.are	+100	loot	(violence)	corpse of A Night Gaunt	3950069420
+1797431863	cmd	DaBot	50	40062	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (2/23 cleared), 109 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797431863	laid	-	0	0	-	973	herb	53	a huckleberry	24302	chess.are	scatter
+1797431863	laid	-	0	0	-	974	herb	46	a juniper berry	24341	chess.are	scatter
+1797431864	cmd	DaBot	50	40063	dungeon.are	standing	99	0	-	east		A Healing Room //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.  This is a	-	+
+1797431865	cmd	DaBot	50	40064	dungeon.are	standing	99	0	-	east		A shard of drifting rock //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+
+1797431867	cmd	DaBot	50	40065	dungeon.are	standing	99	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
