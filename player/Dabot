@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385989
+LogO 1797386051
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 28764
+Plyd 28826
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 290 513 37
-MeleeRatio 1796 513
+SkillDamage 258 517 38
+MeleeRatio 1776 517
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  564 590 1351 1558 322 322
+HMV  590 590 726 1558 322 322
 NewGold 358
 NewPlat 86
-NewCopp 1016
+NewCopp 1320
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 542
+AchKills 546
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385989
+LastOut  1797386051
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4003
-Exp  76038
+Exp  76438
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 532 1558 322
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  36   4   0   0        128          0
-AffD 'haste'  36   7   4   2    2097152          0
+AffD 'sanctuary'  36   3   0   0        128          0
+AffD 'haste'  36   6   4   2    2097152          0
 End
 
 #O
@@ -253,7 +253,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 100
+Cond 93
 Repd 2
 End
 
@@ -2265,6 +2265,86 @@ ExDe moth-eaten cuff junk provenance~ a Moth-eaten cuff, item level 38.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385980000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name superior armguards oak magic~
+ShD  Superior armguards of the Oak~
+Desc Superior armguards of the Oak lie here.~
+ExtF 64
+Wear -1
+Lev  38
+Cost 1163256
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+Affect -1 38 -1 31 13 0 0
+ExDe superior armguards oak magic provenance~ Superior armguards of the Oak, item level 38.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386016000.
+~
+End
+
+#O
+Vnum 39821
+Nest 0
+Name moth-eaten halberd junk~
+ShD  a Moth-eaten halberd~
+Desc A Moth-eaten halberd lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  8 4 6 3 32
+ExDe moth-eaten halberd junk provenance~ a Moth-eaten halberd, item level 38.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386034000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn scourge junk~
+ShD  a Battleworn scourge~
+Desc A Battleworn scourge lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  7 4 5 4 0
+ExDe battleworn scourge junk provenance~ a Battleworn scourge, item level 38.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386049000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

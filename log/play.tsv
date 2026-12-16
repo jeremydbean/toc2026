@@ -37417,3 +37417,30 @@
 1797386039	cmd	DaBot	38	40175	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell maims the lost soul! [-34]	-	-
 1797386042	cmd	DaBot	38	40175	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell wounds the lost soul. [-20]	-	-
 1797386045	cmd	DaBot	38	40175	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures the lost soul. [-13]	-	-
+1797386048	cmd	DaBot	38	40175	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates the lost soul! [-27]	-	-
+1797386049	got	DaBot	38	40175	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the lost soul
+1797386049	got	DaBot	38	40175	dungeon.are	39820	a Battleworn scourge	weapon	38	581628	autoloot	corpse of the lost soul
+1797386049	got	DaBot	38	40175	dungeon.are	39837	a strong mana draught	potion	38	290814	autoloot	corpse of the lost soul
+1797386049	coin	DaBot	38	40175	dungeon.are	+1	loot	autoloot	corpse of the lost soul	89585746
+1797386049	coin	DaBot	38	40175	dungeon.are	+74	loot	(violence)	corpse of the lost soul	89585820
+1797386051	cmd	DaBot	38	40175	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 1 of 5 at level 37 (16/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1868 experience, 0 quest points.	-	+
+1797386051	cmd	DaBot	38	40176	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797386051	cmd	DaBot	38	40177	dungeon.are	standing	100	0	-	east		A narrow bridge over nothing //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1797386051	item	DaBot	38	40177	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797386051	item	DaBot	38	40177	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797386052	cmd	DaBot	38	40177	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MANGLES the wraith! [-55]	-	-
+1797386055	cmd	DaBot	38	40177	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS the wraith! [-45]	-	-
+1797386058	cmd	DaBot	38	40177	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims the wraith! [-34]	-	-
+1797386060	cmd	DaBot	38	40177	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES the wraith! [-49]	-	-
+1797386063	cmd	DaBot	38	40177	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS the wraith! [-45]	-	-
+1797386066	cmd	DaBot	38	40177	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches the wraith. [-4]	-	-
+1797386069	cmd	DaBot	38	40177	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell grazes the wraith. [-8]	-	-
+1797386070	got	DaBot	38	40177	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the wraith
+1797386070	got	DaBot	38	40177	dungeon.are	39832	a Sound armband	armor	38	581628	autoloot	corpse of the wraith
+1797386070	coin	DaBot	38	40177	dungeon.are	+1	loot	autoloot	corpse of the wraith	89585821
+1797386070	coin	DaBot	38	40177	dungeon.are	+74	loot	(violence)	corpse of the wraith	89585895
+1797386072	cmd	DaBot	38	40177	dungeon.are	standing	89	0	-	dungeon		The Starless Reach (Nightmare 1), floor 1 of 5 at level 37 (17/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1968 experience, 0 quest points.	-	+
+1797386072	cmd	DaBot	38	40178	dungeon.are	standing	89	0	-	east		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797386072	cmd	DaBot	38	40178	dungeon.are	standing	89	0	-	cast	'harm' foe	Your harm spell maims A Night Gaunt! [-33]	-	-
+1797386075	cmd	DaBot	38	40178	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell wounds A Night Gaunt. [-19]	-	-
+1797386078	cmd	DaBot	38	40178	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell grazes A Night Gaunt. [-5]	-	-
